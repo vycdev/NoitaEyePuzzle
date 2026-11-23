@@ -1,0 +1,1294 @@
+{
+  "utc": "2026-11-23T08:13:25.764761+00:00",
+  "status": "READY",
+  "receipt_pins": [
+    {
+      "path": "results/lift840_1672_20261123/CALIBRATION.json",
+      "bytes": 5127,
+      "sha256": "422762bb0fa131656afdc72a1c1767789852d3e935eb18cdadb9a21d0dbaed4a"
+    },
+    {
+      "path": "results/sealed840_1669_20261123/PILOT.json",
+      "bytes": 12608,
+      "sha256": "1c2435987d64007832e45e19f1a8aa13ce2da9a04ce22c42f63bdfac2ebd8e95"
+    },
+    {
+      "path": "results/calib840_1670_20261123/RUN_trial-fi0.json",
+      "bytes": 10355,
+      "sha256": "bb3d16c9f89acecab790484e94c65fbe497e040164568281e42adb963dbc5f13"
+    },
+    {
+      "path": "results/calib840_1670_20261123/RUN_trial-en1.json",
+      "bytes": 10664,
+      "sha256": "7b0052630e76ee011d1a55839b2cd57b9b2d75a3bf9e19050c37e0d4500092f8"
+    },
+    {
+      "path": "results/calib840_1670_20261123/RUN_trial-fi1.json",
+      "bytes": 10169,
+      "sha256": "5a4fc05302836514d10658d4834d98719a695d65569f61a83feded5818550fc5"
+    },
+    {
+      "path": "results/lift840_1672_20261123/GRADE.json",
+      "bytes": 8280,
+      "sha256": "a10214739b253bd1894892ade768e4bb17870acc143dd8c1b5227819e53d70e3"
+    },
+    {
+      "path": "results/lift840_1672_20261123/PRECHECK.json",
+      "bytes": 10281,
+      "sha256": "4e1c3e344c5291d322d1c7014aadbd909bffeff2c676a07b9fe2d7954a1a526b"
+    },
+    {
+      "path": "results/lift840_1672_20261123/SHUFFLES.json",
+      "bytes": 14757,
+      "sha256": "a423ea342be755f63d56598d85db0d5725b7f242a8de2df96e0adb387c32fede"
+    },
+    {
+      "path": "results/lift840_1672_20261123/DECISIONS.json",
+      "bytes": 65959,
+      "sha256": "09149498dcb340c9d01227120bb3a4c958d39222f977c9bdd40fe22d4f244bf4"
+    },
+    {
+      "path": "results/rung800_1676_20261123/DEVELOPMENT.json",
+      "bytes": 102424,
+      "sha256": "aa993fe9d24b8a340b013ccfe43c439d3137149716e49a01667850191fe80352"
+    },
+    {
+      "path": "results/rung800_1676_20261123/CALIBRATION.json",
+      "bytes": 7218,
+      "sha256": "844c87603dd02da44d23ddb3dff203902a324431e397b9507375db0428c167fe"
+    }
+  ],
+  "weakest_opened_leader": [
+    2.418477061730152,
+    "trial-fi0/query"
+  ],
+  "strongest_eligible_control": [
+    0.0,
+    null
+  ],
+  "gap_bits": 2.418477061730152,
+  "threshold_inherited": 1.5747443593103836,
+  "threshold": 1.5747443593103836,
+  "midpoint_triggers": [],
+  "completed_controls": 36,
+  "eligible_defined_controls": 0,
+  "opened_correct_leaders": 12,
+  "accepted_controls": [],
+  "rows": {
+    "trial-fi0/query": {
+      "legal_readings": 1,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": 2.418477061730152,
+      "absolute_mean_log2": -4.034661523393557,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "tied top score"
+      ],
+      "eligible_lift": 2.418477061730152,
+      "correct_opened_leader": 1027,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "trial-fi0/null0": {
+      "legal_readings": 20751,
+      "fivegram_score": -5.184759466054966,
+      "margin_bits": 3.2333649438326413,
+      "absolute_lift_bits": 0.2045431094693715,
+      "absolute_mean_log2": -8.383412192963348,
+      "eligible": false,
+      "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      }
+    },
+    "trial-fi0/null1": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "trial-en1/query": {
+      "legal_readings": 51242,
+      "fivegram_score": -2.5057662247550474,
+      "margin_bits": 6.292806587067439,
+      "absolute_lift_bits": 5.331923083396459,
+      "absolute_mean_log2": -2.7137590089802965,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [],
+      "eligible_lift": 5.331923083396459,
+      "correct_opened_leader": 1026,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "trial-en1/null0": {
+      "legal_readings": 35582,
+      "fivegram_score": -6.2342115756279295,
+      "margin_bits": 4.4378207625728905,
+      "absolute_lift_bits": -0.02434911370514037,
+      "absolute_mean_log2": -9.553335337286486,
+      "eligible": false,
+      "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      }
+    },
+    "trial-en1/null1": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "trial-fi1/query": {
+      "legal_readings": 1,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": 3.095630958048011,
+      "absolute_mean_log2": -3.7300817523908987,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "tied top score"
+      ],
+      "eligible_lift": 3.095630958048011,
+      "correct_opened_leader": 1027,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "trial-fi1/null0": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "trial-fi1/null1": {
+      "legal_readings": 62870,
+      "fivegram_score": -5.61330760551076,
+      "margin_bits": 3.8381628708229725,
+      "absolute_lift_bits": 0.7310116568906153,
+      "absolute_mean_log2": -8.436872731362522,
+      "eligible": false,
+      "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      }
+    },
+    "trial-en0/query": {
+      "legal_readings": 14768,
+      "fivegram_score": -1.775451781180047,
+      "margin_bits": 3.2704180589602556,
+      "absolute_lift_bits": 5.957673373536277,
+      "absolute_mean_log2": -2.585712609198501,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [],
+      "eligible_lift": 5.957673373536277,
+      "correct_opened_leader": 1025,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "trial-en0/null0": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "trial-en0/null1": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "trial-fi0-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "trial-en1-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "trial-fi1-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "trial-en0-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "1672/en0": {
+      "legal_readings": 1,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": 4.984824263462318,
+      "absolute_mean_log2": -2.484467226775331,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "tied top score"
+      ],
+      "eligible_lift": 4.984824263462318,
+      "correct_opened_leader": 1027,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "1672/fi0": {
+      "legal_readings": 1,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": 4.270641150134594,
+      "absolute_mean_log2": -2.880531338330093,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "tied top score"
+      ],
+      "eligible_lift": 4.270641150134594,
+      "correct_opened_leader": 1027,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "1672/en1": {
+      "legal_readings": 1,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": 4.92210453109042,
+      "absolute_mean_log2": -2.5896142496231853,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient variation",
+      "informative_references": 2,
+      "failed_guards": [
+        "tied top score"
+      ],
+      "eligible_lift": 4.92210453109042,
+      "correct_opened_leader": 1027,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "1672/fi1": {
+      "legal_readings": 1,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": 4.957641693899143,
+      "absolute_mean_log2": -2.9876653973688776,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient variation",
+      "informative_references": 2,
+      "failed_guards": [
+        "tied top score"
+      ],
+      "eligible_lift": 4.957641693899143,
+      "correct_opened_leader": 1027,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "1672/en0-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "1672/fi0-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "1672/en1-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "1672/fi1-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "1672/en0-null0": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "1672/en0-null1": {
+      "legal_readings": 7254,
+      "fivegram_score": -6.687816410077368,
+      "margin_bits": 2.761104097453221,
+      "absolute_lift_bits": 0.20855971657169547,
+      "absolute_mean_log2": -8.549572208601878,
+      "eligible": false,
+      "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      }
+    },
+    "1672/fi0-null0": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "1672/fi0-null1": {
+      "legal_readings": 186694,
+      "fivegram_score": -8.912513054127816,
+      "margin_bits": 3.3947449697798486,
+      "absolute_lift_bits": 1.3528426052224543,
+      "absolute_mean_log2": -9.270912155827018,
+      "eligible": false,
+      "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "absolute mean below floor"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      }
+    },
+    "1672/en1-null0": {
+      "legal_readings": 86931,
+      "fivegram_score": -7.258948412421435,
+      "margin_bits": 2.9299422790920184,
+      "absolute_lift_bits": -0.2533822333898055,
+      "absolute_mean_log2": -8.161426879401935,
+      "eligible": false,
+      "prethreshold_result": "insufficient matched null evidence",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "top score within matched null envelope",
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      }
+    },
+    "1672/en1-null1": {
+      "legal_readings": 7513,
+      "fivegram_score": -6.440400131749364,
+      "margin_bits": 2.9959050262372227,
+      "absolute_lift_bits": -0.06651275165160264,
+      "absolute_mean_log2": -9.145456617826758,
+      "eligible": false,
+      "prethreshold_result": "insufficient matched null evidence",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "top score within matched null envelope",
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      }
+    },
+    "1672/fi1-null0": {
+      "legal_readings": 70499,
+      "fivegram_score": -8.95702801452789,
+      "margin_bits": 3.3628090506247794,
+      "absolute_lift_bits": 0.8956646620933721,
+      "absolute_mean_log2": -8.95702801452789,
+      "eligible": false,
+      "prethreshold_result": "insufficient matched null evidence",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "top score within matched null envelope",
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      }
+    },
+    "1672/fi1-null1": {
+      "legal_readings": 22708,
+      "fivegram_score": -7.584550636882349,
+      "margin_bits": 3.9263572910676023,
+      "absolute_lift_bits": 1.1105016315657252,
+      "absolute_mean_log2": -8.92658142997398,
+      "eligible": false,
+      "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "absolute mean below floor"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      }
+    },
+    "800/en0": {
+      "legal_readings": 1,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": 4.984786332764784,
+      "absolute_mean_log2": -2.6533949800063494,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "tied top score"
+      ],
+      "eligible_lift": 4.984786332764784,
+      "correct_opened_leader": 1027,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "800/fi0": {
+      "legal_readings": 1,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": 5.098941314494758,
+      "absolute_mean_log2": -2.9299475509926056,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient variation",
+      "informative_references": 2,
+      "failed_guards": [
+        "tied top score"
+      ],
+      "eligible_lift": 5.098941314494758,
+      "correct_opened_leader": 1027,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "800/en1": {
+      "legal_readings": 1,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": 5.129097651427484,
+      "absolute_mean_log2": -2.6674535943621263,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient variation",
+      "informative_references": 2,
+      "failed_guards": [
+        "tied top score"
+      ],
+      "eligible_lift": 5.129097651427484,
+      "correct_opened_leader": 1027,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "800/fi1": {
+      "legal_readings": 1,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": 4.6931793476162635,
+      "absolute_mean_log2": -3.253612339765483,
+      "eligible": true,
+      "prethreshold_result": "absolute",
+      "stock_result": "insufficient variation",
+      "informative_references": 2,
+      "failed_guards": [
+        "tied top score"
+      ],
+      "eligible_lift": 4.6931793476162635,
+      "correct_opened_leader": 1027,
+      "kind": "plant",
+      "inherited": {
+        "accepted": true,
+        "reason": "absolute"
+      },
+      "final": {
+        "accepted": true,
+        "reason": "absolute"
+      }
+    },
+    "800/en0-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "800/fi0-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "800/en1-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "800/fi1-shuffle": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "800/en0-null0": {
+      "legal_readings": 41425,
+      "fivegram_score": -8.223655253058501,
+      "margin_bits": 2.9784778406018404,
+      "absolute_lift_bits": 0.8418481961482112,
+      "absolute_mean_log2": -9.103057588008417,
+      "eligible": false,
+      "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 0,
+      "failed_guards": [
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      }
+    },
+    "800/en0-null1": {
+      "legal_readings": 0,
+      "fivegram_score": null,
+      "margin_bits": null,
+      "absolute_lift_bits": null,
+      "absolute_mean_log2": null,
+      "eligible": false,
+      "prethreshold_result": "empty pool",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "empty pool"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "empty pool"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "empty pool"
+      }
+    },
+    "800/fi0-null0": {
+      "legal_readings": 2409,
+      "fivegram_score": -8.051884181600256,
+      "margin_bits": 2.9471203127930146,
+      "absolute_lift_bits": -0.0014920595093812494,
+      "absolute_mean_log2": -9.089115511155931,
+      "eligible": false,
+      "prethreshold_result": "insufficient matched null evidence",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "top score within matched null envelope",
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      }
+    },
+    "800/fi0-null1": {
+      "legal_readings": 33332,
+      "fivegram_score": -8.911269557724756,
+      "margin_bits": 2.364887953820345,
+      "absolute_lift_bits": 0.022220896097540077,
+      "absolute_mean_log2": -10.469916447992016,
+      "eligible": false,
+      "prethreshold_result": "insufficient matched null evidence",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "top score within matched null envelope",
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      }
+    },
+    "800/en1-null0": {
+      "legal_readings": 62946,
+      "fivegram_score": -7.035860849183713,
+      "margin_bits": 3.102632729803414,
+      "absolute_lift_bits": 1.7579252145887905,
+      "absolute_mean_log2": -7.881858108500366,
+      "eligible": false,
+      "prethreshold_result": "insufficient matched null evidence",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "top score within matched null envelope",
+        "absolute mean below floor"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      }
+    },
+    "800/en1-null1": {
+      "legal_readings": 57061,
+      "fivegram_score": -4.251375852165787,
+      "margin_bits": 4.317874188714925,
+      "absolute_lift_bits": -0.07212575855984227,
+      "absolute_mean_log2": -9.303749552211023,
+      "eligible": false,
+      "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      }
+    },
+    "800/fi1-null0": {
+      "legal_readings": 24663,
+      "fivegram_score": -7.226169935890995,
+      "margin_bits": 3.36791104222824,
+      "absolute_lift_bits": 1.376566639125043,
+      "absolute_mean_log2": -8.403117928091799,
+      "eligible": false,
+      "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "absolute mean below floor"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "suffix score below the absolute or matched-shuffle floor"
+      }
+    },
+    "800/fi1-null1": {
+      "legal_readings": 7033,
+      "fivegram_score": -8.494946060070818,
+      "margin_bits": 3.3892292539167226,
+      "absolute_lift_bits": 0.9263007076097942,
+      "absolute_mean_log2": -9.191800794025271,
+      "eligible": false,
+      "prethreshold_result": "insufficient matched null evidence",
+      "stock_result": "insufficient matched null evidence",
+      "informative_references": 1,
+      "failed_guards": [
+        "top score within matched null envelope",
+        "absolute mean below floor",
+        "absolute shuffle lift below inherited 1-bit minimum"
+      ],
+      "eligible_lift": null,
+      "correct_opened_leader": null,
+      "kind": "control",
+      "inherited": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      },
+      "final": {
+        "accepted": false,
+        "reason": "insufficient matched null evidence"
+      }
+    }
+  }
+}
