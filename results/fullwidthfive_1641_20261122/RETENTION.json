@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "path": "generated/fullwidthfive1641/.gitignore",
+      "bytes": 2,
+      "sha256": "cdbcae15105d6b781e620813c79c7e868740d4e9cc53ce6f5fcbbc12387adf4b"
+    },
+    {
+      "path": "generated/fullwidthfive1641/inputs/FI0.json",
+      "bytes": 20408,
+      "sha256": "7ac30f5988e923924e04a1665e0ba5e971f22ef7f0f76d2ed37c4fb084c74cac"
+    },
+    {
+      "path": "generated/fullwidthfive1641/outputs/FI0.json",
+      "bytes": 22839,
+      "sha256": "5882665eabf4b07af286cdb9e7d5a6c9149c62a8023471069f7e20800fd1ee90"
+    }
+  ],
+  "certificates": [
+    {
+      "label": "FI0",
+      "input": {
+        "path": "generated/fullwidthfive1641/inputs/FI0.json",
+        "bytes": 20408,
+        "sha256": "7ac30f5988e923924e04a1665e0ba5e971f22ef7f0f76d2ed37c4fb084c74cac"
+      },
+      "output": {
+        "path": "generated/fullwidthfive1641/outputs/FI0.json",
+        "bytes": 22839,
+        "sha256": "5882665eabf4b07af286cdb9e7d5a6c9149c62a8023471069f7e20800fd1ee90"
+      },
+      "replay": {
+        "exact_bodies": 9,
+        "exact_letters": 1027,
+        "exercised_five_site_rows": 18
+      }
+    }
+  ],
+  "files_removed": 23,
+  "bytes_removed": 151693,
+  "bytes_retained": 43249,
+  "purpose": "Keep only solver-recovered certificates and their exact full crops for replay. Other full crops can be rebuilt from the step 1635 pins. The local ignore marker keeps these outputs out of Git.",
+  "prior_inputs": "The pinned step 1635 files under generated/wf1635 remain in place."
+}

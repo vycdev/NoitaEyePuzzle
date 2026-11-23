@@ -1,3 +1,18 @@
+## Daily summary — November 23, 2026 UTC, step 1641
+
+We gave the solver all 1,027 letters in each practice set and asked it to find the card names and moves.
+One Finnish set yielded a key that reproduced all nine encoded messages and recovered the readable practice text exactly.
+The other three sets still reached the fifteen-minute limit, even with every letter supplied.
+All four shuffled sets were ruled out for their supplied text.
+The next test should check whether following the same card across several moves helps the solver find a key faster.
+
+## Step 1641 · FULLWIDTHFIVE
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1641-W5-FULL-EXACT | Enter complete practice text as a prefix and compare the legal keys with physical enumeration for each five-site cycle shape. Replay the saved Finnish prefix independently. | PASS for exactness. Four tiny cases matched over 10,920 candidate keys, and all 795 six-site letter-row combinations were rejected. The saved Finnish key replayed 9/9 cropped bodies and all 960 letters. |
+| 1641-W5-1027 | Test 29 cards with fixed floor readers, all 1,027 letters supplied and every reset name and move row hidden. Use 900 seconds per plant and matched shuffle. | NOTHING at this budget for the 3 previously capped plants. FI0 alone recovered a key in 135.743 seconds, with 1,027/1,027 letters and 9/9 exact bodies. The attempted panel returned 1/4 plants, 4/4 completed shuffle rejections, zero compatible shuffles and three plant caps. The intermediate cut stayed unopened. Zero owner-gate credit. [Report](FULLWIDTHFIVE_20261122.md) |
+
 ## Daily summary — November 22, 2026 UTC, step 1635
 
 We tested whether the solver could recover practice endings when each letter could rearrange up to five cards.
@@ -14,6 +29,18 @@ The next test should give the solver all the practice letters while keeping the 
 | 1635-W5-960 | Use 29 cards, supplied floor readers, 960 supplied letters, hidden glyph names and legal move width five. Run four plants at 900 seconds per prefix and 300 per ending and run four exact-crop shuffles at the same ending budget. | UNCLEAR for broader recovery. The powered pilot was 1/2 and the full panel was 1/4. FI0 recovered readable Finnish at 1,026/1,027 with one certified residual, nine exact re-encryptions and 18 exercised five-site rows. All four shuffles capped with zero legal endings, zero completed silence and zero readable selections. The 899-letter comparison was unwarranted. Opened practice earns zero gate credit. [Report](WIDTHFIVE960_20261122.md) |
 
 <!-- End step 1635 ledger rows -->
+
+<!-- Folded step1640_IDEAS_ROWS.md -->
+## Step 1640 · EARLYCOPYLETTERS
+
+The guarded terminal rule preserved every legal key and text in the tiny decks, and removing a false copy guard restored all three edited fixtures. Installing the terminal clauses at the start gave zero reads in both 120-second practice pairs, so the confirmation and shuffles stayed unopened.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1640-W4-GUARDED-TERMINALS | Transporting observed glyph pairs to terminal emissions supplies exact guarded equalities and inequalities. Retraction should disable conclusions that lose all support. | Both timings matched 57 legal keys and 32 legal texts across 15 tiny cases and 6,740 enumerator tests. All three relation directions and all three same-key false-copy retractions passed. | EXACT conditional rule. |
+| 1640-W4-899-PILOT | Adding the guarded terminal clauses before search can produce an earlier qualifying read when both arms use identical copy ties. | Two 29-card practice pairs at 899 supplied and 902 tie-implied letters. Early and baseline each gave 0/2 qualifying, with zero legal readings and four unresolved arms. Four shuffles per arm and two confirmation plants per arm were gated off. | STOP at pilot rule. UNCLEAR for recovery. |
+
+[Report](EARLYCOPYLETTERS_20261122.md)
 
 <!-- Folded step1639_IDEAS_ROWS.md -->
 ## Step 1639

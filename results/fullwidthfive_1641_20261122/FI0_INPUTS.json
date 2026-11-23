@@ -1,0 +1,63 @@
+{
+  "utc": "2026-11-22T23:14:25.690093+00:00",
+  "awake_seconds": 144.69,
+  "remaining_awake_seconds": 10655.31,
+  "status": "PASS",
+  "old_inputs": {
+    "plant": {
+      "path": "generated/wf1635/packets/FI0.json",
+      "bytes": 20561,
+      "sha256": "3a2474aec0febd6352d442a850adc28a0a9cc1f0e19d7d1d622afa8d5cb39c00"
+    },
+    "crop": {
+      "path": "generated/wf1635/packets/FI0-prefix.json",
+      "bytes": 19109,
+      "sha256": "46a9068faf24ff6c2c17b5e176c633e026981bd63ad2832df8dc21ac9e32d4e0"
+    },
+    "control": {
+      "path": "generated/wf1635/packets/FI0-shuffle.json",
+      "bytes": 20561,
+      "sha256": "53869a5e78b0f2353ac0ccb32a9b410ba201b42b5b59f68ee936852fd9cdfc75"
+    },
+    "answer": {
+      "path": "generated/wf1635/answers/FI0.json",
+      "bytes": 18187,
+      "sha256": "eb8f10ee08ca1aa101acba87084efcf5134845be52cfb3db448b1b6f5438023e"
+    }
+  },
+  "worker_inputs": {
+    "FI0": {
+      "path": "generated/fullwidthfive1641/inputs/FI0.json",
+      "bytes": 20408,
+      "sha256": "7ac30f5988e923924e04a1665e0ba5e971f22ef7f0f76d2ed37c4fb084c74cac"
+    },
+    "FI0-shuffle": {
+      "path": "generated/fullwidthfive1641/inputs/FI0-shuffle.json",
+      "bytes": 20408,
+      "sha256": "24dcaaaf0bb3322c3b16d08efe8ba63c26438327ee0f6f763e3fbc8c63c919c2"
+    }
+  },
+  "exact_old_crop": true,
+  "suffix_multisets_matched": 9,
+  "changed_suffix_positions": [
+    6,
+    7,
+    6,
+    6,
+    8,
+    8,
+    7,
+    5,
+    6
+  ],
+  "saved_prefix_replay": {
+    "certificate": {
+      "path": "generated/wf1635/outputs/FI0-prefix.json",
+      "bytes": 22055,
+      "sha256": "590c27f0a367866b5a9412cd0514502dce60d5a41f33043634453b0d1de1615a"
+    },
+    "exact_bodies": 9,
+    "exact_letters": 960,
+    "exercised_five_site_rows": 18
+  }
+}
