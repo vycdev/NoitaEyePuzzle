@@ -1,3 +1,24 @@
+## Daily summary — November 23, 2026 UTC, step 1647
+
+We started each letter's card move with a lower limit and raised it when the solver showed that some limits had to change.
+The method agreed with an exhaustive check on eight small practice puzzles.
+One Finnish practice set reproduced readable text using all the letters we supplied, and its key reproduced all nine encoded messages.
+The other three practice sets reached their time limits, while all four shuffled sets were ruled out for the supplied text.
+The next test should give the solver a more direct way to choose which card positions move.
+
+## Step 1647 · WIDTHESCALATE29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1647-W5-CAP-PARITY | Guard caps of three and four displaced sites in the stock width-five formula. Compare projected keys with physical enumeration at every cap vector, then compare the final width-five answer with stock. | PASS for exactness. Eight tiny puzzles, 198 cap vectors and 47,910 literal candidates. Both incompatible cases were ruled out at full width. The opened roots used 25–27 five-site rows each. |
+| 1647-W5-CAP-RECOVERY | Widen only rows named in failed assumptions to seek extra certified keys at 1,027 supplied letters. Require FI0 under twice its stock time and full-width shuffle checks. | NOTHING for improvement at this budget. FI0 replayed all 9 bodies in 185.601 s against 135.743 s stock. EN0, EN1 and FI1 capped at 900 s each. All four shuffles were ruled out in 45.682–48.731 s. No new 960-letter run or owner-gate credit. |
+
+| Date | Step | Solver | Deck and move width | Known letters | Roots read | Inclusive awake budget |
+| --- | ---: | --- | --- | ---: | ---: | --- |
+| 2026-11-23 UTC | 1647 | Core-guided per-row caps on stock 1641 | 29 cards, width five | 1,027/1,027 | 1/4 | 271.486 s FI0, 900 s other plants and shuffles |
+
+[Report](WIDTHESCALATE29_20261123.md) · [Panel](../results/widthescalate29_1647_20261123/STAGE3.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1641
 
 We gave the solver all 1,027 letters in each practice set and asked it to find the card names and moves.
@@ -12,6 +33,30 @@ The next test should check whether following the same card across several moves 
 | --- | --- | --- |
 | 1641-W5-FULL-EXACT | Enter complete practice text as a prefix and compare the legal keys with physical enumeration for each five-site cycle shape. Replay the saved Finnish prefix independently. | PASS for exactness. Four tiny cases matched over 10,920 candidate keys, and all 795 six-site letter-row combinations were rejected. The saved Finnish key replayed 9/9 cropped bodies and all 960 letters. |
 | 1641-W5-1027 | Test 29 cards with fixed floor readers, all 1,027 letters supplied and every reset name and move row hidden. Use 900 seconds per plant and matched shuffle. | NOTHING at this budget for the 3 previously capped plants. FI0 alone recovered a key in 135.743 seconds, with 1,027/1,027 letters and 9/9 exact bodies. The attempted panel returned 1/4 plants, 4/4 completed shuffle rejections, zero compatible shuffles and three plant caps. The intermediate cut stayed unopened. Zero owner-gate credit. [Report](FULLWIDTHFIVE_20261122.md) |
+
+<!-- Folded step1646_IDEAS_ROWS.md -->
+## Step 1646 · SHAREDRETURNROW83
+
+Requiring two uses of a letter to share one physical card move forced a wider move in an eight-card example, and removing that tie restored feasibility. The same test found no width-four contradiction in the fresh English and Finnish pilot, so confirmation and the public test stayed closed.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1646-SHARED-ROW | A shared physical permutation across guarded edges can require more moved sites than separate width-four permutations. | 576 literal deck comparisons agreed, including 562 feasible and 14 infeasible. The strict two-use example gave feasible independent width four and shared uncapped, a 104-step shared width-four refutation, and a feasible target-tie retraction. All 771 tiny width-four rows allow at most two of its three required reader returns. | EXACT conditional constraint in a toy bundle. |
+| 1646-SHARED-ROW-POWER | Small guarded return bundles expose shared width-four contradictions on fresh unrestricted plants while width-four and shuffled controls survive. | 0/4 unrestricted and 0/4 shuffle contradictions per language. All 35 selected bundles were feasible in every comparison arm. There were 16/16 plant replays, 8/8 matched shuffles, five packets without a bundle, and zero caps. | NOTHING on this pilot. Coverage and separation closed the later stages. |
+
+[Report](SHAREDRETURNROW83_20261123.md) · [Pilot](../results/sharedreturnrow83_1646_20261123/PILOT.json)
+
+<!-- Folded step1645_IDEAS_ROWS.md -->
+## Step 1645 · STAGEDMESSAGES31
+
+The eager worker recovered all 1,027 Finnish practice letters from 899 supplied letters and replayed all nine messages exactly. Starting with the three longest crops reduced the formula size by 58.4%, but the worker reached its cap before proposing a key, so the 31-card test and shuffle stayed closed.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1645-WHOLE-CROP-EXACT | A crop that rejects a candidate can be added to the same legal physical-route SAT instance. | Complete projected sets matched eager and literal enumeration across four small packets and 36,984 keys. The fourth crop rejected a wrong key sharing its opening and preserved the supplied key. An independent check verified a separate incompatible crop. | Exact staged reformulation on the finite controls. |
+| 1645-W4-899-PAIR | Starting with the three longest crops should recover the opened FI1 prefix at least 25% faster and preserve a legal C1 reading. | Eager verified in 215.413 s and selected 1,027/1,027 letters, 9/9 exact with zero residuals. Staged started with 2,828,205 versus 6,801,543 clauses and capped at 300 s with zero candidates and zero added crops. | STOP at 29 cards. The staged cap is unresolved. Zero 31-card or shuffle dispatches and zero recovery-gate credit. |
+
+[Report](STAGEDMESSAGES31_20261123.md)
 
 <!-- Folded step1644_IDEAS_ROWS.md -->
 ## Step 1644 · RETURNPHASE83
