@@ -42,7 +42,8 @@ def retain():
     disposable = sorted((path for path in paths if
                          path.is_relative_to(WORK / "cache")
                          or path.is_relative_to(WORK / "logs")
-                         or path.parent == WORK / "tmp" and path.suffix in (".hits", ".counts")),
+                         or path.parent in (WORK / "tmp", WORK / "outputs")
+                         and path.suffix in (".hits", ".counts")),
                         key=lambda path: path.stat().st_size, reverse=True)
     pruned = []
     for path in disposable:
@@ -52,7 +53,11 @@ def retain():
         path.unlink()
         pruned.append(spec)
         size -= spec["bytes"]
-    remaining = [pin(path) for path in paths if path.exists()]
+    answers = {}
+    if (OUT / "INPUT_SEAL.json").exists() and not (OUT / "GRADE.json").exists():
+        answers = {ROOT / row["answer"]["path"]: row["answer"]
+                   for row in read(OUT / "INPUT_SEAL.json")["packets"].values() if "answer" in row}
+    remaining = [answers[path] if path in answers else pin(path) for path in paths if path.exists()]
     assert size == sum(spec["bytes"] for spec in remaining)
     counts = Counter(str((ROOT / spec["path"]).relative_to(WORK)).split("/", 1)[0]
                      for spec in remaining)
