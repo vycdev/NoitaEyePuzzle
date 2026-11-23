@@ -1,0 +1,223 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-23T12:59:16.064749+00:00",
+  "awake": 961669.24554175,
+  "elapsed_awake_seconds": 3714.048740500002,
+  "remaining_awake_seconds": 8885.951259499998,
+  "run": {
+    "status": "PASS",
+    "utc": "2026-11-23T12:59:16.063064+00:00",
+    "awake": 961669.243847166,
+    "elapsed_awake_seconds": 3714.0470459159696,
+    "remaining_awake_seconds": 8885.95295408403,
+    "script": "sf1692_worker.py",
+    "mode": "check",
+    "started_utc": "2026-11-23T12:59:10.283503+00:00",
+    "start_awake": 961663.464316875,
+    "stop_awake": 961753.464316875,
+    "candidate_awake": null,
+    "worker_awake_seconds": 5.777585958014242,
+    "allocated_seconds": 90.0,
+    "full_allocation": true,
+    "cpu_seconds": 5.295771,
+    "peak_rss_bytes": 97206272,
+    "disk_free_bytes": 169164800000,
+    "reaped": true,
+    "exit_code": 0,
+    "snapshot": {
+      "path": "generated/sealfi31_1692/pin-tiny.json",
+      "bytes": 3475,
+      "sha256": "c0f98ccc8dd0b58497acaa70f46e342619771d8b63113476421b77659e6402d2"
+    },
+    "log": {
+      "path": "generated/sealfi31_1692/pin-tiny.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "tests": {
+    "status": "PASS",
+    "cases": {
+      "unused": {
+        "literal_candidates": 13824,
+        "pinned_keys": 2,
+        "all_released_keys": 1152,
+        "checked_cores": []
+      },
+      "forced_pin_release": {
+        "literal_candidates": 6,
+        "pinned_keys": 0,
+        "all_released_keys": 1,
+        "checked_cores": [
+          {
+            "core_cut_rows": [],
+            "core_pins": [
+              0
+            ],
+            "pins_dropped": [
+              0
+            ],
+            "cutoffs_before": [
+              2,
+              2
+            ],
+            "cutoffs_after": [
+              2,
+              2
+            ]
+          }
+        ]
+      },
+      "hidden": {
+        "literal_candidates": 1824,
+        "pinned_keys": 0,
+        "all_released_keys": 43,
+        "checked_cores": [
+          {
+            "core_cut_rows": [],
+            "core_pins": [
+              1
+            ],
+            "pins_dropped": [
+              1
+            ],
+            "cutoffs_before": [
+              2,
+              2
+            ],
+            "cutoffs_after": [
+              2,
+              2
+            ]
+          },
+          {
+            "core_cut_rows": [],
+            "core_pins": [
+              0
+            ],
+            "pins_dropped": [
+              0
+            ],
+            "cutoffs_before": [
+              2,
+              2
+            ],
+            "cutoffs_after": [
+              2,
+              2
+            ]
+          },
+          {
+            "core_cut_rows": [
+              0
+            ],
+            "core_pins": [],
+            "pins_dropped": [],
+            "cutoffs_before": [
+              2,
+              2
+            ],
+            "cutoffs_after": [
+              8,
+              2
+            ]
+          },
+          {
+            "core_cut_rows": [
+              0
+            ],
+            "core_pins": [],
+            "pins_dropped": [],
+            "cutoffs_before": [
+              8,
+              2
+            ],
+            "cutoffs_after": [
+              32,
+              2
+            ]
+          },
+          {
+            "core_cut_rows": [
+              0
+            ],
+            "core_pins": [],
+            "pins_dropped": [],
+            "cutoffs_before": [
+              32,
+              2
+            ],
+            "cutoffs_after": [
+              128,
+              2
+            ]
+          }
+        ]
+      },
+      "shuffle_empty": {
+        "literal_candidates": 36,
+        "pinned_keys": 0,
+        "all_released_keys": 0,
+        "checked_cores": [
+          {
+            "core_cut_rows": [],
+            "core_pins": [],
+            "pins_dropped": [],
+            "cutoffs_before": [
+              2
+            ],
+            "cutoffs_after": [
+              2
+            ]
+          }
+        ]
+      },
+      "shuffle_nonempty": {
+        "literal_candidates": 1296,
+        "pinned_keys": 0,
+        "all_released_keys": 72,
+        "checked_cores": [
+          {
+            "core_cut_rows": [],
+            "core_pins": [
+              0
+            ],
+            "pins_dropped": [
+              0
+            ],
+            "cutoffs_before": [
+              2,
+              2,
+              2
+            ],
+            "cutoffs_after": [
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "core_cut_rows": [
+              0
+            ],
+            "core_pins": [],
+            "pins_dropped": [],
+            "cutoffs_before": [
+              2,
+              2,
+              2
+            ],
+            "cutoffs_after": [
+              8,
+              2,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    "duplicate_keys": 0,
+    "mixed_core_defers_widening": true,
+    "frequency_tie_order": "ascending row"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "status": "FROZEN",
+  "utc": "2026-11-23T12:59:16.068232+00:00",
+  "awake": 961669.249024708,
+  "elapsed_awake_seconds": 3714.0522234580712,
+  "remaining_awake_seconds": 8885.947776541929,
+  "k": [
+    4,
+    8
+  ],
+  "model": {
+    "cards": 31,
+    "width": 4,
+    "supplied_letters": 899,
+    "readers": "floor(31*x/27) for x=0..26"
+  },
+  "pinning": "Count supplied letters only. Sort by decreasing frequency then ascending row. Assume one rank-1 gate per selected row in addition to the 1689 cut gate. Place pin assumptions first. If a failed core contains pins, drop just those pins. If it contains only cuts, apply 1689 widening. Add k to the 109 round ceiling.",
+  "rank_tables": "Unchanged 1687 smoother tables. Use the pinned retained table and measured smoother time for old English. For fresh English share one table with its shuffle and charge the full smoother debit to each arm.",
+  "round_limit_by_k": {
+    "4": 113,
+    "8": 117
+  },
+  "budget_for_pass": 600,
+  "budget_old_english_seconds": 1095.225985291996,
+  "budget_fresh_english_and_shuffle_seconds": 600,
+  "comparison": "The older packet arms can continue until the exact 1689 comparison time. The 600-second success threshold still applies to every case.",
+  "selection": "Maximize the number of plants reaching acceptance within 600 s and freeing at most 12 used rows. Then maximize accepted plants, minimize the sum of charged awake seconds rounded down to whole seconds and prefer smaller k on ties.",
+  "null_rule": "Any full legal shuffle replay is a false accept. An exhausted or full-time-capped shuffle without a key clears this pilot. Memory or worker errors remain unresolved.",
+  "schedule": [
+    "old k4",
+    "fresh k4",
+    "old k8",
+    "fresh k8",
+    "fresh matched shuffle at chosen k"
+  ],
+  "generator": {
+    "books": {
+      "en": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/fg1605/sources/75438/body.txt",
+        "bytes": 52472,
+        "sha256": "01cde08b1d34d7948c52156ab07af37ff1d4096c386cd292ff37996fc40bf9dd"
+      },
+      "fi": {
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "bytes": 691477,
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      }
+    },
+    "detector": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/fg1605/cache/tk1310_detect.dylib",
+      "bytes": 33552,
+      "sha256": "806d6a3fdf076856288f55e45f76adbf9b7bdcd50c4186fb6a0baa919cfd4306"
+    },
+    "geometry_and_recipe": [
+      {
+        "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+        "bytes": 252692,
+        "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+      },
+      {
+        "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+        "bytes": 244220,
+        "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+      },
+      {
+        "path": "results/tiecore_1310_20261111/EYE_S3.json",
+        "bytes": 172752,
+        "sha256": "bb5d046837bacd995cdfa5ec603043bfe700292a63093807757d5fd7dd7f6de4"
+      },
+      {
+        "path": "results/freemove29_1577_20261122/STAGE0.json",
+        "bytes": 14353,
+        "sha256": "2f17c9cc74efec07fde050ea97bbcd682733082afff94b1df0bb75e10f1fe241"
+      },
+      {
+        "path": "scripts/cb1654_generate.py",
+        "bytes": 4781,
+        "sha256": "02c86e6ddfa7acba314660f018790579264b2d993fbd2b3fc5556040cc04a0b6"
+      },
+      {
+        "path": "scripts/cb1654_follow.py",
+        "bytes": 4144,
+        "sha256": "68caf99523432a70523a4e65a0a5a983d5fc28eaebc9adba10a7adf86b8e9ba7"
+      },
+      {
+        "path": "scripts/ls1649_run.py",
+        "bytes": 17009,
+        "sha256": "1e13aae2b29885a6f856172212a6428fe6d66627e5b249a0d5973548bc090c79"
+      },
+      {
+        "path": "scripts/gp1581_pack.py",
+        "bytes": 16604,
+        "sha256": "14e686310077eaa850aab6f334e321ec76e9514714113984373ab71820297f24"
+      },
+      {
+        "path": "scripts/gp1581_runtime.py",
+        "bytes": 3137,
+        "sha256": "1a0120bb91268a15e1eab336c24693cd10a6f56b8b437b90e4598f89253b7d15"
+      },
+      {
+        "path": "scripts/fm1577_common.py",
+        "bytes": 5403,
+        "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+      },
+      {
+        "path": "scripts/cr1413_prepare.py",
+        "bytes": 13158,
+        "sha256": "cecc8091a48a5a435fad4f6228030e0bf5c5209155a8bc984d1fe2ec1d807ba0"
+      },
+      {
+        "path": "scripts/cr1413_common.py",
+        "bytes": 9674,
+        "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+      },
+      {
+        "path": "scripts/eg1279_common.py",
+        "bytes": 4689,
+        "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+      },
+      {
+        "path": "scripts/eg1279_priors.py",
+        "bytes": 8762,
+        "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+      },
+      {
+        "path": "scripts/eg1279_generator.py",
+        "bytes": 6093,
+        "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+      },
+      {
+        "path": "scripts/cf1583_worker.py",
+        "bytes": 6810,
+        "sha256": "c3e0d1e91b40cbb8a83a192afbbabb1f7fa5e45152eeb9969005e1590a4b0f42"
+      },
+      {
+        "path": "scripts/lf1458_family.py",
+        "bytes": 4204,
+        "sha256": "7b6484527978a60854e125661cf53a11c1a314de1b0648d822b0d13b77951826"
+      }
+    ],
+    "source_protocols": [
+      {
+        "path": "results/lengthstaged31_1649_20261123/FREEZE.json",
+        "bytes": 23072,
+        "sha256": "af49fe98e00eeeda3241f04504a011e4c96b443903265c5b0a1d3a201f429aea"
+      },
+      {
+        "path": "results/cubefinish31_1654_20261123/FI_FREEZE.json",
+        "bytes": 3624,
+        "sha256": "fdef828ffeedc0bc1ca54bf721d814eee5efb5a11be22a2e8ed9bfb1b443f38e"
+      }
+    ]
+  },
+  "generation_cases": {
+    "W4-31-EN1692dev-floor": {
+      "language": "en",
+      "master_seed_hex": "dfd5e7892fcaf5dab76ec2bd8c25c2858b7c92c7bd76d98b5d948f2d300c4e50"
+    }
+  },
+  "implementation": [
+    {
+      "path": "scripts/sf1692_run.py",
+      "bytes": 13733,
+      "sha256": "30cd34c3dadd65a0ef789c57708ede84b42527b4a583bb651741093f94970d16"
+    },
+    {
+      "path": "scripts/sf1692_follow.py",
+      "bytes": 13284,
+      "sha256": "1c6f658c6dfa0b075792c80c1bf38aa4539f2496baf026eb6bcb5d5dadcc5f1c"
+    },
+    {
+      "path": "scripts/sf1692_generate.py",
+      "bytes": 5909,
+      "sha256": "ef9df64eecf0e40bb2a4b2881e3f9c564ec69c9a95fa885e24e70f545f565437"
+    },
+    {
+      "path": "scripts/sf1692_worker.py",
+      "bytes": 1269,
+      "sha256": "59b29b3cc44f3a97f34b0e2704709c997123d7217c3d9aba46ef1ab1841d9012"
+    },
+    {
+      "path": "scripts/sf1692_pins.py",
+      "bytes": 5062,
+      "sha256": "a93446419b4a285344845f07490b0613dc728b3d7f248b0ad6e4a366442fce05"
+    },
+    {
+      "path": "scripts/sf1692_checks.py",
+      "bytes": 6022,
+      "sha256": "4a5bcee67372f91bf9e3f06125ea5c9ba0b121c76c96e8f4527dfedc498a395f"
+    }
+  ]
+}
