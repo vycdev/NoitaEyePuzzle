@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-23T07:33:25.772022+00:00",
+  "adapter": {
+    "path": "scripts/lf1672_grade.py",
+    "bytes": 1720,
+    "sha256": "fbb92d38f4143c1769cb46c52e0df585c62f29be8ae077e7a50dc76d7ee7047d"
+  },
+  "source_grader": {
+    "path": "scripts/lf1672_panel.py",
+    "bytes": 19967,
+    "sha256": "0a4bb193ebc8eeb23a710173a4c311b4f83d2238574d8cc47800a7393f536d36"
+  },
+  "output_seal": {
+    "path": "results/lift840_1672_20261123/OUTPUT_SEAL.json",
+    "bytes": 262,
+    "sha256": "d7d8110bbbbb6f589cb59f16e3ada3c5d062b20c76e12ad06449cd0c72d7dcbf"
+  },
+  "restored_fields": [
+    "request",
+    "run"
+  ],
+  "enriched_raw_pools": 4,
+  "reason": "The controller attaches request and worker receipts after reading the raw pool file. Restore these sealed fields before comparing the raw pool summary to the sealed decision.",
+  "grade": {
+    "path": "results/lift840_1672_20261123/GRADE.json",
+    "bytes": 8280,
+    "sha256": "a10214739b253bd1894892ade768e4bb17870acc143dd8c1b5227819e53d70e3"
+  }
+}
