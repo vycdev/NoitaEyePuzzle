@@ -1,0 +1,753 @@
+{
+  "utc": "2026-11-23T08:49:59.372952+00:00",
+  "cuts": [
+    74,
+    78,
+    89,
+    77,
+    103,
+    93,
+    90,
+    90,
+    86
+  ],
+  "results": {
+    "en0": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 172.54883433307987,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 780,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800b_1678/tmp/probe780-en0-prefix-input.json",
+          "bytes": 15605,
+          "sha256": "cc2593b03dad8b4950e3842c2c6a23092e9346a9d3264a49b04f3b0b0fbea499"
+        },
+        "key": {
+          "path": "generated/rung800b_1678/keys/probe780-en0-recovered-prefix.json",
+          "bytes": 15769,
+          "sha256": "0a76dbc6a4e3f81af609f75b2219116b64e6f7afd346c20c82a9bf822786d031"
+        },
+        "run": {
+          "label": "probe780-en0-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T08:39:07.437943+00:00",
+          "free_disk_bytes": 172441600000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 173.19255766598508,
+          "cpu_seconds": 161.73557699999998
+        },
+        "cnf": {
+          "variables": 220776,
+          "clauses": 6685872,
+          "literals": 19657120
+        },
+        "sat": {
+          "restarts": 4304,
+          "conflicts": 38458,
+          "decisions": 212159,
+          "propagations": 142343499
+        }
+      },
+      "raw": {
+        "path": "generated/rung800b_1678/tmp/probe780-en0-query-pool-output.json",
+        "bytes": 32871,
+        "sha256": "b4712fb17fdecc562865f23ca139f7cc49acb4708ef9ffeebb50f1de3ea6dae3"
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 9,
+        "streams": [
+          {
+            "path": "generated/rung800b_1678/tmp/probe780-en0-query-pool-output.hits",
+            "bytes": 367,
+            "sha256": "1a2a96e02a8873b507a33f4724d9d7b57e4f5dfddd949d56d729cfd6bf377359"
+          },
+          {
+            "path": "generated/rung800b_1678/tmp/probe780-en0-query-pool-output.counts",
+            "bytes": 271,
+            "sha256": "35dc0c45e74ade418fb383f705b6d1f314bd12f2172ccb1ce3bcb057364733cd"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800b_1678/tmp/probe780-en0-query-pool-input.json",
+          "bytes": 45237,
+          "sha256": "b7fcecf5893037dc2398648e7dbbf2eb151a194e4448edeb760a4addb4cd817b"
+        },
+        "run": {
+          "label": "probe780-en0-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:42:01.071182+00:00",
+          "free_disk_bytes": 172441600000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 8.41307379200589,
+          "cpu_seconds": 7.723046000000011
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": true,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 664420,
+          "distinct_texts": 1
+        },
+        "stock": {
+          "candidates": 1,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": -2.6083619863173486,
+          "eligible": {
+            "score": -2.6083619863173486,
+            "lift": 5.168026122081985,
+            "bodies": [
+              {
+                "body": 5,
+                "letters": 33,
+                "score": -2.6083619863173486,
+                "shuffle_q95": -7.776388108399334,
+                "lift": 5.168026122081985
+              }
+            ]
+          }
+        }
+      },
+      "metrics": {
+        "legal_readings": 1,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": 5.168026122081985,
+        "absolute_mean_log2": -2.6083619863173486
+      },
+      "weak_body": 5,
+      "suffix_scores": [
+        -2.1586695291367746,
+        -2.0357263394829483,
+        -1.727024602112386,
+        -2.346070511874441,
+        -2.608361986317348,
+        -1.5332313773172,
+        -2.60436966868769,
+        -1.4847202724783435,
+        -2.2208092191410818
+      ],
+      "packet": {
+        "path": "generated/rung800b_1678/packets/probe780-en0.json",
+        "bytes": 20948,
+        "sha256": "6f47662a2418fe2724378d78251d805272a141a8c7e1fec7b533046e0688f75e"
+      },
+      "reason": "absolute",
+      "decisions": {
+        "selection": {
+          "path": "generated/rung800b_1678/keys/probe780-en0-selection.json",
+          "bytes": 18154,
+          "sha256": "c5f0fefa66b15665ba59b170355ff21972ac381858d7fef6537ef7a64cd94ae9"
+        },
+        "reason": "absolute",
+        "reading_sha256": "8aec9597e273037a29691b8934e88dab1b3e9c803dfbd919e69212d18885814d"
+      },
+      "prefix_rows": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          9,
+          16,
+          25
+        ],
+        "used_rows_differing": [],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "selected": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "8aec9597e273037a29691b8934e88dab1b3e9c803dfbd919e69212d18885814d"
+      },
+      "leader": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "8aec9597e273037a29691b8934e88dab1b3e9c803dfbd919e69212d18885814d"
+      }
+    },
+    "fi0": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 44.391872167005204,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 780,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800b_1678/tmp/probe780-fi0-prefix-input.json",
+          "bytes": 15609,
+          "sha256": "2f634d9bb74019a2833d5b2b7c50fc4e660c8a4eda65173e74ef529b650d8f7b"
+        },
+        "key": {
+          "path": "generated/rung800b_1678/keys/probe780-fi0-recovered-prefix.json",
+          "bytes": 15783,
+          "sha256": "f0a560f7428315ba2fa278a48ca38c41dddb2b24a453cebddd70ebea55f883de"
+        },
+        "run": {
+          "label": "probe780-fi0-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T08:42:09.605085+00:00",
+          "free_disk_bytes": 172441600000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 44.93275787506718,
+          "cpu_seconds": 41.45791300000002
+        },
+        "cnf": {
+          "variables": 223247,
+          "clauses": 6708311,
+          "literals": 19711572
+        },
+        "sat": {
+          "restarts": 139,
+          "conflicts": 2603,
+          "decisions": 42279,
+          "propagations": 8308697
+        }
+      },
+      "raw": {
+        "path": "generated/rung800b_1678/tmp/probe780-fi0-query-pool-output.json",
+        "bytes": 32911,
+        "sha256": "d3953a783d8e38e7aef2a54300ca62c544b5fe85d458dc3686e78e44c1fbc127"
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 9,
+        "streams": [
+          {
+            "path": "generated/rung800b_1678/tmp/probe780-fi0-query-pool-output.hits",
+            "bytes": 351,
+            "sha256": "ad50429dd473d1b3a8f80c97db9c919faae2c37cec32d35cfc9a72c47b827dc2"
+          },
+          {
+            "path": "generated/rung800b_1678/tmp/probe780-fi0-query-pool-output.counts",
+            "bytes": 296,
+            "sha256": "ed80efc9381b6c463faf7f4c16ac2ce10ca8a2b06f78ab3f1eae6e8519330bf0"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800b_1678/tmp/probe780-fi0-query-pool-input.json",
+          "bytes": 45263,
+          "sha256": "677e11ce4e61c9ea53ce950dceee8df30912417526d5f83dd8934a09e2443eef"
+        },
+        "run": {
+          "label": "probe780-fi0-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:42:54.959281+00:00",
+          "free_disk_bytes": 172441600000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 14.670148291974328,
+          "cpu_seconds": 13.53087899999997
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": true,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 1771785,
+          "distinct_texts": 1
+        },
+        "stock": {
+          "candidates": 1,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": -2.8697789607634188,
+          "eligible": {
+            "score": -2.8697789607634188,
+            "lift": 5.004380638692947,
+            "bodies": [
+              {
+                "body": 5,
+                "letters": 33,
+                "score": -2.8697789607634188,
+                "shuffle_q95": -7.874159599456365,
+                "lift": 5.004380638692947
+              }
+            ]
+          }
+        }
+      },
+      "metrics": {
+        "legal_readings": 1,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": 5.004380638692947,
+        "absolute_mean_log2": -2.8697789607634188
+      },
+      "weak_body": 5,
+      "suffix_scores": [
+        -2.0839737273721863,
+        -1.9052687635721324,
+        -2.115638161368257,
+        -2.253570952097313,
+        -2.8697789607634183,
+        -1.760216439587314,
+        -1.7600992691616992,
+        -1.716196418850112,
+        -2.467437742670835
+      ],
+      "packet": {
+        "path": "generated/rung800b_1678/packets/probe780-fi0.json",
+        "bytes": 20957,
+        "sha256": "cf66e936f777d071f7f2757d235bd0e3aec95252b80d3ea4f0d35dc87f958077"
+      },
+      "reason": "absolute",
+      "decisions": {
+        "selection": {
+          "path": "generated/rung800b_1678/keys/probe780-fi0-selection.json",
+          "bytes": 18168,
+          "sha256": "c3868d7dddaade926595d2c6181e06560e41de7e71bccb5cc92e239a4f888ee7"
+        },
+        "reason": "absolute",
+        "reading_sha256": "0b80f006a895872818080576932422e84e610a46a269e2253c2d66a265fa80fe"
+      },
+      "prefix_rows": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "used_rows_differing": [],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "selected": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "0b80f006a895872818080576932422e84e610a46a269e2253c2d66a265fa80fe"
+      },
+      "leader": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "0b80f006a895872818080576932422e84e610a46a269e2253c2d66a265fa80fe"
+      }
+    },
+    "en1": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 279.9394550829893,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 780,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800b_1678/tmp/probe780-en1-prefix-input.json",
+          "bytes": 15611,
+          "sha256": "b2e1bfe325874ff27ddaac2a32a3387b14aefcada921f5d27c90cf3b42c76481"
+        },
+        "key": {
+          "path": "generated/rung800b_1678/keys/probe780-en1-recovered-prefix.json",
+          "bytes": 15787,
+          "sha256": "d0ef9e3c8561cf9837aed4a992458db831f657aa93b3df2acfc0197bd97c8faf"
+        },
+        "run": {
+          "label": "probe780-en1-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T08:43:09.750764+00:00",
+          "free_disk_bytes": 172441600000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 280.4379108750727,
+          "cpu_seconds": 262.823802
+        },
+        "cnf": {
+          "variables": 220035,
+          "clauses": 6695584,
+          "literals": 19684628
+        },
+        "sat": {
+          "restarts": 8600,
+          "conflicts": 89311,
+          "decisions": 385203,
+          "propagations": 336005910
+        }
+      },
+      "raw": {
+        "path": "generated/rung800b_1678/tmp/probe780-en1-query-pool-output.json",
+        "bytes": 32889,
+        "sha256": "f829631a32f574d9de302694da7f720497fefa950a3fe946bf25854244e3ff0c"
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 9,
+        "streams": [
+          {
+            "path": "generated/rung800b_1678/tmp/probe780-en1-query-pool-output.hits",
+            "bytes": 310,
+            "sha256": "9a3e42a7ae55b63102ec62901017665d665c999f496bb38728955ad005ddb8d2"
+          },
+          {
+            "path": "generated/rung800b_1678/tmp/probe780-en1-query-pool-output.counts",
+            "bytes": 271,
+            "sha256": "72adefb459105e4bc8e8048e38d4d3eb3c206b5e5b3613d30f550b18e355f5a7"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800b_1678/tmp/probe780-en1-query-pool-input.json",
+          "bytes": 45244,
+          "sha256": "18059b75b53f7f6da7e42bbe07cf8ca05b528ffb1d4888a42659cdb6a4363646"
+        },
+        "run": {
+          "label": "probe780-en1-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:47:50.599873+00:00",
+          "free_disk_bytes": 172441600000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 7.841504417010583,
+          "cpu_seconds": 7.30799300000001
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": true,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 664420,
+          "distinct_texts": 1
+        },
+        "stock": {
+          "candidates": 1,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": -2.6573494272406983,
+          "eligible": {
+            "score": -2.6573494272406983,
+            "lift": 5.477750910034562,
+            "bodies": [
+              {
+                "body": 3,
+                "letters": 28,
+                "score": -2.6573494272406983,
+                "shuffle_q95": -8.13510033727526,
+                "lift": 5.477750910034562
+              }
+            ]
+          }
+        }
+      },
+      "metrics": {
+        "legal_readings": 1,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": 5.477750910034562,
+        "absolute_mean_log2": -2.6573494272406983
+      },
+      "weak_body": 3,
+      "suffix_scores": [
+        -1.4784646782974251,
+        -2.2412353237585134,
+        -2.657349427240699,
+        -2.3451250737407796,
+        -1.982296190161143,
+        -2.3529635205701043,
+        -2.323260625755481,
+        -1.6586550562579956,
+        -2.087680428165695
+      ],
+      "packet": {
+        "path": "generated/rung800b_1678/packets/probe780-en1.json",
+        "bytes": 20948,
+        "sha256": "b7f4105ce91b0d227fa4831abf11079154737279742713f5ebbcf80c4a29bb73"
+      },
+      "reason": "absolute",
+      "decisions": {
+        "selection": {
+          "path": "generated/rung800b_1678/keys/probe780-en1-selection.json",
+          "bytes": 18173,
+          "sha256": "5c65618b8d82cc7337ac8633d6fc19a129f2d0258f9f2a20527e8f61f7f18532"
+        },
+        "reason": "absolute",
+        "reading_sha256": "5895bf23a843c67013b0e90c1efa7361c0b54620ab62839647e3d9445b918cc2"
+      },
+      "prefix_rows": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          9,
+          23,
+          25
+        ],
+        "used_rows_differing": [],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "selected": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "5895bf23a843c67013b0e90c1efa7361c0b54620ab62839647e3d9445b918cc2"
+      },
+      "leader": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "5895bf23a843c67013b0e90c1efa7361c0b54620ab62839647e3d9445b918cc2"
+      }
+    },
+    "fi1": {
+      "status": "COMPLETE",
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 107.97504879103508,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 780,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/rung800b_1678/tmp/probe780-fi1-prefix-input.json",
+          "bytes": 15599,
+          "sha256": "ab976f20c885c7c8129382a8763d1cb5b8f188947414844256c054f40a680215"
+        },
+        "key": {
+          "path": "generated/rung800b_1678/keys/probe780-fi1-recovered-prefix.json",
+          "bytes": 15770,
+          "sha256": "25204f99081333e2a0221ece71cb1ce002bfc8112b72cd8ffc54b2bc9c309d42"
+        },
+        "run": {
+          "label": "probe780-fi1-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T08:47:58.566246+00:00",
+          "free_disk_bytes": 172441600000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 108.49203075002879,
+          "cpu_seconds": 101.48712999999998
+        },
+        "cnf": {
+          "variables": 218843,
+          "clauses": 6665876,
+          "literals": 19601344
+        },
+        "sat": {
+          "restarts": 2290,
+          "conflicts": 18561,
+          "decisions": 180109,
+          "propagations": 68321232
+        }
+      },
+      "raw": {
+        "path": "generated/rung800b_1678/tmp/probe780-fi1-query-pool-output.json",
+        "bytes": 32854,
+        "sha256": "f933d09310873c9855c71fb6d99ab3f13a9ec16a409b1f2f5f51b8e308f1d9eb"
+      },
+      "pool": {
+        "status": "COMPLETE",
+        "independent_body_replays": 9,
+        "streams": [
+          {
+            "path": "generated/rung800b_1678/tmp/probe780-fi1-query-pool-output.hits",
+            "bytes": 282,
+            "sha256": "852727a5db35dcb09c80b1863112cb242fb5dacd084aef543b1a147800ea43ac"
+          },
+          {
+            "path": "generated/rung800b_1678/tmp/probe780-fi1-query-pool-output.counts",
+            "bytes": 256,
+            "sha256": "bd4e8f09850ae926023e39c33e7227569485d75cb9a1a5261a24707ff0efa2bb"
+          }
+        ],
+        "request": {
+          "path": "generated/rung800b_1678/tmp/probe780-fi1-query-pool-input.json",
+          "bytes": 45203,
+          "sha256": "da56c537d443a0c910611a37ebe67c90212df57fa3437aa60cdb298c3dc0d802"
+        },
+        "run": {
+          "label": "probe780-fi1-query-pool",
+          "cap_seconds": 300,
+          "effective_cap_seconds": 300.0,
+          "started_utc": "2026-11-23T08:49:47.473105+00:00",
+          "free_disk_bytes": 172441600000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 11.815978250000626,
+          "cpu_seconds": 11.105011999999988
+        },
+        "coverage": {
+          "complete": true,
+          "row_domain": 221474,
+          "seed_legal": false,
+          "tested_including_seed": 5979772,
+          "expected_including_seed": 5979772,
+          "legal_keys": 1,
+          "distinct_texts": 1
+        },
+        "stock": {
+          "candidates": 1,
+          "variable_letters": 0,
+          "scored_letters": 0,
+          "best": null,
+          "median": null,
+          "q95": null,
+          "lift": null,
+          "lead": null,
+          "ties": 0
+        },
+        "stock_top_sha256": null,
+        "absolute": {
+          "best_score": -2.6278545298613065,
+          "eligible": {
+            "score": -2.6278545298613065,
+            "lift": 5.11904126710559,
+            "bodies": [
+              {
+                "body": 2,
+                "letters": 24,
+                "score": -2.6278545298613065,
+                "shuffle_q95": -7.746895796966896,
+                "lift": 5.11904126710559
+              }
+            ]
+          }
+        }
+      },
+      "metrics": {
+        "legal_readings": 1,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": 5.11904126710559,
+        "absolute_mean_log2": -2.6278545298613065
+      },
+      "weak_body": 2,
+      "suffix_scores": [
+        -1.862419457239442,
+        null,
+        -3.2406942730171324,
+        -2.0293083568377366,
+        -2.752905524589923,
+        -2.470956567456848,
+        -1.9095153101495976,
+        -2.057320027255769,
+        -3.191064718476209
+      ],
+      "packet": {
+        "path": "generated/rung800b_1678/packets/probe780-fi1.json",
+        "bytes": 20935,
+        "sha256": "a937fda38fa56d5aa08cb07ec2a65d53eae20bf4e5086588f416f13aa26b38db"
+      },
+      "reason": "absolute",
+      "decisions": {
+        "selection": {
+          "path": "generated/rung800b_1678/keys/probe780-fi1-selection.json",
+          "bytes": 18158,
+          "sha256": "b0dc85e7b4d40a360f8927a65581eb426766e1fa7704f04a2a7441c56558d0a3"
+        },
+        "reason": "absolute",
+        "reading_sha256": "7c515932b011ec7e758bbf7930b6b9bac458513fa4f65e653b7e13e47bcf7f5d"
+      },
+      "prefix_rows": {
+        "reset_matches": true,
+        "transition_rows_differing": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "used_rows_differing": [
+          3
+        ],
+        "rows_used_to_emit_the_suffix": [],
+        "indexing": "A=0 through Z=25, space=26"
+      },
+      "selected": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "7c515932b011ec7e758bbf7930b6b9bac458513fa4f65e653b7e13e47bcf7f5d"
+      },
+      "leader": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "7c515932b011ec7e758bbf7930b6b9bac458513fa4f65e653b7e13e47bcf7f5d"
+      }
+    }
+  }
+}
