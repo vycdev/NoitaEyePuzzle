@@ -1,0 +1,5439 @@
+{
+  "awake_seconds": 6318.046,
+  "capped": 0,
+  "cases": {
+    "37-opened-en0-780": {
+      "decision": {
+        "attempts": [
+          {
+            "build_seconds": 34.080246957950294,
+            "dropped": [],
+            "elapsed": 76.31337737501599,
+            "nominal_cap": 900,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 1,
+            "replaced_pin": null,
+            "route": "P8",
+            "sat": {
+              "conflicts": 7475,
+              "decisions": 587107,
+              "propagations": 12596386,
+              "restarts": 228
+            },
+            "snapshot": {
+              "bytes": 29652,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/P8.json",
+              "sha256": "b8e2697ea9efb21a81f98c1d133cdfae1c510efc2322f8cbf1150733c446058a"
+            },
+            "status": "REPLAY",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 76.787686,
+              "cap_awake_seconds": 900,
+              "cpu_seconds": 42.817812,
+              "finished_utc": "2026-11-23T20:39:22.457+00:00",
+              "free_bytes_before": 162611200000,
+              "label": "P8",
+              "launched_utc": "2026-11-23T20:38:05.669+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/P8-989198759.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1489666048,
+              "peak_sampled_threads": 1,
+              "pid": 24445,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          }
+        ],
+        "build_seconds": 34.080246957950294,
+        "dropped": [],
+        "elapsed": 76.31337737501599,
+        "ending": {
+          "calls": 3846169,
+          "distinct_readings": 1,
+          "enumeration": {
+            "bytes": 3868,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/P8-joint.out.txt",
+            "sha256": "b3451301692c5f2fd42febb2ac44828132ff93ad79972c80ccd473883ee9d077"
+          },
+          "key_index": 0,
+          "legal_keys": 405929,
+          "prefix_nodes": 0,
+          "projections": 405929,
+          "score_ties": 1,
+          "scored_windows": 247,
+          "selected_sum_log2": -721.7999475555092,
+          "snapshot": {
+            "bytes": 25902,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/P8-joint.selected.json",
+            "sha256": "0da5c200279bf49e464787e1ae7dc5f7b1643a74bac3d5c62307790ab8608ce2"
+          },
+          "status": "COMPLETE",
+          "stock_sum_log2": -721.7999475555092,
+          "suffix_nodes": 0,
+          "timing": {
+            "awake_seconds": 3.216458,
+            "cap_awake_seconds": 300,
+            "cpu_seconds": 2.302919,
+            "finished_utc": "2026-11-23T20:39:25.711+00:00",
+            "free_bytes_before": 162611200000,
+            "label": "P8-joint",
+            "launched_utc": "2026-11-23T20:39:22.495+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/P8-joint-989275584.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 157302784,
+            "peak_sampled_threads": 1,
+            "pid": 25539,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "variable_rows": []
+        },
+        "joint": {
+          "calls": 3846169,
+          "distinct_readings": 1,
+          "enumeration": {
+            "bytes": 3868,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/P8-joint.out.txt",
+            "sha256": "b3451301692c5f2fd42febb2ac44828132ff93ad79972c80ccd473883ee9d077"
+          },
+          "key_index": 0,
+          "legal_keys": 405929,
+          "prefix_nodes": 0,
+          "projections": 405929,
+          "score_ties": 1,
+          "scored_windows": 247,
+          "selected_sum_log2": -721.7999475555092,
+          "snapshot": {
+            "bytes": 25902,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/P8-joint.selected.json",
+            "sha256": "0da5c200279bf49e464787e1ae7dc5f7b1643a74bac3d5c62307790ab8608ce2"
+          },
+          "status": "COMPLETE",
+          "stock_sum_log2": -721.7999475555092,
+          "suffix_nodes": 0,
+          "timing": {
+            "awake_seconds": 3.216458,
+            "cap_awake_seconds": 300,
+            "cpu_seconds": 2.302919,
+            "finished_utc": "2026-11-23T20:39:25.711+00:00",
+            "free_bytes_before": 162611200000,
+            "label": "P8-joint",
+            "launched_utc": "2026-11-23T20:39:22.495+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/P8-joint-989275584.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 157302784,
+            "peak_sampled_threads": 1,
+            "pid": 25539,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "variable_rows": []
+        },
+        "nominal_cap": 900,
+        "order": [
+          {
+            "letter": 19,
+            "margin": 18.818771936237063
+          },
+          {
+            "letter": 14,
+            "margin": 26.862800633889858
+          },
+          {
+            "letter": 17,
+            "margin": 27.972376370012935
+          },
+          {
+            "letter": 7,
+            "margin": 37.28496349237756
+          },
+          {
+            "letter": 4,
+            "margin": 37.33055243875335
+          },
+          {
+            "letter": 13,
+            "margin": 38.008751794551586
+          },
+          {
+            "letter": 18,
+            "margin": 38.95633862134393
+          },
+          {
+            "letter": 26,
+            "margin": 44.25683477878067
+          }
+        ],
+        "physical": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "pins": [
+          26,
+          4,
+          19,
+          17,
+          14,
+          18,
+          13,
+          7
+        ],
+        "prefix_models": 1,
+        "replaced_pin": null,
+        "route": "P8",
+        "sat": {
+          "conflicts": 7475,
+          "decisions": 587107,
+          "propagations": 12596386,
+          "restarts": 228
+        },
+        "snapshot": {
+          "bytes": 29652,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/P8.json",
+          "sha256": "b8e2697ea9efb21a81f98c1d133cdfae1c510efc2322f8cbf1150733c446058a"
+        },
+        "status": "REPLAY",
+        "suffix_clauses": 0,
+        "text_sha256": "b069a7dc931cd2105628324fbe1e1e7afd92e671b23ac7cb9d22638f422b9822",
+        "timing": {
+          "awake_seconds": 76.787686,
+          "cap_awake_seconds": 900,
+          "cpu_seconds": 42.817812,
+          "finished_utc": "2026-11-23T20:39:22.457+00:00",
+          "free_bytes_before": 162611200000,
+          "label": "P8",
+          "launched_utc": "2026-11-23T20:38:05.669+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/P8-989198759.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 1489666048,
+          "peak_sampled_threads": 1,
+          "pid": 24445,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "exact_move_entries": 976,
+        "exact_move_rows": 23,
+        "exact_reset_names": 37,
+        "forward": true,
+        "hidden": 247,
+        "hidden_correct": 247,
+        "legal_distinct_key": true,
+        "letters": 1027,
+        "messages": 9,
+        "move_entries": 999,
+        "move_rows": 27,
+        "reset_names": 37,
+        "residuals": [],
+        "reverse": true,
+        "text_sha256": "b069a7dc931cd2105628324fbe1e1e7afd92e671b23ac7cb9d22638f422b9822",
+        "total": 1027
+      },
+      "planted": {
+        "all_true_ranks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          117038,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          122,
+          1,
+          1581,
+          1,
+          130313,
+          1
+        ],
+        "pin_ranks": {
+          "4": 1,
+          "7": 1,
+          "13": 1,
+          "14": 1,
+          "17": 1,
+          "18": 1,
+          "19": 1,
+          "26": 1
+        },
+        "receipt": {
+          "bytes": 25640,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/opened-ranks.txt",
+          "sha256": "4efa68382f8f25f17ed1c9aac3bd91139105feb5e0f9a907f30cdcf1377660a1"
+        },
+        "reset_names_correct": 31,
+        "timing": {
+          "awake_seconds": 0.66438,
+          "cap_awake_seconds": 25,
+          "cpu_seconds": 0.6116529999999999,
+          "finished_utc": "2026-11-23T21:32:49.211+00:00",
+          "free_bytes_before": 160153600000,
+          "label": "opened-ranks",
+          "launched_utc": "2026-11-23T21:32:48.547+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/opened-ranks-992481626.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 52346880,
+          "peak_sampled_threads": 1,
+          "pid": 62688,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        },
+        "used_rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24,
+          26
+        ]
+      },
+      "proposal": {
+        "awake_seconds": 175.13076904206537,
+        "pins": [
+          26,
+          4,
+          19,
+          17,
+          14,
+          18,
+          13,
+          7
+        ],
+        "prefix_hits": 655,
+        "proposal": {
+          "bytes": 154282,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/proposal.json",
+          "sha256": "482862eebf18c74e4dd6a24791c9cc47adc415a985992f13ce88d0b91e9f528d"
+        },
+        "smoother": {
+          "all_observations_per_pass": 780,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.09899158275534924,
+          "iterations": 480,
+          "seconds": 163.52052987506613
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 1.301959,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.630695,
+            "finished_utc": "2026-11-23T20:38:05.516+00:00",
+            "free_bytes_before": 162611200000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T20:38:04.214+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/rank-989197304.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52297728,
+            "peak_sampled_threads": 1,
+            "pid": 24436,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 1.967772,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.8238539999999999,
+            "finished_utc": "2026-11-23T20:38:04.207+00:00",
+            "free_bytes_before": 162611200000,
+            "label": "round",
+            "launched_utc": "2026-11-23T20:38:02.239+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/round-989195329.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 27688960,
+            "peak_sampled_threads": 1,
+            "pid": 24395,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smooth": {
+            "awake_seconds": 171.813211,
+            "cap_awake_seconds": 595.9999707919778,
+            "cpu_seconds": 93.053545,
+            "finished_utc": "2026-11-23T20:38:02.235+00:00",
+            "free_bytes_before": 163430400000,
+            "label": "smooth",
+            "launched_utc": "2026-11-23T20:35:10.421+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780/smooth-989023511.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 102940672,
+            "peak_sampled_threads": 1,
+            "pid": 21702,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      }
+    },
+    "37-opened-en0-780-shuffle": {
+      "decision": {
+        "attempts": [
+          {
+            "build_seconds": 23.15808162500616,
+            "dropped": [],
+            "elapsed": 64.35713254194707,
+            "nominal_cap": 900,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 164,
+            "replaced_pin": null,
+            "route": "P8",
+            "sat": {
+              "conflicts": 8012,
+              "decisions": 718851,
+              "propagations": 18330789,
+              "restarts": 272
+            },
+            "snapshot": {
+              "bytes": 643,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8.json",
+              "sha256": "81f653d676aadfde00102f726298c7db6f9ee137f9cb164cf158c76f2e8e5e8e"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 164,
+            "timing": {
+              "awake_seconds": 64.963442,
+              "cap_awake_seconds": 900,
+              "cpu_seconds": 59.900141000000005,
+              "finished_utc": "2026-11-23T20:59:49.246+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8",
+              "launched_utc": "2026-11-23T20:58:44.282+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8-990437370.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1483407360,
+              "peak_sampled_threads": 1,
+              "pid": 39357,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.776411333004944,
+            "dropped": [],
+            "elapsed": 25.711911749909632,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 19,
+            "route": "P8F-01",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 51341,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 624,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-01.json",
+              "sha256": "16c529e2ae29b5660d41f60c178f1007e6ea4c24938359868a9aa2b73c84e617"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 26.29461,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 24.115043,
+              "finished_utc": "2026-11-23T21:00:15.546+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-01",
+              "launched_utc": "2026-11-23T20:59:49.252+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-01-990502339.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 676151296,
+              "peak_sampled_threads": 1,
+              "pid": 39821,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.800507084000856,
+            "dropped": [],
+            "elapsed": 25.815557666006498,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 14,
+            "route": "P8F-02",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 51404,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 624,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-02.json",
+              "sha256": "fed1307be94020492ac4084e51c0d024a1a929c873edd896f570bd1f4369243b"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 26.401675,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 24.441416,
+              "finished_utc": "2026-11-23T21:00:41.952+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-02",
+              "launched_utc": "2026-11-23T21:00:15.551+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-02-990528638.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 675627008,
+              "peak_sampled_threads": 1,
+              "pid": 40037,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.831638458999805,
+            "dropped": [],
+            "elapsed": 25.910299874958582,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 17,
+            "route": "P8F-03",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 41470,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 624,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-03.json",
+              "sha256": "97122b570fcf652fa9f4786093c5eded583ce9b3d637c4c71d80c7733f5936b0"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 26.786596,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 24.481983,
+              "finished_utc": "2026-11-23T21:01:08.744+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-03",
+              "launched_utc": "2026-11-23T21:00:41.958+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-03-990555045.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 676200448,
+              "peak_sampled_threads": 1,
+              "pid": 40354,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.78838608402293,
+            "dropped": [],
+            "elapsed": 33.71617662499193,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 7,
+            "route": "P8F-04",
+            "sat": {
+              "conflicts": 1211,
+              "decisions": 222014,
+              "propagations": 2739349,
+              "restarts": 85
+            },
+            "snapshot": {
+              "bytes": 633,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-04.json",
+              "sha256": "35912489769714b499aa5d00c6aade36283ea583454a56638fc5660fea00a8a4"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 34.65716,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 31.940210999999998,
+              "finished_utc": "2026-11-23T21:01:43.407+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-04",
+              "launched_utc": "2026-11-23T21:01:08.750+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-04-990581837.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1245413376,
+              "peak_sampled_threads": 1,
+              "pid": 40545,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 23.335488916025497,
+            "dropped": [],
+            "elapsed": 33.16948316700291,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 4,
+            "route": "P8F-05",
+            "sat": {
+              "conflicts": 472,
+              "decisions": 75643,
+              "propagations": 868414,
+              "restarts": 13
+            },
+            "snapshot": {
+              "bytes": 631,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-05.json",
+              "sha256": "602d95f24cf81a55a0774d269627d3caf1f260b98470c757ee8f8ade6f00a29c"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 33.899075,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 31.194353,
+              "finished_utc": "2026-11-23T21:02:17.314+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-05",
+              "launched_utc": "2026-11-23T21:01:43.415+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-05-990616502.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1204748288,
+              "peak_sampled_threads": 1,
+              "pid": 40787,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 23.17233224993106,
+            "dropped": [],
+            "elapsed": 32.61672950000502,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 13,
+            "route": "P8F-06",
+            "sat": {
+              "conflicts": 304,
+              "decisions": 42005,
+              "propagations": 470534,
+              "restarts": 7
+            },
+            "snapshot": {
+              "bytes": 629,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-06.json",
+              "sha256": "ff9a26566a72b266122c1e59a9985cb54b35be5d965aaca761ea9fa374e081f6"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 33.234858,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 30.802590000000002,
+              "finished_utc": "2026-11-23T21:02:50.555+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-06",
+              "launched_utc": "2026-11-23T21:02:17.320+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-06-990650407.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1214988288,
+              "peak_sampled_threads": 1,
+              "pid": 41024,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.997692417004146,
+            "dropped": [],
+            "elapsed": 35.05568104190752,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 18,
+            "route": "P8F-07",
+            "sat": {
+              "conflicts": 1677,
+              "decisions": 287731,
+              "propagations": 3667940,
+              "restarts": 54
+            },
+            "snapshot": {
+              "bytes": 634,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-07.json",
+              "sha256": "3f79e968add0a3c97b0b761f58fa13775db1fd30eae170f476216f30ef28e224"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 35.568842,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 32.960378,
+              "finished_utc": "2026-11-23T21:03:26.129+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-07",
+              "launched_utc": "2026-11-23T21:02:50.560+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-07-990683647.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1238138880,
+              "peak_sampled_threads": 1,
+              "pid": 41265,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.98795079102274,
+            "dropped": [],
+            "elapsed": 25.952813374926336,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 26,
+            "route": "P8F-08",
+            "sat": {
+              "conflicts": 1,
+              "decisions": 0,
+              "propagations": 18277,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 623,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-08.json",
+              "sha256": "a2c33bef16471e228af46e07957628a200fd4767b4bddda2b972568b2d0a0bb7"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 26.712199,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 24.629445,
+              "finished_utc": "2026-11-23T21:03:52.846+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-08",
+              "launched_utc": "2026-11-23T21:03:26.134+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P8F-08-990719220.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 670400512,
+              "peak_sampled_threads": 1,
+              "pid": 41534,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 23.233509249985218,
+            "dropped": [
+              19
+            ],
+            "elapsed": 42.79139199992642,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              4,
+              17,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 41,
+            "replaced_pin": null,
+            "route": "P7D-01",
+            "sat": {
+              "conflicts": 3294,
+              "decisions": 540049,
+              "propagations": 11885527,
+              "restarts": 82
+            },
+            "snapshot": {
+              "bytes": 632,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P7D-01.json",
+              "sha256": "242c4a8c79ec02c82a1307457ead0d452607043344e4f71719aedf6d21a6f1dd"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 41,
+            "timing": {
+              "awake_seconds": 43.378585,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 39.970872,
+              "finished_utc": "2026-11-23T21:04:36.229+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P7D-01",
+              "launched_utc": "2026-11-23T21:03:52.850+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P7D-01-990745937.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1302790144,
+              "peak_sampled_threads": 1,
+              "pid": 41724,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 23.004617542028427,
+            "dropped": [
+              14
+            ],
+            "elapsed": 47.18885329202749,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 53,
+            "replaced_pin": null,
+            "route": "P7D-02",
+            "sat": {
+              "conflicts": 4270,
+              "decisions": 719822,
+              "propagations": 19010850,
+              "restarts": 234
+            },
+            "snapshot": {
+              "bytes": 633,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P7D-02.json",
+              "sha256": "feca6a9459af3ba2cb18596c911f86aa843e4d81eef5b6a9bba4b0f578244900"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 53,
+            "timing": {
+              "awake_seconds": 47.613996,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 44.093695000000004,
+              "finished_utc": "2026-11-23T21:05:23.848+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P7D-02",
+              "launched_utc": "2026-11-23T21:04:36.234+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P7D-02-990789320.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1311850496,
+              "peak_sampled_threads": 1,
+              "pid": 42035,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 23.423517666989937,
+            "dropped": [
+              17
+            ],
+            "elapsed": 53.82345316698775,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              4,
+              19,
+              14,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 32,
+            "replaced_pin": null,
+            "route": "P7D-03",
+            "sat": {
+              "conflicts": 7357,
+              "decisions": 2267329,
+              "propagations": 27097327,
+              "restarts": 342
+            },
+            "snapshot": {
+              "bytes": 634,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P7D-03.json",
+              "sha256": "cc2370a6a27fb12ec974bd3d8c544ac049d7629eb581bc2495080ce79c34b1ca"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 32,
+            "timing": {
+              "awake_seconds": 54.211354,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 50.71133,
+              "finished_utc": "2026-11-23T21:06:18.065+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P7D-03",
+              "launched_utc": "2026-11-23T21:05:23.853+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P7D-03-990836940.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1583808512,
+              "peak_sampled_threads": 1,
+              "pid": 42372,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 21.787501457962207,
+            "dropped": [
+              7
+            ],
+            "elapsed": 42.636049999971874,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              4,
+              19,
+              17,
+              14,
+              18,
+              13
+            ],
+            "prefix_models": 53,
+            "replaced_pin": null,
+            "route": "P7D-04",
+            "sat": {
+              "conflicts": 4172,
+              "decisions": 569785,
+              "propagations": 15624372,
+              "restarts": 188
+            },
+            "snapshot": {
+              "bytes": 635,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P7D-04.json",
+              "sha256": "7968f0fadb7bdd65c6a5aec914ea922f69c3bd255eac05ba29a7e471e0140c26"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 53,
+            "timing": {
+              "awake_seconds": 43.001604,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 41.728142,
+              "finished_utc": "2026-11-23T21:07:01.071+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P7D-04",
+              "launched_utc": "2026-11-23T21:06:18.069+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P7D-04-990891156.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1314144256,
+              "peak_sampled_threads": 1,
+              "pid": 42750,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 21.682638917001896,
+            "dropped": [
+              19,
+              14
+            ],
+            "elapsed": 53.917136333999224,
+            "nominal_cap": 300,
+            "pins": [
+              26,
+              4,
+              17,
+              18,
+              13,
+              7
+            ],
+            "prefix_models": 42,
+            "replaced_pin": null,
+            "route": "P6D",
+            "sat": {
+              "conflicts": 8285,
+              "decisions": 2105443,
+              "propagations": 25585970,
+              "restarts": 602
+            },
+            "snapshot": {
+              "bytes": 627,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P6D.json",
+              "sha256": "66c7567d5d269d7204ab11f552b719d71f71b194424c02ee036b0d6aa50d05cb"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 42,
+            "timing": {
+              "awake_seconds": 54.574328,
+              "cap_awake_seconds": 300,
+              "cpu_seconds": 52.821281,
+              "finished_utc": "2026-11-23T21:07:55.652+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P6D",
+              "launched_utc": "2026-11-23T21:07:01.077+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en0-780-shuffle/P6D-990934163.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1634369536,
+              "peak_sampled_threads": 1,
+              "pid": 43064,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          }
+        ],
+        "order": [
+          {
+            "letter": 19,
+            "margin": 18.818771936237063
+          },
+          {
+            "letter": 14,
+            "margin": 26.862800633889858
+          },
+          {
+            "letter": 17,
+            "margin": 27.972376370012935
+          },
+          {
+            "letter": 7,
+            "margin": 37.28496349237756
+          },
+          {
+            "letter": 4,
+            "margin": 37.33055243875335
+          },
+          {
+            "letter": 13,
+            "margin": 38.008751794551586
+          },
+          {
+            "letter": 18,
+            "margin": 38.95633862134393
+          },
+          {
+            "letter": 26,
+            "margin": 44.25683477878067
+          }
+        ],
+        "route": null,
+        "status": "RESTRICTED_EXHAUSTED"
+      },
+      "proposal": {
+        "shared_with": "37-opened-en0-780"
+      }
+    },
+    "37-opened-en1-780": {
+      "decision": {
+        "attempts": [
+          {
+            "build_seconds": 28.93220916693099,
+            "dropped": [],
+            "elapsed": 43.61697529198136,
+            "nominal_cap": 900,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": null,
+            "route": "P8",
+            "sat": {
+              "conflicts": 257,
+              "decisions": 35785,
+              "propagations": 477193,
+              "restarts": 2
+            },
+            "snapshot": {
+              "bytes": 629,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8.json",
+              "sha256": "15568550ca38ca86eafadc39404d7ad23cd03652f2245c11d17106bfe188159f"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 44.427105,
+              "cap_awake_seconds": 900,
+              "cpu_seconds": 22.861551000000002,
+              "finished_utc": "2026-11-23T20:42:49.063+00:00",
+              "free_bytes_before": 162611200000,
+              "label": "P8",
+              "launched_utc": "2026-11-23T20:42:04.635+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8-989437724.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1120354304,
+              "peak_sampled_threads": 1,
+              "pid": 28294,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 38.63413304195274,
+            "dropped": [],
+            "elapsed": 53.37801158404909,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 4,
+            "route": "P8F-01",
+            "sat": {
+              "conflicts": 257,
+              "decisions": 36105,
+              "propagations": 477265,
+              "restarts": 2
+            },
+            "snapshot": {
+              "bytes": 629,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-01.json",
+              "sha256": "5b09c759cd58139108fcd5bb3a169bedce7c3f4a92d9f01083eddcbe866451a6"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 54.103378,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 28.129025000000002,
+              "finished_utc": "2026-11-23T20:43:43.169+00:00",
+              "free_bytes_before": 162611200000,
+              "label": "P8F-01",
+              "launched_utc": "2026-11-23T20:42:49.066+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-01-989482155.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1121140736,
+              "peak_sampled_threads": 1,
+              "pid": 28849,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 36.73589620902203,
+            "dropped": [],
+            "elapsed": 76.52877820900176,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 14,
+            "route": "P8F-02",
+            "sat": {
+              "conflicts": 6733,
+              "decisions": 519420,
+              "propagations": 18922941,
+              "restarts": 214
+            },
+            "snapshot": {
+              "bytes": 635,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-02.json",
+              "sha256": "a664c6b2bac47506cee3683daebfaf7a04ea34d540f12167eb17482142d7f3a9"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 77.332067,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 41.392133,
+              "finished_utc": "2026-11-23T20:45:00.506+00:00",
+              "free_bytes_before": 162611200000,
+              "label": "P8F-02",
+              "launched_utc": "2026-11-23T20:43:43.175+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-02-989536264.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1550155776,
+              "peak_sampled_threads": 1,
+              "pid": 29827,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 31.01874733401928,
+            "dropped": [],
+            "elapsed": 35.98766683309805,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 17,
+            "route": "P8F-03",
+            "sat": {
+              "conflicts": 1,
+              "decisions": 0,
+              "propagations": 54187,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 622,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-03.json",
+              "sha256": "2760d24c687f7cb96e64af5896940975ed17efb4b6f311851285e532365e6716"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 36.872502,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 24.674212,
+              "finished_utc": "2026-11-23T20:45:37.386+00:00",
+              "free_bytes_before": 161382400000,
+              "label": "P8F-03",
+              "launched_utc": "2026-11-23T20:45:00.514+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-03-989613603.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 667009024,
+              "peak_sampled_threads": 1,
+              "pid": 31007,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 39.40952245891094,
+            "dropped": [],
+            "elapsed": 43.4933490420226,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 19,
+            "route": "P8F-04",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 40910,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 621,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-04.json",
+              "sha256": "f68e5659af7b4020ac4a8a3d5cb97e715082dcf6b5ec75c94a0ac86313e4eb62"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 44.422986,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 22.403357,
+              "finished_utc": "2026-11-23T20:46:21.817+00:00",
+              "free_bytes_before": 161382400000,
+              "label": "P8F-04",
+              "launched_utc": "2026-11-23T20:45:37.393+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-04-989650483.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 669024256,
+              "peak_sampled_threads": 1,
+              "pid": 31346,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 35.82980058400426,
+            "dropped": [],
+            "elapsed": 49.625053166993894,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 8,
+            "route": "P8F-05",
+            "sat": {
+              "conflicts": 287,
+              "decisions": 27580,
+              "propagations": 507578,
+              "restarts": 4
+            },
+            "snapshot": {
+              "bytes": 630,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-05.json",
+              "sha256": "47ccafe5d2005fc33127114e7c036c632a8d796f289a04841ea952cea84333c1"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 50.663701,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 28.949786,
+              "finished_utc": "2026-11-23T20:47:12.483+00:00",
+              "free_bytes_before": 161382400000,
+              "label": "P8F-05",
+              "launched_utc": "2026-11-23T20:46:21.819+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-05-989694909.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1124286464,
+              "peak_sampled_threads": 1,
+              "pid": 31939,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 38.8041440830566,
+            "dropped": [],
+            "elapsed": 54.354379999917,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 18,
+            "route": "P8F-06",
+            "sat": {
+              "conflicts": 257,
+              "decisions": 35785,
+              "propagations": 477175,
+              "restarts": 2
+            },
+            "snapshot": {
+              "bytes": 626,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-06.json",
+              "sha256": "4098fec798cb4c6e32ee0f8ddd7885843ef74fd4dd58bdb9d9ed098841580925"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 55.490429,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 28.967326,
+              "finished_utc": "2026-11-23T20:48:07.978+00:00",
+              "free_bytes_before": 161382400000,
+              "label": "P8F-06",
+              "launched_utc": "2026-11-23T20:47:12.487+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-06-989745577.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1141964800,
+              "peak_sampled_threads": 1,
+              "pid": 32647,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 34.720442957943305,
+            "dropped": [],
+            "elapsed": 50.780388374929316,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 13,
+            "route": "P8F-07",
+            "sat": {
+              "conflicts": 201,
+              "decisions": 35889,
+              "propagations": 354536,
+              "restarts": 3
+            },
+            "snapshot": {
+              "bytes": 631,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-07.json",
+              "sha256": "3409e881252885960e2ba29e21f03ed05a7ed2c255a8b1a4220df036c4ace507"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 51.824707,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 29.124849,
+              "finished_utc": "2026-11-23T20:48:59.811+00:00",
+              "free_bytes_before": 160972800000,
+              "label": "P8F-07",
+              "launched_utc": "2026-11-23T20:48:07.986+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-07-989801075.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1141653504,
+              "peak_sampled_threads": 1,
+              "pid": 33277,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 33.010254084016196,
+            "dropped": [],
+            "elapsed": 48.77739475003909,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 26,
+            "route": "P8F-08",
+            "sat": {
+              "conflicts": 249,
+              "decisions": 35777,
+              "propagations": 464332,
+              "restarts": 2
+            },
+            "snapshot": {
+              "bytes": 630,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-08.json",
+              "sha256": "1a0cecc95bf99daa8a42b2b8b073b2b4a97be311d84e52d0e0ddb7904545cb65"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 50.111785,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 29.548170000000002,
+              "finished_utc": "2026-11-23T20:49:49.927+00:00",
+              "free_bytes_before": 160972800000,
+              "label": "P8F-08",
+              "launched_utc": "2026-11-23T20:48:59.815+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P8F-08-989852904.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1149222912,
+              "peak_sampled_threads": 1,
+              "pid": 33891,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 36.08141779189464,
+            "dropped": [
+              4
+            ],
+            "elapsed": 50.55163595790509,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              19,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": null,
+            "route": "P7D-01",
+            "sat": {
+              "conflicts": 330,
+              "decisions": 45177,
+              "propagations": 512209,
+              "restarts": 2
+            },
+            "snapshot": {
+              "bytes": 622,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-01.json",
+              "sha256": "c15d0497e178cb45e4f8660ec635842ec012a3d3f4c2710135e834482d4a3450"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 52.297619,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 28.529912,
+              "finished_utc": "2026-11-23T20:50:42.231+00:00",
+              "free_bytes_before": 160972800000,
+              "label": "P7D-01",
+              "launched_utc": "2026-11-23T20:49:49.933+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-01-989903022.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1159086080,
+              "peak_sampled_threads": 1,
+              "pid": 34455,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 38.64119449991267,
+            "dropped": [
+              14
+            ],
+            "elapsed": 171.84187654196285,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17
+            ],
+            "prefix_models": 111,
+            "replaced_pin": null,
+            "route": "P7D-02",
+            "sat": {
+              "conflicts": 35878,
+              "decisions": 1003191,
+              "propagations": 93633143,
+              "restarts": 1984
+            },
+            "snapshot": {
+              "bytes": 29628,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-02.json",
+              "sha256": "33b6e7d6d3923db21d16942342c56b3950af336af22182aa1e18ffc4c697556c"
+            },
+            "status": "REPLAY",
+            "suffix_clauses": 110,
+            "timing": {
+              "awake_seconds": 172.339412,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 86.314176,
+              "finished_utc": "2026-11-23T20:53:34.576+00:00",
+              "free_bytes_before": 160972800000,
+              "label": "P7D-02",
+              "launched_utc": "2026-11-23T20:50:42.236+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-02-989955325.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1591328768,
+              "peak_sampled_threads": 1,
+              "pid": 35088,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          }
+        ],
+        "build_seconds": 38.64119449991267,
+        "dropped": [
+          14
+        ],
+        "elapsed": 171.84187654196285,
+        "ending": {
+          "calls": 8119690,
+          "distinct_readings": 5,
+          "enumeration": {
+            "bytes": 3876,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-02-joint.out.txt",
+            "sha256": "14304d75bef2f0e922507af0287b6fd59f4e94d0d2cbd4b8f7251befdf1d3435"
+          },
+          "key_index": 196666,
+          "legal_keys": 786665,
+          "prefix_nodes": 0,
+          "projections": 786665,
+          "score_ties": 1,
+          "scored_windows": 247,
+          "selected_sum_log2": -740.3352532681707,
+          "snapshot": {
+            "bytes": 25896,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-02-joint.selected.json",
+            "sha256": "cdcec621c64c6ee9bd745f6e294d5df6da51445fa2fd6481a6deb174799d2ed7"
+          },
+          "status": "COMPLETE",
+          "stock_sum_log2": -889.3389365318321,
+          "suffix_nodes": 0,
+          "timing": {
+            "awake_seconds": 5.091648,
+            "cap_awake_seconds": 300,
+            "cpu_seconds": 4.368048,
+            "finished_utc": "2026-11-23T20:53:39.707+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "P7D-02-joint",
+            "launched_utc": "2026-11-23T20:53:34.615+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-02-joint-990127703.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 182321152,
+            "peak_sampled_threads": 1,
+            "pid": 37134,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "variable_rows": [
+            23
+          ]
+        },
+        "joint": {
+          "calls": 8119690,
+          "distinct_readings": 5,
+          "enumeration": {
+            "bytes": 3876,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-02-joint.out.txt",
+            "sha256": "14304d75bef2f0e922507af0287b6fd59f4e94d0d2cbd4b8f7251befdf1d3435"
+          },
+          "key_index": 196666,
+          "legal_keys": 786665,
+          "prefix_nodes": 0,
+          "projections": 786665,
+          "score_ties": 1,
+          "scored_windows": 247,
+          "selected_sum_log2": -740.3352532681707,
+          "snapshot": {
+            "bytes": 25896,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-02-joint.selected.json",
+            "sha256": "cdcec621c64c6ee9bd745f6e294d5df6da51445fa2fd6481a6deb174799d2ed7"
+          },
+          "status": "COMPLETE",
+          "stock_sum_log2": -889.3389365318321,
+          "suffix_nodes": 0,
+          "timing": {
+            "awake_seconds": 5.091648,
+            "cap_awake_seconds": 300,
+            "cpu_seconds": 4.368048,
+            "finished_utc": "2026-11-23T20:53:39.707+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "P7D-02-joint",
+            "launched_utc": "2026-11-23T20:53:34.615+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-02-joint-990127703.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 182321152,
+            "peak_sampled_threads": 1,
+            "pid": 37134,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "variable_rows": [
+            23
+          ]
+        },
+        "nominal_cap": 200,
+        "order": [
+          {
+            "letter": 4,
+            "margin": 0.10099264265227959
+          },
+          {
+            "letter": 14,
+            "margin": 18.240237336525233
+          },
+          {
+            "letter": 17,
+            "margin": 25.922752677259236
+          },
+          {
+            "letter": 19,
+            "margin": 29.71965818327736
+          },
+          {
+            "letter": 8,
+            "margin": 35.48780404634904
+          },
+          {
+            "letter": 18,
+            "margin": 38.32324748036203
+          },
+          {
+            "letter": 13,
+            "margin": 38.461962978805516
+          },
+          {
+            "letter": 26,
+            "margin": 43.560858939625064
+          }
+        ],
+        "physical": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "pins": [
+          26,
+          19,
+          4,
+          8,
+          13,
+          18,
+          17
+        ],
+        "prefix_models": 111,
+        "replaced_pin": null,
+        "route": "P7D-02",
+        "sat": {
+          "conflicts": 35878,
+          "decisions": 1003191,
+          "propagations": 93633143,
+          "restarts": 1984
+        },
+        "snapshot": {
+          "bytes": 29628,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-02.json",
+          "sha256": "33b6e7d6d3923db21d16942342c56b3950af336af22182aa1e18ffc4c697556c"
+        },
+        "status": "REPLAY",
+        "suffix_clauses": 110,
+        "text_sha256": "2c7cff8287ccd304fe649b6a5da748250d2f371891990c0dd13af926134eb65d",
+        "timing": {
+          "awake_seconds": 172.339412,
+          "cap_awake_seconds": 200,
+          "cpu_seconds": 86.314176,
+          "finished_utc": "2026-11-23T20:53:34.576+00:00",
+          "free_bytes_before": 160972800000,
+          "label": "P7D-02",
+          "launched_utc": "2026-11-23T20:50:42.236+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/P7D-02-989955325.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 1591328768,
+          "peak_sampled_threads": 1,
+          "pid": 35088,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "exact_move_entries": 983,
+        "exact_move_rows": 25,
+        "exact_reset_names": 37,
+        "forward": true,
+        "hidden": 247,
+        "hidden_correct": 247,
+        "legal_distinct_key": true,
+        "letters": 1027,
+        "messages": 9,
+        "move_entries": 999,
+        "move_rows": 27,
+        "reset_names": 37,
+        "residuals": [],
+        "reverse": true,
+        "text_sha256": "2c7cff8287ccd304fe649b6a5da748250d2f371891990c0dd13af926134eb65d",
+        "total": 1027
+      },
+      "planted": {
+        "all_true_ranks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          71190,
+          1,
+          1,
+          1,
+          1,
+          18,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          258,
+          1,
+          39960,
+          1
+        ],
+        "pin_ranks": {
+          "4": 1,
+          "8": 1,
+          "13": 1,
+          "14": 18,
+          "17": 1,
+          "18": 1,
+          "19": 1,
+          "26": 1
+        },
+        "receipt": {
+          "bytes": 25613,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/opened-ranks.txt",
+          "sha256": "85a3134d069b4a1fe0b02de926ae09af4e549a56e14ce14df867d45cfff0668e"
+        },
+        "reset_names_correct": 33,
+        "timing": {
+          "awake_seconds": 0.98953,
+          "cap_awake_seconds": 25,
+          "cpu_seconds": 0.661337,
+          "finished_utc": "2026-11-23T21:32:50.268+00:00",
+          "free_bytes_before": 160153600000,
+          "label": "opened-ranks",
+          "launched_utc": "2026-11-23T21:32:49.279+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/opened-ranks-992482358.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 52330496,
+          "peak_sampled_threads": 1,
+          "pid": 62698,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        },
+        "used_rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          26
+        ]
+      },
+      "proposal": {
+        "awake_seconds": 158.78757487493567,
+        "pins": [
+          26,
+          19,
+          4,
+          8,
+          13,
+          18,
+          17,
+          14
+        ],
+        "prefix_hits": 567,
+        "proposal": {
+          "bytes": 154309,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/proposal.json",
+          "sha256": "1d51e1679646b6fcbec685f0cf5ef7618bf6933a01fee7de23ba9b0db76090a2"
+        },
+        "smoother": {
+          "all_observations_per_pass": 780,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.3145838550680966,
+          "iterations": 480,
+          "seconds": 144.42624491697643
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 1.909374,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.704796,
+            "finished_utc": "2026-11-23T20:42:04.518+00:00",
+            "free_bytes_before": 162611200000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T20:42:02.609+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/rank-989435698.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52314112,
+            "peak_sampled_threads": 1,
+            "pid": 28277,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 2.477083,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.820519,
+            "finished_utc": "2026-11-23T20:42:02.603+00:00",
+            "free_bytes_before": 162611200000,
+            "label": "round",
+            "launched_utc": "2026-11-23T20:42:00.126+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/round-989433215.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 28000256,
+            "peak_sampled_threads": 1,
+            "pid": 28259,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smooth": {
+            "awake_seconds": 154.359912,
+            "cap_awake_seconds": 595.9999676250154,
+            "cpu_seconds": 89.499072,
+            "finished_utc": "2026-11-23T20:42:00.122+00:00",
+            "free_bytes_before": 162611200000,
+            "label": "smooth",
+            "launched_utc": "2026-11-23T20:39:25.762+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780/smooth-989278852.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 102875136,
+            "peak_sampled_threads": 1,
+            "pid": 25561,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      }
+    },
+    "37-opened-en1-780-shuffle": {
+      "decision": {
+        "attempts": [
+          {
+            "build_seconds": 22.716997208073735,
+            "dropped": [],
+            "elapsed": 31.66712729097344,
+            "nominal_cap": 900,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": null,
+            "route": "P8",
+            "sat": {
+              "conflicts": 257,
+              "decisions": 35785,
+              "propagations": 477193,
+              "restarts": 2
+            },
+            "snapshot": {
+              "bytes": 630,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8.json",
+              "sha256": "d0f0a55b6204015981c4760f93c42dbb92d72bbc06116d807335bf89bad7b392"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 32.376521,
+              "cap_awake_seconds": 900,
+              "cpu_seconds": 29.812381,
+              "finished_utc": "2026-11-23T21:08:28.140+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8",
+              "launched_utc": "2026-11-23T21:07:55.762+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8-990988847.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1120747520,
+              "peak_sampled_threads": 1,
+              "pid": 43448,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.576650041039102,
+            "dropped": [],
+            "elapsed": 31.620405749999918,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 4,
+            "route": "P8F-01",
+            "sat": {
+              "conflicts": 257,
+              "decisions": 36105,
+              "propagations": 477265,
+              "restarts": 2
+            },
+            "snapshot": {
+              "bytes": 631,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-01.json",
+              "sha256": "e30be0e9d3373fb9667736b827a9996e08702d573aa675b9a1af4b53a825e648"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 32.304308,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 30.125776,
+              "finished_utc": "2026-11-23T21:09:00.449+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-01",
+              "launched_utc": "2026-11-23T21:08:28.144+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-01-991021228.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1116962816,
+              "peak_sampled_threads": 1,
+              "pid": 43734,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 23.0154842910124,
+            "dropped": [],
+            "elapsed": 46.46492883306928,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 14,
+            "route": "P8F-02",
+            "sat": {
+              "conflicts": 6733,
+              "decisions": 519420,
+              "propagations": 18922941,
+              "restarts": 214
+            },
+            "snapshot": {
+              "bytes": 634,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-02.json",
+              "sha256": "e401bc190a3e79c888c67d87481f2ae9fec1dc937613b369bc79272803021f9d"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 46.940874,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 43.166335999999994,
+              "finished_utc": "2026-11-23T21:09:47.396+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-02",
+              "launched_utc": "2026-11-23T21:09:00.455+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-02-991053539.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1528184832,
+              "peak_sampled_threads": 1,
+              "pid": 43957,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.726077666971833,
+            "dropped": [],
+            "elapsed": 25.61074916704092,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 17,
+            "route": "P8F-03",
+            "sat": {
+              "conflicts": 1,
+              "decisions": 0,
+              "propagations": 54187,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 623,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-03.json",
+              "sha256": "20790b614bad71738a09dc01580ac69928f7390609479521fa2acc4c341ebf1c"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 26.260284,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 24.108701,
+              "finished_utc": "2026-11-23T21:10:13.662+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-03",
+              "launched_utc": "2026-11-23T21:09:47.402+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-03-991100485.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 665468928,
+              "peak_sampled_threads": 1,
+              "pid": 44300,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.661150667001493,
+            "dropped": [],
+            "elapsed": 25.488647375022992,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 19,
+            "route": "P8F-04",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 40910,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 624,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-04.json",
+              "sha256": "e9852939e5258c22bc70cd00860e544b3eb71fe1e9591fa5168e848aa6e32004"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 26.256438,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 24.112686,
+              "finished_utc": "2026-11-23T21:10:39.924+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-04",
+              "launched_utc": "2026-11-23T21:10:13.667+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-04-991126751.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 668286976,
+              "peak_sampled_threads": 1,
+              "pid": 44491,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 23.233201124938205,
+            "dropped": [],
+            "elapsed": 32.10296429099981,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 8,
+            "route": "P8F-05",
+            "sat": {
+              "conflicts": 287,
+              "decisions": 27580,
+              "propagations": 507578,
+              "restarts": 4
+            },
+            "snapshot": {
+              "bytes": 630,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-05.json",
+              "sha256": "f2edcf97c399ed541b2adb650934f746b52402768a402922ec6de51a019b59b5"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 32.861768,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 29.765193,
+              "finished_utc": "2026-11-23T21:11:12.791+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-05",
+              "launched_utc": "2026-11-23T21:10:39.929+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-05-991153013.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1122353152,
+              "peak_sampled_threads": 1,
+              "pid": 44684,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.799510749988258,
+            "dropped": [],
+            "elapsed": 31.732370499987155,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 18,
+            "route": "P8F-06",
+            "sat": {
+              "conflicts": 257,
+              "decisions": 35785,
+              "propagations": 477175,
+              "restarts": 2
+            },
+            "snapshot": {
+              "bytes": 631,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-06.json",
+              "sha256": "ee3d0763550f0866950d8e4de14f8381b6fe9261a34bcc0c4237e7eaa33a57e6"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 32.606699,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 29.9673,
+              "finished_utc": "2026-11-23T21:11:45.403+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-06",
+              "launched_utc": "2026-11-23T21:11:12.796+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-06-991185879.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1120337920,
+              "peak_sampled_threads": 1,
+              "pid": 44907,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.657107959035784,
+            "dropped": [],
+            "elapsed": 31.612110457965173,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 13,
+            "route": "P8F-07",
+            "sat": {
+              "conflicts": 201,
+              "decisions": 35889,
+              "propagations": 354536,
+              "restarts": 3
+            },
+            "snapshot": {
+              "bytes": 631,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-07.json",
+              "sha256": "0874415da501ec60145f6bcb10dad7ba7b507f9714aff8f00dc67d4d3dbddeda"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 32.254251,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 29.980313000000002,
+              "finished_utc": "2026-11-23T21:12:17.662+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-07",
+              "launched_utc": "2026-11-23T21:11:45.407+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-07-991218491.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1120370688,
+              "peak_sampled_threads": 1,
+              "pid": 45140,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.608850290998816,
+            "dropped": [],
+            "elapsed": 31.39382666698657,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 26,
+            "route": "P8F-08",
+            "sat": {
+              "conflicts": 249,
+              "decisions": 35777,
+              "propagations": 464332,
+              "restarts": 2
+            },
+            "snapshot": {
+              "bytes": 630,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-08.json",
+              "sha256": "d72b9250adb52b9434d2410e0909c00b331595597fd2d83a3ea948114f5d78b9"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 32.239736,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 29.734612,
+              "finished_utc": "2026-11-23T21:12:49.906+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-08",
+              "launched_utc": "2026-11-23T21:12:17.667+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P8F-08-991250750.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1117569024,
+              "peak_sampled_threads": 1,
+              "pid": 45362,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.69165333302226,
+            "dropped": [
+              4
+            ],
+            "elapsed": 32.09987770905718,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              19,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": null,
+            "route": "P7D-01",
+            "sat": {
+              "conflicts": 330,
+              "decisions": 45177,
+              "propagations": 512209,
+              "restarts": 2
+            },
+            "snapshot": {
+              "bytes": 622,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P7D-01.json",
+              "sha256": "32ef6d3284aa698a8116223ee46ae5784e80ad61af655bd21a0c64f797080e2c"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 32.671733,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 30.307155,
+              "finished_utc": "2026-11-23T21:13:22.583+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P7D-01",
+              "launched_utc": "2026-11-23T21:12:49.911+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P7D-01-991282995.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1157414912,
+              "peak_sampled_threads": 1,
+              "pid": 45597,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.8048933329992,
+            "dropped": [
+              14
+            ],
+            "elapsed": 81.47768579097465,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              17
+            ],
+            "prefix_models": 1,
+            "replaced_pin": null,
+            "route": "P7D-02",
+            "sat": {
+              "conflicts": 35512,
+              "decisions": 923185,
+              "propagations": 91827434,
+              "restarts": 1941
+            },
+            "snapshot": {
+              "bytes": 629,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P7D-02.json",
+              "sha256": "1ba30a4d2cce0f08c4e61674f6311825ae46168a36c5b532ee0404c63ec0a5f3"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 1,
+            "timing": {
+              "awake_seconds": 81.908016,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 75.697233,
+              "finished_utc": "2026-11-23T21:14:44.495+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P7D-02",
+              "launched_utc": "2026-11-23T21:13:22.587+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P7D-02-991315670.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1606008832,
+              "peak_sampled_threads": 1,
+              "pid": 45853,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.594914332963526,
+            "dropped": [
+              17
+            ],
+            "elapsed": 31.357830416993238,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              19,
+              4,
+              8,
+              13,
+              18,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": null,
+            "route": "P7D-03",
+            "sat": {
+              "conflicts": 257,
+              "decisions": 39613,
+              "propagations": 458038,
+              "restarts": 2
+            },
+            "snapshot": {
+              "bytes": 623,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P7D-03.json",
+              "sha256": "ca69e9fd8b7832e5a91fb73fc0bed79899c6bdd47091c70229eae6cf77a5c81a"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 31.887432,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 29.677619,
+              "finished_utc": "2026-11-23T21:15:16.388+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P7D-03",
+              "launched_utc": "2026-11-23T21:14:44.500+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P7D-03-991397583.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1120780288,
+              "peak_sampled_threads": 1,
+              "pid": 46456,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.68410687497817,
+            "dropped": [
+              19
+            ],
+            "elapsed": 31.60058199998457,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              4,
+              8,
+              13,
+              18,
+              17,
+              14
+            ],
+            "prefix_models": 0,
+            "replaced_pin": null,
+            "route": "P7D-04",
+            "sat": {
+              "conflicts": 305,
+              "decisions": 45775,
+              "propagations": 532764,
+              "restarts": 5
+            },
+            "snapshot": {
+              "bytes": 621,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P7D-04.json",
+              "sha256": "31c6cdaa9f10c062bea268dd0cbe7037c023b05c1ffd4ef508a095f43b4b4961"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 32.321619,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 29.949477,
+              "finished_utc": "2026-11-23T21:15:48.714+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P7D-04",
+              "launched_utc": "2026-11-23T21:15:16.393+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P7D-04-991429476.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1121763328,
+              "peak_sampled_threads": 1,
+              "pid": 46679,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 22.734758500009775,
+            "dropped": [
+              4,
+              14
+            ],
+            "elapsed": 57.73440945800394,
+            "nominal_cap": 300,
+            "pins": [
+              26,
+              19,
+              8,
+              13,
+              18,
+              17
+            ],
+            "prefix_models": 1,
+            "replaced_pin": null,
+            "route": "P6D",
+            "sat": {
+              "conflicts": 12795,
+              "decisions": 603165,
+              "propagations": 35112115,
+              "restarts": 625
+            },
+            "snapshot": {
+              "bytes": 623,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P6D.json",
+              "sha256": "eb286e2de648a59f4cc7d67daf8bd9970c98177dc697d5fdfd21c88884a3a812"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 1,
+            "timing": {
+              "awake_seconds": 58.285125,
+              "cap_awake_seconds": 300,
+              "cpu_seconds": 54.100837,
+              "finished_utc": "2026-11-23T21:16:47.005+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P6D",
+              "launched_utc": "2026-11-23T21:15:48.720+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-en1-780-shuffle/P6D-991461802.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1692778496,
+              "peak_sampled_threads": 1,
+              "pid": 46905,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          }
+        ],
+        "order": [
+          {
+            "letter": 4,
+            "margin": 0.10099264265227959
+          },
+          {
+            "letter": 14,
+            "margin": 18.240237336525233
+          },
+          {
+            "letter": 17,
+            "margin": 25.922752677259236
+          },
+          {
+            "letter": 19,
+            "margin": 29.71965818327736
+          },
+          {
+            "letter": 8,
+            "margin": 35.48780404634904
+          },
+          {
+            "letter": 18,
+            "margin": 38.32324748036203
+          },
+          {
+            "letter": 13,
+            "margin": 38.461962978805516
+          },
+          {
+            "letter": 26,
+            "margin": 43.560858939625064
+          }
+        ],
+        "route": null,
+        "status": "RESTRICTED_EXHAUSTED"
+      },
+      "proposal": {
+        "shared_with": "37-opened-en1-780"
+      }
+    },
+    "37-opened-fi0-780": {
+      "decision": {
+        "attempts": [
+          {
+            "build_seconds": 17.44906091701705,
+            "dropped": [],
+            "elapsed": 29.148745374986902,
+            "nominal_cap": 900,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 1,
+            "replaced_pin": null,
+            "route": "P8",
+            "sat": {
+              "conflicts": 2341,
+              "decisions": 602292,
+              "propagations": 5621310,
+              "restarts": 140
+            },
+            "snapshot": {
+              "bytes": 29636,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/P8.json",
+              "sha256": "b73bcc1f36f2d373aae1dfab376e92b4ab58066ce5bfec238ec9748271950526"
+            },
+            "status": "REPLAY",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 29.614663,
+              "cap_awake_seconds": 900,
+              "cpu_seconds": 26.836214000000002,
+              "finished_utc": "2026-11-23T20:55:56.047+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8",
+              "launched_utc": "2026-11-23T20:55:26.433+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/P8-990239521.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 909148160,
+              "peak_sampled_threads": 1,
+              "pid": 37951,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          }
+        ],
+        "build_seconds": 17.44906091701705,
+        "dropped": [],
+        "elapsed": 29.148745374986902,
+        "ending": {
+          "calls": 3846169,
+          "distinct_readings": 1,
+          "enumeration": {
+            "bytes": 3866,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/P8-joint.out.txt",
+            "sha256": "fcadbce030d515420e876d1d5a964dc4bc39a963ab9abd0e0e3714237f4b7b56"
+          },
+          "key_index": 0,
+          "legal_keys": 418527,
+          "prefix_nodes": 0,
+          "projections": 418527,
+          "score_ties": 1,
+          "scored_windows": 247,
+          "selected_sum_log2": -673.6903655673608,
+          "snapshot": {
+            "bytes": 25898,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/P8-joint.selected.json",
+            "sha256": "5cda4755309da6cbb075bb5cc8abeb7e568909abcdeac17f0c374086ba05c532"
+          },
+          "status": "COMPLETE",
+          "stock_sum_log2": -673.6903655673608,
+          "suffix_nodes": 0,
+          "timing": {
+            "awake_seconds": 2.938359,
+            "cap_awake_seconds": 300,
+            "cpu_seconds": 2.5716419999999998,
+            "finished_utc": "2026-11-23T20:55:59.021+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "P8-joint",
+            "launched_utc": "2026-11-23T20:55:56.083+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/P8-joint-990269171.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 164511744,
+            "peak_sampled_threads": 1,
+            "pid": 38159,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "variable_rows": []
+        },
+        "joint": {
+          "calls": 3846169,
+          "distinct_readings": 1,
+          "enumeration": {
+            "bytes": 3866,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/P8-joint.out.txt",
+            "sha256": "fcadbce030d515420e876d1d5a964dc4bc39a963ab9abd0e0e3714237f4b7b56"
+          },
+          "key_index": 0,
+          "legal_keys": 418527,
+          "prefix_nodes": 0,
+          "projections": 418527,
+          "score_ties": 1,
+          "scored_windows": 247,
+          "selected_sum_log2": -673.6903655673608,
+          "snapshot": {
+            "bytes": 25898,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/P8-joint.selected.json",
+            "sha256": "5cda4755309da6cbb075bb5cc8abeb7e568909abcdeac17f0c374086ba05c532"
+          },
+          "status": "COMPLETE",
+          "stock_sum_log2": -673.6903655673608,
+          "suffix_nodes": 0,
+          "timing": {
+            "awake_seconds": 2.938359,
+            "cap_awake_seconds": 300,
+            "cpu_seconds": 2.5716419999999998,
+            "finished_utc": "2026-11-23T20:55:59.021+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "P8-joint",
+            "launched_utc": "2026-11-23T20:55:56.083+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/P8-joint-990269171.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 164511744,
+            "peak_sampled_threads": 1,
+            "pid": 38159,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "variable_rows": []
+        },
+        "nominal_cap": 900,
+        "order": [
+          {
+            "letter": 19,
+            "margin": 25.119662387992783
+          },
+          {
+            "letter": 11,
+            "margin": 28.738539206324248
+          },
+          {
+            "letter": 13,
+            "margin": 34.28943106865495
+          },
+          {
+            "letter": 10,
+            "margin": 38.17346805099846
+          },
+          {
+            "letter": 18,
+            "margin": 38.91237168091243
+          },
+          {
+            "letter": 4,
+            "margin": 39.60541872249084
+          },
+          {
+            "letter": 8,
+            "margin": 39.949497050375285
+          },
+          {
+            "letter": 26,
+            "margin": 42.91489494120981
+          }
+        ],
+        "physical": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "pins": [
+          26,
+          11,
+          8,
+          13,
+          4,
+          18,
+          10,
+          19
+        ],
+        "prefix_models": 1,
+        "replaced_pin": null,
+        "route": "P8",
+        "sat": {
+          "conflicts": 2341,
+          "decisions": 602292,
+          "propagations": 5621310,
+          "restarts": 140
+        },
+        "snapshot": {
+          "bytes": 29636,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/P8.json",
+          "sha256": "b73bcc1f36f2d373aae1dfab376e92b4ab58066ce5bfec238ec9748271950526"
+        },
+        "status": "REPLAY",
+        "suffix_clauses": 0,
+        "text_sha256": "b275daa238a2286d722a5396213fd1fde69cd1bf1d85580b859aa183286741dc",
+        "timing": {
+          "awake_seconds": 29.614663,
+          "cap_awake_seconds": 900,
+          "cpu_seconds": 26.836214000000002,
+          "finished_utc": "2026-11-23T20:55:56.047+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "P8",
+          "launched_utc": "2026-11-23T20:55:26.433+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/P8-990239521.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 909148160,
+          "peak_sampled_threads": 1,
+          "pid": 37951,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "exact_move_entries": 962,
+        "exact_move_rows": 21,
+        "exact_reset_names": 37,
+        "forward": true,
+        "hidden": 247,
+        "hidden_correct": 247,
+        "legal_distinct_key": true,
+        "letters": 1027,
+        "messages": 9,
+        "move_entries": 999,
+        "move_rows": 27,
+        "reset_names": 37,
+        "residuals": [],
+        "reverse": true,
+        "text_sha256": "b275daa238a2286d722a5396213fd1fde69cd1bf1d85580b859aa183286741dc",
+        "total": 1027
+      },
+      "planted": {
+        "all_true_ranks": [
+          1,
+          3177,
+          685,
+          1,
+          1,
+          3649,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          76065,
+          2821,
+          1,
+          77416,
+          1
+        ],
+        "pin_ranks": {
+          "4": 1,
+          "8": 1,
+          "10": 1,
+          "11": 1,
+          "13": 1,
+          "18": 1,
+          "19": 1,
+          "26": 1
+        },
+        "receipt": {
+          "bytes": 25655,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/opened-ranks.txt",
+          "sha256": "47aaea53a67a6eeae4df501d19ba6aaf2c95463f1d11f2f708aa949741f8baf4"
+        },
+        "reset_names_correct": 35,
+        "timing": {
+          "awake_seconds": 0.918459,
+          "cap_awake_seconds": 25,
+          "cpu_seconds": 0.685241,
+          "finished_utc": "2026-11-23T21:32:51.251+00:00",
+          "free_bytes_before": 160153600000,
+          "label": "opened-ranks",
+          "launched_utc": "2026-11-23T21:32:50.333+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/opened-ranks-992483412.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 52330496,
+          "peak_sampled_threads": 1,
+          "pid": 62707,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        },
+        "used_rows": [
+          0,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          24,
+          26
+        ]
+      },
+      "proposal": {
+        "awake_seconds": 106.5480181670282,
+        "pins": [
+          26,
+          11,
+          8,
+          13,
+          4,
+          18,
+          10,
+          19
+        ],
+        "prefix_hits": 742,
+        "proposal": {
+          "bytes": 154282,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/proposal.json",
+          "sha256": "8acf224b5fc79675386e31ae3849ca01d59a195df1b04bb73ca792989fae811c"
+        },
+        "smoother": {
+          "all_observations_per_pass": 780,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.033103637511340434,
+          "iterations": 480,
+          "seconds": 98.25380012509413
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 0.862236,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.630901,
+            "finished_utc": "2026-11-23T20:55:26.277+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T20:55:25.415+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/rank-990238503.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52346880,
+            "peak_sampled_threads": 1,
+            "pid": 37942,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 0.963033,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.805732,
+            "finished_utc": "2026-11-23T20:55:25.411+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "round",
+            "launched_utc": "2026-11-23T20:55:24.448+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/round-990237536.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 26574848,
+            "peak_sampled_threads": 1,
+            "pid": 37933,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smooth": {
+            "awake_seconds": 104.682383,
+            "cap_awake_seconds": 595.9999723329674,
+            "cpu_seconds": 95.893604,
+            "finished_utc": "2026-11-23T20:55:24.443+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "smooth",
+            "launched_utc": "2026-11-23T20:53:39.761+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780/smooth-990132849.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 102924288,
+            "peak_sampled_threads": 1,
+            "pid": 37170,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      }
+    },
+    "37-opened-fi0-780-shuffle": {
+      "decision": {
+        "attempts": [
+          {
+            "build_seconds": 17.107899958034977,
+            "dropped": [],
+            "elapsed": 28.476040999987163,
+            "nominal_cap": 900,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 1,
+            "replaced_pin": null,
+            "route": "P8",
+            "sat": {
+              "conflicts": 2341,
+              "decisions": 602292,
+              "propagations": 5621312,
+              "restarts": 140
+            },
+            "snapshot": {
+              "bytes": 635,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8.json",
+              "sha256": "512b1c626effac5d58dff9fb446fb8a01140b78c84ae2d08e748e9bf686753e9"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 1,
+            "timing": {
+              "awake_seconds": 29.175835,
+              "cap_awake_seconds": 900,
+              "cpu_seconds": 26.769631999999998,
+              "finished_utc": "2026-11-23T21:17:16.265+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8",
+              "launched_utc": "2026-11-23T21:16:47.090+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8-991520172.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 908181504,
+              "peak_sampled_threads": 1,
+              "pid": 47324,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 17.088974624988623,
+            "dropped": [],
+            "elapsed": 20.00243383401539,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 19,
+            "route": "P8F-01",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 31431,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 621,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-01.json",
+              "sha256": "90c27a6176b1b0440372b2ad146d88ab9143942347dc47d2c8b91c6d75f65c38"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 20.48995,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 19.108326,
+              "finished_utc": "2026-11-23T21:17:36.761+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-01",
+              "launched_utc": "2026-11-23T21:17:16.271+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-01-991549353.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 540098560,
+              "peak_sampled_threads": 1,
+              "pid": 47532,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 17.157547540962696,
+            "dropped": [],
+            "elapsed": 20.051091582980007,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 11,
+            "route": "P8F-02",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 6769,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 621,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-02.json",
+              "sha256": "69ad1b2ea71225b0d4af418a986eb904312526e405afd0b82bf5ef850d9e9557"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 20.86486,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 19.183765,
+              "finished_utc": "2026-11-23T21:17:57.630+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-02",
+              "launched_utc": "2026-11-23T21:17:36.765+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-02-991569847.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 541360128,
+              "peak_sampled_threads": 1,
+              "pid": 47670,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 17.29515095904935,
+            "dropped": [],
+            "elapsed": 27.643704209011048,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 13,
+            "route": "P8F-03",
+            "sat": {
+              "conflicts": 2157,
+              "decisions": 468168,
+              "propagations": 3497589,
+              "restarts": 108
+            },
+            "snapshot": {
+              "bytes": 633,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-03.json",
+              "sha256": "7f5a64906bfe4ee60a6744f6b242a950c8d772dbb9c9fa48cf120af954a34364"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 28.041671,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 26.084629,
+              "finished_utc": "2026-11-23T21:18:25.676+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-03",
+              "launched_utc": "2026-11-23T21:17:57.635+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-03-991590717.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 917979136,
+              "peak_sampled_threads": 1,
+              "pid": 47823,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 17.30058033298701,
+            "dropped": [],
+            "elapsed": 20.300722707994282,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 10,
+            "route": "P8F-04",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 27904,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 621,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-04.json",
+              "sha256": "2f7722d960fac80766a69cf4caad11b2459c732ce210c993c0fbdb7dba9a302f"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 20.966439,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 19.231085,
+              "finished_utc": "2026-11-23T21:18:46.647+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-04",
+              "launched_utc": "2026-11-23T21:18:25.681+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-04-991618763.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 541900800,
+              "peak_sampled_threads": 1,
+              "pid": 48019,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 17.07383941602893,
+            "dropped": [],
+            "elapsed": 19.937366790953092,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 18,
+            "route": "P8F-05",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 32644,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 621,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-05.json",
+              "sha256": "31f978bb2c13bd44edfa423928f31c8a1743ff25d5cdad7e311d3e7e0f528a3c"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 20.706845,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 19.055502999999998,
+              "finished_utc": "2026-11-23T21:19:07.359+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-05",
+              "launched_utc": "2026-11-23T21:18:46.653+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-05-991639735.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 541769728,
+              "peak_sampled_threads": 1,
+              "pid": 48170,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 16.928466000012122,
+            "dropped": [],
+            "elapsed": 19.809543209034018,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 4,
+            "route": "P8F-06",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 19455,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 622,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-06.json",
+              "sha256": "cc5378691f9a1f6279abe5b12dab610b4517daee25f7bd9edc53bcafb583a294"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 20.40363,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 19.018351,
+              "finished_utc": "2026-11-23T21:19:27.768+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-06",
+              "launched_utc": "2026-11-23T21:19:07.364+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-06-991660447.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 539885568,
+              "peak_sampled_threads": 1,
+              "pid": 48315,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 16.53387720801402,
+            "dropped": [],
+            "elapsed": 19.449063666979782,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 8,
+            "route": "P8F-07",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 10903,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 621,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-07.json",
+              "sha256": "dbf17fdcee808cbfec514f28389abd96d3d577c3e50c16ed301a35070af724d7"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 20.037381,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 19.059713000000002,
+              "finished_utc": "2026-11-23T21:19:47.811+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-07",
+              "launched_utc": "2026-11-23T21:19:27.773+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-07-991680855.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 541261824,
+              "peak_sampled_threads": 1,
+              "pid": 48461,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 16.35675120796077,
+            "dropped": [],
+            "elapsed": 19.039325625053607,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 26,
+            "route": "P8F-08",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 33,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 618,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-08.json",
+              "sha256": "53544b37e29afb80e23762855bdf45ca973f191ebad23953a47afb753bbc116b"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 19.694993,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 18.927733,
+              "finished_utc": "2026-11-23T21:20:07.511+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8F-08",
+              "launched_utc": "2026-11-23T21:19:47.816+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P8F-08-991700898.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 541245440,
+              "peak_sampled_threads": 1,
+              "pid": 48602,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 15.876788250054233,
+            "dropped": [
+              19
+            ],
+            "elapsed": 26.951480583054945,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              10
+            ],
+            "prefix_models": 1,
+            "replaced_pin": null,
+            "route": "P7D-01",
+            "sat": {
+              "conflicts": 2517,
+              "decisions": 1196524,
+              "propagations": 6241061,
+              "restarts": 324
+            },
+            "snapshot": {
+              "bytes": 628,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P7D-01.json",
+              "sha256": "6224d2ffd0d53fd5a042a7165b09ac681ffcbe5582ef9ef2b837d39641152100"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 1,
+            "timing": {
+              "awake_seconds": 27.402447,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 26.870843999999998,
+              "finished_utc": "2026-11-23T21:20:34.918+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P7D-01",
+              "launched_utc": "2026-11-23T21:20:07.516+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P7D-01-991720598.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 870154240,
+              "peak_sampled_threads": 1,
+              "pid": 48739,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 16.018047958030365,
+            "dropped": [
+              11
+            ],
+            "elapsed": 27.55968645797111,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              8,
+              13,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 1,
+            "replaced_pin": null,
+            "route": "P7D-02",
+            "sat": {
+              "conflicts": 2692,
+              "decisions": 527500,
+              "propagations": 7922097,
+              "restarts": 223
+            },
+            "snapshot": {
+              "bytes": 626,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P7D-02.json",
+              "sha256": "30a631c78867864b6df425ce8d72aac8fcb009554adffea65aebf4f839903244"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 1,
+            "timing": {
+              "awake_seconds": 27.907999,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 27.388889,
+              "finished_utc": "2026-11-23T21:21:02.832+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P7D-02",
+              "launched_utc": "2026-11-23T21:20:34.924+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P7D-02-991748005.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 922288128,
+              "peak_sampled_threads": 1,
+              "pid": 48930,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 15.723764708032832,
+            "dropped": [
+              13
+            ],
+            "elapsed": 26.944818999967538,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              11,
+              8,
+              4,
+              18,
+              10,
+              19
+            ],
+            "prefix_models": 1,
+            "replaced_pin": null,
+            "route": "P7D-03",
+            "sat": {
+              "conflicts": 2497,
+              "decisions": 633826,
+              "propagations": 7163556,
+              "restarts": 213
+            },
+            "snapshot": {
+              "bytes": 627,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P7D-03.json",
+              "sha256": "a67497b06561aa9ddd7fc958c7dfcd8fad35cecdb568b94b65f7af53f5f16a43"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 1,
+            "timing": {
+              "awake_seconds": 27.348068,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 26.821268999999997,
+              "finished_utc": "2026-11-23T21:21:30.184+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P7D-03",
+              "launched_utc": "2026-11-23T21:21:02.836+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P7D-03-991775918.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 934592512,
+              "peak_sampled_threads": 1,
+              "pid": 49133,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 16.13879195798654,
+            "dropped": [
+              10
+            ],
+            "elapsed": 26.625831416924484,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              11,
+              8,
+              13,
+              4,
+              18,
+              19
+            ],
+            "prefix_models": 1,
+            "replaced_pin": null,
+            "route": "P7D-04",
+            "sat": {
+              "conflicts": 2341,
+              "decisions": 602292,
+              "propagations": 5621312,
+              "restarts": 140
+            },
+            "snapshot": {
+              "bytes": 626,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P7D-04.json",
+              "sha256": "88ee1379988101b5d54dbcc1dbe91e4e75b0192e7da90e9b8c63562e52adb68d"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 1,
+            "timing": {
+              "awake_seconds": 27.030185,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 26.439339999999998,
+              "finished_utc": "2026-11-23T21:21:57.219+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P7D-04",
+              "launched_utc": "2026-11-23T21:21:30.189+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P7D-04-991803271.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 920748032,
+              "peak_sampled_threads": 1,
+              "pid": 49365,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 15.828668999951333,
+            "dropped": [
+              19,
+              11
+            ],
+            "elapsed": 26.811744916951284,
+            "nominal_cap": 300,
+            "pins": [
+              26,
+              8,
+              13,
+              4,
+              18,
+              10
+            ],
+            "prefix_models": 1,
+            "replaced_pin": null,
+            "route": "P6D",
+            "sat": {
+              "conflicts": 2712,
+              "decisions": 665692,
+              "propagations": 7066928,
+              "restarts": 194
+            },
+            "snapshot": {
+              "bytes": 619,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P6D.json",
+              "sha256": "eeefb016382b1609ce704b5720dc70f02c73853c7705a34255c9deb468527309"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 1,
+            "timing": {
+              "awake_seconds": 27.130888,
+              "cap_awake_seconds": 300,
+              "cpu_seconds": 26.348066,
+              "finished_utc": "2026-11-23T21:22:24.356+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P6D",
+              "launched_utc": "2026-11-23T21:21:57.225+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi0-780-shuffle/P6D-991830306.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 951795712,
+              "peak_sampled_threads": 1,
+              "pid": 49558,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          }
+        ],
+        "order": [
+          {
+            "letter": 19,
+            "margin": 25.119662387992783
+          },
+          {
+            "letter": 11,
+            "margin": 28.738539206324248
+          },
+          {
+            "letter": 13,
+            "margin": 34.28943106865495
+          },
+          {
+            "letter": 10,
+            "margin": 38.17346805099846
+          },
+          {
+            "letter": 18,
+            "margin": 38.91237168091243
+          },
+          {
+            "letter": 4,
+            "margin": 39.60541872249084
+          },
+          {
+            "letter": 8,
+            "margin": 39.949497050375285
+          },
+          {
+            "letter": 26,
+            "margin": 42.91489494120981
+          }
+        ],
+        "route": null,
+        "status": "RESTRICTED_EXHAUSTED"
+      },
+      "proposal": {
+        "shared_with": "37-opened-fi0-780"
+      }
+    },
+    "37-opened-fi1-780": {
+      "decision": {
+        "attempts": [
+          {
+            "build_seconds": 22.26294499996584,
+            "dropped": [],
+            "elapsed": 52.9779622919159,
+            "nominal_cap": 900,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 36,
+            "replaced_pin": null,
+            "route": "P8",
+            "sat": {
+              "conflicts": 10332,
+              "decisions": 1552744,
+              "propagations": 21726089,
+              "restarts": 412
+            },
+            "snapshot": {
+              "bytes": 29611,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/P8.json",
+              "sha256": "5470e18c2f5122bd21234c21659d62b2ff9e41b008272381e1956602d5628540"
+            },
+            "status": "REPLAY",
+            "suffix_clauses": 35,
+            "timing": {
+              "awake_seconds": 53.531725,
+              "cap_awake_seconds": 900,
+              "cpu_seconds": 48.985081,
+              "finished_utc": "2026-11-23T20:58:38.358+00:00",
+              "free_bytes_before": 160563200000,
+              "label": "P8",
+              "launched_utc": "2026-11-23T20:57:44.827+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/P8-990377914.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1511276544,
+              "peak_sampled_threads": 1,
+              "pid": 38928,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          }
+        ],
+        "build_seconds": 22.26294499996584,
+        "dropped": [],
+        "elapsed": 52.9779622919159,
+        "ending": {
+          "calls": 23077014,
+          "distinct_readings": 1542,
+          "enumeration": {
+            "bytes": 3879,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/P8-joint.out.txt",
+            "sha256": "937c77c31658530f7df29327169e02b4e424ba8b47063fd07f1aa014de12f171"
+          },
+          "key_index": 4684,
+          "legal_keys": 26380,
+          "prefix_nodes": 0,
+          "projections": 26380,
+          "score_ties": 1,
+          "scored_windows": 247,
+          "selected_sum_log2": -1482.7974939694611,
+          "snapshot": {
+            "bytes": 25880,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/P8-joint.selected.json",
+            "sha256": "078da84dfa5230aca3364dcff3dc7b75eaf8b9c6528ac10787688b0cfd1686fd"
+          },
+          "status": "COMPLETE",
+          "stock_sum_log2": -1527.6217509156795,
+          "suffix_nodes": 0,
+          "timing": {
+            "awake_seconds": 5.705249,
+            "cap_awake_seconds": 300,
+            "cpu_seconds": 5.107375,
+            "finished_utc": "2026-11-23T20:58:44.101+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "P8-joint",
+            "launched_utc": "2026-11-23T20:58:38.395+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/P8-joint-990431483.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 137822208,
+            "peak_sampled_threads": 1,
+            "pid": 39318,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "variable_rows": [
+            16,
+            23
+          ]
+        },
+        "joint": {
+          "calls": 23077014,
+          "distinct_readings": 1542,
+          "enumeration": {
+            "bytes": 3879,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/P8-joint.out.txt",
+            "sha256": "937c77c31658530f7df29327169e02b4e424ba8b47063fd07f1aa014de12f171"
+          },
+          "key_index": 4684,
+          "legal_keys": 26380,
+          "prefix_nodes": 0,
+          "projections": 26380,
+          "score_ties": 1,
+          "scored_windows": 247,
+          "selected_sum_log2": -1482.7974939694611,
+          "snapshot": {
+            "bytes": 25880,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/P8-joint.selected.json",
+            "sha256": "078da84dfa5230aca3364dcff3dc7b75eaf8b9c6528ac10787688b0cfd1686fd"
+          },
+          "status": "COMPLETE",
+          "stock_sum_log2": -1527.6217509156795,
+          "suffix_nodes": 0,
+          "timing": {
+            "awake_seconds": 5.705249,
+            "cap_awake_seconds": 300,
+            "cpu_seconds": 5.107375,
+            "finished_utc": "2026-11-23T20:58:44.101+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "P8-joint",
+            "launched_utc": "2026-11-23T20:58:38.395+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/P8-joint-990431483.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 137822208,
+            "peak_sampled_threads": 1,
+            "pid": 39318,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "variable_rows": [
+            16,
+            23
+          ]
+        },
+        "nominal_cap": 900,
+        "order": [
+          {
+            "letter": 11,
+            "margin": 27.478513306145345
+          },
+          {
+            "letter": 19,
+            "margin": 28.755079172809115
+          },
+          {
+            "letter": 20,
+            "margin": 37.4230165621452
+          },
+          {
+            "letter": 4,
+            "margin": 39.18796415415596
+          },
+          {
+            "letter": 13,
+            "margin": 39.27850436786875
+          },
+          {
+            "letter": 8,
+            "margin": 39.52121982415798
+          },
+          {
+            "letter": 10,
+            "margin": 40.001826309903514
+          },
+          {
+            "letter": 26,
+            "margin": 42.43217911837007
+          }
+        ],
+        "physical": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "pins": [
+          26,
+          19,
+          10,
+          8,
+          11,
+          13,
+          4,
+          20
+        ],
+        "prefix_models": 36,
+        "replaced_pin": null,
+        "route": "P8",
+        "sat": {
+          "conflicts": 10332,
+          "decisions": 1552744,
+          "propagations": 21726089,
+          "restarts": 412
+        },
+        "snapshot": {
+          "bytes": 29611,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/P8.json",
+          "sha256": "5470e18c2f5122bd21234c21659d62b2ff9e41b008272381e1956602d5628540"
+        },
+        "status": "REPLAY",
+        "suffix_clauses": 35,
+        "text_sha256": "a004916f8a53564a7e03d4a64dec17e1cfc6c97fe650801d372b3355b11a44cd",
+        "timing": {
+          "awake_seconds": 53.531725,
+          "cap_awake_seconds": 900,
+          "cpu_seconds": 48.985081,
+          "finished_utc": "2026-11-23T20:58:38.358+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "P8",
+          "launched_utc": "2026-11-23T20:57:44.827+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/P8-990377914.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 1511276544,
+          "peak_sampled_threads": 1,
+          "pid": 38928,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1026,
+        "decoded": true,
+        "exact_move_entries": 987,
+        "exact_move_rows": 25,
+        "exact_reset_names": 37,
+        "forward": true,
+        "hidden": 247,
+        "hidden_correct": 246,
+        "legal_distinct_key": true,
+        "letters": 1027,
+        "messages": 9,
+        "move_entries": 999,
+        "move_rows": 27,
+        "reset_names": 37,
+        "residuals": [
+          [
+            7,
+            108,
+            11,
+            17
+          ]
+        ],
+        "reverse": true,
+        "text_sha256": "a004916f8a53564a7e03d4a64dec17e1cfc6c97fe650801d372b3355b11a44cd",
+        "total": 1027
+      },
+      "planted": {
+        "all_true_ranks": [
+          1,
+          45,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5333,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          6190,
+          1,
+          93,
+          1
+        ],
+        "pin_ranks": {
+          "4": 1,
+          "8": 1,
+          "10": 1,
+          "11": 1,
+          "13": 1,
+          "19": 1,
+          "20": 1,
+          "26": 1
+        },
+        "receipt": {
+          "bytes": 25641,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/opened-ranks.txt",
+          "sha256": "aef31b4cc3dc22cdc430bf9b11c073cdfe2838aa8f60ef9a679265af53002e5a"
+        },
+        "reset_names_correct": 37,
+        "timing": {
+          "awake_seconds": 0.741104,
+          "cap_awake_seconds": 25,
+          "cpu_seconds": 0.663628,
+          "finished_utc": "2026-11-23T21:32:52.056+00:00",
+          "free_bytes_before": 160153600000,
+          "label": "opened-ranks",
+          "launched_utc": "2026-11-23T21:32:51.315+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/opened-ranks-992484394.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 52330496,
+          "peak_sampled_threads": 1,
+          "pid": 62731,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        },
+        "used_rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          24,
+          25,
+          26
+        ]
+      },
+      "proposal": {
+        "awake_seconds": 105.64784349990077,
+        "pins": [
+          26,
+          19,
+          10,
+          8,
+          11,
+          13,
+          4,
+          20
+        ],
+        "prefix_hits": 771,
+        "proposal": {
+          "bytes": 154305,
+          "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/proposal.json",
+          "sha256": "d8fbacad7661b7ffc69a4ec788ceedc7697a8c7bdbc4002864c09f8f31c47c4b"
+        },
+        "smoother": {
+          "all_observations_per_pass": 780,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.006034683817019304,
+          "iterations": 480,
+          "seconds": 96.54419454198796
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 1.037806,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.591974,
+            "finished_utc": "2026-11-23T20:57:44.697+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T20:57:43.659+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/rank-990376747.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52346880,
+            "peak_sampled_threads": 1,
+            "pid": 38915,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 1.131966,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.8356849999999999,
+            "finished_utc": "2026-11-23T20:57:43.657+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "round",
+            "launched_utc": "2026-11-23T20:57:42.525+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/round-990375612.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 2064384,
+            "peak_sampled_threads": 1,
+            "pid": 38905,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smooth": {
+            "awake_seconds": 103.441166,
+            "cap_awake_seconds": 595.9999581250595,
+            "cpu_seconds": 95.72357699999999,
+            "finished_utc": "2026-11-23T20:57:42.522+00:00",
+            "free_bytes_before": 160563200000,
+            "label": "smooth",
+            "launched_utc": "2026-11-23T20:55:59.080+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780/smooth-990272168.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 106151936,
+            "peak_sampled_threads": 1,
+            "pid": 38181,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      }
+    },
+    "37-opened-fi1-780-shuffle": {
+      "decision": {
+        "attempts": [
+          {
+            "build_seconds": 20.144180916948244,
+            "dropped": [],
+            "elapsed": 66.58773979207035,
+            "nominal_cap": 900,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 218,
+            "replaced_pin": null,
+            "route": "P8",
+            "sat": {
+              "conflicts": 11287,
+              "decisions": 6028879,
+              "propagations": 33509493,
+              "restarts": 505
+            },
+            "snapshot": {
+              "bytes": 646,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8.json",
+              "sha256": "551c8d7508d984edf738c8167c4325f3c8f67ab329d6023370d695e3c20bd5b9"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 218,
+            "timing": {
+              "awake_seconds": 67.116264,
+              "cap_awake_seconds": 900,
+              "cpu_seconds": 65.851653,
+              "finished_utc": "2026-11-23T21:23:31.610+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P8",
+              "launched_utc": "2026-11-23T21:22:24.494+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8-991857575.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1490829312,
+              "peak_sampled_threads": 1,
+              "pid": 51826,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 19.00173699995503,
+            "dropped": [],
+            "elapsed": 34.725968207931146,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 11,
+            "route": "P8F-01",
+            "sat": {
+              "conflicts": 5119,
+              "decisions": 424241,
+              "propagations": 12687193,
+              "restarts": 177
+            },
+            "snapshot": {
+              "bytes": 636,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-01.json",
+              "sha256": "373324b8f369fe5aec7ddd946dc37171d5e4c1f07aa0ea954d200dd7880a1af2"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 35.164586,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 34.500183,
+              "finished_utc": "2026-11-23T21:24:06.780+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P8F-01",
+              "launched_utc": "2026-11-23T21:23:31.616+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-01-991924697.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1285865472,
+              "peak_sampled_threads": 1,
+              "pid": 52813,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 20.393527665990405,
+            "dropped": [],
+            "elapsed": 28.14977687492501,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 19,
+            "route": "P8F-02",
+            "sat": {
+              "conflicts": 200,
+              "decisions": 35725,
+              "propagations": 395697,
+              "restarts": 5
+            },
+            "snapshot": {
+              "bytes": 630,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-02.json",
+              "sha256": "f49b682577646273da629257305c19b787168dd60032772d5c18ec5819f1e703"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 28.69368,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 27.843631000000002,
+              "finished_utc": "2026-11-23T21:24:35.478+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P8F-02",
+              "launched_utc": "2026-11-23T21:24:06.784+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-02-991959865.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1055801344,
+              "peak_sampled_threads": 1,
+              "pid": 53383,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 20.26527420792263,
+            "dropped": [],
+            "elapsed": 28.399851666996256,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 20,
+            "route": "P8F-03",
+            "sat": {
+              "conflicts": 93,
+              "decisions": 9244,
+              "propagations": 246089,
+              "restarts": 1
+            },
+            "snapshot": {
+              "bytes": 628,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-03.json",
+              "sha256": "744d70db9a23bb8a6037b2b82319abaffbaf144a4d826d6e4fc2fbcfb3aed8dd"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 28.950592,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 28.130438,
+              "finished_utc": "2026-11-23T21:25:04.434+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P8F-03",
+              "launched_utc": "2026-11-23T21:24:35.483+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-03-991988564.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1074757632,
+              "peak_sampled_threads": 1,
+              "pid": 53781,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 19.920022875070572,
+            "dropped": [],
+            "elapsed": 36.39071262499783,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 4,
+            "route": "P8F-04",
+            "sat": {
+              "conflicts": 6493,
+              "decisions": 501228,
+              "propagations": 12555221,
+              "restarts": 316
+            },
+            "snapshot": {
+              "bytes": 636,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-04.json",
+              "sha256": "247024fe7c5c94d04a0946bd13a7c00dc0acf1f87de7ec688ac07185a29e31b2"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 36.782512,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 36.332747,
+              "finished_utc": "2026-11-23T21:25:41.221+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P8F-04",
+              "launched_utc": "2026-11-23T21:25:04.439+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-04-992017520.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1392607232,
+              "peak_sampled_threads": 1,
+              "pid": 54191,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 20.49005008302629,
+            "dropped": [],
+            "elapsed": 31.981534082908183,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 13,
+            "route": "P8F-05",
+            "sat": {
+              "conflicts": 2877,
+              "decisions": 370443,
+              "propagations": 3994333,
+              "restarts": 52
+            },
+            "snapshot": {
+              "bytes": 634,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-05.json",
+              "sha256": "e265a12d6e487065f7cfa7b20b1ea10e84c4e633c9fba7c6d847578ec4083e8d"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 32.563808,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 31.280415,
+              "finished_utc": "2026-11-23T21:26:13.791+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P8F-05",
+              "launched_utc": "2026-11-23T21:25:41.227+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-05-992054308.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1285439488,
+              "peak_sampled_threads": 1,
+              "pid": 54748,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 19.048832374974154,
+            "dropped": [],
+            "elapsed": 21.644184959004633,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 8,
+            "route": "P8F-06",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 32216,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 624,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-06.json",
+              "sha256": "99eb599be377e2f7da802a9b99880494851f5beca2cb1e5fc643cf9c25e8ff2d"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 22.25449,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 21.806794,
+              "finished_utc": "2026-11-23T21:26:36.050+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P8F-06",
+              "launched_utc": "2026-11-23T21:26:13.796+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-06-992086877.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 658194432,
+              "peak_sampled_threads": 1,
+              "pid": 55244,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 19.726805125013925,
+            "dropped": [],
+            "elapsed": 27.60317312506959,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 10,
+            "route": "P8F-07",
+            "sat": {
+              "conflicts": 221,
+              "decisions": 44476,
+              "propagations": 386128,
+              "restarts": 8
+            },
+            "snapshot": {
+              "bytes": 630,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-07.json",
+              "sha256": "c525266862b01ff9139e09e46755378ca505d3b05c4323e93e948fb7e1c1e7e9"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 28.105662,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 27.413947,
+              "finished_utc": "2026-11-23T21:27:04.161+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P8F-07",
+              "launched_utc": "2026-11-23T21:26:36.055+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-07-992109136.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1082916864,
+              "peak_sampled_threads": 1,
+              "pid": 55703,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 21.112229541991837,
+            "dropped": [],
+            "elapsed": 23.774046916980296,
+            "nominal_cap": 150,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 0,
+            "replaced_pin": 26,
+            "route": "P8F-08",
+            "sat": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 51632,
+              "restarts": 0
+            },
+            "snapshot": {
+              "bytes": 624,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-08.json",
+              "sha256": "c74aed7936e605747f51d411ebba26687c1ac8e441bc0452735fb97994025db6"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 0,
+            "timing": {
+              "awake_seconds": 24.466098,
+              "cap_awake_seconds": 150,
+              "cpu_seconds": 24.173986000000003,
+              "finished_utc": "2026-11-23T21:27:28.632+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P8F-08",
+              "launched_utc": "2026-11-23T21:27:04.166+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P8F-08-992137246.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 661700608,
+              "peak_sampled_threads": 1,
+              "pid": 56360,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 19.809852249920368,
+            "dropped": [
+              11
+            ],
+            "elapsed": 62.9495587090496,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 125,
+            "replaced_pin": null,
+            "route": "P7D-01",
+            "sat": {
+              "conflicts": 15992,
+              "decisions": 807145,
+              "propagations": 41557888,
+              "restarts": 1127
+            },
+            "snapshot": {
+              "bytes": 637,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P7D-01.json",
+              "sha256": "8a9e6dd2c3acb92cbdf868dced24812be90aa81d04d1ee4dbcad287c18c6f41c"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 125,
+            "timing": {
+              "awake_seconds": 63.441778,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 62.632688,
+              "finished_utc": "2026-11-23T21:28:32.079+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P7D-01",
+              "launched_utc": "2026-11-23T21:27:28.637+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P7D-01-992161718.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1534754816,
+              "peak_sampled_threads": 1,
+              "pid": 56533,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 19.40783220808953,
+            "dropped": [
+              19
+            ],
+            "elapsed": 61.060560125042684,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              10,
+              8,
+              11,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 193,
+            "replaced_pin": null,
+            "route": "P7D-02",
+            "sat": {
+              "conflicts": 9949,
+              "decisions": 7103051,
+              "propagations": 26189167,
+              "restarts": 385
+            },
+            "snapshot": {
+              "bytes": 637,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P7D-02.json",
+              "sha256": "256df74ce6480d7e326eb76b7dc350edfbea5776d9421b7b2f1167aa5035d1e6"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 193,
+            "timing": {
+              "awake_seconds": 61.499745,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 61.005151,
+              "finished_utc": "2026-11-23T21:29:33.584+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P7D-02",
+              "launched_utc": "2026-11-23T21:28:32.084+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P7D-02-992225164.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1526218752,
+              "peak_sampled_threads": 1,
+              "pid": 59256,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 20.06312645901926,
+            "dropped": [
+              20
+            ],
+            "elapsed": 58.74317316606175,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              4
+            ],
+            "prefix_models": 157,
+            "replaced_pin": null,
+            "route": "P7D-03",
+            "sat": {
+              "conflicts": 10402,
+              "decisions": 2954307,
+              "propagations": 23091049,
+              "restarts": 405
+            },
+            "snapshot": {
+              "bytes": 637,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P7D-03.json",
+              "sha256": "45adc4599662ec058d14cf7368126b8106d4a51288f8849e1c1a300ebc5bf99d"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 157,
+            "timing": {
+              "awake_seconds": 59.350182,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 58.684366000000004,
+              "finished_utc": "2026-11-23T21:30:32.939+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P7D-03",
+              "launched_utc": "2026-11-23T21:29:33.589+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P7D-03-992286669.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1516421120,
+              "peak_sampled_threads": 1,
+              "pid": 60162,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 20.12482991698198,
+            "dropped": [
+              4
+            ],
+            "elapsed": 68.49555774999317,
+            "nominal_cap": 200,
+            "pins": [
+              26,
+              19,
+              10,
+              8,
+              11,
+              13,
+              20
+            ],
+            "prefix_models": 246,
+            "replaced_pin": null,
+            "route": "P7D-04",
+            "sat": {
+              "conflicts": 13080,
+              "decisions": 832769,
+              "propagations": 29188887,
+              "restarts": 695
+            },
+            "snapshot": {
+              "bytes": 637,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P7D-04.json",
+              "sha256": "0119f22a0b4ba85d510f275aa95f9266c0ee1ba137feb0f9f08eae6f4f6e2a78"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 246,
+            "timing": {
+              "awake_seconds": 68.979653,
+              "cap_awake_seconds": 200,
+              "cpu_seconds": 68.04078200000001,
+              "finished_utc": "2026-11-23T21:31:41.924+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P7D-04",
+              "launched_utc": "2026-11-23T21:30:32.944+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P7D-04-992346024.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1566179328,
+              "peak_sampled_threads": 1,
+              "pid": 60990,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          },
+          {
+            "build_seconds": 20.150268957950175,
+            "dropped": [
+              11,
+              19
+            ],
+            "elapsed": 66.07703670801129,
+            "nominal_cap": 300,
+            "pins": [
+              26,
+              10,
+              8,
+              13,
+              4,
+              20
+            ],
+            "prefix_models": 117,
+            "replaced_pin": null,
+            "route": "P6D",
+            "sat": {
+              "conflicts": 15274,
+              "decisions": 848475,
+              "propagations": 38011072,
+              "restarts": 714
+            },
+            "snapshot": {
+              "bytes": 629,
+              "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P6D.json",
+              "sha256": "c37ba6735826b030b9beb018a8937bc23a58f895c38be8e9eb0fa59ffb25b958"
+            },
+            "status": "RESTRICTED_EXHAUSTED",
+            "suffix_clauses": 117,
+            "timing": {
+              "awake_seconds": 66.524197,
+              "cap_awake_seconds": 300,
+              "cpu_seconds": 65.657276,
+              "finished_utc": "2026-11-23T21:32:48.455+00:00",
+              "free_bytes_before": 160153600000,
+              "label": "P6D",
+              "launched_utc": "2026-11-23T21:31:41.931+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/jointend780_37_1707/solver/runs/37-opened-fi1-780-shuffle/P6D-992415010.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 1607843840,
+              "peak_sampled_threads": 1,
+              "pid": 62080,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            }
+          }
+        ],
+        "order": [
+          {
+            "letter": 11,
+            "margin": 27.478513306145345
+          },
+          {
+            "letter": 19,
+            "margin": 28.755079172809115
+          },
+          {
+            "letter": 20,
+            "margin": 37.4230165621452
+          },
+          {
+            "letter": 4,
+            "margin": 39.18796415415596
+          },
+          {
+            "letter": 13,
+            "margin": 39.27850436786875
+          },
+          {
+            "letter": 8,
+            "margin": 39.52121982415798
+          },
+          {
+            "letter": 10,
+            "margin": 40.001826309903514
+          },
+          {
+            "letter": 26,
+            "margin": 42.43217911837007
+          }
+        ],
+        "route": null,
+        "status": "RESTRICTED_EXHAUSTED"
+      },
+      "proposal": {
+        "shared_with": "37-opened-fi1-780"
+      }
+    }
+  },
+  "exhausted": 4,
+  "freeze_commit": "543f52e983f5429cadc140113eb4f0cb22ff8ffb",
+  "incomplete": 0,
+  "keys": 0,
+  "passed": true,
+  "qualifying": 4,
+  "remaining_awake_seconds": 6281.954,
+  "shuffles": {
+    "37-opened-en0-780-shuffle": "RESTRICTED_EXHAUSTED",
+    "37-opened-en1-780-shuffle": "RESTRICTED_EXHAUSTED",
+    "37-opened-fi0-780-shuffle": "RESTRICTED_EXHAUSTED",
+    "37-opened-fi1-780-shuffle": "RESTRICTED_EXHAUSTED"
+  },
+  "status": "PASS",
+  "utc": "2026-11-23T21:32:52.067+00:00"
+}
