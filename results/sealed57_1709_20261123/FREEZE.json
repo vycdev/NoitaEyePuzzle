@@ -1,0 +1,557 @@
+{
+  "acceptance": "At least three legal exact replays of all nine messages, zero shuffle witnesses. Only an unrestricted proof is recorded as proved keyless. A cap or a six-row-bound proof leaves global keylessness unresolved.",
+  "case_order": [
+    "en0",
+    "en1",
+    "fi0",
+    "fi1",
+    "en0-shuffle",
+    "en1-shuffle",
+    "fi0-shuffle",
+    "fi1-shuffle"
+  ],
+  "code": {
+    "results/exacthit57_1708_20261123/FREEZE.json": {
+      "bytes": 9507,
+      "path": "results/exacthit57_1708_20261123/FREEZE.json",
+      "sha256": "59fb6eeccb86d75d283e53167faf590e5e5a93f560b42bf6f3204ef9a464c785"
+    },
+    "results/multistart43_1705_20261123/FREEZE.json": {
+      "bytes": 25368,
+      "path": "results/multistart43_1705_20261123/FREEZE.json",
+      "sha256": "c4edaf7da490d70c9b89473c9b269ebf4811fc4aa07ca106226bd91df8b912f2"
+    },
+    "scripts/ch1704_inputs.py": {
+      "bytes": 11622,
+      "path": "scripts/ch1704_inputs.py",
+      "sha256": "7d025f69a5ab1c25f854553b38fe3a3907490aafd440a1a66c204067d19db585"
+    },
+    "scripts/ch1704_native.py": {
+      "bytes": 2747,
+      "path": "scripts/ch1704_native.py",
+      "sha256": "26e38d09b33ac20aac524a8410592fe22942dcc6912f3b7d842674a7783a1f12"
+    },
+    "scripts/ch1704_solver.py": {
+      "bytes": 14334,
+      "path": "scripts/ch1704_solver.py",
+      "sha256": "b947fb1ce57547f45057de23d7a90794eb92fed19d48be8a4a93de9594c347b5"
+    },
+    "scripts/ck1571_transport.py": {
+      "bytes": 5453,
+      "path": "scripts/ck1571_transport.py",
+      "sha256": "0e6efecb744eedd3b4a4317ac21a9acd51bc594b218374bcef85dfeaec0d2043"
+    },
+    "scripts/ck1571_worker.py": {
+      "bytes": 8915,
+      "path": "scripts/ck1571_worker.py",
+      "sha256": "eaab1fe585d5dc4dd61c75e32ea96ea8837e0342fe2a85afee411773fa025ee4"
+    },
+    "scripts/ds1484_packets.py": {
+      "bytes": 4144,
+      "path": "scripts/ds1484_packets.py",
+      "sha256": "873ed90f4fc456f7baf5ba232d7281c65cac764d96efde1f78ad09ee2162921c"
+    },
+    "scripts/eg1279_common.py": {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    "scripts/eg1279_generator.py": {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    "scripts/eg1279_priors.py": {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    "scripts/eh1708_audit.py": {
+      "bytes": 7028,
+      "path": "scripts/eh1708_audit.py",
+      "sha256": "2ff6dacfd63938e9e867bd75301cc912a0607477aaf3aafe69960d9c21950110"
+    },
+    "scripts/eh1708_inputs.py": {
+      "bytes": 16583,
+      "path": "scripts/eh1708_inputs.py",
+      "sha256": "99e7ee5de79430633c245f3e5b83285e2cbfbe295b043f005ddff228f0a26bba"
+    },
+    "scripts/eh1708_run.py": {
+      "bytes": 16100,
+      "path": "scripts/eh1708_run.py",
+      "sha256": "f062bb28b0b74c6470aa98f0a40691dabcdf7414f1d68efec89a843a4715bbcf"
+    },
+    "scripts/eh1708_solver.py": {
+      "bytes": 19697,
+      "path": "scripts/eh1708_solver.py",
+      "sha256": "d61b2d4d1ba9a50aaa4de9e99b1feebcbdf328a7d58cee42ad43cc5f3c0f72c6"
+    },
+    "scripts/ft1578_runtime.py": {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    "scripts/kn25_1493_checks.py": {
+      "bytes": 11409,
+      "path": "scripts/kn25_1493_checks.py",
+      "sha256": "91c35ae03d719bc4fdc9a51be680b1149879b13ef4c43d5f2d3801794892f58c"
+    },
+    "scripts/kn25_1493_eager.py": {
+      "bytes": 5708,
+      "path": "scripts/kn25_1493_eager.py",
+      "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+    },
+    "scripts/ms1705_moves.py": {
+      "bytes": 10011,
+      "path": "scripts/ms1705_moves.py",
+      "sha256": "60e9ef59f9ba67de53b6e372e658fe2819c246a3f9a3528b1af252157de0a734"
+    },
+    "scripts/ms1705_protocol.py": {
+      "bytes": 6871,
+      "path": "scripts/ms1705_protocol.py",
+      "sha256": "45eb9f1ffe6afdf9601604b283f1bd8138866bed03646a644ec80696ba82ce31"
+    },
+    "scripts/ms1705_worker.py": {
+      "bytes": 2919,
+      "path": "scripts/ms1705_worker.py",
+      "sha256": "0bf84506bac152ea50386b6ac02ba9eade44fdfc4ac54619e95045569bab8a2b"
+    },
+    "scripts/nm1399_run.py": {
+      "bytes": 29838,
+      "path": "scripts/nm1399_run.py",
+      "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+    },
+    "scripts/rr1702_inputs.py": {
+      "bytes": 10540,
+      "path": "scripts/rr1702_inputs.py",
+      "sha256": "2854291a5dcb4a2861401466e8e30db7bed4bccb4ebe01383aab38e9f4dd34d0"
+    },
+    "scripts/rr1702_solver.py": {
+      "bytes": 12701,
+      "path": "scripts/rr1702_solver.py",
+      "sha256": "bea701d6d8999e02932225e7af40c0455aab69c2cf18e2aee8c11973d0f8c67b"
+    },
+    "scripts/sc1409_replay_sat.py": {
+      "bytes": 19846,
+      "path": "scripts/sc1409_replay_sat.py",
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    "scripts/tq1283_common.py": {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    "scripts/ws1709_closeout.py": {
+      "bytes": 15278,
+      "path": "scripts/ws1709_closeout.py",
+      "sha256": "1a8dd4918239c85146d74cb1ca94cb5542412bdae444e805c43ae53c6645901c"
+    },
+    "scripts/ws1709_generate.py": {
+      "bytes": 11026,
+      "path": "scripts/ws1709_generate.py",
+      "sha256": "54ee304571e046286df7fe5989992659fdbef139ac9a204a1d79d8b8001afa3c"
+    },
+    "scripts/ws1709_panel.py": {
+      "bytes": 23821,
+      "path": "scripts/ws1709_panel.py",
+      "sha256": "01a66c7543357b1d625eeab9b22135b8fdfd5254a03d6a31ce4bd3aca5c3bc3b"
+    },
+    "scripts/ws1709_run.py": {
+      "bytes": 6062,
+      "path": "scripts/ws1709_run.py",
+      "sha256": "a47f71cbd214deecf315f70bc35c4d1a59d10f608bd5f0a46d51d524c232e344"
+    },
+    "scripts/ws1709_worker.py": {
+      "bytes": 4737,
+      "path": "scripts/ws1709_worker.py",
+      "sha256": "6f7e029d983e81e41a2d2677f8fc0a7f1af31fe6c8954fd1ccdf55465502f41e"
+    },
+    "scripts/wt1694_rank.cpp": {
+      "bytes": 4614,
+      "path": "scripts/wt1694_rank.cpp",
+      "sha256": "1e3a7c9ab9badb67e5c12e81d2aecfe36662db117ec1bafc73c4a41b23e5ed5e"
+    },
+    "scripts/wt1694_solver.py": {
+      "bytes": 12988,
+      "path": "scripts/wt1694_solver.py",
+      "sha256": "b664fa45ab458f423911d5f556963b076d6512735312256f6f2a80a95799b8eb"
+    }
+  },
+  "elapsed_awake_seconds": 3165.58,
+  "evaluation": "Input hashes pushed before solving; decisions pushed before evaluator access.",
+  "framing": {
+    "cards": 57,
+    "floor_readers": true,
+    "geometry": {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    "letters": 1027,
+    "messages": 9,
+    "rules": "L1249",
+    "shuffle_cuts": [
+      86,
+      89,
+      103,
+      88,
+      119,
+      108,
+      103,
+      104,
+      99
+    ]
+  },
+  "free_disk_bytes": 160563200000,
+  "key_seed": "Independent 64-bit system entropy held in evaluator only",
+  "limits": {
+    "child_rss_bytes": 5368709120,
+    "plant_fallback": 600,
+    "plant_ranked": 1800,
+    "shuffle_fallback": 300,
+    "shuffle_ranked": 600,
+    "threads_per_worker": 1,
+    "workers": 2
+  },
+  "native": {
+    "bytes": 411568,
+    "path": "generated/sealed57_1709/assets/ws1709_root.dylib",
+    "sha256": "18023c755df602660236caa897fa6e37885d5c1465fa788f56ee60c0659c0ca6"
+  },
+  "opens": {
+    "bytes": 35085,
+    "path": "results/sealed57_1709_20261123/OPENED_DECISIONS.json",
+    "sha256": "bae88cf135b1eb0267cdc5480b99a5ad5e9acaccca50cd68e458b5a3524e7096"
+  },
+  "proposals": {
+    "cap_each": 210,
+    "identical_packet_cache": false
+  },
+  "public_sources": {
+    "books": {
+      "en0": {
+        "author": "Jerome K. Jerome",
+        "catalogue": "https://www.gutenberg.org/ebooks/308",
+        "download": "https://raw.githubusercontent.com/GITenberg/Three-Men-in-a-Boat_308/master/308-0.txt",
+        "encoding": "utf-8-sig",
+        "id": 308,
+        "language": "English",
+        "length": 346300,
+        "normalized_sha256": "9f650061186bb518abba595f1b4f69cad837e957529034f50442c1eb99d5c1fa",
+        "source": {
+          "bytes": 395571,
+          "path": "generated/sealed57_1709/assets/ws1709_en0-book.txt",
+          "sha256": "8947f71d33499484c6d438a02df0146e037eb1052846b33e9822ff8b1536c5fa"
+        },
+        "title": "Three Men in a Boat"
+      },
+      "en1": {
+        "author": "Anthony Trollope",
+        "catalogue": "https://www.gutenberg.org/ebooks/619",
+        "download": "https://raw.githubusercontent.com/GITenberg/The-Warden_619/master/619.txt",
+        "encoding": "utf-8-sig",
+        "id": 619,
+        "language": "English",
+        "length": 383429,
+        "normalized_sha256": "4d87dae9b8c9e725424827a3aef6ac3df80865d041250f732e5ed5595037953a",
+        "source": {
+          "bytes": 426942,
+          "path": "generated/sealed57_1709/assets/ws1709_en1-book.txt",
+          "sha256": "f218bae0e174ee548d522c25f0630a4e61fa46cc32e76f773b5415a48fb41a2a"
+        },
+        "title": "The Warden"
+      },
+      "fi0": {
+        "author": "Johannes Linnankoski",
+        "catalogue": "https://www.gutenberg.org/ebooks/12780",
+        "download": "https://raw.githubusercontent.com/GITenberg/Laulu-tulipunaisesta-kukasta_12780/master/12780-8.txt",
+        "encoding": "iso-8859-1",
+        "id": 12780,
+        "language": "Finnish",
+        "length": 378742,
+        "normalized_sha256": "95c7b341a32321b31dc67d1978185ca05e02c79ee6ce7c42489a0dc3f6a01a5b",
+        "source": {
+          "bytes": 430180,
+          "path": "generated/sealed57_1709/assets/ws1709_fi0-book.txt",
+          "sha256": "c63d1e61da4a47804492aebd7d27c6e7f21deee2bcae7cecd751e5b58c3f7880"
+        },
+        "title": "Laulu tulipunaisesta kukasta"
+      },
+      "fi1": {
+        "author": "Teuvo Pakkala",
+        "catalogue": "https://www.gutenberg.org/ebooks/11879",
+        "download": "https://raw.githubusercontent.com/GITenberg/VaarallaKuvia-laitakaupungilta_11879/master/11879-8.txt",
+        "encoding": "iso-8859-1",
+        "id": 11879,
+        "language": "Finnish",
+        "length": 334771,
+        "normalized_sha256": "99d7af3ff4a13fa9c915bf659fd7828f636501d37a1df6f40df65795658f888b",
+        "source": {
+          "bytes": 378410,
+          "path": "generated/sealed57_1709/assets/ws1709_fi1-book.txt",
+          "sha256": "31180c6d880937fed2ae0a42fa613bf68c819afad694bbe168aaadb4ae42a915"
+        },
+        "title": "Vaaralla: Kuvia laitakaupungilta"
+      }
+    },
+    "checked": [
+      "results/decktext83_1568_20261121/STAGE0.json",
+      "results/fulltextlong_1578_20261122/INPUTS.json",
+      "results/wholetext57_1694_20261123/FREEZE.json",
+      "results/wholetextlong_1700_20261123/FREEZE.json",
+      "results/rowrepair57_1702_20261123/PILOT_INPUTS.json",
+      "results/corehit57_1704_20261123/PILOT_INPUTS.json",
+      "results/multistart43_1705_20261123/SEALED_INPUTS.json",
+      "results/prefixrepair43_1695_20261123/SEALED43_INPUTS.json",
+      "results/exacthit57_1708_20261123/FREEZE.json"
+    ],
+    "missing": [
+      "hiddenengine43_1699_20261123/SEALED_SOURCES.json"
+    ]
+  },
+  "ranker": {
+    "bytes": 35672,
+    "path": "generated/hiddenengine43_1699/assets/rank.dylib",
+    "sha256": "40e5c7ca4e299fdb9440c93977c9f5cc80d07671a1cb40e36173479f026da363"
+  },
+  "remaining_awake_seconds": 9434.42,
+  "runtime": {
+    "native_sat": {
+      "bytes": 5172976,
+      "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+      "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+    },
+    "packages": {
+      "numpy": "2.5.4",
+      "python-sat": "1.9.dev17",
+      "scipy": "1.18.1"
+    },
+    "python": "3.12.15"
+  },
+  "selection": "Require all 16 starts, then maximize actual supplied-position replay, minimize joint loss, and take the earliest schedule index.",
+  "solver": {
+    "adapter": "Stop building a contradictory formula after an empty emission clause.",
+    "exact_order": "A for 88% of allowed fallback, then B",
+    "fallback": "fe4a5b975",
+    "primary": "4bdafecc6",
+    "settings": {
+      "build_seconds": 65,
+      "core_order": "diverse",
+      "fixed_transport": true,
+      "repair_seconds": 45,
+      "size_bound": 6
+    },
+    "use_fallback_after": "primary time cap",
+    "variant": "compact"
+  },
+  "starts": [
+    {
+      "method": "archive",
+      "root": false,
+      "seed": 1283
+    },
+    {
+      "archived_boot": 0,
+      "bridge": 0,
+      "early_weight": 3.5,
+      "horizon": 4,
+      "iterations": 160,
+      "jitter": 0.22,
+      "method": "early",
+      "root": true,
+      "seed": 17050001
+    },
+    {
+      "archived_boot": 0,
+      "bridge": 0,
+      "early_weight": 4.5,
+      "horizon": 8,
+      "iterations": 160,
+      "jitter": 0.12,
+      "method": "early",
+      "root": false,
+      "seed": 17050002
+    },
+    {
+      "archived_boot": 0,
+      "bridge": 0,
+      "early_weight": 4,
+      "horizon": 18,
+      "iterations": 160,
+      "jitter": 0.32,
+      "method": "early",
+      "root": true,
+      "seed": 17050003
+    },
+    {
+      "archived_boot": 0,
+      "bridge": 0,
+      "early_weight": 5,
+      "horizon": 35,
+      "iterations": 160,
+      "jitter": 0.45,
+      "method": "early",
+      "root": false,
+      "seed": 17050004
+    },
+    {
+      "archived_boot": 0.5,
+      "bridge": 0,
+      "early_weight": 0,
+      "horizon": 12,
+      "iterations": 160,
+      "jitter": 0.3,
+      "method": "early",
+      "root": true,
+      "seed": 17050005
+    },
+    {
+      "archived_boot": 1.5,
+      "bridge": 0,
+      "early_weight": 0,
+      "horizon": 12,
+      "iterations": 160,
+      "jitter": 0.45,
+      "method": "early",
+      "root": false,
+      "seed": 17050006
+    },
+    {
+      "avoidance": 0.03,
+      "bridge": 12,
+      "bridge_prior": 0.5,
+      "bridge_steps": 20,
+      "early_weight": 1.0,
+      "horizon": 10,
+      "iterations": 160,
+      "jitter": 0.15,
+      "method": "bridge",
+      "reset_weight": 1.2,
+      "root": true,
+      "seed": 17050007,
+      "sparse_weight": 0
+    },
+    {
+      "avoidance": 0.05,
+      "bridge": 20,
+      "bridge_prior": 0.4,
+      "bridge_steps": 24,
+      "early_weight": 1.8,
+      "horizon": 10,
+      "iterations": 160,
+      "jitter": 0.15,
+      "method": "bridge",
+      "reset_weight": 1.0,
+      "root": true,
+      "seed": 17050008,
+      "sparse_weight": 0
+    },
+    {
+      "avoidance": 0.1,
+      "bridge": 30,
+      "bridge_prior": 0.8,
+      "bridge_steps": 24,
+      "early_weight": 1.5,
+      "horizon": 10,
+      "iterations": 160,
+      "jitter": 0.15,
+      "method": "bridge",
+      "reset_weight": 0.75,
+      "root": false,
+      "seed": 17050009,
+      "sparse_weight": 0
+    },
+    {
+      "avoidance": 0.01,
+      "bridge": 43,
+      "bridge_prior": 0.35,
+      "bridge_steps": 28,
+      "early_weight": 0.9,
+      "horizon": 10,
+      "iterations": 160,
+      "jitter": 0.15,
+      "method": "bridge",
+      "reset_weight": 0.85,
+      "root": true,
+      "seed": 17050010,
+      "sparse_weight": 0
+    },
+    {
+      "avoidance": 0.12,
+      "bridge": 18,
+      "bridge_prior": 1.4,
+      "bridge_steps": 24,
+      "early_weight": 0.6,
+      "horizon": 10,
+      "iterations": 160,
+      "jitter": 0.15,
+      "method": "bridge",
+      "reset_weight": 1.3,
+      "root": true,
+      "seed": 17050011,
+      "sparse_weight": 0.55
+    },
+    {
+      "avoidance": 0.04,
+      "bridge": 32,
+      "bridge_prior": 0.4,
+      "bridge_steps": 26,
+      "early_weight": 1.0,
+      "horizon": 10,
+      "iterations": 160,
+      "jitter": 0.15,
+      "method": "bridge",
+      "reset_weight": 1.0,
+      "root": false,
+      "seed": 17050012,
+      "sparse_weight": 0.75
+    },
+    {
+      "avoidance": 0.06,
+      "bridge": 48,
+      "bridge_prior": 0.75,
+      "bridge_steps": 26,
+      "early_weight": 1.8,
+      "horizon": 10,
+      "iterations": 160,
+      "jitter": 0.15,
+      "method": "bridge",
+      "reset_weight": 0.55,
+      "root": true,
+      "seed": 17050013,
+      "sparse_weight": 0.55
+    },
+    {
+      "avoidance": 0.02,
+      "bridge": 22,
+      "bridge_prior": 0.2,
+      "bridge_steps": 32,
+      "early_weight": 0.3,
+      "horizon": 10,
+      "iterations": 160,
+      "jitter": 0.15,
+      "method": "bridge",
+      "reset_weight": 1.2,
+      "root": true,
+      "seed": 17050014,
+      "sparse_weight": 0.85
+    },
+    {
+      "avoidance": 0.06,
+      "bridge": 36,
+      "bridge_prior": 0.6,
+      "bridge_steps": 30,
+      "early_weight": 3.0,
+      "horizon": 10,
+      "iterations": 160,
+      "jitter": 0.15,
+      "method": "bridge",
+      "reset_weight": 0.45,
+      "root": false,
+      "seed": 17050015,
+      "sparse_weight": 0.35
+    }
+  ],
+  "status": "FROZEN_BEFORE_FRESH_PLANTS",
+  "utc": "2026-11-23T22:18:45.589+00:00"
+}

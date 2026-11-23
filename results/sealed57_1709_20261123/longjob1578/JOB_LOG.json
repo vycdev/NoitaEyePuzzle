@@ -1,0 +1,73 @@
+{
+  "child_text_logs": {
+    "57-en-full": 0,
+    "83-fi-full": 0
+  },
+  "final_progress": {
+    "active": {},
+    "awake_seconds": 158399.604234,
+    "finished": {
+      "43-en-full": "CERTIFIED",
+      "43-fi-null": "UNSAT",
+      "57-en-full": "TIME_CAP",
+      "57-fi-full": "TIME_CAP",
+      "83-fi-full": "TIME_CAP"
+    },
+    "peak_workers": 2,
+    "pending": [
+      [],
+      []
+    ],
+    "state": "complete",
+    "utc": "2026-11-23T20:22:43.725+00:00",
+    "workers": 2
+  },
+  "first_utc": "2026-11-22T00:22:43.485+00:00",
+  "invocations": [
+    {
+      "skipped_finished": [],
+      "utc": "2026-11-22T00:22:43.486+00:00",
+      "workers": 2
+    }
+  ],
+  "status_log": [
+    {
+      "case": "57-en-full",
+      "event": "attempt finished",
+      "outcome": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 107999.41679,
+        "cap_awake_seconds": 108000,
+        "cpu_seconds": 105112.44045000001,
+        "finished_utc": "2026-11-23T20:22:43.722+00:00",
+        "free_bytes_before": 135987200000,
+        "launched_utc": "2026-11-22T14:22:43.864+00:00",
+        "peak_rss_bytes": 4395073536,
+        "peak_sampled_threads": 1,
+        "pid": 38052,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    },
+    {
+      "case": "83-fi-full",
+      "event": "attempt finished",
+      "outcome": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 108000.134287,
+        "cap_awake_seconds": 108000,
+        "cpu_seconds": 102186.12008,
+        "finished_utc": "2026-11-23T12:11:15.506+00:00",
+        "free_bytes_before": 141312000000,
+        "launched_utc": "2026-11-22T06:11:14.914+00:00",
+        "peak_rss_bytes": 4096229376,
+        "peak_sampled_threads": 1,
+        "pid": 72882,
+        "reaped": true,
+        "returncode": -9,
+        "watchdog": "time"
+      }
+    }
+  ]
+}
