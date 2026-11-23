@@ -1,0 +1,46 @@
+{
+  "audits": {
+    "fi0-960-shuffle": {
+      "clause_log": {
+        "bytes": 1021,
+        "path": "generated/suffixnogood37_1674/solver/fi0-960-shuffle.clauses.jsonl",
+        "sha256": "b76f0cba87f5573e248112ff09b26fc23dd25cb44a3187380b01a926cd02199e"
+      },
+      "removed_lower_bound": 250047000000,
+      "true_key_agrees_with_clause_support": true,
+      "true_key_fails_full_replay": true,
+      "true_key_satisfies_prefix": true,
+      "untouched_rows": {
+        "1": 6300,
+        "16": 6300,
+        "23": 6300
+      }
+    },
+    "fi1-960-shuffle": {
+      "clause_log": {
+        "bytes": 1222,
+        "path": "generated/suffixnogood37_1674/solver/fi1-960-shuffle.clauses.jsonl",
+        "sha256": "2eab7b46aae310edd94d5b8549cb5b27b16ba7999c464be82bf31986c6796350"
+      },
+      "removed_lower_bound": 2356564530952837639460183169600000000,
+      "true_key_agrees_with_clause_support": true,
+      "true_key_fails_full_replay": true,
+      "true_key_satisfies_prefix": true,
+      "untouched_rows": {
+        "1": 6300,
+        "2": 6300,
+        "3": 196666,
+        "6": 196666,
+        "16": 6300,
+        "22": 196666,
+        "23": 6300,
+        "25": 196666
+      }
+    }
+  },
+  "awake_seconds": 769.953,
+  "remaining_awake_seconds": 13630.047,
+  "row_formula": "If the reader predecessor is a nonreader, count the identity and moves missing it. For every permissible moved destination there are n-2 directed triangles and choose(n-2,2) double swaps.",
+  "status": "PASS",
+  "utc": "2026-11-23T07:37:47.954+00:00"
+}

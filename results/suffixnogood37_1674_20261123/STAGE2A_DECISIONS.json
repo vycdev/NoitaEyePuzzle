@@ -1,0 +1,197 @@
+{
+  "awake_seconds": 488.915,
+  "decisions": {
+    "fi0-960": {
+      "clause_log": {
+        "bytes": 0,
+        "path": "generated/suffixnogood37_1674/solver/fi0-960.clauses.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "counters": {
+        "build_seconds": 28.45254745904822,
+        "conflicts_by_depth": {
+          "0": 14187
+        },
+        "elapsed": 83.13062679197174,
+        "explanation_and_clause_s": 0.0,
+        "leaf_closed": 35,
+        "leaf_open": 0,
+        "leaf_solved": 1,
+        "partition_finished_s": 28.641084166942164,
+        "prefix_model_extract_and_replay_s": 0.059603999950923026,
+        "prefix_models": 1,
+        "prefix_models_per_awake_s": 0.012029260918511132,
+        "proofs": {
+          "core": 3,
+          "propagation": 24,
+          "unsat": 8
+        },
+        "root_closed": 35,
+        "root_open": 0,
+        "root_solved": 1,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 14188,
+          "decisions": 3381142,
+          "propagations": 46410078,
+          "restarts": 870
+        },
+        "unreadable_prefix_models": 0
+      },
+      "log": {
+        "bytes": 0,
+        "path": "generated/suffixnogood37_1674/solver/fi0-960.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "packet": {
+        "bytes": 21095,
+        "path": "generated/sealed37_1668/inputs/fi0-960.packet.json",
+        "sha256": "6e9210608ac5f829ad0265f14e8dd57cc15695da45cb167a73e9985a48a399f4"
+      },
+      "profile": {
+        "certified_removed": 0,
+        "clauses": 0,
+        "explanation_max": null,
+        "explanation_mean": null,
+        "explanation_median": null,
+        "explanation_min": null,
+        "failure_locations": {},
+        "full_key_cells": 1036,
+        "full_key_clause_literals": 938,
+        "removal_lower_bound_histogram": {},
+        "still_untouched_rows": {
+          "1": 6300,
+          "16": 6300,
+          "23": 6300
+        },
+        "unused_row_completions": {
+          "1": 6300,
+          "16": 6300,
+          "23": 6300
+        },
+        "width_histogram": {}
+      },
+      "search_seal": {
+        "bytes": 39734,
+        "path": "generated/suffixnogood37_1674/solver/fi0-960.snapshot.json",
+        "sha256": "70c1d5da73a9925b7cbba2e51517a42c3a0e515084214e7617cdc5745b2a6b61"
+      },
+      "status": "REPLAY",
+      "timing": {
+        "awake_seconds": 83.975834,
+        "cap_awake_seconds": 900,
+        "cpu_seconds": 76.985838,
+        "finished_utc": "2026-11-23T07:33:06.909+00:00",
+        "free_bytes_before": 172851200000,
+        "launched_utc": "2026-11-23T07:31:42.932+00:00",
+        "peak_rss_bytes": 2102394880,
+        "peak_sampled_threads": 1,
+        "pid": 46680,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      },
+      "witness_awake_s": 83.13057183404453
+    },
+    "fi0-960-shuffle": {
+      "clause_log": {
+        "bytes": 1021,
+        "path": "generated/suffixnogood37_1674/solver/fi0-960-shuffle.clauses.jsonl",
+        "sha256": "b76f0cba87f5573e248112ff09b26fc23dd25cb44a3187380b01a926cd02199e"
+      },
+      "counters": {
+        "build_seconds": 28.235015291022137,
+        "conflicts_by_depth": {
+          "0": 14243
+        },
+        "elapsed": 82.77880462503526,
+        "explanation_and_clause_s": 0.0020942080300301313,
+        "leaf_closed": 36,
+        "leaf_open": 0,
+        "leaf_solved": 0,
+        "partition_finished_s": 28.425300874980167,
+        "prefix_model_extract_and_replay_s": 0.0787607500096783,
+        "prefix_models": 1,
+        "prefix_models_per_awake_s": 0.012080387057166617,
+        "proofs": {
+          "core": 3,
+          "propagation": 24,
+          "unsat": 9
+        },
+        "root_closed": 36,
+        "root_open": 0,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 14244,
+          "decisions": 3381453,
+          "propagations": 46519029,
+          "restarts": 870
+        },
+        "unreadable_prefix_models": 1
+      },
+      "log": {
+        "bytes": 0,
+        "path": "generated/suffixnogood37_1674/solver/fi0-960-shuffle.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "packet": {
+        "bytes": 21095,
+        "path": "generated/sealed37_1668/inputs/fi0-960-shuffle.packet.json",
+        "sha256": "5d458949c278e44733da7dcace65b2ce55f1df198b87576f66c4485c8b6518c0"
+      },
+      "profile": {
+        "certified_removed": 250047000000,
+        "clauses": 1,
+        "explanation_max": 89,
+        "explanation_mean": 89.0,
+        "explanation_median": 89,
+        "explanation_min": 89,
+        "failure_locations": {
+          "1:96": 1
+        },
+        "full_key_cells": 1036,
+        "full_key_clause_literals": 938,
+        "removal_lower_bound_histogram": {
+          "250047000000": 1
+        },
+        "still_untouched_rows": {
+          "1": 6300,
+          "16": 6300,
+          "23": 6300
+        },
+        "unused_row_completions": {
+          "1": 6300,
+          "16": 6300,
+          "23": 6300
+        },
+        "width_histogram": {
+          "89": 1
+        }
+      },
+      "search_seal": {
+        "bytes": 10791,
+        "path": "generated/suffixnogood37_1674/solver/fi0-960-shuffle.snapshot.json",
+        "sha256": "2ea3cc8c088bdb64861e2d795b8cca09ad3b4e4715a0641f3ef6f16cd4f7a7eb"
+      },
+      "status": "PREFIX_EXHAUSTED",
+      "timing": {
+        "awake_seconds": 83.385009,
+        "cap_awake_seconds": 1800,
+        "cpu_seconds": 76.59248500000001,
+        "finished_utc": "2026-11-23T07:33:06.310+00:00",
+        "free_bytes_before": 172851200000,
+        "launched_utc": "2026-11-23T07:31:42.924+00:00",
+        "peak_rss_bytes": 2105311232,
+        "peak_sampled_threads": 1,
+        "pid": 46679,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    }
+  },
+  "remaining_awake_seconds": 13911.084,
+  "status": "SEALED",
+  "utc": "2026-11-23T07:33:06.916+00:00"
+}

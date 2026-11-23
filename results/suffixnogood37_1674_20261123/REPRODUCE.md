@@ -8,6 +8,7 @@ In a fresh replay workspace, remove only copied step-1674 receipts from the expe
 python -B scripts/sn1674_preflight.py
 python -B scripts/sn1674_checks.py
 python -B scripts/sn1674_run.py run
+python -B scripts/sn1674_audit.py
 ```
 
 The tiny checks use seed 1674001 and enumerate all keys allowed by the toy packets. There is no suffix-proof deletion pass. The solver inherits the 1665 partition, phases, model extraction and decoder. After an unsuccessful replay it adds one clause built from the failed message's selected move cells. The worker uses the same total per-case cap as its controller and keeps the last two seconds for a final snapshot. The controller uses at most two single-threaded search workers.

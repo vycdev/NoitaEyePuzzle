@@ -1,3 +1,21 @@
+## Daily summary — November 23, 2026 UTC, step 1674
+
+The experiment used short lists of card moves to rule out failed endings in a practice cipher.
+The search recovered one practice text that reproduced the scrambled messages exactly.
+It ruled out every legal ending for two shuffled copies.
+Both English answers stayed sealed.
+The next test will look for the first key in the unfinished English trial.
+
+## Step 1674 · SUFFIXNOGOOD37
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1674-SUFFIXNOGOOD-EXACT | Compare every move-only clause and replay key against literal enumeration. | PASS. 16 cases, 735,354 tuples and 40 sound clauses. |
+| 1674-SUFFIXNOGOOD-OPENED | Finish the opened shuffle gates and retain the plant reads. | FI0 gate PASS, second gate STOP. |
+| 1674-SUFFIXNOGOOD-SEALED | Require three qualifying practice reads and four silent shuffles before advancing. | SUFFIXNOGOOD37-OPENED-EN-PILOT-CAP. Sealed panel SKIPPED. |
+
+[Report](SUFFIXNOGOOD37_20261123.md) · [Tracked row](../results/suffixnogood37_1674_20261123/TRACKED_ROW.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1668
 
 The 37-card practice puzzle tested whether a search could recover endings after it was given 960 letters.
