@@ -1,0 +1,190 @@
+{
+  "status": "FAIL",
+  "utc": "2026-11-23T10:54:39.241200+00:00",
+  "elapsed_awake_seconds": 587.2388604590669,
+  "remaining_awake_seconds": 12012.761139540933,
+  "ranks": {
+    "used_rows": 24,
+    "prefix_used_rows": 24,
+    "cover_m": 14522,
+    "missed": {
+      "1": 14522,
+      "4": 2,
+      "10": 47,
+      "11": 6,
+      "15": 2,
+      "16": 117,
+      "21": 102
+    },
+    "cover_product": "23698108054869167630851407666232313118191849111251727237846924722178977667037124129830360199802340092981792473088",
+    "archived": {
+      "cover_m": 14522,
+      "missed": {
+        "1": 14522,
+        "4": 2,
+        "10": 47,
+        "11": 6,
+        "15": 2,
+        "16": 117,
+        "21": 102
+      }
+    }
+  },
+  "ranked": {
+    "worker": {
+      "status": "DOMAINS_UNSAT",
+      "utc": "2026-11-23T10:54:26.106478+00:00",
+      "elapsed_awake_seconds": 574.1041278340854,
+      "remaining_awake_seconds": 12025.895872165915,
+      "started_utc": "2026-11-23T10:54:13.551397+00:00",
+      "mode": "search",
+      "awake_seconds": 12.553539750049822,
+      "cap_seconds": 749.2947309999727,
+      "cpu_seconds": 12.041020999999999,
+      "peak_rss_bytes": 180535296,
+      "disk_free_bytes": 170393600000,
+      "reaped": true,
+      "exit_code": 0,
+      "output": {
+        "path": "generated/toprows31_1687/outputs/en-top.json",
+        "bytes": 1285,
+        "sha256": "de1780ec595c11058925f0ed48066ae3e6cad0cde22596c6b1e228246375bc69"
+      }
+    },
+    "build_seconds": 7.099569541984238,
+    "rounds": [
+      {
+        "m": 2,
+        "budget_seconds": 95,
+        "elapsed_seconds": 0.00022879091557115316,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 134217728
+      },
+      {
+        "m": 4,
+        "budget_seconds": 125,
+        "elapsed_seconds": 2.9916991479694843e-05,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 18014398509481984
+      },
+      {
+        "m": 8,
+        "budget_seconds": 170,
+        "elapsed_seconds": 1.8625054508447647e-05,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 2417851639229258349412352
+      },
+      {
+        "m": 16,
+        "budget_seconds": 250,
+        "elapsed_seconds": 1.4833989553153515e-05,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 324518553658426726783156020576256
+      }
+    ],
+    "active_round": null,
+    "cnf": {
+      "variables": 221894,
+      "clauses": 1341424,
+      "literals": 3755155
+    },
+    "domain_clauses": 5263,
+    "domain_variables": 435,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 1,
+      "decisions": 0,
+      "propagations": 22671
+    },
+    "legal_key": false
+  },
+  "control": {
+    "worker": {
+      "status": "DOMAINS_UNSAT",
+      "utc": "2026-11-23T10:54:39.239035+00:00",
+      "elapsed_awake_seconds": 587.2366323750466,
+      "remaining_awake_seconds": 12012.763367624953,
+      "started_utc": "2026-11-23T10:54:26.108371+00:00",
+      "mode": "search",
+      "awake_seconds": 13.129689250024967,
+      "cap_seconds": 749.2946353340521,
+      "cpu_seconds": 12.942972999999999,
+      "peak_rss_bytes": 216793088,
+      "disk_free_bytes": 170393600000,
+      "reaped": true,
+      "exit_code": 0,
+      "output": {
+        "path": "generated/toprows31_1687/outputs/en-random.json",
+        "bytes": 1280,
+        "sha256": "df34589ef78091f290f709bb88f8c7aa597f85e9bf54c5a6ed4341061c8e6a3b"
+      }
+    },
+    "build_seconds": 8.063720499980263,
+    "rounds": [
+      {
+        "m": 2,
+        "budget_seconds": 95,
+        "elapsed_seconds": 0.000274792080745101,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 134217728
+      },
+      {
+        "m": 4,
+        "budget_seconds": 125,
+        "elapsed_seconds": 4.087504930794239e-05,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 18014398509481984
+      },
+      {
+        "m": 8,
+        "budget_seconds": 170,
+        "elapsed_seconds": 2.650008536875248e-05,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 2417851639229258349412352
+      },
+      {
+        "m": 16,
+        "budget_seconds": 250,
+        "elapsed_seconds": 2.695806324481964e-05,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 324518553658426726783156020576256
+      }
+    ],
+    "active_round": null,
+    "cnf": {
+      "variables": 226842,
+      "clauses": 1646842,
+      "literals": 4783902
+    },
+    "domain_clauses": 14059,
+    "domain_variables": 435,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 1,
+      "decisions": 0,
+      "propagations": 2124
+    },
+    "legal_key": false
+  },
+  "opened_grade": null,
+  "rank_seconds": 100.70488658302929,
+  "winning_m": null,
+  "control_key_m": null,
+  "control_key_at_winning_m": false
+}

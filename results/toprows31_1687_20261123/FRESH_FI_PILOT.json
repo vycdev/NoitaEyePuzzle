@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-23T10:57:25.788552+00:00",
+  "elapsed_awake_seconds": 753.7855090000667,
+  "remaining_awake_seconds": 11846.214490999933,
+  "ranks": {
+    "used_rows": 20,
+    "prefix_used_rows": 20,
+    "cover_m": 51937,
+    "missed": {
+      "3": 51937
+    },
+    "cover_product": "247803406938901379060494932514969710195164347444431211649869008558956116479983022928255175793286731006485247925703771632435200"
+  },
+  "ranked": {
+    "worker": {
+      "status": "SAT",
+      "utc": "2026-11-23T10:57:11.481425+00:00",
+      "elapsed_awake_seconds": 739.4783834170084,
+      "remaining_awake_seconds": 11860.521616582992,
+      "started_utc": "2026-11-23T10:56:26.141474+00:00",
+      "mode": "search",
+      "awake_seconds": 45.33854520798195,
+      "cap_seconds": 745.5922689989675,
+      "cpu_seconds": 44.579534,
+      "peak_rss_bytes": 1374371840,
+      "disk_free_bytes": 170393600000,
+      "reaped": true,
+      "exit_code": 0,
+      "output": {
+        "path": "generated/toprows31_1687/outputs/fresh_fi-top.json",
+        "bytes": 23575,
+        "sha256": "d8dede2c45efb737aa2af4e7c9e5e02a44c5c74e6e3a0398b6f48e3894df8984"
+      }
+    },
+    "build_seconds": 37.617689374950714,
+    "rounds": [
+      {
+        "m": 2,
+        "budget_seconds": 95,
+        "elapsed_seconds": 2.5043037919094786,
+        "calls": 2,
+        "conflicts": 363,
+        "status": "SAT",
+        "product": 134217728
+      }
+    ],
+    "active_round": null,
+    "cnf": {
+      "variables": 725078,
+      "clauses": 4862386,
+      "literals": 12296244
+    },
+    "domain_clauses": 5545,
+    "domain_variables": 435,
+    "sat": {
+      "restarts": 42,
+      "conflicts": 363,
+      "decisions": 44257,
+      "propagations": 2658065
+    },
+    "legal_key": true
+  },
+  "control": {
+    "worker": {
+      "status": "DOMAINS_UNSAT",
+      "utc": "2026-11-23T10:57:25.777703+00:00",
+      "elapsed_awake_seconds": 753.7745777500095,
+      "remaining_awake_seconds": 11846.22542224999,
+      "started_utc": "2026-11-23T10:57:11.483332+00:00",
+      "mode": "search",
+      "awake_seconds": 14.291606332990341,
+      "cap_seconds": 745.5922074159607,
+      "cpu_seconds": 13.758462,
+      "peak_rss_bytes": 238256128,
+      "disk_free_bytes": 170393600000,
+      "reaped": true,
+      "exit_code": 0,
+      "output": {
+        "path": "generated/toprows31_1687/outputs/fresh_fi-random.json",
+        "bytes": 1282,
+        "sha256": "f1c79eea72c75ab4b53062a2bb49d8872f52c5c2906fca43cfbd3eda7fbfccaa"
+      }
+    },
+    "build_seconds": 8.619000291917473,
+    "rounds": [
+      {
+        "m": 2,
+        "budget_seconds": 95,
+        "elapsed_seconds": 0.0008411250310018659,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 134217728
+      },
+      {
+        "m": 4,
+        "budget_seconds": 125,
+        "elapsed_seconds": 6.583298090845346e-05,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 18014398509481984
+      },
+      {
+        "m": 8,
+        "budget_seconds": 170,
+        "elapsed_seconds": 4.920794162899256e-05,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 2417851639229258349412352
+      },
+      {
+        "m": 16,
+        "budget_seconds": 250,
+        "elapsed_seconds": 3.6125071346759796e-05,
+        "calls": 1,
+        "conflicts": 0,
+        "status": "UNSAT",
+        "product": 324518553658426726783156020576256
+      }
+    ],
+    "active_round": null,
+    "cnf": {
+      "variables": 226937,
+      "clauses": 1643222,
+      "literals": 4773608
+    },
+    "domain_clauses": 14230,
+    "domain_variables": 435,
+    "sat": {
+      "restarts": 0,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 2106
+    },
+    "legal_key": false
+  },
+  "opened_grade": {
+    "correct": 1027,
+    "expected": 1027,
+    "used_errors": [
+      3
+    ],
+    "used_rows": 20,
+    "exact_plaintext": true,
+    "exact_nine_replays": true
+  },
+  "rank_seconds": 104.40737020899542,
+  "winning_m": 2,
+  "control_key_m": null,
+  "control_key_at_winning_m": false
+}

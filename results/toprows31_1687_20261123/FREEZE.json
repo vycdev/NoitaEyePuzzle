@@ -1,0 +1,280 @@
+{
+  "status": "FROZEN",
+  "utc": "2026-11-23T10:51:12.738140+00:00",
+  "elapsed_awake_seconds": 380.73666750011034,
+  "remaining_awake_seconds": 12219.26333249989,
+  "width": 4,
+  "cards": 31,
+  "known_letters": 899,
+  "readers": "floor(31*x/27), x=0..26",
+  "cuts": [
+    86,
+    89,
+    103,
+    88,
+    119,
+    108,
+    103,
+    104,
+    99
+  ],
+  "ranking": {
+    "score": "Float64 sum over displaced slots of log(max(arc_weight,1e-250)) minus the matching diagonal log weight. Converted from full pull arcs into move rows after the +1 advance.",
+    "eligibility": "Complete W4 permutations compatible with step 1683 exact opening arc mask. Include identity.",
+    "tie_order": "Identity, then support size, lexicographic support, lexicographic derangement.",
+    "smoother": "Step 1683 forward/backward update, 3 restarts, 160 passes each maximum. Take first lowest unrounded loss seen within 120 awake seconds.",
+    "archived_en_diagnostic": {
+      "input": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/smoothfinish31_1683/outputs/en31-proposal.json",
+        "bytes": 11187,
+        "sha256": "4a93af698c7256f4dc7da6b2a90425d268900286b90b8c7f5ff3c15d34dc371e"
+      },
+      "restart": 0,
+      "iteration": 159
+    },
+    "retained": "Float64 weights, exact masks and all planted row ranks, including the archived English snapshot."
+  },
+  "domains": {
+    "ladder": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "per_m_awake_seconds": [
+      95,
+      125,
+      170,
+      250
+    ],
+    "full_formula": "Eager legal completion for all nine bodies at once. Largest domains narrow arc unions before stock construction. Row-choice clauses enforce complete choices and a gate per smaller m. Retain learned clauses across rungs.",
+    "stock_sat_seed": 1409,
+    "conflicts_per_slice": 240,
+    "whole_move_cubes": false
+  },
+  "caps": {
+    "arm_seconds": 850,
+    "smoother_seconds": 120,
+    "smoother_worker_seconds": 135,
+    "random_and_ranked_sat": "Same allowance of 850 minus the elapsed smoother worker seconds",
+    "stage_seconds": [
+      1200,
+      1200,
+      4500,
+      3600
+    ],
+    "eager_shuffle_seconds": 1800,
+    "maximum_opened_case_seconds": 1700,
+    "maximum_sealed_shuffle_seconds": 2650
+  },
+  "random_control": {
+    "seeds": {
+      "en": 1687011,
+      "fresh_fi": 1687012,
+      "sealed_fi": 1687013
+    },
+    "rule": "Independent uniform permutation of every eligible row domain using NumPy default_rng (PCG64). Same stock phases and entire SAT ladder.",
+    "gate": "Control finds no key at or below the ranked winning m. A later witness inside that smaller cut also fails."
+  },
+  "acceptance": "First legal full key with independent exact encryption and decryption of all nine bodies and full agreement with the 899 supplied letters.",
+  "opened_gate": "Both opened plants must recover every plaintext letter within the frozen cap and both random controls must pass. Grade against the opened answers only after ranking and search outputs.",
+  "sealed_gate": "Run both matched inputs only if the opened gate passes. Share rankings because the prefixes are byte-identical. If shuffle has no accepted key, run the frozen 1662 eager solver for 1800 s, with a phase-only plant crop hint when available. Any independently replayed shuffle key counts, including an eager witness without C1 selection. Caps are unresolved.",
+  "sealed_grading": "Seal both search outputs and any eager output in a local Git commit before opening the Finnish answer. Grade an accepted plant key for exact plaintext and every used row. Preserve sealing if no plant key.",
+  "paths": {
+    "en": {
+      "plant": {
+        "full": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor.json",
+          "bytes": 20752,
+          "sha256": "966482b7b6de5ce29c6610419da14c9f0680e9fb73759f7ac85cddcae1043a15"
+        },
+        "crop": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-prefix.json",
+          "bytes": 17971,
+          "sha256": "ca4d44ecb3e80547793e7360c73d96b79f9ffcedc7ff2cd926627b98e006d5c5"
+        },
+        "public": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-public.json",
+          "bytes": 14000,
+          "sha256": "0fc0633364d2def22e8f334537b6f263f64561be18d939a1c3d16b66dada195c"
+        }
+      },
+      "shuffle": {
+        "full": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-shuffle.json",
+          "bytes": 20752,
+          "sha256": "69ddfee8920b2de2e80cd662743882ffeb921d55eadc0987c58cc58e0a8e535c"
+        },
+        "crop": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-shuffle-prefix.json",
+          "bytes": 17971,
+          "sha256": "ca4d44ecb3e80547793e7360c73d96b79f9ffcedc7ff2cd926627b98e006d5c5"
+        },
+        "public": {
+          "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-shuffle-public.json",
+          "bytes": 14010,
+          "sha256": "7bb48c3460cc53859c4ea71cb4474383b7d1abc41357c3b6565066d7832144aa"
+        }
+      }
+    },
+    "fi": {
+      "plant": {
+        "full": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor.json",
+          "bytes": 20714,
+          "sha256": "6786219d0fa82f5df8493ecbd5a22f6d6e8002329a05f218c4239aa0bee0d375"
+        },
+        "crop": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor-prefix.json",
+          "bytes": 17946,
+          "sha256": "8092892d086cd4a81206861dc8c309d8cda84dae005057a867c8fb8aa7e4d70a"
+        },
+        "public": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor-public.json",
+          "bytes": 14409,
+          "sha256": "2ee49ca97c64177d45512e90537d1dc3a9897a41e647ba19f6e6fb7d49a7e8d1"
+        }
+      },
+      "shuffle": {
+        "full": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor-shuffle.json",
+          "bytes": 20714,
+          "sha256": "839c05dc9b84c1ef142022bc0b1a15366d7d1bb2cc0f81160964d7b64ec35b45"
+        },
+        "crop": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor-shuffle-prefix.json",
+          "bytes": 17946,
+          "sha256": "8092892d086cd4a81206861dc8c309d8cda84dae005057a867c8fb8aa7e4d70a"
+        },
+        "public": {
+          "path": "generated/cube1654/inputs/W4-31-FI1654-floor-shuffle-public.json",
+          "bytes": 14278,
+          "sha256": "722f76aa3f1ebc262ad052bdf6b0111cfc285379333b39af48b0edd03d7c5f53"
+        }
+      }
+    }
+  },
+  "english_opened_answer": {
+    "path": "generated/eagerfinish31_1662/outputs/en_opened.json",
+    "bytes": 46405,
+    "sha256": "e9f9802f4fb9787af0982fbfd1f7a35a0c99c3c5e76fcb810e99dd3c916afb6a"
+  },
+  "sealed_finnish_answer_commitment": {
+    "path": "generated/cube1654/answers/W4-31-FI1654-floor.answer.json",
+    "bytes": 19970,
+    "sha256": "45934c8f93430b235213263d6243fe1d7d08c5df2e5695afeae5f32c354f0f50"
+  },
+  "fresh_finnish": {
+    "id": "W4-31-FI1687-floor",
+    "generation_plan": {
+      "path": "results/cubefinish31_1654_20261123/FI_FREEZE.json",
+      "bytes": 3624,
+      "sha256": "fdef828ffeedc0bc1ca54bf721d814eee5efb5a11be22a2e8ed9bfb1b443f38e"
+    },
+    "master_seed_hex": "7036130dfc9a31c4279911b81c16643f70601b0b6a39f95f5c372cf61b23a74f",
+    "generation": "Unchanged 1654 generator and source law, with a new recorded 32-byte master seed and new task-local output paths. Opened development packet."
+  },
+  "predecessors": [
+    {
+      "path": "results/eagerfinish31_1662_20261123/FREEZE.json",
+      "bytes": 27154,
+      "sha256": "b22aa804efd8194dc5a2d241de9acf3188dc2393002ff322d2158f7b5de837f1"
+    },
+    {
+      "path": "results/eagerfinish31_1662_20261123/EN_OPENED.json",
+      "bytes": 3150,
+      "sha256": "3ac1b12f82b58d11d68198df8811cc4d0e44b75ac69f6c2161196272fb538216"
+    },
+    {
+      "path": "results/eagerfinish31_1662_20261123/TRACKED_ROW.json",
+      "bytes": 1497,
+      "sha256": "9e75ccecca8723f70741d7738642ff2ebefb9e769d7151200c94b4b465b2fdee"
+    },
+    {
+      "path": "results/cubefinish31_1654_20261123/FI_GENERATION.json",
+      "bytes": 4188,
+      "sha256": "10761d826e11bc7297b437634f6434cce1d2d90cb7a14bab6da3606eeeccc516"
+    }
+  ],
+  "assets": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/sf1593/assets/S_fi.bin",
+      "bytes": 119206296,
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/sf1593/assets/lm_fi.bin",
+      "bytes": 4415040,
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/tr1687_run.py",
+      "bytes": 21476,
+      "sha256": "039f48990412161e9d29012029d41d85a48dc77ad59173ec5d7129b53f226e0b"
+    },
+    {
+      "path": "scripts/tr1687_worker.py",
+      "bytes": 3486,
+      "sha256": "1f0ce694b0c3f9afbf391f8fba61bbc6da9257d6f9f67a71d354e1136af2de14"
+    },
+    {
+      "path": "scripts/tr1687_smoother.py",
+      "bytes": 8778,
+      "sha256": "93719d63866cb2d7b7a014fc36dde71ee4efbab7769392ad7c3b5c538e64fdde"
+    },
+    {
+      "path": "scripts/tr1687_rank.py",
+      "bytes": 3175,
+      "sha256": "c0270770e8ae4ec39403eef14134ce675ccfd3d20b299204ad03b8125f377844"
+    },
+    {
+      "path": "scripts/tr1687_sat.py",
+      "bytes": 7076,
+      "sha256": "76c08da65584a018d39e3d21dfc859682838a1be2a88137c0327d14ca2c45891"
+    },
+    {
+      "path": "scripts/tr1687_checks.py",
+      "bytes": 4723,
+      "sha256": "660257fa301a529d7216699bffe2a250832f448e9642659240f84688956a7027"
+    },
+    {
+      "path": "scripts/sf1683_proposal.py",
+      "bytes": 9060,
+      "sha256": "2d943394a7f1dfcf1e748041535c0c1fe7135ecd97704ee206bede1e4b162aca"
+    },
+    {
+      "path": "scripts/ef1662_ending.py",
+      "bytes": 8136,
+      "sha256": "181718fbe79faf539cef3b3be724f4f5ceeeb4ae5e1f6233bfd8440fe6f12675"
+    },
+    {
+      "path": "scripts/wd1579_lazy.py",
+      "bytes": 8304,
+      "sha256": "bfce477c1f92e9bd74c7259704a9816752a4472faab60122ec47345b99474027"
+    },
+    {
+      "path": "scripts/fm1577_encoding.py",
+      "bytes": 8326,
+      "sha256": "2c4b600c597abbb2f2bd33d6fe64cccc80f2c7b422578e284360b72a9f4b48b8"
+    },
+    {
+      "path": "scripts/cp1589_worker.py",
+      "bytes": 10843,
+      "sha256": "a4287189723a282133ec5c2c990bc12cbbd0afd2e6de23456ade9973396ed7bb"
+    },
+    {
+      "path": "scripts/lg1603_worker.py",
+      "bytes": 5630,
+      "sha256": "6465fbe2aa9185fe9dc3695e89a03a09f6b5a9ce9d84f3b8fe5905e1653272b6"
+    }
+  ],
+  "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "python-sat": "1.9.dev17"
+  },
+  "scope": "Synthetic practice only. The 1654 public geometry summaries are used solely by the synthetic generator. No Eye ciphertext, private fixture, or later lane runs."
+}
