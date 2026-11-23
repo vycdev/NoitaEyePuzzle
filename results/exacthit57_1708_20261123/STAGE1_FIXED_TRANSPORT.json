@@ -1,0 +1,108 @@
+{
+  "awake_seconds": 2464.887,
+  "remaining_awake_seconds": 10135.113,
+  "status": "SEALED",
+  "trials": [
+    {
+      "bounded_calls": [
+        {
+          "arm": "B",
+          "awake_seconds": 19.80315775005147,
+          "cnf": {
+            "clauses": 6750659,
+            "literals": 20339352,
+            "variables": 887569
+          },
+          "seconds": 19.25869808299467,
+          "status": "BUILT"
+        },
+        {
+          "arm": "B",
+          "awake_seconds": 63.14574108296074,
+          "bound": 3,
+          "lower_bound": 2,
+          "seconds": 43.342177083017305,
+          "status": "TIME_CAP"
+        },
+        {
+          "arm": "B",
+          "awake_seconds": 102.67643370805308,
+          "bound": 4,
+          "lower_bound": 2,
+          "seconds": 39.52743812510744,
+          "status": "TIME_CAP"
+        },
+        {
+          "arm": "B",
+          "awake_seconds": 127.03352966695093,
+          "bound": 5,
+          "lower_bound": 2,
+          "seconds": 24.35646062507294,
+          "status": "TIME_CAP"
+        }
+      ],
+      "case": "pilot-k6a",
+      "inputs": [
+        {
+          "bytes": 21324,
+          "path": "generated/exacthit57_1708/eh1708_57-fi-pilot.packet.json",
+          "sha256": "4b903d882c4b2664530b03b75f761870bfb3737aa73fe62caa3e3654aabaf151"
+        },
+        {
+          "bytes": 1268266,
+          "path": "generated/exacthit57_1708/eh1708_57-fi-pilot.root.json",
+          "sha256": "9395a1608bd1035a97168403fe59e32e38ae269dfde2001936832e3e0cd3fe04"
+        },
+        {
+          "bytes": 19682,
+          "path": "generated/exacthit57_1708/eh1708_pilot-k6a.first.json",
+          "sha256": "3eb35820e19e8bbc74df9e7a355d41b44b871c5773e565d6dd29aee4599dfb98"
+        }
+      ],
+      "journal": {
+        "bytes": 1526,
+        "path": "generated/exacthit57_1708/eh1708_dev-fixed-transport-pilot-k6a.cores.jsonl",
+        "sha256": "f2f0b875345e710860ea8a71e6b90b0623597bedc5a38710bd16901a44932e74"
+      },
+      "known_cores": 28,
+      "label": "dev-fixed-transport-pilot-k6a",
+      "learned_cores": 0,
+      "lower_bound": 2,
+      "result": null,
+      "seed_cores": 28,
+      "sizes_tried": {
+        "B:3": 1,
+        "B:4": 1,
+        "B:5": 1
+      },
+      "solver_seconds": {
+        "minimization_seconds": 0,
+        "repair_seconds": 0,
+        "selector_seconds": 0
+      },
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 150.349285,
+        "cap_awake_seconds": 150,
+        "cpu_seconds": 97.871979,
+        "finished_utc": "2026-11-23T20:36:21.883+00:00",
+        "free_bytes_before": 164249600000,
+        "label": "dev-fixed-transport-pilot-k6a",
+        "launched_utc": "2026-11-23T20:33:51.534+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/exacthit57_1708/eh1708_dev-fixed-transport-pilot-k6a.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 2728919040,
+        "peak_sampled_threads": 1,
+        "pid": 20586,
+        "reaped": true,
+        "returncode": -9,
+        "script": "eh1708_solver.py",
+        "watchdog": "time"
+      }
+    }
+  ],
+  "utc": "2026-11-23T20:36:21.895+00:00"
+}

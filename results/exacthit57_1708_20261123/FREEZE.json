@@ -1,0 +1,323 @@
+{
+  "a_selector_call_seconds": 2.0,
+  "acceptance": "Legal key and independent forward/backward replay of all nine messages",
+  "audit": {
+    "bytes": 3908,
+    "path": "results/exacthit57_1708_20261123/STAGE1_AUDIT_FINAL.json",
+    "sha256": "0a388348a6f89c455ff6771fd6988da293c31c27c2b48a6f64f8c35fbb16a128"
+  },
+  "awake_seconds": 2482.428,
+  "bounded_change_sizes": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "budgets_awake_seconds": {
+    "main": 2400,
+    "pilot": 900,
+    "report83": 1200,
+    "total_pilot": 2400,
+    "total_run": 12600
+  },
+  "closeout_reserve_seconds": 300,
+  "development": {
+    "bytes": 60482,
+    "path": "results/exacthit57_1708_20261123/STAGE1.json",
+    "sha256": "5a317a8be10bb0d20eb46c02d97eed51e2aad1d0eb2f2fd7faf0e5314ac0edcf"
+  },
+  "diverse_development": {
+    "bytes": 49225,
+    "path": "results/exacthit57_1708_20261123/STAGE1_DIVERSE.json",
+    "sha256": "b7b4c269d9a673d5c940def7db3a5124d0d9995400e02bee20059c58285a776f"
+  },
+  "end_checked_awake": 998930.098564208,
+  "environment": {
+    "packages": {
+      "numpy": "2.5.4",
+      "python-sat": "1.9.dev17",
+      "scipy": "1.18.1"
+    },
+    "python": "3.12.15"
+  },
+  "fixed_formulation": "Step 1704 narrowed row repair and 1702 compact whole-text formula",
+  "fixed_transport_development": {
+    "bytes": 3220,
+    "path": "results/exacthit57_1708_20261123/STAGE1_FIXED_TRANSPORT.json",
+    "sha256": "4d96032e6c3a6d6dbb6fad4c595f80beae4b5f696cdd934b28211ba9e08db81a"
+  },
+  "fresh_seed_cores": "traced fixed-path contradictions only",
+  "frozen_dependencies": [
+    {
+      "bytes": 7028,
+      "path": "scripts/eh1708_audit.py",
+      "sha256": "2ff6dacfd63938e9e867bd75301cc912a0607477aaf3aafe69960d9c21950110"
+    },
+    {
+      "bytes": 16583,
+      "path": "scripts/eh1708_inputs.py",
+      "sha256": "99e7ee5de79430633c245f3e5b83285e2cbfbe295b043f005ddff228f0a26bba"
+    },
+    {
+      "bytes": 16100,
+      "path": "scripts/eh1708_run.py",
+      "sha256": "f062bb28b0b74c6470aa98f0a40691dabcdf7414f1d68efec89a843a4715bbcf"
+    },
+    {
+      "bytes": 19697,
+      "path": "scripts/eh1708_solver.py",
+      "sha256": "d61b2d4d1ba9a50aaa4de9e99b1feebcbdf328a7d58cee42ad43cc5f3c0f72c6"
+    },
+    {
+      "bytes": 2747,
+      "path": "scripts/ch1704_native.py",
+      "sha256": "26e38d09b33ac20aac524a8410592fe22942dcc6912f3b7d842674a7783a1f12"
+    },
+    {
+      "bytes": 14334,
+      "path": "scripts/ch1704_solver.py",
+      "sha256": "b947fb1ce57547f45057de23d7a90794eb92fed19d48be8a4a93de9594c347b5"
+    },
+    {
+      "bytes": 11622,
+      "path": "scripts/ch1704_inputs.py",
+      "sha256": "7d025f69a5ab1c25f854553b38fe3a3907490aafd440a1a66c204067d19db585"
+    },
+    {
+      "bytes": 12701,
+      "path": "scripts/rr1702_solver.py",
+      "sha256": "bea701d6d8999e02932225e7af40c0455aab69c2cf18e2aee8c11973d0f8c67b"
+    },
+    {
+      "bytes": 10540,
+      "path": "scripts/rr1702_inputs.py",
+      "sha256": "2854291a5dcb4a2861401466e8e30db7bed4bccb4ebe01383aab38e9f4dd34d0"
+    },
+    {
+      "bytes": 12988,
+      "path": "scripts/wt1694_solver.py",
+      "sha256": "b664fa45ab458f423911d5f556963b076d6512735312256f6f2a80a95799b8eb"
+    },
+    {
+      "bytes": 4614,
+      "path": "scripts/wt1694_rank.cpp",
+      "sha256": "1e3a7c9ab9badb67e5c12e81d2aecfe36662db117ec1bafc73c4a41b23e5ed5e"
+    },
+    {
+      "bytes": 8915,
+      "path": "scripts/ck1571_worker.py",
+      "sha256": "eaab1fe585d5dc4dd61c75e32ea96ea8837e0342fe2a85afee411773fa025ee4"
+    },
+    {
+      "bytes": 5453,
+      "path": "scripts/ck1571_transport.py",
+      "sha256": "0e6efecb744eedd3b4a4317ac21a9acd51bc594b218374bcef85dfeaec0d2043"
+    },
+    {
+      "bytes": 5708,
+      "path": "scripts/kn25_1493_eager.py",
+      "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+    },
+    {
+      "bytes": 11409,
+      "path": "scripts/kn25_1493_checks.py",
+      "sha256": "91c35ae03d719bc4fdc9a51be680b1149879b13ef4c43d5f2d3801794892f58c"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 19846,
+      "path": "scripts/sc1409_replay_sat.py",
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "bytes": 4144,
+      "path": "scripts/ds1484_packets.py",
+      "sha256": "873ed90f4fc456f7baf5ba232d7281c65cac764d96efde1f78ad09ee2162921c"
+    },
+    {
+      "bytes": 29838,
+      "path": "scripts/nm1399_run.py",
+      "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+    },
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 411568,
+      "path": "generated/exacthit57_1708/eh1708_root.dylib",
+      "sha256": "70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591"
+    },
+    {
+      "bytes": 35672,
+      "path": "generated/exacthit57_1708/eh1708_rank.dylib",
+      "sha256": "994da7ab57cb09361f788aa4e8d954c8c7f2cdb77661c248b7503c4ff76b357a"
+    }
+  ],
+  "main_gate": "Fresh power pilot pass, then Finnish and matched suffix shuffle and English",
+  "main_inputs": {
+    "57-en-full": [
+      {
+        "bytes": 21390,
+        "path": "generated/exacthit57_1708/eh1708_57-en-full.packet.json",
+        "sha256": "303ca5122486e92400e751fe089d5f7d0887bed23ccb5411d1e1866e968464f7"
+      },
+      {
+        "bytes": 1004124,
+        "path": "generated/exacthit57_1708/eh1708_57-en-full.root.json",
+        "sha256": "50984ea5f696fd00883d2f483d9ef291760f05f4815b3789e80e14b68426b76e"
+      },
+      {
+        "bytes": 20070,
+        "path": "generated/exacthit57_1708/eh1708_57-en-full.first.json",
+        "sha256": "b9f1641f32e420ed792ffa62d3343e09ca6b0775650f35f5ab7db50392500fac"
+      }
+    ],
+    "57-fi-full": [
+      {
+        "bytes": 21401,
+        "path": "generated/exacthit57_1708/eh1708_57-fi-full.packet.json",
+        "sha256": "cb3ab8f96ec6d465d95b530416b798cc9d40c8e953e7a8c8d964ca2d2728566a"
+      },
+      {
+        "bytes": 999158,
+        "path": "generated/exacthit57_1708/eh1708_57-fi-full.root.json",
+        "sha256": "78cfcae55ae22863bbd6d4ab0536514f25d1fd616eb0766d200182ad66ff5120"
+      },
+      {
+        "bytes": 20071,
+        "path": "generated/exacthit57_1708/eh1708_57-fi-full.first.json",
+        "sha256": "141c7791cfeaeb0a1ad94e45f5dc1cb48d8021563eaa4c77d6f5531ee080ea83"
+      }
+    ],
+    "57-fi-null": [
+      {
+        "bytes": 21709,
+        "path": "generated/exacthit57_1708/eh1708_57-fi-null.packet.json",
+        "sha256": "971261f3b646b45a68b41d93142000a17cfc7a33ae0b9ac48277029df7ff6f5a"
+      },
+      {
+        "bytes": 863228,
+        "path": "generated/exacthit57_1708/eh1708_57-fi-null.root.json",
+        "sha256": "0fc55293df7025df7c12b1ffb0d8c36c266be9b75e721834c192bc0ba8158043"
+      },
+      {
+        "bytes": 20070,
+        "path": "generated/exacthit57_1708/eh1708_57-fi-null.first.json",
+        "sha256": "6d5adb37675da73653563a1fd399ca29531e8bac5f42eb682c1c41e44a3693b1"
+      }
+    ]
+  },
+  "pilot_gate": "At least 3 of 4 starts independently certify under 900 seconds each and 2400 aggregate",
+  "pilot_reserve_seconds_per_later_start": 150,
+  "pilot_source": {
+    "allowed_downloads": [
+      "https://www.gutenberg.org/cache/epub/13140/pg13140.txt",
+      "https://www.gutenberg.org/files/13140/13140-0.txt",
+      "https://raw.githubusercontent.com/GITenberg/Hanna_13140/master/13140-8.txt"
+    ],
+    "catalogue": "https://www.gutenberg.org/ebooks/13140",
+    "construction": "step 1704 rank >= 3",
+    "seeds": {
+      "geometry_retry_text": [
+        1708059,
+        1708061
+      ],
+      "key": 1708058,
+      "text": 1708057
+    },
+    "starts": [
+      [
+        "fresh-k4",
+        4,
+        170811
+      ],
+      [
+        "fresh-k5",
+        5,
+        170812
+      ],
+      [
+        "fresh-k6a",
+        6,
+        170813
+      ],
+      [
+        "fresh-k6b",
+        6,
+        170814
+      ]
+    ]
+  },
+  "remaining_awake_seconds": 10117.572,
+  "report83_gate": "Finnish certified, shuffle proof of no key at size 6, and at least 2400 seconds left",
+  "reset_names_fixed": 0,
+  "rss_cap_bytes": 5368709120,
+  "schedules": {
+    "main": [
+      [
+        "A",
+        2112.0
+      ],
+      [
+        "B",
+        2400
+      ]
+    ],
+    "pilot": [
+      [
+        "A",
+        792.0
+      ],
+      [
+        "B",
+        900
+      ]
+    ],
+    "report83": [
+      [
+        "A",
+        1056.0
+      ],
+      [
+        "B",
+        1200
+      ]
+    ]
+  },
+  "settings": {
+    "build_seconds": 65,
+    "core_order": "diverse",
+    "fixed_transport": true,
+    "repair_seconds": 45,
+    "size_bound": 6
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-23T20:36:39.436+00:00",
+  "worker_threads": 1
+}

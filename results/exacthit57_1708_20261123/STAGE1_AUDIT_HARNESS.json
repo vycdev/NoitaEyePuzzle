@@ -1,0 +1,7 @@
+{
+  "awake_seconds": 454.948,
+  "reason": "tiny-audit failed: Traceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/eh1708_audit.py\", line 133, in <module>\n    audit(Path(sys.argv[1]))\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/eh1708_audit.py\", line 110, in audit\n    keys = collect(solver, pool, puzzle, bits(released))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/eh1708_audit.py\", line 48, in collect\n    certify(puzzle, key, released)\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/eh1708_solver.py\", line 242, in certify\n    return check_certificate(puzzle.case, key, [[r] for r in puzzle.guess[\"T\"]], set(released), 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/rr1702_solver.py\", line 214, in check_certificate\n    assert x in freed or key[\"T\"][x] in choices[:cut]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "remaining_awake_seconds": 12145.052,
+  "status": "FAIL",
+  "utc": "2026-11-23T20:02:51.949+00:00"
+}
