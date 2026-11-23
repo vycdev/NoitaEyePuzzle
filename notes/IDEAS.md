@@ -1,3 +1,22 @@
+## Daily summary — November 23, 2026 UTC, step 1665
+
+The split matched an exhaustive check of 34,780 legal keys across 12 small practice puzzles.
+The 37-card practice run recovered the ending and reproduced all nine messages.
+The frozen split produced no qualifying 43-card Finnish practice read.
+The matched shuffled messages stayed outside the search under the pilot rule.
+The next task is to continue the saved 43-card Finnish pieces under a separately frozen one-worker budget.
+
+## Step 1665 · SPLIT43
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1665-SPLIT43-EXACT | Compare the stock, split and literal practice key sets. | PASS. 12 tiny cases and 34,780 legal prefix keys. |
+| 1665-SPLIT43-ANCHOR | Recover the hidden ending of the 37-card Finnish anchor. | READ in 583.28 s. |
+| 1665-SPLIT43-PILOT | Read beyond 37 cards or project closure within 5,400 seconds. | PILOT_STOP in 902.38 s. |
+| 1665-SPLIT43-SHUFFLE | Check the matched shuffle after a passing pilot. | SKIPPED. Zero recovery-gate credit. |
+
+[Report](SPLIT43_20261123.md) · [Tracked row](../results/split43_1665_20261123/TRACKED_ROW.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1661
 
 The small-puzzle checks matched all 2,802 legal keys.
@@ -34478,3 +34497,72 @@ The Eyes were more uneven than most fresh practice draws late in the messages, b
 | 1659-LATE-KNOBS | Reader layout or structured sources could reproduce the late unevenness. | Both pilot comparisons and their conditional confirmation were closed by the pooled stop rule. | UNTESTED |
 
 [Report](LATEFLAT_20261123.md) · [Confirmation](../results/lateflat_1659_20261123/STAGE2.json)
+
+<!-- Folded step1657_IDEAS_ROWS.md sha256:8a9d3f461c2d1dce1d81ca57e947c057a32ca1071f8d051433f40403abef1d36 -->
+## Step 1657 · 31-card Finnish cube resume
+
+The Finnish practice search closed 60 more branches and reached its time limit with 63 still open. The English shuffle also reached its limit without an ending, and the Finnish shuffle could not start, so 29 cards remains the supported size at 899 supplied letters.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1657-CUBE-RESTART | An interruption and fresh solver restart preserve every projected key. | Four tiny controls agreed with eager SAT and literal enumeration over 36,984 keys. The full Finnish replay matched 21 rounds and partitioned all 1,024 roots, with 123 open leaves across seven roots. Independent Glucose refuted 38 sampled branches and timed out on two. | Exact finite restart controls passed. No sampled branch returned SAT. |
+| 1657-W4-FI31-899 | The saved open Finnish frontier yields a qualifying C1 reading after a fresh restart. | The watchdog reaped the worker at 1,805.484 awake seconds and 1,761.146 CPU seconds. Its last complete snapshot had 63 open leaves and no crop. The net closure rate projects 1,883 further seconds if it holds. | Capped and sealed. Finnish shuffle unattempted. |
+| 1657-W4-EN31-899-SHUFFLE | The stock ending search exhausts the English shuffle with no legal ending in 1,500 seconds. | The positive pilot reproduced the known ending in 0.033 worker seconds. The shuffle capped with 2,721,942 decisions at its last metrics update, no model or refutation, zero legal endings and no C1 pick. | Unresolved. Panel reads 1/2 with zero owner-gate credit. |
+
+[Report](CUBERESUME31_20261123.md) · [Tracked row](../results/cuberesume31_1657_20261123/TRACKED_ROW.json)
+
+<!-- Folded step1660_IDEAS_ROWS.md sha256:80c5102045fc22045602921ae0f8b91bba18f72d96f2d82896af1ff6b783e4ef -->
+## Step 1660 · FALLBACK770
+
+Both methods matched the supplied English prefix, and the recursive method recovered every letter of the opened Finnish control. The English ending search returned nothing, and the shuffled version reached the time limit before it could be ruled out, so the tracked number stays at 899 supplied letters.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1660-770-STOCK | A longer stock prefix budget recovers the opened English prefix. | Verified all 770 supplied letters in 986.239 s with 466,421 conflicts. The key could not replay all nine full bodies. | UNCLEAR. Verified synthetic prefix. |
+| 1660-770-CUBE | Recursive support splits recover the opened English prefix and the Finnish positive control. | EN0 verified in 1,305.365 s and 593,270 conflicts. FI0 verified in 101.601 s and recovered 1,027/1,027 with exact full replay. | UNCLEAR for the Eye puzzle. Readable synthetic Finnish. |
+| 1660-770-SHUFFLE | The faster arm plus the unchanged ending pool can produce a qualifying English pick with completed silent controls. | Stock verified the identical shuffle crop in 1,008.183 s. Full shuffle feasibility capped after another 1,391.381 s. Both query pools were empty, all four matched nulls were silent, and EN0 received no pick. | UNCLEAR. No fallback freeze or sealed credit. |
+
+[Report](FALLBACK770_20261123.md) · [Freeze decision](../results/fallback770_1660_20261123/STAGE4.json)
+
+<!-- Folded step1662_IDEAS_ROWS.md sha256:a1b2b7eccbefabb6040d298348344735db60aa1f2548fb4935d83c5c05e707c9 -->
+## Step 1662 · EAGERFINISH31
+
+The eager ending solver reproduced the opened English practice ending and ruled out every ending for its matched shuffle in 933.454 seconds. The Finnish run reached its cap with 7,941 leaves still open, so the Finnish answer stayed sealed and the 899-letter practice frontier remains 29 cards.
+
+| ID | Hypothesis | Test and result | Tier 1 verdict |
+| --- | --- | --- | --- |
+| 1662-EAGER-EXACT | Installing all tail constraints before solving preserves legal ending sets. | Four historical tiny cases and two tiny shuffles agreed with stock and literal enumeration over 38,316 keys. The true 31-card English crop reproduced the planted key and text and C1 chose it. | Exact on all six finite cases and the opened control. |
+| 1662-W4-FI31-899 | The retained 63 Finnish leaves can yield a verified crop within 2,700 awake seconds. | The first round closed 0/63 at 2,048 conflicts, triggering the frozen split. At cap, 7,941 depth-two leaves remained across seven roots and the answer stayed sealed. | UNCLEAR at cap. No new reading. |
+| 1662-W4-EN31-SHUFFLE | The eager formula can exhaust the previously capped English shuffle. | 933.454 of 1,800 seconds, 391,221 conflicts, zero legal endings and C1 abstained. The Finnish shuffle had no verified crop, and the conditional stock cube search was unattempted after English settled. | Silent English shuffle. Panel 1/2 reads, 899-letter frontier stays at 29 cards. |
+
+[Report](EAGERFINISH31_20261123.md) · [Tracked row](results/eagerfinish31_1662_20261123/TRACKED_ROW.json)
+
+<!-- Folded step1663_IDEAS_ROWS.md sha256:7918508e1afe223536cf66898f5ea3fa9ec62b16e7e9ad5b4dac44bf6ee92280 -->
+## Daily summary — November 23, 2026 UTC, step 1663
+
+The two-row search matched all six small practice puzzles, but the first English pilot timed out before finishing its first pair and produced no readable pick. Its first shuffled control produced too many legal readings and abstained, so the remaining checks stopped and the tracked threshold stayed at 899 supplied letters.
+
+## Step 1663 · Exact two-row repair at 770 letters
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1663-TWOROW-EXACT | Verify the retained prefix and compare exact two-row search with literal enumeration. | PASS. Verified 770 supplied letters across nine bodies and matched all six toys across 207,936 pair/key assignments. |
+| 1663-TWOROW-EN0 | Run the frozen all-pairs search on EN0 and time a matched shuffled suffix. | CAP. EN0 visited 90,983,456 assignments on the first pair in 298.203 s and found 0 legal readings. Null 0 overflowed at 200,001 distinct readings in 13.244 s and abstained. |
+| 1663-TWOROW-FALLBACK | Keep earlier picks and verify control silence before freezing a fallback. | UNRUN after the pilot failed. Fifteen matched nulls, the EN0 full shuffle and the three earlier picks remain unchecked under the two-row protocol. No fallback or tracked-table change. |
+
+[Report](TWOROW770_20261123.md) · [Protocol](../results/tworow770_1663_20261123/PROTOCOL.json)
+
+<!-- Folded step1664_IDEAS_ROWS.md sha256:13500d27bd1f151fcbb8056ad845de203203b1059adbd86954f7755ca3543e47 -->
+## Daily summary — November 23, 2026 UTC, step 1664
+
+The suffix search matched literal enumeration on ten small puzzles. The English practice packet and its first matched null each exceeded the reading cap in about 20 seconds, so the pilot made no readable pick and the tracked threshold stayed at 899 supplied letters.
+
+## Step 1664 · Suffix-driven row repair at 770 letters
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1664-SUFFIX-EXACT | Follow observed ciphertext glyphs and narrow at most two changed transition rows in a single search. | PASS. The retained key replays the 770-letter crop. All 30 reading sets agree across ten tiny cases and 340,510 literal key assignments. |
+| 1664-SUFFIX-EN0 | Can the frozen selector pick a full practice reading after suffix-driven search? | OVERFLOW. EN0 and its first matched null each verified 200,001 distinct readings in 19.331 s and 20.218 s respectively. Both abstained. The EN0 answer stayed closed. |
+| 1664-SUFFIX-FALLBACK | Require silent controls and preserve the three successful one-row picks before freezing a fallback. | UNRUN after the pilot failed. The remaining 15 matched nulls and the EN0 full shuffle were unrun. No fallback freeze, panel projection or change to the tracked result. |
+
+[Report](SUFFIXREPAIR770_20261123.md) · [Protocol](../results/suffixrepair770_1664_20261123/PROTOCOL.json)
