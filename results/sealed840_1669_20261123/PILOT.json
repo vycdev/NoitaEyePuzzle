@@ -1,0 +1,456 @@
+{
+  "utc": "2026-11-23T06:24:53.184349+00:00",
+  "passed": false,
+  "grade": {
+    "qualified": false,
+    "correct": null,
+    "exact_messages": 0,
+    "certified_differences": null
+  },
+  "row_diagnostic": {
+    "reset_matches": true,
+    "transition_rows_differing": [
+      9,
+      23,
+      25
+    ],
+    "used_rows_differing": [
+      25
+    ],
+    "rows_used_to_emit_the_suffix": [
+      25
+    ],
+    "indexing": "A=0 through Z=25, space=26"
+  },
+  "controls": {
+    "attempted": 2,
+    "complete": 2,
+    "silent": 2,
+    "picked": 0
+  },
+  "outcomes": {
+    "trial-en0": {
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 715.0755120420363,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 840,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/sealed840_1669/tmp/pilot-trial-en0-prefix-input.json",
+          "bytes": 16784,
+          "sha256": "c2aa674a0ed88c1421a9b55d1d2d6b8cf648127609ca7c617670fadd8852bcf9"
+        },
+        "key": {
+          "path": "generated/sealed840_1669/keys/pilot-trial-en0-recovered-prefix.json",
+          "bytes": 16352,
+          "sha256": "0fac6f49e2ea7775bb5f3a3b8187a6e30ba2d086f24d3dd80e86a62d27b30cf8"
+        },
+        "run": {
+          "label": "pilot-trial-en0-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T06:12:33.319694+00:00",
+          "free_disk_bytes": 173670400000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 715.5929933340522,
+          "cpu_seconds": 693.417452
+        },
+        "cnf": {
+          "variables": 231751,
+          "clauses": 7198715,
+          "literals": 21172510
+        },
+        "sat": {
+          "restarts": 30657,
+          "conflicts": 284788,
+          "decisions": 1293625,
+          "propagations": 1124309246
+        }
+      },
+      "pools": {
+        "query": {
+          "status": "COMPLETE",
+          "independent_body_replays": 132912,
+          "streams": [
+            {
+              "path": "generated/sealed840_1669/tmp/pilot-trial-en0-query-pool-output.hits",
+              "bytes": 4905411,
+              "sha256": "a9738a392f604f76d0c997252afeec3f287d7c626a329b2a53e329b7ca941755"
+            },
+            {
+              "path": "generated/sealed840_1669/tmp/pilot-trial-en0-query-pool-output.counts",
+              "bytes": 265,
+              "sha256": "2b7425b95988c8f5a8a1f250c8ea50e216ff6ba0db600fe6090604c4c7473cac"
+            }
+          ],
+          "request": {
+            "path": "generated/sealed840_1669/tmp/pilot-trial-en0-query-pool-input.json",
+            "bytes": 45102,
+            "sha256": "2289350120d1d8bdab1c44a43e6ec4bc234e9454f053ec0ed4bde9ddface92bb"
+          },
+          "run": {
+            "label": "pilot-trial-en0-query-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T06:24:29.342497+00:00",
+            "free_disk_bytes": 173670400000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 10.307478417060338,
+            "cpu_seconds": 9.287408999999911
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 198661,
+            "distinct_texts": 14768
+          },
+          "stock": {
+            "candidates": 14768,
+            "variable_letters": 9,
+            "scored_letters": 9,
+            "best": -1.775451781180047,
+            "median": -9.272179918686525,
+            "q95": -5.045869840140303,
+            "lift": 3.2704180589602556,
+            "lead": 0.0755504768647457,
+            "ties": 1
+          },
+          "stock_top_sha256": "fd2c78d7442d47e745c74aeb7194296c428ee6d0350a4362d97c61c4b424eb19",
+          "absolute": {
+            "best_score": -2.585712609198501,
+            "eligible": {
+              "score": -2.585712609198501,
+              "lift": 5.957673373536277,
+              "bodies": [
+                {
+                  "body": 3,
+                  "letters": 21,
+                  "score": -2.585712609198501,
+                  "shuffle_q95": -8.543385982734778,
+                  "lift": 5.957673373536277
+                }
+              ]
+            }
+          },
+          "null_packet": null,
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "insufficient matched null evidence",
+            "branch": "1648",
+            "references": [
+              "null0",
+              "null1"
+            ]
+          }
+        },
+        "null0": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/sealed840_1669/tmp/pilot-trial-en0-null0-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/sealed840_1669/tmp/pilot-trial-en0-null0-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/sealed840_1669/tmp/pilot-trial-en0-null0-pool-input.json",
+            "bytes": 45102,
+            "sha256": "95f5878d918e88ee5c3b479d6cc291e29a26ce1f683ad3e35c0ba5d2ad79c0cc"
+          },
+          "run": {
+            "label": "pilot-trial-en0-null0-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T06:24:39.660943+00:00",
+            "free_disk_bytes": 173670400000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 6.680115542025305,
+            "cpu_seconds": 6.4473590000001195
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "null_packet": {
+            "path": "generated/sealed840_1669/packets/pilot-trial-en0-null0.json",
+            "bytes": 20835,
+            "sha256": "97b5467b5c3302c48448a1fdd5dfe883fcc8dabdfdaf3b69ac9dfa9280d83a9a"
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null1"
+            ]
+          }
+        },
+        "null1": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/sealed840_1669/tmp/pilot-trial-en0-null1-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/sealed840_1669/tmp/pilot-trial-en0-null1-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/sealed840_1669/tmp/pilot-trial-en0-null1-pool-input.json",
+            "bytes": 45102,
+            "sha256": "54a23b6d87b3f288646c4ccaf74ed1dd46c022584a4cbd228e069071cacd7b34"
+          },
+          "run": {
+            "label": "pilot-trial-en0-null1-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T06:24:46.347938+00:00",
+            "free_disk_bytes": 173670400000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 6.810108792036772,
+            "cpu_seconds": 6.50511999999992
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "null_packet": {
+            "path": "generated/sealed840_1669/packets/pilot-trial-en0-null1.json",
+            "bytes": 20835,
+            "sha256": "80bce8eba9b81a01ed6244377938d9ecc211bce2ec0894a02f937942a5e44763"
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null0"
+            ]
+          }
+        }
+      },
+      "weak_body": 3,
+      "shuffles": {
+        "null0": {
+          "weak_body_one_based": 3,
+          "draw": 1,
+          "glyph_multiset": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              22,
+              2
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              26,
+              1
+            ],
+            [
+              28,
+              1
+            ]
+          ],
+          "changed": 17,
+          "crop_sha256": "b619bd5fd3893c74a3fecf5afafb6df8cabd0ae4790c27b6ab89a3965df35777",
+          "seed": 1652400
+        },
+        "null1": {
+          "weak_body_one_based": 3,
+          "draw": 6,
+          "glyph_multiset": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              22,
+              2
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              26,
+              1
+            ],
+            [
+              28,
+              1
+            ]
+          ],
+          "changed": 19,
+          "crop_sha256": "b619bd5fd3893c74a3fecf5afafb6df8cabd0ae4790c27b6ab89a3965df35777",
+          "seed": 1652401
+        }
+      },
+      "direct_suffix_scores": [
+        -1.7902473158594856,
+        -3.063125757117529,
+        null,
+        -1.4999395318415019,
+        -2.727285788958723,
+        -1.8934424624627175,
+        -3.159108457135481,
+        -1.3200709634311578,
+        -1.8412823991672445
+      ]
+    }
+  }
+}
