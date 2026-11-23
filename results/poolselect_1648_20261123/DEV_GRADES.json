@@ -1,0 +1,1322 @@
+{
+  "passed": true,
+  "summary": {
+    "en": {
+      "new": {
+        "picks": 4,
+        "exact": 4,
+        "qualified": 4,
+        "wrong": 0,
+        "null_picks": 0
+      },
+      "stock": {
+        "picks": 4,
+        "exact": 0,
+        "qualified": 4,
+        "wrong": 0,
+        "null_picks": 4
+      }
+    },
+    "fi": {
+      "new": {
+        "picks": 4,
+        "exact": 4,
+        "qualified": 4,
+        "wrong": 0,
+        "null_picks": 0
+      },
+      "stock": {
+        "picks": 4,
+        "exact": 1,
+        "qualified": 4,
+        "wrong": 0,
+        "null_picks": 1
+      }
+    }
+  },
+  "grades": {
+    "dev-en0": {
+      "language": "en",
+      "truth_sha256": "32cf4020ce1efa1642c00dcadb96c4fb2132dc0ec5567ebd896489cfe9f46c10",
+      "exact_text_in_pool": true,
+      "new": {
+        "passed": true,
+        "correct": 1027,
+        "exact_messages": 9,
+        "residuals": [],
+        "equivalence": "exact"
+      },
+      "stock": {
+        "passed": true,
+        "correct": 1014,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 7,
+            "position_zero_based": 97,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 100,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 101,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 102,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 104,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 106,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 107,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 110,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 111,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 112,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 117,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "seed": {
+        "passed": true,
+        "correct": 1008,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 7,
+            "position_zero_based": 97,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 99,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 100,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 101,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 102,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 103,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 104,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 106,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 107,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 108,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 109,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 110,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 111,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 112,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 113,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 115,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 117,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "best_was_exact": true,
+      "null_pick": false,
+      "stock_null_pick": true,
+      "plant_reason": "above matched nulls and own pool",
+      "null_reason": "top score within matched null envelope"
+    },
+    "dev-en1": {
+      "language": "en",
+      "truth_sha256": "e37cf8592c0a488c18927acc95798d400297033d4f0dbe3eaffe0234dc82eda6",
+      "exact_text_in_pool": true,
+      "new": {
+        "passed": true,
+        "correct": 1027,
+        "exact_messages": 9,
+        "residuals": [],
+        "equivalence": "exact"
+      },
+      "stock": {
+        "passed": true,
+        "correct": 1026,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 7,
+            "position_zero_based": 109,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "seed": {
+        "passed": true,
+        "correct": 1007,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 7,
+            "position_zero_based": 97,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 98,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 99,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 100,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 101,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 103,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 104,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 105,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 106,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 107,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 108,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 109,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 110,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 111,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 112,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 113,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 115,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 117,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "best_was_exact": true,
+      "null_pick": false,
+      "stock_null_pick": true,
+      "plant_reason": "above matched nulls and own pool",
+      "null_reason": "top score within matched null envelope"
+    },
+    "dev-en2": {
+      "language": "en",
+      "truth_sha256": "e5164ad8c6b96d5e43e187e58d23f9ac00e68099a4c5ee65a3c44a208560a3eb",
+      "exact_text_in_pool": true,
+      "new": {
+        "passed": true,
+        "correct": 1027,
+        "exact_messages": 9,
+        "residuals": [],
+        "equivalence": "exact"
+      },
+      "stock": {
+        "passed": true,
+        "correct": 1020,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 7,
+            "position_zero_based": 97,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 99,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 101,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 109,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 117,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "seed": {
+        "passed": true,
+        "correct": 1008,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 7,
+            "position_zero_based": 98,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 99,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 100,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 101,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 102,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 103,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 104,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 105,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 106,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 107,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 109,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 110,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 111,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 112,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 113,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 115,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 117,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "best_was_exact": true,
+      "null_pick": false,
+      "stock_null_pick": true,
+      "plant_reason": "above matched nulls and own pool",
+      "null_reason": "top score within matched null envelope"
+    },
+    "dev-en3": {
+      "language": "en",
+      "truth_sha256": "2efa31d600d836ac633a9b9e34362a6ad4ad9a3cbd462a35ac92810524730423",
+      "exact_text_in_pool": true,
+      "new": {
+        "passed": true,
+        "correct": 1027,
+        "exact_messages": 9,
+        "residuals": [],
+        "equivalence": "exact"
+      },
+      "stock": {
+        "passed": true,
+        "correct": 1026,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 7,
+            "position_zero_based": 115,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "seed": {
+        "passed": true,
+        "correct": 1008,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 7,
+            "position_zero_based": 97,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 99,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 100,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 101,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 102,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 103,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 104,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 105,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 106,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 107,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 108,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 110,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 111,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 112,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 113,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 115,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 7,
+            "position_zero_based": 117,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "best_was_exact": true,
+      "null_pick": false,
+      "stock_null_pick": true,
+      "plant_reason": "above matched nulls and own pool",
+      "null_reason": "top score within matched null envelope"
+    },
+    "dev-fi0": {
+      "language": "fi",
+      "truth_sha256": "fee5340b29f935e7a91075a60338fa3d585e9309b9eeda269f4962169bf0d61e",
+      "exact_text_in_pool": true,
+      "new": {
+        "passed": true,
+        "correct": 1027,
+        "exact_messages": 9,
+        "residuals": [],
+        "equivalence": "exact"
+      },
+      "stock": {
+        "passed": true,
+        "correct": 1010,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 8,
+            "position_zero_based": 98,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 99,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 101,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 103,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 104,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 105,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 106,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 107,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 108,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 109,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 110,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 112,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 115,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 117,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 118,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "seed": {
+        "passed": true,
+        "correct": 1008,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 8,
+            "position_zero_based": 98,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 99,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 101,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 103,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 104,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 105,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 106,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 107,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 108,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 109,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 110,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 111,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 112,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 113,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 115,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 117,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 118,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "best_was_exact": true,
+      "null_pick": false,
+      "stock_null_pick": false,
+      "plant_reason": "above matched nulls and own pool",
+      "null_reason": "top score within matched null envelope"
+    },
+    "dev-fi1": {
+      "language": "fi",
+      "truth_sha256": "0151fbe3d1d1dd51105ef29dc7aeda53ff5525bf2d47f94cce78cd91dd16380f",
+      "exact_text_in_pool": true,
+      "new": {
+        "passed": true,
+        "correct": 1027,
+        "exact_messages": 9,
+        "residuals": [],
+        "equivalence": "exact"
+      },
+      "stock": {
+        "passed": true,
+        "correct": 1026,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 8,
+            "position_zero_based": 118,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "seed": {
+        "passed": true,
+        "correct": 1008,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 8,
+            "position_zero_based": 99,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 101,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 102,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 103,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 104,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 105,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 106,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 107,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 108,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 109,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 110,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 111,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 112,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 113,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 115,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 117,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 118,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "best_was_exact": true,
+      "null_pick": false,
+      "stock_null_pick": false,
+      "plant_reason": "above matched nulls and own pool",
+      "null_reason": "top score within matched null envelope"
+    },
+    "dev-fi2": {
+      "language": "fi",
+      "truth_sha256": "2aa4cf145f08fc32706fa1f2de8734b2d389b64784dc58d7d67649a764bf0a30",
+      "exact_text_in_pool": true,
+      "new": {
+        "passed": true,
+        "correct": 1027,
+        "exact_messages": 9,
+        "residuals": [],
+        "equivalence": "exact"
+      },
+      "stock": {
+        "passed": true,
+        "correct": 1027,
+        "exact_messages": 9,
+        "residuals": [],
+        "equivalence": "exact"
+      },
+      "seed": {
+        "passed": true,
+        "correct": 1009,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 8,
+            "position_zero_based": 100,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 101,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 102,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 103,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 104,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 105,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 106,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 107,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 108,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 110,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 111,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 112,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 113,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 115,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 117,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 118,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "best_was_exact": true,
+      "null_pick": false,
+      "stock_null_pick": true,
+      "plant_reason": "above matched nulls and own pool",
+      "null_reason": "top score within matched null envelope"
+    },
+    "dev-fi3": {
+      "language": "fi",
+      "truth_sha256": "c1549cb5f34bea9fd837f8b0a1a6c389a5b148403ea0d8ec0b78983204faaf7a",
+      "exact_text_in_pool": true,
+      "new": {
+        "passed": true,
+        "correct": 1027,
+        "exact_messages": 9,
+        "residuals": [],
+        "equivalence": "exact"
+      },
+      "stock": {
+        "passed": true,
+        "correct": 1017,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 8,
+            "position_zero_based": 100,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 102,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 107,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 111,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 113,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 115,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 117,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 118,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "seed": {
+        "passed": false,
+        "correct": 1006,
+        "exact_messages": 9,
+        "residuals": [
+          {
+            "body_one_based": 8,
+            "position_zero_based": 97,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 98,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 99,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 101,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 102,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 103,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 104,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 105,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 106,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 107,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 108,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 109,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 110,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 111,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 112,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 113,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 114,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 115,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 116,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 117,
+            "status": "SAT"
+          },
+          {
+            "body_one_based": 8,
+            "position_zero_based": 118,
+            "status": "SAT"
+          }
+        ],
+        "equivalence": "both legal keys replay all nine"
+      },
+      "best_was_exact": true,
+      "null_pick": false,
+      "stock_null_pick": false,
+      "plant_reason": "above matched nulls and own pool",
+      "null_reason": "top score within matched null envelope"
+    }
+  }
+}
