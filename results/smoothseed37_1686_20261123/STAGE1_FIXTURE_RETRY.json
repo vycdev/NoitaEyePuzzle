@@ -1,0 +1,52 @@
+{
+  "numeric_pipeline_changed": false,
+  "original_freeze": {
+    "bytes": 4487,
+    "path": "results/smoothseed37_1686_20261123/FREEZE.json",
+    "sha256": "1bc5928bd1a0f4d1ae5490e27a81261b8fc30dace09fee2f6c8b9d2e4258c93d"
+  },
+  "previous": {
+    "awake_seconds": 478.62,
+    "checks": null,
+    "status": "STOP",
+    "timing": {
+      "awake_seconds": 7.793626,
+      "cap_awake_seconds": 1199.9983105829451,
+      "cpu_seconds": 7.084775,
+      "finished_utc": "2026-11-23T10:41:17.623+00:00",
+      "free_bytes_before": 170803200000,
+      "launched_utc": "2026-11-23T10:41:09.829+00:00",
+      "log": {
+        "bytes": 849,
+        "path": "generated/smoothseed37_1686/runs/tiny.log",
+        "sha256": "6b77c355b76dfef4415a1124b6218596b9c8e936a8cf114c96d114f2b779422e"
+      },
+      "peak_rss_bytes": 124698624,
+      "peak_sampled_threads": 1,
+      "pid": 34071,
+      "reaped": true,
+      "returncode": 1,
+      "watchdog": null
+    },
+    "utc": "2026-11-23T10:41:17.624+00:00"
+  },
+  "prior_script": {
+    "bytes": 4467,
+    "path": "scripts/ss1686_checks.py",
+    "sha256": "537517d9d4a039a86a924c02f1872272a50d250f20871693cdb3b94f05e8542d"
+  },
+  "reason": "The tiny fixture generator admitted glyphs that appeared only in the hidden suffix, outside the frozen 1674 explainer's precondition. No equality comparison disagreed. Require complete supplied-glyph coverage, following the 1674 tiny harness.",
+  "replacement": {
+    "bytes": 4737,
+    "path": "scripts/ss1686_checks.py",
+    "sha256": "32497abbf207d310291996d9e2e3bb4023efd5329a0bfdbde006ef71786d5e44"
+  },
+  "start": {
+    "awake_seconds": 470.824,
+    "deadline_awake": 954583.044541916,
+    "free_bytes": 170803200000,
+    "status": "RUNNING",
+    "utc": "2026-11-23T10:41:09.828+00:00"
+  },
+  "utc": "2026-11-23T10:41:46.344+00:00"
+}

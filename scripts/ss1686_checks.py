@@ -56,9 +56,14 @@ def run():
         menu = banks(n, tuple(sites))
         key = [list(rng.choice(choices)) for choices in menu]
         q = rng.sample(range(n), n)
-        cuts = [rng.randrange(2, 6) for _ in range(3)]
-        text = [[rng.randrange(a) for _ in range(cut + 3)] for cut in cuts]
-        cipher = encrypt(text, q, key, sites)
+        for _ in range(300):
+            cuts = [rng.randrange(2, 7) for _ in range(3)]
+            text = [[rng.randrange(a) for _ in range(cut + 3)] for cut in cuts]
+            cipher = encrypt(text, q, key, sites)
+            if len({g for body, cut in zip(cipher, cuts, strict=True) for g in body[:cut]}) == n:
+                break
+        else:
+            raise AssertionError("Tiny generator failed to observe every glyph in the prefix")
         crib = [b[:cut] + [None]*3 for b, cut in zip(text, cuts, strict=True)]
         fixed = {s: q[s] for s in rng.sample(range(n), n-3)}
         case = LayoutCase(n, a, fixed, {0: key[0]}, cipher, crib, "", "", sites)
