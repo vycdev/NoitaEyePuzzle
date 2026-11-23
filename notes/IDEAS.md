@@ -1,3 +1,64 @@
+## Daily summary — November 23, 2026 UTC, step 1705
+
+The new starting guesses helped read all three earlier practice puzzles, including the English one that had run out of time.
+Three of the four sealed practice puzzles also yielded every original letter.
+All six accepted readings reproduced the nine encrypted messages for their puzzle exactly.
+The four sealed shuffled copies ran out of time, so the sealed test fell short of its rule.
+The next test will try to prove whether the shuffled copies admit any legal key.
+
+## Step 1705 · MULTISTART43
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1705-MULTISTART43-BASE | Reproduce the three archived 960-letter proposals and check the new math against literal tiny paths and reset permutations. | PASS. Baselines reproduced 918, 153 and 848 matches. Three known keys replayed all nine messages and 2,863 tiny paths plus 18 reset permutations agreed. |
+| 1705-MULTISTART43-ORACLE | Hold the planted reset placement fixed, then separately admit eight excluded planted moves under the original first choice. | Report-only. Fixed placement yielded 924/960 and 24/25 top-ranked used moves. Move admission retained 153/960 and capped without a key. |
+| 1705-MULTISTART43-PILOT | Select among 16 starting guesses by supplied-position replay before grading key agreement. | PASS. Best 960, 960 and 953 against baselines 918, 153 and 848. The two English proposals matched all used moves. |
+| 1705-MULTISTART43-OPEN | Run whole-message search with 960 supplied letters on three opened plants and their shuffles. | PASS, synthetic. 3/3 readings with 1,027, 1,027 and 1,025 correct letters. One shuffle proved keyless and two capped unresolved. |
+| 1705-MULTISTART43-SEALED | Run the same search on four presealed plants and four matched shuffles, then grade after pushing the decisions. | UNCLEAR. 3/4 exact readings. The fourth plant and all four shuffles capped, so the sealed gate fell short. |
+
+[Report](MULTISTART43_20261123.md) · [Opened grades](../results/multistart43_1705_20261123/STAGE3.json) · [Sealed grades](../results/multistart43_1705_20261123/STAGE4.json)
+
+<!-- FOLDED1705 notes/pending/step1703_IDEAS_ROWS.md 8453ef5e73d42b33b3c161e40d83e5b156f62deee0f52dfb6a32f9f50687df8b -->
+# Step 1703 Tier 1 rows
+
+On the graded 840-letter English case, the fallback returned 1,026 of 1,027 using P8F-01 (5/5 keyless shuffle controls). The fresh sealed panel passed at 810 supplied letters.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1703-PINFALLBACK-CONTROLS | Recrop four graded fixtures at 780 and 810 and audit exact replay. | **PASS.** Joint witness scan PASS. |
+| 1703-PINFALLBACK-840 | Replace one pin at a time by its second native choice. | **PASS.** On the graded 840-letter English case, the fallback returned 1,026 of 1,027 using P8F-01 (5/5 keyless shuffle controls). |
+| 1703-PINFALLBACK-OPENED780 | Compare stock P8 and P8F against matched suffix shuffles. | **DID_NOT_PASS, synthetic.** P8 2/4, P8F 2/4, 4/4 exhausted keyless and 0/4 capped. |
+| 1703-PINFALLBACK-OPENED810 | Compare stock P8 and P8F against matched suffix shuffles. | **PASS, synthetic.** P8 3/4, P8F 4/4, 4/4 exhausted keyless and 0/4 capped. |
+| 1703-PINFALLBACK-SEALED810 | Compare stock P8 and P8F against matched suffix shuffles. | **PASS, synthetic.** P8 3/4, P8F 4/4, 4/4 exhausted keyless and 0/4 capped. |
+
+[Report](PINFALLBACK780_37_20261123.md) · [Tracked row](../results/pinfallback780_37_1703_20261123/TRACKED_ROW.json)
+
+<!-- FOLDED1705 notes/pending/step1704_IDEAS_ROWS.md 574232762aefed3fa963442e4eac7229ce70f227d89befded9a86faa3875b9af -->
+# Step 1704 · COREHIT57
+
+Contradictions guided the solver to an exact replay of the earlier 43-card English practice puzzle. The fresh 57-card Finnish pilot stopped at zero certificates after producing 51 contradictions, so the main Finnish case, English case and matched shuffle stayed gated off.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1704-COREHIT57-CHECK | Compare the diagnosis loop with literal enumeration and rerun a two-row 43-card pilot. | PASS. All 16 subsets across three tiny decks agreed, with 2,253,959 literal move tuples evaluated. The 43-card certificate took 9.35 worker seconds and matched every reset name and move row. |
+| 1704-COREHIT57-PILOT | Use contradiction cores to choose up to six freed rows on four fresh Finnish starts drawn from rank-three-or-later smoother alternatives. | UNCLEAR. 0/4 certificates. The three launched starts had 16, 21 and 14 cores and independently verified bounds of three rows each. The weighted selector stalled, and the true error sets stayed beyond the sizes tried. The real first choice replayed 487/1,027. |
+| 1704-COREHIT57-MAIN | Run the two main plants and the matched Finnish suffix shuffle when the pilot reaches three certificates. | GATED OFF. The pilot failed and the 83-card follow-up also stayed gated. |
+
+[Report](COREHIT57_20261123.md)
+
+<!-- FOLDED1705 notes/pending/step1706_IDEAS_ROWS.md 13852d2ac857ccce3763f9118497f6c7df6025b9d3548cc145d0ea3dd2b988cd -->
+# Step 1706 · RANKFLOOR660
+
+Readable English and Finnish practice text appeared in archived replays, and both difficult 700-letter repeat controls proved silent. The combined search reached its cap on the archived 660-letter English case before certifying the ranks, so neither fresh panel opened and the 29-card width-four record stays at 700 supplied letters.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1706-RANKFLOOR-CHECK | Bound both scores while discovering the original score mask in the same traversal. Verify the ranks, keys, and decisions against the earlier selector and literal enumeration. | PASS. Twelve literal cases and 6,912 assignments, all 18 resolved archived controls, and all eight archived plants matched. Additional archived 660 FI0 recovered 1,027 letters and re-encrypted all nine messages. |
+| 1706-RANKFLOOR-REPEATS | Certify silence for both archived 700 EN0 repeats using the frozen body floor and rounding allowance. | NOTHING. Both silent. The tighter margin was 2.09 × 10⁻⁹ bits per letter after 575,704,809 arc branches. |
+| 1706-RANKFLOOR-EN1 | Run one frozen search on archived 660 EN1 and open fresh panels only after a certified selector decision. | UNCLEAR. The 1,798.12-second run capped after 1,360,404,689 arc branches. The open rank bound was 0.733675279 bits per letter above the best verified reading. Both fresh panels stayed gated off. |
+
+[Report](RANKFLOOR660_20261123.md) · [Receipts](../results/rankfloor660_1706_20261123/BLOCKERS.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1699
 
 The whole-message search recovered readable English and Finnish practice text with sixty-seven letters hidden.
