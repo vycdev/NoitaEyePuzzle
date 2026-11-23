@@ -1,0 +1,134 @@
+{
+  "utc": "2026-11-23T04:02:37.968468+00:00",
+  "awake_seconds": 5709.438,
+  "remaining_seconds": 8690.562,
+  "status": "OPENED_DEVELOPMENT",
+  "date": "2026-11-23",
+  "step": 1656,
+  "cards": 29,
+  "width": 5,
+  "known_letters": 1027,
+  "roots_read": 1,
+  "roots_total": 4,
+  "roots": {
+    "EN0": {
+      "status": "ARM_CAP",
+      "seconds": 2400.1379925839137,
+      "known_budget_seconds": 2400,
+      "closed": {
+        "60": 6,
+        "240": 6
+      },
+      "open": 7,
+      "slowest_leaf": "00000001",
+      "slowest_leaf_seconds": 218.87949758465402,
+      "rounds": [
+        {
+          "allowance": 60,
+          "entered": 19,
+          "sweeps": 20,
+          "slices": 259,
+          "closed": 6,
+          "seconds": 997.0568961669924,
+          "overdue_calls": 13,
+          "remaining": 13,
+          "allowance_reached": 13
+        },
+        {
+          "allowance": 240,
+          "entered": 13,
+          "sweeps": 27,
+          "slices": 307,
+          "closed": 6,
+          "seconds": 1356.2647219160572,
+          "overdue_calls": 1,
+          "remaining": 7,
+          "allowance_reached": 0
+        }
+      ],
+      "independent_replay": null
+    },
+    "EN1": {
+      "status": "ARM_CAP",
+      "seconds": 3000.254703167011,
+      "known_budget_seconds": 3000,
+      "closed": {
+        "60": 24,
+        "240": 8
+      },
+      "open": 16,
+      "slowest_leaf": "00000100",
+      "slowest_leaf_seconds": 123.60920087364502,
+      "rounds": [
+        {
+          "allowance": 60,
+          "entered": 48,
+          "sweeps": 22,
+          "slices": 717,
+          "closed": 24,
+          "seconds": 2233.377611916978,
+          "overdue_calls": 24,
+          "remaining": 24,
+          "allowance_reached": 24
+        },
+        {
+          "allowance": 240,
+          "entered": 24,
+          "sweeps": 9,
+          "slices": 175,
+          "closed": 8,
+          "seconds": 728.4917581250193,
+          "overdue_calls": 1,
+          "remaining": 16,
+          "allowance_reached": 0
+        }
+      ],
+      "independent_replay": null
+    },
+    "FI0": {
+      "status": "SAT",
+      "seconds": 135.743,
+      "budget_seconds": 900,
+      "receipt": {
+        "path": "results/fullwidthfive_1641_20261122/FI0_RUN.json",
+        "bytes": 905,
+        "sha256": "7a29f954c38e07caf05508e2f8f6fc2e2591ea64d0969e2e30d42c4de70778d3"
+      }
+    }
+  },
+  "shuffles": {
+    "EN0": {
+      "status": "UNSAT",
+      "seconds": 49.811,
+      "receipt": {
+        "path": "results/widthfivecube29_1655_20261123/RUN_EN0-shuffle.json",
+        "bytes": 2695,
+        "sha256": "40f138fca88f08174ae83dce1eff284bb02965340ab932f226a09b252d202824"
+      }
+    },
+    "EN1": {
+      "status": "UNSAT",
+      "seconds": 49.44,
+      "receipt": {
+        "path": "results/widthfivecube29_1655_20261123/RUN_EN1-shuffle.json",
+        "bytes": 2806,
+        "sha256": "5f90646c69a5855c57404f75befe3d8d831e279b7662eb05407e07e76c288cac"
+      }
+    },
+    "FI0": {
+      "status": "UNSAT",
+      "seconds": 46.276,
+      "receipt": {
+        "path": "results/fullwidthfive_1641_20261122/FI0-shuffle_RUN.json",
+        "bytes": 906,
+        "sha256": "95bd3081669a9623d51523cd819a8a1ac15889f04c23d82118ce30e545770794"
+      }
+    },
+    "FI1": {
+      "status": "SKIPPED",
+      "seconds": null
+    }
+  },
+  "owner_gate_credit": 0,
+  "next": "Continue the remaining EN0 leaves under the unsubmitted one-worker long-job proposal."
+}

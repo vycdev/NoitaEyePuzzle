@@ -1,0 +1,21 @@
+--- a/scripts/cw1656_worker.py
++++ b/scripts/cw1656_worker.py
+@@ -188 +188,7 @@
+-    configure_worker([packet, frozen, bridge, matched, output, output.with_suffix(".json.tmp")])
++    # The matched control needs coordinates and scores only. Its allowlist
++    # excludes the plant's full result, which may contain a recovered key.
++    matched_plan = matched.with_suffix(".split.json") if matched else None
++    public_plan = output.with_suffix(".split.json") if tag == "FI1" else None
++    temporary_plan = public_plan.with_suffix(".json.tmp") if public_plan else None
++    configure_worker([packet, frozen, bridge, matched_plan, public_plan, temporary_plan,
++                      output, output.with_suffix(".json.tmp")])
+@@ -233,2 +239,4 @@
+-            if matched:
+-                plan = read(matched)["split"]
++            if matched_plan:
++                shared = read(matched_plan)
++                assert shared.keys() == {"split"}
++                plan = shared["split"]
+@@ -236,0 +245,2 @@
++            if public_plan:
++                write(public_plan, dict(split=plan))

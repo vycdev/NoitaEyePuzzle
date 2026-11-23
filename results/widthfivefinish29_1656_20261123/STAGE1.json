@@ -1,0 +1,306 @@
+{
+  "utc": "2026-11-23T02:32:25.497885+00:00",
+  "awake_seconds": 296.99,
+  "remaining_seconds": 14103.01,
+  "root": "EXACT",
+  "status": "PASS",
+  "dispatch_seconds": 5.613247000030242,
+  "budget_seconds": 600,
+  "exit": 0,
+  "reaped": true,
+  "cpu_seconds": 3.6702389999999996,
+  "peak_rss_bytes": 71106560,
+  "watchdog_killed": false,
+  "output_pin": {
+    "path": "generated/cw1656/outputs/EXACT.json",
+    "bytes": 6408,
+    "sha256": "c7ef1e136a104587c2a4f8d817ca56f5ff842e2c46051982a53dde66f0914bd5"
+  },
+  "independent_replay": null,
+  "error_tail": null,
+  "detail": {
+    "status": "PASS",
+    "timeout": {
+      "deadline": 0.02,
+      "observed_seconds": 0.020170958945527673,
+      "resumed": true
+    },
+    "cases": {
+      "five-cycle": {
+        "plan": [],
+        "selected_leaves": 1,
+        "literal_candidates": 2730,
+        "projected_keys": 1,
+        "omitted_keys": 0,
+        "independent_empty_leaves": 0,
+        "independent_exhausted_after_models": 1,
+        "scheduler_rounds": [
+          {
+            "allowance": 60,
+            "entered": 1,
+            "sweeps": 2,
+            "slices": 2,
+            "closed": 1,
+            "seconds": 0.001283292076550424,
+            "overdue_calls": 0,
+            "remaining": 0,
+            "allowance_reached": 0
+          }
+        ]
+      },
+      "tied-keys": {
+        "plan": [
+          {
+            "letter": 1,
+            "site": 1,
+            "propagated": [
+              2,
+              22
+            ],
+            "score": 69
+          },
+          {
+            "letter": 1,
+            "site": 0,
+            "propagated": [
+              1,
+              23
+            ],
+            "score": 48
+          },
+          {
+            "letter": 1,
+            "site": 4,
+            "propagated": [
+              1,
+              23
+            ],
+            "score": 48
+          }
+        ],
+        "selected_leaves": 4,
+        "literal_candidates": 2730,
+        "projected_keys": 34,
+        "omitted_keys": 33,
+        "independent_empty_leaves": 0,
+        "independent_exhausted_after_models": 4,
+        "scheduler_rounds": [
+          {
+            "allowance": 60,
+            "entered": 4,
+            "sweeps": 15,
+            "slices": 38,
+            "closed": 4,
+            "seconds": 0.024731292040087283,
+            "overdue_calls": 0,
+            "remaining": 0,
+            "allowance_reached": 0
+          }
+        ]
+      },
+      "shuffle": {
+        "plan": [],
+        "selected_leaves": 1,
+        "literal_candidates": 2730,
+        "projected_keys": 0,
+        "omitted_keys": 0,
+        "independent_empty_leaves": 1,
+        "independent_exhausted_after_models": 0,
+        "scheduler_rounds": [
+          {
+            "allowance": 60,
+            "entered": 1,
+            "sweeps": 1,
+            "slices": 1,
+            "closed": 1,
+            "seconds": 8.108303882181644e-05,
+            "overdue_calls": 0,
+            "remaining": 0,
+            "allowance_reached": 0
+          }
+        ]
+      },
+      "three-plus-two": {
+        "plan": [],
+        "selected_leaves": 1,
+        "literal_candidates": 2730,
+        "projected_keys": 1,
+        "omitted_keys": 0,
+        "independent_empty_leaves": 0,
+        "independent_exhausted_after_models": 1,
+        "scheduler_rounds": [
+          {
+            "allowance": 60,
+            "entered": 1,
+            "sweeps": 2,
+            "slices": 2,
+            "closed": 1,
+            "seconds": 0.0016087500844150782,
+            "overdue_calls": 0,
+            "remaining": 0,
+            "allowance_reached": 0
+          }
+        ]
+      },
+      "four-cycle": {
+        "plan": [],
+        "selected_leaves": 1,
+        "literal_candidates": 2730,
+        "projected_keys": 1,
+        "omitted_keys": 0,
+        "independent_empty_leaves": 0,
+        "independent_exhausted_after_models": 1,
+        "scheduler_rounds": [
+          {
+            "allowance": 60,
+            "entered": 1,
+            "sweeps": 2,
+            "slices": 2,
+            "closed": 1,
+            "seconds": 0.0012865000171586871,
+            "overdue_calls": 0,
+            "remaining": 0,
+            "allowance_reached": 0
+          }
+        ]
+      },
+      "identity": {
+        "plan": [],
+        "selected_leaves": 1,
+        "literal_candidates": 2730,
+        "projected_keys": 1,
+        "omitted_keys": 0,
+        "independent_empty_leaves": 0,
+        "independent_exhausted_after_models": 1,
+        "scheduler_rounds": [
+          {
+            "allowance": 60,
+            "entered": 1,
+            "sweeps": 2,
+            "slices": 2,
+            "closed": 1,
+            "seconds": 0.0012971250107511878,
+            "overdue_calls": 0,
+            "remaining": 0,
+            "allowance_reached": 0
+          }
+        ]
+      },
+      "six-site-source": {
+        "plan": [],
+        "selected_leaves": 1,
+        "literal_candidates": 2730,
+        "projected_keys": 0,
+        "omitted_keys": 0,
+        "independent_empty_leaves": 1,
+        "independent_exhausted_after_models": 0,
+        "scheduler_rounds": [
+          {
+            "allowance": 60,
+            "entered": 1,
+            "sweeps": 1,
+            "slices": 1,
+            "closed": 1,
+            "seconds": 0.00010991701856255531,
+            "overdue_calls": 0,
+            "remaining": 0,
+            "allowance_reached": 0
+          }
+        ]
+      },
+      "two-free-rows": {
+        "plan": [],
+        "selected_leaves": 1,
+        "literal_candidates": 28800,
+        "projected_keys": 1,
+        "omitted_keys": 0,
+        "independent_empty_leaves": 0,
+        "independent_exhausted_after_models": 1,
+        "scheduler_rounds": [
+          {
+            "allowance": 60,
+            "entered": 1,
+            "sweeps": 2,
+            "slices": 2,
+            "closed": 1,
+            "seconds": 0.0010910830460488796,
+            "overdue_calls": 0,
+            "remaining": 0,
+            "allowance_reached": 0
+          }
+        ]
+      },
+      "six-flag-row": {
+        "plan": [
+          {
+            "letter": 0,
+            "site": 0,
+            "propagated": [
+              0,
+              0
+            ]
+          },
+          {
+            "letter": 0,
+            "site": 1,
+            "propagated": [
+              0,
+              0
+            ]
+          },
+          {
+            "letter": 0,
+            "site": 2,
+            "propagated": [
+              0,
+              0
+            ]
+          },
+          {
+            "letter": 0,
+            "site": 3,
+            "propagated": [
+              0,
+              0
+            ]
+          },
+          {
+            "letter": 0,
+            "site": 4,
+            "propagated": [
+              0,
+              0
+            ]
+          },
+          {
+            "letter": 0,
+            "site": 5,
+            "propagated": [
+              0,
+              0
+            ]
+          }
+        ],
+        "selected_leaves": 32,
+        "literal_candidates": 455,
+        "projected_keys": 120,
+        "omitted_keys": 335,
+        "independent_empty_leaves": 5,
+        "independent_exhausted_after_models": 27,
+        "scheduler_rounds": [
+          {
+            "allowance": 60,
+            "entered": 32,
+            "sweeps": 45,
+            "slices": 152,
+            "closed": 32,
+            "seconds": 0.03455158299766481,
+            "overdue_calls": 0,
+            "remaining": 0,
+            "allowance_reached": 0
+          }
+        ]
+      }
+    }
+  }
+}

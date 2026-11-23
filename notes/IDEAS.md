@@ -1,3 +1,21 @@
+## Daily summary — November 23, 2026 UTC, step 1656
+
+The longer search accounted for every answer in the chosen branches of the small practice puzzles.
+The first English search left 7 groups of keys open, and the second left 16.
+Both earlier English shuffles were ruled out, and the Finnish follow-up was skipped.
+Across the four practice sets, 1 reproduced all nine messages with the letters supplied.
+The next task is to continue the remaining EN0 leaves under the unsubmitted one-worker long-job proposal.
+
+## Step 1656 · WIDTHFIVEFINISH29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1656-W5-SCHEDULE-EXACT | Enumerate the chosen leaves under the new scheduler and check empty leaves in fresh Glucose instances. | PASS. 159 literal keys across 43 leaves, 7 independently empty. |
+| 1656-W5-EN-CONTINUE | Give the 19 EN0 and 48 EN1 survivors longer on their frozen split. | EN0 ARM_CAP at 2,400.14 s with 7 open. EN1 ARM_CAP at 3,000.25 s with 16 open. |
+| 1656-W5-FI-FOLLOWUP | Run the full frozen split and matched shuffle on FI1 only after both English reads. | SKIPPED. FI1 plant skipped, shuffle skipped. Opened panel 1/4 including FI0. Zero recovery-gate credit. |
+
+[Report](WIDTHFIVEFINISH29_20261123.md) · [Tracked row](../results/widthfivefinish29_1656_20261123/TRACKED_ROW.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1655
 
 Splitting up the search gave the same answers as checking every legal key on small practice puzzles.
@@ -34386,3 +34404,58 @@ Forked returns rejected 109 of 429 artificial masks that passed the within-messa
 | 2026-11-22 / Tier 1 / 1614-pilot | Match W4, conditioned free moves and pure advance on the pinned 1612 geometry using new seeds. | STOP at the frozen 24,000-byte certificate cap on the first Finnish free-move packet. English free moves higher in 4/4 complete pairs, with bounds 123–143 versus 52–64. Finnish W4 45 in one packet, zero complete pairs. Four of four completed pure controls zero. Thirteen of 24 planned certificates retained. No confirmation, public evaluation, numbered fact or solver handoff. | [Freeze](../results/touchbudget83_1614_20261122/PROTOCOL.json) · [Closeout](../results/touchbudget83_1614_20261122/CLOSEOUT.json) |
 
 Repeated glyphs can force several separate card touches in a shared history, and the method proved exactly how many the short paths require in each completed packet. The English comparisons all favored free moves, but a Finnish proof exceeded the frozen size limit and the gate kept the public messages closed.
+
+
+<!-- Folded step1652_IDEAS_ROWS.md sha256:7f28f15a6080d71842c91112c3607632bd6dd687be8b5a6d267322ed5fa16b96 -->
+## Step 1652 · Singleton readings at 770 letters
+
+The absolute language rule recovered readable English and Finnish in the sealed 770-letter practice trial, with two exact picks and one reading that differed by one letter but re-encrypted all nine bodies exactly. The first English plant and its paired shuffle reached the prefix cap, leaving four matched null pools unevaluated and the full trial short of a pass.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1652-SINGLETON-DEV | Hidden-letter scores can accept genuine singleton readings and reject same-body controls. | The three exact singletons cleared the rule. Worst true score −3.620 bits per letter, strongest control −7.295, gap 3.675. Zero picks on 58 matched nulls and four full shuffles. | Power pilot passed. Freeze committed before trial generation. |
+| 1652-SEALED-770 | The stock 770-letter prefix search and frozen reading rule yield at least three qualifying picks with complete, silent controls. | 3/4 prefix keys at 105.159–247.792 s, 3/4 exact readings in pools, 3/4 qualifying picks at 1,027, 1,026 and 1,027 letters. All three re-encrypted all nine bodies. Zero picks on 12 completed matched nulls and three completed full shuffles. EN0 and its shuffle each capped at 900 s. | READABLE PRACTICE. Accuracy target met. Complete-control requirement missed. |
+
+[Report](SINGLETON770_20261123.md) · [Sealed grades](../results/singleton770_1652_20261123/TRIAL_GRADES.json)
+
+
+<!-- Folded step1654_IDEAS_ROWS.md sha256:9501c3a282a7b03c13daa32f4933b0d067e129b2e1a2848133570bddf88bf4f6 -->
+## Step 1654 · CUBEFINISH31
+
+The recursive search recovered every character of the 31-card English practice text, while the fresh Finnish practice case still had open branches at its cap. The English shuffle produced no ending before its cap and the Finnish shuffle could not start its ending search, so the supported deck size stays at 29 cards.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1654-CUBE-EXACT | Re-splitting a stalled cube preserves the complete set of legal projected keys. | All four tiny cases matched eager SAT and literal enumeration over 36,984 legal keys. Four second-level partitions exercised the recursion, and independent Glucose checks refuted all ten dropped branches. | Exact on the finite cases. |
+| 1654-W4-EN31-899 | Recursive splits can recover the retained 31-card English plant within 1,920 seconds and its shuffle can finish silently within 600 seconds. | English replayed in 1,793.080 s, with 1,023 root cubes refuted, one solved and none open. C1 recovered 1,027/1,027 characters and all nine messages replayed. The shuffle capped with zero legal endings. | One practice reading. Shuffle unresolved. |
+| 1654-W4-FI31-899 | The same recursive rule serves a fresh repeat-free Finnish 31-card plant and its matched shuffle. | The 1,920 s cap left seven root cubes and 123 sub-cubes open. No key replayed. The shuffle ending was unattempted, as was the conditional 33-card diagnostic. | UNCLEAR at cap. Answer sealed. One read in two plant arms, zero owner-gate credit. |
+
+[Report](CUBEFINISH31_20261123.md) · [Tracked row](../results/cubefinish31_1654_20261123/TRACKED_ROW.json)
+
+
+<!-- Folded step1658_IDEAS_ROWS.md sha256:3317aab95b1bad6b366737f7463119d75602cdd572c1eb43e793caf0d37ac9d5 -->
+## Step 1658 · Eye glyph counts across practice families
+
+L1249 was the only 83-card floor-reader practice law with draws as uneven as the Eyes in both languages, but the pilot could not reliably tell the four laws apart. Shared openings account for nearly two thirds of the excess above uniform counts, and the Eye counts remain unusually uneven late in the messages and after removing duplicated regions.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1658-GLYPH-CHECKS | The published Eye flatness and 83-card S3 reference values replay under glyph relabelling. | Eye 0.9981541438144013. All 40 historical control flatness values and ciphertext digests match. Eight supplied-key trials replay all nine bodies and 24 relabellings preserve all scores. | PASS. |
+| 1658-GLYPH-POWER | A frozen glyph statistic distinguishes the same pair of floor-reader practice laws in both languages. | 160 plants. No central 95% intervals are disjoint. W4 vs W5 early-to-late collision gives 23/40 EN and 25/40 FI, below 32/40 per language. Only L1249 reaches the Eye value in both sampled languages. | POWER STOP. Main run and corrected tests skipped. No law rejection or readable Eye text. |
+| 1658-GLYPH-LOCATION | Shared openings or copy windows explain the Eye count concentration. | 64.7% of uniform-baseline pair excess sits in shared openings, 12.9% in other copy-window cells and 22.4% elsewhere. Each group has 0–1 of 20 controls at or below the Eye’s flatness from position 31 onward. | DESCRIPTIVE. Treat the late-body statistic as a synthetic practice diagnostic. |
+
+[Report](GLYPHEVEN_20261123.md) · [Pilot](../results/glypheven_1658_20261123/PILOT.json)
+
+
+<!-- Folded step1659_IDEAS_ROWS.md sha256:2e52f3e31d4c15920fbc0d2190152cebb203c4f9f66c1091f0ad585d8149e21b -->
+## Step 1659 · Late-body glyph flatness
+
+The Eyes were more uneven than most fresh practice draws late in the messages, but their pooled rank missed the agreed confirmation cutoff. The reader-layout and structured-source comparisons were skipped.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1659-LATE-REPLAY | Step 1658's late score and eight control counts reproduce exactly. | Eye 0.99824286, exact digests and scores for all 160 plants, eight supplied-key nine-body round trips. | PASS |
+| 1659-LATE-CONFIRM | The late-body Eye rank is at most 5% in seven of eight groups and at most 2% pooled on fresh S3 prose. | Seven groups meet 5%, but 20/800 controls are at or below the Eye value, giving 21/801 (2.62%) pooled. With all shared-opening cells removed the descriptive pooled rank is 11/801 (1.37%). | UNCLEAR · frozen confirmation failed |
+| 1659-LATE-KNOBS | Reader layout or structured sources could reproduce the late unevenness. | Both pilot comparisons and their conditional confirmation were closed by the pooled stop rule. | UNTESTED |
+
+[Report](LATEFLAT_20261123.md) · [Confirmation](../results/lateflat_1659_20261123/STAGE2.json)

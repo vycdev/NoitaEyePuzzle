@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-23T02:33:57.564484+00:00",
+  "awake_seconds": 389.057,
+  "remaining_seconds": 14010.943,
+  "status": "APPLIED_DURING_EN0",
+  "old": {
+    "path": "scripts/cw1656_worker.py",
+    "bytes": 10851,
+    "sha256": "afa6942f282339a53d94881963bfe72ca76ae3c9549bcef5efd028774568cb9f"
+  },
+  "new": {
+    "path": "scripts/cw1656_worker.py",
+    "bytes": 11466,
+    "sha256": "919542883de4ab9ee80f2cea7b840330e82d0bc5096271ebb150699b0bc6a0c9"
+  },
+  "scientific_change": false,
+  "reason": "Publish FI1 split coordinates and trail scores in a separate public file. The shuffle allowlist excludes the FI1 plant output, which could contain a recovered key. The unchanged EN0 worker was already loaded. EN1 never traverses the amended path."
+}
