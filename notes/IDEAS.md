@@ -1,3 +1,34 @@
+## Daily summary — November 23, 2026 UTC, step 1697
+
+The new checks ruled out 59,646 moves on the 57-card Finnish practice puzzle.
+They kept every move in the planted key, but the two poorly ranked moves stayed out of reach.
+The checks widened no move lists, so the larger practice puzzles stayed closed.
+The shuffled comparison is still unresolved, and no new readable text appeared.
+The largest practice puzzle solved stays at 43 cards, and the next test will follow only the cards seen in short stretches of each message.
+
+## Step 1697 · ROWREFUTE57
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1697-ROWREFUTE-PROOF | Check exact, bounded replay on short windows against literal keys, then audit bans on the known English and Finnish plants. | PASS. Six tiny decks and 301,651 enumerated keys. No planted move was banned. The 43-card English pass ruled out 12,341 moves in 427.60 s with no release. |
+| 1697-ROWREFUTE-POWER | Check whether sound bans and release signals put both misranked Finnish moves within the first 128 choices. | NOTHING for the gate. The 353.82 s pass banned 59,646 moves, widened no rows, and left ranks 169 and 57,042 at a top-two cut. The first choice still replayed 488 of 1,027 positions. |
+| 1697-ROWREFUTE-SHUFFLE | Repeat the same checks on the frozen 899-letter Finnish suffix shuffle. | UNCLEAR. The 365.62 s pass banned 99,664 moves and widened no rows. The suffix shuffle remains unresolved, and the failed power gate kept both whole-text stages closed. |
+
+[Report](ROWREFUTE57_20261123.md) · [Freeze](../results/rowrefute57_1697_20261123/FREEZE.json) · [Power gate](../results/rowrefute57_1697_20261123/STAGE1.json)
+
+<!-- FOLDED1697 notes/pending/step1696_IDEAS_ROWS.md 58dc817f7d1b990534a800b8c8f77816eaf5596310507366f58a6e65994e5432 -->
+# Step 1696 Tier 1 rows
+
+Each of the three searches read three of four opened 37-card puzzles with 899 supplied letters, and none of the matched shuffles yielded a key. Eight pins then read all four fresh sealed puzzles with exact re-encryption and all four shuffles exhausted, supporting a tracked threshold of 899 supplied letters.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1696-LETTERS899-CONTROLS | Verify the archived crops, legal replays and core-guided widening against literal keys. | **PASS.** Four known keys replayed 36 messages and rejected a changed supplied cell. Eight tiny cases covered 413,448 assignments, six legal keys and 18 checked cores. |
+| 1696-LETTERS899-OPEN | Run the frozen eight pins and radius six plus the core-guided fallback on the opened 899-letter panel and matched shuffles. | **PASS, synthetic.** Each arm read 3/4 plants. Both original arms exhausted all four shuffles. The fallback exhausted three and capped on one with zero prefix keys. |
+| 1696-LETTERS899-SEALED | Run eight pins on two fresh English and two Finnish plants and four matched shuffles after committing input hashes. | **PASS, synthetic.** 4/4 at 1,017, 1,022, 1,026 and 1,020 of 1,027 letters. All residuals certified by all-nine replay, and 4/4 shuffles exhausted. Proposed tracked row is 37 cards and 899 supplied letters. |
+
+[Report](LETTERS899_37_20261123.md) · [Opened decisions](../results/letters899_37_1696_20261123/STAGE2.json) · [Sealed grades](../results/letters899_37_1696_20261123/STAGE3.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1694
 
 The new solver found a key for the readable 43-card English practice puzzle in just over three minutes.

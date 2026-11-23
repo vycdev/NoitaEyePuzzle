@@ -1,0 +1,35 @@
+{
+  "kept_ignored": [
+    {
+      "bytes": 53328,
+      "path": "generated/rowrefute57_1697/refilter.dylib",
+      "sha256": "97e77c3baca55774e23289bb896437041c0079cf7899834cde9c5f4666558218"
+    },
+    {
+      "bytes": 7268,
+      "path": "generated/rowrefute57_1697/rr1697_filtered_rank.cpp",
+      "sha256": "131e3ea149e7d823ebee38f43ab9aa4f229772aa4650e28f66d78fb5475950c7"
+    }
+  ],
+  "kept_reason": "Frozen native ranking filter and its generated source.",
+  "kept_tracked": "Protocol, source, window/core proofs, per-row results, audit and resource receipts.",
+  "long_job": "Stage 3 was gated off and produced no proposal.",
+  "originals": "Step 1694 owns the intact archived inputs and soft tables. This step removed copies only.",
+  "regeneration": [
+    "Start a fresh authorized workspace clock for step 1697. Use START.json's field names and a new start_utc and start_awake.",
+    "python -B scripts/rr1697_run.py preflight",
+    "python -B scripts/rr1697_run.py build-checks",
+    "python -B scripts/rr1697_run.py freeze",
+    "Commit the new replay freeze before python -B scripts/rr1697_run.py benchmark."
+  ],
+  "removed_bytes": 29118264,
+  "removed_files": 86,
+  "removed_paths": [
+    "generated/rowrefute57_1697/inputs",
+    "generated/rowrefute57_1697/evaluator",
+    "generated/rowrefute57_1697/run",
+    "generated/rowrefute57_1697/tmp",
+    "generated/rowrefute57_1697/rank.dylib"
+  ],
+  "saved_utc": "2026-11-23T16:07:23.217+00:00"
+}
