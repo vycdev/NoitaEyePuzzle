@@ -1,0 +1,144 @@
+{
+  "awake_seconds": 1143.55,
+  "current": {
+    "awake_seconds": 364.742897,
+    "cap_awake_seconds": 2400,
+    "cpu_seconds": 352.68388799999997,
+    "finished_utc": "2026-11-23T07:44:04.163+00:00",
+    "free_bytes_before": 172851200000,
+    "launched_utc": "2026-11-23T07:37:59.419+00:00",
+    "peak_rss_bytes": 5515804672,
+    "peak_sampled_threads": 1,
+    "pid": 50222,
+    "reaped": true,
+    "returncode": -9,
+    "watchdog": "memory"
+  },
+  "current_latest_closure_by_historical_cutoff": null,
+  "historical": {
+    "elapsed": 1498.030287208967,
+    "initial_root_closed": 20,
+    "log_bytes": 0,
+    "partition_finished_s": 30.056714416947216,
+    "plan": [
+      {
+        "arms": [
+          [
+            -112046,
+            -112047
+          ],
+          [
+            112046
+          ],
+          [
+            112047
+          ]
+        ],
+        "gains": [
+          null,
+          2,
+          49
+        ],
+        "kind": "type",
+        "letter": 26,
+        "site": null
+      },
+      {
+        "arms": [
+          [
+            -20078,
+            -20079
+          ],
+          [
+            20078
+          ],
+          [
+            20079
+          ]
+        ],
+        "gains": [
+          null,
+          2,
+          218
+        ],
+        "kind": "type",
+        "letter": 4,
+        "site": null
+      },
+      {
+        "arms": [
+          [
+            80790
+          ],
+          [
+            -80790
+          ]
+        ],
+        "gains": [
+          1423,
+          81
+        ],
+        "kind": "support",
+        "letter": 19,
+        "site": 25
+      },
+      {
+        "arms": [
+          [
+            18207
+          ],
+          [
+            -18207
+          ]
+        ],
+        "gains": [
+          1539,
+          71
+        ],
+        "kind": "support",
+        "letter": 4,
+        "site": 24
+      }
+    ],
+    "prefix_models": 0,
+    "root_closed": 34,
+    "root_open": 2,
+    "root_total": 36,
+    "sat": {
+      "conflicts": 462164,
+      "decisions": 2696111,
+      "propagations": 3491257998,
+      "restarts": 30174
+    },
+    "snapshot": {
+      "bytes": 16307,
+      "path": "generated/sealed37_1668/solver/pilot-en-960.snapshot.json",
+      "sha256": "c0e082d519ab98cb725d6b16d2914fdb9c275613fbc3f3cc6698bbc8220b5331"
+    },
+    "timing": {
+      "awake_seconds": 1498.480464,
+      "cap_awake_seconds": 1500,
+      "cpu_seconds": 1465.519379,
+      "finished_utc": "2026-11-23T06:46:17.296+00:00",
+      "free_bytes_before": 173670400000,
+      "launched_utc": "2026-11-23T06:21:18.808+00:00",
+      "peak_rss_bytes": 2700787712,
+      "peak_sampled_threads": 1,
+      "pid": 15676,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    }
+  },
+  "historical_intermediate_coverage": "Archived snapshot gives initial and final counts; worker log is empty.",
+  "remaining_awake_seconds": 13256.45,
+  "root_closures_per_minute_after_partition": {
+    "current_at_historical_cutoff": null,
+    "current_full": 1.6670298302728415,
+    "historical": 0.5722173856320573
+  },
+  "same_awake_cutoff_s": 1498.030287208967,
+  "same_initial_root_cubes": true,
+  "status": "COMPARED",
+  "utc": "2026-11-23T07:50:09.374+00:00"
+}

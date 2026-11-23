@@ -1,0 +1,46 @@
+{
+  "awake_seconds": 1143.561,
+  "bytes": 647858,
+  "files": [
+    {
+      "bytes": 34240,
+      "path": "generated/prefixclass37_1675/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    {
+      "bytes": 21058,
+      "path": "generated/prefixclass37_1675/inputs/pilot-en-960.packet.json",
+      "sha256": "491d6628c93aa975f394a208f630f6c48efdf2e95c63642c8b50259bb92406e5"
+    },
+    {
+      "bytes": 570518,
+      "path": "generated/prefixclass37_1675/inputs/pilot-en-960.root.json",
+      "sha256": "29ac20824e8f2708403099b1d3dd1be551240dc7242a587de26cea70a62bbdd1"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/prefixclass37_1675/solver/pilot-en-960.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 22042,
+      "path": "generated/prefixclass37_1675/solver/pilot-en-960.snapshot.json",
+      "sha256": "ffbd98685d53a23dbb1dccd060180362ada83d8b2206af384454ce50177993d1"
+    }
+  ],
+  "reason": "Pinned inputs, timer, search snapshots and any witnesses reproduce the exact comparison.",
+  "remaining_awake_seconds": 13256.439,
+  "replay_environment": "Preserve the existing run directories before reproducing in a separate checkout. Use zsh, Python 3.12 and the pinned CaDiCaL and Mac timer, with lane 1 at the same sibling path.",
+  "reproduce": [
+    "export PYTHONDONTWRITEBYTECODE=1",
+    "mkdir -p generated/prefixclass37_1675/{tmp,inputs,solver} results/prefixclass37_1675_20261123",
+    "python -B -c 'import json; from pathlib import Path; from datetime import datetime, timezone; from time import clock_gettime, CLOCK_UPTIME_RAW; Path(\"results/prefixclass37_1675_20261123/START.json\").write_text(json.dumps(dict(utc=datetime.now(timezone.utc).isoformat(), awake_clock=clock_gettime(CLOCK_UPTIME_RAW), limit_seconds=14400, workers=1)))'",
+    "python -B scripts/pc1675_profile.py",
+    "python -B scripts/pc1675_checks.py",
+    "python -B scripts/pc1675_run.py freeze",
+    "python -B scripts/pc1675_run.py pilot-en-960",
+    "python -B scripts/pc1675_close.py"
+  ],
+  "status": "RETAINED",
+  "utc": "2026-11-23T07:50:09.385+00:00"
+}

@@ -1,0 +1,70 @@
+{
+  "allowed_opened_cases": [
+    "pilot-en-960",
+    "fi0-960",
+    "fi0-960-shuffle"
+  ],
+  "awake_seconds": 399.521,
+  "budgets": {
+    "fi0-960-shuffle": 1800,
+    "fresh-en-960": 2400,
+    "fresh-en-960-shuffle": 1800,
+    "pilot-en-960": 2400
+  },
+  "freeze": {
+    "bytes": 8840,
+    "path": "results/split43_1665_20261123/FREEZE.json",
+    "sha256": "99cbc52eb3e4b6369dd7da2c0c5467bbfe502cd9da02826dade06d10f052590a"
+  },
+  "native_sat": {
+    "bytes": 5172976,
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+    "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+  },
+  "priority": "Physical destination order; prefer baseline pull then ascending source at each site.",
+  "remaining_awake_seconds": 14000.479,
+  "scope": "One worker; synthetic data only; zero actual-puzzle recovery-gate credit.",
+  "scripts": [
+    {
+      "bytes": 7712,
+      "path": "scripts/pc1675_checks.py",
+      "sha256": "34ffeda6bb4d3927fccd912f24b3674d24fd3df82166436a0e4e33d9b40180e9"
+    },
+    {
+      "bytes": 9111,
+      "path": "scripts/pc1675_classes.py",
+      "sha256": "7639814c89e3d4a765ece4b90d496aceb2fd62557a0a2274821f6a96e491ea28"
+    },
+    {
+      "bytes": 4412,
+      "path": "scripts/pc1675_lazy.py",
+      "sha256": "7c950c6e1ce6cd25bdf06afc3ef96d2c77e172d085e8868525e6793ae22b374c"
+    },
+    {
+      "bytes": 5990,
+      "path": "scripts/pc1675_profile.py",
+      "sha256": "387d66f0b892911a4d2bf99c8af1bc98d747d8e2f73e2d762c075df9b984ca11"
+    },
+    {
+      "bytes": 6440,
+      "path": "scripts/pc1675_run.py",
+      "sha256": "e497a8577d3fb1dfa01c01c32684fe7adce99aaa5d6ba9581de5499c0d1c71f4"
+    },
+    {
+      "bytes": 6524,
+      "path": "scripts/pc1675_worker.py",
+      "sha256": "dcad42f5c422ef1f466d7850c01cab02beb84afbb9b2f66f782349bd9d855d51"
+    }
+  ],
+  "split": "Use 1665 policy and unmodified initial stock cubes. Add canonical clauses before search.",
+  "stage3_rule": "Run a fresh synthetic English plant and matched shuffle only if the pilot meets the practice gate.",
+  "stage4_rule": "Optional opened Finnish shuffle after the English gates.",
+  "status": "FROZEN_BEFORE_PILOT",
+  "success": "First independently verified full legal replay for practice; grade hidden letters after the candidate is sealed.",
+  "timer": {
+    "bytes": 34240,
+    "path": "generated/prefixclass37_1675/deadline.dylib",
+    "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+  },
+  "utc": "2026-11-23T07:37:45.342+00:00"
+}
