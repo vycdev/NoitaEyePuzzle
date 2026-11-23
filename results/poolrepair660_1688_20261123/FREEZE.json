@@ -1,0 +1,271 @@
+{
+  "step": 1688,
+  "status": "FROZEN",
+  "utc": "2026-11-23T11:20:19.890978+00:00",
+  "diagnosis": {
+    "path": "results/poolrepair660_1688_20261123/DIAGNOSIS.json",
+    "bytes": 5683,
+    "sha256": "bd0259834292b2606a04b7754c1677a6767c0697282d5b6fa2a6b186e328d59e"
+  },
+  "prior": {
+    "path": "results/smoothladder29_1685_20261123/FREEZE.json",
+    "bytes": 9984,
+    "sha256": "bdc4dd7865fa85cfd31c180939fcad8ad9cb3847fa53800c0c96916f1948f26c"
+  },
+  "predecessor_pool": {
+    "path": "results/rung800b_1678_20261123/FREEZE.json",
+    "bytes": 31442,
+    "sha256": "f1870210b4a5a175f56d9d63005491ed361a686b67186100231d6cb5c3d38586"
+  },
+  "prior_grade": {
+    "path": "results/smoothladder29_1685_20261123/GRADE.json",
+    "bytes": 9214,
+    "sha256": "67b883d8072ac0504e6233cc85a3b2d585ac2e8bca6527e664be95edf8cc922a"
+  },
+  "older_empty_fallback": {
+    "path": "results/emptypool780_1681_20261123/FALLBACK_RULE.json",
+    "bytes": 1428,
+    "sha256": "f6739d09be4de324278c020a05eb13d598357f5d55e4451b55c3e1e856301c41"
+  },
+  "reach_checks": {
+    "path": "results/poolrepair660_1688_20261123/DIAGNOSIS_POOLS.json",
+    "bytes": 3823,
+    "sha256": "6575ba0ea4e0cbb4464d84286be8f8493a21bb942830ae79c6dbcc906442de25"
+  },
+  "candidate_rule": "Take the earliest first application after a supplied crop among suffix-only rows seen by the crop key, ties by row number, if present. Fill remaining slots with the lowest positive supplied counts among rows with a completed literal proof of an alternative at fixed reset and fixed other rows, ties by row number. Cap the answer-free prefix probe at 25 awake seconds.",
+  "row_limit": 2,
+  "pair_limit": 1,
+  "trigger": "Always attempt the ranked pair after the completed effective one-row pool. The effective one-row pool includes the 1681 fallback when stock completed empty. If the candidate probe yields fewer than two rows, retain the one-row result.",
+  "pair_rule": "Try each unordered pair once in candidate order. Hold reset, readers and other rows fixed. Always retain all supplied letters. When one witnessed row is paired with a positive-sighting row without a witness after a one-row acceptance, free the originally pinned hidden suffix strictly after the witnessed row's first crop-key application in each body. Otherwise retain the original stock template. Project exact SAT W4 solutions by independently replayed full reading. For one suffix-only row, enumerate the supplied row's exact SAT domain through the supplied crop and any pinned extension preceding the suffix-only row's first application, then sweep its complete W4 catalogue. Include the effective one-row pool and deduplicate. Score against the union of the effective one-row and repair masks.",
+  "limits": {
+    "per_pair_awake_seconds": 780,
+    "per_repair_awake_seconds": 900,
+    "complete_distinct_readings": 200000,
+    "opened_awake_seconds": 3600,
+    "total_awake_seconds": 12600,
+    "max_workers": 2,
+    "threads_per_worker": 1,
+    "child_rss_bytes": 6442450944,
+    "min_free_disk_bytes": 6442450944
+  },
+  "caps": "A cap, error or overflow abstains and fails a control adjudication. A completed radius-six refutation resolves silently.",
+  "references": "Determine triggers from the completed effective one-row pools. Score final candidates against complete final reference pools using the same matched roles. If a required reference capped, treat its dependent case as unresolved unless its prefix refuted.",
+  "stock": {
+    "order": 5,
+    "null_margin": 1.0,
+    "min_lead": 0.03,
+    "min_nulls": 2,
+    "min_variable": 4
+  },
+  "threshold": 1.5747443593103836,
+  "absolute": {
+    "allowed_stock_reasons": [
+      "insufficient variation",
+      "insufficient matched null evidence"
+    ],
+    "candidate": "sole reading, or unique stock winner with all applicable stock score guards",
+    "score": "minimum mean conditional log2 probability of non-supplied letters over all reopened bodies",
+    "reference": "per body, shuffle only the non-supplied letters with their counts preserved",
+    "shuffle_seed": "first eight SHA-256 bytes of crib encoded as integer symbols or 255 when hidden",
+    "reference_shuffles": 255,
+    "reference_quantile": 0.95,
+    "min_reference_lift_bits": 1.0,
+    "min_mean_log2_bits": -5.45718828602887,
+    "calibration": "midpoint between worst exact development singleton and strongest legal control",
+    "control_max": -7.294721273335838,
+    "true_min": -3.6196552987219026,
+    "development_gap": 3.675065974613936
+  },
+  "models": [
+    {
+      "path": "results/poolselect_1648_20261123/model_en.ngram.gz",
+      "bytes": 216412,
+      "sha256": "e4319f26ebd023a51b1c77abbbb5fff6f5ae5eef599a566544ba52d46c6a8598"
+    },
+    {
+      "path": "results/poolselect_1648_20261123/model_fi.ngram.gz",
+      "bytes": 154770,
+      "sha256": "0f7a1fe5a942459614510e5783b9210b8063adf61f4cc12270a3518fb8f8acde"
+    }
+  ],
+  "eligibility": "Use all 1678 guards and matched references with inherited 1-bit lift minimum.",
+  "regression": "The eight archived exact reads must remain exact and all twenty archived controls must resolve silently. Reuse the independently replayed archived crop keys and verified stock pools. No wrong accepts.",
+  "opened_gate": "Fresh 2+2 at 660. Require >=3 exact, no wrong accepts, silent random proposal, full shuffle and four matched nulls. With time for the same limits, try 620 for the curve; advance at 620 only with 4/4 exact and silent controls.",
+  "sealed_gate": "Fresh disjoint 2+2 at selected rung. Require >=3 exact legal reads, no wrong accepts and all four shuffles and sixteen matched nulls silent. Every selected key must re-encrypt all nine bodies. Zero actual-input authorization.",
+  "source_candidates": {
+    "en": [
+      962,
+      1165,
+      123,
+      4276,
+      6053,
+      514,
+      135,
+      1981,
+      204,
+      110,
+      2814,
+      2087,
+      3008
+    ],
+    "fi": [
+      56733,
+      26141,
+      76119,
+      26503,
+      14292,
+      42054,
+      61594,
+      55956,
+      50388,
+      53549,
+      13319,
+      14614,
+      13627,
+      14113,
+      14116,
+      14308
+    ]
+  },
+  "source_rule": "First two eligible public works per language. Opened books may repeat prior opened books and must avoid all sealed reservations. Sealed books must also be disjoint from all source works used in steps 1676\u20131688. Follow the 1685 framing and normalization.",
+  "opened_seeds": {
+    "660": [
+      1694600,
+      1694601,
+      1694602,
+      1694603
+    ],
+    "620": [
+      1694200,
+      1694201,
+      1694202,
+      1694203
+    ]
+  },
+  "sealed_plant_seed_policy": "System 128-bit plant seeds sealed with the evaluator answers after freeze.",
+  "control_random_seed": 168829,
+  "sealed_shuffle_seeds": {
+    "en0": 1688250,
+    "fi0": 1688251,
+    "en1": 1688252,
+    "fi1": 1688253
+  },
+  "sealed_null_seeds": {
+    "en0": {
+      "null0": 1688400,
+      "null1": 1688401,
+      "null0-repeat": 1688402,
+      "null1-repeat": 1688403
+    },
+    "fi0": {
+      "null0": 1688404,
+      "null1": 1688405,
+      "null0-repeat": 1688406,
+      "null1-repeat": 1688407
+    },
+    "en1": {
+      "null0": 1688408,
+      "null1": 1688409,
+      "null0-repeat": 1688410,
+      "null1-repeat": 1688411
+    },
+    "fi1": {
+      "null0": 1688412,
+      "null1": 1688413,
+      "null0-repeat": 1688414,
+      "null1-repeat": 1688415
+    }
+  },
+  "code": [
+    {
+      "path": "scripts/pr1688_checks.py",
+      "bytes": 3541,
+      "sha256": "20d2fcb4e101ee6db0943908c2a660c185ef3d549519ccd58c504932cb5ec48f"
+    },
+    {
+      "path": "scripts/pr1688_close.py",
+      "bytes": 4168,
+      "sha256": "51e35e7f9c0b43e60daaf3e82f1c3dc79a8d4c4059690230468c3ab49c982965"
+    },
+    {
+      "path": "scripts/pr1688_diagnose.py",
+      "bytes": 5045,
+      "sha256": "0e2cffada556f9b95efdd56d2f35e70b2187accb72cf02f340d2c6d035f9a367"
+    },
+    {
+      "path": "scripts/pr1688_one.py",
+      "bytes": 1419,
+      "sha256": "35e9ca14caaeac672030cb16437c58200ba4f8dd915e9d262dc1239a02b778ae"
+    },
+    {
+      "path": "scripts/pr1688_panels.py",
+      "bytes": 13339,
+      "sha256": "426c6711b48a63deb59edcc93ffc83e4d678fdde1d3f388bde6c65e23196f48f"
+    },
+    {
+      "path": "scripts/pr1688_run.py",
+      "bytes": 19583,
+      "sha256": "397be39801bb8550e72ed78bee68453a50442bac15c886f163dea63243ef468b"
+    },
+    {
+      "path": "scripts/pr1688_runtime.py",
+      "bytes": 1586,
+      "sha256": "4bd54f3185a31994975ff88446547ca1a718ece1878b3df77ff5e70129d3a7dd"
+    },
+    {
+      "path": "scripts/pr1688_search.py",
+      "bytes": 20195,
+      "sha256": "9a1fd8a5e06ba844ae27ee0d5f05a572b1a8954f3d8b096532d073c2abcbe107"
+    },
+    {
+      "path": "scripts/pr1688_trace.cpp",
+      "bytes": 9968,
+      "sha256": "bd928693dda40e1c3cdc1a1ca393c13816117a68d83fc03770eca648209ccc50"
+    },
+    {
+      "path": "scripts/pr1688_worker.py",
+      "bytes": 3897,
+      "sha256": "b5cca4461963eb042657eff1a759bad8906fa87db496e7b93c9bcb47a8f3ffcf"
+    }
+  ],
+  "native": [
+    {
+      "path": "generated/poolrepair660_1688/tmp/sweep.dylib",
+      "bytes": 59432,
+      "sha256": "488d37056586cda0977e3e443d1e6e06dd417c88c2a63510dd5b22a6d85d19e5"
+    },
+    {
+      "path": "generated/poolrepair660_1688/tmp/replay.dylib",
+      "bytes": 33872,
+      "sha256": "c7c2c8201c8fc35fab116232ae712a2fe35300468ec8401bd338afd00c6deb54"
+    },
+    {
+      "path": "generated/poolrepair660_1688/tmp/trace.dylib",
+      "bytes": 38320,
+      "sha256": "5d0a4f40f5b5d749bdee9e306f0928c6b9844ceea040ce59704025a2f31d8717"
+    },
+    {
+      "path": "generated/poolrepair660_1688/tmp/deadline.dylib",
+      "bytes": 34240,
+      "sha256": "0803a50d3b9e28fd67252abfb0344d590b87f8a7c151e908496644b8cd9c9fed"
+    },
+    {
+      "path": "generated/poolrepair660_1688/tmp/reopen.dylib",
+      "bytes": 60512,
+      "sha256": "9dc58aa2fbc3e01f0fa85d109288e11a863b91b6c20a6fe69cac31350a214bc7"
+    },
+    {
+      "path": "generated/poolrepair660_1688/tmp/diagnosis.dylib",
+      "bytes": 42928,
+      "sha256": "542e39131fa36481958b0a8665ff5c8c09d08f61d79e025cfb0da65ad90d4664"
+    }
+  ],
+  "native_setup": [
+    "Copy sweep.dylib and replay.dylib from the pinned 1685 generated/tmp directory.",
+    "clang++ -O3 -std=c++17 -dynamiclib scripts/pr1688_trace.cpp -o generated/poolrepair660_1688/tmp/trace.dylib",
+    "clang++ -O3 -std=c++17 -dynamiclib scripts/cw1656_deadline.cpp -o generated/poolrepair660_1688/tmp/deadline.dylib",
+    "clang++ -O3 -std=c++17 -dynamiclib scripts/ep1681_sweep.cpp scripts/ep1681_replay.cpp scripts/cw1656_deadline.cpp -o generated/poolrepair660_1688/tmp/reopen.dylib",
+    "clang++ -O3 -std=c++17 -dynamiclib scripts/ep1681_sweep.cpp -o generated/poolrepair660_1688/tmp/diagnosis.dylib"
+  ],
+  "rerun": "~/eyeloop/venv/bin/python -B scripts/pr1688_run.py {regression,opened,draw,solve,grade}"
+}

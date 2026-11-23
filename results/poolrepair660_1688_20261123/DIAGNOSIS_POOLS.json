@@ -1,0 +1,138 @@
+{
+  "stage": "Stage 0 verify completed reach checks",
+  "status": "PASS",
+  "utc": "2026-11-23T11:20:18.037322+00:00",
+  "elapsed_awake_seconds": 1514.030286791036,
+  "remaining_awake_seconds": 11085.969478167011,
+  "complete_pool_exact_memberships": 2,
+  "membership_not_selection_required": true,
+  "finnish660": {
+    "status": "COMPLETE",
+    "pool_before": 554,
+    "pool_after": 1251,
+    "pairs": [
+      {
+        "pair": [
+          5,
+          1
+        ],
+        "status": "COMPLETE",
+        "seconds": 21.3641276670387,
+        "calls": 25264,
+        "invalid_models": 24012,
+        "legal_projections": 1251,
+        "new_readings": 697
+      }
+    ],
+    "in_completed_union": true,
+    "selector_reason": "absolute",
+    "correct": 1027,
+    "full_replays": 9,
+    "receipt": {
+      "path": "generated/poolrepair660_1688/outputs/exact-open660-fi0.json",
+      "bytes": 121387,
+      "sha256": "57896a347ca033027c3e172d6ac1272ef72b11e49c8743566e8722e6e65d2462"
+    },
+    "membership": {
+      "path": "generated/poolrepair660_1688/outputs/exact-open660-fi0.members",
+      "bytes": 41283,
+      "sha256": "1d3c6a712a15da6b7471a53a6a1afcf5c0fa63bb856f7dc496b3bd3632d06c2b"
+    }
+  },
+  "finnish700": {
+    "pair": [
+      3,
+      15
+    ],
+    "status": "COMPLETE",
+    "seconds": 90.81543170893565,
+    "calls": 94232,
+    "invalid_models": 62676,
+    "legal_projections": 31555,
+    "new_readings": 31552,
+    "target_found": true,
+    "stock_pool": 15491,
+    "in_completed_pair_pool": true,
+    "selector_rerun": false,
+    "receipt": {
+      "path": "generated/poolrepair660_1688/outputs/alternative-open700-fi0.json",
+      "bytes": 214,
+      "sha256": "f786fd6ec647cf69cdb1b0af49a6e9d205ca9cc1346f1b55c0fc43e9bf7b317a"
+    }
+  },
+  "english660": {
+    "standard": {
+      "status": "OVERFLOW",
+      "elapsed_seconds": 6.369001333019696,
+      "cpu_seconds": 6.18184,
+      "ranked": [
+        25,
+        21
+      ],
+      "witnessed_rows": [
+        9,
+        16,
+        21,
+        23,
+        25
+      ],
+      "pairs": [
+        {
+          "pair": [
+            25,
+            21
+          ],
+          "mode": "SAT prefix domain plus complete suffix-only row sweep",
+          "calls": 1,
+          "status": "OVERFLOW",
+          "new_readings": 0,
+          "seconds": 5.224997333018109,
+          "active_domain": null,
+          "factored_unary_domain": true,
+          "active_rows_tried": 109,
+          "suffix_catalogue": 221474,
+          "suffix_trials": 4161991,
+          "pair_local_readings": 200001
+        }
+      ],
+      "stock_size": 884,
+      "union_size": 884,
+      "new_readings": 0,
+      "pair_count": 1
+    },
+    "higher_cap": {
+      "pair": [
+        25,
+        21
+      ],
+      "mode": "SAT prefix domain plus complete suffix-only row sweep",
+      "calls": 1,
+      "status": "OVERFLOW",
+      "new_readings": 0,
+      "seconds": 24.146501958020963,
+      "active_domain": null,
+      "factored_unary_domain": true,
+      "active_rows_tried": 441,
+      "suffix_catalogue": 221474,
+      "suffix_trials": 19937559,
+      "pair_local_readings": 750001,
+      "target_found": null,
+      "target_found_in_retained_first_750000": false
+    },
+    "in_complete_pool": null,
+    "legal_repair_witness_from_opened_answer": true,
+    "receipts": [
+      {
+        "path": "generated/poolrepair660_1688/outputs/exact-open660-en1.json",
+        "bytes": 892,
+        "sha256": "fdc8acfdfd9f60e9c3dfb01e3a32b08e8c971be26580760267cc6545aab791c5"
+      },
+      {
+        "path": "generated/poolrepair660_1688/outputs/alternative-open660-en1.json",
+        "bytes": 397,
+        "sha256": "ac6f7a895831a60cbc3332eaa4e3b36a0b8bad3483028ae0144024fff0b446c1"
+      }
+    ]
+  },
+  "scope": "Archived opened misses only. These checks were used to choose the rule."
+}
