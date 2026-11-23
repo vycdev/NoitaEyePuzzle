@@ -1,0 +1,220 @@
+{
+  "utc": "2026-11-23T10:00:50.983791+00:00",
+  "awake": 950964.211781875,
+  "depth": 2,
+  "depth_trigger": "Observed more than 20,000 one-row arms.",
+  "ordering": "For the most frequent supplied letter first, then the second, order by the unsigned displaced-site mask with site zero as the high bit, then by the full relative permutation lexicographically. Drop only stock UP-refuted arms.",
+  "frequency": "Descending frequency within supplied letters, tie by letter index.",
+  "rank": "Report the exact position among root-domain legal arms in the frozen order, and the viable rank from the visited stream if reached or a lower bound if the cap leaves it after the visited stream. Opened answers are used after the pilot output seal.",
+  "conflict_ladder": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "rungs_per_initial_visit": 3,
+  "retry": "Give each UP-surviving arm 8, 16 and 32 conflicts or until resolved. After reaching the end of the catalogue, revisit deferred arms in the same order for each remaining rung. Leave any still open at 2048 unresolved.",
+  "decision_budget": "max(12000, 2 * formula variables) per dispatch",
+  "seed": 1409,
+  "count_method": "Complete positive row arcs, or their UP-equivalent support-first prefix trie. No SAT calls or answers in the Stage 0 census. Stop depth-two counting at 200,001 distinct survivors where reached.",
+  "cases": {
+    "en770": {
+      "packet": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/fallback770_1660/tmp/trial-en0-crop.json",
+        "sha256": "658a65175ed7504c7ba4c7242a675ec9207c3b85e5ac813cbd38cb585adfd4a2",
+        "bytes": 15439
+      },
+      "baseline": {
+        "path": "results/fallback770_1660_20261123/PREFIX_A-trial-en0.json",
+        "sha256": "b0c7510b93824ae7fe7b09e3430ffc3159077792a9a09b2ac0d8172c920d4c39",
+        "bytes": 1286
+      },
+      "stock_verified_seconds": 986.2390273750061
+    },
+    "en780": {
+      "packet": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rung800b_1678/tmp/probe780-en0-prefix-input.json",
+        "sha256": "cc2593b03dad8b4950e3842c2c6a23092e9346a9d3264a49b04f3b0b0fbea499",
+        "bytes": 15605
+      },
+      "baseline": {
+        "path": "results/rung800b_1678_20261123/PREFIX_probe780-en0.json",
+        "sha256": "5267528b1b1eedde5dce49c22479852c826ef40c480d0ecc1a3181728bd6434f",
+        "bytes": 1120
+      },
+      "stock_verified_seconds": 172.54883433307987
+    },
+    "en31": {
+      "packet": {
+        "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-prefix.json",
+        "sha256": "ca4d44ecb3e80547793e7360c73d96b79f9ffcedc7ff2cd926627b98e006d5c5",
+        "bytes": 17971
+      },
+      "baseline": {
+        "path": "results/cubefinish31_1654_20261123/EN31.json",
+        "sha256": "2386e9b9f65b9f0a6082461b40f8d6df22014c8d1ec7af7c3a3f6148d5403c00",
+        "bytes": 45976
+      },
+      "stock_verified_seconds": 1793.0800149580464
+    },
+    "fi780": {
+      "packet": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/rung800b_1678/tmp/probe780-fi0-prefix-input.json",
+        "sha256": "2f634d9bb74019a2833d5b2b7c50fc4e660c8a4eda65173e74ef529b650d8f7b",
+        "bytes": 15609
+      },
+      "baseline": {
+        "path": "results/rung800b_1678_20261123/PREFIX_probe780-fi0.json",
+        "sha256": "3f686e3a936bcde4d7745a6f7b79d4115f94b0a3ed60c1a2c084928d47081926",
+        "bytes": 1113
+      },
+      "stock_verified_seconds": 44.391872167005204
+    }
+  },
+  "cnf": {
+    "en770": {
+      "variables": 217909,
+      "clauses": 6602848,
+      "literals": 19411034
+    },
+    "en780": {
+      "variables": 220776,
+      "clauses": 6685872,
+      "literals": 19657120
+    },
+    "en31": {
+      "variables": 244999,
+      "clauses": 7774441,
+      "literals": 22875439
+    },
+    "fi780": {
+      "variables": 223247,
+      "clauses": 6708311,
+      "literals": 19711572
+    }
+  },
+  "stage0_counts": {
+    "en770": {
+      "one_row": {
+        "count": 45132,
+        "exact": false
+      },
+      "two_rows": {
+        "count": 200001,
+        "exact": false
+      }
+    },
+    "en780": {
+      "one_row": {
+        "count": 29358,
+        "exact": false
+      },
+      "two_rows": {
+        "count": 200001,
+        "exact": false
+      }
+    },
+    "en31": {
+      "one_row": {
+        "count": 163145,
+        "exact": false
+      },
+      "two_rows": {
+        "count": 46092,
+        "exact": false
+      }
+    },
+    "fi780": {
+      "one_row": {
+        "count": 556,
+        "exact": false
+      },
+      "two_rows": {
+        "count": 199784,
+        "exact": false
+      }
+    }
+  },
+  "stage0_awake_seconds": 1200,
+  "stage2_awake_seconds": 3600,
+  "hard_awake_seconds": 12600,
+  "pilot_caps_seconds": {
+    "en770": 493.11951368750306,
+    "en780": 86.27441716653993,
+    "en31": 896.5400074790232,
+    "fi780": 88.78374433401041
+  },
+  "pilot_rule": "At least 2 of 3 English verified at or below half logged stock time, and Finnish verified at or below twice logged stock time.",
+  "sealed_caps_seconds": {
+    "plant": 2700,
+    "shuffle": 1800
+  },
+  "memory_gib": 5,
+  "disk_floor_gib": 6,
+  "sealed_rule": "Freeze before generation. Both fresh, matched 33-card floor plants must recover at least 98% correct, certify every residual through legal ciphertext equivalence, and exactly re-encrypt all nine bodies. Both shuffles must exhaust silently.",
+  "ending": "Unchanged step 1662 eager ending with stock C1/R2 pick.",
+  "stock_implementations": [
+    {
+      "path": "scripts/br1619_prefix.py",
+      "sha256": "b5bc6891f79ca5242e27153cb35473ab8a6ff4309e1ac621fb3b0a0844454d6b",
+      "bytes": 6343
+    },
+    {
+      "path": "scripts/cf1583_worker.py",
+      "sha256": "c3e0d1e91b40cbb8a83a192afbbabb1f7fa5e45152eeb9969005e1590a4b0f42",
+      "bytes": 6810
+    },
+    {
+      "path": "scripts/fm1577_encoding.py",
+      "sha256": "2c4b600c597abbb2f2bd33d6fe64cccc80f2c7b422578e284360b72a9f4b48b8",
+      "bytes": 8326
+    },
+    {
+      "path": "scripts/ls1649_prefix.py",
+      "sha256": "61b17e2847bb15119d7d43bc9ade0eeea8ca737475988ee67b30a10d89d89837",
+      "bytes": 8484
+    },
+    {
+      "path": "scripts/cb1654_worker.py",
+      "sha256": "0ab165cf8c3d27b5c8de0f67f885288d0abde077645dc0399aaf35e3cf08e8ad",
+      "bytes": 12483
+    },
+    {
+      "path": "scripts/ef1662_ending.py",
+      "sha256": "181718fbe79faf539cef3b3be724f4f5ceeeb4ae5e1f6233bfd8440fe6f12675",
+      "bytes": 8136
+    }
+  ],
+  "implementation": [
+    {
+      "path": "results/fullmovecube33_1684_20261123/fc1684_up.cpp",
+      "sha256": "f62f9bf94cb8e9d22535b475ce288ae0f1fb97ae47f6d778891b7a6fdeffbc8c",
+      "bytes": 12548
+    },
+    {
+      "path": "results/fullmovecube33_1684_20261123/fc1684_search.py",
+      "sha256": "1ed67f8258fb4b97e58f13ee21cc9e2e785df864c9b107ced87b1b05fd584426",
+      "bytes": 7689
+    },
+    {
+      "path": "results/fullmovecube33_1684_20261123/fc1684_checks.py",
+      "sha256": "2b31cccd046658f63e7065a51fc23e27945627e145966d8978cd60f6f907a3ac",
+      "bytes": 8250
+    },
+    {
+      "path": "results/fullmovecube33_1684_20261123/fc1684_census.py",
+      "sha256": "463c4ff9331438112a805ab808165c22a4b190d49cc7203785cae6bcf78cf936",
+      "bytes": 7409
+    },
+    {
+      "path": "results/fullmovecube33_1684_20261123/fc1684_worker.py",
+      "sha256": "c31c87693738da31fa4118b884909fbd8f577e3dd283ece1368d4524d7f8a0aa",
+      "bytes": 10693
+    }
+  ]
+}

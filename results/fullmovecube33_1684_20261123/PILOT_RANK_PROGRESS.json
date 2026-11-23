@@ -1,0 +1,394 @@
+{
+  "utc": "2026-11-23T10:39:01.191718+00:00",
+  "awake": 953254.410942166,
+  "cases": {
+    "en770": {
+      "run": {
+        "utc": "2026-11-23T10:10:05.590207+00:00",
+        "awake": 951518.816243125,
+        "status": "TIME_CAP",
+        "launched": true,
+        "reaped": true,
+        "started": "2026-11-23T10:01:52.830119+00:00",
+        "awake_deadline": 951519.1772926035,
+        "started_awake": 951026.057866833,
+        "awake_seconds": 492.75752674997784,
+        "cpu_seconds": 482.601216,
+        "exit": 0,
+        "peak_rss_bytes": 3953672192,
+        "free_disk_bytes": 171212800000,
+        "output": {
+          "path": "generated/fullmovecube33_1684/outputs/pilot-en770.json",
+          "sha256": "5753d200a1c1fefd1a6be1b616d7454039d3a4068cbcd7a8377417774f9d2b0b",
+          "bytes": 833
+        }
+      },
+      "visited": {
+        "path": "generated/fullmovecube33_1684/outputs/pilot-en770.visited",
+        "sha256": "5ba94a85561dd28942e26919ae8e93f27e7613b61564a766970d3bc5f017f368",
+        "bytes": 7669454
+      },
+      "verified_seconds": null,
+      "qualified": false,
+      "cap_seconds": 493.11951368750306,
+      "stock_seconds": 986.2390273750061,
+      "search": {
+        "status": "TIME_CAP",
+        "build_seconds": 33.30843654205091,
+        "first_row_arms": 129,
+        "pair_arms": 61940,
+        "attempted": 61940,
+        "refuted": 61842,
+        "deferred": 98,
+        "sat": {
+          "restarts": 1546,
+          "conflicts": 83772,
+          "decisions": 194449,
+          "propagations": 982181045
+        },
+        "enumerated_all": false
+      },
+      "rank_control": {
+        "run": {
+          "utc": "2026-11-23T10:29:25.926759+00:00",
+          "awake": 952679.148091708,
+          "status": "COUNTED",
+          "launched": true,
+          "reaped": true,
+          "started": "2026-11-23T10:27:57.238688+00:00",
+          "awake_deadline": 952810.460159208,
+          "started_awake": 952590.460313875,
+          "awake_seconds": 88.68712366605178,
+          "cpu_seconds": 84.414788,
+          "exit": 0,
+          "peak_rss_bytes": 1476902912,
+          "free_disk_bytes": 170803200000,
+          "output": {
+            "path": "generated/fullmovecube33_1684/outputs/rank-en770.json",
+            "sha256": "0c34374b985cd15f7b96be5a8aac9493b4db43407b307366f769b47659d0406e",
+            "bytes": 743
+          }
+        },
+        "one": {
+          "count": 115993,
+          "exact": true
+        },
+        "two": null,
+        "spot_check": {
+          "compared": 170,
+          "survived": 132,
+          "refuted": 38
+        }
+      },
+      "planted": {
+        "static_rank": 2347018778,
+        "component_ranks": [
+          135698,
+          3466
+        ],
+        "static_arms": 3437977808,
+        "static_component_sizes": [
+          198773,
+          17296
+        ],
+        "surviving_rank": null,
+        "surviving_rank_lower": 61941,
+        "surviving_rank_upper": 1412464010,
+        "surviving_first_row_rank": 81665,
+        "found_by_search": false
+      }
+    },
+    "en780": {
+      "run": {
+        "utc": "2026-11-23T10:11:32.141881+00:00",
+        "awake": 951605.367621916,
+        "status": "TIME_CAP",
+        "launched": true,
+        "reaped": true,
+        "started": "2026-11-23T10:10:05.604217+00:00",
+        "awake_deadline": 951605.1044491245,
+        "started_awake": 951518.830223458,
+        "awake_seconds": 86.53667866694741,
+        "cpu_seconds": 85.323851,
+        "exit": -9,
+        "peak_rss_bytes": 3400957952,
+        "free_disk_bytes": 171212800000,
+        "output": {
+          "path": "generated/fullmovecube33_1684/outputs/pilot-en780.json",
+          "sha256": "50d598287b5776edcb3788764a8a3048c3792aed29b3672e54d5ce0aae1b833d",
+          "bytes": 730
+        }
+      },
+      "visited": {
+        "path": "generated/fullmovecube33_1684/outputs/pilot-en780.visited",
+        "sha256": "f4e37f1bed6b8f4efb4a20ca44190446cb00d5d3e15e3ddc4dd4c26d92d1b3c0",
+        "bytes": 1370626
+      },
+      "verified_seconds": null,
+      "qualified": false,
+      "cap_seconds": 86.27441716653993,
+      "stock_seconds": 172.54883433307987,
+      "search": {
+        "status": "SEARCHING",
+        "build_seconds": 32.557859124965034,
+        "first_row_arms": 10,
+        "pair_arms": 8999,
+        "attempted": 8999,
+        "refuted": 8988,
+        "deferred": 0,
+        "sat": {
+          "restarts": 171,
+          "conflicts": 8283,
+          "decisions": 39086,
+          "propagations": 93664064
+        }
+      },
+      "rank_control": {
+        "run": {
+          "utc": "2026-11-23T10:30:43.220654+00:00",
+          "awake": 952756.441700541,
+          "status": "COUNTED",
+          "launched": true,
+          "reaped": true,
+          "started": "2026-11-23T10:29:29.455328+00:00",
+          "awake_deadline": 952902.676501333,
+          "started_awake": 952682.676614291,
+          "awake_seconds": 73.76422195893247,
+          "cpu_seconds": 70.91137400000001,
+          "exit": 0,
+          "peak_rss_bytes": 1571913728,
+          "free_disk_bytes": 170393600000,
+          "output": {
+            "path": "generated/fullmovecube33_1684/outputs/rank-en780.json",
+            "sha256": "1de9040e97472503b5fd593d8beb7ebd6aad92d038b3bd2008fde0075e131960",
+            "bytes": 743
+          }
+        },
+        "one": {
+          "count": 141839,
+          "exact": true
+        },
+        "two": null,
+        "spot_check": {
+          "compared": 170,
+          "survived": 136,
+          "refuted": 34
+        }
+      },
+      "planted": {
+        "static_rank": 1741461229,
+        "component_ranks": [
+          134248,
+          9145
+        ],
+        "static_arms": 2592506088,
+        "static_component_sizes": [
+          199854,
+          12972
+        ],
+        "surviving_rank": null,
+        "surviving_rank_lower": 11144,
+        "surviving_rank_upper": 1219844137,
+        "surviving_first_row_rank": 94037,
+        "found_by_search": false
+      }
+    },
+    "en31": {
+      "run": {
+        "utc": "2026-11-23T10:26:28.090600+00:00",
+        "awake": 952501.312636625,
+        "status": "TIME_CAP",
+        "launched": true,
+        "reaped": true,
+        "started": "2026-11-23T10:11:32.146455+00:00",
+        "awake_deadline": 952501.912027229,
+        "started_awake": 951605.372156666,
+        "awake_seconds": 895.9393907920457,
+        "cpu_seconds": 831.258948,
+        "exit": 0,
+        "peak_rss_bytes": 3493904384,
+        "free_disk_bytes": 171212800000,
+        "output": {
+          "path": "generated/fullmovecube33_1684/outputs/pilot-en31.json",
+          "sha256": "a4cb25bec6a40b12c72237c64bf21381889108f2ca2d2de80cedeb4db852dfb4",
+          "bytes": 833
+        }
+      },
+      "visited": {
+        "path": "generated/fullmovecube33_1684/outputs/pilot-en31.visited",
+        "sha256": "c03285d241c120dacf03423a08a7bfd980e30cdbd5fa752cc07ede765bfa7685",
+        "bytes": 37546515
+      },
+      "verified_seconds": null,
+      "qualified": false,
+      "cap_seconds": 896.5400074790232,
+      "stock_seconds": 1793.0800149580464,
+      "search": {
+        "status": "TIME_CAP",
+        "build_seconds": 37.35484241694212,
+        "first_row_arms": 106,
+        "pair_arms": 283141,
+        "attempted": 283140,
+        "refuted": 283140,
+        "deferred": 0,
+        "sat": {
+          "restarts": 5,
+          "conflicts": 5022,
+          "decisions": 77393,
+          "propagations": 1687987174
+        },
+        "enumerated_all": false
+      },
+      "rank_control": {
+        "run": {
+          "utc": "2026-11-23T10:36:35.848678+00:00",
+          "awake": 953109.068433708,
+          "status": "COUNTED",
+          "launched": true,
+          "reaped": true,
+          "started": "2026-11-23T10:30:46.240148+00:00",
+          "awake_deadline": 953199.461028875,
+          "started_awake": 952759.461152791,
+          "awake_seconds": 349.6068194169784,
+          "cpu_seconds": 339.619259,
+          "exit": 0,
+          "peak_rss_bytes": 2179579904,
+          "free_disk_bytes": 170393600000,
+          "output": {
+            "path": "generated/fullmovecube33_1684/outputs/rank-en31.json",
+            "sha256": "b0c311744a1d8c36e829797f98afc194a39aed831a570abc8939c7d4759371e2",
+            "bytes": 755
+          }
+        },
+        "one": {
+          "count": 230633,
+          "exact": true
+        },
+        "two": {
+          "count": 200001,
+          "exact": false
+        },
+        "spot_check": {
+          "compared": 170,
+          "survived": 155,
+          "refuted": 15
+        }
+      },
+      "planted": {
+        "static_rank": 3449465185,
+        "component_ranks": [
+          138200,
+          18145
+        ],
+        "static_arms": 6712467840,
+        "static_component_sizes": [
+          268929,
+          24960
+        ],
+        "surviving_rank": null,
+        "surviving_rank_lower": 283141,
+        "surviving_rank_upper": 3198018145,
+        "surviving_first_row_rank": 128126,
+        "found_by_search": false
+      }
+    },
+    "fi780": {
+      "run": {
+        "utc": "2026-11-23T10:27:57.231144+00:00",
+        "awake": 952590.4528005,
+        "status": "TIME_CAP",
+        "launched": true,
+        "reaped": true,
+        "started": "2026-11-23T10:26:28.156476+00:00",
+        "awake_deadline": 952590.161933125,
+        "started_awake": 952501.378427208,
+        "awake_seconds": 89.07379924994893,
+        "cpu_seconds": 83.23476500000001,
+        "exit": -9,
+        "peak_rss_bytes": 3386785792,
+        "free_disk_bytes": 170803200000,
+        "output": {
+          "path": "generated/fullmovecube33_1684/outputs/pilot-fi780.json",
+          "sha256": "3fd423b3de51c7d6339fd5197b421767854dbc851b0e1e57f39bc8b372f2ff6c",
+          "bytes": 733
+        }
+      },
+      "visited": {
+        "path": "generated/fullmovecube33_1684/outputs/pilot-fi780.visited",
+        "sha256": "0ee91363bd0a60823cbc7c1e77142ddf0d1a7bda89e4d18cc1f22c504eccc8b5",
+        "bytes": 2275454
+      },
+      "verified_seconds": null,
+      "qualified": false,
+      "cap_seconds": 88.78374433401041,
+      "stock_seconds": 44.391872167005204,
+      "search": {
+        "status": "SEARCHING",
+        "build_seconds": 33.72456366708502,
+        "first_row_arms": 31,
+        "pair_arms": 17569,
+        "attempted": 17569,
+        "refuted": 17566,
+        "deferred": 0,
+        "sat": {
+          "restarts": 0,
+          "conflicts": 4357,
+          "decisions": 96351,
+          "propagations": 99146745
+        }
+      },
+      "rank_control": {
+        "run": {
+          "utc": "2026-11-23T10:38:59.467461+00:00",
+          "awake": 953252.686686541,
+          "status": "COUNTED",
+          "launched": true,
+          "reaped": true,
+          "started": "2026-11-23T10:36:43.952185+00:00",
+          "awake_deadline": 953457.171780333,
+          "started_awake": 953117.171879166,
+          "awake_seconds": 135.5140276249731,
+          "cpu_seconds": 131.787044,
+          "exit": 0,
+          "peak_rss_bytes": 1393278976,
+          "free_disk_bytes": 170393600000,
+          "output": {
+            "path": "generated/fullmovecube33_1684/outputs/rank-fi780.json",
+            "sha256": "a48bda57c791b5e68569ce7932ab7728b874815c8e17c3d97ecdb4f4d3fb71ae",
+            "bytes": 755
+          }
+        },
+        "one": {
+          "count": 910,
+          "exact": true
+        },
+        "two": {
+          "count": 200001,
+          "exact": false
+        },
+        "spot_check": {
+          "compared": 170,
+          "survived": 31,
+          "refuted": 139
+        }
+      },
+      "planted": {
+        "static_rank": 19679868671,
+        "component_ranks": [
+          96386,
+          172141
+        ],
+        "static_arms": 41909372102,
+        "static_component_sizes": [
+          205259,
+          204178
+        ],
+        "surviving_rank": null,
+        "surviving_rank_lower": 18441,
+        "surviving_rank_upper": 123087297,
+        "surviving_first_row_rank": 603,
+        "found_by_search": false
+      }
+    }
+  }
+}
