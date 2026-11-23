@@ -1,3 +1,21 @@
+## Daily summary — November 23, 2026 UTC, step 1693
+
+The new search agreed with the old one wherever completed practice results could be compared.
+It recovered the eight previously verified practice readings and the Finnish reading with 660 supplied letters.
+Eighteen scrambled tests finished silently, and none produced accepted text.
+One repeat test ran out of time while finding its best scores, so it and its partner blocked the new practice panels.
+The sealed benchmark remains at 700 supplied letters, and the next test will try to prove the repeat controls silent using the existing score floor.
+
+## Step 1693 · TOPKPAIR660
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1693-TOPKPAIR-EQ | Keep the best two distinct readings and test their exact scores and keys against the completed practice pools. | PASS on 12 tiny literal cases, 30 archived one-row pools, three nonempty pair unions, 28 completed repair checks and 26 stored decisions. A separate 31,552-reading diagnostic matched the winning key and score gap. The known-key test replayed nine messages. |
+| 1693-TOPKPAIR-REG | Bound the score of each unfinished reading, then adjudicate the two repeat controls and the archived 660-letter cases. | UNCLEAR. Eight archived plants and 660 FI0 read exactly. Eighteen of twenty controls resolved silently, with zero accepts. The repeat control capped after 246.50 million score prunes. Its partner lacked a reference. Archived 660 EN1 capped during ranking after its mask was proved. |
+| 1693-TOPKPAIR-PANELS | Run fresh bilingual 660-letter practice plants and their controls after the archived gate. | Gated off by the unresolved repeat reference. The sealed 29-card W4 benchmark remains at 700 supplied letters. |
+
+[Report](TOPKPAIR660_20261123.md) · [Top-set checks](../results/topkpair660_1693_20261123/TOP_SETS.json) · [Regression](../results/topkpair660_1693_20261123/REGRESSION.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1690
 
 The new scorer agreed with the old one on the practice pools that both could finish.

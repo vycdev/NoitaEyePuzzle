@@ -1,0 +1,3756 @@
+{
+  "stage": "Stage 2 archived regression",
+  "status": "STOP",
+  "utc": "2026-11-23T13:02:34.141522+00:00",
+  "elapsed_awake_seconds": 2138.132896666997,
+  "remaining_awake_seconds": 10461.866776917013,
+  "passed": false,
+  "exact_archived": 8,
+  "silent_controls": 18,
+  "finnish_660_exact": true,
+  "english_660": "unresolved",
+  "rungs": {
+    "740": {
+      "en0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-open740-en0-archive.json",
+          "bytes": 121854,
+          "sha256": "dd36fbe6486db65c17522d0b2ea3453878b8a3d6b4c6f2802458c7e74c710ab0"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/open740-en0.json",
+          "bytes": 21047,
+          "sha256": "12f524a8abbf7e4c42c6f16540f7a3e9acf373332afa2889684957e165f62f2f"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/open740-en0-crop-key.json",
+          "bytes": 15607,
+          "sha256": "95e1ee0543917743f32d17a7a969b9f7e0e2d2274635ab58f47c1b8ab42f3d10"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/open740-en0-selection.json",
+          "bytes": 18148,
+          "sha256": "a274d2228bb15c3e25f342249026b5d511d3585b74732a06f35894e5de77a630"
+        },
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/open740-en0-pool.json",
+          "bytes": 122231,
+          "sha256": "20a8a32e7972746385992d9ffaec9d001a50285af4ce0caac3ce6afcd27ddb2f"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-open740-en0-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:50:45.127078+00:00",
+            "end_utc": "2026-11-23T11:50:55.128283+00:00",
+            "awake_seconds": 10.001213540905155,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 565084160,
+            "returncode": 0,
+            "cpu_seconds": 9.380205,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-open740-en0-archive-input.json",
+            "bytes": 45334,
+            "sha256": "91d51ba44f3d512b37a5a6296711dae20a19519affd3637e2700cf1071644dec"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-open740-en0-archive.json",
+            "bytes": 121854,
+            "sha256": "dd36fbe6486db65c17522d0b2ea3453878b8a3d6b4c6f2802458c7e74c710ab0"
+          }
+        },
+        "stock_pool_size": 81307,
+        "one_row_pool_size": 81307,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-740-en0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:00:53.108703+00:00",
+            "end_utc": "2026-11-23T13:00:57.410434+00:00",
+            "awake_seconds": 4.3017350839218125,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 103268352,
+            "returncode": 0,
+            "cpu_seconds": 4.011069,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-740-en0-pair-input.json",
+            "bytes": 45360,
+            "sha256": "a28306e487d5f256203b94f3cf5b7d5585e8b1dd6598d77616e2c72991d984c8"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-740-en0-pair.json",
+            "bytes": 355,
+            "sha256": "e4da59754b7cfd872f9e79c370b7eac4059ca3644457fbd64ad92a2405adb28c"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.9421303329290822,
+          "cpu_seconds": 0.9197799999999998,
+          "ranked": [],
+          "witnessed_rows": [
+            16,
+            23,
+            25
+          ],
+          "stock_size": 81307
+        },
+        "metrics": {
+          "legal_readings": 81307,
+          "fivegram_score": -2.021876360673634,
+          "margin_bits": 7.095801074596368,
+          "absolute_lift_bits": 6.327823384293629,
+          "absolute_mean_log2": -2.490817717633999
+        },
+        "references": [],
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/topkpair660_1693/keys/regression-740-en0-selection.json",
+            "bytes": 18148,
+            "sha256": "a274d2228bb15c3e25f342249026b5d511d3585b74732a06f35894e5de77a630"
+          },
+          "reading_sha256": "cd11a10c8955f3ecd58f0c7d55861fe730afc73e578f936a2bba6c9b18e4050d"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "fi0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-open740-fi0-archive.json",
+          "bytes": 32518,
+          "sha256": "2e20d7db13ce97f61964b531b853eab24fc14a89ab42bb7e1aed55a36022fb0b"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/open740-fi0.json",
+          "bytes": 21091,
+          "sha256": "07bb4861297575de6641572d79fdb900b94b0d7adefdd714a4f2a31488e1f84a"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/open740-fi0-crop-key.json",
+          "bytes": 15619,
+          "sha256": "202b8d8056aaaa69faca6bd85c55ee1ee2296adcd713d0d522a2f566cbe7a222"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/open740-fi0-selection.json",
+          "bytes": 18163,
+          "sha256": "6075afa7c64b0043dd6df74861ffaf0174355f16025c4bea1db6a0970adc413e"
+        },
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/open740-fi0-pool.json",
+          "bytes": 32888,
+          "sha256": "240195dc0f03b865d5660507355af7e3f3f99b5cddb66e24e7b453085080933f"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-open740-fi0-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:50:51.848970+00:00",
+            "end_utc": "2026-11-23T11:50:55.899624+00:00",
+            "awake_seconds": 4.0506719580153,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 537624576,
+            "returncode": 0,
+            "cpu_seconds": 3.6697409999999997,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-open740-fi0-archive-input.json",
+            "bytes": 45389,
+            "sha256": "7e06eff13e6c6097d3033c88a128767585988c53033a8fe7a365cafa196816de"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-open740-fi0-archive.json",
+            "bytes": 32518,
+            "sha256": "2e20d7db13ce97f61964b531b853eab24fc14a89ab42bb7e1aed55a36022fb0b"
+          }
+        },
+        "stock_pool_size": 1,
+        "one_row_pool_size": 1,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-740-fi0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:00:53.361998+00:00",
+            "end_utc": "2026-11-23T13:00:57.407535+00:00",
+            "awake_seconds": 4.04557320906315,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75726848,
+            "returncode": 0,
+            "cpu_seconds": 3.815479,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-740-fi0-pair-input.json",
+            "bytes": 45415,
+            "sha256": "295ae6e939f17be50154bb83951c2e5b74f799d190946e3cc410d2f062896c73"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-740-fi0-pair.json",
+            "bytes": 372,
+            "sha256": "0329faedd70551316955829c6c527e8e9718a1df57c0031223f9965161db972c"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.7598776669474319,
+          "cpu_seconds": 0.7412069999999997,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            6,
+            16,
+            22,
+            23
+          ],
+          "stock_size": 1
+        },
+        "metrics": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 4.888252693584141,
+          "absolute_mean_log2": -2.7569752173760214
+        },
+        "references": [],
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/topkpair660_1693/keys/regression-740-fi0-selection.json",
+            "bytes": 18163,
+            "sha256": "6075afa7c64b0043dd6df74861ffaf0174355f16025c4bea1db6a0970adc413e"
+          },
+          "reading_sha256": "d3de03f3e83c9412042829aff35031931c26d42b608d7153e33b9aaee1677c91"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "en1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-open740-en1-archive.json",
+          "bytes": 121769,
+          "sha256": "9733358e91d15ad1fdd0e90c37a20e334da153064d1e60f318d61cf3c0d8c6db"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/open740-en1.json",
+          "bytes": 21041,
+          "sha256": "f27c928337efbc0d5bdfbb5bb143b37ad392b688cb5a551389bae6ccd7b7b3fd"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/open740-en1-crop-key.json",
+          "bytes": 15581,
+          "sha256": "d3a234144f5447b2a10e16abc5007ccfe30c3232547c714a045e3979bba7c006"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/open740-en1-selection.json",
+          "bytes": 18129,
+          "sha256": "375c414a7636dae4531c222119c8c713144fb5b60b75f5471fce1323c13ab8d2"
+        },
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/open740-en1-pool.json",
+          "bytes": 122145,
+          "sha256": "cbeb06c7e42a065d62bfcbbc475cfbd263ccd5c0057c2bb5f4a2eb515416660c"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-open740-en1-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:50:55.133996+00:00",
+            "end_utc": "2026-11-23T11:51:01.953837+00:00",
+            "awake_seconds": 6.819856291986071,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 550895616,
+            "returncode": 0,
+            "cpu_seconds": 6.515687999999999,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-open740-en1-archive-input.json",
+            "bytes": 45308,
+            "sha256": "8364ce41edd616fa1697855ded8c9edadaf8ce3bf341bd30af5e7a722d5e309c"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-open740-en1-archive.json",
+            "bytes": 121769,
+            "sha256": "9733358e91d15ad1fdd0e90c37a20e334da153064d1e60f318d61cf3c0d8c6db"
+          }
+        },
+        "stock_pool_size": 38212,
+        "one_row_pool_size": 38212,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "membership": {
+          "path": "generated/poolstream660_1690/outputs/reg-open740-en1-pair.pool",
+          "bytes": 3515822,
+          "sha256": "e6cbc3c9b1d2fe8206dd30be586ee6837fc4a79c55b5aca35531b5bc8fd4aa5a"
+        },
+        "two_row_pool_size": 38212,
+        "repair": {
+          "run": {
+            "label": "regression-740-en1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:00:57.411932+00:00",
+            "end_utc": "2026-11-23T13:01:02.753984+00:00",
+            "awake_seconds": 5.342066333047114,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 551714816,
+            "returncode": 0,
+            "cpu_seconds": 4.961477,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-740-en1-pair-input.json",
+            "bytes": 45334,
+            "sha256": "dc5753f0169f135c68ea5c890518bc3f41b92332ee36d32632ac50e33a1e1816"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-740-en1-pair.json",
+            "bytes": 120455,
+            "sha256": "a398d893dceba279e740563c70f3c83c9a28d92a7a58fafec958f1377c97e37e"
+          },
+          "status": "COMPLETE",
+          "elapsed_seconds": 1.927342458977364,
+          "cpu_seconds": 1.8256480000000002,
+          "ranked": [
+            16,
+            9
+          ],
+          "witnessed_rows": [
+            16,
+            23
+          ],
+          "stock_size": 38212,
+          "domain": {
+            "status": "COMPLETE",
+            "calls": 3,
+            "invalid_models": 1,
+            "legal_projections": 1,
+            "seconds": 0.039015041082166135
+          },
+          "bound_search": {
+            "status": "COMPLETE",
+            "seconds": 0.0001543340040370822,
+            "nodes": 3,
+            "arc_branches": 0,
+            "rejected_emissions": 0,
+            "leaves": 1,
+            "score_prunes": 0,
+            "mask_prunes": 0,
+            "explicit_keys": 1,
+            "has_reference": 1,
+            "invalid_mask": 0
+          },
+          "top": [
+            {
+              "score": -1.7098691425917698,
+              "sha256": "ca304fe2160773caab5f5d91f0e732c67a4e7b99e41e1393edef4c8ad6722f63"
+            },
+            {
+              "score": -9.382265589855425,
+              "sha256": "34765b0cb1316ed59e0403aa7cca7473dd430a00f49e7a40c23168682fe0506d"
+            }
+          ]
+        },
+        "metrics": {
+          "legal_readings": null,
+          "fivegram_score": -1.7098691425917698,
+          "margin_bits": null,
+          "absolute_lift_bits": 6.246806235022513,
+          "absolute_mean_log2": -1.830726033606862,
+          "cardinality_class": 2
+        },
+        "references": [],
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/topkpair660_1693/keys/regression-740-en1-selection.json",
+            "bytes": 18129,
+            "sha256": "375c414a7636dae4531c222119c8c713144fb5b60b75f5471fce1323c13ab8d2"
+          },
+          "reading_sha256": "ca304fe2160773caab5f5d91f0e732c67a4e7b99e41e1393edef4c8ad6722f63"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "fi1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-open740-fi1-archive.json",
+          "bytes": 32542,
+          "sha256": "8201b5ab079d8dd68ebaa7139dc12dfee2e569db52dbcb5ab2ed4dc25a8cfa53"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/open740-fi1.json",
+          "bytes": 21068,
+          "sha256": "a0d2f22d5ae8f46256d670d2f3f400efea66c32faa617dd706f7d60fbaebaf43"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/open740-fi1-crop-key.json",
+          "bytes": 15626,
+          "sha256": "ec131125433789502f5bcd8309eaa9acb2a84b9a0c3a976f14a2bf703a19c787"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/open740-fi1-selection.json",
+          "bytes": 18176,
+          "sha256": "839a0d2c6f497a0ff9232cc19f407a487accdbf2d91694660c20e802d9302cc0"
+        },
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/open740-fi1-pool.json",
+          "bytes": 32912,
+          "sha256": "b97df084b2e72c59261ee6bd3b828339c6ae8e52f342bb4189a43f875bcad615"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-open740-fi1-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:50:55.902946+00:00",
+            "end_utc": "2026-11-23T11:50:59.683072+00:00",
+            "awake_seconds": 3.7801522079389542,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 537903104,
+            "returncode": 0,
+            "cpu_seconds": 3.6182410000000003,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-open740-fi1-archive-input.json",
+            "bytes": 45377,
+            "sha256": "fbb3773c33d558d10d2cac244dad63d33ed6a7101fa2490cf368e8c211f9460f"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-open740-fi1-archive.json",
+            "bytes": 32542,
+            "sha256": "8201b5ab079d8dd68ebaa7139dc12dfee2e569db52dbcb5ab2ed4dc25a8cfa53"
+          }
+        },
+        "stock_pool_size": 1,
+        "one_row_pool_size": 1,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-740-fi1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:00:57.420370+00:00",
+            "end_utc": "2026-11-23T13:01:01.744938+00:00",
+            "awake_seconds": 4.324590791016817,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75694080,
+            "returncode": 0,
+            "cpu_seconds": 3.919092,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-740-fi1-pair-input.json",
+            "bytes": 45403,
+            "sha256": "131923884b502c67253fa060c5ac5e41255de63b7e0ee499611c9900355c5165"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-740-fi1-pair.json",
+            "bytes": 387,
+            "sha256": "6320633d2bceb143c29eaeb9c36c0781d43a0e9882f366f5d699e70f2119cfb2"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.8418005420826375,
+          "cpu_seconds": 0.7909790000000001,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 1
+        },
+        "metrics": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 4.935727705573575,
+          "absolute_mean_log2": -2.5543692612915003
+        },
+        "references": [],
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/topkpair660_1693/keys/regression-740-fi1-selection.json",
+            "bytes": 18176,
+            "sha256": "839a0d2c6f497a0ff9232cc19f407a487accdbf2d91694660c20e802d9302cc0"
+          },
+          "reading_sha256": "9532188dbce0ce2a3151d369d60e8dee95cf9c788744b0c94e0c88f59fbafa5c"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      }
+    },
+    "700": {
+      "en0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en0-archive.json",
+          "bytes": 121846,
+          "sha256": "f8b3bd3531fdb31e81599cf62ccf2e63bbe819c7eb934f4234b2d74cb1f9be3b"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0.json",
+          "bytes": 21112,
+          "sha256": "2e2b6b70f49745cb7e752efea9e9560ab43936b35c6c3993470801b977451b99"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/en0-selection.json",
+          "bytes": 18149,
+          "sha256": "157b450e56d62c2cad8989efcbf7668543ee47a96c91f39cf248d00a5ba81a82"
+        },
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-pool.json",
+          "bytes": 122205,
+          "sha256": "419702ffc33d1e075bf7c3bc078504b91e93851256e8ef1d1c49897e67f023a8"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en0-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:50:59.687211+00:00",
+            "end_utc": "2026-11-23T11:51:04.235300+00:00",
+            "awake_seconds": 4.548116750083864,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 540655616,
+            "returncode": 0,
+            "cpu_seconds": 4.451868,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en0-archive-input.json",
+            "bytes": 45415,
+            "sha256": "31c54e3ac1f24a35e6832fe92ac00a5c733f2bcac6eb36592793d7a1ddbd4dc2"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en0-archive.json",
+            "bytes": 121846,
+            "sha256": "f8b3bd3531fdb31e81599cf62ccf2e63bbe819c7eb934f4234b2d74cb1f9be3b"
+          }
+        },
+        "stock_pool_size": 8417,
+        "one_row_pool_size": 8417,
+        "one_decision": {
+          "reason": "1648",
+          "accepted": true
+        },
+        "membership": {
+          "path": "generated/poolstream660_1690/outputs/reg-en0-pair.pool",
+          "bytes": 852447,
+          "sha256": "96a8619dc6cbde8dee99172ca846411570aeeee3686f52805224b4a278a48141"
+        },
+        "two_row_pool_size": 8417,
+        "repair": {
+          "run": {
+            "label": "regression-700-en0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:01.747613+00:00",
+            "end_utc": "2026-11-23T13:01:44.142914+00:00",
+            "awake_seconds": 42.39515250001568,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 541343744,
+            "returncode": 0,
+            "cpu_seconds": 41.019857,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en0-pair-input.json",
+            "bytes": 45441,
+            "sha256": "041c3da3011342b3eb5bc64a947c311f5e42af6e5fb2947cb96df9a8f714bbc7"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en0-pair.json",
+            "bytes": 120547,
+            "sha256": "bde416b001b5f694805901cbebd538d11b5de4b29570aabc6f86b101270c020b"
+          },
+          "status": "COMPLETE",
+          "elapsed_seconds": 39.07196812494658,
+          "cpu_seconds": 37.886078,
+          "ranked": [
+            9,
+            25
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "stock_size": 8417,
+          "domain": {
+            "status": "COMPLETE",
+            "calls": 47125,
+            "invalid_models": 38696,
+            "legal_projections": 8428,
+            "seconds": 37.142191707971506
+          },
+          "bound_search": {
+            "status": "COMPLETE",
+            "seconds": 0.22693845792673528,
+            "nodes": 25305,
+            "arc_branches": 0,
+            "rejected_emissions": 0,
+            "leaves": 3,
+            "score_prunes": 8425,
+            "mask_prunes": 0,
+            "explicit_keys": 8428,
+            "has_reference": 1,
+            "invalid_mask": 0
+          },
+          "top": [
+            {
+              "score": -2.090974680677521,
+              "sha256": "2c0df0fa2c252ef289c42522567bf0b3d897f92511a6e6abea02b42c369b3d42"
+            },
+            {
+              "score": -3.964152195207128,
+              "sha256": "4bfdab6e9f80882a4ec0e738d2a266124a0652fb0ae0c92d5710fa85e7b947d4"
+            }
+          ]
+        },
+        "metrics": {
+          "legal_readings": null,
+          "fivegram_score": -2.090974680677521,
+          "margin_bits": null,
+          "absolute_lift_bits": 6.618863768593618,
+          "absolute_mean_log2": -2.0440942788107628,
+          "cardinality_class": 2
+        },
+        "references": [
+          {
+            "best": -9.809984400894628
+          },
+          {
+            "best": -9.231263482482818
+          }
+        ],
+        "decision": {
+          "reason": "1648",
+          "selection": {
+            "path": "generated/topkpair660_1693/keys/regression-700-en0-selection.json",
+            "bytes": 18149,
+            "sha256": "157b450e56d62c2cad8989efcbf7668543ee47a96c91f39cf248d00a5ba81a82"
+          },
+          "reading_sha256": "2c0df0fa2c252ef289c42522567bf0b3d897f92511a6e6abea02b42c369b3d42"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "fi0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi0-archive.json",
+          "bytes": 32550,
+          "sha256": "bce4e56a60242c3cbf7eacc9af433dd56812d7b436ee8cddae6c68ad788c7563"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0.json",
+          "bytes": 21158,
+          "sha256": "d4520fd4955ab878a40cfd9353e4ca6751ee793e887df12180e885c268697e59"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/fi0-selection.json",
+          "bytes": 18189,
+          "sha256": "d81e08eada02d98555e63b408d0f37805d4bf6cd773d6da9eda2fa2f2dcbbc8d"
+        },
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-pool.json",
+          "bytes": 32904,
+          "sha256": "776e42bfaeaa501dd3c6d6a7ee3aa642fb18f1a551573be80cfb074812c716f9"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi0-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:01.958886+00:00",
+            "end_utc": "2026-11-23T11:51:05.747996+00:00",
+            "awake_seconds": 3.7891373749589548,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 537903104,
+            "returncode": 0,
+            "cpu_seconds": 3.661892,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi0-archive-input.json",
+            "bytes": 45477,
+            "sha256": "3ea6286d599e61c2288c8e63faf394b1c8cd6c42af7ca8bacd899a98c2cee9a3"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi0-archive.json",
+            "bytes": 32550,
+            "sha256": "bce4e56a60242c3cbf7eacc9af433dd56812d7b436ee8cddae6c68ad788c7563"
+          }
+        },
+        "stock_pool_size": 1,
+        "one_row_pool_size": 1,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:02.759835+00:00",
+            "end_utc": "2026-11-23T13:01:06.805079+00:00",
+            "awake_seconds": 4.045285249943845,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75874304,
+            "returncode": 0,
+            "cpu_seconds": 3.6930490000000002,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi0-pair-input.json",
+            "bytes": 45503,
+            "sha256": "6f9e1b4639c34267c58c89ebdf2d0be7b2b0c088b2f612d730d872e76e35e19d"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi0-pair.json",
+            "bytes": 387,
+            "sha256": "c0ad77a18a87f0c13680cf1f27835b8c0f872a954a70e42e710a3e321b8598da"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.6729597910307348,
+          "cpu_seconds": 0.6487500000000002,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 1
+        },
+        "metrics": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 4.5714003205319,
+          "absolute_mean_log2": -3.3060846451226626
+        },
+        "references": [
+          {
+            "best": -9.193944995416473
+          },
+          {
+            "best": null
+          }
+        ],
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/topkpair660_1693/keys/regression-700-fi0-selection.json",
+            "bytes": 18189,
+            "sha256": "d81e08eada02d98555e63b408d0f37805d4bf6cd773d6da9eda2fa2f2dcbbc8d"
+          },
+          "reading_sha256": "92070290c74351116b60ebe2170dcc10ef54f51927d16c2df54c59542f1ad7f2"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "en1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en1-archive.json",
+          "bytes": 32475,
+          "sha256": "a18d14a5c3cc4d2e600e0100da6a2a455cb994d6fbd725086a0acef3cbd6fbd8"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1.json",
+          "bytes": 21124,
+          "sha256": "1a83642e6b3e3cb708c6fbdfe1f1b12550f8aeafa30f27900e666e997a682b11"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/en1-selection.json",
+          "bytes": 18131,
+          "sha256": "4f9d55121b306343d8e0e28e7e831e15c78d4d039132639af80a6f03eb41b158"
+        },
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-pool.json",
+          "bytes": 32829,
+          "sha256": "dd3dc687e3b3854005612d562e44e3e3b48cc7a22ca09553edc941b923dbb3b2"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en1-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:04.240838+00:00",
+            "end_utc": "2026-11-23T11:51:08.027898+00:00",
+            "awake_seconds": 3.787085291929543,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 538066944,
+            "returncode": 0,
+            "cpu_seconds": 3.635522,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en1-archive-input.json",
+            "bytes": 45400,
+            "sha256": "35fc6cd9e957dd8c37d33c9c4d46d3768b2e4471a52462886a81e2d8fa4e9878"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en1-archive.json",
+            "bytes": 32475,
+            "sha256": "a18d14a5c3cc4d2e600e0100da6a2a455cb994d6fbd725086a0acef3cbd6fbd8"
+          }
+        },
+        "stock_pool_size": 1,
+        "one_row_pool_size": 1,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-en1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:06.808580+00:00",
+            "end_utc": "2026-11-23T13:01:11.099455+00:00",
+            "awake_seconds": 4.290891250013374,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75792384,
+            "returncode": 0,
+            "cpu_seconds": 3.9629879999999997,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en1-pair-input.json",
+            "bytes": 45426,
+            "sha256": "68d55365da1b8d14879467dc5dd0c1582f863a060d78742dfd1c68c099d0ee58"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en1-pair.json",
+            "bytes": 348,
+            "sha256": "778e7bef6bdb13e2cb744c06a09414570ef1b11cdffd14a855985ae0be32af09"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.9438797920010984,
+          "cpu_seconds": 0.919314,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "stock_size": 1
+        },
+        "metrics": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 5.359795389329654,
+          "absolute_mean_log2": -3.3655631548243674
+        },
+        "references": [
+          {
+            "best": null
+          },
+          {
+            "best": -8.315755687018411
+          }
+        ],
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/topkpair660_1693/keys/regression-700-en1-selection.json",
+            "bytes": 18131,
+            "sha256": "4f9d55121b306343d8e0e28e7e831e15c78d4d039132639af80a6f03eb41b158"
+          },
+          "reading_sha256": "787dc2b811e3137425702491b28e6bb501b7499128daac5045ab59a4218dc5ea"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "fi1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi1-archive.json",
+          "bytes": 32521,
+          "sha256": "f916cc5ae96e70d8816ae44aa18237a5e10ea55947c1f116c3083670490f2f05"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1.json",
+          "bytes": 21179,
+          "sha256": "242dc81b7041859052377d43716b94ffd889350dc3c2259a333dbcbc794c3819"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/fi1-selection.json",
+          "bytes": 18155,
+          "sha256": "e9307dfee99e40d671ee38a16eb38486a770bd63c477cead8d9b419f2cc1bdf7"
+        },
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-pool.json",
+          "bytes": 32875,
+          "sha256": "a99f3ab4279049df00b888522ced308a0038c3d52573d9ae287ad1d57d787d2b"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi1-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:05.751366+00:00",
+            "end_utc": "2026-11-23T11:51:09.541745+00:00",
+            "awake_seconds": 3.790409083943814,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 537903104,
+            "returncode": 0,
+            "cpu_seconds": 3.644969,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi1-archive-input.json",
+            "bytes": 45467,
+            "sha256": "45b9f5736809105ac2dbb611478d051023f77470919ae1cf98f29a414298b9a2"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi1-archive.json",
+            "bytes": 32521,
+            "sha256": "f916cc5ae96e70d8816ae44aa18237a5e10ea55947c1f116c3083670490f2f05"
+          }
+        },
+        "stock_pool_size": 1,
+        "one_row_pool_size": 1,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:11.102899+00:00",
+            "end_utc": "2026-11-23T13:01:15.146526+00:00",
+            "awake_seconds": 4.04365491704084,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75776000,
+            "returncode": 0,
+            "cpu_seconds": 3.75108,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi1-pair-input.json",
+            "bytes": 45493,
+            "sha256": "6971d600326bde02f5a3dd76187d5a64afdfc8df36efb9a2e286f0e2e401083f"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi1-pair.json",
+            "bytes": 377,
+            "sha256": "f8f7e7d2d78a1f418f100aeeffef86409b9dab03f6a869b5f49037bed369436c"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.7238056659698486,
+          "cpu_seconds": 0.706432,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 1
+        },
+        "metrics": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 3.9715712166823374,
+          "absolute_mean_log2": -3.4641072997620825
+        },
+        "references": [
+          {
+            "best": -10.540244095571863
+          },
+          {
+            "best": -8.696471683001144
+          }
+        ],
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/topkpair660_1693/keys/regression-700-fi1-selection.json",
+            "bytes": 18155,
+            "sha256": "e9307dfee99e40d671ee38a16eb38486a770bd63c477cead8d9b419f2cc1bdf7"
+          },
+          "reading_sha256": "9dfa54ee6e553df46cbab4ce587742b8d24b1eba3fa18688a01f1721dea615fd"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "en0-shuffle": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en0-shuffle-archive.json",
+          "bytes": 1132,
+          "sha256": "4f8feaa68302dc9745052fdd2978427ce762c8967d5a723d95a16e46b96696a8"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0-shuffle.json",
+          "bytes": 21112,
+          "sha256": "44b4facf06a939f3ba10d64b170178334dddb7a0d6e677a1a3d5be71f62e1a6f"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-shuffle-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-shuffle-pool.json",
+          "bytes": 2893,
+          "sha256": "490e85665b6f282ae498e52891f1e3d98871621fc89f4813165ee84351951c1a"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en0-shuffle-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:08.031020+00:00",
+            "end_utc": "2026-11-23T11:51:11.822828+00:00",
+            "awake_seconds": 3.791788624948822,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 538066944,
+            "returncode": 0,
+            "cpu_seconds": 3.488971,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en0-shuffle-archive-input.json",
+            "bytes": 46088,
+            "sha256": "5320d7513bb169158a04826f80f603d32b55a5604e818c3e8f7d98f929f55fb3"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en0-shuffle-archive.json",
+            "bytes": 1132,
+            "sha256": "4f8feaa68302dc9745052fdd2978427ce762c8967d5a723d95a16e46b96696a8"
+          }
+        },
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "two_row_pool_size": 0,
+        "repair": {
+          "run": {
+            "label": "regression-700-en0-shuffle-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:15.149475+00:00",
+            "end_utc": "2026-11-23T13:01:19.694516+00:00",
+            "awake_seconds": 4.545051708002575,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 538607616,
+            "returncode": 0,
+            "cpu_seconds": 4.393966,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en0-shuffle-pair-input.json",
+            "bytes": 46115,
+            "sha256": "ca73eb85f7c492944528cd299f10b243121ee131a893031d0f91d512b672e994"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en0-shuffle-pair.json",
+            "bytes": 1121,
+            "sha256": "3605aaef4bd64d772e6ccb03ed895e15ed89b506eeddb2d32d0d624d8b95364f"
+          },
+          "status": "COMPLETE",
+          "elapsed_seconds": 1.4165497909998521,
+          "cpu_seconds": 1.3827159999999994,
+          "ranked": [
+            9,
+            23
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "stock_size": 0,
+          "domain": {
+            "calls": 1,
+            "factored": true,
+            "active_rows": null
+          },
+          "variable_mask": {
+            "status": "COMPLETE",
+            "seconds": 0.0001016249880194664,
+            "nodes": 1,
+            "arc_branches": 0,
+            "rejected_emissions": 1,
+            "leaves": 0,
+            "score_prunes": 0,
+            "mask_prunes": 0,
+            "explicit_keys": 0,
+            "has_reference": 0,
+            "invalid_mask": 0
+          },
+          "top": []
+        },
+        "metrics": {
+          "legal_readings": null,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null,
+          "cardinality_class": 0
+        },
+        "references": [],
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi0-shuffle": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi0-shuffle-archive.json",
+          "bytes": 1131,
+          "sha256": "931a1ba484c7da3ced4ba39314f4ff9d609d06aa3a67ce7713a9dd4d26e40549"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0-shuffle.json",
+          "bytes": 21158,
+          "sha256": "abfdb84299f0c352258ba8933cab3cf16bea8d76269a54ec8510ce3b807e7b51"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-shuffle-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-shuffle-pool.json",
+          "bytes": 2893,
+          "sha256": "7f0b1d1342ea51500eceee1808f37b02252fe5f8c304fc4e5d1995717e8a5ee3"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi0-shuffle-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:09.545947+00:00",
+            "end_utc": "2026-11-23T11:51:13.338149+00:00",
+            "awake_seconds": 3.792149542015977,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 537985024,
+            "returncode": 0,
+            "cpu_seconds": 3.505565,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi0-shuffle-archive-input.json",
+            "bytes": 46164,
+            "sha256": "7884be926ea902343beb039405b037fa878b8aaeb496a4194faef3ff4227bba4"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi0-shuffle-archive.json",
+            "bytes": 1131,
+            "sha256": "931a1ba484c7da3ced4ba39314f4ff9d609d06aa3a67ce7713a9dd4d26e40549"
+          }
+        },
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi0-shuffle-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:19.697128+00:00",
+            "end_utc": "2026-11-23T13:01:23.744611+00:00",
+            "awake_seconds": 4.047496791929007,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75628544,
+            "returncode": 0,
+            "cpu_seconds": 3.7040659999999996,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi0-shuffle-pair-input.json",
+            "bytes": 46191,
+            "sha256": "59a7312218868b2c232b4fa10938856474d75f699e0e9ddfc8e8cfbcfd3ee141"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi0-shuffle-pair.json",
+            "bytes": 387,
+            "sha256": "f34b5543154d79db21f27b380dd8405920be18d8d7708a89501ebe98cedd639a"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.6662475829944015,
+          "cpu_seconds": 0.6509580000000001,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 0
+        },
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [],
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en1-shuffle": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en1-shuffle-archive.json",
+          "bytes": 1132,
+          "sha256": "4a914e88ae2e036d1f3075bc8e2383b388be349f49d721c39672a2fe7ddd8161"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1-shuffle.json",
+          "bytes": 21124,
+          "sha256": "f9b6baeb01f34b6abeb4c236354f3c0bd2060c7adcaa77139e7a6f3d9072f450"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-shuffle-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-shuffle-pool.json",
+          "bytes": 2893,
+          "sha256": "269b00affd1793b858e1625d3e468ee5ddd6d5135892a172bbe668d40de14398"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en1-shuffle-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:11.826072+00:00",
+            "end_utc": "2026-11-23T11:51:15.618677+00:00",
+            "awake_seconds": 3.7925261659547687,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 537870336,
+            "returncode": 0,
+            "cpu_seconds": 3.509469,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en1-shuffle-archive-input.json",
+            "bytes": 46087,
+            "sha256": "152ab0ac60bbb666df30b09abbc43a0da2421106bb7f718a37470070f22cc316"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en1-shuffle-archive.json",
+            "bytes": 1132,
+            "sha256": "4a914e88ae2e036d1f3075bc8e2383b388be349f49d721c39672a2fe7ddd8161"
+          }
+        },
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-en1-shuffle-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:23.747082+00:00",
+            "end_utc": "2026-11-23T13:01:27.793520+00:00",
+            "awake_seconds": 4.04646983393468,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75612160,
+            "returncode": 0,
+            "cpu_seconds": 3.748639,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en1-shuffle-pair-input.json",
+            "bytes": 46114,
+            "sha256": "a83093b75e0a0174117d2beec8469d5cbf1ce64eadd52d0b446343fbf3f1f634"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en1-shuffle-pair.json",
+            "bytes": 358,
+            "sha256": "faa19d4e4f149bbfc908751d66e86e879b83128b1dd50c5a5e768a44eddf109d"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.7870803329860792,
+          "cpu_seconds": 0.7471619999999999,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "stock_size": 0
+        },
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [],
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi1-shuffle": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi1-shuffle-archive.json",
+          "bytes": 1130,
+          "sha256": "9507760c207f0ffda82b1db5ed96d68746a02bd1197c4b643ec6327dc27e0304"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1-shuffle.json",
+          "bytes": 21179,
+          "sha256": "bc90cf84ceef0061d8b5c4518e1f437599a6528b376e1d003d35764d8d7a199c"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-shuffle-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-shuffle-pool.json",
+          "bytes": 2893,
+          "sha256": "03ee0c304a30d11c2b7632cefc5af18eb66bca5e611d2476bfac23d138cb689d"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi1-shuffle-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:13.341508+00:00",
+            "end_utc": "2026-11-23T11:51:17.130428+00:00",
+            "awake_seconds": 3.788855249993503,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 538066944,
+            "returncode": 0,
+            "cpu_seconds": 3.498412,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi1-shuffle-archive-input.json",
+            "bytes": 46164,
+            "sha256": "c692a1eb94018f55920ef0aabefc6a5d166aa2ab4ca8f0abc41ce870270672e2"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi1-shuffle-archive.json",
+            "bytes": 1130,
+            "sha256": "9507760c207f0ffda82b1db5ed96d68746a02bd1197c4b643ec6327dc27e0304"
+          }
+        },
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi1-shuffle-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:27.796489+00:00",
+            "end_utc": "2026-11-23T13:01:31.842680+00:00",
+            "awake_seconds": 4.046217416995205,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75628544,
+            "returncode": 0,
+            "cpu_seconds": 3.876984,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi1-shuffle-pair-input.json",
+            "bytes": 46191,
+            "sha256": "2f51dfb9a59e314583f0cd658edf0a74d52ff43353ce2d147711767e5319223c"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi1-shuffle-pair.json",
+            "bytes": 377,
+            "sha256": "e712e6bad1933ea725e05ab653a38a507a22d02c3d7bdeb31ee9e672cc4926a3"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.8152356669306755,
+          "cpu_seconds": 0.797263,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 0
+        },
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [],
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en0-null0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en0-null0-archive.json",
+          "bytes": 121833,
+          "sha256": "04ed98ce928760ca963205ddb2c27f402dc5e0fcb48943a0b8d20367c6251d0d"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0-b5-null0.json",
+          "bytes": 21112,
+          "sha256": "77fc8fc5d5dd1823185fed86bd6048b17dc772383d81f1eda92143b0fe48b9d6"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-null0-pool.json",
+          "bytes": 122203,
+          "sha256": "9049b0f1dde8c35e312c83862f5cc694a1a865ed606667627bc7b1b5d6652551"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en0-null0-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:15.621719+00:00",
+            "end_utc": "2026-11-23T11:51:19.409080+00:00",
+            "awake_seconds": 3.7873092090012506,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 538034176,
+            "returncode": 0,
+            "cpu_seconds": 3.657721,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en0-null0-archive-input.json",
+            "bytes": 45415,
+            "sha256": "6da58fa5b57f65dff616d13d2755743b4d7346913b59466b947f5a5e885bb3ae"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en0-null0-archive.json",
+            "bytes": 121833,
+            "sha256": "04ed98ce928760ca963205ddb2c27f402dc5e0fcb48943a0b8d20367c6251d0d"
+          }
+        },
+        "stock_pool_size": 369,
+        "one_row_pool_size": 369,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-en0-null0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:31.845710+00:00",
+            "end_utc": "2026-11-23T13:01:36.141438+00:00",
+            "awake_seconds": 4.295740292058326,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75497472,
+            "returncode": 0,
+            "cpu_seconds": 3.9914189999999996,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en0-null0-pair-input.json",
+            "bytes": 45442,
+            "sha256": "3fabe651f94093ff7a547ee60bd7be0895b741abff4145427817935860770c72"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en0-null0-pair.json",
+            "bytes": 351,
+            "sha256": "03c56232fce18e4e9c8cbe7fcc6a9a432cd974617fd4e7012c731e94c9f94c75"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.9547583329258487,
+          "cpu_seconds": 0.931133,
+          "ranked": [
+            9
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "stock_size": 369
+        },
+        "metrics": {
+          "legal_readings": 369,
+          "fivegram_score": -9.809984400894628,
+          "margin_bits": 1.2050602289857455,
+          "absolute_lift_bits": 0.7620123938009247,
+          "absolute_mean_log2": -9.809984400894628
+        },
+        "references": [
+          {
+            "best": -9.231263482482818
+          }
+        ],
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en0-null1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en0-null1-archive.json",
+          "bytes": 121827,
+          "sha256": "aa98d709bbc9f4e44b81f1cb024d0e19462822d8024d8e19698942ae38ce1c5a"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0-b5-null1.json",
+          "bytes": 21112,
+          "sha256": "5d4382a0aa19df88f51c00bf50fb1515648e696409d91b3900e5b102f7168a82"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-null1-pool.json",
+          "bytes": 122197,
+          "sha256": "9969b4deee41a0b82e093067628b71f824e87a219f4bb6ca53c7052062b2bb9d"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en0-null1-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:17.133830+00:00",
+            "end_utc": "2026-11-23T11:51:21.175373+00:00",
+            "awake_seconds": 4.041507291956805,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 539623424,
+            "returncode": 0,
+            "cpu_seconds": 3.858762,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en0-null1-archive-input.json",
+            "bytes": 45415,
+            "sha256": "e805ee4138f90cf032c9566310c96bcafd75c7d39e294d1b1340ae6af305d9f9"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en0-null1-archive.json",
+            "bytes": 121827,
+            "sha256": "aa98d709bbc9f4e44b81f1cb024d0e19462822d8024d8e19698942ae38ce1c5a"
+          }
+        },
+        "stock_pool_size": 2577,
+        "one_row_pool_size": 2577,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-en0-null1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:36.144100+00:00",
+            "end_utc": "2026-11-23T13:01:40.442582+00:00",
+            "awake_seconds": 4.29849837499205,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 76054528,
+            "returncode": 0,
+            "cpu_seconds": 4.054644,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en0-null1-pair-input.json",
+            "bytes": 45442,
+            "sha256": "bdaa65b17da9afb8fbdcdfc6459ff2c4ef2e6910dea7f69ee5b3f64aa2f8adfc"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en0-null1-pair.json",
+            "bytes": 362,
+            "sha256": "38fd9fb5a146959d936ec8b10be8c4380409fa086a534e3422f77afefe8c4b89"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.9616910830372944,
+          "cpu_seconds": 0.9331560000000003,
+          "ranked": [
+            9
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "stock_size": 2577
+        },
+        "metrics": {
+          "legal_readings": 2577,
+          "fivegram_score": -9.231263482482818,
+          "margin_bits": 1.3279541059735749,
+          "absolute_lift_bits": 0.903078103984754,
+          "absolute_mean_log2": -9.231263482482818
+        },
+        "references": [
+          {
+            "best": -9.809984400894628
+          }
+        ],
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en0-null0-repeat": {
+        "status": "REFERENCE_UNRESOLVED",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en0-null0-repeat-archive.json",
+          "bytes": 121825,
+          "sha256": "0c00f162611d26b0e38acec26aea0f86336e238581dbbaf8c16d02462964882c"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0-b5-null0-repeat.json",
+          "bytes": 21112,
+          "sha256": "b64eea6a9d37c2be13a3e33ede7d0260357eb16aa953d7ad6e6f617f1f980c54"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-null0-repeat-pool.json",
+          "bytes": 122210,
+          "sha256": "41751d37579a5e086c6c5871d18e83804dd7edb652e843a5b8072c23a2bf4443"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en0-null0-repeat-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:19.414750+00:00",
+            "end_utc": "2026-11-23T11:51:23.962402+00:00",
+            "awake_seconds": 4.547610207926482,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 540786688,
+            "returncode": 0,
+            "cpu_seconds": 4.425198,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en0-null0-repeat-archive-input.json",
+            "bytes": 45415,
+            "sha256": "d75e1edc52dd84eab3c73619c8b2796d5f0df2876a5a6d368f40e1888b745eb4"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en0-null0-repeat-archive.json",
+            "bytes": 121825,
+            "sha256": "0c00f162611d26b0e38acec26aea0f86336e238581dbbaf8c16d02462964882c"
+          }
+        },
+        "stock_pool_size": 8785,
+        "one_row_pool_size": 8785,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-en0-null0-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:40.445118+00:00",
+            "end_utc": "2026-11-23T13:01:44.739982+00:00",
+            "awake_seconds": 4.294888500007801,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 78397440,
+            "returncode": 0,
+            "cpu_seconds": 4.069872,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en0-null0-repeat-pair-input.json",
+            "bytes": 45442,
+            "sha256": "c2480f6f78884665c5da545b7b57e8e6f83f69debba3dba522fb683fcb69f13f"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en0-null0-repeat-pair.json",
+            "bytes": 362,
+            "sha256": "e4b736c44c004e75e76166fa676b6f9a50de809eed1a33d83df03da75dd0397c"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.9629020419670269,
+          "cpu_seconds": 0.9408669999999999,
+          "ranked": [
+            9
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "stock_size": 8785
+        },
+        "silent": false
+      },
+      "en0-null1-repeat": {
+        "status": "TWO_TIME_CAP",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en0-null1-repeat-archive.json",
+          "bytes": 121841,
+          "sha256": "b29798f19476df04b868aa052c7e8945f78235344e0d746589dfda2d97618f1d"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0-b5-null1-repeat.json",
+          "bytes": 21112,
+          "sha256": "0c6923dec3bce400ae8ae03bc515f089bc359df19da13bef78cd0a507deb92c0"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-null1-repeat-pool.json",
+          "bytes": 122228,
+          "sha256": "2eb33f0bf80fedff7d5e64d449ced0e980d51166eb785271860e68b42928c6e2"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en0-null1-repeat-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:21.180999+00:00",
+            "end_utc": "2026-11-23T11:51:32.030323+00:00",
+            "awake_seconds": 10.84919483307749,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 566558720,
+            "returncode": 0,
+            "cpu_seconds": 10.576252,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en0-null1-repeat-archive-input.json",
+            "bytes": 45415,
+            "sha256": "2f1bdcfe1b78601c02424b278d68b945e82da4a2c8ad178c6b523443763ee581"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en0-null1-repeat-archive.json",
+            "bytes": 121841,
+            "sha256": "b29798f19476df04b868aa052c7e8945f78235344e0d746589dfda2d97618f1d"
+          }
+        },
+        "stock_pool_size": 86955,
+        "one_row_pool_size": 86955,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "regression-700-en0-null1-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T12:47:48.444585+00:00",
+            "end_utc": "2026-11-23T13:00:53.358453+00:00",
+            "awake_seconds": 784.9105505839689,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 567607296,
+            "returncode": 0,
+            "cpu_seconds": 759.653927,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en0-null1-repeat-pair-input.json",
+            "bytes": 45442,
+            "sha256": "211e5095c64f5b455fed3cbc54464c50aba2a480864a25acde00e02694d9044a"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en0-null1-repeat-pair.json",
+            "bytes": 1126,
+            "sha256": "02fe997588e5de756c71a7fcb9ffe17c899b42c5ab0b5e22fc9b01958605bd92"
+          },
+          "status": "TIME_CAP",
+          "elapsed_seconds": 781.4505484169349,
+          "cpu_seconds": 756.561489,
+          "ranked": [
+            9,
+            16
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "stock_size": 86955,
+          "domain": {
+            "calls": 1,
+            "factored": true,
+            "active_rows": null
+          },
+          "variable_mask": {
+            "status": "COMPLETE",
+            "seconds": 0.0001080420333892107,
+            "nodes": 1,
+            "arc_branches": 0,
+            "rejected_emissions": 0,
+            "leaves": 0,
+            "score_prunes": 0,
+            "mask_prunes": 1,
+            "explicit_keys": 0,
+            "has_reference": 1,
+            "invalid_mask": 0
+          },
+          "bound_search": {
+            "status": "TIME_CAP",
+            "seconds": 779.5068850409007,
+            "nodes": 1736372224,
+            "arc_branches": 1736372223,
+            "rejected_emissions": 84902815,
+            "leaves": 168,
+            "score_prunes": 246497793,
+            "mask_prunes": 0,
+            "explicit_keys": 0,
+            "has_reference": 1,
+            "invalid_mask": 0
+          }
+        },
+        "silent": false
+      },
+      "fi0-null0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi0-null0-archive.json",
+          "bytes": 122001,
+          "sha256": "5eaac8c2bb09f1b4722413611044376c9f9c2ed25ed407d0b9356f9a342520c3"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0-b1-null0.json",
+          "bytes": 21158,
+          "sha256": "bcd676aa677325b66bf323adcc8b22c6a99674ce75d70f7ad5392105047201c1"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-null0-pool.json",
+          "bytes": 122372,
+          "sha256": "b4d5482ee70362fa860686d6a4851dd50e1a549d4afe232e506854942ced6d60"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi0-null0-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:23.967782+00:00",
+            "end_utc": "2026-11-23T11:51:28.263183+00:00",
+            "awake_seconds": 4.295369582949206,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 540180480,
+            "returncode": 0,
+            "cpu_seconds": 4.234567,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi0-null0-archive-input.json",
+            "bytes": 45477,
+            "sha256": "c16e2a016b8dd40e21ee8286261d26343acd06c81a40ef9ae92f26dc20582586"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi0-null0-archive.json",
+            "bytes": 122001,
+            "sha256": "5eaac8c2bb09f1b4722413611044376c9f9c2ed25ed407d0b9356f9a342520c3"
+          }
+        },
+        "stock_pool_size": 9700,
+        "one_row_pool_size": 9700,
+        "one_decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi0-null0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:44.146785+00:00",
+            "end_utc": "2026-11-23T13:01:48.191893+00:00",
+            "awake_seconds": 4.045131625025533,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 78168064,
+            "returncode": 0,
+            "cpu_seconds": 3.77323,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi0-null0-pair-input.json",
+            "bytes": 45504,
+            "sha256": "7b0a05d73603593cfb7950e8b09ca3ca61f286e8efe4f620ed0b65dc624823fb"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi0-null0-pair.json",
+            "bytes": 390,
+            "sha256": "b696af4e51c80c0f2a38914c57e20bd517915b59635e09dabfe999daf9c51370"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.6720257080160081,
+          "cpu_seconds": 0.6576119999999999,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 9700
+        },
+        "metrics": {
+          "legal_readings": 9700,
+          "fivegram_score": -9.193944995416473,
+          "margin_bits": 2.444566088834904,
+          "absolute_lift_bits": -0.7775558563923628,
+          "absolute_mean_log2": -10.290358063046225
+        },
+        "references": [
+          {
+            "best": null
+          }
+        ],
+        "decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi0-null1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi0-null1-archive.json",
+          "bytes": 1132,
+          "sha256": "e0ce5827bc32acd12c9758e6b5e04f7c98fa1b111738eb92e02ba6b395bc2bd1"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0-b1-null1.json",
+          "bytes": 21158,
+          "sha256": "af978e0eb5a37bf796499ccadcb37ce60d49240cf1847a48c2ec1d28985f9723"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-null1-pool.json",
+          "bytes": 2854,
+          "sha256": "1d807bbb51e45da891e345f37395149e1d55bed9dddc703e012ebbba9aed47a6"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi0-null1-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:28.268102+00:00",
+            "end_utc": "2026-11-23T11:51:31.806083+00:00",
+            "awake_seconds": 3.537982458015904,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 537821184,
+            "returncode": 0,
+            "cpu_seconds": 3.4713570000000002,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi0-null1-archive-input.json",
+            "bytes": 45477,
+            "sha256": "e4dd7dafce001e0068a4c794fad2f7304ce896083de56a008cf9a6b9e974bfd0"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi0-null1-archive.json",
+            "bytes": 1132,
+            "sha256": "e0ce5827bc32acd12c9758e6b5e04f7c98fa1b111738eb92e02ba6b395bc2bd1"
+          }
+        },
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi0-null1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:44.743114+00:00",
+            "end_utc": "2026-11-23T13:01:48.793224+00:00",
+            "awake_seconds": 4.0501402920344844,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75808768,
+            "returncode": 0,
+            "cpu_seconds": 3.793628,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi0-null1-pair-input.json",
+            "bytes": 45504,
+            "sha256": "f93937b001c492cfda2a8e0af2b881cfd7dd7ff05bc7a12a6073a04e6f926c74"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi0-null1-pair.json",
+            "bytes": 386,
+            "sha256": "e24622caeb07d9bbdaa352e08c46445952e4abb150a7d07b5a0842394901fe0b"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.678057249984704,
+          "cpu_seconds": 0.6644549999999998,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 0
+        },
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [
+          {
+            "best": -9.193944995416473
+          }
+        ],
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi0-null0-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi0-null0-repeat-archive.json",
+          "bytes": 122000,
+          "sha256": "abad8d2e99aff0274e9cce9298d770459276baac18cfa66124ad779c623dbaa3"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0-b1-null0-repeat.json",
+          "bytes": 21158,
+          "sha256": "4cebaf360a8ad51e24f45aeb31bda84d5cc271119e77c8767b45beb7d703ed0f"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-null0-repeat-pool.json",
+          "bytes": 122385,
+          "sha256": "a72bfe169ad9ee5bd687510138963b39586fd47912a79857ceab08f93fb09e0f"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi0-null0-repeat-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:31.808940+00:00",
+            "end_utc": "2026-11-23T11:51:36.105681+00:00",
+            "awake_seconds": 4.2967328750528395,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 538558464,
+            "returncode": 0,
+            "cpu_seconds": 3.981284,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi0-null0-repeat-archive-input.json",
+            "bytes": 45477,
+            "sha256": "d05dd76edf687308e2b482e6d2f358e607e702239a8cab4a0cf6745dd7105a82"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi0-null0-repeat-archive.json",
+            "bytes": 122000,
+            "sha256": "abad8d2e99aff0274e9cce9298d770459276baac18cfa66124ad779c623dbaa3"
+          }
+        },
+        "stock_pool_size": 5211,
+        "one_row_pool_size": 5211,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi0-null0-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:48.194960+00:00",
+            "end_utc": "2026-11-23T13:01:52.240234+00:00",
+            "awake_seconds": 4.045309124980122,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 76267520,
+            "returncode": 0,
+            "cpu_seconds": 3.740422,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi0-null0-repeat-pair-input.json",
+            "bytes": 45504,
+            "sha256": "c44a100e1701b679be748b633c06d7f677e36e4aa410c11ef4c2946690f43219"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi0-null0-repeat-pair.json",
+            "bytes": 390,
+            "sha256": "1531b9f6732fe5de7eb0e8fe882e7049a6ef16e404bbb4074430dffed33cd6d1"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.6742152909282595,
+          "cpu_seconds": 0.6569039999999999,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 5211
+        },
+        "metrics": {
+          "legal_readings": 5211,
+          "fivegram_score": -8.992310373982484,
+          "margin_bits": 2.5118748110060487,
+          "absolute_lift_bits": 0.5464155888160747,
+          "absolute_mean_log2": -9.717261365039631
+        },
+        "references": [
+          {
+            "best": -8.363097110598856
+          }
+        ],
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi0-null1-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi0-null1-repeat-archive.json",
+          "bytes": 122020,
+          "sha256": "87a41acc7f5170c319bc6773ae17e18c13b7c89bfed5656aa7be0ab18eafc825"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0-b1-null1-repeat.json",
+          "bytes": 21158,
+          "sha256": "ad047fd865464f712497834c4b23921401ca4a963838c403bc86b98a470bf451"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-null1-repeat-pool.json",
+          "bytes": 122405,
+          "sha256": "50d15b238caf08ced74a096c8768621a538dfd4ce04b603c5267f52e1e98a36b"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi0-null1-repeat-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:32.035600+00:00",
+            "end_utc": "2026-11-23T11:51:37.087465+00:00",
+            "awake_seconds": 5.051867250003852,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 542982144,
+            "returncode": 0,
+            "cpu_seconds": 4.8275120000000005,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi0-null1-repeat-archive-input.json",
+            "bytes": 45477,
+            "sha256": "05f196e3bde9e27c7b74fadfc7a153e2a3672131acf6ce9ec6dbfe188817b897"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi0-null1-repeat-archive.json",
+            "bytes": 122020,
+            "sha256": "87a41acc7f5170c319bc6773ae17e18c13b7c89bfed5656aa7be0ab18eafc825"
+          }
+        },
+        "stock_pool_size": 19442,
+        "one_row_pool_size": 19442,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi0-null1-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:48.796109+00:00",
+            "end_utc": "2026-11-23T13:01:52.842349+00:00",
+            "awake_seconds": 4.046259541995823,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 81362944,
+            "returncode": 0,
+            "cpu_seconds": 3.752027,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi0-null1-repeat-pair-input.json",
+            "bytes": 45504,
+            "sha256": "4077dbe0b3b6989e61c195c3f7b9baf0ce5e0da909283783ddd09285db9416a6"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi0-null1-repeat-pair.json",
+            "bytes": 391,
+            "sha256": "ad09ce88c51c1827b1ed8e172a5a73b2c5a7fa444c6df948e7490e28b3bff2ff"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.6851657079532743,
+          "cpu_seconds": 0.6697349999999997,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 19442
+        },
+        "metrics": {
+          "legal_readings": 19442,
+          "fivegram_score": -8.363097110598856,
+          "margin_bits": 2.733720852532297,
+          "absolute_lift_bits": 0.6949333079024775,
+          "absolute_mean_log2": -9.87395528559783
+        },
+        "references": [
+          {
+            "best": -8.992310373982484
+          }
+        ],
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en1-null0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en1-null0-archive.json",
+          "bytes": 1131,
+          "sha256": "3b383bfc421d1fcb7356f8df9a3263ada4d0b1d4765652f41ca1c31114483e1a"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1-b3-null0.json",
+          "bytes": 21124,
+          "sha256": "7e476f8745593f73dcdda1d47d2b2345e2e72c77f5db670cea6c9320ea2f8ac7"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-null0-pool.json",
+          "bytes": 2854,
+          "sha256": "6d0e94fbddeba6948d8fb3d97a85d8525721b641ecacff714e40bbeec937fe9f"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en1-null0-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:36.111817+00:00",
+            "end_utc": "2026-11-23T11:51:39.903625+00:00",
+            "awake_seconds": 3.791818332974799,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 538017792,
+            "returncode": 0,
+            "cpu_seconds": 3.506503,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en1-null0-archive-input.json",
+            "bytes": 45400,
+            "sha256": "dea7aafe978cb69510cb2cd9396d84ff6d40002124ffe1458a7b26c7819eb7be"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en1-null0-archive.json",
+            "bytes": 1131,
+            "sha256": "3b383bfc421d1fcb7356f8df9a3263ada4d0b1d4765652f41ca1c31114483e1a"
+          }
+        },
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-en1-null0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:52.243308+00:00",
+            "end_utc": "2026-11-23T13:01:56.537327+00:00",
+            "awake_seconds": 4.294037749990821,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75710464,
+            "returncode": 0,
+            "cpu_seconds": 4.040965,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en1-null0-pair-input.json",
+            "bytes": 45427,
+            "sha256": "85b626102a7f80b66f50f15f1d5d47e9fbced82614be1977b4a6eecf59e6f78d"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en1-null0-pair.json",
+            "bytes": 348,
+            "sha256": "24d2fcbfe4dc456f1e4206ffd77c6a749f21e0b0e3b1341ae9be0391876c4991"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.8973992080427706,
+          "cpu_seconds": 0.871337,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "stock_size": 0
+        },
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [
+          {
+            "best": -8.315755687018411
+          }
+        ],
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en1-null1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en1-null1-archive.json",
+          "bytes": 121782,
+          "sha256": "85d025f535b7eead2819eec9ca16888918e515460dd364c212e0b9c72a3f239a"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1-b3-null1.json",
+          "bytes": 21124,
+          "sha256": "bce0268a36e2c170640103acea38b33ae39158e580da4940c4d79b5c9407c387"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-null1-pool.json",
+          "bytes": 122152,
+          "sha256": "0b681d534152e995a94ea4dd5d07fa7a0fa77f3f3306e9e8cb52378f512afa02"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en1-null1-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:37.092857+00:00",
+            "end_utc": "2026-11-23T11:51:41.889480+00:00",
+            "awake_seconds": 4.796648374991491,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 541949952,
+            "returncode": 0,
+            "cpu_seconds": 4.508271,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en1-null1-archive-input.json",
+            "bytes": 45400,
+            "sha256": "b3c25d68fd29e36ec6968f2d26f60379e31d8faafa0bcd450316e65607c26cd8"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en1-null1-archive.json",
+            "bytes": 121782,
+            "sha256": "85d025f535b7eead2819eec9ca16888918e515460dd364c212e0b9c72a3f239a"
+          }
+        },
+        "stock_pool_size": 10928,
+        "one_row_pool_size": 10928,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-en1-null1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:52.845213+00:00",
+            "end_utc": "2026-11-23T13:01:57.142180+00:00",
+            "awake_seconds": 4.296982125029899,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 79937536,
+            "returncode": 0,
+            "cpu_seconds": 4.057639,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en1-null1-pair-input.json",
+            "bytes": 45427,
+            "sha256": "19fc79c976ea3e14cd143f8623410ea8aaa22d70207de726419c5f19379f29c5"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en1-null1-pair.json",
+            "bytes": 362,
+            "sha256": "144b00380775e247e62a74d56c1d815fafeae132daf334164574e6a5505a7b27"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.9582559589762241,
+          "cpu_seconds": 0.9314710000000002,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "stock_size": 10928
+        },
+        "metrics": {
+          "legal_readings": 10928,
+          "fivegram_score": -8.315755687018411,
+          "margin_bits": 2.0453972547559918,
+          "absolute_lift_bits": 1.1855984293179311,
+          "absolute_mean_log2": -9.06115501103316
+        },
+        "references": [
+          {
+            "best": null
+          }
+        ],
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en1-null0-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en1-null0-repeat-archive.json",
+          "bytes": 121793,
+          "sha256": "f6c82427067f2e3e0d919e285768979e9049447b50efd2a73d3199ce6790edea"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1-b3-null0-repeat.json",
+          "bytes": 21124,
+          "sha256": "e0bda70320f35c61fcb8290ee95d2c0d39e806f52412257ff27801cee1e187de"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-null0-repeat-pool.json",
+          "bytes": 122178,
+          "sha256": "25f931e0beee02112b36c18f0d4562a846bfefd7c6984bd2c06afc34f61044db"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en1-null0-repeat-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:39.907249+00:00",
+            "end_utc": "2026-11-23T11:51:44.703380+00:00",
+            "awake_seconds": 4.796136541990563,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 541933568,
+            "returncode": 0,
+            "cpu_seconds": 4.494545,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en1-null0-repeat-archive-input.json",
+            "bytes": 45400,
+            "sha256": "4a5d4847f38926eb2f75777e6b2d52624f68a354f4f8ee46a7ccd11248099f04"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en1-null0-repeat-archive.json",
+            "bytes": 121793,
+            "sha256": "f6c82427067f2e3e0d919e285768979e9049447b50efd2a73d3199ce6790edea"
+          }
+        },
+        "stock_pool_size": 11119,
+        "one_row_pool_size": 11119,
+        "one_decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-en1-null0-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:56.540222+00:00",
+            "end_utc": "2026-11-23T13:02:00.838552+00:00",
+            "awake_seconds": 4.298350292025134,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 79986688,
+            "returncode": 0,
+            "cpu_seconds": 4.069173,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en1-null0-repeat-pair-input.json",
+            "bytes": 45427,
+            "sha256": "fc8d2cc6a5e37e5b757f33e61adeb267d94404add8d9278c5fdb6e0ec530d4e9"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en1-null0-repeat-pair.json",
+            "bytes": 362,
+            "sha256": "fe20570da708167c29d253ca3279d1147a8b2222e69e2bd979204af4727aaf1d"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.9764941249741241,
+          "cpu_seconds": 0.9279420000000003,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "stock_size": 11119
+        },
+        "metrics": {
+          "legal_readings": 11119,
+          "fivegram_score": -8.363018133995972,
+          "margin_bits": 2.0422945858122397,
+          "absolute_lift_bits": 0.20690928456708413,
+          "absolute_mean_log2": -9.678633536860799
+        },
+        "references": [
+          {
+            "best": null
+          }
+        ],
+        "decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en1-null1-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-en1-null1-repeat-archive.json",
+          "bytes": 1132,
+          "sha256": "83263c67826c2846fcdc02d22e51858b33b199207ad675dc4caceb345dfe8853"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1-b3-null1-repeat.json",
+          "bytes": 21124,
+          "sha256": "390b6faa2dfe0323834397bf21a94d111e623f037258db6b9ccdbddb66c19806"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-null1-repeat-pool.json",
+          "bytes": 2868,
+          "sha256": "590a61d1d06ef8205bb8cbd9ee16d19ac750386488d7fe362534db14d1c8db1a"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-en1-null1-repeat-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:41.894857+00:00",
+            "end_utc": "2026-11-23T11:51:45.688314+00:00",
+            "awake_seconds": 3.7934750830754638,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 537886720,
+            "returncode": 0,
+            "cpu_seconds": 3.513429,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-en1-null1-repeat-archive-input.json",
+            "bytes": 45400,
+            "sha256": "4109631101ea0f5cc559d6ba4fd1e0a72e6677da0e5cc7652c1512c6c6add6e6"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-en1-null1-repeat-archive.json",
+            "bytes": 1132,
+            "sha256": "83263c67826c2846fcdc02d22e51858b33b199207ad675dc4caceb345dfe8853"
+          }
+        },
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-en1-null1-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:01:57.144847+00:00",
+            "end_utc": "2026-11-23T13:02:01.695329+00:00",
+            "awake_seconds": 4.550496459007263,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75841536,
+            "returncode": 0,
+            "cpu_seconds": 4.102745,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-en1-null1-repeat-pair-input.json",
+            "bytes": 45427,
+            "sha256": "30ea6518d4ac92e64253d676ac5fd92a12c44e3a638f1c553d3a7decb5df7840"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-en1-null1-repeat-pair.json",
+            "bytes": 358,
+            "sha256": "9ff60a6aa819891649a490e77af28dda23cb101206d8bd17d0c3a619d5edc44e"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.9888262080494314,
+          "cpu_seconds": 0.9321329999999999,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "stock_size": 0
+        },
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [
+          {
+            "best": -8.363018133995972
+          }
+        ],
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi1-null0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi1-null0-archive.json",
+          "bytes": 121868,
+          "sha256": "6e9ac8244636dd2932b43f2e108c75576f5e6cbccb24e1521e3afe377188644b"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1-b2-null0.json",
+          "bytes": 21179,
+          "sha256": "c4ddaf682b91def8995a74db3453be2f4850ec789654e67dfea1a71dd7bbf825"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-null0-pool.json",
+          "bytes": 122238,
+          "sha256": "e28f69326b02a48520c15102a57278727489aac1c28a27bbc93abdae864865b1"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi1-null0-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:44.708680+00:00",
+            "end_utc": "2026-11-23T11:51:48.753574+00:00",
+            "awake_seconds": 4.044920582906343,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 537985024,
+            "returncode": 0,
+            "cpu_seconds": 3.732569,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi1-null0-archive-input.json",
+            "bytes": 45467,
+            "sha256": "a3689d587e9813c709ade2cc41b71741a6d3b1c8410fea4256ecb32502415298"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi1-null0-archive.json",
+            "bytes": 121868,
+            "sha256": "6e9ac8244636dd2932b43f2e108c75576f5e6cbccb24e1521e3afe377188644b"
+          }
+        },
+        "stock_pool_size": 710,
+        "one_row_pool_size": 710,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi1-null0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:02:00.841849+00:00",
+            "end_utc": "2026-11-23T13:02:05.143686+00:00",
+            "awake_seconds": 4.301861041923985,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75694080,
+            "returncode": 0,
+            "cpu_seconds": 3.924513,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi1-null0-pair-input.json",
+            "bytes": 45494,
+            "sha256": "ff44bcc004f44519a5614e9b8dd459681c16721522940107011600a95c554ce0"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi1-null0-pair.json",
+            "bytes": 389,
+            "sha256": "518b93da2b32dc9137f1e31649dc42f3b3c2ec60c2e5d773c693f014676ca8bc"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.7255855000112206,
+          "cpu_seconds": 0.7076830000000003,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 710
+        },
+        "metrics": {
+          "legal_readings": 710,
+          "fivegram_score": -10.540244095571863,
+          "margin_bits": 0.9224059727661036,
+          "absolute_lift_bits": -0.5875277468380524,
+          "absolute_mean_log2": -11.668860834170468
+        },
+        "references": [
+          {
+            "best": -8.696471683001144
+          }
+        ],
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi1-null1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi1-null1-archive.json",
+          "bytes": 121903,
+          "sha256": "8b493f6f05182a18c4aee7a1176819eb82a35d6b1f6622456e5720f6442b3d66"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1-b2-null1.json",
+          "bytes": 21179,
+          "sha256": "347d4636a8aa74e47473c87e88069f68be2993c574a8950ada0490339f3696c1"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-null1-pool.json",
+          "bytes": 122276,
+          "sha256": "de9fda47a1dcdfa21f63b87c0747bc2ea937551e6bebbb65b3dd2c49b60ef1ea"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi1-null1-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:45.691470+00:00",
+            "end_utc": "2026-11-23T11:51:52.001577+00:00",
+            "awake_seconds": 6.310123125091195,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 549781504,
+            "returncode": 0,
+            "cpu_seconds": 6.015333,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi1-null1-archive-input.json",
+            "bytes": 45467,
+            "sha256": "cee5cee250f4ca822f18eaa851dfaf38f8a350ea299c40beb108fba97db1dd8d"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi1-null1-archive.json",
+            "bytes": 121903,
+            "sha256": "8b493f6f05182a18c4aee7a1176819eb82a35d6b1f6622456e5720f6442b3d66"
+          }
+        },
+        "stock_pool_size": 35687,
+        "one_row_pool_size": 35687,
+        "one_decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi1-null1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:02:01.698407+00:00",
+            "end_utc": "2026-11-23T13:02:05.992962+00:00",
+            "awake_seconds": 4.294606499955989,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 86966272,
+            "returncode": 0,
+            "cpu_seconds": 3.914179,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi1-null1-pair-input.json",
+            "bytes": 45494,
+            "sha256": "82b7f2d33e702664ba6b067d9844c07245ab9b1750754d8f44f93e2a5178c76d"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi1-null1-pair.json",
+            "bytes": 391,
+            "sha256": "b6a619d8df689c8e4c8cebbcb7503ec9c63916960a61366a404143db993bed99"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.7571330830687657,
+          "cpu_seconds": 0.7334460000000003,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 35687
+        },
+        "metrics": {
+          "legal_readings": 35687,
+          "fivegram_score": -8.696471683001144,
+          "margin_bits": 2.632480966093148,
+          "absolute_lift_bits": 0.2490250373380949,
+          "absolute_mean_log2": -10.333406251943428
+        },
+        "references": [
+          {
+            "best": -10.540244095571863
+          }
+        ],
+        "decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi1-null0-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi1-null0-repeat-archive.json",
+          "bytes": 121884,
+          "sha256": "985e7447766cb6797e1bd8affd933373294d7e33d5bc7e59081efd36387e76fc"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1-b2-null0-repeat.json",
+          "bytes": 21179,
+          "sha256": "5db30924084722a59d3bf7d941128b6f9f7fca19493f542c6c65d81be31b61f1"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-null0-repeat-pool.json",
+          "bytes": 122269,
+          "sha256": "ebbf539d19189e7d4ade18b810d917815e3769ef9d946185d060e4442689c75a"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi1-null0-repeat-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:48.759290+00:00",
+            "end_utc": "2026-11-23T11:51:53.052832+00:00",
+            "awake_seconds": 4.293557999888435,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 538886144,
+            "returncode": 0,
+            "cpu_seconds": 4.047867,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi1-null0-repeat-archive-input.json",
+            "bytes": 45467,
+            "sha256": "47f1f39b77518b61ba6b88b67d9571b276e02f7b71f1ea68a770a09c4c472762"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi1-null0-repeat-archive.json",
+            "bytes": 121884,
+            "sha256": "985e7447766cb6797e1bd8affd933373294d7e33d5bc7e59081efd36387e76fc"
+          }
+        },
+        "stock_pool_size": 5255,
+        "one_row_pool_size": 5255,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi1-null0-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:02:05.147090+00:00",
+            "end_utc": "2026-11-23T13:02:09.191691+00:00",
+            "awake_seconds": 4.0446244169725105,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 77021184,
+            "returncode": 0,
+            "cpu_seconds": 3.908848,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi1-null0-repeat-pair-input.json",
+            "bytes": 45494,
+            "sha256": "9d87468fc6d26197fad29d5c24771eab24c385260ce8e1d8f6b4c720c5e26ff0"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi1-null0-repeat-pair.json",
+            "bytes": 390,
+            "sha256": "3077bb07086dc08931c5717ee883defbf1c5d15415b6f30a42e864bf66b8d72a"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.7364860830130056,
+          "cpu_seconds": 0.7185999999999999,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 5255
+        },
+        "metrics": {
+          "legal_readings": 5255,
+          "fivegram_score": -9.174659050581377,
+          "margin_bits": 2.21078797069384,
+          "absolute_lift_bits": -0.6843632531766648,
+          "absolute_mean_log2": -10.597423676528331
+        },
+        "references": [
+          {
+            "best": -9.376672762416177
+          }
+        ],
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi1-null1-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-fi1-null1-repeat-archive.json",
+          "bytes": 121893,
+          "sha256": "fc8aa62235559d65b3a4a919baae80ce48ccd06793e2a89b21032f272a4a9652"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1-b2-null1-repeat.json",
+          "bytes": 21179,
+          "sha256": "650a3b359e9d9326f5d934c6bf025ba9d1354bfe4f3d37b40b0bb740fbec6761"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-null1-repeat-pool.json",
+          "bytes": 122279,
+          "sha256": "17fcf84444803ce370bd6fd72ef299b1711a9415a88dcb5d27b2aa4e00f60331"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-fi1-null1-repeat-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:52.008020+00:00",
+            "end_utc": "2026-11-23T11:51:58.587003+00:00",
+            "awake_seconds": 6.578994332929142,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 549830656,
+            "returncode": 0,
+            "cpu_seconds": 5.956802,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-fi1-null1-repeat-archive-input.json",
+            "bytes": 45467,
+            "sha256": "3b05fec528fc3cfac239bef8e2199e509e64bfda99204d0dfd54a9f56aa434d7"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-fi1-null1-repeat-archive.json",
+            "bytes": 121893,
+            "sha256": "fc8aa62235559d65b3a4a919baae80ce48ccd06793e2a89b21032f272a4a9652"
+          }
+        },
+        "stock_pool_size": 35482,
+        "one_row_pool_size": 35482,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "two_row_pool_size": null,
+        "repair": {
+          "run": {
+            "label": "regression-700-fi1-null1-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:02:05.996423+00:00",
+            "end_utc": "2026-11-23T13:02:10.302105+00:00",
+            "awake_seconds": 4.305721333017573,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 87080960,
+            "returncode": 0,
+            "cpu_seconds": 3.9264949999999996,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-700-fi1-null1-repeat-pair-input.json",
+            "bytes": 45494,
+            "sha256": "7db46f8f24738f4834fd5075ae6500048f6dedde4d2b49a8f9fb3830d5a5bf9c"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-700-fi1-null1-repeat-pair.json",
+            "bytes": 391,
+            "sha256": "8517357a8fd8a1dbdd9f5cdda75374b7f0ba007d4ed58e6bdccf5f3ccc8d12be"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.7497061250032857,
+          "cpu_seconds": 0.7355130000000001,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 35482
+        },
+        "metrics": {
+          "legal_readings": 35482,
+          "fivegram_score": -9.376672762416177,
+          "margin_bits": 2.2973706069230033,
+          "absolute_lift_bits": -0.2942521498250077,
+          "absolute_mean_log2": -10.819452858746008
+        },
+        "references": [
+          {
+            "best": -9.174659050581377
+          }
+        ],
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      }
+    },
+    "660": {
+      "fi0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-open660-fi0-archive.json",
+          "bytes": 122135,
+          "sha256": "4767f1570f04cb26a947c0270e472ac7726ff72b93e12cd5a1c71b52493f6131"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/open660-fi0.json",
+          "bytes": 21239,
+          "sha256": "002d180ddf73ac1ee819297382a4700a19b4ff225462f5c18ac9c46e409243fd"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/open660-fi0-crop-key.json",
+          "bytes": 14847,
+          "sha256": "05d8d755dc2e6f8c48db554bc7a1534dba3f73d85d8bfcab846fba45af7e435e"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/open660-fi0-pool.json",
+          "bytes": 122510,
+          "sha256": "a43302203ecbf89f68148bbad89043716b81445da4b85efedc8812ab40f8c51b"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-open660-fi0-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:53.057781+00:00",
+            "end_utc": "2026-11-23T11:51:57.613334+00:00",
+            "awake_seconds": 4.555593749973923,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 538198016,
+            "returncode": 0,
+            "cpu_seconds": 3.8838559999999998,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-open660-fi0-archive-input.json",
+            "bytes": 45654,
+            "sha256": "92882fe3ba0cddf281a0be0165c0036833d92d29d9f47d7531d7f103e5b62e76"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-open660-fi0-archive.json",
+            "bytes": 122135,
+            "sha256": "4767f1570f04cb26a947c0270e472ac7726ff72b93e12cd5a1c71b52493f6131"
+          }
+        },
+        "stock_pool_size": 554,
+        "one_row_pool_size": 554,
+        "one_decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "accepted": false
+        },
+        "membership": {
+          "path": "generated/poolstream660_1690/outputs/reg-open660-fi0-pair.pool",
+          "bytes": 177233,
+          "sha256": "e35ea58493f427169bfc940126f5542aa881feda5579b5d6f608e914a0117dfd"
+        },
+        "two_row_pool_size": 1251,
+        "repair": {
+          "run": {
+            "label": "regression-660-fi0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T13:02:09.195688+00:00",
+            "end_utc": "2026-11-23T13:02:33.660087+00:00",
+            "awake_seconds": 24.464342249906622,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 538804224,
+            "returncode": 0,
+            "cpu_seconds": 24.081173,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-660-fi0-pair-input.json",
+            "bytes": 45681,
+            "sha256": "118db9a6a7b02a3247582538e04986772a6706483a14a7ad9d45984e24dc8052"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-660-fi0-pair.json",
+            "bytes": 120828,
+            "sha256": "dea14af8417b698b011e778862678d2a4990d68db7145d9f053444861dd080f9"
+          },
+          "status": "COMPLETE",
+          "elapsed_seconds": 21.13761350000277,
+          "cpu_seconds": 20.865955,
+          "ranked": [
+            5,
+            1
+          ],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            16,
+            22,
+            23,
+            25
+          ],
+          "stock_size": 554,
+          "domain": {
+            "status": "COMPLETE",
+            "calls": 25264,
+            "invalid_models": 24012,
+            "legal_projections": 1251,
+            "seconds": 19.322937791934237
+          },
+          "bound_search": {
+            "status": "COMPLETE",
+            "seconds": 0.024013750022277236,
+            "nodes": 2502,
+            "arc_branches": 0,
+            "rejected_emissions": 0,
+            "leaves": 3,
+            "score_prunes": 1248,
+            "mask_prunes": 0,
+            "explicit_keys": 1251,
+            "has_reference": 1,
+            "invalid_mask": 0
+          },
+          "top": [
+            {
+              "score": -3.053179074018397,
+              "sha256": "f54a0044aceee7b0cd08649671396963d18278d95f0dd417465350f435930ff7"
+            },
+            {
+              "score": -9.19644480286093,
+              "sha256": "e5955caa8e83c880d6705a352f3f4ab925ec68f2f168e571a2d54cd78cd1d29b"
+            }
+          ]
+        },
+        "metrics": {
+          "legal_readings": null,
+          "fivegram_score": -3.053179074018397,
+          "margin_bits": null,
+          "absolute_lift_bits": 3.0498745565305967,
+          "absolute_mean_log2": -4.133564307668215,
+          "cardinality_class": 2
+        },
+        "references": [],
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/topkpair660_1693/keys/regression-660-fi0-selection.json",
+            "bytes": 18165,
+            "sha256": "735ae969a9fef62d85aea5218f31a73da524a46586a6e9b51cdbac780975d318"
+          },
+          "reading_sha256": "f54a0044aceee7b0cd08649671396963d18278d95f0dd417465350f435930ff7"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "en1": {
+        "status": "TWO_TIME_CAP",
+        "raw": {
+          "path": "generated/poolstream660_1690/outputs/reg-open660-en1-archive.json",
+          "bytes": 122094,
+          "sha256": "44144e9008db61cfb729c3c4896187b2927278a570d7997bbfa888c4fa85ad93"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/open660-en1.json",
+          "bytes": 21192,
+          "sha256": "b5db8cec7d24b96a74cfa6fd6bce79d5237c0c4139c552610af79c6e2f3b1c32"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/open660-en1-crop-key.json",
+          "bytes": 14819,
+          "sha256": "211f5f76ff24a30acbb9f7d9b9139527cf11e676be5a4ea5b882ed1bb719802c"
+        },
+        "archived_selection": null,
+        "archived_stock_raw": {
+          "path": "generated/smoothladder29_1685/outputs/open660-en1-pool.json",
+          "bytes": 122469,
+          "sha256": "8f5260a3630fb9c477967468afa5ed0bf9aec81897a5128a42d7909238130821"
+        },
+        "pool": {
+          "run": {
+            "label": "reg-open660-en1-archive",
+            "mode": "archive",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:51:57.619204+00:00",
+            "end_utc": "2026-11-23T11:52:02.698768+00:00",
+            "awake_seconds": 5.079572333954275,
+            "free_disk_bytes": 169574400000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 539279360,
+            "returncode": 0,
+            "cpu_seconds": 3.927844,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolstream660_1690/tmp/reg-open660-en1-archive-input.json",
+            "bytes": 45631,
+            "sha256": "3c4c81b82199a3100785d0b32a67bcec41d16f2d0c7c266a94529b094221addf"
+          },
+          "raw": {
+            "path": "generated/poolstream660_1690/outputs/reg-open660-en1-archive.json",
+            "bytes": 122094,
+            "sha256": "44144e9008db61cfb729c3c4896187b2927278a570d7997bbfa888c4fa85ad93"
+          }
+        },
+        "stock_pool_size": 884,
+        "one_row_pool_size": 884,
+        "one_decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "regression-660-en1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T12:47:48.459445+00:00",
+            "end_utc": "2026-11-23T13:00:53.106146+00:00",
+            "awake_seconds": 784.643373082974,
+            "free_disk_bytes": 169164800000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 539623424,
+            "returncode": 0,
+            "cpu_seconds": 759.5839930000001,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/topkpair660_1693/tmp/regression-660-en1-pair-input.json",
+            "bytes": 45658,
+            "sha256": "2f8c2f8e6c8f63e4a2bfe066c3f1656b36d621895bcde910fafee07c6b7c743a"
+          },
+          "raw": {
+            "path": "generated/topkpair660_1693/outputs/regression-660-en1-pair.json",
+            "bytes": 1178,
+            "sha256": "a99fc9acd5798cc3079b0e2f32085fddfba1f215253d2f636eff6b4556b66348"
+          },
+          "status": "TIME_CAP",
+          "elapsed_seconds": 781.317103917012,
+          "cpu_seconds": 756.5150699999999,
+          "ranked": [
+            25,
+            21
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            21,
+            23,
+            25
+          ],
+          "stock_size": 884,
+          "domain": {
+            "calls": 1,
+            "factored": true,
+            "active_rows": null
+          },
+          "variable_mask": {
+            "status": "COMPLETE",
+            "seconds": 501.35405833402183,
+            "nodes": 1666099268,
+            "arc_branches": 1666096930,
+            "rejected_emissions": 128281058,
+            "leaves": 1713,
+            "score_prunes": 0,
+            "mask_prunes": 146510293,
+            "explicit_keys": 0,
+            "has_reference": 1,
+            "invalid_mask": 0
+          },
+          "bound_search": {
+            "status": "TIME_CAP",
+            "seconds": 278.48781004094053,
+            "nodes": 424136704,
+            "arc_branches": 401304312,
+            "rejected_emissions": 34174960,
+            "leaves": 1,
+            "score_prunes": 25995551,
+            "mask_prunes": 0,
+            "explicit_keys": 0,
+            "has_reference": 1,
+            "invalid_mask": 0
+          }
+        },
+        "exact": false,
+        "correct": null,
+        "full_replays": 0
+      }
+    }
+  }
+}
