@@ -1,0 +1,309 @@
+{
+  "status": "PASS",
+  "protocol": {
+    "path": "results/calib840_1670_20261123/PROTOCOL.json",
+    "bytes": 63857,
+    "sha256": "2f306a020d66bd220c08dfaa8f10bdbd69aaa38ca7728276b5b1e522010bbcd0"
+  },
+  "direct_pins": 26,
+  "prefix_pins": 87,
+  "models": [
+    {
+      "path": "results/poolselect_1648_20261123/model_en.ngram.gz",
+      "bytes": 216412,
+      "sha256": "e4319f26ebd023a51b1c77abbbb5fff6f5ae5eef599a566544ba52d46c6a8598"
+    },
+    {
+      "path": "results/poolselect_1648_20261123/model_fi.ngram.gz",
+      "bytes": 154770,
+      "sha256": "0f7a1fe5a942459614510e5783b9210b8063adf61f4cc12270a3518fb8f8acde"
+    }
+  ],
+  "toy": {
+    "prefix": {
+      "messages": 9,
+      "letters": 840,
+      "readable_boundaries": 0
+    },
+    "full_bodies": 9,
+    "full_letters": 1027
+  },
+  "free_disk_bytes": 173260800000,
+  "replay": {
+    "trial-fi0": {
+      "results": {
+        "query": {
+          "raw": {
+            "path": "generated/calib840_1670/tmp/trial-fi0-query-pool-output.json",
+            "bytes": 32869,
+            "sha256": "eafdf7286a372d600d07c43e7ef9325f0764c53fc42580bb4b26444794124bb8"
+          },
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 2.418477061730152,
+          "absolute_mean_log2": -4.034661523393557,
+          "recomputed": {
+            "score": -4.034661523393557,
+            "lift": 2.418477061730152,
+            "bodies": [
+              {
+                "body": 2,
+                "letters": 19,
+                "score": -4.034661523393557,
+                "shuffle_q95": -6.453138585123709,
+                "lift": 2.418477061730152
+              }
+            ]
+          },
+          "correct": 1027
+        },
+        "null0": {
+          "raw": {
+            "path": "generated/calib840_1670/tmp/trial-fi0-null0-pool-output.json",
+            "bytes": 122245,
+            "sha256": "dd6761f18a7a4466c0dafc0bb52cfbb5b02b9b235d0efc0e042a49f2a5ddb8f1"
+          },
+          "legal_readings": 20751,
+          "fivegram_score": -5.184759466054966,
+          "margin_bits": 3.2333649438326413,
+          "absolute_lift_bits": 0.2045431094693715,
+          "absolute_mean_log2": -8.383412192963348,
+          "recomputed": {
+            "score": -8.383412192963348,
+            "lift": 0.2045431094693715,
+            "bodies": [
+              {
+                "body": 2,
+                "letters": 19,
+                "score": -8.383412192963348,
+                "shuffle_q95": -8.58795530243272,
+                "lift": 0.2045431094693715
+              }
+            ]
+          }
+        },
+        "null1": {
+          "raw": {
+            "path": "generated/calib840_1670/tmp/trial-fi0-null1-pool-output.json",
+            "bytes": 2860,
+            "sha256": "3b7a0b780f393a85389237c67ca0d47c9b4b5b5db5897077d0d4b03b0cedf68c"
+          },
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        }
+      },
+      "receipt": {
+        "path": "results/calib840_1670_20261123/RUN_trial-fi0.json",
+        "bytes": 10355,
+        "sha256": "bb3d16c9f89acecab790484e94c65fbe497e040164568281e42adb963dbc5f13"
+      }
+    },
+    "trial-en1": {
+      "results": {
+        "query": {
+          "raw": {
+            "path": "generated/calib840_1670/tmp/trial-en1-query-pool-output.json",
+            "bytes": 122262,
+            "sha256": "77d1d2798f7d1937fc0ece1d41f37b01df9f74fa371eba0291974fe95fe725f8"
+          },
+          "legal_readings": 51242,
+          "fivegram_score": -2.5057662247550474,
+          "margin_bits": 6.292806587067439,
+          "absolute_lift_bits": 5.331923083396459,
+          "absolute_mean_log2": -2.7137590089802965,
+          "recomputed": {
+            "score": -2.7137590089802965,
+            "lift": 5.331923083396459,
+            "bodies": [
+              {
+                "body": 5,
+                "letters": 25,
+                "score": -2.7137590089802965,
+                "shuffle_q95": -8.045682092376756,
+                "lift": 5.331923083396459
+              }
+            ]
+          },
+          "correct": 1026
+        },
+        "null0": {
+          "raw": {
+            "path": "generated/calib840_1670/tmp/trial-en1-null0-pool-output.json",
+            "bytes": 122282,
+            "sha256": "7319c8f486e93951e422341db6b22595abb33d5241b0f733b09a6ef25f74c136"
+          },
+          "legal_readings": 35582,
+          "fivegram_score": -6.2342115756279295,
+          "margin_bits": 4.4378207625728905,
+          "absolute_lift_bits": -0.02434911370514037,
+          "absolute_mean_log2": -9.553335337286486,
+          "recomputed": {
+            "score": -9.553335337286486,
+            "lift": -0.02434911370514037,
+            "bodies": [
+              {
+                "body": 5,
+                "letters": 25,
+                "score": -9.553335337286486,
+                "shuffle_q95": -9.528986223581345,
+                "lift": -0.02434911370514037
+              }
+            ]
+          }
+        },
+        "null1": {
+          "raw": {
+            "path": "generated/calib840_1670/tmp/trial-en1-null1-pool-output.json",
+            "bytes": 2860,
+            "sha256": "e330affbe66103815ee2a8a77ae9f92c8b95fcad76c6f001281abee04f843e50"
+          },
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        }
+      },
+      "receipt": {
+        "path": "results/calib840_1670_20261123/RUN_trial-en1.json",
+        "bytes": 10664,
+        "sha256": "7b0052630e76ee011d1a55839b2cd57b9b2d75a3bf9e19050c37e0d4500092f8"
+      }
+    },
+    "trial-fi1": {
+      "results": {
+        "query": {
+          "raw": {
+            "path": "generated/calib840_1670/tmp/trial-fi1-query-pool-output.json",
+            "bytes": 32878,
+            "sha256": "677465111be139861429a85311ba0af1ba01da2dd5e1c0321022fc7864fae5f3"
+          },
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 3.095630958048011,
+          "absolute_mean_log2": -3.7300817523908987,
+          "recomputed": {
+            "score": -3.7300817523908987,
+            "lift": 3.095630958048011,
+            "bodies": [
+              {
+                "body": 2,
+                "letters": 19,
+                "score": -3.7300817523908987,
+                "shuffle_q95": -6.82571271043891,
+                "lift": 3.095630958048011
+              }
+            ]
+          },
+          "correct": 1027
+        },
+        "null0": {
+          "raw": {
+            "path": "generated/calib840_1670/tmp/trial-fi1-null0-pool-output.json",
+            "bytes": 2860,
+            "sha256": "0229488e868f948643b14bba4e7d1833be3041b112d559b2e2a1b9a62267b285"
+          },
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "null1": {
+          "raw": {
+            "path": "generated/calib840_1670/tmp/trial-fi1-null1-pool-output.json",
+            "bytes": 122299,
+            "sha256": "575274e5c4772fc30c32b56da22ef9b1f40995633d3a27c829b40e843e9c4e58"
+          },
+          "legal_readings": 62870,
+          "fivegram_score": -5.61330760551076,
+          "margin_bits": 3.8381628708229725,
+          "absolute_lift_bits": 0.7310116568906153,
+          "absolute_mean_log2": -8.436872731362522,
+          "recomputed": {
+            "score": -8.436872731362522,
+            "lift": 0.7310116568906153,
+            "bodies": [
+              {
+                "body": 2,
+                "letters": 19,
+                "score": -8.436872731362522,
+                "shuffle_q95": -9.167884388253137,
+                "lift": 0.7310116568906153
+              }
+            ]
+          }
+        }
+      },
+      "receipt": {
+        "path": "results/calib840_1670_20261123/RUN_trial-fi1.json",
+        "bytes": 10169,
+        "sha256": "5a4fc05302836514d10658d4834d98719a695d65569f61a83feded5818550fc5"
+      }
+    },
+    "trial-en0": {
+      "results": {
+        "query": {
+          "raw": {
+            "path": "generated/sealed840_1669/tmp/pilot-trial-en0-query-pool-output.json",
+            "bytes": 122285,
+            "sha256": "714058ee398a255162d43c0d24435357b9f3295fc63ea2a69cc9b9c079934722"
+          },
+          "legal_readings": 14768,
+          "fivegram_score": -1.775451781180047,
+          "margin_bits": 3.2704180589602556,
+          "absolute_lift_bits": 5.957673373536277,
+          "absolute_mean_log2": -2.585712609198501,
+          "recomputed": {
+            "score": -2.585712609198501,
+            "lift": 5.957673373536277,
+            "bodies": [
+              {
+                "body": 3,
+                "letters": 21,
+                "score": -2.585712609198501,
+                "shuffle_q95": -8.543385982734778,
+                "lift": 5.957673373536277
+              }
+            ]
+          },
+          "correct": 1025
+        },
+        "null0": {
+          "raw": {
+            "path": "generated/sealed840_1669/tmp/pilot-trial-en0-null0-pool-output.json",
+            "bytes": 2874,
+            "sha256": "b1d8a278d2daa0dfd0483129c864fa7f1715224d24bda4f84fdd006345aae328"
+          },
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "null1": {
+          "raw": {
+            "path": "generated/sealed840_1669/tmp/pilot-trial-en0-null1-pool-output.json",
+            "bytes": 2874,
+            "sha256": "131963d28f67a009398aeb70dacbb7ff4145d3e9e9ba4653b141d23d819d3e15"
+          },
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        }
+      },
+      "receipt": {
+        "path": "results/sealed840_1669_20261123/PILOT_EN0.json",
+        "bytes": 11583,
+        "sha256": "bc7ad68e51c9d72a59884b5d842e4dde7f9d8124d25eb91951a7e6b24bbd6e6e"
+      }
+    }
+  }
+}
