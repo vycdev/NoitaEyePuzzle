@@ -1,0 +1,45 @@
+{
+  "utc": "2026-11-23T05:45:05.742295+00:00",
+  "elapsed_awake_seconds": 4165.449080417049,
+  "remaining_awake_seconds": 8434.55091958295,
+  "status": "COMPLETE",
+  "one_worker_at_a_time": true,
+  "dispatched": 5,
+  "reaped": 5,
+  "worker_awake_seconds": 3821.101671706885,
+  "worker_cpu_seconds": 3695.6439920000003,
+  "peak_worker_rss_bytes": 4662951936,
+  "final_free_disk_bytes": 174080000000,
+  "per_worker": {
+    "en_opened": {
+      "status": "C1_PICK",
+      "awake_seconds": 62.95080670795869,
+      "cpu_seconds": 57.406974999999996,
+      "peak_rss_bytes": 2209185792
+    },
+    "en_pilot": {
+      "status": "TIME_CAP",
+      "awake_seconds": 120.11808766599279,
+      "cpu_seconds": 111.65866399999999,
+      "peak_rss_bytes": 4167090176
+    },
+    "en_shuffle": {
+      "status": "UNSAT",
+      "awake_seconds": 933.4543301250087,
+      "cpu_seconds": 919.312321,
+      "peak_rss_bytes": 4662951936
+    },
+    "fi_prefix": {
+      "status": "TIME_CAP",
+      "awake_seconds": 2700.285212915973,
+      "cpu_seconds": 2603.621446,
+      "peak_rss_bytes": 3694706688
+    },
+    "tiny": {
+      "status": "PASS",
+      "awake_seconds": 4.293234291952103,
+      "cpu_seconds": 3.644586,
+      "peak_rss_bytes": 66125824
+    }
+  }
+}

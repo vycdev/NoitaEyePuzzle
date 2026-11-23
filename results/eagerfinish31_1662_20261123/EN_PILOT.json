@@ -1,0 +1,97 @@
+{
+  "utc": "2026-11-23T04:44:19.568846+00:00",
+  "elapsed_awake_seconds": 519.2911894170102,
+  "remaining_awake_seconds": 12080.70881058299,
+  "status": "PASS",
+  "result": {
+    "status": "TIME_CAP",
+    "seed_legal": false,
+    "first_seconds": null,
+    "endings_found": 0,
+    "exhausted": false,
+    "rule": "abstain",
+    "worker": {
+      "utc": "2026-11-23T04:44:19.565053+00:00",
+      "elapsed_awake_seconds": 519.2868301250273,
+      "remaining_awake_seconds": 12080.713169874973,
+      "status": "TIME_CAP",
+      "launched": true,
+      "reaped": true,
+      "exit": -9,
+      "script": "ef1662_ending.py",
+      "started_utc": "2026-11-23T04:42:19.442656+00:00",
+      "deadline_awake": 931972.735487416,
+      "awake_seconds": 120.11808766599279,
+      "cpu_seconds": 111.65866399999999,
+      "peak_rss_bytes": 4167090176,
+      "free_disk_bytes": 174489600000,
+      "argv": [
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/eagerfinish31_1662/outputs/en_pilot.json",
+        "931972.735487416",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/lengthstaged1649/inputs/W4-31-EN1649-floor-shuffle.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cube1654/outputs/en31_prefix.json",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/sf1593/assets",
+        "en",
+        "eager",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/eagerfinish31_1662/outputs/en_pilot_metrics.json"
+      ],
+      "output": {
+        "path": "generated/eagerfinish31_1662/outputs/en_pilot.json",
+        "bytes": 228,
+        "sha256": "c5582b58517acddee2b5b8a7408088933fa6f261af1fdc60e93a06e0ec71a9ec"
+      }
+    },
+    "metrics": {
+      "solve_calls": 54,
+      "deferred_returns": 54,
+      "model_returns": 0,
+      "unsat_returns": 0,
+      "refinements": 0,
+      "stock_initial_cnf": {
+        "variables": 271623,
+        "clauses": 7468810,
+        "literals": 21943377
+      },
+      "original_deferred_edges": 164,
+      "initial_cnf": {
+        "variables": 347952,
+        "clauses": 8888833,
+        "literals": 25987189
+      },
+      "initial_pending_edges": 0,
+      "build_awake_seconds": 40.19694270892069,
+      "search_awake_seconds": 76.72456787503324,
+      "sat": {
+        "restarts": 1204,
+        "conflicts": 13022,
+        "decisions": 79103,
+        "propagations": 47808449
+      },
+      "live_clauses": {
+        "irredundant": 8396498,
+        "redundant": 6820
+      },
+      "current_cnf": {
+        "variables": 347952,
+        "clauses": 8888833,
+        "literals": 25987189
+      },
+      "remaining_deferred_edges": 0,
+      "peak_rss_bytes": 4167090176,
+      "awake_seconds": 116.95552041602787
+    },
+    "crop_certificate": {
+      "path": "generated/cube1654/outputs/en31_prefix.json",
+      "bytes": 61361,
+      "sha256": "8f5b933eb6f72119f6631a2de9000227092bd4ec726c1e4178849cb84ea6e4ce"
+    },
+    "metrics_pin": {
+      "path": "generated/eagerfinish31_1662/outputs/en_pilot_metrics.json",
+      "bytes": 861,
+      "sha256": "efa11ccad23c6b3e27e4d79dc82a6a01610ac2ec13a82b55c3f02c097108136d"
+    },
+    "conflicts_per_search_awake_second": 169.72399272694318
+  },
+  "inference": "Formula size, observed conflicts and live clauses measure capacity and rate. They give no bound on the conflicts needed to settle within 1800 seconds.",
+  "scored_shuffle": false
+}

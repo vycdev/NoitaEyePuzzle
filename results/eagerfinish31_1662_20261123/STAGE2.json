@@ -1,0 +1,125 @@
+{
+  "utc": "2026-11-23T05:29:20.871678+00:00",
+  "elapsed_awake_seconds": 3220.581995125045,
+  "remaining_awake_seconds": 9379.418004874955,
+  "status": "TIME_CAP",
+  "prefix": {
+    "status": "RUNNING",
+    "root": {
+      "refuted": 1017,
+      "solved": 0,
+      "open": 7
+    },
+    "partition_depths": {
+      "0": {
+        "leaves": 1024,
+        "refuted": 1017,
+        "solved": 0,
+        "open": 0,
+        "resplit": 7,
+        "refuted_prefixes": 115
+      },
+      "1": {
+        "leaves": 7168,
+        "refuted": 7105,
+        "solved": 0,
+        "open": 0,
+        "resplit": 63,
+        "refuted_prefixes": 1980
+      },
+      "2": {
+        "leaves": 64512,
+        "refuted": 56571,
+        "solved": 0,
+        "open": 7941,
+        "resplit": 0,
+        "refuted_prefixes": 23848
+      }
+    },
+    "sat": {
+      "restarts": 38337,
+      "conflicts": 580248,
+      "decisions": 1845142,
+      "propagations": 4518721245
+    },
+    "levels": [
+      {
+        "round": 1,
+        "depth": 1,
+        "conflict_budget": 2048,
+        "tried": 63,
+        "refuted": 0,
+        "solved": 0,
+        "deferred": 63,
+        "conflicts": 129126,
+        "cpu_seconds": 331.22226099999983,
+        "awake_seconds": 354.2934723435901
+      },
+      {
+        "round": 2,
+        "depth": 2,
+        "conflict_budget": 8,
+        "tried": 29942,
+        "refuted": 15162,
+        "solved": 0,
+        "deferred": 14780,
+        "conflicts": 150644,
+        "cpu_seconds": 462.9185660000003,
+        "awake_seconds": 487.32784403744154
+      },
+      {
+        "round": 3,
+        "depth": 2,
+        "conflict_budget": 32,
+        "tried": 14053,
+        "refuted": 6839,
+        "solved": 0,
+        "deferred": 7214,
+        "conflicts": 298974,
+        "cpu_seconds": 591.0952310000114,
+        "awake_seconds": 601.3422232297016
+      }
+    ],
+    "elapsed_seconds": 2695.4770977080334,
+    "verified_at_awake": null,
+    "phases": {
+      "build": {
+        "awake_seconds": 35.21130687498953,
+        "cpu_seconds": 32.876020000000004
+      }
+    }
+  },
+  "prefix_worker": {
+    "utc": "2026-11-23T05:29:20.222756+00:00",
+    "elapsed_awake_seconds": 3219.9302105000243,
+    "remaining_awake_seconds": 9380.069789499976,
+    "status": "TIME_CAP",
+    "launched": true,
+    "reaped": true,
+    "exit": -9,
+    "script": "ef1662_prefix.py",
+    "started_utc": "2026-11-23T04:44:19.573951+00:00",
+    "deadline_awake": 934672.874973208,
+    "awake_seconds": 2700.285212915973,
+    "cpu_seconds": 2603.621446,
+    "peak_rss_bytes": 3694706688,
+    "free_disk_bytes": 174489600000,
+    "argv": [
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/eagerfinish31_1662/outputs/fi_prefix.json",
+      "934672.874973208",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cube1654/inputs/W4-31-FI1654-floor-prefix.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/cuberesume31_1657/outputs/fi_prefix.json"
+    ],
+    "output": {
+      "path": "generated/eagerfinish31_1662/outputs/fi_prefix.json",
+      "bytes": 19030918,
+      "sha256": "93897d7afbeedbb6f2ff8adc94ea4cc291f0a423829d7f7ba95adb5efbaf2c2a"
+    }
+  },
+  "ending": null,
+  "search_awake_seconds": 2700.285212915973,
+  "stage_awake_seconds": 2701.287264249986,
+  "cap_awake_seconds": 2700,
+  "grade": null,
+  "answer_opened": false
+}

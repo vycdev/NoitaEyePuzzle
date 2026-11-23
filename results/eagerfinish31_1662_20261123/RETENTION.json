@@ -1,0 +1,89 @@
+{
+  "utc": "2026-11-23T05:45:05.819385+00:00",
+  "elapsed_awake_seconds": 4165.52609833295,
+  "remaining_awake_seconds": 8434.47390166705,
+  "status": "RECORDED",
+  "ignored_outputs": [
+    {
+      "path": "generated/eagerfinish31_1662/outputs/en_opened.json",
+      "bytes": 46405,
+      "sha256": "e9f9802f4fb9787af0982fbfd1f7a35a0c99c3c5e76fcb810e99dd3c916afb6a"
+    },
+    {
+      "path": "generated/eagerfinish31_1662/outputs/en_opened_metrics.json",
+      "bytes": 853,
+      "sha256": "bceee152bc9d6aaef95a4fba496436a9d56c2bc8bed63b846719a5a842e990ea"
+    },
+    {
+      "path": "generated/eagerfinish31_1662/outputs/en_pilot.json",
+      "bytes": 228,
+      "sha256": "c5582b58517acddee2b5b8a7408088933fa6f261af1fdc60e93a06e0ec71a9ec"
+    },
+    {
+      "path": "generated/eagerfinish31_1662/outputs/en_pilot_metrics.json",
+      "bytes": 861,
+      "sha256": "efa11ccad23c6b3e27e4d79dc82a6a01610ac2ec13a82b55c3f02c097108136d"
+    },
+    {
+      "path": "generated/eagerfinish31_1662/outputs/en_shuffle.json",
+      "bytes": 224,
+      "sha256": "d514c832106100c0258595c3532e8ee211b86a1119d4e26007bdb2eb91382dd6"
+    },
+    {
+      "path": "generated/eagerfinish31_1662/outputs/en_shuffle_metrics.json",
+      "bytes": 871,
+      "sha256": "1128ffd284f394960ecf4783d84c9b85d497de0ba90217c849c4939ebe699392"
+    },
+    {
+      "path": "generated/eagerfinish31_1662/outputs/fi_prefix.json",
+      "bytes": 19030918,
+      "sha256": "93897d7afbeedbb6f2ff8adc94ea4cc291f0a423829d7f7ba95adb5efbaf2c2a"
+    },
+    {
+      "path": "generated/eagerfinish31_1662/outputs/tiny.json",
+      "bytes": 6790,
+      "sha256": "9811b4bb5c5552c9634020b068acc784d2b2528fd01fb8a518c29cc29fe44a56"
+    },
+    {
+      "path": "generated/eagerfinish31_1662/outputs/tiny_witnesses.json",
+      "bytes": 105000,
+      "sha256": "84bb7d509a9df39d34c778d9ea2c0dd2a8e4c64b7a3bf58608ac588cd3190fed"
+    }
+  ],
+  "ignored_output_bytes": 19192150,
+  "large_scratch_removed": [],
+  "finnish_frontier": {
+    "path": "generated/eagerfinish31_1662/outputs/fi_prefix.json",
+    "bytes": 19030918,
+    "sha256": "93897d7afbeedbb6f2ff8adc94ea4cc291f0a423829d7f7ba95adb5efbaf2c2a"
+  },
+  "finnish_answer_opened": false,
+  "tiny_witnesses": {
+    "path": "generated/eagerfinish31_1662/outputs/tiny_witnesses.json",
+    "bytes": 105000,
+    "sha256": "84bb7d509a9df39d34c778d9ea2c0dd2a8e4c64b7a3bf58608ac588cd3190fed"
+  },
+  "shuffle_receipts": [
+    {
+      "path": "results/eagerfinish31_1662_20261123/EN_SHUFFLE.json",
+      "bytes": 3176,
+      "sha256": "ae7e30d70390959dbc94aa3063dcc755a197fd9b4e2b5c8241864a2b02c07294"
+    },
+    {
+      "path": "results/eagerfinish31_1662_20261123/FI_SHUFFLE.json",
+      "bytes": 208,
+      "sha256": "392c0bf0c588bf9d9a9894d37925e1ff0877458c9e3e5758ea5b7c859ae8e7b8"
+    },
+    {
+      "path": "results/eagerfinish31_1662_20261123/EN_CUBES.json",
+      "bytes": 218,
+      "sha256": "5539eb82712ea0cbca297a4bb2761a8789f6ccb55f5069aff4ee4390d7ad0d23"
+    }
+  ],
+  "protocol": {
+    "path": "results/eagerfinish31_1662_20261123/FREEZE.json",
+    "bytes": 27154,
+    "sha256": "b22aa804efd8194dc5a2d241de9acf3188dc2393002ff322d2158f7b5de837f1"
+  },
+  "regeneration": "Use ~/eyeloop/venv/bin/python -B scripts/ef1662_run.py in a fresh copy of these task output directories with a new START clock and the pinned inputs from FREEZE.json. RUN_*.json gives each worker argv. Use a fresh absolute CLOCK_UPTIME_RAW deadline when dispatching workers separately. Finite inputs are defined by ef1662_checks.py and cu1651_checks.py. Timing-driven split transitions can differ between runs."
+}
