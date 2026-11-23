@@ -1,3 +1,20 @@
+## Daily summary — November 23, 2026 UTC, step 1679
+
+The practice solver already links repeated sightings of a card to the moves between them.
+We counted 647 consecutive sightings of the same symbol in each of the two practice sets.
+The current solver already had 94 direct two-move sighting rules for English and 32 for Finnish.
+The precheck stopped the experiment, so no readable ending was recovered and the English answers stayed sealed.
+The next test can measure how far the current rules follow a card through a longer gap.
+
+## Step 1679 · SIGHTINGS37
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1679-SIGHTINGS37-PRECHECK | Check whether the frozen 37-card prefix search lacks same-glyph position channelling. Audit the call path and tally the clauses on two opened synthetic packets. | NOTHING for a missing channel. The frozen formula emitted 94 English and 32 FI0 direct two-move clauses plus 422,065 and 424,121 nearby position clauses. Stage 0 STOP. |
+| 1679-SIGHTINGS37-GATES | Compare a new sighting encoding on piece [0,1], then check opened and sealed practice cases if it advances. | SKIPPED by the existing-channel stop. Zero new clauses, zero search runs, and no actual-puzzle gate credit. |
+
+[Report](SIGHTINGS37_20261123.md) · [Tracked row](../results/sightings37_1679_20261123/TRACKED_ROW.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1674
 
 The experiment used short lists of card moves to rule out failed endings in a practice cipher.
