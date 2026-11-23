@@ -1,0 +1,241 @@
+{
+  "acceptance": "A legal full-deck key re-encrypts every one of the nine messages and independently decrypts all supplied letters. Seal before comparing the outcome with planted letters and names.",
+  "archived_freeze": {
+    "bytes": 19000,
+    "path": "results/wholetext57_1694_20261123/FREEZE.json",
+    "sha256": "f1c8fba6616dff909cbdf204256984278442a3d68bcf2e5bf14730a405601aa2"
+  },
+  "audit": {
+    "bytes": 11360,
+    "path": "results/rowrefute57_1697_20261123/AUDIT.json",
+    "sha256": "ddb95f984ec6dc28618073c978dd684a5400183dca1a6973beecc8f8eee768c6"
+  },
+  "awake_seconds": 644.07,
+  "budgets": {
+    "child_rss_limit_bytes": 5368709120,
+    "child_threads": 1,
+    "disk_floor_bytes": 6442450944,
+    "hard_awake_seconds": 12600,
+    "max_workers": 2,
+    "pilot_per_case_awake_seconds": 1200,
+    "stage2_search_awake_seconds": [
+      900,
+      3600,
+      1800
+    ],
+    "stage2_search_excludes_prepass_and_uses_pinned_1694_soft_tables": true,
+    "stage3_min_remaining_awake_seconds": 4500,
+    "stage3_search_awake_seconds": [
+      3600,
+      2400
+    ]
+  },
+  "cached_soft": {
+    "43-en-full": {
+      "original": {
+        "bytes": 400226,
+        "path": "generated/wholetext57_1694/run/43-en-full.soft.npz",
+        "sha256": "007591164dff894d84f1c361a9794a595cfc62017c0f79af05e7bbfa613d099b"
+      },
+      "staged": {
+        "bytes": 400226,
+        "path": "generated/rowrefute57_1697/inputs/43-en-full.soft.npz",
+        "sha256": "007591164dff894d84f1c361a9794a595cfc62017c0f79af05e7bbfa613d099b"
+      }
+    },
+    "57-fi-full": {
+      "original": {
+        "bytes": 702738,
+        "path": "generated/wholetext57_1694/run/57-fi-full.soft.npz",
+        "sha256": "28752fc502cedf702087f54db0e798d72a367472e1ea764003fdd2d23d33e563"
+      },
+      "staged": {
+        "bytes": 702738,
+        "path": "generated/rowrefute57_1697/inputs/57-fi-full.soft.npz",
+        "sha256": "28752fc502cedf702087f54db0e798d72a367472e1ea764003fdd2d23d33e563"
+      }
+    },
+    "57-fi-null": {
+      "original": {
+        "bytes": 702738,
+        "path": "generated/wholetext57_1694/run/57-fi-null.soft.npz",
+        "sha256": "a38d66f6ce59f595a0cad40b11affff92702fc07c37f404ce71b3a57e728ab84"
+      },
+      "staged": {
+        "bytes": 702738,
+        "path": "generated/rowrefute57_1697/inputs/57-fi-null.soft.npz",
+        "sha256": "a38d66f6ce59f595a0cad40b11affff92702fc07c37f404ce71b3a57e728ab84"
+      }
+    }
+  },
+  "code": [
+    {
+      "bytes": 6079,
+      "path": "scripts/rr1697_audit.py",
+      "sha256": "fba4e3961c0c144f7542f1ef08ea3a9302225b295a6b23ae78d070bcaeface59"
+    },
+    {
+      "bytes": 2474,
+      "path": "scripts/rr1697_filter.inc",
+      "sha256": "8c05cf2f1ceb8518881c657baab0bb2310cf7bcd7936b0975a9b84707803b20a"
+    },
+    {
+      "bytes": 2674,
+      "path": "scripts/rr1697_rank.py",
+      "sha256": "457f3d801b99209f9b2a8cc6c2e79ee9c06e674a76e122c66f0bc248360b19a6"
+    },
+    {
+      "bytes": 21934,
+      "path": "scripts/rr1697_run.py",
+      "sha256": "41fd8ffdeedfc64bbc35d3164565225a3d54818284e54af620cc391560d84c16"
+    },
+    {
+      "bytes": 2417,
+      "path": "scripts/rr1697_search.py",
+      "sha256": "2790f011084d9cc3df2c99f8a0b43a81a05fef00c00bba58746b52a58ccf10ea"
+    },
+    {
+      "bytes": 12799,
+      "path": "scripts/rr1697_windows.py",
+      "sha256": "2c8fd705947bccbbae84129a6ab8aefa9dc46044a8a011b6c95d16da8c97eb90"
+    },
+    {
+      "bytes": 8621,
+      "path": "scripts/rr1697_worker.py",
+      "sha256": "c2063f47390a5ad6ca044b04a75fbce302859eee823243057a01a4a6d8fffb8f"
+    }
+  ],
+  "commands": [
+    "python -B scripts/rr1697_run.py preflight",
+    "python -B scripts/rr1697_run.py build-checks",
+    "python -B scripts/rr1697_run.py freeze",
+    "python -B scripts/rr1697_run.py benchmark"
+  ],
+  "generated_native": {
+    "bytes": 7268,
+    "path": "generated/rowrefute57_1697/rr1697_filtered_rank.cpp",
+    "sha256": "131e3ea149e7d823ebee38f43ab9aa4f229772aa4650e28f66d78fb5475950c7"
+  },
+  "native": {
+    "bytes": 53328,
+    "path": "generated/rowrefute57_1697/refilter.dylib",
+    "sha256": "97e77c3baca55774e23289bb896437041c0079cf7899834cde9c5f4666558218"
+  },
+  "power_gate": "Both rows 3 and 20 must contain their planted move in the starting finite cut at level 128 or smaller. At most half of the variable rows may be released.",
+  "release": {
+    "conflicts": 320,
+    "decisions": 12000,
+    "description": "Freeze each companion row at its post-refutation top two without pins. Test successive target levels via disjunctions. Widen only on UNSAT. Release never forbids a move. Drop the initial pin on a released row.",
+    "levels": [
+      2,
+      8,
+      32,
+      128,
+      null
+    ],
+    "row_awake_seconds": 21,
+    "shard_awake_seconds": 325
+  },
+  "remaining_seconds": 11955.93,
+  "sound": {
+    "batches": 2,
+    "candidates_per_batch": 96,
+    "conflicts": 24,
+    "decisions": 1500,
+    "description": "Full legal menus for all other observed rows. Direct fixed-neighbour arc proofs and limited exact SAT. A failed assumption core bans any legal row containing the core. UNKNOWN stays. Re-rank all legal survivors in original order to replenish the cut.",
+    "max_single_arc_probes": 24,
+    "row_awake_seconds": 37,
+    "shard_awake_seconds": 550
+  },
+  "stage2_gate": "Require the 43 English regression first. Finnish certification with a silent or unresolved suffix shuffle qualifies. A shuffle certificate fails Stage 2.",
+  "status": "FROZEN",
+  "units": {
+    "43-en-full": {
+      "answer": {
+        "bytes": 22022,
+        "path": "generated/rowrefute57_1697/evaluator/43-en-full.json",
+        "sha256": "2c9d4813c76094b430b71d4e89b680910ad0e107c3137cb90a41694d9c6a0c0d"
+      },
+      "packet": {
+        "bytes": 21161,
+        "path": "generated/rowrefute57_1697/inputs/43-en-full.json",
+        "sha256": "cb867e4cbde2fd373025d0753aed4548c377c2f18982de7a2278b029accbbec7"
+      },
+      "root": {
+        "bytes": 555799,
+        "path": "generated/rowrefute57_1697/inputs/43-en-full.root.json",
+        "sha256": "a23ad8c5ad926a6d545938e89fa01f3ab912d8674eb5bad64d2b86bb084de337"
+      }
+    },
+    "57-en-full": {
+      "answer": {
+        "bytes": 25909,
+        "path": "generated/rowrefute57_1697/evaluator/57-en-full.json",
+        "sha256": "b12c1897791d705557dac50cc0c9e88d8de55400c50aa3fb43b84826abdff7b9"
+      },
+      "packet": {
+        "bytes": 21390,
+        "path": "generated/rowrefute57_1697/inputs/57-en-full.json",
+        "sha256": "303ca5122486e92400e751fe089d5f7d0887bed23ccb5411d1e1866e968464f7"
+      },
+      "root": {
+        "bytes": 1004124,
+        "path": "generated/rowrefute57_1697/inputs/57-en-full.root.json",
+        "sha256": "50984ea5f696fd00883d2f483d9ef291760f05f4815b3789e80e14b68426b76e"
+      }
+    },
+    "57-fi-full": {
+      "answer": {
+        "bytes": 25937,
+        "path": "generated/rowrefute57_1697/evaluator/57-fi-full.json",
+        "sha256": "4c55e4c264e223f662fbc862232f11ccd1a617947dd0eeba04e6298b7fa9225d"
+      },
+      "packet": {
+        "bytes": 21401,
+        "path": "generated/rowrefute57_1697/inputs/57-fi-full.json",
+        "sha256": "cb3ab8f96ec6d465d95b530416b798cc9d40c8e953e7a8c8d964ca2d2728566a"
+      },
+      "root": {
+        "bytes": 999158,
+        "path": "generated/rowrefute57_1697/inputs/57-fi-full.root.json",
+        "sha256": "78cfcae55ae22863bbd6d4ab0536514f25d1fd616eb0766d200182ad66ff5120"
+      }
+    },
+    "57-fi-null": {
+      "packet": {
+        "bytes": 21709,
+        "path": "generated/rowrefute57_1697/inputs/57-fi-null.json",
+        "sha256": "971261f3b646b45a68b41d93142000a17cfc7a33ae0b9ac48277029df7ff6f5a"
+      },
+      "root": {
+        "bytes": 863228,
+        "path": "generated/rowrefute57_1697/inputs/57-fi-null.root.json",
+        "sha256": "0fc55293df7025df7c12b1ffb0d8c36c266be9b75e721834c192bc0ba8158043"
+      }
+    },
+    "83-fi-full": {
+      "answer": {
+        "bytes": 33179,
+        "path": "generated/rowrefute57_1697/evaluator/83-fi-full.json",
+        "sha256": "efad7f651492c0e11cca0acc1832f43a92ed59b758e7f371f3d3d6af6043e0a8"
+      },
+      "packet": {
+        "bytes": 21774,
+        "path": "generated/rowrefute57_1697/inputs/83-fi-full.json",
+        "sha256": "f8859ecf9cede69c9618fe01fc5e419146f0f4c880ed079b1dca44343b74703a"
+      },
+      "root": {
+        "bytes": 2005407,
+        "path": "generated/rowrefute57_1697/inputs/83-fi-full.root.json",
+        "sha256": "949f4d499a46679597af3b3b406a7d7f9e0247070eca98635f90afb282063480"
+      }
+    }
+  },
+  "utc": "2026-11-23T15:46:14.073+00:00",
+  "windows": {
+    "maximum_per_row": 8,
+    "preceding": 5,
+    "scope": "Supplied-letter sightings with a following known emission. Rank by repeated glyphs spanning the sighting, prefer early and diverse windows. Use a shared reset only at offset zero. Other starts are arbitrary permutations.",
+    "width": 16
+  }
+}
