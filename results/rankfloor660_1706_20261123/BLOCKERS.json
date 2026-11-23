@@ -1,0 +1,93 @@
+{
+  "stage": "Stage 2 archived English 660",
+  "status": "STOP",
+  "utc": "2026-11-23T19:49:46.734207+00:00",
+  "elapsed_awake_seconds": 2922.7304075830616,
+  "remaining_awake_seconds": 9677.269132082933,
+  "passed": false,
+  "case": "660/en1",
+  "supplied_letters": 660,
+  "job": {
+    "label": "stage2-660-en1",
+    "mode": "archived",
+    "status": "EXIT",
+    "start_utc": "2026-11-23T19:19:48.612849+00:00",
+    "end_utc": "2026-11-23T19:49:46.731180+00:00",
+    "awake_seconds": 1798.115187791991,
+    "free_disk_bytes": 165068800000,
+    "cap_seconds": 1800,
+    "effective_cap_seconds": 1799.95096220891,
+    "peak_rss_bytes": 539738112,
+    "returncode": 0,
+    "cpu_seconds": 1756.9998910000002,
+    "launched": true,
+    "reaped": true
+  },
+  "solver_status": "TIME_CAP",
+  "ranking_certified": false,
+  "decision": "unresolved",
+  "certified_silent": false,
+  "top": null,
+  "score_mask": null,
+  "raw": {
+    "path": "generated/rankfloor660_1706/outputs/stage2-660-en1.json",
+    "bytes": 1773,
+    "sha256": "ad4961bdd95b0199a4d60a38e43ca93ca3111e793210e199a0141949d32246b3"
+  },
+  "floor_proof": {
+    "floor_bits": -5.45718828602887,
+    "body_bounds": [
+      {
+        "body": 1,
+        "letters": 35,
+        "upper_bits": -0.053158948343056574
+      },
+      {
+        "body": 2,
+        "letters": 36,
+        "upper_bits": -0.014092660114092133
+      },
+      {
+        "body": 8,
+        "letters": 43,
+        "upper_bits": -0.016690792603849064
+      }
+    ],
+    "stock_max_bits": -8.608727262965832,
+    "upper_bits": -0.053158948343056574
+  },
+  "search": {
+    "status": "TIME_CAP",
+    "seconds": 1793.4596503330395,
+    "nodes": 1523249152,
+    "arc_branches": 1360404689,
+    "rejected_emissions": 396892657,
+    "leaves": 1771,
+    "rank_prunes": 359096057,
+    "obligation_prunes": 359092578,
+    "explicit_keys": 0,
+    "has_reference": 1,
+    "invalid_path": 0,
+    "retained_readings": 44,
+    "floor_prunes": 31987440,
+    "floor_possible": 1,
+    "fringe_cap": 0,
+    "full_gram_incumbent_bits": [
+      -2.314953043802669,
+      -2.603469745709389
+    ],
+    "full_gram_open_upper_bits": -1.581277764395472,
+    "full_gram_root_upper_bits": -1.516788150018281,
+    "floor_root_upper_bits": -0.053158948343056484,
+    "maximum_discarded_body_upper_bits": -5.4571882903539
+  },
+  "domain": {
+    "calls": 1,
+    "factored": true,
+    "active_rows": null
+  },
+  "elapsed_seconds": 1794.951646459056,
+  "exact": false,
+  "correct": null,
+  "full_replays": 0
+}
