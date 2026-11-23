@@ -35,15 +35,20 @@ to `sr1652_develop.py` reruns its exact request and preserves the
 first-pass receipt before evaluating the completed pilot.
 
 Run the following sequence only after the development power check
-passes. The input and solver phases verify the committed freeze.
-The trial source editions and test seeds are fixed in that freeze.
-The solver uses packet-only inputs and records all decisions and their
-hash before the grading phase reads the answers.
+passes. The trial editions and seeds are fixed in the committed freeze.
+If recreating the original interruption, run `sr1652_trial.py inputs`
+after the freeze commit. The headerless public editions require the
+catalog header recovery recorded in `SOURCE_METADATA_RECOVERY.json`.
+The recovery verifies the raw editions and adds metadata to temporary
+parser copies ahead of the body delimiters. The solver uses packet-only
+inputs and seals the decisions before the grader reads the answers.
 
 ```sh
 python -B scripts/sr1652_trial.py freeze
 python -B scripts/sr1652_close.py freeze
-python -B scripts/sr1652_trial.py inputs
+python -B scripts/sr1652_source_retry.py prepare
+python -B scripts/sr1652_close.py source
+python -B scripts/sr1652_source_retry.py retry
 python -B scripts/sr1652_trial.py solve
 python -B scripts/sr1652_trial.py grade
 python -B scripts/sr1652_close.py receipts

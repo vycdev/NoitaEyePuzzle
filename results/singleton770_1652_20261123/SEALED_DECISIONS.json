@@ -1,0 +1,2748 @@
+{
+  "utc": "2026-11-23T02:51:41.313307+00:00",
+  "status": "COMPLETE",
+  "freeze": {
+    "path": "results/singleton770_1652_20261123/FREEZE.json",
+    "bytes": 11103,
+    "sha256": "ea962fafc4ecf8b8d3151698f09026a6beb1611383f68070543580de59ef5f9f"
+  },
+  "input_seal": {
+    "path": "results/singleton770_1652_20261123/INPUT_SEAL.json",
+    "bytes": 643,
+    "sha256": "cf14e5cdb8de5f6c6d8dbda1f2221b9cd0de7c29e56cf5ced6090bb1d8ca24d6"
+  },
+  "outcomes": {
+    "trial-en0": {
+      "prefix": {
+        "solver_status": "TIME_CAP",
+        "first_verified_awake_seconds": null,
+        "independent_replay": null,
+        "cropped": {
+          "path": "generated/singleton770_1652/tmp/trial-en0-prefix-input.json",
+          "bytes": 15439,
+          "sha256": "658a65175ed7504c7ba4c7242a675ec9207c3b85e5ac813cbd38cb585adfd4a2"
+        },
+        "key": null,
+        "run": {
+          "label": "trial-en0-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T02:03:36.616084+00:00",
+          "free_disk_bytes": 135168000000,
+          "status": "TIME_CAP",
+          "exit": null,
+          "reaped": true,
+          "awake_seconds": 900.1816458330723,
+          "cpu_seconds": 878.024219
+        },
+        "cnf": {
+          "variables": 217909,
+          "clauses": 6602848,
+          "literals": 19411034
+        },
+        "sat": {
+          "restarts": 41309,
+          "conflicts": 421291,
+          "decisions": 1760186,
+          "propagations": 1583459502
+        }
+      },
+      "pools": null
+    },
+    "trial-fi0": {
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 109.54886045807507,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 770,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/singleton770_1652/tmp/trial-fi0-prefix-input.json",
+          "bytes": 15429,
+          "sha256": "619564b889a5e50c2fda6b7ef40a08386d8f3b811ee65652149bfe0f4253c3b6"
+        },
+        "key": {
+          "path": "generated/singleton770_1652/keys/trial-fi0-recovered-prefix.json",
+          "bytes": 15672,
+          "sha256": "2001452f50cf538e781b551a417ece9f5ad2346e1f9194e96090cdd2edc8b34a"
+        },
+        "run": {
+          "label": "trial-fi0-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T02:18:36.815026+00:00",
+          "free_disk_bytes": 135168000000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 109.93588229210582,
+          "cpu_seconds": 107.20666300000005
+        },
+        "cnf": {
+          "variables": 217903,
+          "clauses": 6598238,
+          "literals": 19401136
+        },
+        "sat": {
+          "restarts": 2549,
+          "conflicts": 21838,
+          "decisions": 154190,
+          "propagations": 78721468
+        }
+      },
+      "pools": {
+        "query": {
+          "status": "COMPLETE",
+          "independent_body_replays": 9,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-query-pool-output.hits",
+              "bytes": 292,
+              "sha256": "197539c2ed3ca413bede04b95f8f5678f164283ff6ef9c7d3d92eed16c4e3319"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-query-pool-output.counts",
+              "bytes": 281,
+              "sha256": "c6a46eacd33ce9baa64f2995450c19119f69df6fc048a6603353ce4067d0c344"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi0-query-pool-input.json",
+            "bytes": 45270,
+            "sha256": "21f88c49f5c9d4bf6dda3b3b3d0e4233de6f073b7b1eee0c45cd1b7f2d7758a5"
+          },
+          "run": {
+            "label": "trial-fi0-query-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:20:27.132958+00:00",
+            "free_disk_bytes": 135168000000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 7.547484250040725,
+            "cpu_seconds": 7.138484999999946
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": true,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 1107366,
+            "distinct_texts": 1
+          },
+          "stock": {
+            "candidates": 1,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": -3.705582419164114,
+            "eligible": {
+              "score": -3.705582419164114,
+              "lift": 2.9271124081729045,
+              "bodies": [
+                {
+                  "body": 9,
+                  "letters": 28,
+                  "score": -3.705582419164114,
+                  "shuffle_q95": -6.632694827337018,
+                  "lift": 2.9271124081729045
+                }
+              ]
+            }
+          },
+          "decision": {
+            "selected": {
+              "path": "generated/singleton770_1652/keys/trial-fi0-query-selection.json",
+              "bytes": 18150,
+              "sha256": "4226825a14323d2d4eb7e5eb6c0aa42b4e553b076fee55e3498e35f0ca1da926"
+            },
+            "reading_sha256": "2d327538b9577b16dccc023f2285d1d1ab94bbe6472e36e1314e9c15cc3e82c9",
+            "reason": "suffix score cleared both floors",
+            "branch": "absolute",
+            "references": [
+              "null0",
+              "null1"
+            ]
+          }
+        },
+        "null0": {
+          "status": "COMPLETE",
+          "independent_body_replays": 211770,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-null0-pool-output.hits",
+              "bytes": 7449586,
+              "sha256": "6fd9dface74dca402ab48775a3355df0f79a01a27605d8b4efbb4bf3565ba0fb"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-null0-pool-output.counts",
+              "bytes": 268,
+              "sha256": "da8cc2d4c6b4237302b830e4e9db8b0c88b784ddaeda088cd224bac3d0ac9c3b"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi0-null0-pool-input.json",
+            "bytes": 45270,
+            "sha256": "ac4df0427333329aae3bc3a4831288925d4cf61f4ce030fefe0299ea7cb17559"
+          },
+          "run": {
+            "label": "trial-fi0-null0-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:20:34.689454+00:00",
+            "free_disk_bytes": 135168000000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 10.278593332972378,
+            "cpu_seconds": 9.926897000000054
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 28025,
+            "distinct_texts": 23530
+          },
+          "stock": {
+            "candidates": 23530,
+            "variable_letters": 27,
+            "scored_letters": 27,
+            "best": -9.150178842523879,
+            "median": -13.616355761862675,
+            "q95": -11.84219647841642,
+            "lift": 2.692017635892542,
+            "lead": 0.1562586248554858,
+            "ties": 1
+          },
+          "stock_top_sha256": "081d976b240a6b07e4bb1607a7642f0bde23816873dec04cb3ed8d8cc94b2f4a",
+          "absolute": {
+            "best_score": -10.027482688625243,
+            "eligible": {
+              "score": -10.027482688625243,
+              "lift": 0.19133845193276144,
+              "bodies": [
+                {
+                  "body": 9,
+                  "letters": 28,
+                  "score": -10.027482688625243,
+                  "shuffle_q95": -10.218821140558005,
+                  "lift": 0.19133845193276144
+                }
+              ]
+            }
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "insufficient matched null evidence",
+            "branch": "1648",
+            "references": [
+              "null1"
+            ]
+          }
+        },
+        "null1": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-null1-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-null1-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi0-null1-pool-input.json",
+            "bytes": 45270,
+            "sha256": "ca06b877133dafef06bc56eb790913179cd83ece87911072ddc869a06cff17ab"
+          },
+          "run": {
+            "label": "trial-fi0-null1-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:20:44.978818+00:00",
+            "free_disk_bytes": 135168000000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 6.135623708018102,
+            "cpu_seconds": 5.911225999999942
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null0"
+            ]
+          }
+        }
+      },
+      "weak_body": 9,
+      "shuffles": {
+        "null0": {
+          "weak_body_one_based": 9,
+          "draw": 1,
+          "glyph_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              22,
+              2
+            ],
+            [
+              23,
+              3
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              26,
+              1
+            ],
+            [
+              27,
+              1
+            ]
+          ],
+          "changed": 26,
+          "crop_sha256": "921c17991486034b776147a43d6a19d9cad701ff324faa5ec10a0294e37530fa",
+          "seed": 1652402
+        },
+        "null1": {
+          "weak_body_one_based": 9,
+          "draw": 1,
+          "glyph_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              22,
+              2
+            ],
+            [
+              23,
+              3
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              26,
+              1
+            ],
+            [
+              27,
+              1
+            ]
+          ],
+          "changed": 27,
+          "crop_sha256": "921c17991486034b776147a43d6a19d9cad701ff324faa5ec10a0294e37530fa",
+          "seed": 1652403
+        }
+      },
+      "direct_suffix_scores": [
+        -2.146845001877787,
+        -3.4320561833827723,
+        -2.2985594410480115,
+        -2.0047353896761546,
+        -2.0408495422202986,
+        -2.264733229544043,
+        -2.895327497992962,
+        -1.5020061234329556,
+        -3.7055824191641134
+      ]
+    },
+    "trial-en1": {
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 247.79220204195008,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 770,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/singleton770_1652/tmp/trial-en1-prefix-input.json",
+          "bytes": 15444,
+          "sha256": "39a12fc5a5b491d4e8ecc33dae4f3c74ad48a8ba2448852bdf34e62880607535"
+        },
+        "key": {
+          "path": "generated/singleton770_1652/keys/trial-en1-recovered-prefix.json",
+          "bytes": 15682,
+          "sha256": "4cf9770f49f7cffd06d379c212553d4bbe0ec2ee4e0fc575fa9615491adfb50f"
+        },
+        "run": {
+          "label": "trial-en1-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T02:20:51.159600+00:00",
+          "free_disk_bytes": 135168000000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 248.31753524998203,
+          "cpu_seconds": 243.3981530000001
+        },
+        "cnf": {
+          "variables": 217716,
+          "clauses": 6593733,
+          "literals": 19387994
+        },
+        "sat": {
+          "restarts": 8708,
+          "conflicts": 78687,
+          "decisions": 361120,
+          "propagations": 300094630
+        }
+      },
+      "pools": {
+        "query": {
+          "status": "COMPLETE",
+          "independent_body_replays": 461178,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-query-pool-output.hits",
+              "bytes": 19980614,
+              "sha256": "9027c6aac09eb82b77866a385780ebe7577e80e6ced575aecce73ef2491b0d87"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-query-pool-output.counts",
+              "bytes": 265,
+              "sha256": "bbceeac48f2c614ab3a98cda3863e56e106dfc0666aeefff5300af663836a254"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-en1-query-pool-input.json",
+            "bytes": 45311,
+            "sha256": "e9ed0e7f17139945ea5c7ccd5122534525c414527ba0f056e101400e7fb418e6"
+          },
+          "run": {
+            "label": "trial-en1-query-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:24:59.903411+00:00",
+            "free_disk_bytes": 135168000000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 14.330576457898133,
+            "cpu_seconds": 13.93045600000005
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 140864,
+            "distinct_texts": 51242
+          },
+          "stock": {
+            "candidates": 51242,
+            "variable_letters": 17,
+            "scored_letters": 17,
+            "best": -2.5057662247550474,
+            "median": -11.135207050081608,
+            "q95": -8.798572811822487,
+            "lift": 6.292806587067439,
+            "lead": 0.08330153695015774,
+            "ties": 1
+          },
+          "stock_top_sha256": "03c44490949bac8fbf4ed90aa5471fe0f17c8130060013a7141b22da91ed5aa3",
+          "absolute": {
+            "best_score": -2.8235396377244215,
+            "eligible": {
+              "score": -2.8235396377244215,
+              "lift": 5.565141849233241,
+              "bodies": [
+                {
+                  "body": 5,
+                  "letters": 34,
+                  "score": -2.8235396377244215,
+                  "shuffle_q95": -8.388681486957662,
+                  "lift": 5.565141849233241
+                }
+              ]
+            }
+          },
+          "decision": {
+            "selected": {
+              "path": "generated/singleton770_1652/keys/trial-en1-query-selection.json",
+              "bytes": 18155,
+              "sha256": "198accd3b29bbd5aa7f0ffa4d2e02c73206d3baa3585a4f440ef1317cd03c53a"
+            },
+            "reading_sha256": "03c44490949bac8fbf4ed90aa5471fe0f17c8130060013a7141b22da91ed5aa3",
+            "reason": "suffix score cleared both floors",
+            "branch": "absolute",
+            "references": [
+              "null0",
+              "null1"
+            ]
+          }
+        },
+        "null0": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-null0-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-null0-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-en1-null0-pool-input.json",
+            "bytes": 45311,
+            "sha256": "1f7fa39fcddfa5711ba5ea271bf942285637facf5b40d1c6979c16aaa8d4e8df"
+          },
+          "run": {
+            "label": "trial-en1-null0-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:25:14.244200+00:00",
+            "free_disk_bytes": 135168000000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 5.748703208984807,
+            "cpu_seconds": 5.561912999999777
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null1"
+            ]
+          }
+        },
+        "null1": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-null1-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-null1-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-en1-null1-pool-input.json",
+            "bytes": 45311,
+            "sha256": "6fc46e84da52322ded30047a202af3e1d6f34bc3967c8dfc1bf6c0b11cb327ab"
+          },
+          "run": {
+            "label": "trial-en1-null1-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:25:20.005392+00:00",
+            "free_disk_bytes": 135168000000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 5.709173958050087,
+            "cpu_seconds": 5.434507000000167
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null0"
+            ]
+          }
+        }
+      },
+      "weak_body": 5,
+      "shuffles": {
+        "null0": {
+          "weak_body_one_based": 5,
+          "draw": 6,
+          "glyph_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              22,
+              2
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              27,
+              5
+            ],
+            [
+              28,
+              1
+            ]
+          ],
+          "changed": 31,
+          "crop_sha256": "eec27ed83bfca7db2d61631f1b9573fd5ff8fb086d1464aca3e9ded7c2382d03",
+          "seed": 1652404
+        },
+        "null1": {
+          "weak_body_one_based": 5,
+          "draw": 2,
+          "glyph_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              22,
+              2
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              27,
+              5
+            ],
+            [
+              28,
+              1
+            ]
+          ],
+          "changed": 30,
+          "crop_sha256": "eec27ed83bfca7db2d61631f1b9573fd5ff8fb086d1464aca3e9ded7c2382d03",
+          "seed": 1652405
+        }
+      },
+      "direct_suffix_scores": [
+        -3.621509765556914,
+        -2.1448436210371464,
+        -1.6645571972136606,
+        -2.1835666336888417,
+        null,
+        -2.5272395514700023,
+        -1.7224854814793464,
+        -2.1142492602226155,
+        -2.035918331839794
+      ]
+    },
+    "trial-fi1": {
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 105.15855404199101,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 770,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/singleton770_1652/tmp/trial-fi1-prefix-input.json",
+          "bytes": 15414,
+          "sha256": "7587d46b0164a0710402db1025bef2cc62ab67dba53d11c4c26bc02d5ad2e34b"
+        },
+        "key": {
+          "path": "generated/singleton770_1652/keys/trial-fi1-recovered-prefix.json",
+          "bytes": 15680,
+          "sha256": "5abe6120ebaaf4bb4502bef5b054b14c3474c61b23ce6ce240d013009bf15027"
+        },
+        "run": {
+          "label": "trial-fi1-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T02:25:25.777126+00:00",
+          "free_disk_bytes": 135168000000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 105.55256245902274,
+          "cpu_seconds": 104.10914199999979
+        },
+        "cnf": {
+          "variables": 217557,
+          "clauses": 6592802,
+          "literals": 19384915
+        },
+        "sat": {
+          "restarts": 1616,
+          "conflicts": 18508,
+          "decisions": 105201,
+          "propagations": 69508693
+        }
+      },
+      "pools": {
+        "query": {
+          "status": "COMPLETE",
+          "independent_body_replays": 127314,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-query-pool-output.hits",
+              "bytes": 4206421,
+              "sha256": "be03172e5ae1820c2994029d92064addbaebb46adc97c4a63997a67a762796b7"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-query-pool-output.counts",
+              "bytes": 284,
+              "sha256": "4c50aa6d84b5fa8e9ed53a34cee3d17c147e0fe7dbc18d5003ad2cc664cbf0c9"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi1-query-pool-input.json",
+            "bytes": 45255,
+            "sha256": "58c6e5b5c5d957b5da9cb40ca4dbb544dd4d8e204cfcb5118baf9e825e76c375"
+          },
+          "run": {
+            "label": "trial-fi1-query-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:27:11.736226+00:00",
+            "free_disk_bytes": 135168000000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 8.911459208000451,
+            "cpu_seconds": 8.647728000000143
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": true,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 981023,
+            "distinct_texts": 14146
+          },
+          "stock": {
+            "candidates": 14146,
+            "variable_letters": 15,
+            "scored_letters": 23,
+            "best": -2.7681168092868687,
+            "median": -10.329052611028494,
+            "q95": -8.993397051284205,
+            "lift": 6.2252802419973365,
+            "lead": 4.639573317760482,
+            "ties": 1
+          },
+          "stock_top_sha256": "74d70fed789227a33d0354c39c3377721bef85e7c7305c3bce21ebe728be4207",
+          "absolute": {
+            "best_score": -2.8628025669711104,
+            "eligible": {
+              "score": -2.8628025669711104,
+              "lift": 3.102691873768155,
+              "bodies": [
+                {
+                  "body": 4,
+                  "letters": 25,
+                  "score": -2.8628025669711104,
+                  "shuffle_q95": -5.965494440739265,
+                  "lift": 3.102691873768155
+                }
+              ]
+            }
+          },
+          "decision": {
+            "selected": {
+              "path": "generated/singleton770_1652/keys/trial-fi1-query-selection.json",
+              "bytes": 18157,
+              "sha256": "ede4f59642f6722f836affcd33904d5e48e78baf3fb861492bfbd2163874a997"
+            },
+            "reading_sha256": "74d70fed789227a33d0354c39c3377721bef85e7c7305c3bce21ebe728be4207",
+            "reason": "suffix score cleared both floors",
+            "branch": "absolute",
+            "references": [
+              "null0",
+              "null1"
+            ]
+          }
+        },
+        "null0": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-null0-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-null0-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi1-null0-pool-input.json",
+            "bytes": 45255,
+            "sha256": "afa888240c79216c45ca2d0e289272ba602871a236634826ae727c7f46399470"
+          },
+          "run": {
+            "label": "trial-fi1-null0-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:27:20.654863+00:00",
+            "free_disk_bytes": 135168000000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 6.620781791978516,
+            "cpu_seconds": 6.17147900000009
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null1"
+            ]
+          }
+        },
+        "null1": {
+          "status": "COMPLETE",
+          "independent_body_replays": 559656,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-null1-pool-output.hits",
+              "bytes": 18299246,
+              "sha256": "d7eaa28be8864d1eb12e1371753836edcf65a2f782d8ad019f9125d7b19e1f98"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-null1-pool-output.counts",
+              "bytes": 268,
+              "sha256": "08e03b21f0ab3ff40c0c57e4a565b27060f2961b0be39539f8c2ec40e3be1617"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi1-null1-pool-input.json",
+            "bytes": 45255,
+            "sha256": "9383fdf7091b74d9b1d99d653c3b8f9e4da898e4bb519460db478289f2808970"
+          },
+          "run": {
+            "label": "trial-fi1-null1-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:27:27.284117+00:00",
+            "free_disk_bytes": 135168000000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 15.624614542000927,
+            "cpu_seconds": 15.16566899999998
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 94928,
+            "distinct_texts": 62184
+          },
+          "stock": {
+            "candidates": 62184,
+            "variable_letters": 21,
+            "scored_letters": 22,
+            "best": -7.496287084530072,
+            "median": -12.981716290266466,
+            "q95": -11.219930479399519,
+            "lift": 3.7236433948694465,
+            "lead": 0.6746022671263194,
+            "ties": 1
+          },
+          "stock_top_sha256": "63ffdd7b2ca34c16e3b552aad4ffec04e87b834024321f09d93c464e9300d4ec",
+          "absolute": {
+            "best_score": -9.184760027945723,
+            "eligible": {
+              "score": -9.184760027945723,
+              "lift": 1.3265324356251096,
+              "bodies": [
+                {
+                  "body": 4,
+                  "letters": 25,
+                  "score": -9.184760027945723,
+                  "shuffle_q95": -10.511292463570832,
+                  "lift": 1.3265324356251096
+                }
+              ]
+            }
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "suffix score below the absolute or matched-shuffle floor",
+            "branch": "absolute",
+            "references": [
+              "null0"
+            ]
+          }
+        }
+      },
+      "weak_body": 4,
+      "shuffles": {
+        "null0": {
+          "weak_body_one_based": 4,
+          "draw": 1,
+          "glyph_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              18,
+              3
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              22,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              28,
+              1
+            ]
+          ],
+          "changed": 21,
+          "crop_sha256": "61dce101fdbb80d955aba6127ce7a096b5c7b25be34372750bc5932f147a5294",
+          "seed": 1652406
+        },
+        "null1": {
+          "weak_body_one_based": 4,
+          "draw": 3,
+          "glyph_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              18,
+              3
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              22,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              28,
+              1
+            ]
+          ],
+          "changed": 23,
+          "crop_sha256": "61dce101fdbb80d955aba6127ce7a096b5c7b25be34372750bc5932f147a5294",
+          "seed": 1652407
+        }
+      },
+      "direct_suffix_scores": [
+        -2.131877498399539,
+        -3.6576007421560286,
+        -3.816693075480466,
+        -10.166023250156835,
+        -2.2345215349166576,
+        -2.3134402255944964,
+        -2.900637281290074,
+        -1.6996619120799632,
+        -2.0015987927134495
+      ]
+    },
+    "trial-en0-shuffle": {
+      "prefix": {
+        "solver_status": "TIME_CAP",
+        "first_verified_awake_seconds": null,
+        "independent_replay": null,
+        "cropped": {
+          "path": "generated/singleton770_1652/tmp/trial-en0-shuffle-prefix-input.json",
+          "bytes": 15439,
+          "sha256": "658a65175ed7504c7ba4c7242a675ec9207c3b85e5ac813cbd38cb585adfd4a2"
+        },
+        "key": null,
+        "run": {
+          "label": "trial-en0-shuffle-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T02:27:42.966303+00:00",
+          "free_disk_bytes": 135168000000,
+          "status": "TIME_CAP",
+          "exit": null,
+          "reaped": true,
+          "awake_seconds": 900.2547906660475,
+          "cpu_seconds": 783.7039119999997
+        },
+        "cnf": {
+          "variables": 217909,
+          "clauses": 6602848,
+          "literals": 19411034
+        },
+        "sat": {
+          "restarts": 36347,
+          "conflicts": 370864,
+          "decisions": 1593164,
+          "propagations": 1401669660
+        }
+      },
+      "pools": null
+    },
+    "trial-fi0-shuffle": {
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 109.53724720794708,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 770,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/singleton770_1652/tmp/trial-fi0-shuffle-prefix-input.json",
+          "bytes": 15429,
+          "sha256": "619564b889a5e50c2fda6b7ef40a08386d8f3b811ee65652149bfe0f4253c3b6"
+        },
+        "key": {
+          "path": "generated/singleton770_1652/keys/trial-fi0-shuffle-recovered-prefix.json",
+          "bytes": 15672,
+          "sha256": "2001452f50cf538e781b551a417ece9f5ad2346e1f9194e96090cdd2edc8b34a"
+        },
+        "run": {
+          "label": "trial-fi0-shuffle-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T02:42:43.243683+00:00",
+          "free_disk_bytes": 145817600000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 110.19395979098044,
+          "cpu_seconds": 107.20226599999978
+        },
+        "cnf": {
+          "variables": 217903,
+          "clauses": 6598238,
+          "literals": 19401136
+        },
+        "sat": {
+          "restarts": 2549,
+          "conflicts": 21838,
+          "decisions": 154190,
+          "propagations": 78721468
+        }
+      },
+      "pools": {
+        "query": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-shuffle-query-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-shuffle-query-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi0-shuffle-query-pool-input.json",
+            "bytes": 45735,
+            "sha256": "3ee6b0b529974d16feb1219c2d286f9691e68cc4ca445b272af5eee277280d17"
+          },
+          "run": {
+            "label": "trial-fi0-shuffle-query-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:44:33.858254+00:00",
+            "free_disk_bytes": 145817600000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 7.4393653749721125,
+            "cpu_seconds": 7.21614400000044
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_weak_body_texts": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null0",
+              "null1"
+            ]
+          }
+        },
+        "null0": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-shuffle-null0-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-shuffle-null0-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi0-shuffle-null0-pool-input.json",
+            "bytes": 45735,
+            "sha256": "494b84bce4ea466c12366699f2f1d9b25d22bc3be59056cd494b41e2ee9246f1"
+          },
+          "run": {
+            "label": "trial-fi0-shuffle-null0-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:44:41.306440+00:00",
+            "free_disk_bytes": 145817600000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 7.4290637919912115,
+            "cpu_seconds": 7.142037999999957
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_weak_body_texts": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null1"
+            ]
+          }
+        },
+        "null1": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-shuffle-null1-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi0-shuffle-null1-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi0-shuffle-null1-pool-input.json",
+            "bytes": 45735,
+            "sha256": "b9576185938c0f0f83682f6ebefa84d79e153817b7d880de0f03ab1df69cdbe0"
+          },
+          "run": {
+            "label": "trial-fi0-shuffle-null1-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:44:48.743850+00:00",
+            "free_disk_bytes": 145817600000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 7.54419645795133,
+            "cpu_seconds": 7.198247000000265
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_weak_body_texts": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null0"
+            ]
+          }
+        }
+      },
+      "weak_body": 1,
+      "shuffles": {
+        "null0": {
+          "weak_body_one_based": 1,
+          "draw": 1,
+          "glyph_multiset": [
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              27,
+              3
+            ]
+          ],
+          "changed": 22,
+          "crop_sha256": "921c17991486034b776147a43d6a19d9cad701ff324faa5ec10a0294e37530fa",
+          "seed": 1652410
+        },
+        "null1": {
+          "weak_body_one_based": 1,
+          "draw": 10,
+          "glyph_multiset": [
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              27,
+              3
+            ]
+          ],
+          "changed": 22,
+          "crop_sha256": "921c17991486034b776147a43d6a19d9cad701ff324faa5ec10a0294e37530fa",
+          "seed": 1652411
+        }
+      },
+      "direct_suffix_scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        -11.845722773330545,
+        null,
+        null,
+        null
+      ]
+    },
+    "trial-en1-shuffle": {
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 254.43685374991037,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 770,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/singleton770_1652/tmp/trial-en1-shuffle-prefix-input.json",
+          "bytes": 15444,
+          "sha256": "39a12fc5a5b491d4e8ecc33dae4f3c74ad48a8ba2448852bdf34e62880607535"
+        },
+        "key": {
+          "path": "generated/singleton770_1652/keys/trial-en1-shuffle-recovered-prefix.json",
+          "bytes": 15682,
+          "sha256": "4cf9770f49f7cffd06d379c212553d4bbe0ec2ee4e0fc575fa9615491adfb50f"
+        },
+        "run": {
+          "label": "trial-en1-shuffle-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T02:44:56.305452+00:00",
+          "free_disk_bytes": 145817600000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 254.93966412497684,
+          "cpu_seconds": 249.14307700000018
+        },
+        "cnf": {
+          "variables": 217716,
+          "clauses": 6593733,
+          "literals": 19387994
+        },
+        "sat": {
+          "restarts": 8708,
+          "conflicts": 78687,
+          "decisions": 361120,
+          "propagations": 300094630
+        }
+      },
+      "pools": {
+        "query": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-shuffle-query-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-shuffle-query-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-en1-shuffle-query-pool-input.json",
+            "bytes": 45708,
+            "sha256": "d2e23ff1d119b6bd330bed938c8933ff9b0f492793620c0d7e3dc23720b051d7"
+          },
+          "run": {
+            "label": "trial-en1-shuffle-query-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:49:11.670120+00:00",
+            "free_disk_bytes": 145817600000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 6.465084208990447,
+            "cpu_seconds": 6.24861699999974
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_weak_body_texts": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null0",
+              "null1"
+            ]
+          }
+        },
+        "null0": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-shuffle-null0-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-shuffle-null0-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-en1-shuffle-null0-pool-input.json",
+            "bytes": 45708,
+            "sha256": "9f1665e2554284b0d3bcc50a408a0a00580d92fbadf5ed61c878a89fef63cb2f"
+          },
+          "run": {
+            "label": "trial-en1-shuffle-null0-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:49:18.144451+00:00",
+            "free_disk_bytes": 145817600000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 6.504757707938552,
+            "cpu_seconds": 6.168775999999525
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_weak_body_texts": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null1"
+            ]
+          }
+        },
+        "null1": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-shuffle-null1-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-en1-shuffle-null1-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-en1-shuffle-null1-pool-input.json",
+            "bytes": 45708,
+            "sha256": "2cfdb94f700f718a313ac4d79e4130418d7058f7f7490138efbd65c7de399a5b"
+          },
+          "run": {
+            "label": "trial-en1-shuffle-null1-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:49:24.657507+00:00",
+            "free_disk_bytes": 145817600000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 6.39968133403454,
+            "cpu_seconds": 6.086828000000423
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_weak_body_texts": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null0"
+            ]
+          }
+        }
+      },
+      "weak_body": 1,
+      "shuffles": {
+        "null0": {
+          "weak_body_one_based": 1,
+          "draw": 1,
+          "glyph_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              26,
+              1
+            ],
+            [
+              27,
+              1
+            ]
+          ],
+          "changed": 22,
+          "crop_sha256": "eec27ed83bfca7db2d61631f1b9573fd5ff8fb086d1464aca3e9ded7c2382d03",
+          "seed": 1652412
+        },
+        "null1": {
+          "weak_body_one_based": 1,
+          "draw": 2,
+          "glyph_multiset": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              26,
+              1
+            ],
+            [
+              27,
+              1
+            ]
+          ],
+          "changed": 23,
+          "crop_sha256": "eec27ed83bfca7db2d61631f1b9573fd5ff8fb086d1464aca3e9ded7c2382d03",
+          "seed": 1652413
+        }
+      },
+      "direct_suffix_scores": [
+        null,
+        null,
+        -12.87985284889196,
+        null,
+        null,
+        null,
+        null,
+        null,
+        -11.321319051552676
+      ]
+    },
+    "trial-fi1-shuffle": {
+      "prefix": {
+        "solver_status": "SAT",
+        "first_verified_awake_seconds": 105.02831920899916,
+        "independent_replay": {
+          "messages": 9,
+          "letters": 770,
+          "readable_boundaries": 0
+        },
+        "cropped": {
+          "path": "generated/singleton770_1652/tmp/trial-fi1-shuffle-prefix-input.json",
+          "bytes": 15414,
+          "sha256": "7587d46b0164a0710402db1025bef2cc62ab67dba53d11c4c26bc02d5ad2e34b"
+        },
+        "key": {
+          "path": "generated/singleton770_1652/keys/trial-fi1-shuffle-recovered-prefix.json",
+          "bytes": 15680,
+          "sha256": "5abe6120ebaaf4bb4502bef5b054b14c3474c61b23ce6ce240d013009bf15027"
+        },
+        "run": {
+          "label": "trial-fi1-shuffle-prefix",
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "started_utc": "2026-11-23T02:49:31.074995+00:00",
+          "free_disk_bytes": 145817600000,
+          "status": "EXIT",
+          "exit": 0,
+          "reaped": true,
+          "awake_seconds": 105.56091362505686,
+          "cpu_seconds": 102.38911699999971
+        },
+        "cnf": {
+          "variables": 217557,
+          "clauses": 6592802,
+          "literals": 19384915
+        },
+        "sat": {
+          "restarts": 1616,
+          "conflicts": 18508,
+          "decisions": 105201,
+          "propagations": 69508693
+        }
+      },
+      "pools": {
+        "query": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-shuffle-query-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-shuffle-query-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi1-shuffle-query-pool-input.json",
+            "bytes": 45805,
+            "sha256": "ae2b7922626d0090bad84e8ee1f9dccab63f9a397438b6c971ac9271c4827b80"
+          },
+          "run": {
+            "label": "trial-fi1-shuffle-query-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:51:17.039450+00:00",
+            "free_disk_bytes": 146636800000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 7.93623233307153,
+            "cpu_seconds": 7.6843000000003485
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_weak_body_texts": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null0",
+              "null1"
+            ]
+          }
+        },
+        "null0": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-shuffle-null0-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-shuffle-null0-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi1-shuffle-null0-pool-input.json",
+            "bytes": 45805,
+            "sha256": "706d5c852dc1a41b55a4eca8a387ea9c3f5aef1ae58ba4a3943395cf5ac13ed5"
+          },
+          "run": {
+            "label": "trial-fi1-shuffle-null0-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:51:24.984823+00:00",
+            "free_disk_bytes": 146227200000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 8.230651292018592,
+            "cpu_seconds": 7.857538999999633
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_weak_body_texts": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null1"
+            ]
+          }
+        },
+        "null1": {
+          "status": "COMPLETE",
+          "independent_body_replays": 0,
+          "streams": [
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-shuffle-null1-pool-output.hits",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "generated/singleton770_1652/tmp/trial-fi1-shuffle-null1-pool-output.counts",
+              "bytes": 256,
+              "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+            }
+          ],
+          "request": {
+            "path": "generated/singleton770_1652/tmp/trial-fi1-shuffle-null1-pool-input.json",
+            "bytes": 45805,
+            "sha256": "c8a25ba32c90e35fa547a2917c7de561fc6e8627fc6d51b196347c14bc717690"
+          },
+          "run": {
+            "label": "trial-fi1-shuffle-null1-pool",
+            "cap_seconds": 300,
+            "effective_cap_seconds": 300.0,
+            "started_utc": "2026-11-23T02:51:33.223031+00:00",
+            "free_disk_bytes": 139264000000,
+            "status": "EXIT",
+            "exit": 0,
+            "reaped": true,
+            "awake_seconds": 8.079694582964294,
+            "cpu_seconds": 7.730637999999999
+          },
+          "coverage": {
+            "complete": true,
+            "row_domain": 221474,
+            "seed_legal": false,
+            "tested_including_seed": 5979772,
+            "expected_including_seed": 5979772,
+            "legal_keys": 0,
+            "distinct_weak_body_texts": 0,
+            "distinct_texts": 0
+          },
+          "stock": {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          "stock_top_sha256": null,
+          "absolute": {
+            "best_score": null,
+            "eligible": null
+          },
+          "decision": {
+            "selected": null,
+            "reading_sha256": null,
+            "reason": "empty pool",
+            "branch": "empty",
+            "references": [
+              "null0"
+            ]
+          }
+        }
+      },
+      "weak_body": 1,
+      "shuffles": {
+        "null0": {
+          "weak_body_one_based": 1,
+          "draw": 1,
+          "glyph_multiset": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              22,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              26,
+              1
+            ]
+          ],
+          "changed": 23,
+          "crop_sha256": "61dce101fdbb80d955aba6127ce7a096b5c7b25be34372750bc5932f147a5294",
+          "seed": 1652414
+        },
+        "null1": {
+          "weak_body_one_based": 1,
+          "draw": 2,
+          "glyph_multiset": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              22,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              26,
+              1
+            ]
+          ],
+          "changed": 22,
+          "crop_sha256": "61dce101fdbb80d955aba6127ce7a096b5c7b25be34372750bc5932f147a5294",
+          "seed": 1652415
+        }
+      },
+      "direct_suffix_scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "unrun": []
+}

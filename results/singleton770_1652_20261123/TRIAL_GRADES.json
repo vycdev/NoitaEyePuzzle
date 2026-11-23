@@ -1,0 +1,70 @@
+{
+  "utc": "2026-11-23T02:51:42.983937+00:00",
+  "decisions": {
+    "path": "results/singleton770_1652_20261123/SEALED_DECISIONS.json",
+    "bytes": 75026,
+    "sha256": "bbc9cd92845ea8556ba40ee1bf80fa5a55e2b43650df8f8bc8e340f4b2126709"
+  },
+  "passed": false,
+  "prefix_keys_found": 3,
+  "exact_readings_in_pool": 3,
+  "qualifying_picks": 3,
+  "plants": 4,
+  "results": {
+    "trial-en0": {
+      "prefix_key_found": false,
+      "exact_reading_in_pool": null,
+      "rule_picked_correctly": false,
+      "selection": null
+    },
+    "trial-fi0": {
+      "prefix_key_found": true,
+      "exact_reading_in_pool": true,
+      "rule_picked_correctly": true,
+      "selection": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "2d327538b9577b16dccc023f2285d1d1ab94bbe6472e36e1314e9c15cc3e82c9"
+      }
+    },
+    "trial-en1": {
+      "prefix_key_found": true,
+      "exact_reading_in_pool": true,
+      "rule_picked_correctly": true,
+      "selection": {
+        "qualified": true,
+        "correct": 1026,
+        "certified_differences": 1,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [
+          [
+            5,
+            133
+          ]
+        ],
+        "reading_sha256": "03c44490949bac8fbf4ed90aa5471fe0f17c8130060013a7141b22da91ed5aa3"
+      }
+    },
+    "trial-fi1": {
+      "prefix_key_found": true,
+      "exact_reading_in_pool": true,
+      "rule_picked_correctly": true,
+      "selection": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "74d70fed789227a33d0354c39c3377721bef85e7c7305c3bce21ebe728be4207"
+      }
+    }
+  },
+  "completed_matched_null_pools": 12,
+  "matched_null_picks": 0,
+  "completed_full_shuffles": 3,
+  "full_shuffle_picks": 0,
+  "status": "COMPLETE"
+}
