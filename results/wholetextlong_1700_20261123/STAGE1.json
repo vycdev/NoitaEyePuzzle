@@ -1,0 +1,44 @@
+{
+  "awake_seconds": 1053.8704046312487,
+  "free_disk_bytes": 167116800000,
+  "freeze": {
+    "bytes": 25119,
+    "path": "results/wholetextlong_1700_20261123/FREEZE.json",
+    "sha256": "3ece451cf1d4e8dcff62dfcf6cc83cfc377e731b1cbb36547267189b931c6742"
+  },
+  "remaining_awake_seconds": 9746.129595368751,
+  "settings": {
+    "case_awake_seconds": {
+      "57-en-full": 168600,
+      "57-fi-full": 144000,
+      "57-fi-null": 36000
+    },
+    "checkpoint_interval_seconds": 120,
+    "child_watchdog_grace_seconds": 30,
+    "conflict_budget": 240,
+    "decision_budget": "max(12000, 2 * variables)",
+    "job_wall_seconds": 168600,
+    "max_workers": 2,
+    "queues": {
+      "1": {
+        "A": [
+          "57-fi-full",
+          "57-fi-null",
+          "57-en-full"
+        ]
+      },
+      "2": {
+        "A": [
+          "57-fi-full"
+        ],
+        "B": [
+          "57-fi-null",
+          "57-en-full"
+        ]
+      }
+    },
+    "solver_threads": 1
+  },
+  "status": "PASS",
+  "utc": "2026-11-23T16:34:12.874+00:00"
+}
