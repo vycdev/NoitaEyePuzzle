@@ -1,0 +1,215 @@
+{
+  "utc": "2026-11-23T05:07:41.084168+00:00",
+  "status": "FROZEN_BEFORE_EN0",
+  "files": [
+    {
+      "path": "scripts/tr1663_run.py",
+      "bytes": 20581,
+      "sha256": "5ba9c4b000c41596ea67a65394033f75b545c48a1352f623dceb356f4846b79e"
+    },
+    {
+      "path": "scripts/tr1663_pool.py",
+      "bytes": 5923,
+      "sha256": "a7071e0ba3f6d6a6b4ad08fb1e108fae0de03b91051c69116fa107c75696d186"
+    },
+    {
+      "path": "scripts/tr1663_search.cpp",
+      "bytes": 16344,
+      "sha256": "56c5a77b84b5de295ab5f2b697fc786f1e74046f9cd0b53b2f34555bd5c7188c"
+    },
+    {
+      "path": "scripts/tr1663_toys.py",
+      "bytes": 4732,
+      "sha256": "d6f245e5b58917505420ea02de71a0141c50151228968814cc52c608375df5eb"
+    },
+    {
+      "path": "generated/tworow770_1663/tmp/search.dylib",
+      "bytes": 58288,
+      "sha256": "9f8c425a0b1c3831cf6a3fb59710ce31cc4d04f8c9dab7241fe6d5d96a34ab2f"
+    },
+    {
+      "path": "results/tworow770_1663_20261123/TOYS.json",
+      "bytes": 1575,
+      "sha256": "19792d3eba231c708ce87fe35d12c34698d1a0dec1b817f7a47638a2126938f0"
+    },
+    {
+      "path": "results/tworow770_1663_20261123/STAGE0.json",
+      "bytes": 462,
+      "sha256": "7940382f73120e6fb43cbb7eee4414609324589f67cb5bd117bb40988fd44e3c"
+    },
+    {
+      "path": "results/singleton770_1652_20261123/FREEZE.json",
+      "bytes": 11103,
+      "sha256": "ea962fafc4ecf8b8d3151698f09026a6beb1611383f68070543580de59ef5f9f"
+    },
+    {
+      "path": "results/singleton770_1652_20261123/INPUT_SEAL.json",
+      "bytes": 643,
+      "sha256": "cf14e5cdb8de5f6c6d8dbda1f2221b9cd0de7c29e56cf5ced6090bb1d8ca24d6"
+    },
+    {
+      "path": "results/singleton770_1652_20261123/DECISION_SEAL.json",
+      "bytes": 274,
+      "sha256": "28c0348f760a6c4af0af1e131110f42b933b6a3baaee5d754250458de54d3942"
+    },
+    {
+      "path": "scripts/ps1648_selector.py",
+      "bytes": 7367,
+      "sha256": "746f573566db971553d1eb6a0a42fa0771581f6c3b8524889905547f9975d370"
+    },
+    {
+      "path": "scripts/sr1652_rule.py",
+      "bytes": 4080,
+      "sha256": "b6012482c85689db44f514cbb73f738796ba4292ad276dd4fd9c7e463bc8bb2a"
+    }
+  ],
+  "build": [
+    "xcrun",
+    "clang++",
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-dynamiclib",
+    "scripts/tr1663_search.cpp",
+    "-o",
+    "generated/tworow770_1663/tmp/search.dylib"
+  ],
+  "model": {
+    "cards": 29,
+    "alphabet": 27,
+    "max_moved": 4,
+    "readers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "adjacent_distinct": true,
+    "supplied_cuts": [
+      74,
+      76,
+      88,
+      76,
+      102,
+      92,
+      88,
+      89,
+      85
+    ],
+    "supplied_letters": 770,
+    "framing": "nine independent body resets"
+  },
+  "workers": 1,
+  "supplied": "All nine supplied contiguous prefixes; all nine suffixes reopen",
+  "free_rows": "All 351 unordered pairs among the 27 reader rows, including rows absent from the crop but possibly used in the suffixes. Reset, readers and every other row fixed.",
+  "pair_order": "Ascending total pair usage in the stock prefix key's crop replay, then ascending lexicographic zero-based row IDs",
+  "domain_order": "Identity, then moved-site count, then support bitmask and lexicographic derangement. Enumerate smaller unary domain first, lower row ID on ties. Dependent candidates in catalogue order.",
+  "exact_search": "Keep all W4 permutations meeting unary crop equations. Isolate dependent entries when they occur once, then check every remaining crop equation. Decode all nine bodies, independently forward-replay each distinct reading and keep its first key.",
+  "cap": {
+    "distinct_readings_per_packet": 200000,
+    "per_pool_awake_seconds": 300,
+    "pipeline_capacity_seconds": 900,
+    "hard_awake_seconds": 10800,
+    "closeout_reserve_seconds": 180,
+    "overflow": "Abstain on the first new reading beyond the cap; no partial pool reaches the selector",
+    "timeout": "Unresolved. Stop the relevant gate; a timeout is not a completed control."
+  },
+  "selection": {
+    "stock": {
+      "source_step": 1648,
+      "rule": {
+        "order": 5,
+        "null_margin": 1.0,
+        "min_lift": 3.5,
+        "min_lead": 0.03,
+        "min_nulls": 2,
+        "min_variable": 4
+      }
+    },
+    "absolute": {
+      "allowed_stock_reasons": [
+        "insufficient variation",
+        "insufficient matched null evidence"
+      ],
+      "candidate": "sole reading, or unique stock winner with all applicable stock score guards",
+      "score": "minimum mean conditional log2 probability of non-supplied letters over all reopened bodies",
+      "reference": "per body, shuffle only the non-supplied letters with their counts preserved",
+      "shuffle_seed": "first eight SHA-256 bytes of crib encoded as integer symbols or 255 when hidden",
+      "reference_shuffles": 255,
+      "reference_quantile": 0.95,
+      "min_reference_lift_bits": 1.0,
+      "min_mean_log2_bits": -5.45718828602887,
+      "calibration": "midpoint between worst exact development singleton and strongest legal control",
+      "control_max": -7.294721273335838,
+      "true_min": -3.6196552987219026,
+      "development_gap": 3.675065974613936
+    },
+    "input": "Only distinct full-text readings from complete two-row pools, scored on the unchanged 1648/1652 code with the packet's original crib and all nine reopened bodies",
+    "references": "Use both matched two-row nulls for a query and the other null for each null, as in 1652. An overflow does not provide a reference."
+  },
+  "pilot": {
+    "packet": "trial-en0",
+    "cost_pilot": "null0",
+    "order": [
+      "query",
+      "null0",
+      "null1"
+    ],
+    "required_letters": 1026,
+    "total_letters": 1027,
+    "full_replays": 9,
+    "answer_policy": "Seal selection before accessing the already-opened EN0 answer for grade only. No other answers open."
+  },
+  "controls": {
+    "panels": [
+      "trial-en0",
+      "trial-en0-shuffle",
+      "trial-fi0",
+      "trial-fi0-shuffle",
+      "trial-en1",
+      "trial-en1-shuffle",
+      "trial-fi1",
+      "trial-fi1-shuffle"
+    ],
+    "roles": [
+      "null0",
+      "null1"
+    ],
+    "matched_nulls": 16,
+    "full_shuffle_queries": [
+      "trial-en0-shuffle"
+    ],
+    "null_only_panels": [
+      "trial-en1-shuffle",
+      "trial-fi0-shuffle",
+      "trial-fi1-shuffle"
+    ],
+    "order": "EN0 pilot and its two nulls reused; then full EN0 shuffle panel; then FI0, EN1 and FI1, each followed by the nulls matched to its full shuffle",
+    "pass_rule": "All matched nulls and the EN0 full shuffle silent and completed, including certified overflow abstentions. Both the direct two-row picks and one-row-first pipeline must match the three archived non-EN0 picks. Stop on the first failing panel."
+  }
+}
