@@ -1,0 +1,173 @@
+{
+  "status": "FROZEN",
+  "cards": 83,
+  "readers": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    43,
+    46,
+    49,
+    52,
+    55,
+    58,
+    61,
+    64,
+    67,
+    70,
+    73,
+    76,
+    79
+  ],
+  "language_order": [
+    "en",
+    "fi"
+  ],
+  "law_order": [
+    "L1249",
+    "W4",
+    "W5",
+    "free"
+  ],
+  "laws": {
+    "L1249": "1561 floor-reader sampler; identity row 0; even defect <= 2; no double for any reader successor",
+    "W4": "1605 root_key with n=83; uniform <=4 moved sites conditioned on occurring successors",
+    "W5": "1635 as replayed by 1641/1655, generalized to n=83; uniform <=5 sites conditioned on occurring successors and both width-five shapes exercised",
+    "free": "1577 uniform independent per-letter perturbations after common advance; unconditioned"
+  },
+  "draws_per_language_law": 100,
+  "root": 165920000000,
+  "source_manifest": "results/singleton770_1652_20261123/DEV_SOURCES.json",
+  "books": {
+    "en": [
+      {
+        "label": "dev-en0",
+        "id": "PG:1400",
+        "work": 1400,
+        "title": "Great Expectations",
+        "author": "Charles Dickens",
+        "language": "English",
+        "catalog": "https://www.gutenberg.org/ebooks/1400",
+        "fetch_url": "https://ftp.gwdg.de/pub/misc/gutenberg/1/4/0/1400/1400.txt",
+        "raw": {
+          "path": "generated/singleton770_1652/sources/pg1400.txt",
+          "bytes": 1033801,
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        },
+        "letters": 950806,
+        "normalized_sha256": "4d4e9640603c64f4728c9422d5aded64cfa76672dc4133e143ab2207426735e5"
+      },
+      {
+        "label": "dev-en1",
+        "id": "PG:1260",
+        "work": 1260,
+        "title": "Jane Eyre",
+        "author": "Charlotte Bronte",
+        "language": "English",
+        "catalog": "https://www.gutenberg.org/ebooks/1260",
+        "fetch_url": "https://ftp.gwdg.de/pub/misc/gutenberg/1/2/6/1260/1260.txt",
+        "raw": {
+          "path": "generated/singleton770_1652/sources/pg1260.txt",
+          "bytes": 1070329,
+          "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+        },
+        "letters": 977896,
+        "normalized_sha256": "3c7c73ae3e6ecda4570f67ca695e7053c5f83515926010f19e12480847444ab6"
+      }
+    ],
+    "fi": [
+      {
+        "label": "dev-fi0",
+        "id": "PG:65928",
+        "work": 65928,
+        "title": "Toisten ihmisten lapset",
+        "author": "John Habberton",
+        "language": "Finnish",
+        "catalog": "https://www.gutenberg.org/ebooks/65928",
+        "fetch_url": "https://gutenberg.pglaf.org/cache/epub/65928/pg65928.txt",
+        "raw": {
+          "path": "generated/singleton770_1652/sources/pg65928.txt",
+          "bytes": 432088,
+          "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+        },
+        "letters": 366458,
+        "normalized_sha256": "07d94a14bd0b7869cea6e3541d1a4d795bc79d9064423fe3c290962b6092f905"
+      },
+      {
+        "label": "dev-fi1",
+        "id": "PG:71242",
+        "work": 71242,
+        "title": "Syd\u00e4nmailta",
+        "author": "Veikko Korhonen",
+        "language": "Finnish",
+        "catalog": "https://www.gutenberg.org/ebooks/71242",
+        "fetch_url": "https://mirrors.xmission.com/gutenberg/7/1/2/4/71242/71242-0.txt",
+        "raw": {
+          "path": "generated/singleton770_1652/sources/pg71242.txt",
+          "bytes": 123345,
+          "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+        },
+        "letters": 91858,
+        "normalized_sha256": "4f33f9a5d716f544ec56c960a740ab97ade7eb8b50f61078063c62c7f90153d9"
+      }
+    ]
+  },
+  "work_selection": "The 1554 and 1558 reservations contain only the eight pilot works. Use the four opened development books from the step 1652 DEV_SOURCES manifest, itself named and pinned by the 1658 pilot. Check catalog IDs and NFKD alphanumeric titles.",
+  "source": "1558 S3 P, exactly as 1658, uniformly select one of 940 two-edit repairs. Strip catalog boilerplate, fold to the same 27 symbols, retain spaces; alternate two works per language.",
+  "seeds": "base = root + 100000*language_index + 100*draw; text=base; branch=base+1; key=base+10+law_index. Pair source draws across laws.",
+  "statistic": "Normalized Simpson flatness (1 - sum(n_g^2)/N^2)/(1-1/83), where n_g counts glyph g in positions 31 onward in each of nine bodies (N=757).",
+  "rank": "Inclusive plus-one lower percentile: (1 + count(control <= Eye)) / (1 + n). The pooled rank is over the balanced collection of 800 draws.",
+  "pass_rule": {
+    "group_max": 0.05,
+    "min_groups": 7,
+    "pooled_max": 0.02
+  },
+  "descriptive_metrics": {
+    "overall": "All 1027 cells",
+    "opening_removed": "Drop every position in the shared openings, 151 cells",
+    "deduplicated": "1658 comparison, drop only directed duplicate openings and second-window cells"
+  },
+  "clock": "One worker; combined 7200 seconds of CLOCK_UPTIME_RAW from START.json.",
+  "pins": {
+    "scripts/ge1658_core.py": "9f229326f2adcc98471f0c5327f307d7faf284cf7f7b5928fe68b823340c2fcd",
+    "scripts/ge1658_run.py": "067265decf702da7385a7d73415f67a7c9b842d22c1a11ef4721b02ad72a4003",
+    "scripts/cr1413_common.py": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6",
+    "scripts/cr1413_prepare.py": "cecc8091a48a5a435fad4f6228030e0bf5c5209155a8bc984d1fe2ec1d807ba0",
+    "scripts/cr1558_rules.py": "302d7b36e105e2750149a150e99f935e812686f38ac9007602e10f66469c5ae4",
+    "scripts/eg1279_common.py": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92",
+    "scripts/eg1279_priors.py": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9",
+    "scripts/eg1279_generator.py": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1",
+    "scripts/tq1283_common.py": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f",
+    "scripts/fm1577_common.py": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe",
+    "scripts/fm1577_plants.py": "d8251a8ba966afe4a40c4face204824ba34576ff7f7a2d36ffc8584335f0f85a",
+    "scripts/gp1581_pack.py": "14e686310077eaa850aab6f334e321ec76e9514714113984373ab71820297f24",
+    "scripts/gp1581_runtime.py": "1a0120bb91268a15e1eab336c24693cd10a6f56b8b437b90e4598f89253b7d15",
+    "scripts/fg1605_pack.py": "4c65283a0f275aaeeb992f0da38e542cc528c9195964639c94cd2ac85fe1baa7",
+    "scripts/wf1635_inputs.py": "6a12b584dcd580671bdd0541dab7dc7a58053518e1e88bae0a7bc48faae2c568",
+    "results/eyegeom_1279_20261110/EYE_GEOMETRY.json": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693",
+    "results/editcells_1267_20261110/REPAIRED_CONTRACT.json": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79",
+    "results/tiecore_1310_20261111/EYE_S3.json": "bb5d046837bacd995cdfa5ec603043bfe700292a63093807757d5fd7dd7f6de4",
+    "results/readvote_1454_20261119/PROTOCOL.json": "8397de90ef9853996df587dba943672243a9e00c6c6eb54f2b7010dc86c008d2",
+    "scripts/lf1659_run.py": "d28274f45fe84ac66abdfb23e74cb0d18a3b0a4c620c64741112564c7a46d4f1",
+    "results/singleton770_1652_20261123/DEV_SOURCES.json": "6893d45caa076454fc846e295b449a34ff5b362e0fb80a40d27d760969b055f1",
+    "results/glypheven_1658_20261123/PILOT_PROTOCOL.json": "96042e443c65eff838cbbf5d765c4f3a5c87173a049790d322b881726c15c4fd",
+    "results/lateflat_1659_20261123/STAGE1.json": "7977d21f82cc5e564776ae8ed1f8753372c1bb07148a66d6ded97e7a4f30a66d",
+    "results/lateflat_1659_20261123/START.json": "6509918a03158e87b05145aedb9a4479f28ee885813ae347ffe1c8f9a61e72cc"
+  },
+  "utc": "2026-11-23T03:15:34.726051+00:00",
+  "awake_seconds": 183.72544508404098,
+  "started_utc": "2026-11-23T03:15:33.516107+00:00",
+  "stage_awake_seconds": 1.2099712500348687,
+  "stage_cpu_seconds": 1.0924479999999999
+}
