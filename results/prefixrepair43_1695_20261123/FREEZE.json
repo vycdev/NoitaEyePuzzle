@@ -1,0 +1,130 @@
+{
+  "budgets": {
+    "P8": 900,
+    "R6": 900,
+    "repair": 600,
+    "smoother": 600
+  },
+  "compile": [
+    "clang++",
+    "-O3",
+    "-std=c++20",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "scripts/px1695_repair.cpp",
+    "-o",
+    "generated/prefixrepair43_1695/assets/prefixrepair"
+  ],
+  "dependencies": [
+    {
+      "bytes": 3528,
+      "path": "scripts/px1695_runtime.py",
+      "sha256": "7c4eabb93d5fe851b26efe4a618dc480f87b45241fe31f9f7bb6859cf263afac"
+    },
+    {
+      "bytes": 13241,
+      "path": "scripts/px1695_packets.py",
+      "sha256": "88a22c527add13dcc2d362db6ac846d5c2f4d15770368432821ca7f9078d0e72"
+    },
+    {
+      "bytes": 4003,
+      "path": "scripts/px1695_preflight.py",
+      "sha256": "54deb5bcfc6258ac19fc6f7a6a4150ab0d82271f59fbd2531d42aaafcda4ccb2"
+    },
+    {
+      "bytes": 2929,
+      "path": "scripts/px1695_prefix.py",
+      "sha256": "1ff4b1302d02f27eef22d4faae45803a8f9a64a44c9b810daa2fd64745320243"
+    },
+    {
+      "bytes": 10045,
+      "path": "scripts/px1695_checks.py",
+      "sha256": "5ed1fbec3ca11d393cc28104c318be1cb964aa87b227437ab19ca7831d2a8f10"
+    },
+    {
+      "bytes": 11405,
+      "path": "scripts/px1695_run.py",
+      "sha256": "4001a4fade0ee8d6ebcc029a3c936965a3761d45b14bcc3fdc54be29470ac0d8"
+    },
+    {
+      "bytes": 17323,
+      "path": "scripts/px1695_repair.cpp",
+      "sha256": "0e15d00bec1a0dc98fbb661d3483fb44aff4cd0b2caccc41be780c1b0508a9d9"
+    },
+    {
+      "bytes": 13929,
+      "path": "results/smoothseed43_1691_20261123/FREEZE.json",
+      "sha256": "68f8df79505f31a4f81fa7ea2c01db764bda4e1fbd60310e03a7bc9d952b8874"
+    },
+    {
+      "bytes": 80896,
+      "path": "generated/prefixrepair43_1695/assets/prefixrepair",
+      "sha256": "465714c5498caad1a9dc440444277a1dfb60ae76e2f191bf349403a0c5b6e5b6"
+    },
+    {
+      "bytes": 16068,
+      "path": "results/prefixrepair43_1695_20261123/STAGE0.json",
+      "sha256": "272c6e164a0c7a68ece44c2f2640d30beca4c384f58e7d8195644b11cc49fd85"
+    },
+    {
+      "bytes": 34274,
+      "path": "results/prefixrepair43_1695_20261123/STAGE1_CHECKS.json",
+      "sha256": "3507736f9334febae56ea3daa5b6960f0dba55aed98735526c2973fac80aa976"
+    },
+    {
+      "bytes": 5500,
+      "path": "results/prefixrepair43_1695_20261123/PILOT_SOURCES.json",
+      "sha256": "9d3502580679f380b025f80594cc19abab887713aab2ac05941c2ef4ee4d6252"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/prefixrepair43_1695/assets/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/prefixrepair43_1695/assets/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "bytes": 34240,
+      "path": "generated/prefixrepair43_1695/assets/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/prefixrepair43_1695/assets/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/prefixrepair43_1695/assets/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 97296,
+      "path": "generated/prefixrepair43_1695/assets/native_round",
+      "sha256": "8efa37990d3b51f54127e710ae732188da025246735b26a1b840c25f41700ea6"
+    },
+    {
+      "bytes": 411608,
+      "path": "generated/prefixrepair43_1695/assets/root_export",
+      "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+    }
+  ],
+  "first": "earliest independently certified replay in P8 then R6 order; both arms recorded",
+  "global_deadline": "3.5 awake hours, one worker, 5 GiB; retain time to generate/seal panel inputs and close out. Time-limit clips are explicit and never establish an exhausted shuffle.",
+  "legal": "L1249 floor reader, fixed letter zero",
+  "matching": "same prefix payload shares smoother and repair result with matched shuffle; both finishers run independently on each full ciphertext",
+  "opened_gate": "all three first plant readings >=1007/1027 and certified equivalent; every shuffle completes both arms without a legal replay",
+  "panel_gate": "at least three of four qualifying first readings and all four shuffles complete both arms without a legal replay",
+  "random": "one original-English random proposal, seed 1686001, report only",
+  "resets": "best strict-improving reset-name transposition after each row sweep",
+  "restarts": "seed 1695000701; from best key replace 1, 2, 4, 8, then all used variable rows with samples from their smoother top eight; full legal menu if ranks absent",
+  "row_schedule": "earliest mismatching emission of the same row letter, then earliest causally reachable mismatch, then first exercised occurrence; positions tied by message index, then letter index",
+  "row_search": "whole legal row menu; keep incumbent on score ties; drop unfinished row evaluation at deadline",
+  "score": "lexicographic summed leading exact lengths, then all supplied matches",
+  "status": "FROZEN_BEFORE_OPENED_SEARCH",
+  "supplied": 960
+}

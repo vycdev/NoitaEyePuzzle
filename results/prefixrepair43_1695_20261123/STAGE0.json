@@ -1,0 +1,622 @@
+{
+  "answers": {
+    "43-fi-960": {
+      "bytes": 22069,
+      "path": "generated/prefixrepair43_1695/evaluator/43-fi-960.answer.json",
+      "sha256": "eeb1f9b89308d28f53cad3bb9d111322b8ecaf0f8fb169e455bba0d730b43b42"
+    },
+    "43-pilot-en-960": {
+      "bytes": 22743,
+      "path": "generated/prefixrepair43_1695/evaluator/43-pilot-en-960.answer.json",
+      "sha256": "aaaa56c2b5ea7754827d19b4dd3a4ae0d9b2ba6f2d31dc4b1667e96da44cd68c"
+    },
+    "43-pilot-en-new-960": {
+      "bytes": 22739,
+      "path": "generated/prefixrepair43_1695/evaluator/43-pilot-en-new-960.answer.json",
+      "sha256": "9e3adb62a7ed0390f57a5e8e0f85d1940751c65b99c568655de099d778338823"
+    }
+  },
+  "assets": [
+    {
+      "bytes": 119206296,
+      "path": "generated/prefixrepair43_1695/assets/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/prefixrepair43_1695/assets/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "bytes": 34240,
+      "path": "generated/prefixrepair43_1695/assets/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/prefixrepair43_1695/assets/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/prefixrepair43_1695/assets/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 97296,
+      "path": "generated/prefixrepair43_1695/assets/native_round",
+      "sha256": "8efa37990d3b51f54127e710ae732188da025246735b26a1b840c25f41700ea6"
+    },
+    {
+      "bytes": 411608,
+      "path": "generated/prefixrepair43_1695/assets/root_export",
+      "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+    }
+  ],
+  "awake_seconds": 258.773,
+  "checks": {
+    "43-fi-960": {
+      "changed_prefix_unsat": true,
+      "check_awake_seconds": 36.60109145799652,
+      "cnf": {
+        "clauses": 4953700,
+        "literals": 15180168,
+        "variables": 600323
+      },
+      "conflicts": 885,
+      "mutation": {
+        "all_arcs_in_domain": true,
+        "differing_messages": 9,
+        "letter": 4,
+        "row": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42
+        ]
+      },
+      "observed_type_rows": 26,
+      "physical": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "planted_prefix_sat": true,
+      "status": "PASS",
+      "supplied": 960,
+      "timing": {
+        "awake_seconds": 42.624744,
+        "cap_awake_seconds": 180,
+        "cpu_seconds": 41.740515,
+        "finished_utc": "2026-11-23T14:00:27.061+00:00",
+        "free_bytes_before": 168755200000,
+        "label": "known-43-fi-960",
+        "launched_utc": "2026-11-23T13:59:44.436+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/prefixrepair43_1695/tmp/known-43-fi-960-965297600.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 1744371712,
+        "peak_sampled_threads": 1,
+        "pid": 96665,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    },
+    "43-pilot-en-960": {
+      "changed_prefix_unsat": true,
+      "check_awake_seconds": 39.30667483294383,
+      "cnf": {
+        "clauses": 5369400,
+        "literals": 16430889,
+        "variables": 637865
+      },
+      "conflicts": 899,
+      "mutation": {
+        "all_arcs_in_domain": true,
+        "differing_messages": 9,
+        "letter": 2,
+        "row": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42
+        ]
+      },
+      "observed_type_rows": 26,
+      "physical": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "planted_prefix_sat": true,
+      "status": "PASS",
+      "supplied": 960,
+      "timing": {
+        "awake_seconds": 45.040937,
+        "cap_awake_seconds": 180,
+        "cpu_seconds": 44.654431,
+        "finished_utc": "2026-11-23T14:01:12.107+00:00",
+        "free_bytes_before": 168755200000,
+        "label": "known-43-pilot-en-960",
+        "launched_utc": "2026-11-23T14:00:27.066+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/prefixrepair43_1695/tmp/known-43-pilot-en-960-965340229.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 1891500032,
+        "peak_sampled_threads": 1,
+        "pid": 98761,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    },
+    "43-pilot-en-new-960": {
+      "changed_prefix_unsat": true,
+      "check_awake_seconds": 40.01752700004727,
+      "cnf": {
+        "clauses": 5110814,
+        "literals": 15597825,
+        "variables": 614278
+      },
+      "conflicts": 1183,
+      "mutation": {
+        "all_arcs_in_domain": true,
+        "differing_messages": 9,
+        "letter": 2,
+        "row": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42
+        ]
+      },
+      "observed_type_rows": 26,
+      "physical": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "planted_prefix_sat": true,
+      "status": "PASS",
+      "supplied": 960,
+      "timing": {
+        "awake_seconds": 45.775783,
+        "cap_awake_seconds": 180,
+        "cpu_seconds": 45.354941999999994,
+        "finished_utc": "2026-11-23T14:01:57.889+00:00",
+        "free_bytes_before": 168755200000,
+        "label": "known-43-pilot-en-new-960",
+        "launched_utc": "2026-11-23T14:01:12.113+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/prefixrepair43_1695/tmp/known-43-pilot-en-new-960-965385276.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 1616510976,
+        "peak_sampled_threads": 1,
+        "pid": 99121,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    }
+  },
+  "freeze_1691": {
+    "bytes": 13929,
+    "path": "results/smoothseed43_1691_20261123/FREEZE.json",
+    "sha256": "68f8df79505f31a4f81fa7ea2c01db764bda4e1fbd60310e03a7bc9d952b8874"
+  },
+  "freeze_1691_commit": "40f9ca6be100350c0ce3e2a81c3059a2afaeec05",
+  "inputs": {
+    "43-fi-960": {
+      "packet": {
+        "bytes": 21211,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-fi-960.packet.json",
+        "sha256": "1022b042ffe4ab74a25858d5e1bd6bdac4615f98e45c8b473a68489afde68e45"
+      },
+      "root": {
+        "bytes": 701865,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-fi-960.root.json",
+        "sha256": "fb28aee42dc642074c0b49a0a6a108b7dab7ff11a5c612bc4d6d4bcef0ab2ebb"
+      }
+    },
+    "43-fi-960-shuffle": {
+      "packet": {
+        "bytes": 21211,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-fi-960-shuffle.packet.json",
+        "sha256": "0b2b419cbaaf481ce4eacf0d331e7a4f06fe987a715b17dd62e9d0fcf4e5db61"
+      },
+      "root": {
+        "bytes": 701865,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-fi-960-shuffle.root.json",
+        "sha256": "fb28aee42dc642074c0b49a0a6a108b7dab7ff11a5c612bc4d6d4bcef0ab2ebb"
+      },
+      "shuffle": {
+        "changed": 57,
+        "messages": [
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 6
+          },
+          {
+            "attempts": 1,
+            "changed": 4,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 5,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 8,
+            "eligible": 9
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 8,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 5,
+            "eligible": 7
+          }
+        ],
+        "protected": 185,
+        "seed": 1695000900
+      }
+    },
+    "43-pilot-en-960": {
+      "packet": {
+        "bytes": 21192,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-pilot-en-960.packet.json",
+        "sha256": "bc4f714a85726191f5d4efadc1c7bc8f01a963386dcacb74b794c17bfa91e232"
+      },
+      "root": {
+        "bytes": 702774,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-pilot-en-960.root.json",
+        "sha256": "069f93f118f3573c3e849e1a017a85a758707f86dc9177e79f89ced4d8e1538b"
+      }
+    },
+    "43-pilot-en-960-shuffle": {
+      "packet": {
+        "bytes": 21192,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-pilot-en-960-shuffle.packet.json",
+        "sha256": "35999b5b4a35060e449a9ff1d907adf0f0111885e771bcfbc35c6bd570c5199f"
+      },
+      "root": {
+        "bytes": 702774,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-pilot-en-960-shuffle.root.json",
+        "sha256": "069f93f118f3573c3e849e1a017a85a758707f86dc9177e79f89ced4d8e1538b"
+      },
+      "shuffle": {
+        "changed": 57,
+        "messages": [
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 6
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 2,
+            "changed": 7,
+            "eligible": 9
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 8
+          },
+          {
+            "attempts": 2,
+            "changed": 8,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 5,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 7
+          }
+        ],
+        "protected": 185,
+        "seed": 1695000901
+      }
+    },
+    "43-pilot-en-new-960": {
+      "language": "en",
+      "packet": {
+        "bytes": 21151,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-pilot-en-new-960.packet.json",
+        "sha256": "6a9340e160c07e3b3655a5316c47def5d73604554e33fe77edf8f07f06db0891"
+      },
+      "root": {
+        "bytes": 704134,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-pilot-en-new-960.root.json",
+        "sha256": "b56c4bf95f19b9aedf7568081e4b139bb7d0100156cc3b9122dc27e056da778a"
+      },
+      "source": "PG:77309"
+    },
+    "43-pilot-en-new-960-shuffle": {
+      "language": "en",
+      "packet": {
+        "bytes": 21151,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-pilot-en-new-960-shuffle.packet.json",
+        "sha256": "f4092ea20dfcb3d9914a8e5e9e50093457db15905ca02e12ef94a4cbd0305cd2"
+      },
+      "root": {
+        "bytes": 704134,
+        "path": "generated/prefixrepair43_1695/solver/inputs/43-pilot-en-new-960-shuffle.root.json",
+        "sha256": "b56c4bf95f19b9aedf7568081e4b139bb7d0100156cc3b9122dc27e056da778a"
+      },
+      "shuffle": {
+        "changed": 55,
+        "messages": [
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 6
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 7
+          },
+          {
+            "attempts": 1,
+            "changed": 5,
+            "eligible": 7
+          },
+          {
+            "attempts": 3,
+            "changed": 6,
+            "eligible": 9
+          },
+          {
+            "attempts": 1,
+            "changed": 8,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 6,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 7,
+            "eligible": 8
+          },
+          {
+            "attempts": 1,
+            "changed": 4,
+            "eligible": 7
+          }
+        ],
+        "protected": 185,
+        "seed": 1695000003
+      }
+    }
+  },
+  "long_job_status": "long job: fulltextlong_1578_20261122 running, accepted 11-22 00:21Z, cap 48.0 h, log ~/eyeloop/longjob/job.log",
+  "new_plant_controls": {
+    "43-pilot-en-new-960": {
+      "domains": {
+        "highest_mask_bit": 43,
+        "masks": 37410,
+        "states": 843
+      },
+      "draw": {
+        "branch": 601,
+        "rejected_row_draws": 188,
+        "seeds": {
+          "branch": 1695000002,
+          "key": 1695000001,
+          "shuffle": 1695000003,
+          "text": 1695000000
+        }
+      },
+      "export_timing": {
+        "awake_seconds": 2.313737,
+        "cap_awake_seconds": 100,
+        "cpu_seconds": 1.735833,
+        "finished_utc": "2026-11-23T13:59:44.314+00:00",
+        "free_bytes_before": 168755200000,
+        "label": "export-43-pilot-en-new-960",
+        "launched_utc": "2026-11-23T13:59:42.000+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/prefixrepair43_1695/tmp/export-43-pilot-en-new-960-965295164.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 141983744,
+        "peak_sampled_threads": 1,
+        "pid": 96649,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      },
+      "physical": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      }
+    }
+  },
+  "remaining_awake_seconds": 12341.227,
+  "status": "PASS",
+  "utc": "2026-11-23T14:01:57.897+00:00",
+  "verified_frozen_dependencies": 59
+}
