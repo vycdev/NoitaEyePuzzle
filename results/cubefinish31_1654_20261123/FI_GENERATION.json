@@ -1,0 +1,167 @@
+{
+  "utc": "2026-11-23T02:16:21.890352+00:00",
+  "elapsed_awake_seconds": 2653.878447,
+  "remaining_awake_seconds": 8146.121553,
+  "status": "PASS",
+  "run": {
+    "utc": "2026-11-23T02:16:21.888596+00:00",
+    "elapsed_awake_seconds": 2653.876698,
+    "remaining_awake_seconds": 8146.123302,
+    "status": "PASS",
+    "launched": true,
+    "reaped": true,
+    "exit": 0,
+    "script": "cb1654_generate.py",
+    "started_utc": "2026-11-23T02:16:18.363522+00:00",
+    "deadline_awake": 923211.705141958,
+    "awake_seconds": 3.5232216670410708,
+    "free_disk_bytes": 135168000000,
+    "cpu_seconds": 3.077114,
+    "peak_rss_bytes": 75137024,
+    "output": {
+      "path": "generated/cube1654/outputs/fi_generation.json",
+      "bytes": 3059,
+      "sha256": "73ac389e6b264d9218ea3f546a41c55667a0a222bd1e9fae70d4b4a74885c03a"
+    }
+  },
+  "details": {
+    "status": "PASS",
+    "language": "fi",
+    "cards": 31,
+    "known_letters": 899,
+    "full_letters": 1027,
+    "nine_message_replay": true,
+    "floor_readers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "paired_openings": 36,
+    "suffix_histograms_matched": 9,
+    "shuffle_changes": [
+      {
+        "eligible": 12,
+        "changed": 12,
+        "attempts": 1
+      },
+      {
+        "eligible": 13,
+        "changed": 10,
+        "attempts": 1
+      },
+      {
+        "eligible": 14,
+        "changed": 12,
+        "attempts": 1
+      },
+      {
+        "eligible": 13,
+        "changed": 12,
+        "attempts": 1
+      },
+      {
+        "eligible": 17,
+        "changed": 16,
+        "attempts": 3
+      },
+      {
+        "eligible": 15,
+        "changed": 15,
+        "attempts": 10
+      },
+      {
+        "eligible": 15,
+        "changed": 13,
+        "attempts": 2
+      },
+      {
+        "eligible": 15,
+        "changed": 15,
+        "attempts": 1
+      },
+      {
+        "eligible": 14,
+        "changed": 12,
+        "attempts": 1
+      }
+    ],
+    "source_body": {
+      "path": "generated/cube1654/inputs/pg11940-body.txt",
+      "bytes": 658361,
+      "sha256": "a54694d17a2250889d808516ad6293c32c5779bba90b3d5390bf9af614a9f4be"
+    },
+    "worker_inputs": [
+      {
+        "path": "generated/cube1654/inputs/W4-31-FI1654-floor.json",
+        "bytes": 20714,
+        "sha256": "6786219d0fa82f5df8493ecbd5a22f6d6e8002329a05f218c4239aa0bee0d375"
+      },
+      {
+        "path": "generated/cube1654/inputs/W4-31-FI1654-floor-prefix.json",
+        "bytes": 17946,
+        "sha256": "8092892d086cd4a81206861dc8c309d8cda84dae005057a867c8fb8aa7e4d70a"
+      },
+      {
+        "path": "generated/cube1654/inputs/W4-31-FI1654-floor-shuffle.json",
+        "bytes": 20714,
+        "sha256": "839c05dc9b84c1ef142022bc0b1a15366d7d1bb2cc0f81160964d7b64ec35b45"
+      },
+      {
+        "path": "generated/cube1654/inputs/W4-31-FI1654-floor-shuffle-prefix.json",
+        "bytes": 17946,
+        "sha256": "8092892d086cd4a81206861dc8c309d8cda84dae005057a867c8fb8aa7e4d70a"
+      }
+    ],
+    "public_packets": [
+      {
+        "path": "generated/cube1654/inputs/W4-31-FI1654-floor-public.json",
+        "bytes": 14409,
+        "sha256": "2ee49ca97c64177d45512e90537d1dc3a9897a41e647ba19f6e6fb7d49a7e8d1"
+      },
+      {
+        "path": "generated/cube1654/inputs/W4-31-FI1654-floor-shuffle-public.json",
+        "bytes": 14278,
+        "sha256": "722f76aa3f1ebc262ad052bdf6b0111cfc285379333b39af48b0edd03d7c5f53"
+      }
+    ],
+    "answer_commitment": {
+      "path": "generated/cube1654/answers/W4-31-FI1654-floor.answer.json",
+      "bytes": 19970,
+      "sha256": "45934c8f93430b235213263d6243fe1d7d08c5df2e5695afeae5f32c354f0f50"
+    },
+    "seed_commitment": {
+      "path": "generated/cube1654/answers/fi31.master.bin",
+      "bytes": 32,
+      "sha256": "a4bdf8e24e5d425553588cd79a36c705ef09712460eafebef4ca7f7f7df1930b"
+    },
+    "nominal_windows": 18,
+    "copied_cells": 501,
+    "edited_comparisons": 14,
+    "relabelled_runs": 32,
+    "fixed_background_edges": 126
+  }
+}

@@ -1,0 +1,1506 @@
+{
+  "utc": "2026-11-23T02:48:22.106180+00:00",
+  "elapsed_awake_seconds": 4574.086306,
+  "remaining_awake_seconds": 6225.913694,
+  "status": "TIME_CAP",
+  "cap_seconds": 1920,
+  "effective_cap_seconds": 1920.0,
+  "awake_seconds": 1920.1905400840333,
+  "cpu_seconds": 1780.982598,
+  "prefix": {
+    "status": "RUNNING",
+    "stage": "conquer",
+    "elapsed_seconds": 1915.5269164580386,
+    "cpu_seconds": 1776.5073309999998,
+    "initial_cnf": {
+      "variables": 244473,
+      "clauses": 7768322,
+      "literals": 22859260
+    },
+    "sat": {
+      "restarts": 65276,
+      "conflicts": 855813,
+      "decisions": 2577570,
+      "propagations": 3002581877
+    },
+    "active_letters": 899,
+    "phases": {
+      "build": {
+        "awake_seconds": 33.269739042036235,
+        "cpu_seconds": 32.350017
+      },
+      "lookahead": {
+        "awake_seconds": 0.15284691599663347,
+        "plan": [
+          {
+            "letter": 0,
+            "site": 29,
+            "literal": -4473,
+            "propagated": [
+              342,
+              6313
+            ],
+            "score": 2165702
+          },
+          {
+            "letter": 0,
+            "site": 30,
+            "literal": -2658,
+            "propagated": [
+              342,
+              6313
+            ],
+            "score": 2165702
+          },
+          {
+            "letter": 19,
+            "site": 29,
+            "literal": -59684,
+            "propagated": [
+              342,
+              6313
+            ],
+            "score": 2165702
+          },
+          {
+            "letter": 26,
+            "site": 28,
+            "literal": -80003,
+            "propagated": [
+              215,
+              3522
+            ],
+            "score": 760968
+          },
+          {
+            "letter": 19,
+            "site": 27,
+            "literal": -59560,
+            "propagated": [
+              215,
+              3522
+            ],
+            "score": 760968
+          },
+          {
+            "letter": 0,
+            "site": 12,
+            "literal": -3419,
+            "propagated": [
+              104,
+              2730
+            ],
+            "score": 286755
+          },
+          {
+            "letter": 19,
+            "site": 20,
+            "literal": -59142,
+            "propagated": [
+              114,
+              2206
+            ],
+            "score": 253805
+          },
+          {
+            "letter": 8,
+            "site": 8,
+            "literal": -26536,
+            "propagated": [
+              90,
+              1805
+            ],
+            "score": 164346
+          },
+          {
+            "letter": 8,
+            "site": 0,
+            "literal": -26042,
+            "propagated": [
+              47,
+              1235
+            ],
+            "score": 59328
+          },
+          {
+            "letter": 8,
+            "site": 29,
+            "literal": -27814,
+            "propagated": [
+              41,
+              946
+            ],
+            "score": 39774
+          }
+        ],
+        "known_counts": {
+          "0": 157,
+          "26": 130,
+          "8": 78,
+          "19": 63
+        },
+        "scored": 124,
+        "forced": 0
+      }
+    },
+    "groups": [
+      {
+        "id": 0,
+        "depth": 0,
+        "parent_group": null,
+        "parent_cube": [],
+        "split_variables": [
+          {
+            "letter": 0,
+            "site": 29,
+            "literal": -4473,
+            "propagated": [
+              342,
+              6313
+            ],
+            "score": 2165702
+          },
+          {
+            "letter": 0,
+            "site": 30,
+            "literal": -2658,
+            "propagated": [
+              342,
+              6313
+            ],
+            "score": 2165702
+          },
+          {
+            "letter": 19,
+            "site": 29,
+            "literal": -59684,
+            "propagated": [
+              342,
+              6313
+            ],
+            "score": 2165702
+          },
+          {
+            "letter": 26,
+            "site": 28,
+            "literal": -80003,
+            "propagated": [
+              215,
+              3522
+            ],
+            "score": 760968
+          },
+          {
+            "letter": 19,
+            "site": 27,
+            "literal": -59560,
+            "propagated": [
+              215,
+              3522
+            ],
+            "score": 760968
+          },
+          {
+            "letter": 0,
+            "site": 12,
+            "literal": -3419,
+            "propagated": [
+              104,
+              2730
+            ],
+            "score": 286755
+          },
+          {
+            "letter": 19,
+            "site": 20,
+            "literal": -59142,
+            "propagated": [
+              114,
+              2206
+            ],
+            "score": 253805
+          },
+          {
+            "letter": 8,
+            "site": 8,
+            "literal": -26536,
+            "propagated": [
+              90,
+              1805
+            ],
+            "score": 164346
+          },
+          {
+            "letter": 8,
+            "site": 0,
+            "literal": -26042,
+            "propagated": [
+              47,
+              1235
+            ],
+            "score": 59328
+          },
+          {
+            "letter": 8,
+            "site": 29,
+            "literal": -27814,
+            "propagated": [
+              41,
+              946
+            ],
+            "score": 39774
+          }
+        ],
+        "split_at_seconds": 33.868306583026424,
+        "leaves": 1024,
+        "children": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "unit_probes": 243,
+        "unit_refuted": 912,
+        "refuted": 1017,
+        "refuted_prefixes": 115,
+        "solved": 0,
+        "partition_awake_seconds": 0.43919620907399803,
+        "partition_cpu_seconds": 0.4319360000000003
+      },
+      {
+        "id": 1,
+        "depth": 1,
+        "parent_group": 0,
+        "parent_cube": [
+          4473,
+          2658,
+          59684,
+          80003,
+          59560,
+          3419,
+          59142,
+          -26536,
+          26042,
+          27814
+        ],
+        "split_variables": [
+          {
+            "letter": 0,
+            "site": 0,
+            "literal": -2675,
+            "propagated": [
+              191,
+              2242
+            ],
+            "score": 430656
+          },
+          {
+            "letter": 19,
+            "site": 0,
+            "literal": -57910,
+            "propagated": [
+              191,
+              2242
+            ],
+            "score": 430656
+          },
+          {
+            "letter": 0,
+            "site": 11,
+            "literal": -3357,
+            "propagated": [
+              74,
+              1101
+            ],
+            "score": 82650
+          },
+          {
+            "letter": 26,
+            "site": 10,
+            "literal": -78901,
+            "propagated": [
+              69,
+              1011
+            ],
+            "score": 70840
+          },
+          {
+            "letter": 19,
+            "site": 11,
+            "literal": -58592,
+            "propagated": [
+              69,
+              1011
+            ],
+            "score": 70840
+          },
+          {
+            "letter": 0,
+            "site": 14,
+            "literal": -3543,
+            "propagated": [
+              66,
+              992
+            ],
+            "score": 66531
+          },
+          {
+            "letter": 8,
+            "site": 11,
+            "literal": -26698,
+            "propagated": [
+              61,
+              744
+            ],
+            "score": 46190
+          },
+          {
+            "letter": 26,
+            "site": 21,
+            "literal": -79583,
+            "propagated": [
+              42,
+              756
+            ],
+            "score": 32551
+          },
+          {
+            "letter": 26,
+            "site": 29,
+            "literal": -80049,
+            "propagated": [
+              32,
+              734
+            ],
+            "score": 24255
+          },
+          {
+            "letter": 19,
+            "site": 22,
+            "literal": -59250,
+            "propagated": [
+              38,
+              598
+            ],
+            "score": 23361
+          }
+        ],
+        "split_at_seconds": 715.7135516670533,
+        "leaves": 1024,
+        "children": [],
+        "unit_probes": 531,
+        "unit_refuted": 768,
+        "refuted": 988,
+        "refuted_prefixes": 230,
+        "solved": 0,
+        "partition_awake_seconds": 1.177723833010532,
+        "partition_cpu_seconds": 1.169130999999993,
+        "trigger_round": 16,
+        "stall_seconds": 94.03346312500071
+      },
+      {
+        "id": 2,
+        "depth": 1,
+        "parent_group": 0,
+        "parent_cube": [
+          4473,
+          2658,
+          59684,
+          80003,
+          59560,
+          3419,
+          59142,
+          -26536,
+          -26042,
+          27814
+        ],
+        "split_variables": [
+          {
+            "letter": 8,
+            "site": 11,
+            "literal": -26698,
+            "propagated": [
+              991,
+              693
+            ],
+            "score": 688448
+          },
+          {
+            "letter": 0,
+            "site": 0,
+            "literal": -2675,
+            "propagated": [
+              191,
+              2122
+            ],
+            "score": 407616
+          },
+          {
+            "letter": 19,
+            "site": 0,
+            "literal": -57910,
+            "propagated": [
+              191,
+              2122
+            ],
+            "score": 407616
+          },
+          {
+            "letter": 8,
+            "site": 12,
+            "literal": -26760,
+            "propagated": [
+              752,
+              417
+            ],
+            "score": 314754
+          },
+          {
+            "letter": 8,
+            "site": 22,
+            "literal": -27380,
+            "propagated": [
+              805,
+              263
+            ],
+            "score": 212784
+          },
+          {
+            "letter": 0,
+            "site": 11,
+            "literal": -3357,
+            "propagated": [
+              74,
+              1101
+            ],
+            "score": 82650
+          },
+          {
+            "letter": 0,
+            "site": 14,
+            "literal": -3543,
+            "propagated": [
+              66,
+              1057
+            ],
+            "score": 70886
+          },
+          {
+            "letter": 26,
+            "site": 10,
+            "literal": -78901,
+            "propagated": [
+              69,
+              1011
+            ],
+            "score": 70840
+          },
+          {
+            "letter": 19,
+            "site": 11,
+            "literal": -58592,
+            "propagated": [
+              69,
+              1011
+            ],
+            "score": 70840
+          },
+          {
+            "letter": 26,
+            "site": 21,
+            "literal": -79583,
+            "propagated": [
+              42,
+              756
+            ],
+            "score": 32551
+          }
+        ],
+        "split_at_seconds": 717.3810710830148,
+        "leaves": 1024,
+        "children": [],
+        "unit_probes": 403,
+        "unit_refuted": 896,
+        "refuted": 1007,
+        "refuted_prefixes": 185,
+        "solved": 0,
+        "partition_awake_seconds": 0.8495432089548558,
+        "partition_cpu_seconds": 0.8408480000000509,
+        "trigger_round": 16,
+        "stall_seconds": 94.03346312500071
+      },
+      {
+        "id": 3,
+        "depth": 1,
+        "parent_group": 0,
+        "parent_cube": [
+          4473,
+          2658,
+          59684,
+          80003,
+          59560,
+          3419,
+          -59142,
+          -26536,
+          26042,
+          27814
+        ],
+        "split_variables": [
+          {
+            "letter": 19,
+            "site": 0,
+            "literal": -57910,
+            "propagated": [
+              206,
+              1674
+            ],
+            "score": 346725
+          },
+          {
+            "letter": 0,
+            "site": 0,
+            "literal": -2675,
+            "propagated": [
+              138,
+              2203
+            ],
+            "score": 306356
+          },
+          {
+            "letter": 0,
+            "site": 9,
+            "literal": -3233,
+            "propagated": [
+              83,
+              1102
+            ],
+            "score": 92652
+          },
+          {
+            "letter": 0,
+            "site": 11,
+            "literal": -3357,
+            "propagated": [
+              76,
+              1193
+            ],
+            "score": 91938
+          },
+          {
+            "letter": 26,
+            "site": 10,
+            "literal": -78901,
+            "propagated": [
+              71,
+              1029
+            ],
+            "score": 74160
+          },
+          {
+            "letter": 19,
+            "site": 11,
+            "literal": -58592,
+            "propagated": [
+              71,
+              1029
+            ],
+            "score": 74160
+          },
+          {
+            "letter": 8,
+            "site": 11,
+            "literal": -26698,
+            "propagated": [
+              61,
+              744
+            ],
+            "score": 46190
+          },
+          {
+            "letter": 19,
+            "site": 22,
+            "literal": -59250,
+            "propagated": [
+              63,
+              679
+            ],
+            "score": 43520
+          },
+          {
+            "letter": 26,
+            "site": 21,
+            "literal": -79583,
+            "propagated": [
+              42,
+              774
+            ],
+            "score": 33325
+          },
+          {
+            "letter": 26,
+            "site": 29,
+            "literal": -80049,
+            "propagated": [
+              32,
+              732
+            ],
+            "score": 24189
+          }
+        ],
+        "split_at_seconds": 719.2858159580501,
+        "leaves": 1024,
+        "children": [],
+        "unit_probes": 499,
+        "unit_refuted": 809,
+        "refuted": 1012,
+        "refuted_prefixes": 238,
+        "solved": 0,
+        "partition_awake_seconds": 1.173075459082611,
+        "partition_cpu_seconds": 1.1622569999999541,
+        "trigger_round": 16,
+        "stall_seconds": 94.03346312500071
+      },
+      {
+        "id": 4,
+        "depth": 1,
+        "parent_group": 0,
+        "parent_cube": [
+          4473,
+          2658,
+          59684,
+          80003,
+          59560,
+          3419,
+          -59142,
+          -26536,
+          -26042,
+          27814
+        ],
+        "split_variables": [
+          {
+            "letter": 8,
+            "site": 11,
+            "literal": -26698,
+            "propagated": [
+              995,
+              693
+            ],
+            "score": 691224
+          },
+          {
+            "letter": 19,
+            "site": 0,
+            "literal": -57910,
+            "propagated": [
+              193,
+              1749
+            ],
+            "score": 339500
+          },
+          {
+            "letter": 8,
+            "site": 12,
+            "literal": -26760,
+            "propagated": [
+              752,
+              421
+            ],
+            "score": 317766
+          },
+          {
+            "letter": 0,
+            "site": 0,
+            "literal": -2675,
+            "propagated": [
+              127,
+              2226
+            ],
+            "score": 285056
+          },
+          {
+            "letter": 8,
+            "site": 22,
+            "literal": -27380,
+            "propagated": [
+              800,
+              263
+            ],
+            "score": 211464
+          },
+          {
+            "letter": 0,
+            "site": 11,
+            "literal": -3357,
+            "propagated": [
+              76,
+              1193
+            ],
+            "score": 91938
+          },
+          {
+            "letter": 0,
+            "site": 14,
+            "literal": -3543,
+            "propagated": [
+              68,
+              1141
+            ],
+            "score": 78798
+          },
+          {
+            "letter": 26,
+            "site": 10,
+            "literal": -78901,
+            "propagated": [
+              71,
+              908
+            ],
+            "score": 65448
+          },
+          {
+            "letter": 19,
+            "site": 22,
+            "literal": -59250,
+            "propagated": [
+              63,
+              679
+            ],
+            "score": 43520
+          },
+          {
+            "letter": 26,
+            "site": 21,
+            "literal": -79583,
+            "propagated": [
+              42,
+              774
+            ],
+            "score": 33325
+          }
+        ],
+        "split_at_seconds": 720.9770127079682,
+        "leaves": 1024,
+        "children": [],
+        "unit_probes": 503,
+        "unit_refuted": 800,
+        "refuted": 1009,
+        "refuted_prefixes": 237,
+        "solved": 0,
+        "partition_awake_seconds": 1.050437792087905,
+        "partition_cpu_seconds": 1.0403430000000071,
+        "trigger_round": 16,
+        "stall_seconds": 94.03346312500071
+      },
+      {
+        "id": 5,
+        "depth": 1,
+        "parent_group": 0,
+        "parent_cube": [
+          4473,
+          2658,
+          59684,
+          80003,
+          59560,
+          -3419,
+          59142,
+          -26536,
+          26042,
+          27814
+        ],
+        "split_variables": [
+          {
+            "letter": 0,
+            "site": 0,
+            "literal": -2675,
+            "propagated": [
+              192,
+              2201
+            ],
+            "score": 424986
+          },
+          {
+            "letter": 19,
+            "site": 0,
+            "literal": -57910,
+            "propagated": [
+              192,
+              2201
+            ],
+            "score": 424986
+          },
+          {
+            "letter": 0,
+            "site": 11,
+            "literal": -3357,
+            "propagated": [
+              80,
+              1101
+            ],
+            "score": 89262
+          },
+          {
+            "letter": 0,
+            "site": 14,
+            "literal": -3543,
+            "propagated": [
+              73,
+              1131
+            ],
+            "score": 83768
+          },
+          {
+            "letter": 26,
+            "site": 10,
+            "literal": -78901,
+            "propagated": [
+              69,
+              834
+            ],
+            "score": 58450
+          },
+          {
+            "letter": 26,
+            "site": 21,
+            "literal": -79583,
+            "propagated": [
+              42,
+              760
+            ],
+            "score": 32723
+          },
+          {
+            "letter": 19,
+            "site": 11,
+            "literal": -58592,
+            "propagated": [
+              26,
+              1040
+            ],
+            "score": 28107
+          },
+          {
+            "letter": 8,
+            "site": 11,
+            "literal": -26698,
+            "propagated": [
+              35,
+              743
+            ],
+            "score": 26784
+          },
+          {
+            "letter": 26,
+            "site": 29,
+            "literal": -80049,
+            "propagated": [
+              32,
+              733
+            ],
+            "score": 24222
+          },
+          {
+            "letter": 19,
+            "site": 22,
+            "literal": -59250,
+            "propagated": [
+              38,
+              612
+            ],
+            "score": 23907
+          }
+        ],
+        "split_at_seconds": 723.5223452079808,
+        "leaves": 1024,
+        "children": [],
+        "unit_probes": 757,
+        "unit_refuted": 684,
+        "refuted": 1008,
+        "refuted_prefixes": 363,
+        "solved": 0,
+        "partition_awake_seconds": 1.8068046249682084,
+        "partition_cpu_seconds": 1.7894000000000005,
+        "trigger_round": 16,
+        "stall_seconds": 94.03346312500071
+      },
+      {
+        "id": 6,
+        "depth": 1,
+        "parent_group": 0,
+        "parent_cube": [
+          4473,
+          2658,
+          59684,
+          -80003,
+          -59560,
+          3419,
+          59142,
+          -26536,
+          26042,
+          27814
+        ],
+        "split_variables": [
+          {
+            "letter": 0,
+            "site": 0,
+            "literal": -2675,
+            "propagated": [
+              192,
+              2299
+            ],
+            "score": 443900
+          },
+          {
+            "letter": 19,
+            "site": 0,
+            "literal": -57910,
+            "propagated": [
+              192,
+              2299
+            ],
+            "score": 443900
+          },
+          {
+            "letter": 26,
+            "site": 21,
+            "literal": -79583,
+            "propagated": [
+              161,
+              757
+            ],
+            "score": 122796
+          },
+          {
+            "letter": 26,
+            "site": 29,
+            "literal": -80049,
+            "propagated": [
+              151,
+              735
+            ],
+            "score": 111872
+          },
+          {
+            "letter": 26,
+            "site": 0,
+            "literal": -78281,
+            "propagated": [
+              157,
+              630
+            ],
+            "score": 99698
+          },
+          {
+            "letter": 0,
+            "site": 14,
+            "literal": -3543,
+            "propagated": [
+              69,
+              1190
+            ],
+            "score": 83370
+          },
+          {
+            "letter": 0,
+            "site": 11,
+            "literal": -3357,
+            "propagated": [
+              74,
+              1101
+            ],
+            "score": 82650
+          },
+          {
+            "letter": 19,
+            "site": 22,
+            "literal": -59250,
+            "propagated": [
+              63,
+              730
+            ],
+            "score": 46784
+          },
+          {
+            "letter": 8,
+            "site": 11,
+            "literal": -26698,
+            "propagated": [
+              61,
+              720
+            ],
+            "score": 44702
+          },
+          {
+            "letter": 19,
+            "site": 11,
+            "literal": -58592,
+            "propagated": [
+              28,
+              1129
+            ],
+            "score": 32770
+          }
+        ],
+        "split_at_seconds": 726.1464980830206,
+        "leaves": 1024,
+        "children": [],
+        "unit_probes": 903,
+        "unit_refuted": 696,
+        "refuted": 1009,
+        "refuted_prefixes": 437,
+        "solved": 0,
+        "partition_awake_seconds": 2.027119542006403,
+        "partition_cpu_seconds": 1.9875630000000228,
+        "trigger_round": 16,
+        "stall_seconds": 94.03346312500071
+      },
+      {
+        "id": 7,
+        "depth": 1,
+        "parent_group": 0,
+        "parent_cube": [
+          4473,
+          2658,
+          59684,
+          -80003,
+          -59560,
+          3419,
+          59142,
+          -26536,
+          -26042,
+          27814
+        ],
+        "split_variables": [
+          {
+            "letter": 8,
+            "site": 11,
+            "literal": -26698,
+            "propagated": [
+              1095,
+              669
+            ],
+            "score": 734320
+          },
+          {
+            "letter": 0,
+            "site": 0,
+            "literal": -2675,
+            "propagated": [
+              192,
+              2413
+            ],
+            "score": 465902
+          },
+          {
+            "letter": 19,
+            "site": 0,
+            "literal": -57910,
+            "propagated": [
+              192,
+              2413
+            ],
+            "score": 465902
+          },
+          {
+            "letter": 8,
+            "site": 12,
+            "literal": -26760,
+            "propagated": [
+              728,
+              417
+            ],
+            "score": 304722
+          },
+          {
+            "letter": 8,
+            "site": 4,
+            "literal": -26290,
+            "propagated": [
+              741,
+              351
+            ],
+            "score": 261184
+          },
+          {
+            "letter": 26,
+            "site": 21,
+            "literal": -79583,
+            "propagated": [
+              161,
+              757
+            ],
+            "score": 122796
+          },
+          {
+            "letter": 26,
+            "site": 29,
+            "literal": -80049,
+            "propagated": [
+              151,
+              735
+            ],
+            "score": 111872
+          },
+          {
+            "letter": 26,
+            "site": 0,
+            "literal": -78281,
+            "propagated": [
+              157,
+              628
+            ],
+            "score": 99382
+          },
+          {
+            "letter": 0,
+            "site": 11,
+            "literal": -3357,
+            "propagated": [
+              74,
+              1101
+            ],
+            "score": 82650
+          },
+          {
+            "letter": 0,
+            "site": 14,
+            "literal": -3543,
+            "propagated": [
+              69,
+              1123
+            ],
+            "score": 78680
+          }
+        ],
+        "split_at_seconds": 727.5098349170294,
+        "leaves": 1024,
+        "children": [],
+        "unit_probes": 483,
+        "unit_refuted": 800,
+        "refuted": 1012,
+        "refuted_prefixes": 230,
+        "solved": 0,
+        "partition_awake_seconds": 0.8221751659875736,
+        "partition_cpu_seconds": 0.8154489999999441,
+        "trigger_round": 16,
+        "stall_seconds": 94.03346312500071
+      }
+    ],
+    "partition_depths": {
+      "0": {
+        "leaves": 1024,
+        "refuted": 1017,
+        "solved": 0,
+        "open": 0,
+        "resplit": 7,
+        "refuted_prefixes": 115
+      },
+      "1": {
+        "leaves": 7168,
+        "refuted": 7045,
+        "solved": 0,
+        "open": 123,
+        "resplit": 0,
+        "refuted_prefixes": 1920
+      }
+    },
+    "root": {
+      "refuted": 1017,
+      "solved": 0,
+      "open": 7
+    },
+    "levels": [
+      {
+        "round": 1,
+        "depth": 0,
+        "conflict_budget": 8,
+        "tried": 112,
+        "refuted": 32,
+        "solved": 0,
+        "deferred": 80,
+        "conflicts": 821,
+        "cpu_seconds": 12.593732999999965,
+        "awake_seconds": 12.99760275206063
+      },
+      {
+        "round": 2,
+        "depth": 0,
+        "conflict_budget": 32,
+        "tried": 80,
+        "refuted": 11,
+        "solved": 0,
+        "deferred": 69,
+        "conflicts": 2381,
+        "cpu_seconds": 8.10351499999998,
+        "awake_seconds": 8.270427662297152
+      },
+      {
+        "round": 3,
+        "depth": 0,
+        "conflict_budget": 128,
+        "tried": 69,
+        "refuted": 17,
+        "solved": 0,
+        "deferred": 52,
+        "conflicts": 7557,
+        "cpu_seconds": 43.123796999999975,
+        "awake_seconds": 44.1860193334287
+      },
+      {
+        "round": 4,
+        "depth": 0,
+        "conflict_budget": 512,
+        "tried": 52,
+        "refuted": 15,
+        "solved": 0,
+        "deferred": 37,
+        "conflicts": 20690,
+        "cpu_seconds": 43.857269999999986,
+        "awake_seconds": 44.80351779574994
+      },
+      {
+        "round": 5,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 37,
+        "refuted": 20,
+        "solved": 0,
+        "deferred": 17,
+        "conflicts": 47654,
+        "cpu_seconds": 112.30171299999998,
+        "awake_seconds": 115.29134233214427
+      },
+      {
+        "round": 6,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 17,
+        "refuted": 3,
+        "solved": 0,
+        "deferred": 14,
+        "conflicts": 31367,
+        "cpu_seconds": 81.97892099999993,
+        "awake_seconds": 83.68285808083601
+      },
+      {
+        "round": 7,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 14,
+        "refuted": 1,
+        "solved": 0,
+        "deferred": 13,
+        "conflicts": 28664,
+        "cpu_seconds": 53.88574500000004,
+        "awake_seconds": 54.726252833148465
+      },
+      {
+        "round": 8,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 13,
+        "refuted": 1,
+        "solved": 0,
+        "deferred": 12,
+        "conflicts": 26208,
+        "cpu_seconds": 51.402952000000084,
+        "awake_seconds": 52.36665274912957
+      },
+      {
+        "round": 9,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 12,
+        "refuted": 0,
+        "solved": 0,
+        "deferred": 12,
+        "conflicts": 24588,
+        "cpu_seconds": 45.1134889999999,
+        "awake_seconds": 45.92546220787335
+      },
+      {
+        "round": 10,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 12,
+        "refuted": 2,
+        "solved": 0,
+        "deferred": 10,
+        "conflicts": 24401,
+        "cpu_seconds": 40.661863999999866,
+        "awake_seconds": 41.66340291593224
+      },
+      {
+        "round": 11,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 10,
+        "refuted": 2,
+        "solved": 0,
+        "deferred": 8,
+        "conflicts": 18944,
+        "cpu_seconds": 28.911088999999834,
+        "awake_seconds": 29.2823434980819
+      },
+      {
+        "round": 12,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 8,
+        "refuted": 0,
+        "solved": 0,
+        "deferred": 8,
+        "conflicts": 16395,
+        "cpu_seconds": 36.36965000000009,
+        "awake_seconds": 36.87135824910365
+      },
+      {
+        "round": 13,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 8,
+        "refuted": 1,
+        "solved": 0,
+        "deferred": 7,
+        "conflicts": 15747,
+        "cpu_seconds": 21.370795000000044,
+        "awake_seconds": 21.607443999149837
+      },
+      {
+        "round": 14,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 7,
+        "refuted": 0,
+        "solved": 0,
+        "deferred": 7,
+        "conflicts": 14343,
+        "cpu_seconds": 22.05228200000022,
+        "awake_seconds": 22.374046208919026
+      },
+      {
+        "round": 15,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 7,
+        "refuted": 0,
+        "solved": 0,
+        "deferred": 7,
+        "conflicts": 14341,
+        "cpu_seconds": 28.31036099999983,
+        "awake_seconds": 29.40315658506006
+      },
+      {
+        "round": 16,
+        "depth": 0,
+        "conflict_budget": 2048,
+        "tried": 7,
+        "refuted": 0,
+        "solved": 0,
+        "deferred": 7,
+        "conflicts": 14343,
+        "cpu_seconds": 35.403638,
+        "awake_seconds": 35.838615542976186
+      },
+      {
+        "round": 17,
+        "depth": 1,
+        "conflict_budget": 8,
+        "tried": 1715,
+        "refuted": 341,
+        "solved": 0,
+        "deferred": 1374,
+        "conflicts": 13313,
+        "cpu_seconds": 50.38542900000289,
+        "awake_seconds": 51.089674211107194
+      },
+      {
+        "round": 18,
+        "depth": 1,
+        "conflict_budget": 32,
+        "tried": 1374,
+        "refuted": 422,
+        "solved": 0,
+        "deferred": 952,
+        "conflicts": 35548,
+        "cpu_seconds": 65.7362830000011,
+        "awake_seconds": 66.87430953676812
+      },
+      {
+        "round": 19,
+        "depth": 1,
+        "conflict_budget": 128,
+        "tried": 952,
+        "refuted": 383,
+        "solved": 0,
+        "deferred": 569,
+        "conflicts": 93120,
+        "cpu_seconds": 205.5150910000002,
+        "awake_seconds": 253.43491982494015
+      },
+      {
+        "round": 20,
+        "depth": 1,
+        "conflict_budget": 512,
+        "tried": 569,
+        "refuted": 325,
+        "solved": 0,
+        "deferred": 244,
+        "conflicts": 183143,
+        "cpu_seconds": 336.6952669999978,
+        "awake_seconds": 400.82738970487844
+      },
+      {
+        "round": 21,
+        "depth": 1,
+        "conflict_budget": 2048,
+        "tried": 183,
+        "refuted": 121,
+        "solved": 0,
+        "deferred": 62,
+        "conflicts": 222050,
+        "cpu_seconds": 404.04918300000054,
+        "awake_seconds": 413.989426369546
+      }
+    ],
+    "solved_cube": null,
+    "verified_at_awake": null,
+    "last_closure_seconds": 1915.5268878330244,
+    "peak_rss_bytes": 4363173888,
+    "time_to_verified_seconds": null
+  },
+  "ending": {
+    "status": null,
+    "rule": null,
+    "endings_found": null,
+    "seed_legal": null,
+    "first_seconds": null,
+    "exhausted": null,
+    "pool": null,
+    "witness_present": false
+  },
+  "prefix_run": {
+    "utc": "2026-11-23T02:48:22.102756+00:00",
+    "elapsed_awake_seconds": 4574.080136,
+    "remaining_awake_seconds": 6225.919864,
+    "status": "TIME_CAP",
+    "launched": true,
+    "reaped": true,
+    "exit": -9,
+    "script": "cb1654_worker.py",
+    "started_utc": "2026-11-23T02:16:21.907637+00:00",
+    "deadline_awake": 925015.249058041,
+    "awake_seconds": 1920.1804839170072,
+    "free_disk_bytes": 135168000000,
+    "cpu_seconds": 1780.982598,
+    "peak_rss_bytes": 4363173888,
+    "output": {
+      "path": "generated/cube1654/outputs/fi31_prefix.json",
+      "bytes": 29507,
+      "sha256": "6b315f5f2cf0abd566e6a1a767e4317246a26b95e837d13be30c984a16e55add"
+    }
+  },
+  "ending_run": null
+}
