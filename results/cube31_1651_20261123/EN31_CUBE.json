@@ -1,0 +1,784 @@
+{
+  "utc": "2026-11-23T01:26:04.330469+00:00",
+  "elapsed_awake_seconds": 1743.321524,
+  "remaining_awake_seconds": 7256.678476,
+  "status": "TIME_CAP",
+  "arm": "cube",
+  "cap_seconds": 1200,
+  "effective_cap_seconds": 1200.0,
+  "start_awake": 918877.398294416,
+  "deadline_awake": 920077.398294416,
+  "awake_seconds": 1200.2855305420235,
+  "cpu_seconds": 1173.631451,
+  "peak_rss_bytes": 4338761728,
+  "prefix": {
+    "status": "RUNNING",
+    "stage": "conquer",
+    "elapsed_seconds": 1196.2298082089983,
+    "cpu_seconds": 1169.729687,
+    "initial_cnf": {
+      "variables": 244999,
+      "clauses": 7774441,
+      "literals": 22875439
+    },
+    "sat": {
+      "restarts": 33417,
+      "conflicts": 557212,
+      "decisions": 1595902,
+      "propagations": 1817181275
+    },
+    "active_by_body": [
+      86,
+      89,
+      103,
+      88,
+      119,
+      108,
+      103,
+      104,
+      99
+    ],
+    "active_letters": 899,
+    "split_variables": [
+      {
+        "letter": 26,
+        "site": 28,
+        "literal": -79954,
+        "propagated": [
+          204,
+          3244
+        ],
+        "score": 665225
+      },
+      {
+        "letter": 0,
+        "site": 17,
+        "literal": -3733,
+        "propagated": [
+          147,
+          1956
+        ],
+        "score": 289636
+      },
+      {
+        "letter": 26,
+        "site": 0,
+        "literal": -78236,
+        "propagated": [
+          125,
+          2258
+        ],
+        "score": 284634
+      },
+      {
+        "letter": 26,
+        "site": 8,
+        "literal": -78732,
+        "propagated": [
+          74,
+          2003
+        ],
+        "score": 150300
+      },
+      {
+        "letter": 0,
+        "site": 12,
+        "literal": -3423,
+        "propagated": [
+          92,
+          1541
+        ],
+        "score": 143406
+      },
+      {
+        "letter": 0,
+        "site": 30,
+        "literal": -2660,
+        "propagated": [
+          83,
+          1687
+        ],
+        "score": 141792
+      },
+      {
+        "letter": 4,
+        "site": 29,
+        "literal": -16120,
+        "propagated": [
+          61,
+          1572
+        ],
+        "score": 97526
+      },
+      {
+        "letter": 19,
+        "site": 29,
+        "literal": -59653,
+        "propagated": [
+          46,
+          1181
+        ],
+        "score": 55554
+      },
+      {
+        "letter": 19,
+        "site": 8,
+        "literal": -58373,
+        "propagated": [
+          46,
+          920
+        ],
+        "score": 43287
+      },
+      {
+        "letter": 19,
+        "site": 19,
+        "literal": -59055,
+        "propagated": [
+          36,
+          581
+        ],
+        "score": 21534
+      }
+    ],
+    "lookahead": {
+      "known_counts": {
+        "26": 184,
+        "19": 83,
+        "4": 65,
+        "0": 62
+      },
+      "scored": 122,
+      "forced": 0,
+      "fixed_at_awake": 918913.526282208
+    },
+    "depth": 10,
+    "full_cube_count": 1024,
+    "phases": {
+      "build": {
+        "awake_seconds": 33.459016583976336,
+        "cpu_seconds": 32.420546
+      },
+      "lookahead": {
+        "awake_seconds": 0.11483729106839746,
+        "cpu_seconds": 0.1128750000000025
+      },
+      "unit_propagation": {
+        "awake_seconds": 3.369622666039504,
+        "cpu_seconds": 2.6491120000000024,
+        "tested_prefixes": 1663,
+        "refuted_prefixes": 192,
+        "refuted_leaves": 384,
+        "survivors": 640,
+        "refuted_share": 0.375,
+        "sat": {
+          "restarts": 0,
+          "conflicts": 128,
+          "decisions": 0,
+          "propagations": 13985427
+        }
+      }
+    },
+    "levels": [
+      {
+        "round": 1,
+        "conflict_budget": 8,
+        "entering": 640,
+        "tried": 640,
+        "refuted": 191,
+        "refuted_share_attempted": 0.2984375,
+        "solved": 0,
+        "deferred": 449,
+        "cpu_seconds": 24.070804000000003,
+        "awake_seconds": 24.65315270901192,
+        "conflicts": 4636
+      },
+      {
+        "round": 2,
+        "conflict_budget": 32,
+        "entering": 449,
+        "tried": 449,
+        "refuted": 193,
+        "refuted_share_attempted": 0.4298440979955457,
+        "solved": 0,
+        "deferred": 256,
+        "cpu_seconds": 50.061862,
+        "awake_seconds": 51.47702699992806,
+        "conflicts": 9923
+      },
+      {
+        "round": 3,
+        "conflict_budget": 128,
+        "entering": 256,
+        "tried": 256,
+        "refuted": 134,
+        "refuted_share_attempted": 0.5234375,
+        "solved": 0,
+        "deferred": 122,
+        "cpu_seconds": 56.357547999999994,
+        "awake_seconds": 58.15984374994878,
+        "conflicts": 20699
+      },
+      {
+        "round": 4,
+        "conflict_budget": 512,
+        "entering": 122,
+        "tried": 122,
+        "refuted": 57,
+        "refuted_share_attempted": 0.4672131147540984,
+        "solved": 0,
+        "deferred": 65,
+        "cpu_seconds": 100.36812599999996,
+        "awake_seconds": 104.28768666589167,
+        "conflicts": 42416
+      },
+      {
+        "round": 5,
+        "conflict_budget": 2048,
+        "entering": 65,
+        "tried": 65,
+        "refuted": 44,
+        "refuted_share_attempted": 0.676923076923077,
+        "solved": 0,
+        "deferred": 21,
+        "cpu_seconds": 138.72861799999998,
+        "awake_seconds": 141.62647345801815,
+        "conflicts": 79662
+      },
+      {
+        "round": 6,
+        "conflict_budget": 2048,
+        "entering": 21,
+        "tried": 21,
+        "refuted": 2,
+        "refuted_share_attempted": 0.09523809523809523,
+        "solved": 0,
+        "deferred": 19,
+        "cpu_seconds": 88.96213399999999,
+        "awake_seconds": 90.584915708052,
+        "conflicts": 41937
+      },
+      {
+        "round": 7,
+        "conflict_budget": 2048,
+        "entering": 19,
+        "tried": 19,
+        "refuted": 2,
+        "refuted_share_attempted": 0.10526315789473684,
+        "solved": 0,
+        "deferred": 17,
+        "cpu_seconds": 73.98642300000006,
+        "awake_seconds": 77.01532983302604,
+        "conflicts": 37257
+      },
+      {
+        "round": 8,
+        "conflict_budget": 2048,
+        "entering": 17,
+        "tried": 17,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 17,
+        "cpu_seconds": 54.639260000000036,
+        "awake_seconds": 55.307505332981236,
+        "conflicts": 34852
+      },
+      {
+        "round": 9,
+        "conflict_budget": 2048,
+        "entering": 17,
+        "tried": 17,
+        "refuted": 2,
+        "refuted_share_attempted": 0.11764705882352941,
+        "solved": 0,
+        "deferred": 15,
+        "cpu_seconds": 67.27518399999997,
+        "awake_seconds": 68.06747816607822,
+        "conflicts": 33461
+      },
+      {
+        "round": 10,
+        "conflict_budget": 2048,
+        "entering": 15,
+        "tried": 15,
+        "refuted": 4,
+        "refuted_share_attempted": 0.26666666666666666,
+        "solved": 0,
+        "deferred": 11,
+        "cpu_seconds": 48.80707700000005,
+        "awake_seconds": 50.11336716695223,
+        "conflicts": 27511
+      },
+      {
+        "round": 11,
+        "conflict_budget": 2048,
+        "entering": 11,
+        "tried": 11,
+        "refuted": 2,
+        "refuted_share_attempted": 0.18181818181818182,
+        "solved": 0,
+        "deferred": 9,
+        "cpu_seconds": 30.838375999999926,
+        "awake_seconds": 31.444226583931595,
+        "conflicts": 21837
+      },
+      {
+        "round": 12,
+        "conflict_budget": 2048,
+        "entering": 9,
+        "tried": 9,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 9,
+        "cpu_seconds": 44.32364599999994,
+        "awake_seconds": 44.68749824992847,
+        "conflicts": 18440
+      },
+      {
+        "round": 13,
+        "conflict_budget": 2048,
+        "entering": 9,
+        "tried": 9,
+        "refuted": 1,
+        "refuted_share_attempted": 0.1111111111111111,
+        "solved": 0,
+        "deferred": 8,
+        "cpu_seconds": 25.86062199999992,
+        "awake_seconds": 27.044583208975382,
+        "conflicts": 17683
+      },
+      {
+        "round": 14,
+        "conflict_budget": 2048,
+        "entering": 8,
+        "tried": 8,
+        "refuted": 1,
+        "refuted_share_attempted": 0.125,
+        "solved": 0,
+        "deferred": 7,
+        "cpu_seconds": 36.23139299999991,
+        "awake_seconds": 36.907237124978565,
+        "conflicts": 14707
+      },
+      {
+        "round": 15,
+        "conflict_budget": 2048,
+        "entering": 7,
+        "tried": 7,
+        "refuted": 1,
+        "refuted_share_attempted": 0.14285714285714285,
+        "solved": 0,
+        "deferred": 6,
+        "cpu_seconds": 25.172375999999986,
+        "awake_seconds": 25.506721667014062,
+        "conflicts": 13711
+      },
+      {
+        "round": 16,
+        "conflict_budget": 2048,
+        "entering": 6,
+        "tried": 6,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 6,
+        "cpu_seconds": 17.385252000000037,
+        "awake_seconds": 17.52215612505097,
+        "conflicts": 12292
+      },
+      {
+        "round": 17,
+        "conflict_budget": 2048,
+        "entering": 6,
+        "tried": 6,
+        "refuted": 1,
+        "refuted_share_attempted": 0.16666666666666666,
+        "solved": 0,
+        "deferred": 5,
+        "cpu_seconds": 17.426648999999998,
+        "awake_seconds": 17.530272457981482,
+        "conflicts": 12205
+      },
+      {
+        "round": 18,
+        "conflict_budget": 2048,
+        "entering": 5,
+        "tried": 5,
+        "refuted": 1,
+        "refuted_share_attempted": 0.2,
+        "solved": 0,
+        "deferred": 4,
+        "cpu_seconds": 16.095545000000016,
+        "awake_seconds": 16.270237207994796,
+        "conflicts": 9741
+      },
+      {
+        "round": 19,
+        "conflict_budget": 2048,
+        "entering": 4,
+        "tried": 4,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 4,
+        "cpu_seconds": 20.112681000000066,
+        "awake_seconds": 20.4303046669811,
+        "conflicts": 8195
+      },
+      {
+        "round": 20,
+        "conflict_budget": 2048,
+        "entering": 4,
+        "tried": 4,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 4,
+        "cpu_seconds": 12.690690000000018,
+        "awake_seconds": 12.897601083037443,
+        "conflicts": 8198
+      },
+      {
+        "round": 21,
+        "conflict_budget": 2048,
+        "entering": 4,
+        "tried": 4,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 4,
+        "cpu_seconds": 12.57895499999995,
+        "awake_seconds": 12.803166750003584,
+        "conflicts": 8199
+      },
+      {
+        "round": 22,
+        "conflict_budget": 2048,
+        "entering": 4,
+        "tried": 4,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 4,
+        "cpu_seconds": 11.75174800000002,
+        "awake_seconds": 11.902821250027046,
+        "conflicts": 8194
+      },
+      {
+        "round": 23,
+        "conflict_budget": 2048,
+        "entering": 4,
+        "tried": 4,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 4,
+        "cpu_seconds": 25.47081800000001,
+        "awake_seconds": 26.00167929206509,
+        "conflicts": 8206
+      },
+      {
+        "round": 24,
+        "conflict_budget": 2048,
+        "entering": 4,
+        "tried": 4,
+        "refuted": 1,
+        "refuted_share_attempted": 0.25,
+        "solved": 0,
+        "deferred": 3,
+        "cpu_seconds": 12.080703000000085,
+        "awake_seconds": 12.51344591693487,
+        "conflicts": 7486
+      },
+      {
+        "round": 25,
+        "conflict_budget": 2048,
+        "entering": 3,
+        "tried": 3,
+        "refuted": 1,
+        "refuted_share_attempted": 0.3333333333333333,
+        "solved": 0,
+        "deferred": 2,
+        "cpu_seconds": 21.801885999999968,
+        "awake_seconds": 22.030093292007223,
+        "conflicts": 4924
+      },
+      {
+        "round": 26,
+        "conflict_budget": 2048,
+        "entering": 2,
+        "tried": 2,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 2,
+        "cpu_seconds": 6.350591000000122,
+        "awake_seconds": 6.396954249939881,
+        "conflicts": 4099
+      },
+      {
+        "round": 27,
+        "conflict_budget": 2048,
+        "entering": 2,
+        "tried": 2,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 2,
+        "cpu_seconds": 6.444974999999886,
+        "awake_seconds": 6.474055416998453,
+        "conflicts": 4098
+      },
+      {
+        "round": 28,
+        "conflict_budget": 2048,
+        "entering": 2,
+        "tried": 2,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 2,
+        "cpu_seconds": 5.896670999999969,
+        "awake_seconds": 6.08540412504226,
+        "conflicts": 4097
+      },
+      {
+        "round": 29,
+        "conflict_budget": 2048,
+        "entering": 2,
+        "tried": 2,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 2,
+        "cpu_seconds": 7.5608830000001035,
+        "awake_seconds": 7.764710000017658,
+        "conflicts": 4097
+      },
+      {
+        "round": 30,
+        "conflict_budget": 2048,
+        "entering": 2,
+        "tried": 2,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 2,
+        "cpu_seconds": 6.851771999999983,
+        "awake_seconds": 7.014764541992918,
+        "conflicts": 4106
+      },
+      {
+        "round": 31,
+        "conflict_budget": 2048,
+        "entering": 2,
+        "tried": 2,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 2,
+        "cpu_seconds": 6.3668270000000575,
+        "awake_seconds": 6.393410749966279,
+        "conflicts": 4098
+      },
+      {
+        "round": 32,
+        "conflict_budget": 2048,
+        "entering": 2,
+        "tried": 2,
+        "refuted": 1,
+        "refuted_share_attempted": 0.5,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 5.902479999999969,
+        "awake_seconds": 6.007237249985337,
+        "conflicts": 3571
+      },
+      {
+        "round": 33,
+        "conflict_budget": 2048,
+        "entering": 1,
+        "tried": 1,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 3.5531619999999293,
+        "awake_seconds": 3.5784085830673575,
+        "conflicts": 2059
+      },
+      {
+        "round": 34,
+        "conflict_budget": 2048,
+        "entering": 1,
+        "tried": 1,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 3.371692999999823,
+        "awake_seconds": 3.3903663749806583,
+        "conflicts": 2048
+      },
+      {
+        "round": 35,
+        "conflict_budget": 2048,
+        "entering": 1,
+        "tried": 1,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 2.947153000000071,
+        "awake_seconds": 2.959890166996047,
+        "conflicts": 2048
+      },
+      {
+        "round": 36,
+        "conflict_budget": 2048,
+        "entering": 1,
+        "tried": 1,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 3.6977150000000165,
+        "awake_seconds": 3.71102433395572,
+        "conflicts": 2050
+      },
+      {
+        "round": 37,
+        "conflict_budget": 2048,
+        "entering": 1,
+        "tried": 1,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 3.922975999999835,
+        "awake_seconds": 3.942721459083259,
+        "conflicts": 2051
+      },
+      {
+        "round": 38,
+        "conflict_budget": 2048,
+        "entering": 1,
+        "tried": 1,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 3.610206000000062,
+        "awake_seconds": 3.624284000019543,
+        "conflicts": 2049
+      },
+      {
+        "round": 39,
+        "conflict_budget": 2048,
+        "entering": 1,
+        "tried": 1,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 3.938175999999885,
+        "awake_seconds": 3.9539052909240127,
+        "conflicts": 2048
+      },
+      {
+        "round": 40,
+        "conflict_budget": 2048,
+        "entering": 1,
+        "tried": 1,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 3.840989000000036,
+        "awake_seconds": 3.8578422910068184,
+        "conflicts": 2048
+      },
+      {
+        "round": 41,
+        "conflict_budget": 2048,
+        "entering": 1,
+        "tried": 1,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 3.7663820000000214,
+        "awake_seconds": 3.7821736249607056,
+        "conflicts": 2049
+      },
+      {
+        "round": 42,
+        "conflict_budget": 2048,
+        "entering": 1,
+        "tried": 1,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 3.8473200000000816,
+        "awake_seconds": 3.867230167030357,
+        "conflicts": 2048
+      },
+      {
+        "round": 43,
+        "conflict_budget": 2048,
+        "entering": 1,
+        "tried": 1,
+        "refuted": 0,
+        "refuted_share_attempted": 0.0,
+        "solved": 0,
+        "deferred": 1,
+        "cpu_seconds": 19.351760000000013,
+        "awake_seconds": 19.44946249993518,
+        "conflicts": 2048
+      }
+    ],
+    "refuted": 1023,
+    "refuted_prefixes": 831,
+    "solved": 0,
+    "open": 1,
+    "solved_cube": null,
+    "verified_at_awake": null,
+    "peak_rss_bytes": 4338761728,
+    "time_to_verified_seconds": null
+  },
+  "prefix_run": {
+    "utc": "2026-11-23T01:26:04.328375+00:00",
+    "elapsed_awake_seconds": 1743.31678,
+    "remaining_awake_seconds": 7256.68322,
+    "status": "TIME_CAP",
+    "launched": true,
+    "reaped": true,
+    "exit": -9,
+    "script": "cu1651_worker.py",
+    "started_utc": "2026-11-23T01:06:04.038365+00:00",
+    "deadline_awake": 920077.398294416,
+    "awake_seconds": 1200.279901,
+    "free_disk_bytes": 135987200000,
+    "cpu_seconds": 1173.631451,
+    "peak_rss_bytes": 4338761728,
+    "output": {
+      "path": "generated/cube1651/outputs/en31_cube-prefix.json",
+      "bytes": 16498,
+      "sha256": "4c002d0b12085a797823bbcd77fbea5136a1606a275e63cb754a9ae5bfc95fc3"
+    }
+  },
+  "ending": {
+    "status": null,
+    "rule": null,
+    "endings_found": null,
+    "seed_legal": null,
+    "first_seconds": null,
+    "exhausted": null,
+    "pool": null,
+    "witness_present": false
+  },
+  "ending_run": null
+}

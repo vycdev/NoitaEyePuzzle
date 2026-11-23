@@ -1,0 +1,69 @@
+{
+  "utc": "2026-11-23T01:26:22.456357+00:00",
+  "elapsed_awake_seconds": 1761.447346,
+  "remaining_awake_seconds": 7238.552654,
+  "status": "MEASURED",
+  "pilot_cubes": {
+    "full_cubes": 1024,
+    "refuted": 1023,
+    "solved": 1,
+    "open": 0,
+    "prefix_cpu_seconds": 222.405432,
+    "mean_cpu_seconds_per_closed_cube": 0.2171928046875,
+    "distinct_closed_branches": 136,
+    "mean_cpu_seconds_per_distinct_closed_branch": 1.6353340588235294
+  },
+  "en31_cubes": {
+    "full_cubes": 1024,
+    "refuted": 1023,
+    "solved": 0,
+    "open": 1,
+    "prefix_cpu_seconds": 1173.631451,
+    "mean_cpu_seconds_per_closed_cube": 1.1472448201368524,
+    "distinct_closed_branches": 831,
+    "mean_cpu_seconds_per_distinct_closed_branch": 1.4123122154031287
+  },
+  "exhaustion": {
+    "source_cards": 31,
+    "hard_cubes": 122,
+    "observed_hard_closures": 121,
+    "late_conflict_levels": [
+      512,
+      2048
+    ],
+    "costs": {
+      "cpu_seconds": {
+        "prepare_and_early": 165.672747,
+        "late_exposure": 1007.958704,
+        "unaccounted_worker_exposure": 4.148811000000251,
+        "trailing_exposure_without_closures": 59.996343000000024,
+        "estimated_per_remaining_cube": 59.996343000000024,
+        "source_deck_projection": 1233.627794
+      },
+      "awake_seconds": {
+        "prepare_and_early": 171.233499999973,
+        "late_exposure": 1029.0464010000271,
+        "unaccounted_worker_exposure": 4.29775466621345,
+        "trailing_exposure_without_closures": 60.41506345817311,
+        "estimated_per_remaining_cube": 60.41506345817311,
+        "source_deck_projection": 1260.6949644581732
+      }
+    },
+    "method": "One SAT witness or UNSAT closes a cube. Charge all observed work, then add each remaining cube at the slower of the late measured throughput and one closure per trailing window without closures. Hold the cube count fixed and scale by the square of the card-count ratio, a direct deck-copy clause-count proxy.",
+    "censoring": "Measured throughput includes time spent on open cubes. The remaining cubes can take longer than the extrapolation.",
+    "projections": {
+      "31": {
+        "cpu_seconds": 1233.627794,
+        "awake_seconds": 1260.6949644581732
+      },
+      "33": {
+        "cpu_seconds": 1397.9403409635795,
+        "awake_seconds": 1428.612712065505
+      }
+    }
+  },
+  "timed_recovery_awake_seconds": 1435.2844923760276,
+  "timed_recovery_worker_cpu_seconds": 1398.714743,
+  "total_worker_cpu_seconds": 1402.888028,
+  "all_launched_children_reaped": true
+}

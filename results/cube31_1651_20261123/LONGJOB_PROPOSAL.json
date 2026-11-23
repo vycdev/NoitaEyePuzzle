@@ -1,0 +1,60 @@
+{
+  "utc": "2026-11-23T01:26:22.651174+00:00",
+  "elapsed_awake_seconds": 1761.642158,
+  "remaining_awake_seconds": 7238.357842,
+  "status": "PROPOSED_NOT_SUBMITTED",
+  "lane": 3,
+  "program": {
+    "path": "scripts/cu1651_exhaust.py",
+    "bytes": 4843,
+    "sha256": "cbc70f5572ca448f35c6ca2329f940d8af44178835195247418e854dd0a1fcce"
+  },
+  "depends_on": {
+    "path": "scripts/cu1651_worker.py",
+    "bytes": 8998,
+    "sha256": "bb7343950d637b853658b7e5879b908fc7e9dcdc81f15123ecdea31922a4b565"
+  },
+  "runtime": "Python 3.12 with the pinned CaDiCaL 3.0.0 extension",
+  "cli": "python -B scripts/cu1651_exhaust.py OUTPUT ABSOLUTE_AWAKE_DEADLINE INPUT",
+  "input_33_regeneration": {
+    "arguments": [
+      "OUTPUT",
+      "ABSOLUTE_AWAKE_DEADLINE",
+      "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-prefix.json",
+      "--derive33"
+    ],
+    "public_seed": 16510033,
+    "cap_awake_seconds": 30,
+    "source": "Repeat-free W4 draw on 33 cards with 27 floor readers, using the retained 899 known English letters."
+  },
+  "jobs": [
+    {
+      "cards": 31,
+      "input": {
+        "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-prefix.json",
+        "bytes": 17971,
+        "sha256": "ca4d44ecb3e80547793e7360c73d96b79f9ffcedc7ff2cd926627b98e006d5c5"
+      },
+      "known_letters": 899,
+      "cap_awake_seconds": 1920,
+      "projected_awake_seconds": 1260.6949644581732
+    },
+    {
+      "cards": 33,
+      "input": {
+        "path": "generated/cube1651/outputs/W4-33-EN1651-derived-floor-prefix.json",
+        "bytes": 17977,
+        "sha256": "9d3bb1c1416ab4aa81d33a01d3cb82fd61ed2d5ce12bf6297d31fa0336ddd02b"
+      },
+      "known_letters": 899,
+      "cap_awake_seconds": 2160,
+      "projected_awake_seconds": 1428.612712065505
+    }
+  ],
+  "worker_limit": 1,
+  "minimum_free_disk_bytes": 6442450944,
+  "max_worker_rss_bytes": 6442450944,
+  "budget_rule": "Run sequentially. Allow 1.5 times the extrapolation, rounded up to a minute, between 1200 seconds and 48 hours per case. Meter and reap each owned child. Treat open cubes at either cap as unresolved.",
+  "completion": "Classify every cube as UNSAT or SAT with independent replay of its nine known crops. Seal each output. No ending or recovery gate is part of the proposed exhaust run.",
+  "scope": "Synthetic practice only. Hold the existing English evaluator answer sealed."
+}
