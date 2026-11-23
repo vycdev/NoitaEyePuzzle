@@ -1,0 +1,695 @@
+{
+  "awake_seconds": 3505.293,
+  "checks": {
+    "bytes": 34274,
+    "path": "results/prefixrepair43_1695_20261123/STAGE1_CHECKS.json",
+    "sha256": "3507736f9334febae56ea3daa5b6960f0dba55aed98735526c2973fac80aa976"
+  },
+  "corruptions": {
+    "43-fi-960": [
+      {
+        "all_rows_recovered": false,
+        "corrupted": [
+          26
+        ],
+        "final": [
+          190,
+          261
+        ],
+        "initial": [
+          126,
+          340
+        ],
+        "output": {
+          "bytes": 3577,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-fi-960-1.native.json",
+          "sha256": "d4709cd5030dca17e3e9eb73c2cb7aceb76b1326aab6f2d627436661d4c86068"
+        },
+        "payload": {
+          "bytes": 8694,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-fi-960-1.prefix.txt",
+          "sha256": "32b1cff5769149b156c1835b79a6d84444209c0f403dc9fbb430fdcc52e8dfe8"
+        },
+        "recovered": [],
+        "reset_names_unchanged": false,
+        "summary": {
+          "exact_row_updates_tested": 1700,
+          "final": [
+            190,
+            261
+          ],
+          "initial": [
+            126,
+            340
+          ],
+          "reset_swaps": 62,
+          "restarts": 15,
+          "row_candidates": 407951524,
+          "seconds": 600,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 89
+        },
+        "timing": {
+          "awake_seconds": 600.669048,
+          "cap_awake_seconds": 604,
+          "cpu_seconds": 591.188582,
+          "finished_utc": "2026-11-23T14:15:42.092+00:00",
+          "free_bytes_before": 168755200000,
+          "label": "corrupt-43-fi-960-1",
+          "launched_utc": "2026-11-23T14:05:41.421+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/prefixrepair43_1695/tmp/corrupt-43-fi-960-1-965654583.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 186761216,
+          "peak_sampled_threads": 1,
+          "pid": 1204,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "all_rows_recovered": false,
+        "corrupted": [
+          26,
+          13
+        ],
+        "final": [
+          196,
+          277
+        ],
+        "initial": [
+          124,
+          283
+        ],
+        "output": {
+          "bytes": 3577,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-fi-960-2.native.json",
+          "sha256": "504e5db9cbab10c833ada81f7b7d15fa2b72c6484bf38be4fa484e80a3610058"
+        },
+        "payload": {
+          "bytes": 8694,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-fi-960-2.prefix.txt",
+          "sha256": "015eafdb926cf29b533ba19e46680d6350c9d33258420197a174369055b9fa1a"
+        },
+        "recovered": [],
+        "reset_names_unchanged": false,
+        "summary": {
+          "exact_row_updates_tested": 1649,
+          "final": [
+            196,
+            277
+          ],
+          "initial": [
+            124,
+            283
+          ],
+          "reset_swaps": 53,
+          "restarts": 19,
+          "row_candidates": 395499762,
+          "seconds": 600,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 86
+        },
+        "timing": {
+          "awake_seconds": 600.838539,
+          "cap_awake_seconds": 604,
+          "cpu_seconds": 593.686713,
+          "finished_utc": "2026-11-23T14:25:42.954+00:00",
+          "free_bytes_before": 168755200000,
+          "label": "corrupt-43-fi-960-2",
+          "launched_utc": "2026-11-23T14:15:42.112+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/prefixrepair43_1695/tmp/corrupt-43-fi-960-2-966255273.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 186761216,
+          "peak_sampled_threads": 1,
+          "pid": 1539,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      }
+    ],
+    "43-pilot-en-960": [
+      {
+        "all_rows_recovered": true,
+        "corrupted": [
+          26
+        ],
+        "final": [
+          960,
+          960
+        ],
+        "initial": [
+          27,
+          237
+        ],
+        "output": {
+          "bytes": 3572,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-960-1.native.json",
+          "sha256": "07e1f5813048bc8a4c79070429455c26150e527d694d348c951732217d0054cc"
+        },
+        "payload": {
+          "bytes": 8678,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-960-1.prefix.txt",
+          "sha256": "47e3c1e89fb65463154ac73367b21d6894a464cb6191f07d5633c63a743d65f1"
+        },
+        "recovered": [
+          26
+        ],
+        "reset_names_unchanged": true,
+        "summary": {
+          "exact_row_updates_tested": 71,
+          "final": [
+            960,
+            960
+          ],
+          "initial": [
+            27,
+            237
+          ],
+          "reset_swaps": 0,
+          "restarts": 0,
+          "row_candidates": 15651586,
+          "seconds": 17.8874,
+          "stop": "FULL_PREFIX",
+          "sweeps": 2
+        },
+        "timing": {
+          "awake_seconds": 18.776724,
+          "cap_awake_seconds": 604,
+          "cpu_seconds": 18.196962,
+          "finished_utc": "2026-11-23T14:26:01.774+00:00",
+          "free_bytes_before": 168755200000,
+          "label": "corrupt-43-pilot-en-960-1",
+          "launched_utc": "2026-11-23T14:25:42.997+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-960-1-966856155.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 215220224,
+          "peak_sampled_threads": 1,
+          "pid": 1872,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "all_rows_recovered": false,
+        "corrupted": [
+          26,
+          4
+        ],
+        "final": [
+          174,
+          273
+        ],
+        "initial": [
+          27,
+          158
+        ],
+        "output": {
+          "bytes": 3580,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-960-2.native.json",
+          "sha256": "29616004670e31a2082259790acdc6cc5974bfa7c1524ed0019d7bfda4310e80"
+        },
+        "payload": {
+          "bytes": 8678,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-960-2.prefix.txt",
+          "sha256": "75d48d5a73ebc95f7171d5a7d918b8d0054e5f9629b7173b408a487b248ddc99"
+        },
+        "recovered": [],
+        "reset_names_unchanged": false,
+        "summary": {
+          "exact_row_updates_tested": 1745,
+          "final": [
+            174,
+            273
+          ],
+          "initial": [
+            27,
+            158
+          ],
+          "reset_swaps": 47,
+          "restarts": 13,
+          "row_candidates": 388688836,
+          "seconds": 600.002,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 72
+        },
+        "timing": {
+          "awake_seconds": 600.915795,
+          "cap_awake_seconds": 604,
+          "cpu_seconds": 595.023207,
+          "finished_utc": "2026-11-23T14:36:02.713+00:00",
+          "free_bytes_before": 168755200000,
+          "label": "corrupt-43-pilot-en-960-2",
+          "launched_utc": "2026-11-23T14:26:01.795+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-960-2-966874953.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 214745088,
+          "peak_sampled_threads": 1,
+          "pid": 1880,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      }
+    ],
+    "43-pilot-en-new-960": [
+      {
+        "all_rows_recovered": false,
+        "corrupted": [
+          26
+        ],
+        "final": [
+          195,
+          313
+        ],
+        "initial": [
+          127,
+          308
+        ],
+        "output": {
+          "bytes": 3581,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-new-960-1.native.json",
+          "sha256": "8556e4204257ba5f4f63b2ce9173a2c9bb6e4a81dc664b3920c130ac4a1ba653"
+        },
+        "payload": {
+          "bytes": 8641,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-new-960-1.prefix.txt",
+          "sha256": "99547b2994e6900151faab78deedee089fd72d9d2bae274675138888412c198a"
+        },
+        "recovered": [],
+        "reset_names_unchanged": false,
+        "summary": {
+          "exact_row_updates_tested": 1841,
+          "final": [
+            195,
+            313
+          ],
+          "initial": [
+            127,
+            308
+          ],
+          "reset_swaps": 56,
+          "restarts": 13,
+          "row_candidates": 436688842,
+          "seconds": 600.001,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 76
+        },
+        "timing": {
+          "awake_seconds": 600.798993,
+          "cap_awake_seconds": 604,
+          "cpu_seconds": 594.110228,
+          "finished_utc": "2026-11-23T14:46:03.561+00:00",
+          "free_bytes_before": 168755200000,
+          "label": "corrupt-43-pilot-en-new-960-1",
+          "launched_utc": "2026-11-23T14:36:02.760+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-new-960-1-967475916.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 228229120,
+          "peak_sampled_threads": 1,
+          "pid": 2046,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "all_rows_recovered": false,
+        "corrupted": [
+          26,
+          19
+        ],
+        "final": [
+          193,
+          306
+        ],
+        "initial": [
+          79,
+          220
+        ],
+        "output": {
+          "bytes": 3576,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-new-960-2.native.json",
+          "sha256": "e74ff84a970553fc593c5e06cf9be277d6cbbe7a88e1bebcb0061c1965e9b707"
+        },
+        "payload": {
+          "bytes": 8641,
+          "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-new-960-2.prefix.txt",
+          "sha256": "e939cf16c29671a4b1cb275c029ef894f5183389abf8ff0eeeeb2e65acbdaf04"
+        },
+        "recovered": [],
+        "reset_names_unchanged": false,
+        "summary": {
+          "exact_row_updates_tested": 1396,
+          "final": [
+            193,
+            306
+          ],
+          "initial": [
+            79,
+            220
+          ],
+          "reset_swaps": 39,
+          "restarts": 11,
+          "row_candidates": 332119828,
+          "seconds": 600,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 58
+        },
+        "timing": {
+          "awake_seconds": 600.721229,
+          "cap_awake_seconds": 604,
+          "cpu_seconds": 594.6006130000001,
+          "finished_utc": "2026-11-23T14:56:04.305+00:00",
+          "free_bytes_before": 168755200000,
+          "label": "corrupt-43-pilot-en-new-960-2",
+          "launched_utc": "2026-11-23T14:46:03.581+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/prefixrepair43_1695/tmp/corrupt-43-pilot-en-new-960-2-968076734.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 228229120,
+          "peak_sampled_threads": 1,
+          "pid": 2409,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      }
+    ]
+  },
+  "english_oracle": {
+    "initial": [
+      960,
+      960
+    ],
+    "rows": [
+      {
+        "candidates": 13776,
+        "letter": 1,
+        "planted_smoother_rank": 130,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 2,
+        "planted_smoother_rank": 537,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 4,
+        "planted_smoother_rank": 5,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 13776,
+        "letter": 5,
+        "planted_smoother_rank": 506,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 6,
+        "planted_smoother_rank": 31362,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 7,
+        "planted_smoother_rank": 2,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 13776,
+        "letter": 8,
+        "planted_smoother_rank": 300,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 9,
+        "planted_smoother_rank": 95057,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 13776,
+        "letter": 10,
+        "planted_smoother_rank": 6,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 11,
+        "planted_smoother_rank": 184,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 12,
+        "planted_smoother_rank": 261,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 13776,
+        "letter": 13,
+        "planted_smoother_rank": 3,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 14,
+        "planted_smoother_rank": 23687,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 13776,
+        "letter": 15,
+        "planted_smoother_rank": 188,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 16,
+        "planted_smoother_rank": 118897,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 371666,
+        "unique_score_best": false
+      },
+      {
+        "candidates": 371666,
+        "letter": 17,
+        "planted_smoother_rank": 551,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 19,
+        "planted_smoother_rank": 23638,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 13776,
+        "letter": 20,
+        "planted_smoother_rank": 351,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 21,
+        "planted_smoother_rank": 9187,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 22,
+        "planted_smoother_rank": 29469,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 13776,
+        "letter": 23,
+        "planted_smoother_rank": 6353,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 13776,
+        "unique_score_best": false
+      },
+      {
+        "candidates": 371666,
+        "letter": 24,
+        "planted_smoother_rank": 38986,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 13776,
+        "letter": 25,
+        "planted_smoother_rank": 125,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      },
+      {
+        "candidates": 371666,
+        "letter": 26,
+        "planted_smoother_rank": 2,
+        "score": [
+          960,
+          960
+        ],
+        "ties": 1,
+        "unique_score_best": true
+      }
+    ],
+    "timing": {
+      "awake_seconds": 4.6977,
+      "cap_awake_seconds": 11942.435624707956,
+      "cpu_seconds": 4.286573,
+      "finished_utc": "2026-11-23T14:05:41.387+00:00",
+      "free_bytes_before": 168755200000,
+      "label": "english-oracle-rows",
+      "launched_utc": "2026-11-23T14:05:36.689+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/prefixrepair43_1695/tmp/english-oracle-rows-965649851.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 34766848,
+      "peak_sampled_threads": 1,
+      "pid": 1199,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    }
+  },
+  "frozen": "1669fb1d4dcc544f6a2ca25b8e288a676c0968ab",
+  "remaining_awake_seconds": 9094.707,
+  "status": "PASS",
+  "utc": "2026-11-23T14:56:04.429+00:00"
+}

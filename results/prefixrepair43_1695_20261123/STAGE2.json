@@ -1,0 +1,1891 @@
+{
+  "awake_seconds": 7730.673,
+  "cases": {
+    "43-en-random": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 30.61646233301144,
+          "elapsed": 33.47581008297857,
+          "pins": [
+            26,
+            4,
+            19,
+            7,
+            18,
+            14,
+            11,
+            8
+          ],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 1,
+            "decisions": 0,
+            "propagations": 17103,
+            "restarts": 0
+          },
+          "snapshot": {
+            "bytes": 621,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-en-random/P8.json",
+            "sha256": "8b3cf523aad73a7d779095117512aadaf04cdbe967e2c0b138e8656c07c105bc"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 34.35541,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 32.739875000000005,
+            "finished_utc": "2026-11-23T16:05:36.379+00:00",
+            "free_bytes_before": 167526400000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T16:05:02.023+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-en-random/P8-972815155.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1000734720,
+            "peak_sampled_threads": 1,
+            "pid": 24581,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        "R6": {
+          "build_seconds": 29.574192625004798,
+          "elapsed": 41.536903999978676,
+          "pins": [],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 103,
+            "decisions": 46412,
+            "propagations": 349498,
+            "restarts": 3
+          },
+          "snapshot": {
+            "bytes": 567,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-en-random/R6.json",
+            "sha256": "cf7170d99cd2f32536bb1e0ba2c976821809704bf0418b1f14157723a47bafc6"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 42.438393,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 41.318936,
+            "finished_utc": "2026-11-23T16:06:18.823+00:00",
+            "free_bytes_before": 167526400000,
+            "label": "R6",
+            "launched_utc": "2026-11-23T16:05:36.384+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-en-random/R6-972849516.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1728937984,
+            "peak_sampled_threads": 1,
+            "pid": 24852,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "finish_elapsed": 76.80453870794736,
+      "first_replay_finish_phase_seconds": null,
+      "proposal": {
+        "end_to_end_seconds": 600.6788598329294,
+        "native": {
+          "bytes": 3577,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-en-random/repair.native.json",
+          "sha256": "ceeff3547501cd109043cce91a133c9d2953b8e61cd0d674bd709ce6b30025b5"
+        },
+        "original": {
+          "bytes": 12301,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-en-random/proposal.json",
+          "sha256": "6cea2339e3c09e93c2542aabc0ba41ff223b168ee179df0e78ad58afcc2924b4"
+        },
+        "payload": {
+          "bytes": 8678,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-en-random/repair.prefix.txt",
+          "sha256": "23596c9cf64ebe27daa19165920eb493ba856b222273648407ac8c64d209aed9"
+        },
+        "repair": {
+          "exact_row_updates_tested": 1362,
+          "final": [
+            128,
+            224
+          ],
+          "initial": [
+            0,
+            29
+          ],
+          "reset_swaps": 47,
+          "restarts": 5,
+          "row_candidates": 303331030,
+          "seconds": 600.001,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 56
+        },
+        "repaired": {
+          "bytes": 12302,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-en-random/repaired.json",
+          "sha256": "256acf9e9570a2a63ba86240c47e89f13bc94f029ba3a43a261f7fe279c43123"
+        },
+        "timings": {
+          "repair": {
+            "awake_seconds": 600.645812,
+            "cap_awake_seconds": 604,
+            "cpu_seconds": 580.809426,
+            "finished_utc": "2026-11-23T16:05:02.002+00:00",
+            "free_bytes_before": 167936000000,
+            "label": "repair",
+            "launched_utc": "2026-11-23T15:55:01.353+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-en-random/repair-972214488.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 215236608,
+            "peak_sampled_threads": 1,
+            "pid": 18851,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "selected": null,
+      "shared_identical_prefix": false,
+      "status": "RESTRICTED_EXHAUSTED",
+      "tag": "43-en-random"
+    },
+    "43-fi-960": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 29.252585708047263,
+          "elapsed": 32.11114504095167,
+          "pins": [
+            26,
+            13,
+            8,
+            19,
+            4,
+            20,
+            14,
+            18
+          ],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 1,
+            "decisions": 0,
+            "propagations": 14510,
+            "restarts": 0
+          },
+          "snapshot": {
+            "bytes": 623,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/P8.json",
+            "sha256": "688129d89b57846b8d57ea481bf602942f1f5dae7fd78c0adc2255a089d1c195"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 32.864539,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 32.416929,
+            "finished_utc": "2026-11-23T15:09:04.233+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T15:08:31.368+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/P8-969424515.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 952729600,
+            "peak_sampled_threads": 1,
+            "pid": 3029,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        "R6": {
+          "build_seconds": 29.202334041008726,
+          "elapsed": 41.966886540991254,
+          "pins": [],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 308,
+            "decisions": 223439,
+            "propagations": 779619,
+            "restarts": 7
+          },
+          "snapshot": {
+            "bytes": 568,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/R6.json",
+            "sha256": "8117b891e110274aa2c50608dab688ab52bb1061a622de63fff9cc8141aafe12"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 42.823615,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 42.054531999999995,
+            "finished_utc": "2026-11-23T15:09:47.062+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "R6",
+            "launched_utc": "2026-11-23T15:09:04.238+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/R6-969457385.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1586708480,
+            "peak_sampled_threads": 1,
+            "pid": 3039,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "finish_elapsed": 75.69963983399794,
+      "first_replay_finish_phase_seconds": null,
+      "proposal": {
+        "end_to_end_seconds": 745.4812687089434,
+        "native": {
+          "bytes": 3577,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/repair.native.json",
+          "sha256": "9d304264dea2d6909f6cf2f34f733c5e83f5fc6a8e745e0a41abce9cce4daa6a"
+        },
+        "original": {
+          "bytes": 176045,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/proposal.json",
+          "sha256": "90718a880f25c067ede2c9c13bf25155b1295802d13d14d1c10b12a77e3bb04c"
+        },
+        "payload": {
+          "bytes": 33565,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/repair.prefix.txt",
+          "sha256": "c43115889aac1d414f8758b88aa7749401844dbcef7307ec741d4f79c71160eb"
+        },
+        "repair": {
+          "exact_row_updates_tested": 1954,
+          "final": [
+            195,
+            265
+          ],
+          "initial": [
+            36,
+            848
+          ],
+          "reset_swaps": 57,
+          "restarts": 19,
+          "row_candidates": 468495426,
+          "seconds": 600,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 102
+        },
+        "repaired": {
+          "bytes": 176045,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/repaired.json",
+          "sha256": "ff254f1bb01cbe672632bc9105c1a60d6127ce82365cb2df2f009408a790eb6f"
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 3.42177,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.26081,
+            "finished_utc": "2026-11-23T14:58:30.523+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T14:58:27.101+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/rank-968820251.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110231552,
+            "peak_sampled_threads": 1,
+            "pid": 2644,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "repair": {
+            "awake_seconds": 600.758593,
+            "cap_awake_seconds": 604,
+            "cpu_seconds": 594.309004,
+            "finished_utc": "2026-11-23T15:08:31.330+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "repair",
+            "launched_utc": "2026-11-23T14:58:30.569+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/repair-968823719.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 186761216,
+            "peak_sampled_threads": 1,
+            "pid": 2645,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 3.760349,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.252055,
+            "finished_utc": "2026-11-23T14:58:27.098+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "round",
+            "launched_utc": "2026-11-23T14:58:23.337+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/round-968816487.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 64307200,
+            "peak_sampled_threads": 1,
+            "pid": 2640,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smoother": {
+            "awake_seconds": 137.451289,
+            "cap_awake_seconds": 595.999994416954,
+            "cpu_seconds": 135.951159,
+            "finished_utc": "2026-11-23T14:58:23.334+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "smoother",
+            "launched_utc": "2026-11-23T14:56:05.882+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/smoother-968679032.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110247936,
+            "peak_sampled_threads": 1,
+            "pid": 2613,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "selected": null,
+      "shared_identical_prefix": false,
+      "status": "RESTRICTED_EXHAUSTED",
+      "tag": "43-fi-960"
+    },
+    "43-fi-960-shuffle": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 29.082028583041392,
+          "elapsed": 31.868575959000736,
+          "pins": [
+            26,
+            13,
+            8,
+            19,
+            4,
+            20,
+            14,
+            18
+          ],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 1,
+            "decisions": 0,
+            "propagations": 14510,
+            "restarts": 0
+          },
+          "snapshot": {
+            "bytes": 624,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960-shuffle/P8.json",
+            "sha256": "430a7bc40f9b30660496dc8d3f254f5bf2ddf976bf946f1d7b2c18a5023f3b9c"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 32.51862,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 32.159955000000004,
+            "finished_utc": "2026-11-23T15:10:19.590+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T15:09:47.072+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960-shuffle/P8-969500218.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 952795136,
+            "peak_sampled_threads": 1,
+            "pid": 3052,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        "R6": {
+          "build_seconds": 29.12424649996683,
+          "elapsed": 41.827706957934424,
+          "pins": [],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 308,
+            "decisions": 223439,
+            "propagations": 779619,
+            "restarts": 7
+          },
+          "snapshot": {
+            "bytes": 567,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960-shuffle/R6.json",
+            "sha256": "e132da7a1aadbf6de7a56d99d3085deded46c4e90274959c0b1c08c72b2585f7"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 42.59501,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 41.861048,
+            "finished_utc": "2026-11-23T15:11:02.191+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "R6",
+            "launched_utc": "2026-11-23T15:10:19.595+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960-shuffle/R6-969532742.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1590099968,
+            "peak_sampled_threads": 1,
+            "pid": 3059,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "finish_elapsed": 75.12475729198195,
+      "first_replay_finish_phase_seconds": null,
+      "proposal": {
+        "end_to_end_seconds": 745.4812687089434,
+        "native": {
+          "bytes": 3577,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/repair.native.json",
+          "sha256": "9d304264dea2d6909f6cf2f34f733c5e83f5fc6a8e745e0a41abce9cce4daa6a"
+        },
+        "original": {
+          "bytes": 176045,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/proposal.json",
+          "sha256": "90718a880f25c067ede2c9c13bf25155b1295802d13d14d1c10b12a77e3bb04c"
+        },
+        "payload": {
+          "bytes": 33565,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/repair.prefix.txt",
+          "sha256": "c43115889aac1d414f8758b88aa7749401844dbcef7307ec741d4f79c71160eb"
+        },
+        "repair": {
+          "exact_row_updates_tested": 1954,
+          "final": [
+            195,
+            265
+          ],
+          "initial": [
+            36,
+            848
+          ],
+          "reset_swaps": 57,
+          "restarts": 19,
+          "row_candidates": 468495426,
+          "seconds": 600,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 102
+        },
+        "repaired": {
+          "bytes": 176045,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/repaired.json",
+          "sha256": "ff254f1bb01cbe672632bc9105c1a60d6127ce82365cb2df2f009408a790eb6f"
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 3.42177,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.26081,
+            "finished_utc": "2026-11-23T14:58:30.523+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T14:58:27.101+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/rank-968820251.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110231552,
+            "peak_sampled_threads": 1,
+            "pid": 2644,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "repair": {
+            "awake_seconds": 600.758593,
+            "cap_awake_seconds": 604,
+            "cpu_seconds": 594.309004,
+            "finished_utc": "2026-11-23T15:08:31.330+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "repair",
+            "launched_utc": "2026-11-23T14:58:30.569+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/repair-968823719.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 186761216,
+            "peak_sampled_threads": 1,
+            "pid": 2645,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 3.760349,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.252055,
+            "finished_utc": "2026-11-23T14:58:27.098+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "round",
+            "launched_utc": "2026-11-23T14:58:23.337+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/round-968816487.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 64307200,
+            "peak_sampled_threads": 1,
+            "pid": 2640,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smoother": {
+            "awake_seconds": 137.451289,
+            "cap_awake_seconds": 595.999994416954,
+            "cpu_seconds": 135.951159,
+            "finished_utc": "2026-11-23T14:58:23.334+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "smoother",
+            "launched_utc": "2026-11-23T14:56:05.882+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/smoother-968679032.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110247936,
+            "peak_sampled_threads": 1,
+            "pid": 2613,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "selected": null,
+      "shared_identical_prefix": true,
+      "status": "RESTRICTED_EXHAUSTED",
+      "tag": "43-fi-960-shuffle"
+    },
+    "43-pilot-en-960": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 30.427955250022933,
+          "elapsed": 33.17168787505943,
+          "pins": [
+            26,
+            4,
+            19,
+            7,
+            18,
+            14,
+            11,
+            8
+          ],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 0,
+            "decisions": 0,
+            "propagations": 1590,
+            "restarts": 0
+          },
+          "snapshot": {
+            "bytes": 621,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/P8.json",
+            "sha256": "d5e569a8db0a2e23649d1a28c02a5f5a91dfa8d2f08a820703c57aa2083e918a"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 33.827618,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 33.366777,
+            "finished_utc": "2026-11-23T15:24:03.059+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T15:23:29.231+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/P8-970322374.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1000996864,
+            "peak_sampled_threads": 1,
+            "pid": 3340,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        "R6": {
+          "build_seconds": 31.26683845894877,
+          "elapsed": 44.18505287496373,
+          "pins": [],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 298,
+            "decisions": 137844,
+            "propagations": 2419377,
+            "restarts": 13
+          },
+          "snapshot": {
+            "bytes": 568,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/R6.json",
+            "sha256": "5f07e45afab15b8960488fd1a437f83c4da33008cdb12ce5cb7e34b407a32bb1"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 45.052805,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 43.876571,
+            "finished_utc": "2026-11-23T15:24:48.117+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "R6",
+            "launched_utc": "2026-11-23T15:24:03.064+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/R6-970356207.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1711816704,
+            "peak_sampled_threads": 1,
+            "pid": 3354,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "finish_elapsed": 78.89109887497034,
+      "first_replay_finish_phase_seconds": null,
+      "proposal": {
+        "end_to_end_seconds": 747.0190030839294,
+        "native": {
+          "bytes": 3579,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/repair.native.json",
+          "sha256": "fe8c5739d0a24747f3b8bf1c04d8c46a6d12921630c10c49321236cdc8351f3b"
+        },
+        "original": {
+          "bytes": 176076,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/proposal.json",
+          "sha256": "92ab09e17f0d1282c6eb36021ec730067992e868d0f5b68c6cc2d24bf6ac55f8"
+        },
+        "payload": {
+          "bytes": 33549,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/repair.prefix.txt",
+          "sha256": "b9c123597e2a3b9a86624edb382fc451d29919702709aaea2132fb08dedfd7d8"
+        },
+        "repair": {
+          "exact_row_updates_tested": 1671,
+          "final": [
+            164,
+            260
+          ],
+          "initial": [
+            36,
+            153
+          ],
+          "reset_swaps": 57,
+          "restarts": 9,
+          "row_candidates": 372205390,
+          "seconds": 600.001,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 69
+        },
+        "repaired": {
+          "bytes": 176076,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/repaired.json",
+          "sha256": "4d8c5a9baf8946979c66bf9279c11a10fd78858a0c7a209f32f6ab1279024592"
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 3.531562,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.323714,
+            "finished_utc": "2026-11-23T15:13:28.420+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T15:13:24.888+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/rank-969718034.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110264320,
+            "peak_sampled_threads": 1,
+            "pid": 3144,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "repair": {
+            "awake_seconds": 600.726828,
+            "cap_awake_seconds": 604,
+            "cpu_seconds": 593.286634,
+            "finished_utc": "2026-11-23T15:23:29.194+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "repair",
+            "launched_utc": "2026-11-23T15:13:28.464+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/repair-969721610.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 215449600,
+            "peak_sampled_threads": 1,
+            "pid": 3145,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 3.398568,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.2408810000000003,
+            "finished_utc": "2026-11-23T15:13:24.885+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "round",
+            "launched_utc": "2026-11-23T15:13:21.486+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/round-969714632.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 64225280,
+            "peak_sampled_threads": 1,
+            "pid": 3142,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smoother": {
+            "awake_seconds": 139.275191,
+            "cap_awake_seconds": 595.9999954589875,
+            "cpu_seconds": 137.511104,
+            "finished_utc": "2026-11-23T15:13:21.483+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "smoother",
+            "launched_utc": "2026-11-23T15:11:02.207+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/smoother-969575354.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110346240,
+            "peak_sampled_threads": 1,
+            "pid": 3067,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "selected": null,
+      "shared_identical_prefix": false,
+      "status": "RESTRICTED_EXHAUSTED",
+      "tag": "43-pilot-en-960"
+    },
+    "43-pilot-en-960-shuffle": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 30.80751858407166,
+          "elapsed": 33.529655916034244,
+          "pins": [
+            26,
+            4,
+            19,
+            7,
+            18,
+            14,
+            11,
+            8
+          ],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 0,
+            "decisions": 0,
+            "propagations": 1590,
+            "restarts": 0
+          },
+          "snapshot": {
+            "bytes": 621,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960-shuffle/P8.json",
+            "sha256": "915cb899471264e6d8790575f1851f8a1c5d05018d2f175895ed254322669879"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 34.238068,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 33.792086,
+            "finished_utc": "2026-11-23T15:25:22.364+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T15:24:48.126+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960-shuffle/P8-970401269.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 997949440,
+            "peak_sampled_threads": 1,
+            "pid": 3366,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        "R6": {
+          "build_seconds": 30.546047125011683,
+          "elapsed": 43.379628957947716,
+          "pins": [],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 298,
+            "decisions": 137844,
+            "propagations": 2419377,
+            "restarts": 13
+          },
+          "snapshot": {
+            "bytes": 570,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960-shuffle/R6.json",
+            "sha256": "814afb98749c9f5ad8759e3cfe4dc24eead068311985beee09515b3ee0fe5f88"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 44.066417,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 43.582707,
+            "finished_utc": "2026-11-23T15:26:06.437+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "R6",
+            "launched_utc": "2026-11-23T15:25:22.370+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960-shuffle/R6-970435513.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1773027328,
+            "peak_sampled_threads": 1,
+            "pid": 3372,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "finish_elapsed": 78.31569095794111,
+      "first_replay_finish_phase_seconds": null,
+      "proposal": {
+        "end_to_end_seconds": 747.0190030839294,
+        "native": {
+          "bytes": 3579,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/repair.native.json",
+          "sha256": "fe8c5739d0a24747f3b8bf1c04d8c46a6d12921630c10c49321236cdc8351f3b"
+        },
+        "original": {
+          "bytes": 176076,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/proposal.json",
+          "sha256": "92ab09e17f0d1282c6eb36021ec730067992e868d0f5b68c6cc2d24bf6ac55f8"
+        },
+        "payload": {
+          "bytes": 33549,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/repair.prefix.txt",
+          "sha256": "b9c123597e2a3b9a86624edb382fc451d29919702709aaea2132fb08dedfd7d8"
+        },
+        "repair": {
+          "exact_row_updates_tested": 1671,
+          "final": [
+            164,
+            260
+          ],
+          "initial": [
+            36,
+            153
+          ],
+          "reset_swaps": 57,
+          "restarts": 9,
+          "row_candidates": 372205390,
+          "seconds": 600.001,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 69
+        },
+        "repaired": {
+          "bytes": 176076,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/repaired.json",
+          "sha256": "4d8c5a9baf8946979c66bf9279c11a10fd78858a0c7a209f32f6ab1279024592"
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 3.531562,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.323714,
+            "finished_utc": "2026-11-23T15:13:28.420+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T15:13:24.888+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/rank-969718034.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110264320,
+            "peak_sampled_threads": 1,
+            "pid": 3144,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "repair": {
+            "awake_seconds": 600.726828,
+            "cap_awake_seconds": 604,
+            "cpu_seconds": 593.286634,
+            "finished_utc": "2026-11-23T15:23:29.194+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "repair",
+            "launched_utc": "2026-11-23T15:13:28.464+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/repair-969721610.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 215449600,
+            "peak_sampled_threads": 1,
+            "pid": 3145,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 3.398568,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.2408810000000003,
+            "finished_utc": "2026-11-23T15:13:24.885+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "round",
+            "launched_utc": "2026-11-23T15:13:21.486+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/round-969714632.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 64225280,
+            "peak_sampled_threads": 1,
+            "pid": 3142,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smoother": {
+            "awake_seconds": 139.275191,
+            "cap_awake_seconds": 595.9999954589875,
+            "cpu_seconds": 137.511104,
+            "finished_utc": "2026-11-23T15:13:21.483+00:00",
+            "free_bytes_before": 168755200000,
+            "label": "smoother",
+            "launched_utc": "2026-11-23T15:11:02.207+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/smoother-969575354.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110346240,
+            "peak_sampled_threads": 1,
+            "pid": 3067,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "selected": null,
+      "shared_identical_prefix": true,
+      "status": "RESTRICTED_EXHAUSTED",
+      "tag": "43-pilot-en-960-shuffle"
+    },
+    "43-pilot-en-new-960": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 29.819464125088416,
+          "elapsed": 40.56913491699379,
+          "pins": [
+            26,
+            19,
+            4,
+            14,
+            8,
+            7,
+            18,
+            13
+          ],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 107,
+            "decisions": 14031,
+            "propagations": 334854,
+            "restarts": 0
+          },
+          "snapshot": {
+            "bytes": 629,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/P8.json",
+            "sha256": "3ed6c692b82b45da84bb555ede413bf80fe54986587f81a8fa3f9503a2df855d"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 41.514121,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 40.135261,
+            "finished_utc": "2026-11-23T15:39:16.166+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T15:38:34.652+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/P8-971227791.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1547190272,
+            "peak_sampled_threads": 1,
+            "pid": 8106,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        "R6": {
+          "build_seconds": 21.48809945792891,
+          "elapsed": 447.52710004197434,
+          "pins": [],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 79703,
+            "decisions": 1691560,
+            "propagations": 1108493804,
+            "restarts": 3759
+          },
+          "snapshot": {
+            "bytes": 577,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/R6.json",
+            "sha256": "e7da96bf770433ff3e8c28f5ab1142c6a602e1d655374837afc4fd2d27509a11"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 448.255296,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 441.56479199999995,
+            "finished_utc": "2026-11-23T15:46:44.429+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "R6",
+            "launched_utc": "2026-11-23T15:39:16.171+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/R6-971269310.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 3041509376,
+            "peak_sampled_threads": 1,
+            "pid": 8121,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "finish_elapsed": 489.7798664999427,
+      "first_replay_finish_phase_seconds": null,
+      "proposal": {
+        "end_to_end_seconds": 748.1936334160855,
+        "native": {
+          "bytes": 3581,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/repair.native.json",
+          "sha256": "7225810b8f1d374e2f97eab4bd15822c0f3a39aebeab15a9bdb1cf653bb2c79b"
+        },
+        "original": {
+          "bytes": 176068,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/proposal.json",
+          "sha256": "d0666aafee60a898623f153da81bc84e07bd18f8242896f7e516d98f4b673420"
+        },
+        "payload": {
+          "bytes": 33512,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/repair.prefix.txt",
+          "sha256": "4fbe7237d8fee7f2db87d1f914eb4f8a42cf81518ddf38b4bb78a045c6275b85"
+        },
+        "repair": {
+          "exact_row_updates_tested": 2679,
+          "final": [
+            238,
+            353
+          ],
+          "initial": [
+            73,
+            764
+          ],
+          "reset_swaps": 49,
+          "restarts": 29,
+          "row_candidates": 635591360,
+          "seconds": 600.001,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 111
+        },
+        "repaired": {
+          "bytes": 176068,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/repaired.json",
+          "sha256": "fd634fa455121a6a31886bd33a7c82a2d0a5edc254c92abb97da10ccefa91890"
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 3.654502,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.27194,
+            "finished_utc": "2026-11-23T15:28:33.745+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T15:28:30.091+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/rank-970623233.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110264320,
+            "peak_sampled_threads": 1,
+            "pid": 3423,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "repair": {
+            "awake_seconds": 600.825438,
+            "cap_awake_seconds": 604,
+            "cpu_seconds": 594.188595,
+            "finished_utc": "2026-11-23T15:38:34.616+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "repair",
+            "launched_utc": "2026-11-23T15:28:33.788+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/repair-970626930.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 228229120,
+            "peak_sampled_threads": 1,
+            "pid": 3425,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 3.435397,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.1771670000000003,
+            "finished_utc": "2026-11-23T15:28:30.088+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "round",
+            "launched_utc": "2026-11-23T15:28:26.652+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/round-970619794.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 63619072,
+            "peak_sampled_threads": 1,
+            "pid": 3421,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smoother": {
+            "awake_seconds": 140.194728,
+            "cap_awake_seconds": 595.9999960829737,
+            "cpu_seconds": 138.214581,
+            "finished_utc": "2026-11-23T15:28:26.649+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "smoother",
+            "launched_utc": "2026-11-23T15:26:06.453+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/smoother-970479596.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110215168,
+            "peak_sampled_threads": 1,
+            "pid": 3386,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "selected": null,
+      "shared_identical_prefix": false,
+      "status": "RESTRICTED_EXHAUSTED",
+      "tag": "43-pilot-en-new-960"
+    },
+    "43-pilot-en-new-960-shuffle": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 28.420318000018597,
+          "elapsed": 38.27208658296149,
+          "pins": [
+            26,
+            19,
+            4,
+            14,
+            8,
+            7,
+            18,
+            13
+          ],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 107,
+            "decisions": 14031,
+            "propagations": 334854,
+            "restarts": 0
+          },
+          "snapshot": {
+            "bytes": 629,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960-shuffle/P8.json",
+            "sha256": "9648dd6162e0463667ab159f16355cf900ca1d555ac64840695cdcb554926b2c"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 39.018688,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 37.929692,
+            "finished_utc": "2026-11-23T15:47:23.458+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T15:46:44.439+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960-shuffle/P8-971717575.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1581629440,
+            "peak_sampled_threads": 1,
+            "pid": 10783,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        "R6": {
+          "build_seconds": 28.903983791940846,
+          "elapsed": 457.04477958299685,
+          "pins": [],
+          "prefix_models": 0,
+          "requested_cap_awake_seconds": 900,
+          "sat": {
+            "conflicts": 79703,
+            "decisions": 1691560,
+            "propagations": 1108493804,
+            "restarts": 3759
+          },
+          "snapshot": {
+            "bytes": 578,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960-shuffle/R6.json",
+            "sha256": "72f09e6e6213a8646df68133fe4dcc098796180f72f8471e3875a0ba3333cf04"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 457.855978,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 450.65016,
+            "finished_utc": "2026-11-23T15:55:01.321+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "R6",
+            "launched_utc": "2026-11-23T15:47:23.463+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960-shuffle/R6-971756599.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 2929590272,
+            "peak_sampled_threads": 1,
+            "pid": 13268,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "finish_elapsed": 496.885626125033,
+      "first_replay_finish_phase_seconds": null,
+      "proposal": {
+        "end_to_end_seconds": 748.1936334160855,
+        "native": {
+          "bytes": 3581,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/repair.native.json",
+          "sha256": "7225810b8f1d374e2f97eab4bd15822c0f3a39aebeab15a9bdb1cf653bb2c79b"
+        },
+        "original": {
+          "bytes": 176068,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/proposal.json",
+          "sha256": "d0666aafee60a898623f153da81bc84e07bd18f8242896f7e516d98f4b673420"
+        },
+        "payload": {
+          "bytes": 33512,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/repair.prefix.txt",
+          "sha256": "4fbe7237d8fee7f2db87d1f914eb4f8a42cf81518ddf38b4bb78a045c6275b85"
+        },
+        "repair": {
+          "exact_row_updates_tested": 2679,
+          "final": [
+            238,
+            353
+          ],
+          "initial": [
+            73,
+            764
+          ],
+          "reset_swaps": 49,
+          "restarts": 29,
+          "row_candidates": 635591360,
+          "seconds": 600.001,
+          "stop": "TIME_OR_STALL",
+          "sweeps": 111
+        },
+        "repaired": {
+          "bytes": 176068,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/repaired.json",
+          "sha256": "fd634fa455121a6a31886bd33a7c82a2d0a5edc254c92abb97da10ccefa91890"
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 3.654502,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.27194,
+            "finished_utc": "2026-11-23T15:28:33.745+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T15:28:30.091+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/rank-970623233.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110264320,
+            "peak_sampled_threads": 1,
+            "pid": 3423,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "repair": {
+            "awake_seconds": 600.825438,
+            "cap_awake_seconds": 604,
+            "cpu_seconds": 594.188595,
+            "finished_utc": "2026-11-23T15:38:34.616+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "repair",
+            "launched_utc": "2026-11-23T15:28:33.788+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/repair-970626930.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 228229120,
+            "peak_sampled_threads": 1,
+            "pid": 3425,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 3.435397,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 3.1771670000000003,
+            "finished_utc": "2026-11-23T15:28:30.088+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "round",
+            "launched_utc": "2026-11-23T15:28:26.652+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/round-970619794.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 63619072,
+            "peak_sampled_threads": 1,
+            "pid": 3421,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smoother": {
+            "awake_seconds": 140.194728,
+            "cap_awake_seconds": 595.9999960829737,
+            "cpu_seconds": 138.214581,
+            "finished_utc": "2026-11-23T15:28:26.649+00:00",
+            "free_bytes_before": 168345600000,
+            "label": "smoother",
+            "launched_utc": "2026-11-23T15:26:06.453+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/smoother-970479596.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 110215168,
+            "peak_sampled_threads": 1,
+            "pid": 3386,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "selected": null,
+      "shared_identical_prefix": true,
+      "status": "RESTRICTED_EXHAUSTED",
+      "tag": "43-pilot-en-new-960-shuffle"
+    }
+  },
+  "grades": {
+    "43-en-random": {
+      "distinct_readings": {},
+      "first": null,
+      "qualifies": false
+    },
+    "43-fi-960": {
+      "distinct_readings": {},
+      "first": null,
+      "qualifies": false,
+      "repaired_ranks": {
+        "reset_names_correct": 26,
+        "wrong_pins": {
+          "13": 1,
+          "14": 1,
+          "18": 1,
+          "19": 1,
+          "20": 1,
+          "26": 1,
+          "4": 1,
+          "8": 1
+        },
+        "wrong_rows": {
+          "1": 11068,
+          "10": 1,
+          "11": 1,
+          "13": 1,
+          "14": 1,
+          "15": 1,
+          "16": 44581,
+          "17": 1,
+          "18": 1,
+          "19": 1,
+          "2": 276352,
+          "20": 1,
+          "21": 1,
+          "22": 30773,
+          "23": 12073,
+          "24": 1,
+          "25": 11084,
+          "26": 1,
+          "3": 1,
+          "4": 1,
+          "5": 330,
+          "6": 84,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        },
+        "wrong_used_rows": {
+          "10": 1,
+          "11": 1,
+          "13": 1,
+          "14": 1,
+          "15": 1,
+          "17": 1,
+          "18": 1,
+          "19": 1,
+          "20": 1,
+          "21": 1,
+          "24": 1,
+          "26": 1,
+          "3": 1,
+          "4": 1,
+          "6": 84,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      "smoother_ranks": {
+        "frequent_true_ranks": {
+          "13": 1,
+          "14": 1,
+          "18": 1,
+          "19": 1,
+          "20": 1,
+          "26": 1,
+          "4": 1,
+          "8": 1
+        },
+        "receipt": {
+          "bytes": 29441,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/opened-ranks.txt",
+          "sha256": "54d798f51333d034dc19772e115b00166c14354810c21bebc7e0ef20ceefba6b"
+        },
+        "reset_names_correct": 39,
+        "timing": {
+          "awake_seconds": 3.856082,
+          "cap_awake_seconds": 25,
+          "cpu_seconds": 3.201843,
+          "finished_utc": "2026-11-23T16:06:22.699+00:00",
+          "free_bytes_before": 167526400000,
+          "label": "opened-ranks",
+          "launched_utc": "2026-11-23T16:06:18.843+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-fi-960/opened-ranks-972891975.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 110231552,
+          "peak_sampled_threads": 1,
+          "pid": 25347,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        },
+        "used_rows": 20,
+        "wrong_rows": {
+          "1": 11068,
+          "16": 44581,
+          "2": 276352,
+          "22": 30773,
+          "23": 12073,
+          "25": 11084,
+          "5": 330,
+          "6": 84
+        },
+        "wrong_used_rows": {
+          "6": 84
+        }
+      }
+    },
+    "43-fi-960-shuffle": {
+      "distinct_readings": {},
+      "replays": 0,
+      "silent": true
+    },
+    "43-pilot-en-960": {
+      "distinct_readings": {},
+      "first": null,
+      "qualifies": false,
+      "repaired_ranks": {
+        "reset_names_correct": 17,
+        "wrong_pins": {
+          "11": 184,
+          "14": 23687,
+          "18": 1,
+          "19": 23638,
+          "26": 2,
+          "4": 5,
+          "7": 2,
+          "8": 300
+        },
+        "wrong_rows": {
+          "1": 130,
+          "10": 6,
+          "11": 184,
+          "12": 261,
+          "13": 3,
+          "14": 23687,
+          "15": 188,
+          "16": 118897,
+          "17": 551,
+          "18": 1,
+          "19": 23638,
+          "2": 537,
+          "20": 351,
+          "21": 9187,
+          "22": 29469,
+          "23": 6353,
+          "24": 38986,
+          "25": 125,
+          "26": 2,
+          "3": 1,
+          "4": 5,
+          "5": 506,
+          "6": 31362,
+          "7": 2,
+          "8": 300,
+          "9": 95057
+        },
+        "wrong_used_rows": {
+          "1": 130,
+          "10": 6,
+          "11": 184,
+          "12": 261,
+          "13": 3,
+          "14": 23687,
+          "15": 188,
+          "17": 551,
+          "18": 1,
+          "19": 23638,
+          "2": 537,
+          "20": 351,
+          "21": 9187,
+          "22": 29469,
+          "24": 38986,
+          "25": 125,
+          "26": 2,
+          "3": 1,
+          "4": 5,
+          "5": 506,
+          "6": 31362,
+          "7": 2,
+          "8": 300,
+          "9": 95057
+        }
+      },
+      "smoother_ranks": {
+        "frequent_true_ranks": {
+          "11": 184,
+          "14": 23687,
+          "18": 1,
+          "19": 23638,
+          "26": 2,
+          "4": 5,
+          "7": 2,
+          "8": 300
+        },
+        "receipt": {
+          "bytes": 29439,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/opened-ranks.txt",
+          "sha256": "adf1e3942696a67d0b36a4c16422a819bb732c29683e9f2e0b6aec22363c8308"
+        },
+        "reset_names_correct": 23,
+        "timing": {
+          "awake_seconds": 3.654235,
+          "cap_awake_seconds": 25,
+          "cpu_seconds": 3.207793,
+          "finished_utc": "2026-11-23T16:06:26.378+00:00",
+          "free_bytes_before": 167526400000,
+          "label": "opened-ranks",
+          "launched_utc": "2026-11-23T16:06:22.724+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-960/opened-ranks-972895855.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 110329856,
+          "peak_sampled_threads": 1,
+          "pid": 25375,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        },
+        "used_rows": 25,
+        "wrong_rows": {
+          "1": 130,
+          "10": 6,
+          "11": 184,
+          "12": 261,
+          "13": 3,
+          "14": 23687,
+          "15": 188,
+          "16": 118897,
+          "17": 551,
+          "19": 23638,
+          "2": 537,
+          "20": 351,
+          "21": 9187,
+          "22": 29469,
+          "23": 6353,
+          "24": 38986,
+          "25": 125,
+          "26": 2,
+          "4": 5,
+          "5": 506,
+          "6": 31362,
+          "7": 2,
+          "8": 300,
+          "9": 95057
+        },
+        "wrong_used_rows": {
+          "1": 130,
+          "10": 6,
+          "11": 184,
+          "12": 261,
+          "13": 3,
+          "14": 23687,
+          "15": 188,
+          "17": 551,
+          "19": 23638,
+          "2": 537,
+          "20": 351,
+          "21": 9187,
+          "22": 29469,
+          "24": 38986,
+          "25": 125,
+          "26": 2,
+          "4": 5,
+          "5": 506,
+          "6": 31362,
+          "7": 2,
+          "8": 300,
+          "9": 95057
+        }
+      }
+    },
+    "43-pilot-en-960-shuffle": {
+      "distinct_readings": {},
+      "replays": 0,
+      "silent": true
+    },
+    "43-pilot-en-new-960": {
+      "distinct_readings": {},
+      "first": null,
+      "qualifies": false,
+      "repaired_ranks": {
+        "reset_names_correct": 32,
+        "wrong_pins": {
+          "14": 1,
+          "19": 1
+        },
+        "wrong_rows": {
+          "1": 1,
+          "10": 1,
+          "12": 1,
+          "14": 1,
+          "16": 223,
+          "17": 1,
+          "19": 1,
+          "2": 1,
+          "20": 1,
+          "21": 1,
+          "23": 8817,
+          "24": 1,
+          "25": 13351,
+          "3": 1,
+          "6": 1,
+          "9": 1
+        },
+        "wrong_used_rows": {
+          "1": 1,
+          "10": 1,
+          "12": 1,
+          "14": 1,
+          "16": 223,
+          "17": 1,
+          "19": 1,
+          "2": 1,
+          "20": 1,
+          "21": 1,
+          "24": 1,
+          "3": 1,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "smoother_ranks": {
+        "frequent_true_ranks": {
+          "13": 1,
+          "14": 1,
+          "18": 1,
+          "19": 1,
+          "26": 1,
+          "4": 1,
+          "7": 1,
+          "8": 1
+        },
+        "receipt": {
+          "bytes": 29419,
+          "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/opened-ranks.txt",
+          "sha256": "cbfbba0c9c737b043c4dd24cf3a1d6d15ad5e95b135cde6abf8afd356e35fe9e"
+        },
+        "reset_names_correct": 35,
+        "timing": {
+          "awake_seconds": 3.39694,
+          "cap_awake_seconds": 25,
+          "cpu_seconds": 3.128839,
+          "finished_utc": "2026-11-23T16:06:29.806+00:00",
+          "free_bytes_before": 167526400000,
+          "label": "opened-ranks",
+          "launched_utc": "2026-11-23T16:06:26.409+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/prefixrepair43_1695/solver/runs/43-pilot-en-new-960/opened-ranks-972899540.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 110264320,
+          "peak_sampled_threads": 1,
+          "pid": 25404,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        },
+        "used_rows": 25,
+        "wrong_rows": {
+          "16": 223,
+          "23": 8817,
+          "25": 13351
+        },
+        "wrong_used_rows": {
+          "16": 223
+        }
+      }
+    },
+    "43-pilot-en-new-960-shuffle": {
+      "distinct_readings": {},
+      "replays": 0,
+      "silent": true
+    }
+  },
+  "qualifying_plants": 0,
+  "remaining_awake_seconds": 4869.327,
+  "shuffles_with_replay": 0,
+  "silent_shuffles": 3,
+  "status": "DID_NOT_PASS",
+  "utc": "2026-11-23T16:06:29.828+00:00"
+}
