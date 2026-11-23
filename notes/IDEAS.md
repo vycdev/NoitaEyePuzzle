@@ -1,3 +1,45 @@
+## Daily summary — November 23, 2026 UTC, step 1694
+
+The new solver found a key for the readable 43-card English practice puzzle in just over three minutes.
+It reproduced all nine scrambled messages and matched all 43 card names.
+Randomly ordering the possible moves produced no key within half an hour.
+The larger Finnish practice puzzle and its scrambled comparison both ran out of time.
+The largest successful practice deck stays at 43 cards, and the next test will check suspect move lists one at a time.
+
+## Step 1694 · WHOLETEXT57
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1694-WHOLETEXT-CHECK | Retain the long job's puzzle rules and check ranked cuts, pins and legal keys against literal enumeration and the staged practices. | PASS. Eight tiny cases, 27,498 literal keys, 48 exact set comparisons, and four legal planted keys with nine replays each. Four legal one-row mutations rejected. |
+| 1694-WHOLETEXT-PILOT | Rank all legal moves and use only failed assumptions to release cuts and pins on the 43-card English practice. Compare with a shuffled move order. | PASS. Ranked replay in 183.75 s versus 17,379 s stock. All 1,027 letters, 43/43 reset names and 26/27 move rows matched. Ranked widened zero rows. The shuffled-order arm capped in 1,800 s, widening 23 and freeing nine. |
+| 1694-WHOLETEXT-57 | Run the 57-card Finnish practice and its matched shuffled suffix before trying larger practice decks. | UNCLEAR. The plant capped at 3,600 s, widening 18 and freeing eight. The 899-letter shuffle capped at 1,800 s with zero certificates and remains unresolved. Stage 3 gated off. The whole-text tracked size remains 43 cards. |
+
+[Report](WHOLETEXT57_20261123.md) · [Freeze](../results/wholetext57_1694_20261123/FREEZE.json) · [Stage 2](../results/wholetext57_1694_20261123/STAGE2.json)
+
+<!-- FOLDED1694 notes/pending/step1691_IDEAS_ROWS.md 0607741cfff4854d2b849efce9378ea9e5cff4a11e2b053190b71c0027451bd1 -->
+# Step 1691 Tier 1 rows
+
+The smoother and pins read 1,026 of 1,027 letters on the opened 43-card Finnish practice case, with the one difference certified equivalent, while both English finishers and the random control found zero prefix keys. The blind 37-card fallback gave two exact readings and one ciphertext-equivalent reading, and all four shuffles exhausted.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1691-SMOOTHSEED43-CONTROLS | Carry the archived smoother, native move menu and suffix clauses to 43 cards. | **PASS.** Two 960-letter supplied-key checks and 18 full message replays. The finishers agreed with literal enumeration on 12 tiny cases and 620,172 assignments. |
+| 1691-SMOOTHSEED43-PILOT | Require a qualifying opened Finnish and English reading and zero random-control prefix keys before sealing a 43-card panel. | **UNCLEAR.** Finnish 1,026/1,027 with all-nine equivalence in 55.67 s after launching the pin arm. Radius six capped at 900 s. English exhausted in 34.80 and 50.49 s with zero prefix keys, and both random arms exhausted. Sealed 43-card panel stayed closed. |
+| 1691-SMOOTHSEED37-FALLBACK | Run the unchanged 37-card stack on two fresh English and two fresh Finnish plants with matched shuffles. | **PASS, synthetic.** EN1 and FI0 1,027/1,027, FI1 1,025/1,027 with certified equivalence, EN0 zero prefix keys. All four shuffles exhausted in the restricted and stock searches. |
+
+[Report](../SMOOTHSEED43_20261123.md) · [Opened results](../../results/smoothseed43_1691_20261123/STAGE1.json) · [Sealed grades](../../results/smoothseed43_1691_20261123/STAGE3_PANEL.json)
+
+<!-- FOLDED1694 notes/pending/step1692_IDEAS_ROWS.md b007894230c6a4a3bdaf700c523a9a6bebd157517b3b3bfc2f9cb88571324b4b -->
+# Step 1692 · Sealed Finnish and frequent-row pins
+
+The sealed Finnish plant and matched shuffle reached their 1,500-second budgets without a key, and the shorter random-ranking arm also produced no key. Four and eight frequent pins each read the older English plant exactly, but both freed 23 of its 24 used rows and capped on the fresh plant, so a new four-pair panel was sealed for later.
+
+| Step | Tier | Hypothesis and expected observation | Test and result | Receipt |
+| --- | --- | --- | --- | --- |
+| 1692 | 1 | The frozen smoother-ranked arm reads the sealed Finnish plant and produces no matched shuffle key. | UNCLEAR. Both capped at 1,500 s without a key. The exploratory random-ranking arm also capped, at 797.1 s. | [Finnish stage](../../results/sealfi31_1692_20261123/STAGE1.json) |
+| 1692 | 1 | Pinning frequent move rows reads both opened English plants within 600 s while freeing at most 12 used rows. | NOTHING at the target. Four and eight pins read the older plant exactly at 1,022.6 and 1,077.4 s. Both freed 23/24 rows there. Both fresh plant arms and the four-pin shuffle capped at 600 s without a key. | [English stage](../../results/sealfi31_1692_20261123/STAGE2.json) |
+| 1692 | 1 | A balanced sealed panel can test one later protocol at 899 supplied letters. | UNCLEAR. Committed two English and two Finnish plants with four matched shuffles. Zero solver runs. | [Panel inputs](../../results/sealfi31_1692_20261123/PANEL_INPUTS.json) |
+
 ## Daily summary — November 23, 2026 UTC, step 1693
 
 The new search agreed with the old one wherever completed practice results could be compared.
