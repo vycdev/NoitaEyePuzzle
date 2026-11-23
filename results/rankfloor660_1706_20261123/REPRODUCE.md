@@ -1,0 +1,11 @@
+# Reproduce step 1706
+
+Use the eyeloop Python 3.12 environment on macOS and a clean run directory. Start a new UTC and `CLOCK_UPTIME_RAW` record with the schema in `START.json`. Keep the public score models and the pinned practice archives listed in `INPUTS.json`. The archive helper copies only listed files from lane 1.
+
+Run `scripts/rf1706_archive.py`, then compile `scripts/fb1701_top.cpp` into `generated/rankfloor660_1706/tmp/floor.dylib` and `scripts/rf1706_top.cpp` into `generated/rankfloor660_1706/tmp/rankfloor.dylib`. Use `clang++ -std=c++20 -O3 -ffp-contract=off -dynamiclib` with a temporary directory inside the run directory. The archive helper copies the remaining native libraries. Run `scripts/rf1706_replay.py`, then `scripts/rf1706_validate.py`. Use the `freeze` argument to write the protocol and publish the freeze before running the EN1 gate.
+
+Use `scripts/rf1706_run.py blockers` for the single capped EN1 attempt. The opened stage requires a committed passing `BLOCKERS.json`. After a passing opened panel, commit the opened result and its source record before drawing the sealed panel. Use the controller's `draw`, `solve`, and `grade` commands in separate processes. Commit the sealed input hashes before `solve` and the decisions and their seal before `grade`.
+
+The old selector ranks the average of five-grams that can vary between legal readings. Every excluded gram has the same value across all legal readings, so putting it back changes every sum by the same amount. The branch upper bounds can therefore use all non-supplied five-grams while collecting exact mask witnesses. Final scoring sums the original adaptive terms in chronological order. The native search retains near ties within the frozen rounding allowance, and the stock candidates keep precedence in ties.
+
+The body floor uses a minimum over reopened bodies. A reading under the floor can still be the ranked runner-up or establish a variable position. The search retires each obligation independently and drops a branch when none remain. The standalone repeat proofs need only the body obligation. Score bounds intersect the template and emitted-context maxima, including the original \(10^{-8}\) bits per letter allowance. The code uses the earlier projected SAT order when both free rows appear in supplied text.
