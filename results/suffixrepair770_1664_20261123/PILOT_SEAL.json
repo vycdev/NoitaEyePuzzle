@@ -1,0 +1,117 @@
+{
+  "utc": "2026-11-23T05:28:46.879244+00:00",
+  "protocol": {
+    "path": "results/suffixrepair770_1664_20261123/PROTOCOL.json",
+    "bytes": 10002,
+    "sha256": "12b8a92e90cdb609926b32d0590bdfbc895c0b9cf8376de156ea2469edf51211"
+  },
+  "answer_reads_before_seal": 0,
+  "pools": {
+    "query": {
+      "status": "OVERFLOW",
+      "awake_search_seconds": 16.251943082897924,
+      "scoring_seconds": 0.0011769999982789159,
+      "awake_seconds": 16.253121832967736,
+      "cpu_seconds": 16.048335,
+      "run": {
+        "label": "trial-en0",
+        "role": "query",
+        "exit": 0,
+        "reaped": true,
+        "awake_seconds": 19.330664666951634,
+        "cpu_seconds": 18.930487,
+        "free_disk_bytes": 174489600000
+      },
+      "request": {
+        "path": "generated/suffixrepair770_1664/tmp/trial-en0-query.request.json",
+        "bytes": 35189,
+        "sha256": "60101efb582d41968d9a03aaf240cf4e4c2aee33a1b706821b23fc5f2b37f2de"
+      },
+      "stream": {
+        "path": "generated/suffixrepair770_1664/tmp/trial-en0-query.pool.bin",
+        "bytes": 217400000,
+        "sha256": "cf4dbfe75f81cf5e23e678104aefac19cabb10a37b74ab4e840e364a3032b656"
+      },
+      "coverage": {
+        "status": "OVERFLOW",
+        "projection_seconds": 0.5458809999981895,
+        "suffix_search_seconds": 15.582958583021536,
+        "row_catalogue": 221474,
+        "projected_row_options": 664666,
+        "projected_compatible_pairs": 6,
+        "paths_started": 6661464,
+        "domain_branches": 323532,
+        "suffix_leaves": 228693,
+        "duplicate_readings": 28692,
+        "verified_witnesses": 200001,
+        "distinct_texts": 200001,
+        "crop_checks": 0,
+        "crop_witnesses": 0
+      },
+      "decision": {
+        "selected": null,
+        "reading_sha256": null,
+        "reason": "pool reached its cap",
+        "branch": "unresolved",
+        "references": [
+          "null0",
+          "null1"
+        ],
+        "changed_rows_zero_based": null
+      }
+    },
+    "null0": {
+      "status": "OVERFLOW",
+      "awake_search_seconds": 16.681287916959263,
+      "scoring_seconds": 0.0014292920241132379,
+      "awake_seconds": 16.68271933402866,
+      "cpu_seconds": 16.403249000000002,
+      "run": {
+        "label": "trial-en0",
+        "role": "null0",
+        "exit": 0,
+        "reaped": true,
+        "awake_seconds": 20.21755883388687,
+        "cpu_seconds": 19.210813999999996,
+        "free_disk_bytes": 174489600000
+      },
+      "request": {
+        "path": "generated/suffixrepair770_1664/tmp/trial-en0-null0.request.json",
+        "bytes": 35189,
+        "sha256": "a587acb5b13d3c051bfa091a77d5a74f2a12296cdb48ecf7335b8fcbe2c3caba"
+      },
+      "stream": {
+        "path": "generated/suffixrepair770_1664/tmp/trial-en0-null0.pool.bin",
+        "bytes": 217400000,
+        "sha256": "9c016c92db9962c8a98948ba23f09c8dbb6e0ee7fe216b2d877ec9cd13bd7ac9"
+      },
+      "coverage": {
+        "status": "OVERFLOW",
+        "projection_seconds": 0.5509957079775631,
+        "suffix_search_seconds": 15.998676792019978,
+        "row_catalogue": 221474,
+        "projected_row_options": 664666,
+        "projected_compatible_pairs": 6,
+        "paths_started": 7526659,
+        "domain_branches": 405580,
+        "suffix_leaves": 210619,
+        "duplicate_readings": 10618,
+        "verified_witnesses": 200001,
+        "distinct_texts": 200001,
+        "crop_checks": 0,
+        "crop_witnesses": 0
+      },
+      "decision": {
+        "selected": null,
+        "reading_sha256": null,
+        "reason": "pool reached its cap",
+        "branch": "unresolved",
+        "references": [
+          "null1"
+        ],
+        "changed_rows_zero_based": null
+      }
+    }
+  },
+  "projected_three_pool_awake_seconds": 60.65267650166061
+}
