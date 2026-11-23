@@ -1,0 +1,19 @@
+{
+  "selector_chain": ["scripts/lf1672_panel.py:decide", "scripts/lf1672_run.py:lifted_select", "scripts/sr1652_rule.py:select", "scripts/ps1648_selector.py:decide", "scripts/rg1678_panel.py:references"],
+  "predecessors": ["results/smoothladder29_1685_20261123/FREEZE.json", "results/poolrepair660_1688_20261123/FREEZE.json", "results/poolstream660_1690_20261123/FREEZE.json"],
+  "candidate": {
+    "cardinality": "Only zero, one, or at least two distinct complete texts are decision tests. A duplicate key for the same text cannot be a runner-up.",
+    "variable_positions": "Existence of a different symbol at each coordinate defines the stock five-gram mask. With fewer than four varying letters, the stock branch falls back. Stock score uses all hidden five-gram ends whose window touches a varying position, with original addition order and normalization.",
+    "best": "Highest stock five-gram score and legal key. An exact numerical tie among different texts abstains.",
+    "second": "Second distinct reading, including a tied top text if present. The gap must be at least 0.03 bits for a multi-reading selection.",
+    "absolute": "For the sole reading or unique stock leader, minimum of the reopened bodies' mean five-gram log2 probabilities over non-supplied letters, at least -5.45718828602887. Minimum body lift against its 255 count-preserving shuffles' linear q95 must meet 1.5747443593103836 bits. Body-wise shuffle quantiles use only the selected reading, never the decryption pool.",
+    "completeness": "Capped or errored pools or unresolved required references block a decision."
+  },
+  "matched_reference": {
+    "best": "Only the maximum stock five-gram score of each completed matched pool enters selection. Require the candidate strictly above the largest informative reference plus 1.0 bit for a multi-reading selection.",
+    "informative_count": "At least two informative references enable the stock branch. Fewer use the absolute fallback and still check every available informative maximum for multi-reading pools.",
+    "roles": "Parent uses the primary null pair. Each primary or repeat null uses its partner. A full shuffle has no references. One-row decisions determine pair choice using one-row reference evidence. Final decisions use effective widened reference evidence."
+  },
+  "unused": ["pool score median", "pool score q95 and best-minus-q95 lift; min_lift is forced to negative infinity", "order 3 and 4 profiles", "exact pool cardinality above two", "maximum absolute mean over all readings", "number of texts tied above two"],
+  "v2": "Keep the decision, branch labels and frozen thresholds. Replace exact counts by zero/one/many and derive the score mask via coordinate variation existence checks. Keep the ordered best two distinct readings and reference maxima. Omit all unused whole-pool statistics. Preserve the archived stock score, reference score scale and replay witness."
+}

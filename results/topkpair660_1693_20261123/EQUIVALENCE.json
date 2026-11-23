@@ -1,0 +1,499 @@
+{
+  "stage": "Stage 1 archived decision and key equality",
+  "status": "PASS",
+  "utc": "2026-11-23T12:46:55.882325+00:00",
+  "elapsed_awake_seconds": 1199.8777028749464,
+  "remaining_awake_seconds": 11400.12203041697,
+  "archived_one": 30,
+  "archived_pair_checks": 28,
+  "completed_pairs": 4,
+  "stored_decisions_equal": 26,
+  "all_pair_decisions_equal": 28,
+  "known": {
+    "status": "PASS",
+    "round_trips": 9,
+    "letters": 1027
+  },
+  "diagnostic": {
+    "status": "PASS",
+    "distinct_readings": 31552,
+    "matched_scores": true,
+    "matched_witness": true,
+    "score": -1.9680072971552522,
+    "bound_search": {
+      "status": "COMPLETE",
+      "seconds": 1.5178737080423161,
+      "nodes": 169370,
+      "arc_branches": 0,
+      "rejected_emissions": 0,
+      "leaves": 15,
+      "score_prunes": 31540,
+      "mask_prunes": 0,
+      "explicit_keys": 31555,
+      "has_reference": 1,
+      "invalid_mask": 0
+    },
+    "materialized_seconds": 92.48472204199061,
+    "projection_seconds": 90.3369335840689
+  },
+  "rows": {
+    "740/en0": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "740/fi0": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "740/en1": {
+      "one_equal": true,
+      "pair_status": "COMPLETE",
+      "pair_scores_keys": {
+        "variable_letters": true,
+        "scored_letters": true,
+        "best": true,
+        "lead": true,
+        "cardinality": true,
+        "winner_key": true,
+        "absolute_winner": true
+      },
+      "proof": {
+        "run": {
+          "label": "audit-frozen-740-en1-pair",
+          "mode": "pair",
+          "status": "EXIT",
+          "start_utc": "2026-11-23T12:43:58.785413+00:00",
+          "end_utc": "2026-11-23T12:44:04.350279+00:00",
+          "awake_seconds": 5.564879999961704,
+          "free_disk_bytes": 169164800000,
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "peak_rss_bytes": 551829504,
+          "returncode": 0,
+          "cpu_seconds": 5.123319,
+          "launched": true,
+          "reaped": true
+        },
+        "request": {
+          "path": "generated/topkpair660_1693/tmp/audit-frozen-740-en1-pair-input.json",
+          "bytes": 45334,
+          "sha256": "dc5753f0169f135c68ea5c890518bc3f41b92332ee36d32632ac50e33a1e1816"
+        },
+        "raw": {
+          "path": "generated/topkpair660_1693/outputs/audit-frozen-740-en1-pair.json",
+          "bytes": 120456,
+          "sha256": "bb2a88724345fb3c646285a1f2ba504ff690a995e3ecba74c200e026383bc1ad"
+        },
+        "status": "COMPLETE",
+        "elapsed_seconds": 1.8613251670030877,
+        "cpu_seconds": 1.8072529999999998,
+        "ranked": [
+          16,
+          9
+        ],
+        "witnessed_rows": [
+          16,
+          23
+        ],
+        "stock_size": 38212,
+        "domain": {
+          "status": "COMPLETE",
+          "calls": 3,
+          "invalid_models": 1,
+          "legal_projections": 1,
+          "seconds": 0.04070024995598942
+        },
+        "bound_search": {
+          "status": "COMPLETE",
+          "seconds": 0.00015487498603761196,
+          "nodes": 3,
+          "arc_branches": 0,
+          "rejected_emissions": 0,
+          "leaves": 1,
+          "score_prunes": 0,
+          "mask_prunes": 0,
+          "explicit_keys": 1,
+          "has_reference": 1,
+          "invalid_mask": 0
+        },
+        "top": [
+          {
+            "score": -1.7098691425917698,
+            "sha256": "ca304fe2160773caab5f5d91f0e732c67a4e7b99e41e1393edef4c8ad6722f63"
+          },
+          {
+            "score": -9.382265589855425,
+            "sha256": "34765b0cb1316ed59e0403aa7cca7473dd430a00f49e7a40c23168682fe0506d"
+          }
+        ]
+      },
+      "archived_decision_equal": true
+    },
+    "740/fi1": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/en0": {
+      "one_equal": true,
+      "pair_status": "COMPLETE",
+      "pair_scores_keys": {
+        "variable_letters": true,
+        "scored_letters": true,
+        "best": true,
+        "lead": true,
+        "cardinality": true,
+        "winner_key": true,
+        "absolute_winner": true
+      },
+      "proof": {
+        "run": {
+          "label": "audit-frozen-700-en0-pair",
+          "mode": "pair",
+          "status": "EXIT",
+          "start_utc": "2026-11-23T12:44:08.657671+00:00",
+          "end_utc": "2026-11-23T12:44:51.558528+00:00",
+          "awake_seconds": 42.900708207977004,
+          "free_disk_bytes": 169164800000,
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "peak_rss_bytes": 541458432,
+          "returncode": 0,
+          "cpu_seconds": 41.536722,
+          "launched": true,
+          "reaped": true
+        },
+        "request": {
+          "path": "generated/topkpair660_1693/tmp/audit-frozen-700-en0-pair-input.json",
+          "bytes": 45441,
+          "sha256": "041c3da3011342b3eb5bc64a947c311f5e42af6e5fb2947cb96df9a8f714bbc7"
+        },
+        "raw": {
+          "path": "generated/topkpair660_1693/outputs/audit-frozen-700-en0-pair.json",
+          "bytes": 120545,
+          "sha256": "b0158c05b24ff8cf661e5024102d772cdd25b14f5b8e8c07585027ea0ecb2e3f"
+        },
+        "status": "COMPLETE",
+        "elapsed_seconds": 39.412814749986865,
+        "cpu_seconds": 38.301705,
+        "ranked": [
+          9,
+          25
+        ],
+        "witnessed_rows": [
+          9,
+          16,
+          23
+        ],
+        "stock_size": 8417,
+        "domain": {
+          "status": "COMPLETE",
+          "calls": 47125,
+          "invalid_models": 38696,
+          "legal_projections": 8428,
+          "seconds": 37.4923057500273
+        },
+        "bound_search": {
+          "status": "COMPLETE",
+          "seconds": 0.2271417499287054,
+          "nodes": 25305,
+          "arc_branches": 0,
+          "rejected_emissions": 0,
+          "leaves": 3,
+          "score_prunes": 8425,
+          "mask_prunes": 0,
+          "explicit_keys": 8428,
+          "has_reference": 1,
+          "invalid_mask": 0
+        },
+        "top": [
+          {
+            "score": -2.090974680677521,
+            "sha256": "2c0df0fa2c252ef289c42522567bf0b3d897f92511a6e6abea02b42c369b3d42"
+          },
+          {
+            "score": -3.964152195207128,
+            "sha256": "4bfdab6e9f80882a4ec0e738d2a266124a0652fb0ae0c92d5710fa85e7b947d4"
+          }
+        ]
+      },
+      "archived_decision_equal": true
+    },
+    "700/fi0": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/en1": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/fi1": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/en0-shuffle": {
+      "one_equal": true,
+      "pair_status": "COMPLETE",
+      "pair_scores_keys": {
+        "variable_letters": true,
+        "scored_letters": true,
+        "best": true,
+        "lead": true,
+        "cardinality": true,
+        "winner_key": true,
+        "absolute_winner": true
+      },
+      "proof": {
+        "run": {
+          "label": "audit-frozen-700-en0-shuffle-pair",
+          "mode": "pair",
+          "status": "EXIT",
+          "start_utc": "2026-11-23T12:45:04.214691+00:00",
+          "end_utc": "2026-11-23T12:45:09.017420+00:00",
+          "awake_seconds": 4.802751834038645,
+          "free_disk_bytes": 169164800000,
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "peak_rss_bytes": 538460160,
+          "returncode": 0,
+          "cpu_seconds": 4.592373,
+          "launched": true,
+          "reaped": true
+        },
+        "request": {
+          "path": "generated/topkpair660_1693/tmp/audit-frozen-700-en0-shuffle-pair-input.json",
+          "bytes": 46115,
+          "sha256": "ca73eb85f7c492944528cd299f10b243121ee131a893031d0f91d512b672e994"
+        },
+        "raw": {
+          "path": "generated/topkpair660_1693/outputs/audit-frozen-700-en0-shuffle-pair.json",
+          "bytes": 1120,
+          "sha256": "c037b563d56dec353bd66622de41915e1a17b9344932bda1b203a65dbc1faa74"
+        },
+        "status": "COMPLETE",
+        "elapsed_seconds": 1.40759804204572,
+        "cpu_seconds": 1.3682590000000001,
+        "ranked": [
+          9,
+          23
+        ],
+        "witnessed_rows": [
+          9,
+          16,
+          23
+        ],
+        "stock_size": 0,
+        "domain": {
+          "calls": 1,
+          "factored": true,
+          "active_rows": null
+        },
+        "variable_mask": {
+          "status": "COMPLETE",
+          "seconds": 0.00011329201515763998,
+          "nodes": 1,
+          "arc_branches": 0,
+          "rejected_emissions": 1,
+          "leaves": 0,
+          "score_prunes": 0,
+          "mask_prunes": 0,
+          "explicit_keys": 0,
+          "has_reference": 0,
+          "invalid_mask": 0
+        },
+        "top": []
+      },
+      "archived_decision_equal": true
+    },
+    "700/fi0-shuffle": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/en1-shuffle": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/fi1-shuffle": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/en0-null0": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/en0-null1": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/en0-null0-repeat": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "recomputed_decision_equal": true
+    },
+    "700/en0-null1-repeat": {
+      "one_equal": true
+    },
+    "700/fi0-null0": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/fi0-null1": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/fi0-null0-repeat": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/fi0-null1-repeat": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/en1-null0": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/en1-null1": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/en1-null0-repeat": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/en1-null1-repeat": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/fi1-null0": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/fi1-null1": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/fi1-null0-repeat": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "700/fi1-null1-repeat": {
+      "one_equal": true,
+      "pair_status": "NO_PAIR",
+      "archived_decision_equal": true
+    },
+    "660/fi0": {
+      "one_equal": true,
+      "pair_status": "COMPLETE",
+      "pair_scores_keys": {
+        "variable_letters": true,
+        "scored_letters": true,
+        "best": true,
+        "lead": true,
+        "cardinality": true,
+        "winner_key": true,
+        "absolute_winner": true
+      },
+      "proof": {
+        "run": {
+          "label": "audit-frozen-660-fi0-pair",
+          "mode": "pair",
+          "status": "EXIT",
+          "start_utc": "2026-11-23T12:46:24.370361+00:00",
+          "end_utc": "2026-11-23T12:46:49.354300+00:00",
+          "awake_seconds": 24.98386862501502,
+          "free_disk_bytes": 169164800000,
+          "cap_seconds": 900,
+          "effective_cap_seconds": 900.0,
+          "peak_rss_bytes": 538787840,
+          "returncode": 0,
+          "cpu_seconds": 24.308953,
+          "launched": true,
+          "reaped": true
+        },
+        "request": {
+          "path": "generated/topkpair660_1693/tmp/audit-frozen-660-fi0-pair-input.json",
+          "bytes": 45681,
+          "sha256": "118db9a6a7b02a3247582538e04986772a6706483a14a7ad9d45984e24dc8052"
+        },
+        "raw": {
+          "path": "generated/topkpair660_1693/outputs/audit-frozen-660-fi0-pair.json",
+          "bytes": 120829,
+          "sha256": "f40712fc152f9b281f34f0b834e4913796c47c809b57753e238e38797c3988b3"
+        },
+        "status": "COMPLETE",
+        "elapsed_seconds": 21.648192540975288,
+        "cpu_seconds": 21.095331,
+        "ranked": [
+          5,
+          1
+        ],
+        "witnessed_rows": [
+          1,
+          2,
+          5,
+          16,
+          22,
+          23,
+          25
+        ],
+        "stock_size": 554,
+        "domain": {
+          "status": "COMPLETE",
+          "calls": 25264,
+          "invalid_models": 24012,
+          "legal_projections": 1251,
+          "seconds": 19.797729082987644
+        },
+        "bound_search": {
+          "status": "COMPLETE",
+          "seconds": 0.026478208019398153,
+          "nodes": 2502,
+          "arc_branches": 0,
+          "rejected_emissions": 0,
+          "leaves": 3,
+          "score_prunes": 1248,
+          "mask_prunes": 0,
+          "explicit_keys": 1251,
+          "has_reference": 1,
+          "invalid_mask": 0
+        },
+        "top": [
+          {
+            "score": -3.053179074018397,
+            "sha256": "f54a0044aceee7b0cd08649671396963d18278d95f0dd417465350f435930ff7"
+          },
+          {
+            "score": -9.19644480286093,
+            "sha256": "e5955caa8e83c880d6705a352f3f4ab925ec68f2f168e571a2d54cd78cd1d29b"
+          }
+        ]
+      },
+      "recomputed_decision_equal": true
+    },
+    "660/en1": {
+      "one_equal": true
+    }
+  }
+}
