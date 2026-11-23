@@ -1,0 +1,141 @@
+{
+  "utc": "2026-11-23T00:31:22.270900+00:00",
+  "elapsed_awake_seconds": 379.088,
+  "remaining_awake_seconds": 8620.912,
+  "status": "PASS",
+  "details": {
+    "status": "PASS",
+    "projected_sets": [
+      {
+        "case": "nine_shared_openings",
+        "enumerated_keys": 13824,
+        "projected_keys": 2,
+        "growth": [
+          [
+            34,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ]
+        ],
+        "explicitly_reindexed": false
+      },
+      {
+        "case": "late_contradiction",
+        "enumerated_keys": 13824,
+        "projected_keys": 0,
+        "growth": [
+          [
+            24,
+            28
+          ]
+        ],
+        "explicitly_reindexed": false
+      },
+      {
+        "case": "width_bound",
+        "enumerated_keys": 9120,
+        "projected_keys": 30,
+        "growth": [],
+        "explicitly_reindexed": false
+      },
+      {
+        "case": "reindexed_paths",
+        "enumerated_keys": 216,
+        "projected_keys": 2,
+        "growth": [],
+        "explicitly_reindexed": true
+      }
+    ],
+    "planted_replay_messages": 9,
+    "wrong_key": {
+      "shared_opening": 24,
+      "shared_paths": 9,
+      "first_failed_letter": 26,
+      "extended_to": 34,
+      "rejected": true
+    },
+    "witness_solves": [
+      {
+        "active_by_body": [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        "active_letters": 216,
+        "solver_calls": 1,
+        "seconds": 0.045071000000461936,
+        "sat": {
+          "restarts": 0,
+          "conflicts": 0,
+          "decisions": 366,
+          "propagations": 609
+        },
+        "peak_rss_bytes": 66322432,
+        "outcome": "SAT",
+        "first_mismatch": [
+          26,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "active_by_body": [
+          34,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        "active_letters": 226,
+        "solver_calls": 1,
+        "seconds": 0.07535358297172934,
+        "sat": {
+          "restarts": 0,
+          "conflicts": 4,
+          "decisions": 584,
+          "propagations": 1940
+        },
+        "peak_rss_bytes": 66322432,
+        "outcome": "SAT",
+        "first_mismatch": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "checked_refutation": {
+      "method": "eager active subset, Glucose trace checked by MiniSAT RUP",
+      "additions": 0,
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "utc": "2026-11-23T00:35:20.647230+00:00",
+  "elapsed_awake_seconds": 617.464,
+  "remaining_awake_seconds": 8382.536,
+  "status": "C1_PICK",
+  "cap_seconds": 300,
+  "arm": "eager",
+  "awake_seconds": 228.237195,
+  "start_awake": 916805.779439916,
+  "deadline_awake": 917105.779439916,
+  "prefix": {
+    "status": "SAT",
+    "build_seconds": 31.366967000067234,
+    "initial_cnf": {
+      "variables": 223604,
+      "clauses": 6801543,
+      "literals": 19997052
+    },
+    "current_cnf": {
+      "variables": 223604,
+      "clauses": 6801543,
+      "literals": 19997052
+    },
+    "sat": {
+      "restarts": 6141,
+      "conflicts": 64667,
+      "decisions": 391305,
+      "propagations": 254434869
+    },
+    "active_by_body": [
+      86,
+      89,
+      103,
+      88,
+      119,
+      108,
+      103,
+      104,
+      99
+    ],
+    "active_letters": 899,
+    "calls_since_solve": 0,
+    "solves": [
+      {
+        "active_by_body": [
+          86,
+          89,
+          103,
+          88,
+          119,
+          108,
+          103,
+          104,
+          99
+        ],
+        "active_letters": 899,
+        "solver_calls": 269,
+        "seconds": 222.07120308303274,
+        "sat": {
+          "restarts": 6141,
+          "conflicts": 64667,
+          "decisions": 391305,
+          "propagations": 254434869
+        },
+        "peak_rss_bytes": 3406577664,
+        "outcome": "SAT",
+        "first_mismatch": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "extensions": [],
+    "refutation": null,
+    "time_to_verified_seconds": 224.630892,
+    "parent_replayed_crops": 9
+  },
+  "prefix_run": {
+    "utc": "2026-11-23T00:35:17.513546+00:00",
+    "elapsed_awake_seconds": 614.33,
+    "remaining_awake_seconds": 8385.67,
+    "status": "SAT",
+    "started_utc": "2026-11-23T00:31:32.409566+00:00",
+    "launched": true,
+    "reaped": true,
+    "exit": 0,
+    "awake_seconds": 225.100346,
+    "cpu_seconds": 214.615532,
+    "free_disk_bytes": 135987200000,
+    "peak_rss_bytes": 3406577664,
+    "deadline_awake": 917105.779439916,
+    "output": {
+      "path": "generated/lengthstaged1649/outputs/fi29_eager-prefix.json",
+      "bytes": 22102,
+      "sha256": "5bfb494dacede1dd5af7362958c00679d21d4f0baa41b332209d16b3a74b3b58"
+    }
+  },
+  "ending": {
+    "status": "C1_PICK",
+    "rule": "R2",
+    "endings_found": 1,
+    "seed_legal": true,
+    "first_seconds": 0.03326708299573511,
+    "exhausted": false,
+    "pool": [
+      {
+        "rank": 1,
+        "text_sha256": "e506cdb0f7a5f8b9c417d70ea1762e31d79633d88568a184eefc67f960d00e06",
+        "old4": -2.4044562449494107,
+        "S": -2.1575454066018116,
+        "worst": -3.350539957997432
+      }
+    ],
+    "witness_present": true
+  },
+  "ending_run": {
+    "utc": "2026-11-23T00:35:20.645693+00:00",
+    "elapsed_awake_seconds": 617.462,
+    "remaining_awake_seconds": 8382.538,
+    "status": "C1_PICK",
+    "started_utc": "2026-11-23T00:35:17.522156+00:00",
+    "launched": true,
+    "reaped": true,
+    "exit": 0,
+    "awake_seconds": 3.118961,
+    "cpu_seconds": 2.718824,
+    "free_disk_bytes": 135577600000,
+    "peak_rss_bytes": 71335936,
+    "deadline_awake": 917105.779439916,
+    "output": {
+      "path": "generated/lengthstaged1649/outputs/fi29_eager-ending.json",
+      "bytes": 44958,
+      "sha256": "c28456326563a3588fd3f9d728f8965f31e4fe69ff65cebed5364c912ea46df1"
+    }
+  },
+  "cpu_seconds": 217.334356
+}
