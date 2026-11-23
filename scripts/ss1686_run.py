@@ -30,7 +30,7 @@ CASE_CAP = 2400
 RADIUS_CAP = 1920
 STOCK_CAP = 1800
 # Four full sequential 2400-second calls cannot fit the 75-minute stage.
-OPENED_CAPS = dict(zip(OPENED, (600, 840, CASE_CAP, 540), strict=True))
+OPENED_CAPS = dict(zip(OPENED, (360, 840, CASE_CAP, 540), strict=True))
 FILES = ("ss1686_checks.py", "ss1686_moves.py", "ss1686_round.cpp", "ss1686_run.py",
          "ss1686_worker.py")
 PARENT = ROOT / "generated/smoothseed37_1686/runs"
@@ -80,8 +80,12 @@ def begin(stage):
     clock = start["start_awake"] if stage == 0 else current
     deadline = min(clock + start["stage_caps"][stage],
                    start["start_awake"] + start["hard_awake_seconds"] - 120)
-    checkpoint(f"STAGE{stage}_START", status="RUNNING", deadline_awake=deadline,
-               free_bytes=free_disk())
+    prior = read(OUT / f"STAGE{stage}_START.json") if stage == 2 else None
+    if prior:
+        deadline = min(deadline, prior["deadline_awake"])
+    else:
+        checkpoint(f"STAGE{stage}_START", status="RUNNING", deadline_awake=deadline,
+                   free_bytes=free_disk())
     if current >= deadline:
         raise TimeoutError(f"Stage {stage} awake limit reached")
     return deadline
@@ -241,7 +245,7 @@ def stage0():
                                        max_iterations=ITERATIONS, seconds=SMOOTH_CAP, rank_top=8,
                                        method="Unchanged 1266 forward/backward sweep and 1283 native menu"),
                          arms=dict(R=dict(radius=RADIUS, cap=RADIUS_CAP),
-                                   P=dict(order=PINS, per_try_cap=PIN_CAP)),
+                                   P=dict(order=PINS, per_try_cap=PIN_CAP, fixed_rows_excluded=True)),
                          case_cap=CASE_CAP, opened_case_caps=OPENED_CAPS, random_seed=RANDOM_SEED,
                          stock_cap=STOCK_CAP,
                          order="P in 8/6/4 order until first replay, then independently R; accept the first arm replay",

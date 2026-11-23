@@ -2,6 +2,7 @@
   "acceptance": "Check entire supplied prefix then step 1606 forward, decode, and reverse replay. Opened plants must score at least 1007/1027 with legal equivalence. Sealed English plants require 1027/1027; score first replay on each shuffle with frozen 1668 C1. Stock caps leave shuffles unresolved.",
   "arms": {
     "P": {
+      "fixed_rows_excluded": true,
       "order": [
         8,
         6,
@@ -17,12 +18,13 @@
   "case_cap": 2400,
   "fit_scope": "Synthetic packets only",
   "opened_case_caps": {
-    "en29": 600,
+    "en29": 360,
     "fi0-960": 840,
     "pilot-en-960": 2400,
     "pilot-en-random": 540
   },
   "order": "P in 8/6/4 order until first replay, then independently R; accept the first arm replay",
+  "pinned_order_amended_before_any_37_card_search": "2026-11-23T10:45:58.868+00:00",
   "random_seed": 1686001,
   "scripts": [
     {
@@ -31,9 +33,9 @@
       "sha256": "32497abbf207d310291996d9e2e3bb4023efd5329a0bfdbde006ef71786d5e44"
     },
     {
-      "bytes": 4410,
+      "bytes": 4470,
       "path": "scripts/ss1686_moves.py",
-      "sha256": "7c6a7709a34dfa725201a713bfc47e68fe1dc71cd06c1e410b4d5d848fe607ba"
+      "sha256": "ec8702211ce28a4ac770cc6237b31628b77796776c113c8c6e5c8551bfac43ae"
     },
     {
       "bytes": 3883,
@@ -41,9 +43,9 @@
       "sha256": "d8fbb83f1b7799a5f0c566801bc7761440519bd9b4c40f63cba232702c87f280"
     },
     {
-      "bytes": 26380,
+      "bytes": 26571,
       "path": "scripts/ss1686_run.py",
-      "sha256": "0b6a1b47de0ad6aac9047c9c4c7824a7d72cae85f99b428df264b74868bee5c1"
+      "sha256": "c799e832bfe858fffda51dec12553b60285a3e34b75f3c5cf7094a88d3953ff1"
     },
     {
       "bytes": 9757,

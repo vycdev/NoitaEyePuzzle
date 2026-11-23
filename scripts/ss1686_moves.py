@@ -111,7 +111,8 @@ def random_key(packet):
 
 def frequency(packet):
     count = Counter(x for line in packet["crib"] for x in line if x is not None)
-    return sorted(count, key=lambda x: (-count[x], x)), count
+    variable = set(count) - dict(packet["moves"]).keys()
+    return sorted(variable, key=lambda x: (-count[x], x)), count
 
 
 def used_rows(packet):
