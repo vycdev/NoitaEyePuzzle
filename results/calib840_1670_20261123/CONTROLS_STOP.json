@@ -1,0 +1,86 @@
+{
+  "utc": "2026-11-23T06:44:42.140586+00:00",
+  "new_complete_and_silent": 6,
+  "current_controls": [
+    {
+      "label": "trial-fi0",
+      "role": "null0",
+      "status": "COMPLETE",
+      "candidates": 20751,
+      "margin_bits_per_letter": 3.2333649438326413,
+      "informative_null_refs": 0,
+      "absolute_lift_bits": 0.2045431094693715,
+      "silent": true,
+      "reason": "No informative null reference and absolute shuffle lift below 1 bit"
+    },
+    {
+      "label": "trial-fi0",
+      "role": "null1",
+      "status": "COMPLETE",
+      "candidates": 0,
+      "margin_bits_per_letter": null,
+      "silent": true,
+      "reason": "Empty legal pool"
+    },
+    {
+      "label": "trial-en1",
+      "role": "null0",
+      "status": "COMPLETE",
+      "candidates": 35582,
+      "margin_bits_per_letter": 4.4378207625728905,
+      "informative_null_refs": 0,
+      "absolute_lift_bits": -0.02434911370514037,
+      "silent": true,
+      "reason": "No informative null reference and absolute shuffle lift below 1 bit"
+    },
+    {
+      "label": "trial-en1",
+      "role": "null1",
+      "status": "COMPLETE",
+      "candidates": 0,
+      "margin_bits_per_letter": null,
+      "silent": true,
+      "reason": "Empty legal pool"
+    },
+    {
+      "label": "trial-fi1",
+      "role": "null0",
+      "status": "COMPLETE",
+      "candidates": 0,
+      "margin_bits_per_letter": null,
+      "silent": true,
+      "reason": "Empty legal pool"
+    },
+    {
+      "label": "trial-fi1",
+      "role": "null1",
+      "status": "COMPLETE",
+      "candidates": 62870,
+      "margin_bits_per_letter": 3.8381628708229725,
+      "informative_null_refs": 0,
+      "absolute_lift_bits": 0.7310116568906153,
+      "silent": true,
+      "reason": "No informative null reference and absolute shuffle lift below 1 bit"
+    }
+  ],
+  "archived_1669_silent": [
+    "trial-en0/null0",
+    "trial-en0/null1"
+  ],
+  "unevaluated": [
+    "trial-fi0-shuffle/query",
+    "trial-fi0-shuffle/null0",
+    "trial-fi0-shuffle/null1",
+    "trial-en1-shuffle/query",
+    "trial-en1-shuffle/null0",
+    "trial-en1-shuffle/null1",
+    "trial-fi1-shuffle/query",
+    "trial-fi1-shuffle/null0",
+    "trial-fi1-shuffle/null1",
+    "trial-en0-shuffle/query",
+    "trial-en0-shuffle/null0",
+    "trial-en0-shuffle/null1"
+  ],
+  "reason": "Only one calibration plant supplied a defined five-gram margin. The full shuffles and their dependent nulls were skipped under the minimum-sample stop.",
+  "method": "Silence follows from the pinned empty-pool and absolute-lift guards, independently of the relative floor. No held-out selector decision was computed."
+}

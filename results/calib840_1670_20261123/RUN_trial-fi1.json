@@ -1,0 +1,407 @@
+{
+  "prefix": {
+    "solver_status": "SAT",
+    "first_verified_awake_seconds": 90.43567070900463,
+    "independent_replay": {
+      "messages": 9,
+      "letters": 840,
+      "readable_boundaries": 0
+    },
+    "cropped": {
+      "path": "generated/calib840_1670/tmp/trial-fi1-prefix-input.json",
+      "bytes": 16765,
+      "sha256": "0a648ea258351e805e8498959879848bd5f758551acf6a013777e0e44db2d7be"
+    },
+    "key": {
+      "path": "generated/calib840_1670/keys/trial-fi1-recovered-prefix.json",
+      "bytes": 16356,
+      "sha256": "f6870d68b3bad0ff1aa914023f1fab8f7ad84e4381617a2c5e2eb8e0a5f613b6"
+    },
+    "run": {
+      "label": "trial-fi1-prefix",
+      "cap_seconds": 900,
+      "effective_cap_seconds": 900.0,
+      "started_utc": "2026-11-23T06:41:28.502894+00:00",
+      "free_disk_bytes": 173670400000,
+      "status": "EXIT",
+      "exit": 0,
+      "reaped": true,
+      "awake_seconds": 90.80416691699065,
+      "cpu_seconds": 87.70728400000002
+    },
+    "cnf": {
+      "variables": 231199,
+      "clauses": 7188545,
+      "literals": 21145416
+    },
+    "sat": {
+      "restarts": 1469,
+      "conflicts": 14539,
+      "decisions": 93043,
+      "propagations": 54344866
+    }
+  },
+  "pools": {
+    "query": {
+      "status": "COMPLETE",
+      "independent_body_replays": 9,
+      "streams": [
+        {
+          "path": "generated/calib840_1670/tmp/trial-fi1-query-pool-output.hits",
+          "bytes": 276,
+          "sha256": "d7a8652afeb5326a921c13ed6f7e31d905885d8724bfbe814815af86c6ab8573"
+        },
+        {
+          "path": "generated/calib840_1670/tmp/trial-fi1-query-pool-output.counts",
+          "bytes": 281,
+          "sha256": "324861cfabe493b9dc0cc59e0a09bd50c614951a15ff29940fd32206a4dd90b4"
+        }
+      ],
+      "request": {
+        "path": "generated/calib840_1670/tmp/trial-fi1-query-pool-input.json",
+        "bytes": 45080,
+        "sha256": "47bbdebb1eac3e9d40450b7726a19ed1f586bb26f4a896756790c861d113fc97"
+      },
+      "run": {
+        "label": "trial-fi1-query-pool",
+        "cap_seconds": 300,
+        "effective_cap_seconds": 300.0,
+        "started_utc": "2026-11-23T06:42:59.688051+00:00",
+        "free_disk_bytes": 173260800000,
+        "status": "EXIT",
+        "exit": 0,
+        "reaped": true,
+        "awake_seconds": 9.614858709042892,
+        "cpu_seconds": 8.45367699999997
+      },
+      "coverage": {
+        "complete": true,
+        "row_domain": 221474,
+        "seed_legal": true,
+        "tested_including_seed": 5979772,
+        "expected_including_seed": 5979772,
+        "legal_keys": 1107366,
+        "distinct_texts": 1
+      },
+      "stock": {
+        "candidates": 1,
+        "variable_letters": 0,
+        "scored_letters": 0,
+        "best": null,
+        "median": null,
+        "q95": null,
+        "lift": null,
+        "lead": null,
+        "ties": 0
+      },
+      "stock_top_sha256": null,
+      "absolute": {
+        "best_score": -3.7300817523908987,
+        "eligible": {
+          "score": -3.7300817523908987,
+          "lift": 3.095630958048011,
+          "bodies": [
+            {
+              "body": 2,
+              "letters": 19,
+              "score": -3.7300817523908987,
+              "shuffle_q95": -6.82571271043891,
+              "lift": 3.095630958048011
+            }
+          ]
+        }
+      },
+      "leader_grade": {
+        "qualified": true,
+        "correct": 1027,
+        "certified_differences": 0,
+        "exact_messages": 9,
+        "residuals_body_one_based_position_zero_based": [],
+        "reading_sha256": "74d70fed789227a33d0354c39c3377721bef85e7c7305c3bce21ebe728be4207"
+      },
+      "qualifying_reading_exists": true
+    },
+    "null0": {
+      "status": "COMPLETE",
+      "independent_body_replays": 0,
+      "streams": [
+        {
+          "path": "generated/calib840_1670/tmp/trial-fi1-null0-pool-output.hits",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "generated/calib840_1670/tmp/trial-fi1-null0-pool-output.counts",
+          "bytes": 256,
+          "sha256": "f5119abcf4668c693294713d7ba0862020b6db9755f11cc9da34bffa55a79787"
+        }
+      ],
+      "request": {
+        "path": "generated/calib840_1670/tmp/trial-fi1-null0-pool-input.json",
+        "bytes": 45080,
+        "sha256": "429fee67a33251bf935b789efd7f3730aabdd3d6f5bb36d1891f8f4b9f5762aa"
+      },
+      "run": {
+        "label": "trial-fi1-null0-pool",
+        "cap_seconds": 300,
+        "effective_cap_seconds": 300.0,
+        "started_utc": "2026-11-23T06:43:09.310445+00:00",
+        "free_disk_bytes": 173260800000,
+        "status": "EXIT",
+        "exit": 0,
+        "reaped": true,
+        "awake_seconds": 8.317560332943685,
+        "cpu_seconds": 8.043633999999997
+      },
+      "coverage": {
+        "complete": true,
+        "row_domain": 221474,
+        "seed_legal": false,
+        "tested_including_seed": 5979772,
+        "expected_including_seed": 5979772,
+        "legal_keys": 0,
+        "distinct_texts": 0
+      },
+      "stock": {
+        "candidates": 0,
+        "variable_letters": 0,
+        "scored_letters": 0,
+        "best": null,
+        "median": null,
+        "q95": null,
+        "lift": null,
+        "lead": null,
+        "ties": 0
+      },
+      "stock_top_sha256": null,
+      "absolute": {
+        "best_score": null,
+        "eligible": null
+      },
+      "packet": {
+        "path": "generated/calib840_1670/packets/trial-fi1-null0.json",
+        "bytes": 20820,
+        "sha256": "613c0af9d46e3653c8cdcac14f76c2cf438c5197f71aa6a1cb522571acfc8227"
+      }
+    },
+    "null1": {
+      "status": "COMPLETE",
+      "independent_body_replays": 565830,
+      "streams": [
+        {
+          "path": "generated/calib840_1670/tmp/trial-fi1-null1-pool-output.hits",
+          "bytes": 18707772,
+          "sha256": "ee11f8c7ff7bac395197bb8b57a3bf7090a537be0c2be01caf9b6d69aa228dc1"
+        },
+        {
+          "path": "generated/calib840_1670/tmp/trial-fi1-null1-pool-output.counts",
+          "bytes": 285,
+          "sha256": "1f1036e2b06474e24cc7c7339c98c21aa483aef20cf52295e8938cd35bd44ec4"
+        }
+      ],
+      "request": {
+        "path": "generated/calib840_1670/tmp/trial-fi1-null1-pool-input.json",
+        "bytes": 45080,
+        "sha256": "0de7ab9266cc43e4e7146db660d203f8782bb53133e3eabd36c640fa04684645"
+      },
+      "run": {
+        "label": "trial-fi1-null1-pool",
+        "cap_seconds": 300,
+        "effective_cap_seconds": 300.0,
+        "started_utc": "2026-11-23T06:43:17.634748+00:00",
+        "free_disk_bytes": 173260800000,
+        "status": "EXIT",
+        "exit": 0,
+        "reaped": true,
+        "awake_seconds": 17.30049749999307,
+        "cpu_seconds": 16.806040999999993
+      },
+      "coverage": {
+        "complete": true,
+        "row_domain": 221474,
+        "seed_legal": true,
+        "tested_including_seed": 5979772,
+        "expected_including_seed": 5979772,
+        "legal_keys": 999560,
+        "distinct_texts": 62870
+      },
+      "stock": {
+        "candidates": 62870,
+        "variable_letters": 17,
+        "scored_letters": 17,
+        "best": -5.61330760551076,
+        "median": -11.666868599347413,
+        "q95": -9.451470476333732,
+        "lift": 3.8381628708229725,
+        "lead": 0.7529222569656104,
+        "ties": 1
+      },
+      "stock_top_sha256": "e9d82673092d304b4669f3670974865cb0bc72188d04d54cc9b6d551b4c9a860",
+      "absolute": {
+        "best_score": -8.436872731362522,
+        "eligible": {
+          "score": -8.436872731362522,
+          "lift": 0.7310116568906153,
+          "bodies": [
+            {
+              "body": 2,
+              "letters": 19,
+              "score": -8.436872731362522,
+              "shuffle_q95": -9.167884388253137,
+              "lift": 0.7310116568906153
+            }
+          ]
+        }
+      },
+      "packet": {
+        "path": "generated/calib840_1670/packets/trial-fi1-null1.json",
+        "bytes": 20820,
+        "sha256": "6f8b3a5e18c5c18e6794164018ff94fb2667ba50ba1f2c4479464f60fa9238af"
+      }
+    }
+  },
+  "weak_body": 2,
+  "shuffles": {
+    "null0": {
+      "weak_body_one_based": 2,
+      "draw": 1,
+      "glyph_multiset": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          25,
+          2
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "changed": 15,
+      "crop_sha256": "a6535d8303739c3801a810dc298ee654420250848838944ead807f89456bb646",
+      "seed": 1652406
+    },
+    "null1": {
+      "weak_body_one_based": 2,
+      "draw": 1,
+      "glyph_multiset": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          25,
+          2
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "changed": 17,
+      "crop_sha256": "a6535d8303739c3801a810dc298ee654420250848838944ead807f89456bb646",
+      "seed": 1652407
+    }
+  },
+  "direct_suffix_scores": [
+    -2.019629052708792,
+    -3.7300817523908987,
+    -3.3047926641396423,
+    -2.762881436898228,
+    -2.2264508009136916,
+    -2.3830126164872723,
+    -3.102790320318223,
+    -1.8938823439966697,
+    -1.9010147553078132
+  ]
+}
