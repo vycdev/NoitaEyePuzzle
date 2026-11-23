@@ -1,0 +1,438 @@
+{
+  "actual": {
+    "EN-76681": 153,
+    "FI-1665": 848,
+    "LJ-EN": 918
+  },
+  "elapsed_awake_s": 290.5089324170258,
+  "expected": {
+    "EN-76681": 153,
+    "FI-1665": 848,
+    "LJ-EN": 918
+  },
+  "known": {
+    "EN-76681": {
+      "cnf": {
+        "clauses": 5901329,
+        "literals": 18017049,
+        "variables": 699822
+      },
+      "hidden": 67,
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "status": "PASS",
+      "suffix_links": 67
+    },
+    "FI-1665": {
+      "cnf": {
+        "clauses": 5579053,
+        "literals": 16983752,
+        "variables": 666265
+      },
+      "hidden": 67,
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "status": "PASS",
+      "suffix_links": 66
+    },
+    "LJ-EN": {
+      "cnf": {
+        "clauses": 5785326,
+        "literals": 17634554,
+        "variables": 690453
+      },
+      "hidden": 67,
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "status": "PASS",
+      "suffix_links": 67
+    }
+  },
+  "left_awake_s": 12309.491067582974,
+  "status": "REPRODUCED",
+  "timings": {
+    "baseline-EN-76681": {
+      "awake_seconds": 128.838922,
+      "cap_awake_seconds": 240,
+      "cpu_seconds": 122.323124,
+      "finished_utc": "2026-11-23T18:28:52.132+00:00",
+      "free_bytes_before": 165888000000,
+      "launched_utc": "2026-11-23T18:26:43.292+00:00",
+      "peak_rss_bytes": 161726464,
+      "peak_sampled_threads": 1,
+      "pid": 30026,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    "baseline-FI-1665": {
+      "awake_seconds": 99.335097,
+      "cap_awake_seconds": 240,
+      "cpu_seconds": 94.015487,
+      "finished_utc": "2026-11-23T18:30:31.468+00:00",
+      "free_bytes_before": 165888000000,
+      "launched_utc": "2026-11-23T18:28:52.133+00:00",
+      "peak_rss_bytes": 161775616,
+      "peak_sampled_threads": 1,
+      "pid": 31416,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    "baseline-LJ-EN": {
+      "awake_seconds": 128.844532,
+      "cap_awake_seconds": 240,
+      "cpu_seconds": 122.364237,
+      "finished_utc": "2026-11-23T18:28:52.130+00:00",
+      "free_bytes_before": 165888000000,
+      "launched_utc": "2026-11-23T18:26:43.285+00:00",
+      "peak_rss_bytes": 161759232,
+      "peak_sampled_threads": 1,
+      "pid": 30025,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    "known-EN-76681": {
+      "awake_seconds": 35.595979,
+      "cap_awake_seconds": 240,
+      "cpu_seconds": 32.681281,
+      "finished_utc": "2026-11-23T18:30:19.427+00:00",
+      "free_bytes_before": 165888000000,
+      "launched_utc": "2026-11-23T18:29:43.831+00:00",
+      "peak_rss_bytes": 2361229312,
+      "peak_sampled_threads": 1,
+      "pid": 32049,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    "known-FI-1665": {
+      "awake_seconds": 21.682223,
+      "cap_awake_seconds": 240,
+      "cpu_seconds": 19.571411,
+      "finished_utc": "2026-11-23T18:30:41.471+00:00",
+      "free_bytes_before": 165888000000,
+      "launched_utc": "2026-11-23T18:30:19.789+00:00",
+      "peak_rss_bytes": 2054651904,
+      "peak_sampled_threads": 1,
+      "pid": 32422,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    "known-LJ-EN": {
+      "awake_seconds": 51.290565,
+      "cap_awake_seconds": 240,
+      "cpu_seconds": 49.859608,
+      "finished_utc": "2026-11-23T18:29:43.427+00:00",
+      "free_bytes_before": 165888000000,
+      "launched_utc": "2026-11-23T18:28:52.137+00:00",
+      "peak_rss_bytes": 2360311808,
+      "peak_sampled_threads": 1,
+      "pid": 31417,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    "tiny-frozen-engine": {
+      "awake_seconds": 4.060748,
+      "cap_awake_seconds": 240,
+      "cpu_seconds": 3.497021,
+      "finished_utc": "2026-11-23T18:30:35.972+00:00",
+      "free_bytes_before": 165888000000,
+      "launched_utc": "2026-11-23T18:30:31.911+00:00",
+      "peak_rss_bytes": 156663808,
+      "peak_sampled_threads": 1,
+      "pid": 32676,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    }
+  },
+  "tiny": {
+    "cases": [
+      {
+        "cards": 7,
+        "compared_hidden_letters": 15,
+        "failed_cores": [
+          {
+            "after": {
+              "1": 8
+            },
+            "before": {
+              "1": 2
+            },
+            "pins_dropped": [],
+            "rows_freed": [],
+            "rows_widened": [
+              1
+            ]
+          },
+          {
+            "after": {
+              "1": 8
+            },
+            "before": {
+              "1": 8
+            },
+            "pins_dropped": [
+              1
+            ],
+            "rows_freed": [],
+            "rows_widened": []
+          }
+        ],
+        "literal_keys": 786,
+        "prefix_keys": 2,
+        "whole_keys": 1
+      },
+      {
+        "cards": 9,
+        "compared_hidden_letters": 15,
+        "failed_cores": [
+          {
+            "after": {
+              "1": 8
+            },
+            "before": {
+              "1": 2
+            },
+            "pins_dropped": [],
+            "rows_freed": [],
+            "rows_widened": [
+              1
+            ]
+          },
+          {
+            "after": {
+              "1": 8
+            },
+            "before": {
+              "1": 8
+            },
+            "pins_dropped": [
+              1
+            ],
+            "rows_freed": [],
+            "rows_widened": []
+          },
+          {
+            "after": {
+              "1": 32
+            },
+            "before": {
+              "1": 8
+            },
+            "pins_dropped": [],
+            "rows_freed": [],
+            "rows_widened": [
+              1
+            ]
+          },
+          {
+            "after": {
+              "1": 128
+            },
+            "before": {
+              "1": 32
+            },
+            "pins_dropped": [],
+            "rows_freed": [],
+            "rows_widened": [
+              1
+            ]
+          },
+          {
+            "after": {
+              "1": null
+            },
+            "before": {
+              "1": 128
+            },
+            "pins_dropped": [],
+            "rows_freed": [
+              1
+            ],
+            "rows_widened": [
+              1
+            ]
+          }
+        ],
+        "literal_keys": 2778,
+        "prefix_keys": 20,
+        "whole_keys": 1
+      },
+      {
+        "cards": 11,
+        "compared_hidden_letters": 15,
+        "failed_cores": [
+          {
+            "after": {
+              "1": 8
+            },
+            "before": {
+              "1": 2
+            },
+            "pins_dropped": [],
+            "rows_freed": [],
+            "rows_widened": [
+              1
+            ]
+          },
+          {
+            "after": {
+              "1": 32
+            },
+            "before": {
+              "1": 8
+            },
+            "pins_dropped": [],
+            "rows_freed": [],
+            "rows_widened": [
+              1
+            ]
+          },
+          {
+            "after": {
+              "1": 128
+            },
+            "before": {
+              "1": 32
+            },
+            "pins_dropped": [],
+            "rows_freed": [],
+            "rows_widened": [
+              1
+            ]
+          },
+          {
+            "after": {
+              "1": 128
+            },
+            "before": {
+              "1": 128
+            },
+            "pins_dropped": [
+              1
+            ],
+            "rows_freed": [],
+            "rows_widened": []
+          },
+          {
+            "after": {
+              "1": null
+            },
+            "before": {
+              "1": 128
+            },
+            "pins_dropped": [],
+            "rows_freed": [
+              1
+            ],
+            "rows_widened": [
+              1
+            ]
+          }
+        ],
+        "literal_keys": 7116,
+        "prefix_keys": 11,
+        "whole_keys": 1
+      },
+      {
+        "cards": 8,
+        "compared_hidden_letters": 0,
+        "failed_cores": [
+          {
+            "after": {
+              "1": 8
+            },
+            "before": {
+              "1": 2
+            },
+            "pins_dropped": [],
+            "rows_freed": [],
+            "rows_widened": [
+              1
+            ]
+          },
+          {
+            "after": {
+              "1": 32
+            },
+            "before": {
+              "1": 8
+            },
+            "pins_dropped": [],
+            "rows_freed": [],
+            "rows_widened": [
+              1
+            ]
+          },
+          {
+            "after": {
+              "1": 128
+            },
+            "before": {
+              "1": 32
+            },
+            "pins_dropped": [],
+            "rows_freed": [],
+            "rows_widened": [
+              1
+            ]
+          },
+          {
+            "after": {
+              "1": 128
+            },
+            "before": {
+              "1": 128
+            },
+            "pins_dropped": [
+              1
+            ],
+            "rows_freed": [],
+            "rows_widened": []
+          },
+          {
+            "after": {
+              "1": null
+            },
+            "before": {
+              "1": 128
+            },
+            "pins_dropped": [],
+            "rows_freed": [
+              1
+            ],
+            "rows_widened": [
+              1
+            ]
+          }
+        ],
+        "literal_keys": 1560,
+        "prefix_keys": 30,
+        "whole_keys": 0
+      }
+    ],
+    "seed": 1699007,
+    "status": "PASS"
+  },
+  "utc": "2026-11-23T18:30:41.510+00:00"
+}
