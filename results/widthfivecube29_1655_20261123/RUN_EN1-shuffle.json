@@ -1,0 +1,143 @@
+{
+  "utc": "2026-11-23T02:21:18.135866+00:00",
+  "awake_seconds": 2231.126,
+  "remaining_seconds": 12168.874,
+  "status": "UNSAT",
+  "requested_budget_seconds": 450,
+  "available_budget_seconds": 450.0,
+  "dispatch_seconds": 49.44,
+  "cpu_seconds": 47.762,
+  "peak_rss_bytes": 1853423616,
+  "watchdog_killed": false,
+  "exit": 0,
+  "reaped": true,
+  "output_pin": {
+    "path": "generated/wfcube1655/outputs/EN1-shuffle.json",
+    "bytes": 1842,
+    "sha256": "afde6a98eb880d15927788604c7155f2c89bad14c49d71af32dfe887bba750bf"
+  },
+  "independent_replay": null,
+  "leaves": 256,
+  "row_only": 0,
+  "row_rejected": 0,
+  "propagation_prefixes": 4,
+  "sat_prefixes": 1,
+  "open_leaves": 0,
+  "longest_leaf_slice_total_seconds": 9.97564700001385,
+  "detail": {
+    "status": "UNSAT",
+    "phase": "round_robin",
+    "elapsed_seconds": 45.50835404195823,
+    "cpu_seconds": 44.261895,
+    "build_seconds": 34.117163458955474,
+    "split": [
+      {
+        "letter": 4,
+        "site": 27
+      },
+      {
+        "letter": 19,
+        "site": 27
+      },
+      {
+        "letter": 26,
+        "site": 23
+      },
+      {
+        "letter": 26,
+        "site": 26
+      },
+      {
+        "letter": 26,
+        "site": 20
+      },
+      {
+        "letter": 19,
+        "site": 7
+      },
+      {
+        "letter": 19,
+        "site": 8
+      },
+      {
+        "letter": 4,
+        "site": 19
+      }
+    ],
+    "lookahead": {
+      "source": "matched plant flags"
+    },
+    "filters": {
+      "row_support_counts": {
+        "26": 139021,
+        "4": 23596,
+        "19": 23772
+      },
+      "propagation_probes": 71,
+      "leaves": 256,
+      "row_rejected": 0,
+      "row_only": 0,
+      "propagation_rejected": 224,
+      "seconds_from_start": 35.52740762499161
+    },
+    "propagation_prefixes": [
+      [
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "row_rejected_leaves": [],
+    "sat_refutations": [
+      {
+        "prefix": [],
+        "core": [],
+        "newly_closed": 32,
+        "elapsed_seconds": 45.50557716691401
+      }
+    ],
+    "rounds": [
+      {
+        "level": 8,
+        "entering": 32,
+        "slices": 1,
+        "sat_closed": 32,
+        "retired": 0,
+        "seconds": 9.97573312500026,
+        "conflicts": 0
+      }
+    ],
+    "leaf_slice_seconds": {
+      "11010000": 9.97564700001385
+    },
+    "capped_leaves": [],
+    "open_leaves": [],
+    "verification_seconds": null,
+    "cnf": {
+      "variables": 248177,
+      "clauses": 7880207,
+      "literals": 23190619
+    },
+    "solver": {
+      "restarts": 0,
+      "conflicts": 3,
+      "decisions": 0,
+      "propagations": 355610
+    },
+    "peak_rss_bytes": 1853423616
+  }
+}

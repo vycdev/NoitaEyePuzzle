@@ -1,0 +1,199 @@
+{
+  "utc": "2026-11-23T01:48:59.903460+00:00",
+  "awake_seconds": 292.902,
+  "remaining_seconds": 14107.098,
+  "status": "PASS",
+  "requested_budget_seconds": 1500,
+  "available_budget_seconds": 1309.748,
+  "dispatch_seconds": 3.98,
+  "cpu_seconds": 3.846,
+  "peak_rss_bytes": 70516736,
+  "watchdog_killed": false,
+  "exit": 0,
+  "reaped": true,
+  "output_pin": {
+    "path": "generated/wfcube1655/outputs/EXACT.json",
+    "bytes": 3805,
+    "sha256": "9723f11db63b43c08a2cca6e22ca5760f836c15c6573545d176d4d43d8368f2a"
+  },
+  "independent_replay": null,
+  "leaves": null,
+  "row_only": null,
+  "row_rejected": null,
+  "propagation_prefixes": 0,
+  "sat_prefixes": 0,
+  "open_leaves": null,
+  "longest_leaf_slice_total_seconds": 0.0,
+  "detail": {
+    "status": "PASS",
+    "cases": {
+      "five-cycle": {
+        "literal_candidates": 2730,
+        "keys": 1,
+        "independently_unsat_leaves": 0,
+        "independently_unsat_prefixes": 0,
+        "nonempty_leaves": 1,
+        "plan": [],
+        "row_support_counts": {
+          "1": 15,
+          "2": 1,
+          "0": 1
+        },
+        "propagation_probes": 1,
+        "leaves": 1,
+        "row_rejected": 0,
+        "row_only": 0,
+        "propagation_rejected": 0
+      },
+      "tied-keys": {
+        "literal_candidates": 2730,
+        "keys": 67,
+        "independently_unsat_leaves": 0,
+        "independently_unsat_prefixes": 0,
+        "nonempty_leaves": 8,
+        "plan": [
+          {
+            "letter": 1,
+            "site": 1,
+            "propagated": [
+              2,
+              22
+            ],
+            "score": 69
+          },
+          {
+            "letter": 1,
+            "site": 0,
+            "propagated": [
+              1,
+              23
+            ],
+            "score": 48
+          },
+          {
+            "letter": 1,
+            "site": 4,
+            "propagated": [
+              1,
+              23
+            ],
+            "score": 48
+          }
+        ],
+        "row_support_counts": {
+          "1": 56,
+          "2": 1,
+          "0": 1
+        },
+        "propagation_probes": 15,
+        "leaves": 8,
+        "row_rejected": 0,
+        "row_only": 0,
+        "propagation_rejected": 0
+      },
+      "shuffle": {
+        "literal_candidates": 2730,
+        "keys": 0,
+        "independently_unsat_leaves": 1,
+        "independently_unsat_prefixes": 1,
+        "nonempty_leaves": 0,
+        "plan": [],
+        "row_support_counts": {},
+        "propagation_probes": 1,
+        "leaves": 1,
+        "row_rejected": 0,
+        "row_only": 0,
+        "propagation_rejected": 1
+      },
+      "three-plus-two": {
+        "literal_candidates": 2730,
+        "keys": 1,
+        "independently_unsat_leaves": 0,
+        "independently_unsat_prefixes": 0,
+        "nonempty_leaves": 1,
+        "plan": [],
+        "row_support_counts": {
+          "1": 15,
+          "2": 1,
+          "0": 1
+        },
+        "propagation_probes": 1,
+        "leaves": 1,
+        "row_rejected": 0,
+        "row_only": 0,
+        "propagation_rejected": 0
+      },
+      "four-cycle": {
+        "literal_candidates": 2730,
+        "keys": 1,
+        "independently_unsat_leaves": 0,
+        "independently_unsat_prefixes": 0,
+        "nonempty_leaves": 1,
+        "plan": [],
+        "row_support_counts": {
+          "1": 15,
+          "2": 1,
+          "0": 1
+        },
+        "propagation_probes": 1,
+        "leaves": 1,
+        "row_rejected": 0,
+        "row_only": 0,
+        "propagation_rejected": 0
+      },
+      "identity": {
+        "literal_candidates": 2730,
+        "keys": 1,
+        "independently_unsat_leaves": 0,
+        "independently_unsat_prefixes": 0,
+        "nonempty_leaves": 1,
+        "plan": [],
+        "row_support_counts": {
+          "1": 50,
+          "2": 1,
+          "0": 1
+        },
+        "propagation_probes": 1,
+        "leaves": 1,
+        "row_rejected": 0,
+        "row_only": 0,
+        "propagation_rejected": 0
+      },
+      "six-site-source": {
+        "literal_candidates": 2730,
+        "keys": 0,
+        "independently_unsat_leaves": 1,
+        "independently_unsat_prefixes": 1,
+        "nonempty_leaves": 0,
+        "plan": [],
+        "row_support_counts": {
+          "1": 15,
+          "2": 1,
+          "0": 1
+        },
+        "propagation_probes": 1,
+        "leaves": 1,
+        "row_rejected": 0,
+        "row_only": 0,
+        "propagation_rejected": 1
+      },
+      "two-free-rows": {
+        "literal_candidates": 28800,
+        "keys": 1,
+        "independently_unsat_leaves": 0,
+        "independently_unsat_prefixes": 0,
+        "nonempty_leaves": 1,
+        "plan": [],
+        "row_support_counts": {
+          "0": 24,
+          "1": 24
+        },
+        "propagation_probes": 1,
+        "leaves": 1,
+        "row_rejected": 0,
+        "row_only": 0,
+        "propagation_rejected": 0
+      }
+    }
+  }
+}

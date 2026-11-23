@@ -1,3 +1,21 @@
+## Daily summary — November 23, 2026 UTC, step 1655
+
+Splitting up the search gave the same answers as checking every legal key on small practice puzzles.
+Giving the solver the moved positions for two letters let it reproduce all nine messages in one English practice set.
+With those positions hidden, the two English searches stopped with 19 and 48 branches still open.
+Both shuffled sets were ruled out, and the Finnish follow-up did not run because both English sets had to succeed first.
+The next test should give the first English set's 19 remaining branches more time.
+
+## Step 1655 · WIDTHFIVECUBE29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1655-W5-SPLIT-EXACT | Split width-five keys by moved-site flags and compare the leaf union with the eager formula and literal card walks. | PASS on eight tiny puzzles, 47,910 candidates and 72 exact keys. Separate Glucose solves confirmed both dropped leaves. A supplemental fixture independently confirmed all seven row rejections. |
+| 1655-W5-ORACLE-DEPTH | Supply one or two top-letter support sets on EN0 for the frozen depth decision. | One set capped at 300 s. Two sets replayed 9/9 bodies and 1,027/1,027 readable practice letters in 236.091 s. Froze eight flags across the top three letters. |
+| 1655-W5-WITHHELD | Test the frozen partition with all true supports withheld, requiring exact replay and no key on each matched shuffle. | UNCLEAR. EN0 capped at 411.521 s with 19/256 leaves open and EN1 capped at 890.935 s with 48/256 open. The row check alone closed zero. Both shuffles were fully ruled out. FI1 was skipped and the study earned zero gate credit. |
+
+[Report](WIDTHFIVECUBE29_20261123.md) · [Tracked row](../results/widthfivecube29_1655_20261123/TRACKED_ROW.json) · [Unsubmitted proposal](../results/widthfivecube29_1655_20261123/LONG_JOB_PROPOSAL.md)
+
 ## Daily summary — November 23, 2026 UTC, step 1653
 
 We checked the new way of supplying card positions against every legal key in five small puzzles.

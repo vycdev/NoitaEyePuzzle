@@ -1,0 +1,121 @@
+{
+  "utc": "2026-11-23T01:57:56.367647+00:00",
+  "awake_seconds": 829.364,
+  "remaining_seconds": 13570.636,
+  "status": "FROZEN",
+  "letters": {
+    "EN0": [
+      26,
+      4,
+      19
+    ],
+    "EN1": [
+      26,
+      4,
+      19
+    ],
+    "FI1": [
+      26,
+      0,
+      19
+    ]
+  },
+  "oracle_rule": "top_three",
+  "letter_26_first": false,
+  "flag_count": 8,
+  "per_letter": 3,
+  "rank": "descending (1 + moved trail length) * (1 + stationary trail length), then descending supplied count, ascending letter ID and ascending site",
+  "allow_viable_fewer": true,
+  "branch_order": [
+    0,
+    1
+  ],
+  "conflict_ladder": [
+    8,
+    32,
+    128,
+    512,
+    2048
+  ],
+  "tail": "repeat 2048",
+  "per_leaf_awake_seconds": 12,
+  "slice": "one native limited solve per leaf per round, retire after 12 cumulative native awake seconds with allowance for the last call to finish",
+  "decisions": "max(12000, 2 * formula variable count)",
+  "row_check": "1653 support_sets projection across all leaves, then intersect with prefix propagation",
+  "matched": "exact plant coordinates on matching shuffled ciphertext, chosen with the same fixed rule",
+  "key_clues": null,
+  "known_letters": 1027,
+  "readers": "floor",
+  "cards": 29,
+  "width": 5,
+  "seed": 1409,
+  "sat": "1.9.dev17",
+  "workers": 1,
+  "plant_budget_seconds": 2700,
+  "shuffle_budget_seconds": 450,
+  "stage4_rule": "both English plants SAT, both shuffles produce no key, at least 3600 awake seconds and room for both complete dispatch allowances",
+  "inputs": {
+    "EN0": {
+      "path": "generated/supportladder1653/inputs/EN0.json",
+      "bytes": 20341,
+      "sha256": "5295fe78eb0a3fec404f7cf079ccf65c7bcdf11c32a3f3e7926b354f220cbb57"
+    },
+    "EN0-shuffle": {
+      "path": "generated/supportladder1653/inputs/EN0-shuffle.json",
+      "bytes": 20341,
+      "sha256": "704bcf4168de601b468c6957dc8aa2f2f5f766232bbded4c692fa97cb47d7df9"
+    },
+    "EN1": {
+      "path": "generated/supportladder1653/inputs/EN1.json",
+      "bytes": 20333,
+      "sha256": "a97f62402cace0c782827cc562bd7dfd6bb6e8945b556bfa01cc6b55dcd7690c"
+    },
+    "EN1-shuffle": {
+      "path": "generated/supportladder1653/inputs/EN1-shuffle.json",
+      "bytes": 20333,
+      "sha256": "470b6cb292de3286e95c5d4bc6d3ac2a6a8d384baa673989467e849f8140bf51"
+    },
+    "FI1": {
+      "path": "generated/supportladder1653/inputs/FI1.json",
+      "bytes": 20455,
+      "sha256": "77b8cf6d7049bd7590c1710450f96d381c45a1d2ff1de8584b5d7d1224a07860"
+    },
+    "FI1-shuffle": {
+      "path": "generated/supportladder1653/inputs/FI1-shuffle.json",
+      "bytes": 20455,
+      "sha256": "af747a1a4990b3a9205181ee842bf1e23e8c871b56bea90a60ce2f336f4c0e2d"
+    }
+  },
+  "code": [
+    {
+      "path": "scripts/cw1655_checks.py",
+      "bytes": 5779,
+      "sha256": "2b511d667d8fb90d468997dcfa4ba9147b492e22ae143ca332e21f8eb9e092d1"
+    },
+    {
+      "path": "scripts/cw1655_worker.py",
+      "bytes": 11357,
+      "sha256": "3779a2217d9901afd1aa93c1d2aec7a0762c661ad1c9e6d9df7763e386edbbb7"
+    },
+    {
+      "path": "scripts/cw1655_run.py",
+      "bytes": 15124,
+      "sha256": "75c2a4288dfa646d7ecb2ca32730c4230725b0f2c81ce1381f67b5c41e16c6ff"
+    },
+    {
+      "path": "scripts/sl1653_space.py",
+      "bytes": 4052,
+      "sha256": "bb262f05b8e1f4a2fb1cd571d54f84c5d98a651b1c25dd55d4e7781e29cf7770"
+    },
+    {
+      "path": "scripts/sl1653_worker.py",
+      "bytes": 3736,
+      "sha256": "8b9f776a9b2099943695c6658068b70ca393884770ede28f441851cd8ae80603"
+    },
+    {
+      "path": "scripts/cu1651_worker.py",
+      "bytes": 8998,
+      "sha256": "bb7343950d637b853658b7e5879b908fc7e9dcdc81f15123ecdea31922a4b565"
+    }
+  ]
+}
