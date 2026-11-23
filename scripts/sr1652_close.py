@@ -79,8 +79,11 @@ def commit(mode):
     check_staged()
     git_run("check staged artifact budget", [sys.executable, "-B", "scripts/check_artifact_budget.py"])
     git_run("check staged whitespace", ["git", "diff", "--cached", "--check"])
-    message = ("Freeze the singleton reading rule before the 770-letter trial" if mode == "freeze"
-               else "Record step 1652 singleton reading practice results")
+    message = {
+        "freeze": "Freeze the singleton reading rule before the 770-letter trial",
+        "source": "Record catalog header handling for the pinned 770-letter editions",
+        "final": "Record step 1652 singleton reading practice results",
+    }[mode]
     git_run("commit step 1652", ["git", "commit", "-m", message])
 
 
@@ -100,7 +103,7 @@ if __name__ == "__main__":
     if command == "receipts":
         with stage("Closeout resource checkpoint and retained packet pins"):
             receipts()
-    elif command in {"freeze", "final"}:
+    elif command in {"freeze", "source", "final"}:
         commit(command)
     elif command == "push":
         push()
