@@ -1,0 +1,215 @@
+{
+  "all_nine_replays": [],
+  "compact_snapshot": {
+    "arm": "E+P",
+    "build_and_root_seconds": 28.70986683294177,
+    "certificates": [],
+    "complete_sat_models": 0,
+    "cpu_seconds": 102180.845573,
+    "current_cnf": {
+      "clauses": 7386061,
+      "literals": 20826287,
+      "variables": 1295952
+    },
+    "elapsed": 107993.57204904198,
+    "families": {
+      "key_and_root": {
+        "clauses": 1501047,
+        "literals": 3792151,
+        "variables": 576961
+      },
+      "move_factorization": {
+        "clauses": 1428668,
+        "literals": 3272006,
+        "variables": 37559
+      },
+      "prefix_deck": {
+        "clauses": 107373,
+        "literals": 751611,
+        "variables": 430017
+      },
+      "prefix_transport": {
+        "clauses": 3145671,
+        "literals": 9863130,
+        "variables": 131422
+      },
+      "w4r_prefix_links": {
+        "clauses": 1203198,
+        "literals": 3147181,
+        "variables": 119993
+      },
+      "w4r_prefix_two_step": {
+        "clauses": 104,
+        "literals": 208
+      }
+    },
+    "first_certificate_cpu_seconds": null,
+    "first_model_seconds": null,
+    "fixed": {
+      "contiguous_text_positions": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "name_slots": 1,
+      "unknown_letters": 0,
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unsupplied_moves": []
+    },
+    "initial_cnf": {
+      "clauses": 7386061,
+      "literals": 20826287,
+      "variables": 1295952
+    },
+    "initial_families": {
+      "key_and_root": {
+        "clauses": 1501047,
+        "literals": 3792151,
+        "variables": 576961
+      },
+      "move_factorization": {
+        "clauses": 1428668,
+        "literals": 3272006,
+        "variables": 37559
+      },
+      "prefix_deck": {
+        "clauses": 107373,
+        "literals": 751611,
+        "variables": 430017
+      },
+      "prefix_transport": {
+        "clauses": 3145671,
+        "literals": 9863130,
+        "variables": 131422
+      },
+      "w4r_prefix_links": {
+        "clauses": 1203198,
+        "literals": 3147181,
+        "variables": 119993
+      },
+      "w4r_prefix_two_step": {
+        "clauses": 104,
+        "literals": 208
+      }
+    },
+    "initial_peak_rss_bytes": 1513570304,
+    "native_clauses": {
+      "irredundant": 6742105,
+      "redundant": 704662
+    },
+    "peak_rss_bytes": 4096229376,
+    "replay_rejections": 0,
+    "root_fixed": {
+      "contiguous_text_positions": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "name_slots": 1,
+      "unknown_letters": 0,
+      "unknown_text_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "unsupplied_moves": []
+    },
+    "sat": {
+      "conflicts": 12708361,
+      "decisions": 60531021,
+      "propagations": 249658161647,
+      "restarts": 744193
+    },
+    "solver_startup_seconds": 0.7970783330965787,
+    "status": "CAPPED",
+    "topology": {
+      "compact_swap_links": 752,
+      "emissions": 918,
+      "prefix_decks": 753,
+      "prefix_links": 752,
+      "prefix_states": 910,
+      "w4r_anchored_observations": 918,
+      "w4r_arc_prunes": 0,
+      "w4r_glyph_links": 1896,
+      "w4r_path_rounds": 1,
+      "w4r_position_prunes": 0,
+      "w4r_two_step_anchors": 1
+    }
+  },
+  "event": "2026-11-23T12:11:15.508+00:00 83-fi-full: TIME_CAP after 108000.13s",
+  "finished_receipt": {
+    "attempt": 1,
+    "certificates": [],
+    "conflicts": 12708361,
+    "load_awake_seconds": 29.50694516603835,
+    "load_cnf": {
+      "clauses": 7386061,
+      "literals": 20826287,
+      "variables": 1295952
+    },
+    "load_rss_bytes": 1513570304,
+    "outcome": "TIME_CAP",
+    "snapshot": {
+      "bytes": 3184,
+      "path": "results/fulltextlong_1578_20261122/generated/units/83-fi-full/attempt-001/SNAPSHOT.json",
+      "sha256": "55c24c02bfefa5eacf2f157d5a0dd85b818e009c4adff26c5c27c001f17ac858"
+    },
+    "snapshot_elapsed_awake_seconds": 107993.57204904198,
+    "solver_status": "CAPPED",
+    "timing": {
+      "awake_seconds": 108000.134287,
+      "cap_awake_seconds": 108000,
+      "cpu_seconds": 102186.12008,
+      "finished_utc": "2026-11-23T12:11:15.506+00:00",
+      "free_bytes_before": 141312000000,
+      "launched_utc": "2026-11-22T06:11:14.914+00:00",
+      "peak_rss_bytes": 4096229376,
+      "peak_sampled_threads": 1,
+      "pid": 72882,
+      "reaped": true,
+      "returncode": -9,
+      "watchdog": "time"
+    },
+    "unit": {
+      "cap": 108000,
+      "encoder": "compact",
+      "name": "83-fi-full"
+    }
+  },
+  "grade": "time cap",
+  "seconds": 108000.13,
+  "snapshot": {
+    "bytes": 3184,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-longjob-fulltextlong_1578_20261122/results/fulltextlong_1578_20261122/generated/units/83-fi-full/attempt-001/SNAPSHOT.json",
+    "sha256": "55c24c02bfefa5eacf2f157d5a0dd85b818e009c4adff26c5c27c001f17ac858"
+  },
+  "status": "TIME_CAP"
+}
