@@ -1,0 +1,67 @@
+{
+  "utc": "2026-11-23T06:02:48.914561+00:00",
+  "protocol": {
+    "path": "results/suffixscore770_1666_20261123/PROTOCOL.json",
+    "bytes": 7403,
+    "sha256": "521b580c4c25327cc648f0cd91ce3f53f408a115011a9fded8d0f5c50538c4fe"
+  },
+  "answer_reads_before_seal": 0,
+  "pools": {
+    "query": {
+      "status": "TIME_CAP",
+      "awake_seconds": 895.3108994580107,
+      "cpu_seconds": 879.257162,
+      "graph": {
+        "phase": "construction_cap",
+        "search_awake": 894.768906082958,
+        "allocated_nodes": 18435387,
+        "allocated_edges": 69625611,
+        "root": 0,
+        "catalogue": 221474,
+        "projected_options": 664666,
+        "projected_pairs": 6,
+        "paths": 2173424354,
+        "branches": 34134325,
+        "crop_terminals": 1,
+        "suffix_terminals": 13557603,
+        "boundary_cache_hits": 0
+      },
+      "worker": {
+        "label": "trial-en0",
+        "role": "query",
+        "exit": 0,
+        "reaped": true,
+        "awake_seconds": 898.2775914169615,
+        "cpu_seconds": 882.51384,
+        "free_disk_bytes": 174080000000
+      },
+      "request": {
+        "path": "generated/suffixscore770_1666/tmp/trial-en0-query.request.json",
+        "bytes": 35189,
+        "sha256": "60101efb582d41968d9a03aaf240cf4e4c2aee33a1b706821b23fc5f2b37f2de"
+      },
+      "decision": {
+        "selected": null,
+        "sha256": null,
+        "reason": "pool reached its cap",
+        "branch": "unresolved",
+        "references": [
+          "null0",
+          "null1"
+        ],
+        "changed_rows": null
+      }
+    }
+  },
+  "scope": "First matched null only. The complete EN0 selector panel belongs to Stage 3.",
+  "extrapolation": {
+    "query": {
+      "phase": "construction_cap",
+      "observed_graph_nodes": 18435387,
+      "projected_completion_lower_bound_awake_seconds": 900,
+      "observed_seconds_per_million_allocated_nodes": 48.53540129550619,
+      "extrapolated_seconds_at_twice_observed_work": 1789.537812165916,
+      "assumption": "Constant average throughput and twice the observed work. The final work count is unknown."
+    }
+  }
+}
