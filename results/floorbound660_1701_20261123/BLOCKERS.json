@@ -1,0 +1,176 @@
+{
+  "stage": "Stage 2 700 repeat controls and archived 660 EN1",
+  "status": "STOP",
+  "utc": "2026-11-23T17:23:47.261998+00:00",
+  "elapsed_awake_seconds": 1936.2626514170552,
+  "remaining_awake_seconds": 10663.737183999969,
+  "cases": {
+    "700/en0-null1-repeat": {
+      "job": {
+        "label": "stage2-700-en0-null1-repeat",
+        "mode": "blocker",
+        "status": "EXIT",
+        "start_utc": "2026-11-23T16:59:34.211795+00:00",
+        "end_utc": "2026-11-23T17:08:43.430600+00:00",
+        "awake_seconds": 549.2167493340094,
+        "free_disk_bytes": 166297600000,
+        "cap_seconds": 900,
+        "effective_cap_seconds": 900.0,
+        "peak_rss_bytes": 567836672,
+        "returncode": 0,
+        "cpu_seconds": 520.4831710000001,
+        "launched": true,
+        "reaped": true
+      },
+      "result": "FLOOR_SILENT",
+      "floor_proof": {
+        "floor_bits": -5.45718828602887,
+        "body_bounds": [
+          {
+            "body": 5,
+            "letters": 43,
+            "upper_bits": -0.002108210534882999
+          }
+        ],
+        "stock_max_bits": -8.845820098894416,
+        "upper_bits": -5.457188286097713,
+        "pair": [
+          9,
+          16
+        ],
+        "domain": {
+          "calls": 1,
+          "factored": true,
+          "active_rows": null
+        },
+        "scan": {
+          "status": "EXHAUSTED",
+          "seconds": 545.5965442919405,
+          "maximum_discarded_upper_bits": -5.457188286097713,
+          "nodes": 1685274578,
+          "arc_branches": 1685274577,
+          "rejected_emissions": 67597855,
+          "survivor_leaves": 0,
+          "score_prunes": 327719598,
+          "explicit_keys": 0
+        },
+        "status": "FLOOR_SILENT",
+        "reason": "native body score proof"
+      },
+      "floor_margin_bits": 6.884270931095671e-11,
+      "raw": {
+        "path": "generated/floorbound660_1701/outputs/stage2-700-en0-null1-repeat.json",
+        "bytes": 1167,
+        "sha256": "e377ff9f703250e82275c6f04ef012c15314227a83aa9274c23b10b15f59d844"
+      },
+      "resolved_silently": true
+    },
+    "700/en0-null0-repeat": {
+      "job": {
+        "label": "stage2-700-en0-null0-repeat",
+        "mode": "blocker",
+        "status": "EXIT",
+        "start_utc": "2026-11-23T17:08:43.439225+00:00",
+        "end_utc": "2026-11-23T17:08:47.989330+00:00",
+        "awake_seconds": 4.55012233403977,
+        "free_disk_bytes": 166707200000,
+        "cap_seconds": 900,
+        "effective_cap_seconds": 900.0,
+        "peak_rss_bytes": 541802496,
+        "returncode": 0,
+        "cpu_seconds": 4.39732,
+        "launched": true,
+        "reaped": true
+      },
+      "result": "NO_PAIR",
+      "floor_proof": {
+        "status": "FLOOR_SILENT",
+        "floor_bits": -5.45718828602887,
+        "upper_bits": -8.81101862358753,
+        "reason": "complete one-row body maximum"
+      },
+      "floor_margin_bits": 3.3538303375586604,
+      "raw": {
+        "path": "generated/floorbound660_1701/outputs/stage2-700-en0-null0-repeat.json",
+        "bytes": 536,
+        "sha256": "c6473182a9c643a1101faabd736f3163f26b6070118f615dd9fa88649c118b6d"
+      },
+      "resolved_silently": true
+    },
+    "660/en1": {
+      "job": {
+        "label": "stage2-660-en1",
+        "mode": "blocker",
+        "status": "EXIT",
+        "start_utc": "2026-11-23T17:08:47.996861+00:00",
+        "end_utc": "2026-11-23T17:23:47.254325+00:00",
+        "awake_seconds": 899.2619065420004,
+        "free_disk_bytes": 166707200000,
+        "cap_seconds": 900,
+        "effective_cap_seconds": 900.0,
+        "peak_rss_bytes": 539803648,
+        "returncode": 0,
+        "cpu_seconds": 882.1226359999999,
+        "launched": true,
+        "reaped": true
+      },
+      "result": "TIME_CAP",
+      "floor_proof": {
+        "floor_bits": -5.45718828602887,
+        "body_bounds": [
+          {
+            "body": 1,
+            "letters": 35,
+            "upper_bits": -0.053158948343056574
+          },
+          {
+            "body": 2,
+            "letters": 36,
+            "upper_bits": -0.014092660114092133
+          },
+          {
+            "body": 8,
+            "letters": 43,
+            "upper_bits": -0.016690792603849064
+          }
+        ],
+        "stock_max_bits": -8.608727272965833,
+        "upper_bits": -0.053158948343056574,
+        "pair": [
+          25,
+          21
+        ],
+        "domain": {
+          "calls": 1,
+          "factored": true,
+          "active_rows": null
+        },
+        "scan": {
+          "status": "POSSIBLE",
+          "seconds": 98.43648445804138,
+          "maximum_discarded_upper_bits": -5.457188290353901,
+          "nodes": 212693654,
+          "arc_branches": 212616791,
+          "rejected_emissions": 14488284,
+          "survivor_leaves": 1,
+          "score_prunes": 31987440,
+          "explicit_keys": 0
+        },
+        "status": "POSSIBLE",
+        "reason": "native body score proof"
+      },
+      "floor_margin_bits": -5.404029337685814,
+      "raw": {
+        "path": "generated/floorbound660_1701/outputs/stage2-660-en1.json",
+        "bytes": 2181,
+        "sha256": "6f0ad519b15c3080ea84a6992a13bd26bb36e1b446480f28265657b8865f0e6e"
+      },
+      "reason": "unresolved",
+      "correct_rejection": false,
+      "exact": false,
+      "correct": null,
+      "full_replays": 0
+    }
+  },
+  "passed": false
+}
