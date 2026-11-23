@@ -1,0 +1,106 @@
+{
+  "utc": "2026-11-23T05:13:09.547027+00:00",
+  "protocol": {
+    "path": "results/tworow770_1663_20261123/PROTOCOL.json",
+    "bytes": 6973,
+    "sha256": "eeb21f1cf4592d24e22291cdde25170b8dafaf1d39c54f6894ac82d010ddf790"
+  },
+  "answer_reads": 0,
+  "pools": {
+    "query": {
+      "status": "TIME_CAP",
+      "awake_search_seconds": 294.63087683403865,
+      "awake_seconds": 294.63089108397253,
+      "cpu_seconds": 277.602236,
+      "pair_records": {
+        "path": "generated/tworow770_1663/tmp/trial-en0-query.pool.pairs.json",
+        "bytes": 438,
+        "sha256": "ae1035630acaf2514327e194960e93da95b9d997871a31980400b5fbea6e8716"
+      },
+      "run": {
+        "label": "trial-en0",
+        "role": "query",
+        "reaped": true,
+        "exit": 0,
+        "awake_seconds": 298.2034882499138,
+        "cpu_seconds": 280.605927,
+        "free_disk_bytes": 174489600000
+      },
+      "request": {
+        "path": "generated/tworow770_1663/tmp/trial-en0-query.request.json",
+        "bytes": 35189,
+        "sha256": "60101efb582d41968d9a03aaf240cf4e4c2aee33a1b706821b23fc5f2b37f2de"
+      },
+      "coverage": {
+        "status": "TIME_CAP",
+        "total_pairs": 351,
+        "pairs_started": 1,
+        "pairs_complete": 0,
+        "row_catalogue": 221474,
+        "distinct_texts": 0,
+        "combinations": 90983456,
+        "crop_keys": 90983456,
+        "full_keys": 0
+      },
+      "decision": {
+        "selected": null,
+        "reading_sha256": null,
+        "reason": "pool reached its cap",
+        "branch": "unresolved",
+        "references": [
+          "null0",
+          "null1"
+        ],
+        "changed_rows_zero_based": null
+      }
+    },
+    "null0": {
+      "status": "OVERFLOW",
+      "awake_search_seconds": 10.12797725002747,
+      "awake_seconds": 10.127990875043906,
+      "cpu_seconds": 9.810062,
+      "pair_records": {
+        "path": "generated/tworow770_1663/tmp/trial-en0-null0.pool.pairs.json",
+        "bytes": 454,
+        "sha256": "4c0651b9b2aeb5bbca60f577d7be8477cab14782d138301fdec60438ee68350f"
+      },
+      "run": {
+        "label": "trial-en0",
+        "role": "null0",
+        "reaped": true,
+        "exit": 0,
+        "awake_seconds": 13.244265958084725,
+        "cpu_seconds": 12.69032199999998,
+        "free_disk_bytes": 174489600000
+      },
+      "request": {
+        "path": "generated/tworow770_1663/tmp/trial-en0-null0.request.json",
+        "bytes": 35189,
+        "sha256": "a587acb5b13d3c051bfa091a77d5a74f2a12296cdb48ecf7335b8fcbe2c3caba"
+      },
+      "coverage": {
+        "status": "OVERFLOW",
+        "total_pairs": 351,
+        "pairs_started": 1,
+        "pairs_complete": 0,
+        "row_catalogue": 221474,
+        "distinct_texts": 200001,
+        "combinations": 1115942,
+        "crop_keys": 1115942,
+        "full_keys": 234502
+      },
+      "decision": {
+        "selected": null,
+        "reading_sha256": null,
+        "reason": "pool reached its cap",
+        "branch": "unresolved",
+        "references": [
+          "null1"
+        ],
+        "changed_rows_zero_based": null
+      }
+    }
+  },
+  "cost_pilot_role": "null0",
+  "projected_three_pool_awake_seconds": 39.732797874254175
+}
