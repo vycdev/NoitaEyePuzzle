@@ -1,0 +1,134 @@
+{
+  "utc": "2026-11-23T00:13:51.507809+00:00",
+  "elapsed_awake_seconds": 733.503,
+  "remaining_awake_seconds": 6466.497,
+  "status": "C1_PICK",
+  "cap_seconds": 300,
+  "arm": "eager",
+  "awake_seconds": 218.658815,
+  "prefix": {
+    "status": "SAT",
+    "build_seconds": 29.039665500051342,
+    "initial_cnf": {
+      "variables": 223604,
+      "clauses": 6801543,
+      "literals": 19997052
+    },
+    "current_cnf": {
+      "variables": 223604,
+      "clauses": 6801543,
+      "literals": 19997052
+    },
+    "sat": {
+      "restarts": 6141,
+      "conflicts": 64667,
+      "decisions": 391305,
+      "propagations": 254434869
+    },
+    "active": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "solves": [
+      {
+        "active": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "active_count": 9,
+        "solver_calls": 269,
+        "seconds": 213.01929354202002,
+        "outcome": "SAT",
+        "first_mismatch": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "next_activation": null
+      }
+    ],
+    "activations": [],
+    "refutation": null,
+    "time_to_verified_seconds": 215.413126,
+    "parent_replayed_crops": 9
+  },
+  "prefix_run": {
+    "utc": "2026-11-23T00:13:48.819730+00:00",
+    "elapsed_awake_seconds": 730.815,
+    "remaining_awake_seconds": 6469.185,
+    "status": "SAT",
+    "started_utc": "2026-11-23T00:10:12.846348+00:00",
+    "launched": true,
+    "reaped": true,
+    "exit": 0,
+    "awake_seconds": 215.966005,
+    "cpu_seconds": 212.111782,
+    "free_disk_bytes": 135987200000,
+    "peak_rss_bytes": 3408822272,
+    "deadline_awake": 915826.223988916,
+    "output": {
+      "path": "generated/stagedmessages1645/outputs/eager-prefix.json",
+      "bytes": 21858,
+      "sha256": "9f5a4e40ad744e9f3a6d548fc225af2c74dcf2f8b76e8ced18bc7de53b400637"
+    }
+  },
+  "ending": {
+    "status": "C1_PICK",
+    "rule": "R2",
+    "endings_found": 1,
+    "seed_legal": true,
+    "first_seconds": 0.03209437499754131,
+    "exhausted": false,
+    "pool": [
+      {
+        "rank": 1,
+        "text_sha256": "e506cdb0f7a5f8b9c417d70ea1762e31d79633d88568a184eefc67f960d00e06",
+        "old4": -2.4044562449494107,
+        "S": -2.1575454066018116,
+        "worst": -3.350539957997432
+      }
+    ],
+    "witness_present": true
+  },
+  "ending_run": {
+    "utc": "2026-11-23T00:13:51.506361+00:00",
+    "elapsed_awake_seconds": 733.502,
+    "remaining_awake_seconds": 6466.498,
+    "status": "C1_PICK",
+    "started_utc": "2026-11-23T00:13:48.829472+00:00",
+    "launched": true,
+    "reaped": true,
+    "exit": 0,
+    "awake_seconds": 2.674193,
+    "cpu_seconds": 2.525668,
+    "free_disk_bytes": 135987200000,
+    "peak_rss_bytes": 71598080,
+    "deadline_awake": 915826.223988916,
+    "output": {
+      "path": "generated/stagedmessages1645/outputs/eager-ending.json",
+      "bytes": 44958,
+      "sha256": "4b3d0ed8f0627f52937b63c0befb63b140bfc8332055589dd62dd996633976d7"
+    }
+  },
+  "cpu_seconds": 214.63745
+}

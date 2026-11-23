@@ -1,0 +1,111 @@
+{
+  "utc": "2026-11-23T00:10:00.322520+00:00",
+  "elapsed_awake_seconds": 502.32,
+  "remaining_awake_seconds": 6697.68,
+  "status": "PASS",
+  "details": {
+    "status": "PASS",
+    "projected_set_cases": [
+      {
+        "case": "shared_four_cycle",
+        "legal_keys_enumerated": 13824,
+        "full_projected_keys": 4,
+        "initial": [
+          2,
+          3,
+          1
+        ],
+        "activations": [
+          4
+        ]
+      },
+      {
+        "case": "incompatible_activated_crop",
+        "legal_keys_enumerated": 13824,
+        "full_projected_keys": 0,
+        "initial": [
+          2,
+          3,
+          1
+        ],
+        "activations": [
+          4
+        ]
+      },
+      {
+        "case": "five_cards_row_width_bound",
+        "legal_keys_enumerated": 9120,
+        "full_projected_keys": 30,
+        "initial": [
+          1,
+          2,
+          3
+        ],
+        "activations": []
+      },
+      {
+        "case": "three_cards_tied_lengths",
+        "legal_keys_enumerated": 216,
+        "full_projected_keys": 2,
+        "initial": [
+          1,
+          2,
+          3
+        ],
+        "activations": []
+      }
+    ],
+    "original_subset_keys": 144,
+    "original_subset_legal_enumerated": 13824,
+    "planted_replay_messages": 4,
+    "rejected_wrong_key": {
+      "first_failed_body": 4,
+      "first_failed_letter": 3,
+      "shares_opening": true
+    },
+    "actual_refinement_solves": [
+      {
+        "active": [
+          2,
+          3,
+          1
+        ],
+        "active_count": 3,
+        "solver_calls": 1,
+        "seconds": 0.018328167032450438,
+        "outcome": "SAT",
+        "first_mismatch": [
+          null,
+          null,
+          null,
+          3
+        ],
+        "next_activation": 4
+      },
+      {
+        "active": [
+          2,
+          3,
+          1,
+          4
+        ],
+        "active_count": 4,
+        "solver_calls": 1,
+        "seconds": 0.02915050007868558,
+        "outcome": "SAT",
+        "first_mismatch": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "next_activation": null
+      }
+    ],
+    "checked_incompatible": {
+      "method": "eager active subset, Glucose trace checked by MiniSAT RUP",
+      "additions": 0,
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

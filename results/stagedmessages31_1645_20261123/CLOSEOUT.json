@@ -1,0 +1,100 @@
+{
+  "utc": "2026-11-23T00:20:01.906948+00:00",
+  "elapsed_awake_seconds": 1103.9,
+  "remaining_awake_seconds": 6096.1,
+  "status": "READY_TO_COMMIT",
+  "kept": [
+    {
+      "path": "generated/stagedmessages1645/inputs/W4-29-FI1-floor.json",
+      "bytes": 20656,
+      "sha256": "8dc2bb1906e2c785b3db5a75bf679f49aca68d70dde770fd8a5c9f2169e8d5a1",
+      "why": "Re-run the identical opened FI1 practice arm and its ending search."
+    },
+    {
+      "path": "generated/stagedmessages1645/inputs/W4-29-FI1-floor-prefix.json",
+      "bytes": 17891,
+      "sha256": "a8be0a40c79c45c3e2ae78d440558f637da395380cc296ce96a75a2309388b44",
+      "why": "Re-run the 899-letter prefix comparison from the identical crop."
+    },
+    {
+      "path": "generated/stagedmessages1645/outputs/eager-prefix.json",
+      "bytes": 21858,
+      "sha256": "9f5a4e40ad744e9f3a6d548fc225af2c74dcf2f8b76e8ced18bc7de53b400637",
+      "why": "Replay the verified eager prefix and use it as the ending seed."
+    },
+    {
+      "path": "generated/stagedmessages1645/outputs/eager-ending.json",
+      "bytes": 44958,
+      "sha256": "4b3d0ed8f0627f52937b63c0befb63b140bfc8332055589dd62dd996633976d7",
+      "why": "Replay the qualifying exact synthetic Finnish result."
+    }
+  ],
+  "retained_bytes": 105363,
+  "removed": [
+    {
+      "path": "tmp/report-method.md",
+      "bytes": 1850
+    },
+    {
+      "path": "tmp/precheck.drup",
+      "bytes": 0
+    },
+    {
+      "path": "tmp/exactness.drup",
+      "bytes": 0
+    },
+    {
+      "path": "outputs/staged-prefix.json",
+      "bytes": 603
+    },
+    {
+      "path": "outputs/precheck.json",
+      "bytes": 2009
+    },
+    {
+      "path": "outputs/exactness.json",
+      "bytes": 2009
+    },
+    {
+      "path": "logs/staged-prefix.log",
+      "bytes": 0
+    },
+    {
+      "path": "logs/exactness.log",
+      "bytes": 0
+    },
+    {
+      "path": "logs/eager-prefix.log",
+      "bytes": 0
+    },
+    {
+      "path": "logs/eager-ending.log",
+      "bytes": 0
+    },
+    {
+      "path": "assets/lm_fi.bin",
+      "bytes": 4415040
+    },
+    {
+      "path": "assets/lm_en.bin",
+      "bytes": 4415040
+    },
+    {
+      "path": "assets/S_fi.bin",
+      "bytes": 119206296
+    },
+    {
+      "path": "assets/S_en.bin",
+      "bytes": 119206296
+    }
+  ],
+  "removed_bytes": 247249143,
+  "free_disk_bytes": 136396800000,
+  "largest_worker_rss_bytes": 3408822272,
+  "worker_children": 4,
+  "timed_recovery_children": 3,
+  "worker_cpu_seconds": 514.546703,
+  "timed_recovery_cpu_seconds": 511.40569,
+  "timed_awake_seconds": 518.891449,
+  "next_task": "Choose three starting crops that cover both opening branches and maximize distinct adjacent letter pairs, then repeat the pinned 899-letter FI1 comparison."
+}
