@@ -1,0 +1,3260 @@
+{
+  "awake_seconds": 5737.448,
+  "decision": {
+    "cnf": {
+      "clauses": 4523224,
+      "literals": 13944274,
+      "variables": 529177
+    },
+    "elapsed": 1726.28747224994,
+    "formula_sha256": "36c49126a575fa40a69b49290e708d655c741866ef04f1313d720ca5167d78c1",
+    "history": [
+      {
+        "conflicts_by_depth": {},
+        "elapsed": 34.85329620796256,
+        "leaf_closed": 41,
+        "leaf_open": 2,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 20,
+          "unsat": 19
+        },
+        "resplits": 7,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 33,
+          "restarts": 0
+        },
+        "stage": "stock",
+        "target_subtrees": [
+          {
+            "closed": 0,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 1
+          },
+          {
+            "closed": 0,
+            "open": 1,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 1
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {},
+        "elapsed": 34.882964541902766,
+        "leaf_closed": 47,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 26,
+          "unsat": 19
+        },
+        "resplits": 8,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 43857,
+          "restarts": 0
+        },
+        "stage": "row_split",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 0,
+            "open": 1,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 1
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {},
+        "elapsed": 34.90162974991836,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 89989,
+          "restarts": 0
+        },
+        "stage": "row_split",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 512
+        },
+        "elapsed": 43.87927316699643,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 512,
+          "decisions": 33967,
+          "propagations": 232031,
+          "restarts": 0
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 7201
+        },
+        "elapsed": 70.05982295796275,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 7201,
+          "decisions": 456882,
+          "propagations": 19890944,
+          "restarts": 463
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 17442
+        },
+        "elapsed": 91.49379300000146,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 17442,
+          "decisions": 522186,
+          "propagations": 48762938,
+          "restarts": 1035
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 23587
+        },
+        "elapsed": 118.73605895799119,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 23587,
+          "decisions": 629657,
+          "propagations": 74616441,
+          "restarts": 1459
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 33832
+        },
+        "elapsed": 145.99361212493386,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 33832,
+          "decisions": 829723,
+          "propagations": 130159590,
+          "restarts": 2546
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 42034
+        },
+        "elapsed": 166.99775941693224,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 42034,
+          "decisions": 890733,
+          "propagations": 173811690,
+          "restarts": 3320
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 46130
+        },
+        "elapsed": 189.81204891693778,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 46130,
+          "decisions": 922463,
+          "propagations": 195677740,
+          "restarts": 3614
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 58418
+        },
+        "elapsed": 221.21626358292997,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 58418,
+          "decisions": 1054897,
+          "propagations": 265365594,
+          "restarts": 4760
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 66612
+        },
+        "elapsed": 249.34268962498754,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 66612,
+          "decisions": 1102186,
+          "propagations": 315834946,
+          "restarts": 5559
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 74804
+        },
+        "elapsed": 280.5074954169104,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 74804,
+          "decisions": 1148559,
+          "propagations": 369132794,
+          "restarts": 6209
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 82996
+        },
+        "elapsed": 310.5323670830112,
+        "leaf_closed": 53,
+        "leaf_open": 10,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 19
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 82996,
+          "decisions": 1193540,
+          "propagations": 427385795,
+          "restarts": 7117
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 83983
+        },
+        "elapsed": 313.9477655829396,
+        "leaf_closed": 54,
+        "leaf_open": 9,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 20
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 83983,
+          "decisions": 1196753,
+          "propagations": 433616600,
+          "restarts": 7247
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 92178
+        },
+        "elapsed": 358.13000870798714,
+        "leaf_closed": 54,
+        "leaf_open": 9,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 20
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 92178,
+          "decisions": 1243046,
+          "propagations": 506112754,
+          "restarts": 8020
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 100374
+        },
+        "elapsed": 395.8355587919941,
+        "leaf_closed": 54,
+        "leaf_open": 9,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 20
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 100374,
+          "decisions": 1285894,
+          "propagations": 569618050,
+          "restarts": 8900
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 6,
+            "open": 5,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 102954
+        },
+        "elapsed": 401.9691125419922,
+        "leaf_closed": 55,
+        "leaf_open": 8,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 21
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 102954,
+          "decisions": 1292257,
+          "propagations": 583717772,
+          "restarts": 8970
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 111158
+        },
+        "elapsed": 439.19962154200766,
+        "leaf_closed": 55,
+        "leaf_open": 8,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 21
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 111158,
+          "decisions": 1331867,
+          "propagations": 656745567,
+          "restarts": 9945
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 119350
+        },
+        "elapsed": 471.7270195829915,
+        "leaf_closed": 55,
+        "leaf_open": 8,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 21
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 119350,
+          "decisions": 1372718,
+          "propagations": 721666081,
+          "restarts": 10825
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 127543
+        },
+        "elapsed": 498.6689900829224,
+        "leaf_closed": 55,
+        "leaf_open": 8,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 21
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 127543,
+          "decisions": 1414218,
+          "propagations": 780073182,
+          "restarts": 11845
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 135739
+        },
+        "elapsed": 534.778218041989,
+        "leaf_closed": 55,
+        "leaf_open": 8,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 21
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 135739,
+          "decisions": 1453417,
+          "propagations": 864836278,
+          "restarts": 12761
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 139841
+        },
+        "elapsed": 558.315315124928,
+        "leaf_closed": 55,
+        "leaf_open": 8,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 21
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 139841,
+          "decisions": 1475456,
+          "propagations": 899709869,
+          "restarts": 13224
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 148033
+        },
+        "elapsed": 587.2239405419677,
+        "leaf_closed": 55,
+        "leaf_open": 8,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 21
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 148033,
+          "decisions": 1508915,
+          "propagations": 964902713,
+          "restarts": 14161
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 156227
+        },
+        "elapsed": 631.0452317500021,
+        "leaf_closed": 55,
+        "leaf_open": 8,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 21
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 156227,
+          "decisions": 1544969,
+          "propagations": 1059324167,
+          "restarts": 15042
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 164426
+        },
+        "elapsed": 661.1330239999807,
+        "leaf_closed": 55,
+        "leaf_open": 8,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 21
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 164426,
+          "decisions": 1582743,
+          "propagations": 1124190067,
+          "restarts": 15919
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 172622
+        },
+        "elapsed": 694.3289562920108,
+        "leaf_closed": 55,
+        "leaf_open": 8,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 21
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 172622,
+          "decisions": 1618380,
+          "propagations": 1191551397,
+          "restarts": 16753
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 174707
+        },
+        "elapsed": 702.4790337500162,
+        "leaf_closed": 56,
+        "leaf_open": 7,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 22
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 174707,
+          "decisions": 1623761,
+          "propagations": 1207484267,
+          "restarts": 16897
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 182899
+        },
+        "elapsed": 760.0134772919118,
+        "leaf_closed": 56,
+        "leaf_open": 7,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 22
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 182899,
+          "decisions": 1650953,
+          "propagations": 1289517589,
+          "restarts": 17599
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 191093
+        },
+        "elapsed": 789.0037809580099,
+        "leaf_closed": 56,
+        "leaf_open": 7,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 22
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 191093,
+          "decisions": 1684983,
+          "propagations": 1346556648,
+          "restarts": 18309
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 199291
+        },
+        "elapsed": 828.7835717919515,
+        "leaf_closed": 56,
+        "leaf_open": 7,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 22
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 199291,
+          "decisions": 1717981,
+          "propagations": 1417565708,
+          "restarts": 19230
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 207485
+        },
+        "elapsed": 867.7129840420093,
+        "leaf_closed": 56,
+        "leaf_open": 7,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 22
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 207485,
+          "decisions": 1748624,
+          "propagations": 1487581786,
+          "restarts": 20043
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 211583
+        },
+        "elapsed": 899.8198946249904,
+        "leaf_closed": 56,
+        "leaf_open": 7,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 22
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 211583,
+          "decisions": 1759274,
+          "propagations": 1534651437,
+          "restarts": 20178
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 219775
+        },
+        "elapsed": 930.2802765419474,
+        "leaf_closed": 56,
+        "leaf_open": 7,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 22
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 219775,
+          "decisions": 1789633,
+          "propagations": 1594035520,
+          "restarts": 20934
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 227970
+        },
+        "elapsed": 966.6130441249115,
+        "leaf_closed": 56,
+        "leaf_open": 7,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 22
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 227970,
+          "decisions": 1817302,
+          "propagations": 1659976900,
+          "restarts": 21727
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 232066
+        },
+        "elapsed": 989.0875353749143,
+        "leaf_closed": 56,
+        "leaf_open": 7,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 22
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 232066,
+          "decisions": 1834332,
+          "propagations": 1692890017,
+          "restarts": 22189
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 236162
+        },
+        "elapsed": 1022.9127647079295,
+        "leaf_closed": 56,
+        "leaf_open": 7,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 22
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 236162,
+          "decisions": 1849670,
+          "propagations": 1730677881,
+          "restarts": 22636
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 236177
+        },
+        "elapsed": 1023.0277013329323,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 236177,
+          "decisions": 1849746,
+          "propagations": 1730816065,
+          "restarts": 22638
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 240276
+        },
+        "elapsed": 1047.7840545419604,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 240276,
+          "decisions": 1870129,
+          "propagations": 1767912727,
+          "restarts": 23037
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 248469
+        },
+        "elapsed": 1078.9653084999882,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 248469,
+          "decisions": 1898259,
+          "propagations": 1833901018,
+          "restarts": 23916
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 256666
+        },
+        "elapsed": 1110.3792394580087,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 256666,
+          "decisions": 1924817,
+          "propagations": 1899497741,
+          "restarts": 24604
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 264861
+        },
+        "elapsed": 1142.2683093330124,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 264861,
+          "decisions": 1953942,
+          "propagations": 1966646127,
+          "restarts": 25329
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 273053
+        },
+        "elapsed": 1189.248678999953,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 273053,
+          "decisions": 1983461,
+          "propagations": 2057606152,
+          "restarts": 26167
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 281246
+        },
+        "elapsed": 1219.8749989579665,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 281246,
+          "decisions": 2009342,
+          "propagations": 2121673105,
+          "restarts": 26760
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 289441
+        },
+        "elapsed": 1249.5562604169827,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 289441,
+          "decisions": 2034398,
+          "propagations": 2184989724,
+          "restarts": 27305
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 293544
+        },
+        "elapsed": 1270.7113139169523,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 293544,
+          "decisions": 2047572,
+          "propagations": 2217835981,
+          "restarts": 27726
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 301741
+        },
+        "elapsed": 1305.2683225829387,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 301741,
+          "decisions": 2077105,
+          "propagations": 2290794655,
+          "restarts": 28393
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 305837
+        },
+        "elapsed": 1330.8881715829484,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 305837,
+          "decisions": 2090809,
+          "propagations": 2332341737,
+          "restarts": 28758
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 314032
+        },
+        "elapsed": 1358.7403598749079,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 314032,
+          "decisions": 2117888,
+          "propagations": 2391931163,
+          "restarts": 29339
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 322228
+        },
+        "elapsed": 1392.0775622079382,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 322228,
+          "decisions": 2144204,
+          "propagations": 2461574935,
+          "restarts": 30149
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 330420
+        },
+        "elapsed": 1426.5259596669348,
+        "leaf_closed": 57,
+        "leaf_open": 6,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 23
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 330420,
+          "decisions": 2172629,
+          "propagations": 2534776969,
+          "restarts": 30877
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 9,
+            "open": 2,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 333667
+        },
+        "elapsed": 1439.7746854999568,
+        "leaf_closed": 58,
+        "leaf_open": 5,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 24
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 333667,
+          "decisions": 2179824,
+          "propagations": 2560062449,
+          "restarts": 31051
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 341859
+        },
+        "elapsed": 1489.3959780419245,
+        "leaf_closed": 58,
+        "leaf_open": 5,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 24
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 341859,
+          "decisions": 2206003,
+          "propagations": 2641749545,
+          "restarts": 31637
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 350055
+        },
+        "elapsed": 1517.3218682499137,
+        "leaf_closed": 58,
+        "leaf_open": 5,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 24
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 350055,
+          "decisions": 2224879,
+          "propagations": 2703649316,
+          "restarts": 31931
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 358247
+        },
+        "elapsed": 1545.6858264999464,
+        "leaf_closed": 58,
+        "leaf_open": 5,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 24
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 358247,
+          "decisions": 2249449,
+          "propagations": 2758698425,
+          "restarts": 32363
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 7,
+            "open": 4,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 360360
+        },
+        "elapsed": 1552.9077978329733,
+        "leaf_closed": 59,
+        "leaf_open": 4,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 25
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 360360,
+          "decisions": 2253962,
+          "propagations": 2773588047,
+          "restarts": 32422
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 368554
+        },
+        "elapsed": 1588.8767558329273,
+        "leaf_closed": 59,
+        "leaf_open": 4,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 25
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 368554,
+          "decisions": 2286136,
+          "propagations": 2857384881,
+          "restarts": 33258
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 376746
+        },
+        "elapsed": 1611.9079718329012,
+        "leaf_closed": 59,
+        "leaf_open": 4,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 25
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 376746,
+          "decisions": 2311293,
+          "propagations": 2917188140,
+          "restarts": 33862
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 380843
+        },
+        "elapsed": 1635.8112695419695,
+        "leaf_closed": 59,
+        "leaf_open": 4,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 25
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 380843,
+          "decisions": 2324047,
+          "propagations": 2963554765,
+          "restarts": 34159
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 389035
+        },
+        "elapsed": 1665.31029020797,
+        "leaf_closed": 59,
+        "leaf_open": 4,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 25
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 389035,
+          "decisions": 2344840,
+          "propagations": 3030276660,
+          "restarts": 34623
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 397227
+        },
+        "elapsed": 1695.2055642079795,
+        "leaf_closed": 59,
+        "leaf_open": 4,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 25
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 397227,
+          "decisions": 2372420,
+          "propagations": 3100171122,
+          "restarts": 35304
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 405423
+        },
+        "elapsed": 1726.1535854579415,
+        "leaf_closed": 59,
+        "leaf_open": 4,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 25
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 405423,
+          "decisions": 2395562,
+          "propagations": 3170106607,
+          "restarts": 35773
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      },
+      {
+        "conflicts_by_depth": {
+          "2": 405452
+        },
+        "elapsed": 1726.28747224994,
+        "leaf_closed": 59,
+        "leaf_open": 4,
+        "leaf_solved": 0,
+        "prefix_models": 0,
+        "proofs": {
+          "core": 2,
+          "propagation": 32,
+          "unsat": 25
+        },
+        "resplits": 9,
+        "root_closed": 34,
+        "root_open": 2,
+        "root_solved": 0,
+        "root_total": 36,
+        "sat": {
+          "conflicts": 405452,
+          "decisions": 2395763,
+          "propagations": 3170381413,
+          "restarts": 35780
+        },
+        "stage": "search",
+        "target_subtrees": [
+          {
+            "closed": 10,
+            "open": 1,
+            "path": [
+              5,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          },
+          {
+            "closed": 8,
+            "open": 3,
+            "path": [
+              0,
+              1
+            ],
+            "solved": 0,
+            "total": 11
+          }
+        ],
+        "unreadable_prefix_models": 0
+      }
+    ],
+    "initial_root_closed": 34,
+    "leaf_closed": 59,
+    "leaf_open": 4,
+    "leaf_solved": 0,
+    "log": {
+      "bytes": 0,
+      "path": "generated/hardrows37_1677/solver/pilot-en-960.snapshot.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "packet": {
+      "bytes": 21058,
+      "path": "generated/hardrows37_1677/inputs/pilot-en-960.packet.json",
+      "sha256": "491d6628c93aa975f394a208f630f6c48efdf2e95c63642c8b50259bb92406e5"
+    },
+    "prefix_models": 0,
+    "ranked_splits": [
+      {
+        "arms": 11,
+        "path": [
+          5,
+          1
+        ],
+        "propagation_closed": 6,
+        "row": 4
+      },
+      {
+        "arms": 11,
+        "path": [
+          0,
+          1
+        ],
+        "propagation_closed": 6,
+        "row": 4
+      }
+    ],
+    "root": {
+      "bytes": 570518,
+      "path": "generated/hardrows37_1677/inputs/pilot-en-960.root.json",
+      "sha256": "29ac20824e8f2708403099b1d3dd1be551240dc7242a587de26cea70a62bbdd1"
+    },
+    "root_closed": 34,
+    "root_open": 2,
+    "root_solved": 0,
+    "root_total": 36,
+    "sat": {
+      "conflicts": 405452,
+      "decisions": 2395763,
+      "propagations": 3170381413,
+      "restarts": 35780
+    },
+    "snapshot": {
+      "bytes": 90304,
+      "path": "generated/hardrows37_1677/solver/pilot-en-960.snapshot.json",
+      "sha256": "b0a911d8a798eb0e9457c515b3fa749d2eef49ac839cd478d969cd9f05a0a5ae"
+    },
+    "status": "TIME_CAP",
+    "tag": "pilot-en-960",
+    "target_subtrees": [
+      {
+        "closed": 10,
+        "open": 1,
+        "path": [
+          5,
+          1
+        ],
+        "solved": 0,
+        "total": 11
+      },
+      {
+        "closed": 8,
+        "open": 3,
+        "path": [
+          0,
+          1
+        ],
+        "solved": 0,
+        "total": 11
+      }
+    ],
+    "timing": {
+      "awake_seconds": 1726.949096,
+      "cap_awake_seconds": 1728.283612,
+      "cpu_seconds": 1565.5563570000002,
+      "finished_utc": "2026-11-23T09:30:56.458+00:00",
+      "free_bytes_before": 172441600000,
+      "launched_utc": "2026-11-23T09:02:09.503+00:00",
+      "peak_rss_bytes": 2866774016,
+      "peak_sampled_threads": 1,
+      "pid": 78478,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    "unreadable_prefix_models": 0
+  },
+  "remaining_awake_seconds": 8662.552,
+  "rule": {
+    "bytes": 5474,
+    "path": "results/hardrows37_1677_20261123/RULE.json",
+    "sha256": "90e5b78e1b3cf347c5696fa1797c864659fbd15a47f97f0f5b2280c96ad7f266"
+  },
+  "status": "TIME_CAP",
+  "utc": "2026-11-23T09:30:56.470+00:00"
+}

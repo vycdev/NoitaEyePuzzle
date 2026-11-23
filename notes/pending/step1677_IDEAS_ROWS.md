@@ -1,0 +1,8 @@
+# Step 1677 · Hard move rows in the English 37-card prefix
+
+Row 4, the letter e, drew the most learned-clause activity in both open cubes, and its first-touch partition preserved all 31 legal full keys on the tiny tests. Oracle probes reproduced readable practice text, while the answer-free English pilot capped with zero prefix keys and both parent cubes open.
+
+| Tier 1 hypothesis | Test | Result |
+| --- | --- | --- |
+| 1677-HARDROWS-ORACLE · A small supplied move-row set can recover the used English key. | Reproduce the 1665 stock closures and test frequency, first-use and reverse-frequency row orders in planted cube [0, 1]. | **PASS, oracle only.** Stock reproduced 34/36 closures at 811.67 s. Eight rows in each of the first two orders gave the planted reset and used rows in 77.77 s and 105.58 s. The exact 26-variable-row control passed in 49.35 s. Untested doses remain. [Receipt](../../results/hardrows37_1677_20261123/STAGE1.json) |
+| 1677-HARDROWS-SPLIT · Learned-clause activity can select a productive first-touch row split. | Freeze one row per cube from independent probes, compare literal full keys on 5–7 cards, and search only the two open 37-card pilot cubes. | **PASS for exactness, UNCLEAR at the pilot cap.** 105,912 literal assignments, 31 preserved full keys and zero full keys on two impossible shuffles. Row 4 in both cubes overlapped all three successful oracle sets. The pilot closed six of ten viable children, still 34/36 roots and zero prefix keys after 2,398.67 awake / 2,227.59 CPU s including ranking. Fresh English and shuffle stayed behind the pilot gate. Zero actual-puzzle recovery-gate credit. [Report](../HARDROWS37_20261123.md) |

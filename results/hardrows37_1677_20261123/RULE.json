@@ -1,0 +1,175 @@
+{
+  "activity_seconds": 300,
+  "arm_order": "Descending implication count, then shape width and site; FIFO existing terminal conflict ladder",
+  "arms": "Identity, or triangle/swaps crossed with the first physical destination with a nonstationary pull",
+  "blocking": "Exactly block a projected prefix key only if its deterministic full replay fails",
+  "bridge": {
+    "bytes": 35856,
+    "path": "generated/hardrows37_1677/solver/learner.dylib",
+    "sha256": "7c926f038f75cafea69d4d5d33c13d5c8837a723a21adbdf83555860b9db6104"
+  },
+  "fresh_profile_state": "Profile each of at most two frozen-policy stall candidates in the same solver. Stop on replay or closure. Use its ranked rows only if still open.",
+  "fresh_seed_base": 1677000000,
+  "fresh_source": "PG:21583",
+  "fresh_stock_awake_s": 300,
+  "fresh_target_order": "Most stock visits, then deepest path, then lexicographic path",
+  "input_960": {
+    "bytes": 21058,
+    "path": "generated/hardrows37_1677/inputs/pilot-en-960.packet.json",
+    "sha256": "491d6628c93aa975f394a208f630f6c48efdf2e95c63642c8b50259bb92406e5"
+  },
+  "law": "L1249",
+  "max_case_awake_seconds": 2400,
+  "move_variables": "Stock move arc variables and the two nonidentity shape selectors only",
+  "optional_shuffle_awake_seconds": 1800,
+  "pilot_budget": "Charge both rule activity workers and the final solver to the 2400s case cap.",
+  "pilot_formula_sha256": "36c49126a575fa40a69b49290e708d655c741866ef04f1313d720ca5167d78c1",
+  "pilot_profile_receipts": {
+    "0:1": {
+      "bytes": 1740,
+      "path": "generated/hardrows37_1677/solver/rule-activity-0-1.snapshot.json",
+      "sha256": "9f22dfd33a36444630fcc2dd84b4cb959c532deb2e0d34fa79df141d41c97539"
+    },
+    "5:1": {
+      "bytes": 1742,
+      "path": "generated/hardrows37_1677/solver/rule-activity-5-1.snapshot.json",
+      "sha256": "456f5d472b15621bbd4d460ee2bccbdec0f74be880d9a86a581a528de617227e"
+    }
+  },
+  "pilot_ranks": {
+    "0:1": [
+      4,
+      26,
+      21,
+      19,
+      13,
+      6,
+      17,
+      7,
+      14,
+      18,
+      5,
+      11,
+      1,
+      2,
+      3,
+      8,
+      24,
+      12,
+      20,
+      15,
+      22,
+      10,
+      23,
+      16,
+      9,
+      25
+    ],
+    "5:1": [
+      4,
+      13,
+      21,
+      19,
+      5,
+      18,
+      7,
+      26,
+      3,
+      14,
+      17,
+      8,
+      1,
+      2,
+      6,
+      24,
+      12,
+      20,
+      11,
+      15,
+      22,
+      10,
+      16,
+      23,
+      9,
+      25
+    ]
+  },
+  "pilot_resume": "Rebuild the identical stock formula and resume the reproduced closures. Re-split only the two historical open cubes using fresh answer-free 300s probes from Stage 2. Any additional open cubes stay on the stock schedule.",
+  "pilot_resume_input": {
+    "bytes": 15692,
+    "path": "generated/hardrows37_1677/solver/pilot-resume.json",
+    "sha256": "8f662ef1e41d693a91e95cad6fd266e1442c999acb5e5147ae0ca5000fc993e1"
+  },
+  "score": "Count every occurrence in native learned clauses of row variables unforced at the start of the cube. Descending count, descending supplied frequency, ascending row index.",
+  "scripts": [
+    {
+      "bytes": 2728,
+      "path": "scripts/hr1677_activity.py",
+      "sha256": "ca26d222acc75ec40dd5cb30dcf26cf69ce29da20b69a0857227617709e28ea9"
+    },
+    {
+      "bytes": 6170,
+      "path": "scripts/hr1677_baseline.py",
+      "sha256": "a0671b965eec307f0ec4b845875fac6b54b71358bfa728104f7287358a8e98b8"
+    },
+    {
+      "bytes": 3514,
+      "path": "scripts/hr1677_common.py",
+      "sha256": "0330e15e1ebb5494fe2264f4bda5f9e208a03c87b68ff9033bba5f160759956f"
+    },
+    {
+      "bytes": 7678,
+      "path": "scripts/hr1677_diagnostic.py",
+      "sha256": "18e000ab4cec065ddbdf79212efe9bc5de69bf77936e031c0bab868a2e884e95"
+    },
+    {
+      "bytes": 7448,
+      "path": "scripts/hr1677_fresh.py",
+      "sha256": "0ce3d70fae073dc0879d914fac84df72af5fbf4074c511e8cb2cd8d45b5783ca"
+    },
+    {
+      "bytes": 8223,
+      "path": "scripts/hr1677_gate.py",
+      "sha256": "f132214770c43e6f606eac56d471fcdb9db3305cf643150637941b9debc0fcf2"
+    },
+    {
+      "bytes": 2968,
+      "path": "scripts/hr1677_learner.cpp",
+      "sha256": "a18e107b9b2ff82e561512ae0fa9eca0e092294a1b2d74e71de133e5fc43e40a"
+    },
+    {
+      "bytes": 3044,
+      "path": "scripts/hr1677_locate.py",
+      "sha256": "f099636e7c8dcfd70e447c4a755ca25f0308855d1ba9b9a81bf9f138703c7ae2"
+    },
+    {
+      "bytes": 11434,
+      "path": "scripts/hr1677_run.py",
+      "sha256": "ffc35f7764696b96ccdfd65e813ee767773f3307392ed633f65eb35142d5bc58"
+    },
+    {
+      "bytes": 6099,
+      "path": "scripts/hr1677_soundness.py",
+      "sha256": "018914a88173bfca22af9a0edc594f745bd5c63af5e824e9c19165efb10e04db"
+    },
+    {
+      "bytes": 4416,
+      "path": "scripts/hr1677_split.py",
+      "sha256": "ef1906a7df7d2696ce0be8cd0a282b118ba23e2b31caac3121865abdb326f3be"
+    },
+    {
+      "bytes": 6481,
+      "path": "scripts/hr1677_stage1.py",
+      "sha256": "5ddcd89280a14500502f58a3d5671c0d3eb66ffaa4da6af446a3518a2cd8d0fc"
+    }
+  ],
+  "selected_rows": "One row per target cube, first in rank with two or more propagation-consistent arms",
+  "split_1665": {
+    "bytes": 8840,
+    "path": "results/split43_1665_20261123/FREEZE.json",
+    "sha256": "99cbc52eb3e4b6369dd7da2c0c5467bbfe502cd9da02826dade06d10f052590a"
+  },
+  "status": "FROZEN",
+  "success": "First legal key re-encrypting all nine messages and independently grade all 67 hidden letters",
+  "target_pieces": 2
+}
