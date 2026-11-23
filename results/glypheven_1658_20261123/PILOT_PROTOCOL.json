@@ -1,0 +1,197 @@
+{
+  "stage": "pilot",
+  "n_per_language_and_law": 20,
+  "root": 165820000000,
+  "cards": 83,
+  "reader_sites": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    43,
+    46,
+    49,
+    52,
+    55,
+    58,
+    61,
+    64,
+    67,
+    70,
+    73,
+    76,
+    79
+  ],
+  "laws": {
+    "L1249": "1561 floor-reader sampler; identity row 0; even defect <= 2; no double for any reader successor",
+    "W4": "1605 root_key with n=83; uniform <=4 moved sites conditioned on occurring successors",
+    "W5": "1635 as replayed by 1641/1655, generalized to n=83; uniform <=5 sites conditioned on occurring successors and both width-five shapes exercised",
+    "free": "1577 uniform independent per-letter perturbations after common advance; unconditioned"
+  },
+  "source": "1558 S3 P source and a uniform branch among the pinned 940 two-edit repairs",
+  "work_order": "Four previously opened works per language, round-robin. Identical text and repair draws across laws per language and index, distinct key seeds.",
+  "seeds": "base = root + 100000*language_index + 100*draw; text=base; branch=base+1; key=base+10+law_index",
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "law_order": [
+    "L1249",
+    "W4",
+    "W5",
+    "free"
+  ],
+  "books": {
+    "en": [
+      {
+        "id": "PGA:2400221",
+        "title": "The Romance of Runnibede",
+        "author": "Steele Rudd",
+        "language": "en",
+        "body": {
+          "path": "generated/tt1554/sources/en0/body.txt",
+          "bytes": 304845,
+          "sha256": "ae4338393d679cbc515a188abad8475f84e4345f0a30b4a22a8350172a85676e"
+        }
+      },
+      {
+        "id": "PGA:1305801",
+        "title": "Three Years With Thunderbolt",
+        "author": "Ambrose Pratt",
+        "language": "en",
+        "body": {
+          "path": "generated/tt1554/sources/en1/body.txt",
+          "bytes": 301829,
+          "sha256": "1657f2c4080b83dba08ade0b19a146d811694426d00aa16a6896dd8fc8d65da8"
+        }
+      },
+      {
+        "id": "PGA:1700951",
+        "title": "The League of Five",
+        "author": "Aidan de Brune",
+        "language": "en",
+        "body": {
+          "path": "generated/cr1558/sources/en0/body.txt",
+          "bytes": 365261,
+          "sha256": "0545515e66275dff924f4dc20a5b44c719b9f5262ecd6366013bdaefc13f8199"
+        }
+      },
+      {
+        "id": "PGA:1500941",
+        "title": "Out There",
+        "author": "James Edward Muddock",
+        "language": "en",
+        "body": {
+          "path": "generated/cr1558/sources/en1/body.txt",
+          "bytes": 523831,
+          "sha256": "f78f90c8fb0f21a9112eac1d7534045ec49c074890a8fec0c48b305a4f1c576d"
+        }
+      }
+    ],
+    "fi": [
+      {
+        "id": "WS:fi:Gunnel",
+        "title": "Gunnel",
+        "author": "Pelle Molin",
+        "language": "fi",
+        "body": {
+          "path": "generated/tt1554/sources/fi1/body.txt",
+          "bytes": 18554,
+          "sha256": "8fac4f006c9e638dd0257fca4ab3630961745569ea364ee8961750028f91c73c"
+        }
+      },
+      {
+        "id": "WS:fi:Hirsalassa",
+        "title": "Hirsalassa",
+        "author": "Ina Lange",
+        "language": "fi",
+        "body": {
+          "path": "generated/tt1554/sources/fi0/body.txt",
+          "bytes": 16837,
+          "sha256": "f17dccb4e7c95878f4e5fb513a69ca79488bee31f7eefde22341d9e4b4c65f73"
+        }
+      },
+      {
+        "id": "WS:fi:Juhana_Flemingin_viimeinen_p\u00e4iv\u00e4",
+        "title": "Juhana Flemingin viimeinen p\u00e4iv\u00e4",
+        "author": "Jalmari Finne",
+        "language": "fi",
+        "body": {
+          "path": "generated/cr1558/sources/fi1/body.txt",
+          "bytes": 16485,
+          "sha256": "a92106aad0121af5c207b55f4834dd5a5b11cae7d1159c6cba595fde0ed5b08c"
+        }
+      },
+      {
+        "id": "WS:fi:K._A._Gottlund_ja_h\u00e4nen_suomenkieliset_sanomalehtens\u00e4",
+        "title": "K. A. Gottlund ja h\u00e4nen suomenkieliset sanomalehtens\u00e4",
+        "author": "anonyymi",
+        "language": "fi",
+        "body": {
+          "path": "generated/cr1558/sources/fi0/body.txt",
+          "bytes": 8145,
+          "sha256": "2bd3ff196eb901a57299028c89b2c2a280556af53cf48ac412b8b2df5e72ad5b"
+        }
+      }
+    ]
+  },
+  "manifest_disjoint_check": "Normalized title and title aliases against all listed manifests; canonical IDs use separate catalogs.",
+  "manifests": {
+    "results/tietrim360_1554_20261121/SOURCE_RESERVATION.json": "5e1747497f83f6582364a214a84f0a39c8c95060f9237aac2c1c45353578c7ca",
+    "results/tiecorrob360_1558_20261121/SOURCE_RESERVATION.json": "433119d7af93bd7fb2c933d0caa1f0035469ca43975c5d191a8d479e511b0218",
+    "results/poolselect_1648_20261123/SOURCES.json": "cfc319bc286dfc9ef395e918e699f7798b3adf623abb5e07f2ec45a01ab8d34f",
+    "results/select770_1650_20261123/FRESH_FREEZE.json": "4349253ccfdc09b01ba8164a61aa1a4ca23f5dc42ea56b31f31b74ee46750b4f",
+    "results/freshgate960_1605_20261122/SOURCES.json": "53740b64717a9b038357bddb3486ac90c6a462047bb0989e607bbd2d11435a5a",
+    "results/singleton770_1652_20261123/DEV_SOURCES.json": "6893d45caa076454fc846e295b449a34ff5b362e0fb80a40d27d760969b055f1",
+    "results/singleton770_1652_20261123/TRIAL_SOURCES.json": "61f32c4503ef897c08254d76139ddd25a94dad96b81184576d55c3c651454845"
+  },
+  "primary": {
+    "overall": "Normalized Simpson flatness, fixed denominator 1-1/83 over all 1,027 symbols",
+    "deduplicated": "Same flatness after dropping shared opening duplicates (keep first body occurrence) and the directed second end of each nominal copy pair, taking the exclusion union",
+    "early_minus_late_collision": "Early unbiased within-band same-glyph pair rate minus late; positions 1\u201330 vs 31-end",
+    "early_excess": "Fraction of positive above-uniform count excess held by glyphs first appearing by position 30 in any body, minus their fraction of the 83 labels"
+  },
+  "tails": {
+    "overall": "lower",
+    "deduplicated": "lower",
+    "early_minus_late_collision": "upper",
+    "early_excess": "upper"
+  },
+  "pilot_rule": "Same statistic and pair of laws in both languages: disjoint central 95% ranges in both languages or >=32/40 correct leave-one-paired-draw-out nearest-median predictions in both. Exact distance ties are misses.",
+  "rank_rule": "Inclusive plus-one lower CDF; testing uses corresponding frozen inclusive one-sided tail with plus-one. Bonferroni over 4 laws x 4 statistics x 2 languages.",
+  "range_rule": "Linear-interpolated central 95% (n-1 interpolation).",
+  "band_diagnostics": "Descriptive only: opening then either copy-window end then remainder; rate of same-glyph ordered pairs anchored in band minus 1/83. Also raw early and late flatness.",
+  "pins": {
+    "scripts/ge1658_core.py": "9f229326f2adcc98471f0c5327f307d7faf284cf7f7b5928fe68b823340c2fcd",
+    "scripts/ge1658_run.py": "067265decf702da7385a7d73415f67a7c9b842d22c1a11ef4721b02ad72a4003",
+    "scripts/cr1413_common.py": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6",
+    "scripts/cr1413_prepare.py": "cecc8091a48a5a435fad4f6228030e0bf5c5209155a8bc984d1fe2ec1d807ba0",
+    "scripts/cr1558_rules.py": "302d7b36e105e2750149a150e99f935e812686f38ac9007602e10f66469c5ae4",
+    "scripts/eg1279_common.py": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92",
+    "scripts/eg1279_priors.py": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9",
+    "scripts/eg1279_generator.py": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1",
+    "scripts/tq1283_common.py": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f",
+    "scripts/fm1577_common.py": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe",
+    "scripts/fm1577_plants.py": "d8251a8ba966afe4a40c4face204824ba34576ff7f7a2d36ffc8584335f0f85a",
+    "scripts/gp1581_pack.py": "14e686310077eaa850aab6f334e321ec76e9514714113984373ab71820297f24",
+    "scripts/gp1581_runtime.py": "1a0120bb91268a15e1eab336c24693cd10a6f56b8b437b90e4598f89253b7d15",
+    "scripts/fg1605_pack.py": "4c65283a0f275aaeeb992f0da38e542cc528c9195964639c94cd2ac85fe1baa7",
+    "scripts/wf1635_inputs.py": "6a12b584dcd580671bdd0541dab7dc7a58053518e1e88bae0a7bc48faae2c568",
+    "results/eyegeom_1279_20261110/EYE_GEOMETRY.json": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693",
+    "results/editcells_1267_20261110/REPAIRED_CONTRACT.json": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79",
+    "results/tiecore_1310_20261111/EYE_S3.json": "bb5d046837bacd995cdfa5ec603043bfe700292a63093807757d5fd7dd7f6de4",
+    "results/readvote_1454_20261119/PROTOCOL.json": "8397de90ef9853996df587dba943672243a9e00c6c6eb54f2b7010dc86c008d2"
+  },
+  "checks_sha256": "85eacdcb8885c144bb5b2485bc621113449f34fa421daf1342ccc6aa1626f58e",
+  "smallest_possible_main_bonferroni_p": 0.31683168316831684
+}
