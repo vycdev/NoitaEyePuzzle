@@ -1,3 +1,83 @@
+## Daily summary — November 23, 2026 UTC, step 1668
+
+The 37-card practice puzzle tested whether a search could recover endings after it was given 960 letters.
+The first English trial ran out of time before it recovered an ending.
+The sealed test read both Finnish practice sets, and both shuffled copies ran out of time.
+The shorter test stayed closed because the practice panel fell short.
+The next test gives the unfinished English practice puzzle more time and checks its shuffled copy.
+
+## Step 1668 · SEALED37
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1668-SEALED37-PREFLIGHT | New works and masks preserve the frozen physical puzzle. | PASS. 9 supplied-key controls. |
+| 1668-SEALED37-PILOT | Try a first English 37-card hidden-letter reading. | UNCLEAR. Time cap. |
+| 1668-SEALED37-PANEL | Require three sealed 37-card reads and four silent matched shuffles. | UNCLEAR. SEALED37-PILOT-CAP-FI-2OF2. 2/2 scheduled plants read, 0/2 shuffles silent, 2 capped cases. |
+| 1668-SEALED37-899 | Test the frozen shorter mask after a panel pass with time left. | SKIPPED. |
+
+[Report](SEALED37_20261123.md) · [Tracked row](../results/sealed37_1668_20261123/TRACKED_ROW.json)
+
+## Step 1666 · SUFFIXSCORE770
+
+The shared graph gave exactly the same counts, scores and decisions as storing each reading in 12 practice tests. The first English 770-letter pool reached its time limit before scoring, so no reading appeared, no controls ran and the sealed record remains 899 letters.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1666-SUFFIX-GRAPH-EXACT | Sharing continuations preserves distinct-reading counts, the 95th percentile, the top two witnesses and frozen decisions. Compare ten inherited tiny pools and two new listable pools against the materialized selector. | PASS on all 12 pools, including 165,649 and 165,644 readings and 24 decision comparisons. |
+| 1666-SUFFIX-GRAPH-EN0 | A shared graph can finish EN0 and its first matched null within 900 seconds per pool. | UNCLEAR for recovery. EN0 capped during construction at 18,435,387 allocated nodes and 69,625,611 edges. Selector abstained, answer closed, no grade. |
+| 1666-SUFFIX-GRAPH-CONTROLS | If the pilot passes, evaluate all remaining matched controls and preserve the three prior one-row picks before freezing a fallback. | Gate closed. 0/17 controls run, no fallback, tracked threshold 899. |
+
+[Report](SUFFIXSCORE770_20261123.md)
+
+## Step 1667 · JOINTFINISH31
+
+Adding the hidden ciphertext ruled out too few sampled Finnish branches to justify restarting the full search. The Finnish answer stayed sealed, and the 899-letter practice frontier remains at 29 cards.
+
+| ID | Hypothesis | Test and result | Tier 1 verdict |
+| --- | --- | --- | --- |
+| 1667-JOINT-EXACT | Hidden transports can share the crop's rows and reset without losing legal practice keys. | Eleven controls covered 75,336 literal key tuples. Both formulas matched their cube oracles and both recovered the opened English ending. | Exact for the encoded horizons on the finite controls. |
+| 1667-JOINT-POWER | Adding hidden ciphertext closes Finnish cubes at least 1.5 times as fast as stock. | Stock, J-all and J-k refuted 68, 76 and 91 of 256 leaves at 0.1510, 0.1688 and 0.2021 per awake second. The required rate was 0.2266. | Neither join passed the frozen power gate. |
+| 1667-W4-FI31-899 | The Finnish read and matched shuffle can complete the 31-card practice panel. | The main run and shuffle were skipped, leaving the original 7,941 open leaves intact. The English read and silent shuffle from earlier steps still stand. | Panel 1/2 reads. The 899-letter frontier is 29 cards. |
+
+[Report](JOINTFINISH31_20261123.md) · [Tracked row](results/jointfinish31_1667_20261123/TRACKED_ROW.json)
+
+## Step 1669 · SEALED840 · November 23, 2026 UTC
+
+At 840 supplied letters, the opened English pilot produced a candidate with 1,025 of 1,027 letters correct, but the frozen selector abstained because the candidate's score lift fell short. Both matched nulls stayed silent, and the pilot stop rule left the full shuffle and fresh sealed panel unevaluated, so the tracked number remains 899.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1669-SEALED840-CHECK | Reproduce the 1652 freeze and the known-key toy at 840 supplied letters. | PASS. All 26 direct pins and 87 prefix code pins matched, and all nine toy messages replayed. |
+| 1669-SEALED840-PILOT | Read the opened 1652 EN0 at 840 under the unchanged selector. | PILOT_STOP. Prefix verified in 715.076 s. The complete pool contained 14,768 readings. The unselected leader had 1,025 correct letters and nine exact re-encryptions. Its 3.270-bit lift fell short of 3.500. |
+| 1669-SEALED840-CONTROLS | Evaluate the matched controls and start a fresh 2+2 if the pilot passes. | 2/2 matched nulls silent. The full shuffle and sealed panel were unevaluated. Tracked number 899. |
+
+[Report](SEALED840_20261123.md) · [Pilot decision](../results/sealed840_1669_20261123/PILOT.json)
+
+## Step 1670 · CALIB840 · November 23, 2026 UTC
+
+All three opened 840-letter plants yielded readable practice text, and two gave exactly one legal reading with every letter correct. Only one plant had a five-gram margin, so calibration stopped without a floor or a sealed panel and the tracked practice threshold remains 899.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1670-CALIB840-CHECK | Replay the pinned 1652 stack at the 1669 840-letter crop. | PASS. All 26 direct pins and 87 prefix code pins matched. Nine known-key toy bodies replayed. |
+| 1670-CALIB840-LEADERS | Measure relative margins on opened FI0, EN1 and FI1. | UNCLEAR. FI0 and FI1 each had one exact reading and no margin. EN1 had 51,242 readings and a 6.293-bit margin with 1,026 correct. All three leaders passed nine exact re-encryptions. |
+| 1670-CALIB840-STOP | Check the matched controls and compute the midpoint if two plants supply comparable margins. | STOP. Highest completed control margin 4.438 bits per letter. Six new nulls completed silently. Four full shuffles and eight dependent nulls were unevaluated. The EN0 decision and fresh panel did not run. |
+
+[Report](CALIB840_20261123.md) · [Floor decision](../results/calib840_1670_20261123/FLOOR_DECISION.json)
+
+## Daily summary · November 23, 2026 UTC · Step 1671
+
+The native CP-SAT model matched all 14 small practice puzzles and reproduced all nine FI1 crops when given the planted key. The unhinted 29-card run reached its 900-second cap without a verified key or readable text, so the 31-card trials stayed closed.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1671-NATIVEPERM31-EXACT | Compare native and literal width-four key sets and replay the opened FI1 key. | PASS. 14 cases, 85,788 literal tuples, 536 matching keys and two impossible shuffles. FI1 replayed 9/9 crops. One legal wrong used row made the pinned key infeasible. |
+| 1671-NATIVEPERM31-FI29 | Verify a 29-card floor-reader key from 899 supplied letters within 900 seconds. | CAP at 899.780 s, with no verified key. Stock eager verified at 224.631 s. |
+| 1671-NATIVEPERM31-EN31 | Recover the known 31-card English ending with C1 within 1,800 seconds. | UNATTEMPTED after the FI1 cap. |
+| 1671-NATIVEPERM31-FI31 | Recover the sealed 31-card Finnish plant and test its matched shuffle within the frozen caps. | UNATTEMPTED. The Finnish answer stayed sealed. The frontier remains 29 cards at 899 letters and owner recovery-gate credit is zero. |
+
+[Report](NATIVEPERM31_20261123.md) · [Tracked row](../results/nativeperm31_1671_20261123/TRACKED_ROW.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1665
 
 The split matched an exhaustive check of 34,780 legal keys across 12 small practice puzzles.
