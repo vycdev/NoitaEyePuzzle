@@ -1,3 +1,21 @@
+## Daily summary — November 23, 2026 UTC, step 1688
+
+The two-row repair put the exact text in the pool for two of three older practice misses.
+It read all 1,027 letters of the Finnish practice puzzle with 660 supplied letters.
+It also kept all eight previously verified practice readings exact.
+One scrambled practice case produced too many readings to finish, which left its paired case unresolved too.
+The new practice panels stayed ungenerated, and the benchmark remains at 700 supplied letters.
+
+## Step 1688 · POOLREPAIR660
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1688-POOLREPAIR-DIAG | Find the minimum number of move rows that must change and check the ranked pairs on the three archived misses. | PASS for reach on two misses. Minimum changed rows 1, 2 and 2. Finnish 660 grew from 554 to 1,251 and read exactly. Finnish 700 exact text was in 31,552 pair readings. English 660 exceeded 750,000 in the larger probe. |
+| 1688-POOLREPAIR-REG | Preserve the archived exact readings and keep all controls silent with the original selector and bounded two-row repair. | STOP. Six tiny comparisons agreed on 18,664 legal pair assignments. Eight archived plants read exactly and all 20 controls produced zero accepts. One null overflowed and left its partner unresolved. |
+| 1688-POOLREPAIR-FRESH | Run a fresh opened panel and seal a fresh bilingual panel only after the regression gate passes. | Gated off. Neither opened rung nor the sealed panel was generated. The 29-card width-four practice benchmark holds at 700 supplied letters. |
+
+[Report](POOLREPAIR660_20261123.md) · [Freeze](../results/poolrepair660_1688_20261123/FREEZE.json) · [Regression](../results/poolrepair660_1688_20261123/REGRESSION.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1685
 
 The practice solver read all four sealed puzzles after being given 700 letters of each.
@@ -39,6 +57,17 @@ Fixing both complete moves left more than 200,000 choices on every opened puzzle
 | 1684 | 1 | Unit propagation on complete W4 move rows, including partner sites. | Exact one-row counts 115,993 / 141,839 / 230,633 / 910. Two-row lower bounds 200,001 / 200,001 / 283,141 / 200,001. | [Report](FULLMOVECUBE33_20261123.md) |
 | 1684 | 1 | Literal partition and physical key replay. | 3,209,388 literal assignments on 5–8 cards. Four legal keys uniquely assigned and four impossible shuffles returned none. | [Checks](../results/fullmovecube33_1684_20261123/STAGE1.json) |
 | 1684 | 1 | Two-row opened-practice speed gate, ordered without answers. | 0/3 English speed wins. Finnish capped at 89.1 s versus 44.4 s stock. Ranks recorded after the seal. No 33-card row or change to the 800-letter benchmark. | [Pilot](../results/fullmovecube33_1684_20261123/STAGE2.json) |
+
+<!-- FOLDED1688 notes/pending/step1687_IDEAS_ROWS.md 94a885e51b0c03c570e3f8657141c5f537fa980b1bc28636ece0ee2c41e5e171 -->
+# Step 1687 · Top-m move rows on 31-card W4 practice
+
+The fresh Finnish practice text read exactly from the top two moves per row, with a different legal move at unvisited slots. English had no legal key within the top 16, so the sealed Finnish test stayed closed.
+
+| Step | Tier | Test | Result | Receipt |
+| --- | --- | --- | --- | --- |
+| 1687 | 1 | Compare full and cut row domains with literal W4 enumeration. | PASS after applying supplied pins to the test oracle. 722,100 literal keys, 544 score checks and 20 domain comparisons, with zero duplicate projected keys. | [Exactness](../results/toprows31_1687_20261123/STAGE1.json) |
+| 1687 | 1 | Rank planted moves and finish the opened 899-letter English and Finnish practices with top-m domains. | Opened Finnish read 1,027/1,027 at m = 2 in 149.746 s inclusive, with nine exact re-encryptions. English UNSAT through m = 16 in 113.258 s inclusive. Original-row cover 14,522 EN and 51,937 FI. Both random controls UNSAT through 16. | [Report](TOPROWS31_20261123.md) |
+| 1687 | 1 | Apply the opened-pilot gate to the sealed 31-card Finnish plant and its matched shuffle. | Gate failed on English. Both sealed searches skipped. Prior panel 1/2 at 31 cards and 899 supplied letters. | [Tracked row](../results/toprows31_1687_20261123/TRACKED_ROW.json) |
 
 ## Daily summary — November 23, 2026 UTC, step 1683
 

@@ -1,0 +1,3484 @@
+{
+  "stage": "Stage 1 regression",
+  "status": "STOP",
+  "utc": "2026-11-23T11:35:03.937410+00:00",
+  "elapsed_awake_seconds": 2399.9272204160225,
+  "remaining_awake_seconds": 10200.072490875027,
+  "passed": false,
+  "rungs": {
+    "740": {
+      "en0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/open740-en0-pool.json",
+          "bytes": 122231,
+          "sha256": "20a8a32e7972746385992d9ffaec9d001a50285af4ce0caac3ce6afcd27ddb2f"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/open740-en0.json",
+          "bytes": 21047,
+          "sha256": "12f524a8abbf7e4c42c6f16540f7a3e9acf373332afa2889684957e165f62f2f"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/open740-en0-crop-key.json",
+          "bytes": 15607,
+          "sha256": "95e1ee0543917743f32d17a7a969b9f7e0e2d2274635ab58f47c1b8ab42f3d10"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/open740-en0-selection.json",
+          "bytes": 18148,
+          "sha256": "a274d2228bb15c3e25f342249026b5d511d3585b74732a06f35894e5de77a630"
+        },
+        "stock_pool_size": 81307,
+        "one_row_pool_size": 81307,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "repair": {
+          "run": {
+            "label": "reg-open740-en0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:20:30.743025+00:00",
+            "end_utc": "2026-11-23T11:20:41.127921+00:00",
+            "awake_seconds": 10.384900124976411,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 217776128,
+            "returncode": 0,
+            "cpu_seconds": 9.290389999999999,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-open740-en0-pair-input.json",
+            "bytes": 45360,
+            "sha256": "a28306e487d5f256203b94f3cf5b7d5585e8b1dd6598d77616e2c72991d984c8"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-open740-en0-pair.json",
+            "bytes": 422,
+            "sha256": "dfc3c9b505dd8f242da8c3288026321c53000035dfb5362453843e611d3bdd9b"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 6.637756292009726,
+          "ranked": [],
+          "witnessed_rows": [
+            16,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 81307
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 81307,
+          "fivegram_score": -2.021876360673634,
+          "margin_bits": 7.095801074596368,
+          "absolute_lift_bits": 6.327823384293629,
+          "absolute_mean_log2": -2.490817717633999
+        },
+        "references": [],
+        "guard_check": {
+          "legal_readings": 81307,
+          "fivegram_score": -2.021876360673634,
+          "margin_bits": 7.095801074596368,
+          "absolute_lift_bits": 6.327823384293629,
+          "absolute_mean_log2": -2.490817717633999,
+          "eligible": true,
+          "prethreshold_result": "absolute",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 0,
+          "failed_guards": [],
+          "eligible_lift": 6.327823384293629
+        },
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/poolrepair660_1688/keys/reg-open740-en0-selection.json",
+            "bytes": 18148,
+            "sha256": "a274d2228bb15c3e25f342249026b5d511d3585b74732a06f35894e5de77a630"
+          },
+          "reading_sha256": "cd11a10c8955f3ecd58f0c7d55861fe730afc73e578f936a2bba6c9b18e4050d"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "fi0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/open740-fi0-pool.json",
+          "bytes": 32888,
+          "sha256": "240195dc0f03b865d5660507355af7e3f3f99b5cddb66e24e7b453085080933f"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/open740-fi0.json",
+          "bytes": 21091,
+          "sha256": "07bb4861297575de6641572d79fdb900b94b0d7adefdd714a4f2a31488e1f84a"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/open740-fi0-crop-key.json",
+          "bytes": 15619,
+          "sha256": "202b8d8056aaaa69faca6bd85c55ee1ee2296adcd713d0d522a2f566cbe7a222"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/open740-fi0-selection.json",
+          "bytes": 18163,
+          "sha256": "6075afa7c64b0043dd6df74861ffaf0174355f16025c4bea1db6a0970adc413e"
+        },
+        "stock_pool_size": 1,
+        "one_row_pool_size": 1,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "repair": {
+          "run": {
+            "label": "reg-open740-fi0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:20:30.762339+00:00",
+            "end_utc": "2026-11-23T11:20:35.071665+00:00",
+            "awake_seconds": 4.309339917032048,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75481088,
+            "returncode": 0,
+            "cpu_seconds": 3.8393059999999997,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-open740-fi0-pair-input.json",
+            "bytes": 45415,
+            "sha256": "295ae6e939f17be50154bb83951c2e5b74f799d190946e3cc410d2f062896c73"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-open740-fi0-pair.json",
+            "bytes": 446,
+            "sha256": "b112b8026f3b404415a364e364ba95cc05b736e09a4fa68edebb8985f28ea90c"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.8010704999323934,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            6,
+            16,
+            22,
+            23
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 1
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 4.888252693584141,
+          "absolute_mean_log2": -2.7569752173760214
+        },
+        "references": [],
+        "guard_check": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 4.888252693584141,
+          "absolute_mean_log2": -2.7569752173760214,
+          "eligible": true,
+          "prethreshold_result": "absolute",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 0,
+          "failed_guards": [
+            "tied top score"
+          ],
+          "eligible_lift": 4.888252693584141
+        },
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/poolrepair660_1688/keys/reg-open740-fi0-selection.json",
+            "bytes": 18163,
+            "sha256": "6075afa7c64b0043dd6df74861ffaf0174355f16025c4bea1db6a0970adc413e"
+          },
+          "reading_sha256": "d3de03f3e83c9412042829aff35031931c26d42b608d7153e33b9aaee1677c91"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "en1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/open740-en1-pool.json",
+          "bytes": 122145,
+          "sha256": "cbeb06c7e42a065d62bfcbbc475cfbd263ccd5c0057c2bb5f4a2eb515416660c"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/open740-en1.json",
+          "bytes": 21041,
+          "sha256": "f27c928337efbc0d5bdfbb5bb143b37ad392b688cb5a551389bae6ccd7b7b3fd"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/open740-en1-crop-key.json",
+          "bytes": 15581,
+          "sha256": "d3a234144f5447b2a10e16abc5007ccfe30c3232547c714a045e3979bba7c006"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/open740-en1-selection.json",
+          "bytes": 18129,
+          "sha256": "375c414a7636dae4531c222119c8c713144fb5b60b75f5471fce1323c13ab8d2"
+        },
+        "stock_pool_size": 38212,
+        "one_row_pool_size": 38212,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "repair": {
+          "run": {
+            "label": "reg-open740-en1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:20:35.074517+00:00",
+            "end_utc": "2026-11-23T11:20:44.177085+00:00",
+            "awake_seconds": 9.102562666055746,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 648380416,
+            "returncode": 0,
+            "cpu_seconds": 8.092763,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-open740-en1-pair-input.json",
+            "bytes": 45334,
+            "sha256": "dc5753f0169f135c68ea5c890518bc3f41b92332ee36d32632ac50e33a1e1816"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-open740-en1-pair.json",
+            "bytes": 121004,
+            "sha256": "117bb227ddc7532503c25635dc28e658c8bdf96f8660a0272ae2bef237317383"
+          },
+          "status": "COMPLETE",
+          "elapsed_seconds": 5.352269666036591,
+          "ranked": [
+            16,
+            9
+          ],
+          "witnessed_rows": [
+            16,
+            23
+          ],
+          "pairs": [
+            {
+              "pair": [
+                16,
+                9
+              ],
+              "status": "COMPLETE",
+              "seconds": 0.04984466603491455,
+              "calls": 3,
+              "invalid_models": 1,
+              "legal_projections": 1,
+              "new_readings": 0
+            }
+          ],
+          "new_readings": 0,
+          "union_size": 38212
+        },
+        "two_row_pool_size": 38212,
+        "membership": {
+          "path": "generated/poolrepair660_1688/outputs/reg-open740-en1-pair.members",
+          "bytes": 1260996,
+          "sha256": "2b08659dd4c404cc3d1052b9796694afa60287d1b6343f60d906d7b3688c9dc5"
+        },
+        "metrics": {
+          "legal_readings": 38212,
+          "fivegram_score": -1.7098691425917698,
+          "margin_bits": 9.568134190969477,
+          "absolute_lift_bits": 6.246806235022513,
+          "absolute_mean_log2": -1.830726033606862
+        },
+        "references": [],
+        "guard_check": {
+          "legal_readings": 38212,
+          "fivegram_score": -1.7098691425917698,
+          "margin_bits": 9.568134190969477,
+          "absolute_lift_bits": 6.246806235022513,
+          "absolute_mean_log2": -1.830726033606862,
+          "eligible": true,
+          "prethreshold_result": "absolute",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 0,
+          "failed_guards": [],
+          "eligible_lift": 6.246806235022513
+        },
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/poolrepair660_1688/keys/reg-open740-en1-selection.json",
+            "bytes": 18129,
+            "sha256": "375c414a7636dae4531c222119c8c713144fb5b60b75f5471fce1323c13ab8d2"
+          },
+          "reading_sha256": "ca304fe2160773caab5f5d91f0e732c67a4e7b99e41e1393edef4c8ad6722f63"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "fi1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/open740-fi1-pool.json",
+          "bytes": 32912,
+          "sha256": "b97df084b2e72c59261ee6bd3b828339c6ae8e52f342bb4189a43f875bcad615"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/open740-fi1.json",
+          "bytes": 21068,
+          "sha256": "a0d2f22d5ae8f46256d670d2f3f400efea66c32faa617dd706f7d60fbaebaf43"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/open740-fi1-crop-key.json",
+          "bytes": 15626,
+          "sha256": "ec131125433789502f5bcd8309eaa9acb2a84b9a0c3a976f14a2bf703a19c787"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/open740-fi1-selection.json",
+          "bytes": 18176,
+          "sha256": "839a0d2c6f497a0ff9232cc19f407a487accdbf2d91694660c20e802d9302cc0"
+        },
+        "stock_pool_size": 1,
+        "one_row_pool_size": 1,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "repair": {
+          "run": {
+            "label": "reg-open740-fi1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:20:41.132379+00:00",
+            "end_utc": "2026-11-23T11:20:45.438012+00:00",
+            "awake_seconds": 4.305647458997555,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75776000,
+            "returncode": 0,
+            "cpu_seconds": 3.960952,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-open740-fi1-pair-input.json",
+            "bytes": 45403,
+            "sha256": "131923884b502c67253fa060c5ac5e41255de63b7e0ee499611c9900355c5165"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-open740-fi1-pair.json",
+            "bytes": 460,
+            "sha256": "14b0a9f0498755399ce6014fb49b4eb6f087baa99ba9556bf8308db97473700d"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.807010083924979,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 1
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 4.935727705573575,
+          "absolute_mean_log2": -2.5543692612915003
+        },
+        "references": [],
+        "guard_check": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 4.935727705573575,
+          "absolute_mean_log2": -2.5543692612915003,
+          "eligible": true,
+          "prethreshold_result": "absolute",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 0,
+          "failed_guards": [
+            "tied top score"
+          ],
+          "eligible_lift": 4.935727705573575
+        },
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/poolrepair660_1688/keys/reg-open740-fi1-selection.json",
+            "bytes": 18176,
+            "sha256": "839a0d2c6f497a0ff9232cc19f407a487accdbf2d91694660c20e802d9302cc0"
+          },
+          "reading_sha256": "9532188dbce0ce2a3151d369d60e8dee95cf9c788744b0c94e0c88f59fbafa5c"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      }
+    },
+    "700": {
+      "en0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-pool.json",
+          "bytes": 122205,
+          "sha256": "419702ffc33d1e075bf7c3bc078504b91e93851256e8ef1d1c49897e67f023a8"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0.json",
+          "bytes": 21112,
+          "sha256": "2e2b6b70f49745cb7e752efea9e9560ab43936b35c6c3993470801b977451b99"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/en0-selection.json",
+          "bytes": 18149,
+          "sha256": "157b450e56d62c2cad8989efcbf7668543ee47a96c91f39cf248d00a5ba81a82"
+        },
+        "stock_pool_size": 8417,
+        "one_row_pool_size": 8417,
+        "one_decision": {
+          "reason": "1648",
+          "accepted": true
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:33:36.669838+00:00",
+            "end_utc": "2026-11-23T11:34:22.699435+00:00",
+            "awake_seconds": 46.02946116705425,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 578322432,
+            "returncode": 0,
+            "cpu_seconds": 42.20469,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en0-pair-input.json",
+            "bytes": 45441,
+            "sha256": "041c3da3011342b3eb5bc64a947c311f5e42af6e5fb2947cb96df9a8f714bbc7"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en0-pair.json",
+            "bytes": 121099,
+            "sha256": "6a6f5aa1e5f3bef6f7e063ab5f177b393a00700f93e22c7fd420917fe5ae0505"
+          },
+          "status": "COMPLETE",
+          "elapsed_seconds": 42.36620483407751,
+          "ranked": [
+            9,
+            25
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "pairs": [
+            {
+              "pair": [
+                9,
+                25
+              ],
+              "status": "COMPLETE",
+              "seconds": 39.85735887498595,
+              "calls": 47125,
+              "invalid_models": 38696,
+              "legal_projections": 8428,
+              "new_readings": 0
+            }
+          ],
+          "new_readings": 0,
+          "union_size": 8417
+        },
+        "two_row_pool_size": 8417,
+        "membership": {
+          "path": "generated/poolrepair660_1688/outputs/reg-en0-pair.members",
+          "bytes": 277761,
+          "sha256": "56ac6263b619c4dbdd370199c06b9f082851b81cc666fe5c4c434b6b13176f23"
+        },
+        "metrics": {
+          "legal_readings": 8417,
+          "fivegram_score": -2.090974680677521,
+          "margin_bits": 7.16748199360458,
+          "absolute_lift_bits": 6.618863768593618,
+          "absolute_mean_log2": -2.0440942788107628
+        },
+        "references": [
+          {
+            "candidates": 369,
+            "variable_letters": 43,
+            "scored_letters": 43,
+            "best": -9.809984400894628,
+            "median": -12.265436965788554,
+            "q95": -11.015044629880373,
+            "lift": 1.2050602289857455,
+            "lead": 0.11190276741901606,
+            "ties": 1
+          },
+          {
+            "candidates": 2577,
+            "variable_letters": 43,
+            "scored_letters": 43,
+            "best": -9.231263482482818,
+            "median": -11.906546476250021,
+            "q95": -10.559217588456393,
+            "lift": 1.3279541059735749,
+            "lead": 0.19585992214100223,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 8417,
+          "fivegram_score": -2.090974680677521,
+          "margin_bits": 7.16748199360458,
+          "absolute_lift_bits": 6.618863768593618,
+          "absolute_mean_log2": -2.0440942788107628,
+          "eligible": true,
+          "prethreshold_result": "1648",
+          "stock_result": "above matched nulls and own pool",
+          "informative_references": 2,
+          "failed_guards": [],
+          "eligible_lift": 6.618863768593618
+        },
+        "decision": {
+          "reason": "1648",
+          "selection": {
+            "path": "generated/poolrepair660_1688/keys/reg-en0-selection.json",
+            "bytes": 18149,
+            "sha256": "157b450e56d62c2cad8989efcbf7668543ee47a96c91f39cf248d00a5ba81a82"
+          },
+          "reading_sha256": "2c0df0fa2c252ef289c42522567bf0b3d897f92511a6e6abea02b42c369b3d42"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "fi0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-pool.json",
+          "bytes": 32904,
+          "sha256": "776e42bfaeaa501dd3c6d6a7ee3aa642fb18f1a551573be80cfb074812c716f9"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0.json",
+          "bytes": 21158,
+          "sha256": "d4520fd4955ab878a40cfd9353e4ca6751ee793e887df12180e885c268697e59"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/fi0-selection.json",
+          "bytes": 18189,
+          "sha256": "d81e08eada02d98555e63b408d0f37805d4bf6cd773d6da9eda2fa2f2dcbbc8d"
+        },
+        "stock_pool_size": 1,
+        "one_row_pool_size": 1,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:33:36.687899+00:00",
+            "end_utc": "2026-11-23T11:33:40.996929+00:00",
+            "awake_seconds": 4.3090509589528665,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75595776,
+            "returncode": 0,
+            "cpu_seconds": 3.7886040000000003,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi0-pair-input.json",
+            "bytes": 45503,
+            "sha256": "6f9e1b4639c34267c58c89ebdf2d0be7b2b0c088b2f612d730d872e76e35e19d"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi0-pair.json",
+            "bytes": 461,
+            "sha256": "42edb5f174a5ad153b0c5e3df4d3d0b91a17e793d19ea7a4771a3991b2cd143b"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.7180043749976903,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 1
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 4.5714003205319,
+          "absolute_mean_log2": -3.3060846451226626
+        },
+        "references": [
+          {
+            "candidates": 9700,
+            "variable_letters": 30,
+            "scored_letters": 30,
+            "best": -9.193944995416473,
+            "median": -13.44515739952833,
+            "q95": -11.638511084251377,
+            "lift": 2.444566088834904,
+            "lead": 0.10637778828992417,
+            "ties": 1
+          },
+          {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 4.5714003205319,
+          "absolute_mean_log2": -3.3060846451226626,
+          "eligible": true,
+          "prethreshold_result": "absolute",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "tied top score"
+          ],
+          "eligible_lift": 4.5714003205319
+        },
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/poolrepair660_1688/keys/reg-fi0-selection.json",
+            "bytes": 18189,
+            "sha256": "d81e08eada02d98555e63b408d0f37805d4bf6cd773d6da9eda2fa2f2dcbbc8d"
+          },
+          "reading_sha256": "92070290c74351116b60ebe2170dcc10ef54f51927d16c2df54c59542f1ad7f2"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "en1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-pool.json",
+          "bytes": 32829,
+          "sha256": "dd3dc687e3b3854005612d562e44e3e3b48cc7a22ca09553edc941b923dbb3b2"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1.json",
+          "bytes": 21124,
+          "sha256": "1a83642e6b3e3cb708c6fbdfe1f1b12550f8aeafa30f27900e666e997a682b11"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/en1-selection.json",
+          "bytes": 18131,
+          "sha256": "4f9d55121b306343d8e0e28e7e831e15c78d4d039132639af80a6f03eb41b158"
+        },
+        "stock_pool_size": 1,
+        "one_row_pool_size": 1,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:33:41.000403+00:00",
+            "end_utc": "2026-11-23T11:33:45.562316+00:00",
+            "awake_seconds": 4.561950708040968,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75612160,
+            "returncode": 0,
+            "cpu_seconds": 4.074903,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-pair-input.json",
+            "bytes": 45426,
+            "sha256": "68d55365da1b8d14879467dc5dd0c1582f863a060d78742dfd1c68c099d0ee58"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-pair.json",
+            "bytes": 422,
+            "sha256": "d101f105ffc06884dac59653146bad04bf0564bde08a887ae4e2c67ed1bf3d1c"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.9848457910120487,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 1
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 5.359795389329654,
+          "absolute_mean_log2": -3.3655631548243674
+        },
+        "references": [
+          {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          },
+          {
+            "candidates": 10928,
+            "variable_letters": 36,
+            "scored_letters": 36,
+            "best": -8.315755687018411,
+            "median": -11.717413356651887,
+            "q95": -10.361152941774403,
+            "lift": 2.0453972547559918,
+            "lead": 0.021719452437801934,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 5.359795389329654,
+          "absolute_mean_log2": -3.3655631548243674,
+          "eligible": true,
+          "prethreshold_result": "absolute",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "tied top score"
+          ],
+          "eligible_lift": 5.359795389329654
+        },
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/poolrepair660_1688/keys/reg-en1-selection.json",
+            "bytes": 18131,
+            "sha256": "4f9d55121b306343d8e0e28e7e831e15c78d4d039132639af80a6f03eb41b158"
+          },
+          "reading_sha256": "787dc2b811e3137425702491b28e6bb501b7499128daac5045ab59a4218dc5ea"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "fi1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-pool.json",
+          "bytes": 32875,
+          "sha256": "a99f3ab4279049df00b888522ced308a0038c3d52573d9ae287ad1d57d787d2b"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1.json",
+          "bytes": 21179,
+          "sha256": "242dc81b7041859052377d43716b94ffd889350dc3c2259a333dbcbc794c3819"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": {
+          "path": "generated/smoothladder29_1685/keys/fi1-selection.json",
+          "bytes": 18155,
+          "sha256": "e9307dfee99e40d671ee38a16eb38486a770bd63c477cead8d9b419f2cc1bdf7"
+        },
+        "stock_pool_size": 1,
+        "one_row_pool_size": 1,
+        "one_decision": {
+          "reason": "absolute",
+          "accepted": true
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:33:45.566229+00:00",
+            "end_utc": "2026-11-23T11:33:49.875498+00:00",
+            "awake_seconds": 4.30929925001692,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75382784,
+            "returncode": 0,
+            "cpu_seconds": 3.873117,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi1-pair-input.json",
+            "bytes": 45493,
+            "sha256": "6971d600326bde02f5a3dd76187d5a64afdfc8df36efb9a2e286f0e2e401083f"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi1-pair.json",
+            "bytes": 460,
+            "sha256": "8c37869013c57fd3c35f098eafa303f58c18630259c981dd06cdc900fbc0ef43"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.765438708011061,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 1
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 3.9715712166823374,
+          "absolute_mean_log2": -3.4641072997620825
+        },
+        "references": [
+          {
+            "candidates": 710,
+            "variable_letters": 32,
+            "scored_letters": 32,
+            "best": -10.540244095571863,
+            "median": -13.334680057751818,
+            "q95": -11.462650068337966,
+            "lift": 0.9224059727661036,
+            "lead": 0.04713821083453418,
+            "ties": 1
+          },
+          {
+            "candidates": 35687,
+            "variable_letters": 30,
+            "scored_letters": 30,
+            "best": -8.696471683001144,
+            "median": -12.936192994111545,
+            "q95": -11.328952649094292,
+            "lift": 2.632480966093148,
+            "lead": 0.05116009233603158,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 1,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": 3.9715712166823374,
+          "absolute_mean_log2": -3.4641072997620825,
+          "eligible": true,
+          "prethreshold_result": "absolute",
+          "stock_result": "insufficient variation",
+          "informative_references": 2,
+          "failed_guards": [
+            "tied top score"
+          ],
+          "eligible_lift": 3.9715712166823374
+        },
+        "decision": {
+          "reason": "absolute",
+          "selection": {
+            "path": "generated/poolrepair660_1688/keys/reg-fi1-selection.json",
+            "bytes": 18155,
+            "sha256": "e9307dfee99e40d671ee38a16eb38486a770bd63c477cead8d9b419f2cc1bdf7"
+          },
+          "reading_sha256": "9dfa54ee6e553df46cbab4ce587742b8d24b1eba3fa18688a01f1721dea615fd"
+        },
+        "exact": true,
+        "correct": 1027,
+        "full_replays": 9
+      },
+      "en0-shuffle": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-shuffle-pool.json",
+          "bytes": 2893,
+          "sha256": "490e85665b6f282ae498e52891f1e3d98871621fc89f4813165ee84351951c1a"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0-shuffle.json",
+          "bytes": 21112,
+          "sha256": "44b4facf06a939f3ba10d64b170178334dddb7a0d6e677a1a3d5be71f62e1a6f"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-shuffle-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "backbone": {
+          "run": {
+            "label": "reg-en0-shuffle-backbone",
+            "mode": "backbone",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:20:45.673121+00:00",
+            "end_utc": "2026-11-23T11:33:32.096904+00:00",
+            "awake_seconds": 766.4211633340456,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1590,
+            "effective_cap_seconds": 1590.0,
+            "peak_rss_bytes": 3044425728,
+            "returncode": 0,
+            "cpu_seconds": 701.495578,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en0-shuffle-backbone-input.json",
+            "bytes": 26928,
+            "sha256": "b6797257c7d629d12509964b7fe6f1bd7ef5d5683ab00fd1955ff13860101d2d"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en0-shuffle-backbone.json",
+            "bytes": 4390,
+            "sha256": "3dcb7b87fa15923056e59d3108b9ee25fbec1dbe454079a393ad2cb0cc4b2b1f"
+          }
+        },
+        "one_fallback": {
+          "run": {
+            "label": "reg-en0-shuffle-one",
+            "mode": "one",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:33:32.105957+00:00",
+            "end_utc": "2026-11-23T11:33:36.657580+00:00",
+            "awake_seconds": 4.551651749992743,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1800,
+            "effective_cap_seconds": 1800.0,
+            "peak_rss_bytes": 538722304,
+            "returncode": 0,
+            "cpu_seconds": 4.22645,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en0-shuffle-one-input.json",
+            "bytes": 50953,
+            "sha256": "8f5c6f511a8b2c37f4483b470b40774b4aebe2a477ac2fbe22a58bca83e349ba"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en0-shuffle-one.json",
+            "bytes": 15238,
+            "sha256": "a9a1d75a8d726b2361d34cb3e9bbd1d6225e6c6d7fc2ca6fa72e5970badd7319"
+          }
+        },
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en0-shuffle-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:33:49.878361+00:00",
+            "end_utc": "2026-11-23T11:33:54.440487+00:00",
+            "awake_seconds": 4.562144165975042,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 78331904,
+            "returncode": 0,
+            "cpu_seconds": 4.216066,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en0-shuffle-pair-input.json",
+            "bytes": 46115,
+            "sha256": "ca73eb85f7c492944528cd299f10b243121ee131a893031d0f91d512b672e994"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en0-shuffle-pair.json",
+            "bytes": 1953,
+            "sha256": "8498d4315b71b24c1905ba60f9893663391c8740b2b60be9db2435c440855266"
+          },
+          "status": "COMPLETE",
+          "elapsed_seconds": 1.1043754999991506,
+          "ranked": [
+            9,
+            23
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "pairs": [
+            {
+              "pair": [
+                9,
+                23
+              ],
+              "mode": "SAT prefix domain plus complete suffix-only row sweep",
+              "calls": 1,
+              "status": "COMPLETE",
+              "new_readings": 0,
+              "seconds": 0.19541533302981406,
+              "active_domain": null,
+              "factored_unary_domain": true,
+              "active_rows_tried": 83491,
+              "suffix_catalogue": 221474,
+              "suffix_trials": 0,
+              "pair_local_readings": 0
+            }
+          ],
+          "new_readings": 0,
+          "union_size": 0
+        },
+        "two_row_pool_size": 0,
+        "membership": {
+          "path": "generated/poolrepair660_1688/outputs/reg-en0-shuffle-pair.members",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [],
+        "guard_check": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null,
+          "eligible": false,
+          "prethreshold_result": "empty pool",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 0,
+          "failed_guards": [
+            "empty pool"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi0-shuffle": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-shuffle-pool.json",
+          "bytes": 2893,
+          "sha256": "7f0b1d1342ea51500eceee1808f37b02252fe5f8c304fc4e5d1995717e8a5ee3"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0-shuffle.json",
+          "bytes": 21158,
+          "sha256": "abfdb84299f0c352258ba8933cab3cf16bea8d76269a54ec8510ce3b807e7b51"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-shuffle-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "backbone": {
+          "run": {
+            "label": "reg-fi0-shuffle-backbone",
+            "mode": "backbone",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:20:45.686570+00:00",
+            "end_utc": "2026-11-23T11:22:29.036240+00:00",
+            "awake_seconds": 103.3492538749706,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1230,
+            "effective_cap_seconds": 1230.0,
+            "peak_rss_bytes": 2699984896,
+            "returncode": 0,
+            "cpu_seconds": 91.492004,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi0-shuffle-backbone-input.json",
+            "bytes": 26959,
+            "sha256": "86a93a325bc425d60e7bb76c4795fb75bf6f9ba947bc55fe3d47643a5ceaecda"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi0-shuffle-backbone.json",
+            "bytes": 3288,
+            "sha256": "3c5f4b9a911e8469df58f1551503e097834f14521642b36651a9910da9099d90"
+          }
+        },
+        "one_fallback": {
+          "run": {
+            "label": "reg-fi0-shuffle-one",
+            "mode": "one",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:31:46.300017+00:00",
+            "end_utc": "2026-11-23T11:31:50.603265+00:00",
+            "awake_seconds": 4.303267166949809,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1800,
+            "effective_cap_seconds": 1800.0,
+            "peak_rss_bytes": 537755648,
+            "returncode": 0,
+            "cpu_seconds": 3.7052490000000002,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi0-shuffle-one-input.json",
+            "bytes": 49823,
+            "sha256": "9bbe8877aaf3bb2ca708a5d2b19ef4c2ceda2a2332a6a120163c27bd24e58ebf"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi0-shuffle-one.json",
+            "bytes": 12397,
+            "sha256": "fcb2758eb17c5b5357af406a30ce3b56239232a19792e8955ffad2bbf2505e2d"
+          }
+        },
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi0-shuffle-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:33:54.445401+00:00",
+            "end_utc": "2026-11-23T11:33:58.755187+00:00",
+            "awake_seconds": 4.309816500055604,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75677696,
+            "returncode": 0,
+            "cpu_seconds": 3.811619,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi0-shuffle-pair-input.json",
+            "bytes": 46191,
+            "sha256": "59a7312218868b2c232b4fa10938856474d75f699e0e9ddfc8e8cfbcfd3ee141"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi0-shuffle-pair.json",
+            "bytes": 461,
+            "sha256": "ee7034295bd4928711f2a4827018ca73b6118233309403b4efb348d1238f9cbc"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.7059359169797972,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 0
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [],
+        "guard_check": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null,
+          "eligible": false,
+          "prethreshold_result": "empty pool",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 0,
+          "failed_guards": [
+            "empty pool"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en1-shuffle": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-shuffle-pool.json",
+          "bytes": 2893,
+          "sha256": "269b00affd1793b858e1625d3e468ee5ddd6d5135892a172bbe668d40de14398"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1-shuffle.json",
+          "bytes": 21124,
+          "sha256": "f9b6baeb01f34b6abeb4c236354f3c0bd2060c7adcaa77139e7a6f3d9072f450"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-shuffle-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "backbone": {
+          "run": {
+            "label": "reg-en1-shuffle-backbone",
+            "mode": "backbone",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:22:29.042758+00:00",
+            "end_utc": "2026-11-23T11:30:42.558257+00:00",
+            "awake_seconds": 493.51407966704573,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1470,
+            "effective_cap_seconds": 1470.0,
+            "peak_rss_bytes": 3122085888,
+            "returncode": 0,
+            "cpu_seconds": 451.254193,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-shuffle-backbone-input.json",
+            "bytes": 26920,
+            "sha256": "45622756d028914e835e2436759fc594f42aff03c60462b479247d0fac0e9bf8"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-shuffle-backbone.json",
+            "bytes": 3952,
+            "sha256": "cd379ebfd4b92f232ed9a8134807c9cbff997c43a08dec25ef3f38d621a57ab8"
+          }
+        },
+        "one_fallback": {
+          "run": {
+            "label": "reg-en1-shuffle-one",
+            "mode": "one",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:31:54.657775+00:00",
+            "end_utc": "2026-11-23T11:31:59.983178+00:00",
+            "awake_seconds": 5.325415250030346,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1800,
+            "effective_cap_seconds": 1800.0,
+            "peak_rss_bytes": 538624000,
+            "returncode": 0,
+            "cpu_seconds": 4.600469,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-shuffle-one-input.json",
+            "bytes": 50474,
+            "sha256": "bbd96a48f24d56666ce9b296ddf37bd336c3889d51f143b7d43ca0fc11900e01"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-shuffle-one.json",
+            "bytes": 14503,
+            "sha256": "4eada2cc692cb61d6283b6752a19436ad96f40a6813682e00c07bdcb673adc2a"
+          }
+        },
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en1-shuffle-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:33:58.758174+00:00",
+            "end_utc": "2026-11-23T11:34:03.567377+00:00",
+            "awake_seconds": 4.809228374972008,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75661312,
+            "returncode": 0,
+            "cpu_seconds": 4.122853,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-shuffle-pair-input.json",
+            "bytes": 46114,
+            "sha256": "a83093b75e0a0174117d2beec8469d5cbf1ce64eadd52d0b446343fbf3f1f634"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-shuffle-pair.json",
+            "bytes": 422,
+            "sha256": "ab50d4fa00e45be70be631a0d72b39abd0ac75e5cc471fd351da1fd9e7c675b6"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.8965956660686061,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 0
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [],
+        "guard_check": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null,
+          "eligible": false,
+          "prethreshold_result": "empty pool",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 0,
+          "failed_guards": [
+            "empty pool"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi1-shuffle": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-shuffle-pool.json",
+          "bytes": 2893,
+          "sha256": "03ee0c304a30d11c2b7632cefc5af18eb66bca5e611d2476bfac23d138cb689d"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1-shuffle.json",
+          "bytes": 21179,
+          "sha256": "bc90cf84ceef0061d8b5c4518e1f437599a6528b376e1d003d35764d8d7a199c"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-shuffle-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "backbone": {
+          "run": {
+            "label": "reg-fi1-shuffle-backbone",
+            "mode": "backbone",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:30:42.565089+00:00",
+            "end_utc": "2026-11-23T11:31:46.293567+00:00",
+            "awake_seconds": 63.728249666048214,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1230,
+            "effective_cap_seconds": 1230.0,
+            "peak_rss_bytes": 2577661952,
+            "returncode": 0,
+            "cpu_seconds": 58.148347,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi1-shuffle-backbone-input.json",
+            "bytes": 26970,
+            "sha256": "a9fa17a4e7e9a8cf7773c44f3afe084e21ee108da40c48db2979cc6bb6058a7c"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi1-shuffle-backbone.json",
+            "bytes": 3289,
+            "sha256": "6ddd39fe18e78813ca62c67dd0d9207e24888bde9e50019e88abe6c0486abe10"
+          }
+        },
+        "one_fallback": {
+          "run": {
+            "label": "reg-fi1-shuffle-one",
+            "mode": "one",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:32:11.396744+00:00",
+            "end_utc": "2026-11-23T11:32:15.442625+00:00",
+            "awake_seconds": 4.04590033297427,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1800,
+            "effective_cap_seconds": 1800.0,
+            "peak_rss_bytes": 537919488,
+            "returncode": 0,
+            "cpu_seconds": 3.6683470000000002,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi1-shuffle-one-input.json",
+            "bytes": 49824,
+            "sha256": "1f68f63755443c7c6d149495bc1fdde9b8c2c752af48acb96f9aa62506f6c79a"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi1-shuffle-one.json",
+            "bytes": 12381,
+            "sha256": "4bb3c57185ea0a97d4bf072b390d57857d2148bb10128f27ec01cd0948cd34e4"
+          }
+        },
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi1-shuffle-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:03.570985+00:00",
+            "end_utc": "2026-11-23T11:34:08.124893+00:00",
+            "awake_seconds": 4.553934791940264,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75546624,
+            "returncode": 0,
+            "cpu_seconds": 3.983703,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi1-shuffle-pair-input.json",
+            "bytes": 46191,
+            "sha256": "2f51dfb9a59e314583f0cd658edf0a74d52ff43353ce2d147711767e5319223c"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi1-shuffle-pair.json",
+            "bytes": 461,
+            "sha256": "04bfc78e1f69a36be29452ddc7ea0815e9e38be005610601dab7d22c221bbcb6"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.8690096669597551,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 0
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [],
+        "guard_check": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null,
+          "eligible": false,
+          "prethreshold_result": "empty pool",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 0,
+          "failed_guards": [
+            "empty pool"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en0-null0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-null0-pool.json",
+          "bytes": 122203,
+          "sha256": "9049b0f1dde8c35e312c83862f5cc694a1a865ed606667627bc7b1b5d6652551"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0-b5-null0.json",
+          "bytes": 21112,
+          "sha256": "77fc8fc5d5dd1823185fed86bd6048b17dc772383d81f1eda92143b0fe48b9d6"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 369,
+        "one_row_pool_size": 369,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en0-null0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:08.127871+00:00",
+            "end_utc": "2026-11-23T11:34:12.692217+00:00",
+            "awake_seconds": 4.564369083032943,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 76152832,
+            "returncode": 0,
+            "cpu_seconds": 4.118782,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en0-null0-pair-input.json",
+            "bytes": 45442,
+            "sha256": "3fabe651f94093ff7a547ee60bd7be0895b741abff4145427817935860770c72"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en0-null0-pair.json",
+            "bytes": 437,
+            "sha256": "5425b862a953a63f42686564c1d6e1f51373615d85c7cb75eccefdd2dc9fa9f7"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 1.0258624999551103,
+          "ranked": [
+            9
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 369
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 369,
+          "fivegram_score": -9.809984400894628,
+          "margin_bits": 1.2050602289857455,
+          "absolute_lift_bits": 0.7620123938009247,
+          "absolute_mean_log2": -9.809984400894628
+        },
+        "references": [
+          {
+            "candidates": 2577,
+            "variable_letters": 43,
+            "scored_letters": 43,
+            "best": -9.231263482482818,
+            "median": -11.906546476250021,
+            "q95": -10.559217588456393,
+            "lift": 1.3279541059735749,
+            "lead": 0.19585992214100223,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 369,
+          "fivegram_score": -9.809984400894628,
+          "margin_bits": 1.2050602289857455,
+          "absolute_lift_bits": 0.7620123938009247,
+          "absolute_mean_log2": -9.809984400894628,
+          "eligible": false,
+          "prethreshold_result": "insufficient matched null evidence",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "top score within matched null envelope",
+            "absolute mean below floor",
+            "absolute shuffle lift below inherited 1-bit minimum"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en0-null1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-null1-pool.json",
+          "bytes": 122197,
+          "sha256": "9969b4deee41a0b82e093067628b71f824e87a219f4bb6ca53c7052062b2bb9d"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0-b5-null1.json",
+          "bytes": 21112,
+          "sha256": "5d4382a0aa19df88f51c00bf50fb1515648e696409d91b3900e5b102f7168a82"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 2577,
+        "one_row_pool_size": 2577,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en0-null1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:12.695134+00:00",
+            "end_utc": "2026-11-23T11:34:17.512336+00:00",
+            "awake_seconds": 4.8172253330703825,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 79790080,
+            "returncode": 0,
+            "cpu_seconds": 4.303048,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en0-null1-pair-input.json",
+            "bytes": 45442,
+            "sha256": "bdaa65b17da9afb8fbdcdfc6459ff2c4ef2e6910dea7f69ee5b3f64aa2f8adfc"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en0-null1-pair.json",
+            "bytes": 439,
+            "sha256": "099fd409e2ff21529afd07ac81bf840782accab0a816a32dea02fe13de4da69d"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 1.1902547500794753,
+          "ranked": [
+            9
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 2577
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 2577,
+          "fivegram_score": -9.231263482482818,
+          "margin_bits": 1.3279541059735749,
+          "absolute_lift_bits": 0.903078103984754,
+          "absolute_mean_log2": -9.231263482482818
+        },
+        "references": [
+          {
+            "candidates": 369,
+            "variable_letters": 43,
+            "scored_letters": 43,
+            "best": -9.809984400894628,
+            "median": -12.265436965788554,
+            "q95": -11.015044629880373,
+            "lift": 1.2050602289857455,
+            "lead": 0.11190276741901606,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 2577,
+          "fivegram_score": -9.231263482482818,
+          "margin_bits": 1.3279541059735749,
+          "absolute_lift_bits": 0.903078103984754,
+          "absolute_mean_log2": -9.231263482482818,
+          "eligible": false,
+          "prethreshold_result": "insufficient matched null evidence",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "top score within matched null envelope",
+            "absolute mean below floor",
+            "absolute shuffle lift below inherited 1-bit minimum"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en0-null0-repeat": {
+        "status": "REFERENCE_UNRESOLVED",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-null0-repeat-pool.json",
+          "bytes": 122210,
+          "sha256": "41751d37579a5e086c6c5871d18e83804dd7edb652e843a5b8072c23a2bf4443"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0-b5-null0-repeat.json",
+          "bytes": 21112,
+          "sha256": "b64eea6a9d37c2be13a3e33ede7d0260357eb16aa953d7ad6e6f617f1f980c54"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 8785,
+        "one_row_pool_size": 8785,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en0-null0-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:17.516504+00:00",
+            "end_utc": "2026-11-23T11:34:22.839225+00:00",
+            "awake_seconds": 5.322739833965898,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 90292224,
+            "returncode": 0,
+            "cpu_seconds": 4.743309,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en0-null0-repeat-pair-input.json",
+            "bytes": 45442,
+            "sha256": "c2480f6f78884665c5da545b7b57e8e6f83f69debba3dba522fb683fcb69f13f"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en0-null0-repeat-pair.json",
+            "bytes": 439,
+            "sha256": "85aeaa449145343f187031def04e6784fda834873eec1f762ee0092d3513bfc7"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 1.6492738750530407,
+          "ranked": [
+            9
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 8785
+        },
+        "two_row_pool_size": null,
+        "silent": false
+      },
+      "en0-null1-repeat": {
+        "status": "TWO_OVERFLOW",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en0-null1-repeat-pool.json",
+          "bytes": 122228,
+          "sha256": "2eb33f0bf80fedff7d5e64d449ced0e980d51166eb785271860e68b42928c6e2"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en0-b5-null1-repeat.json",
+          "bytes": 21112,
+          "sha256": "0c6923dec3bce400ae8ae03bc515f089bc359df19da13bef78cd0a507deb92c0"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en0-crop-key.json",
+          "bytes": 15218,
+          "sha256": "f3bb0bae41293773ae6a9a472a517743ad3d73946f9fd78554be96708c379570"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 86955,
+        "one_row_pool_size": 86955,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en0-null1-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:22.706083+00:00",
+            "end_utc": "2026-11-23T11:34:38.638749+00:00",
+            "awake_seconds": 15.932632124982774,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 512933888,
+            "returncode": 0,
+            "cpu_seconds": 14.443351,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en0-null1-repeat-pair-input.json",
+            "bytes": 45442,
+            "sha256": "211e5095c64f5b455fed3cbc54464c50aba2a480864a25acde00e02694d9044a"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en0-null1-repeat-pair.json",
+            "bytes": 879,
+            "sha256": "286811d26502fe52a90f8cfb57a1f7e5b515897544a460f16996820ffaf7e2ca"
+          },
+          "status": "OVERFLOW",
+          "elapsed_seconds": 12.247819915995933,
+          "ranked": [
+            9,
+            16
+          ],
+          "witnessed_rows": [
+            9,
+            16,
+            23
+          ],
+          "pairs": [
+            {
+              "pair": [
+                9,
+                16
+              ],
+              "mode": "SAT prefix domain plus complete suffix-only row sweep",
+              "calls": 1,
+              "status": "OVERFLOW",
+              "new_readings": 0,
+              "seconds": 4.713459667051211,
+              "active_domain": null,
+              "factored_unary_domain": true,
+              "active_rows_tried": 8,
+              "suffix_catalogue": 221474,
+              "suffix_trials": 1173363,
+              "pair_local_readings": 200001
+            }
+          ],
+          "new_readings": 0,
+          "union_size": 86955
+        },
+        "two_row_pool_size": null,
+        "silent": false
+      },
+      "fi0-null0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-null0-pool.json",
+          "bytes": 122372,
+          "sha256": "b4d5482ee70362fa860686d6a4851dd50e1a549d4afe232e506854942ced6d60"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0-b1-null0.json",
+          "bytes": 21158,
+          "sha256": "bcd676aa677325b66bf323adcc8b22c6a99674ce75d70f7ad5392105047201c1"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 9700,
+        "one_row_pool_size": 9700,
+        "one_decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi0-null0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:22.842537+00:00",
+            "end_utc": "2026-11-23T11:34:27.661248+00:00",
+            "awake_seconds": 4.818724750075489,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 91815936,
+            "returncode": 0,
+            "cpu_seconds": 4.363631,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi0-null0-pair-input.json",
+            "bytes": 45504,
+            "sha256": "7b0a05d73603593cfb7950e8b09ca3ca61f286e8efe4f620ed0b65dc624823fb"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi0-null0-pair.json",
+            "bytes": 467,
+            "sha256": "9805061a715677de258146e2cd85fc01179735537229d4d787b87aa9d82f9d0e"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 1.3084752920549363,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 9700
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 9700,
+          "fivegram_score": -9.193944995416473,
+          "margin_bits": 2.444566088834904,
+          "absolute_lift_bits": -0.7775558563923628,
+          "absolute_mean_log2": -10.290358063046225
+        },
+        "references": [
+          {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 9700,
+          "fivegram_score": -9.193944995416473,
+          "margin_bits": 2.444566088834904,
+          "absolute_lift_bits": -0.7775558563923628,
+          "absolute_mean_log2": -10.290358063046225,
+          "eligible": false,
+          "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 0,
+          "failed_guards": [
+            "absolute mean below floor",
+            "absolute shuffle lift below inherited 1-bit minimum"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi0-null1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-null1-pool.json",
+          "bytes": 2854,
+          "sha256": "1d807bbb51e45da891e345f37395149e1d55bed9dddc703e012ebbba9aed47a6"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0-b1-null1.json",
+          "bytes": 21158,
+          "sha256": "af978e0eb5a37bf796499ccadcb37ce60d49240cf1847a48c2ec1d28985f9723"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "backbone": {
+          "run": {
+            "label": "reg-fi0-shuffle-backbone",
+            "mode": "backbone",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:20:45.686570+00:00",
+            "end_utc": "2026-11-23T11:22:29.036240+00:00",
+            "awake_seconds": 103.3492538749706,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1230,
+            "effective_cap_seconds": 1230.0,
+            "peak_rss_bytes": 2699984896,
+            "returncode": 0,
+            "cpu_seconds": 91.492004,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi0-shuffle-backbone-input.json",
+            "bytes": 26959,
+            "sha256": "86a93a325bc425d60e7bb76c4795fb75bf6f9ba947bc55fe3d47643a5ceaecda"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi0-shuffle-backbone.json",
+            "bytes": 3288,
+            "sha256": "3c5f4b9a911e8469df58f1551503e097834f14521642b36651a9910da9099d90"
+          }
+        },
+        "one_fallback": {
+          "run": {
+            "label": "reg-fi0-null1-one",
+            "mode": "one",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:31:50.606422+00:00",
+            "end_utc": "2026-11-23T11:31:54.654434+00:00",
+            "awake_seconds": 4.0480458330130205,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1800,
+            "effective_cap_seconds": 1800.0,
+            "peak_rss_bytes": 537804800,
+            "returncode": 0,
+            "cpu_seconds": 3.619028,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi0-null1-one-input.json",
+            "bytes": 49136,
+            "sha256": "492ffe94ab7f50066f0756ae31d8bf4f1280091e585c3375a64b28b60fe2d95e"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi0-null1-one.json",
+            "bytes": 11703,
+            "sha256": "0183981ce20e74cf0f6f6efe1a6fa103e503cd6fb5a11ec2c4f962efb04a6ae6"
+          }
+        },
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi0-null1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:27.664223+00:00",
+            "end_utc": "2026-11-23T11:34:31.972056+00:00",
+            "awake_seconds": 4.307865417096764,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75497472,
+            "returncode": 0,
+            "cpu_seconds": 3.817218,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi0-null1-pair-input.json",
+            "bytes": 45504,
+            "sha256": "f93937b001c492cfda2a8e0af2b881cfd7dd7ff05bc7a12a6073a04e6f926c74"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi0-null1-pair.json",
+            "bytes": 461,
+            "sha256": "a319af1bf9922d3713a34a09713484f9430b4b2bc0e0ff523184999ab3606f61"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.7026608749292791,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 0
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [
+          {
+            "candidates": 9700,
+            "variable_letters": 30,
+            "scored_letters": 30,
+            "best": -9.193944995416473,
+            "median": -13.44515739952833,
+            "q95": -11.638511084251377,
+            "lift": 2.444566088834904,
+            "lead": 0.10637778828992417,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null,
+          "eligible": false,
+          "prethreshold_result": "empty pool",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "empty pool"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi0-null0-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-null0-repeat-pool.json",
+          "bytes": 122385,
+          "sha256": "a72bfe169ad9ee5bd687510138963b39586fd47912a79857ceab08f93fb09e0f"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0-b1-null0-repeat.json",
+          "bytes": 21158,
+          "sha256": "4cebaf360a8ad51e24f45aeb31bda84d5cc271119e77c8767b45beb7d703ed0f"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 5211,
+        "one_row_pool_size": 5211,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi0-null0-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:31.975821+00:00",
+            "end_utc": "2026-11-23T11:34:36.530683+00:00",
+            "awake_seconds": 4.55487783299759,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 83902464,
+            "returncode": 0,
+            "cpu_seconds": 4.0650569999999995,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi0-null0-repeat-pair-input.json",
+            "bytes": 45504,
+            "sha256": "c44a100e1701b679be748b633c06d7f677e36e4aa410c11ef4c2946690f43219"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi0-null0-repeat-pair.json",
+            "bytes": 466,
+            "sha256": "cc59c64f1bb9f38ecf33b57f29e5afad6f71e2a672b1b773534a2e451418727a"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 1.014655166072771,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 5211
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 5211,
+          "fivegram_score": -8.992310373982484,
+          "margin_bits": 2.5118748110060487,
+          "absolute_lift_bits": 0.5464155888160747,
+          "absolute_mean_log2": -9.717261365039631
+        },
+        "references": [
+          {
+            "candidates": 19442,
+            "variable_letters": 28,
+            "scored_letters": 28,
+            "best": -8.363097110598856,
+            "median": -12.944433994217025,
+            "q95": -11.096817963131153,
+            "lift": 2.733720852532297,
+            "lead": 0.22331464574459048,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 5211,
+          "fivegram_score": -8.992310373982484,
+          "margin_bits": 2.5118748110060487,
+          "absolute_lift_bits": 0.5464155888160747,
+          "absolute_mean_log2": -9.717261365039631,
+          "eligible": false,
+          "prethreshold_result": "insufficient matched null evidence",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "top score within matched null envelope",
+            "absolute mean below floor",
+            "absolute shuffle lift below inherited 1-bit minimum"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi0-null1-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi0-null1-repeat-pool.json",
+          "bytes": 122405,
+          "sha256": "50d15b238caf08ced74a096c8768621a538dfd4ce04b603c5267f52e1e98a36b"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi0-b1-null1-repeat.json",
+          "bytes": 21158,
+          "sha256": "ad047fd865464f712497834c4b23921401ca4a963838c403bc86b98a470bf451"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi0-crop-key.json",
+          "bytes": 15248,
+          "sha256": "df4bcb4fd05bc8c5b01ddc174647b0c39b78205ea33e617143b883c2b17b5385"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 19442,
+        "one_row_pool_size": 19442,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi0-null1-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:36.534655+00:00",
+            "end_utc": "2026-11-23T11:34:42.111025+00:00",
+            "awake_seconds": 5.576396165997721,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 109264896,
+            "returncode": 0,
+            "cpu_seconds": 4.935648,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi0-null1-repeat-pair-input.json",
+            "bytes": 45504,
+            "sha256": "4077dbe0b3b6989e61c195c3f7b9baf0ce5e0da909283783ddd09285db9416a6"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi0-null1-repeat-pair.json",
+            "bytes": 469,
+            "sha256": "51abcb7ff5c08fdd66e9bb4d2ba1a1463516a258d7bacf7508dc912cc8dada50"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 1.9173186250263825,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 19442
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 19442,
+          "fivegram_score": -8.363097110598856,
+          "margin_bits": 2.733720852532297,
+          "absolute_lift_bits": 0.6949333079024775,
+          "absolute_mean_log2": -9.87395528559783
+        },
+        "references": [
+          {
+            "candidates": 5211,
+            "variable_letters": 28,
+            "scored_letters": 28,
+            "best": -8.992310373982484,
+            "median": -13.298558356428723,
+            "q95": -11.504185184988533,
+            "lift": 2.5118748110060487,
+            "lead": 0.32612408220151856,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 19442,
+          "fivegram_score": -8.363097110598856,
+          "margin_bits": 2.733720852532297,
+          "absolute_lift_bits": 0.6949333079024775,
+          "absolute_mean_log2": -9.87395528559783,
+          "eligible": false,
+          "prethreshold_result": "insufficient matched null evidence",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "top score within matched null envelope",
+            "absolute mean below floor",
+            "absolute shuffle lift below inherited 1-bit minimum"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en1-null0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-null0-pool.json",
+          "bytes": 2854,
+          "sha256": "6d0e94fbddeba6948d8fb3d97a85d8525721b641ecacff714e40bbeec937fe9f"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1-b3-null0.json",
+          "bytes": 21124,
+          "sha256": "7e476f8745593f73dcdda1d47d2b2345e2e72c77f5db670cea6c9320ea2f8ac7"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "backbone": {
+          "run": {
+            "label": "reg-en1-shuffle-backbone",
+            "mode": "backbone",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:22:29.042758+00:00",
+            "end_utc": "2026-11-23T11:30:42.558257+00:00",
+            "awake_seconds": 493.51407966704573,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1470,
+            "effective_cap_seconds": 1470.0,
+            "peak_rss_bytes": 3122085888,
+            "returncode": 0,
+            "cpu_seconds": 451.254193,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-shuffle-backbone-input.json",
+            "bytes": 26920,
+            "sha256": "45622756d028914e835e2436759fc594f42aff03c60462b479247d0fac0e9bf8"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-shuffle-backbone.json",
+            "bytes": 3952,
+            "sha256": "cd379ebfd4b92f232ed9a8134807c9cbff997c43a08dec25ef3f38d621a57ab8"
+          }
+        },
+        "one_fallback": {
+          "run": {
+            "label": "reg-en1-null0-one",
+            "mode": "one",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:31:59.987008+00:00",
+            "end_utc": "2026-11-23T11:32:05.809838+00:00",
+            "awake_seconds": 5.822858708095737,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1800,
+            "effective_cap_seconds": 1800.0,
+            "peak_rss_bytes": 538574848,
+            "returncode": 0,
+            "cpu_seconds": 4.9702720000000005,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-null0-one-input.json",
+            "bytes": 49787,
+            "sha256": "980eab5732fa3301c8ffba892e4135d5772a4fb1b76bc89574f4206ba1af762a"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-null0-one.json",
+            "bytes": 14444,
+            "sha256": "7451a6d3338cc7d991b5ce7d3f308a5a81f226aa30d7cb799a620f65d74cdee2"
+          }
+        },
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en1-null0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:38.643044+00:00",
+            "end_utc": "2026-11-23T11:34:43.199518+00:00",
+            "awake_seconds": 4.556524040992372,
+            "free_disk_bytes": 168345600000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75694080,
+            "returncode": 0,
+            "cpu_seconds": 4.0952210000000004,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-null0-pair-input.json",
+            "bytes": 45427,
+            "sha256": "85b626102a7f80b66f50f15f1d5d47e9fbced82614be1977b4a6eecf59e6f78d"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-null0-pair.json",
+            "bytes": 432,
+            "sha256": "6a9a1d8520bab163081b0d839e95e22a0f6e21da5a4d8804c37bec8351ddd0da"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.9907334159361199,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 0
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [
+          {
+            "candidates": 10928,
+            "variable_letters": 36,
+            "scored_letters": 36,
+            "best": -8.315755687018411,
+            "median": -11.717413356651887,
+            "q95": -10.361152941774403,
+            "lift": 2.0453972547559918,
+            "lead": 0.021719452437801934,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null,
+          "eligible": false,
+          "prethreshold_result": "empty pool",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "empty pool"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en1-null1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-null1-pool.json",
+          "bytes": 122152,
+          "sha256": "0b681d534152e995a94ea4dd5d07fa7a0fa77f3f3306e9e8cb52378f512afa02"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1-b3-null1.json",
+          "bytes": 21124,
+          "sha256": "bce0268a36e2c170640103acea38b33ae39158e580da4940c4d79b5c9407c387"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 10928,
+        "one_row_pool_size": 10928,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en1-null1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:42.113796+00:00",
+            "end_utc": "2026-11-23T11:34:47.434168+00:00",
+            "awake_seconds": 5.320384291931987,
+            "free_disk_bytes": 168345600000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 94633984,
+            "returncode": 0,
+            "cpu_seconds": 4.786823,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-null1-pair-input.json",
+            "bytes": 45427,
+            "sha256": "19fc79c976ea3e14cd143f8623410ea8aaa22d70207de726419c5f19379f29c5"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-null1-pair.json",
+            "bytes": 439,
+            "sha256": "5531b98b1f5bfc7f11dc432e8ecdae8700d5e1eeb9721f0d061eedbbd4bba00a"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 1.758424500003457,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 10928
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 10928,
+          "fivegram_score": -8.315755687018411,
+          "margin_bits": 2.0453972547559918,
+          "absolute_lift_bits": 1.1855984293179311,
+          "absolute_mean_log2": -9.06115501103316
+        },
+        "references": [
+          {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 10928,
+          "fivegram_score": -8.315755687018411,
+          "margin_bits": 2.0453972547559918,
+          "absolute_lift_bits": 1.1855984293179311,
+          "absolute_mean_log2": -9.06115501103316,
+          "eligible": false,
+          "prethreshold_result": "insufficient matched null evidence",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 0,
+          "failed_guards": [
+            "top two candidates too close",
+            "absolute mean below floor"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en1-null0-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-null0-repeat-pool.json",
+          "bytes": 122178,
+          "sha256": "25f931e0beee02112b36c18f0d4562a846bfefd7c6984bd2c06afc34f61044db"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1-b3-null0-repeat.json",
+          "bytes": 21124,
+          "sha256": "e0bda70320f35c61fcb8290ee95d2c0d39e806f52412257ff27801cee1e187de"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 11119,
+        "one_row_pool_size": 11119,
+        "one_decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en1-null0-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:43.203252+00:00",
+            "end_utc": "2026-11-23T11:34:48.524752+00:00",
+            "awake_seconds": 5.3215173749485984,
+            "free_disk_bytes": 168345600000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 94830592,
+            "returncode": 0,
+            "cpu_seconds": 4.8116460000000005,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-null0-repeat-pair-input.json",
+            "bytes": 45427,
+            "sha256": "fc8d2cc6a5e37e5b757f33e61adeb267d94404add8d9278c5fdb6e0ec530d4e9"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-null0-repeat-pair.json",
+            "bytes": 440,
+            "sha256": "70a99ae452cefa402424b1f7408c0f757267c88dab8838d51d52f82a3a12c8bc"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 1.7544555419590324,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 11119
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 11119,
+          "fivegram_score": -8.363018133995972,
+          "margin_bits": 2.0422945858122397,
+          "absolute_lift_bits": 0.20690928456708413,
+          "absolute_mean_log2": -9.678633536860799
+        },
+        "references": [
+          {
+            "candidates": 0,
+            "variable_letters": 0,
+            "scored_letters": 0,
+            "best": null,
+            "median": null,
+            "q95": null,
+            "lift": null,
+            "lead": null,
+            "ties": 0
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 11119,
+          "fivegram_score": -8.363018133995972,
+          "margin_bits": 2.0422945858122397,
+          "absolute_lift_bits": 0.20690928456708413,
+          "absolute_mean_log2": -9.678633536860799,
+          "eligible": false,
+          "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 0,
+          "failed_guards": [
+            "absolute mean below floor",
+            "absolute shuffle lift below inherited 1-bit minimum"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "selection": null
+        },
+        "silent": true
+      },
+      "en1-null1-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/en1-null1-repeat-pool.json",
+          "bytes": 2868,
+          "sha256": "590a61d1d06ef8205bb8cbd9ee16d19ac750386488d7fe362534db14d1c8db1a"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/en1-b3-null1-repeat.json",
+          "bytes": 21124,
+          "sha256": "390b6faa2dfe0323834397bf21a94d111e623f037258db6b9ccdbddb66c19806"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/en1-crop-key.json",
+          "bytes": 15205,
+          "sha256": "f1461cff655d9e662bb0991ddff98d99ad6a1249f26ff520147a715623873044"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 0,
+        "one_row_pool_size": 0,
+        "backbone": {
+          "run": {
+            "label": "reg-en1-shuffle-backbone",
+            "mode": "backbone",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:22:29.042758+00:00",
+            "end_utc": "2026-11-23T11:30:42.558257+00:00",
+            "awake_seconds": 493.51407966704573,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1470,
+            "effective_cap_seconds": 1470.0,
+            "peak_rss_bytes": 3122085888,
+            "returncode": 0,
+            "cpu_seconds": 451.254193,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-shuffle-backbone-input.json",
+            "bytes": 26920,
+            "sha256": "45622756d028914e835e2436759fc594f42aff03c60462b479247d0fac0e9bf8"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-shuffle-backbone.json",
+            "bytes": 3952,
+            "sha256": "cd379ebfd4b92f232ed9a8134807c9cbff997c43a08dec25ef3f38d621a57ab8"
+          }
+        },
+        "one_fallback": {
+          "run": {
+            "label": "reg-en1-null1-repeat-one",
+            "mode": "one",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:32:05.813419+00:00",
+            "end_utc": "2026-11-23T11:32:11.390380+00:00",
+            "awake_seconds": 5.576972833019681,
+            "free_disk_bytes": 168755200000,
+            "cap_seconds": 1800,
+            "effective_cap_seconds": 1800.0,
+            "peak_rss_bytes": 538656768,
+            "returncode": 0,
+            "cpu_seconds": 4.942086,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-null1-repeat-one-input.json",
+            "bytes": 49787,
+            "sha256": "3ab7bed8c3113eacfb913d30de59083253f179dc403bccbd48898cf8983eb82c"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-null1-repeat-one.json",
+            "bytes": 14445,
+            "sha256": "66e5aedf07feda79d98addf5dff49be1f5e4cd9edb75a73f151607450cfbc481"
+          }
+        },
+        "one_decision": {
+          "reason": "empty pool",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-en1-null1-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:47.437542+00:00",
+            "end_utc": "2026-11-23T11:34:51.993613+00:00",
+            "awake_seconds": 4.556095666019246,
+            "free_disk_bytes": 168345600000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 75661312,
+            "returncode": 0,
+            "cpu_seconds": 4.092205,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-en1-null1-repeat-pair-input.json",
+            "bytes": 45427,
+            "sha256": "30ea6518d4ac92e64253d676ac5fd92a12c44e3a638f1c553d3a7decb5df7840"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-en1-null1-repeat-pair.json",
+            "bytes": 432,
+            "sha256": "47b61aa9e26c323090bb87c483162bdcd6c638515ab1892fa311d19c84c82fdd"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.9977952919434756,
+          "ranked": [],
+          "witnessed_rows": [
+            9,
+            16,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 0
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null
+        },
+        "references": [
+          {
+            "candidates": 11119,
+            "variable_letters": 34,
+            "scored_letters": 34,
+            "best": -8.363018133995972,
+            "median": -11.685195507469736,
+            "q95": -10.405312719808212,
+            "lift": 2.0422945858122397,
+            "lead": 0.32883038771387163,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 0,
+          "fivegram_score": null,
+          "margin_bits": null,
+          "absolute_lift_bits": null,
+          "absolute_mean_log2": null,
+          "eligible": false,
+          "prethreshold_result": "empty pool",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "empty pool"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "empty pool",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi1-null0": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-null0-pool.json",
+          "bytes": 122238,
+          "sha256": "e28f69326b02a48520c15102a57278727489aac1c28a27bbc93abdae864865b1"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1-b2-null0.json",
+          "bytes": 21179,
+          "sha256": "c4ddaf682b91def8995a74db3453be2f4850ec789654e67dfea1a71dd7bbf825"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 710,
+        "one_row_pool_size": 710,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi1-null0-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:48.527595+00:00",
+            "end_utc": "2026-11-23T11:34:52.834755+00:00",
+            "awake_seconds": 4.307175958994776,
+            "free_disk_bytes": 168345600000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 76791808,
+            "returncode": 0,
+            "cpu_seconds": 3.9097210000000002,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi1-null0-pair-input.json",
+            "bytes": 45494,
+            "sha256": "ff44bcc004f44519a5614e9b8dd459681c16721522940107011600a95c554ce0"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi1-null0-pair.json",
+            "bytes": 465,
+            "sha256": "1b13d308d4d74287583f2db96072253dce431047cb26d86757585cc31275b875"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 0.7940687079681084,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 710
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 710,
+          "fivegram_score": -10.540244095571863,
+          "margin_bits": 0.9224059727661036,
+          "absolute_lift_bits": -0.5875277468380524,
+          "absolute_mean_log2": -11.668860834170468
+        },
+        "references": [
+          {
+            "candidates": 35687,
+            "variable_letters": 30,
+            "scored_letters": 30,
+            "best": -8.696471683001144,
+            "median": -12.936192994111545,
+            "q95": -11.328952649094292,
+            "lift": 2.632480966093148,
+            "lead": 0.05116009233603158,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 710,
+          "fivegram_score": -10.540244095571863,
+          "margin_bits": 0.9224059727661036,
+          "absolute_lift_bits": -0.5875277468380524,
+          "absolute_mean_log2": -11.668860834170468,
+          "eligible": false,
+          "prethreshold_result": "insufficient matched null evidence",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "top score within matched null envelope",
+            "absolute mean below floor",
+            "absolute shuffle lift below inherited 1-bit minimum"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi1-null1": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-null1-pool.json",
+          "bytes": 122276,
+          "sha256": "de9fda47a1dcdfa21f63b87c0747bc2ea937551e6bebbb65b3dd2c49b60ef1ea"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1-b2-null1.json",
+          "bytes": 21179,
+          "sha256": "347d4636a8aa74e47473c87e88069f68be2993c574a8950ada0490339f3696c1"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 35687,
+        "one_row_pool_size": 35687,
+        "one_decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi1-null1-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:51.997079+00:00",
+            "end_utc": "2026-11-23T11:34:58.575760+00:00",
+            "awake_seconds": 6.578690415946767,
+            "free_disk_bytes": 168345600000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 137969664,
+            "returncode": 0,
+            "cpu_seconds": 5.960533,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi1-null1-pair-input.json",
+            "bytes": 45494,
+            "sha256": "82b7f2d33e702664ba6b067d9844c07245ab9b1750754d8f44f93e2a5178c76d"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi1-null1-pair.json",
+            "bytes": 459,
+            "sha256": "140c7a90fef68a441a49ca3b6cc86c2646a134175454622d83233ea0eab305a9"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 3.0158071670448408,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 35687
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 35687,
+          "fivegram_score": -8.696471683001144,
+          "margin_bits": 2.632480966093148,
+          "absolute_lift_bits": 0.2490250373380949,
+          "absolute_mean_log2": -10.333406251943428
+        },
+        "references": [
+          {
+            "candidates": 710,
+            "variable_letters": 32,
+            "scored_letters": 32,
+            "best": -10.540244095571863,
+            "median": -13.334680057751818,
+            "q95": -11.462650068337966,
+            "lift": 0.9224059727661036,
+            "lead": 0.04713821083453418,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 35687,
+          "fivegram_score": -8.696471683001144,
+          "margin_bits": 2.632480966093148,
+          "absolute_lift_bits": 0.2490250373380949,
+          "absolute_mean_log2": -10.333406251943428,
+          "eligible": false,
+          "prethreshold_result": "suffix score below the absolute or matched-shuffle floor",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "absolute mean below floor",
+            "absolute shuffle lift below inherited 1-bit minimum"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "suffix score below the absolute or matched-shuffle floor",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi1-null0-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-null0-repeat-pool.json",
+          "bytes": 122269,
+          "sha256": "ebbf539d19189e7d4ade18b810d917815e3769ef9d946185d060e4442689c75a"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1-b2-null0-repeat.json",
+          "bytes": 21179,
+          "sha256": "5db30924084722a59d3bf7d941128b6f9f7fca19493f542c6c65d81be31b61f1"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 5255,
+        "one_row_pool_size": 5255,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi1-null0-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:52.837967+00:00",
+            "end_utc": "2026-11-23T11:34:57.402423+00:00",
+            "awake_seconds": 4.564500999986194,
+            "free_disk_bytes": 168345600000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 84066304,
+            "returncode": 0,
+            "cpu_seconds": 4.137322999999999,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi1-null0-repeat-pair-input.json",
+            "bytes": 45494,
+            "sha256": "9d87468fc6d26197fad29d5c24771eab24c385260ce8e1d8f6b4c720c5e26ff0"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi1-null0-repeat-pair.json",
+            "bytes": 466,
+            "sha256": "1a4c51a17e25ac29383d8053864280db43f2b827fa319ba99d7cf2858e664032"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 1.094887875020504,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 5255
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 5255,
+          "fivegram_score": -9.174659050581377,
+          "margin_bits": 2.21078797069384,
+          "absolute_lift_bits": -0.6843632531766648,
+          "absolute_mean_log2": -10.597423676528331
+        },
+        "references": [
+          {
+            "candidates": 35482,
+            "variable_letters": 28,
+            "scored_letters": 28,
+            "best": -9.376672762416177,
+            "median": -13.398768233489562,
+            "q95": -11.67404336933918,
+            "lift": 2.2973706069230033,
+            "lead": 0.05186241993304641,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 5255,
+          "fivegram_score": -9.174659050581377,
+          "margin_bits": 2.21078797069384,
+          "absolute_lift_bits": -0.6843632531766648,
+          "absolute_mean_log2": -10.597423676528331,
+          "eligible": false,
+          "prethreshold_result": "insufficient matched null evidence",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "top score within matched null envelope",
+            "absolute mean below floor",
+            "absolute shuffle lift below inherited 1-bit minimum"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      },
+      "fi1-null1-repeat": {
+        "status": "COMPLETE",
+        "raw": {
+          "path": "generated/smoothladder29_1685/outputs/fi1-null1-repeat-pool.json",
+          "bytes": 122279,
+          "sha256": "17fcf84444803ce370bd6fd72ef299b1711a9415a88dcb5d27b2aa4e00f60331"
+        },
+        "packet": {
+          "path": "generated/smoothladder29_1685/packets/fi1-b2-null1-repeat.json",
+          "bytes": 21179,
+          "sha256": "650a3b359e9d9326f5d934c6bf025ba9d1354bfe4f3d37b40b0bb740fbec6761"
+        },
+        "archived_crop_key": {
+          "path": "generated/smoothladder29_1685/keys/fi1-crop-key.json",
+          "bytes": 15227,
+          "sha256": "ca9e6152914facb7ec999aff5ed4acc84b3b8271742dd43494d188b277974d47"
+        },
+        "archived_selection": null,
+        "stock_pool_size": 35482,
+        "one_row_pool_size": 35482,
+        "one_decision": {
+          "reason": "insufficient matched null evidence",
+          "accepted": false
+        },
+        "repair": {
+          "run": {
+            "label": "reg-fi1-null1-repeat-pair",
+            "mode": "pair",
+            "status": "EXIT",
+            "start_utc": "2026-11-23T11:34:57.406207+00:00",
+            "end_utc": "2026-11-23T11:35:03.723501+00:00",
+            "awake_seconds": 6.317305542062968,
+            "free_disk_bytes": 168345600000,
+            "cap_seconds": 900,
+            "effective_cap_seconds": 900.0,
+            "peak_rss_bytes": 137625600,
+            "returncode": 0,
+            "cpu_seconds": 6.022002,
+            "launched": true,
+            "reaped": true
+          },
+          "request": {
+            "path": "generated/poolrepair660_1688/tmp/reg-fi1-null1-repeat-pair-input.json",
+            "bytes": 45494,
+            "sha256": "7db46f8f24738f4834fd5075ae6500048f6dedde4d2b49a8f9fb3830d5a5bf9c"
+          },
+          "raw": {
+            "path": "generated/poolrepair660_1688/outputs/reg-fi1-null1-repeat-pair.json",
+            "bytes": 458,
+            "sha256": "3c749ff3477e0b384d6bbf4cae6de7044b6d1250461297bc3b0c8f2e02d851e1"
+          },
+          "status": "NO_PAIR",
+          "elapsed_seconds": 2.911067207925953,
+          "ranked": [],
+          "witnessed_rows": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "pairs": [],
+          "new_readings": 0,
+          "union_size": 35482
+        },
+        "two_row_pool_size": null,
+        "metrics": {
+          "legal_readings": 35482,
+          "fivegram_score": -9.376672762416177,
+          "margin_bits": 2.2973706069230033,
+          "absolute_lift_bits": -0.2942521498250077,
+          "absolute_mean_log2": -10.819452858746008
+        },
+        "references": [
+          {
+            "candidates": 5255,
+            "variable_letters": 31,
+            "scored_letters": 31,
+            "best": -9.174659050581377,
+            "median": -13.012201010479995,
+            "q95": -11.385447021275217,
+            "lift": 2.21078797069384,
+            "lead": 0.13412199094695154,
+            "ties": 1
+          }
+        ],
+        "guard_check": {
+          "legal_readings": 35482,
+          "fivegram_score": -9.376672762416177,
+          "margin_bits": 2.2973706069230033,
+          "absolute_lift_bits": -0.2942521498250077,
+          "absolute_mean_log2": -10.819452858746008,
+          "eligible": false,
+          "prethreshold_result": "insufficient matched null evidence",
+          "stock_result": "insufficient matched null evidence",
+          "informative_references": 1,
+          "failed_guards": [
+            "top score within matched null envelope",
+            "absolute mean below floor",
+            "absolute shuffle lift below inherited 1-bit minimum"
+          ],
+          "eligible_lift": null
+        },
+        "decision": {
+          "reason": "insufficient matched null evidence",
+          "selection": null
+        },
+        "silent": true
+      }
+    }
+  }
+}
