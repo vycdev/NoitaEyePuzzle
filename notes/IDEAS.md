@@ -1,3 +1,22 @@
+## Daily summary — November 23, 2026 UTC, step 1661
+
+The small-puzzle checks matched all 2,802 legal keys.
+The first English trial closed 54.400 branches per minute when smaller branches were included.
+No new key verified, so the opened panel stays at 1 of 4.
+The Finnish follow-up required two English successes, so it stayed closed.
+The next task is to continue the remaining EN0 branches under the unsubmitted one-worker proposal.
+
+## Step 1661 · WIDTHFIVERESPLIT29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1661-W5-RESPLIT-EXACT | A recursive partition preserves the keys found by eager SAT and literal walks. | PASS on 14 tiny fixtures and 2,802 keys. |
+| 1661-W5-POWER-PILOT | Re-splitting raises EN0 branch closures per minute above 0.265. | PASS. Combined rate 54.400, parent-only rate 0.000. |
+| 1661-W5-EN-RESPLIT | Re-split the surviving English practice branches with moved sites withheld. | EN0 ARM_CAP, EN1 ARM_CAP. 0 EN0 and 0 EN1 parent branches closed. |
+| 1661-W5-FI-FOLLOWUP | Search FI1 and exhaust its matched shuffle after both English reads. | FI1 SKIPPED, shuffle SKIPPED. Panel 1/4 including FI0. |
+
+[Report](WIDTHFIVERESPLIT29_20261123.md) · [Tracked row](../results/widthfiveresplit29_1661_20261123/TRACKED_ROW.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1656
 
 The longer search accounted for every answer in the chosen branches of the small practice puzzles.

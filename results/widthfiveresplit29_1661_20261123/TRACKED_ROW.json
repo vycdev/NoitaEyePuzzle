@@ -1,0 +1,205 @@
+{
+  "utc": "2026-11-23T05:18:03.786069+00:00",
+  "awake_seconds": 4201.765,
+  "remaining_seconds": 10198.235,
+  "status": "COMPLETE",
+  "date": "2026-11-23",
+  "step": 1661,
+  "width": 5,
+  "cards": 29,
+  "known_letters": 1027,
+  "full_text": true,
+  "roots_read": 1,
+  "roots_total": 4,
+  "budgets": {
+    "exactness": 600,
+    "pilot": 600,
+    "EN0": 2700,
+    "EN1": 3300,
+    "FI1": 2700,
+    "FI1-shuffle": 450
+  },
+  "owner_gate_credit": 0,
+  "roots": {
+    "EN0": {
+      "status": "ARM_CAP",
+      "awake_seconds": 2700.1779698329046,
+      "worker_cpu_seconds": 2537.904696,
+      "exact_letters": null,
+      "exact_bodies": null,
+      "verified_letters": 0,
+      "parents_closed": 0,
+      "children_closed": 4699,
+      "parents_per_minute": 0.0,
+      "combined_per_minute": 104.41533971090332,
+      "parents_entered": 7,
+      "open_terminal_nodes": 1317,
+      "depth": 3,
+      "true_ranks": [
+        1,
+        1,
+        25
+      ],
+      "true_rank_out_of": [
+        7,
+        64,
+        64
+      ],
+      "found_path": null,
+      "witness_awake_seconds": null,
+      "by_depth": {
+        "3": {
+          "propagation": 421,
+          "closed_including_rollup": 488,
+          "open": 424,
+          "unsat": 56,
+          "core": 11
+        },
+        "2": {
+          "open": 889,
+          "closed_including_rollup": 3833,
+          "propagation": 2790,
+          "unsat": 857,
+          "core": 185,
+          "split": 15
+        },
+        "1": {
+          "unsat": 188,
+          "closed_including_rollup": 378,
+          "core": 40,
+          "propagation": 142,
+          "split": 74,
+          "open": 4
+        },
+        "0": {
+          "split": 7,
+          "closed_including_rollup": 0
+        }
+      },
+      "receipt": {
+        "path": "results/widthfiveresplit29_1661_20261123/ARM_EN0.json",
+        "bytes": 47949,
+        "sha256": "a95000d97fd8a3b669006ef2792f769e57af5316d5ba2a90d80397573f7b26b1"
+      },
+      "late_window": {
+        "awake_seconds": 284.5946890420746,
+        "parents_per_minute": 0.0,
+        "combined_per_minute": 204.29053049336616
+      }
+    },
+    "EN1": {
+      "status": "ARM_CAP",
+      "awake_seconds": 3300.1216845000163,
+      "worker_cpu_seconds": 3115.984042,
+      "exact_letters": null,
+      "exact_bodies": null,
+      "verified_letters": 0,
+      "parents_closed": 0,
+      "children_closed": 5613,
+      "parents_per_minute": 0.0,
+      "combined_per_minute": 102.05078242471647,
+      "parents_entered": 16,
+      "open_terminal_nodes": 1470,
+      "depth": 3,
+      "true_ranks": [
+        1,
+        6,
+        6
+      ],
+      "true_rank_out_of": [
+        16,
+        64,
+        64
+      ],
+      "found_path": null,
+      "witness_awake_seconds": null,
+      "by_depth": {
+        "3": {
+          "open": 130,
+          "closed_including_rollup": 382,
+          "propagation": 360,
+          "unsat": 22
+        },
+        "2": {
+          "propagation": 2646,
+          "closed_including_rollup": 4285,
+          "open": 1340,
+          "core": 204,
+          "unsat": 1434,
+          "split": 8
+        },
+        "1": {
+          "propagation": 567,
+          "closed_including_rollup": 946,
+          "unsat": 334,
+          "core": 35,
+          "split": 88
+        },
+        "0": {
+          "split": 16,
+          "closed_including_rollup": 0
+        }
+      },
+      "receipt": {
+        "path": "results/widthfiveresplit29_1661_20261123/ARM_EN1.json",
+        "bytes": 50392,
+        "sha256": "063ed0ede205f3e02e45255d523870205bacad92b3bc6877f54826b957ba5427"
+      },
+      "late_window": {
+        "awake_seconds": 316.31674999999814,
+        "parents_per_minute": 0.0,
+        "combined_per_minute": 183.04436929122576
+      }
+    },
+    "FI1": {
+      "status": "SKIPPED"
+    },
+    "FI1-shuffle": {
+      "status": "SKIPPED"
+    },
+    "FI0": {
+      "status": "SAT",
+      "seconds": 135.743,
+      "budget_seconds": 900,
+      "receipt": {
+        "path": "results/fullwidthfive_1641_20261122/FI0_RUN.json",
+        "bytes": 905,
+        "sha256": "7a29f954c38e07caf05508e2f8f6fc2e2591ea64d0969e2e30d42c4de70778d3"
+      }
+    }
+  },
+  "shuffles": {
+    "EN0": {
+      "status": "UNSAT",
+      "seconds": 49.811,
+      "receipt": {
+        "path": "results/widthfivecube29_1655_20261123/RUN_EN0-shuffle.json",
+        "bytes": 2695,
+        "sha256": "40f138fca88f08174ae83dce1eff284bb02965340ab932f226a09b252d202824"
+      }
+    },
+    "EN1": {
+      "status": "UNSAT",
+      "seconds": 49.44,
+      "receipt": {
+        "path": "results/widthfivecube29_1655_20261123/RUN_EN1-shuffle.json",
+        "bytes": 2806,
+        "sha256": "5f90646c69a5855c57404f75befe3d8d831e279b7662eb05407e07e76c288cac"
+      }
+    },
+    "FI0": {
+      "status": "UNSAT",
+      "seconds": 46.276,
+      "receipt": {
+        "path": "results/fullwidthfive_1641_20261122/FI0-shuffle_RUN.json",
+        "bytes": 906,
+        "sha256": "95bd3081669a9623d51523cd819a8a1ac15889f04c23d82118ce30e545770794"
+      }
+    },
+    "FI1": {
+      "status": "SKIPPED"
+    }
+  },
+  "all_shuffles_silent": false,
+  "next": "Continue the remaining EN0 branches under the unsubmitted one-worker proposal."
+}
