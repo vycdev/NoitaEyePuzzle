@@ -1,0 +1,230 @@
+{
+  "awake_seconds": 476.693,
+  "caps": {
+    "anchor": 1500,
+    "main_including_pilot": 5400,
+    "optional_plant": 5400,
+    "optional_shuffle": 1800,
+    "pilot": 900,
+    "shuffle": 1800
+  },
+  "dispatch": "Anchor must pass before the 43-card pilot. After a passing pilot, the main uses its same live solver and cumulative clock, then dispatches the 960 shuffle. Run the optional 899 pair only after a qualifying 960 read and silent 960 shuffle. Reserve the shuffle cap and closeout time before the optional plant.",
+  "environment": {
+    "machine": "arm64",
+    "numpy": "2.5.4",
+    "pysat": "1.9.dev17",
+    "python": "3.12.15",
+    "solver": "CaDiCaL 3.0.0"
+  },
+  "framing": "floor readers, shared reset, fixed +1 advance",
+  "historical_decoder": {
+    "bytes": 12155,
+    "path": "results/hidden43fi_1607_20261122/FROZEN_1606.json",
+    "sha256": "d2c2ba7d5b7cb44de409985e892250042181274bdf0a484ad7e414b850f04ae8"
+  },
+  "initial": "Rank known letters by descending prefix use, then ascending letter ID. Use up to two stock move types in that order with two or more viable arms. Rank binary site flags by summed log(1 + implied assignments) over both arms, then letter rank and site. Order pieces by summed log(1 + implied assignments) for their chosen arms, descending, then lexicographic arm indices. Type arms are identity, triangle, swaps. Site arms are stationary, moved.",
+  "inputs": {
+    "37-fi-960": {
+      "packet": {
+        "bytes": 21087,
+        "path": "generated/split43_1665/37-fi-960.packet.json",
+        "sha256": "e810b7846976a56887bedd08c3b29fd37ff2829f30e3d97282691b245efcdb8c"
+      },
+      "root": {
+        "bytes": 563105,
+        "path": "generated/split43_1665/37-fi-960.root.json",
+        "sha256": "c79b7b6b53c650199c152576b727c174a36a1b197ca213f0e4cfd9e7966b544c"
+      }
+    },
+    "43-fi-899": {
+      "packet": {
+        "bytes": 21355,
+        "path": "generated/split43_1665/43-fi-899.packet.json",
+        "sha256": "67971a369b81ff8487adb988fdbe0fa9cea5493f2f7dcfbb26c9f2a6d74b3c90"
+      },
+      "root": {
+        "bytes": 652738,
+        "path": "generated/split43_1665/43-fi-899.root.json",
+        "sha256": "f56c1c48bbe359efa31f68db3405e5ad6197a6ffcaf5af6e55a512a6efe29415"
+      }
+    },
+    "43-fi-899-shuffle": {
+      "packet": {
+        "bytes": 21355,
+        "path": "generated/split43_1665/43-fi-899-shuffle.packet.json",
+        "sha256": "b8be62b36854bd921b178ab93e56b1d7b7c6615083cd2be3df1103505f0f3a93"
+      },
+      "root": {
+        "bytes": 652738,
+        "path": "generated/split43_1665/43-fi-899.root.json",
+        "sha256": "f56c1c48bbe359efa31f68db3405e5ad6197a6ffcaf5af6e55a512a6efe29415"
+      }
+    },
+    "43-fi-960": {
+      "packet": {
+        "bytes": 21211,
+        "path": "generated/split43_1665/43-fi-960.packet.json",
+        "sha256": "1022b042ffe4ab74a25858d5e1bd6bdac4615f98e45c8b473a68489afde68e45"
+      },
+      "root": {
+        "bytes": 701865,
+        "path": "generated/split43_1665/43-fi-960.root.json",
+        "sha256": "fb28aee42dc642074c0b49a0a6a108b7dab7ff11a5c612bc4d6d4bcef0ab2ebb"
+      }
+    },
+    "43-fi-960-shuffle": {
+      "packet": {
+        "bytes": 21211,
+        "path": "generated/split43_1665/43-fi-960-shuffle.packet.json",
+        "sha256": "d66e673ed9648bbb30cecdf7170136e8f228d11eb854dee63c3cd01ea0a78c5a"
+      },
+      "root": {
+        "bytes": 701865,
+        "path": "generated/split43_1665/43-fi-960.root.json",
+        "sha256": "fb28aee42dc642074c0b49a0a6a108b7dab7ff11a5c612bc4d6d4bcef0ab2ebb"
+      }
+    }
+  },
+  "law": "L1249",
+  "native_sat": {
+    "bytes": 5172976,
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+    "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+  },
+  "native_timer": {
+    "bytes": 34240,
+    "path": "generated/split43_1665/deadline.dylib",
+    "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+  },
+  "projection": "Pass on a legal all-nine replay, full closure, or projected root closure by 5400 s. Use the slower root-closure rate across the post-partition and second-half intervals. Initial propagation and partially closed roots do not earn rate credit.",
+  "remaining_awake_seconds": 13923.307,
+  "rss_cap_bytes": 5368709120,
+  "schedule": "Use one incremental stock E+P solver. Unit propagation rejects empty pieces. Visit remaining pieces in FIFO order; after three root visits, split unresolved pieces on one remaining best-ranked site flag. Append children in score order. Confirmed UNSAT cores also close queued pieces containing the core. Repeat the final terminal conflict allowance until outcome or cap.",
+  "scripts": [
+    {
+      "bytes": 9350,
+      "path": "scripts/sp1665_checks.py",
+      "sha256": "9ab0e971b78b98c4b5b4a7bdf250b9a69cfe29ebcecdc085ee69e0bac9cc4590"
+    },
+    {
+      "bytes": 15649,
+      "path": "scripts/sp1665_run.py",
+      "sha256": "7f4fe10b16f6b55cc1b92e79c383b5709bf4cb57467d1a2258b9ff5a534a0345"
+    },
+    {
+      "bytes": 11967,
+      "path": "scripts/sp1665_search.py",
+      "sha256": "443de40d725a80793415e8890605a77b3defd72e6f03f7a869305a4a27358acf"
+    },
+    {
+      "bytes": 8417,
+      "path": "scripts/sp1665_worker.py",
+      "sha256": "65b66a1fdb0f43c424b7c2b2932bf26abbc0eb274071be3a5318f5b4cd42d5bc"
+    },
+    {
+      "bytes": 919,
+      "path": "scripts/cw1656_deadline.cpp",
+      "sha256": "52a075057834e49975f3fad0b6308891bf6ecd9a888bba7f6c9b79abbf102392"
+    },
+    {
+      "bytes": 11466,
+      "path": "scripts/cw1656_worker.py",
+      "sha256": "919542883de4ab9ee80f2cea7b840330e82d0bc5096271ebb150699b0bc6a0c9"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 3607,
+      "path": "scripts/ft1578_worker.py",
+      "sha256": "cbe8198c8df991a28e84b847b1ee8e84dd3a54032657f4a991dcb4906a1d2bca"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 8326,
+      "path": "scripts/fm1577_encoding.py",
+      "sha256": "2c4b600c597abbb2f2bd33d6fe64cccc80f2c7b422578e284360b72a9f4b48b8"
+    },
+    {
+      "bytes": 3988,
+      "path": "scripts/fm1577_worker.py",
+      "sha256": "197f23d8cdb2e040886c7342c8f2cdb8f2a830f545ad7f5e56a402f0d17eb164"
+    },
+    {
+      "bytes": 5708,
+      "path": "scripts/kn25_1493_eager.py",
+      "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+    },
+    {
+      "bytes": 8915,
+      "path": "scripts/ck1571_worker.py",
+      "sha256": "eaab1fe585d5dc4dd61c75e32ea96ea8837e0342fe2a85afee411773fa025ee4"
+    },
+    {
+      "bytes": 20246,
+      "path": "scripts/cg1426_pool.py",
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "bytes": 19849,
+      "path": "scripts/sc1409_sat.py",
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "bytes": 19846,
+      "path": "scripts/sc1409_replay_sat.py",
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "bytes": 13124,
+      "path": "scripts/dc1483_lean.py",
+      "sha256": "05a9a323e4215bd2016b302b3973cbb65826ef1dd4ff7a065247ad7bdc5883e9"
+    },
+    {
+      "bytes": 7272,
+      "path": "scripts/w4r1482_paths.py",
+      "sha256": "7fd175996bf08e45eeb43e9b0e1a6dcbe4d9bb0230fe3778f54428c8146af3b6"
+    },
+    {
+      "bytes": 7157,
+      "path": "scripts/nj1606_common.py",
+      "sha256": "3d12d4df07fcf093220386766522d01eb655564098df9e38686d858ebbd3a2cc"
+    }
+  ],
+  "seed": 1409,
+  "selection": "Block each projected prefix key whose deterministic full decode fails. Seal the first legal all-nine replay. Count any replay on a shuffle as an alarm. The grader opens the archived plant answer separately after hashing the seal.",
+  "split": {
+    "decision_factor": 2,
+    "decision_floor": 12000,
+    "main_cap_s": 5400,
+    "max_root_support_per_letter": 2,
+    "pilot_cap_s": 900,
+    "pilot_sample_s": 450,
+    "resplit_depth": 1,
+    "root_conflicts": [
+      256,
+      1024,
+      4096
+    ],
+    "root_support_groups": 2,
+    "root_support_groups_without_types": 4,
+    "root_type_groups": 2,
+    "terminal_conflicts": [
+      512,
+      2048,
+      4096
+    ],
+    "top_letters": 4
+  },
+  "status": "FROZEN",
+  "success": "At least 1026 of 1027 match with forward, inverse and reset replay of all nine bodies. A residual is certified only by a legal key reproducing the same nine messages. Feasibility on opened synthetic data only, zero recovery-gate credit.",
+  "total_awake_cap_s": 14400,
+  "utc": "2026-11-23T05:33:47.695+00:00",
+  "workers": 1
+}
