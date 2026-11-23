@@ -1,0 +1,160 @@
+{
+  "prefix": {
+    "versions": {
+      "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+      "numpy": "2.5.4",
+      "sat": "1.9.dev17",
+      "native": {
+        "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+        "bytes": 5172976,
+        "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+      }
+    },
+    "code_pins_verified": 87,
+    "solver": "step 1619 unchanged arm (CaDiCaL 3)",
+    "budget_seconds": 900,
+    "boundary_glyphs": false
+  },
+  "model_freeze": {
+    "path": "results/poolselect_1648_20261123/FREEZE.json",
+    "bytes": 6544,
+    "sha256": "84a247edeafea6d7feb8875be3b352bc95ce444a28123db5d47db3f3f77c7f88"
+  },
+  "plan": {
+    "path": "results/select770_1650_20261123/PLAN.md",
+    "bytes": 2591,
+    "sha256": "ac0310b893da9c056a8167ba2297e730957390ecda1b71ef7ba0f24b43b1fa0d"
+  },
+  "cuts": [
+    74,
+    76,
+    88,
+    76,
+    102,
+    92,
+    88,
+    89,
+    85
+  ],
+  "task_files": [
+    {
+      "path": "scripts/s770_1650_run.py",
+      "bytes": 9763,
+      "sha256": "46804c19593f500faf284e4f878fa434396d2c37f7993961f5782b2e613f85d3"
+    },
+    {
+      "path": "scripts/s770_1650_panel.py",
+      "bytes": 18880,
+      "sha256": "382a0cdf91d698c70000c1eeb51b4bb5b8b4a9693c21fa2b312019463d15be6f"
+    },
+    {
+      "path": "scripts/s770_1650_pool.py",
+      "bytes": 6465,
+      "sha256": "91781ded06dac132b55d8ffd00902f30df682c9694c52254a20ec5753b2c9764"
+    },
+    {
+      "path": "scripts/s770_1650_prefix.py",
+      "bytes": 455,
+      "sha256": "72422445e5b451c7e500df6998b460d663ed9a0086c851f67088640145419ad9"
+    }
+  ],
+  "schedule": [
+    {
+      "label": "en0",
+      "language": "en",
+      "work": 84,
+      "seed": 1650100
+    },
+    {
+      "label": "fi0",
+      "language": "fi",
+      "work": 11940,
+      "seed": 1650101
+    },
+    {
+      "label": "en1",
+      "language": "en",
+      "work": 345,
+      "seed": 1650102
+    },
+    {
+      "label": "fi1",
+      "language": "fi",
+      "work": 13580,
+      "seed": 1650103
+    }
+  ],
+  "sources": {
+    "en0": {
+      "work": 84,
+      "title": "Frankenstein",
+      "author": "Mary Wollstonecraft (Godwin) Shelley",
+      "language": "English",
+      "catalog": "https://www.gutenberg.org/ebooks/84",
+      "fetch_url": "https://ftp.gwdg.de/pub/misc/gutenberg/8/84/84.txt",
+      "raw": {
+        "path": "generated/select770_1650/sources/pg84.txt",
+        "bytes": 448717,
+        "sha256": "5d807097ecb083f3de615cb259b62620df6682a91476604bb2394a7cf699e9f3"
+      },
+      "letters": 407653,
+      "normalized_sha256": "37419e07e138b36ee87c4c680a09d3a32cc740b0f47f8496b61a48f5de8092e6"
+    },
+    "fi0": {
+      "work": 11940,
+      "title": "Seitsem\u00e4n veljest\u00e4",
+      "author": "Aleksis Kivi",
+      "language": "Finnish",
+      "catalog": "https://www.gutenberg.org/ebooks/11940",
+      "fetch_url": "https://ftp.gwdg.de/pub/misc/gutenberg/1/1/9/4/11940/11940-8.txt",
+      "raw": {
+        "path": "generated/select770_1650/sources/pg11940.txt",
+        "bytes": 661796,
+        "sha256": "87d1d4ec929ae05e26a98690fc664697faad1ac9c0d9cd829f08d74d108352de"
+      },
+      "letters": 601751,
+      "normalized_sha256": "626b1acc55e8da987708f3fed02c8b3dca40d3f811741413956fef2cc41df08b"
+    },
+    "en1": {
+      "work": 345,
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "language": "English",
+      "catalog": "https://www.gutenberg.org/ebooks/345",
+      "fetch_url": "https://ftp.gwdg.de/pub/misc/gutenberg/3/4/345/345-8.txt",
+      "raw": {
+        "path": "generated/select770_1650/sources/pg345.txt",
+        "bytes": 883149,
+        "sha256": "665ff65cfa74655e6eba4e51deee9a05a8387abaa3170e0c6b65c44a7eea680c"
+      },
+      "letters": 806943,
+      "normalized_sha256": "d74c604460a6445420b7f277a8c5e65cc97c34f08b252abd2c26a2f8d6f608ad"
+    },
+    "fi1": {
+      "work": 13580,
+      "title": "Helsinkiin",
+      "author": "Juhani Aho",
+      "language": "Finnish",
+      "catalog": "https://www.gutenberg.org/ebooks/13580",
+      "fetch_url": "https://ftp.gwdg.de/pub/misc/gutenberg/1/3/5/8/13580/13580-8.txt",
+      "raw": {
+        "path": "generated/select770_1650/sources/pg13580.txt",
+        "bytes": 170124,
+        "sha256": "f75fcccd9a7c42c4c386fb12494e0d86d4ca2f2c8611d9bd6a193a1ccd7290ba"
+      },
+      "letters": 142232,
+      "normalized_sha256": "b5edfd45702bcdc7e82e939f6d6616ad57e8db198eba6654bd655ef08ae16466"
+    }
+  },
+  "historical_work_count": 23,
+  "weak_nulls_per_group": 3,
+  "shuffle_sources": [
+    "en0",
+    "fi0"
+  ],
+  "shuffle_seeds": [
+    1650200,
+    1650201
+  ],
+  "pool_budget_seconds": 300
+}

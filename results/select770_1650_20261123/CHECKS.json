@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "matched_pins": 22,
+  "freeze": {
+    "path": "results/poolselect_1648_20261123/FREEZE.json",
+    "bytes": 6544,
+    "sha256": "84a247edeafea6d7feb8875be3b352bc95ce444a28123db5d47db3f3f77c7f88"
+  },
+  "rule": {
+    "order": 5,
+    "null_margin": 1.0,
+    "min_lift": 3.5,
+    "min_lead": 0.03,
+    "min_nulls": 2,
+    "min_variable": 4
+  },
+  "native": {
+    "ore1638_search": {
+      "path": "generated/select770_1650/tmp/sweep.dylib",
+      "bytes": 59432,
+      "sha256": "488d37056586cda0977e3e443d1e6e06dd417c88c2a63510dd5b22a6d85d19e5"
+    },
+    "ps1648_replay": {
+      "path": "generated/select770_1650/tmp/replay.dylib",
+      "bytes": 33872,
+      "sha256": "c7c2c8201c8fc35fab116232ae712a2fe35300468ec8401bd338afd00c6deb54"
+    }
+  },
+  "source": {
+    "path": "generated/select770_1650/sources/pg2524.txt",
+    "bytes": 446027,
+    "sha256": "65611e2ad83fa4fc331913ad0f98d8582180b4a4d4f3d3f6f3acc3e307cdcfdd"
+  },
+  "replays": {
+    "plant": {
+      "candidates": 40763,
+      "selected": true,
+      "reason": "above matched nulls and own pool",
+      "selected_sha256": "83b4623bd41ab08cec664cc20c10a1d03dd81dde39eab2148fdc0fe513f4dd4c",
+      "independent_body_replays": 366867,
+      "streams": [
+        {
+          "path": "generated/select770_1650/tmp/check-plant-output.hits",
+          "bytes": 13814197,
+          "sha256": "984981a98373461bfb7c59e5964f727f2635de38c4a39fece5d6bf47d3152735"
+        },
+        {
+          "path": "generated/select770_1650/tmp/check-plant-output.counts",
+          "bytes": 273,
+          "sha256": "3bd8ec2d42a7eeeb991f708f4e6fddb51fff6f077293670efa40e72143726549"
+        }
+      ]
+    },
+    "control": {
+      "candidates": 26797,
+      "selected": false,
+      "reason": "top score within matched null envelope",
+      "selected_sha256": null,
+      "independent_body_replays": 241173,
+      "streams": [
+        {
+          "path": "generated/select770_1650/tmp/check-control-output.hits",
+          "bytes": 9079167,
+          "sha256": "14fcdb9f167db835df4156db0d6aad80d3ed576c2894df8396bcc4550768c72f"
+        },
+        {
+          "path": "generated/select770_1650/tmp/check-control-output.counts",
+          "bytes": 264,
+          "sha256": "c8bb2b948e4a2530a60de3589cea7b199d8744bcd5c77f2f531299efbc7ec2c0"
+        }
+      ]
+    }
+  },
+  "toy": {
+    "known_letters": 770,
+    "glyphs": 1027,
+    "bodies": 9,
+    "seed": 1650007
+  }
+}
