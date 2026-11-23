@@ -11,7 +11,7 @@ The new practice panels stayed ungenerated, and the benchmark remains at 700 sup
 | Tier 1 ID | Hypothesis and test | Result |
 | --- | --- | --- |
 | 1688-POOLREPAIR-DIAG | Find the minimum number of move rows that must change and check the ranked pairs on the three archived misses. | PASS for reach on two misses. Minimum changed rows 1, 2 and 2. Finnish 660 grew from 554 to 1,251 and read exactly. Finnish 700 exact text was in 31,552 pair readings. English 660 exceeded 750,000 in the larger probe. |
-| 1688-POOLREPAIR-REG | Preserve the archived exact readings and keep all controls silent with the original selector and bounded two-row repair. | STOP. Six tiny comparisons agreed on 18,664 legal pair assignments. Eight archived plants read exactly and all 20 controls produced zero accepts. One null overflowed and left its partner unresolved. |
+| 1688-POOLREPAIR-REG | Preserve the archived exact readings and keep all controls silent with the original selector and bounded two-row repair. | STOP. Six tiny comparisons agreed on 18,464 legal pair assignments. Eight archived plants read exactly and all 20 controls produced zero accepts. One null overflowed and left its partner unresolved. |
 | 1688-POOLREPAIR-FRESH | Run a fresh opened panel and seal a fresh bilingual panel only after the regression gate passes. | Gated off. Neither opened rung nor the sealed panel was generated. The 29-card width-four practice benchmark holds at 700 supplied letters. |
 
 [Report](POOLREPAIR660_20261123.md) · [Freeze](../results/poolrepair660_1688_20261123/FREEZE.json) · [Regression](../results/poolrepair660_1688_20261123/REGRESSION.json)
