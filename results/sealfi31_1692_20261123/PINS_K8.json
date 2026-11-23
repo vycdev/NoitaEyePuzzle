@@ -1,0 +1,104 @@
+{
+  "status": "RECORDED",
+  "utc": "2026-11-23T13:49:17.335338+00:00",
+  "awake": 964670.502132041,
+  "elapsed_awake_seconds": 6715.305330791045,
+  "remaining_awake_seconds": 5884.694669208955,
+  "cases": {
+    "old": {
+      "status": "SAT",
+      "charged_awake_seconds": 1077.3578271240694,
+      "budget_seconds": 1095.225985291996,
+      "pins_initial": [
+        26,
+        19,
+        4,
+        0,
+        13,
+        18,
+        17,
+        8
+      ],
+      "pins_remaining": [],
+      "pins_dropped": 8,
+      "used_rows": 24,
+      "used_rows_freed": 23,
+      "rows_freed": 23,
+      "used_rows_with_free_cutoffs": 23,
+      "meets_speed_and_release_target": false,
+      "legal_key": true,
+      "grade": {
+        "exact_plaintext": true,
+        "exact_reencryptions": 9,
+        "correct_letters": 1027,
+        "used_rows": 24,
+        "different_used_rows": [],
+        "differences_by_row": {
+          "9": [
+            0,
+            2,
+            13,
+            24,
+            30
+          ],
+          "23": [
+            0,
+            2,
+            11,
+            14,
+            19
+          ],
+          "25": [
+            0,
+            2,
+            11,
+            15,
+            17,
+            24
+          ]
+        },
+        "reset_differences": [],
+        "differences_on_visited_arcs": {},
+        "differences_on_visited_reset": [],
+        "differences_only_unvisited": true,
+        "total_letters": 1027,
+        "accepted": true,
+        "differences_ciphertext_equivalent": true
+      },
+      "arm": {
+        "path": "generated/sealfi31_1692/en1654-k8.json",
+        "bytes": 33975,
+        "sha256": "cb133fea341801f8c51cdce2eb78152d770feb780e054849d35946781f2df0d7"
+      }
+    },
+    "fresh": {
+      "status": "TIME_CAP",
+      "charged_awake_seconds": 600.1123887500726,
+      "budget_seconds": 600,
+      "pins_initial": [
+        26,
+        4,
+        19,
+        0,
+        14,
+        17,
+        7,
+        3
+      ],
+      "pins_remaining": [],
+      "pins_dropped": 8,
+      "used_rows": 25,
+      "used_rows_freed": 19,
+      "rows_freed": 19,
+      "used_rows_with_free_cutoffs": 19,
+      "meets_speed_and_release_target": false,
+      "legal_key": false,
+      "grade": null,
+      "arm": {
+        "path": "generated/sealfi31_1692/en1692dev-k8.json",
+        "bytes": 16623,
+        "sha256": "8c6cf68260577487ae1af85079ef2a95e239b8fa07f1b989812a2701c2e98ce0"
+      }
+    }
+  }
+}

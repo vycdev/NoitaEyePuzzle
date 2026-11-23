@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-23",
+  "step": 1692,
+  "cards": 31,
+  "width": 4,
+  "readers": "floor(31*x/27), x=0..26",
+  "supplied_letters": 899,
+  "full_letters": 1027,
+  "sealed_panel_under_one_protocol": {
+    "protocol": "1689 ranked row widening",
+    "arms": 2,
+    "charged_budget_per_case_seconds": 1500,
+    "plants": 1,
+    "attempted_plants": 1,
+    "reads": 0,
+    "matched_shuffles": 1,
+    "attempted_shuffles": 1,
+    "shuffle_keys": 0,
+    "exhausted_shuffles": 0,
+    "ranked_plant": {
+      "status": "TIME_CAP",
+      "charged_awake_seconds": 1500.132930999971,
+      "legal_key": false
+    },
+    "matched_shuffle": {
+      "status": "TIME_CAP",
+      "charged_awake_seconds": 1500.2940920010442,
+      "legal_key": false
+    }
+  },
+  "random_ranking": {
+    "status": "TIME_CAP",
+    "charged_awake_seconds": 797.1240070840577,
+    "legal_key": false,
+    "full_allocation": false
+  },
+  "historical_mixed_protocol_panel": {
+    "reads": 1,
+    "plants": 2,
+    "exhausted_shuffles": 1
+  },
+  "opened_pins": {
+    "pass_gate": false,
+    "preferred_k": 4,
+    "cases": {
+      "4": {
+        "old": {
+          "status": "SAT",
+          "charged_awake_seconds": 1022.5691384159727,
+          "legal_key": true,
+          "pins_dropped": 4,
+          "used_rows_freed": 23,
+          "used_rows": 24,
+          "correct_letters": 1027
+        },
+        "fresh": {
+          "status": "TIME_CAP",
+          "charged_awake_seconds": 600.2495270000072,
+          "legal_key": false,
+          "pins_dropped": 4,
+          "used_rows_freed": 19,
+          "used_rows": 25,
+          "correct_letters": null
+        }
+      },
+      "8": {
+        "old": {
+          "status": "SAT",
+          "charged_awake_seconds": 1077.3578271240694,
+          "legal_key": true,
+          "pins_dropped": 8,
+          "used_rows_freed": 23,
+          "used_rows": 24,
+          "correct_letters": 1027
+        },
+        "fresh": {
+          "status": "TIME_CAP",
+          "charged_awake_seconds": 600.1123887500726,
+          "legal_key": false,
+          "pins_dropped": 8,
+          "used_rows_freed": 19,
+          "used_rows": 25,
+          "correct_letters": null
+        }
+      }
+    },
+    "fresh_shuffle": {
+      "status": "TIME_CAP",
+      "charged_awake_seconds": 600.1226911249105,
+      "legal_key": false
+    },
+    "success_budget_per_case_seconds": 600
+  },
+  "newly_sealed_panel": {
+    "pairs": 4,
+    "english": 2,
+    "finnish": 2,
+    "attempted_plants": 0,
+    "attempted_shuffles": 0,
+    "budget_if_run_seconds": 600,
+    "inputs": {
+      "path": "results/sealfi31_1692_20261123/PANEL_INPUTS.json",
+      "bytes": 14592,
+      "sha256": "e22e80b5328bb92cd3637a89b482eec3bc4473492768242662bd8bcb7f6a1b6f"
+    }
+  },
+  "eye_runs": 0,
+  "owner_gate_credit": 0
+}
