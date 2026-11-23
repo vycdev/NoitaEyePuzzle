@@ -1,0 +1,4448 @@
+{
+  "awake_seconds": 7644.619,
+  "cases": {
+    "37-sealed-en0-810": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 22.179826790932566,
+          "elapsed": 37.47549662494566,
+          "ending": {
+            "distinct_readings": 1,
+            "key_index": 0,
+            "legal_keys": 405929,
+            "max_difference_key_index": 0,
+            "max_single_reading_differences": 0,
+            "menu_keys": 1255596,
+            "physical": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "scan": {
+              "distinct_readings": 1,
+              "legal_keys": 405929,
+              "menu_keys": 1255596,
+              "readings": {
+                "bytes": 1059,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8-equivalent.readings.txt",
+                "sha256": "303f919c6c936b4bb57a6479aa68870b3e67e51a3f5e091776abdfa9d23fc476"
+              },
+              "timing": {
+                "awake_seconds": 4.679926,
+                "cap_awake_seconds": 35,
+                "cpu_seconds": 4.350115000000001,
+                "finished_utc": "2026-11-23T19:16:09.175+00:00",
+                "free_bytes_before": 165478400000,
+                "label": "P8-equivalent",
+                "launched_utc": "2026-11-23T19:16:04.496+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8-equivalent-984277600.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 27049984,
+                "peak_sampled_threads": 1,
+                "pid": 72515,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              }
+            },
+            "score": null,
+            "score_timing": {
+              "awake_seconds": 3.084158,
+              "cap_awake_seconds": 35,
+              "cpu_seconds": 2.8724309999999997,
+              "finished_utc": "2026-11-23T19:16:12.265+00:00",
+              "free_bytes_before": 165478400000,
+              "label": "P8-score",
+              "launched_utc": "2026-11-23T19:16:09.180+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8-score-984282285.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 66256896,
+              "peak_sampled_threads": 1,
+              "pid": 72547,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            },
+            "snapshot": {
+              "bytes": 25044,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8-selected.json",
+              "sha256": "5ccdff354679521ad236a640e45c0dbb50a4ca3e24b2aaf4bef4592d58fa7d15"
+            },
+            "status": "COMPLETE",
+            "variable_positions": 0
+          },
+          "first_replay_seconds": 37.47549020894803,
+          "grade": {
+            "ciphertext_equivalent": true,
+            "correct": 1027,
+            "decoded": true,
+            "exact_move_entries": 982,
+            "exact_move_rows": 23,
+            "exact_reset_names": 37,
+            "forward": true,
+            "hidden": 217,
+            "hidden_correct": 217,
+            "legal_distinct_key": true,
+            "letters": 1027,
+            "messages": 9,
+            "move_entries": 999,
+            "move_rows": 27,
+            "reset_names": 37,
+            "residuals": [],
+            "reverse": true,
+            "text_sha256": "b069a7dc931cd2105628324fbe1e1e7afd92e671b23ac7cb9d22638f422b9822",
+            "total": 1027
+          },
+          "nominal_cap": 900,
+          "physical": {
+            "decoded": true,
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "pins": [
+            26,
+            4,
+            19,
+            17,
+            14,
+            18,
+            13,
+            7
+          ],
+          "prefix_models": 1,
+          "sat": {
+            "conflicts": 3273,
+            "decisions": 514972,
+            "propagations": 10540912,
+            "restarts": 123
+          },
+          "snapshot": {
+            "bytes": 29652,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8.json",
+            "sha256": "c00ba0bcec41af233925f26ea4ee22ac49a08c67ece4dbc5b92b7ed53c2388d3"
+          },
+          "status": "REPLAY",
+          "suffix_clauses": 0,
+          "text_sha256": "b069a7dc931cd2105628324fbe1e1e7afd92e671b23ac7cb9d22638f422b9822",
+          "timing": {
+            "awake_seconds": 38.050348,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 36.576196,
+            "finished_utc": "2026-11-23T19:16:04.462+00:00",
+            "free_bytes_before": 165478400000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T19:15:26.412+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8-984239516.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1301528576,
+            "peak_sampled_threads": 1,
+            "pid": 72248,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 45.883
+        },
+        "P8F": {
+          "build_seconds": 22.179826790932566,
+          "elapsed": 37.47549662494566,
+          "ending": {
+            "distinct_readings": 1,
+            "key_index": 0,
+            "legal_keys": 405929,
+            "max_difference_key_index": 0,
+            "max_single_reading_differences": 0,
+            "menu_keys": 1255596,
+            "physical": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "scan": {
+              "distinct_readings": 1,
+              "legal_keys": 405929,
+              "menu_keys": 1255596,
+              "readings": {
+                "bytes": 1059,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8-equivalent.readings.txt",
+                "sha256": "303f919c6c936b4bb57a6479aa68870b3e67e51a3f5e091776abdfa9d23fc476"
+              },
+              "timing": {
+                "awake_seconds": 4.679926,
+                "cap_awake_seconds": 35,
+                "cpu_seconds": 4.350115000000001,
+                "finished_utc": "2026-11-23T19:16:09.175+00:00",
+                "free_bytes_before": 165478400000,
+                "label": "P8-equivalent",
+                "launched_utc": "2026-11-23T19:16:04.496+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8-equivalent-984277600.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 27049984,
+                "peak_sampled_threads": 1,
+                "pid": 72515,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              }
+            },
+            "score": null,
+            "score_timing": {
+              "awake_seconds": 3.084158,
+              "cap_awake_seconds": 35,
+              "cpu_seconds": 2.8724309999999997,
+              "finished_utc": "2026-11-23T19:16:12.265+00:00",
+              "free_bytes_before": 165478400000,
+              "label": "P8-score",
+              "launched_utc": "2026-11-23T19:16:09.180+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8-score-984282285.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 66256896,
+              "peak_sampled_threads": 1,
+              "pid": 72547,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            },
+            "snapshot": {
+              "bytes": 25044,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8-selected.json",
+              "sha256": "5ccdff354679521ad236a640e45c0dbb50a4ca3e24b2aaf4bef4592d58fa7d15"
+            },
+            "status": "COMPLETE",
+            "variable_positions": 0
+          },
+          "first_replay_seconds": 37.47549020894803,
+          "grade": {
+            "ciphertext_equivalent": true,
+            "correct": 1027,
+            "decoded": true,
+            "exact_move_entries": 982,
+            "exact_move_rows": 23,
+            "exact_reset_names": 37,
+            "forward": true,
+            "hidden": 217,
+            "hidden_correct": 217,
+            "legal_distinct_key": true,
+            "letters": 1027,
+            "messages": 9,
+            "move_entries": 999,
+            "move_rows": 27,
+            "reset_names": 37,
+            "residuals": [],
+            "reverse": true,
+            "text_sha256": "b069a7dc931cd2105628324fbe1e1e7afd92e671b23ac7cb9d22638f422b9822",
+            "total": 1027
+          },
+          "nominal_cap": 900,
+          "physical": {
+            "decoded": true,
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "pins": [
+            26,
+            4,
+            19,
+            17,
+            14,
+            18,
+            13,
+            7
+          ],
+          "prefix_models": 1,
+          "reruns": [],
+          "route": "P8",
+          "sat": {
+            "conflicts": 3273,
+            "decisions": 514972,
+            "propagations": 10540912,
+            "restarts": 123
+          },
+          "snapshot": {
+            "bytes": 29652,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8.json",
+            "sha256": "c00ba0bcec41af233925f26ea4ee22ac49a08c67ece4dbc5b92b7ed53c2388d3"
+          },
+          "status": "REPLAY",
+          "suffix_clauses": 0,
+          "text_sha256": "b069a7dc931cd2105628324fbe1e1e7afd92e671b23ac7cb9d22638f422b9822",
+          "timing": {
+            "awake_seconds": 38.050348,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 36.576196,
+            "finished_utc": "2026-11-23T19:16:04.462+00:00",
+            "free_bytes_before": 165478400000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T19:15:26.412+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/P8-984239516.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1301528576,
+            "peak_sampled_threads": 1,
+            "pid": 72248,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 45.883
+        }
+      },
+      "proposal": {
+        "awake_seconds": 109.93430416693445,
+        "pins": [
+          26,
+          4,
+          19,
+          17,
+          14,
+          18,
+          13,
+          7
+        ],
+        "planted": {
+          "all_true_ranks": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            117038,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            122,
+            1,
+            1581,
+            1,
+            130313,
+            1
+          ],
+          "pin_ranks": {
+            "4": 1,
+            "7": 1,
+            "13": 1,
+            "14": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1,
+            "26": 1
+          },
+          "receipt": {
+            "bytes": 25649,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/opened-ranks.txt",
+            "sha256": "141c1ee8ceacaefcdbd61c9a6a5a3168eb1ebda62f10c172dfb1d23fc43803e2"
+          },
+          "reset_names_correct": 31,
+          "timing": {
+            "awake_seconds": 0.996515,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.7109139999999999,
+            "finished_utc": "2026-11-23T19:42:17.123+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "opened-ranks",
+            "launched_utc": "2026-11-23T19:42:16.126+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/opened-ranks-985849228.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52363264,
+            "peak_sampled_threads": 1,
+            "pid": 82878,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "used_rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            22,
+            24,
+            26
+          ]
+        },
+        "prefix_hits": 680,
+        "proposal": {
+          "bytes": 154291,
+          "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/proposal.json",
+          "sha256": "bb0d0ea431c3d8af303ecc7cddee5be37558826a24dc5af46e9fda837090c43e"
+        },
+        "smoother": {
+          "all_observations_per_pass": 810,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.09678361344945963,
+          "iterations": 480,
+          "seconds": 102.66944166703615
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 0.724316,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.6266889999999999,
+            "finished_utc": "2026-11-23T19:15:26.379+00:00",
+            "free_bytes_before": 165478400000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T19:15:25.654+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/rank-984238759.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52363264,
+            "peak_sampled_threads": 1,
+            "pid": 72238,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 0.93587,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.819376,
+            "finished_utc": "2026-11-23T19:15:25.651+00:00",
+            "free_bytes_before": 165478400000,
+            "label": "round",
+            "launched_utc": "2026-11-23T19:15:24.715+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/round-984237820.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 27623424,
+            "peak_sampled_threads": 1,
+            "pid": 72230,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smooth": {
+            "awake_seconds": 108.235406,
+            "cap_awake_seconds": 595.99998129101,
+            "cpu_seconds": 104.84675,
+            "finished_utc": "2026-11-23T19:15:24.712+00:00",
+            "free_bytes_before": 165478400000,
+            "label": "smooth",
+            "launched_utc": "2026-11-23T19:13:36.476+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/smooth-984129581.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 106496000,
+            "peak_sampled_threads": 1,
+            "pid": 71468,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      }
+    },
+    "37-sealed-en0-810-shuffle": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 22.600366458995268,
+          "elapsed": 37.734846415929496,
+          "nominal_cap": 900,
+          "pins": [
+            26,
+            4,
+            19,
+            17,
+            14,
+            18,
+            13,
+            7
+          ],
+          "prefix_models": 1,
+          "sat": {
+            "conflicts": 3284,
+            "decisions": 515037,
+            "propagations": 10574359,
+            "restarts": 124
+          },
+          "snapshot": {
+            "bytes": 637,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8.json",
+            "sha256": "cc138de2a7e04afdebf578b55a0a62e4de083b15dbd0edf21211dada7c1573e9"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 1,
+          "timing": {
+            "awake_seconds": 38.385836,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 36.640686,
+            "finished_utc": "2026-11-23T19:25:18.804+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T19:24:40.418+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8-984793521.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1294663680,
+            "peak_sampled_threads": 1,
+            "pid": 76334,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 38.39
+        },
+        "P8F": {
+          "order": [
+            {
+              "letter": 19,
+              "margin": 18.92451022956513
+            },
+            {
+              "letter": 14,
+              "margin": 27.20232089617807
+            },
+            {
+              "letter": 17,
+              "margin": 27.98584318760325
+            },
+            {
+              "letter": 4,
+              "margin": 37.47943040953901
+            },
+            {
+              "letter": 7,
+              "margin": 37.794682195625235
+            },
+            {
+              "letter": 13,
+              "margin": 38.34894847333419
+            },
+            {
+              "letter": 18,
+              "margin": 38.97562284148162
+            },
+            {
+              "letter": 26,
+              "margin": 44.47932084266347
+            }
+          ],
+          "reruns": [
+            {
+              "build_seconds": 21.834140374907292,
+              "elapsed": 24.573855665978044,
+              "letter": 19,
+              "margin": 18.92451022956513,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                17,
+                14,
+                18,
+                13,
+                7
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154291,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-01-proposal.json",
+                "sha256": "b7e007392a0bb90cdbf3a07539d537afd2f7ccc156ea3dccb1ea4a7c47b9d473"
+              },
+              "rerun": 1,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 52236,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 624,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-01.json",
+                "sha256": "ed14c1eaf396042a508adc0452287bdd1bd7e00dbb42a52ca1af4fbc67ec362b"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 25.076475,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 24.685064,
+                "finished_utc": "2026-11-23T19:25:43.903+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-01",
+                "launched_utc": "2026-11-23T19:25:18.826+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-01-984831930.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 692551680,
+                "peak_sampled_threads": 1,
+                "pid": 76604,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 25.08
+            },
+            {
+              "build_seconds": 21.938134959083982,
+              "elapsed": 24.559928792063147,
+              "letter": 14,
+              "margin": 27.20232089617807,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                17,
+                14,
+                18,
+                13,
+                7
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154291,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-02-proposal.json",
+                "sha256": "79df63df4aed334676728d07d4608693cdfc80f53d535f00025e798f38252b89"
+              },
+              "rerun": 2,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 52336,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 624,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-02.json",
+                "sha256": "4932ff4176f5be44087776933a0fc1a5ffb8ffe88f4d453e027941ebba8c819c"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 25.335296,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 24.735970000000002,
+                "finished_utc": "2026-11-23T19:26:09.255+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-02",
+                "launched_utc": "2026-11-23T19:25:43.919+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-02-984857023.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 690765824,
+                "peak_sampled_threads": 1,
+                "pid": 76778,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 25.339
+            },
+            {
+              "build_seconds": 22.051565957954153,
+              "elapsed": 24.72589808399789,
+              "letter": 17,
+              "margin": 27.98584318760325,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                17,
+                14,
+                18,
+                13,
+                7
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154291,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-03-proposal.json",
+                "sha256": "9a11258393450d0e4491d467f256a7e4fe8d882d11a822b34638dfb589f68b4d"
+              },
+              "rerun": 3,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 42241,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 623,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-03.json",
+                "sha256": "33c3ec640e1bfb92d1429f314eaaf81ce6e962cf7be48352bcdecb960654257e"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 25.395935,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 24.674948,
+                "finished_utc": "2026-11-23T19:26:34.669+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-03",
+                "launched_utc": "2026-11-23T19:26:09.273+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-03-984882377.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 691830784,
+                "peak_sampled_threads": 1,
+                "pid": 76961,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 25.4
+            },
+            {
+              "build_seconds": 22.40577391698025,
+              "elapsed": 31.758651915937662,
+              "letter": 4,
+              "margin": 37.47943040953901,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                17,
+                14,
+                18,
+                13,
+                7
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154291,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-04-proposal.json",
+                "sha256": "85621a63cf8386b9b596505edece0cd992b716a9abbca4db38f99b2c5c794b60"
+              },
+              "rerun": 4,
+              "sat": {
+                "conflicts": 629,
+                "decisions": 87838,
+                "propagations": 1083249,
+                "restarts": 22
+              },
+              "snapshot": {
+                "bytes": 632,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-04.json",
+                "sha256": "e23b39fdcc35e5f127b158067bfa6d4e021d99925822d824d48b8d3004910157"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 32.44322,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 31.539728,
+                "finished_utc": "2026-11-23T19:27:07.132+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-04",
+                "launched_utc": "2026-11-23T19:26:34.689+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-04-984907792.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1233207296,
+                "peak_sampled_threads": 1,
+                "pid": 77136,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 32.447
+            },
+            {
+              "build_seconds": 22.379642084008083,
+              "elapsed": 33.01293437497225,
+              "letter": 7,
+              "margin": 37.794682195625235,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                17,
+                14,
+                18,
+                13,
+                7
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154291,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-05-proposal.json",
+                "sha256": "8d56a954d82541fd1d09e7fb6694de790d736ebcc171bce50a15d7d0ddf7973b"
+              },
+              "rerun": 5,
+              "sat": {
+                "conflicts": 1216,
+                "decisions": 297501,
+                "propagations": 3855325,
+                "restarts": 80
+              },
+              "snapshot": {
+                "bytes": 634,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-05.json",
+                "sha256": "df5f5ed3b26fc61f0bc355a4ff5de0a1386c62e2eb6cff518f4d3b16a8ca2614"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 33.687557,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 32.741235,
+                "finished_utc": "2026-11-23T19:27:40.839+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-05",
+                "launched_utc": "2026-11-23T19:27:07.151+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-05-984940254.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1243643904,
+                "peak_sampled_threads": 1,
+                "pid": 77362,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 33.693
+            },
+            {
+              "build_seconds": 22.573128832969815,
+              "elapsed": 31.11878637492191,
+              "letter": 13,
+              "margin": 38.34894847333419,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                17,
+                14,
+                18,
+                13,
+                7
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154291,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-06-proposal.json",
+                "sha256": "124ab53864142bd06a95bc57915803cdf45f90827703ecf42bbc7454b8dee2fa"
+              },
+              "rerun": 6,
+              "sat": {
+                "conflicts": 25,
+                "decisions": 8487,
+                "propagations": 213748,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 628,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-06.json",
+                "sha256": "300dd082d9e9765a015f5c8a25ba6e6d452ebb8c6888dd513a46a5ad4a417f08"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 31.737937,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 30.713886,
+                "finished_utc": "2026-11-23T19:28:12.596+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-06",
+                "launched_utc": "2026-11-23T19:27:40.859+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-06-984973961.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1151451136,
+                "peak_sampled_threads": 1,
+                "pid": 77603,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 31.742
+            },
+            {
+              "build_seconds": 22.26316954102367,
+              "elapsed": 34.49874712503515,
+              "letter": 18,
+              "margin": 38.97562284148162,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                17,
+                14,
+                18,
+                13,
+                7
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154291,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-07-proposal.json",
+                "sha256": "0ff5156137782a1017179e76af311aa54c956118509b1736f9d1183ac91c986c"
+              },
+              "rerun": 7,
+              "sat": {
+                "conflicts": 1512,
+                "decisions": 339674,
+                "propagations": 5319186,
+                "restarts": 61
+              },
+              "snapshot": {
+                "bytes": 633,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-07.json",
+                "sha256": "55b4e594c786ba7c36a5f5bd4fc0791905b92b10b0bde07b3e9611880ea3eaa1"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 35.078487,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 33.997334,
+                "finished_utc": "2026-11-23T19:28:47.694+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-07",
+                "launched_utc": "2026-11-23T19:28:12.615+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-07-985005718.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1267286016,
+                "peak_sampled_threads": 1,
+                "pid": 77824,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 35.083
+            },
+            {
+              "build_seconds": 22.47285862499848,
+              "elapsed": 25.242352542001754,
+              "letter": 26,
+              "margin": 44.47932084266347,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                17,
+                14,
+                18,
+                13,
+                7
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154291,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-08-proposal.json",
+                "sha256": "950b36be259bb1d180c145b8674fed605ed8cad802d4de6078e360cc91fb37fc"
+              },
+              "rerun": 8,
+              "sat": {
+                "conflicts": 1,
+                "decisions": 0,
+                "propagations": 18858,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 623,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-08.json",
+                "sha256": "5915411279529924333e97366c44535f0f2d782e95d9e0d9e707633eb41e8319"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 25.929303,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 25.019698,
+                "finished_utc": "2026-11-23T19:29:13.645+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-08",
+                "launched_utc": "2026-11-23T19:28:47.716+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810-shuffle/P8F-08-985040818.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 686047232,
+                "peak_sampled_threads": 1,
+                "pid": 78069,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 25.933
+            }
+          ],
+          "route": null,
+          "status": "RESTRICTED_EXHAUSTED"
+        }
+      },
+      "proposal": {
+        "identical_supplied_prefix": "37-sealed-en0-810",
+        "pins": [
+          26,
+          4,
+          19,
+          17,
+          14,
+          18,
+          13,
+          7
+        ],
+        "prefix_hits": 680,
+        "proposal": {
+          "bytes": 154291,
+          "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en0-810/proposal.json",
+          "sha256": "bb0d0ea431c3d8af303ecc7cddee5be37558826a24dc5af46e9fda837090c43e"
+        },
+        "smoother": {
+          "all_observations_per_pass": 810,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.09678361344945963,
+          "iterations": 480,
+          "seconds": 102.66944166703615
+        }
+      }
+    },
+    "37-sealed-en1-810": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 21.821909375023097,
+          "elapsed": 30.341782042058185,
+          "grade": null,
+          "nominal_cap": 900,
+          "pins": [
+            26,
+            4,
+            19,
+            8,
+            18,
+            13,
+            17,
+            14
+          ],
+          "prefix_models": 0,
+          "sat": {
+            "conflicts": 106,
+            "decisions": 9568,
+            "propagations": 295232,
+            "restarts": 1
+          },
+          "snapshot": {
+            "bytes": 630,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8.json",
+            "sha256": "e97c7b22fef0fdb8fca2942850b450c27ccb7261ed7a2cdc5383387f25b5bbc5"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 30.98678,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 29.811591,
+            "finished_utc": "2026-11-23T19:18:31.808+00:00",
+            "free_bytes_before": 165478400000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T19:18:00.821+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8-984393926.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1130004480,
+            "peak_sampled_threads": 1,
+            "pid": 73351,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 30.991
+        },
+        "P8F": {
+          "build_seconds": 22.39456783409696,
+          "elapsed": 50.955427667009644,
+          "ending": {
+            "distinct_readings": 8113,
+            "key_index": 1048258,
+            "legal_keys": 355900,
+            "max_difference_key_index": 1048377,
+            "max_single_reading_differences": 16,
+            "menu_keys": 1255596,
+            "physical": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "scan": {
+              "distinct_readings": 8113,
+              "legal_keys": 355900,
+              "menu_keys": 1255596,
+              "readings": {
+                "bytes": 9248742,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01-equivalent.readings.txt",
+                "sha256": "b1de47fcf5b522ae6c3a0b6ef72470af4b972f12977bcc3bff27118a043d7cf8"
+              },
+              "timing": {
+                "awake_seconds": 4.702597,
+                "cap_awake_seconds": 35,
+                "cpu_seconds": 4.307078000000001,
+                "finished_utc": "2026-11-23T19:19:27.962+00:00",
+                "free_bytes_before": 165478400000,
+                "label": "P8F-01-equivalent",
+                "launched_utc": "2026-11-23T19:19:23.260+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01-equivalent-984476364.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 26771456,
+                "peak_sampled_threads": 1,
+                "pid": 73965,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              }
+            },
+            "score": {
+              "mean_log2": -1.8477508329378556,
+              "scored_windows": 20,
+              "stock_mean_log2": -10.991491819935222,
+              "tied_keys": 1
+            },
+            "score_timing": {
+              "awake_seconds": 5.973741,
+              "cap_awake_seconds": 35,
+              "cpu_seconds": 5.621278,
+              "finished_utc": "2026-11-23T19:19:35.099+00:00",
+              "free_bytes_before": 165068800000,
+              "label": "P8F-01-score",
+              "launched_utc": "2026-11-23T19:19:29.125+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01-score-984482229.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 588644352,
+              "peak_sampled_threads": 1,
+              "pid": 74008,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            },
+            "snapshot": {
+              "bytes": 25156,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01-selected.json",
+              "sha256": "897bd8bc0ebdf1662e27c3bbc5ebdfb69201292ad415fb9fe0834de5deba6447"
+            },
+            "status": "COMPLETE",
+            "variable_positions": 17
+          },
+          "first_replay_seconds": 50.95542029209901,
+          "grade": {
+            "ciphertext_equivalent": true,
+            "correct": 1027,
+            "decoded": true,
+            "exact_move_entries": 987,
+            "exact_move_rows": 25,
+            "exact_reset_names": 37,
+            "forward": true,
+            "hidden": 217,
+            "hidden_correct": 217,
+            "legal_distinct_key": true,
+            "letters": 1027,
+            "messages": 9,
+            "move_entries": 999,
+            "move_rows": 27,
+            "reset_names": 37,
+            "residuals": [],
+            "reverse": true,
+            "text_sha256": "2c7cff8287ccd304fe649b6a5da748250d2f371891990c0dd13af926134eb65d",
+            "total": 1027
+          },
+          "nominal_cap": 150,
+          "order": [
+            {
+              "letter": 14,
+              "margin": 18.693764191591406
+            },
+            {
+              "letter": 17,
+              "margin": 26.038532434139196
+            },
+            {
+              "letter": 19,
+              "margin": 29.98969095957304
+            },
+            {
+              "letter": 13,
+              "margin": 38.12093770319042
+            },
+            {
+              "letter": 18,
+              "margin": 38.842479589777504
+            },
+            {
+              "letter": 8,
+              "margin": 39.96604652356941
+            },
+            {
+              "letter": 4,
+              "margin": 41.29754957504867
+            },
+            {
+              "letter": 26,
+              "margin": 43.85459473122904
+            }
+          ],
+          "physical": {
+            "decoded": true,
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "pins": [
+            26,
+            4,
+            19,
+            8,
+            18,
+            13,
+            17,
+            14
+          ],
+          "prefix_models": 27,
+          "replaced_pin": 14,
+          "reruns": [
+            {
+              "build_seconds": 22.39456783409696,
+              "elapsed": 50.955427667009644,
+              "ending": {
+                "distinct_readings": 8113,
+                "key_index": 1048258,
+                "legal_keys": 355900,
+                "max_difference_key_index": 1048377,
+                "max_single_reading_differences": 16,
+                "menu_keys": 1255596,
+                "physical": {
+                  "decoded": true,
+                  "forward": true,
+                  "letters": 1027,
+                  "messages": 9,
+                  "reverse": true
+                },
+                "scan": {
+                  "distinct_readings": 8113,
+                  "legal_keys": 355900,
+                  "menu_keys": 1255596,
+                  "readings": {
+                    "bytes": 9248742,
+                    "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01-equivalent.readings.txt",
+                    "sha256": "b1de47fcf5b522ae6c3a0b6ef72470af4b972f12977bcc3bff27118a043d7cf8"
+                  },
+                  "timing": {
+                    "awake_seconds": 4.702597,
+                    "cap_awake_seconds": 35,
+                    "cpu_seconds": 4.307078000000001,
+                    "finished_utc": "2026-11-23T19:19:27.962+00:00",
+                    "free_bytes_before": 165478400000,
+                    "label": "P8F-01-equivalent",
+                    "launched_utc": "2026-11-23T19:19:23.260+00:00",
+                    "log": {
+                      "bytes": 0,
+                      "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01-equivalent-984476364.log",
+                      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                    },
+                    "peak_rss_bytes": 26771456,
+                    "peak_sampled_threads": 1,
+                    "pid": 73965,
+                    "reaped": true,
+                    "returncode": 0,
+                    "watchdog": null
+                  }
+                },
+                "score": {
+                  "mean_log2": -1.8477508329378556,
+                  "scored_windows": 20,
+                  "stock_mean_log2": -10.991491819935222,
+                  "tied_keys": 1
+                },
+                "score_timing": {
+                  "awake_seconds": 5.973741,
+                  "cap_awake_seconds": 35,
+                  "cpu_seconds": 5.621278,
+                  "finished_utc": "2026-11-23T19:19:35.099+00:00",
+                  "free_bytes_before": 165068800000,
+                  "label": "P8F-01-score",
+                  "launched_utc": "2026-11-23T19:19:29.125+00:00",
+                  "log": {
+                    "bytes": 0,
+                    "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01-score-984482229.log",
+                    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  "peak_rss_bytes": 588644352,
+                  "peak_sampled_threads": 1,
+                  "pid": 74008,
+                  "reaped": true,
+                  "returncode": 0,
+                  "watchdog": null
+                },
+                "snapshot": {
+                  "bytes": 25156,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01-selected.json",
+                  "sha256": "897bd8bc0ebdf1662e27c3bbc5ebdfb69201292ad415fb9fe0834de5deba6447"
+                },
+                "status": "COMPLETE",
+                "variable_positions": 17
+              },
+              "first_replay_seconds": 50.95542029209901,
+              "letter": 14,
+              "margin": 18.693764191591406,
+              "nominal_cap": 150,
+              "physical": {
+                "decoded": true,
+                "forward": true,
+                "letters": 1027,
+                "messages": 9,
+                "reverse": true
+              },
+              "pins": [
+                26,
+                4,
+                19,
+                8,
+                18,
+                13,
+                17,
+                14
+              ],
+              "prefix_models": 27,
+              "proposal": {
+                "bytes": 154298,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01-proposal.json",
+                "sha256": "cef7ac378b6e78cb33ba72d37e25dc5a2d01161e1a4898460314c1112d4df70e"
+              },
+              "rerun": 1,
+              "sat": {
+                "conflicts": 15512,
+                "decisions": 540358,
+                "propagations": 23175665,
+                "restarts": 404
+              },
+              "snapshot": {
+                "bytes": 29629,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01.json",
+                "sha256": "d7f92eaff6f5b280c898129a5dc280f4870fc9924cc69beccbb669d4100b743f"
+              },
+              "status": "REPLAY",
+              "suffix_clauses": 26,
+              "text_sha256": "2c7cff8287ccd304fe649b6a5da748250d2f371891990c0dd13af926134eb65d",
+              "timing": {
+                "awake_seconds": 51.397399,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 49.950113,
+                "finished_utc": "2026-11-23T19:19:23.227+00:00",
+                "free_bytes_before": 165478400000,
+                "label": "P8F-01",
+                "launched_utc": "2026-11-23T19:18:31.830+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01-984424934.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1576321024,
+                "peak_sampled_threads": 1,
+                "pid": 73600,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 63.311
+            }
+          ],
+          "route": "P8F-01",
+          "sat": {
+            "conflicts": 15512,
+            "decisions": 540358,
+            "propagations": 23175665,
+            "restarts": 404
+          },
+          "snapshot": {
+            "bytes": 29629,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01.json",
+            "sha256": "d7f92eaff6f5b280c898129a5dc280f4870fc9924cc69beccbb669d4100b743f"
+          },
+          "status": "REPLAY",
+          "suffix_clauses": 26,
+          "text_sha256": "2c7cff8287ccd304fe649b6a5da748250d2f371891990c0dd13af926134eb65d",
+          "timing": {
+            "awake_seconds": 51.397399,
+            "cap_awake_seconds": 150,
+            "cpu_seconds": 49.950113,
+            "finished_utc": "2026-11-23T19:19:23.227+00:00",
+            "free_bytes_before": 165478400000,
+            "label": "P8F-01",
+            "launched_utc": "2026-11-23T19:18:31.830+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/P8F-01-984424934.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1576321024,
+            "peak_sampled_threads": 1,
+            "pid": 73600,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 63.311
+        }
+      },
+      "proposal": {
+        "awake_seconds": 108.52261020801961,
+        "pins": [
+          26,
+          4,
+          19,
+          8,
+          18,
+          13,
+          17,
+          14
+        ],
+        "planted": {
+          "all_true_ranks": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            71190,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            175,
+            1,
+            217,
+            1,
+            39960,
+            1
+          ],
+          "pin_ranks": {
+            "4": 1,
+            "8": 1,
+            "13": 1,
+            "14": 2,
+            "17": 1,
+            "18": 1,
+            "19": 1,
+            "26": 1
+          },
+          "receipt": {
+            "bytes": 25636,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/opened-ranks.txt",
+            "sha256": "0848623e9e3fe310dbadf2d8d8bb53971f95025158b3eb6ae159679fc475fd8a"
+          },
+          "reset_names_correct": 35,
+          "timing": {
+            "awake_seconds": 1.152053,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.708235,
+            "finished_utc": "2026-11-23T19:42:18.340+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "opened-ranks",
+            "launched_utc": "2026-11-23T19:42:17.188+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/opened-ranks-985850290.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52346880,
+            "peak_sampled_threads": 1,
+            "pid": 82879,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "used_rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            26
+          ]
+        },
+        "prefix_hits": 610,
+        "proposal": {
+          "bytes": 154298,
+          "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/proposal.json",
+          "sha256": "5269542cb0871af975e98ba227e7bfb1674801f3420407a29dc7cefe8c72f319"
+        },
+        "smoother": {
+          "all_observations_per_pass": 810,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.09081483501879821,
+          "iterations": 480,
+          "seconds": 101.09374179202132
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 0.817656,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.64624,
+            "finished_utc": "2026-11-23T19:18:00.788+00:00",
+            "free_bytes_before": 165478400000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T19:17:59.971+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/rank-984393075.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52346880,
+            "peak_sampled_threads": 1,
+            "pid": 73341,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 1.163892,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.820224,
+            "finished_utc": "2026-11-23T19:17:59.967+00:00",
+            "free_bytes_before": 165478400000,
+            "label": "round",
+            "launched_utc": "2026-11-23T19:17:58.803+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/round-984391907.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 2048000,
+            "peak_sampled_threads": 1,
+            "pid": 73330,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smooth": {
+            "awake_seconds": 106.50154,
+            "cap_awake_seconds": 595.9999607499922,
+            "cpu_seconds": 103.896237,
+            "finished_utc": "2026-11-23T19:17:58.799+00:00",
+            "free_bytes_before": 165478400000,
+            "label": "smooth",
+            "launched_utc": "2026-11-23T19:16:12.298+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/smooth-984285402.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 106463232,
+            "peak_sampled_threads": 1,
+            "pid": 72571,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      }
+    },
+    "37-sealed-en1-810-shuffle": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 22.228971125092357,
+          "elapsed": 30.73083083308302,
+          "nominal_cap": 900,
+          "pins": [
+            26,
+            4,
+            19,
+            8,
+            18,
+            13,
+            17,
+            14
+          ],
+          "prefix_models": 0,
+          "sat": {
+            "conflicts": 106,
+            "decisions": 9568,
+            "propagations": 295232,
+            "restarts": 1
+          },
+          "snapshot": {
+            "bytes": 629,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8.json",
+            "sha256": "8591aeff7a01256a98083c5f96f060dd64fa3452cf3c9ba97f0924460334ae18"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 0,
+          "timing": {
+            "awake_seconds": 31.49464,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 30.410964,
+            "finished_utc": "2026-11-23T19:29:45.157+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T19:29:13.663+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8-985066765.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1169588224,
+            "peak_sampled_threads": 1,
+            "pid": 78452,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 31.5
+        },
+        "P8F": {
+          "order": [
+            {
+              "letter": 14,
+              "margin": 18.693764191591406
+            },
+            {
+              "letter": 17,
+              "margin": 26.038532434139196
+            },
+            {
+              "letter": 19,
+              "margin": 29.98969095957304
+            },
+            {
+              "letter": 13,
+              "margin": 38.12093770319042
+            },
+            {
+              "letter": 18,
+              "margin": 38.842479589777504
+            },
+            {
+              "letter": 8,
+              "margin": 39.96604652356941
+            },
+            {
+              "letter": 4,
+              "margin": 41.29754957504867
+            },
+            {
+              "letter": 26,
+              "margin": 43.85459473122904
+            }
+          ],
+          "reruns": [
+            {
+              "build_seconds": 22.31174212496262,
+              "elapsed": 49.35881658294238,
+              "letter": 14,
+              "margin": 18.693764191591406,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                8,
+                18,
+                13,
+                17,
+                14
+              ],
+              "prefix_models": 1,
+              "proposal": {
+                "bytes": 154298,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-01-proposal.json",
+                "sha256": "cef7ac378b6e78cb33ba72d37e25dc5a2d01161e1a4898460314c1112d4df70e"
+              },
+              "rerun": 1,
+              "sat": {
+                "conflicts": 15353,
+                "decisions": 516844,
+                "propagations": 22559646,
+                "restarts": 395
+              },
+              "snapshot": {
+                "bytes": 637,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-01.json",
+                "sha256": "f40bdc06073c65471d9b7916636a41a8751ac018916415f95523904120c866e7"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 1,
+              "timing": {
+                "awake_seconds": 49.803881,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 48.041417,
+                "finished_utc": "2026-11-23T19:30:34.984+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-01",
+                "launched_utc": "2026-11-23T19:29:45.180+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-01-985098283.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1558626304,
+                "peak_sampled_threads": 1,
+                "pid": 78671,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 49.808
+            },
+            {
+              "build_seconds": 22.51985420798883,
+              "elapsed": 25.519819249981083,
+              "letter": 17,
+              "margin": 26.038532434139196,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                8,
+                18,
+                13,
+                17,
+                14
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154298,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-02-proposal.json",
+                "sha256": "94909560cfee7c2598f4915c08525ee782f190f06b051becacfef32f294e59bd"
+              },
+              "rerun": 2,
+              "sat": {
+                "conflicts": 1,
+                "decisions": 0,
+                "propagations": 55292,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 623,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-02.json",
+                "sha256": "cfcb6306135ffcf6d2d8996fa53dcee563bbacf1030f8c37e1e2b0b7783c5332"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 26.230355,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 25.224717,
+                "finished_utc": "2026-11-23T19:31:01.234+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-02",
+                "launched_utc": "2026-11-23T19:30:35.004+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-02-985148106.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 684818432,
+                "peak_sampled_threads": 1,
+                "pid": 79026,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 26.235
+            },
+            {
+              "build_seconds": 22.195492916973308,
+              "elapsed": 25.07448775006924,
+              "letter": 19,
+              "margin": 29.98969095957304,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                8,
+                18,
+                13,
+                17,
+                14
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154298,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-03-proposal.json",
+                "sha256": "95d15a4782f40daee7f49942fda7ecab07b5d09fe47a0a94cdc30824782b33b0"
+              },
+              "rerun": 3,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 47734,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 623,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-03.json",
+                "sha256": "110229ed4d2480becba89e6567662f175ebbc40bb6dddf14f0f4c4770b50b901"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 25.65237,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 24.968508999999997,
+                "finished_utc": "2026-11-23T19:31:26.907+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-03",
+                "launched_utc": "2026-11-23T19:31:01.255+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-03-985174357.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 686915584,
+                "peak_sampled_threads": 1,
+                "pid": 79216,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 25.656
+            },
+            {
+              "build_seconds": 22.313919625012204,
+              "elapsed": 30.732749875052832,
+              "letter": 13,
+              "margin": 38.12093770319042,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                8,
+                18,
+                13,
+                17,
+                14
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154298,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-04-proposal.json",
+                "sha256": "f3c97bda2e3a7c31d018bc0af41bc4fde0d9172b105887cc0918b33f175ca041"
+              },
+              "rerun": 4,
+              "sat": {
+                "conflicts": 43,
+                "decisions": 9385,
+                "propagations": 223128,
+                "restarts": 1
+              },
+              "snapshot": {
+                "bytes": 629,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-04.json",
+                "sha256": "e77f164d81eaf5e08bec0916ef68fed0d3c2e7521149b7824aad9394ed4d23d6"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 31.3096,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 30.554763,
+                "finished_utc": "2026-11-23T19:31:58.229+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-04",
+                "launched_utc": "2026-11-23T19:31:26.919+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-04-985200022.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1131872256,
+                "peak_sampled_threads": 1,
+                "pid": 79393,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 31.314
+            },
+            {
+              "build_seconds": 22.34817104204558,
+              "elapsed": 31.108619500068016,
+              "letter": 18,
+              "margin": 38.842479589777504,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                8,
+                18,
+                13,
+                17,
+                14
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154298,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-05-proposal.json",
+                "sha256": "f92f14a2602b1d6531bf0d08a768c0a78b53504056759e6177687bb0ca1b9be8"
+              },
+              "rerun": 5,
+              "sat": {
+                "conflicts": 76,
+                "decisions": 9471,
+                "propagations": 253782,
+                "restarts": 1
+              },
+              "snapshot": {
+                "bytes": 628,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-05.json",
+                "sha256": "49703757e1d26948d8d87ecee364a572fc30c22f5c15837a75beb857f7561bba"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 31.890408,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 30.826832,
+                "finished_utc": "2026-11-23T19:32:30.138+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-05",
+                "launched_utc": "2026-11-23T19:31:58.248+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-05-985231351.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1140736000,
+                "peak_sampled_threads": 1,
+                "pid": 79615,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 31.895
+            },
+            {
+              "build_seconds": 22.35412087489385,
+              "elapsed": 31.253349749953486,
+              "letter": 8,
+              "margin": 39.96604652356941,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                8,
+                18,
+                13,
+                17,
+                14
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154298,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-06-proposal.json",
+                "sha256": "b296ac15fd0f76b2a88290bf98adae32b235da42a840f10d6d16ea7a3162bcf4"
+              },
+              "rerun": 6,
+              "sat": {
+                "conflicts": 106,
+                "decisions": 9568,
+                "propagations": 295232,
+                "restarts": 1
+              },
+              "snapshot": {
+                "bytes": 629,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-06.json",
+                "sha256": "2646d0f759879ff622fcdab9de23f3eadc2962de7cbcc49a53d9caa9b2e6fac0"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 32.139927,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 31.048594,
+                "finished_utc": "2026-11-23T19:33:02.297+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-06",
+                "launched_utc": "2026-11-23T19:32:30.158+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-06-985263260.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1142489088,
+                "peak_sampled_threads": 1,
+                "pid": 79833,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 32.145
+            },
+            {
+              "build_seconds": 22.31700720905792,
+              "elapsed": 30.86923958302941,
+              "letter": 4,
+              "margin": 41.29754957504867,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                8,
+                18,
+                13,
+                17,
+                14
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154298,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-07-proposal.json",
+                "sha256": "25e5bae0b8f9b178337a5595e2f52f7c2a89802ee590603ebfe56414f903a962"
+              },
+              "rerun": 7,
+              "sat": {
+                "conflicts": 106,
+                "decisions": 9651,
+                "propagations": 295007,
+                "restarts": 1
+              },
+              "snapshot": {
+                "bytes": 628,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-07.json",
+                "sha256": "570b69b969e8ced028ec1c3605415fb18c61f80582462a338c1a1c8e487a75e4"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 31.451321,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 30.584348,
+                "finished_utc": "2026-11-23T19:33:33.768+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-07",
+                "launched_utc": "2026-11-23T19:33:02.317+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-07-985295420.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1172832256,
+                "peak_sampled_threads": 1,
+                "pid": 80059,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 31.456
+            },
+            {
+              "build_seconds": 22.24822112498805,
+              "elapsed": 30.942400833009742,
+              "letter": 26,
+              "margin": 43.85459473122904,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                4,
+                19,
+                8,
+                18,
+                13,
+                17,
+                14
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154298,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-08-proposal.json",
+                "sha256": "3c54f6fc6d4fa8c07f7b28ec98c5362735c2be8e4e32fb7f805e919a0352273b"
+              },
+              "rerun": 8,
+              "sat": {
+                "conflicts": 84,
+                "decisions": 9528,
+                "propagations": 262925,
+                "restarts": 1
+              },
+              "snapshot": {
+                "bytes": 628,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-08.json",
+                "sha256": "6faebdd6ae305b18dcedd03e2cc25f21d280fbe24e212912e70a1c781a5ff6c7"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 31.550748,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 30.671042,
+                "finished_utc": "2026-11-23T19:34:05.339+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-08",
+                "launched_utc": "2026-11-23T19:33:33.788+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810-shuffle/P8F-08-985326891.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1137573888,
+                "peak_sampled_threads": 1,
+                "pid": 80321,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 31.555
+            }
+          ],
+          "route": null,
+          "status": "RESTRICTED_EXHAUSTED"
+        }
+      },
+      "proposal": {
+        "identical_supplied_prefix": "37-sealed-en1-810",
+        "pins": [
+          26,
+          4,
+          19,
+          8,
+          18,
+          13,
+          17,
+          14
+        ],
+        "prefix_hits": 610,
+        "proposal": {
+          "bytes": 154298,
+          "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-en1-810/proposal.json",
+          "sha256": "5269542cb0871af975e98ba227e7bfb1674801f3420407a29dc7cefe8c72f319"
+        },
+        "smoother": {
+          "all_observations_per_pass": 810,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.09081483501879821,
+          "iterations": 480,
+          "seconds": 101.09374179202132
+        }
+      }
+    },
+    "37-sealed-fi0-810": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 16.385689500020817,
+          "elapsed": 27.526859167031944,
+          "ending": {
+            "distinct_readings": 1,
+            "key_index": 0,
+            "legal_keys": 418527,
+            "max_difference_key_index": 0,
+            "max_single_reading_differences": 0,
+            "menu_keys": 1445962,
+            "physical": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "scan": {
+              "distinct_readings": 1,
+              "legal_keys": 418527,
+              "menu_keys": 1445962,
+              "readings": {
+                "bytes": 1059,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8-equivalent.readings.txt",
+                "sha256": "675c07b39c1642c82b5af56006558227373642a6f2c6605c02fc6f8df9e8045b"
+              },
+              "timing": {
+                "awake_seconds": 6.076634,
+                "cap_awake_seconds": 35,
+                "cpu_seconds": 5.813238999999999,
+                "finished_utc": "2026-11-23T19:21:56.335+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8-equivalent",
+                "launched_utc": "2026-11-23T19:21:50.258+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8-equivalent-984623362.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1933312,
+                "peak_sampled_threads": 1,
+                "pid": 75076,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              }
+            },
+            "score": null,
+            "score_timing": {
+              "awake_seconds": 3.351334,
+              "cap_awake_seconds": 35,
+              "cpu_seconds": 2.953522,
+              "finished_utc": "2026-11-23T19:21:59.692+00:00",
+              "free_bytes_before": 165068800000,
+              "label": "P8-score",
+              "launched_utc": "2026-11-23T19:21:56.340+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8-score-984629444.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 66519040,
+              "peak_sampled_threads": 1,
+              "pid": 75119,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            },
+            "snapshot": {
+              "bytes": 25030,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8-selected.json",
+              "sha256": "574c7b174d049884adfb79d6d4e3b3b1f79fc4837acb99f0691c948f90aa09ca"
+            },
+            "status": "COMPLETE",
+            "variable_positions": 0
+          },
+          "first_replay_seconds": 27.52685016707983,
+          "grade": {
+            "ciphertext_equivalent": true,
+            "correct": 1027,
+            "decoded": true,
+            "exact_move_entries": 962,
+            "exact_move_rows": 21,
+            "exact_reset_names": 37,
+            "forward": true,
+            "hidden": 217,
+            "hidden_correct": 217,
+            "legal_distinct_key": true,
+            "letters": 1027,
+            "messages": 9,
+            "move_entries": 999,
+            "move_rows": 27,
+            "reset_names": 37,
+            "residuals": [],
+            "reverse": true,
+            "text_sha256": "b275daa238a2286d722a5396213fd1fde69cd1bf1d85580b859aa183286741dc",
+            "total": 1027
+          },
+          "nominal_cap": 900,
+          "physical": {
+            "decoded": true,
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "pins": [
+            26,
+            11,
+            8,
+            13,
+            4,
+            18,
+            10,
+            19
+          ],
+          "prefix_models": 1,
+          "sat": {
+            "conflicts": 2899,
+            "decisions": 495555,
+            "propagations": 7500012,
+            "restarts": 231
+          },
+          "snapshot": {
+            "bytes": 29636,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8.json",
+            "sha256": "3fa9f959068aeac163700c4c604c76831c1b9ded7ed7599acfea40a85d7d096d"
+          },
+          "status": "REPLAY",
+          "suffix_clauses": 0,
+          "text_sha256": "b275daa238a2286d722a5396213fd1fde69cd1bf1d85580b859aa183286741dc",
+          "timing": {
+            "awake_seconds": 27.991487,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 26.952962,
+            "finished_utc": "2026-11-23T19:21:50.235+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T19:21:22.243+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8-984595347.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 947634176,
+            "peak_sampled_threads": 1,
+            "pid": 74879,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 37.479
+        },
+        "P8F": {
+          "build_seconds": 16.385689500020817,
+          "elapsed": 27.526859167031944,
+          "ending": {
+            "distinct_readings": 1,
+            "key_index": 0,
+            "legal_keys": 418527,
+            "max_difference_key_index": 0,
+            "max_single_reading_differences": 0,
+            "menu_keys": 1445962,
+            "physical": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "scan": {
+              "distinct_readings": 1,
+              "legal_keys": 418527,
+              "menu_keys": 1445962,
+              "readings": {
+                "bytes": 1059,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8-equivalent.readings.txt",
+                "sha256": "675c07b39c1642c82b5af56006558227373642a6f2c6605c02fc6f8df9e8045b"
+              },
+              "timing": {
+                "awake_seconds": 6.076634,
+                "cap_awake_seconds": 35,
+                "cpu_seconds": 5.813238999999999,
+                "finished_utc": "2026-11-23T19:21:56.335+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8-equivalent",
+                "launched_utc": "2026-11-23T19:21:50.258+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8-equivalent-984623362.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1933312,
+                "peak_sampled_threads": 1,
+                "pid": 75076,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              }
+            },
+            "score": null,
+            "score_timing": {
+              "awake_seconds": 3.351334,
+              "cap_awake_seconds": 35,
+              "cpu_seconds": 2.953522,
+              "finished_utc": "2026-11-23T19:21:59.692+00:00",
+              "free_bytes_before": 165068800000,
+              "label": "P8-score",
+              "launched_utc": "2026-11-23T19:21:56.340+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8-score-984629444.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 66519040,
+              "peak_sampled_threads": 1,
+              "pid": 75119,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            },
+            "snapshot": {
+              "bytes": 25030,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8-selected.json",
+              "sha256": "574c7b174d049884adfb79d6d4e3b3b1f79fc4837acb99f0691c948f90aa09ca"
+            },
+            "status": "COMPLETE",
+            "variable_positions": 0
+          },
+          "first_replay_seconds": 27.52685016707983,
+          "grade": {
+            "ciphertext_equivalent": true,
+            "correct": 1027,
+            "decoded": true,
+            "exact_move_entries": 962,
+            "exact_move_rows": 21,
+            "exact_reset_names": 37,
+            "forward": true,
+            "hidden": 217,
+            "hidden_correct": 217,
+            "legal_distinct_key": true,
+            "letters": 1027,
+            "messages": 9,
+            "move_entries": 999,
+            "move_rows": 27,
+            "reset_names": 37,
+            "residuals": [],
+            "reverse": true,
+            "text_sha256": "b275daa238a2286d722a5396213fd1fde69cd1bf1d85580b859aa183286741dc",
+            "total": 1027
+          },
+          "nominal_cap": 900,
+          "physical": {
+            "decoded": true,
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "pins": [
+            26,
+            11,
+            8,
+            13,
+            4,
+            18,
+            10,
+            19
+          ],
+          "prefix_models": 1,
+          "reruns": [],
+          "route": "P8",
+          "sat": {
+            "conflicts": 2899,
+            "decisions": 495555,
+            "propagations": 7500012,
+            "restarts": 231
+          },
+          "snapshot": {
+            "bytes": 29636,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8.json",
+            "sha256": "3fa9f959068aeac163700c4c604c76831c1b9ded7ed7599acfea40a85d7d096d"
+          },
+          "status": "REPLAY",
+          "suffix_clauses": 0,
+          "text_sha256": "b275daa238a2286d722a5396213fd1fde69cd1bf1d85580b859aa183286741dc",
+          "timing": {
+            "awake_seconds": 27.991487,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 26.952962,
+            "finished_utc": "2026-11-23T19:21:50.235+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T19:21:22.243+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/P8-984595347.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 947634176,
+            "peak_sampled_threads": 1,
+            "pid": 74879,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 37.479
+        }
+      },
+      "proposal": {
+        "awake_seconds": 107.09498379204888,
+        "pins": [
+          26,
+          11,
+          8,
+          13,
+          4,
+          18,
+          10,
+          19
+        ],
+        "planted": {
+          "all_true_ranks": [
+            1,
+            3177,
+            685,
+            1,
+            1,
+            3646,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            76065,
+            2821,
+            1,
+            77416,
+            1
+          ],
+          "pin_ranks": {
+            "4": 1,
+            "8": 1,
+            "10": 1,
+            "11": 1,
+            "13": 1,
+            "18": 1,
+            "19": 1,
+            "26": 1
+          },
+          "receipt": {
+            "bytes": 25651,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/opened-ranks.txt",
+            "sha256": "202344492c109fcc5354a99208a01d768730aade9da5263a3251fd647225c9ab"
+          },
+          "reset_names_correct": 35,
+          "timing": {
+            "awake_seconds": 1.01569,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.7072069999999999,
+            "finished_utc": "2026-11-23T19:42:19.465+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "opened-ranks",
+            "launched_utc": "2026-11-23T19:42:18.449+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/opened-ranks-985851551.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52314112,
+            "peak_sampled_threads": 1,
+            "pid": 82880,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "used_rows": [
+            0,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            24,
+            26
+          ]
+        },
+        "prefix_hits": 772,
+        "proposal": {
+          "bytes": 154290,
+          "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/proposal.json",
+          "sha256": "ec165dbcfa1ea6ef045b2317977c443bbe97c51531af2eb971b5970eefef5fa5"
+        },
+        "smoother": {
+          "all_observations_per_pass": 810,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.03307080310675821,
+          "iterations": 480,
+          "seconds": 99.34091562498361
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 0.811833,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.585277,
+            "finished_utc": "2026-11-23T19:21:22.211+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T19:21:21.399+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/rank-984594503.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52346880,
+            "peak_sampled_threads": 1,
+            "pid": 74868,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 0.871485,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.814638,
+            "finished_utc": "2026-11-23T19:21:21.397+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "round",
+            "launched_utc": "2026-11-23T19:21:20.525+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/round-984593629.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 2048000,
+            "peak_sampled_threads": 1,
+            "pid": 74859,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smooth": {
+            "awake_seconds": 105.374745,
+            "cap_awake_seconds": 595.9999640409369,
+            "cpu_seconds": 101.588797,
+            "finished_utc": "2026-11-23T19:21:20.522+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "smooth",
+            "launched_utc": "2026-11-23T19:19:35.147+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/smooth-984488251.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 106659840,
+            "peak_sampled_threads": 1,
+            "pid": 74066,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      }
+    },
+    "37-sealed-fi0-810-shuffle": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 16.55043916706927,
+          "elapsed": 27.81681624997873,
+          "nominal_cap": 900,
+          "pins": [
+            26,
+            11,
+            8,
+            13,
+            4,
+            18,
+            10,
+            19
+          ],
+          "prefix_models": 1,
+          "sat": {
+            "conflicts": 2899,
+            "decisions": 495555,
+            "propagations": 7528302,
+            "restarts": 231
+          },
+          "snapshot": {
+            "bytes": 633,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8.json",
+            "sha256": "c6667403ee1974e20c221d5a87a33fb5312097ef532a4ab111b82dea19ef8fc3"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 1,
+          "timing": {
+            "awake_seconds": 28.415424,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 27.435881000000002,
+            "finished_utc": "2026-11-23T19:34:33.775+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T19:34:05.360+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8-985358463.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 928448512,
+            "peak_sampled_threads": 1,
+            "pid": 80536,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 28.418
+        },
+        "P8F": {
+          "order": [
+            {
+              "letter": 19,
+              "margin": 25.29841630143864
+            },
+            {
+              "letter": 11,
+              "margin": 28.749014607023597
+            },
+            {
+              "letter": 13,
+              "margin": 34.73235241252344
+            },
+            {
+              "letter": 10,
+              "margin": 38.282629395422624
+            },
+            {
+              "letter": 18,
+              "margin": 38.92076824447923
+            },
+            {
+              "letter": 4,
+              "margin": 39.626012447344266
+            },
+            {
+              "letter": 8,
+              "margin": 40.169168750394775
+            },
+            {
+              "letter": 26,
+              "margin": 43.065621765965375
+            }
+          ],
+          "reruns": [
+            {
+              "build_seconds": 16.629312917008065,
+              "elapsed": 19.352732166997157,
+              "letter": 19,
+              "margin": 25.29841630143864,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                11,
+                8,
+                13,
+                4,
+                18,
+                10,
+                19
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154290,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-01-proposal.json",
+                "sha256": "cfaeccba627ff0f85dc11e7d8836cf1e9744573597a0fe332fd2569e18b37289"
+              },
+              "rerun": 1,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 30908,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 622,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-01.json",
+                "sha256": "1d8b1cbef10a2e3cd216806dec32ccaecc3f887457b43ea96f74c8f40bf127f7"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 19.833618,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 19.210542999999998,
+                "finished_utc": "2026-11-23T19:34:53.623+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-01",
+                "launched_utc": "2026-11-23T19:34:33.789+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-01-985386892.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 550879232,
+                "peak_sampled_threads": 1,
+                "pid": 80741,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 19.838
+            },
+            {
+              "build_seconds": 16.72386462497525,
+              "elapsed": 19.479510208009742,
+              "letter": 11,
+              "margin": 28.749014607023597,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                11,
+                8,
+                13,
+                4,
+                18,
+                10,
+                19
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154290,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-02-proposal.json",
+                "sha256": "347b140b0ee36fa3593099bde86ca1a3a595dfcb7755ab850d1318c44fafb28e"
+              },
+              "rerun": 2,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 5688,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 620,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-02.json",
+                "sha256": "d64312436314e8d254c406defb37cc1e26bebe7a07d1f965a3ddc439600fd822"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 20.090063,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 19.343086,
+                "finished_utc": "2026-11-23T19:35:13.734+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-02",
+                "launched_utc": "2026-11-23T19:34:53.644+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-02-985406746.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 552140800,
+                "peak_sampled_threads": 1,
+                "pid": 80884,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 20.095
+            },
+            {
+              "build_seconds": 16.464062292012386,
+              "elapsed": 25.979622249957174,
+              "letter": 13,
+              "margin": 34.73235241252344,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                11,
+                8,
+                13,
+                4,
+                18,
+                10,
+                19
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154290,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-03-proposal.json",
+                "sha256": "3c9ff6e3f0d2d98cc6e8af723ec483b4ca03afe7ab37397372ccbd45c9ac256c"
+              },
+              "rerun": 3,
+              "sat": {
+                "conflicts": 1680,
+                "decisions": 419988,
+                "propagations": 3753819,
+                "restarts": 140
+              },
+              "snapshot": {
+                "bytes": 634,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-03.json",
+                "sha256": "4ca3aa827e78c7e116381a9cc1cba3cdd7368841491cb9782da0c0eaf0fe574c"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 26.524343,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 25.622255,
+                "finished_utc": "2026-11-23T19:35:40.278+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-03",
+                "launched_utc": "2026-11-23T19:35:13.754+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-03-985426857.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 903430144,
+                "peak_sampled_threads": 1,
+                "pid": 81022,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 26.528
+            },
+            {
+              "build_seconds": 16.77637187507935,
+              "elapsed": 19.607235291972756,
+              "letter": 10,
+              "margin": 38.282629395422624,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                11,
+                8,
+                13,
+                4,
+                18,
+                10,
+                19
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154290,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-04-proposal.json",
+                "sha256": "ac6bf9350b583ab1ddddad2bd19380aad01c90210447d8df541d6f9b5b3cac1c"
+              },
+              "rerun": 4,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 27375,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 621,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-04.json",
+                "sha256": "bde4fdf3634484b56f093566a28b5178d337c17c79941a386a27b45d3b4f7855"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 20.114761,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 19.575059999999997,
+                "finished_utc": "2026-11-23T19:36:00.413+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-04",
+                "launched_utc": "2026-11-23T19:35:40.298+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-04-985453401.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 552910848,
+                "peak_sampled_threads": 1,
+                "pid": 81213,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 20.118
+            },
+            {
+              "build_seconds": 16.480836750008166,
+              "elapsed": 19.38215287507046,
+              "letter": 18,
+              "margin": 38.92076824447923,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                11,
+                8,
+                13,
+                4,
+                18,
+                10,
+                19
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154290,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-05-proposal.json",
+                "sha256": "c939a6d5f02e183ffcb450c3147246e9cfac5455bfeeba51361fa3c5b69428cc"
+              },
+              "rerun": 5,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 27375,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 621,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-05.json",
+                "sha256": "3c9b4eb5f17496bc0df0b6aff7109c3191eba991f734265dae77e38b6653e44c"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 20.08129,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 19.214772,
+                "finished_utc": "2026-11-23T19:36:20.515+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-05",
+                "launched_utc": "2026-11-23T19:36:00.434+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-05-985473536.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 552845312,
+                "peak_sampled_threads": 1,
+                "pid": 81348,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 20.086
+            },
+            {
+              "build_seconds": 16.565478791948408,
+              "elapsed": 19.368763375096023,
+              "letter": 4,
+              "margin": 39.626012447344266,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                11,
+                8,
+                13,
+                4,
+                18,
+                10,
+                19
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154290,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-06-proposal.json",
+                "sha256": "661ca9d9b5060acb543ae1565655eef7e6548d864bc25e9fa0c22611b30c132e"
+              },
+              "rerun": 6,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 18714,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 622,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-06.json",
+                "sha256": "98c7ca260e1c7bbd84dd48ba3eec8a73687d60b4d628b4ff354ddfcf39a5ba6c"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 19.848218,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 19.333938999999997,
+                "finished_utc": "2026-11-23T19:36:40.384+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-06",
+                "launched_utc": "2026-11-23T19:36:20.536+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-06-985493639.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 552337408,
+                "peak_sampled_threads": 1,
+                "pid": 81492,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 19.851
+            },
+            {
+              "build_seconds": 16.540518542053178,
+              "elapsed": 19.32736020802986,
+              "letter": 8,
+              "margin": 40.169168750394775,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                11,
+                8,
+                13,
+                4,
+                18,
+                10,
+                19
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154290,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-07-proposal.json",
+                "sha256": "58eaf2f8f9e6e3da6beda339553cc1c3e9c179d8940737f6774ff68a0e834be9"
+              },
+              "rerun": 7,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 9859,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 620,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-07.json",
+                "sha256": "583fe7b681c1c5518535ff338f8e08ca0e7aa95e5fb023d405df0788e85fe0fb"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 20.086565,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 19.244495999999998,
+                "finished_utc": "2026-11-23T19:37:00.489+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-07",
+                "launched_utc": "2026-11-23T19:36:40.403+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-07-985513505.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 552091648,
+                "peak_sampled_threads": 1,
+                "pid": 81638,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 20.091
+            },
+            {
+              "build_seconds": 16.690197207964957,
+              "elapsed": 19.510205999948084,
+              "letter": 26,
+              "margin": 43.065621765965375,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                11,
+                8,
+                13,
+                4,
+                18,
+                10,
+                19
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154290,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-08-proposal.json",
+                "sha256": "cbebb8a55017e4bbbd9ad95d98a286f1c1e2f2852bff2d862b12360164f8f62f"
+              },
+              "rerun": 8,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 33,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 619,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-08.json",
+                "sha256": "502efcf542423b9ee46260189cc558fbd379656901fbd3b4368f212944d39759"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 19.996977,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 19.431737,
+                "finished_utc": "2026-11-23T19:37:20.506+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-08",
+                "launched_utc": "2026-11-23T19:37:00.509+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810-shuffle/P8F-08-985533612.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 549912576,
+                "peak_sampled_threads": 1,
+                "pid": 81976,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 20.001
+            }
+          ],
+          "route": null,
+          "status": "RESTRICTED_EXHAUSTED"
+        }
+      },
+      "proposal": {
+        "identical_supplied_prefix": "37-sealed-fi0-810",
+        "pins": [
+          26,
+          11,
+          8,
+          13,
+          4,
+          18,
+          10,
+          19
+        ],
+        "prefix_hits": 772,
+        "proposal": {
+          "bytes": 154290,
+          "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi0-810/proposal.json",
+          "sha256": "ec165dbcfa1ea6ef045b2317977c443bbe97c51531af2eb971b5970eefef5fa5"
+        },
+        "smoother": {
+          "all_observations_per_pass": 810,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.03307080310675821,
+          "iterations": 480,
+          "seconds": 99.34091562498361
+        }
+      }
+    },
+    "37-sealed-fi1-810": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 21.2647393749794,
+          "elapsed": 46.70138929109089,
+          "ending": {
+            "distinct_readings": 563,
+            "key_index": 1236855,
+            "legal_keys": 6542,
+            "max_difference_key_index": 1239796,
+            "max_single_reading_differences": 14,
+            "menu_keys": 1445962,
+            "physical": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "scan": {
+              "distinct_readings": 563,
+              "legal_keys": 6542,
+              "menu_keys": 1445962,
+              "readings": {
+                "bytes": 641459,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8-equivalent.readings.txt",
+                "sha256": "c8ada3a6d91908d47d5a4fb4313fd7b2516d1cdb8a93ade2d4cb1dfd59919d6f"
+              },
+              "timing": {
+                "awake_seconds": 3.780257,
+                "cap_awake_seconds": 35,
+                "cpu_seconds": 3.4765260000000002,
+                "finished_utc": "2026-11-23T19:24:36.647+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8-equivalent",
+                "launched_utc": "2026-11-23T19:24:32.867+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8-equivalent-984785970.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 2752512,
+                "peak_sampled_threads": 1,
+                "pid": 76278,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              }
+            },
+            "score": {
+              "mean_log2": -7.074261895092364,
+              "scored_windows": 21,
+              "stock_mean_log2": -11.208838703357245,
+              "tied_keys": 1
+            },
+            "score_timing": {
+              "awake_seconds": 3.632261,
+              "cap_awake_seconds": 35,
+              "cpu_seconds": 3.337119,
+              "finished_utc": "2026-11-23T19:24:40.377+00:00",
+              "free_bytes_before": 165068800000,
+              "label": "P8-score",
+              "launched_utc": "2026-11-23T19:24:36.745+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8-score-984789849.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 545931264,
+              "peak_sampled_threads": 1,
+              "pid": 76302,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            },
+            "snapshot": {
+              "bytes": 25138,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8-selected.json",
+              "sha256": "13b6e3153c3ab4b07087cabb25dbdaa9e48f919362ccd7e613af6c9b6edf0a1d"
+            },
+            "status": "COMPLETE",
+            "variable_positions": 21
+          },
+          "first_replay_seconds": 46.70138229103759,
+          "grade": {
+            "ciphertext_equivalent": true,
+            "correct": 1026,
+            "decoded": true,
+            "exact_move_entries": 987,
+            "exact_move_rows": 25,
+            "exact_reset_names": 37,
+            "forward": true,
+            "hidden": 217,
+            "hidden_correct": 216,
+            "legal_distinct_key": true,
+            "letters": 1027,
+            "messages": 9,
+            "move_entries": 999,
+            "move_rows": 27,
+            "reset_names": 37,
+            "residuals": [
+              [
+                7,
+                108,
+                11,
+                17
+              ]
+            ],
+            "reverse": true,
+            "text_sha256": "a004916f8a53564a7e03d4a64dec17e1cfc6c97fe650801d372b3355b11a44cd",
+            "total": 1027
+          },
+          "nominal_cap": 900,
+          "physical": {
+            "decoded": true,
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "pins": [
+            26,
+            19,
+            10,
+            8,
+            11,
+            13,
+            4,
+            20
+          ],
+          "prefix_models": 15,
+          "sat": {
+            "conflicts": 7865,
+            "decisions": 1287780,
+            "propagations": 20366117,
+            "restarts": 351
+          },
+          "snapshot": {
+            "bytes": 29608,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8.json",
+            "sha256": "0c84c3328499b7cb1bdd85ea6ea0b2889ccd39345420df9a099fbf13bedef1e1"
+          },
+          "status": "REPLAY",
+          "suffix_clauses": 14,
+          "text_sha256": "a004916f8a53564a7e03d4a64dec17e1cfc6c97fe650801d372b3355b11a44cd",
+          "timing": {
+            "awake_seconds": 47.014743,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 45.55533,
+            "finished_utc": "2026-11-23T19:24:32.838+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T19:23:45.823+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8-984738927.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1494990848,
+            "peak_sampled_threads": 1,
+            "pid": 75938,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 54.584
+        },
+        "P8F": {
+          "build_seconds": 21.2647393749794,
+          "elapsed": 46.70138929109089,
+          "ending": {
+            "distinct_readings": 563,
+            "key_index": 1236855,
+            "legal_keys": 6542,
+            "max_difference_key_index": 1239796,
+            "max_single_reading_differences": 14,
+            "menu_keys": 1445962,
+            "physical": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "scan": {
+              "distinct_readings": 563,
+              "legal_keys": 6542,
+              "menu_keys": 1445962,
+              "readings": {
+                "bytes": 641459,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8-equivalent.readings.txt",
+                "sha256": "c8ada3a6d91908d47d5a4fb4313fd7b2516d1cdb8a93ade2d4cb1dfd59919d6f"
+              },
+              "timing": {
+                "awake_seconds": 3.780257,
+                "cap_awake_seconds": 35,
+                "cpu_seconds": 3.4765260000000002,
+                "finished_utc": "2026-11-23T19:24:36.647+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8-equivalent",
+                "launched_utc": "2026-11-23T19:24:32.867+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8-equivalent-984785970.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 2752512,
+                "peak_sampled_threads": 1,
+                "pid": 76278,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              }
+            },
+            "score": {
+              "mean_log2": -7.074261895092364,
+              "scored_windows": 21,
+              "stock_mean_log2": -11.208838703357245,
+              "tied_keys": 1
+            },
+            "score_timing": {
+              "awake_seconds": 3.632261,
+              "cap_awake_seconds": 35,
+              "cpu_seconds": 3.337119,
+              "finished_utc": "2026-11-23T19:24:40.377+00:00",
+              "free_bytes_before": 165068800000,
+              "label": "P8-score",
+              "launched_utc": "2026-11-23T19:24:36.745+00:00",
+              "log": {
+                "bytes": 0,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8-score-984789849.log",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              "peak_rss_bytes": 545931264,
+              "peak_sampled_threads": 1,
+              "pid": 76302,
+              "reaped": true,
+              "returncode": 0,
+              "watchdog": null
+            },
+            "snapshot": {
+              "bytes": 25138,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8-selected.json",
+              "sha256": "13b6e3153c3ab4b07087cabb25dbdaa9e48f919362ccd7e613af6c9b6edf0a1d"
+            },
+            "status": "COMPLETE",
+            "variable_positions": 21
+          },
+          "first_replay_seconds": 46.70138229103759,
+          "grade": {
+            "ciphertext_equivalent": true,
+            "correct": 1026,
+            "decoded": true,
+            "exact_move_entries": 987,
+            "exact_move_rows": 25,
+            "exact_reset_names": 37,
+            "forward": true,
+            "hidden": 217,
+            "hidden_correct": 216,
+            "legal_distinct_key": true,
+            "letters": 1027,
+            "messages": 9,
+            "move_entries": 999,
+            "move_rows": 27,
+            "reset_names": 37,
+            "residuals": [
+              [
+                7,
+                108,
+                11,
+                17
+              ]
+            ],
+            "reverse": true,
+            "text_sha256": "a004916f8a53564a7e03d4a64dec17e1cfc6c97fe650801d372b3355b11a44cd",
+            "total": 1027
+          },
+          "nominal_cap": 900,
+          "physical": {
+            "decoded": true,
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "pins": [
+            26,
+            19,
+            10,
+            8,
+            11,
+            13,
+            4,
+            20
+          ],
+          "prefix_models": 15,
+          "reruns": [],
+          "route": "P8",
+          "sat": {
+            "conflicts": 7865,
+            "decisions": 1287780,
+            "propagations": 20366117,
+            "restarts": 351
+          },
+          "snapshot": {
+            "bytes": 29608,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8.json",
+            "sha256": "0c84c3328499b7cb1bdd85ea6ea0b2889ccd39345420df9a099fbf13bedef1e1"
+          },
+          "status": "REPLAY",
+          "suffix_clauses": 14,
+          "text_sha256": "a004916f8a53564a7e03d4a64dec17e1cfc6c97fe650801d372b3355b11a44cd",
+          "timing": {
+            "awake_seconds": 47.014743,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 45.55533,
+            "finished_utc": "2026-11-23T19:24:32.838+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T19:23:45.823+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/P8-984738927.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1494990848,
+            "peak_sampled_threads": 1,
+            "pid": 75938,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 54.584
+        }
+      },
+      "proposal": {
+        "awake_seconds": 106.09377975005191,
+        "pins": [
+          26,
+          19,
+          10,
+          8,
+          11,
+          13,
+          4,
+          20
+        ],
+        "planted": {
+          "all_true_ranks": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5333,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6188,
+            1,
+            93,
+            1
+          ],
+          "pin_ranks": {
+            "4": 1,
+            "8": 1,
+            "10": 1,
+            "11": 1,
+            "13": 1,
+            "19": 1,
+            "20": 1,
+            "26": 1
+          },
+          "receipt": {
+            "bytes": 25637,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/opened-ranks.txt",
+            "sha256": "ce5f1ac151dfb566688ffdde17d738d0078d383c773f383e81b743384aead98b"
+          },
+          "reset_names_correct": 37,
+          "timing": {
+            "awake_seconds": 1.052481,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.710919,
+            "finished_utc": "2026-11-23T19:42:20.627+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "opened-ranks",
+            "launched_utc": "2026-11-23T19:42:19.575+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/opened-ranks-985852677.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52346880,
+            "peak_sampled_threads": 1,
+            "pid": 82882,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "used_rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            24,
+            25,
+            26
+          ]
+        },
+        "prefix_hits": 807,
+        "proposal": {
+          "bytes": 154296,
+          "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/proposal.json",
+          "sha256": "0c322aabf2ce3bb52a2dcf93a36fefd89f773670d4b460256a50ebc4171f056b"
+        },
+        "smoother": {
+          "all_observations_per_pass": 810,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.0033127792618020437,
+          "iterations": 480,
+          "seconds": 98.57229554094374
+        },
+        "timings": {
+          "rank": {
+            "awake_seconds": 0.833788,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.623003,
+            "finished_utc": "2026-11-23T19:23:45.791+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "rank",
+            "launched_utc": "2026-11-23T19:23:44.957+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/rank-984738061.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 52379648,
+            "peak_sampled_threads": 1,
+            "pid": 75928,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "round": {
+            "awake_seconds": 1.045886,
+            "cap_awake_seconds": 25,
+            "cpu_seconds": 0.814985,
+            "finished_utc": "2026-11-23T19:23:44.954+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "round",
+            "launched_utc": "2026-11-23T19:23:43.908+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/round-984737011.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 2048000,
+            "peak_sampled_threads": 1,
+            "pid": 75920,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "smooth": {
+            "awake_seconds": 104.176131,
+            "cap_awake_seconds": 595.9999559579883,
+            "cpu_seconds": 101.513925,
+            "finished_utc": "2026-11-23T19:23:43.905+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "smooth",
+            "launched_utc": "2026-11-23T19:21:59.729+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/smooth-984632832.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 106446848,
+            "peak_sampled_threads": 1,
+            "pid": 75143,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      }
+    },
+    "37-sealed-fi1-810-shuffle": {
+      "attempts": {
+        "P8": {
+          "build_seconds": 21.744021874968894,
+          "elapsed": 46.03485395910684,
+          "nominal_cap": 900,
+          "pins": [
+            26,
+            19,
+            10,
+            8,
+            11,
+            13,
+            4,
+            20
+          ],
+          "prefix_models": 1,
+          "sat": {
+            "conflicts": 7738,
+            "decisions": 965895,
+            "propagations": 19585055,
+            "restarts": 331
+          },
+          "snapshot": {
+            "bytes": 637,
+            "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8.json",
+            "sha256": "0af5d845605e5d4cb2c0d713b0122b5553d1b15440cf4343cfd8cc832458547a"
+          },
+          "status": "RESTRICTED_EXHAUSTED",
+          "suffix_clauses": 1,
+          "timing": {
+            "awake_seconds": 46.620456,
+            "cap_awake_seconds": 900,
+            "cpu_seconds": 45.167156,
+            "finished_utc": "2026-11-23T19:38:07.148+00:00",
+            "free_bytes_before": 165068800000,
+            "label": "P8",
+            "launched_utc": "2026-11-23T19:37:20.528+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8-985553630.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 1492156416,
+            "peak_sampled_threads": 1,
+            "pid": 82118,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          },
+          "total_awake_seconds": 46.625
+        },
+        "P8F": {
+          "order": [
+            {
+              "letter": 11,
+              "margin": 27.60186258268315
+            },
+            {
+              "letter": 19,
+              "margin": 29.03623166834591
+            },
+            {
+              "letter": 20,
+              "margin": 37.552110579183996
+            },
+            {
+              "letter": 4,
+              "margin": 39.27554089223014
+            },
+            {
+              "letter": 13,
+              "margin": 39.36470263611093
+            },
+            {
+              "letter": 8,
+              "margin": 39.689798820913744
+            },
+            {
+              "letter": 10,
+              "margin": 40.23224251366154
+            },
+            {
+              "letter": 26,
+              "margin": 42.64033265219632
+            }
+          ],
+          "reruns": [
+            {
+              "build_seconds": 22.28257208294235,
+              "elapsed": 35.89389291696716,
+              "letter": 11,
+              "margin": 27.60186258268315,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                19,
+                10,
+                8,
+                11,
+                13,
+                4,
+                20
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154296,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-01-proposal.json",
+                "sha256": "fb08c4bad420d16e38db741da5831f5878f3c641a370b6a106618b1b9d1bf9df"
+              },
+              "rerun": 1,
+              "sat": {
+                "conflicts": 4165,
+                "decisions": 432275,
+                "propagations": 8404527,
+                "restarts": 110
+              },
+              "snapshot": {
+                "bytes": 634,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-01.json",
+                "sha256": "adc7d490f8df83962072e7016dff0b10a8bae15a1ced00699deb98c6c0afe1ee"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 36.407425,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 35.45527,
+                "finished_utc": "2026-11-23T19:38:43.578+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-01",
+                "launched_utc": "2026-11-23T19:38:07.171+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-01-985600273.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1251442688,
+                "peak_sampled_threads": 1,
+                "pid": 82414,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 36.412
+            },
+            {
+              "build_seconds": 22.30470424995292,
+              "elapsed": 30.85845995892305,
+              "letter": 19,
+              "margin": 29.03623166834591,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                19,
+                10,
+                8,
+                11,
+                13,
+                4,
+                20
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154296,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-02-proposal.json",
+                "sha256": "008668d074893d24f786a61c48769411f4705853232f8954db3a892d302cb91b"
+              },
+              "rerun": 2,
+              "sat": {
+                "conflicts": 269,
+                "decisions": 46882,
+                "propagations": 509837,
+                "restarts": 9
+              },
+              "snapshot": {
+                "bytes": 629,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-02.json",
+                "sha256": "ae48f643e38c8286fbc0c05f83493c5d2edffb83df500ffb0f1ad0036d9ab95d"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 31.454761,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 30.609109999999998,
+                "finished_utc": "2026-11-23T19:39:15.054+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-02",
+                "launched_utc": "2026-11-23T19:38:43.600+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-02-985636702.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1093517312,
+                "peak_sampled_threads": 1,
+                "pid": 82424,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 31.459
+            },
+            {
+              "build_seconds": 22.029426207998767,
+              "elapsed": 30.603191916947253,
+              "letter": 20,
+              "margin": 37.552110579183996,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                19,
+                10,
+                8,
+                11,
+                13,
+                4,
+                20
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154296,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-03-proposal.json",
+                "sha256": "24bb4abfefe6716657b9d7d5a6cf9d962f42eb53190b833baebc58ce02bd0fd1"
+              },
+              "rerun": 3,
+              "sat": {
+                "conflicts": 32,
+                "decisions": 9148,
+                "propagations": 208297,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 629,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-03.json",
+                "sha256": "fe59e2a0074171875900077527591e8f4e2cc922afea3458b384dd96e5cb75c5"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 31.302146,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 30.396228,
+                "finished_utc": "2026-11-23T19:39:46.377+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-03",
+                "launched_utc": "2026-11-23T19:39:15.075+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-03-985668177.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1100660736,
+                "peak_sampled_threads": 1,
+                "pid": 82431,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 31.306
+            },
+            {
+              "build_seconds": 22.354730334016494,
+              "elapsed": 25.206047417013906,
+              "letter": 4,
+              "margin": 39.27554089223014,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                19,
+                10,
+                8,
+                11,
+                13,
+                4,
+                20
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154296,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-04-proposal.json",
+                "sha256": "b6d590d045b2a3fe7bac4336bad6417640b4b4ec951f0dbbd8de8670a0a85c7d"
+              },
+              "rerun": 4,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 50562,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 624,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-04.json",
+                "sha256": "8fd05c7a8a0ecfa5c5e2a5b22e902412cb6654d41fc28fd88e0447b3354a5538"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 25.790319,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 25.083931999999997,
+                "finished_utc": "2026-11-23T19:40:12.186+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-04",
+                "launched_utc": "2026-11-23T19:39:46.396+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-04-985699498.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 679395328,
+                "peak_sampled_threads": 1,
+                "pid": 82439,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 25.795
+            },
+            {
+              "build_seconds": 22.00013795902487,
+              "elapsed": 31.115364916971885,
+              "letter": 13,
+              "margin": 39.36470263611093,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                19,
+                10,
+                8,
+                11,
+                13,
+                4,
+                20
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154296,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-05-proposal.json",
+                "sha256": "a9c4d944e7b38f9eebdf2b7e88de11ec7ef0cb037484ccd7408bf3b9cd905548"
+              },
+              "rerun": 5,
+              "sat": {
+                "conflicts": 404,
+                "decisions": 57082,
+                "propagations": 721044,
+                "restarts": 19
+              },
+              "snapshot": {
+                "bytes": 631,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-05.json",
+                "sha256": "27267fd9403ef2aeb024959aac1394ce1ed07d51f4f87de1f3ea1d08b0488f59"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 31.916255,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 30.852809,
+                "finished_utc": "2026-11-23T19:40:44.123+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-05",
+                "launched_utc": "2026-11-23T19:40:12.206+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-05-985725309.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1154088960,
+                "peak_sampled_threads": 1,
+                "pid": 82446,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 31.921
+            },
+            {
+              "build_seconds": 22.3698877079878,
+              "elapsed": 25.19891437503975,
+              "letter": 8,
+              "margin": 39.689798820913744,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                19,
+                10,
+                8,
+                11,
+                13,
+                4,
+                20
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154296,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-06-proposal.json",
+                "sha256": "dbc15e8cdc56de011d70d1177dfdfa8aa9633b47f4379fad6820b1d118205da5"
+              },
+              "rerun": 6,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 33051,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 621,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-06.json",
+                "sha256": "478cf04501a103e5dee02b1bb88300e6e6bcc215cbccd2852b1767a6d4d141dc"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 25.946284,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 24.788924,
+                "finished_utc": "2026-11-23T19:41:10.090+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-06",
+                "launched_utc": "2026-11-23T19:40:44.143+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-06-985757245.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 678805504,
+                "peak_sampled_threads": 1,
+                "pid": 82454,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 25.952
+            },
+            {
+              "build_seconds": 21.934951166040264,
+              "elapsed": 30.93831791600678,
+              "letter": 10,
+              "margin": 40.23224251366154,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                19,
+                10,
+                8,
+                11,
+                13,
+                4,
+                20
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154296,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-07-proposal.json",
+                "sha256": "f6d98bbf40b1b7b89d48ca9fc83cbd828bf6d395e1ae7facc1f2093933f4891f"
+              },
+              "rerun": 7,
+              "sat": {
+                "conflicts": 352,
+                "decisions": 75273,
+                "propagations": 709042,
+                "restarts": 10
+              },
+              "snapshot": {
+                "bytes": 631,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-07.json",
+                "sha256": "f4b64259f89ba808810ffa674b9f2d48d11fb8cdbf4fcb9ee24f1388adb1d44d"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 31.744591,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 30.720903,
+                "finished_utc": "2026-11-23T19:41:41.853+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-07",
+                "launched_utc": "2026-11-23T19:41:10.108+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-07-985783210.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 1155284992,
+                "peak_sampled_threads": 1,
+                "pid": 82460,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 31.749
+            },
+            {
+              "build_seconds": 19.848430790938437,
+              "elapsed": 22.698173874989152,
+              "letter": 26,
+              "margin": 42.64033265219632,
+              "nominal_cap": 150,
+              "pins": [
+                26,
+                19,
+                10,
+                8,
+                11,
+                13,
+                4,
+                20
+              ],
+              "prefix_models": 0,
+              "proposal": {
+                "bytes": 154296,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-08-proposal.json",
+                "sha256": "ba46bef9646a81ea392cc3d486111ccd80c713213463811b5a7112008113f0e5"
+              },
+              "rerun": 8,
+              "sat": {
+                "conflicts": 0,
+                "decisions": 0,
+                "propagations": 52666,
+                "restarts": 0
+              },
+              "snapshot": {
+                "bytes": 624,
+                "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-08.json",
+                "sha256": "3b0dfe18d929f6ea51fb3f6738179e66289c472a6ecc90d95c77877f53bc6317"
+              },
+              "status": "RESTRICTED_EXHAUSTED",
+              "suffix_clauses": 0,
+              "timing": {
+                "awake_seconds": 23.406338,
+                "cap_awake_seconds": 150,
+                "cpu_seconds": 22.487566,
+                "finished_utc": "2026-11-23T19:42:05.280+00:00",
+                "free_bytes_before": 165068800000,
+                "label": "P8F-08",
+                "launched_utc": "2026-11-23T19:41:41.874+00:00",
+                "log": {
+                  "bytes": 0,
+                  "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810-shuffle/P8F-08-985814976.log",
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                "peak_rss_bytes": 679591936,
+                "peak_sampled_threads": 1,
+                "pid": 82467,
+                "reaped": true,
+                "returncode": 0,
+                "watchdog": null
+              },
+              "total_awake_seconds": 23.409
+            }
+          ],
+          "route": null,
+          "status": "RESTRICTED_EXHAUSTED"
+        }
+      },
+      "proposal": {
+        "identical_supplied_prefix": "37-sealed-fi1-810",
+        "pins": [
+          26,
+          19,
+          10,
+          8,
+          11,
+          13,
+          4,
+          20
+        ],
+        "prefix_hits": 807,
+        "proposal": {
+          "bytes": 154296,
+          "path": "generated/pinfallback780_37_1703/solver/runs/37-sealed-fi1-810/proposal.json",
+          "sha256": "0c322aabf2ce3bb52a2dcf93a36fefd89f773670d4b460256a50ebc4171f056b"
+        },
+        "smoother": {
+          "all_observations_per_pass": 810,
+          "anchor_conflicts": [],
+          "best_surrogate_loss": 0.0033127792618020437,
+          "iterations": 480,
+          "seconds": 98.57229554094374
+        }
+      }
+    }
+  },
+  "decision_commit": "076b402c7309e75922cd5fa26a309b23b453f644",
+  "input_commit_at_grade": "f9fb093657c59c378f7d05c70447c2ebcb0f48fa",
+  "input_commit_at_search": "f9fb093657c59c378f7d05c70447c2ebcb0f48fa",
+  "passed": true,
+  "qualifying_plants": {
+    "P8": 3,
+    "P8F": 4
+  },
+  "remaining_awake_seconds": 4955.381,
+  "sealed_plants": 4,
+  "shuffles": {
+    "P8": {
+      "capped": 0,
+      "exhausted": 4,
+      "incomplete": 0,
+      "keyless": 4,
+      "keys": 0
+    },
+    "P8F": {
+      "capped": 0,
+      "exhausted": 4,
+      "incomplete": 0,
+      "keyless": 4,
+      "keys": 0
+    }
+  },
+  "status": "PASS",
+  "supplied": 810,
+  "utc": "2026-11-23T19:42:20.638+00:00"
+}
