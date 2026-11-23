@@ -1,3 +1,45 @@
+## Daily summary — November 23, 2026 UTC, step 1685
+
+The practice solver read all four sealed puzzles after being given 700 letters of each.
+It reproduced each puzzle's nine scrambled messages exactly.
+All twenty shuffled test cases stayed silent.
+In the earlier practice rounds, it read four puzzles exactly at 740 letters, three at 700, and two at 660.
+The sealed practice benchmark fell from 780 supplied letters to 700.
+
+## Step 1685 · SMOOTHLADDER29
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1685-SMOOTHLADDER29-CHECK | Verify the frozen six-row finish by literal enumeration and a supplied-key 780-letter chain. Measure the seven missed used rows in the archived 31-card English proposal. | PASS. Four literal cases and 29,508 keys agreed. The known-key chain replayed 780 supplied letters and recovered all 1,027. The seven unrounded ranks were 2, 2, 6, 47, 102, 117 and 14,522. |
+| 1685-SMOOTHLADDER29-OPEN | Descend through fresh English and Finnish opened plants with the frozen 1683 prefix and 1678 ending. | 740 gave 4/4 exact, 700 gave 3/4, and 660 stopped at 2/4. All twelve crops verified. Both 660 misses lacked the planted text in the one-row pool. The random seed and full shuffle were silent at 700. |
+| 1685-SMOOTHLADDER29-SEALED | Seal a fresh 2+2 at the lowest passing rung and score it with its matched controls before grading. | PASS at 700. 4/4 exact readings, 36 exact message replays, 4/4 full shuffles and 16/16 matched nulls silent. The tracked practice benchmark moves from 780 to 700. Zero Eye recovery-gate credit. |
+
+[Report](SMOOTHLADDER29_20261123.md) · [Sealed grade](../results/smoothladder29_1685_20261123/GRADE.json) · [Tracked row](../results/smoothladder29_1685_20261123/TRACKED_ROW.json)
+
+<!-- FOLDED1685 notes/pending/step1681_IDEAS_ROWS.md 66db851e7e6f05c218cc6927d778708814f5190579ffd9b0f3e6b7f800c61db5 -->
+## Step 1681 · EMPTYPOOL780 · November 23, 2026 UTC
+
+Reopening one unforced prefix row recovered all 1,027 letters of the previously missed English practice plant, and all 14 development controls stayed silent. All four fresh 780-letter plants then recovered exactly from stock singletons, and all twenty controls stayed silent.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1681-EMPTYPOOL-EXACT | Check the stock row blocker and reopened union on four tiny wrong-row examples, then replay a known key at 780. | PASS. 55,296 literal key assignments, four matching union sets, nine exact full-body replays and 780 supplied emissions. |
+| 1681-EMPTYPOOL-OPENED | Reopen at most eight unforced rows individually, with the frozen selector, on step-1678 EN1 and 14 controls. | PASS. EN1 recovered 1,027/1,027 with nine exact re-encryptions from one reading and 5.138016 bits of lift. All four shuffles, eight nulls and both 770-letter cases had empty unions. Thirty-four of 164 distinct row queries timed out and counted as unforced. Zero case caps or overflows. |
+| 1681-EMPTYPOOL-SEALED | Seal a fresh English and Finnish 2+2 at 780, with four shuffles and sixteen matched nulls. | PASS. Four exact stock singletons and 36 exact body re-encryptions. Ten control fallback unions were empty. All 20 controls stayed silent, with zero case caps, overflows or wrong accepts. Highest null lift 1.694630, blocked by the matched null envelope and runner-up lead, with an absolute mean below the floor. Zero Eye recovery-gate credit. |
+
+[Report](EMPTYPOOL780_20261123.md) · [Freeze](../results/emptypool780_1681_20261123/FREEZE.json) · [Grade](../results/emptypool780_1681_20261123/GRADE.json)
+
+<!-- FOLDED1685 notes/pending/step1684_IDEAS_ROWS.md 7dfb591532bf1acf44ba2029cbd2d261edfd1b38ffc6c9ba94e18c4b867057e9 -->
+# Step 1684 · Complete moves in width-four practice prefixes
+
+Fixing both complete moves left more than 200,000 choices on every opened puzzle. All four timed searches capped before a verified key, so the 33-card English and Finnish plants and their matched shuffles stayed ungenerated.
+
+| Step | Tier | Test | Result | Receipt |
+| --- | --- | --- | --- | --- |
+| 1684 | 1 | Unit propagation on complete W4 move rows, including partner sites. | Exact one-row counts 115,993 / 141,839 / 230,633 / 910. Two-row lower bounds 200,001 / 200,001 / 283,141 / 200,001. | [Report](FULLMOVECUBE33_20261123.md) |
+| 1684 | 1 | Literal partition and physical key replay. | 3,209,388 literal assignments on 5–8 cards. Four legal keys uniquely assigned and four impossible shuffles returned none. | [Checks](../results/fullmovecube33_1684_20261123/STAGE1.json) |
+| 1684 | 1 | Two-row opened-practice speed gate, ordered without answers. | 0/3 English speed wins. Finnish capped at 89.1 s versus 44.4 s stock. Ranks recorded after the seal. No 33-card row or change to the 800-letter benchmark. | [Pilot](../results/fullmovecube33_1684_20261123/STAGE2.json) |
+
 ## Daily summary — November 23, 2026 UTC, step 1683
 
 The new starting method matched every supplied letter in five 29-card practice puzzles.

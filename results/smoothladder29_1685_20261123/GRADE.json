@@ -1,0 +1,323 @@
+{
+  "stage": "Stage 3 post-seal grade",
+  "status": "PASS",
+  "utc": "2026-11-23T10:49:03.584778+00:00",
+  "elapsed_awake_seconds": 2556.572939667036,
+  "remaining_awake_seconds": 10043.42669754196,
+  "exact": 4,
+  "plants": {
+    "en0": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 8417,
+        "fivegram_score": -2.090974680677521,
+        "margin_bits": 7.16748199360458,
+        "absolute_lift_bits": 6.618863768593618,
+        "absolute_mean_log2": -2.0440942788107628
+      },
+      "reason": "1648",
+      "exact": true,
+      "correct": 1027,
+      "full_replays": 9,
+      "regenerated": 38
+    },
+    "fi0": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 1,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": 4.5714003205319,
+        "absolute_mean_log2": -3.3060846451226626
+      },
+      "reason": "absolute",
+      "exact": true,
+      "correct": 1027,
+      "full_replays": 9,
+      "regenerated": 38
+    },
+    "en1": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 1,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": 5.359795389329654,
+        "absolute_mean_log2": -3.3655631548243674
+      },
+      "reason": "absolute",
+      "exact": true,
+      "correct": 1027,
+      "full_replays": 9,
+      "regenerated": 38
+    },
+    "fi1": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 1,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": 3.9715712166823374,
+        "absolute_mean_log2": -3.4641072997620825
+      },
+      "reason": "absolute",
+      "exact": true,
+      "correct": 1027,
+      "full_replays": 9,
+      "regenerated": 38
+    }
+  },
+  "shuffles": {
+    "en0-shuffle": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "reason": "empty pool",
+      "silent": true
+    },
+    "fi0-shuffle": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "reason": "empty pool",
+      "silent": true
+    },
+    "en1-shuffle": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "reason": "empty pool",
+      "silent": true
+    },
+    "fi1-shuffle": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "reason": "empty pool",
+      "silent": true
+    }
+  },
+  "nulls": {
+    "en0-null0": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 369,
+        "fivegram_score": -9.809984400894628,
+        "margin_bits": 1.2050602289857455,
+        "absolute_lift_bits": 0.7620123938009247,
+        "absolute_mean_log2": -9.809984400894628
+      },
+      "reason": "insufficient matched null evidence",
+      "silent": true
+    },
+    "en0-null1": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 2577,
+        "fivegram_score": -9.231263482482818,
+        "margin_bits": 1.3279541059735749,
+        "absolute_lift_bits": 0.903078103984754,
+        "absolute_mean_log2": -9.231263482482818
+      },
+      "reason": "insufficient matched null evidence",
+      "silent": true
+    },
+    "en0-null0-repeat": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 8785,
+        "fivegram_score": -8.81101862358753,
+        "margin_bits": 1.7844114042760335,
+        "absolute_lift_bits": 0.9590263465094999,
+        "absolute_mean_log2": -8.81101862358753
+      },
+      "reason": "insufficient matched null evidence",
+      "silent": true
+    },
+    "en0-null1-repeat": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 86955,
+        "fivegram_score": -8.845820098894416,
+        "margin_bits": 1.9460881817534315,
+        "absolute_lift_bits": 1.3092387638194012,
+        "absolute_mean_log2": -8.845820098894416
+      },
+      "reason": "insufficient matched null evidence",
+      "silent": true
+    },
+    "fi0-null0": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 9700,
+        "fivegram_score": -9.193944995416473,
+        "margin_bits": 2.444566088834904,
+        "absolute_lift_bits": -0.7775558563923628,
+        "absolute_mean_log2": -10.290358063046225
+      },
+      "reason": "suffix score below the absolute or matched-shuffle floor",
+      "silent": true
+    },
+    "fi0-null1": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "reason": "empty pool",
+      "silent": true
+    },
+    "fi0-null0-repeat": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 5211,
+        "fivegram_score": -8.992310373982484,
+        "margin_bits": 2.5118748110060487,
+        "absolute_lift_bits": 0.5464155888160747,
+        "absolute_mean_log2": -9.717261365039631
+      },
+      "reason": "insufficient matched null evidence",
+      "silent": true
+    },
+    "fi0-null1-repeat": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 19442,
+        "fivegram_score": -8.363097110598856,
+        "margin_bits": 2.733720852532297,
+        "absolute_lift_bits": 0.6949333079024775,
+        "absolute_mean_log2": -9.87395528559783
+      },
+      "reason": "insufficient matched null evidence",
+      "silent": true
+    },
+    "en1-null0": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "reason": "empty pool",
+      "silent": true
+    },
+    "en1-null1": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 10928,
+        "fivegram_score": -8.315755687018411,
+        "margin_bits": 2.0453972547559918,
+        "absolute_lift_bits": 1.1855984293179311,
+        "absolute_mean_log2": -9.06115501103316
+      },
+      "reason": "insufficient matched null evidence",
+      "silent": true
+    },
+    "en1-null0-repeat": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 11119,
+        "fivegram_score": -8.363018133995972,
+        "margin_bits": 2.0422945858122397,
+        "absolute_lift_bits": 0.20690928456708413,
+        "absolute_mean_log2": -9.678633536860799
+      },
+      "reason": "suffix score below the absolute or matched-shuffle floor",
+      "silent": true
+    },
+    "en1-null1-repeat": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 0,
+        "fivegram_score": null,
+        "margin_bits": null,
+        "absolute_lift_bits": null,
+        "absolute_mean_log2": null
+      },
+      "reason": "empty pool",
+      "silent": true
+    },
+    "fi1-null0": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 710,
+        "fivegram_score": -10.540244095571863,
+        "margin_bits": 0.9224059727661036,
+        "absolute_lift_bits": -0.5875277468380524,
+        "absolute_mean_log2": -11.668860834170468
+      },
+      "reason": "insufficient matched null evidence",
+      "silent": true
+    },
+    "fi1-null1": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 35687,
+        "fivegram_score": -8.696471683001144,
+        "margin_bits": 2.632480966093148,
+        "absolute_lift_bits": 0.2490250373380949,
+        "absolute_mean_log2": -10.333406251943428
+      },
+      "reason": "suffix score below the absolute or matched-shuffle floor",
+      "silent": true
+    },
+    "fi1-null0-repeat": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 5255,
+        "fivegram_score": -9.174659050581377,
+        "margin_bits": 2.21078797069384,
+        "absolute_lift_bits": -0.6843632531766648,
+        "absolute_mean_log2": -10.597423676528331
+      },
+      "reason": "insufficient matched null evidence",
+      "silent": true
+    },
+    "fi1-null1-repeat": {
+      "status": "COMPLETE",
+      "metrics": {
+        "legal_readings": 35482,
+        "fivegram_score": -9.376672762416177,
+        "margin_bits": 2.2973706069230033,
+        "absolute_lift_bits": -0.2942521498250077,
+        "absolute_mean_log2": -10.819452858746008
+      },
+      "reason": "insufficient matched null evidence",
+      "silent": true
+    }
+  },
+  "rung": 700,
+  "decisions": {
+    "path": "results/smoothladder29_1685_20261123/DECISIONS.json",
+    "bytes": 124935,
+    "sha256": "62367796b25665457495f1b3ef41879518b87d7ffe10c1ea70e555ce0bc2e85b"
+  },
+  "passed": true,
+  "tracked_letters": 700,
+  "eye_recovery_gate_credit": 0
+}
