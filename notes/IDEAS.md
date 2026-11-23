@@ -16,6 +16,52 @@ The next test will look for the first key in the unfinished English trial.
 
 [Report](SUFFIXNOGOOD37_20261123.md) · [Tracked row](../results/suffixnogood37_1674_20261123/TRACKED_ROW.json)
 
+## Step 1672 · LIFT840 · November 23, 2026 UTC
+
+The revised 840-letter selector recovered every letter of two English and two Finnish practice plants, and each recovered key re-encrypted all nine bodies exactly. All 12 fresh controls finished silently, so the sealed practice panel passed and the packets and keys were retained for an 800-letter test.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1672-LIFT840-CHECK | Replay the archived absolute lifts and run the four missing 840-letter full shuffles with the pinned 1652 stack. | All 26 direct and 87 prefix pins and both models matched. Four calibration shuffle pools completed empty. |
+| 1672-LIFT840-FREEZE | Freeze the midpoint if completed controls and all four opened leaders separate by at least one bit per letter. | Gap 1.687465 bits, threshold 1.574744. All four opened leaders and zero calibration controls cleared the revised rule. |
+| 1672-LIFT840-SEALED | Test the frozen rule on four disjoint works, paired full shuffles and matched nulls, with answers held until the output seal. | PASS on practice data. Four exact singleton readings and 36 exact body re-encryptions. Twelve of twelve controls silent. Zero caps, abstentions or wrong accepts. No owner recovery-gate credit. |
+
+[Report](LIFT840_20261123.md) · [Sealed grade](../results/lift840_1672_20261123/GRADE.json)
+
+## Daily summary · November 23, 2026 UTC · Step 1673
+
+The starting-position search matched literal enumeration in all 16 small practice puzzles and reproduced all nine FI1 crops with the planted key. With the key withheld, it reached the 900-second FI1 limit without a key or new readable text, so the 31-card trials stayed closed.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1673-ORIGINDFS31-DUP | Check whether prior engines already branch on lazy W4 move cells using only starting positions. | New W4 test. Step 1333 used lazy starting positions under the stricter L1249 move law. |
+| 1673-ORIGINDFS31-EXACT | Match literal W4 key sets and replay or refute the pinned FI1 controls. | PASS. 16 cases, 2,274,588 literal key tuples, 800 matching keys, both impossible shuffles empty. FI1 9/9, altered cell and legal wrong row both rejected. |
+| 1673-ORIGINDFS31-FI29 | Find an unhinted key from the nine FI1 crops in 900 awake seconds. | UNCLEAR. Cap at 899.338 s, 856.285 CPU s, 2.086B trials, 11.033M backjumps, 3.73 MiB peak RSS, zero keys. Stock eager verified at 224.631 s. |
+| 1673-ORIGINDFS31-PANEL | Verify opened English then recover sealed Finnish and test the Finnish shuffle. | UNATTEMPTED after the FI1 cap. The answer stayed sealed and the practice frontier remains 29 cards at 899 letters. Owner recovery-gate credit is zero. |
+
+[Report](ORIGINDFS31_20261123.md) · [Tracked row](../results/origindfs31_1673_20261123/TRACKED_ROW.json)
+
+# Step 1675 · Canonical classes for 37-card practice
+
+Grouping prefix keys by the move cells that supplied reads actually use reduced 876 tiny keys to 36 classes and preserved all 31 legal full keys. The opened English pilot found no readable text before it hit the frozen memory limit, so the later practice runs stayed closed.
+
+| Tier 1 hypothesis | Test | Result |
+| --- | --- | --- |
+| 1675-PREFIXCLASS-TINY · Unseen move entries can be chosen canonically and recovered as needed during replay. | Compare the stock and canonical prefix formulas with literal enumeration on eight planted 5–7-card cases and two impossible matched shuffles. | **PASS** for exactness. 105,912 assignments, 876 raw keys, 36 classes, 31 identical legal full keys and 25 distinct texts. Both shuffles had zero full keys. [Receipt](../results/prefixclass37_1675_20261123/STAGE1.json) |
+| 1675-PREFIXCLASS-PILOT · Canonical clauses may advance the opened English 37-card prefix search. | Use the frozen 1665 split at 960 supplied letters and require legal replay of all nine messages. | **UNCLEAR / MEMORY_CAP.** Zero classes. 29/36 roots closed and 48,421 conflicts at the last snapshot. Reaped at 364.74 awake and 352.68 CPU seconds, with 5.14 GiB peak RSS. Step 1668 closed 34/36 with zero keys by 1,498.48 awake seconds. Later gates stayed closed. Zero actual-puzzle recovery-gate credit. [Report](PREFIXCLASS37_20261123.md) |
+
+## Step 1676 · RUNG800 · November 23, 2026 UTC
+
+All four opened practice plants recovered every letter with 800 supplied letters, and all 12 matched controls finished without an accepted reading. One null scored high enough to shrink the calibration gap below the required one bit, so the run stopped before generating the fresh panel.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1676-RUNG800-CROP | Verify the pinned 840-letter stack and replay the proportional 800-letter crop with a known key. | PASS. All 115 code pins and both models matched, with 800 prefix letters and all nine full bodies independently replayed. |
+| 1676-RUNG800-OPEN | Run the four opened 1672 plants and their shuffles and matched nulls through the same selector at 800 supplied letters. | Four exact singletons, zero wrong used rows, 12 silent controls and zero caps. Absolute plant lift 4.693179–5.129098 bits per letter. |
+| 1676-RUNG800-FREEZE | Retain the 1672 cutoff unless the combined opened leaders and completed controls require a valid midpoint recalibration. | STOP. The highest null lift was 1.757925 and the combined gap was 0.660552 bits. Threshold stayed at 1.574744. No fresh panel and zero owner recovery-gate credit. |
+
+[Report](RUNG800_20261123.md) · [Calibration](../results/rung800_1676_20261123/CALIBRATION.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1668
 
 The 37-card practice puzzle tested whether a search could recover endings after it was given 960 letters.
