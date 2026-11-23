@@ -1,0 +1,93 @@
+{
+  "awake_seconds": 562.573,
+  "error": "first-57-en-full exited with 1: Traceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/rr1702_inputs.py\", line 238, in <module>\n    first_choice(args[0])\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/rr1702_inputs.py\", line 139, in first_choice\n    write(order, order_rows(case, guess, old_cores(label)))\n                                         ^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/rr1702_inputs.py\", line 49, in old_cores\n    snapshot = read(path)\n               ^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/ft1578_runtime.py\", line 37, in read\n    return json.loads(Path(path).read_text())\n                      ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/venv/tc1326_runtime/python/lib/python3.12/pathlib.py\", line 1027, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/venv/tc1326_runtime/python/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/wt1694_solver.py\", line 292, in guard\n    raise PermissionError(f\"Unexported practice input: {path}\")\nPermissionError: Unexported practice input: /Users/vycdev/code/NoitaEyePuzzle-lane3/results/wholetext57_1694_20261123/SEAL_57-en-full_ranked.json\n",
+  "remaining_seconds": 10237.427,
+  "status": "FAIL",
+  "timings": [
+    {
+      "awake_seconds": 9.162642,
+      "cap_awake_seconds": 180,
+      "cpu_seconds": 8.4543,
+      "entry": "rr1702_inputs.py",
+      "finished_utc": "2026-11-23T17:38:27.709+00:00",
+      "free_bytes_before": 166297600000,
+      "label": "stage-inputs",
+      "launched_utc": "2026-11-23T17:38:18.547+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/rowrepair57_1702/rr1702_stage-inputs.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 149766144,
+      "peak_sampled_threads": 1,
+      "pid": 94250,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    {
+      "awake_seconds": 9.111147,
+      "cap_awake_seconds": 300,
+      "cpu_seconds": 8.588108,
+      "entry": "rr1702_inputs.py",
+      "finished_utc": "2026-11-23T17:38:36.824+00:00",
+      "free_bytes_before": 166297600000,
+      "label": "first-43-en-full",
+      "launched_utc": "2026-11-23T17:38:27.712+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/rowrepair57_1702/rr1702_first-43-en-full.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 150323200,
+      "peak_sampled_threads": 1,
+      "pid": 94324,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    {
+      "awake_seconds": 9.631895,
+      "cap_awake_seconds": 300,
+      "cpu_seconds": 9.182053999999999,
+      "entry": "rr1702_inputs.py",
+      "finished_utc": "2026-11-23T17:38:46.459+00:00",
+      "free_bytes_before": 166297600000,
+      "label": "first-57-fi-full",
+      "launched_utc": "2026-11-23T17:38:36.827+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/rowrepair57_1702/rr1702_first-57-fi-full.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 150224896,
+      "peak_sampled_threads": 1,
+      "pid": 94397,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    {
+      "awake_seconds": 9.449669,
+      "cap_awake_seconds": 300,
+      "cpu_seconds": 9.075626999999999,
+      "entry": "rr1702_inputs.py",
+      "finished_utc": "2026-11-23T17:38:55.911+00:00",
+      "free_bytes_before": 166297600000,
+      "label": "first-57-fi-null",
+      "launched_utc": "2026-11-23T17:38:46.462+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/rowrepair57_1702/rr1702_first-57-fi-null.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 150388736,
+      "peak_sampled_threads": 1,
+      "pid": 94465,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    }
+  ],
+  "utc": "2026-11-23T17:41:05.574+00:00"
+}
