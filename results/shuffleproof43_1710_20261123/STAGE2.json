@@ -1,0 +1,109 @@
+{
+  "awake_seconds": 4216.551,
+  "original_sealed_reads": "3/4",
+  "remaining_awake_seconds": 6583.449,
+  "result": {
+    "awake_seconds": 0.9182987089734524,
+    "bound_proved": 0,
+    "events": [
+      {
+        "arm": "prefix-cores",
+        "awake_seconds": 0.6442,
+        "seed_cores": 5
+      },
+      {
+        "arm": "exact-row-selection",
+        "awake_seconds": 0.9013,
+        "core": null,
+        "counts": {
+          "native_root_checks": 1,
+          "segment_checks": 1
+        },
+        "method": "propagated rows and reset",
+        "query_seconds": 0.2533663749927655,
+        "rows_freed": [
+          21
+        ],
+        "verdict": "SAT"
+      }
+    ],
+    "exact_row_bound": 6,
+    "first": {
+      "bytes": 1753518,
+      "path": "generated/shuffleproof43_1710/sp1710_43-en0-960.first.json",
+      "sha256": "0d43b8f5b262471174f9a048f1d280b5c90723c41684c020dcdb5e49e4c416c9"
+    },
+    "independent_replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "lower_bound": 1,
+    "mode": "repair",
+    "post_unseal_grade": {
+      "ciphertext_equivalent": true,
+      "correct": 1026,
+      "decoded": true,
+      "forward": true,
+      "hidden": 67,
+      "hidden_correct": 66,
+      "residuals": [
+        [
+          2,
+          114,
+          18,
+          20
+        ]
+      ],
+      "reverse": true,
+      "text_sha256": "9216c82c889a10c7732127bc3abb0a194823eb98819f5d8cad8d534d38159d1a",
+      "total": 1027
+    },
+    "qualifies": true,
+    "raw": {
+      "bytes": 28311,
+      "path": "generated/shuffleproof43_1710/sp1710_EN0-repair.json",
+      "sha256": "bb84a7ef8bb448e86ff5ee7716602e48b17e62c61a0a715b7bf63e8b4b4f12c0"
+    },
+    "replay": {
+      "backward": true,
+      "forward": true,
+      "legal": true,
+      "letters": 1027,
+      "messages": 9
+    },
+    "rows_changed": [
+      21
+    ],
+    "rows_freed": [
+      21
+    ],
+    "scope": "full",
+    "status": "LEGAL_KEY",
+    "tag": "43-en0-960",
+    "timing": {
+      "awake_seconds": 11.070775,
+      "cap_awake_seconds": 2400,
+      "cpu_seconds": 9.893802999999998,
+      "finished_utc": "2026-11-23T22:42:04.441+00:00",
+      "free_bytes_before": 160563200000,
+      "launched_utc": "2026-11-23T22:41:53.370+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/shuffleproof43_1710/sp1710_tmp/sp1710_EN0-repair.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 289832960,
+      "peak_sampled_threads": 1,
+      "pid": 92703,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    }
+  },
+  "stage_scope": "post-unsealing feasibility",
+  "status": "LEGAL_KEY",
+  "utc": "2026-11-23T22:42:04.565+00:00"
+}
