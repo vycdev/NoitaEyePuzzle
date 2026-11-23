@@ -1,0 +1,215 @@
+{
+  "status": "FROZEN",
+  "utc": "2026-11-23T11:59:25.397437+00:00",
+  "awake": 958078.593893291,
+  "elapsed_awake_seconds": 123.39709204097744,
+  "remaining_awake_seconds": 12476.602907959023,
+  "model": {
+    "cards": 31,
+    "width": 4,
+    "supplied_letters": 899,
+    "readers": "floor(31*x/27) for x=0..26"
+  },
+  "source_freeze": {
+    "path": "results/core31_1689_20261123/FREEZE.json",
+    "bytes": 8944,
+    "sha256": "75fb6a04b1ac1ccd8f45410495587b7380e5549a24a4277cb622cba057e81c9f"
+  },
+  "clock_audit": {
+    "path": "results/core31_1689_20261123/CLOCK_AUDIT.json",
+    "bytes": 1077,
+    "sha256": "c604ddabcbc0daa1cf8a1a9b1f5d0856188ebae20a5adfb8ee087d3b94c7e5d8"
+  },
+  "verified_sources": [
+    {
+      "path": "scripts/cg1689_packets.py",
+      "bytes": 5963,
+      "sha256": "cd0ea047a2c24e3fdb61da918600123512b4035b4ad778d8acad906565b1ae99"
+    },
+    {
+      "path": "scripts/cg1689_sat.py",
+      "bytes": 5722,
+      "sha256": "fe7e9bf30b8b33bc5223bd8feb5382c138f49df590f7d81775eddabdc4a23ec5"
+    },
+    {
+      "path": "scripts/cg1689_checks.py",
+      "bytes": 8492,
+      "sha256": "449c8770e2b5c2ddfb55d5519643867a9bb3c8ab3dff31bc27af70704a68c39e"
+    },
+    {
+      "path": "scripts/cg1689_worker.py",
+      "bytes": 1738,
+      "sha256": "289ba65bfc086a2a5092f9d45e01040cbd1b9b45d43b46ab5f56f478327d13a7"
+    },
+    {
+      "path": "scripts/cg1689_run.py",
+      "bytes": 17752,
+      "sha256": "d933f867396b231499a7e993e111c10a82a61fce34fe957ee22c64167f434883"
+    },
+    {
+      "path": "scripts/tr1687_smoother.py",
+      "bytes": 8778,
+      "sha256": "93719d63866cb2d7b7a014fc36dde71ee4efbab7769392ad7c3b5c538e64fdde"
+    },
+    {
+      "path": "scripts/tr1687_rank.py",
+      "bytes": 3175,
+      "sha256": "c0270770e8ae4ec39403eef14134ce675ccfd3d20b299204ad03b8125f377844"
+    },
+    {
+      "path": "scripts/tr1687_sat.py",
+      "bytes": 7076,
+      "sha256": "76c08da65584a018d39e3d21dfc859682838a1be2a88137c0327d14ca2c45891"
+    },
+    {
+      "path": "scripts/cp1589_worker.py",
+      "bytes": 10843,
+      "sha256": "a4287189723a282133ec5c2c990bc12cbbd0afd2e6de23456ade9973396ed7bb"
+    },
+    {
+      "path": "scripts/fm1577_encoding.py",
+      "bytes": 8326,
+      "sha256": "2c4b600c597abbb2f2bd33d6fe64cccc80f2c7b422578e284360b72a9f4b48b8"
+    },
+    {
+      "path": "scripts/wd1579_lazy.py",
+      "bytes": 8304,
+      "sha256": "bfce477c1f92e9bd74c7259704a9816752a4472faab60122ec47345b99474027"
+    },
+    {
+      "path": "scripts/sf1683_proposal.py",
+      "bytes": 9060,
+      "sha256": "2d943394a7f1dfcf1e748041535c0c1fe7135ecd97704ee206bede1e4b162aca"
+    },
+    {
+      "path": "scripts/fm1577_common.py",
+      "bytes": 5403,
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "path": "scripts/sm1645_prefix.py",
+      "bytes": 12203,
+      "sha256": "c81d2b2cddab9ed166c3da91eabecc08558e7904c30987a4a9d784c1ee8ed33b"
+    }
+  ],
+  "opened_inputs": {
+    "en": {
+      "full": {
+        "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor.json",
+        "bytes": 20752,
+        "sha256": "966482b7b6de5ce29c6610419da14c9f0680e9fb73759f7ac85cddcae1043a15"
+      },
+      "crop": {
+        "path": "generated/lengthstaged1649/inputs/W4-31-EN1649-floor-prefix.json",
+        "bytes": 17971,
+        "sha256": "ca4d44ecb3e80547793e7360c73d96b79f9ffcedc7ff2cd926627b98e006d5c5"
+      },
+      "answer": {
+        "path": "generated/eagerfinish31_1662/outputs/en_opened.json",
+        "bytes": 46405,
+        "sha256": "e9f9802f4fb9787af0982fbfd1f7a35a0c99c3c5e76fcb810e99dd3c916afb6a"
+      },
+      "tables": {
+        "path": "generated/toprows31_1687/outputs/en-tables.npz",
+        "bytes": 441871,
+        "sha256": "3460069fe212b5dc1fc481412b55f9384383471c69fcd88157b3c04a4ffae658"
+      },
+      "rank_receipt": {
+        "path": "results/toprows31_1687_20261123/EN_RANKS.json",
+        "bytes": 2031,
+        "sha256": "298d8e84ccbd7a522f8d9c52b9489cdda3b12ef420c155fd5b938547d99ce84f"
+      },
+      "historical_smoothing_seconds": 100.70488658302929
+    },
+    "fresh_fi": {
+      "full": {
+        "path": "generated/toprows31_1687/inputs/W4-31-FI1687-floor.json",
+        "bytes": 20723,
+        "sha256": "89133f9ee02e9300f6cbc422a9e3ccebaef88a59a54eac9d97120e3989abe9a5"
+      },
+      "crop": {
+        "path": "generated/toprows31_1687/inputs/W4-31-FI1687-floor-prefix.json",
+        "bytes": 17947,
+        "sha256": "c31d7138ed1d6d39c0266d5bcdcd92f2380479ce360e2689d264e4b398b9756c"
+      },
+      "answer": {
+        "path": "generated/toprows31_1687/answers/W4-31-FI1687-floor.answer.json",
+        "bytes": 19963,
+        "sha256": "02145c4af0117da97e69cb361b7cf0cc5543b397e59aa7712e8f8d73c46e0a9c"
+      },
+      "tables": {
+        "path": "generated/toprows31_1687/outputs/fresh_fi-tables.npz",
+        "bytes": 234031,
+        "sha256": "bf96fb5d07559c73262b8d98182655fcd1ea4d094f91fd75ca34174cf2cbb97a"
+      },
+      "rank_receipt": {
+        "path": "results/toprows31_1687_20261123/FRESH_FI_RANKS.json",
+        "bytes": 1807,
+        "sha256": "ad6449a35aa9db523c69df44d53f6de60b29137b8c679e2d4353692ce64607d8"
+      },
+      "historical_smoothing_seconds": 104.40737020899542
+    }
+  },
+  "sealed_inputs": {
+    "plant": {
+      "full": {
+        "path": "generated/cube1654/inputs/W4-31-FI1654-floor.json",
+        "bytes": 20714,
+        "sha256": "6786219d0fa82f5df8493ecbd5a22f6d6e8002329a05f218c4239aa0bee0d375"
+      },
+      "crop": {
+        "path": "generated/cube1654/inputs/W4-31-FI1654-floor-prefix.json",
+        "bytes": 17946,
+        "sha256": "8092892d086cd4a81206861dc8c309d8cda84dae005057a867c8fb8aa7e4d70a"
+      }
+    },
+    "shuffle": {
+      "full": {
+        "path": "generated/cube1654/inputs/W4-31-FI1654-floor-shuffle.json",
+        "bytes": 20714,
+        "sha256": "839c05dc9b84c1ef142022bc0b1a15366d7d1bb2cc0f81160964d7b64ec35b45"
+      },
+      "crop": {
+        "path": "generated/cube1654/inputs/W4-31-FI1654-floor-shuffle-prefix.json",
+        "bytes": 17946,
+        "sha256": "8092892d086cd4a81206861dc8c309d8cda84dae005057a867c8fb8aa7e4d70a"
+      }
+    }
+  },
+  "sealed_answer_commitment": {
+    "path": "generated/cube1654/answers/W4-31-FI1654-floor.answer.json",
+    "bytes": 19970,
+    "sha256": "45934c8f93430b235213263d6243fe1d7d08c5df2e5695afeae5f32c354f0f50"
+  },
+  "cutoffs": [
+    2,
+    8,
+    32,
+    128,
+    null
+  ],
+  "start_m": 2,
+  "widen_factor": 4,
+  "free_after_hits": 4,
+  "round_limit": 109,
+  "frozen_worker": "scripts/cg1689_worker.py",
+  "smoothing_worker_cap_seconds": 135,
+  "budget_per_case_seconds_including_smoothing": 1500,
+  "stage1_awake_seconds": 3600,
+  "scheduling": "Sequential plant ranked, shuffle ranked, plant random. Charge all three the shared smoother worker cost. Give the last arm only the stage time left if needed, reserving 20 seconds for the local decision commit and grading.",
+  "random_seed": 1687013,
+  "random_role": "Reported solver arm only",
+  "accepted": "First legal key that decrypts and re-encrypts all nine complete bodies exactly, matches all supplied letters and at least 98% of planted letters. Both legal full-body replays witness equivalence of all text differences. Record unvisited key differences separately. Any legal full replay on the shuffle is a false accept.",
+  "seal": "Commit decoded text hash, reset and move key hash, and timing for all arms before verifying or reading the sealed answer. Puzzle workers may access only their input packets.",
+  "resources": {
+    "worker_threads": 1,
+    "rss_cap_bytes": 5368709120,
+    "disk_floor_bytes": 6442450944
+  },
+  "versions": {
+    "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+    "numpy": "2.5.4",
+    "pysat": "1.9.dev17"
+  },
+  "scope": "Synthetic practice only. No actual Eye input."
+}
