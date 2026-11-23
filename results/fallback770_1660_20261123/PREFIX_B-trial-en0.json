@@ -1,0 +1,185 @@
+{
+  "arm": "B",
+  "input": "trial-en0",
+  "run": {
+    "label": "B-trial-en0",
+    "mode": "B",
+    "requested_cap_seconds": 2400,
+    "effective_cap_seconds": 2400,
+    "started_utc": "2026-11-23T03:46:52.789941+00:00",
+    "free_disk_bytes": 174489600000,
+    "status": "EXIT",
+    "exit": 0,
+    "reaped": true,
+    "awake_seconds": 1305.8254956250312,
+    "cpu_seconds": 1275.8888290000002
+  },
+  "first_verified_prefix_seconds": 1305.3651839169906,
+  "status": "SAT",
+  "sat": {
+    "restarts": 52663,
+    "conflicts": 593270,
+    "decisions": 1784932,
+    "propagations": 2185515235
+  },
+  "cnf": {
+    "variables": 217909,
+    "clauses": 6602848,
+    "literals": 19411034
+  },
+  "root_cubes": {
+    "refuted": 1023,
+    "solved": 1,
+    "open": 0
+  },
+  "by_depth": {
+    "0": {
+      "leaves": 1024,
+      "refuted": 1021,
+      "solved": 0,
+      "open": 0,
+      "resplit": 3,
+      "refuted_prefixes": 67
+    },
+    "1": {
+      "leaves": 3072,
+      "refuted": 3064,
+      "solved": 0,
+      "open": 0,
+      "resplit": 8,
+      "refuted_prefixes": 148
+    },
+    "2": {
+      "leaves": 8192,
+      "refuted": 8187,
+      "solved": 1,
+      "open": 4,
+      "resplit": 0,
+      "refuted_prefixes": 2516
+    }
+  },
+  "root_split": [
+    {
+      "letter": 26,
+      "site": 18,
+      "literal": -68566,
+      "propagated": [
+        266,
+        4073
+      ],
+      "score": 1087758
+    },
+    {
+      "letter": 4,
+      "site": 18,
+      "literal": -12630,
+      "propagated": [
+        266,
+        4073
+      ],
+      "score": 1087758
+    },
+    {
+      "letter": 19,
+      "site": 19,
+      "literal": -50775,
+      "propagated": [
+        266,
+        4073
+      ],
+      "score": 1087758
+    },
+    {
+      "letter": 7,
+      "site": 18,
+      "literal": -20214,
+      "propagated": [
+        266,
+        4073
+      ],
+      "score": 1087758
+    },
+    {
+      "letter": 7,
+      "site": 19,
+      "literal": -20272,
+      "propagated": [
+        266,
+        4073
+      ],
+      "score": 1087758
+    },
+    {
+      "letter": 19,
+      "site": 27,
+      "literal": -51227,
+      "propagated": [
+        219,
+        3300
+      ],
+      "score": 726220
+    },
+    {
+      "letter": 26,
+      "site": 23,
+      "literal": -68856,
+      "propagated": [
+        171,
+        4164
+      ],
+      "score": 716380
+    },
+    {
+      "letter": 26,
+      "site": 26,
+      "literal": -69009,
+      "propagated": [
+        198,
+        2840
+      ],
+      "score": 565359
+    },
+    {
+      "letter": 19,
+      "site": 4,
+      "literal": -49911,
+      "propagated": [
+        159,
+        2304
+      ],
+      "score": 368800
+    },
+    {
+      "letter": 7,
+      "site": 4,
+      "literal": -19414,
+      "propagated": [
+        159,
+        2304
+      ],
+      "score": 368800
+    }
+  ],
+  "peak_rss_bytes": 3550756864,
+  "snapshot": {
+    "path": "generated/fallback770_1660/tmp/B-trial-en0.json",
+    "bytes": 63868,
+    "sha256": "b2dee6ec92259ecc1c8ede5f1d131783bc486dbcfc37761ec339f263fdf1a628"
+  },
+  "refutations": {
+    "path": "generated/fallback770_1660/tmp/B-trial-en0.refutations.jsonl",
+    "bytes": 511500,
+    "sha256": "030ac58943c952d2d4b1193d49ef5ab5af174de4c6b9caa4a0b1a53aff29d159"
+  },
+  "prefix_replay": {
+    "messages": 9,
+    "letters": 770,
+    "readable_boundaries": 0
+  },
+  "prefix_key": {
+    "path": "generated/fallback770_1660/keys/B-trial-en0-prefix.json",
+    "bytes": 15906,
+    "sha256": "fe09044c7fe10e82787ce7908275510b9148a2b9810fb093a93618cd883f151e"
+  },
+  "direct_valid_full_key": false
+}
