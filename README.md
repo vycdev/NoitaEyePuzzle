@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**SUPPORTLADDER5, step 1653.** Three supplied moved-site sets let the width-five solver reproduce all nine bodies on each of three previously capped 29-card practice sets. All six controls were ruled out. A bounded split that hides the true supports is proposed. [Report](notes/SUPPORTLADDER5_20261123.md)
+
+**CUBE31, step 1651.** The width-four split reproduced all 1,027 letters on the 29-card Finnish practice set. The 31-card English search refuted 1,023 of 1,024 groups in 20 minutes and had one group open at the cap. [Report](notes/CUBE31_20261123.md)
+
 **WIDTHESCALATE29, step 1647.** With all 1,027 practice letters supplied, raising move limits after a failed search replayed one Finnish key on a 29-card deck. The other three practice sets capped, and all four matched shuffles were ruled out at width five. The 960-letter follow-up stayed closed. [Report](notes/WIDTHESCALATE29_20261123.md)
 
 **Practice prefix and selection checks, steps 1648–1650.** The pool selector read eight held-out practice texts exactly with eight silent shuffles. At 770 supplied letters it chose one of four fresh exact readings. Growing all nine prefixes reached its 29-card cap, and the eager 31-card test also capped. [Pool selection](notes/POOLSELECT_20261123.md) · [Prefix growth](notes/LENGTHSTAGED31_20261123.md) · [770-letter check](notes/SELECT770_20261123.md)
@@ -96,6 +100,7 @@
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-23 / 1653|Width five, 29 cards, floor readers|1,027/1,027 plus three supplied support sets per root|Oracle diagnostic. Exact all-nine replay on 3/3 practice roots. No tracked-number credit.|450 s per plant and shuffle, 120 s per wrong-support control|
 |2026-11-20 / 1529|L1249, 29 cards, floor readers|391/1,027|Development only. Opened EN0 produced 0 certificates in unhinted E+P and the first hinted E+P arm. Remaining pairs unrun.|1,200 s per E+P arm|
 |2026-11-19 / 1474|Arm A with C1-P, L1249, 29 cards, supplied F readers|7/16 (449/1,027)|Fresh 4/4 C1-P and 4/4 C1, clean shuffle|1,200 s frontier and 600 s per proof|
 |2026-11-19 / 1458|L1249, names unknown, readers from family F, 29 cards|7/16 (449/1,027)|4/4 opened and 0/2 in-family, clean controls|1,200 s per case|

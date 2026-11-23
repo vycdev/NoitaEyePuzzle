@@ -1,3 +1,39 @@
+## Daily summary — November 23, 2026 UTC, step 1653
+
+We checked the new way of supplying card positions against every legal key in five small puzzles.
+Giving the solver the moved positions for every letter let it rebuild the first English practice key.
+Giving it the moved positions for just three letters was enough to reproduce all nine messages in each of the three practice sets.
+Every shuffled message set and every set given positions from the wrong key was ruled out.
+The next test should see whether the solver can find a key by splitting up the search while the true positions stay hidden.
+
+## Step 1653 · SUPPORTLADDER5
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1653-W5-SUPPORT-EXACT | Give the stock width-five formula exact support sets for selected letters and compare every projected key against literal card walks. | PASS. Five tiny packets, 39,720 candidates, 124 exact filtered projections. All true clues kept the planted key. Thirty of 31 wrong-support projections were empty, and the nonempty alternative set matched. |
+| 1653-W5-ALL-SUPPORTS | Supply all 27 sets on previously capped EN0. Open the ladder after independent full replay. | All nine bodies replayed in 43.508 s. Ordered-endpoint fallback stayed closed. |
+| 1653-W5-SUPPORT-LADDER | Rank the supplied letters by frequency and descend through 13, six and three support sets. Check matched shuffles and support sets from another key at the smallest tested success. | READABLE PRACTICE oracle diagnostic. All nine runs solved. EN0, EN1 and FI1 each replayed at three sets in 57.966, 44.663 and 46.642 s. All six controls were ruled out. Zero tracked-number or gate credit. |
+| 1653-W5-SUPPORT-SPACE | Count legal sets and the upper bound after separate stock opening-domain checks, then project a split if two roots solve with six or fewer supports. | 146,567 sets per letter and 3,148,535,510,466,263 raw triples per root. Local filtering leaves upper bounds of 72.75 trillion, 77.98 trillion and 486.37 trillion. A two-root, 512-leaf proposal is recorded and unsubmitted. |
+
+| Date UTC | Step | Deck and move width | Supplied | Roots read | Inclusive awake budget | Credit |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-23 | 1653 | 29 cards, width five, floor readers | 1,027 letters plus k* = 3 supports per root | 3/3 | 450 s plant or shuffle, 120 s wrong supports | Oracle |
+
+[Report](SUPPORTLADDER5_20261123.md) · [Diagnostic row](../results/supportladder5_1653_20261123/TRACKED_ROW.json) · [Unsubmitted proposal](../results/supportladder5_1653_20261123/SUPPORT_SPLIT_PROPOSAL.md)
+
+<!-- Folded step1651_IDEAS_ROWS.md -->
+## Step 1651 · CUBE31
+
+Splitting the search by which sites each letter moves recovered all 1,027 letters of the opened Finnish practice text. The English practice search ruled out all but one of its 1,024 cubes within 20 minutes and produced no reading.
+
+| ID | Hypothesis and expected observation | Test and numerical result | Tier 1 outcome |
+| --- | --- | --- | --- |
+| 1651-CUBE-EXACT | Splitting the eager key set on move-site indicators preserves every projected key. | Four step 1649 cases matched eager SAT and literal enumeration across 36,984 legal keys. Independent Glucose solves refuted eight dropped prefixes covering ten leaves. | Exact on the tested finite cases. |
+| 1651-W4-29-899 | Support cubes can recover an opened 29-card FI1 prefix and a qualifying stock ending. | 1,023 refuted, one solved, zero open. Prefix verified in 231.500 s within 450 s, with 67,434 conflicts. C1 R2 selected 1,027/1,027 letters and all nine replays passed. | One opened development reading, 1/1 arms, zero owner-gate credit. |
+| 1651-W4-31-899 | The same split can recover an English reading on 31 cards within 1,200 s. | 1,023 refuted, zero solved, one open, 557,212 recorded conflicts. One-worker exhaustion estimate 21.0 min at 31 cards and 23.8 min at 33. | UNCLEAR at the cap. 0/1, answer sealed, eager and matched shuffle unattempted. Lane 3 proposal recorded and unsubmitted. |
+
+[Report](CUBE31_20261123.md) · [Tracked number](../results/cube31_1651_20261123/TRACKED_ROW.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1647
 
 We started each letter's card move with a lower limit and raised it when the solver showed that some limits had to change.
