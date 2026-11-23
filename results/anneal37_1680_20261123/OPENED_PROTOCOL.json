@@ -1,0 +1,93 @@
+{
+  "alphabet_sources": [
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 13158,
+      "path": "scripts/cr1413_prepare.py",
+      "sha256": "cecc8091a48a5a435fad4f6228030e0bf5c5209155a8bc984d1fe2ec1d807ba0"
+    }
+  ],
+  "archive": {
+    "bytes": 30732,
+    "path": "results/sealed37_1668_20261123/PACKETS.json",
+    "sha256": "28613259c6364f115a6a004d34b8934dbaeaa63c50a78fc5f009a1ec75a9d698"
+  },
+  "awake_seconds": 1208.439074,
+  "disk_free_bytes": 172441600000,
+  "inputs": {
+    "fi0-960": {
+      "bytes": 5656,
+      "path": "generated/anneal37_1680/fi0-960.input",
+      "sha256": "f1b24cdbd7c3540f6540763eee50504d7087f9c00bcf2bac714aa7ca161c5f80"
+    },
+    "fi0-960-shuffle": {
+      "bytes": 5656,
+      "path": "generated/anneal37_1680/fi0-960-shuffle.input",
+      "sha256": "3548990199ca929134502b5c48fb79f8fe41d06d4d4429043c2829b3d15d8e0c"
+    },
+    "fi1-960": {
+      "bytes": 5669,
+      "path": "generated/anneal37_1680/fi1-960.input",
+      "sha256": "7dac81f964fbc7734113f7509fe10a4fc1f9b8f9c58917658fa7d4aa97710704"
+    },
+    "fi1-960-shuffle": {
+      "bytes": 5669,
+      "path": "generated/anneal37_1680/fi1-960-shuffle.input",
+      "sha256": "d9f8d248ff74b8f544e86c68adc3ab975df457b03d6b3f404190f302632977e2"
+    },
+    "pilot-en-960": {
+      "bytes": 5619,
+      "path": "generated/anneal37_1680/pilot-en-960.input",
+      "sha256": "519e77dd524d41de862d2777b062ce1962629d45b94cd92dc421074cf6f7b401"
+    },
+    "pilot-en-960-shuffle": {
+      "bytes": 5619,
+      "path": "generated/anneal37_1680/pilot-en-960-shuffle.input",
+      "sha256": "7b0b9a80f55961953c4185debe3a1d4cb04dce87730a0e475cad35495106f9a8"
+    }
+  },
+  "models": {
+    "en": {
+      "bytes": 4415040,
+      "path": "generated/tq1283/v2/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    "fi": {
+      "bytes": 4415040,
+      "path": "generated/tq1283/v2/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    }
+  },
+  "remaining_awake_seconds": 13191.560926,
+  "reproduce": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/an1680_run.py from a clean step work area; requires archived v2 tables and opened 1668 packets. Wall-dependent proposal counts.",
+  "sealed_protocol_committed": false,
+  "search": "Stock 1283 annealing score, proposals, restarts, and seed 1283. Random legal start. Keep the fewest supplied-letter violations seen, breaking ties by annealing score. Stop early on the first fully readable candidate that satisfies every supplied letter.",
+  "source": [
+    {
+      "bytes": 4579,
+      "path": "scripts/an1680_search.cpp",
+      "sha256": "44fbef79135cceb54e1f1707c6933df0f6cb953755d70d5cd8acdd9fea11aef8"
+    },
+    {
+      "bytes": 11061,
+      "path": "scripts/tq1283_search.cpp",
+      "sha256": "8fd09d62e49d4934210e5d363d8876055b9b4b498285114e49ee756fe15b7925"
+    },
+    {
+      "bytes": 19071,
+      "path": "scripts/an1680_run.py",
+      "sha256": "3b97e2be7f7ac559417baca3ad93536c75817226ce2156c1816b444d5c5375b4"
+    }
+  ],
+  "stage2_start": {
+    "bytes": 337,
+    "path": "results/anneal37_1680_20261123/STAGE2_START.json",
+    "sha256": "520a2972f57a3dc5c751a98cfc76ee7c3d113b9f894f900f0f798e732b036569"
+  },
+  "status": "RETAINED",
+  "utc": "2026-11-23T08:51:10.441+00:00"
+}

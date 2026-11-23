@@ -1,3 +1,34 @@
+## Daily summary — November 23, 2026 UTC, step 1680
+
+The old English practice key came from a card search that started from a smoother's partial match.
+The same card search started from random keys on the new English and Finnish practice puzzles.
+Its best keys disagreed with 767 supplied English letters and 760 supplied Finnish letters.
+Neither search recovered a readable ending, and the sealed English cases stayed closed.
+The next test can check whether the smoother gives the card search a better starting key.
+
+## Step 1680 · ANNEAL37
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1680-ANNEAL37-CHECK | The letter-model engine uses the same physical rules as the 37-card packets. Compare the archived English proposal and replay, two known-key controls and tiny literal key sets. | PASS. 18 message replays, 1,920 supplied letters and 2,652 literal key checks agreed. Three impossible shuffles stayed empty. |
+| 1680-ANNEAL37-PILOT | The letter-model engine can find a near-key or full read from a random start. Run opened English and FI0 for 900 seconds each. | UNCLEAR at the cap. English 767/960 and FI0 760/960 violated. Zero legal replays. |
+| 1680-ANNEAL37-HYBRID | Try the stock split with annealer phase hints and check the sealed panel if the opened gates pass. | SKIPPED after the power pilot. Zero Eye gate credit. |
+
+[Report](ANNEAL37_20261123.md) · [Tracked row](../results/anneal37_1680_20261123/TRACKED_ROW.json)
+
+<!-- FOLDED1680 notes/pending/step1678_IDEAS_ROWS.md 4a84a09d0853c997777938edfdac0873bec92cfef14977853be7fdde44c90733 -->
+## Step 1678 · RUNG800B · November 23, 2026 UTC
+
+Three of four fresh practice plants recovered all 1,027 letters with 800 supplied letters, and all 20 controls finished silently, moving the sealed benchmark from 840 to 800. The four already-opened plants each recovered exactly at 780, including one whose prefix key had a wrong used row.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1678-RUNG800B-CAL | Recompute the gap using only completed controls that pass the frozen non-threshold guards. | PASS. Zero eligible lifts among 36 controls, 12 correct opened leaders, minimum leader 2.418477 bits. Gap 2.418477, cutoff 1.574744 unchanged. |
+| 1678-RUNG800B-SEALED | Test a fresh sealed English and Finnish 2+2 at 800 supplied letters against four full shuffles and 16 matched nulls. | PASS. Three exact singletons and 27 exact body re-encryptions, one empty-pool abstention, zero caps or wrong accepts, 20 silent controls. Highest null lift 1.619330, rejected by the absolute mean floor. Zero Eye recovery-gate credit. |
+| 1678-RUNG800B-OPEN780 | Crop the four opened step 1676 plants to 780 and measure used-row mismatches and pool results. | Four exact singletons in 44.392–279.939 prefix seconds, one wrong used row repaired in FI1, lifts 5.004381–5.477751 bits per letter. |
+
+[Report](RUNG800B_20261123.md) · [Grade](../results/rung800b_1678_20261123/GRADE.json) · [Opened probe](../results/rung800b_1678_20261123/PROBE780.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1679
 
 The practice solver already links repeated sightings of a card to the moves between them.

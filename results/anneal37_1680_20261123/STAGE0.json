@@ -1,0 +1,143 @@
+{
+  "adapted": {
+    "fi0-960": {
+      "bytes": 5656,
+      "path": "generated/anneal37_1680/fi0-960.input",
+      "sha256": "f1b24cdbd7c3540f6540763eee50504d7087f9c00bcf2bac714aa7ca161c5f80"
+    },
+    "fi0-960-shuffle": {
+      "bytes": 5656,
+      "path": "generated/anneal37_1680/fi0-960-shuffle.input",
+      "sha256": "3548990199ca929134502b5c48fb79f8fe41d06d4d4429043c2829b3d15d8e0c"
+    },
+    "fi1-960": {
+      "bytes": 5669,
+      "path": "generated/anneal37_1680/fi1-960.input",
+      "sha256": "7dac81f964fbc7734113f7509fe10a4fc1f9b8f9c58917658fa7d4aa97710704"
+    },
+    "fi1-960-shuffle": {
+      "bytes": 5669,
+      "path": "generated/anneal37_1680/fi1-960-shuffle.input",
+      "sha256": "d9f8d248ff74b8f544e86c68adc3ab975df457b03d6b3f404190f302632977e2"
+    },
+    "pilot-en-960": {
+      "bytes": 5619,
+      "path": "generated/anneal37_1680/pilot-en-960.input",
+      "sha256": "519e77dd524d41de862d2777b062ce1962629d45b94cd92dc421074cf6f7b401"
+    },
+    "pilot-en-960-shuffle": {
+      "bytes": 5619,
+      "path": "generated/anneal37_1680/pilot-en-960-shuffle.input",
+      "sha256": "7b0b9a80f55961953c4185debe3a1d4cb04dce87730a0e475cad35495106f9a8"
+    }
+  },
+  "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+  "awake_seconds": 268.479722,
+  "binary": {
+    "bytes": 97128,
+    "path": "generated/anneal37_1680/annealer",
+    "sha256": "d79949efba755e90a5dd07ebd790772827047341a7b5b048011936f3e80e90c6"
+  },
+  "compiler": {
+    "awake_seconds": 5.965694,
+    "cap_awake_seconds": 60,
+    "cpu_seconds": 5.032795,
+    "finished_utc": "2026-11-23T08:35:29.831+00:00",
+    "free_bytes_before": 172441600000,
+    "launched_utc": "2026-11-23T08:35:23.865+00:00",
+    "peak_rss_bytes": 140591104,
+    "peak_sampled_threads": 1,
+    "pid": 68692,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "controls": {
+    "fi0-960": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true,
+      "supplied": 960,
+      "timing": {
+        "awake_seconds": 0.50595,
+        "cap_awake_seconds": 10,
+        "cpu_seconds": 0.009281,
+        "finished_utc": "2026-11-23T08:35:30.341+00:00",
+        "free_bytes_before": 172441600000,
+        "launched_utc": "2026-11-23T08:35:29.835+00:00",
+        "peak_rss_bytes": 6307840,
+        "peak_sampled_threads": 1,
+        "pid": 68699,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    },
+    "pilot-en-960": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true,
+      "supplied": 960,
+      "timing": {
+        "awake_seconds": 0.499486,
+        "cap_awake_seconds": 10,
+        "cpu_seconds": 0.008898999999999999,
+        "finished_utc": "2026-11-23T08:35:30.341+00:00",
+        "free_bytes_before": 172441600000,
+        "launched_utc": "2026-11-23T08:35:29.842+00:00",
+        "peak_rss_bytes": 6291456,
+        "peak_sampled_threads": 1,
+        "pid": 68700,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    }
+  },
+  "disk_free_bytes": 172441600000,
+  "models": {
+    "en": {
+      "bytes": 4415040,
+      "path": "generated/tq1283/v2/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    "fi": {
+      "bytes": 4415040,
+      "path": "generated/tq1283/v2/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    }
+  },
+  "origin": {
+    "annealer_crib_hits": 766,
+    "annealer_physical_reads": 1027,
+    "annealer_selected_at_native_s": 0.054215625,
+    "conclusion": "The 1283 annealer completed the key from the 1266 smoother proposal",
+    "files": [
+      {
+        "bytes": 2184,
+        "path": "generated/tq1283/v2/outputs/p29_en_known75.warm",
+        "sha256": "203ec20ce449dd4ace16c522c1e9b8b248b2fea4f8db7e541379b16368c36aea"
+      },
+      {
+        "bytes": 5072,
+        "path": "generated/tq1283/v2/outputs/p29_en_known75.native_output",
+        "sha256": "51149073463989f2b605666cbcb84019a55457d576248a2661f5827ca04bd7bc"
+      },
+      {
+        "bytes": 20974,
+        "path": "generated/tq1283/v2/inputs/p29_en_known75.json",
+        "sha256": "9f771d764cb0c046726f2efa1bdb70472e299a685fbdeb3e8af8b0c28d8daa2d"
+      }
+    ],
+    "warm_forced_hits": 706,
+    "warm_full_decode": false,
+    "warm_same_rows": 25
+  },
+  "remaining_awake_seconds": 14131.520278,
+  "status": "PASS",
+  "utc": "2026-11-23T08:35:30.480+00:00"
+}
