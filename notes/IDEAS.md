@@ -1,3 +1,21 @@
+## Daily summary — November 23, 2026 UTC, step 1683
+
+The new starting method matched every supplied letter in five 29-card practice puzzles.
+The exact checker verified all five, and a random start failed the same check.
+The starting method matched 561 of 899 letters in the larger English practice puzzle.
+It matched 162 of 899 letters in the sealed Finnish puzzle, so the Finnish answer stayed sealed.
+Neither 31-card search produced a readable ending, and the practice benchmark at 899 letters stays at 29 cards.
+
+## Step 1683 · SMOOTHFINISH31
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1683-SMOOTHFINISH31-EXACT | A W4 smoother can produce legal starting keys for an exact search limited to six changed move rows. Compare against literal tiny keys and measure the added formula size. | PASS. 29,508 literal keys and 32 comparisons agreed, including the impossible shuffle. The 31-card build added 1,117 clauses. |
+| 1683-SMOOTHFINISH31-OPEN29 | The five opened proposals should be within six used rows of the planted key, with a random start failing. | PASS. Used-row errors 0, 0, 0, 1, 2. All five crops replayed after SAT. Three beat historical stock time including proposals. The random radius exhausted in 29.574 s. |
+| 1683-SMOOTHFINISH31-31 | Test the frozen finish on the opened English and sealed Finnish 899-letter crops, then run the Finnish shuffle if the ending qualifies. | NOTHING for this proposal on the two crops. Both radius-six searches exhausted. English 561/899 proposal hits and 7/24 wrong used rows. Finnish 162/899 hits, answer sealed, shuffle skipped. Panel stays at 1/2 with the English shuffle exhausted historically. |
+
+[Report](SMOOTHFINISH31_20261123.md) · [Tracked row](../results/smoothfinish31_1683_20261123/TRACKED_ROW.json)
+
 ## Daily summary — November 23, 2026 UTC, step 1682
 
 English practice crops used more different symbols than Finnish crops.

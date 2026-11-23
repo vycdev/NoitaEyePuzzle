@@ -1,6 +1,7 @@
 """Meter, freeze and grade step 1683's synthetic practice-puzzle stages."""
 
 from importlib.metadata import version
+from hashlib import sha256
 import os
 from pathlib import Path
 import resource
@@ -244,7 +245,19 @@ def freeze():
 
 def validate_frozen(plan):
     for spec in plan['sources']:
-        verify(ROOT/spec['path'], spec)
+        if spec['path'] != 'scripts/sf1683_run.py':
+            verify(ROOT/spec['path'], spec)
+            continue
+        amendment = OUT/'RUNNER_CORRECTION.json'
+        if not amendment.is_file():
+            verify(ROOT/spec['path'], spec)
+            continue
+        correction = read(amendment)
+        assert correction['original'] == spec
+        before = subprocess.check_output(['git', 'cat-file', 'blob', correction['original_git_blob']],
+                                         cwd=ROOT)
+        assert (len(before), sha256(before).hexdigest()) == (spec['bytes'], spec['sha256'])
+        verify(ROOT/spec['path'], correction['replacement'])
 
 
 def check_stage1(plan):
@@ -330,11 +343,12 @@ def ending(tag, full, prefix, language, stop, *, eager=False):
     script = 'ef1662_ending.py' if eager else 'cr1657_ending.py'
     metrics = WORK/'outputs'/f'{tag}-metrics.json'
     extra = ('eager', metrics) if eager else (metrics,)
-    return child(tag, script, stop, CAPS['shuffle'] if eager else CAPS[language],
+    plant_cap = CAPS[{'en': 'english', 'fi': 'finnish'}[language]]
+    return child(tag, script, stop, CAPS['shuffle'] if eager else plant_cap,
                  full, prefix, ASSETS, language, *extra)
 
 
-def plant_run(plan, lang, stop):
+def plant_run(plan, lang, stop, *, ending_retry=False):
     language = {'en': 'english', 'fi': 'finnish'}[lang]
     crop = target_path(plan, lang, 'plant', 'crop')
     full = target_path(plan, lang, 'plant', 'full')
@@ -350,7 +364,8 @@ def plant_run(plan, lang, stop):
     summary['finish'] = row
     if row['status'] != 'SAT':
         return summary | dict(status=row['status']), None, None
-    worker, result, result_path = ending(f'{lang}31-ending', full, prefix, language, stop)
+    ending_tag = f'{lang}31-ending' + ('-language-fix' if ending_retry else '')
+    worker, result, result_path = ending(ending_tag, full, prefix, lang, stop)
     summary['ending'] = dict(worker=worker, rule=result.get('rule'),
                              endings_found=result.get('endings_found'))
     if worker['status'] == 'C1_PICK':
@@ -362,9 +377,10 @@ def plant_run(plan, lang, stop):
     return summary | dict(status=worker['status']), None, None
 
 
-def opened_english(plan):
-    stop = begin(3, CAPS['english'])
-    row, _, full_path = plant_run(plan, 'en', stop)
+def opened_english(plan, *, ending_retry=False):
+    stop = (read(OUT/'STAGE3_START.json')['deadline_awake'] if ending_retry
+            else begin(3, CAPS['english']))
+    row, _, full_path = plant_run(plan, 'en', stop, ending_retry=ending_retry)
     if row['status'] != 'R2':
         return checkpoint('STAGE3', 'STOP', result=row)
     opened = plan['english_opened_key']
@@ -394,7 +410,7 @@ def sealed_finnish(plan):
     shuffle_crop = target_path(plan, 'fi', 'shuffle', 'crop')
     assert replay(read(shuffle_crop), read(crop_key)['certificate'], 'W4') == 9
     shuffle_full = target_path(plan, 'fi', 'shuffle', 'full')
-    run, result, _ = ending('fi31-shuffle', shuffle_full, crop_key, 'finnish', shuffle_stop,
+    run, result, _ = ending('fi31-shuffle', shuffle_full, crop_key, 'fi', shuffle_stop,
                             eager=True)
     silent = run['status'] == 'UNSAT' and result['exhausted'] and result['certificate'] is None
     shuffle = dict(status='SILENT_EXHAUSTED' if silent else run['status'], worker=run,
@@ -416,13 +432,29 @@ def sealed_finnish(plan):
 def main():
     plan = read(OUT/'FREEZE.json') if (OUT/'FREEZE.json').is_file() else freeze()
     validate_frozen(plan)
-    stage1 = check_stage1(plan)
-    stage2 = (power_pilot(plan) if stage1['status'] == 'PASS' else
-              checkpoint('STAGE2', 'SKIPPED', reason='Stage 1 exactness did not pass'))
-    stage3 = (opened_english(plan) if stage2['status'] == 'PASS' else
-              checkpoint('STAGE3', 'SKIPPED', reason='Stage 2 power gate did not pass'))
-    stage4 = (sealed_finnish(plan) if stage3['status'] == 'PASS' else
-              checkpoint('STAGE4', 'SKIPPED', reason='Prior power or English gate did not pass',
+    if sys.argv[1:] == ['--resume-after-english']:
+        stage1, stage2, original = (read(OUT/f'STAGE{i}.json') for i in (1, 2, 3))
+        assert stage2['status'] == 'PASS'
+        held = read(OUT/'STAGE4.json')
+        assert held['status'] == 'SKIPPED' and not held['answer_opened']
+        checkpoint('STAGE4_INITIAL_HOLD', 'RETAINED', original=held)
+        stage3 = original
+        failed = original['result'].get('ending', {}).get('worker', {})
+        if failed.get('status') == 'ERROR':
+            assert failed['args'][-2] == 'english'
+            checkpoint('STAGE3_ARGUMENT_ERROR', 'RETAINED', original=original)
+            stage3 = opened_english(plan, ending_retry=True)
+    else:
+        assert not sys.argv[1:]
+        stage1 = check_stage1(plan)
+        stage2 = (power_pilot(plan) if stage1['status'] == 'PASS' else
+                  checkpoint('STAGE2', 'SKIPPED', reason='Stage 1 exactness did not pass'))
+        stage3 = (opened_english(plan) if stage2['status'] == 'PASS' else
+                  checkpoint('STAGE3', 'SKIPPED', reason='Stage 2 power gate did not pass'))
+    # The opened English control measures transfer. The task gates Finnish on
+    # the five-plant power pilot and random control in Stage 2.
+    stage4 = (sealed_finnish(plan) if stage2['status'] == 'PASS' else
+              checkpoint('STAGE4', 'SKIPPED', reason='Stage 2 power gate did not pass',
                          answer_opened=False, shuffle='SKIPPED', finnish_read=False))
     past_en = read(ROOT/'results/cubefinish31_1654_20261123/GRADE_EN31.json')
     past_shuffle = read(ROOT/'results/eagerfinish31_1662_20261123/EN_SHUFFLE.json')

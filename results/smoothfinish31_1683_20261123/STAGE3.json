@@ -1,0 +1,91 @@
+{
+  "utc": "2026-11-23T09:57:20.782286+00:00",
+  "elapsed_awake_seconds": 1489.6773859999375,
+  "remaining_awake_seconds": 11110.322614000062,
+  "status": "STOP",
+  "result": {
+    "proposal": {
+      "utc": "2026-11-23T09:55:39.041371+00:00",
+      "elapsed_awake_seconds": 1387.9366440420272,
+      "remaining_awake_seconds": 11212.063355957973,
+      "status": "LEGAL",
+      "launched": true,
+      "reaped": true,
+      "free_bytes": 171622400000,
+      "cap_seconds": 125,
+      "started_utc": "2026-11-23T09:53:35.694082+00:00",
+      "deadline_awake": 950653.923570333,
+      "awake_seconds": 123.3454424579395,
+      "cpu_seconds": 119.356739,
+      "peak_rss_bytes": 129662976,
+      "return_code": 0,
+      "watchdog": null,
+      "args": [
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/sf1683_worker.py",
+        "smooth",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/smoothfinish31_1683/outputs/en31-proposal.json",
+        "950653.923570333",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/lengthstaged1649/inputs/W4-31-EN1649-floor-prefix.json"
+      ],
+      "output": {
+        "path": "generated/smoothfinish31_1683/outputs/en31-proposal.json",
+        "bytes": 11187,
+        "sha256": "4a93af698c7256f4dc7da6b2a90425d268900286b90b8c7f5ff3c15d34dc371e"
+      }
+    },
+    "hits": 561,
+    "supplied": 899,
+    "proposal_passes": 326,
+    "finish": {
+      "worker": {
+        "utc": "2026-11-23T09:57:20.780271+00:00",
+        "elapsed_awake_seconds": 1489.672601624974,
+        "remaining_awake_seconds": 11110.327398375026,
+        "status": "RADIUS_UNSAT",
+        "launched": true,
+        "reaped": true,
+        "free_bytes": 171622400000,
+        "cap_seconds": 840,
+        "started_utc": "2026-11-23T09:55:39.043150+00:00",
+        "deadline_awake": 951368.920886458,
+        "awake_seconds": 101.73284741688985,
+        "cpu_seconds": 98.99785,
+        "peak_rss_bytes": 3387129856,
+        "return_code": 0,
+        "watchdog": null,
+        "args": [
+          "/Users/vycdev/code/NoitaEyePuzzle/scripts/sf1683_worker.py",
+          "finish",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/smoothfinish31_1683/outputs/en31-finish.json",
+          "951368.920886458",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/lengthstaged1649/inputs/W4-31-EN1649-floor-prefix.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/smoothfinish31_1683/outputs/en31-proposal.json",
+          "6"
+        ],
+        "output": {
+          "path": "generated/smoothfinish31_1683/outputs/en31-finish.json",
+          "bytes": 618,
+          "sha256": "6e77f44154e5609b060267165dbfbb0ca3219720990fb6ca3a2a3ef3b3602f18"
+        }
+      },
+      "status": "RADIUS_UNSAT",
+      "finish_seconds": 98.65319250000175,
+      "build_seconds": 33.49478483397979,
+      "sat": {
+        "restarts": 484,
+        "conflicts": 6309,
+        "decisions": 15451,
+        "propagations": 92423229
+      },
+      "added_cnf": {
+        "variables": 153,
+        "clauses": 1131,
+        "literals": 3177
+      },
+      "fn_proven": true,
+      "forced_changed": 0,
+      "crop_replays": 0
+    },
+    "status": "RADIUS_UNSAT"
+  }
+}
