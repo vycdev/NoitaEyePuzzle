@@ -1,0 +1,74 @@
+{
+  "utc": "2026-11-23T06:42:00.069524+00:00",
+  "status": "FROZEN",
+  "elapsed_awake_seconds": 312.0690145000117,
+  "remaining_awake_seconds": 14087.930985499988,
+  "caps_awake_seconds": {
+    "setup": 600,
+    "exactness": 2400,
+    "fi29": 900,
+    "en31": 1800,
+    "fi31": 4800,
+    "fi31_second_key": 300,
+    "fi31_shuffle": 1800
+  },
+  "hard_awake_seconds": 14400,
+  "inputs": {
+    "path": "results/nativeperm31_1671_20261123/START.json",
+    "bytes": 9009,
+    "sha256": "2e7a209cdc546d57a05e7756f2e24a59b9c56fcdb98ea33e8824c56de42142c2"
+  },
+  "worker_limit": 1,
+  "memory_ceiling_bytes": 6442450944,
+  "disk_floor_bytes": 6442450944,
+  "cards": [
+    29,
+    31
+  ],
+  "reader_rule": "floor(n*x/27)",
+  "width": 4,
+  "supplied_letters": 899,
+  "cuts": [
+    86,
+    89,
+    103,
+    88,
+    119,
+    108,
+    103,
+    104,
+    99
+  ],
+  "model": "CP-SAT integer card and inverse position vectors at each emission, with AllDifferent and Inverse on every deck and shared reset. Element constraints channel both the read and its inverse. First rotate by one, then apply canonical sorted support and a derangement of zero to four support slots. Up to four native Element patch reads and writes plus reified stationary equalities transport the deck. No transition after the final emission is needed. Tiny historical masked inputs also use Element for latent letters and row selection.",
+  "search": {
+    "engine": "OR-Tools CP-SAT",
+    "random_seed": 1671,
+    "num_workers": 1,
+    "branching": "FIXED_SEARCH",
+    "variable_order": "Each used move row in first-use order, then reset, then unused rows.",
+    "value_order": "SELECT_MIN_VALUE; row width, four ordered support sites, four pull indices.",
+    "cp_model_probing_level": 0,
+    "assignment_hints": 0
+  },
+  "native_model_files": [
+    {
+      "path": "scripts/np1671_model.py",
+      "bytes": 7955,
+      "sha256": "a0d8bd9e07007c6417f5fb6a49a7251a6b306e006b0625700aed2d3f7f69ee68"
+    },
+    {
+      "path": "scripts/np1671_worker.py",
+      "bytes": 7965,
+      "sha256": "2d220a060e7e86d8111b0ea31a63f70c95a5335834664274d28b329a988f8c76"
+    },
+    {
+      "path": "scripts/np1671_run.py",
+      "bytes": 20289,
+      "sha256": "8670af8babb0ea766158ed310ec49ac981886172618a6410212b543a1e795f15"
+    }
+  ],
+  "exactness": "All 11 cases from step 1667 (including the six shared with step 1662) and three new cases. Enumerate every key and compare with literal sets, with at least one impossible matched shuffle. Pin the actual opened FI1 key and a single legal wrong used row in separate checks. Any mismatch stops before the power pilot.",
+  "sequencing": "Setup and each stage use an inclusive awake cap. A verified FI1 prefix advances to the English stage. An English C1 pick matching the opened plant advances to Finnish. Any prefix cap stops dependent stages. Prefix and ending share the plant cap. Run the named ending script in stock mode for plants and eager mode for the Finnish shuffle, as in the prior successful English shuffle. Seal before answer reads. After a Finnish prefix, use a separate native solve for a different used move row, with no dependence on the revealed answer. Run the shuffle only after a qualifying Finnish read.",
+  "pass_rule": "Finnish C1 pick with at least 1007/1027 correct, exact legal encryption and decryption of all nine messages, and every difference certified. Advance the 899-letter practice frontier to 31 only if its matched shuffle exhausts without a C1 pick. An exhausted search with rejected legal endings is recorded separately. Any cap remains unresolved. The historical English read and silent shuffle are credited to their prior steps.",
+  "scope": "Synthetic practice and opened FI1 control only. No Eye input and no owner recovery-gate credit."
+}
