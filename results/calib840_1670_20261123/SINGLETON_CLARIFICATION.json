@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-23T06:43:02.787268+00:00",
+  "original_protocol": {
+    "path": "results/calib840_1670_20261123/PROTOCOL.json",
+    "bytes": 63857,
+    "sha256": "2f306a020d66bd220c08dfaa8f10bdbd69aaa38ca7728276b5b1e522010bbcd0"
+  },
+  "harness": {
+    "path": "scripts/ca1670_floor.py",
+    "bytes": 2289,
+    "sha256": "e9ac198c593ee351e8c548c96bd2c2b718619b89cee59ea2dfdd7e2608923cfc"
+  },
+  "results_available_at_clarification": [
+    {
+      "path": "results/calib840_1670_20261123/RUN_trial-en1.json",
+      "bytes": 10664,
+      "sha256": "7b0052630e76ee011d1a55839b2cd57b9b2d75a3bf9e19050c37e0d4500092f8"
+    },
+    {
+      "path": "results/calib840_1670_20261123/RUN_trial-fi0.json",
+      "bytes": 10355,
+      "sha256": "bb3d16c9f89acecab790484e94c65fbe497e040164568281e42adb963dbc5f13"
+    }
+  ],
+  "issue": "Stage 0 wording added a veto on a qualifying plant without a defined stock margin. The stock selector defines that margin only for multiple distinct readings, and the user retained the independent 1652 singleton rule.",
+  "interpretation": "A correct singleton (one reading, at least 1007 correct, all nine legal exact re-encryptions) supplies no observation for the relative margin. It does not veto two other qualifying leaders with defined margins. Fewer than two defined qualifying leaders still stops.",
+  "unchanged_formula": "The midpoint of the lowest defined correct-leader margin and the largest applicable control margin. Required gap remains 0.5 bits per letter. No singleton pseudo-margin or threshold adjustment.",
+  "audit": "Keep both the literal Stage 0 result and this owner-formula calculation. No held-out decision is computed until a floor is committed."
+}
