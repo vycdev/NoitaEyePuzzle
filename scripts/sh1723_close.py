@@ -153,7 +153,8 @@ def note_and_summary(record, readable):
                   f"counted against the Finnish shuffle. [Correction and controls]({RESULTS}/READ_COMPATIBILITY.json)", ""]
     if "HARD_MEMORY_CORRECTION" in record["commits"]:
         guard = read(OUT / "HARD_MEMORY_CORRECTION.json")
-        lines += ["The original address-space limit allowed a ranked worker to reach the reported memory peak. "
+        original_peak = guard["ranked_peak_rss_bytes"] / (1 << 30)
+        lines += [f"The first ranked worker reached {original_peak:.2f} GiB of resident memory under the address-space limit. "
                   f"Its {guard['ranked_cpu_seconds_charged']:.2f} CPU seconds counted against the Finnish shuffle. "
                   "The replacement installed fatal 5 GiB and 4.5 GiB task footprint limits through the macOS spawn call "
                   "and checked them in each worker. A 64 MiB control was killed and a 256 MiB control completed. "
@@ -183,10 +184,14 @@ def note_and_summary(record, readable):
     lines += [f"Retained {total_storage:.1f} MiB of local packets, answer files, proposals, checkpoints, decisions, and pinned helpers "
               f"for replay or continuation. [Closeout receipt]({RESULTS}/CLOSEOUT.json)", "", f"NEXT: {next_step}", ""]
     NOTE.write_text("\n".join(lines))
+    start_summary = ("All ninety-six attempts to propose a key finished." if starts == 96 else
+                     f"The workers recorded {starts} of ninety-six attempts to propose a key.")
+    readable_summary = ("The first Finnish practice puzzle yielded readable text and a key that reproduced all nine messages."
+                        if readable == ["fi0"] else lead)
     plain = ["The known-key control and the earlier English practice reading reproduced all nine messages exactly.",
              "We sealed four new practice puzzles and two shuffled copies with sixty-seven hidden letters each.",
-             f"The workers finished or reached their limits on {starts} of ninety-six attempts to propose a key.",
-             lead,
+             start_summary,
+             readable_summary,
              "The next session will continue the same test and open the answers only after all six decisions are saved."
              if grade is None else "We opened the saved answers after all six decisions were published and scored the readings."]
     header = f"## Daily summary — November 24, 2026 UTC, step 1723 (session {record['session']})"

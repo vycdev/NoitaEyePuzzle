@@ -2,8 +2,8 @@
 
 The known-key control and the earlier English practice reading reproduced all nine messages exactly.
 We sealed four new practice puzzles and two shuffled copies with sixty-seven hidden letters each.
-The workers finished or reached their limits on 96 of ninety-six attempts to propose a key.
-Readable synthetic practice text appeared in fi0 and replayed all nine messages.
+All ninety-six attempts to propose a key finished.
+The first Finnish practice puzzle yielded readable text and a key that reproduced all nine messages.
 The next session will continue the same test and open the answers only after all six decisions are saved.
 
 ## Step 1723 · SEALEDHIDDEN83B
