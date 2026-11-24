@@ -1,0 +1,93 @@
+{
+  "awake_seconds": 837.111,
+  "baseline": {
+    "bytes": 26760,
+    "path": "results/hidden57_1712_20261124/FREEZE.json",
+    "sha256": "dbcc50fe1a568d5727c35c2e985433cc1573382ab65825d122e7b2943b0f2a9d"
+  },
+  "baseline_commit": "21ea8b1a9",
+  "caps": {
+    "engine": 125,
+    "proposal": 210,
+    "repair": 110,
+    "shuffle": 180
+  },
+  "cards": 57,
+  "code": [
+    {
+      "bytes": 25234,
+      "path": "scripts/hf1715_run.py",
+      "sha256": "f93879d5f01f05a6d2ed7bf08245bffa48c9d84d49c7643d12cc1008009dcfda"
+    },
+    {
+      "bytes": 1005,
+      "path": "scripts/hf1715_worker.py",
+      "sha256": "0e1172508e324b3fbf2a2acc7c33c24c7f5335a7e199464dfc0980baeac62f48"
+    },
+    {
+      "bytes": 1823,
+      "path": "scripts/hf1715_diagnose.py",
+      "sha256": "5df09c12954f07fac4f13801e70188de2eff599dcd1b35f2e952b7e9a0476b24"
+    },
+    {
+      "bytes": 6757,
+      "path": "scripts/hf1715_rerank.py",
+      "sha256": "76caf4258c765e63c426261d48ef654d0cf2d0b39b2dec898f1420a674eaa290"
+    }
+  ],
+  "command": "python -B scripts/hf1715_run.py",
+  "declared_change": {
+    "bytes": 944,
+    "path": "results/handoff57_1715_20261124/CHANGE.json",
+    "sha256": "1add523d183af571af5de19e19af4d2690cf3320ac7be2b88755ca91d563bd84"
+  },
+  "forecast_awake_seconds": 7792,
+  "hidden": 67,
+  "input_commit": "2e525c3ea",
+  "input_seal": {
+    "bytes": 6332,
+    "path": "results/hidden57_1712_20261124/SEALED_INPUTS.json",
+    "sha256": "d5792b01a1b25c5ae082031f33dd474322a7057a6ebde2ade7fa59fe08c988e5"
+  },
+  "open_development": {
+    "bytes": 78420,
+    "path": "results/handoff57_1715_20261124/STAGE1.json",
+    "sha256": "09e3f0ddf287257f7d4fe701ad82404db0c3108151a37551b940e54c2deb39bd"
+  },
+  "pass_rule": {
+    "exact_message_replays": 9,
+    "legal_ciphertext_equivalence": true,
+    "minimum_correct": 1007,
+    "minimum_plants": 3,
+    "scope": "Synthetic practice with 960 supplied letters.",
+    "shuffle_cap_treatment": "Report capped and proved keyless separately.",
+    "shuffle_full_budget": true,
+    "shuffles_with_key": 0,
+    "total_letters": 1027
+  },
+  "pipeline": "v2",
+  "read_boundary": "The solve command serves only eight solver packets and roots to the blind workers. A separately invoked grader reads answers after decisions are pushed.",
+  "remaining_awake_seconds": 13562.889,
+  "rerank_timeout": "Keep the original selected proposal if the extra worker caps or errors.",
+  "reserve_awake_seconds": 1500,
+  "rss_limit_bytes": 5368709120,
+  "scheduling": "All 16 starts and whole-message engine by plant, then four full-budget matched shuffle searches, then exact repair for capped or errored engines.",
+  "stages": [
+    "precheck",
+    "diagnose",
+    "develop",
+    "preregister",
+    "solve-sealed",
+    "grade-sealed"
+  ],
+  "status": "FROZEN_BEFORE_SEALED_PACKET_PARSE",
+  "supplied": 960,
+  "tags": [
+    "57-en0-960",
+    "57-fi0-960",
+    "57-en1-960",
+    "57-fi1-960"
+  ],
+  "utc": "2026-11-24T02:24:00.116+00:00",
+  "worker_count": 1
+}
