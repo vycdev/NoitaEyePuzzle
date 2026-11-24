@@ -1,3 +1,21 @@
+## Daily summary — November 24, 2026 UTC, step 1720
+
+Successfully finished 16 of sixteen starting guesses for the English practice puzzle.
+Successfully finished 16 of sixteen starting guesses for the Finnish practice puzzle.
+Readable practice text appeared and reproduced all nine messages under a legal key.
+The reading stage yielded 2 qualifying practice texts.
+The next experiment will check the method on fresh practice puzzles and shuffled copies.
+
+## Step 1720 · HIDDEN83
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1720-CPU | Give two previously capped English starts up to 1,200 CPU seconds and use their times to fix the remaining budget. | The frozen budget was 420 CPU seconds per new start. |
+| 1720-PROPOSAL | Select the English and Finnish starts by supplied-letter replay and compare the selected keys to the planted keys. | English 16/16, replay 939/960, 2/25 wrong rows, 4/83 wrong names, 23/25 planted rows stored. Finnish 16/16, replay 920/960, 4/21 wrong rows, 0/83 wrong names, 19/21 planted rows stored. |
+| 1720-HIDDEN | Try the frozen reading pipeline on eligible guesses or measure v2's planted-key ranks when both guesses are far. | The reading stage yielded 2 qualifying practice texts. |
+
+[Report](HIDDEN83_20261124.md)
+
 ## Daily summary — November 24, 2026 UTC, step 1716
 
 All four new English and Finnish practice puzzles with eighty-three cards reproduced all nine messages exactly.
