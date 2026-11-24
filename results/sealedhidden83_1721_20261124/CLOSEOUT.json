@@ -1,0 +1,55 @@
+{
+  "folded_pending": [
+    "notes/pending/step1718_IDEAS_ROWS.md"
+  ],
+  "input_scope_note": "An initial filename-only listing traversed results/. Subsequent reads used exact paths. The private fixture was untouched.",
+  "kept_bytes": 55682,
+  "kept_control_files": [
+    {
+      "bytes": 21777,
+      "path": "generated/sealedhidden83_1721/sh1721_control.packet.json",
+      "sha256": "0a9f05f4cb0508017ccffb764aa575682338cc917116c3027b08a2d2c9d01282"
+    },
+    {
+      "bytes": 33905,
+      "path": "generated/sealedhidden83_1721/sh1721_control.key.json",
+      "sha256": "c049eb7ece76c9b22cc9280b98fb0fde8d4e30041a133efd2beadd9b6bd02775"
+    }
+  ],
+  "new_recoveries": 0,
+  "oracle_run": false,
+  "plants_run": 0,
+  "plants_scheduled": 4,
+  "qualified": null,
+  "regeneration_argv": [
+    "env",
+    "PYTHONPATH=scripts",
+    "/Users/vycdev/eyeloop/venv/bin/python",
+    "-B",
+    "-c",
+    "from sh1721_precheck import KEY_SEED, SOURCE_SEED, WORK, write; from sd1716_packets import SOURCES, plant; WORK.mkdir(parents=True, exist_ok=True); packet, key = plant(\"1721-precheck\", SOURCES[\"hidden-en\"], SOURCE_SEED, KEY_SEED, hidden=True); write(WORK / \"sh1721_control.packet.json\", packet); key_path = WORK / \"sh1721_control.key.json\"; write(key_path, key); key_path.chmod(0o600)"
+  ],
+  "regeneration_dependencies": [
+    {
+      "bytes": 1058204,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    }
+  ],
+  "remaining_awake_seconds": 14134.341,
+  "research_map_tests_passed": 11,
+  "shuffle_capped": 0,
+  "shuffle_exhausted": 0,
+  "shuffles_run": 0,
+  "shuffles_scheduled": 2,
+  "solver_children": 0,
+  "solver_cpu_seconds": 0,
+  "solver_peak_rss_bytes": null,
+  "status": "TIME_LIMIT_BEFORE_PANEL",
+  "utc": "2026-11-24T07:18:58.945+00:00"
+}

@@ -1,0 +1,77 @@
+{
+  "additional_awake_seconds_needed": 2446.243,
+  "available_at_admission_seconds": 14259.079,
+  "decisions": 0,
+  "freeze_pushed": false,
+  "grades": 0,
+  "historical_proposal_cpu_seconds": {
+    "hidden-en": 2778.623436,
+    "hidden-fi": 2514.530551
+  },
+  "historical_scores": {
+    "bytes": 260883,
+    "path": "results/hidden83_1720_20261124/STAGE2.json",
+    "sha256": "0cfc03bb7281120708cf4e5ce168c300edbe8767db8170b94db783cd6049415f"
+  },
+  "historical_timings": [
+    {
+      "bytes": 1302,
+      "path": "results/hidden83_1720_20261124/STAGE1_TIMINGS.json",
+      "sha256": "32a7ab424e9fd24d1c413ac84a97b5b9a7fcfb3a93ef1fa2dbeae24a7ca057e5"
+    },
+    {
+      "bytes": 8463,
+      "path": "results/hidden83_1720_20261124/STAGE2_EN_TIMINGS.json",
+      "sha256": "5c860440b9f7e129efe90399422ade787725f018035aabac7ad7bb4ac365ffcc"
+    },
+    {
+      "bytes": 8464,
+      "path": "results/hidden83_1720_20261124/STAGE2_FI_TIMINGS.json",
+      "sha256": "f607a61ea7fdd971ee8c98a554e78a896d526e313a7b1e7536690d44963934a3"
+    }
+  ],
+  "ideal_two_worker_seconds_with_reserve": 14239.731,
+  "method": "Use both 16-start proposal totals from step 1720, count three cases per language, divide by two and apply the measured proposal-worker awake-to-CPU ratio. Reserve the full read allowance on all six blind cases at ideal two-worker throughput, as the step 1716 forecast did. Draw, sealing and startup overhead is outside this estimate.",
+  "observed_cpu_seconds": 4778.030636,
+  "observed_peak_proposal_rss_bytes": 202096640,
+  "observed_proposal_awake_per_cpu": 1.310538328,
+  "observed_sum_of_worker_awake_seconds": 6261.792283,
+  "observed_workers": 28,
+  "planned_settings": {
+    "combined_read_cpu_seconds": 1500,
+    "each_exact_repair_cap_cpu_seconds": 360,
+    "hard_child_limit_bytes": 5368709120,
+    "hard_ranked_child_limit_bytes": 4831838208,
+    "pass_rule": "At least 3/4 plants at 98% or more correct letters, all residuals certified by a legal ciphertext-equivalent key, nine exact re-encryptions each and both full-budget shuffles silent.",
+    "plants_per_language": 2,
+    "proposal_cap_cpu_seconds": 420,
+    "read_order": [
+      "exact row repair",
+      "v2 glyph-path reranking",
+      "exact row repair",
+      "1699 ranked search if still unresolved"
+    ],
+    "selection": "Highest independently replayed supplied count, lowest surrogate loss, then smallest start index.",
+    "shuffles_per_language": 1,
+    "starts_per_case": 16,
+    "supplied_letters": 960,
+    "workers": 2
+  },
+  "projected_panel_awake_seconds": 14905.322,
+  "projected_proposals_awake_seconds": 10405.322,
+  "projected_reads_awake_seconds": 4500.0,
+  "proposal_cpu_seconds": 15879.461961,
+  "proposal_freeze": {
+    "bytes": 3859,
+    "path": "results/hidden83_1720_20261124/FREEZE.json",
+    "sha256": "5a776d43a5b66d91f783fb858dde9d5102f6220a74956e08e4503fd45844ae3e"
+  },
+  "read_budget_cpu_seconds": 9000,
+  "remaining_awake_seconds": 14259.077,
+  "required_with_reserve_awake_seconds": 16705.322,
+  "reserve_awake_seconds": 1800,
+  "sealed_packets_drawn": 0,
+  "solver_children": 0,
+  "status": "TIME_LIMIT",
+  "utc": "2026-11-24T07:16:54.209+00:00"
+}
