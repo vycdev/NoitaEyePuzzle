@@ -1,5 +1,6 @@
 {
-  "cpu_seconds": 864.622877,
+  "cpu_seconds": 1502.277846,
+  "memory_correction_commit": "6ceee4c52b5da7dfa57b20879d8ebb8b2ad0cff1",
   "packet": {
     "bytes": 21802,
     "path": "generated/sealedhidden83_1723/solver/fi-shuffle.packet.json",
@@ -10,33 +11,36 @@
     "path": "generated/sealedhidden83_1723/solver/fi-shuffle-start11.json",
     "sha256": "8babc799c6844321c8a23b869acc0faeb55e16cc2923da970552972b2c8dd1f3"
   },
-  "remaining_awake_seconds": 5663.304,
+  "remaining_awake_seconds": 4154.007,
   "replay": null,
   "selection_commit": "b0ccfbee7047545d8d16531b6b70d760a15413da",
   "session": 1,
-  "status": "MEMORY_CAP",
+  "status": "TIME_CAP",
+  "supersedes": "1aa217d49bb72c5c871a531545230b973491095b",
   "trials": {
     "engine": {
       "output": {
-        "bytes": 2618,
+        "bytes": 4560,
         "path": "generated/sealedhidden83_1723/solver/fi-shuffle.engine.json",
-        "sha256": "8b35a3e27c8509fb3d057d17ee5341270abadbede5c63aea907dc3ef2474b6da"
+        "sha256": "57227fa022144b72a1af8b86a50117d12adce73b886004f52fcd958578cc19e8"
       },
-      "status": "MEMORY_CAP",
+      "status": "CPU_CAP",
       "timing": {
-        "awake_seconds": 141.820667,
-        "cap_cpu_seconds": 769.926834,
-        "cpu_seconds": 134.549711,
-        "launcher": "RLIMIT_AS=504457330688 reserved_offset=499625492480 private_vm_budget=4831838208 CPU=769.926834",
+        "awake_seconds": 687.513828,
+        "cap_cpu_seconds": 635.377123,
+        "cpu_seconds": 637.654969,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 4831838208,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=4831838208 CPU=635.377123",
         "log": {
-          "bytes": 184,
-          "path": "generated/sealedhidden83_1723/solver/fi-shuffle.engine.1795513709804711000.log",
-          "sha256": "50c741f4307a04f79f884edca8fdc7ec571e601ba6de46222cc9499eb9cda0be"
+          "bytes": 101,
+          "path": "generated/sealedhidden83_1723/solver/fi-shuffle.engine.1795514673402674000.log",
+          "sha256": "5063a8d6ccf545ac36641722b1abe1012e450b234e32ad9eaa600060be7920a0"
         },
-        "peak_rss_bytes": 6210994176,
+        "peak_rss_bytes": 7866761216,
         "reaped": true,
-        "returncode": -6,
-        "status": "MEMORY_CAP"
+        "returncode": -27,
+        "status": "CPU_CAP"
       }
     },
     "repair": {
@@ -130,8 +134,31 @@
         "returncode": 0,
         "status": "FINISHED"
       }
+    },
+    "vm_overrun": {
+      "output": {
+        "bytes": 2618,
+        "path": "generated/sealedhidden83_1723/solver/fi-shuffle.engine-vm-overrun.json",
+        "sha256": "8b35a3e27c8509fb3d057d17ee5341270abadbede5c63aea907dc3ef2474b6da"
+      },
+      "status": "MEMORY_CAP",
+      "timing": {
+        "awake_seconds": 141.820667,
+        "cap_cpu_seconds": 769.926834,
+        "cpu_seconds": 134.549711,
+        "launcher": "RLIMIT_AS=504457330688 reserved_offset=499625492480 private_vm_budget=4831838208 CPU=769.926834",
+        "log": {
+          "bytes": 184,
+          "path": "generated/sealedhidden83_1723/solver/fi-shuffle.engine.1795513709804711000.log",
+          "sha256": "50c741f4307a04f79f884edca8fdc7ec571e601ba6de46222cc9499eb9cda0be"
+        },
+        "peak_rss_bytes": 6210994176,
+        "reaped": true,
+        "returncode": -6,
+        "status": "MEMORY_CAP"
+      }
     }
   },
-  "utc": "2026-11-24T09:50:51.729+00:00",
+  "utc": "2026-11-24T10:16:01.035+00:00",
   "witness": null
 }
