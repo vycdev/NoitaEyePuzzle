@@ -1,0 +1,651 @@
+{
+  "awake_seconds": 4149.821,
+  "fi0": {
+    "cpu_seconds": 11.072865,
+    "grade": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "decoded": true,
+      "exact_move_entries": 2210,
+      "exact_move_rows": 19,
+      "exact_reset_names": 83,
+      "forward": true,
+      "hidden": 67,
+      "hidden_correct": 67,
+      "legal_distinct_key": true,
+      "letters": 1027,
+      "messages": 9,
+      "move_edits": [
+        [
+          1,
+          10,
+          60,
+          10
+        ],
+        [
+          1,
+          50,
+          64,
+          50
+        ],
+        [
+          1,
+          60,
+          10,
+          60
+        ],
+        [
+          1,
+          64,
+          50,
+          64
+        ],
+        [
+          2,
+          9,
+          17,
+          9
+        ],
+        [
+          2,
+          17,
+          9,
+          17
+        ],
+        [
+          2,
+          41,
+          78,
+          41
+        ],
+        [
+          2,
+          78,
+          41,
+          78
+        ],
+        [
+          5,
+          9,
+          23,
+          9
+        ],
+        [
+          5,
+          14,
+          9,
+          14
+        ],
+        [
+          5,
+          23,
+          14,
+          23
+        ],
+        [
+          6,
+          11,
+          28,
+          11
+        ],
+        [
+          6,
+          28,
+          11,
+          28
+        ],
+        [
+          6,
+          59,
+          77,
+          59
+        ],
+        [
+          6,
+          77,
+          59,
+          77
+        ],
+        [
+          16,
+          26,
+          59,
+          26
+        ],
+        [
+          16,
+          59,
+          26,
+          59
+        ],
+        [
+          16,
+          67,
+          74,
+          67
+        ],
+        [
+          16,
+          74,
+          67,
+          74
+        ],
+        [
+          22,
+          10,
+          28,
+          10
+        ],
+        [
+          22,
+          28,
+          10,
+          28
+        ],
+        [
+          22,
+          48,
+          56,
+          48
+        ],
+        [
+          22,
+          56,
+          48,
+          56
+        ],
+        [
+          23,
+          30,
+          44,
+          30
+        ],
+        [
+          23,
+          32,
+          43,
+          32
+        ],
+        [
+          23,
+          43,
+          32,
+          43
+        ],
+        [
+          23,
+          44,
+          30,
+          44
+        ],
+        [
+          25,
+          37,
+          48,
+          37
+        ],
+        [
+          25,
+          48,
+          37,
+          48
+        ],
+        [
+          25,
+          50,
+          63,
+          50
+        ],
+        [
+          25,
+          63,
+          50,
+          63
+        ]
+      ],
+      "move_entries": 2241,
+      "move_rows": 27,
+      "reset_edits": [],
+      "reset_names": 83,
+      "residuals": [],
+      "reverse": true,
+      "text_sha256": "2080d8f924fbf5ec7e02a593b3bf3d5d6724f64d60ef558abb2d89e83b3e815f",
+      "total": 1027
+    },
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true,
+      "text_sha256": "2080d8f924fbf5ec7e02a593b3bf3d5d6724f64d60ef558abb2d89e83b3e815f"
+    },
+    "status": "CERTIFIED",
+    "trials": {
+      "repair": {
+        "output": {
+          "bytes": 40811,
+          "path": "generated/jointinit83_1728/read/fi0.repair.json",
+          "sha256": "69e0ddb024c6548c4da2021df62cad870082d5de319825888a0ec73cc7e553eb"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 11.393641,
+          "cap_cpu_seconds": 360,
+          "cpu_seconds": 11.072865,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 19,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+          "log": {
+            "bytes": 129,
+            "path": "generated/jointinit83_1728/read/fi0.repair.1795519933129874000.log",
+            "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+          },
+          "peak_rss_bytes": 657440768,
+          "peak_sampled_lifetime_footprint_bytes": 616891328,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      }
+    },
+    "witness": {
+      "bytes": 33173,
+      "path": "generated/jointinit83_1728/read/fi0.witness.json",
+      "sha256": "c5284f3d945401298aefe7b1fab340d4102ceecde537cf9da94600ae6d24f82c"
+    }
+  },
+  "outcomes": {
+    "en-shuffle": {
+      "cpu_seconds": 1501.990209,
+      "replay": null,
+      "status": "TIME_CAP",
+      "trials": {
+        "engine": {
+          "output": {
+            "bytes": 5508,
+            "path": "generated/jointinit83_1728/read/en-shuffle.engine.json",
+            "sha256": "244705158890860d14f6437db63711fa1ea15d279cc7915bf8cfe626182c006b"
+          },
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 779.557008,
+            "cap_cpu_seconds": 759.204377,
+            "cpu_seconds": 761.194586,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 4831838208,
+            "footprint_samples": 1273,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=4831838208 CPU=759.204377",
+            "log": {
+              "bytes": 101,
+              "path": "generated/jointinit83_1728/read/en-shuffle.engine.1795520918365583000.log",
+              "sha256": "7c56ab844e6261cc3d03540057d75e8ce75b989f6afb0aac0f59a08cf8b81fbf"
+            },
+            "peak_rss_bytes": 8098234368,
+            "peak_sampled_lifetime_footprint_bytes": 4831844832,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "repair": {
+          "output": {
+            "bytes": 9018,
+            "path": "generated/jointinit83_1728/read/en-shuffle.repair.json",
+            "sha256": "c76d7403bc9ea027e3fbb31509aba6dba29a43f556c82acc7b0452980f2b69f2"
+          },
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 384.486136,
+            "cap_cpu_seconds": 360,
+            "cpu_seconds": 360.442345,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 627,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+            "log": {
+              "bytes": 129,
+              "path": "generated/jointinit83_1728/read/en-shuffle.repair.1795520130669260000.log",
+              "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+            },
+            "peak_rss_bytes": 660127744,
+            "peak_sampled_lifetime_footprint_bytes": 604603472,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "repair_v2": {
+          "output": {
+            "bytes": 4201,
+            "path": "generated/jointinit83_1728/read/en-shuffle.repair_v2.json",
+            "sha256": "edcd4312e504ee0a887e344b707c1ddef886394b9f10088bc899e3379505be46"
+          },
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 381.132682,
+            "cap_cpu_seconds": 360,
+            "cpu_seconds": 360.475975,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 621,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+            "log": {
+              "bytes": 129,
+              "path": "generated/jointinit83_1728/read/en-shuffle.repair_v2.1795520537227696000.log",
+              "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+            },
+            "peak_rss_bytes": 608452608,
+            "peak_sampled_lifetime_footprint_bytes": 519078944,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "v2": {
+          "output": {
+            "bytes": 871,
+            "path": "generated/jointinit83_1728/read/en-shuffle.v2.json",
+            "sha256": "395a4b7b535098841fc53aad8f6af6d64ee1bc10360f28f498955ef2753c99d9"
+          },
+          "reranked": {
+            "bytes": 3359884,
+            "path": "generated/jointinit83_1728/read/en-shuffle.v2.proposal.json",
+            "sha256": "b50d071ac6ad5725227775a536792c169ba3d11a830fd24ddb2cbdece91c6efc"
+          },
+          "status": "IMPROVED",
+          "timing": {
+            "awake_seconds": 22.051878,
+            "cap_cpu_seconds": 60,
+            "cpu_seconds": 19.877303,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 36,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/jointinit83_1728/read/en-shuffle.v2.1795520515159554000.log",
+              "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+            },
+            "peak_rss_bytes": 177586176,
+            "peak_sampled_lifetime_footprint_bytes": 136905328,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "witness": null
+    },
+    "en0": {
+      "cpu_seconds": 1502.109927,
+      "replay": null,
+      "status": "TIME_CAP",
+      "trials": {
+        "engine": {
+          "output": {
+            "bytes": 5505,
+            "path": "generated/jointinit83_1728/read/en0.engine.json",
+            "sha256": "3b6503ab8617b488e4844587a90ba2371a71ad09a153adecc9b9c954d2a3a830"
+          },
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 779.548661,
+            "cap_cpu_seconds": 759.2704369999999,
+            "cpu_seconds": 761.380364,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 4831838208,
+            "footprint_samples": 1267,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=4831838208 CPU=759.270437",
+            "log": {
+              "bytes": 101,
+              "path": "generated/jointinit83_1728/read/en0.engine.1795522457618139000.log",
+              "sha256": "4c1555d37dee3670d99a28b51212f5c96d9a4c7e55c89de22b91ee790c3bf804"
+            },
+            "peak_rss_bytes": 7054131200,
+            "peak_sampled_lifetime_footprint_bytes": 4855338936,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "repair": {
+          "output": {
+            "bytes": 8619,
+            "path": "generated/jointinit83_1728/read/en0.repair.json",
+            "sha256": "ca455880e393a08751d44791b256d37d2abeec52df77dd54f7d34396b91565ea"
+          },
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 369.604832,
+            "cap_cpu_seconds": 360,
+            "cpu_seconds": 360.471084,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 606,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+            "log": {
+              "bytes": 129,
+              "path": "generated/jointinit83_1728/read/en0.repair.1795521697953122000.log",
+              "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+            },
+            "peak_rss_bytes": 602701824,
+            "peak_sampled_lifetime_footprint_bytes": 541672456,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "repair_v2": {
+          "output": {
+            "bytes": 3701,
+            "path": "generated/jointinit83_1728/read/en0.repair_v2.json",
+            "sha256": "831d7321e711942a2b5c51231e0594b08f651ec8e88098e9bd72b5a1bd152c5e"
+          },
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 369.594325,
+            "cap_cpu_seconds": 360,
+            "cpu_seconds": 360.439628,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 605,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+            "log": {
+              "bytes": 129,
+              "path": "generated/jointinit83_1728/read/en0.repair_v2.1795522088019424000.log",
+              "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+            },
+            "peak_rss_bytes": 823099392,
+            "peak_sampled_lifetime_footprint_bytes": 763397224,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "v2": {
+          "output": {
+            "bytes": 871,
+            "path": "generated/jointinit83_1728/read/en0.v2.json",
+            "sha256": "395a4b7b535098841fc53aad8f6af6d64ee1bc10360f28f498955ef2753c99d9"
+          },
+          "reranked": {
+            "bytes": 3359884,
+            "path": "generated/jointinit83_1728/read/en0.v2.proposal.json",
+            "sha256": "198d89be77b43ba95bbfeec083cc74e8f0fa0e8670c8bb07f2fbf7608ec684df"
+          },
+          "status": "IMPROVED",
+          "timing": {
+            "awake_seconds": 20.440389,
+            "cap_cpu_seconds": 60,
+            "cpu_seconds": 19.818851,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 34,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/jointinit83_1728/read/en0.v2.1795522067563459000.log",
+              "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+            },
+            "peak_rss_bytes": 177111040,
+            "peak_sampled_lifetime_footprint_bytes": 136430192,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "witness": null
+    },
+    "en1": {
+      "cpu_seconds": 14.583949,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1026,
+        "decoded": true,
+        "exact_move_entries": 2230,
+        "exact_move_rows": 24,
+        "exact_reset_names": 83,
+        "forward": true,
+        "hidden": 67,
+        "hidden_correct": 66,
+        "legal_distinct_key": true,
+        "letters": 1027,
+        "messages": 9,
+        "move_edits": [
+          [
+            16,
+            12,
+            12,
+            3
+          ],
+          [
+            16,
+            27,
+            69,
+            27
+          ],
+          [
+            16,
+            64,
+            3,
+            12
+          ],
+          [
+            16,
+            69,
+            27,
+            69
+          ],
+          [
+            23,
+            10,
+            31,
+            10
+          ],
+          [
+            23,
+            31,
+            10,
+            31
+          ],
+          [
+            23,
+            35,
+            57,
+            35
+          ],
+          [
+            23,
+            57,
+            35,
+            57
+          ],
+          [
+            25,
+            33,
+            61,
+            33
+          ],
+          [
+            25,
+            61,
+            66,
+            61
+          ],
+          [
+            25,
+            66,
+            33,
+            66
+          ]
+        ],
+        "move_entries": 2241,
+        "move_rows": 27,
+        "reset_edits": [],
+        "reset_names": 83,
+        "residuals": [
+          [
+            3,
+            98,
+            4,
+            15
+          ]
+        ],
+        "reverse": true,
+        "text_sha256": "96890a78ed59fff2907338f306970657bda4784afb5231f26c1c5820acb4fec1",
+        "total": 1027
+      },
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true,
+        "text_sha256": "96890a78ed59fff2907338f306970657bda4784afb5231f26c1c5820acb4fec1"
+      },
+      "status": "CERTIFIED",
+      "trials": {
+        "repair": {
+          "output": {
+            "bytes": 41690,
+            "path": "generated/jointinit83_1728/read/en1.repair.json",
+            "sha256": "f81bdafc673c52bb28c57046fcdc6ad3c5d1900fa5f0083da57781b4229f33e8"
+          },
+          "status": "LEGAL_KEY",
+          "timing": {
+            "awake_seconds": 15.488292,
+            "cap_cpu_seconds": 360,
+            "cpu_seconds": 14.583949,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 26,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+            "log": {
+              "bytes": 129,
+              "path": "generated/jointinit83_1728/read/en1.repair.1795523237197958000.log",
+              "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+            },
+            "peak_rss_bytes": 700596224,
+            "peak_sampled_lifetime_footprint_bytes": 658900000,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "witness": {
+        "bytes": 33145,
+        "path": "generated/jointinit83_1728/read/en1.witness.json",
+        "sha256": "155bd302f9e769fa2387f602cc5d08324bbe2393e63fb22123f5ca6f4653739c"
+      }
+    }
+  },
+  "proposal_cpu_s": 436.153048,
+  "reading_cpu_s": 3029.75695,
+  "remaining_awake_seconds": 10250.179,
+  "status": "FAIL",
+  "utc": "2026-11-24T12:27:32.839+00:00"
+}

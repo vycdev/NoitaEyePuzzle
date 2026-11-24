@@ -1,3 +1,21 @@
+## Daily summary — November 24, 2026 UTC, step 1728
+
+We tried a way to estimate the starting card order and the card moves together.
+The method recovered 1,025 of 1,027 letters in the English practice puzzle that previously failed.
+Its shuffled copy yielded no key in the full allotted search.
+Two fresh practice puzzles read every letter with only 900 letters supplied.
+We saved the new test packets and published their fingerprints for a sealed follow-up.
+
+## Step 1728 · JOINTINIT83
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1728-EN0-ORACLE | Separate finding the move rows from naming the reset deck by supplying each component in turn. | All four fixed-row starts matched 960/960 with every name right. Fixed names alone gave 280, 283, 296 and 651/960. |
+| 1728-JOINT-960 | Fit reset names and move rows from the same supplied paths, then apply the frozen reader after one declared continuation. | EN0 improved from 318 to 651 to 960 matches and read 1,025/1,027 with exact replay. Its shuffle returned no key in 1,501.86 CPU seconds. FI0 and EN1 both read. |
+| 1728-OPEN-900 | Check whether both fresh 83-card practice plants read with 900 letters supplied. | English 876/900 and Finnish 900/900 at selection. Both read 1,027/1,027 with exact replay. The six follow-up packets were sealed without a solver run. |
+
+[Report](JOINTINIT83_20261124.md)
+
 <!-- FOLDED1728 notes/pending/step1725_IDEAS_ROWS.md 5a7d48a2912c6f99c4b3b34d44f940984d2107a4428db9a6e5922db4d692ec6e -->
 # Step 1725 · Tier 1 rows
 
