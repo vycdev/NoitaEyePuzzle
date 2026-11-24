@@ -18,6 +18,22 @@
   ],
   "history": [
     {
+      "date": "2026-11-24",
+      "summary": "Step 1733 · Tier 1 rows folded into the research ledger. 3 of 4 run plants qualified at 720 supplied letters. The matched shuffles yielded 0 legal keys."
+    },
+    {
+      "date": "2026-11-24",
+      "summary": "Step 1732 · Tier 1 rows folded into the research ledger. The revised move menus covered every used planted row in both opened 840-letter cases. The historical 840-letter panel did not meet the trial criteria."
+    },
+    {
+      "date": "2026-11-24",
+      "summary": "Step 1730 pending Tier 1 rows folded into the research ledger. The sealed 720-letter panel remains ungraded with 1/6 decisions pushed. The work used synthetic puzzle messages and grants zero Eye recovery credit."
+    },
+    {
+      "date": "2026-11-24",
+      "summary": "Step 1729 · Tier 1 rows folded into the research ledger. Frozen v3 passed the sealed 840-letter test. 3 of 4 plants qualified and 0 of 2 shuffles yielded keys."
+    },
+    {
       "date": "2026-11-23",
       "summary": "Step 1665 SPLIT43. The frozen split produced no qualifying 43-card Finnish practice read. The 37-card practice run recovered the ending and reproduced all nine messages. The matched shuffled messages stayed outside the search under the pilot rule."
     },
@@ -14209,6 +14225,101 @@
         {
           "label": "Sealed 900-letter protocol",
           "path": "results/jointinit83_1728_20261124/SEALED_900_PROTOCOL.md"
+        }
+      ]
+    },
+    {
+      "id": "sh1729-sealed57-840",
+      "parent": "s57-1725-sealed899",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Sealed 57-card practice at 840 supplied letters",
+      "entryCondition": "Frozen v3 on four bilingual 57-card plants and two matched shuffles.",
+      "rule": "Require at least three plants with 98 percent accuracy, legal replay and silent shuffles.",
+      "observed": "Three of four plants qualified. EN1 returned no key and both shuffles capped without a key.",
+      "description": "Frozen v3 on four bilingual 57-card plants and two matched shuffles.",
+      "limits": "This record covers synthetic practice puzzles.",
+      "next": "Diagnose the EN1 miss before testing a shorter supplied prefix.",
+      "evidence": [
+        {
+          "label": "Step 1729 report",
+          "path": "notes/LADDER57_840_20261124.md"
+        }
+      ]
+    },
+    {
+      "id": "sh1730-sealed43-720",
+      "parent": "br1726-opened43-bracket720",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Sealed 43-card practice at 720 supplied letters",
+      "entryCondition": "Four bilingual 43-card plants and two matched shuffles from the frozen panel.",
+      "rule": "Push all six decisions before grading under the frozen panel rule.",
+      "observed": "One of six decisions was pushed. The sealed panel remains ungraded.",
+      "description": "Four bilingual 43-card plants and two matched shuffles from the frozen panel.",
+      "limits": "This record covers synthetic practice puzzles.",
+      "next": "Resume the remaining frozen decisions on the same lane.",
+      "evidence": [
+        {
+          "label": "Step 1730 report",
+          "path": "notes/SEALED43_720_20261124.md"
+        }
+      ]
+    },
+    {
+      "id": "sh1732-57-menu-coverage",
+      "parent": "sh1729-sealed57-840",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Variable-depth move menus for 57-card practice",
+      "entryCondition": "Two opened 840-letter practice cases and the historical panel.",
+      "rule": "Check capture of planted move rows in enlarged menus and replay practice cases with those menus.",
+      "observed": "The opened menus captured 24 of 24 English and 21 of 21 Finnish used rows. The historical trial missed its criteria.",
+      "description": "Two opened 840-letter practice cases and the historical panel.",
+      "limits": "This record covers synthetic practice puzzles.",
+      "next": "Use the measured menu coverage to isolate the remaining failure on the capped plant.",
+      "evidence": [
+        {
+          "label": "Step 1732 report",
+          "path": "notes/COVER57_20261124.md"
+        }
+      ]
+    },
+    {
+      "id": "sh1733-sealed43-passed720",
+      "parent": "sh1730-sealed43-720",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Graded 43-card practice at 720 supplied letters",
+      "entryCondition": "Frozen bilingual 43-card practice panel with matched shuffles.",
+      "rule": "Require at least three qualifying practice readings and silent matched shuffles.",
+      "observed": "Three of four plants qualified. Both matched shuffles returned no legal key. Two used planted rows were missing from every stored menu on EN0.",
+      "description": "Frozen bilingual 43-card practice panel with matched shuffles.",
+      "limits": "This record covers synthetic practice puzzles.",
+      "next": "Use the missing used rows to target the EN0 proposal failure.",
+      "evidence": [
+        {
+          "label": "Step 1733 report",
+          "path": "notes/SEALED43_720_S3_20261124.md"
+        }
+      ]
+    },
+    {
+      "id": "se1731-sealed83-900",
+      "parent": "ji1728-opened83-900",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Sealed 83-card practice at 900 supplied letters",
+      "entryCondition": "Four synthetic English and Finnish L1249 practice sets and two matched shuffles with fixed reader sites.",
+      "rule": "At least three plants recover 1,007 of 1,027 letters with all nine messages replayed exactly under legal keys and both shuffles return no key.",
+      "observed": "Five decisions were pushed. FI0 and EN1 returned legal readings and both shuffles returned no key. FI1 and grading carry over to session 2.",
+      "description": "Frozen v4 proposal and exact reading pipeline on a blind synthetic practice panel.",
+      "limits": "Requires 900 supplied letters and a fixed reader layout. The result applies to synthetic practice puzzles.",
+      "next": "Resume the frozen 900-letter panel on lane 1, push the remaining decisions, and grade.",
+      "evidence": [
+        {
+          "label": "Step 1731 report",
+          "path": "notes/SEALED83_900_20261124.md"
         }
       ]
     }

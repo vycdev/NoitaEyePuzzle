@@ -1,3 +1,70 @@
+## Daily summary — November 24, 2026 UTC, step 1731
+
+We checked that the saved practice packets still matched the published fingerprints.
+The two saved practice keys and a new control reproduced all nine messages in each case.
+We started the sealed test with 900 letters supplied in each eighty-three-card puzzle.
+We published five of the six decisions before ending this session.
+The practice answers are still sealed for the next session.
+
+## Step 1731 · SEALED83_900
+
+| Tier 1 ID | Test | Result |
+| --- | --- | --- |
+| 1731-SEALED83-REPLAY | Verify the frozen inputs, all answer commitments and the footprint limits. | Three nine-message round trips passed; the 64 and 256 MiB controls behaved as required. |
+| 1731-SEALED83-900 | Solve the frozen bilingual practice panel and seal all decisions before grading. | Five decisions were pushed. FI0 and EN1 returned legal readings. FI1 and grading carry over to session 2. |
+| 1731-SEALED83-COVERAGE | Compare the starts and check whether each matched shuffle tied its plant. | EN shuffle matched 847 versus 850 for EN0. FI shuffle matched 900 versus 900 for FI0. The planted row audit remains sealed. |
+
+[Report](SEALED83_900_20261124.md)
+
+<!-- FOLDED1731 notes/pending/step1733_IDEAS_ROWS.md aa0603ad0efab4b4497b90f731d5cedac071d0f905016b5a9189f384e6d9e6fe -->
+# Step 1733 · Tier 1 rows
+
+3 of 4 run plants qualified at 720 supplied letters. The matched shuffles yielded 0 legal keys.
+
+| Tier 1 ID | Hypothesis and test | Verdict | Result |
+| --- | --- | --- | --- |
+| 1733-SEALED43-PRECHECK | Reproduce both replay controls and the five-GiB guard. | UNCLEAR | PASS. The sealed answers stayed locked during preflight. |
+| 1733-SEALED43-720 | Test the frozen 720-letter pipeline on a sealed bilingual panel. | UNCLEAR | The frozen 720-letter panel passed. 3 of 4 run plants qualified. The matched shuffles yielded 0 legal keys. |
+| 1733-SEALED43-ORACLE | Compare stored move-row menus and probe the planted components. | UNCLEAR | EN0 had 0 wrong reset names, 3 wrong used rows and 2 planted used rows absent from its selected menu. 2 were absent from every stored menu. |
+
+[Report](SEALED43_720_S3_20261124.md)
+
+<!-- FOLDED1731 notes/pending/step1732_IDEAS_ROWS.md 154d6b6f69f8f2bdc2231c760d2c15074b2c6ecd75e6b2c03c094acec91731d0 -->
+# Step 1732 · Tier 1 rows
+
+The revised move menus covered every used planted row in both opened 840-letter cases. The historical 840-letter panel did not meet the trial criteria.
+
+| Tier 1 ID | Hypothesis and test | Verdict | Result |
+| --- | --- | --- | --- |
+| 1732-COVER57-MENU | Reconstruct v3 row ranks and try a variable-depth menu. | UNCLEAR | Opened EN 24/24 and FI 21/21 at 12,801 slots versus 3,329 in v3. |
+| 1732-COVER57-TRIAL | Replay historical 840-letter cases with menus replaced. | UNCLEAR | EN1 Engine capped, repair capped; EN0 1,027/1,027 by repair; FI0 1,025/1,027 by engine; EN-SHUFFLE Capped without a key; FI-SHUFFLE Capped without a key. |
+
+[Report](COVER57_20261124.md)
+
+<!-- FOLDED1731 notes/pending/step1730_IDEAS_ROWS.md 1979d83652a1cf04e94b177292be9ae1e6284ceba7ae889f0ecdde61cba2e041 -->
+# Step 1730 pending Tier 1 rows
+
+| ID | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1730-SEALED43 | 720 supplied letters recover at least three of four fresh 43-card practice plants with legal replay and silent shuffles. | Same-lane continuation of the frozen English and Finnish 2+2 panel and two matched shuffles. | UNCLEAR for Eye evidence. 1/6 decisions pushed. The sealed panel awaits a grade. |
+
+The sealed 720-letter panel remains ungraded with 1/6 decisions pushed. The work used synthetic puzzle messages and grants zero Eye recovery credit.
+
+[Report](SEALED43_720_20261124.md)
+
+<!-- FOLDED1731 notes/pending/step1729_IDEAS_ROWS.md f50030cbd78faa4da2d582b9f4bcca8de4f87412eedd4e7f6430f1fd4eb4c918 -->
+# Step 1729 · Tier 1 rows
+
+Frozen v3 passed the sealed 840-letter test. 3 of 4 plants qualified and 0 of 2 shuffles yielded keys.
+
+| Tier 1 ID | Hypothesis and test | Verdict | Result |
+| --- | --- | --- | --- |
+| 1729-LADDER57-PRECHECK | Replay the opened English witness and check frozen v3. | UNCLEAR | All nine messages reproduced, 1,026/1,027 correct, guard rejected the oversized allocation. |
+| 1729-LADDER57-OPENFI | Run frozen v3 on one fresh opened Finnish 840-letter plant. | UNCLEAR | 1,026/1,027, engine. Shuffle capped without a key. The proposal had 0 wrong reset names and 8 wrong move rows (2 used). The planted row was absent from the menu for 7 of those errors (1 used). Supplied matches were 840/840 in the proposal, 840/840 with planted names, 840/840 with planted rows, and 840/840 with both. |
+| 1729-LADDER57-SEALED | Run frozen v3 on four fresh bilingual plants with matched shuffles. | UNCLEAR | 3/4 qualified. EN0 1,027/1,027 via exact row repair, FI0 1,025/1,027 via engine, EN1 yielded no reading, FI1 1,027/1,027 via engine. Among shuffles, EN capped without a key and FI capped without a key. |
+
+[Report](LADDER57_840_20261124.md)
+
 ## Daily summary — November 24, 2026 UTC, step 1728
 
 We tried a way to estimate the starting card order and the card moves together.
