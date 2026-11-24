@@ -1,0 +1,185 @@
+{
+  "awake_seconds": 7570.582,
+  "capped_shuffles": [
+    "57-en0-960-shuffle",
+    "57-fi0-960-shuffle",
+    "57-en1-960-shuffle",
+    "57-fi1-960-shuffle"
+  ],
+  "decision_commit": "1e391774d4b9bd123d06d4b6e96a3f94ef750b23",
+  "exhausted_shuffles": [],
+  "legal_shuffles": [],
+  "pipeline": "v2",
+  "plants": {
+    "57-en0-960": {
+      "before_handoff_hits": 955,
+      "ciphertext_equivalent": false,
+      "correct": null,
+      "cpu_seconds": 1443.242508,
+      "handoff": "IMPROVED",
+      "primary": "TIME_CAP",
+      "proposal_hits": 958,
+      "qualifying": false,
+      "repair": "TIME_CAP",
+      "repair_excluded_through": 1,
+      "reset_names_right": 53,
+      "route": null,
+      "total": 1027,
+      "wrong_rows": [
+        9,
+        10,
+        16,
+        21,
+        23,
+        25
+      ],
+      "wrong_rows_used_in_message": [
+        10,
+        21,
+        23,
+        25
+      ],
+      "wrong_rows_used_in_supplied": [
+        10,
+        21,
+        23,
+        25
+      ]
+    },
+    "57-en1-960": {
+      "before_handoff_hits": 382,
+      "ciphertext_equivalent": false,
+      "correct": null,
+      "cpu_seconds": 1522.624809,
+      "handoff": "IMPROVED",
+      "primary": "TIME_CAP",
+      "proposal_hits": 721,
+      "qualifying": false,
+      "repair": "TIME_CAP",
+      "repair_excluded_through": 1,
+      "reset_names_right": 39,
+      "route": null,
+      "total": 1027,
+      "wrong_rows": [
+        5,
+        9,
+        16,
+        23
+      ],
+      "wrong_rows_used_in_message": [
+        5,
+        9,
+        16
+      ],
+      "wrong_rows_used_in_supplied": [
+        5,
+        9,
+        16
+      ]
+    },
+    "57-fi0-960": {
+      "before_handoff_hits": 960,
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "cpu_seconds": 1343.233865,
+      "decoded": true,
+      "exact_move_rows": 19,
+      "exact_reset_names": 57,
+      "forward": true,
+      "handoff": "FULL_PREFIX",
+      "hidden": 67,
+      "hidden_correct": 67,
+      "messages": 9,
+      "primary": "REPLAY",
+      "proposal_hits": 960,
+      "qualifying": true,
+      "repair": "UNRUN",
+      "repair_excluded_through": null,
+      "reset_names_right": 57,
+      "residuals": [],
+      "reverse": true,
+      "route": "engine",
+      "text_sha256": "9dd2d4bd95c96152eb8e49ff11b9958f3bc74f930e59cd2baa4a511d7417c184",
+      "total": 1027,
+      "wrong_rows": [
+        1,
+        2,
+        5,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "wrong_rows_used_in_message": [],
+      "wrong_rows_used_in_supplied": []
+    },
+    "57-fi1-960": {
+      "before_handoff_hits": 960,
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "cpu_seconds": 1335.564197,
+      "decoded": true,
+      "exact_move_rows": 19,
+      "exact_reset_names": 57,
+      "forward": true,
+      "handoff": "FULL_PREFIX",
+      "hidden": 67,
+      "hidden_correct": 67,
+      "messages": 9,
+      "primary": "REPLAY",
+      "proposal_hits": 960,
+      "qualifying": true,
+      "repair": "UNRUN",
+      "repair_excluded_through": null,
+      "reset_names_right": 57,
+      "residuals": [],
+      "reverse": true,
+      "route": "engine",
+      "text_sha256": "ff6e7a1f9a85cd55583b2e80c61f857cdc3c731985006fd7bafffcd36d91bf34",
+      "total": 1027,
+      "wrong_rows": [
+        1,
+        2,
+        5,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "wrong_rows_used_in_message": [],
+      "wrong_rows_used_in_supplied": []
+    }
+  },
+  "qualifying": 2,
+  "remaining_awake_seconds": 6829.418,
+  "shuffles": {
+    "57-en0-960-shuffle": {
+      "cpu_seconds": 167.447,
+      "excluded_through": 0,
+      "replay": null,
+      "status": "TIME_CAP"
+    },
+    "57-en1-960-shuffle": {
+      "cpu_seconds": 169.634,
+      "excluded_through": 0,
+      "replay": null,
+      "status": "TIME_CAP"
+    },
+    "57-fi0-960-shuffle": {
+      "cpu_seconds": 168.859,
+      "excluded_through": 0,
+      "replay": null,
+      "status": "TIME_CAP"
+    },
+    "57-fi1-960-shuffle": {
+      "cpu_seconds": 167.449,
+      "excluded_through": 0,
+      "replay": null,
+      "status": "TIME_CAP"
+    }
+  },
+  "status": "DID_NOT_PASS",
+  "utc": "2026-11-24T04:16:13.622+00:00"
+}
