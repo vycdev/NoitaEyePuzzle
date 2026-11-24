@@ -1,3 +1,62 @@
+## Daily summary — November 23, 2026 UTC, step 1709
+
+Sixteen starting guesses improved how well the archived English and Finnish practice keys matched the encrypted messages.
+The search verified readable English and Finnish practice text by reproducing all nine encrypted messages for each.
+The shuffled English copy ran out of time without yielding a key.
+All four fresh practice puzzles verified exactly, and all four shuffled copies ran out of time without yielding a key.
+The next step is to apply the frozen 16-start search and exact row repair to the 83-card Finnish whole-text practice case.
+
+## Step 1709 · SEALED57
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1709-SEALED57-OPEN | Select by physical replay among 16 starts, then attempt exact whole-text repair under the archived rules. | English 1022/1,027 and Finnish 1027/1,027 after selection. 2/2 opened certificates. English shuffle capped, unresolved. |
+| 1709-SEALED57-PANEL | Freeze the workflow and check fresh supplied-text cases and matched suffix shuffles. | PASS. 4/4 exact. Zero keys and zero proofs of keylessness across four capped controls. |
+
+[Report](SEALED57_20261123.md)
+
+<!-- FOLDED1709 notes/pending/step1707_IDEAS_ROWS.md c765ce1c995d8ae5361876713e36ad37e6511e219bfd28f0de39bda869e540ca -->
+# Step 1707 Tier 1 rows
+
+The fresh sealed panel passed at 780 supplied letters, lowering the tracked number from 810 to 780. At 780 supplied letters, 4 of four opened plants qualified, and 3 of four sealed plants qualified.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1707-CONTROLS | Replay known keys and reproduce the stock misses. | PASS |
+| 1707-JOINT | Choose among simultaneous ending moves with the frozen five-gram model. | DID_NOT_PASS |
+| 1707-DROP | Free the weakest original pins by proposal margin. | DID_NOT_PASS |
+| 1707-OPENED | Try the combined route on the graded panel recropped from 810 to 780 letters. | 4/4 qualified, 4/4 shuffles exhausted keyless, 0/4 capped, 0/4 returned a key |
+| 1707-SEALED | Try the frozen route on four new public-domain plants. | 3/4 qualified, 4/4 shuffles exhausted keyless, 0/4 capped, 0/4 returned a key |
+
+[Report](JOINTEND780_37_20261123.md) · [Tracked row](../results/jointend780_37_1707_20261123/TRACKED_ROW.json)
+
+<!-- FOLDED1709 notes/pending/step1708_IDEAS_ROWS.md 233229b07aad66dc058ed27c4f045257c049e3fce89e250424d8562d542d9c63 -->
+# Step 1708 · EXACTHIT57
+
+The solver repaired all six wrong used rows in the archived 57-card Finnish practice puzzle and replayed all nine messages exactly. It passed three of four fresh starts and ruled out a repair through six changes for the matched shuffle.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1708-EXACTHIT57-CHECK | Compare bounded enumeration and bounded SAT with brute force at 7, 9 and 11 cards and replay archived starts. | PASS. Both methods agreed on exact key sets at every bound 0–6 across 16 row subsets and 2,253,959 legal move tuples. Finnish first-choice replay reproduced 488/1,027 and the 43-card English regression freed rows 21 and 24. |
+| 1708-EXACTHIT57-PILOT | Diagnose four fresh Finnish practice starts with four, five, six and six corruptions after publication. | PASS. Three exact certificates in 161.60, 250.71 and 413.54 search seconds. The other six-row case capped with a proved lower bound of six. |
+| 1708-EXACTHIT57-MAIN | Repair archived 57-card Finnish and test its suffix shuffle and the English start at the same six-row bound. | PASS. Finnish freed rows 3, 4, 9, 12, 17 and 20 and certified all 1,027 characters in 386.70 search seconds. The shuffle and English each proved a lower bound of seven. |
+| 1708-EXACTHIT57-83 | Measure a lower bound on wrong rows for the retained 83-card Finnish first choice. | LOWER BOUND 7. The 72-core proof took 199.21 worker seconds. Grading found 15 wrong used rows out of 20. |
+
+[Report](EXACTHIT57_20261123.md)
+
+<!-- FOLDED1709 notes/pending/step1710_IDEAS_ROWS.md 536094796b9ae78c12199e64d7ff0ec7b77923cbeb2c8d51dda25e8b4b4e52d1 -->
+# Step 1710 · SHUFFLEPROOF43
+
+All six archived practice shuffles hit their time limits after ruling out the unchanged move rows. The English repair recovered 1,026 of 1,027 letters, and all four fresh plants qualified after sealing.
+
+| Idea | Hypothesis and expected observation | Test | Tier 1 result |
+| --- | --- | --- | --- |
+| 1710-SHUFFLEPROOF43 | Hidden suffix shuffles have no legal key. An unrestricted exact search should exhaust the candidate keys. | Retest six capped 43-card shuffles at 480 seconds each and replay the Finnish reference. | UNCLEAR. 0 complete proofs, 6 bounded-only exclusions, 6 caps, 0 legal keys. |
+| 1710-EXACTROW43 | A few wrong move rows explain the English 0 miss. Exact row selection should leave a legal key compatible with the hidden reads. | Use the selected 938/960 first choices and allow all legal reset names and hidden letters. | SIGNAL (practice only). LEGAL_KEY in 11.07 s. |
+| 1710-FREEZE43 | The combined solver is eligible for a new blind calibration. Three equivalent readings and four full shuffle proofs are required. | Freeze and run the fresh 2+2 budget if eligible. | UNCLEAR. DID_NOT_PASS, 4 fresh qualifying reads. |
+
+[Report](SHUFFLEPROOF43_20261123.md)
+
 ## Daily summary — November 23, 2026 UTC, step 1705
 
 The new starting guesses helped read all three earlier practice puzzles, including the English one that had run out of time.

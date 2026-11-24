@@ -1,0 +1,178 @@
+{
+  "elapsed_awake_seconds": 2765.772,
+  "free_disk_bytes": 160563200000,
+  "remaining_awake_seconds": 9834.228,
+  "status": "SEARCH_ANSWERS_UNOPENED",
+  "trials": {
+    "57-en-full": [
+      {
+        "budget_seconds": 3600,
+        "build_seconds": 39.15625545789953,
+        "certificate_seconds": 79.3728638329776,
+        "engine": "ranked",
+        "physical": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "ranked_prefix_hits": 1022,
+        "sat": {
+          "conflicts": 4069,
+          "decisions": 1609866,
+          "propagations": 36153300,
+          "restarts": 180
+        },
+        "snapshot": {
+          "bytes": 36228,
+          "path": "generated/sealed57_1709/run/ws1709_57-en-full.ranked.json",
+          "sha256": "fbca463c5d33a9f96572edc6ab988eb1495d0db7b7c99dad8ff2ea8bf8459002"
+        },
+        "stage_shortened": false,
+        "status": "CERTIFIED",
+        "text_sha256": "3276411abb82392f13d017af327789bd4fd419ad241b8a2257838061c46a1fff",
+        "timing": {
+          "awake_seconds": 89.182866,
+          "cap_awake_seconds": 3600,
+          "cpu_seconds": 79.029418,
+          "finished_utc": "2026-11-23T21:51:09.147+00:00",
+          "free_bytes_before": 160153600000,
+          "launched_utc": "2026-11-23T21:49:39.964+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/sealed57_1709/run/ws1709_ranked-57-en-full.2.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 3159228416,
+          "peak_sampled_threads": 1,
+          "pid": 70694,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      }
+    ],
+    "57-en-shuffle": [
+      {
+        "budget_seconds": 600,
+        "build_seconds": 35.70781137503218,
+        "engine": "ranked",
+        "ranked_prefix_hits": 822,
+        "sat": {
+          "conflicts": 136567,
+          "decisions": 1724331,
+          "propagations": 1415322575,
+          "restarts": 12235
+        },
+        "snapshot": {
+          "bytes": 7082,
+          "path": "generated/sealed57_1709/run/ws1709_57-en-shuffle.ranked.json",
+          "sha256": "cd5a052454781ed690e9495feaa485ebc3d0c3298cc9721bc271d4242b014e5e"
+        },
+        "stage_shortened": false,
+        "status": "TIME_CAP",
+        "timing": {
+          "awake_seconds": 600.548371,
+          "cap_awake_seconds": 600,
+          "cpu_seconds": 584.530256,
+          "finished_utc": "2026-11-23T22:10:55.342+00:00",
+          "free_bytes_before": 160563200000,
+          "launched_utc": "2026-11-23T22:00:54.792+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/sealed57_1709/run/ws1709_ranked-57-en-shuffle.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 4406837248,
+          "peak_sampled_threads": 1,
+          "pid": 75702,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "budget_seconds": 300,
+        "engine": "exact",
+        "journal": {
+          "bytes": 7797,
+          "path": "generated/sealed57_1709/run/ws1709_57-en-shuffle.exact.jsonl",
+          "sha256": "ec45061887130909b20a7fafd0e63488a071f756ea1c5bb44939c4d36cd498fa"
+        },
+        "snapshot": null,
+        "stage_shortened": false,
+        "status": "ERROR",
+        "timing": {
+          "awake_seconds": 67.046638,
+          "cap_awake_seconds": 300,
+          "cpu_seconds": 64.69499499999999,
+          "finished_utc": "2026-11-23T22:12:05.774+00:00",
+          "free_bytes_before": 160563200000,
+          "launched_utc": "2026-11-23T22:10:58.727+00:00",
+          "log": {
+            "bytes": 3518,
+            "path": "generated/sealed57_1709/run/ws1709_exact-57-en-shuffle.log",
+            "sha256": "9e0b69f7f5d39ad334c0040326d27fb6576e65722b04f2e39cbe000b2af26180"
+          },
+          "peak_rss_bytes": 401129472,
+          "peak_sampled_threads": 1,
+          "pid": 79991,
+          "reaped": true,
+          "returncode": 1,
+          "watchdog": null
+        }
+      }
+    ],
+    "57-fi-full": [
+      {
+        "budget_seconds": 3600,
+        "build_seconds": 35.976510250009596,
+        "certificate_seconds": 61.1662731670076,
+        "engine": "ranked",
+        "physical": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "ranked_prefix_hits": 1027,
+        "sat": {
+          "conflicts": 1032,
+          "decisions": 3575103,
+          "propagations": 17249291,
+          "restarts": 26
+        },
+        "snapshot": {
+          "bytes": 34708,
+          "path": "generated/sealed57_1709/run/ws1709_57-fi-full.ranked.json",
+          "sha256": "a9453a38880d51abacbe9d05cdad37e63326011d1368ee4776432752aca4769d"
+        },
+        "stage_shortened": false,
+        "status": "CERTIFIED",
+        "text_sha256": "f3281a97b4ea588206853220a33d6ba840cb10258f6eb737a89f6a2e350e1a66",
+        "timing": {
+          "awake_seconds": 71.095926,
+          "cap_awake_seconds": 3600,
+          "cpu_seconds": 62.890548,
+          "finished_utc": "2026-11-23T21:50:51.067+00:00",
+          "free_bytes_before": 160153600000,
+          "launched_utc": "2026-11-23T21:49:39.971+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/sealed57_1709/run/ws1709_ranked-57-fi-full.2.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 2211823616,
+          "peak_sampled_threads": 1,
+          "pid": 70695,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      }
+    ]
+  },
+  "utc": "2026-11-23T22:12:05.779+00:00"
+}
