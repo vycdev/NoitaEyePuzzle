@@ -1,0 +1,49 @@
+{
+  "awake_seconds": 190.03,
+  "budgets": {
+    "engine": 125,
+    "proposal": 210,
+    "repair": 110,
+    "shuffle": 180
+  },
+  "case_order": [
+    "en0",
+    "fi0",
+    "en-shuffle",
+    "fi-shuffle",
+    "en1",
+    "fi1"
+  ],
+  "commitments": {
+    "bytes": 5835,
+    "path": "results/top8_57_1734_20261124/SEALED_800_INPUTS.json",
+    "sha256": "e1dcbe00c89f03314d6db85a30b7d3d549d8536958a673cb4190a020673fd302"
+  },
+  "evaluator_opens": 0,
+  "freeze": {
+    "bytes": 1139,
+    "path": "results/top8_57_1734_20261124/SEALED_800_FREEZE.json",
+    "sha256": "bbc6503e84d0a07fb8257ea03c6848931abb048bf06dff928440d2c8193aa477"
+  },
+  "freeze_commit": "eb65fbef08e24fc60179dc768775bcb839638eb6",
+  "inputs_commit": "727844165",
+  "proposal_starts": 16,
+  "remaining_awake_seconds": 14209.97,
+  "revision": "a05dc5a45dd8e7e57652148e2dc3b98a1a57de1b",
+  "rule": {
+    "bytes": 3876,
+    "path": "results/top8_57_1734_20261124/MENU_RULE_V6.json",
+    "sha256": "08e55b2b5fd0e642958bc08fc0547597fbc817fb1a99b46faa9ea45b7a8b5d86"
+  },
+  "session_rule": "Reserve 1,500 awake seconds for closeout. If the next case cannot finish within the remaining search time, publish a session checkpoint with exact resume commands. Continue in lane 3 with the same freeze. Grade only after all six blind decisions have been pushed.",
+  "shuffle_rule": "Reuse each matched parent's supplied-prefix proposal and revise its menu against the shuffle suffix. Allocate all 180 awake seconds.",
+  "status": "BLIND_RUN_FROZEN",
+  "success": "At least three of the four plants score 1007/1027 or better with certified equivalence, and neither full-budget shuffle yields a key.",
+  "supplemental_awake_caps": {
+    "handoff": 60,
+    "reset_names": 180,
+    "v6_order": 160
+  },
+  "utc": "2026-11-24T17:39:16.031+00:00",
+  "workers": 1
+}
