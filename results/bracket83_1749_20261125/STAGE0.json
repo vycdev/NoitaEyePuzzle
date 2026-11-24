@@ -1,0 +1,94 @@
+{
+  "archived_decision": {
+    "bytes": 2677,
+    "path": "results/sealed83_840_1739_20261124/DECISION_en0.json",
+    "sha256": "ff3792576895035dffa9f4565976189ea2689ecbc23631459b2dcf8cc0b8142a"
+  },
+  "awake_seconds": 327.142,
+  "checked_pins": 108,
+  "footprint": {
+    "5120": {
+      "proposer": {
+        "log": [
+          "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+          "FOOTPRINT_ACTIVE 5368709120",
+          "128 MiB committed"
+        ],
+        "returncode": 0
+      },
+      "reader": {
+        "limit_bytes": 5368709120,
+        "log": [
+          "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=20.000000",
+          "FOOTPRINT_ACTIVE 5368709120",
+          "128 MiB committed"
+        ],
+        "returncode": 0
+      }
+    },
+    "64": {
+      "proposer": {
+        "log": [
+          "RLIMIT_AS=unlimited task_footprint_limit_bytes=67108864 CPU=work-count",
+          "FOOTPRINT_ACTIVE 67108864"
+        ],
+        "returncode": -9
+      },
+      "reader": {
+        "limit_bytes": 67108864,
+        "log": [
+          "RLIMIT_AS=unlimited task_footprint_limit_bytes=67108864 CPU=20.000000",
+          "FOOTPRINT_ACTIVE 67108864"
+        ],
+        "returncode": -9
+      }
+    }
+  },
+  "free_bytes": 152780800000,
+  "freeze": {
+    "bytes": 7472,
+    "path": "results/sealed83_840_1739_20261124/V4W_FREEZE.json",
+    "sha256": "52587c77dae0990190d7c10464e7f0e1b696cf662a25e78acc24e988ccc2cfe2"
+  },
+  "freeze_commit": "0bcc8255ca0eb40d3992ebe9c7e35d0269350870",
+  "known_key": {
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "seeds": [
+      1749001,
+      1749002
+    ],
+    "source": {
+      "bytes": 395571,
+      "path": "generated/sealed57_1709/assets/ws1709_en0-book.txt",
+      "sha256": "8947f71d33499484c6d438a02df0146e037eb1052846b33e9822ff8b1536c5fa"
+    }
+  },
+  "native_build": {
+    "bytes": 52400,
+    "path": "generated/fastprop83_1737/kernels.dylib",
+    "sha256": "4f608462ae9bee1e722ee8166b77cb1544f3b267ca8f18b74d1407c6f9b381cc"
+  },
+  "rebuilt": {
+    "bytes": 52400,
+    "path": "generated/bracket83_1749/kernels.tmp.dylib",
+    "sha256": "4f608462ae9bee1e722ee8166b77cb1544f3b267ca8f18b74d1407c6f9b381cc"
+  },
+  "remaining_awake_seconds": 14072.858,
+  "session": 1,
+  "status": "PASS",
+  "utc": "2026-11-24T22:13:57.144+00:00",
+  "zero_tolerance_replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true,
+    "text_sha256": "b9b7b23a119c2b3ae47b9a6109a43b43247b91e72c27b4d477495aa1dc81016a"
+  }
+}
