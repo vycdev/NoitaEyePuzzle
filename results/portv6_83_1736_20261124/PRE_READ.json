@@ -1,0 +1,200 @@
+{
+  "awake_seconds": 2396.884,
+  "comparisons": {
+    "archived_loss": {
+      "plant_min_max": [
+        0.0006385570603831861,
+        0.37039374630605615
+      ],
+      "shuffle_min_max": [
+        0.0006385570603831861,
+        0.3831253042388225
+      ],
+      "strict_separation": null
+    },
+    "hidden_excess_vs_uniform_per_position": {
+      "plant_min_max": [
+        0.47608491734661545,
+        1.5749729844076266
+      ],
+      "shuffle_min_max": [
+        -0.05346791088410342,
+        -0.003655435314524484
+      ],
+      "strict_separation": "higher"
+    },
+    "hidden_readable_positions": {
+      "plant_min_max": [
+        60,
+        127
+      ],
+      "shuffle_min_max": [
+        2,
+        7
+      ],
+      "strict_separation": "higher"
+    },
+    "mean_hidden_logp": {
+      "plant_min_max": [
+        -2.288123790953993,
+        -1.6255749759027
+      ],
+      "shuffle_min_max": [
+        -4.265897534901634,
+        -3.527957008476634
+      ],
+      "strict_separation": "higher"
+    },
+    "supplied_replay": {
+      "plant_min_max": [
+        850,
+        900
+      ],
+      "shuffle_min_max": [
+        847,
+        900
+      ],
+      "strict_separation": null
+    }
+  },
+  "evaluator_opens": 0,
+  "reader_launches": 0,
+  "remaining_awake_seconds": 10203.116,
+  "scope": "Retrospective comparison on six synthetic packets. Each physical run is conditioned on following the supplied letters even where the frozen proposal emits a wrong glyph. The four-gram score includes up to three supplied letters as context, scores only hidden letters read before the first impossible glyph in each message, and uses add-one smoothing.",
+  "scores": {
+    "en-shuffle": {
+      "archived_loss": 0.3831253042388225,
+      "hidden_excess_vs_uniform_per_position": -0.003655435314524484,
+      "hidden_lengths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "hidden_readable_positions": 2,
+      "hidden_total": 127,
+      "mean_hidden_logp": -3.527957008476634,
+      "supplied_replay": 847
+    },
+    "en0": {
+      "archived_loss": 0.37039374630605615,
+      "hidden_excess_vs_uniform_per_position": 0.47608491734661545,
+      "hidden_lengths": [
+        2,
+        1,
+        14,
+        10,
+        16,
+        2,
+        5,
+        5,
+        5
+      ],
+      "hidden_readable_positions": 60,
+      "hidden_total": 127,
+      "mean_hidden_logp": -2.288123790953993,
+      "supplied_replay": 850
+    },
+    "en1": {
+      "archived_loss": 0.005503482214527964,
+      "hidden_excess_vs_uniform_per_position": 1.5749729844076266,
+      "hidden_lengths": [
+        12,
+        13,
+        14,
+        13,
+        17,
+        15,
+        15,
+        10,
+        13
+      ],
+      "hidden_readable_positions": 122,
+      "hidden_total": 127,
+      "mean_hidden_logp": -1.6563158084652425,
+      "supplied_replay": 897
+    },
+    "fi-shuffle": {
+      "archived_loss": 0.0006385570603831861,
+      "hidden_excess_vs_uniform_per_position": -0.05346791088410342,
+      "hidden_lengths": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        3
+      ],
+      "hidden_readable_positions": 7,
+      "hidden_total": 127,
+      "mean_hidden_logp": -4.265897534901634,
+      "supplied_replay": 900
+    },
+    "fi0": {
+      "archived_loss": 0.0006385570603831861,
+      "hidden_excess_vs_uniform_per_position": 1.4861385321376699,
+      "hidden_lengths": [
+        12,
+        13,
+        14,
+        13,
+        3,
+        15,
+        15,
+        15,
+        13
+      ],
+      "hidden_readable_positions": 113,
+      "hidden_total": 127,
+      "mean_hidden_logp": -1.6255749759027,
+      "supplied_replay": 900
+    },
+    "fi1": {
+      "archived_loss": 0.02988500300012905,
+      "hidden_excess_vs_uniform_per_position": 1.5730250744165692,
+      "hidden_lengths": [
+        12,
+        13,
+        14,
+        13,
+        17,
+        15,
+        15,
+        15,
+        13
+      ],
+      "hidden_readable_positions": 127,
+      "hidden_total": 127,
+      "mean_hidden_logp": -1.7228117915877599,
+      "supplied_replay": 900
+    }
+  },
+  "sources": {
+    "en": {
+      "normalized_sha256": "89e0fb1d8f77b56e7632dce99aad03c83a4823d9d66a254b500b393d54c5a9a1",
+      "source": {
+        "bytes": 1058204,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      }
+    },
+    "fi": {
+      "normalized_sha256": "4155fbf17858818def128c73ad6342a71829d96b60737907e9f24591acd65650",
+      "source": {
+        "bytes": 691477,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      }
+    }
+  },
+  "status": "COMPLETE",
+  "utc": "2026-11-24T17:27:28.872+00:00"
+}
