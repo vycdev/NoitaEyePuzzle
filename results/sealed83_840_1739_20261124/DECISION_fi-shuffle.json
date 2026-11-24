@@ -1,0 +1,164 @@
+{
+  "awake_seconds": 7139.587,
+  "case": "fi-shuffle",
+  "cpu_seconds": 1501.944167,
+  "evaluator_answer_reopens": 0,
+  "intake_commit": "3a5d16bde4283edbc30ad9f046807a7f868d2e7f",
+  "packet": {
+    "bytes": 22036,
+    "path": "generated/sealed83_840_1739/solver/fi-shuffle.packet.json",
+    "sha256": "9986cdb713d3e9dd282598e64fd3056b17c2d5025a2de40a9d5133f7c4ccb9fc"
+  },
+  "pre_read": {
+    "hidden_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "hidden_positions": 1,
+    "hidden_total": 187,
+    "plant_like": false
+  },
+  "prior_case_commits": {
+    "en-shuffle": "940b4c961fd049d9416b5f93e076cab87bc059c2",
+    "en0": "6d98aae9508045c66d6314d5eedb561a233e7691",
+    "fi0": "fde78872fef36ecfa2f04bab2b2adadc690232d5"
+  },
+  "proposal_cpu_seconds": 0,
+  "proposal_reused_from": "fi0",
+  "proposal_summary": {
+    "bytes": 2041,
+    "path": "results/sealed83_840_1739_20261124/PROPOSALS_fi-shuffle.json",
+    "sha256": "e48c54196d3e6c0321bbbe7e0aa77852e813d8304853d88ebe51fa7c4aa8a10b"
+  },
+  "read_cpu_budget": 1500,
+  "remaining_awake_seconds": 7260.413,
+  "replay": null,
+  "root": {
+    "bytes": 1915702,
+    "path": "generated/sealed83_840_1739/solver/fi-shuffle.root.json",
+    "sha256": "c23cf5bf9694f5e049c6f4f11e18115c4a04bab96905a45abb8b7b4419b26017"
+  },
+  "selected_start": 18,
+  "session": 1,
+  "status": "TIME_CAP",
+  "supplied_replay": 840,
+  "trials": {
+    "engine": {
+      "output": {
+        "bytes": 5770,
+        "path": "generated/sealed83_840_1739/workers/fi-shuffle.engine.json",
+        "sha256": "bb3b6e098b093aa21fa9ee5e478fc895cd73ab4134a67ad284dc700210da7bef"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 806.475308,
+        "cap_cpu_seconds": 770.777197,
+        "cpu_seconds": 772.721364,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 4831838208,
+        "footprint_samples": 1319,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=4831838208 CPU=770.777197",
+        "log": {
+          "bytes": 101,
+          "path": "generated/sealed83_840_1739/workers/fi-shuffle.engine.1795555372131239000.log",
+          "sha256": "e2fe2b53f04d89dbb3f67ab9bc0ef794b78ef9d39a9bac5cb1dbe6fcd05ffd25"
+        },
+        "peak_rss_bytes": 7540031488,
+        "peak_sampled_lifetime_footprint_bytes": 4971944152,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "repair": {
+      "output": {
+        "bytes": 4920,
+        "path": "generated/sealed83_840_1739/workers/fi-shuffle.repair.json",
+        "sha256": "bf9c8465dead6382706e1c224aa593dbcd0c16d03b14d3e86695dcf7bff9382e"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 367.978108,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 360.402191,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 597,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/sealed83_840_1739/workers/fi-shuffle.repair.1795554631107910000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 688537600,
+        "peak_sampled_lifetime_footprint_bytes": 647185416,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "repair_v2": {
+      "output": {
+        "bytes": 4919,
+        "path": "generated/sealed83_840_1739/workers/fi-shuffle.repair_v2.json",
+        "sha256": "19f5e71f715b1790056cd9f4c64fa25b9a2d061b3e1626a57d8d1522d816e1c5"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 364.439856,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 360.386054,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 588,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/sealed83_840_1739/workers/fi-shuffle.repair_v2.1795555007685978000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 713687040,
+        "peak_sampled_lifetime_footprint_bytes": 650953784,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "v2": {
+      "output": {
+        "bytes": 79,
+        "path": "generated/sealed83_840_1739/workers/fi-shuffle.v2.json",
+        "sha256": "445ecf4d092b1cc0caffe53baec3bf5dd58e0404beaf4dc9915d326f1e6f7419"
+      },
+      "status": "FULL_PREFIX",
+      "timing": {
+        "awake_seconds": 8.592834,
+        "cap_cpu_seconds": 60,
+        "cpu_seconds": 8.434558,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 15,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+        "log": {
+          "bytes": 100,
+          "path": "generated/sealed83_840_1739/workers/fi-shuffle.v2.1795554999090974000.log",
+          "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+        },
+        "peak_rss_bytes": 165953536,
+        "peak_sampled_lifetime_footprint_bytes": 125452912,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "utc": "2026-11-24T21:36:18.619+00:00",
+  "witness": null
+}
