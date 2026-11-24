@@ -1,0 +1,2073 @@
+{
+  "answer": {
+    "bytes": 23061,
+    "path": "generated/bracket43_1726/evaluator/ld1719_opened-fi0.answer.json",
+    "sha256": "bc69eea0d031354be6f0dbbe1fe5db55a4e644e3ba257724acbc7db17a5fc2e0"
+  },
+  "blocker": null,
+  "case": {
+    "primary": {
+      "expected_cap": 1800,
+      "raw": {
+        "bytes": 5879,
+        "path": "generated/bracket43_1726/runs/bk1726_opened-fi0-600.primary.json",
+        "sha256": "37d551ceb23bbb6b7fd257e24ecca59db9f6f3d47bf417e1c422afe67d679f0d"
+      },
+      "replay": null,
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 1800.166858,
+        "cap_awake_seconds": 1800,
+        "cpu_seconds": 1662.9359080000002,
+        "entry": "ld1719_worker.py",
+        "finished_utc": "2026-11-24T10:38:16.872+00:00",
+        "free_bytes_before": 157696000000,
+        "label": "opened-fi0-600-primary",
+        "launched_utc": "2026-11-24T10:08:16.696+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/bracket43_1726/tmp/opened-fi0-600-primary-1037809577.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 3053109248,
+        "peak_sampled_threads": 1,
+        "pid": 75905,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    },
+    "repair": {
+      "awake_seconds": 73.50109245802741,
+      "bound_proved": 1,
+      "events": [
+        {
+          "arm": "prefix-cores",
+          "awake_seconds": 0.3719,
+          "seed_cores": 0
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 1.1412,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 1,
+            "native_root_checks": 1,
+            "segment_checks": 27
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.7618892090395093,
+          "rows_freed": [],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 1.9688,
+          "core": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 2,
+            "native_root_checks": 2,
+            "segment_checks": 53
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.8218710839282721,
+          "rows_freed": [
+            1
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 3.4445,
+          "core": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 3,
+            "native_root_checks": 3,
+            "segment_checks": 79
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 1.4705100409919396,
+          "rows_freed": [
+            3
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 4.1882,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 4,
+            "native_root_checks": 4,
+            "segment_checks": 105
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.7375196670182049,
+          "rows_freed": [
+            5
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 5.4884,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 5,
+            "native_root_checks": 5,
+            "segment_checks": 131
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 1.293856041971594,
+          "rows_freed": [
+            23
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 6.8521,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 6,
+            "native_root_checks": 6,
+            "segment_checks": 157
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 1.3562182909809053,
+          "rows_freed": [
+            25
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 7.4437,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 7,
+            "native_root_checks": 7,
+            "segment_checks": 183
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.5843870000680909,
+          "rows_freed": [
+            17
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 8.0135,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 8,
+            "native_root_checks": 8,
+            "segment_checks": 209
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.5589959999779239,
+          "rows_freed": [
+            24
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 8.6574,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 9,
+            "native_root_checks": 9,
+            "segment_checks": 235
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6354506250936538,
+          "rows_freed": [
+            9
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 9.3273,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 10,
+            "native_root_checks": 10,
+            "segment_checks": 261
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6616150409681723,
+          "rows_freed": [
+            21
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 10.0143,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 11,
+            "native_root_checks": 11,
+            "segment_checks": 287
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6775435829767957,
+          "rows_freed": [
+            7
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 10.6245,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 12,
+            "native_root_checks": 12,
+            "segment_checks": 313
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6012238749535754,
+          "rows_freed": [
+            12
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 11.2481,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 13,
+            "native_root_checks": 13,
+            "segment_checks": 339
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.613381874980405,
+          "rows_freed": [
+            14
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 11.8524,
+          "core": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 14,
+            "native_root_checks": 14,
+            "segment_checks": 365
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.5943667920073494,
+          "rows_freed": [
+            4
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 12.4843,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 15,
+            "native_root_checks": 15,
+            "segment_checks": 391
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6213969170348719,
+          "rows_freed": [
+            11
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 13.1047,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 16,
+            "native_root_checks": 16,
+            "segment_checks": 417
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6098648329498246,
+          "rows_freed": [
+            13
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 13.7384,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 17,
+            "native_root_checks": 17,
+            "segment_checks": 443
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6214553749887273,
+          "rows_freed": [
+            19
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 14.9535,
+          "core": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 18,
+            "native_root_checks": 18,
+            "segment_checks": 469
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 1.2040936249541119,
+          "rows_freed": [
+            2
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 15.7364,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 19,
+            "native_root_checks": 19,
+            "segment_checks": 495
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.7683749169809744,
+          "rows_freed": [
+            6
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 16.5033,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 20,
+            "native_root_checks": 20,
+            "segment_checks": 521
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.75510495796334,
+          "rows_freed": [
+            16
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 17.2824,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 21,
+            "native_root_checks": 21,
+            "segment_checks": 547
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.7664746670052409,
+          "rows_freed": [
+            22
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 17.8836,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 22,
+            "native_root_checks": 22,
+            "segment_checks": 573
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.5879693339811638,
+          "rows_freed": [
+            15
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 18.5427,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "counts": {
+            "narrowed_builds": 23,
+            "native_root_checks": 23,
+            "segment_checks": 599
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6437918749870732,
+          "rows_freed": [
+            26
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 19.1791,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 24,
+            "native_root_checks": 24,
+            "segment_checks": 625
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6230995419900864,
+          "rows_freed": [
+            10
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 19.8047,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 25,
+            "native_root_checks": 25,
+            "segment_checks": 651
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6117613340029493,
+          "rows_freed": [
+            20
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 20.4607,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 26,
+            "native_root_checks": 26,
+            "segment_checks": 677
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6425847079372033,
+          "rows_freed": [
+            18
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 21.0903,
+          "core": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 27,
+            "native_root_checks": 27,
+            "segment_checks": 703
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.6153763749171048,
+          "rows_freed": [
+            8
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 22.6545,
+          "core": [
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 28,
+            "native_root_checks": 28,
+            "segment_checks": 728
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 1.5474850839236751,
+          "rows_freed": [
+            1,
+            3
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 23.5746,
+          "core": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 29,
+            "native_root_checks": 29,
+            "segment_checks": 753
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 0.901089541031979,
+          "rows_freed": [
+            1,
+            5
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 25.3067,
+          "core": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 30,
+            "native_root_checks": 30,
+            "segment_checks": 778
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 1.707855583052151,
+          "rows_freed": [
+            1,
+            23
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 26.9004,
+          "core": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 31,
+            "native_root_checks": 31,
+            "segment_checks": 803
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 1.5767871249699965,
+          "rows_freed": [
+            1,
+            25
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 28.6781,
+          "core": [
+            1,
+            2,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "counts": {
+            "narrowed_builds": 32,
+            "native_root_checks": 32,
+            "segment_checks": 828
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 1.7603875420754775,
+          "rows_freed": [
+            3,
+            5
+          ],
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 62.9122,
+          "core": null,
+          "counts": {
+            "narrowed_builds": 33,
+            "native_root_checks": 33,
+            "segment_checks": 829
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 34.21890775009524,
+          "rows_freed": [
+            3,
+            23
+          ],
+          "verdict": "TIME_CAP"
+        },
+        {
+          "arm": "exact-row-selection",
+          "awake_seconds": 73.4794,
+          "core": null,
+          "counts": {
+            "narrowed_builds": 34,
+            "native_root_checks": 34,
+            "segment_checks": 830
+          },
+          "method": "narrowed prefix replay",
+          "query_seconds": 10.54853670799639,
+          "rows_freed": [
+            3,
+            25
+          ],
+          "verdict": "SAT"
+        }
+      ],
+      "exact_row_bound": 6,
+      "first": {
+        "bytes": 1753250,
+        "path": "generated/bracket43_1726/runs/bk1726_opened-fi0-600.first.json",
+        "sha256": "303a5c317ed40e192618a0edbaa12fc1d7b5beeddb836effc1961c0768af6eef"
+      },
+      "independent_replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "lower_bound": 2,
+      "mode": "repair",
+      "raw": {
+        "bytes": 49342,
+        "path": "generated/bracket43_1726/runs/bk1726_opened-fi0-600.repair.json",
+        "sha256": "e1355508144b72670469341907241216f63d7b77dd7b8c0ab27002d34f5d0970"
+      },
+      "replay": {
+        "backward": true,
+        "forward": true,
+        "legal": true,
+        "letters": 1027,
+        "messages": 9
+      },
+      "rows_changed": [
+        3,
+        25
+      ],
+      "rows_freed": [
+        3,
+        25
+      ],
+      "scope": "full",
+      "status": "LEGAL_KEY",
+      "tag": "opened-fi0-600",
+      "timing": {
+        "awake_seconds": 85.083604,
+        "cap_awake_seconds": 2400,
+        "cpu_seconds": 76.72543399999999,
+        "entry": "ld1719_worker.py",
+        "finished_utc": "2026-11-24T10:39:41.974+00:00",
+        "free_bytes_before": 157696000000,
+        "label": "opened-fi0-600.repair",
+        "launched_utc": "2026-11-24T10:38:16.890+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/bracket43_1726/tmp/opened-fi0-600.repair-1039609762.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 425738240,
+        "peak_sampled_threads": 1,
+        "pid": 81032,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    },
+    "selection": {
+      "attempted": 16,
+      "complete": true,
+      "first": {
+        "bytes": 1753250,
+        "path": "generated/bracket43_1726/runs/bk1726_opened-fi0-600.first.json",
+        "sha256": "303a5c317ed40e192618a0edbaa12fc1d7b5beeddb836effc1961c0768af6eef"
+      },
+      "index": 13,
+      "prefix_hits": 600,
+      "proposal": {
+        "bytes": 1751224,
+        "path": "generated/bracket43_1726/runs/bk1726_opened-fi0-600.start-13.json",
+        "sha256": "70a5bc0789cfde261a7aec73536dae6a7790d8d8e52a704569232b00bbfb925b"
+      },
+      "scores": [
+        {
+          "index": 0,
+          "iterations": 480,
+          "loss": 0.9507127692945913,
+          "prefix_hits": 269,
+          "timing": {
+            "awake_seconds": 129.793573,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 119.063205,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T09:55:15.342+00:00",
+            "free_bytes_before": 158105600000,
+            "label": "opened-fi0-600-start-00",
+            "launched_utc": "2026-11-24T09:53:05.547+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-00-1036898432.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 158842880,
+            "peak_sampled_threads": 1,
+            "pid": 74964,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 1,
+          "iterations": 160,
+          "loss": 0.9327522556457727,
+          "prefix_hits": 290,
+          "timing": {
+            "awake_seconds": 50.756641,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 46.262103,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T09:56:06.154+00:00",
+            "free_bytes_before": 158105600000,
+            "label": "opened-fi0-600-start-01",
+            "launched_utc": "2026-11-24T09:55:15.397+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-01-1037028281.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 155729920,
+            "peak_sampled_threads": 1,
+            "pid": 75031,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 2,
+          "iterations": 160,
+          "loss": 0.8892828523892294,
+          "prefix_hits": 291,
+          "timing": {
+            "awake_seconds": 50.197333,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 46.357808,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T09:56:56.404+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-02",
+            "launched_utc": "2026-11-24T09:56:06.206+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-02-1037079090.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 155680768,
+            "peak_sampled_threads": 1,
+            "pid": 75048,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 3,
+          "iterations": 160,
+          "loss": 0.8804106085690739,
+          "prefix_hits": 280,
+          "timing": {
+            "awake_seconds": 50.214126,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 45.708725,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T09:57:46.670+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-03",
+            "launched_utc": "2026-11-24T09:56:56.455+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-03-1037129339.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 155828224,
+            "peak_sampled_threads": 1,
+            "pid": 75063,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 4,
+          "iterations": 160,
+          "loss": 0.9518910957314546,
+          "prefix_hits": 280,
+          "timing": {
+            "awake_seconds": 50.354212,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 45.72093099999999,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T09:58:37.075+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-04",
+            "launched_utc": "2026-11-24T09:57:46.721+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-04-1037179604.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 155664384,
+            "peak_sampled_threads": 1,
+            "pid": 75084,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 5,
+          "iterations": 160,
+          "loss": 0.9303712370527545,
+          "prefix_hits": 291,
+          "timing": {
+            "awake_seconds": 50.727066,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 46.538607999999996,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T09:59:27.863+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-05",
+            "launched_utc": "2026-11-24T09:58:37.135+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-05-1037230018.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 155992064,
+            "peak_sampled_threads": 1,
+            "pid": 75095,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 6,
+          "iterations": 160,
+          "loss": 0.9234127230387541,
+          "prefix_hits": 288,
+          "timing": {
+            "awake_seconds": 51.341035,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 46.378387,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T10:00:19.259+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-06",
+            "launched_utc": "2026-11-24T09:59:27.918+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-06-1037280799.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 155697152,
+            "peak_sampled_threads": 1,
+            "pid": 75112,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 7,
+          "iterations": 160,
+          "loss": 0.6130201132291846,
+          "prefix_hits": 362,
+          "timing": {
+            "awake_seconds": 52.419298,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 47.625362,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T10:01:11.721+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-07",
+            "launched_utc": "2026-11-24T10:00:19.301+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-07-1037332184.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 156041216,
+            "peak_sampled_threads": 1,
+            "pid": 75440,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 8,
+          "iterations": 160,
+          "loss": 0.13856154815156957,
+          "prefix_hits": 515,
+          "timing": {
+            "awake_seconds": 51.933144,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 47.789927999999996,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T10:02:03.706+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-08",
+            "launched_utc": "2026-11-24T10:01:11.773+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-08-1037384655.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 155975680,
+            "peak_sampled_threads": 1,
+            "pid": 75455,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 9,
+          "iterations": 160,
+          "loss": 0.0371514280145831,
+          "prefix_hits": 600,
+          "timing": {
+            "awake_seconds": 51.997833,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 47.653892,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T10:02:55.752+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-09",
+            "launched_utc": "2026-11-24T10:02:03.754+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-09-1037436637.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 155926528,
+            "peak_sampled_threads": 1,
+            "pid": 75480,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 10,
+          "iterations": 160,
+          "loss": 0.037150255029515356,
+          "prefix_hits": 600,
+          "timing": {
+            "awake_seconds": 54.061528,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 49.298766,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T10:03:49.867+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-10",
+            "launched_utc": "2026-11-24T10:02:55.806+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-10-1037488688.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 160464896,
+            "peak_sampled_threads": 1,
+            "pid": 75685,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 11,
+          "iterations": 160,
+          "loss": 0.16989491426869613,
+          "prefix_hits": 501,
+          "timing": {
+            "awake_seconds": 52.409551,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 48.263289,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T10:04:42.333+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-11",
+            "launched_utc": "2026-11-24T10:03:49.924+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-11-1037542805.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 154583040,
+            "peak_sampled_threads": 1,
+            "pid": 75740,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 12,
+          "iterations": 160,
+          "loss": 0.09674194922919063,
+          "prefix_hits": 535,
+          "timing": {
+            "awake_seconds": 51.504334,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 46.88803,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T10:05:33.881+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-12",
+            "launched_utc": "2026-11-24T10:04:42.376+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-12-1037595258.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 157401088,
+            "peak_sampled_threads": 1,
+            "pid": 75816,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 13,
+          "iterations": 160,
+          "loss": 0.03714657080461489,
+          "prefix_hits": 600,
+          "timing": {
+            "awake_seconds": 53.794081,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 49.277819,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T10:06:27.720+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-13",
+            "launched_utc": "2026-11-24T10:05:33.926+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-13-1037646807.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 159498240,
+            "peak_sampled_threads": 1,
+            "pid": 75848,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 14,
+          "iterations": 160,
+          "loss": 0.03715025142873691,
+          "prefix_hits": 600,
+          "timing": {
+            "awake_seconds": 54.558774,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 50.006842999999996,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T10:07:22.334+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-14",
+            "launched_utc": "2026-11-24T10:06:27.775+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-14-1037700656.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 154632192,
+            "peak_sampled_threads": 1,
+            "pid": 75859,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        },
+        {
+          "index": 15,
+          "iterations": 160,
+          "loss": 0.29415533046045017,
+          "prefix_hits": 399,
+          "timing": {
+            "awake_seconds": 54.048522,
+            "cap_awake_seconds": 210,
+            "cpu_seconds": 49.113026,
+            "entry": "ld1719_worker.py",
+            "finished_utc": "2026-11-24T10:08:16.436+00:00",
+            "free_bytes_before": 157696000000,
+            "label": "opened-fi0-600-start-15",
+            "launched_utc": "2026-11-24T10:07:22.387+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/bracket43_1726/tmp/opened-fi0-600-start-15-1037755268.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 158007296,
+            "peak_sampled_threads": 1,
+            "pid": 75886,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      ]
+    }
+  },
+  "cpu_seconds": 2571.608,
+  "generation": {
+    "domains": {
+      "highest_mask_bit": 43,
+      "masks": 21930,
+      "states": 483
+    },
+    "export_timing": {
+      "awake_seconds": 1.062414,
+      "cap_awake_seconds": 100,
+      "cpu_seconds": 0.8123499999999999,
+      "entry": "nj1606_prepare.py",
+      "finished_utc": "2026-11-24T09:53:05.493+00:00",
+      "free_bytes_before": 158105600000,
+      "label": "export-ld1719_opened-fi0-600",
+      "launched_utc": "2026-11-24T09:53:04.431+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/bracket43_1726/tmp/export-ld1719_opened-fi0-600-1036897316.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 134774784,
+      "peak_sampled_threads": 1,
+      "pid": 74959,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    },
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    }
+  },
+  "grade": {
+    "ciphertext_equivalent": true,
+    "correct": 1024,
+    "decoded": true,
+    "exact_move_rows": 19,
+    "exact_reset_names": 43,
+    "forward": true,
+    "hidden": 427,
+    "hidden_correct": 424,
+    "key": {
+      "bytes": 22069,
+      "path": "generated/bracket43_1726/runs/bk1726_opened-fi0-600.selected-key.json",
+      "sha256": "5153022f9803f14ebd773668c9e1f36348784e2ed52ce26b8054a78b5a0734f0"
+    },
+    "messages": 9,
+    "qualifying": true,
+    "residuals": [
+      [
+        8,
+        81,
+        0,
+        2
+      ],
+      [
+        8,
+        97,
+        24,
+        11
+      ],
+      [
+        8,
+        104,
+        11,
+        3
+      ]
+    ],
+    "reverse": true,
+    "route": "repair",
+    "text_sha256": "f7c2a7b64e5f85ebbf66c80f29de36c281515c8b7cd56e78fbd4577043d298a6",
+    "total": 1027
+  },
+  "input": {
+    "language": "fi",
+    "packet": {
+      "bytes": 22072,
+      "path": "generated/bracket43_1726/packets/ld1719_opened-fi0-600.packet.json",
+      "sha256": "dd095ab8b8856a134b6910171ddbe6683c18a60e2304330f80961c1d4ea01cea"
+    },
+    "root": {
+      "bytes": 412082,
+      "path": "generated/bracket43_1726/packets/ld1719_opened-fi0-600.root.json",
+      "sha256": "da683465524d28a157cc8257c66f5a555004febe15de9b0c16cc14314133f569"
+    },
+    "supplied": 600
+  },
+  "metrics": {
+    "missing_from_all_completed_starts": [
+      3,
+      25
+    ],
+    "missing_planted_rows": [
+      3,
+      25
+    ],
+    "proposal_fraction": 1.0,
+    "proposal_hits": 600,
+    "supplied": 600,
+    "used_rows": [
+      0,
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      24,
+      25,
+      26
+    ],
+    "with_planted_names": 600,
+    "with_planted_rows": 600,
+    "wrong_reset_names": [],
+    "wrong_used_rows": [
+      3,
+      25
+    ]
+  },
+  "route": "repair",
+  "status": "READ"
+}
