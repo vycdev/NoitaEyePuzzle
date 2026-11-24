@@ -1,0 +1,218 @@
+{
+  "awake_seconds": 10318.054,
+  "capped_shuffles": [
+    "57-en0-960-shuffle",
+    "57-fi0-960-shuffle",
+    "57-en1-960-shuffle",
+    "57-fi1-960-shuffle"
+  ],
+  "decision_commit": "dd506762604b83d7dab12ff457ba406157b34d66",
+  "exhausted_shuffles": [],
+  "legal_shuffles": [],
+  "pipeline": "v3",
+  "plants": {
+    "57-en0-960": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "cpu_seconds": 1565.207,
+      "decoded": true,
+      "exact_move_rows": 25,
+      "exact_reset_names": 57,
+      "forward": true,
+      "handoff": {
+        "after": 956,
+        "before": 956,
+        "status": "UNCHANGED"
+      },
+      "hidden": 67,
+      "hidden_correct": 67,
+      "messages": 9,
+      "name_step": {
+        "after": 960,
+        "before": 956,
+        "status": "IMPROVED"
+      },
+      "primary": "REPLAY",
+      "proposal_hits": 960,
+      "qualifying": true,
+      "repair": "UNRUN",
+      "repair_excluded_through": null,
+      "reset_names_right": 57,
+      "residuals": [],
+      "reverse": true,
+      "route": "engine",
+      "text_sha256": "455f7befaddfcfbcdf346c0a575489b05e6f6810abfac62dbb4e20a4214d63f5",
+      "total": 1027,
+      "wrong_rows": [
+        23,
+        25
+      ],
+      "wrong_rows_used_in_message": [],
+      "wrong_rows_used_in_supplied": []
+    },
+    "57-en1-960": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "cpu_seconds": 1558.962,
+      "decoded": true,
+      "exact_move_rows": 24,
+      "exact_reset_names": 57,
+      "forward": true,
+      "handoff": {
+        "after": 960,
+        "before": 960,
+        "status": "FULL_PREFIX"
+      },
+      "hidden": 67,
+      "hidden_correct": 67,
+      "messages": 9,
+      "name_step": {
+        "after": 960,
+        "before": 960,
+        "status": "FULL_PREFIX"
+      },
+      "primary": "REPLAY",
+      "proposal_hits": 960,
+      "qualifying": true,
+      "repair": "UNRUN",
+      "repair_excluded_through": null,
+      "reset_names_right": 57,
+      "residuals": [],
+      "reverse": true,
+      "route": "engine",
+      "text_sha256": "bdc159ae86381b8a3dd1a4f4f408d6881d580a940a446e8ddd139ca946dae6f0",
+      "total": 1027,
+      "wrong_rows": [
+        16,
+        23,
+        25
+      ],
+      "wrong_rows_used_in_message": [
+        16
+      ],
+      "wrong_rows_used_in_supplied": [
+        16
+      ]
+    },
+    "57-fi0-960": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "cpu_seconds": 1466.687,
+      "decoded": true,
+      "exact_move_rows": 20,
+      "exact_reset_names": 57,
+      "forward": true,
+      "handoff": {
+        "after": 960,
+        "before": 960,
+        "status": "FULL_PREFIX"
+      },
+      "hidden": 67,
+      "hidden_correct": 67,
+      "messages": 9,
+      "name_step": {
+        "after": 960,
+        "before": 960,
+        "status": "FULL_PREFIX"
+      },
+      "primary": "REPLAY",
+      "proposal_hits": 960,
+      "qualifying": true,
+      "repair": "UNRUN",
+      "repair_excluded_through": null,
+      "reset_names_right": 57,
+      "residuals": [],
+      "reverse": true,
+      "route": "engine",
+      "text_sha256": "31c8a5b0c1f272d93368ff5dc12e8c77726125e6c3918162a0472a0b528fe936",
+      "total": 1027,
+      "wrong_rows": [
+        1,
+        2,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "wrong_rows_used_in_message": [],
+      "wrong_rows_used_in_supplied": []
+    },
+    "57-fi1-960": {
+      "ciphertext_equivalent": false,
+      "correct": null,
+      "cpu_seconds": 1611.199,
+      "handoff": {
+        "after": 959,
+        "before": 959,
+        "status": "UNCHANGED"
+      },
+      "name_step": {
+        "after": 959,
+        "before": 959,
+        "status": "UNCHANGED"
+      },
+      "primary": "TIME_CAP",
+      "proposal_hits": 959,
+      "qualifying": false,
+      "repair": "TIME_CAP",
+      "repair_excluded_through": 1,
+      "reset_names_right": 57,
+      "route": null,
+      "total": 1027,
+      "wrong_rows": [
+        1,
+        2,
+        5,
+        6,
+        16,
+        21,
+        22,
+        23,
+        25
+      ],
+      "wrong_rows_used_in_message": [
+        1,
+        5,
+        16,
+        21
+      ],
+      "wrong_rows_used_in_supplied": [
+        1,
+        5,
+        16,
+        21
+      ]
+    }
+  },
+  "qualifying": 3,
+  "remaining_awake_seconds": 4081.946,
+  "shuffles": {
+    "57-en0-960-shuffle": {
+      "cpu_seconds": 168.804,
+      "excluded_through": 0,
+      "replay": null,
+      "status": "TIME_CAP"
+    },
+    "57-en1-960-shuffle": {
+      "cpu_seconds": 176.675,
+      "excluded_through": 0,
+      "replay": null,
+      "status": "TIME_CAP"
+    },
+    "57-fi0-960-shuffle": {
+      "cpu_seconds": 171.599,
+      "excluded_through": 0,
+      "replay": null,
+      "status": "TIME_CAP"
+    },
+    "57-fi1-960-shuffle": {
+      "cpu_seconds": 175.465,
+      "excluded_through": 0,
+      "replay": null,
+      "status": "TIME_CAP"
+    }
+  },
+  "status": "PASS_PRACTICE",
+  "utc": "2026-11-24T07:13:54.097+00:00"
+}
