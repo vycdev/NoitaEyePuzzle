@@ -1,7 +1,0 @@
-| Step / Tier | Hypothesis and expected observation | Test | Result |
-|---|---|---|---|
-| 1741-G2S / Tier 1 | One unknown glyph naming makes every S3 copy-window map a digit permutation preserving the 83-label set. | Exact path/cycle packing plus one shared 83-site bijection and a separate move from all 432 actions per window. | NOTHING. Individual shapes 17/18; plants 10/10, generic 0/10, shape nulls 0/10. Joint Eye UNSAT for 18 originals, the 12-window backbone and the selected 26 repaired runs. [Report](../SHAREDNAME_20261124.md) |
-| 1741-G3 / Tier 1 | One unknown glyph naming makes every S3 map an affine digit map preserving the 83-label set. | Same scope with all 250 actions. | NOTHING. Individual shapes 18/18; plants 10/10, generic 0/10, shape nulls 0/10. All three joint branches UNSAT. The 81-glyph connected component exceeds the maximum orbit of 25. [Report](../SHAREDNAME_20261124.md) |
-| 1741-G4-125 / Tier 1 | One unknown glyph naming makes every S3 map a mod-125 affine action preserving the 83-label set. | Same scope with identity and reflection. | NOTHING. Individual shapes 0/18; plants 10/10, generic 0/10, shape nulls 0/10. All three joint branches UNSAT. [Report](../SHAREDNAME_20261124.md) |
-
-Renaming the glyphs together cannot make the tested copy windows fit any of the three digit groups. The same result holds on the 12-window backbone and the selected repaired copy runs, so lanes 1 and 2 can drop these move groups from those copy branches.

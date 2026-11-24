@@ -1,3 +1,130 @@
+## Daily summary — November 24, 2026 UTC, step 1739
+
+We tested a faster way to propose keys for the eighty-three-card practice puzzle.
+Four book-based puzzles each supplied 840 letters, and two shuffled copies checked for false readings.
+4 of four practice puzzles reached the reading target.
+Readable text appeared in the practice puzzles.
+The next trial can supply fewer letters.
+
+## Step 1739 · Sealed 83-card practice at 840 supplied letters
+
+| Tier 1 ID | Hypothesis and test | Result | Evidence |
+| --- | --- | --- | --- |
+| 1739-V4W | Compare deterministic proposal work on archived starts and opened cases. | UNCLEAR | 5 archived comparisons matched, 3/3 selected proposals matched and measured speed was 1.58×. |
+| 1739-SEALED83-840 | Read four fresh synthetic practice puzzles and two matched shuffles. | UNCLEAR | 4/4 qualified and 2/2 keyless shuffles at 840 letters. |
+| 1739-PREREAD-ORACLE | Check report-only hidden-prefix counts and separate reset-name misses from planted-row ranks. | UNCLEAR | en0 187/187. fi0 166/187. en-shuffle 1/187. fi-shuffle 1/187. en1 159/187. fi1 174/187. |
+
+[Report](SEALED83_840_20261124.md)
+
+<!-- FOLDED1739 notes/pending/step1735_IDEAS_ROWS.md 72a0e36fc168343228bef64c7812fbfb410278ae2d62d267e54fd5340730053e -->
+# Step 1735 pending Tier 1 rows
+
+| Idea | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1735-43-ROW-ORACLE | Broader move-row coverage plus first-eight access can recover the graded misses. | Port the two menu rules and force used planted rows into the first eight at the frozen engine allocation. | UNCLEAR for Eye evidence. All three development runs and the fresh English oracle replayed exactly, each at 1,027/1,027. |
+| 1735-M43-600 | Wider menus and suffix-based ordering recover fresh 43-card practice texts with 600 supplied letters. | Freeze M43 before a fresh bilingual pair and matched shuffle, then replay FI1 and run the shared-proposal comparison. | UNCLEAR for Eye evidence. The fresh Finnish case and FI1 recovered 1,027/1,027. The frozen Finnish engine also read exactly. Both English tracks ended without a key, and the shuffle capped without a key or a proof. |
+
+Providing the correct moves let the puzzle solver recover all three development texts and the fresh English diagnostic text. Both menu rules recovered the fresh Finnish text, and the shuffle result prevented advancing to a sealed 600-letter panel.
+
+[Step 1735 report](MENU43_600_20261124.md)
+
+<!-- FOLDED1739 notes/pending/step1738_IDEAS_ROWS.md 8c65259d814c550984a4cd6e6337c2ba10e05d8eac69b8dd64ac4ce51d911ae8 -->
+## Step 1738 · Sealed 57-card practice at 800 supplied letters
+
+Frozen v6 missed the sealed 800-letter panel with 2/4 qualifying plants and 2/2 keyless shuffles. The sealed 57-card practice benchmark stays at 840 supplied letters.
+
+| ID | Hypothesis and test | Tier 1 result | Evidence |
+| --- | --- | --- | --- |
+| 1738-SEALED57-PRECHECK | Frozen v6, packet and root pins, fresh legal replay and 5 GiB guard agree. | UNCLEAR | Six public pairs matched and nine messages replayed. Oversized allocation exited 86. |
+| 1738-SEALED57-800 | V6 qualifies on three of four fresh plants with both matched shuffles keyless. | UNCLEAR | 2/4 qualifying. [Report](SEALED57_800_20261124.md) |
+| 1738-SEALED57-ORACLE | Split missed proposals by reset names and row membership, and count physical hidden pre-reads on all cases. | UNCLEAR | Counts and ranks are in the graded receipt. |
+
+<!-- FOLDED1739 notes/pending/step1740_IDEAS_ROWS.md 5864783dd0e323589b8a2c827d0a2586ff68c9e8e2f9ff9d8788e8dc4e63fdfd -->
+| Step / Tier | Hypothesis and expected observation | Test | Result |
+|---|---|---|---|
+| 1740-G1 / Tier 1 | True copy windows extend a base-5 digit translation with coordinate reordering. | Exact extension on 18 S3 maps, 10 plants/window, 2,000 common-label and 2,000 shape-matched nulls. | NOTHING. Eye 0/18, backbone 0/12, plants 180/180 all literal, both nulls 0/2,000, adjusted p=1. The 83-label stabilizer is identity. [Report](DIGITMAP_20261124.md) |
+| 1740-G2 / Tier 1 | True copy windows extend independent digit permutations with coordinate reordering. | Exact extension and the same matched panel. | NOTHING. Eye 0/18, backbone 0/12, plants 180/180, both nulls 0/2,000, adjusted p=1. [Report](DIGITMAP_20261124.md) |
+| 1740-G2S / Tier 1 | True copy windows extend digit permutations that preserve the 83-label set. | Exact extension within all 432 legal actions and the same matched panel. | NOTHING. Eye 0/18, backbone 0/12, plants 180/180, both nulls 0/2,000, adjusted p=1. [Report](DIGITMAP_20261124.md) |
+| 1740-G3 / Tier 1 | True copy windows extend an invertible affine map of the three base-5 digits. | Exact finite-field extension and the same matched panel. | NOTHING. Eye 0/18, backbone 0/12, plants 180/180, both nulls 0/2,000, adjusted p=1. The 83-label stabilizer has 250 actions. [Report](DIGITMAP_20261124.md) |
+| 1740-G4a / Tier 1 | True copy windows extend a numerical affine map mod 125. | Exact extension and the same matched panel. | NOTHING. Eye 0/18, backbone 0/12, plants 180/180, both nulls 0/2,000, adjusted p=1. The 83-label stabilizer has two actions. [Report](DIGITMAP_20261124.md) |
+
+None of the 18 observed copy-window maps fit the five tested digit-arithmetic groups, and every matched shuffle also gave zero. Lanes 1 and 2 can use the exact rejections when they assume both literal copies and canonical glyph names.
+
+<!-- FOLDED1739 notes/pending/step1741_IDEAS_ROWS.md 36636b1e81eadd503ef26073ba5a77bf8dadae22f1ac2330a5ea2f34c21ba019 -->
+| Step / Tier | Hypothesis and expected observation | Test | Result |
+|---|---|---|---|
+| 1741-G2S / Tier 1 | One unknown glyph naming makes every S3 copy-window map a digit permutation preserving the 83-label set. | Exact path/cycle packing plus one shared 83-site bijection and a separate move from all 432 actions per window. | NOTHING. Individual shapes 17/18; plants 10/10, generic 0/10, shape nulls 0/10. Joint Eye UNSAT for 18 originals, the 12-window backbone and the selected 26 repaired runs. [Report](SHAREDNAME_20261124.md) |
+| 1741-G3 / Tier 1 | One unknown glyph naming makes every S3 map an affine digit map preserving the 83-label set. | Same scope with all 250 actions. | NOTHING. Individual shapes 18/18; plants 10/10, generic 0/10, shape nulls 0/10. All three joint branches UNSAT. The 81-glyph connected component exceeds the maximum orbit of 25. [Report](SHAREDNAME_20261124.md) |
+| 1741-G4-125 / Tier 1 | One unknown glyph naming makes every S3 map a mod-125 affine action preserving the 83-label set. | Same scope with identity and reflection. | NOTHING. Individual shapes 0/18; plants 10/10, generic 0/10, shape nulls 0/10. All three joint branches UNSAT. [Report](SHAREDNAME_20261124.md) |
+
+Renaming the glyphs together cannot make the tested copy windows fit any of the three digit groups. The same result holds on the 12-window backbone and the selected repaired copy runs, so lanes 1 and 2 can drop these move groups from those copy branches.
+
+<!-- FOLDED1739 notes/pending/step1742_IDEAS_ROWS.md a26811ba10acd400912b1b9cd9108975556ed2cb5646296c0e7418c85dec9cbe -->
+# Step 1742 pending Tier 1 rows
+
+| Idea | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1742-ROWSYNTH43 | Exhaustive local deck replay moves missing planted rows into the first eight at 600 supplied letters. | Score every root-compatible row with one row changed, using the incumbent and supplied ciphertext. Check the five archived plants and the matched shuffle. | NOTHING for the proposed recovery rule. One of eight targets reached the first eight under the 12-suspect rule, or two of eight in the unrestricted audit. All 728 independent score checks passed. |
+| 1742-ROWSYNTH43-SHUFFLE | The winning row separates on practice plants and stays tied on the matched shuffle. | Compare the top two scores for each suspect with a three-hit gap declared before scoring. | NOTHING for the discriminator. Nine shuffle rows separated on supplied glyph matches and all nine were incumbents. The 1735 Finnish incumbent replayed 1,027/1,027. |
+
+Trying every legal move rarely brought the correct missing move into the first eight, and the strongest shuffle scores came from the shared supplied letters. The saved Finnish key still read exactly, but the pilot stopped before any new engine run or sealed draw.
+
+[Step 1742 report](ROWSYNTH43_20261124.md)
+
+<!-- FOLDED1739 notes/pending/step1743_IDEAS_ROWS.md 56552be5c70bbb96ca8ed6dc9c0c5b966c850515319ec1dd3feadee9d7379b90 -->
+# Step 1743 · DIGITARROW1743 · Lane 3
+
+Visible directions showed no reliable similarity or difference in the Eye copy arrows or next to gap returns, even though the controls detected the planted preference in all ten practice packets. All 940 minimum repairs still rule out the three shared-naming digit move groups under the retained literal-copy premises, so the solvers can keep free glyph naming.
+
+| ID | Hypothesis and test | Tier 1 result |
+|---|---|---|
+| 1743-REPLAY | Check for duplicate digit statistics and regenerate the 18/12/26 pinned inputs and physical glyph order. | PASS. No exact earlier test found. Two 1740 receipts and 26 repaired 1741 rows byte-exact, all 1,036 trigrams and four hand checks agree. [Replay](../results/digitarrow_1743_20261124/STAGE0.json) |
+| 1743-REPAIRS | A minimum repair could leave components small enough for a common digit-group naming. Census the committed two-cell repairs using direct arrows. | NOTHING for the three groups. 20 repairs have largest component 80 and 920 have 81, above 27/25/2. At least seven intact windows per repair retain fact 67's raw-label rejection. [Census](../results/digitarrow_1743_20261124/STAGE1.json) |
+| 1743-DIGITS | Copy arrows or the two inward neighbours of phase returns favour equal or numerically adjacent digits. Six statistics on each input, 10,000 packet-wide bijections, Bonferroni across 12 decision cells. | NOTHING. Pilot 10/10 copy and 10/10 neighbour detections, 0/10 sham flags. Primary 439 arrows, all six adjusted p = 1.000. The smallest adjusted p among all branches is .7103 on the 138 returns. No naming weight or readable text. [Report](DIGITARROW_20261124.md) |
+
+NEXT: Test whether copy-arrow graph degree predicts reader-site occupancy on fresh 83-card practice decks with shuffled glyph names.
+
+<!-- FOLDED1739 notes/pending/step1744_IDEAS_ROWS.md 53c85604b84660948ff4da94391c9231265654331bf84c0cdd174222101fb1e0 -->
+# Step 1744 pending Tier 1 rows
+
+| Idea | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1744-JOINTROW43 | Two move changes, or a move and a name swap, can unblock hidden replay and lift missing planted rows into the first eight. | Join legal rows across the first blocked windows on five archived practice incumbents, then rerank all root-compatible single rows. | NOTHING for the first-eight gate at 3/11, or 3/8 in the original scope. Two archived cases gave exact nine-message replay, with 1,007/1,027 and 1,021/1,027 planted letters. |
+| 1744-JOINTROW43-SHUFFLE | Separated repair scores on a matched shuffle come entirely from the supplied prefix. | Compare each separated shuffle winner with the supplied-only ranking over the full matching shortlist. | NOTHING for the discriminator. Two shuffle winners separated without prefix support. The pilot stopped before development engines and held-out draws. |
+
+Trying two repairs together produced readable Finnish and English on two archived practice plants. Most missing moves stayed outside the first eight, and the shuffle also produced two separated winners, so the pilot stopped.
+
+[Step 1744 report](JOINTROW43_20261124.md)
+
+<!-- FOLDED1739 notes/pending/step1745_IDEAS_ROWS.md 6570eb431817b39e3415c8e4b7f876aafaccfbdf24a700e5c142683f0e6c730b -->
+# Step 1745 · ARROWPRIOR1745 · Lane 3
+
+The copy-arrow graph did not improve starting-position guesses over glyph counts and first appearances on the practice decks. The physically biased control also failed, so the frozen gate stopped Eye scoring even though the ranker detected a strong synthetic timing signal.
+
+| ID | Hypothesis and test | Tier 1 result |
+|---|---|---|
+| 1745-REPLAY | Replay the pinned 18-window primary, 12-window backbone and 26 repaired runs. Compare every practice arrow to the true independent card histories. | PASS. Two 1740 receipts and 26 repaired rows were byte-exact, with 1,036 physical trigrams verified. A fresh practice key decoded 1,027/1,027 characters and certified 515/515 arrows. [Replay](../results/arrowprior_1745_20261124/STAGE0.json) |
+| 1745-RANK | Compare a label-free copy-graph ranker against count and first-appearance features on 120 training decks and 10 held-out floor-reader L1249 decks, with separate public books. | UNCLEAR for broader naming information. The count-and-first baseline beat uniform on 10/10; arrows improved by ≥0.30 nats on 0/10 and averaged −0.072 nats of gain. Matched shuffled truth passed 0/10. [Pilot](../results/arrowprior_1745_20261124/PILOT.json) |
+| 1745-POWER | Concentrate legal extra moves at readers, plus a separate graded timing-feature intervention. | Physical positive 0/10, matched sham 0/10. The first passing marker level was 50% nominal (383/830), +0.514 nats, 10/10 and 0/10 shuffled. The physical power rule stopped Eye and EN0 scoring. [Report](ARROWPRIOR_20261124.md) |
+
+NEXT: Construct a physical practice control whose copy-arrow cycles encode known reset-slot groups, then test it against the frozen count-and-first-appearance baseline.
+
+<!-- FOLDED1739 notes/pending/step1747_IDEAS_ROWS.md 761671e7f9825a8ab37b38939e04945a621a5d5488128226f4217abcd43e6bc1 -->
+# Step 1747 · DEFERROW43
+
+The deferred-row solver recovered a readable archived Finnish passage at 1,011 of 1,027 letters and proved that its key reproduced all nine ciphertexts. The pilot stopped because no eligible English passage read, and the three surviving missing rows each had thousands of candidates.
+
+| Step / Tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1747 / Tier 1 | A shared reset and bidirectional read constraints can narrow unresolved L1249 rows without choosing a whole row. Compare 60 random tiny decks to literal enumeration, then open 2, 4 and 6 planted rows on a fresh 43-card deck. | PASS for exactness. 60/60 exact projections over 367,630 keys and 55/60 root-only matches. Every fresh opened row ended at one candidate with zero planted eliminations. |
+| 1747 / Tier 1 | Open 2–6 rows chosen from incumbent conflicts, rarity and blocked routes. Require six of 11 previously missing rows in sets of at most 64, one eligible English read and a keyless prefix-matched shuffle with no additional separation. | NOTHING for the frozen gate. Three of 11 survived in sets of 3,991, 13,296 and 13,536. Zero of three met 64 and zero of three eligible English runs read. The diagnostic Finnish run read 1,011/1,027 in 11.58 CPU s with 16 certified residuals. The shuffle was already infeasible on the prefix at all five rungs. |
+
+| Deck | Rule | Supplied | Result | Budget |
+| ---: | --- | ---: | --- | --- |
+| 43 | L1249 / DEFERROW | 600 | Pilot failed, fresh M43/M43D and sealed freeze withheld. | 210 native CPU s per rung, k=2–6, one worker with 5 GiB pre-exec limit. |
+
+[Report](DEFERROW43_20261124.md) · [Receipts](../results/deferrow43_1747_20261124/)
+
 ## Daily summary — November 24, 2026 UTC, step 1737
 
 We tested a faster way to propose keys for the eighty-three-card practice puzzle.
