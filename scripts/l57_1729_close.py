@@ -217,6 +217,7 @@ def closeout():
                                "AFTER_SIX_PUSHED" if grade else "PENDING" if session else "UNRUN"))
     report, pending = render(stage0, stage1, grade, alt, session, commits, usage)
     REPORT.write_text(report)
+    PENDING.parent.mkdir(parents=True, exist_ok=True)
     PENDING.write_text(pending)
     paths = [REPORT, PENDING, run.WORK / ".gitignore", *ladder.task_scripts(), *run.OUT.glob("*.json")]
     paths = [p for p in paths if panel.git("status", "--short", "--", p, capture=True).stdout.strip()]
