@@ -1,0 +1,227 @@
+{
+  "awake_seconds": 1786.986,
+  "both_read": true,
+  "cases": {
+    "en": {
+      "awake_seconds": 1079.939,
+      "case": "open-en720",
+      "cpu_seconds": 10.626488,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "forward": true,
+        "hidden": 307,
+        "hidden_correct": 307,
+        "legal_distinct_key": true,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [],
+        "reverse": true,
+        "text_sha256": "5541497e2b49d5940997fcfd96b95b85a37502d7b47b2db49d1618aad35ab5d4",
+        "total": 1027
+      },
+      "packet": {
+        "bytes": 22319,
+        "path": "generated/bracket83_1749/opened/open-en720.packet.json",
+        "sha256": "f239ab8b9291c96da0f34fe77ba5825fc404e8d7dda387935a9103a404dd9207"
+      },
+      "pre_read": {
+        "hidden_lengths": [
+          31,
+          32,
+          35,
+          32,
+          38,
+          36,
+          35,
+          35,
+          33
+        ],
+        "hidden_positions": 307,
+        "hidden_total": 307,
+        "plant_like": true
+      },
+      "proposal_cpu_seconds": 1147.132072,
+      "proposal_reused_from": null,
+      "proposal_summary": {
+        "bytes": 27538,
+        "path": "results/bracket83_1749_20261125/PROPOSALS_open-en720.json",
+        "sha256": "7fbba8c5644f4f63992ad8d6d98b313603de4c6452f7949b2679e9385e746905"
+      },
+      "read_cpu_budget": 1500,
+      "remaining_awake_seconds": 13320.061,
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true,
+        "text_sha256": "5541497e2b49d5940997fcfd96b95b85a37502d7b47b2db49d1618aad35ab5d4"
+      },
+      "root": {
+        "bytes": 1611290,
+        "path": "generated/bracket83_1749/opened/open-en720.root.json",
+        "sha256": "17b76dab5bb94ab647bbb90283bcdf6084569e4338d3a1920d206db89f7bf317"
+      },
+      "selected_start": 18,
+      "session": 1,
+      "status": "CERTIFIED",
+      "supplied_replay": 720,
+      "trials": {
+        "repair": {
+          "output": {
+            "bytes": 40766,
+            "path": "generated/bracket83_1749/workers/open-en720.repair.json",
+            "sha256": "fa0ed3fbeb0c33c80f907ff453cabb73807287399df0a5ec65175b4ee32d147a"
+          },
+          "status": "LEGAL_KEY",
+          "timing": {
+            "awake_seconds": 11.189003,
+            "cap_cpu_seconds": 360,
+            "cpu_seconds": 10.626488,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 20,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+            "log": {
+              "bytes": 129,
+              "path": "generated/bracket83_1749/workers/open-en720.repair.1795559178605351000.log",
+              "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+            },
+            "peak_rss_bytes": 596066304,
+            "peak_sampled_lifetime_footprint_bytes": 555516864,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "utc": "2026-11-24T22:26:29.944+00:00",
+      "witness": {
+        "bytes": 33129,
+        "path": "generated/bracket83_1749/workers/open-en720.witness.json",
+        "sha256": "42696be33212830983df060e5d368c0674b40f53f90adbc5b41702c421a3c859"
+      }
+    },
+    "fi": {
+      "awake_seconds": 1786.984,
+      "case": "open-fi720",
+      "cpu_seconds": 30.687097,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1025,
+        "decoded": true,
+        "forward": true,
+        "hidden": 307,
+        "hidden_correct": 305,
+        "legal_distinct_key": true,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [
+          [
+            6,
+            107,
+            19,
+            2
+          ],
+          [
+            6,
+            117,
+            26,
+            22
+          ]
+        ],
+        "reverse": true,
+        "text_sha256": "8e0e4e9391de41ce648af96c1c0d4db5c9b7410f96d8717a24592133bb6b15f1",
+        "total": 1027
+      },
+      "packet": {
+        "bytes": 22390,
+        "path": "generated/bracket83_1749/opened/open-fi720.packet.json",
+        "sha256": "f3b6db655587275e631771abb7077c13bbb10c6dc8fa72c01fae04f43f9fce8f"
+      },
+      "pre_read": {
+        "hidden_lengths": [
+          31,
+          32,
+          35,
+          32,
+          38,
+          36,
+          15,
+          35,
+          33
+        ],
+        "hidden_positions": 287,
+        "hidden_total": 307,
+        "plant_like": true
+      },
+      "proposal_cpu_seconds": 1116.754602,
+      "proposal_reused_from": null,
+      "proposal_summary": {
+        "bytes": 27531,
+        "path": "results/bracket83_1749_20261125/PROPOSALS_open-fi720.json",
+        "sha256": "e7b9969257246fd18e71f8d4bda5381c3384da82869f67364096c3c22346962a"
+      },
+      "read_cpu_budget": 1500,
+      "remaining_awake_seconds": 12613.016,
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true,
+        "text_sha256": "8e0e4e9391de41ce648af96c1c0d4db5c9b7410f96d8717a24592133bb6b15f1"
+      },
+      "root": {
+        "bytes": 1608673,
+        "path": "generated/bracket83_1749/opened/open-fi720.root.json",
+        "sha256": "2d08a9a5a39b7a6a42567c38422c3125ca87024c1330981c1c7ee6369dfb00d4"
+      },
+      "selected_start": 18,
+      "session": 1,
+      "status": "CERTIFIED",
+      "supplied_replay": 720,
+      "trials": {
+        "repair": {
+          "output": {
+            "bytes": 41537,
+            "path": "generated/bracket83_1749/workers/open-fi720.repair.json",
+            "sha256": "0122f8a8e8687b3b976016600b2afd375b97861b09d820be90d53c54f62deaeb"
+          },
+          "status": "LEGAL_KEY",
+          "timing": {
+            "awake_seconds": 31.4886,
+            "cap_cpu_seconds": 360,
+            "cpu_seconds": 30.687097,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 52,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+            "log": {
+              "bytes": 129,
+              "path": "generated/bracket83_1749/workers/open-fi720.repair.1795559865351476000.log",
+              "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+            },
+            "peak_rss_bytes": 690536448,
+            "peak_sampled_lifetime_footprint_bytes": 648774664,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "utc": "2026-11-24T22:38:16.992+00:00",
+      "witness": {
+        "bytes": 33182,
+        "path": "generated/bracket83_1749/workers/open-fi720.witness.json",
+        "sha256": "48d32cd7d0301f67a0435c17d46e284b477ebdf61a9a431d2def656e2d754bec"
+      }
+    }
+  },
+  "remaining_awake_seconds": 12613.014,
+  "session": 1,
+  "status": "BOTH_READ",
+  "utc": "2026-11-24T22:38:16.994+00:00"
+}

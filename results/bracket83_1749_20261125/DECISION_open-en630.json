@@ -1,0 +1,284 @@
+{
+  "awake_seconds": 3987.397,
+  "case": "open-en630",
+  "cpu_seconds": 1502.109913,
+  "grade": {
+    "correct": null,
+    "oracle": {
+      "absent_rows": 8,
+      "all_used_planted_menu_ranks": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": null,
+        "10": null,
+        "11": null,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": null,
+        "22": null,
+        "24": 1,
+        "26": 1
+      },
+      "rows": [
+        {
+          "first_eight": false,
+          "letter": 1,
+          "native_menu_size": 5606956,
+          "stored_menu_size": 128,
+          "stored_rank": null,
+          "supplied": true,
+          "v4_native_rank": 233099
+        },
+        {
+          "first_eight": false,
+          "letter": 2,
+          "native_menu_size": 5606956,
+          "stored_menu_size": 128,
+          "stored_rank": null,
+          "supplied": true,
+          "v4_native_rank": 49278
+        },
+        {
+          "first_eight": false,
+          "letter": 3,
+          "native_menu_size": 5606956,
+          "stored_menu_size": 128,
+          "stored_rank": null,
+          "supplied": true,
+          "v4_native_rank": 2168373
+        },
+        {
+          "first_eight": false,
+          "letter": 9,
+          "native_menu_size": 5606956,
+          "stored_menu_size": 128,
+          "stored_rank": null,
+          "supplied": true,
+          "v4_native_rank": 4184873
+        },
+        {
+          "first_eight": false,
+          "letter": 10,
+          "native_menu_size": 5606956,
+          "stored_menu_size": 128,
+          "stored_rank": null,
+          "supplied": true,
+          "v4_native_rank": 90584
+        },
+        {
+          "first_eight": false,
+          "letter": 11,
+          "native_menu_size": 5606956,
+          "stored_menu_size": 128,
+          "stored_rank": null,
+          "supplied": true,
+          "v4_native_rank": 1665
+        },
+        {
+          "first_eight": false,
+          "letter": 21,
+          "native_menu_size": 5606956,
+          "stored_menu_size": 128,
+          "stored_rank": null,
+          "supplied": true,
+          "v4_native_rank": 818
+        },
+        {
+          "first_eight": false,
+          "letter": 22,
+          "native_menu_size": 5606956,
+          "stored_menu_size": 128,
+          "stored_rank": null,
+          "supplied": true,
+          "v4_native_rank": 165635
+        }
+      ],
+      "supplied_replay": 566,
+      "total_used_rows": 23,
+      "v4_rank_definition": "One-based frozen native score rank on the selected v4 weight bank. The actual stored menu separately includes incumbent promotions.",
+      "wrong_reset_names": 8,
+      "wrong_reset_slots": [
+        8,
+        10,
+        25,
+        31,
+        39,
+        40,
+        64,
+        81
+      ],
+      "wrong_supplied_rows": 8,
+      "wrong_used_rows": 8
+    },
+    "qualifies": false
+  },
+  "packet": {
+    "bytes": 22544,
+    "path": "generated/bracket83_1749/opened/open-en630.packet.json",
+    "sha256": "3aa906c96f60d487f3ab18292705b93a152000c932d010a882d2c58a2480293a"
+  },
+  "pre_read": {
+    "hidden_lengths": [
+      1,
+      0,
+      5,
+      2,
+      1,
+      0,
+      4,
+      10,
+      2
+    ],
+    "hidden_positions": 25,
+    "hidden_total": 397,
+    "plant_like": false
+  },
+  "proposal_cpu_seconds": 1073.990121,
+  "proposal_reused_from": null,
+  "proposal_summary": {
+    "bytes": 27521,
+    "path": "results/bracket83_1749_20261125/PROPOSALS_open-en630.json",
+    "sha256": "174cb0bebdf063a124f8e1248d774ef6658a007a095621cf5c7e367f3e149d80"
+  },
+  "read_cpu_budget": 1500,
+  "remaining_awake_seconds": 10412.603,
+  "replay": null,
+  "root": {
+    "bytes": 1380911,
+    "path": "generated/bracket83_1749/opened/open-en630.root.json",
+    "sha256": "6f06d46aa6a98dd67b08b6b4940743d5f05712751143fc56df16baa9c9368707"
+  },
+  "selected_start": 18,
+  "session": 1,
+  "status": "TIME_CAP",
+  "supplied_replay": 566,
+  "trials": {
+    "engine": {
+      "output": {
+        "bytes": 5941,
+        "path": "generated/bracket83_1749/workers/open-en630.engine.json",
+        "sha256": "8eb17b453bd6d1b5065bb8c58b2057d0804bc01f876f332abca22cee99596c79"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 780.977704,
+        "cap_cpu_seconds": 760.832764,
+        "cpu_seconds": 762.942677,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 4831838208,
+        "footprint_samples": 1273,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=4831838208 CPU=760.832764",
+        "log": {
+          "bytes": 101,
+          "path": "generated/bracket83_1749/workers/open-en630.engine.1795561315830207000.log",
+          "sha256": "b4599c405b6586f1305c1984b65491aaa7639923c7bc367986d1d94735b2eb20"
+        },
+        "peak_rss_bytes": 6662144000,
+        "peak_sampled_lifetime_footprint_bytes": 4831892856,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "repair": {
+      "output": {
+        "bytes": 10389,
+        "path": "generated/bracket83_1749/workers/open-en630.repair.json",
+        "sha256": "c7b9079783ede0ef0150af5a53557690831b6590f141f288ecc1e69badc6f581"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 369.331394,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 360.442891,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 604,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/bracket83_1749/workers/open-en630.repair.1795560558320208000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 484163584,
+        "peak_sampled_lifetime_footprint_bytes": 402981752,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "repair_v2": {
+      "output": {
+        "bytes": 14975,
+        "path": "generated/bracket83_1749/workers/open-en630.repair_v2.json",
+        "sha256": "5f437e925df6f11c153b6cf159330fce8e84b3ac5ce2ad26dd6b826c24111dcc"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 368.943715,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 360.425669,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 601,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/bracket83_1749/workers/open-en630.repair_v2.1795560946880862000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 503283712,
+        "peak_sampled_lifetime_footprint_bytes": 439321536,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "v2": {
+      "output": {
+        "bytes": 673,
+        "path": "generated/bracket83_1749/workers/open-en630.v2.json",
+        "sha256": "54843929ee286b1d63676a53b4e3e024e3a4a510f3a59eb358d1d516da1d85a0"
+      },
+      "reranked": {
+        "bytes": 3360587,
+        "path": "generated/bracket83_1749/workers/open-en630.v2.proposal.json",
+        "sha256": "e3b82a4739de0cd319ffabc33ec8ba952764b108510711457ea3c931f5869d3b"
+      },
+      "status": "IMPROVED",
+      "timing": {
+        "awake_seconds": 19.209359,
+        "cap_cpu_seconds": 60,
+        "cpu_seconds": 18.298676,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 32,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+        "log": {
+          "bytes": 100,
+          "path": "generated/bracket83_1749/workers/open-en630.v2.1795560927656463000.log",
+          "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+        },
+        "peak_rss_bytes": 169066496,
+        "peak_sampled_lifetime_footprint_bytes": 128402056,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "utc": "2026-11-24T23:14:57.415+00:00",
+  "witness": null
+}
