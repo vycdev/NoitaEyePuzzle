@@ -1,0 +1,57 @@
+{
+  "archived_fault": {
+    "bytes": 757,
+    "path": "generated/sealedhidden83_1723/solver/fi-shuffle.repair-overflow.json",
+    "sha256": "e45f290e0737763745798c4524f15063bfc6546befd8613e27c7c9705013eb09"
+  },
+  "archived_snapshot": {
+    "bytes": 538,
+    "path": "generated/sealedhidden83_1723/solver/fi-shuffle.repair-overflow-snapshot.json",
+    "sha256": "1d93af84e38689fafff85f219e5a49d5d3051dfac90797ff81d267c3621735ed"
+  },
+  "case": "fi-shuffle",
+  "charged_cpu_seconds": 11.778354,
+  "code": [
+    {
+      "bytes": 1522,
+      "path": "scripts/sh1723_resume.py",
+      "sha256": "e5c0b736bc2a61f080145d7d111e36a8bc05844040bd1b40d7abfe686bd132f5"
+    },
+    {
+      "bytes": 2328,
+      "path": "scripts/sh1723_read_compat.py",
+      "sha256": "5d5f0a6d01dd34394c2a56f28c99343ceb9aca983e2f7569c6f087b99929afb1"
+    },
+    {
+      "bytes": 7272,
+      "path": "scripts/w4r1482_paths.py",
+      "sha256": "7fd175996bf08e45eeb43e9b0e1a6dcbe4d9bb0230fe3778f54428c8146af3b6"
+    }
+  ],
+  "control": {
+    "exact_boolean_comparison": true,
+    "legacy_equivalence_widths": [
+      29,
+      43,
+      57,
+      64
+    ],
+    "scalar_equivalence_widths": [
+      29,
+      43,
+      57,
+      64,
+      65,
+      83
+    ],
+    "top_bit_included": true
+  },
+  "freeze_commit": "c600121928d53cc0fc433c191df169775194318c",
+  "phase": "repair",
+  "reason": "The exact repair failed at the first unsigned 64-bit cast of an 83-card root mask. Expand every bit into the same Boolean position array, including bits 64\u201382. The rest of the exact repair and all proposal results are unchanged.",
+  "resume_command": "python -B scripts/sh1723_resume.py run --session 2",
+  "resumed_repair_cap_cpu_seconds": 348.221646,
+  "selection_commit": "b0ccfbee7047545d8d16531b6b70d760a15413da",
+  "status": "WIDTH_ONLY_BEFORE_RETRY",
+  "utc": "2026-11-24T09:35:28.607+00:00"
+}
