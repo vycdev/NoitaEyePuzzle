@@ -30,7 +30,9 @@ def opened_rule():
 
     path = OUT / "OPENED_RULE.json"
     if path.exists():
-        return read(path), confirm_pushed(path)
+        previous = read(path)
+        checked(previous["opened_runner"])
+        return previous, confirm_pushed(path)
     stage1 = read(OUT / "STAGE1.json")
     assert stage1["status"] in {"PASS", "DID_NOT_PASS"}
     checkpoint("STAGE2_START", status="RUNNING", free_bytes=free_disk())
@@ -199,6 +201,7 @@ class Opened:
         self.states = {tag: read(self.directory / f"{tag}.progress.json") or dict(starts=[], cpu_seconds=0)
                        for tag in ORDER}
         self.active = {}
+        self.front = 0
         frozen.wait = self.wait_reader
 
     def save(self, tag):
@@ -236,7 +239,7 @@ class Opened:
                 self.collect(tag, output, index, done)
         if awake() >= self.end:
             return
-        for tag in ORDER:
+        for tag in ORDER[self.front:self.front + 2]:
             if len(self.active) >= slots:
                 break
             if tag in self.active:
@@ -274,7 +277,7 @@ class Opened:
 
         decisions = {}
         try:
-            for tag in ORDER:
+            for self.front, tag in enumerate(ORDER):
                 path = OUT / f"DECISION_{tag}.json"
                 if path.exists():
                     decisions[tag] = read(path)
@@ -286,6 +289,7 @@ class Opened:
                 if awake() >= self.end:
                     break
                 selected = state["selection"]
+                assert len(self.active) <= 1
                 result = frozen.read_case(tag, 1, self.pairs[tag], selected)
                 if result is None:
                     break

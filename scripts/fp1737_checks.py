@@ -1,11 +1,8 @@
 """Check the archived puzzle runner and publish the pre-read rule."""
 
 from datetime import datetime
-import os
 from pathlib import Path
 import signal
-import subprocess
-import sys
 
 from ft1578_runtime import GIB, ROOT, awake, environment, free_disk, pin, read, utc, write
 
