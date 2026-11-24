@@ -1,0 +1,7 @@
+# Sealed 83-card practice panel at 900 supplied letters
+
+Draw two fresh English and two fresh Finnish L1249 practice puzzles from the 1723 generator and public corpora. Use the fixed 83-card floor readers and nine-message framing. Supply 900 letters with cuts 86, 89, 103, 88, 119, 108, 103, 104 and 100. Match each language's first plant to a shuffle of the hidden ciphertext under the existing protected-cell rule. Commit packet and root hashes and evaluator answer commitments before solving. The evaluator keeps the answers inaccessible until all six decisions are sealed and pushed.
+
+Run the declared continuation revision and the sixteen frozen v3 specifications under a shared 2,242-CPU-second proposal pool per case. Select by supplied replay, archived smoothing loss, then start index. Give each case at most 1,500 CPU seconds through exact repair, one v2 pass, exact repair and ranked search. Use the existing pre-exec footprint limits, at most two single-threaded proposal workers, and one reader. A later authorized session can resume missing cases at the frozen budgets. Each plant must independently reproduce all nine messages under a legal key and recover at least 1,007 of 1,027 letters. Every residual needs an exact ciphertext-equivalence witness. At least three of four plants must qualify and both matched shuffles must stay silent.
+
+This protocol uses synthetic practice inputs with supplied plaintext. The draw and all input commitments precede solving. Grade only after pushing the six decisions.

@@ -1,0 +1,236 @@
+{
+  "code": [
+    {
+      "bytes": 4895,
+      "path": "scripts/ji1728_continue.py",
+      "sha256": "2aa27cb608fc901be418cf15a4e3449c482e5bbfab49ff35a4b9884043a27438"
+    },
+    {
+      "bytes": 6762,
+      "path": "scripts/ji1728_fresh.py",
+      "sha256": "8e34e84e2eed95e0d2bb417640e18091f5038e9fab0f8b3599b8633f130b15d7"
+    },
+    {
+      "bytes": 9126,
+      "path": "scripts/ji1728_joint.py",
+      "sha256": "5034d300e3bc61617c6262b0476088ea6ddc9c330435d9654f90a693b9c4f180"
+    },
+    {
+      "bytes": 1452,
+      "path": "scripts/ji1728_memory.c",
+      "sha256": "c970576ef3a3206b0ada93bd08fc55b353e673640651e407695c8d087329fc34"
+    },
+    {
+      "bytes": 7207,
+      "path": "scripts/ji1728_oracle.py",
+      "sha256": "5eb642b54e417ac94ec852e469f1a3386f5a2329aa9731831a0fdbeab9d53bfb"
+    },
+    {
+      "bytes": 5863,
+      "path": "scripts/ji1728_precheck.py",
+      "sha256": "524dbe28ede88398ad1cea5ea2864be2fb54685f027c1620be2215892da10d91"
+    },
+    {
+      "bytes": 7733,
+      "path": "scripts/ji1728_revision.py",
+      "sha256": "70138d0e8f8119fb4b1d74595bd7aea578a8378b27226d13c83645214bf9a2d8"
+    },
+    {
+      "bytes": 13618,
+      "path": "scripts/ji1728_run.py",
+      "sha256": "99e4ac603f176aab83b7198b10711ea400cf18f28d3ba63bb5d35d44e3b18388"
+    },
+    {
+      "bytes": 9601,
+      "path": "scripts/ji1728_transport.py",
+      "sha256": "a2ef37b26d58393cde0039832a907b1c4e4a829fbee2afeb265536f691f76b5f"
+    }
+  ],
+  "continuation": {
+    "bytes": 2516,
+    "path": "results/jointinit83_1728_20261124/REVISION.json",
+    "sha256": "27e5be941c8a124ab5b92af0a626f84684174b009ed971b6ca05a50315070d3f"
+  },
+  "draw": {
+    "matched_shuffles": [
+      "en-shuffle",
+      "fi-shuffle"
+    ],
+    "plant_tags": [
+      "en0",
+      "en1",
+      "fi0",
+      "fi1"
+    ],
+    "policy": "Fresh private seeds for each synthetic plant. Use the pinned 1723 generator and the protected hidden-cell shuffle matched to each language's first plant.",
+    "source_pins": {
+      "en": {
+        "bytes": 1058204,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      "fi": {
+        "bytes": 691477,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      }
+    }
+  },
+  "framing": {
+    "cards": 83,
+    "geometry": {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    "law": "L1249",
+    "messages": 9,
+    "readers": "floor(83*x/27)",
+    "supplied": 900,
+    "supplied_cuts": [
+      86,
+      89,
+      103,
+      88,
+      119,
+      108,
+      103,
+      104,
+      100
+    ],
+    "total": 1027
+  },
+  "generate_command": "python -B scripts/ji1728_run.py seal-inputs",
+  "inherited": {
+    "bytes": 18008,
+    "path": "results/sealedhidden83_1723_20261124/FREEZE.json",
+    "sha256": "4786b7a409400894ed58b2294c93b2441f27c2bf99514a59790997dd0f58b0ac"
+  },
+  "memory_correction": {
+    "bytes": 3631,
+    "path": "results/sealedhidden83_1723_20261124/HARD_MEMORY_CORRECTION.json",
+    "sha256": "eb0a2cc6130305f4ae3abe300dfc61224b1dead6c80893be39a7e6875d02156a"
+  },
+  "opened_960": {
+    "bytes": 17569,
+    "path": "results/jointinit83_1728_20261124/STAGE2_REVISION.json",
+    "sha256": "70f434489554908543a64cb7440d6b07d41e00f9757d7829ed29d668c06f04d2"
+  },
+  "opened_feasibility": {
+    "bytes": 15397,
+    "path": "results/jointinit83_1728_20261124/STAGE3.json",
+    "sha256": "e9ebf8cbf9f4fb87488e83295620b21f59b2b2a62f98e366d3fc72ed5df2d9e0"
+  },
+  "original": {
+    "bytes": 3212,
+    "path": "results/jointinit83_1728_20261124/DESIGN.json",
+    "sha256": "92f16c5ca21dcf16e82e59ca98c10cc139ceb714238ece3589b31ee1791a080d"
+  },
+  "proposer": {
+    "continuation_index": 18,
+    "cpu_seconds_total": 2242,
+    "extra_cpu_seconds": 125,
+    "joint_cpu_seconds_each": 95,
+    "joint_starts": [
+      {
+        "bridge": 12,
+        "bridge_steps": 6,
+        "drift": 0.45,
+        "index": 16,
+        "iterations": [
+          12,
+          16,
+          20,
+          28
+        ],
+        "noise": 0.008,
+        "prefixes": [
+          18,
+          42,
+          75,
+          null
+        ],
+        "seed": 172816
+      },
+      {
+        "bridge": 25,
+        "bridge_steps": 8,
+        "drift": 0.3,
+        "index": 17,
+        "iterations": [
+          22,
+          54
+        ],
+        "noise": 0.003,
+        "prefixes": [
+          48,
+          null
+        ],
+        "seed": 172817
+      }
+    ],
+    "legacy_caps_seconds": 420,
+    "legacy_order": [
+      13,
+      11,
+      10,
+      12,
+      15,
+      14,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "score": [
+      "supplied matches",
+      "lower archived loss",
+      "lower index"
+    ]
+  },
+  "protocol": {
+    "bytes": 1521,
+    "path": "results/jointinit83_1728_20261124/SEALED_900_PROTOCOL.md",
+    "sha256": "6a3d2e3e488e8f9fbb931456e2d303fdfc7d45f17dc3b477bc2b7ec44a1ed6a4"
+  },
+  "qualification": {
+    "correct_min": 1007,
+    "differences": "Every difference must be certified by legal exact re-encryption.",
+    "legal_replay_messages": 9,
+    "nulls": "Both matched shuffles silent under the same solver allowance.",
+    "plants_min": 3,
+    "plants_total": 4,
+    "reveal": "Push all six sealed decisions before reading evaluator answers.",
+    "scope": "Synthetic practice with 900 supplied letters.",
+    "total": 1027
+  },
+  "read_compatibility": {
+    "bytes": 1864,
+    "path": "results/sealedhidden83_1723_20261124/READ_COMPATIBILITY.json",
+    "sha256": "1536698573d8540bd1e93aeea7ea2bd83668c7f6f472da262887f59278ad3ebf"
+  },
+  "reader": {
+    "cpu_seconds_total": 1500,
+    "phase_caps_cpu_seconds": [
+      360,
+      60,
+      360,
+      1500
+    ],
+    "phase_order": [
+      "repair",
+      "v2",
+      "repair_v2",
+      "engine"
+    ],
+    "proposal_workers": 2,
+    "reading_workers": 1
+  },
+  "status": "FROZEN_BEFORE_DRAW"
+}

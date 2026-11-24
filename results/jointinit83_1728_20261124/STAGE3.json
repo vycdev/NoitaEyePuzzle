@@ -1,0 +1,614 @@
+{
+  "awake_seconds": 8480.704,
+  "outcomes": {
+    "en900": {
+      "proposal_cpu_s": 2239.059507,
+      "reading": {
+        "cpu_seconds": 22.988283,
+        "grade": {
+          "ciphertext_equivalent": true,
+          "correct": 1027,
+          "decoded": true,
+          "exact_move_entries": 2225,
+          "exact_move_rows": 23,
+          "exact_reset_names": 83,
+          "forward": true,
+          "hidden": 127,
+          "hidden_correct": 127,
+          "legal_distinct_key": true,
+          "letters": 1027,
+          "messages": 9,
+          "move_edits": [
+            [
+              9,
+              4,
+              17,
+              4
+            ],
+            [
+              9,
+              17,
+              4,
+              17
+            ],
+            [
+              9,
+              50,
+              55,
+              50
+            ],
+            [
+              9,
+              55,
+              50,
+              55
+            ],
+            [
+              16,
+              5,
+              26,
+              5
+            ],
+            [
+              16,
+              26,
+              5,
+              26
+            ],
+            [
+              16,
+              27,
+              82,
+              27
+            ],
+            [
+              16,
+              82,
+              27,
+              82
+            ],
+            [
+              23,
+              51,
+              57,
+              51
+            ],
+            [
+              23,
+              57,
+              51,
+              57
+            ],
+            [
+              23,
+              58,
+              61,
+              58
+            ],
+            [
+              23,
+              61,
+              58,
+              61
+            ],
+            [
+              25,
+              8,
+              39,
+              8
+            ],
+            [
+              25,
+              39,
+              8,
+              39
+            ],
+            [
+              25,
+              47,
+              66,
+              47
+            ],
+            [
+              25,
+              66,
+              47,
+              66
+            ]
+          ],
+          "move_entries": 2241,
+          "move_rows": 27,
+          "reset_edits": [],
+          "reset_names": 83,
+          "residuals": [],
+          "reverse": true,
+          "text_sha256": "0ece8d0c5c5ef7b3f430d135af99158f429ea75fdb20c5466db2a627bcdcc8b5",
+          "total": 1027
+        },
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true,
+          "text_sha256": "0ece8d0c5c5ef7b3f430d135af99158f429ea75fdb20c5466db2a627bcdcc8b5"
+        },
+        "status": "CERTIFIED",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 46514,
+              "path": "generated/jointinit83_1728/read-revised/en900.repair.json",
+              "sha256": "93a94dfd241f42ce5f0433ae6eb219fdf287928eeb020e963a31caebd71bbe6f"
+            },
+            "status": "LEGAL_KEY",
+            "timing": {
+              "awake_seconds": 24.06388,
+              "cap_cpu_seconds": 360,
+              "cpu_seconds": 22.988283,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 41,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+              "log": {
+                "bytes": 129,
+                "path": "generated/jointinit83_1728/read-revised/en900.repair.1795527547450866000.log",
+                "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+              },
+              "peak_rss_bytes": 650903552,
+              "peak_sampled_lifetime_footprint_bytes": 610337752,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          }
+        },
+        "witness": {
+          "bytes": 33170,
+          "path": "generated/jointinit83_1728/read-revised/en900.witness.json",
+          "sha256": "aa9f0be9185c43af237420ba68552c00e78caa47f35d861fbab8d36a02c6cc5c"
+        }
+      },
+      "selected_audit": {
+        "absent_rows": 2,
+        "hits": 876,
+        "supplied_rows": 22,
+        "used_rows": 22,
+        "wrong_names": 0,
+        "wrong_rows": 2,
+        "wrong_supplied_rows": 2
+      },
+      "selection": {
+        "hits": 876,
+        "index": 18,
+        "loss": 0.1481942552136788,
+        "proposal": {
+          "bytes": 3360473,
+          "path": "generated/jointinit83_1728/en900-v4-start18.json",
+          "sha256": "02d3a41d3a14b7a7387f11ac0dc7e652cb6c7a589173974526055b82967f6124"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/jointinit83_1728/en900-v4-start18.npz",
+          "sha256": "d3add274decdfa886630b01a107da633c7fe5b49dc1b7bdd57b360e077a3b02f"
+        },
+        "timing": {
+          "awake_seconds": 112.425382,
+          "cap_cpu_seconds": 125,
+          "cpu_seconds": 109.094044,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 185,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=125.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/jointinit83_1728/read-revised/en900-v4-start18.1795525074577759000.log",
+            "sha256": "ba17742d138e1c9e90576467e3ac377b3688997d60cfda8b4a5ca52fcb44db2a"
+          },
+          "peak_rss_bytes": 432078848,
+          "peak_sampled_lifetime_footprint_bytes": 384484144,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "trace": {
+          "polish": [
+            {
+              "best_hits": 660,
+              "changed_rows": 15,
+              "cpu_s": 88.338406,
+              "sweep": 0
+            },
+            {
+              "best_hits": 854,
+              "changed_rows": 5,
+              "cpu_s": 96.769719,
+              "sweep": 1
+            },
+            {
+              "best_hits": 876,
+              "changed_rows": 2,
+              "cpu_s": 102.907577,
+              "sweep": 2
+            },
+            {
+              "best_hits": 876,
+              "changed_rows": 0,
+              "cpu_s": 108.751473,
+              "sweep": 3
+            }
+          ],
+          "tree": [
+            {
+              "cpu_s": 22.819119,
+              "hits": 357,
+              "iterations": 24,
+              "loss": 0.9400329329580552
+            },
+            {
+              "cpu_s": 40.090774,
+              "hits": 356,
+              "iterations": 48,
+              "loss": 0.9222469948842443
+            },
+            {
+              "cpu_s": 54.276149,
+              "hits": 355,
+              "iterations": 72,
+              "loss": 0.9059577284467787
+            },
+            {
+              "cpu_s": 68.437936,
+              "hits": 358,
+              "iterations": 96,
+              "loss": 0.8952772421503277
+            }
+          ]
+        }
+      }
+    },
+    "fi900": {
+      "proposal_cpu_s": 2239.108858,
+      "reading": {
+        "cpu_seconds": 11.047116,
+        "grade": {
+          "ciphertext_equivalent": true,
+          "correct": 1027,
+          "decoded": true,
+          "exact_move_entries": 2210,
+          "exact_move_rows": 19,
+          "exact_reset_names": 83,
+          "forward": true,
+          "hidden": 127,
+          "hidden_correct": 127,
+          "legal_distinct_key": true,
+          "letters": 1027,
+          "messages": 9,
+          "move_edits": [
+            [
+              1,
+              1,
+              6,
+              1
+            ],
+            [
+              1,
+              6,
+              1,
+              6
+            ],
+            [
+              1,
+              14,
+              23,
+              14
+            ],
+            [
+              1,
+              23,
+              14,
+              23
+            ],
+            [
+              2,
+              39,
+              52,
+              39
+            ],
+            [
+              2,
+              47,
+              39,
+              47
+            ],
+            [
+              2,
+              52,
+              47,
+              52
+            ],
+            [
+              5,
+              2,
+              4,
+              2
+            ],
+            [
+              5,
+              4,
+              2,
+              4
+            ],
+            [
+              5,
+              12,
+              15,
+              12
+            ],
+            [
+              5,
+              15,
+              12,
+              15
+            ],
+            [
+              6,
+              1,
+              28,
+              1
+            ],
+            [
+              6,
+              4,
+              35,
+              4
+            ],
+            [
+              6,
+              28,
+              1,
+              28
+            ],
+            [
+              6,
+              35,
+              4,
+              35
+            ],
+            [
+              16,
+              11,
+              66,
+              11
+            ],
+            [
+              16,
+              36,
+              60,
+              36
+            ],
+            [
+              16,
+              60,
+              36,
+              60
+            ],
+            [
+              16,
+              66,
+              11,
+              66
+            ],
+            [
+              22,
+              16,
+              29,
+              16
+            ],
+            [
+              22,
+              29,
+              16,
+              29
+            ],
+            [
+              22,
+              61,
+              64,
+              61
+            ],
+            [
+              22,
+              64,
+              61,
+              64
+            ],
+            [
+              23,
+              11,
+              68,
+              11
+            ],
+            [
+              23,
+              35,
+              37,
+              35
+            ],
+            [
+              23,
+              37,
+              35,
+              37
+            ],
+            [
+              23,
+              68,
+              11,
+              68
+            ],
+            [
+              25,
+              52,
+              82,
+              52
+            ],
+            [
+              25,
+              63,
+              71,
+              63
+            ],
+            [
+              25,
+              71,
+              63,
+              71
+            ],
+            [
+              25,
+              82,
+              52,
+              82
+            ]
+          ],
+          "move_entries": 2241,
+          "move_rows": 27,
+          "reset_edits": [],
+          "reset_names": 83,
+          "residuals": [],
+          "reverse": true,
+          "text_sha256": "2ffdc03b3dd51c339cb47ecf361c1734ed380efa7119550c2973501198e163ef",
+          "total": 1027
+        },
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true,
+          "text_sha256": "2ffdc03b3dd51c339cb47ecf361c1734ed380efa7119550c2973501198e163ef"
+        },
+        "status": "CERTIFIED",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 40823,
+              "path": "generated/jointinit83_1728/read-revised/fi900.repair.json",
+              "sha256": "a07e9221d0a0e287f017e782109330780f7c79d7d58c80b5ce59e2bcefe3cbba"
+            },
+            "status": "LEGAL_KEY",
+            "timing": {
+              "awake_seconds": 11.831857,
+              "cap_cpu_seconds": 360,
+              "cpu_seconds": 11.047116,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 20,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+              "log": {
+                "bytes": 129,
+                "path": "generated/jointinit83_1728/read-revised/fi900.repair.1795527571755343000.log",
+                "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+              },
+              "peak_rss_bytes": 639385600,
+              "peak_sampled_lifetime_footprint_bytes": 598836160,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          }
+        },
+        "witness": {
+          "bytes": 33187,
+          "path": "generated/jointinit83_1728/read-revised/fi900.witness.json",
+          "sha256": "fce065d91c62ba2ea031897f714811f100bcf168f873361d52bcea02124b8317"
+        }
+      },
+      "selected_audit": {
+        "absent_rows": 0,
+        "hits": 900,
+        "supplied_rows": 18,
+        "used_rows": 18,
+        "wrong_names": 0,
+        "wrong_rows": 0,
+        "wrong_supplied_rows": 0
+      },
+      "selection": {
+        "hits": 900,
+        "index": 18,
+        "loss": 0.03743799380388787,
+        "proposal": {
+          "bytes": 3360167,
+          "path": "generated/jointinit83_1728/fi900-v4-start18.json",
+          "sha256": "caf5591d7ba3f700aa3874c5bbf35eccdf53ba039afe75ba9ce0a78047d106ce"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/jointinit83_1728/fi900-v4-start18.npz",
+          "sha256": "c3ffee3b062bc1e8b244795e6976123741cb747dcfd83998473c9769c63f4e29"
+        },
+        "timing": {
+          "awake_seconds": 82.151877,
+          "cap_cpu_seconds": 125,
+          "cpu_seconds": 79.47923,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 137,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=125.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/jointinit83_1728/read-revised/fi900-v4-start18.1795525187095132000.log",
+            "sha256": "ba17742d138e1c9e90576467e3ac377b3688997d60cfda8b4a5ca52fcb44db2a"
+          },
+          "peak_rss_bytes": 427671552,
+          "peak_sampled_lifetime_footprint_bytes": 387089200,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "trace": {
+          "polish": [
+            {
+              "best_hits": 900,
+              "changed_rows": 0,
+              "cpu_s": 79.127144,
+              "sweep": 0
+            }
+          ],
+          "tree": [
+            {
+              "cpu_s": 22.743752,
+              "hits": 900,
+              "iterations": 24,
+              "loss": 0.03743986538226348
+            },
+            {
+              "cpu_s": 39.802105,
+              "hits": 900,
+              "iterations": 48,
+              "loss": 0.03743817833182651
+            },
+            {
+              "cpu_s": 56.912568,
+              "hits": 900,
+              "iterations": 72,
+              "loss": 0.03743801187558614
+            },
+            {
+              "cpu_s": 73.504876,
+              "hits": 900,
+              "iterations": 96,
+              "loss": 0.03743799380388787
+            }
+          ]
+        }
+      }
+    }
+  },
+  "proposal_cpu_s": 4478.1683649999995,
+  "reading_cpu_s": 34.035399,
+  "remaining_awake_seconds": 5919.296,
+  "status": "TWO_READS",
+  "utc": "2026-11-24T13:39:43.739+00:00"
+}
