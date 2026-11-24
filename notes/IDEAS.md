@@ -1,3 +1,21 @@
+## Daily summary — November 24, 2026 UTC, step 1727 (session 2)
+
+We continued an eighty-three-card practice test that hid sixty-seven letters in each set of messages.
+We published all six decisions before opening the four answers.
+EN1, FI0 and FI1 yielded qualifying practice readings.
+Three of the four practice puzzles met the accuracy rule.
+The English shuffle and its source practice puzzle shared the same supplied letters, which explains the tie.
+
+## Step 1727 · SEALEDHIDDEN83C
+
+| Tier 1 ID | Test | Result |
+| --- | --- | --- |
+| 1727-SEALED960 | Complete the original six-case panel and grade the frozen readings. | The panel passed. 3/4 practice texts qualified and 2/2 shuffles stayed silent. |
+| 1727-MISS-ORACLE | Compare each miss with its planted names, move rows and stored candidates. | Diagnosed every miss (1 total) and counted all sixteen EN0 starts. |
+| 1727-SHUFFLE-AUDIT | Trace the identical English start index and supplied-hit count. | The matched shuffle shares the same supplied prefix and start. |
+
+[Report](SEALEDHIDDEN83C_20261124.md)
+
 ## Daily summary — November 24, 2026 UTC, step 1723 (session 1)
 
 The known-key control and the earlier English practice reading reproduced all nine messages exactly.
