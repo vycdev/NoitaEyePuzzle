@@ -1,0 +1,288 @@
+{
+  "awake_seconds": 2205.383,
+  "case": {
+    "awake_seconds": 468.04681662493385,
+    "bound_proved": 0,
+    "events": [
+      {
+        "arm": "prefix-cores",
+        "awake_seconds": 0.4073,
+        "seed_cores": 3
+      },
+      {
+        "arm": "shared-build",
+        "awake_seconds": 20.1562,
+        "verdict": "BUILT"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 28.5728,
+        "bound": 1,
+        "core_size": null,
+        "query_seconds": 8.396396124968305,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 43.0674,
+        "bound": 2,
+        "core_size": null,
+        "query_seconds": 14.491554792039096,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 57.5203,
+        "bound": 3,
+        "core_size": null,
+        "query_seconds": 14.449744375189766,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 88.0305,
+        "bound": 4,
+        "core_size": null,
+        "query_seconds": 30.507341833785176,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 115.1944,
+        "bound": 6,
+        "core_size": null,
+        "query_seconds": 27.159458082867786,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 116.4838,
+        "core_size": 14,
+        "pins_dropped": [],
+        "rows_freed": [],
+        "rows_widened": [
+          4,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          26
+        ],
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 119.0023,
+        "core_size": 18,
+        "pins_dropped": [],
+        "rows_freed": [],
+        "rows_widened": [
+          3,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          24,
+          26
+        ],
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 135.2113,
+        "core_size": 16,
+        "pins_dropped": [],
+        "rows_freed": [],
+        "rows_widened": [
+          3,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          17,
+          18,
+          19,
+          20,
+          24,
+          26
+        ],
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 167.8083,
+        "core_size": 17,
+        "pins_dropped": [],
+        "rows_freed": [
+          4,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          17,
+          18,
+          19,
+          20,
+          26
+        ],
+        "rows_widened": [
+          3,
+          4,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          24,
+          26
+        ],
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 180.1997,
+        "restricted_rows": 14,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "unrestricted",
+        "awake_seconds": 468.0468,
+        "verdict": "TIME_CAP"
+      }
+    ],
+    "exact_row_bound": 6,
+    "first": {
+      "bytes": 1753256,
+      "path": "generated/bracket43_1726/runs/bk1726_sealed-fi0-720.first.json",
+      "sha256": "908432cd94da9aa0292ef53ba606f5803c7102d1fcb33a68dfe89e2c825de9ce"
+    },
+    "formula": {
+      "calls": 323,
+      "candidate_keys": 0,
+      "cnf": {
+        "clauses": 3919081,
+        "literals": 11724935,
+        "variables": 486265
+      },
+      "failed_path_clause_sizes": {},
+      "failed_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "rejected_suffix_paths": 0,
+      "sat": {
+        "conflicts": 143658,
+        "decisions": 1038848,
+        "propagations": 914612066,
+        "restarts": 9363
+      }
+    },
+    "lower_bound": 1,
+    "matched_selection": {
+      "first": {
+        "bytes": 1753256,
+        "path": "generated/bracket43_1726/runs/bk1726_sealed-fi0-720.first.json",
+        "sha256": "908432cd94da9aa0292ef53ba606f5803c7102d1fcb33a68dfe89e2c825de9ce"
+      },
+      "prefix_hits": 720
+    },
+    "mode": "shuffle",
+    "raw": {
+      "bytes": 4167,
+      "path": "generated/bracket43_1726/runs/bk1726_sealed-fi0-720-shuffle.proof.json",
+      "sha256": "6c28347d46a217e76c4252949ac48aa6f7d30815b61a3d4eb7cbe7d5a30af9d6"
+    },
+    "scope": "unresolved",
+    "status": "TIME_CAP",
+    "tag": "sealed-fi0-720-shuffle",
+    "timing": {
+      "awake_seconds": 479.444582,
+      "cap_awake_seconds": 480,
+      "cpu_seconds": 463.320227,
+      "entry": "ld1719_worker.py",
+      "finished_utc": "2026-11-24T15:04:08.372+00:00",
+      "free_bytes_before": 156876800000,
+      "label": "sealed-fi0-720-shuffle.proof",
+      "launched_utc": "2026-11-24T14:56:08.926+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/bracket43_1726/tmp/sealed-fi0-720-shuffle.proof-1055081732.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 2203107328,
+      "peak_sampled_threads": 1,
+      "pid": 28168,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    }
+  },
+  "cpu_seconds": 463.32,
+  "input": {
+    "language": "fi",
+    "packet": {
+      "bytes": 21785,
+      "path": "generated/bracket43_1726/packets/ld1719_sealed-fi0-720-shuffle.packet.json",
+      "sha256": "8192114840bae0de1d37706db1aeb3618f3ef7f79ffdc403d400f2f6d849447f"
+    },
+    "root": {
+      "bytes": 509327,
+      "path": "generated/bracket43_1726/packets/ld1719_sealed-fi0-720-shuffle.root.json",
+      "sha256": "e0391d01b0071279943bc832ab04f37a4cc2c7f70afaf9e56d02a9fc1c91d650"
+    },
+    "supplied": 720
+  },
+  "input_commit": "cd5c4650cf5a83932ea9724906b2638a66368ec6",
+  "key": null,
+  "label": "fi0-shuffle",
+  "physical": null,
+  "proposal_hits": 720,
+  "remaining_awake_seconds": 12194.617,
+  "route": "shuffle",
+  "session": 3,
+  "status": "TIME_CAP",
+  "supplied_replay": 0,
+  "utc": "2026-11-24T15:04:08.391+00:00",
+  "witness": null
+}
