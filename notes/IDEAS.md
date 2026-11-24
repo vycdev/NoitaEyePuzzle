@@ -1,3 +1,44 @@
+## Daily summary — November 24, 2026 UTC, step 1713
+
+We tested sixteen different starting guesses on each of two practice puzzles with eighty-three cards.
+Readable English and Finnish practice text at 83 cards reproduced all nine messages.
+The matched shuffle produced no verified reading.
+The fresh panel stayed closed with 99.45 awake minutes remaining against its 100-minute minimum.
+The next step is to complete the fresh sealed 83-card whole-text panel under the same proposal and repair settings.
+
+## Step 1713 · WHOLETEXT83
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1713-WHOLETEXT83-OPEN | Check whether 16 starts and exact row repair reach a certified 83-card read. | Finnish 334 to 1025 (2/20 wrong rows) and English 301 to 1015 (2/25 wrong rows) after replay selection. Finnish 1,027/1,027 letters by exact row repair in 9.85 search s (1,819.7 total worker s) and English 1,027/1,027 letters by ranked search in 88.55 search s (98.9 total worker s). Finnish shuffle, time limit, no key in 900.7 s. The fresh panel stayed closed with 99.45 awake minutes remaining against its 100-minute minimum. |
+
+[Report](WHOLETEXT83_20261124.md)
+
+<!-- FOLDED1713 notes/pending/step1711_IDEAS_ROWS.md 07ddac08178d70a1e95d38f517aa9dd97d153249bcdf629071dcc17578842617 -->
+# Step 1711 Tier 1 rows
+
+The fresh 750-letter panel returned 4/4 qualifying practice texts and 2/4 exhausted shuffles, so the panel did not pass. The proposal rescued 3/3 earlier EN0 cases and kept 4/4 opened regressions.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1711-PROPOSAL | Use the best supplied replay from the frozen 16 starts. | 3/3 EN0 rescues, 4/4 opened regressions |
+| 1711-SEALED | Use the frozen arm on the fresh 750-letter panel and matched shuffles. | DID_NOT_PASS, 4/4 reads, 2/4 exhausted |
+| 1711-720 | Try two opened draws with 720 supplied letters. | SKIPPED_30_MINUTE_RULE |
+
+[Report](MULTIPIN750_37_20261124.md)
+
+<!-- FOLDED1713 notes/pending/step1712_IDEAS_ROWS.md 6008d893577fcf936512b3db1890b284eef1b12bdba759ca2872c4ab0370f456 -->
+# Step 1712 · Tier 1 handoff
+
+The 43-card replay matched the earlier text, and the 57-card development run qualified on one of two practice decks. The four fresh plants and their matched shuffles were sealed for a later run.
+
+| Idea | Result | Evidence |
+| --- | --- | --- |
+| 57-card L1249 with 960 supplied letters | Readable synthetic text, 1/2 qualified | [Opened development](../results/hidden57_1712_20261124/STAGE1.json) |
+| Matched 57-card practice panel | Eight packets sealed, time limit deferred solving | [Report](HIDDEN57_20261124.md) |
+
+NEXT: Run the retained sealed 57-card panel under its published settings with enough awake time.
+
 ## Daily summary — November 23, 2026 UTC, step 1709
 
 Sixteen starting guesses improved how well the archived English and Finnish practice keys matched the encrypted messages.
