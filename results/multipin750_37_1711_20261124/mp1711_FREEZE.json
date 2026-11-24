@@ -1,0 +1,589 @@
+{
+  "arm": "P8F+J+M",
+  "cards": 37,
+  "cuts": [
+    72,
+    74,
+    85,
+    74,
+    99,
+    90,
+    86,
+    87,
+    83
+  ],
+  "dependencies": [
+    {
+      "bytes": 13118,
+      "path": "scripts/mp1711_close.py",
+      "sha256": "d7ff2c1615385d59dc5222022b32005c7f7699a8db28b8f411757b8db7ddb42d"
+    },
+    {
+      "bytes": 7321,
+      "path": "scripts/mp1711_develop.py",
+      "sha256": "68d82a4f4b847fa0e9727c9bd263b2b8ab11a2e1ef873707961232c8b0950a1a"
+    },
+    {
+      "bytes": 6116,
+      "path": "scripts/mp1711_endings.py",
+      "sha256": "ce590ec6fd712c750ebcf8a49cff209fde609587e4cd21061795a3c28d6e9a9b"
+    },
+    {
+      "bytes": 2993,
+      "path": "scripts/mp1711_packets.py",
+      "sha256": "82dc0f6ecfce1e429a18de24d5aba3f498ed8bf4f669a04273b2a7aedff5f6d4"
+    },
+    {
+      "bytes": 15152,
+      "path": "scripts/mp1711_panel.py",
+      "sha256": "bb0dd2e599b24287237e474c0cde9fd2729c4718f848624208c88daef10f5b14"
+    },
+    {
+      "bytes": 6168,
+      "path": "scripts/mp1711_preflight.py",
+      "sha256": "0bd4fdd022a221e0291f04504f736013a62d8e995c9ba409b2eac1eba5603cf4"
+    },
+    {
+      "bytes": 6579,
+      "path": "scripts/mp1711_proposal.py",
+      "sha256": "69861aeaa19e0101d37d45d219d0b5348cb615f654939e6db8fefbccba850e48"
+    },
+    {
+      "bytes": 3900,
+      "path": "scripts/mp1711_runtime.py",
+      "sha256": "b16aa133a7d893909f90390f461b89ae506f418ab59e01c5327a97d106d581d0"
+    },
+    {
+      "bytes": 4877,
+      "path": "scripts/mp1711_search.py",
+      "sha256": "81f5fa3b2709acfcd05f775a47bc70a9ffac2656d28b71974b81559080c4b3af"
+    },
+    {
+      "bytes": 1438,
+      "path": "scripts/mp1711_sinkhorn.cpp",
+      "sha256": "01f9cca67f7ea61e205e9d581e42a6597fc66126f073d4ab778138cd120f1b5f"
+    },
+    {
+      "bytes": 5101,
+      "path": "scripts/mp1711_sources.py",
+      "sha256": "3b12050ec35edd65fad2e3e6350ae4ac4d19eb0402c99ec046815790bb0f458f"
+    },
+    {
+      "bytes": 6091,
+      "path": "scripts/mp1711_stock.py",
+      "sha256": "1f1ec3d69791b05c72a3a3e4e1e4b94ec5cbd33f463032f1803168913a4818ab"
+    },
+    {
+      "bytes": 5952,
+      "path": "scripts/mp1711_stock_ending.py",
+      "sha256": "2665bab4699970dae2a513be6d303641e8193a3508b91221dc2d32728cabfe38"
+    },
+    {
+      "bytes": 3140,
+      "path": "scripts/mp1711_worker.py",
+      "sha256": "ad9e25f5afa10f6846d32b0adc5e6b334695df4c2d6d6fab42cde365453b3a86"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 244220,
+      "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+      "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+    },
+    {
+      "bytes": 8840,
+      "path": "results/split43_1665_20261123/FREEZE.json",
+      "sha256": "99cbc52eb3e4b6369dd7da2c0c5467bbfe502cd9da02826dade06d10f052590a"
+    },
+    {
+      "bytes": 139568,
+      "path": "generated/multipin750_37_1711/assets/joint_endings",
+      "sha256": "f13abeac7015f91557c510418fb45a2577345e51e786ea92013b676e49bc839e"
+    },
+    {
+      "bytes": 114791256,
+      "path": "generated/multipin750_37_1711/assets/joint-en.bin",
+      "sha256": "480753fbcf739fbc14b97b31ebc7de21f3a5980c5b2fdce3a1bc34a59f626acc"
+    },
+    {
+      "bytes": 114791256,
+      "path": "generated/multipin750_37_1711/assets/joint-fi.bin",
+      "sha256": "5d9117dbde61d2035fafda11df5bfc7f49b8b3a4dfb1759f5d4cd54ff93d8f9e"
+    },
+    {
+      "bytes": 216412,
+      "path": "results/poolselect_1648_20261123/model_en.ngram.gz",
+      "sha256": "e4319f26ebd023a51b1c77abbbb5fff6f5ae5eef599a566544ba52d46c6a8598"
+    },
+    {
+      "bytes": 154770,
+      "path": "results/poolselect_1648_20261123/model_fi.ngram.gz",
+      "sha256": "0f7a1fe5a942459614510e5783b9210b8063adf61f4cc12270a3518fb8f8acde"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/multipin750_37_1711/assets/S_en.bin",
+      "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+    },
+    {
+      "bytes": 119206296,
+      "path": "generated/multipin750_37_1711/assets/S_fi.bin",
+      "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+    },
+    {
+      "bytes": 34240,
+      "path": "generated/multipin750_37_1711/assets/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    {
+      "bytes": 41112,
+      "path": "generated/multipin750_37_1711/assets/endings",
+      "sha256": "097409a712f3d321d29c4a2b24cf9b97997c2f0b6c551e1e1f502ac1fd843bd8"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/multipin750_37_1711/assets/lm_en.bin",
+      "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+    },
+    {
+      "bytes": 4415040,
+      "path": "generated/multipin750_37_1711/assets/lm_fi.bin",
+      "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+    },
+    {
+      "bytes": 73,
+      "path": "generated/multipin750_37_1711/assets/mp1711_normalization.json",
+      "sha256": "0d35730b64754afb2cfb83ea5e1a7e8ebd374aa7c1097036084fa3b09adef046"
+    },
+    {
+      "bytes": 33480,
+      "path": "generated/multipin750_37_1711/assets/mp1711_sinkhorn.dylib",
+      "sha256": "907e1893697e1a4badb1a90619920264198a2c6b6c10696de9ceaef34f0e0894"
+    },
+    {
+      "bytes": 97296,
+      "path": "generated/multipin750_37_1711/assets/native_round",
+      "sha256": "8efa37990d3b51f54127e710ae732188da025246735b26a1b840c25f41700ea6"
+    },
+    {
+      "bytes": 35672,
+      "path": "generated/multipin750_37_1711/assets/rank.dylib",
+      "sha256": "40e5c7ca4e299fdb9440c93977c9f5cc80d07671a1cb40e36173479f026da363"
+    },
+    {
+      "bytes": 411608,
+      "path": "generated/multipin750_37_1711/assets/root_export",
+      "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+    }
+  ],
+  "development": [
+    {
+      "bytes": 414,
+      "path": "results/multipin750_37_1711_20261124/START.json",
+      "sha256": "97946dff5cd1faf3a8f7be69f1ba08c04e810b1a86ebacb3be41994e84590724"
+    },
+    {
+      "bytes": 23161,
+      "path": "results/multipin750_37_1711_20261124/mp1711_43check.json",
+      "sha256": "c3ffff81d3076dd0e21ef4643272469eb741b3af7605db431fa4e77ae9cc8173"
+    },
+    {
+      "bytes": 2316,
+      "path": "results/multipin750_37_1711_20261124/mp1711_old_case.json",
+      "sha256": "d33347e501ed65ff5c77023ed9035cee661e6db8d015ca23ae19cad495833a46"
+    },
+    {
+      "bytes": 24980,
+      "path": "results/multipin750_37_1711_20261124/mp1711_preflight_resume.json",
+      "sha256": "90b04d89a25c93e3f677e1bbc598c35987c32a342ebcd6baecb875dd3f4b4290"
+    },
+    {
+      "bytes": 57003,
+      "path": "results/multipin750_37_1711_20261124/mp1711_stage0.json",
+      "sha256": "bf3cd81fac492ddfa44af78dcf47d089914c014038c45adc2bb94db65a3b85de"
+    },
+    {
+      "bytes": 204,
+      "path": "results/multipin750_37_1711_20261124/mp1711_stage0_START.json",
+      "sha256": "8a4f6bb0bae00ae0a4739fb4e65d608cb3555871d64079d1265ceee52aa8af65"
+    },
+    {
+      "bytes": 9974,
+      "path": "results/multipin750_37_1711_20261124/mp1711_stage0_prepared.json",
+      "sha256": "afd5426abda58860a41d52c80b04c898cab281ecebcda7cf5ee4a02d055c897a"
+    },
+    {
+      "bytes": 56969,
+      "path": "results/multipin750_37_1711_20261124/mp1711_stage0_progress.json",
+      "sha256": "44b1c6a5fc7c0651f3d76f082fdf0343f8e848deb0e0b0d104e8e61ef17ca8b1"
+    },
+    {
+      "bytes": 264740,
+      "path": "results/multipin750_37_1711_20261124/mp1711_stage1.json",
+      "sha256": "db50401e7ca57c00ec9c4e48206b4ab099e473350f0157c4b9ffd82e0e99805b"
+    },
+    {
+      "bytes": 206,
+      "path": "results/multipin750_37_1711_20261124/mp1711_stage1_START.json",
+      "sha256": "1e3943b2928e35d748aaf68cabfd99c1fddf9b65b463b16a2534f5c19d8b58ff"
+    },
+    {
+      "bytes": 262689,
+      "path": "results/multipin750_37_1711_20261124/mp1711_stage1_progress.json",
+      "sha256": "9dc97e00f042ef439af6999730046f4ab73fa3bcf39f8faa4cdfa3fdc4c0672b"
+    },
+    {
+      "bytes": 206,
+      "path": "results/multipin750_37_1711_20261124/mp1711_stage2_START.json",
+      "sha256": "f01a23a546792067fa5616e81e59766ff4a3e22957487d013bb7bcc66d0a8dac"
+    }
+  ],
+  "draw": {
+    "commit_decisions_before_grading": true,
+    "commit_inputs_before_search": true,
+    "generation": "Step 1691 public prose and fixed S3 geometry, step 1707 mask and matched shuffle.",
+    "independent_private_seed_per_case": true,
+    "independent_public_shuffle_seed": true,
+    "languages": [
+      "en0",
+      "en1",
+      "fi0",
+      "fi1"
+    ],
+    "source_metadata_policy": "Compare public IDs, titles and body hashes with the step 1707 source ledger plus 1696, 1698, 1703, 1705, 1707 and 1709 receipts."
+  },
+  "endings": {
+    "cap": 300,
+    "fallback": "Keep the frozen arm's first legal key at index zero. At its fixed reset, enumerate all legal single-row replacements within the arm, in ascending row and native menu order, holding the other rows fixed. Retain the first index per distinct full reading. Prefer the highest step 1693 five-gram mean over hidden windows touching a variable letter. Break ties by lowest key index. Independently replay the selected key on all nine bodies. This finite closure can miss joint row or reset alternatives. Treat capped enumeration separately and preserve the original legal key.",
+    "fallback_scan_and_score_caps_each": 35,
+    "method": "witness",
+    "rule": "Fix the first replay's reset and the arm's pins. Exhaust its legal single-row neighborhood and carry forward the best newly seen overall and per-body reading from each changed row. In each subsequent round expand up to eight anchors. Take four by overall score, then up to four distinct per-body leaders by gain over the original body, and fill remaining places by overall score. Count the union of legal keys in five rounds of neighborhoods and score every distinct reading by the 1693 five-gram sum over all hidden endpoints within each body. Resolve ties by first legal key index, with the original replay at zero and then anchor, row and native menu order. At 300 seconds, 16 million legal keys or 8 million distinct readings use the stock 1703 ending rule. The class includes only keys in the expanded neighborhoods."
+  },
+  "gate": {
+    "equivalence": "Each residual lies in an alternative full reading certified by legal keys re-encrypting all nine messages to the same ciphertext.",
+    "legal_keys_replay_forward_decode_reverse_all_nine": true,
+    "min_correct": 1007,
+    "min_plants": 3,
+    "owner_gate_credit": 0,
+    "plants": 4,
+    "shuffle_exhaustion": "Every shuffle must exhaust all frozen restricted route arms keyless or prove the base root inconsistent. A cap or incomplete arm fails.",
+    "shuffles": 4,
+    "synthetic_only": true,
+    "total": 1027
+  },
+  "inherited": [
+    {
+      "file": {
+        "bytes": 30025,
+        "path": "results/jointend780_37_1707_20261123/FREEZE.json",
+        "sha256": "7b88ae026012a772e349673f7f243acc301a82ca2315749c72ede6e997fd064f"
+      },
+      "last_changed_commit": "543f52e983f5429cadc140113eb4f0cb22ff8ffb"
+    },
+    {
+      "file": {
+        "bytes": 25368,
+        "path": "results/multistart43_1705_20261123/FREEZE.json",
+        "sha256": "c4edaf7da490d70c9b89473c9b269ebf4811fc4aa07ca106226bd91df8b912f2"
+      },
+      "last_changed_commit": "b26332929b9baba5dcf503fc5304a00ef4f888d0"
+    }
+  ],
+  "law": "L1249",
+  "multi_start": {
+    "adaptation": "Use winning soft move tables for native margins and replacements. Use selected top moves and reset names for all SAT phases.",
+    "cap_awake": 600,
+    "complete_candidates_only": true,
+    "per_start_awake": 210,
+    "schedule": {
+      "bytes": 25368,
+      "path": "results/multistart43_1705_20261123/FREEZE.json",
+      "sha256": "c4edaf7da490d70c9b89473c9b269ebf4811fc4aa07ca106226bd91df8b912f2"
+    },
+    "selection": "Maximize first-choice supplied-position matches, then minimize archived joint loss, then prefer the earlier schedule index. For new starts, keep the better of Hungarian-rounded soft names and maximum supplied agreement with the same top move rows.",
+    "share_identical_prefix_and_root": true,
+    "starts": [
+      {
+        "method": "archive",
+        "root": false,
+        "seed": 1283
+      },
+      {
+        "archived_boot": 0,
+        "bridge": 0,
+        "early_weight": 3.5,
+        "horizon": 4,
+        "iterations": 160,
+        "jitter": 0.22,
+        "method": "early",
+        "root": true,
+        "seed": 17050001
+      },
+      {
+        "archived_boot": 0,
+        "bridge": 0,
+        "early_weight": 4.5,
+        "horizon": 8,
+        "iterations": 160,
+        "jitter": 0.12,
+        "method": "early",
+        "root": false,
+        "seed": 17050002
+      },
+      {
+        "archived_boot": 0,
+        "bridge": 0,
+        "early_weight": 4,
+        "horizon": 18,
+        "iterations": 160,
+        "jitter": 0.32,
+        "method": "early",
+        "root": true,
+        "seed": 17050003
+      },
+      {
+        "archived_boot": 0,
+        "bridge": 0,
+        "early_weight": 5,
+        "horizon": 35,
+        "iterations": 160,
+        "jitter": 0.45,
+        "method": "early",
+        "root": false,
+        "seed": 17050004
+      },
+      {
+        "archived_boot": 0.5,
+        "bridge": 0,
+        "early_weight": 0,
+        "horizon": 12,
+        "iterations": 160,
+        "jitter": 0.3,
+        "method": "early",
+        "root": true,
+        "seed": 17050005
+      },
+      {
+        "archived_boot": 1.5,
+        "bridge": 0,
+        "early_weight": 0,
+        "horizon": 12,
+        "iterations": 160,
+        "jitter": 0.45,
+        "method": "early",
+        "root": false,
+        "seed": 17050006
+      },
+      {
+        "avoidance": 0.03,
+        "bridge": 12,
+        "bridge_prior": 0.5,
+        "bridge_steps": 20,
+        "early_weight": 1.0,
+        "horizon": 10,
+        "iterations": 160,
+        "jitter": 0.15,
+        "method": "bridge",
+        "reset_weight": 1.2,
+        "root": true,
+        "seed": 17050007,
+        "sparse_weight": 0
+      },
+      {
+        "avoidance": 0.05,
+        "bridge": 20,
+        "bridge_prior": 0.4,
+        "bridge_steps": 24,
+        "early_weight": 1.8,
+        "horizon": 10,
+        "iterations": 160,
+        "jitter": 0.15,
+        "method": "bridge",
+        "reset_weight": 1.0,
+        "root": true,
+        "seed": 17050008,
+        "sparse_weight": 0
+      },
+      {
+        "avoidance": 0.1,
+        "bridge": 30,
+        "bridge_prior": 0.8,
+        "bridge_steps": 24,
+        "early_weight": 1.5,
+        "horizon": 10,
+        "iterations": 160,
+        "jitter": 0.15,
+        "method": "bridge",
+        "reset_weight": 0.75,
+        "root": false,
+        "seed": 17050009,
+        "sparse_weight": 0
+      },
+      {
+        "avoidance": 0.01,
+        "bridge": 43,
+        "bridge_prior": 0.35,
+        "bridge_steps": 28,
+        "early_weight": 0.9,
+        "horizon": 10,
+        "iterations": 160,
+        "jitter": 0.15,
+        "method": "bridge",
+        "reset_weight": 0.85,
+        "root": true,
+        "seed": 17050010,
+        "sparse_weight": 0
+      },
+      {
+        "avoidance": 0.12,
+        "bridge": 18,
+        "bridge_prior": 1.4,
+        "bridge_steps": 24,
+        "early_weight": 0.6,
+        "horizon": 10,
+        "iterations": 160,
+        "jitter": 0.15,
+        "method": "bridge",
+        "reset_weight": 1.3,
+        "root": true,
+        "seed": 17050011,
+        "sparse_weight": 0.55
+      },
+      {
+        "avoidance": 0.04,
+        "bridge": 32,
+        "bridge_prior": 0.4,
+        "bridge_steps": 26,
+        "early_weight": 1.0,
+        "horizon": 10,
+        "iterations": 160,
+        "jitter": 0.15,
+        "method": "bridge",
+        "reset_weight": 1.0,
+        "root": false,
+        "seed": 17050012,
+        "sparse_weight": 0.75
+      },
+      {
+        "avoidance": 0.06,
+        "bridge": 48,
+        "bridge_prior": 0.75,
+        "bridge_steps": 26,
+        "early_weight": 1.8,
+        "horizon": 10,
+        "iterations": 160,
+        "jitter": 0.15,
+        "method": "bridge",
+        "reset_weight": 0.55,
+        "root": true,
+        "seed": 17050013,
+        "sparse_weight": 0.55
+      },
+      {
+        "avoidance": 0.02,
+        "bridge": 22,
+        "bridge_prior": 0.2,
+        "bridge_steps": 32,
+        "early_weight": 0.3,
+        "horizon": 10,
+        "iterations": 160,
+        "jitter": 0.15,
+        "method": "bridge",
+        "reset_weight": 1.2,
+        "root": true,
+        "seed": 17050014,
+        "sparse_weight": 0.85
+      },
+      {
+        "avoidance": 0.06,
+        "bridge": 36,
+        "bridge_prior": 0.6,
+        "bridge_steps": 30,
+        "early_weight": 3.0,
+        "horizon": 10,
+        "iterations": 160,
+        "jitter": 0.15,
+        "method": "bridge",
+        "reset_weight": 0.45,
+        "root": false,
+        "seed": 17050015,
+        "sparse_weight": 0.35
+      }
+    ],
+    "stock_cap_awake": 600,
+    "stock_comparison": "Choose stock only when the winning replay count is strictly lower. Perfect multi-start replay saves the stock computation. A missing multi-start score is incomplete."
+  },
+  "readers": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    23,
+    24,
+    26,
+    27,
+    28,
+    30,
+    31,
+    32,
+    34,
+    35
+  ],
+  "route": {
+    "cap_double_drop": 300,
+    "cap_p8": 900,
+    "cap_replacement": 150,
+    "cap_single_drop": 200,
+    "count_single_drop": 4,
+    "first_legal_key": true,
+    "margin_order": "Ascending native first minus second, then row",
+    "order": "P8, eight one-pin second choices, four one-pin drops, two weakest dropped"
+  },
+  "scheduling": {
+    "floor_disk_before_child": 6442450944,
+    "memory_per_child": 5368709120,
+    "minimum_to_search_sealed": 5400,
+    "order": "four plants EN0, EN1, FI0, FI1, then corresponding matched shuffles",
+    "total_awake": 12600,
+    "workers": 1
+  },
+  "stage4": {
+    "cuts": [
+      69,
+      72,
+      82,
+      71,
+      95,
+      86,
+      83,
+      83,
+      79
+    ],
+    "labels": [
+      "en0",
+      "fi0"
+    ],
+    "sources": "same works, independent draws",
+    "stage_entry_minimum_awake": 1800,
+    "supplied": 720
+  },
+  "status": "FROZEN_BEFORE_FRESH_DRAW",
+  "supplied": 750,
+  "total": 1027
+}

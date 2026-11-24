@@ -1,0 +1,670 @@
+{
+  "actual": [
+    153,
+    221,
+    196,
+    232,
+    200,
+    231,
+    203,
+    924,
+    924,
+    924,
+    960,
+    960,
+    960,
+    960,
+    960,
+    960
+  ],
+  "assets": {
+    "compiled": {
+      "bytes": 33480,
+      "path": "generated/multipin750_37_1711/assets/mp1711_sinkhorn.dylib",
+      "sha256": "907e1893697e1a4badb1a90619920264198a2c6b6c10696de9ceaef34f0e0894"
+    },
+    "normalization": {
+      "bitwise_comparisons": 2304,
+      "seed": 1711001,
+      "status": "PASS"
+    },
+    "rank": {
+      "bytes": 35672,
+      "path": "generated/multipin750_37_1711/assets/rank.dylib",
+      "sha256": "40e5c7ca4e299fdb9440c93977c9f5cc80d07671a1cb40e36173479f026da363"
+    },
+    "timing": [
+      {
+        "awake_seconds": 2.596779,
+        "cap_awake_seconds": 60,
+        "cpu_seconds": 2.103748,
+        "finished_utc": "2026-11-23T22:45:05.399+00:00",
+        "free_bytes_before": 160563200000,
+        "label": "mp1711_sinkhorn-build",
+        "launched_utc": "2026-11-23T22:45:02.802+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/multipin750_37_1711/tmp/mp1711_sinkhorn-build-996815865.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 82788352,
+        "peak_sampled_threads": 1,
+        "pid": 92901,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      },
+      {
+        "awake_seconds": 10.555956,
+        "cap_awake_seconds": 60,
+        "cpu_seconds": 9.729453000000001,
+        "finished_utc": "2026-11-23T22:45:15.958+00:00",
+        "free_bytes_before": 160563200000,
+        "label": "mp1711_normalization",
+        "launched_utc": "2026-11-23T22:45:05.402+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/multipin750_37_1711/tmp/mp1711_normalization-996818464.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 153829376,
+        "peak_sampled_threads": 1,
+        "pid": 92905,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    ]
+  },
+  "awake_seconds": 1964.315,
+  "expected": [
+    153,
+    221,
+    196,
+    232,
+    200,
+    231,
+    203,
+    924,
+    924,
+    924,
+    960,
+    960,
+    960,
+    960,
+    960,
+    960
+  ],
+  "latest": {
+    "awake_seconds": 762.8234475000063,
+    "budget": 1600,
+    "n_complete": 16,
+    "scores": [
+      {
+        "candidate": {
+          "bytes": 1750707,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start00.json",
+          "sha256": "762524dc5e4323c21de9c09c95a80a591e836e7c07c38d225d8117268e4e1900"
+        },
+        "hits": 153,
+        "index": 0,
+        "iterations": 379,
+        "loss": 1.4099209603520337,
+        "method": "archive",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 129.851625,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 120.54799799999999,
+          "finished_utc": "2026-11-23T22:47:26.349+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start00",
+          "launched_utc": "2026-11-23T22:45:16.497+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start00-996829559.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 161759232,
+          "peak_sampled_threads": 1,
+          "pid": 92907,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751210,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start01.json",
+          "sha256": "eef6bbf249ab7edde419bae9aa8aa8929512c5c4e95987f0b06ef8d030866158"
+        },
+        "hits": 221,
+        "index": 1,
+        "iterations": 160,
+        "loss": 1.2496669645706502,
+        "method": "early",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 40.891574,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 38.124079,
+          "finished_utc": "2026-11-23T22:48:07.285+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start01",
+          "launched_utc": "2026-11-23T22:47:26.393+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start01-996959455.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 161923072,
+          "peak_sampled_threads": 1,
+          "pid": 92958,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751209,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start02.json",
+          "sha256": "9c221558d20ed127195a4cca9aa901b3a97cd0cbbd6b34c9923ae2a41b4a2ad4"
+        },
+        "hits": 196,
+        "index": 2,
+        "iterations": 160,
+        "loss": 1.4379824325267423,
+        "method": "early",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 44.327467,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 39.600499000000006,
+          "finished_utc": "2026-11-23T22:48:51.652+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start02",
+          "launched_utc": "2026-11-23T22:48:07.324+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start02-997000386.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 161562624,
+          "peak_sampled_threads": 1,
+          "pid": 92975,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751210,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start03.json",
+          "sha256": "9368e37da9770052e1dd465b065369475271087a59563c5bcf3aa097104712ec"
+        },
+        "hits": 232,
+        "index": 3,
+        "iterations": 160,
+        "loss": 1.2293173801867583,
+        "method": "early",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 40.964821,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 38.22811,
+          "finished_utc": "2026-11-23T22:49:32.665+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start03",
+          "launched_utc": "2026-11-23T22:48:51.700+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start03-997044761.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 161759232,
+          "peak_sampled_threads": 1,
+          "pid": 92985,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751210,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start04.json",
+          "sha256": "4f7456b9da0f2eb9621590ff74f23199970a4a87df6ef8b2acb99cbd468f7c42"
+        },
+        "hits": 200,
+        "index": 4,
+        "iterations": 160,
+        "loss": 1.4040175815021134,
+        "method": "early",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 41.701141,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 38.758492,
+          "finished_utc": "2026-11-23T22:50:14.411+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start04",
+          "launched_utc": "2026-11-23T22:49:32.710+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start04-997085771.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 161431552,
+          "peak_sampled_threads": 1,
+          "pid": 93000,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751210,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start05.json",
+          "sha256": "be46c4fb6bf309edbddd138b6075eda5098a265fb759006154acaa59e9eda7fc"
+        },
+        "hits": 231,
+        "index": 5,
+        "iterations": 160,
+        "loss": 1.2391666290552648,
+        "method": "early",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 41.356424,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 38.374173000000006,
+          "finished_utc": "2026-11-23T22:50:55.816+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start05",
+          "launched_utc": "2026-11-23T22:50:14.460+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start05-997127521.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 161775616,
+          "peak_sampled_threads": 1,
+          "pid": 93008,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751209,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start06.json",
+          "sha256": "156ee3753b0e76a4c266874320f85adaef626174cec37472043f77a8170b6c26"
+        },
+        "hits": 203,
+        "index": 6,
+        "iterations": 160,
+        "loss": 1.3808926328085995,
+        "method": "early",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 41.478657,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 38.78412,
+          "finished_utc": "2026-11-23T22:51:37.339+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start06",
+          "launched_utc": "2026-11-23T22:50:55.860+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start06-997168921.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 161480704,
+          "peak_sampled_threads": 1,
+          "pid": 93015,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751225,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start07.json",
+          "sha256": "a792abd378d62d8bc11f1f8c18cc0a69a2a1ff6f7a73e1863186f6a335117c0d"
+        },
+        "hits": 924,
+        "index": 7,
+        "iterations": 160,
+        "loss": 0.00617152336161222,
+        "method": "bridge",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 41.625264,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 38.996534,
+          "finished_utc": "2026-11-23T22:52:19.013+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start07",
+          "launched_utc": "2026-11-23T22:51:37.388+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start07-997210448.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 161923072,
+          "peak_sampled_threads": 1,
+          "pid": 93029,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751227,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start08.json",
+          "sha256": "dce16c7ae83fe045305e24f04aca23d0cc2666594171305944bf07fd158ce548"
+        },
+        "hits": 924,
+        "index": 8,
+        "iterations": 160,
+        "loss": 0.006171523361612214,
+        "method": "bridge",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 42.035179,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 39.573280999999994,
+          "finished_utc": "2026-11-23T22:53:01.094+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start08",
+          "launched_utc": "2026-11-23T22:52:19.059+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start08-997252119.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 164429824,
+          "peak_sampled_threads": 1,
+          "pid": 93040,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751226,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start09.json",
+          "sha256": "2021a37e7c99069baadd3144959c12b6936995614e7bc5487ebb062a1284e6b5"
+        },
+        "hits": 924,
+        "index": 9,
+        "iterations": 160,
+        "loss": 0.006184067365918325,
+        "method": "bridge",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 42.470187,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 39.87146,
+          "finished_utc": "2026-11-23T22:53:43.614+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start09",
+          "launched_utc": "2026-11-23T22:53:01.144+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start09-997294204.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 164102144,
+          "peak_sampled_threads": 1,
+          "pid": 93053,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751228,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start10.json",
+          "sha256": "006ad4fdddc958199c5a4e12df231d76c3c6012d5eeeff1abddfc76c651cec59"
+        },
+        "hits": 960,
+        "index": 10,
+        "iterations": 160,
+        "loss": 0.0065712930185966995,
+        "method": "bridge",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 42.912873,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 40.020023,
+          "finished_utc": "2026-11-23T22:54:26.573+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start10",
+          "launched_utc": "2026-11-23T22:53:43.660+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start10-997336720.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 170049536,
+          "peak_sampled_threads": 1,
+          "pid": 93083,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751225,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start11.json",
+          "sha256": "5a609790d4afb6b3ba3cacd1724a4c3218c6432e133ecc9c700017424c449f73"
+        },
+        "hits": 960,
+        "index": 11,
+        "iterations": 160,
+        "loss": 0.006571293018596532,
+        "method": "bridge",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 42.65001,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 39.402874,
+          "finished_utc": "2026-11-23T22:55:09.272+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start11",
+          "launched_utc": "2026-11-23T22:54:26.621+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start11-997379681.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 160940032,
+          "peak_sampled_threads": 1,
+          "pid": 93109,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751227,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start12.json",
+          "sha256": "95cffcc33f1b0c1a3c80d02c8e2d32fbafe990927ed4aaf052f3149d9ba9f6dd"
+        },
+        "hits": 960,
+        "index": 12,
+        "iterations": 160,
+        "loss": 0.0065839983331459065,
+        "method": "bridge",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 42.629021,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 39.708063,
+          "finished_utc": "2026-11-23T22:55:51.947+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start12",
+          "launched_utc": "2026-11-23T22:55:09.318+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start12-997422377.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 164626432,
+          "peak_sampled_threads": 1,
+          "pid": 93123,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751226,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start13.json",
+          "sha256": "3af6dc71e0764d857b14347ae150d07e66dfc28c157c0e7b7f8434a626bed64e"
+        },
+        "hits": 960,
+        "index": 13,
+        "iterations": 160,
+        "loss": 0.003179487402985513,
+        "method": "bridge",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 43.013829,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 40.244296999999996,
+          "finished_utc": "2026-11-23T22:56:35.007+00:00",
+          "free_bytes_before": 160563200000,
+          "label": "mp1711_start13",
+          "launched_utc": "2026-11-23T22:55:51.993+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start13-997465053.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 169951232,
+          "peak_sampled_threads": 1,
+          "pid": 93130,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751226,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start14.json",
+          "sha256": "e26579e4f1bfff33a44d00d8321d9fa76ea843becc510df349808bde4918b14d"
+        },
+        "hits": 960,
+        "index": 14,
+        "iterations": 160,
+        "loss": 0.006571293018596331,
+        "method": "bridge",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 41.529586,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 38.849886999999995,
+          "finished_utc": "2026-11-23T22:57:16.586+00:00",
+          "free_bytes_before": 160153600000,
+          "label": "mp1711_start14",
+          "launched_utc": "2026-11-23T22:56:35.057+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start14-997508116.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 163823616,
+          "peak_sampled_threads": 1,
+          "pid": 93145,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      {
+        "candidate": {
+          "bytes": 1751226,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start15.json",
+          "sha256": "7eff05eb72a17b79a9d32f634ff81f4a29a4ba49291070da032583b14a1d04a1"
+        },
+        "hits": 960,
+        "index": 15,
+        "iterations": 160,
+        "loss": 0.006583998333145892,
+        "method": "bridge",
+        "status": "COMPLETE",
+        "timing": {
+          "awake_seconds": 42.640316,
+          "cap_awake_seconds": 210,
+          "cpu_seconds": 40.221807000000005,
+          "finished_utc": "2026-11-23T22:57:59.274+00:00",
+          "free_bytes_before": 160153600000,
+          "label": "mp1711_start15",
+          "launched_utc": "2026-11-23T22:57:16.634+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start15-997549693.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 165543936,
+          "peak_sampled_threads": 1,
+          "pid": 93152,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      }
+    ],
+    "selected": {
+      "candidate": {
+        "bytes": 1751226,
+        "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start13.json",
+        "sha256": "3af6dc71e0764d857b14347ae150d07e66dfc28c157c0e7b7f8434a626bed64e"
+      },
+      "hits": 960,
+      "index": 13,
+      "iterations": 160,
+      "loss": 0.003179487402985513,
+      "method": "bridge",
+      "status": "COMPLETE",
+      "timing": {
+        "awake_seconds": 43.013829,
+        "cap_awake_seconds": 210,
+        "cpu_seconds": 40.244296999999996,
+        "finished_utc": "2026-11-23T22:56:35.007+00:00",
+        "free_bytes_before": 160563200000,
+        "label": "mp1711_start13",
+        "launched_utc": "2026-11-23T22:55:51.993+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/multipin750_37_1711/solver/runs/mp1711_reference43/mp1711_start13-997465053.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 169951232,
+        "peak_sampled_threads": 1,
+        "pid": 93130,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    }
+  },
+  "remaining_awake_seconds": 10635.685,
+  "selected_start": 13,
+  "status": "PASS",
+  "utc": "2026-11-23T22:57:59.323+00:00"
+}
