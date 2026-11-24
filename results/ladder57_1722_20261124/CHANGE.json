@@ -1,0 +1,55 @@
+{
+  "awake_seconds": 915.823,
+  "diagnosis": {
+    "bytes": 27901,
+    "path": "results/ladder57_1722_20261124/DIAGNOSIS.json",
+    "sha256": "4e2208d6bcb1d19297a213404a92b9387c1231a8d2ec1c9fb3f7e9d506c7c1b3"
+  },
+  "inherited_caps": {
+    "engine": 125,
+    "proposal": 210,
+    "repair": 110,
+    "shuffle": 180
+  },
+  "method": {
+    "adoption": "Keep reset names fixed. Test every pair of selected rows and all row combinations within each pair. Adopt only the largest strict supplied replay gain, with deterministic first-encounter ties.",
+    "cap_awake_seconds": 65,
+    "choices": "Rank legal root-admissible rows by anchored glyph votes, then include stored alternatives.",
+    "fallthrough": "Keep v3 on caps or absent gains, then use the inherited engine and exact repair. Full supplied matches bypass the pair step.",
+    "live_glyph_path_alternatives": 24,
+    "max_rows": 14,
+    "max_sweeps": 2,
+    "stored_alternatives": 24,
+    "visit": "Rank by broken glyph intervals and reset replay conflicts; prefer shorter intervals."
+  },
+  "misses": [
+    "fresh-57-fi1-960",
+    "old-57-en0-960"
+  ],
+  "native_code": {
+    "bytes": 2248,
+    "path": "scripts/lp1722_pair.c",
+    "sha256": "2a24f0f8f8b845fcc2472c0dc39d11e2b69aa6f08ec2c06f59563f66721185fe"
+  },
+  "regressions": [
+    "fresh-57-en0-960",
+    "fresh-57-en1-960",
+    "fresh-57-fi0-960",
+    "old-57-fi0-960",
+    "old-57-fi1-960",
+    "old-57-fi-opened-960",
+    "old-43-en1-sp1710-960"
+  ],
+  "remaining_awake_seconds": 13484.177,
+  "settings_code": {
+    "bytes": 11754,
+    "path": "scripts/lp1722_pair.py",
+    "sha256": "d92c9419d141d5535a060449a0c77dc88b474409d915d67f4719ff2089bc8413"
+  },
+  "shuffles": [
+    "57-en0-960",
+    "57-fi1-960"
+  ],
+  "status": "DECLARED_BEFORE_PAIR_TRIALS",
+  "utc": "2026-11-24T07:35:25.827+00:00"
+}
