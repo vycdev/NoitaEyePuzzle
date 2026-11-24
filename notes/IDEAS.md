@@ -2,9 +2,9 @@
 
 We tested a faster way to propose keys for the eighty-three-card practice puzzle.
 Four book-based puzzles each supplied 840 letters, and two shuffled copies checked for false readings.
-4 of four practice puzzles reached the reading target.
+All four practice puzzles reached the reading target.
 Readable text appeared in the practice puzzles.
-The next trial can supply fewer letters.
+The next practice trial can start with 810 letters supplied.
 
 ## Step 1739 · Sealed 83-card practice at 840 supplied letters
 
