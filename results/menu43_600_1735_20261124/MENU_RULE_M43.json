@@ -1,0 +1,124 @@
+{
+  "allocated_awake_s": {
+    "branch_cap": 34,
+    "branch_phase": 1350,
+    "child_rss_bytes": 5368709120,
+    "cutoff_reserve": 1.5,
+    "exact_row_bound": 6,
+    "fallback_plant_cap": 2400,
+    "primary_plant_cap": 1800,
+    "proposal_cap": 210,
+    "radius_levels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "radius_seconds": 95,
+    "ranked_seconds": 65,
+    "shuffle_cap": 480,
+    "workers": 1
+  },
+  "alphabet": 27,
+  "cards": 43,
+  "code": [
+    {
+      "bytes": 4502,
+      "path": "scripts/c43_1735_runtime.py",
+      "sha256": "5d5b1b45f937f3ce775cb414761245b6a21ca5c8bcb6718bcf960465edad8311"
+    },
+    {
+      "bytes": 1833,
+      "path": "scripts/c43_1735_exec.py",
+      "sha256": "fc3d64614c9225628e4a234679e60ed3b42bf761658ce3ffaa13e926b3562dad"
+    },
+    {
+      "bytes": 5886,
+      "path": "scripts/c43_1735_inputs.py",
+      "sha256": "5ca9e948ab405432d815f5bc7f8782d9f7a70f6aaaa0e68536dbd657fd2d5427"
+    },
+    {
+      "bytes": 4464,
+      "path": "scripts/c43_1735_precheck.py",
+      "sha256": "2ef8d68cd39b168bcf09952510356f3ec2a7efef20fc078168ff3a9424b047b6"
+    },
+    {
+      "bytes": 4468,
+      "path": "scripts/c43_1735_menu.py",
+      "sha256": "746b99cd744edd392b477af6e349403773c3c8738432b7838cf5a4ec259c5a31"
+    },
+    {
+      "bytes": 23756,
+      "path": "scripts/c43_1735_run.py",
+      "sha256": "9deb14f0f9d7e05032c5daac3025ce39fbb1f178e16bdbb4266e7307d6c92729"
+    }
+  ],
+  "dependencies": [
+    {
+      "bytes": 7438,
+      "path": "scripts/c57_1732_menu.py",
+      "sha256": "de266d74c00fc1c3d6f457ef36b77f6014ebe1a6e80185996ca235ae53b337fe"
+    },
+    {
+      "bytes": 2748,
+      "path": "scripts/c57_1732_rows.cpp",
+      "sha256": "4d827a0577ce308f663506bc5f3fd41b9d5ab8b8ca66ca0d2be41736384ce2f2"
+    },
+    {
+      "bytes": 8882,
+      "path": "scripts/c57_1734_order.py",
+      "sha256": "6ca634d3c611c161bdf312b924a14fbec8e9edc02fb8b7b1c42ac825b6ac81c6"
+    },
+    {
+      "bytes": 6824,
+      "path": "scripts/l57_1729_coverage.py",
+      "sha256": "9fc09aef5af7a6436a6a58bc70e02606dab21e5aec4c5dc014c73d8753647765"
+    },
+    {
+      "bytes": 3583,
+      "path": "scripts/lp1722_memory.c",
+      "sha256": "022fb5e3e1b2d34407315b7a834321f83426e8bf2e31dc2eea1bed08d9bd7938"
+    }
+  ],
+  "depth_selection": "For a pool override on rows with no supplied transitions, choose the first of 1,024, 2,048 and 4,096 that covers all their missing development targets by adopted root-legal rank plus eight. Use 4,096 if it covers some and zero if it covers none; zero keeps standard v5 widths.",
+  "framing": "L1249",
+  "hidden": 427,
+  "hidden_only_pool_width": 4096,
+  "historical_pipeline": {
+    "bytes": 28243,
+    "path": "results/bracket43_1726_20261124/FREEZE.json",
+    "sha256": "e3e350c581400ab269f55c02a621f117d85fdfeb3665b13772b99b94b6b212c9"
+  },
+  "historical_revision": "ca5ddf1c3",
+  "ordering": "V6 rescoring on the union of stored rows and the wider pool. Maximize supplied glyph hits over one legal reset, then count physically accessible hidden reads up to the first failure per message. Interleave up to four strictly better alternatives (ties on v5's rare supplied rows) between the first four incumbents. Keep the incumbent first and the engine's stored counts, cutoff schedule and exact search.",
+  "pass_rule": "Both fresh opened plants require >=1007 of 1027 and certified equivalence, FI1 must still read, and the matched 480 s shuffle must prove keyless.",
+  "pool": "V5 root-legal pool with rank-one incumbent and first eight preserved initially. Use 1,024 for the eight least-used supplied rows and 256 for other variable rows. For incomplete prefixes interleave smoother and adopted scores.",
+  "stage1": {
+    "bytes": 7552,
+    "path": "results/menu43_600_1735_20261124/STAGE1.json",
+    "sha256": "442ca641e7d4dabe1847a840d11aacb8a73b0464bc74932b9d918bda5e1d8089"
+  },
+  "stage1_depth": {
+    "bytes": 2023,
+    "path": "results/menu43_600_1735_20261124/STAGE1_NATIVE_DEPTH.json",
+    "sha256": "2192019273d4465ae89483919fc5a40b691da4e684c87144ed6bbef4accebfbb"
+  },
+  "status": "FROZEN_BEFORE_FRESH_DRAWS",
+  "supplied": 600,
+  "v5_revision": "42cd10ce5",
+  "v6_revision": "a05dc5a45",
+  "worker_assets": [
+    {
+      "bytes": 51872,
+      "path": "generated/menu43_600_1735/tmp/memory.dylib",
+      "sha256": "4ed1cca388f8d40515735f21c266766f4796d1e4780053b81b753a56ea4940fd"
+    },
+    {
+      "bytes": 33608,
+      "path": "generated/menu43_600_1735/tmp/rows.dylib",
+      "sha256": "24e05bdfe427ce86313cec2fbb23881cec8818e2d13da9e29b61e1c359d9f5ff"
+    }
+  ]
+}
