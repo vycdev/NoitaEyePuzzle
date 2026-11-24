@@ -1,10 +1,22 @@
-## Daily summary — November 24, 2026 UTC, step 1731
+## Daily summary — November 24, 2026 UTC, step 1736
 
-We checked that the saved practice packets still matched the published fingerprints.
-The two saved practice keys and a new control reproduced all nine messages in each case.
-We started the sealed test with 900 letters supplied in each eighty-three-card puzzle.
-We published five of the six decisions before ending this session.
-The practice answers are still sealed for the next session.
+We finished the sealed practice test with 900 of 1,027 letters supplied in each eighty-three-card puzzle.
+We recovered readable text to the required standard in three of the four practice puzzles.
+Both shuffled practice copies returned without a key.
+The best sealed practice result now stands at 900 supplied letters.
+Next we will check whether a quick reading attempt can spot fresh shuffled copies.
+
+## Step 1736 · Sealed 83-card practice and v6 port
+
+| Tier 1 ID | Hypothesis and test | Verdict | Result |
+| --- | --- | --- | --- |
+| 1736-SEALED83-PRECHECK | Verify saved synthetic input fingerprints and fatal footprint controls. | UNCLEAR | All checks passed. |
+| 1736-SEALED83-900 | Complete FI1 and grade all six cases after publication. | UNCLEAR | The sealed panel passed with 3/4 qualifying puzzles and 2/2 keyless shuffles. The sealed 83-card benchmark is 900 supplied letters. |
+| 1736-SEALED83-ORACLE | Split the missing puzzle key into reset names, move rows and omitted menu entries. | UNCLEAR | EN0 replayed 850/900 supplied letters. Two reset names and four used move rows were wrong. All four planted rows were missing from the stored menu. |
+| 1736-PORT83-V6 | Try unchanged v6 ordering and a forced head on the graded English miss. | UNCLEAR | The v6 port and forced trial were skipped because the selected EN0 had 2 wrong reset names. |
+| 1736-PREREAD | Compare five quick scores on the stored puzzles and shuffles. | UNCLEAR | The four plants reached 60–127 hidden positions versus 2–7 on the shuffles. Two hidden language scores also separated the six cases. |
+
+[Sealed report](SEALED83_900_20261124.md) · [Port report](PORTV6_83_20261124.md)
 
 ## Step 1731 · SEALED83_900
 

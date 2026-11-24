@@ -19,6 +19,10 @@
   "history": [
     {
       "date": "2026-11-24",
+      "summary": "The sealed panel passed with 3/4 qualifying puzzles and 2/2 keyless shuffles. The sealed 83-card benchmark is 900 supplied letters. The v6 port and forced trial were skipped because the selected EN0 had 2 wrong reset names."
+    },
+    {
+      "date": "2026-11-24",
       "summary": "Step 1733 · Tier 1 rows folded into the research ledger. 3 of 4 run plants qualified at 720 supplied letters. The matched shuffles yielded 0 legal keys."
     },
     {
@@ -14312,14 +14316,37 @@
       "title": "Sealed 83-card practice at 900 supplied letters",
       "entryCondition": "Four synthetic English and Finnish L1249 practice sets and two matched shuffles with fixed reader sites.",
       "rule": "At least three plants recover 1,007 of 1,027 letters with all nine messages replayed exactly under legal keys and both shuffles return no key.",
-      "observed": "Five decisions were pushed. FI0 and EN1 returned legal readings and both shuffles returned no key. FI1 and grading carry over to session 2.",
+      "observed": "The sealed panel passed with 3/4 qualifying puzzles and 2/2 keyless shuffles. The sealed 83-card benchmark is 900 supplied letters.",
       "description": "Frozen v4 proposal and exact reading pipeline on a blind synthetic practice panel.",
       "limits": "Requires 900 supplied letters and a fixed reader layout. The result applies to synthetic practice puzzles.",
-      "next": "Resume the frozen 900-letter panel on lane 1, push the remaining decisions, and grade.",
+      "next": "Freeze a hidden-run cutoff and test it on fresh matched 83-card practice puzzles and shuffles at 900 supplied letters.",
       "evidence": [
         {
           "label": "Step 1731 report",
           "path": "notes/SEALED83_900_20261124.md"
+        },
+        {
+          "label": "Session 2 grade",
+          "path": "results/sealed83_900_1731_20261124/GRADE.json"
+        }
+      ]
+    },
+    {
+      "id": "se1736-port-v6-83",
+      "parent": "se1731-sealed83-900",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Frozen 57-card ordering on graded 83-card practice",
+      "entryCondition": "The English miss from the graded 900-letter panel.",
+      "rule": "Compare the v6 first eight to a forced planted head under the frozen read allocation.",
+      "observed": "The v6 port and forced trial were skipped because the selected EN0 had 2 wrong reset names.",
+      "description": "Synthetic development check of move ordering.",
+      "limits": "EN0 is a previously graded development case. The pre-read score comparison uses six stored cases.",
+      "next": "Freeze a hidden-run cutoff and test it on fresh matched 83-card practice puzzles and shuffles at 900 supplied letters.",
+      "evidence": [
+        {
+          "label": "Step 1736 port report",
+          "path": "notes/PORTV6_83_20261124.md"
         }
       ]
     }
