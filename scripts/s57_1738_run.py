@@ -230,7 +230,7 @@ def seal(label, intake, rule, caps, end):
         exact = replay(packet, key, "L1249")
         certificate = dict(key={k: key[k] for k in ("q", "T")}, replay=exact,
                            text_sha256=text_hash(key["plaintext"]))
-    checkpoint(decision_path(label), status=status, label=label, tag=current,
+    checkpoint(decision_path(label), status=status, case=label, tag=current,
                packet=intake["inputs"][current]["packet"], root=intake["inputs"][current]["root"],
                route=route, certificate=certificate, searches=searches, selection=pin(selected_path),
                proposal=selected["proposal"], first=selected["first"], local_decision=local,
@@ -242,7 +242,6 @@ def run(session):
     start = setup(session)
     session_path = OUT / f"SESSION{session}.json"
     if session_path.exists():
-        status = read(session_path)["status"]
         return publication.publish("Publish the sealed 57-card session checkpoint", session_path)
     if session > 1:
         previous = OUT / f"SESSION{session - 1}.json"
@@ -279,8 +278,9 @@ def run(session):
             except TimeoutError as exc:
                 reason = str(exc)
                 break
-        commits[label] = publication.publish(f"Seal the 800-letter 57-card {label} decision", path,
-                                             *( [stage] if label == ORDER[0] else []))
+        first_commit_files = [stage, Path(__file__).resolve()] if label == ORDER[0] else []
+        commits[label] = publication.publish(f"Seal the 800-letter 57-card {label} decision",
+                                             path, *first_commit_files)
         print(f"Pushed {label} {commits[label]} {read(path)['status']}", flush=True)
     pending = [label for label in ORDER if label not in commits]
     assert stat.S_IMODE(VAULT.stat().st_mode) == 0
