@@ -1,6 +1,6 @@
 # Step 1710 · SHUFFLEPROOF43
 
-The exact search proved 0 of six previously capped practice shuffles keyless and established a smaller exclusion for 6. It recovered 1,026/1,027 English letters with exact replay after unsealing.
+All six archived practice shuffles hit their time limits after ruling out the unchanged move rows. The English repair recovered 1,026 of 1,027 letters, and all four fresh plants qualified after sealing.
 
 | Idea | Hypothesis and expected observation | Test | Tier 1 result |
 | --- | --- | --- | --- |
