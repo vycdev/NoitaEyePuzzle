@@ -1,0 +1,236 @@
+{
+  "awake_seconds": 5396.681,
+  "plants": {
+    "57-en-opened-960": {
+      "ciphertext_equivalent": false,
+      "correct": null,
+      "cpu_seconds": 2101.455,
+      "oracle": {
+        "exact_bound_excluded_through": 1,
+        "names": {
+          "cutoffs": {
+            "1": 8,
+            "10": 8,
+            "11": 8,
+            "12": 8,
+            "13": 8,
+            "14": 8,
+            "15": 8,
+            "16": 2,
+            "17": 8,
+            "18": 8,
+            "19": 8,
+            "2": 8,
+            "20": 8,
+            "21": 8,
+            "22": 8,
+            "23": 8,
+            "24": 8,
+            "25": 2,
+            "26": 8,
+            "3": 8,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 8,
+            "8": 8,
+            "9": 2
+          },
+          "raw": {
+            "bytes": 2695,
+            "path": "generated/hidden57_1712/runs/57-en-opened-960.oracle-names.json",
+            "sha256": "cfb7730b35e42b9b48c119748a4e96be96e2b9522a35cc6547bf0174d1a42a43"
+          },
+          "rounds": 1,
+          "status": "TIME_CAP",
+          "timing": {
+            "awake_seconds": 100.37181,
+            "cap_awake_seconds": 100,
+            "cpu_seconds": 84.876384,
+            "entry": "hl1712_worker.py",
+            "finished_utc": "2026-11-24T02:02:30.021+00:00",
+            "free_bytes_before": 157286400000,
+            "label": "57-en-opened-960-oracle-names",
+            "launched_utc": "2026-11-24T02:00:49.649+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/hidden57_1712/tmp/57-en-opened-960-oracle-names.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 4208214016,
+            "peak_sampled_threads": 1,
+            "pid": 11464,
+            "reaped": true,
+            "returncode": -9,
+            "watchdog": "time"
+          }
+        },
+        "planted_distance": 7,
+        "planted_key_replays": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "planted_rows_outside_top_128": [
+          9,
+          16,
+          23,
+          25
+        ],
+        "rows": {
+          "cutoffs": {
+            "1": 2,
+            "10": 128,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "14": 2,
+            "15": 2,
+            "16": null,
+            "17": 2,
+            "18": 2,
+            "19": 2,
+            "2": 2,
+            "20": 2,
+            "21": 2,
+            "22": 2,
+            "23": null,
+            "24": 2,
+            "25": null,
+            "26": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": null
+          },
+          "grade": {
+            "ciphertext_equivalent": true,
+            "correct": 1027,
+            "decoded": true,
+            "exact_move_rows": 27,
+            "exact_reset_names": 57,
+            "forward": true,
+            "hidden": 67,
+            "hidden_correct": 67,
+            "messages": 9,
+            "qualifying": true,
+            "residuals": [],
+            "reverse": true,
+            "route": "engine",
+            "text_sha256": "a26ee9bbc2e2a31f978a55a9c75f70ee8551dde5b8817f377cadedc7519bfa1f",
+            "total": 1027
+          },
+          "raw": {
+            "bytes": 54291,
+            "path": "generated/hidden57_1712/runs/57-en-opened-960.oracle-rows.json",
+            "sha256": "6aa99fe63f548ced04f4ba7cbceba142154bdbafe15da3081f76102d7b520e17"
+          },
+          "rounds": 20,
+          "status": "REPLAY",
+          "timing": {
+            "awake_seconds": 27.571723,
+            "cap_awake_seconds": 100,
+            "cpu_seconds": 25.420489,
+            "entry": "hl1712_worker.py",
+            "finished_utc": "2026-11-24T02:02:57.597+00:00",
+            "free_bytes_before": 157286400000,
+            "label": "57-en-opened-960-oracle-rows",
+            "launched_utc": "2026-11-24T02:02:30.026+00:00",
+            "log": {
+              "bytes": 0,
+              "path": "generated/hidden57_1712/tmp/57-en-opened-960-oracle-rows.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "peak_rss_bytes": 595886080,
+            "peak_sampled_threads": 1,
+            "pid": 11570,
+            "reaped": true,
+            "returncode": 0,
+            "watchdog": null
+          }
+        }
+      },
+      "primary": "TIME_CAP",
+      "proposal_hits": 888,
+      "qualifying": false,
+      "repair": "TIME_CAP",
+      "repair_excluded_through": 1,
+      "reset_names_right": 57,
+      "route": null,
+      "total": 1027,
+      "wrong_rows": [
+        1,
+        9,
+        10,
+        16,
+        21,
+        23,
+        25
+      ],
+      "wrong_rows_used_in_message": [
+        1,
+        10,
+        21,
+        23
+      ],
+      "wrong_rows_used_in_supplied": [
+        1,
+        10,
+        21,
+        23
+      ]
+    },
+    "57-fi-opened-960": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "cpu_seconds": 1298.566,
+      "decoded": true,
+      "exact_move_rows": 19,
+      "exact_reset_names": 57,
+      "forward": true,
+      "hidden": 67,
+      "hidden_correct": 67,
+      "messages": 9,
+      "primary": "REPLAY",
+      "proposal_hits": 960,
+      "qualifying": true,
+      "repair": "UNRUN",
+      "repair_excluded_through": null,
+      "reset_names_right": 57,
+      "residuals": [],
+      "reverse": true,
+      "route": "engine",
+      "text_sha256": "52b15ac4c10be02c43f485f22544643d09fb459dad1449618b37bdcd82a935ff",
+      "total": 1027,
+      "wrong_rows": [
+        1,
+        2,
+        5,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "wrong_rows_used_in_message": [],
+      "wrong_rows_used_in_supplied": []
+    }
+  },
+  "qualifying": 1,
+  "remaining_awake_seconds": 7203.319,
+  "shuffles": {
+    "57-en-opened-960-shuffle": {
+      "cpu_seconds": 347.21,
+      "excluded_through": 1,
+      "replay": null,
+      "status": "TIME_CAP"
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-24T02:02:57.705+00:00"
+}
