@@ -1,0 +1,107 @@
+{
+  "assignment_control": "A single root-legal reset must explain all supplied segments, including repeated uses of the varied row. Each row is scored independently.",
+  "awake_seconds": 958.249,
+  "calibration": {
+    "opened-en": {
+      "bytes": 566,
+      "path": "results/top8_57_1734_20261124/CALIBRATION_OPENED_EN.json",
+      "sha256": "5bd7550c3e5ba1fb27765cc1abd81151c13d8eca4cf9e874531cd7bc73ca806c"
+    },
+    "opened-fi": {
+      "bytes": 564,
+      "path": "results/top8_57_1734_20261124/CALIBRATION_OPENED_FI.json",
+      "sha256": "73a3432bee401c25b09986871f9d0ba2584236a39da2aacee043c2bc3ad42f3b"
+    }
+  },
+  "caps": {
+    "engine": 125,
+    "proposal": 210,
+    "repair": 110,
+    "shuffle": 180
+  },
+  "code": [
+    {
+      "bytes": 5100,
+      "path": "scripts/c57_1734_engine.py",
+      "sha256": "de7ca78c97f96f57388aa5395e8f20a85fc1a0e176591d44b8ad0ef9ce7c540e"
+    },
+    {
+      "bytes": 3272,
+      "path": "scripts/c57_1734_exec.py",
+      "sha256": "7c40a688852836636eef9bf4ce762e11f0c41f519c78873a510a32dd0d19b7c9"
+    },
+    {
+      "bytes": 10434,
+      "path": "scripts/c57_1734_oracle.py",
+      "sha256": "f957bef3353e5f70fcd991b348f7f104801ed9d772793c0c3ba382c2aeedda1e"
+    },
+    {
+      "bytes": 8882,
+      "path": "scripts/c57_1734_order.py",
+      "sha256": "6ca634d3c611c161bdf312b924a14fbec8e9edc02fb8b7b1c42ac825b6ac81c6"
+    },
+    {
+      "bytes": 6558,
+      "path": "scripts/c57_1734_packets.py",
+      "sha256": "dc234fe363a387eb8985fb2939415a6e4e206a153dce8377a161340740bbd89f"
+    },
+    {
+      "bytes": 5654,
+      "path": "scripts/c57_1734_run.py",
+      "sha256": "a4c8eb6e09047bb3782bb6c97b115c0f390440694561cf0fb63a5689b84c9242"
+    },
+    {
+      "bytes": 18702,
+      "path": "scripts/c57_1734_study.py",
+      "sha256": "c84d8b6d0ddc7ccfef9fea83f8cf0183ea5c10732c3633549568bd8874418c3c"
+    }
+  ],
+  "fresh_840_cuts": [
+    78,
+    81,
+    96,
+    81,
+    114,
+    102,
+    97,
+    98,
+    93
+  ],
+  "frozen_v3": "67f6a582d",
+  "improved": {
+    "depth": false,
+    "ordering": true
+  },
+  "memory": {
+    "bytes": 51872,
+    "path": "generated/ladder57_840_1729/tmp/lp1722_memory.dylib",
+    "sha256": "c6f66a25a6dc2ab70f94e67094b1e1cca447753d3edce8833513a3458cc0e966"
+  },
+  "optional_800_cuts": [
+    74,
+    77,
+    92,
+    76,
+    109,
+    97,
+    92,
+    94,
+    89
+  ],
+  "order_library": {
+    "bytes": 33608,
+    "path": "generated/cover57_1732/tmp/rows.dylib",
+    "sha256": "dbb0a1bea534917458d380d81acd7b9f53495a01232d8cf99c8fde930b6f17d7"
+  },
+  "pass_rule": "Fresh EN, fresh FI and sealed EN1 each >=1007/1027 with legal full re-encryption and certified residuals. EN0/FI0 must still read and all shuffles must return without a key at full allocation.",
+  "remaining_awake_seconds": 9841.751,
+  "solver_change": "Preserve the stock 128 count, incumbent, names, margins and search gates. Rescore the union of v3 and v5 choices by the maximum number of supplied reads supported by one root-legal reset, then by the number of physically possible hidden reads before the first failed read in each message. The reset for this score is the incumbent if root-legal and maximizing supplied hits, or the matching solver's deterministic assignment. Hold all other rows fixed. Up to four alternatives go into alternate early slots. Each must beat the best old head score, or tie it on one of v5's eight least-used supplied rows. Break remaining ties by v3-then-v5 order and fill the remaining slots with the old rows. Score each shuffle using its own suffix and its matched parent's supplied-prefix proposal.",
+  "stage1": {
+    "bytes": 15526,
+    "path": "results/top8_57_1734_20261124/STAGE1.json",
+    "sha256": "80650f6f19f8c64539537daab7e37bbb16606cadfcf690c81aecc2ebcbc17305"
+  },
+  "status": "FROZEN_BEFORE_FRESH_DRAWS",
+  "utc": "2026-11-24T15:20:31.254+00:00",
+  "variant": "reset-suffix-interleave"
+}
