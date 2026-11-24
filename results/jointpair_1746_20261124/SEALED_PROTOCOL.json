@@ -1,0 +1,249 @@
+{
+  "utc": "2026-11-24T23:44:36.020982+00:00",
+  "awake_seconds": 8678.982,
+  "status": "FROZEN_BEFORE_DRAWS",
+  "cards": 57,
+  "supplied": 760,
+  "order": [
+    "en0",
+    "fi0",
+    "en0-shuffle",
+    "en1",
+    "fi1",
+    "fi0-shuffle"
+  ],
+  "plants": {
+    "en": 2,
+    "fi": 2
+  },
+  "matched_shuffles": 2,
+  "workers": 2,
+  "max_job_awake_hours": 47,
+  "case_cpu_seconds": 32400,
+  "case_awake_seconds": 50400,
+  "v6_proposal_cpu_budget": 1800,
+  "code": [
+    {
+      "path": "scripts/jp1746_blind.py",
+      "bytes": 9408,
+      "sha256": "eb5008d6c5e9e5baafab93f361e2e91045955a6af510d56e2c3fe02ab0bc1fd2"
+    },
+    {
+      "path": "scripts/jp1746_checks.py",
+      "bytes": 8740,
+      "sha256": "35f7136aafa4cf03fa2aac1ad5eaf06b030cfe8e669469135e37a3d4a18fb905"
+    },
+    {
+      "path": "scripts/jp1746_close.py",
+      "bytes": 5362,
+      "sha256": "7164fb8d9b32ed8eae396822a411d320a81ecca1cd8ab25dcf519195748f526e"
+    },
+    {
+      "path": "scripts/jp1746_deadline.cpp",
+      "bytes": 913,
+      "sha256": "ba176953a6e6eebaf597f190e10e4feaeb8fd25937e6e9824e79553563b93259"
+    },
+    {
+      "path": "scripts/jp1746_forcing.py",
+      "bytes": 3090,
+      "sha256": "dc0104cd4b3a7073ffd798262e3f3b62e2cbc07250c936a6419f523e8266ba39"
+    },
+    {
+      "path": "scripts/jp1746_grade.py",
+      "bytes": 5223,
+      "sha256": "1cf18a0991300f2c24f108a32940deec668ffd4a5feba69de62cb29339fbb1ef"
+    },
+    {
+      "path": "scripts/jp1746_heldout.py",
+      "bytes": 12670,
+      "sha256": "4dcb27ebe23a95bf2f7ffb000af0601be4a760e71a5bae09e1832ac3b2b4048b"
+    },
+    {
+      "path": "scripts/jp1746_model.py",
+      "bytes": 8550,
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "path": "scripts/jp1746_queue.py",
+      "bytes": 6431,
+      "sha256": "9d93a8b369506eaa1be5d12e76a9c61182a3a0d6ef8c9402a58ad66fefacb7af"
+    },
+    {
+      "path": "scripts/jp1746_solver.py",
+      "bytes": 17882,
+      "sha256": "b34fc72465ca023cb262a1dd06c3500de655348fe1f9ca5415097a8c9b84239d"
+    },
+    {
+      "path": "scripts/jp1746_v6_worker.py",
+      "bytes": 1305,
+      "sha256": "50198ce8f214676d21867e24fbdc9b504f50469f22bc1e41b53acd78f9415a71"
+    },
+    {
+      "path": "scripts/cg1426_pool.py",
+      "bytes": 20246,
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "path": "scripts/cl1466_engine.py",
+      "bytes": 1211,
+      "sha256": "35c1ed05b77af56e80e62845ec0adff9c8549e354f33ffeb6d7e853464761238"
+    },
+    {
+      "path": "scripts/cs1464_engine.py",
+      "bytes": 11129,
+      "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+    },
+    {
+      "path": "scripts/dc1483_lean.py",
+      "bytes": 13124,
+      "sha256": "05a9a323e4215bd2016b302b3973cbb65826ef1dd4ff7a065247ad7bdc5883e9"
+    },
+    {
+      "path": "scripts/fm1577_common.py",
+      "bytes": 5403,
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "path": "scripts/ft1578_runtime.py",
+      "bytes": 6284,
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "path": "scripts/kn25_1493_eager.py",
+      "bytes": 5708,
+      "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+    },
+    {
+      "path": "scripts/sc1409_replay_io.py",
+      "bytes": 5193,
+      "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+    },
+    {
+      "path": "scripts/sc1409_replay_sat.py",
+      "bytes": 19846,
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "path": "scripts/sc1409_sat.py",
+      "bytes": 19849,
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "path": "scripts/w4r1482_paths.py",
+      "bytes": 7272,
+      "sha256": "7fd175996bf08e45eeb43e9b0e1a6dcbe4d9bb0230fe3778f54428c8146af3b6"
+    },
+    {
+      "path": "scripts/dt1568_prepare.py",
+      "bytes": 12927,
+      "sha256": "cf9602ec507118a75d637c4020a290b11f7dce117760ae7022893619bd27b5a3"
+    },
+    {
+      "path": "scripts/px1695_packets.py",
+      "bytes": 13241,
+      "sha256": "88a22c527add13dcc2d362db6ac846d5c2f4d15770368432821ca7f9078d0e72"
+    },
+    {
+      "path": "scripts/eg1279_generator.py",
+      "bytes": 6093,
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "path": "scripts/cr1413_prepare.py",
+      "bytes": 13158,
+      "sha256": "cecc8091a48a5a435fad4f6228030e0bf5c5209155a8bc984d1fe2ec1d807ba0"
+    },
+    {
+      "path": "scripts/nj1606_common.py",
+      "bytes": 7157,
+      "sha256": "3d12d4df07fcf093220386766522d01eb655564098df9e38686d858ebbd3a2cc"
+    }
+  ],
+  "assets": [
+    {
+      "path": "generated/ladder57_840_1729/tmp/lp1722_memory.dylib",
+      "bytes": 51872,
+      "sha256": "c6f66a25a6dc2ab70f94e67094b1e1cca447753d3edce8833513a3458cc0e966"
+    },
+    {
+      "path": "generated/cover57_1732/tmp/rows.dylib",
+      "bytes": 33608,
+      "sha256": "dbb0a1bea534917458d380d81acd7b9f53495a01232d8cf99c8fde930b6f17d7"
+    },
+    {
+      "path": "generated/shuffleproof43_1710/sp1710_assets/rank.dylib",
+      "bytes": 35672,
+      "sha256": "40e5c7ca4e299fdb9440c93977c9f5cc80d07671a1cb40e36173479f026da363"
+    },
+    {
+      "path": "generated/shuffleproof43_1710/sp1710_assets/deadline.dylib",
+      "bytes": 34240,
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    {
+      "path": "generated/shuffleproof43_1710/sp1710_assets/sp1710_root.dylib",
+      "bytes": 411568,
+      "sha256": "70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591"
+    },
+    {
+      "path": "generated/jointpair_1746/jp1746_deadline.dylib",
+      "bytes": 34072,
+      "sha256": "18042919923183ddd04bdc7a249bac1b744a2786d4c555c3312482cca105dda4"
+    }
+  ],
+  "controls": [
+    {
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "bytes": 252692,
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+      "bytes": 244220,
+      "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+    },
+    {
+      "path": "results/top8_57_1734_20261124/MENU_RULE_V6.json",
+      "bytes": 3876,
+      "sha256": "08e55b2b5fd0e642958bc08fc0547597fbc817fb1a99b46faa9ea45b7a8b5d86"
+    },
+    {
+      "path": "results/hidden57_1712_20261124/FREEZE.json",
+      "bytes": 26760,
+      "sha256": "dbcc50fe1a568d5727c35c2e985433cc1573382ab65825d122e7b2943b0f2a9d"
+    }
+  ],
+  "sources": {
+    "en0": {
+      "path": "generated/rename57_1718/sources/en1.txt",
+      "bytes": 737951,
+      "sha256": "481927cea8ecc3031beada01ecea547c7e11e663ac8cc112d77737cd2abd709b"
+    },
+    "fi0": {
+      "path": "generated/rename57_1718/sources/fi1.txt",
+      "bytes": 148728,
+      "sha256": "e76ee8882dde6d1e13f8ab39bce70aade9bbefe1f412c800a3bfcba82b65f156"
+    },
+    "en1": {
+      "path": "generated/hidden57_1712/sources/en1.txt",
+      "bytes": 80906,
+      "sha256": "b05aa160eb440a23953e0664724872f98ad436017d4d87ef170ae58a15c0c25c"
+    },
+    "fi1": {
+      "path": "generated/hidden57_1712/sources/fi1.txt",
+      "bytes": 169374,
+      "sha256": "637cca9983f0e4fcf721c225eac9aa884c2e436a874806283d787dba95d9b108"
+    }
+  },
+  "python": "3.12.15",
+  "native_sat": {
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+    "bytes": 5172976,
+    "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+  },
+  "success_rule": "At least three of four synthetic plants with 1,007/1,027 or better and legal exact re-encryption of all nine messages, with no key from either shuffle.",
+  "source_rule": "Pinned local public prose, independent fresh openings and full S3 copy projection with two source edits, L1249 and the 57-card floor readers.",
+  "null_rule": "Repeat the opened comparison's histogram-preserving matched suffix shuffle. Allocate the same full budget as for plants. A completed proof may finish before the cap.",
+  "search_rule": "Unrestricted joint model. Use the frozen v6 proposal or proceed without preferences if proposal preparation consumes its allocation.",
+  "publication_rule": "Push each solver-only decision in the listed order. Keep evaluator files closed until every decision has been pushed. Results are synthetic practice."
+}
