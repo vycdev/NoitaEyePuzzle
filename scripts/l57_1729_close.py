@@ -47,7 +47,10 @@ def retained():
 
 def reading(row):
     if row["route"] is None:
-        return "No legal reading", f"engine {row['primary'].lower()}, repair {row['repair'].lower()}"
+        if row["primary"] == row["repair"] == "TIME_CAP":
+            return "No legal reading", "engine and repair capped"
+        primary, repair = (row[field].lower().replace("_", " ") for field in ("primary", "repair"))
+        return "No legal reading", f"engine {primary}, repair {repair}"
     routes = {"engine": "engine", "repair": "exact row repair"}
     return f"{row['correct']:,}/1,027", routes[row["route"]]
 
@@ -60,11 +63,11 @@ def split(row):
     absent_used = len(d["wrong_whole_rows_absent_from_menu"])
     used = len(d["wrong_whole_rows"])
     wrong = len(d["wrong_rows"])
-    return (f"{d['reset_names_wrong']} wrong reset names, {used}/{wrong} wrong rows and "
-            f"{absent_used}/{absent} absent planted rows and {used-absent_used}/{wrong-absent} "
-            "wrong rows with the planted candidate present (used/all rows). "
-            f"Proposal {d['supplied_hits']}/840, planted names {d['names_fixed_hits']}/840, "
-            f"planted rows {d['rows_fixed_hits']}/840, both {d['both_fixed_hits']}/840.")
+    return (f"The proposal had {d['reset_names_wrong']} wrong reset names and {wrong} wrong move rows "
+            f"({used} used). The planted row was absent from the menu for {absent} of those errors "
+            f"({absent_used} used). Supplied matches were {d['supplied_hits']}/840 in the proposal, "
+            f"{d['names_fixed_hits']}/840 with planted names, {d['rows_fixed_hits']}/840 with planted rows, "
+            f"and {d['both_fixed_hits']}/840 with both.")
 
 
 def latest_decisions():
@@ -158,7 +161,9 @@ def render(stage0, opened, grade, alt, session, commits, usage):
         details = (f"Opened Finnish plant at 840 letters. {count} via {route}. "
                    if fi["route"] else f"Opened Finnish plant at 840 letters. {count} ({route}). ")
         if fi["route"]:
-            details += (f"All nine messages re-encrypted, certifying {len(fi['residuals'])} differences. ")
+            residuals = len(fi["residuals"])
+            difference = "1 letter difference" if residuals == 1 else f"{residuals} letter differences"
+            details += f"Exact re-encryption of all nine messages certified {difference}. "
         verdict = SHUFFLE_NAMES[opened["shuffles"]["fi-shuffle"]]
         details += f"Its shuffle {verdict}. {split(fi)} [Opened receipt]({RESULTS}STAGE1.json)"
         prechecks.append(details)
