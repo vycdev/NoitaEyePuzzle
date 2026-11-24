@@ -1,0 +1,125 @@
+{
+  "both_plants_required": true,
+  "cards": 83,
+  "cases": [
+    "en840",
+    "fi840",
+    "en840-shuffle"
+  ],
+  "cipher": "L1249",
+  "cutoff": {
+    "bytes": 2158,
+    "path": "results/fastprop83_1737_20261124/PREREAD_CUTOFF.json",
+    "sha256": "3cd406bda4399469cf5d465365064f79619f69b5c76125b85a5e4aaf8bfde6b9"
+  },
+  "cutoff_scope": "report only",
+  "cuts": [
+    78,
+    81,
+    96,
+    81,
+    114,
+    102,
+    97,
+    98,
+    93
+  ],
+  "generator": {
+    "bytes": 6139,
+    "path": "scripts/sd1716_packets.py",
+    "sha256": "80bd699c3b076ae8f04b83b7ed44e7331b4bff2280a3a77acb439f26c96c64c5"
+  },
+  "geometry": {
+    "bytes": 252692,
+    "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+    "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+  },
+  "opened_runner": {
+    "bytes": 18291,
+    "path": "scripts/fp1737_opened.py",
+    "sha256": "1b93523d0ca3bb5c1106e16fb87a43838f343b00bb8cd1a7c90a77c54bacf8a5"
+  },
+  "phase_caps": [
+    [
+      "repair",
+      360
+    ],
+    [
+      "v2",
+      60
+    ],
+    [
+      "repair_v2",
+      360
+    ],
+    [
+      "engine",
+      1500
+    ]
+  ],
+  "plant_minimum_correct": 1007,
+  "prior_protocol": {
+    "bytes": 6212,
+    "path": "results/jointinit83_1728_20261124/SEALED_900_PROTOCOL.json",
+    "sha256": "617ec6d80cbf2d2bf23722cc85647fb54847a8fbc2b302f395c7debfdbac51c2"
+  },
+  "proposal_cpu": 2242,
+  "proposal_mode": "benchmark",
+  "proposal_runner": {
+    "bytes": 6012,
+    "path": "scripts/fp1737_propose.py",
+    "sha256": "fd3c45a974def164caea3625f17a998b4fac55ee331f04b632fc47ca064804d2"
+  },
+  "read_cpu": 1500,
+  "required_messages": 9,
+  "required_shuffle_witnesses": 0,
+  "shuffle": "Protected hidden-cell shuffle of the English plant.",
+  "source_holdout": "Both books differ from the 1728 training and practice books.",
+  "source_pins": {
+    "en": {
+      "normalized_sha256": "cffaeb620d29feb0ff785d097f6e1b14b53faf0f1eac851c9fb206d18823f4e1",
+      "source": {
+        "bytes": 772386,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      }
+    },
+    "fi": {
+      "normalized_sha256": "5e24168ed177f66e5b7c14e87f32039502ea63bf8fa57cdea7880df9f2c171f5",
+      "source": {
+        "bytes": 937043,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      }
+    }
+  },
+  "stage1": {
+    "bytes": 21884,
+    "path": "results/fastprop83_1737_20261124/STAGE1.json",
+    "sha256": "5e43c8a066e6b1c907b2cb3b583a827a18bd43096607b746e1894916518d7f75"
+  },
+  "start_order": [
+    16,
+    17,
+    18,
+    13,
+    11,
+    10,
+    12,
+    15,
+    14,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "FROZEN_BEFORE_DRAW",
+  "supplied": 840,
+  "total": 1027
+}

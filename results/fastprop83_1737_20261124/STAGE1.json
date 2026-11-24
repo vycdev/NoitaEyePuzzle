@@ -1,0 +1,652 @@
+{
+  "awake_seconds": 904.395,
+  "checked_starts_ended_without_cutoff": true,
+  "clock_fields_excluded": [
+    "cpu_s",
+    "seconds"
+  ],
+  "comparisons": {
+    "en900/13": {
+      "archive_payload_identical": true,
+      "archive_score": [
+        331,
+        "0x1.4bf9ae49a2d4dp+0"
+      ],
+      "first_difference": null,
+      "optimized": {
+        "case": "en900",
+        "hits": 331,
+        "index": 13,
+        "loss": 1.2967785768294846,
+        "mode": "fast",
+        "proposal": {
+          "bytes": 3360700,
+          "path": "generated/fastprop83_1737/bench/en900-13-fast.json",
+          "sha256": "ebec01e5f384a50d07e11855208355587cd5fd6f2018301a1eb16ec2afd19891"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/fastprop83_1737/bench/en900-13-fast.npz",
+          "sha256": "f73f1dc6568b9aa415054891265779763d32b3c7258bad2b712cc7dc74f76288"
+        },
+        "timing": {
+          "awake_seconds": 82.294703,
+          "cap_cpu_seconds": 420,
+          "cpu_seconds": 72.546146,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 131,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=420.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/fastprop83_1737/bench/en900-13-fast.1795542236951232000.log",
+            "sha256": "58dc6fca96478b96e32cfaf3ec6cd909c9a567b404540711a9c2e9f1a3b067d3"
+          },
+          "peak_rss_bytes": 183517184,
+          "peak_sampled_lifetime_footprint_bytes": 139821680,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "optimized_cpu_seconds": 72.546146,
+      "optimized_score": [
+        331,
+        "0x1.4bf9ae49a2d4dp+0"
+      ],
+      "proposal_identical": true,
+      "proposal_sha256": "d270877ed7ffd7d5cdf65400632ec2dcfb4785690e4e70f1758f79a2584d3743",
+      "score_identical": true,
+      "speedup": 1.7637265113986897,
+      "stock": {
+        "case": "en900",
+        "hits": 331,
+        "index": 13,
+        "loss": 1.2967785768294846,
+        "mode": "benchmark",
+        "proposal": {
+          "bytes": 3360701,
+          "path": "generated/fastprop83_1737/bench/en900-13-benchmark.json",
+          "sha256": "f37d4f406a55389c960658517fec252e4f178bd7545b1ad7bc9d168d7cc01f56"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/fastprop83_1737/bench/en900-13-benchmark.npz",
+          "sha256": "f73f1dc6568b9aa415054891265779763d32b3c7258bad2b712cc7dc74f76288"
+        },
+        "timing": {
+          "awake_seconds": 140.919877,
+          "cap_cpu_seconds": 420,
+          "cpu_seconds": 127.951561,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 226,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=420.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/fastprop83_1737/bench/en900-13-benchmark.1795541865152833000.log",
+            "sha256": "58dc6fca96478b96e32cfaf3ec6cd909c9a567b404540711a9c2e9f1a3b067d3"
+          },
+          "peak_rss_bytes": 192315392,
+          "peak_sampled_lifetime_footprint_bytes": 151618184,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "stock_cpu_seconds": 127.951561,
+      "stock_score": [
+        331,
+        "0x1.4bf9ae49a2d4dp+0"
+      ],
+      "stock_work": {
+        "complete": true,
+        "cpu_cap_seconds": 420,
+        "iterations": 160
+      },
+      "trace_identical": true,
+      "weights_identical": true
+    },
+    "en900/18": {
+      "archive_payload_identical": true,
+      "archive_score": [
+        876,
+        "0x1.2f80783cc85a0p-3"
+      ],
+      "first_difference": null,
+      "optimized": {
+        "case": "en900",
+        "hits": 876,
+        "index": 18,
+        "loss": 0.1481942552136788,
+        "mode": "fast",
+        "proposal": {
+          "bytes": 3360473,
+          "path": "generated/fastprop83_1737/bench/en900-18-fast.json",
+          "sha256": "db219376520f12b30d61767a6babcabb49b138a062cc8922b5b4231dd4de1e8a"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/fastprop83_1737/bench/en900-18-fast.npz",
+          "sha256": "d3add274decdfa886630b01a107da633c7fe5b49dc1b7bdd57b360e077a3b02f"
+        },
+        "timing": {
+          "awake_seconds": 75.693985,
+          "cap_cpu_seconds": 125,
+          "cpu_seconds": 68.33622,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 121,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=125.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/fastprop83_1737/bench/en900-18-fast.1795542276057304000.log",
+            "sha256": "ba17742d138e1c9e90576467e3ac377b3688997d60cfda8b4a5ca52fcb44db2a"
+          },
+          "peak_rss_bytes": 425967616,
+          "peak_sampled_lifetime_footprint_bytes": 385073968,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "trace": {
+          "bytes": 917,
+          "path": "generated/fastprop83_1737/bench/en900-18-fast.trace.json",
+          "sha256": "dc78a3284f2d11fcf49657c130f9a53abec31cfdb0f6b1120b0b1aee550d19d0"
+        }
+      },
+      "optimized_cpu_seconds": 68.33622,
+      "optimized_score": [
+        876,
+        "0x1.2f80783cc85a0p-3"
+      ],
+      "proposal_identical": true,
+      "proposal_sha256": "b900aff4dc0492469e9b92fcf7189d8f5c445f0dd51ab5be634d2fa470984c6f",
+      "score_identical": true,
+      "speedup": 1.6075704509263171,
+      "stock": {
+        "case": "en900",
+        "hits": 876,
+        "index": 18,
+        "loss": 0.1481942552136788,
+        "mode": "benchmark",
+        "proposal": {
+          "bytes": 3360472,
+          "path": "generated/fastprop83_1737/bench/en900-18-benchmark.json",
+          "sha256": "84be95f1ea2fc03e1eb1ec40501cc779cfbe55a51dc5b31a5f1f9919a0b8cdfb"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/fastprop83_1737/bench/en900-18-benchmark.npz",
+          "sha256": "d3add274decdfa886630b01a107da633c7fe5b49dc1b7bdd57b360e077a3b02f"
+        },
+        "timing": {
+          "awake_seconds": 122.972286,
+          "cap_cpu_seconds": 125,
+          "cpu_seconds": 109.855288,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 197,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=125.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/fastprop83_1737/bench/en900-18-benchmark.1795542062015094000.log",
+            "sha256": "ba17742d138e1c9e90576467e3ac377b3688997d60cfda8b4a5ca52fcb44db2a"
+          },
+          "peak_rss_bytes": 424886272,
+          "peak_sampled_lifetime_footprint_bytes": 382976816,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "trace": {
+          "bytes": 919,
+          "path": "generated/fastprop83_1737/bench/en900-18-benchmark.trace.json",
+          "sha256": "77e4feae5c673d760ca352ba1433479ce7b5ddeed90befa4b92c34979bebcf3e"
+        }
+      },
+      "stock_cpu_seconds": 109.855288,
+      "stock_score": [
+        876,
+        "0x1.2f80783cc85a0p-3"
+      ],
+      "stock_work": {
+        "complete": true,
+        "last_sweep": {
+          "best_hits": 876,
+          "changed_rows": 0,
+          "cpu_s": 109.531701,
+          "sweep": 3
+        },
+        "polish_cpu_cap": 116,
+        "polish_sweeps": 4,
+        "tree_checkpoints": [
+          24,
+          48,
+          72,
+          96
+        ],
+        "tree_iterations": 96
+      },
+      "trace_identical": true,
+      "weights_identical": true
+    },
+    "fi-shuffle/13": {
+      "archive_payload_identical": true,
+      "archive_score": [
+        899,
+        "0x1.18442686bba50p-4"
+      ],
+      "first_difference": null,
+      "optimized": {
+        "case": "fi-shuffle",
+        "hits": 899,
+        "index": 13,
+        "loss": 0.06842436837516996,
+        "mode": "fast",
+        "proposal": {
+          "bytes": 3360701,
+          "path": "generated/fastprop83_1737/bench/fi-shuffle-13-fast.json",
+          "sha256": "c3734236e251f6b52a0b99877dfafa5bd0dd732252ef7b82bd69d874f695532e"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/fastprop83_1737/bench/fi-shuffle-13-fast.npz",
+          "sha256": "20d67ff898b5e494a96c5ce03efe780dc536af155cca92a8b113c80e5a54fe5b"
+        },
+        "timing": {
+          "awake_seconds": 68.747385,
+          "cap_cpu_seconds": 420,
+          "cpu_seconds": 65.104481,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 111,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=420.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/fastprop83_1737/bench/fi-shuffle-13-fast.1795542352558823000.log",
+            "sha256": "58dc6fca96478b96e32cfaf3ec6cd909c9a567b404540711a9c2e9f1a3b067d3"
+          },
+          "peak_rss_bytes": 186187776,
+          "peak_sampled_lifetime_footprint_bytes": 141886064,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "optimized_cpu_seconds": 65.104481,
+      "optimized_score": [
+        899,
+        "0x1.18442686bba50p-4"
+      ],
+      "proposal_identical": true,
+      "proposal_sha256": "dcbe3112b269ef0cccf145528e73e31ec5108f98d902e5278f5e7621abb49661",
+      "score_identical": true,
+      "speedup": 1.93013178309493,
+      "stock": {
+        "case": "fi-shuffle",
+        "hits": 899,
+        "index": 13,
+        "loss": 0.06842436837516996,
+        "mode": "benchmark",
+        "proposal": {
+          "bytes": 3360701,
+          "path": "generated/fastprop83_1737/bench/fi-shuffle-13-benchmark.json",
+          "sha256": "f89efc32df2c1109ea87bd68a12f3985eaedbe61cb70f47bead5851180c77fe0"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/fastprop83_1737/bench/fi-shuffle-13-benchmark.npz",
+          "sha256": "20d67ff898b5e494a96c5ce03efe780dc536af155cca92a8b113c80e5a54fe5b"
+        },
+        "timing": {
+          "awake_seconds": 142.120695,
+          "cap_cpu_seconds": 420,
+          "cpu_seconds": 125.660228,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 226,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=420.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/fastprop83_1737/bench/fi-shuffle-13-benchmark.1795541923743640000.log",
+            "sha256": "58dc6fca96478b96e32cfaf3ec6cd909c9a567b404540711a9c2e9f1a3b067d3"
+          },
+          "peak_rss_bytes": 191971328,
+          "peak_sampled_lifetime_footprint_bytes": 148931208,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "stock_cpu_seconds": 125.660228,
+      "stock_score": [
+        899,
+        "0x1.18442686bba50p-4"
+      ],
+      "stock_work": {
+        "complete": true,
+        "cpu_cap_seconds": 420,
+        "iterations": 160
+      },
+      "trace_identical": true,
+      "weights_identical": true
+    },
+    "fi-shuffle/18": {
+      "archive_payload_identical": true,
+      "archive_score": [
+        900,
+        "0x1.4ec9ad871e421p-11"
+      ],
+      "first_difference": null,
+      "optimized": {
+        "case": "fi-shuffle",
+        "hits": 900,
+        "index": 18,
+        "loss": 0.0006385570603831861,
+        "mode": "fast",
+        "proposal": {
+          "bytes": 3360244,
+          "path": "generated/fastprop83_1737/bench/fi-shuffle-18-fast.json",
+          "sha256": "6a83fccf4fba7efcef6c5944044c4970e11d1a47aa8bcec41de94e736b7b09de"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/fastprop83_1737/bench/fi-shuffle-18-fast.npz",
+          "sha256": "a56129af124d1801985d855e9ee65b2dd1047d8b5202e1a700f338e04af63448"
+        },
+        "timing": {
+          "awake_seconds": 56.045257,
+          "cap_cpu_seconds": 125,
+          "cpu_seconds": 50.198431,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 91,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=125.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/fastprop83_1737/bench/fi-shuffle-18-fast.1795542319973826000.log",
+            "sha256": "ba17742d138e1c9e90576467e3ac377b3688997d60cfda8b4a5ca52fcb44db2a"
+          },
+          "peak_rss_bytes": 412745728,
+          "peak_sampled_lifetime_footprint_bytes": 372097840,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "trace": {
+          "bytes": 710,
+          "path": "generated/fastprop83_1737/bench/fi-shuffle-18-fast.trace.json",
+          "sha256": "d789bf783bd7b5e941bdb47e4391163d24e49fa4e394f81d4014c74c61406aeb"
+        }
+      },
+      "optimized_cpu_seconds": 50.198431,
+      "optimized_score": [
+        900,
+        "0x1.4ec9ad871e421p-11"
+      ],
+      "proposal_identical": true,
+      "proposal_sha256": "9fc7ac05db61db3f7ea7c5d2ac38d810f50bba02df2a06db5dc17d8e27359bcf",
+      "score_identical": true,
+      "speedup": 1.7072776637182145,
+      "stock": {
+        "case": "fi-shuffle",
+        "hits": 900,
+        "index": 18,
+        "loss": 0.0006385570603831861,
+        "mode": "benchmark",
+        "proposal": {
+          "bytes": 3360245,
+          "path": "generated/fastprop83_1737/bench/fi-shuffle-18-benchmark.json",
+          "sha256": "192a5f6f64335e520689cdde5be59be27498d547351a1fe1737e5fd8806a0652"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/fastprop83_1737/bench/fi-shuffle-18-benchmark.npz",
+          "sha256": "a56129af124d1801985d855e9ee65b2dd1047d8b5202e1a700f338e04af63448"
+        },
+        "timing": {
+          "awake_seconds": 97.202178,
+          "cap_cpu_seconds": 125,
+          "cpu_seconds": 85.70266,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 157,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=125.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/fastprop83_1737/bench/fi-shuffle-18-benchmark.1795542066544175000.log",
+            "sha256": "ba17742d138e1c9e90576467e3ac377b3688997d60cfda8b4a5ca52fcb44db2a"
+          },
+          "peak_rss_bytes": 427048960,
+          "peak_sampled_lifetime_footprint_bytes": 386483016,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "trace": {
+          "bytes": 710,
+          "path": "generated/fastprop83_1737/bench/fi-shuffle-18-benchmark.trace.json",
+          "sha256": "edef45fa83c8a1bd052d1f7498df888850e94cee70974cc365d22e9afe738d5b"
+        }
+      },
+      "stock_cpu_seconds": 85.70266,
+      "stock_score": [
+        900,
+        "0x1.4ec9ad871e421p-11"
+      ],
+      "stock_work": {
+        "complete": true,
+        "last_sweep": {
+          "best_hits": 900,
+          "changed_rows": 0,
+          "cpu_s": 85.36302,
+          "sweep": 1
+        },
+        "polish_cpu_cap": 116,
+        "polish_sweeps": 2,
+        "tree_checkpoints": [
+          24,
+          48,
+          72,
+          96
+        ],
+        "tree_iterations": 96
+      },
+      "trace_identical": true,
+      "weights_identical": true
+    },
+    "fi900/17": {
+      "archive_payload_identical": true,
+      "archive_score": [
+        900,
+        "0x1.32e2c0c53a6e2p-5"
+      ],
+      "first_difference": null,
+      "optimized": {
+        "case": "fi900",
+        "hits": 900,
+        "index": 17,
+        "loss": 0.037461639885646894,
+        "mode": "fast",
+        "proposal": {
+          "bytes": 3359886,
+          "path": "generated/fastprop83_1737/bench/fi900-17-fast.json",
+          "sha256": "a078c59135b8e94f23f1ca8f2539f64a2a022b68f43c1c9d2a2b4dc0d73ebf1d"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/fastprop83_1737/bench/fi900-17-fast.npz",
+          "sha256": "dc6ccb4cabc21441dcf9b11d14e10c1798e84f1cae6d613600ba37c3b9c1e50a"
+        },
+        "timing": {
+          "awake_seconds": 38.481129,
+          "cap_cpu_seconds": 95,
+          "cpu_seconds": 32.881342,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 62,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+          "log": {
+            "bytes": 100,
+            "path": "generated/fastprop83_1737/bench/fi900-17-fast.1795542236962295000.log",
+            "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+          },
+          "peak_rss_bytes": 491388928,
+          "peak_sampled_lifetime_footprint_bytes": 450757472,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "trace": {
+          "bytes": 185,
+          "path": "generated/fastprop83_1737/bench/fi900-17-fast.trace.json",
+          "sha256": "ecd77b2e69673299f977fe7ef624be5c8ca83ad494b5d08b649de822746b158d"
+        }
+      },
+      "optimized_cpu_seconds": 32.881342,
+      "optimized_score": [
+        900,
+        "0x1.32e2c0c53a6e2p-5"
+      ],
+      "proposal_identical": true,
+      "proposal_sha256": "50c76d2b5cd6173eb7fd1112793af9322aeaef878b32dc1f1d5ec449aeab1ca6",
+      "score_identical": true,
+      "speedup": 1.485473524772803,
+      "stock": {
+        "case": "fi900",
+        "hits": 900,
+        "index": 17,
+        "loss": 0.037461639885646894,
+        "mode": "benchmark",
+        "proposal": {
+          "bytes": 3359886,
+          "path": "generated/fastprop83_1737/bench/fi900-17-benchmark.json",
+          "sha256": "26b4dccca32a37d9455f017385d1384db17e4e88a4ad6ebbae5842695780621e"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/fastprop83_1737/bench/fi900-17-benchmark.npz",
+          "sha256": "dc6ccb4cabc21441dcf9b11d14e10c1798e84f1cae6d613600ba37c3b9c1e50a"
+        },
+        "timing": {
+          "awake_seconds": 54.673851,
+          "cap_cpu_seconds": 95,
+          "cpu_seconds": 48.844363,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 87,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+          "log": {
+            "bytes": 100,
+            "path": "generated/fastprop83_1737/bench/fi900-17-benchmark.1795542006654984000.log",
+            "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+          },
+          "peak_rss_bytes": 498958336,
+          "peak_sampled_lifetime_footprint_bytes": 458425208,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "trace": {
+          "bytes": 185,
+          "path": "generated/fastprop83_1737/bench/fi900-17-benchmark.trace.json",
+          "sha256": "515815b5f81ff27d780c19a9dfa83780365e594652bfb57df29146b96bc6a1f1"
+        }
+      },
+      "stock_cpu_seconds": 48.844363,
+      "stock_score": [
+        900,
+        "0x1.32e2c0c53a6e2p-5"
+      ],
+      "stock_work": {
+        "complete": true,
+        "internal_cpu_cap": 83,
+        "last_round_cpu": 44.747888,
+        "stages": [
+          {
+            "hits": 308,
+            "horizon": 48,
+            "iterations": 22
+          },
+          {
+            "hits": 900,
+            "horizon": null,
+            "iterations": 76
+          }
+        ]
+      },
+      "trace_identical": true,
+      "weights_identical": true
+    }
+  },
+  "full_schedule_budget_identical": false,
+  "identical_payloads_and_selection": true,
+  "library": {
+    "bytes": 52400,
+    "path": "generated/fastprop83_1737/kernels.dylib",
+    "sha256": "4f608462ae9bee1e722ee8166b77cb1544f3b267ca8f18b74d1407c6f9b381cc"
+  },
+  "optimized_cpu_seconds": 289.06662,
+  "profiles": {
+    "en900/13": {
+      "bytes": 4807,
+      "path": "generated/fastprop83_1737/bench/en900-13-profile.1795541734661969000.log",
+      "sha256": "142a7a9d24ae20f089b19561db81dd3d86bec00565a7d8c5bf9605af0fee90f3"
+    },
+    "en900/18": {
+      "bytes": 4663,
+      "path": "generated/fastprop83_1737/bench/en900-18-profile.1795541734675506000.log",
+      "sha256": "5749d6e5d516b3b236960b5e296923581d6ca462a4a0e2e83bb5407387c2edbc"
+    }
+  },
+  "remaining_awake_seconds": 13495.605,
+  "selections": {
+    "en900": {
+      "archived": 18,
+      "archived_cpu_capped_indices": [
+        0
+      ],
+      "fast": 18,
+      "identical": true,
+      "new_starts": [
+        13,
+        18
+      ],
+      "stock": 18
+    },
+    "fi-shuffle": {
+      "archived": 18,
+      "archived_cpu_capped_indices": [],
+      "fast": 18,
+      "identical": true,
+      "new_starts": [
+        13,
+        18
+      ],
+      "stock": 18
+    },
+    "fi900": {
+      "archived": 18,
+      "archived_cpu_capped_indices": [
+        0
+      ],
+      "fast": 18,
+      "identical": true,
+      "new_starts": [
+        17
+      ],
+      "stock": 18
+    }
+  },
+  "speedup": 1.7228350336680174,
+  "status": "DID_NOT_PASS",
+  "stock_cpu_seconds": 498.0141,
+  "utc": "2026-11-24T17:48:03.399+00:00",
+  "work_budget": {
+    "continuation_cpu": 125,
+    "joint_cpu_per_start": 95,
+    "legacy_cpu_per_start": 420,
+    "proposal_cpu_seconds": 2242
+  }
+}
