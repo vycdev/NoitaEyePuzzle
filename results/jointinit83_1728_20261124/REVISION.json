@@ -1,0 +1,87 @@
+{
+  "absolute_horizons": [
+    30,
+    60,
+    95,
+    135,
+    135,
+    135
+  ],
+  "base_start": 17,
+  "checkpoint_interval": 24,
+  "chord_horizon": 30,
+  "code": [
+    {
+      "bytes": 4895,
+      "path": "scripts/ji1728_continue.py",
+      "sha256": "2aa27cb608fc901be418cf15a4e3449c482e5bbfab49ff35a4b9884043a27438"
+    },
+    {
+      "bytes": 6762,
+      "path": "scripts/ji1728_fresh.py",
+      "sha256": "8e34e84e2eed95e0d2bb417640e18091f5038e9fab0f8b3599b8633f130b15d7"
+    },
+    {
+      "bytes": 9126,
+      "path": "scripts/ji1728_joint.py",
+      "sha256": "5034d300e3bc61617c6262b0476088ea6ddc9c330435d9654f90a693b9c4f180"
+    },
+    {
+      "bytes": 1452,
+      "path": "scripts/ji1728_memory.c",
+      "sha256": "c970576ef3a3206b0ada93bd08fc55b353e673640651e407695c8d087329fc34"
+    },
+    {
+      "bytes": 7207,
+      "path": "scripts/ji1728_oracle.py",
+      "sha256": "5eb642b54e417ac94ec852e469f1a3386f5a2329aa9731831a0fdbeab9d53bfb"
+    },
+    {
+      "bytes": 5863,
+      "path": "scripts/ji1728_precheck.py",
+      "sha256": "524dbe28ede88398ad1cea5ea2864be2fb54685f027c1620be2215892da10d91"
+    },
+    {
+      "bytes": 7733,
+      "path": "scripts/ji1728_revision.py",
+      "sha256": "70138d0e8f8119fb4b1d74595bd7aea578a8378b27226d13c83645214bf9a2d8"
+    },
+    {
+      "bytes": 13618,
+      "path": "scripts/ji1728_run.py",
+      "sha256": "99e4ac603f176aab83b7198b10711ea400cf18f28d3ba63bb5d35d44e3b18388"
+    },
+    {
+      "bytes": 9601,
+      "path": "scripts/ji1728_transport.py",
+      "sha256": "a2ef37b26d58393cde0039832a907b1c4e4a829fbee2afeb265536f691f76b5f"
+    }
+  ],
+  "continuation_cpu_transition": 73,
+  "continuation_iterations": 96,
+  "continued_start": 18,
+  "design": {
+    "bytes": 2037,
+    "path": "results/jointinit83_1728_20261124/REVISION.md",
+    "sha256": "d30aeae46a08d1a0553133860281cad510559b36b4d3f40dda77590d3fb3415f"
+  },
+  "max_extra_cpu_s": 125,
+  "original_design": {
+    "bytes": 3212,
+    "path": "results/jointinit83_1728_20261124/DESIGN.json",
+    "sha256": "92f16c5ca21dcf16e82e59ca98c10cc139ceb714238ece3589b31ee1791a080d"
+  },
+  "original_selection": {
+    "bytes": 21244,
+    "path": "results/jointinit83_1728_20261124/STAGE2_SELECTION.json",
+    "sha256": "a13740cfe2620c478b4c21e3208bf409fc77f23864dbe1c4de092cab04bdb004"
+  },
+  "polish_soft_end_cpu_s": 116,
+  "ranking_rule": [
+    "most supplied replay hits",
+    "lowest archived smoother loss",
+    "earliest index"
+  ],
+  "read_if_selection_changed": true,
+  "total_proposal_cpu_s": 2242
+}

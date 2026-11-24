@@ -35,11 +35,12 @@ def export(tag, packet, directory):
     return path, root
 
 
-def fresh():
+def fresh(*, decision_name="STAGE2", design_check=declared, configure=timing_config,
+          extra_proposals=None):
     from ji1728_joint import STARTS, START_CPU, PROPOSAL_CPU
     from ji1728_oracle import diagnostics
 
-    decision = read(OUT / "STAGE2.json")
+    decision = read(OUT / f"{decision_name}.json")
     assert decision is not None
     remaining_before = remaining()
     if decision["status"] != "PASS" or remaining_before < 4800:
@@ -47,9 +48,9 @@ def fresh():
         checkpoint("STAGE3", status="NOT_ADMITTED", reason=reason, remaining_at_admission=remaining_before)
         return
 
-    checkpoint("STAGE3_START", status="RUNNING", free_bytes=free_disk(), design=declared(),
+    checkpoint("STAGE3_START", status="RUNNING", free_bytes=free_disk(), design=design_check(),
                remaining_at_admission=remaining_before, cuts=CUTS_900, opened_seeds=SEEDS)
-    timing_config()
+    configure()
     start_cpu = time.process_time()
     pairs, answers = {}, {}
     for tag, seeds in SEEDS.items():
@@ -67,6 +68,10 @@ def fresh():
     jobs = [(tag, "joint", pair, spec["index"], START_CPU)
             for spec in STARTS for tag, pair in pairs.items()]
     starts = batch(jobs, stage_deadline, "STAGE3_JOINT_PROGRESS")
+    if extra_proposals is not None:
+        extensions = extra_proposals(pairs, starts, stage_deadline)
+        for tag, rows in extensions.items():
+            starts[tag] += rows
     for index in V3_ORDER:
         jobs = []
         for tag, pair in pairs.items():

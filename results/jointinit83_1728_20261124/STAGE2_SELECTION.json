@@ -1,0 +1,587 @@
+{
+  "awake_seconds": 1027.644,
+  "cases": {
+    "en-shuffle": {
+      "baseline": {
+        "archived_cpu_s": 142.961558,
+        "hits": 318,
+        "index": 13,
+        "loss": 1.3575281706269955,
+        "proposal": {
+          "bytes": 3360701,
+          "path": "generated/sealedhidden83_1723/solver/en-shuffle-start13.json",
+          "sha256": "f4293d34eb3efcad673b0294e25e9541e98859b4096f3c562900f39a89502cfa"
+        },
+        "retained": true,
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/sealedhidden83_1723/solver/en-shuffle-start13.npz",
+          "sha256": "72330c993cee586053a900369b50cfbb425502b32b5ace798a05164babd571b6"
+        }
+      },
+      "joint": [
+        {
+          "hits": 353,
+          "index": 16,
+          "loss": 1.1755218270299645,
+          "proposal": {
+            "bytes": 3360111,
+            "path": "generated/jointinit83_1728/en-shuffle-v4-start16.json",
+            "sha256": "7db0b78af84e02d231e67c4b9b9340a2a95a8753bead000aa03fc0ac63d10567"
+          },
+          "soft": {
+            "bytes": 1489186,
+            "path": "generated/jointinit83_1728/en-shuffle-v4-start16.npz",
+            "sha256": "52aae152233589c09f1b06f2541918ea18ad5cd5c45f8d4011ae9d7f86cc2a46"
+          },
+          "timing": {
+            "awake_seconds": 61.719328,
+            "cap_cpu_seconds": 95,
+            "cpu_seconds": 55.457326,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 101,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/jointinit83_1728/read/en-shuffle-v4-start16.1795520065316786000.log",
+              "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+            },
+            "peak_rss_bytes": 681082880,
+            "peak_sampled_lifetime_footprint_bytes": 640648200,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        },
+        {
+          "hits": 651,
+          "index": 17,
+          "loss": 0.7265354757509246,
+          "proposal": {
+            "bytes": 3359884,
+            "path": "generated/jointinit83_1728/en-shuffle-v4-start17.json",
+            "sha256": "df6cdfdc4782b9d7eee37e456016271b1685dc748f77adf995c5b2c43d791d49"
+          },
+          "soft": {
+            "bytes": 1489186,
+            "path": "generated/jointinit83_1728/en-shuffle-v4-start17.npz",
+            "sha256": "2e9a40afb5766e3d752eeee7694e8fb24b1ecdb7e600bcfc76ef5f3ba4f1b9c1"
+          },
+          "timing": {
+            "awake_seconds": 58.411334,
+            "cap_cpu_seconds": 95,
+            "cpu_seconds": 52.409998,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 96,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/jointinit83_1728/read/en-shuffle-v4-start17.1795520071636633000.log",
+              "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+            },
+            "peak_rss_bytes": 522338304,
+            "peak_sampled_lifetime_footprint_bytes": 481821584,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      ],
+      "oracle_audit": null,
+      "proposal_budget_charged_cpu_s": 2239.0,
+      "proposal_cpu_s": 107.867324,
+      "selected": {
+        "hits": 651,
+        "index": 17,
+        "loss": 0.7265354757509246,
+        "proposal": {
+          "bytes": 3359884,
+          "path": "generated/jointinit83_1728/en-shuffle-v4-start17.json",
+          "sha256": "df6cdfdc4782b9d7eee37e456016271b1685dc748f77adf995c5b2c43d791d49"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/jointinit83_1728/en-shuffle-v4-start17.npz",
+          "sha256": "2e9a40afb5766e3d752eeee7694e8fb24b1ecdb7e600bcfc76ef5f3ba4f1b9c1"
+        },
+        "timing": {
+          "awake_seconds": 58.411334,
+          "cap_cpu_seconds": 95,
+          "cpu_seconds": 52.409998,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 96,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+          "log": {
+            "bytes": 100,
+            "path": "generated/jointinit83_1728/read/en-shuffle-v4-start17.1795520071636633000.log",
+            "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+          },
+          "peak_rss_bytes": 522338304,
+          "peak_sampled_lifetime_footprint_bytes": 481821584,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "v3_budget_cut_indices": [
+        0
+      ]
+    },
+    "en0": {
+      "baseline": {
+        "archived_cpu_s": 144.418817,
+        "hits": 318,
+        "index": 13,
+        "loss": 1.3575281706269955,
+        "proposal": {
+          "bytes": 3360700,
+          "path": "generated/sealedhidden83_1723/solver/en0-start13.json",
+          "sha256": "ae9a7c7b5444b04cf7ecbdffeb31e926bdbf8fc7454ac6a214f6ae6da83d8e0e"
+        },
+        "retained": true,
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/sealedhidden83_1723/solver/en0-start13.npz",
+          "sha256": "72330c993cee586053a900369b50cfbb425502b32b5ace798a05164babd571b6"
+        }
+      },
+      "joint": [
+        {
+          "hits": 353,
+          "index": 16,
+          "loss": 1.1755218270299645,
+          "proposal": {
+            "bytes": 3360112,
+            "path": "generated/jointinit83_1728/en0-v4-start16.json",
+            "sha256": "86da095cfdd05082f5d73a41fe5b55f121db374ed997d5e9be65370f92ebedda"
+          },
+          "soft": {
+            "bytes": 1489186,
+            "path": "generated/jointinit83_1728/en0-v4-start16.npz",
+            "sha256": "52aae152233589c09f1b06f2541918ea18ad5cd5c45f8d4011ae9d7f86cc2a46"
+          },
+          "timing": {
+            "awake_seconds": 61.312088,
+            "cap_cpu_seconds": 95,
+            "cpu_seconds": 55.30615,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 102,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/jointinit83_1728/read/en0-v4-start16.1795520003233562000.log",
+              "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+            },
+            "peak_rss_bytes": 682934272,
+            "peak_sampled_lifetime_footprint_bytes": 642499592,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        },
+        {
+          "hits": 651,
+          "index": 17,
+          "loss": 0.7265354757509246,
+          "proposal": {
+            "bytes": 3359884,
+            "path": "generated/jointinit83_1728/en0-v4-start17.json",
+            "sha256": "a939cb373cbf338894747b957a9ee18977bb7601844fa8e227a5f4063b7c4f78"
+          },
+          "soft": {
+            "bytes": 1489186,
+            "path": "generated/jointinit83_1728/en0-v4-start17.npz",
+            "sha256": "2e9a40afb5766e3d752eeee7694e8fb24b1ecdb7e600bcfc76ef5f3ba4f1b9c1"
+          },
+          "timing": {
+            "awake_seconds": 57.981761,
+            "cap_cpu_seconds": 95,
+            "cpu_seconds": 52.328392,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 96,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/jointinit83_1728/read/en0-v4-start17.1795520013062298000.log",
+              "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+            },
+            "peak_rss_bytes": 522305536,
+            "peak_sampled_lifetime_footprint_bytes": 481788816,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      ],
+      "oracle_audit": [
+        {
+          "absent_rows": 6,
+          "hits": 353,
+          "index": 16,
+          "supplied_rows": 22,
+          "used_rows": 23,
+          "wrong_names": 29,
+          "wrong_rows": 20,
+          "wrong_supplied_rows": 19
+        },
+        {
+          "absent_rows": 3,
+          "hits": 651,
+          "index": 17,
+          "supplied_rows": 22,
+          "used_rows": 23,
+          "wrong_names": 8,
+          "wrong_rows": 10,
+          "wrong_supplied_rows": 9
+        }
+      ],
+      "proposal_budget_charged_cpu_s": 2239.0,
+      "proposal_cpu_s": 107.63454200000001,
+      "selected": {
+        "hits": 651,
+        "index": 17,
+        "loss": 0.7265354757509246,
+        "proposal": {
+          "bytes": 3359884,
+          "path": "generated/jointinit83_1728/en0-v4-start17.json",
+          "sha256": "a939cb373cbf338894747b957a9ee18977bb7601844fa8e227a5f4063b7c4f78"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/jointinit83_1728/en0-v4-start17.npz",
+          "sha256": "2e9a40afb5766e3d752eeee7694e8fb24b1ecdb7e600bcfc76ef5f3ba4f1b9c1"
+        },
+        "timing": {
+          "awake_seconds": 57.981761,
+          "cap_cpu_seconds": 95,
+          "cpu_seconds": 52.328392,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 96,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+          "log": {
+            "bytes": 100,
+            "path": "generated/jointinit83_1728/read/en0-v4-start17.1795520013062298000.log",
+            "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+          },
+          "peak_rss_bytes": 522305536,
+          "peak_sampled_lifetime_footprint_bytes": 481788816,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "v3_budget_cut_indices": [
+        0
+      ]
+    },
+    "en1": {
+      "baseline": {
+        "archived_cpu_s": 141.427365,
+        "hits": 945,
+        "index": 13,
+        "loss": 0.00772033721392874,
+        "proposal": {
+          "bytes": 3360703,
+          "path": "generated/sealedhidden83_1723/solver/en1-start13.json",
+          "sha256": "a5f76d05e4bdf230dbd9787da7b7fe5fe19541c602db21284d7da64b4ab9054d"
+        },
+        "retained": true,
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/sealedhidden83_1723/solver/en1-start13.npz",
+          "sha256": "2b4c49c466d296ff9641c45b52199d47d54d85f846f0892ce5a5ca2b5863b903"
+        }
+      },
+      "joint": [
+        {
+          "hits": 959,
+          "index": 17,
+          "loss": 0.04071692056883582,
+          "proposal": {
+            "bytes": 3359885,
+            "path": "generated/jointinit83_1728/en1-v4-start17.json",
+            "sha256": "a3a3996e9fc93cff5b83fdf3675171e12d3b771fce4e47917fd8673f6a6fc3a3"
+          },
+          "soft": {
+            "bytes": 1489186,
+            "path": "generated/jointinit83_1728/en1-v4-start17.npz",
+            "sha256": "fc01ddaed91be9072f088960ad752c333a3b87fd7d009653bf1a2d8a04dd8927"
+          },
+          "timing": {
+            "awake_seconds": 57.772304,
+            "cap_cpu_seconds": 95,
+            "cpu_seconds": 51.227684,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 95,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/jointinit83_1728/read/en1-v4-start17.1795519944716678000.log",
+              "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+            },
+            "peak_rss_bytes": 524500992,
+            "peak_sampled_lifetime_footprint_bytes": 483984272,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        },
+        {
+          "hits": 326,
+          "index": 16,
+          "loss": 1.128242407449641,
+          "proposal": {
+            "bytes": 3360111,
+            "path": "generated/jointinit83_1728/en1-v4-start16.json",
+            "sha256": "3f5892a46706563e14088f4b3007b10244e2287f3689eca3eb62f7974ec7f6e7"
+          },
+          "soft": {
+            "bytes": 1489186,
+            "path": "generated/jointinit83_1728/en1-v4-start16.npz",
+            "sha256": "1ab20225b2b0ef7ebb1b72bdb8568046e40ad2a9e7f6ba2d193edd07ba2aaf5e"
+          },
+          "timing": {
+            "awake_seconds": 67.763847,
+            "cap_cpu_seconds": 95,
+            "cpu_seconds": 60.001202,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 111,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/jointinit83_1728/read/en1-v4-start16.1795519944703698000.log",
+              "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+            },
+            "peak_rss_bytes": 630538240,
+            "peak_sampled_lifetime_footprint_bytes": 576996360,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      ],
+      "oracle_audit": [
+        {
+          "absent_rows": 1,
+          "hits": 959,
+          "index": 17,
+          "supplied_rows": 24,
+          "used_rows": 24,
+          "wrong_names": 0,
+          "wrong_rows": 1,
+          "wrong_supplied_rows": 1
+        },
+        {
+          "absent_rows": 15,
+          "hits": 326,
+          "index": 16,
+          "supplied_rows": 24,
+          "used_rows": 24,
+          "wrong_names": 38,
+          "wrong_rows": 23,
+          "wrong_supplied_rows": 23
+        }
+      ],
+      "proposal_budget_charged_cpu_s": 2239.0,
+      "proposal_cpu_s": 111.228886,
+      "selected": {
+        "hits": 959,
+        "index": 17,
+        "loss": 0.04071692056883582,
+        "proposal": {
+          "bytes": 3359885,
+          "path": "generated/jointinit83_1728/en1-v4-start17.json",
+          "sha256": "a3a3996e9fc93cff5b83fdf3675171e12d3b771fce4e47917fd8673f6a6fc3a3"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/jointinit83_1728/en1-v4-start17.npz",
+          "sha256": "fc01ddaed91be9072f088960ad752c333a3b87fd7d009653bf1a2d8a04dd8927"
+        },
+        "timing": {
+          "awake_seconds": 57.772304,
+          "cap_cpu_seconds": 95,
+          "cpu_seconds": 51.227684,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 95,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+          "log": {
+            "bytes": 100,
+            "path": "generated/jointinit83_1728/read/en1-v4-start17.1795519944716678000.log",
+            "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+          },
+          "peak_rss_bytes": 524500992,
+          "peak_sampled_lifetime_footprint_bytes": 483984272,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "v3_budget_cut_indices": [
+        0
+      ]
+    },
+    "fi0": {
+      "baseline": {
+        "archived_cpu_s": 138.728351,
+        "hits": 960,
+        "index": 11,
+        "loss": 0.11329861547073743,
+        "proposal": {
+          "bytes": 3360701,
+          "path": "generated/sealedhidden83_1723/solver/fi0-start11.json",
+          "sha256": "aac1f4b88fd96764f60299f5017d642fbb09ca861fb298fef2cb5b9c29743016"
+        },
+        "retained": true,
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/sealedhidden83_1723/solver/fi0-start11.npz",
+          "sha256": "68af5bedcb0ad65ebdd47d92a4bc73fb5c968a63671422f74478ce15f24f17eb"
+        }
+      },
+      "joint": [
+        {
+          "hits": 960,
+          "index": 17,
+          "loss": 0.03096157251385089,
+          "proposal": {
+            "bytes": 3359885,
+            "path": "generated/jointinit83_1728/fi0-v4-start17.json",
+            "sha256": "c099f860353e4ddd52b4f303d6cda70ab9797b2139aa1627eb83b8134d15c3cb"
+          },
+          "soft": {
+            "bytes": 1489186,
+            "path": "generated/jointinit83_1728/fi0-v4-start17.npz",
+            "sha256": "68ec38b56ecb8af1593e139886578e0852fab464cd1008f12c84dcaef1e0572b"
+          },
+          "timing": {
+            "awake_seconds": 61.965442,
+            "cap_cpu_seconds": 95,
+            "cpu_seconds": 50.962869,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 101,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/jointinit83_1728/read/fi0-v4-start17.1795519863039765000.log",
+              "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+            },
+            "peak_rss_bytes": 524517376,
+            "peak_sampled_lifetime_footprint_bytes": 484000656,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        },
+        {
+          "hits": 960,
+          "index": 16,
+          "loss": 0.03737796103371203,
+          "proposal": {
+            "bytes": 3360113,
+            "path": "generated/jointinit83_1728/fi0-v4-start16.json",
+            "sha256": "2b58d40ba11450de9479bcbc29c0e2b96211e1d6d215b2684a9aac20ad0ecab8"
+          },
+          "soft": {
+            "bytes": 1489186,
+            "path": "generated/jointinit83_1728/fi0-v4-start16.npz",
+            "sha256": "b3221495510ac09232de82501f651c691a8b33469385f54d955fe325f406f2aa"
+          },
+          "timing": {
+            "awake_seconds": 69.817574,
+            "cap_cpu_seconds": 95,
+            "cpu_seconds": 58.459427,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 114,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/jointinit83_1728/read/fi0-v4-start16.1795519863027934000.log",
+              "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+            },
+            "peak_rss_bytes": 681279488,
+            "peak_sampled_lifetime_footprint_bytes": 640844808,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      ],
+      "oracle_audit": [
+        {
+          "absent_rows": 0,
+          "hits": 960,
+          "index": 17,
+          "supplied_rows": 18,
+          "used_rows": 18,
+          "wrong_names": 0,
+          "wrong_rows": 0,
+          "wrong_supplied_rows": 0
+        },
+        {
+          "absent_rows": 0,
+          "hits": 960,
+          "index": 16,
+          "supplied_rows": 18,
+          "used_rows": 18,
+          "wrong_names": 0,
+          "wrong_rows": 0,
+          "wrong_supplied_rows": 0
+        }
+      ],
+      "proposal_budget_charged_cpu_s": 2239.0,
+      "proposal_cpu_s": 109.42229599999999,
+      "selected": {
+        "hits": 960,
+        "index": 17,
+        "loss": 0.03096157251385089,
+        "proposal": {
+          "bytes": 3359885,
+          "path": "generated/jointinit83_1728/fi0-v4-start17.json",
+          "sha256": "c099f860353e4ddd52b4f303d6cda70ab9797b2139aa1627eb83b8134d15c3cb"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/jointinit83_1728/fi0-v4-start17.npz",
+          "sha256": "68ec38b56ecb8af1593e139886578e0852fab464cd1008f12c84dcaef1e0572b"
+        },
+        "timing": {
+          "awake_seconds": 61.965442,
+          "cap_cpu_seconds": 95,
+          "cpu_seconds": 50.962869,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 101,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=95.000000",
+          "log": {
+            "bytes": 100,
+            "path": "generated/jointinit83_1728/read/fi0-v4-start17.1795519863039765000.log",
+            "sha256": "c0ca5ef253e3eb9026a9978708799fbfd2c4dd481cf804a5d81ce262fa179d79"
+          },
+          "peak_rss_bytes": 524517376,
+          "peak_sampled_lifetime_footprint_bytes": 484000656,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "v3_budget_cut_indices": [
+        0
+      ]
+    }
+  },
+  "remaining_awake_seconds": 13372.356,
+  "status": "COMPLETE",
+  "utc": "2026-11-24T11:35:30.648+00:00"
+}
