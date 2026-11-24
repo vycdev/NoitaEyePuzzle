@@ -1,0 +1,160 @@
+{
+  "awake_seconds": 233.349,
+  "baseline": {
+    "bytes": 26760,
+    "path": "results/hidden57_1712_20261124/FREEZE.json",
+    "sha256": "dbcc50fe1a568d5727c35c2e985433cc1573382ab65825d122e7b2943b0f2a9d"
+  },
+  "boundary": "The evaluator directory and extracted corpus subdirectory have mode 000 before search. The guarded solver receives packet and root paths only for current inputs and has an audit hook that denies access to the sealed directories.",
+  "caps": {
+    "engine": 125,
+    "proposal": 210,
+    "repair": 110,
+    "shuffle": 180
+  },
+  "cards": 57,
+  "case_launch_bounds": {
+    "en-shuffle": 225,
+    "en0": 3880,
+    "en1": 3880,
+    "fi-shuffle": 225,
+    "fi0": 3880,
+    "fi1": 3880
+  },
+  "case_order": [
+    "en0",
+    "fi0",
+    "en-shuffle",
+    "fi-shuffle",
+    "en1",
+    "fi1"
+  ],
+  "code": [
+    {
+      "bytes": 6485,
+      "path": "scripts/s57_1725_run.py",
+      "sha256": "155df04b55d7888e993481ce1cb4022acd6659a886b082f8d55751d96bb835a0"
+    },
+    {
+      "bytes": 689,
+      "path": "scripts/s57_1725_exec.py",
+      "sha256": "2c1a026d54d56b4a71d52b29d7ebbcf46032a247697258e7121aacd11fcf9904"
+    },
+    {
+      "bytes": 2079,
+      "path": "scripts/s57_1725_worker.py",
+      "sha256": "63aa9a153edad5ef357c1f32d1f87496c6031c3278c3745762d8b3f3c9e50723"
+    },
+    {
+      "bytes": 9380,
+      "path": "scripts/s57_1725_packets.py",
+      "sha256": "d90c4c90f3da76d55821dd792eea503700338f1489aa39b56b5719c09cd5688e"
+    },
+    {
+      "bytes": 18294,
+      "path": "scripts/s57_1725_panel.py",
+      "sha256": "41d9b263c894e5ad5d527f38e71b57054e616089b76cac72c3e5e121451daf37"
+    }
+  ],
+  "cuts": [
+    85,
+    88,
+    103,
+    87,
+    120,
+    108,
+    103,
+    105,
+    100
+  ],
+  "forecast": {
+    "en": 2057,
+    "fi": 1945,
+    "panel": 8364,
+    "shuffle": 180
+  },
+  "forecast_source": {
+    "bytes": 545,
+    "path": "results/ladder57_1722_20261124/STAGE3.json",
+    "sha256": "ef85c89a7542e2673a6cf690dba1fe32977212b332022c0feeaf2e7be2eff3bf"
+  },
+  "frozen_code": [
+    {
+      "bytes": 4783,
+      "path": "scripts/rn1718_develop.py",
+      "sha256": "987ad49c5d7fc077fff82a4ac3d12881f0a6a80ed4b16384c8c824e7743e7688"
+    },
+    {
+      "bytes": 8456,
+      "path": "scripts/rn1718_names.py",
+      "sha256": "509da12d627b281267869523b638200783b1b122a31083c401d4e111a686d0dc"
+    },
+    {
+      "bytes": 2982,
+      "path": "scripts/rn1718_oracle.py",
+      "sha256": "163b7f909088706c6693324fd5c0098e9ceee20d9ea6d816cc43a50409544128"
+    },
+    {
+      "bytes": 5702,
+      "path": "scripts/rn1718_packets.py",
+      "sha256": "a0ffa18f40c063ec1ce6cdcea308de0f2489eceeceff9edb9b95dedbffe238c1"
+    },
+    {
+      "bytes": 10554,
+      "path": "scripts/rn1718_panel.py",
+      "sha256": "118de91a98f282e2264cce3617b1be66bc7f7e606194d42a4ee2ac8a0c2c60d0"
+    },
+    {
+      "bytes": 10127,
+      "path": "scripts/rn1718_run.py",
+      "sha256": "6a115cd9bb5371712363088e61e353219a0206052929a9328b3095f8fb9ab655"
+    },
+    {
+      "bytes": 577,
+      "path": "scripts/rn1718_worker.py",
+      "sha256": "15829b438c5bd9c8c311a130fe41b32951a0f4952fde403ded3565be9725d664"
+    }
+  ],
+  "generation_cap": 600,
+  "generator": "1712 source and key draw and matched-suffix shuffle, with the 1722 899-letter mask. Use two local editions per language, fresh 63-bit seeds, disjoint offsets within used editions, four distinct full texts, and one shuffle matched to each first plant.",
+  "handoff_awake_seconds": 60,
+  "hidden": 128,
+  "inherited_revision": "67f6a582d",
+  "law": "L1249",
+  "memory_source": {
+    "bytes": 3583,
+    "path": "scripts/lp1722_memory.c",
+    "sha256": "022fb5e3e1b2d34407315b7a834321f83426e8bf2e31dc2eea1bed08d9bd7938"
+  },
+  "miss_oracles": "Compare selected and planted reset names and move rows. Replay supplied paths with either component fixed and both fixed. Count used and total planted rows missing from stored candidate menus separately.",
+  "names_awake_seconds": 180,
+  "optional": "Only after all six decisions are pushed and graded, allow one fresh opened English 840-letter plant and its shuffle if the measured forecast plus the reserve fits.",
+  "optional_generation_cap": 360,
+  "pass_rule": {
+    "certify_every_residual": true,
+    "exact_reencryptions": 9,
+    "full_shuffle_budget": true,
+    "minimum_correct": 1007,
+    "qualifying_plants": 3,
+    "require_legal_key": true,
+    "scope": "Synthetic 57-card L1249 practice with 899 supplied letters",
+    "shuffles_with_key": 0,
+    "total": 1027
+  },
+  "pipeline": "v3",
+  "remaining_awake_seconds": 14166.651,
+  "reserve_awake_seconds": 1500,
+  "rss_limit_bytes": 5368709120,
+  "solver_sequence": "16 starts, v2 glyph-path reranking, v3 reset reassignment, engine, then exact row repair on engine cap or error. Each shuffle receives the full inherited proof allocation and the first plant's selected proposal.",
+  "starts": 16,
+  "status": "FROZEN_BEFORE_PACKET_GENERATION",
+  "supplied": 899,
+  "two_session_rule": "Continue any remaining cases in the next lane 3 step in the same order and under the same freeze. Grade only after all six decisions are on origin main.",
+  "utc": "2026-11-24T09:10:09.349+00:00",
+  "v3": {
+    "bytes": 2530,
+    "path": "results/rename57_1718_20261124/FREEZE_V3.json",
+    "sha256": "edaf2b66ca4b56067a4fdadbc2cc3a0d121d561fcd7adb9e747f8f3515710cdf"
+  },
+  "worker_count": 1
+}
