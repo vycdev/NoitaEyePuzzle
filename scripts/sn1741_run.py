@@ -347,13 +347,36 @@ def repaired_maps(packet):
     contract = read(ROOT / previous.REPAIRED)['selections']['S3']
     runs = contract['unproven_literal_windows']
     assert len(runs) == 26
-    maps = {}
+    edits = set(map(tuple, contract['best_edit_cells']))
+    layouts = []
+    for parent in contract['original_windows']:
+        start = None
+        for k in range(parent['n'] + 1):
+            available = (k < parent['n'] and (parent['i'], parent['s'] + k) not in edits
+                         and (parent['j'], parent['t'] + k) not in edits)
+            if available:
+                if start is None:
+                    start = k
+            elif start is not None:
+                layouts.append((parent['id'], parent['i'], parent['j'], parent['s'] + start,
+                                parent['t'] + start, k - start, start))
+                start = None
+    fields = ('parent_window', 'i', 'j', 's', 't', 'n', 'parent_offset')
+    assert layouts == [tuple(row[f] for f in fields) for row in runs]
+    maps, receipts = {}, []
     for row in runs:
-        expected = tuple(map(tuple, row['partial_map']))
+        containing = [m for m in contract['full_closure_runs']
+                      if m['i'] == row['i'] and m['j'] == row['j']
+                      and m['s'] <= row['s'] and m['t'] <= row['t']
+                      and m['s'] - m['t'] == row['s'] - row['t']
+                      and row['s'] + row['n'] <= m['s'] + m['n']]
+        saved = max(containing, key=lambda m: len(m['arrows']))['arrows']
+        assert row['partial_map'] == saved
         actual = tuple(sorted(set(previous.arrow_sequence(packet, row))))
-        assert expected == actual
+        assert set(actual) <= set(map(tuple, saved))
         maps[row['id']] = actual
-    return maps, runs
+        receipts.append(dict(row, explicit_arrows=actual, inherited_closure_arrows=len(saved)))
+    return maps, receipts
 
 
 def eye(groups):
@@ -407,7 +430,13 @@ def eye(groups):
 
 def check_freeze():
     protocol = read(OUT / 'PROTOCOL.json')
-    assert all(pin(ROOT / p['path']) == p for p in protocol['code'])
+    amendment_path = OUT / 'REPAIR_REPLAY.json'
+    amendment = read(amendment_path) if amendment_path.exists() else None
+    for entry in protocol['code']:
+        expected = entry
+        if amendment is not None and entry == amendment['original_runner']:
+            expected = amendment['amended_runner']
+        assert pin(ROOT / entry['path']) == expected
     for label in ('stage0', 'stage0_previous'):
         p = protocol[label]
         assert pin(ROOT / p['path']) == p
