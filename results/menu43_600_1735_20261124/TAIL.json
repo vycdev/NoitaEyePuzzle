@@ -1,0 +1,182 @@
+{
+  "awake_seconds": 14038.45,
+  "closeout_reserve_awake_s": 360,
+  "parent": {
+    "bytes": 20599,
+    "path": "results/menu43_600_1735_20261124/STAGE3.json",
+    "sha256": "4e0c2c93a1b9f2df988eb8194fe94617b653e9149bf8c4e425e73b0edb3cbcf3"
+  },
+  "remaining_awake_seconds": 361.55,
+  "results": {
+    "m43-opened-en0-600.m43-v2-tail": {
+      "active_pins": [],
+      "cpu_s": 845.585,
+      "cutoffs": {
+        "1": 128,
+        "10": 2,
+        "11": 128,
+        "12": 128,
+        "13": null,
+        "14": null,
+        "15": null,
+        "16": 8,
+        "17": null,
+        "18": 128,
+        "19": 128,
+        "2": 128,
+        "20": 128,
+        "21": 128,
+        "22": null,
+        "23": 32,
+        "24": 128,
+        "25": 2,
+        "26": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": 128,
+        "9": 2
+      },
+      "exact_cnf": {
+        "clauses": 6770134,
+        "literals": 20316354,
+        "variables": 848711
+      },
+      "grade": {
+        "ciphertext_equivalent": false,
+        "correct": null,
+        "qualifying": false,
+        "route": null,
+        "total": 1027
+      },
+      "menu_cnf": {
+        "clauses": 6917426,
+        "literals": 20623484,
+        "variables": 852151
+      },
+      "menu_cpu_s": 21.702352,
+      "primary": {
+        "available_before_closeout_s": 862.0153774577193,
+        "awake_seconds": 862.455061,
+        "cap_awake_seconds": 862.0153774577193,
+        "cpu_seconds": 823.8830469999999,
+        "entry": "ld1719_worker.py",
+        "finished_utc": "2026-11-24T20:16:48.500+00:00",
+        "free_bytes_before": 153600000000,
+        "label": "m43-opened-en0-600.m43-v2-tail-primary",
+        "launched_utc": "2026-11-24T20:02:26.041+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/menu43_600_1735/tmp/m43-opened-en0-600.m43-v2-tail-primary-1073458767.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "nominal_engine_cap_awake_s": 1800,
+        "peak_rss_bytes": 3989733376,
+        "peak_sampled_threads": 1,
+        "pid": 25420,
+        "reaped": true,
+        "returncode": -9,
+        "watchdog": "time"
+      },
+      "repair": null,
+      "status": "GLOBAL_TIME_LIMIT",
+      "v2": null
+    },
+    "m43-opened-fi0-600.frozen-tail": {
+      "active_pins": null,
+      "cpu_s": 68.667,
+      "cutoffs": {
+        "1": 2,
+        "10": 2,
+        "11": 2,
+        "12": 2,
+        "13": 2,
+        "14": 2,
+        "15": 2,
+        "16": 2,
+        "17": 2,
+        "18": 2,
+        "19": 2,
+        "2": 2,
+        "20": 2,
+        "21": 2,
+        "22": 2,
+        "23": 2,
+        "24": 2,
+        "25": 2,
+        "26": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2
+      },
+      "exact_cnf": {
+        "clauses": 6494975,
+        "literals": 19442686,
+        "variables": 818456
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "exact_move_rows": 19,
+        "exact_reset_names": 43,
+        "forward": true,
+        "hidden": 427,
+        "hidden_correct": 427,
+        "key": {
+          "bytes": 22058,
+          "path": "generated/menu43_600_1735/runs/m43-opened-fi0-600.frozen-tail.selected-key.json",
+          "sha256": "2cc7180d22fc70215ac4976628690227d74ca592fcb1d7d9bf5e910f13ef6536"
+        },
+        "messages": 9,
+        "qualifying": true,
+        "residuals": [],
+        "reverse": true,
+        "route": "engine",
+        "text_sha256": "ae5ad7a8c703e7b2815411ef841bda4b4307b9d2cb653ca726e32840dc983c80",
+        "total": 1027
+      },
+      "menu_cnf": {
+        "clauses": 6641739,
+        "literals": 19748252,
+        "variables": 821896
+      },
+      "menu_cpu_s": 0,
+      "primary": {
+        "available_before_closeout_s": 932.7515888747294,
+        "awake_seconds": 70.661459,
+        "cap_awake_seconds": 932.7515888747294,
+        "cpu_seconds": 68.667138,
+        "entry": "ld1719_worker.py",
+        "finished_utc": "2026-11-24T20:02:25.967+00:00",
+        "free_bytes_before": 153600000000,
+        "label": "m43-opened-fi0-600.frozen-tail-primary",
+        "launched_utc": "2026-11-24T20:01:15.305+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/menu43_600_1735/tmp/m43-opened-fi0-600.frozen-tail-primary-1073388030.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "nominal_engine_cap_awake_s": 1800,
+        "peak_rss_bytes": 2409398272,
+        "peak_sampled_threads": 1,
+        "pid": 25165,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      },
+      "repair": null,
+      "status": "REPLAY",
+      "v2": null
+    }
+  },
+  "skipped": {},
+  "status": "COMPLETE",
+  "utc": "2026-11-24T20:16:48.511+00:00"
+}
