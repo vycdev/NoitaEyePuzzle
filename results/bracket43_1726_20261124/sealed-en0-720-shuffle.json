@@ -1,0 +1,275 @@
+{
+  "awake_seconds": 1718.009,
+  "case": {
+    "awake_seconds": 444.6467552918475,
+    "bound_proved": 0,
+    "events": [
+      {
+        "arm": "prefix-cores",
+        "awake_seconds": 0.4423,
+        "seed_cores": 4
+      },
+      {
+        "arm": "shared-build",
+        "awake_seconds": 21.772,
+        "verdict": "BUILT"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 30.3149,
+        "bound": 1,
+        "core_size": null,
+        "query_seconds": 8.512952042045072,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 44.8898,
+        "bound": 2,
+        "core_size": null,
+        "query_seconds": 14.5715376669541,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 60.2895,
+        "bound": 3,
+        "core_size": null,
+        "query_seconds": 15.396498833084479,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 88.5662,
+        "bound": 4,
+        "core_size": null,
+        "query_seconds": 28.266755582997575,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 116.8078,
+        "bound": 6,
+        "core_size": null,
+        "query_seconds": 28.238322708988562,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 117.6771,
+        "core_size": 9,
+        "pins_dropped": [],
+        "rows_freed": [],
+        "rows_widened": [
+          2,
+          4,
+          6,
+          7,
+          8,
+          13,
+          19,
+          22,
+          26
+        ],
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 117.967,
+        "core_size": 13,
+        "pins_dropped": [],
+        "rows_freed": [],
+        "rows_widened": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          13,
+          14,
+          17,
+          19,
+          22,
+          24,
+          26
+        ],
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 120.057,
+        "core_size": 16,
+        "pins_dropped": [],
+        "rows_freed": [],
+        "rows_widened": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          12,
+          13,
+          14,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24,
+          26
+        ],
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 158.1974,
+        "core_size": 21,
+        "pins_dropped": [],
+        "rows_freed": [
+          2,
+          4,
+          6,
+          7,
+          8,
+          13,
+          19,
+          22,
+          26
+        ],
+        "rows_widened": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          26
+        ],
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 184.8539,
+        "restricted_rows": 17,
+        "verdict": "TIME_CAP"
+      }
+    ],
+    "exact_row_bound": 6,
+    "first": {
+      "bytes": 1753263,
+      "path": "generated/bracket43_1726/runs/bk1726_sealed-en0-720.first.json",
+      "sha256": "bd74d9731884897180fd8b0c1e6481544c8e9060a6b88416c9905e179829c0bf"
+    },
+    "formula": {
+      "calls": 1343,
+      "candidate_keys": 0,
+      "cnf": {
+        "clauses": 4272841,
+        "literals": 12772811,
+        "variables": 517556
+      },
+      "failed_path_clause_sizes": {},
+      "failed_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "rejected_suffix_paths": 0,
+      "sat": {
+        "conflicts": 603259,
+        "decisions": 1934452,
+        "propagations": 597301329,
+        "restarts": 52851
+      }
+    },
+    "lower_bound": 1,
+    "matched_selection": {
+      "first": {
+        "bytes": 1753263,
+        "path": "generated/bracket43_1726/runs/bk1726_sealed-en0-720.first.json",
+        "sha256": "bd74d9731884897180fd8b0c1e6481544c8e9060a6b88416c9905e179829c0bf"
+      },
+      "prefix_hits": 718
+    },
+    "mode": "shuffle",
+    "raw": {
+      "bytes": 4056,
+      "path": "generated/bracket43_1726/runs/bk1726_sealed-en0-720-shuffle.proof.json",
+      "sha256": "2628ac080f3cbc2be83ab286b2d813aa49468fabd955ea95504ba4789eafde2b"
+    },
+    "scope": "unresolved",
+    "status": "TIME_CAP",
+    "tag": "sealed-en0-720-shuffle",
+    "timing": {
+      "awake_seconds": 480.34841,
+      "cap_awake_seconds": 480,
+      "cpu_seconds": 467.053364,
+      "entry": "ld1719_worker.py",
+      "finished_utc": "2026-11-24T14:56:00.997+00:00",
+      "free_bytes_before": 156876800000,
+      "label": "sealed-en0-720-shuffle.proof",
+      "launched_utc": "2026-11-24T14:48:00.646+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/bracket43_1726/tmp/sealed-en0-720-shuffle.proof-1054593454.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 2373500928,
+      "peak_sampled_threads": 1,
+      "pid": 27629,
+      "reaped": true,
+      "returncode": -9,
+      "watchdog": "time"
+    },
+    "watchdog_cap": true
+  },
+  "cpu_seconds": 467.053,
+  "input": {
+    "language": "en",
+    "packet": {
+      "bytes": 21797,
+      "path": "generated/bracket43_1726/packets/ld1719_sealed-en0-720-shuffle.packet.json",
+      "sha256": "bd1af153e408d20a07970f6c4717462b07b3fc0af55acb03b27a55fbd0be9bde"
+    },
+    "root": {
+      "bytes": 509936,
+      "path": "generated/bracket43_1726/packets/ld1719_sealed-en0-720-shuffle.root.json",
+      "sha256": "bfae04d1850cd41badd8ff4aa0990c96adfced3bdc36f43988e23e206b165af8"
+    },
+    "supplied": 720
+  },
+  "input_commit": "cd5c4650cf5a83932ea9724906b2638a66368ec6",
+  "key": null,
+  "label": "en0-shuffle",
+  "physical": null,
+  "proposal_hits": 718,
+  "remaining_awake_seconds": 12681.991,
+  "route": "shuffle",
+  "session": 3,
+  "status": "TIME_CAP",
+  "supplied_replay": 0,
+  "utc": "2026-11-24T14:56:01.017+00:00",
+  "witness": null
+}
