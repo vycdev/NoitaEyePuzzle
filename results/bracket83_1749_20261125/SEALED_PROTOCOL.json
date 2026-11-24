@@ -1,0 +1,192 @@
+{
+  "all_caps_expected_awake_s": 15112,
+  "awake_seconds": 6247.784,
+  "bracket_commit": "c964e830549365da2c162fb192f3872095d9c612",
+  "cutoff_report_only": 30,
+  "frozen_v4w": {
+    "bytes": 7472,
+    "path": "results/sealed83_840_1739_20261124/V4W_FREEZE.json",
+    "sha256": "52587c77dae0990190d7c10464e7f0e1b696cf662a25e78acc24e988ccc2cfe2"
+  },
+  "handoff": {
+    "max_sessions": 2,
+    "reserve_awake_s": 420,
+    "rule": "Use the already published order, inputs and budgets. Checkpoint and push any handoff. Resume only the first unresolved case and later cases. Grade only after all six ordered decisions are pushed.",
+    "session2_hard_awake_s": 14400
+  },
+  "order": [
+    "en0",
+    "fi0",
+    "en-shuffle",
+    "fi-shuffle",
+    "en1",
+    "fi1"
+  ],
+  "proposal_expected_awake_s": 973,
+  "qualification": {
+    "exact_messages": 9,
+    "plant_total": 4,
+    "require_both_shuffles_keyless": true,
+    "required_correct": 1007,
+    "required_plants": 3
+  },
+  "r_star": 720,
+  "reader": {
+    "cpu_seconds": 1500,
+    "memory_limit_bytes": 5368709120,
+    "phases": [
+      [
+        "repair",
+        360
+      ],
+      [
+        "v2",
+        60
+      ],
+      [
+        "repair_v2",
+        360
+      ],
+      [
+        "engine",
+        1500
+      ]
+    ],
+    "ranked_memory_limit_bytes": 4831838208,
+    "shuffle_rule": "Spend the full allowance or reach a terminal legal key or proof. Allow the inherited 0.05 CPU-second residual threshold."
+  },
+  "reader_admission_awake_s": 1800,
+  "remaining_awake_seconds": 8152.216,
+  "reserve_awake_s": 420,
+  "reuse": {
+    "applies_to": {
+      "en-shuffle": "en0",
+      "fi-shuffle": "fi0"
+    },
+    "dependencies": "Both use the same pinned executable, schedule, assets and deterministic continuation from start 17.",
+    "enabled": true,
+    "input_rule": "Match sizes and SHA-256 hashes for the complete canonical proposer packet and exact root bytes.",
+    "projection": "Use the frozen schema and replace only ciphertext positions with no supplied letter by zero.",
+    "reading": "The shuffle reader always receives its own full packet and its own read budget."
+  },
+  "script": {
+    "bytes": 11048,
+    "path": "scripts/s83_1749_sealed.py",
+    "sha256": "3acaa07b6c4a45db04dd364966c0b6cb3b60cb16a5cd21da687cb5d8901cbde5"
+  },
+  "session": 1,
+  "solver_scope": "Only the current synthetic solver packet and frozen search assets.",
+  "split_may_be_needed": true,
+  "stage2_books": {
+    "en0": {
+      "ebook": 1661,
+      "normalized_sha256": "228d3e6b98b31ca602da810b8b48221e75e67bb6a727096f5960db39db6e841e",
+      "source": {
+        "bytes": 594941,
+        "path": "generated/bracket83_1749/sources/pg1661.txt",
+        "sha256": "2a0ce5568625a304f54fbb6bfdeeadf527a1437254b5f0e06b5a9e233d4784a2"
+      },
+      "title": "The Adventures of Sherlock Holmes",
+      "url": "https://raw.githubusercontent.com/GITenberg/The-Adventures-of-Sherlock-Holmes_1661/master/1661.txt"
+    },
+    "en1": {
+      "ebook": 35,
+      "normalized_sha256": "50173762d90661bd0d7d8d4896aa0de69ce0dc8d57f62d4a96a250d8d426e0e0",
+      "source": {
+        "bytes": 201930,
+        "path": "generated/bracket83_1749/sources/pg35.txt",
+        "sha256": "e2a41e811f74fba738384f6fdd39d1f426901f5857009bf3977cfb128d348fe4"
+      },
+      "title": "The Time Machine",
+      "url": "https://raw.githubusercontent.com/GITenberg/The-Time-Machine_35/master/35.txt"
+    },
+    "fi0": {
+      "ebook": 12780,
+      "normalized_sha256": "95c7b341a32321b31dc67d1978185ca05e02c79ee6ce7c42489a0dc3f6a01a5b",
+      "source": {
+        "bytes": 430180,
+        "path": "generated/sealed57_1709/assets/ws1709_fi0-book.txt",
+        "sha256": "c63d1e61da4a47804492aebd7d27c6e7f21deee2bcae7cecd751e5b58c3f7880"
+      },
+      "title": "Laulu tulipunaisesta kukasta",
+      "url": "https://raw.githubusercontent.com/GITenberg/Laulu-tulipunaisesta-kukasta_12780/master/12780-8.txt"
+    },
+    "fi1": {
+      "ebook": 11879,
+      "normalized_sha256": "99d7af3ff4a13fa9c915bf659fd7828f636501d37a1df6f40df65795658f888b",
+      "source": {
+        "bytes": 378410,
+        "path": "generated/sealed57_1709/assets/ws1709_fi1-book.txt",
+        "sha256": "31180c6d880937fed2ae0a42fa613bf68c819afad694bbe168aaadb4ae42a915"
+      },
+      "title": "Vaaralla",
+      "url": "https://raw.githubusercontent.com/GITenberg/VaarallaKuvia-laitakaupungilta_11879/master/11879-8.txt"
+    },
+    "open-en": {
+      "ebook": 2701,
+      "normalized_sha256": "4318796517a5a748001d81bc2d3ace9000ef193f2fe6630730a213895d868d33",
+      "source": {
+        "bytes": 1257304,
+        "path": "generated/bracket83_1749/sources/pg2701.txt",
+        "sha256": "f17ab08e0ad8c6e43d1e85e3cdae4e1b617ae35069cee7db8dcd457c87b1ec76"
+      },
+      "title": "Moby Dick",
+      "url": "https://raw.githubusercontent.com/GITenberg/Moby-Dick--Or-The-Whale_2701/master/2701.txt"
+    },
+    "open-fi": {
+      "ebook": 45046,
+      "normalized_sha256": "923eeacb3f9e164da3a7b5ce2861934a3fa416de05ba750d61ce3f7a0a88c59e",
+      "source": {
+        "bytes": 539923,
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      },
+      "title": "Koti-satuja Lapsille ja Nuorisolle",
+      "url": null
+    }
+  },
+  "status": "FROZEN_BEFORE_DRAW",
+  "utc": "2026-11-24T23:52:37.811+00:00",
+  "work_counts": {
+    "all_scheduled_starts": 19,
+    "bridge_sweeps": {
+      "16": 6,
+      "17": 8
+    },
+    "clocks": "Telemetry only for work proposals",
+    "iterations_per_legacy_start_1_to_15": 160,
+    "nominal_total_loop_iterations": 3128,
+    "polishing_horizons": [
+      30,
+      60,
+      95,
+      135,
+      135,
+      135
+    ],
+    "polishing_row_sweeps_max": 6,
+    "shared_cap": "Run all 19 entries of this fixed vector",
+    "start_0_iterations_per_restart": 160,
+    "start_0_restarts": 3,
+    "stop_on_no_changes": true,
+    "tree_iterations": {
+      "16": [
+        12,
+        16,
+        20,
+        28
+      ],
+      "17": [
+        22,
+        54
+      ],
+      "18": [
+        24,
+        24,
+        24,
+        24
+      ]
+    }
+  },
+  "workers": 2
+}
