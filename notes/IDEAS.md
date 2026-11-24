@@ -4,13 +4,13 @@ Sixteen starting guesses improved how well the archived English and Finnish prac
 The search verified readable English and Finnish practice text by reproducing all nine encrypted messages for each.
 The shuffled English copy ran out of time without yielding a key.
 All four fresh practice puzzles verified exactly, and all four shuffled copies ran out of time without yielding a key.
-The next step is to apply the frozen 16-start search and exact row repair to the 83-card Finnish whole-text practice case.
+The next test will try the same method on a Finnish practice puzzle with eighty-three cards.
 
 ## Step 1709 · SEALED57
 
 | Tier 1 ID | Hypothesis and test | Result |
 | --- | --- | --- |
-| 1709-SEALED57-OPEN | Select by physical replay among 16 starts, then attempt exact whole-text repair under the archived rules. | English 1022/1,027 and Finnish 1027/1,027 after selection. 2/2 opened certificates. English shuffle capped, unresolved. |
+| 1709-SEALED57-OPEN | Select by physical replay among 16 starts, then attempt exact whole-text repair under the archived rules. | English 1,022/1,027 and Finnish 1,027/1,027 after selection. 2/2 opened certificates. English shuffle capped, unresolved. |
 | 1709-SEALED57-PANEL | Freeze the workflow and check fresh supplied-text cases and matched suffix shuffles. | PASS. 4/4 exact. Zero keys and zero proofs of keylessness across four capped controls. |
 
 [Report](SEALED57_20261123.md)
