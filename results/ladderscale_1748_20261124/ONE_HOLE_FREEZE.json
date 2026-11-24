@@ -1,0 +1,286 @@
+{
+  "a43_identity_compatibility": "For n>=28, a remains 27. For n<28 counts are code tokens; source comparisons confound alphabet with deck size.",
+  "adaptations": "Task-local floor alphabet and zero-length prefix accommodation. Empty messages provide no smoother observations, empty bridge sums are zero. A proposal phase that cannot finish all starts within the rung is capped.",
+  "assets": {
+    "exact": {
+      "generated": {
+        "bytes": 27462,
+        "path": "generated/ladderscale_1748/work/ls1748_count.cpp",
+        "sha256": "b2f18562af6c782322b83d9e332d897c4f16223e25a625557a13bb26ba0ec33f"
+      },
+      "library": {
+        "bytes": 98568,
+        "path": "generated/ladderscale_1748/work/assets/count.dylib",
+        "sha256": "e8321b1c533eddf80a52348c086032da809c1fc4ad204db6ae6548f9e04ca39d"
+      },
+      "source": {
+        "bytes": 26799,
+        "path": "scripts/dr43_1747_rows.cpp",
+        "sha256": "3a81dafc9c6ee19165a3a392e57686b889fffc0447e63704ae23af933a0b45ac"
+      }
+    },
+    "panel": {
+      "S_en.bin": {
+        "bytes": 119206296,
+        "path": "generated/ladderscale_1748/work/assets/S_en.bin",
+        "sha256": "5d5e2e81536f1e0ffe24f5da1ef279a12b074f50e8b1998c3f9e0b560d83c459"
+      },
+      "S_fi.bin": {
+        "bytes": 119206296,
+        "path": "generated/ladderscale_1748/work/assets/S_fi.bin",
+        "sha256": "93141c84880817af173b450941d7e3f64e502a6f41948c882c55a150914b8a86"
+      },
+      "deadline.dylib": {
+        "bytes": 34240,
+        "path": "generated/ladderscale_1748/work/assets/deadline.dylib",
+        "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+      },
+      "lm_en.bin": {
+        "bytes": 4415040,
+        "path": "generated/ladderscale_1748/work/assets/lm_en.bin",
+        "sha256": "0c1b222bf22a2769f74af7ea86cca4b9821f0e17496e10850d42f2e294961278"
+      },
+      "lm_fi.bin": {
+        "bytes": 4415040,
+        "path": "generated/ladderscale_1748/work/assets/lm_fi.bin",
+        "sha256": "c1ee343198c1f1b2f52f165844884b874edd621281d66626101d02f7372241ca"
+      },
+      "memory.dylib": {
+        "bytes": 51872,
+        "path": "generated/ladderscale_1748/work/assets/memory.dylib",
+        "sha256": "ff119b2e73ce303a8c064e0929ea631dd286deb2726da48b542e3bc6d4429c8f"
+      },
+      "rank.dylib": {
+        "bytes": 35672,
+        "path": "generated/ladderscale_1748/work/assets/rank.dylib",
+        "sha256": "40e5c7ca4e299fdb9440c93977c9f5cc80d07671a1cb40e36173479f026da363"
+      },
+      "root_export": {
+        "bytes": 411608,
+        "path": "generated/ladderscale_1748/work/assets/root_export",
+        "sha256": "581508786779ed6addea575f7db7010a51d2dffcad8aa35b768d856a84c344ad"
+      },
+      "sp1710_root.dylib": {
+        "bytes": 411568,
+        "path": "generated/ladderscale_1748/work/assets/sp1710_root.dylib",
+        "sha256": "70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591"
+      }
+    }
+  },
+  "budgets": {
+    "11": {
+      "engine_s": 53,
+      "repair_s": 34,
+      "rerank_s": 19,
+      "root_s": 19,
+      "rung_s": 165,
+      "shuffle_s": 69,
+      "start_s": 15
+    },
+    "13": {
+      "engine_s": 59,
+      "repair_s": 38,
+      "rerank_s": 21,
+      "root_s": 21,
+      "rung_s": 175,
+      "shuffle_s": 77,
+      "start_s": 17
+    },
+    "19": {
+      "engine_s": 77,
+      "repair_s": 50,
+      "rerank_s": 27,
+      "root_s": 27,
+      "rung_s": 205,
+      "shuffle_s": 101,
+      "start_s": 23
+    },
+    "27": {
+      "engine_s": 101,
+      "repair_s": 66,
+      "rerank_s": 35,
+      "root_s": 35,
+      "rung_s": 245,
+      "shuffle_s": 133,
+      "start_s": 31
+    },
+    "33": {
+      "engine_s": 119,
+      "repair_s": 78,
+      "rerank_s": 41,
+      "root_s": 41,
+      "rung_s": 275,
+      "shuffle_s": 157,
+      "start_s": 37
+    },
+    "43": {
+      "engine_s": 149,
+      "repair_s": 98,
+      "rerank_s": 51,
+      "root_s": 51,
+      "rung_s": 325,
+      "shuffle_s": 197,
+      "start_s": 47
+    },
+    "7": {
+      "engine_s": 41,
+      "repair_s": 26,
+      "rerank_s": 15,
+      "root_s": 15,
+      "rung_s": 145,
+      "shuffle_s": 53,
+      "start_s": 11
+    },
+    "83": {
+      "engine_s": 269,
+      "repair_s": 178,
+      "rerank_s": 60,
+      "root_s": 91,
+      "rung_s": 525,
+      "shuffle_s": 357,
+      "start_s": 87
+    },
+    "9": {
+      "engine_s": 47,
+      "repair_s": 30,
+      "rerank_s": 17,
+      "root_s": 17,
+      "rung_s": 155,
+      "shuffle_s": 61,
+      "start_s": 13
+    }
+  },
+  "code": [
+    {
+      "bytes": 10618,
+      "path": "scripts/ls1748_count.py",
+      "sha256": "78a628985bcf98f725f3bfdd36b5877bb6b9a2485c4e371fe50290147b788edf"
+    },
+    {
+      "bytes": 10060,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "22193bda065a1075bbcff7dca1e0d45840d3aee6dba799748fe00fef36f69340"
+    },
+    {
+      "bytes": 13393,
+      "path": "scripts/ls1748_ladder.py",
+      "sha256": "51a4f417037c02d579f46b559d4fe7a2725ea772b466695e0d60c87d059a44ea"
+    },
+    {
+      "bytes": 7211,
+      "path": "scripts/ls1748_run.py",
+      "sha256": "265f4ad14f9cf2f581c314d4425fe88d50861964ea20a8685a1de4d4d8db6837"
+    },
+    {
+      "bytes": 3611,
+      "path": "scripts/ls1748_worker.py",
+      "sha256": "30c5c84685b757d9f313efe709a47196bab228789eb6119b6d04efc67756a5ac"
+    }
+  ],
+  "exact": {
+    "awake_s": 54,
+    "cpu_s": 45,
+    "distinct_limit": 50000,
+    "n": [
+      7,
+      9,
+      11
+    ],
+    "rule": "Every legal named reset and every legal row is free except identity for x=0. Count full nine-message compatible keys, deduplicate complete texts as bytes, and score trigram mean log2 probability on flattened text. Train on the first sixth of the normalized English book with add-0.5. Freeze the floor at the fifth percentile of 1027-token nonoverlapping chunks from the next twelfth, minus 0.25 bits per token.",
+    "rungs": [
+      0,
+      50,
+      100,
+      200,
+      400
+    ],
+    "thresholds": {
+      "11": [
+        -2.4933890658039655,
+        122
+      ],
+      "7": [
+        -2.187360052930838,
+        155
+      ],
+      "9": [
+        -2.338803166286384,
+        137
+      ]
+    }
+  },
+  "fits": "Compare affine fits against n and uniform legal key bits/9. Use first crossing intervals and right-censor failures above 600. Restrict to the panel family, marking opened/sealed. Give descriptive endpoint sensitivity; exclude held-out 83 from extrapolation and report its known result separately.",
+  "grading": "First submitted key, at least 1007/1027 correct coded tokens and exact legal independent forward, backward and decode replay on all nine messages. Every residual is certified by identical full ciphertext. Shuffle requires proved keylessness for a zero-letter commitment. Never run actual input.",
+  "inputs": [
+    {
+      "bytes": 30054,
+      "path": "results/shuffleproof43_1710_20261123/FREEZE.json",
+      "sha256": "7e514860a88612ea6057b6b8b3ee61e178bc8c8d1abe7c590269bf3754bf55c1"
+    },
+    {
+      "bytes": 28243,
+      "path": "results/bracket43_1726_20261124/FREEZE.json",
+      "sha256": "e3e350c581400ab269f55c02a621f117d85fdfeb3665b13772b99b94b6b212c9"
+    },
+    {
+      "bytes": 1379,
+      "path": "results/near_class_replication_20261025/SOURCES.json",
+      "sha256": "2bd7b13a8a7b53db261a02d50fcd7c8087e3e9c8ba118006c95ab4d195cd5492"
+    },
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 244220,
+      "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+      "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+    },
+    {
+      "bytes": 2979,
+      "path": "results/handoff57_1715_20261124/PREREGISTRATION.json",
+      "sha256": "0796ae476d350c83e3a21c3d115517a205e3a7c5d90bcded7295d667da053932"
+    }
+  ],
+  "ladder": {
+    "optional": 33,
+    "panel": "Fresh opened EN and FI at each size, first qualified rung per plant. Proof uses a matched shuffle of the plant at the size's lowest successful rung, breaking ties in the fixed EN/FI order.",
+    "pilot": "One separate opened EN 13-card plant must qualify at 600.",
+    "rungs": [
+      0,
+      100,
+      200,
+      400,
+      600
+    ],
+    "sizes": [
+      13,
+      19,
+      27
+    ]
+  },
+  "layout": "a=min(27,n-1); site[x]=floor(n*x/a). One hole is needed for legal row zero. The 27-symbol historical alphabet uses its original indexes. For smaller a, encode rare normalized letters as escape plus two fixed base-(a-1) digits before the inherited source tree and copy edits. Count coded tokens as letters.",
+  "owner_gate_credit": false,
+  "pipeline": "1726/1733 panel: all 16 starts with original selector, 1699 engine, 1710 exact repair, 1715 rerank on repair cap, one matched shuffle proof",
+  "run_seed": "First 8 bytes of SHA-256('LADDERSCALE1748/' + label), big-endian",
+  "shuffle": "Protect 185 background positions and every supplied token. Per message, use 40 times the eligible count of seeded random two-site swaps, accepting only moves preserving the no-adjacent-repeat rule. Preserve per-message histograms.",
+  "source": "Pinned public 1400 and 11940 Gutenberg corpora. Use the last 75% of each normalized book. Use the 1279 P geometry and S3 edits. Reject collapsed openings.",
+  "stage_awake_caps": {
+    "stage0": 1200,
+    "stage1": 1800,
+    "stage2": 6300,
+    "stage3": 1200
+  },
+  "status": "FROZEN_BEFORE_PLANTS",
+  "versions": {
+    "numpy": "2.5.4",
+    "pysolvers": {
+      "bytes": 5172976,
+      "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+      "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+    },
+    "python": "3.12.15",
+    "scipy": "1.18.1"
+  }
+}

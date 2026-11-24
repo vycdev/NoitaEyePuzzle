@@ -1,0 +1,80 @@
+{
+  "awake_s": 1526.549,
+  "decision": "ZERO_PATH_NOT_DEMONSTRATED",
+  "eligible_zero_letter_sizes": [],
+  "fits": {
+    "strict_opened": {
+      "deck_size": {
+        "reason": "Only one observed fitted deck size",
+        "status": "UNIDENTIFIED"
+      },
+      "key_bits": {
+        "reason": "Only one observed fitted deck size",
+        "status": "UNIDENTIFIED"
+      }
+    },
+    "with_sealed_anchor": {
+      "deck_size": {
+        "reason": "Only one observed fitted deck size",
+        "status": "UNIDENTIFIED"
+      },
+      "key_bits": {
+        "reason": "Only one observed fitted deck size",
+        "status": "UNIDENTIFIED"
+      }
+    }
+  },
+  "historical_83": {
+    "opened_panel_port": 960,
+    "opened_v4": 840,
+    "sealed_v4": 900
+  },
+  "miss_indicators": {},
+  "observations": {
+    "strict_opened": [
+      {
+        "cards": 43,
+        "cohort": "opened",
+        "hi": 720,
+        "label": "1726-en",
+        "lo": 601
+      },
+      {
+        "cards": 43,
+        "cohort": "opened",
+        "hi": 600,
+        "label": "1726-fi",
+        "lo": 0
+      }
+    ],
+    "with_sealed_anchor": [
+      {
+        "cards": 43,
+        "cohort": "opened",
+        "hi": 720,
+        "label": "1726-en",
+        "lo": 601
+      },
+      {
+        "cards": 43,
+        "cohort": "opened",
+        "hi": 600,
+        "label": "1726-fi",
+        "lo": 0
+      },
+      {
+        "cards": 43,
+        "cohort": "sealed",
+        "hi": 720,
+        "label": "1733-3-of-4",
+        "lo": 0
+      }
+    ]
+  },
+  "remaining_awake_s": 9273.451,
+  "scope": "Same 1726/1733 panel line. 37 M/P8, 57 v3/v6 and 83 v4 differ in solver or schedule and are excluded. 83 panel-lineage opened 960 remains a historical check, with a larger budget and a port, outside the fitted points.",
+  "sensitivity_83_union": null,
+  "sensitivity_rule": "Smallest interval violation plus 50 supplied letters. Bounds are descriptive and may exceed the 0\u20131027 domain.",
+  "status": "COMPLETE",
+  "utc": "2026-11-24T22:26:41.555+00:00"
+}

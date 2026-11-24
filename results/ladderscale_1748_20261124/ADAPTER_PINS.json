@@ -1,0 +1,51 @@
+{
+  "awake_s": 740.143,
+  "before_stage2_accounting": {
+    "change": "Record CPU, awake time and caps by phase, including dot-separated repair logs. Admit optional 33 where one rung in each language and a shuffle fit. Required-case solver and budget are unchanged.",
+    "code": {
+      "bytes": 15076,
+      "path": "scripts/ls1748_ladder.py",
+      "sha256": "4cb771e10f232b3ddc296f0e35312ab48562beb20b50e18641bcf021f7445709"
+    },
+    "utc": "2026-11-24T22:18:20.576+00:00"
+  },
+  "changes": [
+    {
+      "after": {
+        "bytes": 7084,
+        "path": "scripts/ls1748_fit.py",
+        "sha256": "34a5c7be9b8714127872b908004163df6c519978b4fe5a3d8f608848166deb5a"
+      },
+      "before": {
+        "bytes": 7047,
+        "path": "scripts/ls1748_fit.py",
+        "sha256": "71b0a34b4eb5b7777cf2c1430866d679558ead802a8f716cf1f20401a630b571"
+      }
+    },
+    {
+      "after": {
+        "bytes": 14175,
+        "path": "scripts/ls1748_ladder.py",
+        "sha256": "fcd35a556139bac4c4e42d34aad8ee76c0db758f827d0346ac5367e7fb638a96"
+      },
+      "before": {
+        "bytes": 13393,
+        "path": "scripts/ls1748_ladder.py",
+        "sha256": "51a4f417037c02d579f46b559d4fe7a2725ea772b466695e0d60c87d059a44ea"
+      }
+    }
+  ],
+  "rationale": "Initialize no-key results on a proposal cap, checkpoint completed cases for restart, and force one fit thread. Model, budgets, masks, seeds, score and selection order are unchanged.",
+  "remaining_awake_s": 10059.857,
+  "stage2_carryover": {
+    "change": "Carry up to 800 unused awake seconds from Stages 0 and 1 into Stage 2 to fit the required ladders. The 3-hour time limit and all frozen worker and rung caps are unchanged.",
+    "code": {
+      "bytes": 7799,
+      "path": "scripts/ls1748_run.py",
+      "sha256": "68ab392e5233b1ebb697a96ad07e05f1f9e8cf38acc97fc6832a2bac4e1a8ed5"
+    },
+    "utc": "2026-11-24T22:23:13.710+00:00"
+  },
+  "status": "FROZEN_BEFORE_COUNT_AND_LADDER",
+  "utc": "2026-11-24T22:13:35.145+00:00"
+}
