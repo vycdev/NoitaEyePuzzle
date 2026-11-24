@@ -1,0 +1,67 @@
+{
+  "archival_changes": "None. Historic EN0 proposals and witnesses are preserved.",
+  "archived_benchmark": "python -B scripts/fp1737_propose.py profile benchmark fast",
+  "awake_seconds": 7134.856,
+  "compile": "mkdir -p generated/fastprop83_1737/tmp && TMPDIR=generated/fastprop83_1737/tmp CLANG_MODULE_CACHE_PATH=generated/fastprop83_1737/tmp clang++ -std=c++20 -O3 -ffp-contract=off -Wall -Wextra -Werror -dynamiclib scripts/fp1737_kernels.cpp scripts/fp1737_rank.cpp -framework Accelerate -o generated/fastprop83_1737/kernels.tmp.dylib && mv generated/fastprop83_1737/kernels.tmp.dylib generated/fastprop83_1737/kernels.dylib",
+  "fast_library": {
+    "bytes": 52400,
+    "path": "generated/fastprop83_1737/kernels.dylib",
+    "sha256": "4f608462ae9bee1e722ee8166b77cb1544f3b267ca8f18b74d1407c6f9b381cc"
+  },
+  "generated_directory": "generated/fastprop83_1737",
+  "opened_input_regeneration": "python -B scripts/fp1737_opened.py regenerate",
+  "remaining_awake_seconds": 7265.144,
+  "requirements": "macOS arm64, clang++, Apple Accelerate, loop Python 3.12 venv, v4 pins, archived synthetic packet and root files",
+  "retained_bytes": 366298093,
+  "selected": {
+    "en840": {
+      "selected_proposal": {
+        "bytes": 3360245,
+        "path": "generated/fastprop83_1737/opened/workers/en840-v4-start18.json",
+        "sha256": "07eec78f7b7a585657ee96da3fa8202983533c218582eec335ff0f7909e0b73a"
+      },
+      "selected_soft": {
+        "bytes": 1489186,
+        "path": "generated/fastprop83_1737/opened/workers/en840-v4-start18.npz",
+        "sha256": "66ea217971190fd52d74995812e00c8027e33aa7cb77fc1440c657e681a8d20d"
+      },
+      "witness": {
+        "bytes": 33176,
+        "path": "generated/fastprop83_1737/opened/workers/en840.witness.json",
+        "sha256": "ee909c3b86d5ff4168bed98c8c0f397a5fa9361645b5ba2dbb7e7bd5a21e4243"
+      }
+    },
+    "en840-shuffle": {
+      "selected_proposal": {
+        "bytes": 3360245,
+        "path": "generated/fastprop83_1737/opened/workers/en840-shuffle-v4-start18.json",
+        "sha256": "d2c877ae9a2a46c447ee5a4f0bc2da26f821088e85f1883ba877c034b9e28f35"
+      },
+      "selected_soft": {
+        "bytes": 1489186,
+        "path": "generated/fastprop83_1737/opened/workers/en840-shuffle-v4-start18.npz",
+        "sha256": "66ea217971190fd52d74995812e00c8027e33aa7cb77fc1440c657e681a8d20d"
+      },
+      "witness": null
+    },
+    "fi840": {
+      "selected_proposal": {
+        "bytes": 3360168,
+        "path": "generated/fastprop83_1737/opened/workers/fi840-v4-start18.json",
+        "sha256": "524cb75738984c716f763f38bd7f1867babbccb0e448e23f7420dc3682cbbb5e"
+      },
+      "selected_soft": {
+        "bytes": 1489186,
+        "path": "generated/fastprop83_1737/opened/workers/fi840-v4-start18.npz",
+        "sha256": "f8f4b95710ddc18a03728bb61bd7adb7ecd03b1a77e1078bfddf5e383b973e04"
+      },
+      "witness": {
+        "bytes": 33220,
+        "path": "generated/fastprop83_1737/opened/workers/fi840.witness.json",
+        "sha256": "5b62b6deaa8e2c93b382d800aa4ee730c49e57825f59aeeab2d26ece8dfd86e3"
+      }
+    }
+  },
+  "status": "RECORDED",
+  "utc": "2026-11-24T19:31:53.886+00:00"
+}

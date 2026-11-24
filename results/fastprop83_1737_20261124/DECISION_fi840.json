@@ -1,0 +1,96 @@
+{
+  "awake_seconds": 3448.816,
+  "case": "fi840",
+  "correct": 1027,
+  "cpu_seconds": 10.670843,
+  "grade": {
+    "ciphertext_equivalent": true,
+    "correct": 1027,
+    "decoded": true,
+    "forward": true,
+    "hidden": 187,
+    "hidden_correct": 187,
+    "legal_distinct_key": true,
+    "messages": 9,
+    "qualifies": true,
+    "residuals": [],
+    "reverse": true,
+    "text_sha256": "29f3b171b69b834e5a1f24f07434e8a7e431f52714d48a2ea7a169c38c6fb960",
+    "total": 1027
+  },
+  "pre_read": {
+    "hidden_lengths": [
+      20,
+      21,
+      21,
+      20,
+      22,
+      21,
+      21,
+      21,
+      20
+    ],
+    "hidden_positions": 187,
+    "hidden_total": 187,
+    "plant_like": true
+  },
+  "proposal_cpu_seconds": 2086.354007,
+  "qualifies": true,
+  "remaining_awake_seconds": 10951.184,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true,
+    "text_sha256": "29f3b171b69b834e5a1f24f07434e8a7e431f52714d48a2ea7a169c38c6fb960"
+  },
+  "selected_proposal": {
+    "bytes": 3360168,
+    "path": "generated/fastprop83_1737/opened/workers/fi840-v4-start18.json",
+    "sha256": "524cb75738984c716f763f38bd7f1867babbccb0e448e23f7420dc3682cbbb5e"
+  },
+  "selected_soft": {
+    "bytes": 1489186,
+    "path": "generated/fastprop83_1737/opened/workers/fi840-v4-start18.npz",
+    "sha256": "f8f4b95710ddc18a03728bb61bd7adb7ecd03b1a77e1078bfddf5e383b973e04"
+  },
+  "selected_start": 18,
+  "status": "CERTIFIED",
+  "supplied_replay": 840,
+  "trials": {
+    "repair": {
+      "output": {
+        "bytes": 40858,
+        "path": "generated/fastprop83_1737/opened/workers/fi840.repair.json",
+        "sha256": "11e9ff2af5c8c3cf9d8aea0bc5d777b799e1d946b40e0e9b0340ad359c5cc669"
+      },
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 12.199494,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 10.670843,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 21,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/fastprop83_1737/opened/workers/fi840.repair.1795545015475203000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 626900992,
+        "peak_sampled_lifetime_footprint_bytes": 586335144,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "utc": "2026-11-24T18:30:27.830+00:00",
+  "witness": {
+    "bytes": 33220,
+    "path": "generated/fastprop83_1737/opened/workers/fi840.witness.json",
+    "sha256": "5b62b6deaa8e2c93b382d800aa4ee730c49e57825f59aeeab2d26ece8dfd86e3"
+  }
+}
