@@ -1,3 +1,28 @@
+<!-- FOLDED1728 notes/pending/step1725_IDEAS_ROWS.md 5a7d48a2912c6f99c4b3b34d44f940984d2107a4428db9a6e5922db4d692ec6e -->
+# Step 1725 · Tier 1 rows
+
+Frozen v3 passed the sealed 899-letter test, with 4 of 4 plants qualifying. The 57-card practice benchmark moved to 899 supplied letters.
+
+| Tier 1 ID | Hypothesis and test | Verdict | Result |
+| --- | --- | --- | --- |
+| 1725-SEALED57-PRECHECK | Reproduce the frozen v3 pins and opened Finnish witness exactly. | UNCLEAR | Zero differences over 1,027 letters and all nine messages on the opened witness. |
+| 1725-SEALED57-899 | Run frozen v3 on four fresh bilingual plants at 899 and two matched shuffles. | UNCLEAR | 4/4 qualified. EN0 1,025/1,027, FI0 1,025/1,027, EN1 1,025/1,027, FI1 1,027/1,027. Shuffles capped 2, exhausted 0, keys 0. |
+| 1725-SEALED57-840 | Check one fresh English 840-letter plant if time allows. | UNCLEAR | Exact repair gave 1,026/1,027 with one certified equivalent difference. The shuffle capped without a key. |
+
+[Report](SEALED57_899_20261124.md)
+
+<!-- FOLDED1728 notes/pending/step1726_IDEAS_ROWS.md 2f5e65b985d9f0aad249aadae1443271297cfc539eff811a373f316f618f4316 -->
+# Step 1726 pending Tier 1 rows
+
+| ID | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1726-BRACKET43 | The frozen 43-card pipeline can recover both synthetic languages below 840 with legal replay. | Descending opened masks and a single 780 check if both fail at 720. | NOTHING for Eye evidence. 720 1027/1013 and 600 no witness/1024 of 1,027, 3 qualifying reads. |
+| 1726-SEALED43 | An opened rung holds on fresh English and Finnish practice cases. | Locked 2+2 panel with matched full-budget shuffles at 720. | UNCLEAR for Eye evidence. 0/6 decisions pushed, ungraded. |
+
+The opened 43-card bracket had 3 qualifying practice readings, and 720 supplied letters qualified for a sealed panel. The fresh panel used synthetic puzzle messages and grants zero Eye recovery credit.
+
+[Report](BRACKET43_20261124.md)
+
 ## Daily summary — November 24, 2026 UTC, step 1727 (session 2)
 
 We continued an eighty-three-card practice test that hid sixty-seven letters in each set of messages.
