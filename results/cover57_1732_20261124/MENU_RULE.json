@@ -1,0 +1,146 @@
+{
+  "allowlist": "Opened 1725 EN and 1729 FI only for menu rule confirmation. No EN1 planted-row or plaintext content read before this record.",
+  "awake_seconds": 939.766,
+  "calibration": [
+    {
+      "bytes": 29341,
+      "path": "results/cover57_1732_20261124/AUDIT_OPENED_EN.json",
+      "sha256": "49c9782d57bd466073922636695937e58d81aa18e6b9f51eec1d491c14d7b0a3"
+    },
+    {
+      "bytes": 29472,
+      "path": "results/cover57_1732_20261124/AUDIT_OPENED_FI.json",
+      "sha256": "449fb536dc5db1a483458646a1ea461f05630d141af2c5cd12e87329a179eacc"
+    }
+  ],
+  "changes": "Fixed starting rows, names and repair margins. Last ranked cutoff takes the available per-letter menu. Earlier cuts, caps and repair are inherited.",
+  "code": [
+    {
+      "bytes": 11436,
+      "path": "scripts/c57_1732_audit.py",
+      "sha256": "ca41d6a288597f0942624eb49f59c68bf1cab759e1ef86cda6016fe7757ebdf7"
+    },
+    {
+      "bytes": 2338,
+      "path": "scripts/c57_1732_exec.py",
+      "sha256": "578671875b2ba4a4a57daa085405acae5ce95fc717efef8bf282f2fd5e9a827d"
+    },
+    {
+      "bytes": 7438,
+      "path": "scripts/c57_1732_menu.py",
+      "sha256": "de266d74c00fc1c3d6f457ef36b77f6014ebe1a6e80185996ca235ae53b337fe"
+    },
+    {
+      "bytes": 2748,
+      "path": "scripts/c57_1732_rows.cpp",
+      "sha256": "4d827a0577ce308f663506bc5f3fd41b9d5ab8b8ca66ca0d2be41736384ce2f2"
+    },
+    {
+      "bytes": 5546,
+      "path": "scripts/c57_1732_run.py",
+      "sha256": "d3601d10e3bf15084e31b39fa9aaa73800d803ebfb591c097dc40633f22c18ed"
+    },
+    {
+      "bytes": 4651,
+      "path": "scripts/c57_1732_stage1.py",
+      "sha256": "db0ef51d17a30d8794c672a27e8da9c97ae3a40a2e10b5d35b9dd4bc638f83a1"
+    },
+    {
+      "bytes": 8668,
+      "path": "scripts/c57_1732_trial.py",
+      "sha256": "c4ac8a1b69cb8863ba6bea7d204d7179f585960cfe914b0dd2c39f6e6c9f92e7"
+    }
+  ],
+  "first_preserved": 8,
+  "maximum_depth": 1024,
+  "native_library": {
+    "bytes": 33608,
+    "path": "generated/cover57_1732/tmp/rows.dylib",
+    "sha256": "dbb0a1bea534917458d380d81acd7b9f53495a01232d8cf99c8fde930b6f17d7"
+  },
+  "opened": {
+    "opened-en": {
+      "adaptive_covered": 24,
+      "adaptive_depth": 247,
+      "adaptive_size": 12801,
+      "admissible_depth": 444485,
+      "grade_basis": "planted answer",
+      "menu_v3": 3329,
+      "menus": {
+        "1024": {
+          "covered": 24,
+          "rows": 12801
+        },
+        "128": {
+          "covered": 22,
+          "rows": 3329
+        },
+        "256": {
+          "covered": 24,
+          "rows": 6657
+        },
+        "32": {
+          "covered": 22,
+          "rows": 833
+        },
+        "512": {
+          "covered": 24,
+          "rows": 8705
+        },
+        "8": {
+          "covered": 22,
+          "rows": 209
+        }
+      },
+      "misses": 2,
+      "native_depth": 444485,
+      "native_size": 11556611,
+      "targets": 24
+    },
+    "opened-fi": {
+      "adaptive_covered": 21,
+      "adaptive_depth": 628,
+      "adaptive_size": 12801,
+      "admissible_depth": 628,
+      "grade_basis": "planted key regenerated from opened intake seed",
+      "menu_v3": 3329,
+      "menus": {
+        "1024": {
+          "covered": 21,
+          "rows": 12801
+        },
+        "128": {
+          "covered": 20,
+          "rows": 3329
+        },
+        "256": {
+          "covered": 20,
+          "rows": 6657
+        },
+        "32": {
+          "covered": 20,
+          "rows": 833
+        },
+        "512": {
+          "covered": 20,
+          "rows": 8705
+        },
+        "8": {
+          "covered": 19,
+          "rows": 209
+        }
+      },
+      "misses": 1,
+      "native_depth": 628,
+      "native_size": 16329,
+      "targets": 21
+    }
+  },
+  "regular_depth": 256,
+  "remaining_awake_seconds": 13460.234,
+  "rule": "Keep the stored first eight; continue the adopted v3 ranking among root-compatible rows, alternating with archived soft ranking on incomplete prefixes. Give 1,024 slots to the eight least-used supplied action rows and 256 to the others; the identity row has one. Deduplicate in order.",
+  "status": "FIXED_FROM_OPENED_CASES",
+  "utc": "2026-11-24T14:39:23.769+00:00",
+  "variant": "adaptive",
+  "wide_letters": 8
+}
