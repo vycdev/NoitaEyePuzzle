@@ -79,13 +79,21 @@ def archived(tag):
     packet = old_case(tag)[0]
     rows = []
     for index, original in progress.items():
-        row = proposal_row(packet, checked(original["proposal"]), int(index), original)
-        assert row["hits"] == original["hits"] and row["loss"] == original["loss"]
-        checked(original["soft"])
-        # Keep proposal metadata and the archive's measured compute charge.
-        rows.append({k: v for k, v in row.items() if k != "timing"} |
-                    {"archived_cpu_s": original["cpu_seconds"]})
+        path = ROOT / original["proposal"]["path"]
+        soft_path = ROOT / original["soft"]["path"]
+        if path.exists() and soft_path.exists():
+            row = proposal_row(packet, checked(original["proposal"]), int(index), original)
+            assert row["hits"] == original["hits"] and row["loss"] == original["loss"]
+            checked(original["soft"])
+        # The graded closeout pruned unselected starts for cases other than EN0.
+        # Their scores and charges are still pinned by the published checkpoint.
+        rows.append(dict(index=int(index), hits=original["hits"], loss=original["loss"],
+                         proposal=original["proposal"], soft=original["soft"],
+                         archived_cpu_s=original["cpu_seconds"],
+                         retained=path.exists() and soft_path.exists()))
     assert len(rows) == 16 and choose(rows)["index"] == selected["index"]
+    checked(selected["proposal"])
+    checked(selected["soft"])
     return rows, selected["cpu_seconds"]
 
 
@@ -288,6 +296,8 @@ def opened():
         baseline = choose(old[tag])
         legacy, logical_charge, cut = admit_archived(old[tag], new[tag])
         selected = choose(legacy + new[tag])
+        checked(selected["proposal"])
+        checked(selected["soft"])
         charge = sum(row["timing"]["cpu_seconds"] for row in new[tag])
         assert charge <= logical_charge <= PROPOSAL_CPU
         by_case[tag] = dict(baseline=baseline, selected=selected, joint=new[tag],
