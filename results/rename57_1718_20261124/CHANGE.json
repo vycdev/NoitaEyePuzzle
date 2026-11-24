@@ -1,0 +1,46 @@
+{
+  "awake_seconds": 654.384,
+  "baseline_caps": {
+    "engine": 125,
+    "proposal": 210,
+    "repair": 110,
+    "shuffle": 180
+  },
+  "diagnosis": {
+    "bytes": 116329,
+    "path": "results/rename57_1718_20261124/DIAGNOSIS.json",
+    "sha256": "a7033e9d0872817598c8c5089bedc2a182acbf653c72db443cb69d6854856fd9"
+  },
+  "opened_plants": [
+    "57-en0-960",
+    "57-en1-960",
+    "57-en-opened-960",
+    "57-fi0-960",
+    "57-fi1-960",
+    "57-fi-opened-960",
+    "43-en1-sp1710-960"
+  ],
+  "opened_shuffles": [
+    "57-en-opened-960-shuffle",
+    "57-en0-960-shuffle",
+    "57-en1-960-shuffle"
+  ],
+  "reason": "The best reset assignment depends on the move rows. Match the reset permutation conditionally when testing alternate rows, then rerank glyph paths again.",
+  "remaining_awake_seconds": 13745.616,
+  "settings": {
+    "archived_trials": 16,
+    "cap_action": "Keep v2 proposal",
+    "cap_awake_seconds": 180,
+    "final_tie": "Keep v2 proposal at equal supplied score",
+    "finish": "Stop an arm on no gain or 960 supplied hits; stop all starts on 960",
+    "method": "Exact root-constrained reset matching inside v2 glyph-path row reranking",
+    "name_tie": "Keep more incumbent name assignments, then SciPy solver order",
+    "starts": 3,
+    "step_tie": "Keep incumbent move row, then v2 ranking order",
+    "sweeps": 4,
+    "v2_ranked_trials": 64,
+    "visit": "Descending v2 supplied path frequency"
+  },
+  "status": "DECLARED_BEFORE_NAME_TRIALS",
+  "utc": "2026-11-24T04:32:50.386+00:00"
+}

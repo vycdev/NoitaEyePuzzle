@@ -1,0 +1,78 @@
+{
+  "awake_seconds": 1997.623,
+  "caps": {
+    "engine": 125,
+    "proposal": 210,
+    "repair": 110,
+    "shuffle": 180
+  },
+  "change": {
+    "bytes": 1509,
+    "path": "results/rename57_1718_20261124/CHANGE.json",
+    "sha256": "d849bf4f399baef8dcae9479b1b6fb2fc165d8c00ff45d0d13d0c59d5ec5dc05"
+  },
+  "code": [
+    {
+      "bytes": 4783,
+      "path": "scripts/rn1718_develop.py",
+      "sha256": "987ad49c5d7fc077fff82a4ac3d12881f0a6a80ed4b16384c8c824e7743e7688"
+    },
+    {
+      "bytes": 8456,
+      "path": "scripts/rn1718_names.py",
+      "sha256": "509da12d627b281267869523b638200783b1b122a31083c401d4e111a686d0dc"
+    },
+    {
+      "bytes": 2982,
+      "path": "scripts/rn1718_oracle.py",
+      "sha256": "163b7f909088706c6693324fd5c0098e9ceee20d9ea6d816cc43a50409544128"
+    },
+    {
+      "bytes": 5702,
+      "path": "scripts/rn1718_packets.py",
+      "sha256": "a0ffa18f40c063ec1ce6cdcea308de0f2489eceeceff9edb9b95dedbffe238c1"
+    },
+    {
+      "bytes": 10554,
+      "path": "scripts/rn1718_panel.py",
+      "sha256": "118de91a98f282e2264cce3617b1be66bc7f7e606194d42a4ee2ac8a0c2c60d0"
+    },
+    {
+      "bytes": 10127,
+      "path": "scripts/rn1718_run.py",
+      "sha256": "6a115cd9bb5371712363088e61e353219a0206052929a9328b3095f8fb9ab655"
+    },
+    {
+      "bytes": 577,
+      "path": "scripts/rn1718_worker.py",
+      "sha256": "15829b438c5bd9c8c311a130fe41b32951a0f4952fde403ded3565be9725d664"
+    }
+  ],
+  "name_step": {
+    "archived_trials": 16,
+    "cap_action": "Keep v2 proposal",
+    "cap_awake_seconds": 180,
+    "final_tie": "Keep v2 proposal at equal supplied score",
+    "finish": "Stop an arm on no gain or 960 supplied hits; stop all starts on 960",
+    "method": "Exact root-constrained reset matching inside v2 glyph-path row reranking",
+    "name_tie": "Keep more incumbent name assignments, then SciPy solver order",
+    "starts": 3,
+    "step_tie": "Keep incumbent move row, then v2 ranking order",
+    "sweeps": 4,
+    "v2_ranked_trials": 64,
+    "visit": "Descending v2 supplied path frequency"
+  },
+  "opened": {
+    "bytes": 196878,
+    "path": "results/rename57_1718_20261124/STAGE1.json",
+    "sha256": "e9c63ff07946ed323d0742ab2b6de34141deed65609696fa7ad259567fd63c2f"
+  },
+  "remaining_awake_seconds": 12402.377,
+  "status": "FROZEN_AFTER_OPENED_PASS",
+  "utc": "2026-11-24T04:55:13.631+00:00",
+  "v2": {
+    "bytes": 2979,
+    "path": "results/handoff57_1715_20261124/PREREGISTRATION.json",
+    "sha256": "0796ae476d350c83e3a21c3d115517a205e3a7c5d90bcded7295d667da053932"
+  }
+}
