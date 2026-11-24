@@ -1,0 +1,112 @@
+{
+  "basis": {
+    "bytes": 4922,
+    "path": "results/portv6_83_1736_20261124/PRE_READ.json",
+    "sha256": "84b75c590a6b490f9cc554a1791c0f0f7318b20c8e607b3e9f60854c389537dd"
+  },
+  "cutoff": 30,
+  "metric": "Replay supplied letters as given even if the emitted glyph disagrees. For each message count hidden letters until its first glyph has no read site. Sum over the nine messages. The count uses no language model.",
+  "prior_proposer_freeze": "67a36f7b2828729851579c680e7654cb0411e4d8",
+  "reference_counts": {
+    "en-shuffle": {
+      "hidden_lengths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "hidden_positions": 2,
+      "hidden_total": 127,
+      "plant_like": false
+    },
+    "en0": {
+      "hidden_lengths": [
+        2,
+        1,
+        14,
+        10,
+        16,
+        2,
+        5,
+        5,
+        5
+      ],
+      "hidden_positions": 60,
+      "hidden_total": 127,
+      "plant_like": true
+    },
+    "en1": {
+      "hidden_lengths": [
+        12,
+        13,
+        14,
+        13,
+        17,
+        15,
+        15,
+        10,
+        13
+      ],
+      "hidden_positions": 122,
+      "hidden_total": 127,
+      "plant_like": true
+    },
+    "fi-shuffle": {
+      "hidden_lengths": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        3
+      ],
+      "hidden_positions": 7,
+      "hidden_total": 127,
+      "plant_like": false
+    },
+    "fi0": {
+      "hidden_lengths": [
+        12,
+        13,
+        14,
+        13,
+        3,
+        15,
+        15,
+        15,
+        13
+      ],
+      "hidden_positions": 113,
+      "hidden_total": 127,
+      "plant_like": true
+    },
+    "fi1": {
+      "hidden_lengths": [
+        12,
+        13,
+        14,
+        13,
+        17,
+        15,
+        15,
+        15,
+        13
+      ],
+      "hidden_positions": 127,
+      "hidden_total": 127,
+      "plant_like": true
+    }
+  },
+  "rule": "Plant-like if the nine hidden-prefix lengths sum to at least 30.",
+  "scope": "Report only",
+  "status": "FROZEN_BEFORE_DRAW",
+  "utc": "2026-11-24T17:34:30.277+00:00"
+}
