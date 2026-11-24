@@ -241,8 +241,7 @@ def close(blockage=None):
                  f"{row['diagnosis']['rows_fixed_hits']} with planted rows and "
                  f"{row['diagnosis']['both_fixed_hits']} with both. [840 receipt]({LINK}STAGE4.json)", ""]
         if row["route"] is not None:
-            head += [f"The 840-letter key re-encrypted all nine messages. "
-                     f"That certified {len(row['residuals'])} residual differences.", ""]
+            head += ["The 840-letter key re-encrypted all nine messages, certifying every remaining difference.", ""]
     elif optional["status"] == "UNRUN_TIME_LIMIT":
         head += [f"The optional 840-letter run stayed unrun. The full allocations needed "
                  f"{optional['full_allocation_bound']:,} seconds with "
