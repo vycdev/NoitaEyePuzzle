@@ -1,0 +1,145 @@
+{
+  "code": [
+    {
+      "bytes": 6466,
+      "path": "scripts/ji1728_fresh.py",
+      "sha256": "d237eeae8340c5e3c3a1898a0a0ecd49554245ff64328a409e423c84cdf33c6f"
+    },
+    {
+      "bytes": 9126,
+      "path": "scripts/ji1728_joint.py",
+      "sha256": "5034d300e3bc61617c6262b0476088ea6ddc9c330435d9654f90a693b9c4f180"
+    },
+    {
+      "bytes": 1452,
+      "path": "scripts/ji1728_memory.c",
+      "sha256": "c970576ef3a3206b0ada93bd08fc55b353e673640651e407695c8d087329fc34"
+    },
+    {
+      "bytes": 7207,
+      "path": "scripts/ji1728_oracle.py",
+      "sha256": "5eb642b54e417ac94ec852e469f1a3386f5a2329aa9731831a0fdbeab9d53bfb"
+    },
+    {
+      "bytes": 5863,
+      "path": "scripts/ji1728_precheck.py",
+      "sha256": "524dbe28ede88398ad1cea5ea2864be2fb54685f027c1620be2215892da10d91"
+    },
+    {
+      "bytes": 13061,
+      "path": "scripts/ji1728_run.py",
+      "sha256": "303cb0ca0ff5447d150aecdf31219f9416e6b47451ca9495634f687fd165e73c"
+    }
+  ],
+  "design": {
+    "bytes": 3091,
+    "path": "results/jointinit83_1728_20261124/DESIGN.md",
+    "sha256": "4c68f9eab60eb80d9fd96fc6ba6fb2e4dc2492e9da0f5d79a14f05d5d06de2e5"
+  },
+  "inherited_compatibility": {
+    "bytes": 1864,
+    "path": "results/sealedhidden83_1723_20261124/READ_COMPATIBILITY.json",
+    "sha256": "1536698573d8540bd1e93aeea7ea2bd83668c7f6f472da262887f59278ad3ebf"
+  },
+  "inherited_freeze": {
+    "bytes": 18008,
+    "path": "results/sealedhidden83_1723_20261124/FREEZE.json",
+    "sha256": "4786b7a409400894ed58b2294c93b2441f27c2bf99514a59790997dd0f58b0ac"
+  },
+  "inherited_memory": {
+    "bytes": 3631,
+    "path": "results/sealedhidden83_1723_20261124/HARD_MEMORY_CORRECTION.json",
+    "sha256": "eb0a2cc6130305f4ae3abe300dfc61224b1dead6c80893be39a7e6875d02156a"
+  },
+  "joint_cpu_seconds_each": 95,
+  "joint_start_specs": [
+    {
+      "bridge": 12,
+      "bridge_steps": 6,
+      "drift": 0.45,
+      "index": 16,
+      "iterations": [
+        12,
+        16,
+        20,
+        28
+      ],
+      "noise": 0.008,
+      "prefixes": [
+        18,
+        42,
+        75,
+        null
+      ],
+      "seed": 172816
+    },
+    {
+      "bridge": 25,
+      "bridge_steps": 8,
+      "drift": 0.3,
+      "index": 17,
+      "iterations": [
+        22,
+        54
+      ],
+      "noise": 0.003,
+      "prefixes": [
+        48,
+        null
+      ],
+      "seed": 172817
+    }
+  ],
+  "opened_900_cuts": [
+    86,
+    89,
+    103,
+    88,
+    119,
+    108,
+    103,
+    104,
+    100
+  ],
+  "opened_900_seeds": {
+    "en900": [
+      172890021,
+      172890083
+    ],
+    "fi900": [
+      172890031,
+      172890183
+    ]
+  },
+  "proposal_cpu_seconds_total": 2242,
+  "reading_cpu_seconds": 1500,
+  "reading_order": [
+    "repair",
+    "v2",
+    "repair_v2",
+    "engine"
+  ],
+  "selection": [
+    "most supplied replay hits",
+    "lowest archived smoother loss",
+    "earliest index"
+  ],
+  "v3_run_priority": [
+    13,
+    11,
+    10,
+    12,
+    15,
+    14,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ]
+}
