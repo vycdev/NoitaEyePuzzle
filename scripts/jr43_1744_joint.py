@@ -14,8 +14,9 @@ from rs43_1742_synth import Exhaustive, SCORE_BASE, coordinates, legal_count, ro
 
 ROUNDS = 3
 LOOKAHEAD = 2
-SUSPECTS = 8
-WIDTH = 96
+SUSPECTS = 10
+FOCI = 3
+WIDTH = 64
 PREFIX_SLACK = 2
 SEPARATION = 3
 
@@ -98,20 +99,23 @@ def windows(data, root, key, bodies):
     return result
 
 
-def choose_focus(records):
+def focus_queue(records):
     blocked = [row for row in records if row["blocked"] is not None]
-    return min(blocked, default=None, key=lambda row: (row["hidden_passed"], row["message"]))
+    return sorted(blocked, key=lambda row: (row["hidden_passed"], row["message"]))[:FOCI]
 
 
 def select_letters(data, focus, bodies):
     fixed = set(dict(data["moves"]))
     trace = bodies[focus["message"]-1]["trace"]
-    supplied = set(chain.from_iterable(body["trace"][:body["cut"]] for body in bodies))
+    supplied = Counter(chain.from_iterable(body["trace"][:body["cut"]] for body in bodies))
+    reached_anywhere = set(chain.from_iterable(body["trace"] for body in bodies)) - fixed
     influence = {int(x): count for x, count in focus["influence"].items()}
     reached = set(trace) - fixed
-    early_hidden = sorted(reached-supplied, key=lambda x: (-influence.get(x, 0), x))
+    early_hidden = sorted(reached_anywhere-supplied.keys(),
+                          key=lambda x: (x not in reached, -influence.get(x, 0), x))
+    rare = sorted(reached, key=lambda x: (supplied[x], -influence.get(x, 0), x))
     ordered = sorted(reached, key=lambda x: (-influence.get(x, 0), -trace.count(x), x))
-    return sorted(list(dict.fromkeys(early_hidden[:2]+ordered))[:SUSPECTS])
+    return sorted(list(dict.fromkeys(early_hidden[:3]+rare[:3]+ordered))[:SUSPECTS])
 
 
 class Native:
@@ -163,8 +167,11 @@ def incoming(data, root, key, focus, letters, baseline, archive):
         local_coords, local = focused.score(x)
         assert np.array_equal(coords, local_coords)
         supplied, hidden = np.divmod(scores, SCORE_BASE)
-        take = np.flatnonzero((supplied >= baseline[1]-PREFIX_SLACK)
-                              & np.any(coords != coordinates(key["T"][x]), axis=1))
+        changes = np.flatnonzero(np.any(coords != coordinates(key["T"][x]), axis=1))
+        incumbent_floor = baseline[1]-PREFIX_SLACK
+        best_alternative = int(supplied[changes].max()) if len(changes) else None
+        band = min(incumbent_floor, best_alternative-PREFIX_SLACK) if len(changes) else incumbent_floor
+        take = changes[supplied[changes] >= band]
         # Stable sparse move hashes spread tied choices across the deck.
         hash_order = coords[take].copy().view(np.uint64).ravel()
         hash_order = (hash_order ^ (hash_order >> 30)) * np.uint64(0xbf58476d1ce4e5b9)
@@ -177,7 +184,8 @@ def incoming(data, root, key, focus, letters, baseline, archive):
         chosen = list(dict.fromkeys(int(take[i]) for ranks in streams for i in ranks))
         options[x] = coords[chosen]
         counts[str(x)] = dict(legal=legal_count(data["n"], data["sites"], x), root=len(coords),
-                              prefix=len(take), shortlist=len(chosen))
+                              incumbent_band=int(np.count_nonzero(supplied[changes] >= incumbent_floor)),
+                              prefix=len(take), prefix_floor=band, shortlist=len(chosen))
     return options, counts
 
 
@@ -230,6 +238,8 @@ def round_search(data, root, key, bodies, focus, archive, control):
     swaps = native.swaps(focus["reset_pairs"])
     groups = list(families(choices, swaps))
     family_counts, supported, leaders = [], {x: set() for x in suspects}, []
+    total_supplied = sum(body["cut"] for body in bodies)
+    prefix_floor = baseline[1] - (0 if baseline[1] == total_supplied else PREFIX_SLACK)
     for x, y, lhs, rhs in groups:
         if not len(lhs) or not len(rhs):
             continue
@@ -240,9 +250,9 @@ def round_search(data, root, key, bodies, focus, archive, control):
         supported[x].update(map(int, live_left))
         if y >= 0:
             supported[y].update(map(int, live_right))
-        admissible = passed & (matrix % SCORE_BASE >= baseline[1])
+        admissible = passed & (matrix % SCORE_BASE >= prefix_floor)
         family_counts.append(dict(rows=[x,y], pairs=matrix.size, window=int(passed.sum()),
-                                  prefix_no_loss=int(admissible.sum()), supported_left=len(live_left),
+                                  prefix_floor_kept=int(admissible.sum()), supported_left=len(live_left),
                                   supported_right=len(live_right)))
         matrix[~admissible] = -1
         for score, i, j in expansions(matrix):
@@ -254,7 +264,8 @@ def round_search(data, root, key, bodies, focus, archive, control):
         row_counts[str(x)]["window_supported"] = len(supported[x])
     metrics = dict(focus=focus["message"], blocked_at=focus["blocked"]["at"], goal=focus["goal"],
                    suspects=suspects, reset_swaps=len(swaps), row_counts=row_counts,
-                   families=family_counts, before=baseline)
+                   families=family_counts, before=baseline,
+                   joint_prefix_floor=prefix_floor)
     if not leaders:
         return key, metrics | dict(status="NO_COMPATIBLE_PAIR")
     score, winner_id, winner = leaders[0]
@@ -287,14 +298,18 @@ def run(packet, root_path, proposal, destination, archive_path, mode):
     for step in range(ROUNDS):
         bodies = replay(data, key)
         records = windows(data, root, key, bodies)
-        focus = choose_focus(records)
-        if focus is None:
-            history.append(dict(status="NO_BLOCK", windows=records))
+        queue = focus_queue(records)
+        if not queue:
+            history.append(dict(round=step+1, status="NO_BLOCK", windows=records))
             break
-        key, row = round_search(data, root, key, bodies, focus, archive if step == 0 else {},
-                                mode.name == "control")
-        history.append(row | dict(windows=records))
-        if row["status"] != "REPAIRED":
+        for focus in queue:
+            candidate, row = round_search(data, root, key, bodies, focus,
+                                          archive if step == 0 else {}, mode.name == "control")
+            history.append(row | dict(round=step+1, windows=records))
+            if row["status"] == "REPAIRED":
+                key = candidate
+                break
+        else:
             break
     after = replay(data, key)
     incumbent_path = destination.with_suffix(".incumbent.json")

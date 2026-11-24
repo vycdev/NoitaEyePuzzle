@@ -1,6 +1,6 @@
 {
   "cap_awake_seconds": {
-    "per_joint": 300,
+    "per_joint": 450,
     "per_rescan": 180
   },
   "cases": {
@@ -154,14 +154,14 @@
       "sha256": "43f44f4f27256d283f69b03ff83fe5258e526f54e079ebf2e2b5fe2413d5d002"
     },
     {
-      "bytes": 11870,
+      "bytes": 12343,
       "path": "scripts/jr43_1744_pilot.py",
-      "sha256": "fd76ed38b6178f2576be900a59287b1738f969134a676364e042d9bd213a7f63"
+      "sha256": "938ad5a885f3ec44a154eb862fc6aa8f2709b00c2f9c3023f232597d332a505c"
     },
     {
-      "bytes": 16768,
+      "bytes": 17709,
       "path": "scripts/jr43_1744_joint.py",
-      "sha256": "bc0b0b237085ea01da3a8fa6a4775fe32e7fbb1fc1d15c0b91d459904e14c4b6"
+      "sha256": "043e9948e3598efc35ffe1f1a7a708d9ca9f8283465dae6283352ad91c2c0f48"
     },
     {
       "bytes": 4829,
@@ -180,9 +180,9 @@
     }
   ],
   "exhaustive_control": {
-    "bytes": 3260,
+    "bytes": 3251,
     "path": "results/jointrow43_1744_20261124/ENUMERATION.json",
-    "sha256": "7abfac208803b59ce232c717b08cb3fce2ec39d0bcb625a63a5c9bcf10003f87"
+    "sha256": "07914b80f12bd24037f1140efe0b7a9bd57b366954db44ca8e8d6b1f0e5360c8"
   },
   "gate": {
     "pass_rule": "At least half of the missing rows must be the installed joint choice or rank <=8 after the final repair, and the shuffle must pass its control.",
@@ -201,21 +201,27 @@
     }
   ],
   "joints": {
-    "focus": "Choose the shortest successfully decoded hidden prefix, then message index. Record supplied contradictions and force supplied letters through them.",
+    "focus": "Try up to three windows in shortest successfully read hidden prefix and message-index order. Advance on the first accepted repair. Nominate up to three reached hidden-only letters, three rare local letters, then local letters with the highest blocked-glyph route and supplied-fault influence. Record supplied contradictions and force supplied letters through them.",
+    "focus_limit": 3,
     "hidden_separation": 3,
     "joint_search": "All unordered pairs of suspect rows in the shortlist, and every suspect row with one reset transposition from its focus window. Fix other moves, feed supplied letters and infer each hidden letter from the glyph card at each step, before scoring the complete replay.",
     "lookahead": 2,
-    "prune": "Legal rows, root-domain admission, individual supplied matches within two of incumbent, four bounded streams (supplied order, total hidden order, focus hidden order, hash order). The exact reader-card window join projects out individual rows without any compatible partner.",
-    "repair": "Require the focus to traverse the blocked glyph and two more if present. Preserve total supplied matches. Maximize total uninterrupted hidden reads across the nine messages then supplied matches. Stop without gain.",
+    "prune": "Legal rows, root-domain admission, individual supplied matches within two of incumbent, or within two of the best changed row if the incumbent band has no better cutoff. Four bounded streams (supplied order, total hidden order, focus hidden order, hash order). The exact reader-card window join projects out individual rows without any compatible partner.",
+    "repair": "Require the focus to traverse the blocked glyph and two more if present. Preserve a perfect prefix. Allow up to two fewer matches if already imperfect. Maximize total uninterrupted hidden reads across the nine messages then supplied matches. Stop without gain.",
     "rounds": 3,
-    "rows_per_stream": 96,
+    "rows_per_stream": 64,
     "single_prefix_slack": 2,
-    "suspect_limit": 8,
+    "suspect_limit": 10,
     "tie_order": "Family order by row index, then shortlist indices. After three rounds rerun ROWSYNTH on all legal root-compatible rows for all variable letters."
   },
   "null": {
     "control": "m43-opened-en0-600-shuffle",
     "failure": "For every accepted repair separated by at least three hidden reads from the runner-up (or with no runner-up), recompute supplied replay for the entire identical shortlist Cartesian family without any hidden/window constraints. The same edit must be the unique supplied-only winner with a lead of at least three supplied matches. Otherwise the shuffle has unexplained separation and fails."
+  },
+  "precursor": {
+    "bytes": 9785,
+    "path": "results/jointrow43_1744_20261124/PILOT_RULE_V0.json",
+    "sha256": "e1334612485753c123d207e229b9f6e593a1f637dc944f242336f451b81a0832"
   },
   "status": "PUBLISHED_BEFORE_PILOT_SCORES_AND_COMPARISON"
 }

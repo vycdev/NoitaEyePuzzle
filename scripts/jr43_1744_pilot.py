@@ -30,7 +30,7 @@ def recorded_end():
 
 
 def register():
-    from jr43_1744_joint import LOOKAHEAD, PREFIX_SLACK, ROUNDS, SEPARATION, SUSPECTS, WIDTH
+    from jr43_1744_joint import FOCI, LOOKAHEAD, PREFIX_SLACK, ROUNDS, SEPARATION, SUSPECTS, WIDTH
 
     assert rt.read(rt.OUT / "STAGE0.json")["status"] == "PASS"
     end = recorded_end()
@@ -54,16 +54,22 @@ def register():
         "rs43_1742_rows.cpp", "rs43_1742_synth.py",
     )]
     rt.write(RULE, dict(status="PUBLISHED_BEFORE_PILOT_SCORES_AND_COMPARISON", cases=inputs(),
+        precursor=rt.pin(rt.OUT / "PILOT_RULE_V0.json"),
         code=[rt.pin(path) for path in code], historical_control=[rt.pin(path) for path in historical],
-        joints=dict(rounds=ROUNDS, lookahead=LOOKAHEAD, suspect_limit=SUSPECTS,
+        joints=dict(rounds=ROUNDS, lookahead=LOOKAHEAD, suspect_limit=SUSPECTS, focus_limit=FOCI,
                     rows_per_stream=WIDTH, single_prefix_slack=PREFIX_SLACK,
-                    focus="Choose the shortest successfully decoded hidden prefix, then message index. "
+                    focus="Try up to three windows in shortest successfully read hidden prefix and "
+                          "message-index order. Advance on the first accepted repair. Nominate up to "
+                          "three reached hidden-only letters, three rare local letters, then local "
+                          "letters with the highest blocked-glyph route and supplied-fault influence. "
                           "Record supplied contradictions and force supplied letters through them.",
                     repair="Require the focus to traverse the blocked glyph and two more if present. "
-                           "Preserve total supplied matches. Maximize total uninterrupted hidden "
+                            "Preserve a perfect prefix. Allow up to two fewer matches if already imperfect. "
+                           "Maximize total uninterrupted hidden "
                            "reads across the nine messages then supplied matches. Stop without gain.",
                     prune="Legal rows, root-domain admission, individual supplied matches within two "
-                          "of incumbent, four bounded streams (supplied order, total hidden order, "
+                           "of incumbent, or within two of the best changed row if the incumbent band "
+                          "has no better cutoff. Four bounded streams (supplied order, total hidden order, "
                           "focus hidden order, hash order). The exact reader-card window join "
                           "projects out individual rows without any compatible partner.",
                     joint_search="All unordered pairs of suspect rows in the shortlist, and every "
@@ -85,12 +91,11 @@ def register():
                           "1742 eight excluding the precursor. Report all wrong used rows separately.",
                   pass_rule="At least half of the missing rows must be the installed joint choice or "
                             "rank <=8 after the final repair, and the shuffle must pass its control."),
-        cap_awake_seconds=dict(per_joint=300, per_rescan=180),
+        cap_awake_seconds=dict(per_joint=450, per_rescan=180),
         exhaustive_control=rt.pin(check_path)))
     sources = [path for path in code if path.name.startswith("jr43_1744_")]
-    rt.ladder.publish([rt.START, rt.OUT / "ld1719_STAGE0_START.json", rt.OUT / "STAGE0.json",
-                       rt.OUT / "ld1719_STAGE1_START.json", RULE, check_path, *sources],
-                      "Freeze the JOINTROW43 pilot and supplied-prefix shuffle test")
+    rt.ladder.publish([RULE, rt.OUT / "PILOT_RULE_V0.json", check_path, *sources],
+                      "Freeze the feasible JOINTROW43 pilot before grading")
 
 
 def published():
@@ -167,9 +172,9 @@ def grade():
                      repaired_incumbent=work["proposal"], joint_cpu_s=specs["joint_timing"]["cpu_seconds"],
                      single_cpu_s=specs["rows_timing"]["cpu_seconds"], ranks=[])
         if tag == CONTROL:
-            for step, row in enumerate(work["rounds"], 1):
+            for row in work["rounds"]:
                 if row["status"] == "REPAIRED" and row["separated_hidden"]:
-                    null.append(dict(round=step, prefix=row["null_prefix_counterfactual"]))
+                    null.append(dict(round=row["round"], focus=row["focus"], prefix=row["null_prefix_counterfactual"]))
         else:
             start = rt.read(rt.at(protocol["cases"][tag]["proposal"]))
             before = rt.read(rt.at(protocol["cases"][tag]["archive"]))
