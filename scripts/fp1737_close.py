@@ -246,12 +246,16 @@ def close():
     checkpoint("CLOSEOUT", status="COMPLETE", stage1=stage1["status"], stage2=stage2["status"],
                stage3=stage3["status"], folded=[str(p.relative_to(ROOT)) for p in deleted],
                reaped_workers=len(workers), report=pin(REPORT), next=next_task)
-    paths = [REPORT, LEDGER, Path(__file__).resolve(), *deleted,
+    if deleted:
+        git("add", "--", *deleted)
+    paths = [REPORT, LEDGER, Path(__file__).resolve(),
              *(path for path in OUT.glob("*.json") if git("ls-files", "--", path).stdout == b"")]
     map_path = ROOT / "data/research-map.json"
     if git("diff", "--name-only", "--", map_path).stdout:
         paths.append(map_path)
     print(publish("Report the 83-card proposal speed and opened 840-letter reads", paths))
+    if deleted:
+        assert not git("ls-tree", "-r", "--name-only", "origin/main", "--", *deleted).stdout
 
 
 if __name__ == "__main__":
