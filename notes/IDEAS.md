@@ -1,3 +1,61 @@
+## Daily summary — November 24, 2026 UTC, step 1716
+
+All four new English and Finnish practice puzzles with eighty-three cards reproduced all nine messages exactly.
+Both shuffled copies ran out of time without yielding a key.
+The proposed early stopping rule failed because three earlier shuffled puzzles matched every supplied letter.
+In the test with hidden letters, only one English and three Finnish starting guesses finished within the time limit.
+The next step is to set a budget that lets all sixteen guesses finish on the hidden-letter practice puzzles.
+
+## Step 1716 · SEALED83
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1716-STOP | Use the archived starts to find a replay threshold that admits every read and no shuffle. | NOTHING. Three 57-card shuffles reach 899/899. The weaker archived 83-card read peaks at 1,015/1,027. All 16 starts retained, zero saved. |
+| 1716-REPAIR-FIRST | Give exact row repair the first 300 seconds, then use the ranked search for the rest of a 600-second budget. | Both archived 83-card proposals certify in exact repair, English in 45.57 s and Finnish in 11.30 s. |
+| 1716-SEALED | Apply the frozen workflow to four fresh whole-text plants at 83 cards and two matched shuffles. | Synthetic PASS, 4/4 at 1,027/1,027 with nine legal replays each. Both shuffles capped, zero exhausted and zero keys. |
+| 1716-960 | Run the frozen proposals on two opened 960-letter plants and check the selected rows against the planted key. | UNCLEAR. English completed 1/16, replayed 258/960 and had 25/25 wrong used rows and 44/83 wrong names. Finnish completed 3/16, replayed 311/960 and had 21/21 wrong used rows and 41/83 wrong names. No search in this stage. |
+
+[Report](SEALED83_20261124.md)
+
+<!-- FOLDED1716 notes/pending/step1714_IDEAS_ROWS.md 8065a443ece97c6e748788b2272e96882686931ba7a56d78e01fed783f538b16 -->
+# Step 1714 Tier 1 rows
+
+English read at 600 supplied letters and Finnish missed at 720. No shared rung qualified for a sealed panel.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1714-REPLAY | Replay the retained Finnish case at 750 supplied letters. | 1,027/1,027 and identical selected key |
+| 1714-LADDER | Run two synthetic 37-card cases at 720, 660 and 600 letters, stopping at their first misses. | 3/4 qualifying reads, shared floor none |
+| 1714-SEALED | Seal and test four fresh practice puzzles with matched shuffles at the shared floor. | Skipped without a shared rung |
+
+[Report](FLOORLADDER37_20261124.md)
+
+<!-- FOLDED1716 notes/pending/step1715_IDEAS_ROWS.md 3ccd1fe2e4029983816b3c49b35048bbefd71c63393fac95becb532356790250 -->
+# Step 1715 Tier 1 rows
+
+The new handoff read 1,025 of 1,027 letters in the opened English practice puzzle and re-encrypted all nine messages exactly. In the sealed panel, both Finnish puzzles read exactly, both English searches reached their caps, and all four full-budget shuffles capped without yielding a key.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1715-HANDOFF57-OPEN | Rank legal move rows using supplied glyph paths, then reuse the frozen engine and exact repair. | English improved from 888 to 960 supplied matches and recovered 1,025/1,027 through exact repair. The two residuals are ciphertext-equivalent. Finnish and the 43-card regression each recovered 1,027/1,027. The English shuffle capped without a key. |
+| 1715-HANDOFF57-SEALED | Grade the preregistered handoff on the four retained 57-card plants and their full-budget shuffles. | 2/4 qualified, below 3/4. Both Finnish engine reads were exact, both English plants capped without a key, and the four shuffles produced zero keys and zero exhaustive proofs. |
+
+[Report](HANDOFF57_20261124.md)
+
+<!-- FOLDED1716 notes/pending/step1717_IDEAS_ROWS.md c0a09fb0aa927b7c8220f525401a067e31aa304f12b3d2dfbd05ee1f07d9d659 -->
+# Step 1717 Tier 1 rows
+
+The new reset search did not improve the opened Finnish 720-letter reading of 989/1,027. All three English readings stayed exact and the failed Finnish recheck stopped the planned fresh panel.
+
+| Idea | Test | Result |
+| --- | --- | --- |
+| 1717-RESET-REPLAY | Check supplied-key controls and both retained 720-letter ending decisions. | Four controls passed and both original decisions matched exactly. |
+| 1717-RESET-TRANSPORT | Release the shared opening reset and sparse rows after a low-scoring ending. | UNCLEAR, 989/1,027 Finnish, 23/62 suffix branches reached their node limit. |
+| 1717-RESET-NULL | Rerun the full opened shuffle schedules. | EN exhausted, FI exhausted. |
+| 1717-SEALED | Freeze only with a qualifying opened Finnish result. | Stage 2 and Stage 3 skipped. |
+
+[Report](RESETFIX37_20261124.md)
+
 ## Daily summary — November 24, 2026 UTC, step 1713
 
 We tested sixteen different starting guesses on each of two practice puzzles with eighty-three cards.
