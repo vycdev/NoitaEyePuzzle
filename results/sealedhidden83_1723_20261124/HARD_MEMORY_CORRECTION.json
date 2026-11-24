@@ -1,0 +1,93 @@
+{
+  "archived_snapshot": {
+    "bytes": 2618,
+    "path": "generated/sealedhidden83_1723/solver/fi-shuffle.engine-vm-overrun.json",
+    "sha256": "8b35a3e27c8509fb3d057d17ee5341270abadbede5c63aea907dc3ef2474b6da"
+  },
+  "assets": [
+    {
+      "bytes": 34288,
+      "path": "generated/sealedhidden83_1723/assets/sh1723_footprint",
+      "sha256": "0b19d4adba61e67baf89cf23f57bad08850d88d58ff20c25b6ecde0db3f49f9f"
+    },
+    {
+      "bytes": 33480,
+      "path": "generated/sealedhidden83_1723/assets/sh1723_footprint.dylib",
+      "sha256": "24d8aeb1b099fdcfe607455e0e063cdfc6f98dc65de9423723e7c3a7aa416d0b"
+    }
+  ],
+  "code": [
+    {
+      "bytes": 2389,
+      "path": "scripts/sh1723_footprint.c",
+      "sha256": "39d8f8f2e459c418551bbb2bbcffd84c36c16ea827c6b2f17204d7a5771a6300"
+    },
+    {
+      "bytes": 3823,
+      "path": "scripts/sh1723_guarded.py",
+      "sha256": "2ee1c65bb556f99a2a40775704ccb876467cdd4fa79169e8943ef17537c79cfb"
+    },
+    {
+      "bytes": 1289,
+      "path": "scripts/sh1723_guarded_worker.py",
+      "sha256": "b69607eb720e563a6866cafcbcd476f76a656507c467bbb4528144c4d921c57b"
+    }
+  ],
+  "controls": {
+    "64": {
+      "output": [
+        "RLIMIT_AS=unlimited task_footprint_limit_bytes=67108864 CPU=20.000000",
+        "FOOTPRINT_ACTIVE 67108864"
+      ],
+      "peak_rss_bytes": 78364672,
+      "status": -9
+    },
+    "256": {
+      "output": [
+        "RLIMIT_AS=unlimited task_footprint_limit_bytes=268435456 CPU=20.000000",
+        "FOOTPRINT_ACTIVE 268435456",
+        "128 MiB committed"
+      ],
+      "peak_rss_bytes": 159678464,
+      "status": 0
+    },
+    "4608": {
+      "output": [
+        "RLIMIT_AS=unlimited task_footprint_limit_bytes=4831838208 CPU=20.000000",
+        "FOOTPRINT_ACTIVE 4831838208"
+      ],
+      "peak_rss_bytes": 25395200,
+      "status": 0
+    },
+    "5120": {
+      "output": [
+        "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=20.000000",
+        "FOOTPRINT_ACTIVE 5368709120"
+      ],
+      "peak_rss_bytes": 25313280,
+      "status": 0
+    }
+  },
+  "direct_footprint_setter": {
+    "mach_return": 8,
+    "memorystatus_errno": 1
+  },
+  "first_fi_shuffle_decision": {
+    "bytes": 5022,
+    "path": "results/sealedhidden83_1723_20261124/DECISION_fi-shuffle.json",
+    "sha256": "a4b0e40fcf24c942c2dbbc80fb2ad4d37745c2bda58c9e7658954a661efec4fc"
+  },
+  "first_fi_shuffle_decision_commit": "1aa217d49bb72c5c871a531545230b973491095b",
+  "mechanism": "posix_spawnattr_setjetsam_ext with POSIX_SPAWN_SETEXEC installs fatal active and inactive XNU task physical-footprint limits before the worker image runs. Each image confirms the active threshold through TASK_VM_INFO. Kernel kills are independent of parent sampling. RSS telemetry includes other mapped pages.",
+  "other_limit_bytes": 5368709120,
+  "problem": "RLIMIT_AS rejected more mappings, but the ranked child reached a 6,210,994,176-byte RSS peak. It did not enforce the requested physical limit.",
+  "ranked_cpu_seconds_charged": 134.549711,
+  "ranked_limit_bytes": 4831838208,
+  "ranked_peak_rss_bytes": 6210994176,
+  "remaining_ranked_cpu_seconds": 635.377123,
+  "resume_command": "python -B scripts/sh1723_guarded.py run --session 2",
+  "scope": "No proposal is repeated. Completed non-ranked phases are kept. Retry only the Finnish shuffle ranked phase, charging its original CPU and every prior phase against the same 1,500 CPU seconds. Later reads use the footprint limit at exec. No answers opened.",
+  "status": "HARD_FOOTPRINT_BEFORE_RANKED_RETRY",
+  "utc": "2026-11-24T10:04:16.232+00:00",
+  "width_correction_commit": "f018a810d8d54c88ecf7bac29c3df2265327cfd6"
+}
