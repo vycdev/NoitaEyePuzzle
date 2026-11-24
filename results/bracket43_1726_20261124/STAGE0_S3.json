@@ -1,0 +1,197 @@
+{
+  "answer_contents_opened": false,
+  "awake_seconds": 182.896,
+  "checkpoint_revision_check": "The controller's first check used the superseded 38aa7878e copy. The specified 934945e01 publication corrected only the resume command. Its blob matches disk. No worker launched before this correction.",
+  "en0_decision": {
+    "bytes": 129962,
+    "path": "results/bracket43_1726_20261124/sealed-en0-720.json",
+    "sha256": "1e11bab5c4072acadfbe1cbf8cef50915007811c5271f0863f93081df2180f53"
+  },
+  "en0_decision_commit": "4ca1d873892f6ecd2b535974803829ba3bc562b3",
+  "evaluator_locked": true,
+  "evaluator_metadata": {
+    "ld1719_sealed-en0.answer.json": {
+      "atime": 1795520134.505601,
+      "bytes": 23040,
+      "ctime": 1795520140.084034,
+      "mode": "000",
+      "mtime": 1795520134.5043314
+    },
+    "ld1719_sealed-en1.answer.json": {
+      "atime": 1795520137.4889493,
+      "bytes": 23012,
+      "ctime": 1795520140.0842285,
+      "mode": "000",
+      "mtime": 1795520137.4876118
+    },
+    "ld1719_sealed-fi0.answer.json": {
+      "atime": 1795520135.9287283,
+      "bytes": 23067,
+      "ctime": 1795520140.0841613,
+      "mode": "000",
+      "mtime": 1795520135.9273071
+    },
+    "ld1719_sealed-fi1.answer.json": {
+      "atime": 1795520138.908077,
+      "bytes": 23080,
+      "ctime": 1795520140.0842876,
+      "mode": "000",
+      "mtime": 1795520138.906769
+    },
+    "ld1719_sealed_sources.json": {
+      "atime": 1795520134.3623412,
+      "bytes": 39364,
+      "ctime": 1795520140.0843441,
+      "mode": "000",
+      "mtime": 1795520134.1745908
+    }
+  },
+  "free_bytes": 156876800000,
+  "freeze": {
+    "bytes": 28243,
+    "path": "results/bracket43_1726_20261124/FREEZE.json",
+    "sha256": "e3e350c581400ab269f55c02a621f117d85fdfeb3665b13772b99b94b6b212c9"
+  },
+  "freeze_commit": "ca5ddf1c30af6a008163d8fdb5e59981060bfe33",
+  "guard": {
+    "awake_seconds": 0.719115,
+    "cap_awake_seconds": 15,
+    "cpu_seconds": 0.5708639999999999,
+    "entry": "guard-probe",
+    "finished_utc": "2026-11-24T14:29:04.188+00:00",
+    "free_bytes_before": 156876800000,
+    "label": "s3-allocation-guard",
+    "launched_utc": "2026-11-24T14:29:03.469+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "generated/bracket43_1726/tmp/s3-allocation-guard-1053456281.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 28803072,
+    "peak_sampled_threads": 1,
+    "pid": 23346,
+    "reaped": true,
+    "returncode": 86,
+    "watchdog": "memory"
+  },
+  "guard_binary": {
+    "bytes": 51872,
+    "path": "generated/bracket43_1726/tmp/lp1722_memory.dylib",
+    "sha256": "e57e98155f22f0d0c697c0dcd82e2004f37fc13711282ac1ca9465feaa8660ca"
+  },
+  "inputs": {
+    "bytes": 4880,
+    "path": "results/bracket43_1726_20261124/SEALED_INPUTS.json",
+    "sha256": "794aa82e651a470f8edb6768d9bea932c19b8cfbecf678d20ac2d3f8e4d524cf"
+  },
+  "inputs_commit": "cd5c4650cf5a83932ea9724906b2638a66368ec6",
+  "known": {
+    "cnf": {
+      "clauses": 6220913,
+      "literals": 18853658,
+      "variables": 754727
+    },
+    "hidden": 187,
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "status": "PASS",
+    "suffix_links": 186
+  },
+  "known_timing": {
+    "awake_seconds": 68.336278,
+    "cap_awake_seconds": 170,
+    "cpu_seconds": 63.073478,
+    "entry": "ld1719_worker.py",
+    "finished_utc": "2026-11-24T14:30:23.701+00:00",
+    "free_bytes_before": 156876800000,
+    "label": "s3-known-43",
+    "launched_utc": "2026-11-24T14:29:15.364+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "generated/bracket43_1726/tmp/s3-known-43-1053468177.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 2191032320,
+    "peak_sampled_threads": 1,
+    "pid": 23441,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "lock_evidence": "All five files had mode 000 and denied effective read access. Sizes match commitments. Access, modification and change times equal the session 2 observations and predate the session 1 checkpoint. These checks are metadata evidence.",
+  "origin_main": "934945e01f27dd89d44194af8e4f10da8772479b",
+  "packet_root_pairs": 6,
+  "previous_checkpoint": {
+    "bytes": 1018,
+    "path": "results/bracket43_1726_20261124/SESSION2.json",
+    "sha256": "405313de7cef6b726b5cbb8e9b755b10f6f2696fe08d26c3019108433e7e4688"
+  },
+  "previous_checkpoint_commit": "934945e01f27dd89d44194af8e4f10da8772479b",
+  "remaining_awake_seconds": 14217.104,
+  "status": "PASS",
+  "utc": "2026-11-24T14:30:25.897+00:00",
+  "verified_frozen_pins": 140,
+  "versions": {
+    "numpy": "2.5.4",
+    "pysolvers": {
+      "bytes": 5172976,
+      "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+      "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+    },
+    "python": "3.12.15",
+    "repair": [
+      6,
+      34
+    ],
+    "rerank": [
+      60,
+      128,
+      6,
+      32
+    ],
+    "scipy": "1.18.1"
+  },
+  "versions_timing": {
+    "awake_seconds": 11.158915,
+    "cap_awake_seconds": 30,
+    "cpu_seconds": 10.038525,
+    "entry": "ld1719_worker.py",
+    "finished_utc": "2026-11-24T14:29:15.352+00:00",
+    "free_bytes_before": 156876800000,
+    "label": "s3-versions",
+    "launched_utc": "2026-11-24T14:29:04.193+00:00",
+    "log": {
+      "bytes": 0,
+      "path": "generated/bracket43_1726/tmp/s3-versions-1053457006.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "peak_rss_bytes": 154320896,
+    "peak_sampled_threads": 1,
+    "pid": 23354,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "witness": {
+    "case": "sealed-en0-840",
+    "hash": {
+      "bytes": 22070,
+      "path": "generated/sealed43_840_1724/runs/ld1719_sealed-en0-840.decision-key.json",
+      "sha256": "9a2959dcc6692afa30953af3102479359ba0cd6e8ea812c8378d511bff27a5ed"
+    },
+    "key_and_text_exact": true,
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "text_sha256": "9b274285ef9e2fcafe9954137e7dbab19df9953bde87ed010626fe6cdd1de31b"
+  }
+}
