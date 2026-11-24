@@ -1,0 +1,63 @@
+{
+  "utc": "2026-11-24T22:28:31.681166+00:00",
+  "awake_seconds": 4114.663,
+  "cases": {
+    "en0": {
+      "16": {
+        "tied": {
+          "status": "SAT_ALTERNATIVE",
+          "cpu_seconds": 11.552,
+          "decisions": 10688
+        },
+        "untied": {
+          "status": "SAT_ALTERNATIVE",
+          "cpu_seconds": 11.601,
+          "decisions": 10688
+        },
+        "conditional_window_forcing": false
+      },
+      "23": {
+        "tied": {
+          "status": "UNSAT_ALTERNATIVE",
+          "cpu_seconds": 13.459,
+          "decisions": 1771
+        },
+        "untied": {
+          "status": "SAT_ALTERNATIVE",
+          "cpu_seconds": 13.021,
+          "decisions": 10307
+        },
+        "conditional_window_forcing": true
+      }
+    },
+    "en1": {
+      "16": {
+        "tied": {
+          "status": "CAP",
+          "cpu_seconds": 22.002,
+          "decisions": 58826
+        },
+        "untied": {
+          "status": "CAP",
+          "cpu_seconds": 22.008,
+          "decisions": 65103
+        },
+        "conditional_window_forcing": false
+      },
+      "25": {
+        "tied": {
+          "status": "UNSAT_ALTERNATIVE",
+          "cpu_seconds": 16.785,
+          "decisions": 18371
+        },
+        "untied": {
+          "status": "UNSAT_ALTERNATIVE",
+          "cpu_seconds": 16.064,
+          "decisions": 18210
+        },
+        "conditional_window_forcing": false
+      }
+    }
+  },
+  "condition": "Fix the recovered reset and every other move row"
+}

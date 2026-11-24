@@ -1,0 +1,119 @@
+{
+  "utc": "2026-11-24T23:44:06.859767+00:00",
+  "awake_seconds": 8649.821,
+  "cases": {
+    "en0": {
+      "v6": {
+        "status": "LEGAL_KEY",
+        "route": "engine",
+        "cpu_seconds": 1425.594,
+        "worker_calls": 19,
+        "awake_seconds": 1477.05,
+        "grade": {
+          "correct": 1027,
+          "total": 1027,
+          "messages": 9,
+          "ciphertext_equivalent": true,
+          "text_sha256": "2694c5b63923deb91a6a016b625afc186e0a72658944b214fe0d68911aa39f13",
+          "qualifies": true,
+          "residual_count": 0
+        }
+      },
+      "joint": {
+        "status": "LEGAL_KEY",
+        "cpu_seconds": 1310.488814,
+        "awake_seconds": 1343.012912,
+        "closed_mass": 1024,
+        "flag_count": 27,
+        "fixed_rows": {},
+        "counters": {
+          "restarts": 44411,
+          "conflicts": 380696,
+          "decisions": 5917302,
+          "propagations": 3723965056
+        },
+        "completed_queries": 5,
+        "reason": null,
+        "grade": {
+          "correct": 1027,
+          "total": 1027,
+          "messages": 9,
+          "ciphertext_equivalent": true,
+          "text_sha256": "2694c5b63923deb91a6a016b625afc186e0a72658944b214fe0d68911aa39f13",
+          "qualifies": true,
+          "residual_count": 0
+        },
+        "witness_sha256": "cf3a188b555664bb5b658c8f27684aa324c2af0d0eb0760efe776ba7257d5679"
+      }
+    },
+    "fi0": {
+      "v6": {
+        "status": "LEGAL_KEY",
+        "route": "engine",
+        "cpu_seconds": 1402.562,
+        "worker_calls": 20,
+        "awake_seconds": 1463.656,
+        "grade": {
+          "correct": 1027,
+          "total": 1027,
+          "messages": 9,
+          "ciphertext_equivalent": true,
+          "text_sha256": "99b3e4233a85f41d4470997b0f25d23e7a5e15b301c26e7b59b04e3584f15ed9",
+          "qualifies": true,
+          "residual_count": 0
+        }
+      },
+      "joint": {
+        "status": "LEGAL_KEY",
+        "cpu_seconds": 44.320836,
+        "awake_seconds": 45.69817,
+        "closed_mass": 0,
+        "flag_count": 27,
+        "fixed_rows": {},
+        "counters": {
+          "restarts": 35,
+          "conflicts": 669,
+          "decisions": 15576,
+          "propagations": 16675172
+        },
+        "completed_queries": 1,
+        "reason": null,
+        "grade": {
+          "correct": 1027,
+          "total": 1027,
+          "messages": 9,
+          "ciphertext_equivalent": true,
+          "text_sha256": "99b3e4233a85f41d4470997b0f25d23e7a5e15b301c26e7b59b04e3584f15ed9",
+          "qualifies": true,
+          "residual_count": 0
+        },
+        "witness_sha256": "5d4ed8ad3c333eb9f23b834a6ba7f011cfba99148f80b2d6c758e8217171569d"
+      }
+    },
+    "en0-shuffle": {
+      "v6": {
+        "status": "TIME_CAP",
+        "route": null,
+        "cpu_seconds": 190.757,
+        "worker_calls": 2,
+        "awake_seconds": 198.812
+      },
+      "joint": {
+        "status": "PROVED_KEYLESS",
+        "cpu_seconds": 0.054192,
+        "awake_seconds": 0.055206,
+        "closed_mass": 1,
+        "flag_count": 0,
+        "fixed_rows": null,
+        "counters": {
+          "restarts": 0,
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 0
+        },
+        "completed_queries": 0,
+        "reason": "No allowed repair admits the crib and glyph pairs"
+      }
+    }
+  }
+}
