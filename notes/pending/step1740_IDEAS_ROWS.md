@@ -1,0 +1,9 @@
+| Step / Tier | Hypothesis and expected observation | Test | Result |
+|---|---|---|---|
+| 1740-G1 / Tier 1 | True copy windows extend a base-5 digit translation with coordinate reordering. | Exact extension on 18 S3 maps, 10 plants/window, 2,000 common-label and 2,000 shape-matched nulls. | NOTHING. Eye 0/18, backbone 0/12, plants 180/180 all literal, both nulls 0/2,000, adjusted p=1. The 83-label stabilizer is identity. [Report](../DIGITMAP_20261124.md) |
+| 1740-G2 / Tier 1 | True copy windows extend independent digit permutations with coordinate reordering. | Exact extension and the same matched panel. | NOTHING. Eye 0/18, backbone 0/12, plants 180/180, both nulls 0/2,000, adjusted p=1. [Report](../DIGITMAP_20261124.md) |
+| 1740-G2S / Tier 1 | True copy windows extend digit permutations that preserve the 83-label set. | Exact extension within all 432 legal actions and the same matched panel. | NOTHING. Eye 0/18, backbone 0/12, plants 180/180, both nulls 0/2,000, adjusted p=1. [Report](../DIGITMAP_20261124.md) |
+| 1740-G3 / Tier 1 | True copy windows extend an invertible affine map of the three base-5 digits. | Exact finite-field extension and the same matched panel. | NOTHING. Eye 0/18, backbone 0/12, plants 180/180, both nulls 0/2,000, adjusted p=1. The 83-label stabilizer has 250 actions. [Report](../DIGITMAP_20261124.md) |
+| 1740-G4a / Tier 1 | True copy windows extend a numerical affine map mod 125. | Exact extension and the same matched panel. | NOTHING. Eye 0/18, backbone 0/12, plants 180/180, both nulls 0/2,000, adjusted p=1. The 83-label stabilizer has two actions. [Report](../DIGITMAP_20261124.md) |
+
+None of the 18 observed copy-window maps fit the five tested digit-arithmetic groups, and every matched shuffle also gave zero. Lanes 1 and 2 can use the exact rejections when they assume both literal copies and canonical glyph names.

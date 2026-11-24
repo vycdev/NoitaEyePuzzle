@@ -1,0 +1,59 @@
+{
+  "full_eye_maps": 90,
+  "ignored_retention": {
+    "files": [
+      {
+        "bytes": 34280,
+        "path": "generated/digitmap_1740/footprint",
+        "sha256": "c99138f06a44b78509ec5398ed64ac0cb1f5571202d2980148e1d69a5ab7486c"
+      },
+      {
+        "bytes": 33472,
+        "path": "generated/digitmap_1740/footprint.dylib",
+        "sha256": "79e8943ea8874ca5a969736abce2e908fdd4f39fa609dca4a54eac0208f59386"
+      },
+      {
+        "bytes": 90,
+        "path": "generated/digitmap_1740/audit.json",
+        "sha256": "3e044a4deeddae945e850932944514acacafee7dc5707513a761bb936380053f"
+      }
+    ],
+    "files_over_one_gib": 0,
+    "regeneration": "The guard binaries rebuild from the REPRODUCE.md commands. The preoptimization snapshot preserves the adaptive-run provenance."
+  },
+  "independent_checker": {
+    "bytes": 4308,
+    "path": "scripts/digitmap_1740_audit.py",
+    "sha256": "6fb8eb18519705e881c7f0328f2e1b0012badf18930f3862923cb3a46df8e480"
+  },
+  "minimal_rejections": 90,
+  "pilot_maps": 900,
+  "preoptimization": {
+    "change": "Enumerate the same 432 bank-stabilizing actions once instead of enumerating ambient digit completions before filtering.",
+    "first_main_attempt": "Interrupted during exact G2S rejection-witness construction before a result receipt.",
+    "preserved": [
+      {
+        "bytes": 381807,
+        "path": "generated/digitmap_1740/preoptimization/PILOT.json",
+        "sha256": "e1e6b74e36010fb5f854a7204f2d8e6fa397d086a68f92fd0f3e0ac81b9700f8"
+      },
+      {
+        "bytes": 2064,
+        "path": "generated/digitmap_1740/preoptimization/PROTOCOL.json",
+        "sha256": "404b227af24028f98db84e0f4c83d53272785bf88565d8cd1c8ab10422da4de2"
+      },
+      {
+        "bytes": 42422,
+        "path": "generated/digitmap_1740/preoptimization/STAGE0.json",
+        "sha256": "d5aa60ca08239501c75a09506fd7da7e7deb95e69c17e06dde912061922b5e3f"
+      },
+      {
+        "bytes": 10573,
+        "path": "generated/digitmap_1740/preoptimization/digitmap_1740.py",
+        "sha256": "3e94d830faac4c9df5a0be63726882f1ebaf3bb23cb00d10a4d89da48be5b68c"
+      }
+    ],
+    "stage0_and_pilot": "Byte-identical before and after the change."
+  },
+  "strict_subsets": 198
+}

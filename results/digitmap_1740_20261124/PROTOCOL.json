@@ -1,0 +1,45 @@
+{
+  "alpha": 0.05,
+  "code": [
+    {
+      "bytes": 10675,
+      "path": "scripts/digitmap_1740.py",
+      "sha256": "86268d04e7b2ec31689ebd2ad0993f2308fcbc408f537473f38d9c1ae81ced5d"
+    },
+    {
+      "bytes": 22396,
+      "path": "scripts/digitmap_1740_run.py",
+      "sha256": "6d6b43e91cb3b7c7f57f647dbd09a0861ba089c2900b3138077108349708fb70"
+    },
+    {
+      "bytes": 2389,
+      "path": "scripts/sh1723_footprint.c",
+      "sha256": "39d8f8f2e459c418551bbb2bbcffd84c36c16ea827c6b2f17204d7a5771a6300"
+    }
+  ],
+  "common_label_main_seed": 1740300000,
+  "correction": "Bonferroni across powered group arms on primary count. Separate same-family correction for secondary backbone.",
+  "duplicate_a44": "Inherited exact zero via an eligible subwindow of each window",
+  "exhaustive_membership": true,
+  "footprint_limit_bytes": 5368709120,
+  "groups": [
+    "G1",
+    "G2",
+    "G2S",
+    "G3",
+    "G4-125"
+  ],
+  "inclusive_tail": "(1 + number of shuffled counts >= observed) / 2001",
+  "independent_shape_main_seed": 1740400000,
+  "main_draws": 2000,
+  "pilot_rule": "At each of 18 windows, >=8/10 scored plant fits and <=2/10 common-label null fits",
+  "pilot_seed": 1740100000,
+  "pilot_shuffles": 10,
+  "plant_draw_cap": 256,
+  "plant_model": "Common identity reset, 30 distinct random readers, 30 i.i.d. uniform updates in the 83-label set stabilizer; emit then right-compose. The source merges all 18 copy coordinates and all 126 background equalities. For a targeted window with k Eye arrows, seed k distinct letters into its class IDs, then reuse those letters for its remaining classes and use uniform A30 elsewhere. Resample if the target has fewer than k distinct arrows. Keep a uniform k-arrow subset, score once, and record literal/nonliteral counts.",
+  "plant_seed": 1740200000,
+  "plants_per_window": 10,
+  "pre_exec_guard_commit": "6ceee4c52",
+  "shape_null": "Embed each directed path/cycle pattern with an independent uniform distinct label draw per window. Marginals equal common-label null, dependency differs.",
+  "worker_count": 1
+}
