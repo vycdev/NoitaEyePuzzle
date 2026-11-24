@@ -1,0 +1,231 @@
+{
+  "alphabet": 27,
+  "answer_boundary": "Lock evaluator and corpus directories to mode 000 before search. Pass workers solver inputs only and deny answer reads. Push all six decisions before opening answers for grading.",
+  "awake_seconds": 1893.696,
+  "baseline": {
+    "bytes": 26760,
+    "path": "results/hidden57_1712_20261124/FREEZE.json",
+    "sha256": "dbcc50fe1a568d5727c35c2e985433cc1573382ab65825d122e7b2943b0f2a9d"
+  },
+  "caps": {
+    "engine": 125,
+    "proposal": 210,
+    "repair": 110,
+    "shuffle": 180
+  },
+  "case_launch_bounds": {
+    "en-shuffle": 225,
+    "en0": 3880,
+    "en1": 3880,
+    "fi-shuffle": 225,
+    "fi0": 3880,
+    "fi1": 3880
+  },
+  "case_order": [
+    "en0",
+    "fi0",
+    "en-shuffle",
+    "fi-shuffle",
+    "en1",
+    "fi1"
+  ],
+  "code": [
+    {
+      "bytes": 6998,
+      "path": "scripts/l57_1729_run.py",
+      "sha256": "3e37c7e6019837fceb7079650e279b982bde0f21f8d0769f0fb73452b97378a1"
+    },
+    {
+      "bytes": 689,
+      "path": "scripts/l57_1729_exec.py",
+      "sha256": "cbb0457288d592a784e1992d7cf24b00932329f660859d9233851b361101a0e6"
+    },
+    {
+      "bytes": 2188,
+      "path": "scripts/l57_1729_worker.py",
+      "sha256": "8aa0ba9d3102d6b55d5421f488186c332750b1ab46164dea7c8457a089e767ba"
+    },
+    {
+      "bytes": 8908,
+      "path": "scripts/l57_1729_packets.py",
+      "sha256": "7685d4b223433b6004f35e63df283a49aa683bbaa75257d2f59280f5c91b7e9f"
+    },
+    {
+      "bytes": 7051,
+      "path": "scripts/l57_1729_panel.py",
+      "sha256": "8940d0dce8f3c779b0a2d8df47b17d35be22a1ffbe857e234a3c8bc5a61b60fd"
+    },
+    {
+      "bytes": 14826,
+      "path": "scripts/l57_1729_ladder.py",
+      "sha256": "d2ef30baea75bfb9acece7a88a590546b8641ae322aa4cfa455ff1f0de4e8350"
+    }
+  ],
+  "cuts": [
+    78,
+    81,
+    96,
+    81,
+    114,
+    102,
+    97,
+    98,
+    93
+  ],
+  "forecast": {
+    "en": 1720.811,
+    "fi": 1742.125,
+    "panel": 8014.459
+  },
+  "forecast_sources": [
+    {
+      "bytes": 13971,
+      "path": "results/sealed57_899_1725_20261124/DECISION_EN0.json",
+      "sha256": "d0696eb21462db96601adc513daafa64f6bde97652335fd529b6eb7a557e21ff"
+    },
+    {
+      "bytes": 16030,
+      "path": "results/sealed57_899_1725_20261124/DECISION_FI0.json",
+      "sha256": "3df35bdd73975d2f3c3bcbbcfe93cc66bf9f60537417a3ae159685c5536b63f1"
+    },
+    {
+      "bytes": 1172,
+      "path": "results/sealed57_899_1725_20261124/DECISION_EN_SHUFFLE.json",
+      "sha256": "a827e555b979a39fc432da1ee53efd55de6b38f9ad7bb9dc6a5cff703c4239e0"
+    },
+    {
+      "bytes": 1172,
+      "path": "results/sealed57_899_1725_20261124/DECISION_FI_SHUFFLE.json",
+      "sha256": "08c534aac023ca459d412840e02563625cb566febd106b28d86361c945d453de"
+    },
+    {
+      "bytes": 14026,
+      "path": "results/sealed57_899_1725_20261124/DECISION_EN1.json",
+      "sha256": "d357010f12e2fed6608a2fb6611a45799ecd724e11455684e3b929ab1592c1cd"
+    },
+    {
+      "bytes": 12862,
+      "path": "results/sealed57_899_1725_20261124/DECISION_FI1.json",
+      "sha256": "f6d7ae830473079fbed0374c3e0bb48e8ad34d37bf535e0fdfdebde81267fcb3"
+    }
+  ],
+  "framing": "Nine independently reset messages with floor-spaced readers",
+  "freeze": {
+    "bytes": 2530,
+    "path": "results/rename57_1718_20261124/FREEZE_V3.json",
+    "sha256": "edaf2b66ca4b56067a4fdadbc2cc3a0d121d561fcd7adb9e747f8f3515710cdf"
+  },
+  "freeze_revision": "67f6a582d",
+  "frozen_code": [
+    {
+      "bytes": 4783,
+      "path": "scripts/rn1718_develop.py",
+      "sha256": "987ad49c5d7fc077fff82a4ac3d12881f0a6a80ed4b16384c8c824e7743e7688"
+    },
+    {
+      "bytes": 8456,
+      "path": "scripts/rn1718_names.py",
+      "sha256": "509da12d627b281267869523b638200783b1b122a31083c401d4e111a686d0dc"
+    },
+    {
+      "bytes": 2982,
+      "path": "scripts/rn1718_oracle.py",
+      "sha256": "163b7f909088706c6693324fd5c0098e9ceee20d9ea6d816cc43a50409544128"
+    },
+    {
+      "bytes": 5702,
+      "path": "scripts/rn1718_packets.py",
+      "sha256": "a0ffa18f40c063ec1ce6cdcea308de0f2489eceeceff9edb9b95dedbffe238c1"
+    },
+    {
+      "bytes": 10554,
+      "path": "scripts/rn1718_panel.py",
+      "sha256": "118de91a98f282e2264cce3617b1be66bc7f7e606194d42a4ee2ac8a0c2c60d0"
+    },
+    {
+      "bytes": 10127,
+      "path": "scripts/rn1718_run.py",
+      "sha256": "6a115cd9bb5371712363088e61e353219a0206052929a9328b3095f8fb9ab655"
+    },
+    {
+      "bytes": 577,
+      "path": "scripts/rn1718_worker.py",
+      "sha256": "15829b438c5bd9c8c311a130fe41b32951a0f4952fde403ded3565be9725d664"
+    }
+  ],
+  "generation": "1712 generator and protected matched shuffle. Select the largest eligible pinned local body for each label from the fixed source receipts without repeating editions or the opened Finnish edition. One fresh 63-bit seed per plant. Check full texts and passage offsets against available prior draws.",
+  "generation_cap": 600,
+  "handoff_awake_seconds": 60,
+  "hidden": 187,
+  "memory_library": {
+    "bytes": 51872,
+    "path": "generated/ladder57_840_1729/tmp/lp1722_memory.dylib",
+    "sha256": "c6f66a25a6dc2ab70f94e67094b1e1cca447753d3edce8833513a3458cc0e966"
+  },
+  "memory_source": {
+    "bytes": 3583,
+    "path": "scripts/lp1722_memory.c",
+    "sha256": "022fb5e3e1b2d34407315b7a834321f83426e8bf2e31dc2eea1bed08d9bd7938"
+  },
+  "model": "57-card L1249",
+  "name_awake_seconds": 180,
+  "opened_pair": {
+    "bytes": 4039,
+    "path": "results/ladder57_840_1729_20261124/STAGE1.json",
+    "sha256": "f78e5c76070440a830f10b965691c3f806b32e01874bde36b5867918efb2c66c"
+  },
+  "pass_rule": {
+    "certify_every_residual": true,
+    "exact_reencryptions": 9,
+    "full_shuffle_budget": true,
+    "minimum_correct": 1007,
+    "qualifying_plants": 3,
+    "require_legal_key": true,
+    "scope": "Synthetic 57-card L1249 practice with 840 supplied letters",
+    "shuffles_with_key": 0,
+    "total": 1027
+  },
+  "pipeline": "frozen v3",
+  "remaining_awake_seconds": 12506.304,
+  "reserve_awake_seconds": 1500,
+  "rss_limit_bytes": 5368709120,
+  "solver": "16 starts, v2 row handoff, v3 name step, whole-message engine, exact row repair after an engine cap or error. Each matched shuffle gets the inherited 180-second allocation and the first plant's selected proposal.",
+  "source_receipts": [
+    {
+      "bytes": 15428,
+      "path": "generated/hidden57_1712/opened-evaluator/sources.json",
+      "sha256": "13cdc96d71864f480eac52515c5dfa9003744b7113103335aa6f31f3b19d2b1c"
+    },
+    {
+      "bytes": 16862,
+      "path": "generated/hidden57_1712/sealed-evaluator/sources.json",
+      "sha256": "c06994540ac3dfd23aef295339056aa4e7c75f080617504c1585c37acbe8a5b1"
+    },
+    {
+      "bytes": 13065,
+      "path": "generated/rename57_1718/sealed-evaluator/sources.json",
+      "sha256": "ea5d46ec2dd9a392bf1dd85546021f40ec1d683ad8642b68beffc76db36cf68d"
+    },
+    {
+      "bytes": 8866,
+      "path": "generated/ladder57_1722/opened-899-evaluator/sources.json",
+      "sha256": "2c44618f9c24bec52c6d6869c182101a9ae9b36acc41c386b4a7fa2497b7d8ed"
+    },
+    {
+      "bytes": 7347,
+      "path": "generated/sealed57_899_1725/opened-840-evaluator/sources.json",
+      "sha256": "fa12afe4229a71e6c11f984237e6504035ec21fa5056aa5242d765f1b31790cf"
+    },
+    {
+      "bytes": 13317,
+      "path": "generated/shuffleproof43_1710/sp1710_evaluator/sp1710_sources.json",
+      "sha256": "93692a0f2d8784fd91f0dbe37665f9616f20455a807aa1b1638eda23ab8ab16f"
+    }
+  ],
+  "starts": 16,
+  "status": "FROZEN_BEFORE_PACKET_GENERATION",
+  "supplied": 840,
+  "two_session_rule": "Check each full worst-case launch bound against the deadline minus a 25-minute closeout reserve. Leave a SESSION1.json handoff if the next case cannot fit and continue in lane 3 under the same freeze. Grade only after all six decisions reach origin main.",
+  "utc": "2026-11-24T12:21:30.703+00:00",
+  "worker_count": 1
+}
