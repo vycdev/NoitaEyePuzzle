@@ -1,0 +1,101 @@
+"""Rank exact joint replay classes using the pinned five-gram language table."""
+
+from collections import Counter
+from itertools import accumulate
+
+from fm1577_common import replay
+from fl1714_runtime import ASSETS, awake, external, pin, read, success, write
+from fl1714_stock_ending import encode
+
+JOINT_CAP = 300
+BINARY = ASSETS / "joint_endings"
+JOINT_METHOD = "witness"
+RULE = (
+    "Fix the first replay's reset and the arm's pins. Exhaust its legal single-row neighborhood "
+    "and carry forward the best newly seen overall and per-body reading from each changed row. "
+    "In each subsequent round expand up to eight anchors. Take four by overall score, then up to "
+    "four distinct per-body leaders by gain over the original body, and fill remaining places "
+    "by overall score. Count the union of legal keys in five rounds of neighborhoods and score "
+    "every distinct reading by the 1693 five-gram sum over all hidden endpoints within each body. "
+    "Resolve ties by first legal key index, with the original replay at zero and then anchor, row "
+    "and native menu order. At 300 seconds, 16 million legal keys or 8 million distinct readings "
+    "use the stock 1703 ending rule. The class includes only keys in the expanded neighborhoods."
+)
+
+
+def parse(path, data, q):
+    with path.open() as stream:
+        state = stream.readline().strip()
+        counts = list(map(int, stream.readline().split()))
+        leaves, readings, legal_keys, calls, index, ties, windows, known_calls, hidden_calls = counts
+        stock_score, best_score = map(float, stream.readline().split())
+        variable = list(map(int, stream.readline().split()))
+        moves = [list(map(int, stream.readline().split())) for _ in range(data["a"])]
+        text = [ord(x) - 65 for x in stream.readline().strip()]
+        offsets = list(accumulate(map(len, data["ciphertext"]), initial=0))
+        assert len(text) == offsets[-1] and all(len(row) == data["n"] for row in moves)
+        bodies = [text[lo:hi] for lo, hi in zip(offsets[:-1], offsets[1:], strict=True)]
+        evidence = dict(status=state, projections=leaves, distinct_readings=readings,
+                        legal_keys=legal_keys, calls=calls, prefix_nodes=known_calls, suffix_nodes=hidden_calls,
+                        key_index=index, score_ties=ties,
+                        scored_windows=windows, stock_sum_log2=stock_score, selected_sum_log2=best_score,
+                        variable_rows=variable)
+        rest, anchors = Counter(), []
+        for line in stream:
+            if line.startswith("ANCHOR "):
+                flat = list(map(int, line.split()[1:]))
+                n = data["n"]
+                assert len(flat) == data["a"] * n
+                anchors.append([flat[lo:lo + n] for lo in range(0, len(flat), n)])
+                continue
+            flat, count = line.rstrip("\n").rsplit(" ", 1)
+            rest[tuple(ord(x) - 65 for x in flat)] += int(count)
+        if anchors:
+            evidence["anchors"] = anchors
+    return dict(q=q, T=moves, plaintext=bodies), evidence, rest
+
+
+def scan(data, key, fixed, directory, stem, end, lang=None, method=JOINT_METHOD):
+    started = awake()
+    fixed = set(fixed) | dict(data["moves"]).keys()
+    input_path = directory / f"{stem}.input.txt"
+    result = directory / f"{stem}.out.txt"
+    cutoff = min(JOINT_CAP, end - awake())
+    if cutoff < 3:
+        return None, dict(status="NOT_RUN_HARD_LIMIT"), Counter()
+    encode(input_path, data, key, fixed)
+    table = "-" if lang is None else ASSETS / f"joint-{lang}.bin"
+    try:
+        timing = external((BINARY, input_path, result, table, started + cutoff - 1, method),
+                          stem, cutoff, directory)
+    finally:
+        input_path.unlink()
+    if timing["watchdog"] in {"time", "memory"}:
+        return None, dict(status=timing["watchdog"].upper() + "_CAP", timing=timing), Counter()
+    success(timing)
+    chosen, details, projections = parse(result, data, key["q"])
+    assert details["status"] in {"COMPLETE", "TIME_CAP", "SIZE_CAP"}
+    details.update(timing=timing, enumeration=pin(result))
+    if details["status"] != "COMPLETE":
+        return None, details, projections
+    assert all(chosen["T"][x] == key["T"][x] for x in fixed)
+    assert not fixed.intersection(details["variable_rows"])
+    replay(data, chosen, "L1249")
+    if lang is not None:
+        import numpy as np
+        model = np.memmap(table, dtype="<f8", mode="r")
+        for witness, field in ((key, "stock_sum_log2"), (chosen, "selected_sum_log2")):
+            score, windows = 0.0, 0
+            for body, crib in zip(witness["plaintext"], data["crib"], strict=True):
+                for i in range(4, len(crib)):
+                    if crib[i] is not None:
+                        continue
+                    code = 0
+                    for letter in body[i-4:i+1]:
+                        code = code * 27 + letter
+                    score += float(model[code])
+                    windows += 1
+            assert score == details[field] and windows == details["scored_windows"]
+    out = directory / f"{stem}.selected.json"
+    write(out, dict(witness=chosen, **details))
+    return chosen, details | dict(snapshot=pin(out)), projections

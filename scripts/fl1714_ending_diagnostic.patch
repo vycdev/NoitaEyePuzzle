@@ -1,0 +1,76 @@
+--- je1707_joint.cpp
++++ fl1714_ending_diagnostic.cpp
+@@ -97,6 +97,10 @@
+     int n{}, alphabet{}, bodies{};
+     double deadline;
+     bool literal;
++    std::vector<Card> planted_text;
++    std::size_t qualifying = 0;
++    double best_qualifying = -std::numeric_limits<double>::infinity();
++    int qualifying_correct = 0;
+     Row reset{}, reader{}, sites{};
+     std::array<Row, max_letters> original{}, fixed_inverse{};
+     std::array<int, max_letters> fixed{}, variable{};
+@@ -538,6 +542,18 @@
+         if (!readings.emplace(signature.begin(), signature.end()).second) return {};
+         if (readings.size() > reading_limit) throw Stop{true};
+         const double value = score(reading);
++        if (!planted_text.empty()) {
++            int correct = 0;
++            for (std::size_t i = 0; i < reading.size(); ++i)
++                correct += reading[i] == planted_text[i];
++            if (correct >= 1007) {
++                ++qualifying;
++                if (value > best_qualifying) {
++                    best_qualifying = value;
++                    qualifying_correct = correct;
++                }
++            }
++        }
+         const auto index = leaves - 1;
+         if (index && value == best) ++ties;
+         if (value > best) {
+@@ -739,26 +755,33 @@
+ };
+ 
+ int main(int argc, char** argv) {
+-    if (argc != 5 && argc != 6) return 2;
++    if (argc != 6) return 2;
+     try {
+         std::ifstream in(argv[1]);
+         std::ofstream out(argv[2]);
+-        const std::string model_file = argv[3];
+-        Search search(in, std::stod(argv[4]), model_file == "-");
+-        if (!search.literal) {
+-            std::ifstream model(model_file, std::ios::binary);
+-            search.model.resize(14348907); // 27^5 conditional log probabilities.
+-            model.read(reinterpret_cast<char*>(search.model.data()), search.model.size() * sizeof(double));
+-            if (!model || model.peek() != EOF) return 3;
++        Search search(in, std::stod(argv[4]), false);
++        std::ifstream model(argv[3], std::ios::binary);
++        search.model.resize(14348907);
++        model.read(reinterpret_cast<char*>(search.model.data()), search.model.size() * sizeof(double));
++        if (!model || model.peek() != EOF) return 3;
++        std::ifstream answer(argv[5]);
++        std::string text;
++        answer >> text;
++        if (text.size() != search.crib.size()) return 6;
++        for (char letter : text) {
++            if (letter < 'A' || letter > '[') return 7;
++            search.planted_text.push_back(letter - 'A');
+         }
+         const char* status = "COMPLETE";
+         try {
+-            if (argc == 6 && std::string(argv[5]) == "witness") search.run_witness();
+-            else search.run();
++            search.run_witness();
+         } catch (const Stop& stop) {
+             status = stop.size_limit ? "SIZE_CAP" : "TIME_CAP";
+         }
+         search.report(out, status);
++        std::cout.precision(17);
++        std::cout << search.qualifying << ' ' << search.qualifying_correct << ' '
++                  << (search.qualifying ? search.best_qualifying : 0.0) << '\n';
+         return out ? 0 : 4;
+     } catch (const std::exception& error) {
+         std::cerr << error.what() << '\n';
