@@ -62,5 +62,3 @@ def grade_case(case, row, directory, end):
             write(location, witness)
             answer["selected_replay"] = pin(location)
     return answer
-
-
