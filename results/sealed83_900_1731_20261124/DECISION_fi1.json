@@ -1,0 +1,71 @@
+{
+  "archived_loss": 0.02988500300012905,
+  "awake_seconds": 2303.636,
+  "case": "fi1",
+  "cpu_seconds": 11.046424,
+  "evaluator_answer_reopens": 0,
+  "packet": {
+    "bytes": 21940,
+    "path": "generated/jointinit83_1728/sealed900/solver/fi1.packet.json",
+    "sha256": "e347f28efa1db491ad4a9e0e6dc4a24a7b7872350b6e52c1cb54999d1cbcdb72"
+  },
+  "proposal_cpu_seconds": 2147.72168,
+  "proposal_summary": {
+    "bytes": 26127,
+    "path": "results/sealed83_900_1731_20261124/PROPOSALS_fi1.json",
+    "sha256": "50dfda20e24b0665145db5e05cff84db74088beec8e5b887f1e492dab95c7f61"
+  },
+  "remaining_awake_seconds": 10296.364,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true,
+    "text_sha256": "54f6ba4f339a48be5a5c8ee8b9a1150357ea81357fe4e4e499fc089900823075"
+  },
+  "root": {
+    "bytes": 2068628,
+    "path": "generated/jointinit83_1728/sealed900/solver/fi1.root.json",
+    "sha256": "cac77ede2dc0fd84fe019c1ae75ef805607f46649ba3c5c7000695013bd7406c"
+  },
+  "selection_index": 10,
+  "session_commit": "5fe93c10b20b6d6d489efbb3e127a8d485e220b6",
+  "status": "CERTIFIED",
+  "supplied_replay": 900,
+  "trials": {
+    "repair": {
+      "output": {
+        "bytes": 40806,
+        "path": "generated/sealed83_900_1731/workers/fi1.repair.json",
+        "sha256": "45ff4d35c8a7ca5b99a2278ddf37ca73d1675bdf8c524ec87d725ba8e45415b1"
+      },
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 12.056247,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 11.046424,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 21,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/sealed83_900_1731/workers/fi1.repair.1795541143510909000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 639664128,
+        "peak_sampled_lifetime_footprint_bytes": 599114688,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "utc": "2026-11-24T17:25:55.624+00:00",
+  "witness": {
+    "bytes": 33168,
+    "path": "generated/sealed83_900_1731/workers/fi1.witness.json",
+    "sha256": "539d0a927f66655b86f46067d72e84a8a4f47c2827424ea4ac9931665578785f"
+  }
+}
