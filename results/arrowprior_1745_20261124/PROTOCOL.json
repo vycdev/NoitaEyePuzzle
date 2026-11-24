@@ -1,0 +1,1293 @@
+{
+  "books": {
+    "en_test": {
+      "normalized_sha256": "cffaeb620d29feb0ff785d097f6e1b14b53faf0f1eac851c9fb206d18823f4e1",
+      "source": {
+        "bytes": 772386,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      }
+    },
+    "en_train": {
+      "normalized_sha256": "89e0fb1d8f77b56e7632dce99aad03c83a4823d9d66a254b500b393d54c5a9a1",
+      "source": {
+        "bytes": 1058204,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      }
+    },
+    "fi_test": {
+      "normalized_sha256": "5e24168ed177f66e5b7c14e87f32039502ea63bf8fa57cdea7880df9f2c171f5",
+      "source": {
+        "bytes": 937043,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      }
+    },
+    "fi_train": {
+      "normalized_sha256": "4155fbf17858818def128c73ad6342a71829d96b60737907e9f24591acd65650",
+      "source": {
+        "bytes": 691477,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      }
+    }
+  },
+  "cards": 83,
+  "code": [
+    {
+      "bytes": 8849,
+      "path": "scripts/ap1745_inputs.py",
+      "sha256": "0f69f231a83804484208b646bd7184032f7abcfc5fda220c91613b5994923448"
+    },
+    {
+      "bytes": 9334,
+      "path": "scripts/ap1745_model.py",
+      "sha256": "14ca3c2241d3483a0eeadce8501d2fe85598e3e200c4885043a4a30e1740a199"
+    },
+    {
+      "bytes": 23532,
+      "path": "scripts/ap1745_run.py",
+      "sha256": "e0a0f2277b940b9a578d3c06ca1dfda7472f9d772cac3ec8f8ff5fe0a6a91e5e"
+    },
+    {
+      "bytes": 6139,
+      "path": "scripts/sd1716_packets.py",
+      "sha256": "80bd699c3b076ae8f04b83b7ed44e7331b4bff2280a3a77acb439f26c96c64c5"
+    },
+    {
+      "bytes": 4144,
+      "path": "scripts/ds1484_packets.py",
+      "sha256": "873ed90f4fc456f7baf5ba232d7281c65cac764d96efde1f78ad09ee2162921c"
+    },
+    {
+      "bytes": 10540,
+      "path": "scripts/rr1702_inputs.py",
+      "sha256": "2854291a5dcb4a2861401466e8e30db7bed4bccb4ebe01383aab38e9f4dd34d0"
+    },
+    {
+      "bytes": 11026,
+      "path": "scripts/ws1709_generate.py",
+      "sha256": "54ee304571e046286df7fe5989992659fdbef139ac9a204a1d79d8b8001afa3c"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 7157,
+      "path": "scripts/nj1606_common.py",
+      "sha256": "3d12d4df07fcf093220386766522d01eb655564098df9e38686d858ebbd3a2cc"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 10675,
+      "path": "scripts/digitmap_1740.py",
+      "sha256": "86268d04e7b2ec31689ebd2ad0993f2308fcbc408f537473f38d9c1ae81ced5d"
+    },
+    {
+      "bytes": 22396,
+      "path": "scripts/digitmap_1740_run.py",
+      "sha256": "6d6b43e91cb3b7c7f57f647dbd09a0861ba089c2900b3138077108349708fb70"
+    },
+    {
+      "bytes": 11993,
+      "path": "scripts/da1743_inputs.py",
+      "sha256": "2960468977cf08fc77516b45fc8ce9432bdffd99db6bfcdc3875f53288104a69"
+    }
+  ],
+  "cohorts": {
+    "isolation": "Training and held-out books differ in each language. The feature and seed rule is pushed before drawing. Holdout score matrices for all scheduled arms are saved and hashed before the evaluator reads held-out reset truth.",
+    "test": [
+      {
+        "book": "en_test",
+        "id": "en-00",
+        "key_seed": 1745100001,
+        "marker_seed": 1745100003,
+        "shuffle_seed": 1745100002,
+        "source_seed": 1745100000
+      },
+      {
+        "book": "en_test",
+        "id": "en-01",
+        "key_seed": 1745100011,
+        "marker_seed": 1745100013,
+        "shuffle_seed": 1745100012,
+        "source_seed": 1745100010
+      },
+      {
+        "book": "en_test",
+        "id": "en-02",
+        "key_seed": 1745100021,
+        "marker_seed": 1745100023,
+        "shuffle_seed": 1745100022,
+        "source_seed": 1745100020
+      },
+      {
+        "book": "en_test",
+        "id": "en-03",
+        "key_seed": 1745100031,
+        "marker_seed": 1745100033,
+        "shuffle_seed": 1745100032,
+        "source_seed": 1745100030
+      },
+      {
+        "book": "en_test",
+        "id": "en-04",
+        "key_seed": 1745100041,
+        "marker_seed": 1745100043,
+        "shuffle_seed": 1745100042,
+        "source_seed": 1745100040
+      },
+      {
+        "book": "fi_test",
+        "id": "fi-00",
+        "key_seed": 1745110001,
+        "marker_seed": 1745110003,
+        "shuffle_seed": 1745110002,
+        "source_seed": 1745110000
+      },
+      {
+        "book": "fi_test",
+        "id": "fi-01",
+        "key_seed": 1745110011,
+        "marker_seed": 1745110013,
+        "shuffle_seed": 1745110012,
+        "source_seed": 1745110010
+      },
+      {
+        "book": "fi_test",
+        "id": "fi-02",
+        "key_seed": 1745110021,
+        "marker_seed": 1745110023,
+        "shuffle_seed": 1745110022,
+        "source_seed": 1745110020
+      },
+      {
+        "book": "fi_test",
+        "id": "fi-03",
+        "key_seed": 1745110031,
+        "marker_seed": 1745110033,
+        "shuffle_seed": 1745110032,
+        "source_seed": 1745110030
+      },
+      {
+        "book": "fi_test",
+        "id": "fi-04",
+        "key_seed": 1745110041,
+        "marker_seed": 1745110043,
+        "shuffle_seed": 1745110042,
+        "source_seed": 1745110040
+      }
+    ],
+    "train": [
+      {
+        "book": "en_train",
+        "id": "en-00",
+        "key_seed": 1745000001,
+        "marker_seed": 1745000003,
+        "shuffle_seed": 1745000002,
+        "source_seed": 1745000000
+      },
+      {
+        "book": "en_train",
+        "id": "en-01",
+        "key_seed": 1745000011,
+        "marker_seed": 1745000013,
+        "shuffle_seed": 1745000012,
+        "source_seed": 1745000010
+      },
+      {
+        "book": "en_train",
+        "id": "en-02",
+        "key_seed": 1745000021,
+        "marker_seed": 1745000023,
+        "shuffle_seed": 1745000022,
+        "source_seed": 1745000020
+      },
+      {
+        "book": "en_train",
+        "id": "en-03",
+        "key_seed": 1745000031,
+        "marker_seed": 1745000033,
+        "shuffle_seed": 1745000032,
+        "source_seed": 1745000030
+      },
+      {
+        "book": "en_train",
+        "id": "en-04",
+        "key_seed": 1745000041,
+        "marker_seed": 1745000043,
+        "shuffle_seed": 1745000042,
+        "source_seed": 1745000040
+      },
+      {
+        "book": "en_train",
+        "id": "en-05",
+        "key_seed": 1745000051,
+        "marker_seed": 1745000053,
+        "shuffle_seed": 1745000052,
+        "source_seed": 1745000050
+      },
+      {
+        "book": "en_train",
+        "id": "en-06",
+        "key_seed": 1745000061,
+        "marker_seed": 1745000063,
+        "shuffle_seed": 1745000062,
+        "source_seed": 1745000060
+      },
+      {
+        "book": "en_train",
+        "id": "en-07",
+        "key_seed": 1745000071,
+        "marker_seed": 1745000073,
+        "shuffle_seed": 1745000072,
+        "source_seed": 1745000070
+      },
+      {
+        "book": "en_train",
+        "id": "en-08",
+        "key_seed": 1745000081,
+        "marker_seed": 1745000083,
+        "shuffle_seed": 1745000082,
+        "source_seed": 1745000080
+      },
+      {
+        "book": "en_train",
+        "id": "en-09",
+        "key_seed": 1745000091,
+        "marker_seed": 1745000093,
+        "shuffle_seed": 1745000092,
+        "source_seed": 1745000090
+      },
+      {
+        "book": "en_train",
+        "id": "en-10",
+        "key_seed": 1745000101,
+        "marker_seed": 1745000103,
+        "shuffle_seed": 1745000102,
+        "source_seed": 1745000100
+      },
+      {
+        "book": "en_train",
+        "id": "en-11",
+        "key_seed": 1745000111,
+        "marker_seed": 1745000113,
+        "shuffle_seed": 1745000112,
+        "source_seed": 1745000110
+      },
+      {
+        "book": "en_train",
+        "id": "en-12",
+        "key_seed": 1745000121,
+        "marker_seed": 1745000123,
+        "shuffle_seed": 1745000122,
+        "source_seed": 1745000120
+      },
+      {
+        "book": "en_train",
+        "id": "en-13",
+        "key_seed": 1745000131,
+        "marker_seed": 1745000133,
+        "shuffle_seed": 1745000132,
+        "source_seed": 1745000130
+      },
+      {
+        "book": "en_train",
+        "id": "en-14",
+        "key_seed": 1745000141,
+        "marker_seed": 1745000143,
+        "shuffle_seed": 1745000142,
+        "source_seed": 1745000140
+      },
+      {
+        "book": "en_train",
+        "id": "en-15",
+        "key_seed": 1745000151,
+        "marker_seed": 1745000153,
+        "shuffle_seed": 1745000152,
+        "source_seed": 1745000150
+      },
+      {
+        "book": "en_train",
+        "id": "en-16",
+        "key_seed": 1745000161,
+        "marker_seed": 1745000163,
+        "shuffle_seed": 1745000162,
+        "source_seed": 1745000160
+      },
+      {
+        "book": "en_train",
+        "id": "en-17",
+        "key_seed": 1745000171,
+        "marker_seed": 1745000173,
+        "shuffle_seed": 1745000172,
+        "source_seed": 1745000170
+      },
+      {
+        "book": "en_train",
+        "id": "en-18",
+        "key_seed": 1745000181,
+        "marker_seed": 1745000183,
+        "shuffle_seed": 1745000182,
+        "source_seed": 1745000180
+      },
+      {
+        "book": "en_train",
+        "id": "en-19",
+        "key_seed": 1745000191,
+        "marker_seed": 1745000193,
+        "shuffle_seed": 1745000192,
+        "source_seed": 1745000190
+      },
+      {
+        "book": "en_train",
+        "id": "en-20",
+        "key_seed": 1745000201,
+        "marker_seed": 1745000203,
+        "shuffle_seed": 1745000202,
+        "source_seed": 1745000200
+      },
+      {
+        "book": "en_train",
+        "id": "en-21",
+        "key_seed": 1745000211,
+        "marker_seed": 1745000213,
+        "shuffle_seed": 1745000212,
+        "source_seed": 1745000210
+      },
+      {
+        "book": "en_train",
+        "id": "en-22",
+        "key_seed": 1745000221,
+        "marker_seed": 1745000223,
+        "shuffle_seed": 1745000222,
+        "source_seed": 1745000220
+      },
+      {
+        "book": "en_train",
+        "id": "en-23",
+        "key_seed": 1745000231,
+        "marker_seed": 1745000233,
+        "shuffle_seed": 1745000232,
+        "source_seed": 1745000230
+      },
+      {
+        "book": "en_train",
+        "id": "en-24",
+        "key_seed": 1745000241,
+        "marker_seed": 1745000243,
+        "shuffle_seed": 1745000242,
+        "source_seed": 1745000240
+      },
+      {
+        "book": "en_train",
+        "id": "en-25",
+        "key_seed": 1745000251,
+        "marker_seed": 1745000253,
+        "shuffle_seed": 1745000252,
+        "source_seed": 1745000250
+      },
+      {
+        "book": "en_train",
+        "id": "en-26",
+        "key_seed": 1745000261,
+        "marker_seed": 1745000263,
+        "shuffle_seed": 1745000262,
+        "source_seed": 1745000260
+      },
+      {
+        "book": "en_train",
+        "id": "en-27",
+        "key_seed": 1745000271,
+        "marker_seed": 1745000273,
+        "shuffle_seed": 1745000272,
+        "source_seed": 1745000270
+      },
+      {
+        "book": "en_train",
+        "id": "en-28",
+        "key_seed": 1745000281,
+        "marker_seed": 1745000283,
+        "shuffle_seed": 1745000282,
+        "source_seed": 1745000280
+      },
+      {
+        "book": "en_train",
+        "id": "en-29",
+        "key_seed": 1745000291,
+        "marker_seed": 1745000293,
+        "shuffle_seed": 1745000292,
+        "source_seed": 1745000290
+      },
+      {
+        "book": "en_train",
+        "id": "en-30",
+        "key_seed": 1745000301,
+        "marker_seed": 1745000303,
+        "shuffle_seed": 1745000302,
+        "source_seed": 1745000300
+      },
+      {
+        "book": "en_train",
+        "id": "en-31",
+        "key_seed": 1745000311,
+        "marker_seed": 1745000313,
+        "shuffle_seed": 1745000312,
+        "source_seed": 1745000310
+      },
+      {
+        "book": "en_train",
+        "id": "en-32",
+        "key_seed": 1745000321,
+        "marker_seed": 1745000323,
+        "shuffle_seed": 1745000322,
+        "source_seed": 1745000320
+      },
+      {
+        "book": "en_train",
+        "id": "en-33",
+        "key_seed": 1745000331,
+        "marker_seed": 1745000333,
+        "shuffle_seed": 1745000332,
+        "source_seed": 1745000330
+      },
+      {
+        "book": "en_train",
+        "id": "en-34",
+        "key_seed": 1745000341,
+        "marker_seed": 1745000343,
+        "shuffle_seed": 1745000342,
+        "source_seed": 1745000340
+      },
+      {
+        "book": "en_train",
+        "id": "en-35",
+        "key_seed": 1745000351,
+        "marker_seed": 1745000353,
+        "shuffle_seed": 1745000352,
+        "source_seed": 1745000350
+      },
+      {
+        "book": "en_train",
+        "id": "en-36",
+        "key_seed": 1745000361,
+        "marker_seed": 1745000363,
+        "shuffle_seed": 1745000362,
+        "source_seed": 1745000360
+      },
+      {
+        "book": "en_train",
+        "id": "en-37",
+        "key_seed": 1745000371,
+        "marker_seed": 1745000373,
+        "shuffle_seed": 1745000372,
+        "source_seed": 1745000370
+      },
+      {
+        "book": "en_train",
+        "id": "en-38",
+        "key_seed": 1745000381,
+        "marker_seed": 1745000383,
+        "shuffle_seed": 1745000382,
+        "source_seed": 1745000380
+      },
+      {
+        "book": "en_train",
+        "id": "en-39",
+        "key_seed": 1745000391,
+        "marker_seed": 1745000393,
+        "shuffle_seed": 1745000392,
+        "source_seed": 1745000390
+      },
+      {
+        "book": "en_train",
+        "id": "en-40",
+        "key_seed": 1745000401,
+        "marker_seed": 1745000403,
+        "shuffle_seed": 1745000402,
+        "source_seed": 1745000400
+      },
+      {
+        "book": "en_train",
+        "id": "en-41",
+        "key_seed": 1745000411,
+        "marker_seed": 1745000413,
+        "shuffle_seed": 1745000412,
+        "source_seed": 1745000410
+      },
+      {
+        "book": "en_train",
+        "id": "en-42",
+        "key_seed": 1745000421,
+        "marker_seed": 1745000423,
+        "shuffle_seed": 1745000422,
+        "source_seed": 1745000420
+      },
+      {
+        "book": "en_train",
+        "id": "en-43",
+        "key_seed": 1745000431,
+        "marker_seed": 1745000433,
+        "shuffle_seed": 1745000432,
+        "source_seed": 1745000430
+      },
+      {
+        "book": "en_train",
+        "id": "en-44",
+        "key_seed": 1745000441,
+        "marker_seed": 1745000443,
+        "shuffle_seed": 1745000442,
+        "source_seed": 1745000440
+      },
+      {
+        "book": "en_train",
+        "id": "en-45",
+        "key_seed": 1745000451,
+        "marker_seed": 1745000453,
+        "shuffle_seed": 1745000452,
+        "source_seed": 1745000450
+      },
+      {
+        "book": "en_train",
+        "id": "en-46",
+        "key_seed": 1745000461,
+        "marker_seed": 1745000463,
+        "shuffle_seed": 1745000462,
+        "source_seed": 1745000460
+      },
+      {
+        "book": "en_train",
+        "id": "en-47",
+        "key_seed": 1745000471,
+        "marker_seed": 1745000473,
+        "shuffle_seed": 1745000472,
+        "source_seed": 1745000470
+      },
+      {
+        "book": "en_train",
+        "id": "en-48",
+        "key_seed": 1745000481,
+        "marker_seed": 1745000483,
+        "shuffle_seed": 1745000482,
+        "source_seed": 1745000480
+      },
+      {
+        "book": "en_train",
+        "id": "en-49",
+        "key_seed": 1745000491,
+        "marker_seed": 1745000493,
+        "shuffle_seed": 1745000492,
+        "source_seed": 1745000490
+      },
+      {
+        "book": "en_train",
+        "id": "en-50",
+        "key_seed": 1745000501,
+        "marker_seed": 1745000503,
+        "shuffle_seed": 1745000502,
+        "source_seed": 1745000500
+      },
+      {
+        "book": "en_train",
+        "id": "en-51",
+        "key_seed": 1745000511,
+        "marker_seed": 1745000513,
+        "shuffle_seed": 1745000512,
+        "source_seed": 1745000510
+      },
+      {
+        "book": "en_train",
+        "id": "en-52",
+        "key_seed": 1745000521,
+        "marker_seed": 1745000523,
+        "shuffle_seed": 1745000522,
+        "source_seed": 1745000520
+      },
+      {
+        "book": "en_train",
+        "id": "en-53",
+        "key_seed": 1745000531,
+        "marker_seed": 1745000533,
+        "shuffle_seed": 1745000532,
+        "source_seed": 1745000530
+      },
+      {
+        "book": "en_train",
+        "id": "en-54",
+        "key_seed": 1745000541,
+        "marker_seed": 1745000543,
+        "shuffle_seed": 1745000542,
+        "source_seed": 1745000540
+      },
+      {
+        "book": "en_train",
+        "id": "en-55",
+        "key_seed": 1745000551,
+        "marker_seed": 1745000553,
+        "shuffle_seed": 1745000552,
+        "source_seed": 1745000550
+      },
+      {
+        "book": "en_train",
+        "id": "en-56",
+        "key_seed": 1745000561,
+        "marker_seed": 1745000563,
+        "shuffle_seed": 1745000562,
+        "source_seed": 1745000560
+      },
+      {
+        "book": "en_train",
+        "id": "en-57",
+        "key_seed": 1745000571,
+        "marker_seed": 1745000573,
+        "shuffle_seed": 1745000572,
+        "source_seed": 1745000570
+      },
+      {
+        "book": "en_train",
+        "id": "en-58",
+        "key_seed": 1745000581,
+        "marker_seed": 1745000583,
+        "shuffle_seed": 1745000582,
+        "source_seed": 1745000580
+      },
+      {
+        "book": "en_train",
+        "id": "en-59",
+        "key_seed": 1745000591,
+        "marker_seed": 1745000593,
+        "shuffle_seed": 1745000592,
+        "source_seed": 1745000590
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-00",
+        "key_seed": 1745010001,
+        "marker_seed": 1745010003,
+        "shuffle_seed": 1745010002,
+        "source_seed": 1745010000
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-01",
+        "key_seed": 1745010011,
+        "marker_seed": 1745010013,
+        "shuffle_seed": 1745010012,
+        "source_seed": 1745010010
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-02",
+        "key_seed": 1745010021,
+        "marker_seed": 1745010023,
+        "shuffle_seed": 1745010022,
+        "source_seed": 1745010020
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-03",
+        "key_seed": 1745010031,
+        "marker_seed": 1745010033,
+        "shuffle_seed": 1745010032,
+        "source_seed": 1745010030
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-04",
+        "key_seed": 1745010041,
+        "marker_seed": 1745010043,
+        "shuffle_seed": 1745010042,
+        "source_seed": 1745010040
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-05",
+        "key_seed": 1745010051,
+        "marker_seed": 1745010053,
+        "shuffle_seed": 1745010052,
+        "source_seed": 1745010050
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-06",
+        "key_seed": 1745010061,
+        "marker_seed": 1745010063,
+        "shuffle_seed": 1745010062,
+        "source_seed": 1745010060
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-07",
+        "key_seed": 1745010071,
+        "marker_seed": 1745010073,
+        "shuffle_seed": 1745010072,
+        "source_seed": 1745010070
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-08",
+        "key_seed": 1745010081,
+        "marker_seed": 1745010083,
+        "shuffle_seed": 1745010082,
+        "source_seed": 1745010080
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-09",
+        "key_seed": 1745010091,
+        "marker_seed": 1745010093,
+        "shuffle_seed": 1745010092,
+        "source_seed": 1745010090
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-10",
+        "key_seed": 1745010101,
+        "marker_seed": 1745010103,
+        "shuffle_seed": 1745010102,
+        "source_seed": 1745010100
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-11",
+        "key_seed": 1745010111,
+        "marker_seed": 1745010113,
+        "shuffle_seed": 1745010112,
+        "source_seed": 1745010110
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-12",
+        "key_seed": 1745010121,
+        "marker_seed": 1745010123,
+        "shuffle_seed": 1745010122,
+        "source_seed": 1745010120
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-13",
+        "key_seed": 1745010131,
+        "marker_seed": 1745010133,
+        "shuffle_seed": 1745010132,
+        "source_seed": 1745010130
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-14",
+        "key_seed": 1745010141,
+        "marker_seed": 1745010143,
+        "shuffle_seed": 1745010142,
+        "source_seed": 1745010140
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-15",
+        "key_seed": 1745010151,
+        "marker_seed": 1745010153,
+        "shuffle_seed": 1745010152,
+        "source_seed": 1745010150
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-16",
+        "key_seed": 1745010161,
+        "marker_seed": 1745010163,
+        "shuffle_seed": 1745010162,
+        "source_seed": 1745010160
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-17",
+        "key_seed": 1745010171,
+        "marker_seed": 1745010173,
+        "shuffle_seed": 1745010172,
+        "source_seed": 1745010170
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-18",
+        "key_seed": 1745010181,
+        "marker_seed": 1745010183,
+        "shuffle_seed": 1745010182,
+        "source_seed": 1745010180
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-19",
+        "key_seed": 1745010191,
+        "marker_seed": 1745010193,
+        "shuffle_seed": 1745010192,
+        "source_seed": 1745010190
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-20",
+        "key_seed": 1745010201,
+        "marker_seed": 1745010203,
+        "shuffle_seed": 1745010202,
+        "source_seed": 1745010200
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-21",
+        "key_seed": 1745010211,
+        "marker_seed": 1745010213,
+        "shuffle_seed": 1745010212,
+        "source_seed": 1745010210
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-22",
+        "key_seed": 1745010221,
+        "marker_seed": 1745010223,
+        "shuffle_seed": 1745010222,
+        "source_seed": 1745010220
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-23",
+        "key_seed": 1745010231,
+        "marker_seed": 1745010233,
+        "shuffle_seed": 1745010232,
+        "source_seed": 1745010230
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-24",
+        "key_seed": 1745010241,
+        "marker_seed": 1745010243,
+        "shuffle_seed": 1745010242,
+        "source_seed": 1745010240
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-25",
+        "key_seed": 1745010251,
+        "marker_seed": 1745010253,
+        "shuffle_seed": 1745010252,
+        "source_seed": 1745010250
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-26",
+        "key_seed": 1745010261,
+        "marker_seed": 1745010263,
+        "shuffle_seed": 1745010262,
+        "source_seed": 1745010260
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-27",
+        "key_seed": 1745010271,
+        "marker_seed": 1745010273,
+        "shuffle_seed": 1745010272,
+        "source_seed": 1745010270
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-28",
+        "key_seed": 1745010281,
+        "marker_seed": 1745010283,
+        "shuffle_seed": 1745010282,
+        "source_seed": 1745010280
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-29",
+        "key_seed": 1745010291,
+        "marker_seed": 1745010293,
+        "shuffle_seed": 1745010292,
+        "source_seed": 1745010290
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-30",
+        "key_seed": 1745010301,
+        "marker_seed": 1745010303,
+        "shuffle_seed": 1745010302,
+        "source_seed": 1745010300
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-31",
+        "key_seed": 1745010311,
+        "marker_seed": 1745010313,
+        "shuffle_seed": 1745010312,
+        "source_seed": 1745010310
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-32",
+        "key_seed": 1745010321,
+        "marker_seed": 1745010323,
+        "shuffle_seed": 1745010322,
+        "source_seed": 1745010320
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-33",
+        "key_seed": 1745010331,
+        "marker_seed": 1745010333,
+        "shuffle_seed": 1745010332,
+        "source_seed": 1745010330
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-34",
+        "key_seed": 1745010341,
+        "marker_seed": 1745010343,
+        "shuffle_seed": 1745010342,
+        "source_seed": 1745010340
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-35",
+        "key_seed": 1745010351,
+        "marker_seed": 1745010353,
+        "shuffle_seed": 1745010352,
+        "source_seed": 1745010350
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-36",
+        "key_seed": 1745010361,
+        "marker_seed": 1745010363,
+        "shuffle_seed": 1745010362,
+        "source_seed": 1745010360
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-37",
+        "key_seed": 1745010371,
+        "marker_seed": 1745010373,
+        "shuffle_seed": 1745010372,
+        "source_seed": 1745010370
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-38",
+        "key_seed": 1745010381,
+        "marker_seed": 1745010383,
+        "shuffle_seed": 1745010382,
+        "source_seed": 1745010380
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-39",
+        "key_seed": 1745010391,
+        "marker_seed": 1745010393,
+        "shuffle_seed": 1745010392,
+        "source_seed": 1745010390
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-40",
+        "key_seed": 1745010401,
+        "marker_seed": 1745010403,
+        "shuffle_seed": 1745010402,
+        "source_seed": 1745010400
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-41",
+        "key_seed": 1745010411,
+        "marker_seed": 1745010413,
+        "shuffle_seed": 1745010412,
+        "source_seed": 1745010410
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-42",
+        "key_seed": 1745010421,
+        "marker_seed": 1745010423,
+        "shuffle_seed": 1745010422,
+        "source_seed": 1745010420
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-43",
+        "key_seed": 1745010431,
+        "marker_seed": 1745010433,
+        "shuffle_seed": 1745010432,
+        "source_seed": 1745010430
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-44",
+        "key_seed": 1745010441,
+        "marker_seed": 1745010443,
+        "shuffle_seed": 1745010442,
+        "source_seed": 1745010440
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-45",
+        "key_seed": 1745010451,
+        "marker_seed": 1745010453,
+        "shuffle_seed": 1745010452,
+        "source_seed": 1745010450
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-46",
+        "key_seed": 1745010461,
+        "marker_seed": 1745010463,
+        "shuffle_seed": 1745010462,
+        "source_seed": 1745010460
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-47",
+        "key_seed": 1745010471,
+        "marker_seed": 1745010473,
+        "shuffle_seed": 1745010472,
+        "source_seed": 1745010470
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-48",
+        "key_seed": 1745010481,
+        "marker_seed": 1745010483,
+        "shuffle_seed": 1745010482,
+        "source_seed": 1745010480
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-49",
+        "key_seed": 1745010491,
+        "marker_seed": 1745010493,
+        "shuffle_seed": 1745010492,
+        "source_seed": 1745010490
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-50",
+        "key_seed": 1745010501,
+        "marker_seed": 1745010503,
+        "shuffle_seed": 1745010502,
+        "source_seed": 1745010500
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-51",
+        "key_seed": 1745010511,
+        "marker_seed": 1745010513,
+        "shuffle_seed": 1745010512,
+        "source_seed": 1745010510
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-52",
+        "key_seed": 1745010521,
+        "marker_seed": 1745010523,
+        "shuffle_seed": 1745010522,
+        "source_seed": 1745010520
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-53",
+        "key_seed": 1745010531,
+        "marker_seed": 1745010533,
+        "shuffle_seed": 1745010532,
+        "source_seed": 1745010530
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-54",
+        "key_seed": 1745010541,
+        "marker_seed": 1745010543,
+        "shuffle_seed": 1745010542,
+        "source_seed": 1745010540
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-55",
+        "key_seed": 1745010551,
+        "marker_seed": 1745010553,
+        "shuffle_seed": 1745010552,
+        "source_seed": 1745010550
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-56",
+        "key_seed": 1745010561,
+        "marker_seed": 1745010563,
+        "shuffle_seed": 1745010562,
+        "source_seed": 1745010560
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-57",
+        "key_seed": 1745010571,
+        "marker_seed": 1745010573,
+        "shuffle_seed": 1745010572,
+        "source_seed": 1745010570
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-58",
+        "key_seed": 1745010581,
+        "marker_seed": 1745010583,
+        "shuffle_seed": 1745010582,
+        "source_seed": 1745010580
+      },
+      {
+        "book": "fi_train",
+        "id": "fi-59",
+        "key_seed": 1745010591,
+        "marker_seed": 1745010593,
+        "shuffle_seed": 1745010592,
+        "source_seed": 1745010590
+      }
+    ]
+  },
+  "controls": {
+    "marker_fractions": [
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "marker_ladder": "Separate power diagnostic, with no physical power credit. In the reader-biased arm, add 32 synthetic incidences to one existing outgoing timing bin for each randomly selected card. Bin = 2*(true slot // 21)+is_reader. Selection uses nested per-card uniforms at the five listed fractions. Fit and seal before revealing test truth. Smallest detectable scale is the lowest tested fraction passing both thresholds.",
+    "physical": "Pair each normal source and reset with a second legal deck. Replace all 26 nonzero-letter rows with two transpositions per row. Each extra move's four physical source positions are uniformly drawn among the 27 reader sites. The post-read advance still applies; row 0 stays identity. Fit and score this arm separately, using the same model and labels as its matched deck.",
+    "shuffle": "Permute all 83 reset truths once within each held-out deck, applying the same permutation to both models and their near-reader grades."
+  },
+  "decision": {
+    "held_out_passes_min": 8,
+    "margin_nats": 0.3,
+    "rule": "Require >=8/10 standard decks to improve over the baseline by >=0.3 nats, <=1/10 truth-shuffled, plus identical power/null thresholds in the physical reader-biased control. Any gate failure blocks Eye scoring.",
+    "shuffled_passes_max": 1
+  },
+  "eye_policy": "No Eye predictions until the practice gate passes. No plaintext recovery or fitted Eye key. Rank the 18-window branch and place secondary branches beside corresponding practice coverage. Only read eligible graded EN0 material from the exact lane-1 archive. A synthetic coverage estimate is conditional on the sampled generator, not an Eye probability.",
+  "features": {
+    "appended_graph_candidate": [
+      "out_pure_advance_evidence",
+      "in_pure_advance_evidence",
+      "neighbours_shifted_first_evidence"
+    ],
+    "appended_graph_unary": [
+      "unique_out",
+      "unique_in",
+      "window_out",
+      "window_in",
+      "cell_out",
+      "cell_in",
+      "self_windows",
+      "self_cells",
+      "weak_size",
+      "strong_size",
+      "nontrivial_cycle_windows",
+      "largest_window_cycle",
+      "path_windows",
+      "largest_window_path",
+      "path_starts",
+      "path_ends",
+      "path_interiors",
+      "out_time_min",
+      "in_time_min",
+      "out_time_mean",
+      "in_time_mean",
+      "out_time_bin_0",
+      "out_time_bin_1",
+      "out_time_bin_2",
+      "out_time_bin_3",
+      "out_time_bin_4",
+      "out_time_bin_5",
+      "out_time_bin_6",
+      "out_time_bin_7",
+      "in_time_bin_0",
+      "in_time_bin_1",
+      "in_time_bin_2",
+      "in_time_bin_3",
+      "in_time_bin_4",
+      "in_time_bin_5",
+      "in_time_bin_6",
+      "in_time_bin_7"
+    ],
+    "baseline_candidate": [
+      "first_pure_advance_evidence",
+      "body_opening_at_reader"
+    ],
+    "baseline_unary": [
+      "count",
+      "first_0",
+      "first_1",
+      "first_2",
+      "first_3",
+      "first_4",
+      "first_5",
+      "first_6",
+      "first_7",
+      "first_8",
+      "first_any"
+    ],
+    "framing": "Zero-based body positions, absent time 137; fixed per-body first occurrences. Count every cell for timings, one instance per window for degree and transport, and pool distinct edges for connectivity. Self arrows are included. Unary inputs use log1p. Fixed 17-cell timing bins with eight bins total. Uses no glyph digits, raw label IDs or plaintext. Relative-time phase assumes straight advance as a proxy, including shifted neighbor first-time evidence on nonself arrows."
+  },
+  "geometry": {
+    "bytes": 252692,
+    "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+    "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+  },
+  "messages": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "metrics": {
+    "primary": "Per-deck mean log rank of actual slot, expected log rank for ties rounded to 10 decimal places; top-10 coverage fractionally resolves ties.",
+    "uniform": "Mean log rank under equal weights on all 83 positions; baseline beats uniform if the improvement is at least the same margin."
+  },
+  "model": "Step 1716 generator from the 1737/1739 solver line, floor(83*j/27), emit then advance and apply the letter move, reset every body. Shared opening tree and fixed background from 1279. One retained planted draw per seed, using the generator's built-in bounded retry.",
+  "predictor": {
+    "maxiter": 250,
+    "ridge": 0.006,
+    "rule": "L2-regularized 83-way multinomial logit fit by L-BFGS-B to mean log loss; separate slot weights on unary input, shared weights on candidate input. Scale from training only. Same procedure for both models and controls. Cards ranked independently; no forced matching."
+  },
+  "primary": "18 literal S3 windows imposed by restoring the generator's two pre-edit letters. The 12-window backbone and 26 explicit repaired runs are descriptive branches on a pass.",
+  "stage0": {
+    "bytes": 13919,
+    "path": "results/arrowprior_1745_20261124/STAGE0.json",
+    "sha256": "4f6cf934b123d785f73227c0f738578f3de5e2e42e73dfb8e6bc64874a75cff7"
+  },
+  "status": "FROZEN_BEFORE_PRACTICE_SCORING",
+  "targets": {
+    "primary": "Zero-based physical reset slot for all 83 cards, including any unobserved cards.",
+    "replaced": "Reset position replaces step 1743's occupancy target; occupancy equals ciphertext count.",
+    "secondary": "Distance <1 slot from the closest floor reader at reset (27 positives). Sum model probabilities for reader slots and report AUC and Brier score. Distance <=1 would cover 81/83 and is not used."
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "python": "3.12.15",
+    "scipy": "1.18.1"
+  },
+  "workers": 1
+}
