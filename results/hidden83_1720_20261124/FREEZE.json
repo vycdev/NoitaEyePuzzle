@@ -1,0 +1,111 @@
+{
+  "budget_rule": "Twice the slower pilot CPU time, rounded up to 30 seconds and capped at 720; 720 if either pilot caps.",
+  "code": [
+    {
+      "bytes": 19105,
+      "path": "scripts/hl1720_run.py",
+      "sha256": "069b74b33c14b91cbbf1a885e2d28172ed78d2c362c71430ad9e823356f6ad15"
+    },
+    {
+      "bytes": 2976,
+      "path": "scripts/hl1720_worker.py",
+      "sha256": "9cef1d07ab040b19403874d10807e6f395a57fc89c468699b646735cd5f4595d"
+    },
+    {
+      "bytes": 9957,
+      "path": "scripts/hl1720_read.py",
+      "sha256": "58c622ccb74bf14ca089b60cd06459f24ddee0260bd68948c4d73d7ec6b3b726"
+    }
+  ],
+  "commands": [
+    "~/eyeloop/venv/bin/python -B scripts/hl1720_run.py pilot",
+    "~/eyeloop/venv/bin/python -B scripts/hl1720_run.py freeze",
+    "~/eyeloop/venv/bin/python -B scripts/hl1720_run.py stage2",
+    "~/eyeloop/venv/bin/python -B scripts/hl1720_run.py stage3"
+  ],
+  "cpu_cap_seconds": 420,
+  "far_rule": "If both selected proposals exceed the row threshold, report frozen v2 full-menu ranks from the unmodified selected proposals; report reset ranks using their glyph paths and root domains.",
+  "forecast_awake_seconds": {
+    "hidden-en": 4109,
+    "hidden-fi": 4109
+  },
+  "order_rule": "Ascend original start indices for English; start Finnish after all English jobs are reaped only if its pilot-based forecast plus 75 minutes still fit.",
+  "pilot": {
+    "bytes": 17522,
+    "path": "results/hidden83_1720_20261124/STAGE1.json",
+    "sha256": "7868df245b80f45da16083f9d5a92aa62f188b66e78d851ba1403808b170084a"
+  },
+  "precheck": {
+    "bytes": 5956,
+    "path": "results/hidden83_1720_20261124/STAGE0.json",
+    "sha256": "aad4b2935790f1d47167b6b32fe957a2803e980440c5ad9157543825b404522c"
+  },
+  "read_assets": {
+    "deadline.dylib": {
+      "bytes": 34240,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/shuffleproof43_1710/sp1710_assets/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    "rank.dylib": {
+      "bytes": 35672,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/shuffleproof43_1710/sp1710_assets/rank.dylib",
+      "sha256": "40e5c7ca4e299fdb9440c93977c9f5cc80d07671a1cb40e36173479f026da363"
+    },
+    "sp1710_root.dylib": {
+      "bytes": 411568,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/shuffleproof43_1710/sp1710_assets/sp1710_root.dylib",
+      "sha256": "70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591"
+    },
+    "v2_archive_comparison": {
+      "bytes": 311,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/handoff57_1715/runs/57-en-opened-960.handoff.json",
+      "sha256": "2c7eaa6a0a18750a5ab7f876522ff86773abd63e455c73f35fb83635827badc6"
+    }
+  },
+  "read_rule": "At most 12 wrong used rows. Per eligible case, 1200 awake seconds total: 400 engine, 340 exact repair, 60 v2 on a cap, then up to 160 engine and 220 repair if v2 improves supplied replay. A legal nine-message replay and at least 98% correct with certified equivalent residuals counts.",
+  "remaining_awake_seconds": 13957.326,
+  "reserve_awake_seconds": 4500,
+  "schedule": {
+    "hidden-en": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "hidden-fi": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "selection_rule": "Highest independently replayed supplied count, lowest surrogate loss, then smallest start index.",
+  "status": "FROZEN_BEFORE_STAGE2",
+  "upstream_revisions": {
+    "proposal": "9a573a639",
+    "reading": "1ad5cb356",
+    "rerank_v2": "29ac2f62b"
+  },
+  "utc": "2026-11-24T06:01:24.675+00:00",
+  "wall_per_cpu": 1.3717717653320576,
+  "wall_per_wave_seconds": 587,
+  "workers": 2
+}
