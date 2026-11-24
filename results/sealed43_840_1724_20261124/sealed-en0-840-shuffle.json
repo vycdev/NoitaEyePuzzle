@@ -1,0 +1,251 @@
+{
+  "awake_seconds": 2883.329,
+  "case": {
+    "awake_seconds": 469.15494999999646,
+    "bound_proved": 0,
+    "events": [
+      {
+        "arm": "prefix-cores",
+        "awake_seconds": 0.5486,
+        "seed_cores": 4
+      },
+      {
+        "arm": "shared-build",
+        "awake_seconds": 24.0683,
+        "verdict": "BUILT"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 32.4641,
+        "bound": 1,
+        "core_size": null,
+        "query_seconds": 8.378841583034955,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 47.2984,
+        "bound": 2,
+        "core_size": null,
+        "query_seconds": 14.830928541952744,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 65.9094,
+        "bound": 3,
+        "core_size": null,
+        "query_seconds": 18.607938000001013,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 92.5278,
+        "bound": 4,
+        "core_size": null,
+        "query_seconds": 26.614567458978854,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "exact-radius",
+        "awake_seconds": 119.0872,
+        "bound": 6,
+        "core_size": null,
+        "query_seconds": 26.556518333032727,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 120.0094,
+        "core_size": 13,
+        "pins_dropped": [],
+        "rows_freed": [],
+        "rows_widened": [
+          1,
+          2,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          13,
+          17,
+          18,
+          19,
+          26
+        ],
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 120.7885,
+        "core_size": 18,
+        "pins_dropped": [],
+        "rows_freed": [],
+        "rows_widened": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          13,
+          14,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24,
+          26
+        ],
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 131.3771,
+        "core_size": 19,
+        "pins_dropped": [],
+        "rows_freed": [],
+        "rows_widened": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          13,
+          14,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          24,
+          26
+        ],
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "ranked",
+        "awake_seconds": 184.0958,
+        "restricted_rows": 26,
+        "verdict": "TIME_CAP"
+      },
+      {
+        "arm": "unrestricted",
+        "awake_seconds": 469.1549,
+        "verdict": "TIME_CAP"
+      }
+    ],
+    "exact_row_bound": 6,
+    "first": {
+      "bytes": 1753280,
+      "path": "generated/sealed43_840_1724/runs/ld1719_sealed-en0-840.first.json",
+      "sha256": "ec36f273ca92194d1fec65eef76d62c7e84d8a55cca9afd5ddb078f6db9f3f39"
+    },
+    "formula": {
+      "calls": 423,
+      "candidate_keys": 0,
+      "cnf": {
+        "clauses": 4980426,
+        "literals": 15009076,
+        "variables": 589296
+      },
+      "failed_path_clause_sizes": {},
+      "failed_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "rejected_suffix_paths": 0,
+      "sat": {
+        "conflicts": 188450,
+        "decisions": 1943576,
+        "propagations": 961606560,
+        "restarts": 13108
+      }
+    },
+    "lower_bound": 1,
+    "matched_selection": {
+      "first": {
+        "bytes": 1753280,
+        "path": "generated/sealed43_840_1724/runs/ld1719_sealed-en0-840.first.json",
+        "sha256": "ec36f273ca92194d1fec65eef76d62c7e84d8a55cca9afd5ddb078f6db9f3f39"
+      },
+      "prefix_hits": 840
+    },
+    "mode": "shuffle",
+    "raw": {
+      "bytes": 3865,
+      "path": "generated/sealed43_840_1724/runs/ld1719_sealed-en0-840-shuffle.proof.json",
+      "sha256": "7bc81c3d848d7859e878dd905a2c9a9281b64d1f8c44f67198906f9ac4732cbb"
+    },
+    "scope": "unresolved",
+    "status": "TIME_CAP",
+    "tag": "sealed-en0-840-shuffle",
+    "timing": {
+      "awake_seconds": 479.074641,
+      "cap_awake_seconds": 480,
+      "cpu_seconds": 449.441615,
+      "entry": "ld1719_worker.py",
+      "finished_utc": "2026-11-24T08:36:35.332+00:00",
+      "free_bytes_before": 159334400000,
+      "label": "sealed-en0-840-shuffle.proof",
+      "launched_utc": "2026-11-24T08:28:36.255+00:00",
+      "log": {
+        "bytes": 0,
+        "path": "generated/sealed43_840_1724/tmp/ld1719_sealed-en0-840-shuffle.proof-1031829159.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peak_rss_bytes": 2993356800,
+      "peak_sampled_threads": 1,
+      "pid": 64573,
+      "reaped": true,
+      "returncode": 0,
+      "watchdog": null
+    }
+  },
+  "cpu_seconds": 449.442,
+  "freeze_commit": "dbf3ff04f",
+  "input": {
+    "language": "en",
+    "packet": {
+      "bytes": 21514,
+      "path": "generated/ladder43_1719/ld1719_solver/ld1719_sealed-en0-840-shuffle.packet.json",
+      "sha256": "b83252e51bc6541565b920cf478f7254d35820e740cb4c26ca608bc4ff788abd"
+    },
+    "root": {
+      "bytes": 607166,
+      "path": "generated/ladder43_1719/ld1719_solver/ld1719_sealed-en0-840-shuffle.root.json",
+      "sha256": "61494df19d34a15cbfea73477f43bcb7343e05b9fe411d8ed49011e85f37d566"
+    },
+    "supplied": 840
+  },
+  "input_commit": "00081ad7b",
+  "key": null,
+  "physical": null,
+  "proposal_hits": 840,
+  "remaining_awake_seconds": 11516.671,
+  "route": "shuffle",
+  "session": 1,
+  "status": "TIME_CAP",
+  "supplied_replay": 0,
+  "tag": "sealed-en0-840-shuffle",
+  "utc": "2026-11-24T08:36:35.342+00:00",
+  "witness": null
+}
