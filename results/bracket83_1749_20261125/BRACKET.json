@@ -7,6 +7,45 @@
     "sha256": "614a82fa70e86021098700c80adddbf451753a47ff58f2677f62c3374967c4af"
   },
   "lowest_opened_pair_read": 720,
+  "partial_reader_receipts": {
+    "open-fi630": {
+      "cpu_seconds": 47.107921,
+      "phases": {
+        "repair": {
+          "output": {
+            "bytes": 1814,
+            "path": "generated/bracket83_1749/workers/open-fi630.repair.json",
+            "sha256": "53725dc1c0f6a2801e1c379bb7f582238ba11ddeb1e0dbf1ee30cb3cb6e01ad5"
+          },
+          "status": "TIME_CAP",
+          "timing": {
+            "awake_seconds": 48.442153,
+            "cap_cpu_seconds": 360,
+            "cpu_seconds": 47.107921,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 81,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+            "log": {
+              "bytes": 129,
+              "path": "generated/bracket83_1749/workers/open-fi630.repair.1795562747596858000.log",
+              "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+            },
+            "peak_rss_bytes": 544391168,
+            "peak_sampled_lifetime_footprint_bytes": 502547320,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "progress": {
+        "bytes": 959,
+        "path": "generated/bracket83_1749/workers/open-fi630.phases.json",
+        "sha256": "b06e40a6c5412b6b6c82dfd872da19ce1ef6cca9057248bd236fc61ac8b70836"
+      }
+    }
+  },
   "r_star": 720,
   "remaining_awake_seconds": 8173.907,
   "rule": {
@@ -32,14 +71,6 @@
               "absent_rows": 8,
               "all_used_planted_menu_ranks": {
                 "1": null,
-                "2": null,
-                "3": null,
-                "4": 1,
-                "5": 1,
-                "6": 1,
-                "7": 1,
-                "8": 1,
-                "9": null,
                 "10": null,
                 "11": null,
                 "12": 1,
@@ -49,11 +80,19 @@
                 "17": 1,
                 "18": 1,
                 "19": 1,
+                "2": null,
                 "20": 1,
                 "21": null,
                 "22": null,
                 "24": 1,
-                "26": 1
+                "26": 1,
+                "3": null,
+                "4": 1,
+                "5": 1,
+                "6": 1,
+                "7": 1,
+                "8": 1,
+                "9": null
               },
               "rows": [
                 {
@@ -315,11 +354,6 @@
               "absent_rows": 1,
               "all_used_planted_menu_ranks": {
                 "1": null,
-                "3": 1,
-                "4": 1,
-                "7": 1,
-                "8": 1,
-                "9": 1,
                 "10": 1,
                 "11": 1,
                 "12": 1,
@@ -332,7 +366,12 @@
                 "20": 1,
                 "21": 1,
                 "24": 1,
-                "26": 1
+                "26": 1,
+                "3": 1,
+                "4": 1,
+                "7": 1,
+                "8": 1,
+                "9": 1
               },
               "rows": [
                 {
