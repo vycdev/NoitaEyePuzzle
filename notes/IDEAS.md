@@ -1,3 +1,20 @@
+## Daily summary — November 24, 2026 UTC, step 1723 (session 1)
+
+The known-key control and the earlier English practice reading reproduced all nine messages exactly.
+We sealed four new practice puzzles and two shuffled copies with sixty-seven hidden letters each.
+The workers finished or reached their limits on 96 of ninety-six attempts to propose a key.
+Readable synthetic practice text appeared in fi0 and replayed all nine messages.
+The next session will continue the same test and open the answers only after all six decisions are saved.
+
+## Step 1723 · SEALEDHIDDEN83B
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1723-REPLAY | Replay the retained control and the step 1720 English witness with their known keys. | Two round trips passed across nine messages each. |
+| 1723-SEALED960 | Test whether the frozen 83-card route recovers four practice texts with sixty-seven hidden letters and remains silent on two matched shuffles. | 3/6 decisions were pushed. The four answers stayed locked, and grading is pending. 6/6 selections and 96/96 starts at closeout. |
+
+[Report](SEALEDHIDDEN83B_20261124.md)
+
 ## Daily summary — November 24, 2026 UTC, step 1721
 
 A fresh practice puzzle with eighty-three cards and sixty-seven hidden letters replayed exactly with its known key.
@@ -35360,3 +35377,45 @@ The suffix search matched literal enumeration on ten small puzzles. The English 
 | 1664-SUFFIX-FALLBACK | Require silent controls and preserve the three successful one-row picks before freezing a fallback. | UNRUN after the pilot failed. The remaining 15 matched nulls and the EN0 full shuffle were unrun. No fallback freeze, panel projection or change to the tracked result. |
 
 [Report](SUFFIXREPAIR770_20261123.md) · [Protocol](../results/suffixrepair770_1664_20261123/PROTOCOL.json)
+
+
+<!-- FOLDED1723 notes/pending/step1719_IDEAS_ROWS.md 76804ea06aff05597d21710fb0be4889f730895f74e9bb1118c8915239ff7450 -->
+# Step 1719 Tier 1 rows
+
+At 899 supplied letters, 2 of 2 opened practice texts qualified. At 840, 2 of 2 qualified.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1719-LADDER43-899 | Test the frozen 43-card pipeline at 899 supplied letters on opened bilingual puzzles. | 2/2 qualified, with 1,027 English and 1,025 Finnish letters correct. |
+| 1719-LADDER43-840 | Drop 59 supplied positions from the same texts. | 2/2 qualified, with 1,027 English and 1,020 Finnish letters correct. Both full-budget shuffles capped without a key. |
+| 1719-LADDER43-SEALED | Freeze the lowest opened rung with two qualifying reads and silent full-budget shuffles. | Inputs for 840 were published unopened. The full-panel forecast exceeded the time left. The tracked sealed count is 960. |
+
+[Report](../LADDER43_20261124.md)
+
+
+<!-- FOLDED1723 notes/pending/step1722_IDEAS_ROWS.md 2b8f968fb0b952621d4a3e08a36c3897de0560c433e23c242ff2b96497e389cf -->
+# Step 1722 · Tier 1 rows
+
+The frozen v3 pipeline read both opened 57-card puzzles at 899 supplied letters, and every discrepancy re-encrypted to the original ciphertext. The conflict-guided pair change recovered neither earlier miss without planted rows, and the fresh sealed panel needs a separate time allowance.
+
+| Tier 1 ID | Hypothesis and test | Verdict | Result |
+| --- | --- | --- | --- |
+| 1722-LADDER57-ORACLE | Fix candidate pairs of planted rows on the two graded 959/960 misses and check for a legal full replay. | UNCLEAR | Both read 1,027/1,027 after fixing an oracle pair. Only 1 of 4 wrong used Finnish rows and 2 of 4 English rows appeared on the failed read's reset path. |
+| 1722-LADDER57-PAIR | Rank conflict rows and test fixed-name pair replacements for a strict gain in supplied matches. | NOTHING | 210,137 variants left both cases at 959/960. Seven regressions replayed exactly and two shuffles capped without keys. v3 retained. |
+| 1722-LADDER57-899 | Run frozen v3 on fresh opened English and Finnish plants and matched shuffles at 899. | UNCLEAR | Exact repair gave EN 1,020/1,027 and FI 1,027/1,027, with nine exact replays each. Both shuffles capped, zero exhausted and zero found keys. |
+| 1722-LADDER57-SEALED | Run the independent 2+2 panel at the lowest opened rung if its forecast and reserve fit. | UNCLEAR | 899 reached the opened criterion. 840 and the sealed 899 panel stayed unrun. The panel plus reserve needed 9,864 seconds with 8,434 available. |
+
+[Report](../LADDER57_20261124.md)
+
+
+<!-- FOLDED1723 notes/pending/step1724_IDEAS_ROWS.md 2fa0cef0940b49d25a8d582162b13344779718c470cacaf3ff854bf152b1ef88 -->
+# Step 1724 Tier 1 rows
+
+At 840 supplied letters, 4 of 4 sealed plants qualified. The practice panel passed its frozen rule.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1724-SEALED43-840 | Test the frozen 43-card method on four sealed plants with 840 supplied letters. | At 840 supplied letters, 4 of 4 sealed plants qualified. |
+| 1724-SEALED43-840-NULL | Test one matched shuffle per language at the full frozen allocation. | EN0 capped, FI0 capped. |
+
+[Report](../SEALED43_840_20261124.md)
