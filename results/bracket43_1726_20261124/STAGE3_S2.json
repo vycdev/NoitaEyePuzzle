@@ -1,0 +1,885 @@
+{
+  "awake_seconds": 6981.556,
+  "decks": {
+    "37": 750,
+    "43": 840,
+    "57": 899,
+    "83": 960
+  },
+  "opened_600": {
+    "en0": {
+      "blocker": "The Stage 1 limit barred the 1800 s reranked engine for opened-en0-600.",
+      "correct": null,
+      "metrics": {
+        "missing_from_all_completed_starts": [
+          9,
+          21
+        ],
+        "missing_planted_rows": [
+          9,
+          10,
+          21
+        ],
+        "proposal_fraction": 0.9916666666666667,
+        "proposal_hits": 595,
+        "supplied": 600,
+        "used_rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          26
+        ],
+        "with_planted_names": 595,
+        "with_planted_rows": 600,
+        "wrong_reset_names": [],
+        "wrong_used_rows": [
+          9,
+          10,
+          21
+        ]
+      },
+      "route": "repair"
+    },
+    "fi0": {
+      "blocker": null,
+      "correct": 1024,
+      "metrics": {
+        "missing_from_all_completed_starts": [
+          3,
+          25
+        ],
+        "missing_planted_rows": [
+          3,
+          25
+        ],
+        "proposal_fraction": 1.0,
+        "proposal_hits": 600,
+        "supplied": 600,
+        "used_rows": [
+          0,
+          3,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          24,
+          25,
+          26
+        ],
+        "with_planted_names": 600,
+        "with_planted_rows": 600,
+        "wrong_reset_names": [],
+        "wrong_used_rows": [
+          3,
+          25
+        ]
+      },
+      "route": "repair"
+    }
+  },
+  "opened_600_en0_oracle": {
+    "names": {
+      "repair": {
+        "awake_seconds": 19.018600707990117,
+        "bound_proved": 1,
+        "events": [
+          {
+            "arm": "prefix-cores",
+            "awake_seconds": 0.3869,
+            "seed_cores": 5
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 1.045,
+            "core": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 1,
+              "native_root_checks": 1,
+              "segment_checks": 26
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6523590830620378,
+            "rows_freed": [
+              24
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 1.6533,
+            "core": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 2,
+              "native_root_checks": 2,
+              "segment_checks": 52
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6024842920014635,
+            "rows_freed": [
+              15
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 2.26,
+            "core": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 3,
+              "native_root_checks": 3,
+              "segment_checks": 78
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6003725840710104,
+            "rows_freed": [
+              3
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 2.8649,
+            "core": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 4,
+              "native_root_checks": 4,
+              "segment_checks": 104
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.5973147909389809,
+            "rows_freed": [
+              20
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 3.4737,
+            "core": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 5,
+              "native_root_checks": 5,
+              "segment_checks": 130
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6013166250195354,
+            "rows_freed": [
+              12
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 4.0893,
+            "core": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 6,
+              "native_root_checks": 6,
+              "segment_checks": 156
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6068041250109673,
+            "rows_freed": [
+              2
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 4.6882,
+            "core": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 7,
+              "native_root_checks": 7,
+              "segment_checks": 182
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.5909665829967707,
+            "rows_freed": [
+              13
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 5.3117,
+            "core": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 8,
+              "native_root_checks": 8,
+              "segment_checks": 208
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6145835829665884,
+            "rows_freed": [
+              7
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 5.9533,
+            "core": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 9,
+              "native_root_checks": 9,
+              "segment_checks": 234
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6323323330143467,
+            "rows_freed": [
+              17
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 6.5745,
+            "core": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 10,
+              "native_root_checks": 10,
+              "segment_checks": 260
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6127261669607833,
+            "rows_freed": [
+              14
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 7.2387,
+            "core": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 11,
+              "native_root_checks": 11,
+              "segment_checks": 286
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6546963748987764,
+            "rows_freed": [
+              18
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 7.8649,
+            "core": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 12,
+              "native_root_checks": 12,
+              "segment_checks": 312
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6117504169233143,
+            "rows_freed": [
+              19
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 8.5129,
+            "core": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "counts": {
+              "narrowed_builds": 13,
+              "native_root_checks": 13,
+              "segment_checks": 338
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6358093750895932,
+            "rows_freed": [
+              4
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 9.1519,
+            "core": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25
+            ],
+            "counts": {
+              "narrowed_builds": 14,
+              "native_root_checks": 14,
+              "segment_checks": 364
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 0.6282433749875054,
+            "rows_freed": [
+              26
+            ],
+            "verdict": "UNSAT"
+          },
+          {
+            "arm": "exact-row-selection",
+            "awake_seconds": 18.9965,
+            "core": null,
+            "counts": {
+              "narrowed_builds": 15,
+              "native_root_checks": 15,
+              "segment_checks": 365
+            },
+            "method": "narrowed prefix replay",
+            "query_seconds": 9.830798874958418,
+            "rows_freed": [
+              9,
+              21
+            ],
+            "verdict": "SAT"
+          }
+        ],
+        "exact_row_bound": 6,
+        "first": {
+          "bytes": 1753258,
+          "path": "generated/bracket43_1726/runs/bk1726_opened-en0-600.reranked-first.json",
+          "sha256": "f37cc075bb99bfa01bba1829648ac0fb8f648d987337ecc052dbdeaf4206239f"
+        },
+        "independent_replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "lower_bound": 2,
+        "mode": "repair",
+        "raw": {
+          "bytes": 38316,
+          "path": "generated/bracket43_1726/runs/bk1726_opened-en0-600.oracle-names.repair.json",
+          "sha256": "8795544d05102ffa997fc462fb63a7f047c671c2b595800e243b4b678e9293a9"
+        },
+        "replay": {
+          "backward": true,
+          "forward": true,
+          "legal": true,
+          "letters": 1027,
+          "messages": 9
+        },
+        "rows_changed": [
+          9,
+          21
+        ],
+        "rows_freed": [
+          9,
+          21
+        ],
+        "scope": "full",
+        "status": "LEGAL_KEY",
+        "tag": "opened-en0-600.oracle-names",
+        "timing": {
+          "awake_seconds": 29.65008,
+          "cap_awake_seconds": 180,
+          "cpu_seconds": 27.568642999999998,
+          "entry": "ld1719_worker.py",
+          "finished_utc": "2026-11-24T11:23:42.323+00:00",
+          "free_bytes_before": 158105600000,
+          "label": "opened-en0-600.oracle-names.repair",
+          "launched_utc": "2026-11-24T11:23:12.673+00:00",
+          "log": {
+            "bytes": 0,
+            "path": "generated/bracket43_1726/tmp/opened-en0-600.oracle-names.repair-1042305533.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "peak_rss_bytes": 377421824,
+          "peak_sampled_threads": 1,
+          "pid": 86720,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        }
+      },
+      "repair_grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "exact_move_rows": 25,
+        "exact_reset_names": 43,
+        "forward": true,
+        "hidden": 427,
+        "hidden_correct": 427,
+        "key": {
+          "bytes": 22028,
+          "path": "generated/bracket43_1726/runs/bk1726_opened-en0-600.oracle-names-repair.selected-key.json",
+          "sha256": "58fbcef1ab40f5f8abd4ee672af317eb78ddf6316632df751c274e3b83b93305"
+        },
+        "messages": 9,
+        "qualifying": true,
+        "residuals": [],
+        "reverse": true,
+        "route": "repair",
+        "text_sha256": "543684ac2640a70cbd3334b1309921adb31b08b94454b0b99a79a7e2020642fa",
+        "total": 1027
+      },
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 180.169183,
+        "cap_awake_seconds": 180,
+        "cpu_seconds": 169.838266,
+        "entry": "ld1719_worker.py",
+        "finished_utc": "2026-11-24T11:23:12.636+00:00",
+        "free_bytes_before": 158105600000,
+        "label": "opened-en0-600-oracle-names",
+        "launched_utc": "2026-11-24T11:20:12.466+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/bracket43_1726/tmp/opened-en0-600-oracle-names-1042125327.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 3798138880,
+        "peak_sampled_threads": 1,
+        "pid": 85800,
+        "reaped": true,
+        "returncode": -9,
+        "watchdog": "time"
+      }
+    },
+    "rows": {
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "exact_move_rows": 27,
+        "exact_reset_names": 43,
+        "forward": true,
+        "hidden": 427,
+        "hidden_correct": 427,
+        "key": {
+          "bytes": 22028,
+          "path": "generated/bracket43_1726/runs/bk1726_opened-en0-600.oracle-rows-engine.selected-key.json",
+          "sha256": "539895f1cbe703d9456afef6988f10e2d7b75a6699a2d6eec5e5c1099aa8822f"
+        },
+        "messages": 9,
+        "qualifying": true,
+        "residuals": [],
+        "reverse": true,
+        "route": "engine",
+        "text_sha256": "543684ac2640a70cbd3334b1309921adb31b08b94454b0b99a79a7e2020642fa",
+        "total": 1027
+      },
+      "status": "REPLAY",
+      "timing": {
+        "awake_seconds": 21.989257,
+        "cap_awake_seconds": 180,
+        "cpu_seconds": 21.588297999999998,
+        "entry": "ld1719_worker.py",
+        "finished_utc": "2026-11-24T11:20:12.403+00:00",
+        "free_bytes_before": 158105600000,
+        "label": "opened-en0-600-oracle-rows",
+        "launched_utc": "2026-11-24T11:19:50.414+00:00",
+        "log": {
+          "bytes": 0,
+          "path": "generated/bracket43_1726/tmp/opened-en0-600-oracle-rows-1042103274.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "peak_rss_bytes": 406044672,
+        "peak_sampled_threads": 1,
+        "pid": 85785,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    }
+  },
+  "remaining_awake_seconds": 7418.444,
+  "sealed_720": "UNGRADED",
+  "status": "COMPLETE",
+  "utc": "2026-11-24T14:23:48.585+00:00"
+}
