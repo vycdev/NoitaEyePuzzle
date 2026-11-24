@@ -1,0 +1,14 @@
+{
+  "awake_seconds": 512.097,
+  "cap_awake_seconds": 300,
+  "diagnosis": {
+    "bytes": 21763,
+    "path": "results/resetfix37_1717_20261124/rf1717_diagnosis.json",
+    "sha256": "8473d8ba6cd4b9525626e22a9ca9a117870b6ec377d6357c789e84e28e6e4668"
+  },
+  "mean_floor": -5.5,
+  "remaining_awake_seconds": 12987.903,
+  "rule": "After the inherited fixed-reset ending, invoke one search if its independently replayed reading scores below -5.5 log2 per hidden endpoint under the unchanged five-gram model. Require all nine messages to share the same supplied first letter and glyph, with a free nonidentity opening row and no public reset names. Hold the deck immediately after that move fixed. Release the opening row and any unpinned row exercised at most once in the supplied continuations. Enumerate legal row domains through exact supplied paths, with base arcs first, and search up to 4096 hidden nodes per supplied-path leaf, ordering next arcs by visible five-gram score. Limit the whole search to 300 awake seconds. Use the top scored visited reading only if it changes the physical reset, clears the score floor, matches every supplied letter and physically replays all nine messages. The score floor is an answer-free trigger and selection cutoff; actual qualifying accuracy and equivalence are assessed after grading.",
+  "status": "DECLARED",
+  "utc": "2026-11-24T03:53:20.100+00:00"
+}

@@ -1,0 +1,208 @@
+--- je1707_joint.cpp
++++ rf1717_joint.cpp
+@@ -97,7 +97,10 @@
+     int n{}, alphabet{}, bodies{};
+     double deadline;
+     bool literal;
+-    Row reset{}, reader{}, sites{};
++    Row reset{}, reader{}, sites{}, after_opening{};
++    int opening = -1, opening_glyph = -1;
++    std::size_t prefix_leaves = 0, skipped_suffixes = 0, suffix_deadline = 0;
++    static constexpr std::size_t suffix_nodes_per_prefix = 4096;
+     std::array<Row, max_letters> original{}, fixed_inverse{};
+     std::array<int, max_letters> fixed{}, variable{};
+     std::vector<Row> menu;
+@@ -312,11 +315,13 @@
+         for (int m = 0; m < bodies; ++m) {
+             std::array<int, max_cards> last;
+             last.fill(-1);
+-            for (int i = offsets[m]; i < offsets[m + 1]; ++i) {
+-                const int start = last[cipher[i]];
+-                const int slot = start < 0 ? reset[cipher[i]] :
++            const int begin = offsets[m] + (opening >= 0);
++            const Row& initial = opening < 0 ? reset : after_opening;
++            for (int i = begin; i < offsets[m + 1]; ++i) {
++                const int start = last[cipher[i]];
++                const int slot = start < 0 ? initial[cipher[i]] :
+                     (crib[start] == 255 ? -1 : sites[crib[start]]);
+-                Observation obs{start < 0 ? offsets[m] : start, i, slot, crib[i]};
++                Observation obs{start < 0 ? begin : start, i, slot, crib[i]};
+                 if (crib[i] == 255) suffix.push_back(obs);
+                 else prefix.push_back(obs);
+                 last[cipher[i]] = i;
+@@ -365,13 +370,26 @@
+             if (pending.empty()) {
+                 std::array<Cursor, max_bodies> cursors;
+                 for (int m = 0; m < bodies; ++m) cursors[m].at = suffix_offsets[m];
++                ++prefix_leaves;
++                suffix_deadline = hidden_calls + suffix_nodes_per_prefix;
+                 hidden(std::move(domains), cursors);
++                skipped_suffixes += opening >= 0 && hidden_calls >= suffix_deadline;
+                 return;
+             }
+             if (!shrank) break;
+             remaining.swap(pending);
+         }
+-        for (auto choices = branch.choices; choices; choices &= choices - 1) {
++        auto choices = branch.choices;
++        if (opening >= 0) {
++            const int preferred = original[branch.row][branch.slot];
++            if (choices & (Mask{1} << preferred)) {
++                Domains alternative = domains;
++                restrict_arc(alternative, branch, preferred);
++                known(std::move(alternative), pending);
++                choices &= ~(Mask{1} << preferred);
++            }
++        }
++        for (; choices; choices &= choices - 1) {
+             Domains alternative = domains;
+             restrict_arc(alternative, branch, std::countr_zero(choices));
+             known(std::move(alternative), pending);
+@@ -394,10 +412,27 @@
+         return allowed;
+     }
+ 
++    // The next visible five-gram orders branches. Every retained leaf still
++    // traverses the exact legal domains and is scored on all hidden endpoints.
++    double visible_score(const Domains& domains, const Arc& arc, int dest, int end) const {
++        int site = dest;
++        for (int i = arc.index + 1; i < end; ++i) {
++            const auto options = next(domains, text[i], site);
++            if (!single(options)) return 0.0;
++            site = std::countr_zero(options);
++        }
++        if (reader[site] == 255) return -1e100;
++        int code = 0;
++        for (int i = end - 4; i < end; ++i) code = code * 27 + text[i];
++        return model[code * 27 + reader[site]];
++    }
++
+     void hidden(Domains domains, std::array<Cursor, max_bodies> cursors) {
++        if (opening >= 0 && hidden_calls >= suffix_deadline) return;
+         guard();
+         ++hidden_calls;
+         Arc branch{0, -1, 0, 0};
++        int branch_end = -1;
+         for (;;) {
+             auto priority = std::tuple(std::numeric_limits<int>::max(), suffix.size());
+             bool changed = false;
+@@ -434,6 +469,7 @@
+                 if (rank < priority) {
+                     priority = rank;
+                     branch = cursor.blocked;
++                    branch_end = suffix[cursor.at].end;
+                 }
+             }
+             if (!changed) break;
+@@ -443,9 +479,18 @@
+             add_reading(domains);
+             return;
+         }
++        std::vector<std::tuple<double, bool, int>> order;
++        const int preferred = original[branch.row][branch.slot];
+         for (auto choices = branch.choices; choices; choices &= choices - 1) {
++            const int dest = std::countr_zero(choices);
++            const double score = opening >= 0 ? visible_score(domains, branch, dest, branch_end) : 0.;
++            order.emplace_back(-score, opening >= 0 && dest != preferred, dest);
++        }
++        std::sort(order.begin(), order.end());
++        for (const auto& [score, differs, dest] : order) {
++            if (opening >= 0 && hidden_calls >= suffix_deadline) break;
+             Domains alternative = domains;
+-            restrict_arc(alternative, branch, std::countr_zero(choices));
++            restrict_arc(alternative, branch, dest);
+             hidden(std::move(alternative), cursors);
+         }
+     }
+@@ -498,8 +543,13 @@
+         best_index = leaves;
+         ties = 1;
+         winner = text;
+-        for (int row = 0; row < alphabet; ++row)
+-            if (domains[row]) winning_moves[row] = menu[domains[row]->keys.front()];
++        for (int row = 0; row < alphabet; ++row) {
++            if (!domains[row]) continue;
++            auto id = domains[row]->keys.front();
++            if (row == opening && menu[id] == original[row] && domains[row]->keys.size() > 1)
++                id = domains[row]->keys[1];
++            winning_moves[row] = menu[id];
++        }
+     }
+ 
+     static bool better(const Witness& one, const Witness& other) {
+@@ -663,6 +713,21 @@
+         return frontier;
+     }
+ 
++    // Transport the shared first move into the reset. A replacement opening
++    // row determines a unique physical reset via its inverse.
++    void transport_opening() {
++        opening = crib.front();
++        opening_glyph = cipher.front();
++        if (opening <= 0 || opening >= alphabet || fixed[opening] ||
++                reset[opening_glyph] != sites[opening])
++            throw std::runtime_error("Shared opening is ineligible for reset transport");
++        for (int m = 0; m < bodies; ++m)
++            if (crib[offsets[m]] != opening || cipher[offsets[m]] != opening_glyph)
++                throw std::runtime_error("Opening differs across bodies");
++        for (int glyph = 0; glyph < n; ++glyph)
++            after_opening[glyph] = original[opening][reset[glyph]];
++    }
++
+     void run_witness() {
+         build_menu();
+         KeyCode code{};
+@@ -680,7 +745,33 @@
+             std::vector<Witness> next;
+             for (const auto& anchor : frontier) neighbors(anchor, next);
+             frontier = frontier_for(next, starting_scores);
++        }
++        if (awake() >= deadline) throw Stop{};
++    }
++
++    void run_reset() {
++        transport_opening();
++        build_menu();
++        std::array<int, max_letters> frequency{};
++        for (int m = 0; m < bodies; ++m)
++            for (int i = offsets[m] + 1; i < offsets[m + 1] - 1 && crib[i] != 255; ++i)
++                ++frequency[crib[i]];
++        Domains domains;
++        for (int row = 1; row < alphabet; ++row) {
++            if (fixed[row] || (row != opening && frequency[row] > 1)) continue;
++            variable[row] = 1;
++            std::vector<int> ids;
++            for (std::size_t i = 0; i < menu.size(); ++i) {
++                const int dest = menu[i][sites[row]];
++                if (reader[dest] == 255 && (row != opening || dest == after_opening[opening_glyph]))
++                    ids.push_back(i);
++            }
++            if (ids.empty()) throw std::runtime_error("Reference move escaped its reset domain");
++            domains[row] = domain(std::move(ids));
+         }
++        best = stock_score = score(reference);
++        prepare_paths();
++        known(std::move(domains), prefix);
+         if (awake() >= deadline) throw Stop{};
+     }
+ 
+@@ -723,6 +814,8 @@
+             for (auto x : reading) out << char('A' + x);
+             out << ' ' << multiplicity << '\n';
+         }
++        if (opening >= 0)
++            std::cerr << "prefix_leaves " << prefix_leaves << "\nskipped_suffixes " << skipped_suffixes << '\n';
+         if (literal) {
+             for (const auto& anchor : expanded) {
+                 out << "ANCHOR";
+@@ -753,7 +846,9 @@
+         }
+         const char* status = "COMPLETE";
+         try {
+-            if (argc == 6 && std::string(argv[5]) == "witness") search.run_witness();
++            const std::string mode = argc == 6 ? argv[5] : "";
++            if (mode == "reset") search.run_reset();
++            else if (mode == "witness") search.run_witness();
+             else search.run();
+         } catch (const Stop& stop) {
+             status = stop.size_limit ? "SIZE_CAP" : "TIME_CAP";
