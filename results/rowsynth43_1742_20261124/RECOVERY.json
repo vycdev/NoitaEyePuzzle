@@ -1,0 +1,51 @@
+{
+  "archive_compare": {
+    "action": "Resume comparison from the existing sealed scores. The worker scoring code and outputs were unchanged.",
+    "command": "python -B scripts/rs43_1742_pilot.py --grade-saved",
+    "correction": "Treat absent old hidden_width as zero and rebuild with the actual M43 width.",
+    "grading_code": {
+      "bytes": 12893,
+      "path": "scripts/rs43_1742_pilot.py",
+      "sha256": "0e9774c7312a7acd7341069505d8fcc86536b3a74ee85be7fdfd307e2aed9ba2"
+    },
+    "score_seal": {
+      "bytes": 1899,
+      "path": "results/rowsynth43_1742_20261124/PILOT_SCORES.json",
+      "sha256": "9945d1be8ca5c37c0f29737c08e8f048f3bdc89605a584d00ba81e39708116f9"
+    }
+  },
+  "awake_seconds": 1168.092,
+  "count_check": {
+    "action": "Restart scoring before any pilot score receipt was sealed.",
+    "correction": "Subtract the moved predecessor from possible preimages when it is a nonreader.",
+    "initial_rule": {
+      "bytes": 7393,
+      "path": "results/rowsynth43_1742_20261124/PILOT_RULE_V0.json",
+      "sha256": "e03a3c56768e0473d4cac44a32e84caf43a9037dfc7c605d4d2c5025b87930e4"
+    },
+    "worker": {
+      "awake_seconds": 15.538828,
+      "cap_awake_seconds": 250,
+      "cpu_seconds": 13.581356,
+      "entry": "synth",
+      "finished_utc": "2026-11-24T20:29:37.973+00:00",
+      "free_bytes_before": 153600000000,
+      "label": "pilot-m43-opened-en0-600",
+      "launched_utc": "2026-11-24T20:29:22.434+00:00",
+      "log": {
+        "bytes": 720,
+        "path": "generated/rowsynth43_1742/tmp/pilot-m43-opened-en0-600-1075075152.log",
+        "sha256": "73f503995f0ff0bf1d0f356dcaa0e9c731c42d07038cf4356398d2c1b52e5989"
+      },
+      "peak_rss_bytes": 157777920,
+      "peak_sampled_threads": 1,
+      "pid": 30591,
+      "reaped": true,
+      "returncode": 1,
+      "watchdog": null
+    }
+  },
+  "remaining_awake_seconds": 13231.908,
+  "status": "CORRECTED_AND_REPLAYED",
+  "utc": "2026-11-24T20:42:35.096+00:00"
+}
