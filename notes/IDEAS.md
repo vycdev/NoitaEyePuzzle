@@ -1,9 +1,9 @@
 ## Daily summary — November 24, 2026 UTC, step 1720
 
-Successfully finished 16 of sixteen starting guesses for the English practice puzzle.
-Successfully finished 16 of sixteen starting guesses for the Finnish practice puzzle.
-Readable practice text appeared and reproduced all nine messages under a legal key.
-The reading stage yielded 2 qualifying practice texts.
+All sixteen starting guesses finished for each practice puzzle.
+The best English guess matched 939 of 960 supplied letters, and the best Finnish guess matched 920.
+The English reading recovered all 1,027 letters.
+The Finnish reading recovered 1,026 of 1,027 letters and reproduced all nine messages under a legal key.
 The next experiment will check the method on fresh practice puzzles and shuffled copies.
 
 ## Step 1720 · HIDDEN83

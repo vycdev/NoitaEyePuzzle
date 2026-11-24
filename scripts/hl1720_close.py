@@ -61,7 +61,10 @@ def write_report(frozen, pilot, stage2, stage3, resource, retention):
     rank_only = stage3["status"] == "RANK_AUDIT"
     reads = stage3["qualifying_reads"]
     if reads:
-        answer = "Readable practice text appeared and reproduced all nine messages under a legal key."
+        solved = [name for tag, name in zip(LANGUAGES, ("English", "Finnish"), strict=True)
+                  if stage3["cases"].get(tag, {}).get("qualifies")]
+        answer = (f"Readable {' and '.join(solved)} practice text passed. "
+                  "Each verified key reproduced all nine messages.")
     else:
         answer = "No readable text was recovered from the two 83-card practice puzzles with 67 hidden letters."
     case_rows, pilot_rows, diagnostic, missing = [], [], [], {}
@@ -149,10 +152,30 @@ def write_report(frozen, pilot, stage2, stage3, resource, retention):
         f"{row['language']} {row['finished']}/16, replay {row['hits']}/960, "
         f"{row['wrong']}/{row['used']} wrong rows, {row['names']}/83 wrong names, "
         f"{row['stored']}/{row['used']} planted rows stored" for row in descriptions.values()) + "."
-    stage12 = [f"Successfully finished {descriptions[tag]['finished']} of sixteen starting guesses for "
-               f"the {names[tag]} practice puzzle." for tag in LANGUAGES]
-    absent = " and ".join(f"{names[tag]} {', '.join(f'{rank:,}' for rank in missing[tag]) or 'none'}"
-                          for tag in LANGUAGES)
+    en, fi = (descriptions[tag] for tag in LANGUAGES)
+    if en["finished"] == fi["finished"] == 16:
+        completed_guesses = "All sixteen starting guesses finished for each practice puzzle."
+    else:
+        completed_guesses = (f"We finished {en['finished']} English and {fi['finished']} Finnish "
+                             "starting guesses out of sixteen per puzzle.")
+    best_guesses = (f"The best English guess matched {en['hits']} of 960 supplied letters, "
+                    f"and the best Finnish guess matched {fi['hits']}.")
+    daily_reads = []
+    for tag in LANGUAGES:
+        trial = stage3["cases"].get(tag, {})
+        score = trial.get("score")
+        if trial.get("qualifies") and score:
+            right = score["correct"]
+            detail = ("all 1,027 letters" if right == 1027 else
+                      f"{right:,} of 1,027 letters and reproduced all nine messages under a legal key")
+            daily_reads.append(f"The {names[tag]} reading recovered {detail}.")
+        else:
+            daily_reads.append(f"The {names[tag]} search yielded no verified reading.")
+    missing_ranks = []
+    for tag in LANGUAGES:
+        ranks = [f"{rank:,}" for rank in missing[tag]]
+        missing_ranks.append(f"{' and '.join(ranks) or 'none'} for {names[tag]}")
+    absent = ", and ".join(missing_ranks)
     report = f"""# Hidden letters with 83 cards · Step 1720
 
 **{answer}** {finished_summary} [Per-start scores](../results/hidden83_1720_20261124/STAGE2.json)
@@ -180,10 +203,10 @@ NEXT: {next_task}
     NOTE.write_text(report)
     ledger = f"""## Daily summary — November 24, 2026 UTC, step 1720
 
-{stage12[0]}
-{stage12[1]}
-{answer}
-{read_summary}
+{completed_guesses}
+{best_guesses}
+{daily_reads[0]}
+{daily_reads[1]}
 {next_sentence}
 
 ## Step 1720 · HIDDEN83
