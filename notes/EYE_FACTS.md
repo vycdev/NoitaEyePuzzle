@@ -390,9 +390,14 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 74. **ORACLEWIDTH2_1766 — close the copy-map width route at the tested geometry.** None of the 60 frozen comparisons passed on 160 fresh holdouts, and the best full-oracle setting at 160 calibration plants reached only 10/20 in its weakest law-language cell against the required 16/20. The boundary and public Eye comparisons stayed gated. **For lanes 1–2**, use L1249 as the narrow practice baseline, W4 for sealed practice, and W8 and free moves as stress controls. [Report](ORACLEWIDTH2_20261125.md) · [Power](../results/oraclewidth2_1766_20261125/STAGE2.json)
 
+
+75. **CRIBREACH1768 — proved openings give little leverage to a short crib.** Across all 511 whole-message subsets and one optional extra prefix, 840 fixed positions take **792** guessed letters on openings, **512** on the conditional selected S3 repair, or **584** on its all-repair intersection. One 40-letter passage after the opening fixes **40/162/162**, with the conditional 162 concentrated in E1/W1/E2. On the known-key 83-card L1249 controls, trimming nine cells per end reduced pooled wrong spread from **6.72%/7.73% EN/FI** to **0%/0.11%**, passing ≤1% jointly on **10/10 EN and 9/10 FI**. Across all 80 practice decks, trimmed copy spread reached neither 720 nor 840 from the cheaper copy-dependent shapes. True planted spans gave zero wrong letters. [Report](CRIBREACH_20261125.md) · [Controls](../results/cribreach_1768_20261125/STAGE2.json)
+
 **Controlled measurement — LATEFLAT1659.** The late-body shortfall did not replicate under the frozen rule. Eye flatness from position 31 onward was **0.99824286**. Seven of eight groups reached the 5% cutoff, but 20 of 800 fresh controls were at least as uneven, giving a **2.62%** plus-one rank against the required **2%**. The controls used step 1558 S3 prose geometry, step 1658 floor-reader laws and four opened step 1652 works disjoint from the pilot by catalog identity and normalized title. The reader-layout and structured-source tests stayed closed. [Report](LATEFLAT_20261123.md) · [Confirmation](../results/lateflat_1659_20261123/STAGE2.json)
 
 ## Constraints for the solver lanes
+
+- **CRIBREACH1768, lanes 1–2.** Keep 840 as the validated nine-prefix dose. A 40-letter post-opening crib needs a successful 40-position practice rung under proved openings. Treat detector copy spread as retractable. [Report](CRIBREACH_20261125.md)
 
 - **GLYPHEVEN1658, lanes 1–2.** L1249 is the bilingual low-flatness practice baseline in this pilot. Finnish prose also puts W4, W5 and free draws into the observed Eye tail. All arms used floor readers, so layout effects remain unmeasured and the pilot establishes no width ordering or solver exclusion. Track post-position-30 and full-body flatness on future 83-card practice sets. [Report](GLYPHEVEN_20261123.md)
 
