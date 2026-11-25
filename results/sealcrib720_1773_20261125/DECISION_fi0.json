@@ -1,0 +1,104 @@
+{
+  "awake_seconds": 5310.574,
+  "case": "fi0",
+  "cpu_seconds": 84.645976,
+  "evaluator_answer_reopens": 0,
+  "inputs": {
+    "effective_cuts": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      43,
+      20,
+      20
+    ],
+    "inferred": 40,
+    "packet": {
+      "bytes": 22286,
+      "path": "generated/sealcrib720_1773/solver/fi0.packet.json",
+      "sha256": "5fccfc3d9cac90338aa50c0652958b3afb7eabaefa10fb3b240a81f719919541"
+    },
+    "proposal_packet": {
+      "bytes": 22049,
+      "path": "generated/sealcrib720_1773/solver/fi0.prefix.packet.json",
+      "sha256": "b90c42046a00a6c9fb84d6e85eb89db69aebd85ae81bac74d60c9bfe96c2797a"
+    },
+    "proposal_signature": {
+      "proposal_packet": {
+        "bytes": 22049,
+        "sha256": "b90c42046a00a6c9fb84d6e85eb89db69aebd85ae81bac74d60c9bfe96c2797a"
+      },
+      "root": {
+        "bytes": 1717476,
+        "sha256": "c5cf38f5146b2546b5f02e54b5957fd187a0ba9b2be132371cdcc75981916cf1"
+      }
+    },
+    "root": {
+      "bytes": 1717476,
+      "path": "generated/sealcrib720_1773/solver/fi0.root.json",
+      "sha256": "c5cf38f5146b2546b5f02e54b5957fd187a0ba9b2be132371cdcc75981916cf1"
+    },
+    "supplied": 720
+  },
+  "intake_commit": "90af7f8a0f670af6476627cdabf46c611ea0fa60",
+  "prior_case_commits": {
+    "en0": "36da01242a03861baed57b542a37710931df3ccc"
+  },
+  "proposal_cpu_seconds": 1100.269607,
+  "proposal_reused_from": null,
+  "proposal_summary": {
+    "bytes": 26965,
+    "path": "results/sealcrib720_1773_20261125/PROPOSALS_fi0.json",
+    "sha256": "3dcee3da3c296d78ccb6e6636e0362dff1a03c402fb579ab1d3e27b10e34030a"
+  },
+  "remaining_awake_seconds": 9089.426,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true,
+    "text_sha256": "b29c2e19dd3c787cbbeddfa3cdc9c7b423d8d6d83e23d6c9d59867da51335053"
+  },
+  "selected_start": 10,
+  "status": "CERTIFIED",
+  "supplied_replay": 760,
+  "trials": {
+    "repair": {
+      "output": {
+        "bytes": 53587,
+        "path": "generated/sealcrib720_1773/workers/fi0.repair.json",
+        "sha256": "8804bf2486c78064370719479f3f0412a6d8b3a8b045e824d76130edbbe464b2"
+      },
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 86.847738,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 84.645976,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 143,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/sealcrib720_1773/workers/fi0.repair.1795606894695082000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 677871616,
+        "peak_sampled_lifetime_footprint_bytes": 622380016,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "utc": "2026-11-25T11:43:01.600+00:00",
+  "witness": {
+    "bytes": 33193,
+    "path": "generated/sealcrib720_1773/workers/fi0.witness.json",
+    "sha256": "e138b32d994fba7a4c36c7cffad9cbbbe28658c03287fb0033282aa9fb87fb84"
+  }
+}
