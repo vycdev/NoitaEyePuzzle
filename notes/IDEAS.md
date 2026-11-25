@@ -1,3 +1,69 @@
+<!-- BEGIN_1749 -->
+## Daily summary — November 25, 2026, step 1749
+
+We gave the solver fewer clues from two practice puzzles made from English and Finnish books.
+The tested clue counts were 720 with 2/2 reads, 630 with 0/2 reads.
+Readable text appeared in the practice puzzles.
+We saved 4 sealed decisions for grading once all six are ready.
+The sealed practice benchmark stands at 840 supplied letters.
+
+## Step 1749 · 83-card practice bracket below 840 letters
+
+| Tier 1 ID | Hypothesis and test | Result | Evidence |
+| --- | --- | --- | --- |
+| 1749-BRACKET83 | Frozen v4w can read both languages at fewer than 840 supplied letters against a matched shuffle. | UNCLEAR | 720 with 2/2 reads, 630 with 0/2 reads. Supported rung 720. |
+| 1749-SEALED83 | Frozen 2+2 practice panel with full matched controls at the opened rung. | UNCLEAR | 4/6 pushed decisions with answers locked. |
+| 1749-TRACKED | L1249, 83 cards, floor readers, synthetic Eye geometry, reset names and rows unknown. | 840 supplied letters | Frozen 19-start v4w, 1,500 CPU s read. [Tracked row](../results/bracket83_1749_20261125/TRACKED_ROW.json) |
+
+[Report](BRACKET83_20261125.md)
+
+NEXT: Resume the sealed 720-letter panel at en1 and grade after all six decisions are pushed.
+<!-- END_1749 -->
+
+<!-- FOLDED1749 notes/pending/step1746_IDEAS_ROWS.md 82df37572cd01b538bf5bad79f573a59be993bf5178e021e1bd6b8ebdea141c6 -->
+# Step 1746 pending Tier 1 rows
+
+| Idea | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1746-JOINT-CORRECTNESS | Enforce all S3 copy windows and exact L1249 reads from the first search query, with no ranked row cutoff. | 18/18 relabellings and nine-message known-key replay on 57 cards. Exact 1, 2 and 1 legal keys on 11, 13 and 17 cards. Restart retained 36,885 finished keys and reached 37,089 without a duplicate. |
+| 1746-JOINT-800 | Apply the joint model to both archived English v6 misses and one matched shuffle at 800 supplied letters. | PASS, 1,023 and 1,025 of 1,027 with legal 9/9 replay. Two outside-menu rows recovered on each case. EN0 row 23 was forced by the windows with the rest of the recovered key fixed. No whole row fixed by global root propagation. Shuffle keyless under all 940 allowed copy repairs. |
+| 1746-JOINT-760 | Compare joint search with frozen v6 on two fresh opened plants and a matched shuffle. | Both engines recovered both exact texts. Joint search took 1,310.49 EN and 44.32 FI CPU seconds after sharing the v6 proposal. Joint shuffle keyless and v6 shuffle capped without a key. |
+| 1746-JOINT-SEALED | Freeze and seal a bilingual practice panel after the opened comparison passes. | Published solver and protocol before drawing. Four planted and two shuffle packets at 760, four closed local answers, zero sealed solver runs. Wrote the `jointpair_1746` request with two workers and a 47-hour cap. |
+
+A solver that checks all repeated passages together read both English practice puzzles that v6 had missed and read new English and Finnish puzzles at 760 supplied letters. The new blind test is sealed, and its long-job request has been written.
+
+[Step 1746 report](JOINTPAIR_20261124.md)
+
+<!-- FOLDED1749 notes/pending/step1748_IDEAS_ROWS.md f43f8e7b9f1191bef0bb7bc25d344a95b598b11773c958c79593c0e6c1bc002e -->
+# Step 1748 · LADDERSCALE
+
+Exact counting found readable practice text on 7 cards with 50 supplied letters and 9 cards with 100. The 13-card pilot ran out of time before it finished preparing any candidate keys, so the larger ladder and the estimate for 83 cards could not be established.
+
+| Step / Tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1748 / Tier 1 | Count all compatible keys and distinct texts on fresh 7-, 9- and 11-card practice puzzles and matched shuffles at five supplied-letter levels. | PASS for exact counting above the cap: unique key and text first certified at 50, 100 and 200 respectively. All corresponding shuffles keyless. The first two texts passed the frozen score. All six zero-letter counts capped. |
+| 1748 / Tier 1 | Use one size-scaled 1726/1733 pipeline for bottom-up practice. Require a 13-card EN read at 600 before the opened ladder. | UNCLEAR. Known key verified all nine messages. The ten attempted starts capped in 167.421 worker CPU s including export. The pilot gate withheld the opened ladder. Both 83-card fits have one eligible size and no identified slope. |
+
+| Cards | Rule | Supplied | Result | Budget |
+| ---: | --- | ---: | --- | --- |
+| 7 / 9 / 11 | L1249 / DEFERROW exact count, two-hole floor layout | 50 / 100 / 200 | First proved unique planted key and text, each with a keyless shuffle. Score passes 1 / 1 / 0. | 45 CPU and 54 awake s per count. |
+| 13 | L1249 / 1726–1733 opened pilot, two-hole floor layout | 600 | Proposal phase capped, 0 completed starts and no read. | 17 awake s per start, 175 awake s total. |
+
+[Report](LADDERSCALE_20261124.md) · [Receipts](../results/ladderscale_1748_20261124/)
+
+<!-- FOLDED1749 notes/pending/step1750_IDEAS_ROWS.md f2a0949830ea0ccff61970754ecbfd9c5a7fea4f9396780d4c78cfba377039e3 -->
+# Step 1750 · ZEROREAD Tier 1 handoff
+
+The solver read English and Finnish practice passages on seven-card decks with no supplied letters, and both shuffled controls were proved keyless. Both nine-card plants and their shuffles ran out of time with no key found, so the climb stopped there.
+
+| Step / Tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1750 / Tier 1 | Count the actual L1249 legal rows and compare the key budget with the no-repeat legality budget at ten deck sizes. | The 83-card floor layout has 996.8 key bits and 1,646.1 no-repeat legality bits. The estimate favors uniqueness at 7, 9, 11, 13, 43, 57 and 83, but the 7-card pilot shows correlated alternative keys can survive. |
+| 1750 / Tier 1 | Enumerate complete ciphertext-only keys with exact shared row constraints. Check against independent Cartesian enumeration and run fresh English and Finnish 7- and 9-card plants with matched shuffles. | All 26 independent 5-, 6- and 7-card checks matched complete key sets. Both fresh 7-card plants exhausted, yielding 12 and 6 distinct texts. The frozen scorer selected 1,018 of 1,027 correct tokens in each, all differences certified by exact nine-message replay. Both shuffles were keyless. The four 9-card cases capped near 600 CPU seconds with zero keys. |
+| 1750 / Tier 1 | Test practical scaling and diagnose the first search wall. | Known move rows exhausted all 9-card reset orders in under 0.15 CPU seconds per plant. Known reset orders still capped at 59.85 seconds. One exhaustion size and the next censored size give no finite 83-card point fit or upper estimate. The climb, sealed panel and long-job draft were withheld. |
+
+[Report](ZEROREAD_20261125.md) · [Receipts](../results/zeroread_1750_20261125/)
+
 ## Daily summary — November 24, 2026 UTC, step 1739
 
 We tested a faster way to propose keys for the eighty-three-card practice puzzle.
