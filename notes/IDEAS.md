@@ -1,3 +1,23 @@
+<!-- LAYOUTW4_1780 -->
+## Daily summary — November 25, 2026, step 1780
+
+We tested a practice puzzle with 83 cards and changed the places where the cards can be read.
+We gave the reader 840 letters out of each 1,027-letter practice set.
+One of the two practice sets met the accuracy and replay rules.
+The shuffled English comparison returned no key.
+The next step is to test a fix for the missed practice sets.
+
+## Step 1780 · LAYOUTW4
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1780-CONTROL | Explicit sites preserve the floor run and allow reset recovery with planted moves supplied. | Control pass. Both nine-message round trips passed. The reset oracle read 1,027/1,027. [Checks](../results/layoutw4_1780_20261125/STAGE0.json) |
+| 1780-PANEL | Run the frozen 840-letter W4 comparison on two non-adjacent decks and a matched shuffle. | Practice SIGNAL indicating outcome B. 1/2 opened plants qualified and the shuffle returned no key. [Report](LAYOUTW4_20261125.md) |
+| 1780-TRACKED | Track the supplied-site 83-card test at 840 letters. | 1/2 qualified. [Tracked row](../results/layoutw4_1780_20261125/TRACKED_ROW.json) |
+
+NEXT: Test a W4 reader that allows moves whose double-producing letter pairs are absent from the replay, using fresh non-adjacent practice decks with supplied sites.
+<!-- END_LAYOUTW4_1780 -->
+
 <!-- SEALW4840_1777 -->
 ## Daily summary — November 25, 2026, step 1777
 
@@ -17,6 +37,18 @@ The next practice test will change where the cards are read.
 
 NEXT: Test the W4 reader at 840 supplied letters on fresh practice decks with known non-adjacent reader sites.
 <!-- END_SEALW4840_1777 -->
+
+<!-- FOLDED1780 notes/pending/step1778_IDEAS_ROWS.md 16db5f26bdf8b29804269c21d00c652456d9b45ad3aa5cc445a177f0183c1034 -->
+# Step 1778 · JOINTLAYOUT
+
+With the full text and all reader sites hidden, the solver located every used site on the Finnish practice deck and missed ten on the English deck. It found no exact key on either fresh deck, and the shuffled English control failed at the common starting deck.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1778-CONTROL | Frozen 1776 public sources and seeds reproduce the opened benchmark. Validate both sparse move laws independently. | CONTROL PASS. Six plants and four shuffles matched, both full known keys replayed, and 1,440 six-card move checks agreed. [Controls](../results/jointlayout_1778_20261125/STAGE0.json) |
+| 1778-SENSITIVITY | A cheap shared-history residual restores one misplaced reader when the others are fixed. Compare both true layouts and one, two and four bad sites under short repair. | SIGNAL on the conditional synthetic rank test. Planted first 4/4 in 0.898 CPU s, and 0/10 short solver certificates in 1,797.07 CPU s. [Ranks](../results/jointlayout_1778_20261125/PILOT_RANKS.json) |
+| 1778-JOINT | Search all reader sites from whole text and give the top three legal banks to the exact solver. Test two fresh books and one shuffled-letters control. | UNCLEAR for key recovery. Fresh 0/2 exact, top-bank errors FI 0/21 and EN 10/25. CPU s 1,158.70 and 823.19. Null proved keyless at reset in 2.12 s. No Eye fit or recovery-gate credit. [Report](JOINTLAYOUT_20261125.md) |
+| 1778-ARCHIVE | Run the same frozen search from scratch on the opened English L1249 development plant. | UNCLEAR. Top bank missed 1/24 used sites. Its proposal matched 1,006/1,027 glyphs. No legal key or exact replay in 917.08 CPU s. [Case](../results/jointlayout_1778_20261125/CASE_en-l1249.json) |
 
 <!-- FOLDED1777 notes/pending/step1773_IDEAS_ROWS.md 82b06441df8834c42e2ff8154bd65bc28f5c7269df022dcfb85ad7413aa8fe0a -->
 # Step 1773 Tier 1 row

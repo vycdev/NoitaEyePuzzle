@@ -1,0 +1,45 @@
+{
+  "aggregate_reader_cpu_allowance": 1500,
+  "awake_seconds": 2114.87,
+  "english_decision_commit": "d100b14905181ed67f8349a39c0985757defd4b7",
+  "initial_stage_start": {
+    "bytes": 166,
+    "path": "results/layoutw4_1780_20261125/STAGE2_START.json",
+    "sha256": "2b5fbd2c550eb08107ff07a2a32f6fd9ffade57f714b6301659e830a1592c38a"
+  },
+  "interrupted": {
+    "phase": "repair",
+    "timing": {
+      "awake_seconds": 48.252536,
+      "cap_cpu_seconds": 360,
+      "cpu_seconds": 45.587239,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 145408000000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+      "log": {
+        "bytes": 101,
+        "path": "generated/layoutw4_1780/logs/fi-A.repair.1795617447672778000.log",
+        "sha256": "98cd0677be2054f46ec1a33a9a1cbdd908dc177cb6b55073ee3513c1270f85a2"
+      },
+      "peak_rss_bytes": 610369536,
+      "peak_sampled_lifetime_footprint_bytes": 569705384,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": -9,
+      "status": "SESSION_LIMIT"
+    }
+  },
+  "partial_result": {
+    "bytes": 5496,
+    "path": "generated/layoutw4_1780/solve/fi-A.repair.interrupted.json",
+    "sha256": "d397b83a1783f77f05755fe5baa2de5785f65a2ad951dae3bfcdd7e667e4174b"
+  },
+  "reason": "The English push raced with origin. The first rebase met the pending shared-ledger edits and the controller reaped its active Finnish worker. The local edits were preserved before rebasing and will be reapplied during closeout.",
+  "remaining_awake_seconds": 10485.13,
+  "retry_repair_cpu_seconds": 314.412761,
+  "search_resume": "Restart only the interrupted repair phase with its unspent CPU. No learned search state crosses the process boundary.",
+  "selection_unchanged": true,
+  "status": "RESUMED_WITH_CPU_DEBIT",
+  "utc": "2026-11-25T14:39:22.868+00:00"
+}
