@@ -1,0 +1,133 @@
+{
+  "awake_seconds": 1552.716,
+  "decision_locked_before_oracle": true,
+  "fixed_starts_completed": 19,
+  "full_reader_allowance": false,
+  "hidden_letters_proposed": 187,
+  "letters_proposed": 1027,
+  "packet": {
+    "bytes": 22113,
+    "path": "generated/hiddenw4_1772/inputs/sealed-fi0.packet.json",
+    "sha256": "26a2c46c7588f307491089879b179538d21ce893e4a00e4b01347bcf72f22a2f"
+  },
+  "packet_tag": "fi0",
+  "phased_trials": [
+    {
+      "output": {
+        "bytes": 41540,
+        "path": "generated/sealw4840_1777/solve/fi0.repair.json",
+        "sha256": "5e99fb70b58bbbfe346aa3a02d72ed7cf6e4f594e31d29c7f0aa3210354ded99"
+      },
+      "phase": "repair",
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 18.8587,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 17.773578,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 160972800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/sealw4840_1777/logs/fi0.repair.1795610342408943000.log",
+          "sha256": "98cd0677be2054f46ec1a33a9a1cbdd908dc177cb6b55073ee3513c1270f85a2"
+        },
+        "peak_rss_bytes": 652918784,
+        "peak_sampled_lifetime_footprint_bytes": 611140568,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  ],
+  "pre_read": {
+    "hidden_lengths": [
+      20,
+      13,
+      21,
+      20,
+      22,
+      21,
+      21,
+      21,
+      9
+    ],
+    "hidden_positions": 168,
+    "hidden_total": 187,
+    "plant_like": true
+  },
+  "proposal_cpu_seconds": 1242.945091,
+  "proposal_signature": {
+    "proposal_packet": {
+      "bytes": 21952,
+      "sha256": "bb883ea67d6bf00cfa22a0f6c8aae98102b9b4933d242d393dc778aea824f04e"
+    },
+    "root": {
+      "bytes": 1916734,
+      "sha256": "9ce45c6b2ac1a23209cbc6adae70ffabdd7ab37ce679d6823317efb4f4027de7"
+    }
+  },
+  "read_cpu_seconds": 17.773578,
+  "remaining_awake_seconds": 12847.284,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true,
+    "text_sha256": "87cb1c6d579a5aac4d265482b86fb5316660631d5b25767139a0c8976c146eaf"
+  },
+  "reused_from": null,
+  "selection": {
+    "hits": 840,
+    "index": 13,
+    "loss": 0.031553188363135067,
+    "proposal": {
+      "bytes": 3360729,
+      "path": "generated/sealw4840_1777/solve/fi0.start13.json",
+      "sha256": "5ee5df9bbaec6678c6e13c761e7ea173d0294f3f2c9f04057a691b35642a6be6"
+    },
+    "soft": {
+      "bytes": 1489186,
+      "path": "generated/sealw4840_1777/solve/fi0.start13.npz",
+      "sha256": "7d092f5d4d8fffe9716ad9c8aab57bec816576b250ea80f1bece55b2da661358"
+    },
+    "timing": {
+      "awake_seconds": 69.949712,
+      "cap_cpu_seconds": null,
+      "cpu_seconds": 62.736889,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 161382400000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+      "log": {
+        "bytes": 101,
+        "path": "generated/sealw4840_1777/logs/fi0.start13.1795609114459294000.log",
+        "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+      },
+      "peak_rss_bytes": 183975936,
+      "peak_sampled_lifetime_footprint_bytes": 139461232,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    }
+  },
+  "shuffle": false,
+  "state": {
+    "bytes": 27814,
+    "path": "generated/sealw4840_1777/solve/fi0.state.json",
+    "sha256": "a4c6d5d3cc236227c09d2ebd8425d6a251822fd4cc9bbc24770fec731a2ea55d"
+  },
+  "status": "CERTIFIED",
+  "supplied_replay": 840,
+  "total_worker_cpu_seconds": 1260.718669,
+  "utc": "2026-11-25T12:39:21.723+00:00",
+  "witness": {
+    "bytes": 33185,
+    "path": "generated/sealw4840_1777/solve/fi0.witness.json",
+    "sha256": "c1996a7b8877d7155a2eca284f2c67451804824c85d34515389372b22bda05be"
+  }
+}
