@@ -1,7 +1,6 @@
 """Run the bounded oracle and record the resulting development stage gates."""
 
 from random import Random
-from pathlib import Path
 import sys
 
 from b83_1757_common import (
@@ -12,12 +11,15 @@ from ft1578_runtime import interruptible
 from se1731_panel import confirm_pushed
 
 
-def attempt(label, tag, free):
-    case = packet_case(tag)
+def attempt(label, tag, free, *, full_cpu=False, case=None):
+    case = packet_case(tag) if case is None else case
     raw_file = WORK / "runs" / f"{label}.json"
     end = awake() + left() - RESERVE
+    # The oracle lets the worker close its snapshot before the kernel timer.
+    # A matched development shuffle gets the full kernel allowance.
+    internal_horizon = READ_CPU + (7 if full_cpu else 0)
     args = ["hybrid", *(path(case[k]) for k in ("packet", "root", "proposal")),
-            raw_file, READ_CPU, end, *free]
+            raw_file, internal_horizon, end, *free]
     timing = run_worker(label, args, READ_CPU)
     raw = read(raw_file) or {}
     status = raw.get("status", timing["status"]) if timing["status"] == "FINISHED" else timing["status"]
