@@ -1,0 +1,177 @@
+{
+  "awake_seconds": 4052.804,
+  "case": "en0",
+  "cpu_seconds": 1502.044554,
+  "evaluator_answer_reopens": 0,
+  "inputs": {
+    "effective_cuts": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      43,
+      20,
+      20
+    ],
+    "inferred": 40,
+    "packet": {
+      "bytes": 22264,
+      "path": "generated/sealcrib720_1773/solver/en0.packet.json",
+      "sha256": "3d551adbd2de24f5b72051ac7e9e09d664f38dc194896fe6d2905cc58e9fb2bb"
+    },
+    "proposal_packet": {
+      "bytes": 22031,
+      "path": "generated/sealcrib720_1773/solver/en0.prefix.packet.json",
+      "sha256": "1d7819c7226aa85604025fead2c7ed407b8edc78f07e91c5b0cbd15e008faaee"
+    },
+    "proposal_signature": {
+      "proposal_packet": {
+        "bytes": 22031,
+        "sha256": "1d7819c7226aa85604025fead2c7ed407b8edc78f07e91c5b0cbd15e008faaee"
+      },
+      "root": {
+        "bytes": 1719585,
+        "sha256": "6985dfbf6439ff83d8806e060fe5af7d2bb4e35a30230167ff345bfa1691518c"
+      }
+    },
+    "root": {
+      "bytes": 1719585,
+      "path": "generated/sealcrib720_1773/solver/en0.root.json",
+      "sha256": "6985dfbf6439ff83d8806e060fe5af7d2bb4e35a30230167ff345bfa1691518c"
+    },
+    "supplied": 720
+  },
+  "intake_commit": "90af7f8a0f670af6476627cdabf46c611ea0fa60",
+  "prior_case_commits": {},
+  "proposal_cpu_seconds": 1363.45034,
+  "proposal_reused_from": null,
+  "proposal_summary": {
+    "bytes": 27160,
+    "path": "results/sealcrib720_1773_20261125/PROPOSALS_en0.json",
+    "sha256": "4002396ccd2da951a7569e58f3a0d0652343d15ad53934a4ef4e459642fd138c"
+  },
+  "remaining_awake_seconds": 10347.196,
+  "replay": null,
+  "selected_start": 18,
+  "status": "TIME_CAP",
+  "supplied_replay": 758,
+  "trials": {
+    "engine": {
+      "output": {
+        "bytes": 6188,
+        "path": "generated/sealcrib720_1773/workers/en0.engine.json",
+        "sha256": "d298ffdf5af564e0febbc17d8c9d3c291ae7eec2712c8b521f56edcbb9497ac1"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 799.878608,
+        "cap_cpu_seconds": 765.441973,
+        "cpu_seconds": 767.486527,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 4831838208,
+        "footprint_samples": 1297,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=4831838208 CPU=765.441973",
+        "log": {
+          "bytes": 101,
+          "path": "generated/sealcrib720_1773/workers/en0.engine.1795604893633189000.log",
+          "sha256": "6b61c0be851c606d0af9cebc42f2c80991ba7655462224afcf67e32e510f7579"
+        },
+        "peak_rss_bytes": 8200962048,
+        "peak_sampled_lifetime_footprint_bytes": 4832254840,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "repair": {
+      "output": {
+        "bytes": 18862,
+        "path": "generated/sealcrib720_1773/workers/en0.repair.json",
+        "sha256": "8be3ef4257bc62f5bd09ff62cde357b93061e4a12d6d115e6f9169f12f9d4e47"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 387.906891,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 360.454401,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 635,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/sealcrib720_1773/workers/en0.repair.1795604105974761000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 637927424,
+        "peak_sampled_lifetime_footprint_bytes": 596247488,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "repair_v2": {
+      "output": {
+        "bytes": 28510,
+        "path": "generated/sealcrib720_1773/workers/en0.repair_v2.json",
+        "sha256": "08aae2fa0df0825240f9fbeece9eb7fe85353b1ea6907216b0532777b55c25b1"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 384.821655,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 360.525731,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 631,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/sealcrib720_1773/workers/en0.repair_v2.1795604508805763000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 794705920,
+        "peak_sampled_lifetime_footprint_bytes": 619906128,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "v2": {
+      "output": {
+        "bytes": 217,
+        "path": "generated/sealcrib720_1773/workers/en0.v2.json",
+        "sha256": "d699d381a0505e6cda899ed30a87cfa4e3841bd2b7c1f2a438cc16cb81cf7a1b"
+      },
+      "reranked": {
+        "bytes": 3360243,
+        "path": "generated/sealcrib720_1773/workers/en0.v2.proposal.json",
+        "sha256": "bca84acbd8fb7c20929f5449fb23b5d304f329ef44e4cf85da0d0537b952883d"
+      },
+      "status": "IMPROVED",
+      "timing": {
+        "awake_seconds": 14.903591,
+        "cap_cpu_seconds": 60,
+        "cpu_seconds": 13.577895,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 25,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+        "log": {
+          "bytes": 100,
+          "path": "generated/sealcrib720_1773/workers/en0.v2.1795604493888342000.log",
+          "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+        },
+        "peak_rss_bytes": 169869312,
+        "peak_sampled_lifetime_footprint_bytes": 129188464,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "utc": "2026-11-25T11:22:03.824+00:00",
+  "witness": null
+}
