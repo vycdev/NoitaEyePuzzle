@@ -1,0 +1,153 @@
+{
+  "awake_seconds": 6543.717,
+  "cases": {
+    "w4-en": {
+      "decision_locked_before_oracle": true,
+      "phases": [
+        {
+          "engine": "exact",
+          "status": "CERTIFIED",
+          "worker": {
+            "awake_cap": null,
+            "awake_seconds": 15.498945166124031,
+            "cpu_cap": 1200,
+            "cpu_seconds": 14.464348999999999,
+            "end_utc": "2026-11-25T04:21:07.377+00:00",
+            "footprint_bytes": 5368709120,
+            "footprint_confirmed": true,
+            "free_bytes_before": 164659200000,
+            "log": {
+              "bytes": 102,
+              "path": "generated/width83_1758/logs/w4-en-exact.log",
+              "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+            },
+            "peak_rss_bytes": 694288384,
+            "peak_sampled_threads": 1,
+            "returncode": 0,
+            "start_utc": "2026-11-25T04:20:51.877+00:00",
+            "status": "FINISHED"
+          }
+        }
+      ],
+      "proposal_cpu": 2238.790749,
+      "proposal_hits": 1025,
+      "repair_and_ranked_cpu": 14.464348999999999,
+      "shuffle": false,
+      "status": "CERTIFIED",
+      "width": 4,
+      "witness": {
+        "bytes": 33167,
+        "path": "generated/width83_1758/solve/w4-en.witness.json",
+        "sha256": "9cdc07bb17ade66e1589c9f4a50e0e5a24b5f0959090f4016ab6aa6259d83eee"
+      }
+    },
+    "w4-en-shuffle": {
+      "decision_locked_before_oracle": true,
+      "phases": [
+        {
+          "engine": "exact",
+          "status": "CPU_CAP",
+          "worker": {
+            "awake_cap": null,
+            "awake_seconds": 1294.3419116660953,
+            "cpu_cap": 1200,
+            "cpu_seconds": 1202.274164,
+            "end_utc": "2026-11-25T05:21:18.588+00:00",
+            "footprint_bytes": 5368709120,
+            "footprint_confirmed": true,
+            "free_bytes_before": 164249600000,
+            "log": {
+              "bytes": 102,
+              "path": "generated/width83_1758/logs/w4-en-shuffle-exact.log",
+              "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+            },
+            "peak_rss_bytes": 2416099328,
+            "peak_sampled_threads": 1,
+            "returncode": -27,
+            "start_utc": "2026-11-25T04:59:44.240+00:00",
+            "status": "CPU_CAP"
+          }
+        },
+        {
+          "engine": "ranked",
+          "status": "TIME_CAP",
+          "worker": {
+            "awake_cap": null,
+            "awake_seconds": 615.1384110418148,
+            "cpu_cap": 597.7258360000001,
+            "cpu_seconds": 598.7123819999999,
+            "end_utc": "2026-11-25T05:31:33.737+00:00",
+            "footprint_bytes": 5368709120,
+            "footprint_confirmed": true,
+            "free_bytes_before": 164249600000,
+            "log": {
+              "bytes": 101,
+              "path": "generated/width83_1758/logs/w4-en-shuffle-ranked.log",
+              "sha256": "9a9bb50d08128d240b1d1ee5b15c33a454a27fc4640064a624526b19b8ac3afe"
+            },
+            "peak_rss_bytes": 4230316032,
+            "peak_sampled_threads": 1,
+            "returncode": 0,
+            "start_utc": "2026-11-25T05:21:18.596+00:00",
+            "status": "FINISHED"
+          }
+        }
+      ],
+      "proposal_cpu": 2024.335859,
+      "proposal_hits": 867,
+      "repair_and_ranked_cpu": 1800.9865459999999,
+      "shuffle": true,
+      "status": "TIME_CAP",
+      "width": 4,
+      "witness": null
+    },
+    "w4-fi": {
+      "decision_locked_before_oracle": true,
+      "phases": [
+        {
+          "engine": "exact",
+          "status": "CERTIFIED",
+          "worker": {
+            "awake_cap": null,
+            "awake_seconds": 10.3888406669721,
+            "cpu_cap": 1200,
+            "cpu_seconds": 9.892372,
+            "end_utc": "2026-11-25T04:41:04.985+00:00",
+            "footprint_bytes": 5368709120,
+            "footprint_confirmed": true,
+            "free_bytes_before": 164249600000,
+            "log": {
+              "bytes": 102,
+              "path": "generated/width83_1758/logs/w4-fi-exact.log",
+              "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+            },
+            "peak_rss_bytes": 188481536,
+            "peak_sampled_threads": 1,
+            "returncode": 0,
+            "start_utc": "2026-11-25T04:40:54.597+00:00",
+            "status": "FINISHED"
+          }
+        }
+      ],
+      "proposal_cpu": 2126.306577,
+      "proposal_hits": 1027,
+      "repair_and_ranked_cpu": 9.892372,
+      "shuffle": false,
+      "status": "CERTIFIED",
+      "width": 4,
+      "witness": {
+        "bytes": 33162,
+        "path": "generated/width83_1758/solve/w4-fi.witness.json",
+        "sha256": "d5bb70c8d416f19b29461662cb2f0e8e8005879067ea4fb73b2b2dc18a0bf043"
+      }
+    }
+  },
+  "passed": true,
+  "plants_tried": 2,
+  "reads": 2,
+  "remaining_awake_seconds": 6056.283,
+  "shuffle_without_key": true,
+  "status": "PASS",
+  "utc": "2026-11-25T05:31:33.746+00:00",
+  "width": 4
+}

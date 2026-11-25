@@ -1,3 +1,78 @@
+<!-- WIDTH83_1758 -->
+## Daily summary — November 25, 2026, step 1758
+
+We gave the solver full English and Finnish passages and asked it to recover the card moves.
+With moves of up to four cards, it reproduced all 1,027 letters in both practice puzzles.
+The matched shuffle reached its search limit without producing a key.
+The wider attempts did not produce certified reads within the time available.
+We sealed four fresh puzzles and two shuffled controls for the next test.
+
+## Step 1758 · Whole-text practice with wider moves at 83 cards
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1758-PREFLIGHT | Check the 1716 freeze, pre-exec footprint guard and implicit wider-move rules. | PASS. Three supplied keys replayed all nine messages. Each width and reader layout passed 10,000 valid and 10,000 too-wide checks. [Receipt](../results/width83_1758_20261125/STAGE0.json) |
+| 1758-W4 | Recover legal W4 keys from whole English and Finnish passages and test a matched shuffle. | 2/2 reads at 1,027/1,027. The shuffle reached about 1,801 search CPU seconds without a key. [Gate](../results/width83_1758_20261125/STAGE1.json) |
+| 1758-CLIMB | Run the same proposal and repair budgets at W8 and then W6. | W8 0/16 complete starts per language. W6 English 13/16 complete, Finnish 12/16 complete. [Climb](../results/width83_1758_20261125/STAGE2.json) |
+| 1758-SEAL | Commit the widest passing opened rung before drawing a blind cohort. | W4 frozen. Four new plants and two matched shuffles committed for a later run. [Commitments](../results/width83_1758_20261125/SEALED_INPUTS.json) |
+
+[Report](WIDTH83_20261125.md)
+
+NEXT: Run the frozen six-packet W4 practice panel and lock all decisions before grading.
+<!-- END_WIDTH83_1758 -->
+
+<!-- FOLDED1758 notes/pending/step1757_IDEAS_ROWS.md 3724e72ee7e4a037281f0c9f0a5280f3cb507d9e640011b2ee7d224a95551e54 -->
+# Step 1757 Tier 1 rows
+
+The free-move oracle read 2 of two opened practice cases with exact re-encryption. The blame pilot finished and the sealed 83-card benchmark remains 840 supplied letters.
+
+| Tier | Step | Topic | Result | Evidence |
+| --- | --- | --- | --- | --- |
+| 1 | 1757 | Free move sites on 83-card synthetic practice decks | UNCLEAR | en1-cost 1,024/1,027 in 84.265 CPU seconds. en1-exact 1,022/1,027 in 14.817 CPU seconds. fi1-exact 1,027/1,027 in 326.990 CPU seconds. fi1-plus12 1,027/1,027 in 545.292 CPU seconds. |
+| 1 | 1757 | Answer-free blame and matched controls | COMPLETE / AWAKE_LIMIT | One-based blame ranks for missing letters are listed by case. EN1 9 → 6, 16 → 1. FI1 5 → 1. EN0 1 → 19, 6 → 15, 9 → 18, 10 → 22, 15 → 14, 16 → 23, 20 → 21, 21 → 25, 23 → 24, 24 → 6, 25 → 26. FI1 letter 12, which was already in the menu, ranked 26. Finished baseline readers used 9,013.989 CPU seconds. The frozen baseline found no key on 3/3 completed shuffles. The awake limit left development cases pending for en0. The fresh pair and sealed commitments were held. The development stage did not pass. |
+
+[Report](BLAME83_20261125.md)
+
+NEXT: Rank pairs of hidden-only potential move rows by exact glyph-path replay on the opened 720-letter misses.
+
+<!-- FOLDED1758 notes/pending/step1754_IDEAS_ROWS.md 5debd00ba7511cf9d1e32666e122457efc2ecd704e6e219f72e71476fddb69e4 -->
+# Step 1754 pending Tier 1 rows
+
+The 83-card solver reproduced the opened English 720-letter text from its already replayable proposal, and neither arm read either opened plant at 630 supplied letters. Both controls kept all 18 copy windows, with the far control proved keyless and the near control unresolved at its CPU limit.
+
+| Tier 1 row | Test | Result |
+| --- | --- | --- |
+| 1754-COPY83-PORT | Port the 57-card copy-window formulation to the 83-card floor readers. | PASS. Complete nine-message and 18-window replays, 55,964 reduced candidates checked, and 1,027/1,027 in the pinned-proposal 720-letter membership regression. |
+| 1754-COPY83-630 | Test whether the 18 windows improve both opened 630-letter reads from the same v4w proposals. | UNCLEAR. Both arms 0/2, all four CPU-capped. English had eight wrong reset names and eight absent used rows. Finnish had one absent used row. Root propagation fixed none of the nine absent rows in either arm. |
+| 1754-COPY83-NULL | Test the same windowed formula on near and far move laws preserving the English plant's 18 windows. | Far proved keyless in 409.83 worker CPU s. Near capped without a key in 1,804.79 worker CPU s. The 540-letter rung was not admitted. |
+
+[Report and receipts](COPY83_20261125.md)
+
+<!-- FOLDED1758 notes/pending/step1759_IDEAS_ROWS.md 308d45872b6a25be33a617698466310cbb59b7216144bcffd5685cc9ce36ce7f -->
+# Step 1759 pending Tier 1 rows
+
+All four nine-card planted keys reproduced every glyph, then failed the exact copy constraints because the detector extended real copies into unequal hidden letters. The run stopped before comparing the 351-row move banks or attempting a read.
+
+| Tier 1 row | Test | Result |
+| --- | --- | --- |
+| 1759-COPYZERO-DETECT | Detect copy windows using only ciphertext from four 9-card L1249 plants and four copy-preserving controls. | The plants missed 2/72 nominal parents and the controls missed 6/72. Zero hits were wholly unmatched by the 24-cell overlap rule. Unequal hidden cells appeared in 26/46 plant hits and 7/42 control hits, all within four glyphs of a window end. |
+| 1759-COPYZERO-BANK | Measure the dominant 9-card row bank and attempt reads after verifying the detected constraints preserve the planted keys. | Gated at correctness. All four planted keys failed at least one hard window tie despite exact replay. The baseline catalogue had 351 rows. The post-window banks, unknown-key reads and both near/far keylessness checks remain open. |
+
+[Report and receipts](COPYZERO_20261125.md)
+
+<!-- FOLDED1758 notes/pending/step1760_IDEAS_ROWS.md 0e624161a7a6cd021f0415725b6a64b60e6b3cf248daca624ea0cee37f4ef772 -->
+# Step 1760 · COPYTRIM Tier 1 handoff
+
+Trimming four glyphs from each window end kept every fresh nine-card generating key and left all 351 dominant move rows, so no read trial ran. At 83 cards, even trimmed windows included unequal hidden letters in 16 plant hits and one far-null hit.
+
+| Idea | Hypothesis and test | Tier 1 result |
+| --- | --- | --- |
+| 1760-TRIM | Use the shortest fixed symmetric trim that preserves every 1759 development key and keeps at least half the detected glyphs. | PASS on development at four glyphs per end, with 2,117/2,821 kept, and all tiny generating keys admitted. Pushed the rule before fresh packets. |
+| 1760-POWER | Test the 1752 root bank with and without trimmed windows at zero supplied letters. Require fivefold shrink on at least two plants. | NOTHING at that propagation strength. All four planted keys survived, and all four plant and four null banks stayed 351 → 351. The read trial used 0 CPU s per case, with no read and no null keylessness verdict. |
+| 1760-BOUNDARY | Measure maximal detection overhangs on four 83-card floor plants and two matched far nulls. | Maximal plant overhangs reached 6 left and 9 right, versus 5 and 4 on nulls. Hits with unequal hidden letters fell from 47/58 to 16/58 on plants and 26/27 to 1/27 on nulls. Both maximal and trimmed windows can still include unequal letters. |
+
+[Report](COPYTRIM_20261125.md) · [Receipts](../results/copytrim_1760_20261125/)
+
 ## Daily summary — November 25, 2026, step 1756
 
 We combined the proposed moves from nineteen attempts on each of three eighty-three-card practice puzzles.
