@@ -417,6 +417,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 86. **JOINTREPAIR1787 — top-four site menus miss two planted banks at 840 letters.** Allowing four sites for each of the eight lowest-margin letters covers all used sites in 1/3 opened non-adjacent L1249 decks. The missed Finnish reader occurs twice and ranks 14th. The missed archived English reader occurs four times and ranks 11th. Both are already among the eight lowest margins. The joint reader and fresh panel stayed gated. **Lanes 1–2:** improve candidate ranking for rare sites before widening the joint reader search. [Report](JOINTREPAIR_20261125.md) · [Per-letter ranks](../results/jointrepair_1787_20261125/STAGE0.json)
 
+87. **SITEPATH1788 — short card paths leave fresh reader-bank coverage at 2/6.** Physical validation passed **650,490** path checks on **30** known-key decks. The frozen 8×4 ranker and the combined score with up to 65,536 adaptive banks each covered all used reader sites on **2/6** fresh 840-letter plants, below the 5/6 gate. Frozen peers excluded **22/134** true sites before scoring. Both letter shuffles contradicted the common reset and showed no top-four enrichment in the diagnostic. **Lanes 1–2:** fit reader-site groups jointly before another 840-letter menu test. The joint v4w reader stayed gated and the Eye recovery gate received zero credit. [Report](SITEPATH_20261125.md) · [Ranks](../results/sitepath_1788_20261125/SITE_RANKS.csv)
+
 ## Constraints for the solver lanes
 
 - **CRIBREACH1768, lanes 1–2.** Keep 840 as the validated nine-prefix dose. A 40-letter post-opening crib needs a successful 40-position practice rung under proved openings. Treat detector copy spread as retractable. [Report](CRIBREACH_20261125.md)
