@@ -1,3 +1,23 @@
+<!-- W4LOW_1796 -->
+## Daily summary — November 25, 2026, step 1796
+
+The frozen reader reproduced the same key for an earlier practice deck and passed a fresh nine-message check.
+At 600 supplied letters, it recovered every letter in the Finnish practice deck.
+The English reader reached its time limit without a key, and its shuffled comparison also stayed keyless.
+Nine correct move rows were missing from every English proposal list, and widening the lists recovered one of them.
+The sealed test required both practice decks to pass, so the next task is to see whether the known letters can directly supply missing move rows.
+
+## Step 1796 · W4LOW
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1796-REPLAY | Replay the 1791 floor EN1 decision and check a fresh deck with its key supplied. | Control pass. 119 frozen code pins matched, the original key reproduced, and both cases replayed all nine messages. [Replay](../results/w4low_1796_20261125/STAGE0.json) |
+| 1796-FLOOR600-OPEN | Test the frozen reader on one fresh deck per language with 600 supplied letters and a matched shuffle. | 1/2 qualified. Finnish 1,027/1,027, English capped, and the shuffle stayed keyless. [Grade](../results/w4low_1796_20261125/STAGE1.json) |
+| 1796-FLOOR600-DIAG | Compare the planted English move rows with the 19 frozen lists and check one wider ranking. | Nine absent, one present but unselected. Widening to 512 surfaced one of nine absent rows. [Diagnosis](W4LOW_20261125.md) |
+| 1796-FLOOR600-SEALED | Seal four fresh plants and two matched shuffles if the opened pair qualifies. | Gated by the 1/2 opened result. Zero sealed draws. [Stage 2](../results/w4low_1796_20261125/STAGE2.json) |
+
+<!-- END_W4LOW_1796 -->
+
 <!-- SEALW4NA2_1791 -->
 ## Daily summary — November 25, 2026, step 1791
 

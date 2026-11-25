@@ -1,0 +1,53 @@
+{
+  "awake_seconds": 3742.403,
+  "remaining_awake_seconds": 10657.597,
+  "rows": [
+    {
+      "controls": 1,
+      "evidence": {
+        "bytes": 1433,
+        "path": "results/w4low_1796_20261125/STAGE1.json",
+        "sha256": "1615b1fe5aad261aeb5164efefea7084ddcb223f234c0916516a83aae0620d67"
+      },
+      "family_version": "W4 v4w, 83 cards, floor sites supplied",
+      "gate_credit": false,
+      "keyless": 1,
+      "known_letters": 600,
+      "label": "600 floor opened",
+      "plants": 2,
+      "proposer_starts": 19,
+      "qualified": 1,
+      "reader_budget_cpu_seconds": 1500,
+      "result": "1/2 qualified. Finnish 1,027/1,027 and the English shuffle keyless.",
+      "scope": "opened synthetic practice",
+      "started": true,
+      "status": "FAIL",
+      "step": 1796,
+      "workers": 2
+    },
+    {
+      "evidence": {
+        "bytes": 295,
+        "path": "results/w4low_1796_20261125/STAGE2.json",
+        "sha256": "69f4eb7f32cdb9961185b5dc81b89e2c6327c2841da0b75727bb821449722b59"
+      },
+      "family_version": "W4 v4w, 83 cards, floor sites supplied",
+      "gate_credit": false,
+      "known_letters": 600,
+      "label": "600 floor sealed",
+      "proposer_starts": 19,
+      "reader_budget_cpu_seconds": 1500,
+      "result": "No seal drawn because the opened probe required 2/2.",
+      "scope": "sealed synthetic practice",
+      "sealed": false,
+      "started": false,
+      "status": "GATED_BY_OPENED",
+      "step": 1796,
+      "workers": 2
+    }
+  ],
+  "solver": "wr1784/5abe84da8",
+  "status": "RECORDED",
+  "step": 1796,
+  "utc": "2026-11-25T22:59:53.421+00:00"
+}

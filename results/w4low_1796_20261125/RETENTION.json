@@ -1,0 +1,59 @@
+{
+  "awake_seconds": 3742.401,
+  "budget_trigger_bytes": 1073741824,
+  "commitments": [
+    {
+      "bytes": 3384,
+      "path": "results/w4low_1796_20261125/BUILD.json",
+      "sha256": "d37c597e8a73b8e6489439d766a2d7aa14d32ceff95d61530dc0fa682c50599d"
+    },
+    {
+      "bytes": 27221,
+      "path": "results/w4low_1796_20261125/OPENED_PROTOCOL.json",
+      "sha256": "a866932b864d54d7554365583308e39a64eb91afe1b91505a26f01ba087d0e99"
+    },
+    {
+      "bytes": 2330,
+      "path": "results/w4low_1796_20261125/OPENED_PACKETS.json",
+      "sha256": "b40b328e306e492ea23e9bf11212011fb8c445d15cac04ac14072f86ed5cebd6"
+    },
+    {
+      "bytes": 5517,
+      "path": "results/w4low_1796_20261125/OPENED_INPUTS.json",
+      "sha256": "c0a40790476680e933c529f0e989037aab3709045882ce9574afd94ecd587946"
+    },
+    {
+      "bytes": 976,
+      "path": "results/w4low_1796_20261125/OPENED_SEARCH.json",
+      "sha256": "5c475cdd502f8f5a7a2ecab83ca773aca452ed964da055d24ce67f8852ad00e0"
+    },
+    {
+      "bytes": 809,
+      "path": "results/w4low_1796_20261125/OPENED_REVEAL.json",
+      "sha256": "9f3ab566e22374214ccbf92f79f16a9b323ccd6c4757604fac62a4668e6c1bf2"
+    }
+  ],
+  "dependencies": "macOS arm64, repository Python 3.12 virtual environment and pinned native libraries, clang/clang++ for fallback rebuild.",
+  "frozen_draw": "Use the verified public source receipts, seeds and cuts in OPENED_PROTOCOL.json. Pass them to lw1780_data.practice/draw with nj1775_model.bank('floor', seed); construct the control with hw1772_packets.matched_shuffle and wr1784_checks.derive(seed, 'shuffle').",
+  "frozen_search": "wr1784_run.proposals and reader_job use the OPENED_PROTOCOL.json work order, verified prefix/root files and 1,500 CPU-second budget. OPENED_SEARCH.json pins the complete start-state manifest.",
+  "original_commands": [
+    "python -B scripts/wl1796_run.py stage0",
+    "python -B scripts/wl1796_panel.py opened",
+    "python -B scripts/wl1796_diagnostic.py opened-en0"
+  ],
+  "remaining_awake_seconds": 10657.599,
+  "removed_bulk_files": [],
+  "retained": {
+    "current": "Sources, locked superseded evaluator, opened packets and evaluator, all proposals, assets and traces for reproduction.",
+    "historical": [
+      "generated/w4repair_1784",
+      "generated/sealw4na2_1791"
+    ]
+  },
+  "sealed_packets_kept": 0,
+  "status": "RECORDED",
+  "task_bytes": 246341765,
+  "task_files": 286,
+  "task_root": "generated/w4low_1796",
+  "utc": "2026-11-25T22:59:53.419+00:00"
+}
