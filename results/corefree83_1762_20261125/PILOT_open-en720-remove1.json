@@ -1,0 +1,143 @@
+{
+  "cpu_seconds": 244.187,
+  "elapsed_awake_seconds": 706.526,
+  "free": [],
+  "inputs": {
+    "packet": {
+      "bytes": 22319,
+      "path": "generated/blame83_1757/inputs/open-en720/packet.json",
+      "sha256": "f239ab8b9291c96da0f34fe77ba5825fc404e8d7dda387935a9103a404dd9207"
+    },
+    "proposal": {
+      "bytes": 3359168,
+      "path": "generated/corefree83_1762/open-en720-remove1.proposal.json",
+      "sha256": "7106a18b3b0b1f4b12dd8e637523e96ccbb248fc28216fd3c6028d2fe2f1e8aa"
+    },
+    "root": {
+      "bytes": 1611290,
+      "path": "generated/blame83_1757/inputs/open-en720/root.json",
+      "sha256": "17b76dab5bb94ab647bbb90283bcdf6084569e4338d3a1920d206db89f7bf317"
+    }
+  },
+  "label": "open-en720-remove1",
+  "named": [],
+  "output": {
+    "bytes": 1783,
+    "path": "generated/corefree83_1762/runs/open-en720-remove1.json",
+    "sha256": "e1386be28ebdc519c607663837e3a449bbf02531bd0ddf4082ff0afca56e2af9"
+  },
+  "passes": false,
+  "plan": {
+    "bytes": 236,
+    "path": "generated/corefree83_1762/runs/open-en720-remove1.plan.json",
+    "sha256": "9c28bc17b246e9c058f073c2039e145dc9dc9f3bd6dad34b7dd392a2549d4a2e"
+  },
+  "remaining_awake_seconds": 11893.474,
+  "removed": [
+    20
+  ],
+  "rounds": [
+    {
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "cpu_seconds": 244.187,
+      "free_before": [],
+      "number": 1,
+      "raw_core": [],
+      "reports": [
+        {
+          "build_cpu_seconds": 18.674,
+          "candidate_keys": 0,
+          "cnf": {
+            "clauses": 3616401,
+            "literals": 10418624,
+            "variables": 416160
+          },
+          "cpu_seconds": 77.113,
+          "failed_replays": 0,
+          "mode": "narrowed",
+          "phase": "BUILDING",
+          "sat": {
+            "conflicts": 18747,
+            "decisions": 176006,
+            "propagations": 74892293,
+            "restarts": 1606
+          },
+          "selector_count": 0,
+          "solve_calls": 75,
+          "status": "UNSAT"
+        },
+        {
+          "build_cpu_seconds": 40.91,
+          "candidate_keys": 0,
+          "cnf": {
+            "clauses": 10170316,
+            "literals": 29667077,
+            "variables": 1286530
+          },
+          "cpu_seconds": 166.712,
+          "failed_replays": 0,
+          "mode": "guarded",
+          "phase": "BUILDING",
+          "sat": {
+            "conflicts": 38389,
+            "decisions": 399790,
+            "propagations": 192920251,
+            "restarts": 1571
+          },
+          "selector_count": 26,
+          "solve_calls": 157,
+          "status": "CPU_CAP"
+        }
+      ],
+      "status": "CPU_CAP"
+    }
+  ],
+  "status": "ROUND_CPU_CAP",
+  "timing": {
+    "awake_seconds": 262.053992,
+    "cap_cpu_seconds": 495,
+    "cpu_seconds": 253.093773,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "launched_free_bytes": 163840000000,
+    "log": {
+      "bytes": 101,
+      "path": "generated/corefree83_1762/runs/open-en720-remove1.log",
+      "sha256": "ca33841a901998c6a36d6a0e35cec4b7293294ea29a3c7a699f82c31a7daf382"
+    },
+    "peak_sampled_footprint_bytes": 3461468672,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T07:22:56.528+00:00",
+  "witness": null
+}

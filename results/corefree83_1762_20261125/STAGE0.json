@@ -1,0 +1,84 @@
+{
+  "corruption": {
+    "fi0-remove1": false,
+    "fi0-remove2": false,
+    "fi0-remove3": false,
+    "open-en720-remove1": false,
+    "open-en720-remove2": false,
+    "open-en720-remove3": false
+  },
+  "elapsed_awake_seconds": 2005.569,
+  "footprint_controls": {
+    "5120": {
+      "awake_seconds": 1.217186,
+      "cap_cpu_seconds": 20,
+      "cpu_seconds": 0.761203,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "launched_free_bytes": 163840000000,
+      "log": {
+        "bytes": 118,
+        "path": "generated/corefree83_1762/runs/probe-5120.log",
+        "sha256": "94818fd4f00c01e3214d2065053262fd5ad971b0f47b324ee56fa78f20427bfa"
+      },
+      "peak_sampled_footprint_bytes": 26296776,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "64": {
+      "awake_seconds": 1.396359,
+      "cap_cpu_seconds": 20,
+      "cpu_seconds": 0.775226,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 67108864,
+      "launched_free_bytes": 163840000000,
+      "log": {
+        "bytes": 96,
+        "path": "generated/corefree83_1762/runs/probe-64.log",
+        "sha256": "671636fd68330c1acf128119d3b015a7d11411b26e91155c86af0e8a280f342f"
+      },
+      "peak_sampled_footprint_bytes": 26395080,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": -9,
+      "status": "FOOTPRINT_CAP"
+    }
+  },
+  "recovered": 0,
+  "regression": {
+    "fi0": true,
+    "open-en720": true
+  },
+  "remaining_awake_seconds": 10594.431,
+  "selector_controls": {
+    "core_checks": 74,
+    "rows": 112
+  },
+  "status": "DID_NOT_PASS",
+  "tiny_timing": {
+    "awake_seconds": 1.7839,
+    "cap_cpu_seconds": 45,
+    "cpu_seconds": 1.667365,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "launched_free_bytes": 163840000000,
+    "log": {
+      "bytes": 100,
+      "path": "generated/corefree83_1762/runs/tiny.log",
+      "sha256": "985d6262da7aa2fbb11ea5989f0c9004f2c4b736207f9285cec90feb4c5c4e56"
+    },
+    "peak_sampled_footprint_bytes": 32653768,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T07:44:35.577+00:00",
+  "v4w": {
+    "bytes": 7472,
+    "path": "results/sealed83_840_1739_20261124/V4W_FREEZE.json",
+    "sha256": "52587c77dae0990190d7c10464e7f0e1b696cf662a25e78acc24e988ccc2cfe2"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "cpu_seconds": 240.33,
+  "elapsed_awake_seconds": 1747.224,
+  "free": [],
+  "inputs": {
+    "packet": {
+      "bytes": 22319,
+      "path": "generated/blame83_1757/inputs/open-en720/packet.json",
+      "sha256": "f239ab8b9291c96da0f34fe77ba5825fc404e8d7dda387935a9103a404dd9207"
+    },
+    "proposal": {
+      "bytes": 3357164,
+      "path": "generated/corefree83_1762/open-en720-remove3.proposal.json",
+      "sha256": "01079165a311ad0191649a8f3207172a0272ec76f3f6a9e977b049c5d9ac72ad"
+    },
+    "root": {
+      "bytes": 1611290,
+      "path": "generated/blame83_1757/inputs/open-en720/root.json",
+      "sha256": "17b76dab5bb94ab647bbb90283bcdf6084569e4338d3a1920d206db89f7bf317"
+    }
+  },
+  "label": "open-en720-remove3",
+  "named": [],
+  "output": {
+    "bytes": 1779,
+    "path": "generated/corefree83_1762/runs/open-en720-remove3.json",
+    "sha256": "600e194c14a9b81f914d252122e28aff056749894bd85e93ce8407e474072a30"
+  },
+  "passes": false,
+  "plan": {
+    "bytes": 236,
+    "path": "generated/corefree83_1762/runs/open-en720-remove3.plan.json",
+    "sha256": "9c28bc17b246e9c058f073c2039e145dc9dc9f3bd6dad34b7dd392a2549d4a2e"
+  },
+  "remaining_awake_seconds": 10852.777,
+  "removed": [
+    20,
+    1,
+    26
+  ],
+  "rounds": [
+    {
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "cpu_seconds": 240.329,
+      "free_before": [],
+      "number": 1,
+      "raw_core": [],
+      "reports": [
+        {
+          "build_cpu_seconds": 18.78,
+          "candidate_keys": 0,
+          "cnf": {
+            "clauses": 3616303,
+            "literals": 10418426,
+            "variables": 416156
+          },
+          "cpu_seconds": 37.567,
+          "failed_replays": 0,
+          "mode": "narrowed",
+          "phase": "BUILDING",
+          "sat": {
+            "conflicts": 6214,
+            "decisions": 49478,
+            "propagations": 18235729,
+            "restarts": 287
+          },
+          "selector_count": 0,
+          "solve_calls": 25,
+          "status": "UNSAT"
+        },
+        {
+          "build_cpu_seconds": 41.387,
+          "candidate_keys": 0,
+          "cnf": {
+            "clauses": 10170148,
+            "literals": 29666739,
+            "variables": 1286528
+          },
+          "cpu_seconds": 202.274,
+          "failed_replays": 0,
+          "mode": "guarded",
+          "phase": "BUILDING",
+          "sat": {
+            "conflicts": 40083,
+            "decisions": 495347,
+            "propagations": 253257565,
+            "restarts": 2666
+          },
+          "selector_count": 26,
+          "solve_calls": 164,
+          "status": "CPU_CAP"
+        }
+      ],
+      "status": "CPU_CAP"
+    }
+  ],
+  "status": "ROUND_CPU_CAP",
+  "timing": {
+    "awake_seconds": 257.758285,
+    "cap_cpu_seconds": 495,
+    "cpu_seconds": 249.594153,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "launched_free_bytes": 163430400000,
+    "log": {
+      "bytes": 101,
+      "path": "generated/corefree83_1762/runs/open-en720-remove3.log",
+      "sha256": "ca33841a901998c6a36d6a0e35cec4b7293294ea29a3c7a699f82c31a7daf382"
+    },
+    "peak_sampled_footprint_bytes": 3901723376,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T07:40:17.231+00:00",
+  "witness": null
+}

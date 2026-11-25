@@ -1,0 +1,310 @@
+{
+  "cpu_seconds": 78.444,
+  "elapsed_awake_seconds": 354.344,
+  "free": [],
+  "grade": {
+    "ciphertext_equivalent": true,
+    "correct": 1027,
+    "decoded": true,
+    "exact_move_entries": 2216,
+    "exact_move_rows": 23,
+    "exact_reset_names": 83,
+    "forward": true,
+    "hidden": 307,
+    "hidden_correct": 307,
+    "legal_distinct_key": true,
+    "legal_key": true,
+    "letters": 1027,
+    "messages": 9,
+    "move_edits": [
+      [
+        9,
+        6,
+        32,
+        6
+      ],
+      [
+        9,
+        12,
+        51,
+        12
+      ],
+      [
+        9,
+        32,
+        6,
+        32
+      ],
+      [
+        9,
+        51,
+        12,
+        51
+      ],
+      [
+        16,
+        0,
+        0,
+        81
+      ],
+      [
+        16,
+        4,
+        42,
+        4
+      ],
+      [
+        16,
+        21,
+        73,
+        21
+      ],
+      [
+        16,
+        42,
+        4,
+        42
+      ],
+      [
+        16,
+        48,
+        48,
+        0
+      ],
+      [
+        16,
+        73,
+        21,
+        73
+      ],
+      [
+        16,
+        81,
+        81,
+        48
+      ],
+      [
+        23,
+        31,
+        31,
+        69
+      ],
+      [
+        23,
+        36,
+        36,
+        31
+      ],
+      [
+        23,
+        38,
+        42,
+        38
+      ],
+      [
+        23,
+        42,
+        38,
+        42
+      ],
+      [
+        23,
+        57,
+        66,
+        57
+      ],
+      [
+        23,
+        66,
+        57,
+        66
+      ],
+      [
+        23,
+        69,
+        69,
+        36
+      ],
+      [
+        25,
+        1,
+        1,
+        75
+      ],
+      [
+        25,
+        9,
+        9,
+        1
+      ],
+      [
+        25,
+        16,
+        56,
+        16
+      ],
+      [
+        25,
+        32,
+        47,
+        32
+      ],
+      [
+        25,
+        47,
+        32,
+        47
+      ],
+      [
+        25,
+        56,
+        16,
+        56
+      ],
+      [
+        25,
+        75,
+        75,
+        9
+      ]
+    ],
+    "move_entries": 2241,
+    "move_rows": 27,
+    "physical": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "qualifies": true,
+    "reset_edits": [],
+    "reset_names": 83,
+    "residuals": [],
+    "reverse": true,
+    "text_sha256": "5541497e2b49d5940997fcfd96b95b85a37502d7b47b2db49d1618aad35ab5d4",
+    "total": 1027
+  },
+  "inputs": {
+    "packet": {
+      "bytes": 22319,
+      "path": "generated/blame83_1757/inputs/open-en720/packet.json",
+      "sha256": "f239ab8b9291c96da0f34fe77ba5825fc404e8d7dda387935a9103a404dd9207"
+    },
+    "proposal": {
+      "bytes": 3360170,
+      "path": "generated/blame83_1757/inputs/open-en720/proposal.json",
+      "sha256": "68ba7448eeba122ba218ff32db25a93f50b567f357960b8239191cf37523fdd5"
+    },
+    "root": {
+      "bytes": 1611290,
+      "path": "generated/blame83_1757/inputs/open-en720/root.json",
+      "sha256": "17b76dab5bb94ab647bbb90283bcdf6084569e4338d3a1920d206db89f7bf317"
+    }
+  },
+  "label": "regression-open-en720",
+  "output": {
+    "bytes": 41273,
+    "path": "generated/corefree83_1762/runs/regression-open-en720.json",
+    "sha256": "2ae1769a6ff154275ad8f3d0944632f712706f3548cb344f7908c8c1ab36c803"
+  },
+  "passes": true,
+  "plan": {
+    "bytes": 236,
+    "path": "generated/corefree83_1762/runs/regression-open-en720.plan.json",
+    "sha256": "9c28bc17b246e9c058f073c2039e145dc9dc9f3bd6dad34b7dd392a2549d4a2e"
+  },
+  "remaining_awake_seconds": 12245.656,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true
+  },
+  "rounds": [
+    {
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "cpu_seconds": 78.4,
+      "free_before": [],
+      "number": 1,
+      "reports": [
+        {
+          "build_cpu_seconds": 19.153,
+          "candidate_keys": 2,
+          "cnf": {
+            "clauses": 3769595,
+            "literals": 10885802,
+            "variables": 435352
+          },
+          "cpu_seconds": 78.4,
+          "failed_replays": 1,
+          "mode": "narrowed",
+          "phase": "BUILDING",
+          "sat": {
+            "conflicts": 20117,
+            "decisions": 213243,
+            "propagations": 68974036,
+            "restarts": 1446
+          },
+          "selector_count": 0,
+          "solve_calls": 81,
+          "status": "LEGAL_KEY"
+        }
+      ],
+      "status": "LEGAL_KEY"
+    }
+  ],
+  "status": "LEGAL_KEY",
+  "timing": {
+    "awake_seconds": 89.2697,
+    "cap_cpu_seconds": 495,
+    "cpu_seconds": 87.846986,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "launched_free_bytes": 163840000000,
+    "log": {
+      "bytes": 101,
+      "path": "generated/corefree83_1762/runs/regression-open-en720.log",
+      "sha256": "ca33841a901998c6a36d6a0e35cec4b7293294ea29a3c7a699f82c31a7daf382"
+    },
+    "peak_sampled_footprint_bytes": 1096074968,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T07:17:04.344+00:00",
+  "witness": {
+    "bytes": 33129,
+    "path": "generated/corefree83_1762/runs/regression-open-en720.witness.json",
+    "sha256": "95272d6dac385f9b9f01c94cc4dd10e1a4f6549a25d8b2d8974c2cb32c2ec0e8"
+  }
+}
