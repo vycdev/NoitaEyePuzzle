@@ -11,7 +11,12 @@ def allow_empty_prefixes():
 
     old, new = "assert cut and all(", "assert all("
     ss1686_moves.adapter = replace(ss1686_moves.adapter, ((old, new),))
-    wt1694_solver.adapt = replace(wt1694_solver.adapt, ((old, new),))
+    # An empty message contributes no prefix observations. Keep its whole
+    # ciphertext in the reader packet and omit it only from this scoring view.
+    wt1694_solver.adapt = replace(wt1694_solver.adapt, ((old, new), (
+        "        text.append(known[:cut])",
+        "        if not cut:\n            continue\n        text.append(known[:cut])",
+    )))
 
 
 def main(limit, phase, *args):

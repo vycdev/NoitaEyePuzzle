@@ -17,6 +17,7 @@ from sc1409_replay_io import text_hash
 from se1731_panel import confirm_pushed, git, publish
 
 RULE = OUT / "FREEZE.json"
+COMPATIBILITY = OUT / "WRAPPER_COMPATIBILITY.json"
 WORKER = ROOT / "scripts/cs1767_worker.py"
 WORKERS = WORK / "workers"
 MINIMUM_CORRECT = 1007
@@ -89,7 +90,7 @@ def audit_and_install_assets():
         target = WORK / source.name if spec in (native, work["launcher"]) else ASSETS / source.name
         shutil.copy2(source, target)
         copied[target.name] = verify(spec, target)
-    return dict(freeze_code=pin(V4W), freeze_commit=REVISION, verified_pins=len(specs), assets=copied)
+    return dict(freeze_code=pin(V4W), v4w_freeze_commit=REVISION, verified_pins=len(specs), assets=copied)
 
 
 def install_runner():
@@ -158,7 +159,7 @@ def memory_probes():
     return results
 
 
-def precheck(freeze_commit):
+def precheck(freeze_commit, compatibility_commit):
     start_stage("STAGE0")
     audit = audit_and_install_assets()
     cases, provenance = archived_cases()
@@ -178,19 +179,26 @@ def precheck(freeze_commit):
     raw_cuts = prefix_lengths(raw)
     assert 0 in raw_cuts and any(c == n for c, n in zip(raw_cuts, LENGTHS, strict=True))
     physical = replay(raw, control["key"], "L1249")
-    raw_pair, raw_prefix = packet_pair("gate-mixed", raw)
-    selection = run_start("gate-mixed", 13, raw_prefix, [])
+    raw_pair, raw_prefix = packet_pair("gate-compat", raw)
+    from ss1686_moves import adapter
+    from wt1694_solver import adapt, stock
+
+    score = adapt(stock.load_case(raw_pair[0]))
+    assert list(map(len, score["crib"])) == [cut for cut in raw_cuts if cut]
+    assert list(map(len, adapter(raw)["crib"])) == raw_cuts
+    selection = run_start("gate-compat", 13, raw_prefix, [])
     proposal = read(archive_path(selection["proposal"]))
     proposal.update({field: control["key"][field] for field in ("q", "T")})
     proposal["prefix_hits"] = sum(raw_cuts)
-    known = WORKERS / "gate-mixed-known.json"
+    known = WORKERS / "gate-compat-known.json"
     write(known, proposal)
 
     import sh1723_run as frozen
 
-    reading = frozen.read_case("gate-mixed", 0, raw_pair, selection | {"proposal": pin(known)})
+    reading = frozen.read_case("gate-compat", 0, raw_pair, selection | {"proposal": pin(known)})
     assert reading and reading["status"] == "CERTIFIED" and reading["replay"]["letters"] == 1027, reading
-    checkpoint("STAGE0", status="PASS", freeze_commit=freeze_commit, free_bytes=free_disk(), **audit,
+    checkpoint("STAGE0", status="PASS", freeze_commit=freeze_commit, compatibility_commit=compatibility_commit,
+               free_bytes=free_disk(), **audit,
                archived_plants=provenance, known_key_round_trip=physical, raw_control_cuts=raw_cuts,
                standard_840_packet_root_and_proposal_bytes_match=True, standard_840=describe_pair(pair, prefix),
                mixed_prefix_control=describe_pair(raw_pair, raw_prefix), mixed_prefix_proposer=selection,
@@ -363,6 +371,23 @@ def stage3(cases, table, qualifying, attempted):
                "NOT_TRIGGERED" if not plan else "AWAKE_LIMIT", plan=plan, decisions=results)
 
 
+def publish_compatibility():
+    initial_gate = read(OUT / "STAGE0.json")
+    assert initial_gate["status"] == "FAILED"
+    scripts = [ROOT / f"scripts/cs1767_{name}.py" for name in ("run", "worker", "packets")]
+    checkpoint(COMPATIBILITY.stem, status="PRECHECK_COMPATIBILITY_BEFORE_COMPARISON",
+               allocation_freeze=confirm_pushed(RULE), code=list(map(pin, scripts)),
+               first_gate_attempt=initial_gate,
+               correction="Omit empty trimmed sequences from the proposal scorer only. "
+                          "The native joint scorer and the fallback Python scorer require first observations. "
+                          "Keep all nine messages in the reader and root export; correct the duplicate receipt field.",
+               discard="Discard the first mixed-prefix proposal. Its input admitted an empty sequence to a native "
+                       "scorer that assumes nonempty input.",
+               extra_stage1_diagnostic="Literal hidden positions omit any row whose letter appears at any supplied "
+                                       "position. The transition-based ranking predictor is unchanged.")
+    return publish("Handle empty prefixes in the 83-card crib scorer", [COMPATIBILITY, *scripts])[COMPATIBILITY.name]
+
+
 def main():
     environment(WORK / "tmp")
     interruptible()
@@ -371,12 +396,18 @@ def main():
         print("PUSHED", freeze(), flush=True)
         return
 
+    if action == "compatibility":
+        print("PUSHED", publish_compatibility(), flush=True)
+        return
+
     assert action == "run"
-    for spec in read(RULE)["code"]:
+    for spec in read(COMPATIBILITY)["code"]:
         verify(spec)
     commit = confirm_pushed(RULE)
+    compatibility = confirm_pushed(COMPATIBILITY)
+    assert read(COMPATIBILITY)["allocation_freeze"] == commit
     try:
-        cases = precheck(commit)
+        cases = precheck(commit, compatibility)
     except Exception as error:
         checkpoint("STAGE0", status="FAILED", error=repr(error))
         raise

@@ -172,7 +172,7 @@ def exposure(text, cuts, packet):
     return dict(unseen_alphabet=sorted(alphabet - seen),
                 hidden_only_letters=sorted(hidden - seen),
                 absent_rows=sorted(used_rows - known_rows),
-                absent_rows_at_literal_hidden_positions=sorted(literally_hidden_rows - known_rows))
+                absent_rows_at_literal_hidden_positions=sorted(literally_hidden_rows - seen))
 
 
 def matched_shuffle(packet):
