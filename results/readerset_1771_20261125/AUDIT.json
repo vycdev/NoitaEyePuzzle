@@ -1,0 +1,94 @@
+{
+  "cohorts": {
+    "calibration": {
+      "36": {
+        "capped": 27,
+        "exact": 73,
+        "max_instance_awake_seconds": 17.13918,
+        "null_zero": 19,
+        "zero": 73
+      },
+      "48": {
+        "capped": 100,
+        "exact": 0,
+        "max_instance_awake_seconds": 15.55326,
+        "null_zero": 0,
+        "zero": 0
+      },
+      "72": {
+        "capped": 100,
+        "exact": 0,
+        "max_instance_awake_seconds": 15.71666,
+        "null_zero": 0,
+        "zero": 0
+      }
+    },
+    "holdout": {
+      "36": {
+        "capped": 29,
+        "exact": 71,
+        "max_instance_awake_seconds": 17.50515,
+        "null_zero": 20,
+        "zero": 71
+      },
+      "48": {
+        "capped": 100,
+        "exact": 0,
+        "max_instance_awake_seconds": 16.05735,
+        "null_zero": 0,
+        "zero": 0
+      },
+      "72": {
+        "capped": 100,
+        "exact": 0,
+        "max_instance_awake_seconds": 16.56701,
+        "null_zero": 0,
+        "zero": 0
+      }
+    }
+  },
+  "cooperative_cap_audit": {
+    "after_14_cpu_seconds": 47,
+    "configured_awake_seconds": 14,
+    "exact_minima_returned_late": 0,
+    "max_awake_seconds": 17.50515,
+    "max_cpu_seconds": 16.31653,
+    "returned_after_awake_cap": 428,
+    "returned_after_cap_plus_0_05": 83,
+    "rule": "Drop every late-return score as [0,trie emissions] and recompute the frozen gate. Raw longer-run bounds are retained separately.",
+    "strict_sensitivity": {
+      "36": {
+        "strict_cutoff_interval": [
+          -1,
+          -1
+        ],
+        "strict_holdout_possible_accepts": 0
+      },
+      "48": {
+        "strict_cutoff_interval": [
+          -1,
+          322
+        ],
+        "strict_holdout_possible_accepts": 0
+      },
+      "72": {
+        "strict_cutoff_interval": [
+          -1,
+          538
+        ],
+        "strict_holdout_possible_accepts": 0
+      }
+    }
+  },
+  "distinct_key_and_cipher_digests": 200,
+  "exact_zero_null_fits_36": [
+    19,
+    20
+  ],
+  "eye_reads": 0,
+  "model_solver_rerun": false,
+  "score_intervals_and_receipt_counts_checked": 600,
+  "seal_pins_verified": true,
+  "source_draws": 40,
+  "status": "PASS"
+}
