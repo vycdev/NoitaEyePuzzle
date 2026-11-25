@@ -1,0 +1,175 @@
+{
+  "awake_seconds": 1891.142,
+  "narrow_comparison": {
+    "passes": true,
+    "proposal": true,
+    "trace": true,
+    "weights": true
+  },
+  "pinned": {
+    "bytes": 20537,
+    "path": "results/hiddenw4_1772_20261125/PINS.json",
+    "sha256": "2a60cd1a8bb22fb6e292862ebec3dde905986a783ac513df9a05ffe11481f014"
+  },
+  "proposals": {
+    "v4w-en0": {
+      "cpu_seconds": 1329.168648,
+      "selected": {
+        "hits": 840,
+        "index": 18,
+        "loss": 0.04504656532858811,
+        "proposal": {
+          "bytes": 3360170,
+          "path": "generated/hiddenw4_1772/solve/v4w-en0-start18.json",
+          "sha256": "99798719f764e3fdcfc8689ff4702b4463f37f8b10c8c9aa4cd7ce8c81111efd"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/hiddenw4_1772/solve/v4w-en0-start18.npz",
+          "sha256": "0a5a59bb3d86deb076eef92db0753c5f1ad2f98026718322f2b0ea72a0249872"
+        },
+        "timing": {
+          "awake_seconds": 55.692404,
+          "cap_cpu_seconds": null,
+          "cpu_seconds": 49.444434,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "free_bytes_before": 162201600000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+          "log": {
+            "bytes": 101,
+            "path": "generated/hiddenw4_1772/logs/v4w-en0-start18.1795600687315047000.log",
+            "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+          },
+          "peak_rss_bytes": 395673600,
+          "peak_sampled_lifetime_footprint_bytes": 354894640,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "trace": {
+          "bytes": 609,
+          "path": "generated/hiddenw4_1772/solve/v4w-en0-start18.trace.json",
+          "sha256": "2a3c6e1b3595df15ab536cfebe94caecabbaa9ce46336168d831634ca91e6c7f"
+        }
+      },
+      "starts": 19,
+      "work_receipt": {
+        "bytes": 23236,
+        "path": "generated/hiddenw4_1772/solve/v4w-en0.starts.json",
+        "sha256": "cd1ce9fe24526c8213ef2f714ddb7479226a7d22ac91addd89cdd38e622ef6c3"
+      }
+    },
+    "w4-full": {
+      "cpu_seconds": 1417.152251,
+      "selected": {
+        "hits": 1027,
+        "index": 13,
+        "loss": 0.0017908871321501223,
+        "proposal": {
+          "bytes": 3360734,
+          "path": "generated/hiddenw4_1772/solve/w4-full-start13.json",
+          "sha256": "a3ce9f1ba6851149ee34e2136ee71904a0a4a7b008d2028cb2b95022b82eca15"
+        },
+        "soft": {
+          "bytes": 1489186,
+          "path": "generated/hiddenw4_1772/solve/w4-full-start13.npz",
+          "sha256": "940ecc6a05371216bf318661a19476572d9b36a111f2ea235e9e96f97f1f68dd"
+        },
+        "timing": {
+          "awake_seconds": 86.293149,
+          "cap_cpu_seconds": null,
+          "cpu_seconds": 75.666639,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "free_bytes_before": 162201600000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+          "log": {
+            "bytes": 101,
+            "path": "generated/hiddenw4_1772/logs/w4-full-start13.1795600743446518000.log",
+            "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+          },
+          "peak_rss_bytes": 194904064,
+          "peak_sampled_lifetime_footprint_bytes": 149013128,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "starts": 19,
+      "work_receipt": {
+        "bytes": 23273,
+        "path": "generated/hiddenw4_1772/solve/w4-full.starts.json",
+        "sha256": "ba4a303264e21e8cc47da1dbfff2b22a1623b5ccf1b062e3c8beda1fe42a5736"
+      }
+    }
+  },
+  "readback": {
+    "read_cpu_seconds": 11.192451,
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true,
+      "text_sha256": "9ae5ec510297a581bae1dd81a0c0588fa3d8daaa9f49ad8fea4801664a1874fa"
+    },
+    "status": "CERTIFIED",
+    "trials": [
+      {
+        "output": {
+          "bytes": 40800,
+          "path": "generated/hiddenw4_1772/solve/w4-full.repair.json",
+          "sha256": "a30b142e89bf9e54b7a786ddb5fd2c615dad3aa05b159c405863ecc42aaff424"
+        },
+        "phase": "repair",
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 12.562541,
+          "cap_cpu_seconds": 360,
+          "cpu_seconds": 11.192451,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "free_bytes_before": 162611200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/hiddenw4_1772/logs/w4-full.repair.1795602170463429000.log",
+            "sha256": "98cd0677be2054f46ec1a33a9a1cbdd908dc177cb6b55073ee3513c1270f85a2"
+          },
+          "peak_rss_bytes": 674332672,
+          "peak_sampled_lifetime_footprint_bytes": 633816048,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      }
+    ],
+    "witness": {
+      "bytes": 33162,
+      "path": "generated/hiddenw4_1772/solve/w4-full.witness.json",
+      "sha256": "d5bb70c8d416f19b29461662cb2f0e8e8005879067ea4fb73b2b2dc18a0bf043"
+    }
+  },
+  "remaining_awake_seconds": 12508.858,
+  "round_trip": {
+    "bytes": 801,
+    "path": "results/hiddenw4_1772_20261125/ROUND_TRIP.json",
+    "sha256": "a33fda81726a7e1e5473a4884158e1719c630ec2d41b0e389a2fceff5b12f4fa"
+  },
+  "status": "PASS",
+  "utc": "2026-11-25T10:23:03.150+00:00",
+  "whole_text": {
+    "ciphertext_equivalent": true,
+    "correct": 1027,
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "qualifies": true,
+    "residuals": [],
+    "reverse": true,
+    "text_sha256": "9ae5ec510297a581bae1dd81a0c0588fa3d8daaa9f49ad8fea4801664a1874fa",
+    "total": 1027
+  }
+}
