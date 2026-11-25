@@ -1,3 +1,25 @@
+<!-- ROWGEN_1797 -->
+## Daily summary — November 26, 2026, step 1797
+
+The archived Finnish practice text replayed exactly, and a fresh check with its key supplied reproduced all nine messages.
+The new tool used the known letters and the glyphs that followed them to list possible deck moves.
+With the surrounding moves supplied, it fully listed five of the nine missing moves at 600 letters.
+The reader's own proposed moves yielded none of the nine, and the fresh panel could only open if at least seven were listed.
+The next task is to check the earliest conflicting moves together.
+
+## Step 1797 · ROWGEN
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1797-REPLAY | Verify the frozen reader and re-encrypt the earlier Finnish practice deck and a fresh known-key deck. | Control pass. 119 code pins, Finnish 1,027/1,027, and nine exact re-encryptions on each deck. [Receipt](../results/rowgen_1797_20261126/STAGE0.json) |
+| 1797-ROWGEN | Enumerate width-four moves from fixed supplied-prefix reads and compare with brute force and planted moves. | 72 small checks matched. Zero planted rows rejected across 32 decks at both 600 and 720 letters. 300 and 286 lists exceeded 4,096 entries. [Checks](../results/rowgen_1797_20261126/SOUNDNESS.json) |
+| 1797-REACH | List absent moves on the two archived English misses with planted or selected surrounding rows. | NOTHING for the operational lists. With planted surroundings the lists contained 5/9 and 2/3 missing moves. With selected surroundings the counts were 0/9 and 0/3. [Diagnosis](ROWGEN_20261126.md) |
+| 1797-FLOOR600-DEV | Union the exact lists into the original English menus and rerun the reader and matched shuffle. | English reached the cap without a key in 1,493.46 CPU s. The shuffle stayed keyless at the cap in 1,494.08 CPU s. Zero novel menu entries. [Grade](../results/rowgen_1797_20261126/STAGE1.json) |
+| 1797-FLOOR600-OPEN | Try a new English and Finnish deck at 600 letters and a matched shuffle if development qualifies. | Gated by 0/9 reach against the required 7/9. Zero fresh runs. [Status](../results/rowgen_1797_20261126/STAGE2.json) |
+| 1797-FLOOR600-SEALED | Seal a four-deck panel if the opened decks qualify. | Opened stage gated. Zero sealed packets. [Status](../results/rowgen_1797_20261126/STAGE3.json) |
+
+<!-- END_ROWGEN_1797 -->
+
 <!-- W4LOW_1796 -->
 ## Daily summary — November 25, 2026, step 1796
 
