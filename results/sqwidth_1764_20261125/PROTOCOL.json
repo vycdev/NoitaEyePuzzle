@@ -1,0 +1,224 @@
+{
+  "awake_seconds": 363.709,
+  "calibration_per_law_language": 40,
+  "classifier": "For each pair and language, fit equal-prior LDA on the two groups of 40. Use pooled within-law covariance with off-diagonal terms halved and diagonal floors equal to the squared scale floors. Positive/negative margins name the second/first law, with abstention for absolute margin <=1e-12.",
+  "cpu_seconds": 0.63,
+  "deadline_start": {
+    "bytes": 207,
+    "path": "results/sqwidth_1764_20261125/START.json",
+    "sha256": "32c3c629e4a4686f1a6bb4ef65b74660bc993db415ce7fe3a79765fff84bcab6"
+  },
+  "dependencies": [
+    {
+      "bytes": 18004,
+      "path": "scripts/sq1764_run.py",
+      "sha256": "8ff49be04f595bd0f68718888ee04926a566458715e67811c6cc1bab3ec8ba04"
+    },
+    {
+      "bytes": 6168,
+      "path": "scripts/sq1764_measure.py",
+      "sha256": "d30fe5ef618244e3a412349ede7e43c5f408107276089db2b72e1cc2fa4eb2ce"
+    },
+    {
+      "bytes": 4219,
+      "path": "scripts/ct1761_measure.py",
+      "sha256": "fb876a3b740f4f847f07b6bc6a6a40dde474b958d3aeef5f75df5dc1fead131f"
+    },
+    {
+      "bytes": 18393,
+      "path": "scripts/ct1761_run.py",
+      "sha256": "30be5c423dc6e542b8d08378baefbdeb623790843a7b69b9bfa7851e56a94dd6"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 1469,
+      "path": "scripts/eg1279_detect.cpp",
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 4638,
+      "path": "scripts/w83_1758_common.py",
+      "sha256": "3a9abaa0af53bb03c5cb821c6dcbf272991f9489b143b46cb16e5eada0fbc244"
+    },
+    {
+      "bytes": 6522,
+      "path": "scripts/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    },
+    {
+      "bytes": 9392,
+      "path": "scripts/cb1252_common.py",
+      "sha256": "d2d96c3de9769eb7f53d65fcfa081485fb7efd62284668eabb6730730dec005f"
+    },
+    {
+      "bytes": 3546,
+      "path": "scripts/tp1057_commute.py",
+      "sha256": "c38352c61fced477b2299859b43f9cefa076b837cee995044baed8286ef114cf"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 3566,
+      "path": "results/commtrim_1761_20261125/RULE.json",
+      "sha256": "7c160babf24b8871c801d65e56b798bab5e6e765f3ad75fe5bab1067ab5a4aa0"
+    },
+    {
+      "bytes": 16991,
+      "path": "results/commtrim_1761_20261125/STAGE3.json",
+      "sha256": "7df095563293f4d6bab42c2788e94feffff4011a328ee705416881bdd9be84dd"
+    },
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 3768,
+      "path": "results/commtrim_1761_20261125/SOURCES.json",
+      "sha256": "b85d49e0a0d7b5ed5560b36bd563d00d539d0a469d2ccbc1314100258a474543"
+    }
+  ],
+  "drawing": "Use the four reservation-checked 1761 editions. Alternate the two books per language, pairing all four laws on each source draw. New case-specific sources and keys, one draw per case. Source is the middle-half opening-tree prose projection and all 18 literal copies from 1761.",
+  "eye": {
+    "framed_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+    "key_fit": false,
+    "max_reads": 1,
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "prior": "All nine lengths, opening tree and 18 candidate copies are public. Step 1761 already reports 9/12 and retained window lengths, while this joint four-law comparison is unmeasured.",
+    "rank": "Only powered pairs. Midrank percentiles for raw features and signed pair margins in each relevant law and language, relative to its 40 calibration plants.",
+    "rule": "For each language the nearest law must have a two-sided tied plus-one tail >.10 and the opposing law must have a tied plus-one tail <=.10 in the direction favoring the nearest law. A pair separates only if the same law qualifies in both languages. These placements are descriptive under the frozen priors.",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "solver": false,
+    "source": "data/derived/messages.json"
+  },
+  "feature_order": [
+    "failed_square_share",
+    "fixed_arrow_share",
+    "nontrivial_cycle_arrow_share",
+    "open_path_join_share",
+    "mean_retained_glyphs",
+    "defined_squares_per_window_pair"
+  ],
+  "gate": "Each of the four law-language cells in a pair must have >=8 correct and <=2 wrong calls out of 10 held-out plants. No powered pair means no width verdict from trimmed squares and zero public glyph reads.",
+  "hard_awake_seconds": 9000,
+  "heldout_per_law_language": 10,
+  "key_laws": "Use 1761 L1249; 1758 exact support 4 or 8 on nonzero rows and identity on row 0; or independent uniform permutations for every row including 0. Every row is conditioned on preventing adjacent glyph repeats for all reader pairs. All use floor readers and one uniformly labelled reset per packet.",
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "laws": [
+    "L1249",
+    "W4",
+    "W8",
+    "free"
+  ],
+  "measurement": "Core751 maximal hits from the native detector checked against the independent equality scan. Crop 9 glyphs off each end. Use distinct forward glyph arrows per window. Count fully defined squares across unordered window pairs. Open path joins count internal vertices on open chains. Nontrivial cycles have at least two arrows. Aggregate arrow shares over all maps, and use zero for an empty denominator.",
+  "pairs": [
+    [
+      "L1249",
+      "W4"
+    ],
+    [
+      "L1249",
+      "W8"
+    ],
+    [
+      "L1249",
+      "free"
+    ],
+    [
+      "W4",
+      "W8"
+    ],
+    [
+      "W4",
+      "free"
+    ]
+  ],
+  "scale_floors": [
+    0.1,
+    0.01,
+    0.01,
+    0.03,
+    0.5,
+    0.05
+  ],
+  "seed": "First 64 bits of SHA256(SQWIDTH_1764/<fold>/<lang>/<zero-based index>/text) and SHA256(SQWIDTH_1764/<fold>/<lang>/<zero-based index>/<law>/key), big endian.",
+  "setup": {
+    "bytes": 4682,
+    "path": "results/sqwidth_1764_20261125/STAGE0.json",
+    "sha256": "f089d790cf7a6cebac2b04daf4e38b4aca0c6ae7a9f706c98023e043729f3165"
+  },
+  "solver_runs": 0,
+  "status": "FROZEN",
+  "trim": [
+    9,
+    9
+  ],
+  "trim_commit": "ae647dcb8830d93168f55682501b16536a1acb28",
+  "utc": "2026-11-25T07:29:14.710+00:00",
+  "workers": 1
+}
