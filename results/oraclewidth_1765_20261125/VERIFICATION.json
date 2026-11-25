@@ -1,0 +1,58 @@
+{
+  "archived_generation_command": "~/eyeloop/venv/bin/python -B scripts/sq1764_replay.py --regenerate",
+  "archived_inputs": [
+    {
+      "bytes": 568385,
+      "path": "generated/sqwidth_1764/calibration.json",
+      "sha256": "a134c58656bc325cf171cc186cbd861b8a311f62ce9d7bedcc1f3a633ec7cbeb"
+    },
+    {
+      "bytes": 140826,
+      "path": "generated/sqwidth_1764/holdout.json",
+      "sha256": "bfa385fe7c54a9f736b17bf64b748ee2d14a3c2daa5f6b24449b65b20315a308"
+    },
+    {
+      "bytes": 5027713,
+      "path": "generated/sqwidth_1764/fresh_packets.json",
+      "sha256": "8e85a6ed38faf158dca1d419c96942e513e9c06f05da5c317122ea30d14137e2"
+    }
+  ],
+  "awake_seconds": 388.503,
+  "calls_replayed": 200,
+  "cpu_seconds_by_command": {
+    "diagnosis": 0.82,
+    "gate_disposition": 0.39,
+    "stage0": 7.68,
+    "verification": 7.65
+  },
+  "experiment_cpu_seconds": 16.54,
+  "eye_source_reads": 0,
+  "owned_ignored_bytes": 477724,
+  "owned_ignored_deleted_bytes": 0,
+  "retained": [
+    {
+      "bytes": 477722,
+      "path": "generated/oraclewidth_1765/archived_alignment.json",
+      "sha256": "71d9916ed1e2be72c1e2e8aeb2abe62b58241cc9c6d6ca79df537455c4c201fc"
+    }
+  ],
+  "scripts": [
+    {
+      "bytes": 5245,
+      "path": "scripts/ow1765_measure.py",
+      "sha256": "61b413b074b00564e8ef12e7fe40af00cc21d8356d96ee92a07fce4b7e52ff2f"
+    },
+    {
+      "bytes": 9133,
+      "path": "scripts/ow1765_run.py",
+      "sha256": "16cc7f2ac50acff730f403dd79705c9f512280663ae34c80a3104c21772d6387"
+    }
+  ],
+  "solver_runs": 0,
+  "status": "REPRODUCED_STAGE0_FAILURE",
+  "synthetic_packets_replayed": 80,
+  "unmatched_detections": 31,
+  "utc": "2026-11-25T07:44:33.503+00:00",
+  "verification_command": "~/eyeloop/venv/bin/python -B scripts/ow1765_run.py verify",
+  "verification_requires": "Lane 3 pinned step 1764 data and native detector, and step 1761 local pinned source editions."
+}
