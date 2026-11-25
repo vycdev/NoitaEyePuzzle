@@ -1,0 +1,895 @@
+{
+  "archived_calls": 200,
+  "archived_maps": 1440,
+  "archived_pair_fits": 10,
+  "archived_replay_stdout": "Stage 0 reproduced: FAIL, 200 calls, 80 packets, 31 unmatched detections.",
+  "archived_verifier_exit": 0,
+  "awake_seconds": 319.56,
+  "class_counts": {
+    "contaminated": 8,
+    "inside": 1003,
+    "partial": 87,
+    "unlisted": 29
+  },
+  "contaminated": [
+    {
+      "tag": "holdout/en/2/L1249",
+      "unequal_offsets": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "window": [
+        1,
+        54,
+        2,
+        64,
+        7
+      ]
+    },
+    {
+      "tag": "holdout/en/4/W8",
+      "unequal_offsets": [
+        19
+      ],
+      "window": [
+        4,
+        71,
+        8,
+        81,
+        20
+      ]
+    },
+    {
+      "tag": "holdout/en/4/W8",
+      "unequal_offsets": [
+        14,
+        15
+      ],
+      "window": [
+        4,
+        76,
+        8,
+        86,
+        16
+      ]
+    },
+    {
+      "tag": "holdout/fi/6/L1249",
+      "unequal_offsets": [
+        9,
+        10
+      ],
+      "window": [
+        6,
+        90,
+        8,
+        91,
+        11
+      ]
+    },
+    {
+      "tag": "holdout/fi/6/W4",
+      "unequal_offsets": [
+        12
+      ],
+      "window": [
+        4,
+        78,
+        7,
+        90,
+        13
+      ]
+    },
+    {
+      "tag": "holdout/fi/6/W8",
+      "unequal_offsets": [
+        11,
+        12
+      ],
+      "window": [
+        0,
+        66,
+        1,
+        68,
+        13
+      ]
+    },
+    {
+      "tag": "holdout/fi/6/W8",
+      "unequal_offsets": [
+        5,
+        6
+      ],
+      "window": [
+        0,
+        72,
+        1,
+        44,
+        7
+      ]
+    },
+    {
+      "tag": "holdout/fi/7/W4",
+      "unequal_offsets": [
+        0
+      ],
+      "window": [
+        0,
+        50,
+        2,
+        62,
+        8
+      ]
+    }
+  ],
+  "contaminated_with_partial_overlap": 6,
+  "contaminated_without_overlap": [
+    {
+      "tag": "holdout/fi/6/W8",
+      "unequal_offsets": [
+        11,
+        12
+      ],
+      "window": [
+        0,
+        66,
+        1,
+        68,
+        13
+      ]
+    },
+    {
+      "tag": "holdout/fi/6/W8",
+      "unequal_offsets": [
+        5,
+        6
+      ],
+      "window": [
+        0,
+        72,
+        1,
+        44,
+        7
+      ]
+    }
+  ],
+  "cpu_seconds": 9.83,
+  "eye_source_reads": 0,
+  "geometric_counts": {
+    "overlap": 93,
+    "subset": 1003,
+    "unmatched": 31
+  },
+  "overlap_is_descriptive": true,
+  "packets": 80,
+  "per_packet": [
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 11,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/0/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 15,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/0/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/0/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 16,
+        "partial": 2,
+        "unlisted": 14
+      },
+      "tag": "holdout/en/0/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 10,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/1/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 9,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/1/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 11,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/1/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 20,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/1/free"
+    },
+    {
+      "classes": {
+        "contaminated": 1,
+        "inside": 18,
+        "partial": 2,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/2/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 8,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/2/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 16,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/2/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 13,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/2/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 18,
+        "partial": 1,
+        "unlisted": 1
+      },
+      "tag": "holdout/en/3/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 9,
+        "partial": 1,
+        "unlisted": 1
+      },
+      "tag": "holdout/en/3/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/3/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 7,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/3/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 13,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/4/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 11,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/4/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 2,
+        "inside": 15,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/4/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 14,
+        "partial": 3,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/4/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 16,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/5/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 15,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/5/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/5/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 9,
+        "partial": 1,
+        "unlisted": 1
+      },
+      "tag": "holdout/en/5/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 15,
+        "partial": 2,
+        "unlisted": 1
+      },
+      "tag": "holdout/en/6/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 13,
+        "partial": 2,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/6/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 2,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/6/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 6,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/6/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 13,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/7/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 13,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/7/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 10,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/7/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 13,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/7/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 14,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/8/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 7,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/8/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 3
+      },
+      "tag": "holdout/en/8/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/8/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 8,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/9/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/9/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 13,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/en/9/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 15,
+        "partial": 1,
+        "unlisted": 1
+      },
+      "tag": "holdout/en/9/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 8,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/0/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/0/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 8,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/0/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 10,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/0/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 9,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/1/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 16,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/1/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 9,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/1/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 13,
+        "partial": 1,
+        "unlisted": 1
+      },
+      "tag": "holdout/fi/1/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 14,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/2/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 17,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/2/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/2/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 14,
+        "partial": 2,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/2/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 14,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/3/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 19,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/3/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 15,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/3/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 15,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/3/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 16,
+        "partial": 1,
+        "unlisted": 1
+      },
+      "tag": "holdout/fi/4/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 15,
+        "partial": 1,
+        "unlisted": 2
+      },
+      "tag": "holdout/fi/4/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 17,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/4/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/4/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 15,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/5/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 13,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/5/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 21,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/5/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 14,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/5/free"
+    },
+    {
+      "classes": {
+        "contaminated": 1,
+        "inside": 18,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/6/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 1,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 1
+      },
+      "tag": "holdout/fi/6/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 2,
+        "inside": 19,
+        "partial": 1,
+        "unlisted": 2
+      },
+      "tag": "holdout/fi/6/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 9,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/6/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 4,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/7/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 1,
+        "inside": 11,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/7/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 8,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/7/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 14,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/7/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 10,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/8/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 9,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/8/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 14,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/8/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/8/free"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 10,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/9/L1249"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 11,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/9/W4"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 14,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/9/W8"
+    },
+    {
+      "classes": {
+        "contaminated": 0,
+        "inside": 12,
+        "partial": 1,
+        "unlisted": 0
+      },
+      "tag": "holdout/fi/9/free"
+    }
+  ],
+  "solver_runs": 0,
+  "status": "PASS",
+  "unmatched_packets": 12,
+  "utc": "2026-11-25T07:54:13.561+00:00",
+  "verify_command": "python -B scripts/ow1765_run.py verify"
+}

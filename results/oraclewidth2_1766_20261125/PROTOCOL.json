@@ -1,0 +1,418 @@
+{
+  "arms": {
+    "A": "All 18 verified full-length oracle copy windows.",
+    "B": "The identical oracle windows with 9 glyphs trimmed per end.",
+    "C": "All unchanged 1764 Core751 detector windows with the unchanged 9/9 trim."
+  },
+  "audit": "For every C packet record the four descriptive classes. Contamination takes precedence. Then single-window containment, aligned partial overlap, and unlisted literal copy. No filtering or reweighting.",
+  "awake_seconds": 335.461,
+  "books": {
+    "en0": {
+      "author": "Douglas Morey Ford",
+      "body_sha256": "2e58ab3030c8b54afcb1ad1309cb03226446e3500dbac21fbdc5e3fe3b190aa2",
+      "edition": "https://www.gutenberg.org/ebooks/75548",
+      "id": 75548,
+      "language": "en",
+      "normalized_chars": 361528,
+      "normalized_sha256": "f36b08d2d038f3db51ffec8a7aeb77112fe8d028599db338b82b7eb5035a750f",
+      "raw": {
+        "bytes": 393691,
+        "path": "generated/commtrim_1761/sources/pg75548.txt",
+        "sha256": "35167d3939814220e51a732bbb5ed15ed51e32e69c0e5c93dc1a754e02903f98"
+      },
+      "title": "A time of terror",
+      "url": "https://mirrors.xmission.com/gutenberg/7/5/5/4/75548/75548-0.txt"
+    },
+    "en1": {
+      "author": "Mary Johnston",
+      "body_sha256": "bc9d88b4490ab9066b7362470b46aa9cd39c06a35aa2d5eec481a9db11446d69",
+      "edition": "https://www.gutenberg.org/ebooks/79439",
+      "id": 79439,
+      "language": "en",
+      "normalized_chars": 389592,
+      "normalized_sha256": "0f470e89b37dacad2547dc7627844705057a8e5cbdd01c4f61903d0b64168195",
+      "raw": {
+        "bytes": 415806,
+        "path": "generated/commtrim_1761/sources/pg79439.txt",
+        "sha256": "96b6935f5fa703ea854706eba127c5950bbaee5e3fd0b7fd3e812e9096e95fcb"
+      },
+      "title": "The slave ship",
+      "url": "https://mirrors.xmission.com/gutenberg/7/9/4/3/79439/79439-0.txt"
+    },
+    "fi0": {
+      "author": "Joel Lehtonen",
+      "body_sha256": "82379e210b4bc6207fa9c79364a05e16c5fc3b96d2f1a90a19c6ddd1aa8f1abf",
+      "edition": "https://www.gutenberg.org/ebooks/79289",
+      "id": 79289,
+      "language": "fi",
+      "normalized_chars": 335006,
+      "normalized_sha256": "259df750e9389bf7d943191e4cbec83af620bfb99fd683483151b3ffbe69d1d3",
+      "raw": {
+        "bytes": 369416,
+        "path": "generated/commtrim_1761/sources/pg79289.txt",
+        "sha256": "7d56a1859cf503b93651c73d62d3680a7c7920b3b4dcbd81bfb08e3218461b0a"
+      },
+      "title": "Sirkus ja pyhimys",
+      "url": "https://mirrors.xmission.com/gutenberg/7/9/2/8/79289/79289-0.txt"
+    },
+    "fi1": {
+      "author": "V\u00e4in\u00f6 Kolkkala",
+      "body_sha256": "9f8edd962d626b1adacacaa39e9b7c001383e8a71989ccdb7fc20ee49dce644a",
+      "edition": "https://www.gutenberg.org/ebooks/79729",
+      "id": 79729,
+      "language": "fi",
+      "normalized_chars": 157861,
+      "normalized_sha256": "e02ac797c5336abd596e75f1a1f6c702b1dd23ee634a9ffdf6e3997403fdc154",
+      "raw": {
+        "bytes": 175765,
+        "path": "generated/commtrim_1761/sources/pg79729.txt",
+        "sha256": "77250fe18c03d1ce51894b83ec3bb4f81c9f9d1326e7ba41df6b947834464d30"
+      },
+      "title": "Naurun loppu",
+      "url": "https://mirrors.xmission.com/gutenberg/7/9/7/2/79729/79729-0.txt"
+    }
+  },
+  "boundary": {
+    "errors": [
+      1,
+      2,
+      4,
+      6
+    ],
+    "modes": [
+      "extend",
+      "cut",
+      "mix"
+    ],
+    "rule": "Reuse each passing clean A classifier and the identical holdouts. Extend both ends by the error, cut both ends, or randomly choose a direction independently per endpoint per window, holding signs across magnitudes. Clamp to body limits and count clipped endpoints. Extensions use aligned flank positions outside the nominated window. If any window is not a partial bijection, abstain for that packet. Report largest passing magnitude for each mode and across all three, with non-monotone results retained."
+  },
+  "branch": {
+    "A160_pass_only": "Stage 3 and no Eye access.",
+    "C160_pass": "Stage 4 for all passing C/160 pair-menu settings. Run Stage 3 too if A/160 passes and time permits.",
+    "neither_passes": "Close the tested width route after Stage 2. Stage 3 and Stage 4 stay gated."
+  },
+  "calibration_sizes": [
+    40,
+    160
+  ],
+  "cpu_seconds": 0.76,
+  "deadline_start": {
+    "bytes": 196,
+    "path": "results/oraclewidth2_1766_20261125/START.json",
+    "sha256": "2adeed412622283173bc0e5f0534f05a11984eb46f261d1c699d1ed7f1051950"
+  },
+  "dependencies": [
+    {
+      "bytes": 18004,
+      "path": "scripts/sq1764_run.py",
+      "sha256": "8ff49be04f595bd0f68718888ee04926a566458715e67811c6cc1bab3ec8ba04"
+    },
+    {
+      "bytes": 6168,
+      "path": "scripts/sq1764_measure.py",
+      "sha256": "d30fe5ef618244e3a412349ede7e43c5f408107276089db2b72e1cc2fa4eb2ce"
+    },
+    {
+      "bytes": 4219,
+      "path": "scripts/ct1761_measure.py",
+      "sha256": "fb876a3b740f4f847f07b6bc6a6a40dde474b958d3aeef5f75df5dc1fead131f"
+    },
+    {
+      "bytes": 18393,
+      "path": "scripts/ct1761_run.py",
+      "sha256": "30be5c423dc6e542b8d08378baefbdeb623790843a7b69b9bfa7851e56a94dd6"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 1469,
+      "path": "scripts/eg1279_detect.cpp",
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 4638,
+      "path": "scripts/w83_1758_common.py",
+      "sha256": "3a9abaa0af53bb03c5cb821c6dcbf272991f9489b143b46cb16e5eada0fbc244"
+    },
+    {
+      "bytes": 6522,
+      "path": "scripts/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    },
+    {
+      "bytes": 9392,
+      "path": "scripts/cb1252_common.py",
+      "sha256": "d2d96c3de9769eb7f53d65fcfa081485fb7efd62284668eabb6730730dec005f"
+    },
+    {
+      "bytes": 3546,
+      "path": "scripts/tp1057_commute.py",
+      "sha256": "c38352c61fced477b2299859b43f9cefa076b837cee995044baed8286ef114cf"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 3566,
+      "path": "results/commtrim_1761_20261125/RULE.json",
+      "sha256": "7c160babf24b8871c801d65e56b798bab5e6e765f3ad75fe5bab1067ab5a4aa0"
+    },
+    {
+      "bytes": 16991,
+      "path": "results/commtrim_1761_20261125/STAGE3.json",
+      "sha256": "7df095563293f4d6bab42c2788e94feffff4011a328ee705416881bdd9be84dd"
+    },
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 3768,
+      "path": "results/commtrim_1761_20261125/SOURCES.json",
+      "sha256": "b85d49e0a0d7b5ed5560b36bd563d00d539d0a469d2ccbc1314100258a474543"
+    },
+    {
+      "bytes": 9133,
+      "path": "scripts/ow1765_run.py",
+      "sha256": "16cc7f2ac50acff730f403dd79705c9f512280663ae34c80a3104c21772d6387"
+    },
+    {
+      "bytes": 5245,
+      "path": "scripts/ow1765_measure.py",
+      "sha256": "61b413b074b00564e8ef12e7fe40af00cc21d8356d96ee92a07fce4b7e52ff2f"
+    },
+    {
+      "bytes": 4768,
+      "path": "scripts/sq1764_replay.py",
+      "sha256": "a57d6594631a2d783decbb79d5c892082e43bd26c338e9032ec0119b5cdc1b58"
+    },
+    {
+      "bytes": 4532,
+      "path": "scripts/cz1760_rule.py",
+      "sha256": "fb02df5d9db62099fa59d9fc6545de5f133dad4a4bbe5f73df38dabf461379b5"
+    },
+    {
+      "bytes": 3145,
+      "path": "scripts/cz1760_runtime.py",
+      "sha256": "75e209f18a7ecf1b92c59fdfd1240953238af244371b764042a8f68b53575ac2"
+    },
+    {
+      "bytes": 5753,
+      "path": "scripts/zr1750_data.py",
+      "sha256": "151603566e3cffc39425a0d42a59ccbb724eb0ea88ba830e1f7dbe047b6afb64"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 28953,
+      "path": "scripts/ow1766_run.py",
+      "sha256": "b5ae4dd74be380baae8997b7df83e74c346589589ef24fa9c3631cd0267f2169"
+    },
+    {
+      "bytes": 5622,
+      "path": "scripts/ow1766_measure.py",
+      "sha256": "e63d8eb9ff605a192b8aa303717162116ea58fdc9201a0ac95da38cf7e504b36"
+    },
+    {
+      "bytes": 856,
+      "path": "results/oraclewidth_1765_20261125/STAGE0.json",
+      "sha256": "fa6c25783ff4561adae813a9f599308bd54713946139eab12c66ac2a5c05f558"
+    },
+    {
+      "bytes": 6140,
+      "path": "results/oraclewidth_1765_20261125/STAGE0_DIAGNOSTIC.json",
+      "sha256": "9c3ccd786e91aefc3bfdd191283e0087786a0daf23e6b0c576221932ec9a4aaa"
+    },
+    {
+      "bytes": 8084,
+      "path": "results/sqwidth_1764_20261125/PROTOCOL.json",
+      "sha256": "dcfeed8e2eaf24d382c90c69c5c08b3c3886213a2f9eb2e8abb953f89d3ca842"
+    },
+    {
+      "bytes": 29041,
+      "path": "results/sqwidth_1764_20261125/STAGE2.json",
+      "sha256": "76091b0ceb9f8d541898061dbc26c7136445bb07654406a6abd69bf1fe63450f"
+    }
+  ],
+  "drawing": "Same 1764 opening-tree middle-half prose projection, four 1761 pinned public editions, 18 literal copies, 83 cards and floor readers. Alternate editions by ordinal and share each source within the same ordinal across laws. Exact 1764 draw laws and legality checks. Draw 160 plus 20 fresh per law/language. The 40 calibration subset is ordinals 0 to 39 of the same 160, sharing holdouts across all arms, sizes, and menus.",
+  "eye": {
+    "coordinates": "1761 STAGE3.json trimmed positions, reused by 1764.",
+    "framed_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+    "max_reads": 1,
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "prior": "The Eye lengths, opening tree and 18 copy positions are public. Step 1761 reports retained lengths and 9/12 failed/defined squares. The joint signed margins and ranks under this new fit are unmeasured.",
+    "rank": "Use 1764 tied midranks and plus-one tails with 160 calibration plants. A pair separates only if both languages name the same nearest law, its two-sided tail is >.10, and the opposing one-sided tail is <=.10 in that direction. Report all calls, margin ranks and raw feature percentiles even if this check fails.",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "source": "data/derived/messages.json"
+  },
+  "eye_key_fit": false,
+  "gate": "For each arm, size, menu and pair at least 16 correct and at most 4 wrong out of 20 in each of the four law-language cells. No aggregation across cells to pass.",
+  "hard_awake_seconds": 9000,
+  "holdouts_per_law_language": 20,
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "laws": [
+    "L1249",
+    "W4",
+    "W8",
+    "free"
+  ],
+  "menus": {
+    "extended": [
+      "failed_square_share",
+      "fixed_arrow_share",
+      "nontrivial_cycle_arrow_share",
+      "open_path_join_share",
+      "mean_retained_glyphs",
+      "defined_squares_per_window_pair",
+      "cycle_2_arrow_share",
+      "cycle_3_arrow_share",
+      "cycle_4plus_arrow_share",
+      "path_1_arrow_share",
+      "path_2_3_arrow_share",
+      "path_4plus_arrow_share"
+    ],
+    "six": [
+      "failed_square_share",
+      "fixed_arrow_share",
+      "nontrivial_cycle_arrow_share",
+      "open_path_join_share",
+      "mean_retained_glyphs",
+      "defined_squares_per_window_pair"
+    ]
+  },
+  "pairs": [
+    [
+      "L1249",
+      "W4"
+    ],
+    [
+      "L1249",
+      "W8"
+    ],
+    [
+      "L1249",
+      "free"
+    ],
+    [
+      "W4",
+      "W8"
+    ],
+    [
+      "W4",
+      "free"
+    ]
+  ],
+  "runtime": {
+    "clang": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "numpy": "2.5.4",
+    "python": "3.12.15"
+  },
+  "scale_floors": {
+    "extended": [
+      0.1,
+      0.01,
+      0.01,
+      0.03,
+      0.5,
+      0.05,
+      0.01,
+      0.01,
+      0.01,
+      0.01,
+      0.01,
+      0.01
+    ],
+    "six": [
+      0.1,
+      0.01,
+      0.01,
+      0.03,
+      0.5,
+      0.05
+    ]
+  },
+  "scoring": "1764 per-language pairwise equal-prior LDA with pooled within-law covariance, 0.5 off-diagonals and per-feature squared diagonal floors. Same signed call with absolute margin <=1e-12 abstaining. The six added features are shares of distinct arrows in closed cycles of lengths 2, 3, 4+ and open paths of lengths 1, 2\u20133, 4+. Zero when there are no arrows.",
+  "seed": "Big-endian first 64 bits of SHA256(ORACLEWIDTH2_1766/<fold>/<language>/<zero-based index>/text) and the same prefix followed by <fold>/<language>/<index>/<law>/key. Boundary mix seed suffix is boundary/<holdout tag>/<window index>.",
+  "setup": {
+    "bytes": 15981,
+    "path": "results/oraclewidth2_1766_20261125/STAGE0.json",
+    "sha256": "dce998938de25291e09df8d497a2c5ede361e19f2370851e7d4cb9687a2c480d"
+  },
+  "solver_runs": 0,
+  "status": "FROZEN",
+  "subgroup": "Within C split holdout calls into packets with any unlisted or contaminated window and packets with neither. Record by size, menu and pair with pooled calls as a descriptive summary.",
+  "trim": [
+    9,
+    9
+  ],
+  "trim_commit": "ae647dcb8830d93168f55682501b16536a1acb28",
+  "utc": "2026-11-25T07:54:29.462+00:00",
+  "workers": 1
+}
