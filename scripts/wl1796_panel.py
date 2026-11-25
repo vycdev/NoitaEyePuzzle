@@ -91,6 +91,7 @@ def freeze(panel, runner):
     if panel == "opened":
         paths += new_scripts + [OUT / f"{name}.json" for name in
                                 ("START", "STAGE0_START", "BUILD", "REPLAY720", "STAGE0", "STAGE1_START")]
+        paths += [OUT / "OPENED_SOURCE_CORRECTION.json", OUT / "superseded"]
     return publish(f"Freeze the {panel} 600-letter W4 floor protocol", paths)
 
 
