@@ -1,0 +1,84 @@
+{
+  "allotted_cpu_seconds": 115,
+  "attempts": [
+    {
+      "arm": "incumbents_physical",
+      "cpu_seconds": 0.009569000000000827,
+      "reason": "inconsistent fixed segment",
+      "status": "UNSAT"
+    },
+    {
+      "arm": "one_menu_row_physical",
+      "cpu_seconds": 0.02739799999999981,
+      "letter": 15,
+      "menu_rank": 124,
+      "nodes": 85,
+      "proposed_forks": 1,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "saved-menus",
+      "calls": 108,
+      "cnf": {
+        "clauses": 4080465,
+        "literals": 11621943,
+        "variables": 482369
+      },
+      "models": 1,
+      "replay_failures": 3,
+      "sat": {
+        "conflicts": 26844,
+        "decisions": 233527,
+        "propagations": 91819426,
+        "restarts": 1970
+      },
+      "topology": {
+        "adjacent_clauses": 216,
+        "compact_direct_links": 612,
+        "compact_swap_links": 4,
+        "emissions": 658,
+        "mux_routes": 4,
+        "prefix_decks": 612,
+        "prefix_links": 611,
+        "prefix_states": 645,
+        "suffix_links": 5
+      }
+    }
+  ],
+  "awake_seconds": 1839.8,
+  "cpu_seconds": 113.824636,
+  "output": {
+    "bytes": 1187,
+    "path": "generated/portsym_1792/workers/portfolio-S2-development-1773-en0-shuffle.json",
+    "sha256": "6e0a043b78d842a9aeef69fa9999b4f89614389dfbebd1c22de02eecdcea3017"
+  },
+  "remaining_awake_seconds": 10760.2,
+  "selected": [
+    9,
+    16
+  ],
+  "status": "TIME_CAP",
+  "timing": {
+    "awake_seconds": 117.430597,
+    "cap_cpu_seconds": 113.5,
+    "cpu_seconds": 113.824636,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 142131200000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=113.500000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/portsym_1792/workers/portfolio-S2-development-1773-en0-shuffle.1795632945371677000.log",
+      "sha256": "98f2fcee235576a80f28530a2593fb928a2fca0768f4c882831d1970242686e6"
+    },
+    "peak_rss_bytes": 2156724224,
+    "peak_sampled_footprint_bytes": 1329235888,
+    "reaped": true,
+    "returncode": -27,
+    "status": "CPU_CAP"
+  },
+  "utc": "2026-11-25T18:57:42.804+00:00"
+}

@@ -1,0 +1,56 @@
+{
+  "allocations": {
+    "evidence": 370,
+    "sound-S1": 115,
+    "sound-S2": 115
+  },
+  "awake_seconds": 385.378,
+  "cases": [
+    "1753-en1",
+    "1753-fi1",
+    "1773-en0",
+    "1773-en1",
+    "1753-en1-shuffle",
+    "1773-en0-shuffle"
+  ],
+  "code": [
+    {
+      "bytes": 778,
+      "path": "scripts/ps1792_worker.py",
+      "sha256": "b68e09aa443af945976fdd80d6b274e7bd39d53750b4371a0d4206bec989aaab"
+    },
+    {
+      "bytes": 12919,
+      "path": "scripts/ps1792_evidence.py",
+      "sha256": "59015fba681e94e29203f6108fba87486a77e0aa1b16a458940a04d96b719f00"
+    }
+  ],
+  "controls": "zipped matches from step 1786, with their archived sound menus",
+  "cpu_seconds": 600,
+  "evidence": {
+    "mode": "anchored",
+    "physical": "best-single"
+  },
+  "kernel_margin_seconds": 1.5,
+  "order": [
+    "sound-S1",
+    "sound-S2",
+    "evidence"
+  ],
+  "physical": "Free the two selector rows. Use the best improved top row as a single companion change, then give the unchanged full re-ordered menus to SAT. At most 89% of the last leg goes to the physical search, with 24 CPU s reserved.",
+  "ranking": "Keep each menu multiset and rank by root arc support, conditional supplied-prefix arc support, count of consistent supplied transitions, then count of feasible hidden emissions in exact conditional replay. Keep original order on ties. Fix other rows to the current companion proposal and use a deterministic root-supported reset for scoring only.",
+  "remaining_awake_seconds": 12214.622,
+  "rule": {
+    "cap": "A time cap earns zero plant credit and is unresolved evidence about the model.",
+    "certify_every_residual": true,
+    "choice": "First independently certified legal key per case.",
+    "development_plants": 3,
+    "development_shuffles": 2,
+    "exact_reencryptions": 9,
+    "min_correct": 1007,
+    "null_key_is_failure": true,
+    "total_letters": 1027
+  },
+  "status": "RECORDED_BEFORE_DEVELOPMENT",
+  "utc": "2026-11-25T18:33:28.378+00:00"
+}

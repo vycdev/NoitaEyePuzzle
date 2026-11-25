@@ -1,0 +1,85 @@
+{
+  "allotted_cpu_seconds": 115,
+  "attempts": [
+    {
+      "arm": "incumbents_physical",
+      "cpu_seconds": 0.009890000000000398,
+      "reason": "inconsistent fixed segment",
+      "status": "UNSAT"
+    },
+    {
+      "arm": "one_menu_row_physical",
+      "cpu_seconds": 0.02754700000000021,
+      "letter": 15,
+      "menu_rank": 124,
+      "nodes": 85,
+      "proposed_forks": 1,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "saved-menus",
+      "calls": 145,
+      "cnf": {
+        "clauses": 4009567,
+        "literals": 11473861,
+        "variables": 461980
+      },
+      "cpu_seconds": 102.153027,
+      "models": 1,
+      "replay_failures": 3,
+      "sat": {
+        "conflicts": 35635,
+        "decisions": 305056,
+        "propagations": 112380189,
+        "restarts": 2223
+      },
+      "status": "UNSAT",
+      "topology": {
+        "adjacent_clauses": 108,
+        "compact_direct_links": 612,
+        "compact_swap_links": 4,
+        "emissions": 658,
+        "mux_routes": 4,
+        "prefix_decks": 612,
+        "prefix_links": 611,
+        "prefix_states": 645,
+        "suffix_links": 5
+      }
+    }
+  ],
+  "awake_seconds": 1722.363,
+  "cpu_seconds": 111.697716,
+  "output": {
+    "bytes": 1245,
+    "path": "generated/portsym_1792/workers/portfolio-S1-development-1773-en0-shuffle.json",
+    "sha256": "3f903aa3906de47bf4309f56bd5947558c05c8bb23f596eb363effbec43f6137"
+  },
+  "remaining_awake_seconds": 10877.637,
+  "selected": [
+    9
+  ],
+  "status": "RESTRICTED_UNSAT",
+  "timing": {
+    "awake_seconds": 114.801995,
+    "cap_cpu_seconds": 113.5,
+    "cpu_seconds": 111.697716,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 142131200000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=113.500000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/portsym_1792/workers/portfolio-S1-development-1773-en0-shuffle.1795632830564091000.log",
+      "sha256": "98f2fcee235576a80f28530a2593fb928a2fca0768f4c882831d1970242686e6"
+    },
+    "peak_rss_bytes": 2105688064,
+    "peak_sampled_footprint_bytes": 1265731432,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T18:55:45.368+00:00"
+}

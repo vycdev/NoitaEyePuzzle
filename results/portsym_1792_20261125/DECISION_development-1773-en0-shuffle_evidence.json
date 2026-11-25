@@ -1,0 +1,88 @@
+{
+  "allotted_cpu_seconds": 370,
+  "attempts": [
+    {
+      "arm": "rerank",
+      "cpu_seconds": 9.8907
+    },
+    {
+      "arm": "evidence_physical",
+      "changed": 15,
+      "cpu_seconds": 0.03358399999999939,
+      "nodes": 85,
+      "original_rank": 124,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "all_reordered_menus",
+      "calls": 151,
+      "cnf": {
+        "clauses": 4080465,
+        "literals": 11621943,
+        "variables": 482369
+      },
+      "cpu_seconds": 104.35248899999999,
+      "models": 1,
+      "replay_failures": 3,
+      "sat": {
+        "conflicts": 37268,
+        "decisions": 313937,
+        "propagations": 118992425,
+        "restarts": 2639
+      },
+      "status": "UNSAT",
+      "topology": {
+        "adjacent_clauses": 216,
+        "compact_direct_links": 612,
+        "compact_swap_links": 4,
+        "emissions": 658,
+        "mux_routes": 4,
+        "prefix_decks": 612,
+        "prefix_links": 611,
+        "prefix_states": 645,
+        "suffix_links": 5
+      }
+    }
+  ],
+  "awake_seconds": 1959.775,
+  "cpu_seconds": 116.620773,
+  "output": {
+    "bytes": 1145,
+    "path": "generated/portsym_1792/workers/development-1773-en0-shuffle-C.decision.json",
+    "sha256": "31a25f50fb1df76c081c84238a36e0df3087bf6700a08e0e9ecce2e4426b61f6"
+  },
+  "rankings": {
+    "bytes": 266337,
+    "path": "generated/portsym_1792/workers/development-1773-en0-shuffle-C.ranks.json",
+    "sha256": "98dc0a954bd9c9edb171faebe235dd542f5b7dc1c33c38e526158314fb632be2"
+  },
+  "remaining_awake_seconds": 10640.225,
+  "selected": [
+    9,
+    16
+  ],
+  "status": "RESTRICTED_UNSAT",
+  "timing": {
+    "awake_seconds": 119.96981,
+    "cap_cpu_seconds": 368.5,
+    "cpu_seconds": 116.620773,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 142131200000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=368.500000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/portsym_1792/workers/development-1773-en0-shuffle-C.1795633062807634000.log",
+      "sha256": "e2e2f622f8b0822d3fbd6f45a3c21362bd19b3e5e1a157fdb0376de88c0e6051"
+    },
+    "peak_rss_bytes": 2232270848,
+    "peak_sampled_footprint_bytes": 1292273488,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T18:59:42.785+00:00"
+}

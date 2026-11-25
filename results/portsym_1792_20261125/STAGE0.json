@@ -1,0 +1,356 @@
+{
+  "archived_decisions": {
+    "1753-en1": {
+      "attempts": [
+        {
+          "arm": "incumbents_physical",
+          "cpu_seconds": 2.908124000000001,
+          "nodes": 7167461,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 5329256,
+          "status": "LEGAL_KEY"
+        }
+      ],
+      "byte_identical": true,
+      "cpu_seconds": 11.807622,
+      "normalized_sha256": "60c6dd6b9c021f50bee995ce6d5c6d904138150ef67e21b5dcf2d98427e66430",
+      "output": {
+        "bytes": 40488,
+        "path": "generated/portsym_1792/workers/replay-S2-1753-en1.json",
+        "sha256": "097e19e11a0f43d31b558ba50d59331ac88d15295f5db90923d5927f044ac787"
+      },
+      "selected": [
+        16,
+        9
+      ],
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 12.246091,
+        "cap_cpu_seconds": 600,
+        "cpu_seconds": 11.807622,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 142131200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/portsym_1792/workers/replay-S2-1753-en1.1795631456224665000.log",
+          "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+        },
+        "peak_rss_bytes": 167149568,
+        "peak_sampled_footprint_bytes": 126681712,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    },
+    "1773-en0": {
+      "attempts": [
+        {
+          "arm": "incumbents_physical",
+          "cpu_seconds": 0.010046000000000888,
+          "reason": "inconsistent fixed segment",
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 3.2654809999999994,
+          "letter": 15,
+          "menu_rank": 124,
+          "nodes": 6507636,
+          "proposed_forks": 1,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 4880478,
+          "status": "LEGAL_KEY"
+        }
+      ],
+      "byte_identical": true,
+      "cpu_seconds": 12.5758,
+      "normalized_sha256": "761b855ba1f6c6017b9b62ef455bca6749821f363718bc3a37d1c47016ab44c9",
+      "output": {
+        "bytes": 40736,
+        "path": "generated/portsym_1792/workers/replay-S1-1773-en0.json",
+        "sha256": "c733d95120025daf706253e6de0ec83031e0cdfdb03ff83d75ecf61543a01b9a"
+      },
+      "selected": [
+        9
+      ],
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 13.187052,
+        "cap_cpu_seconds": 600,
+        "cpu_seconds": 12.5758,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 142131200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/portsym_1792/workers/replay-S1-1773-en0.1795631443021148000.log",
+          "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+        },
+        "peak_rss_bytes": 167067648,
+        "peak_sampled_footprint_bytes": 126599792,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "assets": {
+    "deadline.dylib": {
+      "bytes": 34240,
+      "path": "generated/portsym_1792/assets/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    "kernels.dylib": {
+      "bytes": 52400,
+      "path": "generated/portsym_1792/assets/kernels.dylib",
+      "sha256": "4f608462ae9bee1e722ee8166b77cb1544f3b267ca8f18b74d1407c6f9b381cc"
+    },
+    "physical-walk.dylib": {
+      "bytes": 34432,
+      "path": "generated/portsym_1792/assets/physical-walk.dylib",
+      "sha256": "8a6fb2d10d8d81bf578b698c4d72fddfb855709cd207deb452bf9f9df51c9fed"
+    },
+    "proposal-footprint": {
+      "bytes": 34016,
+      "path": "generated/portsym_1792/assets/proposal-footprint",
+      "sha256": "3d7c58a25f3c038d4796a344ba4d2e1004cc6d093f5494a1a47686ca58a55408"
+    },
+    "rank.dylib": {
+      "bytes": 35672,
+      "path": "generated/portsym_1792/assets/rank.dylib",
+      "sha256": "40e5c7ca4e299fdb9440c93977c9f5cc80d07671a1cb40e36173479f026da363"
+    },
+    "sh1723_footprint": {
+      "bytes": 34288,
+      "path": "generated/portsym_1792/assets/sh1723_footprint",
+      "sha256": "0b19d4adba61e67baf89cf23f57bad08850d88d58ff20c25b6ecde0db3f49f9f"
+    },
+    "sh1723_footprint.dylib": {
+      "bytes": 33480,
+      "path": "generated/portsym_1792/assets/sh1723_footprint.dylib",
+      "sha256": "24d8aeb1b099fdcfe607455e0e063cdfc6f98dc65de9423723e7c3a7aa416d0b"
+    },
+    "sound-rank.dylib": {
+      "bytes": 35312,
+      "path": "generated/portsym_1792/assets/sound-rank.dylib",
+      "sha256": "2255d082a7d1268213d26f88e9634fd26b66093684ad1e298da492ddaeedc90b"
+    },
+    "sound-root.dylib": {
+      "bytes": 411568,
+      "path": "generated/portsym_1792/assets/sound-root.dylib",
+      "sha256": "d24c71fd3f03e2509ad73f0df4987b48a55cd2ac4e918a3673bb3ed4d61d1275"
+    },
+    "sp1710_root.dylib": {
+      "bytes": 411568,
+      "path": "generated/portsym_1792/assets/sp1710_root.dylib",
+      "sha256": "70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591"
+    },
+    "ws1709_root.dylib": {
+      "bytes": 411568,
+      "path": "generated/portsym_1792/assets/ws1709_root.dylib",
+      "sha256": "18023c755df602660236caa897fa6e37885d5c1465fa788f56ee60c0659c0ca6"
+    }
+  },
+  "awake_seconds": 285.35,
+  "cpu_seconds": 61.047695,
+  "legacy_840": {
+    "byte_identical_decision": true,
+    "byte_identical_witness": true,
+    "excluded_clock_and_resource_fields": [
+      "awake_seconds",
+      "build_seconds",
+      "cpu_seconds",
+      "elapsed",
+      "finished_awake",
+      "peak_rss_bytes",
+      "query_seconds",
+      "remaining_awake_seconds",
+      "rss_bytes",
+      "utc"
+    ],
+    "normalized_decision_sha256": "eb410afad3a67584836ccffc58f44b5af0ea9680681db4522428c630d71c890b",
+    "normalized_repair_sha256": "59513c7d8e11b2656817e431892668550790799047e9a46c91c1d0318125b3f0",
+    "relocated_trial_artifacts_compared_by_content": true,
+    "timing": {
+      "awake_seconds": 11.756777,
+      "cap_cpu_seconds": 360,
+      "cpu_seconds": 10.897624,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 142131200000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+      "log": {
+        "bytes": 157,
+        "path": "generated/portsym_1792/workers/1739-en0.S0.1795631468693801000.log",
+        "sha256": "373abefdfa632e577eaf58a785b2c8b3a2d75c4386d3714a8880ce8b8f6aaccf"
+      },
+      "peak_rss_bytes": 625901568,
+      "peak_sampled_footprint_bytes": 585335720,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    }
+  },
+  "normalization": [
+    "awake_seconds",
+    "build_seconds",
+    "cpu_seconds",
+    "elapsed",
+    "finished_awake",
+    "query_seconds",
+    "remaining_awake_seconds",
+    "utc"
+  ],
+  "protocol": {
+    "bytes": 10269,
+    "path": "results/soundsym_1786_20261125/PROTOCOL.json",
+    "sha256": "98f6ed99817f0c763d1e47d68981d04d662e48a96a57c2d95c979d1261bee31d"
+  },
+  "remaining_awake_seconds": 12314.65,
+  "roundtrip": {
+    "decoded": true,
+    "forward": true,
+    "legacy_legal": false,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true
+  },
+  "roundtrip_seed": 17920000,
+  "sound_840": {
+    "attempts": [
+      {
+        "arm": "incumbents",
+        "calls": 2,
+        "cnf": {
+          "clauses": 103740,
+          "literals": 232282,
+          "variables": 22630
+        },
+        "cpu_seconds": 1.2870170000000005,
+        "models": 1,
+        "replay_failures": 0,
+        "sat": {
+          "conflicts": 242,
+          "decisions": 7956,
+          "propagations": 51699,
+          "restarts": 0
+        },
+        "status": "LEGAL_KEY",
+        "topology": {
+          "collapsed_suffix_links": 9,
+          "emissions": 740,
+          "prefix_decks": 1,
+          "prefix_links": 0,
+          "prefix_states": 723
+        }
+      }
+    ],
+    "cpu_seconds": 10.413602,
+    "grade": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "decoded": true,
+      "forward": true,
+      "legacy_legal": true,
+      "letters": 1027,
+      "messages": 9,
+      "qualifies": true,
+      "residuals": [],
+      "reverse": true
+    },
+    "output": {
+      "bytes": 40859,
+      "path": "generated/portsym_1792/workers/replay-original-S1-1739-en0.json",
+      "sha256": "be87b4c784a946759c2023d4173fe0e554aa554df9b219250a2882ddfaca4f1e"
+    },
+    "selected": [
+      9
+    ],
+    "selection": {
+      "awake_seconds": 2.55001,
+      "cap_cpu_seconds": 30,
+      "cpu_seconds": 2.133355,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 142131200000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+      "log": {
+        "bytes": 100,
+        "path": "generated/portsym_1792/workers/1739-en0-sound-pick.1795631494077985000.log",
+        "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+      },
+      "peak_rss_bytes": 73875456,
+      "peak_sampled_footprint_bytes": 59752976,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "setup": {
+      "rank": {
+        "awake_seconds": 4.147507,
+        "cap_cpu_seconds": 90,
+        "cpu_seconds": 3.842648,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 142131200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=90.000000",
+        "log": {
+          "bytes": 100,
+          "path": "generated/portsym_1792/workers/1739-en0-sound-rank.1795631489928623000.log",
+          "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+        },
+        "peak_rss_bytes": 58753024,
+        "peak_sampled_footprint_bytes": 45384160,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "root": {
+        "awake_seconds": 9.292547,
+        "cap_cpu_seconds": 160,
+        "cpu_seconds": 8.542512,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 142131200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=160.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/portsym_1792/workers/1739-en0-sound-root.1795631480633841000.log",
+          "sha256": "a6c8657b7c2d1bf13e01350883872a63aa6c5a1358815bdf6c63941919b73eb0"
+        },
+        "peak_rss_bytes": 169459712,
+        "peak_sampled_footprint_bytes": 128336496,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    },
+    "status": "LEGAL_KEY",
+    "timing": {
+      "awake_seconds": 11.61566,
+      "cap_cpu_seconds": 600,
+      "cpu_seconds": 10.413602,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 142131200000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+      "log": {
+        "bytes": 101,
+        "path": "generated/portsym_1792/workers/replay-original-S1-1739-en0.1795631496630548000.log",
+        "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+      },
+      "peak_rss_bytes": 202768384,
+      "peak_sampled_footprint_bytes": 161383048,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-25T18:31:48.351+00:00"
+}
