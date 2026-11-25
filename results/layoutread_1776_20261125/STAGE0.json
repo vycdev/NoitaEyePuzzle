@@ -1,0 +1,447 @@
+{
+  "archive_floor": {
+    "archive_inputs": {
+      "packet": {
+        "bytes": 21644,
+        "path": "generated/width83_1758/inputs/sealed-w4-en0.packet.json",
+        "sha256": "b6b6428e5a95c88bcd6d3d7c655bab87329e2cc70bddccfc26eaee337368a51c"
+      },
+      "root": {
+        "bytes": 2397399,
+        "path": "generated/width83_1758/inputs/sealed-w4-en0.root.json",
+        "sha256": "7fbdd0890de41717931eda5736dbb50665ba8b970f3bfd4d5f303f84d94bce83"
+      }
+    },
+    "archived_seconds": 139.0677635828033,
+    "observed_seconds": 123.14561900007538,
+    "proposal": {
+      "bytes": 3360712,
+      "path": "generated/layoutread_1776/solve/archive-floor.proposal.timing-pinned.json",
+      "sha256": "148e1a66b60c603ab048f0641ecba7ec7475c75b6af961e98938a924520031cf"
+    },
+    "raw_bitwise_equal": false,
+    "reference": {
+      "bytes": 3360712,
+      "path": "generated/sealw4_1763/solve/sealed-w4-en0-start01.json",
+      "sha256": "148e1a66b60c603ab048f0641ecba7ec7475c75b6af961e98938a924520031cf"
+    },
+    "start": 1,
+    "status": "BYTE_IDENTICAL_WITH_ARCHIVED_TIMING_METADATA",
+    "worker": {
+      "awake_cap": 210,
+      "awake_seconds": 133.0472157499753,
+      "cpu_cap": 210,
+      "cpu_seconds": 129.143037,
+      "end_utc": "2026-11-25T12:09:51.584+00:00",
+      "footprint_bytes": 5368709120,
+      "footprint_confirmed": true,
+      "free_bytes_before": 161382400000,
+      "log": {
+        "bytes": 101,
+        "path": "generated/layoutread_1776/logs/archive-floor.log",
+        "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+      },
+      "peak_rss_bytes": 199901184,
+      "peak_sampled_threads": 1,
+      "returncode": 0,
+      "start_utc": "2026-11-25T12:07:38.536+00:00",
+      "status": "FINISHED"
+    }
+  },
+  "assets": {
+    "commands": [
+      [
+        "clang",
+        "-O2",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/layoutread_1776/assets/footprint.c",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/layoutread_1776/assets/footprint"
+      ],
+      [
+        "clang",
+        "-O2",
+        "-DSH1723_LIBRARY",
+        "-dynamiclib",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/layoutread_1776/assets/footprint.c",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/layoutread_1776/assets/footprint.dylib"
+      ],
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-dynamiclib",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/layoutread_1776/assets/root.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/layoutread_1776/assets/root.dylib"
+      ],
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/w83_1758_rank.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/layoutread_1776/assets/rank.dylib"
+      ]
+    ],
+    "products": [
+      {
+        "bytes": 34280,
+        "path": "generated/layoutread_1776/assets/footprint",
+        "sha256": "85e1625a5d52964372102658082b50d3eada0a7fec5206be6ef1121a471b2410"
+      },
+      {
+        "bytes": 33472,
+        "path": "generated/layoutread_1776/assets/footprint.dylib",
+        "sha256": "bea7ac8aa5a542987bb4f30800a13d9ab3b3b7bfed098836972685856db10658"
+      },
+      {
+        "bytes": 404568,
+        "path": "generated/layoutread_1776/assets/root.dylib",
+        "sha256": "9d9cfdd1c6e39b305c2bc8331d9e5c7b04b772d2a0f65a9c9e5ce99d7c5551b5"
+      },
+      {
+        "bytes": 36408,
+        "path": "generated/layoutread_1776/assets/rank.dylib",
+        "sha256": "95b84132b8a53ed14bab1e1ef7f27f1b2cd3836f3cb0c36835b81ff46375ce13"
+      }
+    ]
+  },
+  "awake_seconds": 687.438,
+  "controls": {
+    "audited_masks": 77771,
+    "cases": {
+      "smoke-en-l1249": {
+        "attempts": 1,
+        "book": 1874,
+        "key_seed": 14018174414571761853,
+        "law": "L1249",
+        "layout": "no-adjacent",
+        "offsets": [
+          81541,
+          100179,
+          97219,
+          93878,
+          14561,
+          49481,
+          6223,
+          91398,
+          53483,
+          26292,
+          17333,
+          120860,
+          129912,
+          61340
+        ],
+        "reader_seed": 741713092154491135,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "rotated_replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "seed": 965116441056693598,
+        "stats": {
+          "doubles": 2,
+          "empty_domains": 9,
+          "flatness": 0.9983345623701884
+        },
+        "universal_double_rows": [
+          7
+        ]
+      },
+      "smoke-en-w4": {
+        "attempts": 1,
+        "book": 1874,
+        "key_seed": 9112233752241073393,
+        "law": "W4",
+        "layout": "no-adjacent",
+        "offsets": [
+          151016,
+          23697,
+          88549,
+          104336,
+          40233,
+          123527,
+          114807,
+          3123,
+          151333,
+          124576,
+          779,
+          73822,
+          11073,
+          125690
+        ],
+        "reader_seed": 15723729757363448625,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "rotated_replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "seed": 5913024800030162736,
+        "stats": {
+          "doubles": 0,
+          "empty_domains": 7,
+          "flatness": 0.9978259355905755
+        },
+        "universal_double_rows": []
+      },
+      "smoke-fi-l1249": {
+        "attempts": 1,
+        "book": 13663,
+        "key_seed": 17934549152386853536,
+        "law": "L1249",
+        "layout": "no-adjacent",
+        "offsets": [
+          125367,
+          6063,
+          28820,
+          92676,
+          13105,
+          39120,
+          122465,
+          86679,
+          4208,
+          25238,
+          99521,
+          139951,
+          51050,
+          139777
+        ],
+        "reader_seed": 12131759952358040107,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "rotated_replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "seed": 1001540854900543396,
+        "stats": {
+          "doubles": 25,
+          "empty_domains": 10,
+          "flatness": 0.9982846593653962
+        },
+        "universal_double_rows": [
+          8
+        ]
+      },
+      "smoke-fi-w4": {
+        "attempts": 1,
+        "book": 13663,
+        "key_seed": 7868634827515608698,
+        "law": "W4",
+        "layout": "no-adjacent",
+        "offsets": [
+          4392,
+          169889,
+          17955,
+          58183,
+          56832,
+          163291,
+          241,
+          40708,
+          166330,
+          18469,
+          28891,
+          152561,
+          73567,
+          152165
+        ],
+        "reader_seed": 17634300691968138809,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "rotated_replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "seed": 3538916590196634921,
+        "stats": {
+          "doubles": 0,
+          "empty_domains": 5,
+          "flatness": 0.9986320610526034
+        },
+        "universal_double_rows": [
+          13
+        ]
+      }
+    },
+    "certification_worker": {
+      "awake_cap": 90,
+      "awake_seconds": 44.865256750024855,
+      "cpu_cap": 45,
+      "cpu_seconds": 41.699436,
+      "end_utc": "2026-11-25T12:07:38.513+00:00",
+      "footprint_bytes": 5368709120,
+      "footprint_confirmed": true,
+      "free_bytes_before": 161382400000,
+      "log": {
+        "bytes": 100,
+        "path": "generated/layoutread_1776/logs/smoke-en-w4-known.log",
+        "sha256": "985d6262da7aa2fbb11ea5989f0c9004f2c4b736207f9285cec90feb4c5c4e56"
+      },
+      "peak_rss_bytes": 731152384,
+      "peak_sampled_threads": 1,
+      "returncode": 0,
+      "start_utc": "2026-11-25T12:06:53.647+00:00",
+      "status": "FINISHED"
+    },
+    "root_worker": {
+      "awake_cap": 120,
+      "awake_seconds": 10.493273542029783,
+      "cpu_cap": 60,
+      "cpu_seconds": 9.099356,
+      "end_utc": "2026-11-25T12:06:53.543+00:00",
+      "footprint_bytes": 5368709120,
+      "footprint_confirmed": true,
+      "free_bytes_before": 161382400000,
+      "log": {
+        "bytes": 100,
+        "path": "generated/layoutread_1776/logs/smoke-en-w4-root.log",
+        "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+      },
+      "peak_rss_bytes": 182976512,
+      "peak_sampled_threads": 1,
+      "returncode": 0,
+      "start_utc": "2026-11-25T12:06:43.050+00:00",
+      "status": "FINISHED"
+    },
+    "selected": "smoke-en-w4",
+    "supplied_key": {
+      "cnf": {
+        "clauses": 48933,
+        "literals": 128683,
+        "variables": 10431
+      },
+      "free_bytes": 161382400000,
+      "inferred": "inferred reset",
+      "open_row": 16,
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "root_masks": 77771,
+      "status": "PASS",
+      "topology": {
+        "compact_support_links": 1,
+        "emissions": 918,
+        "prefix_decks": 2,
+        "prefix_links": 1,
+        "prefix_states": 910,
+        "transport_refined_equalities": 3,
+        "transport_refinement_rounds": 1,
+        "w4r_anchored_observations": 918,
+        "w4r_arc_prunes": 140,
+        "w4r_glyph_links": 8,
+        "w4r_path_rounds": 12,
+        "w4r_position_prunes": 2845565,
+        "w4r_two_step_anchors": 18
+      }
+    }
+  },
+  "free_bytes": 161382400000,
+  "remaining_awake_seconds": 11912.562,
+  "source_specs": {
+    "en0": {
+      "author": "E. Nesbit",
+      "catalog": "https://www.gutenberg.org/ebooks/1874",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/1/8/7/1874/1874-0.txt",
+      "id": 1874,
+      "language": "en",
+      "normalized_chars": 307572,
+      "normalized_sha256": "efb8ccdd9cca70e502969158c81e8047811cdf4643cc95062c87d77b1457e8c8",
+      "raw": {
+        "bytes": 363331,
+        "path": "generated/layoutread_1776/sources/pg1874.txt",
+        "sha256": "4847f211c6416621f7e74afe24d3e7e7d7182a8821fb989abf85d92b86b88b5e"
+      },
+      "title": "The Railway Children"
+    },
+    "en1": {
+      "author": "Bram Stoker",
+      "catalog": "https://www.gutenberg.org/ebooks/345",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/3/4/345/345-0.txt",
+      "id": 345,
+      "language": "en",
+      "normalized_chars": 806650,
+      "normalized_sha256": "05babc3fec3a7e0061148d9afc7bd672c11e0b1c85dfb1c5becf1d98b68cfc6e",
+      "raw": {
+        "bytes": 870683,
+        "path": "generated/layoutread_1776/sources/pg345.txt",
+        "sha256": "8cf05c0f0ac5b282d84f2fb36dbccd744bdb5bce7b5612438a63b43cbe27b472"
+      },
+      "title": "Dracula"
+    },
+    "fi0": {
+      "author": "Juhani Aho",
+      "catalog": "https://www.gutenberg.org/ebooks/13663",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/1/3/6/6/13663/13663-0.txt",
+      "id": 13663,
+      "language": "fi",
+      "normalized_chars": 342525,
+      "normalized_sha256": "64dc066576ea499b32e12b0efcbb262c85a9205c348adf2370c4d0adb5cbb59e",
+      "raw": {
+        "bytes": 388096,
+        "path": "generated/layoutread_1776/sources/pg13663.txt",
+        "sha256": "c5c28f89ca6bfc712d5d4d4c48a8cf0c085251ca3c1d511724be0541338ea64c"
+      },
+      "title": "Papin rouva"
+    },
+    "fi1": {
+      "author": "Juhani Aho",
+      "catalog": "https://www.gutenberg.org/ebooks/13580",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/1/3/5/8/13580/13580-0.txt",
+      "id": 13580,
+      "language": "fi",
+      "normalized_chars": 142205,
+      "normalized_sha256": "6ef9b8c2cd59ef2a0f374a61585bed0651b6a52f242970b55865c57286a0261f",
+      "raw": {
+        "bytes": 158104,
+        "path": "generated/layoutread_1776/sources/pg13580.txt",
+        "sha256": "76d629faf3248beb86617e3d4e735aed26d8bd70b8cd62da222d33ad63784919"
+      },
+      "title": "Helsinkiin"
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-25T12:09:51.973+00:00"
+}
