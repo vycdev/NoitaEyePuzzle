@@ -1,3 +1,23 @@
+<!-- SEALW4NA_1790 -->
+## Daily summary — November 25, 2026, step 1790
+
+The frozen reader replayed its earlier English practice result, and a new known-key control reproduced all nine messages.
+All six sealed packet fingerprints matched, and the protected seed file blocked its own fingerprint check.
+The four practice decks and two shuffled comparisons therefore stayed closed.
+The separate 720-letter trial recovered readable text on 2 of 2 practice decks.
+The next task is to verify the seed fingerprint without revealing the seeds and run the sealed panel.
+
+## Step 1790 · SEALW4NA
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1790-PINS | Check frozen code, six packets, binary rebuild and a fresh known-key deck. | 119 code pins and 6/6 packet pins matched. Two rebuilt library hashes differed, with a matching English decision and nine-message control. [Intake](../results/sealw4na_1790_20261125/STAGE0.json) |
+| 1790-SEALED | Read at least three of four frozen 840-letter non-adjacent practice decks and leave both shuffles without a key. | UNCLEAR. Seed hash blocked by the read-only lock, 0/6 searched. [Report](SEALW4NA_20261125.md) |
+| 1790-FLOOR720 | Test the frozen reader on two fresh floor decks with 720 letters. | 2/2 qualified. Opened feasibility. [Results](../results/sealw4na_1790_20261125/STAGE3.json) |
+
+NEXT: Verify the still-sealed seed commitment through an evaluator-only digest check, then run the six frozen 840-letter decisions.
+<!-- END_SEALW4NA_1790 -->
+
 <!-- W4REPAIR_1784 -->
 ## Daily summary — November 25, 2026, step 1784
 
