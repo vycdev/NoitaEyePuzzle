@@ -1,3 +1,36 @@
+## Daily summary — November 25, 2026, step 1756
+
+We combined the proposed moves from nineteen attempts on each of three eighty-three-card practice puzzles.
+The combined lists missed all fourteen correct moves that the previous test had left out.
+The supplied letters allowed all fourteen moves, but the scoring put them too far down the lists to fit the size limit.
+The test stopped before any new reading attempts, and the sealed benchmark stays at eight hundred forty supplied letters.
+The next test will use the first hidden symbols to rank moves that never acted between two supplied letters.
+
+## Step 1756 · Move-row menus at 720 supplied letters
+
+| Tier 1 ID | Hypothesis and test | Result | Evidence |
+| --- | --- | --- | --- |
+| 1756-PREFLIGHT | Verify the frozen proposer, saved practice work, exact replay and hard memory controls. | PASS | 108 frozen pins, 19 saved starts per miss, nine messages replayed per witness, and working 5 GiB and 64 MiB controls. [Receipt](../results/menu83_1756_20261125/STAGE0.json) |
+| 1756-MENU83 | Pool the saved starts and cap prefix-compatible moves at fourfold growth. | NOTHING within tested rules | 0/14 pooled at 6.64×; 0/14 at the 511 cap and 3.992×. Full compatibility keeps 14/14 at 43,521.30×. Even uneven score-prefix caps can reach at most 2/14. [Ranks](../results/menu83_1756_20261125/STAGE1.json) |
+| 1756-TRACKED | L1249 with 83 cards, floor readers, synthetic Eye geometry and unknown reset names and rows. | 840 supplied letters | Sealed v4w benchmark. The opened menu measurements are feasibility evidence. [Tracked row](../results/bracket83_1749_20261125/TRACKED_ROW.json) |
+
+[Report](MENU83_20261125.md)
+
+NEXT: Rank moves absent from the supplied prefix by replaying the first hidden glyphs of the archived EN1 and FI1 practice puzzles.
+
+<!-- FOLDED1756 notes/pending/step1755_IDEAS_ROWS.md 4ca3b31bf66d6318ee95eda602c96126def0f9d62dd45433262fa1fe8ad19f92 -->
+# Step 1755 · SHORTRETURN Tier 1 handoff
+
+The frozen seven-card rerun reproduced the earlier readable English practice passage and all 12 keys. Both pruning checks left the large move bank intact on every nine-card plant and shuffle, so the zero-supplied search stops at seven cards.
+
+| Idea | Hypothesis and test | Tier 1 result |
+| --- | --- | --- |
+| 1755-RETURN | A candidate move row may violate same-glyph returns, different-glyph reads, or compatibility with one shared reset. Project glyph pairs through the ciphertext prefix tree under each dominant row assumption. | EXACT on the archived controls. Both checks preserved 366,150 keys in 30 sets. Return projection cut rows in 15 tiny sets and retained 351/351 on all four nine-card plants and four shuffles. |
+| 1755-FAILEDROW | Exact prefix probes might refute enough dominant rows to make the nine-card search tractable. Allow 2,048 conflicts per row, retaining every unresolved row. | NOTHING at the pilot budget. All 2,808 nine-card probes kept their rows, with zero full witnesses. The four shuffles remain unresolved. |
+| 1755-POWER | Proceed only with a fivefold cut on at least two plants and at least as much narrowing on their matched shuffles. | STOP. Both checks qualified on 0/4 plants. Seven cards is the largest zero-supplied read. The full nine-card runs, supplied fallback, and 83-card measurement stayed gated. |
+
+[Report](SHORTRETURN_20261125.md) · [Receipts](../results/shortreturn_1755_20261125/)
+
 ## Daily summary — November 25, 2026, step 1753
 
 We finished the sealed eighty-three-card practice trial.

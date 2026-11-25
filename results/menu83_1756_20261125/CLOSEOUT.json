@@ -1,0 +1,53 @@
+{
+  "awake_seconds": 586.855,
+  "benchmark": {
+    "bytes": 567,
+    "path": "results/bracket83_1749_20261125/TRACKED_ROW.json",
+    "sha256": "8bcd72144346c2917cf79de4a99fb0190d84a4209c42b054bf251a1c1794a698"
+  },
+  "folded_pending": [
+    "notes/pending/step1755_IDEAS_ROWS.md"
+  ],
+  "later_stages": {
+    "2": "No eligible rule to freeze as v4x",
+    "3": "Development, regressions and opened shuffle gated by Stage 1",
+    "4": "Fresh pair, matched shuffle and sealed panel gated by Stages 1 and 3"
+  },
+  "maximum_growth": 4,
+  "new_readable_recoveries": 0,
+  "new_shuffle_runs": 0,
+  "new_unknown_key_runs": 0,
+  "oracle_reproduction": [
+    "clang++ -std=c++20 -O3 -ffp-contract=off -Wall -Wextra -Werror -dynamiclib scripts/m83_1756_rows.cpp -o generated/menu83_1756/rows.dylib",
+    "generated/sealedhidden83_1723/assets/sh1723_footprint 5368709120 600 /Users/vycdev/eyeloop/venv/bin/python -B scripts/m83_1756_oracle.py 5368709120 generated/menu83_1756/oracle.recheck.json"
+  ],
+  "remaining_awake_seconds": 12013.145,
+  "required_absent_rows": 10,
+  "retained": {
+    "generated/bracket83_1749": {
+      "allocated_bytes": 890155008,
+      "purpose": "Saved 720-letter packets, decisions, start proposals and known-row witnesses for replay"
+    },
+    "generated/fastprop83_1737": {
+      "allocated_bytes": 367071232,
+      "purpose": "Frozen native proposer build and verification archive"
+    },
+    "generated/menu83_1756": {
+      "allocated_bytes": 94208,
+      "purpose": "Compact local row-audit binary, log and results for reproduction"
+    },
+    "generated/sealed83_840_1739": {
+      "allocated_bytes": 666284032,
+      "purpose": "Sealed 840-letter benchmark archive"
+    }
+  },
+  "scope": "Synthetic 720-letter practice only. Saved proposals were reused for measurement without regeneration.",
+  "sealed_commitments_pushed": 0,
+  "sealed_packets_created": 0,
+  "sealed_supplied_letters": 840,
+  "stage0_commit": "d7695b4b3e9ae7baafadebdc728f3d166f25c1bc",
+  "stage1_commit": "fe83123d1fc551270822319b98c8f1680a3b0e71",
+  "status": "STOPPED_AT_MENU_GATE",
+  "task_scratch_removed_bytes": 0,
+  "utc": "2026-11-25T03:35:29.858+00:00"
+}
