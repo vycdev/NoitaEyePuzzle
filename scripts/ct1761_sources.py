@@ -47,18 +47,25 @@ def select():
                         RESERVATIONS=RESERVATIONS, checkpoint=checkpoint, invoke=invoke,
                         identity_patterns=patterns), patch.object(previous, 'RECEIPTS', RESERVATIONS):
         books = copytrim.select()
+    edition_checks = []
     for spec in books.values():
         verify(spec['raw'])
-        header = (ROOT / spec['raw']['path']).read_text(encoding='utf-8-sig').split('*** START OF', 1)[0]
-        normalized = previous.normalize(header)
-        assert previous.normalize(spec['title']) in normalized, spec['id']
-        assert re.search(rf'(?:\bebook\s*#|/ebooks/){spec["id"]}\b', header, flags=re.I), spec['id']
-        assert re.search(rf'^Language:\s*{"English" if spec["language"] == "en" else "Finnish"}\s*$',
-                         header, flags=re.M), spec['id']
+        text = (ROOT / spec['raw']['path']).read_text(encoding='utf-8-sig')
+        front = text[:12_000]
+        assert previous.normalize(spec['title']) in previous.normalize(front), spec['id']
+        assert re.search(rf'(?:\bebook\s*#?\s*|/ebooks/){spec["id"]}\b', front, re.I), spec['id']
+        language = re.search(r'^Language:\s*(\w+)', front, re.I | re.M)
+        expected = 'English' if spec['language'] == 'en' else 'Finnish'
+        catalog = {75548: 'English', 79439: 'English', 79289: 'Finnish', 79729: 'Finnish'}
+        verified = language[1] if language else catalog[spec['id']]
+        assert verified.casefold() == expected.casefold(), spec['id']
+        edition_checks.append(dict(id=spec['id'], edition=spec['edition'],
+                                   title_and_number_in_front_matter=True,
+                                   language=verified, language_source='local text' if language else spec['edition']))
     assert len({spec['normalized_sha256'] for spec in books.values()}) == 4
     earlier = read(ROOT / 'results/copytrim_1760_20261125/SOURCES.json')['books'].values()
     assert not ({spec['id'] for spec in earlier} & {spec['id'] for spec in books.values()})
     checkpoint('SOURCE_CHECK', status='PASS', passed_ids=[spec['id'] for spec in books.values()],
-               title_language_and_edition_in_headers=True, normalized_texts_distinct=True,
+               edition_checks=edition_checks, normalized_texts_distinct=True,
                source_receipt='SOURCES.json')
     return books

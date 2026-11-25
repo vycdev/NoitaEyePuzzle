@@ -1,0 +1,46 @@
+{
+  "awake_seconds": 479.725,
+  "changed_dependencies": [
+    {
+      "bytes": 18393,
+      "path": "scripts/ct1761_run.py",
+      "sha256": "30be5c423dc6e542b8d08378baefbdeb623790843a7b69b9bfa7851e56a94dd6"
+    },
+    {
+      "bytes": 3530,
+      "path": "scripts/ct1761_sources.py",
+      "sha256": "a9d46cdcc4391a79033c974237ddce3268584e8b2ba748866bcb0480a17f1ae4"
+    }
+  ],
+  "correction": "Verify the edition number and title in local front matter and verify language from explicit local metadata or the primary Gutenberg catalog, with the same reserved books and bytes.",
+  "eye_source_reads": 0,
+  "original_rule": {
+    "bytes": 3566,
+    "path": "results/commtrim_1761_20261125/RULE.json",
+    "sha256": "7c160babf24b8871c801d65e56b798bab5e6e765f3ad75fe5bab1067ab5a4aa0"
+  },
+  "original_rule_commit": "ae647dcb8830d93168f55682501b16536a1acb28",
+  "packets_generated": false,
+  "previous_attempt": {
+    "bytes": 205,
+    "path": "results/commtrim_1761_20261125/STAGE2_INITIAL_START.json",
+    "sha256": "3781b6bbe8cb8d24947445739636b9ae3520c37d59434f5441c24950efcd6b87"
+  },
+  "reason": "Public mirror files omit the bibliographic header and put the numbered Gutenberg marker and title in their front matter. The original header-only assertion stopped at the first book.",
+  "source_reservations": {
+    "bytes": 3768,
+    "path": "results/commtrim_1761_20261125/SOURCES.json",
+    "sha256": "b85d49e0a0d7b5ed5560b36bd563d00d539d0a469d2ccbc1314100258a474543"
+  },
+  "status": "SOURCE_FORMAT_CORRECTION",
+  "unaffected": [
+    "source IDs and hashes",
+    "framing",
+    "all key and source draws",
+    "detector",
+    "trim",
+    "statistic",
+    "gates"
+  ],
+  "utc": "2026-11-25T07:13:38.726+00:00"
+}

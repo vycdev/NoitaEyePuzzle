@@ -251,7 +251,15 @@ def pushed_rule():
     rel = path.relative_to(ROOT)
     published_blob = git('rev-parse', f'origin/main:{rel}')
     assert published_blob == git('hash-object', str(rel)), 'Frozen rule is not on origin/main'
-    for spec in [rule['protocol'], rule['development'], *rule['dependencies']]:
+    pins = {spec['path']: spec for spec in [rule['protocol'], rule['development'], *rule['dependencies']]}
+    adapter_path = OUT / 'RULE_SOURCE_ADAPTER.json'
+    adapter = read(adapter_path)
+    if adapter:
+        adapter_rel = str(adapter_path.relative_to(ROOT))
+        assert git('rev-parse', f'origin/main:{adapter_rel}') == git('hash-object', adapter_rel)
+        assert adapter['original_rule'] == pin(path) and not adapter['packets_generated']
+        pins.update({spec['path']: spec for spec in adapter['changed_dependencies']})
+    for spec in pins.values():
         verify(spec)
     return rule, git('log', '-1', '--format=%H', 'origin/main', '--', str(rel))
 
