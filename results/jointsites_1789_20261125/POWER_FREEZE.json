@@ -1,0 +1,159 @@
+{
+  "awake_seconds": 4802.74,
+  "certification": "Replay all nine messages with the rotated planted move rows and an independently completed legal reset. Track objective walls separately from replay equivalence.",
+  "controls": "Reset contradiction means keyless. Diagnostic ranks use within-message pair evidence as in 1788. Fail leakage if the true bank appears anywhere in the ranked list or projected non-anchor top-four overlap has plus-one p <= .025 versus 999 random legal banks. Require escape from deliberately shifted starts on cases ranking the truth first.",
+  "correctness": {
+    "bytes": 3876,
+    "path": "results/jointsites_1789_20261125/CORRECTNESS.json",
+    "sha256": "3a8a8940b4716bcaa76ca6ca8963d08429dba4b9df4b6cdffae1aa7ed4aff677"
+  },
+  "cuts": [
+    78,
+    81,
+    96,
+    81,
+    114,
+    102,
+    97,
+    98,
+    93
+  ],
+  "development": {
+    "bytes": 59892,
+    "path": "results/jointsites_1789_20261125/DEVELOPMENT.json",
+    "sha256": "e7ac112f0c9b9eac3826709358b3f5d64a8d94f75903d6f3eea8d44ea3140635"
+  },
+  "development_shuffles": {
+    "bytes": 6909,
+    "path": "results/jointsites_1789_20261125/DEVELOPMENT_SHUFFLES.json",
+    "sha256": "2c96b82086537329d20f1eeec7e29977f0d76bb37919cea5b7828e99b581507d"
+  },
+  "draw_dependencies": [
+    {
+      "bytes": 7163,
+      "path": "scripts/lr1776_data.py",
+      "sha256": "55e2fd2372953ff44ec7bb820b178c9265ca6dc3d8bd5dac6c14ea83a6df3753"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    }
+  ],
+  "gate": {
+    "bank_cap": 65536,
+    "covered": 5,
+    "holdouts": 6,
+    "prior": 2,
+    "shuffle_leakage": false
+  },
+  "prior_scorers": [
+    {
+      "bytes": 619,
+      "path": "scripts/sp1788_worker.py",
+      "sha256": "630dc01e8e2efec884ed9185d0a516a1d1ef1133b75994c3e76a2e8f40b95154"
+    },
+    {
+      "bytes": 4256,
+      "path": "scripts/sp1788_replay.py",
+      "sha256": "933dcdb278d5c9f418c5104a00a59c28622a8e49d7a7423e3198f26b7a4c7fe9"
+    },
+    {
+      "bytes": 9482,
+      "path": "scripts/sp1788_paths.py",
+      "sha256": "b72f9d51958d389c76bec441e29e9b600328ddf8a0c92e91edd653676bf2aa4b"
+    },
+    {
+      "bytes": 5890,
+      "path": "scripts/sp1788_rank.py",
+      "sha256": "f9731efb4d675e92b3458047dc0bcb4a677091d4793618b6d6c953dbe066212a"
+    },
+    {
+      "bytes": 11493,
+      "path": "scripts/sp1788_stage1.py",
+      "sha256": "f6f2230620e0a02bbb09d1c32a97f17201183f24d0832f60d067b5caad0c71b4"
+    },
+    {
+      "bytes": 4859,
+      "path": "scripts/jl1778_signal.py",
+      "sha256": "59432b6dac339c623238a428dc9cedd020cdccd1e045fbcfe852f62cca8c5c93"
+    }
+  ],
+  "rank_tie": "Descending objective rounded to 10 decimals, then lexicographic used-site tuple.",
+  "remaining_awake_seconds": 9597.26,
+  "scope": "Search the 840 supplied letters only. Also report full-text used-site coverage with deterministic cyclically non-adjacent fillers. Full-text exact or independently same-row replay controls the gate. Rotation fixes the most frequent supplied letter at site zero.",
+  "score": "Hard zero-update constraints, then frozen pair log-support plus weight 1.0 times the sum of 1788 withheld-letter path corrections. Count same-letter paths once and cross-letter paths half under each endpoint's withheld score.",
+  "seeds": {
+    "bytes": 24410,
+    "path": "results/jointsites_1789_20261125/SEEDS.json",
+    "sha256": "ca95ba73ecf8dba12500cafc7cb3f9a90d23b15ed9d53f453dabc3f6db66ed68"
+  },
+  "selected": {
+    "bank_cap": 65536,
+    "beam_width": 512,
+    "combined_neighbors": 112,
+    "combined_seeds": 6,
+    "fit_cpu": 220,
+    "null_fit_cpu": 480,
+    "orders": 14,
+    "pair_pool": 12288,
+    "path_weight": 1.0,
+    "repair_width": 4,
+    "rounds": 2,
+    "search_seed": 1789061,
+    "seeds": 10,
+    "weak_beam": 3000,
+    "weak_seeds": 5,
+    "weak_width": 7
+  },
+  "source_pins": [
+    {
+      "bytes": 5535,
+      "path": "scripts/js1789_replay.py",
+      "sha256": "fd931f627bea85970aec855df12973d59e725fa0110845be029be2f74cb63575"
+    },
+    {
+      "bytes": 23745,
+      "path": "scripts/js1789_run.py",
+      "sha256": "a21ad92fbd83f09828af4e3b54425ebd2ae1c872c3753fedc285ab4dbd1f1fb0"
+    },
+    {
+      "bytes": 1020,
+      "path": "scripts/js1789_worker.py",
+      "sha256": "7ae198b2ebceb28d1e0b34e4ff70aa3eeadffd04588e82972ecad2542ae9fc35"
+    },
+    {
+      "bytes": 13552,
+      "path": "scripts/js1789_fit.py",
+      "sha256": "0256aad547687788c73960d17e89b8aefc03583dcfcb93fc78fdd934ff8e973a"
+    },
+    {
+      "bytes": 8193,
+      "path": "scripts/js1789_audit.py",
+      "sha256": "93609c28dbfe47f8358ddd34e2c89ca82681cd8f77e61fc22f572d37bc7119b2"
+    },
+    {
+      "bytes": 10350,
+      "path": "scripts/js1789_score.cpp",
+      "sha256": "ce2188f76f21b34ec229ea5300cf05551474253470e586c8586f1699c594cac0"
+    },
+    {
+      "bytes": 6270,
+      "path": "scripts/js1789_moves.cpp",
+      "sha256": "e5476510804620683111d0c8b9ef6c3be091e2ceb9d42bc2d27ef8e6081c4d81"
+    }
+  ],
+  "stage0": {
+    "bytes": 13568,
+    "path": "results/jointsites_1789_20261125/STAGE0.json",
+    "sha256": "15c3b3d76bbcb2c878a79633488334c8267bb263ef85b8c0492ccc653c2b71ee"
+  },
+  "stage_remaining_awake_seconds": 9477.26,
+  "status": "FROZEN_BEFORE_HOLDOUT",
+  "utc": "2026-11-25T18:39:53.738+00:00"
+}

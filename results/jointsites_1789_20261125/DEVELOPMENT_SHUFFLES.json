@@ -1,0 +1,207 @@
+{
+  "awake_seconds": 4771.71,
+  "cases": {
+    "shuffle-en": {
+      "bank_list": {
+        "input": {
+          "bytes": 20149,
+          "path": "generated/jointsites_1789/inputs/shuffle-en-extended-null.fit-input.json",
+          "sha256": "cf954b1f76af6e22dead45be128cdbc907ac29c892626a713bc8daee4f87cc6b"
+        },
+        "output": {
+          "bytes": 5383808,
+          "path": "generated/jointsites_1789/workers/shuffle-en-extended-null.banks.json",
+          "sha256": "0a1d6b3d3b31b1b66b1721bb376032d4bfba3e6724764ac57dc5e8b5dac82aed"
+        },
+        "timing": {
+          "awake_seconds": 306.991835,
+          "cap_cpu_seconds": 480,
+          "cpu_seconds": 299.044987,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 500,
+          "free_bytes_before": 142131200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=480.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/jointsites_1789/workers/shuffle-en-extended-null-fit.1795631655414339000.log",
+            "sha256": "c4684cfa007181c7aad55e70210d099f8d469d9d0155af8e2fc600e6aaab25d6"
+          },
+          "peak_rss_bytes": 173457408,
+          "peak_sampled_lifetime_footprint_bytes": 159056448,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "candidates": 12960,
+      "eligible": 25,
+      "exact_rank": null,
+      "leakage": false,
+      "max_top32_bank_matches": 1,
+      "sham_counts": {
+        "0": 276,
+        "1": 385,
+        "2": 234,
+        "3": 75,
+        "4": 21,
+        "5": 7,
+        "6": 1
+      },
+      "status": "RANKED",
+      "timing": 299.044987,
+      "top4_projected_matches": 2,
+      "upper_p": 0.339,
+      "witness": {
+        "positions": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "rule": "same glyph, different readers",
+        "shared_clocks": 0
+      }
+    },
+    "shuffle-fi": {
+      "bank_list": {
+        "input": {
+          "bytes": 20138,
+          "path": "generated/jointsites_1789/inputs/shuffle-fi-old-null.fit-input.json",
+          "sha256": "1341758e1da7e8cf1b345030376a759b6b10d36a3ab57913a1943c2ada2e59c9"
+        },
+        "output": {
+          "bytes": 4298614,
+          "path": "generated/jointsites_1789/workers/shuffle-fi-old-null.banks.json",
+          "sha256": "9c222ab314e72a085d0bb9126bf93944a35406502098b06440c39eb942bcfc12"
+        },
+        "timing": {
+          "awake_seconds": 220.302253,
+          "cap_cpu_seconds": 220,
+          "cpu_seconds": 216.366042,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 355,
+          "free_bytes_before": 142131200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=220.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/jointsites_1789/workers/shuffle-fi-old-null-fit.1795631181590607000.log",
+            "sha256": "c17aa1289f1b055643678aef8b1ec1930560a5b458724f684a8b0e3a3cfb230e"
+          },
+          "peak_rss_bytes": 147881984,
+          "peak_sampled_lifetime_footprint_bytes": 133464616,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "candidates": 12960,
+      "eligible": 18,
+      "exact_rank": null,
+      "leakage": false,
+      "max_top32_bank_matches": 1,
+      "sham_counts": {
+        "0": 397,
+        "1": 365,
+        "2": 179,
+        "3": 48,
+        "4": 9,
+        "5": 1
+      },
+      "status": "RANKED",
+      "timing": 216.366042,
+      "top4_projected_matches": 1,
+      "upper_p": 0.603,
+      "witness": {
+        "positions": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "rule": "same glyph, different readers",
+        "shared_clocks": 0
+      }
+    }
+  },
+  "initial": {
+    "shuffle-en": {
+      "input": {
+        "bytes": 20149,
+        "path": "generated/jointsites_1789/inputs/shuffle-en-old-null.fit-input.json",
+        "sha256": "cf954b1f76af6e22dead45be128cdbc907ac29c892626a713bc8daee4f87cc6b"
+      },
+      "output": null,
+      "timing": {
+        "awake_seconds": 224.149044,
+        "cap_cpu_seconds": 220,
+        "cpu_seconds": 220.149392,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 366,
+        "free_bytes_before": 142540800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=220.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/jointsites_1789/workers/shuffle-en-old-null-fit.1795630957431096000.log",
+          "sha256": "c17aa1289f1b055643678aef8b1ec1930560a5b458724f684a8b0e3a3cfb230e"
+        },
+        "peak_rss_bytes": 173817856,
+        "peak_sampled_lifetime_footprint_bytes": 159416896,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "shuffle-fi": {
+      "input": {
+        "bytes": 20138,
+        "path": "generated/jointsites_1789/inputs/shuffle-fi-old-null.fit-input.json",
+        "sha256": "1341758e1da7e8cf1b345030376a759b6b10d36a3ab57913a1943c2ada2e59c9"
+      },
+      "output": {
+        "bytes": 4298614,
+        "path": "generated/jointsites_1789/workers/shuffle-fi-old-null.banks.json",
+        "sha256": "9c222ab314e72a085d0bb9126bf93944a35406502098b06440c39eb942bcfc12"
+      },
+      "timing": {
+        "awake_seconds": 220.302253,
+        "cap_cpu_seconds": 220,
+        "cpu_seconds": 216.366042,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 355,
+        "free_bytes_before": 142131200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=220.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/jointsites_1789/workers/shuffle-fi-old-null-fit.1795631181590607000.log",
+          "sha256": "c17aa1289f1b055643678aef8b1ec1930560a5b458724f684a8b0e3a3cfb230e"
+        },
+        "peak_rss_bytes": 147881984,
+        "peak_sampled_lifetime_footprint_bytes": 133464616,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "remaining_awake_seconds": 9628.29,
+  "retry_reason": "The archived shuffle diagnostic reached its original CPU timer before scoring the frozen-size list. Controls use the longer timer with identical search and scoring settings.",
+  "stage_remaining_awake_seconds": 9508.29,
+  "status": "COMPLETE",
+  "utc": "2026-11-25T18:39:22.708+00:00"
+}
