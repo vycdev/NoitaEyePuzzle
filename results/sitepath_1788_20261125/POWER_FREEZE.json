@@ -1,0 +1,71 @@
+{
+  "awake_seconds": 581.327,
+  "baseline": {
+    "shape": "8x4",
+    "weight": 0
+  },
+  "budget": 65536,
+  "calibration_order": "Maximize deck coverage, minimize missing letters, maximize correct top-four ranks, minimize sum of bank products. Break remaining ties by scan order.",
+  "candidate_menu": "Keep all used peer sites fitted and fixed during each local ranking. Do not use unused fillers.",
+  "control": {
+    "leakage_stop": "Any full-menu coverage or top-four enrichment with plus-one p <= .025 for either control.",
+    "reset_fallback": "If the frozen common-reset check contradicts the shuffle, use a within-message seed bank for the same path scorer. All results stay diagnostic.",
+    "sham_draws": 999,
+    "statistic": "Non-anchor used-site top-four count. Plus-one upper-tail against unrelated non-adjacent banks.",
+    "tail_cutoff": 0.025
+  },
+  "development": {
+    "bytes": 275019,
+    "path": "results/sitepath_1788_20261125/DEVELOPMENT.json",
+    "sha256": "9e01d5bb5d3e12da376fcc92df0248acf764658f8d8cd0a0764ca835f8b79962"
+  },
+  "gate": {
+    "beat": "Must exceed the frozen 8x4 menu coverage. Also report frozen on the selected menu shape.",
+    "covered": 5,
+    "holdouts": 6
+  },
+  "path_horizon": 24,
+  "remaining_awake_seconds": 13818.673,
+  "seeds": {
+    "bytes": 168540,
+    "path": "results/sitepath_1788_20261125/SEEDS.json",
+    "sha256": "e2ca5564f8a911ac869f52a1f12abddb92d7e35e97065d2336001ae58fc32e13"
+  },
+  "selected": {
+    "shape": "adaptive",
+    "temperature": 1.4,
+    "weight": 1.0
+  },
+  "source_pins": [
+    {
+      "bytes": 619,
+      "path": "scripts/sp1788_worker.py",
+      "sha256": "630dc01e8e2efec884ed9185d0a516a1d1ef1133b75994c3e76a2e8f40b95154"
+    },
+    {
+      "bytes": 4256,
+      "path": "scripts/sp1788_replay.py",
+      "sha256": "933dcdb278d5c9f418c5104a00a59c28622a8e49d7a7423e3198f26b7a4c7fe9"
+    },
+    {
+      "bytes": 9482,
+      "path": "scripts/sp1788_paths.py",
+      "sha256": "b72f9d51958d389c76bec441e29e9b600328ddf8a0c92e91edd653676bf2aa4b"
+    },
+    {
+      "bytes": 5890,
+      "path": "scripts/sp1788_rank.py",
+      "sha256": "f9731efb4d675e92b3458047dc0bcb4a677091d4793618b6d6c953dbe066212a"
+    },
+    {
+      "bytes": 11493,
+      "path": "scripts/sp1788_stage1.py",
+      "sha256": "f6f2230620e0a02bbb09d1c32a97f17201183f24d0832f60d067b5caad0c71b4"
+    }
+  ],
+  "stage_remaining_awake_seconds": 4025.731,
+  "status": "FIXED_BEFORE_HOLDOUT",
+  "used_site_scope": "The gate covers all letters used across 1,027 positions. Zero-count letters in the supplied prefixes are counted as misses if they appear in the hidden suffix.",
+  "utc": "2026-11-25T17:09:37.326+00:00",
+  "vote_horizon": 12
+}
