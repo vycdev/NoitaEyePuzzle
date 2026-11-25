@@ -1,0 +1,300 @@
+{
+  "assets": {
+    "deadline.dylib": {
+      "actual": {
+        "bytes": 34240,
+        "path": "generated/sealcrib720_1773/assets/deadline.dylib",
+        "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+      },
+      "byte_identical": true,
+      "command": [
+        "clang++",
+        "-std=c++17",
+        "-O2",
+        "-dynamiclib",
+        "scripts/cw1656_deadline.cpp",
+        "-Wl,-install_name,/Users/vycdev/code/NoitaEyePuzzle/generated/split43_1665/deadline.dylib",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/assets/deadline.dylib"
+      ],
+      "original": {
+        "bytes": 34240,
+        "path": "generated/sealedhidden83_1723/assets/deadline.dylib",
+        "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+      }
+    },
+    "kernels.dylib": {
+      "actual": {
+        "bytes": 52400,
+        "path": "generated/sealcrib720_1773/kernels.dylib",
+        "sha256": "4f608462ae9bee1e722ee8166b77cb1544f3b267ca8f18b74d1407c6f9b381cc"
+      },
+      "byte_identical": true,
+      "command": [
+        "clang++",
+        "-std=c++20",
+        "-O3",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-dynamiclib",
+        "scripts/fp1737_kernels.cpp",
+        "scripts/fp1737_rank.cpp",
+        "-framework",
+        "Accelerate",
+        "-Wl,-install_name,generated/fastprop83_1737/kernels.tmp.dylib",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/kernels.dylib"
+      ],
+      "original": {
+        "bytes": 52400,
+        "path": "generated/fastprop83_1737/kernels.dylib",
+        "sha256": "4f608462ae9bee1e722ee8166b77cb1544f3b267ca8f18b74d1407c6f9b381cc"
+      }
+    },
+    "proposal-footprint": {
+      "actual": {
+        "bytes": 34016,
+        "path": "generated/sealcrib720_1773/proposal-footprint",
+        "sha256": "3d7c58a25f3c038d4796a344ba4d2e1004cc6d093f5494a1a47686ca58a55408"
+      },
+      "byte_identical": true,
+      "command": [
+        "clang",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "scripts/s83_1739_footprint.c",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/proposal-footprint"
+      ],
+      "original": {
+        "bytes": 34016,
+        "path": "generated/sealed83_840_1739/proposal-footprint",
+        "sha256": "3d7c58a25f3c038d4796a344ba4d2e1004cc6d093f5494a1a47686ca58a55408"
+      }
+    },
+    "rank.dylib": {
+      "actual": {
+        "bytes": 35672,
+        "path": "generated/sealcrib720_1773/assets/rank.dylib",
+        "sha256": "40e5c7ca4e299fdb9440c93977c9f5cc80d07671a1cb40e36173479f026da363"
+      },
+      "byte_identical": true,
+      "command": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "scripts/wt1694_rank.cpp",
+        "-Wl,-install_name,/Users/vycdev/code/NoitaEyePuzzle/generated/hiddenengine43_1699/assets/rank.dylib",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/assets/rank.dylib"
+      ],
+      "original": {
+        "bytes": 35672,
+        "path": "generated/sealedhidden83_1723/assets/rank.dylib",
+        "sha256": "40e5c7ca4e299fdb9440c93977c9f5cc80d07671a1cb40e36173479f026da363"
+      }
+    },
+    "sh1723_footprint": {
+      "actual": {
+        "bytes": 34288,
+        "path": "generated/sealcrib720_1773/assets/sh1723_footprint",
+        "sha256": "0b19d4adba61e67baf89cf23f57bad08850d88d58ff20c25b6ecde0db3f49f9f"
+      },
+      "byte_identical": true,
+      "command": [
+        "clang",
+        "-O2",
+        "scripts/sh1723_footprint.c",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/assets/sh1723_footprint"
+      ],
+      "original": {
+        "bytes": 34288,
+        "path": "generated/sealedhidden83_1723/assets/sh1723_footprint",
+        "sha256": "0b19d4adba61e67baf89cf23f57bad08850d88d58ff20c25b6ecde0db3f49f9f"
+      }
+    },
+    "sh1723_footprint.dylib": {
+      "actual": {
+        "bytes": 33480,
+        "path": "generated/sealcrib720_1773/assets/sh1723_footprint.dylib",
+        "sha256": "24d8aeb1b099fdcfe607455e0e063cdfc6f98dc65de9423723e7c3a7aa416d0b"
+      },
+      "byte_identical": true,
+      "command": [
+        "clang",
+        "-O2",
+        "-DSH1723_LIBRARY",
+        "-dynamiclib",
+        "scripts/sh1723_footprint.c",
+        "-Wl,-install_name,generated/sealedhidden83_1723/assets/sh1723_footprint.dylib",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/assets/sh1723_footprint.dylib"
+      ],
+      "original": {
+        "bytes": 33480,
+        "path": "generated/sealedhidden83_1723/assets/sh1723_footprint.dylib",
+        "sha256": "24d8aeb1b099fdcfe607455e0e063cdfc6f98dc65de9423723e7c3a7aa416d0b"
+      }
+    },
+    "sp1710_root.dylib": {
+      "actual": {
+        "bytes": 411568,
+        "path": "generated/sealcrib720_1773/assets/sp1710_root.dylib",
+        "sha256": "70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591"
+      },
+      "byte_identical": true,
+      "copy_from": {
+        "bytes": 411568,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/shuffleproof43_1710/sp1710_assets/sp1710_root.dylib",
+        "sha256": "70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591"
+      },
+      "copy_pin_receipt": {
+        "bytes": 3859,
+        "path": "results/hidden83_1720_20261124/FREEZE.json",
+        "sha256": "5a776d43a5b66d91f783fb858dde9d5102f6220a74956e08e4503fd45844ae3e"
+      },
+      "original": {
+        "bytes": 411568,
+        "path": "generated/sealedhidden83_1723/assets/sp1710_root.dylib",
+        "sha256": "70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591"
+      }
+    },
+    "ws1709_root.dylib": {
+      "actual": {
+        "bytes": 411568,
+        "path": "generated/sealcrib720_1773/assets/ws1709_root.dylib",
+        "sha256": "18023c755df602660236caa897fa6e37885d5c1465fa788f56ee60c0659c0ca6"
+      },
+      "byte_identical": true,
+      "command": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-dynamiclib",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/assets/ws1709_root.cpp",
+        "-Wl,-install_name,/Users/vycdev/code/NoitaEyePuzzle/generated/sealed57_1709/assets/ws1709_root.dylib",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/assets/ws1709_root.dylib"
+      ],
+      "original": {
+        "bytes": 411568,
+        "path": "generated/sealedhidden83_1723/assets/ws1709_root.dylib",
+        "sha256": "18023c755df602660236caa897fa6e37885d5c1465fa788f56ee60c0659c0ca6"
+      }
+    }
+  },
+  "awake_seconds": 900.03,
+  "footprint": {
+    "footprint-probe-5120": {
+      "limit_bytes": 5368709120,
+      "returncode": 0
+    },
+    "footprint-probe-64": {
+      "limit_bytes": 67108864,
+      "returncode": -9
+    },
+    "work-probe-5120": {
+      "limit_bytes": 5368709120,
+      "returncode": 0
+    },
+    "work-probe-64": {
+      "limit_bytes": 67108864,
+      "returncode": -9
+    }
+  },
+  "free_bytes": 162611200000,
+  "historical_rebuild": {
+    "byte_identical": true,
+    "expected": {
+      "packet": {
+        "bytes": 22250,
+        "path": "generated/cribshape83_1767/packets/C720-1753-fi1.packet.json",
+        "sha256": "65e4297b6120704d7cfc8bb136f75c65963ce8811a2757b50f98499e3b98c687"
+      },
+      "proposal_packet": {
+        "bytes": 22017,
+        "path": "generated/cribshape83_1767/packets/C720-1753-fi1.prefix.packet.json",
+        "sha256": "f8a1a2d697d8baf18ceddb0687aa6f6665e83815a8611bfda28e5a9aeb6cea6d"
+      },
+      "proposal_signature": {
+        "proposal_packet": {
+          "bytes": 22017,
+          "sha256": "f8a1a2d697d8baf18ceddb0687aa6f6665e83815a8611bfda28e5a9aeb6cea6d"
+        },
+        "root": {
+          "bytes": 1716267,
+          "sha256": "9998107581eb520c01f15cbfdda0c00e3bf28e6d7fc088e548f80ce3641be5ee"
+        }
+      },
+      "root": {
+        "bytes": 1716267,
+        "path": "generated/cribshape83_1767/packets/C720-1753-fi1.root.json",
+        "sha256": "9998107581eb520c01f15cbfdda0c00e3bf28e6d7fc088e548f80ce3641be5ee"
+      }
+    },
+    "rebuilt": {
+      "packet": {
+        "bytes": 22250,
+        "path": "generated/sealcrib720_1773/preflight/historical-fi1.packet.json",
+        "sha256": "65e4297b6120704d7cfc8bb136f75c65963ce8811a2757b50f98499e3b98c687"
+      },
+      "proposal_packet": {
+        "bytes": 22017,
+        "path": "generated/sealcrib720_1773/preflight/historical-fi1.prefix.packet.json",
+        "sha256": "f8a1a2d697d8baf18ceddb0687aa6f6665e83815a8611bfda28e5a9aeb6cea6d"
+      },
+      "proposal_signature": {
+        "proposal_packet": {
+          "bytes": 22017,
+          "sha256": "f8a1a2d697d8baf18ceddb0687aa6f6665e83815a8611bfda28e5a9aeb6cea6d"
+        },
+        "root": {
+          "bytes": 1716267,
+          "sha256": "9998107581eb520c01f15cbfdda0c00e3bf28e6d7fc088e548f80ce3641be5ee"
+        }
+      },
+      "root": {
+        "bytes": 1716267,
+        "path": "generated/sealcrib720_1773/preflight/historical-fi1.root.json",
+        "sha256": "9998107581eb520c01f15cbfdda0c00e3bf28e6d7fc088e548f80ce3641be5ee"
+      }
+    }
+  },
+  "known_key": {
+    "physical": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "seeds": [
+      17730201,
+      17730831
+    ],
+    "source": {
+      "bytes": 1058204,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    }
+  },
+  "pins": {
+    "allocation_commit": "a9d73020500af1cd8f77508eb661b0e654ca2973",
+    "code_and_receipt_pins": 99,
+    "correction_commit": "6ceee4c52b5da7dfa57b20879d8ebb8b2ad0cff1",
+    "v4w_revision": "0bcc8255ca0eb40d3992ebe9c7e35d0269350870",
+    "wrapper_commit": "d77b1e751582cb007068152f003e075fe306c6a1"
+  },
+  "remaining_awake_seconds": 13499.97,
+  "status": "PASS",
+  "utc": "2026-11-25T10:29:31.035+00:00"
+}

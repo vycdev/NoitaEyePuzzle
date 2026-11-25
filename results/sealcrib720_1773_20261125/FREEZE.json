@@ -1,0 +1,303 @@
+{
+  "allocator": {
+    "bytes": 1579,
+    "path": "results/cribshape83_1767_20261125/WRAPPER_COMPATIBILITY.json",
+    "sha256": "11a5cd8f96a02a857baf97bf954babb456c0ff8c4cbc471058fcb3755ac8b806"
+  },
+  "awake_seconds": 901.907,
+  "books": {
+    "en0": {
+      "catalog": "https://www.gutenberg.org/ebooks/4969",
+      "ebook": 4969,
+      "normalized_sha256": "9272d855b34f2ca41fa029c10486c1a4fce0e91e0355357b874416e326a1eeba",
+      "source": {
+        "bytes": 862147,
+        "path": "generated/sealcrib720_1773/sources/pg4969.txt",
+        "sha256": "3f9175c7272989023d1fbd305a1b9537c508b744f943a791de8908c3d8ece1a3"
+      },
+      "title": "The Belton Estate",
+      "url": "https://raw.githubusercontent.com/GITenberg/The-Belton-Estate_4969/master/4969.txt"
+    },
+    "en1": {
+      "catalog": "https://www.gutenberg.org/ebooks/4276",
+      "ebook": 4276,
+      "normalized_sha256": "4997c57dcbf6194fb0683a5a2093e890b71da41c878cef3ba045af1787d82511",
+      "source": {
+        "bytes": 1034710,
+        "path": "generated/sealcrib720_1773/sources/pg4276.txt",
+        "sha256": "0eeef1601e32c53fb1c729caf6d5314747b8f14b72eed8cbb3bb9ed8de405fef"
+      },
+      "title": "North and South",
+      "url": "https://raw.githubusercontent.com/GITenberg/North-and-South_4276/master/4276.txt"
+    },
+    "fi0": {
+      "catalog": "https://www.gutenberg.org/ebooks/15514",
+      "ebook": 15514,
+      "normalized_sha256": "64f2d32f7ae48e0c7386018ebea1b39e9729c47698ffe75777da44459d52058d",
+      "source": {
+        "bytes": 216455,
+        "path": "generated/sealcrib720_1773/sources/pg15514.txt",
+        "sha256": "01dc7557268ca86b3d721c895dddff3d29629f31c4ee8a34f7261214a0830f2b"
+      },
+      "title": "Maaemon lapsia",
+      "url": "https://raw.githubusercontent.com/GITenberg/Maaemon-lapsiaKertomus_15514/master/15514-8.txt"
+    },
+    "fi1": {
+      "catalog": "https://www.gutenberg.org/ebooks/44207",
+      "ebook": 44207,
+      "normalized_sha256": "191b24c25535fa225143d0373dfe8418bceec7c97fcf21d3265d909d56377877",
+      "source": {
+        "bytes": 350789,
+        "path": "generated/sealcrib720_1773/sources/pg44207.txt",
+        "sha256": "d897f7d3eb59688a49d759bda384132b8e91ad717b2b34503661314d3957191a"
+      },
+      "title": "Juho Vesainen",
+      "url": "https://raw.githubusercontent.com/GITenberg/Juho-VesainenHistoriallinen-romaani_44207/master/44207-8.txt"
+    }
+  },
+  "cards": 83,
+  "clock_rule": "Checkpoint and stop for handoff at the awake cutoff. Grade after all six pushed decisions.",
+  "code": [
+    {
+      "bytes": 10474,
+      "path": "scripts/sc1773_gate.py",
+      "sha256": "52f33b89b97f70fdd6d34efc17886d5c2a81cada0ea8988b723e7bf294243333"
+    },
+    {
+      "bytes": 672,
+      "path": "scripts/sc1773_worker.py",
+      "sha256": "dc85d338f2d40da16c35e01c52395071621a23b53e3f4a63837e779c0a99372c"
+    },
+    {
+      "bytes": 3408,
+      "path": "scripts/sc1773_packets.py",
+      "sha256": "28d712981a51598ac4c79c9d6cfa39f9ec259ea158507a8aa45004e9a9153373"
+    },
+    {
+      "bytes": 12334,
+      "path": "scripts/sc1773_run.py",
+      "sha256": "f80ec496aef0fad0e561c88aadb4916c5cc5554eed6053738130e2a808fce2fc"
+    },
+    {
+      "bytes": 9394,
+      "path": "scripts/sc1773_grade.py",
+      "sha256": "f363cab70b8c7e03de952043fb754fd12381429913ddf8575fb10563e597095b"
+    }
+  ],
+  "control_rule": "Each control receives the full frozen allowance. A CPU or footprint cap is an unresolved no-key decision; a legal key fails the control.",
+  "cuts": {
+    "C": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      43,
+      0,
+      0
+    ],
+    "S": [
+      67,
+      70,
+      82,
+      69,
+      98,
+      87,
+      83,
+      84,
+      80
+    ]
+  },
+  "floor_formula": "floor(83*x/27), x=0..26; the pinned v4w floor deck ends at 79",
+  "generator": {
+    "bytes": 6139,
+    "path": "scripts/sd1716_packets.py",
+    "sha256": "80bd699c3b076ae8f04b83b7ed44e7331b4bff2280a3a77acb439f26c96c64c5"
+  },
+  "geometry": {
+    "bytes": 252692,
+    "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+    "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+  },
+  "inference": "Transfer a letter only across identical reset-anchored glyph prefixes.",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "message_order": [
+    "E1",
+    "W1",
+    "E2",
+    "W2",
+    "E3",
+    "W3",
+    "E4",
+    "W4",
+    "E5"
+  ],
+  "model": "L1249",
+  "null_pairs": {
+    "en-shuffle": "en0",
+    "fi-shuffle": "fi0"
+  },
+  "order": [
+    "en0",
+    "fi0",
+    "en-shuffle",
+    "fi-shuffle",
+    "en1",
+    "fi1"
+  ],
+  "plants": [
+    "en0",
+    "fi0",
+    "en1",
+    "fi1"
+  ],
+  "proposer": {
+    "all_scheduled_starts": 19,
+    "bridge_sweeps": {
+      "16": 6,
+      "17": 8
+    },
+    "clocks": "Telemetry only for work proposals",
+    "iterations_per_legacy_start_1_to_15": 160,
+    "nominal_total_loop_iterations": 3128,
+    "polishing_horizons": [
+      30,
+      60,
+      95,
+      135,
+      135,
+      135
+    ],
+    "polishing_row_sweeps_max": 6,
+    "shared_cap": "Run all 19 entries of this fixed vector",
+    "start_0_iterations_per_restart": 160,
+    "start_0_restarts": 3,
+    "stop_on_no_changes": true,
+    "tree_iterations": {
+      "16": [
+        12,
+        16,
+        20,
+        28
+      ],
+      "17": [
+        22,
+        54
+      ],
+      "18": [
+        24,
+        24,
+        24,
+        24
+      ]
+    }
+  },
+  "qualification": {
+    "correct_min": 1007,
+    "legal_messages": 9,
+    "plants_required": 3,
+    "plants_total": 4,
+    "shuffles_without_key": 2,
+    "total": 1027
+  },
+  "reader": {
+    "cpu_seconds": 1500,
+    "memory_limit_bytes": 5368709120,
+    "phases": [
+      [
+        "repair",
+        360
+      ],
+      [
+        "v2",
+        60
+      ],
+      [
+        "repair_v2",
+        360
+      ],
+      [
+        "engine",
+        1500
+      ]
+    ],
+    "ranked_memory_limit_bytes": 4831838208,
+    "shuffle_rule": "Spend the full allowance or reach a terminal legal key or proof. Allow the inherited 0.05 CPU-second residual threshold."
+  },
+  "readers": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    43,
+    46,
+    49,
+    52,
+    55,
+    58,
+    61,
+    64,
+    67,
+    70,
+    73,
+    76,
+    79
+  ],
+  "remaining_awake_seconds": 13498.093,
+  "report_only": "After grading, compare structural absent rows at C720 and spread 720 for every plant. For each miss, compare the selected menu and run one 600 CPU-second true-row engine replay.",
+  "residual_rule": "Both legal keys must replay the same nine ciphertexts",
+  "shuffle": "Use 1739 matched per-message shuffles, preserving all 185 background cells and every effective known prefix. Reuse all 19 proposals only if both projected inputs match.",
+  "start_order": [
+    16,
+    17,
+    18,
+    13,
+    11,
+    10,
+    12,
+    15,
+    14,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "FROZEN_BEFORE_PRIVATE_DRAW",
+  "supplied": 720,
+  "synthetic_only": true,
+  "utc": "2026-11-25T10:29:32.912+00:00",
+  "v4w": {
+    "bytes": 7472,
+    "path": "results/sealed83_840_1739_20261124/V4W_FREEZE.json",
+    "sha256": "52587c77dae0990190d7c10464e7f0e1b696cf662a25e78acc24e988ccc2cfe2"
+  },
+  "v4w_revision": "0bcc8255ca0eb40d3992ebe9c7e35d0269350870",
+  "workers": 1
+}

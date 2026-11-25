@@ -1,0 +1,38 @@
+{
+  "attempts": [
+    {
+      "awake_seconds": 635.742,
+      "error": "AssertionError([{'actual': {'path': 'generated/sealcrib720_1773/assets/sp1710_root.dylib', 'bytes': 411568, 'sha256': 'ae2c118929c250419aa832b80865267df79817f596b8ed71a53cfc1baed46043'}, 'original': {'bytes': 411568, 'path': 'generated/sealedhidden83_1723/assets/sp1710_root.dylib', 'sha256': '70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591'}, 'byte_identical': False, 'command': ['clang++', '-O3', '-std=c++17', '-Wno-deprecated-declarations', '-dynamiclib', '-I', '/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts', '/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/assets/ws1709_root.cpp', '-Wl,-install_name,generated/corehit57_1704/ch1704_root.dylib', '-o', '/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/assets/sp1710_root.dylib']}])",
+      "failed_check": "lane-local frozen native build",
+      "free_bytes": 162611200000,
+      "pins": {
+        "allocation_commit": "a9d73020500af1cd8f77508eb661b0e654ca2973",
+        "code_and_receipt_pins": 99,
+        "correction_commit": "6ceee4c52b5da7dfa57b20879d8ebb8b2ad0cff1",
+        "v4w_revision": "0bcc8255ca0eb40d3992ebe9c7e35d0269350870",
+        "wrapper_commit": "d77b1e751582cb007068152f003e075fe306c6a1"
+      },
+      "remaining_awake_seconds": 13764.258,
+      "status": "FAIL",
+      "utc": "2026-11-25T10:25:06.745+00:00"
+    },
+    {
+      "awake_seconds": 818.665,
+      "error": "AssertionError([{'actual': {'path': 'generated/sealcrib720_1773/assets/sp1710_root.dylib', 'bytes': 411568, 'sha256': 'be56d73f7a1d94fc7a966632379f843ae975931399af8f4418efab55e4ac1b29'}, 'original': {'bytes': 411568, 'path': 'generated/sealedhidden83_1723/assets/sp1710_root.dylib', 'sha256': '70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591'}, 'byte_identical': False, 'command': ['clang++', '-O3', '-std=c++17', '-Wno-deprecated-declarations', '-dynamiclib', '-I', '/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts', '/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/assets/ws1709_root.cpp', '-Wl,-install_name,/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/corehit57_1704/ch1704_root.dylib', '-o', '/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/sealcrib720_1773/assets/sp1710_root.dylib']}])",
+      "failed_check": "lane-local frozen native build",
+      "free_bytes": 162611200000,
+      "pins": {
+        "allocation_commit": "a9d73020500af1cd8f77508eb661b0e654ca2973",
+        "code_and_receipt_pins": 99,
+        "correction_commit": "6ceee4c52b5da7dfa57b20879d8ebb8b2ad0cff1",
+        "v4w_revision": "0bcc8255ca0eb40d3992ebe9c7e35d0269350870",
+        "wrapper_commit": "d77b1e751582cb007068152f003e075fe306c6a1"
+      },
+      "remaining_awake_seconds": 13581.335,
+      "status": "FAIL",
+      "utc": "2026-11-25T10:28:09.669+00:00"
+    }
+  ],
+  "resolution": "Use the byte-identical archived reader library from the published 1720 pin.",
+  "status": "RECOVERED_DURING_PREFLIGHT"
+}
