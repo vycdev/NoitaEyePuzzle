@@ -1,0 +1,293 @@
+{
+  "assets": {
+    "commands": [
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-dynamiclib",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/root-natural.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/root-natural.dylib"
+      ],
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/L1249/rank.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/L1249/rank.dylib"
+      ],
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/W4/rank.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/W4/rank.dylib"
+      ]
+    ],
+    "products": [
+      {
+        "bytes": 36268,
+        "path": "generated/jointlayout_1778/assets/root-natural.cpp",
+        "sha256": "d4a4a0c78bee51fda96c93e097945594c02f6db7f26e7c76e9d3649a8cd4507c"
+      },
+      {
+        "bytes": 388064,
+        "path": "generated/jointlayout_1778/assets/root-natural.dylib",
+        "sha256": "8f7187f32fa8ed31c24f0edd03de43c5037d9c1cb898340f8bfa35a91f8fc9e8"
+      },
+      {
+        "bytes": 34280,
+        "path": "generated/jointlayout_1778/assets/L1249/footprint",
+        "sha256": "85e1625a5d52964372102658082b50d3eada0a7fec5206be6ef1121a471b2410"
+      },
+      {
+        "bytes": 33472,
+        "path": "generated/jointlayout_1778/assets/L1249/footprint.dylib",
+        "sha256": "f3e9ca20075d754c6332d0f8936074841cb04a5e11e89b728634ef92b59100c8"
+      },
+      {
+        "bytes": 388064,
+        "path": "generated/jointlayout_1778/assets/L1249/root.dylib",
+        "sha256": "8f7187f32fa8ed31c24f0edd03de43c5037d9c1cb898340f8bfa35a91f8fc9e8"
+      },
+      {
+        "bytes": 6707,
+        "path": "generated/jointlayout_1778/assets/L1249/rank.cpp",
+        "sha256": "5f43e0cbc84cfd6fad4c03edc4e4c132a0b878fa9bd34bfa09e957199af43f39"
+      },
+      {
+        "bytes": 36456,
+        "path": "generated/jointlayout_1778/assets/L1249/rank.dylib",
+        "sha256": "0011e2c76d60c21c969068f6291dd934219b452d1477c1a1a3def2ced15f7ac2"
+      },
+      {
+        "bytes": 34280,
+        "path": "generated/jointlayout_1778/assets/W4/footprint",
+        "sha256": "85e1625a5d52964372102658082b50d3eada0a7fec5206be6ef1121a471b2410"
+      },
+      {
+        "bytes": 33472,
+        "path": "generated/jointlayout_1778/assets/W4/footprint.dylib",
+        "sha256": "f3e9ca20075d754c6332d0f8936074841cb04a5e11e89b728634ef92b59100c8"
+      },
+      {
+        "bytes": 388064,
+        "path": "generated/jointlayout_1778/assets/W4/root.dylib",
+        "sha256": "8f7187f32fa8ed31c24f0edd03de43c5037d9c1cb898340f8bfa35a91f8fc9e8"
+      },
+      {
+        "bytes": 6706,
+        "path": "generated/jointlayout_1778/assets/W4/rank.cpp",
+        "sha256": "4f5317c8f079185eadaca2fa712f02ce30e5bbf115aac0f268c30efde9970025"
+      },
+      {
+        "bytes": 36408,
+        "path": "generated/jointlayout_1778/assets/W4/rank.dylib",
+        "sha256": "ef9a062eae9763fdc772c42f226577e7fba7753f1e796742dca707a17ba77cfe"
+      }
+    ]
+  },
+  "awake_seconds": 2422.819,
+  "finite_checks": {
+    "L1249": {
+      "all_permutations": 720,
+      "legal": 86,
+      "ranked": 32
+    },
+    "W4": {
+      "all_permutations": 720,
+      "legal": 135,
+      "ranked": 32
+    }
+  },
+  "freeze": {
+    "bytes": 17847,
+    "path": "results/jointlayout_1778_20261125/FREEZE.json",
+    "sha256": "3803470b6eb6c0f6d7ea0d2f6745a1aafed949e825dbd61b47bfe2f2ad9ebdfe"
+  },
+  "remaining_awake_seconds": 10177.181,
+  "status": "READY_TO_PUSH",
+  "supplied_key_controls": {
+    "en-l1249": {
+      "independent": {
+        "exact_reencryption": true,
+        "legal_key": true,
+        "physical": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        }
+      },
+      "internal": {
+        "cnf": {
+          "clauses": 105753,
+          "literals": 291721,
+          "variables": 11693
+        },
+        "free_bytes": 146636800000,
+        "inferred": "inferred reset",
+        "open_row": 1,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "root_masks": 77771,
+        "status": "PASS",
+        "topology": {
+          "compact_direct_links": 4,
+          "emissions": 918,
+          "prefix_decks": 5,
+          "prefix_links": 4,
+          "prefix_states": 910,
+          "w4r_anchored_observations": 918,
+          "w4r_arc_prunes": 60,
+          "w4r_glyph_links": 32,
+          "w4r_path_rounds": 12,
+          "w4r_position_prunes": 2883199,
+          "w4r_two_step_anchors": 23
+        }
+      },
+      "known": {
+        "awake_cap": 160.9685784589965,
+        "awake_seconds": 42.696547917090356,
+        "cpu_cap": 85,
+        "cpu_seconds": 41.294897,
+        "end_utc": "2026-11-25T13:09:46.458+00:00",
+        "footprint_bytes": 5368709120,
+        "footprint_confirmed": true,
+        "free_bytes_before": 146636800000,
+        "log": {
+          "bytes": 100,
+          "path": "generated/jointlayout_1778/logs/joint-control-en-l1249-known.log",
+          "sha256": "8310369e8ee3a9cf3321df434a910ce72a63f5c450b3fec9a05dba95fcb4d4bd"
+        },
+        "peak_rss_bytes": 743227392,
+        "peak_sampled_threads": 1,
+        "returncode": 0,
+        "start_utc": "2026-11-25T13:09:03.761+00:00",
+        "status": "FINISHED"
+      },
+      "root": {
+        "awake_cap": 75,
+        "awake_seconds": 8.998606333974749,
+        "cpu_cap": 35,
+        "cpu_seconds": 8.112513,
+        "end_utc": "2026-11-25T13:09:03.728+00:00",
+        "footprint_bytes": 5368709120,
+        "footprint_confirmed": true,
+        "free_bytes_before": 146636800000,
+        "log": {
+          "bytes": 100,
+          "path": "generated/jointlayout_1778/logs/joint-control-en-l1249-root.log",
+          "sha256": "529dbeee8ffd8620a9221d3782f7d9b7c7cdbf06b22cbc02b069e9a9b0fb8d96"
+        },
+        "peak_rss_bytes": 184041472,
+        "peak_sampled_threads": 1,
+        "returncode": 0,
+        "start_utc": "2026-11-25T13:08:54.729+00:00",
+        "status": "FINISHED"
+      }
+    },
+    "fi-w4": {
+      "independent": {
+        "exact_reencryption": true,
+        "legal_key": true,
+        "physical": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        }
+      },
+      "internal": {
+        "cnf": {
+          "clauses": 70661,
+          "literals": 185928,
+          "variables": 16919
+        },
+        "free_bytes": 146636800000,
+        "inferred": "inferred reset",
+        "open_row": 3,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "root_masks": 77771,
+        "status": "PASS",
+        "topology": {
+          "compact_support_links": 1,
+          "emissions": 918,
+          "prefix_decks": 2,
+          "prefix_links": 1,
+          "prefix_states": 910,
+          "transport_refined_equalities": 5,
+          "transport_refinement_rounds": 1,
+          "w4r_anchored_observations": 918,
+          "w4r_arc_prunes": 0,
+          "w4r_glyph_links": 7,
+          "w4r_path_rounds": 12,
+          "w4r_position_prunes": 2612818,
+          "w4r_two_step_anchors": 60
+        }
+      },
+      "known": {
+        "awake_cap": 159.8090767499525,
+        "awake_seconds": 41.005128415999934,
+        "cpu_cap": 85,
+        "cpu_seconds": 39.188159999999996,
+        "end_utc": "2026-11-25T13:10:37.714+00:00",
+        "footprint_bytes": 5368709120,
+        "footprint_confirmed": true,
+        "free_bytes_before": 146636800000,
+        "log": {
+          "bytes": 100,
+          "path": "generated/jointlayout_1778/logs/joint-control-fi-w4-known.log",
+          "sha256": "8310369e8ee3a9cf3321df434a910ce72a63f5c450b3fec9a05dba95fcb4d4bd"
+        },
+        "peak_rss_bytes": 696369152,
+        "peak_sampled_threads": 1,
+        "returncode": 0,
+        "start_utc": "2026-11-25T13:09:56.708+00:00",
+        "status": "FINISHED"
+      },
+      "root": {
+        "awake_cap": 75,
+        "awake_seconds": 10.156136499950662,
+        "cpu_cap": 35,
+        "cpu_seconds": 8.922348999999999,
+        "end_utc": "2026-11-25T13:09:56.673+00:00",
+        "footprint_bytes": 5368709120,
+        "footprint_confirmed": true,
+        "free_bytes_before": 146636800000,
+        "log": {
+          "bytes": 100,
+          "path": "generated/jointlayout_1778/logs/joint-control-fi-w4-root.log",
+          "sha256": "529dbeee8ffd8620a9221d3782f7d9b7c7cdbf06b22cbc02b069e9a9b0fb8d96"
+        },
+        "peak_rss_bytes": 181616640,
+        "peak_sampled_threads": 1,
+        "returncode": 0,
+        "start_utc": "2026-11-25T13:09:46.517+00:00",
+        "status": "FINISHED"
+      }
+    }
+  },
+  "utc": "2026-11-25T13:10:37.827+00:00"
+}

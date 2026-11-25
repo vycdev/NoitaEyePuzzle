@@ -1,0 +1,503 @@
+{
+  "assets": {
+    "commands": [
+      [
+        "clang",
+        "-O2",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/footprint.c",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/footprint"
+      ],
+      [
+        "clang",
+        "-O2",
+        "-DSH1723_LIBRARY",
+        "-dynamiclib",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/footprint.c",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/footprint.dylib"
+      ],
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wno-deprecated-declarations",
+        "-dynamiclib",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/root.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/root.dylib"
+      ],
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/w83_1758_rank.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/jointlayout_1778/assets/rank.dylib"
+      ]
+    ],
+    "products": [
+      {
+        "bytes": 34280,
+        "path": "generated/jointlayout_1778/assets/footprint",
+        "sha256": "85e1625a5d52964372102658082b50d3eada0a7fec5206be6ef1121a471b2410"
+      },
+      {
+        "bytes": 33472,
+        "path": "generated/jointlayout_1778/assets/footprint.dylib",
+        "sha256": "f3e9ca20075d754c6332d0f8936074841cb04a5e11e89b728634ef92b59100c8"
+      },
+      {
+        "bytes": 404568,
+        "path": "generated/jointlayout_1778/assets/root.dylib",
+        "sha256": "7a1993ce746a1b6b23dba8cf74a7dbca4c3b4a2feca035c6017b6cb34dc2c197"
+      },
+      {
+        "bytes": 36408,
+        "path": "generated/jointlayout_1778/assets/rank.dylib",
+        "sha256": "e82cfebaa2096deee0fd0e4b149b1b6c39a198f8edbd072bb53ecfc9c0fdeed0"
+      }
+    ]
+  },
+  "awake_seconds": 185.966,
+  "checked_before_stage": {
+    "awake_seconds": 156.003,
+    "free_bytes": 160972800000,
+    "remaining_awake_seconds": 12443.997,
+    "status": "RUNNING",
+    "utc": "2026-11-25T12:32:51.003+00:00"
+  },
+  "controls": {
+    "en-l1249": {
+      "physical": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "universal_guard_violations": [],
+      "used_letters": 24
+    },
+    "fi-w4": {
+      "physical": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "universal_guard_violations": [],
+      "used_letters": 22
+    }
+  },
+  "data": {
+    "cases": {
+      "en-floor": {
+        "attempts": 1,
+        "book": 1874,
+        "ciphertext_sha256": "ed23ddf22d31a7513d97c7b4b4d50ebb839c0547f154e8a74b4339943d07d87f",
+        "evaluator": {
+          "bytes": 33411,
+          "path": "generated/jointlayout_1778/inputs/en-floor.truth.json",
+          "sha256": "2b502d486958c8ca80b88472905542a6913e0e616ab86e56efc3be9c353b0ca2"
+        },
+        "input": {
+          "bytes": 20306,
+          "path": "generated/jointlayout_1778/inputs/en-floor.infer.json",
+          "sha256": "5095d50deb5d118f74791ce8296724f45b44bc280909d0d5a43218494baaa303"
+        },
+        "key_seed": 3451097351297333034,
+        "law": "L1249",
+        "layout": "floor",
+        "offsets": [
+          85320,
+          93540,
+          140543,
+          119844,
+          133101,
+          129845,
+          99234,
+          43338,
+          32048,
+          85305,
+          148479,
+          149251,
+          34787,
+          70638
+        ],
+        "reader_seed": 13627112531580929835,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "seed": 13917221416334896204,
+        "stats": {
+          "doubles": 0,
+          "empty_domains": 4,
+          "flatness": 0.9987568185645839
+        }
+      },
+      "en-l1249": {
+        "attempts": 1,
+        "book": 1874,
+        "ciphertext_sha256": "3f4144567e5657c04cbc8e6216e3d6a85aa05b318aa8a04f5ae1237b829f9000",
+        "evaluator": {
+          "bytes": 33450,
+          "path": "generated/jointlayout_1778/inputs/en-l1249.truth.json",
+          "sha256": "acd453c01747c1ec2608fa12bd321faf835823578eea89b5653fe2a6f764c622"
+        },
+        "input": {
+          "bytes": 20339,
+          "path": "generated/jointlayout_1778/inputs/en-l1249.infer.json",
+          "sha256": "cc23d3065cf173cd5a2dff5fb068932b4967de7ad5d01ad342847f91e9d65281"
+        },
+        "key_seed": 415455510449514347,
+        "law": "L1249",
+        "layout": "no-adjacent",
+        "offsets": [
+          85409,
+          35433,
+          116107,
+          143012,
+          146988,
+          45195,
+          31888,
+          51409,
+          143085,
+          72583,
+          98173,
+          42556,
+          38305,
+          85448
+        ],
+        "reader_seed": 6847745586800859336,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "seed": 9832574386133802348,
+        "stats": {
+          "doubles": 0,
+          "empty_domains": 12,
+          "flatness": 0.9984420457651254
+        }
+      },
+      "en-l1249-shuffle": {
+        "ciphertext_sha256": "3f4144567e5657c04cbc8e6216e3d6a85aa05b318aa8a04f5ae1237b829f9000",
+        "input": {
+          "bytes": 20339,
+          "path": "generated/jointlayout_1778/inputs/en-l1249-shuffle.infer.json",
+          "sha256": "dc8539556ed1a15a387a1d43b54fe4ef0b6223159d3d2ac3174045f60f7e5ec1"
+        }
+      },
+      "en-w4": {
+        "attempts": 1,
+        "book": 345,
+        "ciphertext_sha256": "ce4fef3b97b6ea7e3f46158e6f368ceb6f6add86ddce0f24dde944081e3a6c01",
+        "evaluator": {
+          "bytes": 33388,
+          "path": "generated/jointlayout_1778/inputs/en-w4.truth.json",
+          "sha256": "eb5f3f879b15af82d74bf8fb6d3bc55fc394ed0bb117c827d06f60fd5fa01a0e"
+        },
+        "input": {
+          "bytes": 20288,
+          "path": "generated/jointlayout_1778/inputs/en-w4.infer.json",
+          "sha256": "c95bc211ada9b7f77ab7ed1396a2a447ad7db1d90f585fb7fef85635be7e3971"
+        },
+        "key_seed": 621777945258479689,
+        "law": "W4",
+        "layout": "no-adjacent",
+        "offsets": [
+          47132,
+          172577,
+          146465,
+          333017,
+          35087,
+          80367,
+          347388,
+          402545,
+          248628,
+          9979,
+          145601,
+          231692,
+          156697,
+          92144
+        ],
+        "reader_seed": 9037236500967668423,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "seed": 17223664485811528389,
+        "stats": {
+          "doubles": 0,
+          "empty_domains": 7,
+          "flatness": 0.9985936741258401
+        }
+      },
+      "en-w4-shuffle": {
+        "ciphertext_sha256": "ce4fef3b97b6ea7e3f46158e6f368ceb6f6add86ddce0f24dde944081e3a6c01",
+        "input": {
+          "bytes": 20288,
+          "path": "generated/jointlayout_1778/inputs/en-w4-shuffle.infer.json",
+          "sha256": "6b875f0d2d1369724fd91cd5cee6c30a6f4cd89834b0151ceda8b0a1c0d7831d"
+        }
+      },
+      "fi-floor": {
+        "attempts": 1,
+        "book": 13580,
+        "ciphertext_sha256": "b33a79e9265e9bd581cce3b07650b7cf526d26ade44fb9ce0444e11097b46184",
+        "evaluator": {
+          "bytes": 33410,
+          "path": "generated/jointlayout_1778/inputs/fi-floor.truth.json",
+          "sha256": "2ec6a45a9345d0b5a2acd8afef56b86ce421a5830e7ca8e498da304f805f34b9"
+        },
+        "input": {
+          "bytes": 20331,
+          "path": "generated/jointlayout_1778/inputs/fi-floor.infer.json",
+          "sha256": "c6f38da137ddff6bd2ecff1f1dda7751e90d2f6378d310d8f5612ba365554f4f"
+        },
+        "key_seed": 8254785594199908799,
+        "law": "W4",
+        "layout": "floor",
+        "offsets": [
+          52552,
+          60333,
+          20660,
+          66912,
+          11847,
+          59296,
+          7016,
+          67556,
+          49366,
+          67272,
+          34371,
+          10002,
+          45081,
+          1560
+        ],
+        "reader_seed": 8286601887202269209,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "seed": 8093962050311875601,
+        "stats": {
+          "doubles": 0,
+          "empty_domains": 4,
+          "flatness": 0.9988623826131827
+        }
+      },
+      "fi-l1249": {
+        "attempts": 1,
+        "book": 13663,
+        "ciphertext_sha256": "53126d51f6391a89668c00c13a17a28b5b19639eb5fe6e38ece8a84c9ab230b3",
+        "evaluator": {
+          "bytes": 33375,
+          "path": "generated/jointlayout_1778/inputs/fi-l1249.truth.json",
+          "sha256": "a46969a2feaf5c9a67119d69004fe0140a656225775fc7f0ce4c5fa2b886a04b"
+        },
+        "input": {
+          "bytes": 20271,
+          "path": "generated/jointlayout_1778/inputs/fi-l1249.infer.json",
+          "sha256": "7540a0d2f9d567f4bfb6bc0e4a0dfd003d9bc6d4b6fdacfbb5dc3873493f31e6"
+        },
+        "key_seed": 9114383423603544533,
+        "law": "L1249",
+        "layout": "no-adjacent",
+        "offsets": [
+          157209,
+          15464,
+          133893,
+          4000,
+          141010,
+          415,
+          101869,
+          131177,
+          22470,
+          1768,
+          64064,
+          158209,
+          102287,
+          132973
+        ],
+        "reader_seed": 7445665862789953202,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "seed": 9802230514092951454,
+        "stats": {
+          "doubles": 0,
+          "empty_domains": 11,
+          "flatness": 0.9988086409157142
+        }
+      },
+      "fi-l1249-shuffle": {
+        "ciphertext_sha256": "53126d51f6391a89668c00c13a17a28b5b19639eb5fe6e38ece8a84c9ab230b3",
+        "input": {
+          "bytes": 20271,
+          "path": "generated/jointlayout_1778/inputs/fi-l1249-shuffle.infer.json",
+          "sha256": "621e85856550c47bd639eb980e514213fdfa2ef87516e5924dd269c5f2cbc419"
+        }
+      },
+      "fi-w4": {
+        "attempts": 1,
+        "book": 13580,
+        "ciphertext_sha256": "fbf510bec0150863d820c4e27cc2b5508d55be70219f8cbc7c803b1a636535d3",
+        "evaluator": {
+          "bytes": 33410,
+          "path": "generated/jointlayout_1778/inputs/fi-w4.truth.json",
+          "sha256": "9f0c49ad22d8d5963d6c8cabf66e1f1db4d8130598d5073987041ed8b1ae223f"
+        },
+        "input": {
+          "bytes": 20312,
+          "path": "generated/jointlayout_1778/inputs/fi-w4.infer.json",
+          "sha256": "9a3ad66d7d604ac7c13ab02187a3fa6e1944fb9ec6d80f1f41218dbfc8e33d8d"
+        },
+        "key_seed": 9002193147517123566,
+        "law": "W4",
+        "layout": "no-adjacent",
+        "offsets": [
+          49156,
+          20375,
+          70009,
+          44864,
+          20295,
+          66395,
+          70761,
+          26328,
+          69209,
+          34605,
+          63683,
+          46264,
+          17739,
+          4933
+        ],
+        "reader_seed": 16242105812578761291,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "seed": 10298331109965945538,
+        "stats": {
+          "doubles": 0,
+          "empty_domains": 8,
+          "flatness": 0.9986435771306323
+        }
+      },
+      "fi-w4-shuffle": {
+        "ciphertext_sha256": "fbf510bec0150863d820c4e27cc2b5508d55be70219f8cbc7c803b1a636535d3",
+        "input": {
+          "bytes": 20312,
+          "path": "generated/jointlayout_1778/inputs/fi-w4-shuffle.infer.json",
+          "sha256": "afb5d4be4651327c71ff28bd2710aa98d3db1e5a5eabe5a21ad3bab834ae8e2c"
+        }
+      }
+    },
+    "historical_draws": {
+      "bytes": 8746,
+      "path": "results/layoutread_1776_20261125/DRAWS.json",
+      "sha256": "7b9789020cf72250ccbe25515a81d0f6163d32e12658a6128c0e064f6e648e6d"
+    },
+    "protocol": {
+      "bytes": 13817,
+      "path": "results/layoutread_1776_20261125/PROTOCOL.json",
+      "sha256": "dbc9c500b03999211529613cd870a96683252c448e8e92ce90ab1d178859f51c"
+    },
+    "sources": {
+      "en0": {
+        "author": "E. Nesbit",
+        "catalog": "https://www.gutenberg.org/ebooks/1874",
+        "fetch_url": "https://mirrors.xmission.com/gutenberg/1/8/7/1874/1874-0.txt",
+        "id": 1874,
+        "language": "en",
+        "normalized_chars": 307572,
+        "normalized_sha256": "efb8ccdd9cca70e502969158c81e8047811cdf4643cc95062c87d77b1457e8c8",
+        "raw": {
+          "bytes": 363331,
+          "path": "generated/jointlayout_1778/sources/pg1874.txt",
+          "sha256": "4847f211c6416621f7e74afe24d3e7e7d7182a8821fb989abf85d92b86b88b5e"
+        },
+        "title": "The Railway Children"
+      },
+      "en1": {
+        "author": "Bram Stoker",
+        "catalog": "https://www.gutenberg.org/ebooks/345",
+        "fetch_url": "https://mirrors.xmission.com/gutenberg/3/4/345/345-0.txt",
+        "id": 345,
+        "language": "en",
+        "normalized_chars": 806650,
+        "normalized_sha256": "05babc3fec3a7e0061148d9afc7bd672c11e0b1c85dfb1c5becf1d98b68cfc6e",
+        "raw": {
+          "bytes": 870683,
+          "path": "generated/jointlayout_1778/sources/pg345.txt",
+          "sha256": "8cf05c0f0ac5b282d84f2fb36dbccd744bdb5bce7b5612438a63b43cbe27b472"
+        },
+        "title": "Dracula"
+      },
+      "fi0": {
+        "author": "Juhani Aho",
+        "catalog": "https://www.gutenberg.org/ebooks/13663",
+        "fetch_url": "https://mirrors.xmission.com/gutenberg/1/3/6/6/13663/13663-0.txt",
+        "id": 13663,
+        "language": "fi",
+        "normalized_chars": 342525,
+        "normalized_sha256": "64dc066576ea499b32e12b0efcbb262c85a9205c348adf2370c4d0adb5cbb59e",
+        "raw": {
+          "bytes": 388096,
+          "path": "generated/jointlayout_1778/sources/pg13663.txt",
+          "sha256": "c5c28f89ca6bfc712d5d4d4c48a8cf0c085251ca3c1d511724be0541338ea64c"
+        },
+        "title": "Papin rouva"
+      },
+      "fi1": {
+        "author": "Juhani Aho",
+        "catalog": "https://www.gutenberg.org/ebooks/13580",
+        "fetch_url": "https://mirrors.xmission.com/gutenberg/1/3/5/8/13580/13580-0.txt",
+        "id": 13580,
+        "language": "fi",
+        "normalized_chars": 142205,
+        "normalized_sha256": "6ef9b8c2cd59ef2a0f374a61585bed0651b6a52f242970b55865c57286a0261f",
+        "raw": {
+          "bytes": 158104,
+          "path": "generated/jointlayout_1778/sources/pg13580.txt",
+          "sha256": "76d629faf3248beb86617e3d4e735aed26d8bd70b8cd62da222d33ad63784919"
+        },
+        "title": "Helsinkiin"
+      }
+    }
+  },
+  "free_bytes": 160972800000,
+  "prior_scope": {
+    "1313_and_1318": 43,
+    "1452_and_1455": 29,
+    "1776": "83 cards, layout only; joint stage never launched",
+    "match": "No earlier exact test of the 83-card joint layout/moves rung found in IDEAS or the map"
+  },
+  "remaining_awake_seconds": 12414.034,
+  "status": "PASS",
+  "utc": "2026-11-25T12:33:20.966+00:00"
+}
