@@ -1,0 +1,76 @@
+{
+  "awake_seconds": 597.478,
+  "budget": 1500,
+  "events": [
+    {
+      "arm": "single-row",
+      "cpu_seconds": 4.17304,
+      "enumerated_product": 0,
+      "freed": [
+        8
+      ],
+      "method": "native prefix",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 4.23346,
+      "enumerated_product": 1,
+      "freed": [
+        15
+      ],
+      "method": "finite narrowed rows",
+      "verdict": "SAT"
+    }
+  ],
+  "fallback": null,
+  "forced_rows": [],
+  "full_allowance": false,
+  "method": "finite narrowed rows",
+  "new_proposal_starts": 0,
+  "pair_count": 49,
+  "reader_cpu_seconds": 12.593806,
+  "remaining_awake_seconds": 12002.522,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true
+  },
+  "rows_freed": [
+    15
+  ],
+  "solver": {
+    "bytes": 42319,
+    "path": "generated/w4repair_1784/solve/fi-A.reader.json",
+    "sha256": "b0f4c8e59a444d3845be7c69a07a32fab5f29e94f15acdcd7c5adc29b3e30369"
+  },
+  "status": "CERTIFIED",
+  "timing": {
+    "awake_seconds": 13.073643,
+    "cap_cpu_seconds": 1491,
+    "cpu_seconds": 12.593806,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 144588800000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1491.000000",
+    "log": {
+      "bytes": 102,
+      "path": "generated/w4repair_1784/logs/fi-A.1795620474345374000.log",
+      "sha256": "dfa9637f8c80aef570facd2201b6eca103d39e6d5e4aa34efc952013cc77185c"
+    },
+    "peak_rss_bytes": 428867584,
+    "peak_sampled_lifetime_footprint_bytes": 388334360,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T15:28:07.475+00:00",
+  "witness": {
+    "bytes": 33193,
+    "path": "generated/w4repair_1784/solve/fi-A.reader.key.json",
+    "sha256": "53fd598c2f6b11a177b310d17768773fdc7eecb75a3ed047c84f97bd17e372a8"
+  }
+}

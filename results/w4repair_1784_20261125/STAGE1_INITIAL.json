@@ -1,0 +1,79 @@
+{
+  "awake_seconds": 2192.259,
+  "developed": 1,
+  "grades": {
+    "en-A-shuffle": {
+      "legal_key": false,
+      "status": "SILENT"
+    },
+    "en1": {
+      "certificate": null,
+      "correct": null,
+      "oracle": {
+        "full_text_reconstructed": true,
+        "menu": {
+          "absent_from_all_starts": [
+            25
+          ],
+          "complete_start_indices": [],
+          "method": "Inspect frozen menus and recorded branches only",
+          "obstruction": "PLANTED_ROW_ABSENT_FROM_ACTIVE_MENU",
+          "qualifying_repair_returned": false,
+          "radius": 6,
+          "repair": {
+            "repair": {
+              "branch_verdicts_freeing_all_wrong_rows": [],
+              "exact_branches": 45,
+              "lower_bound": 2,
+              "status": "CPU_CAP"
+            },
+            "repair_v2": {
+              "branch_verdicts_freeing_all_wrong_rows": [],
+              "exact_branches": 45,
+              "lower_bound": 2,
+              "status": "CPU_CAP"
+            }
+          },
+          "reranked": null,
+          "selected": {
+            "absent": [
+              25
+            ],
+            "outside_exact_repair_radius": false,
+            "present_not_selected": [
+              16
+            ],
+            "wrong": [
+              16,
+              25
+            ]
+          }
+        },
+        "planted_rows_file_still_locked": true,
+        "status": "ARCHIVED_SPLIT"
+      },
+      "status": "MISS"
+    },
+    "fi-A": {
+      "certificate": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [],
+        "reverse": true,
+        "text_sha256": "d7336906f9c3eef6e6ebdbb12b858629f9359d922351ccaaeb9d48379f49d073"
+      },
+      "correct": 1027,
+      "status": "PASS"
+    }
+  },
+  "reader_budget_cpu_seconds": 1500,
+  "remaining_awake_seconds": 10407.741,
+  "shuffle_silent": true,
+  "status": "PARTIAL",
+  "utc": "2026-11-25T15:54:42.254+00:00"
+}

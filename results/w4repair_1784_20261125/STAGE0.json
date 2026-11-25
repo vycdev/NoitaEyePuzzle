@@ -1,0 +1,96 @@
+{
+  "awake_seconds": 548.476,
+  "certificate": {
+    "ciphertext_equivalent": true,
+    "correct": 1027,
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "qualifies": true,
+    "residuals": [],
+    "reverse": true,
+    "text_sha256": "f6de211ccba71e104b95131f391232db19af71d3644205ebf4c236f96feff279"
+  },
+  "en_A": {
+    "events": [],
+    "fallback": null,
+    "forced_rows": [],
+    "full_allowance": false,
+    "method": "physical reset replay",
+    "pair_count": 325,
+    "reader_cpu_seconds": 23.281,
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "rows_freed": [],
+    "solver": {
+      "bytes": 41335,
+      "path": "generated/w4repair_1784/solve/en-A.reader.json",
+      "sha256": "6f044d9bd8a636c98cf05027d7edc6ee1700c138f222103e06287bed9707149c"
+    },
+    "status": "CERTIFIED",
+    "timing": {
+      "awake_seconds": 24.242931,
+      "cap_cpu_seconds": 1491,
+      "cpu_seconds": 23.281,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 144588800000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1491.000000",
+      "log": {
+        "bytes": 102,
+        "path": "generated/w4repair_1784/logs/en-A.1795620414084397000.log",
+        "sha256": "dfa9637f8c80aef570facd2201b6eca103d39e6d5e4aa34efc952013cc77185c"
+      },
+      "peak_rss_bytes": 397623296,
+      "peak_sampled_lifetime_footprint_bytes": 357237504,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "witness": {
+      "bytes": 33184,
+      "path": "generated/w4repair_1784/solve/en-A.reader.key.json",
+      "sha256": "f573f11017ae294864a36c018eb9b6e01b5fb28e19b844a72c503392ca5f62b1"
+    }
+  },
+  "new_root_timing": {
+    "awake_seconds": 8.570655,
+    "cap_cpu_seconds": 100,
+    "cpu_seconds": 8.225201,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 144588800000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=100.000000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/w4repair_1784/logs/en-A-sound-root.1795620405148522000.log",
+      "sha256": "4ad5101fd45b292bb446b465e1fddd0c8504fe636f56debf453b71cf3a3189d0"
+    },
+    "peak_rss_bytes": 169492480,
+    "peak_sampled_lifetime_footprint_bytes": 128369264,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "old_regression": {
+    "bytes": 723,
+    "path": "results/w4repair_1784_20261125/OLD_REGRESSION.json",
+    "sha256": "b0f67a67cf7a785b272b712b04302b286c8a6355ff5cc68b3d120ba39855b490"
+  },
+  "remaining_awake_seconds": 12051.524,
+  "rules": {
+    "bytes": 2101,
+    "path": "results/w4repair_1784_20261125/RULE_CHECKS.json",
+    "sha256": "6e125ec3b19436bdf32fb79b364ed1e9f490ae72385acaf32ff7f02dc63c59ea"
+  },
+  "status": "PASS",
+  "utc": "2026-11-25T15:27:18.473+00:00"
+}

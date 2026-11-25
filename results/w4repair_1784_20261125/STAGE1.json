@@ -1,0 +1,87 @@
+{
+  "awake_seconds": 3378.969,
+  "decisions": {
+    "en-A-shuffle": {
+      "bytes": 1899,
+      "path": "results/w4repair_1784_20261125/EXTENDED_en-A-shuffle.json",
+      "sha256": "e3f500b7123ab0e0d886cc7136dc9780824c5128a61d9cc8cde8a5aa93b1d7c8"
+    },
+    "en1": {
+      "bytes": 6773,
+      "path": "results/w4repair_1784_20261125/EXTENDED_en1.json",
+      "sha256": "95d075b79302f8664fcd024600ac183c24d5c8581ac8cd834780e194b5ffc613"
+    },
+    "fi-A": {
+      "bytes": 1977,
+      "path": "results/w4repair_1784_20261125/DEV_fi-A.json",
+      "sha256": "be88e829f1c159cadb886ef5dc4f024b2e8c2bb71f2807218820bf16edb06781"
+    }
+  },
+  "developed": 2,
+  "extension": {
+    "bytes": 685,
+    "path": "results/w4repair_1784_20261125/EXTENSION_GUARD.json",
+    "sha256": "aafb2226de39a58303159e4ceab6eb9428f6796db90b81fac178c913f90a4834"
+  },
+  "grades": {
+    "en-A-shuffle": {
+      "legal_key": false,
+      "status": "SILENT"
+    },
+    "en1": {
+      "certificate": {
+        "ciphertext_equivalent": true,
+        "correct": 1025,
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [
+          [
+            5,
+            117,
+            8,
+            9
+          ],
+          [
+            6,
+            114,
+            1,
+            0
+          ]
+        ],
+        "reverse": true,
+        "text_sha256": "55bc639b26300a2fbb248ffe6cf24f9e7962882ef9109783e343556998fa87fd"
+      },
+      "correct": 1025,
+      "status": "PASS"
+    },
+    "fi-A": {
+      "certificate": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [],
+        "reverse": true,
+        "text_sha256": "d7336906f9c3eef6e6ebdbb12b858629f9359d922351ccaaeb9d48379f49d073"
+      },
+      "correct": 1027,
+      "status": "PASS"
+    }
+  },
+  "initial": {
+    "bytes": 2079,
+    "path": "results/w4repair_1784_20261125/STAGE1_INITIAL.json",
+    "sha256": "63dffb79e02b535fa70331bd28841d067bc78d81507a8e1d7aee2410884e39bf"
+  },
+  "reader_budget_cpu_seconds": 2400,
+  "remaining_awake_seconds": 9221.031,
+  "shuffle_silent": true,
+  "status": "PASS",
+  "utc": "2026-11-25T16:14:28.960+00:00"
+}
