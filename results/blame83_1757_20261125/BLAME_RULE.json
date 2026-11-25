@@ -1,0 +1,84 @@
+{
+  "awake_seconds": 1387.496,
+  "baseline_phase_caps": [
+    [
+      "repair",
+      360
+    ],
+    [
+      "v2",
+      60
+    ],
+    [
+      "repair_v2",
+      360
+    ],
+    [
+      "engine",
+      1500
+    ]
+  ],
+  "budget_cpu_seconds": 1500,
+  "development_order": [
+    "en1",
+    "fi1",
+    "fi0",
+    "open-en720",
+    "en-shuffle",
+    "fi-shuffle",
+    "open-shuffle720",
+    "en0"
+  ],
+  "k": 4,
+  "remaining_awake_seconds": 11212.504,
+  "replay_scorer": {
+    "bytes": 33560,
+    "path": "generated/blame83_1757/assets/b83_1757_score.dylib",
+    "sha256": "5455c07c862483578fc2459033a2de960eca0e7af49f17f4117be6e97d3c4591"
+  },
+  "score": "Measure exact contiguous replay for the actual reader proposals and the same proposals with single-letter menu rows promoted by physical replay. Keep the longest trace, breaking ties in original, v2, original-promoted, v2-promoted order. For each message, perturb one move use on the failed glyph's path since its last observation. An allowed destination must reach the failed reader through the unchanged intervening action sequence. Take the greatest preserved-prefix extension, capped at 12 reads per message and letter. Discount contributions by inverse square root of distance and multiply by 0.25 for supplied actions. Add 0.05 times the best relaxed reachability weight and divide by the square root of one plus the letter's supplied transition count. Break ties by frozen reader core counts, hidden replay occurrences and ascending letter number. Fixed rows go last and are ineligible.",
+  "scripts": [
+    {
+      "bytes": 9345,
+      "path": "scripts/b83_1757_baseline.py",
+      "sha256": "8bcc3c8ccaaca732256027cee4e73a021f12cedb4db8ce4a8d15ffee1e0063c6"
+    },
+    {
+      "bytes": 7039,
+      "path": "scripts/b83_1757_check.py",
+      "sha256": "ff9bc31ca3e6b9162bc5ef63362defb4ed3c1ddf196010c6547a413a86dcc25b"
+    },
+    {
+      "bytes": 5551,
+      "path": "scripts/b83_1757_common.py",
+      "sha256": "907d37597890b5f06767c5574698a803acd1f5436c7ab58ed7e0227c220cb014"
+    },
+    {
+      "bytes": 7350,
+      "path": "scripts/b83_1757_develop.py",
+      "sha256": "8b02d79ed120279d87e310d1e4a6c8726d761df32a0fbf278867987dc7261a06"
+    },
+    {
+      "bytes": 4503,
+      "path": "scripts/b83_1757_run.py",
+      "sha256": "d7d52c520dff4469fbe97f41a268374755264ca6fedb6bb9c5b4d7eb8407eca9"
+    },
+    {
+      "bytes": 2283,
+      "path": "scripts/b83_1757_score.cpp",
+      "sha256": "27cb128efd6c4a1090d29048012c1059012e2de57f62dc4c8141a9d754cd805c"
+    },
+    {
+      "bytes": 12783,
+      "path": "scripts/b83_1757_worker.py",
+      "sha256": "b0957127ad98629c5a0ee8934ba59f1266281848e63eb4890e0fd1954d88afef"
+    }
+  ],
+  "status": "FROZEN_BEFORE_BLAME_GRADING",
+  "utc": "2026-11-25T04:01:33.257+00:00",
+  "v4w": {
+    "bytes": 7472,
+    "path": "results/sealed83_840_1739_20261124/V4W_FREEZE.json",
+    "sha256": "52587c77dae0990190d7c10464e7f0e1b696cf662a25e78acc24e988ccc2cfe2"
+  }
+}
