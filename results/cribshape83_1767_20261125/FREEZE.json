@@ -1,0 +1,268 @@
+{
+  "allocation_inputs": "Message lengths and order only. S960 is the inherited 1723 standard.",
+  "awake_seconds": 463.491,
+  "cards": 83,
+  "code": [
+    {
+      "bytes": 20013,
+      "path": "scripts/cs1767_run.py",
+      "sha256": "f006f43e2bc92104c831f3bcbf16157f987311497fefdd4776cfe6d30850e4b7"
+    },
+    {
+      "bytes": 1437,
+      "path": "scripts/cs1767_worker.py",
+      "sha256": "f22786d1272bfe02564225bb2565e038ab58fef5d9618e7870ad332c11f85cb9"
+    },
+    {
+      "bytes": 9541,
+      "path": "scripts/cs1767_packets.py",
+      "sha256": "b389619c4ab5d0c6197146c52e843ec229cfe2d2c1527fd3197d152c0b425032"
+    }
+  ],
+  "cuts": {
+    "720": {
+      "C": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        43,
+        0,
+        0
+      ],
+      "S": [
+        67,
+        70,
+        82,
+        69,
+        98,
+        87,
+        83,
+        84,
+        80
+      ]
+    },
+    "840": {
+      "C": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        45,
+        0
+      ],
+      "S": [
+        78,
+        81,
+        96,
+        81,
+        114,
+        102,
+        97,
+        98,
+        93
+      ]
+    },
+    "960": {
+      "C": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        46
+      ],
+      "S": [
+        92,
+        95,
+        110,
+        94,
+        127,
+        115,
+        110,
+        111,
+        106
+      ]
+    }
+  },
+  "diagnostic_receipt": {
+    "bytes": 26551,
+    "path": "results/bracket83_1749_20261125/SESSION2_DIAGNOSTICS.json",
+    "sha256": "e0c776b308d787b14deb0037772419d5579c712ee35aa741e9896e23d88c7d72"
+  },
+  "extra_clues": "Infer a letter only when its entire glyph prefix matches an explicitly supplied path.",
+  "input_receipts": {
+    "1739": [
+      {
+        "bytes": 8901,
+        "path": "results/sealed83_840_1739_20261124/SEALED_INPUTS.json",
+        "sha256": "1cd671e52e58fe8aec1289c6ba6d23be2afd455f662f39144cd83206584d9492"
+      },
+      {
+        "bytes": 6678,
+        "path": "results/sealed83_840_1739_20261124/GRADE.json",
+        "sha256": "6e34f0d0b3ccd71d528f1cfc9189774381e9a9e5b1f770f323d322386a5ea31f"
+      }
+    ],
+    "1753": [
+      {
+        "bytes": 8902,
+        "path": "results/bracket83_1749_20261125/SEALED_INPUTS.json",
+        "sha256": "d79d115d08c1ba7c04d96335755c35c09d7676fe35a821125c9c1d637b9a07c5"
+      },
+      {
+        "bytes": 5034,
+        "path": "results/bracket83_1749_20261125/GRADE.json",
+        "sha256": "f47f4cb068329f0b4948dce5e51e7d0aae4496dca132ecb70b9bf03a5baaaa86"
+      }
+    ]
+  },
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "message_order": [
+    "E1",
+    "W1",
+    "E2",
+    "W2",
+    "E3",
+    "W3",
+    "E4",
+    "W4",
+    "E5"
+  ],
+  "model": "L1249",
+  "order_rule": "Ascending effective absent-row count then hidden-only alphabet count, then en0 before fi0.",
+  "pilot_rule": "Inspect the selected first proposal before reading; report hidden-only menu ranks and their provenance. Keep the second case if no row can be tested, or if its effective absent-row count is lower or its absent row set differs. Otherwise hold it if all tested planted rows are missing.",
+  "proposer": {
+    "all_scheduled_starts": 19,
+    "bridge_sweeps": {
+      "16": 6,
+      "17": 8
+    },
+    "clocks": "Telemetry only for work proposals",
+    "iterations_per_legacy_start_1_to_15": 160,
+    "nominal_total_loop_iterations": 3128,
+    "polishing_horizons": [
+      30,
+      60,
+      95,
+      135,
+      135,
+      135
+    ],
+    "polishing_row_sweeps_max": 6,
+    "shared_cap": "Run all 19 entries of this fixed vector",
+    "start_0_iterations_per_restart": 160,
+    "start_0_restarts": 3,
+    "stop_on_no_changes": true,
+    "tree_iterations": {
+      "16": [
+        12,
+        16,
+        20,
+        28
+      ],
+      "17": [
+        22,
+        54
+      ],
+      "18": [
+        24,
+        24,
+        24,
+        24
+      ]
+    }
+  },
+  "pure_predictor": "Count non-fixed rows without a known following emission, separately from menus.",
+  "qualification": {
+    "correct_min": 1007,
+    "legal_replay_messages": 9,
+    "residuals": "Both complete texts must re-encrypt under legal keys to the same glyphs."
+  },
+  "reader": {
+    "cpu_seconds": 1500,
+    "memory_limit_bytes": 5368709120,
+    "phases": [
+      [
+        "repair",
+        360
+      ],
+      [
+        "v2",
+        60
+      ],
+      [
+        "repair_v2",
+        360
+      ],
+      [
+        "engine",
+        1500
+      ]
+    ],
+    "ranked_memory_limit_bytes": 4831838208,
+    "shuffle_rule": "Spend the full allowance or reach a terminal legal key or proof. Allow the inherited 0.05 CPU-second residual threshold."
+  },
+  "remaining_awake_seconds": 12136.509,
+  "reserved_packets_opened": false,
+  "shuffle": {
+    "rule": "First qualifying C840 plant only. Use its effective protected prefixes plus the inherited 185 fixed-background cells. Leave whole messages unchanged. Reuse proposal only when both proposer input hashes match.",
+    "seed": 1767840
+  },
+  "stage0_control": "1753 en1 exact planted rows and reset names from the archived certified oracle; one raw mixed-prefix native start and a known-key reader adapter replay.",
+  "stage3_rule": "If 2/2 at C840, run 1753 en1 and fi1 at C720. If 0/2, run 1739 en0 at C960.",
+  "start_order": [
+    16,
+    17,
+    18,
+    13,
+    11,
+    10,
+    12,
+    15,
+    14,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "FROZEN_BEFORE_ANY_SOLVER_RUN",
+  "supplied_totals": [
+    720,
+    840,
+    960
+  ],
+  "synthetic_only": true,
+  "utc": "2026-11-25T08:01:23.491+00:00",
+  "v4w": {
+    "bytes": 7472,
+    "path": "results/sealed83_840_1739_20261124/V4W_FREEZE.json",
+    "sha256": "52587c77dae0990190d7c10464e7f0e1b696cf662a25e78acc24e988ccc2cfe2"
+  },
+  "v4w_revision": "0bcc8255ca0eb40d3992ebe9c7e35d0269350870",
+  "workers": 1
+}
