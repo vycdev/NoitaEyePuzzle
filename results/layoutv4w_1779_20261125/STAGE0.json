@@ -1,0 +1,110 @@
+{
+  "awake_seconds": 1596.617,
+  "controls": {
+    "bytes": 2769,
+    "path": "results/layoutv4w_1779_20261125/ROUND_TRIPS.json",
+    "sha256": "cb39e0f223e29703156025d466ccb5edfd4e0d70d77c236b1e1bca574c14087b"
+  },
+  "floor": {
+    "bytes": 6817,
+    "path": "results/layoutv4w_1779_20261125/FLOOR.json",
+    "sha256": "be999c918e8c6c409777ec463f69a3e49afdfd18cbf63d3436c62380dbf41105"
+  },
+  "oracle": {
+    "correct": 1027,
+    "excluded_rows": [],
+    "excluded_used_rows": 0,
+    "inputs": [
+      {
+        "bytes": 48692,
+        "path": "generated/layoutv4w_1779/inputs/EN-control-oracle.packet.json",
+        "sha256": "5f377fd6d201346d08841ace6e62fb37b4b9df31b6f71b998c97441c5f1749c9"
+      },
+      {
+        "bytes": 1173858,
+        "path": "generated/layoutv4w_1779/inputs/EN-control-oracle.root.json",
+        "sha256": "2343abc2b0d86c05c1022e34c4ddbe59036ad321e33049b01dd6430d9daa3c4b"
+      },
+      {
+        "bytes": 50780,
+        "path": "generated/layoutv4w_1779/inputs/EN-control-oracle.proposal.json",
+        "sha256": "bed110aff82614a0d1547ae061b54f11a2e82bdc7ad3d162254a1dde0aa29395"
+      }
+    ],
+    "output": {
+      "bytes": 47728,
+      "path": "generated/layoutv4w_1779/workers/EN-control-oracle.engine.json",
+      "sha256": "95d9cfddb0d755cbd2709dc0197b13283944ac94467c1843495c7c39fe235112"
+    },
+    "qualifies": true,
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "reset_hint": "Identity permutation independent of the plant",
+    "root_cpu_seconds": 0.625111,
+    "root_status": "ROOT_COMPLETE",
+    "status": "REPLAY",
+    "supplied_reset_names": 0,
+    "supplied_rows": 27,
+    "timing": {
+      "awake_seconds": 11.546626,
+      "cap_cpu_seconds": 1500,
+      "cpu_seconds": 10.903503,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 4831838208,
+      "footprint_samples": 20,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=4831838208 CPU=1500.000000",
+      "log": {
+        "bytes": 102,
+        "path": "generated/layoutv4w_1779/workers/EN-control-oracle.engine.1795616082015570000.log",
+        "sha256": "6c129f35521007d8b9b2ef8c77cc6763482ccf21e5f86ce21ebad941f34ad137"
+      },
+      "peak_rss_bytes": 190955520,
+      "peak_sampled_lifetime_footprint_bytes": 149717640,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "total_used_rows": 25,
+    "used_rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26
+    ]
+  },
+  "oracle_case": "EN-control",
+  "pins": {
+    "bytes": 24807,
+    "path": "results/layoutv4w_1779_20261125/PINS.json",
+    "sha256": "a5fa8f0734d1a6ffe1b40fbcfeebb79bb15ebf8b0bfdfff9fd9af64a0600436e"
+  },
+  "remaining_awake_seconds": 11003.383,
+  "status": "PASS",
+  "utc": "2026-11-25T14:14:53.618+00:00"
+}
