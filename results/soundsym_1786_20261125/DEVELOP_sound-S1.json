@@ -1,0 +1,695 @@
+{
+  "awake_seconds": 5183.198,
+  "cases": {
+    "1753-en1": {
+      "attempts": [
+        {
+          "arm": "incumbents_physical",
+          "cpu_seconds": 0.03315800000000024,
+          "nodes": 85,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.012078999999999951,
+          "letter": 9,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011454999999999771,
+          "letter": 23,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011352000000000473,
+          "letter": 25,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011282999999998822,
+          "letter": 9,
+          "menu_rank": 3,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011084000000000316,
+          "letter": 23,
+          "menu_rank": 3,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.012726000000000681,
+          "letter": 25,
+          "menu_rank": 3,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 101,
+          "cnf": {
+            "clauses": 4210344,
+            "literals": 12114977,
+            "variables": 491628
+          },
+          "cpu_seconds": 90.11801799999999,
+          "models": 1,
+          "replay_failures": 2,
+          "sat": {
+            "conflicts": 25365,
+            "decisions": 182125,
+            "propagations": 75420558,
+            "restarts": 820
+          },
+          "status": "UNSAT",
+          "topology": {
+            "adjacent_clauses": 864,
+            "collapsed_suffix_links": 1,
+            "compact_direct_links": 570,
+            "compact_swap_links": 32,
+            "emissions": 652,
+            "mux_routes": 32,
+            "prefix_decks": 563,
+            "prefix_links": 562,
+            "prefix_states": 603,
+            "suffix_links": 40
+          }
+        }
+      ],
+      "cpu_seconds": 101.636678,
+      "grade": {
+        "correct": null,
+        "messages": 0,
+        "qualifies": false
+      },
+      "output": {
+        "bytes": 2800,
+        "path": "generated/soundsym_1786/workers/dev-sound-S1-1753-en1.json",
+        "sha256": "a9493a1a2a819ed2e8eae90d3afc06a8386214d607e1092d29eb5f1da6c03396"
+      },
+      "selected": [
+        16
+      ],
+      "status": "RESTRICTED_UNSAT",
+      "timing": {
+        "awake_seconds": 104.184477,
+        "cap_cpu_seconds": 600,
+        "cpu_seconds": 101.636678,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 142950400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/soundsym_1786/workers/dev-sound-S1-1753-en1.1795628483682670000.log",
+          "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+        },
+        "peak_rss_bytes": 2122874880,
+        "peak_sampled_footprint_bytes": 1277134648,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    },
+    "1753-en1-shuffle": {
+      "attempts": [
+        {
+          "arm": "incumbents_physical",
+          "cpu_seconds": 0.030825999999999354,
+          "nodes": 85,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011374999999999247,
+          "letter": 16,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011122000000000298,
+          "letter": 23,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.010875999999999664,
+          "letter": 25,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011162999999999812,
+          "letter": 16,
+          "menu_rank": 3,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011872000000000327,
+          "letter": 23,
+          "menu_rank": 3,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.012090999999999852,
+          "letter": 25,
+          "menu_rank": 3,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 84,
+          "cnf": {
+            "clauses": 3115036,
+            "literals": 8957476,
+            "variables": 391680
+          },
+          "cpu_seconds": 72.714578,
+          "models": 0,
+          "replay_failures": 0,
+          "sat": {
+            "conflicts": 21257,
+            "decisions": 139279,
+            "propagations": 63621296,
+            "restarts": 981
+          },
+          "status": "UNSAT",
+          "topology": {
+            "adjacent_clauses": 27,
+            "collapsed_suffix_links": 1,
+            "compact_direct_links": 569,
+            "compact_swap_links": 1,
+            "emissions": 620,
+            "prefix_decks": 563,
+            "prefix_links": 562,
+            "prefix_states": 603,
+            "suffix_links": 8
+          }
+        }
+      ],
+      "cpu_seconds": 83.701966,
+      "grade": {
+        "has_key": false,
+        "keyless": true
+      },
+      "output": {
+        "bytes": 2763,
+        "path": "generated/soundsym_1786/workers/dev-sound-S1-1753-en1-shuffle.json",
+        "sha256": "0f06cc89412d318a64f66ddf5999948ff18767ac6576b9cb110233668f801541"
+      },
+      "selected": [
+        9
+      ],
+      "status": "RESTRICTED_UNSAT",
+      "timing": {
+        "awake_seconds": 84.643265,
+        "cap_cpu_seconds": 600,
+        "cpu_seconds": 83.701966,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 142950400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/soundsym_1786/workers/dev-sound-S1-1753-en1-shuffle.1795629222577303000.log",
+          "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+        },
+        "peak_rss_bytes": 1736474624,
+        "peak_sampled_footprint_bytes": 1066501824,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    },
+    "1753-fi1": {
+      "attempts": [
+        {
+          "arm": "incumbents_physical",
+          "cpu_seconds": 0.03185699999999869,
+          "nodes": 85,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011350999999999445,
+          "letter": 1,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.012619000000000824,
+          "letter": 2,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011727999999999739,
+          "letter": 6,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011692000000000036,
+          "letter": 16,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011277999999999011,
+          "letter": 22,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011051999999999396,
+          "letter": 23,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 1292,
+          "cnf": {
+            "clauses": 5063834,
+            "literals": 14789777,
+            "variables": 593832
+          },
+          "models": 5,
+          "replay_failures": 9,
+          "sat": {
+            "conflicts": 313134,
+            "decisions": 2052777,
+            "propagations": 1766331865,
+            "restarts": 24105
+          },
+          "topology": {
+            "adjacent_clauses": 2754,
+            "collapsed_suffix_links": 3,
+            "compact_direct_links": 516,
+            "compact_swap_links": 102,
+            "emissions": 722,
+            "mux_routes": 102,
+            "prefix_decks": 511,
+            "prefix_links": 510,
+            "prefix_states": 603,
+            "suffix_links": 108
+          }
+        }
+      ],
+      "cpu_seconds": 600.799176,
+      "grade": {
+        "correct": null,
+        "messages": 0,
+        "qualifies": false
+      },
+      "output": {
+        "bytes": 2737,
+        "path": "generated/soundsym_1786/workers/dev-sound-S1-1753-fi1.json",
+        "sha256": "98833c6c223bd9c3c2a751e9b1614b8d24845f21f580a6829f85ec6093696e7a"
+      },
+      "selected": [
+        5
+      ],
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 613.200344,
+        "cap_cpu_seconds": 600,
+        "cpu_seconds": 600.799176,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 142950400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/soundsym_1786/workers/dev-sound-S1-1753-fi1.1795628587871546000.log",
+          "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+        },
+        "peak_rss_bytes": 2368323584,
+        "peak_sampled_footprint_bytes": 1370982560,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "1773-en0": {
+      "attempts": [
+        {
+          "arm": "incumbents_physical",
+          "cpu_seconds": 0.009038999999999575,
+          "reason": "inconsistent fixed segment",
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 3.151446,
+          "letter": 15,
+          "menu_rank": 124,
+          "nodes": 6507636,
+          "proposed_forks": 1,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 4880478,
+          "status": "LEGAL_KEY"
+        }
+      ],
+      "cpu_seconds": 11.9946,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "forward": true,
+        "legacy_legal": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [],
+        "reverse": true
+      },
+      "output": {
+        "bytes": 40726,
+        "path": "generated/soundsym_1786/workers/dev-sound-S1-1773-en0.json",
+        "sha256": "5b77cdc0d20c6d55b8b172ecc8b59869df3b26e9fc183bb79b62708bd717d369"
+      },
+      "selected": [
+        9
+      ],
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 12.085069,
+        "cap_cpu_seconds": 600,
+        "cpu_seconds": 11.9946,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 142950400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/soundsym_1786/workers/dev-sound-S1-1773-en0.1795629201076392000.log",
+          "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+        },
+        "peak_rss_bytes": 167804928,
+        "peak_sampled_footprint_bytes": 127337072,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    },
+    "1773-en0-shuffle": {
+      "attempts": [
+        {
+          "arm": "incumbents_physical",
+          "cpu_seconds": 0.009762999999999522,
+          "reason": "inconsistent fixed segment",
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.02665300000000137,
+          "letter": 15,
+          "menu_rank": 124,
+          "nodes": 85,
+          "proposed_forks": 1,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 145,
+          "cnf": {
+            "clauses": 4009567,
+            "literals": 11473861,
+            "variables": 461980
+          },
+          "cpu_seconds": 96.169257,
+          "models": 1,
+          "replay_failures": 3,
+          "sat": {
+            "conflicts": 35635,
+            "decisions": 305056,
+            "propagations": 112380189,
+            "restarts": 2223
+          },
+          "status": "UNSAT",
+          "topology": {
+            "adjacent_clauses": 108,
+            "compact_direct_links": 612,
+            "compact_swap_links": 4,
+            "emissions": 658,
+            "mux_routes": 4,
+            "prefix_decks": 612,
+            "prefix_links": 611,
+            "prefix_states": 645,
+            "suffix_links": 5
+          }
+        }
+      ],
+      "cpu_seconds": 105.141635,
+      "grade": {
+        "has_key": false,
+        "keyless": true
+      },
+      "output": {
+        "bytes": 1244,
+        "path": "generated/soundsym_1786/workers/dev-sound-S1-1773-en0-shuffle.json",
+        "sha256": "462087c8141398bb2cf42c09ad67ff9630800bc6f8a11ff0cd8807d7b91dbaac"
+      },
+      "selected": [
+        9
+      ],
+      "status": "RESTRICTED_UNSAT",
+      "timing": {
+        "awake_seconds": 106.767043,
+        "cap_cpu_seconds": 600,
+        "cpu_seconds": 105.141635,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 142950400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/soundsym_1786/workers/dev-sound-S1-1773-en0-shuffle.1795629307226522000.log",
+          "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+        },
+        "peak_rss_bytes": 2115846144,
+        "peak_sampled_footprint_bytes": 1292961640,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    },
+    "1773-en1": {
+      "attempts": [
+        {
+          "arm": "incumbents_physical",
+          "cpu_seconds": 0.2418509999999987,
+          "nodes": 461569,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 346538,
+          "status": "LEGAL_KEY"
+        }
+      ],
+      "cpu_seconds": 8.934703,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1022,
+        "decoded": true,
+        "forward": true,
+        "legacy_legal": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [
+          [
+            7,
+            100,
+            26,
+            24
+          ],
+          [
+            7,
+            105,
+            19,
+            12
+          ],
+          [
+            7,
+            115,
+            17,
+            16
+          ],
+          [
+            7,
+            117,
+            15,
+            8
+          ],
+          [
+            7,
+            118,
+            17,
+            22
+          ]
+        ],
+        "reverse": true
+      },
+      "output": {
+        "bytes": 40540,
+        "path": "generated/soundsym_1786/workers/dev-sound-S1-1773-en1.json",
+        "sha256": "564036d37e7764fdf5694b287414ef1cd11e9ab0604111de338c8e72a6d919c6"
+      },
+      "selected": [
+        23
+      ],
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 9.404193,
+        "cap_cpu_seconds": 600,
+        "cpu_seconds": 8.934703,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 142950400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/soundsym_1786/workers/dev-sound-S1-1773-en1.1795629213167246000.log",
+          "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+        },
+        "peak_rss_bytes": 167477248,
+        "peak_sampled_footprint_bytes": 127009392,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "qualified": 2,
+  "remaining_awake_seconds": 9216.802,
+  "settings": {
+    "id": "sound-S1",
+    "profile": "walk-menu",
+    "rule": "sound",
+    "symbols": 1
+  },
+  "shuffles_keyless": 2,
+  "status": "COMPLETE",
+  "utc": "2026-11-25T17:56:54.189+00:00"
+}

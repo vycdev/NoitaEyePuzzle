@@ -1,0 +1,84 @@
+{
+  "attempts": [
+    {
+      "arm": "incumbents_physical",
+      "cpu_seconds": 0.009762999999999522,
+      "reason": "inconsistent fixed segment",
+      "status": "UNSAT"
+    },
+    {
+      "arm": "one_menu_row_physical",
+      "cpu_seconds": 0.02665300000000137,
+      "letter": 15,
+      "menu_rank": 124,
+      "nodes": 85,
+      "proposed_forks": 1,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "saved-menus",
+      "calls": 145,
+      "cnf": {
+        "clauses": 4009567,
+        "literals": 11473861,
+        "variables": 461980
+      },
+      "cpu_seconds": 96.169257,
+      "models": 1,
+      "replay_failures": 3,
+      "sat": {
+        "conflicts": 35635,
+        "decisions": 305056,
+        "propagations": 112380189,
+        "restarts": 2223
+      },
+      "status": "UNSAT",
+      "topology": {
+        "adjacent_clauses": 108,
+        "compact_direct_links": 612,
+        "compact_swap_links": 4,
+        "emissions": 658,
+        "mux_routes": 4,
+        "prefix_decks": 612,
+        "prefix_links": 611,
+        "prefix_states": 645,
+        "suffix_links": 5
+      }
+    }
+  ],
+  "awake_seconds": 5183.005,
+  "cpu_seconds": 105.141635,
+  "output": {
+    "bytes": 1244,
+    "path": "generated/soundsym_1786/workers/dev-sound-S1-1773-en0-shuffle.json",
+    "sha256": "462087c8141398bb2cf42c09ad67ff9630800bc6f8a11ff0cd8807d7b91dbaac"
+  },
+  "remaining_awake_seconds": 9216.995,
+  "selected": [
+    9
+  ],
+  "status": "RESTRICTED_UNSAT",
+  "timing": {
+    "awake_seconds": 106.767043,
+    "cap_cpu_seconds": 600,
+    "cpu_seconds": 105.141635,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 142950400000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/soundsym_1786/workers/dev-sound-S1-1773-en0-shuffle.1795629307226522000.log",
+      "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+    },
+    "peak_rss_bytes": 2115846144,
+    "peak_sampled_footprint_bytes": 1292961640,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T17:56:53.995+00:00"
+}

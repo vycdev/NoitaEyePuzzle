@@ -1,0 +1,85 @@
+{
+  "attempts": [
+    {
+      "arm": "incumbents_physical",
+      "cpu_seconds": 0.009736000000000189,
+      "reason": "inconsistent fixed segment",
+      "status": "UNSAT"
+    },
+    {
+      "arm": "one_menu_row_physical",
+      "cpu_seconds": 0.028033999999999892,
+      "letter": 15,
+      "menu_rank": 124,
+      "nodes": 85,
+      "proposed_forks": 1,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "saved-menus",
+      "calls": 148,
+      "cnf": {
+        "clauses": 4080465,
+        "literals": 11621943,
+        "variables": 482369
+      },
+      "cpu_seconds": 108.86742600000001,
+      "models": 1,
+      "replay_failures": 3,
+      "sat": {
+        "conflicts": 36456,
+        "decisions": 310949,
+        "propagations": 119480156,
+        "restarts": 2773
+      },
+      "status": "UNSAT",
+      "topology": {
+        "adjacent_clauses": 216,
+        "compact_direct_links": 612,
+        "compact_swap_links": 4,
+        "emissions": 658,
+        "mux_routes": 4,
+        "prefix_decks": 612,
+        "prefix_links": 611,
+        "prefix_states": 645,
+        "suffix_links": 5
+      }
+    }
+  ],
+  "awake_seconds": 6688.988,
+  "cpu_seconds": 118.409115,
+  "output": {
+    "bytes": 1262,
+    "path": "generated/soundsym_1786/workers/dev-sound-S2-1773-en0-shuffle.json",
+    "sha256": "41d5debff82d2ed7c249aeaafc3b7d587e58fced4896178dbd0672cf90b0fbd8"
+  },
+  "remaining_awake_seconds": 7711.012,
+  "selected": [
+    9,
+    16
+  ],
+  "status": "RESTRICTED_UNSAT",
+  "timing": {
+    "awake_seconds": 121.734788,
+    "cap_cpu_seconds": 600,
+    "cpu_seconds": 118.409115,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 142540800000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/soundsym_1786/workers/dev-sound-S2-1773-en0-shuffle.1795630798242374000.log",
+      "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+    },
+    "peak_rss_bytes": 2207727616,
+    "peak_sampled_footprint_bytes": 1292224384,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T18:21:59.978+00:00"
+}

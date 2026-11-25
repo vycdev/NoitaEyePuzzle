@@ -1,0 +1,147 @@
+{
+  "attempts": [
+    {
+      "arm": "incumbents_physical",
+      "cpu_seconds": 0.031455999999998596,
+      "nodes": 85,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "one_menu_row_physical",
+      "cpu_seconds": 0.01194500000000076,
+      "letter": 1,
+      "menu_rank": 2,
+      "nodes": 85,
+      "proposed_forks": 6,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "one_menu_row_physical",
+      "cpu_seconds": 0.012313000000000685,
+      "letter": 6,
+      "menu_rank": 2,
+      "nodes": 85,
+      "proposed_forks": 6,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "one_menu_row_physical",
+      "cpu_seconds": 0.009438000000001168,
+      "letter": 16,
+      "menu_rank": 2,
+      "nodes": 85,
+      "proposed_forks": 6,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "one_menu_row_physical",
+      "cpu_seconds": 0.010971999999998872,
+      "letter": 22,
+      "menu_rank": 2,
+      "nodes": 85,
+      "proposed_forks": 6,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "one_menu_row_physical",
+      "cpu_seconds": 0.012012999999999607,
+      "letter": 23,
+      "menu_rank": 2,
+      "nodes": 85,
+      "proposed_forks": 6,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "one_menu_row_physical",
+      "cpu_seconds": 0.011959000000000941,
+      "letter": 25,
+      "menu_rank": 2,
+      "nodes": 85,
+      "proposed_forks": 6,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "saved-menus",
+      "calls": 1348,
+      "cnf": {
+        "clauses": 6352177,
+        "literals": 18650031,
+        "variables": 765883
+      },
+      "models": 7,
+      "replay_failures": 16,
+      "sat": {
+        "conflicts": 326470,
+        "decisions": 2381215,
+        "propagations": 1562623998,
+        "restarts": 25344
+      },
+      "topology": {
+        "adjacent_clauses": 9774,
+        "collapsed_suffix_links": 3,
+        "compact_direct_links": 516,
+        "compact_swap_links": 181,
+        "emissions": 801,
+        "mux_routes": 181,
+        "prefix_decks": 511,
+        "prefix_links": 510,
+        "prefix_states": 603,
+        "suffix_links": 187
+      }
+    }
+  ],
+  "awake_seconds": 5815.404,
+  "cpu_seconds": 600.719073,
+  "output": {
+    "bytes": 2746,
+    "path": "generated/soundsym_1786/workers/dev-sound-S2-1753-fi1.json",
+    "sha256": "899165d50ee9711aaf93671eb6fcf4b4dc6d1c73b91c9cf4d50cddc5a9a49220"
+  },
+  "remaining_awake_seconds": 8584.596,
+  "selected": [
+    5,
+    2
+  ],
+  "status": "TIME_CAP",
+  "timing": {
+    "awake_seconds": 620.19647,
+    "cap_cpu_seconds": 600,
+    "cpu_seconds": 600.719073,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 142950400000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=600.000000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/soundsym_1786/workers/dev-sound-S2-1753-fi1.1795629426196088000.log",
+      "sha256": "bbf0077634a962d2f7648c88967e6171a9618b99afb876f0a94c0606bb93225b"
+    },
+    "peak_rss_bytes": 2466365440,
+    "peak_sampled_footprint_bytes": 1404192928,
+    "reaped": true,
+    "returncode": -27,
+    "status": "CPU_CAP"
+  },
+  "utc": "2026-11-25T18:07:26.395+00:00"
+}
