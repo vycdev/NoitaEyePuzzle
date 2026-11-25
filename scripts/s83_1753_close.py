@@ -67,8 +67,8 @@ def summary(grade):
         return "The sealed 720-letter panel is pending and the 83-card benchmark stays at 840 supplied letters."
     action = "passed" if grade["status"] == "PASS" else "fell short"
     number = 720 if grade["status"] == "PASS" else 840
-    return (f"The sealed 720-letter panel {action} with {grade['qualified']} of four plants qualifying and "
-            f"{grade['keyless']} of two shuffles yielding no key. The sealed 83-card benchmark is {number} supplied letters.")
+    return (f"The sealed 720-letter panel {action} with {grade['qualified']}/4 qualifying plants and "
+            f"{grade['keyless']}/2 keyless shuffles. The sealed 83-card benchmark is {number} supplied letters.")
 
 
 def miss_line(tag, miss):
@@ -82,8 +82,10 @@ def miss_line(tag, miss):
         if "timing" in oracle:
             outcome += f" after {oracle['timing']['cpu_seconds']:.2f} CPU seconds"
         outcome += "."
-    return (f"- **{tag.upper()}** had {split['wrong_reset_names']} wrong reset names and {split['wrong_used_rows']} "
-            f"wrong used rows. The menu omitted {split['absent_rows']} planted rows. Wrong-row menu ranks were {ranks}. "
+    names, used, absent = (split[k] for k in ("wrong_reset_names", "wrong_used_rows", "absent_rows"))
+    return (f"- **{tag.upper()}** had {names} wrong reset {'name' if names == 1 else 'names'} and {used} "
+            f"wrong used {'row' if used == 1 else 'rows'}. The menu omitted {absent} planted "
+            f"{'row' if absent == 1 else 'rows'}. Wrong-row menu ranks were {ranks}. "
             f"{outcome}")
 
 
@@ -139,15 +141,12 @@ def write_report(grade, stage, diagnostics, storage, following):
     if diagnostics:
         lines += ["", "### Where the selected proposals missed", "",
                   "Each miss received one ranked-reader replay, with true move rows fixed and reset names unknown. "
-                  "The replay limit was 600 CPU seconds. Menu ranks are one-based.",
+                  "The replay limit was 600 CPU seconds. Menu ranks are one-based.", "",
                   *[miss_line(tag, miss) for tag, miss in diagnostics["misses"].items()]]
         mismatches = diagnostics["cutoff_mismatches"]
-        counts = "separated reads from misses across all eleven cases"
-        if mismatches:
-            counts = f"misclassified {', '.join(tag.upper() for tag in mismatches)} across the eleven cases"
-        sealed = ("It separated the six sealed cases." if diagnostics["sealed_cutoff_separated_all"]
-                  else "It also misclassified a sealed case.")
-        lines += ["", f"The report-only cutoff of 30 hidden positions {counts}. {sealed} "
+        counts = "separated reads from misses across all eleven cases" if not mismatches else (
+            f"misclassified {len(mismatches)} of the eleven cases ({', '.join(tag.upper() for tag in mismatches)})")
+        lines += ["", f"The report-only cutoff of 30 hidden positions {counts}. "
                   f"[All ranks and pre-read counts]({LINK}{DIAGNOSTICS.name})"]
     lines += ["", f"Kept {storage['retained_bytes'] / (1 << 20):,.1f} MiB of local scratch "
               f"with the packets, decisions, miss proposals and witnesses for replay. The 1739 and 1737 "
