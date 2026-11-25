@@ -1,0 +1,94 @@
+{
+  "awake_seconds": 2057.158,
+  "correct": 1027,
+  "cpu_seconds": 10.821803,
+  "inferred_letters": 20,
+  "inputs": {
+    "packet": {
+      "bytes": 22028,
+      "path": "generated/cribshape83_1767/packets/C840-1739-en0.packet.json",
+      "sha256": "b26b0a75980ab25a47ceeb2834e691bb6c26bb2f3b3bb77929932002a061dec0"
+    },
+    "proposal_packet": {
+      "bytes": 21882,
+      "path": "generated/cribshape83_1767/packets/C840-1739-en0.prefix.packet.json",
+      "sha256": "5c82f6aff8dec41022ee86b42eefad69a3ec64782c75c64464febe01c51499b9"
+    },
+    "proposal_signature": {
+      "proposal_packet": {
+        "bytes": 21882,
+        "sha256": "5c82f6aff8dec41022ee86b42eefad69a3ec64782c75c64464febe01c51499b9"
+      },
+      "root": {
+        "bytes": 1971793,
+        "sha256": "d562eda0f6cee35873c0c1da6c6533a09dd686efb27406b7913352a7cd8f747c"
+      }
+    },
+    "root": {
+      "bytes": 1971793,
+      "path": "generated/cribshape83_1767/packets/C840-1739-en0.root.json",
+      "sha256": "d562eda0f6cee35873c0c1da6c6533a09dd686efb27406b7913352a7cd8f747c"
+    }
+  },
+  "known_crib_replay": 860,
+  "matched_shuffle": null,
+  "menu": {
+    "absent_row_ranks": {},
+    "hidden_only_in_menu": 0,
+    "hidden_only_letter_ranks": {},
+    "hidden_only_tested": 0,
+    "reference": "archive legal witness rows"
+  },
+  "proposal_cpu_seconds": 1265.822237,
+  "proposal_reused_from": null,
+  "qualifies": true,
+  "remaining_awake_seconds": 10542.842,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true,
+    "text_sha256": "b9b7b23a119c2b3ae47b9a6109a43b43247b91e72c27b4d477495aa1dc81016a"
+  },
+  "residuals": [],
+  "selected_start": 18,
+  "shuffle_keyless_full_allowance": false,
+  "status": "CERTIFIED",
+  "supplied_letters": 840,
+  "trials": {
+    "repair": {
+      "output": {
+        "bytes": 40824,
+        "path": "generated/cribshape83_1767/workers/C840-1739-en0.repair.json",
+        "sha256": "d8eb5cc4d7710eeeb584126aee26f7ca5cadd279bb855a24878cd5436f589dd8"
+      },
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 11.625337,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 10.821803,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 20,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/cribshape83_1767/workers/C840-1739-en0.repair.1795595265432245000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 633667584,
+        "peak_sampled_lifetime_footprint_bytes": 593101736,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "utc": "2026-11-25T08:27:57.164+00:00",
+  "witness": {
+    "bytes": 33186,
+    "path": "generated/cribshape83_1767/workers/C840-1739-en0.witness.json",
+    "sha256": "ead4c0bab21b1d8b06c18b06625048e2f955acd9adf06005aca00fd9418f45bf"
+  }
+}

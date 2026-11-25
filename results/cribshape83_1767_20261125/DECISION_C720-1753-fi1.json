@@ -1,0 +1,94 @@
+{
+  "awake_seconds": 8122.095,
+  "correct": 1027,
+  "cpu_seconds": 10.921848,
+  "inferred_letters": 40,
+  "inputs": {
+    "packet": {
+      "bytes": 22250,
+      "path": "generated/cribshape83_1767/packets/C720-1753-fi1.packet.json",
+      "sha256": "65e4297b6120704d7cfc8bb136f75c65963ce8811a2757b50f98499e3b98c687"
+    },
+    "proposal_packet": {
+      "bytes": 22017,
+      "path": "generated/cribshape83_1767/packets/C720-1753-fi1.prefix.packet.json",
+      "sha256": "f8a1a2d697d8baf18ceddb0687aa6f6665e83815a8611bfda28e5a9aeb6cea6d"
+    },
+    "proposal_signature": {
+      "proposal_packet": {
+        "bytes": 22017,
+        "sha256": "f8a1a2d697d8baf18ceddb0687aa6f6665e83815a8611bfda28e5a9aeb6cea6d"
+      },
+      "root": {
+        "bytes": 1716267,
+        "sha256": "9998107581eb520c01f15cbfdda0c00e3bf28e6d7fc088e548f80ce3641be5ee"
+      }
+    },
+    "root": {
+      "bytes": 1716267,
+      "path": "generated/cribshape83_1767/packets/C720-1753-fi1.root.json",
+      "sha256": "9998107581eb520c01f15cbfdda0c00e3bf28e6d7fc088e548f80ce3641be5ee"
+    }
+  },
+  "known_crib_replay": 760,
+  "matched_shuffle": null,
+  "menu": {
+    "absent_row_ranks": {},
+    "hidden_only_in_menu": 0,
+    "hidden_only_letter_ranks": {},
+    "hidden_only_tested": 0,
+    "reference": "exact planted rows"
+  },
+  "proposal_cpu_seconds": 1120.364466,
+  "proposal_reused_from": null,
+  "qualifies": true,
+  "remaining_awake_seconds": 4477.905,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true,
+    "text_sha256": "e942ac396d103d97e694fd22999cf1e42d99bf94630a33bbf0a9c860606ac8d6"
+  },
+  "residuals": [],
+  "selected_start": 18,
+  "shuffle_keyless_full_allowance": false,
+  "status": "CERTIFIED",
+  "supplied_letters": 720,
+  "trials": {
+    "repair": {
+      "output": {
+        "bytes": 40805,
+        "path": "generated/cribshape83_1767/workers/C720-1753-fi1.repair.json",
+        "sha256": "29999a85d3e6aa43ac52a7e0016513e5d16a55dc8c994dad85f9b559974d3dce"
+      },
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 11.970107,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 10.921848,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 20,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/cribshape83_1767/workers/C720-1753-fi1.repair.1795601330051879000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 609959936,
+        "peak_sampled_lifetime_footprint_bytes": 569394088,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "utc": "2026-11-25T10:09:02.127+00:00",
+  "witness": {
+    "bytes": 33167,
+    "path": "generated/cribshape83_1767/workers/C720-1753-fi1.witness.json",
+    "sha256": "288aed6897209a26f0cfe2c8ff61bb75979d332e012c811ad6198687cfe5e1f3"
+  }
+}
