@@ -1,0 +1,289 @@
+{
+  "awake_seconds": 309.11,
+  "book_origin": "results/lateflat_1659_20261123/PROTOCOL.json",
+  "books": {
+    "en0": {
+      "author": "Charles Dickens",
+      "edition": "https://www.gutenberg.org/ebooks/1400",
+      "fetch_url": "https://ftp.gwdg.de/pub/misc/gutenberg/1/4/0/1400/1400.txt",
+      "id": 1400,
+      "language": "en",
+      "normalized_chars": 950806,
+      "normalized_sha256": "683aec693356efa0ca4aa6bc8ab18dade6cdd6e5d5e95caa60606e2de9e764d1",
+      "raw": {
+        "bytes": 1033801,
+        "path": "generated/eyelike_1774/sources/pg1400.txt",
+        "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+      },
+      "source_pin": {
+        "bytes": 1033801,
+        "path": "generated/singleton770_1652/sources/pg1400.txt",
+        "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+      },
+      "title": "Great Expectations"
+    },
+    "en1": {
+      "author": "Charlotte Bronte",
+      "edition": "https://www.gutenberg.org/ebooks/1260",
+      "fetch_url": "https://ftp.gwdg.de/pub/misc/gutenberg/1/2/6/1260/1260.txt",
+      "id": 1260,
+      "language": "en",
+      "normalized_chars": 977896,
+      "normalized_sha256": "b33611f519d87fcf90c879c70f278b6a22dab987340ffea2a09a70526fb4a5a9",
+      "raw": {
+        "bytes": 1070329,
+        "path": "generated/eyelike_1774/sources/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      "source_pin": {
+        "bytes": 1070329,
+        "path": "generated/singleton770_1652/sources/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      "title": "Jane Eyre"
+    },
+    "fi0": {
+      "author": "John Habberton",
+      "edition": "https://www.gutenberg.org/ebooks/65928",
+      "fetch_url": "https://gutenberg.pglaf.org/cache/epub/65928/pg65928.txt",
+      "id": 65928,
+      "language": "fi",
+      "normalized_chars": 366458,
+      "normalized_sha256": "bb7f28656881fec3727ae2fcc664b4061f2ad48a49329ae53a786a3c611ca088",
+      "raw": {
+        "bytes": 432088,
+        "path": "generated/eyelike_1774/sources/pg65928.txt",
+        "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+      },
+      "source_pin": {
+        "bytes": 432088,
+        "path": "generated/singleton770_1652/sources/pg65928.txt",
+        "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+      },
+      "title": "Toisten ihmisten lapset"
+    },
+    "fi1": {
+      "author": "Veikko Korhonen",
+      "edition": "https://www.gutenberg.org/ebooks/71242",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/1/2/4/71242/71242-0.txt",
+      "id": 71242,
+      "language": "fi",
+      "normalized_chars": 91858,
+      "normalized_sha256": "9b526856f6b45c39529e2fe77a03c353070912b173557f829c56115b63abe54c",
+      "raw": {
+        "bytes": 123345,
+        "path": "generated/eyelike_1774/sources/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      },
+      "source_pin": {
+        "bytes": 123345,
+        "path": "generated/singleton770_1652/sources/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      },
+      "title": "Syd\u00e4nmailta"
+    }
+  },
+  "cards": 83,
+  "conditioned": "Paired supplemental practice view. Random bank rejects candidates whose first reader has its predecessor in the bank as in 1771. Keep the first proposal of each row if legal for that bank, otherwise resample that row until legal. The universally no-double rule is U_a(r_b) != r_a for all a,b. Use the same prose and reset. Report raw packet all-pair failure and observed double proportions, and candidate bank and move rejection rates.",
+  "cpu_seconds": 1.565,
+  "decision": "Per raw law/layout/language, require >=2% raw zero doubles and Eye flatness and empties inside the respective central 98% intervals. Call not Eye-like only when the same statistic is incompatible in both languages. Supply the conditioned practice view as descriptive with the same interval summaries. Exclude pilot from main. These are three separate marginal checks.",
+  "dependencies": [
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 7895,
+      "path": "results/lateflat_1659_20261123/PROTOCOL.json",
+      "sha256": "ef7bf62d9f0f56ca9f95b93cc4b94ecc4226547569bdaea98fd1e7d6a34ab9d0"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 3832,
+      "path": "scripts/rn1770_audit.py",
+      "sha256": "58d5c4de5bd02a48007d6bf8019c0314b10125c5a53b10da6a0e465c10dff9b7"
+    },
+    {
+      "bytes": 4060,
+      "path": "scripts/rn1770_measure.py",
+      "sha256": "590b9da56979885995a7a940f855ae59252190fdc69f16b6893b90b53d362fd0"
+    },
+    {
+      "bytes": 5633,
+      "path": "scripts/rr1769_measure.py",
+      "sha256": "04b051f344207e105e1d39d316261c1c75a782cef9b6ce4c4969f7324747b07c"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 6522,
+      "path": "scripts/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    },
+    {
+      "bytes": 6004,
+      "path": "scripts/rs1771_practice.py",
+      "sha256": "3e8fc41d8f07b6a34768544a7283c94e86831907eddd729d117639a2fec007a6"
+    },
+    {
+      "bytes": 18092,
+      "path": "scripts/ep1561_features.py",
+      "sha256": "d34431c62b82478e412c8605e56c8ddc16233a6ae1b2947f66067ee242ebadde"
+    },
+    {
+      "bytes": 21533,
+      "path": "scripts/el1774_run.py",
+      "sha256": "dbdcc9118d4e959d3ade3205981ad69190c45d11187176214ab8b1bd154aa164"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    }
+  ],
+  "empty_domain_window": 18,
+  "excluded_1770_1771_book_ids": [
+    75548,
+    76577,
+    79289,
+    79439,
+    79694,
+    79726,
+    79729,
+    79953
+  ],
+  "eye": {
+    "doubles": 0,
+    "empty_domains": 9,
+    "flatness": 0.9981541438144013
+  },
+  "eye_reuse": "Stage 0 scalars only; no further Eye dataset read.",
+  "floor": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78
+  ],
+  "hard_awake_seconds": 9000,
+  "intervals": "Linear empirical percentiles at 1/50/99%; inclusive endpoints. Eye percentiles are empirical midranks. Report raw/conditioned forms separately.",
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "laws": [
+    "L1249",
+    "W4",
+    "W8",
+    "C0nd"
+  ],
+  "layouts": [
+    "floor",
+    "random"
+  ],
+  "move_priors": "L1249 uniform even endpoint defect 0 or 2. W4/W8 exact support size and uniform derangement. These three pin letter 0 to identity. C0nd before conditioning uses independent uniform permutations for all 27 rows. All use the same emit then +1 advance then letter move update.",
+  "no_recovery_fit": true,
+  "pilot": "Compare raw floor L1249 and floor C0nd in each language using linear central 80% intervals. Advance if at least one statistic has strictly non-overlapping intervals in at least one language. Otherwise stop after pilot.",
+  "python": "3.12.15",
+  "raw": "Use the first uniform ordered 27-site bank in random layout, and first proposal for every move. Never reject or repair a raw draw. All three primary statistics come from these same unconditioned packets.",
+  "readers": 27,
+  "seeds": "First unsigned big-endian 64 bits of SHA256(EYELIKE_1774/<label>). Label is <pilot|main>/<language>/<ordinal> plus /text, /bank or /<law>/<layout>/key. Random bank shared across laws at an ordinal. Moves and reset independent by cell.",
+  "source": "1771 middle-half A27 prose, nine body lengths, five opening splits, and 18 copy windows. Alternate two works per language by ordinal. One source shared across all eight law/layout cells for a given ordinal.",
+  "stage0": {
+    "bytes": 11780,
+    "path": "results/eyelike_1774_20261125/STAGE0.json",
+    "sha256": "371c04675ca6526e84cbdd507540e834e5049bb29c96d03393a1052c27a361a8"
+  },
+  "start": {
+    "bytes": 453,
+    "path": "results/eyelike_1774_20261125/START.json",
+    "sha256": "80d53e93be85796fbdae768baeadad46652d66d7235ff7cb951edbfd036ae85f"
+  },
+  "statistics": {
+    "doubles": "All within-body adjacent equalities over 1,018 pairs, including shared openings.",
+    "empty_domains": "Fact 77 strict 18-position empty domains. Deduplicate shared prefix nodes, restrict repeated glyphs using the fixed floor grid for every packet including random-bank trials.",
+    "flatness": "Fact 66 normalized Simpson with denominator 83 and 1,027 glyphs."
+  },
+  "status": "FROZEN",
+  "trials_per_cell": {
+    "main": 60,
+    "pilot": 10
+  },
+  "utc": "2026-11-25T11:25:09.111+00:00",
+  "workers": 1
+}
