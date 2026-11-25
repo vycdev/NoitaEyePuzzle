@@ -1,0 +1,124 @@
+{
+  "awake_seconds": 381.995,
+  "dependencies": [
+    {
+      "bytes": 17903,
+      "path": "scripts/ct1761_run.py",
+      "sha256": "f6764e1f970fdd27f838792a6d73ddcdb4141a84465205ba3b4abd00dcce74bc"
+    },
+    {
+      "bytes": 4219,
+      "path": "scripts/ct1761_measure.py",
+      "sha256": "fb876a3b740f4f847f07b6bc6a6a40dde474b958d3aeef5f75df5dc1fead131f"
+    },
+    {
+      "bytes": 3074,
+      "path": "scripts/ct1761_sources.py",
+      "sha256": "4fe22d4c675fb9331e8040fc3307149f0e7b05c511fe23158a45db233820f7c9"
+    },
+    {
+      "bytes": 9392,
+      "path": "scripts/cb1252_common.py",
+      "sha256": "d2d96c3de9769eb7f53d65fcfa081485fb7efd62284668eabb6730730dec005f"
+    },
+    {
+      "bytes": 3546,
+      "path": "scripts/tp1057_commute.py",
+      "sha256": "c38352c61fced477b2299859b43f9cefa076b837cee995044baed8286ef114cf"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 5934,
+      "path": "scripts/cz1760_sources.py",
+      "sha256": "ad3a8fa3cdf7a4b491bff9d2e1d452072157235ea0c531703039b122e92a9755"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 1469,
+      "path": "scripts/eg1279_detect.cpp",
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    }
+  ],
+  "development": {
+    "bytes": 40690,
+    "path": "results/commtrim_1761_20261125/STAGE1.json",
+    "sha256": "08ec37e6bfa688ede8651cd0265bea0013a4ebed93b632faf68c4399f21807fb"
+  },
+  "eye_reads": 0,
+  "fresh_case_labels": [
+    "fresh-en0-L1249",
+    "fresh-en0-cyclic",
+    "fresh-en1-L1249",
+    "fresh-en1-cyclic",
+    "fresh-fi0-L1249",
+    "fresh-fi0-cyclic",
+    "fresh-fi1-L1249",
+    "fresh-fi1-cyclic"
+  ],
+  "maximum_awake_seconds": 9000,
+  "measurement": "Apply the same detector, crop and square count to exactly one public packet if the fresh gate passes.",
+  "protocol": {
+    "bytes": 6484,
+    "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+    "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+  },
+  "selection": {
+    "L1249_positive": 4,
+    "cyclic_zero": 4,
+    "passes": true,
+    "trim": [
+      9,
+      9
+    ]
+  },
+  "solver_runs": 0,
+  "status": "FROZEN",
+  "trim": [
+    9,
+    9
+  ],
+  "utc": "2026-11-25T07:12:00.996+00:00",
+  "validation_gate": {
+    "L1249_positive_of_four_minimum": 3,
+    "commuting_zero_of_four_minimum": 3
+  },
+  "workers": 1
+}
