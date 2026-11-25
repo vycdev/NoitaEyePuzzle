@@ -1,0 +1,61 @@
+{
+  "utc": "2026-11-25T00:24:08.330526+00:00",
+  "awake_seconds": 1847.324,
+  "status": "RUNNING",
+  "end_awake": 1101593.665301166,
+  "workers": 1,
+  "per_case_cpu": 2400,
+  "combined_cpu": "Source draw, native domains, shared v6 proposal, v6 search, joint search and oracle.",
+  "v6_cpu_ceiling": 1840,
+  "oracle_reserve": 125,
+  "plant_seeds": {
+    "en-600": 17516001,
+    "fi-600": 17516002,
+    "en-450": 17514501
+  },
+  "near_seeds": {
+    "near-600": 17516003,
+    "near-450": 17514503
+  },
+  "sources": {
+    "en-600": "PG:74791",
+    "fi-600": "WS:fi:Japanilainen_kummitusjuttu",
+    "en-450": "PG:74793"
+  },
+  "advance_to_450": "Both joint 600-letter plants qualify.",
+  "null_rule": "Same hidden English text and supplied positions, and the same combined case ceiling. The null uses unrestricted joint search without a v6 preference.",
+  "code": {
+    "scripts/jl1751_close.py": {
+      "bytes": 2681,
+      "sha256": "1eb42e5a31b3b9bc5f993b83d1911c7d826d3ef2b646746a95a1bfa16c3f6123"
+    },
+    "scripts/jl1751_controls.py": {
+      "bytes": 3895,
+      "sha256": "1eb8f453765c9614cd6ce3921f5269f529786028c6a812d42917ce51e4d6f738"
+    },
+    "scripts/jl1751_ladder.py": {
+      "bytes": 9277,
+      "sha256": "5efc93c74416fd0aa422a63a98e1ec7068e0148e34423fe0176b6a5a150dbd37"
+    },
+    "scripts/jl1751_packets.py": {
+      "bytes": 8435,
+      "sha256": "98f83e1ecebe387c716eca494f5ac94ebe013f952fe27099100ed9b4e9cea844"
+    },
+    "scripts/jl1751_run.py": {
+      "bytes": 5150,
+      "sha256": "d55990ab307fb88a0716ecec78c69b4c3ef43d50f1c91dea7826bb09a84fb111"
+    },
+    "scripts/jl1751_sources.py": {
+      "bytes": 2266,
+      "sha256": "ca9c43e79b3de2064b269bd8cd1dcfe162393602aa71697dcc9d4fb0f96f1633"
+    },
+    "scripts/jl1751_v6.py": {
+      "bytes": 4258,
+      "sha256": "af25d35a3778edb1a3aed116e88ee92b3125fd293b3c4770ffd4d0e370f36cfc"
+    },
+    "scripts/jl1751_v6_worker.py": {
+      "bytes": 1290,
+      "sha256": "1f6602810ca75bcce72b8473c635a967aa4fb0762d4525bff5173d7b8d771226"
+    }
+  }
+}
