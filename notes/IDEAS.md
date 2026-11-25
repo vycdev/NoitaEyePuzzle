@@ -1,3 +1,43 @@
+<!-- SEALW4840_1777 -->
+## Daily summary — November 25, 2026, step 1777
+
+We gave the puzzle reader 840 of the 1,027 letters in each of four practice texts.
+Readable practice text reproduced all nine encoded messages.
+Three of the four practice texts met the accuracy and replay rules.
+Neither shuffled comparison produced a key within its allowance.
+The next practice test will change where the cards are read.
+
+## Step 1777 · Sealed W4 practice at 840 supplied letters
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1777-SEAL | Verify six frozen packets, solver files and locked answers by hash, then replay a fresh known key. | PASS. Fresh replay of 9 messages and 1,027 letters. [Receipt](../results/sealw4840_1777_20261125/STAGE0.json) |
+| 1777-W4 | Test whether four sealed width-four practice texts reach 98% accuracy with exact replay and silent shuffles. | The frozen W4 panel **passed** with 3/4 qualifying plants and 2/2 shuffles yielding no key. [Report](SEALW4840_20261125.md) |
+| 1777-TRACKED | W4 at 83 cards with floor readers, 840 supplied, 19 starts and 1,500 reader CPU seconds. | PASS. [Tracked row](../results/sealw4840_1777_20261125/TRACKED_ROW.json) |
+
+NEXT: Test the W4 reader at 840 supplied letters on fresh practice decks with known non-adjacent reader sites.
+<!-- END_SEALW4840_1777 -->
+
+<!-- FOLDED1777 notes/pending/step1773_IDEAS_ROWS.md 82b06441df8834c42e2ff8154bd65bc28f5c7269df022dcfb85ad7413aa8fe0a -->
+# Step 1773 Tier 1 row
+
+| Hypothesis | Expected observation | Test | Outcome | Numerical result |
+|---|---|---|---|---|
+| Concentrated known text can lower the sealed 83-card recovery requirement to 720 supplied letters. | At least 3/4 plants recover 1,007 of 1,027 letters with exact legal replay, and two shuffles give no key. | Frozen v4w on four fresh books with whole-message cribs and two matched shuffles. | NOTHING | 2/4 plants qualified and 2/2 shuffles returned no key within the frozen rule. |
+
+The sealed 720-letter concentrated crib panel did not pass, with 2/4 plants qualified and 2/2 shuffles returned no key within the frozen rule. Its practice result covers six whole messages and a seventh-message prefix.
+
+<!-- FOLDED1777 notes/pending/step1776_IDEAS_ROWS.md e08161c11e8257a4d9f48fbed0a348b6310b2a9b4ed5ab6165b28a84db048267 -->
+# Step 1776 · LAYOUTREAD1776
+
+Even with all 1,027 letters supplied, the experiment recovered 0 of four random non-adjacent reader layouts and 0 of two floor layouts up to rotation, and unused letters left multiple equivalent layouts. The supplied-layout control replayed readable practice text, and the whole-text benchmark stopped at its layout check.
+
+| Test | Tier | Result |
+| --- | ---: | --- |
+| 1776-TRANSPORT | 1 | CONTROL PASS. Four non-adjacent round trips, one supplied-layout 1,027-letter certificate, and a byte-identical archived floor proposal with its original timing field. [Controls](../results/layoutread_1776_20261125/STAGE0.json) |
+| 1776-FIT | 1 | NOTHING at all seven levels in both shapes. Full text gave 0/4 random and 0/2 floor exact layouts. Feasible fits and shuffles had zero optimum margin. 32/130 optima proved in 765.84 fit CPU s. [Layout grades](../results/layoutread_1776_20261125/STAGE2.json) |
+| 1776-READ | 1 | POWER STOP. All three planned reads stayed unrun. Practice only, no Eye fit or gate credit. [Report](LAYOUTREAD_20261125.md) |
+
 <!-- HIDDENW4_1772 -->
 ## Daily summary — November 25, 2026, step 1772
 
