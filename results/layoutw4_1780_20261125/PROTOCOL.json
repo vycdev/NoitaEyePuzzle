@@ -1,0 +1,207 @@
+{
+  "awake_seconds": 612.481,
+  "books": {
+    "en": {
+      "author": "E. Nesbit",
+      "catalogue": "https://www.gutenberg.org/ebooks/28725",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/2/8/7/2/28725/28725.txt",
+      "id": 28725,
+      "language": "English",
+      "normalized_chars": 351412,
+      "normalized_sha256": "3eb2bf31c8939ae21cf12ac460d9d4f9fe3384d496e15a64dbe97415fa5e9dad",
+      "raw": {
+        "bytes": 401261,
+        "path": "generated/layoutw4_1780/sources/pg28725.txt",
+        "sha256": "6fa6791c512ea4f0ac46a346c38b3b6c15dd0ee96ddd0e434ff64d2aa1d02f24"
+      },
+      "title": "Harding's Luck"
+    },
+    "fi": {
+      "author": "Maila Talvio",
+      "catalogue": "https://www.gutenberg.org/ebooks/75748",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/5/7/4/75748/75748-0.txt",
+      "id": 75748,
+      "language": "Finnish",
+      "normalized_chars": 360172,
+      "normalized_sha256": "4fddd579d55d560dea69068ebedeaf44f3ec8494224920e18ccc95db29e21fe0",
+      "raw": {
+        "bytes": 405113,
+        "path": "generated/layoutw4_1780/sources/pg75748.txt",
+        "sha256": "02aab35632087f8445e11b9399362f294c420c7f46c982e32a848ad8d9e8dff4"
+      },
+      "title": "Niniven lapset"
+    }
+  },
+  "code": [
+    {
+      "bytes": 6603,
+      "path": "scripts/lw1780_data.py",
+      "sha256": "3f1acea71899458cb344aca7178b2f63c14818449019894c5c4c9a3b78fa26ef"
+    },
+    {
+      "bytes": 4306,
+      "path": "scripts/lw1780_layout.py",
+      "sha256": "0489e9774d12e3201db49580e0892a73dc72a3d07aba3d9bfc945ce1ef612d16"
+    },
+    {
+      "bytes": 13902,
+      "path": "scripts/lw1780_panel.py",
+      "sha256": "bdc24f4787476dbcdc0e4e1cd4977ac9688e88fcbb694a092590cf70e976fade"
+    },
+    {
+      "bytes": 11014,
+      "path": "scripts/lw1780_run.py",
+      "sha256": "1df5a36bd068f63b85d578cb9b6dbe4ab65e67114458de92287ab30e4b26a8fb"
+    },
+    {
+      "bytes": 4489,
+      "path": "scripts/lw1780_worker.py",
+      "sha256": "102b222d4dff1ca3a371cda1cbfc1b8ad120b020c3436916c5db7d8982dc7904"
+    }
+  ],
+  "cuts": [
+    78,
+    81,
+    96,
+    81,
+    114,
+    102,
+    97,
+    98,
+    93
+  ],
+  "exact_repair_radius": 6,
+  "framing": {
+    "bytes": 6484,
+    "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+    "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+  },
+  "inheritance": {
+    "bytes": 24623,
+    "path": "results/layoutw4_1780_20261125/PINS.json",
+    "sha256": "e162e58a26c44006e8daa71e4cc437c217ef32dae39b30ea168d0af6dcf40ee7"
+  },
+  "layout": "Explicit 27 ordered reader sites from the uniform cyclic non-adjacent generator on 83 cards.",
+  "maximum_draw_attempts": 64,
+  "miss_split": "Run exact reader with all true rows and sites fixed and no supplied names; inspect the union of all 19 menus against 1777 and independently recompute supplied-prefix agreement.",
+  "no_pre_read_stop": true,
+  "optional_diagnostic": "If at least 2700 awake seconds remain, run the frozen EN1 exact repair branch with both archived incorrect rows released. Allow 1500 CPU seconds. Diagnostic only.",
+  "order": [
+    "en-A",
+    "fi-A",
+    "en-A-shuffle"
+  ],
+  "outcomes": {
+    "A": "Both plants qualify and shuffle is silent. Next seal a supplied-layout 840 panel; joint layout search follows if it passes.",
+    "B": "One plant qualifies. Locate the failing part and propose one fix.",
+    "C": "Neither plant qualifies. Report the gap.",
+    "null_override": "Two plants qualify with a failed control: outcome A is not awarded."
+  },
+  "parent_protocol": {
+    "bytes": 11869,
+    "path": "results/hiddenw4_1772_20261125/SEALED_PROTOCOL.json",
+    "sha256": "71a3a51d2971bc10cecfbf40630fe08b180644019a708e5ce6d8dff8cbb9c81d"
+  },
+  "pass_rule": "At least 1007/1027 correct, including all 840 known letters. A legal W4 key under the supplied sites must independently decrypt and re-encrypt all nine messages. Record each residual and verify equality with the planted ciphertext. A null is silent with no key at a full cap or an exact unrestricted contradiction.",
+  "phases": [
+    [
+      "repair",
+      360
+    ],
+    [
+      "v2",
+      60
+    ],
+    [
+      "repair_v2",
+      360
+    ],
+    [
+      "engine",
+      1500
+    ]
+  ],
+  "plant_prior": "Unconditioned 1775 W4 rows. Keep the first whole deck with zero observed doubles. Do not reject or repair individual rows. Record any planted row excluded by the solver.",
+  "prechecks": {
+    "bytes": 856,
+    "path": "results/layoutw4_1780_20261125/STAGE0.json",
+    "sha256": "e3427231eaba50a86b8b1645d8cfc83f7beeddd2bf9f6120db90327f0671ac31"
+  },
+  "predicate": "Frozen W4 (including per-row universal no-double and identity for symbol 0).",
+  "private_seeds": {
+    "bytes": 164,
+    "path": "generated/layoutw4_1780/evaluator/plant-seeds.json",
+    "sha256": "d19437fbdec72282355e57aafede7af2ef62c46f6c513886ef8de5ba7a3dfbd6"
+  },
+  "reader_cpu": 1500,
+  "remaining_awake_seconds": 11987.519,
+  "scope": "Opened synthetic practice only, no Eye input or recovery-gate credit",
+  "seed_expansion": "SHA-256 LAYOUTW4_1780 label namespace, 129-bit derived seeds",
+  "shuffle": "1777 within-message glyph shuffle on the hidden tails, with protected positions and ciphertext counts unchanged. Reuse EN-A proposal only on equal complete prefix and root hashes. Grant the full frozen reader allowance.",
+  "start_order": [
+    16,
+    17,
+    18,
+    13,
+    11,
+    10,
+    12,
+    15,
+    14,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "FROZEN_BEFORE_PANEL_DRAW",
+  "study": "LAYOUTW4_1780",
+  "utc": "2026-11-25T14:14:20.481+00:00",
+  "work_counts": {
+    "all_scheduled_starts": 19,
+    "bridge_sweeps": {
+      "16": 6,
+      "17": 8
+    },
+    "clocks": "Telemetry only for work proposals",
+    "iterations_per_legacy_start_1_to_15": 160,
+    "nominal_total_loop_iterations": 3128,
+    "polishing_horizons": [
+      30,
+      60,
+      95,
+      135,
+      135,
+      135
+    ],
+    "polishing_row_sweeps_max": 6,
+    "shared_cap": "Run all 19 entries of this fixed vector",
+    "start_0_iterations_per_restart": 160,
+    "start_0_restarts": 3,
+    "stop_on_no_changes": true,
+    "tree_iterations": {
+      "16": [
+        12,
+        16,
+        20,
+        28
+      ],
+      "17": [
+        22,
+        54
+      ],
+      "18": [
+        24,
+        24,
+        24,
+        24
+      ]
+    }
+  },
+  "workers": 2
+}
