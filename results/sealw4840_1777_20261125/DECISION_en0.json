@@ -1,0 +1,133 @@
+{
+  "awake_seconds": 1575.207,
+  "decision_locked_before_oracle": true,
+  "fixed_starts_completed": 19,
+  "full_reader_allowance": false,
+  "hidden_letters_proposed": 187,
+  "letters_proposed": 1027,
+  "packet": {
+    "bytes": 22072,
+    "path": "generated/hiddenw4_1772/inputs/sealed-en0.packet.json",
+    "sha256": "85356bcee9be0671b4a9afa788f10bb0be765d1916823317710e7a3ce8a6930f"
+  },
+  "packet_tag": "en0",
+  "phased_trials": [
+    {
+      "output": {
+        "bytes": 40781,
+        "path": "generated/sealw4840_1777/solve/en0.repair.json",
+        "sha256": "1c8b216fbfe9d06e432e8c366774c1e9916dc7760c042569a431fe86265e5d1b"
+      },
+      "phase": "repair",
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 11.025884,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 10.492784,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 160972800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/sealw4840_1777/logs/en0.repair.1795610373058413000.log",
+          "sha256": "98cd0677be2054f46ec1a33a9a1cbdd908dc177cb6b55073ee3513c1270f85a2"
+        },
+        "peak_rss_bytes": 628424704,
+        "peak_sampled_lifetime_footprint_bytes": 587858856,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  ],
+  "pre_read": {
+    "hidden_lengths": [
+      20,
+      21,
+      21,
+      20,
+      22,
+      21,
+      21,
+      21,
+      20
+    ],
+    "hidden_positions": 187,
+    "hidden_total": 187,
+    "plant_like": true
+  },
+  "proposal_cpu_seconds": 1266.38157,
+  "proposal_signature": {
+    "proposal_packet": {
+      "bytes": 21903,
+      "sha256": "b92c0f41d1f8d668833d71c2ce915bd94606c08f85fd3bd5ea1a7823aeb688bf"
+    },
+    "root": {
+      "bytes": 1918241,
+      "sha256": "ae60abdd84c86abacb933bb0b88183ed9fdf6a0344d39a80f7c293fbe65872c0"
+    }
+  },
+  "read_cpu_seconds": 10.492784,
+  "remaining_awake_seconds": 12824.793,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true,
+    "text_sha256": "902c02221e4af288b8d2ffe4bb82ca6053263b44ac09e2bb248cba6aab6e508c"
+  },
+  "reused_from": null,
+  "selection": {
+    "hits": 840,
+    "index": 10,
+    "loss": 0.0024963696640949145,
+    "proposal": {
+      "bytes": 3360729,
+      "path": "generated/sealw4840_1777/solve/en0.start10.json",
+      "sha256": "139fa0453070cd5193b605dac955c73d06e87c2f27c3aac28a60f34a551f3d74"
+    },
+    "soft": {
+      "bytes": 1489186,
+      "path": "generated/sealw4840_1777/solve/en0.start10.npz",
+      "sha256": "73741005cc10f56a6ac0acbbee452a9f286ffb646df75a33840e46fba806af63"
+    },
+    "timing": {
+      "awake_seconds": 69.408166,
+      "cap_cpu_seconds": null,
+      "cpu_seconds": 63.680759,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 161382400000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+      "log": {
+        "bytes": 101,
+        "path": "generated/sealw4840_1777/logs/en0.start10.1795609255375262000.log",
+        "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+      },
+      "peak_rss_bytes": 182910976,
+      "peak_sampled_lifetime_footprint_bytes": 135905904,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    }
+  },
+  "shuffle": false,
+  "state": {
+    "bytes": 27814,
+    "path": "generated/sealw4840_1777/solve/en0.state.json",
+    "sha256": "52967d3982eaa2164ca8988184746042f0084befa49c48f96ebbfe658156d113"
+  },
+  "status": "CERTIFIED",
+  "supplied_replay": 840,
+  "total_worker_cpu_seconds": 1276.874354,
+  "utc": "2026-11-25T12:39:44.214+00:00",
+  "witness": {
+    "bytes": 33143,
+    "path": "generated/sealw4840_1777/solve/en0.witness.json",
+    "sha256": "775845e756d1783486a5c46cdd579871808d03719d0a7dc92dac6ed32d40a4aa"
+  }
+}
