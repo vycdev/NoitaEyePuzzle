@@ -126,7 +126,7 @@ def export():
     )
     for name, labels, rows in outputs:
         with (out / name).open("w", newline="") as stream:
-            writer = csv.writer(stream)
+            writer = csv.writer(stream, lineterminator="\n")
             writer.writerow(labels)
             writer.writerows(rows)
         print(pin(out / name))
@@ -135,6 +135,7 @@ def export():
         counts={key: len(cases) for key, cases in collections.items()},
         menus="Independently recounted both menu products and all planted-site membership decisions.",
         prefix="Checked each hashed scorer input against its 840-letter prefix. Layout and path workers used one sampled thread and verified the pre-exec 5 GiB limit.",
+        csv_line_endings="LF",
         files=[pin(out / name) for name, _, _ in outputs],
     ))
 
