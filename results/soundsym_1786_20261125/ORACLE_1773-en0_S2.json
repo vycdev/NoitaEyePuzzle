@@ -1,0 +1,79 @@
+{
+  "attempts": [
+    {
+      "arm": "supplied_rows",
+      "calls": 665,
+      "cnf": {
+        "clauses": 509785,
+        "literals": 1373608,
+        "variables": 84720
+      },
+      "models": 4,
+      "replay_failures": 4,
+      "sat": {
+        "conflicts": 161444,
+        "decisions": 1251488,
+        "propagations": 1146710698,
+        "restarts": 12566
+      },
+      "topology": {
+        "collapsed_suffix_links": 1,
+        "compact_swap_links": 21,
+        "emissions": 675,
+        "mux_routes": 20,
+        "prefix_decks": 1,
+        "prefix_links": 0,
+        "prefix_states": 645,
+        "suffix_links": 21
+      }
+    }
+  ],
+  "awake_seconds": 2081.201,
+  "cpu_seconds": 300.264868,
+  "grade": {
+    "correct": null,
+    "messages": 0,
+    "qualifies": false
+  },
+  "output": {
+    "bytes": 703,
+    "path": "generated/soundsym_1786/workers/oracle-1773-en0-S2.json",
+    "sha256": "7be8f64920dc88ad4a4680525e6ddcc3234955445018a3958cb39ce3fa39fd93"
+  },
+  "reference": {
+    "bytes": 33180,
+    "path": "generated/sealcrib720_1773/oracle/en0.witness.json",
+    "sha256": "04cadecf9b446df84a24fcb8b76d193a3bf51f5f31990b75a53e071f4c1c5adf"
+  },
+  "remaining_awake_seconds": 12318.799,
+  "selected": [
+    9,
+    16
+  ],
+  "status": "TIME_CAP",
+  "supplied_rows": {
+    "bytes": 16694,
+    "path": "generated/soundsym_1786/workers/1773-en0.oracle.S2.fixed-rows.json",
+    "sha256": "843a9a1aee9dff9dc9d27bfa074772c7c802dc1cbfc180fadb790ffcd2cdb9ff"
+  },
+  "timing": {
+    "awake_seconds": 302.584644,
+    "cap_cpu_seconds": 300,
+    "cpu_seconds": 300.264868,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 144179200000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/soundsym_1786/workers/oracle-1773-en0-S2.1795626009610016000.log",
+      "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+    },
+    "peak_rss_bytes": 451952640,
+    "peak_sampled_footprint_bytes": 289506072,
+    "reaped": true,
+    "returncode": -27,
+    "status": "CPU_CAP"
+  },
+  "utc": "2026-11-25T17:05:12.197+00:00"
+}

@@ -1,0 +1,266 @@
+{
+  "awake_seconds": 3690.163,
+  "cases": {
+    "1753-fi1": {
+      "2": {
+        "attempts": [
+          {
+            "arm": "supplied_rows_physical",
+            "cpu_seconds": 293.195179,
+            "nodes": 1630214498,
+            "reset_singleton_slots": 83,
+            "resets_tested": 1,
+            "rows_tested": 1140916628,
+            "status": "LEGAL_KEY"
+          }
+        ],
+        "cpu_seconds": 295.326257,
+        "grade": {
+          "ciphertext_equivalent": true,
+          "correct": 1026,
+          "decoded": true,
+          "forward": true,
+          "legacy_legal": true,
+          "letters": 1027,
+          "messages": 9,
+          "qualifies": true,
+          "residuals": [
+            [
+              4,
+              103,
+              13,
+              2
+            ]
+          ],
+          "reverse": true
+        },
+        "output": {
+          "bytes": 40495,
+          "path": "generated/soundsym_1786/workers/oracle-walk-1753-fi1-S2.json",
+          "sha256": "28395b76937c37d60faf300da5f0b327e895d589b387333cc3d230d089545863"
+        },
+        "selected": [
+          5,
+          2
+        ],
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 298.632108,
+          "cap_cpu_seconds": 300,
+          "cpu_seconds": 295.326257,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "free_bytes_before": 144179200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/soundsym_1786/workers/oracle-walk-1753-fi1-S2.1795626698375683000.log",
+            "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+          },
+          "peak_rss_bytes": 167886848,
+          "peak_sampled_footprint_bytes": 127418992,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "3": {
+        "attempts": [],
+        "cpu_seconds": 300.424974,
+        "grade": {
+          "correct": null,
+          "messages": 0,
+          "qualifies": false
+        },
+        "output": null,
+        "selected": [
+          5,
+          2,
+          23
+        ],
+        "status": "TIME_CAP",
+        "timing": {
+          "awake_seconds": 304.223426,
+          "cap_cpu_seconds": 300,
+          "cpu_seconds": 300.424974,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "free_bytes_before": 144179200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/soundsym_1786/workers/oracle-walk-1753-fi1-S3.1795626997111359000.log",
+            "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+          },
+          "peak_rss_bytes": 167985152,
+          "peak_sampled_footprint_bytes": 127517296,
+          "reaped": true,
+          "returncode": -27,
+          "status": "CPU_CAP"
+        }
+      }
+    },
+    "1773-en0": {
+      "1": {
+        "attempts": [
+          {
+            "arm": "supplied_rows_physical",
+            "cpu_seconds": 9.466784,
+            "nodes": 6422720,
+            "reset_singleton_slots": 83,
+            "resets_tested": 1,
+            "rows_tested": 4795562,
+            "status": "LEGAL_KEY"
+          }
+        ],
+        "cpu_seconds": 11.595626,
+        "grade": {
+          "ciphertext_equivalent": true,
+          "correct": 1027,
+          "decoded": true,
+          "forward": true,
+          "legacy_legal": true,
+          "letters": 1027,
+          "messages": 9,
+          "qualifies": true,
+          "residuals": [],
+          "reverse": true
+        },
+        "output": {
+          "bytes": 40494,
+          "path": "generated/soundsym_1786/workers/oracle-walk-1773-en0-S1.json",
+          "sha256": "a59a0c0b12fcc75ef70fc07b2bc7a930642c5de6fdcfd6598d4c72a589661341"
+        },
+        "selected": [
+          9
+        ],
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 12.012947,
+          "cap_cpu_seconds": 300,
+          "cpu_seconds": 11.595626,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "free_bytes_before": 144179200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/soundsym_1786/workers/oracle-walk-1773-en0-S1.1795627301340225000.log",
+            "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+          },
+          "peak_rss_bytes": 167395328,
+          "peak_sampled_footprint_bytes": 126927472,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "2": {
+        "attempts": [],
+        "cpu_seconds": 300.960899,
+        "grade": {
+          "correct": null,
+          "messages": 0,
+          "qualifies": false
+        },
+        "output": null,
+        "selected": [
+          9,
+          16
+        ],
+        "status": "TIME_CAP",
+        "timing": {
+          "awake_seconds": 302.72313,
+          "cap_cpu_seconds": 300,
+          "cpu_seconds": 300.960899,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "free_bytes_before": 144179200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/soundsym_1786/workers/oracle-walk-1773-en0-S2.1795627313453350000.log",
+            "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+          },
+          "peak_rss_bytes": 167559168,
+          "peak_sampled_footprint_bytes": 127091312,
+          "reaped": true,
+          "returncode": -27,
+          "status": "CPU_CAP"
+        }
+      },
+      "3": {
+        "attempts": [],
+        "cpu_seconds": 300.338893,
+        "grade": {
+          "correct": null,
+          "messages": 0,
+          "qualifies": false
+        },
+        "output": null,
+        "selected": [
+          9,
+          16,
+          3
+        ],
+        "status": "TIME_CAP",
+        "timing": {
+          "awake_seconds": 304.967364,
+          "cap_cpu_seconds": 300,
+          "cpu_seconds": 300.338893,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "free_bytes_before": 143360000000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/soundsym_1786/workers/oracle-walk-1773-en0-S3.1795627616181660000.log",
+            "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+          },
+          "peak_rss_bytes": 167575552,
+          "peak_sampled_footprint_bytes": 127107696,
+          "reaped": true,
+          "returncode": -27,
+          "status": "CPU_CAP"
+        }
+      }
+    }
+  },
+  "child_cpu_seconds": 1218.860898,
+  "code": {
+    "bytes": 11195,
+    "path": "scripts/sd1786_walk.cpp",
+    "sha256": "85ed6f1300772843e5cc71a1645a83b695d6742fc18e6f5bf6f51d663cf9d6b0"
+  },
+  "controller_cpu_seconds": 0.615955,
+  "native": {
+    "bytes": 34432,
+    "path": "generated/soundsym_1786/assets/physical-walk.dylib",
+    "sha256": "8a6fb2d10d8d81bf578b698c4d72fddfb855709cd207deb452bf9f9df51c9fed"
+  },
+  "remaining_awake_seconds": 10709.837,
+  "requested": [
+    [
+      "1753-fi1",
+      2
+    ],
+    [
+      "1753-fi1",
+      3
+    ],
+    [
+      "1773-en0",
+      1
+    ],
+    [
+      "1773-en0",
+      2
+    ],
+    [
+      "1773-en0",
+      3
+    ]
+  ],
+  "status": "COMPLETE",
+  "utc": "2026-11-25T17:32:01.155+00:00"
+}

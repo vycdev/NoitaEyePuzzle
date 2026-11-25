@@ -1,0 +1,65 @@
+{
+  "attempts": [
+    {
+      "arm": "supplied_rows_physical",
+      "cpu_seconds": 293.195179,
+      "nodes": 1630214498,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 1140916628,
+      "status": "LEGAL_KEY"
+    }
+  ],
+  "awake_seconds": 2766.111,
+  "cpu_seconds": 295.326257,
+  "grade": {
+    "ciphertext_equivalent": true,
+    "correct": 1026,
+    "decoded": true,
+    "forward": true,
+    "legacy_legal": true,
+    "letters": 1027,
+    "messages": 9,
+    "qualifies": true,
+    "residuals": [
+      [
+        4,
+        103,
+        13,
+        2
+      ]
+    ],
+    "reverse": true
+  },
+  "output": {
+    "bytes": 40495,
+    "path": "generated/soundsym_1786/workers/oracle-walk-1753-fi1-S2.json",
+    "sha256": "28395b76937c37d60faf300da5f0b327e895d589b387333cc3d230d089545863"
+  },
+  "remaining_awake_seconds": 11633.889,
+  "selected": [
+    5,
+    2
+  ],
+  "status": "LEGAL_KEY",
+  "timing": {
+    "awake_seconds": 298.632108,
+    "cap_cpu_seconds": 300,
+    "cpu_seconds": 295.326257,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 144179200000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/soundsym_1786/workers/oracle-walk-1753-fi1-S2.1795626698375683000.log",
+      "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+    },
+    "peak_rss_bytes": 167886848,
+    "peak_sampled_footprint_bytes": 127418992,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T17:16:37.108+00:00"
+}

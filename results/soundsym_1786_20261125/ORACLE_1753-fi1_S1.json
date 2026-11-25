@@ -1,0 +1,100 @@
+{
+  "attempts": [
+    {
+      "arm": "supplied_rows",
+      "calls": 1070,
+      "cnf": {
+        "clauses": 537372,
+        "literals": 1534953,
+        "variables": 79443
+      },
+      "cpu_seconds": 277.74580100000003,
+      "models": 5,
+      "replay_failures": 4,
+      "sat": {
+        "conflicts": 259142,
+        "decisions": 1098163,
+        "propagations": 1185971689,
+        "restarts": 18229
+      },
+      "status": "LEGAL_KEY",
+      "topology": {
+        "collapsed_suffix_links": 11,
+        "compact_swap_links": 30,
+        "emissions": 652,
+        "mux_routes": 29,
+        "prefix_decks": 1,
+        "prefix_links": 0,
+        "prefix_states": 603,
+        "suffix_links": 30
+      }
+    }
+  ],
+  "awake_seconds": 869.277,
+  "cpu_seconds": 279.799882,
+  "grade": {
+    "ciphertext_equivalent": true,
+    "correct": 1025,
+    "decoded": true,
+    "forward": true,
+    "legacy_legal": true,
+    "letters": 1027,
+    "messages": 9,
+    "qualifies": true,
+    "residuals": [
+      [
+        4,
+        104,
+        0,
+        14
+      ],
+      [
+        4,
+        114,
+        0,
+        11
+      ]
+    ],
+    "reverse": true
+  },
+  "output": {
+    "bytes": 40953,
+    "path": "generated/soundsym_1786/workers/oracle-1753-fi1-S1.json",
+    "sha256": "dd9d64c025632f5cf2b3106ff67ffffd5669099ed67808a7f48fe8814ced80ab"
+  },
+  "reference": {
+    "bytes": 33167,
+    "path": "generated/bracket83_1749/session2-oracle/fi1.witness.json",
+    "sha256": "6ed7b59322ea5146fc1cc185e98d90445d4dcfb0feb228175e7e7bd7397422b6"
+  },
+  "remaining_awake_seconds": 13530.723,
+  "selected": [
+    5
+  ],
+  "status": "LEGAL_KEY",
+  "supplied_rows": {
+    "bytes": 17362,
+    "path": "generated/soundsym_1786/workers/1753-fi1.oracle.S1.fixed-rows.json",
+    "sha256": "6f61c29c9456804823c98a765af53b217d05f66ec9f4f80bb1f3e426e9c840d0"
+  },
+  "timing": {
+    "awake_seconds": 284.637174,
+    "cap_cpu_seconds": 300,
+    "cpu_seconds": 279.799882,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 143769600000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/soundsym_1786/workers/oracle-1753-fi1-S1.1795624815543986000.log",
+      "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+    },
+    "peak_rss_bytes": 361578496,
+    "peak_sampled_footprint_bytes": 403964792,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T16:45:00.277+00:00"
+}
