@@ -1,3 +1,117 @@
+<!-- SEALW4_1763 -->
+## Daily summary — November 25, 2026, step 1763
+
+We checked whether a card puzzle solver could recover the moves when given the whole text.
+The six practice puzzles were checked against their sealed copies.
+Readable practice text reproduced every encoded message.
+All four practice puzzles passed.
+The next practice test will hide some letters.
+
+## Step 1763 · Sealed width-four whole-text practice
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1763-SEAL | Verify the frozen inputs and launch limits before testing. | PASS. 95 checked paths. |
+| 1763-W4 | Recover legal keys on four sealed whole-text plants and challenge both matched shuffles. | 4/4 qualifying, 2/2 shuffles without a key. [Report](SEALW4_20261125.md) |
+| 1763-TRACKED | W4, 83 cards, 1,027 letters supplied on plants, 899 on controls. | 4/4 qualifying, 2/2 shuffles without a key. Sixteen starts at 210 awake seconds each, 1,200 CPU seconds for exact repair and 1,800 combined search CPU seconds per packet. [Tracked row](../results/sealw4_1763_20261125/TRACKED_ROW.json) |
+
+NEXT: Freeze a fresh W4 practice panel at 840 supplied letters with both matched shuffles.
+<!-- END_SEALW4_1763 -->
+
+<!-- FOLDED1763 notes/pending/step1761_IDEAS_ROWS.md 1d488253abe07ac43970fba6b33351602c45b586a0b820ddb4d545fe17dd2b37 -->
+## Step 1761 — Window-end trims and commuting copy maps
+
+With nine glyphs trimmed from each end, none of the fresh cyclic practice packets had a failed square and every fresh L1249 packet had one. The Eyes still had nine failed squares after trimming, even though the older fact 34 certificate lost all four arrows.
+
+| Tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 | Boundary contamination can produce failed squares for commuting moves. An effective fixed trim should clear cyclic controls while leaving L1249 failures. | Maximal Core751 hits in the step 1760 Eye geometry. Six development trims on four paired 83-card packets per law, then one pushed trim on four fresh packets per law. | **SIGNAL under the sampled controls.** The smallest passing rule removes 9/9 glyphs. Development and fresh each had 4/4 cyclic plants with zero failures and 4/4 L1249 plants with failures. |
+| 1 | If boundary extensions cause all Eye noncommutation, the frozen trim should remove every failed square. | One public-glyph measurement after the fresh gate. Count only jointly defined two-step compositions and trace the fact 34 arrows. | **SIGNAL for surviving interior noncommutation.** The Eyes retained 9/12 failed/defined squares across five distinct failing coordinate sets. All four fact 34 arrows were removed. Keep noncommuting moves as the default under this control. The exclusion depends on literal retained copies. No readable Eye text. |
+
+[Report](COMMTRIM_20261125.md) · [Eye measurement](../results/commtrim_1761_20261125/STAGE3.json) · [Fresh controls](../results/commtrim_1761_20261125/STAGE2.json)
+
+<!-- FOLDED1763 notes/pending/step1762_IDEAS_ROWS.md 5905191aa06a89ba4db69cc2d86c8bfafb5293fddcc8f3192574183cbc190378 -->
+# Step 1762 · Tier 1
+
+Both regression controls read all 1,027 letters, and the selector loop recovered 0 of six seeded corruptions. The archived and fresh stages stayed closed, and the sealed 83-card benchmark remains 840 supplied letters.
+
+| Step / Tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1762 / Tier 1 | Guard saved move menus with one selector per letter and test legal rows, two 720-letter regressions, and six seeded missing-row cases. | DID_NOT_PASS for the pilot. 112 small rows, 2/2 exact regression reads, 0/6 seeded recoveries and 6/6 corruption CPU caps. [Report](COREFREE83_20261125.md) |
+| 1762 / Tier 1 | Release letters from exact menu contradictions on archived EN1, EN0 and three matched shuffles, then conditionally draw a fresh 720 pair. | NOT_ADMITTED. Fresh packet count 0. Benchmark 840 supplied letters. [Receipts](../results/corefree83_1762_20261125/STAGE2.json) |
+
+<!-- FOLDED1763 notes/pending/step1764_IDEAS_ROWS.md 2288724e9038a6a3c4f557c872d45e6ae1e181fc18860a7471abecd7eca50d7e -->
+# Step 1764 · SQWIDTH · Tier 1
+
+The 9/9-trimmed copy maps did not distinguish any move-width pair reliably in both languages across 320 calibration plants and 80 fresh holdouts. The public glyph comparison stayed gated, so L1249 remains the narrow practice baseline and W4 remains the next sealed practice law.
+
+| Tier | Hypothesis | Test | Result | Bilingual holdout counts in pair order |
+| --- | --- | --- | --- | --- |
+| 1 | Trimmed 83-card maps distinguish L1249 from W4. | Core751 crop 9/9, frozen six-statistic classifier, 40 calibration and 10 holdout plants per law and language. | UNCLEAR | EN 2/10 and 6/10, FI 6/10 and 2/10. |
+| 1 | Trimmed 83-card maps distinguish L1249 from W8. | Same frozen protocol and power gate. | UNCLEAR | EN 2/10 and 5/10, FI 6/10 and 4/10. |
+| 1 | Trimmed 83-card maps distinguish L1249 from free moves. | Same frozen protocol and power gate. | UNCLEAR | EN 4/10 and 7/10, FI 7/10 and 8/10. |
+| 1 | Trimmed 83-card maps distinguish W4 from W8. | Same frozen protocol and power gate. | UNCLEAR | EN 3/10 and 8/10, FI 2/10 and 3/10. |
+| 1 | Trimmed 83-card maps distinguish W4 from free moves. | Same frozen protocol and power gate. | UNCLEAR | EN 5/10 and 8/10, FI 4/10 and 7/10. |
+
+[Report](SQWIDTH_20261125.md) · [Protocol](../results/sqwidth_1764_20261125/PROTOCOL.json) · [Pilot](../results/sqwidth_1764_20261125/STAGE2.json)
+
+<!-- FOLDED1763 notes/pending/step1765_IDEAS_ROWS.md d3d8a39a82ba8505853b20b570214b2c4fa54e781cfb241210db40aab46861be -->
+# Step 1765 · ORACLEWIDTH · Tier 1
+
+The step 1764 classifier replayed exactly, but 31 of its 1,127 trimmed detections shared no aligned position pairs with the planted copy windows. The overlap gate stopped the new experiment, so the effect of true windows, more calibration and boundary error remains unmeasured.
+
+| Tier | Step | Hypothesis | Test | Result | Handoff |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 1765 ORACLEWIDTH | True planted copy boundaries or larger calibration can separate 83-card move laws. | Replay 200 archived pair calls and 80 detector outputs. Check hidden letters and key arrows in 1,440 planted windows. Compare trimmed detector spans to exact paired positions. | **UNCLEAR.** All replays and oracle checks exact. Trimmed detections: 1,003 subsets, 93 partial overlaps, 31 unmatched in 12 packets, including two with unequal hidden letters. Stage 0 gate stopped the freeze and power test. Zero new plants, Eye reads, solver calls or readable text. | Keep L1249 narrow, W4 for sealed practice, W8 and free as stress controls. Width and boundary tolerance remain open. [Report](ORACLEWIDTH_20261125.md) · [Gate](../results/oraclewidth_1765_20261125/GATES.json) |
+
+<!-- FOLDED1763 notes/pending/step1766_IDEAS_ROWS.md adaaf480cba2344529c7f2273e2cfed7ea63443f73aee73222693276294659f5 -->
+# Step 1766 · ORACLEWIDTH2 · Tier 1
+
+True copy windows, trimming and more calibration all failed to make the tested move widths distinguishable in both languages. The copy-map width route is closed for the tested geometry and feature menus, so use L1249 as the narrow practice baseline, W4 for sealed practice and W8 and free moves as stress controls.
+
+| Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1 | Full true copy windows distinguish widths. | Arm A, two frozen feature menus and 40 or 160 calibration plants per law and language, tested on 20 fresh plants per cell. | **NOTHING.** Zero of 20 settings passed. At 160 the best weakest-cell result was 10/20 against 16/20 required. |
+| 1 | Trimming true copies helps the classifier. | Arm B, identical oracle windows with nine glyphs removed per end, same fits and holdouts. | **NOTHING.** Zero of 20 settings passed. At 160 the best weakest-cell result was 10/20. |
+| 1 | More calibration makes detector-trimmed maps useful for width. | Arm C, unchanged 1764 detector and 9/9 trim, all detections kept. | **NOTHING.** Zero of 20 settings passed. At 160 the best weakest-cell result was 10/20. The boundary and public glyph stages stayed gated. |
+
+[Report](ORACLEWIDTH2_20261125.md) · [Frozen protocol](../results/oraclewidth2_1766_20261125/PROTOCOL.json) · [Power](../results/oraclewidth2_1766_20261125/STAGE2.json)
+
+<!-- FOLDED1763 notes/pending/step1768_IDEAS_ROWS.md 51d6088b4866733a531b5e7380bb25fb244f3900bf20da8795354d6d62af8a18 -->
+# Step 1768 · CRIBREACH · Tier 1
+
+Shared openings take 792 guessed letters to fix 840 Eye positions with whole messages and a prefix, while a 40-letter passage after the opening fixes 40 on proved ties or 162 on either conditional copy tier. Trimming made practice spread much more accurate, but every deck missed the 720 and 840 targets with the cheaper copy-dependent cribs, so the recorded recovery benchmark stays at 840 supplied letters.
+
+| Tier | Hypothesis | Expected observation and test | Result |
+| --- | --- | --- | --- |
+| 1 | Whole messages and shared openings spread a crib far enough to approach the 83-card recovery benchmark. | Check all 511 subsets, all single extra prefixes and the five shared openings against the 918/651/724 position classes. Measure all 40-letter passages. | **NOTHING for a short proved crib.** At 840 the literal minima are 792/512/584 guesses. The best post-opening passage reaches 40/162/162. |
+| 1 | A 9/9 trim limits wrong copy spread while retaining enough reach. | Replay ten English and ten Finnish step 1766 decks per law at the optimized 720/840 shapes. Require ≤1% wrong inferred positions on ≥8/10 per language. | **NOTHING for attaining the targets.** L1249 passes the precision rule jointly on 10/10 EN and 9/10 FI. Zero of 80 trimmed decks reach either target with any selected copy-dependent shape. True spans give zero wrong letters. |
+
+[Report](CRIBREACH_20261125.md) · [Exact reach](../results/cribreach_1768_20261125/STAGE1.json) · [Practice control](../results/cribreach_1768_20261125/STAGE2.json)
+
+<!-- FOLDED1763 notes/pending/step1769_IDEAS_ROWS.md 721f1c0e62b7008c4198de4857b7b6395c140bb152d2f48247d085dee621cc85 -->
+# Step 1769 · RESETRES · Tier 1
+
+The near-reset test could not reliably recognize both floor-layout practice ciphers in both languages, even though the matched controls never flagged. The pilot kept the Eye glyphs unopened and produced no reset-deck hints.
+
+| Tier | Hypothesis | Expected observation and test | Result |
+| --- | --- | --- | --- |
+| 1 | Repeated early glyphs across messages tend to agree in clock modulo 3 under floor readers and a common advance. | Collapse shared openings, use unequal-clock pairs on disjoint branches, and require ≥8/10 in each L1249 and W4 cell and ≤1/10 in each null cell at one frozen window. Verify pure rotation and glyph relabelling. | **UNCLEAR / no near-reset verdict.** All six windows fail. Best at 24 positions, L1249 6/10 EN and 7/10 FI, W4 7/10 EN and 4/10 FI, both nulls 0/10 in both languages. Exact wrapped rule verified. Zero Eye reads and zero hints. |
+
+[Report](RESETRES_20261125.md) · [Controls](../results/resetres_1769_20261125/STAGE0.json) · [Pilot](../results/resetres_1769_20261125/STAGE2.json)
+
+<!-- FOLDED1763 notes/pending/step1770_IDEAS_ROWS.md 10825893016d00386c8dbb534bcf099aa436680817eafcf33e2e43ced1919465 -->
+# Step 1770 · RESETNAME · Tier 1
+
+Early repeated glyphs did not name reset cards reliably on practice decks, so the solver lanes have no restrictions to import. The Eyes had nine empty site sets, more than all 40 floor-reader practice draws and within every null group’s range, and no readable Eye text appeared.
+
+| Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1 | Early repeated glyphs identify reset sites under common advance and floor readers. | Freeze five windows, strict and one-missed-vote domains, and complete matching pruning. Score ten fresh cases per law and language with the planted reset. | **NOTHING for naming.** No usable setting. At 18 positions with one allowed miss, L1249 median lower bounds 22.2/21.2 bits and errors 10.8%/7.4% EN/FI, with 2/10 and 0/10 joint passes. |
+| 1 | Counts of empty domains or matching deficits separate the sampled floor layouts from matched nulls. | Use a common cutoff keeping at least 8/10 of each floor cell and at most 1/10 of each null cell. Make one ciphertext-only Eye comparison if the pilot passes. | **UNCLEAR for family attribution.** Strict T=18 passed at 5 empties, with 9–10/10 per positive cell and 0–1/10 per null. Eyes 9 empties, above positive range 1–7 and inside all null ranges, matching 74/83, bits undefined, 0 globally named. Cutoff selection and grading share a pilot. |
+
+[Report](RESETNAME_20261125.md) · [Pilot](../results/resetname_1770_20261125/STAGE2.json) · [Eye comparison](../results/resetname_1770_20261125/STAGE3.json)
+
 <!-- WIDTH83_1758 -->
 ## Daily summary — November 25, 2026, step 1758
 
