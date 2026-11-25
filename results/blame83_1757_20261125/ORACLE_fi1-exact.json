@@ -1,0 +1,134 @@
+{
+  "arms": [
+    {
+      "arm": "replay-promoted-incumbent",
+      "build_cpu_seconds": 0.576,
+      "candidate_keys": 5,
+      "cnf": {
+        "clauses": 401500,
+        "literals": 1127845,
+        "variables": 59200
+      },
+      "cpu_seconds": 317.478,
+      "end_awake": 1113268.358537042,
+      "largest_failure_positions": [
+        null,
+        null,
+        null,
+        null,
+        119,
+        null,
+        null,
+        null,
+        null
+      ],
+      "q_hinted_only": true,
+      "replay_failures": 4,
+      "sat": {
+        "conflicts": 235149,
+        "decisions": 1104877,
+        "propagations": 1040076498,
+        "restarts": 16879
+      },
+      "solve_calls": 971,
+      "status": "LEGAL_KEY",
+      "topology": {
+        "collapsed_suffix_links": 11,
+        "compact_swap_links": 19,
+        "emissions": 641,
+        "mux_routes": 18,
+        "prefix_decks": 1,
+        "prefix_links": 0,
+        "prefix_states": 603,
+        "suffix_links": 19
+      }
+    }
+  ],
+  "awake_seconds": 728.026,
+  "case": "fi1",
+  "free": [
+    5
+  ],
+  "grade": {
+    "ciphertext_equivalent": true,
+    "correct": 1027,
+    "decoded": true,
+    "forward": true,
+    "hidden": 307,
+    "hidden_correct": 307,
+    "legal_distinct_key": true,
+    "legal_key": true,
+    "messages": 9,
+    "physical": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "qualifies": true,
+    "reverse": true,
+    "text_sha256": "e942ac396d103d97e694fd22999cf1e42d99bf94630a33bbf0a9c860606ac8d6",
+    "total": 1027
+  },
+  "label": "fi1-exact",
+  "output": {
+    "bytes": 41432,
+    "path": "generated/blame83_1757/runs/fi1-exact.json",
+    "sha256": "179d01583bab0686679ddb77123c45d91f4aaf0330b2a8c408ccd16c048c725f"
+  },
+  "promoted_original_rank": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    12,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "remaining_awake_seconds": 11871.974,
+  "status": "LEGAL_KEY",
+  "timing": {
+    "awake_seconds": 334.835259,
+    "cap_cpu_seconds": 1500,
+    "cpu_seconds": 326.99007,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "footprint_samples": 547,
+    "log": {
+      "bytes": 102,
+      "path": "generated/blame83_1757/runs/fi1-exact.log",
+      "sha256": "bb58ebd5d0fb52c4aa02564edbc9bea27ecd2365832e5bc180c676f00ddf0b15"
+    },
+    "peak_sampled_footprint_bytes": 291455768,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T03:50:33.784+00:00",
+  "witness": {
+    "bytes": 33167,
+    "path": "generated/blame83_1757/runs/fi1-exact.witness.json",
+    "sha256": "288aed6897209a26f0cfe2c8ff61bb75979d332e012c811ad6198687cfe5e1f3"
+  }
+}
