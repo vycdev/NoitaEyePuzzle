@@ -1,3 +1,52 @@
+## Daily summary — November 25, 2026, step 1753
+
+We finished the sealed eighty-three-card practice trial.
+One of four practice puzzles reached the reading target.
+Readable text appeared in the practice puzzles.
+Both shuffled controls yielded no key.
+The benchmark stays at eight hundred forty supplied letters, and the next test will try a different way to rank possible moves.
+
+## Step 1753 · Sealed 83-card practice at 720 letters
+
+| Tier 1 ID | Hypothesis and test | Result | Evidence |
+| --- | --- | --- | --- |
+| 1753-CONTINUE83 | Verify the blind handoff and finish the frozen English and Finnish 720-letter readers. | UNCLEAR | 1/4 plants qualified and 2/2 shuffles yielded no key. [Grade](../results/bracket83_1749_20261125/GRADE.json) |
+| 1753-ROW-ORACLE | Check the report-only hidden pre-read cutoff and replay misses with true rows supplied. | UNCLEAR | Cutoff classified 8/11 and 5/5 misses read with true rows. [Diagnostics](../results/bracket83_1749_20261125/SESSION2_DIAGNOSTICS.json) |
+| 1753-TRACKED | L1249 with 83 cards, floor readers, synthetic Eye geometry and unknown reset names and rows. | 840 supplied letters | Frozen 19-start v4w and 1,500 CPU-second reader. [Tracked row](../results/bracket83_1749_20261125/TRACKED_ROW.json) |
+
+NEXT: Test whether pooling prefix-compatible move rows across the 19 starts improves reads on a fresh 720-letter bilingual practice pair.
+
+[Report](BRACKET83_20261125.md)
+
+<!-- FOLDED1753 notes/pending/step1751_IDEAS_ROWS.md c1a08c7f09a704cff5ea30138989414442a7f30987ea7ce1fc2e1becfbf6a9d4 -->
+# Step 1751 pending Tier 1 rows
+
+The joint solver reproduced the Finnish text with 760 supplied letters, and neither solver recovered complete text at 600. All three controls kept the copy windows, with one proved keyless and two reaching their limits without a key.
+
+| Tier 1 row | Test | Result |
+| --- | --- | --- |
+| 1751-REPLAY760 | Reproduce the opened Finnish 760-letter joint read. | PASS. 1,027/1,027 letters, nine exact re-encryptions, same witness hash, 52.51 CPU s. |
+| 1751-COPYNULL760 | Apply the joint solver to two other move laws with the same English text, letters and 18 copy windows. | Both known keys replayed nine messages. Far proved keyless in 347.17 CPU s. Near capped without a key at 1,200.11 CPU s. |
+| 1751-LADDER600 | Compare joint and v6 with the same proposal on fresh English and Finnish draws. | Both 0/2 reads. Wrong reset names / used rows / absent rows were 0/2/1 and 0/5/4. Windows fixed no additional planted row at root. The English case used 2,403.83 CPU s including worker overhead. The rule kept the 450-letter rung closed. |
+| 1751-COPYNULL600 | Run the near move law on the same English text at the lowest attempted rung. | Nine-message and 18-window replay passed. Joint capped at 2,376.82 solver CPU s, with no key or readable output. |
+
+[Report and receipts](COPYLADDER_20261125.md)
+
+<!-- FOLDED1753 notes/pending/step1752_IDEAS_ROWS.md ba1fbc8296bee19c19dfc0ac8448c13edba5dccd0c93ca6a2925d8043bcea6ca -->
+# Step 1752 · ROWSHARE
+
+Readable English and Finnish appeared on seven-card practice decks without supplied letters, and both seven-card shuffles were proved keyless. All six nine-card cases capped without keys, while the supplied-letter fallback recovered one exact text each at 25 letters for nine cards and 50 for eleven cards.
+
+| Step / Tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1752 / Tier 1 | Share move rows and learned contradictions across open reset orders. Compare every legal key with the literal tiny oracle and the archived seven-card census. | PASS for exactness. All 26 tiny and four full-length key sets matched. The frozen Finnish replay reproduced six keys byte for byte. The seven-card texts matched 1,018 of 1,027 tokens each with exact nine-message replay. |
+| 1752 / Tier 1 | Exhaust three nine-card plants and three shuffles with zero supplied letters. | UNCLEAR at nine cards. All six capped in about 598.51 CPU s with zero keys. The four inherited cases also capped at 599.85 CPU s in step 1750. Seven cards remained the largest exhausted zero-supplied size. |
+| 1752 / Tier 1 | Test opening supplies of 0, 10, 25 and 50 at nine and eleven cards. | First exhaustion at 25 and 50, respectively, in 0.019 and 0.025 CPU s. Both yielded one key and all 1,027 tokens. The earlier 100/200 result used different plants and lower caps. The zero-supplied climb, sealed panel and long-job draft stayed closed. |
+
+[Report](ROWSHARE_20261125.md) · [Receipts](../results/rowshare_1752_20261125/)
+
+NEXT: Derive exact short-return constraints that can prune move rows before the solver splits any reset slots, then test them on nine-card practice decks.
+
 <!-- BEGIN_1749 -->
 ## Daily summary — November 25, 2026, step 1749
 
