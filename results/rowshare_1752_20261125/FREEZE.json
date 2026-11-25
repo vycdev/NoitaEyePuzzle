@@ -1,0 +1,107 @@
+{
+  "ambiguity_rule": "Require exact plaintext if the census contains a unique text.",
+  "awake_seconds": 2721.885,
+  "climb_cpu_by_size": {
+    "11": 300,
+    "13": 360,
+    "17": 480
+  },
+  "code": [
+    {
+      "bytes": 3333,
+      "path": "scripts/rs1752_audit.py",
+      "sha256": "c9237e1b1c074323b5ae43fc86e698ef7d2ec006e7f021511b05d58abe277a0e"
+    },
+    {
+      "bytes": 28261,
+      "path": "scripts/rs1752_run.py",
+      "sha256": "efe3d95896b8e3c09e368ef7c7790489dcf695d09803c738747c812cfc5996b4"
+    },
+    {
+      "bytes": 36019,
+      "path": "scripts/rs1752_search.cpp",
+      "sha256": "4b2d724e8d1e345f1601bd7271f523779a9a52e08ba1112f895ea97f5d7035df"
+    },
+    {
+      "bytes": 14271,
+      "path": "scripts/rs1752_solver.py",
+      "sha256": "a961b326f7d90d91f7fcf491bbedb48e356464f2092730170e8f325a86dac5db"
+    }
+  ],
+  "fallback": "Fresh English pilot n9 and independently drawn English n11. Run 0,10,25,50 known tokens at the 1748 proportional prefix allocation. Stop after exhaustion. Reuse the 9-card fresh pilot's zero result and declare 11-card zero independently.",
+  "fit": "OLS in log10 CPU seconds against n, and separately against legal key bits. Fit plant exhaustion times, pooling each size by geometric mean; use both language fits and pooled fit for the range. If fewer than two sizes exhaust, report conditional lower limits from plant CPU caps (no finite upper). Partial positive-crib times and shuffle times do not enter the zero-supplied estimate.",
+  "fresh_source": "Independent full-length public-book slices from the final three quarters; no copy windows. Floor readers and the L1249 sparse row law match step 1750.",
+  "launch_utc": "2026-11-25T00:55:09.898163+00:00",
+  "native_binary": {
+    "bytes": 99112,
+    "path": "generated/rowshare_1752/search",
+    "sha256": "ba2325d19c568c3e222429f5cd60603e6ed1d454b1ea273f73ed536020182b61"
+  },
+  "one_worker": true,
+  "pilot_cpu_per_case": 598.5,
+  "pysat_version": "1.9.dev17",
+  "remaining_awake_seconds": 9878.115,
+  "rss_limit_bytes": 5368709120,
+  "score_thresholds_bits_per_token": {
+    "11": {
+      "en": -2.4306697444217553,
+      "fi": -2.4269428947140104
+    },
+    "13": {
+      "en": -2.5455190032579424,
+      "fi": -2.475926492330057
+    },
+    "17": {
+      "en": -2.765884894507385,
+      "fi": -2.6351279667437564
+    },
+    "7": {
+      "en": -1.8913947058346403,
+      "fi": -1.8093024845087864
+    },
+    "9": {
+      "en": -2.281965425178808,
+      "fi": -2.194544380036493
+    }
+  },
+  "scorer": {
+    "bytes": 28334,
+    "path": "scripts/zr1750_run.py",
+    "sha256": "c1351263dd8960b6ab777f945e83b9c8b09dc5b580c067e77852e04ec87f0d82"
+  },
+  "shuffle": "Per-message no-repeat, histogram-preserving swaps on the fresh plants.",
+  "source_books": {
+    "en": {
+      "book": 1400,
+      "bytes": 1058204,
+      "catalog": "https://www.gutenberg.org/ebooks/1400",
+      "complete_tree_roots": 4,
+      "natural_20_triforks": 91,
+      "natural_24_triforks": 17,
+      "normalized_chars": 951726,
+      "normalized_sha256": "9c286d7689fed6ca70e473e7c29fef7d22ff75cc2b63e9b129c5155b1c3f6720",
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8",
+      "url": "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",
+      "word_starts": 189025
+    },
+    "fi": {
+      "book": 11940,
+      "bytes": 691477,
+      "catalog": "https://www.gutenberg.org/ebooks/11940",
+      "complete_tree_roots": 1,
+      "natural_20_triforks": 18,
+      "natural_24_triforks": 6,
+      "normalized_chars": 601601,
+      "normalized_sha256": "4c780a1c5b608a8aece9606201336a6511e66b24cd49602af3424a1dc0eb3ace",
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7",
+      "url": "https://www.gutenberg.org/cache/epub/11940/pg11940.txt",
+      "word_starts": 81915
+    }
+  },
+  "stage2_pass": "All three plants exhausted with the planted key and >=1007 of 1027 tokens under the frozen 1750 selection rule, every output key replays nine messages, and every shuffle exhausted with no key.",
+  "status": "FROZEN",
+  "utc": "2026-11-25T00:55:09.898+00:00",
+  "variant": "native"
+}
