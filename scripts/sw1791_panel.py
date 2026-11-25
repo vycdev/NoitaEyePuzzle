@@ -6,6 +6,7 @@ from shutil import copy2
 import stat
 import subprocess
 import sys
+from time import sleep
 
 from ft1578_runtime import ROOT, awake, free_disk, pin, read, utc, verify, write
 import na1790_panel as prior
@@ -34,6 +35,31 @@ def checkpoint(label, **fields):
     return row
 
 
+def publish(title, paths):
+    """Push an owned batch and surface any Git error."""
+    assert not git("diff", "--cached", "--name-only").stdout
+    git("add", "-A", "--", *paths)
+    subprocess.run([sys.executable, "-B", "scripts/check_artifact_budget.py"], check=True)
+    for _ in range(3):
+        committed = git("commit", "-m", title, check=False)
+        if committed.returncode == 0:
+            break
+        message = committed.stderr.decode().strip()
+        if "index.lock" not in message:
+            raise RuntimeError(message)
+        sleep(1)
+    else:
+        raise RuntimeError("Git's index remained locked across commit attempts")
+    for _ in range(8):
+        git("pull", "--rebase", "origin", "main")
+        result = git("push", "origin", "main", check=False)
+        if result.returncode == 0:
+            return confirm_pushed(paths[0])
+        print(result.stderr.decode().strip(), flush=True)
+        sleep(1)
+    raise RuntimeError("Origin rejected eight pull/rebase/push attempts")
+
+
 def configure():
     import wr1784_checks as checks
     import wr1784_rule as rule
@@ -48,6 +74,7 @@ def configure():
     runtime.SOUND_ROOT = rule.SOUND_ROOT = rule.ASSETS / "sound-root.dylib"
     runtime.remaining = runner.remaining = remaining
     runtime.checkpoint = runner.checkpoint = checkpoint
+    runtime.push = publish
     runtime.setup()
     command = runtime.stock.frozen.command
 
@@ -175,8 +202,14 @@ def search(panel, runner, runtime):
     if panel == 840:
         assert read(OUT / "STAGE0.json")["status"] == "PASS"
     else:
-        assert remaining() >= 6600, "Less than 110 minutes remain"
+        assert (OUT / "FLOOR_SEARCH_START.json").exists() or remaining() >= 6600, (
+            "Less than 110 minutes remain"
+        )
         assert confirm_pushed(FLOOR_PROTOCOL) == read(FLOOR_SEAL)["protocol_commit"]
+        frozen = read(FLOOR_PROTOCOL)
+        assert frozen["fixed_starts"] == list(runner.STARTS)
+        for spec in frozen["code"] + frozen["assets"]:
+            verify(spec)
     seal_path, order, cuts, budget = panel_spec(panel)
     seal_commit = confirm_pushed(seal_path)
     seal = read(seal_path)
@@ -262,14 +295,13 @@ def regenerate_840(seeds, seal, order):
 
     sources = read(OLD_FREEZE)["sources"]
     model = generator.practice(sources)
-    answers, packets, commitments = {}, {}, {}
+    packets, commitments = {}, {}
     for tag in order:
         if tag.endswith("-shuffle"):
             packet, _ = matched_shuffle(packets[source_tag(tag)], read(OLD_FREEZE)["cuts"],
                                         derive(seeds[tag], "shuffle"))
         else:
             packet, answer, _ = draw(model, sources[tag[7:9]], seeds[tag])
-            answers[tag] = answer
             payload = canonical(answer)
             commitments[tag] = dict(path=f"generated/w4repair_1784/evaluator/{tag}.answer.json",
                                     bytes=len(payload), sha256=sha256(payload).hexdigest())
@@ -283,21 +315,26 @@ def regenerate_840(seeds, seal, order):
 def grade(panel, runner, runtime):
     label = f"PANEL{panel}"
     stage = "STAGE2" if panel == 840 else "FLOOR_GRADE"
+    assert not (OUT / f"{stage}.json").exists(), "Panel already graded or void"
     seal_path, order, _, budget = panel_spec(panel)
     seal = read(seal_path)
+    git("fetch", "origin", "main")
+    seal_commit = confirm_pushed(seal_path)
     decisions = {tag: read(OUT / f"DECISION_{tag}.json") for tag in order}
     commits = {tag: confirm_pushed(OUT / f"DECISION_{tag}.json") for tag in order}
     assert len(set(commits.values())) == 1 and all(
-        decision["seal_commit"] == confirm_pushed(seal_path) and decision["answers_opened"] == 0
+        decision["seal_commit"] == seal_commit and decision["answers_opened"] == 0
         for decision in decisions.values())
     checkpoint(stage + "_START", status="RUNNING", decisions=commits, free_disk_bytes=free_disk())
     folder = (prior.PRIOR_WORK if panel == 840 else WORK) / "evaluator"
     seed_spec = seal["seed_commitment"]
     seed_path = ROOT / seed_spec["path"]
     plants = [tag for tag in order if not tag.endswith("-shuffle")]
+    seed_verified = False
     try:
         unlock(seed_path, folder, "sealed-seeds.json" if panel == 840 else "floor-seeds.json")
         verify(seed_spec)
+        seed_verified = True
         seeds = read(seed_path)
         assert set(seeds) == set(order)
         specs = (regenerate_840(seeds, seal, order) if panel == 840 else seal["answer_commitments"])
@@ -307,9 +344,9 @@ def grade(panel, runner, runtime):
             path = ROOT / specs[tag]["path"]
             unlock(path, folder, f"{tag}.answer.json")
             answers[tag] = read(checked(specs[tag]))
-    except (ValueError, AssertionError) as error:
+    except (OSError, ValueError, AssertionError) as error:
         return checkpoint(stage, status="VOID", reason=f"Evaluator commitment check failed: {error}",
-                          seed_commitment=seed_spec, decisions=commits)
+                          seed_commitment=seed_spec, seed_digest_verified=seed_verified, decisions=commits)
     checkpoint(label + "_REVEAL", status="VERIFIED", seed_commitment=seed_spec, answers=specs,
                answer_basis="replayed 1784 seed commitment and six packet hashes" if panel == 840
                else "pushed 720 answer commitments", decisions=commits)
@@ -328,16 +365,21 @@ def grade(panel, runner, runtime):
                               grades=grades, seed_digest_verified=True, decisions=commits,
                               reader_budget_cpu_seconds=budget, actual_input_run=False)
     rows = read(WORK / "solve" / f"proposals-{panel}.json")
+    splits = {}
     for tag in plants:
         if grades[tag]["status"] == "MISS":
             packet = read(checked(seal["packet_commitments"][tag]))
             oracle = runner.oracle(tag, packet, answers[tag], decisions[tag]["selection"],
                                    menu_paths(runner, rows, tag))
             checkpoint(f"ORACLE_{tag}", **oracle, diagnostic_only=True)
+            splits[tag] = pin(OUT / f"ORACLE_{tag}.json")
+    checkpoint(stage + "_ORACLES", status="COMPLETE", splits=splits, regraded_cases=0)
     return frozen_grade
 
 
 def main(action):
+    if remaining() <= 0:
+        raise TimeoutError("Four-hour awake limit reached")
     runner, runtime = configure()
     if action == "stage0":
         stage0(runner, runtime)
