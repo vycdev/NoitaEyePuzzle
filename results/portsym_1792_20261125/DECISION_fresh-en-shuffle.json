@@ -1,0 +1,464 @@
+{
+  "awake_seconds": 6319.536,
+  "cpu_seconds": 292.277737,
+  "input": {
+    "packet": {
+      "bytes": 22398,
+      "path": "generated/portsym_1792/packets/fresh-en-shuffle.packet.json",
+      "sha256": "dcf4178632f10cd95116548b216ef1a289fa0a4eb6444ba9b1f270aaa517340d"
+    },
+    "prefix": {
+      "bytes": 22137,
+      "path": "generated/portsym_1792/packets/fresh-en-shuffle.prefix.json",
+      "sha256": "19670c429574434749ca7005d7e7470f51bc839b42548385a22db15bc0555831"
+    },
+    "root": {
+      "bytes": 1611878,
+      "path": "generated/portsym_1792/packets/fresh-en-shuffle.root.json",
+      "sha256": "81e4668085c2ce9357bc5d5e3c28dd6f6fe40947e6717dda4c697f1ddad77416"
+    },
+    "root_timing": {
+      "awake_seconds": 9.30688,
+      "cap_cpu_seconds": 150,
+      "cpu_seconds": 8.719594,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 142131200000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=150.000000",
+      "log": {
+        "bytes": 101,
+        "path": "generated/portsym_1792/workers/fresh-en-shuffle-root.1795633281148038000.log",
+        "sha256": "3ce5345fc911547e3e12dab6d8963d3d413949533009791688ab8d262abf9f89"
+      },
+      "peak_rss_bytes": 166313984,
+      "peak_sampled_footprint_bytes": 125190768,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "signature": {
+      "proposal_packet": {
+        "bytes": 22137,
+        "sha256": "19670c429574434749ca7005d7e7470f51bc839b42548385a22db15bc0555831"
+      },
+      "root": {
+        "bytes": 1611878,
+        "sha256": "81e4668085c2ce9357bc5d5e3c28dd6f6fe40947e6717dda4c697f1ddad77416"
+      }
+    }
+  },
+  "legs": {
+    "evidence": {
+      "allotted_cpu_seconds": 370,
+      "attempts": [
+        {
+          "arm": "rerank",
+          "cpu_seconds": 9.225145
+        },
+        {
+          "arm": "evidence_physical",
+          "changed": 21,
+          "cpu_seconds": 0.032616000000000867,
+          "nodes": 85,
+          "original_rank": 72,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "all_reordered_menus",
+          "calls": 135,
+          "cnf": {
+            "clauses": 3192601,
+            "literals": 9128372,
+            "variables": 415819
+          },
+          "cpu_seconds": 95.830258,
+          "models": 0,
+          "replay_failures": 0,
+          "sat": {
+            "conflicts": 33816,
+            "decisions": 329492,
+            "propagations": 122673522,
+            "restarts": 2712
+          },
+          "status": "UNSAT",
+          "topology": {
+            "adjacent_clauses": 16,
+            "compact_direct_links": 574,
+            "emissions": 620,
+            "prefix_decks": 566,
+            "prefix_links": 565,
+            "prefix_states": 603,
+            "suffix_links": 9
+          }
+        }
+      ],
+      "cpu_seconds": 107.550548,
+      "output": {
+        "bytes": 1079,
+        "path": "generated/portsym_1792/workers/fresh-en-shuffle-C.decision.json",
+        "sha256": "b966d655e269e3bc8173a76aba4d1acce796bfc94d5fb97129fbf9542d99db73"
+      },
+      "rankings": {
+        "bytes": 266294,
+        "path": "generated/portsym_1792/workers/fresh-en-shuffle-C.ranks.json",
+        "sha256": "9970bc55b9ec48b89f425e1c08b3682e33ccb7a89c8166af2de42ce159b0568d"
+      },
+      "selected": [
+        16,
+        23
+      ],
+      "status": "RESTRICTED_UNSAT",
+      "timing": {
+        "awake_seconds": 187.202151,
+        "cap_cpu_seconds": 368.5,
+        "cpu_seconds": 107.550548,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 135577600000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=368.500000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/portsym_1792/workers/fresh-en-shuffle-C.1795637355350020000.log",
+          "sha256": "e2e2f622f8b0822d3fbd6f45a3c21362bd19b3e5e1a157fdb0376de88c0e6051"
+        },
+        "peak_rss_bytes": 1688748032,
+        "peak_sampled_footprint_bytes": 1029342888,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    },
+    "sound-S1": {
+      "allotted_cpu_seconds": 115,
+      "attempts": [
+        {
+          "arm": "incumbents_physical",
+          "cpu_seconds": 0.03141499999999908,
+          "nodes": 85,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.01268899999999995,
+          "letter": 23,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.00819599999999987,
+          "letter": 25,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.008892999999998707,
+          "letter": 23,
+          "menu_rank": 3,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.008464000000000027,
+          "letter": 25,
+          "menu_rank": 3,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.005691000000000557,
+          "letter": 23,
+          "menu_rank": 4,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.0052279999999989,
+          "letter": 25,
+          "menu_rank": 4,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 87,
+          "cnf": {
+            "clauses": 3094670,
+            "literals": 8908095,
+            "variables": 393903
+          },
+          "cpu_seconds": 77.192459,
+          "models": 0,
+          "replay_failures": 0,
+          "sat": {
+            "conflicts": 21717,
+            "decisions": 185071,
+            "propagations": 72037351,
+            "restarts": 1647
+          },
+          "status": "UNSAT",
+          "topology": {
+            "adjacent_clauses": 16,
+            "compact_direct_links": 574,
+            "emissions": 620,
+            "prefix_decks": 566,
+            "prefix_links": 565,
+            "prefix_states": 603,
+            "suffix_links": 9
+          }
+        }
+      ],
+      "cpu_seconds": 88.412072,
+      "output": {
+        "bytes": 2690,
+        "path": "generated/portsym_1792/workers/portfolio-S1-fresh-en-shuffle.json",
+        "sha256": "ab979be16da1842c0aa1759f7cef985f7e7ae5e08adb297475cbfbb16c052669"
+      },
+      "selected": [
+        16
+      ],
+      "status": "RESTRICTED_UNSAT",
+      "timing": {
+        "awake_seconds": 111.220925,
+        "cap_cpu_seconds": 113.5,
+        "cpu_seconds": 88.412072,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 136806400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=113.500000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/portsym_1792/workers/portfolio-S1-fresh-en-shuffle.1795637079472484000.log",
+          "sha256": "98f2fcee235576a80f28530a2593fb928a2fca0768f4c882831d1970242686e6"
+        },
+        "peak_rss_bytes": 1713799168,
+        "peak_sampled_footprint_bytes": 1060619992,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    },
+    "sound-S2": {
+      "allotted_cpu_seconds": 115,
+      "attempts": [
+        {
+          "arm": "incumbents_physical",
+          "cpu_seconds": 0.03235300000000052,
+          "nodes": 85,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.01206200000000024,
+          "letter": 25,
+          "menu_rank": 2,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.011767000000000749,
+          "letter": 25,
+          "menu_rank": 3,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.012325999999999837,
+          "letter": 25,
+          "menu_rank": 4,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.01296499999999945,
+          "letter": 21,
+          "menu_rank": 5,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.012685000000001168,
+          "letter": 25,
+          "menu_rank": 5,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "one_menu_row_physical",
+          "cpu_seconds": 0.014134999999999565,
+          "letter": 25,
+          "menu_rank": 6,
+          "nodes": 85,
+          "proposed_forks": 6,
+          "reset_singleton_slots": 83,
+          "resets_tested": 1,
+          "rows_tested": 0,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 102,
+          "cnf": {
+            "clauses": 3192601,
+            "literals": 9128372,
+            "variables": 415819
+          },
+          "cpu_seconds": 85.18221,
+          "models": 0,
+          "replay_failures": 0,
+          "sat": {
+            "conflicts": 25503,
+            "decisions": 212813,
+            "propagations": 94509203,
+            "restarts": 1968
+          },
+          "status": "UNSAT",
+          "topology": {
+            "adjacent_clauses": 16,
+            "compact_direct_links": 574,
+            "emissions": 620,
+            "prefix_decks": 566,
+            "prefix_links": 565,
+            "prefix_states": 603,
+            "suffix_links": 9
+          }
+        }
+      ],
+      "cpu_seconds": 96.315117,
+      "output": {
+        "bytes": 2700,
+        "path": "generated/portsym_1792/workers/portfolio-S2-fresh-en-shuffle.json",
+        "sha256": "d9e158cedd52a6a495afdf92c115edafeb48ab6226a2850eb407442546847ba0"
+      },
+      "selected": [
+        16,
+        23
+      ],
+      "status": "RESTRICTED_UNSAT",
+      "timing": {
+        "awake_seconds": 164.642951,
+        "cap_cpu_seconds": 113.5,
+        "cpu_seconds": 96.315117,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 135577600000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=113.500000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/portsym_1792/workers/portfolio-S2-fresh-en-shuffle.1795637190700140000.log",
+          "sha256": "98f2fcee235576a80f28530a2593fb928a2fca0768f4c882831d1970242686e6"
+        },
+        "peak_rss_bytes": 1742471168,
+        "peak_sampled_footprint_bytes": 1101350640,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "output": {
+    "bytes": 1079,
+    "path": "generated/portsym_1792/workers/fresh-en-shuffle-C.decision.json",
+    "sha256": "b966d655e269e3bc8173a76aba4d1acce796bfc94d5fb97129fbf9542d99db73"
+  },
+  "pick": {
+    "bytes": 4577,
+    "path": "generated/portsym_1792/workers/fresh-en-shuffle.pick.json",
+    "sha256": "2b40cce98d73227eaddb294ec83186bcdddc8a1e4fa1a823cf9b9e8f8b21dac1"
+  },
+  "proposal": {
+    "bytes": 3360360,
+    "path": "generated/portsym_1792/workers/fresh-en.start18.json",
+    "sha256": "33b356abab7b424931ce219760b7ab94b3e8e2f7f2ee9a00729664940d2d9718"
+  },
+  "remaining_awake_seconds": 6280.464,
+  "selection": {
+    "awake_seconds": 3.36086,
+    "cap_cpu_seconds": 30,
+    "cpu_seconds": 2.397155,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 136806400000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+    "log": {
+      "bytes": 100,
+      "path": "generated/portsym_1792/workers/fresh-en-shuffle-pick.1795637076109418000.log",
+      "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+    },
+    "peak_rss_bytes": 73629696,
+    "peak_sampled_footprint_bytes": 59507216,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "soft": {
+    "bytes": 1489186,
+    "path": "generated/portsym_1792/workers/fresh-en.start18.npz",
+    "sha256": "622fd732b439bcc7172ab88b6f8a4f3e5c396fac4f06b9c148bcfc2390bbe5d0"
+  },
+  "status": "RESTRICTED_UNSAT",
+  "utc": "2026-11-25T20:12:22.569+00:00"
+}
