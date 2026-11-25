@@ -1,0 +1,231 @@
+{
+  "answers_opened": 0,
+  "awake_seconds": 10926.147,
+  "budget": 1500,
+  "decision": "KEY",
+  "events": [
+    {
+      "arm": "unchanged",
+      "cpu_seconds": 15.54594,
+      "enumerated_product": 1,
+      "freed": [],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 18.6067,
+      "enumerated_product": 17,
+      "freed": [
+        10
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 21.80568,
+      "enumerated_product": 1,
+      "freed": [
+        24
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 24.86638,
+      "enumerated_product": 1,
+      "freed": [
+        9
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 27.81925,
+      "enumerated_product": 1,
+      "freed": [
+        7
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 30.8042,
+      "enumerated_product": 1,
+      "freed": [
+        2
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 33.81772,
+      "enumerated_product": 1,
+      "freed": [
+        26
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 36.88039,
+      "enumerated_product": 1,
+      "freed": [
+        15
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 40.03175,
+      "enumerated_product": 1,
+      "freed": [
+        21
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 43.17561,
+      "enumerated_product": 1,
+      "freed": [
+        17
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 46.46729,
+      "enumerated_product": 9,
+      "freed": [
+        1
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 50.05562,
+      "enumerated_product": 9,
+      "freed": [
+        3
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "SAT"
+    }
+  ],
+  "fallback": null,
+  "fixed_starts_completed": 19,
+  "forced_rows": [],
+  "full_allowance": false,
+  "method": "narrowed prefix replay",
+  "packet": {
+    "bytes": 22383,
+    "path": "generated/sealw4na2_1791/inputs/floor-fi0.packet.json",
+    "sha256": "b8bb6150e16add75e3ebe59261c9be0d645860825e3d764196e07415e8fd71ad"
+  },
+  "pair_count": 325,
+  "proposal_cpu_seconds": 1427.992164,
+  "proposal_source": "floor-fi0",
+  "reader_cpu_seconds": 59.539614,
+  "remaining_awake_seconds": 3473.853,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true
+  },
+  "rows_freed": [
+    3
+  ],
+  "seal_commit": "b9fb931961cdebf999f9a7e69f72742eae100736",
+  "selection": {
+    "hits": 720,
+    "index": 10,
+    "loss": 0.0320027308192651,
+    "proposal": {
+      "bytes": 3360726,
+      "path": "generated/sealw4na2_1791/solve/floor-fi0.start10.json",
+      "sha256": "1e54043092b4806d1e6d65703c3feade27ec56c4c53f53923a64e0e4235efb40"
+    },
+    "soft": {
+      "bytes": 1489186,
+      "path": "generated/sealw4na2_1791/solve/floor-fi0.start10.npz",
+      "sha256": "648ac5bcc846f35828c1e8796133d28acb111b6b0e4f4d667bc9fee3ce5b7eba"
+    },
+    "timing": {
+      "awake_seconds": 65.113259,
+      "cap_cpu_seconds": null,
+      "cpu_seconds": 57.404616,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 136806400000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+      "log": {
+        "bytes": 101,
+        "path": "generated/sealw4na2_1791/logs/floor-fi0.start10.1795636960475734000.log",
+        "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+      },
+      "peak_rss_bytes": 180420608,
+      "peak_sampled_lifetime_footprint_bytes": 135348848,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    }
+  },
+  "solver": {
+    "bytes": 43834,
+    "path": "generated/sealw4na2_1791/solve/floor-fi0.reader.json",
+    "sha256": "37619fc57e80b916279be42e0c56bb8b5a3c1706a1ed5d300f2e7b4900255479"
+  },
+  "status": "CERTIFIED",
+  "timing": {
+    "awake_seconds": 68.23372,
+    "cap_cpu_seconds": 1491,
+    "cpu_seconds": 59.539614,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 133529600000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1491.000000",
+    "log": {
+      "bytes": 102,
+      "path": "generated/sealw4na2_1791/logs/floor-fi0.1795640215903372000.log",
+      "sha256": "dfa9637f8c80aef570facd2201b6eca103d39e6d5e4aa34efc952013cc77185c"
+    },
+    "peak_rss_bytes": 829259776,
+    "peak_sampled_lifetime_footprint_bytes": 775767120,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "trace": {
+    "log": {
+      "bytes": 102,
+      "path": "generated/sealw4na2_1791/logs/floor-fi0.1795640215903372000.log",
+      "sha256": "dfa9637f8c80aef570facd2201b6eca103d39e6d5e4aa34efc952013cc77185c"
+    },
+    "reader": {
+      "bytes": 43834,
+      "path": "generated/sealw4na2_1791/solve/floor-fi0.reader.json",
+      "sha256": "37619fc57e80b916279be42e0c56bb8b5a3c1706a1ed5d300f2e7b4900255479"
+    }
+  },
+  "utc": "2026-11-25T20:58:04.196+00:00",
+  "witness": {
+    "bytes": 33201,
+    "path": "generated/sealw4na2_1791/solve/floor-fi0.reader.key.json",
+    "sha256": "eab84cfbc6deaec61491bb18c6218a4f6bce40506b6a6318fe1007e0624ccc80"
+  }
+}

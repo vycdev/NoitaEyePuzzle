@@ -1,0 +1,136 @@
+{
+  "answers_opened": 0,
+  "awake_seconds": 10970.049,
+  "budget": 1500,
+  "decision": "KEY",
+  "events": [
+    {
+      "arm": "unchanged",
+      "cpu_seconds": 14.73082,
+      "enumerated_product": 1,
+      "freed": [],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 27.86257,
+      "enumerated_product": 9,
+      "freed": [
+        3
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "SAT"
+    }
+  ],
+  "fallback": null,
+  "fixed_starts_completed": 19,
+  "forced_rows": [],
+  "full_allowance": false,
+  "method": "narrowed prefix replay",
+  "packet": {
+    "bytes": 22354,
+    "path": "generated/sealw4na2_1791/inputs/floor-fi1.packet.json",
+    "sha256": "c566b8c4e1aead5a4cb3afe94abb0376052b92ce79d7b9e4747443c897efe315"
+  },
+  "pair_count": 325,
+  "proposal_cpu_seconds": 1392.518462,
+  "proposal_source": "floor-fi1",
+  "reader_cpu_seconds": 37.500001,
+  "remaining_awake_seconds": 3429.951,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true
+  },
+  "rows_freed": [
+    3
+  ],
+  "seal_commit": "b9fb931961cdebf999f9a7e69f72742eae100736",
+  "selection": {
+    "hits": 720,
+    "index": 18,
+    "loss": 0.042998309608226565,
+    "proposal": {
+      "bytes": 3360196,
+      "path": "generated/sealw4na2_1791/solve/floor-fi1.start18.json",
+      "sha256": "ca002f3608da4687b2de12ca74e641c45c76fcd9bdb14cab79097093b3d8936f"
+    },
+    "soft": {
+      "bytes": 1489186,
+      "path": "generated/sealw4na2_1791/solve/floor-fi1.start18.npz",
+      "sha256": "ce4df9ec08fdec021d78f763784d732020907aec5c426e31178a9b165d643075"
+    },
+    "timing": {
+      "awake_seconds": 54.578554,
+      "cap_cpu_seconds": null,
+      "cpu_seconds": 30.567973,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 138035200000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+      "log": {
+        "bytes": 101,
+        "path": "generated/sealw4na2_1791/logs/floor-fi1.start18.1795636464898447000.log",
+        "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+      },
+      "peak_rss_bytes": 359940096,
+      "peak_sampled_lifetime_footprint_bytes": 319062760,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "trace": {
+      "bytes": 608,
+      "path": "generated/sealw4na2_1791/solve/floor-fi1.start18.trace.json",
+      "sha256": "08cf09274952bc40a2921c1f21f7a067982c31d930b3f76b02f5414d206b0c0e"
+    }
+  },
+  "solver": {
+    "bytes": 41735,
+    "path": "generated/sealw4na2_1791/solve/floor-fi1.reader.json",
+    "sha256": "19560a7214932fa1fa9c7036236d9036a27d4340e34bb1e577f81206e6fb7d12"
+  },
+  "status": "CERTIFIED",
+  "timing": {
+    "awake_seconds": 42.719953,
+    "cap_cpu_seconds": 1491,
+    "cpu_seconds": 37.500001,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 133529600000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1491.000000",
+    "log": {
+      "bytes": 102,
+      "path": "generated/sealw4na2_1791/logs/floor-fi1.1795640285318883000.log",
+      "sha256": "dfa9637f8c80aef570facd2201b6eca103d39e6d5e4aa34efc952013cc77185c"
+    },
+    "peak_rss_bytes": 842514432,
+    "peak_sampled_lifetime_footprint_bytes": 800900176,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "trace": {
+    "log": {
+      "bytes": 102,
+      "path": "generated/sealw4na2_1791/logs/floor-fi1.1795640285318883000.log",
+      "sha256": "dfa9637f8c80aef570facd2201b6eca103d39e6d5e4aa34efc952013cc77185c"
+    },
+    "reader": {
+      "bytes": 41735,
+      "path": "generated/sealw4na2_1791/solve/floor-fi1.reader.json",
+      "sha256": "19560a7214932fa1fa9c7036236d9036a27d4340e34bb1e577f81206e6fb7d12"
+    }
+  },
+  "utc": "2026-11-25T20:58:48.098+00:00",
+  "witness": {
+    "bytes": 33157,
+    "path": "generated/sealw4na2_1791/solve/floor-fi1.reader.key.json",
+    "sha256": "f610cdb2b995bfe36e4a0bf4ef02c2fee66b4b8cc66876a8cbd3a9333a79e2f2"
+  }
+}
