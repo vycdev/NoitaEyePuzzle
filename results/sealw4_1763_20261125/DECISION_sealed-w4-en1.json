@@ -1,0 +1,76 @@
+{
+  "awake_seconds": 8961.662,
+  "cards": 83,
+  "ciphertext_only_replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true
+  },
+  "decision_locked_before_oracle": true,
+  "packet": {
+    "bytes": 21641,
+    "path": "generated/width83_1758/inputs/sealed-w4-en1.packet.json",
+    "sha256": "25ba27404c17b004b318e5ac9a4104ec558e81afbdffb71dedaa079141378c9b"
+  },
+  "packet_tag": "sealed-w4-en1",
+  "phase_receipts": [
+    {
+      "bytes": 7066,
+      "path": "results/sealw4_1763_20261125/SEARCH_sealed-w4-en1-exact.json",
+      "sha256": "5ebcaeabb62f00fc3069c79cf4e313e83f2da0f574a06dd4f88efe1c86663c46"
+    }
+  ],
+  "phases": [
+    {
+      "engine": "exact",
+      "status": "CERTIFIED",
+      "worker": {
+        "awake_cap": null,
+        "awake_seconds": 58.1534855409991,
+        "cpu_cap": 1200,
+        "cpu_seconds": 56.35264,
+        "end_utc": "2026-11-25T09:44:03.640+00:00",
+        "footprint_bytes": 5368709120,
+        "footprint_confirmed": true,
+        "free_bytes_before": 162611200000,
+        "log": {
+          "bytes": 102,
+          "path": "generated/sealw4_1763/logs/sealed-w4-en1-exact.log",
+          "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+        },
+        "peak_rss_bytes": 677806080,
+        "peak_sampled_threads": 1,
+        "returncode": 0,
+        "start_utc": "2026-11-25T09:43:05.487+00:00",
+        "status": "FINISHED"
+      }
+    }
+  ],
+  "proposal_cpu": 2286.339814,
+  "proposal_hits": 1003,
+  "proposal_receipt": {
+    "bytes": 16511,
+    "path": "results/sealw4_1763_20261125/PROPOSAL_sealed-w4-en1.json",
+    "sha256": "2809c2e42412c7da2f89d939ab98f62e6f45a7e525485c5ff1e05ae99c50954e"
+  },
+  "remaining_awake_seconds": 5438.337,
+  "repair_and_ranked_cpu": 56.35264,
+  "root": {
+    "bytes": 2397680,
+    "path": "generated/width83_1758/inputs/sealed-w4-en1.root.json",
+    "sha256": "9947334c3416c6eea954a2a201cea28332f0e8fb6c34ead2ecb4a95dde8929c1"
+  },
+  "shuffle": false,
+  "starts_completed": 16,
+  "status": "CERTIFIED",
+  "total_worker_cpu": 2342.692454,
+  "utc": "2026-11-25T09:44:03.699+00:00",
+  "width": 4,
+  "witness": {
+    "bytes": 33169,
+    "path": "generated/sealw4_1763/solve/sealed-w4-en1.witness.json",
+    "sha256": "3a8c60ebeefc4986d1e6b0e329fd3cb654b10c42faaad88843f53827d2082cfd"
+  }
+}
