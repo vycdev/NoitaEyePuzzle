@@ -1,0 +1,342 @@
+{
+  "allocation": "Estimate one-worker time per draw count from total pilot generation time. Choose the largest whole count from 150 to 300 fitting available main time, after a 25% timing reserve. Main time is at most 4200 awake seconds and leaves at least 300 awake seconds for closeout.",
+  "awake_seconds": 293.648,
+  "bodies": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "books": {
+    "en0": {
+      "author": "Beatrice Burton",
+      "catalog": "https://www.gutenberg.org/ebooks/79525",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/9/5/2/79525/79525-0.txt",
+      "id": 79525,
+      "language": "en",
+      "normalized_chars": 595831,
+      "normalized_sha256": "67ecdee29749a0e05e845d68e1d321831fbf8e4c96cb36455b1fdc5b347adb9a",
+      "raw": {
+        "bytes": 639497,
+        "path": "generated/noadj_1775/sources/pg79525.txt",
+        "sha256": "6e12e71c660999f1293db72ef9ea3dc41e708efe504ada5da4b5fe0b4b03308d"
+      },
+      "title": "The flapper wife"
+    },
+    "en1": {
+      "author": "Amy Le Feuvre",
+      "catalog": "https://www.gutenberg.org/ebooks/79731",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/9/7/3/79731/79731-0.txt",
+      "id": 79731,
+      "language": "en",
+      "normalized_chars": 342995,
+      "normalized_sha256": "cbfd2982f688e6da953f8bc00b5196cf8cbdfbe4566248145a91b0191cf6e2e0",
+      "raw": {
+        "bytes": 361727,
+        "path": "generated/noadj_1775/sources/pg79731.txt",
+        "sha256": "9a8f85ace727f161cf212508567a63b30b4efe083bf6b0c8cde72bc84a385be4"
+      },
+      "title": "On the edge of a moor"
+    },
+    "fi0": {
+      "author": "Elsa Soini",
+      "catalog": "https://www.gutenberg.org/ebooks/79898",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/9/8/9/79898/79898-0.txt",
+      "id": 79898,
+      "language": "fi",
+      "normalized_chars": 271439,
+      "normalized_sha256": "54e38e72e4f9090c1fbec95195df8e84d1383a90023ecdc1eeb1672d9742b9d1",
+      "raw": {
+        "bytes": 302148,
+        "path": "generated/noadj_1775/sources/pg79898.txt",
+        "sha256": "44cfd06883c8bdbfc6017580eba11319f335340d1e44ec1c3f660ae8265a86fb"
+      },
+      "title": "Jumalten ja ihmisten suosikit"
+    },
+    "fi1": {
+      "author": "Margit Borg",
+      "catalog": "https://www.gutenberg.org/ebooks/79956",
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/9/9/5/79956/79956-0.txt",
+      "id": 79956,
+      "language": "fi",
+      "normalized_chars": 267736,
+      "normalized_sha256": "7271bc84ff7d7b1f4c03af53724fdf092767415cabf4b00932670ef5ac4c88a8",
+      "raw": {
+        "bytes": 287237,
+        "path": "generated/noadj_1775/sources/pg79956.txt",
+        "sha256": "54e7e168663c84bb15eed660f36126cdc3aec0a100bae3def1c8f20a0e7de2b2"
+      },
+      "title": "Set\u00e4 Samulin ylioppilaana"
+    }
+  },
+  "cards": 83,
+  "decision": "Use only natural zero-double rows for the primary flatness and empties intervals. Pass each language if at least 2% of all draws have zero doubles, at least 15 draws have zero doubles, and both Eye targets fall in the inclusive central 98% intervals. For all-draw comparison apply the 1774 marginal rule (2% zero and both all-draw intervals, with no 15-zero minimum). A move/layout fails the bilingual rule only when it fails in both languages. One pass is a single-language result.",
+  "dependencies": [
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 10683,
+      "path": "results/eyelike_1774_20261125/PROTOCOL.json",
+      "sha256": "409278dced5e45076796c58aecb9e817e7bac414095750602a7d07e0f04adda1"
+    },
+    {
+      "bytes": 13527,
+      "path": "results/noadj_1775_20261125/STAGE0.json",
+      "sha256": "7cfaa01a9bed918cfecffcf84d651a346810cd5ec4b3b97f16902a07d938fee2"
+    },
+    {
+      "bytes": 441,
+      "path": "results/noadj_1775_20261125/START.json",
+      "sha256": "367e5f13cfd56f76701209bab7140d3bed28e5e7a839bac8acd2e52d7e220969"
+    },
+    {
+      "bytes": 16564,
+      "path": "results/readerset_1771_20261125/PROTOCOL.json",
+      "sha256": "cb22f7edc3992c1f3ef932419650b4d91d2ef24afe8ee40ded02c539596ca350"
+    },
+    {
+      "bytes": 12556,
+      "path": "results/resetname_1770_20261125/PROTOCOL.json",
+      "sha256": "191d782fdb5d318b2b91ca44d10f00cb611d4f5aa0d7591d5673c493587d5d3a"
+    },
+    {
+      "bytes": 20246,
+      "path": "scripts/cg1426_pool.py",
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "bytes": 1211,
+      "path": "scripts/cl1466_engine.py",
+      "sha256": "35c1ed05b77af56e80e62845ec0adff9c8549e354f33ffeb6d7e853464761238"
+    },
+    {
+      "bytes": 9449,
+      "path": "scripts/cn1420_run.py",
+      "sha256": "ed476c1a92e7ec881e6e070d18e24f74db4045268ae5c27f795fe6209c861a89"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 11129,
+      "path": "scripts/cs1464_engine.py",
+      "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 4532,
+      "path": "scripts/cz1760_rule.py",
+      "sha256": "fb02df5d9db62099fa59d9fc6545de5f133dad4a4bbe5f73df38dabf461379b5"
+    },
+    {
+      "bytes": 3145,
+      "path": "scripts/cz1760_runtime.py",
+      "sha256": "75e209f18a7ecf1b92c59fdfd1240953238af244371b764042a8f68b53575ac2"
+    },
+    {
+      "bytes": 13124,
+      "path": "scripts/dc1483_lean.py",
+      "sha256": "05a9a323e4215bd2016b302b3973cbb65826ef1dd4ff7a065247ad7bdc5883e9"
+    },
+    {
+      "bytes": 4144,
+      "path": "scripts/ds1484_packets.py",
+      "sha256": "873ed90f4fc456f7baf5ba232d7281c65cac764d96efde1f78ad09ee2162921c"
+    },
+    {
+      "bytes": 6739,
+      "path": "scripts/ds1484_watch.py",
+      "sha256": "977a6171df0efb9832d0c8e5e2f61e819a24f1dfdf5b85867db6fbe3f2ffa6ee"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 21533,
+      "path": "scripts/el1774_run.py",
+      "sha256": "dbdcc9118d4e959d3ade3205981ad69190c45d11187176214ab8b1bd154aa164"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 5708,
+      "path": "scripts/kn25_1493_eager.py",
+      "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "bytes": 29838,
+      "path": "scripts/nm1399_run.py",
+      "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+    },
+    {
+      "bytes": 3832,
+      "path": "scripts/rn1770_audit.py",
+      "sha256": "58d5c4de5bd02a48007d6bf8019c0314b10125c5a53b10da6a0e465c10dff9b7"
+    },
+    {
+      "bytes": 4060,
+      "path": "scripts/rn1770_measure.py",
+      "sha256": "590b9da56979885995a7a940f855ae59252190fdc69f16b6893b90b53d362fd0"
+    },
+    {
+      "bytes": 5633,
+      "path": "scripts/rr1769_measure.py",
+      "sha256": "04b051f344207e105e1d39d316261c1c75a782cef9b6ce4c4969f7324747b07c"
+    },
+    {
+      "bytes": 14271,
+      "path": "scripts/rs1752_solver.py",
+      "sha256": "a961b326f7d90d91f7fcf491bbedb48e356464f2092730170e8f325a86dac5db"
+    },
+    {
+      "bytes": 5193,
+      "path": "scripts/sc1409_replay_io.py",
+      "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+    },
+    {
+      "bytes": 19846,
+      "path": "scripts/sc1409_replay_sat.py",
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "bytes": 19849,
+      "path": "scripts/sc1409_sat.py",
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "bytes": 1964,
+      "path": "scripts/zr1750_budget.py",
+      "sha256": "7534d0343fc4415797caa50ac7432a8dcfcb9b6615410de45209b4d6bb2e0105"
+    },
+    {
+      "bytes": 5753,
+      "path": "scripts/zr1750_data.py",
+      "sha256": "151603566e3cffc39425a0d42a59ccbb724eb0ea88ba830e1f7dbe047b6afb64"
+    }
+  ],
+  "excluded_book_ids": [
+    1260,
+    1400,
+    65928,
+    71242,
+    75548,
+    76577,
+    79289,
+    79439,
+    79694,
+    79726,
+    79729,
+    79953
+  ],
+  "eye": {
+    "doubles": 0,
+    "empty_domains": 9,
+    "flatness": 0.9981541438144013
+  },
+  "eye_reads_after_stage0": 0,
+  "free_bytes": 161382400000,
+  "hard_awake_seconds": 9000,
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "laws": [
+    "L1249",
+    "W4",
+    "W8",
+    "C0nd"
+  ],
+  "layout_sampling": "Floor fixed 0,3,...,78. Random is the first ordered sample of 27 from range(83), matching 1774 raw. No-adjacent samples one uniform marked site, one uniform weak composition of 29 extra spaces among 27 gaps, and one uniform reader naming. Each bank is shared across move laws at the same ordinal.",
+  "layouts": [
+    "floor",
+    "random",
+    "no-adjacent"
+  ],
+  "main_awake_seconds": 4200,
+  "main_count_range": [
+    150,
+    300
+  ],
+  "measurements": "Replay fact 79: within-body adjacent doubles including shared openings, normalized Simpson flatness over the 83-symbol alphabet, and empty strict reset domains after 18 positions with shared-prefix nodes deduplicated. Use the same fixed floor grid to measure every packet, irrespective of the generating bank.",
+  "move_sampling": "1774 raw: L1249 uniform even defect 0 or 2. W4 and W8 uniform derangements on uniform exact-width supports. Those three pin letter zero to identity. Free C0nd draws all 27 rows as independent uniform permutations. Neither banks nor moves are rejected or repaired for observed doubles.",
+  "pilot": "40 per cell. Require floor L1249 to fail at least one of flatness or empties in both languages, and at least one common other move/layout to pass in both. Any power stop omits main; pilot points never enter main.",
+  "pilot_count": 40,
+  "python": "3.12.15",
+  "quantiles": "Linear interpolation at 1%, 50%, and 99%. Eye percentiles are empirical midranks.",
+  "reader_sites": 27,
+  "recovery_fit": false,
+  "seed_rule": "First big-endian uint64 of SHA256(NOADJ_1775/<label>). Source label <pilot|main>/<language>/<ordinal>/text. Replace /text with /<layout>/bank or /<law>/<layout>/key for the other seeds.",
+  "source": "1774 source scaffold and normalization. Alternate two books per language. The same prose is used across laws and layouts for a language and ordinal. Distinct phase seeds.",
+  "status": "FROZEN",
+  "utc": "2026-11-25T11:42:32.649+00:00",
+  "workers": 1
+}
