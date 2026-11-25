@@ -415,6 +415,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 85. **HANDOFF1783 — exact Finnish replay after a whole-text site hand-off.** The inferred bank recovered 21/21 used sites from 1,027 letters, then v4w recovered 187/187 hidden letters at the 840-letter reader rung and replayed all nine messages. The 840-letter layout precheck missed 1/21 used sites. The frozen whole-text fresh pilot missed 6/25 English and 3/19 Finnish used sites and certified 0/2. **Lanes 1–2:** validate layout and move recovery together from 840 letters before scheduling a sealed hidden-site read. [Report](HANDOFF_20261125.md) · [Pilot](../results/handoff_1783_20261125/STAGE2.json)
 
+86. **JOINTREPAIR1787 — top-four site menus miss two planted banks at 840 letters.** Allowing four sites for each of the eight lowest-margin letters covers all used sites in 1/3 opened non-adjacent L1249 decks. The missed Finnish reader occurs twice and ranks 14th. The missed archived English reader occurs four times and ranks 11th. Both are already among the eight lowest margins. The joint reader and fresh panel stayed gated. **Lanes 1–2:** improve candidate ranking for rare sites before widening the joint reader search. [Report](JOINTREPAIR_20261125.md) · [Per-letter ranks](../results/jointrepair_1787_20261125/STAGE0.json)
+
 ## Constraints for the solver lanes
 
 - **CRIBREACH1768, lanes 1–2.** Keep 840 as the validated nine-prefix dose. A 40-letter post-opening crib needs a successful 40-position practice rung under proved openings. Treat detector copy spread as retractable. [Report](CRIBREACH_20261125.md)
