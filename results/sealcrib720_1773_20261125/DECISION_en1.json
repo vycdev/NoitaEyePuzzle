@@ -1,0 +1,177 @@
+{
+  "awake_seconds": 11207.534,
+  "case": "en1",
+  "cpu_seconds": 1502.206317,
+  "evaluator_answer_reopens": 0,
+  "inputs": {
+    "effective_cuts": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      43,
+      20,
+      20
+    ],
+    "inferred": 40,
+    "packet": {
+      "bytes": 22331,
+      "path": "generated/sealcrib720_1773/solver/en1.packet.json",
+      "sha256": "b5a4205e758e3b8e02346a648e2d4977744daac9d96ad6042d9ada060997f051"
+    },
+    "proposal_packet": {
+      "bytes": 22097,
+      "path": "generated/sealcrib720_1773/solver/en1.prefix.packet.json",
+      "sha256": "18f68d458506b589acb3c5796f5a84853379134c6a2ee5b5991b3d36888a9f83"
+    },
+    "proposal_signature": {
+      "proposal_packet": {
+        "bytes": 22097,
+        "sha256": "18f68d458506b589acb3c5796f5a84853379134c6a2ee5b5991b3d36888a9f83"
+      },
+      "root": {
+        "bytes": 1719262,
+        "sha256": "47e687bf47149d54b394c6d032114926faca79a3a764965311898355e0bcfd6a"
+      }
+    },
+    "root": {
+      "bytes": 1719262,
+      "path": "generated/sealcrib720_1773/solver/en1.root.json",
+      "sha256": "47e687bf47149d54b394c6d032114926faca79a3a764965311898355e0bcfd6a"
+    },
+    "supplied": 720
+  },
+  "intake_commit": "90af7f8a0f670af6476627cdabf46c611ea0fa60",
+  "prior_case_commits": {
+    "en-shuffle": "fe7645d344e84fa37a540ddd786496faefd3d9b4",
+    "en0": "36da01242a03861baed57b542a37710931df3ccc",
+    "fi-shuffle": "f0fb96fafaefa555a49311633b71607aa13a77f8",
+    "fi0": "3d839e2b6ed1c83d415c2da1cd588882b8f4499e"
+  },
+  "proposal_cpu_seconds": 1125.591175,
+  "proposal_reused_from": null,
+  "proposal_summary": {
+    "bytes": 27161,
+    "path": "results/sealcrib720_1773_20261125/PROPOSALS_en1.json",
+    "sha256": "42e5c45e745e72a170c2807020e25c1d7ae7a56481466d862eb4e627057a2ddd"
+  },
+  "remaining_awake_seconds": 3192.466,
+  "replay": null,
+  "selected_start": 18,
+  "status": "TIME_CAP",
+  "supplied_replay": 760,
+  "trials": {
+    "engine": {
+      "output": {
+        "bytes": 4827,
+        "path": "generated/sealcrib720_1773/workers/en1.engine.json",
+        "sha256": "c38c50f1aa4415576be71abaca80edab730223d06044f393932263628507b583"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 793.672521,
+        "cap_cpu_seconds": 769.276304,
+        "cpu_seconds": 771.482621,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 4831838208,
+        "footprint_samples": 1284,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=4831838208 CPU=769.276304",
+        "log": {
+          "bytes": 101,
+          "path": "generated/sealcrib720_1773/workers/en1.engine.1795612084905301000.log",
+          "sha256": "f1d118274accc5af3dc3b6a24ab01e249d69d1df5474abd352317b7513565a77"
+        },
+        "peak_rss_bytes": 5407703040,
+        "peak_sampled_lifetime_footprint_bytes": 4870281696,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "repair": {
+      "output": {
+        "bytes": 32148,
+        "path": "generated/sealcrib720_1773/workers/en1.repair.json",
+        "sha256": "b054bcb21ecaf0dd1c680250086c0d61eb74bd532482fe98f199eb873368ef78"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 390.694841,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 362.402818,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 653,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/sealcrib720_1773/workers/en1.repair.1795611304725930000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 571736064,
+        "peak_sampled_lifetime_footprint_bytes": 951108952,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "repair_v2": {
+      "output": {
+        "bytes": 32143,
+        "path": "generated/sealcrib720_1773/workers/en1.repair_v2.json",
+        "sha256": "c465f2366fe7fbcc4b6ad1d5c87eb8ae994601f618f3868257a9c8b617536433"
+      },
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 381.808588,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 361.988367,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 639,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 129,
+          "path": "generated/sealcrib720_1773/workers/en1.repair_v2.1795611703092633000.log",
+          "sha256": "5f3e07ecaff46a42c4fd3ebbfb796160a5bf3c2cdf0a4a4a3da9494a7a24cd48"
+        },
+        "peak_rss_bytes": 619593728,
+        "peak_sampled_lifetime_footprint_bytes": 1051657656,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    "v2": {
+      "output": {
+        "bytes": 79,
+        "path": "generated/sealcrib720_1773/workers/en1.v2.json",
+        "sha256": "923c0453607dbaecc110d2b2b25f22a8be2f99310fca4552fdc9da7ec057a1ba"
+      },
+      "status": "FULL_PREFIX",
+      "timing": {
+        "awake_seconds": 7.662537,
+        "cap_cpu_seconds": 60,
+        "cpu_seconds": 6.332511,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 14,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+        "log": {
+          "bytes": 100,
+          "path": "generated/sealcrib720_1773/workers/en1.v2.1795611695426897000.log",
+          "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+        },
+        "peak_rss_bytes": 139706368,
+        "peak_sampled_lifetime_footprint_bytes": 123421296,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    }
+  },
+  "utc": "2026-11-25T13:21:18.587+00:00",
+  "witness": null
+}
