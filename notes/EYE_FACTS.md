@@ -409,6 +409,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 **Controlled measurement — LATEFLAT1659.** The late-body shortfall did not replicate under the frozen rule. Eye flatness from position 31 onward was **0.99824286**. Seven of eight groups reached the 5% cutoff, but 20 of 800 fresh controls were at least as uneven, giving a **2.62%** plus-one rank against the required **2%**. The controls used step 1558 S3 prose geometry, step 1658 floor-reader laws and four opened step 1652 works disjoint from the pilot by catalog identity and normalized title. The reader-layout and structured-source tests stayed closed. [Report](LATEFLAT_20261123.md) · [Confirmation](../results/lateflat_1659_20261123/STAGE2.json)
 
+83. **PAIRGAP1781 — masked glyph-pair recurrence did not resolve move width.** The step 1761 framing replayed 18 full copy windows. Shared openings and both sides of those windows left 513 eligible glyph positions. A pooled count of repeated ordered pairs at gaps 1–12, with a cutoff chosen on calibration, classified **25/25 L1249, 30/24 W4 and 21/28 free** in English/Finnish holdouts, each out of 40 and below the 32/40 gate. The paired exterior label permutations were called small in **130/240** holdouts. The Eye statistic stayed gated. **Lanes 1–2:** retain both small-move laws and the free-move comparison in non-adjacent practice panels. [Report](PAIRGAP_20261125.md) · [Power and controls](../results/pairgap_1781_20261125/STAGE1.json)
+
 ## Constraints for the solver lanes
 
 - **CRIBREACH1768, lanes 1–2.** Keep 840 as the validated nine-prefix dose. A 40-letter post-opening crib needs a successful 40-position practice rung under proved openings. Treat detector copy spread as retractable. [Report](CRIBREACH_20261125.md)
