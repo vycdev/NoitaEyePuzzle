@@ -1,9 +1,0 @@
-# Step 1767 · CRIBSHAPE83 · Tier 1
-
-With knowledge concentrated in whole messages, v4w recovered both 840-letter synthetic plants exactly and both 720-letter plants that the old spread cribs missed. The matched shuffle yielded no key, and a fresh sealed comparison is needed to see whether the 720-letter advantage repeats.
-
-| Tier | Step | Hypothesis | Test | Result | Handoff |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 1767 CRIBSHAPE83 coverage | Concentration changes exposure of rare move rows. | Eight opened 83-card L1249 plants at 720, 840 and 960 supplied letters. | **SIGNAL (synthetic).** Summed absent rows for spread → concentrated were 4 → 2, 2 → 2 and 0 → 0. Glyph-only transfers added 40, 20 and 0 letters to concentration respectively. | Compare exposure and selected-menu omissions separately. [Coverage receipt](../../results/cribshape83_1767_20261125/STAGE1.json) |
-| 1 | 1767 CRIBSHAPE83 840 | Whole-message cribs can sustain the sealed spread benchmark on the same texts. | Opened, one frozen v4w work schedule per plant and 1,500 CPU seconds of reading. | **SIGNAL (synthetic).** Both plants 1,027/1,027 with legal replay. Matched shuffle yielded no key in 1,501.84 measured reader CPU seconds. | Sealed benchmark remains 840 supplied letters. [Decisions](../../results/cribshape83_1767_20261125/STAGE2.json) |
-| 1 | 1767 CRIBSHAPE83 720 | The same supplied total can read the two archived EN1 and FI1 spread misses under concentration. | Read both with the same frozen v4w work counts and reader budget. | **SIGNAL (synthetic).** EN1 1,025/1,027 in 443.66 reader CPU seconds, FI1 1,027/1,027 in 10.92. All nine ciphertexts replayed for both. | Run a fresh 720-letter sealed comparison. [Report](../CRIBSHAPE83_20261125.md) · [Tracked rows](../../results/cribshape83_1767_20261125/TRACKED_ROW.json) |

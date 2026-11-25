@@ -100,6 +100,7 @@
 
 |Date / step|Solver / version|Known|Development result|Budget per plant|
 |---|---|---|---|---|
+|2026-11-25 / 1772|v4w with W4, 83 cards, floor readers|840/1,027|Opened 2/2 qualifying and 0/1 shuffle keys. Sealed panel pending. [Report](notes/HIDDENW4_20261125.md)|19 fixed starts and 1,500 reader CPU seconds|
 |2026-11-23 / 1653|Width five, 29 cards, floor readers|1,027/1,027 plus three supplied support sets per root|Oracle diagnostic. Exact all-nine replay on 3/3 practice roots. No tracked-number credit.|450 s per plant and shuffle, 120 s per wrong-support control|
 |2026-11-20 / 1529|L1249, 29 cards, floor readers|391/1,027|Development only. Opened EN0 produced 0 certificates in unhinted E+P and the first hinted E+P arm. Remaining pairs unrun.|1,200 s per E+P arm|
 |2026-11-19 / 1474|Arm A with C1-P, L1249, 29 cards, supplied F readers|7/16 (449/1,027)|Fresh 4/4 C1-P and 4/4 C1, clean shuffle|1,200 s frontier and 600 s per proof|

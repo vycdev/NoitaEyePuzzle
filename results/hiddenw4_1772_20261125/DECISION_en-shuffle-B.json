@@ -1,0 +1,202 @@
+{
+  "awake_seconds": 8068.733,
+  "correct": null,
+  "cpu_seconds": 0,
+  "full_allowance_or_proof": true,
+  "packet": {
+    "bytes": 22077,
+    "path": "generated/hiddenw4_1772/inputs/en-shuffle.packet.json",
+    "sha256": "3f0b109d7420332406e3e4ee5c6019d81dd82b73a157ae53717ab6b7450f05d8"
+  },
+  "pre_read": {
+    "hidden_lengths": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      2,
+      0
+    ],
+    "hidden_positions": 5,
+    "hidden_total": 187,
+    "plant_like": false
+  },
+  "proposal_reused_from": "en-B",
+  "qualifies": false,
+  "read_cpu_seconds": 1502.647183,
+  "remaining_awake_seconds": 6331.267,
+  "replay": null,
+  "selected": {
+    "hits": 840,
+    "index": 18,
+    "loss": 0.05544357544970497,
+    "proposal": {
+      "bytes": 3360191,
+      "path": "generated/hiddenw4_1772/solve/en-B-start18.json",
+      "sha256": "d6e236233dff1bd1b5b7652016e5a58882a4490c7a9c9aec1437996688216193"
+    },
+    "soft": {
+      "bytes": 1489186,
+      "path": "generated/hiddenw4_1772/solve/en-B-start18.npz",
+      "sha256": "a0b530204a14b642cfb8d0e45454bb65e31746411df33108d0bdf4c60407265c"
+    },
+    "timing": {
+      "awake_seconds": 36.445049,
+      "cap_cpu_seconds": null,
+      "cpu_seconds": 33.713335,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 162611200000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+      "log": {
+        "bytes": 101,
+        "path": "generated/hiddenw4_1772/logs/en-B-start18.1795602372293450000.log",
+        "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+      },
+      "peak_rss_bytes": 396836864,
+      "peak_sampled_lifetime_footprint_bytes": 356008752,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "trace": {
+      "bytes": 604,
+      "path": "generated/hiddenw4_1772/solve/en-B-start18.trace.json",
+      "sha256": "6bfbb0d3def8e47b6baf86613da276c2b4b731a177591ba74f54fe86c2eb54f5"
+    }
+  },
+  "starts": 19,
+  "status": "TIME_CAP",
+  "supplied_replay": 840,
+  "total_cpu_seconds": 1502.647183,
+  "trials": [
+    {
+      "output": {
+        "bytes": 21176,
+        "path": "generated/hiddenw4_1772/solve/en-shuffle-B.repair.json",
+        "sha256": "63825f55ae9393c4ca79b0fd6fb2232bcd74a8205846989eb0b822ead9a7d238"
+      },
+      "phase": "repair",
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 371.909975,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 360.61325,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 161382400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/hiddenw4_1772/logs/en-shuffle-B.repair.1795606816072484000.log",
+          "sha256": "98cd0677be2054f46ec1a33a9a1cbdd908dc177cb6b55073ee3513c1270f85a2"
+        },
+        "peak_rss_bytes": 775749632,
+        "peak_sampled_lifetime_footprint_bytes": 693683352,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    {
+      "output": {
+        "bytes": 79,
+        "path": "generated/hiddenw4_1772/solve/en-shuffle-B.v2.json",
+        "sha256": "445ecf4d092b1cc0caffe53baec3bf5dd58e0404beaf4dc9915d326f1e6f7419"
+      },
+      "phase": "v2",
+      "status": "FULL_PREFIX",
+      "timing": {
+        "awake_seconds": 10.359327,
+        "cap_cpu_seconds": 60,
+        "cpu_seconds": 9.539964,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 161382400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+        "log": {
+          "bytes": 100,
+          "path": "generated/hiddenw4_1772/logs/en-shuffle-B.v2.1795607187987891000.log",
+          "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+        },
+        "peak_rss_bytes": 168148992,
+        "peak_sampled_lifetime_footprint_bytes": 127615600,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    },
+    {
+      "output": {
+        "bytes": 21180,
+        "path": "generated/hiddenw4_1772/solve/en-shuffle-B.repair_v2.json",
+        "sha256": "b6f98f1d8a8c4f149372e7a7913ad16191b10505c25f1b504b9cb1f9faab93f0"
+      },
+      "phase": "repair_v2",
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 369.308566,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 360.59187,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 161382400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/hiddenw4_1772/logs/en-shuffle-B.repair_v2.1795607198350518000.log",
+          "sha256": "98cd0677be2054f46ec1a33a9a1cbdd908dc177cb6b55073ee3513c1270f85a2"
+        },
+        "peak_rss_bytes": 746340352,
+        "peak_sampled_lifetime_footprint_bytes": 655246440,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    },
+    {
+      "output": {
+        "bytes": 6362,
+        "path": "generated/hiddenw4_1772/solve/en-shuffle-B.engine.json",
+        "sha256": "d36e5a15b47def89ead58f6afb8f3bc3ed2c7e6a6ff815cf9b801605589065a6"
+      },
+      "phase": "engine",
+      "status": "CPU_CAP",
+      "timing": {
+        "awake_seconds": 787.201154,
+        "cap_cpu_seconds": 769.254916,
+        "cpu_seconds": 771.902099,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 4831838208,
+        "free_bytes_before": 161382400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=4831838208 CPU=769.254916",
+        "log": {
+          "bytes": 101,
+          "path": "generated/hiddenw4_1772/logs/en-shuffle-B.engine.1795607567665852000.log",
+          "sha256": "9b55010b31f03bf4b9bde7bce43544d2728350c64085195a67739c2ee77e892d"
+        },
+        "peak_rss_bytes": 7859175424,
+        "peak_sampled_lifetime_footprint_bytes": 4842985808,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      }
+    }
+  ],
+  "utc": "2026-11-25T12:06:00.772+00:00",
+  "witness": null,
+  "work_receipt": {
+    "bytes": 23678,
+    "path": "generated/hiddenw4_1772/solve/en-B.starts.json",
+    "sha256": "d0325ce4d8fd538e4e6c78e1399179f46c32ecedd31f0dde5456161e861614fe"
+  },
+  "yielded_key": false
+}

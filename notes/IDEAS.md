@@ -1,3 +1,70 @@
+<!-- HIDDENW4_1772 -->
+## Daily summary — November 25, 2026, step 1772
+
+We hid 187 letters from each of two practice passages and tested two versions of the card puzzle reader.
+The version that allowed more kinds of card moves recovered all but one English letter and all but two Finnish letters.
+The narrower version did not recover a complete passage in either language.
+The shuffled comparison ran through its full search allowance without finding a key.
+Four new practice passages and two shuffled comparisons are sealed for the next test.
+
+## Step 1772 · Hidden letters with width-four moves
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1772-CHECKS | Check the frozen 83-card proposer and verify that the new reader can handle width-four moves on a fully supplied passage. | PASS. The archived narrow selection matched exactly after timing fields were excluded. The whole-text regression replayed 1,027/1,027 and the predicate rejected 1,000 too-wide rows. [Checks](../results/hiddenw4_1772_20261125/STAGE0.json) |
+| 1772-HIDDEN | Test both move menus at 840 known letters on fresh English and Finnish plants and run the matched English shuffle. | 2/2 W4 qualifying at 1,026 and 1,025 of 1,027. Narrow 0/2 and shuffle 0/1 keys at the caps. [Report](HIDDENW4_20261125.md) |
+| 1772-TRACKED | Freeze a six-packet test if the opened pair passes with a silent shuffle. | Protocol and commitments pushed. W4, 83 cards, 840 letters, 19 frozen starts and 1,500 reader CPU seconds. Searches pending. [Tracked row](../results/hiddenw4_1772_20261125/TRACKED_ROW.json) |
+
+NEXT: Run the frozen six-packet W4 panel at 840 supplied letters and publish all decisions before grading.
+<!-- END_HIDDENW4_1772 -->
+
+<!-- FOLDED1772 notes/pending/step1767_IDEAS_ROWS.md 579b09435ed2d52eaf7e49357cdede99f13fe25853e7080959846694de2d96d1 -->
+# Step 1767 · CRIBSHAPE83 · Tier 1
+
+With knowledge concentrated in whole messages, v4w recovered both 840-letter synthetic plants exactly and both 720-letter plants that the old spread cribs missed. The matched shuffle yielded no key, and a fresh sealed comparison is needed to see whether the 720-letter advantage repeats.
+
+| Tier | Step | Hypothesis | Test | Result | Handoff |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 1767 CRIBSHAPE83 coverage | Concentration changes exposure of rare move rows. | Eight opened 83-card L1249 plants at 720, 840 and 960 supplied letters. | **SIGNAL (synthetic).** Summed absent rows for spread → concentrated were 4 → 2, 2 → 2 and 0 → 0. Glyph-only transfers added 40, 20 and 0 letters to concentration respectively. | Compare exposure and selected-menu omissions separately. [Coverage receipt](../../results/cribshape83_1767_20261125/STAGE1.json) |
+| 1 | 1767 CRIBSHAPE83 840 | Whole-message cribs can sustain the sealed spread benchmark on the same texts. | Opened, one frozen v4w work schedule per plant and 1,500 CPU seconds of reading. | **SIGNAL (synthetic).** Both plants 1,027/1,027 with legal replay. Matched shuffle yielded no key in 1,501.84 measured reader CPU seconds. | Sealed benchmark remains 840 supplied letters. [Decisions](../../results/cribshape83_1767_20261125/STAGE2.json) |
+| 1 | 1767 CRIBSHAPE83 720 | The same supplied total can read the two archived EN1 and FI1 spread misses under concentration. | Read both with the same frozen v4w work counts and reader budget. | **SIGNAL (synthetic).** EN1 1,025/1,027 in 443.66 reader CPU seconds, FI1 1,027/1,027 in 10.92. All nine ciphertexts replayed for both. | Run a fresh 720-letter sealed comparison. [Report](../CRIBSHAPE83_20261125.md) · [Tracked rows](../../results/cribshape83_1767_20261125/TRACKED_ROW.json) |
+
+<!-- FOLDED1772 notes/pending/step1771_IDEAS_ROWS.md 5ead526c8726b123a81f81158de564d4a30d78fd78420adffbcb466e3d15449c -->
+# Step 1771 · READERSET1771
+
+An arbitrary 27-site bank fit half the fresh free-move practice decks exactly at 36 positions, and the longer searches left their minimum scores unresolved. No depth qualified for an Eye measurement, and the earlier floor-reader cutoff also failed on fresh books.
+
+| Test | Tier | Result |
+| --- | ---: | --- |
+| 1771-EXACT | 1 | Six tiny minimum scores and the full sets of tied layouts matched exhaustive enumeration. All 28 supplied-key round trips passed. Eight rotation controls retained the true bank at zero cost. [Setup](../../results/readerset_1771_20261125/STAGE0.json) |
+| 1771-POWER | 1 | No layout verdict. At 36, null exact-zero fits were 19/40 calibration and 20/40 holdout. All 400 solves at 48 and 72 left open bounds. No GENERIC bank was recovered among 20 holdouts at any depth. Dropping late solver returns preserves the stop. [Pilot](../../results/readerset_1771_20261125/STAGE2.json) · [Audit](../../results/readerset_1771_20261125/AUDIT.json) |
+| 1771-FRESH1770 | 1 | The 18-position cutoff of five empty domains failed on separate books. Finnish W4 accepted 6/10 against a required 8/10. English GENERIC accepted 2/10 against a maximum 1/10. [Report](../READERSET_20261125.md) |
+| 1771-EYE | 1 | Gated. Zero Eye reads, no layout proposal or A/B/C outcome, no readable Eye text, and no recovery-gate credit. [Eye stop](../../results/readerset_1771_20261125/STAGE3.json) |
+
+<!-- FOLDED1772 notes/pending/step1774_IDEAS_ROWS.md 5d3f8b2a6beada0f7883e9b001943c158c969661ad1977a27528c707df2d3726 -->
+# Step 1774 · EYELIKE1774
+
+Five settings covered all three published Eye values in English and Finnish, including random-reader L1249 and W4, which also covered them after no-double conditioning. Floor L1249 and W4 missed both flatness and early empty domains in both languages, while floor W8 missed the empty-domain interval in Finnish only.
+
+| Test | Tier | Result |
+| --- | ---: | --- |
+| 1774-REPLAY | 1 | PASS. Exact public replays give zero in 1,018 adjacent pairs, flatness 0.9981541438144013, and 9 empty domains at depth 18. Two paired supplied-key controls per setting. [Replay](../../results/eyelike_1774_20261125/STAGE0.json) |
+| 1774-POWER | 1 | PASS. Raw doubles and empty domains each separate floor L1249 from floor free moves at central 80%, in both languages and ten trials per cell. [Pilot](../../results/eyelike_1774_20261125/STAGE1.json) |
+| 1774-PRACTICE | 1 | Conditional placement. All eight settings pass the raw zero-double rule. Random L1249, W4, W8 and both free layouts cover both languages. Floor W8 is retained with a Finnish empty-domain miss. Floor L1249 and W4 miss the flatness and empty-domain intervals in both languages. [Scores](../../results/eyelike_1774_20261125/CELL_SCORES.csv) |
+| 1774-HANDOFF | 1 | Include random-reader L1249 and W4 in sealed panels and use random W8 and free moves as comparison settings. No readable Eye text or recovery-gate credit. [Report](../EYELIKE_20261125.md) |
+
+<!-- FOLDED1772 notes/pending/step1775_IDEAS_ROWS.md dd162310f8aabf75e9308aff4777dc76c0b17a7a9c55db53737d0ce279ff90e7 -->
+# Step 1775 · NOADJ1775
+
+Random non-adjacent reader banks produced zero doubles on 77–91% of bounded-move draws and covered both Eye flatness and early empty domains in English and Finnish. The layout costs 53.281 bits relative to a fixed floor and saves 18.829 bits relative to choosing any 27 sites.
+
+| Test | Tier | Result |
+| --- | ---: | --- |
+| 1775-REPLAY | 1 | PASS. Exact fact 79 replay gives zero doubles in 1,018 pairs, flatness 0.9981541438144013, and 9 empty domains at depth 18. Pure advance gave doubles on 0/50 non-adjacent and 48/50 unrestricted banks. Another 48 supplied-key controls passed. [Replay](../../results/noadj_1775_20261125/STAGE0.json) |
+| 1775-POWER | 1 | PASS. With 40 draws per cell, floor L1249 missed flatness and empties in both languages while non-adjacent W8 passed both. Frozen before pilot. The timing rule allocated 300 fresh draws per cell. [Pilot](../../results/noadj_1775_20261125/STAGE1.json) |
+| 1775-NATURAL | 1 | Bilingual passes on natural zeros. Non-adjacent L1249 272/274, W4 270/268, W8 243/230, and free 25/26. Unrestricted L1249 22/27 and floor W8 232/249 also passed, out of 300 per language. Unrestricted W8 passed Finnish only and unrestricted free passed English only. Four settings failed both. The all-draw view gave ten bilingual passes. [Scores](../../results/noadj_1775_20261125/CELL_SCORES.csv) |
+| 1775-HANDOFF | 1 | Use non-adjacent L1249 and W4 in sealed practice panels with W8 as a wider-move comparison. The exact subset count is 10,945,539,997,639,940. No readable Eye text or recovery-gate credit. [Report](../NOADJ_20261125.md) |
+
 <!-- SEALW4_1763 -->
 ## Daily summary — November 25, 2026, step 1763
 
