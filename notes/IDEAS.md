@@ -1,3 +1,95 @@
+<!-- W4REPAIR_1784 -->
+## Daily summary — November 25, 2026, step 1784
+
+We tested a rule for repeated symbols on forty practice decks, and it kept every correct move and hidden letter.
+The repaired reader recovered both earlier misses and reproduced all nine messages from each.
+Both new practice decks met the accuracy and replay rules when their reader sites were given.
+The shuffled comparisons returned no key.
+The next test will use four unopened practice decks.
+
+## Step 1784 · W4REPAIR
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1784-RULE | Limit a double ban to a forced letter pair and check its hidden-letter clause. | Control pass. 40 decks, 1,080 planted move rows, 7,480 hidden successors, and zero violations. [Checks](../results/w4repair_1784_20261125/RULE_CHECKS.json) |
+| 1784-REPAIR | Use stored proposals for both opened misses and their control. | Both misses qualified, and the shuffle returned no key. [Development](../results/w4repair_1784_20261125/STAGE1.json) |
+| 1784-TRACKED | Read fresh non-adjacent W4 decks with the sites and 840 letters supplied. | Outcome A. 2/2 fresh plants qualified. [Report](W4REPAIR_20261125.md) |
+
+NEXT: Run the sealed two-English, two-Finnish practice panel with the frozen reader and both matched shuffles.
+<!-- END_W4REPAIR_1784 -->
+
+<!-- FOLDED1784 notes/pending/step1779_IDEAS_ROWS.md e8286664cb615f60b2e3db16618da7f50053e3c012bc83aef90e9bcac5ef8b4f -->
+# Step 1779 · LAYOUTV4W
+
+With the reader sites supplied, v4w recovered readable English and Finnish practice text at 840 known letters, scoring 1,025 and 1,027 out of 1,027. Both keys reproduced all nine messages, and the matched English shuffle returned no key within its full allowance.
+
+| Test | Tier | Hypothesis and test | Result |
+| --- | ---: | --- | --- |
+| 1779-LAYOUT-TRANSPORT | 1 | Passing the 27 reader sites explicitly preserves the frozen floor solution and supports non-adjacent layouts. Rebuild all 19 archived EN0 starts and run two non-adjacent known-key controls and one true-rows oracle. | CONTROL PASS. Floor selection, row order and weights matched. Both controls round-tripped 1,027 letters. The oracle read 1,027/1,027 in 10.90 CPU s with reset names hidden. [Controls](../results/layoutv4w_1779_20261125/STAGE0.json) |
+| 1779-LAYOUT-OPENED | 1 | With the same nine-prefix allocation and budgets, frozen v4w can recover hidden letters on natural zero-double, non-adjacent decks. | SIGNAL on practice data. Outcome A. EN 1,025 and FI 1,027 of 1,027. Both replayed all nine messages. The selected menus contained 24/25 and 20/20 planted used rows. The shuffle ran 1,501.90 reader CPU s with no key. [Report](LAYOUTV4W_20261125.md) |
+
+<!-- FOLDED1784 notes/pending/step1781_IDEAS_ROWS.md eb9e7129ccd3b22eed32fe063409c6ac6f5c07a5c1c98313b9edf03c6b6938f7 -->
+# Step 1781 · PAIRGAP
+
+Counting repeated ordered glyph pairs outside openings and copy windows failed to separate small moves from free moves on fresh English and Finnish practice decks. The power rule kept the new Eye statistic unmeasured, so the test gives the solver lanes no reason to reweight these move laws.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1781-FRAMING | Replay the nine message lengths, the opening tree and the 18 full copy windows. Check one known key per non-adjacent move law. | CONTROL PASS. Replayed 18/18 windows and 36/36 opening relations, and round-tripped all three known keys. [Framing](../results/pairgap_1781_20261125/STAGE0.json) |
+| 1781-POWER | Count recurring ordered glyph pairs at gaps 1–12 outside the shared opening and copy mask. Compare L1249 and W4 against free moves and per-message exterior relabellings on fresh books. | POWER STOP. Holdout EN/FI L1249 25/25, W4 30/24, free 21/28, each out of 40 against a 32/40 minimum. The score ranges overlap in both languages. The Eye comparison stayed gated. [Report](PAIRGAP_20261125.md) |
+
+<!-- FOLDED1784 notes/pending/step1782_IDEAS_ROWS.md 601eb81321ffec0130d82163da97e06b6e3bd2637d8ebcba90228b669b8c0eef -->
+# Step 1782 · DIVOFF
+
+Pure advance on non-adjacent readers never produced equal glyphs one clock apart across messages, but small moves did on 54 of 160 zero-double practice decks. The new count missed the bilingual holdout threshold and called too many relabelled controls small, so the Eye measurement stayed closed.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1782-MECHANISM | Check fork-local one-clock glyph matches under pure advance, using non-adjacent and unrestricted banks. | Control passed. No matches in 362,900 cells from 50 non-adjacent banks. All 50 unrestricted banks produced matches, with 3,820 in the same number of cells. All three known-key controls round-tripped. [Control](../results/divoff_1782_20261125/STAGE0.json) |
+| 1782-POWER | Compare mask-filtered fork-local counts on fresh zero-double L1249, W4 and free-move decks with matched per-message relabellings. | Power stopped the Eye comparison. Correct EN/FI out of 40 was 29/34 for L1249, 32/38 for W4 and 26/28 for free. Nulls were called small in 77/240 cases, or 12–14/40 per cell. Keep all three laws in the non-adjacent practice panel. [Report](DIVOFF_20261125.md) |
+
+<!-- FOLDED1784 notes/pending/step1783_IDEAS_ROWS.md fa0c49e738b4d0b3de223a278970393b12b14bb68d6a1889e863f9e8210ae93f -->
+# Step 1783 · HANDOFF
+
+Readable Finnish practice text appeared when the whole-text search found the reader sites and v4w received that bank plus 840 letters. The 840-letter layout search missed one Finnish site, and neither fresh deck certified even with all the text supplied.
+
+| Tier 1 ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1783-ORACLE | With planted sites and 840 letters, the frozen reader transfers to the 1778 Finnish deck. Rebuild both solvers and replay the layout and a fresh known key. | CONTROL PASS. Byte-identical layout, fresh round trip, 187/187 hidden letters and nine exact replays. 1,151.53 proposal and reader CPU s. [Checks](../results/handoff_1783_20261125/CHECKS.json) · [Oracle](../results/handoff_1783_20261125/STAGE0.json) |
+| 1783-HANDOFF | Feed the whole-text rank-one Finnish bank to v4w with 840 letters. Run the archived shuffle and a Finnish bank with two moved sites. | SIGNAL on the opened Finnish hand-off. 21/21 used sites, 1,027/1,027 letters and nine exact replays in 1,154.14 CPU s. Both controls proved keyless in 2.32 and 8.03 CPU s. [Stage 1](../results/handoff_1783_20261125/STAGE1.json) |
+| 1783-ARCHIVE | Rerank single-site changes for the 1,006-hit English archive and try a joint repair. | UNCLEAR. Rank eight corrected all used sites, but 0/20 short readers certified. The 555-bank, four-row repair neighborhood was infeasible. 854.94 CPU s in total. [English arm](../results/handoff_1783_20261125/STAGE1_EN.json) |
+| 1783-PILOT | Freeze the joined pipeline and test two fresh L1249 plants and a letter shuffle. | UNCLEAR. The 840-letter precheck missed 1/21 used sites. Whole-text fallback missed 6/25 English and 3/19 Finnish and certified 0/2. The shuffle proved keyless. No recovery-gate credit. [Stage 2](../results/handoff_1783_20261125/STAGE2.json) |
+
+<!-- FOLDED1784 notes/pending/step1785_IDEAS_ROWS.md dc512387c5347e0f36c004dd655c70778edb579a1403fb45b62baebeb6823b8b -->
+# Step 1785 Tier 1 rows
+
+Readable synthetic practice text appeared in the symbolic-row study at 720 supplied letters. The development requirement kept the fresh test gated.
+
+| Tier | Step | Hypothesis and test | Result | Numbers |
+|---|---|---|---|---|
+| 1 | 1785 | Symbolic L1249 sites recover omitted v4w move rows on archived 83-card practice decks. | DID_NOT_PASS | S=1 1/4 plants and 2/2 shuffles keyless, S=2 0/4 plants and 2/2 shuffles keyless, S=3 1/4 plants and 2/2 shuffles keyless. 2,602.61 reader CPU s. |
+| 1 | 1785 | The selected rule transfers to two fresh 720-letter spread packets with a matched shuffle. | NOT_RUN | The development requirement kept the fresh and sealed tests closed. 19 starts and 1,500 CPU s per reader. |
+
+[Report](SYMROW_20261125.md)
+
+<!-- FOLDED1784 notes/pending/step1787_IDEAS_ROWS.md 64fe0c53ab3278e5eb9537875e787e7a51d16d546e6dc528d969866510c24ec0 -->
+# Step 1787 · JOINTREPAIR
+
+Four site choices each for the eight lowest-margin letters covered all planted reader sites in only one of three practice decks at 840 supplied letters. The missing Finnish and archived English sites ranked 14th and 11th, so the joint reader stayed behind its power gate.
+
+| Tier | Idea | Expected observation and test | Result |
+| --- | --- | --- | --- |
+| 1 | 1787 JOINTREPAIR · Low-margin reader-site choices inside v4w | Restore three pinned 83-card L1249 plants, rank each used site at 840 and 1,027 letters, and require all used sites in the bounded menus on at least two plants. | NOTHING for the site-menu screen. Best 1/3 at 840, with ranks 14 and 11 blocking two plants. Three plant/key replays and one known-key control pass. No joint reader run or Eye gate credit. [Report](JOINTREPAIR_20261125.md) |
+
+<!-- FOLDED1784 notes/pending/step1788_IDEAS_ROWS.md 3bc29ced1f76c9f35c2904605c0ecd3f8367b2a7eb82befe6911aa66f742c779 -->
+# Step 1788 · SITEPATH
+
+Short card paths passed 650,490 physical checks, but the combined ranker and the frozen ranker each covered all reader sites on only two of six fresh practice decks at 840 letters. Fixed peer sites ruled out 22 true sites before ranking, and the joint reader stayed gated.
+
+| Tier | Idea | Expected observation and test | Result |
+| --- | --- | --- | --- |
+| 1 | 1788 SITEPATH · Repeated-glyph card paths for rare sites | Add exact short walks through proposed moves to the frozen pair ranker, and require complete coverage within 65,536 banks on at least 5/6 fresh decks with a strict baseline improvement. | NOTHING for menu power. Frozen and combined 2/6, top four 106/134 vs 108/134. Both letter shuffles contradicted the reset and their diagnostic rankings showed no enrichment. No v4w run or Eye gate credit. [Report](SITEPATH_20261125.md) |
+
 <!-- LAYOUTW4_1780 -->
 ## Daily summary — November 25, 2026, step 1780
 
