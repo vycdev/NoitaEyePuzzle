@@ -1,0 +1,122 @@
+{
+  "answers_opened": 0,
+  "awake_seconds": 4757.093,
+  "budget": 2400,
+  "events": [
+    {
+      "arm": "unchanged",
+      "cpu_seconds": 18.44254,
+      "enumerated_product": 1,
+      "freed": [],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 23.55193,
+      "enumerated_product": 9,
+      "freed": [
+        23
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "SAT"
+    }
+  ],
+  "fallback": null,
+  "fixed_starts_completed": 19,
+  "forced_rows": [],
+  "freeze_commit": "5abe84da8baecad047673c88c349cb37cb382535",
+  "full_allowance": false,
+  "method": "narrowed prefix replay",
+  "packet": {
+    "bytes": 22098,
+    "path": "generated/w4repair_1784/inputs/en-B.packet.json",
+    "sha256": "b5feba6d61beda69877a19fdc4e34f0d97211871b03e6da115231ecc1d17a6c7"
+  },
+  "pair_count": 325,
+  "proposal_cpu_seconds": 1232.482338,
+  "reader_cpu_seconds": 32.670137,
+  "remaining_awake_seconds": 7842.907,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true
+  },
+  "rows_freed": [
+    23
+  ],
+  "selection": {
+    "hits": 840,
+    "index": 18,
+    "loss": 0.04657519260004282,
+    "proposal": {
+      "bytes": 3360195,
+      "path": "generated/w4repair_1784/solve/en-B.start18.json",
+      "sha256": "5f955ecce30d45ac097f1ecc43799e267c6fda48dd17662310746894eb286b1c"
+    },
+    "soft": {
+      "bytes": 1489186,
+      "path": "generated/w4repair_1784/solve/en-B.start18.npz",
+      "sha256": "4b65f633e7b0fd97bdcf400f6816b68ac9b831f4a426cbfcea35df208b44bfee"
+    },
+    "timing": {
+      "awake_seconds": 36.877482,
+      "cap_cpu_seconds": null,
+      "cpu_seconds": 35.249139,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 144179200000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+      "log": {
+        "bytes": 101,
+        "path": "generated/w4repair_1784/logs/en-B.start18.1795623397753487000.log",
+        "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+      },
+      "peak_rss_bytes": 396263424,
+      "peak_sampled_lifetime_footprint_bytes": 355435312,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "trace": {
+      "bytes": 608,
+      "path": "generated/w4repair_1784/solve/en-B.start18.trace.json",
+      "sha256": "49d96021e858af3121b0fd1cef12d744f757ac7d5ea87977553616465e53a351"
+    }
+  },
+  "solver": {
+    "bytes": 41765,
+    "path": "generated/w4repair_1784/solve/en-B.reader.json",
+    "sha256": "2bcd38935c50b42c26f5a2c7e54ced65005cce7e95c2c775103362521836f5ee"
+  },
+  "status": "CERTIFIED",
+  "timing": {
+    "awake_seconds": 34.559471,
+    "cap_cpu_seconds": 2391,
+    "cpu_seconds": 32.670137,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 143769600000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=2391.000000",
+    "log": {
+      "bytes": 102,
+      "path": "generated/w4repair_1784/logs/en-B.1795624612470819000.log",
+      "sha256": "c6b8925efdc4878bd2a690072e71239c4d10a56bac4de3414c80013bda4fbecd"
+    },
+    "peak_rss_bytes": 903430144,
+    "peak_sampled_lifetime_footprint_bytes": 862438576,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T16:37:27.081+00:00",
+  "witness": {
+    "bytes": 33180,
+    "path": "generated/w4repair_1784/solve/en-B.reader.key.json",
+    "sha256": "38529dc1d168f4ecb7f02d018905ab73a55277c859d99207bdeb176c135d44d4"
+  }
+}
