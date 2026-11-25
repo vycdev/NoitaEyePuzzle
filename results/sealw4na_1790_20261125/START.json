@@ -1,0 +1,80 @@
+{
+  "child_footprint_bytes": 5368709120,
+  "clock": "CLOCK_UPTIME_RAW anchored to initial UTC disk check",
+  "cpu_accounting": "The launcher timer reserves 9 CPU seconds and the parent stops at charged CPU within 1 second of the case allowance.",
+  "cuts": [
+    78,
+    81,
+    96,
+    81,
+    114,
+    102,
+    97,
+    98,
+    93
+  ],
+  "disk_floor_bytes": 6442450944,
+  "free_bytes": 143360000000,
+  "freeze_commit": "5abe84da8baecad047673c88c349cb37cb382535",
+  "hard_awake_seconds": 12600,
+  "known_letters": 840,
+  "order": [
+    "sealed-en0",
+    "sealed-en1",
+    "sealed-fi0",
+    "sealed-fi1",
+    "sealed-en-shuffle",
+    "sealed-fi-shuffle"
+  ],
+  "packet_commit": "17089dd65f5e5c64185d7e4a626e64e212cdb6bc",
+  "reader_budget_cpu_seconds": 2400,
+  "rule": {
+    "bounds": {
+      "finite_candidates_per_row": 256,
+      "finite_product": 4096,
+      "finite_support_sets": 20000,
+      "pair_branch_awake_seconds": 480,
+      "pair_cpu": 2050,
+      "single_branch_awake_seconds": 25
+    },
+    "exact_prunes": [
+      "Prefix-trie anchors place each observed glyph at its supplied reader.",
+      "Reset and move maps are bijections, so each possible placement must retain a perfect matching.",
+      "The four-moved-site bound forces all remaining sites to advance once four departures are established.",
+      "A fixed row that contradicts supplied observations or root domains invalidates only its branch.",
+      "Single-update segment links restrict arcs to slots supported by the same observed glyph.",
+      "Forward and backward reachability remove only arcs or positions with no continuation through the supplied reads.",
+      "A repeated glyph two steps apart links the two arcs through its common intermediate slot.",
+      "The exact SAT search rejects candidate keys with a fully observed mismatch through its causal route."
+    ],
+    "hidden": "For an unequal glyph pair, forbid the arc only when both letter choices are true.",
+    "ordering": "After single-row checks, prefer pairs with exactly one missing compatible stored alternative and one present unselected alternative, then pairs with neither, then pairs with two. Within a group use root-conflicting cells, supplied-divergence counts, margin, then row IDs. Check bounded complete W4 domains plus stored rows for small products, try a prefix-forced row within up to 24 three-row scopes, then run exact pair SAT and inherited exact fallback.",
+    "row": "Identity for symbol 0. Other rows are permutations with at most four moved sites.",
+    "supplied": "An observed pair of distinct glyphs forbids only the same-card arc for the supplied letter pair."
+  },
+  "selection": "Most supplied hits, then lowest loss, then start ID.",
+  "start_awake": 1150337.4711956661,
+  "start_utc": "2026-11-25T17:23:45+00:00",
+  "starts": [
+    16,
+    17,
+    18,
+    13,
+    11,
+    10,
+    12,
+    15,
+    14,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "workers": 2
+}

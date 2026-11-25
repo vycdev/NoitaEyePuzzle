@@ -1,0 +1,93 @@
+{
+  "awake_seconds": 358.363,
+  "build": {
+    "bytes": 8348,
+    "path": "results/sealw4na_1790_20261125/BUILD.json",
+    "sha256": "24c451c48383197f2df3a68506032b4c4e5bae9eb2ede949bfd1af92bdf20ccd"
+  },
+  "en_b_regression": {
+    "decision_without_timing_equal": true,
+    "output": {
+      "bytes": 41765,
+      "path": "generated/sealw4na_1790/solve/replay-en-B.reader.json",
+      "sha256": "6f96ce9fd8338c570eb370694e13d6452eb0d747f50e22c9b5462e36aad4709c"
+    },
+    "reader_cpu_seconds": 32.342071,
+    "root_bytes_equal": true,
+    "root_timing": {
+      "awake_seconds": 8.913647,
+      "cap_cpu_seconds": 100,
+      "cpu_seconds": 8.300697,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 143360000000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=100.000000",
+      "log": {
+        "bytes": 101,
+        "path": "generated/sealw4na_1790/logs/replay-en-B-root.1795627732167385000.log",
+        "sha256": "4ad5101fd45b292bb446b465e1fddd0c8504fe636f56debf453b71cf3a3189d0"
+      },
+      "peak_rss_bytes": 169852928,
+      "peak_sampled_lifetime_footprint_bytes": 128827992,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "witness_bytes_equal": true
+  },
+  "known_key": {
+    "packet": {
+      "bytes": 22074,
+      "path": "generated/sealw4na_1790/inputs/control.packet.json",
+      "sha256": "61b2c831e534adf1e7a1efc049dd03d79f12c9c5e8b2c094bc094f59717c1443"
+    },
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "root": {
+      "bytes": 2192132,
+      "path": "generated/sealw4na_1790/inputs/control.root.json",
+      "sha256": "4403ff2e34864de65495ce2e4fd2fa7721cb3ee42acab4ee0c4050999a5542f1"
+    },
+    "root_audit": 71131,
+    "seeds": {
+      "bank": 1790000083,
+      "key": 1790000027,
+      "text": 1790001027
+    },
+    "timing": {
+      "awake_seconds": 8.934001,
+      "cap_cpu_seconds": 100,
+      "cpu_seconds": 8.251081,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 143360000000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=100.000000",
+      "log": {
+        "bytes": 101,
+        "path": "generated/sealw4na_1790/logs/control-root.1795627774322636000.log",
+        "sha256": "4ad5101fd45b292bb446b465e1fddd0c8504fe636f56debf453b71cf3a3189d0"
+      },
+      "peak_rss_bytes": 181108736,
+      "peak_sampled_lifetime_footprint_bytes": 140493448,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    }
+  },
+  "pins": {
+    "bytes": 2209,
+    "path": "results/sealw4na_1790_20261125/PINS.json",
+    "sha256": "8919f4b22b6b3d9b8760f2bff130eebc1516276a0ee77c61b2457b5fb0f3a069"
+  },
+  "rebuilt_assets_equal": false,
+  "remaining_awake_seconds": 12241.637,
+  "status": "BLOCKED_SEED_HASH",
+  "utc": "2026-11-25T17:29:43.362+00:00"
+}
