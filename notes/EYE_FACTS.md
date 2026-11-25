@@ -419,6 +419,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 87. **SITEPATH1788 — short card paths leave fresh reader-bank coverage at 2/6.** Physical validation passed **650,490** path checks on **30** known-key decks. The frozen 8×4 ranker and the combined score with up to 65,536 adaptive banks each covered all used reader sites on **2/6** fresh 840-letter plants, below the 5/6 gate. Frozen peers excluded **22/134** true sites before scoring. Both letter shuffles contradicted the common reset and showed no top-four enrichment in the diagnostic. **Lanes 1–2:** fit reader-site groups jointly before another 840-letter menu test. The joint v4w reader stayed gated and the Eye recovery gate received zero credit. [Report](SITEPATH_20261125.md) · [Ranks](../results/sitepath_1788_20261125/SITE_RANKS.csv)
 
+88. **JOINTSITES1789 — joint reader-bank fitting covered 6/6 fresh full-message banks.** At 840 letters the list covered 6/6 prefix banks. On 15 earlier decks, 10 competing banks tied or outscored the truth and 0 misses had a higher planted score. Joint fitting reached rank one on the earlier Finnish deck with a twelve-site offset. V4w certified 1/6 exact holdouts. [Report](JOINTSITES_20261125.md) · [Fresh grades](../results/jointsites_1789_20261125/STAGE1.json)
+
 ## Constraints for the solver lanes
 
 - **CRIBREACH1768, lanes 1–2.** Keep 840 as the validated nine-prefix dose. A 40-letter post-opening crib needs a successful 40-position practice rung under proved openings. Treat detector copy spread as retractable. [Report](CRIBREACH_20261125.md)

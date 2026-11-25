@@ -1,0 +1,238 @@
+{
+  "awake_seconds": 13920.177,
+  "case_rule": {
+    "bytes": 2952,
+    "path": "results/jointsites_1789_20261125/CASCADE_RULE.json",
+    "sha256": "50ec1788599be10d047cb1329d8747fe2c24ddb2f569b6b66539c1500557e98b"
+  },
+  "cases": {
+    "dev-en-3": {
+      "awake_seconds": 0,
+      "banks_tried": 0,
+      "cpu_seconds": 0,
+      "list_size": 12960,
+      "status": "AWAKE_LIMIT_NOT_STARTED",
+      "trials": []
+    },
+    "dev-fi-3": {
+      "awake_seconds": 0,
+      "banks_tried": 0,
+      "cpu_seconds": 0,
+      "list_size": 12960,
+      "status": "AWAKE_LIMIT_NOT_STARTED",
+      "trials": []
+    },
+    "fresh-en-1": {
+      "awake_seconds": 1347.089124,
+      "banks_tried": 1,
+      "certificate": {
+        "awake_seconds": 1347.089124,
+        "bank": [
+          51,
+          12,
+          27,
+          7,
+          68,
+          55,
+          71,
+          48,
+          42,
+          2,
+          25,
+          76,
+          59,
+          14,
+          9,
+          61,
+          31,
+          34,
+          57,
+          19,
+          4,
+          29,
+          40,
+          45,
+          64,
+          16,
+          0
+        ],
+        "correct": 1027,
+        "prefix_hits": 840,
+        "proposal_cpu": 1285.995057,
+        "proposal_starts": 19,
+        "rank": 1,
+        "reader_cpu": 10.472846,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "root_cpu": 8.760233,
+        "selected_start": 18,
+        "status": "CERTIFIED_EXACT",
+        "text_sha256": "fadb8455466c48106ea92e7779a70eaebcbec11377d85cbf30ef4814ff1632fd",
+        "witness": {
+          "bytes": 33181,
+          "path": "generated/jointsites_1789/workers/cascade-fresh-en-1-r00001.witness.json",
+          "sha256": "ddca23bcf87b2b9efd03eb1bf1818c1c1527278ec328e6048b592f696712c000"
+        }
+      },
+      "cpu_seconds": 1305.228136,
+      "list_size": 12960,
+      "status": "CERTIFIED_EXACT",
+      "trials": [
+        [
+          1,
+          "CERTIFIED_EXACT",
+          8.7602,
+          1285.9951,
+          10.4728,
+          null
+        ]
+      ]
+    },
+    "fresh-en-2": {
+      "awake_seconds": 3763.504572,
+      "banks_tried": 1,
+      "cpu_seconds": 2711.415369,
+      "list_size": 12960,
+      "status": "AWAKE_LIMIT",
+      "trials": [
+        [
+          1,
+          "TIME_CAP",
+          8.2357,
+          1201.3981,
+          1501.7816,
+          null
+        ]
+      ]
+    },
+    "fresh-en-3": {
+      "awake_seconds": 2271.920577,
+      "banks_tried": 1,
+      "cpu_seconds": 2053.509292,
+      "list_size": 12960,
+      "status": "AWAKE_LIMIT",
+      "trials": [
+        [
+          1,
+          "AWAKE_LIMIT",
+          8.7934,
+          1879.4338,
+          165.2821,
+          null
+        ]
+      ]
+    },
+    "fresh-fi-1": {
+      "awake_seconds": 0,
+      "banks_tried": 0,
+      "cpu_seconds": 0,
+      "list_size": 12960,
+      "status": "AWAKE_LIMIT_NOT_STARTED",
+      "trials": []
+    },
+    "fresh-fi-2": {
+      "awake_seconds": 0,
+      "banks_tried": 0,
+      "cpu_seconds": 0,
+      "list_size": 12960,
+      "status": "AWAKE_LIMIT_NOT_STARTED",
+      "trials": []
+    },
+    "fresh-fi-3": {
+      "awake_seconds": 0,
+      "banks_tried": 0,
+      "cpu_seconds": 0,
+      "list_size": 12960,
+      "status": "AWAKE_LIMIT_NOT_STARTED",
+      "trials": []
+    },
+    "fresh-shuffle-en": {
+      "awake_seconds": 9.916105,
+      "banks_tried": 1,
+      "cpu_seconds": 8.768546,
+      "list_size": 1,
+      "status": "PROVED_KEYLESS",
+      "trials": [
+        [
+          1,
+          "PREFIX_CONTRADICTION",
+          8.7685,
+          0.0,
+          0.0,
+          "2fda104b0a109b07a1f5671c45764670ab4388e61c867c20ee3d7690f9b5c515"
+        ]
+      ]
+    },
+    "wrong-bank-list": {
+      "awake_seconds": 55.301828,
+      "banks_tried": 6,
+      "cpu_seconds": 52.226755,
+      "list_size": 6,
+      "status": "PROVED_KEYLESS",
+      "trials": [
+        [
+          1,
+          "PREFIX_CONTRADICTION",
+          8.7673,
+          0.0,
+          0.0,
+          "fca19cce106c86a60fb4e6b0ca8913b5535d576bae79bc5826e5acc984bb930c"
+        ],
+        [
+          2,
+          "PREFIX_CONTRADICTION",
+          8.6415,
+          0.0,
+          0.0,
+          "97636e2f432848977daa89cc9c39e187972b7a429cee761496b8f4dd729e0bfe"
+        ],
+        [
+          3,
+          "PREFIX_CONTRADICTION",
+          8.7364,
+          0.0,
+          0.0,
+          "f643bff0839d2a8e953c2c28d9ccc8023757ac714826fcfd32a83c91b0335330"
+        ],
+        [
+          4,
+          "PREFIX_CONTRADICTION",
+          8.7021,
+          0.0,
+          0.0,
+          "dbaea91e03af6be8e51874ed3bedc0c1e4da31cbd7e59041181165156dcf30c2"
+        ],
+        [
+          5,
+          "PREFIX_CONTRADICTION",
+          8.6875,
+          0.0,
+          0.0,
+          "eff7d73dbe1cbce792d5eeca50b22780616d3b7678cf0f72e2dc51323e4c0631"
+        ],
+        [
+          6,
+          "PREFIX_CONTRADICTION",
+          8.692,
+          0.0,
+          0.0,
+          "b4a1272f4b5c1cb2acf01c915a153a3f674794a55050ec5b7c19f576c0299153"
+        ]
+      ]
+    }
+  },
+  "controls_keyless": true,
+  "exact_holdouts": 1,
+  "gate_met": false,
+  "remaining_awake_seconds": 479.823,
+  "stage_remaining_awake_seconds": -0.177,
+  "started": 6472.386,
+  "status": "AWAKE_LIMIT",
+  "total_holdouts": 6,
+  "utc": "2026-11-25T21:11:51.227+00:00"
+}
