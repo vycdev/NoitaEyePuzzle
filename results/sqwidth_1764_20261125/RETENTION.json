@@ -1,0 +1,39 @@
+{
+  "awake_seconds": 548.881,
+  "cpu_seconds": 1.54,
+  "deleted_bytes": 0,
+  "experiment_cpu_seconds": 87.59,
+  "eye_source_reads": 0,
+  "fresh_packets_replayed": 80,
+  "generated": {
+    "calibration": {
+      "bytes": 568385,
+      "path": "generated/sqwidth_1764/calibration.json",
+      "sha256": "a134c58656bc325cf171cc186cbd861b8a311f62ce9d7bedcc1f3a633ec7cbeb"
+    },
+    "fresh_packets": {
+      "bytes": 5027713,
+      "path": "generated/sqwidth_1764/fresh_packets.json",
+      "sha256": "8e85a6ed38faf158dca1d419c96942e513e9c06f05da5c317122ea30d14137e2"
+    },
+    "holdout": {
+      "bytes": 140826,
+      "path": "generated/sqwidth_1764/holdout.json",
+      "sha256": "bfa385fe7c54a9f736b17bf64b748ee2d14a3c2daa5f6b24449b65b20315a308"
+    }
+  },
+  "held_out_pair_calls_recounted": 200,
+  "owned_bytes": 5770490,
+  "regenerate_requires": "Frozen commit inputs and the four local pinned prose editions in the 1761 SOURCES receipt.",
+  "regeneration": "python -B scripts/sq1764_replay.py --regenerate",
+  "stage_cpu_seconds": {
+    "PROTOCOL": 0.63,
+    "STAGE0": 8.44,
+    "STAGE2": 73.47,
+    "STAGE3": 0.72,
+    "preliminary_archived_audit": 2.8,
+    "receipt_audit": 1.53
+  },
+  "status": "PASS",
+  "utc": "2026-11-25T07:32:19.882+00:00"
+}
