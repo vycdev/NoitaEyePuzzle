@@ -1,0 +1,202 @@
+{
+  "awake_seconds": 1892.01,
+  "binaries": [
+    {
+      "bytes": 60504,
+      "path": "generated/zeroread_1750/search",
+      "sha256": "fbe2cf89966dd2512819eede55c9c1f41b7dd3a2a4c116706221817321078bad"
+    },
+    {
+      "bytes": 40744,
+      "path": "generated/zeroread_1750/brute",
+      "sha256": "915d28814e746fa32122ff3b3e572713d8a815f4b2e32259dc24c722ffec1309"
+    }
+  ],
+  "case_order": "At each size EN and FI plants; pilot has an individual shuffle for each. Climb uses one EN shuffle.",
+  "climb_cpu_per_case": "min(480, 150+10*n) minus 0.15s check headroom",
+  "climb_sizes": [
+    11,
+    13,
+    17,
+    21,
+    27
+  ],
+  "code": [
+    {
+      "bytes": 4106,
+      "path": "scripts/zr1750_brute.cpp",
+      "sha256": "385f9fe373614db464e3679f745fb52ec1d8e347d757135637d6ebf6bc5732d9"
+    },
+    {
+      "bytes": 1964,
+      "path": "scripts/zr1750_budget.py",
+      "sha256": "7534d0343fc4415797caa50ac7432a8dcfcb9b6615410de45209b4d6bb2e0105"
+    },
+    {
+      "bytes": 2896,
+      "path": "scripts/zr1750_commitments.py",
+      "sha256": "4393a9fe1c4274c63d2a3a91640435036d5f096cadb592cb0a96608bdd007e74"
+    },
+    {
+      "bytes": 5753,
+      "path": "scripts/zr1750_data.py",
+      "sha256": "151603566e3cffc39425a0d42a59ccbb724eb0ea88ba830e1f7dbe047b6afb64"
+    },
+    {
+      "bytes": 28334,
+      "path": "scripts/zr1750_run.py",
+      "sha256": "c1351263dd8960b6ab777f945e83b9c8b09dc5b580c067e77852e04ec87f0d82"
+    },
+    {
+      "bytes": 4872,
+      "path": "scripts/zr1750_sat.py",
+      "sha256": "90e3bb4b493f0c2431996bea17ab7b3af8159ba3c46483d4937c0161fcd47b2e"
+    },
+    {
+      "bytes": 15550,
+      "path": "scripts/zr1750_search.cpp",
+      "sha256": "e5f7fc84120943ccc39c5901e0931371cdc3f7e079996d0e0b9fe405cd33326e"
+    }
+  ],
+  "dependencies": [
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 6204,
+      "path": "scripts/cr1558_rules.py",
+      "sha256": "302d7b36e105e2750149a150e99f935e812686f38ac9007602e10f66469c5ae4"
+    },
+    {
+      "bytes": 4689,
+      "path": "scripts/eg1279_common.py",
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "bytes": 8762,
+      "path": "scripts/eg1279_priors.py",
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 4204,
+      "path": "scripts/lf1458_family.py",
+      "sha256": "7b6484527978a60854e125661cf53a11c1a314de1b0648d822b0d13b77951826"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    }
+  ],
+  "fit": "Log CPU affine in n and separately affine in total key bits. Geometric mean of EN/FI exhaustion times per size, ordinary least squares on complete sizes, range from individual EN/FI regressions and their pooled fit. With one completed size and cap-only next size, use a model-conditional minimum slope from the right-censor, with no finite upper estimate.",
+  "inputs": "Only ordered floor sites and synthetic glyph streams. Nine resets, original lengths.",
+  "max_catalogue_bytes": 402653184,
+  "max_output_bytes": 268435456,
+  "null": "1748 no-double within-message histogram shuffle, with the fixed 185 background cells protected.",
+  "pilot_cpu_per_case": 599.85,
+  "pilot_sizes": [
+    7,
+    9
+  ],
+  "prior_source_recipe": [
+    {
+      "bytes": 252692,
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "bytes": 244220,
+      "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+      "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+    }
+  ],
+  "public_corpora": {
+    "en": {
+      "book": 1400,
+      "bytes": 1058204,
+      "catalog": "https://www.gutenberg.org/ebooks/1400",
+      "complete_tree_roots": 4,
+      "natural_20_triforks": 91,
+      "natural_24_triforks": 17,
+      "normalized_chars": 951726,
+      "normalized_sha256": "9c286d7689fed6ca70e473e7c29fef7d22ff75cc2b63e9b129c5155b1c3f6720",
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8",
+      "url": "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",
+      "word_starts": 189025
+    },
+    "fi": {
+      "book": 11940,
+      "bytes": 691477,
+      "catalog": "https://www.gutenberg.org/ebooks/11940",
+      "complete_tree_roots": 1,
+      "natural_20_triforks": 18,
+      "natural_24_triforks": 6,
+      "normalized_chars": 601601,
+      "normalized_sha256": "4c780a1c5b608a8aece9606201336a6511e66b24cd49602af3424a1dc0eb3ace",
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7",
+      "url": "https://www.gutenberg.org/cache/epub/11940/pg11940.txt",
+      "word_starts": 81915
+    }
+  },
+  "remaining_awake_seconds": 10707.99,
+  "score_thresholds_bits_per_token": {
+    "11": {
+      "en": -2.4306697444217553,
+      "fi": -2.4269428947140104
+    },
+    "13": {
+      "en": -2.5455190032579424,
+      "fi": -2.475926492330057
+    },
+    "17": {
+      "en": -2.765884894507385,
+      "fi": -2.6351279667437564
+    },
+    "21": {
+      "en": -2.9377632650542185,
+      "fi": -2.73601242453514
+    },
+    "27": {
+      "en": -3.0364067972294815,
+      "fi": -3.113144779366788
+    },
+    "7": {
+      "en": -1.8913947058346403,
+      "fi": -1.8093024845087864
+    },
+    "9": {
+      "en": -2.281965425178808,
+      "fi": -2.194544380036493
+    }
+  },
+  "seeds": "First eight SHA256 bytes of ZEROREAD1750/<label>; sealed draws use independent random seeds.",
+  "selector": "A unique observed text is selected on legal replay. If multiple, select the unique top language-specific add-0.5 trigram over the frozen threshold, then require legal replay and at least 1007 correct tokens. A proved unique plaintext requires 1027. Shuffle requires zero observed keys. Exhaustion and partial counts are always distinguished.",
+  "solver": "joint",
+  "status": "FROZEN",
+  "utc": "2026-11-24T23:04:58.018+00:00",
+  "worker_limit": 1
+}

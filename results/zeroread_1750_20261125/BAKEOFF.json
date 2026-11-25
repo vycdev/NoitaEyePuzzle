@@ -1,0 +1,184 @@
+{
+  "awake_seconds": 1305.009,
+  "engines": {
+    "packet": {
+      "engines": {
+        "joint": {
+          "admissible_reset_roots": 3600,
+          "awake_seconds": 160.9644277910702,
+          "by_row_depth": [
+            2639,
+            105934,
+            2661230,
+            44527352,
+            387693949,
+            0
+          ],
+          "cap": "cpu",
+          "catalogue_sizes": [
+            1,
+            30,
+            30,
+            101,
+            30
+          ],
+          "cpu_budget": 150,
+          "cpu_seconds": 150.001114,
+          "distinct_texts": 6,
+          "keys": 6,
+          "nodes": 434991104,
+          "rejects": 417924041,
+          "reset_roots": 2639,
+          "reset_roots_completed": 2638,
+          "row_trials": 708164889,
+          "status": "CAPPED",
+          "stop_budget_awake": 360,
+          "trie_edges": 918
+        },
+        "sat": {
+          "build_seconds": 1.880086,
+          "clauses_after_search": 1157248,
+          "conflicts": 68645,
+          "cpu_seconds": 20.041508999999998,
+          "decisions": 192836,
+          "distinct_texts": 0,
+          "keys": 0,
+          "propagations": 12421047,
+          "restarts": 4731,
+          "status": "CAPPED",
+          "trie_edges": 918,
+          "variables": 44965
+        },
+        "serial": {
+          "admissible_reset_roots": 3600,
+          "awake_seconds": 154.23833145783283,
+          "by_row_depth": [
+            847,
+            37505,
+            1052383,
+            29301480,
+            579123305,
+            0
+          ],
+          "cap": "cpu",
+          "catalogue_sizes": [
+            1,
+            30,
+            30,
+            101,
+            30
+          ],
+          "cpu_budget": 150,
+          "cpu_seconds": 150.001164,
+          "distinct_texts": 2,
+          "keys": 2,
+          "nodes": 609515520,
+          "rejects": 589428752,
+          "reset_roots": 847,
+          "reset_roots_completed": 846,
+          "row_trials": 747833649,
+          "status": "CAPPED",
+          "stop_budget_awake": 360,
+          "trie_edges": 918
+        }
+      },
+      "packet": {
+        "bytes": 9438,
+        "path": "generated/zeroread_1750/bakeoff/development-7-en.packet.json",
+        "sha256": "f712cebc1830049ada261fe99ccba676abc59edf34d643e6bb96aaac8dfc055c"
+      }
+    },
+    "shuffle": {
+      "engines": {
+        "joint": {
+          "admissible_reset_roots": 3600,
+          "awake_seconds": 153.74399950006045,
+          "by_row_depth": [
+            2717,
+            109699,
+            2755205,
+            46005044,
+            394615591,
+            0
+          ],
+          "cap": "cpu",
+          "catalogue_sizes": [
+            1,
+            30,
+            30,
+            101,
+            30
+          ],
+          "cpu_budget": 150,
+          "cpu_seconds": 150.000782,
+          "distinct_texts": 0,
+          "keys": 0,
+          "nodes": 443488256,
+          "rejects": 425992150,
+          "reset_roots": 2717,
+          "reset_roots_completed": 2716,
+          "row_trials": 719170362,
+          "status": "CAPPED",
+          "stop_budget_awake": 360,
+          "trie_edges": 916
+        },
+        "sat": {
+          "build_seconds": 1.883222,
+          "clauses_after_search": 1152228,
+          "conflicts": 57108,
+          "cpu_seconds": 20.571833,
+          "decisions": 188799,
+          "distinct_texts": 0,
+          "keys": 0,
+          "propagations": 12077820,
+          "restarts": 4910,
+          "status": "CAPPED",
+          "trie_edges": 916,
+          "variables": 44867
+        },
+        "serial": {
+          "admissible_reset_roots": 3600,
+          "awake_seconds": 153.29224650003016,
+          "by_row_depth": [
+            856,
+            37727,
+            1061951,
+            29593877,
+            587353077,
+            0
+          ],
+          "cap": "cpu",
+          "catalogue_sizes": [
+            1,
+            30,
+            30,
+            101,
+            30
+          ],
+          "cpu_budget": 150,
+          "cpu_seconds": 150.000986,
+          "distinct_texts": 0,
+          "keys": 0,
+          "nodes": 618047488,
+          "rejects": 597723637,
+          "reset_roots": 856,
+          "reset_roots_completed": 855,
+          "row_trials": 755176115,
+          "status": "CAPPED",
+          "stop_budget_awake": 360,
+          "trie_edges": 916
+        }
+      },
+      "packet": {
+        "bytes": 9438,
+        "path": "generated/zeroread_1750/bakeoff/development-7-en.shuffle.json",
+        "sha256": "b5d5aeff41a8bac3929813cbff82e1715a85e5d34a64b019fa50695b4419b6da"
+      }
+    }
+  },
+  "remaining_awake_seconds": 11294.988,
+  "selected": "joint",
+  "selector": "minimum total CPU over both exhaustions; if neither exhausts use completed reset roots per CPU second",
+  "status": "COMPLETE",
+  "utc": "2026-11-24T22:55:11.014+00:00"
+}
