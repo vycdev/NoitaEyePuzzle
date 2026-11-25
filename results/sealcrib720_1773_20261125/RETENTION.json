@@ -1,0 +1,283 @@
+{
+  "after_bytes": 458007171,
+  "awake_seconds": 12516.673,
+  "before_bytes": 458007171,
+  "commitments": {
+    "en0": {
+      "bytes": 33937,
+      "path": "generated/sealcrib720_1773/evaluator/en0.answer.json",
+      "sha256": "b67b6bd73d7ea65c008a7e0f24deb6afd9e4e03d457cc2c113cc8788b3cb221b"
+    },
+    "en1": {
+      "bytes": 33980,
+      "path": "generated/sealcrib720_1773/evaluator/en1.answer.json",
+      "sha256": "f238a9891782d81ac5a1991cee735bfcdfb668b9cb6ef0166eb44c7aafa9e8fb"
+    },
+    "fi0": {
+      "bytes": 33944,
+      "path": "generated/sealcrib720_1773/evaluator/fi0.answer.json",
+      "sha256": "c786f2d27df5f38f151a9f23050ae87aa1a00cc89f2a9cd6d14a8cdd68cd7ff1"
+    },
+    "fi1": {
+      "bytes": 33900,
+      "path": "generated/sealcrib720_1773/evaluator/fi1.answer.json",
+      "sha256": "ef3e4a03c9f027432cc7db31c607c75b1df78a7bd100970bd8f7f15a79f58b35"
+    }
+  },
+  "disk_free_bytes": 145817600000,
+  "local_work": "generated/sealcrib720_1773",
+  "private_seed_commitment": {
+    "bytes": 441,
+    "path": "generated/sealcrib720_1773/evaluator/draw-seeds.json",
+    "sha256": "f5e3cb26fdb482191b18bfac9eee7690e8cc6ddadd80cf8688b2e0064ba18510"
+  },
+  "remaining_awake_seconds": 1883.327,
+  "removed_temporary_files": [],
+  "reproduction": "The Stage 0 receipt gives the native build recipes. The protocol pins text sources, packet builder, allocation and model. After grading the locked seed commitment can regenerate the same private draws with that builder. Solver receipts record all committed start and replay hashes.",
+  "resume": "Continue only in a new owner-authorized awake window if the original one expires. Use the pinned lane-local inputs and saved completed starts and phases. Grade with python -B scripts/sc1773_grade.py after the six decisions are pushed.",
+  "retained": "Six solver packets and their roots, locked evaluator files, source text, the frozen native tools, proposal checkpoints, and reader witnesses for resumption or audit.",
+  "solver_inputs": {
+    "en-shuffle": {
+      "effective_cuts": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        43,
+        20,
+        20
+      ],
+      "inferred": 40,
+      "packet": {
+        "bytes": 22264,
+        "path": "generated/sealcrib720_1773/solver/en-shuffle.packet.json",
+        "sha256": "bd0151e8b4151f5a6ccadd2fe268502b729b4c52babfbf7293b6182699cea8f4"
+      },
+      "proposal_packet": {
+        "bytes": 22031,
+        "path": "generated/sealcrib720_1773/solver/en-shuffle.prefix.packet.json",
+        "sha256": "1d7819c7226aa85604025fead2c7ed407b8edc78f07e91c5b0cbd15e008faaee"
+      },
+      "proposal_signature": {
+        "proposal_packet": {
+          "bytes": 22031,
+          "sha256": "1d7819c7226aa85604025fead2c7ed407b8edc78f07e91c5b0cbd15e008faaee"
+        },
+        "root": {
+          "bytes": 1719585,
+          "sha256": "6985dfbf6439ff83d8806e060fe5af7d2bb4e35a30230167ff345bfa1691518c"
+        }
+      },
+      "root": {
+        "bytes": 1719585,
+        "path": "generated/sealcrib720_1773/solver/en-shuffle.root.json",
+        "sha256": "6985dfbf6439ff83d8806e060fe5af7d2bb4e35a30230167ff345bfa1691518c"
+      },
+      "supplied": 720
+    },
+    "en0": {
+      "effective_cuts": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        43,
+        20,
+        20
+      ],
+      "inferred": 40,
+      "packet": {
+        "bytes": 22264,
+        "path": "generated/sealcrib720_1773/solver/en0.packet.json",
+        "sha256": "3d551adbd2de24f5b72051ac7e9e09d664f38dc194896fe6d2905cc58e9fb2bb"
+      },
+      "proposal_packet": {
+        "bytes": 22031,
+        "path": "generated/sealcrib720_1773/solver/en0.prefix.packet.json",
+        "sha256": "1d7819c7226aa85604025fead2c7ed407b8edc78f07e91c5b0cbd15e008faaee"
+      },
+      "proposal_signature": {
+        "proposal_packet": {
+          "bytes": 22031,
+          "sha256": "1d7819c7226aa85604025fead2c7ed407b8edc78f07e91c5b0cbd15e008faaee"
+        },
+        "root": {
+          "bytes": 1719585,
+          "sha256": "6985dfbf6439ff83d8806e060fe5af7d2bb4e35a30230167ff345bfa1691518c"
+        }
+      },
+      "root": {
+        "bytes": 1719585,
+        "path": "generated/sealcrib720_1773/solver/en0.root.json",
+        "sha256": "6985dfbf6439ff83d8806e060fe5af7d2bb4e35a30230167ff345bfa1691518c"
+      },
+      "supplied": 720
+    },
+    "en1": {
+      "effective_cuts": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        43,
+        20,
+        20
+      ],
+      "inferred": 40,
+      "packet": {
+        "bytes": 22331,
+        "path": "generated/sealcrib720_1773/solver/en1.packet.json",
+        "sha256": "b5a4205e758e3b8e02346a648e2d4977744daac9d96ad6042d9ada060997f051"
+      },
+      "proposal_packet": {
+        "bytes": 22097,
+        "path": "generated/sealcrib720_1773/solver/en1.prefix.packet.json",
+        "sha256": "18f68d458506b589acb3c5796f5a84853379134c6a2ee5b5991b3d36888a9f83"
+      },
+      "proposal_signature": {
+        "proposal_packet": {
+          "bytes": 22097,
+          "sha256": "18f68d458506b589acb3c5796f5a84853379134c6a2ee5b5991b3d36888a9f83"
+        },
+        "root": {
+          "bytes": 1719262,
+          "sha256": "47e687bf47149d54b394c6d032114926faca79a3a764965311898355e0bcfd6a"
+        }
+      },
+      "root": {
+        "bytes": 1719262,
+        "path": "generated/sealcrib720_1773/solver/en1.root.json",
+        "sha256": "47e687bf47149d54b394c6d032114926faca79a3a764965311898355e0bcfd6a"
+      },
+      "supplied": 720
+    },
+    "fi-shuffle": {
+      "effective_cuts": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        43,
+        20,
+        20
+      ],
+      "inferred": 40,
+      "packet": {
+        "bytes": 22286,
+        "path": "generated/sealcrib720_1773/solver/fi-shuffle.packet.json",
+        "sha256": "7963f4dcbe88f33753e16f467fe619decad6648519d14e1938400a809a96f82a"
+      },
+      "proposal_packet": {
+        "bytes": 22049,
+        "path": "generated/sealcrib720_1773/solver/fi-shuffle.prefix.packet.json",
+        "sha256": "b90c42046a00a6c9fb84d6e85eb89db69aebd85ae81bac74d60c9bfe96c2797a"
+      },
+      "proposal_signature": {
+        "proposal_packet": {
+          "bytes": 22049,
+          "sha256": "b90c42046a00a6c9fb84d6e85eb89db69aebd85ae81bac74d60c9bfe96c2797a"
+        },
+        "root": {
+          "bytes": 1717476,
+          "sha256": "c5cf38f5146b2546b5f02e54b5957fd187a0ba9b2be132371cdcc75981916cf1"
+        }
+      },
+      "root": {
+        "bytes": 1717476,
+        "path": "generated/sealcrib720_1773/solver/fi-shuffle.root.json",
+        "sha256": "c5cf38f5146b2546b5f02e54b5957fd187a0ba9b2be132371cdcc75981916cf1"
+      },
+      "supplied": 720
+    },
+    "fi0": {
+      "effective_cuts": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        43,
+        20,
+        20
+      ],
+      "inferred": 40,
+      "packet": {
+        "bytes": 22286,
+        "path": "generated/sealcrib720_1773/solver/fi0.packet.json",
+        "sha256": "5fccfc3d9cac90338aa50c0652958b3afb7eabaefa10fb3b240a81f719919541"
+      },
+      "proposal_packet": {
+        "bytes": 22049,
+        "path": "generated/sealcrib720_1773/solver/fi0.prefix.packet.json",
+        "sha256": "b90c42046a00a6c9fb84d6e85eb89db69aebd85ae81bac74d60c9bfe96c2797a"
+      },
+      "proposal_signature": {
+        "proposal_packet": {
+          "bytes": 22049,
+          "sha256": "b90c42046a00a6c9fb84d6e85eb89db69aebd85ae81bac74d60c9bfe96c2797a"
+        },
+        "root": {
+          "bytes": 1717476,
+          "sha256": "c5cf38f5146b2546b5f02e54b5957fd187a0ba9b2be132371cdcc75981916cf1"
+        }
+      },
+      "root": {
+        "bytes": 1717476,
+        "path": "generated/sealcrib720_1773/solver/fi0.root.json",
+        "sha256": "c5cf38f5146b2546b5f02e54b5957fd187a0ba9b2be132371cdcc75981916cf1"
+      },
+      "supplied": 720
+    },
+    "fi1": {
+      "effective_cuts": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        43,
+        20,
+        20
+      ],
+      "inferred": 40,
+      "packet": {
+        "bytes": 22271,
+        "path": "generated/sealcrib720_1773/solver/fi1.packet.json",
+        "sha256": "648375b097f516d3f9164800f0d110e53f3424eb3fd211f74612c26907477bd1"
+      },
+      "proposal_packet": {
+        "bytes": 22034,
+        "path": "generated/sealcrib720_1773/solver/fi1.prefix.packet.json",
+        "sha256": "0928f260f6fe1c935c41833aad557a977b950a688fd9f2a4be8db34e9f537e64"
+      },
+      "proposal_signature": {
+        "proposal_packet": {
+          "bytes": 22034,
+          "sha256": "0928f260f6fe1c935c41833aad557a977b950a688fd9f2a4be8db34e9f537e64"
+        },
+        "root": {
+          "bytes": 1717211,
+          "sha256": "83c894c3f025a1eab9fa8b84a7fc97053db2ff16e8866f16df3aff7301de95e6"
+        }
+      },
+      "root": {
+        "bytes": 1717211,
+        "path": "generated/sealcrib720_1773/solver/fi1.root.json",
+        "sha256": "83c894c3f025a1eab9fa8b84a7fc97053db2ff16e8866f16df3aff7301de95e6"
+      },
+      "supplied": 720
+    }
+  },
+  "status": "RECORDED",
+  "utc": "2026-11-25T13:43:07.728+00:00"
+}
