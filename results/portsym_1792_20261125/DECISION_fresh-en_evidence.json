@@ -1,0 +1,88 @@
+{
+  "allotted_cpu_seconds": 370,
+  "attempts": [
+    {
+      "arm": "rerank",
+      "cpu_seconds": 10.186667
+    },
+    {
+      "arm": "evidence_physical",
+      "changed": 21,
+      "cpu_seconds": 0.03294599999999903,
+      "nodes": 85,
+      "original_rank": 88,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "all_reordered_menus",
+      "calls": 114,
+      "cnf": {
+        "clauses": 4475992,
+        "literals": 12867542,
+        "variables": 539860
+      },
+      "cpu_seconds": 111.233252,
+      "models": 2,
+      "replay_failures": 4,
+      "sat": {
+        "conflicts": 28295,
+        "decisions": 370743,
+        "propagations": 140674642,
+        "restarts": 2184
+      },
+      "status": "UNSAT",
+      "topology": {
+        "adjacent_clauses": 3706,
+        "compact_direct_links": 574,
+        "compact_swap_links": 45,
+        "emissions": 665,
+        "mux_routes": 45,
+        "prefix_decks": 566,
+        "prefix_links": 565,
+        "prefix_states": 603,
+        "suffix_links": 54
+      }
+    }
+  ],
+  "awake_seconds": 3661.772,
+  "cpu_seconds": 123.886107,
+  "output": {
+    "bytes": 1144,
+    "path": "generated/portsym_1792/workers/fresh-en-C.decision.json",
+    "sha256": "e5315f4fa5eb793dcdac3beecaf45d69bd93c73b75a61f7b2757a6717acd1f68"
+  },
+  "rankings": {
+    "bytes": 269028,
+    "path": "generated/portsym_1792/workers/fresh-en-C.ranks.json",
+    "sha256": "588c78bba2c61459dda06fffc9572fc598ec20104d734645fcb748f9105eca4b"
+  },
+  "remaining_awake_seconds": 8938.228,
+  "selected": [
+    16,
+    23
+  ],
+  "status": "RESTRICTED_UNSAT",
+  "timing": {
+    "awake_seconds": 125.027493,
+    "cap_cpu_seconds": 368.5,
+    "cpu_seconds": 123.886107,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 141721600000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=368.500000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/portsym_1792/workers/fresh-en-C.1795634759761502000.log",
+      "sha256": "e2e2f622f8b0822d3fbd6f45a3c21362bd19b3e5e1a157fdb0376de88c0e6051"
+    },
+    "peak_rss_bytes": 2175123456,
+    "peak_sampled_footprint_bytes": 1136019448,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T19:28:04.791+00:00"
+}

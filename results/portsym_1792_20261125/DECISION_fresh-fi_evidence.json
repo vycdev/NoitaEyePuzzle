@@ -1,0 +1,87 @@
+{
+  "allotted_cpu_seconds": 370,
+  "attempts": [
+    {
+      "arm": "rerank",
+      "cpu_seconds": 10.860055
+    },
+    {
+      "arm": "evidence_physical",
+      "changed": 3,
+      "cpu_seconds": 0.0328380000000017,
+      "nodes": 85,
+      "original_rank": 102,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "all_reordered_menus",
+      "calls": 379,
+      "cnf": {
+        "clauses": 4209355,
+        "literals": 12094132,
+        "variables": 501658
+      },
+      "models": 2,
+      "replay_failures": 3,
+      "sat": {
+        "conflicts": 92804,
+        "decisions": 1084980,
+        "propagations": 622901942,
+        "restarts": 6523
+      },
+      "topology": {
+        "adjacent_clauses": 2794,
+        "collapsed_suffix_links": 1,
+        "compact_direct_links": 511,
+        "compact_swap_links": 45,
+        "emissions": 665,
+        "mux_routes": 45,
+        "prefix_decks": 504,
+        "prefix_links": 503,
+        "prefix_states": 603,
+        "suffix_links": 53
+      }
+    }
+  ],
+  "awake_seconds": 5853.072,
+  "cpu_seconds": 369.065813,
+  "output": {
+    "bytes": 1114,
+    "path": "generated/portsym_1792/workers/fresh-fi-C.decision.json",
+    "sha256": "6a2dfb729006e99b799ed3fa0714ab96f96840404d94c8c69696fcfb79e13249"
+  },
+  "rankings": {
+    "bytes": 269537,
+    "path": "generated/portsym_1792/workers/fresh-fi-C.ranks.json",
+    "sha256": "7a21050e32a83f66d2bd0814ff7e26c7200001d8ae7c35454801bd1fe32bfc22"
+  },
+  "remaining_awake_seconds": 6746.928,
+  "selected": [
+    1,
+    5
+  ],
+  "status": "TIME_CAP",
+  "timing": {
+    "awake_seconds": 454.652462,
+    "cap_cpu_seconds": 368.5,
+    "cpu_seconds": 369.065813,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 137625600000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=368.500000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/portsym_1792/workers/fresh-fi-C.1795636621447837000.log",
+      "sha256": "e2e2f622f8b0822d3fbd6f45a3c21362bd19b3e5e1a157fdb0376de88c0e6051"
+    },
+    "peak_rss_bytes": 2119925760,
+    "peak_sampled_footprint_bytes": 1251002168,
+    "reaped": true,
+    "returncode": -27,
+    "status": "CPU_CAP"
+  },
+  "utc": "2026-11-25T20:04:36.103+00:00"
+}

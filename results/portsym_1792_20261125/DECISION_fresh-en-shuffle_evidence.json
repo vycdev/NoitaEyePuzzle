@@ -1,0 +1,86 @@
+{
+  "allotted_cpu_seconds": 370,
+  "attempts": [
+    {
+      "arm": "rerank",
+      "cpu_seconds": 9.225145
+    },
+    {
+      "arm": "evidence_physical",
+      "changed": 21,
+      "cpu_seconds": 0.032616000000000867,
+      "nodes": 85,
+      "original_rank": 72,
+      "reset_singleton_slots": 83,
+      "resets_tested": 1,
+      "rows_tested": 0,
+      "status": "UNSAT"
+    },
+    {
+      "arm": "all_reordered_menus",
+      "calls": 135,
+      "cnf": {
+        "clauses": 3192601,
+        "literals": 9128372,
+        "variables": 415819
+      },
+      "cpu_seconds": 95.830258,
+      "models": 0,
+      "replay_failures": 0,
+      "sat": {
+        "conflicts": 33816,
+        "decisions": 329492,
+        "propagations": 122673522,
+        "restarts": 2712
+      },
+      "status": "UNSAT",
+      "topology": {
+        "adjacent_clauses": 16,
+        "compact_direct_links": 574,
+        "emissions": 620,
+        "prefix_decks": 566,
+        "prefix_links": 565,
+        "prefix_states": 603,
+        "suffix_links": 9
+      }
+    }
+  ],
+  "awake_seconds": 6319.523,
+  "cpu_seconds": 107.550548,
+  "output": {
+    "bytes": 1079,
+    "path": "generated/portsym_1792/workers/fresh-en-shuffle-C.decision.json",
+    "sha256": "b966d655e269e3bc8173a76aba4d1acce796bfc94d5fb97129fbf9542d99db73"
+  },
+  "rankings": {
+    "bytes": 266294,
+    "path": "generated/portsym_1792/workers/fresh-en-shuffle-C.ranks.json",
+    "sha256": "9970bc55b9ec48b89f425e1c08b3682e33ccb7a89c8166af2de42ce159b0568d"
+  },
+  "remaining_awake_seconds": 6280.477,
+  "selected": [
+    16,
+    23
+  ],
+  "status": "RESTRICTED_UNSAT",
+  "timing": {
+    "awake_seconds": 187.202151,
+    "cap_cpu_seconds": 368.5,
+    "cpu_seconds": 107.550548,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 135577600000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=368.500000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/portsym_1792/workers/fresh-en-shuffle-C.1795637355350020000.log",
+      "sha256": "e2e2f622f8b0822d3fbd6f45a3c21362bd19b3e5e1a157fdb0376de88c0e6051"
+    },
+    "peak_rss_bytes": 1688748032,
+    "peak_sampled_footprint_bytes": 1029342888,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T20:12:22.555+00:00"
+}
