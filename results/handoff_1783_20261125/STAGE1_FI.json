@@ -1,0 +1,171 @@
+{
+  "awake_seconds": 2632.183,
+  "layout_grade": {
+    "equivalent_layout": false,
+    "rotation": 30,
+    "unused_set_errors": 4,
+    "used_error_letters": [],
+    "used_site_errors": 0,
+    "used_sites": 21
+  },
+  "remaining_awake_seconds": 9967.817,
+  "stage_remaining_awake_seconds": 3306.036,
+  "status": "CHECKPOINT",
+  "supplied_840": {
+    "certified": true,
+    "cpu_seconds": 1154.141168,
+    "grade": {
+      "correct": 1027,
+      "hidden_correct": 187,
+      "planted": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualifies": true,
+      "recovered": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "residuals": [],
+      "same_ciphertext": true,
+      "text_sha256": "fc8f092e610e77010d396697b516306b9e9cd70c8c50b1b206f4e480aa394fbc"
+    },
+    "proposal_cpu_seconds": 1135.734647,
+    "reader_cpu_seconds": 10.339161,
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true,
+      "text_sha256": "fc8f092e610e77010d396697b516306b9e9cd70c8c50b1b206f4e480aa394fbc"
+    },
+    "root_timing": {
+      "awake_seconds": 8.665561,
+      "cap_cpu_seconds": 90,
+      "cpu_seconds": 8.06736,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "footprint_samples": 15,
+      "free_bytes_before": 144588800000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=90.000000",
+      "log": {
+        "bytes": 100,
+        "path": "generated/handoff_1783/workers/stage1-fi-840-root.1795619519881017000.log",
+        "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+      },
+      "peak_rss_bytes": 179552256,
+      "peak_sampled_lifetime_footprint_bytes": 138871408,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "selected_start": 18,
+    "split": {
+      "root_masks": {
+        "checked": 62250,
+        "compatible": true
+      },
+      "rows_in_selected_menu": 21,
+      "selected_menu_ranks": {
+        "0": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "24": 1,
+        "26": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "stricter_law": {
+        "excluded_rows": [],
+        "excluded_used_rows": 0,
+        "total_used_rows": 21,
+        "used_rows": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          24,
+          26
+        ]
+      },
+      "used_rows": 21
+    },
+    "starts": 19,
+    "status": "CERTIFIED",
+    "supplied_hits": 840,
+    "trials": {
+      "repair": {
+        "output": {
+          "bytes": 40806,
+          "path": "generated/handoff_1783/workers/stage1-fi-840.repair.json",
+          "sha256": "8a6223d35ea32a831bfb2248308135ce19e997354be13656be608954378bb328"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 10.961942,
+          "cap_cpu_seconds": 360,
+          "cpu_seconds": 10.339161,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 19,
+          "free_bytes_before": 144588800000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/handoff_1783/workers/stage1-fi-840.repair.1795620688913952000.log",
+            "sha256": "98cd0677be2054f46ec1a33a9a1cbdd908dc177cb6b55073ee3513c1270f85a2"
+          },
+          "peak_rss_bytes": 631865344,
+          "peak_sampled_lifetime_footprint_bytes": 591299496,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      }
+    },
+    "witness": {
+      "bytes": 33168,
+      "path": "generated/handoff_1783/workers/stage1-fi-840.witness.json",
+      "sha256": "bc2854b95e6ceed835c9aa1b62047aa1f081d2cbe56e7eee3ea3084f308ae35d"
+    }
+  },
+  "utc": "2026-11-25T15:31:40.179+00:00"
+}

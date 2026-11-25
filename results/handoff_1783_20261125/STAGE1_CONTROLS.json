@@ -1,0 +1,102 @@
+{
+  "awake_seconds": 2769.668,
+  "remaining_awake_seconds": 9830.332,
+  "shuffle": {
+    "certified": false,
+    "cpu_seconds": 2.316464,
+    "frozen_input": {
+      "bytes": 20200,
+      "path": "generated/handoff_1783/inputs/stage1-en-shuffle.infer.json",
+      "sha256": "46d7e5a6a20a92026bb7d35d3e3e3534168bfcd689cddb872a44cae5980f5d09"
+    },
+    "layout": {
+      "candidates": [],
+      "status": "PROVED_KEYLESS",
+      "witness": {
+        "positions": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "rule": "same glyph, different readers",
+        "shared_clocks": 0
+      }
+    },
+    "layout_timing": {
+      "awake_seconds": 2.506287,
+      "cap_cpu_seconds": 35,
+      "cpu_seconds": 2.316464,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "footprint_samples": 5,
+      "free_bytes_before": 144588800000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=35.000000",
+      "log": {
+        "bytes": 100,
+        "path": "generated/handoff_1783/workers/stage1-en-shuffle-layout.1795619508421053000.log",
+        "sha256": "529dbeee8ffd8620a9221d3782f7d9b7c7cdbf06b22cbc02b069e9a9b0fb8d96"
+      },
+      "peak_rss_bytes": 62783488,
+      "peak_sampled_lifetime_footprint_bytes": 48677392,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "status": "PROVED_KEYLESS"
+  },
+  "stage_remaining_awake_seconds": 3168.551,
+  "status": "CHECKPOINT",
+  "utc": "2026-11-25T15:33:57.661+00:00",
+  "wrong_bank": {
+    "certified": false,
+    "changed": [
+      19,
+      24
+    ],
+    "cpu_seconds": 8.033048,
+    "layout_grade": {
+      "equivalent_layout": false,
+      "rotation": 0,
+      "unused_set_errors": 0,
+      "used_error_letters": [
+        19,
+        24
+      ],
+      "used_site_errors": 2,
+      "used_sites": 21
+    },
+    "prefix_hard_conflicts": 5,
+    "proposal_cpu_seconds": 0,
+    "reader_cpu_seconds": 0,
+    "root_timing": {
+      "awake_seconds": 8.49137,
+      "cap_cpu_seconds": 90,
+      "cpu_seconds": 8.033048,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "footprint_samples": 15,
+      "free_bytes_before": 144588800000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=90.000000",
+      "log": {
+        "bytes": 100,
+        "path": "generated/handoff_1783/workers/stage1-fi-wrong-root.1795619511350748000.log",
+        "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+      },
+      "peak_rss_bytes": 167100416,
+      "peak_sampled_lifetime_footprint_bytes": 126468720,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "seed": 178316,
+    "starts": 0,
+    "status": "PROVED_KEYLESS"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "attempts": [
+    {
+      "output": null,
+      "status": "ERROR",
+      "timing": {
+        "awake_seconds": 8.946541,
+        "cap_cpu_seconds": 30,
+        "cpu_seconds": 8.427339,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 16,
+        "free_bytes_before": 144588800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+        "log": {
+          "bytes": 958,
+          "path": "generated/handoff_1783/workers/stage1-en-bank01.repair.1795620710963284000.log",
+          "sha256": "bb1d648426f319cdab23dfded3440eb56b0db8677aa616747ecee54c71d06e9b"
+        },
+        "peak_rss_bytes": 155942912,
+        "peak_sampled_lifetime_footprint_bytes": 115507824,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 1,
+        "status": "ERROR"
+      }
+    },
+    {
+      "output": null,
+      "status": "ERROR",
+      "timing": {
+        "awake_seconds": 9.06355,
+        "cap_cpu_seconds": 21.572661,
+        "cpu_seconds": 8.665192,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 16,
+        "free_bytes_before": 144588800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=21.572661",
+        "log": {
+          "bytes": 1874,
+          "path": "generated/handoff_1783/workers/stage1-en-bank01.repair.1795620775933487000.log",
+          "sha256": "a6eb51ca20e219779b3d4ad72b7e74c5a745caee6d19cc76b7a891821f9ccc2c"
+        },
+        "peak_rss_bytes": 163463168,
+        "peak_sampled_lifetime_footprint_bytes": 122913392,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 1,
+        "status": "ERROR"
+      }
+    }
+  ],
+  "awake_seconds": 2766.131,
+  "failed_reader_cpu_seconds": 17.092531,
+  "reason": "Supply independently measured prefix_hits and project archived rows outside v4w's menu to identity.",
+  "remaining_awake_seconds": 9833.869,
+  "root_exports": [
+    {
+      "awake_seconds": 8.69593,
+      "cap_cpu_seconds": 90,
+      "cpu_seconds": 8.287419,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "footprint_samples": 16,
+      "free_bytes_before": 144588800000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=90.000000",
+      "log": {
+        "bytes": 100,
+        "path": "generated/handoff_1783/workers/stage1-en-bank01-root.1795620702213668000.log",
+        "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+      },
+      "peak_rss_bytes": 181207040,
+      "peak_sampled_lifetime_footprint_bytes": 140591752,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    {
+      "awake_seconds": 8.776817,
+      "cap_cpu_seconds": 90,
+      "cpu_seconds": 8.271027,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "footprint_samples": 15,
+      "free_bytes_before": 144588800000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=90.000000",
+      "log": {
+        "bytes": 100,
+        "path": "generated/handoff_1783/workers/stage1-en-bank01-root.1795620767101810000.log",
+        "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+      },
+      "peak_rss_bytes": 181239808,
+      "peak_sampled_lifetime_footprint_bytes": 140624520,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    }
+  ],
+  "short_budget_declared_at_awake_seconds": 1438.221,
+  "stage_remaining_awake_seconds": 3172.088,
+  "status": "RECOVERED_INPUT_ADAPTER",
+  "tag": "stage1-en-bank01",
+  "total_reader_allowance_seconds": 30,
+  "utc": "2026-11-25T15:33:54.124+00:00"
+}

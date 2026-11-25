@@ -413,6 +413,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 84. **DIVOFF1782 — one-clock post-fork matches did not resolve move width.** Pure advance on 50 non-adjacent banks gave **0/362,900** matches, versus **3,820/362,900** on 50 unrestricted banks. Small moves allowed matches in **54/160** zero-double holdouts. The selected six-clock ±1 count classified **29/34 L1249, 32/38 W4 and 26/28 free** in English/Finnish, out of 40 per cell against a 32/40 minimum. Matched relabellings were called small in **77/240** holdouts, above the cap in every cell. The Eye count stayed gated. **Lanes 1–2:** Keep L1249, W4 and free moves in the non-adjacent practice panel. [Report](DIVOFF_20261125.md) · [Power and controls](../results/divoff_1782_20261125/STAGE1.json)
 
+85. **HANDOFF1783 — exact Finnish replay after a whole-text site hand-off.** The inferred bank recovered 21/21 used sites from 1,027 letters, then v4w recovered 187/187 hidden letters at the 840-letter reader rung and replayed all nine messages. The 840-letter layout precheck missed 1/21 used sites. The frozen whole-text fresh pilot missed 6/25 English and 3/19 Finnish used sites and certified 0/2. **Lanes 1–2:** validate layout and move recovery together from 840 letters before scheduling a sealed hidden-site read. [Report](HANDOFF_20261125.md) · [Pilot](../results/handoff_1783_20261125/STAGE2.json)
+
 ## Constraints for the solver lanes
 
 - **CRIBREACH1768, lanes 1–2.** Keep 840 as the validated nine-prefix dose. A 40-letter post-opening crib needs a successful 40-position practice rung under proved openings. Treat detector copy spread as retractable. [Report](CRIBREACH_20261125.md)

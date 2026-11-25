@@ -1,0 +1,1476 @@
+{
+  "archive": {
+    "candidates_run": 20,
+    "certified": false,
+    "cpu_seconds": 854.9361200000001,
+    "exact_repair": {
+      "banks": 555,
+      "branches": 4346,
+      "certified": false,
+      "conflicts": 0,
+      "cpu_seconds": 76.527518,
+      "fixed_outside_supports": true,
+      "reader_choice": "Original or any hard-compatible single used-site replacement. Unused sites are completed to maintain non-adjacency.",
+      "released_rows": [
+        26,
+        18,
+        4,
+        8
+      ],
+      "solver_wall_seconds": 75.134431,
+      "states": 910,
+      "status": "INFEASIBLE",
+      "supports": {
+        "18": [
+          1,
+          3,
+          5,
+          12,
+          28,
+          30,
+          55,
+          56,
+          62,
+          66,
+          67,
+          73
+        ],
+        "26": [
+          1,
+          4,
+          6,
+          16,
+          25,
+          29,
+          35,
+          45,
+          47,
+          55,
+          58,
+          78
+        ],
+        "4": [
+          0,
+          2,
+          5,
+          7,
+          15,
+          17,
+          29,
+          42,
+          44,
+          49,
+          72,
+          82
+        ],
+        "8": [
+          1,
+          2,
+          4,
+          11,
+          19,
+          30,
+          31,
+          37,
+          40,
+          55,
+          74,
+          81
+        ]
+      },
+      "timing": {
+        "awake_seconds": 81.58185,
+        "cap_cpu_seconds": 360,
+        "cpu_seconds": 76.527518,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 137,
+        "free_bytes_before": 144588800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/handoff_1783/workers/en-archive-joint-repair.1795621620513872000.log",
+          "sha256": "98cd0677be2054f46ec1a33a9a1cbdd908dc177cb6b55073ee3513c1270f85a2"
+        },
+        "peak_rss_bytes": 237633536,
+        "peak_sampled_lifetime_footprint_bytes": 248578816,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "variable_states": 5100
+    },
+    "rank_cpu_seconds": 0.4642710000000001,
+    "trials": [
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 46.617614,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.059168,
+        "replay": null,
+        "root_cpu_seconds": 16.558446,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 1975,
+              "path": "generated/handoff_1783/workers/stage1-en-bank01.repair.json",
+              "sha256": "28e118b1bfec10af732d23a0937f326f3b146d939f7539f0e2c57aba44e87dbd"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 13.287026,
+              "cap_cpu_seconds": 12.907468999999999,
+              "cpu_seconds": 12.966637,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 23,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=12.907469",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank01.repair.1795620838574897000.log",
+                "sha256": "646d0155165c2e58ce9ce134c0521aa1fd95f66959f95491b4be7fd1bf82f8bb"
+              },
+              "peak_rss_bytes": 310181888,
+              "peak_sampled_lifetime_footprint_bytes": 269468392,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.26111,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.108637,
+        "replay": null,
+        "root_cpu_seconds": 8.152473,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 5429,
+              "path": "generated/handoff_1783/workers/stage1-en-bank02.repair.json",
+              "sha256": "2680a6f6ddf29094fd1779e649bf406df50e007f10038c2e4c0d872306292c78"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 30.648722,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.108637,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 53,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank02.repair.1795620860238333000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 381763584,
+              "peak_sampled_lifetime_footprint_bytes": 341082904,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.346494,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.099576,
+        "replay": null,
+        "root_cpu_seconds": 8.246918,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 4889,
+              "path": "generated/handoff_1783/workers/stage1-en-bank03.repair.json",
+              "sha256": "58acbf669cebe10eebe30863c7442a1a90803432c6e8794e72ee50cf01651da5"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 30.817268,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.099576,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 51,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank03.repair.1795620899669642000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 376061952,
+              "peak_sampled_lifetime_footprint_bytes": 335381272,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.316051,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.10514,
+        "replay": null,
+        "root_cpu_seconds": 8.210911,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 5429,
+              "path": "generated/handoff_1783/workers/stage1-en-bank04.repair.json",
+              "sha256": "faa2cb9296d96f1d712308fc9d002aa050a5a47d4e7752e77de8cbbf885fd465"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 30.70046,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.10514,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 52,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank04.repair.1795620939048103000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 381681664,
+              "peak_sampled_lifetime_footprint_bytes": 341000984,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.359453,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.108362,
+        "replay": null,
+        "root_cpu_seconds": 8.251091,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 5430,
+              "path": "generated/handoff_1783/workers/stage1-en-bank05.repair.json",
+              "sha256": "7eed8e46b102c7ae8b8dc9d3e495804ae95682798b3340252fa0e1e091c1cd3a"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 30.574061,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.108362,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 51,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank05.repair.1795620978411929000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 373587968,
+              "peak_sampled_lifetime_footprint_bytes": 332890880,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.380234,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.110735,
+        "replay": null,
+        "root_cpu_seconds": 8.269499,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 5432,
+              "path": "generated/handoff_1783/workers/stage1-en-bank06.repair.json",
+              "sha256": "0fa885ab0f633ed7798c685e5c181972adf4eb4741cbdbd5bf5c1bc4c984a198"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 30.935704,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.110735,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 53,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank06.repair.1795621017549658000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 382697472,
+              "peak_sampled_lifetime_footprint_bytes": 342016792,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.297588000000005,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.096247,
+        "replay": null,
+        "root_cpu_seconds": 8.201341,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 4925,
+              "path": "generated/handoff_1783/workers/stage1-en-bank07.repair.json",
+              "sha256": "c0d04da99529ef19e62bdcdf75d973ab479f03503f1bea2dd7132971574821ca"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 30.861547,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.096247,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 51,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank07.repair.1795621057122589000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 380256256,
+              "peak_sampled_lifetime_footprint_bytes": 336757528,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1009,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.290535,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [],
+          "used_site_errors": 0,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 932,
+        "reader_cpu_seconds": 30.107526,
+        "replay": null,
+        "root_cpu_seconds": 8.183009,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 5431,
+              "path": "generated/handoff_1783/workers/stage1-en-bank08.repair.json",
+              "sha256": "bf082a48c0b49c5355876673d12ecbc73a800ca12d8a71d4ba9e449f6371281a"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 30.946411,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.107526,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 52,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank08.repair.1795621096802095000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 374013952,
+              "peak_sampled_lifetime_footprint_bytes": 319095576,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.258256,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.098752,
+        "replay": null,
+        "root_cpu_seconds": 8.159504,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 5435,
+              "path": "generated/handoff_1783/workers/stage1-en-bank09.repair.json",
+              "sha256": "70a832fd6c16fc89292ea87b058d0dcdd121236e753acb5d7315204e999737c4"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 31.08322,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.098752,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 52,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank09.repair.1795621136581413000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 377405440,
+              "peak_sampled_lifetime_footprint_bytes": 336724760,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.267803,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.110132,
+        "replay": null,
+        "root_cpu_seconds": 8.157671,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 5434,
+              "path": "generated/handoff_1783/workers/stage1-en-bank10.repair.json",
+              "sha256": "2a70ddf1f2f7f318c608ef551609ff38ef274f7e85014cfb387330da7e4b2c08"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 31.529038,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.110132,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 53,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank10.repair.1795621176655152000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 392069120,
+              "peak_sampled_lifetime_footprint_bytes": 351388440,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.236619000000005,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.100031,
+        "replay": null,
+        "root_cpu_seconds": 8.136588,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 6249,
+              "path": "generated/handoff_1783/workers/stage1-en-bank11.repair.json",
+              "sha256": "2b7c877932f8a66206201ba86825e49dd12aad490f607058a5d6d415d96c9f01"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 31.283393,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.100031,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 53,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank11.repair.1795621217146683000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 386695168,
+              "peak_sampled_lifetime_footprint_bytes": 325354264,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.669086,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.12407,
+        "replay": null,
+        "root_cpu_seconds": 8.545016,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 4352,
+              "path": "generated/handoff_1783/workers/stage1-en-bank12.repair.json",
+              "sha256": "fbdf671a6c6cbaa4a1982ba4600081187adc171430d34b3538aefc72f8487c96"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 32.113984,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.12407,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 54,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank12.repair.1795621257798387000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 358875136,
+              "peak_sampled_lifetime_footprint_bytes": 318194456,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1007,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.844195,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 930,
+        "reader_cpu_seconds": 30.13193,
+        "replay": null,
+        "root_cpu_seconds": 8.712265,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 4426,
+              "path": "generated/handoff_1783/workers/stage1-en-bank13.repair.json",
+              "sha256": "f409cd8f17c3f776576e64b20f284c57b31254bd9e0df1ccad014472800a5813"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 31.862353,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.13193,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 54,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank13.repair.1795621299525216000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 365658112,
+              "peak_sampled_lifetime_footprint_bytes": 324977432,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          16,
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.620819,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 917,
+        "reader_cpu_seconds": 30.088617,
+        "replay": null,
+        "root_cpu_seconds": 8.532202,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 6724,
+              "path": "generated/handoff_1783/workers/stage1-en-bank14.repair.json",
+              "sha256": "844b4b2eedb0ab0d87bae6810b77549c1236677b314e978a945fe9ad89fde156"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 30.979361,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.088617,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 52,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank14.repair.1795621340793541000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 389332992,
+              "peak_sampled_lifetime_footprint_bytes": 348652312,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.572854,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.108085,
+        "replay": null,
+        "root_cpu_seconds": 8.464769,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 5560,
+              "path": "generated/handoff_1783/workers/stage1-en-bank15.repair.json",
+              "sha256": "d529b8a95e4f986cb78aa5bef082a85174204e9f4786720685f40412dfe15ecc"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 31.023054,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.108085,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 52,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank15.repair.1795621381076313000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 365936640,
+              "peak_sampled_lifetime_footprint_bytes": 325829400,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.599126,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.118537,
+        "replay": null,
+        "root_cpu_seconds": 8.480589,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 2716,
+              "path": "generated/handoff_1783/workers/stage1-en-bank16.repair.json",
+              "sha256": "8561b2afb01a8103e216ee4dc577236133dc99f10604855cdc3f59e27113ea88"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 31.897098,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.118537,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 56,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank16.repair.1795621421414962000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 354926592,
+              "peak_sampled_lifetime_footprint_bytes": 329581336,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 39.03126,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.104887,
+        "replay": null,
+        "root_cpu_seconds": 8.926373,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 5803,
+              "path": "generated/handoff_1783/workers/stage1-en-bank17.repair.json",
+              "sha256": "a17d353c895ed59cbabd27ff3a055f1bea0a9427721036562ed11c9b2cbd174a"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 31.681653,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.104887,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 52,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank17.repair.1795621463322489000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 386629632,
+              "peak_sampled_lifetime_footprint_bytes": 346473240,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1001,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.751593,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1,
+            16
+          ],
+          "used_site_errors": 2,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 926,
+        "reader_cpu_seconds": 30.105708,
+        "replay": null,
+        "root_cpu_seconds": 8.645885,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 6426,
+              "path": "generated/handoff_1783/workers/stage1-en-bank18.repair.json",
+              "sha256": "d065995136b3dba41e7a612f7de88e18f228dcab5a163f75f384a90afdf12c16"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 31.642594,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.105708,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 53,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank18.repair.1795621504128697000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 294535168,
+              "peak_sampled_lifetime_footprint_bytes": 270074576,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 998,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.871271,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1,
+            6
+          ],
+          "used_site_errors": 2,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 923,
+        "reader_cpu_seconds": 30.12275,
+        "replay": null,
+        "root_cpu_seconds": 8.748521,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 5704,
+              "path": "generated/handoff_1783/workers/stage1-en-bank19.repair.json",
+              "sha256": "57fc58444a45dc2c6a3648e2c4225edb68de2afffdbe595c3bf36c6683bd09b2"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 32.74767,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.12275,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 54,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank19.repair.1795621545647241000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 292503552,
+              "peak_sampled_lifetime_footprint_bytes": 272515816,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      },
+      {
+        "archive_hits": 1006,
+        "archive_rows_outside_v4w": [
+          22
+        ],
+        "certified": false,
+        "cpu_seconds": 38.35237,
+        "layout_grade": {
+          "equivalent_layout": false,
+          "rotation": 15,
+          "unused_set_errors": 2,
+          "used_error_letters": [
+            1
+          ],
+          "used_site_errors": 1,
+          "used_sites": 24
+        },
+        "legal_hint_hits": 929,
+        "reader_cpu_seconds": 30.148637,
+        "replay": null,
+        "root_cpu_seconds": 8.203733,
+        "status": "TIME_CAP",
+        "trials": {
+          "repair": {
+            "output": {
+              "bytes": 3833,
+              "path": "generated/handoff_1783/workers/stage1-en-bank20.repair.json",
+              "sha256": "2211ae1bd2b1e5eca5f95e6720e14004dfc4d3db00cd2ddd3d010d6f8cc85d9c"
+            },
+            "status": "CPU_CAP",
+            "timing": {
+              "awake_seconds": 32.526468,
+              "cap_cpu_seconds": 30,
+              "cpu_seconds": 30.148637,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 56,
+              "free_bytes_before": 144588800000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=30.000000",
+              "log": {
+                "bytes": 100,
+                "path": "generated/handoff_1783/workers/stage1-en-bank20.repair.1795621587966478000.log",
+                "sha256": "2d019cf2aedb251e8393019977fd8e16b28907ea209d113639edd19d062f38ea"
+              },
+              "peak_rss_bytes": 298057728,
+              "peak_sampled_lifetime_footprint_bytes": 316916504,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": -27,
+              "status": "CPU_CAP"
+            }
+          }
+        },
+        "witness": null
+      }
+    ]
+  },
+  "awake_seconds": 3634.114,
+  "controls": {
+    "shuffle": {
+      "certified": false,
+      "cpu_seconds": 2.316464,
+      "frozen_input": {
+        "bytes": 20200,
+        "path": "generated/handoff_1783/inputs/stage1-en-shuffle.infer.json",
+        "sha256": "46d7e5a6a20a92026bb7d35d3e3e3534168bfcd689cddb872a44cae5980f5d09"
+      },
+      "layout": {
+        "candidates": [],
+        "status": "PROVED_KEYLESS",
+        "witness": {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rule": "same glyph, different readers",
+          "shared_clocks": 0
+        }
+      },
+      "layout_timing": {
+        "awake_seconds": 2.506287,
+        "cap_cpu_seconds": 35,
+        "cpu_seconds": 2.316464,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 5,
+        "free_bytes_before": 144588800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=35.000000",
+        "log": {
+          "bytes": 100,
+          "path": "generated/handoff_1783/workers/stage1-en-shuffle-layout.1795619508421053000.log",
+          "sha256": "529dbeee8ffd8620a9221d3782f7d9b7c7cdbf06b22cbc02b069e9a9b0fb8d96"
+        },
+        "peak_rss_bytes": 62783488,
+        "peak_sampled_lifetime_footprint_bytes": 48677392,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "status": "PROVED_KEYLESS"
+    },
+    "wrong_bank": {
+      "certified": false,
+      "changed": [
+        19,
+        24
+      ],
+      "cpu_seconds": 8.033048,
+      "layout_grade": {
+        "equivalent_layout": false,
+        "rotation": 0,
+        "unused_set_errors": 0,
+        "used_error_letters": [
+          19,
+          24
+        ],
+        "used_site_errors": 2,
+        "used_sites": 21
+      },
+      "prefix_hard_conflicts": 5,
+      "proposal_cpu_seconds": 0,
+      "reader_cpu_seconds": 0,
+      "root_timing": {
+        "awake_seconds": 8.49137,
+        "cap_cpu_seconds": 90,
+        "cpu_seconds": 8.033048,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 15,
+        "free_bytes_before": 144588800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=90.000000",
+        "log": {
+          "bytes": 100,
+          "path": "generated/handoff_1783/workers/stage1-fi-wrong-root.1795619511350748000.log",
+          "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+        },
+        "peak_rss_bytes": 167100416,
+        "peak_sampled_lifetime_footprint_bytes": 126468720,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "seed": 178316,
+      "starts": 0,
+      "status": "PROVED_KEYLESS"
+    }
+  },
+  "remaining_awake_seconds": 8965.886,
+  "selected_layout": {
+    "equivalent_layout": false,
+    "rotation": 30,
+    "unused_set_errors": 4,
+    "used_error_letters": [],
+    "used_site_errors": 0,
+    "used_sites": 21
+  },
+  "stage_remaining_awake_seconds": 2304.106,
+  "status": "PASS",
+  "supplied_840": {
+    "certified": true,
+    "cpu_seconds": 1154.141168,
+    "grade": {
+      "correct": 1027,
+      "hidden_correct": 187,
+      "planted": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualifies": true,
+      "recovered": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "residuals": [],
+      "same_ciphertext": true,
+      "text_sha256": "fc8f092e610e77010d396697b516306b9e9cd70c8c50b1b206f4e480aa394fbc"
+    },
+    "proposal_cpu_seconds": 1135.734647,
+    "reader_cpu_seconds": 10.339161,
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true,
+      "text_sha256": "fc8f092e610e77010d396697b516306b9e9cd70c8c50b1b206f4e480aa394fbc"
+    },
+    "root_timing": {
+      "awake_seconds": 8.665561,
+      "cap_cpu_seconds": 90,
+      "cpu_seconds": 8.06736,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "footprint_samples": 15,
+      "free_bytes_before": 144588800000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=90.000000",
+      "log": {
+        "bytes": 100,
+        "path": "generated/handoff_1783/workers/stage1-fi-840-root.1795619519881017000.log",
+        "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+      },
+      "peak_rss_bytes": 179552256,
+      "peak_sampled_lifetime_footprint_bytes": 138871408,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "selected_start": 18,
+    "split": {
+      "root_masks": {
+        "checked": 62250,
+        "compatible": true
+      },
+      "rows_in_selected_menu": 21,
+      "selected_menu_ranks": {
+        "0": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "24": 1,
+        "26": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "stricter_law": {
+        "excluded_rows": [],
+        "excluded_used_rows": 0,
+        "total_used_rows": 21,
+        "used_rows": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          24,
+          26
+        ]
+      },
+      "used_rows": 21
+    },
+    "starts": 19,
+    "status": "CERTIFIED",
+    "supplied_hits": 840,
+    "trials": {
+      "repair": {
+        "output": {
+          "bytes": 40806,
+          "path": "generated/handoff_1783/workers/stage1-fi-840.repair.json",
+          "sha256": "8a6223d35ea32a831bfb2248308135ce19e997354be13656be608954378bb328"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 10.961942,
+          "cap_cpu_seconds": 360,
+          "cpu_seconds": 10.339161,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 19,
+          "free_bytes_before": 144588800000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=360.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/handoff_1783/workers/stage1-fi-840.repair.1795620688913952000.log",
+            "sha256": "98cd0677be2054f46ec1a33a9a1cbdd908dc177cb6b55073ee3513c1270f85a2"
+          },
+          "peak_rss_bytes": 631865344,
+          "peak_sampled_lifetime_footprint_bytes": 591299496,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      }
+    },
+    "witness": {
+      "bytes": 33168,
+      "path": "generated/handoff_1783/workers/stage1-fi-840.witness.json",
+      "sha256": "bc2854b95e6ceed835c9aa1b62047aa1f081d2cbe56e7eee3ea3084f308ae35d"
+    }
+  },
+  "supplied_whole": null,
+  "utc": "2026-11-25T15:48:22.105+00:00"
+}
