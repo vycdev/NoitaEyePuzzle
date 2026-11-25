@@ -1,0 +1,76 @@
+{
+  "awake_seconds": 2181.883,
+  "counts": {
+    "calls": 383
+  },
+  "cpu_seconds": 599.421754,
+  "formula": {
+    "clauses": 9010576,
+    "literals": 25542356,
+    "variables": 1569389
+  },
+  "inputs": {
+    "packet": {
+      "bytes": 22398,
+      "path": "generated/portsym_1792/packets/fresh-en.packet.json",
+      "sha256": "0239856be74bbde2ab9fcccfb582aee29f9aa21ebd33511750575c3c3e10ddf2"
+    },
+    "proposal": {
+      "bytes": 3360360,
+      "path": "generated/portsym_1792/workers/fresh-en.start18.json",
+      "sha256": "33b356abab7b424931ce219760b7ab94b3e8e2f7f2ee9a00729664940d2d9718"
+    }
+  },
+  "output": {
+    "bytes": 520,
+    "path": "generated/anonrare_1793/workers/stage1-1792-en.json",
+    "sha256": "5f1782cbcaaf8d0a4ceec2be8115af753758b2ccf091bfbcd7c67cdf00fee15b"
+  },
+  "plan": {
+    "bytes": 895,
+    "path": "results/anonrare_1793_20261125/DEVELOPMENT_PLAN.json",
+    "sha256": "f755161f52eb47938653645666f8ffb6973571382019f4850622ffc9b37c2158"
+  },
+  "rare": [
+    9,
+    16,
+    21,
+    23,
+    25
+  ],
+  "remaining_awake_seconds": 10418.117,
+  "rows_left": null,
+  "sat": {
+    "conflicts": 176093,
+    "decisions": 1952102,
+    "propagations": 1341831757,
+    "restarts": 19396
+  },
+  "status": "TIME_CAP",
+  "timing": {
+    "awake_seconds": 656.187439,
+    "cap_cpu_seconds": 598.75,
+    "cpu_seconds": 599.421754,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 133939200000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=598.750000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/anonrare_1793/workers/stage1-1792-en.1795639532691020000.log",
+      "sha256": "7436726a0258070740a85d508f45af94f83b8cee6040082044b3aee4ab46ff99"
+    },
+    "peak_rss_bytes": 4161748992,
+    "peak_sampled_footprint_bytes": 3072527792,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "topology": {
+    "collapsed": 37,
+    "emissions": 918,
+    "local_moves": 302,
+    "transports": 872
+  },
+  "utc": "2026-11-25T20:56:28.893+00:00"
+}

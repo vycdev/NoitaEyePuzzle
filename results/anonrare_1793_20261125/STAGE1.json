@@ -1,0 +1,527 @@
+{
+  "awake_seconds": 5334.769,
+  "cases": {
+    "1753-en1": {
+      "awake_seconds": 4111.34,
+      "counts": {
+        "calls": 443
+      },
+      "cpu_seconds": 599.325265,
+      "formula": {
+        "clauses": 8970676,
+        "literals": 25404974,
+        "variables": 1566448
+      },
+      "grade": {
+        "absent_common_rows": [],
+        "correct": null,
+        "messages": 0,
+        "miss": "search cap",
+        "planted_relaxation_feasible": true,
+        "qualifies": false
+      },
+      "inputs": {
+        "packet": {
+          "bytes": 22361,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/bracket83_1749/solver/en1.packet.json",
+          "sha256": "5b385e6594ffc9450b627ad7abc890c6b9f43a57c1ecfc7347b809b1b7cd29cd"
+        },
+        "proposal": {
+          "bytes": 3360167,
+          "path": "generated/soundsym_1786/workers/1753-en1.sound-proposal.json",
+          "sha256": "5c0d531e31778f23832ffdfbf3a8bfdf762df7550932bd9761f6556f42c0e7da"
+        }
+      },
+      "output": {
+        "bytes": 518,
+        "path": "generated/anonrare_1793/workers/stage1-1753-en1.json",
+        "sha256": "411fb19b5b0bb0f6cc93bb45ad89a7d933ab5ffc20fabb669e00d4d566007fb8"
+      },
+      "plan": {
+        "bytes": 895,
+        "path": "results/anonrare_1793_20261125/DEVELOPMENT_PLAN.json",
+        "sha256": "f755161f52eb47938653645666f8ffb6973571382019f4850622ffc9b37c2158"
+      },
+      "rare": [
+        1,
+        9,
+        16,
+        23,
+        25
+      ],
+      "remaining_awake_seconds": 8488.66,
+      "rows_left": null,
+      "sat": {
+        "conflicts": 207492,
+        "decisions": 2292305,
+        "propagations": 1353351740,
+        "restarts": 20952
+      },
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 613.597525,
+        "cap_cpu_seconds": 598.75,
+        "cpu_seconds": 599.325265,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 133529600000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=598.750000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/anonrare_1793/workers/stage1-1753-en1.1795641504750889000.log",
+          "sha256": "7436726a0258070740a85d508f45af94f83b8cee6040082044b3aee4ab46ff99"
+        },
+        "peak_rss_bytes": 4809883648,
+        "peak_sampled_footprint_bytes": 3166572480,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "topology": {
+        "collapsed": 41,
+        "emissions": 918,
+        "local_moves": 304,
+        "transports": 868
+      },
+      "utc": "2026-11-25T21:28:38.361+00:00"
+    },
+    "1753-en1-shuffle": {
+      "awake_seconds": 5330.057,
+      "counts": {
+        "calls": 439
+      },
+      "cpu_seconds": 599.36007,
+      "formula": {
+        "clauses": 8970676,
+        "literals": 25404974,
+        "variables": 1566448
+      },
+      "grade": {
+        "has_key": false,
+        "keyless": true
+      },
+      "inputs": {
+        "packet": {
+          "bytes": 22361,
+          "path": "generated/symrow_1785/packets/1753-en1-shuffle.packet.json",
+          "sha256": "35d48e6e0174d6384e8342e04765e9f5d5c26a3afc45d2f5950740953094d4c1"
+        },
+        "proposal": {
+          "bytes": 3360167,
+          "path": "generated/soundsym_1786/workers/1753-en1.sound-proposal.json",
+          "sha256": "5c0d531e31778f23832ffdfbf3a8bfdf762df7550932bd9761f6556f42c0e7da"
+        }
+      },
+      "output": {
+        "bytes": 526,
+        "path": "generated/anonrare_1793/workers/stage1-1753-en1-shuffle.json",
+        "sha256": "3408fde8e998ef73045f666b4253949c2a9b6a5f06cc3871d68d072578487ed4"
+      },
+      "plan": {
+        "bytes": 895,
+        "path": "results/anonrare_1793_20261125/DEVELOPMENT_PLAN.json",
+        "sha256": "f755161f52eb47938653645666f8ffb6973571382019f4850622ffc9b37c2158"
+      },
+      "rare": [
+        1,
+        9,
+        16,
+        23,
+        25
+      ],
+      "remaining_awake_seconds": 7269.943,
+      "rows_left": null,
+      "sat": {
+        "conflicts": 206353,
+        "decisions": 1490682,
+        "propagations": 1215623696,
+        "restarts": 20227
+      },
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 611.635715,
+        "cap_cpu_seconds": 598.75,
+        "cpu_seconds": 599.36007,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 133120000000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=598.750000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/anonrare_1793/workers/stage1-1753-en1-shuffle.1795642725435082000.log",
+          "sha256": "7436726a0258070740a85d508f45af94f83b8cee6040082044b3aee4ab46ff99"
+        },
+        "peak_rss_bytes": 3981459456,
+        "peak_sampled_footprint_bytes": 3750629024,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "topology": {
+        "collapsed": 41,
+        "emissions": 918,
+        "local_moves": 304,
+        "transports": 868
+      },
+      "utc": "2026-11-25T21:48:57.083+00:00"
+    },
+    "1753-fi1": {
+      "awake_seconds": 3497.721,
+      "counts": {
+        "calls": 476
+      },
+      "cpu_seconds": 599.605528,
+      "formula": {
+        "clauses": 8540251,
+        "literals": 24128817,
+        "variables": 1507932
+      },
+      "grade": {
+        "absent_common_rows": [],
+        "correct": null,
+        "messages": 0,
+        "miss": "search cap",
+        "planted_relaxation_feasible": true,
+        "qualifies": false
+      },
+      "inputs": {
+        "packet": {
+          "bytes": 22352,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/generated/bracket83_1749/solver/fi1.packet.json",
+          "sha256": "239a6a4383a6d1e46c902e2bac9504d325bea07e23b56bf236b93af4f14596be"
+        },
+        "proposal": {
+          "bytes": 3360245,
+          "path": "generated/soundsym_1786/workers/1753-fi1.sound-proposal.json",
+          "sha256": "fe24f2a201efceb25c06bd387a6ce1302280fc87c725ad27afc0ae8d0039ec80"
+        }
+      },
+      "output": {
+        "bytes": 548,
+        "path": "generated/anonrare_1793/workers/stage1-1753-fi1.json",
+        "sha256": "0f41d25fdf354f35fcf0054cefcf029dd8bfbe27087cb6d2d191020e2076ec6c"
+      },
+      "plan": {
+        "bytes": 895,
+        "path": "results/anonrare_1793_20261125/DEVELOPMENT_PLAN.json",
+        "sha256": "f755161f52eb47938653645666f8ffb6973571382019f4850622ffc9b37c2158"
+      },
+      "rare": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "remaining_awake_seconds": 9102.279,
+      "rows_left": null,
+      "sat": {
+        "conflicts": 222238,
+        "decisions": 1174103,
+        "propagations": 1185009140,
+        "restarts": 18614
+      },
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 647.692532,
+        "cap_cpu_seconds": 598.75,
+        "cpu_seconds": 599.605528,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 133529600000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=598.750000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/anonrare_1793/workers/stage1-1753-fi1.1795640857032773000.log",
+          "sha256": "7436726a0258070740a85d508f45af94f83b8cee6040082044b3aee4ab46ff99"
+        },
+        "peak_rss_bytes": 3801448448,
+        "peak_sampled_footprint_bytes": 2541685856,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "topology": {
+        "collapsed": 99,
+        "emissions": 930,
+        "local_moves": 302,
+        "transports": 822
+      },
+      "utc": "2026-11-25T21:18:24.739+00:00"
+    },
+    "1792-en": {
+      "awake_seconds": 2181.883,
+      "counts": {
+        "calls": 383
+      },
+      "cpu_seconds": 599.421754,
+      "formula": {
+        "clauses": 9010576,
+        "literals": 25542356,
+        "variables": 1569389
+      },
+      "grade": {
+        "absent_common_rows": [],
+        "correct": null,
+        "messages": 0,
+        "miss": "search cap",
+        "planted_relaxation_feasible": true,
+        "qualifies": false
+      },
+      "inputs": {
+        "packet": {
+          "bytes": 22398,
+          "path": "generated/portsym_1792/packets/fresh-en.packet.json",
+          "sha256": "0239856be74bbde2ab9fcccfb582aee29f9aa21ebd33511750575c3c3e10ddf2"
+        },
+        "proposal": {
+          "bytes": 3360360,
+          "path": "generated/portsym_1792/workers/fresh-en.start18.json",
+          "sha256": "33b356abab7b424931ce219760b7ab94b3e8e2f7f2ee9a00729664940d2d9718"
+        }
+      },
+      "output": {
+        "bytes": 520,
+        "path": "generated/anonrare_1793/workers/stage1-1792-en.json",
+        "sha256": "5f1782cbcaaf8d0a4ceec2be8115af753758b2ccf091bfbcd7c67cdf00fee15b"
+      },
+      "plan": {
+        "bytes": 895,
+        "path": "results/anonrare_1793_20261125/DEVELOPMENT_PLAN.json",
+        "sha256": "f755161f52eb47938653645666f8ffb6973571382019f4850622ffc9b37c2158"
+      },
+      "rare": [
+        9,
+        16,
+        21,
+        23,
+        25
+      ],
+      "remaining_awake_seconds": 10418.117,
+      "rows_left": null,
+      "sat": {
+        "conflicts": 176093,
+        "decisions": 1952102,
+        "propagations": 1341831757,
+        "restarts": 19396
+      },
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 656.187439,
+        "cap_cpu_seconds": 598.75,
+        "cpu_seconds": 599.421754,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 133939200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=598.750000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/anonrare_1793/workers/stage1-1792-en.1795639532691020000.log",
+          "sha256": "7436726a0258070740a85d508f45af94f83b8cee6040082044b3aee4ab46ff99"
+        },
+        "peak_rss_bytes": 4161748992,
+        "peak_sampled_footprint_bytes": 3072527792,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "topology": {
+        "collapsed": 37,
+        "emissions": 918,
+        "local_moves": 302,
+        "transports": 872
+      },
+      "utc": "2026-11-25T20:56:28.893+00:00"
+    },
+    "1792-en-shuffle": {
+      "awake_seconds": 4718.406,
+      "counts": {
+        "calls": 461
+      },
+      "cpu_seconds": 599.273685,
+      "formula": {
+        "clauses": 9010576,
+        "literals": 25542356,
+        "variables": 1569389
+      },
+      "grade": {
+        "has_key": false,
+        "keyless": true
+      },
+      "inputs": {
+        "packet": {
+          "bytes": 22398,
+          "path": "generated/anonrare_1793/packets/1792-en-shuffle.packet.json",
+          "sha256": "dcf4178632f10cd95116548b216ef1a289fa0a4eb6444ba9b1f270aaa517340d"
+        },
+        "proposal": {
+          "bytes": 3360360,
+          "path": "generated/portsym_1792/workers/fresh-en.start18.json",
+          "sha256": "33b356abab7b424931ce219760b7ab94b3e8e2f7f2ee9a00729664940d2d9718"
+        }
+      },
+      "output": {
+        "bytes": 518,
+        "path": "generated/anonrare_1793/workers/stage1-1792-en-shuffle.json",
+        "sha256": "ab230f6298e02ca064f127d3c61492dd8f643fad86ef109c304f85ed6a0763c4"
+      },
+      "plan": {
+        "bytes": 895,
+        "path": "results/anonrare_1793_20261125/DEVELOPMENT_PLAN.json",
+        "sha256": "f755161f52eb47938653645666f8ffb6973571382019f4850622ffc9b37c2158"
+      },
+      "rare": [
+        9,
+        16,
+        21,
+        23,
+        25
+      ],
+      "remaining_awake_seconds": 7881.594,
+      "rows_left": null,
+      "sat": {
+        "conflicts": 216338,
+        "decisions": 938641,
+        "propagations": 1318560097,
+        "restarts": 19775
+      },
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 607.052867,
+        "cap_cpu_seconds": 598.75,
+        "cpu_seconds": 599.273685,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 133529600000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=598.750000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/anonrare_1793/workers/stage1-1792-en-shuffle.1795642118371207000.log",
+          "sha256": "7436726a0258070740a85d508f45af94f83b8cee6040082044b3aee4ab46ff99"
+        },
+        "peak_rss_bytes": 4410228736,
+        "peak_sampled_footprint_bytes": 2988068224,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "topology": {
+        "collapsed": 37,
+        "emissions": 918,
+        "local_moves": 302,
+        "transports": 872
+      },
+      "utc": "2026-11-25T21:38:45.430+00:00"
+    },
+    "1792-fi": {
+      "awake_seconds": 2850.005,
+      "counts": {
+        "calls": 502
+      },
+      "cpu_seconds": 599.465378,
+      "formula": {
+        "clauses": 8418395,
+        "literals": 23753384,
+        "variables": 1491589
+      },
+      "grade": {
+        "absent_common_rows": [],
+        "correct": null,
+        "messages": 0,
+        "miss": "search cap",
+        "planted_relaxation_feasible": true,
+        "qualifies": false
+      },
+      "inputs": {
+        "packet": {
+          "bytes": 22371,
+          "path": "generated/portsym_1792/packets/fresh-fi.packet.json",
+          "sha256": "b20f6d8b2d4ffbe3b0fe77ae8ff7e2736eae7065c798414bd8e3d11607d66192"
+        },
+        "proposal": {
+          "bytes": 3360358,
+          "path": "generated/portsym_1792/workers/fresh-fi.start18.json",
+          "sha256": "345c3fc0048d13ab43c0ddd374dbf5c4dc101247a0eeadf03e802c10b1710bce"
+        }
+      },
+      "output": {
+        "bytes": 549,
+        "path": "generated/anonrare_1793/workers/stage1-1792-fi.json",
+        "sha256": "5b1c41c4b7a5eb4ce58481536f518f2fed2fa21249f9a9f5fa0e9dee4cb04a1f"
+      },
+      "plan": {
+        "bytes": 895,
+        "path": "results/anonrare_1793_20261125/DEVELOPMENT_PLAN.json",
+        "sha256": "f755161f52eb47938653645666f8ffb6973571382019f4850622ffc9b37c2158"
+      },
+      "rare": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "remaining_awake_seconds": 9749.995,
+      "rows_left": null,
+      "sat": {
+        "conflicts": 234490,
+        "decisions": 3705741,
+        "propagations": 1173894442,
+        "restarts": 25733
+      },
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 668.099128,
+        "cap_cpu_seconds": 598.75,
+        "cpu_seconds": 599.465378,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 133529600000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=598.750000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/anonrare_1793/workers/stage1-1792-fi.1795640188904364000.log",
+          "sha256": "7436726a0258070740a85d508f45af94f83b8cee6040082044b3aee4ab46ff99"
+        },
+        "peak_rss_bytes": 3961028608,
+        "peak_sampled_footprint_bytes": 2893532472,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "topology": {
+        "collapsed": 100,
+        "emissions": 918,
+        "local_moves": 301,
+        "transports": 809
+      },
+      "utc": "2026-11-25T21:07:37.020+00:00"
+    }
+  },
+  "cpu_seconds": 3601.827285,
+  "decisions": {
+    "bytes": 1619,
+    "path": "results/anonrare_1793_20261125/STAGE1_DECISIONS.json",
+    "sha256": "3e74aa70ff5eb74a5b0916eea809756585c1b8bc240beabe5b6bac3af72042ef"
+  },
+  "plan": {
+    "bytes": 895,
+    "path": "results/anonrare_1793_20261125/DEVELOPMENT_PLAN.json",
+    "sha256": "f755161f52eb47938653645666f8ffb6973571382019f4850622ffc9b37c2158"
+  },
+  "qualified": 0,
+  "reader_cpu_seconds": 3596.45168,
+  "remaining_awake_seconds": 7265.231,
+  "sealed_at": "2026-11-25T21:48:57.096+00:00",
+  "shuffles_keyless": 2,
+  "status": "DID_NOT_PASS",
+  "utc": "2026-11-25T21:49:01.796+00:00"
+}

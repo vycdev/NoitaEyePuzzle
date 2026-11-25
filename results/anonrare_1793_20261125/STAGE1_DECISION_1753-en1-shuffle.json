@@ -1,0 +1,76 @@
+{
+  "awake_seconds": 5330.057,
+  "counts": {
+    "calls": 439
+  },
+  "cpu_seconds": 599.36007,
+  "formula": {
+    "clauses": 8970676,
+    "literals": 25404974,
+    "variables": 1566448
+  },
+  "inputs": {
+    "packet": {
+      "bytes": 22361,
+      "path": "generated/symrow_1785/packets/1753-en1-shuffle.packet.json",
+      "sha256": "35d48e6e0174d6384e8342e04765e9f5d5c26a3afc45d2f5950740953094d4c1"
+    },
+    "proposal": {
+      "bytes": 3360167,
+      "path": "generated/soundsym_1786/workers/1753-en1.sound-proposal.json",
+      "sha256": "5c0d531e31778f23832ffdfbf3a8bfdf762df7550932bd9761f6556f42c0e7da"
+    }
+  },
+  "output": {
+    "bytes": 526,
+    "path": "generated/anonrare_1793/workers/stage1-1753-en1-shuffle.json",
+    "sha256": "3408fde8e998ef73045f666b4253949c2a9b6a5f06cc3871d68d072578487ed4"
+  },
+  "plan": {
+    "bytes": 895,
+    "path": "results/anonrare_1793_20261125/DEVELOPMENT_PLAN.json",
+    "sha256": "f755161f52eb47938653645666f8ffb6973571382019f4850622ffc9b37c2158"
+  },
+  "rare": [
+    1,
+    9,
+    16,
+    23,
+    25
+  ],
+  "remaining_awake_seconds": 7269.943,
+  "rows_left": null,
+  "sat": {
+    "conflicts": 206353,
+    "decisions": 1490682,
+    "propagations": 1215623696,
+    "restarts": 20227
+  },
+  "status": "TIME_CAP",
+  "timing": {
+    "awake_seconds": 611.635715,
+    "cap_cpu_seconds": 598.75,
+    "cpu_seconds": 599.36007,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 133120000000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=598.750000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/anonrare_1793/workers/stage1-1753-en1-shuffle.1795642725435082000.log",
+      "sha256": "7436726a0258070740a85d508f45af94f83b8cee6040082044b3aee4ab46ff99"
+    },
+    "peak_rss_bytes": 3981459456,
+    "peak_sampled_footprint_bytes": 3750629024,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "topology": {
+    "collapsed": 41,
+    "emissions": 918,
+    "local_moves": 304,
+    "transports": 868
+  },
+  "utc": "2026-11-25T21:48:57.083+00:00"
+}
