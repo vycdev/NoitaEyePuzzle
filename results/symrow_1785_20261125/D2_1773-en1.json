@@ -1,0 +1,93 @@
+{
+  "attempts": [
+    {
+      "arm": "incumbents",
+      "calls": 37,
+      "cnf": {
+        "clauses": 685500,
+        "literals": 1901781,
+        "variables": 107748
+      },
+      "cpu_seconds": 30.462835000000002,
+      "models": 3,
+      "replay_failures": 3,
+      "sat": {
+        "conflicts": 8310,
+        "decisions": 152691,
+        "propagations": 67149793,
+        "restarts": 824
+      },
+      "status": "ARM_CPU_CAP",
+      "topology": {
+        "collapsed_suffix_links": 1,
+        "compact_swap_links": 33,
+        "emissions": 687,
+        "mux_routes": 32,
+        "prefix_decks": 1,
+        "prefix_links": 0,
+        "prefix_states": 645,
+        "suffix_links": 33
+      }
+    },
+    {
+      "arm": "saved-menus",
+      "calls": 84,
+      "cnf": {
+        "clauses": 4300143,
+        "literals": 12358118,
+        "variables": 508985
+      },
+      "models": 1,
+      "replay_failures": 1,
+      "sat": {
+        "conflicts": 21265,
+        "decisions": 178300,
+        "propagations": 65126091,
+        "restarts": 889
+      },
+      "topology": {
+        "compact_direct_links": 605,
+        "compact_swap_links": 20,
+        "emissions": 674,
+        "mux_routes": 20,
+        "prefix_decks": 605,
+        "prefix_links": 604,
+        "prefix_states": 645,
+        "suffix_links": 21
+      }
+    }
+  ],
+  "awake_seconds": 2441.772,
+  "cpu_seconds": 118.311946,
+  "output": {
+    "bytes": 1387,
+    "path": "generated/symrow_1785/workers/1773-en1.S2.json",
+    "sha256": "c3a235454f0640b51477d5ef8debf5a151eafb8dc120616e3977d8cb77545ab0"
+  },
+  "remaining_awake_seconds": 11958.228,
+  "selected": [
+    23,
+    9
+  ],
+  "status": "TIME_CAP",
+  "timing": {
+    "awake_seconds": 120.037519,
+    "cap_cpu_seconds": 118,
+    "cpu_seconds": 118.311946,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 144179200000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=118.000000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/symrow_1785/workers/1773-en1.S2.1795623013725135000.log",
+      "sha256": "19b005e4cdf8fa2acf7a0360946ed2c86b5c300fd0ee4b5a852bac9e936b16cb"
+    },
+    "peak_rss_bytes": 2369765376,
+    "peak_sampled_footprint_bytes": 1454901432,
+    "reaped": true,
+    "returncode": -27,
+    "status": "CPU_CAP"
+  },
+  "utc": "2026-11-25T16:12:13.767+00:00"
+}

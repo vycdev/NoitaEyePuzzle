@@ -1,0 +1,95 @@
+{
+  "attempts": [
+    {
+      "arm": "incumbents",
+      "calls": 2,
+      "cnf": {
+        "clauses": 274300,
+        "literals": 744661,
+        "variables": 44901
+      },
+      "cpu_seconds": 8.82821,
+      "models": 1,
+      "replay_failures": 2,
+      "sat": {
+        "conflicts": 242,
+        "decisions": 7943,
+        "propagations": 51556,
+        "restarts": 0
+      },
+      "status": "UNSAT",
+      "topology": {
+        "collapsed_suffix_links": 29,
+        "compact_swap_links": 12,
+        "emissions": 652,
+        "mux_routes": 11,
+        "prefix_decks": 1,
+        "prefix_links": 0,
+        "prefix_states": 603,
+        "suffix_links": 12
+      }
+    },
+    {
+      "arm": "saved-menus",
+      "calls": 96,
+      "cnf": {
+        "clauses": 4218179,
+        "literals": 12174979,
+        "variables": 491547
+      },
+      "cpu_seconds": 86.237942,
+      "models": 1,
+      "replay_failures": 2,
+      "sat": {
+        "conflicts": 24003,
+        "decisions": 178863,
+        "propagations": 74045979,
+        "restarts": 1052
+      },
+      "status": "UNSAT",
+      "topology": {
+        "collapsed_suffix_links": 1,
+        "compact_direct_links": 570,
+        "compact_swap_links": 32,
+        "emissions": 652,
+        "mux_routes": 32,
+        "prefix_decks": 563,
+        "prefix_links": 562,
+        "prefix_states": 603,
+        "suffix_links": 40
+      }
+    }
+  ],
+  "awake_seconds": 784.75,
+  "cpu_seconds": 96.912882,
+  "output": {
+    "bytes": 1455,
+    "path": "generated/symrow_1785/workers/1753-en1.S1.json",
+    "sha256": "3f8a5ae1e5d0174c6573216f03c7deca2fef60a91f9cba8aa564b9d2f4ed3481"
+  },
+  "remaining_awake_seconds": 13615.25,
+  "selected": [
+    16
+  ],
+  "status": "RESTRICTED_UNSAT",
+  "timing": {
+    "awake_seconds": 101.63224,
+    "cap_cpu_seconds": 358,
+    "cpu_seconds": 96.912882,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 144588800000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=358.000000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/symrow_1785/workers/1753-en1.S1.1795621375114826000.log",
+      "sha256": "501fdd2cb912ed08818f3030f4a5496ae0feacb5a99c9dfa2f738f1e60cd3519"
+    },
+    "peak_rss_bytes": 1662533632,
+    "peak_sampled_footprint_bytes": 1882720296,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T15:44:36.749+00:00"
+}

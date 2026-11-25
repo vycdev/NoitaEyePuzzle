@@ -1,0 +1,92 @@
+{
+  "attempts": [
+    {
+      "arm": "incumbents",
+      "calls": 4,
+      "cnf": {
+        "clauses": 310166,
+        "literals": 694576,
+        "variables": 67645
+      },
+      "cpu_seconds": 9.949347999999999,
+      "models": 1,
+      "replay_failures": 5,
+      "sat": {
+        "conflicts": 726,
+        "decisions": 45958,
+        "propagations": 192051,
+        "restarts": 0
+      },
+      "status": "UNSAT",
+      "topology": {
+        "collapsed_suffix_links": 20,
+        "emissions": 631,
+        "prefix_decks": 1,
+        "prefix_links": 0,
+        "prefix_states": 603
+      }
+    },
+    {
+      "arm": "saved-menus",
+      "calls": 83,
+      "cnf": {
+        "clauses": 5470070,
+        "literals": 15924166,
+        "variables": 667030
+      },
+      "models": 2,
+      "replay_failures": 8,
+      "sat": {
+        "conflicts": 20712,
+        "decisions": 799453,
+        "propagations": 116919224,
+        "restarts": 1043
+      },
+      "topology": {
+        "collapsed_suffix_links": 3,
+        "compact_direct_links": 516,
+        "compact_swap_links": 119,
+        "emissions": 739,
+        "mux_routes": 119,
+        "prefix_decks": 511,
+        "prefix_links": 510,
+        "prefix_states": 603,
+        "suffix_links": 125
+      }
+    }
+  ],
+  "awake_seconds": 2891.88,
+  "cpu_seconds": 118.357685,
+  "output": {
+    "bytes": 1333,
+    "path": "generated/symrow_1785/workers/1753-fi1.S3.json",
+    "sha256": "e4dd3a190ee5c411bb878651c7899ef81c87572c5010e03fe24303d73139cd09"
+  },
+  "remaining_awake_seconds": 11508.12,
+  "selected": [
+    5,
+    2,
+    23
+  ],
+  "status": "TIME_CAP",
+  "timing": {
+    "awake_seconds": 121.64201,
+    "cap_cpu_seconds": 118,
+    "cpu_seconds": 118.357685,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 144179200000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=118.000000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/symrow_1785/workers/1753-fi1.S3.1795623462230935000.log",
+      "sha256": "19b005e4cdf8fa2acf7a0360946ed2c86b5c300fd0ee4b5a852bac9e936b16cb"
+    },
+    "peak_rss_bytes": 2548514816,
+    "peak_sampled_footprint_bytes": 1719289944,
+    "reaped": true,
+    "returncode": -27,
+    "status": "CPU_CAP"
+  },
+  "utc": "2026-11-25T16:19:43.873+00:00"
+}

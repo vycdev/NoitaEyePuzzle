@@ -1,0 +1,70 @@
+{
+  "attempts": [
+    {
+      "arm": "incumbents",
+      "cpu_seconds": 7.393019,
+      "status": "inconsistent fixed segment"
+    },
+    {
+      "arm": "saved-menus",
+      "calls": 150,
+      "cnf": {
+        "clauses": 4019335,
+        "literals": 11544370,
+        "variables": 461899
+      },
+      "cpu_seconds": 92.410457,
+      "models": 1,
+      "replay_failures": 3,
+      "sat": {
+        "conflicts": 37214,
+        "decisions": 294207,
+        "propagations": 96678768,
+        "restarts": 2287
+      },
+      "status": "UNSAT",
+      "topology": {
+        "compact_direct_links": 612,
+        "compact_swap_links": 4,
+        "emissions": 658,
+        "mux_routes": 4,
+        "prefix_decks": 612,
+        "prefix_links": 611,
+        "prefix_states": 645,
+        "suffix_links": 5
+      }
+    }
+  ],
+  "awake_seconds": 683.112,
+  "cpu_seconds": 101.535196,
+  "output": {
+    "bytes": 872,
+    "path": "generated/symrow_1785/workers/1773-en0-shuffle.S1.json",
+    "sha256": "5b9adfe557a04d984a0e0445c8e49d751685338687c7d7203fd7e92d0f5a5754"
+  },
+  "remaining_awake_seconds": 13716.888,
+  "selected": [
+    9
+  ],
+  "status": "RESTRICTED_UNSAT",
+  "timing": {
+    "awake_seconds": 106.145674,
+    "cap_cpu_seconds": 358,
+    "cpu_seconds": 101.535196,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 144588800000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=358.000000",
+    "log": {
+      "bytes": 101,
+      "path": "generated/symrow_1785/workers/1773-en0-shuffle.S1.1795621268965078000.log",
+      "sha256": "501fdd2cb912ed08818f3030f4a5496ae0feacb5a99c9dfa2f738f1e60cd3519"
+    },
+    "peak_rss_bytes": 2128510976,
+    "peak_sampled_footprint_bytes": 1442154464,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T15:42:55.111+00:00"
+}

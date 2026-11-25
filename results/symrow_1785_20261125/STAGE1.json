@@ -1,0 +1,335 @@
+{
+  "awake_seconds": 3257.47,
+  "controls": [
+    "1753-en1-shuffle",
+    "1773-en0-shuffle"
+  ],
+  "false_read": null,
+  "main": [
+    "1753-en1",
+    "1753-fi1",
+    "1773-en0",
+    "1773-en1"
+  ],
+  "oracle": {
+    "1753-en0": {
+      "absent": [
+        1,
+        6,
+        9,
+        10,
+        15,
+        16,
+        20,
+        21,
+        23,
+        24,
+        25
+      ],
+      "absent_order_rank": {
+        "1": 19,
+        "6": 7,
+        "9": 15,
+        "10": 26,
+        "15": 14,
+        "16": 25,
+        "20": 20,
+        "21": 23,
+        "23": 6,
+        "24": 1,
+        "25": 24
+      },
+      "chosen": {
+        "1": [
+          24
+        ],
+        "2": [
+          24,
+          7
+        ],
+        "3": [
+          24,
+          7,
+          26
+        ]
+      },
+      "exact_reference": {
+        "bytes": 33153,
+        "path": "generated/bracket83_1749/session2-oracle/en0.witness.json",
+        "sha256": "a3f31b4580b71b943aec17463385a33f4ae3c5fc900c210a60817c3adc8c799e"
+      },
+      "nonfirst": {
+        "1": null,
+        "6": null,
+        "9": null,
+        "10": null,
+        "15": null,
+        "16": null,
+        "20": null,
+        "21": null,
+        "23": null,
+        "24": null,
+        "25": null
+      },
+      "uncovered": {
+        "1": [
+          1,
+          6,
+          9,
+          10,
+          15,
+          16,
+          20,
+          21,
+          23,
+          25
+        ],
+        "2": [
+          1,
+          6,
+          9,
+          10,
+          15,
+          16,
+          20,
+          21,
+          23,
+          25
+        ],
+        "3": [
+          1,
+          6,
+          9,
+          10,
+          15,
+          16,
+          20,
+          21,
+          23,
+          25
+        ]
+      }
+    },
+    "1753-en1": {
+      "absent": [
+        9,
+        16
+      ],
+      "absent_order_rank": {
+        "9": 2,
+        "16": 1
+      },
+      "chosen": {
+        "1": [
+          16
+        ],
+        "2": [
+          16,
+          9
+        ],
+        "3": [
+          16,
+          9,
+          23
+        ]
+      },
+      "exact_reference": {
+        "bytes": 33161,
+        "path": "generated/bracket83_1749/session2-oracle/en1.witness.json",
+        "sha256": "e7b4ec8995b5c77e38056502b81763c69b3215c18c2c7cecc5bac8039dc00dad"
+      },
+      "nonfirst": {
+        "9": null,
+        "16": null
+      },
+      "uncovered": {
+        "1": [
+          9
+        ],
+        "2": [],
+        "3": []
+      }
+    },
+    "1753-fi1": {
+      "absent": [
+        5
+      ],
+      "absent_order_rank": {
+        "5": 1
+      },
+      "chosen": {
+        "1": [
+          5
+        ],
+        "2": [
+          5,
+          2
+        ],
+        "3": [
+          5,
+          2,
+          23
+        ]
+      },
+      "exact_reference": {
+        "bytes": 33167,
+        "path": "generated/bracket83_1749/session2-oracle/fi1.witness.json",
+        "sha256": "6ed7b59322ea5146fc1cc185e98d90445d4dcfb0feb228175e7e7bd7397422b6"
+      },
+      "nonfirst": {
+        "5": null,
+        "12": 12
+      },
+      "uncovered": {
+        "1": [],
+        "2": [],
+        "3": []
+      }
+    },
+    "1773-en0": {
+      "absent": [
+        9
+      ],
+      "absent_order_rank": {
+        "9": 1
+      },
+      "chosen": {
+        "1": [
+          9
+        ],
+        "2": [
+          9,
+          16
+        ],
+        "3": [
+          9,
+          16,
+          3
+        ]
+      },
+      "exact_reference": {
+        "bytes": 33180,
+        "path": "generated/sealcrib720_1773/oracle/en0.witness.json",
+        "sha256": "04cadecf9b446df84a24fcb8b76d193a3bf51f5f31990b75a53e071f4c1c5adf"
+      },
+      "nonfirst": {
+        "9": null,
+        "15": 124
+      },
+      "uncovered": {
+        "1": [],
+        "2": [],
+        "3": []
+      }
+    },
+    "1773-en1": {
+      "absent": [
+        23
+      ],
+      "absent_order_rank": {
+        "23": 1
+      },
+      "chosen": {
+        "1": [
+          23
+        ],
+        "2": [
+          23,
+          9
+        ],
+        "3": [
+          23,
+          9,
+          25
+        ]
+      },
+      "exact_reference": {
+        "bytes": 33221,
+        "path": "generated/sealcrib720_1773/oracle/en1.witness.json",
+        "sha256": "85ca899500ad4dc3f9532426e80b37a90fc3bbd711549c75cbb6798ea7e8cdcd"
+      },
+      "nonfirst": {
+        "23": null
+      },
+      "uncovered": {
+        "1": [],
+        "2": [],
+        "3": []
+      }
+    }
+  },
+  "reader_cpu_seconds": 2602.613754,
+  "remaining_awake_seconds": 11142.53,
+  "selected_s": null,
+  "shuffle1753": {
+    "changed": 297,
+    "evidence": [
+      {
+        "attempts": 1,
+        "changed": 29,
+        "eligible": 31
+      },
+      {
+        "attempts": 1,
+        "changed": 32,
+        "eligible": 32
+      },
+      {
+        "attempts": 2,
+        "changed": 35,
+        "eligible": 35
+      },
+      {
+        "attempts": 1,
+        "changed": 28,
+        "eligible": 32
+      },
+      {
+        "attempts": 1,
+        "changed": 38,
+        "eligible": 38
+      },
+      {
+        "attempts": 1,
+        "changed": 36,
+        "eligible": 36
+      },
+      {
+        "attempts": 2,
+        "changed": 34,
+        "eligible": 35
+      },
+      {
+        "attempts": 1,
+        "changed": 34,
+        "eligible": 35
+      },
+      {
+        "attempts": 1,
+        "changed": 31,
+        "eligible": 33
+      }
+    ],
+    "protected_background": 185,
+    "protected_prefixes": [
+      67,
+      70,
+      82,
+      69,
+      98,
+      87,
+      83,
+      84,
+      80
+    ],
+    "seed": 17851753
+  },
+  "status": "DID_NOT_PASS",
+  "stretch": "1753-en0",
+  "trial_s": [
+    1,
+    2,
+    3
+  ],
+  "utc": "2026-11-25T16:25:49.462+00:00"
+}

@@ -1,0 +1,602 @@
+{
+  "awake_seconds": 1772.588,
+  "cases": {
+    "1753-en0": {
+      "attempts": [
+        {
+          "arm": "incumbents",
+          "cpu_seconds": 7.680346999999999,
+          "status": "inconsistent fixed segment"
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 116,
+          "cnf": {
+            "clauses": 3164205,
+            "literals": 9213561,
+            "variables": 401343
+          },
+          "cpu_seconds": 73.128672,
+          "models": 0,
+          "replay_failures": 0,
+          "sat": {
+            "conflicts": 29110,
+            "decisions": 259384,
+            "propagations": 64574172,
+            "restarts": 1930
+          },
+          "status": "UNSAT",
+          "topology": {
+            "compact_direct_links": 556,
+            "compact_swap_links": 16,
+            "emissions": 620,
+            "prefix_decks": 564,
+            "prefix_links": 563,
+            "prefix_states": 603,
+            "suffix_links": 9
+          }
+        }
+      ],
+      "awake_seconds": 1723.806,
+      "cpu_seconds": 82.591282,
+      "grade": {
+        "correct": null,
+        "qualifies": false,
+        "reencrypted_messages": 0
+      },
+      "output": {
+        "bytes": 857,
+        "path": "generated/symrow_1785/workers/1753-en0.S1.json",
+        "sha256": "5cddc364a6ae9ce2a5680d3b94cb1b2e085a3a6b927c0e2b70ee60b3cd156e96"
+      },
+      "remaining_awake_seconds": 12676.194,
+      "selected": [
+        24
+      ],
+      "status": "RESTRICTED_UNSAT",
+      "timing": {
+        "awake_seconds": 84.531326,
+        "cap_cpu_seconds": 358,
+        "cpu_seconds": 82.591282,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 144179200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=358.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/symrow_1785/workers/1753-en0.S1.1795622331271530000.log",
+          "sha256": "501fdd2cb912ed08818f3030f4a5496ae0feacb5a99c9dfa2f738f1e60cd3519"
+        },
+        "peak_rss_bytes": 1713815552,
+        "peak_sampled_footprint_bytes": 1065060056,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "utc": "2026-11-25T16:00:15.803+00:00"
+    },
+    "1753-en1": {
+      "attempts": [
+        {
+          "arm": "incumbents",
+          "calls": 2,
+          "cnf": {
+            "clauses": 274300,
+            "literals": 744661,
+            "variables": 44901
+          },
+          "cpu_seconds": 8.82821,
+          "models": 1,
+          "replay_failures": 2,
+          "sat": {
+            "conflicts": 242,
+            "decisions": 7943,
+            "propagations": 51556,
+            "restarts": 0
+          },
+          "status": "UNSAT",
+          "topology": {
+            "collapsed_suffix_links": 29,
+            "compact_swap_links": 12,
+            "emissions": 652,
+            "mux_routes": 11,
+            "prefix_decks": 1,
+            "prefix_links": 0,
+            "prefix_states": 603,
+            "suffix_links": 12
+          }
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 96,
+          "cnf": {
+            "clauses": 4218179,
+            "literals": 12174979,
+            "variables": 491547
+          },
+          "cpu_seconds": 86.237942,
+          "models": 1,
+          "replay_failures": 2,
+          "sat": {
+            "conflicts": 24003,
+            "decisions": 178863,
+            "propagations": 74045979,
+            "restarts": 1052
+          },
+          "status": "UNSAT",
+          "topology": {
+            "collapsed_suffix_links": 1,
+            "compact_direct_links": 570,
+            "compact_swap_links": 32,
+            "emissions": 652,
+            "mux_routes": 32,
+            "prefix_decks": 563,
+            "prefix_links": 562,
+            "prefix_states": 603,
+            "suffix_links": 40
+          }
+        }
+      ],
+      "awake_seconds": 784.75,
+      "cpu_seconds": 96.912882,
+      "grade": {
+        "correct": null,
+        "qualifies": false,
+        "reencrypted_messages": 0
+      },
+      "output": {
+        "bytes": 1455,
+        "path": "generated/symrow_1785/workers/1753-en1.S1.json",
+        "sha256": "3f8a5ae1e5d0174c6573216f03c7deca2fef60a91f9cba8aa564b9d2f4ed3481"
+      },
+      "remaining_awake_seconds": 13615.25,
+      "selected": [
+        16
+      ],
+      "status": "RESTRICTED_UNSAT",
+      "timing": {
+        "awake_seconds": 101.63224,
+        "cap_cpu_seconds": 358,
+        "cpu_seconds": 96.912882,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 144588800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=358.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/symrow_1785/workers/1753-en1.S1.1795621375114826000.log",
+          "sha256": "501fdd2cb912ed08818f3030f4a5496ae0feacb5a99c9dfa2f738f1e60cd3519"
+        },
+        "peak_rss_bytes": 1662533632,
+        "peak_sampled_footprint_bytes": 1882720296,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "utc": "2026-11-25T15:44:36.749+00:00"
+    },
+    "1753-en1-shuffle": {
+      "attempts": [
+        {
+          "arm": "incumbents",
+          "cpu_seconds": 4.872205,
+          "status": "UNSAT"
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 68,
+          "cnf": {
+            "clauses": 3123708,
+            "literals": 9020016,
+            "variables": 391599
+          },
+          "cpu_seconds": 64.329871,
+          "models": 0,
+          "replay_failures": 0,
+          "sat": {
+            "conflicts": 16672,
+            "decisions": 129278,
+            "propagations": 67758749,
+            "restarts": 1069
+          },
+          "status": "UNSAT",
+          "topology": {
+            "collapsed_suffix_links": 1,
+            "compact_direct_links": 569,
+            "compact_swap_links": 1,
+            "emissions": 620,
+            "prefix_decks": 563,
+            "prefix_links": 562,
+            "prefix_states": 603,
+            "suffix_links": 8
+          }
+        }
+      ],
+      "awake_seconds": 576.962,
+      "cpu_seconds": 70.968664,
+      "grade": {
+        "has_key": false,
+        "keyless_within_budget": true
+      },
+      "output": {
+        "bytes": 861,
+        "path": "generated/symrow_1785/workers/1753-en1-shuffle.S1.json",
+        "sha256": "b118af24783195609e56b43e8bff151fe625fef1e3871812686814afaffb8a5c"
+      },
+      "remaining_awake_seconds": 13823.038,
+      "selected": [
+        9
+      ],
+      "status": "RESTRICTED_UNSAT",
+      "timing": {
+        "awake_seconds": 73.380559,
+        "cap_cpu_seconds": 358,
+        "cpu_seconds": 70.968664,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 144588800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=358.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/symrow_1785/workers/1753-en1-shuffle.S1.1795621195580631000.log",
+          "sha256": "501fdd2cb912ed08818f3030f4a5496ae0feacb5a99c9dfa2f738f1e60cd3519"
+        },
+        "peak_rss_bytes": 1732411392,
+        "peak_sampled_footprint_bytes": 1074448040,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "utc": "2026-11-25T15:41:08.962+00:00"
+    },
+    "1753-fi1": {
+      "attempts": [
+        {
+          "arm": "incumbents",
+          "calls": 2,
+          "cnf": {
+            "clauses": 103390,
+            "literals": 231526,
+            "variables": 22549
+          },
+          "cpu_seconds": 8.597494,
+          "models": 1,
+          "replay_failures": 5,
+          "sat": {
+            "conflicts": 242,
+            "decisions": 7943,
+            "propagations": 51477,
+            "restarts": 0
+          },
+          "status": "UNSAT",
+          "topology": {
+            "collapsed_suffix_links": 20,
+            "emissions": 631,
+            "prefix_decks": 1,
+            "prefix_links": 0,
+            "prefix_states": 603
+          }
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 274,
+          "cnf": {
+            "clauses": 6293778,
+            "literals": 18572426,
+            "variables": 747271
+          },
+          "cpu_seconds": 348.587432,
+          "models": 4,
+          "replay_failures": 14,
+          "sat": {
+            "conflicts": 67252,
+            "decisions": 934161,
+            "propagations": 656170363,
+            "restarts": 4132
+          },
+          "status": "ARM_CPU_CAP",
+          "topology": {
+            "collapsed_suffix_links": 3,
+            "compact_direct_links": 516,
+            "compact_swap_links": 182,
+            "emissions": 802,
+            "mux_routes": 182,
+            "prefix_decks": 511,
+            "prefix_links": 510,
+            "prefix_states": 603,
+            "suffix_links": 188
+          }
+        }
+      ],
+      "awake_seconds": 1171.413,
+      "cpu_seconds": 359.005928,
+      "grade": {
+        "correct": null,
+        "qualifies": false,
+        "reencrypted_messages": 0
+      },
+      "output": {
+        "bytes": 1375,
+        "path": "generated/symrow_1785/workers/1753-fi1.S1.json",
+        "sha256": "66982cfcc0b26a3664dd41c43cf1ed255f94d44e0819cb6d89c382e1379c55db"
+      },
+      "remaining_awake_seconds": 13228.587,
+      "selected": [
+        5
+      ],
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 386.656091,
+        "cap_cpu_seconds": 358,
+        "cpu_seconds": 359.005928,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 144588800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=358.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/symrow_1785/workers/1753-fi1.S1.1795621476753261000.log",
+          "sha256": "501fdd2cb912ed08818f3030f4a5496ae0feacb5a99c9dfa2f738f1e60cd3519"
+        },
+        "peak_rss_bytes": 1840496640,
+        "peak_sampled_footprint_bytes": 3104640000,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "utc": "2026-11-25T15:51:03.411+00:00"
+    },
+    "1773-en0": {
+      "attempts": [
+        {
+          "arm": "incumbents",
+          "cpu_seconds": 7.819512,
+          "status": "inconsistent fixed segment"
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 598,
+          "cnf": {
+            "clauses": 4279738,
+            "literals": 12338658,
+            "variables": 494522
+          },
+          "cpu_seconds": 349.21225000000004,
+          "models": 4,
+          "replay_failures": 4,
+          "sat": {
+            "conflicts": 145954,
+            "decisions": 1126327,
+            "propagations": 849576300,
+            "restarts": 10569
+          },
+          "status": "ARM_CPU_CAP",
+          "topology": {
+            "compact_direct_links": 612,
+            "compact_swap_links": 21,
+            "emissions": 675,
+            "mux_routes": 21,
+            "prefix_decks": 612,
+            "prefix_links": 611,
+            "prefix_states": 645,
+            "suffix_links": 22
+          }
+        }
+      ],
+      "awake_seconds": 1552.366,
+      "cpu_seconds": 358.922067,
+      "grade": {
+        "correct": null,
+        "qualifies": false,
+        "reencrypted_messages": 0
+      },
+      "output": {
+        "bytes": 889,
+        "path": "generated/symrow_1785/workers/1773-en0.S1.json",
+        "sha256": "82d6e356e41ebaadb2573da3a966b47628cf7dcc3ed5f991705135b52f820989"
+      },
+      "remaining_awake_seconds": 12847.634,
+      "selected": [
+        9
+      ],
+      "status": "TIME_CAP",
+      "timing": {
+        "awake_seconds": 380.946007,
+        "cap_cpu_seconds": 358,
+        "cpu_seconds": 358.922067,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 144588800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=358.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/symrow_1785/workers/1773-en0.S1.1795621863415790000.log",
+          "sha256": "501fdd2cb912ed08818f3030f4a5496ae0feacb5a99c9dfa2f738f1e60cd3519"
+        },
+        "peak_rss_bytes": 991068160,
+        "peak_sampled_footprint_bytes": 1895778464,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "utc": "2026-11-25T15:57:24.363+00:00"
+    },
+    "1773-en0-shuffle": {
+      "attempts": [
+        {
+          "arm": "incumbents",
+          "cpu_seconds": 7.393019,
+          "status": "inconsistent fixed segment"
+        },
+        {
+          "arm": "saved-menus",
+          "calls": 150,
+          "cnf": {
+            "clauses": 4019335,
+            "literals": 11544370,
+            "variables": 461899
+          },
+          "cpu_seconds": 92.410457,
+          "models": 1,
+          "replay_failures": 3,
+          "sat": {
+            "conflicts": 37214,
+            "decisions": 294207,
+            "propagations": 96678768,
+            "restarts": 2287
+          },
+          "status": "UNSAT",
+          "topology": {
+            "compact_direct_links": 612,
+            "compact_swap_links": 4,
+            "emissions": 658,
+            "mux_routes": 4,
+            "prefix_decks": 612,
+            "prefix_links": 611,
+            "prefix_states": 645,
+            "suffix_links": 5
+          }
+        }
+      ],
+      "awake_seconds": 683.112,
+      "cpu_seconds": 101.535196,
+      "grade": {
+        "has_key": false,
+        "keyless_within_budget": true
+      },
+      "output": {
+        "bytes": 872,
+        "path": "generated/symrow_1785/workers/1773-en0-shuffle.S1.json",
+        "sha256": "5b9adfe557a04d984a0e0445c8e49d751685338687c7d7203fd7e92d0f5a5754"
+      },
+      "remaining_awake_seconds": 13716.888,
+      "selected": [
+        9
+      ],
+      "status": "RESTRICTED_UNSAT",
+      "timing": {
+        "awake_seconds": 106.145674,
+        "cap_cpu_seconds": 358,
+        "cpu_seconds": 101.535196,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 144588800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=358.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/symrow_1785/workers/1773-en0-shuffle.S1.1795621268965078000.log",
+          "sha256": "501fdd2cb912ed08818f3030f4a5496ae0feacb5a99c9dfa2f738f1e60cd3519"
+        },
+        "peak_rss_bytes": 2128510976,
+        "peak_sampled_footprint_bytes": 1442154464,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "utc": "2026-11-25T15:42:55.111+00:00"
+    },
+    "1773-en1": {
+      "attempts": [
+        {
+          "arm": "incumbents",
+          "calls": 140,
+          "cnf": {
+            "clauses": 800444,
+            "literals": 2325326,
+            "variables": 113985
+          },
+          "cpu_seconds": 82.597286,
+          "models": 7,
+          "replay_failures": 6,
+          "sat": {
+            "conflicts": 33037,
+            "decisions": 273069,
+            "propagations": 252862282,
+            "restarts": 2333
+          },
+          "status": "LEGAL_KEY",
+          "topology": {
+            "collapsed_suffix_links": 1,
+            "compact_swap_links": 48,
+            "emissions": 702,
+            "mux_routes": 47,
+            "prefix_decks": 1,
+            "prefix_links": 0,
+            "prefix_states": 645,
+            "suffix_links": 48
+          }
+        }
+      ],
+      "awake_seconds": 1639.27,
+      "cpu_seconds": 84.455267,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1023,
+        "qualifies": true,
+        "reencrypted_messages": 9,
+        "residuals": [
+          [
+            7,
+            100,
+            26,
+            24
+          ],
+          [
+            7,
+            105,
+            19,
+            12
+          ],
+          [
+            7,
+            117,
+            15,
+            8
+          ],
+          [
+            7,
+            118,
+            17,
+            22
+          ]
+        ],
+        "total": 1027
+      },
+      "output": {
+        "bytes": 40962,
+        "path": "generated/symrow_1785/workers/1773-en1.S1.json",
+        "sha256": "4999cf7a70bdb9ddd449a50ae347863f8df4b3b88ddd77a5a0e31e21fba7aee9"
+      },
+      "remaining_awake_seconds": 12760.73,
+      "selected": [
+        23
+      ],
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 86.897344,
+        "cap_cpu_seconds": 358,
+        "cpu_seconds": 84.455267,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 144179200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=358.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/symrow_1785/workers/1773-en1.S1.1795622244368692000.log",
+          "sha256": "501fdd2cb912ed08818f3030f4a5496ae0feacb5a99c9dfa2f738f1e60cd3519"
+        },
+        "peak_rss_bytes": 538001408,
+        "peak_sampled_footprint_bytes": 370688912,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "utc": "2026-11-25T15:58:51.268+00:00"
+    }
+  },
+  "main_qualified": 1,
+  "remaining_awake_seconds": 12627.412,
+  "shuffles_keyless": 2,
+  "status": "COMPLETE",
+  "utc": "2026-11-25T16:01:04.584+00:00"
+}
