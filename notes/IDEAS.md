@@ -1,3 +1,67 @@
+<!-- SEALW4NA2_1791 -->
+## Daily summary — November 25, 2026, step 1791
+
+The frozen reader passed its English replay check and a fresh nine-message practice test.
+The four practice decks at 840 supplied letters recovered readable text in 4 qualifying cases and left 2 shuffled comparisons without a key.
+The evaluator checked the seed fingerprint only after the search decisions reached the shared repository.
+The four practice decks at 720 supplied letters qualified in 3 cases, and 2 shuffled comparisons stayed without a key.
+The next task is to seal a fresh 720-letter W4 panel with supplied non-adjacent sites to test whether the floor result transfers.
+
+## Step 1791 · SEALW4NA2
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1791-PINS | Reproduce 1784 frozen code, packets and the known-key round trip. | Control pass. 119 code pins, 6 packet pins and all 9 replayed messages. [Intake](../results/sealw4na2_1791_20261125/STAGE0.json) |
+| 1791-SEALED840 | Read four sealed non-adjacent practice decks with sites and 840 letters supplied. | 4/4 qualified, 2/2 keyless shuffles. [Grade](../results/sealw4na2_1791_20261125/STAGE2.json) |
+| 1791-FLOOR720 | Read four sealed practice decks with floor sites and 720 letters supplied. | 3/4 qualified, 2/2 keyless shuffles. [Floor checkpoint](../results/sealw4na2_1791_20261125/STAGE3.json) |
+
+NEXT: Seal a fresh 720-letter W4 panel with supplied non-adjacent sites to test whether the floor result transfers.
+<!-- END_SEALW4NA2_1791 -->
+
+<!-- FOLDED1791 notes/pending/step1786_IDEAS_ROWS.md 18f1e332932d3154681430e93f0847d9f635487e35d8c067aa48009dafa0012a -->
+# Step 1786 Tier 1 rows
+
+Readable synthetic practice text appeared and the development scores were sound-S1 2/4, sound-S2 2/4. No setting reached 3/4 qualifying plants with both shuffles keyless.
+
+| Tier | Step | Hypothesis and test | Result | Numbers |
+|---|---|---|---|---|
+| 1 | 1786 | The occurrence-based double rule retains physically possible move rows. | PASS | 40 layouts, 1,080 planted rows retained. The archived omissions were all ranked out, with 16 absent and 2 deep. |
+| 1 | 1786 | Fix nonsymbolic rows and compare the SAT encoding with physical branching. | COMPLETE | Six 300 CPU s oracle runs with a single alternate for unresolved cases. |
+| 1 | 1786 | Test sound v4w menus on the archived misses, then on fresh spread decks if qualified. | DID_NOT_PASS | sound-S1 2/4, sound-S2 2/4. Fresh status NOT_RUN. |
+
+[Report](../SOUNDSYM_20261125.md)
+
+<!-- FOLDED1791 notes/pending/step1789_IDEAS_ROWS.md 016fc6e62e13228f1bc1220a0e51e072f05a1b57d28d5f14ebdcb7a72c0542e4 -->
+# Step 1789 · JOINTSITES
+
+Whole-bank fitting covered 6 of six fresh full-message reader banks and 6 of six at the 840 supplied letters. Development had 10 cases where a wrong bank scored at least as high as the truth and 0 misses where the truth scored higher.
+
+| Tier | Idea | Expected observation and test | Result |
+| --- | --- | --- | --- |
+| 1 | 1789 JOINTSITES · Move reader sites jointly | Recover the complete bank on at least 5/6 fresh 840-letter L1249 practice decks. | 6/6 full-bank coverage versus 2/6 in 1788, and 6/6 prefix banks. Development had 10 wrong-bank wins or ties and 0 search misses. V4w certified 1/6 exact holdouts. [Report](../JOINTSITES_20261125.md) |
+| 1 | 1789 JOINTSITES · Frozen v4w cascade | Read at least 4/6 fresh holdouts exactly with legal replay and keyless controls. | 1/6 exact at the reading rung. [Receipts](../../results/jointsites_1789_20261125/STAGE2.json) |
+
+<!-- FOLDED1791 notes/pending/step1792_IDEAS_ROWS.md b06e4476d9617e233381edd3430008835d866bfd5654a8dcada77821bdccd510 -->
+## Step 1792 · PORTSYM
+
+The three-leg portfolio read all four archived practice decks and left both archived shuffles without a key. On the fresh 720-letter decks it read neither plant, and the matched shuffle stayed keyless.
+
+| Tier 1 row | Hypothesis and test | Result |
+|---|---|---|
+| 1792-RETAIN | Rank candidates by consistent transitions and feasible hidden emissions, and compare the new order with the original candidate set. | PASS on 40 decks. All 1,080 planted rows and all 133,160 menu entries retained. The emission check matched brute force for 769 legal small-deck rows. |
+| 1792-ARCHIVE | Run one symbolic row, two symbolic rows, then re-ranked rows within 600 CPU seconds. | 4/4 archived plants qualified with nine exact re-encryptions apiece. Both shuffles stayed keyless. FI1 row 12 went from rank 12 to 1 and the new leg recovered 1,026/1,027. |
+| 1792-FLOOR720 | Freeze and push the same portfolio before drawing fresh English and Finnish 720-letter floor decks and a matched shuffle. | UNCLEAR for model exclusion. Outcome C, 0/2 read and keyless shuffle. Tracked sealed floor 840. [Report](PORTSYM_20261125.md) |
+
+<!-- FOLDED1791 notes/pending/step1793_IDEAS_ROWS.md 9ff58ebc2557a178aac5f85f62760a0fe191fee419c1533ce4a6408069f4a4f3 -->
+## Step 1793 · ANONRARE
+
+The rare-letter reader kept a separate legal move for each occurrence and could then test a single shared move per letter. The archived 840-letter English control read exactly, while the 720-letter pilot qualified 0/4 plants and 2/2 shuffles stayed keyless.
+
+| Tier 1 row | Hypothesis and test | Result |
+|---|---|---|
+| 1793-RELAX | Allow independent rare-letter moves and verify the relaxation against brute force and planted controls. | PASS on 3,421 tiny ciphertext checks and 40 full-size planted keys. The 105 row counts agreed with brute force. |
+| 1793-FLOOR720 | Use a frequency-only rare set with archived proposals and allow 600 CPU seconds per case. Require a shared key with nine exact re-encryptions. | UNCLEAR. 0/4 plants, 2/2 keyless shuffles, 0 complete relaxed candidates. Fresh trial gated. Tracked sealed floor 840. [Report](ANONRARE_20261125.md) |
+
 <!-- SEALW4NA_1790 -->
 ## Daily summary — November 25, 2026, step 1790
 

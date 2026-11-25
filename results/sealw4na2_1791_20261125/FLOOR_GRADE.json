@@ -1,0 +1,144 @@
+{
+  "actual_input_run": false,
+  "awake_seconds": 14019.633,
+  "decisions": {
+    "floor-en-shuffle": "59e39c1185fda103b8af7bbaa6ee8ffcde1f7dcb",
+    "floor-en0": "59e39c1185fda103b8af7bbaa6ee8ffcde1f7dcb",
+    "floor-en1": "59e39c1185fda103b8af7bbaa6ee8ffcde1f7dcb",
+    "floor-fi-shuffle": "59e39c1185fda103b8af7bbaa6ee8ffcde1f7dcb",
+    "floor-fi0": "59e39c1185fda103b8af7bbaa6ee8ffcde1f7dcb",
+    "floor-fi1": "59e39c1185fda103b8af7bbaa6ee8ffcde1f7dcb"
+  },
+  "grades": {
+    "floor-en-shuffle": {
+      "decision": "NO_KEY",
+      "legal_key": false,
+      "proposal_cpu_seconds": 0,
+      "reader_cpu_seconds": 1493.43065,
+      "status": "SILENT"
+    },
+    "floor-en0": {
+      "certificate": null,
+      "correct": null,
+      "decision": "NO_KEY",
+      "proposal_cpu_seconds": 1484.494748,
+      "reader_cpu_seconds": 1493.409306,
+      "status": "MISS"
+    },
+    "floor-en1": {
+      "certificate": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [],
+        "reverse": true,
+        "text_sha256": "9cfd67731a37d6e462c1839bda765c08849b0c37adb9b1b9cc2a2d6a6e628d63"
+      },
+      "correct": 1027,
+      "decision": "KEY",
+      "proposal_cpu_seconds": 1463.301347,
+      "reader_cpu_seconds": 23.804848,
+      "status": "PASS"
+    },
+    "floor-fi-shuffle": {
+      "decision": "NO_KEY",
+      "legal_key": false,
+      "proposal_cpu_seconds": 0,
+      "reader_cpu_seconds": 1493.285574,
+      "status": "SILENT"
+    },
+    "floor-fi0": {
+      "certificate": {
+        "ciphertext_equivalent": true,
+        "correct": 1026,
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [
+          [
+            7,
+            114,
+            4,
+            0
+          ]
+        ],
+        "reverse": true,
+        "text_sha256": "8c36a8730240d47de82ff4ec49cb6127bfc5af4058690a75044e3aaf5f5d22f0"
+      },
+      "correct": 1026,
+      "decision": "KEY",
+      "proposal_cpu_seconds": 1427.992164,
+      "reader_cpu_seconds": 59.539614,
+      "status": "PASS"
+    },
+    "floor-fi1": {
+      "certificate": {
+        "ciphertext_equivalent": true,
+        "correct": 1021,
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [
+          [
+            6,
+            84,
+            0,
+            20
+          ],
+          [
+            6,
+            95,
+            19,
+            14
+          ],
+          [
+            6,
+            98,
+            13,
+            23
+          ],
+          [
+            6,
+            101,
+            0,
+            23
+          ],
+          [
+            6,
+            110,
+            14,
+            9
+          ],
+          [
+            6,
+            113,
+            19,
+            13
+          ]
+        ],
+        "reverse": true,
+        "text_sha256": "f07e448b33a3d1fa02f7ab38ae0ef3b465ef993f2f5502c1b93812cbf017ee4a"
+      },
+      "correct": 1021,
+      "decision": "KEY",
+      "proposal_cpu_seconds": 1392.518462,
+      "reader_cpu_seconds": 37.500001,
+      "status": "PASS"
+    }
+  },
+  "qualified": 3,
+  "reader_budget_cpu_seconds": 1500,
+  "remaining_awake_seconds": 380.367,
+  "seed_digest_verified": true,
+  "silent_controls": 2,
+  "status": "PASS",
+  "utc": "2026-11-25T21:49:37.697+00:00"
+}
