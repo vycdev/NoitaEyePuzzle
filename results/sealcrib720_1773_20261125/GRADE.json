@@ -1,0 +1,118 @@
+{
+  "answers_relocked": true,
+  "awake_seconds": 12421.557,
+  "cases": {
+    "en-shuffle": {
+      "correct": null,
+      "decision_commit": "fe7645d344e84fa37a540ddd786496faefd3d9b4",
+      "has_key": false,
+      "inferred": 40,
+      "proposer_cpu_seconds": 0,
+      "proved_keyless": false,
+      "qualifies": true,
+      "reader_cpu_seconds": 1502.337188,
+      "status": "TIME_CAP",
+      "unresolved": true
+    },
+    "en0": {
+      "correct": null,
+      "decision_commit": "36da01242a03861baed57b542a37710931df3ccc",
+      "inferred": 40,
+      "proposer_cpu_seconds": 1363.45034,
+      "qualifies": false,
+      "reader_cpu_seconds": 1502.044554,
+      "reencrypted_messages": 0,
+      "status": "TIME_CAP"
+    },
+    "en1": {
+      "correct": null,
+      "decision_commit": "0c19bfef5bde71aa39b9efde78e2524ffca89e94",
+      "inferred": 40,
+      "proposer_cpu_seconds": 1125.591175,
+      "qualifies": false,
+      "reader_cpu_seconds": 1502.206317,
+      "reencrypted_messages": 0,
+      "status": "TIME_CAP"
+    },
+    "fi-shuffle": {
+      "correct": null,
+      "decision_commit": "f0fb96fafaefa555a49311633b71607aa13a77f8",
+      "has_key": false,
+      "inferred": 40,
+      "proposer_cpu_seconds": 0,
+      "proved_keyless": false,
+      "qualifies": true,
+      "reader_cpu_seconds": 1502.0851,
+      "status": "TIME_CAP",
+      "unresolved": true
+    },
+    "fi0": {
+      "ciphertext_equivalent": true,
+      "correct": 1025,
+      "decision_commit": "3d839e2b6ed1c83d415c2da1cd588882b8f4499e",
+      "hidden": 267,
+      "hidden_correct": 265,
+      "inferred": 40,
+      "proposer_cpu_seconds": 1100.269607,
+      "qualifies": true,
+      "reader_cpu_seconds": 84.645976,
+      "reencrypted_messages": 9,
+      "residuals": [
+        [
+          7,
+          85,
+          12,
+          19
+        ],
+        [
+          7,
+          88,
+          26,
+          25
+        ]
+      ],
+      "status": "CERTIFIED",
+      "text_sha256": "b29c2e19dd3c787cbbeddfa3cdc9c7b423d8d6d83e23d6c9d59867da51335053",
+      "total": 1027
+    },
+    "fi1": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "decision_commit": "e4ebf132317f9fdbc06060aa27e0cc556e8fdacd",
+      "hidden": 267,
+      "hidden_correct": 267,
+      "inferred": 40,
+      "proposer_cpu_seconds": 1143.982788,
+      "qualifies": true,
+      "reader_cpu_seconds": 10.688186,
+      "reencrypted_messages": 9,
+      "residuals": [],
+      "status": "CERTIFIED",
+      "text_sha256": "3f6af43f23ada8ec6627250e0a5a8aebee14bda5dbb098e3219bdb87835aec1d",
+      "total": 1027
+    }
+  },
+  "controls_qualified": 2,
+  "decision_commits": {
+    "en-shuffle": "fe7645d344e84fa37a540ddd786496faefd3d9b4",
+    "en0": "36da01242a03861baed57b542a37710931df3ccc",
+    "en1": "0c19bfef5bde71aa39b9efde78e2524ffca89e94",
+    "fi-shuffle": "f0fb96fafaefa555a49311633b71607aa13a77f8",
+    "fi0": "3d839e2b6ed1c83d415c2da1cd588882b8f4499e",
+    "fi1": "e4ebf132317f9fdbc06060aa27e0cc556e8fdacd"
+  },
+  "evaluator_answer_reopens": 4,
+  "plants_qualified": 2,
+  "private_seeds_opened": false,
+  "qualification": {
+    "correct_min": 1007,
+    "legal_messages": 9,
+    "plants_required": 3,
+    "plants_total": 4,
+    "shuffles_without_key": 2,
+    "total": 1027
+  },
+  "remaining_awake_seconds": 1978.443,
+  "status": "DID_NOT_PASS",
+  "utc": "2026-11-25T13:41:32.612+00:00"
+}
