@@ -1,0 +1,137 @@
+{
+  "arms": [
+    {
+      "arm": "replay-promoted-incumbent",
+      "build_cpu_seconds": 12.546,
+      "candidate_keys": 6,
+      "cnf": {
+        "clauses": 3087506,
+        "literals": 9523660,
+        "variables": 366690
+      },
+      "cpu_seconds": 276.995,
+      "end_awake": 1113268.358463583,
+      "largest_failure_positions": [
+        null,
+        null,
+        null,
+        null,
+        119,
+        null,
+        null,
+        null,
+        null
+      ],
+      "q_hinted_only": true,
+      "replay_failures": 5,
+      "sat": {
+        "conflicts": 191736,
+        "decisions": 1014978,
+        "propagations": 843971350,
+        "restarts": 15885
+      },
+      "solve_calls": 794,
+      "status": "LEGAL_KEY",
+      "topology": {
+        "collapsed_suffix_links": 8,
+        "compact_swap_links": 209,
+        "emissions": 641,
+        "mux_routes": 21,
+        "prefix_decks": 188,
+        "prefix_links": 187,
+        "prefix_states": 603,
+        "suffix_links": 22
+      }
+    }
+  ],
+  "awake_seconds": 12056.297,
+  "case": "fi1",
+  "free": [
+    5,
+    13,
+    8,
+    26
+  ],
+  "grade": {
+    "ciphertext_equivalent": true,
+    "correct": 1027,
+    "decoded": true,
+    "forward": true,
+    "hidden": 307,
+    "hidden_correct": 307,
+    "legal_distinct_key": true,
+    "legal_key": true,
+    "messages": 9,
+    "physical": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "qualifies": true,
+    "reverse": true,
+    "text_sha256": "e942ac396d103d97e694fd22999cf1e42d99bf94630a33bbf0a9c860606ac8d6",
+    "total": 1027
+  },
+  "label": "dev-fi1",
+  "output": {
+    "bytes": 41461,
+    "path": "generated/blame83_1757/runs/dev-fi1.json",
+    "sha256": "e3b92110e9f119395a184049813f409ac22be2526a3ffc38142b8cdc908da683"
+  },
+  "promoted_original_rank": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    12,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "remaining_awake_seconds": 543.703,
+  "status": "LEGAL_KEY",
+  "timing": {
+    "awake_seconds": 294.89419,
+    "cap_cpu_seconds": 1500,
+    "cpu_seconds": 286.20513,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "footprint_samples": 482,
+    "log": {
+      "bytes": 102,
+      "path": "generated/blame83_1757/runs/dev-fi1.log",
+      "sha256": "bb58ebd5d0fb52c4aa02564edbc9bea27ecd2365832e5bc180c676f00ddf0b15"
+    },
+    "peak_sampled_footprint_bytes": 965936616,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-25T06:59:22.107+00:00",
+  "witness": {
+    "bytes": 33167,
+    "path": "generated/blame83_1757/runs/dev-fi1.witness.json",
+    "sha256": "288aed6897209a26f0cfe2c8ff61bb75979d332e012c811ad6198687cfe5e1f3"
+  }
+}
