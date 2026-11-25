@@ -1,0 +1,80 @@
+{
+  "awake_seconds": 151.798,
+  "en1_proposal": {
+    "bytes": 27076,
+    "path": "results/bracket83_1749_20261125/PROPOSALS_en1.json",
+    "sha256": "94af6b068fce715bf626a027a70a75263015f1dd3ae5e0c9c5f17cf5000ac2de"
+  },
+  "en1_worker_starts": {
+    "bytes": 23799,
+    "path": "generated/bracket83_1749/workers/en1.starts.json",
+    "sha256": "7c9a4f924f488d276e71ab80af3ab2ff2b1d7e009afd34a351bc25f63e12633e"
+  },
+  "evaluator_answer_reopens": 0,
+  "evaluator_check": "Pushed zero-open receipts and unreadable mode with intact file sizes. No evaluator contents opened or hashed during preflight.",
+  "evaluator_paths_locked": 5,
+  "footprint": {
+    "5120": {
+      "proposer": {
+        "log": [
+          "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+          "FOOTPRINT_ACTIVE 5368709120",
+          "128 MiB committed"
+        ],
+        "returncode": 0
+      },
+      "reader": {
+        "limit_bytes": 5368709120,
+        "log": [
+          "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=20.000000",
+          "FOOTPRINT_ACTIVE 5368709120",
+          "128 MiB committed"
+        ],
+        "returncode": 0
+      }
+    },
+    "64": {
+      "proposer": {
+        "log": [
+          "RLIMIT_AS=unlimited task_footprint_limit_bytes=67108864 CPU=work-count",
+          "FOOTPRINT_ACTIVE 67108864"
+        ],
+        "returncode": -9
+      },
+      "reader": {
+        "limit_bytes": 67108864,
+        "log": [
+          "RLIMIT_AS=unlimited task_footprint_limit_bytes=67108864 CPU=20.000000",
+          "FOOTPRINT_ACTIVE 67108864"
+        ],
+        "returncode": -9
+      }
+    }
+  },
+  "free_bytes": 151552000000,
+  "frozen_dependencies": 108,
+  "frozen_v4w": {
+    "bytes": 7472,
+    "path": "results/sealed83_840_1739_20261124/V4W_FREEZE.json",
+    "sha256": "52587c77dae0990190d7c10464e7f0e1b696cf662a25e78acc24e988ccc2cfe2"
+  },
+  "handoff_commit": "7545166193bcb73b7ea38288b5d94ff819557839",
+  "intake_commit": "48e2f57ac7ee02b1456aef51dfb1faadf0eb8aa1",
+  "native_build": {
+    "bytes": 52400,
+    "path": "generated/fastprop83_1737/kernels.dylib",
+    "sha256": "4f608462ae9bee1e722ee8166b77cb1544f3b267ca8f18b74d1407c6f9b381cc"
+  },
+  "prior_case_commits": {
+    "en-shuffle": "357577b29ca96c90ad2e921484b80055666c5055",
+    "en0": "a81d828ad3773619595ae3a8c3cb11878d43eef9",
+    "fi-shuffle": "9d2410731477f26614f3558ab4a731e8061c9a98",
+    "fi0": "07f04a954a4e59ab21c131d8d1f6b7a033a0d34c"
+  },
+  "protocol_commit": "5afb16cb653f80ab00278da49b2357edc6dffd53",
+  "remaining_awake_seconds": 8848.202,
+  "session": 2,
+  "solver_input_pins": 18,
+  "status": "PASS",
+  "utc": "2026-11-25T02:12:51.410+00:00"
+}
