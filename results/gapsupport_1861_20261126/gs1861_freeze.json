@@ -1,0 +1,97 @@
+{
+  "algebra_checks": {
+    "bytes": 3642,
+    "path": "results/gapsupport_1861_20261126/gs1861_stage1.json",
+    "sha256": "c5d6a37389b3af687ec46b4fe0af6157fa8fe70a605bd03f77c7dbd9e9f5b674"
+  },
+  "allowance": "Drop up to 3 shared-source glyph arrows per comparison, worst-case D=max(0,D-3).",
+  "books": {
+    "en": [
+      {
+        "catalog": "https://www.gutenberg.org/ebooks/30689",
+        "id": 30689,
+        "language": "en",
+        "middle_half_tokens": 187514,
+        "normalized_sha256": "e74041ee1ae6d7a966bd111caf065a18ddd2d6cdc1b08eda995b9e4472d1ed53",
+        "raw": {
+          "bytes": 423657,
+          "path": "results/advcycle_1854_20261126/generated/ac1854_pg30689.txt",
+          "sha256": "bbeeb0c7259e89e1904a7a6d6b7831a6ccb185fd53ba813268cb50e893d125cd"
+        },
+        "title": "The Brass Bottle",
+        "url": "https://mirror.csclub.uwaterloo.ca/gutenberg/3/0/6/8/30689/30689.txt"
+      },
+      {
+        "catalog": "https://www.gutenberg.org/ebooks/11521",
+        "id": 11521,
+        "language": "en",
+        "middle_half_tokens": 120132,
+        "normalized_sha256": "df729fce26dd2547316ed0e77bac1c1278716bd76bffb79e1b7b06a64a96632e",
+        "raw": {
+          "bytes": 253973,
+          "path": "results/advcycle_1854_20261126/generated/ac1854_pg11521.txt",
+          "sha256": "68171394401af50be788982243cf735ae58764a3496654d337ac14f49c3b493d"
+        },
+        "title": "A Beleaguered City",
+        "url": "https://mirror.csclub.uwaterloo.ca/gutenberg/1/1/5/2/11521/11521-0.txt"
+      }
+    ],
+    "fi": [
+      {
+        "catalog": "https://www.gutenberg.org/ebooks/74992",
+        "id": 74992,
+        "language": "fi",
+        "middle_half_tokens": 196062,
+        "normalized_sha256": "9abf57a2e68974987764de3be2bc9fd5faedcac374a62a3ce799b547d9ee59eb",
+        "raw": {
+          "bytes": 433587,
+          "path": "results/advcycle_1854_20261126/generated/ac1854_pg74992.txt",
+          "sha256": "3a45b4168feaee7de7800cf6ed4cfa3514cf40a74c4e1ee43523a3006d4f7496"
+        },
+        "title": "Orjavallan perint\u00f6",
+        "url": "https://mirror.csclub.uwaterloo.ca/gutenberg/7/4/9/9/74992/74992-0.txt"
+      },
+      {
+        "catalog": "https://www.gutenberg.org/ebooks/43836",
+        "id": 43836,
+        "language": "fi",
+        "middle_half_tokens": 138936,
+        "normalized_sha256": "418752251eda9f07caaf39c1102c6ff9ceebdc64eeb79ed11fe7654213290966",
+        "raw": {
+          "bytes": 313129,
+          "path": "results/advcycle_1854_20261126/generated/ac1854_pg43836.txt",
+          "sha256": "44e5da52d02d2b27a984254af9751d93eab958e189f2f48c063eb98a426eaa9b"
+        },
+        "title": "Oukkari",
+        "url": "https://mirror.csclub.uwaterloo.ca/gutenberg/4/3/8/3/43836/43836-0.txt"
+      }
+    ]
+  },
+  "code": {
+    "bytes": 33880,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/gs1861_run.py",
+    "sha256": "044fa011cb526eee033a0c4bd67ca90df47c576e6c381922e0aa1a98e0f00bf0"
+  },
+  "controls": "Permute right images of the later chart. Also substitute an unrelated natural right window, keeping only arrows unambiguous in both directions across the raw pairing.",
+  "copy_rule": "Score fixed spans. For two literal copies that overlap or touch, the chart is constant.",
+  "eye_rule": "Single fixed-span count. For k>0, exclude w iff max(0,D-3)>2kw and all practice for w passes. For overlap k is undefined and no width is excluded. A forward disagreement after three drops rejects the pair of literal-copy flags independently of width. Raw inverse-only conflicts are recorded separately. Leave out each chain window and bridge its immediate neighbors. Offset zero is descriptive.",
+  "geometry": {
+    "bytes": 8762,
+    "path": "results/gapsupport_1861_20261126/gs1861_stage0.json",
+    "sha256": "ce4e72cefa3e7315b82306e96fc073e2d6a5fa9e7a50d9356f6debf8a08967b2"
+  },
+  "law_widths": {
+    "L1249": 4,
+    "W4": 4,
+    "W6": 6,
+    "W8": 8,
+    "free": 83
+  },
+  "practice_decks_per_law_and_language": 10,
+  "practice_rule": "Plant literal overlap unions jointly, with no intervening words. Separately plant the two offset-zero length-four gaps and six shifted synthetic k=4 counterparts with the published offsets and window lengths. Use fresh natural replacements. Each cell must have zero chart/support or roundtrip failures before Eye measurement.",
+  "seed_namespace": "GAPSUPPORT1861/v1/{purpose}",
+  "stats": "Nearest-rank-index (round Python) 0%, 5%, 50%, 95%, 100%. D/(2k) defined only if k>0.",
+  "test_cutoff": "Original measured-awake time limit in gs1861_start.json. Serial.",
+  "version": "gs1861-v1",
+  "windows_sha256": "a2f8392e106f9a5f862d69d6529ef81331b6bf12acff8b1403a5d630beafa6d3"
+}
