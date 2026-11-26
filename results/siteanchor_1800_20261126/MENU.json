@@ -1,0 +1,26 @@
+{
+  "stage": 0,
+  "frozen_before_any_deck_generation": true,
+  "convention": "Emit D[r] at the current reader r. Advance by left-rotating the deck by one (old site i goes to i-1), then apply the listed operation on the advanced deck. x = r-1 mod n is the emitted card's site after advance. All local indices wrap and increasing offsets follow increasing site coordinates. Every message resets to the same deck.",
+  "members": {
+    "hop2": "Swap x and x+2, sending the emitted card to r+1. The middle site is untouched, so three identical inputs return the same glyph at gap 2.",
+    "insert2": "Remove the card from x and insert it at x+2 along the three-site circular segment. The two other cards shift by -1. The middle site moves, breaking the hop2 gap-2 return on three identical inputs.",
+    "reverse5": "Reverse the five-site arc x-1 through x+3 inclusive. The emitted card moves to r+1 as for hop2, and a second swap can divert the gap-2 path when the intervening reader is two sites away.",
+    "back3": "Remove the card from x and insert it at x-3 within the four-site circular segment x-3 through x. The other three cards move +1. The emitted card goes to r-4, and the three older cards hold their pre-advance sites for this step.",
+    "front": "Remove x, interpreted as an index in the linear advanced deck 0..n-1, and prepend it at absolute site 0. Sites 0..x-1 advance by one within that list. Unlike the prior plain move-to-front rule, the full prior deck has first advanced cyclically, giving a different return path for cards outside the insertion segment.",
+    "reflect": "Reflect the whole advanced deck about site r, sending an old advanced site i to (2r-i) mod n. The emitted card goes to r+1. Two consecutive complete moves act on every tracked card by translation by twice the difference between the two readers."
+  },
+  "dropped": [
+    {
+      "member": "cut-to-emitted-card",
+      "exact_identity": "After advance, cut the advanced deck to start at x. This is exactly emit at r then rotate the original deck to start at r, since the advance cancels. It is the historical rotate-and-pull member m=1, b=0 as an update equation. The old concrete key/menu exclusion has its original scope; the resulting updates are also all rotations.",
+      "ledger": "notes/IDEAS.md, October12 prefix-reversal / alternating-wheel section, historical affine shuffle scope at lines 19278-19283; data/research-map.json node modular-shuffle, m=1 of 1..82."
+    }
+  ],
+  "related_ledger": [
+    "notes/IDEAS.md IM13-MTF and October11 Fixed-rank move-to-front83: prepend without the advance; separate rank-capacity and finite-key results.",
+    "notes/IDEAS.md October15 Direct-card transpose-list83: predecessor transposition without cyclic advance; hop2 has a two-site forward swap on the advanced deck.",
+    "notes/IDEAS.md October27 Fixed reader anchoring creates a repeat-gap equation: per-letter destinations as a second bank; this menu has deterministic destinations and fixes the rest of every action row.",
+    "notes/IDEAS.md October23 three-joker Solitaire and historical Chaocipher menus: joker/count cuts or two moving books with midpoint updates, respectively; none equals the listed one-book action maps."
+  ]
+}

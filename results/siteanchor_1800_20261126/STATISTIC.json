@@ -1,0 +1,176 @@
+{
+  "awake_seconds": 700.736,
+  "controls": {
+    "bytes": 909671,
+    "path": "results/gaplayout_1799_20261126/B4_CONTROLS.json",
+    "sha256": "438683aa0cd5309ef1c75ed59054d3cfcb83839fe1f6c04e8774e03dbeeb2095"
+  },
+  "counter": {
+    "bytes": 2660,
+    "path": "scripts/gl1799_profile.py",
+    "sha256": "f07eb0215bde3579d0d8a24eacfe6ed94fc1fa8c90e0aa710840ed0d6217b462"
+  },
+  "cpu_seconds": 0.847,
+  "eye_rule": "Only powered members. 200 new zero-double decks per language and all four B4 groups. Use inclusive empirical range and plus-one lower, upper and doubled-min tails. Stage 4 requires within both member ranges and beyond both B4 ranges in each language.",
+  "generation": "New disjoint book thirds between stages. Up to 4096 layout/key draws per preselected source, accepting first zero-double. All seeds are stated by sa1800_run.py.",
+  "generation_code": [
+    {
+      "bytes": 5885,
+      "path": "scripts/sa1800_model.py",
+      "sha256": "756c100d45d7df91884ff0ec851d189e58f54f51ea24b6fd6032d3a374190683"
+    },
+    {
+      "bytes": 27551,
+      "path": "scripts/sa1800_run.py",
+      "sha256": "cdabcde86eff5f4602d5539654ae26c7ef7a766312293446fab3c11556e25bf4"
+    },
+    {
+      "bytes": 8111,
+      "path": "scripts/sa1800_sources.py",
+      "sha256": "a4ede8153361d4897fd2733c25b1eca5d3163560f60318f481e137771c12f860"
+    }
+  ],
+  "members": {
+    "back3": {
+      "layout": "no-adjacent",
+      "signature": [
+        0.8718238366249669,
+        -0.14633605175269299,
+        -0.08394017735829382,
+        0.22310890129993907,
+        -0.13614421258614293,
+        0.20590770132613037,
+        -0.06237964046765917,
+        -0.17868733536421144,
+        -0.20173583837983863,
+        -0.010935402854493698,
+        0.15528966373456257
+      ],
+      "training_per_language": [
+        1,
+        4
+      ]
+    },
+    "front": {
+      "layout": "no-adjacent",
+      "signature": [
+        0.10707055999537518,
+        0.35412058207976094,
+        0.3117082046284251,
+        0.6233584846248755,
+        0.3790020644985601,
+        0.24553893730230084,
+        -0.03101848172900166,
+        -0.16116858326806022,
+        -0.12052722340236104,
+        -0.31946107477216895,
+        0.1730465844808228
+      ],
+      "training_per_language": [
+        16,
+        18
+      ]
+    },
+    "hop2": {
+      "layout": "no-adjacent",
+      "signature": [
+        0.8871421055996487,
+        -0.329235113168811,
+        0.29956845669629784,
+        -0.09437127795379346,
+        0.009241928975350498,
+        0.01608178016610063,
+        -0.02243874735035605,
+        0.020436821317392953,
+        -0.04336379212954934,
+        -0.051954219616269885,
+        0.009543009085684338
+      ],
+      "training_per_language": [
+        20,
+        20
+      ]
+    },
+    "insert2": {
+      "layout": "no-adjacent",
+      "signature": [
+        0.930484563861851,
+        -0.2532838290219604,
+        0.2484856003050782,
+        -0.029866399514589376,
+        0.00531140143987122,
+        0.02862232796220568,
+        -0.051821697513464916,
+        0.015045968213918584,
+        -0.042013153397197286,
+        -0.04329671646092442,
+        0.00310711140426165
+      ],
+      "training_per_language": [
+        20,
+        20
+      ]
+    },
+    "reflect": {
+      "layout": "no-adjacent",
+      "signature": [
+        -0.16562163850151143,
+        0.38230880106855936,
+        0.6236134691644674,
+        -0.0641004718428623,
+        0.3865858610288586,
+        -0.08046272510431948,
+        -0.14656502652628808,
+        -0.07757499616752371,
+        -0.04655558904239525,
+        0.36394766025357494,
+        -0.33964604618184435
+      ],
+      "training_per_language": [
+        20,
+        20
+      ]
+    },
+    "reverse5": {
+      "layout": "no-adjacent",
+      "signature": [
+        0.8422565606876313,
+        -0.3421709415447444,
+        0.28781095393378076,
+        -0.13831514424913646,
+        0.25178978594104756,
+        -0.05550661179036285,
+        0.04924339231219487,
+        -0.017411548899704928,
+        0.016517041535596636,
+        -0.041435759509204105,
+        0.018968911479466007
+      ],
+      "training_per_language": [
+        20,
+        20
+      ]
+    }
+  },
+  "null": "Per-message shuffle of emitted glyphs after its longest shared opening plus first branch glyph; reject adjacent equality. Preserve each body's counts, zero doubles and the opening tree.",
+  "raw_eye_reads": 0,
+  "score": "Mean Stage 1 zero-double z residuals at residues 2..12, equally pooled by available language, unit L2 norm. Score = projected z + (B4 Pearson dispersion - 82)/(4*sqrt(164)). Both terms use all-return opportunity-weighted expectation.",
+  "scoring_code": {
+    "bytes": 1988,
+    "path": "scripts/sa1800_stat.py",
+    "sha256": "e5e0018a34298dad421d8d79e9f6d0be338e75c7727aaef7c36f7319fff47163"
+  },
+  "sources": {
+    "bytes": 3262,
+    "path": "results/siteanchor_1800_20261126/SOURCES.json",
+    "sha256": "0cd49c59b693dda91483473c36218d6ee03394813194e6efeecc9f0319a9242c"
+  },
+  "status": "FROZEN_BEFORE_PILOT",
+  "threshold": "Per language 8/10 reject both B4 cells. At most 1/10 count-preserving nulls reject either B4 cell. Inclusive doubled min empirical tail, plus one, alpha=.05. Missing draws do not count and require all ten matched shuffles.",
+  "training": {
+    "bytes": 518278,
+    "path": "results/siteanchor_1800_20261126/STAGE1.json",
+    "sha256": "5ebe516ffe07e4d1ff3aba4f2f0b5ca935aa27a817d979262ef3834c179e3107"
+  },
+  "utc": "2026-11-26T01:06:19.738+00:00"
+}
