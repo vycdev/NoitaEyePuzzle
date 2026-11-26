@@ -1,5 +1,6 @@
 """Clock and supervised entry points for synthetic W4 suffix experiments."""
 
+from functools import cache
 from pathlib import Path
 from random import Random
 import sys
@@ -16,13 +17,19 @@ STAGE_LIMITS = {0: 1200, 1: 2700, 2: 4500}
 DEADLINE = None
 
 
+@cache
+def start_receipt():
+    """Keep the active clock available if Git temporarily replaces receipts."""
+    return read(OUT / "START.json")
+
+
 def remaining():
-    start = read(OUT / "START.json")["start_awake"]
+    start = start_receipt()["start_awake"]
     return min(start + LIMIT, DEADLINE or float("inf")) - awake()
 
 
 def checkpoint(label, **fields):
-    elapsed = awake() - read(OUT / "START.json")["start_awake"]
+    elapsed = awake() - start_receipt()["start_awake"]
     row = dict(utc=utc(), awake_seconds=round(elapsed, 3),
                remaining_awake_seconds=round(LIMIT - elapsed, 3), **fields)
     write(OUT / f"{label}.json", row)
@@ -34,7 +41,7 @@ def begin(stage):
     free = free_disk()
     started = awake()
     if stage == 0:
-        started = read(OUT / "START.json")["start_awake"]
+        started = start_receipt()["start_awake"]
     if stage in STAGE_LIMITS:
         if stage > 0:
             # Implementation time belongs to Stage 1 and starts after the precheck.

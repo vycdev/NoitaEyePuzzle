@@ -1,3 +1,76 @@
+<!-- LAZYSUFFIX_1812 -->
+## Daily summary — November 26, 2026, step 1812
+
+The reader recovered every letter in both Finnish practice puzzles.
+All three earlier English misses reached their limits without producing a key.
+The soundness tests found no case where a new rule excluded a known correct key.
+When the other moves were given, the new checker listed seven of nine missing moves, and the older checker had listed five.
+Both shuffled endings remained unresolved, and the fresh tests stayed closed.
+
+## Step 1812 · Sparse W4 suffix transport
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1812-REPLAY | Check the frozen W4 reader and inspect how it already uses hidden glyphs. | PASS. 119 code pins, 18 assets, two archived nine-message replays, and a fresh 600-letter nine-message round trip. The frozen reader already extends whole deck paths on failures. [Preflight](../results/lazysuffix_1812_20261126/STAGE0.json) |
+| 1812-WINDOWS | Trace only the glyph routes needed to rule out a failed read and keep rare moves free. | PASS. Zero planted cuts over 30 decks and 24 exhaustive toy decks. The held-row oracle lists 7/9 with full suffixes. [Soundness](../results/lazysuffix_1812_20261126/SOUNDNESS.json) · [Reach](../results/lazysuffix_1812_20261126/REACH.json) |
+| 1812-BLIND | Run three archived English misses, two Finnish regressions and two shuffles within 1,500 reader CPU seconds per case. | FAIL. English 0/3, Finnish 2/2, proved keyless shuffles 0/2, unresolved 2/2. Fresh and sealed tests gated. [Report](LAZYSUFFIX_20261126.md) |
+| 1812-TRACKED | W4, 83 cards, supplied sites, floor 600 and 720 and non-adjacent 720. | Archived development only. Sealed floor remains 720 and non-adjacent remains 840. [Per-case tracked rows](../results/lazysuffix_1812_20261126/TRACKED_ROWS.json) |
+
+<!-- END_LAZYSUFFIX_1812 -->
+
+<!-- FOLDED1812 notes/pending/step1810_IDEAS_ROWS.md aeb73c46e8e32eacf02b2380688ea0954a6db09127a104b2e3a7a344f699819d -->
+
+# Step 1810 · DRIFTRULE
+
+A three-clock return in E1 rules out swap two forward under both reset models with a shared non-adjacent bank. Pure advance with a shared reset also fails with adjacent readers allowed, and no readable Eye text appeared.
+
+| Step | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 1810-DRIFT | 1 | Use unread-card drift and common-reset fork constraints to check a shared bank. | Validated 82 rules on 2,460 practice decks and matched exhaustive search on 648 toy decisions. Reflection reached all 83 residues after two updates and was dropped. |
+| 1810-HOP | 1 | Require at least 8/10 rejections in each bilingual off-rule control group before examining the Eyes. | NOTHING for swap two forward with a 27-site non-adjacent bank. It alone passed, at 10/10 in all four cells per tier. E1 42/45 excluded it in A and B. The other 80 local rules missed power. |
+| 1810-ADJ | 1 | Let pure advance use a 27-site bank that admits adjacency. | NOTHING for Tier B. It rejected 10/10 W4 controls in each language and has a 35-position Eye core, with a proven minimum bound of 30. UNCLEAR for Tier A, which capped on all W4 controls and received no Eye check. |
+
+[Report](../DRIFTRULE_20261126.md) · [Power](../../results/driftrule_1810_20261126/STAGE3.json) · [Eye proofs](../../results/driftrule_1810_20261126/STAGE4.json)
+
+
+<!-- FOLDED1812 notes/pending/step1811_IDEAS_ROWS.md 3c49c7cec129a9cc8fa0190f8a24298b44029c882f741fe7a04ac96b323a9014 -->
+
+# Step 1811 · Corrected-site move repair at 840 supplied letters
+
+The revised search read the Finnish practice deck with 1,026 of 1,027 letters correct and an exact replay of all nine messages, while the English search capped without a key. Planted rows moved the true bank to first on both decks, and the sites-withheld and fresh tests stayed closed because the repair needed two reads.
+
+| Tier | Hypothesis | Test | Result |
+|---|---|---|---|
+| 1 | Wrong move rows can bias the bank score. | Keep the 12,960 candidate banks and compare fixed-row path rescoring with archived, planted and corrected-bank re-proposed rows. | English true bank probe ranks 1/1/1, Finnish 2,644/1/1. The frozen score put the disputed coordinates at 5,694 and 4,562. [Rank comparison](../../results/freesite4_1811_20261126/STAGE1.json) |
+| 1 | Exact path constraints and selective move release can repair both misses with corrected sites supplied. | Use corrected-bank proposals and free rare rows, followed by whole-row releases from failed cores and timed slices. Allow 900 reader CPU seconds per deck. | Finnish equivalent 1,026/1,027 at 73.59 CPU s. English capped at 896.02 CPU s. Its core releases opened zero wrong and 11 correct rows, and the timed fallback opened all seven wrong and 19 correct rows. [Repair receipt](../../results/freesite4_1811_20261126/STAGE2.json) |
+| 1 | The repaired reader is ready to test with sites withheld. | Require both corrected-site repairs before the eight-deck development panel and matched shuffle. | Gate unmet. Joint 0/9 and fresh 0/5 started. [Report](../FREESITE4_20261126.md) |
+
+
+<!-- FOLDED1812 notes/pending/step1813_IDEAS_ROWS.md 8ae90b3dbc9d5deac7bd18cfd0ac2a633ee295f408c4924157ccdb1b737a566d -->
+
+# Step 1813 · Move-pin conflicts
+
+Releasing one wrong move row recovered the entire English practice text with corrected reader sites, and the Finnish regression also passed. With the sites withheld, two of four practice decks passed and the shuffled letters were proved impossible, so the follow-up stayed closed.
+
+| Tier 1 row | Hypothesis and test | Result |
+|---|---|---|
+| 1813-REPLAY | Verify step 1811 pins, replay two practice certificates, and run a fresh known-key control. | PASS. 63 historical pins, 136 retained files, and 29 tracked files matched. All three controls replayed all nine messages and 1,027 letters each. [Correctness](../../results/freesite5_1813_20261126/STAGE0.json) |
+| 1813-CONFLICT | Shrink frequent-row conflicts and repair the 840-letter reads using the corrected site menus. | PASS on two synthetic decks. Four English conflicts each contained wrong row 4. Freeing it recovered 1,027/1,027 in 684.28 CPU s. Finnish needed no extra releases and recovered 1,022/1,027 in 134.12 CPU s. Both exactly re-encrypted all nine. Conflict minimality remained open. [Decisions](../../results/freesite5_1813_20261126/STAGE1.json) |
+| 1813-JOINT | Rescore sites with proposed rows and allow two changes to pinned move rows or settled sites. | UNCLEAR for recovery with sites withheld. 2/4 reads on Eye-like L1249 with 840 supplied letters and a 1,500 CPU s ceiling per case. Both misses spent their changes on correct rows. The shuffle was proved keyless. [Tracked row](../../results/freesite5_1813_20261126/TRACKED_ROW.json) |
+
+
+<!-- FOLDED1812 notes/pending/step1814_IDEAS_ROWS.md 0ae072353b7b9c01373e9881853a3050f69b2e18fa1430a0aa7ed374b27bf136 -->
+
+# Step 1814 · Exact hidden-site tracking
+
+The tracker agreed with brute force on the small decks and replayed all ten practice decks when given their keys. All 336 blind pilot decisions ran out of time, so the full panel and Eye checks stayed closed.
+
+| Step | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 1814-TRACK | 1 | Track every card position with shared reader sites and merge common openings. Compare against fixed-bank brute force and supplied-key plants. | PASS on 400/400 decisions across 320 toy decks. All 10 supplied keys replayed all nine messages. All 10 blind companions capped. Four published two-position verdicts replayed with synthetic labels. The widened-bank receipt lacked the glyph groups. [Correctness](../../results/exacttrack_1814_20261126/STAGE0.json) |
+| 1814-POWER | 1 | Freeze a 12-rule drift-stratified pilot and require at least 4/5 rejections in each W4 and pure-advance cell in English and Finnish. | UNCLEAR. All 240 controls and 96 true-rule plants capped at 1.20 CPU seconds per decision. Zero powered rules, zero Eye reads and zero new cores. [Pilot](../../results/exacttrack_1814_20261126/STAGE1.json) · [Report](../EXACTTRACK_20261126.md) |
+
+
 <!-- SUPPORT6_1809 -->
 ## Daily summary — November 26, 2026, step 1809
 

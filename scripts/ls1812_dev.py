@@ -1,7 +1,7 @@
 """Run the archived W4 panel before any answers enter the evaluator."""
 
 from dataclasses import dataclass
-from random import Random
+from pathlib import Path
 from time import process_time
 
 from ft1578_runtime import pin, read, write
@@ -9,11 +9,11 @@ from hw1772_packets import matched_shuffle
 from ls1812_checks import FLOOR, LIBRARY, NONADJ, OLD, former_missing, reach
 from ls1812_rows import RowList
 from ls1812_run import OUT, ROOT, WORK, begin, checkpoint, remaining
-from lw1780_data import grade
 from rg1797_rows import observations
 from se1731_panel import checked, confirm_pushed
 from sp1710_run import make_first
 from sw1777_integrity import good_worker
+from wr1784_checks import grade
 
 DEV_BUDGET = 1500
 SEARCH_BUDGET = 1475
@@ -28,7 +28,7 @@ SHUFFLE_SEEDS = dict(zip(CONTROLS, (1812096101, 1812100101), strict=True))
 
 @dataclass(frozen=True)
 class Archived:
-    directory: object
+    directory: Path
     tag: str
     inputs: str
     seal: str
@@ -176,6 +176,13 @@ def stage2(runner, runtime):
     runner.collect_parallel(ORDER, submit, collect, workers=2)
     checkpoint("DEV_BLIND_DECISIONS_COMPLETE", status="COMPLETE",
                decisions={tag: pin(OUT / f"DEV_{tag}.json") for tag in ORDER})
+    grade_completed(runner, files)
+
+
+def grade_completed(runner, files=None):
+    seal = read(OUT / "DEV_BLIND_DECISIONS_COMPLETE.json")
+    assert seal and seal["status"] == "COMPLETE" and set(seal["decisions"]) == set(ORDER)
+    decisions = {tag: read(checked(spec)) for tag, spec in seal["decisions"].items()}
     # Answer reads are confined to this post-decision evaluator.
     grades = {}
     native = RowList(LIBRARY)
@@ -184,8 +191,12 @@ def stage2(runner, runtime):
         answer = archive.answer() if archive else None
         grades[tag] = qualify(decisions[tag], answer)
         if tag in MISSES and grades[tag]["status"] != "PASS":
+            existing = read(OUT / f"SPLIT_{tag}.json")
+            if existing is not None and existing["status"] == "COMPLETE":
+                continue
             if remaining() > 30:
-                split = oracle_split(native, archive, files[tag], decisions[tag], answer)
+                inputs = files[tag] if files is not None else archive.reader_files(runner)
+                split = oracle_split(native, archive, inputs, decisions[tag], answer)
                 assert decisions[tag]["reader_cpu_seconds"] + split["cpu_seconds"] <= DEV_BUDGET
                 checkpoint(f"SPLIT_{tag}", status="COMPLETE", **split)
             else:
