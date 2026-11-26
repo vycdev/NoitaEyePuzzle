@@ -481,6 +481,14 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 118. **FORBIDMENU step 1863 — the powered read-anchored menu R5 fails.** R5 always swaps (0,1) relative to the emitted card after advance and optionally adds (2,4) or (−3,−1). The exact census allows a fresh shape at each read with 27 non-adjacent reader sites. R5 rejected **10/10** W4 and **10/10** free-move controls in each language. R1–R4 and F1–F2 rejected **0/10** per cell. All **4,014** toy decisions matched the brute oracle, and all **70** soundness decks and **140** fresh true-menu plants passed. R5 violated **50/884** length-12 Eye windows after shared-opening deduplication, **50/928** raw. Its first minimal core is `010` at **W2 positions 21–23** after stripping the frame. This excludes letter-consistent uses of R5 under the bank assumption. No readable text appeared. [Report](FORBIDMENU_20261126.md) · [Power](../results/forbidmenu_1863_20261126/STAGE2.json) · [Eye check](../results/forbidmenu_1863_20261126/STAGE3.json)
 
+119. **SHAPE4 step 1865 — 36 fixed reader-anchored shapes forbid the published W2 `010` core at body positions 21–23.** The rule emits, advances one site left and applies the same permutation relative to the emitted card's post-advance site. The bank has 27 cyclic non-adjacent readers. Offsets run from −3 to +3. **Short-filter exclusions**
+
+- **4 cards.** `S4-0003`, `S4-0008`, `S4-0026`, `S4-0058`, `S4-0069`, `S4-0079`, `S4-0210`, `S4-0244`, `S4-0466`, `S4-0477`, `S4-1141`, `S4-1164`, `S4-1546`, `S4-1561`, `S4-1580`, `S4-2382`, `S4-2393`.
+- **5 cards.** `S5-0064`, `S5-0078`, `S5-0446`, `S5-0472`, `S5-1143`, `S5-1146`, `S5-1216`, `S5-1240`, `S5-1255`, `S5-1268`, `S5-1559`, `S5-2362`, `S5-2373`, `S5-2388`.
+- **6 cards.** `S6-1145`, `S6-1239`, `S6-1372`, `S6-1385`, `S6-2368`.
+
+**Eye census exclusions and admissions.** Empty lists. **Untestable.** All other catalogue IDs, 298 four-card, 910 five-card and 1,850 six-card shapes, listed in the disposition. All received synthetic power tests. Every shape at each width 8, 10 and 12 had at least three certified accepts in some control cell, so zero met the eight-of-ten bilingual W4/free bar. All 61,160 matched true-shape decks passed. Step 1863's refuted R5 menu already covered `S4-1141`. The Eye census made zero reads. No readable text appeared. [Exact lists](../results/shape4_1865_20261126/DISPOSITION.json) · [Shape definitions](../results/shape4_1865_20261126/CATALOGUE.json) · [Report](SHAPE4_20261126.md)
+
 ## Constraints for the solver lanes
 
 - **FORKDRIFT1847, lanes 1–2.** Keep the current width panel. The failed Finnish free control leaves Eye move-width likelihoods and new equal-letter candidates unavailable. [Fact 109 controls](FORKDRIFT_20261126.md)
