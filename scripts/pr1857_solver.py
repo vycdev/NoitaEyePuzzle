@@ -67,15 +67,38 @@ class Cover:
 
     def __init__(self, tick, emit):
         self.entries = []
+        self.sources = {}
+        self.destinations = {}
+        self.directed = {}
         self.count = 0
         self.joint_groups = 0
         self.tick = tick
         self.emit = emit
 
+    def compatible(self, group):
+        candidates = (1 << len(self.entries)) - 1
+        for src, dst in group.push.items():
+            fixed = self.sources.get(src, 0) | self.destinations.get(dst, 0)
+            candidates &= ~(fixed ^ self.directed.get((src, dst), 0))
+            if not candidates:
+                return
+        while candidates:
+            bit = candidates & -candidates
+            yield self.entries[bit.bit_length() - 1]
+            candidates ^= bit
+
+    def index(self, group, size):
+        bit = 1 << len(self.entries)
+        self.entries.append((group, size))
+        for src, dst in group.push.items():
+            self.sources[src] = self.sources.get(src, 0) | bit
+            self.destinations[dst] = self.destinations.get(dst, 0) | bit
+            self.directed[src, dst] = self.directed.get((src, dst), 0) | bit
+
     def add(self, masks):
         self.joint_groups += 1
         remainder = [masks[0]]
-        for prior, _ in self.entries:
+        for prior, _ in self.compatible(masks[0]):
             remainder = [part for group in remainder for part in difference(group, prior, self.tick)]
             if not remainder:
                 return
@@ -83,7 +106,7 @@ class Cover:
         for group in remainder:
             size = group.count()
             self.count += size
-            self.entries.append((group, size))
+            self.index(group, size)
             self.emit(dict(arcs=packed(group), count=size, joint_witness=witness))
 
     def covers(self, group):
@@ -94,7 +117,7 @@ class Cover:
             return False
         source = group.push
         remaining = size
-        for other, cardinality in self.entries:
+        for other, cardinality in self.compatible(group):
             if all(source.get(x) == y for x, y in other.push.items()):
                 return True
             overlap = group
@@ -231,6 +254,8 @@ def compile_groups(replay, window, cuts, alphabet, width, tick, emit, stop, uppe
                     break
             clause = []
             for src, dst in groups[0].push.items():
+                if src == dst and len(groups[0].moved) == width:
+                    continue  # The W6 support bound already implies this arc.
                 literals = refuter.allowed(window[0], src, (dst,))
                 assert len(literals) == 1
                 if literals != [None]:
