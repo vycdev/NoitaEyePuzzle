@@ -1,0 +1,35 @@
+{
+  "archive_rank_threshold": "Median rank at most 4 in at least two of three English cases and rank at most 2 for the Finnish 720 wrong move.",
+  "awake_seconds": 636.332,
+  "code": [
+    {
+      "bytes": 17562,
+      "path": "scripts/sc1823_run.py",
+      "sha256": "3c09a5f8704019a97a6597f1361e4285cfdcaf6c0b5890d641363e029aee90c0"
+    },
+    {
+      "bytes": 8154,
+      "path": "scripts/sc1823_core.py",
+      "sha256": "2840edd281725014656480b39328c7f52b8e4941b6989bc53747b3a7e7888e74"
+    },
+    {
+      "bytes": 2924,
+      "path": "scripts/sc1823_native.cpp",
+      "sha256": "900095e52561b628a6cd5084b6f165edd79312b1ca81552fa244de06ca7f30ca"
+    },
+    {
+      "bytes": 7502,
+      "path": "scripts/sc1823_checks.py",
+      "sha256": "e68b4822def929e06e18aaa296fe1c58f6c0cc341a8279f9004a4fba8bc5f5a3"
+    }
+  ],
+  "controls": "Repeat the same procedure on both 1819 suffix glyph shuffles, using the 1821 one-row scorer and parents' archived menus. Grade against the parent wrong rows after sealing.",
+  "deletion": "Remove supplied letter/glyph cells and row pins. Known contiguous runs remain linked; only clock-zero runs share the reset. Recompute all bans and discard archived masks. Where a retained run reaches its hidden end, require the first hidden glyph at a reader and transport unions of possible sites through the rest of its ciphertext.",
+  "proof_seconds_per_query": 0.45,
+  "ranks": "Give every distinct proven core 1/(number of its pinned rows) per member. Break equal membership by 1821's language gain. Use midranks and row ID for release order ties.",
+  "remaining_awake_seconds": 11963.668,
+  "seed_conflicts": "Every distinct conflict in the 1819 sealed reader's final case receipt.",
+  "status": "FROZEN_BEFORE_RANKING",
+  "unproved": "An unreproduced archived conflict contributes no votes. Keep its archived proof status. A cap never licenses a deletion or supplies a proof.",
+  "utc": "2026-11-26T08:00:41.334+00:00"
+}
