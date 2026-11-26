@@ -1,0 +1,35 @@
+{
+  "awake_seconds": 712.838,
+  "bootstrap_runs": 0,
+  "cpu_seconds_completed_pass": 3.521,
+  "extra_gate_checks": {
+    "independently_recomputed_decks": 20,
+    "passed_if_deduplicated_votes_define_horizon": {
+      "L1249": 1,
+      "W4": 1
+    }
+  },
+  "eye_input_reads": 0,
+  "fresh_fits": 0,
+  "pending_ledger_rows": 0,
+  "pilot_fits": 0,
+  "pilot_nulls": 0,
+  "recovered_readable_text": false,
+  "research_map_tests_passed": 11,
+  "retained": {
+    "ignored_bytes": 2122650,
+    "path_manifest": true,
+    "public_sources": 4,
+    "regenerate": "python -B scripts/rf1869_horizon.py replay",
+    "saved_practice_packets": 0
+  },
+  "retries": [
+    "One multiline-marker failure during source intake before any horizon draw.",
+    "Replaced a universally no-double validator with a shape check and observed zero doubles. The natural-zero generator and seeds were unchanged, and the aborted attempt produced no horizon scores."
+  ],
+  "source_audit_cpu_measured": false,
+  "stage2_and_stage3": "Gated by Stage 1",
+  "status": "HORIZON_DATA_STOP",
+  "utc": "2026-11-26T20:50:49.840+00:00",
+  "verified_deck_replays": 20
+}

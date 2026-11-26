@@ -1,3 +1,20 @@
+<!-- BEGIN_RESETFIT_1869 -->
+## Daily summary — November 26, 2026, step 1869
+
+We checked how long the starting card order predicted the symbols read on twenty practice decks.
+Across each family, agreement fell below seventy-five percent by the fifth or sixth step after reset.
+Every deck fell short of the thirty reliable readings required to start guessing the letters.
+The trial stopped before fitting letters, reading sites, or shuffled controls.
+No readable text appeared, and the Eye Messages stayed unopened.
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1869-PINS | Verify the practice and replay code, then replay one fresh key in each family. Check the ledger and map for the exact proposed fit. | PASS. No exact duplicate, 119 frozen code pins verified and 18 complete messages replayed. [Controls](../results/resetfit_1869_20261126/STAGE0.json) |
+| 1869-HORIZON | Require 30 distinct agreeing readings before the first below-75% clock on each deck, with opening copies counted once. | NOTHING for this start rule. 0/20 clear 30. Pooled 90% / 75% / 50% crossings were 4 / 6 / 11 for L1249 and 3 / 5 / 15 for W4. [Counts](../results/resetfit_1869_20261126/STAGE1.json) |
+| 1869-FIT | Fit the reset order, reader sites and letters together, then compare with matched body shuffles. | GATED. No pilot scores, fresh recovery test, or bootstrap. [Report](RESETFIT_20261126.md) |
+
+<!-- END_RESETFIT_1869 -->
+
 <!-- BEGIN_ERASEW4_1864 -->
 ## Daily summary — November 26, 2026, step 1864
 
