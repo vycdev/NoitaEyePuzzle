@@ -1,0 +1,139 @@
+{
+  "awake_seconds": 1942.77,
+  "budget": 2400,
+  "decision": "KEY",
+  "evaluator_files_opened": 0,
+  "events": [
+    {
+      "arm": "unchanged",
+      "cpu_seconds": 15.78359,
+      "enumerated_product": 1,
+      "freed": [],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 18.87828,
+      "enumerated_product": 1,
+      "freed": [
+        9
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "UNSAT"
+    },
+    {
+      "arm": "single-row",
+      "cpu_seconds": 22.95906,
+      "enumerated_product": 9,
+      "freed": [
+        3
+      ],
+      "method": "narrowed prefix replay",
+      "verdict": "SAT"
+    }
+  ],
+  "fallback": null,
+  "fixed_starts_completed": 19,
+  "forced_rows": [],
+  "full_allowance": false,
+  "method": "narrowed prefix replay",
+  "packet": {
+    "bytes": 22389,
+    "path": "generated/sealw4na720_1801/inputs/pilot-fi.packet.json",
+    "sha256": "ea0bebaca84a2d8a0485ab3a9624ea881067897bb54bb4c011cc5b79258e074d"
+  },
+  "pair_count": 325,
+  "proposal_cpu_seconds": 1055.387575,
+  "proposal_source": "pilot-fi",
+  "reader_cpu_seconds": 31.622702,
+  "reader_log": {
+    "bytes": 102,
+    "path": "generated/sealw4na720_1801/logs/pilot-fi.1795657524486221000.log",
+    "sha256": "c6b8925efdc4878bd2a690072e71239c4d10a56bac4de3414c80013bda4fbecd"
+  },
+  "remaining_awake_seconds": 12457.23,
+  "replay": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true
+  },
+  "rows_freed": [
+    3
+  ],
+  "seal_commit": "e6747bb1e9d91d754322915091f5233c7af1450e",
+  "selection": {
+    "hits": 720,
+    "index": 18,
+    "loss": 0.05591107507631333,
+    "proposal": {
+      "bytes": 3360192,
+      "path": "generated/sealw4na720_1801/solve/pilot-fi.start18.json",
+      "sha256": "5d9f8318c751eea4e3b05da047b6c093e87778de947082907a35e741e1b0dac9"
+    },
+    "soft": {
+      "bytes": 1489186,
+      "path": "generated/sealw4na720_1801/solve/pilot-fi.start18.npz",
+      "sha256": "dc02399913d072ac9a37c334264da9dc5ea2586a0d5737874e3f5d2bf0e1f189"
+    },
+    "timing": {
+      "awake_seconds": 30.72582,
+      "cap_cpu_seconds": null,
+      "cpu_seconds": 29.431839,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 132300800000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+      "log": {
+        "bytes": 101,
+        "path": "generated/sealw4na720_1801/logs/pilot-fi.start18.1795656436243365000.log",
+        "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+      },
+      "peak_rss_bytes": 361971712,
+      "peak_sampled_lifetime_footprint_bytes": 321110784,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "trace": {
+      "bytes": 604,
+      "path": "generated/sealw4na720_1801/solve/pilot-fi.start18.trace.json",
+      "sha256": "46327b14a0e6dea602a7ed0d6a16f0a2125f6ca6dc235f762b4c5977fa7cb3b3"
+    }
+  },
+  "solver": {
+    "bytes": 41978,
+    "path": "generated/sealw4na720_1801/solve/pilot-fi.reader.json",
+    "sha256": "b9c3c255326dd67ed472c6f6c490e4b2d11333aac6e6d7f8455ea25d824bd33d"
+  },
+  "status": "CERTIFIED",
+  "timing": {
+    "awake_seconds": 33.240045,
+    "cap_cpu_seconds": 2391,
+    "cpu_seconds": 31.622702,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 131891200000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=2391.000000",
+    "log": {
+      "bytes": 102,
+      "path": "generated/sealw4na720_1801/logs/pilot-fi.1795657524486221000.log",
+      "sha256": "c6b8925efdc4878bd2a690072e71239c4d10a56bac4de3414c80013bda4fbecd"
+    },
+    "peak_rss_bytes": 840040448,
+    "peak_sampled_lifetime_footprint_bytes": 798458984,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-26T01:45:57.778+00:00",
+  "witness": {
+    "bytes": 33192,
+    "path": "generated/sealw4na720_1801/solve/pilot-fi.reader.key.json",
+    "sha256": "bb610b0ace26a5149ce64595bcc2e3b7120aca44a02855499ac0b3bc9c0950ae"
+  }
+}
