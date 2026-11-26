@@ -1,0 +1,99 @@
+{
+  "arms": {
+    "A": {
+      "added": 0,
+      "certificate": null,
+      "cpu_seconds": 357.885268,
+      "final_supplied": 600,
+      "final_verdict": "CPU_CAP",
+      "read": false,
+      "rounds": [
+        {
+          "attempts": [],
+          "candidate_source": "reader proposal",
+          "offered": {
+            "by_message": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "letters": 0,
+            "wrong": null,
+            "wrong_by_message": null
+          },
+          "prefix_anchor_swaps": 21,
+          "projected_by_message": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "round": 1,
+          "supplied_hits": 572
+        }
+      ],
+      "stop": "no letters past gate and margin",
+      "wrong_added": null
+    }
+  },
+  "awake_seconds": 1495.74,
+  "case_kind": "shuffle",
+  "initial": {
+    "fallback_candidate_keys": 0,
+    "key": null,
+    "method": null,
+    "packet": {
+      "bytes": 22648,
+      "path": "generated/selfext_1825/shuffle600-floor/initial.packet.json",
+      "sha256": "92eeec79ebf6ed5a2baa0583411b4dec3e7a3be6868c854d4ca2365c4911e854"
+    },
+    "partial": {
+      "bytes": 28002,
+      "path": "generated/selfext_1825/shuffle600-floor/initial.partial.json",
+      "sha256": "92cbb50bd60d6f75d9fb1eacd3474fcfbf93a6c1291a77fb2c6aca2d4583f088"
+    },
+    "phase": "reader",
+    "reader": {
+      "bytes": 17347,
+      "path": "generated/selfext_1825/shuffle600-floor/initial.reader.json",
+      "sha256": "d025ce646bef149bd5321aa7f84c4e90573895ea0b1f41c539b0a32bd4b0ef3d"
+    },
+    "root": {
+      "bytes": 1304549,
+      "path": "generated/w4low_1796/inputs/opened-en0.root.json",
+      "sha256": "41a2a4855e33dee05d9c64da123250b8b6827ba4562c053a67c2e85f21b77d64"
+    },
+    "timing": {
+      "reader": {
+        "awake_seconds": 374.975772,
+        "cap_awake_seconds": 3524.42609145795,
+        "cpu_seconds": 357.885268,
+        "finished_utc": "2026-11-26T09:05:38.036+00:00",
+        "free_bytes_before": 125747200000,
+        "launched_utc": "2026-11-26T08:59:23.059+00:00",
+        "peak_rss_bytes": 4825448448,
+        "peak_sampled_threads": 1,
+        "pid": 39427,
+        "reaped": true,
+        "returncode": -27,
+        "watchdog": null
+      }
+    },
+    "verdict": "CPU_CAP"
+  },
+  "reader_cpu_seconds": 357.885268,
+  "remaining_awake_seconds": 11104.26,
+  "status": "FINISHED",
+  "utc": "2026-11-26T09:05:38.061+00:00"
+}

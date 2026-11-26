@@ -1,0 +1,24 @@
+{
+  "awake_seconds": 782.124,
+  "continued_code": {
+    "bytes": 15215,
+    "path": "scripts/sx1825_pilot.py",
+    "sha256": "b3a1c68db7001d72d2955eb50b66a9ce59755c7eb854e4d81e369ceac2473d13"
+  },
+  "correction": "Treat a reader memory cap with a saved partial like a CPU cap for extension. A memory cap in root setup still stops the attempt. Retain both memory guards.",
+  "finding": "The first controller stopped an arm on a memory cap even if the worker wrote a partial key.",
+  "original_code": {
+    "bytes": 13448,
+    "path": "scripts/sx1825_pilot.py",
+    "sha256": "c553274be3dcc06e5092014e1f9ac1c11745e7e915e88613236f45f9877b341c"
+  },
+  "patch": {
+    "bytes": 5862,
+    "path": "results/selfext_1825_20261126/CAP_CONTINUATION.patch",
+    "sha256": "a923234f7e93dfd7698d6401f861079ebf3922d2695206b11aaf5c4fdb6cfefe"
+  },
+  "remaining_awake_seconds": 11817.876,
+  "reuse": "Replay saved decisions without launching their worker again. Reuse saved partial keys and charge all original CPU to the same per-deck totals.",
+  "status": "RESTORED_FROZEN_CAP_RULE",
+  "utc": "2026-11-26T08:53:44.441+00:00"
+}

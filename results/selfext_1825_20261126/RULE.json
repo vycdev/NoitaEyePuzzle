@@ -1,0 +1,81 @@
+{
+  "arm_b": "Use all projected letters up to the first off-site glyph, minus the same margin.",
+  "arm_c": "Use the true text for the number of letters the A rule allows at C's current state.",
+  "awake_seconds": 430.144,
+  "budgets_cpu": {
+    "first_extension": 150,
+    "half_retry": 60,
+    "initial": 360,
+    "later_extension": 90,
+    "root_within_call": 24,
+    "shared_deck": 2400
+  },
+  "conflict": "A global proof has no message attribution. Halve each newly extended message independently and retry the joint packet once.",
+  "declared_code": [
+    {
+      "bytes": 9955,
+      "path": "scripts/sx1825_checks.py",
+      "sha256": "373012ab1d0b3939ebf2c2550514b24e36b966eba6246f141a0b3a9af2eaa6cc"
+    },
+    {
+      "bytes": 10222,
+      "path": "scripts/sx1825_inputs.py",
+      "sha256": "d9b44bb6ec931e3ed93f42c1375ce79ad026f150fdf1c2e8210d9fc6b150b3c4"
+    },
+    {
+      "bytes": 3111,
+      "path": "scripts/sx1825_loop.py",
+      "sha256": "a3b6227df66ab5fb1e430674953162c3ee15f1624e69c78cc0eb703a9aad02f7"
+    },
+    {
+      "bytes": 13448,
+      "path": "scripts/sx1825_pilot.py",
+      "sha256": "c553274be3dcc06e5092014e1f9ac1c11745e7e915e88613236f45f9877b341c"
+    },
+    {
+      "bytes": 627,
+      "path": "scripts/sx1825_run.py",
+      "sha256": "8f91ba0385d063a7768830c91c617dc09c1d9bf13345c0321747c26ed65aaafe"
+    },
+    {
+      "bytes": 3255,
+      "path": "scripts/sx1825_worker.py",
+      "sha256": "8b177ccef884dfa1612763f1bfd9cd187abbbd8960cf6e3e0ff58eff239b542c"
+    }
+  ],
+  "gate": "A requires at least 2/3 English misses, both Finnish regressions, both shuffles proved keyless with zero extensions. A read requires at least 1007/1027 and every residual and ciphertext certified by legal replay. Compare A directly with length-only B.",
+  "language": {
+    "percentile": 0.05,
+    "rule": "All trailing conditional log2 means must meet the book threshold, starting with the first complete window. Subtract the margin.",
+    "thresholds": {
+      "en": {
+        "bits_per_letter": -2.9689447839953296,
+        "windows": [
+          999701,
+          374785
+        ]
+      },
+      "fi": {
+        "bits_per_letter": -3.261568619659325,
+        "windows": [
+          363028,
+          45162
+        ]
+      }
+    },
+    "window": 12
+  },
+  "margin": 3,
+  "model_receipt": {
+    "bytes": 3698,
+    "path": "results/langrank_1821_20261126/MODELS.json",
+    "sha256": "05ea57c0b4cffbc90f05a40fe668c559daa2c3cdf3bc3ba0b45dc981a96aa1cf"
+  },
+  "partial": "Certificate first. Otherwise use the first reader proposal or SAT candidate with the greatest count of physical supplied matches from reset.",
+  "projection": "At each supplied read, put its glyph on its reader by a swap if needed. From that projected prefix state, use candidate moves without corrections until the first glyph off the supplied reader sites.",
+  "remaining_awake_seconds": 12169.856,
+  "rounds": 4,
+  "status": "FROZEN_BEFORE_DEVELOPMENT_READER",
+  "stop": "A full legal key, a proved conflict after one half retry, no offered letters, no new candidate, or four extension rounds. A cap with a partial key leaves added letters provisional and can continue. Only a full physical key qualifies.",
+  "utc": "2026-11-26T08:47:52.460+00:00"
+}

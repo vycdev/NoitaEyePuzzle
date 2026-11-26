@@ -1,0 +1,135 @@
+--- a/scripts/sx1825_pilot.py
++++ b/scripts/sx1825_pilot.py
+@@ -5,6 +5,7 @@
+ from math import floor
+ import os
+ from pathlib import Path
++from shutil import copy2
+ import signal
+ from time import sleep
+
+@@ -48,9 +49,12 @@
+     return "ERROR"
+
+
+-def run_reader(folder, name, assets, packet, first, menus, cap, original_root=None):
++def run_reader(folder, name, assets, packet, first, menus, cap, original_root=None, previous=None):
+     base = folder / name
+     path = base.with_suffix(".packet.json")
++    if previous is not None:
++        assert read(checked(previous["packet"])) == packet
++        return previous
+     write(path, packet)
+     config = dict(packet=str(path), assets=str(assets))
+     timing = {}
+@@ -118,7 +122,7 @@
+     return grade(packet, key, answer)
+
+
+-def play(tag, item, assets, table, threshold):
++def play(tag, item, assets, table, threshold, previous):
+     folder = WORK / tag
+     folder.mkdir(exist_ok=True)
+     packet = read(checked(item["packet"]))
+@@ -127,14 +131,14 @@
+     menus = list(map(checked, item["menus"]))
+     answer = read(checked(item["answer"])) if "answer" in item else None
+     baseline = yield from run_reader(folder, "initial", assets, packet, first_path, menus,
+-                                     BASE_CPU, checked(item["root"]))
++                                     BASE_CPU, checked(item["root"]), previous.get("initial"))
+     total = cpu(baseline)
+     series = {}
+     for arm in ("A", "B", "C") if tag in MISSES else ("A", "B") if tag in REGRESSIONS else ("A",):
+         trial, current, attempts = baseline, packet, []
+         stopping = "round limit"
+         for step in range(1, ROUNDS + 1):
+-            if trial["verdict"] in {"LEGAL_KEY", "PROVED_KEYLESS", "ERROR", "AWAKE_CAP", "MEMORY_CAP"}:
++            if trial["verdict"] in {"LEGAL_KEY", "PROVED_KEYLESS", "ERROR", "AWAKE_CAP"}:
+                 stopping = trial["verdict"]
+                 break
+             if not trial.get("partial"):
+@@ -162,7 +166,7 @@
+                     break
+                 seed = start_spec(folder / f"{name}.first.json", first, candidate, proposal)
+                 next_trial = yield from run_reader(folder, name, assets, proposal, seed or first_path,
+-                                                   menus, budget)
++                                                   menus, budget, previous=previous.get(name))
+                 row["attempts"].append(dict(offered=measurement(current, offered, answer),
+                                             result=next_trial, half_retry=retry))
+                 total += cpu(next_trial)
+@@ -172,7 +176,7 @@
+                     if not retry and any(offered):
+                         continue
+                     break
+-                if next_trial["verdict"] in {"ERROR", "AWAKE_CAP", "MEMORY_CAP", "ROOT_INCOMPLETE"}:
++                if next_trial["verdict"] in {"ERROR", "AWAKE_CAP", "ROOT_INCOMPLETE"}:
+                     stopping = next_trial["verdict"]
+                     break
+                 if next_trial["phase"] == "root":
+@@ -197,6 +201,41 @@
+     assert total <= DECK_CPU, (tag, total)
+     return dict(initial=baseline, arms=series, reader_cpu_seconds=total,
+                 case_kind="shuffle" if tag in SHUFFLES else "practice")
++
++
++def saved_calls(case):
++    calls = {"initial": case["initial"]}
++    for arm, row in case["arms"].items():
++        for round_ in row["rounds"]:
++            for attempt in round_["attempts"]:
++                name = f"{arm.lower()}{round_['round']}" + ("-half" if attempt["half_retry"] else "")
++                calls[name] = attempt["result"]
++    return calls
++
++
++def continuations():
++    previous = {}
++    diagnostics = OUT / "initial_cap_handling"
++    for tag in TAGS:
++        path = OUT / f"CASE_{tag}.json"
++        original_path = diagnostics / path.name
++        if not path.exists() or original_path.exists():
++            continue
++        calls = saved_calls(read(path))
++        if not any(call["verdict"] == "MEMORY_CAP" and call.get("partial") for call in calls.values()):
++            continue
++        diagnostics.mkdir(exist_ok=True)
++        copy2(path, original_path)
++        previous[tag] = calls
++    if previous:
++        for name in ("STAGE2.json", "STAGE3.json"):
++            path = OUT / name
++            if path.exists():
++                copy2(path, diagnostics / name)
++                path.unlink()
++        checkpoint("CAP_CONTINUATION_START", status="RESUMING_SAVED_PARTIALS",
++                   cases={tag: list(calls) for tag, calls in previous.items()})
++    return previous
+
+
+ def schedule(games, end):
+@@ -270,17 +309,22 @@
+     end = begin(2)
+     assert read(OUT / "STAGE1.json")["status"] == "PASS"
+     rule = read(OUT / "RULE.json")
++    correction = read(OUT / "CAP_CONTINUATION.json")
+     for spec in rule["declared_code"]:
++        if correction and spec == correction["original_code"]:
++            spec = correction["continued_code"]
+         verify(spec)
+     pins = read(OUT / "PINS.json")
+     assets = checked(pins["reader_assets"]["sh1723_footprint"]).parent
+     tables = {lang: np.fromfile(checked(spec["table"]), dtype="<f8")
+               for lang, spec in read(OUT / "MODELS.json")["models"].items()}
++    previous = continuations() if correction else {}
+     games = {}
+     for tag in TAGS:
+         lang = "fi" if tag.startswith("fi") else "en"
+         threshold = rule["language"]["thresholds"][lang]["bits_per_letter"]
+-        if not (OUT / f"CASE_{tag}.json").exists():
+-            games[tag] = play(tag, pins["cases"][tag], assets, tables[lang], threshold)
++        if tag in previous or not (OUT / f"CASE_{tag}.json").exists():
++            games[tag] = play(tag, pins["cases"][tag], assets, tables[lang], threshold,
++                              previous.get(tag, {}))
+     schedule(games, end)
+     summarize()

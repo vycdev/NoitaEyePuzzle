@@ -1,3 +1,48 @@
+<!-- SELFEXT_1825 -->
+## Daily summary — November 26, 2026, step 1825
+
+We tried giving the puzzle reader more letters from endings it had guessed.
+Both Finnish practice sets read correctly from the letters they started with.
+The spelling test rejected many guesses, but neither it nor plain length recovered any of the three English practices.
+Neither shuffled practice supplied extra letters, and both searches ended before they could prove there was no key.
+The next test will measure how many correct letters the reader needs to finish each English practice.
+
+## Step 1825 · Language-gated W4 self-extension
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1825-REPLAY | Check earlier work for an exact repeat and verify model pins, practice keys and continuation handling. | PASS. No exact repeat. 45 planted messages replayed, with no false conflict in 12 toy extensions and 12/12 injected errors caught and backed off. [Checks](../results/selfext_1825_20261126/STAGE1.json) |
+| 1825-EXTEND | Add language-filtered guesses, length-only guesses or correct text of the gated length, then rerun the frozen reader. | NOTHING for the progression gate. English 0/3 in all arms, Finnish 2/2 exact in A and B. A added 146 with 1 wrong, B added 242 with 4 wrong and C added 146 correct. Shuffles offered zero extensions and both capped unresolved. [Pilot](../results/selfext_1825_20261126/STAGE2.json) |
+| 1825-TRACKED | W4 with 83 cards, sites supplied, and 600 or 720 given letters. | 2,570.56 reader CPU seconds. No fresh draws. [Tracked row](../results/selfext_1825_20261126/TRACKED_ROWS.json) · [Report](SELFEXT_20261126.md) |
+
+<!-- END_SELFEXT_1825 -->
+
+<!-- FOLDED1825 notes/pending/step1824_IDEAS_ROWS.md 40e4d4412fb1e555cf4f2caed0f76ebfe04fcfda4665b24861280706de3970bc -->
+
+# Step 1824 · ROWLAYOUT · Tier 1
+
+The original copy windows and shared-opening forks show no excess at the boundaries between physical row pairs. At least one fork lands within one glyph of a seam in 15 of the 26 null phases, so the alternate-order pilot stayed closed and both solver lanes should keep the standard order.
+
+| Step | Hypothesis | Test and observation | Outcome |
+| --- | --- | --- | --- |
+| 1824 · Tier 1 | The standard Eye layout might place more copy boundaries or opening forks at physical row seams than chance would predict. | Exact rebuild of 1,027 glyphs and 34 internal row-pair seams. Two practice decks returned all 16 planted boundaries. Copy starts/ends exact 1/72, within one 5/72, p = 0.948394 and 0.922502. Forks 0/5 and 1/5, p = 1 and 0.576923. All counts lie in the 10,000-draw null intervals. | **NOTHING.** No stage 2 pilot or Eye order counts. Standard order for lanes 1–2. [Report](ROWLAYOUT_20261126.md) |
+| 1824 · Tier 1 | The copy result might depend on treating overlapping windows as independent. | Shifted each overlapping or touching component together within its message, preserving lengths and opening cutoffs. Exact p = 0.868171 and 0.793730. | **NOTHING.** No readable text. [Controls](../results/rowlayout_1824_20261126/STAGE1.json) |
+
+NEXT: Ledger-check steps 1770, 1802 and 1803, then compare per-message glyph first-occurrence order with matched common-reset L1249 and W4 practice decks.
+
+<!-- FOLDED1825 notes/pending/step1826_IDEAS_ROWS.md 92195d3d103d8450f19de47a432f79160c6a8a1dda835d1e48fbf0f6f058edb9 -->
+
+# Step 1826 · FIRSTORDER · Tier 1
+
+Whole-message glyph first appearances and the first 20 ranks both gave weak separation between common and independent reset decks once the shared openings were removed. Neither pilot passed, so the Eye glyphs stayed unopened and the question remains open.
+
+| Step | Hypothesis | Test and observation | Outcome |
+| --- | --- | --- | --- |
+| 1826 · Tier 1 | A common reset makes post-opening glyph debut orders align across the nine messages. | Four matched cells, ten decks per arm in each, with random non-adjacent 27-site banks. L1249 EN/FI and W4 EN/FI gave COMMON **2/0/2/1** above cutoff and INDEPENDENT **10/10/10/9** below. Two known-key decks reproduced all nine messages each. | **UNCLEAR.** The whole-order pilot missed the power bar in all four cells. [Report](FIRSTORDER_20261126.md) |
+| 1826 · Tier 1 | The first 20 post-opening ranks may retain a signal diluted by later ranks. | Fresh matched decks from disjoint book sections gave COMMON **0/1/1/0** above cutoff and INDEPENDENT **10/10/10/10** below. The audit replayed 32 practice decks across the two pilots. | **UNCLEAR.** The variant missed the power bar in all four cells. Zero Eye reads and no glyph-order constraints. [Variant](../results/firstorder_1826_20261126/VARIANT.json) |
+
+NEXT: Calibrate cross-message glyph-frequency agreement on matched reset decks after masking shared openings and planted copy windows.
+
 <!-- SHRINKCORE_1823 -->
 ## Daily summary — November 26, 2026, step 1823
 

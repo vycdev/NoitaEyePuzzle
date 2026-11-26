@@ -1,0 +1,99 @@
+{
+  "arms": {
+    "A": {
+      "added": 0,
+      "certificate": null,
+      "cpu_seconds": 230.82540999999998,
+      "final_supplied": 720,
+      "final_verdict": "MEMORY_CAP",
+      "read": false,
+      "rounds": [
+        {
+          "attempts": [],
+          "candidate_source": "reader proposal",
+          "offered": {
+            "by_message": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "letters": 0,
+            "wrong": null,
+            "wrong_by_message": null
+          },
+          "prefix_anchor_swaps": 80,
+          "projected_by_message": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            3,
+            0
+          ],
+          "round": 1,
+          "supplied_hits": 627
+        }
+      ],
+      "stop": "no letters past gate and margin",
+      "wrong_added": null
+    }
+  },
+  "awake_seconds": 1725.204,
+  "case_kind": "shuffle",
+  "initial": {
+    "fallback_candidate_keys": 0,
+    "key": null,
+    "method": null,
+    "packet": {
+      "bytes": 22346,
+      "path": "generated/selfext_1825/shuffle720-nonadj/initial.packet.json",
+      "sha256": "af85b5d3e12811be3aa606d470b81e5c5feac6b93a47ab0b2f4fcbef1c2519fc"
+    },
+    "partial": {
+      "bytes": 28002,
+      "path": "generated/selfext_1825/shuffle720-nonadj/initial.partial.json",
+      "sha256": "be9693a5fc4b9c6b81cc146f52c7e8d48a8c8e7bc03490d22c8faa673c2dbadf"
+    },
+    "phase": "reader",
+    "reader": {
+      "bytes": 10944,
+      "path": "generated/selfext_1825/shuffle720-nonadj/initial.reader.json",
+      "sha256": "88e6083da3f7e24c921b7f9e8c427720314e6ca682ca3ed3ea7c3d223b63827b"
+    },
+    "root": {
+      "bytes": 1610976,
+      "path": "generated/sealw4na720_1801/inputs/pilot-en.root.json",
+      "sha256": "862a52bee52450ffa4e1d75ed593d117050a54e4a12f0b2f939d2d9a73d7da97"
+    },
+    "timing": {
+      "reader": {
+        "awake_seconds": 236.983813,
+        "cap_awake_seconds": 3311.594796166988,
+        "cpu_seconds": 230.82540999999998,
+        "finished_utc": "2026-11-26T09:06:52.874+00:00",
+        "free_bytes_before": 125337600000,
+        "launched_utc": "2026-11-26T09:02:55.891+00:00",
+        "peak_rss_bytes": 5477466112,
+        "peak_sampled_threads": 1,
+        "pid": 45696,
+        "reaped": true,
+        "returncode": -9,
+        "watchdog": "memory"
+      }
+    },
+    "verdict": "MEMORY_CAP"
+  },
+  "reader_cpu_seconds": 230.82540999999998,
+  "remaining_awake_seconds": 10874.796,
+  "status": "FINISHED",
+  "utc": "2026-11-26T09:09:27.523+00:00"
+}
