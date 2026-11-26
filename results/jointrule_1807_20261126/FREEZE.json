@@ -1,0 +1,332 @@
+{
+  "awake_seconds": 1404.843,
+  "caps_cpu_seconds": {
+    "advance": 0.54,
+    "general": 0.1
+  },
+  "comparator": {
+    "bilingual_min_infeasible": 8,
+    "book_block": 4,
+    "capped": "Counts against power, remains unresolved.",
+    "cases_per_language": 10,
+    "decision": "At least 8 INFEASIBLE in each applicable language/comparator cell per rule/tier.",
+    "inputs": [
+      "W4",
+      "advance"
+    ],
+    "pure_advance_rule_uses": [
+      "W4"
+    ],
+    "seed_namespace": "JOINTRULE1807/power",
+    "w4": "First naturally zero-double draw out of 64, matched reset/bank/text to advance."
+  },
+  "cpu_seconds": 0.889631,
+  "engine": {
+    "SAT": "Glucose4 incremental conflict slices with timer and CPU accounting.",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "generic_order": "Pinned physical DFS and shared-prefix fork tests.",
+    "native_table_precomputation": "Input-independent and outside each check.",
+    "numpy": "2.5.4",
+    "pysat": "1.9.dev17",
+    "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+    "salt": "JOINTRULE1807"
+  },
+  "eye": {
+    "expected_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "framing": "Top-level messages in pinned order, skip the first glyph in each.",
+    "one_file_read": true,
+    "output": "Verdict and position-only certified core if available. Witness export disabled.",
+    "path": "data/derived/messages.json",
+    "prediction": "Joint compatibility with the rule and tier; full 83-card deck, 27 cyclically non-adjacent shared sites.",
+    "prior": "Published lengths, shared openings, all-return marginals, absence of doubles, earlier partial gap and window tests."
+  },
+  "pins": [
+    {
+      "bytes": 17466,
+      "path": "scripts/jr1807_joint.cpp",
+      "sha256": "5c92b2df5eff0b16a2353230463f1025ecb8233f78aed45c55a9fc0b5c40e2b8"
+    },
+    {
+      "bytes": 12543,
+      "path": "scripts/jr1807_data.py",
+      "sha256": "1e753f01f03a314de248e4c30c3664ca0ee069790eb061458bf19ba1448c84ea"
+    },
+    {
+      "bytes": 21819,
+      "path": "scripts/jr1807_run.py",
+      "sha256": "414eeadeaf80030a90b4f0f56c33813dbad99b75f0d2fde35e07cd705d992ce2"
+    },
+    {
+      "bytes": 11922,
+      "path": "scripts/jr1807_solver.py",
+      "sha256": "fa47778caaabe807796e9e01bfa796fc7759aed15cd2b32391423ea75285679d"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 21533,
+      "path": "scripts/el1774_run.py",
+      "sha256": "dbdcc9118d4e959d3ade3205981ad69190c45d11187176214ab8b1bd154aa164"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "bytes": 5885,
+      "path": "scripts/sa1800_model.py",
+      "sha256": "756c100d45d7df91884ff0ec851d189e58f54f51ea24b6fd6032d3a374190683"
+    },
+    {
+      "bytes": 8111,
+      "path": "scripts/sa1800_sources.py",
+      "sha256": "a4ede8153361d4897fd2733c25b1eca5d3163560f60318f481e137771c12f860"
+    },
+    {
+      "bytes": 5177,
+      "path": "scripts/fb1804_sources.py",
+      "sha256": "9d7470a880d6d7d706d7bae7d788e772e95314c1b31a2d8ccb3e9f4429d55177"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 4532,
+      "path": "scripts/cz1760_rule.py",
+      "sha256": "fb02df5d9db62099fa59d9fc6545de5f133dad4a4bbe5f73df38dabf461379b5"
+    },
+    {
+      "bytes": 3145,
+      "path": "scripts/cz1760_runtime.py",
+      "sha256": "75e209f18a7ecf1b92c59fdfd1240953238af244371b764042a8f68b53575ac2"
+    },
+    {
+      "bytes": 5753,
+      "path": "scripts/zr1750_data.py",
+      "sha256": "151603566e3cffc39425a0d42a59ccbb724eb0ea88ba830e1f7dbe047b6afb64"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 5633,
+      "path": "scripts/rr1769_measure.py",
+      "sha256": "04b051f344207e105e1d39d316261c1c75a782cef9b6ce4c4969f7324747b07c"
+    },
+    {
+      "bytes": 3832,
+      "path": "scripts/rn1770_audit.py",
+      "sha256": "58d5c4de5bd02a48007d6bf8019c0314b10125c5a53b10da6a0e465c10dff9b7"
+    },
+    {
+      "bytes": 4060,
+      "path": "scripts/rn1770_measure.py",
+      "sha256": "590b9da56979885995a7a940f855ae59252190fdc69f16b6893b90b53d362fd0"
+    },
+    {
+      "bytes": 2660,
+      "path": "scripts/gl1799_profile.py",
+      "sha256": "f07eb0215bde3579d0d8a24eacfe6ed94fc1fa8c90e0aa710840ed0d6217b462"
+    },
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 39879,
+      "path": "results/forbid_1804_20261126/BASE_PATTERNS.json",
+      "sha256": "62adb7527aa5e26f2860a3ba33df6c38743919ee617b52efc685c9dd5808596e"
+    },
+    {
+      "bytes": 26375,
+      "path": "results/forbid_1804_20261126/EXTRA_PATTERNS.json",
+      "sha256": "9d454f642fd563e34206cd9bb99cd1bbf7272ab4c0b3ba6a2ed71e1b3a07a02d"
+    },
+    {
+      "bytes": 17401,
+      "path": "results/forbid_1804_20261126/STAGE2.json",
+      "sha256": "f745e24ada3e24825f98d3a4e49d5c90870d619725932d9ed238e364a476365a"
+    },
+    {
+      "bytes": 102878,
+      "path": "results/forbid_1804_20261126/STAGE4_PILOT.json",
+      "sha256": "eb0e4d248128160de51c1807ae2f3864e5e482b396681e5b8cfdd970755ad0ea"
+    },
+    {
+      "bytes": 3675,
+      "path": "results/forbid_1804_20261126/SOURCES.json",
+      "sha256": "483ceef52c5bad51d2988d91fa24f320ed7ceec643394cfa04d4a30d1a09fea8"
+    },
+    {
+      "bytes": 31862,
+      "path": "results/jointrule_1807_20261126/STAGE0.json",
+      "sha256": "eb95ee1966ed71aefdbcca9fe3a59aefe8de65c20d72015aaf7fa5ff5784878c"
+    },
+    {
+      "bytes": 102356,
+      "path": "results/jointrule_1807_20261126/STAGE1.json",
+      "sha256": "f4624d55bcbafb9a01a704400b642d97699480df608d14d81e6089afef2e2598"
+    },
+    {
+      "bytes": 6458,
+      "path": "results/jointrule_1807_20261126/QUICK_FREEZE.json",
+      "sha256": "43474dd36fe6587f027b982d197d412d231f3bf74c076c143f0196daddee62af"
+    },
+    {
+      "bytes": 19476,
+      "path": "results/jointrule_1807_20261126/QUICK.json",
+      "sha256": "dc4623393c28cbd4fb65066a624cf409223dab9cfa536e0205d9a89a9c47fce2"
+    }
+  ],
+  "raw_eye_reads": 0,
+  "rules": [
+    "advance",
+    "back3",
+    "hop2",
+    "insert2",
+    "reflect",
+    "reverse5",
+    "cycle_+0_+2_+3_+2_+3_+0",
+    "cycle_+1_+2_+3_+2_+3_+1",
+    "cycle_+1_+2_+3_+3_+1_+2",
+    "cycle_-1_+0_+1_+1_-1_+0",
+    "cycle_-1_+0_+2_+0_+2_-1",
+    "cycle_-1_+0_+2_+2_-1_+0",
+    "cycle_-1_+0_+3_+3_-1_+0",
+    "cycle_-1_+1_+2_+1_+2_-1",
+    "cycle_-1_+1_+2_+2_-1_+1",
+    "cycle_-1_+1_+3_+1_+3_-1",
+    "cycle_-1_+1_+3_+3_-1_+1",
+    "cycle_-1_+2_+3_+2_+3_-1",
+    "cycle_-1_+2_+3_+3_-1_+2",
+    "cycle_-2_+0_+1_+1_-2_+0",
+    "cycle_-2_+0_+2_+0_+2_-2",
+    "cycle_-2_+0_+2_+2_-2_+0",
+    "cycle_-2_+0_+3_+3_-2_+0",
+    "cycle_-2_+1_+2_+1_+2_-2",
+    "cycle_-2_+1_+2_+2_-2_+1",
+    "cycle_-2_+1_+3_+1_+3_-2",
+    "cycle_-2_+1_+3_+3_-2_+1",
+    "cycle_-2_+2_+3_+2_+3_-2",
+    "cycle_-2_+2_+3_+3_-2_+2",
+    "cycle_-2_-1_+0_+0_-2_-1",
+    "cycle_-2_-1_+0_-1_+0_-2",
+    "cycle_-2_-1_+1_+1_-2_-1",
+    "cycle_-2_-1_+1_-1_+1_-2",
+    "cycle_-2_-1_+2_+2_-2_-1",
+    "cycle_-2_-1_+2_-1_+2_-2",
+    "cycle_-2_-1_+3_+3_-2_-1",
+    "cycle_-2_-1_+3_-1_+3_-2",
+    "cycle_-3_+0_+1_+1_-3_+0",
+    "cycle_-3_+0_+2_+0_+2_-3",
+    "cycle_-3_+0_+2_+2_-3_+0",
+    "cycle_-3_+0_+3_+3_-3_+0",
+    "cycle_-3_+1_+2_+1_+2_-3",
+    "cycle_-3_+1_+2_+2_-3_+1",
+    "cycle_-3_+1_+3_+1_+3_-3",
+    "cycle_-3_+1_+3_+3_-3_+1",
+    "cycle_-3_+2_+3_+2_+3_-3",
+    "cycle_-3_+2_+3_+3_-3_+2",
+    "cycle_-3_-1_+0_+0_-3_-1",
+    "cycle_-3_-1_+0_-1_+0_-3",
+    "cycle_-3_-1_+1_+1_-3_-1",
+    "cycle_-3_-1_+1_-1_+1_-3",
+    "cycle_-3_-1_+2_+2_-3_-1",
+    "cycle_-3_-1_+2_-1_+2_-3",
+    "cycle_-3_-1_+3_+3_-3_-1",
+    "cycle_-3_-1_+3_-1_+3_-3",
+    "cycle_-3_-2_+0_+0_-3_-2",
+    "cycle_-3_-2_+0_-2_+0_-3",
+    "cycle_-3_-2_+1_+1_-3_-2",
+    "cycle_-3_-2_+1_-2_+1_-3",
+    "cycle_-3_-2_+2_+2_-3_-2",
+    "cycle_-3_-2_+2_-2_+2_-3",
+    "cycle_-3_-2_+3_+3_-3_-2",
+    "cycle_-3_-2_+3_-2_+3_-3",
+    "cycle_-3_-2_-1_-1_-3_-2",
+    "cycle_-3_-2_-1_-2_-1_-3",
+    "swap_+1_+2_+2_+1",
+    "swap_+1_+3_+3_+1",
+    "swap_+2_+3_+3_+2",
+    "swap_-1_+0_+0_-1",
+    "swap_-1_+1_+1_-1",
+    "swap_-1_+2_+2_-1",
+    "swap_-1_+3_+3_-1",
+    "swap_-2_+0_+0_-2",
+    "swap_-2_+1_+1_-2",
+    "swap_-2_+2_+2_-2",
+    "swap_-2_+3_+3_-2",
+    "swap_-2_-1_-1_-2",
+    "swap_-3_+0_+0_-3",
+    "swap_-3_+1_+1_-3",
+    "swap_-3_+2_+2_-3",
+    "swap_-3_+3_+3_-3",
+    "swap_-3_-1_-1_-3",
+    "swap_-3_-2_-2_-3"
+  ],
+  "status": "FROZEN_BEFORE_POWER_AND_EYE",
+  "tiers": [
+    "A",
+    "B"
+  ],
+  "utc": "2026-11-26T03:33:41.847+00:00"
+}
