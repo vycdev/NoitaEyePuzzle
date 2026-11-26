@@ -1,0 +1,10 @@
+# Step 1817 · Coupled letter releases
+
+Releasing Finnish letter 26's move row and settled site together recovered the last regression miss, and all four regression decks read. The frozen reader then read three of four fresh decks and all four development decks, and both matched shuffles were proved keyless.
+
+| Tier 1 row | Hypothesis and test | Result |
+|---|---|---|
+| 1817-REPLAY | The frozen 1815 reader still physically replays its saved certificate and a fresh known-key deck. Check the pinned reader, rule, miss inputs and matched shuffle. | PASS. Both nine-message forward and backward replays passed, and the shuffle was proved keyless. Total 104.98 CPU s. [Precheck](../../results/freesite7_1817_20261126/STAGE0.json) |
+| 1817-LETTER | Treating a site's and move row's release as a single change can hit conflicts that earlier ranked pins left unresolved. Compare to exhaustive selection and rerun the sites-withheld regressions. | PASS on synthetic regressions. 512 selector checks agreed. The new first picks are Finnish letter 26's pair and English move 4. Four reads and a keyless shuffle in 736.51 reader CPU s. [Audit](../../results/freesite7_1817_20261126/STAGE1.json) · [Grades](../../results/freesite7_1817_20261126/STAGE2.json) |
+| 1817-840 | Withhold the sites and supply 840 letters on two fresh English and two fresh Finnish decks. Run the frozen reader for up to 1,500 CPU s per case with a matched shuffle. | PASS, 3/4 at 840 and shuffle proved keyless in 1,745.62 reader CPU s total. The minimum remains unknown. The sealed follow-up hashes and protocol are on origin for lane 3. [Tracked row](../../results/freesite7_1817_20261126/TRACKED_ROW.json) · [Follow-up](../../results/freesite7_1817_20261126/SEALED_PANEL.md) |
+| 1817-DEVELOPMENT | Check the frozen reader on four earlier development decks outside steps 1813–1817's regression set. | 4/4 qualified in 562.34 reader CPU s with 1,021–1,027 correct letters and nine exact replays each. Development evidence only. [Grades](../../results/freesite7_1817_20261126/STAGE4.json) |
