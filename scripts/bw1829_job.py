@@ -14,6 +14,7 @@ from ft1578_runtime import Child, LIBPROC, ROOT, awake, environment, interruptib
 
 MAX_SLICE = 1800
 PILOT_CPU = 900
+LONG_TIMER_RESERVE = 6
 JOB_BUDGET = {**dict.fromkeys(ENGLISH, 21600), **dict.fromkeys(SHUFFLES, 10800), FINNISH: 120}
 TERMINAL = {"LEGAL_KEY", "PROVED_KEYLESS", "ERROR"}
 ASSETS = WORK / "assets"
@@ -132,8 +133,14 @@ class CaseRun:
         return self.slices[-1]["verdict"] if self.slices else "QUEUED"
 
     @property
+    def timer_reserve(self):
+        # Keep the measured Darwin timer and reap overhead inside long slices.
+        return LONG_TIMER_RESERVE if self.budget > PILOT_CPU else 0.07
+
+    @property
     def finished(self):
-        return self.latest in TERMINAL or self.budget - self.used <= 1.0
+        reserve = 1 if self.budget <= PILOT_CPU else self.timer_reserve + 1
+        return self.latest in TERMINAL or self.budget - self.used <= reserve
 
     def measure(self, timing=None):
         sample = read(self.directory / "sample.json") or {}
@@ -158,6 +165,7 @@ class CaseRun:
         self.directory = directory = self.path / f"slice-{index:04d}"
         directory.mkdir()
         self.cpu_cap = min(MAX_SLICE, self.budget - self.used)
+        guard_seconds = self.cpu_cap - self.timer_reserve
         # Allow the last CPU seconds even at less than full CPU utilization.
         end = min(awake() + 2 * self.cpu_cap + 30, deadline)
         journal = self.path / "journal.json"
@@ -165,6 +173,7 @@ class CaseRun:
         write(directory / "BASELINE.json",
               dict(previous_verdict=self.latest, restart_after_memory=self.latest == "MEMORY_CAP",
                    candidate_restored=bool(saved.get("candidate")), cpu_budget=self.cpu_cap,
+                   guard_cpu_seconds=guard_seconds,
                    proved_conflicts_restored=len(saved.get("proofs", {})),
                    suffix_explanations_restored=sum(map(len, saved.get("suffix", {}).values())),
                    fallback_phase=(saved.get("fallback") or {}).get("phase")))
@@ -178,7 +187,7 @@ class CaseRun:
                             journal=relative(journal), sample=relative(directory / "sample.json"),
                             slice=index, toy=self.spec.get("toy", False)))
         self.last_sample = -100
-        self.child = Child("bw1829_worker.py", ("launch", request, self.cpu_cap - 0.07),
+        self.child = Child("bw1829_worker.py", ("launch", request, guard_seconds),
                            directory / "reader.log", end - awake(), lock_fd=lock)
         write(directory / "ACTIVE.json", dict(cpu_seconds=0, peak_rss_bytes=0, utc=utc()))
 
