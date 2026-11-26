@@ -1,3 +1,21 @@
+<!-- BEGIN_CRIBAMBIG_1843 -->
+## Daily summary — November 26, 2026, step 1843
+
+We gave a puzzle reader the starts of nine practice messages and checked whether the same scrambled messages could hide different endings.
+Three of the four decks admitted different endings even with 837 letters supplied, and one English deck admitted at least 140.
+The archived reader had read the 720-letter English control exactly, and our search found no competing ending on that deck.
+The two shorter English cribs each admit at least 251 continuations when we carry forward the confirmed examples from longer cribs, while the shortest Finnish search ran out of time.
+The next test will check whether English and Finnish language scores pick the planted endings when several endings produce the same scrambled messages.
+
+| Tier 1 row | Test | Result |
+| --- | --- | --- |
+| 1843-CONTROLS | Check prior work, verify synthetic input hashes and replay planted keys, then compare the witness finder with small exhaustive examples. | No exact repeat. Eight true keys replayed 72 messages. Four toy masks gave full agreement at 34 tested positions. A changed glyph was rejected and all 1,027 supplied EN0 queries were ruled out. [Input replay](../results/cribambig_1843_20261126/STAGE0.json) · [Finder checks](../results/cribambig_1843_20261126/STAGE1.json) |
+| 1843-PILOT | 720-floor English control and 837-letter EN0, 63 and 61 sampled positions. | Control 0/63, EN0 10/61. EN0 certified 140 texts, 7.13 bits total and 2 product bits. Neither search capped. [Pilot](../results/cribambig_1843_20261126/STAGE2.json) |
+| 1843-CURVE | Three further 837-letter decks, then two languages at 450 and 192. | Additional 837 counts EN1 24, FI0 1, FI1 15. Pooling nested cribs certifies at least 251 EN0 texts at 450 and 192. FI0 has no witness, with all 63 queries capped at 192. [Curve](../results/cribambig_1843_20261126/STAGE3.json) · [Audit](../results/cribambig_1843_20261126/AUDIT.json) |
+| 1843-TRACKED | 83-card W4, supplied readers, planted-key ambiguity at 837, 450 and 192, 720-floor control. | Differing continuations certified on three of four 837-letter decks. No blind recovery milestone. One worker with up to 180 native CPU seconds per deck. [Report](CRIBAMBIG_20261126.md) |
+
+<!-- END_CRIBAMBIG_1843 -->
+
 <!-- PREFIXGROW_1841 -->
 ## Daily summary — November 26, 2026, step 1841
 
@@ -37068,3 +37086,18 @@ The first-return score missed every advance-then-front practice deck in English 
 | --- | --- | --- | --- |
 | 2026-11-26 / Tier 1 / Step 1803 front | Moving the emitted card to the front changes the timing of its first return. | Frozen gap 1–60 hazard. Ten matched English and ten Finnish sets, 0/10 against pure advance and 0/10 against W4 in each language. All pure, W4 and same-rule letter shuffle alarm counts were 0/10. | Power gate failed. Eye comparison and recovery protocol stayed closed. [Report](FIRSTRETURN_20261126.md) |
 | 2026-11-26 / Tier 1 / Step 1803 hop2 | Swapping the emitted card two sites forward may register on the same hazard score. | Same held-out cases, score and cutoff. Hits against pure advance and W4 and all null alarms were 0/10 in each language. | Secondary comparison only. [Pilot](../results/firstreturn_1803_20261126/STAGE2.json) |
+
+
+<!-- FOLDED1843 notes/pending/step1842_IDEAS_ROWS.md bb954181ba41bb283f21bda133eb8e54ede7110fc0c17fbe09567931c924c79f -->
+
+# Step 1842 · EDITNEIGH1842 · Lane 3
+
+Neither set of 15 copy mismatches showed a glyph one digit-step from its prediction, although fresh practice decks detected four planted changes in 9–10 of 10 decks per language. The fork hits all came from one repeated pair and fell short under shared glyph renaming, so the test yielded no erasure candidates.
+
+| Tier 1 hypothesis | Expected observation and test | Verdict and numerical result |
+|---|---|---|
+| EDITNEIGH1842-C · Loose S3 copy mismatches can be direction misreads. | Freeze C and score it against the exact independent reference and shared 83-label renaming. Require ≥3 hits, both tails ≤.01 and fresh bilingual power. | **NOTHING.** C practice flags at 0/2/4 misreads were 0/1/10 of 10 in each language. Eyes 0/15 vs Poisson-binomial and renaming means .775/.82427, both tails 1. |
+| EDITNEIGH1842-D · Extra U windows support the same test on separate targets. | Apply the same plurality to the 11 predeclared extra windows and require independent practice power. | **NOTHING.** Practice flags 0/3/9 English and 0/2/10 Finnish. Eyes 0/15 vs means .850/.82427, both tails 1. |
+| EDITNEIGH1842-B · A true-edit fork control may expose an apparent excess driven by reused glyph labels. | Score all 36 first-fork message pairs with the same rule and compare the independent and shared-renaming tails. | **NOTHING under the joint rule.** 18/36 hits all from 48/49, with Poisson-binomial tail 5.03 × 10⁻¹⁴ and shared-renaming tail .05537. No conflict with fact 69 and no candidate erasures. |
+
+[Report](EDITNEIGH2_20261126.md) · [Frozen protocol](../results/editneigh2_1842_20261126/PROTOCOL.json) · [Practice](../results/editneigh2_1842_20261126/PILOT.json) · [Eye scores](../results/editneigh2_1842_20261126/EYE.json)

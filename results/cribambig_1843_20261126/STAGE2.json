@@ -1,0 +1,125 @@
+{
+  "awake_seconds": 849.375,
+  "cases": [
+    {
+      "all_witnessed_positions": 0,
+      "awake_seconds": 3.905,
+      "certified_bits_lower_bound": 0.0,
+      "certified_distinct_texts": 1,
+      "deck": "floor-en1",
+      "direct_distinct_texts": 1,
+      "median_changes": null,
+      "median_changes_distinct_witnesses": null,
+      "native_cpu_seconds": 3.762244,
+      "outcomes": {
+        "CAPPED": 0,
+        "SAT": 0,
+        "UNSAT": 63
+      },
+      "product": {
+        "bits": 0,
+        "distinct_hidden_texts": 1,
+        "independently_replayed_nonempty_subsets": 0,
+        "rejected_extensions": 0,
+        "witness_indices": []
+      },
+      "rounds": {
+        "narrow": {
+          "counts": {
+            "mixed": 0,
+            "rejoin_seeds": 0,
+            "repairs": 0,
+            "reset_binding_branches": 0,
+            "single_rows": 1188,
+            "two_rows": 0
+          },
+          "cpu_seconds": 0.019934,
+          "last_phase": "single rows",
+          "status": "COMPLETE"
+        },
+        "wide": {
+          "counts": {
+            "mixed": 592122,
+            "rejoin_seeds": 107406,
+            "repairs": 510,
+            "reset_binding_branches": 0,
+            "single_rows": 0,
+            "two_rows": 1682713
+          },
+          "cpu_seconds": 3.74231,
+          "last_phase": "forced one-step rejoin",
+          "status": "COMPLETE"
+        }
+      },
+      "rung": "floor720",
+      "sample_size": 63,
+      "supplied": 720,
+      "total_cpu_seconds": 3.88211,
+      "witnessed_fraction": 0.0
+    },
+    {
+      "all_witnessed_positions": 22,
+      "awake_seconds": 40.341,
+      "certified_bits_lower_bound": 7.129283016944966,
+      "certified_distinct_texts": 140,
+      "deck": "en0",
+      "direct_distinct_texts": 139,
+      "median_changes": 1.5,
+      "median_changes_distinct_witnesses": 5.0,
+      "native_cpu_seconds": 32.8641,
+      "outcomes": {
+        "CAPPED": 0,
+        "SAT": 10,
+        "UNSAT": 51
+      },
+      "product": {
+        "bits": 2,
+        "distinct_hidden_texts": 4,
+        "independently_replayed_nonempty_subsets": 3,
+        "rejected_extensions": 0,
+        "witness_indices": [
+          0,
+          124
+        ]
+      },
+      "rounds": {
+        "narrow": {
+          "counts": {
+            "mixed": 0,
+            "rejoin_seeds": 0,
+            "repairs": 0,
+            "reset_binding_branches": 0,
+            "single_rows": 15249460,
+            "two_rows": 0
+          },
+          "cpu_seconds": 27.6049,
+          "last_phase": "single rows",
+          "status": "COMPLETE"
+        },
+        "wide": {
+          "counts": {
+            "mixed": 398151,
+            "rejoin_seeds": 107406,
+            "repairs": 53,
+            "reset_binding_branches": 0,
+            "single_rows": 0,
+            "two_rows": 4752371
+          },
+          "cpu_seconds": 5.2592,
+          "last_phase": "forced one-step rejoin",
+          "status": "COMPLETE"
+        }
+      },
+      "rung": "L93",
+      "sample_size": 61,
+      "supplied": 837,
+      "total_cpu_seconds": 39.82533,
+      "witnessed_fraction": 0.16393442622950818
+    }
+  ],
+  "lower_en0_witness_fraction": 0.16393442622950818,
+  "near_zero_both": false,
+  "remaining_awake_seconds": 9950.625,
+  "status": "COMPLETE",
+  "utc": "2026-11-26T14:08:54.379+00:00"
+}
