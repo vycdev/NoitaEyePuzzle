@@ -1,0 +1,168 @@
+{
+  "branching": "Depth-first with CaDiCaL projecting necessary constraints under ancestor row literals. Extract only the current row. Replay newly available prefix cells exactly before recursing. Learn projected failed-glyph route clauses, then block exhausted row assignments under fixed ancestors.",
+  "caps_cpu_s": {
+    "1": 60,
+    "2": 600,
+    "3": 1800,
+    "4": 1800
+  },
+  "code": [
+    {
+      "bytes": 19892,
+      "path": "scripts/p61851_run.py",
+      "sha256": "a9024c74f516fff1ff31ef904f07d63e9f358ceb205b504659a1283a76335dea"
+    },
+    {
+      "bytes": 10289,
+      "path": "scripts/p61851_solver.py",
+      "sha256": "d11b97cf23457771a91a560cfcd753afa8ce5413532bf5eb9df99e72a472f31a"
+    },
+    {
+      "bytes": 3117,
+      "path": "scripts/p61851_checks.py",
+      "sha256": "8f80f3baed802863f17e010f7e90567d8a11e72747ecbb112d33c193e5249f64"
+    },
+    {
+      "bytes": 21149,
+      "path": "scripts/ld1828_solver.py",
+      "sha256": "92db92ac5e86ff716b45c5e6de23a0415a0352563a02e4efe36fe8bb3e62809a"
+    },
+    {
+      "bytes": 12671,
+      "path": "scripts/wd1806_oracle.py",
+      "sha256": "d074fe4c3ff64e96f27924a81aa019c2ea2d03921339b1cce6de9ded79fb3787"
+    },
+    {
+      "bytes": 11443,
+      "path": "scripts/wd1806_data.py",
+      "sha256": "46d151dd915a9fc44c2027435623ead2c3b3c9accca00908c6001c2ffb5edf96"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 2389,
+      "path": "scripts/sh1723_footprint.c",
+      "sha256": "39d8f8f2e459c418551bbb2bbcffd84c36c16ea827c6b2f17204d7a5771a6300"
+    }
+  ],
+  "gates": "Four control keys in Stage 1 and both top controls keyless or capped. At least three exact Stage 2 plant replays and empty matched control. At least three exact Stage 3 plant replays and both controls proved keyless. Stage 4 requires Stage 3 and 50 awake minutes remaining.",
+  "guard": {
+    "adapted": {
+      "bytes": 2389,
+      "path": "generated/peel6_1851/footprint.c",
+      "sha256": "a40d2eb3effa6e45c5ca8c5d447eb2be38be1a8a346da604efa5672b3498b148"
+    },
+    "confirmed_bytes": 5368709120,
+    "launcher": {
+      "bytes": 34280,
+      "path": "generated/peel6_1851/footprint",
+      "sha256": "85e1625a5d52964372102658082b50d3eada0a7fec5206be6ef1121a471b2410"
+    },
+    "library": {
+      "bytes": 33472,
+      "path": "generated/peel6_1851/footprint.dylib",
+      "sha256": "76a49fb6ec180fead3b29f8f82dd7a424efafed35ba6e484c49430fcd2822bb7"
+    },
+    "original": {
+      "bytes": 2389,
+      "path": "scripts/sh1723_footprint.c",
+      "sha256": "39d8f8f2e459c418551bbb2bbcffd84c36c16ea827c6b2f17204d7a5771a6300"
+    },
+    "upper_cpu_cap_smoke": 1800
+  },
+  "hard_awake_seconds": 12600,
+  "input_requests": [
+    {
+      "bytes": 53254,
+      "path": "generated/ladder6_1828/ladder-4-dev-en.request.json",
+      "sha256": "b38656d17c1e20aae9d748b7e3115142c215e71018e881412df05ccc6ae7d774"
+    },
+    {
+      "bytes": 48486,
+      "path": "generated/ladder6_1828/ladder-8-dev-en.request.json",
+      "sha256": "cf6fc7ea9cec22c1f2bb6dad48628ec337f4c7f4df1c5a6c5dfcc6648e9009c4"
+    },
+    {
+      "bytes": 29414,
+      "path": "generated/ladder6_1828/ladder-all-dev-en.request.json",
+      "sha256": "f54b74009c2237ae898de205ce4864f3db538848b0f297f28224d19a398e8704"
+    },
+    {
+      "bytes": 53191,
+      "path": "generated/ladder6_1828/ladder-4-dev-fi.request.json",
+      "sha256": "e5f50939e19d04d59a61ba34381d0e4913ba2cbd6266c20199eae6e6dd4d0226"
+    },
+    {
+      "bytes": 48423,
+      "path": "generated/ladder6_1828/ladder-8-dev-fi.request.json",
+      "sha256": "6ec6653990d5f6eb54bb037d845f14c5fe89960364a6e5c9e21658458aff4d08"
+    },
+    {
+      "bytes": 35311,
+      "path": "generated/ladder6_1828/ladder-all-dev-fi.request.json",
+      "sha256": "d3b5b0230cad84fdddd45ec79c74ba1c6ab801d22ab376af3a5220f5c84756ce"
+    },
+    {
+      "bytes": 53259,
+      "path": "generated/ladder6_1828/ladder-4-w6-en.request.json",
+      "sha256": "140da84d808a4ac9bc72e9db4c23807f5df32e917fc7a84b0914080adb18a6ea"
+    },
+    {
+      "bytes": 48491,
+      "path": "generated/ladder6_1828/ladder-8-w6-en.request.json",
+      "sha256": "319368620d45ea5b683bf0efe0c4a7d54733f6e63018a58f8c5945aec07371d4"
+    },
+    {
+      "bytes": 31803,
+      "path": "generated/ladder6_1828/ladder-all-w6-en.request.json",
+      "sha256": "a84d56e3071d7bff011e377314dbd48baff90d967a55c5145b2e166b06ce4941"
+    },
+    {
+      "bytes": 53254,
+      "path": "generated/ladder6_1828/ladder-4-w6-fi.request.json",
+      "sha256": "dc4e695594d5b05492bc8cc55b71df7ad44810bc38f4df177ee90b71008b383f"
+    },
+    {
+      "bytes": 48486,
+      "path": "generated/ladder6_1828/ladder-8-w6-fi.request.json",
+      "sha256": "d1a3befb9729a83bef0a0a1362364ec2f6b57f3dcee9d1566f4547782a3987c4"
+    },
+    {
+      "bytes": 32990,
+      "path": "generated/ladder6_1828/ladder-all-w6-fi.request.json",
+      "sha256": "00557b5785dc0d15a91a5b49d56c4b70e26978bd813c6d5773193d80ed5b15b1"
+    },
+    {
+      "bytes": 31803,
+      "path": "generated/ladder6_1828/ladder-all-w6-en-shuffle.request.json",
+      "sha256": "99624b3dbc8b8cd52741f6acdf4d2bb15a5f4ce08232d3afda9c6712c312eed3"
+    },
+    {
+      "bytes": 32990,
+      "path": "generated/ladder6_1828/ladder-all-w6-fi-shuffle.request.json",
+      "sha256": "c33e7c69f527e07da35e90e60240ccd5dd339a03ce0cf4ac45f7b36a1f8518cf"
+    }
+  ],
+  "max_footprint_bytes": 5368709120,
+  "max_workers": 2,
+  "order": "Order withheld rows by first observable update at (position, message index). At each depth examine each message through the read at its own next unopened update.",
+  "preflight": {
+    "bytes": 9253,
+    "path": "results/peel6_1851_20261126/STAGE0.json",
+    "sha256": "0e51dc3bc58eeef5c769c01b8274566133b53a6261f9af87ef3fc903e368186c"
+  },
+  "pruning": "1828 held-frame projection, fixed-arc closure, exact one- and two-action paths, touch clauses and exact three-action paths. Longer routes are checked by physical prefix replay.",
+  "pysat": "1.9.dev17",
+  "python": "3.12.15",
+  "scope": "Opened synthetic 83-card W6 with 1027 known letters, reset and read sites supplied",
+  "shuffled_input": "Stage 1 and 3 both archived floor shuffles. Stage 2 the archived English shuffle with its matching plant's eight rows withheld.",
+  "step": 1851,
+  "validation": {
+    "bytes": 47738,
+    "path": "results/peel6_1851_20261126/STAGE1.json",
+    "sha256": "ec23bb2a9fae35d4046f6480087f79e4b2298a2b441e296358629f667c8c9c0a"
+  }
+}
