@@ -1,0 +1,378 @@
+{
+  "awake_seconds": 2628.026,
+  "cases": {
+    "fresh-en0": {
+      "correct_ids": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        26,
+        27,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        38,
+        40,
+        41,
+        42,
+        44,
+        45,
+        46,
+        47
+      ],
+      "input": {
+        "bytes": 79490,
+        "path": "generated/freesite8_1822/inputs/fs1822-fresh-en0.json",
+        "sha256": "96687a64b2bf79df5cca34fa9f29fdbdcc5101d5f6df57af1c748af39af6e4f1"
+      },
+      "trials": {
+        "0": {
+          "candidates": [
+            {
+              "accumulated_conflicts": 0,
+              "active": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                13,
+                14,
+                15,
+                17,
+                18,
+                19,
+                26,
+                27,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                38,
+                40,
+                41,
+                42,
+                44,
+                45,
+                46,
+                47
+              ],
+              "continued": true,
+              "full_cpu_seconds": 401.182209,
+              "full_formula": {
+                "clauses": 7517165,
+                "literals": 22719800,
+                "variables": 705596
+              },
+              "full_verdict": null,
+              "prefix_query": 0,
+              "released": [
+                11,
+                20
+              ],
+              "units": [
+                [
+                  11
+                ],
+                [
+                  20
+                ]
+              ],
+              "verdict": null
+            }
+          ],
+          "ceiling": 1200,
+          "input": {
+            "bytes": 79559,
+            "path": "generated/freesite9_1830/inputs/oracle-fresh-en0-k0.json",
+            "sha256": "59a2c0bf1a9165706b9a59feffccb00dab136322e1d13a785ff8148828106972"
+          },
+          "output": {
+            "bytes": 39631,
+            "path": "generated/freesite9_1830/workers/oracle-fresh-en0-k0.json",
+            "sha256": "cc15e52f24ebb129c80c53802b20cd1f302d001f812b603ddb3f497791c550d6"
+          },
+          "proof": null,
+          "reader_cpu_seconds": 477.634499,
+          "replay": null,
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 1208.032312,
+            "cap_cpu_seconds": 1196,
+            "cpu_seconds": 1198.055109,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 1961,
+            "free_bytes_before": 124928000000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1196.000000",
+            "log": {
+              "bytes": 102,
+              "path": "generated/freesite9_1830/workers/oracle-fresh-en0-k0.1795689284157560000.log",
+              "sha256": "4745552299f7a8b313d8eec8bde35707dba94b798e1e63d4d98429efdb79dd4f"
+            },
+            "peak_rss_bytes": 4815388672,
+            "peak_sampled_lifetime_footprint_bytes": 2538917584,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          },
+          "units": [
+            [
+              11
+            ],
+            [
+              20
+            ]
+          ],
+          "witness": null
+        }
+      },
+      "wrong": [
+        {
+          "conflict_hits": 6,
+          "emissions": 29,
+          "id": 11,
+          "kind": "move",
+          "letter": 11,
+          "letter_unit": [
+            11,
+            38
+          ],
+          "letter_unit_hits": 6,
+          "letter_unit_rank": 3,
+          "letter_unit_score": 2,
+          "letter_unit_tried": null,
+          "released": 1,
+          "short_score": 2,
+          "total_conflicts": 7,
+          "unit_rank": 1
+        },
+        {
+          "conflict_hits": 6,
+          "emissions": 22,
+          "id": 20,
+          "kind": "move",
+          "letter": 20,
+          "letter_unit": [
+            20,
+            47
+          ],
+          "letter_unit_hits": 6,
+          "letter_unit_rank": 18,
+          "letter_unit_score": 1,
+          "letter_unit_tried": null,
+          "released": 5,
+          "short_score": 1,
+          "total_conflicts": 7,
+          "unit_rank": 9
+        }
+      ],
+      "wrong_ids": [
+        11,
+        20
+      ]
+    },
+    "fresh-en1": {
+      "correct_ids": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        13,
+        14,
+        17,
+        18,
+        19,
+        26,
+        27,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        38,
+        40,
+        41,
+        44,
+        45,
+        46
+      ],
+      "input": {
+        "bytes": 79405,
+        "path": "generated/freesite8_1822/inputs/fs1822-fresh-en1.json",
+        "sha256": "13e0a7416602d616084a16566ce8639433c919c754531d611feed3361a1d99ec"
+      },
+      "trials": {
+        "0": {
+          "candidates": [
+            {
+              "accumulated_conflicts": 0,
+              "active": [
+                3,
+                4,
+                5,
+                7,
+                8,
+                13,
+                14,
+                17,
+                18,
+                19,
+                26,
+                27,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                38,
+                40,
+                41,
+                44,
+                45,
+                46
+              ],
+              "continued": true,
+              "full_cpu_seconds": 400.152674,
+              "full_formula": {
+                "clauses": 8244005,
+                "literals": 24956047,
+                "variables": 741450
+              },
+              "full_verdict": null,
+              "prefix_query": 0,
+              "released": [
+                6,
+                11
+              ],
+              "units": [
+                [
+                  6
+                ],
+                [
+                  11
+                ]
+              ],
+              "verdict": null
+            }
+          ],
+          "ceiling": 1200,
+          "input": {
+            "bytes": 79473,
+            "path": "generated/freesite9_1830/inputs/oracle-fresh-en1-k0.json",
+            "sha256": "d916607488100e10cd27a0d05851988be300cf4116ae83997e101a4bc1e5e9a7"
+          },
+          "output": {
+            "bytes": 38759,
+            "path": "generated/freesite9_1830/workers/oracle-fresh-en1-k0.json",
+            "sha256": "aec22a5e34700557c3cc45364426c365d2a18a211bdaf7c1f98996d8403fbf34"
+          },
+          "proof": null,
+          "reader_cpu_seconds": 475.832123,
+          "replay": null,
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 1203.809561,
+            "cap_cpu_seconds": 1196,
+            "cpu_seconds": 1198.259512,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 1940,
+            "free_bytes_before": 124928000000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1196.000000",
+            "log": {
+              "bytes": 102,
+              "path": "generated/freesite9_1830/workers/oracle-fresh-en1-k0.1795690492215338000.log",
+              "sha256": "4745552299f7a8b313d8eec8bde35707dba94b798e1e63d4d98429efdb79dd4f"
+            },
+            "peak_rss_bytes": 5272059904,
+            "peak_sampled_lifetime_footprint_bytes": 2811825920,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          },
+          "units": [
+            [
+              6
+            ],
+            [
+              11
+            ]
+          ],
+          "witness": null
+        }
+      },
+      "wrong": [
+        {
+          "conflict_hits": 0,
+          "emissions": 17,
+          "id": 6,
+          "kind": "move",
+          "letter": 6,
+          "letter_unit": [
+            6,
+            33
+          ],
+          "letter_unit_hits": 0,
+          "letter_unit_rank": 30,
+          "letter_unit_score": 0,
+          "letter_unit_tried": null,
+          "released": null,
+          "short_score": 0,
+          "total_conflicts": 0,
+          "unit_rank": 4
+        },
+        {
+          "conflict_hits": 0,
+          "emissions": 33,
+          "id": 11,
+          "kind": "move",
+          "letter": 11,
+          "letter_unit": [
+            11,
+            38
+          ],
+          "letter_unit_hits": 0,
+          "letter_unit_rank": 33,
+          "letter_unit_score": 0,
+          "letter_unit_tried": null,
+          "released": null,
+          "short_score": 0,
+          "total_conflicts": 0,
+          "unit_rank": 7
+        }
+      ],
+      "wrong_ids": [
+        6,
+        11
+      ]
+    }
+  },
+  "evaluator_guided": true,
+  "extra_release_seed": 1830,
+  "oracle_passes": [],
+  "reader_cpu_seconds": 2396.314621,
+  "remaining_awake_seconds": 9971.974,
+  "status": "SEARCH_SIZE_WALL",
+  "utc": "2026-11-26T11:14:56.037+00:00"
+}
