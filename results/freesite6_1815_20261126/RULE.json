@@ -1,0 +1,30 @@
+{
+  "baseline": "Reuse the best of the original first three move proposals by supplied hits, loss and start index. Re-score the retained banks with these same moves using the step 1811 pair term, path horizon and hazard. Settle all seen sites when the top bank has zero prefix conflicts, otherwise settle only sites with at least 16 emissions unanimous across the top 64.",
+  "candidate_full_cpu_seconds": 400,
+  "candidate_prefix_cpu_seconds": 55,
+  "conflicts": "Encode exact supplied-prefix consistency by connecting equal-glyph reads, requiring distinct glyph roots, adding checked short paths, and guarding each proposed frequent move row separately. Recover the native assumption core and try deleting groups in descending identifier order. Keep a group when its deletion is SAT or times out. Claim prefix minimality only when every retained group has a SAT deletion on the same exact prefix formula.",
+  "delete_cpu_seconds": 16,
+  "fixed_prefix_cpu_seconds": 55,
+  "frequent_emissions": 16,
+  "gate": "Stage 1 needs 4/4 qualifying reads and a proved-keyless shuffle. Stage 2 reports the development 3/4 check independently. Stage 3 requires Stage 1 pass and reports a fresh 3/4 check with a keyless matched shuffle.",
+  "grade": "At least 1007/1027 letters and both planted and recovered legal keys exactly replay all nine messages; the recovered entire text is a certified ciphertext-equivalent variant.",
+  "internal_cpu_seconds": 1491,
+  "launch_cpu_seconds": 1496,
+  "max_candidates": 7,
+  "max_changes": 6,
+  "max_equal_moves": 8,
+  "mode": "Sites withheld. Anchor chosen by frozen fitter, zero by rotation convention. Every other base site has all 83 legal coordinates before the shared nonadjacency constraint. Settled site guesses use releasable groups.",
+  "reader_cpu_ceiling": 1500,
+  "releases": "Initial all-pinned attempt plus at most six alternative releases, each with at most six items. Keep the smallest hitting sets of the accumulated exact prefix conflicts. At equal set size, prefer the lexicographically best list of individually ranked pins. Rank each pin by descending count of accumulated post-deletion conflict sets containing it, descending short-path score, and ascending group ID. Count repeated observed conflict sets if any. A move and a settled site are independent pins. Block supersets of already tried non-conflicting releases as in 1813. Use the 1813 prefix, full-read and continuation slices. Timeouts never provide a contradiction.",
+  "rescore_cpu_seconds": 100,
+  "short_path_score": "Take distinct short exact relations from CardPaths.seed (24-clock horizon; zero or one action, or same glyph with up to eight actions). Replay the fixed proposal physically. A contradicted relation ceases to be fully specified when an endpoint site pin or one of its signed move-row pins is opened. Count that relation once toward each such pin. This is a priority score and provides no SAT or UNSAT verdict. Do not consult the plant or any earlier conflicts during search.",
+  "site_pool": 64,
+  "stage2_case_order": [
+    "dev-en-3",
+    "dev-fi-2",
+    "extra-en",
+    "extra-fi",
+    "shuffle-development"
+  ],
+  "status": "FROZEN_BEFORE_STAGE1"
+}
