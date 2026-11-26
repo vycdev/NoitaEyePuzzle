@@ -1,0 +1,44 @@
+{
+  "awake_seconds": 4701.311,
+  "completed_pilot_cpu_seconds": 7387.019359,
+  "concentrated_cases_completed": 1,
+  "concentrated_reads": 0,
+  "controller_log": {
+    "bytes": 2541,
+    "path": "generated/prefixw4_1837/logs/search.log",
+    "sha256": "f06114394b4eb92de0a2dc57ab1e667a69aa9f084e269bbf44f424853cc9223e"
+  },
+  "decisions": {
+    "C840-en0": {
+      "bytes": 68483,
+      "path": "results/prefixw4_1837_20261126/DECISION_C840-en0.json",
+      "sha256": "7fe9d31e9b14babc37698cfdc7baacf38e55854c4d0e7bade6331eb69d32b491"
+    },
+    "P840-en0": {
+      "bytes": 28285,
+      "path": "results/prefixw4_1837_20261126/DECISION_P840-en0.json",
+      "sha256": "f310d7381fa969d5b1a7d5a5f528eaab1ac38a3251f6a5fde755772e53f4368b"
+    }
+  },
+  "explanation": "The controller checked for runnable jobs before recording the intended control stop. The frozen concentrated-control gate closed after both decisions had been saved.",
+  "original_controller_checkpoint": {
+    "bytes": 126218,
+    "path": "results/prefixw4_1837_20261126/STAGE2.json",
+    "sha256": "2e1396dafea788824da7e6b9ca8d69be22a1c14acdd72b8d508c234c6374c4dc"
+  },
+  "prefix_cases_completed": 1,
+  "prefix_reads": 0,
+  "pretrace_worker_cpu_seconds": 65.943841,
+  "remaining_awake_seconds": 6098.689,
+  "remaining_cases": [
+    "P840-en1",
+    "P840-fi0",
+    "P840-fi1",
+    "P840-shuffle"
+  ],
+  "shuffle": "BUILT_NOT_LAUNCHED",
+  "solver_relaunch_after_gate": false,
+  "status": "POSITIVE_CONTROL_FAILED",
+  "total_worker_cpu_seconds": 7452.9632,
+  "utc": "2026-11-26T13:38:06.160+00:00"
+}

@@ -1,3 +1,60 @@
+<!-- PREFIXW4_1837 -->
+## Daily summary — November 26, 2026, step 1837
+
+We tested how much of each message start a puzzle solver needs to recover the rest.
+The shared openings cost 42 guesses and show between 12 and 16 of the card moves used on each practice deck.
+With 93 letters at each start, every used move had at least one example on all four decks.
+Both English pilot searches ran out of processor time without producing readable text, so the rest of the test stayed closed.
+The next test will use a whole-message control with at least one example of every move.
+
+## Step 1837 · W4 opening-prefix supply
+
+| Tier 1 row | Test | Result |
+| --- | --- | --- |
+| 1837-REPLAY | Check archived W4 settings and a known key, then verify fresh EN/FI decks with the same opening forks. | PASS. 119 code and 18 asset pins matched. The archived key and all four new keys each replayed nine messages. [Stage 0](../results/prefixw4_1837_20261126/STAGE0.json) |
+| 1837-EXPOSURE | Count exposed and absent move rows at six equal-cost prefix and concentration levels. | The 42-guess openings exposed 12–16 used rows and missed 5–11. At 837 positions the prefixes exposed every used row, while concentration missed one on EN0. [Counts](../results/prefixw4_1837_20261126/STAGE1.json) |
+| 1837-PILOT | Compare the 93-letter prefixes with a concentrated English control, using the frozen W4 reader. | Both completed all 19 starts and capped at about 2,396 reader CPU seconds without a key. Prefix 0/1 and control 0/1. The control gated the other three decks, shuffle, curve and oracle. [Disposition](../results/prefixw4_1837_20261126/PILOT_DISPOSITION.json) |
+| 1837-TRACKED | W4, 83 cards, supplied non-adjacent sites, 837 known positions from 728 guesses. | No qualifying rung established. The single completed prefix miss had no absent row. Both pilots used 7,387.02 worker CPU seconds after the trace correction. [Report](PREFIXW4_20261126.md) |
+
+NEXT: Freeze a concentrated control that exposes every used move row and rerun the 837-position prefix pilot.
+
+<!-- END_PREFIXW4_1837 -->
+
+<!-- FOLDED1837 notes/pending/step1835_IDEAS_ROWS.md 0304e06406dc60173e4b84f7f0f6cd05ae2acbe8d6ef1aaa2fb70f89ecf7f416 -->
+
+# Step 1835 · Tier 1
+
+| Step | Question | Test | Result | Receipt |
+| --- | --- | --- | --- | --- |
+| 1835 / Tier 1 | Do the actual panel generators cover the measured Eye statistics jointly? | Trace the 1817/1822 and 1791 generators to the 1774/1775 builders. Freeze eleven ciphertext statistic families and a joint rank before 640 fresh practice decks per cell. | **UNCLEAR / CONTROL STOP.** Fourteen known-key controls replayed all nine messages. The audit scored 2,560 natural-zero references. | [Report](PANELFIT_20261126.md) · [Freeze](../results/panelfit_1835_20261126/FREEZE.json) |
+| 1835 / Tier 1 | Can the score distinguish floor readers and free moves while accepting current practice decks? | Test ten cases per positive control and language and ten held-outs per reference cell. | **FAILED POWER AND FALSE ALARM.** Floor flags EN/FI 1/0 and free flags 0/2, requiring at least 8. L1249 holdout flags 0/2 and W4 0/0, allowed at most 1. The Eye CSV stayed closed. | [Power and false alarms](../results/panelfit_1835_20261126/STAGE2.json) |
+
+The joint score missed most of the floor-reader and free-move controls and flagged two of ten Finnish L1249 practice holdouts. The Eye comparison stayed closed, so lanes 1–2 should keep the current panels and their joint match to the Eyes remains open.
+
+<!-- FOLDED1837 notes/pending/step1838_IDEAS_ROWS.md 1e96f1f46b3f6984d38fe7827345f2dedf84abdd4205d4b3d8b0f0f3eb4a87ec -->
+
+# Step 1838 · Sites-withheld continuation
+
+| Step | Tier | Test | Result |
+| --- | --- | --- | --- |
+| 1838-REPLAY | 1 | Pin the frozen reader and synthetic decks, then replay a supplied key and test native restoration. | 1,027/1,027 letters and nine legal messages in both directions. Six finite native steps matched after restore. |
+| 1838-TRACKED | 1 | L1249, 83 cards, 27 sites withheld. Calibrate four kept-state chunks at 840 supplied letters before a 450 × 4 CPU-second pilot at 855 and 720. | **CONTROL STOP.** First forecast undefined, second 169.66 CPU hours. The four-case pilot and state-discard control stayed gated. [Report](STATECONT_20261126.md) · [Stage 1](../results/statecont_1838_20261126/STAGE1_REPAIR.json) |
+
+The 840-letter control produced readable synthetic English and the wrapper restored its saved search counters. The finish estimates failed calibration, so the four English pilot runs stayed gated and the 48-hour job was declined.
+
+<!-- FOLDED1837 notes/pending/step1839_IDEAS_ROWS.md 2cf2186af18c6a6fac584ead85572af7d41143a97a4089b20b3a680e6abf9cfa -->
+
+# Step 1839 · Random reader-site branches
+
+The 840-letter synthetic English control recovered all 1,027 letters and replayed all nine messages. One of 80 branches closed and 79 hit their caps, so the calibration, lower-supply pilot and 48-hour job did not qualify.
+
+| Step | Tier | Test | Result | Evidence |
+| --- | ---: | --- | --- | --- |
+| 1839 | 1 | Partition the sites-withheld L1249 reader on the E site after anchoring space. | 80 disjoint, exhaustive physical branches. Eight input pins matched and the known key replayed all nine messages in both directions. | [Precheck](../results/cubes_1839_20261126/STAGE0.json) · [Protocol](../results/cubes_1839_20261126/PROTOCOL.json) |
+| 1839 | 1 | Calibrate uniform branch samples against a full 840-letter sweep and check the matched shuffle. | One exact SAT and 79 capped in 1,971.82 branch CPU s, 2,182.60 CPU s including shared work. No true total, 0/20 samples scorable. Shuffle 12/12 keyless. | [Control](../results/cubes_1839_20261126/STAGE1.json) · [Shuffle](../results/cubes_1839_20261126/CONTROL_B.json) |
+| 1839 | 1 | Estimate 855- and 720-letter work and qualify a 48-hour job. | Both cases at each supply stayed gated. No estimate, bound, request or recovery-gate credit. | [Report](CUBES_20261126.md) · [Decision](../results/cubes_1839_20261126/DECISION.json) |
+
+
 <!-- LADDER6_1828 -->
 ## Daily summary — November 26, 2026, step 1828
 
