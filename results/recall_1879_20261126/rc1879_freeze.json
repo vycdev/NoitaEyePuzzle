@@ -1,0 +1,61 @@
+{
+  "awake_seconds": 408.394,
+  "checks": [
+    {
+      "bytes": 3395,
+      "path": "results/recall_1879_20261126/rc1879_stage0.json",
+      "sha256": "e5a6433592b0bcf636b962a868834094b91a1b7250a10afadae9d698877c4be5"
+    },
+    {
+      "bytes": 43606,
+      "path": "results/recall_1879_20261126/rc1879_stage1.json",
+      "sha256": "c483ae0a2aa9bb96afcd66402dc666064f392e1b98820d5f00593b3d81416d5f"
+    }
+  ],
+  "code": [
+    {
+      "bytes": 16770,
+      "path": "scripts/rc1879_run.py",
+      "sha256": "782ed1b35cbd20ba79535867e532920e1575d211b558417396909ac6ca785e8e"
+    },
+    {
+      "bytes": 11826,
+      "path": "scripts/rc1879_moves.py",
+      "sha256": "e733fbad64b0f70b2bb9df5f4ac6bed716b51d53ca7771c088ee60027ccee717"
+    }
+  ],
+  "cpu_seconds_per_case": 1500,
+  "deck_order": [
+    "fi0",
+    "en1",
+    "en0",
+    "shuffle"
+  ],
+  "dependencies": [
+    {
+      "bytes": 29904,
+      "path": "results/menul_1870_20261126/FREEZE.json",
+      "sha256": "926ab3dd5cf714dd45ded0180f41fed1b8238649e1e734bf4664d427f4996766"
+    },
+    {
+      "bytes": 8473,
+      "path": "results/idfloor_1878_20261126/if1878_freeze.json",
+      "sha256": "801b204e774f2c5fb386ee9126bfcc78fcc3d483258ba481cc108de8314c81ad"
+    }
+  ],
+  "fresh": "Only after a Stage 2 pass. One fresh L1249 deck under the same 600-letter protocol from a public book audited against earlier use.",
+  "key_credit": "A legal nine-message replay with at least 98% planted letters. Re-encryption with the returned key certifies every difference.",
+  "optional": "After all four reader cases, repeat FI0 with its unrepaired menus if time permits.",
+  "reader": "5abe84da8baecad047673c88c349cb37cb382535",
+  "reader_admitted": false,
+  "recall_start_rule": "Stop without a reader call if fewer than two decks reach 98% row recall.",
+  "remaining_awake_seconds": 10391.606,
+  "row_credit": "The original row or independent legal nine-message replay with only that row changed and the original text and reset held.",
+  "schedule": "At each frozen proposer start, hold all but the row under test fixed. Add every L1249 row that permits a common reset across all supplied prefixes. Union additions across the 19 starts after all historical shortlist entries.",
+  "shuffle": "Reuse EN0 proposal order, repaired menus and the matched 1870 shuffle.",
+  "stage2_bar": "At least two of three decks return qualifying keys, at least two show fewer truly wrong rows than the 1870 L1249 proposal, and shuffle is keyless. A capped case is unresolved and does not count as keyless.",
+  "status": "FROZEN_BEFORE_READER",
+  "supplied_letters": 600,
+  "unchanged": "Use the selected proposal, move scores, reader and limits from the L1249 arm.",
+  "utc": "2026-11-26T23:13:30.395+00:00"
+}
