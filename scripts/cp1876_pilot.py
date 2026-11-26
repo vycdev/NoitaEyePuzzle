@@ -78,6 +78,12 @@ def clean_prefix(packet):
     return packet | {"crib": crib}
 
 
+def repair_prefixes(case):
+    """Give only reset-anchored prefixes to the original repair heuristic."""
+    return [(text[:k], glyphs[:k])
+            for text, glyphs, k in zip(case.crib, case.ciphertext, cuts(case.crib), strict=True)]
+
+
 def book_body(book):
     from cz1759_sources import normalize
     import re
@@ -252,6 +258,11 @@ def worker(*args):
     rule.WORK = WORK
     rule.ASSETS = WORK / "assets"
     rule.SOUND_ROOT = rule.ASSETS / "sound-root.dylib"
+    if args[1] in {"reader", "oracle"}:
+        import rr1702_solver
+
+        with patch.object(rr1702_solver, "prefixes", repair_prefixes):
+            return frozen.main(*args)
     if args[1] != "proposal":
         return frozen.main(*args)
     prefix = Path(args[2])
@@ -399,7 +410,14 @@ def trial():
     control = "en0-shuffle"
     protocol = read(receipt("PROTOCOL"))
     commit = confirm_pushed(receipt("PROTOCOL"))
-    verify(protocol["code"])
+    if receipt("READER_WIRING").exists():
+        assert confirm_pushed(receipt("READER_WIRING"))
+        amended = read(receipt("READER_WIRING"))
+        original = git("show", f"{commit}:{protocol['code']['path']}").stdout
+        assert sha256(original).hexdigest() == protocol["code"]["sha256"]
+        verify(amended["code"])
+    else:
+        verify(protocol["code"])
     assert list(RUNNER.STARTS) == protocol["starts"]
     for spec in read(receipt("STAGE0"))["native_assets"].values():
         verify(spec)
