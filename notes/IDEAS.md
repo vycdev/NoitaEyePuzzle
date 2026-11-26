@@ -1,3 +1,100 @@
+<!-- BEGIN_PAIR6_1857 -->
+## Daily summary — November 26, 2026, step 1857
+
+We counted possible first moves after opening two or three hidden moves together on four practice decks.
+The real moves survived every check, and the two windows left all four counts exactly as they were with one move open.
+The shortest list still held nearly 85 million moves, so the full search stayed closed.
+The baseline reader replayed all nine messages on each deck with four moves hidden, and all three scrambled controls were proved impossible.
+No new readable text appeared, and the next test should try one move pattern shared across letters.
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1857-PINS | Pin all three older W6 studies, recheck the practice keys and reproduce the four exact first-row counts. | PASS. The four counts matched and 36 messages replayed. [Preflight](../results/pair6_1857_20261126/pr1857_stage0.json) |
+| 1857-CONTROLS | Compare projected groups with literal small decks, replay the four-row baseline and check the matched shuffles. | PASS. 40/40 toy matches, including 17 with multiple keys. Four exact nine-message regressions in 3.29–13.06 CPU s and three keyless shuffles. [Controls](../results/pair6_1857_20261126/pr1857_stage1.json) |
+| 1857-PAIR | Count first moves with at least one legal second move before the next hidden update. | NOTHING. The planted pair survives 4/4. All four counts equal step 1855, from 84,737,061 to 74,665,445,934. [Counts](../results/pair6_1857_20261126/pr1857_projection.json) |
+| 1857-TRIPLE | Open a third row and require a 100-fold reduction to fewer than one million first moves. | NOTHING. The planted triple survives 4/4 and the counts stay unchanged 4/4. The later-row arcs can always be filled in. [Path proof](../results/pair6_1857_20261126/pr1857_path_proof.json) |
+| 1857-TRACKED | Apply both window gates before the full eight-row, all-used and fresh W6 rungs. | GATED. Both widths qualify on 0/4 decks. Zero full launches or recovery-gate credit. [Report](PAIR6_20261126.md) |
+
+<!-- END_PAIR6_1857 -->
+
+<!-- FOLDED1857 notes/pending/step1861_IDEAS_ROWS.md a8422eeaa5830e41a783dc255a681066b855354b2e81b01e596ef2eff9d1e2bc -->
+
+The three chains of supposed gaps actually overlap, so their conflicting glyph maps tell us that the flanking windows cannot both be literal copies under the model. Both four-letter opening gaps give a movement floor of zero, so the measurements rule out no move width and reveal no readable text.
+
+| Step / tier / idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1861 / Tier 1 / Same-offset gap support | Disagreements across two literal copies separated by equal gaps lower-bound how many cards the gap letters move. | Rebuild the 18 pinned windows, prove the chart formula and check 760,665 tiny cases, 16,000 random keys and 100 fresh bilingual decks before the single Eye count. | **NOTHING for width.** Six overlaps of 20–27 with raw disagreements 2, 2, 1, 0, 1, 0 and all zero after the allowance. The six raw copy-flag conflicts duplicate step 1251. All 1,400 practice comparisons obeyed the bound. |
+| 1861 / Tier 1 / Offset-zero opening returns | Re-agreement may constrain the net gap action on observed glyphs. | E1/W1 runs of 24, 4 and 13 equal glyphs with two four-position gaps. | **NOTHING for width.** Shared domains 1 and 2 with two zero support floors. The observed fixed points are guarded by the literal-copy premises. |
+
+[Report](GAPSUPPORT_20261126.md) · [Eye counts](../results/gapsupport_1861_20261126/gs1861_eye.json) · [Constraints](../results/gapsupport_1861_20261126/gs1861_constraints.json)
+
+<!-- FOLDED1857 notes/pending/step1858_IDEAS_ROWS.md dc09dc2a249e5aa1202a955a926e260a765f08cac1ee2b99e439012a0b78feb7 -->
+
+# Step 1858 · Tier 1 handoff
+
+Giving the reader all the letters and the correct reading positions on two practice decks still yielded zero keys. The reader also failed to rule out any of the twenty one-position changes within the time limit, so the repair and fresh tests stayed closed.
+
+| ID | Tier | Hypothesis and test | Result |
+| --- | ---: | --- | --- |
+| 1858-SOUND | 1 | Pin reader positions by assumptions and compare complete key sets with exhaustive replay under the pinned W4 rules. | PASS. Both archived keys replayed all nine messages in both directions. All 48 toy key sets matched, with 591 legal keys and 23 keyless layouts. The 23 cores replayed in isolation. |
+| 1858-TRUE | 1 | Fix the true reader positions and search for a full key on the two retained 1853 decks. | UNCLEAR / POWER STOP. 0/2 keys or candidate models with all 1,027 letters. English 900.006 CPU s, Finnish 900.002 CPU s. |
+| 1858-CORE | 1 | Use the exact reader to refute ten seeded one-site errors per deck. Require at least 16/20 rechecked cores of at most eight sites within 120 CPU s each. | UNCLEAR / POWER STOP. 0/20 refutations, zero cores, and both decks capped all ten probes. |
+| 1858-REPAIR | 1 | Repair the three 1853 guesses per deck, then test four fresh decks and a shuffle if both repairs succeed. | GATED. Zero repair iterations, fresh draws or reader CPU seconds. The sites-withheld W4 line is closed for now. |
+
+[Report](SITEFIX_20261126.md) · [Tracked row](../results/sitefix_1858_20261126/TRACKED_ROW.json)
+
+<!-- FOLDED1857 notes/pending/step1860_IDEAS_ROWS.md 548f9504a341c2ac7eda964ebcda5a89abef9c8696934339a9ff133c2311230a -->
+
+We tested whether the first glyph of each Eye message lines up with the shared openings, the shifts between copied passages or a repeated glyph in its own message. Each test found all ten patterns planted in practice, but none flagged on the actual messages and no readable Eye text appeared.
+
+| Step / tier / idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1860 / Tier 1 / R1 · Frame and opening tree | Close frames mark messages with longer shared openings | Exact permutation tail of the best of digit similarity, cyclic proximity and rank proximity across 36 pairs | **NOTHING.** Plants 10/10, controls 1/20. Eye absolute correlation .165763, cyclic proximity mod 83, tail .537302. |
+| 1860 / Tier 1 / R2 · Frame and copy offsets | Frame differences predict the shifts of copied passages | Exact permutation tail of the best raw, digit or rank difference with a shared scale and shift across 18 windows | **NOTHING.** Plants 10/10, controls 0/20. Eye 7/18 with upper digit difference plus one, tail .803968. |
+| 1860 / Tier 1 / R3 · Frame echo | The first glyph echoes at a common body position or first recurrence | Exact permutation of the best equality count and a cross-message swap diagnostic | **NOTHING.** Plants 10/10, controls 1/20. Eye max 1/9, tail .999978, swap tail 1.000000. |
+
+[Report](FRAMEIND_20261126.md) · [Pilot](../results/frameind_1860_20261126/fi1860_pilot.json) · [Eye scores](../results/frameind_1860_20261126/fi1860_stage3.json)
+
+<!-- FOLDED1857 notes/pending/step1853_IDEAS_ROWS.md 575357b0754b9d312b13b8a716165ad55e9c6910ca7c677c684051702cb88b64 -->
+
+# Step 1853 · Tier 1 handoff
+
+With all 1,027 letters supplied, the W4 reader got close to the planted layout on both practice decks, matching 20 of 26 used English sites and 22 of 23 used Finnish sites in its best guesses. The exact searches found zero keys within about 900 CPU seconds per deck, so the fresh and 840-letter trials stayed closed.
+
+| ID | Tier | Test | Result |
+| --- | ---: | --- | --- |
+| 1853-SOUND | 1 | Match the W4 legal key sets against exhaustive toy enumeration, verify the archived 840-letter regression and test a within-message glyph shuffle. | PASS. 124 fixed layouts and four free-site toys matched. The L1249 regression read 1,027/1,027 with nine exact replays. The W4 shuffle was proved keyless. |
+| 1853-PILOT | 1 | Withhold all 27 reader sites on English and Finnish 83-card W4 decks with 1,027 supplied letters and a 900 CPU-second target per deck. | UNCLEAR / POWER STOP. 0/2 legal keys and zero candidate models. Both settled only the rotation anchor and the fixed move row. English 900.021 CPU s, Finnish 900.058 CPU s. |
+| 1853-FRESH | 1 | Open the four-deck and two-shuffle panel after two pilot reads, then the 840-letter trials after a fresh pass. | GATED. Zero draws, reads or CPU seconds in either stage. |
+
+[Report](SITESW4_20261126.md) · [Tracked row](../results/sitesw4_1853_20261126/TRACKED_ROW.json)
+
+<!-- FOLDED1857 notes/pending/step1856_IDEAS_ROWS.md ccbed249eb64a40a477c73ffe2548b4be689c14a7e7a663d7b742f226ff06c59 -->
+
+The frozen counting-field test flagged every planted progression, padding rule and modulo rule, with zero flags among 20 unplanted controls. All ten opening counters passed the book tail but had permutation tail 1, so the practice gate kept the Eye score closed.
+
+| Step / tier / idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1856 / Tier 1 / A · Arithmetic body lengths | Integer progression in a natural order, with at most one letter of noise | Three order layouts and the 170-rule maximum against two references | UNCLEAR on Eyes. Plants 10/10 at both tails; shared gate stopped. |
+| 1856 / Tier 1 / B · Counted padding | One constant base plus last shared-opening depth or frame count | Two count predictors under the same maximum and tails | UNCLEAR on Eyes. Plants 10/10 at both tails; shared gate stopped. |
+| 1856 / Tier 1 / C · Counter prefix tree | Digit or number-word LCPs agree after adding a shared prefix | Fixed-width digit blocks and English/Finnish cardinal and ordinal lists | UNCLEAR / POWER STOP. Zero of ten joint flags; all ten had permutation tail 1 and book tail .00830. |
+| 1856 / Tier 1 / D · Length congruence | Length residues agree with natural index or raw frame | Moduli 2–13, same maximum and tails | UNCLEAR on Eyes. Plants 10/10 at both tails and fresh unplanted controls 0/20; shared gate stopped. |
+
+[Report](COUNTFIELD_20261126.md) · [Protocol](../results/countfield_1856_20261126/PROTOCOL.json) · [Pilot](../results/countfield_1856_20261126/PILOT.json)
+
+<!-- FOLDED1857 notes/pending/step1859_IDEAS_ROWS.md 2c94d6b3d361e4e6a3aecd2e072a583dcdb13313a616d664eee4daf6a47878a7 -->
+
+The corrected test flagged all ten practice progressions and all ten padding plants, but neither rule flagged on the Eye messages. The counter and modulo classes could score perfectly too often in ordinary reference passages, so their practice gates stayed closed and the run yielded no crib positions or readable Eye text.
+
+| Step / tier / idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1859 / Tier 1 / A · Arithmetic body lengths | One of three natural layouts has near-linear lengths | Maximum within A against 99,999 permutations and 240 topology-matched book packets | **NOTHING.** 10/10 plants and 0/20 controls. Eye 2/36, tails .94820 and .365145. |
+| 1859 / Tier 1 / B · Counted padding | Body length equals a fixed base plus deepest fork or frame count | Maximum within B against the same two references | **NOTHING.** 10/10 plants and 0/20 controls. Eye 1/36, tails 1.00000 and .871369. |
+| 1859 / Tier 1 / C · Opening counters | Number tokens reproduce the opening forks after one shared prefix | Counter-tree maximum against 1,000 natural nine-sibling paragraph groups | **UNCLEAR / UNPOWERED.** 0/10 plants and 0/20 controls. Minimum book tail .033966, so the Eye score stayed closed. |
+| 1859 / Tier 1 / D · Length congruence | Length residues agree with the natural index or raw frame | Class maximum over moduli 2–13 against permutations and topology-matched book packets | **UNCLEAR / UNPOWERED.** 0/10 plants and 0/20 controls. Minimum book tail .016598, so the Eye score stayed closed. |
+
+[Report](COUNTFIELD2_20261126.md) · [Pilot](../results/countfield2_1859_20261126/cf1859_pilot.json) · [Eye score](../results/countfield2_1859_20261126/cf1859_stage3.json)
+
 <!-- BEGIN_PREFIX6_1855 -->
 ## Daily summary — November 26, 2026, step 1855
 

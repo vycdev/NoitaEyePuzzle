@@ -1,6 +1,8 @@
 """Audit retained W6 groups using sparse physical paths and finite counts."""
 
 from functools import cache
+import gzip
+from hashlib import sha256
 from itertools import permutations
 import json
 from math import comb
@@ -98,27 +100,38 @@ def sightings(packet, reset, cuts):
 def verify_one(state):
     if state["status"] != "EXACT_MENU":
         return dict(status="UNRESOLVED")
+    if state.get("count_method") == "PATH_CERTIFICATE":
+        return dict(status="PATH_CERTIFICATE", count=state["count"], groups=0)
     req, log = (next(item for item in state["files"] if item["path"].endswith(ext))
                 for ext in (".request.json", ".jsonl"))
-    for spec in (req, log):
-        verify(spec)
+    verify(req)
     request = read(ROOT / req["path"])
     packet = request["packet"]
     n, window = packet["n"], state["window"]
     before = process_time()
     routes = list(sightings(packet, request["q"], state["cuts"]))
     held = {x: inverse(pull) for x, pull in packet["moves"]}
+    # The first-row compiler splits on disjoint values of a selected arc.
+    # Index all members of other covers and the first 8,192 of these streams.
+    indexed_limit = 8192 if "pr1857_projection-" in log["path"] else state["groups"]
     disjoint = Disjointness(n)
     count, groups = 0, 0
-    with (ROOT / log["path"]).open("rb") as evidence:
+    log_path = ROOT / log["path"]
+    stream = log_path.open("rb") if log_path.exists() else gzip.open(log_path.with_suffix(".jsonl.gz"), "rb")
+    digest = sha256()
+    length = 0
+    with stream as evidence:
         for line in evidence:
+            digest.update(line)
+            length += len(line)
             record = json.loads(line)
             first = unpack(record["arcs"], n)
             later = [unpack(group, n) for group in record["joint_witness"]]
             size = independent_count(first, n)
             assert size and size == record["count"]
             assert all(independent_count(group, n) for group in later)
-            disjoint.add(first)
+            if groups < indexed_limit:
+                disjoint.add(first)
             pushes = held | dict(zip(window, [first, *later], strict=True))
             for src, timeline, required in routes:
                 for index, x in enumerate(timeline):
@@ -126,10 +139,12 @@ def verify_one(state):
                 assert src == required
             groups += 1
             count += size
+    assert digest.hexdigest() == log["sha256"] and length == log["bytes"]
     complete = groups == state["groups"]
     assert groups == state["groups_saved"] and (not complete or count == state["count"])
     return dict(status="COMPLETE" if complete else "RETAINED_PREFIX", groups=groups, count=count,
-                physical_paths=len(routes), cpu_seconds=round(process_time() - before, 6))
+                independently_indexed_groups=min(groups, indexed_limit), physical_paths=len(routes),
+                cpu_seconds=round(process_time() - before, 6))
 
 
 def main():

@@ -1,0 +1,545 @@
+{
+  "awake_seconds": 5059.234,
+  "by_size": {
+    "2": {
+      "exact": 4,
+      "planted": 4,
+      "qualifies": 0
+    },
+    "3": {
+      "exact": 4,
+      "planted": 4,
+      "qualifies": 0
+    }
+  },
+  "final_interruption": {
+    "file": {
+      "bytes": 103370330,
+      "path": "generated/pair6_1857/pr1857_projection-dev-fi-window3.jsonl",
+      "sha256": "8a13e2ab1185babc13595139e33f0ea2138b785fc41b8c6dd5452f9abd976af3"
+    },
+    "groups": 999076,
+    "lower_bound": 411717584,
+    "reaped": true,
+    "reason": "The path proof settled the final exact count.",
+    "tag": "dev-fi",
+    "window": 3
+  },
+  "path_proof": {
+    "bytes": 10483,
+    "path": "results/pair6_1857_20261126/pr1857_path_proof.json",
+    "sha256": "6c603f00acf3e4c4ecd7db86b39a37f79f6cc3d962e5fae53fa015bb76cf7469"
+  },
+  "protocol": {
+    "bytes": 4053,
+    "commit": "136bb2f78",
+    "path": "results/pair6_1857_20261126/pr1857_projection_protocol.json",
+    "sha256": "4f877fe58ca39ad65a8381551ed63cfd00a3bd6af55cb36e1fb9dc90133eb8e9"
+  },
+  "remaining_awake_seconds": 5740.766,
+  "status": "EXACT_POWER_STOP",
+  "trials": {
+    "2": {
+      "dev-en": {
+        "baseline_count": 74665445934,
+        "count": 74665445934,
+        "count_method": "PREFIX_WITNESS_GROUPS",
+        "cpu_budget": 1200,
+        "cpu_seconds": 2.910918,
+        "cuts": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "files": [
+          {
+            "bytes": 48496,
+            "path": "generated/pair6_1857/pr1857_dev-en-window2.request.json",
+            "sha256": "cee9e987fd97b883cc6f6d7aef531e9d4a83b400562143df9e4c375e1f71a630"
+          },
+          {
+            "bytes": 307,
+            "path": "generated/pair6_1857/pr1857_dev-en-window2.worker.json",
+            "sha256": "ab3740f0f65e6a2c2e7ef7a99929f4246ea4776ad471b776b7386c495be641a0"
+          },
+          {
+            "bytes": 7567,
+            "path": "generated/pair6_1857/pr1857_dev-en-window2.jsonl",
+            "sha256": "da6b904d4d36fbbac29461cfcd86dbd7a49d6a8273e770dd60a141a306c42d1a"
+          },
+          {
+            "bytes": 102,
+            "path": "generated/pair6_1857/pr1857_dev-en-window2.log",
+            "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+          }
+        ],
+        "groups": 79,
+        "groups_saved": 79,
+        "joint_groups": 79,
+        "largest_saved_group": 69007553616,
+        "new_reads": 27,
+        "nodes": 79,
+        "paths": 5,
+        "peak_rss_bytes": null,
+        "planted_joint_present": true,
+        "planted_projected_group_found": true,
+        "prefix_conflict": false,
+        "prefix_sat_queries": 79,
+        "proof_cpu_seconds": 0.003035,
+        "qualifies": false,
+        "reaped": true,
+        "reduction_fold": 1.0,
+        "sampled_threads": null,
+        "status": "EXACT_MENU",
+        "window": [
+          4,
+          19
+        ]
+      },
+      "dev-fi": {
+        "baseline_count": 69013587832,
+        "count": 69013587832,
+        "count_method": "FIRST_ROW_ARCS",
+        "cpu_budget": 1800,
+        "cpu_seconds": 247.808864,
+        "cuts": [
+          5,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "files": [
+          {
+            "bytes": 48433,
+            "path": "generated/pair6_1857/pr1857_projection-dev-fi-window2.request.json",
+            "sha256": "974e29f9f916e60556f10cc3d596e1867ca06e19e127cd92ae99798db7ff2ba6"
+          },
+          {
+            "bytes": 266,
+            "path": "generated/pair6_1857/pr1857_projection-dev-fi-window2.worker.json",
+            "sha256": "80af3f0b50aad27fb812841793811e33e5eb38256312e8c33069edcc588d65ce"
+          },
+          {
+            "bytes": 134217741,
+            "path": "generated/pair6_1857/pr1857_projection-dev-fi-window2.jsonl",
+            "sha256": "1ffb8d3837271b1f1575e0b956a31da369dfdda82803eb7aa2a26e39bd4f13e8"
+          },
+          {
+            "bytes": 102,
+            "path": "generated/pair6_1857/pr1857_projection-dev-fi-window2.log",
+            "sha256": "cdc5d102199da0a23c1bbd1192d9a87e1fc3416540d10384859d469213db3210"
+          }
+        ],
+        "groups": 1869471,
+        "groups_saved": 1580165,
+        "largest_saved_group": 49810731890,
+        "new_reads": 24,
+        "nodes": 1940727,
+        "paths": 5,
+        "planted_joint_present": true,
+        "planted_projected_group_found": true,
+        "prefix_conflict": false,
+        "proof_cpu_seconds": 0.003183,
+        "qualifies": false,
+        "reaped": true,
+        "reduction_fold": 1.0,
+        "status": "EXACT_MENU",
+        "window": [
+          8,
+          4
+        ]
+      },
+      "w6-en": {
+        "baseline_count": 69010528860,
+        "count": 69010528860,
+        "count_method": "PREFIX_WITNESS_GROUPS",
+        "cpu_budget": 1200,
+        "cpu_seconds": 247.982196,
+        "cuts": [
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "files": [
+          {
+            "bytes": 48501,
+            "path": "generated/pair6_1857/pr1857_w6-en-window2.request.json",
+            "sha256": "d2ad7504654b4b0f6d9ccbc7631eab6dc0fad952f083543dc79e1386091a9a75"
+          },
+          {
+            "bytes": 314,
+            "path": "generated/pair6_1857/pr1857_w6-en-window2.worker.json",
+            "sha256": "a8c3e0c77bd70e7802d8ea82fe9f8aa7a89a360ade8574267591570f95e1d542"
+          },
+          {
+            "bytes": 3650413,
+            "path": "generated/pair6_1857/pr1857_w6-en-window2.jsonl",
+            "sha256": "2d4c63f113fb9f7d9ae7327b0c546a9426af9d341dbc8f4b2592b2cbfd1f2109"
+          },
+          {
+            "bytes": 102,
+            "path": "generated/pair6_1857/pr1857_w6-en-window2.log",
+            "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+          }
+        ],
+        "groups": 5773,
+        "groups_saved": 5773,
+        "joint_groups": 5773,
+        "largest_saved_group": 63711524262,
+        "new_reads": 24,
+        "nodes": 5773,
+        "paths": 5,
+        "peak_rss_bytes": null,
+        "planted_joint_present": true,
+        "planted_projected_group_found": true,
+        "prefix_conflict": false,
+        "prefix_sat_queries": 5773,
+        "proof_cpu_seconds": 0.003713,
+        "qualifies": false,
+        "reaped": true,
+        "reduction_fold": 1.0,
+        "sampled_threads": null,
+        "status": "EXACT_MENU",
+        "window": [
+          4,
+          8
+        ]
+      },
+      "w6-fi": {
+        "baseline_count": 84737061,
+        "count": 84737061,
+        "count_method": "PREFIX_WITNESS_GROUPS",
+        "cpu_budget": 1200,
+        "cpu_seconds": 279.967076,
+        "cuts": [
+          5,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "files": [
+          {
+            "bytes": 48493,
+            "path": "generated/pair6_1857/pr1857_w6-fi-window2.request.json",
+            "sha256": "78ebecad9d925199aabdc81e46eeda3c21502c84ac95709cb747f0fb39a811a1"
+          },
+          {
+            "bytes": 313,
+            "path": "generated/pair6_1857/pr1857_w6-fi-window2.worker.json",
+            "sha256": "94c89fe801bac411ffa853c592791ac43c0bc901e9a5465420bc5a1b8737aaab"
+          },
+          {
+            "bytes": 4108146,
+            "path": "generated/pair6_1857/pr1857_w6-fi-window2.jsonl",
+            "sha256": "f25069edeadde1207ea585c295db356925b21b9e8e98d62b6bdedb9d247787f6"
+          },
+          {
+            "bytes": 102,
+            "path": "generated/pair6_1857/pr1857_w6-fi-window2.log",
+            "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+          }
+        ],
+        "groups": 6480,
+        "groups_saved": 6480,
+        "joint_groups": 6480,
+        "largest_saved_group": 76446449,
+        "new_reads": 15,
+        "nodes": 6480,
+        "paths": 4,
+        "peak_rss_bytes": null,
+        "planted_joint_present": true,
+        "planted_projected_group_found": true,
+        "prefix_conflict": false,
+        "prefix_sat_queries": 6481,
+        "proof_cpu_seconds": 0.002567,
+        "qualifies": false,
+        "reaped": true,
+        "reduction_fold": 1.0,
+        "sampled_threads": null,
+        "status": "EXACT_MENU",
+        "window": [
+          20,
+          18
+        ]
+      }
+    },
+    "3": {
+      "dev-en": {
+        "baseline_count": 74665445934,
+        "count": 74665445934,
+        "count_method": "PREFIX_WITNESS_GROUPS",
+        "cpu_budget": 1200,
+        "cpu_seconds": 173.060801,
+        "cuts": [
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "files": [
+          {
+            "bytes": 48496,
+            "path": "generated/pair6_1857/pr1857_dev-en-window3.request.json",
+            "sha256": "7b976da2f60d857f008eb87aa37c6e0529880b6e445f0e9c85cf5d7384856773"
+          },
+          {
+            "bytes": 323,
+            "path": "generated/pair6_1857/pr1857_dev-en-window3.worker.json",
+            "sha256": "2e6f24c847af9213d5b00bb4b827dfdf6a9d82f7e3be8aef2eda0d24db9916d2"
+          },
+          {
+            "bytes": 730012,
+            "path": "generated/pair6_1857/pr1857_dev-en-window3.jsonl",
+            "sha256": "0ae50e5b72173bf2d3bd253f830402c32e057d3111dc5ee7e96a20e342a014f1"
+          },
+          {
+            "bytes": 102,
+            "path": "generated/pair6_1857/pr1857_dev-en-window3.log",
+            "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+          }
+        ],
+        "groups": 6162,
+        "groups_saved": 6162,
+        "joint_groups": 6162,
+        "largest_saved_group": 63711524262,
+        "new_reads": 30,
+        "nodes": 6162,
+        "paths": 6,
+        "peak_rss_bytes": null,
+        "planted_joint_present": true,
+        "planted_projected_group_found": true,
+        "prefix_conflict": false,
+        "prefix_sat_queries": 6162,
+        "proof_cpu_seconds": 0.003067,
+        "qualifies": false,
+        "reaped": true,
+        "reduction_fold": 1.0,
+        "sampled_threads": null,
+        "status": "EXACT_MENU",
+        "window": [
+          4,
+          19,
+          26
+        ]
+      },
+      "dev-fi": {
+        "all_glyph_paths": 7,
+        "baseline_count": 69013587832,
+        "count": 69013587832,
+        "count_method": "PATH_CERTIFICATE",
+        "cpu_seconds": 0.006392,
+        "cuts": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "earliest_only_paths": 3,
+        "later_rows": [
+          {
+            "ends": [
+              25,
+              42
+            ],
+            "fixed_transfer_sha256": [
+              "7c0eca9b95d846f22955daf61922a0dbf97e3cca3482f36eb603447e36bb91c8",
+              "7c0eca9b95d846f22955daf61922a0dbf97e3cca3482f36eb603447e36bb91c8"
+            ],
+            "max_completion_support": 4,
+            "preceding": [
+              8,
+              8
+            ],
+            "row": 4,
+            "starts": [
+              27,
+              42
+            ]
+          },
+          {
+            "ends": [
+              11,
+              73
+            ],
+            "fixed_transfer_sha256": [
+              "7c0eca9b95d846f22955daf61922a0dbf97e3cca3482f36eb603447e36bb91c8",
+              "7c0eca9b95d846f22955daf61922a0dbf97e3cca3482f36eb603447e36bb91c8"
+            ],
+            "max_completion_support": 4,
+            "preceding": [
+              8,
+              8
+            ],
+            "row": 10,
+            "starts": [
+              13,
+              75
+            ]
+          }
+        ],
+        "new_reads": 36,
+        "planted_joint_present": true,
+        "proof_cpu_seconds": 0.006392,
+        "qualifies": false,
+        "reduction_fold": 1,
+        "status": "EXACT_MENU",
+        "window": [
+          8,
+          4,
+          10
+        ]
+      },
+      "w6-en": {
+        "baseline_count": 69010528860,
+        "count": 69010528860,
+        "count_method": "FIRST_ROW_ARCS",
+        "cpu_budget": 1800,
+        "cpu_seconds": 323.020458,
+        "cuts": [
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "files": [
+          {
+            "bytes": 48501,
+            "path": "generated/pair6_1857/pr1857_projection-w6-en-window3.request.json",
+            "sha256": "73c79208a1a36836858657874d3b29bea1213d0f3e7160b5a78a37a805981d0a"
+          },
+          {
+            "bytes": 272,
+            "path": "generated/pair6_1857/pr1857_projection-w6-en-window3.worker.json",
+            "sha256": "203e009741cb6dd5c955abf6d78ecaa45be6085b78302ad213e129808b4c40bc"
+          },
+          {
+            "bytes": 52556144,
+            "path": "generated/pair6_1857/pr1857_projection-w6-en-window3.jsonl",
+            "sha256": "ca0bfcc184ec2e781faf53363b2d46540f9cc826ec4dd0954f8e877fb9679d91"
+          },
+          {
+            "bytes": 102,
+            "path": "generated/pair6_1857/pr1857_projection-w6-en-window3.log",
+            "sha256": "cdc5d102199da0a23c1bbd1192d9a87e1fc3416540d10384859d469213db3210"
+          }
+        ],
+        "groups": 476246,
+        "groups_saved": 476246,
+        "largest_saved_group": 54130770786,
+        "new_reads": 30,
+        "nodes": 483660,
+        "paths": 7,
+        "planted_joint_present": true,
+        "planted_projected_group_found": true,
+        "prefix_conflict": false,
+        "proof_cpu_seconds": 0.003824,
+        "qualifies": false,
+        "reaped": true,
+        "reduction_fold": 1.0,
+        "status": "EXACT_MENU",
+        "window": [
+          4,
+          8,
+          19
+        ]
+      },
+      "w6-fi": {
+        "baseline_count": 84737061,
+        "count": 84737061,
+        "count_method": "FIRST_ROW_ARCS",
+        "cpu_budget": 1800,
+        "cpu_seconds": 4.506468,
+        "cuts": [
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "files": [
+          {
+            "bytes": 48493,
+            "path": "generated/pair6_1857/pr1857_projection-w6-fi-window3.request.json",
+            "sha256": "66acbc7fbda6f39c838762e86891ba1c523448e6f64ba505ccfb213580006c97"
+          },
+          {
+            "bytes": 269,
+            "path": "generated/pair6_1857/pr1857_projection-w6-fi-window3.worker.json",
+            "sha256": "88b37bd4f03ea5d7a1bbc758ed541080cedd0f97c1c72f4df0c7347836e202af"
+          },
+          {
+            "bytes": 1835208,
+            "path": "generated/pair6_1857/pr1857_projection-w6-fi-window3.jsonl",
+            "sha256": "6a63c09213ce5b264bf6b80459e77b658f453a9b4fb58a6caf6f78063515f116"
+          },
+          {
+            "bytes": 102,
+            "path": "generated/pair6_1857/pr1857_projection-w6-fi-window3.log",
+            "sha256": "cdc5d102199da0a23c1bbd1192d9a87e1fc3416540d10384859d469213db3210"
+          }
+        ],
+        "groups": 20352,
+        "groups_saved": 20352,
+        "largest_saved_group": 72537081,
+        "new_reads": 21,
+        "nodes": 21062,
+        "paths": 5,
+        "planted_joint_present": true,
+        "planted_projected_group_found": true,
+        "prefix_conflict": false,
+        "proof_cpu_seconds": 0.002961,
+        "qualifies": false,
+        "reaped": true,
+        "reduction_fold": 1.0,
+        "status": "EXACT_MENU",
+        "window": [
+          20,
+          18,
+          19
+        ]
+      }
+    }
+  },
+  "utc": "2026-11-26T17:46:21.257+00:00"
+}
