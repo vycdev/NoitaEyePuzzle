@@ -1,0 +1,195 @@
+{
+  "utc": "2026-11-26T11:16:20.029+00:00",
+  "awake_seconds": 657.026,
+  "cpu_seconds": 81.167,
+  "status": "FAIL",
+  "freeze_commit": "4f8a4b80afc69f6c99469c9a5270cda8a7522f01",
+  "positive": [
+    {
+      "formula": "F00001",
+      "definition": {
+        "target": "first",
+        "trim": 0,
+        "op": "sum",
+        "input": "packed",
+        "map": "01234",
+        "order": "012",
+        "modulus": 83,
+        "output": "raw",
+        "arg": 0
+      },
+      "scores": {
+        "plain": 9,
+        "shared": 9
+      },
+      "planted_labels": [
+        66,
+        82,
+        65,
+        69,
+        58,
+        78,
+        71,
+        79,
+        50
+      ],
+      "hits": {
+        "plain": [
+          "F00001"
+        ],
+        "shared": [
+          "F00001"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "formula": "F79424",
+      "definition": {
+        "target": "last",
+        "trim": 1,
+        "op": "weighted1",
+        "input": "packed",
+        "map": "01234",
+        "order": "012",
+        "modulus": 83,
+        "output": "raw",
+        "arg": 0
+      },
+      "scores": {
+        "plain": 9,
+        "shared": 9
+      },
+      "planted_labels": [
+        3,
+        8,
+        61,
+        22,
+        78,
+        48,
+        81,
+        19,
+        50
+      ],
+      "hits": {
+        "plain": [
+          "F79424"
+        ],
+        "shared": [
+          "F79424"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "formula": "F29594",
+      "definition": {
+        "target": "first",
+        "trim": 1,
+        "op": "weighted0",
+        "input": "packed",
+        "map": "01234",
+        "order": "012",
+        "modulus": 83,
+        "output": "raw",
+        "arg": 0
+      },
+      "scores": {
+        "plain": 9,
+        "shared": 9
+      },
+      "planted_labels": [
+        77,
+        18,
+        21,
+        55,
+        60,
+        57,
+        41,
+        61,
+        35
+      ],
+      "hits": {
+        "plain": [
+          "F29594"
+        ],
+        "shared": [
+          "F29594"
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "null": {
+    "cases": 200,
+    "sets_with_hits": 2,
+    "max_allowed": 1,
+    "rate": 0.01,
+    "passed": false,
+    "hits": [
+      {
+        "case": 153,
+        "law": "L1249",
+        "book": 79898,
+        "hits": {
+          "plain": [
+            "F70972"
+          ],
+          "shared": []
+        }
+      },
+      {
+        "case": 173,
+        "law": "L1249",
+        "book": 79956,
+        "hits": {
+          "plain": [
+            "F19503",
+            "F19523"
+          ],
+          "shared": []
+        }
+      }
+    ],
+    "per_target_max_histograms": {
+      "first": {
+        "plain": {
+          "3": 184,
+          "2": 8,
+          "4": 7,
+          "5": 1
+        },
+        "shared": {
+          "4": 189,
+          "5": 8,
+          "3": 3
+        }
+      },
+      "last": {
+        "plain": {
+          "3": 182,
+          "4": 7,
+          "2": 10,
+          "5": 1
+        },
+        "shared": {
+          "4": 182,
+          "3": 9,
+          "5": 9
+        }
+      }
+    },
+    "body_doubles": {
+      "L1249/en": 38,
+      "L1249/fi": 15,
+      "W4/en": 44,
+      "W4/fi": 35
+    },
+    "ciphertext_and_frames_sha256": "39aec6b680d05f292f6c76914744d9a5a02790ab757f6e8d6d556fd1e9f69aa3",
+    "known_key_replay_characters": 205400
+  },
+  "implementation_checks": {
+    "scalar_formula_replays": 775,
+    "full_permutation_replays": 6
+  }
+}

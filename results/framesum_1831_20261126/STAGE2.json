@@ -1,0 +1,45 @@
+{
+  "utc": "2026-11-26T11:16:39.478+00:00",
+  "awake_seconds": 676.475,
+  "cpu_seconds": 0.617,
+  "status": "SKIPPED_NULL_CONTROL",
+  "reason": "Two of 200 null sets hit the plain bar; at most one was permitted.",
+  "csv_reads_this_stage": 0,
+  "eye_formula_scores": 0,
+  "permutation_ranks_computed": false,
+  "false_hit_definitions": {
+    "F70972": {
+      "target": "last",
+      "trim": 1,
+      "op": "sum",
+      "input": "packed",
+      "map": "40132",
+      "order": "201",
+      "modulus": 83,
+      "output": "raw",
+      "arg": 0
+    },
+    "F19503": {
+      "target": "first",
+      "trim": 0,
+      "op": "luhn5",
+      "input": "packed",
+      "map": "23140",
+      "order": "012",
+      "modulus": 125,
+      "output": "raw",
+      "arg": 0
+    },
+    "F19523": {
+      "target": "first",
+      "trim": 0,
+      "op": "luhn5",
+      "input": "packed",
+      "map": "23140",
+      "order": "210",
+      "modulus": 125,
+      "output": "raw",
+      "arg": 0
+    }
+  }
+}
