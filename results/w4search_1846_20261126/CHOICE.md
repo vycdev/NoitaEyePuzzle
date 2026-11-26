@@ -1,0 +1,9 @@
+# Step 1846 search choice
+
+Bound the total number of changed directed move entries between a legal key and the archived proposal. Search successively wider bounds in a single incremental exact reader. An entry chooses the pre-advance source of a destination slot for a letter. The reset and all move rows remain available for joint inference. A negative result at a finite bound covers that ball, and only an unrestricted negative result establishes a keyless deck.
+
+The search reuses the 1784 exact W4 constraints and its physical suffix checks. This tests whether a small global budget on individual card moves provides a better search order when multiple proposed rows contain partial information. The move width, shared reset, readers and nine practice streams stay fixed. The proposal is frozen as a starting point. Search can change any entry within the active total budget.
+
+Searched `notes/IDEAS.md`, `data/research-map.json` and `research-map.html` for arc/entry distance, Hamming on arcs or move tables, and proposal-entry bounds, plus related row menus and cubes. No exact repeat found. Steps 1819, 1821 and 1823 rank or shrink whole-row release scopes. Step 1828 enumerates row completions with the reset supplied. Steps 1651 and 1677 split on moved-site indicators and row structure. Step 1746 uses a shared exact model coupled to copy constraints. The chosen bound counts directed entries across the complete table, including different nonidentity sources at the same moved site.
+
+Step 1819 archived a 720 non-adjacent shuffle and a 600 floor shuffle. The requested 720 floor control is the sealed step 1791 English floor shuffle of the same 720 floor English miss. Audit those three shuffles against their parent packets. The 1,027-letter positive control will use the original step 1791 floor EN1 archived proposal with the full text supplied. The proposal, key fields and reader sites are archived individually by hash.
