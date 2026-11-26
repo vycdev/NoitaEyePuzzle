@@ -8,8 +8,8 @@ No readable Eye text appeared. The real starting deck remains unknown.
 
 ## Framing and freeze
 
-The ledger review found related work in step 998, LAG83, progressive
-decomposition, IDPRIOR, PHASEPOS and GAPLAYOUT. Step 998 supplied the same
+The ledger review found no exact duplicate. Related work included step
+998, LAG83, progressive decomposition, IDPRIOR, PHASEPOS and GAPLAYOUT. Step 998 supplied the same
 720 geometric orders for older exact key searches. This step used a
 within-message collision statistic under a rotating reset deck with
 narrow moves and unknown reader sites. The physical replay reproduced
