@@ -198,16 +198,15 @@ def worker(mode, label, folder, end, cap, workers, stop_at_read):
     data = read(ROOT / verify(pins['inputs'][label])['path'])
     assets = pins['assets']
     bridge = ROOT / verify(assets['deadline.dylib'])['path']
+    import sh1723_guarded_worker as guard
+
+    guard.worker.ASSETS = (ROOT / verify(assets['sh1723_footprint.dylib'])['path']).parent
+    guard.check_limit(HARD_MEMORY)
     if mode == 'stock':
         from fs1817_reader import search
-        from sh1723_guarded_worker import check_limit
 
-        check_limit(HARD_MEMORY)
         search(data, folder / 'stock.json', end, cap, bridge)
     else:
-        from sh1723_guarded_worker import check_limit
-
-        check_limit(HARD_MEMORY)
         sites = read(folder / 'ORDER.json')
         row = read(folder / 'stock.json')
         stock = row['key'] if row is not None and row['status'] == 'LEGAL_KEY' else None

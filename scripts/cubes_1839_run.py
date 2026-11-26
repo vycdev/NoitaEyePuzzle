@@ -32,7 +32,13 @@ def begin(stage):
     if awake() >= deadline:
         raise TimeoutError('Step deadline expired')
     free_disk()
-    checkpoint(f'STAGE{stage}_START', deadline_awake=deadline)
+    original = read(OUT / f'STAGE{stage}_START.json')
+    if original is not None and 'deadline_awake' in original:
+        deadline = min(deadline, original['deadline_awake'])
+    if awake() >= deadline:
+        raise TimeoutError(f'Stage {stage} deadline expired')
+    if original is None:
+        checkpoint(f'STAGE{stage}_START', deadline_awake=deadline)
     return deadline
 
 
@@ -299,8 +305,12 @@ def main(mode):
         return
     spec = read(OUT / 'PROTOCOL.json')
     verify(spec['pinned_precheck'])
+    repair = read(OUT / 'LAUNCH_REPAIR.json')
+    if repair:
+        verify(repair['protocol'])
+    updated = {item['path']: item for item in repair['files']} if repair else {}
     for item in spec['files']:
-        verify(item)
+        verify(updated.get(item['path'], item))
     if mode == 'control':
         control(spec)
     elif mode == 'pilot':
