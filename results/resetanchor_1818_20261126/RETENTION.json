@@ -1,0 +1,46 @@
+{
+  "archived_decision_hashes": {
+    "controls": "0419655e0f9220ee6dc519261416505f07f951696f8dc7553c48f8292913ef23",
+    "dev-en": "91237612d4183cf711a51fdc613653be6752a42c8ad774f5eb5ba611fb06a2eb",
+    "dev-fi": "8a0ce51a4af64db4c7ac5f73e32a16731b9de00c4bd604b68d2342b4fe89bea1",
+    "w6-en": "68bd81c1ddd35111d8aba79b61bf69e81a55088ecdaaedc5729bf0a3cba4124b",
+    "w6-en-shuffle": "b29ca71e9717021422d465fc50288857b038e3d5da10cf365593d60b3d3b5e3e",
+    "w6-fi": "6753f1fede8306465495e298e817e7ca31a3a48e26b0d36314972f9609495c11"
+  },
+  "archived_menu_receipt": "MENUS.json",
+  "awake_seconds": 2387.016,
+  "local_bytes": 111342,
+  "local_replay_inputs": [
+    {
+      "bytes": 22279,
+      "path": "generated/resetanchor_1818/inputs/dev-en.json",
+      "sha256": "401bd9f4d21ba0a7c55bb3eeef5c3b8e8bc214bf08079aadd022d2e770b1b531"
+    },
+    {
+      "bytes": 22216,
+      "path": "generated/resetanchor_1818/inputs/dev-fi.json",
+      "sha256": "7d6a47b962f595e64717807465dde0423b655cdf7ac505f8c69621c9b8277b3e"
+    },
+    {
+      "bytes": 22284,
+      "path": "generated/resetanchor_1818/inputs/w6-en-shuffle.json",
+      "sha256": "719029dfd75a974d2b6daa9f36c32a7c66cc7237c2cd05b22b04a6f85c66f892"
+    },
+    {
+      "bytes": 22284,
+      "path": "generated/resetanchor_1818/inputs/w6-en.json",
+      "sha256": "ec46b69644f0fbc88540776729df96fcc5c3c4250e736599a9a5d21e62f822b9"
+    },
+    {
+      "bytes": 22279,
+      "path": "generated/resetanchor_1818/inputs/w6-fi.json",
+      "sha256": "6c99484fa198858605dfd335ff69679c93c3bf9941bc244135e64a71cdb104b8"
+    }
+  ],
+  "reason": "Input-only exports preserve the exact supplied-reset cases for reproduction. Candidates and controls are in tracked receipts. Deleted transient paths in timing and seal receipts are historical digests.",
+  "regenerate": "python -B scripts/ra1818_run.py preflight <current-UTC-ISO> and python -B scripts/ra1818_run.py opened, in an isolated replay checkout with a fresh step receipt directory and the pinned practice inputs.",
+  "remaining_awake_seconds": 12012.984,
+  "removed_bytes": 98894,
+  "status": "COMPACTED",
+  "utc": "2026-11-26T06:38:38.025+00:00"
+}

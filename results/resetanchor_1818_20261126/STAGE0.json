@@ -1,0 +1,161 @@
+{
+  "archived": {
+    "dev-en": {
+      "answer": {
+        "bytes": 33173,
+        "path": "generated/wide6_1806/evaluator/dev-en.json",
+        "sha256": "3937d5a59575b569b7b2981e20b4ada02fe81339ca0109670dedf557eb83c564"
+      },
+      "packet": {
+        "bytes": 21644,
+        "path": "generated/wide6_1806/inputs/dev-en.json",
+        "sha256": "f8c9e6e5f02f2ce0819a186ec333de05d4063a875d4f4e78d14851174e59b48d"
+      },
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "support_packet": {
+        "bytes": 20553,
+        "path": "generated/support6_1809/inputs/dev-en.json",
+        "sha256": "5254c0e812b24a9dedf719fdb41234e8997305593b52ff714c97b4d0a2710b35"
+      }
+    },
+    "dev-fi": {
+      "answer": {
+        "bytes": 33135,
+        "path": "generated/wide6_1806/evaluator/dev-fi.json",
+        "sha256": "62c07093e289311e2f7593cfe730466a6e273f8fa7b684d22fde573f7dcf3ca0"
+      },
+      "packet": {
+        "bytes": 21581,
+        "path": "generated/wide6_1806/inputs/dev-fi.json",
+        "sha256": "eae6529b9c72e588a5971bce895e56bc44b013644ca210ab04bf9662dc69af67"
+      },
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "support_packet": {
+        "bytes": 20490,
+        "path": "generated/support6_1809/inputs/dev-fi.json",
+        "sha256": "2f95f24a7bef92117d9a10472f9f418efb3093a5e04c89f93ea50031479796ca"
+      }
+    },
+    "w6-en": {
+      "answer": {
+        "bytes": 34122,
+        "path": "generated/width83_1758/evaluator/w6-en.answer.json",
+        "sha256": "80ba3fdae8723988e07f5c7a6d8cc05bfb7c1b9f2d4d9325ace0cfad42d75cc5"
+      },
+      "packet": {
+        "bytes": 21649,
+        "path": "generated/width83_1758/inputs/w6-en.packet.json",
+        "sha256": "33edc2ed4b8c237eff168b9a87061e9efc742bcd1269a054339d3f18c77bd011"
+      },
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "support_packet": {
+        "bytes": 20558,
+        "path": "generated/support6_1809/inputs/w6-en.json",
+        "sha256": "75edcb92d01e942e0744a53ea3205a7f48fee8b737037fc8dd1da032991157ee"
+      }
+    },
+    "w6-fi": {
+      "answer": {
+        "bytes": 34124,
+        "path": "generated/width83_1758/evaluator/w6-fi.answer.json",
+        "sha256": "2ce22e06ed361bb27bc2fb6de74b87fe8a180fb754a337a8012c0b3c8fbfc77e"
+      },
+      "packet": {
+        "bytes": 21644,
+        "path": "generated/width83_1758/inputs/w6-fi.packet.json",
+        "sha256": "2da2e92aa1b25433464debbe63a7b348c0540eda6eb6f8f806daf9760a15bebd"
+      },
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "support_packet": {
+        "bytes": 20553,
+        "path": "generated/support6_1809/inputs/w6-fi.json",
+        "sha256": "7d098353a9b234e638cc11620dfbfcfd610b366cc0d792df1021761d45d2cb52"
+      }
+    }
+  },
+  "awake_seconds": 126.201,
+  "free_bytes": 131481600000,
+  "fresh": {
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "seed": 18180001
+  },
+  "overlap": {
+    "exact_repeat": false,
+    "hits": {
+      "data/research-map.json": {
+        "1614-proof": [],
+        "1806-w6-reset": [],
+        "1809-support": [],
+        "advance deviation": [],
+        "reset-anchored trajector": [],
+        "return-path": [],
+        "trajectory vot": [],
+        "untouched trajector": [],
+        "voted reset names": []
+      },
+      "notes/IDEAS.md": {
+        "1614-proof": [
+          36493
+        ],
+        "1806-w6-reset": [
+          150
+        ],
+        "1809-support": [
+          102
+        ],
+        "advance deviation": [],
+        "reset-anchored trajector": [],
+        "return-path": [
+          2263,
+          36400
+        ],
+        "trajectory vot": [],
+        "untouched trajector": [],
+        "voted reset names": []
+      }
+    },
+    "prior": "1806 used bounded reset clauses in a prefix row solver and held-other-row oracles. 1809 shared reset paths without names. 1598 used return cuts and 1614 bounded touch counts. No all-window named-reset support menu or voted-name release was found."
+  },
+  "remaining_awake_seconds": 14273.799,
+  "shuffle": {
+    "changed": 932,
+    "packet": {
+      "bytes": 20558,
+      "path": "generated/support6_1809/inputs/w6-en-shuffle.json",
+      "sha256": "d94840b6fa4beaba398faf48a6de5999e6114cee11855cb1f914c94afd63f947"
+    },
+    "prior_status": "UNSAT"
+  },
+  "status": "PASS",
+  "utc": "2026-11-26T06:00:57.201+00:00"
+}

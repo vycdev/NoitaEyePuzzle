@@ -1,3 +1,23 @@
+<!-- RESETANCHOR_1818 -->
+## Daily summary — November 26, 2026, step 1818
+
+Five known keys reproduced all nine practice messages in their decks.
+A card can match its predicted location even after moving away and returning, which the small-deck checks confirmed.
+Giving the solver the starting deck still produced no key on four practice decks, and the eight-choice lists missed all eighty-six correct sets of moved positions.
+The shuffled practice text was impossible because the same card would have needed to occupy two different places after the same move.
+The tests with the starting deck hidden stayed closed, and the next task will check which missing letters existing practice solutions actually force.
+
+## Step 1818 · Reset-anchored six-card moves
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1818-REPLAY | Pin the four archives and the matched shuffle, then replay four archived keys and a new W6 key. | PASS. Five full nine-message round trips. Step 1574 tested first-sighting votes under a narrower law and step 1806 used a bounded reset search. [Preflight](../results/resetanchor_1818_20261126/STAGE0.json) |
+| 1818-TRAJECTORY | Use all sightings with the reset supplied to derive necessary moved positions. Check both the touch rules and joint row encoding against exhaustive toys and twenty full-size known keys. | PASS. 165,888 touch windows, 4,152 candidate toy keys and all 20 whole-text keys agreed. The same phase can hide two or more touches. [Soundness](../results/resetanchor_1818_20261126/SOUNDNESS.json) |
+| 1818-SUPPORTS | List at most eight supports per used letter and search jointly for legal move rows across the nine messages. | NOTHING for recovery. Menus kept 0/22, 0/21, 0/24 and 0/19 planted supports with zero proved unique. All four joint searches capped and the shuffle was proved keyless in 1.74 CPU s. [Report](RESETANCHOR_20261126.md) |
+| 1818-TRACKED | W6, 83 cards, all 1,027 letters and sites given, reset supplied. | 0/4 opened reads at a nominal 900 CPU s per deck. The reset-withheld and fresh stages were gated. [Tracked row](../results/resetanchor_1818_20261126/TRACKED_ROWS.json) |
+
+<!-- END_RESETANCHOR_1818 -->
+
 <!-- LAZYSUFFIX_1812 -->
 ## Daily summary — November 26, 2026, step 1812
 
