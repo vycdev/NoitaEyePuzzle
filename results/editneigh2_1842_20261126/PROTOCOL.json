@@ -1,0 +1,555 @@
+{
+  "acceptance": {
+    "decks_each_language": 10,
+    "global_open": "Open B only if the primary C passes. C failure stops all Eye scoring. Open D only if C and D both pass.",
+    "max_each_tail": "1/100",
+    "max_m0_flags_each_language": 1,
+    "min_hits": 3,
+    "min_m4_flags_each_language": 8
+  },
+  "budget": {
+    "awake_seconds": 9000,
+    "stage_seconds": [
+      1200,
+      1200,
+      3000,
+      1200
+    ]
+  },
+  "case_counts": {
+    "b_fork_pairs": 36,
+    "c_other_s3": 15,
+    "d_extra_u": 15
+  },
+  "case_rule": {
+    "b_fork_pairs": "Every unordered pair of bodies at its first difference; x from lower body ID, redraw y in the higher body context.",
+    "c_other_s3": "All remaining predictable mismatches in the merged S3 spans. Omit the queried cell, use the unique most frequent same-source glyph mapping in each direction. Count each physical target once when its predictions agree. Tied or absent mapping does not supply a defined y.",
+    "d_extra_u": "Use step 1267's 29 original U windows minus the original 18 S3 window IDs, cross-checked against step 1251's stable IDs. Merge only these extra windows by message pair and offset. Apply 1840's leave-one-out unique plurality in both directions and deduplicate agreeing target predictions. Exclude targets already in C or B. Take all remaining defined mismatches. D is a separate secondary panel and needs the same fresh bilingual power check. A panel with fewer than four cases cannot stage four planted misreads."
+  },
+  "case_sha256": "66d295e403aff0b74a16ba57f870cf416900c2f43f89c932409a2fe6e9f52ff9",
+  "control": "b_fork_pairs",
+  "graph": "Numeric nonwrapping +/-1 in exactly one archived base-5 digit, inside 0..82. Validate lane 2's broader any-other-value graph and use its one-step subset.",
+  "graph_sha256": "55ef1caba29ba0c8b46cdbb7722f026fb5411e6908473e2c7b8c6c0f2aaafaaa",
+  "pilot": {
+    "books": {
+      "en0": {
+        "id": 1400,
+        "normalized_sha256": "683aec693356efa0ca4aa6bc8ab18dade6cdd6e5d5e95caa60606e2de9e764d1",
+        "raw": {
+          "bytes": 1033801,
+          "path": "generated/eyelike_1774/sources/pg1400.txt",
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        },
+        "source_pin": {
+          "bytes": 1033801,
+          "path": "generated/singleton770_1652/sources/pg1400.txt",
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        },
+        "title": "Great Expectations"
+      },
+      "en1": {
+        "id": 1260,
+        "normalized_sha256": "b33611f519d87fcf90c879c70f278b6a22dab987340ffea2a09a70526fb4a5a9",
+        "raw": {
+          "bytes": 1070329,
+          "path": "generated/eyelike_1774/sources/pg1260.txt",
+          "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+        },
+        "source_pin": {
+          "bytes": 1070329,
+          "path": "generated/singleton770_1652/sources/pg1260.txt",
+          "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+        },
+        "title": "Jane Eyre"
+      },
+      "fi0": {
+        "id": 65928,
+        "normalized_sha256": "bb7f28656881fec3727ae2fcc664b4061f2ad48a49329ae53a786a3c611ca088",
+        "raw": {
+          "bytes": 432088,
+          "path": "generated/eyelike_1774/sources/pg65928.txt",
+          "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+        },
+        "source_pin": {
+          "bytes": 432088,
+          "path": "generated/singleton770_1652/sources/pg65928.txt",
+          "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+        },
+        "title": "Toisten ihmisten lapset"
+      },
+      "fi1": {
+        "id": 71242,
+        "normalized_sha256": "9b526856f6b45c39529e2fe77a03c353070912b173557f829c56115b63abe54c",
+        "raw": {
+          "bytes": 123345,
+          "path": "generated/eyelike_1774/sources/pg71242.txt",
+          "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+        },
+        "source_pin": {
+          "bytes": 123345,
+          "path": "generated/singleton770_1652/sources/pg71242.txt",
+          "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+        },
+        "title": "Syd\u00e4nmailta"
+      }
+    },
+    "builder": "1774 Practice.source and conditioned L1249/W4 rows; 1775 non-adjacent reader bank. Five fresh keys per law and language; two public books alternate. Use the committed S3 windows and opening tree.",
+    "d_plan": "For D use only the extra windows in the source builder, with the same opening frame and with no overlap against C/B in the Eye set. Use the same bank laws and separate predeclared seed labels.",
+    "frame": {
+      "lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "opening_pairs": [
+        [
+          0,
+          1,
+          24
+        ],
+        [
+          0,
+          2,
+          24
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          0,
+          5,
+          2
+        ],
+        [
+          0,
+          6,
+          2
+        ],
+        [
+          0,
+          7,
+          2
+        ],
+        [
+          0,
+          8,
+          2
+        ],
+        [
+          1,
+          2,
+          24
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          1,
+          7,
+          2
+        ],
+        [
+          1,
+          8,
+          2
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          5,
+          2
+        ],
+        [
+          2,
+          6,
+          2
+        ],
+        [
+          2,
+          7,
+          2
+        ],
+        [
+          2,
+          8,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          3,
+          6,
+          5
+        ],
+        [
+          3,
+          7,
+          5
+        ],
+        [
+          3,
+          8,
+          5
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          4,
+          6,
+          9
+        ],
+        [
+          4,
+          7,
+          9
+        ],
+        [
+          4,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          5
+        ],
+        [
+          5,
+          7,
+          5
+        ],
+        [
+          5,
+          8,
+          5
+        ],
+        [
+          6,
+          7,
+          20
+        ],
+        [
+          6,
+          8,
+          20
+        ],
+        [
+          7,
+          8,
+          20
+        ]
+      ],
+      "opening_tree": [
+        [
+          2,
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          ]
+        ],
+        [
+          5,
+          [
+            [
+              3
+            ],
+            [
+              4,
+              6,
+              7,
+              8
+            ],
+            [
+              5
+            ]
+          ]
+        ],
+        [
+          9,
+          [
+            [
+              4
+            ],
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        ],
+        [
+          20,
+          [
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ]
+          ]
+        ],
+        [
+          24,
+          [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ]
+      ],
+      "planted_windows": [
+        [
+          0,
+          52,
+          2,
+          64,
+          25
+        ],
+        [
+          1,
+          61,
+          2,
+          36,
+          25
+        ],
+        [
+          1,
+          28,
+          2,
+          33,
+          28
+        ],
+        [
+          1,
+          59,
+          2,
+          69,
+          27
+        ],
+        [
+          1,
+          31,
+          2,
+          71,
+          25
+        ],
+        [
+          4,
+          62,
+          6,
+          71,
+          28
+        ],
+        [
+          4,
+          62,
+          7,
+          74,
+          28
+        ],
+        [
+          4,
+          62,
+          8,
+          72,
+          28
+        ],
+        [
+          6,
+          67,
+          7,
+          70,
+          34
+        ],
+        [
+          6,
+          81,
+          7,
+          84,
+          26
+        ],
+        [
+          6,
+          56,
+          8,
+          57,
+          33
+        ],
+        [
+          6,
+          67,
+          8,
+          68,
+          30
+        ],
+        [
+          6,
+          70,
+          8,
+          71,
+          28
+        ],
+        [
+          6,
+          71,
+          8,
+          72,
+          28
+        ],
+        [
+          7,
+          67,
+          8,
+          65,
+          33
+        ],
+        [
+          7,
+          73,
+          8,
+          71,
+          28
+        ],
+        [
+          7,
+          74,
+          8,
+          72,
+          28
+        ],
+        [
+          7,
+          33,
+          8,
+          32,
+          33
+        ]
+      ]
+    },
+    "m2": "Two-misread power is diagnostic. Channel-infeasible draws count as unflagged with no replacement.",
+    "pair_structure": "Each practice panel matches its Eye target count and uses supplied alignments and counterfactual reads, as in 1840. It does not match the Eye mismatch graph or rerun plurality.",
+    "panels": [
+      "c_other_s3",
+      "d_extra_u"
+    ],
+    "placement": "Use 1840's placements function to choose the panel's target count of distinct nonadjacent synthetic copy cells beyond the opening. Read the original copied letter at the same live state as y.",
+    "variants": "Ten base decks per language. Pair m=0 and m=4 variants per base for the power rule (half contaminated), plus m=2 diagnostic companions. All m=0 candidate cells change to real different letters. In m=2 or m=4, restore that many randomly selected letters, replay the deck and change those emitted glyphs by one legal numeric step. If a selected cell has no legal neighbour, that packet fails its contamination arm."
+  },
+  "pins": [
+    {
+      "bytes": 259,
+      "path": "results/editneigh2_1842_20261126/START.json",
+      "sha256": "b7cabfc5deb04f92dcc1dd88ab8ac2d987bf5b50210822305f172e9633eaf52b"
+    },
+    {
+      "bytes": 582,
+      "path": "results/editneigh2_1842_20261126/D_RULE.json",
+      "sha256": "0cf459071e7ba0044665adc8188bf4eaea9e2e7a08ff5e1683adeb5da623067d"
+    },
+    {
+      "bytes": 8990,
+      "path": "results/editneigh2_1842_20261126/STAGE0.json",
+      "sha256": "046a7dc15291206cef8c45eca82078c5def65f60c2acbded963b2761b228a757"
+    },
+    {
+      "bytes": 12475,
+      "path": "results/editneigh2_1842_20261126/SEEDS.json",
+      "sha256": "00809f9869e4b6c1690b569479301b45a706f64d37bdad4e74778cc8659a26a8"
+    },
+    {
+      "bytes": 14509,
+      "path": "scripts/en1842_setup.py",
+      "sha256": "a0bf0f21d55aad8288d55e534d261e9248fd13ae07356e043a65c951eecf4995"
+    },
+    {
+      "bytes": 12714,
+      "path": "scripts/en1842_run.py",
+      "sha256": "880af7732a01af34fd3aaf51ea643db00179ecb2fa6a7931d9127497c9a0d12a"
+    }
+  ],
+  "poisson_binomial": "Hold x fixed. Draw y independently and uniformly from 0..82 excluding x and the immediate neighbours of the target cell. Probability is legal neighbours of x over total legal alternatives. Exact Poisson-binomial integer convolution. Log recorded predictions outside the no-double support separately. The reference does not model correlations from copy alignments, shared labels or sibling forks.",
+  "primary": "c_other_s3",
+  "renaming": {
+    "algorithm": "Python random.Random(seed).shuffle a new ordered 0..82 list for each draw. Use one bijection across every case of a packet. Use the same deterministic draw bank across panels and packets.",
+    "constraints": "Hold case selection, x/y/context equality relations and the excluded label sets fixed. Equivalently rename graph edges while labels and no-doubles exclusions stay in place. Log unsupported predictions as in 1840.",
+    "draws": 100000,
+    "seed": 6785809390812122283,
+    "tail": "Inclusive Monte Carlo upper tail (1 + number at or above observed) / (1 + draws). Empirical mean and exact marginal mean both reported."
+  },
+  "secondary": "d_extra_u",
+  "statistic": "Count x/y pairs differing by exactly one numeric step in one base-5 digit, without wrap. Repeated pairs count with multiplicity.",
+  "status": "FROZEN_BEFORE_PRACTICE_OR_EYE_SCORES",
+  "step": 1842,
+  "version": 1,
+  "workers": 1
+}
