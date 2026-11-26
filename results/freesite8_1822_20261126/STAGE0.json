@@ -1,0 +1,116 @@
+{
+  "awake_seconds": 192.159,
+  "cuts_source": {
+    "bytes": 29004,
+    "path": "results/sealw4na2_1791_20261125/FLOOR_PROTOCOL.json",
+    "sha256": "b92c9bbf208e91a3a47a1eb3b426b53f9e7a1833e7ad8eebf9e299c8f8a78e35"
+  },
+  "duplicate": "No prior 720-letter run of the step 1817 sites-withheld reader found",
+  "known": {
+    "input": {
+      "bytes": 67167,
+      "path": "generated/freesite8_1822/archive/inputs/fresh-known-key.json",
+      "sha256": "0c94e80324419c738dafd065969dcb35e004e83ab22dc1292b58ed50b270f781"
+    },
+    "output": {
+      "bytes": 379,
+      "path": "generated/freesite8_1822/workers/fs1822-known-key.json",
+      "sha256": "fd01181192175e642aaf0579128e245e7827926ff570107e1c757ebc734a194f"
+    },
+    "replay": {
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "timing": {
+      "awake_seconds": 52.085024,
+      "cap_cpu_seconds": 150,
+      "cpu_seconds": 50.798001,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "footprint_samples": 86,
+      "free_bytes_before": 129843200000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=150.000000",
+      "log": {
+        "bytes": 101,
+        "path": "generated/freesite8_1822/workers/fs1822-known-key.1795679002151494000.log",
+        "sha256": "3ce5345fc911547e3e12dab6d8963d3d413949533009791688ab8d262abf9f89"
+      },
+      "peak_rss_bytes": 2046197760,
+      "peak_sampled_lifetime_footprint_bytes": 1916241912,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    }
+  },
+  "ledger": [
+    {
+      "counts": {
+        "\\b720\\b": 81,
+        "freesite": 16,
+        "letter.unit": 2,
+        "sites withheld": 7
+      },
+      "file": {
+        "bytes": 4844823,
+        "path": "notes/IDEAS.md",
+        "sha256": "ef913362f38a0039261e6131e64bec08803149ae98981226a6dab29cc22fc5d2"
+      },
+      "overlap_lines": []
+    },
+    {
+      "counts": {
+        "\\b720\\b": 18,
+        "freesite": 0,
+        "letter.unit": 1,
+        "sites withheld": 0
+      },
+      "file": {
+        "bytes": 1184625,
+        "path": "data/research-map.json",
+        "sha256": "67bea31bf9ab5ed8df7eb6cedf4b9d9ff64ea85654b80aab9b9f2c5fefd971da"
+      },
+      "overlap_lines": []
+    }
+  ],
+  "matched_shuffle": {
+    "input": {
+      "bytes": 78678,
+      "path": "generated/freesite8_1822/inputs/fs1822-stage0-shuffle.json",
+      "sha256": "9fe61683567665f55e1ebf5013e33f73d4cf9b36dde3a2d0a20c925b20eb76ef"
+    },
+    "output": {
+      "bytes": 2014,
+      "path": "generated/freesite8_1822/workers/fs1822-stage0-shuffle.json",
+      "sha256": "ba976d995039988e419d6b8ecf18f2f65d67dab0ea2299624503bc9cdf7141cf"
+    },
+    "status": "PROVED_KEYLESS",
+    "timing": {
+      "awake_seconds": 8.861131,
+      "cap_cpu_seconds": 1496,
+      "cpu_seconds": 8.610118,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "footprint_samples": 15,
+      "free_bytes_before": 129843200000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+      "log": {
+        "bytes": 102,
+        "path": "generated/freesite8_1822/workers/fs1822-stage0-shuffle.1795679054294521000.log",
+        "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+      },
+      "peak_rss_bytes": 155795456,
+      "peak_sampled_lifetime_footprint_bytes": 114967152,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "witness": null
+  },
+  "remaining_awake_seconds": 12407.841,
+  "status": "PASS",
+  "utc": "2026-11-26T07:44:23.159+00:00"
+}

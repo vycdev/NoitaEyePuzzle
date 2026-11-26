@@ -1,0 +1,203 @@
+{
+  "awake_seconds": 1405.71,
+  "case_grade": {
+    "attempts": [
+      {
+        "continued": true,
+        "continued_verdict": true,
+        "fixed_prefix_verdict": null,
+        "full_verdict": null,
+        "prefix_verdict": null,
+        "released": [
+          3
+        ],
+        "units": [
+          [
+            3
+          ]
+        ],
+        "wrong_still_held": []
+      }
+    ],
+    "decision": {
+      "input": {
+        "bytes": 79116,
+        "path": "generated/freesite8_1822/inputs/fs1822-oracle-en1.json",
+        "sha256": "dea900bf6bdf902fc34e065b4683a5d2b86f62f1925ae8f434ba57d24dbbd9a3"
+      },
+      "output": {
+        "bytes": 78910,
+        "path": "generated/freesite8_1822/workers/fs1822-oracle-en1.json",
+        "sha256": "c5c18e34a40efe8cb12f7e41fa3f25357abfe7f4af7c3a47bc06a4f2d61329ac"
+      },
+      "status": "LEGAL_KEY",
+      "timing": {
+        "awake_seconds": 1126.607654,
+        "cap_cpu_seconds": 1496,
+        "cpu_seconds": 1118.700062,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 1826,
+        "free_bytes_before": 129843200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+        "log": {
+          "bytes": 102,
+          "path": "generated/freesite8_1822/workers/fs1822-oracle-en1.1795679113941322000.log",
+          "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+        },
+        "peak_rss_bytes": 4851548160,
+        "peak_sampled_lifetime_footprint_bytes": 2453294776,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "witness": {
+        "bytes": 33373,
+        "path": "generated/freesite8_1822/workers/fs1822-oracle-en1.witness.json",
+        "sha256": "5b92438e6bbf21432393e9fd1e64644754b60f6f39b3a17c973f30b2cd3756bd"
+      }
+    },
+    "eval_cpu_seconds": 0.400544,
+    "grade": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "correct_bounds": [
+        1027,
+        1027
+      ],
+      "exact": true,
+      "replays": 9,
+      "residual_positions": [],
+      "total": 1027,
+      "unresolved_positions": 0
+    },
+    "known_correct_pins": [
+      2,
+      4,
+      7,
+      8,
+      13,
+      14,
+      17,
+      18,
+      19,
+      20,
+      26,
+      27,
+      29,
+      30,
+      31,
+      34,
+      35,
+      40,
+      41,
+      44,
+      45,
+      46,
+      47
+    ],
+    "pin_comparison": "Planted comparisons identifiable from the committed 840 holds and wrong-pin audit",
+    "qualified": true,
+    "reference_pin_disagreements": null,
+    "releases": [
+      {
+        "accumulated_conflicts": 0,
+        "active": [
+          2,
+          4,
+          7,
+          8,
+          13,
+          14,
+          17,
+          18,
+          19,
+          20,
+          26,
+          27,
+          29,
+          30,
+          31,
+          34,
+          35,
+          40,
+          41,
+          44,
+          45,
+          46,
+          47
+        ],
+        "continued": true,
+        "continued_cpu_seconds": 626.144682,
+        "continued_formula": {
+          "clauses": 5670627,
+          "literals": 17170217,
+          "variables": 512689
+        },
+        "continued_verdict": true,
+        "full_cpu_seconds": 400.844166,
+        "full_formula": {
+          "clauses": 5670627,
+          "literals": 17170217,
+          "variables": 512689
+        },
+        "full_verdict": null,
+        "prefix_query": 0,
+        "released": [
+          3
+        ],
+        "units": [
+          [
+            3
+          ]
+        ],
+        "verdict": null
+      }
+    ],
+    "source_replay": {
+      "candidate_offsets": {
+        "3": 1,
+        "5": 1,
+        "6": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1
+      },
+      "known": 1027,
+      "public_book": {
+        "bytes": 429752,
+        "path": "generated/freesite8_1822/sources/pg965.txt",
+        "sha256": "4419ec4cb5f72ec3ed1824ab62e591f39cbb0f84797478e1300e22ab3266b1d4"
+      }
+    },
+    "unknown_pins": [],
+    "wrong_pins": [
+      {
+        "conflict_hits": 0,
+        "emissions": 24,
+        "id": 3,
+        "kind": "move",
+        "letter": 3,
+        "letter_unit": [
+          3,
+          30
+        ],
+        "letter_unit_hits": 0,
+        "letter_unit_rank": 4,
+        "letter_unit_score": 6,
+        "letter_unit_tried": null,
+        "released": 0,
+        "short_score": 6,
+        "total_conflicts": 0,
+        "unit_rank": 1
+      }
+    ]
+  },
+  "remaining_awake_seconds": 11194.29,
+  "status": "READ",
+  "utc": "2026-11-26T08:04:36.716+00:00"
+}

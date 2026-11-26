@@ -1,0 +1,179 @@
+{
+  "attempts": [
+    {
+      "accumulated_conflicts": 0,
+      "active": [
+        2,
+        4,
+        7,
+        8,
+        13,
+        14,
+        17,
+        18,
+        19,
+        20,
+        26,
+        27,
+        29,
+        30,
+        31,
+        34,
+        35,
+        40,
+        41,
+        44,
+        45,
+        46,
+        47
+      ],
+      "continued": true,
+      "continued_cpu_seconds": 626.144682,
+      "continued_formula": {
+        "clauses": 5670627,
+        "literals": 17170217,
+        "variables": 512689
+      },
+      "continued_verdict": true,
+      "full_cpu_seconds": 400.844166,
+      "full_formula": {
+        "clauses": 5670627,
+        "literals": 17170217,
+        "variables": 512689
+      },
+      "full_verdict": null,
+      "prefix_query": 0,
+      "released": [
+        3
+      ],
+      "units": [
+        [
+          3
+        ]
+      ],
+      "verdict": null
+    }
+  ],
+  "awake_seconds": 1369.615,
+  "decision": {
+    "input": {
+      "bytes": 79116,
+      "path": "generated/freesite8_1822/inputs/fs1822-oracle-en1.json",
+      "sha256": "dea900bf6bdf902fc34e065b4683a5d2b86f62f1925ae8f434ba57d24dbbd9a3"
+    },
+    "output": {
+      "bytes": 78910,
+      "path": "generated/freesite8_1822/workers/fs1822-oracle-en1.json",
+      "sha256": "c5c18e34a40efe8cb12f7e41fa3f25357abfe7f4af7c3a47bc06a4f2d61329ac"
+    },
+    "status": "LEGAL_KEY",
+    "timing": {
+      "awake_seconds": 1126.607654,
+      "cap_cpu_seconds": 1496,
+      "cpu_seconds": 1118.700062,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "footprint_samples": 1826,
+      "free_bytes_before": 129843200000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+      "log": {
+        "bytes": 102,
+        "path": "generated/freesite8_1822/workers/fs1822-oracle-en1.1795679113941322000.log",
+        "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+      },
+      "peak_rss_bytes": 4851548160,
+      "peak_sampled_lifetime_footprint_bytes": 2453294776,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "witness": {
+      "bytes": 33373,
+      "path": "generated/freesite8_1822/workers/fs1822-oracle-en1.witness.json",
+      "sha256": "5b92438e6bbf21432393e9fd1e64644754b60f6f39b3a17c973f30b2cd3756bd"
+    }
+  },
+  "evaluator_guided": true,
+  "historical_caps": [
+    {
+      "accumulated_conflicts": 1,
+      "active": [
+        2,
+        4,
+        7,
+        8,
+        13,
+        14,
+        17,
+        18,
+        19,
+        20,
+        26,
+        27,
+        29,
+        30,
+        31,
+        34,
+        35,
+        40,
+        41,
+        44,
+        45,
+        46,
+        47
+      ],
+      "full_cpu_seconds": 400.105783,
+      "full_formula": {
+        "clauses": 5670627,
+        "literals": 17170217,
+        "variables": 512689
+      },
+      "full_verdict": null,
+      "prefix_query": 13,
+      "released": [
+        3
+      ],
+      "units": [
+        [
+          3
+        ]
+      ],
+      "verdict": null
+    }
+  ],
+  "oracle_units": [
+    [
+      3
+    ]
+  ],
+  "remaining_awake_seconds": 11230.385,
+  "scope_source": {
+    "bytes": 12542,
+    "path": "results/freesite7_1817_20261126/STAGE3.json",
+    "sha256": "b256a7a0b0a2b99f5beaab1d33a035172f731b542e337e5d75bd48c546433725"
+  },
+  "status": "LEGAL_KEY",
+  "utc": "2026-11-26T08:04:00.621+00:00",
+  "wrong_pins": [
+    {
+      "conflict_hits": 2,
+      "emissions": 24,
+      "id": 3,
+      "kind": "move",
+      "letter": 3,
+      "letter_unit": [
+        3,
+        30
+      ],
+      "letter_unit_hits": 2,
+      "letter_unit_rank": 4,
+      "letter_unit_score": 6,
+      "letter_unit_tried": null,
+      "released": 1,
+      "short_score": 6,
+      "total_conflicts": 2,
+      "unit_rank": 1
+    }
+  ]
+}
