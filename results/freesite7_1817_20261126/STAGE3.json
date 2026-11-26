@@ -1,0 +1,435 @@
+{
+  "awake_seconds": 4940.326,
+  "cases": {
+    "opened-en0": {
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79215,
+          "path": "generated/freesite7_1817/inputs/fs1817-s3-opened-en0.json",
+          "sha256": "d30e08f484a2fa7c13975692d451a9dcb553459b7f513df7c455455b799904c8"
+        },
+        "output": {
+          "bytes": 80824,
+          "path": "generated/freesite7_1817/workers/fs1817-s3-opened-en0.json",
+          "sha256": "679e7900f93ac0c0f3a346a0076ac28529d145d57ddc9e084af30e789cbb68c8"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 136.341789,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 134.712739,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 224,
+          "free_bytes_before": 131481600000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite7_1817/workers/fs1817-s3-opened-en0.1795674861711755000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 4102520832,
+          "peak_sampled_lifetime_footprint_bytes": 2403503416,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33374,
+          "path": "generated/freesite7_1817/workers/fs1817-s3-opened-en0.witness.json",
+          "sha256": "0d0a2867292026b66685df026747472b9ce24fb3660e892d75df8046c2c0bfcf"
+        }
+      },
+      "deletion_timeouts": 0,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1026,
+        "differences": 1,
+        "exact": false,
+        "replays": 9,
+        "residual_positions": [
+          [
+            5,
+            111
+          ]
+        ],
+        "total": 1027
+      },
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": true,
+      "releases": [
+        {
+          "full_verdict": true,
+          "released": [],
+          "units": [],
+          "verdict": null
+        }
+      ],
+      "wrong_pins": []
+    },
+    "opened-en1": {
+      "conflicts": [
+        {
+          "groups": [
+            3,
+            4,
+            7,
+            8,
+            13,
+            14,
+            17,
+            19,
+            20,
+            26
+          ],
+          "minimal": false
+        },
+        {
+          "groups": [
+            2,
+            3,
+            4,
+            7,
+            8,
+            13,
+            14,
+            17,
+            18,
+            19,
+            20,
+            27,
+            30
+          ],
+          "minimal": false
+        }
+      ],
+      "decision": {
+        "input": {
+          "bytes": 79071,
+          "path": "generated/freesite7_1817/inputs/fs1817-s3-opened-en1.json",
+          "sha256": "dcc273ded7f95ec6833f7ce92f3944f576b95052c1b8dd1c0a19ab9bd467c697"
+        },
+        "output": {
+          "bytes": 58722,
+          "path": "generated/freesite7_1817/workers/fs1817-s3-opened-en1.json",
+          "sha256": "c990a6530c01720d357648deb29f55ab19bf0f511678fee9ecc9222a5e085a5d"
+        },
+        "status": "CPU_CAP",
+        "timing": {
+          "awake_seconds": 1514.56474,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 1498.34783,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 2459,
+          "free_bytes_before": 131072000000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite7_1817/workers/fs1817-s3-opened-en1.1795675552118249000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 5221629952,
+          "peak_sampled_lifetime_footprint_bytes": 2624507000,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": -27,
+          "status": "CPU_CAP"
+        },
+        "witness": null
+      },
+      "deletion_timeouts": 27,
+      "grade": {
+        "correct": null,
+        "exact": false,
+        "replays": 0,
+        "total": 1027
+      },
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": false,
+      "releases": [
+        {
+          "released": [],
+          "units": [],
+          "verdict": false
+        },
+        {
+          "full_verdict": null,
+          "released": [
+            3
+          ],
+          "units": [
+            [
+              3
+            ]
+          ],
+          "verdict": null
+        },
+        {
+          "full_verdict": null,
+          "released": [
+            13
+          ],
+          "units": [
+            [
+              13
+            ]
+          ],
+          "verdict": null
+        },
+        {
+          "released": [
+            26
+          ],
+          "units": [
+            [
+              26
+            ]
+          ],
+          "verdict": false
+        },
+        {
+          "released": [
+            7
+          ],
+          "units": [
+            [
+              7
+            ]
+          ],
+          "verdict": false
+        }
+      ],
+      "wrong_pins": [
+        {
+          "conflict_hits": 2,
+          "emissions": 24,
+          "id": 3,
+          "kind": "move",
+          "letter": 3,
+          "letter_unit": [
+            3,
+            30
+          ],
+          "letter_unit_hits": 2,
+          "letter_unit_rank": 4,
+          "letter_unit_score": 6,
+          "letter_unit_tried": null,
+          "released": 1,
+          "short_score": 6,
+          "total_conflicts": 2,
+          "unit_rank": 1
+        }
+      ]
+    },
+    "opened-fi0": {
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79296,
+          "path": "generated/freesite7_1817/inputs/fs1817-s3-opened-fi0.json",
+          "sha256": "3c99ef329f3457bd2d7c661b6bf481d6e73951f60b31e58a6cb6bc865662c3d8"
+        },
+        "output": {
+          "bytes": 80095,
+          "path": "generated/freesite7_1817/workers/fs1817-s3-opened-fi0.json",
+          "sha256": "36b70a9fc9d07241bb8b1bfa1e96ea8e16e94bf0d301b00d65005ec11256b300"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 51.135984,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 50.284808,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 82,
+          "free_bytes_before": 131481600000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite7_1817/workers/fs1817-s3-opened-fi0.1795675251729343000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 2331754496,
+          "peak_sampled_lifetime_footprint_bytes": 1776125704,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33390,
+          "path": "generated/freesite7_1817/workers/fs1817-s3-opened-fi0.witness.json",
+          "sha256": "a1ab43ae55b96a175a571b98ae9f83fd1f7ae84454f629fa979a5cb45b066fca"
+        }
+      },
+      "deletion_timeouts": 0,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "differences": 0,
+        "exact": true,
+        "replays": 9,
+        "residual_positions": [],
+        "total": 1027
+      },
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": true,
+      "releases": [
+        {
+          "released": [],
+          "units": [],
+          "verdict": true
+        }
+      ],
+      "wrong_pins": []
+    },
+    "opened-fi1": {
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79309,
+          "path": "generated/freesite7_1817/inputs/fs1817-s3-opened-fi1.json",
+          "sha256": "9631d1b5be701e62cc8011c098489a2a753515a8f3448bfebd716f6f1f93baad"
+        },
+        "output": {
+          "bytes": 80052,
+          "path": "generated/freesite7_1817/workers/fs1817-s3-opened-fi1.json",
+          "sha256": "9094e201171b1413c9d8084a4eb7fa195a9f5cb5c0ea1a19b964a10fc2f0ea8e"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 54.687595,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 53.754399,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 90,
+          "free_bytes_before": 131072000000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite7_1817/workers/fs1817-s3-opened-fi1.1795677337467361000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 2369273856,
+          "peak_sampled_lifetime_footprint_bytes": 1778206544,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33417,
+          "path": "generated/freesite7_1817/workers/fs1817-s3-opened-fi1.witness.json",
+          "sha256": "f60fb1f7e4bcc2c247548116c6345227c0b9c0420e70dd5c8d1eed6552d2fc13"
+        }
+      },
+      "deletion_timeouts": 0,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "differences": 0,
+        "exact": true,
+        "replays": 9,
+        "residual_positions": [],
+        "total": 1027
+      },
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": true,
+      "releases": [
+        {
+          "released": [],
+          "units": [],
+          "verdict": true
+        }
+      ],
+      "wrong_pins": []
+    },
+    "opened-shuffle": {
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 78678,
+          "path": "generated/freesite7_1817/inputs/fs1817-s3-opened-shuffle.json",
+          "sha256": "9fe61683567665f55e1ebf5013e33f73d4cf9b36dde3a2d0a20c925b20eb76ef"
+        },
+        "output": {
+          "bytes": 2014,
+          "path": "generated/freesite7_1817/workers/fs1817-s3-opened-shuffle.json",
+          "sha256": "2a3dbb6494e468f9b986d9e871b7f7f52be35f9f79e2d9b163200537b5fb8344"
+        },
+        "status": "PROVED_KEYLESS",
+        "timing": {
+          "awake_seconds": 8.857004,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 8.524,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 16,
+          "free_bytes_before": 131072000000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite7_1817/workers/fs1817-s3-opened-shuffle.1795677392229616000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 155975680,
+          "peak_sampled_lifetime_footprint_bytes": 115147352,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": null
+      },
+      "deletion_timeouts": 0,
+      "proof": {
+        "positions": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "rule": "same glyph, different readers",
+        "shared_clocks": 0
+      },
+      "qualified": true,
+      "releases": []
+    }
+  },
+  "gate_credit": false,
+  "qualified": 3,
+  "reader_cpu_seconds": 1745.623776,
+  "remaining_awake_seconds": 9459.674,
+  "seal_commit": "92eb513c9e274110efdb25ecd41d9484fc9098ef",
+  "shuffle_keyless": true,
+  "status": "PASS",
+  "utc": "2026-11-26T07:16:56.348+00:00"
+}
