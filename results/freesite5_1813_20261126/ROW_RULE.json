@@ -1,0 +1,18 @@
+{
+  "status": "FROZEN_BEFORE_REPAIR",
+  "mode": "Corrected 1811 site menus, including the corrected singleton; no additional sites supplied",
+  "baseline": "1811 corrected-bank three-start move proposal; keep every legal entry available for open rows",
+  "frequent_emissions": 16,
+  "max_equal_moves": 8,
+  "candidate_prefix_cpu_seconds": 55,
+  "delete_cpu_seconds": 16,
+  "fixed_prefix_cpu_seconds": 55,
+  "candidate_full_cpu_seconds": 240,
+  "max_candidates": 10,
+  "reader_cpu_ceiling": 900,
+  "launch_cpu_seconds": 899,
+  "internal_cpu_seconds": 894,
+  "conflicts": "Encode exact supplied-prefix consistency by connecting equal-glyph reads, requiring distinct glyph roots, adding checked short paths, and guarding each proposed frequent move row separately. Recover the native assumption core and try deleting groups in descending identifier order. Keep a group when its deletion is SAT or times out. Claim prefix minimality only when every retained group has a SAT deletion on the same exact prefix formula.",
+  "releases": "Try smallest hitting sets of discovered conflicts with deterministic sorted Hitman; a timed-out or full-reader failed candidate adds no conflict. Skip supersets of already tested non-conflicting releases in selection only. Prefix candidates may return a physically certified full replay immediately. If a consistent prefix fails direct replay, reserve up to 55 seconds within the full-reader slice to preserve that prefix and fit its tails. Then run the exact full reader with just the nonreleased pins and with the prefix candidate, when available, as a phase hint. After the candidate queue, rerun the first capped full candidate with the remaining budget.",
+  "gate": "Seal each case before grading. Require at least 1007 of 1027 letters and a legal witness re-encrypting all nine messages exactly; any residual difference is certified by that replay. Both cases must pass. Prefix-only candidates earn no reads."
+}

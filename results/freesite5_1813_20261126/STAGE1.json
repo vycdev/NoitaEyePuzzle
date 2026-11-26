@@ -1,0 +1,2255 @@
+{
+  "awake_seconds": 1149.287,
+  "cases": {
+    "open-en1": {
+      "decision": {
+        "input": {
+          "bytes": 60340,
+          "path": "generated/freesite5_1813/inputs/fs1813-s1-open-en1.json",
+          "sha256": "b5703e794d136cfab893ff31017453183291389fd605ec3b89e7266ff9fe9f72"
+        },
+        "output": {
+          "bytes": 94426,
+          "path": "generated/freesite5_1813/workers/fs1813-s1-open-en1.json",
+          "sha256": "b599fe68bf0fbf86b98541fdb94ed037cd79d18aa320787ee63e51b7ea645918"
+        },
+        "result": {
+          "best_prefix": {
+            "contradictions": 0,
+            "origin": "exact-prefix"
+          },
+          "candidates": [
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19,
+                20,
+                24,
+                26
+              ],
+              "prefix_query": 0,
+              "released": [],
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19,
+                20,
+                24
+              ],
+              "prefix_query": 7,
+              "released": [
+                26
+              ],
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                20,
+                24,
+                26
+              ],
+              "prefix_query": 22,
+              "released": [
+                19
+              ],
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                18,
+                19,
+                20,
+                24,
+                26
+              ],
+              "prefix_query": 37,
+              "released": [
+                17
+              ],
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19,
+                20,
+                24,
+                26
+              ],
+              "fixed_prefix_cpu_seconds": 15.858964,
+              "fixed_prefix_formula": {
+                "clauses": 1659675,
+                "literals": 4968705,
+                "variables": 213145
+              },
+              "fixed_prefix_verdict": false,
+              "full_cpu_seconds": 63.122726,
+              "full_formula": {
+                "clauses": 4902202,
+                "literals": 14947113,
+                "variables": 533136
+              },
+              "full_verdict": true,
+              "prefix_query": 51,
+              "released": [
+                4
+              ],
+              "verdict": true
+            }
+          ],
+          "conflicts": [
+            {
+              "deletion_queries": {
+                "11": 4,
+                "17": 3,
+                "19": 2,
+                "26": 1,
+                "4": 6
+              },
+              "groups": [
+                4,
+                11,
+                17,
+                19,
+                26
+              ],
+              "initial": [
+                4,
+                7,
+                11,
+                17,
+                19,
+                26
+              ],
+              "prefix_minimal": false
+            },
+            {
+              "deletion_queries": {
+                "1": 21,
+                "11": 16,
+                "13": 14,
+                "17": 12,
+                "19": 10,
+                "3": 20,
+                "4": 19,
+                "7": 18
+              },
+              "groups": [
+                1,
+                3,
+                4,
+                7,
+                11,
+                13,
+                17,
+                19
+              ],
+              "initial": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19,
+                20,
+                24
+              ],
+              "prefix_minimal": false
+            },
+            {
+              "deletion_queries": {
+                "1": 36,
+                "11": 31,
+                "17": 27,
+                "18": 26,
+                "26": 23,
+                "3": 35,
+                "4": 34,
+                "7": 33,
+                "8": 32
+              },
+              "groups": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                17,
+                18,
+                26
+              ],
+              "initial": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                20,
+                24,
+                26
+              ],
+              "prefix_minimal": false
+            },
+            {
+              "deletion_queries": {
+                "1": 50,
+                "13": 44,
+                "14": 43,
+                "18": 42,
+                "19": 41,
+                "26": 38,
+                "3": 49,
+                "4": 48,
+                "7": 47
+              },
+              "groups": [
+                1,
+                3,
+                4,
+                7,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "initial": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                12,
+                13,
+                14,
+                18,
+                19,
+                20,
+                24,
+                26
+              ],
+              "prefix_minimal": false
+            }
+          ],
+          "cpu_seconds": 674.909416,
+          "exact_pair_paths": 1501,
+          "groups": [
+            {
+              "emissions": 18,
+              "id": 1,
+              "kind": "move",
+              "letter": 1
+            },
+            {
+              "emissions": 32,
+              "id": 3,
+              "kind": "move",
+              "letter": 3
+            },
+            {
+              "emissions": 93,
+              "id": 4,
+              "kind": "move",
+              "letter": 4
+            },
+            {
+              "emissions": 47,
+              "id": 7,
+              "kind": "move",
+              "letter": 7
+            },
+            {
+              "emissions": 41,
+              "id": 8,
+              "kind": "move",
+              "letter": 8
+            },
+            {
+              "emissions": 26,
+              "id": 11,
+              "kind": "move",
+              "letter": 11
+            },
+            {
+              "emissions": 17,
+              "id": 12,
+              "kind": "move",
+              "letter": 12
+            },
+            {
+              "emissions": 46,
+              "id": 13,
+              "kind": "move",
+              "letter": 13
+            },
+            {
+              "emissions": 48,
+              "id": 14,
+              "kind": "move",
+              "letter": 14
+            },
+            {
+              "emissions": 57,
+              "id": 17,
+              "kind": "move",
+              "letter": 17
+            },
+            {
+              "emissions": 38,
+              "id": 18,
+              "kind": "move",
+              "letter": 18
+            },
+            {
+              "emissions": 64,
+              "id": 19,
+              "kind": "move",
+              "letter": 19
+            },
+            {
+              "emissions": 16,
+              "id": 20,
+              "kind": "move",
+              "letter": 20
+            },
+            {
+              "emissions": 17,
+              "id": 24,
+              "kind": "move",
+              "letter": 24
+            },
+            {
+              "emissions": 160,
+              "id": 26,
+              "kind": "move",
+              "letter": 26
+            }
+          ],
+          "initially_open_rows": [
+            2,
+            5,
+            6,
+            9,
+            10,
+            15,
+            16,
+            21,
+            22,
+            23,
+            25
+          ],
+          "prefix_formula": {
+            "clauses": 6474358,
+            "literals": 18510178,
+            "variables": 1093503
+          },
+          "queries": [
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19,
+                20,
+                24,
+                26
+              ],
+              "core": [
+                4,
+                7,
+                11,
+                17,
+                19,
+                26
+              ],
+              "cpu_seconds": 13.033126,
+              "id": 0,
+              "phase": "hitting-set",
+              "verdict": false
+            },
+            {
+              "active": [
+                4,
+                7,
+                11,
+                17,
+                19
+              ],
+              "core": null,
+              "cpu_seconds": 17.178081,
+              "id": 1,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                4,
+                7,
+                11,
+                17,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.018197,
+              "id": 2,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                4,
+                7,
+                11,
+                19,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 21.716569,
+              "id": 3,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                4,
+                7,
+                17,
+                19,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 17.25934,
+              "id": 4,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                4,
+                11,
+                17,
+                19,
+                26
+              ],
+              "core": [
+                4,
+                11,
+                17,
+                19,
+                26
+              ],
+              "cpu_seconds": 0.976725,
+              "id": 5,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                11,
+                17,
+                19,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.009661,
+              "id": 6,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19,
+                20,
+                24
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19,
+                20,
+                24
+              ],
+              "cpu_seconds": 0.5129,
+              "id": 7,
+              "phase": "hitting-set",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19,
+                20
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19,
+                20
+              ],
+              "cpu_seconds": 0.090523,
+              "id": 8,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19
+              ],
+              "cpu_seconds": 0.052931,
+              "id": 9,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18
+              ],
+              "core": null,
+              "cpu_seconds": 16.01527,
+              "id": 10,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                19
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                19
+              ],
+              "cpu_seconds": 1.111636,
+              "id": 11,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                19
+              ],
+              "core": null,
+              "cpu_seconds": 16.529739,
+              "id": 12,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                17,
+                19
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                17,
+                19
+              ],
+              "cpu_seconds": 0.841456,
+              "id": 13,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                17,
+                19
+              ],
+              "core": null,
+              "cpu_seconds": 16.819444,
+              "id": 14,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                13,
+                17,
+                19
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                13,
+                17,
+                19
+              ],
+              "cpu_seconds": 8.570934,
+              "id": 15,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                13,
+                17,
+                19
+              ],
+              "core": null,
+              "cpu_seconds": 16.001339,
+              "id": 16,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                11,
+                13,
+                17,
+                19
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                11,
+                13,
+                17,
+                19
+              ],
+              "cpu_seconds": 11.757476,
+              "id": 17,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                11,
+                13,
+                17,
+                19
+              ],
+              "core": null,
+              "cpu_seconds": 17.774539,
+              "id": 18,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                7,
+                11,
+                13,
+                17,
+                19
+              ],
+              "core": null,
+              "cpu_seconds": 16.0004,
+              "id": 19,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                4,
+                7,
+                11,
+                13,
+                17,
+                19
+              ],
+              "core": null,
+              "cpu_seconds": 16.000223,
+              "id": 20,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                3,
+                4,
+                7,
+                11,
+                13,
+                17,
+                19
+              ],
+              "core": null,
+              "cpu_seconds": 16.004526,
+              "id": 21,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                20,
+                24,
+                26
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                20,
+                24,
+                26
+              ],
+              "cpu_seconds": 0.841776,
+              "id": 22,
+              "phase": "hitting-set",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                20,
+                24
+              ],
+              "core": null,
+              "cpu_seconds": 16.002762,
+              "id": 23,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                20,
+                26
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                20,
+                26
+              ],
+              "cpu_seconds": 0.096564,
+              "id": 24,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                26
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                26
+              ],
+              "cpu_seconds": 9.959711,
+              "id": 25,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.012507,
+              "id": 26,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                18,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.006018,
+              "id": 27,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                17,
+                18,
+                26
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                17,
+                18,
+                26
+              ],
+              "cpu_seconds": 8.065166,
+              "id": 28,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                17,
+                18,
+                26
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                17,
+                18,
+                26
+              ],
+              "cpu_seconds": 2.899044,
+              "id": 29,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                17,
+                18,
+                26
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                17,
+                18,
+                26
+              ],
+              "cpu_seconds": 0.53895,
+              "id": 30,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                17,
+                18,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 17.361373,
+              "id": 31,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                11,
+                17,
+                18,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.034711,
+              "id": 32,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                8,
+                11,
+                17,
+                18,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.049965,
+              "id": 33,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                7,
+                8,
+                11,
+                17,
+                18,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.00992,
+              "id": 34,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                4,
+                7,
+                8,
+                11,
+                17,
+                18,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.002744,
+              "id": 35,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                3,
+                4,
+                7,
+                8,
+                11,
+                17,
+                18,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.013085,
+              "id": 36,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                18,
+                19,
+                20,
+                24,
+                26
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                12,
+                13,
+                14,
+                18,
+                19,
+                20,
+                24,
+                26
+              ],
+              "cpu_seconds": 0.122241,
+              "id": 37,
+              "phase": "hitting-set",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                12,
+                13,
+                14,
+                18,
+                19,
+                20,
+                24
+              ],
+              "core": null,
+              "cpu_seconds": 16.009519,
+              "id": 38,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                12,
+                13,
+                14,
+                18,
+                19,
+                20,
+                26
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                12,
+                13,
+                14,
+                18,
+                19,
+                20,
+                26
+              ],
+              "cpu_seconds": 1.336521,
+              "id": 39,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                12,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                12,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "cpu_seconds": 0.385083,
+              "id": 40,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                12,
+                13,
+                14,
+                18,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.151676,
+              "id": 41,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                12,
+                13,
+                14,
+                19,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.014931,
+              "id": 42,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                12,
+                13,
+                18,
+                19,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.031536,
+              "id": 43,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                12,
+                14,
+                18,
+                19,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.018882,
+              "id": 44,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "cpu_seconds": 0.216563,
+              "id": 45,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                7,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "core": [
+                1,
+                3,
+                4,
+                7,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "cpu_seconds": 0.246597,
+              "id": 46,
+              "phase": "deletion",
+              "verdict": false
+            },
+            {
+              "active": [
+                1,
+                3,
+                4,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.013365,
+              "id": 47,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                7,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 17.094035,
+              "id": 48,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                4,
+                7,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.077992,
+              "id": 49,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                3,
+                4,
+                7,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 16.004715,
+              "id": 50,
+              "phase": "deletion",
+              "verdict": null
+            },
+            {
+              "active": [
+                1,
+                3,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14,
+                17,
+                18,
+                19,
+                20,
+                24,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 13.577378,
+              "id": 51,
+              "phase": "hitting-set",
+              "verdict": true
+            }
+          ],
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "status": "LEGAL_KEY"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 694.547109,
+          "cap_cpu_seconds": 899,
+          "cpu_seconds": 684.279218,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 1126,
+          "free_bytes_before": 131481600000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=899.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/freesite5_1813/workers/fs1813-s1-open-en1.1795668173756497000.log",
+            "sha256": "6126db89d79c09ceb7905e119a603af904f1c7d036781c01db7ff5cb569fc56c"
+          },
+          "peak_rss_bytes": 4038557696,
+          "peak_sampled_lifetime_footprint_bytes": 3247427256,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33368,
+          "path": "generated/freesite5_1813/workers/fs1813-s1-open-en1.witness.json",
+          "sha256": "b3562aec9ce84d6d7c3dc2b6472a03f6925936ce1635c25a7ca7598e974669f0"
+        }
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "differences": 0,
+        "exact": true,
+        "replays": 9,
+        "residual_positions": [],
+        "total": 1027
+      },
+      "qualified": true,
+      "splits": {
+        "conflict_splits": [
+          {
+            "correct": {
+              "move": [
+                11,
+                17,
+                19,
+                26
+              ],
+              "site": []
+            },
+            "initial": {
+              "correct": {
+                "move": [
+                  7,
+                  11,
+                  17,
+                  19,
+                  26
+                ],
+                "site": []
+              },
+              "wrong": {
+                "move": [
+                  4
+                ],
+                "site": []
+              }
+            },
+            "prefix_minimal": false,
+            "wrong": {
+              "move": [
+                4
+              ],
+              "site": []
+            }
+          },
+          {
+            "correct": {
+              "move": [
+                1,
+                3,
+                7,
+                11,
+                13,
+                17,
+                19
+              ],
+              "site": []
+            },
+            "initial": {
+              "correct": {
+                "move": [
+                  1,
+                  3,
+                  7,
+                  8,
+                  11,
+                  12,
+                  13,
+                  14,
+                  17,
+                  18,
+                  19,
+                  20,
+                  24
+                ],
+                "site": []
+              },
+              "wrong": {
+                "move": [
+                  4
+                ],
+                "site": []
+              }
+            },
+            "prefix_minimal": false,
+            "wrong": {
+              "move": [
+                4
+              ],
+              "site": []
+            }
+          },
+          {
+            "correct": {
+              "move": [
+                1,
+                3,
+                7,
+                8,
+                11,
+                17,
+                18,
+                26
+              ],
+              "site": []
+            },
+            "initial": {
+              "correct": {
+                "move": [
+                  1,
+                  3,
+                  7,
+                  8,
+                  11,
+                  12,
+                  13,
+                  14,
+                  17,
+                  18,
+                  20,
+                  24,
+                  26
+                ],
+                "site": []
+              },
+              "wrong": {
+                "move": [
+                  4
+                ],
+                "site": []
+              }
+            },
+            "prefix_minimal": false,
+            "wrong": {
+              "move": [
+                4
+              ],
+              "site": []
+            }
+          },
+          {
+            "correct": {
+              "move": [
+                1,
+                3,
+                7,
+                13,
+                14,
+                18,
+                19,
+                26
+              ],
+              "site": []
+            },
+            "initial": {
+              "correct": {
+                "move": [
+                  1,
+                  3,
+                  7,
+                  8,
+                  12,
+                  13,
+                  14,
+                  18,
+                  19,
+                  20,
+                  24,
+                  26
+                ],
+                "site": []
+              },
+              "wrong": {
+                "move": [
+                  4
+                ],
+                "site": []
+              }
+            },
+            "prefix_minimal": false,
+            "wrong": {
+              "move": [
+                4
+              ],
+              "site": []
+            }
+          }
+        ],
+        "initially_open_rows": {
+          "correct": [
+            2,
+            5,
+            6,
+            16,
+            21,
+            22
+          ],
+          "wrong": [
+            9,
+            10,
+            15,
+            23,
+            25
+          ]
+        },
+        "release_splits": [
+          {
+            "correct": {
+              "move": [],
+              "site": []
+            },
+            "wrong": {
+              "move": [],
+              "site": []
+            }
+          },
+          {
+            "correct": {
+              "move": [
+                26
+              ],
+              "site": []
+            },
+            "wrong": {
+              "move": [],
+              "site": []
+            }
+          },
+          {
+            "correct": {
+              "move": [
+                19
+              ],
+              "site": []
+            },
+            "wrong": {
+              "move": [],
+              "site": []
+            }
+          },
+          {
+            "correct": {
+              "move": [
+                17
+              ],
+              "site": []
+            },
+            "wrong": {
+              "move": [],
+              "site": []
+            }
+          },
+          {
+            "correct": {
+              "move": [],
+              "site": []
+            },
+            "wrong": {
+              "move": [
+                4
+              ],
+              "site": []
+            }
+          }
+        ],
+        "wrong_pins": {
+          "move": [
+            4
+          ],
+          "site": []
+        },
+        "wrong_proposed_rows": [
+          4,
+          9,
+          10,
+          15,
+          23,
+          25
+        ],
+        "wrong_proposed_sites": [
+          9,
+          23,
+          25
+        ]
+      }
+    },
+    "open-fi1": {
+      "decision": {
+        "input": {
+          "bytes": 62608,
+          "path": "generated/freesite5_1813/inputs/fs1813-s1-open-fi1.json",
+          "sha256": "ea7a2463a6426d60cd235b48db5ed410299dba163a45570bf480958d96000a84"
+        },
+        "output": {
+          "bytes": 74814,
+          "path": "generated/freesite5_1813/workers/fs1813-s1-open-fi1.json",
+          "sha256": "b1c31024add1441b53c1c1a6a40e23bf76f679ebba3306c7685cf3153543128f"
+        },
+        "result": {
+          "best_prefix": {
+            "contradictions": 0,
+            "origin": "exact-prefix"
+          },
+          "candidates": [
+            {
+              "active": [
+                4,
+                7,
+                8,
+                10,
+                11,
+                12,
+                13,
+                14,
+                18,
+                19,
+                20,
+                26
+              ],
+              "fixed_prefix_cpu_seconds": 49.698266,
+              "fixed_prefix_formula": {
+                "clauses": 2579902,
+                "literals": 7735138,
+                "variables": 302357
+              },
+              "fixed_prefix_verdict": true,
+              "prefix_query": 0,
+              "released": [],
+              "verdict": true
+            }
+          ],
+          "conflicts": [],
+          "cpu_seconds": 125.223771,
+          "exact_pair_paths": 1637,
+          "groups": [
+            {
+              "emissions": 56,
+              "id": 4,
+              "kind": "move",
+              "letter": 4
+            },
+            {
+              "emissions": 17,
+              "id": 7,
+              "kind": "move",
+              "letter": 7
+            },
+            {
+              "emissions": 75,
+              "id": 8,
+              "kind": "move",
+              "letter": 8
+            },
+            {
+              "emissions": 38,
+              "id": 10,
+              "kind": "move",
+              "letter": 10
+            },
+            {
+              "emissions": 55,
+              "id": 11,
+              "kind": "move",
+              "letter": 11
+            },
+            {
+              "emissions": 31,
+              "id": 12,
+              "kind": "move",
+              "letter": 12
+            },
+            {
+              "emissions": 50,
+              "id": 13,
+              "kind": "move",
+              "letter": 13
+            },
+            {
+              "emissions": 28,
+              "id": 14,
+              "kind": "move",
+              "letter": 14
+            },
+            {
+              "emissions": 58,
+              "id": 18,
+              "kind": "move",
+              "letter": 18
+            },
+            {
+              "emissions": 76,
+              "id": 19,
+              "kind": "move",
+              "letter": 19
+            },
+            {
+              "emissions": 56,
+              "id": 20,
+              "kind": "move",
+              "letter": 20
+            },
+            {
+              "emissions": 101,
+              "id": 26,
+              "kind": "move",
+              "letter": 26
+            }
+          ],
+          "initially_open_rows": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            9,
+            15,
+            16,
+            17,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "prefix_formula": {
+            "clauses": 6023214,
+            "literals": 17181623,
+            "variables": 1014641
+          },
+          "queries": [
+            {
+              "active": [
+                4,
+                7,
+                8,
+                10,
+                11,
+                12,
+                13,
+                14,
+                18,
+                19,
+                20,
+                26
+              ],
+              "core": null,
+              "cpu_seconds": 52.408195,
+              "id": 0,
+              "phase": "hitting-set",
+              "verdict": true
+            }
+          ],
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "status": "LEGAL_KEY"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 135.505436,
+          "cap_cpu_seconds": 899,
+          "cpu_seconds": 134.117644,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 221,
+          "free_bytes_before": 131481600000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=899.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/freesite5_1813/workers/fs1813-s1-open-fi1.1795668868584777000.log",
+            "sha256": "6126db89d79c09ceb7905e119a603af904f1c7d036781c01db7ff5cb569fc56c"
+          },
+          "peak_rss_bytes": 3469000704,
+          "peak_sampled_lifetime_footprint_bytes": 2360134656,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33411,
+          "path": "generated/freesite5_1813/workers/fs1813-s1-open-fi1.witness.json",
+          "sha256": "fa923983490afd0cb92bac6ffd9b57d2a90cd45515595b3de6e0c648e9b98416"
+        }
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1022,
+        "differences": 5,
+        "exact": false,
+        "replays": 9,
+        "residual_positions": [
+          [
+            0,
+            89
+          ],
+          [
+            0,
+            90
+          ],
+          [
+            5,
+            105
+          ],
+          [
+            5,
+            106
+          ],
+          [
+            5,
+            118
+          ]
+        ],
+        "total": 1027
+      },
+      "qualified": true,
+      "splits": {
+        "conflict_splits": [],
+        "initially_open_rows": {
+          "correct": [
+            3,
+            15,
+            17,
+            21,
+            24
+          ],
+          "wrong": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            16,
+            22,
+            23,
+            25
+          ]
+        },
+        "release_splits": [
+          {
+            "correct": {
+              "move": [],
+              "site": []
+            },
+            "wrong": {
+              "move": [],
+              "site": []
+            }
+          }
+        ],
+        "wrong_pins": {
+          "move": [],
+          "site": []
+        },
+        "wrong_proposed_rows": [
+          1,
+          2,
+          5,
+          6,
+          9,
+          16,
+          22,
+          23,
+          25
+        ],
+        "wrong_proposed_sites": [
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ]
+      }
+    }
+  },
+  "frozen": [
+    {
+      "bytes": 1948,
+      "path": "results/freesite5_1813_20261126/ROW_RULE.json",
+      "sha256": "f17cd9bed230022fa0221ac6f611fbbb78f2691f4dbc0d6eee0dd3a9ce237c4f"
+    },
+    {
+      "bytes": 12385,
+      "path": "scripts/fs1813_conflicts.py",
+      "sha256": "cfa63765df34ea12c38006a66be8577d2ea8ce6ba75afb2cdefea33c31cf7dc5"
+    },
+    {
+      "bytes": 5900,
+      "path": "scripts/fs1813_run.py",
+      "sha256": "ad52f8839973a895ce84e75c800a60242f835e1fb2f5e358917f2bc9d1e9374d"
+    },
+    {
+      "bytes": 5583,
+      "path": "scripts/fs1813_stages.py",
+      "sha256": "45595bc4cc5a6978946a630ebb734f102670c99def39795fb69a30646439ee19"
+    },
+    {
+      "bytes": 831,
+      "path": "scripts/fs1813_worker.py",
+      "sha256": "495e143c0bc0f974cfd8f0d28017f8b33204aab649e370ba6f8b266da6eebc3d"
+    }
+  ],
+  "reader_cpu_seconds": 818.396862,
+  "remaining_awake_seconds": 13250.713,
+  "status": "PASS",
+  "utc": "2026-11-26T04:56:44.291+00:00"
+}
