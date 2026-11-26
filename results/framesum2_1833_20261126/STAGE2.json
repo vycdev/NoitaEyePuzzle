@@ -1,0 +1,219 @@
+{
+  "utc": "2026-11-26T11:31:53.272+00:00",
+  "awake_seconds": 417.27,
+  "cpu_seconds": 0.741,
+  "status": "NOTHING",
+  "freeze_commit": "0332693fa6bd8733c099724ffe73afae40cf73d6",
+  "eye_menu_runs": 1,
+  "csv_reads_this_stage": 1,
+  "source_sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+  "permutation_assignments_per_predictor": 362880,
+  "menu": {
+    "M": 412,
+    "raw_formulas": 552,
+    "aliases_merged": 140,
+    "plain": {
+      "first": {
+        "endpoint_comparisons": 276,
+        "by_modulus": {
+          "83": 224,
+          "125": 52
+        },
+        "expected_false_bound": 9.981264979646899e-06
+      },
+      "last": {
+        "endpoint_comparisons": 275,
+        "by_modulus": {
+          "83": 223,
+          "125": 52
+        },
+        "expected_false_bound": 9.945100976097455e-06
+      },
+      "both": {
+        "endpoint_comparisons": 551,
+        "by_modulus": {
+          "83": 447,
+          "125": 104
+        },
+        "expected_false_bound": 1.992636595574435e-05
+      }
+    },
+    "shared": {
+      "first": {
+        "endpoint_comparisons": 276,
+        "by_modulus": {
+          "83": 224,
+          "125": 52
+        },
+        "expected_false_bound": 7.755787838142573e-06
+      },
+      "last": {
+        "endpoint_comparisons": 276,
+        "by_modulus": {
+          "83": 224,
+          "125": 52
+        },
+        "expected_false_bound": 7.755787838142573e-06
+      },
+      "both": {
+        "endpoint_comparisons": 552,
+        "by_modulus": {
+          "83": 448,
+          "125": 104
+        },
+        "expected_false_bound": 1.5511575676285146e-05
+      }
+    }
+  },
+  "best": {
+    "first": {
+      "plain": {
+        "formula": "P139/first",
+        "target": "first",
+        "trim": 1,
+        "op": "sum",
+        "input": "packed",
+        "map": "01234",
+        "order": "012",
+        "modulus": 83,
+        "output": "raw",
+        "arg": 0,
+        "tier": "plain",
+        "k": 2,
+        "matches": {
+          "literal": [
+            "E2",
+            "E4"
+          ]
+        },
+        "chance_bound": 0.005289450484866294,
+        "rank_start": 1,
+        "rank_end": 5040,
+        "permutation_tail": 0.013888888888888888
+      },
+      "shared": {
+        "formula": "P181/first",
+        "target": "first",
+        "trim": 1,
+        "op": "luhn5",
+        "input": "digit",
+        "map": "01234",
+        "order": "0",
+        "modulus": 83,
+        "output": "raw",
+        "arg": 0,
+        "tier": "shared",
+        "k": 3,
+        "matches": {
+          "17": [
+            "W1",
+            "W3",
+            "E5"
+          ]
+        },
+        "chance_bound": 0.012646793134598013,
+        "rank_start": 1,
+        "rank_end": 2160,
+        "permutation_tail": 0.005952380952380952
+      }
+    },
+    "last": {
+      "plain": {
+        "formula": "P171/last",
+        "target": "last",
+        "trim": 0,
+        "op": "difference",
+        "input": "packed",
+        "map": "01234",
+        "order": "012",
+        "modulus": 83,
+        "output": "raw",
+        "arg": 0,
+        "tier": "plain",
+        "k": 1,
+        "matches": {
+          "literal": [
+            "E5"
+          ]
+        },
+        "chance_bound": 0.10843373493975904,
+        "rank_start": 1,
+        "rank_end": 40320,
+        "permutation_tail": 0.1111111111111111
+      },
+      "shared": {
+        "formula": "P260/last",
+        "target": "last",
+        "trim": 0,
+        "op": "count",
+        "input": "raw",
+        "map": "01234",
+        "order": "012",
+        "modulus": 83,
+        "output": "raw",
+        "arg": 68,
+        "tier": "shared",
+        "k": 3,
+        "matches": {
+          "15": [
+            "W1",
+            "W2",
+            "E4"
+          ]
+        },
+        "chance_bound": 0.012646793134598013,
+        "rank_start": 1,
+        "rank_end": 5040,
+        "permutation_tail": 0.013888888888888888
+      }
+    }
+  },
+  "hit_count": 0,
+  "hits": [],
+  "score_histograms": {
+    "first": {
+      "plain": {
+        "0": 264,
+        "1": 11,
+        "2": 1
+      },
+      "shared": {
+        "1": 152,
+        "2": 121,
+        "3": 3
+      }
+    },
+    "last": {
+      "plain": {
+        "0": 272,
+        "1": 3
+      },
+      "shared": {
+        "1": 188,
+        "2": 86,
+        "3": 2
+      }
+    }
+  },
+  "qualifying_formula_tables": [
+    {
+      "path": "results/framesum2_1833_20261126/first_shared_at_least_3.csv",
+      "bytes": 546,
+      "sha256": "e31105bcb077336084b6569ec05b3af85486a9d37d75dffdc31176c37e6f6743",
+      "formula_rows": 3
+    },
+    {
+      "path": "results/framesum2_1833_20261126/last_shared_at_least_3.csv",
+      "bytes": 401,
+      "sha256": "1a57ca06715c2ab843eaf2a0c4c55c5f46a4aa89d71f135720ab393559f08442",
+      "formula_rows": 2
+    }
+  ],
+  "csv_serialization": {
+    "published": "LF to match Git storage",
+    "original_crlf_sha256": {
+      "first_shared_at_least_3.csv": "425a3c2451bd3a89e4a6d143941c99c829185b853711bbe333d1131fc13ddb9f",
+      "last_shared_at_least_3.csv": "cc09ef2d6cb1722d20da5f7afc11d43ae3dcfc6bbeac1226dee205c2a35da33a"
+    }
+  }
+}

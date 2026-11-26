@@ -1,0 +1,255 @@
+{
+  "utc": "2026-11-26T11:31:44.359+00:00",
+  "awake_seconds": 408.358,
+  "cpu_seconds": 67.503,
+  "status": "PASS",
+  "freeze_commit": "0332693fa6bd8733c099724ffe73afae40cf73d6",
+  "positive": [
+    {
+      "formula": "P017/first",
+      "definition": {
+        "target": "first",
+        "trim": 0,
+        "op": "weighted0",
+        "input": "packed",
+        "map": "01234",
+        "order": "012",
+        "modulus": 83,
+        "output": "raw",
+        "arg": 0
+      },
+      "scores": {
+        "plain": 9,
+        "shared": 9
+      },
+      "planted_labels": [
+        43,
+        33,
+        42,
+        20,
+        19,
+        0,
+        39,
+        15,
+        44
+      ],
+      "hits": {
+        "plain": [
+          "P017/first"
+        ],
+        "shared": [
+          "P017/first"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "formula": "P301/last",
+      "definition": {
+        "target": "last",
+        "trim": 1,
+        "op": "weighted1",
+        "input": "packed",
+        "map": "01234",
+        "order": "012",
+        "modulus": 83,
+        "output": "raw",
+        "arg": 0
+      },
+      "scores": {
+        "plain": 9,
+        "shared": 9
+      },
+      "planted_labels": [
+        67,
+        54,
+        76,
+        10,
+        52,
+        63,
+        58,
+        44,
+        1
+      ],
+      "hits": {
+        "plain": [
+          "P301/last"
+        ],
+        "shared": [
+          "P301/last"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "formula": "P001/first",
+      "definition": {
+        "target": "first",
+        "trim": 0,
+        "op": "sum",
+        "input": "packed",
+        "map": "01234",
+        "order": "012",
+        "modulus": 83,
+        "output": "raw",
+        "arg": 0
+      },
+      "scores": {
+        "plain": 9,
+        "shared": 9
+      },
+      "planted_labels": [
+        21,
+        36,
+        3,
+        48,
+        43,
+        16,
+        50,
+        25,
+        19
+      ],
+      "hits": {
+        "plain": [
+          "P001/first"
+        ],
+        "shared": [
+          "P001/first"
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "fresh": {
+    "cases": 200,
+    "sets_with_hits": 0,
+    "allocation": {
+      "L1249/en": 50,
+      "L1249/fi": 50,
+      "W4/en": 50,
+      "W4/fi": 50
+    },
+    "hits": [],
+    "per_target_max_histograms": {
+      "first": {
+        "plain": {
+          "2": 71,
+          "1": 127,
+          "3": 2
+        },
+        "shared": {
+          "2": 82,
+          "3": 117,
+          "4": 1
+        }
+      },
+      "last": {
+        "plain": {
+          "2": 76,
+          "1": 123,
+          "3": 1
+        },
+        "shared": {
+          "2": 97,
+          "3": 100,
+          "4": 3
+        }
+      }
+    },
+    "body_doubles": {
+      "L1249/en": 27,
+      "L1249/fi": 0,
+      "W4/en": 25,
+      "W4/fi": 11
+    },
+    "legacy_hit_cases_repaired": [],
+    "ciphertext_and_frames_sha256": "ef238beecb75d9a74476ad783b9e8c7f3a99283d7e497e1e20a74a7c338bf559",
+    "known_key_replay_characters": 205400
+  },
+  "max_fresh_joint_hits": 1,
+  "legacy": {
+    "cases": 200,
+    "sets_with_hits": 0,
+    "allocation": {
+      "L1249/en": 50,
+      "L1249/fi": 50,
+      "W4/en": 50,
+      "W4/fi": 50
+    },
+    "hits": [],
+    "per_target_max_histograms": {
+      "first": {
+        "plain": {
+          "2": 57,
+          "1": 137,
+          "3": 6
+        },
+        "shared": {
+          "2": 79,
+          "3": 120,
+          "4": 1
+        }
+      },
+      "last": {
+        "plain": {
+          "2": 63,
+          "1": 137
+        },
+        "shared": {
+          "3": 114,
+          "2": 81,
+          "4": 5
+        }
+      }
+    },
+    "body_doubles": {
+      "L1249/en": 38,
+      "L1249/fi": 15,
+      "W4/en": 44,
+      "W4/fi": 35
+    },
+    "legacy_hit_cases_repaired": [
+      {
+        "case": 153,
+        "hits": {
+          "plain": [],
+          "shared": []
+        },
+        "maxima": {
+          "first": {
+            "plain": 1,
+            "shared": 3
+          },
+          "last": {
+            "plain": 1,
+            "shared": 2
+          }
+        }
+      },
+      {
+        "case": 173,
+        "hits": {
+          "plain": [],
+          "shared": []
+        },
+        "maxima": {
+          "first": {
+            "plain": 1,
+            "shared": 2
+          },
+          "last": {
+            "plain": 1,
+            "shared": 3
+          }
+        }
+      }
+    ],
+    "ciphertext_and_frames_sha256": "39aec6b680d05f292f6c76914744d9a5a02790ab757f6e8d6d556fd1e9f69aa3",
+    "known_key_replay_characters": 205400
+  },
+  "legacy_all_packets_hash_agrees": true,
+  "implementation_checks": {
+    "scalar_formula_replays": 552,
+    "full_permutation_replays": 6
+  }
+}
