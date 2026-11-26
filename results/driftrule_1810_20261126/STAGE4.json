@@ -1,0 +1,207 @@
+{
+  "awake_seconds": 3494.74,
+  "cpu_seconds": 80.381557,
+  "frozen_origin": "14aaa846f5f51b174c357f858b231b4fc84bc6db",
+  "key_fit": false,
+  "raw_eye_reads": 3,
+  "readable_text": false,
+  "rows": {
+    "advance/B": {
+      "core": {
+        "certified_global_lower_bound": 30,
+        "cpu_seconds": 75.031811,
+        "global_minimum_proven": false,
+        "kind": "joint phase and bank SAT proof",
+        "positions": [
+          [
+            "E1",
+            5
+          ],
+          [
+            "E1",
+            22
+          ],
+          [
+            "E1",
+            46
+          ],
+          [
+            "E1",
+            95
+          ],
+          [
+            "E1",
+            96
+          ],
+          [
+            "W1",
+            54
+          ],
+          [
+            "W1",
+            59
+          ],
+          [
+            "W1",
+            68
+          ],
+          [
+            "W1",
+            74
+          ],
+          [
+            "W1",
+            78
+          ],
+          [
+            "E2",
+            33
+          ],
+          [
+            "E2",
+            47
+          ],
+          [
+            "E2",
+            50
+          ],
+          [
+            "E2",
+            55
+          ],
+          [
+            "E2",
+            102
+          ],
+          [
+            "W2",
+            36
+          ],
+          [
+            "W2",
+            61
+          ],
+          [
+            "W2",
+            67
+          ],
+          [
+            "W2",
+            76
+          ],
+          [
+            "E3",
+            27
+          ],
+          [
+            "E3",
+            29
+          ],
+          [
+            "E3",
+            58
+          ],
+          [
+            "E3",
+            77
+          ],
+          [
+            "E3",
+            89
+          ],
+          [
+            "E3",
+            94
+          ],
+          [
+            "E3",
+            112
+          ],
+          [
+            "E3",
+            121
+          ],
+          [
+            "W3",
+            9
+          ],
+          [
+            "W3",
+            71
+          ],
+          [
+            "W3",
+            83
+          ],
+          [
+            "W3",
+            89
+          ],
+          [
+            "E4",
+            43
+          ],
+          [
+            "E4",
+            101
+          ],
+          [
+            "W4",
+            48
+          ],
+          [
+            "E5",
+            106
+          ]
+        ]
+      },
+      "decision_cpu_seconds": 0.152552,
+      "model": "exact widened pure-advance bank",
+      "verdict": "INFEASIBLE"
+    },
+    "hop2/A": {
+      "core": {
+        "cpu_seconds": 0.052491,
+        "global_minimum_proven": true,
+        "kind": "two endpoint drift contradiction",
+        "positions": [
+          [
+            "E1",
+            42
+          ],
+          [
+            "E1",
+            45
+          ]
+        ]
+      },
+      "decision_cpu_seconds": 0.006716,
+      "model": "drift-pair necessary conditions",
+      "verdict": "INFEASIBLE"
+    },
+    "hop2/B": {
+      "core": {
+        "cpu_seconds": 0.052216,
+        "global_minimum_proven": true,
+        "kind": "two endpoint drift contradiction",
+        "positions": [
+          [
+            "E1",
+            42
+          ],
+          [
+            "E1",
+            45
+          ]
+        ]
+      },
+      "decision_cpu_seconds": 0.019976,
+      "model": "drift-pair necessary conditions",
+      "verdict": "INFEASIBLE"
+    }
+  },
+  "sealed_power_origin": "14aaa846f5f51b174c357f858b231b4fc84bc6db",
+  "status": "COMPLETE",
+  "utc": "2026-11-26T04:50:02.757+00:00",
+  "witness_export": false
+}
