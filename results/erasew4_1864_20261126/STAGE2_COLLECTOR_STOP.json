@@ -1,0 +1,133 @@
+{
+  "awake_seconds": 6054.256,
+  "cases": {
+    "ew1864_pilot-en": {
+      "accepted": false,
+      "alternative": "NOT_RUN",
+      "changes": null,
+      "erasures": null,
+      "exact_cpu": 1756.5304560000002,
+      "exact_cpu_is_charge": true,
+      "interrupted_exact_cpu_upper": 471.570472,
+      "log": {
+        "bytes": 102,
+        "path": "generated/erasew4_1864/logs/ew1864_pilot-en.1795720564123820000.log",
+        "sha256": "0b086a4ffae2249d69afb8d5b56242142a430b4e574dc0fa4da40b2bb6b8d030"
+      },
+      "lower_bound": 0,
+      "minimum_proved": false,
+      "output": {
+        "bytes": 1032,
+        "path": "generated/erasew4_1864/solve/ew1864_pilot-en.read.json",
+        "sha256": "cb9c5633da1b50c9ff233f78ec299819407ca36e0d8f33fc8ae8cd3c41c2290e"
+      },
+      "prep_cpu_is_upper_bound": true,
+      "proposal_cpu": 1231.543857,
+      "reader_events": [
+        {
+          "cpu_seconds": 4.374538,
+          "phase": "fixed-row replay",
+          "tables": 18
+        },
+        {
+          "bound": 0,
+          "cpu_seconds": 0.103823,
+          "phase": "guarded finite-row repair",
+          "tables": 0
+        },
+        {
+          "blocks_first": false,
+          "bound": 0,
+          "cpu_seconds": 337.864425,
+          "root_consistent": true,
+          "verdict": null
+        },
+        {
+          "blocks_first": false,
+          "bound": 1,
+          "cpu_seconds": 322.469472,
+          "root_consistent": true,
+          "verdict": null
+        },
+        {
+          "blocks_first": false,
+          "bound": 2,
+          "cpu_seconds": 319.055125,
+          "root_consistent": true,
+          "verdict": null
+        },
+        {
+          "blocks_first": false,
+          "bound": 3,
+          "root_consistent": true
+        }
+      ],
+      "recorded_retry_cpu_before_last_scope": 983.906015,
+      "root_cpu": 11.925687,
+      "starts": 19,
+      "status": "READ_CAP"
+    },
+    "ew1864_pilot-fi": {
+      "accepted": false,
+      "alternative": "NOT_RUN",
+      "changes": [
+        [
+          4,
+          83,
+          6,
+          5
+        ],
+        [
+          6,
+          31,
+          27,
+          26
+        ]
+      ],
+      "erasures": 2,
+      "exact_cpu": 1781.06867,
+      "exact_cpu_is_charge": true,
+      "interrupted_exact_cpu_upper": 470.275131,
+      "log": {
+        "bytes": 102,
+        "path": "generated/erasew4_1864/logs/ew1864_pilot-fi.1795720565435115000.log",
+        "sha256": "aceb455a4bbccc7feee887ec0f5d1b01e6300e07ae083f6157b1816af20990f4"
+      },
+      "lower_bound": 1,
+      "minimum_proved": false,
+      "output": {
+        "bytes": 53120,
+        "path": "generated/erasew4_1864/solve/ew1864_pilot-fi.read.json",
+        "sha256": "862f1c9ce04da25661bd0c795429a70ff11ecb8e2044452b5d2e52434c25b233"
+      },
+      "prep_cpu_is_upper_bound": true,
+      "proposal_cpu": 1207.020124,
+      "reader_events": [
+        {
+          "cpu_seconds": 0.347935,
+          "phase": "fixed-row replay",
+          "tables": 13
+        },
+        {
+          "blocks_first": false,
+          "bound": 1,
+          "root_consistent": true
+        }
+      ],
+      "recorded_retry_cpu_before_last_scope": 0.382667,
+      "root_cpu": 11.911206,
+      "starts": 19,
+      "status": "MINIMUM_UNRESOLVED"
+    }
+  },
+  "cause": "After the resumed reader reached its allowance, the frozen collector's final wait4 charge exceeded the remaining conservative budget and tripped its assertion before logging either exact timing. Charge both plant allowances in full, preserve partial snapshots, and award neither acceptance nor another plant launch.",
+  "controller": {
+    "bytes": 8103,
+    "path": "scripts/ew1864_complete.py",
+    "sha256": "4241eda48ecca8a02eadc36d4582fc30520ad706c6053d83c196f9116ebcdd50"
+  },
+  "decision": "Complete the unlaunched wrong-book exact control and then seal all raw decisions. The original case and acceptance rules stay in effect.",
+  "remaining_awake_seconds": 8345.744,
+  "status": "PLANT_BUDGETS_CLOSED",
+  "utc": "2026-11-26T19:39:12.282+00:00"
+}
