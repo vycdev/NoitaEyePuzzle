@@ -440,7 +440,11 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 98. **ROWLAYOUT1824 — copy boundaries and opening forks show no excess at physical row seams.** The committed rows rebuild all 1,027 body glyphs exactly. Every trigram spans both rows of its pair, leaving 34 internal row-pair seams. Of 72 untrimmed S3 window starts and ends, **1** lands on a seam and **5** lie within one glyph (exact p = **0.948394** and **0.922502**); the corresponding fork counts are **0/5** and **1/5** (p = **1** and **0.576923**). The controls used 10,000 length- and opening-tree-preserving placements per null, and both practice decks returned all 16 planted copy boundaries. The alternate-order test stayed closed. [Step 1824 report](ROWLAYOUT_20261126.md) · [Counts and controls](../results/rowlayout_1824_20261126/STAGE1.json).
 
+99. **FIRSTORDER1826 — first-appearance order does not resolve the Eye reset question.** After excluding glyphs introduced through each last shared-opening fork, the frozen whole-order pilot and its fresh first-20 variant each passed **0/4** English/Finnish L1249/W4 cells. With ten decks per arm per cell, at most **2/10** and **1/10** common resets cleared the respective cutoffs, against the required **8/10**, while **9–10/10** independent resets fell below cutoff. The Eye measurement stayed closed. [Step 1826 report](FIRSTORDER_20261126.md) · [Practice controls](../results/firstorder_1826_20261126/PILOT.json)
+
 ## Constraints for the solver lanes
+
+- **FIRSTORDER1826, lanes 1–2.** Keep glyph naming free of first-appearance order constraints. The practice gate left the common-reset question open. [Report](FIRSTORDER_20261126.md)
 
 - **ROWLAYOUT1824, lanes 1–2.** Use the standard committed trigram order and header-stripped body coordinates for frozen runs. [Report](ROWLAYOUT_20261126.md)
 

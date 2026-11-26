@@ -1,0 +1,120 @@
+{
+  "awake_seconds": 1009.606134,
+  "corpus": "Two pinned public books per language, alternated by ordinal. Use the first, second and last third for primary, variant and handoff respectively, then the middle-half prose sampler of step 1774 within each third. Match text across laws.",
+  "count_per_arm_cell": 10,
+  "cpu_seconds": 0.000476,
+  "cutoff_basis": "Fixed positive effect cutoffs, chosen before simulation. Whole uses 0.03, about two standard deviations for the average of 36 independent-label Kendall comparisons on roughly 60 glyphs. Early20 uses 0.02 to account for added ties. Power uses observed counts and assumes no normal approximation.",
+  "cutoffs": {
+    "early20": "1/50",
+    "whole": "3/100"
+  },
+  "earlier_eye_information": "Only published lengths, opening tree, 18 synthetic copy-window coordinates, 83-glyph alphabet size and standard orientation. No glyphs read before freeze.",
+  "eye_allowlist": [
+    "data/derived/messages.json"
+  ],
+  "eye_gate": "Finite randomization p <= 0.01 and score in at least one of the four closed COMMON ranges, including their endpoints. Report every cell range.",
+  "eye_input_bound_to_commit": "4d01b9b690c794fc3cc60a34e44eeeca81b25814",
+  "eye_null": "One canonical header-stripped Eye read on a pilot pass. In each message fix the labels seen through its last shared fork, including the unequal branch glyph. Independently apply a uniform bijection over its remaining labels, including absent ones, for each draw. The exact visible opening tree and all within-message equality patterns survive. Rank vector relabeling is equivalent. Report order statistics at zero-based indexes 249 and 9749 and upper-tail fraction inclusive of ties, both empirical B/10000 and exact finite randomization (B+1)/10001.",
+  "free_bytes": 125337600000,
+  "inputs": [
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 1568,
+      "path": "results/firstorder_1826_20261126/STAGE0.json",
+      "sha256": "2ebd72e885a270f580d28350ac4951236b22435e69105aff2a5b1b9ebf0698cd"
+    },
+    {
+      "bytes": 6192,
+      "path": "results/firstorder_1826_20261126/SOURCES.json",
+      "sha256": "26a2eb2cc3ed5068ed13dfffa50d7ceea87709d1de557ccaa44d6b761ef1f1c8"
+    },
+    {
+      "bytes": 23373,
+      "path": "scripts/fo1826_run.py",
+      "sha256": "0a30e3b653460a7099488db26acc14474785cc9d1d63b61ff4c029fea905f75d"
+    },
+    {
+      "bytes": 5352,
+      "path": "scripts/fo1826_score.py",
+      "sha256": "265b708731d8013dc3525734cf2d4c52eb483f76479a66e64d013361a68a9a93"
+    },
+    {
+      "bytes": 6479,
+      "path": "scripts/fo1826_sources.py",
+      "sha256": "4c286e662a1e55238886a15f44c97d49fadad615cdd73151bb374306ab506345"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    }
+  ],
+  "naming": "On an Eye pass only, order glyphs by mean eligible fractional debut rank for the chosen mode. Glyphs never eligible go last, label order breaks output ties. Truth is minimum pure-advance steps from a starting slot to any supplied reader. Across unequal-truth glyphpairs score log2 of probability versus 1/2, using 0.60 concordant, 0.40 discordant, 0.50 estimate ties. Repeat with one independent uniform shuffle of truth per deck. Report mean bits per comparison, not joint key-space bits, on 10 fresh COMMON decks per language with five per law.",
+  "null_draws": 10000,
+  "numpy": "2.5.4",
+  "opening_cuts": [
+    25,
+    25,
+    25,
+    6,
+    10,
+    6,
+    21,
+    21,
+    21
+  ],
+  "power": "In each of four law-language cells at least 8/10 COMMON strictly above cutoff and at least 9/10 INDEPENDENT strictly below cutoff. Use first passing mode only.",
+  "practice": "Nine lengths, exact planted hidden opening tree and the 1761 set of 18 hidden copy windows. Same source, move rows and uniformly drawn cyclic non-adjacent 27-site bank for matched arms. Raw 1775 L1249/W4 proposal laws. Keep every draw, even doubles. COMMON one uniform random reset. INDEPENDENT fresh uniform random permutation per message with no ciphertext-prefix conditioning. The identical openings are of the hidden text in both arms. Prefix exclusion uses the planted clock cuts in both arms.",
+  "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+  "question": "Do glyphs first introduced after each last shared fork tend to debut in a shared order?",
+  "rng": "Python Random for plants, NumPy PCG64 for label permutations",
+  "seed_recipe": "uint64 of first 8 SHA256 bytes of FIRSTORDER1826/<label>",
+  "statistic": "Within a message omit all glyphs appearing through its latest shared fork position, inclusive. Rank remaining observed glyphs by debut, with never-seen glyphs tied last. Compare each eligible pair of glyphs within each pair of messages. Add +1 for same order, -1 for opposite, 0 for ties, and divide by all included comparisons, including ties. A glyph pair must be eligible in both messages.",
+  "status": "FROZEN",
+  "utc": "2026-11-26T09:07:28.383+00:00",
+  "variant": "One predeclared variant on a separate fresh cohort, only after primary failure. Keep the first 20 ranks after the same exclusion and tie all later ranks with absent glyphs."
+}
