@@ -1,0 +1,1094 @@
+{
+  "status": "FROZEN_BEFORE_REFERENCE_OR_PILOT",
+  "utc": "2026-11-26T11:49:33.930452+00:00",
+  "awake_seconds": 569.928,
+  "cpu_seconds": 0.760202,
+  "one_worker": true,
+  "stage_awake_caps": {
+    "0": 1200,
+    "1": 1500,
+    "2": 4500,
+    "3": 900,
+    "4": 1200
+  },
+  "script_pins": [
+    {
+      "path": "scripts/as1834_clock.py",
+      "bytes": 2294,
+      "sha256": "910d1a4ac8c934750b81f9c4ee84c4a89ccf79607f5308c512125c59e8658c68"
+    },
+    {
+      "path": "scripts/as1834_model.py",
+      "bytes": 10704,
+      "sha256": "6e57ab1ec2070267f74c39c32463ed7027281c02f7801f48b2ceb8ffe128121d"
+    },
+    {
+      "path": "scripts/as1834_sources.py",
+      "bytes": 2351,
+      "sha256": "1db01cf9c00a67584b801011aee75e7a43d062ce19ff3557b9c52e4844717ea0"
+    },
+    {
+      "path": "scripts/as1834_precheck.py",
+      "bytes": 5197,
+      "sha256": "2cc170cc21b8d65db5f0f6d910253b1d84b46cf92315b63816cc570cf4bc7d8a"
+    },
+    {
+      "path": "scripts/as1834_estimator.py",
+      "bytes": 4007,
+      "sha256": "a5c2e66b77a5fec768b4fbb55c27f4f68f12c40a966f08cc41d22fb803b86e0f"
+    },
+    {
+      "path": "scripts/as1834_pilot.py",
+      "bytes": 10790,
+      "sha256": "70f28213fa6a58fba28865dd20e66cf5c0ecdd26f1a166359a2f4a8f6b928280"
+    },
+    {
+      "path": "scripts/as1834_run.py",
+      "bytes": 12015,
+      "sha256": "2ea15bda71b2f4cc005558c67e2b15385be49b6b344647c13c6fa427ada97532"
+    }
+  ],
+  "dependency_pins": [
+    {
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "bytes": 6484,
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "path": "results/driftrule_1810_20261126/SOURCES_FINAL.json",
+      "bytes": 4772,
+      "sha256": "397cb6d0019f6b6d3d946a90511b21c579ee3a050f9b9a69df633d5519474f33"
+    },
+    {
+      "path": "results/framesum2_1833_20261126/PROTOCOL.json",
+      "bytes": 17794,
+      "sha256": "d12af1f7d6c187d5b07a49675ae41025122dd8a140544d150a0a11661a42ed4a"
+    },
+    {
+      "path": "results/headerin_1827_20261126/PROTOCOL.json",
+      "bytes": 6001,
+      "sha256": "98f9dbc66c95096b214d7c7ebdd51f636c3b8b646d43bcdac194f26319d5a897"
+    },
+    {
+      "path": "results/eyelike_1774_20261125/PROTOCOL.json",
+      "bytes": 10683,
+      "sha256": "409278dced5e45076796c58aecb9e817e7bac414095750602a7d07e0f04adda1"
+    },
+    {
+      "path": "results/noadj_1775_20261125/PROTOCOL.json",
+      "bytes": 12463,
+      "sha256": "142eccb389aee0ceffa6d27853ce457e633d9bf0eb716dd22870f4598f32f534"
+    },
+    {
+      "path": "scripts/nj1775_run.py",
+      "bytes": 24416,
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "path": "scripts/cz1759_model.py",
+      "bytes": 6861,
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "path": "scripts/cz1760_packets.py",
+      "bytes": 5942,
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "path": "scripts/fm1577_common.py",
+      "bytes": 5403,
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "path": "scripts/jp1746_model.py",
+      "bytes": 8550,
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "path": "scripts/eg1279_generator.py",
+      "bytes": 6093,
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "path": "scripts/el1774_model.py",
+      "bytes": 6068,
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "path": "scripts/nj1775_model.py",
+      "bytes": 3926,
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    }
+  ],
+  "stage0_pin": {
+    "path": "results/alphasize_1834_20261126/STAGE0.json",
+    "bytes": 24806,
+    "sha256": "26b0c5b318a126c28fac1d45df095e8221b30f4a31bd6ee3b71eb090877b038a"
+  },
+  "sources": {
+    "77483": {
+      "audited_catalogue_title": "Nelly's Dark Days",
+      "catalog": "https://www.gutenberg.org/ebooks/77483",
+      "characters": 85855,
+      "encoding": "utf-8-sig",
+      "held_out_range": {
+        "depth_encoded": 5817,
+        "encoded_third_size": 28450,
+        "interval": "first fifth of words",
+        "word_third": 3
+      },
+      "id": 77483,
+      "language": "en",
+      "language_evidence": "Gutenberg catalog",
+      "normalized_sha256": "c9a6780511b7c347db93b5b5197525615dfe09e36ad1a008d030dabb4bad7874",
+      "raw": {
+        "bytes": 90568,
+        "path": "generated/driftrule_1810/sources/pg77483_u.txt",
+        "sha256": "e3514650b04b13352ee432d7faee6da03c9e8272874181b9a92c716b7b730784"
+      },
+      "title": "Nelly's Dark Days",
+      "url": "https://mirrors.xmission.com/gutenberg/7/7/4/8/77483/77483-0.txt"
+    },
+    "2358": {
+      "audited_catalogue_title": "The After House",
+      "catalog": "https://www.gutenberg.org/ebooks/2358",
+      "characters": 247823,
+      "encoding": "utf-8-sig",
+      "held_out_range": {
+        "depth_encoded": 16556,
+        "encoded_third_size": 82697,
+        "interval": "first fifth of words",
+        "word_third": 3
+      },
+      "id": 2358,
+      "language": "en",
+      "language_evidence": "eBook header",
+      "normalized_sha256": "5507147f41598f499b615e1b81a1ed81ad0fb569869499b8ffd908f8214a75fa",
+      "raw": {
+        "bytes": 297187,
+        "path": "generated/driftrule_1810/sources/pg2358_u.txt",
+        "sha256": "eb8d1a5d739f3f0ff83e2e2b8ca58e4990d3cdba6a649ef34a44a400becae8cf"
+      },
+      "title": "he After House",
+      "url": "https://mirrors.xmission.com/gutenberg/2/3/5/2358/2358-0.txt"
+    },
+    "34631": {
+      "audited_catalogue_title": "Hovin Roosa",
+      "catalog": "https://www.gutenberg.org/ebooks/34631",
+      "characters": 299638,
+      "encoding": "latin-1",
+      "held_out_range": {
+        "depth_encoded": 19451,
+        "encoded_third_size": 98031,
+        "interval": "first fifth of words",
+        "word_third": 3
+      },
+      "id": 34631,
+      "language": "fi",
+      "language_evidence": "eBook header",
+      "normalized_sha256": "e8088e8298b9c41bfb4347d4c96606dc075fc84c012699e7dd4530e6297b6b76",
+      "raw": {
+        "bytes": 335135,
+        "path": "generated/driftrule_1810/sources/pg34631_l.txt",
+        "sha256": "822fe50c4eab71047161001c187f5b992670b8b07f43cc405321d2d7d90ee65e"
+      },
+      "title": "Hovin Roosa",
+      "url": "https://mirrors.xmission.com/gutenberg/3/4/6/3/34631/34631-8.txt"
+    },
+    "34241": {
+      "audited_catalogue_title": "Kenelm Chillingly",
+      "catalog": "https://www.gutenberg.org/ebooks/34241",
+      "characters": 1093700,
+      "encoding": "latin-1",
+      "held_out_range": {
+        "depth_encoded": 71589,
+        "encoded_third_size": 362970,
+        "interval": "first fifth of words",
+        "word_third": 3
+      },
+      "id": 34241,
+      "language": "fi",
+      "language_evidence": "eBook header",
+      "normalized_sha256": "539e84bb251ccf990932a514f3adfa559f5ef6eb0d4e391360e7f9d23c9b04f8",
+      "raw": {
+        "bytes": 1183821,
+        "path": "generated/driftrule_1810/sources/pg34241_l.txt",
+        "sha256": "c1a636fa04a7c99c34e1bd14bf5867aa77492b8cbedabdfdd597abe08d6e4c6d"
+      },
+      "title": "Kenelm Chillingly",
+      "url": "https://mirrors.xmission.com/gutenberg/3/4/2/4/34241/34241-8.txt"
+    }
+  },
+  "mappings": {
+    "en/20": {
+      "kept": "acdefghilmnoprstuwy",
+      "merges": {
+        "a": "a",
+        "b": "p",
+        "c": "c",
+        "d": "d",
+        "e": "e",
+        "f": "f",
+        "g": "g",
+        "h": "h",
+        "i": "i",
+        "j": "i",
+        "k": "g",
+        "l": "l",
+        "m": "m",
+        "n": "n",
+        "o": "o",
+        "p": "p",
+        "q": "e",
+        "r": "r",
+        "s": "s",
+        "t": "t",
+        "u": "u",
+        "v": "w",
+        "w": "w",
+        "x": "s",
+        "y": "y",
+        "z": "s"
+      },
+      "fallback": "e",
+      "boundary_symbols": 1
+    },
+    "en/24": {
+      "kept": "abcdefghiklmnoprstuvwy",
+      "merges": {
+        "a": "a",
+        "b": "b",
+        "c": "c",
+        "d": "d",
+        "e": "e",
+        "f": "f",
+        "g": "g",
+        "h": "h",
+        "i": "i",
+        "j": "i",
+        "k": "k",
+        "l": "l",
+        "m": "m",
+        "n": "n",
+        "o": "o",
+        "p": "p",
+        "q": "k",
+        "r": "r",
+        "s": "s",
+        "t": "t",
+        "u": "u",
+        "v": "v",
+        "w": "w",
+        "x": "k",
+        "y": "y",
+        "z": "s"
+      },
+      "fallback": "e",
+      "boundary_symbols": 2
+    },
+    "en/27": {
+      "kept": "abcdefghiklmnoprstuvwy",
+      "merges": {
+        "a": "a",
+        "b": "b",
+        "c": "c",
+        "d": "d",
+        "e": "e",
+        "f": "f",
+        "g": "g",
+        "h": "h",
+        "i": "i",
+        "j": "i",
+        "k": "k",
+        "l": "l",
+        "m": "m",
+        "n": "n",
+        "o": "o",
+        "p": "p",
+        "q": "k",
+        "r": "r",
+        "s": "s",
+        "t": "t",
+        "u": "u",
+        "v": "v",
+        "w": "w",
+        "x": "k",
+        "y": "y",
+        "z": "s"
+      },
+      "fallback": "e",
+      "boundary_symbols": 5
+    },
+    "en/30": {
+      "kept": "abcdefghiklmnoprstuvwy",
+      "merges": {
+        "a": "a",
+        "b": "b",
+        "c": "c",
+        "d": "d",
+        "e": "e",
+        "f": "f",
+        "g": "g",
+        "h": "h",
+        "i": "i",
+        "j": "i",
+        "k": "k",
+        "l": "l",
+        "m": "m",
+        "n": "n",
+        "o": "o",
+        "p": "p",
+        "q": "k",
+        "r": "r",
+        "s": "s",
+        "t": "t",
+        "u": "u",
+        "v": "v",
+        "w": "w",
+        "x": "k",
+        "y": "y",
+        "z": "s"
+      },
+      "fallback": "e",
+      "boundary_symbols": 8
+    },
+    "en/36": {
+      "kept": "abcdefghiklmnoprstuvwy",
+      "merges": {
+        "a": "a",
+        "b": "b",
+        "c": "c",
+        "d": "d",
+        "e": "e",
+        "f": "f",
+        "g": "g",
+        "h": "h",
+        "i": "i",
+        "j": "i",
+        "k": "k",
+        "l": "l",
+        "m": "m",
+        "n": "n",
+        "o": "o",
+        "p": "p",
+        "q": "k",
+        "r": "r",
+        "s": "s",
+        "t": "t",
+        "u": "u",
+        "v": "v",
+        "w": "w",
+        "x": "k",
+        "y": "y",
+        "z": "s"
+      },
+      "fallback": "e",
+      "boundary_symbols": 14
+    },
+    "fi/20": {
+      "kept": "adehijklmnoprstuvy\u00e4",
+      "merges": {
+        "a": "a",
+        "b": "p",
+        "c": "k",
+        "d": "d",
+        "e": "e",
+        "f": "v",
+        "g": "k",
+        "h": "h",
+        "i": "i",
+        "j": "j",
+        "k": "k",
+        "l": "l",
+        "m": "m",
+        "n": "n",
+        "o": "o",
+        "p": "p",
+        "q": "k",
+        "r": "r",
+        "s": "s",
+        "t": "t",
+        "u": "u",
+        "v": "v",
+        "w": "v",
+        "x": "k",
+        "y": "y",
+        "z": "s",
+        "\u00e4": "\u00e4",
+        "\u00f6": "o"
+      },
+      "fallback": "i",
+      "boundary_symbols": 1
+    },
+    "fi/24": {
+      "kept": "adehijklmnoprstuvy\u00e4\u00f6",
+      "merges": {
+        "a": "a",
+        "b": "p",
+        "c": "k",
+        "d": "d",
+        "e": "e",
+        "f": "v",
+        "g": "k",
+        "h": "h",
+        "i": "i",
+        "j": "j",
+        "k": "k",
+        "l": "l",
+        "m": "m",
+        "n": "n",
+        "o": "o",
+        "p": "p",
+        "q": "k",
+        "r": "r",
+        "s": "s",
+        "t": "t",
+        "u": "u",
+        "v": "v",
+        "w": "v",
+        "x": "k",
+        "y": "y",
+        "z": "s",
+        "\u00e4": "\u00e4",
+        "\u00f6": "\u00f6"
+      },
+      "fallback": "i",
+      "boundary_symbols": 4
+    },
+    "fi/27": {
+      "kept": "adehijklmnoprstuvy\u00e4\u00f6",
+      "merges": {
+        "a": "a",
+        "b": "p",
+        "c": "k",
+        "d": "d",
+        "e": "e",
+        "f": "v",
+        "g": "k",
+        "h": "h",
+        "i": "i",
+        "j": "j",
+        "k": "k",
+        "l": "l",
+        "m": "m",
+        "n": "n",
+        "o": "o",
+        "p": "p",
+        "q": "k",
+        "r": "r",
+        "s": "s",
+        "t": "t",
+        "u": "u",
+        "v": "v",
+        "w": "v",
+        "x": "k",
+        "y": "y",
+        "z": "s",
+        "\u00e4": "\u00e4",
+        "\u00f6": "\u00f6"
+      },
+      "fallback": "i",
+      "boundary_symbols": 7
+    },
+    "fi/30": {
+      "kept": "adehijklmnoprstuvy\u00e4\u00f6",
+      "merges": {
+        "a": "a",
+        "b": "p",
+        "c": "k",
+        "d": "d",
+        "e": "e",
+        "f": "v",
+        "g": "k",
+        "h": "h",
+        "i": "i",
+        "j": "j",
+        "k": "k",
+        "l": "l",
+        "m": "m",
+        "n": "n",
+        "o": "o",
+        "p": "p",
+        "q": "k",
+        "r": "r",
+        "s": "s",
+        "t": "t",
+        "u": "u",
+        "v": "v",
+        "w": "v",
+        "x": "k",
+        "y": "y",
+        "z": "s",
+        "\u00e4": "\u00e4",
+        "\u00f6": "\u00f6"
+      },
+      "fallback": "i",
+      "boundary_symbols": 10
+    },
+    "fi/36": {
+      "kept": "adehijklmnoprstuvy\u00e4\u00f6",
+      "merges": {
+        "a": "a",
+        "b": "p",
+        "c": "k",
+        "d": "d",
+        "e": "e",
+        "f": "v",
+        "g": "k",
+        "h": "h",
+        "i": "i",
+        "j": "j",
+        "k": "k",
+        "l": "l",
+        "m": "m",
+        "n": "n",
+        "o": "o",
+        "p": "p",
+        "q": "k",
+        "r": "r",
+        "s": "s",
+        "t": "t",
+        "u": "u",
+        "v": "v",
+        "w": "v",
+        "x": "k",
+        "y": "y",
+        "z": "s",
+        "\u00e4": "\u00e4",
+        "\u00f6": "\u00f6"
+      },
+      "fallback": "i",
+      "boundary_symbols": 16
+    }
+  },
+  "source_sampling": {
+    "books": "Two audited step 1810 books per language. Verify raw and prior normalized hashes.",
+    "normalization": "Start from exact raw Gutenberg body. NFC lowercase, keep a-z in English and a-z plus \u00e5\u00e4\u00f6 in Finnish; fold other characters when their NFKD base is allowed.",
+    "partition": "Raw prose split by character offsets in equal fifths. First ranks letters, next four hold training, calibration, pilot and paired source checks respectively.",
+    "mapping": "Rank usable letters by minimum within-letter fraction across the two books' design parts. Keep at most K-1 with at least 0.0015 each, tie by name. Fold the rest by the fixed table with most frequent kept letter as fallback. The residual K-letter slots label word boundaries. With one slot use space; with more, use one punctuation boundary and CRC32 of adjacent original words modulo the remaining slots for other boundaries.",
+    "plant": "Original 1279 P tree and 1774 eighteen-copy window projection. Require exactly K used source symbols before emitting. Report whole-body used counts and Shannon entropy in bits.",
+    "conditional_zero": "Jointly draw fresh sources, nominal bank and raw move rows before each zero test. Keep keys with zero actual adjacent equalities. No universal no-double row restriction. Paired control requires zero in both books.",
+    "pools": {
+      "train": 0,
+      "calibration": 1,
+      "pilot-all": 2,
+      "pilot-returns": 2,
+      "paired": 3
+    },
+    "text_attempt_cap": 2500,
+    "zero_attempt_cap": 128
+  },
+  "input": {
+    "path": "data/derived/trigrams.csv",
+    "bytes": 22756,
+    "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+    "git_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+    "framing": "Remove exactly c0. Keep cL, E2 cL=34.",
+    "pin_basis": "Published SHA-256 and index/HEAD blob metadata",
+    "raw_reads": 0
+  },
+  "prior_public_information": [
+    "Facts 79\u201381 flatness/no doubles/empty domains, A27 practice and unused names",
+    "Facts 100 and 102 frame/lengths/opening tree/all nine included, E2 terminal glyph 34",
+    "Step 1761 published opening and source-copy coordinates; the 18 windows are a practice prior"
+  ],
+  "unexamined": "Alphabet-size feature likelihoods and compatibility of the nine framed Eye bodies",
+  "cards": 83,
+  "sizes": [
+    20,
+    24,
+    27,
+    30,
+    36
+  ],
+  "nominal_sites": "Uniform K through min(K+8, 41) before zero conditioning",
+  "readers": "Uniform cyclic non-adjacent bank from 1775. Used IDs occupy its first K randomly ordered positions. Motion and reset from 1774.",
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "laws": [
+    "L1249",
+    "W4"
+  ],
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "opening_pairs": [
+    [
+      0,
+      1,
+      24
+    ],
+    [
+      0,
+      2,
+      24
+    ],
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      0,
+      4,
+      2
+    ],
+    [
+      0,
+      5,
+      2
+    ],
+    [
+      0,
+      6,
+      2
+    ],
+    [
+      0,
+      7,
+      2
+    ],
+    [
+      0,
+      8,
+      2
+    ],
+    [
+      1,
+      2,
+      24
+    ],
+    [
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      4,
+      2
+    ],
+    [
+      1,
+      5,
+      2
+    ],
+    [
+      1,
+      6,
+      2
+    ],
+    [
+      1,
+      7,
+      2
+    ],
+    [
+      1,
+      8,
+      2
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      2,
+      5,
+      2
+    ],
+    [
+      2,
+      6,
+      2
+    ],
+    [
+      2,
+      7,
+      2
+    ],
+    [
+      2,
+      8,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      3,
+      5,
+      5
+    ],
+    [
+      3,
+      6,
+      5
+    ],
+    [
+      3,
+      7,
+      5
+    ],
+    [
+      3,
+      8,
+      5
+    ],
+    [
+      4,
+      5,
+      5
+    ],
+    [
+      4,
+      6,
+      9
+    ],
+    [
+      4,
+      7,
+      9
+    ],
+    [
+      4,
+      8,
+      9
+    ],
+    [
+      5,
+      6,
+      5
+    ],
+    [
+      5,
+      7,
+      5
+    ],
+    [
+      5,
+      8,
+      5
+    ],
+    [
+      6,
+      7,
+      20
+    ],
+    [
+      6,
+      8,
+      20
+    ],
+    [
+      7,
+      8,
+      20
+    ]
+  ],
+  "opening_tree": [
+    [
+      2,
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    ],
+    [
+      5,
+      [
+        [
+          3
+        ],
+        [
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          5
+        ]
+      ]
+    ],
+    [
+      9,
+      [
+        [
+          4
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ]
+    ],
+    [
+      20,
+      [
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ]
+    ],
+    [
+      24,
+      [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ]
+    ]
+  ],
+  "source_copy_windows": [
+    [
+      0,
+      52,
+      2,
+      64,
+      25
+    ],
+    [
+      1,
+      61,
+      2,
+      36,
+      25
+    ],
+    [
+      1,
+      28,
+      2,
+      33,
+      28
+    ],
+    [
+      1,
+      59,
+      2,
+      69,
+      27
+    ],
+    [
+      1,
+      31,
+      2,
+      71,
+      25
+    ],
+    [
+      4,
+      62,
+      6,
+      71,
+      28
+    ],
+    [
+      4,
+      62,
+      7,
+      74,
+      28
+    ],
+    [
+      4,
+      62,
+      8,
+      72,
+      28
+    ],
+    [
+      6,
+      67,
+      7,
+      70,
+      34
+    ],
+    [
+      6,
+      81,
+      7,
+      84,
+      26
+    ],
+    [
+      6,
+      56,
+      8,
+      57,
+      33
+    ],
+    [
+      6,
+      67,
+      8,
+      68,
+      30
+    ],
+    [
+      6,
+      70,
+      8,
+      71,
+      28
+    ],
+    [
+      6,
+      71,
+      8,
+      72,
+      28
+    ],
+    [
+      7,
+      67,
+      8,
+      65,
+      33
+    ],
+    [
+      7,
+      73,
+      8,
+      71,
+      28
+    ],
+    [
+      7,
+      74,
+      8,
+      72,
+      28
+    ],
+    [
+      7,
+      33,
+      8,
+      32,
+      33
+    ]
+  ],
+  "last_fork_cuts": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "prefix_dedup_cuts": [
+    0,
+    24,
+    24,
+    2,
+    5,
+    5,
+    9,
+    20,
+    20
+  ],
+  "features": {
+    "a": "Pool glyphs in the first d positions from each last fork (first diverging glyph included), d=1..30. Record raw union for diagnostics. Score the pooled first-occurrence ranks, assigned separately within each full body, for independent relabel invariance.",
+    "b": "Per-message cumulative distinct glyph curves, partitioning shared prefix nodes to their earliest archived message. Score means and population SDs of the nine curves at fixed depths.",
+    "c": "Count returns at each gap 2..12 whose later cell represents its prefix node. Use same-body pairs only and include a shared earlier cell when the later node is retained.",
+    "pooled_score_depths": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "local_score_depths": [
+      10,
+      20,
+      30,
+      50,
+      70
+    ],
+    "gaps": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "estimator": {
+    "variants": [
+      "all",
+      "returns"
+    ],
+    "first": "All frozen scored features",
+    "second_if_first_fails": "Returns only, same calibration algorithm, fresh seed labels",
+    "point": "Equal size and nuisance weights. For each size average Gaussian kernels at per-(language, law, book) means, shared within-group covariance. Highest score wins with smaller size first in a tie.",
+    "covariance": "Within-stratum SD scaling, then correlation shrunk by 0.65 toward identity",
+    "compatibility": "For each size compare max log score minus size log score with the size's 64 held-out scores independently in each nuisance stratum. P=(1+# >=)/(65). Keep size if the maximum across nuisance strata is strictly above 0.10. This nominal 90% set covers only the stated grid and source priors. Exact finite-sample rank coverage assumes exchangeability within a stratum.",
+    "alpha": 0.1,
+    "synthetic_estimator_checks": 5
+  },
+  "sample": {
+    "training_per_size_language_law_book": 80,
+    "calibration_per_size_language_law_book": 64,
+    "pilot_per_size_language_law": 10,
+    "pilot_books": "Five per book, alternating",
+    "source_pairs_per_size_language_law": 10,
+    "paired_source_diagnostic": "Same nominal bank, reset and move key; distinct prose books. Report signed and absolute paired changes and median shifts.",
+    "seeds": "First 8 SHA-256 bytes (big-endian) of slash-joined labels starting with 1834. Partition, size, language, law, explicit book IDs, ordinal, proposal, purpose and source attempt labels as in pinned code. Variants share reference and calibration."
+  },
+  "success_rule": "Every cell must have at least 8/10 point estimates within \u00b13 of used count. In each 27/language/law cell at least 8/10 sets exclude 20 and at least 8/10 exclude 36. Both are required. One pre-frozen fallback if needed. No Eye data if both fail.",
+  "eye_rule": "If and only if a frozen pilot passes, read the pinned CSV once, remove c0, retain cL and require all published lengths/forks/zero doubles. Predict once and require identical prediction and score features for the independent per-message relabel. Raw pooled count is a diagnostic and can change. No puzzle key fitting or recovery.",
+  "eye_null_seed_label": "step1834-eye-per-message-relabel",
+  "raw_eye_reads": 0
+}
