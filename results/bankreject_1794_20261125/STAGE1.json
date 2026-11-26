@@ -1,0 +1,125 @@
+{
+  "awake_seconds": 10690.355,
+  "controls": {
+    "shuffle-en": {
+      "cpu_seconds": 0.000296000000020058,
+      "phase": "common-reset",
+      "reset_witness": {
+        "positions": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "rule": "same glyph, different readers",
+        "shared_clocks": 0
+      },
+      "status": "REJECTED",
+      "witness": {
+        "positions": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "rule": "same glyph, different readers",
+        "shared_clocks": 0
+      }
+    },
+    "shuffle-fi": {
+      "cpu_seconds": 0.0002829999999960364,
+      "phase": "common-reset",
+      "reset_witness": {
+        "positions": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "rule": "same glyph, different readers",
+        "shared_clocks": 0
+      },
+      "status": "REJECTED",
+      "witness": {
+        "positions": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "rule": "same glyph, different readers",
+        "shared_clocks": 0
+      }
+    }
+  },
+  "cpu_total": 7967.641201000062,
+  "distinct_prefix_split": {
+    "CAPPED": 9924
+  },
+  "earliest_changed_observation": {
+    "beyond_opening": 406,
+    "max": 76,
+    "median": 5.0,
+    "min": 1
+  },
+  "gate": false,
+  "max_cpu": 1.4756049999996321,
+  "median_cpu": 0.7886830000001055,
+  "remaining_awake_seconds": 1909.645,
+  "settings": {
+    "cap": 0.74,
+    "exact_moves": 4,
+    "horizon": 12,
+    "learned": 12,
+    "window": 8
+  },
+  "soundness": {
+    "CAPPED": 30
+  },
+  "split": {
+    "CAPPED": 9926
+  },
+  "stage_remaining_awake_seconds": 1669.645,
+  "status": "POWER_STOP",
+  "suffix_only": 2,
+  "total": 9926,
+  "toy": {
+    "four_cards": {
+      "cards": 4,
+      "infeasible_but_one_move_consistent": 240,
+      "legal_rows": 12,
+      "messages": 2,
+      "moves_spanned": 2,
+      "verdicts": {
+        "sat": 480,
+        "unsat": 7712
+      }
+    },
+    "six_cards": {
+      "cards": 6,
+      "row_pairs": 7396,
+      "verdicts": {
+        "sat": 1186,
+        "unsat": 2925
+      }
+    }
+  },
+  "utc": "2026-11-26T00:17:13.405+00:00",
+  "window_probes": 10
+}

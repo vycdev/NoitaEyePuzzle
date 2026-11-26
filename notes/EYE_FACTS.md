@@ -421,6 +421,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 88. **JOINTSITES1789 — joint reader-bank fitting covered 6/6 fresh full-message banks.** At 840 letters the list covered 6/6 prefix banks. On 15 earlier decks, 10 competing banks tied or outscored the truth and 0 misses had a higher planted score. Joint fitting reached rank one on the earlier Finnish deck with a twelve-site offset. V4w certified 1/6 exact holdouts. [Report](JOINTSITES_20261125.md) · [Fresh grades](../results/jointsites_1789_20261125/STAGE1.json)
 
+89. **BANKREJECT1794 — the 840-letter bank split separates two suffix-only ties from unresolved changes at observed readers.** The exact test capped on all 9,926 score-leading development alternatives at a median 0.789 CPU s. Two ties move only sites never read in the prefix, so a legal key fits each by observational equivalence. The other 9,924 change observed readers and the pilot left them unresolved. There were zero false rejections on 30 true-bank decks and both development shuffles were keyless by common-reset contradictions. The fresh v4w walk stayed gated. [Report](BANKREJECT_20261125.md) · [Bank outcomes](../results/bankreject_1794_20261125/POWER.csv) · [Controls](../results/bankreject_1794_20261125/CONTROLS.json)
+
 ## Constraints for the solver lanes
 
 - **CRIBREACH1768, lanes 1–2.** Keep 840 as the validated nine-prefix dose. A 40-letter post-opening crib needs a successful 40-position practice rung under proved openings. Treat detector copy spread as retractable. [Report](CRIBREACH_20261125.md)
