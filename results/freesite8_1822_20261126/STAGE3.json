@@ -1,0 +1,764 @@
+{
+  "awake_seconds": 9793.442,
+  "cases": {
+    "fresh-en0": {
+      "attempts": [
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": null,
+          "prefix_verdict": false,
+          "released": [],
+          "units": [],
+          "wrong_still_held": [
+            11,
+            20
+          ]
+        },
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": null,
+          "prefix_verdict": false,
+          "released": [
+            11
+          ],
+          "units": [
+            [
+              11
+            ]
+          ],
+          "wrong_still_held": [
+            20
+          ]
+        },
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": null,
+          "prefix_verdict": false,
+          "released": [
+            26
+          ],
+          "units": [
+            [
+              26
+            ]
+          ],
+          "wrong_still_held": [
+            11,
+            20
+          ]
+        },
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": null,
+          "prefix_verdict": false,
+          "released": [
+            4
+          ],
+          "units": [
+            [
+              4
+            ]
+          ],
+          "wrong_still_held": [
+            11,
+            20
+          ]
+        },
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": null,
+          "prefix_verdict": false,
+          "released": [
+            13
+          ],
+          "units": [
+            [
+              13
+            ]
+          ],
+          "wrong_still_held": [
+            11,
+            20
+          ]
+        },
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": null,
+          "prefix_verdict": false,
+          "released": [
+            20
+          ],
+          "units": [
+            [
+              20
+            ]
+          ],
+          "wrong_still_held": [
+            11
+          ]
+        },
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": null,
+          "prefix_verdict": false,
+          "released": [
+            15
+          ],
+          "units": [
+            [
+              15
+            ]
+          ],
+          "wrong_still_held": [
+            11,
+            20
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "groups": [
+            4,
+            7,
+            8,
+            11,
+            13,
+            15,
+            20,
+            26
+          ],
+          "minimal": false
+        },
+        {
+          "groups": [
+            4,
+            5,
+            6,
+            8,
+            13,
+            15,
+            17,
+            18,
+            19,
+            20,
+            26
+          ],
+          "minimal": false
+        },
+        {
+          "groups": [
+            4,
+            5,
+            6,
+            7,
+            11,
+            13,
+            14,
+            15,
+            17,
+            19,
+            20
+          ],
+          "minimal": false
+        },
+        {
+          "groups": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            11,
+            13,
+            15,
+            17,
+            19,
+            20,
+            26
+          ],
+          "minimal": false
+        },
+        {
+          "groups": [
+            4,
+            7,
+            11,
+            15,
+            19,
+            20,
+            26
+          ],
+          "minimal": false
+        },
+        {
+          "groups": [
+            4,
+            5,
+            6,
+            7,
+            11,
+            13,
+            15,
+            17,
+            18,
+            19,
+            26
+          ],
+          "minimal": false
+        },
+        {
+          "groups": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            11,
+            13,
+            18,
+            19,
+            20,
+            26
+          ],
+          "minimal": false
+        }
+      ],
+      "decision": {
+        "input": {
+          "bytes": 79490,
+          "path": "generated/freesite8_1822/inputs/fs1822-fresh-en0.json",
+          "sha256": "96687a64b2bf79df5cca34fa9f29fdbdcc5101d5f6df57af1c748af39af6e4f1"
+        },
+        "output": {
+          "bytes": 87740,
+          "path": "generated/freesite8_1822/workers/fs1822-fresh-en0.json",
+          "sha256": "c9103d828ae114b5525e0ed61d72c46b262084b2d166459e2ada4e7117b67f22"
+        },
+        "status": "CANDIDATES_EXHAUSTED",
+        "timing": {
+          "awake_seconds": 1326.640488,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 1318.018362,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 2144,
+          "free_bytes_before": 125337600000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-fresh-en0.1795686131897553000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 3527999488,
+          "peak_sampled_lifetime_footprint_bytes": 2300676976,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": null
+      },
+      "deletion_timeouts": 71,
+      "grade": {
+        "correct": null,
+        "exact": false,
+        "replays": 0,
+        "total": 1027
+      },
+      "pin_comparison": "planted",
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": false,
+      "releases": [
+        {
+          "released": [],
+          "units": [],
+          "verdict": false
+        },
+        {
+          "released": [
+            11
+          ],
+          "units": [
+            [
+              11
+            ]
+          ],
+          "verdict": false
+        },
+        {
+          "released": [
+            26
+          ],
+          "units": [
+            [
+              26
+            ]
+          ],
+          "verdict": false
+        },
+        {
+          "released": [
+            4
+          ],
+          "units": [
+            [
+              4
+            ]
+          ],
+          "verdict": false
+        },
+        {
+          "released": [
+            13
+          ],
+          "units": [
+            [
+              13
+            ]
+          ],
+          "verdict": false
+        },
+        {
+          "released": [
+            20
+          ],
+          "units": [
+            [
+              20
+            ]
+          ],
+          "verdict": false
+        },
+        {
+          "released": [
+            15
+          ],
+          "units": [
+            [
+              15
+            ]
+          ],
+          "verdict": false
+        }
+      ],
+      "wrong_pins": [
+        {
+          "conflict_hits": 6,
+          "emissions": 29,
+          "id": 11,
+          "kind": "move",
+          "letter": 11,
+          "letter_unit": [
+            11,
+            38
+          ],
+          "letter_unit_hits": 6,
+          "letter_unit_rank": 3,
+          "letter_unit_score": 2,
+          "letter_unit_tried": null,
+          "released": 1,
+          "short_score": 2,
+          "total_conflicts": 7,
+          "unit_rank": 1
+        },
+        {
+          "conflict_hits": 6,
+          "emissions": 22,
+          "id": 20,
+          "kind": "move",
+          "letter": 20,
+          "letter_unit": [
+            20,
+            47
+          ],
+          "letter_unit_hits": 6,
+          "letter_unit_rank": 18,
+          "letter_unit_score": 1,
+          "letter_unit_tried": null,
+          "released": 5,
+          "short_score": 1,
+          "total_conflicts": 7,
+          "unit_rank": 9
+        }
+      ]
+    },
+    "fresh-en1": {
+      "attempts": [
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": false,
+          "prefix_verdict": null,
+          "released": [],
+          "units": [],
+          "wrong_still_held": [
+            6,
+            11
+          ]
+        }
+      ],
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79405,
+          "path": "generated/freesite8_1822/inputs/fs1822-fresh-en1.json",
+          "sha256": "13e0a7416602d616084a16566ce8639433c919c754531d611feed3361a1d99ec"
+        },
+        "output": {
+          "bytes": 38691,
+          "path": "generated/freesite8_1822/workers/fs1822-fresh-en1.json",
+          "sha256": "730620b025a01446fda05285ec9de51021ebf6a15ce9b24e3eab780b2b27debe"
+        },
+        "status": "CANDIDATES_EXHAUSTED",
+        "timing": {
+          "awake_seconds": 111.825329,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 110.996547,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 184,
+          "free_bytes_before": 124928000000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-fresh-en1.1795688109483293000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 3248668672,
+          "peak_sampled_lifetime_footprint_bytes": 2235271976,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": null
+      },
+      "deletion_timeouts": 0,
+      "grade": {
+        "correct": null,
+        "exact": false,
+        "replays": 0,
+        "total": 1027
+      },
+      "pin_comparison": "planted",
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": false,
+      "releases": [
+        {
+          "full_verdict": false,
+          "released": [],
+          "units": [],
+          "verdict": null
+        }
+      ],
+      "wrong_pins": [
+        {
+          "conflict_hits": 0,
+          "emissions": 17,
+          "id": 6,
+          "kind": "move",
+          "letter": 6,
+          "letter_unit": [
+            6,
+            33
+          ],
+          "letter_unit_hits": 0,
+          "letter_unit_rank": 30,
+          "letter_unit_score": 0,
+          "letter_unit_tried": null,
+          "released": null,
+          "short_score": 0,
+          "total_conflicts": 0,
+          "unit_rank": 4
+        },
+        {
+          "conflict_hits": 0,
+          "emissions": 33,
+          "id": 11,
+          "kind": "move",
+          "letter": 11,
+          "letter_unit": [
+            11,
+            38
+          ],
+          "letter_unit_hits": 0,
+          "letter_unit_rank": 33,
+          "letter_unit_score": 0,
+          "letter_unit_tried": null,
+          "released": null,
+          "short_score": 0,
+          "total_conflicts": 0,
+          "unit_rank": 7
+        }
+      ]
+    },
+    "fresh-fi0": {
+      "attempts": [
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": true,
+          "prefix_verdict": true,
+          "released": [],
+          "units": [],
+          "wrong_still_held": []
+        }
+      ],
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79399,
+          "path": "generated/freesite8_1822/inputs/fs1822-fresh-fi0.json",
+          "sha256": "e1142985783d3bc3bf28a256d8fd8bfa5a118c7ca5b24a168fda086d65ddd11c"
+        },
+        "output": {
+          "bytes": 79404,
+          "path": "generated/freesite8_1822/workers/fs1822-fresh-fi0.json",
+          "sha256": "fd451d589510094d3c432a08d8858b7aa98d0bdbda3dde20decca8edb027d08a"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 146.279168,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 145.453945,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 239,
+          "free_bytes_before": 124928000000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-fresh-fi0.1795687700031834000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 3531177984,
+          "peak_sampled_lifetime_footprint_bytes": 2429520944,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33392,
+          "path": "generated/freesite8_1822/workers/fs1822-fresh-fi0.witness.json",
+          "sha256": "e397afe0577e6712a6fbe0305717f5ac3e1ecc91444d5ea1a7b867e046553782"
+        }
+      },
+      "deletion_timeouts": 0,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1025,
+        "differences": 2,
+        "exact": false,
+        "replays": 9,
+        "residual_positions": [
+          [
+            5,
+            89
+          ],
+          [
+            5,
+            114
+          ]
+        ],
+        "total": 1027
+      },
+      "pin_comparison": "planted",
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": true,
+      "releases": [
+        {
+          "fixed_prefix_verdict": null,
+          "full_verdict": true,
+          "released": [],
+          "units": [],
+          "verdict": true
+        }
+      ],
+      "wrong_pins": []
+    },
+    "fresh-fi1": {
+      "attempts": [
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": true,
+          "prefix_verdict": true,
+          "released": [],
+          "units": [],
+          "wrong_still_held": []
+        }
+      ],
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79330,
+          "path": "generated/freesite8_1822/inputs/fs1822-fresh-fi1.json",
+          "sha256": "45bf0457158f2ac96eb32de70fa3d38d734adca0e5e984e259fcd561a6abfc8e"
+        },
+        "output": {
+          "bytes": 78962,
+          "path": "generated/freesite8_1822/workers/fs1822-fresh-fi1.json",
+          "sha256": "5dfe799751cf226345144e0aa126dabb5250c8f1fee1a4d4c00a45c8c26bcf6f"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 191.44097,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 189.684956,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 311,
+          "free_bytes_before": 124928000000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-fresh-fi1.1795688459979741000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 4269752320,
+          "peak_sampled_lifetime_footprint_bytes": 2387906232,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33380,
+          "path": "generated/freesite8_1822/workers/fs1822-fresh-fi1.witness.json",
+          "sha256": "0e6a0585119b2feb3be3762b85b942df72d4764ed65d59640a27754b9adac911"
+        }
+      },
+      "deletion_timeouts": 0,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1026,
+        "differences": 1,
+        "exact": false,
+        "replays": 9,
+        "residual_positions": [
+          [
+            3,
+            94
+          ]
+        ],
+        "total": 1027
+      },
+      "pin_comparison": "planted",
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": true,
+      "releases": [
+        {
+          "fixed_prefix_verdict": null,
+          "full_verdict": true,
+          "released": [],
+          "units": [],
+          "verdict": true
+        }
+      ],
+      "wrong_pins": []
+    },
+    "fresh-shuffle": {
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79018,
+          "path": "generated/freesite8_1822/inputs/fs1822-fresh-shuffle.json",
+          "sha256": "66e228910fc671007266113b085d23d344a9c286a9d747f923d5cf212161bbf6"
+        },
+        "output": {
+          "bytes": 1844,
+          "path": "generated/freesite8_1822/workers/fs1822-fresh-shuffle.json",
+          "sha256": "06beaf206600f0732513dc95344a0ca1f15ed0634737c2e0c0e714713e5d2b2f"
+        },
+        "status": "PROVED_KEYLESS",
+        "timing": {
+          "awake_seconds": 9.121352,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 8.754834,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 16,
+          "free_bytes_before": 125337600000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-fresh-shuffle.1795685862281025000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 155648000,
+          "peak_sampled_lifetime_footprint_bytes": 114967152,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": null
+      },
+      "deletion_timeouts": 0,
+      "proof": {
+        "positions": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "rule": "same glyph, different readers",
+        "shared_clocks": 1
+      },
+      "qualified": true,
+      "releases": []
+    }
+  },
+  "gate_credit": false,
+  "incomplete": [],
+  "qualified": 2,
+  "reader_cpu_seconds": 1772.908644,
+  "remaining_awake_seconds": 2806.558,
+  "seal_commit": "f59ce6372da281d475b01c4f625b594f5fa77aca",
+  "shuffle_keyless": true,
+  "status": "STOP",
+  "total_plants": 4,
+  "utc": "2026-11-26T10:24:24.479+00:00"
+}
