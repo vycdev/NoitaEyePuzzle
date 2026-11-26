@@ -14425,6 +14425,33 @@
           "path": "notes/PORTV6_83_20261124.md"
         }
       ]
+    },
+    {
+      "id": "ladder6-move-rows-1828",
+      "parent": "tc-k0-unpowered-1234",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Width-six move-row ladder at 83 cards",
+      "entryCondition": "Supply the whole practice source, reset and reader sites on four opened W6 decks.",
+      "rule": "Withhold two rows and enumerate exact completions. If the pair gate passes, peel and branch at four, eight, sixteen and every used nonidentity move.",
+      "observed": "The highest rung with a full replay was four unknown rows, 4/4 decks. The first incomplete rung was eight unknown rows (0/4). The 48 pair trials returned 46 unique planted pairs and two certified equivalence classes. All 24 pair controls were keyless. 0/4 top-rung full replays, 4 CPU caps, 2/2 keyless shuffles.",
+      "description": "Exact glyph trajectories fold supplied moves and test shared width-six rows in English and Finnish practice decks.",
+      "limits": "This is synthetic calibration with the complete source supplied. Capped searches leave key existence and uniqueness unresolved.",
+      "next": "Run the frozen W6 solver with five, six and seven rows withheld to locate the replay boundary.",
+      "evidence": [
+        {
+          "label": "Step 1828 report",
+          "path": "notes/LADDER6_20261126.md"
+        },
+        {
+          "label": "Exact pair checks",
+          "path": "results/ladder6_1828_20261126/STAGE1.json"
+        },
+        {
+          "label": "Peeling ladder and controls",
+          "path": "results/ladder6_1828_20261126/STAGE2.json"
+        }
+      ]
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",
@@ -14465,6 +14492,6 @@
       "meaning": "No decisive test of this declared branch; broader variants remain possible."
     }
   },
-  "updated": "2026-11-24",
+  "updated": "2026-11-26",
   "version": 1
 }

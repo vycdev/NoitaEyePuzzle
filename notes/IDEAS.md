@@ -1,3 +1,122 @@
+<!-- LADDER6_1828 -->
+## Daily summary — November 26, 2026, step 1828
+
+We tested how many sets of card moves a puzzle solver could recover together when it already knew the practice text and starting deck.
+It proved 46 of the 48 pairs unique and found replayable alternatives for the other two.
+With four move rows hidden, it reproduced all the messages on 4 of four decks.
+With every used move hidden, it reproduced all the messages on 0 of four decks, and the shuffled texts produced no key.
+The next test will hide five, six and seven moves to find where the search first stalls.
+
+## Step 1828 · Six-card move-row ladder
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1828-REPLAY | Check prior test overlap and verify every opened key and the earlier one-row counts. | PASS. 36 full message replays and four one-row counts reproduced. [Checks](../results/ladder6_1828_20261126/STAGE0.json) |
+| 1828-PAIRS | Withhold 48 pairs of W6 move rows and test both floor letter shuffles. | PASS. 46 unique, two certified equivalent, zero CPU caps and all 24 shuffles keyless. [Pair receipt](../results/ladder6_1828_20261126/STAGE1.json) |
+| 1828-LADDER | Branch on exact projected choices from four withheld rows to all used rows. | The highest rung with a full replay was four unknown rows, 4/4 decks. The first incomplete rung was eight unknown rows (0/4). [Report](LADDER6_20261126.md) |
+| 1828-TRACKED | W6, 83 cards, reset and sites given, all 1,027 letters supplied. | 0/4 top-rung full replays, 4 CPU caps, 2/2 keyless shuffles. Stage 3 stayed closed after the opened top-rung gate. No fresh decks or reset-withheld trials ran. [Tracked row](../results/ladder6_1828_20261126/TRACKED_ROWS.json) |
+
+NEXT: Run the frozen W6 solver with five, six and seven rows withheld to locate the replay boundary.
+
+<!-- END_LADDER6_1828 -->
+
+<!-- FOLDED1828 notes/pending/step1822_IDEAS_ROWS.md 99c6cec212a0ba19847fb6352ff943107fc6edecbd48d30f8b6042ee2e4a6d60 -->
+
+## Step 1822 · L1249 reads with sites withheld at 720 letters
+
+Giving the earlier capped English deck more time on the right move recovered the entire practice text. Five of eight pilot decks read at 720 supplied letters, and the fresh panel stopped at two of four after both English decks ended with a wrong move still held.
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1822-REPLAY | Verify 1817's code, rule and assets, then replay a known key and a matched shuffle. | PASS. 28 tracked pin records and 15 native assets matched. All nine messages replayed forward and backward, and the shuffle was proved keyless. [Precheck](../results/freesite8_1822_20261126/STAGE0.json) |
+| 1822-ORACLE | Give the rank-one wrong move on the capped 840-letter English deck the full frozen continuation. | SIGNAL for synthetic feasibility. Releasing only move 3 returned 1,027/1,027 in 1,118.70 reader CPU s. The key reproduced nine messages. [Grade](../results/freesite8_1822_20261126/STAGE1_GRADE.json) |
+| 1822-PILOT720 | Refit the sites-withheld reader from 720 letters and require 5/8 reads plus a keyless shuffle. | PASS. 5/8 reads, 1,025–1,027 correct, exact legal replay and keyless shuffle in 2,584.00 reader CPU s. One English deck capped with correct holds. The stage limit prevented two reader launches. [Grades](../results/freesite8_1822_20261126/STAGE2.json) |
+| 1822-FRESH720 | Try the same rule on two new English decks, two new Finnish decks and a matched shuffle. | UNCLEAR for fresh recovery. Finnish read 2/2 and English read 0/2 in 1,772.91 reader CPU s overall. Both English searches retained a wrong move in every attempted scope. The shuffle was proved keyless and the sealed handoff gate stayed closed. [Grades](../results/freesite8_1822_20261126/STAGE3.json) |
+| 1822-TRACKED | Eye-like L1249, 83 cards, 27 sites withheld, 720 supplied letters. | 5/8 pilot and 2/4 fresh at 1,500 reader CPU s per deck. [Report](FREESITE8_20261126.md) |
+
+<!-- FOLDED1828 notes/pending/step1827_IDEAS_ROWS.md 544c7bb53da7ffd6d808d0008e6c853a301b5c189da773e9b53a218ec15e6cef -->
+
+# Step 1827 · HEADERIN1827
+
+When the first Eye glyph is treated as an encrypted letter under a common reset, free moves have an exact survival bound of 83⁻⁸, and L1249 and W4 had the most practice survivors. The English L1249 calibration missed its interval and the return pilot failed, leaving the sampled width comparison provisional and the framing premise open.
+
+| Test | Tier | Result |
+| --- | ---: | --- |
+| 1827-REPLAY | 1 | Rebuilt all nine distinct first glyphs and all 36 opening lengths with five forks. Both full supplied-key fixtures and 1,000 independent full-versus-prefix trial replays passed. [Replay](../results/headerin_1827_20261126/STAGE0.json) · [Validation](../results/headerin_1827_20261126/VALIDATION.json) |
+| 1827-SURVIVAL | 1 | Conditional measurement, calibration miss. Book-weighted EN/FI survivals per 20,000 were L1249 34/16, W4 22/21, W6 1/0, W8 0/0, free 0/0. Fresh L1249 EN 69/60,000 fell below the frozen interval and FI 62/60,000 fell within it. Free has a separate exact bound 83⁻⁸. [Counts and intervals](../results/headerin_1827_20261126/STAGE1.json) |
+| 1827-PREMISE | 1 | UNPOWERED. INSIDE above cutoff 1/2/3/0 of 10 and matched OUTSIDE below cutoff 9/10/9/10 of 10 in EN L1249/W4 then FI L1249/W4 order. The Eye count stayed closed. [Pilot](../results/headerin_1827_20261126/PILOT.json) |
+| 1827-CLAUSE | 1 | With encrypted first glyphs and identical hidden openings, equate the first-move pull values at every site reached by tracing back the shared reads within each branch. W4 kept 22/21 and W6 1/0 of 20,000 EN/FI book-weighted draws. No readable Eye text appeared. [Report](HEADERIN_20261126.md) · [Clause](../results/headerin_1827_20261126/STAGE3.json) |
+
+<!-- FOLDED1828 notes/pending/step1829_IDEAS_ROWS.md 5bb341623e5cdc064bca40a3962fbb273bffa30b096fb8130d3b8b2b745a6e83 -->
+
+# Step 1829 · W4 reader budget
+
+The frozen reader recovered the Finnish practice message exactly, but none of the three English practice decks yielded readable text after roughly 900 CPU seconds each. Two English decks repeatedly hit the memory limit and the other stopped adding saved constraints, so the pilot did not qualify for a long job and the cause of the recovery limit remains open.
+
+| Test | Tier | Result |
+| --- | ---: | --- |
+| 1829-REBUILD | 1 | PASS. Six original inputs matched hashes. Four planted keys replayed all 36 messages. Both shuffles matched the archived prefix and suffix glyph counts. [Inputs](../results/budgetw4_1829_20261126/STAGE0.json) |
+| 1829-RESUME | 1 | PASS. Finnish 1,027/1,027 in 33.63 CPU s and five-card toy 162/162. Interruption restored a proposal and saved proofs and preserved the completed toy slice. [Controls](../results/budgetw4_1829_20261126/STAGE1.json) |
+| 1829-TRACKED | 1 | W4, 83 cards, supplied sites, 600/720 supplied letters. English 0/3 legal keys. CPU s 902.55/901.27/901.50 and peak RSS GiB 4.59/5.27/5.05 for 600 floor, 720 floor and 720 non-adjacent. Memory stops 0/4/5, with no new fixed rows or saved conflicts in the last third. NO-GO for long job. [Pilot](../results/budgetw4_1829_20261126/STAGE2.json) · [Report](BUDGETW4_20261126.md) |
+
+<!-- FOLDED1828 notes/pending/step1830_IDEAS_ROWS.md 932d66b44f4907a426633e2dbd36c5d15119e2a84b3a8f3ee2699923e69781fc -->
+
+## Step 1830 · Joint release at 720 with sites withheld
+
+The sealed 840-letter panel recovered two practice texts exactly, and its matched shuffle was proved keyless. Both 720-letter English searches reached the CPU cap after the evaluator freed every wrong hold, which kept the randomized and fresh tests closed.
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1830-REPLAY | Verify the frozen 1817 reader, the 1822 inputs and the 1820 origin seal, then replay the known key and grade the sealed panel. | PASS on pins and nine-message replay. Sealed grade 2/4 at 840, both 1,027/1,027 with exact legal replay. English 1 capped, Finnish 0 exhausted its scopes and the shuffle was proved keyless. [Grade](../results/freesite9_1830_20261126/GRADE1820.json) |
+| 1830-JOINT | Release both evaluator-identified wrong holds together on each opened English 720-letter miss. | 0/2 legal keys in 1,198.06 and 1,198.26 reader CPU s. Both continuations capped and remain unresolved. The extra-release, portfolio and fresh tests stayed gated. [Cost curve](../results/freesite9_1830_20261126/STAGE1.json) |
+| 1830-TRACKED | Eye-like L1249, 83 cards, 27 sites withheld, 720 supplied letters. | 0/2 joint oracle reads with a ceiling of 1,200 reader CPU s per deck. Zero portfolio or fresh attempts. [Report](FREESITE9_20261126.md) |
+
+<!-- FOLDED1828 notes/pending/step1831_IDEAS_ROWS.md aa121ba6763c198f881895b9193947e603cf30c2d4053a6a385e29d6b4fff75b -->
+
+# Step 1831 · Eye frame checksums
+
+All three planted checksums matched every message, but two of 200 practice sets produced a chance hit where the protocol allowed one. The run stopped before scoring the Eye glyphs, so the first- and last-glyph checksum and index hypotheses remain open.
+
+| Date and tier | Hypothesis | Test and predicted observation | Result |
+| --- | --- | --- | --- |
+| 2026-11-26 / Tier 1 / 1831-PLAIN | The first or last glyph is a fixed checksum, body glyph or message index. | Freeze 92,463 new whole-glyph rules across both endpoints. Require 5/9 matches, a menu-wide bound below 0.01 and at most 1/200 chance-hit practice sets. Omit the previous Fletcher component, which matched 0/9. | **UNCLEAR.** Bound 0.00334383. Three plants match 9/9 without unplanted hits. Practice 2/200, one at each endpoint. Eye scores and ranks stayed closed. [Report](FRAMESUM_20261126.md) |
+| 2026-11-26 / Tier 1 / 1831-SHARED | One additive constant completes the same checksum or index rule across the nine messages. | Freeze 92,464 whole-glyph rules, 6/9 bar, with a separate bound charging the constant. | **UNCLEAR.** Bound 0.00300743. Three plants match 9/9 at offset zero, with no unplanted hits. Practice 0/200. The joint control rule stopped Eye scoring after the plain-tier failure. [Controls](../results/framesum_1831_20261126/STAGE1.json) |
+
+<!-- FOLDED1828 notes/pending/step1832_IDEAS_ROWS.md 54f33ead85b9b61bce96d5dca41db067f69ca489c19ebd4d94bb2ff84c0d3780 -->
+
+# Step 1832 · Language-guided letters with sites withheld
+
+Neither English practice deck yielded readable text after the reader received up to 15 correct extra letters per message. The English model placed the correct letter in its top three at 16 of 18 positions, but the reader could not settle any candidate check and the supply result kept the pilot closed.
+
+| Step / tier | Hypothesis and test | Outcome |
+| --- | --- | --- |
+| 1832-MODELS / Tier 1 | Audit disjoint public books and freeze 27-symbol character models. Replay the known key across nine messages. | PASS. Held-out English 2.738 bits per symbol, 46.47% top 1, 81.66% top 5. Finnish 2.930, 37.05%, 79.52%. Nine replays, 1,027 letters. [Model freeze](../results/langsearch_1832_20261126/MODELS.json) |
+| 1832-SUPPLY / Tier 1 | With 27 sites withheld, extend two opened English decks from 720 letters to 810 and 855 using public-source oracle letters. Keep 720-letter proposals and the unchanged reader release rule. | UNCLEAR. All four trials capped within 450 reader CPU s each, 1,787.70 total. No keys. [Power receipt](../results/langsearch_1832_20261126/STAGE1.json) |
+| 1832-RANK / Tier 1 | Rank each of 18 first-hidden positions and check all candidates against exact card paths with guessed holds open. | English top 3 at 16/18 before and after. Finnish comparator 7/18. All 486 checks unresolved in 284.03 reader CPU s. [Power receipt](../results/langsearch_1832_20261126/STAGE1.json) |
+| 1832-TRACKED / Tier 1 | Eye-like L1249, 83 cards, 27 sites withheld, 720 supplied letters. | 0/2 oracle reads at either extension. Five-case pilot and fresh panel gated. No model commitments or Eye access. [Report](LANGSEARCH_20261126.md) |
+
+<!-- FOLDED1828 notes/pending/step1833_IDEAS_ROWS.md e7d1603aae21b87791a84a6b0bd58d6e67c74aeed0dcf6f41f5b86ad0ad8335a -->
+
+# Step 1833 · Eye frame checksums
+
+The repaired menu passed all three planted tests and flagged none of 200 fresh or 200 historical practice sets. Neither Eye endpoint met the checksum or index bar, so this screen gives the solver lanes no naming or framing constraint.
+
+| Date and tier | Hypothesis | Test and predicted observation | Result |
+| --- | --- | --- | --- |
+| 2026-11-26 / Tier 1 / 1833-PLAIN | The first or last glyph follows a fixed checksum, lookup or index rule. | Use the archive packing and merge aliases on random bodies before drawing the practice sets. Require 5/9 and a menu-wide expected false count under 0.01. | **NOTHING.** 412 distinct vectors, 551 plain endpoint comparisons, bound 1.99264 × 10⁻⁵. Eye maxima 2/9 first and 1/9 last. [Report](FRAMESUM2_20261126.md) |
+| 2026-11-26 / Tier 1 / 1833-SHARED | One shared additive constant completes a fixed rule across the nine messages. | Require 6/9, charge every offset in the chance bound, and choose the offset again under each of the exact frame permutations. | **NOTHING.** 552 shared endpoint comparisons, bound 1.55116 × 10⁻⁵. Eye maxima 3/9 at both ends. Three plants matched 9/9, while fresh and historical practice hit 0/200 each across both tiers. [Receipts](../results/framesum2_1833_20261126/STAGE2.json) |
+
+<!-- FOLDED1828 notes/pending/step1834_IDEAS_ROWS.md 458b06a80015b2ef7ec71977df8b46b53abb805b5757355acc0fd362cbfed498 -->
+
+# Step 1834 · Tier 1
+
+| Step | Question | Test | Result | Receipt |
+| --- | --- | --- | --- | --- |
+| 1834 / Tier 1 | Can glyph growth and short returns identify the number of used letters in the leading practice family? | Freeze before 5,760 references and two 200-deck pilots at 20, 24, 27, 30 and 36 used letters. Match the opening tree and retain natural zero doubles. | **UNCLEAR / UNPOWERED.** The point bar passed 2/20 cells with all features and 1/20 with returns. Both exclusion bars passed 0/4 true-27 cells for either estimator. The Eye CSV stayed closed. | [Report](ALPHASIZE_20261126.md) · [Power](../results/alphasize_1834_20261126/STAGE2.json) |
+| 1834 / Tier 1 | How sensitive is the count estimate to the source book at fixed size and key? | 200 paired comparisons, two audited books per language. | Changes above three letters on 86/200 and 78/200 pairs, with a maximum of 16 for both estimators. | [Paired comparisons](../results/alphasize_1834_20261126/STAGE2.json) |
+
+Neither glyph estimator could reliably tell practice alphabets apart, and changing books while holding the key and used count fixed sometimes moved the estimate by 16 letters. The Eye text was left unread, so lanes 1–2 can keep using 27 in practice and the actual count remains open.
+
 <!-- SELFEXT_1825 -->
 ## Daily summary — November 26, 2026, step 1825
 

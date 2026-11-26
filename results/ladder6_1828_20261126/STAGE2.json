@@ -1,0 +1,3219 @@
+{
+  "awake_seconds": 10305.983,
+  "controls_without_key": true,
+  "cpu_seconds": 8443.247,
+  "remaining_awake_seconds": 2294.017,
+  "status": "FAIL",
+  "top_replays": 0,
+  "trials": [
+    {
+      "anchored_arcs": {
+        "18": 2,
+        "19": 0,
+        "26": 4,
+        "4": 5
+      },
+      "budget_cpu_seconds": 300,
+      "case": "ladder-4-w6-en",
+      "cpu_seconds": 9.852678000000001,
+      "forced_rows": [],
+      "free_bytes_before_launch": 125337600000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 2893,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        4,
+        19,
+        18
+      ],
+      "peak_rss_bytes": 182272000,
+      "projections": {
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 1
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 53259,
+        "path": "generated/ladder6_1828/ladder-4-w6-en.request.json",
+        "sha256": "140da84d808a4ac9bc72e9db4c23807f5df32e917fc7a84b0914080adb18a6ea"
+      },
+      "rounds": 33,
+      "row_candidate_upper_bounds": {
+        "18": 84737061,
+        "19": 101317733390,
+        "26": 76446449,
+        "4": 69007553616
+      },
+      "rows_left": 0,
+      "rung": "4",
+      "status": "SOLVED",
+      "tag": "w6-en",
+      "withheld": [
+        26,
+        4,
+        19,
+        18
+      ],
+      "witnesses": [
+        {
+          "changed_from_plant": [],
+          "moves": {
+            "18": [
+              [
+                0,
+                13
+              ],
+              [
+                13,
+                50
+              ],
+              [
+                44,
+                81
+              ],
+              [
+                50,
+                63
+              ],
+              [
+                63,
+                0
+              ],
+              [
+                81,
+                44
+              ]
+            ],
+            "19": [
+              [
+                0,
+                5
+              ],
+              [
+                5,
+                30
+              ],
+              [
+                30,
+                73
+              ],
+              [
+                44,
+                48
+              ],
+              [
+                48,
+                0
+              ],
+              [
+                73,
+                44
+              ]
+            ],
+            "26": [
+              [
+                8,
+                32
+              ],
+              [
+                32,
+                56
+              ],
+              [
+                40,
+                58
+              ],
+              [
+                41,
+                8
+              ],
+              [
+                56,
+                41
+              ],
+              [
+                58,
+                40
+              ]
+            ],
+            "4": [
+              [
+                12,
+                31
+              ],
+              [
+                31,
+                74
+              ],
+              [
+                36,
+                72
+              ],
+              [
+                48,
+                12
+              ],
+              [
+                72,
+                36
+              ],
+              [
+                74,
+                48
+              ]
+            ]
+          },
+          "replay": {
+            "decoded": true,
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          }
+        }
+      ],
+      "worker_awake_seconds": 11.71707,
+      "worker_cpu_seconds": 11.381474
+    },
+    {
+      "anchored_arcs": {
+        "19": 2,
+        "26": 12,
+        "4": 5,
+        "8": 3
+      },
+      "budget_cpu_seconds": 300,
+      "case": "ladder-4-w6-fi",
+      "cpu_seconds": 8.561496,
+      "forced_rows": [
+        4
+      ],
+      "free_bytes_before_launch": 125337600000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 4874,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        8,
+        19
+      ],
+      "peak_rss_bytes": 180355072,
+      "projections": {
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": true,
+          "proof": "joint SAT",
+          "verified_candidates": 1
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 53254,
+        "path": "generated/ladder6_1828/ladder-4-w6-fi.request.json",
+        "sha256": "dc4e695594d5b05492bc8cc55b71df7ad44810bc38f4df177ee90b71008b383f"
+      },
+      "rounds": 27,
+      "row_candidate_upper_bounds": {
+        "19": 84737061,
+        "26": 38534772242,
+        "4": 1,
+        "8": 80704715405
+      },
+      "rows_left": 0,
+      "rung": "4",
+      "status": "SOLVED",
+      "tag": "w6-fi",
+      "withheld": [
+        26,
+        8,
+        19,
+        4
+      ],
+      "witnesses": [
+        {
+          "changed_from_plant": [],
+          "moves": {
+            "19": [
+              [
+                12,
+                77
+              ],
+              [
+                23,
+                60
+              ],
+              [
+                43,
+                12
+              ],
+              [
+                49,
+                43
+              ],
+              [
+                60,
+                49
+              ],
+              [
+                77,
+                23
+              ]
+            ],
+            "26": [
+              [
+                15,
+                45
+              ],
+              [
+                18,
+                53
+              ],
+              [
+                36,
+                69
+              ],
+              [
+                45,
+                15
+              ],
+              [
+                53,
+                18
+              ],
+              [
+                69,
+                36
+              ]
+            ],
+            "4": [
+              [
+                4,
+                59
+              ],
+              [
+                49,
+                68
+              ],
+              [
+                54,
+                4
+              ],
+              [
+                59,
+                49
+              ],
+              [
+                68,
+                80
+              ],
+              [
+                80,
+                54
+              ]
+            ],
+            "8": [
+              [
+                1,
+                78
+              ],
+              [
+                10,
+                17
+              ],
+              [
+                14,
+                10
+              ],
+              [
+                17,
+                81
+              ],
+              [
+                78,
+                14
+              ],
+              [
+                81,
+                1
+              ]
+            ]
+          },
+          "replay": {
+            "decoded": true,
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          }
+        }
+      ],
+      "worker_awake_seconds": 10.413163,
+      "worker_cpu_seconds": 10.078083
+    },
+    {
+      "anchored_arcs": {
+        "14": 2,
+        "19": 4,
+        "26": 7,
+        "4": 11
+      },
+      "budget_cpu_seconds": 300,
+      "case": "ladder-4-dev-en",
+      "cpu_seconds": 9.472258,
+      "forced_rows": [
+        14
+      ],
+      "free_bytes_before_launch": 125337600000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 3528,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        4,
+        19
+      ],
+      "peak_rss_bytes": 171278336,
+      "projections": {
+        "14": {
+          "complete": true,
+          "proof": "joint SAT",
+          "verified_candidates": 1
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 53254,
+        "path": "generated/ladder6_1828/ladder-4-dev-en.request.json",
+        "sha256": "b38656d17c1e20aae9d748b7e3115142c215e71018e881412df05ccc6ae7d774"
+      },
+      "rounds": 32,
+      "row_candidate_upper_bounds": {
+        "14": 1,
+        "19": 74665445934,
+        "26": 58758602286,
+        "4": 42028319503
+      },
+      "rows_left": 0,
+      "rung": "4",
+      "status": "SOLVED",
+      "tag": "dev-en",
+      "withheld": [
+        26,
+        4,
+        19,
+        14
+      ],
+      "witnesses": [
+        {
+          "changed_from_plant": [],
+          "moves": {
+            "14": [
+              [
+                28,
+                66
+              ],
+              [
+                45,
+                49
+              ],
+              [
+                46,
+                45
+              ],
+              [
+                49,
+                67
+              ],
+              [
+                66,
+                46
+              ],
+              [
+                67,
+                28
+              ]
+            ],
+            "19": [
+              [
+                15,
+                76
+              ],
+              [
+                42,
+                67
+              ],
+              [
+                61,
+                69
+              ],
+              [
+                67,
+                42
+              ],
+              [
+                69,
+                15
+              ],
+              [
+                76,
+                61
+              ]
+            ],
+            "26": [
+              [
+                9,
+                46
+              ],
+              [
+                25,
+                39
+              ],
+              [
+                39,
+                64
+              ],
+              [
+                46,
+                58
+              ],
+              [
+                58,
+                25
+              ],
+              [
+                64,
+                9
+              ]
+            ],
+            "4": [
+              [
+                6,
+                73
+              ],
+              [
+                10,
+                33
+              ],
+              [
+                18,
+                6
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                33,
+                32
+              ],
+              [
+                73,
+                18
+              ]
+            ]
+          },
+          "replay": {
+            "decoded": true,
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          }
+        }
+      ],
+      "worker_awake_seconds": 11.304664,
+      "worker_cpu_seconds": 10.993165
+    },
+    {
+      "anchored_arcs": {
+        "19": 18,
+        "26": 25,
+        "4": 24,
+        "8": 26
+      },
+      "budget_cpu_seconds": 300,
+      "case": "ladder-4-dev-fi",
+      "cpu_seconds": 0.7827389999999999,
+      "forced_rows": [
+        4,
+        8,
+        19,
+        26
+      ],
+      "free_bytes_before_launch": 125337600000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 783,
+      "max_sampled_threads": 1,
+      "open_rows": [],
+      "peak_rss_bytes": 86458368,
+      "projections": {
+        "19": {
+          "complete": true,
+          "proof": "joint SAT",
+          "verified_candidates": 1
+        },
+        "26": {
+          "complete": true,
+          "proof": "joint SAT",
+          "verified_candidates": 1
+        },
+        "4": {
+          "complete": true,
+          "proof": "joint SAT",
+          "verified_candidates": 1
+        },
+        "8": {
+          "complete": true,
+          "proof": "joint SAT",
+          "verified_candidates": 1
+        }
+      },
+      "request": {
+        "bytes": 53191,
+        "path": "generated/ladder6_1828/ladder-4-dev-fi.request.json",
+        "sha256": "e5f50939e19d04d59a61ba34381d0e4913ba2cbd6266c20199eae6e6dd4d0226"
+      },
+      "rounds": 12,
+      "row_candidate_upper_bounds": {
+        "19": 1,
+        "26": 1,
+        "4": 1,
+        "8": 1
+      },
+      "rows_left": 0,
+      "rung": "4",
+      "status": "SOLVED",
+      "tag": "dev-fi",
+      "withheld": [
+        26,
+        8,
+        19,
+        4
+      ],
+      "witnesses": [
+        {
+          "changed_from_plant": [],
+          "moves": {
+            "19": [
+              [
+                6,
+                10
+              ],
+              [
+                8,
+                41
+              ],
+              [
+                10,
+                46
+              ],
+              [
+                19,
+                8
+              ],
+              [
+                41,
+                19
+              ],
+              [
+                46,
+                6
+              ]
+            ],
+            "26": [
+              [
+                1,
+                32
+              ],
+              [
+                11,
+                77
+              ],
+              [
+                32,
+                33
+              ],
+              [
+                33,
+                11
+              ],
+              [
+                77,
+                81
+              ],
+              [
+                81,
+                1
+              ]
+            ],
+            "4": [
+              [
+                9,
+                50
+              ],
+              [
+                32,
+                9
+              ],
+              [
+                48,
+                60
+              ],
+              [
+                50,
+                68
+              ],
+              [
+                60,
+                48
+              ],
+              [
+                68,
+                32
+              ]
+            ],
+            "8": [
+              [
+                25,
+                55
+              ],
+              [
+                42,
+                25
+              ],
+              [
+                43,
+                42
+              ],
+              [
+                46,
+                59
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                59,
+                43
+              ]
+            ]
+          },
+          "replay": {
+            "decoded": true,
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          }
+        }
+      ],
+      "worker_awake_seconds": 2.680784,
+      "worker_cpu_seconds": 2.288312
+    },
+    {
+      "anchored_arcs": {
+        "13": 0,
+        "14": 0,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "26": 0,
+        "4": 4,
+        "8": 0
+      },
+      "budget_cpu_seconds": 300,
+      "case": "ladder-8-w6-en",
+      "cpu_seconds": 297.80650099999997,
+      "forced_rows": [],
+      "free_bytes_before_launch": 125337600000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        4,
+        19,
+        18,
+        17,
+        14,
+        8,
+        13
+      ],
+      "peak_rss_bytes": 371703808,
+      "projections": {
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "17": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 48491,
+        "path": "generated/ladder6_1828/ladder-8-w6-en.request.json",
+        "sha256": "319368620d45ea5b683bf0efe0c4a7d54733f6e63018a58f8c5945aec07371d4"
+      },
+      "rounds": 544,
+      "row_candidate_upper_bounds": {
+        "13": 101317733390,
+        "14": 101317733390,
+        "17": 101317733390,
+        "18": 94009356946,
+        "19": 101317733390,
+        "26": 101317733390,
+        "4": 74665445934,
+        "8": 101317733390
+      },
+      "rows_left": 8,
+      "rung": "8",
+      "status": "CPU_CAP",
+      "tag": "w6-en",
+      "withheld": [
+        26,
+        4,
+        19,
+        18,
+        17,
+        14,
+        8,
+        13
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 303.269313,
+      "worker_cpu_seconds": 300.20841
+    },
+    {
+      "anchored_arcs": {
+        "11": 1,
+        "13": 1,
+        "18": 0,
+        "19": 0,
+        "20": 2,
+        "26": 1,
+        "4": 0,
+        "8": 1
+      },
+      "budget_cpu_seconds": 300,
+      "case": "ladder-8-w6-fi",
+      "cpu_seconds": 298.635648,
+      "forced_rows": [],
+      "free_bytes_before_launch": 125337600000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        11,
+        20
+      ],
+      "peak_rss_bytes": 360562688,
+      "projections": {
+        "11": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "20": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 48486,
+        "path": "generated/ladder6_1828/ladder-8-w6-fi.request.json",
+        "sha256": "d1a3befb9729a83bef0a0a1362364ec2f6b57f3dcee9d1566f4547782a3987c4"
+      },
+      "rounds": 450,
+      "row_candidate_upper_bounds": {
+        "11": 94009356946,
+        "13": 94009356946,
+        "18": 101317733390,
+        "19": 101317733390,
+        "20": 84737061,
+        "26": 94009356946,
+        "4": 101317733390,
+        "8": 94009356946
+      },
+      "rows_left": 8,
+      "rung": "8",
+      "status": "CPU_CAP",
+      "tag": "w6-fi",
+      "withheld": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        11,
+        20
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 302.384937,
+      "worker_cpu_seconds": 300.202345
+    },
+    {
+      "anchored_arcs": {
+        "13": 0,
+        "14": 1,
+        "18": 1,
+        "19": 0,
+        "26": 3,
+        "4": 9,
+        "7": 1,
+        "8": 1
+      },
+      "budget_cpu_seconds": 300,
+      "case": "ladder-8-dev-en",
+      "cpu_seconds": 297.996891,
+      "forced_rows": [],
+      "free_bytes_before_launch": 125337600000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        4,
+        19,
+        14,
+        7,
+        8,
+        13,
+        18
+      ],
+      "peak_rss_bytes": 354582528,
+      "projections": {
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "7": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 48486,
+        "path": "generated/ladder6_1828/ladder-8-dev-en.request.json",
+        "sha256": "cf6fc7ea9cec22c1f2bb6dad48628ec337f4c7f4df1c5a6c5dfcc6648e9009c4"
+      },
+      "rounds": 452,
+      "row_candidate_upper_bounds": {
+        "13": 101317733390,
+        "14": 94009356946,
+        "18": 94009356946,
+        "19": 101317733390,
+        "26": 80704715405,
+        "4": 49810731890,
+        "7": 94009356946,
+        "8": 94009356946
+      },
+      "rows_left": 8,
+      "rung": "8",
+      "status": "CPU_CAP",
+      "tag": "dev-en",
+      "withheld": [
+        26,
+        4,
+        19,
+        14,
+        7,
+        8,
+        13,
+        18
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 302.048523,
+      "worker_cpu_seconds": 300.1962
+    },
+    {
+      "anchored_arcs": {
+        "10": 2,
+        "13": 1,
+        "14": 1,
+        "18": 1,
+        "19": 2,
+        "26": 2,
+        "4": 1,
+        "8": 4
+      },
+      "budget_cpu_seconds": 300,
+      "case": "ladder-8-dev-fi",
+      "cpu_seconds": 297.13694,
+      "forced_rows": [],
+      "free_bytes_before_launch": 125337600000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        10,
+        14
+      ],
+      "peak_rss_bytes": 343064576,
+      "projections": {
+        "10": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 48423,
+        "path": "generated/ladder6_1828/ladder-8-dev-fi.request.json",
+        "sha256": "6ec6653990d5f6eb54bb037d845f14c5fe89960364a6e5c9e21658458aff4d08"
+      },
+      "rounds": 420,
+      "row_candidate_upper_bounds": {
+        "10": 87145655005,
+        "13": 94009356946,
+        "14": 94009356946,
+        "18": 94009356946,
+        "19": 87145655005,
+        "26": 87145655005,
+        "4": 94009356946,
+        "8": 74665445934
+      },
+      "rows_left": 8,
+      "rung": "8",
+      "status": "CPU_CAP",
+      "tag": "dev-fi",
+      "withheld": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        10,
+        14
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 302.675757,
+      "worker_cpu_seconds": 300.185768
+    },
+    {
+      "anchored_arcs": {
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "2": 0,
+        "26": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      },
+      "budget_cpu_seconds": 900,
+      "case": "ladder-16-w6-en",
+      "cpu_seconds": 898.233975,
+      "forced_rows": [],
+      "free_bytes_before_launch": 124928000000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        4,
+        19,
+        18,
+        17,
+        14,
+        8,
+        13,
+        7,
+        3,
+        11,
+        2,
+        15,
+        12,
+        5,
+        6
+      ],
+      "peak_rss_bytes": 533168128,
+      "projections": {
+        "11": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "12": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "15": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "17": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "2": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "3": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "5": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "6": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "7": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 38955,
+        "path": "generated/ladder6_1828/ladder-16-w6-en.request.json",
+        "sha256": "35745f6aa58f28fc040ff8c5c30655fa4e78c866d564e9e4228514da6878ead9"
+      },
+      "rounds": 2127,
+      "row_candidate_upper_bounds": {
+        "11": 101317733390,
+        "12": 101317733390,
+        "13": 101317733390,
+        "14": 101317733390,
+        "15": 101317733390,
+        "17": 101317733390,
+        "18": 101317733390,
+        "19": 101317733390,
+        "2": 101317733390,
+        "26": 101317733390,
+        "3": 94009356946,
+        "4": 101317733390,
+        "5": 101317733390,
+        "6": 101317733390,
+        "7": 101317733390,
+        "8": 101317733390
+      },
+      "rows_left": 16,
+      "rung": "16",
+      "status": "CPU_CAP",
+      "tag": "w6-en",
+      "withheld": [
+        26,
+        4,
+        19,
+        18,
+        17,
+        14,
+        8,
+        13,
+        7,
+        3,
+        11,
+        2,
+        15,
+        12,
+        5,
+        6
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 907.024494,
+      "worker_cpu_seconds": 900.570133
+    },
+    {
+      "anchored_arcs": {
+        "10": 0,
+        "11": 0,
+        "12": 1,
+        "13": 0,
+        "14": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "24": 0,
+        "26": 0,
+        "4": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "budget_cpu_seconds": 900,
+      "case": "ladder-16-w6-fi",
+      "cpu_seconds": 897.943439,
+      "forced_rows": [],
+      "free_bytes_before_launch": 124928000000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        11,
+        20,
+        12,
+        10,
+        14,
+        7,
+        21,
+        9,
+        24,
+        17
+      ],
+      "peak_rss_bytes": 565542912,
+      "projections": {
+        "10": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "11": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "12": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "17": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "20": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "21": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "24": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "7": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "9": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 38950,
+        "path": "generated/ladder6_1828/ladder-16-w6-fi.request.json",
+        "sha256": "443af3221a4d81ac775e4d5c74e05fb21a9a12b4e7c9c898f952b080feda29c5"
+      },
+      "rounds": 2292,
+      "row_candidate_upper_bounds": {
+        "10": 101317733390,
+        "11": 101317733390,
+        "12": 94009356946,
+        "13": 101317733390,
+        "14": 101317733390,
+        "17": 101317733390,
+        "18": 101317733390,
+        "19": 101317733390,
+        "20": 101317733390,
+        "21": 101317733390,
+        "24": 101317733390,
+        "26": 101317733390,
+        "4": 101317733390,
+        "7": 101317733390,
+        "8": 101317733390,
+        "9": 101317733390
+      },
+      "rows_left": 16,
+      "rung": "16",
+      "status": "CPU_CAP",
+      "tag": "w6-fi",
+      "withheld": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        11,
+        20,
+        12,
+        10,
+        14,
+        7,
+        21,
+        9,
+        24,
+        17
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 906.60094,
+      "worker_cpu_seconds": 900.562088
+    },
+    {
+      "anchored_arcs": {
+        "11": 1,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "2": 0,
+        "20": 0,
+        "24": 0,
+        "26": 1,
+        "3": 1,
+        "4": 3,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      },
+      "budget_cpu_seconds": 900,
+      "case": "ladder-16-dev-en",
+      "cpu_seconds": 898.73471,
+      "forced_rows": [],
+      "free_bytes_before_launch": 124928000000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        4,
+        19,
+        14,
+        7,
+        8,
+        13,
+        18,
+        17,
+        3,
+        11,
+        20,
+        12,
+        6,
+        24,
+        2
+      ],
+      "peak_rss_bytes": 562921472,
+      "projections": {
+        "11": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "12": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "17": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "2": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "20": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "24": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "3": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "6": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "7": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 38950,
+        "path": "generated/ladder6_1828/ladder-16-dev-en.request.json",
+        "sha256": "095c495f5a6711b3801e3c487ca28e1a48117ea0f0774fb2e4b699d33a5e5e16"
+      },
+      "rounds": 2517,
+      "row_candidate_upper_bounds": {
+        "11": 94009356946,
+        "12": 101317733390,
+        "13": 101317733390,
+        "14": 101317733390,
+        "17": 101317733390,
+        "18": 94009356946,
+        "19": 101317733390,
+        "2": 101317733390,
+        "20": 101317733390,
+        "24": 101317733390,
+        "26": 94009356946,
+        "3": 94009356946,
+        "4": 80704715405,
+        "6": 101317733390,
+        "7": 101317733390,
+        "8": 101317733390
+      },
+      "rows_left": 16,
+      "rung": "16",
+      "status": "CPU_CAP",
+      "tag": "dev-en",
+      "withheld": [
+        26,
+        4,
+        19,
+        14,
+        7,
+        8,
+        13,
+        18,
+        17,
+        3,
+        11,
+        20,
+        12,
+        6,
+        24,
+        2
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 906.201958,
+      "worker_cpu_seconds": 900.553055
+    },
+    {
+      "anchored_arcs": {
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "24": 0,
+        "26": 0,
+        "4": 0,
+        "7": 0,
+        "8": 1,
+        "9": 0
+      },
+      "budget_cpu_seconds": 900,
+      "case": "ladder-16-dev-fi",
+      "cpu_seconds": 898.782649,
+      "forced_rows": [],
+      "free_bytes_before_launch": 124928000000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        10,
+        14,
+        11,
+        20,
+        7,
+        12,
+        21,
+        9,
+        17,
+        24
+      ],
+      "peak_rss_bytes": 549191680,
+      "projections": {
+        "10": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "11": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "12": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "17": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "20": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "21": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "24": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "7": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "9": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 38887,
+        "path": "generated/ladder6_1828/ladder-16-dev-fi.request.json",
+        "sha256": "9ffcbdb51e775811973496697362612eb2d32f59bd95d0d3ca705a13a3a0103a"
+      },
+      "rounds": 2330,
+      "row_candidate_upper_bounds": {
+        "10": 101317733390,
+        "11": 101317733390,
+        "12": 101317733390,
+        "13": 101317733390,
+        "14": 101317733390,
+        "17": 101317733390,
+        "18": 101317733390,
+        "19": 101317733390,
+        "20": 101317733390,
+        "21": 101317733390,
+        "24": 101317733390,
+        "26": 101317733390,
+        "4": 101317733390,
+        "7": 101317733390,
+        "8": 94009356946,
+        "9": 101317733390
+      },
+      "rows_left": 16,
+      "rung": "16",
+      "status": "CPU_CAP",
+      "tag": "dev-fi",
+      "withheld": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        10,
+        14,
+        11,
+        20,
+        7,
+        12,
+        21,
+        9,
+        17,
+        24
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 907.236945,
+      "worker_cpu_seconds": 900.553634
+    },
+    {
+      "anchored_arcs": {
+        "1": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "2": 0,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "24": 0,
+        "26": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      },
+      "budget_cpu_seconds": 900,
+      "case": "ladder-all-w6-en",
+      "cpu_seconds": 898.095712,
+      "forced_rows": [],
+      "free_bytes_before_launch": 124928000000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        4,
+        19,
+        18,
+        17,
+        14,
+        8,
+        13,
+        7,
+        3,
+        11,
+        2,
+        15,
+        12,
+        5,
+        6,
+        20,
+        1,
+        24,
+        10,
+        21,
+        22
+      ],
+      "peak_rss_bytes": 710623232,
+      "projections": {
+        "1": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "10": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "11": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "12": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "15": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "17": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "2": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "20": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "21": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "22": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "24": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "3": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "5": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "6": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "7": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 31803,
+        "path": "generated/ladder6_1828/ladder-all-w6-en.request.json",
+        "sha256": "a84d56e3071d7bff011e377314dbd48baff90d967a55c5145b2e166b06ce4941"
+      },
+      "rounds": 2995,
+      "row_candidate_upper_bounds": {
+        "1": 101317733390,
+        "10": 101317733390,
+        "11": 101317733390,
+        "12": 101317733390,
+        "13": 101317733390,
+        "14": 101317733390,
+        "15": 101317733390,
+        "17": 101317733390,
+        "18": 101317733390,
+        "19": 101317733390,
+        "2": 101317733390,
+        "20": 101317733390,
+        "21": 101317733390,
+        "22": 101317733390,
+        "24": 101317733390,
+        "26": 101317733390,
+        "3": 94009356946,
+        "4": 101317733390,
+        "5": 101317733390,
+        "6": 101317733390,
+        "7": 101317733390,
+        "8": 101317733390
+      },
+      "rows_left": 22,
+      "rung": "all",
+      "status": "CPU_CAP",
+      "tag": "w6-en",
+      "withheld": [
+        26,
+        4,
+        19,
+        18,
+        17,
+        14,
+        8,
+        13,
+        7,
+        3,
+        11,
+        2,
+        15,
+        12,
+        5,
+        6,
+        20,
+        1,
+        24,
+        10,
+        21,
+        22
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 904.660643,
+      "worker_cpu_seconds": 900.586934
+    },
+    {
+      "anchored_arcs": {
+        "10": 0,
+        "11": 0,
+        "12": 1,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "2": 0,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "24": 0,
+        "26": 0,
+        "3": 0,
+        "4": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "budget_cpu_seconds": 900,
+      "case": "ladder-all-w6-fi",
+      "cpu_seconds": 898.899901,
+      "forced_rows": [],
+      "free_bytes_before_launch": 124928000000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        11,
+        20,
+        12,
+        10,
+        14,
+        7,
+        21,
+        9,
+        24,
+        17,
+        3,
+        15,
+        22,
+        2,
+        6
+      ],
+      "peak_rss_bytes": 712343552,
+      "projections": {
+        "10": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "11": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "12": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "15": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "17": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "2": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "20": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "21": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "22": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "24": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "3": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "6": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "7": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "9": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 32990,
+        "path": "generated/ladder6_1828/ladder-all-w6-fi.request.json",
+        "sha256": "00557b5785dc0d15a91a5b49d56c4b70e26978bd813c6d5773193d80ed5b15b1"
+      },
+      "rounds": 2976,
+      "row_candidate_upper_bounds": {
+        "10": 101317733390,
+        "11": 101317733390,
+        "12": 94009356946,
+        "13": 101317733390,
+        "14": 101317733390,
+        "15": 101317733390,
+        "17": 101317733390,
+        "18": 101317733390,
+        "19": 101317733390,
+        "2": 101317733390,
+        "20": 101317733390,
+        "21": 101317733390,
+        "22": 101317733390,
+        "24": 101317733390,
+        "26": 101317733390,
+        "3": 101317733390,
+        "4": 101317733390,
+        "6": 101317733390,
+        "7": 101317733390,
+        "8": 101317733390,
+        "9": 101317733390
+      },
+      "rows_left": 21,
+      "rung": "all",
+      "status": "CPU_CAP",
+      "tag": "w6-fi",
+      "withheld": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        11,
+        20,
+        12,
+        10,
+        14,
+        7,
+        21,
+        9,
+        24,
+        17,
+        3,
+        15,
+        22,
+        2,
+        6
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 906.03937,
+      "worker_cpu_seconds": 900.620809
+    },
+    {
+      "anchored_arcs": {
+        "1": 0,
+        "10": 0,
+        "11": 1,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "2": 0,
+        "20": 0,
+        "21": 0,
+        "22": 1,
+        "23": 0,
+        "24": 0,
+        "26": 1,
+        "3": 1,
+        "4": 2,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "budget_cpu_seconds": 900,
+      "case": "ladder-all-dev-en",
+      "cpu_seconds": 898.27855,
+      "forced_rows": [],
+      "free_bytes_before_launch": 124928000000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        4,
+        19,
+        14,
+        7,
+        8,
+        13,
+        18,
+        17,
+        3,
+        11,
+        20,
+        12,
+        6,
+        24,
+        2,
+        9,
+        22,
+        23,
+        10,
+        1,
+        5,
+        15,
+        21
+      ],
+      "peak_rss_bytes": 709050368,
+      "projections": {
+        "1": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "10": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "11": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "12": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "15": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "17": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "2": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "20": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "21": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "22": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "23": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "24": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "3": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "5": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "6": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "7": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "9": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 29414,
+        "path": "generated/ladder6_1828/ladder-all-dev-en.request.json",
+        "sha256": "f54b74009c2237ae898de205ce4864f3db538848b0f297f28224d19a398e8704"
+      },
+      "rounds": 3383,
+      "row_candidate_upper_bounds": {
+        "1": 101317733390,
+        "10": 101317733390,
+        "11": 94009356946,
+        "12": 101317733390,
+        "13": 101317733390,
+        "14": 101317733390,
+        "15": 101317733390,
+        "17": 101317733390,
+        "18": 94009356946,
+        "19": 101317733390,
+        "2": 101317733390,
+        "20": 101317733390,
+        "21": 101317733390,
+        "22": 94009356946,
+        "23": 101317733390,
+        "24": 101317733390,
+        "26": 94009356946,
+        "3": 94009356946,
+        "4": 87145655005,
+        "5": 101317733390,
+        "6": 101317733390,
+        "7": 101317733390,
+        "8": 101317733390,
+        "9": 101317733390
+      },
+      "rows_left": 24,
+      "rung": "all",
+      "status": "CPU_CAP",
+      "tag": "dev-en",
+      "withheld": [
+        26,
+        4,
+        19,
+        14,
+        7,
+        8,
+        13,
+        18,
+        17,
+        3,
+        11,
+        20,
+        12,
+        6,
+        24,
+        2,
+        9,
+        22,
+        23,
+        10,
+        1,
+        5,
+        15,
+        21
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 905.686127,
+      "worker_cpu_seconds": 900.566742
+    },
+    {
+      "anchored_arcs": {
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "24": 0,
+        "26": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "7": 0,
+        "8": 1,
+        "9": 0
+      },
+      "budget_cpu_seconds": 900,
+      "case": "ladder-all-dev-fi",
+      "cpu_seconds": 897.907016,
+      "forced_rows": [],
+      "free_bytes_before_launch": 124928000000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        10,
+        14,
+        11,
+        20,
+        7,
+        12,
+        21,
+        9,
+        17,
+        24,
+        3,
+        5,
+        15
+      ],
+      "peak_rss_bytes": 579026944,
+      "projections": {
+        "10": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "11": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "12": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "15": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "17": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "20": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "21": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "24": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "3": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "5": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "7": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        },
+        "9": {
+          "complete": false,
+          "proof": "joint SAT",
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 35311,
+        "path": "generated/ladder6_1828/ladder-all-dev-fi.request.json",
+        "sha256": "d3b5b0230cad84fdddd45ec79c74ba1c6ab801d22ab376af3a5220f5c84756ce"
+      },
+      "rounds": 2830,
+      "row_candidate_upper_bounds": {
+        "10": 101317733390,
+        "11": 101317733390,
+        "12": 101317733390,
+        "13": 101317733390,
+        "14": 101317733390,
+        "15": 101317733390,
+        "17": 101317733390,
+        "18": 101317733390,
+        "19": 101317733390,
+        "20": 101317733390,
+        "21": 101317733390,
+        "24": 101317733390,
+        "26": 101317733390,
+        "3": 101317733390,
+        "4": 101317733390,
+        "5": 101317733390,
+        "7": 101317733390,
+        "8": 94009356946,
+        "9": 101317733390
+      },
+      "rows_left": 19,
+      "rung": "all",
+      "status": "CPU_CAP",
+      "tag": "dev-fi",
+      "withheld": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        10,
+        14,
+        11,
+        20,
+        7,
+        12,
+        21,
+        9,
+        17,
+        24,
+        3,
+        5,
+        15
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 905.895929,
+      "worker_cpu_seconds": 900.59675
+    },
+    {
+      "anchored_arcs": {
+        "1": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "2": 0,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "24": 0,
+        "26": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      },
+      "budget_cpu_seconds": 900,
+      "case": "ladder-all-w6-en-shuffle",
+      "cpu_seconds": 0.040272000000000086,
+      "forced_rows": [],
+      "free_bytes_before_launch": 124928000000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        4,
+        19,
+        18,
+        17,
+        14,
+        8,
+        13,
+        7,
+        3,
+        11,
+        2,
+        15,
+        12,
+        5,
+        6,
+        20,
+        1,
+        24,
+        10,
+        21,
+        22
+      ],
+      "peak_rss_bytes": 60555264,
+      "projections": {
+        "1": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "10": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "11": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "12": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "15": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "17": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "2": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "20": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "21": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "22": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "24": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "3": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "5": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "6": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "7": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 31803,
+        "path": "generated/ladder6_1828/ladder-all-w6-en-shuffle.request.json",
+        "sha256": "99624b3dbc8b8cd52741f6acdf4d2bb15a5f4ce08232d3afda9c6712c312eed3"
+      },
+      "rounds": 0,
+      "row_candidate_upper_bounds": {
+        "1": null,
+        "10": null,
+        "11": null,
+        "12": null,
+        "13": null,
+        "14": null,
+        "15": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "2": null,
+        "20": null,
+        "21": null,
+        "22": null,
+        "24": null,
+        "26": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "rows_left": 22,
+      "rung": "all",
+      "status": "KEYLESS",
+      "tag": "w6-en-shuffle",
+      "withheld": [
+        26,
+        4,
+        19,
+        18,
+        17,
+        14,
+        8,
+        13,
+        7,
+        3,
+        11,
+        2,
+        15,
+        12,
+        5,
+        6,
+        20,
+        1,
+        24,
+        10,
+        21,
+        22
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 1.726965,
+      "worker_cpu_seconds": 1.562422
+    },
+    {
+      "anchored_arcs": {
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "2": 0,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "24": 0,
+        "26": 0,
+        "3": 0,
+        "4": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "budget_cpu_seconds": 900,
+      "case": "ladder-all-w6-fi-shuffle",
+      "cpu_seconds": 0.03808300000000009,
+      "forced_rows": [],
+      "free_bytes_before_launch": 124928000000,
+      "hard_memory_limit_bytes": 5368709120,
+      "learned": 0,
+      "max_sampled_threads": 1,
+      "open_rows": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        11,
+        20,
+        12,
+        10,
+        14,
+        7,
+        21,
+        9,
+        24,
+        17,
+        3,
+        15,
+        22,
+        2,
+        6
+      ],
+      "peak_rss_bytes": 60964864,
+      "projections": {
+        "10": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "11": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "12": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "13": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "14": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "15": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "17": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "18": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "19": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "2": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "20": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "21": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "22": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "24": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "26": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "3": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "4": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "6": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "7": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "8": {
+          "complete": false,
+          "verified_candidates": 0
+        },
+        "9": {
+          "complete": false,
+          "verified_candidates": 0
+        }
+      },
+      "request": {
+        "bytes": 32990,
+        "path": "generated/ladder6_1828/ladder-all-w6-fi-shuffle.request.json",
+        "sha256": "c33e7c69f527e07da35e90e60240ccd5dd339a03ce0cf4ac45f7b36a1f8518cf"
+      },
+      "rounds": 0,
+      "row_candidate_upper_bounds": {
+        "10": null,
+        "11": null,
+        "12": null,
+        "13": null,
+        "14": null,
+        "15": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "2": null,
+        "20": null,
+        "21": null,
+        "22": null,
+        "24": null,
+        "26": null,
+        "3": null,
+        "4": null,
+        "6": null,
+        "7": null,
+        "8": null,
+        "9": null
+      },
+      "rows_left": 21,
+      "rung": "all",
+      "status": "KEYLESS",
+      "tag": "w6-fi-shuffle",
+      "withheld": [
+        26,
+        8,
+        19,
+        4,
+        13,
+        18,
+        11,
+        20,
+        12,
+        10,
+        14,
+        7,
+        21,
+        9,
+        24,
+        17,
+        3,
+        15,
+        22,
+        2,
+        6
+      ],
+      "witnesses": [],
+      "worker_awake_seconds": 1.656159,
+      "worker_cpu_seconds": 1.540218
+    }
+  ],
+  "utc": "2026-11-26T12:14:35.027+00:00"
+}
