@@ -1,0 +1,131 @@
+{
+  "eye_scores": 3,
+  "flagged": [],
+  "freeze_commit": "cca0f3d7690fa345acdb7af8758d99a481bc3061",
+  "handoff": {},
+  "inputs": {
+    "bytes": 9912,
+    "path": "results/frameind_1860_20261126/fi1860_stage0.json",
+    "sha256": "0c2dbf12ed463f62fb935b70d3dd576cfd937d0b047465dcb58145ae1e845f00"
+  },
+  "pilot": {
+    "bytes": 216595,
+    "path": "results/frameind_1860_20261126/fi1860_pilot.json",
+    "sha256": "e232e6de9f6928647b12708abae7f31b878bf347cec4b3175fad4634a0cc14bc"
+  },
+  "readable_text": false,
+  "scores": {
+    "R1": {
+      "best": [
+        {
+          "relation": "cyclic proximity mod 83",
+          "signed_r": -0.1657632650941024
+        }
+      ],
+      "flag": false,
+      "raw_score": 0.1657632650941024,
+      "score_squared": "784996/28568725",
+      "tail": {
+        "assignments": 362880,
+        "at_least": 194976,
+        "p": 0.5373015873015873
+      }
+    },
+    "R2": {
+      "best": [
+        {
+          "matched_windows": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            17
+          ],
+          "relation": "upper digit difference",
+          "scale": 1,
+          "shift": 1
+        }
+      ],
+      "flag": false,
+      "raw_score": 7,
+      "tail": {
+        "assignments": 362880,
+        "at_least": 291744,
+        "p": 0.803968253968254
+      },
+      "windows": 18
+    },
+    "R3": {
+      "best": [
+        {
+          "body_position": 18,
+          "matched_messages": [
+            "W3"
+          ],
+          "relation": "fixed body echo"
+        },
+        {
+          "body_position": 21,
+          "matched_messages": [
+            "E5"
+          ],
+          "relation": "fixed body echo"
+        },
+        {
+          "body_position": 18,
+          "matched_messages": [
+            "W3"
+          ],
+          "relation": "first recurrence"
+        },
+        {
+          "body_position": 21,
+          "matched_messages": [
+            "E5"
+          ],
+          "relation": "first recurrence"
+        },
+        {
+          "body_position": 70,
+          "matched_messages": [
+            "E3"
+          ],
+          "relation": "first recurrence"
+        },
+        {
+          "body_position": 86,
+          "matched_messages": [
+            "W4"
+          ],
+          "relation": "first recurrence"
+        },
+        {
+          "body_position": 89,
+          "matched_messages": [
+            "W2"
+          ],
+          "relation": "first recurrence"
+        }
+      ],
+      "cross_message_swap": {
+        "assignments": 133496,
+        "at_least": 133496,
+        "p": 1.0
+      },
+      "fixed_positions": [
+        3,
+        30
+      ],
+      "flag": false,
+      "raw_score": 1,
+      "tail": {
+        "assignments": 362880,
+        "at_least": 362872,
+        "p": 0.9999779541446208
+      }
+    }
+  },
+  "status": "NO_FLAG"
+}

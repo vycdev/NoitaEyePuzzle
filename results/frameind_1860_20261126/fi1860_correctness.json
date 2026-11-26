@@ -1,0 +1,152 @@
+{
+  "exact_oracle_cases": 17,
+  "four_frame_assignments": 24,
+  "hand_max_echo": [
+    {
+      "best": [
+        {
+          "body_position": 3,
+          "matched_messages": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "relation": "fixed body echo"
+        },
+        {
+          "body_position": 3,
+          "matched_messages": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "relation": "first recurrence"
+        }
+      ],
+      "cross_message_swap": {
+        "assignments": 9,
+        "at_least": 0,
+        "p": 0.0
+      },
+      "fixed_positions": [
+        3,
+        30
+      ],
+      "flag": false,
+      "raw_score": 4,
+      "tail": {
+        "assignments": 24,
+        "at_least": 1,
+        "p": 0.041666666666666664
+      }
+    },
+    {
+      "best": [
+        {
+          "body_position": 31,
+          "matched_messages": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "relation": "first recurrence"
+        }
+      ],
+      "cross_message_swap": {
+        "assignments": 9,
+        "at_least": 0,
+        "p": 0.0
+      },
+      "fixed_positions": [
+        3,
+        30
+      ],
+      "flag": false,
+      "raw_score": 4,
+      "tail": {
+        "assignments": 24,
+        "at_least": 1,
+        "p": 0.041666666666666664
+      }
+    }
+  ],
+  "hand_max_offset": [
+    {
+      "feature": "raw difference mod 83",
+      "score": 6,
+      "tail": {
+        "assignments": 24,
+        "at_least": 2,
+        "p": 0.08333333333333333
+      }
+    },
+    {
+      "feature": "packed digitwise difference mod 5",
+      "score": 6,
+      "tail": {
+        "assignments": 24,
+        "at_least": 2,
+        "p": 0.08333333333333333
+      }
+    },
+    {
+      "feature": "upper digit difference",
+      "score": 6,
+      "tail": {
+        "assignments": 24,
+        "at_least": 8,
+        "p": 0.3333333333333333
+      }
+    },
+    {
+      "feature": "middle digit difference",
+      "score": 6,
+      "tail": {
+        "assignments": 24,
+        "at_least": 8,
+        "p": 0.3333333333333333
+      }
+    },
+    {
+      "feature": "lower digit difference",
+      "score": 6,
+      "tail": {
+        "assignments": 24,
+        "at_least": 2,
+        "p": 0.08333333333333333
+      }
+    },
+    {
+      "feature": "rank difference",
+      "score": 6,
+      "tail": {
+        "assignments": 24,
+        "at_least": 2,
+        "p": 0.08333333333333333
+      }
+    }
+  ],
+  "hand_max_tree": {
+    "best": [
+      {
+        "relation": "shared base-5 digits",
+        "signed_r": 1.0
+      }
+    ],
+    "flag": false,
+    "raw_score": 1.0,
+    "score_squared": "1",
+    "tail": {
+      "assignments": 24,
+      "at_least": 8,
+      "p": 0.3333333333333333
+    }
+  },
+  "supplied_key_reencryption_glyphs": {
+    "L1249": 48,
+    "W4": 48
+  }
+}
