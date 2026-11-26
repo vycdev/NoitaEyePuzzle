@@ -496,6 +496,9 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 122. **EXPLOREYE step 1871 — the ledger stopped the exploratory run.** Step 1845 arm A already measured the step 1844 two-anchor closing score, and step 1842 panel C already measured the step 1840 loose-copy score. Steps 1848 and 1850 also share one still-unopened statistic and null draw bank. The prescribed stop took effect before qualification, with **zero new Eye readings, odds rows or readable text**. [Report](EXPLOREYE_20261126.md) · [Stage 0 receipt](../results/exploreye_1871_20261126/xe1871_stage0.json)
 
+123. **EXPLOREYE2 step 1872 — one exploratory post-fork flag.** Six candidates qualified and shared five single Eye readings. Steps 1848/1850 counted **34 distinct matching positions** (cutoff **31**, tail **.003**). The other exploratory readings missed: step 1852 start-order maximum **75** (cutoff 86), step 1769 near-reset **15/48** (worst tail .452), step 1800 front projection **1.317821** (four baseline tails .7562–.9950), and step 1856 counting maximum **24/36** (permutation/book tails .91762/.94191). The two already-read candidates and archived 1859 A/B scores also missed. All readings are exploratory and share glyphs. The two post-fork estimates describe one reading, so their ratios are never multiplied. No readable text appeared. [Full table](EXPLOREYE2_20261126.md) · [Arm odds](../results/exploreye2_1872_20261126/xe1872_odds.json)
+
+
 ## Constraints for the solver lanes
 
 - **FORKDRIFT1847, lanes 1–2.** Keep the current width panel. The failed Finnish free control leaves Eye move-width likelihoods and new equal-letter candidates unavailable. [Fact 109 controls](FORKDRIFT_20261126.md)
