@@ -1,0 +1,79 @@
+{
+  "budgets": {
+    "best": 900,
+    "fault": 120,
+    "shuffle": 120,
+    "true": 900
+  },
+  "code": [
+    {
+      "bytes": 8113,
+      "path": "scripts/sf1858_run.py",
+      "sha256": "4d1d2f77deaf056edb27c209b73bf6130d13ae01ce61f463567b2f30b52038a3"
+    },
+    {
+      "bytes": 7763,
+      "path": "scripts/sf1858_reader.py",
+      "sha256": "2f54bb75ba0e82df417b37546be8771e2d44d67f1f14cfefdf4189cc83639fd7"
+    },
+    {
+      "bytes": 8775,
+      "path": "scripts/sf1858_checks.py",
+      "sha256": "a63171adbbf5d2bbb9ccfd40323590396167ffb5f20bd65b5ca22dc054ed99c2"
+    },
+    {
+      "bytes": 18612,
+      "path": "scripts/sw1853_reader.py",
+      "sha256": "4c050c3a7a80591267e11b316acbfaa368e0de694c3e5d61e94a53db66e1d025"
+    },
+    {
+      "bytes": 4991,
+      "path": "scripts/fs1808_paths.py",
+      "sha256": "b2dfaca5fbf4b431c0a8d1a072d791c4e488aa1a7aa6951563df22cf41f430d3"
+    },
+    {
+      "bytes": 15706,
+      "path": "scripts/fs1811_repair.py",
+      "sha256": "13960e3556080d1a2c730feca6862bb1de989b57dbddb68c814f06485c40ffef"
+    },
+    {
+      "bytes": 11466,
+      "path": "scripts/cw1656_worker.py",
+      "sha256": "919542883de4ab9ee80f2cea7b840330e82d0bc5096271ebb150699b0bc6a0c9"
+    },
+    {
+      "bytes": 9482,
+      "path": "scripts/sp1788_paths.py",
+      "sha256": "b72f9d51958d389c76bec441e29e9b600328ddf8a0c92e91edd653676bf2aa4b"
+    },
+    {
+      "bytes": 19846,
+      "path": "scripts/sc1409_replay_sat.py",
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "bytes": 19849,
+      "path": "scripts/sc1409_sat.py",
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "bytes": 12988,
+      "path": "scripts/wt1694_solver.py",
+      "sha256": "b664fa45ab458f423911d5f556963b076d6512735312256f6f2a80a95799b8eb"
+    }
+  ],
+  "eager_hops": 12,
+  "fault_draw": "Sample 10 distinct used non-anchor letters without replacement per deck. Uniformly choose one cyclic-spacing-legal non-planted site per letter.",
+  "fault_seed": 18580021,
+  "gate": {
+    "fault": "16/20 within budget, rechecked core size at most 8 and contains the wrong letter",
+    "shuffle": "proved keyless",
+    "true": "2/2 legal within budget"
+  },
+  "pysat": "1.9.dev17",
+  "shuffle_seed": 18580041,
+  "touch_hops": 12,
+  "toy_seed": 18580031,
+  "try_layouts": "Independent stock CaDiCaL instances. All non-anchor sites pinned by assumptions.",
+  "version": "sf1858-v1"
+}
