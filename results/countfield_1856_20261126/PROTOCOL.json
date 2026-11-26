@@ -1,0 +1,125 @@
+{
+  "book_null": {
+    "books_per_language": 2,
+    "draws": 240,
+    "languages": [
+      "en",
+      "fi"
+    ],
+    "law": "Keep the labeled Eye splits. Draw shared root depth uniformly 1..4 and each internal edge length independently uniformly 1..14. Copy a parent's opening through its fork depth; refresh each child with a new excerpt and enforce a distinct next character, as in the 1842/1845 source builder. Cut each final normalized passage uniformly at a word boundary from 85 to 150 characters. Sample nine distinct frame labels uniformly from 0..82.",
+    "schedule": "Alternate language; rotate the two books within each language. Use label book/{i} and no pilot packets in this bank.",
+    "scope": "Conditional on labeled branching topology and prose sources. The fork depths are free under the book null so the counter statistic does not simply repeat the actual Eye depths during calibration."
+  },
+  "hard_awake_seconds": 7200,
+  "limits": "No fitting of a puzzle key and no inference from body glyph values. The nine lengths and frame labels and the full opening tree were already exposed.",
+  "menu_counts": {
+    "distinct": {
+      "A": 3,
+      "B": 2,
+      "C": 83,
+      "D": 82
+    },
+    "nominal": {
+      "A": 3,
+      "B": 2,
+      "C": 124,
+      "D": 84
+    }
+  },
+  "permutation": {
+    "draws": 99999,
+    "invariant": "C depends only on the fixed tree. A C plant with T=36 must have T=36 on all permutations and permutation tail 1.",
+    "law": "Independently assign the observed length vector and frame vector to the nine messages without replacement, keeping all 36 pair LCPs fixed. Use the same independently generated selector matrices across packets. Refit the whole menu on each assignment. In practice use each packet's own marginals.",
+    "seed_label": "permutation-indices"
+  },
+  "pilot": {
+    "A": "Rotate all three order layouts; integer step +/-2..5, centered at 110..124. First three exact and the next seven add independent uniform -1/0/+1 residuals.",
+    "B": "Alternate raw-frame and leaf-fork counts by pairs; add one baseline and clip prose to the exact total.",
+    "C": "Cover each language's cardinals and ordinals plus both digit orders, two starts and widths 1/2/3. Use a shared book opening of 1..12 characters and the canonical number at the front of each fresh body.",
+    "C_schedule": [
+      "C/en-cardinal/interleaved/1",
+      "C/fi-cardinal/east-first/0",
+      "C/en-ordinal/east-first/0",
+      "C/fi-ordinal/interleaved/1",
+      "C/digits/interleaved/2/0/1",
+      "C/digits/east-first/3/1/2",
+      "C/en-cardinal/east-first/0",
+      "C/fi-ordinal/east-first/0",
+      "C/digits/east-first/5/0/3",
+      "C/digits/interleaved/8/1/3"
+    ],
+    "D": "Vary modulus over 2–9, 12 and 13. Alternate raw-frame and index targets by pairs. Clip initially natural lengths to the nearest in-range congruence, breaking ties toward a shorter body.",
+    "D_moduli": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      13
+    ],
+    "n_each": 10,
+    "schedule": "Language alternates by within-class index. Book flips every other occurrence of that language. Labels A/0 ... D/9 and clean/0 ... clean/19.",
+    "unplanted": 20,
+    "unplanted_law": "Book-null generator with independent seeds and distinct source draws."
+  },
+  "pins": [
+    {
+      "bytes": 12049,
+      "path": "scripts/cf1856_setup.py",
+      "sha256": "da756f1778c5117ae2ed764086b2576f1730d988e30ab8d27a7786b5cebd4eea"
+    },
+    {
+      "bytes": 11344,
+      "path": "scripts/cf1856_score.py",
+      "sha256": "b322a23733cfaa1909a094e08ed5f9ca8633660e93d2afd37081d9c6ae5215b7"
+    },
+    {
+      "bytes": 24034,
+      "path": "scripts/cf1856_run.py",
+      "sha256": "02e04e135d4eb9fdba48d5b6f1582e22c8242c8c799cf9f9249175cf892999a8"
+    },
+    {
+      "bytes": 186349,
+      "path": "results/countfield_1856_20261126/MENU.json",
+      "sha256": "22369df0ff2e7bfdbce94385d4e32f3da4a4e3be7f5a7295bc87a0e86e31123b"
+    },
+    {
+      "bytes": 7843,
+      "path": "results/countfield_1856_20261126/STAGE0.json",
+      "sha256": "a4863c5446bb9d6b342912289561511b7448d9069d84dbce34d2de6d85e2d3ed"
+    },
+    {
+      "bytes": 2314,
+      "path": "results/countfield_1856_20261126/SOURCES.json",
+      "sha256": "e5f4bd402031fdb82462e552c5be5cdd9b4ac11bc662331ba1846c0ca892a5d2"
+    },
+    {
+      "bytes": 3804,
+      "path": "results/countfield_1856_20261126/SOURCE_AUDIT.json",
+      "sha256": "19ef0a8eab44faf8bb8aa11e01422fe12585076f78c0fe2fb14bd69c28befe6b"
+    }
+  ],
+  "seed_derivation": "SHA-256 of cf1856/<nonce>/<label>, interpreted as unsigned big-endian integer.",
+  "source_seed_nonce": "46fa1bac10620881e79d9923fb7ccb7db4a60959ec3ac89c502ef5abcedd52fc",
+  "start_awake": 1232810.00928875,
+  "start_utc": "2026-11-26T16:18:17Z",
+  "statistic": {
+    "A": "Fit integer intercept and step by minimizing maximum absolute residual e. E/W separate means two independent lines, with the larger e scored. Goodness is floor(36 / max(1,e)). Zero residual is exact.",
+    "B": "Fit one integer intercept for length minus the last shared-body depth (the largest pair LCP involving that leaf), or for length minus the raw first glyph. Goodness is floor(36 / (1+e)) for maximum residual e. Ordinal header counts duplicate A with unit step.",
+    "C": "Number of the 36 pairwise LCPs that agree at the best single nonnegative shared prefix. Digit blocks have distinct first letters, represented as repeats of a distinct abstract letter per digit. Minimal fixed width and external shared prefix absorb longer leading-zero padding. Literal word spelling uses the listed alphabet.",
+    "D": "Four times the number of exact congruences in nine bodies, m=2..13. Indices start at zero or one and use all three natural layouts. Frame target means the raw frame glyph reduced modulo m.",
+    "max": "One integer maximum T of all distinct rule scores, on the 0–36 scale. Stable menu order breaks ties for the best and runner-up, with all ties retained."
+  },
+  "step": 1856,
+  "tail": {
+    "both_at_most": "1/20",
+    "formula": "(1 + number of reference maxima >= T) / (1 + draws) for each null.",
+    "gate": "At least 8/10 flags per surviving class and at most 1/20 fresh unplanted flags. A flag requires both family-wise tails <= .05. Any gate miss closes the one Eye score.",
+    "planted_witness": "Exact ceiling for the planted rule by construction."
+  },
+  "workers": 1
+}

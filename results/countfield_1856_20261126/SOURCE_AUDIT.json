@@ -1,0 +1,138 @@
+{
+  "allowlist_pin": {
+    "bytes": 1193750,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/countfield_1856_20261126/generated/cf1856_history_paths",
+    "sha256": "f277b46b40df44e207fb4884d0c2709aed3ef9ea8af18a71b49fb59ec59b1a68"
+  },
+  "candidates": {
+    "en": [
+      [
+        35440,
+        "A Little Book of Profitable Tales"
+      ],
+      [
+        77496,
+        "Pretty creatures"
+      ],
+      [
+        77472,
+        "Pan's garden"
+      ],
+      [
+        76499,
+        "Hawaiian idylls of love and death"
+      ],
+      [
+        3635,
+        "Mother: A Story"
+      ],
+      [
+        78481,
+        "Miss Bracegirdle and others"
+      ],
+      [
+        79656,
+        "The best short stories of 1916"
+      ],
+      [
+        20139,
+        "Old Fogy"
+      ]
+    ],
+    "fi": [
+      [
+        77927,
+        "Tuuli käy heidän ylitseen"
+      ],
+      [
+        77339,
+        "Rajan lapset"
+      ],
+      [
+        53469,
+        "Leeni: Kertomus"
+      ],
+      [
+        56194,
+        "Suomalaisia sankareita II"
+      ],
+      [
+        13564,
+        "Ensimmäiset novellit"
+      ],
+      [
+        13919,
+        "Muistelmia ja matkakuvia"
+      ]
+    ]
+  },
+  "eligible_paths": 16064,
+  "excluded_lane_paths": 19,
+  "hits": {
+    "3635": [],
+    "13564": [
+      "notes/ROWGATE_20261117.md",
+      "results/basemem_1203_20261108/SOURCES1203.json",
+      "results/confsel_1356_20261117/SOURCE_AUDIT.json",
+      "results/pinsolve30_25_1514_20261120/SOURCE_RESERVATION.json",
+      "results/rowgate_1351_20261117/SOURCES.json",
+      "results/rung800b_1678_20261123/SOURCES.json",
+      "results/structgate716_1470_20261119/SOURCES.json",
+      "scripts/rw1351_finish.py",
+      "scripts/rw1351_select.py"
+    ],
+    "13919": [
+      "results/finnish_gate_a30_20261102/BOOKS_V32.json",
+      "results/finnish_readability_v4_20261102/BOOKS_V4.json",
+      "results/marathon105_1200_20261108/SOURCES1200.json",
+      "results/resync_mask_997_20261104/SOURCE_INVENTORY997.json"
+    ],
+    "20139": [
+      "notes/MARATHON92_20261106.md",
+      "notes/WIDEN_20261106.md",
+      "scripts/m92_1120_report.py"
+    ],
+    "35440": [],
+    "53469": [
+      "notes/R63_AUTHOR_DISJOINT_REPLICATION_20261030.md",
+      "results/r63_author_disjoint_replication_20261030/PROTOCOL_733.json"
+    ],
+    "56194": [],
+    "76499": [
+      "results/marathon98_1158_20261107/SOURCES1158.json"
+    ],
+    "77339": [],
+    "77472": [
+      "notes/GUARD38_20261118.md",
+      "results/langoff_1505_20261120/STAGE0.json",
+      "results/pinsolve30_25_1514_20261120/SOURCE_RESERVATION.json",
+      "results/structgate716_1470_20261119/SOURCES.json",
+      "scripts/fo1826_sources.py",
+      "scripts/gd1404_sources.py"
+    ],
+    "77496": [
+      "notes/GUARD38_20261118.md",
+      "results/known718_1520_20261120/SOURCE_RESERVATION.json",
+      "results/pinsolve30_25_1514_20261120/SOURCE_RESERVATION.json",
+      "results/structgate716_1470_20261119/SOURCES.json",
+      "scripts/gd1404_gate.py"
+    ],
+    "77927": [],
+    "78481": [
+      "results/driftrule_1810_20261126/STAGE0.json",
+      "results/firstorder_1826_20261126/SOURCES.json",
+      "results/forbid_1804_20261126/SOURCES.json",
+      "results/jointrule_1807_20261126/STAGE0.json",
+      "scripts/fb1804_run.py",
+      "scripts/fo1826_sources.py"
+    ],
+    "79656": [
+      "scripts/ct1761_sources.py"
+    ]
+  },
+  "prior_source_rejections": {
+    "77927": "The initial read-only audit had a prior-use hit. Retain the exclusion after narrowing the audit to omit the reserved lane paths."
+  },
+  "revision": "ec414543b97723321a58c950ee538ffccd996958",
+  "selected_rule": "First two source IDs per language with no prior public audit hit, a usable Gutenberg UTF-8 body, and at least 90,000 normalized characters."
+}
