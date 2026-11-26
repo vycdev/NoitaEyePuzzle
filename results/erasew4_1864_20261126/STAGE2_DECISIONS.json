@@ -1,0 +1,179 @@
+{
+  "awake_seconds": 7991.997,
+  "cases": {
+    "ew1864_pilot-en": {
+      "accepted": false,
+      "alternative": "NOT_RUN",
+      "changes": null,
+      "erasures": null,
+      "exact_cpu": 1756.5304560000002,
+      "exact_cpu_is_charge": true,
+      "interrupted_exact_cpu_upper": 471.570472,
+      "log": {
+        "bytes": 102,
+        "path": "generated/erasew4_1864/logs/ew1864_pilot-en.1795720564123820000.log",
+        "sha256": "0b086a4ffae2249d69afb8d5b56242142a430b4e574dc0fa4da40b2bb6b8d030"
+      },
+      "lower_bound": 0,
+      "minimum_proved": false,
+      "output": {
+        "bytes": 1032,
+        "path": "generated/erasew4_1864/solve/ew1864_pilot-en.read.json",
+        "sha256": "cb9c5633da1b50c9ff233f78ec299819407ca36e0d8f33fc8ae8cd3c41c2290e"
+      },
+      "prep_cpu_is_upper_bound": true,
+      "proposal_cpu": 1231.543857,
+      "reader_events": [
+        {
+          "cpu_seconds": 4.374538,
+          "phase": "fixed-row replay",
+          "tables": 18
+        },
+        {
+          "bound": 0,
+          "cpu_seconds": 0.103823,
+          "phase": "guarded finite-row repair",
+          "tables": 0
+        },
+        {
+          "blocks_first": false,
+          "bound": 0,
+          "cpu_seconds": 337.864425,
+          "root_consistent": true,
+          "verdict": null
+        },
+        {
+          "blocks_first": false,
+          "bound": 1,
+          "cpu_seconds": 322.469472,
+          "root_consistent": true,
+          "verdict": null
+        },
+        {
+          "blocks_first": false,
+          "bound": 2,
+          "cpu_seconds": 319.055125,
+          "root_consistent": true,
+          "verdict": null
+        },
+        {
+          "blocks_first": false,
+          "bound": 3,
+          "root_consistent": true
+        }
+      ],
+      "recorded_retry_cpu_before_last_scope": 983.906015,
+      "root_cpu": 11.925687,
+      "starts": 19,
+      "status": "READ_CAP"
+    },
+    "ew1864_pilot-en-shuffle": {
+      "accepted": false,
+      "conflict_cores": 462,
+      "exact_cpu": 0.09833300000000023,
+      "output": null,
+      "proof": "No hitting set of non-frame changes within three",
+      "proposal_cpu": 0.0,
+      "root_cpu": 0.0,
+      "starts": 0,
+      "status": "PROVED_KEYLESS"
+    },
+    "ew1864_pilot-fi": {
+      "accepted": false,
+      "alternative": "NOT_RUN",
+      "changes": [
+        [
+          4,
+          83,
+          6,
+          5
+        ],
+        [
+          6,
+          31,
+          27,
+          26
+        ]
+      ],
+      "erasures": 2,
+      "exact_cpu": 1781.06867,
+      "exact_cpu_is_charge": true,
+      "interrupted_exact_cpu_upper": 470.275131,
+      "log": {
+        "bytes": 102,
+        "path": "generated/erasew4_1864/logs/ew1864_pilot-fi.1795720565435115000.log",
+        "sha256": "aceb455a4bbccc7feee887ec0f5d1b01e6300e07ae083f6157b1816af20990f4"
+      },
+      "lower_bound": 1,
+      "minimum_proved": false,
+      "output": {
+        "bytes": 53120,
+        "path": "generated/erasew4_1864/solve/ew1864_pilot-fi.read.json",
+        "sha256": "862f1c9ce04da25661bd0c795429a70ff11ecb8e2044452b5d2e52434c25b233"
+      },
+      "prep_cpu_is_upper_bound": true,
+      "proposal_cpu": 1207.020124,
+      "reader_events": [
+        {
+          "cpu_seconds": 0.347935,
+          "phase": "fixed-row replay",
+          "tables": 13
+        },
+        {
+          "blocks_first": false,
+          "bound": 1,
+          "root_consistent": true
+        }
+      ],
+      "recorded_retry_cpu_before_last_scope": 0.382667,
+      "root_cpu": 11.911206,
+      "starts": 19,
+      "status": "MINIMUM_UNRESOLVED"
+    },
+    "ew1864_pilot-fi-wrong-book": {
+      "accepted": false,
+      "alternative": "NOT_RUN",
+      "changes": null,
+      "erasures": null,
+      "exact_cpu": 1859.790766,
+      "log": {
+        "bytes": 102,
+        "path": "generated/erasew4_1864/logs/ew1864_pilot-fi-wrong-book.1795722011282754000.log",
+        "sha256": "abfa7d1e0ff04c75150d92a488feedcdc76eb6600b6c83537840365a78df4f1b"
+      },
+      "lower_bound": 3,
+      "minimum_proved": false,
+      "output": {
+        "bytes": 595,
+        "path": "generated/erasew4_1864/solve/ew1864_pilot-fi-wrong-book.read.json",
+        "sha256": "b5dc4dca6ebfcdef6060876c4efa6ca4dd91564bab57f960f783c96f3c288b74"
+      },
+      "prep_cpu_is_upper_bound": true,
+      "proposal_cpu": 1121.046383,
+      "reader_events": [
+        {
+          "cpu_seconds": 0.388508,
+          "phase": "fixed-row replay",
+          "tables": 19
+        },
+        {
+          "bound": 3,
+          "cpu_seconds": 4.095424,
+          "phase": "guarded finite-row repair",
+          "tables": 192
+        },
+        {
+          "blocks_first": false,
+          "bound": 3,
+          "root_consistent": true
+        }
+      ],
+      "root_cpu": 11.440288,
+      "starts": 19,
+      "status": "CPU_CAP"
+    }
+  },
+  "remaining_awake_seconds": 6408.003,
+  "status": "SEALED_BEFORE_GRADING",
+  "utc": "2026-11-26T20:11:30.032+00:00"
+}

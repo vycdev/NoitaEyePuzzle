@@ -1,3 +1,78 @@
+<!-- BEGIN_ERASEW4_1864 -->
+## Daily summary — November 26, 2026, step 1864
+
+The earlier reader reproduced the same puzzle settings and readable practice text.
+The new reader agreed with a complete search on 40 small practice decks.
+The Finnish test recovered every original letter and both misread symbols with different move settings.
+Neither of the two comparison decks yielded accepted settings.
+The larger test stayed closed, and the Eye Messages stayed unopened.
+
+| Step / tier / idea | Expected observation and test | Result |
+| --- | --- | --- |
+| 1864 / Tier 1 / Clean replay | All six pins match and the 19 frozen starts reproduce the archived key. | PASS. [Baseline](../results/erasew4_1864_20261126/STAGE0.json) |
+| 1864 / Tier 1 / Minimum glyph erasure | Let at most three non-frame glyphs change one direction while keeping their letters and moves. | 40 finite checks. [Report](ERASEW4_20261126.md) |
+| 1864 / Tier 1 / Pilot | Refit to corrupted glyphs and restore both fresh 840-letter keys and clean glyph streams. | PILOT_STOP. The pilot restored the planted key and clean glyphs on 0/2 decks. 0/2 matched controls returned an accepted key. [Tracked number](../results/erasew4_1864_20261126/TRACKED_ROW.json) |
+| 1864 / Tier 1 / Main | Open four new decks and a clean regression only after the pilot passes. | GATED. The main panel stayed closed. |
+<!-- END_ERASEW4_1864 -->
+
+
+<!-- FOLDED1864 notes/pending/step1862_IDEAS_ROWS.md 9aef6abcef2673044061eac597ee0feb142391a2c21152c02bb1bbd19b49dd6b -->
+
+# Step 1862 · SITEPROP
+
+The pinned reader reproduced readable English and Finnish practice text when it received every letter and the true reading sites. Its score ranked 16 of 20 true sites first in isolation, but changing sites one at a time produced no verified keys, so the sites-withheld line rests.
+
+| Row | Tier | Hypothesis and test | Result |
+| --- | ---: | --- | --- |
+| 1862-PINS | 1 | Verify the frozen reader, opened packets and archived site guesses. Replay the known key across nine messages. | PASS. 119 code pins and 18 native assets matched. The known key replayed all nine messages forward and backward. |
+| 1862-ORACLE | 1 | The 1791 move proposer and exact reader can recover both opened 1853 keys with true sites and 1,027 letters supplied. | PASS. 2/2 exact keys. English took 1,451.52 proposal and 21.67 reader CPU s. Finnish took 1,411.18 and 21.72. |
+| 1862-SCORE | 1 | Score alternative sites with the proposer's repeated-glyph path fit while holding the other 26 sites. | PASS. True site first for 16/20. Shuffle maximum margin 0.082, below the practice median 0.248. All 573 site scores retained. |
+| 1862-REPAIR | 1 | Use the score to repair both archived layouts without planted sites and verify all nine messages. | UNCLEAR / POWER STOP. 0/2 keys and 20/20 exact reads capped. English wrong used sites went 6 → 5 → 8, Finnish 1 → 1 → 4. Fresh pilot gated. |
+
+| Date UTC | Step | Solver and version | Known letters and result | Budget |
+| --- | ---: | --- | --- | --- |
+| 2026-11-26 | 1862 | `sp1862-v1` with `wr1784@5abe84da8`, 83-card W4 | 1,027 supplied. 2/2 exact with sites supplied, 0/2 after site repair. | 3,000 CPU s per supplied-site deck, 3,600 per repair deck, 120 per repair read. |
+
+[Report](../SITEPROP_20261126.md) · [Tracked row](../../results/siteprop_1862_20261126/TRACKED_ROW.json)
+
+
+<!-- FOLDED1864 notes/pending/step1863_IDEAS_ROWS.md c0b9ea37390516dc72d038e6142ea7ae5cf13ee7303f5d934e925a159d5e8336 -->
+
+## Step 1863 · Exact local move menus
+
+Only the menu that always swaps the read card with its forward neighbor passed the practice comparison, and it failed on 50 Eye windows. The other six menus accepted every matched comparison deck, and no readable text appeared.
+
+| Step | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 1863-EXACT | 1 | A free shape choice at each read gives an exact necessary window condition for letter-consistent local menus with 27 non-adjacent readers. Compare all toy verdicts with literal fixed-bank enumeration and run ten supplied-key decks per menu. | PASS. 4,014 toy decisions agreed and all 70 supplied-key decks passed every window. The maximum frozen width was 12 except F2 at 11. [Oracle](../../results/forbidmenu_1863_20261126/TINY.json) · [Freeze](../../results/forbidmenu_1863_20261126/FREEZE.json) |
+| 1863-POWER | 1 | Compare each menu with natural zero-double W4 and free-move decks on matched English and Finnish prose. Require eight of ten rejections per cell and twenty true accepts. | R5 rejected 10/10 in all four cells. R1–R4 and F1–F2 rejected 0/10 in each. All 140 true-menu plants passed. [Power](../../results/forbidmenu_1863_20261126/STAGE2.json) |
+| 1863-EYE | 1 | Apply the frozen tables once to the powered menu. | R5 REJECTED. 50/884 length-12 windows after opening deduplication, 50/928 raw. First core W2 positions 21–23, `010`. No powered menu was admitted and no key fit followed. [Report](../FORBIDMENU_20261126.md) · [Eye receipt](../../results/forbidmenu_1863_20261126/STAGE3.json) |
+
+
+<!-- FOLDED1864 notes/pending/step1865_IDEAS_ROWS.md 07a0d2bb3c10f1e1aac97d710bb77c8c495bc55dab69fb029d94595eb2a6a2b1 -->
+
+## Step 1865 · Fixed reader-anchored four-to-six-card shapes
+
+A single local move used at every read cannot explain the published W2 return for 36 of the 3,094 shapes. The remaining 3,058 missed the bilingual practice bar, so there was no new Eye census or readable text.
+
+| Step | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 1865-SHORT | 1 | A fixed post-advance permutation of seven reader-relative offsets may forbid a published Eye equality pattern with all 27 readers non-adjacent. Exhaust the short reader schedules and validate on toy decks. | EXACT REJECTION. 17 four-card, 14 five-card and 5 six-card shapes cannot emit the archived W2 positions 21–23 pattern `010`. All 151,942 toy decisions and 3,094 true-shape filter decks passed. [Catalogue](../../results/shape4_1865_20261126/CATALOGUE.json) |
+| 1865-POWER | 1 | Require eight of ten W4 and free-move rejections in each language and twenty true accepts at width 8, 10 or 12. | UNTESTABLE. All 3,058 survivors miss at every width. All 61,160 true decks pass. No shape sampled out, no Eye read, no admissions. [Power](../../results/shape4_1865_20261126/STAGE2.json) · [Report](../SHAPE4_20261126.md) |
+
+
+<!-- FOLDED1864 notes/pending/step1866_IDEAS_ROWS.md 00926f908b59e2e39ae432341a9c7559e34fbe849b447c918e6e27f6e7445e1f -->
+
+## Step 1866 · Longer fixed-shape windows
+
+At lengths 16, 20 and 24, none of the 30 tested fixed shapes or six menus met the practice bar, and longer windows cost more. The Eye census stayed closed, so the earlier W2 exclusions still stand and the remaining shapes have no new Eye verdict.
+
+| Step | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 1866-CHECK | 1 | Widen the fixed-shape matcher to 24 and check decisions against literal 7–13-card enumeration at lengths 14–16. Validate a length-20 plant per support size. | PASS. 1,134 toy decisions agreed and all three class plants passed. [Validation](../../results/shapelong_1866_20261126/STAGE1.json) |
+| 1866-POWER | 1 | Longer independent windows should reject at least eight of ten W4 and free-move controls in both languages for half the fixed shapes. Test 30 shapes and six menus, with 20 true plants per arm. | NOTHING for power. Every width gave 0/30 shapes and 0/6 menus powered. Fixed controls rejected 12/1,200 per width and menus 0/240. All 720 plants passed. [Pilot](../../results/shapelong_1866_20261126/PILOT.json) |
+| 1866-EYES | 1 | Run one exact Eye census if the frozen practice gate selects a width. | UNTESTABLE. No width qualified and zero Eyes were read. The inherited 36 shape and one menu exclusions stand. 3,058 shapes and six menus remain untestable. [Report](../SHAPELONG_20261126.md) |
+
 <!-- BEGIN_PAIR6_1857 -->
 ## Daily summary — November 26, 2026, step 1857
 
