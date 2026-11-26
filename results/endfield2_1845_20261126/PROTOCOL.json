@@ -1,0 +1,943 @@
+{
+  "arm_A_exact_parent_statistic": "For all 36 unordered pairs at each anchor, walk backward to the first violation of functionality in either direction. L is the accepted length. e is the number of unordered equal-position pairs in that common suffix (sum choose(count,2)). Each pair with e>=1 contributes one; pairs with e=0 contribute zero. Score is the max of the 36-pair sums across the two anchors. The full L/e values are kept for each anchor.",
+  "arm_B_candidates": {
+    "joint_rarity": "Sum rounded -100*ln((1+h)/842), h the exact count of the 29 by 29 shift pairs with L and e both at least as large.",
+    "length_fourth_equalities": "Sum L**4*(1+e).",
+    "length_sixth": "Sum L**6."
+  },
+  "arm_B_development": "Replay step 1844 only. Test candidates in declared order at each archived dose 5 through 15. Keep the earliest dose and first candidate with all-nine at least 9/10 per language and zeros at most 1/10 each.",
+  "arms": {
+    "A": {
+      "score": "1844 exact count of repeat-bearing bijective pairs",
+      "target": 19
+    },
+    "B": {
+      "score": "joint_rarity",
+      "target": 14
+    }
+  },
+  "budget": [
+    900,
+    1800,
+    2400,
+    1200
+  ],
+  "dropped_B": false,
+  "eye": {
+    "decision": "Same zero reference plus inclusive tail against the anchor maximum. Open each passing arm once only and record both raw and adjusted tails.",
+    "max_tail_if_one_pass": 0.01,
+    "max_tail_if_two_pass": 0.005,
+    "stretches": "On a packet pass, retain repeat-bearing maximal templates for A. For B retain maximal same-pattern groups containing a pair with exact joint shifted count at most eight of 841, or the highest-weight pair at that anchor, breaking ties by length, equalities and pair order. Always annotate the longest and longest repeat-bearing pairs at both anchors against archived windows."
+  },
+  "framing": "Strip the first physical glyph, as in 1842. Test both the final retained glyph and its predecessor. Body length/coordinate convention matches 1251 and 1267.",
+  "known": "All nine Eye bodies, framing, copy windows and opening forks. The two-anchor compatible lengths, equality counts and scores are unopened.",
+  "location": {
+    "rule": "At the highest-scoring anchor, ties to last, select the pair with greatest score contribution, then longest length, most equalities, and earliest fixed pair order. Record observed length minus planted length, exact intersections in both messages, and success only if both members are planted and each intersection covers at least 80 percent."
+  },
+  "null": {
+    "draw": "Draw nine iid discrete uniform offsets with Python Random.choice over 2..30, in fixed message order, with replacement. Use the same vector for both anchors and every pair, and reuse the entire shift bank across packets. Equal offsets are allowed. Score each vector with the same anchor max.",
+    "draw_count": 9999,
+    "offsets": [
+      2,
+      30
+    ],
+    "seed": 62061810955604405299661408459457369205913913298972235253852266198524921244674,
+    "tail": "Inclusive (1 + count >= observed)/(1 + draw_count). Report raw per-anchor tails descriptively and tails against the max null for both anchors. Offsets overlap, retain the original bodies, and give an empirical reference."
+  },
+  "parent_pins": [
+    {
+      "bytes": 14412,
+      "commit": "0e76dbd505c31e36c75ee39359a3d5d921fb3fc1",
+      "path": "results/endfield_1844_20261126/STAGE0.json",
+      "sha256": "65cad93cf8f9995c118d186c3752732cdfc98e57f8b51371eb5b035bf1e65b12"
+    },
+    {
+      "bytes": 24799,
+      "commit": "0e76dbd505c31e36c75ee39359a3d5d921fb3fc1",
+      "path": "results/endfield_1844_20261126/PROTOCOL.json",
+      "sha256": "4d5522e309902ea3d9944a2faab427de57ddce804a5f0845823eb6603d6d1771"
+    },
+    {
+      "bytes": 414659,
+      "commit": "0e76dbd505c31e36c75ee39359a3d5d921fb3fc1",
+      "path": "results/endfield_1844_20261126/PILOT.json",
+      "sha256": "e8234be4f7f44238a57e150a6ddb48f3ea1e663761f3c044a3b6473fbb1facf4"
+    },
+    {
+      "bytes": 5105,
+      "commit": "0e76dbd505c31e36c75ee39359a3d5d921fb3fc1",
+      "path": "scripts/ef1844_stat.py",
+      "sha256": "216f872ae41baab9bae4180c502e276fcb62105fa40c9623cc690394bfe8ed9b"
+    },
+    {
+      "bytes": 15307,
+      "commit": "0e76dbd505c31e36c75ee39359a3d5d921fb3fc1",
+      "path": "scripts/ef1844_setup.py",
+      "sha256": "6048ed560516617f584f1821709ff395a4d5b2eac54031eacb076a829fdb2d76"
+    },
+    {
+      "bytes": 12298,
+      "commit": "0e76dbd505c31e36c75ee39359a3d5d921fb3fc1",
+      "path": "scripts/ef1844_run.py",
+      "sha256": "d050374e436711326dc89acec95ca45041e461097e23b23bb2240d981746815c"
+    },
+    {
+      "bytes": 151662,
+      "commit": "0e76dbd505c31e36c75ee39359a3d5d921fb3fc1",
+      "path": "results/editneigh_1840_20261126/PILOT.json",
+      "sha256": "70b896e5b659b289379b50dc4bd87b1a86f5cc836d55175ca21aedc83b478681"
+    },
+    {
+      "bytes": 583674,
+      "commit": "0e76dbd505c31e36c75ee39359a3d5d921fb3fc1",
+      "path": "results/editneigh2_1842_20261126/PILOT.json",
+      "sha256": "ad6ac484eb9afec96490a50c9e962a3a65c174c2c6bec526ea524eaf0ef5e715"
+    },
+    {
+      "bytes": 13246,
+      "commit": "a3928b49ba01c18d47bfd49875dbeaf2331ac95a",
+      "path": "results/editneigh2_1842_20261126/PROTOCOL.json",
+      "sha256": "8d4604671565bf01521d955a40710b9bcde9951e8515b2510bace58682d76ff6"
+    },
+    {
+      "bytes": 4953,
+      "commit": "0ec1c5d06dd98816854dba1b3108880c26a838ba",
+      "path": "results/extraties_1246_20261110/PINS1246.json",
+      "sha256": "5a260517700c6e89b4de68502839d7ca00e1c819eec7745409d036345d5af044"
+    },
+    {
+      "bytes": 64062,
+      "commit": "e993ae0e58dde5ee4455d73f2d1c514310e9ffa2",
+      "path": "results/overlap_1251_20261110/WINDOWS.json",
+      "sha256": "dd36ee5796ddbe050ef2a4f312324529823af4287a5be6408052779b15cff77b"
+    },
+    {
+      "bytes": 244220,
+      "commit": "6c56d1b48f1c658ab986152376589f76f267f098",
+      "path": "results/editcells_1267_20261110/REPAIRED_CONTRACT.json",
+      "sha256": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79"
+    },
+    {
+      "bytes": 22756,
+      "commit": "f81a0c52ab1bf6926a28b19b4dbaeb320a3c9d7f",
+      "path": "data/derived/trigrams.csv",
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    {
+      "bytes": 834847,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "data/derived/messages.json",
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "bytes": 24411,
+      "commit": "3efbea9cec96bb307327ec67ec33f1cbc12e232d",
+      "path": "scripts/en1840_measure.py",
+      "sha256": "c9cbbb9a19cca8ef2261e99dafbb4afad0264dcd5ab166267d3d2eff48a7d05d"
+    },
+    {
+      "bytes": 10639,
+      "commit": "3efbea9cec96bb307327ec67ec33f1cbc12e232d",
+      "path": "scripts/en1840_pilot.py",
+      "sha256": "3d80a34214567f5cbffbcf5e01384177849d9a8b3ddf72bc666ea1e8eb2bfef6"
+    },
+    {
+      "bytes": 6068,
+      "commit": "5002df50e91ee0f3aeb05e0bdb98ab706fc24eb1",
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 3926,
+      "commit": "e0a7eebed538bd1c13012c13cb25808d6621ed48",
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 6435,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 6522,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    },
+    {
+      "bytes": 6093,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 7176,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 5942,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6861,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 6314,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 5403,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 6284,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 10243,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 9674,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 8550,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 5633,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/rr1769_measure.py",
+      "sha256": "04b051f344207e105e1d39d316261c1c75a782cef9b6ce4c4969f7324747b07c"
+    },
+    {
+      "bytes": 3832,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/rn1770_audit.py",
+      "sha256": "58d5c4de5bd02a48007d6bf8019c0314b10125c5a53b10da6a0e465c10dff9b7"
+    },
+    {
+      "bytes": 4060,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/rn1770_measure.py",
+      "sha256": "590b9da56979885995a7a940f855ae59252190fdc69f16b6893b90b53d362fd0"
+    },
+    {
+      "bytes": 5753,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/zr1750_data.py",
+      "sha256": "151603566e3cffc39425a0d42a59ccbb724eb0ea88ba830e1f7dbe047b6afb64"
+    },
+    {
+      "bytes": 14271,
+      "commit": "3abd093236a050f5632a0ea696ae4537ec46a995",
+      "path": "scripts/rs1752_solver.py",
+      "sha256": "a961b326f7d90d91f7fcf491bbedb48e356464f2092730170e8f325a86dac5db"
+    }
+  ],
+  "pins": [
+    {
+      "bytes": 16743,
+      "path": "scripts/ef1845_setup.py",
+      "sha256": "4119c6c51843eaa5d78980af65c2dd8b7fa8e7ac8748846c79cf1597ea4ba55c"
+    },
+    {
+      "bytes": 4494,
+      "path": "scripts/ef1845_stat.py",
+      "sha256": "d5a9dc0790831974ceae22012ad7aeb132e6fe9c25337f1c4a0e3d4b94841161"
+    },
+    {
+      "bytes": 18172,
+      "path": "scripts/ef1845_run.py",
+      "sha256": "422c93dbdae8db72b027210860b095ee12cddbae133de68bd999600bd431452d"
+    },
+    {
+      "bytes": 323,
+      "path": "results/endfield2_1845_20261126/START.json",
+      "sha256": "9ed88b55e86cb9c5519bac9c95262793adbd7b47f6a566d82ee4ade4e417f518"
+    },
+    {
+      "bytes": 65278,
+      "path": "results/endfield2_1845_20261126/STAGE0.json",
+      "sha256": "2fb90b09c1cbbb39a23f854b6c405b654698483c290b91d89a36bd8d4be8f6af"
+    },
+    {
+      "bytes": 5211,
+      "path": "results/endfield2_1845_20261126/DEVELOPMENT.json",
+      "sha256": "33788d9c081cc10c4f727b87f9b28fb6ffd01119d659b911642425a6bd77b146"
+    }
+  ],
+  "power": {
+    "decks_per_language": 10,
+    "four_of_nine": "Report flags without a gate.",
+    "maximum_zero": 1,
+    "minimum_all_nine": 8,
+    "shifted_tail": 0.01
+  },
+  "practice": {
+    "books": {
+      "en0": {
+        "id": 1400,
+        "normalized_sha256": "683aec693356efa0ca4aa6bc8ab18dade6cdd6e5d5e95caa60606e2de9e764d1",
+        "raw": {
+          "bytes": 1033801,
+          "path": "generated/eyelike_1774/sources/pg1400.txt",
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        },
+        "source_pin": {
+          "bytes": 1033801,
+          "path": "generated/singleton770_1652/sources/pg1400.txt",
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        },
+        "title": "Great Expectations"
+      },
+      "en1": {
+        "id": 1260,
+        "normalized_sha256": "b33611f519d87fcf90c879c70f278b6a22dab987340ffea2a09a70526fb4a5a9",
+        "raw": {
+          "bytes": 1070329,
+          "path": "generated/eyelike_1774/sources/pg1260.txt",
+          "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+        },
+        "source_pin": {
+          "bytes": 1070329,
+          "path": "generated/singleton770_1652/sources/pg1260.txt",
+          "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+        },
+        "title": "Jane Eyre"
+      },
+      "fi0": {
+        "id": 65928,
+        "normalized_sha256": "bb7f28656881fec3727ae2fcc664b4061f2ad48a49329ae53a786a3c611ca088",
+        "raw": {
+          "bytes": 432088,
+          "path": "generated/eyelike_1774/sources/pg65928.txt",
+          "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+        },
+        "source_pin": {
+          "bytes": 432088,
+          "path": "generated/singleton770_1652/sources/pg65928.txt",
+          "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+        },
+        "title": "Toisten ihmisten lapset"
+      },
+      "fi1": {
+        "id": 71242,
+        "normalized_sha256": "9b526856f6b45c39529e2fe77a03c353070912b173557f829c56115b63abe54c",
+        "raw": {
+          "bytes": 123345,
+          "path": "generated/eyelike_1774/sources/pg71242.txt",
+          "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+        },
+        "source_pin": {
+          "bytes": 123345,
+          "path": "generated/singleton770_1652/sources/pg71242.txt",
+          "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+        },
+        "title": "Syd\u00e4nmailta"
+      }
+    },
+    "coverages": [
+      4,
+      9
+    ],
+    "donor_width": 20,
+    "doses": [
+      14,
+      19
+    ],
+    "frame": {
+      "lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "opening_pairs": [
+        [
+          0,
+          1,
+          24
+        ],
+        [
+          0,
+          2,
+          24
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          0,
+          5,
+          2
+        ],
+        [
+          0,
+          6,
+          2
+        ],
+        [
+          0,
+          7,
+          2
+        ],
+        [
+          0,
+          8,
+          2
+        ],
+        [
+          1,
+          2,
+          24
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          1,
+          7,
+          2
+        ],
+        [
+          1,
+          8,
+          2
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          5,
+          2
+        ],
+        [
+          2,
+          6,
+          2
+        ],
+        [
+          2,
+          7,
+          2
+        ],
+        [
+          2,
+          8,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          3,
+          6,
+          5
+        ],
+        [
+          3,
+          7,
+          5
+        ],
+        [
+          3,
+          8,
+          5
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          4,
+          6,
+          9
+        ],
+        [
+          4,
+          7,
+          9
+        ],
+        [
+          4,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          5
+        ],
+        [
+          5,
+          7,
+          5
+        ],
+        [
+          5,
+          8,
+          5
+        ],
+        [
+          6,
+          7,
+          20
+        ],
+        [
+          6,
+          8,
+          20
+        ],
+        [
+          7,
+          8,
+          20
+        ]
+      ],
+      "opening_tree": [
+        [
+          2,
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          ]
+        ],
+        [
+          5,
+          [
+            [
+              3
+            ],
+            [
+              4,
+              6,
+              7,
+              8
+            ],
+            [
+              5
+            ]
+          ]
+        ],
+        [
+          9,
+          [
+            [
+              4
+            ],
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        ],
+        [
+          20,
+          [
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ]
+          ]
+        ],
+        [
+          24,
+          [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ]
+      ],
+      "planted_windows": [
+        [
+          0,
+          52,
+          2,
+          64,
+          25
+        ],
+        [
+          1,
+          61,
+          2,
+          36,
+          25
+        ],
+        [
+          1,
+          28,
+          2,
+          33,
+          28
+        ],
+        [
+          1,
+          59,
+          2,
+          69,
+          27
+        ],
+        [
+          1,
+          31,
+          2,
+          71,
+          25
+        ],
+        [
+          4,
+          62,
+          6,
+          71,
+          28
+        ],
+        [
+          4,
+          62,
+          7,
+          74,
+          28
+        ],
+        [
+          4,
+          62,
+          8,
+          72,
+          28
+        ],
+        [
+          6,
+          67,
+          7,
+          70,
+          34
+        ],
+        [
+          6,
+          81,
+          7,
+          84,
+          26
+        ],
+        [
+          6,
+          56,
+          8,
+          57,
+          33
+        ],
+        [
+          6,
+          67,
+          8,
+          68,
+          30
+        ],
+        [
+          6,
+          70,
+          8,
+          71,
+          28
+        ],
+        [
+          6,
+          71,
+          8,
+          72,
+          28
+        ],
+        [
+          7,
+          67,
+          8,
+          65,
+          33
+        ],
+        [
+          7,
+          73,
+          8,
+          71,
+          28
+        ],
+        [
+          7,
+          74,
+          8,
+          72,
+          28
+        ],
+        [
+          7,
+          33,
+          8,
+          32,
+          33
+        ]
+      ]
+    },
+    "known_key_round_trip": "Every physical packet, excluding independent trailer labels.",
+    "law": "L1249 for even deck index, W4 for odd index, both use 1842's conditioned rows and 1775 non-adjacent reader bank. Choose book index (index // 2) % 2, as in 1842.",
+    "outside_trailer": "Use a trailing frame when (index % 4) is 2 or 3 or index is 9; thus 5/10 per language. Remove one hidden token before planting, then append a separate label drawn uniformly without replacement, repeating the whole draw if it makes an adjacent double. Other decks retain all hidden tokens.",
+    "seed_nonce": "1170ca739efa5076005e3778f2a68b774fd043d2382ae9bb2074e9447aac13c5",
+    "seeds": {
+      "en/0": {
+        "donor": 71605313510740516907397729900062094032295643990485443558857677022499849633498,
+        "key": 89968105904206937436343825206043855114126519880647564411472188968871725258739,
+        "readers": 114505164941717514966492814263630342193401490652007154228168996599027263592369,
+        "subset": 68947235822722330423497512287684244282247862907685624848059858273748922669359,
+        "text": 104030644251292272472479896390206220024664681432856030329228032663894577239037,
+        "trailer": 97346434235924485361937223466833211556140354981585496285807228262742358685832
+      },
+      "en/1": {
+        "donor": 115407489309142341333329534078364827980035110095571699695563893039933610885500,
+        "key": 70374566893025989429905734057785497277811465458574324650462791264555869558648,
+        "readers": 82510312823331770284530530880091065887909454616401460176108467680330387391014,
+        "subset": 66334141135904185289620026348804986525420005897759611749037794446978944762700,
+        "text": 82382927338595513292150545328477827248050518594478127812497274177725660884449,
+        "trailer": 100907847419178648861278887433534600253022879077392258651283964665858873159812
+      },
+      "en/2": {
+        "donor": 79190309292270052073116816598065381679903122321521789431535134806894054299273,
+        "key": 70859782759348812092301942639896444153411656351583628492152178383956712006516,
+        "readers": 99221663388560902399715965757623032129613076163462251118042397911247609520856,
+        "subset": 69991366623182849044335081701728197774167489640202324735959945164205050470947,
+        "text": 104437689743848460053275770876591269375948182921153035914068233377541084306998,
+        "trailer": 100987352438303894724511844785937865470936789464494842791726874901510769454136
+      },
+      "en/3": {
+        "donor": 68058824690593337570809151244764500426080614174977008944568981355132702779343,
+        "key": 91488329294383987034796474990696486640577794691273150392913076557767958784241,
+        "readers": 62066130892215339094848483241877358079489951496991331799869476224423009360956,
+        "subset": 73817351414015367899338049680608853220731407523016613473448033553786271199967,
+        "text": 99770800207220575967336101824640764489584616192344143418467497922909167478932,
+        "trailer": 86889483038743964868916173472052315985065086257462426960930930743758271985025
+      },
+      "en/4": {
+        "donor": 77080818014877896194653515267668780595287963478396791334438268158215648538797,
+        "key": 73230508325385938945956122716733909564136405385476149402401028805436237918865,
+        "readers": 88714536532014595751054107801186571749374782784637245026633041612268784644364,
+        "subset": 69966995705333885658178323333599437678712644732887761339932938147712769325529,
+        "text": 74122420406874224752404653611759629903537707340756632292443265368893682960411,
+        "trailer": 111063843457323753877065276028844741307858461892029687766390488726644344475992
+      },
+      "en/5": {
+        "donor": 97281121298162183487415968438069164187374377237300882437297281223924878645033,
+        "key": 65461996525973039515794300424944149053598298148777103215453618358646476990994,
+        "readers": 66767550978145760627725176681892388382767283516382968396016818263798533673533,
+        "subset": 86003279851203022161316695210910969965229381474413502033570615751540388061201,
+        "text": 97613756894842559885648210092143447003317133589756464571542443811377200352562,
+        "trailer": 59874341195029261223763203063531278798432403328497910422610312742527582795844
+      },
+      "en/6": {
+        "donor": 93445674456141522412169121706341133112182338465802122781524465994377134961340,
+        "key": 104533696747383374394778881462727527334243291935061891812688263931635953866265,
+        "readers": 76476537988428146165835307699211256403163431787693615490835553398391895495216,
+        "subset": 61179749665570617990985391218581200154203409272822990997196723133397062308552,
+        "text": 72447056533701933944761861529381198577603240620419280979450314998821527295457,
+        "trailer": 83752350066489114743613073003675022443395626044916414316640037124395475775968
+      },
+      "en/7": {
+        "donor": 58733251974733068168834768357011301978583616955170489278606900863591144277443,
+        "key": 61665760349735290007364669939982447091981646801085903016097959823592463816765,
+        "readers": 62344036406119295188233092534311509780233463874769388109707752902134971015157,
+        "subset": 107151359465059453753930102552403846243042636760337705062546548346417991985038,
+        "text": 61410142000492515039416519858916776111402191941677326424561672759089427683357,
+        "trailer": 71137512386111524895022974006396320948908238345553414426058711655440357730375
+      },
+      "en/8": {
+        "donor": 87152254267842917066509615070756141492714449604081712286929926528764436969403,
+        "key": 59442090414459074239068546604136076011675515386601120068801413838658415585677,
+        "readers": 99984553151885881267251397747346619151802443084175742044114588574841761779239,
+        "subset": 112506261145804566045389418006355892371344515266374113582534511895767009746195,
+        "text": 61245202608111441968152100270680476249629525868781365760404258068647552140516,
+        "trailer": 86147304189799169763597112320975897653920155918246627740926263976973169781388
+      },
+      "en/9": {
+        "donor": 75146993385950972943053055501476787028752691300165253196664153005812112647341,
+        "key": 65115519371133833766290747778852283714283820379061508602490159705134698393306,
+        "readers": 73824600421318609057272626617931430628230231658067233119376513004851353308974,
+        "subset": 62343583029373137505574885375718884313822122536724263566153475982258817166895,
+        "text": 64753547479853936653218110293502575322629263231178221509853628882989642762387,
+        "trailer": 63294882483955718578106764447721061275391552588691572763666624088987542056095
+      },
+      "fi/0": {
+        "donor": 107482514772162892385343143019636547805933506635616656892896276327641978287093,
+        "key": 84045537463105539933860309603727175151319915785057176130366834939535008744509,
+        "readers": 101656085941224540655628732302951706985309758270314435414182707993044211219959,
+        "subset": 70557780038485975181844092556163940107802652231131612874830730186006397739958,
+        "text": 73577897735369720536401812253537939622089061125072333164390354593141598684457,
+        "trailer": 83232255402952099351386374208951217767552206570130083984925399621128328071633
+      },
+      "fi/1": {
+        "donor": 111265996690559189413882465991375613613965086244506376055936683894934162963531,
+        "key": 112223982212738994232738486880584545309539585489463629055357899658768768777805,
+        "readers": 94623472608376339906005657495004853091248916632627579046510640081514437473550,
+        "subset": 109780723264558106102906643851204748089808746163713088250256517882212839990543,
+        "text": 77611556960362244556903928604062704179184744749942235795769819132614991998882,
+        "trailer": 97744429938132504441395159132684859080473041123579792946750863631605341089400
+      },
+      "fi/2": {
+        "donor": 87051625511757140468778714190466914141112818310739042113908403681704081005490,
+        "key": 68283612635350328227977736490550194987063658435916331987987203153338324747896,
+        "readers": 113027574354567518060002096285843911035348623089955631257212920868871639306100,
+        "subset": 99353547065207980508520262665598172982664354449427940890868075018561006969480,
+        "text": 75509642755351144954885694503909663008205210641124049451170739883141583341067,
+        "trailer": 77640472922559980242884041063284309667115553819994489728319114391511654674073
+      },
+      "fi/3": {
+        "donor": 89116255311897858894693473417418519857834672737021247654661945653400161800807,
+        "key": 103782763947240846911650461681415397994187560014062813595211590020513273137168,
+        "readers": 112779748453549357103106694875223218865327792183357177954295579181499945446829,
+        "subset": 68974447490572085696042800327019085220469587097490448810346000615026865073387,
+        "text": 92133006962605714221823404081268081340036835980045920283507236729170013786893,
+        "trailer": 68696151528695708714247006513209710761217343327912016605559319792414666675280
+      },
+      "fi/4": {
+        "donor": 90936801608142174976317909527574683106452602646851056290561843331199606391074,
+        "key": 84835449966850283939126048062171308999504594484619529216727391286464475452668,
+        "readers": 67015868806704325276252753489080458397519709260276992158804825403158718707125,
+        "subset": 64513392484944764472494513009914633201677472528168843592952536242076774612801,
+        "text": 87488192258267122280914232040141819748092098199206392220900984884613459829774,
+        "trailer": 62185068660104134060932273312715360971786908868257639708574529475582215779853
+      },
+      "fi/5": {
+        "donor": 112272231463631950548188827261787904310457022520944730022930551930253438351927,
+        "key": 98131417496072925564054726405842208799473014520056988844724086325504595251460,
+        "readers": 105830257899852232004282594733632000122471570558394074654349174212018386266807,
+        "subset": 92417722229615800895661473641656264251482053545945141055592351816217887045066,
+        "text": 110624912511969949964812782796426700048861864576218117603320942947395252961480,
+        "trailer": 73149816416774017917232071497463595685741983224095323212984941755089362231027
+      },
+      "fi/6": {
+        "donor": 114601009309629965759404370949787744600156069042489316795054695156242171111322,
+        "key": 99962324246954738049802352401717997603041443279311450640290350156256892756276,
+        "readers": 73658640892287068866678350844645197707004399312745065604885708434294077318162,
+        "subset": 64299199704935780782189086844480171494654767517556442673758169855021391344424,
+        "text": 113036230422089651869459791196858635416649181104561249005498910165101783849267,
+        "trailer": 90379039041382247182663582912335685868373671333817094971906241735096009212434
+      },
+      "fi/7": {
+        "donor": 97180615859195972354631063022719937061219178565132135023736415615998267716751,
+        "key": 89295277151974374146226254098477013332785856990296969121701630823355588810423,
+        "readers": 69572015821789603313954186241086533989595771338248530691750785912046332978393,
+        "subset": 70931763319559178816191405371651883412276329283898537436747680179359842025315,
+        "text": 67780844253037788043706443800146224567294894448129410949173623691637768263097,
+        "trailer": 78548106592602948098938401587473332129555300903929959028357339274448962179832
+      },
+      "fi/8": {
+        "donor": 73295526940484053951524746959713075523153026162574708651213159642666576906836,
+        "key": 86717280733181683283087466551510266483672165083155456404635978855875621693456,
+        "readers": 100143633492215589700199764774835126147644158431122953499357756245079838309685,
+        "subset": 105816283892197929026171700195262842017312890601999862857232216038733867927014,
+        "text": 88271602501314972442792789163977964275850945024453644247581844708832039245942,
+        "trailer": 90325936384791692779090051383008986341868153727358404857838276163396112349389
+      },
+      "fi/9": {
+        "donor": 108575962873267485772357572648147758386937233084393457539173711487205525924103,
+        "key": 69236667326388253823905280261634211030593331458262673615368893831577785906779,
+        "readers": 94186571783805164837846738033476343124699245258544251177277209250813839031361,
+        "subset": 84657469332868294438581200646017974184565111138364189705372306785598446870416,
+        "text": 94743594112430885769862720926648583988823538021816040815799888671083965102527,
+        "trailer": 106330089169735391391472338118124369028248915604934647276307176074657732901383
+      }
+    },
+    "source": "Use Practice.source with the 1842 S3 windows and opening tree. Replace the final k hidden tokens in the selected messages with the same suffix of one length-20 book window. Draw its start uniformly in the encoded middle half of that deck's book, redrawing only if the window ends with a space. No repeat-density or appearance conditioning. Verify all untouched S3 prefixes and the planted shared suffix physically. Pick the four-message subset once per deck by uniform sampling. Zero plant uses the same source and key without shared replacement."
+  },
+  "reference": "Nearest-rank 90th percentiles. Require score strictly above the maximum of every eligible zero-plant deck's shifted max-score q90 and the per-language unshifted zero-plant q90s. For each practice deck and all its paired arms, exclude its own zero-plant deck from both references. Use all 20 for the Eye pass.",
+  "status": "FROZEN_BEFORE_FRESH_PRACTICE_AND_EYE_SCORES",
+  "step": 1845,
+  "workers": 1
+}
