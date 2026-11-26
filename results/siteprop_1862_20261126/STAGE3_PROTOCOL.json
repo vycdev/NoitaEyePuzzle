@@ -1,0 +1,32 @@
+{
+  "case_cpu_seconds": 3600,
+  "code": [
+    {
+      "bytes": 13887,
+      "path": "scripts/sp1862_siteprop.py",
+      "sha256": "7aa754f0b9d969ab21dec6a68a75d9da4c8351ea3cbbeb7c3fffa5b1d7bf0010"
+    },
+    {
+      "bytes": 12513,
+      "path": "scripts/sp1862_scores.py",
+      "sha256": "9199d19bfd6ef8fcb5f027aee4d82cd4572e537b8c7d1f136257530435c72308"
+    },
+    {
+      "bytes": 10740,
+      "path": "scripts/sp1862_repair.py",
+      "sha256": "47126181ea90e11c434ebc080368dcb0834ce9aea73f06ffad09d54f2a825a68"
+    }
+  ],
+  "exact_cpu_seconds": 120,
+  "initial_layout": "1853 rank-one guess and its most-frequent-letter rotation anchor.",
+  "order": "Highest current bridge loss first. Propose the best legal site for that letter. Accept only a strict bridge score improvement to an unvisited layout. Recompute all conditional scores after each change. Keep every other site and the anchor fixed.",
+  "proposal_reservation": 180,
+  "proposals": "One complete 1791 start 16 to seed exact repair when the sound root is consistent. The exact reader uses the 840-letter schedule and a 120 CPU-second outer cap.",
+  "root_reservation": 100,
+  "stage2": {
+    "bytes": 106489,
+    "path": "results/siteprop_1862_20261126/STAGE2.json",
+    "sha256": "41e767b2e869f897d61fd1d44a40ab7fd207567432b9da0147bdd30787102a5d"
+  },
+  "truth": "Only the separate grader sees the planted layouts. All distance grades follow search."
+}
