@@ -1,0 +1,307 @@
+{
+  "cases": {
+    "2": {
+      "pilot-en": {
+        "book": 79967,
+        "cpu_seconds": 900,
+        "cuts": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "seed": 345947619855642399944424926124870935330,
+        "shuffle_seed": null
+      },
+      "pilot-fi": {
+        "book": 78769,
+        "cpu_seconds": 900,
+        "cuts": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "seed": 435011260464297588545731685680415582048,
+        "shuffle_seed": null
+      }
+    },
+    "3": {
+      "fresh0-en": {
+        "book": 79969,
+        "cpu_seconds": 1800,
+        "cuts": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "seed": 555919891169282023257333828206981804324,
+        "shuffle_seed": 350024486231248657145752997794153105721
+      },
+      "fresh0-fi": {
+        "book": 78591,
+        "cpu_seconds": 1800,
+        "cuts": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "seed": 414325625725219595627362316539591103050,
+        "shuffle_seed": 390469242464715086813814012509531171418
+      },
+      "fresh1-en": {
+        "book": 79908,
+        "cpu_seconds": 1800,
+        "cuts": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "seed": 504600555205065992400034530778967660076,
+        "shuffle_seed": null
+      },
+      "fresh1-fi": {
+        "book": 78487,
+        "cpu_seconds": 1800,
+        "cuts": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "seed": 554163426582476078592335750046266838643,
+        "shuffle_seed": null
+      }
+    },
+    "4": {
+      "floor-en": {
+        "book": 79906,
+        "cpu_seconds": 1800,
+        "cuts": [
+          78,
+          81,
+          96,
+          81,
+          114,
+          102,
+          97,
+          98,
+          93
+        ],
+        "seed": 468200687426308050224632168102595286416,
+        "shuffle_seed": null
+      },
+      "floor-fi": {
+        "book": 78366,
+        "cpu_seconds": 1800,
+        "cuts": [
+          78,
+          81,
+          96,
+          81,
+          114,
+          102,
+          97,
+          98,
+          93
+        ],
+        "seed": 539723024253596238149526883907264232599,
+        "shuffle_seed": null
+      }
+    }
+  },
+  "code": [
+    {
+      "bytes": 7786,
+      "path": "scripts/sw1853_audit.py",
+      "sha256": "b6912abfa16fa61de2cef78815d282112ff292072f3f4173ef8c0a0de1a6ea55"
+    },
+    {
+      "bytes": 8998,
+      "path": "scripts/sw1853_checks.py",
+      "sha256": "1d7c494303468885f00122649addc87fa6c59b1b0f19db72ab3b33863ca456c5"
+    },
+    {
+      "bytes": 12296,
+      "path": "scripts/sw1853_panel.py",
+      "sha256": "6df5191b1ad1ad52ddbec88be0cd11e9d750120924391858c4c248aa6e429148"
+    },
+    {
+      "bytes": 18612,
+      "path": "scripts/sw1853_reader.py",
+      "sha256": "4c050c3a7a80591267e11b316acbfaa368e0de694c3e5d61e94a53db66e1d025"
+    },
+    {
+      "bytes": 6427,
+      "path": "scripts/sw1853_run.py",
+      "sha256": "899ee5bc2faf00e21bcced16573ae98397e9ea17b856c2e83c9dc127aa5549c5"
+    }
+  ],
+  "corpus": {
+    "bytes": 5481,
+    "path": "results/sitesw4_1853_20261126/BOOKS.json",
+    "sha256": "fb7c16a6adfb7b576c4573ec913e8258207309d703647244a2c8397616c31915"
+  },
+  "early_required_hops": 10,
+  "engine": {
+    "bridge": {
+      "bytes": 34240,
+      "path": "generated/sitesw4_1853/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    "pysat": "1.9.dev17",
+    "sat": "CaDiCaL 300",
+    "seed": 1409
+  },
+  "frame": {
+    "bytes": 6484,
+    "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+    "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+  },
+  "gate_credit": false,
+  "inherited_code": [
+    {
+      "bytes": 20246,
+      "path": "scripts/cg1426_pool.py",
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "bytes": 11466,
+      "path": "scripts/cw1656_worker.py",
+      "sha256": "919542883de4ab9ee80f2cea7b840330e82d0bc5096271ebb150699b0bc6a0c9"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 4991,
+      "path": "scripts/fs1808_paths.py",
+      "sha256": "b2dfaca5fbf4b431c0a8d1a072d791c4e488aa1a7aa6951563df22cf41f430d3"
+    },
+    {
+      "bytes": 15706,
+      "path": "scripts/fs1811_repair.py",
+      "sha256": "13960e3556080d1a2c730feca6862bb1de989b57dbddb68c814f06485c40ffef"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 5459,
+      "path": "scripts/jl1778_outer.py",
+      "sha256": "a4925e4f2259d1813d972d900bcb4037c302274d228bf9bc0342bd5f3d937bce"
+    },
+    {
+      "bytes": 4859,
+      "path": "scripts/jl1778_signal.py",
+      "sha256": "59432b6dac339c623238a428dc9cedd020cdccd1e045fbcfe852f62cca8c5c93"
+    },
+    {
+      "bytes": 6603,
+      "path": "scripts/lw1780_data.py",
+      "sha256": "3f1acea71899458cb344aca7178b2f63c14818449019894c5c4c9a3b78fa26ef"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 11846,
+      "path": "scripts/pw1837_inputs.py",
+      "sha256": "ad2e5285616b3e9b67a13df7593cfd363e37fd0520eb344c7b86a48c203a9387"
+    },
+    {
+      "bytes": 19846,
+      "path": "scripts/sc1409_replay_sat.py",
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "bytes": 19849,
+      "path": "scripts/sc1409_sat.py",
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "bytes": 9482,
+      "path": "scripts/sp1788_paths.py",
+      "sha256": "b72f9d51958d389c76bec441e29e9b600328ddf8a0c92e91edd653676bf2aa4b"
+    },
+    {
+      "bytes": 9015,
+      "path": "scripts/sy1785_symbolic.py",
+      "sha256": "b0a3f39ee96fa7d1b27dcba14d7a7982114cb937bea4b912b0d61873e96f25d6"
+    },
+    {
+      "bytes": 12988,
+      "path": "scripts/wt1694_solver.py",
+      "sha256": "b664fa45ab458f423911d5f556963b076d6512735312256f6f2a80a95799b8eb"
+    }
+  ],
+  "master_seed": 18530089,
+  "max_proposed_layouts": 3,
+  "moves": "Advance by one, then apply identity for letter 0 and any permutation touching at most four cards for every other letter. No unobserved adjacent-glyph bans.",
+  "proposed_layout_seconds_each": 24,
+  "qualifier": "At least 1007/1027 letters correct. Both keys independently re-encrypt all nine messages. Any residuals must belong to that proven ciphertext equivalence.",
+  "refinement_batch": 64,
+  "rules": {
+    "2": "Both practice decks qualify before starting Stage 3.",
+    "3": "At least 3/4 qualify and both within-message shuffles are proved keyless.",
+    "4": "Two fresh cases at 840 supplied letters, feasibility only."
+  },
+  "seal": "Commit and push decisions and key hashes before the grader reads the answer files.",
+  "sites": "All 27 withheld. Anchor the most frequent supplied letter at 0 by rotation. Every other letter starts with all 83 choices and cyclic nonadjacency.",
+  "source": "Public Gutenberg prose. Reuse step 1837 opening-only natural-text framing and the W4 whole-deck no-double rejection prior.",
+  "version": "sw1853-v1"
+}

@@ -1,0 +1,138 @@
+{
+  "awake_seconds": 1174.747,
+  "duplicate_review": {
+    "earlier_work": {
+      "1577/1580/1587/1591/1594/1595/1604": "29-card W4 or wider work, including unrestricted sites and family F",
+      "1611": "83 cards, fixed floor layout, triple-return screen",
+      "1778": "83-card whole-text English W4 with sites withheld at intake. It gave the exact reader three fixed banks and capped with zero keys. The new exact search also changes the bank.",
+      "1783": "Whole-text handoff and fresh attempts used L1249. The archived W4 English bank was an input to the wrong-law L1249 local-repair diagnostic.",
+      "1784/1791/1801/1812/1821/1825/1829/1837": "83-card W4, bank supplied",
+      "1795\u20131830 free-site series/1836/1849": "83 cards, sites withheld or refuted, L1249 rows"
+    },
+    "exact_duplicate": false,
+    "ledger": {
+      "data/research-map.json": {
+        "lines_scanned": 14497,
+        "matching_lines": 47
+      },
+      "notes/IDEAS.md": {
+        "lines_scanned": 37242,
+        "matching_lines": 603
+      }
+    },
+    "main_revision": "2137316be0746ea752d7268a8c5813dd31db11ba",
+    "target": "83 cards, nine messages, whole supplied text, independent W4 moves and free sites"
+  },
+  "l1249": {
+    "archive": {
+      "bytes": 67156,
+      "path": "generated/freesite7_1817/inputs/1815-certificate.json",
+      "sha256": "116da9bd920e5794db046cff2fbdcee9498543434aeffd4b817e8d03128ccc6b"
+    },
+    "replay": {
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    }
+  },
+  "pins": {
+    "L1249": {
+      "commit": "c97c7f58c8373ddcaeb4f0fc37cfcad976255fa9",
+      "files": [
+        {
+          "bytes": 12957,
+          "path": "scripts/fs1817_reader.py",
+          "sha256": "02691697a2808e7e49551aaae8f74aeaf7d96c4cad33d8c6d7d77a1d21319b05"
+        },
+        {
+          "bytes": 668,
+          "path": "scripts/fs1817_worker.py",
+          "sha256": "d4bf5e70c7e3f1aab5337a708858ae90d3569b07691a73c8d646d2cc3b35c158"
+        },
+        {
+          "bytes": 20428,
+          "path": "scripts/fs1817_panels.py",
+          "sha256": "12c848ef749353ce42f26cc35147917fbadbdc7fbe3d8328b3a03bca1b4f6095"
+        },
+        {
+          "bytes": 15706,
+          "path": "scripts/fs1811_repair.py",
+          "sha256": "13960e3556080d1a2c730feca6862bb1de989b57dbddb68c814f06485c40ffef"
+        },
+        {
+          "bytes": 12385,
+          "path": "scripts/fs1813_conflicts.py",
+          "sha256": "cfa63765df34ea12c38006a66be8577d2ea8ce6ba75afb2cdefea33c31cf7dc5"
+        },
+        {
+          "bytes": 16852,
+          "path": "scripts/fs1795_reader.py",
+          "sha256": "4aee1e7194a8c34eea33c9c6dfdcbe32d01850144105e5d333c7ebab884266b8"
+        },
+        {
+          "bytes": 9511,
+          "path": "results/freesite7_1817_20261126/PANEL_FREEZE.json",
+          "sha256": "2b8bb8381aa96a7d61eafe5eea7e93f86a1d1991f5f60f3e39800193cb26d44d"
+        }
+      ]
+    },
+    "W4": {
+      "commit": "5abe84da8baecad047673c88c349cb37cb382535",
+      "files": [
+        {
+          "bytes": 10480,
+          "path": "scripts/wr1784_rule.py",
+          "sha256": "517a9d890b7af867667faf121d7e413cff448ca3630c3bdffcb473fe64aeac3a"
+        },
+        {
+          "bytes": 28841,
+          "path": "scripts/wr1784_run.py",
+          "sha256": "cf12fabf407f1549eb2b8940d8176840f9eca25aee25b84b0c9d2fbd844354da"
+        },
+        {
+          "bytes": 12492,
+          "path": "scripts/wr1784_repair.py",
+          "sha256": "14762dd811869479d603327a2b50328494c7dc81c6ee7c6cf72810578b07c1d0"
+        },
+        {
+          "bytes": 3616,
+          "path": "scripts/wr1784_worker.py",
+          "sha256": "ccea71cab9c6b48fd28da92299d002bc1868f234a17196c3c422f80e8a3b62ca"
+        },
+        {
+          "bytes": 4306,
+          "path": "scripts/lw1780_layout.py",
+          "sha256": "0489e9774d12e3201db49580e0892a73dc72a3d07aba3d9bfc945ce1ef612d16"
+        },
+        {
+          "bytes": 26193,
+          "path": "results/w4repair_1784_20261125/FREEZE.json",
+          "sha256": "9667103315b3073fcbc60841b5ea487e8ee918a4eb72eca8aed74dede6dd4841"
+        }
+      ]
+    }
+  },
+  "remaining_awake_seconds": 11425.253,
+  "status": "PASS",
+  "utc": "2026-11-26T16:00:51.751+00:00",
+  "w4": {
+    "packet": {
+      "bytes": 22098,
+      "path": "generated/w4repair_1784/inputs/en-B.packet.json",
+      "sha256": "b5feba6d61beda69877a19fdc4e34f0d97211871b03e6da115231ecc1d17a6c7"
+    },
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "witness": {
+      "bytes": 33180,
+      "path": "generated/w4repair_1784/solve/en-B.reader.key.json",
+      "sha256": "38529dc1d168f4ecb7f02d018905ab73a55277c859d99207bdeb176c135d44d4"
+    }
+  }
+}
