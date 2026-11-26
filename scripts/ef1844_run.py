@@ -151,13 +151,18 @@ def mark_pilot(records, protocol):
 def pilot(revision):
     from en1840_pilot import books
 
-    deadline = deadline_for(2, start=True)
     assert not (OUT / "PILOT.json").exists()
     protocol = confirm(revision, practice_only=True)
-    assert any(row.get("event") == "stage1_pushed" and row.get("revision") == revision
-               for row in map(json.loads, (OUT / "CLOCK.jsonl").read_text().splitlines()))
+    events = [json.loads(line) for line in (OUT / "CLOCK.jsonl").read_text().splitlines()]
+    assert any(row["event"] == "stage1_pushed" and row.get("revision") == revision
+               for row in events)
+    if any(row["event"] == "stage2_start" for row in events):
+        deadline = deadline_for(2)
+        clock("stage2_retry_pre_score", deadline, freeze_revision=revision)
+    else:
+        deadline = deadline_for(2, start=True)
     practice = protocol["practice"]
-    sources = books(protocol)
+    sources = books({"pilot": practice})
     offsets = shifts(protocol["null"]["seed"])
     records = []
     for tag, spec in sorted(practice["seeds"].items()):
