@@ -1,6 +1,7 @@
 """Audit new public Gutenberg books against the committed research record."""
 from hashlib import sha256
 import re
+from collections import defaultdict
 from urllib.request import Request, urlopen
 
 from fs1817_run import OUT, WORK, checkpoint
@@ -26,15 +27,26 @@ def searchable_paths():
                    and not any(part in {'raw', 'truth', 'generated', 'evaluator'} for part in path.split('/'))})
 
 
-def matches(revision, paths, expression, *, fixed=False):
-    found = []
+def source_index(h, paths, candidates):
+    """Index the checked-out bytes of the pinned source metadata once."""
+    books = {row[0]: row[1].casefold() for menu in candidates.values() for row in menu}
+    prefix = r"""(?:pg[:_ -]?|ebooks/|epub/|book[-_ #:]+|["']id["']\s*:\s*)"""
+    identifiers = {n: re.compile(rf'{prefix}{n}(?![0-9])') for n in books}
+    hashes = defaultdict(list)
+    seen = defaultdict(list)
+    digest_pattern = re.compile(r'\b[0-9a-f]{64}\b')
     for offset in range(0, len(paths), 220):
-        result = git('grep', '--threads=1', '--no-color', '-i', '-l', '-F' if fixed else '-E', '-e', expression,
-                     revision, '--', *paths[offset:offset + 220], check=False)
-        if result.returncode not in (0, 1):
-            raise RuntimeError(result.stderr)
-        found.extend(p.split(':', 1)[1] for p in result.stdout.splitlines())
-    return found
+        h.require_time()
+        batch = paths[offset:offset + 220]
+        git('diff', '--quiet', 'HEAD', '--', *batch)
+        for path in batch:
+            data = (ROOT / path).read_text(encoding='utf-8', errors='replace').casefold()
+            for number, title in books.items():
+                if title in data or (str(number) in data and identifiers[number].search(data)):
+                    seen[number].append(path)
+            for digest in set(digest_pattern.findall(data)):
+                hashes[digest].append(path)
+    return seen, hashes
 
 
 def public_book(h, number, title, author, language):
@@ -82,16 +94,14 @@ def audited_books(h):
     ref_names = git('ls-files', '--', 'data/reference_texts/pg*.txt',
                     'data/reference_texts/*_pg*.txt').stdout.splitlines()
     scope_digest = sha256('\n'.join(scope).encode()).hexdigest()
+    prior_books, prior_hashes = source_index(h, scope, candidates)
     books, rejected = {}, {}
     for tag, menu in candidates.items():
         for number, title, author, language in menu:
             h.require_time()
-            if number in {book['id'] for book in books.values()}:
+            if number in rejected or number in {book['id'] for book in books.values()}:
                 continue
-            title_pattern = re.escape(title).replace(r'\ ', ' ')
-            identifiers = r"""(pg[:_ -]?|ebooks/|epub/|book[-_ #:]+|["']id["'][[:space:]]*:[[:space:]]*)"""
-            expr = rf'{identifiers}{number}([^0-9]|$)|{title_pattern}'
-            seen = matches(revision, scope, expr)
+            seen = list(prior_books[number])
             seen += [path for path in ref_names if re.search(rf'pg{number}([^0-9]|$)', path, re.I)]
             if seen:
                 rejected[str(number)] = dict(reason='prior title or Gutenberg ID', paths=seen[:30], total=len(seen))
@@ -102,7 +112,7 @@ def audited_books(h):
                 rejected[str(number)] = dict(reason='public source unavailable or differing metadata', detail=str(error))
                 continue
             for digest in {book['raw']['sha256'], book['wire_sha256'], book['normalized_sha256']}:
-                seen.extend(matches(revision, scope, digest, fixed=True))
+                seen.extend(prior_hashes[digest])
             known = {book['normalized_sha256'] for book in books.values()}
             if seen or book['normalized_sha256'] in known:
                 rejected[str(number)] = dict(reason='matching source hash', paths=seen[:30], total=len(seen))
@@ -111,6 +121,7 @@ def audited_books(h):
             checkpoint('BOOKS_PROGRESS', status='RUNNING', books=books, rejected=rejected)
             break
         else:
+            checkpoint('BOOKS_PROGRESS', status='CANDIDATES_EXHAUSTED', case=tag, books=books, rejected=rejected)
             raise OSError(f'No new audited public source available for {tag}')
     checkpoint('BOOKS', status='AUDITED_BEFORE_DRAW', books=books, rejected=rejected,
                commit=revision, reviewed_tracked_metadata_paths=len(scope), path_list_sha256=scope_digest,
