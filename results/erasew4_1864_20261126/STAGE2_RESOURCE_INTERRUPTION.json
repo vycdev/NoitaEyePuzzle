@@ -1,0 +1,68 @@
+{
+  "attempts": {
+    "ew1864_pilot-en": {
+      "charged_upper_bound": 471.570472,
+      "interruption_root_rss_cap": true,
+      "log": {
+        "bytes": 1510,
+        "path": "generated/erasew4_1864/logs/ew1864_pilot-en.1795719977243237000.log",
+        "sha256": "9741e78fed29e9d149d53914ba2b12946a92f5d8cc04e44f3b4c3eb65e45d897"
+      },
+      "state": {
+        "cpu_seconds": 443.679628,
+        "events": [
+          {
+            "cpu_seconds": 4.373095,
+            "phase": "fixed-row replay",
+            "tables": 18
+          },
+          {
+            "bound": 0,
+            "cpu_seconds": 0.312349,
+            "phase": "guarded finite-row repair",
+            "tables": 0
+          },
+          {
+            "blocks_first": false,
+            "bound": 0,
+            "cpu_seconds": 438.888395,
+            "root_consistent": true,
+            "verdict": null
+          }
+        ],
+        "lower_bound": 0
+      }
+    },
+    "ew1864_pilot-fi": {
+      "charged_upper_bound": 470.275131,
+      "interruption_root_rss_cap": false,
+      "log": {
+        "bytes": 102,
+        "path": "generated/erasew4_1864/logs/ew1864_pilot-fi.1795719978538578000.log",
+        "sha256": "159e89e5c85f7a7f4dd8ab2fbdcca6c876e4844463d4326eaf169f97244dab55"
+      },
+      "state": {
+        "cpu_seconds": 0.644358,
+        "events": [
+          {
+            "cpu_seconds": 0.333672,
+            "phase": "fixed-row replay",
+            "tables": 13
+          },
+          {
+            "blocks_first": false,
+            "bound": 1,
+            "root_consistent": true
+          }
+        ],
+        "lower_bound": 1
+      }
+    }
+  },
+  "awake_seconds": 4593.439,
+  "diagnosis": "The inherited native prefix library tests process resident memory against 4 GiB. Running it again after a large SAT scope crossed that guard. Both owned readers were reaped; no case was graded.",
+  "remaining_awake_seconds": 9806.561,
+  "status": "RESTART_BEFORE_GRADING",
+  "stop_upper_utc": "2026-11-26T19:14:07.813709+00:00",
+  "utc": "2026-11-26T19:14:51.458+00:00"
+}
