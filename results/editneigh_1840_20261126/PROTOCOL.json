@@ -1,0 +1,584 @@
+{
+  "case_counts": {
+    "a_strict_s3": 0,
+    "b_fork_pairs": 36,
+    "c_other_s3": 15,
+    "s3_1267_branch": 2
+  },
+  "case_rates_sha256": "9e35678906b2c82a8541bd99ad360b0d4aa81fdda59c9a0b2854ea382d5377d9",
+  "case_rule": {
+    "a": "The whole remaining merged span is a partial bijection after omission of the single aligned cell, and the same directional prediction has pre- and post-cell support.",
+    "b": "Every unordered pair of bodies at its first difference; x from lower body ID, redraw y in the higher body context.",
+    "c": "All remaining predictable mismatches in the merged S3 spans. Omit the queried cell, use the unique most frequent same-source glyph mapping in each direction. Count each physical target once when its predictions agree. Tied or absent mapping does not supply a defined y.",
+    "repair": "Separate selected S3 branch from step 1267; omit all incident offsets of the two selected cells from prediction and score only those targets with a unique y. U belongs to a separate source hypothesis and is outside this S3 test."
+  },
+  "case_sha256": "dbf933ad2d257b6940ed936fb325a0ceeb61e97706579d83437b796f803949e5",
+  "code": [
+    {
+      "bytes": 24411,
+      "path": "scripts/en1840_measure.py",
+      "sha256": "c9cbbb9a19cca8ef2261e99dafbb4afad0264dcd5ab166267d3d2eff48a7d05d"
+    },
+    {
+      "bytes": 10639,
+      "path": "scripts/en1840_pilot.py",
+      "sha256": "3d80a34214567f5cbffbcf5e01384177849d9a8b3ddf72bc666ea1e8eb2bfef6"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 6522,
+      "path": "scripts/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 5633,
+      "path": "scripts/rr1769_measure.py",
+      "sha256": "04b051f344207e105e1d39d316261c1c75a782cef9b6ce4c4969f7324747b07c"
+    }
+  ],
+  "exact_convolution_oracles": 341,
+  "frame": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "opening_pairs": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ],
+    "opening_tree": [
+      [
+        2,
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      [
+        9,
+        [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        20,
+        [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      [
+        24,
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    ],
+    "planted_windows": [
+      [
+        0,
+        52,
+        2,
+        64,
+        25
+      ],
+      [
+        1,
+        61,
+        2,
+        36,
+        25
+      ],
+      [
+        1,
+        28,
+        2,
+        33,
+        28
+      ],
+      [
+        1,
+        59,
+        2,
+        69,
+        27
+      ],
+      [
+        1,
+        31,
+        2,
+        71,
+        25
+      ],
+      [
+        4,
+        62,
+        6,
+        71,
+        28
+      ],
+      [
+        4,
+        62,
+        7,
+        74,
+        28
+      ],
+      [
+        4,
+        62,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        67,
+        7,
+        70,
+        34
+      ],
+      [
+        6,
+        81,
+        7,
+        84,
+        26
+      ],
+      [
+        6,
+        56,
+        8,
+        57,
+        33
+      ],
+      [
+        6,
+        67,
+        8,
+        68,
+        30
+      ],
+      [
+        6,
+        70,
+        8,
+        71,
+        28
+      ],
+      [
+        6,
+        71,
+        8,
+        72,
+        28
+      ],
+      [
+        7,
+        67,
+        8,
+        65,
+        33
+      ],
+      [
+        7,
+        73,
+        8,
+        71,
+        28
+      ],
+      [
+        7,
+        74,
+        8,
+        72,
+        28
+      ],
+      [
+        7,
+        33,
+        8,
+        32,
+        33
+      ]
+    ]
+  },
+  "graph": "Numeric nonwrapping +/-1 in exactly one archived base-5 digit, inside 0..82. Validate lane 2's broader any-other-value graph and use its one-step subset.",
+  "graph_sha256": "55ef1caba29ba0c8b46cdbb7722f026fb5411e6908473e2c7b8c6c0f2aaafaaa",
+  "null": "Hold x fixed. Draw y independently and uniformly from 0..82 excluding x and the immediate neighbours of the target cell. Probability is legal neighbours of x over total legal alternatives. Exact Poisson-binomial integer convolution. Log recorded predictions outside the no-double support separately. The reference does not model correlations from copy alignments, shared labels or sibling forks.",
+  "pilot": {
+    "books": {
+      "en0": {
+        "id": 1400,
+        "normalized_sha256": "683aec693356efa0ca4aa6bc8ab18dade6cdd6e5d5e95caa60606e2de9e764d1",
+        "raw": {
+          "bytes": 1033801,
+          "path": "generated/eyelike_1774/sources/pg1400.txt",
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        },
+        "source_pin": {
+          "bytes": 1033801,
+          "path": "generated/singleton770_1652/sources/pg1400.txt",
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        },
+        "title": "Great Expectations"
+      },
+      "en1": {
+        "id": 1260,
+        "normalized_sha256": "b33611f519d87fcf90c879c70f278b6a22dab987340ffea2a09a70526fb4a5a9",
+        "raw": {
+          "bytes": 1070329,
+          "path": "generated/eyelike_1774/sources/pg1260.txt",
+          "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+        },
+        "source_pin": {
+          "bytes": 1070329,
+          "path": "generated/singleton770_1652/sources/pg1260.txt",
+          "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+        },
+        "title": "Jane Eyre"
+      },
+      "fi0": {
+        "id": 65928,
+        "normalized_sha256": "bb7f28656881fec3727ae2fcc664b4061f2ad48a49329ae53a786a3c611ca088",
+        "raw": {
+          "bytes": 432088,
+          "path": "generated/eyelike_1774/sources/pg65928.txt",
+          "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+        },
+        "source_pin": {
+          "bytes": 432088,
+          "path": "generated/singleton770_1652/sources/pg65928.txt",
+          "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+        },
+        "title": "Toisten ihmisten lapset"
+      },
+      "fi1": {
+        "id": 71242,
+        "normalized_sha256": "9b526856f6b45c39529e2fe77a03c353070912b173557f829c56115b63abe54c",
+        "raw": {
+          "bytes": 123345,
+          "path": "generated/eyelike_1774/sources/pg71242.txt",
+          "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+        },
+        "source_pin": {
+          "bytes": 123345,
+          "path": "generated/singleton770_1652/sources/pg71242.txt",
+          "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+        },
+        "title": "Syd\u00e4nmailta"
+      }
+    },
+    "builder": "1774 Practice.source and conditioned L1249/W4 rows; 1775 non-adjacent reader bank. Five fresh keys per law and language; two public books alternate. Use the committed S3 windows and opening tree.",
+    "contamination": "Ten base decks per language. Pair m=0 and m=4 variants per base for the power rule (half contaminated), plus m=2 diagnostic companions. All m=0 candidate cells change to real different letters. In m=2 or m=4, restore that many randomly selected letters, replay the deck and change those emitted glyphs by one legal numeric step. If a selected cell has no legal neighbour, that packet fails its contamination arm.",
+    "matched_n": "Plant the same counts as the S3 cases, using distinct nonadjacent synthetic copy cells beyond the opening. Select a and branch subsets of the matching size, without digit information. Evaluate known source edits with a read at the same live deck state and original copied letter as y. This gives the score the benefit of known alignment and predicted labels.",
+    "seed": "Unsigned first 64 bits of SHA256('EDITNEIGH1840/' + label), big endian.",
+    "source_1774": "5002df50e",
+    "source_1775": "e0a7eebed",
+    "success": "In each language set a must flag at least 8/10 m=4 packets, with at most 1/10 m=0 flags. Show the same rates for c and the separate 1267 branch, and clean controls for the 36 forks. No alternate analysis overrides the stop."
+  },
+  "stage0": {
+    "bytes": 7825,
+    "path": "results/editneigh_1840_20261126/STAGE0.json",
+    "sha256": "73820d82f0be58ef593eb4f83f3489bd90a82a1954a1f4b38cb668cf8e1d4d7b"
+  },
+  "statistic": "Inclusive upper-tail probability of the total number of exact one-step hits, with individual p <= 0.01 and at least 3 hits. Forks and loose copy set are diagnostics. A loose-set or branch flag cannot substitute for set a.",
+  "status": "FROZEN_BEFORE_PRACTICE_AND_EYE_SCORES",
+  "step": 1840,
+  "version": 1,
+  "workers": 1
+}
