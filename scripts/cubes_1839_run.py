@@ -160,8 +160,12 @@ def manifest(label, sites, deadline, spec, workers=2, top=WORK, stop_at_read=Fal
         row = read(folder / 'stock.json')
         timing['reader_status'] = row['status'] if row else None
         write(stock_time, timing)
-    timing = run_child('sweep', label, folder, deadline, CAP, PREFIX_CAP + 15, workers, stop_at_read)
-    write(folder / 'sweep-timing.json', timing)
+    sweep_time = folder / 'sweep-timing.json'
+    previous = read(sweep_time)
+    if not (previous and previous['status'] == 'FINISHED'
+            and all((folder / 'branches' / f'{site:02}.json').exists() for site in sites)):
+        timing = run_child('sweep', label, folder, deadline, CAP, PREFIX_CAP + 15, workers, stop_at_read)
+        write(sweep_time, timing)
     return folder
 
 
@@ -305,10 +309,12 @@ def main(mode):
         return
     spec = read(OUT / 'PROTOCOL.json')
     verify(spec['pinned_precheck'])
-    repair = read(OUT / 'LAUNCH_REPAIR.json')
-    if repair:
-        verify(repair['protocol'])
-    updated = {item['path']: item for item in repair['files']} if repair else {}
+    updated = {}
+    for name in ('LAUNCH_REPAIR', 'SHUFFLE_FRAME_REPAIR'):
+        repair = read(OUT / f'{name}.json')
+        if repair:
+            verify(repair['protocol'])
+            updated.update({item['path']: item for item in repair['files']})
     for item in spec['files']:
         verify(updated.get(item['path'], item))
     if mode == 'control':

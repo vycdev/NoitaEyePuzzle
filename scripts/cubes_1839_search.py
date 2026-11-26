@@ -7,7 +7,7 @@ import signal
 import sys
 import time
 
-from cubes_1839_precheck import OUT, WORK
+from cubes_1839_precheck import CONTROL, OUT, SHUFFLE, WORK
 from ft1578_runtime import GIB, ROOT, awake, environment, read, task_info, verify, write
 
 HARD_MEMORY = 5 * GIB
@@ -196,6 +196,13 @@ def worker(mode, label, folder, end, cap, workers, stop_at_read):
     folder, end, cap, workers = Path(folder), float(end), float(cap), int(workers)
     spec, pins = read(OUT / 'PROTOCOL.json'), read(OUT / 'STAGE0.json')
     data = read(ROOT / verify(pins['inputs'][label])['path'])
+    if label == SHUFFLE:
+        control = read(ROOT / verify(pins['inputs'][CONTROL])['path'])
+        assert data['packet']['ciphertext'] == control['packet']['ciphertext']
+        assert not data['packet']['names']
+        # The shuffle is reset-keyless independently of the coordinate gauge.
+        # Use the control's space-at-zero frame to test exactly its 80 branches.
+        data = data | {'menus': control['menus']}
     assets = pins['assets']
     bridge = ROOT / verify(assets['deadline.dylib'])['path']
     import sh1723_guarded_worker as guard
