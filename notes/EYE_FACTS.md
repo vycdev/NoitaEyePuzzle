@@ -467,6 +467,9 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 112. **VALUEDECK1852 — the W4 practice gate kept the Eye order score closed.** The frozen first 32 body positions gave 3,475 within-message pair opportunities after deduplicating shared opening paths. The maximum covered 720 geometric orders and all 82 nonzero advances. The .01 cutoff was 86 collisions from 360 random-start references. English/Finnish flags were **9/10 and 10/10 for L1249**, **7/10 each for W4**, **1/10 and 3/10 for W6**, and **0/20 each for random starts**. W4 ranked the planted order and advance first on **8/10 and 10/10**, counting exact reversal ties, but fell below the 8/10 flag bar in both languages. The Eye maximum and opening-omission check stayed closed. The result supplies no natural starting order for the solver lanes. [Report](VALUEDECK_20261126.md) · [Pilot](../results/valuedeck_1852_20261126/PILOT.json)
 
+113. **ADVCYCLE1854 — the common advance-cycle test missed the practice power bar.** The 18 copy-window offsets were rebuilt over 1,027 body glyphs. The frozen score counted mixed-window triangles and squares whose signed offsets sum to zero mod 83, using aligned cells with both body clocks below 83. The .05 cutoff was 85 from 320 matched free-move decks. Fresh English/Finnish flags were **0/20 and 2/20 L1249** against **16/20 each**, **0/20 each free**, and **0/10 each W4 and W6**. Both scores passed 72 exhaustive synthetic toy checks. The Eye score stayed closed, leaving no Eye tails, proposed starting order or readable text. [Report](ADVCYCLE_20261126.md) · [Fresh pilot](../results/advcycle_1854_20261126/PILOT.json)
+
+
 ## Constraints for the solver lanes
 
 - **FORKDRIFT1847, lanes 1–2.** Keep the current width panel. The failed Finnish free control leaves Eye move-width likelihoods and new equal-letter candidates unavailable. [Fact 109 controls](FORKDRIFT_20261126.md)
