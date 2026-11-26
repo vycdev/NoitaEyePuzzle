@@ -1,0 +1,160 @@
+{
+  "allocation": "Per cell, the separate 2,000-draw stream routes rates <=2% to 20,000 fresh primary draws and all others to 8,000. Only the primary stream enters Wilson intervals.",
+  "allocation_n": 2000,
+  "arms": [
+    "book",
+    "uniform"
+  ],
+  "awake_seconds": 480.799,
+  "branches": [
+    [
+      2,
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    [
+      5,
+      [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    [
+      9,
+      [
+        4,
+        6,
+        7,
+        8
+      ]
+    ],
+    [
+      20,
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    [
+      24,
+      [
+        0,
+        1,
+        2
+      ]
+    ]
+  ],
+  "correctness": "For each language, its fresh book-weighted L1249 point estimate must fall in the corresponding main Wilson interval. Fresh seeds are distinct from allocation, calibration and pilot.",
+  "cpu_seconds": 0.819,
+  "eye_null": "On pilot pass only, compute the score once on the nine Eye prefixes. Enumerate the exact one-sided tail over uniformly assigned ordered distinct first glyphs, holding the observed body prefixes fixed.",
+  "frame": {
+    "bytes": 6484,
+    "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+    "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+  },
+  "fresh_l1249_n": 60000,
+  "incompatibility": "Evaluate per language and arm. Call a rule incompatible for both primary languages only if both primary Wilson upper limits are <=0.001. The uniform-distinct arm is sensitivity. Quote point event-probability ratios to L1249 where the baseline has hits.",
+  "incompatibility_upper": 0.001,
+  "input": {
+    "bytes": 22756,
+    "path": "data/derived/trigrams.csv",
+    "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+  },
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "laws": [
+    "L1249",
+    "W4",
+    "W6",
+    "W8",
+    "free"
+  ],
+  "layout": "Uniform labeled 27-site non-adjacent 83-cycle bank from 1775, one shuffled common reset deck, emit then +1 then row perturbation. Raw laws, with no adjacent-double filtering.",
+  "moves": "Use raw 1774 priors. L1249 samples uniformly over identity, a 3-cycle, or two swaps with cycle-shape multiplicities. W4/W6/W8 choose an exact support and uniform derangement. All four bounded laws pin letter a to identity. Free has independent uniform permutations for every letter.",
+  "pilot": "Every practice cell pairs INSIDE and OUTSIDE via the same reset, rows, bank and book-opening bodies. INSIDE inserts the nine weighted distinct first letters with moves. OUTSIDE draws nine distinct glyphs uniformly independent of the deck and prepends them without moves. Both use the first 40 body glyphs and unconditioned decks.",
+  "pilot_cutoff": 4,
+  "pilot_n": 10,
+  "pilot_pass_inside": 8,
+  "pilot_pass_outside": 9,
+  "pilot_statistic": "Score = two times the number of first-glyph returns at gaps 4,7,...,40 minus the number in other gaps 1\u201340. INSIDE clears at >=4; OUTSIDE clears below 4. Require all four law/language cells.",
+  "pins": [
+    {
+      "bytes": 19121,
+      "path": "scripts/hi1827_run.py",
+      "sha256": "cbb2c9ef73b0476596679e4c4a7babe1d5365324f4d6b0741760b32c912f37f6"
+    },
+    {
+      "bytes": 5585,
+      "path": "scripts/hi1827_model.py",
+      "sha256": "f5aae8f28adb7df24de8d9107794eeb15e3ad4a2bb8a6f37ff61d546996ad319"
+    },
+    {
+      "bytes": 5646,
+      "path": "scripts/hi1827_sources.py",
+      "sha256": "45f922ef0b3dd5f5ea4a4aaf7852821c770f9d3300eb734ac578f4c97d99c068"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    }
+  ],
+  "primary_n": 8000,
+  "rare_allocation_trigger": 0.02,
+  "rare_primary_n": 20000,
+  "seed_scheme": "First unsigned big-endian 64 bits of SHA-256 of slash-joined HEADERIN1827 and labels in the frozen scripts.",
+  "sources": {
+    "bytes": 5340,
+    "path": "results/headerin_1827_20261126/SOURCES.json",
+    "sha256": "a93d93ca6e1285471aa089d140c2d214dbcdf3b0733c48d294c83b0c20a3c18b"
+  },
+  "stages": "Only Stage 0's supplied-key fixtures predate this freeze. All trial streams are disjoint by seed labels.",
+  "status": "FROZEN",
+  "survival": "All five branch groups visibly agree through their full observed lengths. Fork inequality and exact glyph identities are outside this event. Lengths are censored at each target.",
+  "text": "Two audited works per language, alternated by index. Use the middle half, NFKD a-z plus space, and 1279 P-tree prose with forced unequal sibling letters at forks. Book arm samples nine distinct a-z letters without replacement, weighting each step by remaining sentence-initial frequencies in the same book. Uniform arm uses nine distinct a-z letters with uniform weights.",
+  "utc": "2026-11-26T09:25:28.580+00:00",
+  "validation": "Full 1,036-glyph reference encryption vs truncated rotating array, pairwise ciphertext counter, and backward shared-site clause. Validate 50 of each language/header-arm cell per law.",
+  "validation_per_law": 200,
+  "wilson_z": 1.959963984540054
+}
