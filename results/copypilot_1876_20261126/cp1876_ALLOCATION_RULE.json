@@ -1,0 +1,36 @@
+{
+  "awake_seconds": 670.335,
+  "cap_awake_seconds": 1200,
+  "code": {
+    "bytes": 7842,
+    "path": "scripts/cp1876_allocate.py",
+    "sha256": "c7cb987548d71e1e42faa3cb1b902e5edf72d017daa99b6dd0be0fb4fc042a85"
+  },
+  "objective": "Count distinct unsupplied cells with at least one supplied window twin. Scan every redistribution of the same combined quota across each pair of messages. Take the first largest improvement in ascending message pair and proposed first cut order. Repeat until no pair can improve. Pick the best of 12 starts, breaking ties lexicographically.",
+  "prior_draw": {
+    "bytes": 1352,
+    "path": "results/copytiew4_1873_20261126/ctw1873_DRAW_RULE.json",
+    "sha256": "2f3218047b6d88bf67d398a3972d6e44e61be322397ac80a32e2bb78dc95bf2b"
+  },
+  "quotas": [
+    600,
+    480
+  ],
+  "random": "20 separate 1873 prefix draws per deck/quota with purpose cp1876/random/N<quota>/<0-based trial>",
+  "random_count": 20,
+  "remaining_awake_seconds": 13729.665,
+  "stage1_protocol": {
+    "bytes": 2809,
+    "path": "results/copypilot_1876_20261126/cp1876_PROTOCOL.json",
+    "sha256": "4ba3da109ca920a9ea9c03b5e2c1e7de1b5ee83e84f82d0f33c602c37060a820"
+  },
+  "stages": [
+    "Plan with trimmed offsets only",
+    "Record allocations",
+    "Regenerate synthetic texts and grade each allocation"
+  ],
+  "start_count": 12,
+  "starts": "1873 prefix draw with tag N<quota> and purpose cp1876/allocation/<0-based start>",
+  "status": "FROZEN_BEFORE_MEASUREMENT",
+  "utc": "2026-11-26T22:18:30.336+00:00"
+}
