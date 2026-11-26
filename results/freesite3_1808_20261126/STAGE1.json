@@ -1,0 +1,312 @@
+{
+  "awake_seconds": 2141.367,
+  "cases": {
+    "open-en1": {
+      "forced": {
+        "output": {
+          "bytes": 455,
+          "path": "generated/freesite3_1808/workers/open-en1-force-1805-settled.reader-output.json",
+          "sha256": "6f17ddbfba85bb692b4ea8335bbe85e6a76f050d2454beaac3db0234844f8daf"
+        },
+        "reader_cpu_seconds": 80.378785,
+        "reader_timing": {
+          "awake_seconds": 81.697042,
+          "cap_cpu_seconds": 80,
+          "cpu_seconds": 80.378785,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 133,
+          "free_bytes_before": 131891200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=80.000000",
+          "log": {
+            "bytes": 100,
+            "path": "generated/freesite3_1808/workers/fs1795-open-en1-force-1805-settled-reader.1795665264392141000.log",
+            "sha256": "3b8d29e8f3f0a6d4f51de16df09dc24145de01184763e62ff1ccc29cddb9444e"
+          },
+          "peak_rss_bytes": 4693934080,
+          "peak_sampled_lifetime_footprint_bytes": 3138768736,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": -27,
+          "status": "CPU_CAP"
+        },
+        "scope": "1805 menus with every original singleton retained",
+        "source": {
+          "bytes": 3962451,
+          "path": "generated/freesite3_1808/inputs/open-en1-force-1805-settled.reader-input.json",
+          "sha256": "8cdb84e90f479354094de3128e6b6925333184611e580391c148d6189a1667aa"
+        },
+        "statistics": {
+          "cpu_seconds": 59.090256,
+          "formula": {
+            "clauses": 11617898,
+            "literals": 36405096,
+            "variables": 1224592
+          },
+          "stats": {
+            "conflicts": 456,
+            "decisions": 634,
+            "propagations": 13140909,
+            "restarts": 39
+          },
+          "status": "UNRESTRICTED",
+          "topology": {
+            "constant_transports": 53,
+            "emissions": 918,
+            "one_move_links": 3972,
+            "symbolic_transports": 856
+          },
+          "trials": {
+            "False": 12,
+            "sat_calls": 12
+          }
+        },
+        "status": "CPU_CAP",
+        "witness": null
+      },
+      "grade": {
+        "correct": null,
+        "exact": false,
+        "replays": 0,
+        "total": 1027
+      },
+      "oracle": {
+        "output": {
+          "bytes": 458,
+          "path": "generated/freesite3_1808/workers/open-en1-site-oracle.reader-output.json",
+          "sha256": "e8688f95946a5b77a92331fff1fa9e02e247f4f5cb9c48ac2a64793752716e7f"
+        },
+        "reader_cpu_seconds": 902.509521,
+        "reader_timing": {
+          "awake_seconds": 913.880629,
+          "cap_cpu_seconds": 900,
+          "cpu_seconds": 902.509521,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 1482,
+          "free_bytes_before": 131891200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=900.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/freesite3_1808/workers/fs1795-open-en1-site-oracle-reader.1795663439165230000.log",
+            "sha256": "4d9a17aaeacb66a0f35c4089692d7cb2ef24db23ee013f87762d90218b1bc5dd"
+          },
+          "peak_rss_bytes": 6420725760,
+          "peak_sampled_lifetime_footprint_bytes": 3164230264,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": -27,
+          "status": "CPU_CAP"
+        },
+        "source": {
+          "bytes": 3962451,
+          "path": "generated/freesite3_1808/inputs/open-en1-site-oracle.reader-input.json",
+          "sha256": "d50dcd10180988b0224e369431b08e779437235d6015474270718616d48deeff"
+        },
+        "statistics": {
+          "cpu_seconds": 75.365336,
+          "formula": {
+            "clauses": 11617904,
+            "literals": 36405105,
+            "variables": 1224594
+          },
+          "stats": {
+            "conflicts": 1813,
+            "decisions": 5638,
+            "propagations": 48295695,
+            "restarts": 129
+          },
+          "status": "UNRESTRICTED",
+          "topology": {
+            "constant_transports": 53,
+            "emissions": 918,
+            "one_move_links": 3972,
+            "symbolic_transports": 856
+          },
+          "trials": {
+            "False": 32,
+            "sat_calls": 32
+          }
+        },
+        "status": "CPU_CAP",
+        "witness": null
+      },
+      "oracle_misses": [],
+      "qualified": false,
+      "support": {
+        "best_objective": 769.8418086261844,
+        "chosen": 42,
+        "chosen_all": 12293,
+        "chosen_top": 64,
+        "letter": 1,
+        "planted": 66,
+        "planted_all": 38,
+        "planted_objective": 750.4459443655811,
+        "planted_pair_violations": 0,
+        "planted_top": 0,
+        "planted_with_wrong_site_objective": 767.5249170457228,
+        "planted_with_wrong_site_pair_violations": 0,
+        "supplied_emissions": 18,
+        "total_all": 12960,
+        "total_top": 64,
+        "wrong_site_adjacent_to_other_true": []
+      }
+    },
+    "open-fi1": {
+      "forced": {
+        "output": {
+          "bytes": 474,
+          "path": "generated/freesite3_1808/workers/open-fi1-force-1805-settled.reader-output.json",
+          "sha256": "dcf35c1f5d656b4b4608e4789bc3f7d30d6256e8e9a1d65d92c460df75b2262c"
+        },
+        "reader_cpu_seconds": 80.339386,
+        "reader_timing": {
+          "awake_seconds": 80.92518,
+          "cap_cpu_seconds": 80,
+          "cpu_seconds": 80.339386,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 130,
+          "free_bytes_before": 131891200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=80.000000",
+          "log": {
+            "bytes": 100,
+            "path": "generated/freesite3_1808/workers/fs1795-open-fi1-force-1805-settled-reader.1795665346441641000.log",
+            "sha256": "3b8d29e8f3f0a6d4f51de16df09dc24145de01184763e62ff1ccc29cddb9444e"
+          },
+          "peak_rss_bytes": 4010049536,
+          "peak_sampled_lifetime_footprint_bytes": 2718748008,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": -27,
+          "status": "CPU_CAP"
+        },
+        "scope": "1805 menus with every original singleton retained",
+        "source": {
+          "bytes": 3964715,
+          "path": "generated/freesite3_1808/inputs/open-fi1-force-1805-settled.reader-input.json",
+          "sha256": "191ea20f1d37f78957e6a4bad842d117f501905ceed8848b9ebcc4f54c75e2ab"
+        },
+        "statistics": {
+          "cpu_seconds": 60.005911,
+          "formula": {
+            "clauses": 11200296,
+            "literals": 35036206,
+            "variables": 1150529
+          },
+          "stats": {
+            "conflicts": 1089,
+            "decisions": 3689,
+            "propagations": 14449336,
+            "restarts": 143
+          },
+          "status": "UNRESTRICTED",
+          "topology": {
+            "constant_transports": 112,
+            "emissions": 918,
+            "one_move_links": 8235,
+            "symbolic_transports": 797
+          },
+          "trials": {
+            "False": 22,
+            "None": 2,
+            "sat_calls": 24
+          }
+        },
+        "status": "CPU_CAP",
+        "witness": null
+      },
+      "grade": {
+        "correct": null,
+        "exact": false,
+        "replays": 0,
+        "total": 1027
+      },
+      "oracle": {
+        "output": {
+          "bytes": 459,
+          "path": "generated/freesite3_1808/workers/open-fi1-site-oracle.reader-output.json",
+          "sha256": "392568dbed467634179e6ab0b7c62882ee4e9bc29675d3ada4c64ffc5368366c"
+        },
+        "reader_cpu_seconds": 901.440337,
+        "reader_timing": {
+          "awake_seconds": 908.556878,
+          "cap_cpu_seconds": 900,
+          "cpu_seconds": 901.440337,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 1466,
+          "free_bytes_before": 131891200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=900.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/freesite3_1808/workers/fs1795-open-fi1-site-oracle-reader.1795664354672647000.log",
+            "sha256": "4d9a17aaeacb66a0f35c4089692d7cb2ef24db23ee013f87762d90218b1bc5dd"
+          },
+          "peak_rss_bytes": 6060802048,
+          "peak_sampled_lifetime_footprint_bytes": 3165687456,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": -27,
+          "status": "CPU_CAP"
+        },
+        "source": {
+          "bytes": 3964715,
+          "path": "generated/freesite3_1808/inputs/open-fi1-site-oracle.reader-input.json",
+          "sha256": "fdaabe88b707f11abd62cd43d07f44bdcd819cc3c37eb50093f7254e73802f32"
+        },
+        "statistics": {
+          "cpu_seconds": 70.211883,
+          "formula": {
+            "clauses": 11200304,
+            "literals": 35036217,
+            "variables": 1150531
+          },
+          "stats": {
+            "conflicts": 3318,
+            "decisions": 7287,
+            "propagations": 61204176,
+            "restarts": 245
+          },
+          "status": "UNRESTRICTED",
+          "topology": {
+            "constant_transports": 112,
+            "emissions": 918,
+            "one_move_links": 8235,
+            "symbolic_transports": 797
+          },
+          "trials": {
+            "False": 32,
+            "sat_calls": 32
+          }
+        },
+        "status": "CPU_CAP",
+        "witness": null
+      },
+      "oracle_misses": [],
+      "qualified": false,
+      "support": {
+        "best_objective": 821.442398480345,
+        "chosen": 60,
+        "chosen_all": 11483,
+        "chosen_top": 64,
+        "letter": 26,
+        "planted": 71,
+        "planted_all": 1313,
+        "planted_objective": 744.3416810354987,
+        "planted_pair_violations": 0,
+        "planted_top": 0,
+        "planted_with_wrong_site_objective": 818.3190923126384,
+        "planted_with_wrong_site_pair_violations": 0,
+        "supplied_emissions": 101,
+        "total_all": 12960,
+        "total_top": 64,
+        "wrong_site_adjacent_to_other_true": []
+      }
+    }
+  },
+  "reader_cpu_seconds": 1964.668029,
+  "remaining_awake_seconds": 12258.633,
+  "status": "ORACLE_STOP",
+  "utc": "2026-11-26T03:57:07.379+00:00"
+}
