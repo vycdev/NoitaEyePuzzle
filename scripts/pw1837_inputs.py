@@ -232,4 +232,4 @@ def stage1(stage0_receipt, runner):
         final_awake_reserve_seconds=240, curve_oracle_reserve_seconds=1450, workers=2, code=[pin(ROOT / path) for path in paths],
         stage2_order=("C840-en0", "P840-en0", "P840-en1", "P840-fi0", "P840-fi1", "P840-shuffle"))
     return panel.publish("Freeze the W4 opening-prefix supply comparison",
-                         [OUT, WORK / ".gitignore", *paths])
+                         [OUT / "FREEZE.json", OUT, WORK / ".gitignore", *paths])
