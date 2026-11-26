@@ -1,0 +1,1439 @@
+{
+  "awake_seconds": 2597.082,
+  "cases": {
+    "1027": {
+      "fresh-en0": {
+        "cpu_seconds": 106.274967,
+        "cuts": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "exact": true,
+        "grade": {
+          "correct": 1027,
+          "exact_text": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "input": {
+          "bytes": 78792,
+          "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-en0.json",
+          "sha256": "cf28030881c66e21eb9ac9cf6fee6f90716995db05d95d7e199a61664c2a8c8c"
+        },
+        "output": {
+          "bytes": 80396,
+          "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0.json",
+          "sha256": "d34fc11769cae0ae408cebfa4933d2e5c7f9b2a3ce0fbcf629730a2dd50ea37b"
+        },
+        "preparation": {
+          "fit": {
+            "input": {
+              "bytes": 24557,
+              "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-en0.fit-input.json",
+              "sha256": "b3ac67c93108328d611b196346ea71a23c180a97f739ac4631645f42c934c38d"
+            },
+            "output": {
+              "bytes": 5332748,
+              "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0.banks.json",
+              "sha256": "4fe98e946e8a0ab1b46d2bc28e768dc8920a41ffe030d649fb4726f9306b4f65"
+            },
+            "timing": {
+              "awake_seconds": 179.083545,
+              "cap_cpu_seconds": 220,
+              "cpu_seconds": 175.007725,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 292,
+              "free_bytes_before": 124928000000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=220.000000",
+              "log": {
+                "bytes": 101,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-fit.1795695203406741000.log",
+                "sha256": "c17aa1289f1b055643678aef8b1ec1930560a5b458724f684a8b0e3a3cfb230e"
+              },
+              "peak_rss_bytes": 150716416,
+              "peak_sampled_lifetime_footprint_bytes": 127451664,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          },
+          "rescore": {
+            "input": {
+              "bytes": 6238735,
+              "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-en0.rescore-input.json",
+              "sha256": "659fc4b1970111b0ef4fb35af9066369bcf9a7347989b011a4f7513f5c54ef61"
+            },
+            "output": {
+              "bytes": 1533,
+              "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0.rescore.json",
+              "sha256": "43f78021a738602b70ead1e39780be7e445bf75bf4b8143a652a83222a6fd923"
+            },
+            "timing": {
+              "awake_seconds": 26.56707,
+              "cap_cpu_seconds": 100,
+              "cpu_seconds": 26.092304,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 44,
+              "free_bytes_before": 124928000000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=100.000000",
+              "log": {
+                "bytes": 101,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-rescore.1795695509417037000.log",
+                "sha256": "4ad5101fd45b292bb446b465e1fddd0c8504fe636f56debf453b71cf3a3189d0"
+              },
+              "peak_rss_bytes": 256393216,
+              "peak_sampled_lifetime_footprint_bytes": 215532216,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          },
+          "roots": [
+            {
+              "output": {
+                "bytes": 2397547,
+                "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-en0-r01.root.json",
+                "sha256": "b9e48c3cfb50c3620d4de82fb55b2e898d984faf53b76abeba064316ac09f784"
+              },
+              "packet": {
+                "bytes": 21655,
+                "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-en0-r01.proposal.json",
+                "sha256": "4718718acf96d9b3b591ce3780958192a936e04e5006aa60bf403d2100021ff7"
+              },
+              "rank": 1,
+              "timing": {
+                "awake_seconds": 8.211957,
+                "cap_cpu_seconds": 60,
+                "cpu_seconds": 7.660226,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 15,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+                "log": {
+                  "bytes": 100,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01.1795695382615841000.log",
+                  "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+                },
+                "peak_rss_bytes": 183697408,
+                "peak_sampled_lifetime_footprint_bytes": 143082120,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              }
+            }
+          ],
+          "selected_start": 18,
+          "starts": [
+            {
+              "hits": 981,
+              "index": 16,
+              "loss": 0.12661936169989269,
+              "proposal": {
+                "bytes": 3360112,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start16-native-work.json",
+                "sha256": "600b4a0ffbfb7f6f603755cfe3b1f6e6edd376d10c9474946bef7fee23fef227"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start16-native-work.npz",
+                "sha256": "6ca6e340fb1dcadea9015edb8aa498770457f1d66618d7615404121bfa5e387e"
+              },
+              "timing": {
+                "awake_seconds": 34.708343,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 33.550329,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 57,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start16-native-work.1795695390851243000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 687538176,
+                "peak_sampled_lifetime_footprint_bytes": 646972400,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 364,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start16-native-work.trace.json",
+                "sha256": "61524d050c436c8f33134acba44333c950e60c366defa41e43128d3462dfa68e"
+              }
+            },
+            {
+              "hits": 999,
+              "index": 17,
+              "loss": 0.05893194861088302,
+              "proposal": {
+                "bytes": 3359885,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start17-native-work.json",
+                "sha256": "a31bb0aad385367afac1cb8c854d6ed3e8d28958b550e7b25e025a8ee815c6c7"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start17-native-work.npz",
+                "sha256": "0caac83d32fa037e0986bc5b741c1f8f69f2aa088d0c0d432cddd351d47f351a"
+              },
+              "timing": {
+                "awake_seconds": 31.151428,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 30.53538,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 52,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start17-native-work.1795695425706449000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 538083328,
+                "peak_sampled_lifetime_footprint_bytes": 497435512,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 185,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start17-native-work.trace.json",
+                "sha256": "671ebd4fce0ffad0cfea31e1b7dd8a05cbc18c0927e78554b7496fdb724fb317"
+              }
+            },
+            {
+              "hits": 1010,
+              "index": 18,
+              "loss": 0.042133571704553376,
+              "proposal": {
+                "bytes": 3360247,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start18-native-work.json",
+                "sha256": "4c33463740bc8ede18ba0ef9843bb38475fc1ff89fb592915d13fda255eaaab7"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start18-native-work.npz",
+                "sha256": "c7c7af27a41f9141d109e0b36cd823dc22761c42d3e8498631ea447e27401dcf"
+              },
+              "timing": {
+                "awake_seconds": 51.701934,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 50.970441,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 86,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start18-native-work.1795695457005522000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 463667200,
+                "peak_sampled_lifetime_footprint_bytes": 422740808,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 714,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0-r01-v4-start18-native-work.trace.json",
+                "sha256": "60202958b7511f1a7be25eb4ee1ebcdfada0fcf83707265f33d04f9b949ddd0d"
+              }
+            }
+          ]
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 108.723444,
+          "cap_cpu_seconds": 300,
+          "cpu_seconds": 106.274967,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 175,
+          "free_bytes_before": 124928000000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en0.1795695536012403000.log",
+            "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+          },
+          "peak_rss_bytes": 4907778048,
+          "peak_sampled_lifetime_footprint_bytes": 3035074568,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "fresh-en1": {
+        "cpu_seconds": 116.870163,
+        "cuts": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "exact": true,
+        "grade": {
+          "correct": 1027,
+          "exact_text": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "input": {
+          "bytes": 78766,
+          "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-en1.json",
+          "sha256": "e59b4f5e8bcb0f02afdf36f4fa308ef435b4f00c7afc1aa97ae12c414ae21e38"
+        },
+        "output": {
+          "bytes": 80396,
+          "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1.json",
+          "sha256": "41f64416471331c67d12bd8160fb5394f9c4835984f752461d2d9a19b68e5c5b"
+        },
+        "preparation": {
+          "fit": {
+            "input": {
+              "bytes": 24527,
+              "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-en1.fit-input.json",
+              "sha256": "3a4205c1433d0c6731a808df53a0cfa2965a1966c41aabaca18c40557989c1f9"
+            },
+            "output": {
+              "bytes": 5232440,
+              "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1.banks.json",
+              "sha256": "f5df2c499d87c137b8ef0ac34f475a36dec36a37627df04e1feeddc0a6fa0fd2"
+            },
+            "timing": {
+              "awake_seconds": 157.89243,
+              "cap_cpu_seconds": 220,
+              "cpu_seconds": 156.220058,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 253,
+              "free_bytes_before": 124928000000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=220.000000",
+              "log": {
+                "bytes": 101,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-fit.1795696008910817000.log",
+                "sha256": "c17aa1289f1b055643678aef8b1ec1930560a5b458724f684a8b0e3a3cfb230e"
+              },
+              "peak_rss_bytes": 148439040,
+              "peak_sampled_lifetime_footprint_bytes": 125829648,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          },
+          "rescore": {
+            "input": {
+              "bytes": 6112471,
+              "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-en1.rescore-input.json",
+              "sha256": "a5e12767f7451eac8cfbc0566cb10e128d6fd0dc246c55ffb2c67ef695d54c0b"
+            },
+            "output": {
+              "bytes": 1543,
+              "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1.rescore.json",
+              "sha256": "de89aa4e3f7d9ac9d1d342dc26573d8f9c991ed18b4aef17a81e17d2386bf467"
+            },
+            "timing": {
+              "awake_seconds": 28.445688,
+              "cap_cpu_seconds": 100,
+              "cpu_seconds": 27.501168,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 48,
+              "free_bytes_before": 124928000000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=100.000000",
+              "log": {
+                "bytes": 101,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-rescore.1795696313475731000.log",
+                "sha256": "4ad5101fd45b292bb446b465e1fddd0c8504fe636f56debf453b71cf3a3189d0"
+              },
+              "peak_rss_bytes": 253952000,
+              "peak_sampled_lifetime_footprint_bytes": 213091000,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          },
+          "roots": [
+            {
+              "output": {
+                "bytes": 2396886,
+                "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-en1-r01.root.json",
+                "sha256": "706ef266a5f8cabd20a97a3891fd8959d97efb634279b00add7900d4035a50aa"
+              },
+              "packet": {
+                "bytes": 21626,
+                "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-en1-r01.proposal.json",
+                "sha256": "a98c78db0225216bcda4350edaf0404688b9952b3dc1c785c546a050add0b891"
+              },
+              "rank": 1,
+              "timing": {
+                "awake_seconds": 8.088033,
+                "cap_cpu_seconds": 60,
+                "cpu_seconds": 7.830438,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 14,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+                "log": {
+                  "bytes": 100,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01.1795696166926601000.log",
+                  "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+                },
+                "peak_rss_bytes": 184188928,
+                "peak_sampled_lifetime_footprint_bytes": 143557232,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              }
+            }
+          ],
+          "selected_start": 18,
+          "starts": [
+            {
+              "hits": 421,
+              "index": 16,
+              "loss": 0.8318899371501031,
+              "proposal": {
+                "bytes": 3360112,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start16-native-work.json",
+                "sha256": "76d590d8c23e9e306ea82a572f96790aecdf0b52763e028570b85bae255659ae"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start16-native-work.npz",
+                "sha256": "8ac024d621da297e43b1f690c19ce66c0a452806ec663b4191a162bc8644e4eb"
+              },
+              "timing": {
+                "awake_seconds": 35.022451,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 34.591863,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 59,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start16-native-work.1795696175054267000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 688766976,
+                "peak_sampled_lifetime_footprint_bytes": 648430576,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 365,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start16-native-work.trace.json",
+                "sha256": "f9882f93cf37c622131f0deb1c739690f37ecec356aa4ca38880ae6f728b6852"
+              }
+            },
+            {
+              "hits": 626,
+              "index": 17,
+              "loss": 0.7084379435463917,
+              "proposal": {
+                "bytes": 3359884,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start17-native-work.json",
+                "sha256": "2e771bb4a4b0e52a5e13fc1716d5d9adabd382f4742a4dcee9d4428a9ceb1121"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start17-native-work.npz",
+                "sha256": "568017d9be56a51d41f22d8a5f2dedcf9c756f58328ad47af1a2dce669b4cc13"
+              },
+              "timing": {
+                "awake_seconds": 31.680963,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 31.37153,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 53,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start17-native-work.1795696210222214000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 539901952,
+                "peak_sampled_lifetime_footprint_bytes": 499303288,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 185,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start17-native-work.trace.json",
+                "sha256": "4ec61a4b1d1891da837020d2cf5d314423b156cc8bebdedf6cb99f05084aabea"
+              }
+            },
+            {
+              "hits": 1016,
+              "index": 18,
+              "loss": 0.0998702916796009,
+              "proposal": {
+                "bytes": 3360593,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start18-native-work.json",
+                "sha256": "5f28d7b73de4e72fcc5682d27ba29f87c32261c9ff589e8c073139d2214fb035"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start18-native-work.npz",
+                "sha256": "02100256299bb5f88c2768aadbd0fb87a12365140e5d99c2ba6df278f52545c0"
+              },
+              "timing": {
+                "awake_seconds": 70.726001,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 69.897617,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 114,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start18-native-work.1795696242053036000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 460210176,
+                "peak_sampled_lifetime_footprint_bytes": 419332936,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 1026,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1-r01-v4-start18-native-work.trace.json",
+                "sha256": "525324f30593b30c416d960f1a32375c1469d333e81a7d015e025f91d7b346ba"
+              }
+            }
+          ]
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 117.804712,
+          "cap_cpu_seconds": 300,
+          "cpu_seconds": 116.870163,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 193,
+          "free_bytes_before": 124518400000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-en1.1795696341950621000.log",
+            "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+          },
+          "peak_rss_bytes": 5008457728,
+          "peak_sampled_lifetime_footprint_bytes": 3384545360,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "fresh-fi0": {
+        "cpu_seconds": 65.888186,
+        "cuts": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "exact": true,
+        "grade": {
+          "correct": 1027,
+          "exact_text": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "input": {
+          "bytes": 78862,
+          "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-fi0.json",
+          "sha256": "2445e12aba9b3d3ea065a5dfdf6f72b10416c44033c5c1cc2467c9979269e7fb"
+        },
+        "output": {
+          "bytes": 80357,
+          "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0.json",
+          "sha256": "b5c9954a73c00b7a2fdec8ddf1d9ccb3d5d1195cd939aa5f37a78cf60a0a2d54"
+        },
+        "preparation": {
+          "fit": {
+            "input": {
+              "bytes": 24529,
+              "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-fi0.fit-input.json",
+              "sha256": "d77b6d484940c915d5a5affa24df52f517db9d7e5e4a44d26f8c82fd7a406ed8"
+            },
+            "output": {
+              "bytes": 4401364,
+              "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0.banks.json",
+              "sha256": "18da5306fc8593a22c3f720da54e9b5f670b21b3c86009f42f9ebe04a3ffc63f"
+            },
+            "timing": {
+              "awake_seconds": 149.575071,
+              "cap_cpu_seconds": 220,
+              "cpu_seconds": 148.453086,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 243,
+              "free_bytes_before": 124928000000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=220.000000",
+              "log": {
+                "bytes": 101,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-fit.1795695644802915000.log",
+                "sha256": "c17aa1289f1b055643678aef8b1ec1930560a5b458724f684a8b0e3a3cfb230e"
+              },
+              "peak_rss_bytes": 136085504,
+              "peak_sampled_lifetime_footprint_bytes": 121946664,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          },
+          "rescore": {
+            "input": {
+              "bytes": 5151767,
+              "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-fi0.rescore-input.json",
+              "sha256": "faaf067e50f636840057f57f2aebf877a2b6cc3a71a1de5d35a108bad9eebcc0"
+            },
+            "output": {
+              "bytes": 1560,
+              "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0.rescore.json",
+              "sha256": "6429c4f3f8a66d811336d670f9a1e07f88d374a5ce38c47580679ac1cd413522"
+            },
+            "timing": {
+              "awake_seconds": 26.43272,
+              "cap_cpu_seconds": 100,
+              "cpu_seconds": 25.745002,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 43,
+              "free_bytes_before": 124928000000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=100.000000",
+              "log": {
+                "bytes": 101,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-rescore.1795695916115754000.log",
+                "sha256": "4ad5101fd45b292bb446b465e1fddd0c8504fe636f56debf453b71cf3a3189d0"
+              },
+              "peak_rss_bytes": 271826944,
+              "peak_sampled_lifetime_footprint_bytes": 225411792,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          },
+          "roots": [
+            {
+              "output": {
+                "bytes": 2394690,
+                "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-fi0-r01.root.json",
+                "sha256": "138e9c467a9dacc027b24cb06b8f990654124009e252bb7ec74c0450d63391e2"
+              },
+              "packet": {
+                "bytes": 21627,
+                "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-fi0-r01.proposal.json",
+                "sha256": "8eacf7be54abfbff850bc8714ebdece1f71fa741d925ddca7bd6d9c091cc609c"
+              },
+              "rank": 1,
+              "timing": {
+                "awake_seconds": 8.145162,
+                "cap_cpu_seconds": 60,
+                "cpu_seconds": 7.663459,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 14,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+                "log": {
+                  "bytes": 100,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01.1795695794483003000.log",
+                  "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+                },
+                "peak_rss_bytes": 186007552,
+                "peak_sampled_lifetime_footprint_bytes": 144900744,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              }
+            }
+          ],
+          "selected_start": 18,
+          "starts": [
+            {
+              "hits": 1026,
+              "index": 16,
+              "loss": 0.03461127534228751,
+              "proposal": {
+                "bytes": 3360113,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start16-native-work.json",
+                "sha256": "8cb6b8e1ca53c9d41af61e626343556277b396d7e9ea9db7e267d6750a3dbf73"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start16-native-work.npz",
+                "sha256": "fe08f90e5cf2731add9656e3f9381463910089749ff5057fb914093ae7957f27"
+              },
+              "timing": {
+                "awake_seconds": 33.352148,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 32.845966,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 53,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start16-native-work.1795695802670351000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 689258496,
+                "peak_sampled_lifetime_footprint_bytes": 648692720,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 364,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start16-native-work.trace.json",
+                "sha256": "517bcec15898a980e05d5841aab35ce69358f9272d8e6d0c07f411afa11fc583"
+              }
+            },
+            {
+              "hits": 1026,
+              "index": 17,
+              "loss": 0.028746844892683806,
+              "proposal": {
+                "bytes": 3359888,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start17-native-work.json",
+                "sha256": "cb8c5d11507dd5bdc407a7cb59388114c087411e2a983fd5f6b3ffa2af553802"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start17-native-work.npz",
+                "sha256": "1ae8b3bc17924d428f036615fbf68a557474f746dfffbf7f20864bc1c7eccd09"
+              },
+              "timing": {
+                "awake_seconds": 30.708873,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 29.789477,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 51,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start17-native-work.1795695836169527000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 539312128,
+                "peak_sampled_lifetime_footprint_bytes": 498664312,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start17-native-work.trace.json",
+                "sha256": "86d4f2770e328c84ca60fcd235b88016e04da83c804c2ff482e13442308c9c30"
+              }
+            },
+            {
+              "hits": 1027,
+              "index": 18,
+              "loss": 0.0005631209611213572,
+              "proposal": {
+                "bytes": 3360252,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start18-native-work.json",
+                "sha256": "be25156e3363281fc3f7bc03c2d3931f13499585c15b77eeac1a13a5dbdeec16"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start18-native-work.npz",
+                "sha256": "1222823d22cc204043f487eb79254600aac6931a0cb0ab042068d60b822a81aa"
+              },
+              "timing": {
+                "awake_seconds": 48.486979,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 47.458985,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 79,
+                "free_bytes_before": 124928000000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start18-native-work.1795695867064435000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 457457664,
+                "peak_sampled_lifetime_footprint_bytes": 416531272,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 719,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0-r01-v4-start18-native-work.trace.json",
+                "sha256": "030c8f15193c63c57be9689da02372e1267bb6279541ccbb66b422d4358c451b"
+              }
+            }
+          ]
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 66.265123,
+          "cap_cpu_seconds": 300,
+          "cpu_seconds": 65.888186,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 107,
+          "free_bytes_before": 124928000000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi0.1795695942574969000.log",
+            "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+          },
+          "peak_rss_bytes": 3228631040,
+          "peak_sampled_lifetime_footprint_bytes": 2677852680,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "fresh-fi1": {
+        "cpu_seconds": 58.058119,
+        "cuts": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "exact": true,
+        "grade": {
+          "correct": 1027,
+          "exact_text": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "input": {
+          "bytes": 78653,
+          "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-fi1.json",
+          "sha256": "2f34726420dee31c4b022e5067b155fa930e6423802496f053810d42ae47dba7"
+        },
+        "output": {
+          "bytes": 79436,
+          "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1.json",
+          "sha256": "c2c80a08a160358962d1a3e138f0bdb4ee72b99aae023846158fdf818711bc48"
+        },
+        "preparation": {
+          "fit": {
+            "input": {
+              "bytes": 24477,
+              "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-fi1.fit-input.json",
+              "sha256": "63ca7cb89818d163373acca4efe81aa24bcbb6354f8108473e8c8e8e0b3b32e9"
+            },
+            "output": {
+              "bytes": 4752378,
+              "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1.banks.json",
+              "sha256": "8a5cf06720ab434623d5b7d401477d5459b2a7a8864dc593d580663ea723a530"
+            },
+            "timing": {
+              "awake_seconds": 138.677102,
+              "cap_cpu_seconds": 220,
+              "cpu_seconds": 137.267845,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 229,
+              "free_bytes_before": 124518400000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=220.000000",
+              "log": {
+                "bytes": 101,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-fit.1795696459828250000.log",
+                "sha256": "c17aa1289f1b055643678aef8b1ec1930560a5b458724f684a8b0e3a3cfb230e"
+              },
+              "peak_rss_bytes": 133644288,
+              "peak_sampled_lifetime_footprint_bytes": 119505448,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          },
+          "rescore": {
+            "input": {
+              "bytes": 5554581,
+              "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-fi1.rescore-input.json",
+              "sha256": "3653d8167e05de62eae48b10bc80e131d0d6646de1dbb8d2aa50b19e55dd5a86"
+            },
+            "output": {
+              "bytes": 1422,
+              "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1.rescore.json",
+              "sha256": "cd28cc3e79cea333c4d14635161026a9f2692219ee8fbafdc9dee9e50e2ed64e"
+            },
+            "timing": {
+              "awake_seconds": 28.683816,
+              "cap_cpu_seconds": 100,
+              "cpu_seconds": 27.232998,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 48,
+              "free_bytes_before": 124518400000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=100.000000",
+              "log": {
+                "bytes": 101,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-rescore.1795696736466582000.log",
+                "sha256": "4ad5101fd45b292bb446b465e1fddd0c8504fe636f56debf453b71cf3a3189d0"
+              },
+              "peak_rss_bytes": 255098880,
+              "peak_sampled_lifetime_footprint_bytes": 214237880,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          },
+          "roots": [
+            {
+              "output": {
+                "bytes": 2390332,
+                "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-fi1-r01.root.json",
+                "sha256": "7756f93055c38b2b6ee6edb60e4b83a386a6677bab03fb6aa5d20d950b1c4f19"
+              },
+              "packet": {
+                "bytes": 21575,
+                "path": "generated/errtol_1836/inputs/et1836-clean-1027-fresh-fi1-r01.proposal.json",
+                "sha256": "0c8440561d7c86a173e3d42de1a6ca35ef54ea25391abde4f2dccda4d7786fd8"
+              },
+              "rank": 1,
+              "timing": {
+                "awake_seconds": 8.786617,
+                "cap_cpu_seconds": 60,
+                "cpu_seconds": 8.199447,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 15,
+                "free_bytes_before": 124518400000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+                "log": {
+                  "bytes": 100,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01.1795696598593151000.log",
+                  "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+                },
+                "peak_rss_bytes": 186515456,
+                "peak_sampled_lifetime_footprint_bytes": 145883760,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              }
+            }
+          ],
+          "selected_start": 18,
+          "starts": [
+            {
+              "hits": 1007,
+              "index": 16,
+              "loss": 0.08270864030153208,
+              "proposal": {
+                "bytes": 3360114,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start16-native-work.json",
+                "sha256": "7fc1c81903325768ca1d698ccc289ef1fbe1dd8a9cdc45ea4652963657b51989"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start16-native-work.npz",
+                "sha256": "80b030d82e2ee4a5e8cb569f85ff714890b6e535c63fb5b71287f067003a427e"
+              },
+              "timing": {
+                "awake_seconds": 38.816145,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 38.284818,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 62,
+                "free_bytes_before": 124518400000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start16-native-work.1795696607420409000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 687390720,
+                "peak_sampled_lifetime_footprint_bytes": 646874096,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 365,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start16-native-work.trace.json",
+                "sha256": "8fcbfef11f7f330d5c4b5bbaea700fbd9b5d418d1f1959acec1b0502b8de3c4a"
+              }
+            },
+            {
+              "hits": 1007,
+              "index": 17,
+              "loss": 0.062181430160388525,
+              "proposal": {
+                "bytes": 3359888,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start17-native-work.json",
+                "sha256": "6251c651662f1b3980acdf4a0b5bb6d5364ca2d053462966b454f0a852f5bd19"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start17-native-work.npz",
+                "sha256": "25abf4f1314f332577175f11e653e39a936b57e007a9bb0cfa6dcdc58c342867"
+              },
+              "timing": {
+                "awake_seconds": 33.207609,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 32.875593,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 55,
+                "free_bytes_before": 124518400000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start17-native-work.1795696646381463000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 540164096,
+                "peak_sampled_lifetime_footprint_bytes": 499516280,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start17-native-work.trace.json",
+                "sha256": "5aae71a9429a7d452298302ac3cda7719e2004892718c2eb0ee5332308956d54"
+              }
+            },
+            {
+              "hits": 1007,
+              "index": 18,
+              "loss": 0.06215195615847333,
+              "proposal": {
+                "bytes": 3360172,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start18-native-work.json",
+                "sha256": "d8327fe8145e9cbda509c11a54b614a0beebb98a02a14656980722e068e0a77f"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start18-native-work.npz",
+                "sha256": "3120a485e80127bec53523f55b6bb022157cf2ae81d71a3ebe8c7ef42e5a6720"
+              },
+              "timing": {
+                "awake_seconds": 56.049096,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 55.685995,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 91,
+                "free_bytes_before": 124518400000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start18-native-work.1795696679744850000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 450936832,
+                "peak_sampled_lifetime_footprint_bytes": 410157872,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 611,
+                "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1-r01-v4-start18-native-work.trace.json",
+                "sha256": "e490e55f487a02596b59468aa8460b4519e0979cfdf5d7631444d5682ac7090f"
+              }
+            }
+          ]
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 59.221344,
+          "cap_cpu_seconds": 300,
+          "cpu_seconds": 58.058119,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 97,
+          "free_bytes_before": 124518400000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/errtol_1836/workers/et1836-clean-1027-fresh-fi1.1795696765180831000.log",
+            "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+          },
+          "peak_rss_bytes": 3089006592,
+          "peak_sampled_lifetime_footprint_bytes": 2501511520,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      }
+    },
+    "960": {
+      "fresh-en0": {
+        "cpu_seconds": 114.291442,
+        "cuts": [
+          91,
+          95,
+          110,
+          94,
+          128,
+          115,
+          110,
+          111,
+          106
+        ],
+        "exact": false,
+        "grade": {
+          "correct": 1026,
+          "exact_text": false,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "input": {
+          "bytes": 78953,
+          "path": "generated/errtol_1836/inputs/et1836-clean-960-fresh-en0.json",
+          "sha256": "7d473ac0f0ce0932b2524893ab82cf8d4c87c22a07f7d080c95aee83f2b46877"
+        },
+        "output": {
+          "bytes": 80399,
+          "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0.json",
+          "sha256": "900fdfabe84783e79adba74281c08a61faf23f1e75b9cf93b62706e97bc0b1cc"
+        },
+        "preparation": {
+          "fit": {
+            "input": {
+              "bytes": 22983,
+              "path": "generated/errtol_1836/inputs/et1836-clean-960-fresh-en0.fit-input.json",
+              "sha256": "e4875fdcb6d4968394ba3a20727790fe41cf274936e1f6a31ac232e5f8c7a6b7"
+            },
+            "output": {
+              "bytes": 5335904,
+              "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0.banks.json",
+              "sha256": "f15b58ba42114c0074918003d3251d5fcef6db1d2010ef84c88d1dbc50ee2a9c"
+            },
+            "timing": {
+              "awake_seconds": 183.897357,
+              "cap_cpu_seconds": 220,
+              "cpu_seconds": 181.105293,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 299,
+              "free_bytes_before": 124518400000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=220.000000",
+              "log": {
+                "bytes": 101,
+                "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-fit.1795696824480436000.log",
+                "sha256": "c17aa1289f1b055643678aef8b1ec1930560a5b458724f684a8b0e3a3cfb230e"
+              },
+              "peak_rss_bytes": 148340736,
+              "peak_sampled_lifetime_footprint_bytes": 123404840,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          },
+          "rescore": {
+            "input": {
+              "bytes": 6240317,
+              "path": "generated/errtol_1836/inputs/et1836-clean-960-fresh-en0.rescore-input.json",
+              "sha256": "c854285a1f801d18ae790a5437c78516f4f9363c62b344624b67754d3c902cc0"
+            },
+            "output": {
+              "bytes": 1550,
+              "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0.rescore.json",
+              "sha256": "efdb3649f6dea008bdb6840f705c39c97ef443431013b87274a29b22287393b7"
+            },
+            "timing": {
+              "awake_seconds": 26.156371,
+              "cap_cpu_seconds": 100,
+              "cpu_seconds": 25.787471,
+              "footprint_confirmed": true,
+              "footprint_limit_bytes": 5368709120,
+              "footprint_samples": 43,
+              "free_bytes_before": 124518400000,
+              "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=100.000000",
+              "log": {
+                "bytes": 101,
+                "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-rescore.1795697154702792000.log",
+                "sha256": "4ad5101fd45b292bb446b465e1fddd0c8504fe636f56debf453b71cf3a3189d0"
+              },
+              "peak_rss_bytes": 255426560,
+              "peak_sampled_lifetime_footprint_bytes": 214581968,
+              "peak_sampled_threads": 1,
+              "reaped": true,
+              "returncode": 0,
+              "status": "FINISHED"
+            }
+          },
+          "roots": [
+            {
+              "output": {
+                "bytes": 2226081,
+                "path": "generated/errtol_1836/inputs/et1836-clean-960-fresh-en0-r01.root.json",
+                "sha256": "5f27e2206bec7063a24d389f2c28aceb968da6e00730d7d3a63eb31d7d60737b"
+              },
+              "packet": {
+                "bytes": 21816,
+                "path": "generated/errtol_1836/inputs/et1836-clean-960-fresh-en0-r01.proposal.json",
+                "sha256": "a3994971837687dff2d162c9061b3eba66dde28ce4ef2e272b83d63bcfe82df3"
+              },
+              "rank": 1,
+              "timing": {
+                "awake_seconds": 8.831404,
+                "cap_cpu_seconds": 60,
+                "cpu_seconds": 8.197591,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 15,
+                "free_bytes_before": 124518400000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+                "log": {
+                  "bytes": 100,
+                  "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01.1795697008506784000.log",
+                  "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+                },
+                "peak_rss_bytes": 180535296,
+                "peak_sampled_lifetime_footprint_bytes": 139920008,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              }
+            }
+          ],
+          "selected_start": 18,
+          "starts": [
+            {
+              "hits": 722,
+              "index": 16,
+              "loss": 0.5051604452580684,
+              "proposal": {
+                "bytes": 3360108,
+                "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start16-native-work.json",
+                "sha256": "f86e553f9ef735622ebdf725018492c05904be090c79bfd6f915deb0231d2787"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start16-native-work.npz",
+                "sha256": "2f14c0f6aee03e60e5a1becd4bd2f9fbec6c93181854299e76d563bbd83f4695"
+              },
+              "timing": {
+                "awake_seconds": 38.934102,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 38.240255,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 65,
+                "free_bytes_before": 124518400000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start16-native-work.1795697017377442000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 669335552,
+                "peak_sampled_lifetime_footprint_bytes": 628818928,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 361,
+                "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start16-native-work.trace.json",
+                "sha256": "ca4d073e01d23b3f7d7982e8f54a9e7d91db1bcf38125752e88d79d4ff32350c"
+              }
+            },
+            {
+              "hits": 924,
+              "index": 17,
+              "loss": 0.06410091830037928,
+              "proposal": {
+                "bytes": 3359885,
+                "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start17-native-work.json",
+                "sha256": "3cb56fc021442a60d6e818ba6bdcf047da5b76e2fb5c8e4e9c2a3ab0bbf2be10"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start17-native-work.npz",
+                "sha256": "c641abedc7aa60ba2c0a0e29085c2cd76b523295e413471a57529de78ccba36c"
+              },
+              "timing": {
+                "awake_seconds": 37.591199,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 36.419618,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 63,
+                "free_bytes_before": 124518400000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start17-native-work.1795697056424744000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 517799936,
+                "peak_sampled_lifetime_footprint_bytes": 477152120,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 185,
+                "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start17-native-work.trace.json",
+                "sha256": "e05b5016a886c6885016b2d72f773acffad4f1e36d2745a28d2125db1e8d6cd6"
+              }
+            },
+            {
+              "hits": 944,
+              "index": 18,
+              "loss": 0.07689650284949777,
+              "proposal": {
+                "bytes": 3360243,
+                "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start18-native-work.json",
+                "sha256": "dd4994e1a5a35437813cc478f74cddc7a4367b26da2595a64419032948db44e4"
+              },
+              "soft": {
+                "bytes": 1489186,
+                "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start18-native-work.npz",
+                "sha256": "0d015f8e3bcf03912e9f958208b01dd956ee16bb971e6e42df03273948cd44eb"
+              },
+              "timing": {
+                "awake_seconds": 59.834418,
+                "cap_cpu_seconds": null,
+                "cpu_seconds": 58.606666,
+                "footprint_confirmed": true,
+                "footprint_limit_bytes": 5368709120,
+                "footprint_samples": 98,
+                "free_bytes_before": 124518400000,
+                "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+                "log": {
+                  "bytes": 101,
+                  "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start18-native-work.1795697094168445000.log",
+                  "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+                },
+                "peak_rss_bytes": 442793984,
+                "peak_sampled_lifetime_footprint_bytes": 401867592,
+                "peak_sampled_threads": 1,
+                "reaped": true,
+                "returncode": 0,
+                "status": "FINISHED"
+              },
+              "trace": {
+                "bytes": 709,
+                "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0-r01-v4-start18-native-work.trace.json",
+                "sha256": "a2df884feb146ad7c3ad338904927315b4d86d6fca64e0b97f5f085a82b9bb50"
+              }
+            }
+          ]
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 116.032298,
+          "cap_cpu_seconds": 300,
+          "cpu_seconds": 114.291442,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 190,
+          "free_bytes_before": 124518400000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=300.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/errtol_1836/workers/et1836-clean-960-fresh-en0.1795697180887649000.log",
+            "sha256": "278bae706855dafdb4319f9b492be6849902bc5202c94c93f0121c648ce706d0"
+          },
+          "peak_rss_bytes": 3999907840,
+          "peak_sampled_lifetime_footprint_bytes": 2861911352,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      }
+    }
+  },
+  "reason": "Stage awake limit",
+  "remaining_awake_seconds": 10002.918,
+  "status": "AWAKE_LIMIT",
+  "utc": "2026-11-26T12:53:21.095+00:00",
+  "working_supply": 1027
+}

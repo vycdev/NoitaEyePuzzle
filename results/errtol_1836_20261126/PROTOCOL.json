@@ -1,0 +1,493 @@
+{
+  "awake_seconds": 2607.928,
+  "budget": "Tolerant process CPU min(900, 3*deck's measured clean reader CPU). Exact control CPU min(300, 1.5*same clean CPU). Both fit inside the measured awake deadline and a 180-second closeout reserve.",
+  "clean_decks": {
+    "fresh-en0": {
+      "answer": {
+        "bytes": 67090,
+        "path": "generated/freesite8_1822/evaluator/fs1822-fresh-en0.answer.json",
+        "sha256": "ebd27b04816382483e88e38aeb7f210726717445c748cf1d2d63248bfed37edc"
+      },
+      "clean_packet": {
+        "bytes": 21427,
+        "path": "generated/errtol_1836/decks/fresh-en0.json",
+        "sha256": "f13740b6f9200d8b89a96e8406551574adfda60d3e0596f3320aae7b9b91a12f"
+      },
+      "packet": {
+        "bytes": 22156,
+        "path": "generated/freesite8_1822/inputs/fs1822-fresh-en0.blind.json",
+        "sha256": "3d3710aa46e2546e5ce3ccd4b84af77a28e935dc85beff915691e80bd178e28a"
+      },
+      "restored_answer_mode": "000",
+      "roundtrip": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "step1830_input": {
+        "bytes": 79490,
+        "path": "generated/freesite8_1822/inputs/fs1822-fresh-en0.json",
+        "sha256": "96687a64b2bf79df5cca34fa9f29fdbdcc5101d5f6df57af1c748af39af6e4f1"
+      }
+    },
+    "fresh-en1": {
+      "answer": {
+        "bytes": 67068,
+        "path": "generated/freesite8_1822/evaluator/fs1822-fresh-en1.answer.json",
+        "sha256": "a8f43f38fddbcb983469005e613e4bbae8d4088343ae09bca98450139cedc686"
+      },
+      "clean_packet": {
+        "bytes": 21397,
+        "path": "generated/errtol_1836/decks/fresh-en1.json",
+        "sha256": "7cb550cce23664bcc847bf8ea487e30a4246dcafa0b851db55173306c6e851ef"
+      },
+      "packet": {
+        "bytes": 22131,
+        "path": "generated/freesite8_1822/inputs/fs1822-fresh-en1.blind.json",
+        "sha256": "ed513dbfe6d23c48a225db3ae89323280d7737478fc8f26ddc158996be6f2489"
+      },
+      "restored_answer_mode": "000",
+      "roundtrip": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "step1830_input": {
+        "bytes": 79405,
+        "path": "generated/freesite8_1822/inputs/fs1822-fresh-en1.json",
+        "sha256": "13e0a7416602d616084a16566ce8639433c919c754531d611feed3361a1d99ec"
+      }
+    },
+    "fresh-fi0": {
+      "answer": {
+        "bytes": 67062,
+        "path": "generated/freesite8_1822/evaluator/fs1822-fresh-fi0.answer.json",
+        "sha256": "74f1507e606333575df0f10feac19e40b253084294a1f64d62b88a8689a5c5e2"
+      },
+      "clean_packet": {
+        "bytes": 21399,
+        "path": "generated/errtol_1836/decks/fresh-fi0.json",
+        "sha256": "f60fb9a18e62a3f72eb321296529eb5e022913035a7ff864e29e28ff1f958306"
+      },
+      "packet": {
+        "bytes": 22124,
+        "path": "generated/freesite8_1822/inputs/fs1822-fresh-fi0.blind.json",
+        "sha256": "1d7d78a77c3a2fa642a290d284235c79b818de846b228ea7555332fe4ee0536e"
+      },
+      "restored_answer_mode": "000",
+      "roundtrip": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "step1830_input": null
+    },
+    "fresh-fi1": {
+      "answer": {
+        "bytes": 67010,
+        "path": "generated/freesite8_1822/evaluator/fs1822-fresh-fi1.answer.json",
+        "sha256": "e02d52eea6a8466ab5e44b72f300b4f4f57961ecd150935b348cfe70910b3a63"
+      },
+      "clean_packet": {
+        "bytes": 21347,
+        "path": "generated/errtol_1836/decks/fresh-fi1.json",
+        "sha256": "657c616c914dc0e2c33337c44a3e3aa3cc75641011c9e6a8deb28a88d2cc27e2"
+      },
+      "packet": {
+        "bytes": 22086,
+        "path": "generated/freesite8_1822/inputs/fs1822-fresh-fi1.blind.json",
+        "sha256": "b25c5f9ba2666f1a1fab2c362f2e42eaa67481cac572d5d051973b6facd254b9"
+      },
+      "restored_answer_mode": "000",
+      "roundtrip": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "step1830_input": null
+    }
+  },
+  "code": [
+    {
+      "bytes": 11571,
+      "path": "scripts/et1836_run.py",
+      "sha256": "c151398db775db0dc92bedc5f9bb3a7dbf8ae23d728f6504ce6b307a98cd328a"
+    },
+    {
+      "bytes": 767,
+      "path": "scripts/et1836_worker.py",
+      "sha256": "9a89d57d3aeffaad46127711526f9fc482783da955144ac90f066a1ae7fd2e01"
+    },
+    {
+      "bytes": 18447,
+      "path": "scripts/et1836_experiment.py",
+      "sha256": "b6d397e086fdbac0f534a27bf14a2782415b29d8a2bb8889dab72ae5209ef6da"
+    },
+    {
+      "bytes": 10881,
+      "path": "scripts/et1836_tolerant.py",
+      "sha256": "767184023c556bf35e3066153157630a22afea42d4a790d0c7dba0a76bdb4a01"
+    }
+  ],
+  "implementation_controls": {
+    "cardinality_assignments": 64,
+    "clean_messages": 2,
+    "planted_clean_conflict_checks": 4
+  },
+  "input_condition": "Hold the clean baseline's unsolved preparation fixed across labels within each deck and supply. It uses clean glyphs and stated crib letters. No clean recovered key or plaintext outside the stated supply is given to either worker. Scope comparison isolates reader acceptance conditional on those proposals.",
+  "main_success": "At each k=0,1,2 require both draws on at least 3 of 4 decks to recover the planted key modulo global rotation, with every alteration located or a legal key replaying the original clean ciphertext. Record equivalent but different keys separately. Require zero null accepts and zero clean erasures. Unresolved nulls leave rejection unproved. Report k=3 and terminal separately.",
+  "null_bound": {
+    "independent_uniform_in_deck": {
+      "fixed_witness_log2": -6509.363336079186,
+      "terminal": "Conditional on the observed framing. Each eligible extra terminal contributes no security.",
+      "union_over_all_keys_and_latent_texts_log2": -5346.229447147743
+    },
+    "matched_structured_null": {
+      "reason": "No independent-uniform assumption for a wrong book or a crossed key. Ciphertext genuinely made from the offered text under another legal key is also a valid positive.",
+      "universal_probability_upper_bound": 1
+    }
+  },
+  "nulls": {
+    "wrong_book_window": "Pair the observation with a fresh draw of windows from the other same-language book, with the same source recipe and supplied lengths.",
+    "wrong_key": "Pair the target's true supplied letters with the other retained same-language deck ciphertext made by an independently drawn key for its own text. Apply the same error count or terminal model with its independent committed seed."
+  },
+  "ordered_cases": {
+    "2": [
+      [
+        "pilot",
+        "fresh-en0",
+        1,
+        0
+      ],
+      [
+        "pilot",
+        "fresh-fi0",
+        1,
+        0
+      ]
+    ],
+    "3": [
+      [
+        "main",
+        "fresh-en0",
+        0,
+        0
+      ],
+      [
+        "main",
+        "fresh-fi0",
+        0,
+        0
+      ],
+      [
+        "main",
+        "fresh-en1",
+        0,
+        0
+      ],
+      [
+        "main",
+        "fresh-fi1",
+        0,
+        0
+      ],
+      [
+        "main",
+        "fresh-en0",
+        0,
+        1
+      ],
+      [
+        "main",
+        "fresh-fi0",
+        0,
+        1
+      ],
+      [
+        "main",
+        "fresh-en1",
+        0,
+        1
+      ],
+      [
+        "main",
+        "fresh-fi1",
+        0,
+        1
+      ],
+      [
+        "main",
+        "fresh-en0",
+        1,
+        0
+      ],
+      [
+        "main",
+        "fresh-fi0",
+        1,
+        0
+      ],
+      [
+        "main",
+        "fresh-en1",
+        1,
+        0
+      ],
+      [
+        "main",
+        "fresh-fi1",
+        1,
+        0
+      ],
+      [
+        "main",
+        "fresh-en0",
+        1,
+        1
+      ],
+      [
+        "main",
+        "fresh-fi0",
+        1,
+        1
+      ],
+      [
+        "main",
+        "fresh-en1",
+        1,
+        1
+      ],
+      [
+        "main",
+        "fresh-fi1",
+        1,
+        1
+      ],
+      [
+        "main",
+        "fresh-en0",
+        2,
+        0
+      ],
+      [
+        "main",
+        "fresh-fi0",
+        2,
+        0
+      ],
+      [
+        "main",
+        "fresh-en1",
+        2,
+        0
+      ],
+      [
+        "main",
+        "fresh-fi1",
+        2,
+        0
+      ],
+      [
+        "main",
+        "fresh-en0",
+        2,
+        1
+      ],
+      [
+        "main",
+        "fresh-fi0",
+        2,
+        1
+      ],
+      [
+        "main",
+        "fresh-en1",
+        2,
+        1
+      ],
+      [
+        "main",
+        "fresh-fi1",
+        2,
+        1
+      ],
+      [
+        "main",
+        "fresh-en0",
+        "terminal",
+        0
+      ],
+      [
+        "main",
+        "fresh-fi0",
+        "terminal",
+        0
+      ],
+      [
+        "main",
+        "fresh-en1",
+        "terminal",
+        0
+      ],
+      [
+        "main",
+        "fresh-fi1",
+        "terminal",
+        0
+      ],
+      [
+        "main",
+        "fresh-en0",
+        "terminal",
+        1
+      ],
+      [
+        "main",
+        "fresh-fi0",
+        "terminal",
+        1
+      ],
+      [
+        "main",
+        "fresh-en1",
+        "terminal",
+        1
+      ],
+      [
+        "main",
+        "fresh-fi1",
+        "terminal",
+        1
+      ],
+      [
+        "main",
+        "fresh-en0",
+        3,
+        0
+      ],
+      [
+        "main",
+        "fresh-fi0",
+        3,
+        0
+      ],
+      [
+        "main",
+        "fresh-en1",
+        3,
+        0
+      ],
+      [
+        "main",
+        "fresh-fi1",
+        3,
+        0
+      ],
+      [
+        "main",
+        "fresh-en0",
+        3,
+        1
+      ],
+      [
+        "main",
+        "fresh-fi0",
+        3,
+        1
+      ],
+      [
+        "main",
+        "fresh-en1",
+        3,
+        1
+      ],
+      [
+        "main",
+        "fresh-fi1",
+        3,
+        1
+      ]
+    ],
+    "4": [
+      [
+        "rung840",
+        "fresh-fi0",
+        1,
+        0
+      ],
+      [
+        "rung840",
+        "fresh-fi1",
+        1,
+        0
+      ],
+      [
+        "rung840",
+        "fresh-fi0",
+        2,
+        0
+      ],
+      [
+        "rung840",
+        "fresh-fi1",
+        2,
+        0
+      ],
+      [
+        "rung840",
+        "fresh-fi0",
+        1,
+        1
+      ],
+      [
+        "rung840",
+        "fresh-fi1",
+        1,
+        1
+      ],
+      [
+        "rung840",
+        "fresh-fi0",
+        2,
+        1
+      ],
+      [
+        "rung840",
+        "fresh-fi1",
+        2,
+        1
+      ]
+    ]
+  },
+  "ordinary_erasures": 3,
+  "pilot": "Proceed if an exact case is proved keyless or at least one tolerant case finds all alterations and exactly replays the original clean ciphertext with a legal key.",
+  "reader_revision": "c97c7f58c",
+  "remaining_awake_seconds": 9992.072,
+  "rule": {
+    "bytes": 3333,
+    "path": "results/freesite7_1817_20261126/RULE.json",
+    "sha256": "9096b954f62cc4fc37cce28327d6ac55339cd7173a615346bd86cadbd5598cf5"
+  },
+  "scope": "Synthetic diagnostic on previously opened decks. No Eye run or recovery gate credit.",
+  "search": "Separate out-of-deck appended terminals by shape. Certify exact reset and repeated-action path contradictions. Four disjoint supports prove no three-erasure witness. Use the exact reader's transport and independently guarded emissions in ranked letter scopes. An exact UNSAT core and certified observation supports guide relaxation. Erasure keeps the hidden letter and same advance/move. The admissible output set is limited to single-direction neighbors. The decoder must replay every emission and all deck actions forward and backward after independent physical substitution and rule checks.",
+  "seed_rule": "Random.sample uniform distinct body coordinates, with one uniform legal in-deck single-direction replacement per chosen position. One random message and one uniform label 83..124 for an appended terminal control.",
+  "seeds": {
+    "bytes": 10432,
+    "path": "results/errtol_1836_20261126/SEEDS.json",
+    "sha256": "5fc5bb03676985a296e3965cf1b56d04e2d4448be5cf3714d26e54917b913571"
+  },
+  "stage1": {
+    "bytes": 63326,
+    "path": "results/errtol_1836_20261126/STAGE1.json",
+    "sha256": "e3ddb4a599f7c66282311e10c531059e0a0c2cb641e0c4cf0323ba8f6dfebfc9"
+  },
+  "status": "FROZEN_BEFORE_CORRUPTION",
+  "terminal_limit_per_message": 1,
+  "utc": "2026-11-26T12:53:31.941+00:00",
+  "workers": 1,
+  "working_supply": 1027
+}
