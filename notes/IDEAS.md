@@ -18,6 +18,34 @@ The fresh pilot stayed closed, and the next test will require each letter to mov
 
 <!-- END_SUPPORT6_1809 -->
 
+<!-- FOLDED1809 notes/pending/step1807_IDEAS_ROWS.md 6f528dd9905cc3500b3e18b2541be0c7d2099d37fb2ef9019885fe6d91be710b -->
+
+# Step 1807 · JOINTRULE
+
+With one shared bank of non-adjacent reader sites, pure advance cannot produce the Eye messages even when each message starts with its own deck. The other 82 rules missed the practice power cutoff and remain open.
+
+| Step | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 1807-A | 1 | Check all nine messages with one 27-site bank and independent resets. Require eight exact rejections out of ten in each off-rule practice group. | NOTHING for pure advance under this bank. It rejected 10/10 W4 controls per language. E3 positions 20 and 102 require adjacent reader sites. |
+| 1807-B | 1 | Add a common starting deck and glyph naming to the same check. | NOTHING for pure advance under this bank. It rejected 10/10 W4 controls per language. E1 position 66 and W1 position 67 require adjacent reader sites. |
+| 1807-OPEN | 1 | Use the frozen power gate for the 82 other compact rules. | UNCLEAR. Swap two forward rejected 7/10 Finnish pure-advance controls against the 8/10 requirement. All 82 missed power. Eight shared-reset path proofs rejected practice cases among the additional shapes. |
+
+[Report](JOINTRULE_20261126.md) · [Power results](../results/jointrule_1807_20261126/STAGE2.json) · [Eye verdicts](../results/jointrule_1807_20261126/STAGE3.json)
+
+
+<!-- FOLDED1809 notes/pending/step1808_IDEAS_ROWS.md 142ee9c2e366ed5b9466de29f84c9f3ca4dd9933052047f2bcd16480dd3e7b0c -->
+
+# Step 1808 · Correcting wrongly settled reader sites
+
+Correcting the one wrong reader site on each of two practice decks still left both searches without a key at the 900-second setting. Supplying the planted move rows recovered every letter on both decks, so the test stopped at the oracle and the fresh panel stayed closed.
+
+| Tier | Hypothesis | Test | Result |
+|---|---|---|---|
+| 1 | The frozen reader can recover the two 840-letter misses by correcting one unanimous site on each. | Hold every other step 1805 menu and setting fixed. Verify the corrected layouts and allow 900 reader CPU seconds per case. | NOTHING for site-only recovery. Both searches capped without a key at 902.51 and 901.44 measured CPU seconds. The planted sites were present in both corrected menus. [Site-only oracles](../results/freesite3_1808_20261126/STAGE1.json) |
+| 1 | Bank consensus might separate the planted location from an alternative legal site. | Compare all bank votes and objectives and force each disputed site in bounded SAT checks. | Both wrong sites received 64/64 top-bank votes. The score favored the wrong sites by 17.08 and 73.98 with planted peers fixed. Full-packet equivalence remains unresolved. [Bank evidence](../results/freesite3_1808_20261126/STAGE1.json) · [Short paths](../results/freesite3_1808_20261126/SHORT_PATHS.json) |
+| 1 | The remaining search wall is in move rows. | Keep the corrected menus and supply the planted synthetic move rows in separate oracle runs. | Both read 1,027/1,027 with exact nine-message replay in 19.62 and 19.94 CPU seconds. Fallback and fresh panels stayed gated. [Report](FREESITE3_20261126.md) |
+
+
 <!-- WIDE6_1806 -->
 ## Daily summary — November 26, 2026, step 1806
 
