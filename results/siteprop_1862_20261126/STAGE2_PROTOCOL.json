@@ -1,0 +1,50 @@
+{
+  "bridge_avoidance": 0.03,
+  "bridge_spec": {
+    "bridge": 12,
+    "bridge_steps": 6,
+    "drift": 0.45,
+    "index": 16,
+    "iterations": [
+      12,
+      16,
+      20,
+      28
+    ],
+    "noise": 0.008,
+    "prefixes": [
+      18,
+      42,
+      75,
+      null
+    ],
+    "seed": 172816
+  },
+  "code": [
+    {
+      "bytes": 13887,
+      "path": "scripts/sp1862_siteprop.py",
+      "sha256": "7aa754f0b9d969ab21dec6a68a75d9da4c8351ea3cbbeb7c3fffa5b1d7bf0010"
+    },
+    {
+      "bytes": 12513,
+      "path": "scripts/sp1862_scores.py",
+      "sha256": "9199d19bfd6ef8fcb5f027aee4d82cd4572e537b8c7d1f136257530435c72308"
+    }
+  ],
+  "draw_seed": 18620021,
+  "hard_constraints": "Cyclically nonadjacent, 26 other sites fixed, no supplied reset or moves beyond identity for letter zero. Initializer uses frozen observed-pair bans. Root feasibility and shared-reset anchors are excluded from this ranking for both plants and the shuffle.",
+  "pass_rule": "At least 16 isolated first places among 20 plant letters and the maximum shuffle top-versus-runner-up margin at most the median plant margin. Treat ties within absolute 1e-12 as joint places.",
+  "pilot": "Time 3 seeded sites for the first sampled English letter and multiply the mean by the number of legal sites. If projected CPU exceeds 300 seconds, rank the legal sites by the 1853 residual conditional on the fixed sites and keep top 10 plus truth. The matched shuffle uses the same restricted menu if needed.",
+  "pilot_seed": 18620022,
+  "sampled_letters_per_deck": 10,
+  "shuffle": "English, same 10 letters and per-message glyph multiplicities, nine independent permutations from one seeded RNG.",
+  "shuffle_seed": 18620022,
+  "stage1": {
+    "bytes": 565,
+    "path": "results/siteprop_1862_20261126/STAGE1.json",
+    "sha256": "a758982b1fa0dfb294d9561ceafcf641b5ad6045ece77e42b838af44876c51e4"
+  },
+  "start": 16,
+  "statistic": "Frozen start 16 bridge_step mean negative log path probability, after its six standard updates. For a letter, use bridges in which its reader is an endpoint or an intermediate exclusion. Refit all soft rows independently at every trial site. Lower loss wins."
+}
