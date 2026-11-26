@@ -1,0 +1,99 @@
+{
+  "awake_limit_seconds": 10800,
+  "code": [
+    {
+      "bytes": 7289,
+      "path": "scripts/ts1875_tree.py",
+      "sha256": "e9e684bea01bb513bde435a2cdde6a8d3696e1d6e633f1a40b813f4c4c9f03ff"
+    },
+    {
+      "bytes": 14307,
+      "path": "scripts/ts1875_sources.py",
+      "sha256": "4533e2b3acee53befaf9087bd4e5829b19ee0e0bebd2ec21b39f08daff276555"
+    },
+    {
+      "bytes": 6602,
+      "path": "scripts/ts1875_stage0.py",
+      "sha256": "9e5fa429e936c203d14291f55955ca83767d3a5c856a130e68abd0da4485ea74"
+    },
+    {
+      "bytes": 7543,
+      "path": "scripts/ts1875_practice.py",
+      "sha256": "645f833ddd2f2de74a4a50c5c951a5e0358bd41814d102effcda27e70d1c7187"
+    },
+    {
+      "bytes": 6444,
+      "path": "scripts/ts1875_nulls.py",
+      "sha256": "00d873a3380bd1d8ec2bcca12e1c11cbf8403756d85ba07e0090b473ed3f41e3"
+    },
+    {
+      "bytes": 18717,
+      "path": "scripts/ts1875_run.py",
+      "sha256": "f32e8353cf5c3a311def1f80a8ed547dbcf948756dabbac1d212a2236e4e8be7"
+    }
+  ],
+  "controls": {
+    "null_scorer": 2,
+    "practice": {
+      "exact_hits": 1896,
+      "exhaustive_cases": 56,
+      "exhaustive_tuples": 47040,
+      "hand_tests": 7
+    }
+  },
+  "dependencies": [
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 24411,
+      "path": "scripts/en1840_measure.py",
+      "sha256": "c9cbbb9a19cca8ef2261e99dafbb4afad0264dcd5ab166267d3d2eff48a7d05d"
+    }
+  ],
+  "eye_key_fit": false,
+  "lengths": "Truncate at the recipient Eye body length after normalization. Short texts enter if all their fork letters exist. Out-of-range scores are unknown.",
+  "nulls": {
+    "shifts": "255 draws. Move right starts by a common random nonzero offset in each (pair, original offset) group, preserving its overlaps. Use ±12 within the Eye body limits and after the fork. Score trimmed and untrimmed on the same draws.",
+    "ties": "255 draws. Shuffle eligible message pairs without replacement at fixed fork depth and absolute clock in every stratum.",
+    "timing": "Draw and seal all null geometry in Stage 2. True-tree-conditioned null (ii)/(iii) scores require true-tree matches and are collected in the single Stage 3 pass.",
+    "tree": "64 permuted practice trees for each of two shapes. The shapes exchange the two terminal split depths 20 and 24, which preserves all pair-depth counts and branch arities. Pure relabels preserve assignment counts. Keep window and tie coordinates in recipient slots. Score alternate shape in Stage 2 and pure relabels from the original assignments during the one Stage 3 traversal."
+  },
+  "owner_gate_credit": false,
+  "parser_version": "4.15.0",
+  "plants": {
+    "bytes": 28203,
+    "path": "results/treescan_1875_20261126/ts1875_plants.json",
+    "sha256": "b48213cbccde40e774fea0f5c83c772f0b20cb2a771bc16144ea610a6da7cf54"
+  },
+  "score": {
+    "decision": "An exact assignment can be a candidate only if w exceeds the nearest-rank 99th percentile of the per-draw maximum over all exact assignments and t is at least 12. The cutoff is undefined if empty.",
+    "t": "Unweighted number of same letters at the 15 published early post-fork pairs.",
+    "trim_usage": "Report secondary trimmed scores and their own shift percentiles, without changing the decision threshold.",
+    "w": "Count literal equal strings at the 18 full 25–34-character windows. Also report frozen 1761 nine/nine trims as w_trimmed."
+  },
+  "sources": {
+    "bytes": 38958,
+    "path": "results/treescan_1875_20261126/ts1875_sources.json",
+    "sha256": "523bdbef34a64d2a79717fbfaca418d3e27a6c5a9df5b34318e629727a18d3fb"
+  },
+  "stage0": {
+    "bytes": 12794,
+    "path": "results/treescan_1875_20261126/ts1875_stage0.json",
+    "sha256": "ad0f3747a2c01d1e16351dc6d315d609b53d26a3cd60767500b2015199c96856"
+  },
+  "tree": "Every exact pairwise longest common prefix including an observed different character. Require distinct source units and one edition/segmentation/normalizer per assignment. All labelled assignments are kept, with no order or adjacency restriction. One unordered unit set corresponds to 72 assignments in each matching cell.",
+  "worker_limit": 2
+}
