@@ -1,3 +1,24 @@
+<!-- BEGIN_IDFLOOR_1878 -->
+## Daily summary — November 26, 2026 UTC, step 1878
+
+We checked whether three practice puzzles could have more than one valid key when 600 letters were supplied.
+We found 40 alternative keys across the three decks, and every one reproduced all nine messages and the full practice text.
+The same keys worked with 720 letters and with every letter supplied, so additional letters cannot identify which of those keys was originally used.
+All small checks agreed with exhaustive counting, and the shuffled puzzle had no key with the original moves held fixed.
+The next study can give full credit to different keys that produce the same text when judging proposed moves.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1878-CHECK / 1 | Verify Step 1870's inputs and compare the exact count with exhaustive toy checks, planted moves and a matched shuffle. | PASS. 114 proposal hashes, 72/72 counts on 24 toys, 3/3 planted keys, and zero keys for the shuffle with the original moves held. [Controls](../results/idfloor_1878_20261126/if1878_stage1.json) |
+| 1878-600 / 1 | Replace one or two proposed rows with other moves and decide all nine messages with the rest of the moves held. | AMBIGUOUS AT 600. EN0/EN1/FI0 have 3/1/36 alternative keys among the listed schedules. 11/12 prefix-consistent singles, 0/20 conflicting singles and 29/30 pairs replay exactly. Zero caps. [Cases](../results/idfloor_1878_20261126/if1878_stage2.json) |
+| 1878-720 / 1 | Test whether more supplied letters distinguish those alternatives. | NOTHING for original-key uniqueness. The same 40 keys replayed at 720 and 1,027 and kept all planted letters. The recall repair stayed closed. [Report](IDFLOOR_20261126.md) |
+
+| Tracked number | Supplied letters and meeting the text test | Budget |
+| --- | --- | --- |
+| 1878 · Exact fixed-move replay for L1249 on 83 cards and 27 supplied sites | 600, 720 and 1,027. Forty alternative keys at each level with zero text differences in these opened tests. | 120 CPU s/case, 6,000 CPU s/ladder, 13.20 measured CPU s total. [Receipt](../results/idfloor_1878_20261126/if1878_tracked_row.json) |
+
+<!-- END_IDFLOOR_1878 -->
+
 <!-- BEGIN_MENUL_1870 -->
 ## Daily summary — November 26, 2026 UTC, step 1870
 
