@@ -1,0 +1,107 @@
+{
+  "archived": {
+    "bytes": 3823,
+    "path": "results/sealw4na2_1791_20261125/DECISION_floor-en1.json",
+    "sha256": "ba281fecda1d4777c7f93244dccf62c2fa1f76934b212d96fcc09fc29dff94a3"
+  },
+  "awake_seconds": 379.383,
+  "decision_without_timing_matches": true,
+  "key_matches": true,
+  "reader_cpu_seconds": 24.206209,
+  "recorded_proposals": 19,
+  "remaining_awake_seconds": 12220.616,
+  "result": {
+    "events": [],
+    "fallback": null,
+    "forced_rows": [],
+    "full_allowance": false,
+    "method": "physical reset replay",
+    "pair_count": 325,
+    "proposal_cpu_seconds": 1463.301347,
+    "reader_cpu_seconds": 24.206209,
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "rows_freed": [],
+    "selection": {
+      "hits": 720,
+      "index": 18,
+      "loss": 0.05975703932270409,
+      "proposal": {
+        "bytes": 3360193,
+        "path": "generated/sealw4na2_1791/solve/floor-en1.start18.json",
+        "sha256": "accba374ac16750b17e7f1ba1fc074f93f3294f9dc252fa633cc79a20a318c2c"
+      },
+      "soft": {
+        "bytes": 1489186,
+        "path": "generated/sealw4na2_1791/solve/floor-en1.start18.npz",
+        "sha256": "2d075e940bcc96792e0a940b34c0f55abc76909042751514110165dd52f69e2e"
+      },
+      "timing": {
+        "awake_seconds": 65.394398,
+        "cap_cpu_seconds": null,
+        "cpu_seconds": 34.219617,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 138035200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+        "log": {
+          "bytes": 101,
+          "path": "generated/sealw4na2_1791/logs/floor-en1.start18.1795636377889409000.log",
+          "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+        },
+        "peak_rss_bytes": 359940096,
+        "peak_sampled_lifetime_footprint_bytes": 319079168,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "trace": {
+        "bytes": 606,
+        "path": "generated/sealw4na2_1791/solve/floor-en1.start18.trace.json",
+        "sha256": "f2722b3f9c875a6c8ac3368c4f3808f34ca359ebaad7252b919517f8eefa71b5"
+      }
+    },
+    "solver": {
+      "bytes": 41324,
+      "path": "results/menul_1870_20261126/generated/solve/w4-1791-replay.reader.json",
+      "sha256": "767cc5dda339c9a5fffe61db8761530a16f8a6afadcc0e135f641ec9125a694f"
+    },
+    "status": "CERTIFIED",
+    "timing": {
+      "awake_seconds": 25.02988,
+      "cap_cpu_seconds": 1491,
+      "cpu_seconds": 24.206209,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 122060800000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1491.000000",
+      "log": {
+        "bytes": 102,
+        "path": "results/menul_1870_20261126/generated/logs/w4-1791-replay.1795726994295418000.log",
+        "sha256": "dfa9637f8c80aef570facd2201b6eca103d39e6d5e4aa34efc952013cc77185c"
+      },
+      "peak_rss_bytes": 370032640,
+      "peak_sampled_lifetime_footprint_bytes": 329646848,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "witness": {
+      "bytes": 33139,
+      "path": "results/menul_1870_20261126/generated/solve/w4-1791-replay.reader.key.json",
+      "sha256": "1b0a344f28a08702f247e55b300aaa98cddc53e6583e62096b7f80196d5bb8dd"
+    }
+  },
+  "root_cpu_seconds": 9.016061,
+  "root_matches": true,
+  "selection_matches": true,
+  "status": "PASS",
+  "utc": "2026-11-26T21:03:39.384+00:00"
+}
