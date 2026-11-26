@@ -1,0 +1,121 @@
+{
+  "awake_seconds": 2078.946,
+  "candidate": null,
+  "log": {
+    "bytes": 102,
+    "path": "generated/w4search_1846/logs/s2-en600-floor.log",
+    "sha256": "49016c6e2dbf3ca2ff9a6bd9a54adfcfdbcf52b3511ab7dc96537afcdd13c9e7"
+  },
+  "remaining_awake_seconds": 10521.054,
+  "result": {
+    "active_radius": null,
+    "build_cpu_seconds": 43.464166,
+    "forced_entries": 0,
+    "global_unsat": false,
+    "maximum_proved_radius": 0,
+    "reader": {
+      "calls": 1310,
+      "candidate_keys": 0,
+      "cnf": {
+        "clauses": 7631412,
+        "literals": 23335951,
+        "variables": 961483
+      },
+      "failed_path_clause_sizes": {},
+      "failed_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "rejected_suffix_paths": 0,
+      "sat": {
+        "conflicts": 590988,
+        "decisions": 2808744,
+        "propagations": 3369850428,
+        "restarts": 58418
+      }
+    },
+    "reader_cpu_seconds": 1156.46104,
+    "rounds": [
+      {
+        "allowance_cpu_seconds": 12,
+        "cpu_seconds": 15.635309,
+        "radius": 0,
+        "status": "UNSAT"
+      },
+      {
+        "allowance_cpu_seconds": 28,
+        "cpu_seconds": 28.496993,
+        "radius": 4,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 50,
+        "cpu_seconds": 51.088788,
+        "radius": 8,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 85,
+        "cpu_seconds": 85.999299,
+        "radius": 12,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 125,
+        "cpu_seconds": 126.596845,
+        "radius": 16,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 170,
+        "cpu_seconds": 171.627966,
+        "radius": 24,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 220,
+        "cpu_seconds": 222.140473,
+        "radius": 36,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 200,
+        "cpu_seconds": 201.364123,
+        "radius": 52,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 210,
+        "cpu_seconds": 210.016406,
+        "radius": null,
+        "status": "SLICE_CAP"
+      }
+    ],
+    "status": "SCHEDULE_CAP",
+    "totalizer_thresholds": 53,
+    "variable_entries": 2158
+  },
+  "status": "SCHEDULE_CAP",
+  "timing": {
+    "awake_seconds": 1169.092683,
+    "cap_awake_seconds": 3599.953618249856,
+    "cpu_seconds": 1157.09697,
+    "finished_utc": "2026-11-26T14:58:07.951+00:00",
+    "free_bytes_before": 123699200000,
+    "launched_utc": "2026-11-26T14:38:38.855+00:00",
+    "peak_rss_bytes": 4933533696,
+    "peak_sampled_threads": 1,
+    "pid": 30235,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "utc": "2026-11-26T14:58:07.953+00:00"
+}

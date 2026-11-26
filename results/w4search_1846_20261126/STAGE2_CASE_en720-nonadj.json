@@ -1,0 +1,108 @@
+{
+  "awake_seconds": 1985.789,
+  "candidate": null,
+  "log": {
+    "bytes": 102,
+    "path": "generated/w4search_1846/logs/s2-en720-nonadj.log",
+    "sha256": "49016c6e2dbf3ca2ff9a6bd9a54adfcfdbcf52b3511ab7dc96537afcdd13c9e7"
+  },
+  "remaining_awake_seconds": 10614.211,
+  "result": {
+    "active_radius": 36,
+    "build_cpu_seconds": 51.743251,
+    "forced_entries": 0,
+    "global_unsat": false,
+    "maximum_proved_radius": 4,
+    "reader": {
+      "calls": 114,
+      "candidate_keys": 0,
+      "cnf": {
+        "clauses": 8830093,
+        "literals": 27283973,
+        "variables": 1036197
+      },
+      "failed_path_clause_sizes": {},
+      "failed_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "rejected_suffix_paths": 0,
+      "sat": {
+        "conflicts": 51199,
+        "decisions": 384799,
+        "propagations": 1936384162,
+        "restarts": 4873
+      }
+    },
+    "reader_cpu_seconds": 671.392724,
+    "rounds": [
+      {
+        "allowance_cpu_seconds": 12,
+        "cpu_seconds": 18.85644,
+        "radius": 0,
+        "status": "UNSAT"
+      },
+      {
+        "allowance_cpu_seconds": 28,
+        "cpu_seconds": 36.983036,
+        "radius": 4,
+        "status": "UNSAT"
+      },
+      {
+        "allowance_cpu_seconds": 50,
+        "cpu_seconds": 57.106449,
+        "radius": 8,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 85,
+        "cpu_seconds": 90.730472,
+        "radius": 12,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 125,
+        "cpu_seconds": 126.140411,
+        "radius": 16,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 170,
+        "cpu_seconds": 175.934165,
+        "radius": 24,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 220,
+        "radius": 36,
+        "status": "RUNNING"
+      }
+    ],
+    "status": "SEARCHING",
+    "totalizer_thresholds": 53,
+    "variable_entries": 2153
+  },
+  "status": "MEMORY_CAP",
+  "timing": {
+    "awake_seconds": 686.776609,
+    "cap_awake_seconds": 3210.794245041907,
+    "cpu_seconds": 679.3524160000001,
+    "finished_utc": "2026-11-26T14:56:34.794+00:00",
+    "free_bytes_before": 123699200000,
+    "launched_utc": "2026-11-26T14:45:08.014+00:00",
+    "peak_rss_bytes": 5420974080,
+    "peak_sampled_threads": 1,
+    "pid": 34626,
+    "reaped": true,
+    "returncode": -9,
+    "watchdog": "memory"
+  },
+  "utc": "2026-11-26T14:56:34.798+00:00"
+}

@@ -1,3 +1,76 @@
+<!-- BEGIN_W4SEARCH_1846 -->
+## Daily summary — November 26, 2026, step 1846
+
+We tested whether allowing a small number of individual card moves to change helps a reader solve practice messages.
+The reader reproduced all nine fully supplied English messages and repaired a starting key with two deliberately changed entries.
+The three English targets produced no key, and two reached the memory limit.
+The Finnish check and the scrambled control also reached the memory limit without a key, so the fresh practice panel stayed closed.
+The next test will check whether adding repeated-glyph constraints only as needed makes the English search fit in memory.
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1846-VERIFY | Check for earlier directed entry bounds, verify archived decks and compare exact small-deck key sets. | PASS. No exact repeat. 119 reader source pins and 117 planted message replays. All 9 and 2 legal toy keys recovered at the two supply levels, with exact bounded subsets. [Choice](../results/w4search_1846_20261126/CHOICE.md) · [Toy](../results/w4search_1846_20261126/STAGE1_TOYS_MULTIKEY.json) |
+| 1846-FULL | Search at 1,027 supplied English letters, then alter two starting entries and repeat. Run the matched 720 floor shuffle. | PASS for the full-text controls. Both returned 1,027/1,027 with exact nine-message replay in 91.53 and 94.96 CPU seconds. Shuffle memory cap at 367.43 CPU seconds. [Controls](../results/w4search_1846_20261126/STAGE1.json) · [Repair](../results/w4search_1846_20261126/STAGE1_PERTURB.json) |
+| 1846-PILOT | Narrow then widen the number of changed W4 entries on three English misses, one Finnish control and the matched shuffle. | UNCLEAR for feasibility. 0/3 English and 0/1 Finnish reads. The only prefix candidate failed full replay. The shuffle returned no key before the second memory cap. [Pilot](../results/w4search_1846_20261126/STAGE2.json) |
+| 1846-TRACKED | 83-card W4 with supplied sites, 600 and 720 known letters, 2,400 CPU-second ceiling. | No qualifying rung. English used 1,157.10, 385.06 and 679.35 CPU seconds, and the fresh panel stayed closed. [Report](W4SEARCH_20261126.md) · [Tracked numbers](../results/w4search_1846_20261126/TRACKED_ROWS.json) |
+
+<!-- END_W4SEARCH_1846 -->
+
+<!-- FOLDED1846 notes/pending/step1836_IDEAS_ROWS.md cd48792ce91b05fd5d1159f6b9fb0f25e2692c3dd974502766722122e11d7e7f -->
+
+# Step 1836, glyph errors in the sites-withheld deck reader
+
+A single changed direction makes the original key and text fail exact replay at that glyph, and five of every six possible one-direction changes stay inside the 83-label deck. With all 1,027 letters supplied, bounded erasure restored 34 of 40 clean ciphertexts with legal equivalent keys, recovered zero planted keys and admitted zero of 80 matched nulls, with two null verdicts unresolved.
+
+| Tier | Idea and expected observation | Test | Result |
+|---|---|---|---|
+| 1 | An in-deck glyph substitution defeats exact replay, and a terminal outside the deck violates framing. | Tabulate all 996 one-direction changes, replay four known keys, then compare clean and altered L1249 packets. | **UNCLEAR** for rejection of all alternate keys. There were 830 in-deck changes. The exact reader read all eight clean controls, proved 9 of 24 ordinary corruptions keyless and refused all eight terminals by framing. The other 15 ordinary trials were unresolved. |
+| 1 | Conflict-directed erasure can replay the original bodies while keeping their letters and deck moves. | Four opened decks and two seeded draws per cell, 1,027 supplied letters, 3× clean CPU and at most 900 s, up to three body erasures. | **UNCLEAR** for the strict target. Original-ciphertext replays for zero through three misreads and the terminal were 6/6/8/8/6 out of eight each. Exact planted keys were 0/40. Nulls were 0 accepted, 78 proved keyless and 2 capped. There were zero clean erasures. |
+| 1 | Glyph tolerance persists at 840 supplied letters when the reader also has to recover the suffixes. | Repeat one and two misreads on the two Finnish decks for at most 30 awake minutes. | **UNCLEAR** across both decks. One-misread trials restored 2/4 originals, both on the same deck. Two-misread trials restored 0/2 completed originals, with two paired trials unfinished. |
+
+[Report](ERRTOL_20261126.md) · [Tracked number](../results/errtol_1836_20261126/TRACKED_ROW.json)
+
+<!-- FOLDED1846 notes/pending/step1845_IDEAS_ROWS.md d99b76345743dc1da2072a60c4425180e889851697b2c78d37fa631ea3b900d3 -->
+
+# Step 1845 · ENDFIELD2 · Lane 3
+
+Fresh practice detected a shared ending of fourteen letters across all nine messages or nineteen letters across four. Neither test found a shared closing in the real messages, so the current solver runs gained no new crib and no readable text appeared.
+
+| Tier 1 hypothesis | Expected observation and test | Verdict and numerical result |
+|---|---|---|
+| ENDFIELD2 A · A shared closing yields multiple end-aligned pairs with internal glyph repeats. | Reuse step 1844's frozen statistic and two-anchor shifted comparison at a fresh 19-letter target. | **NOTHING at the powered benchmark.** All-nine and four flags EN/FI 10/9 each, zero 0/0. Located pair covers at least 80% of the plant on 38/38 flags. Eye scores 1/1, max-adjusted tails .3752/.3752. |
+| ENDFIELD2 B · Joint rarity of compatible length and equalities can detect a shorter shared closing. | Select one score on the step 1844 practice data, then test at 14 letters on fresh paired L1249/W4 decks. | **NOTHING for the powered all-nine benchmark.** All-nine EN/FI 10/10, four 1/1, zero 1/1. Location covers 80% in 20/20 all-nine and 0/2 four-message flags. Eye scores 5,728/5,005, max-adjusted tails .0552/.1239. |
+
+[Report](ENDFIELD2_20261126.md) · [Frozen protocol](../results/endfield2_1845_20261126/PROTOCOL.json) · [Fresh practice](../results/endfield2_1845_20261126/PILOT.json) · [Eye receipt](../results/endfield2_1845_20261126/EYE.json)
+
+<!-- FOLDED1846 notes/pending/step1847_IDEAS_ROWS.md ade59a2597bb9a5039fc762966491a87b72414d8669ef384d5cf03005549c44a -->
+
+# Step 1847 · Tier 1 handoff
+
+The narrow practice decks generally agreed more often near a fork, but two Finnish free-move decks also passed the test. The frozen rule kept the Eye score closed, so the solver lanes received neither a move-width estimate nor new letter equalities.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1847 framing | 1 | Copy-free same-clock returns under current non-adjacent practice keys have distinct calibration. | Check ledger and replay the 1842 tree and the 1246/1267 mask. | PASS. 1,027 glyphs, 36 fork pairs, 18 windows masking 363 body cells, eight archived known-key replays. |
+| 1847 pilot | 1 | Narrow moves retain aligned glyphs longer than free moves. | Freeze K=24, 765 comparisons per deck and 9,999 shifted draws. Use ten fresh decks per language and law. | UNCLEAR. EN/FI flags out of ten were L1249 9/9, W4 9/8, W6 5/8, W8 3/7 and free 0/2. The Finnish free cell missed the at-most-one bar. 100/100 round trips. |
+| 1847 Eye | 1 | Post-fork drift can distinguish move widths and nominate optional letter ties. | Open only after the practice gate. | GATED. Eye count, tail and width likelihood unavailable. No candidate cells or readable Eye text. |
+
+[Report](FORKDRIFT_20261126.md) · [Pushed freeze](../results/forkdrift_1847_20261126/PROTOCOL.json) · [Practice receipt](../results/forkdrift_1847_20261126/PILOT.json)
+
+<!-- FOLDED1846 notes/pending/step1848_IDEAS_ROWS.md b6b655e96a0c1b412e8d5e8a172443b15f957750533c7c0c101a901b6edc9265 -->
+
+# Step 1848 · Tier 1 handoff
+
+Keeping each opening child’s glyph pattern together cleared the free-deck controls, but the strongest score detected only seven of ten English W4 practice decks. The development rule kept the Eye score closed, leaving the move-width and letter-tie questions open.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1848 framing | 1 | The archived counts and masks are reproducible. | Rebuild the 1847 framing and replay two Finnish free and two L1249 decks. | PASS. All 1,027 glyphs, 36 fork pairs and 363 masked cells matched, with 4/4 exact old scores and tails. |
+| 1848 development | 1 | A reference preserving opening-child clusters can control free-deck flags and retain narrow-move sensitivity. | Compare three preregistered references on 120 archived and 60 new practice decks. | UNCLEAR. Strongest reference flagged 1/30 EN and 0/30 FI free, 9/10 L1249 each and 7/10 EN and 8/10 FI W4. English W4 missed the 8/10 bar. |
+| 1848 fresh and Eye | 1 | A powered reference can measure Eye agreement and nominate letter ties. | Open only after an eligible development reference passes the fresh pilot. | GATED at development. Zero fresh pilot decks and zero Eye scores. |
+
+[Report](FORKDRIFT2_20261126.md) · [Controls](../results/forkdrift2_1848_20261126/DEVELOPMENT.json)
+
 <!-- BEGIN_CRIBAMBIG_1843 -->
 ## Daily summary — November 26, 2026, step 1843
 

@@ -1,0 +1,124 @@
+{
+  "awake_seconds": 3034.725,
+  "candidate": null,
+  "log": {
+    "bytes": 102,
+    "path": "generated/w4search_1846/logs/s2-fi720-nonadj.log",
+    "sha256": "49016c6e2dbf3ca2ff9a6bd9a54adfcfdbcf52b3511ab7dc96537afcdd13c9e7"
+  },
+  "remaining_awake_seconds": 9565.275,
+  "result": {
+    "active_radius": null,
+    "build_cpu_seconds": 48.933318,
+    "forced_entries": 0,
+    "global_unsat": false,
+    "maximum_proved_radius": null,
+    "reader": {
+      "calls": 286,
+      "candidate_keys": 1,
+      "cnf": {
+        "clauses": 8565854,
+        "literals": 26275282,
+        "variables": 1028846
+      },
+      "failed_path_clause_sizes": {
+        "73": 1
+      },
+      "failed_positions": [
+        [],
+        [],
+        [
+          90
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "rejected_suffix_paths": 1,
+      "sat": {
+        "conflicts": 129443,
+        "decisions": 1970710,
+        "propagations": 3507560360,
+        "restarts": 9432
+      }
+    },
+    "reader_cpu_seconds": 1028.351978,
+    "rounds": [
+      {
+        "allowance_cpu_seconds": 12,
+        "cpu_seconds": 19.606721,
+        "radius": 0,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 28,
+        "cpu_seconds": 38.641089,
+        "radius": 4,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 50,
+        "cpu_seconds": 70.141516,
+        "radius": 8,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 85,
+        "cpu_seconds": 96.511347,
+        "radius": 12,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 125,
+        "cpu_seconds": 125.940002,
+        "radius": 16,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 170,
+        "cpu_seconds": 173.621491,
+        "radius": 24,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 220,
+        "cpu_seconds": 227.061731,
+        "radius": 36,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 200,
+        "cpu_seconds": 200.582674,
+        "radius": 52,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 210,
+        "radius": null,
+        "status": "RUNNING"
+      }
+    ],
+    "status": "SEARCHING",
+    "totalizer_thresholds": 53,
+    "variable_entries": 2158
+  },
+  "status": "MEMORY_CAP",
+  "timing": {
+    "awake_seconds": 1048.473247,
+    "cap_awake_seconds": 2523.5545500828885,
+    "cpu_seconds": 1039.035171,
+    "finished_utc": "2026-11-26T15:14:03.734+00:00",
+    "free_bytes_before": 123699200000,
+    "launched_utc": "2026-11-26T14:56:35.257+00:00",
+    "peak_rss_bytes": 5398577152,
+    "peak_sampled_threads": 1,
+    "pid": 43387,
+    "reaped": true,
+    "returncode": -9,
+    "watchdog": "memory"
+  },
+  "utc": "2026-11-26T15:14:03.738+00:00"
+}
