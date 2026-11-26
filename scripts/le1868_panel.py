@@ -182,30 +182,59 @@ def prepare_archives():
     return inputs
 
 
+def wrapper_check(bigram):
+    """Exercise the complete partial-input wrapper on the prior control deck."""
+    item = read(CONTROL / "STAGE1_INPUTS.json")["inputs"]["sp1862_pilot-en"]
+    packet = checked_read(item["packet"])
+    cuts = [4 * len(row) // 5 for row in packet["crib"]]
+    packet["crib"] = [row[:cut] + [None] * (len(row) - cut)
+                      for cut, row in zip(cuts, packet["crib"], strict=True)]
+    target = WORK / "inputs" / "le1868_wrapper-control.packet.json"
+    write(target, packet)
+    baseline = output("full-control", "start16.json")
+    proposal_job("wrapper-control",
+                 dict(packet=pin(target), root=item["domains"], baseline=pin(baseline),
+                      soft=pin(baseline.with_suffix(".npz"))),
+                 "en", dict(bigram=bigram), True)
+    receipt = read(output("wrapper-control", "proposal-receipt.json"))
+    assert len(receipt["rounds"]) == len(receipt["supplied_only"]["rounds"]) == SETTINGS["rounds"]
+    assert all(0 <= row["prefix_hits"] <= sum(cuts) for row in receipt["rounds"])
+    weights = checked(receipt["weights"])
+    with np.load(weights, allow_pickle=False) as data:
+        assert data["final"].shape == (1027, 27)
+        assert np.all(data["final"].sum(axis=1) <= 1. + 1e-12)
+    return dict(supplied=sum(cuts), rounds=len(receipt["rounds"]),
+                prefix_hits=receipt["selected_hits"], companion_rounds=len(receipt["rounds"]),
+                output=receipt["selected"], cpu_seconds=receipt["cpu_seconds"],
+                root_scope="Previously opened full-text control root; harness check only.")
+
+
 def stage1():
     from resource import RUSAGE_CHILDREN, getrusage
 
     started = process_time()
     assert read(record("STAGE0"))["status"] == "PASS"
-    begin("STAGE1")
+    begin("STAGE1_RECHECK")
     sources, language, tables = model()
     toy = toy_check()
     full = full_control(tables)
     weighted = weight_check(checked_read(read(record("STAGE0"))["known_key"]["packet"]))
+    wrapped = wrapper_check(language)
     inputs = prepare_archives()
     child = getrusage(RUSAGE_CHILDREN)
-    # The first identical control ran to completion before the check harness
-    # omitted its trace pointer. Keep its entire guard allowance in the budget.
-    prior_reserve = 180
+    # Charge the first control's whole allowance, the first completed Stage 1,
+    # and the brief pilot launches that stopped at the missing card count.
+    prior_reserve = 230
     charged = process_time() - started + child.ru_utime + child.ru_stime + prior_reserve
-    checkpoint("STAGE1", status="PASS", toy=toy, full=full, weighted=weighted,
+    checkpoint("STAGE1_RECHECK", status="PASS", toy=toy, full=full, weighted=weighted, wrapper=wrapped,
                cpu_seconds=round(charged, 6), earlier_control_cpu_upper_bound=prior_reserve,
                sources=sources, bigram=language)
-    checkpoint("PROTOCOL", status="FROZEN", version=VERSION, reader_commit=READER,
+    checkpoint("PROTOCOL_RECHECK", status="FROZEN", version=VERSION, reader_commit=READER,
                settings=SETTINGS, original_bridge=SPEC, avoidance=AVOIDANCE,
                code=[pin(ROOT / "scripts" / f"le1868_{name}.py") for name in
                      ("run", "infer", "panel")],
-               stage0=pin(record("STAGE0")), stage1=pin(record("STAGE1")),
+               stage0=pin(record("STAGE0")), stage1=pin(record("STAGE1_RECHECK")),
+               correction=pin(record("WRAPPER_CORRECTION")),
                pilot_inputs=inputs, bigram=language,
                budget=dict(worker_limit=2, awake_seconds=12600, total_cpu=TOTAL_CPU,
                            pilot_reader_cpu_per_case=READER_CAP, closeout_awake_reserve=180),
@@ -426,8 +455,8 @@ def grade(tag, item, result, proposal, truth):
 
 def stage2():
     started = process_time()
-    begin("STAGE2")
-    protocol_path = record("PROTOCOL")
+    begin("STAGE2_RESTART")
+    protocol_path = record("PROTOCOL_RECHECK")
     protocol = read(protocol_path)
     relative = str(protocol_path.relative_to(ROOT))
     revision = git("log", "-1", "--format=%H", "origin/main", "--", relative).decode().strip()
@@ -441,7 +470,7 @@ def stage2():
     proposal_cpu = sum(p["cpu_seconds"] for p in proposals.values())
     checkpoint("STAGE2_PROPOSALS", status="SEALED", protocol_commit=revision,
                cases=proposals, cpu_seconds=round(proposal_cpu, 6), answer_files_opened=0)
-    balance = TOTAL_CPU - read(record("STAGE1"))["cpu_seconds"] - proposal_cpu
+    balance = TOTAL_CPU - read(record("STAGE1_RECHECK"))["cpu_seconds"] - proposal_cpu
     decisions, reader = run_reader(items, proposals, order, cap=READER_CAP,
                                    cpu_balance=balance, label="STAGE2")
     checkpoint("STAGE2_DECISIONS", status="SEALED_BEFORE_ANSWERS", cases=decisions,

@@ -23,7 +23,7 @@ PLANTS = ("en600-floor", "en720-floor", "en720-nonadj")
 REGRESSIONS = ("fi600-floor", "fi720-nonadj")
 SHUFFLES = dict(zip(("shuffle600-floor", "shuffle720-floor", "shuffle720-nonadj"), PLANTS,
                    strict=True))
-VERSION = "le1868-v1 / wr1784@5abe84da8"
+VERSION = "le1868-v1.1 / wr1784@5abe84da8"
 
 
 def remaining():

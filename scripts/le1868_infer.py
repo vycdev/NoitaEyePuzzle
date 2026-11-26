@@ -164,8 +164,10 @@ def matrices(rows, n):
 
 def prefix_data(packet):
     cut = [row.index(None) if None in row else len(row) for row in packet["crib"]]
-    return {field: [row[:end] for row, end in zip(packet[field], cut, strict=True)]
-            for field in ("crib", "ciphertext")}
+    return {"n": packet["n"]} | {
+        field: [row[:end] for row, end in zip(packet[field], cut, strict=True)]
+        for field in ("crib", "ciphertext")
+    }
 
 
 def freeze_masks(packet, root):

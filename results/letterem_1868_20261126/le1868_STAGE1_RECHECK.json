@@ -1,0 +1,112 @@
+{
+  "awake_seconds": 756.723,
+  "bigram": {
+    "bytes": 43389,
+    "path": "generated/letterem_1868/inputs/le1868_bigrams.json",
+    "sha256": "a47e6f3d468a3cadb6f9a5ab05d408cd6b2711ac0b31f786c2d596825378b77f"
+  },
+  "cpu_seconds": 267.849293,
+  "earlier_control_cpu_upper_bound": 230,
+  "full": {
+    "frozen_control": {
+      "bytes": 3360141,
+      "path": "generated/siteprop_1862/solve/sp1862_pilot-en.start16.json",
+      "sha256": "a6c27178df0f34b5734d5811465163879ac32e76b8af1c368e84444cbc76bc43"
+    },
+    "hidden": 205,
+    "named_correctly": 205,
+    "priors_used": [
+      "en"
+    ],
+    "replay_starts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "replayed_control": {
+      "bytes": 3360139,
+      "path": "generated/letterem_1868/solve/le1868_full-control.start16.json",
+      "sha256": "3ae994a48d6afaa2c6ae4f4fa10eff98adefcb9583fbf4b6c6e0f7581240631a"
+    },
+    "reproduced_cpu": 22.993797,
+    "reproduced_fields": [
+      "q",
+      "T",
+      "rankings",
+      "menu_counts",
+      "prefix_hits"
+    ],
+    "reproduced_start": 16,
+    "seed": 186820,
+    "supplied_swap_count": 0
+  },
+  "remaining_awake_seconds": 11843.277,
+  "sources": {
+    "en": {
+      "book": 1400,
+      "catalogue": "https://www.gutenberg.org/ebooks/1400",
+      "normalized_letters": 951726,
+      "normalized_sha256": "89e0fb1d8f77b56e7632dce99aad03c83a4823d9d66a254b500b393d54c5a9a1",
+      "raw": {
+        "bytes": 1058204,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      }
+    },
+    "fi": {
+      "book": 11940,
+      "catalogue": "https://www.gutenberg.org/ebooks/11940",
+      "normalized_letters": 601601,
+      "normalized_sha256": "4155fbf17858818def128c73ad6342a71829d96b60737907e9f24591acd65650",
+      "raw": {
+        "bytes": 691477,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      }
+    }
+  },
+  "status": "PASS",
+  "toy": {
+    "candidate_move_rows": 76,
+    "offsite_zero": 120,
+    "positions": 2520,
+    "reset_permutations": 120,
+    "violations": 0
+  },
+  "utc": "2026-11-26T19:38:36.726+00:00",
+  "weighted": {
+    "quarter_mass_linear": true,
+    "unweighted_counts_identical": true,
+    "unweighted_loss_identical": true,
+    "whole_text_paths": 119
+  },
+  "wrapper": {
+    "companion_rounds": 6,
+    "cpu_seconds": 9.65163,
+    "output": {
+      "bytes": 3359630,
+      "path": "generated/letterem_1868/solve/le1868_wrapper-control.selected.json",
+      "sha256": "8384e91ab700d177ab5feb7e286ec1431c778cf79147f35e937dee06dae01ea7"
+    },
+    "prefix_hits": 277,
+    "root_scope": "Previously opened full-text control root; harness check only.",
+    "rounds": 6,
+    "supplied": 817
+  }
+}
