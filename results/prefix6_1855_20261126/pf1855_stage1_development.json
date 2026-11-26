@@ -1,0 +1,117 @@
+{
+  "awake_seconds": 796.629,
+  "interrupted": [
+    {
+      "last_state": {
+        "branches": [
+          {
+            "candidates_covered": 78304,
+            "families": 2,
+            "menu_complete": false,
+            "row": 4,
+            "visited": 2
+          },
+          {
+            "candidates_covered": 126503,
+            "families": 74,
+            "menu_complete": true,
+            "row": 19,
+            "visited": 108062
+          },
+          {
+            "candidates_covered": 0,
+            "families": 0,
+            "menu_complete": true,
+            "row": 26,
+            "visited": 0
+          },
+          {
+            "candidates_covered": 0,
+            "families": 0,
+            "menu_complete": false,
+            "row": 18,
+            "visited": 0
+          }
+        ],
+        "max_settled": 2
+      },
+      "receipt": {
+        "bytes": 38561,
+        "path": "generated/prefix6_1855/pf1855_stage1_w6-en.worker.json",
+        "sha256": "d5b30fb29ef057105ed14c6078fb2a0c444eed4a47ba62e0e65b15450ec655e7"
+      },
+      "tag": "pf1855_stage1_w6-en.worker.json"
+    },
+    {
+      "last_state": {
+        "branches": [
+          {
+            "candidates_covered": 89126542,
+            "families": 1,
+            "menu_complete": false,
+            "row": 19,
+            "visited": 1
+          },
+          {
+            "candidates_covered": 94009356946,
+            "families": 1,
+            "menu_complete": false,
+            "row": 4,
+            "visited": 17931
+          },
+          {
+            "candidates_covered": 437762532,
+            "families": 14362,
+            "menu_complete": true,
+            "row": 26,
+            "visited": 0
+          },
+          {
+            "candidates_covered": 0,
+            "families": 0,
+            "menu_complete": false,
+            "row": 8,
+            "visited": 0
+          }
+        ],
+        "max_settled": 2
+      },
+      "receipt": {
+        "bytes": 97915,
+        "path": "generated/prefix6_1855/pf1855_stage1_w6-fi.worker.json",
+        "sha256": "82051e3af2618df837aa567166665dd5d1134a59f0809f4fff00a2e33a8a2cb8"
+      },
+      "tag": "pf1855_stage1_w6-fi.worker.json"
+    }
+  ],
+  "reason": "The literal test reached 180 CPU seconds. Two first controls were still traversing move completions. Use early-out literal replay and allow closed global refutations of already selected arc families.",
+  "remaining_awake_seconds": 11803.371,
+  "status": "INTERRUPTED_FOR_REVISION",
+  "trials": {
+    "toys": {
+      "awake_seconds": 184.500628,
+      "cpu_budget": 180,
+      "cpu_seconds": 180.115996,
+      "files": [
+        {
+          "bytes": 24,
+          "path": "generated/prefix6_1855/pf1855_stage1_toys.request.json",
+          "sha256": "1c7a1d1a6be939aff2ef8b425204b28494d9eb219aa63f8232426ea2b844e452"
+        },
+        {
+          "bytes": 101,
+          "path": "generated/prefix6_1855/pf1855_stage1_toys.log",
+          "sha256": "2a834cd4d2efb45fb42198d53d1062f103353b9bbadb1520fb42d11b8afc46dc"
+        }
+      ],
+      "peak_rss_bytes": 58032128,
+      "reaped": true,
+      "returncode": -27,
+      "rung": "toy",
+      "sampled_threads": 1,
+      "status": "CPU_CAP",
+      "tag": "toys"
+    }
+  },
+  "utc": "2026-11-26T16:07:24.631+00:00"
+}

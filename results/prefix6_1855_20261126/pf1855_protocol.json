@@ -1,0 +1,140 @@
+{
+  "awake_cap": 12600,
+  "budgets_cpu": {
+    "all_used": 1800,
+    "eight": 600,
+    "first_menu": 600,
+    "four": 600,
+    "fresh": 1800,
+    "shuffles_stage1": 60,
+    "toys": 180
+  },
+  "candidate_count": "All width-at-most-six bijections. Disjoint families fix only arcs forced or visited by prefix glyph paths. Count free positions and derangements exactly.",
+  "candidate_order": "Descending number of newly determined prefix reads. All surviving moves tie at a depth because the cut depends on row availability. Use deterministic arc partition order then lexicographic push inside each family for the pilot rank. Lazy refutations can skip or subdivide a selected family.",
+  "code": [
+    {
+      "bytes": 5318,
+      "path": "scripts/pf1855_preflight.py",
+      "sha256": "227c0359c3bf8a8b3925e9c2625311e1bc661796e09a16a11b92280ffc8d1793"
+    },
+    {
+      "bytes": 17590,
+      "path": "scripts/pf1855_run.py",
+      "sha256": "0d415d2ebcff529dea312ebdf5e75c5ec2d30ada1aec9fd5ba7610403771ac6a"
+    },
+    {
+      "bytes": 14734,
+      "path": "scripts/pf1855_solver.py",
+      "sha256": "16597439adfd5594d0eb7834da95a0c56adba8b72616145bc34595b43f90d041"
+    },
+    {
+      "bytes": 8062,
+      "path": "scripts/pf1855_checks.py",
+      "sha256": "0a42d45aa24ac5d6000914662716e96a7dc544357f9e470ce56ada7035e59800"
+    },
+    {
+      "bytes": 2392,
+      "path": "scripts/pf1855_fresh.py",
+      "sha256": "1dfebd0ece8a3c9aeba1699571405b2a4cda4591f0361f12d080244eda2049ae"
+    },
+    {
+      "bytes": 4700,
+      "path": "scripts/pf1855_refute.py",
+      "sha256": "8bfb0b88ff83071beee200974b5d735d666896f251fdc7fce600b4f63d830d2b"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 10289,
+      "path": "scripts/p61851_solver.py",
+      "sha256": "d11b97cf23457771a91a560cfcd753afa8ce5413532bf5eb9df99e72a472f31a"
+    },
+    {
+      "bytes": 3117,
+      "path": "scripts/p61851_checks.py",
+      "sha256": "8f80f3baed802863f17e010f7e90567d8a11e72747ecbb112d33c193e5249f64"
+    },
+    {
+      "bytes": 21149,
+      "path": "scripts/ld1828_solver.py",
+      "sha256": "92db92ac5e86ff716b45c5e6de23a0415a0352563a02e4efe36fe8bb3e62809a"
+    },
+    {
+      "bytes": 11443,
+      "path": "scripts/wd1806_data.py",
+      "sha256": "46d151dd915a9fc44c2027435623ead2c3b3c9accca00908c6001c2ffb5edf96"
+    },
+    {
+      "bytes": 12671,
+      "path": "scripts/wd1806_oracle.py",
+      "sha256": "d074fe4c3ff64e96f27924a81aa019c2ea2d03921339b1cce6de9ded79fb3787"
+    },
+    {
+      "bytes": 2389,
+      "path": "scripts/sh1723_footprint.c",
+      "sha256": "39d8f8f2e459c418551bbb2bbcffd84c36c16ea827c6b2f17204d7a5771a6300"
+    }
+  ],
+  "cuts": "Read before updating. Include the read at the first still-unopened row, then stop.",
+  "gates": {
+    "eight_and_all_exact": "at least 3/4 each",
+    "first_menu_below_one_million": "at least 3/4",
+    "first_menu_present": "4/4",
+    "fresh": "After the all-used rung passes and awake time remains. Opened feasibility only.",
+    "stage3_shuffles": "both keyless"
+  },
+  "guard": {
+    "files": [
+      {
+        "bytes": 2389,
+        "path": "scripts/sh1723_footprint.c",
+        "sha256": "39d8f8f2e459c418551bbb2bbcffd84c36c16ea827c6b2f17204d7a5771a6300"
+      },
+      {
+        "bytes": 2389,
+        "path": "generated/prefix6_1855/pf1855_footprint.c",
+        "sha256": "a40d2eb3effa6e45c5ca8c5d447eb2be38be1a8a346da604efa5672b3498b148"
+      },
+      {
+        "bytes": 34288,
+        "path": "generated/prefix6_1855/pf1855_footprint",
+        "sha256": "5ad1443d3cbf6e9a90813a376194bddf94970dbee2579f8680e1093bdada84f6"
+      },
+      {
+        "bytes": 33480,
+        "path": "generated/prefix6_1855/pf1855_footprint.dylib",
+        "sha256": "e4c4653a45382e055d9ebe90f99a583128d0093556e24fa5242a75bc362f3c51"
+      }
+    ],
+    "limit_bytes": 5368709120
+  },
+  "lazy": "Once a prefix family is selected, reject shared-history collisions and contradicted routes. Also check whether a selected arc subgroup contradicts the 1851 necessary whole-message paths. Record exact assumptions for each UNSAT and recheck against a separate reconstruction. Speculative answers can expose longer false glyph routes, which add exact clauses. Neither a satisfiable nor an unanswered query supplies moves or eliminates choices. Replay any full key.",
+  "max_footprint_bytes": 5368709120,
+  "max_workers": 2,
+  "row_order": "First observable update, ties by message order, as in step 1851.",
+  "scope": "Opened synthetic W6, 83 cards, 1,027 letters, reset and readers supplied.",
+  "shuffle_proofs": {
+    "bytes": 1209,
+    "path": "results/prefix6_1855_20261126/pf1855_shuffle_proofs.json",
+    "sha256": "220881ce008ff9d26ab83956a9d28d92d019c3fc6f3a60bc0e528103fe1e2482"
+  },
+  "stage0": {
+    "bytes": 8911,
+    "path": "results/prefix6_1855_20261126/pf1855_stage0.json",
+    "sha256": "6573d97b9d8e2ff589ee2b252236433866999a175ca4092420911f9950925920"
+  },
+  "stage1": {
+    "bytes": 356923,
+    "path": "results/prefix6_1855_20261126/pf1855_stage1.json",
+    "sha256": "e2ff2f9c445125b54c8d6d5df0aecb1e5568b7a8dc0b4892d30306158726d110"
+  },
+  "start": {
+    "bytes": 203,
+    "path": "results/prefix6_1855_20261126/pf1855_start.json",
+    "sha256": "856c623f861db1434f2a1c3a50e724362ea9bd7c3055a9e1e254b81f1108ba80"
+  },
+  "step": 1855
+}
