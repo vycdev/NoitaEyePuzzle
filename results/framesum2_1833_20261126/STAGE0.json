@@ -1,0 +1,237 @@
+{
+  "utc": "2026-11-26T11:26:28.115+00:00",
+  "awake_seconds": 92.115,
+  "cpu_seconds": 3.512,
+  "status": "PASS",
+  "prior_stop": {
+    "path": "results/framesum_1831_20261126/STAGE2.json",
+    "bytes": 984,
+    "sha256": "be0ed76f2c55934c884e2c13a63739a96021f3cb68c383be633d9ab1e3ca26b2"
+  },
+  "prior_eye_scores": 0,
+  "prior_eye_maxima": 0,
+  "prior_permutation_ranks": 0,
+  "source": {
+    "path": "data/derived/trigrams.csv",
+    "bytes": 22756,
+    "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+  },
+  "first": [
+    50,
+    80,
+    36,
+    76,
+    63,
+    34,
+    27,
+    77,
+    33
+  ],
+  "last": [
+    48,
+    18,
+    34,
+    16,
+    24,
+    70,
+    19,
+    30,
+    41
+  ],
+  "rows": 1036,
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "body_sha256": [
+    "8a9b56b7d948cf3680f722ff513a105ba2c8664fe3a187b9a53a8b01c8c4b3a8",
+    "261a4dff86cba1e78e826aa02f4b6dd41e728ed4119afa48f507cad5f9d101b3",
+    "985f2d454988d45447040255fa24bb00b59c18302e86bdcd06df4e555fd23668",
+    "300b8baba8bf8f697d5bf1957ec315d8f7524a53fe342e011fd9812a9f56db68",
+    "3e21ef04ad48123deb993d401cb012699a258c2bbef3609098e0ae8474d137f7",
+    "0d221ec10701e4f5159b87ed1dde31c17d971de2ee0ae898556f4b85a6fb9432",
+    "53bd8f6809dbb537cab94d0506ff548040c4a6e017c7fdb46fecc8448be49cf5",
+    "65b6374daa1ec234c13c3d5dd2912f1b67297101fb70698016865a1f6ab77810",
+    "1407857ffd89c34af46908a847c55b010258c822ed972f66b561795a7d8abb02"
+  ],
+  "source_discrepancy": "E2 last glyph is 34 by CSV and the 1831 framing receipt; 45 in the narrative is a typo.",
+  "old_false_hits": [
+    {
+      "case": 153,
+      "law": "L1249",
+      "book": 79898,
+      "hits": {
+        "plain": [
+          "F70972"
+        ],
+        "shared": []
+      },
+      "rows": [
+        {
+          "id": "F70972",
+          "definition": {
+            "target": "last",
+            "trim": 1,
+            "op": "sum",
+            "input": "packed",
+            "map": "40132",
+            "order": "201",
+            "modulus": 83,
+            "output": "raw",
+            "arg": 0
+          },
+          "tier": "plain",
+          "score": 5,
+          "predictions": [
+            35,
+            20,
+            50,
+            61,
+            61,
+            17,
+            21,
+            26,
+            20
+          ],
+          "targets": [
+            31,
+            6,
+            50,
+            52,
+            61,
+            17,
+            13,
+            26,
+            20
+          ],
+          "matches": {
+            "None": [
+              "E2",
+              "E3",
+              "W3",
+              "W4",
+              "E5"
+            ]
+          }
+        }
+      ],
+      "packet_sha256": "9a2ff8a0cec69bb1a0cf7af17cfa2f3c41495189f380d7e45b9db0827b5d8819"
+    },
+    {
+      "case": 173,
+      "law": "L1249",
+      "book": 79956,
+      "hits": {
+        "plain": [
+          "F19503",
+          "F19523"
+        ],
+        "shared": []
+      },
+      "rows": [
+        {
+          "id": "F19503",
+          "definition": {
+            "target": "first",
+            "trim": 0,
+            "op": "luhn5",
+            "input": "packed",
+            "map": "23140",
+            "order": "012",
+            "modulus": 125,
+            "output": "raw",
+            "arg": 0
+          },
+          "tier": "plain",
+          "score": 5,
+          "predictions": [
+            38,
+            90,
+            64,
+            65,
+            69,
+            3,
+            63,
+            67,
+            20
+          ],
+          "targets": [
+            38,
+            53,
+            64,
+            65,
+            69,
+            1,
+            7,
+            23,
+            20
+          ],
+          "matches": {
+            "None": [
+              "E1",
+              "E2",
+              "W2",
+              "E3",
+              "E5"
+            ]
+          }
+        },
+        {
+          "id": "F19523",
+          "definition": {
+            "target": "first",
+            "trim": 0,
+            "op": "luhn5",
+            "input": "packed",
+            "map": "23140",
+            "order": "210",
+            "modulus": 125,
+            "output": "raw",
+            "arg": 0
+          },
+          "tier": "plain",
+          "score": 5,
+          "predictions": [
+            38,
+            90,
+            64,
+            65,
+            69,
+            3,
+            63,
+            67,
+            20
+          ],
+          "targets": [
+            38,
+            53,
+            64,
+            65,
+            69,
+            1,
+            7,
+            23,
+            20
+          ],
+          "matches": {
+            "None": [
+              "E1",
+              "E2",
+              "W2",
+              "E3",
+              "E5"
+            ]
+          }
+        }
+      ],
+      "packet_sha256": "044a9449ab7579fd653930741bb1963549f3f71d1d91ae49860a9aa6c42c5693"
+    }
+  ]
+}
