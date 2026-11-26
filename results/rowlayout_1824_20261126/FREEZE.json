@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "results/coreskel3_1225_20261109/SKELETON1225.json": "e288a8249e747d79cc1ca291663be4c965117d5ea693654309ba3ea750cc870b",
+    "results/extraties_1246_20261110/OVERLAP_REPLAY1246.json": "3a5b0747b2fd26a835c80cb2c11777a91d23fc689f63d4c265a5ad06ba328fdd",
+    "results/editcells_1267_20261110/REPAIRED_CONTRACT.json": "40637857e0ba0f0c993775e1c2281f36d467213c249d463c885368b3bb12ea79",
+    "results/postdiv_1272_20261110/EYE.json": "3f639a120e2c1d8c124cba22602303ca23078843ef81efad614dee687633b26a",
+    "scripts/m61_core751.cpp": "68a15a941a77df7c17a3e6cd78695c2c08e6267c18e325324312539b684c70b1",
+    "results/rowlayout_1824_20261126/LAYOUT.json": "541d4f9889ba94c9e85f0808af5b69f8040e8e4edd555794dff35e56146bf283",
+    "scripts/rl1824_boundaries.py": "247f3731f007e8c777467988e43b347dea78149cd7559ce0aa12b188587744bb",
+    "scripts/rl1824_layout.py": "4c2c8e6d4fd0e8bffd78171d37ad02a61f19e1a780bb52acb17d94e84c6309e4"
+  },
+  "geometry": "Internal row-pair seams only. A within-pair row edge intersects every glyph formed by that pair. Neither message end is a seam.",
+  "trim": "Zero. Use the original 18 S3 windows; exclude repaired fragments and additional U windows. Count all four half-open boundaries per window.",
+  "statistics": "Count hits with nearest seam distance <=0 and <=1, separately for copy sides (with multiplicity) and distinct opening tree nodes.",
+  "opening_forks": "A node is a shared literal prefix that splits on the next glyph. Count it once when all participant messages are within the radius. They share the regular first two pair seams here.",
+  "copy_null": "Independently place each side uniformly over all legal starts in its message, same length. Retain each message's opening tree at its original positions and the historical detector's start cutoff (longest opening with any earlier-indexed message, zero for E1). Windows may touch a cutoff or message end, as in the detector.",
+  "overlap_sensitivity": "Within each message, rigidly shift each component of overlapping or touching sides. Each component has uniform legal positions under the same cutoff and body length.",
+  "fork_null": "Translate the whole opening tree by one common uniform phase from 0 to 25 glyphs. Keeps all group memberships, branch lengths and simultaneous forks, and varies only its phase against the 26-glyph regular row pairs. In the copy null the forks are held fixed.",
+  "inference": "10,000 independently drawn placements per null. Central 95% equal-tail discrete null intervals. Upper tail includes ties. Report exact placement p by convolution or phase enumeration, and the finite simulation tail with a plus-one correction.",
+  "threshold": "Raw exact p <= 0.01 marks a candidate; report the four-primary Bonferroni adjustment too. Open Stage 2 if any of those four raw p values is <= 0.05, or Stage 0 records a geometry oddity.",
+  "practice": "Two fixed-seed nine-body synthetic fixtures, two planted windows each. The unchanged Core751 detector must extract exactly the known windows. Check start/end glyph cuts against constants.",
+  "draws": 10000,
+  "seeds": {
+    "copy": 182401,
+    "overlap": 182402,
+    "fork": 182403
+  },
+  "fork_phases": 26,
+  "radii": [
+    0,
+    1
+  ]
+}

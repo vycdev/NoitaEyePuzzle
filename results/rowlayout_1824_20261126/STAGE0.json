@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "data/raw/ngraham_eyes.json": "dab680e5482d233322b746b80bca12ff1983c1f976be1536254a25f8ecc9f9ec",
+    "data/derived/messages.json": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "data/derived/trigrams.csv": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+    "data/derived/ninji_render_function.c": "b305c69a527f68f353c7eb06424a20a430c5c17aaa6de5371a2a339bba589d40"
+  },
+  "ledger": {
+    "paths": [
+      "notes/IDEAS.md",
+      "data/research-map.json",
+      "notes/EYE_FACTS.md"
+    ],
+    "queries": "row seam, row boundary, row pair, physical rows, reading order, alternate scans, space-filling, A27/A70 and proximity to copy, opening, fork, isomorph",
+    "nearest": [
+      "A27 Hilbert/Morton score",
+      "A70 alternating-row readability",
+      "1228 ROW_SEAM/ROW_BRAID source-encoder admissions",
+      "A84 row checksums"
+    ],
+    "exact_repeat": false,
+    "fallback_triggered": false
+  },
+  "full_glyphs": 1036,
+  "body_glyphs": 1027,
+  "eye_cells": 3108,
+  "physical_rows": 86,
+  "pair_seams": 34,
+  "geometry_oddity_for_stage2": false,
+  "geometry_decision": "Complete disjoint triangles reproduce both canonical inputs. Only inter-pair row edges cut the glyph stream.",
+  "passed": true,
+  "cpu_seconds": 0.03035800000000001
+}
