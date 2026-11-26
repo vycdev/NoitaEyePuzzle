@@ -1,0 +1,692 @@
+{
+  "awake_seconds": 14110.35,
+  "cases": {
+    "open-en0": {
+      "coverage": {
+        "covered": true,
+        "menu_sizes": [
+          24,
+          24,
+          24,
+          83,
+          24,
+          24,
+          83,
+          24,
+          38,
+          83,
+          83
+        ],
+        "no_emissions": [
+          9,
+          16,
+          23,
+          25
+        ],
+        "r_letters": [
+          1,
+          2,
+          6,
+          9,
+          10,
+          15,
+          16,
+          17,
+          21,
+          23,
+          25
+        ],
+        "r_size": 11,
+        "returned_banks": 12960,
+        "short_menus": [],
+        "true_bank_full_rank": null,
+        "true_bank_prefix_rank": 1,
+        "wrong_consensus": []
+      },
+      "fit": {
+        "output": {
+          "bytes": 4875520,
+          "path": "generated/freesite_1795/workers/open-en0.banks.json",
+          "sha256": "0647cd0551a7db73a37428164a34833923eb584f47753d188f22bebe64253d33"
+        },
+        "timing": {
+          "awake_seconds": 151.588108,
+          "cap_cpu_seconds": 220,
+          "cpu_seconds": 149.490022,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 248,
+          "free_bytes_before": 132300800000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=220.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/freesite_1795/workers/open-en0-fit.1795653807245872000.log",
+            "sha256": "c17aa1289f1b055643678aef8b1ec1930560a5b458724f684a8b0e3a3cfb230e"
+          },
+          "peak_rss_bytes": 136790016,
+          "peak_sampled_lifetime_footprint_bytes": 114262544,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "grade": {
+        "correct": null,
+        "exact": false,
+        "replays": 0,
+        "total": 1027
+      },
+      "miss": "search cap",
+      "output": {
+        "bytes": 504,
+        "path": "generated/freesite_1795/workers/open-en0.reader-output.json",
+        "sha256": "8798da548e6a15023b39d892b43d37e9079aca0aa7aae5f79b4538372aa0687a"
+      },
+      "prefix_hits": 840,
+      "probe": {
+        "output": {
+          "bytes": 504,
+          "path": "generated/freesite_1795/workers/open-en0-probe.reader-output.json",
+          "sha256": "15038bfe42cd27b2112a10cc3ddd2964cce5271d8c81656f594a39de57a51aa1"
+        },
+        "reader_cpu_seconds": 125.619042,
+        "reader_timing": {
+          "awake_seconds": 127.020003,
+          "cap_cpu_seconds": 125,
+          "cpu_seconds": 125.619042,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 206,
+          "free_bytes_before": 132300800000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=125.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/freesite_1795/workers/fs1795-open-en0-probe-reader.1795654082530800000.log",
+            "sha256": "ba17742d138e1c9e90576467e3ac377b3688997d60cfda8b4a5ca52fcb44db2a"
+          },
+          "peak_rss_bytes": 6346555392,
+          "peak_sampled_lifetime_footprint_bytes": 4135146584,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": -27,
+          "status": "CPU_CAP"
+        },
+        "source": {
+          "bytes": 3963264,
+          "path": "generated/freesite_1795/inputs/open-en0-probe.reader-input.json",
+          "sha256": "bde915164747402ba1418cb0b8af62900ebe3fad7e9aef5b339a8095a3b0a698"
+        },
+        "statistics": {
+          "cpu_seconds": 75.023106,
+          "formula": {
+            "clauses": 11733136,
+            "literals": 36756630,
+            "variables": 1224930
+          },
+          "stats": {
+            "conflicts": 3592,
+            "decisions": 57321,
+            "propagations": 64626807,
+            "restarts": 180
+          },
+          "status": "UNRESTRICTED",
+          "topology": {
+            "constant_transports": 51,
+            "emissions": 918,
+            "one_move_links": 4100,
+            "symbolic_transports": 858
+          },
+          "trials": {
+            "None": 3,
+            "True": 1,
+            "prefix_sat_suffix_fail": 1,
+            "sat_calls": 4
+          }
+        },
+        "status": "CPU_CAP",
+        "witness": null
+      },
+      "proposal_awake_seconds": 1199.603429,
+      "proposal_bank_rank": 1,
+      "proposal_cpu_seconds": 1183.0325,
+      "r_size": 11,
+      "reader_cpu_seconds": 901.4783520000001,
+      "reader_timing": {
+        "awake_seconds": 781.519678,
+        "cap_cpu_seconds": 774.380958,
+        "cpu_seconds": 775.85931,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 1254,
+        "free_bytes_before": 132300800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=774.380958",
+        "log": {
+          "bytes": 101,
+          "path": "generated/freesite_1795/workers/fs1795-open-en0-reader.1795655301392593000.log",
+          "sha256": "27bd8de5ec7b53d160a78726d5feae35099bad6f312079fedee2c467617b2c1d"
+        },
+        "peak_rss_bytes": 7023820800,
+        "peak_sampled_lifetime_footprint_bytes": 3225276280,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      },
+      "root_cpu_seconds": 8.328678,
+      "root_trials": [
+        {
+          "bank_rank": 1,
+          "timing": {
+            "awake_seconds": 8.567138,
+            "cap_cpu_seconds": 60,
+            "cpu_seconds": 8.328678,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 15,
+            "free_bytes_before": 132300800000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/freesite_1795/workers/fs1795-open-en0-r01-root.1795653962651732000.log",
+              "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+            },
+            "peak_rss_bytes": 178421760,
+            "peak_sampled_lifetime_footprint_bytes": 137790064,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      ],
+      "selected_start": 18,
+      "source": {
+        "bytes": 3963264,
+        "path": "generated/freesite_1795/inputs/open-en0.reader-input.json",
+        "sha256": "bde915164747402ba1418cb0b8af62900ebe3fad7e9aef5b339a8095a3b0a698"
+      },
+      "start_audit": {
+        "bytes": 26099,
+        "path": "generated/freesite_1795/workers/fs1795-open-en0-r01.starts.json",
+        "sha256": "1312ee6c760d0b27ec7439858d79f2c4880df02a9cdcbb7019bf7204e77fb17a"
+      },
+      "starts": 19,
+      "statistics": {
+        "cpu_seconds": 87.333316,
+        "formula": {
+          "clauses": 11733136,
+          "literals": 36756630,
+          "variables": 1224930
+        },
+        "stats": {
+          "conflicts": 4792,
+          "decisions": 61146,
+          "propagations": 83283895,
+          "restarts": 196
+        },
+        "status": "UNRESTRICTED",
+        "topology": {
+          "constant_transports": 51,
+          "emissions": 918,
+          "one_move_links": 4100,
+          "symbolic_transports": 858
+        },
+        "trials": {
+          "None": 2,
+          "True": 1,
+          "prefix_sat_suffix_fail": 1,
+          "sat_calls": 3
+        }
+      },
+      "status": "CPU_CAP",
+      "witness": null
+    },
+    "open-en0-shuffle": {
+      "fit": {
+        "output": {
+          "bytes": 4875520,
+          "path": "generated/freesite_1795/workers/open-en0.banks.json",
+          "sha256": "0647cd0551a7db73a37428164a34833923eb584f47753d188f22bebe64253d33"
+        },
+        "timing": {
+          "awake_seconds": 151.588108,
+          "cap_cpu_seconds": 220,
+          "cpu_seconds": 149.490022,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 248,
+          "free_bytes_before": 132300800000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=220.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/freesite_1795/workers/open-en0-fit.1795653807245872000.log",
+            "sha256": "c17aa1289f1b055643678aef8b1ec1930560a5b458724f684a8b0e3a3cfb230e"
+          },
+          "peak_rss_bytes": 136790016,
+          "peak_sampled_lifetime_footprint_bytes": 114262544,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "output": {
+        "bytes": 507,
+        "path": "generated/freesite_1795/workers/open-en0-shuffle.reader-output.json",
+        "sha256": "6dd3e3f25c97a2bbe349f7f4b5970645c78a0c9cbd6c152c08e1eb1ca5d8656e"
+      },
+      "probe": null,
+      "proposal_awake_seconds": 0.0,
+      "proposal_cpu_seconds": 0.0,
+      "r_size": 11,
+      "reader_cpu_seconds": 901.488346,
+      "reader_timing": {
+        "awake_seconds": 910.925707,
+        "cap_cpu_seconds": 900.0,
+        "cpu_seconds": 901.488346,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 1474,
+        "free_bytes_before": 132300800000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=900.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/freesite_1795/workers/fs1795-open-en0-shuffle-reader.1795656083272348000.log",
+          "sha256": "4d9a17aaeacb66a0f35c4089692d7cb2ef24db23ee013f87762d90218b1bc5dd"
+        },
+        "peak_rss_bytes": 6765035520,
+        "peak_sampled_lifetime_footprint_bytes": 3339833568,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": -27,
+        "status": "CPU_CAP"
+      },
+      "reused_proposal": {
+        "bytes": 3963264,
+        "path": "generated/freesite_1795/inputs/open-en0.reader-input.json",
+        "sha256": "bde915164747402ba1418cb0b8af62900ebe3fad7e9aef5b339a8095a3b0a698"
+      },
+      "reused_starts": 19,
+      "root_cpu_seconds": 0,
+      "root_trials": [],
+      "source": {
+        "bytes": 3963264,
+        "path": "generated/freesite_1795/inputs/open-en0-shuffle.reader-input.json",
+        "sha256": "4343eb97f5f2044481b15d5ecb6e6080b0bfd7333664c23400c0bc621813121c"
+      },
+      "starts": 0,
+      "statistics": {
+        "cpu_seconds": 90.896626,
+        "formula": {
+          "clauses": 11733136,
+          "literals": 36756630,
+          "variables": 1224930
+        },
+        "stats": {
+          "conflicts": 2201,
+          "decisions": 40783,
+          "propagations": 85079226,
+          "restarts": 270
+        },
+        "status": "UNRESTRICTED",
+        "topology": {
+          "constant_transports": 51,
+          "emissions": 918,
+          "one_move_links": 4100,
+          "symbolic_transports": 858
+        },
+        "trials": {
+          "False": 31,
+          "True": 1,
+          "prefix_sat_suffix_fail": 1,
+          "sat_calls": 32
+        }
+      },
+      "status": "CPU_CAP",
+      "witness": null
+    },
+    "open-en1": {
+      "coverage": {
+        "covered": false,
+        "menu_sizes": [
+          24,
+          24,
+          24,
+          83,
+          24,
+          24,
+          24,
+          24,
+          24,
+          32,
+          83
+        ],
+        "no_emissions": [
+          9,
+          25
+        ],
+        "r_letters": [
+          2,
+          5,
+          6,
+          9,
+          10,
+          15,
+          16,
+          21,
+          22,
+          23,
+          25
+        ],
+        "r_size": 11,
+        "returned_banks": 12960,
+        "short_menus": [],
+        "true_bank_full_rank": null,
+        "true_bank_prefix_rank": null,
+        "wrong_consensus": [
+          1
+        ]
+      },
+      "grade": {
+        "correct": null,
+        "exact": false,
+        "replays": 0,
+        "total": 1027
+      },
+      "miss": "awake limit",
+      "status": "AWAKE_LIMIT"
+    },
+    "open-fi0": {
+      "coverage": {
+        "covered": true,
+        "menu_sizes": [
+          83,
+          83,
+          24,
+          39,
+          83,
+          83,
+          24,
+          83,
+          83,
+          24,
+          24
+        ],
+        "no_emissions": [
+          1,
+          2,
+          6,
+          16,
+          22,
+          23
+        ],
+        "r_letters": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          16,
+          17,
+          22,
+          23,
+          24,
+          25
+        ],
+        "r_size": 11,
+        "returned_banks": 12960,
+        "short_menus": [],
+        "true_bank_full_rank": 138,
+        "true_bank_prefix_rank": 138,
+        "wrong_consensus": []
+      },
+      "fit": {
+        "output": {
+          "bytes": 4576428,
+          "path": "generated/freesite_1795/workers/open-fi0.banks.json",
+          "sha256": "6b15f52d9cc420933a355e87d1f0bb1019aca3d736e23c9f61a4847e7d549f86"
+        },
+        "timing": {
+          "awake_seconds": 121.687962,
+          "cap_cpu_seconds": 220,
+          "cpu_seconds": 120.852269,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 201,
+          "free_bytes_before": 131891200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=220.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/freesite_1795/workers/open-fi0-fit.1795656994224329000.log",
+            "sha256": "c17aa1289f1b055643678aef8b1ec1930560a5b458724f684a8b0e3a3cfb230e"
+          },
+          "peak_rss_bytes": 125190144,
+          "peak_sampled_lifetime_footprint_bytes": 111034896,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        }
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1025,
+        "differences": 2,
+        "exact": false,
+        "replays": 9,
+        "residual_positions": [
+          [
+            3,
+            96
+          ],
+          [
+            3,
+            100
+          ]
+        ],
+        "total": 1027
+      },
+      "miss": "wrong key found",
+      "output": {
+        "bytes": 40899,
+        "path": "generated/freesite_1795/workers/open-fi0-probe.reader-output.json",
+        "sha256": "02bba853267ebe2b741d901132b73990b9fa18a2c03d5a64daf11d538506a03b"
+      },
+      "prefix_hits": 834,
+      "probe": {
+        "output": {
+          "bytes": 40899,
+          "path": "generated/freesite_1795/workers/open-fi0-probe.reader-output.json",
+          "sha256": "02bba853267ebe2b741d901132b73990b9fa18a2c03d5a64daf11d538506a03b"
+        },
+        "reader_cpu_seconds": 55.723289,
+        "reader_timing": {
+          "awake_seconds": 56.8283,
+          "cap_cpu_seconds": 125,
+          "cpu_seconds": 55.723289,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 93,
+          "free_bytes_before": 131891200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=125.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/freesite_1795/workers/fs1795-open-fi0-probe-reader.1795657235153509000.log",
+            "sha256": "ba17742d138e1c9e90576467e3ac377b3688997d60cfda8b4a5ca52fcb44db2a"
+          },
+          "peak_rss_bytes": 2586411008,
+          "peak_sampled_lifetime_footprint_bytes": 1827751784,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "source": {
+          "bytes": 3964500,
+          "path": "generated/freesite_1795/inputs/open-fi0-probe.reader-input.json",
+          "sha256": "048155c8b01f56eec87ee4d302c3ec2072f1238ea166eb38c8d0a2365cc75b24"
+        },
+        "statistics": {
+          "cpu_seconds": 46.484798,
+          "formula": {
+            "clauses": 7563249,
+            "literals": 23949212,
+            "variables": 803617
+          },
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "stats": {
+            "conflicts": 328,
+            "decisions": 63026,
+            "propagations": 12072151,
+            "restarts": 30
+          },
+          "status": "LEGAL_KEY",
+          "topology": {
+            "constant_transports": 116,
+            "emissions": 731,
+            "one_move_links": 2978,
+            "symbolic_transports": 615
+          },
+          "trials": {
+            "False": 13,
+            "True": 1,
+            "sat_calls": 14
+          }
+        },
+        "status": "LEGAL_KEY",
+        "witness": {
+          "bytes": 33403,
+          "path": "generated/freesite_1795/workers/open-fi0-probe.witness.json",
+          "sha256": "83fb8dff3710a6519edb9de6ba9f15a2a7276b4969fb03a9a3a38c747ab59d69"
+        }
+      },
+      "proposal_awake_seconds": 107.026783,
+      "proposal_bank_rank": 1,
+      "proposal_cpu_seconds": 103.973984,
+      "r_size": 11,
+      "reader_cpu_seconds": 55.723289,
+      "reader_timing": {
+        "awake_seconds": 56.8283,
+        "cap_cpu_seconds": 125,
+        "cpu_seconds": 55.723289,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 93,
+        "free_bytes_before": 131891200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=125.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/freesite_1795/workers/fs1795-open-fi0-probe-reader.1795657235153509000.log",
+          "sha256": "ba17742d138e1c9e90576467e3ac377b3688997d60cfda8b4a5ca52fcb44db2a"
+        },
+        "peak_rss_bytes": 2586411008,
+        "peak_sampled_lifetime_footprint_bytes": 1827751784,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "root_cpu_seconds": 8.047356,
+      "root_trials": [
+        {
+          "bank_rank": 1,
+          "timing": {
+            "awake_seconds": 8.565124,
+            "cap_cpu_seconds": 60,
+            "cpu_seconds": 8.047356,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 15,
+            "free_bytes_before": 131891200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=60.000000",
+            "log": {
+              "bytes": 100,
+              "path": "generated/freesite_1795/workers/fs1795-open-fi0-r01-root.1795657118730937000.log",
+              "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+            },
+            "peak_rss_bytes": 180600832,
+            "peak_sampled_lifetime_footprint_bytes": 139477616,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      ],
+      "selected_start": 18,
+      "source": {
+        "bytes": 3964500,
+        "path": "generated/freesite_1795/inputs/open-fi0-probe.reader-input.json",
+        "sha256": "048155c8b01f56eec87ee4d302c3ec2072f1238ea166eb38c8d0a2365cc75b24"
+      },
+      "start_audit": {
+        "bytes": 4704,
+        "path": "generated/freesite_1795/workers/fs1795-open-fi0-r01.starts.json",
+        "sha256": "ef770045ddac84b15e9653014d9e417a002b7eb79ab89ad7731bee31c9b69f8e"
+      },
+      "starts": 3,
+      "statistics": {
+        "cpu_seconds": 46.484798,
+        "formula": {
+          "clauses": 7563249,
+          "literals": 23949212,
+          "variables": 803617
+        },
+        "replay": {
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "stats": {
+          "conflicts": 328,
+          "decisions": 63026,
+          "propagations": 12072151,
+          "restarts": 30
+        },
+        "status": "LEGAL_KEY",
+        "topology": {
+          "constant_transports": 116,
+          "emissions": 731,
+          "one_move_links": 2978,
+          "symbolic_transports": 615
+        },
+        "trials": {
+          "False": 13,
+          "True": 1,
+          "sat_calls": 14
+        }
+      },
+      "status": "LEGAL_KEY",
+      "witness": {
+        "bytes": 33403,
+        "path": "generated/freesite_1795/workers/open-fi0-probe.witness.json",
+        "sha256": "83fb8dff3710a6519edb9de6ba9f15a2a7276b4969fb03a9a3a38c747ab59d69"
+      }
+    },
+    "open-fi1": {
+      "coverage": null,
+      "grade": {
+        "correct": null,
+        "exact": false,
+        "replays": 0,
+        "total": 1027
+      },
+      "miss": "awake limit",
+      "status": "AWAKE_LIMIT"
+    }
+  },
+  "decisions_commit": "3148e8be4e3763be223d61835b608d61866c5427",
+  "exact": 0,
+  "gate_credit": false,
+  "remaining_awake_seconds": 289.65,
+  "shuffle_keyless": true,
+  "status": "AWAKE_LIMIT",
+  "utc": "2026-11-26T01:49:20.414+00:00"
+}
