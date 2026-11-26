@@ -73,6 +73,9 @@ def search(tag, runner, runtime, inputs, proposals):
             job = runtime.worker(output.stem, "proposal", None, (prefix, root, output, index, *base))
             timing = yield job
             row = runner.proposal_row(prefix, output, index, timing)
+            trace = output.with_suffix(".trace.json")
+            if trace.exists():
+                row["trace"] = pin(trace)
             check_work(row, schedule)
             starts[index] = row
             write(WORK / "solve" / f"{tag}.proposals.json", {"signature": signature, "starts": starts})
