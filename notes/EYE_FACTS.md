@@ -442,7 +442,11 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 99. **FIRSTORDER1826 — first-appearance order does not resolve the Eye reset question.** After excluding glyphs introduced through each last shared-opening fork, the frozen whole-order pilot and its fresh first-20 variant each passed **0/4** English/Finnish L1249/W4 cells. With ten decks per arm per cell, at most **2/10** and **1/10** common resets cleared the respective cutoffs, against the required **8/10**, while **9–10/10** independent resets fell below cutoff. The Eye measurement stayed closed. [Step 1826 report](FIRSTORDER_20261126.md) · [Practice controls](../results/firstorder_1826_20261126/PILOT.json)
 
+100. **HEADERIN1827 — free moves have survival probability at most 83⁻⁸ if the first glyph is encrypted by the common-reset deck and the hidden openings match.** In 20,000 draws per language, L1249 preserved the full opening tree 34/16 times and W4 22/21 times (English/Finnish), while W6 did so 1/0 times and W8/free 0/0. The fresh English L1249 control missed its interval, leaving the sampled width comparison provisional. The inside/outside return pilot passed zero of four cells and the Eye return count stayed closed. Both supplied-key fixtures and 1,000 independent prefix replays passed. [Step 1827 report](HEADERIN_20261126.md) · [Trials and controls](../results/headerin_1827_20261126/STAGE1.json)
+
 ## Constraints for the solver lanes
+
+- **HEADERIN1827, lanes 1–2.** For an encrypted first glyph with identical hidden openings, equate the nine first moves' pull values at the sites traced back from each branch's shared reads. Use each equality within its branch. [Clause and cut fractions](../results/headerin_1827_20261126/STAGE3.json)
 
 - **FIRSTORDER1826, lanes 1–2.** Keep glyph naming free of first-appearance order constraints. The practice gate left the common-reset question open. [Report](FIRSTORDER_20261126.md)
 
