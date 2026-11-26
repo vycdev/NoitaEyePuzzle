@@ -38,7 +38,7 @@ def unpack(arcs, n):
     return group
 
 
-def finite_checks(stop):
+def finite_checks(stop, *, projected_first=False):
     rng = Random(18570001)
     results = []
     for n in range(6, 11):
@@ -61,7 +61,8 @@ def finite_checks(stop):
                 probes[row] = [row - 1, *range(start, len(texts))]
             texts.append(window + [hidden[-1]] + window[::-1])
             if case >= 4:
-                texts.extend([[rng.choice(window) for _ in range(2 * n)] for _ in range(2)])
+                routes = [[rng.choice(window) for _ in range(2 * n)] for _ in range(2)]
+                texts.extend([sorted(route) for route in routes] if projected_first else routes)
             cipher = [literal(t, reset, sites, truth) for t in texts]
             if case == 7:
                 cipher[0][0] = (cipher[0][0] + 1) % n
@@ -95,7 +96,12 @@ def finite_checks(stop):
                 literal_keys += 1
                 expected.add(table[window[0]])
             groups = []
-            state = menu(packet, reset, hidden, size, stop, groups.append, symbolic=case % 4 < 2)
+            if projected_first:
+                from pr1857_project_first import project_first
+
+                state = project_first(packet, reset, hidden, size, stop, groups.append)
+            else:
+                state = menu(packet, reset, hidden, size, stop, groups.append, symbolic=case % 4 < 2)
             assert state["status"] == "EXACT_MENU" and state["count"] == len(expected)
             assert state["cuts"] == cuts
             actual = set()

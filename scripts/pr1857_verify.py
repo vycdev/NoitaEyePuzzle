@@ -62,6 +62,14 @@ def inverse(row):
     return {src: dst for dst, src in enumerate(row)}
 
 
+def unpack(arcs, n):
+    arcs = dict(arcs)
+    moved = {site for src, dst in arcs.items() if src != dst for site in (src, dst)}
+    if len(moved) == 6:
+        arcs |= {i: i for i in range(n) if i not in moved}
+    return arcs
+
+
 def sightings(packet, reset, cuts):
     """Each seen glyph must move from its reset or last read to its next site."""
     n, sites = packet["n"], packet["sites"]
@@ -105,8 +113,8 @@ def verify_one(state):
     with (ROOT / log["path"]).open("rb") as evidence:
         for line in evidence:
             record = json.loads(line)
-            first = dict(record["arcs"])
-            later = list(map(dict, record["joint_witness"]))
+            first = unpack(record["arcs"], n)
+            later = [unpack(group, n) for group in record["joint_witness"]]
             size = independent_count(first, n)
             assert size and size == record["count"]
             assert all(independent_count(group, n) for group in later)
@@ -126,7 +134,8 @@ def verify_one(state):
 
 def main():
     begin("audit")
-    pilot = read(OUT / "pr1857_resume.json") or read(OUT / "pr1857_stage2_pilot.json")
+    pilot = (read(OUT / "pr1857_projection.json") or read(OUT / "pr1857_resume.json")
+             or read(OUT / "pr1857_stage2_pilot.json"))
     audits = {size: {tag: verify_one(pilot["trials"][size][tag]) for tag in TAGS}
               for size in ("2", "3")}
     for tag in TAGS:

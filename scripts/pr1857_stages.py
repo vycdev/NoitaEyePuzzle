@@ -21,16 +21,22 @@ def work(mode, req, stop, evidence):
 
     if mode == "toys":
         return finite_checks(stop)
+    if mode == "project_toys":
+        return finite_checks(stop, projected_first=True)
     packet, q, unknown = (req[k] for k in ("packet", "q", "unknown"))
     with evidence.open("wb") as stream:
         def log(line):
-            if stream.tell() < LOG_LIMIT:
+            if stream.tell() < (2 * LOG_LIMIT if mode == "project_first" else LOG_LIMIT):
                 stream.write(line)
 
-        if mode == "menu":
+        if mode in {"menu", "project_first"}:
             def emit(row):
                 log((json.dumps(row, separators=(",", ":"), sort_keys=True) + "\n").encode())
 
+            if mode == "project_first":
+                from pr1857_project_first import project_first
+
+                return project_first(packet, q, unknown, req["window"], stop, emit)
             return menu(packet, q, unknown, req["window"], stop, emit, upper=req.get("upper"))
         if mode == "regression":
             from pf1855_solver import search
