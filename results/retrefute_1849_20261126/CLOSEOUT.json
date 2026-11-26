@@ -1,0 +1,108 @@
+{
+  "awake_seconds": 1776.737337,
+  "caps_timing": {
+    "above_target_practice": 1,
+    "above_target_shuffle": 1
+  },
+  "completion": [
+    {
+      "bytes": 10601,
+      "path": "results/retrefute_1849_20261126/STAGE0.json",
+      "sha256": "7641063af6f75a0cdce4561e215994a3840318ad1b7ff3bc1d9426d36c3c4660"
+    },
+    {
+      "bytes": 219137,
+      "path": "results/retrefute_1849_20261126/STAGE1.json",
+      "sha256": "5d7541532394fe83872df3675db0ba3a8908893870aaa3ae152daa6b42fcd2a4"
+    },
+    {
+      "bytes": 958,
+      "path": "results/retrefute_1849_20261126/STAGE2.json",
+      "sha256": "1cb8e2fea55f114bf09faf8e1d6ea2ce0324f0de6186f98d0c28f6c85d3da90b"
+    },
+    {
+      "bytes": 661,
+      "path": "results/retrefute_1849_20261126/STAGE3.json",
+      "sha256": "fc11564827cf5b1a2736cf3648ba7d71534414fb5cbb867425828b54e3950bcc"
+    },
+    {
+      "bytes": 986,
+      "path": "results/retrefute_1849_20261126/TRACKED_ROW.json",
+      "sha256": "5b1cd4f781efb165ae36d4cbe2c7779e68aca711bdf17e948731da70dd96bcc6"
+    }
+  ],
+  "discovery_scope": "Initial filename-only enumeration included results/. Content reads used the named receipts and practice inputs.",
+  "eye_input_access": false,
+  "free_bytes_after": 123699200000,
+  "frozen_commit": "fe14d22a8e87e3f7f7e87eab917df15c92a161b4",
+  "hard_awake_seconds": 12600,
+  "independent_power_proof_replay": {
+    "command": "python -B scripts/rr1849_run.py verify",
+    "practice_refutations": 0,
+    "shuffle_refutations": 80,
+    "shuffle_rup_additions": 96375
+  },
+  "independent_pure_return_check": {
+    "label": "840-fi-opened-1817",
+    "letters": [
+      0,
+      17
+    ],
+    "rejected_faults_explained": 36,
+    "sites": [
+      74,
+      72
+    ],
+    "zero_based_clock_pairs": [
+      [
+        0,
+        13,
+        15
+      ],
+      [
+        1,
+        13,
+        15
+      ],
+      [
+        2,
+        13,
+        15
+      ]
+    ]
+  },
+  "outputs": [
+    {
+      "bytes": 4136,
+      "path": "notes/RETREFUTE_20261126.md",
+      "sha256": "55ed1cf0a0fceab19de1e07cab2c673d23ca61494945288fc5ce74850e2c4f5e"
+    },
+    {
+      "bytes": 1645,
+      "path": "notes/pending/step1849_IDEAS_ROWS.md",
+      "sha256": "15dc994fe7decd71fda62520e09d509a512ef6f8ebb21a63474c84aa4d0282ed"
+    }
+  ],
+  "proof_streams": [
+    {
+      "bytes": 25,
+      "path": "generated/retrefute_1849/control840/branches.rup.gz",
+      "sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+    },
+    {
+      "bytes": 886703,
+      "path": "generated/retrefute_1849/shuffle840/branches.rup.gz",
+      "sha256": "941ff08b3fd95a5d82e76031509ea708828b27d47731470866a495b394f4e4d7"
+    }
+  ],
+  "reader_children_launched": 0,
+  "reader_cpu_seconds": 0,
+  "recovery_gate_credit": false,
+  "remaining_awake_seconds": 10823.262663,
+  "retention_reason": "Independent baseline certificate replay for the follow-up shared-reset matching test.",
+  "shared_ledger_writes": false,
+  "start_utc": "2026-11-26T15:06:44+00:00",
+  "status": "POWER_STOP_COMPLETE",
+  "total_retained_proof_bytes": 886728,
+  "utc": "2026-11-26T15:36:20.745+00:00"
+}
