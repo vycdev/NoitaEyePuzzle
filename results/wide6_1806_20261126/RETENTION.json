@@ -1,0 +1,695 @@
+{
+  "awake_seconds": 3821.03,
+  "bytes": 103690259,
+  "commands": [
+    "python -B scripts/wd1806_data.py preflight",
+    "python -B scripts/wd1806_data.py development",
+    "python -B scripts/wd1806_data.py audit-development",
+    "python -B scripts/wd1806_run.py oracles",
+    "python -B scripts/wd1806_run.py legacy",
+    "python -B scripts/wd1806_closeout.py stage1"
+  ],
+  "dependencies": [
+    "Python 3.12",
+    "numpy",
+    "scipy",
+    "python-sat with CaDiCaL 1.9.5",
+    "clang++",
+    "1758 pre-exec and ranking assets",
+    "frozen 1705 starts"
+  ],
+  "files": [
+    {
+      "bytes": 491,
+      "path": "generated/wide6_1806/inputs/dev-en-supplied-names.json",
+      "sha256": "4c5b80582ca567c3850912d7e84320e2300a5b4ef4800d25f5520e36989e8f36"
+    },
+    {
+      "bytes": 21644,
+      "path": "generated/wide6_1806/inputs/dev-en.json",
+      "sha256": "f8c9e6e5f02f2ce0819a186ec333de05d4063a875d4f4e78d14851174e59b48d"
+    },
+    {
+      "bytes": 491,
+      "path": "generated/wide6_1806/inputs/dev-fi-supplied-names.json",
+      "sha256": "32e73a126fbc6f02678003afdb22a9c1482d82aa619a8f4f7ffb9606a8f91e12"
+    },
+    {
+      "bytes": 21581,
+      "path": "generated/wide6_1806/inputs/dev-fi.json",
+      "sha256": "eae6529b9c72e588a5971bce895e56bc44b013644ca210ab04bf9662dc69af67"
+    },
+    {
+      "bytes": 491,
+      "path": "generated/wide6_1806/inputs/w6-en-supplied-names.json",
+      "sha256": "1204fc36e85d684bb9abffc2d1b863290f2c5af1df2a77cb76b85fcb8b05b6d4"
+    },
+    {
+      "bytes": 491,
+      "path": "generated/wide6_1806/inputs/w6-fi-supplied-names.json",
+      "sha256": "9d3cc0a7a8b4cb0f75ea2c47b97da80152d9c3213aeedf7ce8c07217358ffc6e"
+    },
+    {
+      "bytes": 33173,
+      "path": "generated/wide6_1806/evaluator/dev-en.json",
+      "sha256": "3937d5a59575b569b7b2981e20b4ada02fe81339ca0109670dedf557eb83c564"
+    },
+    {
+      "bytes": 33135,
+      "path": "generated/wide6_1806/evaluator/dev-fi.json",
+      "sha256": "62c07093e289311e2f7593cfe730466a6e273f8fa7b684d22fde573f7dcf3ca0"
+    },
+    {
+      "bytes": 1257239,
+      "path": "generated/wide6_1806/sources/dev-first-rejected-provenance.json",
+      "sha256": "4e21f60291be7edb16277eecca0a9d1e22d86b00c352b771f98a43758669f7ba"
+    },
+    {
+      "bytes": 1257859,
+      "path": "generated/wide6_1806/sources/dev-provenance.json",
+      "sha256": "8132d6f0cde1d3789b04c89b334028aa03e10a56ffe5676523d3017129194b68"
+    },
+    {
+      "bytes": 1257859,
+      "path": "generated/wide6_1806/sources/dev_candidates-provenance.json",
+      "sha256": "8132d6f0cde1d3789b04c89b334028aa03e10a56ffe5676523d3017129194b68"
+    },
+    {
+      "bytes": 1260067,
+      "path": "generated/wide6_1806/sources/dev_expanded-provenance.json",
+      "sha256": "eb27c188c9ab38bcdf029d38d042a2bbe720b0e45c4d91e016189de85cc457c7"
+    },
+    {
+      "bytes": 537,
+      "path": "generated/wide6_1806/sources/pg14292.json",
+      "sha256": "5591711008fbdfe189e047f5ca3ea56d96addb1e2984c5c9ea20a41d5e95424e"
+    },
+    {
+      "bytes": 367271,
+      "path": "generated/wide6_1806/sources/pg14292.txt",
+      "sha256": "c25e4becb27dd392f0b139da1fba5ef40c5c517d9969bc0d2c06b3f9a57c73c8"
+    },
+    {
+      "bytes": 524,
+      "path": "generated/wide6_1806/sources/pg1640.json",
+      "sha256": "c691befdfed0c40dea5ac94b3e30b0501c6b7fcf4d178acaa919275481ddd825"
+    },
+    {
+      "bytes": 509280,
+      "path": "generated/wide6_1806/sources/pg1640.txt",
+      "sha256": "bc9ccd1442e23736f67054619069e3fb657f166d19b2d827315af8c467ae38c2"
+    },
+    {
+      "bytes": 533,
+      "path": "generated/wide6_1806/sources/pg52675.json",
+      "sha256": "46c19d2d0ce6695fa638410266ae4b1e1592f692ecc22dbb13845b9990860565"
+    },
+    {
+      "bytes": 145721,
+      "path": "generated/wide6_1806/sources/pg52675.txt",
+      "sha256": "2027b3e7c19a3304670fda8afdc7fea19fb2a365c0a0fc6dadefe89a152a8631"
+    },
+    {
+      "bytes": 529,
+      "path": "generated/wide6_1806/sources/pg53468.json",
+      "sha256": "a33d21631311681ba6bb18c0149f0edd1f377e67c6feb5b83acace755aaff05c"
+    },
+    {
+      "bytes": 471574,
+      "path": "generated/wide6_1806/sources/pg53468.txt",
+      "sha256": "02374c7c015f26512ed3e5c7962326b58b7af005c56dd6716ec2c24451fe559a"
+    },
+    {
+      "bytes": 537,
+      "path": "generated/wide6_1806/sources/pg79070.json",
+      "sha256": "5bbf5c083646b0ade6c0639f9b5c3b221fe9d98d4c5ece23925f9ba6c8754787"
+    },
+    {
+      "bytes": 644009,
+      "path": "generated/wide6_1806/sources/pg79070.txt",
+      "sha256": "958c034fedcc1a2388931c0bf1fc36d2b59638dd2ba4436e731d1bdf61bea1c6"
+    },
+    {
+      "bytes": 543,
+      "path": "generated/wide6_1806/sources/pg79728.json",
+      "sha256": "68ce9f1b52e403511fabfffba56d040f5d022fca56e8fdafc53a755a75a8c889"
+    },
+    {
+      "bytes": 370522,
+      "path": "generated/wide6_1806/sources/pg79728.txt",
+      "sha256": "74f55cbffa1a90d9b88f71b6389217d76533a18492d0eb5d00d2baa390ff85ec"
+    },
+    {
+      "bytes": 47308,
+      "path": "generated/wide6_1806/solve/dev-en-known-reset.json",
+      "sha256": "3c6a4cf4b7aa60b111d1b06fd46707c8e4da2cfbc2b9d40a37b4fc94669bb84e"
+    },
+    {
+      "bytes": 2395297,
+      "path": "generated/wide6_1806/solve/dev-en-old-root.json",
+      "sha256": "ed418b79f1c49b22ceaf4cd2980b123c23777fe7c2bf24eab66d9ca67d0843f3"
+    },
+    {
+      "bytes": 32105,
+      "path": "generated/wide6_1806/solve/dev-en-old-root.prefix",
+      "sha256": "133ff17ccabea30abb2d7b8640f0e052a14f84374d22447cca0d5ce0fcc32b4a"
+    },
+    {
+      "bytes": 2007038,
+      "path": "generated/wide6_1806/solve/dev-en-old-root.root.json",
+      "sha256": "fbb6d59f661a8216c5e1c8a6dcc4ca0e3b70d8ccfa1b123f42c56b1c567fa9bb"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/wide6_1806/solve/dev-en-old-root.root.json.expansions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/wide6_1806/solve/dev-en-old-root.root.json.observation.json",
+      "sha256": "fa529a4891dc71dfb8eab76f61f0386843680a3f9e12d80e60e543bd96865c0c"
+    },
+    {
+      "bytes": 894,
+      "path": "generated/wide6_1806/solve/dev-en-old-root.root.json.root.json",
+      "sha256": "6069e9769abcbda526e268a625d4c477b6ca5a29cfcd504df28d2a07243d8f9d"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/wide6_1806/solve/dev-en-old-root.root.json.texts.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3359886,
+      "path": "generated/wide6_1806/solve/dev-en-old-start00.json",
+      "sha256": "a58d4b2d916b96aeffba5b3aef5917b3af0c38f064ef314ebe7d4dde93f70206"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-en-old-start00.npz",
+      "sha256": "549e8d2a30df2bcb587391b95b807b337e3b62c09ad7d6e8ee4b988dfc3dcd7c"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-en-old-start01.npz",
+      "sha256": "13af1d61ed3fdd0b6e2dec295410102a88ea2a67a6943c11c17c0f2c1bf6fd08"
+    },
+    {
+      "bytes": 3360792,
+      "path": "generated/wide6_1806/solve/dev-en-old-start02.json",
+      "sha256": "f1ee3960ace9dbcef3a09cceabdc100de14eaa845dbb38c87bdf56b9f752516d"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-en-old-start02.npz",
+      "sha256": "afdbd73a6a827ebb6e507ab93694b4645a4bae37500397ef9d73cf9283f4165a"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-en-old-start03.npz",
+      "sha256": "2428ab6252ee7b9bdc093e550c905644f189247320bf00d9d1c53b25970a56b2"
+    },
+    {
+      "bytes": 3360791,
+      "path": "generated/wide6_1806/solve/dev-en-old-start04.json",
+      "sha256": "cb0cd6105935dbbca101dcdfa70953d7cde153b589519ce3fa296dd1583f36e0"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-en-old-start04.npz",
+      "sha256": "f0e70d62254ab375ea5effa5024788fe94c947591c3cfb526637a0302690577d"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-en-old-start05.npz",
+      "sha256": "ed559c094482205b922a315bdbf244c20d91ac53aa399142b29b3b54749cb4d4"
+    },
+    {
+      "bytes": 3360792,
+      "path": "generated/wide6_1806/solve/dev-en-old-start06.json",
+      "sha256": "8266e4637069f7aac199152010b671077fd0f58171f2fd7acecc03bfb88fcb02"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-en-old-start06.npz",
+      "sha256": "101023dd0f81be93bacd80ba7e19cc828d2b82ae83a65d8da8d5afeb07732837"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-en-old-start07.npz",
+      "sha256": "0fb390c17cced87f28131721167b7b782fc96ace69aebae074c8438ddeaa783a"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-en-old-start08.npz",
+      "sha256": "ed4f26c0b0d3f1702d848f14da9f8bf74abe265b7c27e7e8ce7476374905c024"
+    },
+    {
+      "bytes": 3360806,
+      "path": "generated/wide6_1806/solve/dev-en-old-start09.json",
+      "sha256": "de7333d4b3394ee3ce15762a649dc0df55a4fd82ae471c0e45c184a4f7db5fa3"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-en-old-start09.npz",
+      "sha256": "319efced92d6c73722535954950b9b2bf96e4ea821543c92208357f0804e6e12"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-en-old-start10.npz",
+      "sha256": "6031fb6f587d2a7231a98cd7cdf5a9630cd7ae53f80740910f2304da9094e251"
+    },
+    {
+      "bytes": 6578,
+      "path": "generated/wide6_1806/solve/dev-en-oracle-crosscheck.json",
+      "sha256": "42ba2ff3a53b1666b5a551f8a5c807507bb04c80576f202c0091c8d31f11e3e8"
+    },
+    {
+      "bytes": 4960,
+      "path": "generated/wide6_1806/solve/dev-en-oracle.json",
+      "sha256": "f10ac293566d63775fb7b6cebd9218565f4f50cb8a948965c50254cac74a6abb"
+    },
+    {
+      "bytes": 47271,
+      "path": "generated/wide6_1806/solve/dev-fi-known-reset.json",
+      "sha256": "3c37d584863f96e63735d1c3fd12add666fdbc0805c03e837070f230d1dbaae7"
+    },
+    {
+      "bytes": 2394241,
+      "path": "generated/wide6_1806/solve/dev-fi-old-root.json",
+      "sha256": "54b3307ab543f86b6d0e1b82358b5f1e56ff03056c9ce1f2741e2ef36af0ef7c"
+    },
+    {
+      "bytes": 31950,
+      "path": "generated/wide6_1806/solve/dev-fi-old-root.prefix",
+      "sha256": "80a1e7ec5cd4e719b2dca9a7f03d11782b061e12a665967a00b4b8da873f73ea"
+    },
+    {
+      "bytes": 2005983,
+      "path": "generated/wide6_1806/solve/dev-fi-old-root.root.json",
+      "sha256": "c32dd412037b8c55657d67b73b3b19b908d217d66b95daff0cede830358adb2a"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/wide6_1806/solve/dev-fi-old-root.root.json.expansions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/wide6_1806/solve/dev-fi-old-root.root.json.observation.json",
+      "sha256": "fa529a4891dc71dfb8eab76f61f0386843680a3f9e12d80e60e543bd96865c0c"
+    },
+    {
+      "bytes": 896,
+      "path": "generated/wide6_1806/solve/dev-fi-old-root.root.json.root.json",
+      "sha256": "e2c03e68796ed31344528a4965c6108faccaa4fb3a357fd6476dd61ef10c28e2"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/wide6_1806/solve/dev-fi-old-root.root.json.texts.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3359888,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start00.json",
+      "sha256": "d89186270d2c3e0a94bfd54242a0afa3ba6ed26f5ba344057c6c964d222da50d"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start00.npz",
+      "sha256": "36c3d65e34b4e6de2f77ce595910e0098bdcddf8ac11caccaf41e55824b67550"
+    },
+    {
+      "bytes": 3360792,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start01.json",
+      "sha256": "8c0aaa6b110d4507be38588f3fae12dbbb74cc6c0fa76a54610a18d65b55453d"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start01.npz",
+      "sha256": "08d207bb2febc9157bae439d5e7775f1fad6975133f805de02533c011fea25ce"
+    },
+    {
+      "bytes": 3360792,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start02.json",
+      "sha256": "d133a3a82166467e2650fc1676bc79c4e0a10b4ffebdff02679cee1fa878774f"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start02.npz",
+      "sha256": "bdb86205e9b9379e2d6e8fa372bed7038a731a61ea31256bba13bb38d44f485c"
+    },
+    {
+      "bytes": 3360791,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start03.json",
+      "sha256": "3aac6d78772444d3daaa80dc9ea013c980baef962cd1390d1f2605754604de9c"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start03.npz",
+      "sha256": "4071099222167ce9dab863b319eda3ebb9607ee45050da87a01102a8480ff787"
+    },
+    {
+      "bytes": 3360792,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start04.json",
+      "sha256": "de868a23899224ea1d7d7499994efc9ab71e5cd1dd120a682fdca7c8179c8070"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start04.npz",
+      "sha256": "5a89440ff50d689058a55648041f6c44a108f23b6ba3eda3bbc7b51f02558bf6"
+    },
+    {
+      "bytes": 3360791,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start05.json",
+      "sha256": "e8f20e52a8c9f77b7b0b74b1c19aebfc92cf0898c1549c31dacf9baa21bd6f8a"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start05.npz",
+      "sha256": "d4fa86921b9c2ee5cb1b4a2b3e26758ef6c2886dba8c37ace370f7eb95ba0b3e"
+    },
+    {
+      "bytes": 3360792,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start06.json",
+      "sha256": "ba25584131583b941678434f9fc241c3c3729a11240e798009a8e2a87b5f27a0"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start06.npz",
+      "sha256": "f234e727d4c4be0f286cbd531b5abe9fbf773c140520cc623c0741a267752ebe"
+    },
+    {
+      "bytes": 3360806,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start07.json",
+      "sha256": "0907c871f6d21b68d2d80bf879f1dd11df6586eb70731dff21e96937ec46a00b"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start07.npz",
+      "sha256": "f46d5a0ebb556cd2b589ca99b57073776aca9c2717dd6a3705d5a77829513052"
+    },
+    {
+      "bytes": 3360806,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start08.json",
+      "sha256": "d7dbe326d83414fc62ae69fc5258f15bc3d06a210df288ad9181071a117e6e84"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start08.npz",
+      "sha256": "8a32a4f7ba9a4fcf83920c08ed9afce61758902312fa6e35144b853a4ae544e9"
+    },
+    {
+      "bytes": 3360806,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start09.json",
+      "sha256": "a4a6c34450a975ed9716bcaa87e0fa774f96faa8b51d3469798e9992722b1c86"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start09.npz",
+      "sha256": "be316e0e8e77c7f0ce69a4fb84cef41d4ceecbb511d71b37ffbf4ccf764dc33d"
+    },
+    {
+      "bytes": 3360806,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start10.json",
+      "sha256": "d82dac8d248d7ce8efb4f8ef90a6b397c5de54da2de567ecabec3490d84b457e"
+    },
+    {
+      "bytes": 1489186,
+      "path": "generated/wide6_1806/solve/dev-fi-old-start10.npz",
+      "sha256": "d8d232dbfadcdc3a15ff779464dc33aae6dc3cd948eaf45360dde88e6339599c"
+    },
+    {
+      "bytes": 5686,
+      "path": "generated/wide6_1806/solve/dev-fi-oracle-crosscheck.json",
+      "sha256": "ce7d0479a30720eeac898b54b29987064be5251a40baaa504d0489a5825e10d7"
+    },
+    {
+      "bytes": 4128,
+      "path": "generated/wide6_1806/solve/dev-fi-oracle.json",
+      "sha256": "dba00edcde58a8068e4061b739da217bcae1fa4923cf8cbadca2171f5dd48548"
+    },
+    {
+      "bytes": 77,
+      "path": "generated/wide6_1806/solve/finite-extended-tiny.json",
+      "sha256": "673894ab78e6695be56f04e6dc96d3b397c136664aed998f3e669cddf0080998"
+    },
+    {
+      "bytes": 49,
+      "path": "generated/wide6_1806/solve/finite-tiny.json",
+      "sha256": "c30ec86b68a568eee49dce84330b42e25a8e5bd6d7897a51ea69afea1685e8ad"
+    },
+    {
+      "bytes": 47295,
+      "path": "generated/wide6_1806/solve/w6-en-known-reset.json",
+      "sha256": "491ca6aa4739c15791493f23a74e90113e2ecb3f2b0e8337505137192eaa644c"
+    },
+    {
+      "bytes": 6217,
+      "path": "generated/wide6_1806/solve/w6-en-oracle-crosscheck.json",
+      "sha256": "de6b0b3339b603324113b017d1475f47b978c64fd6f4f900f475e40ce0d4f4ee"
+    },
+    {
+      "bytes": 4631,
+      "path": "generated/wide6_1806/solve/w6-en-oracle.json",
+      "sha256": "00d06e404a56135cb6c3935e91c388975eb45db9183879f96319741375e1a627"
+    },
+    {
+      "bytes": 281,
+      "path": "generated/wide6_1806/solve/w6-fi-known-reset.json",
+      "sha256": "04e1c0bfc6362ba9a951519399b9f06499141d6d20640459bac580f40a244baf"
+    },
+    {
+      "bytes": 6061,
+      "path": "generated/wide6_1806/solve/w6-fi-oracle-crosscheck.json",
+      "sha256": "0bb3c60a7dd9682d45412f2c048fa0a85783b77b8b0852ef4fd163e26df7e327"
+    },
+    {
+      "bytes": 4475,
+      "path": "generated/wide6_1806/solve/w6-fi-oracle.json",
+      "sha256": "ab795d199b8d87188de81d473bf5fbbcc20fcc883944cd5f36d1f22d0017ce6d"
+    },
+    {
+      "bytes": 191,
+      "path": "generated/wide6_1806/logs/dev-en-known-reset.log",
+      "sha256": "3a5d3468b8d625642b780086ef920a13a1740708dcb89123e8895c66d3ae8962"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-root.log",
+      "sha256": "0120937903b235d0fbcd00d1d36a4daf45b92ddca777807e8a4c1c331ba236ef"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start00.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start01.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start02.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start03.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start04.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start05.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start06.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start07.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start08.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start09.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start10.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-en-old-start11.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/wide6_1806/logs/dev-en-oracle-crosscheck.log",
+      "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/wide6_1806/logs/dev-en-oracle.log",
+      "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+    },
+    {
+      "bytes": 198,
+      "path": "generated/wide6_1806/logs/dev-fi-known-reset.log",
+      "sha256": "ce7920c99861ad598916af7dd5afe46a157372480f7dcc470ec314ec6ca00a2f"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-root.log",
+      "sha256": "0120937903b235d0fbcd00d1d36a4daf45b92ddca777807e8a4c1c331ba236ef"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-start00.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-start01.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-start02.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-start03.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-start04.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-start05.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-start06.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-start07.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-start08.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-start09.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 101,
+      "path": "generated/wide6_1806/logs/dev-fi-old-start10.log",
+      "sha256": "103e096589b094a56a23d10b11a26826592a1d24ef1ed8bad00fb9f71ff4c7bd"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/wide6_1806/logs/dev-fi-oracle-crosscheck.log",
+      "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/wide6_1806/logs/dev-fi-oracle.log",
+      "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/wide6_1806/logs/finite-extended-tiny.log",
+      "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/wide6_1806/logs/finite-tiny.log",
+      "sha256": "3059009206f23d281679f9b68113b82ada2a01616436346938305cd83fb9f8a2"
+    },
+    {
+      "bytes": 181,
+      "path": "generated/wide6_1806/logs/w6-en-known-reset.log",
+      "sha256": "e2701b9afc147ad9f0f22a764bc776cbfdd546de1e15c95afa9e62e8fd42d91b"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/wide6_1806/logs/w6-en-oracle-crosscheck.log",
+      "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/wide6_1806/logs/w6-en-oracle.log",
+      "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+    },
+    {
+      "bytes": 132,
+      "path": "generated/wide6_1806/logs/w6-fi-known-reset.log",
+      "sha256": "1768495204cf1ceaff0d6cdadb21e1d0d29393f021d975d2f8bb23b8d048fe85"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/wide6_1806/logs/w6-fi-oracle-crosscheck.log",
+      "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/wide6_1806/logs/w6-fi-oracle.log",
+      "sha256": "db33f07e5641f9372a6e7ebc005367c5b723fa4039260432dbdfb2afff8fb16b"
+    },
+    {
+      "bytes": 36366,
+      "path": "generated/wide6_1806/assets/old-root-explicit.cpp",
+      "sha256": "133265b8c4427431bceb90ebb734b0cd4edf17157724f2920c325f6b7e2fabfa"
+    },
+    {
+      "bytes": 404584,
+      "path": "generated/wide6_1806/assets/old-root-explicit.dylib",
+      "sha256": "2eabbebf79095fb9fddf323a3257a048b3fe66372c3ea1c30f8ff198a6df5dad"
+    },
+    {
+      "bytes": 2259,
+      "path": "generated/wide6_1806/tmp/ideas-block.md",
+      "sha256": "b9ada37ab05ad45e5efaa026fa7b22a67e8e9da982e8a0460553bb4daddefd4a"
+    }
+  ],
+  "preserved_trees": [
+    "generated/w4repair_1784",
+    "generated/rowgen_1797",
+    "generated/rowrepair_1798",
+    "generated/sealw4na720_1801",
+    "generated/width83_1758",
+    "committed sealed packets"
+  ],
+  "remaining_awake_seconds": 8778.97,
+  "replay_inputs_command": "python -B scripts/wd1806_data.py replay-inputs",
+  "status": "KEPT",
+  "utc": "2026-11-26T03:37:02.048+00:00"
+}

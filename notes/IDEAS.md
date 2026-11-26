@@ -1,3 +1,51 @@
+<!-- WIDE6_1806 -->
+## Daily summary — November 26, 2026, step 1806
+
+We checked an older four-card practice puzzle and a new six-card practice puzzle, and both given keys reproduced all nine messages.
+The earlier reader began with dozens of cards in the wrong starting positions, and its later guesses did not correct them.
+When the other moves were given, a new checker narrowed 80 of 86 moves to a single choice and found interchangeable moves on every deck.
+With only the starting deck given, the search reached its limit on all four practice puzzles.
+That result stopped the fresh tests, and the next test will focus on identifying which cards move.
+
+## Step 1806 · WIDE6
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1806-PREFLIGHT | Verify 1758 and validate the six-card version of the non-adjacent practice generator. | PASS. 157 pin references, two nine-message replays, 10,000 legal rows and 10,000 rejected too-wide rows. [Preflight](../results/wide6_1806_20261126/STAGE0.json) |
+| 1806-W6-LISTS | Use exact paths between glyph sightings to isolate moves and infer reset names from frequent known rows. | 80/86 used rows unique with the other moves supplied. Four legal combined choices from the conditional lists. The top 16 moves forced 42, 83, 13 and 83 names. [Ladder](../results/wide6_1806_20261126/STAGE1.json) |
+| 1806-W6-RESET | Search full-width move tables with only true reset names, all text and sites supplied. | NOTHING within the pilot budget. 0/4 legal keys at 600 nominal CPU seconds per deck. [Ladder](../results/wide6_1806_20261126/STAGE1.json) |
+| 1806-W6-PROPOSAL | Split the 1758 proposal into root, reset initialization, smoothing and row-list errors. | NOTHING. The first failures appeared in the reset guesses. The best non-adjacent proposals replayed 266 and 289 of 1,027 letters and listed 0/24 and 4/19 planted rows. [Report](WIDE6_20261126.md) |
+| 1806-W6-OPEN | Try a corrected solver on fresh non-adjacent W6 decks after the supplied-reset and development gates. | GATED. Whole text (1,027), W6, non-adjacent, sites supplied, opened, planned 1,500 CPU s/deck. Zero pilot, shuffle or sealed draws. [Tracked result](../results/wide6_1806_20261126/TRACKED_ROWS.json) |
+
+<!-- END_WIDE6_1806 -->
+
+<!-- FOLDED1806 notes/pending/step1804_IDEAS_ROWS.md 02345015e303e7e842c62107be7adfd4eb752a346911378c826ea404cd88861c -->
+
+# Step 1804 · Tier 1 handoff
+
+A single exact check of the Eye messages ruled out advance-then-front and
+all twelve additional moves that passed the practice test. The result
+applies to decks with 27 non-adjacent reader sites and yielded no readable text.
+
+| Tier 1 row | Test | Outcome | Evidence |
+| --- | --- | --- | --- |
+| 1804A | Original site-anchored census and pure reference | Exact through length 10 for all seven. Zero violations on 2,800 same-rule practice decks. Front alone met bilingual power. | [Soundness](../results/forbid_1804_20261126/STAGE1.json) · [Power](../results/forbid_1804_20261126/STAGE2.json) |
+| 1804B | Every new swap and directed three-cycle on the seven-site arc | 89 distinct shapes. Exact through length 9 and zero violations on 35,600 same-rule practice decks. Twelve hit 10/10 in each language against both controls. | [Exact census](../results/forbid_1804_20261126/STAGE4_EXACT.json) · [Power](../results/forbid_1804_20261126/STAGE4_PILOT.json) |
+| 1804C | One frozen Eye read for the 13 powered rules | All excluded. Front 30/894 windows with E1 core `0120342` at 42–48. All 12 additional shapes 35/898 with W2 core `010` at 21–23. No recovery protocol triggered. | [Report](FORBID_20261126.md) · [Eye result](../results/forbid_1804_20261126/STAGE3.json) |
+
+<!-- FOLDED1806 notes/pending/step1805_IDEAS_ROWS.md ba7935df1cf423e52a253010a24efaaf07cfb1f813921d4b03128ef1e90a7bfb -->
+
+# Step 1805 · Widened reader-site menus
+
+The wider menus and rank-one search rescued two practice decks that had previously stalled, and both regression decks still read in full. Two incorrect sites survived bank consensus and both cases capped, so the fresh test stayed closed at two qualifying reads out of four.
+
+| Tier | Hypothesis | Test | Result |
+|---|---|---|---|
+| 1 | Full compatible menus for rare letters keep their true reader sites available. | Compare the original and widened menus on 19 previously graded 83-card L1249 decks at 840 supplied letters. | SIGNAL (synthetic). Coverage rose from 15/19 to 17/19, below the 18/19 target. Both original short-menu misses were restored. Two wrong settled sites remained. [Coverage](../results/freesite2_1805_20261126/COVERAGE.json) |
+| 1 | A short proposal-guided branch can rescue the earlier rank-one cap. | Supply true sites as a diagnostic, then run the staged reader with sites withheld and up to 900 reader CPU seconds per case. | SIGNAL (synthetic). Open-en0 and hold-en-3 qualified at 1,023/1,027 and 1,027/1,027 in 86.11 and 23.99 CPU seconds. Both regressions were exact and the shuffle was proved keyless. [Development](../results/freesite2_1805_20261126/STAGE1.json) |
+| 1 | The two changes can qualify three of four development decks and earn a fresh test. | Require at least 1,007 correct letters and exact legal replay, with two exact regressions and a keyless letter shuffle. | NOTHING for the threshold. 2/4 qualified. Open-en1 and open-fi1 excluded the planted sites and capped without keys. Fresh cases started 0/5. [Report](FREESITE2_20261126.md) |
+
+
 <!-- SEALW4NA720_1801 -->
 ## Daily summary — November 26, 2026, step 1801
 
