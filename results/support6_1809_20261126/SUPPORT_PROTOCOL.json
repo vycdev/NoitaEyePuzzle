@@ -1,0 +1,78 @@
+{
+  "awake_seconds": 418.523,
+  "cards": 83,
+  "code": [
+    {
+      "bytes": 5847,
+      "path": "scripts/sp1809_run.py",
+      "sha256": "f0381e681aa7f27b807238e985ccd6e49a085106243e3daf93a68c9f8a1de993"
+    },
+    {
+      "bytes": 13358,
+      "path": "scripts/sp1809_panel.py",
+      "sha256": "86db1a9958c6cb0dccda2c2347bbe7dfd235343a8d8218e84fb15a4882610350"
+    },
+    {
+      "bytes": 10260,
+      "path": "scripts/sp1809_support.py",
+      "sha256": "ae4f7c0c472ab707b40684fcdba173e51f19e871362c81b6378f47051e9e7b07"
+    },
+    {
+      "bytes": 6270,
+      "path": "scripts/sp1809_checks.py",
+      "sha256": "0d9e9c6c7da6794ab20855c8fe43022f5ef8c0e802bb781db061f5724afc75d5"
+    },
+    {
+      "bytes": 11269,
+      "path": "scripts/rp1598_clauses.py",
+      "sha256": "becb416f67fa7f163450657932321219f8958416a74dfde54afef11b76056112"
+    }
+  ],
+  "control_rule": "Clear diffusion (no unique rows and >=90% truncated) or exact contradiction",
+  "counted_letters": "Nonidentity letters applied at least once before a later observation",
+  "cpu_cap": 600,
+  "cutoff": "At least 90% of planted used supports in eight candidates on at least three decks",
+  "fixed_identity_letter": 0,
+  "inputs": {
+    "dev-en": {
+      "bytes": 20553,
+      "path": "generated/support6_1809/inputs/dev-en.json",
+      "sha256": "5254c0e812b24a9dedf719fdb41234e8997305593b52ff714c97b4d0a2710b35"
+    },
+    "dev-fi": {
+      "bytes": 20490,
+      "path": "generated/support6_1809/inputs/dev-fi.json",
+      "sha256": "2f95f24a7bef92117d9a10472f9f418efb3093a5e04c89f93ea50031479796ca"
+    },
+    "w6-en": {
+      "bytes": 20558,
+      "path": "generated/support6_1809/inputs/w6-en.json",
+      "sha256": "75edcb92d01e942e0744a53ea3205a7f48fee8b737037fc8dd1da032991157ee"
+    },
+    "w6-en-shuffle": {
+      "bytes": 20558,
+      "path": "generated/support6_1809/inputs/w6-en-shuffle.json",
+      "sha256": "d94840b6fa4beaba398faf48a6de5999e6114cee11855cb1f914c94afd63f947"
+    },
+    "w6-fi": {
+      "bytes": 20553,
+      "path": "generated/support6_1809/inputs/w6-fi.json",
+      "sha256": "7d098353a9b234e638cc11620dfbfcfd610b366cc0d792df1021761d45d2cb52"
+    }
+  },
+  "menu_cap": 8,
+  "remaining_awake_seconds": 13981.477,
+  "reset_horizon": 24,
+  "reset_withheld": true,
+  "selection": "Fewest moved positions per projected row, ties in deterministic SAT order",
+  "short_gap": 5,
+  "shuffle": {
+    "changed": 932,
+    "preserve": "All ciphertext, readers, initial supplied letter and per-message letter counts",
+    "seed": 18090003,
+    "source": "w6-en"
+  },
+  "status": "FROZEN_BEFORE_MENUS",
+  "utc": "2026-11-26T03:49:15.525+00:00",
+  "width": 6
+}

@@ -1,0 +1,40 @@
+{
+  "awake_seconds": 2459.902,
+  "corrected_source": {
+    "bytes": 8752,
+    "path": "scripts/sp1809_retry.py",
+    "sha256": "8beb432def612158430f58df6f77cf83825337f44f5c8a4448f8f5c231e32b70"
+  },
+  "correction": "Import the existing write helper. No clauses, inputs, or order changed.",
+  "failure": "The local worker omitted the write helper import; four children stopped without candidate menus.",
+  "original_source": {
+    "bytes": 8745,
+    "path": "generated/support6_1809/failed-projection/sp1809_retry-v1.py",
+    "sha256": "e1191cb3b1bebb082005b3dff2acc1dce035f6c01b85b3d7a9ec7fa3e6490eeb"
+  },
+  "preserved_original_logs": [
+    {
+      "bytes": 553,
+      "path": "generated/support6_1809/failed-projection/project-dev-en.log",
+      "sha256": "6d6b4a5e83f7e344fa2977b75182f53375fee64f647d7a6ed031e055545065c8"
+    },
+    {
+      "bytes": 553,
+      "path": "generated/support6_1809/failed-projection/project-dev-fi.log",
+      "sha256": "6d6b4a5e83f7e344fa2977b75182f53375fee64f647d7a6ed031e055545065c8"
+    },
+    {
+      "bytes": 553,
+      "path": "generated/support6_1809/failed-projection/project-w6-en.log",
+      "sha256": "6d6b4a5e83f7e344fa2977b75182f53375fee64f647d7a6ed031e055545065c8"
+    },
+    {
+      "bytes": 553,
+      "path": "generated/support6_1809/failed-projection/project-w6-fi.log",
+      "sha256": "6d6b4a5e83f7e344fa2977b75182f53375fee64f647d7a6ed031e055545065c8"
+    }
+  ],
+  "remaining_awake_seconds": 11940.098,
+  "status": "FIXED_AND_RERUN",
+  "utc": "2026-11-26T04:23:16.915+00:00"
+}

@@ -1,3 +1,23 @@
+<!-- SUPPORT6_1809 -->
+## Daily summary — November 26, 2026, step 1809
+
+Six supplied keys reproduced all nine messages in their practice puzzles.
+The rules for following a returning symbol held on thirty further practice puzzles and agreed with exhaustive small examples.
+The full searches ran out of time, and the shorter lists missed the correct set of moved cards for all eighty-six tested letters.
+The shuffled text could not reproduce the observed symbols under the return rules.
+The fresh pilot stayed closed, and the next test will require each letter to move cards to the same destinations each time it occurs.
+
+## Step 1809 · Six-card move supports
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1809-REPLAY | Check the pins and compare with the earlier support and return studies before replaying the archived and fresh keys. | PASS. 23 tracked records, 132 retained files and 157 historical pin references matched. Six nine-message replays passed. [Preflight](../results/support6_1809_20261126/STAGE0.json) |
+| 1809-SOUND | Check that the return rules preserve the planted supports and agree with exhaustive toy projections. | PASS. Zero violations on 30 W6 decks across 95,467 clauses and 782 short routes. Twelve toys agree on 2,196 assignments. [Soundness](../results/support6_1809_20261126/SOUNDNESS.json) |
+| 1809-SUPPORT | With all text and sites supplied, test whether eight choices per letter retain at least 90% of true supports on three decks. | NOTHING for the menu gate. Joint searches reached 600 and 350 CPU seconds per plant. Local lists held 0/22, 0/21, 0/24 and 0/19 true sets, with zero unique supports. The matched shuffle was impossible in 1.65 CPU seconds. [Report](SUPPORT6_20261126.md) |
+| 1809-TRACKED | Whole text (1,027), W6, sites supplied, reset withheld, opened. | GATED. Values and reset used 0 of 1,500 CPU seconds per deck. English and Finnish pilot draws and sealed commitments stayed unrun. [Tracked row](../results/support6_1809_20261126/TRACKED_ROWS.json) |
+
+<!-- END_SUPPORT6_1809 -->
+
 <!-- WIDE6_1806 -->
 ## Daily summary — November 26, 2026, step 1806
 
