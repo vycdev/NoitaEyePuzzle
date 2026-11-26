@@ -1,3 +1,23 @@
+<!-- SEALW4NA720_1801 -->
+## Daily summary — November 26, 2026, step 1801
+
+The frozen puzzle reader re-encrypted every message in both an earlier control and a fresh practice puzzle when given their keys.
+We then gave it 720 of 1,027 letters and the reading positions in each of two new practice puzzles.
+The Finnish puzzle yielded every letter, and the English reader reached its time limit.
+In the English puzzle, nine correct card moves were missing from every proposed list, and supplying the correct moves let the reader recover all the letters.
+The larger test stayed closed, and the established result for these decks remains 840 supplied letters.
+
+## Step 1801 · W4 practice on non-adjacent decks
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1801-REPLAY | Verify the frozen reader and replay the archived 840-letter decision and a fresh known-key 720-letter deck. | PASS. All 119 code pins and 18 assets matched. Both keys replayed all nine messages. [Stage 0](../results/sealw4na720_1801_20261126/STAGE0.json) |
+| 1801-NONADJ720 | Use the frozen reader on two fresh 720-letter practice decks with non-adjacent sites supplied. | Opened 1/2 with 19 starts and 2,400 reader CPU seconds per deck. Finnish recovered 1,027/1,027. English reached its cap. [Grade](../results/sealw4na720_1801_20261126/STAGE1.json) |
+| 1801-MENU | Separate English move-list omissions from selection and the reader cap. | Nine planted moves absent, two available and unselected. Supplied moves recovered 1,027/1,027 with exact replay. [Oracle split](../results/sealw4na720_1801_20261126/ORACLE_pilot-en.json) |
+| 1801-SEALED720 | Draw four fresh non-adjacent decks and two shuffles if both pilot decks qualify. | GATED. Zero sealed draws. The sealed result for the layout stays at 840 supplied letters. [Tracked result](../results/sealw4na720_1801_20261126/TRACKED_ROWS.json) |
+
+<!-- END_SEALW4NA720_1801 -->
+
 <!-- ROWREPAIR_1798 -->
 ## Daily summary — November 26, 2026, step 1798
 
@@ -36458,3 +36478,49 @@ At 840 supplied letters, 4 of 4 sealed plants qualified. The practice panel pass
 | 1724-SEALED43-840-NULL | Test one matched shuffle per language at the full frozen allocation. | EN0 capped, FI0 capped. |
 
 [Report](../SEALED43_840_20261124.md)
+
+
+## Folded lane handoff — step1795
+
+# Step 1795 · Free reader-site variables
+
+A short list of likely reader positions kept the correct layout available on thirteen of fifteen practice decks. The reader recovered two of three older decks exactly with the sites withheld, and a fresh deck returned a legal key with 1,025 of 1,027 letters correct before the opened test reached its time limit.
+
+| Tier | Hypothesis | Test | Result |
+|---|---|---|---|
+| 1 | Readers agreed on by the top joint banks can be fixed while SAT selects rare sites. | Top-64 consensus, 24 ranked replacements, and one shared L1249 row and site per letter. | UNCLEAR for the Eye puzzle. Coverage 13/15, pilot 2/3 exact with a proved keyless letter shuffle, opened 0/2 exact among completed plants, one 1,025/1,027 equivalent key, and no key from the suffix shuffle at cap. [Report](FREESITE_20261125.md) |
+
+
+## Folded lane handoff — step1800
+
+Six reader-anchored moves cleared the natural-statistics screen, with move-to-front after advance the closest to passing the fresh bilingual return-profile pilot. No move met the power gate in both languages, so the Eye comparison and recovery protocol were skipped.
+
+| Date / Tier | Hypothesis | Test and observation | Outcome |
+| --- | --- | --- | --- |
+| 2026-11-26 / Tier 1 / Step 1800 | Advance then cut to the emitted card. | The advance cancels and leaves exactly the tested rotate-to-reader update, (m=1). | Dropped as an update duplicate. The prior key scope stays fixed. [Historical test](MODULAR_SHUFFLE_EDGES.md) |
+| 2026-11-26 / Tier 1 / Step 1800 | Advance then swap the emitted card two sites forward. | All 40 non-adjacent plants had zero doubles. Fresh return hits EN/FI 6/10 and 10/10, shuffles 0/10 and 0/10. | Unpowered. [Report](SITEANCHOR_20261126.md) |
+| 2026-11-26 / Tier 1 / Step 1800 | Advance then insert the emitted card two sites forward. | All 40 non-adjacent plants had zero doubles. Hits 2/10 and 8/10, shuffles 0/10 and 0/10. | Unpowered. [Report](SITEANCHOR_20261126.md) |
+| 2026-11-26 / Tier 1 / Step 1800 | Advance then reverse a five-site arc around the reader. | All 40 non-adjacent plants had zero doubles. Hits 3/10 and 8/10, shuffles 2/10 and 0/10. | Unpowered. [Report](SITEANCHOR_20261126.md) |
+| 2026-11-26 / Tier 1 / Step 1800 | Advance then insert the emitted card three sites backward. | 5/40 non-adjacent plants had zero doubles. Hits 1/10 and 0/10, shuffles 1/10 and 0/10. | Unpowered. Flatness missed the Eyes in all eight natural zero-double draws. [Report](SITEANCHOR_20261126.md) |
+| 2026-11-26 / Tier 1 / Step 1800 | Advance then insert the emitted card at the absolute front. | 34/40 non-adjacent plants had zero doubles. Hits 9/10 and 7/10, shuffles 0/10 and 0/10. | Unpowered by one Finnish hit. [Report](SITEANCHOR_20261126.md) |
+| 2026-11-26 / Tier 1 / Step 1800 | Advance then reflect the deck around the reader. | All 40 non-adjacent plants had zero doubles. Hits 0/10 and 0/10, shuffles 0/10 and 0/10. | Unpowered. [Report](SITEANCHOR_20261126.md) |
+
+
+## Folded lane handoff — step1802
+
+The exact natural-deck test was new, and the 32-position pilot passed all four English and Finnish move-rule groups after the 16-position cutoff missed on English L1249. Both Eye scores fell within their random-naming controls, so the trial yielded no reader-site hand-off or readable text.
+
+| Date / Tier | Hypothesis | Test and observation | Outcome |
+| --- | --- | --- | --- |
+| 2026-11-26 / Tier 1 / Step 1802 F | Early glyph rank minus elapsed advance concentrates on about 27 reader sites for a naturally ordered reset. | Six digit orders by 82 steps after collapsing shared openings. At 32 positions L1249 hit 9/10 EN and 9/10 FI, W4 hit 9/10 EN and 10/10 FI, and paired random resets hit 0/40. Eye 123/179, p = 0.31477 against 10,000 relabellings. | NOTHING. [Report](NATDECK_20261126.md) |
+| 2026-11-26 / Tier 1 / Step 1802 F2 | A global permutation of the five direction labels reveals the same concentration. | 120 direction permutations by all F settings at the powered cutoff, with its own max-score null. Eye 128/179, p = 0.23908 against 10,000 relabellings. | NOTHING. [Eye comparison](../results/natdeck_1802_20261126/STAGE3.json) |
+
+
+## Folded lane handoff — step1803
+
+The first-return score missed every advance-then-front practice deck in English and Finnish, and neither control group nor the shuffled decks raised an alarm. The Eye measurement stayed closed, and no readable text appeared.
+
+| Date / Tier | Hypothesis | Test and observation | Outcome |
+| --- | --- | --- | --- |
+| 2026-11-26 / Tier 1 / Step 1803 front | Moving the emitted card to the front changes the timing of its first return. | Frozen gap 1–60 hazard. Ten matched English and ten Finnish sets, 0/10 against pure advance and 0/10 against W4 in each language. All pure, W4 and same-rule letter shuffle alarm counts were 0/10. | Power gate failed. Eye comparison and recovery protocol stayed closed. [Report](FIRSTRETURN_20261126.md) |
+| 2026-11-26 / Tier 1 / Step 1803 hop2 | Swapping the emitted card two sites forward may register on the same hazard score. | Same held-out cases, score and cutoff. Hits against pure advance and W4 and all null alarms were 0/10 in each language. | Secondary comparison only. [Pilot](../results/firstreturn_1803_20261126/STAGE2.json) |
