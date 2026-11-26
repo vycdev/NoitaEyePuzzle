@@ -1,3 +1,118 @@
+<!-- BEGIN_MENUL_1870 -->
+## Daily summary — November 26, 2026 UTC, step 1870
+
+We tested whether allowing fewer card moves would help when all 27 reading sites were given.
+With 600 supplied letters, the smaller menu made fewer wrong choices on one of three practice decks.
+Both readers spent their full allowance on the first English deck and reached the pilot deadline on the second without a key.
+The fully supplied control reproduced readable practice text, and the Finnish reads, shuffles and fresh test stayed closed.
+Twelve wrong choices still fit the supplied letters, so a next test can check whether moving the same number of clues helps tell those choices apart.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1870-CHECK / 1 | Restrict the frozen 1791 move rule, preserve the W4 replay, and admit every true move on 20 new controls. | PASS. 540/540 planted rows, 5,040 small exact checks, archived W4 replay reproduced, and 1,027/1,027 on the narrow full-supply control. [Report](MENUL_20261126.md) |
+| 1870-PILOT / 1 | At 600 letters the narrow arm should make fewer wrong choices on at least two of three decks and return two keys with a silent shuffle. | NOTHING for the row bar. Narrow 13/9/10 and W4 13/13/9 wrong rows. No keys in either English pair. The second pair hit the stage limit. Finnish and shuffle reads remained queued. [Pilot](../results/menul_1870_20261126/PILOT_600.json) |
+| 1870-DIAGNOSIS / 1 | Check if the wrong narrow rows can fit the supplied observations. | 12/32 independently fit alongside the other planted rows. All 32 were legal and 29 planted rows were missing from the retained rankings. Fresh test withheld. [Row checks](../results/menul_1870_20261126/PILOT_600_PROPOSALS.json) |
+
+| Tracked number | Lowest supplied floor | Budget |
+| --- | --- | --- |
+| 1870 · L1249 on 83 cards with 27 supplied non-adjacent sites | No pilot pass at 600/1,027. Full-supply control only passed at 1,027/1,027. | 19 starts and 1,500 reader CPU s per case, two workers, 5 GiB child cap. 10,739.38 child CPU s through the pilot. [Receipt](../results/menul_1870_20261126/TRACKED_ROW.json) |
+
+<!-- END_MENUL_1870 -->
+
+<!-- FOLDED1870 notes/pending/step1875_IDEAS_ROWS.md b273ff266c0175b5c222a1833906c297bba0d9886e9ca85f494be99b7c632ccd -->
+
+# Step 1875 pending lane 1 handoff
+
+Only Bible verses matched the exact Eye opening tree across the 16 English and Finnish editions scanned. No assignment matched all 18 repeated windows or matched even one full window with at least 12 ties, and no readable Eye text appeared.
+
+| Date / tier / idea | Expected observation and test | Result | Evidence |
+| --- | --- | --- | --- |
+| 2026-11-26 / Tier 1 / 1875 tree census | Natural whole editorial units can instantiate the 36 exact Eye pair forks. Scan each edition, segmentation and normalization independently. | UNCLEAR as a source discriminator. Four of 70 cells yield 431,824,910,256 labelled Eye assignments, all scripture. The matched alternate shape yields 308,553,576,683,616 assignments in five cells. | [Exact catalog](../results/treescan_1875_20261126/ts1875_stage3.json) · [Tree null](../results/treescan_1875_20261126/ts1875_stage2.json) |
+| 2026-11-26 / Tier 1 / 1875 literal window and soft-tie crib | A tree-exact assignment should clear the shifted full-window percentile and agree at 12 of the 15 early ties. | NOTHING for the frozen menu. Plants returned 8/8 under all three laws. Shifted full-window p99 = 0. Exhaustive sparse completion gave zero all-18 matches and zero candidates. | [Report](TREESCAN_20261126.md) · [Plants](../results/treescan_1875_20261126/ts1875_plants.json) |
+
+<!-- FOLDED1870 notes/pending/step1874_IDEAS_ROWS.md 47a3259afdc8014c3afae69bfb7f8007159fd3a3f3c44fe25bd9e50d2cf785cd -->
+
+# Step 1874 · Tier 1
+
+The original 34-position flag reproduced, but the late-agreement and width tests fell short on practice decks. Archived early matches cleared the pooled tie bar in two narrow families, yielding 15 optional Eye pairs, and no readable text appeared.
+
+| Row | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| POSTFORK1874-A | 1 | The opening-child flag persists into clocks 25–48 after removing every endpoint the early score could credit. | UNCLEAR. 196 comparisons remained. Only English W6 flagged, at 1/10, and free moves flagged 0/20 in each language. Step 1272 had already published 17/864 raw late agreements. A stayed closed. |
+| POSTFORK1874-B | 1 | The banded match profile distinguishes L1249, W4, W6, W8 and free moves. | UNCLEAR. Held-out identification was 1/20, 4/20, 4/20, 1/20 and 31/40. Only free moves cleared 40%. B stayed closed. |
+| POSTFORK1874-TIES | 1 | Early sibling glyph matches give useful same-letter hints. | EXPLORATORY. Archived clocks 1–8 pooled same-letter counts were 336/345 for L1249 and 280/293 for W4, at 17.25 and 14.65 ties/deck. Later bands fell below the bar. Fifteen Eye pairs were listed from published positions for soft-tie practice. |
+
+[Report](POSTFORK_20261126.md)
+
+<!-- FOLDED1870 notes/pending/step1873_IDEAS_ROWS.md b27b6f3886fd31a5a5757abde6cdd0b9433f809a8bf39c292fc47a6878af79e3 -->
+
+# Step 1873 · COPYTIEW4 · Tier 1
+
+The three practice decks gained 60, 68 and 47 correct letters from detected copy windows, with zero errors. The average fell short of 60, so the W4 solver and shuffle stayed closed at both planned supply levels.
+
+| Row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1873-COPY-SUPPLY | On three fresh 83-card W4 decks with floor sites supplied, copy from 600 randomly allocated prefix positions using ciphertext-only Core751 windows with the frozen 9/9 trim. Require a mean gain of 60 and zero errors. | NOTHING at the frozen supply bar. 60/68/47 added, 0/0/0 wrong, mean 58⅓. All three keys replayed nine messages both ways. |
+| 1873-W4-PAIR | Compare tied and untied 1791 proposals and read the tied arm and one matched shuffle. If the pilot passes, test 480 supplied letters on four fresh decks. | NOT ADMITTED. Zero proposal and reader CPU seconds, zero key searches, no row grading and no shuffle. |
+| 1873-TRACKED | 2026-11-26 UTC · 1791 W4 reader `5abe84da8` · floor sites supplied · 600 original and 660/668/647 effective letters. | Supply gate miss. No lower W4 rung tested. Task cap 18,000 CPU s, paired reader allowance 2,400 CPU s per case, actual search CPU s 0. |
+
+[Report](COPYTIEW4_20261126.md) · [Receipts](../results/copytiew4_1873_20261126/)
+
+<!-- FOLDED1870 notes/pending/step1872_IDEAS_ROWS.md a4ea927d160635a5393a36ef7854dcc5594139d1b1a15b734a360b3af4983127 -->
+
+# Step 1872 · Tier 1
+
+Five exploratory tests ran once on the Eye glyphs, and only the post-fork matching-position test flagged at p=.003. No readable text appeared, and the flag earns a fresh, powered confirmation on a separate set of post-fork positions.
+
+| Row | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| EXPLOREYE2-POSTFORK | 1 | Narrow moves preserve matching positions just past opening forks. Apply the shared 1848/1850 child-relabeling score. | UNCLEAR, exploratory flag, 34 positions, p=.003, fresh qualifying ratios 5–8× against free moves. |
+| EXPLOREYE2-START | 1 | A geometric start order makes early de-advanced positions collide. Apply the 1852 maximum. | NOTHING at the frozen cutoff, 75 vs 86, p=.5346. |
+| EXPLOREYE2-RESET | 1 | Near-reset narrow moves enrich equal-site residues. Apply step 1769 at window 24. | NOTHING at the frozen cutoff, 15/48, worst p=.452. |
+| EXPLOREYE2-RETURN | 1 | Advance-then-front changes the return profile. Apply the 1800 projection and archived practice references. | NOTHING at the frozen cutoff, 1.317821, four baseline tails .7562–.9950. |
+| EXPLOREYE2-COUNT | 1 | A counting field matches the pooled rule menu. Apply the 1856 maximum and both references. | NOTHING at the frozen cutoff, 24/36, p=.91762/.94191. |
+
+[Report and complete table](EXPLOREYE2_20261126.md)
+
+<!-- FOLDED1870 notes/pending/step1871_IDEAS_ROWS.md ec12cf5b709a5d5b6c7e34842c33d6db9f2b2f1465e5f4d45d6f99e2da9ab4e4 -->
+
+## Step 1871 · Exploratory Eye score ledger check
+
+The ledger already held Eye readings for the step 1844 closing score and the step 1840 loose-copy score. The duplicate-score rule stopped the run before qualification, so no new Eye readings or odds were produced.
+
+| Step | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 1871-LEDGER | 1 | Check whether the shelved practice scores have already been measured on the Eye messages before opening any input. | STOP. Step 1845 arm A reused the 1844 closing score, and step 1842 panel C reused the 1840 loose-copy score. Reviewed 8 named and 6 added candidates. [Report](EXPLOREYE_20261126.md) |
+| 1871-EYES | 1 | Read each qualifying frozen score once and report odds against its matched controls. | No scores reached formal qualification after the ledger stop. Zero Eye reads, odds rows or readable text. [Stage 0 receipt](../results/exploreye_1871_20261126/xe1871_stage0.json) |
+
+<!-- FOLDED1870 notes/pending/step1868_IDEAS_ROWS.md 8b2018052cc78169edaa36d1dea192f18e642aa1be601cb026d14d148375943f -->
+
+<!-- BEGIN_LETTEREM_1868 -->
+## Step 1868 · LETTEREM
+
+The refit increased the wrong move rows from 10, 9 and 14 to 26 on each English practice deck, and the frozen reader recovered zero keys.
+All three shuffles returned no key within budget, and the fresh panel stayed closed.
+
+| Tier / step | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 / 1868 | Glyph-compatible hidden letters add evidence for underexposed W4 move rows. | Six weighted bridge refits from the pinned 1791 proposals with true sites supplied. | NOTHING in the synthetic pilot. Wrong rows fell on 0/3 decks. 0/3 certified keys and 3/3 keyless shuffles. [Report](LETTEREM_20261126.md) |
+| 1 / 1868 control | Known-key inference and all-supplied identity. | 20% random withholding, toy checks, original bridge arithmetic and frozen rerun. | PASS. 205/205 correctly named, 0/2,520 true letters excluded, 19 unchanged full-supply proposals and one independent start reproduced. |
+| 1 / 1868 tracked | 2026-11-26 · le1868-v1.1 / wr1784@5abe84da8 · 83-card W4 with true sites. | 600 floor, 720 floor and 720 non-adjacent. | 0/3 certified keys, 2,400 reader CPU-second ceiling per case under the shared run budget. [Tracked row](../results/letterem_1868_20261126/le1868_TRACKED_ROW.json) |
+
+<!-- END_LETTEREM_1868 -->
+
+<!-- FOLDED1870 notes/pending/step1867_IDEAS_ROWS.md dc6ecaba30144bf57d9c0c04150862bb02de479712dc85c9c7e3a903e5ef0fe6 -->
+
+## Step 1867 · Clause-learning fixed-rule tracker
+
+The SAT tracker refuted two matched Finnish practice prefixes at 60 reads where depth-first tracking capped. None of the ten rules met the bilingual practice bar at any tested depth, so the tracker line closes without Eye verdicts or readable text.
+
+| Step | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 1867-CHECK | 1 | A common-reset SAT formula should track the same fixed reader-anchored moves as physical enumeration and replay. | PASS. 360 fresh exhaustive and 320 archived decisions agreed, with 96 direct native reruns. All ten supplied keys re-encrypted exactly, and true reader sites reproduced 32 archived contradiction depths. [Validation](../results/sattrack_1867_20261126/STAGE1.json) |
+| 1867-POWER | 1 | Clause learning should refute at least four of five controls in each bilingual cell while admitting true plants. | The swap refuted one matched Finnish W4 and advance pair at 60 reads where the archived tracker capped. Zero of ten rules powered at 25, 40, 60 or 100 reads. The full 240-pair panel used 7,506.32 CPU s including the probe and completion. [Pilot](../results/sattrack_1867_20261126/STAGE2.json) · [Complete counts](../results/sattrack_1867_20261126/COMPLETION.json) · [Comparison](../results/sattrack_1867_20261126/DFS_COMPARE.json) |
+| 1867-EYES | 1 | Check the Eyes once if at least two rules pass the practice gate at one depth. | UNTESTABLE. Zero Eye reads, verdicts, readable text or catalogue job. [Report](SATTRACK_20261126.md) |
+
 <!-- BEGIN_RESETFIT_1869 -->
 ## Daily summary — November 26, 2026, step 1869
 
