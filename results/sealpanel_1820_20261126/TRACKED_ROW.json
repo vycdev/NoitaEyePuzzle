@@ -1,0 +1,116 @@
+{
+  "awake_seconds": 3889.492,
+  "cards": 83,
+  "cases": {
+    "sealed-en0": {
+      "capped": false,
+      "correct_letters": null,
+      "cpu_seconds": 149.941343,
+      "release_alternatives": 0,
+      "released_units": [],
+      "status": "LEGAL_KEY",
+      "witness_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      }
+    },
+    "sealed-en1": {
+      "capped": true,
+      "correct_letters": null,
+      "cpu_seconds": 1498.723074,
+      "release_alternatives": 4,
+      "released_units": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "CPU_CAP",
+      "witness_replay": null
+    },
+    "sealed-fi0": {
+      "capped": false,
+      "correct_letters": null,
+      "cpu_seconds": 884.917157,
+      "release_alternatives": 6,
+      "released_units": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "status": "CANDIDATES_EXHAUSTED",
+      "witness_replay": null
+    },
+    "sealed-fi1": {
+      "capped": false,
+      "correct_letters": null,
+      "cpu_seconds": 51.769,
+      "release_alternatives": 0,
+      "released_units": [],
+      "status": "LEGAL_KEY",
+      "witness_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      }
+    },
+    "sealed-shuffle": {
+      "capped": false,
+      "correct_letters": null,
+      "cpu_seconds": 8.544039,
+      "proof": {
+        "positions": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "rule": "same glyph, different readers",
+        "shared_clocks": 1
+      },
+      "release_alternatives": 0,
+      "released_units": [],
+      "status": "PROVED_KEYLESS",
+      "witness_replay": null
+    }
+  },
+  "date": "2026-11-26",
+  "grader_status": "PERMISSION_BLOCKED",
+  "legal_plant_keys": 2,
+  "maximum_possible_qualified": 2,
+  "model": "L1249 Eye-like",
+  "order": [
+    "sealed-en0",
+    "sealed-fi0",
+    "sealed-en1",
+    "sealed-fi1",
+    "sealed-shuffle"
+  ],
+  "panel_seal": {
+    "bytes": 46115,
+    "path": "results/freesite7_1817_20261126/STAGE5_SEALED.json",
+    "sha256": "fa89a0fe017d923c5ccc79f1d5df542fda1be1420dc12c83bc1e2e9513637cc6"
+  },
+  "qualified": null,
+  "reader_cpu_seconds": 2593.894613,
+  "reader_cpu_seconds_per_case": 1500,
+  "recovery_gate_credit": false,
+  "shuffle_keyless": true,
+  "solver": "fs1817 letter-release reader",
+  "status": "FAIL_AT_MOST_TWO_QUALIFYING_PLANTS",
+  "step": 1820,
+  "supplied_letters": 840,
+  "utc": "2026-11-26T08:28:49.511+00:00",
+  "withheld_sites": 27,
+  "wrong_released_pin_ranks": null
+}
