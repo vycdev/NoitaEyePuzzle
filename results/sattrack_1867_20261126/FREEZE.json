@@ -1,0 +1,169 @@
+{
+  "awake_seconds": 521.4848287499044,
+  "book_order": {
+    "en": [
+      77483,
+      2358
+    ],
+    "fi": [
+      34631,
+      34241
+    ]
+  },
+  "budget_policy": "Select main caps based on probe cost only. Weight each depth by its 75th percentile charged probe cost, floored at 1, capped at 10; allocate 27 CPU seconds across four depths per packet, rounded down to tenths, for all 10 rules. No uncapped runs. No intra-depth resizing.",
+  "controls": "Use the first zero-double W4 row draw (up to 512); pure advance admits no doubles. Keep all true-rule plants, including those with doubles.",
+  "cost_probe": {
+    "caps": [
+      2,
+      3,
+      5,
+      8
+    ],
+    "one_matched_triplet_per_language": true,
+    "rule": "back3",
+    "seed_split": "probe"
+  },
+  "decision_cpu_max": 300,
+  "depth_order": "Clock-major; archived body order breaks ties; shared prefixes counted once",
+  "depths": [
+    25,
+    40,
+    60,
+    100
+  ],
+  "eye_reads": 0,
+  "historical": [
+    {
+      "bytes": 257,
+      "path": "results/sattrack_1867_20261126/START.json",
+      "sha256": "29bad2757ce3d162985ae4e239513e9dc39864388344d7dc5b5898eca13a62ce"
+    },
+    {
+      "bytes": 6911,
+      "path": "results/sattrack_1867_20261126/STAGE0.json",
+      "sha256": "08ac21b00c9ea952cd5ffcc304d0b6174bd0f2c62c8446ae19ce49013c784cf9"
+    },
+    {
+      "bytes": 22163,
+      "path": "results/sattrack_1867_20261126/STAGE1.json",
+      "sha256": "e615ec18fd7e83aa2b82f3e3b331c6071d7b05d3be603a243b6ad9e078d862b3"
+    }
+  ],
+  "matched": "The same 5 source, reset and bank draws per language feed both controls; the first 2 also feed the true rule. Controls are reused across rules.",
+  "model": "Common reset; cyclic 27-site independent set; first merged read rotated to zero",
+  "pins": [
+    {
+      "bytes": 13779,
+      "path": "scripts/st1867_sat.py",
+      "sha256": "a75416b2f4a93d34dd697e999d711ac19f0eaa1c7908ce586c0ed9f2f4a26682"
+    },
+    {
+      "bytes": 25034,
+      "path": "scripts/st1867_run.py",
+      "sha256": "fcd001b252191622075fa0f3156f4970cf23b7e083cf9792323bae7d42a9161a"
+    }
+  ],
+  "power": "At least four UNSAT out of five in each of four control cells; no true-rule plant UNSAT and at least one true-rule plant SAT across languages",
+  "pysat_version": "1.9.dev17",
+  "reach_cut_horizon": 12,
+  "reading_policy": "Capped decisions count as missing refutations. UNSAT at a shorter exact prefix implies UNSAT at all deeper prefixes on that packet, charged once. All other decisions reuse clauses in the same solver per packet.",
+  "release_eye_min_powered_rules": 2,
+  "rules": [
+    "back3",
+    "cycle_-2_-1_+0_-1_+0_-2",
+    "insert2",
+    "swap_-1_+0_+0_-1",
+    "S4-0424",
+    "S4-2396",
+    "S5-2054",
+    "S5-1366",
+    "S6-1690",
+    "S6-0202"
+  ],
+  "sample_per_language": {
+    "W4": 5,
+    "advance": 5,
+    "true": 2
+  },
+  "seed_namespace": "sattrack-1867-v1",
+  "shape_draw_seeds": {
+    "4": 5507270909036800935,
+    "5": 10567313769440895167,
+    "6": 2974965467746441278
+  },
+  "solver": "CaDiCaL 1.9.5, 300-conflict slices",
+  "sources": [
+    {
+      "file": {
+        "bytes": 90568,
+        "path": "results/shape4_1865_20261126/generated/s41865_source_77483.txt",
+        "sha256": "e3514650b04b13352ee432d7faee6da03c9e8272874181b9a92c716b7b730784"
+      },
+      "id": 77483,
+      "lang": "en",
+      "normalized": "c9a6780511b7c347db93b5b5197525615dfe09e36ad1a008d030dabb4bad7874",
+      "reused_from_steps": [
+        1810,
+        1863,
+        1865,
+        1866
+      ],
+      "segment": "6a564c58e190fc424565f8d59b765298f6fd4071e3f0cc538481c6396a9c4fc2"
+    },
+    {
+      "file": {
+        "bytes": 297187,
+        "path": "results/shape4_1865_20261126/generated/s41865_source_2358.txt",
+        "sha256": "eb8d1a5d739f3f0ff83e2e2b8ca58e4990d3cdba6a649ef34a44a400becae8cf"
+      },
+      "id": 2358,
+      "lang": "en",
+      "normalized": "5507147f41598f499b615e1b81a1ed81ad0fb569869499b8ffd908f8214a75fa",
+      "reused_from_steps": [
+        1810,
+        1863,
+        1865,
+        1866
+      ],
+      "segment": "70aba2920f08f2b153d6c51378a1209df7cab9ee95614bd084b40e1f1a7f769d"
+    },
+    {
+      "file": {
+        "bytes": 335135,
+        "path": "results/shape4_1865_20261126/generated/s41865_source_34631.txt",
+        "sha256": "822fe50c4eab71047161001c187f5b992670b8b07f43cc405321d2d7d90ee65e"
+      },
+      "id": 34631,
+      "lang": "fi",
+      "normalized": "e8088e8298b9c41bfb4347d4c96606dc075fc84c012699e7dd4530e6297b6b76",
+      "reused_from_steps": [
+        1810,
+        1863,
+        1865,
+        1866
+      ],
+      "segment": "3de76a81234ef19fb0e4f9725b5d15a0386993ab1b3e6ae8bcfa86e835e64328"
+    },
+    {
+      "file": {
+        "bytes": 1183821,
+        "path": "results/shape4_1865_20261126/generated/s41865_source_34241.txt",
+        "sha256": "c1a636fa04a7c99c34e1bd14bf5867aa77492b8cbedabdfdd597abe08d6e4c6d"
+      },
+      "id": 34241,
+      "lang": "fi",
+      "normalized": "539e84bb251ccf990932a514f3adfa559f5ef6eb0d4e391360e7f9d23c9b04f8",
+      "reused_from_steps": [
+        1810,
+        1863,
+        1865,
+        1866
+      ],
+      "segment": "24478d18fa4e8479eacae29156ebf10cf62152faf62c31a8a1460076577226e9"
+    }
+  ],
+  "stage2_cpu_limit": 7000,
+  "status": "FROZEN_BEFORE_PILOT",
+  "utc": "2026-11-26T19:09:54.486+00:00",
+  "whole_tree_policy": "Add whole tree only if at least 5 of 6 probe packets resolve at depth 100, depth-100 maximum CPU < 0.25, and at least one true plant reaches SAT; then use up to 0.8 CPU s per full decision from the Stage 2 reserve."
+}
