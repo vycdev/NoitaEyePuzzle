@@ -1,0 +1,137 @@
+{
+  "awake_seconds": 3395.442,
+  "best": {
+    "pilot-en": {
+      "budget_cpu_seconds": 900,
+      "build_cpu_seconds": 9.98205,
+      "calls": 1,
+      "cpu_seconds": 900.001009,
+      "formula": {
+        "clauses": 2615761,
+        "literals": 6024028,
+        "variables": 189476
+      },
+      "paths": {
+        "pair": 1195,
+        "root": 38,
+        "touch": 151
+      },
+      "proposal_rank": 1,
+      "sat_stats": {
+        "conflicts": 1011791,
+        "decisions": 6002902,
+        "propagations": 1818489728,
+        "restarts": 35153
+      },
+      "status": "CPU_CAP",
+      "total_cpu_seconds": 900.001048
+    },
+    "pilot-fi": {
+      "budget_cpu_seconds": 900,
+      "build_cpu_seconds": 9.867501,
+      "calls": 1,
+      "cpu_seconds": 900.00104,
+      "formula": {
+        "clauses": 2575440,
+        "literals": 6027303,
+        "variables": 197629
+      },
+      "paths": {
+        "pair": 1402,
+        "root": 40,
+        "touch": 190
+      },
+      "proposal_rank": 1,
+      "sat_stats": {
+        "conflicts": 1130885,
+        "decisions": 7937166,
+        "propagations": 1884986378,
+        "restarts": 37786
+      },
+      "status": "CPU_CAP",
+      "total_cpu_seconds": 900.001084
+    }
+  },
+  "fault_core_sizes": [],
+  "fault_statuses": {
+    "CPU_CAP": 20
+  },
+  "faults": 20,
+  "qualified_refutations": 0,
+  "refuted_in_budget": 0,
+  "remaining_awake_seconds": 9204.558,
+  "shuffle": {
+    "budget_cpu_seconds": 120,
+    "cpu_seconds": 0.0006800000001021544,
+    "proof": {
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "rule": "same reader, different glyphs",
+      "shared_clocks": 0
+    },
+    "shuffle_seed": 18580041,
+    "status": "PROVED_KEYLESS_AT_RESET"
+  },
+  "shuffle_proved_keyless": true,
+  "status": "POWER_STOP",
+  "true": {
+    "pilot-en": {
+      "budget_cpu_seconds": 900,
+      "build_cpu_seconds": 9.078388,
+      "calls": 1,
+      "cpu_seconds": 900.006299,
+      "formula": {
+        "clauses": 2615761,
+        "literals": 6024028,
+        "variables": 189476
+      },
+      "paths": {
+        "pair": 1195,
+        "root": 38,
+        "touch": 151
+      },
+      "sat_stats": {
+        "conflicts": 1310213,
+        "decisions": 8523751,
+        "propagations": 1933667705,
+        "restarts": 36982
+      },
+      "status": "CPU_CAP",
+      "total_cpu_seconds": 900.006367
+    },
+    "pilot-fi": {
+      "budget_cpu_seconds": 900,
+      "build_cpu_seconds": 9.018177,
+      "calls": 1,
+      "cpu_seconds": 900.001973,
+      "formula": {
+        "clauses": 2575440,
+        "literals": 6027303,
+        "variables": 197629
+      },
+      "paths": {
+        "pair": 1402,
+        "root": 40,
+        "touch": 190
+      },
+      "sat_stats": {
+        "conflicts": 1188741,
+        "decisions": 8077215,
+        "propagations": 1900195792,
+        "restarts": 39452
+      },
+      "status": "CPU_CAP",
+      "total_cpu_seconds": 900.002022
+    }
+  },
+  "true_keys": 0,
+  "utc": "2026-11-26T17:34:18.456+00:00"
+}

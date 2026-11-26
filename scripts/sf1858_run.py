@@ -4,12 +4,10 @@ import argparse
 from collections import Counter
 from datetime import datetime, timezone
 from hashlib import sha256
-from pathlib import Path
 from random import Random
 import re
 from stat import S_IMODE
 from subprocess import check_output
-from time import process_time
 
 from ft1578_runtime import ROOT, awake, environment, pin, read, utc, verify, write
 
@@ -62,7 +60,8 @@ def begin(label):
     end = read(OUT / 'START.json')['start_awake'] + AWAKE_LIMIT - RESERVE
     if awake() >= end:
         raise TimeoutError(f'Awake time reserved for closeout before {label}')
-    checkpoint(f'{label}_START', status='RUNNING')
+    if not (OUT / f'{label}_START.json').exists():
+        checkpoint(f'{label}_START', status='RUNNING')
     return end
 
 
@@ -101,11 +100,11 @@ def audit_ledger():
     reports = {
         '1778': 'JOINTLAYOUT_20261125',
         '1795': 'FREESITE_20261125',
-        '1802': 'FREESITE2_20261126',
-        '1805': 'FREESITE3_20261126',
-        '1808': 'FREESITE4_20261126',
-        '1811': 'FREESITE5_20261126',
-        '1813': 'FREESITE6_20261126',
+        '1805': 'FREESITE2_20261126',
+        '1808': 'FREESITE3_20261126',
+        '1811': 'FREESITE4_20261126',
+        '1813': 'FREESITE5_20261126',
+        '1815': 'FREESITE6_20261126',
         '1817': 'FREESITE7_20261126',
         '1822': 'FREESITE8_20261126',
         '1830': 'FREESITE9_20261126',
@@ -178,17 +177,12 @@ def one_site_faults(packet, true_sites, anchor, label):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('stage', choices=('stage0', 'toys', 'stage1', 'grade1', 'stage2', 'grade2',
-                                          'prepare3', 'stage3', 'grade3'))
+    parser.add_argument('stage', choices=('stage0', 'toys', 'stage1', 'grade1'))
     parser.add_argument('case', nargs='?')
     args = parser.parse_args()
     setup()
     if args.stage == 'stage0':
         stage0()
-        return
-    if args.stage in ('stage2', 'grade2', 'prepare3', 'stage3', 'grade3'):
-        from sf1858_repair import dispatch
-        dispatch(args.stage, args.case)
         return
     from sf1858_checks import grade1, stage1, toys
     if args.stage == 'stage1':

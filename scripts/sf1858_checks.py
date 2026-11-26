@@ -13,7 +13,7 @@ from sf1858_reader import EAGER_HOPS, TOUCH_HOPS, full_menus, open_reader, solve
 from sf1858_run import (BRIDGE, CASES, FAULT_SEED, OUT, SHUFFLE_SEED, TOY_SEED, VERSION,
                        WORK, archive, begin, checkpoint, layout, one_site_faults, separated)
 from sw1853_checks import direct_reads, direct_rows, shuffle, toy_input
-from sw1853_reader import certify, complete, discrepancies
+from sw1853_reader import certify
 from wr1784_rule import bans, row_legal
 
 TRUE_CPU = 900
@@ -137,7 +137,7 @@ def stage1(label):
         write(receipt, result)
         print(f"{utc()} {label} {tag} {verdict['status']} {verdict['cpu_seconds']:.3f} CPU seconds",
               flush=True)
-    checkpoint(f'STAGE1_{label}', **(result | dict(status='COMPLETE')))
+    checkpoint(f'STAGE1_{label}', status='COMPLETE', case=label, probes=result['probes'])
 
 
 def grade1():
