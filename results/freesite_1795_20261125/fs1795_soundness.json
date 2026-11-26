@@ -1,0 +1,929 @@
+{
+  "awake_seconds": 4362.77,
+  "blocks": {
+    "soundness-01": {
+      "cases": [
+        {
+          "cpu_seconds": 34.971745,
+          "eligible": true,
+          "formula": {
+            "clauses": 11236157,
+            "literals": 35278500,
+            "variables": 1241950
+          },
+          "r": 0,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "fresh-en-1",
+          "text_sha256": "fadb8455466c48106ea92e7779a70eaebcbec11377d85cbf30ef4814ff1632fd"
+        },
+        {
+          "cpu_seconds": 42.42962,
+          "eligible": true,
+          "formula": {
+            "clauses": 11096753,
+            "literals": 34832376,
+            "variables": 1227670
+          },
+          "r": 0,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "fresh-roundtrip",
+          "text_sha256": "7caae5ba9f1f3c9240519b2d7c86080f75084de33af8c7a3b9c9c8d8bf29ee45"
+        },
+        {
+          "cpu_seconds": 41.759636,
+          "eligible": true,
+          "formula": {
+            "clauses": 11004958,
+            "literals": 34426849,
+            "variables": 1155688
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-01",
+          "text_sha256": "b2a256076b79788ee62efd16b13013635eeac20a19422cd25a2c510b84690b99"
+        },
+        {
+          "cpu_seconds": 44.65563300000002,
+          "eligible": true,
+          "formula": {
+            "clauses": 11727565,
+            "literals": 36753150,
+            "variables": 1237562
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-02",
+          "text_sha256": "628b98ae4bcb854cd278276129ec200a56f45d3ea8b73f87e885fe741c143fc8"
+        }
+      ],
+      "status": "PASS",
+      "timing": {
+        "awake_seconds": 184.358691,
+        "cap_cpu_seconds": 1200,
+        "cpu_seconds": 174.042733,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 298,
+        "free_bytes_before": 132710400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1200.000000",
+        "log": {
+          "bytes": 102,
+          "path": "generated/freesite_1795/workers/soundness-01.1795646525713320000.log",
+          "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+        },
+        "peak_rss_bytes": 2095022080,
+        "peak_sampled_lifetime_footprint_bytes": 1884325832,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "tiny": {
+        "cases": [
+          {
+            "case": 0,
+            "keys": 1,
+            "n": 5
+          },
+          {
+            "case": 1,
+            "keys": 2,
+            "n": 6
+          },
+          {
+            "case": 2,
+            "keys": 0,
+            "n": 5
+          },
+          {
+            "case": 3,
+            "keys": 0,
+            "n": 6
+          },
+          {
+            "case": 4,
+            "keys": 1,
+            "n": 5
+          },
+          {
+            "case": 5,
+            "keys": 3,
+            "n": 6
+          },
+          {
+            "case": 6,
+            "keys": 0,
+            "n": 5
+          },
+          {
+            "case": 7,
+            "keys": 0,
+            "n": 6
+          },
+          {
+            "case": 8,
+            "keys": 1,
+            "n": 5
+          },
+          {
+            "case": 9,
+            "keys": 1,
+            "n": 6
+          },
+          {
+            "case": 10,
+            "keys": 0,
+            "n": 5
+          },
+          {
+            "case": 11,
+            "keys": 0,
+            "n": 6
+          },
+          {
+            "case": 12,
+            "keys": 1,
+            "n": 5
+          },
+          {
+            "case": 13,
+            "keys": 1,
+            "n": 6
+          },
+          {
+            "case": 14,
+            "keys": 0,
+            "n": 5
+          },
+          {
+            "case": 15,
+            "keys": 0,
+            "n": 6
+          }
+        ],
+        "exhaustive_keys": 11,
+        "matching": 16,
+        "satisfiable": 8
+      }
+    },
+    "soundness-02": {
+      "cases": [
+        {
+          "cpu_seconds": 41.962154,
+          "eligible": true,
+          "formula": {
+            "clauses": 10999188,
+            "literals": 34409315,
+            "variables": 1155688
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-03",
+          "text_sha256": "58fe38b13cc263411842af6637d05073e8dda47db95a8484079f07346dbdad42"
+        },
+        {
+          "cpu_seconds": 44.283485,
+          "eligible": true,
+          "formula": {
+            "clauses": 11542218,
+            "literals": 36178339,
+            "variables": 1227806
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-04",
+          "text_sha256": "65feac05086c7fd76b16d0ff31a29cc84a53494e35d3791b6b410fa709786a5c"
+        },
+        {
+          "cpu_seconds": 41.509676,
+          "eligible": true,
+          "formula": {
+            "clauses": 10846226,
+            "literals": 33927198,
+            "variables": 1140218
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-05",
+          "text_sha256": "ddf79a79f061c28fe4607e4e606ff695389740fef0ae19760d01db3fe25c838d"
+        },
+        {
+          "cpu_seconds": 44.16903399999998,
+          "eligible": true,
+          "formula": {
+            "clauses": 11550351,
+            "literals": 36202951,
+            "variables": 1227810
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-06",
+          "text_sha256": "70d0f217bab0678d4f74688de3db981eb2554be58eb744ce344cf8889e2d05d1"
+        }
+      ],
+      "status": "PASS",
+      "timing": {
+        "awake_seconds": 192.33046,
+        "cap_cpu_seconds": 1200,
+        "cpu_seconds": 181.439669,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 313,
+        "free_bytes_before": 132710400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1200.000000",
+        "log": {
+          "bytes": 102,
+          "path": "generated/freesite_1795/workers/soundness-02.1795646710109128000.log",
+          "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+        },
+        "peak_rss_bytes": 2090647552,
+        "peak_sampled_lifetime_footprint_bytes": 1775634280,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "tiny": null
+    },
+    "soundness-03": {
+      "cases": [
+        {
+          "cpu_seconds": 42.146102,
+          "eligible": true,
+          "formula": {
+            "clauses": 10872544,
+            "literals": 34012343,
+            "variables": 1143788
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-07",
+          "text_sha256": "5b4904d52c61df98f0f79d8ecadf1280e73cf80da24804f49dc6c4f01d6eda48"
+        },
+        {
+          "cpu_seconds": 44.720887000000005,
+          "eligible": true,
+          "formula": {
+            "clauses": 11531283,
+            "literals": 36128169,
+            "variables": 1218522
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-08",
+          "text_sha256": "4d66631471d6602a6d665de94bc288712c30e4cde247d2fa3a488f85835277c4"
+        },
+        {
+          "cpu_seconds": 41.178588000000005,
+          "eligible": true,
+          "formula": {
+            "clauses": 10718591,
+            "literals": 33537825,
+            "variables": 1135218
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-09",
+          "text_sha256": "28bb41cec4104e6c338959ca68a9e0a4a8659456c9463976a7be00d5f7bf1cbe"
+        },
+        {
+          "cpu_seconds": 44.78211999999999,
+          "eligible": true,
+          "formula": {
+            "clauses": 11614654,
+            "literals": 36406243,
+            "variables": 1224468
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-10",
+          "text_sha256": "3d4f467ca88ce8f031439b5fe694b4a83398c270400b0ed6c8ee350b18c9d6f2"
+        }
+      ],
+      "status": "PASS",
+      "timing": {
+        "awake_seconds": 192.821113,
+        "cap_cpu_seconds": 1200,
+        "cpu_seconds": 182.208367,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 313,
+        "free_bytes_before": 132710400000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1200.000000",
+        "log": {
+          "bytes": 102,
+          "path": "generated/freesite_1795/workers/soundness-03.1795646902478793000.log",
+          "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+        },
+        "peak_rss_bytes": 2065678336,
+        "peak_sampled_lifetime_footprint_bytes": 1753843584,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "tiny": null
+    },
+    "soundness-04": {
+      "cases": [
+        {
+          "cpu_seconds": 41.75660499999999,
+          "eligible": true,
+          "formula": {
+            "clauses": 10907801,
+            "literals": 34128445,
+            "variables": 1154258
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-11",
+          "text_sha256": "c20041b8b2b08210b35367b4214a19cc5d25676ad61e7530b10f3d52874b9059"
+        },
+        {
+          "cpu_seconds": 44.938096,
+          "eligible": true,
+          "formula": {
+            "clauses": 11751918,
+            "literals": 36858182,
+            "variables": 1254887
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-12",
+          "text_sha256": "6fcf8ca9779008ae2ce13c2924d60b363f186844a6d7aaaa8ad1bee8ff46f471"
+        },
+        {
+          "cpu_seconds": 41.41758900000001,
+          "eligible": true,
+          "formula": {
+            "clauses": 10863025,
+            "literals": 33988562,
+            "variables": 1148312
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-13",
+          "text_sha256": "60dbed96dd2cea76147c41afcba57f37129a5350725fb82377757f335af09f37"
+        },
+        {
+          "cpu_seconds": 43.022650999999996,
+          "eligible": true,
+          "formula": {
+            "clauses": 11310450,
+            "literals": 35439870,
+            "variables": 1204010
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-14",
+          "text_sha256": "c23c933757fef65698706c8c6893517d64e538682afd297fa817c1d87a510b43"
+        }
+      ],
+      "status": "PASS",
+      "timing": {
+        "awake_seconds": 190.204692,
+        "cap_cpu_seconds": 1200,
+        "cpu_seconds": 180.483406,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 312,
+        "free_bytes_before": 133120000000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1200.000000",
+        "log": {
+          "bytes": 102,
+          "path": "generated/freesite_1795/workers/soundness-04.1795647095335299000.log",
+          "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+        },
+        "peak_rss_bytes": 2090696704,
+        "peak_sampled_lifetime_footprint_bytes": 1795835776,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "tiny": null
+    },
+    "soundness-05": {
+      "cases": [
+        {
+          "cpu_seconds": 41.6928,
+          "eligible": true,
+          "formula": {
+            "clauses": 10870675,
+            "literals": 34018178,
+            "variables": 1150696
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-15",
+          "text_sha256": "ba0e85785f6ba09de68e7a83808848c6982909a976544198a9c51397b5f04199"
+        },
+        {
+          "cpu_seconds": 43.869412999999994,
+          "eligible": true,
+          "formula": {
+            "clauses": 11430524,
+            "literals": 35833980,
+            "variables": 1223964
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-16",
+          "text_sha256": "e55f5122b35d26515b60d93dea49340a4294dd00e663c7b54e93cd88f8ddfd44"
+        },
+        {
+          "cpu_seconds": 41.936916,
+          "eligible": true,
+          "formula": {
+            "clauses": 10951041,
+            "literals": 34267239,
+            "variables": 1157836
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-17",
+          "text_sha256": "80dc949fd263aa8164369f734460ef42015bfaa4a3b56769e283ba54c1a6d330"
+        },
+        {
+          "cpu_seconds": 43.810452,
+          "eligible": true,
+          "formula": {
+            "clauses": 11512697,
+            "literals": 36070651,
+            "variables": 1224236
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-18",
+          "text_sha256": "09c43cdab07a28948ba5fbbbe4b6c032a7247d2a2790d57349bf0ce5478c674d"
+        }
+      ],
+      "status": "PASS",
+      "timing": {
+        "awake_seconds": 186.478529,
+        "cap_cpu_seconds": 1200,
+        "cpu_seconds": 180.089925,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 302,
+        "free_bytes_before": 133120000000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1200.000000",
+        "log": {
+          "bytes": 102,
+          "path": "generated/freesite_1795/workers/soundness-05.1795647285575135000.log",
+          "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+        },
+        "peak_rss_bytes": 2092285952,
+        "peak_sampled_lifetime_footprint_bytes": 1764345752,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "tiny": null
+    },
+    "soundness-06": {
+      "cases": [
+        {
+          "cpu_seconds": 43.173834,
+          "eligible": true,
+          "formula": {
+            "clauses": 11131583,
+            "literals": 34842560,
+            "variables": 1168782
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-19",
+          "text_sha256": "acfb845fc62ed4fdb1488fe1fc8df0fbfe75e1821e0fc3b8fd9427e6af98d338"
+        },
+        {
+          "cpu_seconds": 44.879985999999995,
+          "eligible": true,
+          "formula": {
+            "clauses": 11620361,
+            "literals": 36424986,
+            "variables": 1236140
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-20",
+          "text_sha256": "8aee8c8cf3f9fe55634417fdf568ff46c41dbb16a8cbf2bc2bc9842c90897f2b"
+        },
+        {
+          "cpu_seconds": 42.128446999999994,
+          "eligible": true,
+          "formula": {
+            "clauses": 10907809,
+            "literals": 34139329,
+            "variables": 1151882
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-21",
+          "text_sha256": "44ae3ebe161887eb3b76d067462473810f94940da90d30db65faf37690e46598"
+        },
+        {
+          "cpu_seconds": 44.45926,
+          "eligible": true,
+          "formula": {
+            "clauses": 11574607,
+            "literals": 36282392,
+            "variables": 1237067
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-22",
+          "text_sha256": "d91d31b98e22fd7d73b185019deee7b239ddfdae0f5ebf37f248ec402843be5e"
+        }
+      ],
+      "status": "PASS",
+      "timing": {
+        "awake_seconds": 189.338825,
+        "cap_cpu_seconds": 1200,
+        "cpu_seconds": 183.928368,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 311,
+        "free_bytes_before": 133120000000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1200.000000",
+        "log": {
+          "bytes": 102,
+          "path": "generated/freesite_1795/workers/soundness-06.1795647472089895000.log",
+          "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+        },
+        "peak_rss_bytes": 2100477952,
+        "peak_sampled_lifetime_footprint_bytes": 1807026096,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "tiny": null
+    },
+    "soundness-07": {
+      "cases": [
+        {
+          "cpu_seconds": 39.694193999999996,
+          "eligible": true,
+          "formula": {
+            "clauses": 10463006,
+            "literals": 32708769,
+            "variables": 1107852
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-23",
+          "text_sha256": "314f5c4c9e9b4aff5929d005d17b5ad4a274b9e7493571a66ad3e867d8f115e1"
+        },
+        {
+          "cpu_seconds": 41.33498099999999,
+          "eligible": true,
+          "formula": {
+            "clauses": 11383082,
+            "literals": 35684264,
+            "variables": 1218022
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-24",
+          "text_sha256": "ca5f31550bb0fd0cb663697fee91040dfc79b08293b90b098809395bf7bb6610"
+        },
+        {
+          "cpu_seconds": 38.74101399999999,
+          "eligible": true,
+          "formula": {
+            "clauses": 10795940,
+            "literals": 33787416,
+            "variables": 1143556
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-25",
+          "text_sha256": "4323754b510d2ff103af6858f9b843e8887b64fa8f0fedde2b569a2a2bc8df80"
+        },
+        {
+          "cpu_seconds": 42.264578,
+          "eligible": true,
+          "formula": {
+            "clauses": 11617313,
+            "literals": 36437721,
+            "variables": 1243016
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-26",
+          "text_sha256": "31b1bca96e1860557f366643c0790319f6b474e7057b30fc1ced944fc608a1c5"
+        }
+      ],
+      "status": "PASS",
+      "timing": {
+        "awake_seconds": 175.338866,
+        "cap_cpu_seconds": 1200,
+        "cpu_seconds": 170.924258,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 284,
+        "free_bytes_before": 133120000000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1200.000000",
+        "log": {
+          "bytes": 102,
+          "path": "generated/freesite_1795/workers/soundness-07.1795647661463965000.log",
+          "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+        },
+        "peak_rss_bytes": 2094219264,
+        "peak_sampled_lifetime_footprint_bytes": 1744439120,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "tiny": null
+    },
+    "soundness-08": {
+      "cases": [
+        {
+          "cpu_seconds": 39.731197,
+          "eligible": true,
+          "formula": {
+            "clauses": 10955710,
+            "literals": 34277975,
+            "variables": 1149742
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-27",
+          "text_sha256": "7c71b262a65632a51e8715e3221be063719656251dea653b228dac7f1da472c4"
+        },
+        {
+          "cpu_seconds": 42.0468,
+          "eligible": true,
+          "formula": {
+            "clauses": 11605431,
+            "literals": 36369133,
+            "variables": 1233760
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-28",
+          "text_sha256": "ba3581469905a3b373fb1f82b55d4baf5f9c94542c99469d6a2a183620bf470c"
+        },
+        {
+          "cpu_seconds": 39.66135799999999,
+          "eligible": true,
+          "formula": {
+            "clauses": 10960831,
+            "literals": 34297036,
+            "variables": 1152118
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-29",
+          "text_sha256": "efe63c368fb3223fa51f77fc4b7e031b0dc8513eba60175c6f44047347af8bce"
+        },
+        {
+          "cpu_seconds": 41.80772300000001,
+          "eligible": true,
+          "formula": {
+            "clauses": 11449842,
+            "literals": 35883280,
+            "variables": 1218286
+          },
+          "r": 7,
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "tag": "sound-30",
+          "text_sha256": "a31e034e07497e6054ca855e7d9b0fde3dd6cd3a26e27f1ebefbab3c69f02e5e"
+        }
+      ],
+      "status": "PASS",
+      "timing": {
+        "awake_seconds": 175.940872,
+        "cap_cpu_seconds": 1200,
+        "cpu_seconds": 171.98438,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 284,
+        "free_bytes_before": 133120000000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1200.000000",
+        "log": {
+          "bytes": 102,
+          "path": "generated/freesite_1795/workers/soundness-08.1795647836838116000.log",
+          "sha256": "14be4b0140aca4db90c48877928b6813525ef70169f22c3e136fa1fa4d6db11d"
+        },
+        "peak_rss_bytes": 2082816000,
+        "peak_sampled_lifetime_footprint_bytes": 1822918528,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "tiny": null
+    }
+  },
+  "certificate_and_roundtrip": [
+    {
+      "cpu_seconds": 34.971745,
+      "eligible": true,
+      "formula": {
+        "clauses": 11236157,
+        "literals": 35278500,
+        "variables": 1241950
+      },
+      "r": 0,
+      "replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "tag": "fresh-en-1",
+      "text_sha256": "fadb8455466c48106ea92e7779a70eaebcbec11377d85cbf30ef4814ff1632fd"
+    },
+    {
+      "cpu_seconds": 42.42962,
+      "eligible": true,
+      "formula": {
+        "clauses": 11096753,
+        "literals": 34832376,
+        "variables": 1227670
+      },
+      "r": 0,
+      "replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "tag": "fresh-roundtrip",
+      "text_sha256": "7caae5ba9f1f3c9240519b2d7c86080f75084de33af8c7a3b9c9c8d8bf29ee45"
+    }
+  ],
+  "cpu_seconds": 1425.101106,
+  "failures": 0,
+  "known_key_decks": 30,
+  "remaining_awake_seconds": 10037.23,
+  "status": "PASS",
+  "tiny_matching": 16,
+  "true_sites_in_menus": 30,
+  "utc": "2026-11-25T23:06:52.789+00:00"
+}
