@@ -494,6 +494,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 121. **SATTRACK step 1867 — clause learning refuted two matched practice prefixes where depth-first capped.** With all reader sites and the 27-site bank hidden, the fixed swap of offsets −1 and 0 was UNSAT on one Finnish W4 control and its pure-advance counterpart at **60 merged reads**. The archived tracker capped at **15.50 CPU s** on each of those same prefixes. The ten-rule panel powered **0/10** at **25, 40, 60 and 100** reads. At 100 reads the two refutations carried forward and the other **238** decisions capped. No Eye glyphs were read. **New Eye exclusions and admissions:** both empty. No readable puzzle text appeared. [Report](SATTRACK_20261126.md) · [Per-rule verdicts](../results/sattrack_1867_20261126/COMPLETION.json)
 
+122. **EXPLOREYE step 1871 — the ledger stopped the exploratory run.** Step 1845 arm A already measured the step 1844 two-anchor closing score, and step 1842 panel C already measured the step 1840 loose-copy score. Steps 1848 and 1850 also share one still-unopened statistic and null draw bank. The prescribed stop took effect before qualification, with **zero new Eye readings, odds rows or readable text**. [Report](EXPLOREYE_20261126.md) · [Stage 0 receipt](../results/exploreye_1871_20261126/xe1871_stage0.json)
+
 ## Constraints for the solver lanes
 
 - **FORKDRIFT1847, lanes 1–2.** Keep the current width panel. The failed Finnish free control leaves Eye move-width likelihoods and new equal-letter candidates unavailable. [Fact 109 controls](FORKDRIFT_20261126.md)
