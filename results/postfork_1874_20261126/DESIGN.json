@@ -1,0 +1,223 @@
+{
+  "A": {
+    "Eye": "Skip new A reading. Step 1272 already published the 25\u201348 matches.",
+    "alpha": 0.01,
+    "controls": "At most 1/20 free flags per language; at least half found in one law/language arm",
+    "draws": 9999,
+    "independent_draw_recounts": [
+      0,
+      1,
+      17,
+      9998
+    ],
+    "mask": "Use 1848 eligible comparisons, clocks 25\u201348 only, removing both endpoints when either could be credited by 1872. Body coordinates already omit the first glyph.",
+    "null_plan": {
+      "draws": 9999,
+      "k": 24,
+      "pairs": 765,
+      "permutation_plan_sha256": "8f8e348ce874da084dfb42809231454c6dd81fe1410d1caed2f84c12bfa4c6b9",
+      "possible_endpoints": 260,
+      "rotation_plan_sha256": "b7882edd6cf443be2f4797ebf215075ac8696f5040f946a10bb256e00c8d5e6e"
+    },
+    "odds": "h/f on a flag, (1-h)/(1-f) on a miss; f=max of both observed free rates, cap 1/20, and the .01 tail level; ratios apply to the sampled priors",
+    "score": "Distinct participating message positions"
+  },
+  "B": {
+    "bands": [
+      [
+        1,
+        8
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        17,
+        24
+      ],
+      [
+        25,
+        48
+      ]
+    ],
+    "count_cut_starts": [
+      [
+        2,
+        4,
+        6,
+        10,
+        16
+      ],
+      [
+        2,
+        4,
+        6,
+        10,
+        16
+      ],
+      [
+        2,
+        4,
+        6,
+        10,
+        16
+      ],
+      [
+        5,
+        8,
+        11,
+        15,
+        20
+      ]
+    ],
+    "likelihood": "Laplace add-one histograms per band/law/language. Multiply the four band bin probabilities within a language and average the two language likelihoods. Band dependence is checked empirically by leave-matched-source-out confusion.",
+    "statistic": "Pair agreement counts among 1848-style eligible cells, keeping late comparisons even when an endpoint belongs to an early band.",
+    "validation": "Hold out a language and source index across all families per fold, train on the remaining decks, predict by equal-language mixture with equal family priors; top ties within 1e-12 log units count as misses. At least two families each need >=40% uniquely correct across the two languages."
+  },
+  "cells": {
+    "bytes": 188871,
+    "path": "results/postfork_1874_20261126/CELLS.json",
+    "sha256": "59269c3821c49bdd96fc82844fe82e9b30145513eb6b834179f93e6f1707bb7b"
+  },
+  "numpy": "2.5.4",
+  "own_code": [
+    {
+      "bytes": 6478,
+      "path": "scripts/pf1874_design.py",
+      "sha256": "8779a59edd432f2482b2f8486169bb908c6fb00bf9d75f5028ca05f259cb6b3f"
+    },
+    {
+      "bytes": 4879,
+      "path": "scripts/pf1874_eye.py",
+      "sha256": "9956478a203dc42d3b3c40b3a9bdbdd1f68e05e4d564a34ba7aadca1856a0fef"
+    },
+    {
+      "bytes": 12939,
+      "path": "scripts/pf1874_practice.py",
+      "sha256": "c3f644a0a5744a2901cf961841c4480134f1ea7186eedf28c0262dafedfcf1ae"
+    },
+    {
+      "bytes": 2271,
+      "path": "scripts/pf1874_runtime.py",
+      "sha256": "7758ec37f77b79219c2144acba7275f684aabc8476a9d02e983ec6f56a73a103"
+    },
+    {
+      "bytes": 5438,
+      "path": "scripts/pf1874_stage0.py",
+      "sha256": "cc441617ded87da11cee04d7878857fa7a26a2f3847877d4d48618093be52388"
+    },
+    {
+      "bytes": 8244,
+      "path": "scripts/pf1874_ties.py",
+      "sha256": "b07858e2290980a73df1eb335a7a902c4f7e2b7e97c933bbb5d263de54f46876"
+    }
+  ],
+  "python": "3.12.15",
+  "source": {
+    "corpus_pins": [
+      {
+        "bytes": 1033801,
+        "path": "generated/eyelike_1774/sources/pg1400.txt",
+        "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+      },
+      {
+        "bytes": 1070329,
+        "path": "generated/eyelike_1774/sources/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      {
+        "bytes": 432088,
+        "path": "generated/eyelike_1774/sources/pg65928.txt",
+        "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+      },
+      {
+        "bytes": 123345,
+        "path": "generated/eyelike_1774/sources/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      }
+    ],
+    "languages": [
+      "en",
+      "fi"
+    ],
+    "metadata_paths": [
+      "results/advcycle_1854_20261126/PROTOCOL.json",
+      "results/advcycle_1854_20261126/SOURCES.json",
+      "results/advcycle_1854_20261126/STAGE0.json",
+      "results/countfield_1856_20261126/PROTOCOL.json",
+      "results/countfield_1856_20261126/SOURCES.json",
+      "results/countfield_1856_20261126/SOURCE_AUDIT.json",
+      "results/countfield_1856_20261126/STAGE0.json",
+      "results/countfield_1856_20261126/STAGE1.json",
+      "results/erasew4_1864_20261126/PROTOCOL.json",
+      "results/erasew4_1864_20261126/SOURCES.json",
+      "results/erasew4_1864_20261126/STAGE0.json",
+      "results/erasew4_1864_20261126/STAGE1.json",
+      "results/forbidmenu_1863_20261126/FREEZE.json",
+      "results/forbidmenu_1863_20261126/SOURCES.json",
+      "results/forbidmenu_1863_20261126/STAGE0.json",
+      "results/forbidmenu_1863_20261126/STAGE1.json",
+      "results/peel6_1851_20261126/PROTOCOL.json",
+      "results/peel6_1851_20261126/STAGE0.json",
+      "results/peel6_1851_20261126/STAGE1.json",
+      "results/resetfit_1869_20261126/SOURCES.json",
+      "results/resetfit_1869_20261126/STAGE0.json",
+      "results/resetfit_1869_20261126/STAGE1.json",
+      "results/sattrack_1867_20261126/FREEZE.json",
+      "results/sattrack_1867_20261126/STAGE0.json",
+      "results/sattrack_1867_20261126/STAGE1.json",
+      "results/shape4_1865_20261126/FREEZE.json",
+      "results/shape4_1865_20261126/STAGE0.json",
+      "results/shape4_1865_20261126/STAGE1.json",
+      "results/shapelong_1866_20261126/FREEZE.json",
+      "results/shapelong_1866_20261126/STAGE0.json",
+      "results/shapelong_1866_20261126/STAGE1.json",
+      "results/sitefix_1858_20261126/STAGE0.json",
+      "results/sitefix_1858_20261126/STAGE1.json",
+      "results/siteprop_1862_20261126/STAGE0.json",
+      "results/siteprop_1862_20261126/STAGE1.json",
+      "results/sitesw4_1853_20261126/BOOKS.json",
+      "results/sitesw4_1853_20261126/PROTOCOL.json",
+      "results/sitesw4_1853_20261126/STAGE0.json",
+      "results/sitesw4_1853_20261126/STAGE1.json",
+      "results/valuedeck_1852_20261126/PROTOCOL.json",
+      "results/valuedeck_1852_20261126/SOURCES.json",
+      "results/valuedeck_1852_20261126/STAGE0.json"
+    ],
+    "method": "1774/1850 tree, 18 copy windows, original public text bank, 27 separated readers, universal no-double moves and 1850's trailer mask. Same source, readers and seeds for a given language/index across laws. Exact 136-token duplicate checks and full known-key round trip on every deck.",
+    "panel": {
+      "C0nd": 20,
+      "L1249": 10,
+      "W4": 10,
+      "W6": 10,
+      "W8": 10
+    },
+    "seed": "SHA-256 integer POSTFORK1874/fresh/<lang>/<index>/<purpose>"
+  },
+  "status": "PREREGISTERED_BEFORE_FRESH_PRACTICE",
+  "ties": {
+    "bands": [
+      [
+        1,
+        8
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        17,
+        24
+      ],
+      [
+        25,
+        48
+      ]
+    ],
+    "decision": "Pool English and Finnish within a tested narrow law; qualifying band has same-letter fraction >=.95 and at least 10 matches/deck.",
+    "eligibility": "All same-clock pairs after the first unequal glyph, including masked copy-window endpoints. Reuse exact 1850 early narrow-law cell tallies. Reuse 1847 early free counts, available under the copy mask only. Measure the new 25\u201348 band on the matched fresh panel including free. Frames cannot occur in these clocks even for synthetic decks with independent last labels.",
+    "eye_positions": "Filter step 1274's published complete match coordinates by qualifying bands. Emit positions only, with no glyphs and no fresh Eye equality scan."
+  },
+  "workers": 1
+}
