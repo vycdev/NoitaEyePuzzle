@@ -507,7 +507,11 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 126. **PHRASESCAN step 1877 — continuous public passages at the 1875 copy offsets.** The scan covered **24 sources / 72 cells**, pinned from step 1875 and supplemented with committed lore, Newton transcriptions and King James Psalms. Eight held-out plants returned under each deck law. The 200 shifted and random-text control geometries gave a pooled best-full median **10–14** and 99th percentile **13–15** with cap bounds. The frozen Eye comparison gave maximum bounds **15** full and **18** trimmed. The best full witness met **5/36** forks and **4/15** ties. A fit to all forks and ties could match at most **14/18** full windows. No public-source set cleared the frozen crib cutoff. Supplied positions **0**. [Report](PHRASESCAN_20261127.md) · [Source scores](../results/phrasescan_1877_20261127/EYE.json)
 
 
+127. **FORKLANG step 1881 — opening-tree language and text-kind pilot stayed below the power bar.** The committed glyph replay matched step 1875 on **36/36** pair depths. On 21 pinned editions with whole-family holdout, English/Finnish and formulaic/ordinary reached **55.15% / 56.16%** balanced accuracy. Matched mixed-source contrasts reached **47.57%–70.40%**, below the **75%** bar. Exact common-first-letter plus 20-letter-pair rates were **10.8168% English, 0.7430% Finnish, 0.2275% formulaic and 11.3322% ordinary**. The Federalist and Chesterfield supplied **3,500/3,504** sampled English hits. Shuffled held-out controls gave **0/32,768**. Zero Eye classifier readings or practice-language preferences. [Step 1881 report](FORKLANG_20261127.md) · [Control and power receipt](../results/forklang_1881_20261127/STAGE2.json)
+
 ## Constraints for the solver lanes
+
+- **FORKLANG1881, lanes 1–2.** Continue bilingual practice. The opening-tree pilot supplies no English or Finnish preference. [Fact 127 report](FORKLANG_20261127.md)
 
 - **FORKDRIFT1847, lanes 1–2.** Keep the current width panel. The failed Finnish free control leaves Eye move-width likelihoods and new equal-letter candidates unavailable. [Fact 109 controls](FORKDRIFT_20261126.md)
 

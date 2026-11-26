@@ -1,0 +1,68 @@
+{
+  "awake_limit": 9000,
+  "awake_seconds_before_final_commit": 769.045405,
+  "cpu_scope": "Stage process CPU time including the first geometry assertion and independent pilot recount, outside Git operations and tooling.",
+  "measured_cpu_seconds": 118.344233,
+  "next": "Repeat the source-kind pilot on held-out editions after removing repeated salutations and section headings.",
+  "published_freeze": "99dcdfbf098288d0fd978b9237d8479df2bea782",
+  "readable_text": false,
+  "reading": {
+    "eye_scoring_calls": 0,
+    "published_freeze": "99dcdfbf098288d0fd978b9237d8479df2bea782",
+    "reason": "No held-out accuracy reached the 0.75 bar.",
+    "remote_tip_at_check": "99dcdfbf098288d0fd978b9237d8479df2bea782"
+  },
+  "reproduction": [
+    "Use a fresh workspace copy with the pinned code and source assets present and the task output and scratch directories empty.",
+    "Set OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1, VECLIB_MAXIMUM_THREADS=1, MKL_NUM_THREADS=1 and NUMEXPR_NUM_THREADS=1. Keep TMPDIR in the task scratch directory.",
+    "~/eyeloop/venv/bin/python -B scripts/fl1881_clock.py --start-now",
+    "~/eyeloop/venv/bin/python -B scripts/fl1881_geometry.py",
+    "~/eyeloop/venv/bin/python -B scripts/fl1881_model.py design",
+    "~/eyeloop/venv/bin/python -B scripts/fl1881_model.py pilot"
+  ],
+  "retained_receipts": [
+    {
+      "bytes": 9385,
+      "path": "results/forklang_1881_20261127/DESIGN.json",
+      "sha256": "8a13826b5b451bb0b2edb369bf4428078c2004d3179644c5f1a7e02d05054a7d"
+    },
+    {
+      "bytes": 7088,
+      "path": "results/forklang_1881_20261127/STAGE0.json",
+      "sha256": "268beff175864cea5f505482ac3def63c100e71053ae5d8a64d62a95a89937e1"
+    },
+    {
+      "bytes": 16480,
+      "path": "results/forklang_1881_20261127/STAGE1.json",
+      "sha256": "d14c1fe8ca71013ccf07e2eae6d4c09faacd52357da8130864f831c041e8421e"
+    },
+    {
+      "bytes": 32627,
+      "path": "results/forklang_1881_20261127/STAGE2.json",
+      "sha256": "024b0a07fcba2c6bea025061ff6eed929f4251209dc434bdf90154c03ba6aed9"
+    },
+    {
+      "bytes": 222,
+      "path": "results/forklang_1881_20261127/STAGE3.json",
+      "sha256": "e401664b4e1a14177c98b61666056d4e8e786659f892963e37cf2eae5cb7166b"
+    },
+    {
+      "bytes": 98661,
+      "path": "results/forklang_1881_20261127/TAILS.json",
+      "sha256": "e3fdbc3b2175223c3b63939178c2e19900db75a88ebe1e220c334f56cd4761d6"
+    },
+    {
+      "bytes": 135,
+      "path": "results/forklang_1881_20261127/VALIDATION.json",
+      "sha256": "af81721d91ababc0ec620f6e33b0abb0d23915fc64535349309b67226c8b36a8"
+    }
+  ],
+  "scratch": {
+    "kept_bytes": 1576991,
+    "kept_files": 26,
+    "path": "generated/forklang_1881",
+    "reason": "The hashed numeric matrices reproduce the classification and tail counts, and the matched public tree seal preserves the geometry replay. The retained total is below the cleanup threshold.",
+    "removed_bytes": 0
+  },
+  "start_utc": "2026-11-26T23:44:10+00:00"
+}
