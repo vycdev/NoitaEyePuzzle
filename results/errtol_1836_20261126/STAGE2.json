@@ -1,0 +1,255 @@
+{
+  "awake_seconds": 2929.428,
+  "cases": {
+    "pilot-fresh-en0-1-0": {
+      "arms": {
+        "plant_exact": {
+          "cpu_seconds": 160.181751,
+          "grade": null,
+          "input": {
+            "bytes": 78792,
+            "path": "generated/errtol_1836/inputs/et1836-pilot-fresh-en0-1-0-plant-exact.json",
+            "sha256": "15bf79302b21b8e0a87aa4f5d8958b9a81fab3ae30754156ede7bdcd7f610c1a"
+          },
+          "internal_cpu_seconds": 139.839472,
+          "output": {
+            "bytes": 41731,
+            "path": "generated/errtol_1836/workers/et1836-pilot-fresh-en0-1-0-plant-exact.json",
+            "sha256": "74fb7ef5784bf09b3f0cde48ef09eb00e10d308ada9afe6c2eadd28fd9bc5a4d"
+          },
+          "proof": null,
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 161.916437,
+            "cap_cpu_seconds": 159.4124505,
+            "cpu_seconds": 160.181751,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 259,
+            "free_bytes_before": 124518400000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=159.412451",
+            "log": {
+              "bytes": 101,
+              "path": "generated/errtol_1836/workers/et1836-pilot-fresh-en0-1-0-plant-exact.1795697628412569000.log",
+              "sha256": "73ebbd7044f58980e39b31bb0cee1f657ea4781a19e32ac940d490cf729fd5cb"
+            },
+            "peak_rss_bytes": 5632999424,
+            "peak_sampled_lifetime_footprint_bytes": 3218084256,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "plant_tolerant": {
+          "cpu_seconds": 22.209936,
+          "grade": {
+            "correct_letters": 1027,
+            "decoded": 1027,
+            "exact_key": false,
+            "expected_misreads": [
+              [
+                4,
+                18
+              ]
+            ],
+            "expected_terminals": [],
+            "located": true,
+            "replays_clean_cipher": true
+          },
+          "input": {
+            "bytes": 78792,
+            "path": "generated/errtol_1836/inputs/et1836-pilot-fresh-en0-1-0-plant-tolerant.json",
+            "sha256": "15bf79302b21b8e0a87aa4f5d8958b9a81fab3ae30754156ede7bdcd7f610c1a"
+          },
+          "internal_cpu_seconds": 14.063293,
+          "output": {
+            "bytes": 48880,
+            "path": "generated/errtol_1836/workers/et1836-pilot-fresh-en0-1-0-plant-tolerant.json",
+            "sha256": "e8bcadd21d68dd448d0572449c74b6425d622e6eaafc14e9719fa7a0221fd556"
+          },
+          "proof": {
+            "misreads": [
+              [
+                4,
+                18
+              ]
+            ],
+            "replay": {
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "terminals": []
+          },
+          "status": "LEGAL_KEY",
+          "timing": {
+            "awake_seconds": 22.717478,
+            "cap_cpu_seconds": 318.824901,
+            "cpu_seconds": 22.209936,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 37,
+            "free_bytes_before": 124518400000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=318.824901",
+            "log": {
+              "bytes": 101,
+              "path": "generated/errtol_1836/workers/et1836-pilot-fresh-en0-1-0-plant-tolerant.1795697790344708000.log",
+              "sha256": "dcbfe15d25ba2423be1ca005a23fb9ff01fcf7a240fa446fb398ff6a75323025"
+            },
+            "peak_rss_bytes": 613105664,
+            "peak_sampled_lifetime_footprint_bytes": 447054784,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "budget": 318.824901,
+      "clean_reader_cpu": 106.274967,
+      "deck": "fresh-en0",
+      "draw": 0,
+      "kind": 1,
+      "seeded_changes": {
+        "plant": [
+          [
+            4,
+            18,
+            42,
+            37
+          ]
+        ]
+      },
+      "supply": 1027
+    },
+    "pilot-fresh-fi0-1-0": {
+      "arms": {
+        "plant_exact": {
+          "cpu_seconds": 99.365667,
+          "grade": null,
+          "input": {
+            "bytes": 78862,
+            "path": "generated/errtol_1836/inputs/et1836-pilot-fresh-fi0-1-0-plant-exact.json",
+            "sha256": "af2c3e25c511a645a2ab13a933dcdbe9d5b99922470a474514adfcacf6ad5073"
+          },
+          "internal_cpu_seconds": 87.617654,
+          "output": {
+            "bytes": 41130,
+            "path": "generated/errtol_1836/workers/et1836-pilot-fresh-fi0-1-0-plant-exact.json",
+            "sha256": "c6fda5048fb2c3079216efcd7ba3c4023ba3b9f1b5e221d48ba06a73a816a5dc"
+          },
+          "proof": null,
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 100.953888,
+            "cap_cpu_seconds": 98.832279,
+            "cpu_seconds": 99.365667,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 165,
+            "free_bytes_before": 124518400000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=98.832279",
+            "log": {
+              "bytes": 100,
+              "path": "generated/errtol_1836/workers/et1836-pilot-fresh-fi0-1-0-plant-exact.1795697813077870000.log",
+              "sha256": "c499bdcb309119463fc7dd8a35876556c8d7b90aaf85641196aa5a5dce1dbee3"
+            },
+            "peak_rss_bytes": 4041146368,
+            "peak_sampled_lifetime_footprint_bytes": 2905525608,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "plant_tolerant": {
+          "cpu_seconds": 18.670538,
+          "grade": {
+            "correct_letters": 1027,
+            "decoded": 1027,
+            "exact_key": false,
+            "expected_misreads": [
+              [
+                5,
+                50
+              ]
+            ],
+            "expected_terminals": [],
+            "located": true,
+            "replays_clean_cipher": true
+          },
+          "input": {
+            "bytes": 78862,
+            "path": "generated/errtol_1836/inputs/et1836-pilot-fresh-fi0-1-0-plant-tolerant.json",
+            "sha256": "af2c3e25c511a645a2ab13a933dcdbe9d5b99922470a474514adfcacf6ad5073"
+          },
+          "internal_cpu_seconds": 9.733992,
+          "output": {
+            "bytes": 43642,
+            "path": "generated/errtol_1836/workers/et1836-pilot-fresh-fi0-1-0-plant-tolerant.json",
+            "sha256": "712e662ba541f3481518d2c3e30429c4b2798a212eb19a669545200acfa5ce36"
+          },
+          "proof": {
+            "misreads": [
+              [
+                5,
+                50
+              ]
+            ],
+            "replay": {
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "terminals": []
+          },
+          "status": "LEGAL_KEY",
+          "timing": {
+            "awake_seconds": 19.142012,
+            "cap_cpu_seconds": 197.664558,
+            "cpu_seconds": 18.670538,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 32,
+            "free_bytes_before": 124518400000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=197.664558",
+            "log": {
+              "bytes": 101,
+              "path": "generated/errtol_1836/workers/et1836-pilot-fresh-fi0-1-0-plant-tolerant.1795697914046419000.log",
+              "sha256": "327e94ff9448091410d5b5e01fa0d2d65d64d91da7baab3f0104f964f2123981"
+            },
+            "peak_rss_bytes": 487129088,
+            "peak_sampled_lifetime_footprint_bytes": 321094496,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "budget": 197.664558,
+      "clean_reader_cpu": 65.888186,
+      "deck": "fresh-fi0",
+      "draw": 0,
+      "kind": 1,
+      "seeded_changes": {
+        "plant": [
+          [
+            5,
+            50,
+            80,
+            82
+          ]
+        ]
+      },
+      "supply": 1027
+    }
+  },
+  "remaining_awake_seconds": 9670.572,
+  "status": "PASS",
+  "utc": "2026-11-26T12:58:53.442+00:00",
+  "working_supply": 1027
+}

@@ -1,0 +1,22 @@
+{
+  "solver": "L1249 letter-unit deck reader with guarded glyph erasures, 83 cards and 27 sites withheld",
+  "base_reader_version": "c97c7f58c",
+  "tolerance_protocol_version": "e396e8065",
+  "supplied_letters": 1027,
+  "tolerated_misreads": {
+    "body_limit": 3,
+    "separate_out_of_deck_terminal_per_message": 1,
+    "original_ciphertext_replays_out_of_8_by_body_error_count": [6, 6, 8, 8],
+    "original_ciphertext_replays_out_of_8_with_extra_terminal": 6,
+    "exact_planted_keys": 0
+  },
+  "budget": {
+    "worker_limit": 1,
+    "tolerant": "3 times the deck's clean reader CPU, at most 900 seconds",
+    "tested_tolerant_reader_cpu_seconds": [174.174357, 350.610489],
+    "exact_control": "1.5 times the deck's clean reader CPU, at most 300 seconds"
+  },
+  "matched_nulls": {"accepted": 0, "proved_keyless": 78, "unresolved": 2},
+  "strict_target": "Failed",
+  "receipt": "results/errtol_1836_20261126/STAGE3.json"
+}

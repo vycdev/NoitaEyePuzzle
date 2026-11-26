@@ -1,0 +1,689 @@
+{
+  "awake_seconds": 10217.121,
+  "cases": {
+    "rung840-fresh-fi0-1-0": {
+      "arms": {
+        "plant_exact": {
+          "cpu_seconds": 8.52217,
+          "input": {
+            "bytes": 79305,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi0-1-0-plant-exact.json",
+            "sha256": "875f67ed24d133c56194a22563e52b2c9bd179f78724f38968d2d21c569beafe"
+          },
+          "internal_cpu_seconds": 0.008228,
+          "output": {
+            "bytes": 3435,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-1-0-plant-exact.json",
+            "sha256": "a9d0ea0a99563ef338f33b1d7bd45630975ff88cadb1502741cc1cd997518adb"
+          },
+          "proof": null,
+          "status": "PROVED_KEYLESS",
+          "timing": {
+            "awake_seconds": 9.095103,
+            "cap_cpu_seconds": 98.832279,
+            "cpu_seconds": 8.52217,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 15,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=98.832279",
+            "log": {
+              "bytes": 100,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-1-0-plant-exact.1795703687536590000.log",
+              "sha256": "c499bdcb309119463fc7dd8a35876556c8d7b90aaf85641196aa5a5dce1dbee3"
+            },
+            "peak_rss_bytes": 156221440,
+            "peak_sampled_lifetime_footprint_bytes": 115294808,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        },
+        "plant_tolerant": {
+          "cpu_seconds": 37.438378,
+          "input": {
+            "bytes": 79305,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi0-1-0-plant-tolerant.json",
+            "sha256": "875f67ed24d133c56194a22563e52b2c9bd179f78724f38968d2d21c569beafe"
+          },
+          "internal_cpu_seconds": 28.961146,
+          "output": {
+            "bytes": 40972,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-1-0-plant-tolerant.json",
+            "sha256": "de42c01dde03b09924636d02436d78f06b365416f6f730765c43293f8913cc28"
+          },
+          "proof": {
+            "misreads": [
+              [
+                5,
+                1
+              ]
+            ],
+            "replay": {
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "terminals": []
+          },
+          "status": "LEGAL_KEY",
+          "timing": {
+            "awake_seconds": 38.103692,
+            "cap_cpu_seconds": 197.664558,
+            "cpu_seconds": 37.438378,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 62,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=197.664558",
+            "log": {
+              "bytes": 101,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-1-0-plant-tolerant.1795703696645311000.log",
+              "sha256": "327e94ff9448091410d5b5e01fa0d2d65d64d91da7baab3f0104f964f2123981"
+            },
+            "peak_rss_bytes": 1368948736,
+            "peak_sampled_lifetime_footprint_bytes": 1017628088,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "budget": 197.664558,
+      "clean_reader_cpu": 65.888186,
+      "deck": "fresh-fi0",
+      "draw": 0,
+      "kind": 1,
+      "seeded_changes": {
+        "plant": [
+          [
+            5,
+            1,
+            82,
+            77
+          ]
+        ]
+      },
+      "supply": 840
+    },
+    "rung840-fresh-fi0-1-1": {
+      "arms": {
+        "plant_exact": {
+          "cpu_seconds": 99.276992,
+          "input": {
+            "bytes": 79305,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi0-1-1-plant-exact.json",
+            "sha256": "eb30dfef350edef214eac103b6d1173da19bf0a3347a5d8b466e99a9881992f5"
+          },
+          "internal_cpu_seconds": 84.122349,
+          "output": {
+            "bytes": 40849,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-1-1-plant-exact.json",
+            "sha256": "7813f9e6318472bf267ff08655ca76d9986a5a0b14c66f6869cf6c007dc19ea0"
+          },
+          "proof": null,
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 100.448153,
+            "cap_cpu_seconds": 98.832279,
+            "cpu_seconds": 99.276992,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 160,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=98.832279",
+            "log": {
+              "bytes": 100,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-1-1-plant-exact.1795704788454060000.log",
+              "sha256": "c499bdcb309119463fc7dd8a35876556c8d7b90aaf85641196aa5a5dce1dbee3"
+            },
+            "peak_rss_bytes": 3534045184,
+            "peak_sampled_lifetime_footprint_bytes": 2405223448,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "plant_tolerant": {
+          "cpu_seconds": 40.533545,
+          "input": {
+            "bytes": 79305,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi0-1-1-plant-tolerant.json",
+            "sha256": "eb30dfef350edef214eac103b6d1173da19bf0a3347a5d8b466e99a9881992f5"
+          },
+          "internal_cpu_seconds": 31.932335,
+          "output": {
+            "bytes": 41401,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-1-1-plant-tolerant.json",
+            "sha256": "9f6d39d32acbd3b8ab94ca4f1b13d7006012f917cdba68ddb0314025ed24dab2"
+          },
+          "proof": {
+            "misreads": [
+              [
+                6,
+                43
+              ]
+            ],
+            "replay": {
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "terminals": []
+          },
+          "status": "LEGAL_KEY",
+          "timing": {
+            "awake_seconds": 41.574264,
+            "cap_cpu_seconds": 197.664558,
+            "cpu_seconds": 40.533545,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 67,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=197.664558",
+            "log": {
+              "bytes": 101,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-1-1-plant-tolerant.1795704888919613000.log",
+              "sha256": "327e94ff9448091410d5b5e01fa0d2d65d64d91da7baab3f0104f964f2123981"
+            },
+            "peak_rss_bytes": 1631977472,
+            "peak_sampled_lifetime_footprint_bytes": 1041827472,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "budget": 197.664558,
+      "clean_reader_cpu": 65.888186,
+      "deck": "fresh-fi0",
+      "draw": 1,
+      "kind": 1,
+      "seeded_changes": {
+        "plant": [
+          [
+            6,
+            43,
+            77,
+            82
+          ]
+        ]
+      },
+      "supply": 840
+    },
+    "rung840-fresh-fi0-2-0": {
+      "arms": {
+        "plant_exact": {
+          "cpu_seconds": 99.297571,
+          "input": {
+            "bytes": 79305,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi0-2-0-plant-exact.json",
+            "sha256": "2568eebf8072a4fd765ffdd3ee5802a23a80e9f634d608fc457d8fdf626383ed"
+          },
+          "internal_cpu_seconds": 90.242579,
+          "output": {
+            "bytes": 42374,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-2-0-plant-exact.json",
+            "sha256": "a58f8913392bf7437b14f1656dbaea6b97faae0ff4bb8919e786853adaf1ec78"
+          },
+          "proof": null,
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 100.333516,
+            "cap_cpu_seconds": 98.832279,
+            "cpu_seconds": 99.297571,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 164,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=98.832279",
+            "log": {
+              "bytes": 100,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-2-0-plant-exact.1795704234714857000.log",
+              "sha256": "c499bdcb309119463fc7dd8a35876556c8d7b90aaf85641196aa5a5dce1dbee3"
+            },
+            "peak_rss_bytes": 3389210624,
+            "peak_sampled_lifetime_footprint_bytes": 2307771296,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "plant_tolerant": {
+          "cpu_seconds": 188.821861,
+          "input": {
+            "bytes": 79305,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi0-2-0-plant-tolerant.json",
+            "sha256": "2568eebf8072a4fd765ffdd3ee5802a23a80e9f634d608fc457d8fdf626383ed"
+          },
+          "internal_cpu_seconds": 180.301631,
+          "output": {
+            "bytes": 62476,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-2-0-plant-tolerant.json",
+            "sha256": "2c4ffc9097ca87565328121d6dfd80f22d2ffb8eeedac0f4e2550d48c6c6e9ce"
+          },
+          "proof": {
+            "misreads": [
+              [
+                7,
+                45
+              ]
+            ],
+            "replay": {
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "terminals": []
+          },
+          "status": "LEGAL_KEY",
+          "timing": {
+            "awake_seconds": 190.575251,
+            "cap_cpu_seconds": 197.664558,
+            "cpu_seconds": 188.821861,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 304,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=197.664558",
+            "log": {
+              "bytes": 101,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-2-0-plant-tolerant.1795704335063034000.log",
+              "sha256": "327e94ff9448091410d5b5e01fa0d2d65d64d91da7baab3f0104f964f2123981"
+            },
+            "peak_rss_bytes": 2942238720,
+            "peak_sampled_lifetime_footprint_bytes": 1594542768,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "budget": 197.664558,
+      "clean_reader_cpu": 65.888186,
+      "deck": "fresh-fi0",
+      "draw": 0,
+      "kind": 2,
+      "seeded_changes": {
+        "plant": [
+          [
+            7,
+            45,
+            67,
+            66
+          ],
+          [
+            8,
+            94,
+            22,
+            17
+          ]
+        ]
+      },
+      "supply": 840
+    },
+    "rung840-fresh-fi0-2-1": {
+      "arms": {
+        "plant_exact": {
+          "cpu_seconds": 28.550002,
+          "input": {
+            "bytes": 79305,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi0-2-1-plant-exact.json",
+            "sha256": "4b21d615f03d499763c8211af1bca6a4637aa1844a94938be3d441e0e63346bf"
+          },
+          "internal_cpu_seconds": null,
+          "output": null,
+          "proof": null,
+          "status": "SESSION_LIMIT",
+          "timing": {
+            "awake_seconds": 28.844355,
+            "cap_cpu_seconds": 98.832279,
+            "cpu_seconds": 28.550002,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 47,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=98.832279",
+            "log": {
+              "bytes": 100,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi0-2-1-plant-exact.1795705192316912000.log",
+              "sha256": "c499bdcb309119463fc7dd8a35876556c8d7b90aaf85641196aa5a5dce1dbee3"
+            },
+            "peak_rss_bytes": 885194752,
+            "peak_sampled_lifetime_footprint_bytes": 844498024,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": -9,
+            "status": "SESSION_LIMIT"
+          }
+        }
+      },
+      "budget": 197.664558,
+      "clean_reader_cpu": 65.888186,
+      "deck": "fresh-fi0",
+      "draw": 1,
+      "kind": 2,
+      "seeded_changes": {
+        "plant": [
+          [
+            2,
+            44,
+            21,
+            71
+          ],
+          [
+            7,
+            25,
+            51,
+            52
+          ]
+        ]
+      },
+      "supply": 840
+    },
+    "rung840-fresh-fi1-1-0": {
+      "arms": {
+        "plant_exact": {
+          "cpu_seconds": 87.482827,
+          "input": {
+            "bytes": 79075,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi1-1-0-plant-exact.json",
+            "sha256": "940b867c5f27d8467ccc5a43684fd0c92ec187faea079e637b4410878cf011f3"
+          },
+          "internal_cpu_seconds": 65.123271,
+          "output": {
+            "bytes": 39473,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-1-0-plant-exact.json",
+            "sha256": "38072f06bce158533dcafe7c525c0fe40df6a3629179483876909a0bf77ae28f"
+          },
+          "proof": null,
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 88.531127,
+            "cap_cpu_seconds": 87.0871785,
+            "cpu_seconds": 87.482827,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 142,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=87.087178",
+            "log": {
+              "bytes": 100,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-1-0-plant-exact.1795703972440068000.log",
+              "sha256": "4696651d27b556ceef4d9af584b9eed4226df3459bed1e00136e6e8c741fbc10"
+            },
+            "peak_rss_bytes": 3278389248,
+            "peak_sampled_lifetime_footprint_bytes": 2218937200,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "plant_tolerant": {
+          "cpu_seconds": 171.455446,
+          "input": {
+            "bytes": 79075,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi1-1-0-plant-tolerant.json",
+            "sha256": "940b867c5f27d8467ccc5a43684fd0c92ec187faea079e637b4410878cf011f3"
+          },
+          "internal_cpu_seconds": 163.21197,
+          "output": {
+            "bytes": 825,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-1-0-plant-tolerant.json",
+            "sha256": "e2196b210cbd9812b9c8216e908430f6fc9625d208f24e35293af0f2e5aa60cc"
+          },
+          "proof": null,
+          "status": "SEARCH_CAP",
+          "timing": {
+            "awake_seconds": 173.714533,
+            "cap_cpu_seconds": 174.174357,
+            "cpu_seconds": 171.455446,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 280,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=174.174357",
+            "log": {
+              "bytes": 101,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-1-0-plant-tolerant.1795704060985100000.log",
+              "sha256": "039cce7c55a1c29b8087629e4b7ff35f5951492fe97a86da1882c3ff3a84ff4e"
+            },
+            "peak_rss_bytes": 2725216256,
+            "peak_sampled_lifetime_footprint_bytes": 1683704256,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "budget": 174.174357,
+      "clean_reader_cpu": 58.058119,
+      "deck": "fresh-fi1",
+      "draw": 0,
+      "kind": 1,
+      "seeded_changes": {
+        "plant": [
+          [
+            2,
+            90,
+            4,
+            79
+          ]
+        ]
+      },
+      "supply": 840
+    },
+    "rung840-fresh-fi1-1-1": {
+      "arms": {
+        "plant_exact": {
+          "cpu_seconds": 87.487865,
+          "input": {
+            "bytes": 79074,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi1-1-1-plant-exact.json",
+            "sha256": "5657c41a8876eafd33213f9d2d5e3e77fd89f63d5e68b1c053bda127db436255"
+          },
+          "internal_cpu_seconds": 67.747286,
+          "output": {
+            "bytes": 40258,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-1-1-plant-exact.json",
+            "sha256": "031d1173cdf5324748f13e8071a711961ac6548e0f2ed6f3488a255a150e595a"
+          },
+          "proof": null,
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 88.691096,
+            "cap_cpu_seconds": 87.0871785,
+            "cpu_seconds": 87.487865,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 145,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=87.087178",
+            "log": {
+              "bytes": 100,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-1-1-plant-exact.1795704930514449000.log",
+              "sha256": "4696651d27b556ceef4d9af584b9eed4226df3459bed1e00136e6e8c741fbc10"
+            },
+            "peak_rss_bytes": 3252797440,
+            "peak_sampled_lifetime_footprint_bytes": 2209106800,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "plant_tolerant": {
+          "cpu_seconds": 171.837986,
+          "input": {
+            "bytes": 79074,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi1-1-1-plant-tolerant.json",
+            "sha256": "5657c41a8876eafd33213f9d2d5e3e77fd89f63d5e68b1c053bda127db436255"
+          },
+          "internal_cpu_seconds": 163.217965,
+          "output": {
+            "bytes": 20764,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-1-1-plant-tolerant.json",
+            "sha256": "16a12596f7105cad2cba959ad18d628f1d8747eef42ca41678653b6ea32a3356"
+          },
+          "proof": null,
+          "status": "SEARCH_CAP",
+          "timing": {
+            "awake_seconds": 173.077162,
+            "cap_cpu_seconds": 174.174357,
+            "cpu_seconds": 171.837986,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 281,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=174.174357",
+            "log": {
+              "bytes": 101,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-1-1-plant-tolerant.1795705019221958000.log",
+              "sha256": "039cce7c55a1c29b8087629e4b7ff35f5951492fe97a86da1882c3ff3a84ff4e"
+            },
+            "peak_rss_bytes": 2536521728,
+            "peak_sampled_lifetime_footprint_bytes": 1520257352,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "budget": 174.174357,
+      "clean_reader_cpu": 58.058119,
+      "deck": "fresh-fi1",
+      "draw": 1,
+      "kind": 1,
+      "seeded_changes": {
+        "plant": [
+          [
+            7,
+            55,
+            22,
+            20
+          ]
+        ]
+      },
+      "supply": 840
+    },
+    "rung840-fresh-fi1-2-0": {
+      "arms": {
+        "plant_exact": {
+          "cpu_seconds": 87.516364,
+          "input": {
+            "bytes": 79074,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi1-2-0-plant-exact.json",
+            "sha256": "eb92b5fb54249fe7589fcb5c00d6f932e50a1f83e01595c49155574fd1890191"
+          },
+          "internal_cpu_seconds": 75.031173,
+          "output": {
+            "bytes": 40912,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-2-0-plant-exact.json",
+            "sha256": "ca3a32de3879577a55b20c6f22caeaf2b6f6ab79eab715de5b1af4bbb2723702"
+          },
+          "proof": null,
+          "status": "CPU_CAP",
+          "timing": {
+            "awake_seconds": 88.302868,
+            "cap_cpu_seconds": 87.0871785,
+            "cpu_seconds": 87.516364,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 142,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=87.087178",
+            "log": {
+              "bytes": 100,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-2-0-plant-exact.1795704525656434000.log",
+              "sha256": "4696651d27b556ceef4d9af584b9eed4226df3459bed1e00136e6e8c741fbc10"
+            },
+            "peak_rss_bytes": 3523772416,
+            "peak_sampled_lifetime_footprint_bytes": 2344700976,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": -27,
+            "status": "CPU_CAP"
+          }
+        },
+        "plant_tolerant": {
+          "cpu_seconds": 172.249994,
+          "input": {
+            "bytes": 79074,
+            "path": "generated/errtol_1836/inputs/et1836-rung840-fresh-fi1-2-0-plant-tolerant.json",
+            "sha256": "eb92b5fb54249fe7589fcb5c00d6f932e50a1f83e01595c49155574fd1890191"
+          },
+          "internal_cpu_seconds": 163.233883,
+          "output": {
+            "bytes": 19129,
+            "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-2-0-plant-tolerant.json",
+            "sha256": "27a21bc3b646edf567b72930c35dc0723ef32c9794fede4c6731bf604eeca7a4"
+          },
+          "proof": null,
+          "status": "SEARCH_CAP",
+          "timing": {
+            "awake_seconds": 174.461446,
+            "cap_cpu_seconds": 174.174357,
+            "cpu_seconds": 172.249994,
+            "footprint_confirmed": true,
+            "footprint_limit_bytes": 5368709120,
+            "footprint_samples": 283,
+            "free_bytes_before": 123699200000,
+            "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=174.174357",
+            "log": {
+              "bytes": 101,
+              "path": "generated/errtol_1836/workers/et1836-rung840-fresh-fi1-2-0-plant-tolerant.1795704613975822000.log",
+              "sha256": "039cce7c55a1c29b8087629e4b7ff35f5951492fe97a86da1882c3ff3a84ff4e"
+            },
+            "peak_rss_bytes": 3380264960,
+            "peak_sampled_lifetime_footprint_bytes": 1603455496,
+            "peak_sampled_threads": 1,
+            "reaped": true,
+            "returncode": 0,
+            "status": "FINISHED"
+          }
+        }
+      },
+      "budget": 174.174357,
+      "clean_reader_cpu": 58.058119,
+      "deck": "fresh-fi1",
+      "draw": 0,
+      "kind": 2,
+      "seeded_changes": {
+        "plant": [
+          [
+            6,
+            65,
+            29,
+            26
+          ],
+          [
+            7,
+            88,
+            21,
+            22
+          ]
+        ]
+      },
+      "supply": 840
+    }
+  },
+  "plan_status": "AWAKE_LIMIT",
+  "remaining_awake_seconds": 2382.879,
+  "status": "SEALED_BEFORE_GRADING",
+  "unstarted": [
+    "rung840-fresh-fi1-2-1"
+  ],
+  "utc": "2026-11-26T15:00:21.168+00:00"
+}

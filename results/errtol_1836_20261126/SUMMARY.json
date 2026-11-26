@@ -1,0 +1,201 @@
+{
+  "awake_seconds": 10233.116,
+  "baseline": {
+    "rows": {
+      "1027": [
+        {
+          "correct": 1027,
+          "cpu_seconds": 106.274967,
+          "deck": "fresh-en0",
+          "exact_text": true,
+          "key_differences": {
+            "T": 3,
+            "q": 0,
+            "sites": 1
+          },
+          "status": "LEGAL_KEY"
+        },
+        {
+          "correct": 1027,
+          "cpu_seconds": 116.870163,
+          "deck": "fresh-en1",
+          "exact_text": true,
+          "key_differences": {
+            "T": 3,
+            "q": 0,
+            "sites": 2
+          },
+          "status": "LEGAL_KEY"
+        },
+        {
+          "correct": 1027,
+          "cpu_seconds": 65.888186,
+          "deck": "fresh-fi0",
+          "exact_text": true,
+          "key_differences": {
+            "T": 8,
+            "q": 0,
+            "sites": 6
+          },
+          "status": "LEGAL_KEY"
+        },
+        {
+          "correct": 1027,
+          "cpu_seconds": 58.058119,
+          "deck": "fresh-fi1",
+          "exact_text": true,
+          "key_differences": {
+            "T": 5,
+            "q": 0,
+            "sites": 5
+          },
+          "status": "LEGAL_KEY"
+        }
+      ],
+      "960": [
+        {
+          "correct": 1026,
+          "cpu_seconds": 114.291442,
+          "deck": "fresh-en0",
+          "exact_text": false,
+          "key_differences": {
+            "T": 3,
+            "q": 0,
+            "sites": 1
+          },
+          "status": "LEGAL_KEY"
+        }
+      ]
+    },
+    "status": "AWAKE_LIMIT",
+    "working_supply": 1027
+  },
+  "remaining_awake_seconds": 2366.884,
+  "stage2": {
+    "cases": 2,
+    "exact_key_draws_per_deck": {},
+    "independently_replayed_disjoint_proofs": 0,
+    "median_cpu_ratio_by_cell": {
+      "1": 0.2461762948156184
+    },
+    "median_replayed_to_clean_cpu_ratio": 0.2461762948156184,
+    "median_tolerant_to_clean_cpu_ratio": 0.2461762948156184,
+    "status": "PASS",
+    "supply": 1027,
+    "totals": {
+      "1": {
+        "located": 2,
+        "plant_exact/CPU_CAP": 2,
+        "plant_tolerant/LEGAL_KEY": 2,
+        "replays_original": 2
+      }
+    }
+  },
+  "stage3": {
+    "cases": 40,
+    "exact_key_draws_per_deck": {},
+    "independently_replayed_disjoint_proofs": 78,
+    "median_cpu_ratio_by_cell": {
+      "0": 0.23862320012313157,
+      "1": 0.29347341975650765,
+      "2": 0.266531110242444,
+      "3": 0.22196634842881613,
+      "terminal": 0.20823292552427186
+    },
+    "median_replayed_to_clean_cpu_ratio": 0.22819901314626467,
+    "median_tolerant_to_clean_cpu_ratio": 0.254778405755791,
+    "status": "COMPLETE",
+    "supply": 1027,
+    "totals": {
+      "0": {
+        "located": 6,
+        "plant_exact/LEGAL_KEY": 8,
+        "plant_tolerant/LEGAL_KEY": 6,
+        "plant_tolerant/SEARCH_CAP": 2,
+        "replays_original": 6,
+        "wrong_book_window_tolerant/PROVED_KEYLESS": 8,
+        "wrong_key_tolerant/PROVED_KEYLESS": 8
+      },
+      "1": {
+        "independent_exact_impossibility_proofs": 2,
+        "located": 6,
+        "plant_exact/CANDIDATES_EXHAUSTED": 2,
+        "plant_exact/CPU_CAP": 4,
+        "plant_exact/PROVED_KEYLESS": 2,
+        "plant_tolerant/LEGAL_KEY": 7,
+        "plant_tolerant/SEARCH_CAP": 1,
+        "replays_original": 6,
+        "spurious_erasures": 2,
+        "trials_with_spurious_erasures": 1,
+        "wrong_book_window_tolerant/PROVED_KEYLESS": 7,
+        "wrong_book_window_tolerant/SEARCH_CAP": 1,
+        "wrong_key_tolerant/PROVED_KEYLESS": 8
+      },
+      "2": {
+        "independent_exact_impossibility_proofs": 6,
+        "located": 8,
+        "plant_exact/CANDIDATES_EXHAUSTED": 1,
+        "plant_exact/CPU_CAP": 2,
+        "plant_exact/PROVED_KEYLESS": 5,
+        "plant_tolerant/LEGAL_KEY": 8,
+        "replays_original": 8,
+        "wrong_book_window_tolerant/PROVED_KEYLESS": 8,
+        "wrong_key_tolerant/PROVED_KEYLESS": 8
+      },
+      "3": {
+        "independent_exact_impossibility_proofs": 6,
+        "located": 8,
+        "plant_exact/CPU_CAP": 6,
+        "plant_exact/PROVED_KEYLESS": 2,
+        "plant_tolerant/LEGAL_KEY": 8,
+        "replays_original": 8,
+        "wrong_book_window_tolerant/PROVED_KEYLESS": 7,
+        "wrong_book_window_tolerant/SEARCH_CAP": 1,
+        "wrong_key_tolerant/PROVED_KEYLESS": 8
+      },
+      "terminal": {
+        "located": 6,
+        "plant_exact/PROVED_KEYLESS": 8,
+        "plant_tolerant/LEGAL_KEY": 6,
+        "plant_tolerant/SEARCH_CAP": 2,
+        "replays_original": 6,
+        "wrong_book_window_tolerant/PROVED_KEYLESS": 8,
+        "wrong_key_tolerant/PROVED_KEYLESS": 8
+      }
+    }
+  },
+  "stage4": {
+    "cases": 7,
+    "exact_key_draws_per_deck": {},
+    "independently_replayed_disjoint_proofs": 0,
+    "median_cpu_ratio_by_cell": {
+      "1": 1.7841779960008144,
+      "2": 2.9163234577112167
+    },
+    "median_replayed_to_clean_cpu_ratio": 0.5916988138055583,
+    "median_tolerant_to_clean_cpu_ratio": 2.9094807627213912,
+    "status": "AWAKE_LIMIT",
+    "supply": 840,
+    "totals": {
+      "1": {
+        "independent_exact_impossibility_proofs": 1,
+        "located": 2,
+        "plant_exact/CPU_CAP": 3,
+        "plant_exact/PROVED_KEYLESS": 1,
+        "plant_tolerant/LEGAL_KEY": 2,
+        "plant_tolerant/SEARCH_CAP": 2,
+        "replays_original": 2
+      },
+      "2": {
+        "independent_exact_impossibility_proofs": 1,
+        "plant_exact/CPU_CAP": 2,
+        "plant_exact/SESSION_LIMIT": 1,
+        "plant_tolerant/LEGAL_KEY": 1,
+        "plant_tolerant/SEARCH_CAP": 1,
+        "trials_with_missed_errors": 1
+      }
+    }
+  },
+  "status": "VERIFIED",
+  "utc": "2026-11-26T15:00:37.162+00:00"
+}
