@@ -1,0 +1,65 @@
+{
+  "artifacts": [
+    {
+      "bytes": 5357,
+      "path": "scripts/ps1877_kernel.py",
+      "sha256": "fb8763df8d87219217a29a387d43b372948e9f538188bf25cfad18463820f310"
+    },
+    {
+      "bytes": 15352,
+      "path": "scripts/ps1877_practice.py",
+      "sha256": "a0d043d2ab5eec034620d26a35a57e55a7a0c2cfc793610c0adf621e60c34231"
+    },
+    {
+      "bytes": 5260,
+      "path": "scripts/ps1877_receipts.py",
+      "sha256": "c97e5ebc6d208202a54ba5c77ce97fc2ecd0aaeb6477f05e48a9a62c4de46843"
+    },
+    {
+      "bytes": 23586,
+      "path": "scripts/ps1877_scan.py",
+      "sha256": "5a54a73f4ad6bc0d18621906caa62c36d769f74890dde3f3cd113fbf4880f815"
+    },
+    {
+      "bytes": 8398,
+      "path": "scripts/ps1877_sources.py",
+      "sha256": "1272b7f97c64b2de0739a97cafce547a266faf9febc7176e10f79cfa73e869cc"
+    }
+  ],
+  "cases": 8,
+  "execution_engine": "Single-thread C++ postings and projection kernels; exact literal verification at accepted leaves.",
+  "grading": "At least 7/8 per law. A hit requires that all nine planted starts, with all their detected full literal windows, occur in the pre-grade factorized catalog and that the bounded scanner witnesses at least as many full windows. Catalog membership measures recall of alternatives.",
+  "laws": [
+    "L1249",
+    "W4",
+    "C0nd"
+  ],
+  "oracle": {
+    "bounded_intervals_checked": 90,
+    "exhaustive_cases": 90
+  },
+  "recipes": "Two fixed draws per held-out edition. Each has nine word-start passages and five real repeat copies in the detector's fork-plus-one / passage-end class. Treat every detection in that observable class as scanner input.",
+  "seed_namespace": "Noita/1877/v1",
+  "sources": [
+    {
+      "edition": "PG19",
+      "layout": "held-out continuous Gutenberg body",
+      "sha256": "3f8e95a143fe9d0626d25150f3b923287a6c0c59160f607a21d1a74f87cdbfd2"
+    },
+    {
+      "edition": "PG3152",
+      "layout": "held-out continuous Gutenberg body",
+      "sha256": "f22afc6eec2a019baa536444af74f5e02d0ac1b74412fa7d36a0179713cfd8be"
+    },
+    {
+      "edition": "PG45985",
+      "layout": "held-out continuous Gutenberg body",
+      "sha256": "423e90ec024f6ff8610155d0e23d845b7c02f0e1017a340cb9c5045bc46545c8"
+    },
+    {
+      "edition": "PG49600",
+      "layout": "held-out continuous Gutenberg body",
+      "sha256": "c97c20822936795f4d55fc2c7358976e5431644f22e9793bae99bdb144e0e288"
+    }
+  ]
+}
