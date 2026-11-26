@@ -1,0 +1,104 @@
+{
+  "awake_seconds": 427.132,
+  "budget": {
+    "hard_awake_seconds": 10800,
+    "measured_stage0_and_stage1_cpu_seconds": 63.87596,
+    "reader_cpu_seconds_per_case": 1500,
+    "reader_cpu_seconds_spent": 0,
+    "worker_processes": 1
+  },
+  "cards": 83,
+  "date": "2026-11-26",
+  "fresh_deck": "not run",
+  "frozen_reader": "5abe84da8baecad047673c88c349cb37cb382535",
+  "qualified_decks": 1,
+  "regenerate": "~/eyeloop/venv/bin/python -B scripts/rc1879_run.py stage1",
+  "remaining_awake_seconds": 10372.868,
+  "repaired_recall": {
+    "en0": {
+      "correct": 16,
+      "equivalent_only": 2,
+      "equivalent_only_letters": [
+        9,
+        25
+      ],
+      "missing_letters": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        11,
+        15,
+        16,
+        21,
+        23,
+        24
+      ],
+      "raw": 14,
+      "total": 27
+    },
+    "en1": {
+      "correct": 20,
+      "equivalent_only": 1,
+      "equivalent_only_letters": [
+        23
+      ],
+      "missing_letters": [
+        9,
+        12,
+        15,
+        16,
+        21,
+        22,
+        25
+      ],
+      "raw": 19,
+      "total": 27
+    },
+    "fi0": {
+      "correct": 27,
+      "equivalent_only": 8,
+      "equivalent_only_letters": [
+        1,
+        2,
+        3,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "missing_letters": [],
+      "raw": 19,
+      "total": 27
+    }
+  },
+  "required_decks": 2,
+  "scratch_manifest": [
+    {
+      "bytes": 239,
+      "path": "results/recall_1879_20261126/generated/rc1879_en0_additions.json",
+      "sha256": "9d7325207538b542480af542b4e547203ccfce76c73cd3704a66bf9c56a3a1b6"
+    },
+    {
+      "bytes": 239,
+      "path": "results/recall_1879_20261126/generated/rc1879_en1_additions.json",
+      "sha256": "9d7325207538b542480af542b4e547203ccfce76c73cd3704a66bf9c56a3a1b6"
+    },
+    {
+      "bytes": 239,
+      "path": "results/recall_1879_20261126/generated/rc1879_fi0_additions.json",
+      "sha256": "9d7325207538b542480af542b4e547203ccfce76c73cd3704a66bf9c56a3a1b6"
+    }
+  ],
+  "solver": "Exact single-row replacements over the 1870 L1249 shortlists",
+  "solver_version": "ce71a1403e803aefb823323b22363084e7b618c7",
+  "stage2_keys": 0,
+  "stage2_reader_cases_run": 0,
+  "status": "RECALL_BELOW_BAR",
+  "step": 1879,
+  "supplied_letters": 600,
+  "supplied_sites": 27,
+  "utc": "2026-11-26T23:13:49.134+00:00"
+}

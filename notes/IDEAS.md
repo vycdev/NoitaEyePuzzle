@@ -1,3 +1,23 @@
+<!-- BEGIN_RECALL_1879 -->
+## Daily summary — November 26, 2026 UTC, step 1879
+
+We gave full credit to different card moves when they produced the same nine messages with the original text and starting deck.
+Then we tried changing one move at a time on three practice puzzles with 600 letters supplied.
+The repair added no candidates, and the existing lists covered 16 of 27, 20 of 27 and 27 of 27 moves after giving equivalent moves credit.
+Only the Finnish puzzle reached the required coverage, so the reading trials stayed closed and no new readable text appeared.
+A follow-up can use the supplied letters to identify groups of moves that need to change together.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1879-SCORE / 1 | Give each differing move row credit when it exactly reproduces all nine messages with the original text, starting deck and other rows. | L1249 raw 13/9/10 and replay-scored 11/8/2. W4 raw 13/13/9 and replay-scored 11/12/1. Deck order EN0, EN1, FI0. [Scores](../results/recall_1879_20261126/rc1879_stage1.json) |
+| 1879-RECALL / 1 | Add all legal single-row changes that fit the supplied prefixes across the archived starts, then require 98% recall on two decks before reading. | BELOW RECALL BAR. Zero additions across 56 schedules. Raw recall 14/19/19, replay-scored 16/20/27 out of 27. All 75 exhaustive toy comparisons passed. The reader, shuffle and fresh draw stayed closed. [Report](RECALL_20261126.md) |
+
+| Tracked number | Supplied letters and result | Budget |
+| --- | --- | --- |
+| 1879 · Exact one-row recall repair, frozen L1249 reader 5abe84da8 | 600/1,027 with 27 sites supplied. One of three decks met 98% row recall. Zero reader calls. | 1,500 CPU s reserved per reader case, 0 spent. Verification and enumeration used 63.88 CPU s. [Receipt](../results/recall_1879_20261126/rc1879_tracked_row.json) |
+
+<!-- END_RECALL_1879 -->
+
 <!-- BEGIN_IDFLOOR_1878 -->
 ## Daily summary — November 26, 2026 UTC, step 1878
 
