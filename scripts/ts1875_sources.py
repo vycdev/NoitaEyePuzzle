@@ -1,6 +1,7 @@
 """Pin public editions and cut natural, locally printed unit boundaries."""
 
 from dataclasses import dataclass
+from functools import lru_cache
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -12,6 +13,7 @@ from zipfile import ZipFile
 
 from bs4 import BeautifulSoup
 
+from ts1875_liturgy import prayer_blocks
 from ts1875_stage0 import WORK, pin
 
 
@@ -39,15 +41,23 @@ def digest(value):
     return sha256(json.dumps(value, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
 
 
+@lru_cache(maxsize=2048)
+def normalized_char(char):
+    if char not in "åäö":
+        char = unicodedata.normalize("NFKD", char)[0]
+    return char if char in ALPHABET else " "
+
+
+ASCII_FILTER = {i: normalized_char(chr(i)) for i in range(128) if chr(i) not in ALPHABET}
+
+
 def normalize(text, mode):
     text = unicodedata.normalize("NFC", text.lower())
     text = re.sub(r"(?<=\w)[’'](?=\w)", "", text)
-    output = []
-    for char in text:
-        if char not in "åäö":
-            char = unicodedata.normalize("NFKD", char)[0]
-        output.append(char if char in ALPHABET else " ")
-    result = " ".join("".join(output).split())
+    translation = ASCII_FILTER
+    if not text.isascii():
+        translation = ASCII_FILTER | {ord(c): normalized_char(c) for c in set(text) if ord(c) > 127}
+    result = " ".join(text.translate(translation).split())
     if mode.startswith("folded"):
         result = result.translate(FOLD)
     if mode.endswith("letters"):
@@ -298,12 +308,9 @@ def main_pools(sources):
     for part in PRAYER:
         name = part.replace("/", "_")
         path = public_asset(f"prayer_{name}.html", f"https://thefpec.org/prayer-book/{part}/", sources)
-        article = BeautifulSoup(path.read_bytes(), "html.parser").find("article")
-        for i, tag in enumerate(article.find_all("p"), 1):
-            if not any("rubric" in c.lower() for el in (tag, *list(tag.parents)[:2])
-                       for c in el.get("class", [])):
-                prayer.append((f"{part}/P{i}", tag.get_text(" ", strip=True)))
-    yield Pool("Book of Common Prayer 1662, FPEC", "en", "liturgy", "non-rubric prayer and lection paragraphs", prayer)
+        prayer.extend((f"{part}/B{i}", body)
+                      for i, body in enumerate(prayer_blocks(path.read_bytes()), 1))
+    yield Pool("Book of Common Prayer 1662, FPEC", "en", "liturgy", "non-rubric prayer and lection blocks", prayer)
 
 
 def heldout_pools(sources):

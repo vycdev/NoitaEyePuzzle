@@ -4,6 +4,7 @@ from bisect import bisect_left
 from collections import defaultdict
 from functools import lru_cache
 from itertools import combinations, groupby
+from math import prod
 
 
 def forks(rows):
@@ -65,6 +66,7 @@ class Scanner:
         self.span = lru_cache(maxsize=32768)(self._span)
         self.groups = lru_cache(maxsize=32768)(self._groups)
         self.count = lru_cache(maxsize=32768)(self._count)
+        self.alternatives = lru_cache(maxsize=32768)(self._alternatives)
 
     def _span(self, prefix):
         return (bisect_left(self.words, prefix),
@@ -128,6 +130,104 @@ class Scanner:
     def rows(self, node):
         for binding in self.assignments(node):
             yield tuple(ordinal for _, ordinal in sorted(binding))
+
+    def _alternatives(self, node, prefix):
+        depth, children = node
+        result = []
+        for edges, counts in self._options(prefix, depth, children):
+            def choose(child, used, selected, sizes):
+                if child == len(children):
+                    result.append((selected, sizes, prod(sizes)))
+                    return
+                for j, edge in enumerate(edges):
+                    if not (used & (1 << j)) and counts[j][child]:
+                        choose(child + 1, used | (1 << j), selected + (edge,),
+                               sizes + (counts[j][child],))
+            choose(0, 0, (), ())
+        return tuple(result)
+
+    def unrank(self, node, rank):
+        """Read one assignment by the canonical child-edge/product rank."""
+        if not 0 <= rank < self.count(node):
+            raise IndexError(rank)
+        binding = [None] * len(leaves(node))
+
+        def visit(child, prefix, index):
+            if isinstance(child, int):
+                lo, _ = self.span(prefix)
+                binding[child] = self.ordinals[lo + index]
+                return
+            for edges, sizes, count in self.alternatives(child, prefix):
+                if index < count:
+                    for i, (sub, edge) in enumerate(zip(child[1], edges, strict=True)):
+                        digit, index = divmod(index, prod(sizes[i + 1:]))
+                        visit(sub, edge, digit)
+                    return
+                index -= count
+            raise AssertionError("Rank fell outside the subtree")
+
+        visit(node, "", rank)
+        return tuple(binding)
+
+    def anchored(self, node, rows, anchors, constraints, allowed_misses):
+        """Enumerate exact completions of fixed unit pairs with bounded score misses."""
+        members = lru_cache(maxsize=None)(leaves)
+        binding = dict(anchors)
+        own_constraints = defaultdict(list)
+        initial = [0] * len(allowed_misses)
+        for family, a, b, matches in constraints:
+            if a in anchors and b in anchors:
+                initial[family] += not matches(anchors[a], anchors[b])
+            elif a != b:
+                own_constraints[a].append((family, b, matches, False))
+                own_constraints[b].append((family, a, matches, True))
+        if any(n > cap for n, cap in zip(initial, allowed_misses, strict=True)):
+            return
+
+        @lru_cache(maxsize=None)
+        def fixed_text(child):
+            return tuple(rows[anchors[i]] for i in members(child) if i in anchors)
+
+        def visit(child, prefix, misses):
+            fixed = fixed_text(child)
+            if any(not row.startswith(prefix) for row in fixed):
+                return
+            if isinstance(child, int):
+                if child in anchors:
+                    yield misses
+                    return
+                lo, hi = self.span(prefix)
+                for i in range(lo, hi):
+                    ordinal = self.ordinals[i]
+                    updated = list(misses)
+                    for family, other, matches, reverse in own_constraints[child]:
+                        if other in binding:
+                            left, right = (binding[other], ordinal) if reverse else (ordinal, binding[other])
+                            updated[family] += not matches(left, right)
+                    if all(n <= cap for n, cap in zip(updated, allowed_misses, strict=True)):
+                        binding[child] = ordinal
+                        yield updated
+                        del binding[child]
+                return
+            depth, children = child
+            stem = fixed[0][:depth] if fixed else prefix
+            if any(not word.startswith(stem) for word in fixed):
+                return
+            order = sorted(range(len(children)), key=lambda i: -len(fixed_text(children[i])))
+            for group, options in self._options(stem, depth, children):
+                def choose(j, used, partial_misses):
+                    if j == len(order):
+                        yield partial_misses
+                        return
+                    k = order[j]
+                    for i, edge in enumerate(group):
+                        if not used & (1 << i) and options[i][k]:
+                            for updated in visit(children[k], edge, partial_misses):
+                                yield from choose(j + 1, used | (1 << i), updated)
+                yield from choose(0, 0, misses)
+
+        for _ in visit(node, "", initial):
+            yield tuple(binding[i] for i in range(len(binding)))
 
 
 def postfork_ties(rows, pairs):

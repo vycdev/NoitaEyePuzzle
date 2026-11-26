@@ -1,0 +1,117 @@
+{
+  "amendment": "The preliminary Stage 2 null census counted 36,512,028,288 assignments in the Finnish scripture letters cell and 7,038,720 in the English cell. The two workers were stopped before scoring completed. Store an exact rank catalog with sparse exhaustive qualification. Estimate distributions with fixed conditional samples. Repair the malformed prayer HTML adapter before the first target comparison. The remaining source segmentation and all their normalization hashes reproduce the first freeze.",
+  "awake_limit_seconds": 10800,
+  "code": [
+    {
+      "bytes": 11941,
+      "path": "scripts/ts1875_tree.py",
+      "sha256": "3b61f374796207892d6d1b74c1aa5b6e5ee9335834e3cb14d8c8ff97fca985b1"
+    },
+    {
+      "bytes": 14406,
+      "path": "scripts/ts1875_sources.py",
+      "sha256": "7a329594f29b2beb51101c4671a62723058b3afecc4971b9332e12ab56e82b10"
+    },
+    {
+      "bytes": 6602,
+      "path": "scripts/ts1875_stage0.py",
+      "sha256": "9e5fa429e936c203d14291f55955ca83767d3a5c856a130e68abd0da4485ea74"
+    },
+    {
+      "bytes": 7543,
+      "path": "scripts/ts1875_practice.py",
+      "sha256": "645f833ddd2f2de74a4a50c5c951a5e0358bd41814d102effcda27e70d1c7187"
+    },
+    {
+      "bytes": 6444,
+      "path": "scripts/ts1875_nulls.py",
+      "sha256": "00d873a3380bd1d8ec2bcca12e1c11cbf8403756d85ba07e0090b473ed3f41e3"
+    },
+    {
+      "bytes": 22084,
+      "path": "scripts/ts1875_run.py",
+      "sha256": "4fc0952086797e12015f952778a7b6d7dacc8edbaaf5246746989895177e8031"
+    },
+    {
+      "bytes": 1517,
+      "path": "scripts/ts1875_liturgy.py",
+      "sha256": "6a38dfee9b549590b67b573061c9a583ec137b6e061dd24eb3b58c2b8d21b15b"
+    },
+    {
+      "bytes": 4639,
+      "path": "scripts/ts1875_sparse.py",
+      "sha256": "746adb3a37165bee4fac4efaca67dde98fc04dd1d3e6b35792e186a73913d318"
+    }
+  ],
+  "controls": {
+    "null_scorer": 2,
+    "practice": {
+      "exact_hits": 1896,
+      "exhaustive_cases": 56,
+      "exhaustive_tuples": 47040,
+      "hand_tests": 7
+    },
+    "prayer": 1,
+    "sparse": {
+      "assignments_per_case": 72,
+      "cases": 20
+    }
+  },
+  "dependencies": [
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 24411,
+      "path": "scripts/en1840_measure.py",
+      "sha256": "c9cbbb9a19cca8ef2261e99dafbb4afad0264dcd5ab166267d3d2eff48a7d05d"
+    }
+  ],
+  "eye_key_fit": false,
+  "lengths": "Truncate at recipient Eye body length after normalization. Short texts enter if all their fork letters exist. Out-of-range scores are unknown.",
+  "nulls": {
+    "sampling": "Uniform without replacement over exact canonical ranks, 512 per nonempty cell or a complete census if smaller. Every sample rank is crossed with every applicable null draw. Null (ii) cutoff weights each rank by cell population divided by number sampled. Type summaries give counts and conditional sample histograms. Finite correlated draws have no independent-trial interpretation.",
+    "shifts": "255 draws. Shift right starts together per (pair, original offset), preserving overlaps. Nonzero shift in ±12, inside Eye lengths and after the relevant fork. Apply the same draws to the full and trimmed windows.",
+    "ties": "255 draws. Shuffle eligible message pairs without replacement at fixed fork depth and absolute clock in every stratum.",
+    "timing": "Prepare nulls and alternate-tree comparison in Stage 2. True-tree-conditioned null scores use the same ranks as the single Stage 3 comparison.",
+    "tree": "64 permuted practice trees for each of two shapes. Exchange terminal split depths 20 and 24 for the second shape. The entire fork-depth histogram and arities are preserved. Keep windows and tie coordinates in recipient slots. Score alternate shape in Stage 2 and pure relabels with the original assignment sample in the single Stage 3 comparison."
+  },
+  "owner_gate_credit": false,
+  "parser_version": "4.15.0",
+  "plants": {
+    "bytes": 28203,
+    "path": "results/treescan_1875_20261126/ts1875_plants.json",
+    "sha256": "b48213cbccde40e774fea0f5c83c772f0b20cb2a771bc16144ea610a6da7cf54"
+  },
+  "predecessor": "0bb5317427745a91f6459144f230b3c5f04b7211",
+  "score": {
+    "decision": "An exact assignment qualifies only if w exceeds the weighted empirical 99th percentile of null (ii) and t is at least 12. For every window index all equal string pairs at their exact shared prefix and differing fork letters. Enumerate anchored completions with an admissible miss cap. This checks all possible candidates and separately all possible w=18 rows.",
+    "t": "Unweighted same-letter count at the 15 published early post-fork pairs.",
+    "trim_usage": "Secondary trimmed scores and shifted distributions use the same draws.",
+    "w": "Count literal equal strings at the 18 full 25–34-character windows. Also report frozen 1761 nine/nine trims as w_trimmed."
+  },
+  "sources": {
+    "bytes": 39097,
+    "path": "results/treescan_1875_20261126/ts1875_sources_v2.json",
+    "sha256": "4e446f3c07ff5e4e59b9de127e48082633b284466d40e2be35716566cc4b7538"
+  },
+  "stage0": {
+    "bytes": 12794,
+    "path": "results/treescan_1875_20261126/ts1875_stage0.json",
+    "sha256": "ad0f3747a2c01d1e16351dc6d315d609b53d26a3cd60767500b2015199c96856"
+  },
+  "tree": "Every exact pairwise longest common prefix including an observed different character. Require distinct source units and one edition/segmentation/normalizer per assignment. All labelled assignments have lossless canonical child-edge/product ranks, with no source-order or adjacency restriction. One unordered unit set has 72 ranks per cell.",
+  "worker_limit": 2
+}
