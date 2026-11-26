@@ -1,3 +1,55 @@
+<!-- BEGIN_PEEL6_1851 -->
+## Daily summary — November 26, 2026, step 1851
+
+We tested whether solving six-card deck moves in the order they first appear makes the practice puzzle easier.
+With four moves hidden, the reader reproduced all nine messages on every practice deck.
+With eight moves hidden, all four searches ran out of time before finding a candidate for their first move.
+The reader proved that the scrambled controls had no valid key, and no new readable text appeared.
+The all-moves-hidden test stayed closed, and the next test should try building a first-move list without solving for later moves at the same time.
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1851-PINS | Rebuild the 1828 decks and shuffles, and check for a duplicate message-order W6 rung. | PASS. All six hashes matched, 36 planted messages replayed, and no exact duplicate was found. [Preflight](../results/peel6_1851_20261126/STAGE0.json) |
+| 1851-FOUR | Open moves in message order, replay each prefix and compare legal key sets with a literal enumeration. | PASS. 35/35 toy key sets, including three with multiple keys. All four decks replayed with four rows hidden in 2.33–10.39 CPU s. Both all-used floor shuffles proved keyless. [Controls](../results/peel6_1851_20261126/STAGE1.json) |
+| 1851-EIGHT | Test whether prefix replay lets eight hidden moves be solved with all 1,027 practice letters, reset and sites supplied. | NOTHING within budget. 0/4 exact replays and zero first-row candidates at 600 CPU s per deck. The matched English shuffle was keyless in 1.42 CPU s. [Pilot](../results/peel6_1851_20261126/STAGE2.json) |
+| 1851-TRACKED | Apply the eight-row threshold before running the all-used W6 rung and any fresh decks. | GATED. Zero all-used plant or fresh launches. [Report](PEEL6_20261126.md) · [Tracked numbers](../results/peel6_1851_20261126/TRACKED_ROWS.json) |
+
+<!-- END_PEEL6_1851 -->
+
+<!-- FOLDED1851 notes/pending/step1849_IDEAS_ROWS.md 15dc994fe7decd71fda62520e09d509a512ef6f8ebb21a63474c84aa4d0282ed -->
+
+# Step 1849 · Tier 1 handoff
+
+Same-glyph returns ruled out all 80 E sites on the shuffled practice deck and zero of the 79 wrong E sites on the unshuffled 840-letter practice deck. The true site survived, the E/T split eliminated no unshuffled pairs, and the reader stage stayed closed for both 720-letter English misses and the Finnish control.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1849-SOUND | 1 | A shared cover of touched deck positions gives sound constraints on same-glyph returns. | Compare with exhaustive toy keys, full-size legal witnesses and injected site changes. | PASS for soundness. 48/48 feasible toy layouts and 8/8 practice layouts retained. 36/3,671 spacing-legal single-site faults refuted at propagation. 0/48 bounded random faults refuted. |
+| 1849-POWER | 1 | Return constraints can certify most wrong reader branches before the reader searches. | Sweep all 80 E sites and 6,162 E/T pairs with 840 given letters, paired with a within-message glyph shuffle. | UNCLEAR / POWER_STOP. 0/79 wrong E branches, true branch survived, 0/6,162 pairs. Shuffle 80/80 and 6,162/6,162. Mean CPU s per E branch 4.795 practice, 0.161 shuffle. |
+| 1849-720 | 1 | Pruning can help the frozen reader recover the two opened 720-letter English misses. | Open the English misses and a Finnish control for reader search after the 840 power gate. | GATED. Three decks skipped, zero reader CPU seconds, zero new reads or gate credit. |
+
+[Report](RETREFUTE_20261126.md) · [Freeze](../results/retrefute_1849_20261126/PROTOCOL.json) · [Decision](../results/retrefute_1849_20261126/STAGE2.json)
+
+<!-- FOLDED1851 notes/pending/step1850_IDEAS_ROWS.md dee8f7f715cb4314f866d8b2c94c377a01d39dd4343e7244123324817c9a36eb -->
+
+# Step 1850 · 2026-11-26
+
+The post-fork test failed to detect L1249 reliably in English practice, so it could not answer how quickly the Eye openings fade. None of the free-move practice decks flagged, and no readable text appeared.
+
+| Tier | Idea | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Reuse step 1848’s shared-permutation distinct-position test with a fresh L1249-only power gate. | UNCLEAR. English/Finnish L1249 5/10 and 8/10 vs. 8/10 required in each. Free 0/20 each; W4 7/10 and 4/10, W6 1/5 and 4/5, W8 1/5 and 2/5. Four archived replays and 100 fresh known-key round trips passed. The Eye score stayed closed, so fact 111 gives no Eye width evidence. Close this angle. | [Report](FORKDRIFT3_20261126.md), [practice](../results/forkdrift3_1850_20261126/PILOT.json) |
+
+<!-- FOLDED1851 notes/pending/step1852_IDEAS_ROWS.md aa06032762c51d77387d35651d68f37c73ec5a55c68d4c9aaa0d397a563e1a4d -->
+
+# Step 1852 · 2026-11-26
+
+Removing the candidate advance exposed geometric starting orders reliably in the L1249 practice decks, while W4 fell one flag short in both languages. The Eye score stayed closed and no readable Eye text appeared.
+
+| Tier | Idea | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | If the reset deck follows a natural glyph order, early within-message collisions should rise after subtracting the true cyclic advance from the glyph ranks. | **UNCLEAR.** No exact ledger duplicate. The frozen 32-position maximum scanned 720 orders × 82 advances, with a cutoff of 86 from 360 random-start references. English/Finnish flags were 9/10 and 10/10 for L1249, 7/10 each for W4, 1/10 and 3/10 for W6, and 0/20 each for random starts. W4 ranked first on 8/10 and 10/10, but missed the 8/10 flag bar in both languages. All 676 known-key decks round-tripped. The Eye score stayed closed. | [Report](VALUEDECK_20261126.md) · [Pilot](../results/valuedeck_1852_20261126/PILOT.json) |
+
 <!-- BEGIN_W4SEARCH_1846 -->
 ## Daily summary — November 26, 2026, step 1846
 
