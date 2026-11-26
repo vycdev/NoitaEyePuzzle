@@ -1,0 +1,98 @@
+{
+  "awake_seconds": 1907.444177085301,
+  "control_witness_matches": [
+    "plaintext",
+    "sites",
+    "q"
+  ],
+  "eye_input_access": false,
+  "immutable_protocol": {
+    "bytes": 8780,
+    "path": "results/cubes_1839_20261126/PROTOCOL.json",
+    "sha256": "873b999e22f299a0f59168a5218fbd30facdd78fadc837345017ae20bd9e05d7"
+  },
+  "known_and_recovered_replays": {
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true
+  },
+  "measured_free_disk_bytes": 124518400000,
+  "reaped_branch_decisions": 92,
+  "recovery_gate_credit": false,
+  "regeneration_command": "PYTHONPATH=scripts /Users/vycdev/eyeloop/venv/bin/python -B -c 'from cubes_1839_run import CONTROL, OUT, SHUFFLE, WORK, awake, environment, manifest, read; spec=read(OUT/'\"'\"'PROTOCOL.json'\"'\"'); top=WORK/'\"'\"'replay'\"'\"'; environment(top/'\"'\"'tmp'\"'\"'); manifest(CONTROL, spec['\"'\"'control_order'\"'\"'], awake()+3000, spec, top=top); manifest(SHUFFLE, spec['\"'\"'sampled_sites'\"'\"'][SHUFFLE], awake()+300, spec, top=top)'",
+  "removed_bytes": 20990,
+  "removed_duplicate_branch_records": 91,
+  "reproduction": "From the checkout root, use PYTHONPATH=scripts and the pinned step 1838 assets with the venv Python -B. Import cubes_1839_run, read OUT/'PROTOCOL.json', set top=WORK/'replay', call environment(top/'tmp'), and run manifest(CONTROL, spec['control_order'], awake()+3000, spec, top=top), then manifest(SHUFFLE, spec['sampled_sites'][SHUFFLE], awake()+300, spec, top=top). This regenerates both controls in a separate directory.",
+  "retained_local_bytes": 127448,
+  "retained_local_files": [
+    {
+      "bytes": 475,
+      "path": "results/cubes_1839_20261126/generated/sealed-en0/ORDER.json",
+      "sha256": "7d8d1dd2525a054422c5e8b5bf70b8f26b7c3b3dff123ac5448287e42d790071"
+    },
+    {
+      "bytes": 216,
+      "path": "results/cubes_1839_20261126/generated/sealed-en0/prefix.json",
+      "sha256": "2576b049163ba6e7a5850fec59faf175657d65b0318327b131a87cd3e0712b74"
+    },
+    {
+      "bytes": 248,
+      "path": "results/cubes_1839_20261126/generated/sealed-en0/stock-timing.json",
+      "sha256": "dbc449f2453642bdced53ecb91d9a6958a5bbda351e681a6e57d753c09a98f9e"
+    },
+    {
+      "bytes": 81233,
+      "path": "results/cubes_1839_20261126/generated/sealed-en0/stock.json",
+      "sha256": "c74a47986e2c42112f673cfc92144683f915fde98e701bd0d3f886122650746c"
+    },
+    {
+      "bytes": 101,
+      "path": "results/cubes_1839_20261126/generated/sealed-en0/stock.log",
+      "sha256": "8fd5cc708ad12bea3d82092cb316f34b7f535edf31d5e20d5a5b383bf9257c8c"
+    },
+    {
+      "bytes": 217,
+      "path": "results/cubes_1839_20261126/generated/sealed-en0/sweep-timing.json",
+      "sha256": "70d31a464b50901dc014b8aee2b5fa78596b6e46414f8d26c9f167c808054901"
+    },
+    {
+      "bytes": 101,
+      "path": "results/cubes_1839_20261126/generated/sealed-en0/sweep.log",
+      "sha256": "62be592dfec7aa0facf44de8c25858c94a0779157b50ccff65be561bd004e266"
+    },
+    {
+      "bytes": 75,
+      "path": "results/cubes_1839_20261126/generated/sealed-shuffle/ORDER.json",
+      "sha256": "cf23bf3eabadeea4f11ddf8d273bdddf0ddd8fe6cf4ca035805d3491396652e3"
+    },
+    {
+      "bytes": 252,
+      "path": "results/cubes_1839_20261126/generated/sealed-shuffle/prefix.json",
+      "sha256": "8e6b0f3f1d6f818fa0eee7d011b13bdc9a1d6f35a6ec36eadea6b10df0aaab3c"
+    },
+    {
+      "bytes": 221,
+      "path": "results/cubes_1839_20261126/generated/sealed-shuffle/sweep-timing.json",
+      "sha256": "3290969c10005b5f012943741d58c2528fcc97e9e842fc374307081b074bd095"
+    },
+    {
+      "bytes": 1343,
+      "path": "results/cubes_1839_20261126/generated/sealed-shuffle/sweep.first-attempt.log",
+      "sha256": "a33155a6d0d191383492579e38eb779f97425c7e4714b4beed0e0e275fb4ae8c"
+    },
+    {
+      "bytes": 2253,
+      "path": "results/cubes_1839_20261126/generated/sealed-shuffle/sweep.log",
+      "sha256": "2c18987465e919b34a70f74f249ffcc58d37167ce1c41378f2ab43bc6b59c7d1"
+    },
+    {
+      "bytes": 40713,
+      "path": "results/cubes_1839_20261126/generated/sealed-en0/branches/07.json",
+      "sha256": "5f512cb8d0c4dc0dace58324762732dc9333bd8a75fd870b38aeef2ac1373b5e"
+    }
+  ],
+  "status": "VERIFIED",
+  "utc": "2026-11-26T13:30:05.452+00:00",
+  "worker_limit": 2
+}
