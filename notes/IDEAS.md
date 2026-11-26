@@ -1,3 +1,24 @@
+<!-- BEGIN_JOINTREL_1880 -->
+## Daily summary — November 26, 2026 UTC, step 1880
+
+We ran the previous reader on a Finnish practice puzzle whose lists already covered every planted move.
+It read 1,027 letters and reproduced all nine messages with an equivalent key.
+We checked the joint repair on twenty small puzzles and ten full-size keys with deliberately changed moves.
+The shuffled comparison used its full allowance without finding a key, and the cost check left the English move lists at 16 of 27 and 20 of 27 correct moves.
+A follow-up can ask how many moves must change together for each English puzzle to fit its supplied letters.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1880-READER / 1 | Read FI0 with all original lists, then read the matched shuffle. | FI0 equivalence-class key in 32.12 CPU s, first shuffle capped in 1,493.81 CPU s. [Receipts](../results/jointrel_1880_20261126/jr1880_stage1.json) |
+| 1880-JOINT / 1 | Release conflict-linked pairs and triples of moves for exact prefix checks. | UNCLEAR at the cost limit. 20/20 exhaustive checks and 10/10 restorations passed. EN0 and EN1 ended at 16/27 and 20/27 recall. [Report](JOINTREL_20261126.md) |
+| 1880-AUGREAD / 1 | Require two qualifying practice reads and both shuffles proved keyless. | NOT_MET. Augmented shuffle not run. Fresh deck not run. [Reader bar](../results/jointrel_1880_20261126/jr1880_stage3.json) |
+
+| Tracked number | Supplied letters and result | Budget |
+| --- | --- | --- |
+| 1880 · Exact joint release, unchanged L1249 reader 5abe84da8 | 600/1,027 and 27 sites supplied. 1/3 qualifying decks. | 1,500 CPU s per reader, 90 CPU s per group, 1,892.90 measured CPU s. [Receipt](../results/jointrel_1880_20261126/jr1880_tracked_row.json) |
+
+<!-- END_JOINTREL_1880 -->
+
 <!-- BEGIN_RECALL_1879 -->
 ## Daily summary — November 26, 2026 UTC, step 1879
 
@@ -37613,3 +37634,18 @@ The practice test caught a ten-letter shared ending in seven of ten English deck
 | ENDFIELD1844 · Existing arbitrary-offset windows may extend into the ends. | Rebuild committed glyphs and check original S3 and extra U window coordinates against the final 20 glyphs. Audit the ledger and map for the same end-aligned test. | **PRIOR ART.** 1,027 glyphs and all nine terminal labels verified. S3 overlap IDs 1, 3, 5–9 and 11–16. Extra U overlap IDs 18, 25 and 27. No earlier real-glyph end-aligned equality-pattern test found in either ledger. |
 
 [Report](ENDFIELD_20261126.md) · [Frozen protocol](../results/endfield_1844_20261126/PROTOCOL.json) · [Practice](../results/endfield_1844_20261126/PILOT.json)
+
+
+## Folded lane handoff — step1877
+
+# Step 1877 · Tier 1
+
+Continuous word-start passages in 24 public sources gave a maximum of 15 full matches in the frozen Eye comparison, and no public-source set cleared the frozen crib cutoff. The plants returned 8/8 under each law, and 200 control geometries gave a full-window median of 10–14 and a 99th percentile of 13–15.
+
+| Row | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| PHRASESCAN1877-PRACTICE | 1 | Recover nine word-start passages containing naturally repeated phrases. | 8/8 under each practice law, with all planted literal windows in the returned catalogs. |
+| PHRASESCAN1877-CONTROL | 1 | Compare the global best full counts on 100 grouped shifts and 100 random-text decks. | Median 10–14, 99th percentile 13–15, cutoff 16. |
+| PHRASESCAN1877-EYE | 1 | Match 18 copy windows and score 36 opening forks and 15 soft ties. | No public-source set cleared the frozen crib cutoff. Best witness 15 full, 15 trimmed, 5 forks and 4 ties. All-fork, all-tie upper bound 14 full. 0 positions supplied. |
+
+[Report](PHRASESCAN_20261127.md)

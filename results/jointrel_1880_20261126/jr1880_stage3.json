@@ -1,0 +1,96 @@
+{
+  "awake_seconds": 1751.051,
+  "bar": "NOT_MET",
+  "cpu_seconds": 4.765982,
+  "fresh": "not run",
+  "plants": {
+    "en0": "not run",
+    "en1": "not run",
+    "fi0": "equivalence-class key"
+  },
+  "qualifying_plants": 1,
+  "reader_cpu_seconds": 0,
+  "remaining_awake_seconds": 9048.949,
+  "shuffle": [
+    "capped",
+    "not run"
+  ],
+  "stage1_cap_progress": {
+    "fi0": null,
+    "shuffle": {
+      "after_prefix_forced_rows": {
+        "matches": 531,
+        "matching_run_from_reset": [
+          54,
+          43,
+          34,
+          24,
+          23,
+          27,
+          16,
+          16,
+          16
+        ],
+        "supplied": 600
+      },
+      "best_saved": {
+        "matches": 531,
+        "matching_run_from_reset": [
+          54,
+          43,
+          34,
+          24,
+          23,
+          27,
+          16,
+          16,
+          16
+        ],
+        "supplied": 600
+      },
+      "fallback_failed_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "fallback_formal_candidate_keys": 0,
+      "fallback_proved_at_least_rows_changed": 3,
+      "last_fallback_event": {
+        "arm": "ranked",
+        "awake_seconds": 202.6115,
+        "restricted_rows": 22,
+        "verdict": "TIME_CAP"
+      },
+      "last_primary_event": {
+        "arm": "exact-radius-and-unrestricted",
+        "cpu_seconds": 15.70868,
+        "verdict": "START"
+      },
+      "original": {
+        "matches": 531,
+        "matching_run_from_reset": [
+          54,
+          43,
+          34,
+          24,
+          23,
+          27,
+          16,
+          16,
+          16
+        ],
+        "supplied": 600
+      },
+      "prefix_forced_rows": [],
+      "scope": "Best replay among the saved guesses. Transient rejected keys are not recorded."
+    }
+  },
+  "status": "COST_STOP",
+  "utc": "2026-11-26T23:47:39.058+00:00"
+}

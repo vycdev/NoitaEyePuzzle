@@ -1,0 +1,145 @@
+{
+  "awake_seconds": 1755.242,
+  "budget": {
+    "awake_seconds": 10800,
+    "joint_cpu_seconds_per_group": 90,
+    "reader_cpu_seconds_per_case": 1500,
+    "total_cpu_seconds": 10000,
+    "workers": 2
+  },
+  "cards": 83,
+  "charged_stages": {
+    "ambiguity_check": 0.286616,
+    "controls": 117.13973,
+    "launch_error_stage1": 23.602034,
+    "pilot": 204.353872,
+    "stage0": 5.633218,
+    "stage1": 1533.003232,
+    "stage2": 4.111606,
+    "stage3": 4.765982
+  },
+  "cpu_scope": "Measured stage processes and reader workers, including failed launches. Untimed implementation probes and Git/map housekeeping are excluded.",
+  "date": "2026-11-26",
+  "fi0_certificate": {
+    "bytes": 2302,
+    "path": "results/jointrel_1880_20261126/jr1880_fi0_certificate.json",
+    "sha256": "853638d7de7d134eba71ce8aa0dd6d281e398ae8dbe0cb51d25f549621f10843"
+  },
+  "fresh": "not run",
+  "frozen_reader": "5abe84da8baecad047673c88c349cb37cb382535",
+  "known_letters": 600,
+  "letters_per_deck": 1027,
+  "measured_cpu_seconds": 1892.8963,
+  "remaining_awake_seconds": 9044.758,
+  "replay_scored_recall": {
+    "en0": {
+      "after": {
+        "correct": 16,
+        "equivalent_only": 2,
+        "equivalent_only_letters": [
+          9,
+          25
+        ],
+        "missing_letters": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          11,
+          15,
+          16,
+          21,
+          23,
+          24
+        ],
+        "raw": 14,
+        "total": 27
+      },
+      "augmentation": "not run",
+      "before": {
+        "correct": 16,
+        "equivalent_only": 2,
+        "equivalent_only_letters": [
+          9,
+          25
+        ],
+        "missing_letters": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          11,
+          15,
+          16,
+          21,
+          23,
+          24
+        ],
+        "raw": 14,
+        "total": 27
+      },
+      "candidates_added": 0
+    },
+    "en1": {
+      "after": {
+        "correct": 20,
+        "equivalent_only": 1,
+        "equivalent_only_letters": [
+          23
+        ],
+        "missing_letters": [
+          9,
+          12,
+          15,
+          16,
+          21,
+          22,
+          25
+        ],
+        "raw": 19,
+        "total": 27
+      },
+      "augmentation": "not run",
+      "before": {
+        "correct": 20,
+        "equivalent_only": 1,
+        "equivalent_only_letters": [
+          23
+        ],
+        "missing_letters": [
+          9,
+          12,
+          15,
+          16,
+          21,
+          22,
+          25
+        ],
+        "raw": 19,
+        "total": 27
+      },
+      "candidates_added": 0
+    }
+  },
+  "shuffles": [
+    "capped",
+    "not run"
+  ],
+  "solver": "Exact conflict-guided two- and three-row L1249 release",
+  "solver_version": "b55026eff97474e9ae8d29715f9e3ab7dc1398e7",
+  "stage1": {
+    "fi0": "equivalence-class key",
+    "shuffle": "capped"
+  },
+  "stage3": {
+    "en0": "not run",
+    "en1": "not run",
+    "fi0": "equivalence-class key"
+  },
+  "status": "NOT_MET",
+  "step": 1880,
+  "supplied_sites": 27,
+  "utc": "2026-11-26T23:47:43.249+00:00"
+}
