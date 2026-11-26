@@ -1,0 +1,133 @@
+{
+  "all_return_replay": {
+    "opportunities": 57686,
+    "raw_eye_reads": 0,
+    "returns": 678
+  },
+  "awake_seconds": 394.263,
+  "checks": {
+    "advance": {
+      "full_physical_roundtrip_glyphs": 2054,
+      "historical": null,
+      "independence": {
+        "glyphs_per_deck": 96,
+        "reset_decks": 50,
+        "windows_per_deck": 85
+      }
+    },
+    "back3": {
+      "full_physical_roundtrip_glyphs": 2054,
+      "historical": {
+        "round_trip_decks": 2,
+        "round_trip_letters": 468,
+        "toy_cards": 20,
+        "toy_reader_letters": 20,
+        "toy_state_updates": 40
+      },
+      "independence": {
+        "glyphs_per_deck": 96,
+        "reset_decks": 50,
+        "windows_per_deck": 85
+      }
+    },
+    "front": {
+      "full_physical_roundtrip_glyphs": 2054,
+      "historical": {
+        "round_trip_decks": 2,
+        "round_trip_letters": 468,
+        "toy_cards": 20,
+        "toy_reader_letters": 20,
+        "toy_state_updates": 40
+      },
+      "independence": {
+        "glyphs_per_deck": 96,
+        "reset_decks": 50,
+        "windows_per_deck": 85
+      }
+    },
+    "hop2": {
+      "full_physical_roundtrip_glyphs": 2054,
+      "historical": {
+        "round_trip_decks": 2,
+        "round_trip_letters": 468,
+        "toy_cards": 20,
+        "toy_reader_letters": 20,
+        "toy_state_updates": 40
+      },
+      "independence": {
+        "glyphs_per_deck": 96,
+        "reset_decks": 50,
+        "windows_per_deck": 85
+      }
+    },
+    "insert2": {
+      "full_physical_roundtrip_glyphs": 2054,
+      "historical": {
+        "round_trip_decks": 2,
+        "round_trip_letters": 468,
+        "toy_cards": 20,
+        "toy_reader_letters": 20,
+        "toy_state_updates": 40
+      },
+      "independence": {
+        "glyphs_per_deck": 96,
+        "reset_decks": 50,
+        "windows_per_deck": 85
+      }
+    },
+    "reflect": {
+      "full_physical_roundtrip_glyphs": 2054,
+      "historical": {
+        "round_trip_decks": 2,
+        "round_trip_letters": 468,
+        "toy_cards": 20,
+        "toy_reader_letters": 20,
+        "toy_state_updates": 40
+      },
+      "independence": {
+        "glyphs_per_deck": 96,
+        "reset_decks": 50,
+        "windows_per_deck": 85
+      }
+    },
+    "reverse5": {
+      "full_physical_roundtrip_glyphs": 2054,
+      "historical": {
+        "round_trip_decks": 2,
+        "round_trip_letters": 468,
+        "toy_cards": 20,
+        "toy_reader_letters": 20,
+        "toy_state_updates": 40
+      },
+      "independence": {
+        "glyphs_per_deck": 96,
+        "reset_decks": 50,
+        "windows_per_deck": 85
+      }
+    }
+  },
+  "cpu_seconds_this_process_and_children": 1.95323,
+  "ledger": {
+    "dropped": [],
+    "expression": "forbidden.*(pattern|return|gap)|equality.pattern|site.anchor|siteanchor|advance.then.front|hop2|reverse five|insert.*back|reflect.*reader|incompatible.*return|non.adjacent.*(rotation|advance)",
+    "matching_lines": {
+      "data/research-map.json": 13,
+      "notes/EYE_FACTS.md": 6,
+      "notes/IDEAS.md": 24
+    },
+    "paths": [
+      "notes/IDEAS.md",
+      "notes/EYE_FACTS.md",
+      "data/research-map.json"
+    ],
+    "reviewed": {
+      "1323/1328": "Exact forbidden gap residues with evenly spaced readers; not arbitrary banks.",
+      "1761": "Exact direct copy-map commutation, different observable and premise.",
+      "1775/1782": "Nonadjacent pure-advance doubles and one-clock cross-history identity, narrower observables.",
+      "1799/1800/1803": "Aggregate return and first-return tests, without an exact equality-language comparison.",
+      "recursive-packet-patterns": "Exact patterns for a different practice puzzle and update."
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-26T01:55:45.263+00:00"
+}
