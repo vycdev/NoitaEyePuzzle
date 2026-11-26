@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN_BEFORE_STAGE_2",
+  "case_reader_cpu_ceiling": 900,
+  "launcher_cpu_seconds": 895,
+  "in_child_cpu_seconds": 891,
+  "early_cpu": 90,
+  "frequent_emissions": 16,
+  "max_equal_moves": 8,
+  "slice_cpu": 35,
+  "on_cap_release": 4,
+  "suffix_attempts": 3,
+  "suffix_cpu": 65,
+  "rule": "Keep the step 1808 corrected site menus, including its corrected singleton. Try the step 1805 re-proposal on the corrected starting bank. Then run the exact reader with its frequent move rows fixed and infrequent rows free. The main pass starts from archived row assumptions and prefers releasing rows where the proposals disagree, then rows with fewer supplied emissions, then lower letter indices. Release one row from a failed assumption core, or four active rows on a 35 CPU second cap. Retain learned clauses through those releases. Encode exact zero- and one-move card paths and equal-glyph paths up to eight moves initially. If the candidate fails a supplied glyph relation, add the shortest contradicted paths between the conflicting position or glyph groups. If the prefix is consistent but full replay fails, try up to three exact suffix branches fixing the candidate sites and frequent rows, then exclude those prefix configurations from subsequent proposals. A cap or heuristic exclusion does not prove keylessness.",
+  "grading": "Seal the worker result before reading evaluator data. Require at least 1007 of 1027 letters and independently certify legal rows and sites and exact forward and reverse replay of all nine. A legal full-ciphertext witness certifies any residual differences. Both decks must pass.",
+  "capped_rescore": "If the full reader caps, keep the candidate with the fewest exact supplied glyph-pair contradictions, breaking ties by first occurrence, then rescore that candidate as uncertified. Never grade a prefix candidate as a read."
+}
