@@ -1,0 +1,529 @@
+{
+  "awake_seconds": 822.825,
+  "finnish": {
+    "certificate": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "percent_correct": 100.0,
+      "qualifies": true,
+      "residuals": [],
+      "reverse": true
+    },
+    "conflicts_learned": 4,
+    "cpu_used_seconds": 33.62539,
+    "decision": {
+      "bytes": 41977,
+      "path": "results/budgetw4_1829/generated/controls/calibration/fi720-nonadj/slice-0001/reader.json",
+      "sha256": "a90300934bab435843ec5554413153080cbb00cedeefa64edb1b5b9c0fa70f26"
+    },
+    "initial_rows_fixed": 1,
+    "last_slice_verdict": "LEGAL_KEY",
+    "memory_caps": 0,
+    "memory_restarts": 0,
+    "peak_rss_bytes": 838221824,
+    "rows_fixed": 1,
+    "slices": [
+      {
+        "certificate": {
+          "ciphertext_equivalent": true,
+          "correct": 1027,
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "percent_correct": 100.0,
+          "qualifies": true,
+          "residuals": [],
+          "reverse": true
+        },
+        "curve": [
+          {
+            "cpu_seconds": 9.9622e-05,
+            "cumulative_cpu_seconds": 0.0001,
+            "journal_cpu_seconds": null,
+            "peak_rss_bytes": 131072
+          },
+          {
+            "best_supplied_hits": null,
+            "conflicts_learned": 0,
+            "cpu_seconds": 9.539335,
+            "cumulative_cpu_seconds": 9.53933,
+            "journal_cpu_seconds": 9.539335,
+            "peak_rss_bytes": 361709568,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 1,
+            "sat_conflicts": 0
+          },
+          {
+            "best_supplied_hits": 720,
+            "conflicts_learned": 0,
+            "cpu_seconds": 22.586601,
+            "cumulative_cpu_seconds": 22.5866,
+            "journal_cpu_seconds": 22.586601,
+            "peak_rss_bytes": 805961728,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 1,
+            "sat_conflicts": 0
+          },
+          {
+            "best_supplied_hits": 720,
+            "conflicts_learned": 0,
+            "cpu_seconds": 22.586601,
+            "cumulative_cpu_seconds": 22.5866,
+            "journal_cpu_seconds": 22.586601,
+            "peak_rss_bytes": 805961728,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 1,
+            "sat_conflicts": 0
+          },
+          {
+            "best_supplied_hits": 720,
+            "conflicts_learned": 4,
+            "cpu_seconds": 33.113009,
+            "cumulative_cpu_seconds": 33.11301,
+            "journal_cpu_seconds": 33.113009,
+            "peak_rss_bytes": 838205440,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 1,
+            "sat_conflicts": 205
+          },
+          {
+            "best_supplied_hits": 720,
+            "conflicts_learned": 4,
+            "cpu_seconds": 33.62539,
+            "cumulative_cpu_seconds": 33.62539,
+            "journal_cpu_seconds": 33.267156,
+            "peak_rss_bytes": 838221824,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 1,
+            "sat_conflicts": 205
+          }
+        ],
+        "decision": {
+          "bytes": 41977,
+          "path": "results/budgetw4_1829/generated/controls/calibration/fi720-nonadj/slice-0001/reader.json",
+          "sha256": "a90300934bab435843ec5554413153080cbb00cedeefa64edb1b5b9c0fa70f26"
+        },
+        "slice": 1,
+        "started_from": {
+          "candidate_restored": false,
+          "cpu_budget": 120,
+          "fallback_phase": null,
+          "previous_verdict": "QUEUED",
+          "proved_conflicts_restored": 0,
+          "restart_after_memory": false,
+          "suffix_explanations_restored": 0
+        },
+        "timing": {
+          "awake_seconds": 34.611801,
+          "cap_awake_seconds": 269.99549154099077,
+          "cpu_seconds": 33.62539,
+          "finished_utc": "2026-11-26T10:04:07.723+00:00",
+          "free_bytes_before": 124928000000,
+          "launched_utc": "2026-11-26T10:03:33.112+00:00",
+          "peak_rss_bytes": 838221824,
+          "peak_sampled_threads": 1,
+          "pid": 89209,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        },
+        "verdict": "LEGAL_KEY"
+      }
+    ],
+    "slices_finished": 1,
+    "verdict": "LEGAL_KEY"
+  },
+  "interruption": {
+    "controller_returncode": 1,
+    "progress": {
+      "certificate": null,
+      "conflicts_learned": 2,
+      "cpu_used_seconds": 25.452192999999998,
+      "decision": null,
+      "initial_rows_fixed": 1,
+      "last_slice_verdict": "INTERRUPTED",
+      "memory_caps": 0,
+      "memory_restarts": 0,
+      "peak_rss_bytes": 812417024,
+      "rows_fixed": 1,
+      "slices_finished": 1,
+      "verdict": "INTERRUPTED"
+    },
+    "signal": "SIGTERM",
+    "toy_slice": {
+      "bytes": 2055,
+      "path": "results/budgetw4_1829/generated/controls/runs/toy/slice-0001/RECEIPT.json",
+      "sha256": "9d26994135bf9fe22924e338ed6acbabe011f314c6e7e44dd013a022807346b3"
+    }
+  },
+  "rates": {
+    "fi720-nonadj": {
+      "baseline": {
+        "conflicts_learned": 0,
+        "rows_fixed": 1
+      },
+      "baseline_sample_cpu": 9.539335,
+      "end_cpu": 33.62539,
+      "final": {
+        "conflicts_learned": 4,
+        "rows_fixed": 1
+      },
+      "rates_per_cpu_second": {
+        "conflicts_learned": 0.3568731842218038,
+        "rows_fixed": 0.0
+      },
+      "window_start_cpu": 22.41692666666667
+    },
+    "toy": {
+      "baseline": {
+        "conflicts_learned": 0,
+        "rows_fixed": 2
+      },
+      "baseline_sample_cpu": 0,
+      "end_cpu": 10.03659,
+      "final": {
+        "conflicts_learned": 0,
+        "rows_fixed": 2
+      },
+      "rates_per_cpu_second": {
+        "conflicts_learned": 0.0,
+        "rows_fixed": 0.0
+      },
+      "window_start_cpu": 6.69106
+    }
+  },
+  "remaining_awake_seconds": 9977.175,
+  "resumed_finnish": {
+    "certificate": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "percent_correct": 100.0,
+      "qualifies": true,
+      "residuals": [],
+      "reverse": true
+    },
+    "conflicts_learned": 4,
+    "cpu_used_seconds": 56.059184,
+    "decision": {
+      "bytes": 41978,
+      "path": "results/budgetw4_1829/generated/controls/runs/fi720-nonadj/slice-0002/reader.json",
+      "sha256": "e4f0169e9e41fe0c6bfe371aba9309b431a54d9f74e91acafb03226cd60cc2ec"
+    },
+    "initial_rows_fixed": 1,
+    "last_slice_verdict": "LEGAL_KEY",
+    "memory_caps": 0,
+    "memory_restarts": 0,
+    "peak_rss_bytes": 838123520,
+    "rows_fixed": 1,
+    "slices": [
+      {
+        "certificate": null,
+        "curve": [
+          {
+            "cpu_seconds": 0.000125234,
+            "cumulative_cpu_seconds": 0.00013,
+            "journal_cpu_seconds": null,
+            "peak_rss_bytes": 147456
+          },
+          {
+            "best_supplied_hits": null,
+            "conflicts_learned": 0,
+            "cpu_seconds": 9.528974,
+            "cumulative_cpu_seconds": 9.52897,
+            "journal_cpu_seconds": 9.528974,
+            "peak_rss_bytes": 352239616,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 1,
+            "sat_conflicts": 0
+          },
+          {
+            "best_supplied_hits": 720,
+            "conflicts_learned": 0,
+            "cpu_seconds": 22.584399,
+            "cumulative_cpu_seconds": 22.5844,
+            "journal_cpu_seconds": 22.584399,
+            "peak_rss_bytes": 806027264,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 1,
+            "sat_conflicts": 0
+          },
+          {
+            "best_supplied_hits": 720,
+            "conflicts_learned": 2,
+            "cpu_seconds": 25.452192999999998,
+            "cumulative_cpu_seconds": 25.45219,
+            "journal_cpu_seconds": 25.162749,
+            "peak_rss_bytes": 812417024,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 1,
+            "sat_conflicts": 0
+          }
+        ],
+        "decision": null,
+        "slice": 1,
+        "started_from": {
+          "candidate_restored": false,
+          "cpu_budget": 120,
+          "fallback_phase": null,
+          "previous_verdict": "QUEUED",
+          "proved_conflicts_restored": 0,
+          "restart_after_memory": false,
+          "suffix_explanations_restored": 0
+        },
+        "timing": {
+          "awake_seconds": 25.655254,
+          "cap_awake_seconds": 269.99693525000475,
+          "cpu_seconds": 25.452192999999998,
+          "finished_utc": "2026-11-26T10:03:00.165+00:00",
+          "free_bytes_before": 124928000000,
+          "launched_utc": "2026-11-26T10:02:34.510+00:00",
+          "peak_rss_bytes": 812417024,
+          "peak_sampled_threads": 1,
+          "pid": 89149,
+          "reaped": true,
+          "returncode": -9,
+          "watchdog": "interrupted"
+        },
+        "verdict": "INTERRUPTED"
+      },
+      {
+        "certificate": {
+          "ciphertext_equivalent": true,
+          "correct": 1027,
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "percent_correct": 100.0,
+          "qualifies": true,
+          "residuals": [],
+          "reverse": true
+        },
+        "curve": [
+          {
+            "cpu_seconds": 0.000126529,
+            "cumulative_cpu_seconds": 25.45232,
+            "journal_cpu_seconds": null,
+            "peak_rss_bytes": 147456
+          },
+          {
+            "best_supplied_hits": 720,
+            "conflicts_learned": 2,
+            "cpu_seconds": 9.611888,
+            "cumulative_cpu_seconds": 35.06408,
+            "journal_cpu_seconds": 9.611888,
+            "peak_rss_bytes": 350191616,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 1,
+            "sat_conflicts": 0
+          },
+          {
+            "best_supplied_hits": 720,
+            "conflicts_learned": 2,
+            "cpu_seconds": 22.537746,
+            "cumulative_cpu_seconds": 47.98994,
+            "journal_cpu_seconds": 22.537746,
+            "peak_rss_bytes": 811483136,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 1,
+            "sat_conflicts": 0
+          },
+          {
+            "best_supplied_hits": 720,
+            "conflicts_learned": 4,
+            "cpu_seconds": 30.244367,
+            "cumulative_cpu_seconds": 55.69656,
+            "journal_cpu_seconds": 30.244367,
+            "peak_rss_bytes": 836894720,
+            "phase": "repair",
+            "replayed_suffix_explanations": 1,
+            "rows_fixed": 1,
+            "sat_conflicts": 205
+          },
+          {
+            "best_supplied_hits": 720,
+            "conflicts_learned": 4,
+            "cpu_seconds": 30.606991,
+            "cumulative_cpu_seconds": 56.05918,
+            "journal_cpu_seconds": 30.244367,
+            "peak_rss_bytes": 838123520,
+            "phase": "repair",
+            "replayed_suffix_explanations": 1,
+            "rows_fixed": 1,
+            "sat_conflicts": 205
+          }
+        ],
+        "decision": {
+          "bytes": 41978,
+          "path": "results/budgetw4_1829/generated/controls/runs/fi720-nonadj/slice-0002/reader.json",
+          "sha256": "e4f0169e9e41fe0c6bfe371aba9309b431a54d9f74e91acafb03226cd60cc2ec"
+        },
+        "slice": 2,
+        "started_from": {
+          "candidate_restored": true,
+          "cpu_budget": 94.547807,
+          "fallback_phase": null,
+          "previous_verdict": "INTERRUPTED",
+          "proved_conflicts_restored": 1,
+          "restart_after_memory": false,
+          "suffix_explanations_restored": 1
+        },
+        "timing": {
+          "awake_seconds": 31.153454,
+          "cap_awake_seconds": 219.09086916712113,
+          "cpu_seconds": 30.606991,
+          "finished_utc": "2026-11-26T10:03:32.161+00:00",
+          "free_bytes_before": 124928000000,
+          "launched_utc": "2026-11-26T10:03:01.008+00:00",
+          "peak_rss_bytes": 838123520,
+          "peak_sampled_threads": 1,
+          "pid": 89178,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        },
+        "verdict": "LEGAL_KEY"
+      }
+    ],
+    "slices_finished": 2,
+    "verdict": "LEGAL_KEY"
+  },
+  "status": "PASS",
+  "thresholds": {
+    "conflicts_learned": 0.3568731842218038,
+    "rows_fixed": 0.0
+  },
+  "toy": {
+    "certificate": {
+      "backward": true,
+      "ciphertext_equivalent": true,
+      "correct": 162,
+      "forward": true,
+      "legal": true,
+      "letters": 162,
+      "messages": 9,
+      "percent_correct": 100.0,
+      "qualifies": true,
+      "residuals": []
+    },
+    "conflicts_learned": 0,
+    "cpu_used_seconds": 10.03659,
+    "decision": {
+      "bytes": 2666,
+      "path": "results/budgetw4_1829/generated/controls/runs/toy/slice-0001/reader.json",
+      "sha256": "5133a5f2378c4dbd4697f11b70d6778e97b71838f7c63a030b65d231014e9d0e"
+    },
+    "initial_rows_fixed": 2,
+    "last_slice_verdict": "LEGAL_KEY",
+    "memory_caps": 0,
+    "memory_restarts": 0,
+    "peak_rss_bytes": 156286976,
+    "rows_fixed": 2,
+    "slices": [
+      {
+        "certificate": {
+          "backward": true,
+          "ciphertext_equivalent": true,
+          "correct": 162,
+          "forward": true,
+          "legal": true,
+          "letters": 162,
+          "messages": 9,
+          "percent_correct": 100.0,
+          "qualifies": true,
+          "residuals": []
+        },
+        "curve": [
+          {
+            "cpu_seconds": 9.2787e-05,
+            "cumulative_cpu_seconds": 9e-05,
+            "journal_cpu_seconds": null,
+            "peak_rss_bytes": 147456
+          },
+          {
+            "cpu_seconds": 0.208513383,
+            "cumulative_cpu_seconds": 0.20851,
+            "journal_cpu_seconds": null,
+            "peak_rss_bytes": 147357696
+          },
+          {
+            "best_supplied_hits": 72,
+            "conflicts_learned": 0,
+            "cpu_seconds": 10.03659,
+            "cumulative_cpu_seconds": 10.03659,
+            "journal_cpu_seconds": 9.719201,
+            "peak_rss_bytes": 156286976,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 2,
+            "sat_conflicts": 0
+          },
+          {
+            "best_supplied_hits": 72,
+            "conflicts_learned": 0,
+            "cpu_seconds": 10.03659,
+            "cumulative_cpu_seconds": 10.03659,
+            "journal_cpu_seconds": 9.719201,
+            "peak_rss_bytes": 156286976,
+            "phase": "repair",
+            "replayed_suffix_explanations": 0,
+            "rows_fixed": 2,
+            "sat_conflicts": 0
+          }
+        ],
+        "decision": {
+          "bytes": 2666,
+          "path": "results/budgetw4_1829/generated/controls/runs/toy/slice-0001/reader.json",
+          "sha256": "5133a5f2378c4dbd4697f11b70d6778e97b71838f7c63a030b65d231014e9d0e"
+        },
+        "slice": 1,
+        "started_from": {
+          "candidate_restored": false,
+          "cpu_budget": 12,
+          "fallback_phase": null,
+          "previous_verdict": "QUEUED",
+          "proved_conflicts_restored": 0,
+          "restart_after_memory": false,
+          "suffix_explanations_restored": 0
+        },
+        "timing": {
+          "awake_seconds": 10.168931,
+          "cap_awake_seconds": 53.996070416877046,
+          "cpu_seconds": 10.03659,
+          "finished_utc": "2026-11-26T10:02:34.397+00:00",
+          "free_bytes_before": 124928000000,
+          "launched_utc": "2026-11-26T10:02:24.228+00:00",
+          "peak_rss_bytes": 156286976,
+          "peak_sampled_threads": 1,
+          "pid": 89141,
+          "reaped": true,
+          "returncode": 0,
+          "watchdog": null
+        },
+        "verdict": "LEGAL_KEY"
+      }
+    ],
+    "slices_finished": 1,
+    "verdict": "LEGAL_KEY"
+  },
+  "utc": "2026-11-26T10:04:07.828+00:00"
+}
