@@ -1,0 +1,246 @@
+{
+  "awake_seconds": 1905.322,
+  "budget_cpu_seconds": 1500,
+  "candidate": {
+    "bytes": 42976,
+    "path": "generated/release720_1819/solve/rank-fi720-nonadj.json",
+    "sha256": "4deb6c90295a7a247e0e9e8ee4403a6ea8aa5cd3e006a849bf6283a1d0259727"
+  },
+  "launcher_cpu_seconds": 1496,
+  "log": {
+    "bytes": 102,
+    "path": "generated/release720_1819/logs/rank-fi720-nonadj.log",
+    "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+  },
+  "reader": {
+    "active": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      26
+    ],
+    "attempts": [
+      {
+        "cpu_seconds": 6.344801,
+        "held": [
+          3,
+          4,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          26
+        ],
+        "method": "narrowed prefix replay",
+        "proved_conflict": [
+          3,
+          4,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          26
+        ],
+        "released": [],
+        "status": "UNSAT"
+      },
+      {
+        "cpu_seconds": 10.408574,
+        "held": [
+          4,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          26
+        ],
+        "method": "narrowed prefix replay",
+        "released": [
+          3
+        ],
+        "status": "SAT"
+      }
+    ],
+    "conflicts": [
+      [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        26
+      ]
+    ],
+    "continuations": [],
+    "phase": "exact ranked scope",
+    "ranks": [
+      {
+        "conflicts": 1,
+        "rank": 1,
+        "row": 3,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 2,
+        "row": 4,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 3,
+        "row": 7,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 4,
+        "row": 8,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 5,
+        "row": 10,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 6,
+        "row": 11,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 7,
+        "row": 12,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 8,
+        "row": 13,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 9,
+        "row": 14,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 10,
+        "row": 15,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 11,
+        "row": 17,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 12,
+        "row": 18,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 13,
+        "row": 19,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 14,
+        "row": 20,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 15,
+        "row": 21,
+        "short_paths": 0
+      },
+      {
+        "conflicts": 1,
+        "rank": 16,
+        "row": 26,
+        "short_paths": 0
+      }
+    ],
+    "reader_process_cpu_seconds": 17.850889,
+    "status": "SAT",
+    "winning_release": [
+      3
+    ]
+  },
+  "remaining_awake_seconds": 12494.678,
+  "status": "SAT",
+  "timing": {
+    "awake_seconds": 28.403176,
+    "cap_awake_seconds": 5264.535536749987,
+    "cpu_seconds": 27.430466000000003,
+    "finished_utc": "2026-11-26T07:18:06.328+00:00",
+    "free_bytes_before": 131072000000,
+    "launched_utc": "2026-11-26T07:17:37.925+00:00",
+    "peak_rss_bytes": 851410944,
+    "peak_sampled_threads": 1,
+    "pid": 28196,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "utc": "2026-11-26T07:18:06.331+00:00"
+}

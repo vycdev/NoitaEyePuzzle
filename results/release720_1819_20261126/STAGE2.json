@@ -1,0 +1,230 @@
+{
+  "awake_seconds": 1932.658,
+  "cases": {
+    "en600-floor": {
+      "cpu_seconds": 29.618988,
+      "grade": {
+        "read": false,
+        "status": "RANKED_SCOPES_EXHAUSTED"
+      },
+      "status": "RANKED_SCOPES_EXHAUSTED",
+      "winning_release": null,
+      "wrong_common_rows": [
+        2,
+        3,
+        6,
+        21
+      ],
+      "wrong_row_ranks": [
+        {
+          "conflicts": 7,
+          "rank": 18,
+          "row": 2,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 8,
+          "rank": 12,
+          "row": 3,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 8,
+          "rank": 13,
+          "row": 6,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 9,
+          "rank": 8,
+          "row": 21,
+          "short_paths": 0
+        }
+      ]
+    },
+    "en720-floor": {
+      "cpu_seconds": 14.251456,
+      "grade": {
+        "read": false,
+        "status": "RANKED_SCOPES_EXHAUSTED"
+      },
+      "status": "RANKED_SCOPES_EXHAUSTED",
+      "winning_release": null,
+      "wrong_common_rows": [
+        5,
+        10,
+        15,
+        21
+      ],
+      "wrong_row_ranks": [
+        {
+          "conflicts": 12,
+          "rank": 12,
+          "row": 5,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 10,
+          "rank": 20,
+          "row": 10,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 13,
+          "rank": 5,
+          "row": 15,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 10,
+          "rank": 21,
+          "row": 21,
+          "short_paths": 0
+        }
+      ]
+    },
+    "en720-nonadj": {
+      "cpu_seconds": 13.812095,
+      "grade": {
+        "read": false,
+        "status": "RANKED_SCOPES_EXHAUSTED"
+      },
+      "status": "RANKED_SCOPES_EXHAUSTED",
+      "winning_release": null,
+      "wrong_common_rows": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        10,
+        12
+      ],
+      "wrong_row_ranks": [
+        {
+          "conflicts": 11,
+          "rank": 17,
+          "row": 1,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 11,
+          "rank": 18,
+          "row": 2,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 14,
+          "rank": 7,
+          "row": 3,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 12,
+          "rank": 12,
+          "row": 5,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 12,
+          "rank": 13,
+          "row": 6,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 12,
+          "rank": 14,
+          "row": 7,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 10,
+          "rank": 19,
+          "row": 10,
+          "short_paths": 0
+        },
+        {
+          "conflicts": 13,
+          "rank": 11,
+          "row": 12,
+          "short_paths": 0
+        }
+      ]
+    },
+    "fi600-floor": {
+      "cpu_seconds": 84.897939,
+      "grade": {
+        "certificate": {
+          "ciphertext_equivalent": true,
+          "correct": 1027,
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "qualifies": true,
+          "residuals": [],
+          "reverse": true,
+          "text_sha256": "3a3e5f5c9a03e2d962964fb7d29e6ffbf7ec9c0290f959572dc2d3a65dd1d034"
+        },
+        "read": true,
+        "status": "PASS"
+      },
+      "status": "SAT",
+      "winning_release": [],
+      "wrong_common_rows": [],
+      "wrong_row_ranks": []
+    },
+    "fi720-nonadj": {
+      "cpu_seconds": 27.430466000000003,
+      "grade": {
+        "certificate": {
+          "ciphertext_equivalent": true,
+          "correct": 1027,
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "qualifies": true,
+          "residuals": [],
+          "reverse": true,
+          "text_sha256": "f46af707d03fd274c0bd69f87234b9bf4f502fdf323d3cfbbd2deff732374cf9"
+        },
+        "read": true,
+        "status": "PASS"
+      },
+      "status": "SAT",
+      "winning_release": [
+        3
+      ],
+      "wrong_common_rows": [
+        3
+      ],
+      "wrong_row_ranks": [
+        {
+          "conflicts": 1,
+          "rank": 1,
+          "row": 3,
+          "short_paths": 0
+        }
+      ]
+    },
+    "shuffle600-floor": {
+      "cpu_seconds": 44.800886,
+      "shuffle": "KEYLESS_IN_BOUNDED_SEARCH",
+      "status": "RANKED_SCOPES_EXHAUSTED"
+    },
+    "shuffle720-nonadj": {
+      "cpu_seconds": 13.481609,
+      "shuffle": "KEYLESS_IN_BOUNDED_SEARCH",
+      "status": "RANKED_SCOPES_EXHAUSTED"
+    }
+  },
+  "evaluator_knowledge": "Read archived answers after sealing decisions to grade and report ranks.",
+  "misses": 0,
+  "regressions": 2,
+  "remaining_awake_seconds": 12467.342,
+  "shuffles_keyless": 2,
+  "status": "FAIL",
+  "utc": "2026-11-26T07:18:33.666+00:00"
+}

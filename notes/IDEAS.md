@@ -1,3 +1,34 @@
+<!-- RELEASE720_1819 -->
+## Daily summary — November 26, 2026, step 1819
+
+We checked whether the reader could finish older practice puzzles when told which card moves were wrong.
+That clue let it recover readable English in two floor layouts, and both keys reproduced all nine messages.
+The reader's own choices about which moves to replace recovered both Finnish practices and missed all three English practices.
+Neither shuffled comparison returned a key, and the new practice panel stayed closed.
+The next test will check whether smaller sets of conflicting moves help the reader choose what to release.
+
+## Step 1819 · Ranked release with supplied sites
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1819-REPLAY | Pin the three English misses, two Finnish regressions and two matched shuffles. Replay the five plants and exercise the frozen reader with their move rows held. | PASS. 119 code and 18 asset pins, 45 planted message replays and five exact known-row reads. [Precheck](../results/release720_1819_20261126/STAGE0.json) |
+| 1819-ORACLE | Release the wrong common moves and search full width-four domains with the other common moves held. | PASS 2/3 with evaluator guidance. Floor 600 read 1,021/1,027 in 539.49 CPU s and floor 720 read 1,027/1,027 in 11.43. Non-adjacent 720 capped. The 600-letter plus-three variant read 1,027/1,027 in 845.48. [Oracle results](../results/release720_1819_20261126/STAGE1.json) |
+| 1819-RANK | Choose minimum releases over proved conflicts, using short paths in ties. | FAIL. 398 exhaustive comparisons agree, first release hit all wrong rows in 7/10 injection controls. Archived English 0/3, Finnish 2/2 exact, both shuffles keyless within tested scopes. [Ranked results](../results/release720_1819_20261126/STAGE2.json) |
+| 1819-TRACKED | W4 supplied sites, 83 cards, floor 600 and 720 and non-adjacent 720. | Archived development at 1,500 CPU s per deck and eight ranked alternatives. Fresh 720 gated. Sealed benchmarks remain 720 floor and 840 non-adjacent. [Report](RELEASE720_20261126.md) |
+
+<!-- END_RELEASE720_1819 -->
+
+<!-- FOLDED1819 notes/pending/step1816_IDEAS_ROWS.md ca704ef6be7edcf9ecdda12d34aeaedbec39268cd89cc28c211fe63369390527 -->
+
+# Step 1816 · Compact-rule tracking budgets
+
+Every wrong-rule control contradicted by merged read 25 when the true reader sites were supplied. More blind search time increased depth for some rules and yielded no powered rule, so the full panel rests.
+
+| Step | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 1816-ORACLE | 1 | Supply the true bank and sites to locate the first contradiction on four low-drift rules. Remove site assignments to measure the bank-only and partial-pin stages. | PASS for the depth gate. 64/64 contradicted at reads 3–25, median 11. Zero bank-only rejections at 12 CPU seconds. 4/16 exact plant replays with 60 first-occurrence pins and zero with fewer. [Oracle](../results/trackscale_1816_20261126/STAGE1.json) |
+| 1816-BUDGET | 1 | Repeat the same bilingual practice packets at increasing per-decision CPU budgets. Require at least four of five control rejections and one exact plant completion per language. | UNCLEAR. 141 blind decisions, all capped. Zero powered rules and no long job or Eye reads. [Ladder](../results/trackscale_1816_20261126/STAGE2.json) · [Report](TRACKSCALE_20261126.md) |
+
 <!-- RESETANCHOR_1818 -->
 ## Daily summary — November 26, 2026, step 1818
 

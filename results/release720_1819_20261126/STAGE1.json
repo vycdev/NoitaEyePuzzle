@@ -1,0 +1,149 @@
+{
+  "awake_seconds": 1736.716,
+  "grades": {
+    "en600-floor": {
+      "certificate": {
+        "ciphertext_equivalent": true,
+        "correct": 1021,
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [
+          [
+            4,
+            101,
+            14,
+            22
+          ],
+          [
+            4,
+            109,
+            4,
+            25
+          ],
+          [
+            4,
+            112,
+            14,
+            25
+          ],
+          [
+            4,
+            115,
+            0,
+            10
+          ],
+          [
+            4,
+            116,
+            18,
+            20
+          ],
+          [
+            4,
+            132,
+            14,
+            10
+          ]
+        ],
+        "reverse": true,
+        "text_sha256": "ca0af48e0c827b23463efa15eb8a54b0fdc2d88f15a67eccfb84fa63e76b9013"
+      },
+      "read": true,
+      "status": "PASS"
+    },
+    "en600-floor-plus3": {
+      "certificate": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [],
+        "reverse": true,
+        "text_sha256": "ffc231c30251331b13fc7bf055bb87c0e8e1263e9f7ec49cd28c40ab826cf006"
+      },
+      "read": true,
+      "status": "PASS"
+    },
+    "en720-floor": {
+      "certificate": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [],
+        "reverse": true,
+        "text_sha256": "3b16c462ba367bb64b93433153298b4e8e4557db989e48df4983359cfc60a8bc"
+      },
+      "read": true,
+      "status": "PASS"
+    },
+    "en720-nonadj": {
+      "read": false,
+      "status": "CPU_CAP"
+    }
+  },
+  "reads": 2,
+  "remaining_awake_seconds": 12663.284,
+  "required": 2,
+  "results": {
+    "en600-floor": {
+      "cpu_seconds": 539.4858,
+      "released": [
+        2,
+        3,
+        6,
+        21
+      ],
+      "status": "SAT"
+    },
+    "en600-floor-plus3": {
+      "cpu_seconds": 845.4793589999999,
+      "released": [
+        2,
+        3,
+        6,
+        17,
+        18,
+        21,
+        26
+      ],
+      "status": "SAT"
+    },
+    "en720-floor": {
+      "cpu_seconds": 11.43425,
+      "released": [
+        5,
+        10,
+        15,
+        21
+      ],
+      "status": "SAT"
+    },
+    "en720-nonadj": {
+      "cpu_seconds": 1502.201123,
+      "released": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        10,
+        12
+      ],
+      "status": "CPU_CAP"
+    }
+  },
+  "status": "PASS",
+  "total": 3,
+  "utc": "2026-11-26T07:15:17.723+00:00"
+}

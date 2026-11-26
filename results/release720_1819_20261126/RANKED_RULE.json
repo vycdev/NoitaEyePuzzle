@@ -1,0 +1,54 @@
+{
+  "awake_seconds": 1779.21,
+  "branch_awake_seconds": 65,
+  "cases": [
+    "en600-floor",
+    "en720-nonadj",
+    "en720-floor",
+    "shuffle600-floor",
+    "shuffle720-nonadj",
+    "fi600-floor",
+    "fi720-nonadj"
+  ],
+  "code": [
+    {
+      "bytes": 4557,
+      "path": "scripts/rl1819_blind.py",
+      "sha256": "e5fb4313ae3c97e7d49c0bde96c2408c763f9566e0e45b64468b1824883f34bc"
+    },
+    {
+      "bytes": 6107,
+      "path": "scripts/rl1819_checks.py",
+      "sha256": "e4f7e4fef4022c114895cd50f004490c94ae07002989873ed4a9a771b03db7b6"
+    },
+    {
+      "bytes": 7084,
+      "path": "scripts/rl1819_rank.py",
+      "sha256": "6a719e90e8ad6ab6d9a665c6b0a824d2148f665defdfade83c86eb62ae501ffb"
+    },
+    {
+      "bytes": 3536,
+      "path": "scripts/rl1819_reader.py",
+      "sha256": "b828e602db3352ead93cbbf2702c483ead849cf3f688bf2b6d6942259d19b645"
+    },
+    {
+      "bytes": 12838,
+      "path": "scripts/rl1819_run.py",
+      "sha256": "1b8ea7ea16110341aa955ca39de7e3c61124bd2a40d8be417f39b29e99f90df4"
+    }
+  ],
+  "conflicts": "Distinct exact route and path witnesses, and UNSAT full scopes shrunk only by proved segment contradictions. Timeouts supply no core.",
+  "continuation": "First timed-out scope still hitting every conflict gets remaining budget.",
+  "initial_awake_seconds": 270,
+  "launcher_cpu_seconds": 1496,
+  "max_alternative_scopes": 8,
+  "max_changed_rows": 8,
+  "max_equal_path_moves": 8,
+  "reader_cpu_budget": 1500,
+  "reference": "d5bb811a8",
+  "remaining_awake_seconds": 12620.79,
+  "short_path_horizon": 24,
+  "status": "FROZEN_BEFORE_BLIND_SEARCH",
+  "tie_break": "Maximize the number of distinct contradicted short paths opened by the release. Then prefer individual ranks from conflict membership, short paths, and row ID.",
+  "utc": "2026-11-26T07:16:00.217+00:00"
+}
