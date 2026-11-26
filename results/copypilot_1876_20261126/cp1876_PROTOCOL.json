@@ -1,0 +1,83 @@
+{
+  "arms": [
+    "en0-untied",
+    "en0-tied",
+    "en1-untied",
+    "en1-tied",
+    "fi0-untied",
+    "fi0-tied"
+  ],
+  "awake_seconds": 233.371,
+  "code": {
+    "bytes": 23423,
+    "path": "scripts/cp1876_pilot.py",
+    "sha256": "1cdb3d90c755035d629685dfa2f951438085f42cb3798d5cef69264781a41147"
+  },
+  "exact_key_rule": "A physically legal key that re-encrypts all nine messages exactly. Planted key identity and exact named text are counted separately.",
+  "reader": {
+    "awake_closeout_reserve": 360,
+    "optional_untied_cap": 2400,
+    "optional_untied_rule": "Only after primary readers. Equal floor of remaining CPU less 30 divided by three, capped at 2400 per deck. Skip if the full remaining CPU allowance cannot fit the awake clock.",
+    "optional_untied_trigger": 4000,
+    "tied_and_shuffle_cap": 2400,
+    "total_cpu": 18000,
+    "workers": 2
+  },
+  "remaining_awake_seconds": 14166.629,
+  "selection": "Frozen hits, loss, start ID over contiguous known prefixes",
+  "shuffle": {
+    "rule": "Freeze all supplied cells and all maximal detected window cells plus their nearest neighbors. Per-message shuffle the remaining glyphs under the frozen no-adjacent-repeat shuffler. Take the first of at most 256 consecutive seeds with exactly the same detected maximal and trimmed windows. Reuse the paired proposal menus only on equal prefix, evidence and root pins.",
+    "seed": 109073722343401430371879736515368162586,
+    "source": "en0-tied"
+  },
+  "solver": "1791 W4 / wr1784@5abe84da8",
+  "sparse_wiring": "Unchanged joint and continuation stages consume maximal contiguous prefixes. The frozen observed adjacent-pair filter takes the whole tied crib in ranking and root export. Exact reading consumes the entire tied crib. The native root propagates only reset-anchored paths.",
+  "stage0": {
+    "bytes": 7918,
+    "path": "results/copypilot_1876_20261126/cp1876_STAGE0.json",
+    "sha256": "fb6115628eb756af7e0fc7d0dcdbc276c1575fb26acbbeed56de15eb94ef5e66"
+  },
+  "stage1_bar": {
+    "fewer_wrong_rows_at_least": 2,
+    "shuffle_keyless": true,
+    "tied_exact_keys_at_least": 2
+  },
+  "stage3": {
+    "exact_keys_at_least": 3,
+    "min_awake_seconds": 6000,
+    "min_cpu_seconds": 9000,
+    "reader_cap": 3000,
+    "shuffle_keyless": true,
+    "supplied": 480,
+    "tags": [
+      "en2",
+      "en3",
+      "fi1",
+      "fi2"
+    ]
+  },
+  "starts": [
+    16,
+    17,
+    18,
+    13,
+    11,
+    10,
+    12,
+    15,
+    14,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "FROZEN_BEFORE_PROPOSALS",
+  "utc": "2026-11-26T22:11:13.371+00:00",
+  "wrong_rows": "Compare all selected rows with the planted rows after all primary decisions are pushed. Count nonterminal occurrences of each wrong row's letter in original, copied and hidden positions."
+}
