@@ -1,3 +1,18 @@
+<!-- PREFIXGROW_1841 -->
+## Daily summary — November 26, 2026, step 1841
+
+We checked whether a puzzle solver had already tried keeping every possible partial key while reading the known beginnings one letter at a time.
+Step 1345 used that method on a smaller deck and checked its results against brute force on nine tiny examples.
+Its harder English and Finnish tests ran out of memory within the known beginnings, with tens of thousands of possible card assignments or more.
+The duplicate rule stopped this run before the larger W4 test, so no new readable text appeared.
+The next task is to count how many early W4 states must survive without listing them one by one.
+
+| Tier 1 row | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1841-DUPLICATE | Carrying all surviving keys in time order might make long W4 prefixes easier to solve. | Check the ledger, map and source for an earlier lossless prefix search on a deck reader. | DUPLICATE at the mechanism level. Step 1345 carried all survivors until the known text ended or resources ran out. Its six harder cases produced zero certified reads. W4 L = 93, 80, 67 and 50 and the shuffle were unrun. [Report](PREFIXGROW_20261126.md) · [Decision](../results/prefixgrow_1841_20261126/STAGE0.json) |
+
+<!-- END_PREFIXGROW_1841 -->
+
 <!-- PREFIXW4_1837 -->
 ## Daily summary — November 26, 2026, step 1837
 
