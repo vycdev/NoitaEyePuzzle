@@ -459,7 +459,11 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 108. **ENDFIELD2 step 1845 — no shared closing cleared either powered test.** Fresh all-nine flags were **10/10 English and 9/10 Finnish at 19 letters** for the step 1844 score and **10/10 in each language at 14** for the joint rarity score. Four-message flags were **10/10 and 9/10** at 19, and **1/10 each** at 14. Zero flags were **0/10 each** and **1/10 each**, respectively. Both Eye runs charged both anchors and the .005 two-arm threshold. A scored **1/1** with adjusted tails **.3752/.3752**, and B scored **5,728/5,005** with **.0552/.1239**. The pairs among E1, E3 and E4 share compatible stretches of 19/18 glyphs with zero internal equalities. W4–E5 alone has an equality, at lengths 11/10. None is contained in an aligned 1246/1267 window. The measured sensitivity is 14 for all nine and 19 for four under the tested practice laws. Lanes 1–2 receive no closing crib. [Step 1845](ENDFIELD2_20261126.md) · [Controls](../results/endfield2_1845_20261126/PILOT.json) · [Eye scores](../results/endfield2_1845_20261126/EYE.json)
 
+109. **FORKDRIFT1847 — the post-fork aligned-agreement test stopped at the free-move control.** The 1842 tree and 18-window mask left **765** eligible pair cells at the frozen **K=24**. Among ten fresh 27-reader decks per cell, English/Finnish flags were **9/9 L1249, 9/8 W4, 5/8 W6, 3/7 W8 and 0/2 free**. The free bar was at most one per language. The two Finnish free decks flagged at **.0096 and .0001** using 9,999 shifted draws. All 100 supplied-key decks round-tripped. The Eye score stayed gated. [Step 1847 report](FORKDRIFT_20261126.md) · [Practice and per-offset profiles](../results/forkdrift_1847_20261126/PILOT.json)
+
 ## Constraints for the solver lanes
+
+- **FORKDRIFT1847, lanes 1–2.** Keep the current width panel. The failed Finnish free control leaves Eye move-width likelihoods and new equal-letter candidates unavailable. [Fact 109 controls](FORKDRIFT_20261126.md)
 
 - **HEADERIN1827, lanes 1–2.** For an encrypted first glyph with identical hidden openings, equate the nine first moves' pull values at the sites traced back from each branch's shared reads. Use each equality within its branch. [Clause and cut fractions](../results/headerin_1827_20261126/STAGE3.json)
 
