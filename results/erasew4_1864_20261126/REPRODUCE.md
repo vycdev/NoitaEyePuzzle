@@ -10,6 +10,8 @@ python -B scripts/ew1864_run.py pilot
 
 The main command is `python -B scripts/ew1864_run.py main`. It requires a recorded pilot pass. Stage 1 publishes the frozen protocol. Fresh search workers accept only the packet and proposal hints. The frozen protocol and seeds let the evaluator regenerate the draws.
 
+The pilot's original exact-read workers hit the native root allocation guard before grading. The published continuation command is `python -B scripts/ew1864_resume.py pilot`. It reuses those proposal files and debits the earlier worker charges. It computes the same native root masks before creating SAT clauses. See [the continuation record](STAGE2_RESUME_PROTOCOL.json).
+
 `PINS.json` records the original proposals and W4 reader dependencies, including all six historical packet hashes. `SOURCES.json` gives the Gutenberg editions and exact digest of each downloaded edition. `STAGE2_INPUTS.json` and, where present, `STAGE3_INPUTS.json` give the fresh packet hashes. `RETENTION.json` lists the retained packets and keys. The exact receipt checks replay every glyph in both directions and list each changed position. For a retained solver witness:
 
 ```sh
