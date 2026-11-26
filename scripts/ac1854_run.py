@@ -212,7 +212,7 @@ def freeze():
 
 
 def confirm(revision):
-    protocol_path = OUT / "PROTOCOL.json"
+    protocol_path = OUT / "PROTOCOL_V2.json"
     git("merge-base", "--is-ancestor", revision, "origin/main")
     assert protocol_path.read_bytes() == git("show", f"{revision}:{protocol_path}")
     protocol = read(protocol_path)
@@ -251,9 +251,9 @@ def pilot(revision):
                 book = receipt["selected_ids"][lang][i % 2]
                 for attempt in range(64):
                     tick(reserve=120)
-                    case = f"pilot/{lang}/{law}/{i}/{attempt}"
+                    case = f"pilot/v2/{lang}/{law}/{i}/{attempt}"
                     packet, truth, row = practice(case, law, book, model)
-                    fragments = [sha256(tokens[book][off:off+136].encode()).hexdigest()
+                    fragments = [sha256(tokens[book][off:off+136]).hexdigest()
                                  for off in row["source_offsets"]]
                     if len(set(fragments)) == len(fragments) and seen.isdisjoint(fragments):
                         seen.update(fragments)

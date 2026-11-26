@@ -1,0 +1,270 @@
+{
+  "amendment": "PILOT_PATCH.json records a pre-score input-type correction and discarded launch.",
+  "awake_cap": 10800,
+  "candidate_depths": [
+    48,
+    56,
+    64,
+    72,
+    83,
+    96,
+    112,
+    null
+  ],
+  "candidate_scores": [
+    "cycles",
+    "potential"
+  ],
+  "code": [
+    {
+      "bytes": 11888,
+      "path": "scripts/ac1854_setup.py",
+      "sha256": "25810abcaac3f0235623e2246ef910216931bd43bb3b4947e2ac052c6ab74722"
+    },
+    {
+      "bytes": 8248,
+      "path": "scripts/ac1854_stat.py",
+      "sha256": "ba6eadba7a19e974c563925d6f1b31a5c211fc573ff1fa0dea9ec7bafd965f73"
+    },
+    {
+      "bytes": 8653,
+      "path": "scripts/ac1854_sources.py",
+      "sha256": "07f7d4240625e1d61eab7c7863e3510ccfb350af3b77f345e8dd84eebea823d6"
+    },
+    {
+      "bytes": 20898,
+      "path": "scripts/ac1854_run.py",
+      "sha256": "dcf2a946e1742ce216d6dec2e70919cdac6fade69ed5d94da44d7edcd19a48a2"
+    },
+    {
+      "bytes": 5357,
+      "path": "scripts/ac1854_native.cpp",
+      "sha256": "d88b7f24fa65c7819368951f31f46315b46a0629602f46c49771b4f107edd723"
+    },
+    {
+      "bytes": 24411,
+      "path": "scripts/en1840_measure.py",
+      "sha256": "c9cbbb9a19cca8ef2261e99dafbb4afad0264dcd5ab166267d3d2eff48a7d05d"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 11797,
+      "path": "scripts/vd1852_setup.py",
+      "sha256": "28a597b25f9cafbb2daa181857d35c39388e0bd9918881e286a378be22001135"
+    },
+    {
+      "bytes": 6420,
+      "path": "scripts/vd1852_sources.py",
+      "sha256": "407538e214e37a0a05f487c9b1e19852f6a934e080c5a732017cc7a5e0a63e16"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 6435,
+      "path": "scripts/tq1283_common.py",
+      "sha256": "b983a795496ed043a1229c823f2c2634886f45926955d059d5d971f6f327353f"
+    },
+    {
+      "bytes": 6522,
+      "path": "scripts/wd1259_model.py",
+      "sha256": "c227ae6eff280c5beda753666d076cd92fd1b0f7fc7f63d70b3db9f78f43ec80"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    }
+  ],
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "cut": "Keep aligned pairs whose two zero-based body positions are both below the cutoff.",
+  "cycle_stat": "Count simple 3- and 4-vertex undirected edge cycles once, reversing offset signs against directed edges. Include parallel edge choices separately, and require at least two representative window IDs.",
+  "depth": 83,
+  "edges": "Exclude zero offsets. Count each directed (A glyph,B glyph,delta mod 83) once. Retain all carrier windows; assign the lowest carrier ID as the fixed representative. Self-loops survive as edges but satisfy no nonzero offset.",
+  "eye_scores_opened": 0,
+  "fresh_source_rule": "Use the first two audited zero-hit editions per language in the fixed candidate list, where zero hits means no prior usage or unclassified match. Identified pre-plant candidate inventories and conservative index entries remain recorded. Alternate books within each law; use the first distinct set of 136-token source fragments, up to 64 seed draws.",
+  "gate": {
+    "L1249_min_each_language": 16,
+    "eye": "One gated score with both tails plus witness. On a flag, report carrier windows and all leave-one-window-out changes at the same cutoff, calibrating each omission against the identically omitted reference decks.",
+    "free_max_each_language": 1,
+    "pilot_sizes": {
+      "L1249": 20,
+      "W4": 10,
+      "W6": 10,
+      "free": 20
+    },
+    "widths_descriptive": "W4 and W6 flag fractions and Wilson 95% intervals."
+  },
+  "permuted_reference": {
+    "draws": 9999,
+    "method": "Shuffle signed offsets across all 18 window IDs. Keep the edge graph and its representative assignments fixed, even when reassignments make two offsets equal. This conditional stress test also breaks geometry-induced equalities, so it is descriptive.",
+    "seed": 16662598405885665643
+  },
+  "pilot_seed_namespace": "pilot/v2/{language}/{law}/{index}/{attempt}",
+  "potential_stat": {
+    "method": "Seeded random-priority spanning forests with free-slot placement, then evaluate all transpositions exactly per pass. Steepest positive gain with glyph-order ties. Keep first best witness, rotate so pos[0]=0. Full-size score is a verified lower bound.",
+    "restarts": 32,
+    "seed": 4179533042764673690,
+    "swap_passes": 16
+  },
+  "pre_pilot": true,
+  "primary_reference": {
+    "decks": 320,
+    "flag_alpha": "1/20",
+    "law": "free/C0nd",
+    "minimum": 85,
+    "rule": "Flag using the matched-practice tail. Report the additional window-permutation tail on any authorized Eye score.",
+    "tail": "Inclusive upper (1 + count >= score) / (1 + reference n)."
+  },
+  "primary_score": "cycles",
+  "python": "3.12.15",
+  "receipts": [
+    {
+      "bytes": 266,
+      "path": "results/advcycle_1854_20261126/START.json",
+      "sha256": "7f668e1335f8f2c60548e595a18a12fe559a79a7dce5070e23f010b46d62752f"
+    },
+    {
+      "bytes": 17318,
+      "path": "results/advcycle_1854_20261126/STAGE0.json",
+      "sha256": "75d65e486b8ee991883de93acc8b3c8252e67fe6c6c4ddb23de6d1885b85305d"
+    },
+    {
+      "bytes": 26475,
+      "path": "results/advcycle_1854_20261126/TOYS.json",
+      "sha256": "ddb2c3c06bfd3e3b622e8a9127d3a488af335145bea0fdd830637aa6e4101a59"
+    },
+    {
+      "bytes": 325824,
+      "path": "results/advcycle_1854_20261126/DEVELOPMENT.json",
+      "sha256": "ead1d618089b5604b18381032a0371bb2fbef0d1e05c5da41feacc2038154228"
+    },
+    {
+      "bytes": 244927,
+      "path": "results/advcycle_1854_20261126/REFERENCE.json",
+      "sha256": "8359d5f1c8edf4a0f07c98374a384b9bc67ff405656bc10869a113daa80d6dfa"
+    },
+    {
+      "bytes": 16608,
+      "path": "results/advcycle_1854_20261126/SOURCES.json",
+      "sha256": "1d44a54882d92e62b80a080993869a6f02fed999dd9a4bb47dff20278ac832ee"
+    },
+    {
+      "bytes": 9697,
+      "path": "results/advcycle_1854_20261126/PROTOCOL.json",
+      "sha256": "23d1e9e1465328866ce8532128edfefdbbfa6dd28f27437d8172553d5e0ffb2d"
+    },
+    {
+      "bytes": 677,
+      "path": "results/advcycle_1854_20261126/PILOT_PATCH.json",
+      "sha256": "63947705ead5307ac664f6a615fcea641b85cebcffc9f356f7c1cc24088a9278"
+    }
+  ],
+  "seed": "First unsigned 64 bits of SHA256('ADVCYCLE1854/' + case/purpose), big endian.",
+  "selection": "On practice only, choose among the declared depths and two scores by maximizing the smaller and then combined bilingual L1249 flag counts, minimizing the larger and combined free flag counts, then AUC. Use menu order for exact ties. Use disjoint free calibration and selection decks.",
+  "step": 1854,
+  "synthetic": {
+    "key": "Random reset, random non-adjacent bank, independent uniform nonzero advance, inherited no-double L1249/W4/W6/C0nd move priors. Coordinates conjugated to physical advance.",
+    "known_roundtrip": true,
+    "laws": [
+      "L1249",
+      "free",
+      "W4",
+      "W6"
+    ],
+    "pilot_books": {
+      "en": [
+        30689,
+        11521
+      ],
+      "fi": [
+        74992,
+        43836
+      ]
+    },
+    "plaintext": "P-style 1774/1840 opening tree, middle halves of normalized A27 prose. Plant literal copies by simultaneous projection at the exact 18 S3 geometries, including overlaps. No imposed edits, repeat masks, or copy rediscovery.",
+    "reference_books": {
+      "en0": {
+        "id": 1400,
+        "normalized_sha256": "683aec693356efa0ca4aa6bc8ab18dade6cdd6e5d5e95caa60606e2de9e764d1",
+        "raw": {
+          "bytes": 1033801,
+          "path": "generated/eyelike_1774/sources/pg1400.txt",
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        },
+        "title": "Great Expectations",
+        "url": null
+      },
+      "en1": {
+        "id": 1260,
+        "normalized_sha256": "b33611f519d87fcf90c879c70f278b6a22dab987340ffea2a09a70526fb4a5a9",
+        "raw": {
+          "bytes": 1070329,
+          "path": "generated/eyelike_1774/sources/pg1260.txt",
+          "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+        },
+        "title": "Jane Eyre",
+        "url": null
+      },
+      "fi0": {
+        "id": 65928,
+        "normalized_sha256": "bb7f28656881fec3727ae2fcc664b4061f2ad48a49329ae53a786a3c611ca088",
+        "raw": {
+          "bytes": 432088,
+          "path": "generated/eyelike_1774/sources/pg65928.txt",
+          "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+        },
+        "title": "Toisten ihmisten lapset",
+        "url": null
+      },
+      "fi1": {
+        "id": 71242,
+        "normalized_sha256": "9b526856f6b45c39529e2fe77a03c353070912b173557f829c56115b63abe54c",
+        "raw": {
+          "bytes": 123345,
+          "path": "generated/eyelike_1774/sources/pg71242.txt",
+          "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+        },
+        "title": "Syd\u00e4nmailta",
+        "url": null
+      }
+    }
+  },
+  "workers": 1
+}
