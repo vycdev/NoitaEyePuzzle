@@ -1,0 +1,9 @@
+{
+  "deck": 83,
+  "source": "results/errtol_1836_20261126/GLYPH_NEIGHBOURS.json",
+  "positions": "Draw distinct uniformly sampled non-frame glyph positions across the nine messages. Index zero in each message is protected.",
+  "substitution": "Independently choose a uniform label from the in-deck neighbours at Hamming distance one in the three base-five directions.",
+  "max_erasures": 3,
+  "erasure": "Keep the letter and move at the observation. Require the emitted glyph to be exactly the observed value or one of its in-deck single-direction neighbours. Charge one precisely when they differ.",
+  "minimum": "Exhaust all smaller erasure bounds or certify a lower bound before accepting a witness."
+}
