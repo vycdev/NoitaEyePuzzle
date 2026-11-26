@@ -1,0 +1,109 @@
+{
+  "dependencies": {
+    "pysat": "1.9.dev17",
+    "python": "3.12.15"
+  },
+  "draws": {
+    "bytes": 6749,
+    "path": "results/ladder6_1828_20261126/DRAWS.json",
+    "sha256": "f13d0dd8e7bd2f0b14d2fe43d98431a854093009c4b83a355f16d99f141bef0e"
+  },
+  "finite_controls": {
+    "cases": 40,
+    "cases_with_two_partly_open_rows": 14,
+    "enumeration_and_peeling_cases": 40,
+    "literal_keys": 65140,
+    "planted_or_equivalent": 254
+  },
+  "full_width_controls": {
+    "dev-en": {
+      "anchored_arcs": 7,
+      "paths": 880,
+      "planted_constraints_pass": true,
+      "sat_rows": 24
+    },
+    "dev-fi": {
+      "anchored_arcs": 1,
+      "paths": 879,
+      "planted_constraints_pass": true,
+      "sat_rows": 19
+    },
+    "w6-en": {
+      "anchored_arcs": 1,
+      "paths": 889,
+      "planted_constraints_pass": true,
+      "sat_rows": 22
+    },
+    "w6-fi": {
+      "anchored_arcs": 1,
+      "paths": 877,
+      "planted_constraints_pass": true,
+      "sat_rows": 21
+    }
+  },
+  "memory_guard": {
+    "binary": {
+      "bytes": 35232,
+      "path": "generated/ladder6_1828/memory.dylib",
+      "sha256": "b8f073c8658e8061fbc8b014cb955c32ce065b0f1ce981dabcdc624ac08b6eef"
+    },
+    "configured_bytes": 5368709120,
+    "method": "Pre-exec Apple Silicon allocation guard with 25% footprint reserve and owned-child RSS check.",
+    "oversize_allocation_exit": 75,
+    "smoke_bytes": 67108864,
+    "source": {
+      "bytes": 4358,
+      "path": "scripts/ld1828_memory.cpp",
+      "sha256": "63d45089636bffc64b3be8a30cc3bab6b6383bdb18cbc5eba93753b9b1e1ac93"
+    }
+  },
+  "precheck": {
+    "bytes": 5187,
+    "path": "results/ladder6_1828_20261126/STAGE0.json",
+    "sha256": "1630819a6039d79993eac78b091cc19db7d840c9693bdf2a09e03d2542446831"
+  },
+  "reporting": [
+    "Pair uniqueness requires exhaustive enumeration with one answer or a forced-arc proof.",
+    "At the 16-witness quota the exact count is unknown. Multiple witnesses plus the verified plant certify equivalence.",
+    "CPU caps count separately from the 16-witness quota. A capped pair with two full replays still has a certified nontrivial class.",
+    "The two controls must be proved keyless to pass Stage 1. At the top they may be keyless or capped with no witnesses.",
+    "No Eye input or recovery gate credit. All letters in this benchmark are supplied."
+  ],
+  "rule": [
+    "Fold supplied actions with the 1806 position projection. Keep each glyph's first and successive sightings.",
+    "Pin single free arcs from both ends, including off-support identities when all six moved sites are forced.",
+    "With several free rows, enumerate small projected upper sets using the 1806 single-row code on target-only paths.",
+    "Share legal width-six permutation arcs across all paths. Encode two-action paths exactly; learn sound touch clauses and exact path conflicts for longer paths.",
+    "Spend two CPU seconds per open row on exact joint projection with others free, up to four distinct row witnesses.",
+    "Promote only proved singleton rows. Explore complete menus smallest first, lexicographic row ID on ties, depth first with contradiction backtracking.",
+    "A replayable joint witness selects its own branch first. Open lists stay unrestricted; the exact SAT backend searches their remaining choices.",
+    "All-rung rows unused by updates take identity without using their planted values."
+  ],
+  "scope": "Opened synthetic W6, 83 cards, nine messages, known reset and sites, all 1027 letters supplied.",
+  "shots": {
+    "large_ladder_cpu": 900,
+    "pair_cpu": 60,
+    "pair_enum_limit": 16,
+    "small_ladder_cpu": 300,
+    "stage1_maximum_cpu_caps": 4,
+    "stage1_minimum_certified_pairs": 40,
+    "top_minimum_replay_decks": 3
+  },
+  "solver": [
+    {
+      "bytes": 21825,
+      "path": "scripts/ld1828_run.py",
+      "sha256": "91da77c211e2081bb807273b3630cd7942b36d8636899a9d9d344f85639730c3"
+    },
+    {
+      "bytes": 21149,
+      "path": "scripts/ld1828_solver.py",
+      "sha256": "92db92ac5e86ff716b45c5e6de23a0415a0352563a02e4efe36fe8bb3e62809a"
+    },
+    {
+      "bytes": 4707,
+      "path": "scripts/ld1828_checks.py",
+      "sha256": "4d1d9d1c224cce03e82bb23ca1bab8f29ad473142a68fb8f9887761f57aa0971"
+    }
+  ]
+}

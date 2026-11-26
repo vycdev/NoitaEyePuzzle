@@ -1,0 +1,167 @@
+{
+  "awake_seconds": 183.208,
+  "cases": {
+    "dev-en": {
+      "evaluator": {
+        "bytes": 33173,
+        "path": "generated/wide6_1806/evaluator/dev-en.json",
+        "sha256": "3937d5a59575b569b7b2981e20b4ada02fe81339ca0109670dedf557eb83c564"
+      },
+      "oracle_cpu_seconds": 2.3022020000000003,
+      "packet": {
+        "bytes": 21644,
+        "path": "generated/wide6_1806/inputs/dev-en.json",
+        "sha256": "f8c9e6e5f02f2ce0819a186ec333de05d4063a875d4f4e78d14851174e59b48d"
+      },
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "unique": 23,
+      "used": 24
+    },
+    "dev-fi": {
+      "evaluator": {
+        "bytes": 33135,
+        "path": "generated/wide6_1806/evaluator/dev-fi.json",
+        "sha256": "62c07093e289311e2f7593cfe730466a6e273f8fa7b684d22fde573f7dcf3ca0"
+      },
+      "oracle_cpu_seconds": 1.895887,
+      "packet": {
+        "bytes": 21581,
+        "path": "generated/wide6_1806/inputs/dev-fi.json",
+        "sha256": "eae6529b9c72e588a5971bce895e56bc44b013644ca210ab04bf9662dc69af67"
+      },
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "unique": 18,
+      "used": 19
+    },
+    "w6-en": {
+      "evaluator": {
+        "bytes": 34122,
+        "path": "generated/width83_1758/evaluator/w6-en.answer.json",
+        "sha256": "80ba3fdae8723988e07f5c7a6d8cc05bfb7c1b9f2d4d9325ace0cfad42d75cc5"
+      },
+      "oracle_cpu_seconds": 2.151416,
+      "packet": {
+        "bytes": 21649,
+        "path": "generated/width83_1758/inputs/w6-en.packet.json",
+        "sha256": "33edc2ed4b8c237eff168b9a87061e9efc742bcd1269a054339d3f18c77bd011"
+      },
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "unique": 21,
+      "used": 22
+    },
+    "w6-fi": {
+      "evaluator": {
+        "bytes": 34124,
+        "path": "generated/width83_1758/evaluator/w6-fi.answer.json",
+        "sha256": "2ce22e06ed361bb27bc2fb6de74b87fe8a180fb754a337a8012c0b3c8fbfc77e"
+      },
+      "oracle_cpu_seconds": 2.2792879999999998,
+      "packet": {
+        "bytes": 21644,
+        "path": "generated/width83_1758/inputs/w6-fi.packet.json",
+        "sha256": "2da2e92aa1b25433464debbe63a7b348c0540eda6eb6f8f806daf9760a15bebd"
+      },
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "unique": 18,
+      "used": 21
+    }
+  },
+  "historical_oracle_toys": 72,
+  "historical_overlap": {
+    "checked": [
+      "notes/IDEAS.md",
+      "data/research-map.json"
+    ],
+    "exact_prior": false,
+    "related": {
+      "1259": "W6 all-row soft rounding and other width laws, with names/text given; no withheld-row ladder.",
+      "1663": "Exact two-row finite menus with 770 supplied letters and a hidden suffix; no full-text W6 ladder.",
+      "1758": "W6 proposals and width ladder, not controlled subsets of planted W6 move rows.",
+      "1806": "Exact one-row projections and reset-only all-row prefix SAT on these four decks.",
+      "1809": "Joint unknown supports, no exact conditional multi-row recovery.",
+      "1818": "Reset-anchored joint W6 search at all rows withheld, no intermediate rungs."
+    }
+  },
+  "planted_messages": 36,
+  "remaining_awake_seconds": 12416.792,
+  "reused_scripts": [
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 11443,
+      "path": "scripts/wd1806_data.py",
+      "sha256": "46d151dd915a9fc44c2027435623ead2c3b3c9accca00908c6001c2ffb5edf96"
+    },
+    {
+      "bytes": 12671,
+      "path": "scripts/wd1806_oracle.py",
+      "sha256": "d074fe4c3ff64e96f27924a81aa019c2ea2d03921339b1cce6de9ded79fb3787"
+    },
+    {
+      "bytes": 7157,
+      "path": "scripts/nj1606_common.py",
+      "sha256": "3d12d4df07fcf093220386766522d01eb655564098df9e38686d858ebbd3a2cc"
+    },
+    {
+      "bytes": 4306,
+      "path": "scripts/lw1780_layout.py",
+      "sha256": "0489e9774d12e3201db49580e0892a73dc72a3d07aba3d9bfc945ce1ef612d16"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    }
+  ],
+  "shuffled_controls": {
+    "w6-en-shuffle": {
+      "changed": 932,
+      "packet": {
+        "bytes": 21649,
+        "path": "generated/ladder6_1828/w6-en-shuffle.json",
+        "sha256": "b6f09c26504339b15fa7dd1b0b1d8274a143c1558a871c0ac5f73d0eeb462f67"
+      },
+      "seed": 18090003,
+      "source": "w6-en"
+    },
+    "w6-fi-shuffle": {
+      "changed": 915,
+      "packet": {
+        "bytes": 21644,
+        "path": "generated/ladder6_1828/w6-fi-shuffle.json",
+        "sha256": "c51acbdd3bbe8b831766b9be00e0c6235759164a5c7e9d860a9018c931288a5a"
+      },
+      "seed": 18280003,
+      "source": "w6-fi"
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-26T09:25:52.208+00:00"
+}
