@@ -1,0 +1,42 @@
+{
+  "A_feasible_B_infeasible_cases": 93,
+  "awake_seconds": 798.841,
+  "counts": {
+    "A_FEASIBLE": 211,
+    "A_INFEASIBLE": 128,
+    "B_FEASIBLE": 118,
+    "B_INFEASIBLE": 221,
+    "independent_pure_engine_checks": 14
+  },
+  "cpu_seconds": 17.003525,
+  "deck_sizes": [
+    7,
+    11,
+    17,
+    23,
+    29
+  ],
+  "examples": [
+    {
+      "bank": 2,
+      "cards": 17,
+      "example": "a common bank is required",
+      "result": {
+        "A": "INFEASIBLE",
+        "B": "INFEASIBLE"
+      }
+    },
+    {
+      "bank": 5,
+      "cards": 17,
+      "example": "a common reset adds a new condition",
+      "result": {
+        "A": "FEASIBLE",
+        "B": "INFEASIBLE"
+      }
+    }
+  ],
+  "raw_eye_reads": 0,
+  "status": "PASS",
+  "utc": "2026-11-26T03:23:35.842+00:00"
+}
