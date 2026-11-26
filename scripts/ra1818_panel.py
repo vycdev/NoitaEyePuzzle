@@ -139,6 +139,8 @@ def grade(tag, result, timing, answer_spec):
           "joint_stats", "menu_phase_cpu_seconds", "row_cpu_seconds") if k in result}
     row.update(status=status, timing=timing, read=False)
     if answer_spec is None:
+        if "key" in result:
+            row.update(replay=replay(read(payload(tag)), result["key"], WIDTH), read=True)
         return row
     packet = read(payload(tag))
     key = read(ROOT / verify(answer_spec)["path"])
