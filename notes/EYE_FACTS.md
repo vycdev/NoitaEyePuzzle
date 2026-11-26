@@ -469,6 +469,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 113. **ADVCYCLE1854 — the common advance-cycle test missed the practice power bar.** The 18 copy-window offsets were rebuilt over 1,027 body glyphs. The frozen score counted mixed-window triangles and squares whose signed offsets sum to zero mod 83, using aligned cells with both body clocks below 83. The .05 cutoff was 85 from 320 matched free-move decks. Fresh English/Finnish flags were **0/20 and 2/20 L1249** against **16/20 each**, **0/20 each free**, and **0/10 each W4 and W6**. Both scores passed 72 exhaustive synthetic toy checks. The Eye score stayed closed, leaving no Eye tails, proposed starting order or readable text. [Report](ADVCYCLE_20261126.md) · [Fresh pilot](../results/advcycle_1854_20261126/PILOT.json)
 
+114. **COUNTFIELD1856 — a fixed-tree permutation cannot detect a perfect opening counter.** The two committed glyph tables agreed on all nine lengths, nine first glyphs and 36 archived opening depths. The maximum over 170 distinct rules flagged **10/10** progression, **10/10** padding and **10/10** modulo plants, with **0/20** unplanted controls. All ten digit or number-word plants matched their opening trees exactly and passed the book tail, but every length/frame permutation kept their score at the menu maximum, yielding **0/10** joint flags. The required **8/10** per class kept the Eye score closed, leaving no new crib or readable text. [Report](COUNTFIELD_20261126.md) · [Rebuild](../results/countfield_1856_20261126/STAGE0.json) · [Pilot](../results/countfield_1856_20261126/PILOT.json)
+
 
 ## Constraints for the solver lanes
 

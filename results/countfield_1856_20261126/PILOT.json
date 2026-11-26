@@ -1,0 +1,4039 @@
+{
+  "distinct_total_fragments": 4160,
+  "eye_score_opened": false,
+  "freeze_commit": "ecf7f3c5a83405af5869b27b4572dddb9ecfb923",
+  "packet_receipt": {
+    "bytes": 120086,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/countfield_1856_20261126/generated/cf1856_pilot_packets.jsonl",
+    "sha256": "824d1edec1cfec4abcf40e7f9a698e145ff86d4716d6a797dfba29a32a06ea52"
+  },
+  "pilot_counts": {
+    "A": {
+      "bar_pass": true,
+      "book_flags": 10,
+      "count": 10,
+      "flags": 10,
+      "permutation_flags": 10
+    },
+    "B": {
+      "bar_pass": true,
+      "book_flags": 10,
+      "count": 10,
+      "flags": 10,
+      "permutation_flags": 10
+    },
+    "C": {
+      "bar_pass": false,
+      "book_flags": 10,
+      "count": 10,
+      "flags": 0,
+      "permutation_flags": 0
+    },
+    "D": {
+      "bar_pass": true,
+      "book_flags": 10,
+      "count": 10,
+      "flags": 10,
+      "permutation_flags": 10
+    },
+    "clean": {
+      "bar_pass": true,
+      "book_flags": 0,
+      "count": 20,
+      "flags": 0,
+      "permutation_flags": 0
+    }
+  },
+  "records": [
+    {
+      "best": {
+        "aliases": [],
+        "id": "A/interleaved",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "intercept": 128,
+              "residual": 0,
+              "step": -2
+            }
+          ],
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "A/0",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "A/interleaved",
+      "planted_witness": {
+        "fits": [
+          {
+            "group": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "intercept": 128,
+            "residual": 0,
+            "step": -2
+          }
+        ],
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "A/separate",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8
+              ],
+              "intercept": 128,
+              "residual": 0,
+              "step": -4
+            },
+            {
+              "group": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 126,
+              "residual": 0,
+              "step": -4
+            }
+          ],
+          "residual": 0
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 291,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.00292
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "A/east-first",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 98,
+              "residual": 0,
+              "step": 4
+            }
+          ],
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "A/1",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "A/east-first",
+      "planted_witness": {
+        "fits": [
+          {
+            "group": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              1,
+              3,
+              5,
+              7
+            ],
+            "intercept": 98,
+            "residual": 0,
+            "step": 4
+          }
+        ],
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "A/separate",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8
+              ],
+              "intercept": 98,
+              "residual": 0,
+              "step": 4
+            },
+            {
+              "group": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 118,
+              "residual": 0,
+              "step": 4
+            }
+          ],
+          "residual": 0
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 311,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.00312
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "A/separate",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8
+              ],
+              "intercept": 103,
+              "residual": 0,
+              "step": 5
+            },
+            {
+              "group": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 124,
+              "residual": 0,
+              "step": -3
+            }
+          ],
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "A/2",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "A/separate",
+      "planted_witness": {
+        "fits": [
+          {
+            "group": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "intercept": 103,
+            "residual": 0,
+            "step": 5
+          },
+          {
+            "group": [
+              1,
+              3,
+              5,
+              7
+            ],
+            "intercept": 124,
+            "residual": 0,
+            "step": -3
+          }
+        ],
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/east-first/1",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 2345,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.02346
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "A/interleaved",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "intercept": 102,
+              "residual": 1,
+              "step": 2
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "flag": true,
+      "label": "A/3",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "A/interleaved",
+      "planted_witness": {
+        "fits": [
+          {
+            "group": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "intercept": 102,
+            "residual": 1,
+            "step": 2
+          }
+        ],
+        "residual": 1
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "A/separate",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8
+              ],
+              "intercept": 102,
+              "residual": 1,
+              "step": 4
+            },
+            {
+              "group": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 104,
+              "residual": 1,
+              "step": 4
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 18,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.00019
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "A/east-first",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 124,
+              "residual": 1,
+              "step": -2
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "flag": true,
+      "label": "A/4",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "A/east-first",
+      "planted_witness": {
+        "fits": [
+          {
+            "group": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              1,
+              3,
+              5,
+              7
+            ],
+            "intercept": 124,
+            "residual": 1,
+            "step": -2
+          }
+        ],
+        "residual": 1
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "A/separate",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8
+              ],
+              "intercept": 124,
+              "residual": 1,
+              "step": -2
+            },
+            {
+              "group": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 114,
+              "residual": 1,
+              "step": -2
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 35,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.00036
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "A/separate",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8
+              ],
+              "intercept": 125,
+              "residual": 1,
+              "step": -3
+            },
+            {
+              "group": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 119,
+              "residual": 1,
+              "step": 3
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "flag": true,
+      "label": "A/5",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "A/separate",
+      "planted_witness": {
+        "fits": [
+          {
+            "group": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "intercept": 125,
+            "residual": 1,
+            "step": -3
+          },
+          {
+            "group": [
+              1,
+              3,
+              5,
+              7
+            ],
+            "intercept": 119,
+            "residual": 1,
+            "step": 3
+          }
+        ],
+        "residual": 1
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 32,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 2373,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.02374
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "A/interleaved",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "intercept": 133,
+              "residual": 1,
+              "step": -3
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "flag": true,
+      "label": "A/6",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "A/interleaved",
+      "planted_witness": {
+        "fits": [
+          {
+            "group": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "intercept": 133,
+            "residual": 1,
+            "step": -3
+          }
+        ],
+        "residual": 1
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "A/separate",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8
+              ],
+              "intercept": 133,
+              "residual": 1,
+              "step": -6
+            },
+            {
+              "group": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 128,
+              "residual": 1,
+              "step": -5
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 3160,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.03161
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "A/east-first",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 124,
+              "residual": 1,
+              "step": -3
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "flag": true,
+      "label": "A/7",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "A/east-first",
+      "planted_witness": {
+        "fits": [
+          {
+            "group": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              1,
+              3,
+              5,
+              7
+            ],
+            "intercept": 124,
+            "residual": 1,
+            "step": -3
+          }
+        ],
+        "residual": 1
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "A/separate",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8
+              ],
+              "intercept": 124,
+              "residual": 1,
+              "step": -3
+            },
+            {
+              "group": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 109,
+              "residual": 1,
+              "step": -3
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 2624,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.02625
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "A/separate",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8
+              ],
+              "intercept": 116,
+              "residual": 1,
+              "step": -2
+            },
+            {
+              "group": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 123,
+              "residual": 0,
+              "step": -3
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "flag": true,
+      "label": "A/8",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "A/separate",
+      "planted_witness": {
+        "fits": [
+          {
+            "group": [
+              0,
+              2,
+              4,
+              6,
+              8
+            ],
+            "intercept": 116,
+            "residual": 1,
+            "step": -2
+          },
+          {
+            "group": [
+              1,
+              3,
+              5,
+              7
+            ],
+            "intercept": 123,
+            "residual": 0,
+            "step": -3
+          }
+        ],
+        "residual": 1
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/separate/1",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 2442,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.02443
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "A/interleaved",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "intercept": 114,
+              "residual": 1,
+              "step": 2
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "flag": true,
+      "label": "A/9",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "A/interleaved",
+      "planted_witness": {
+        "fits": [
+          {
+            "group": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "intercept": 114,
+            "residual": 1,
+            "step": 2
+          }
+        ],
+        "residual": 1
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "A/separate",
+        "score": 36,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                2,
+                4,
+                6,
+                8
+              ],
+              "intercept": 114,
+              "residual": 1,
+              "step": 4
+            },
+            {
+              "group": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "intercept": 116,
+              "residual": 1,
+              "step": 4
+            }
+          ],
+          "residual": 1
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 3209,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.0321
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "B/fork",
+        "score": 36,
+        "witness": {
+          "counts": [
+            5,
+            5,
+            5,
+            6,
+            8,
+            6,
+            19,
+            19,
+            19
+          ],
+          "intercept": 93,
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "B/0",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "B/fork",
+      "planted_witness": {
+        "counts": [
+          5,
+          5,
+          5,
+          6,
+          8,
+          6,
+          19,
+          19,
+          19
+        ],
+        "intercept": 93,
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 1151,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.01152
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "B/fork",
+        "score": 36,
+        "witness": {
+          "counts": [
+            16,
+            16,
+            16,
+            16,
+            24,
+            16,
+            27,
+            27,
+            27
+          ],
+          "intercept": 104,
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "B/1",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "B/fork",
+      "planted_witness": {
+        "counts": [
+          16,
+          16,
+          16,
+          16,
+          24,
+          16,
+          27,
+          27,
+          27
+        ],
+        "intercept": 104,
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/separate/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 1767,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.01768
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "B/frame",
+        "score": 36,
+        "witness": {
+          "counts": [
+            19,
+            15,
+            27,
+            44,
+            31,
+            23,
+            21,
+            50,
+            26
+          ],
+          "intercept": 82,
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "B/2",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "B/frame",
+      "planted_witness": {
+        "counts": [
+          19,
+          15,
+          27,
+          44,
+          31,
+          23,
+          21,
+          50,
+          26
+        ],
+        "intercept": 82,
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 1260,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.01261
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "B/frame",
+        "score": 36,
+        "witness": {
+          "counts": [
+            37,
+            52,
+            51,
+            30,
+            38,
+            39,
+            27,
+            32,
+            9
+          ],
+          "intercept": 80,
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "B/3",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "B/frame",
+      "planted_witness": {
+        "counts": [
+          37,
+          52,
+          51,
+          30,
+          38,
+          39,
+          27,
+          32,
+          9
+        ],
+        "intercept": 80,
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 3123,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.03124
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "B/fork",
+        "score": 36,
+        "witness": {
+          "counts": [
+            9,
+            9,
+            9,
+            13,
+            15,
+            13,
+            28,
+            28,
+            28
+          ],
+          "intercept": 96,
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "B/4",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "B/fork",
+      "planted_witness": {
+        "counts": [
+          9,
+          9,
+          9,
+          13,
+          15,
+          13,
+          28,
+          28,
+          28
+        ],
+        "intercept": 96,
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 1164,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.01165
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "B/fork",
+        "score": 36,
+        "witness": {
+          "counts": [
+            12,
+            12,
+            12,
+            12,
+            25,
+            12,
+            34,
+            34,
+            34
+          ],
+          "intercept": 94,
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "B/5",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "B/fork",
+      "planted_witness": {
+        "counts": [
+          12,
+          12,
+          12,
+          12,
+          25,
+          12,
+          34,
+          34,
+          34
+        ],
+        "intercept": 94,
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/1",
+        "score": 20,
+        "witness": {
+          "matches": [
+            1,
+            3,
+            4,
+            5,
+            7
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 217,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.00218
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "B/frame",
+        "score": 36,
+        "witness": {
+          "counts": [
+            44,
+            53,
+            14,
+            51,
+            43,
+            37,
+            12,
+            41,
+            15
+          ],
+          "intercept": 80,
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "B/6",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "B/frame",
+      "planted_witness": {
+        "counts": [
+          44,
+          53,
+          14,
+          51,
+          43,
+          37,
+          12,
+          41,
+          15
+        ],
+        "intercept": 80,
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 1317,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.01318
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "B/frame",
+        "score": 36,
+        "witness": {
+          "counts": [
+            15,
+            14,
+            11,
+            24,
+            25,
+            30,
+            40,
+            50,
+            8
+          ],
+          "intercept": 80,
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "B/7",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "B/frame",
+      "planted_witness": {
+        "counts": [
+          15,
+          14,
+          11,
+          24,
+          25,
+          30,
+          40,
+          50,
+          8
+        ],
+        "intercept": 80,
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 1379,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.0138
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "B/fork",
+        "score": 36,
+        "witness": {
+          "counts": [
+            5,
+            5,
+            5,
+            6,
+            7,
+            6,
+            16,
+            16,
+            16
+          ],
+          "intercept": 92,
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "B/8",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "B/fork",
+      "planted_witness": {
+        "counts": [
+          5,
+          5,
+          5,
+          6,
+          7,
+          6,
+          16,
+          16,
+          16
+        ],
+        "intercept": 92,
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/1",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 3253,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.03254
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "B/fork",
+        "score": 36,
+        "witness": {
+          "counts": [
+            7,
+            7,
+            7,
+            6,
+            12,
+            6,
+            22,
+            22,
+            22
+          ],
+          "intercept": 101,
+          "residual": 0
+        }
+      },
+      "flag": true,
+      "label": "B/9",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "B/fork",
+      "planted_witness": {
+        "counts": [
+          7,
+          7,
+          7,
+          6,
+          12,
+          6,
+          22,
+          22,
+          22
+        ],
+        "intercept": 101,
+        "residual": 0
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/east-first/1",
+        "score": 24,
+        "witness": {
+          "matches": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 18,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.00019
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "C/en-cardinal/interleaved/1",
+        "score": 36,
+        "witness": {
+          "pair_matches": 36,
+          "shared_prefix": 11
+        }
+      },
+      "flag": false,
+      "label": "C/0",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "C/en-cardinal/interleaved/1",
+      "planted_witness": {
+        "pair_matches": 36,
+        "shared_prefix": 11
+      },
+      "runner_up": {
+        "aliases": [
+          "C/digits/interleaved/9/0/2",
+          "C/digits/interleaved/9/0/3",
+          "C/digits/interleaved/10/0/1",
+          "C/digits/interleaved/10/0/2",
+          "C/digits/interleaved/10/0/3",
+          "C/digits/interleaved/10/1/1",
+          "C/digits/interleaved/10/1/2",
+          "C/digits/interleaved/10/1/3",
+          "C/digits/east-first/9/0/1",
+          "C/digits/east-first/9/0/2",
+          "C/digits/east-first/9/0/3",
+          "C/digits/east-first/10/0/1",
+          "C/digits/east-first/10/0/2",
+          "C/digits/east-first/10/0/3",
+          "C/digits/east-first/10/1/1",
+          "C/digits/east-first/10/1/2",
+          "C/digits/east-first/10/1/3"
+        ],
+        "id": "C/digits/interleaved/9/0/1",
+        "score": 33,
+        "witness": {
+          "pair_matches": 33,
+          "shared_prefix": 11
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "C/fi-cardinal/east-first/0",
+        "score": 36,
+        "witness": {
+          "pair_matches": 36,
+          "shared_prefix": 10
+        }
+      },
+      "flag": false,
+      "label": "C/1",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "C/fi-cardinal/east-first/0",
+      "planted_witness": {
+        "pair_matches": 36,
+        "shared_prefix": 10
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "C/fi-ordinal/east-first/0",
+        "score": 33,
+        "witness": {
+          "pair_matches": 33,
+          "shared_prefix": 10
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "C/en-ordinal/east-first/0",
+        "score": 36,
+        "witness": {
+          "pair_matches": 36,
+          "shared_prefix": 2
+        }
+      },
+      "flag": false,
+      "label": "C/2",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "C/en-ordinal/east-first/0",
+      "planted_witness": {
+        "pair_matches": 36,
+        "shared_prefix": 2
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "C/en-cardinal/east-first/0",
+        "score": 31,
+        "witness": {
+          "pair_matches": 31,
+          "shared_prefix": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "C/fi-ordinal/interleaved/1",
+        "score": 36,
+        "witness": {
+          "pair_matches": 36,
+          "shared_prefix": 12
+        }
+      },
+      "flag": false,
+      "label": "C/3",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "C/fi-ordinal/interleaved/1",
+      "planted_witness": {
+        "pair_matches": 36,
+        "shared_prefix": 12
+      },
+      "runner_up": {
+        "aliases": [
+          "C/digits/interleaved/9/0/2",
+          "C/digits/interleaved/9/0/3",
+          "C/digits/interleaved/10/0/1",
+          "C/digits/interleaved/10/0/2",
+          "C/digits/interleaved/10/0/3",
+          "C/digits/interleaved/10/1/1",
+          "C/digits/interleaved/10/1/2",
+          "C/digits/interleaved/10/1/3",
+          "C/digits/east-first/9/0/1",
+          "C/digits/east-first/9/0/2",
+          "C/digits/east-first/9/0/3",
+          "C/digits/east-first/10/0/1",
+          "C/digits/east-first/10/0/2",
+          "C/digits/east-first/10/0/3",
+          "C/digits/east-first/10/1/1",
+          "C/digits/east-first/10/1/2",
+          "C/digits/east-first/10/1/3"
+        ],
+        "id": "C/digits/interleaved/9/0/1",
+        "score": 33,
+        "witness": {
+          "pair_matches": 33,
+          "shared_prefix": 12
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "C/digits/interleaved/2/0/1",
+        "score": 36,
+        "witness": {
+          "pair_matches": 36,
+          "shared_prefix": 9
+        }
+      },
+      "flag": false,
+      "label": "C/4",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "C/digits/interleaved/2/0/1",
+      "planted_witness": {
+        "pair_matches": 36,
+        "shared_prefix": 9
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "C/digits/interleaved/3/1/1",
+        "score": 24,
+        "witness": {
+          "pair_matches": 24,
+          "shared_prefix": 9
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "C/digits/east-first/3/1/2",
+        "score": 36,
+        "witness": {
+          "pair_matches": 36,
+          "shared_prefix": 3
+        }
+      },
+      "flag": false,
+      "label": "C/5",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "C/digits/east-first/3/1/2",
+      "planted_witness": {
+        "pair_matches": 36,
+        "shared_prefix": 3
+      },
+      "runner_up": {
+        "aliases": [
+          "C/digits/east-first/9/1/2"
+        ],
+        "id": "C/digits/east-first/8/0/2",
+        "score": 29,
+        "witness": {
+          "pair_matches": 29,
+          "shared_prefix": 3
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "C/en-cardinal/east-first/0",
+        "score": 36,
+        "witness": {
+          "pair_matches": 36,
+          "shared_prefix": 9
+        }
+      },
+      "flag": false,
+      "label": "C/6",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "C/en-cardinal/east-first/0",
+      "planted_witness": {
+        "pair_matches": 36,
+        "shared_prefix": 9
+      },
+      "runner_up": {
+        "aliases": [
+          "C/digits/interleaved/9/0/2",
+          "C/digits/interleaved/9/0/3",
+          "C/digits/interleaved/10/0/1",
+          "C/digits/interleaved/10/0/2",
+          "C/digits/interleaved/10/0/3",
+          "C/digits/interleaved/10/1/1",
+          "C/digits/interleaved/10/1/2",
+          "C/digits/interleaved/10/1/3",
+          "C/digits/east-first/9/0/1",
+          "C/digits/east-first/9/0/2",
+          "C/digits/east-first/9/0/3",
+          "C/digits/east-first/10/0/1",
+          "C/digits/east-first/10/0/2",
+          "C/digits/east-first/10/0/3",
+          "C/digits/east-first/10/1/1",
+          "C/digits/east-first/10/1/2",
+          "C/digits/east-first/10/1/3"
+        ],
+        "id": "C/digits/interleaved/9/0/1",
+        "score": 33,
+        "witness": {
+          "pair_matches": 33,
+          "shared_prefix": 9
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "C/fi-ordinal/east-first/0",
+        "score": 36,
+        "witness": {
+          "pair_matches": 36,
+          "shared_prefix": 1
+        }
+      },
+      "flag": false,
+      "label": "C/7",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "C/fi-ordinal/east-first/0",
+      "planted_witness": {
+        "pair_matches": 36,
+        "shared_prefix": 1
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "C/fi-cardinal/east-first/0",
+        "score": 33,
+        "witness": {
+          "pair_matches": 33,
+          "shared_prefix": 1
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [
+          "C/digits/east-first/6/1/3"
+        ],
+        "id": "C/digits/east-first/5/0/3",
+        "score": 36,
+        "witness": {
+          "pair_matches": 36,
+          "shared_prefix": 3
+        }
+      },
+      "flag": false,
+      "label": "C/8",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "C/digits/east-first/5/0/3",
+      "planted_witness": {
+        "pair_matches": 36,
+        "shared_prefix": 3
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/separate/1",
+        "score": 32,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [
+          "C/digits/interleaved/8/1/3"
+        ],
+        "id": "C/digits/interleaved/7/0/3",
+        "score": 36,
+        "witness": {
+          "pair_matches": 36,
+          "shared_prefix": 7
+        }
+      },
+      "flag": false,
+      "label": "C/9",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "C/digits/interleaved/8/1/3",
+      "planted_witness": {
+        "pair_matches": 36,
+        "shared_prefix": 7
+      },
+      "runner_up": {
+        "aliases": [
+          "C/digits/interleaved/7/1/3"
+        ],
+        "id": "C/digits/interleaved/6/0/3",
+        "score": 28,
+        "witness": {
+          "pair_matches": 28,
+          "shared_prefix": 7
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/0",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": true,
+      "label": "D/0",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "D/index/2/interleaved/0",
+      "planted_witness": {
+        "matches": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "modulus": 2
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/4/interleaved/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "modulus": 4
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 2366,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.02367
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/3/east-first/1",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 3
+        }
+      },
+      "flag": true,
+      "label": "D/1",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "D/index/3/east-first/1",
+      "planted_witness": {
+        "matches": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "modulus": 3
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "C/digits/interleaved/4/1/3",
+        "score": 23,
+        "witness": {
+          "pair_matches": 23,
+          "shared_prefix": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 2799,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.028
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": true,
+      "label": "D/2",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "D/frame/4",
+      "planted_witness": {
+        "matches": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "modulus": 4
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/4",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 4
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 3241,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.03242
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/frame/5",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 5
+        }
+      },
+      "flag": true,
+      "label": "D/3",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "D/frame/5",
+      "planted_witness": {
+        "matches": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "modulus": 5
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 32,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 7,
+          "draws": 99999,
+          "flag": true,
+          "p": 8e-05
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/east-first/0",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": true,
+      "label": "D/4",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "D/index/6/east-first/0",
+      "planted_witness": {
+        "matches": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "modulus": 6
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/3/east-first/0",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 3
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 2572,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.02573
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/7/separate/1",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 7
+        }
+      },
+      "flag": true,
+      "label": "D/5",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "D/index/7/separate/1",
+      "planted_witness": {
+        "matches": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "modulus": 7
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 2369,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.0237
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": true,
+      "label": "D/6",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "D/frame/8",
+      "planted_witness": {
+        "matches": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "modulus": 8
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/4",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 4
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 1173,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.01174
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/frame/3",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 3
+        }
+      },
+      "flag": true,
+      "label": "D/7",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "D/frame/9",
+      "planted_witness": {
+        "matches": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "modulus": 9
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/9",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 9
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 1298,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.01299
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/separate/0",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": true,
+      "label": "D/8",
+      "language": "en",
+      "maximum": 36,
+      "planted_rule": "D/index/12/separate/0",
+      "planted_witness": {
+        "matches": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "modulus": 12
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/3/separate/0",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 3
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 2565,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.02566
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/13/interleaved/1",
+        "score": 36,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 13
+        }
+      },
+      "flag": true,
+      "label": "D/9",
+      "language": "fi",
+      "maximum": 36,
+      "planted_rule": "D/index/13/interleaved/1",
+      "planted_witness": {
+        "matches": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "modulus": 13
+      },
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/0",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 1,
+          "draws": 240,
+          "flag": true,
+          "p": 0.008298755186721992
+        },
+        "permutation": {
+          "at_least": 2422,
+          "draws": 99999,
+          "flag": true,
+          "p": 0.02423
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/0",
+      "language": "en",
+      "maximum": 28,
+      "runner_up": {
+        "aliases": [],
+        "id": "C/digits/interleaved/3/0/1",
+        "score": 21,
+        "witness": {
+          "pair_matches": 21,
+          "shared_prefix": 1
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 128,
+          "draws": 240,
+          "flag": false,
+          "p": 0.5352697095435685
+        },
+        "permutation": {
+          "at_least": 63442,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.63443
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/0",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/1",
+      "language": "fi",
+      "maximum": 28,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/separate/0",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 128,
+          "draws": 240,
+          "flag": false,
+          "p": 0.5352697095435685
+        },
+        "permutation": {
+          "at_least": 54697,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.54698
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/east-first/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/2",
+      "language": "en",
+      "maximum": 24,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/separate/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 226,
+          "draws": 240,
+          "flag": false,
+          "p": 0.941908713692946
+        },
+        "permutation": {
+          "at_least": 87908,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.87909
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/3",
+      "language": "fi",
+      "maximum": 24,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/east-first/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 226,
+          "draws": 240,
+          "flag": false,
+          "p": 0.941908713692946
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/3/separate/0",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            8
+          ],
+          "modulus": 3
+        }
+      },
+      "flag": false,
+      "label": "clean/4",
+      "language": "en",
+      "maximum": 28,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 128,
+          "draws": 240,
+          "flag": false,
+          "p": 0.5352697095435685
+        },
+        "permutation": {
+          "at_least": 57455,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.57456
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/separate/1",
+        "score": 28,
+        "witness": {
+          "matches": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/5",
+      "language": "fi",
+      "maximum": 28,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 24,
+        "witness": {
+          "matches": [
+            1,
+            2,
+            4,
+            5,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 128,
+          "draws": 240,
+          "flag": false,
+          "p": 0.5352697095435685
+        },
+        "permutation": {
+          "at_least": 50750,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.50751
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/east-first/0",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/6",
+      "language": "en",
+      "maximum": 28,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/separate/1",
+        "score": 24,
+        "witness": {
+          "matches": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 128,
+          "draws": 240,
+          "flag": false,
+          "p": 0.5352697095435685
+        },
+        "permutation": {
+          "at_least": 62380,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.62381
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/1",
+        "score": 24,
+        "witness": {
+          "matches": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/7",
+      "language": "fi",
+      "maximum": 24,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/east-first/1",
+        "score": 24,
+        "witness": {
+          "matches": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 226,
+          "draws": 240,
+          "flag": false,
+          "p": 0.941908713692946
+        },
+        "permutation": {
+          "at_least": 88594,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.88595
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/east-first/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            1,
+            2,
+            4,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/8",
+      "language": "en",
+      "maximum": 24,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/separate/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 226,
+          "draws": 240,
+          "flag": false,
+          "p": 0.941908713692946
+        },
+        "permutation": {
+          "at_least": 92555,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.92556
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/east-first/0",
+        "score": 32,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/9",
+      "language": "fi",
+      "maximum": 32,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 33,
+          "draws": 240,
+          "flag": false,
+          "p": 0.14107883817427386
+        },
+        "permutation": {
+          "at_least": 18520,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.18521
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/1",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/10",
+      "language": "en",
+      "maximum": 24,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/frame/2",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 226,
+          "draws": 240,
+          "flag": false,
+          "p": 0.941908713692946
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/1",
+        "score": 24,
+        "witness": {
+          "matches": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/11",
+      "language": "fi",
+      "maximum": 24,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/east-first/1",
+        "score": 24,
+        "witness": {
+          "matches": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 226,
+          "draws": 240,
+          "flag": false,
+          "p": 0.941908713692946
+        },
+        "permutation": {
+          "at_least": 90633,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.90634
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/separate/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/12",
+      "language": "en",
+      "maximum": 24,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/1",
+        "score": 20,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            5,
+            6
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 226,
+          "draws": 240,
+          "flag": false,
+          "p": 0.941908713692946
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/3/interleaved/0",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "modulus": 3
+        }
+      },
+      "flag": false,
+      "label": "clean/13",
+      "language": "fi",
+      "maximum": 28,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/separate/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 128,
+          "draws": 240,
+          "flag": false,
+          "p": 0.5352697095435685
+        },
+        "permutation": {
+          "at_least": 54452,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.54453
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/0",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/14",
+      "language": "en",
+      "maximum": 28,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/east-first/1",
+        "score": 24,
+        "witness": {
+          "matches": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 128,
+          "draws": 240,
+          "flag": false,
+          "p": 0.5352697095435685
+        },
+        "permutation": {
+          "at_least": 54668,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.54669
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/east-first/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/15",
+      "language": "fi",
+      "maximum": 24,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/separate/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            7
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 226,
+          "draws": 240,
+          "flag": false,
+          "p": 0.941908713692946
+        },
+        "permutation": {
+          "at_least": 92387,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.92388
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/3/separate/0",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            8
+          ],
+          "modulus": 3
+        }
+      },
+      "flag": false,
+      "label": "clean/16",
+      "language": "en",
+      "maximum": 28,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/1",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            5,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 128,
+          "draws": 240,
+          "flag": false,
+          "p": 0.5352697095435685
+        },
+        "permutation": {
+          "at_least": 63436,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.63437
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/3/separate/1",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            8
+          ],
+          "modulus": 3
+        }
+      },
+      "flag": false,
+      "label": "clean/17",
+      "language": "fi",
+      "maximum": 24,
+      "runner_up": {
+        "aliases": [],
+        "id": "C/digits/interleaved/4/1/3",
+        "score": 23,
+        "witness": {
+          "pair_matches": 23,
+          "shared_prefix": 3
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 226,
+          "draws": 240,
+          "flag": false,
+          "p": 0.941908713692946
+        },
+        "permutation": {
+          "at_least": 88218,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.88219
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/east-first/0",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/18",
+      "language": "en",
+      "maximum": 28,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/2/interleaved/0",
+        "score": 20,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 128,
+          "draws": 240,
+          "flag": false,
+          "p": 0.5352697095435685
+        },
+        "permutation": {
+          "at_least": 45542,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.45543
+        }
+      }
+    },
+    {
+      "best": {
+        "aliases": [],
+        "id": "D/index/2/east-first/0",
+        "score": 28,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            8
+          ],
+          "modulus": 2
+        }
+      },
+      "flag": false,
+      "label": "clean/19",
+      "language": "fi",
+      "maximum": 28,
+      "runner_up": {
+        "aliases": [],
+        "id": "D/index/3/east-first/0",
+        "score": 24,
+        "witness": {
+          "matches": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          "modulus": 3
+        }
+      },
+      "tests": {
+        "books": {
+          "at_least": 128,
+          "draws": 240,
+          "flag": false,
+          "p": 0.5352697095435685
+        },
+        "permutation": {
+          "at_least": 45781,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.45782
+        }
+      }
+    }
+  ],
+  "status": "STOP_PILOT"
+}
