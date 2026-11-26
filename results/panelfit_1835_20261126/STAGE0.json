@@ -1,0 +1,373 @@
+{
+  "utc": "2026-11-26T12:09:40.678+00:00",
+  "awake_seconds": 182.677,
+  "cpu_seconds": 6.580494,
+  "status": "PASS",
+  "baseline": "2f05495e7b64e97a29d4d9ec807093d9cb9a7a29",
+  "ledger_candidates": {
+    "notes/IDEAS.md": [],
+    "notes/EYE_FACTS.md": [],
+    "data/research-map.json": []
+  },
+  "ledger_disposition": "No earlier exact joint panel audit in the three ledgers. Facts 79/80, 84, 90 and 103 are narrower pilots.",
+  "eye_csv": {
+    "path": "data/derived/trigrams.csv",
+    "bytes": 22756,
+    "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+    "git_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+    "raw_eye_reads": 0,
+    "last": [
+      48,
+      18,
+      34,
+      16,
+      24,
+      70,
+      19,
+      30,
+      41
+    ],
+    "body_sha256": [
+      "8a9b56b7d948cf3680f722ff513a105ba2c8664fe3a187b9a53a8b01c8c4b3a8",
+      "261a4dff86cba1e78e826aa02f4b6dd41e728ed4119afa48f507cad5f9d101b3",
+      "985f2d454988d45447040255fa24bb00b59c18302e86bdcd06df4e555fd23668",
+      "300b8baba8bf8f697d5bf1957ec315d8f7524a53fe342e011fd9812a9f56db68",
+      "3e21ef04ad48123deb993d401cb012699a258c2bbef3609098e0ae8474d137f7",
+      "0d221ec10701e4f5159b87ed1dde31c17d971de2ee0ae898556f4b85a6fb9432",
+      "53bd8f6809dbb537cab94d0506ff548040c4a6e017c7fdb46fecc8448be49cf5",
+      "65b6374daa1ec234c13c3d5dd2912f1b67297101fb70698016865a1f6ab77810",
+      "1407857ffd89c34af46908a847c55b010258c822ed972f66b561795a7d8abb02"
+    ]
+  },
+  "generators": [
+    {
+      "path": "scripts/el1774_model.py",
+      "bytes": 6068,
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b",
+      "revision": "5002df50e91ee0f3aeb05e0bdb98ab706fc24eb1",
+      "git_blob": "2f581472585cd3c99edc01373cdc0453a510d014"
+    },
+    {
+      "path": "scripts/nj1775_model.py",
+      "bytes": 3926,
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239",
+      "revision": "e0a7eebed538bd1c13012c13cb25808d6621ed48",
+      "git_blob": "a88c0e3112ebb240dc67a3cc4a542e86afbd43c5"
+    },
+    {
+      "path": "scripts/lr1776_data.py",
+      "bytes": 7163,
+      "sha256": "55e2fd2372953ff44ec7bb820b178c9265ca6dc3d8bd5dac6c14ea83a6df3753",
+      "revision": "a45edaeaf06a9fb67c2ade55abe40814d891c6c8",
+      "git_blob": "111afd60cd2aff7cb3c2119603b73dd1254950df"
+    },
+    {
+      "path": "scripts/lw1780_data.py",
+      "bytes": 6603,
+      "sha256": "3f1acea71899458cb344aca7178b2f63c14818449019894c5c4c9a3b78fa26ef",
+      "revision": "258a046f93c00a1bc50c5d0ee0e030c64810aede",
+      "git_blob": "7604aafeb81b945aa9fb00cced7a487c7d94a671"
+    },
+    {
+      "path": "scripts/wr1784_checks.py",
+      "bytes": 9000,
+      "sha256": "7180fffaf6250f0ad2062862ff498014fea9247465f9f23dbe82135dc0747940",
+      "revision": "5abe84da8baecad047673c88c349cb37cb382535",
+      "git_blob": "e4895d0d536001c6743375c596fb47cab4d2f2f7"
+    },
+    {
+      "path": "scripts/fs1817_panels.py",
+      "bytes": 20428,
+      "sha256": "12c848ef749353ce42f26cc35147917fbadbdc7fbe3d8328b3a03bca1b4f6095",
+      "revision": "bb4960bd569a1b97f1f692ad9047ddb14c51385e",
+      "git_blob": "c6f0379400004b3b97d2bc5725b9cac427924ed4"
+    },
+    {
+      "path": "scripts/fs1822_fresh.py",
+      "bytes": 11016,
+      "sha256": "effa4c24406fc033db192b5e518e9362767a9fa6de2fa9a3aca8ba404967430b",
+      "revision": "fed9153ddce3b6a5d30a081720a017f36c72fff6",
+      "git_blob": "7f35deafbb8681fcc0db474b72c4fd62cd4bfea3"
+    },
+    {
+      "path": "scripts/sw1791_panel.py",
+      "bytes": 18497,
+      "sha256": "afe39196690d62bf2b7a4cd796745022fdc897acca4519fe38ba54369f755959",
+      "revision": "6aa9805834c2096b68a9dcea3ab88d7df8949a23",
+      "git_blob": "a376930a4cf56ec27f17883083032e4c2fe7dce5"
+    }
+  ],
+  "trace": {
+    "1817": "fs1817_panels.packet_draw via lr1776_data.draw (L1249, non-adjacent)",
+    "1822": "fs1822_fresh.draw via lr1776_data.draw (same model, 720-letter mask)",
+    "1791": "sw1791_panel.regenerate_840 via wr1784_checks.draw and lw1780_data.draw (W4, non-adjacent)",
+    "1774": "el1774_model Practice, banks and paired_moves (raw arm reproduced)",
+    "1775": "nj1775_model practice_draw and uniform ordered non-adjacent bank"
+  },
+  "reader_revisions": {
+    "c97c7f58c": "c97c7f58c8373ddcaeb4f0fc37cfcad976255fa9",
+    "5abe84da8": "5abe84da8baecad047673c88c349cb37cb382535"
+  },
+  "inputs": [
+    {
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "bytes": 6484,
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "path": "results/driftrule_1810_20261126/SOURCES_FINAL.json",
+      "bytes": 4772,
+      "sha256": "397cb6d0019f6b6d3d946a90511b21c579ee3a050f9b9a69df633d5519474f33"
+    },
+    {
+      "path": "results/headerin_1827_20261126/PROTOCOL.json",
+      "bytes": 6001,
+      "sha256": "98f9dbc66c95096b214d7c7ebdd51f636c3b8b646d43bcdac194f26319d5a897"
+    },
+    {
+      "path": "results/framesum2_1833_20261126/PROTOCOL.json",
+      "bytes": 17794,
+      "sha256": "d12af1f7d6c187d5b07a49675ae41025122dd8a140544d150a0a11661a42ed4a"
+    },
+    {
+      "path": "results/framesum_1831_20261126/STAGE0.json",
+      "bytes": 4360,
+      "sha256": "e47b38728c25cf0472c4cfcc9c1cbb01b268ff45a2a65b4bbfd49e045cb1ba0d"
+    },
+    {
+      "path": "results/freesite7_1817_20261126/REPRODUCE.md",
+      "bytes": 1907,
+      "sha256": "e9e417e27ee737b36a348361b719de47e2b924cb925a42fba8b4a5bd3c1efa08"
+    },
+    {
+      "path": "results/freesite8_1822_20261126/REPRODUCE.md",
+      "bytes": 1724,
+      "sha256": "f9bac73fec0846a7bfaa3a5ca98c5b122918fb3b3f864d53c8f4ddef92fd0c20"
+    },
+    {
+      "path": "results/eyelike_1774_20261125/PROTOCOL.json",
+      "bytes": 10683,
+      "sha256": "409278dced5e45076796c58aecb9e817e7bac414095750602a7d07e0f04adda1"
+    },
+    {
+      "path": "results/noadj_1775_20261125/REPRODUCE.md",
+      "bytes": 1287,
+      "sha256": "7b5dcc39cd23efe7709deb1fb2b6382f2b3fd76bc9329414455bf90989fe6078"
+    }
+  ],
+  "books": {
+    "en": [
+      {
+        "audited_catalogue_title": "Nelly's Dark Days",
+        "catalog": "https://www.gutenberg.org/ebooks/77483",
+        "characters": 85855,
+        "encoding": "utf-8-sig",
+        "held_out_range": {
+          "depth_encoded": 5817,
+          "encoded_third_size": 28450,
+          "interval": "first fifth of words",
+          "word_third": 3
+        },
+        "id": 77483,
+        "language": "en",
+        "language_evidence": "Gutenberg catalog",
+        "normalized_sha256": "c9a6780511b7c347db93b5b5197525615dfe09e36ad1a008d030dabb4bad7874",
+        "raw": {
+          "bytes": 90568,
+          "path": "generated/driftrule_1810/sources/pg77483_u.txt",
+          "sha256": "e3514650b04b13352ee432d7faee6da03c9e8272874181b9a92c716b7b730784"
+        },
+        "title": "Nelly's Dark Days",
+        "url": "https://mirrors.xmission.com/gutenberg/7/7/4/8/77483/77483-0.txt"
+      },
+      {
+        "audited_catalogue_title": "The After House",
+        "catalog": "https://www.gutenberg.org/ebooks/2358",
+        "characters": 247823,
+        "encoding": "utf-8-sig",
+        "held_out_range": {
+          "depth_encoded": 16556,
+          "encoded_third_size": 82697,
+          "interval": "first fifth of words",
+          "word_third": 3
+        },
+        "id": 2358,
+        "language": "en",
+        "language_evidence": "eBook header",
+        "normalized_sha256": "5507147f41598f499b615e1b81a1ed81ad0fb569869499b8ffd908f8214a75fa",
+        "raw": {
+          "bytes": 297187,
+          "path": "generated/driftrule_1810/sources/pg2358_u.txt",
+          "sha256": "eb8d1a5d739f3f0ff83e2e2b8ca58e4990d3cdba6a649ef34a44a400becae8cf"
+        },
+        "title": "he After House",
+        "url": "https://mirrors.xmission.com/gutenberg/2/3/5/2358/2358-0.txt"
+      }
+    ],
+    "fi": [
+      {
+        "audited_catalogue_title": "Hovin Roosa",
+        "catalog": "https://www.gutenberg.org/ebooks/34631",
+        "characters": 299638,
+        "encoding": "latin-1",
+        "held_out_range": {
+          "depth_encoded": 19451,
+          "encoded_third_size": 98031,
+          "interval": "first fifth of words",
+          "word_third": 3
+        },
+        "id": 34631,
+        "language": "fi",
+        "language_evidence": "eBook header",
+        "normalized_sha256": "e8088e8298b9c41bfb4347d4c96606dc075fc84c012699e7dd4530e6297b6b76",
+        "raw": {
+          "bytes": 335135,
+          "path": "generated/driftrule_1810/sources/pg34631_l.txt",
+          "sha256": "822fe50c4eab71047161001c187f5b992670b8b07f43cc405321d2d7d90ee65e"
+        },
+        "title": "Hovin Roosa",
+        "url": "https://mirrors.xmission.com/gutenberg/3/4/6/3/34631/34631-8.txt"
+      },
+      {
+        "audited_catalogue_title": "Kenelm Chillingly",
+        "catalog": "https://www.gutenberg.org/ebooks/34241",
+        "characters": 1093700,
+        "encoding": "latin-1",
+        "held_out_range": {
+          "depth_encoded": 71589,
+          "encoded_third_size": 362970,
+          "interval": "first fifth of words",
+          "word_third": 3
+        },
+        "id": 34241,
+        "language": "fi",
+        "language_evidence": "eBook header",
+        "normalized_sha256": "539e84bb251ccf990932a514f3adfa559f5ef6eb0d4e391360e7f9d23c9b04f8",
+        "raw": {
+          "bytes": 1183821,
+          "path": "generated/driftrule_1810/sources/pg34241_l.txt",
+          "sha256": "c1a636fa04a7c99c34e1bd14bf5867aa77492b8cbedabdfdd597abe08d6e4c6d"
+        },
+        "title": "Kenelm Chillingly",
+        "url": "https://mirrors.xmission.com/gutenberg/3/4/2/4/34241/34241-8.txt"
+      }
+    ]
+  },
+  "fresh_controls": [
+    {
+      "generator": "fs1817",
+      "language": "en",
+      "book": 77483,
+      "messages": 9,
+      "attempts": 1,
+      "sha256": "a6d6fe68d4cec4a29e635695c739b35135099f5c2a648c2ef79e4228119c35b0"
+    },
+    {
+      "generator": "fs1822",
+      "language": "en",
+      "book": 77483,
+      "messages": 9,
+      "attempts": 1,
+      "sha256": "b0da7cb814a82de4f78ac64e940446c2dcd545bdae8f9967f72afd8fd0705c51"
+    },
+    {
+      "generator": "wr1784",
+      "language": "en",
+      "book": 77483,
+      "messages": 9,
+      "attempts": 1,
+      "sha256": "486280ae212ecb993aa0a8265fb29cd2bc70f1f011156705aa27b04da9c58b8f"
+    },
+    {
+      "generator": "el1774",
+      "law": "L1249",
+      "language": "en",
+      "book": 2358,
+      "messages": 9,
+      "sha256": "1d2836adc7528ef9f8dc13bb1f41392dfa9cf1f609d61d8ebb47865d8020a8d4"
+    },
+    {
+      "generator": "nj1775",
+      "law": "L1249",
+      "language": "en",
+      "book": 2358,
+      "messages": 9,
+      "sha256": "c15e6ac5b2331d62682748694b1d310761a3b4880e8418b662801fb3a9691eb0"
+    },
+    {
+      "generator": "el1774",
+      "law": "W4",
+      "language": "en",
+      "book": 2358,
+      "messages": 9,
+      "sha256": "f91f9be119e8a3f3ed848008ed697ef62a95b5208675a3849387247fefe05859"
+    },
+    {
+      "generator": "nj1775",
+      "law": "W4",
+      "language": "en",
+      "book": 2358,
+      "messages": 9,
+      "sha256": "83d91349325da35f1fb64d0af280a7e498f95ba97c62ad0e0a12fac3f5c55122"
+    },
+    {
+      "generator": "fs1817",
+      "language": "fi",
+      "book": 34631,
+      "messages": 9,
+      "attempts": 1,
+      "sha256": "164438201e43550853f20da037602a8eafc34895d33c917c1756c3fb1569d922"
+    },
+    {
+      "generator": "fs1822",
+      "language": "fi",
+      "book": 34631,
+      "messages": 9,
+      "attempts": 1,
+      "sha256": "3e5fa862b5e444e4238f11e9d4ca5873ede71be56b6bddf2e3b406a97fb6710f"
+    },
+    {
+      "generator": "wr1784",
+      "language": "fi",
+      "book": 34631,
+      "messages": 9,
+      "attempts": 1,
+      "sha256": "60826faf83af3089b2b9e6a2d58890c9c7e50fdbc0e116eb138a26f29881758c"
+    },
+    {
+      "generator": "el1774",
+      "law": "L1249",
+      "language": "fi",
+      "book": 34241,
+      "messages": 9,
+      "sha256": "2fb14949c153e8565471324a9d113cf6c65b4f7f74af4bb9f6a1c4e7df653c00"
+    },
+    {
+      "generator": "nj1775",
+      "law": "L1249",
+      "language": "fi",
+      "book": 34241,
+      "messages": 9,
+      "sha256": "98cb3f722d44df77194a28a0afd4ed5172a191e0e33cbe898ed271558c71f7b4"
+    },
+    {
+      "generator": "el1774",
+      "law": "W4",
+      "language": "fi",
+      "book": 34241,
+      "messages": 9,
+      "sha256": "678f4e9e868a2b39a08d9aacec80f6efde92201065224026b2ec1e44eae08dd3"
+    },
+    {
+      "generator": "nj1775",
+      "law": "W4",
+      "language": "fi",
+      "book": 34241,
+      "messages": 9,
+      "sha256": "6d46566209c175c2ac1480c330fb5b9f6015218c30b22599a1cd1ea15e7d4428"
+    }
+  ],
+  "nine_message_round_trips": 14,
+  "sealed_packets_opened": 0,
+  "other_clone_files_opened": 0
+}
