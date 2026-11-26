@@ -1,0 +1,14 @@
+{
+  "step": 1848,
+  "reference": "1c158b7120f5f9dfd7f6576c75d492ef4fbd069d",
+  "candidate_order": ["branch_permute_pairs", "branch_rotate_pairs", "branch_permute_cells"],
+  "common": "K=24, frozen 1847 fork table and both-endpoint mask. Keep the time coordinate and all 765 eligible comparisons. At each opening-tree node, give every descendant of an immediate child the same glyph relabeling in every comparison crossing that node. Draw independently between distinct tree nodes. Thus each child keeps its actual same-glyph clusters across messages and clocks, including deeper shared openings. This is a conditional label reference, whose calibration is judged on practice decks.",
+  "branch_permute_pairs": "Within each immediate child use one independent uniform permutation of the 82 non-fork glyph labels, fixing that child's observed fork glyph. Count equal pair cells.",
+  "branch_rotate_pairs": "Choose ordered distinct surrogate fork glyphs uniformly without replacement at each node. Each child rotates all labels modulo 83 by its surrogate minus actual fork glyph. Count equal pair cells.",
+  "branch_permute_cells": "Use the same draws as branch_permute_pairs. Credit each message-position endpoint at most once across all matching pairs, including across different fork nodes.",
+  "draws": 9999,
+  "tail": "(1 + count of draw scores >= original score)/10000; flag at <=0.01",
+  "development": "Replay all 20 parent development L1249 and all 100 parent pilot decks, and score 30 new independently drawn free decks per language. For eligibility use at most 2/30 new free flags separately per language and at least 8/10 archived-pilot L1249 and W4 flags separately per language. Pick the eligible candidate closest to 0.01 by the equal-language pooled new free flag rate, then by worst language absolute deviation, then by candidate order. Archived development L1249 flags and archived pilot free flags are additional diagnostics.",
+  "fresh": "Per language: 10 L1249, 10 W4, 10 W6, 10 W8, 20 free. Need at least 8/10 L1249 and W4 in each language, and at most 2/20 free in each. W6 and W8 descriptive. One Eye score only after this complete pilot passes.",
+  "likelihood": "Use four raw pair-count bins (1-6, 7-12, 13-18, 19-24) jointly, irrespective of selected flag statistic. Reference is an equally weighted mixture of four-dimensional Gaussian kernels centered at fresh profiles for each law and language. Every kernel uses the same covariance estimated by pooling unbiased within-law/language residual covariance over fresh decks, with 4 count-squared added to each diagonal. Use log-sum-exp. Report ratios to free separately by language and for an equal language mixture, and closest center Mahalanobis distances. The ratios describe these small practice samples and source laws."
+}

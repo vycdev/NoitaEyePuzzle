@@ -461,6 +461,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 109. **FORKDRIFT1847 — the post-fork aligned-agreement test stopped at the free-move control.** The 1842 tree and 18-window mask left **765** eligible pair cells at the frozen **K=24**. Among ten fresh 27-reader decks per cell, English/Finnish flags were **9/9 L1249, 9/8 W4, 5/8 W6, 3/7 W8 and 0/2 free**. The free bar was at most one per language. The two Finnish free decks flagged at **.0096 and .0001** using 9,999 shifted draws. All 100 supplied-key decks round-tripped. The Eye score stayed gated. [Step 1847 report](FORKDRIFT_20261126.md) · [Practice and per-offset profiles](../results/forkdrift_1847_20261126/PILOT.json)
 
+110. **FORKDRIFT2 step 1848 — opening-child relabeling controlled free-move flags but missed narrow-move power.** Among three preregistered references, the distinct-position score came closest to the combined control and power rule. It flagged **1/30 English and 0/30 Finnish** new free decks, **9/10 L1249 each**, and **7/10 English and 8/10 Finnish W4** on the step 1847 pilot reused for development. Both old Finnish free flags cleared at **.1390 and .1583**. English W4 missed the **8/10** requirement, so the fresh pilot and Eye score stayed closed. [Step 1848 report](FORKDRIFT2_20261126.md) · [Controls](../results/forkdrift2_1848_20261126/DEVELOPMENT.json)
+
 ## Constraints for the solver lanes
 
 - **FORKDRIFT1847, lanes 1–2.** Keep the current width panel. The failed Finnish free control leaves Eye move-width likelihoods and new equal-letter candidates unavailable. [Fact 109 controls](FORKDRIFT_20261126.md)
