@@ -1,0 +1,135 @@
+{
+  "archived": {
+    "1840": {
+      "cases": 15,
+      "flag": false,
+      "receipt": "editneigh2_1842_20261126/EYE.json",
+      "score": 0,
+      "step": 1842,
+      "tails": {
+        "poisson_binomial": 1.0,
+        "renaming": 1.0
+      }
+    },
+    "1844": {
+      "anchors": [
+        1,
+        1
+      ],
+      "flag": false,
+      "receipt": "endfield2_1845_20261126/EYE.json",
+      "score": 1,
+      "step": 1845,
+      "tail": 0.3752
+    },
+    "1859": {
+      "classes": {
+        "A": {
+          "flag": false,
+          "score": 2,
+          "tails": {
+            "book": 0.3651452282157676,
+            "permutation": 0.9482
+          }
+        },
+        "B": {
+          "flag": false,
+          "score": 1,
+          "tails": {
+            "book": 0.8713692946058091,
+            "permutation": 1.0
+          }
+        }
+      },
+      "receipt": "countfield2_1859_20261126/cf1859_stage3.json",
+      "step": 1859
+    }
+  },
+  "candidates": {
+    "1769": {
+      "disposition": "OPEN",
+      "inventory_fact": 76,
+      "reason": "Step 1770 reused occurrence geometry, then scored empty domains and matching. It never scored the step 1769 pair fraction."
+    },
+    "1781": {
+      "disposition": "CLOSED",
+      "inventory_fact": 83,
+      "reason": "The protocol did not declare a relabeling false-alarm cap."
+    },
+    "1782": {
+      "disposition": "CLOSED",
+      "inventory_fact": 84,
+      "reason": "Matched relabeling false alarms exceed 8/40 in all six cells."
+    },
+    "1800": {
+      "disposition": "OPEN",
+      "inventory_fact": 91,
+      "reason": "Step 1799 measured residue counts and Pearson dispersion. Step 1800 never applied its frozen front-move projection to that profile."
+    },
+    "1803": {
+      "disposition": "CLOSED",
+      "inventory_fact": 93,
+      "reason": "The first-return hazard pilot has zero hits in every plant cell."
+    },
+    "1826": {
+      "disposition": "CLOSED",
+      "inventory_fact": 99,
+      "reason": "Neither the whole-order nor the first-20 pilot reaches half in any plant cell."
+    },
+    "1840": {
+      "disposition": "ALREADY_READ",
+      "inventory_fact": 105,
+      "reason": "Step 1842 panel C reused the 15 targets and exact Poisson-binomial score. Its published decision also includes the renaming tail."
+    },
+    "1844": {
+      "disposition": "ALREADY_READ",
+      "inventory_fact": 107,
+      "reason": "Step 1845 arm A reused the identical repeat-bearing pair maximum and both anchors. Its shift seed, control reference and Eye cutoff changed."
+    },
+    "1847": {
+      "disposition": "CLOSED",
+      "inventory_fact": 109,
+      "reason": "The Finnish free-move false alarms exceed 1/10."
+    },
+    "1848": {
+      "disposition": "OPEN",
+      "inventory_fact": 110,
+      "reason": "The parent development chose no eligible score but named distinct endpoints as its closest preregistered variant."
+    },
+    "1850": {
+      "disposition": "OPEN",
+      "inventory_fact": 111,
+      "reason": "Same endpoint score, threshold and draw bank as 1848. Reuse one Eye reading."
+    },
+    "1852": {
+      "disposition": "OPEN",
+      "inventory_fact": 112,
+      "reason": "The primary K=32 geometric-order maximum stayed closed."
+    },
+    "1854": {
+      "disposition": "CLOSED",
+      "inventory_fact": 113,
+      "reason": "The advance-cycle pilot has fewer than half hits in every plant cell."
+    },
+    "1856": {
+      "disposition": "OPEN",
+      "inventory_fact": 114,
+      "reason": "Step 1859 used separate A and B maxima and class references. The 170-rule joint score with its pooled references stayed closed."
+    }
+  },
+  "nearby_receipts": {
+    "1769": [
+      "resetname_1770_20261125/STAGE3.json",
+      "resetres_1769_20261125/STAGE3.json"
+    ],
+    "1800": [
+      "gaplayout_1799_20261126/EYE_PROFILE.json",
+      "gaplayout_1799_20261126/B4.json",
+      "siteanchor_1800_20261126/STAGE3.json"
+    ],
+    "1856": [
+      "countfield2_1859_20261126/cf1859_protocol.json",
+      "countfield_1856_20261126/STAGE3.json"
+    ]
+  }
+}
