@@ -1,0 +1,350 @@
+{
+  "awake_seconds": 219.484,
+  "case": "fi0",
+  "generated": [
+    {
+      "bytes": 44272,
+      "path": "results/jointrel_1880_20261126/generated/solve/jr1880_stage1_fi0.reader.json",
+      "sha256": "a68db3873198a909d81524db938fe424b0023de50e3ef52dd35e32d8b13dbae9"
+    }
+  ],
+  "grade": {
+    "certified_difference_positions": [],
+    "correct_letters": 1027,
+    "equivalent_letters": [
+      1,
+      2,
+      3,
+      6,
+      16,
+      22,
+      23,
+      25
+    ],
+    "raw_wrong": 8,
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "status": "equivalence-class key",
+    "truly_wrong": 0,
+    "wrong_letters": []
+  },
+  "progress": {
+    "fallback": {},
+    "primary": {
+      "cpu_seconds": 22.70882,
+      "events": [
+        {
+          "arm": "single-row",
+          "cpu_seconds": 8.15024,
+          "enumerated_product": 1,
+          "freed": [
+            26
+          ],
+          "method": "native prefix",
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "single-row",
+          "cpu_seconds": 8.53415,
+          "enumerated_product": 9,
+          "freed": [
+            10
+          ],
+          "method": "native prefix",
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "single-row",
+          "cpu_seconds": 8.84194,
+          "enumerated_product": 9,
+          "freed": [
+            19
+          ],
+          "method": "native prefix",
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "single-row",
+          "cpu_seconds": 9.07594,
+          "enumerated_product": 1,
+          "freed": [
+            8
+          ],
+          "method": "native prefix",
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "single-row",
+          "cpu_seconds": 9.36488,
+          "enumerated_product": 1,
+          "freed": [
+            13
+          ],
+          "method": "native prefix",
+          "verdict": "UNSAT"
+        },
+        {
+          "arm": "single-row",
+          "cpu_seconds": 9.80595,
+          "enumerated_product": 1,
+          "freed": [
+            15
+          ],
+          "method": "native prefix",
+          "verdict": "UNSAT"
+        },
+        {
+          "alternatives": [
+            1387,
+            1
+          ],
+          "arm": "two-row-finite",
+          "category": 2,
+          "cpu_seconds": 22.661,
+          "enumerated_product": 9,
+          "freed": [
+            5,
+            15
+          ],
+          "verdict": "SAT"
+        }
+      ],
+      "forced_rows": [],
+      "method": "finite narrowed rows",
+      "pair_count": 151,
+      "previous_unsat_branches": 0,
+      "ranking": {
+        "cores": [
+          [
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21,
+            26
+          ],
+          [
+            4,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21,
+            26
+          ],
+          [
+            4,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19,
+            21,
+            24,
+            26
+          ],
+          [
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19,
+            20,
+            24,
+            26
+          ],
+          [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            19,
+            20,
+            26
+          ],
+          [
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            21,
+            26
+          ]
+        ],
+        "counts": {
+          "core_rejected": 157,
+          "prefix_rejected": 38
+        },
+        "first_mismatches": [
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            28
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            2,
+            27
+          ],
+          [
+            5,
+            55
+          ],
+          [
+            6,
+            66
+          ],
+          [
+            7,
+            62
+          ]
+        ],
+        "root_compatible_menu_alternatives": {
+          "1": 381,
+          "10": 669,
+          "11": 754,
+          "12": 947,
+          "13": 784,
+          "14": 660,
+          "15": 946,
+          "16": 381,
+          "17": 1301,
+          "18": 583,
+          "19": 762,
+          "2": 381,
+          "20": 488,
+          "21": 1034,
+          "22": 381,
+          "23": 381,
+          "24": 1097,
+          "25": 381,
+          "26": 594,
+          "3": 381,
+          "4": 644,
+          "5": 1387,
+          "6": 381,
+          "7": 1330,
+          "8": 446,
+          "9": 1066
+        },
+        "root_conflicting_cells": {
+          "1": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "2": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "24": 0,
+          "25": 0,
+          "26": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        }
+      },
+      "replay": {
+        "backward": true,
+        "forward": true,
+        "legal": true,
+        "letters": 1027,
+        "messages": 9
+      },
+      "rows_freed": [
+        5,
+        15
+      ],
+      "status": "LEGAL_KEY"
+    }
+  },
+  "remaining_awake_seconds": 10580.516,
+  "status": "equivalence-class key",
+  "timing": {
+    "awake_seconds": 33.297564,
+    "cap_cpu_seconds": 1491,
+    "cpu_seconds": 32.115675,
+    "footprint_confirmed": true,
+    "footprint_limit_bytes": 5368709120,
+    "free_bytes_before": 120832000000,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1491.000000",
+    "log": {
+      "bytes": 102,
+      "path": "results/jointrel_1880_20261126/generated/logs/jr1880_stage1_fi0.1795735293759777000.log",
+      "sha256": "dfa9637f8c80aef570facd2201b6eca103d39e6d5e4aa34efc952013cc77185c"
+    },
+    "peak_rss_bytes": 505479168,
+    "peak_sampled_lifetime_footprint_bytes": 464978760,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "utc": "2026-11-26T23:22:07.484+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "awake_available": 3708.890605,
+  "awake_seconds": 911.11,
+  "cap_based_total_cpu_seconds": 264151.988928,
+  "cpu_available": 2028.506398,
+  "cpu_seconds": 204.353872,
+  "decks": {
+    "en0": {
+      "cap_based_cpu_seconds": 59940.647966,
+      "core_survivors": {
+        "2": 36,
+        "3": 630
+      },
+      "groups": 2925,
+      "projected_cpu_seconds": 202.885526,
+      "ranking_cpu_seconds": 0.589466,
+      "timed_groups": [
+        {
+          "awake_seconds": 0.163419,
+          "cpu_seconds": 0.15184,
+          "missed_cores": 0,
+          "rows": [
+            4,
+            26
+          ],
+          "search": {
+            "native_completed": 1
+          },
+          "status": "PROPAGATION_REJECTED"
+        },
+        {
+          "awake_seconds": 0.135296,
+          "cpu_seconds": 0.128204,
+          "missed_cores": 0,
+          "rows": [
+            4,
+            14,
+            26
+          ],
+          "search": {
+            "native_completed": 1
+          },
+          "status": "PROPAGATION_REJECTED"
+        },
+        {
+          "awake_seconds": 0.133745,
+          "cpu_seconds": 0.129705,
+          "missed_cores": 0,
+          "rows": [
+            4,
+            19,
+            26
+          ],
+          "search": {
+            "native_completed": 1
+          },
+          "status": "PROPAGATION_REJECTED"
+        }
+      ]
+    },
+    "en1": {
+      "cap_based_cpu_seconds": 144270.630838,
+      "core_survivors": {
+        "2": 105,
+        "3": 1498
+      },
+      "groups": 2925,
+      "projected_cpu_seconds": 288769.853426,
+      "ranking_cpu_seconds": 0.572338,
+      "timed_groups": [
+        {
+          "awake_seconds": 17.038956,
+          "cpu_seconds": 16.579632,
+          "missed_cores": 0,
+          "rows": [
+            4,
+            26
+          ],
+          "search": {
+            "native_completed": 1,
+            "row_options": 2564
+          },
+          "status": "COMPLETE"
+        },
+        {
+          "awake_seconds": 92.664026,
+          "cpu_seconds": 90.032052,
+          "missed_cores": 0,
+          "rows": [
+            4,
+            13,
+            26
+          ],
+          "search": {
+            "native_completed": 1,
+            "row_options": 75776
+          },
+          "status": "CAPPED"
+        },
+        {
+          "awake_seconds": 92.529907,
+          "cpu_seconds": 90.071508,
+          "missed_cores": 0,
+          "rows": [
+            4,
+            8,
+            26
+          ],
+          "search": {
+            "native_completed": 1,
+            "row_options": 76672
+          },
+          "status": "CAPPED"
+        }
+      ]
+    },
+    "shuffle": {
+      "cap_based_cpu_seconds": 59940.710124,
+      "core_survivors": {
+        "2": 36,
+        "3": 630
+      },
+      "groups": 2925,
+      "projected_cpu_seconds": 196.94436,
+      "ranking_cpu_seconds": 0.651624,
+      "timed_groups": [
+        {
+          "awake_seconds": 0.151408,
+          "cpu_seconds": 0.147333,
+          "missed_cores": 0,
+          "rows": [
+            4,
+            26
+          ],
+          "search": {
+            "native_completed": 1
+          },
+          "status": "PROPAGATION_REJECTED"
+        },
+        {
+          "awake_seconds": 0.138877,
+          "cpu_seconds": 0.134488,
+          "missed_cores": 0,
+          "rows": [
+            4,
+            14,
+            26
+          ],
+          "search": {
+            "native_completed": 1
+          },
+          "status": "PROPAGATION_REJECTED"
+        },
+        {
+          "awake_seconds": 0.1395,
+          "cpu_seconds": 0.131137,
+          "missed_cores": 0,
+          "rows": [
+            4,
+            19,
+            26
+          ],
+          "search": {
+            "native_completed": 1
+          },
+          "status": "PROPAGATION_REJECTED"
+        }
+      ]
+    }
+  },
+  "projected_total_cpu_seconds": 289169.683312,
+  "projection": "Twice the slowest observed CPU for each core-survival status, plus rank time. The cap-based total is a separate upper-budget diagnostic.",
+  "reader_cpu_reserved": 6000,
+  "remaining_awake_seconds": 9888.89,
+  "status": "COST_STOP",
+  "utc": "2026-11-26T23:33:39.113+00:00"
+}
