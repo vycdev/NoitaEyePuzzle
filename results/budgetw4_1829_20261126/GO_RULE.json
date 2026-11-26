@@ -1,0 +1,95 @@
+{
+  "awake_seconds": 869.458,
+  "calibration": {
+    "fi720-nonadj": {
+      "baseline": {
+        "conflicts_learned": 0,
+        "rows_fixed": 1
+      },
+      "baseline_sample_cpu": 9.539335,
+      "end_cpu": 33.62539,
+      "final": {
+        "conflicts_learned": 4,
+        "rows_fixed": 1
+      },
+      "rates_per_cpu_second": {
+        "conflicts_learned": 0.3568731842218038,
+        "rows_fixed": 0.0
+      },
+      "window_start_cpu": 22.41692666666667
+    },
+    "toy": {
+      "baseline": {
+        "conflicts_learned": 0,
+        "rows_fixed": 2
+      },
+      "baseline_sample_cpu": 0,
+      "end_cpu": 10.03659,
+      "final": {
+        "conflicts_learned": 0,
+        "rows_fixed": 2
+      },
+      "rates_per_cpu_second": {
+        "conflicts_learned": 0.0,
+        "rows_fixed": 0.0
+      },
+      "window_start_cpu": 6.69106
+    }
+  },
+  "cap_meaning": "A cap leaves existence unresolved. Shorter historical scopes do not count as proofs.",
+  "fixed_rows": "Supplied rows, rows fixed in the root, and new globally forced rows found by the frozen repair planner.",
+  "go": "GO on any physically replayed English legal key, or an English case with zero memory caps and at least 899 CPU seconds where either new fixed rows or new learned conflicts per CPU second in its last third strictly exceeds the corresponding maximum observed control rate.",
+  "hard_memory_gib": 5,
+  "learned_conflicts": "Distinct saved prefix/hidden-route cores, proved scoped conflicts and frozen logical suffix explanations. Native SAT counters are telemetry.",
+  "order": [
+    "en600-floor",
+    "en720-floor",
+    "en720-nonadj",
+    "shuffle600-floor",
+    "shuffle720-nonadj",
+    "fi720-nonadj"
+  ],
+  "pilot_cpu_per_english": 900,
+  "pins": [
+    {
+      "bytes": 14449,
+      "path": "scripts/bw1829_job.py",
+      "sha256": "fc4f44b7ab1acfa2aeec6906e886fbedf76e732441cbe939c52043c36d550db9"
+    },
+    {
+      "bytes": 7653,
+      "path": "scripts/bw1829_prepare.py",
+      "sha256": "33cb7e3cd1aaeeb52f122e1d69462ac7420417146800dc8bd8f1149c0299e274"
+    },
+    {
+      "bytes": 11265,
+      "path": "scripts/bw1829_stage.py",
+      "sha256": "59d3f06deab26cdb1bb040bb9a9567bf09ae39f644e3bae84b5fea50a69efa6d"
+    },
+    {
+      "bytes": 12119,
+      "path": "scripts/bw1829_worker.py",
+      "sha256": "34614971282a4f39c653c926a90d1aebccb430204f347a81b0791605c68bb783"
+    },
+    {
+      "bytes": 63319,
+      "path": "results/budgetw4_1829/generated/MANIFEST.json",
+      "sha256": "8257e56b100c70b64aa0ee81307f07c2eec3bbdd23df3124ed8e648ec4d2f68a"
+    },
+    {
+      "bytes": 16366,
+      "path": "results/budgetw4_1829_20261126/STAGE1.json",
+      "sha256": "5f0f0b1f1c7957220ff5ed65bbc8b29723a03ddbcdd1b391571725cd6587b2e6"
+    }
+  ],
+  "reader": "5abe84da8baecad047673c88c349cb37cb382535",
+  "remaining_awake_seconds": 9930.542,
+  "status": "FROZEN_BEFORE_ENGLISH",
+  "thresholds_per_cpu_second": {
+    "conflicts_learned": 0.3568731842218038,
+    "rows_fixed": 0.0
+  },
+  "utc": "2026-11-26T10:04:54.461+00:00",
+  "window": "Last worker observation at or before the two-thirds CPU boundary to the final count. The denominator is one third of measured child CPU from wait4.",
+  "workers": 1
+}
