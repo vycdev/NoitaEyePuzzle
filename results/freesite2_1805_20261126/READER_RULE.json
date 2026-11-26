@@ -1,0 +1,16 @@
+{
+  "change": 2,
+  "reader_cpu_seconds": 900,
+  "root_trials": 64,
+  "root_cpu_seconds": 60,
+  "early_starts": 3,
+  "early_minimum_hits": 820,
+  "early_free_cpu_seconds": 125,
+  "rank_one_cpu_seconds": 225,
+  "rank_one_move_emissions": 16,
+  "rank_one_trigger": "The best proposal from rank one replays all 840 supplied letters. At the first eligible checkpoint, fix the rank-one sites of letters present in the supplied text and the proposed move rows of letters with at least 16 supplied emissions. Leave sites for letters absent from the supplied text and other move rows unknown. Use the frozen exact reader on this branch for up to 225 CPU seconds.",
+  "fallback": "A constrained branch failure uses its measured CPU time and does not certify keylessness. Continue the same proposal schedule where applicable and use the widened menus for the remaining reader budget. Use the first legal certificate without consulting plaintext answers.",
+  "matched_shuffle": "Resolve any reset contradiction. Otherwise make one full-budget free-site read with the matched prefix's menus and optional proposal. Run an independent physical check on every returned key.",
+  "cpu_accounting": "The charged time is wait4 user plus system CPU. Reserve four CPU seconds for kernel timer latency and four more inside each child for startup and shutdown. Stop the reader and skip any follow-up phase at the awake deadline.",
+  "early_probe": "At 820 to 839 hits, spend the existing 125-second slice on the same proposal-guided narrowing. Locate the observed glyphs on the proposed deck path. Fix compatible sites supported unanimously by those positions and proposed move rows with at least 16 consistent emissions. Keep disagreements free. Fall back to the original free-site probe if this narrower bank cannot be formed."
+}

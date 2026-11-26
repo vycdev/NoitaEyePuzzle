@@ -1,0 +1,358 @@
+{
+  "awake_seconds": 298.609,
+  "cases": {
+    "dev-fi-2": {
+      "certificate": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "differences": 0,
+        "exact": true,
+        "replays": 9,
+        "residual_positions": [],
+        "total": 1027
+      },
+      "pinned_input": {
+        "bytes": 3966461,
+        "path": "generated/freesite_1795/inputs/dev-fi-2.reader-input.json",
+        "sha256": "32c3cd958affaf5c1da08608c38c5fe6e01afd8ac6e9bd05d53d076fae65cb0c"
+      },
+      "solver": {
+        "output": {
+          "bytes": 40890,
+          "path": "generated/freesite2_1805/workers/check-dev-fi-2.reader-output.json",
+          "sha256": "a3c55108db206d5ec30ff0575d79b5b7ae7285c74e83aefa8f7f1fa43b7b9fb2"
+        },
+        "reader_cpu_seconds": 46.290784,
+        "reader_timing": {
+          "awake_seconds": 47.523289,
+          "cap_cpu_seconds": 125,
+          "cpu_seconds": 46.290784,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 78,
+          "free_bytes_before": 131891200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=125.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/freesite2_1805/workers/fs1795-check-dev-fi-2-reader.1795658227353826000.log",
+            "sha256": "ba17742d138e1c9e90576467e3ac377b3688997d60cfda8b4a5ca52fcb44db2a"
+          },
+          "peak_rss_bytes": 2188541952,
+          "peak_sampled_lifetime_footprint_bytes": 1775896400,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "source": {
+          "bytes": 3966461,
+          "path": "generated/freesite2_1805/inputs/check-dev-fi-2.reader-input.json",
+          "sha256": "32c3cd958affaf5c1da08608c38c5fe6e01afd8ac6e9bd05d53d076fae65cb0c"
+        },
+        "statistics": {
+          "cpu_seconds": 37.141435,
+          "formula": {
+            "clauses": 7705010,
+            "literals": 24396203,
+            "variables": 818450
+          },
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "stats": {
+            "conflicts": 191,
+            "decisions": 30172,
+            "propagations": 840128,
+            "restarts": 0
+          },
+          "status": "LEGAL_KEY",
+          "topology": {
+            "constant_transports": 102,
+            "emissions": 731,
+            "one_move_links": 1246,
+            "symbolic_transports": 629
+          },
+          "trials": {
+            "True": 1,
+            "sat_calls": 1
+          }
+        },
+        "status": "LEGAL_KEY",
+        "witness": {
+          "bytes": 33415,
+          "path": "generated/freesite2_1805/workers/check-dev-fi-2.witness.json",
+          "sha256": "0ab1818f08f8b38c1c7af325aef4cdf4ad3d2e1e52e26593fde948e3c51b9a0f"
+        }
+      }
+    },
+    "fs1805-fresh-known-key": {
+      "draw_seed": 17439980640175297808,
+      "input": {
+        "bytes": 67241,
+        "path": "generated/freesite2_1805/inputs/fs1805-fresh-known-key.json",
+        "sha256": "23fc7a0fc64910ff0b93215689b09ba07cf750ae346058240f9668d63105110d"
+      },
+      "roundtrip": {
+        "cpu_seconds": 42.754203,
+        "eligible": true,
+        "formula": {
+          "clauses": 11280879,
+          "literals": 35419578,
+          "variables": 1246710
+        },
+        "r": 0,
+        "replay": {
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "tag": "fs1805-fresh-known-key",
+        "text_sha256": "33082beca51b256b130fb5e9c5cb7b3b570aaa24cba7c8d5e88729eaf2c0ce27"
+      },
+      "timing": {
+        "awake_seconds": 51.877875,
+        "cap_cpu_seconds": 100,
+        "cpu_seconds": 51.36827,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 86,
+        "free_bytes_before": 131891200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=100.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/freesite2_1805/workers/fs1805-fresh-known-key.1795658333728949000.log",
+          "sha256": "4ad5101fd45b292bb446b465e1fddd0c8504fe636f56debf453b71cf3a3189d0"
+        },
+        "peak_rss_bytes": 2037874688,
+        "peak_sampled_lifetime_footprint_bytes": 1904084960,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    },
+    "open-fi0": {
+      "certificate": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1025,
+        "differences": 2,
+        "exact": false,
+        "replays": 9,
+        "residual_positions": [
+          [
+            3,
+            96
+          ],
+          [
+            3,
+            100
+          ]
+        ],
+        "total": 1027
+      },
+      "pinned_input": {
+        "bytes": 3964500,
+        "path": "generated/freesite_1795/inputs/open-fi0-probe.reader-input.json",
+        "sha256": "048155c8b01f56eec87ee4d302c3ec2072f1238ea166eb38c8d0a2365cc75b24"
+      },
+      "solver": {
+        "output": {
+          "bytes": 40908,
+          "path": "generated/freesite2_1805/workers/check-open-fi0.reader-output.json",
+          "sha256": "8f43d38ea9e66dbd2082cb6e61f8392f49feb098dbbf5dd39c0576ad7256a3a7"
+        },
+        "reader_cpu_seconds": 55.396828,
+        "reader_timing": {
+          "awake_seconds": 56.081042,
+          "cap_cpu_seconds": 125,
+          "cpu_seconds": 55.396828,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 93,
+          "free_bytes_before": 131891200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=125.000000",
+          "log": {
+            "bytes": 101,
+            "path": "generated/freesite2_1805/workers/fs1795-check-open-fi0-reader.1795658276155255000.log",
+            "sha256": "ba17742d138e1c9e90576467e3ac377b3688997d60cfda8b4a5ca52fcb44db2a"
+          },
+          "peak_rss_bytes": 2553872384,
+          "peak_sampled_lifetime_footprint_bytes": 1788528464,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "source": {
+          "bytes": 3964500,
+          "path": "generated/freesite2_1805/inputs/check-open-fi0.reader-input.json",
+          "sha256": "048155c8b01f56eec87ee4d302c3ec2072f1238ea166eb38c8d0a2365cc75b24"
+        },
+        "statistics": {
+          "cpu_seconds": 46.455149000000006,
+          "formula": {
+            "clauses": 7563249,
+            "literals": 23949212,
+            "variables": 803617
+          },
+          "replay": {
+            "forward": true,
+            "letters": 1027,
+            "messages": 9,
+            "reverse": true
+          },
+          "stats": {
+            "conflicts": 328,
+            "decisions": 63026,
+            "propagations": 12072151,
+            "restarts": 30
+          },
+          "status": "LEGAL_KEY",
+          "topology": {
+            "constant_transports": 116,
+            "emissions": 731,
+            "one_move_links": 2978,
+            "symbolic_transports": 615
+          },
+          "trials": {
+            "False": 13,
+            "True": 1,
+            "sat_calls": 14
+          }
+        },
+        "status": "LEGAL_KEY",
+        "witness": {
+          "bytes": 33403,
+          "path": "generated/freesite2_1805/workers/check-open-fi0.witness.json",
+          "sha256": "83fb8dff3710a6519edb9de6ba9f15a2a7276b4969fb03a9a3a38c747ab59d69"
+        }
+      }
+    }
+  },
+  "frozen_receipt": {
+    "bytes": 30392,
+    "path": "results/freesite_1795_20261125/fs1795_freeze.json",
+    "sha256": "364b623d19ee7d061ae491e3c2c7721a755461a676dd0b2c3f4f2220ed0d4bbd"
+  },
+  "pins": [
+    {
+      "bytes": 7769,
+      "path": "scripts/fs1795_checks.py",
+      "sha256": "7c17610ba322c1302b198479c7f028d0fcfadb7630313b9513af15d329de254d"
+    },
+    {
+      "bytes": 15875,
+      "path": "scripts/fs1795_fresh.py",
+      "sha256": "1c3e361d5192fe735e2a4fee328cade1b0c91296edf8123de21e05c47d0fdcfb"
+    },
+    {
+      "bytes": 16852,
+      "path": "scripts/fs1795_reader.py",
+      "sha256": "4aee1e7194a8c34eea33c9c6dfdcbe32d01850144105e5d333c7ebab884266b8"
+    },
+    {
+      "bytes": 6756,
+      "path": "scripts/fs1795_replay.py",
+      "sha256": "586ac113f97a81fa232107567b6f20be9230fa8a4f2424b8b45e25006b493a39"
+    },
+    {
+      "bytes": 12368,
+      "path": "scripts/fs1795_run.py",
+      "sha256": "8557fe329abed91f2caa89654291be528e3f6079d866f634e8800a3f771aff31"
+    },
+    {
+      "bytes": 3521,
+      "path": "scripts/fs1795_sites.py",
+      "sha256": "f1afeb7b60542c0d86ef1e7b34cf2b193b91b5de9ce5274c6ad79c8904dbd136"
+    },
+    {
+      "bytes": 600,
+      "path": "scripts/fs1795_worker.py",
+      "sha256": "5891ad8517b0d6c74766e5db8388e33cea0b8875d03d689fff1518fb2f1bce7b"
+    },
+    {
+      "bytes": 624,
+      "path": "results/freesite_1795_20261125/fs1795_rule.json",
+      "sha256": "f8d2ef00a7a8eca2593d22d570b517486176ad332ca782b27401954256411176"
+    },
+    {
+      "bytes": 7472,
+      "path": "results/sealed83_840_1739_20261124/V4W_FREEZE.json",
+      "sha256": "52587c77dae0990190d7c10464e7f0e1b696cf662a25e78acc24e988ccc2cfe2"
+    },
+    {
+      "bytes": 25368,
+      "path": "results/multistart43_1705_20261123/FREEZE.json",
+      "sha256": "c4edaf7da490d70c9b89473c9b269ebf4811fc4aa07ca106226bd91df8b912f2"
+    },
+    {
+      "bytes": 34240,
+      "path": "generated/freesite2_1805/assets/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    {
+      "bytes": 411600,
+      "path": "generated/freesite2_1805/assets/explicit_root.dylib",
+      "sha256": "d43bab7621086ba4b23b79c96a2b80570b6b22d06cb42eed623c70c0cfef08d6"
+    },
+    {
+      "bytes": 52400,
+      "path": "generated/freesite2_1805/kernels.dylib",
+      "sha256": "4f608462ae9bee1e722ee8166b77cb1544f3b267ca8f18b74d1407c6f9b381cc"
+    },
+    {
+      "bytes": 34016,
+      "path": "generated/freesite2_1805/proposal-footprint",
+      "sha256": "3d7c58a25f3c038d4796a344ba4d2e1004cc6d093f5494a1a47686ca58a55408"
+    },
+    {
+      "bytes": 35672,
+      "path": "generated/freesite2_1805/assets/rank.dylib",
+      "sha256": "40e5c7ca4e299fdb9440c93977c9f5cc80d07671a1cb40e36173479f026da363"
+    },
+    {
+      "bytes": 34288,
+      "path": "generated/freesite2_1805/assets/sh1723_footprint",
+      "sha256": "0b19d4adba61e67baf89cf23f57bad08850d88d58ff20c25b6ecde0db3f49f9f"
+    },
+    {
+      "bytes": 33480,
+      "path": "generated/freesite2_1805/assets/sh1723_footprint.dylib",
+      "sha256": "24d8aeb1b099fdcfe607455e0e063cdfc6f98dc65de9423723e7c3a7aa416d0b"
+    },
+    {
+      "bytes": 411568,
+      "path": "generated/freesite2_1805/assets/sp1710_root.dylib.frozen",
+      "sha256": "70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591"
+    },
+    {
+      "bytes": 411568,
+      "path": "generated/freesite2_1805/assets/ws1709_root.dylib.frozen",
+      "sha256": "18023c755df602660236caa897fa6e37885d5c1465fa788f56ee60c0659c0ca6"
+    },
+    {
+      "bytes": 55296,
+      "path": "generated/freesite2_1805/assets/js1789.dylib",
+      "sha256": "805a7222cac4e97d976969c6128f51e61731e4ce2d2fc3a584439ea321f9ce9e"
+    }
+  ],
+  "remaining_awake_seconds": 14101.391,
+  "status": "PASS",
+  "utc": "2026-11-26T01:59:45.610+00:00"
+}

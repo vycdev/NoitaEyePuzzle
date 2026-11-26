@@ -1,0 +1,211 @@
+{
+  "awake_seconds": 426.749,
+  "cases": {
+    "hold-en-3": {
+      "archived_proposal": {
+        "archive": {
+          "bytes": 26161,
+          "path": "generated/freesite_1795/workers/fs1795-hold-en-3-r01.starts.json",
+          "sha256": "42dc5ef481ea3dea839ba4f384cfc369491a85779d094bb96609cc09bbfb8772"
+        },
+        "hits": 839,
+        "selected": 18,
+        "starts": 19
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "differences": 0,
+        "exact": true,
+        "replays": 9,
+        "residual_positions": [],
+        "total": 1027
+      },
+      "output": {
+        "bytes": 40860,
+        "path": "generated/freesite2_1805/workers/oracle-hold-en-3.reader-output.json",
+        "sha256": "a2faf3fa1f491229d1e589d071a93ee4aec4dbd8342f5c856fe8d61ead084d5f"
+      },
+      "qualified": true,
+      "r_size": 0,
+      "reader_cpu_seconds": 49.270508,
+      "reader_timing": {
+        "awake_seconds": 50.237209,
+        "cap_cpu_seconds": 896,
+        "cpu_seconds": 49.270508,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 82,
+        "free_bytes_before": 131891200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=896.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/freesite2_1805/workers/fs1795-oracle-hold-en-3-reader.1795658463388283000.log",
+          "sha256": "40727012223b7bc8ec0177887656efaebf373ffa01a92938198523b727ce23be"
+        },
+        "peak_rss_bytes": 2159034368,
+        "peak_sampled_lifetime_footprint_bytes": 1941194696,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "source": {
+        "bytes": 3958219,
+        "path": "generated/freesite2_1805/inputs/oracle-hold-en-3.reader-input.json",
+        "sha256": "b50536207a07d9418946c83ed9c5e4da8a954eb3ae70fdf69a3d61ecfc31f87e"
+      },
+      "split": "site search",
+      "statistics": {
+        "cpu_seconds": 40.193671,
+        "formula": {
+          "clauses": 8436317,
+          "literals": 26729866,
+          "variables": 892777
+        },
+        "replay": {
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "stats": {
+          "conflicts": 61,
+          "decisions": 33830,
+          "propagations": 1483972,
+          "restarts": 1
+        },
+        "status": "LEGAL_KEY",
+        "topology": {
+          "constant_transports": 44,
+          "emissions": 731,
+          "one_move_links": 247,
+          "symbolic_transports": 687
+        },
+        "trials": {
+          "False": 1,
+          "True": 1,
+          "sat_calls": 2
+        }
+      },
+      "status": "LEGAL_KEY",
+      "witness": {
+        "bytes": 33371,
+        "path": "generated/freesite2_1805/workers/oracle-hold-en-3.witness.json",
+        "sha256": "3a5af35405f441eadd435699b929e19f88e2cdc68486670fd5d845aac76c0554"
+      }
+    },
+    "open-en0": {
+      "archived_proposal": {
+        "archive": {
+          "bytes": 26099,
+          "path": "generated/freesite_1795/workers/fs1795-open-en0-r01.starts.json",
+          "sha256": "1312ee6c760d0b27ec7439858d79f2c4880df02a9cdcbb7019bf7204e77fb17a"
+        },
+        "hits": 840,
+        "selected": 18,
+        "starts": 19
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1025,
+        "differences": 2,
+        "exact": false,
+        "replays": 9,
+        "residual_positions": [
+          [
+            3,
+            95
+          ],
+          [
+            3,
+            98
+          ]
+        ],
+        "total": 1027
+      },
+      "output": {
+        "bytes": 40931,
+        "path": "generated/freesite2_1805/workers/oracle-open-en0.reader-output.json",
+        "sha256": "fdf353f9b9093e2b107cdc8b68977a87c8f94d3c58773fc4809004e924aceab4"
+      },
+      "qualified": true,
+      "r_size": 0,
+      "reader_cpu_seconds": 67.949836,
+      "reader_timing": {
+        "awake_seconds": 69.394074,
+        "cap_cpu_seconds": 896,
+        "cpu_seconds": 67.949836,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "footprint_samples": 117,
+        "free_bytes_before": 131891200000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=896.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/freesite2_1805/workers/fs1795-oracle-open-en0-reader.1795658393417772000.log",
+          "sha256": "40727012223b7bc8ec0177887656efaebf373ffa01a92938198523b727ce23be"
+        },
+        "peak_rss_bytes": 3441426432,
+        "peak_sampled_lifetime_footprint_bytes": 2109754344,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      },
+      "source": {
+        "bytes": 3958274,
+        "path": "generated/freesite2_1805/inputs/oracle-open-en0.reader-input.json",
+        "sha256": "d9a4cdaf0bcb03f64e6e814765fb75157e3496daa4296c05abb90fef2f71722b"
+      },
+      "split": "site search",
+      "statistics": {
+        "cpu_seconds": 59.13504,
+        "formula": {
+          "clauses": 11053819,
+          "literals": 34698772,
+          "variables": 1222936
+        },
+        "replay": {
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "stats": {
+          "conflicts": 1899,
+          "decisions": 88600,
+          "propagations": 24029497,
+          "restarts": 100
+        },
+        "status": "LEGAL_KEY",
+        "topology": {
+          "constant_transports": 51,
+          "emissions": 918,
+          "one_move_links": 235,
+          "symbolic_transports": 858
+        },
+        "trials": {
+          "False": 5,
+          "True": 2,
+          "prefix_sat_suffix_fail": 1,
+          "sat_calls": 7
+        }
+      },
+      "status": "LEGAL_KEY",
+      "witness": {
+        "bytes": 33403,
+        "path": "generated/freesite2_1805/workers/oracle-open-en0.witness.json",
+        "sha256": "069b3f7c07c0c9de47c189bcf602b151568a3ccfe5b0a352406d363c2e8eaeb6"
+      }
+    }
+  },
+  "menu_rule": {
+    "bytes": 683,
+    "path": "results/freesite2_1805_20261126/MENU_RULE.json",
+    "sha256": "8ee4918ad0a34c18b210716a98fae2f1b58f604729f9c67ecbb1a49faad4aa7d"
+  },
+  "remaining_awake_seconds": 13973.251,
+  "status": "COMPLETE",
+  "utc": "2026-11-26T02:01:53.750+00:00"
+}
