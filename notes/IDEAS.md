@@ -1,3 +1,35 @@
+<!-- LANGRANK_1821 -->
+## Daily summary — November 26, 2026, step 1821
+
+The five known keys reproduced all forty-five practice messages.
+We tried changing one card move at a time and scored how well the hidden endings read.
+The score ranked the wrong moves high enough in one of three English practice puzzles, while the shuffled endings reached the cutoff in none.
+One projected Finnish ending got 305 of 307 letters right, but its proposed key reproduced only three of nine messages.
+The next test will try to pinpoint wrong moves by shrinking the sets of moves that the reader can prove are in conflict.
+
+## Step 1821 · Language-ranked W4 row release
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1821-REPLAY | Pin the frozen W4 reader and replay the five practice keys, then check whether a known Finnish suffix scores higher under the correct moves. | PASS. All 45 messages replayed and the correct suffix outscored 38 output-changing single-row trials. Another 16 produced identical suffixes. [Precheck](../results/langrank_1821_20261126/STAGE0.json) |
+| 1821-RANK | Use a four-gram model to rank one-row refits on hidden suffixes, with length and letter-count matched shuffles. | UNCLEAR. The English median ranks improved from 12.5, 16 and 13.5 to 6.75, 3 and 4.5. One of three met the cutoff, against zero of three shuffled. The best Finnish projected ending got 305/307 and re-encrypted three messages. [Ranks](../results/langrank_1821_20261126/STAGE1.json) · [Replay](../results/langrank_1821_20261126/PROJECTION_REPLAY.json) |
+| 1821-TRACKED | W4 with 83 cards, supplied sites, and 600 or 720 supplied letters in floor and non-adjacent layouts. | 52,905 one-row candidates in 33.81 scorer CPU s. The exact reader and fresh panel stayed gated. [Report](LANGRANK_20261126.md) |
+
+<!-- END_LANGRANK_1821 -->
+
+<!-- FOLDED1821 notes/pending/step1817_IDEAS_ROWS.md 2d40d60b72d0eeb56aa1df475d17b73d6efd715be72d5a23a0c18b403b4bbedf -->
+
+# Step 1817 · Coupled letter releases
+
+Releasing Finnish letter 26's move row and settled site together recovered the last regression miss, and all four regression decks read. The frozen reader then read three of four fresh decks and all four development decks, and both matched shuffles were proved keyless.
+
+| Tier 1 row | Hypothesis and test | Result |
+|---|---|---|
+| 1817-REPLAY | The frozen 1815 reader still physically replays its saved certificate and a fresh known-key deck. Check the pinned reader, rule, miss inputs and matched shuffle. | PASS. Both nine-message forward and backward replays passed, and the shuffle was proved keyless. Total 104.98 CPU s. [Precheck](../results/freesite7_1817_20261126/STAGE0.json) |
+| 1817-LETTER | Treating a site's and move row's release as a single change can hit conflicts that earlier ranked pins left unresolved. Compare to exhaustive selection and rerun the sites-withheld regressions. | PASS on synthetic regressions. 512 selector checks agreed. The new first picks are Finnish letter 26's pair and English move 4. Four reads and a keyless shuffle in 736.51 reader CPU s. [Audit](../results/freesite7_1817_20261126/STAGE1.json) · [Grades](../results/freesite7_1817_20261126/STAGE2.json) |
+| 1817-840 | Withhold the sites and supply 840 letters on two fresh English and two fresh Finnish decks. Run the frozen reader for up to 1,500 CPU s per case with a matched shuffle. | PASS, 3/4 at 840 and shuffle proved keyless in 1,745.62 reader CPU s total. The minimum remains unknown. The sealed follow-up hashes and protocol are on origin for lane 3. [Tracked row](../results/freesite7_1817_20261126/TRACKED_ROW.json) · [Follow-up](../results/freesite7_1817_20261126/SEALED_PANEL.md) |
+| 1817-DEVELOPMENT | Check the frozen reader on four earlier development decks outside steps 1813–1817's regression set. | 4/4 qualified in 562.34 reader CPU s with 1,021–1,027 correct letters and nine exact replays each. Development evidence only. [Grades](../results/freesite7_1817_20261126/STAGE4.json) |
+
 <!-- RELEASE720_1819 -->
 ## Daily summary — November 26, 2026, step 1819
 

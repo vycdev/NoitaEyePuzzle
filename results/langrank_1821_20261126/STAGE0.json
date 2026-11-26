@@ -1,0 +1,580 @@
+{
+  "awake_seconds": 799.472,
+  "decoder": {
+    "bytes": 33424,
+    "path": "generated/langrank_1821/decode.dylib",
+    "sha256": "dd98b9fe90dd2ac19001d29d14dcb45b1835f349ee605d5f6fe1cc4017f3e6b7"
+  },
+  "distinct_corruptions": 38,
+  "frozen_code_files": 119,
+  "indistinguishable_corruptions": 16,
+  "known_controls": {
+    "en600-floor": {
+      "exact": true,
+      "known_scores": {
+        "decoded": 427,
+        "decoded_by_message": [
+          42,
+          44,
+          49,
+          43,
+          54,
+          51,
+          49,
+          49,
+          46
+        ],
+        "language": -1064.9888439164577,
+        "per_letter_bits": -2.494119072403882,
+        "prefix_anchor_swaps": 0,
+        "shuffled": -4017.83449286994,
+        "shuffled_per_letter_bits": -9.409448461053723
+      },
+      "known_suffix": 427,
+      "messages": 9,
+      "single_row_trials": []
+    },
+    "en720-floor": {
+      "exact": true,
+      "known_scores": {
+        "decoded": 307,
+        "decoded_by_message": [
+          31,
+          32,
+          35,
+          32,
+          38,
+          36,
+          35,
+          35,
+          33
+        ],
+        "language": -718.8798982089405,
+        "per_letter_bits": -2.341628332928145,
+        "prefix_anchor_swaps": 0,
+        "shuffled": -2783.602100137165,
+        "shuffled_per_letter_bits": -9.067107818036368
+      },
+      "known_suffix": 307,
+      "messages": 9,
+      "single_row_trials": []
+    },
+    "en720-nonadj": {
+      "exact": true,
+      "known_scores": {
+        "decoded": 307,
+        "decoded_by_message": [
+          31,
+          32,
+          35,
+          32,
+          38,
+          36,
+          35,
+          35,
+          33
+        ],
+        "language": -908.2976324868688,
+        "per_letter_bits": -2.958624210054947,
+        "prefix_anchor_swaps": 0,
+        "shuffled": -2799.1790269854955,
+        "shuffled_per_letter_bits": -9.117846993438096
+      },
+      "known_suffix": 307,
+      "messages": 9,
+      "single_row_trials": []
+    },
+    "fi600-floor": {
+      "exact": true,
+      "known_scores": {
+        "decoded": 427,
+        "decoded_by_message": [
+          42,
+          44,
+          49,
+          43,
+          54,
+          51,
+          49,
+          49,
+          46
+        ],
+        "language": -1174.7710763164253,
+        "per_letter_bits": -2.7512203192422136,
+        "prefix_anchor_swaps": 0,
+        "shuffled": -3018.3322556819985,
+        "shuffled_per_letter_bits": -7.068693807217795
+      },
+      "known_suffix": 427,
+      "messages": 9,
+      "single_row_trials": [
+        {
+          "candidate_per_letter_bits": -2.7512203192422136,
+          "corruption": "identity",
+          "decoded": 427,
+          "gain_bits": 0.0,
+          "row": 1,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -2.7512203192422136,
+          "corruption": "identity",
+          "decoded": 427,
+          "gain_bits": 0.0,
+          "row": 2,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -2.7038259593834333,
+          "corruption": "identity",
+          "decoded": 338,
+          "gain_bits": 451.12209795517515,
+          "row": 3,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -4.09318754501452,
+          "corruption": "identity",
+          "decoded": 104,
+          "gain_bits": 1834.920428365085,
+          "row": 4,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -2.7512203192422136,
+          "corruption": "identity",
+          "decoded": 427,
+          "gain_bits": 0.0,
+          "row": 5,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -2.7512203192422136,
+          "corruption": "identity",
+          "decoded": 427,
+          "gain_bits": 0.0,
+          "row": 6,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -3.231029541891455,
+          "corruption": "identity",
+          "decoded": 168,
+          "gain_bits": 1440.041886721339,
+          "row": 7,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -4.703635692285647,
+          "corruption": "identity",
+          "decoded": 64,
+          "gain_bits": 2030.261607989856,
+          "row": 8,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.4345528912268466,
+          "corruption": "identity",
+          "decoded": 241,
+          "gain_bits": 1140.9561704692449,
+          "row": 9,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.1206005003079254,
+          "corruption": "identity",
+          "decoded": 234,
+          "gain_bits": 1099.4494407556292,
+          "row": 10,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.12202467010465,
+          "corruption": "identity",
+          "decoded": 104,
+          "gain_bits": 1733.9194893744582,
+          "row": 11,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -2.67967468277463,
+          "corruption": "identity",
+          "decoded": 192,
+          "gain_bits": 1219.7264627763036,
+          "row": 12,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -4.287735453907797,
+          "corruption": "identity",
+          "decoded": 87,
+          "gain_bits": 1918.2619081735531,
+          "row": 13,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.340278424972293,
+          "corruption": "identity",
+          "decoded": 112,
+          "gain_bits": 1719.3401072804716,
+          "row": 14,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.2638953059342164,
+          "corruption": "identity",
+          "decoded": 256,
+          "gain_bits": 1028.7861220027341,
+          "row": 15,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -2.7512203192422136,
+          "corruption": "identity",
+          "decoded": 427,
+          "gain_bits": 0.0,
+          "row": 16,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -2.6480506121496608,
+          "corruption": "identity",
+          "decoded": 294,
+          "gain_bits": 667.7558036555749,
+          "row": 17,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.393477412719104,
+          "corruption": "identity",
+          "decoded": 82,
+          "gain_bits": 1863.4940715265413,
+          "row": 18,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.5869440547601714,
+          "corruption": "identity",
+          "decoded": 103,
+          "gain_bits": 1786.6841613238723,
+          "row": 19,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.0009670758529703,
+          "corruption": "identity",
+          "decoded": 165,
+          "gain_bits": 1416.3884911993148,
+          "row": 20,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.3612547373090615,
+          "corruption": "identity",
+          "decoded": 199,
+          "gain_bits": 1318.118616408078,
+          "row": 21,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -2.7512203192422136,
+          "corruption": "identity",
+          "decoded": 427,
+          "gain_bits": 0.0,
+          "row": 22,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -2.7512203192422136,
+          "corruption": "identity",
+          "decoded": 427,
+          "gain_bits": 0.0,
+          "row": 23,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -2.9792933508581516,
+          "corruption": "identity",
+          "decoded": 320,
+          "gain_bits": 634.6027959581832,
+          "row": 24,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -2.856509165517367,
+          "corruption": "archived",
+          "decoded": 379,
+          "gain_bits": 291.84589741465675,
+          "row": 24,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -2.7512203192422136,
+          "corruption": "identity",
+          "decoded": 427,
+          "gain_bits": 0.0,
+          "row": 25,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -3.367930452952968,
+          "corruption": "identity",
+          "decoded": 40,
+          "gain_bits": 2055.9461418016936,
+          "row": 26,
+          "same_suffix": false
+        }
+      ]
+    },
+    "fi720-nonadj": {
+      "exact": true,
+      "known_scores": {
+        "decoded": 307,
+        "decoded_by_message": [
+          31,
+          32,
+          35,
+          32,
+          38,
+          36,
+          35,
+          35,
+          33
+        ],
+        "language": -996.0823976657213,
+        "per_letter_bits": -3.244568070572382,
+        "prefix_anchor_swaps": 0,
+        "shuffled": -2197.055166229495,
+        "shuffled_per_letter_bits": -7.156531486089561
+      },
+      "known_suffix": 307,
+      "messages": 9,
+      "single_row_trials": [
+        {
+          "candidate_per_letter_bits": -3.244568070572382,
+          "corruption": "identity",
+          "decoded": 307,
+          "gain_bits": 0.0,
+          "row": 1,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -3.244568070572382,
+          "corruption": "identity",
+          "decoded": 307,
+          "gain_bits": 0.0,
+          "row": 2,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -3.32114154746669,
+          "corruption": "identity",
+          "decoded": 236,
+          "gain_bits": 355.70700753641756,
+          "row": 3,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.316589312869403,
+          "corruption": "archived",
+          "decoded": 280,
+          "gain_bits": 148.5626099377115,
+          "row": 3,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.58140288095742,
+          "corruption": "identity",
+          "decoded": 87,
+          "gain_bits": 1075.4996529775744,
+          "row": 4,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.244568070572382,
+          "corruption": "identity",
+          "decoded": 307,
+          "gain_bits": 0.0,
+          "row": 5,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -3.244568070572382,
+          "corruption": "identity",
+          "decoded": 307,
+          "gain_bits": 0.0,
+          "row": 6,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -3.5031144515877517,
+          "corruption": "identity",
+          "decoded": 191,
+          "gain_bits": 601.0124625875393,
+          "row": 7,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -4.014655721877407,
+          "corruption": "identity",
+          "decoded": 94,
+          "gain_bits": 1085.295240190755,
+          "row": 8,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.3673260050080867,
+          "corruption": "identity",
+          "decoded": 307,
+          "gain_bits": 37.68668587176137,
+          "row": 9,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.618294133587463,
+          "corruption": "identity",
+          "decoded": 153,
+          "gain_bits": 789.5166047731606,
+          "row": 10,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.5370394879079194,
+          "corruption": "identity",
+          "decoded": 81,
+          "gain_bits": 1098.4178008548201,
+          "row": 11,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -4.553467333189051,
+          "corruption": "identity",
+          "decoded": 195,
+          "gain_bits": 787.8437323061438,
+          "row": 12,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -4.607658037381373,
+          "corruption": "identity",
+          "decoded": 68,
+          "gain_bits": 1229.238348876212,
+          "row": 13,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.7101376697394906,
+          "corruption": "identity",
+          "decoded": 177,
+          "gain_bits": 700.6119698781685,
+          "row": 14,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.4233784939148717,
+          "corruption": "identity",
+          "decoded": 137,
+          "gain_bits": 832.9204560006161,
+          "row": 15,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.244568070572382,
+          "corruption": "identity",
+          "decoded": 307,
+          "gain_bits": 0.0,
+          "row": 16,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -3.3424327955611575,
+          "corruption": "identity",
+          "decoded": 102,
+          "gain_bits": 984.8457474815167,
+          "row": 17,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.6742412248819942,
+          "corruption": "identity",
+          "decoded": 49,
+          "gain_bits": 1247.9554223534965,
+          "row": 18,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -4.074409303175384,
+          "corruption": "identity",
+          "decoded": 55,
+          "gain_bits": 1244.010114008925,
+          "row": 19,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -4.407158775643119,
+          "corruption": "identity",
+          "decoded": 137,
+          "gain_bits": 967.6983545973861,
+          "row": 20,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.767544871952567,
+          "corruption": "identity",
+          "decoded": 167,
+          "gain_bits": 753.0975959503575,
+          "row": 21,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.244568070572382,
+          "corruption": "identity",
+          "decoded": 307,
+          "gain_bits": 0.0,
+          "row": 22,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -3.244568070572382,
+          "corruption": "identity",
+          "decoded": 307,
+          "gain_bits": 0.0,
+          "row": 23,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -3.260568510186114,
+          "corruption": "identity",
+          "decoded": 294,
+          "gain_bits": 66.52474432899623,
+          "row": 24,
+          "same_suffix": false
+        },
+        {
+          "candidate_per_letter_bits": -3.244568070572382,
+          "corruption": "identity",
+          "decoded": 307,
+          "gain_bits": 0.0,
+          "row": 25,
+          "same_suffix": true
+        },
+        {
+          "candidate_per_letter_bits": -3.8007436677934474,
+          "corruption": "identity",
+          "decoded": 45,
+          "gain_bits": 1270.951067384984,
+          "row": 26,
+          "same_suffix": false
+        }
+      ]
+    }
+  },
+  "ledger_verdict": "NEW_COMPARISON",
+  "reader_assets": 18,
+  "remaining_awake_seconds": 11800.528,
+  "replay_letters": 5135,
+  "replay_messages": 45,
+  "status": "PASS",
+  "strict_wins": 38,
+  "utc": "2026-11-26T07:41:07.475+00:00"
+}
