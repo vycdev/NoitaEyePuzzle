@@ -1,0 +1,84 @@
+{
+  "awake_seconds": 4575.18,
+  "development_only": true,
+  "gate_credit": false,
+  "gates": {
+    "en600": false,
+    "en720_regression": true,
+    "fi600": true,
+    "shuffle600": true
+  },
+  "grades": {
+    "floor-en-shuffle": {
+      "legal_key": false,
+      "reader_cpu_seconds": 1493.198733,
+      "status": "SILENT"
+    },
+    "floor-en0": {
+      "certificate": null,
+      "correct": null,
+      "reader_cpu_seconds": 1493.240823,
+      "status": "MISS"
+    },
+    "floor-en1": {
+      "certificate": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [],
+        "reverse": true,
+        "text_sha256": "9cfd67731a37d6e462c1839bda765c08849b0c37adb9b1b9cc2a2d6a6e628d63"
+      },
+      "correct": 1027,
+      "reader_cpu_seconds": 23.1891,
+      "status": "PASS"
+    },
+    "opened-en-shuffle": {
+      "legal_key": false,
+      "reader_cpu_seconds": 1493.633116,
+      "status": "SILENT"
+    },
+    "opened-en0": {
+      "certificate": null,
+      "correct": null,
+      "reader_cpu_seconds": 1493.910781,
+      "status": "MISS"
+    },
+    "opened-fi0": {
+      "certificate": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "qualifies": true,
+        "residuals": [],
+        "reverse": true,
+        "text_sha256": "3a3e5f5c9a03e2d962964fb7d29e6ffbf7ec9c0290f959572dc2d3a65dd1d034"
+      },
+      "correct": 1027,
+      "reader_cpu_seconds": 236.255419,
+      "status": "PASS"
+    }
+  },
+  "remaining_awake_seconds": 9824.82,
+  "splits": {
+    "floor-en0": {
+      "bytes": 11929,
+      "path": "results/rowrepair_1798_20261126/SPLIT_floor-en0.json",
+      "sha256": "2f4491751e82ec56ba32b15e5568971627a854571e3502f7b4ef139bf19aaa2c"
+    },
+    "opened-en0": {
+      "bytes": 14507,
+      "path": "results/rowrepair_1798_20261126/SPLIT_opened-en0.json",
+      "sha256": "3bcc582bff28def00e9fc356568d7b93bd895590db947ed142b93da16c498df0"
+    }
+  },
+  "status": "FAIL",
+  "utc": "2026-11-26T01:07:24.200+00:00"
+}

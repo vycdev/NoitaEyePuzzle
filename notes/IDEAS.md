@@ -1,3 +1,25 @@
+<!-- ROWREPAIR_1798 -->
+## Daily summary — November 26, 2026, step 1798
+
+The earlier check reproduced all nine list sizes and found five of the nine missing deck moves.
+The repair tool searched for proposed moves that could explain contradictory reads, and it recovered the deliberately changed moves on 38 of 40 fresh practice decks.
+The two earlier English practice texts still reached the reader's limit, and both shuffled comparisons stayed without a key.
+The Finnish and second English comparison texts read exactly, but the new test required the first English text to pass.
+The next task is to test whether narrowing several uncertain moves together can make the lists small enough to use.
+
+## Step 1798 · ROWREPAIR
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1798-REPLAY | Reproduce the frozen move lists and re-encrypt a fresh known-key floor deck. | PASS. 119 frozen code pins, nine matching list sizes, 5/9 missing moves listed, and nine exact known-key replays. [Receipt](../results/rowrepair_1798_20261126/STAGE0.json) |
+| 1798-REPAIR-CHECK | Learn conflicts from empty exact lists and relist the released moves. | 42 small tests matched brute force. All 40 clean decks had zero conflicts. The loop recovered 38/40 decks with injected mistakes. [Checks](../results/rowrepair_1798_20261126/CHECKS.json) |
+| 1798-FLOOR600-DEV | Retry the archived 600-letter floor decks with the repair loop and 1,500 reader CPU seconds. | NOTHING for a new read. 1/2 qualified, Finnish 1,027/1,027, English cap, and the shuffle stayed keyless. [Tracked row](../results/rowrepair_1798_20261126/TRACKED_ROWS.json) |
+| 1798-FLOOR720-DEV | Retry the archived 720-letter English miss, its shuffle, and the English regression. | NOTHING for a new read. The miss reached the cap, the shuffle stayed keyless, and the regression read 1,027/1,027. [Grade](../results/rowrepair_1798_20261126/STAGE1.json) |
+| 1798-FLOOR-REACH | Check whether the release sets retrieve missing rows at 600 and 720. | NOTHING. Released scopes caught 8/10 and 6/6 wrong moves across attempts, with 0/9 and 0/3 missing rows recovered. [Report](ROWREPAIR_20261126.md) |
+| 1798-FLOOR600-FRESH | Run fresh opened and sealed floor tests only after the archived gate passes. | GATED. Zero fresh English, Finnish or shuffle searches and zero sealed packets. [Opened](../results/rowrepair_1798_20261126/STAGE2.json) · [Sealed](../results/rowrepair_1798_20261126/STAGE3.json) |
+
+<!-- END_ROWREPAIR_1798 -->
+
 <!-- ROWGEN_1797 -->
 ## Daily summary — November 26, 2026, step 1797
 
