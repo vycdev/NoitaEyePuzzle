@@ -1,0 +1,151 @@
+{
+  "all_return_replay": {
+    "archived_gap_bins": 136,
+    "cuts": [
+      0,
+      24,
+      24,
+      2,
+      5,
+      5,
+      9,
+      20,
+      20
+    ],
+    "method": "Published count bins and independent pair opportunities from published opening tree",
+    "opportunities": 57686,
+    "raw_eye_reads": 0,
+    "returns": 678
+  },
+  "allowlist": [
+    "results/commtrim_1761_20261125/PROTOCOL.json",
+    "results/gaplayout_1799_20261126/EYE_PROFILE.json",
+    "results/idprior_1319_20261111/POWER.json",
+    "results/gaplayout_1799_20261126/B4_CONTROLS.json",
+    "results/gaplayout_1799_20261126/B4_PROTOCOL.json",
+    "results/gaplayout_1799_20261126/PILOT_PROTOCOL.json",
+    "scripts/fr1803_run.py",
+    "scripts/fr1803_hazard.py",
+    "scripts/sa1800_model.py",
+    "scripts/sa1800_stat.py",
+    "scripts/sa1800_sources.py",
+    "scripts/gl1799_profile.py",
+    "scripts/gl1799_runtime.py",
+    "scripts/gl1799_pilot.py",
+    "scripts/gl1799_eye.py",
+    "scripts/nj1775_model.py",
+    "scripts/nj1775_run.py",
+    "scripts/el1774_model.py",
+    "scripts/el1774_run.py",
+    "scripts/fm1577_common.py",
+    "scripts/ft1578_runtime.py",
+    "scripts/cz1759_model.py",
+    "scripts/cz1759_packets.py",
+    "scripts/cz1759_sources.py",
+    "scripts/cz1760_packets.py",
+    "scripts/cr1413_common.py",
+    "scripts/eg1279_generator.py",
+    "scripts/jp1746_model.py",
+    "scripts/ls1748_data.py",
+    "scripts/zr1750_data.py",
+    "scripts/rn1770_audit.py",
+    "scripts/rn1770_measure.py",
+    "scripts/rr1769_measure.py"
+  ],
+  "awake_seconds": 346.501,
+  "control_regeneration": [
+    {
+      "attempted_keys": 218,
+      "hazard_fingerprint": "f4a971de2f4a8206c535fc4841a12beab7507d7d6c37ff47a98a22a5a8d4ab0a",
+      "language": "en",
+      "law": "L1249",
+      "replays": 200
+    },
+    {
+      "attempted_keys": 214,
+      "hazard_fingerprint": "9cd39fc4f45c604443a9cfe872ac51e1d1efada0103f2834ce35745e441201ff",
+      "language": "fi",
+      "law": "L1249",
+      "replays": 200
+    },
+    {
+      "attempted_keys": 218,
+      "hazard_fingerprint": "e2414a1bd28ae5482d91dbe3c3b3f1b317f579f5b43b16be840932438f0c8ee4",
+      "language": "en",
+      "law": "W4",
+      "replays": 200
+    },
+    {
+      "attempted_keys": 213,
+      "hazard_fingerprint": "4318065ac919c465082af463c36b1010216839b5187b34381d4b12d00150f952",
+      "language": "fi",
+      "law": "W4",
+      "replays": 200
+    }
+  ],
+  "counter": {
+    "branch_examples": 2,
+    "cutoff_example": 1,
+    "reverse_body_order_and_glyph_relabel_checks": 120,
+    "seeded_oracle_cases": 60
+  },
+  "cpu_seconds_process_including_children": 109.24327,
+  "free_disk_bytes": 131891200000,
+  "front_card_position_checks": 6806,
+  "ledger": {
+    "exact_prior_step": null,
+    "matching_lines": {
+      "data/research-map.json": 14,
+      "notes/EYE_FACTS.md": 5,
+      "notes/IDEAS.md": 60
+    },
+    "paths": [
+      "notes/IDEAS.md",
+      "notes/EYE_FACTS.md",
+      "data/research-map.json"
+    ],
+    "reviewed_neighbours": {
+      "1248/1262": "Earlier first-return totals on other action/width families.",
+      "1799": "All returns by residue, including second and later returns.",
+      "1800": "Advance-then-front and hop2 tested on the 1799 all-return profile.",
+      "1802": "Opening residues and natural reset. First-return test proposed.",
+      "437/447/480/490/590/630/655": "Earlier first-return or hazard work on other rules."
+    },
+    "search_pattern": "first[ _-]*return|return[ _-]*hazard|move[ _-]*to[ _-]*(absolute[ _-]*)?front|advance[ _-]*then[ _-]*front|siteanch(or|ored)|swap[ _-]*two[ _-]*sites[ _-]*forward"
+  },
+  "raw_eye_reads": 0,
+  "reserved_eye_input": "data/derived/messages.json",
+  "revision": "40f8b2746a302d90246c7a464ba41f8c309e29f8",
+  "roundtrips": {
+    "advance": {
+      "independent_hazard_fingerprints": [
+        "493180826ac64c65044fa0e823f2545b60bd70afce044d87af9bb025444c4a1a",
+        "44bf94b681a0c8ba832a2287b2d3629949973b8d7bc77f0dc905952d78715c94"
+      ],
+      "nine_body_characters": 2054,
+      "nine_body_roundtrips": 2
+    },
+    "front": {
+      "independent_hazard_fingerprints": [
+        "7c8e611e1f84e9d087cefd3e3d2ad5c6e3814144684d2cc6d86cabf228b2ea35",
+        "2953d72339f68557e2ea447baa1c7255d5cb559a17464a5fac9c72fcacaa7b09"
+      ],
+      "nine_body_characters": 2054,
+      "nine_body_roundtrips": 2,
+      "round_trip_decks": 2,
+      "round_trip_letters": 468,
+      "toy_cards": 20,
+      "toy_reader_letters": 20,
+      "toy_state_updates": 40
+    },
+    "hop2": {
+      "round_trip_decks": 2,
+      "round_trip_letters": 468,
+      "toy_cards": 20,
+      "toy_reader_letters": 20,
+      "toy_state_updates": 40
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-26T01:41:18.503+00:00"
+}
