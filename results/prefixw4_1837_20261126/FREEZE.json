@@ -1,0 +1,288 @@
+{
+  "awake_seconds": 688.892,
+  "code": [
+    {
+      "bytes": 11825,
+      "path": "scripts/pw1837_inputs.py",
+      "sha256": "3786e7625de92d595d8e72915bb25b0ba2b8277b78a7df65ab53837e2a2d66a9"
+    },
+    {
+      "bytes": 11957,
+      "path": "scripts/pw1837_run.py",
+      "sha256": "29affb11237169fa158b2f722797a14a247a2ebd2306c1bb338e333cd4c4d703"
+    },
+    {
+      "bytes": 3626,
+      "path": "scripts/pw1837_sources.py",
+      "sha256": "c639460acdc5073f635e3370511973da24720c0672c1e71d71cf62fb74fb6999"
+    }
+  ],
+  "curve_oracle_reserve_seconds": 1450,
+  "final_awake_reserve_seconds": 240,
+  "gates": "An EN0 concentrated 840-tier read is required. If P840 reads fewer than two, skip the curve. Stop the descending curve on two consecutive completed zero-read rungs. Reserve the final 1,450 awake seconds for the oracle and delivery.",
+  "inputs": {
+    "bytes": 56020,
+    "path": "results/prefixw4_1837_20261126/STAGE1.json",
+    "sha256": "d088444ff4e9760a59d6f8cef895e2eb8eed1696f4bdcfdd85cb3c26b40b402a"
+  },
+  "measurement": "Rungs target supplied positions for comparability with 1791. Charge an opening class once across messages. C starts with the same openings and extends messages in recorded order, whole messages first. Both counts match.",
+  "null": "EN0 hidden tails permuted per message at P840 with glyph counts and no doubles preserved. Reuse proposals if the prefix and root fingerprints match. Reader gets the same full allowance and may stop on a complete proof.",
+  "oracle": "Repeat each miss at the highest completed failing rung and each P840 miss. Fix only structurally absent used rows in the exact reader with the original best of 19 proposal starts and original menus, crib and CPU ceiling. Exact packet domains exclude alternatives for the fixed rows. Retest unchanged when there are zero absent rows. Oracle results leave baseline grades unchanged.",
+  "order": [
+    840,
+    720,
+    600,
+    450,
+    300,
+    151
+  ],
+  "proposal_work": {
+    "all_scheduled_starts": 19,
+    "bridge_sweeps": {
+      "16": 6,
+      "17": 8
+    },
+    "clocks": "Telemetry only for work proposals",
+    "iterations_per_legacy_start_1_to_15": 160,
+    "nominal_total_loop_iterations": 3128,
+    "polishing_horizons": [
+      30,
+      60,
+      95,
+      135,
+      135,
+      135
+    ],
+    "polishing_row_sweeps_max": 6,
+    "shared_cap": "Run all 19 entries of this fixed vector",
+    "start_0_iterations_per_restart": 160,
+    "start_0_restarts": 3,
+    "stop_on_no_changes": true,
+    "tree_iterations": {
+      "16": [
+        12,
+        16,
+        20,
+        28
+      ],
+      "17": [
+        22,
+        54
+      ],
+      "18": [
+        24,
+        24,
+        24,
+        24
+      ]
+    }
+  },
+  "read_rule": "At least 1,007/1,027 and exact legal re-encryption of all nine messages.",
+  "reader_budget_cpu_seconds": 2400,
+  "reader_commit": "5abe84da8baecad047673c88c349cb37cb382535",
+  "remaining_awake_seconds": 10111.108,
+  "rung_rule": "At least 3/4 reads. A readable shuffled key invalidates a positive panel.",
+  "rungs": {
+    "151": {
+      "C": [
+        24,
+        24,
+        24,
+        5,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "L": 0,
+      "P": [
+        24,
+        24,
+        24,
+        5,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "charged": 42,
+      "positions": 151
+    },
+    "300": {
+      "C": [
+        98,
+        96,
+        24,
+        5,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "L": 33,
+      "P": [
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33
+      ],
+      "charged": 188,
+      "positions": 297
+    },
+    "450": {
+      "C": [
+        98,
+        102,
+        117,
+        59,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "L": 50,
+      "P": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "charged": 341,
+      "positions": 450
+    },
+    "600": {
+      "C": [
+        98,
+        102,
+        117,
+        101,
+        120,
+        5,
+        20,
+        20,
+        20
+      ],
+      "L": 67,
+      "P": [
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67
+      ],
+      "charged": 494,
+      "positions": 603
+    },
+    "720": {
+      "C": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        106,
+        20,
+        20,
+        20
+      ],
+      "L": 80,
+      "P": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "charged": 611,
+      "positions": 720
+    },
+    "840": {
+      "C": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        22,
+        20
+      ],
+      "L": 93,
+      "P": [
+        93,
+        93,
+        93,
+        93,
+        93,
+        93,
+        93,
+        93,
+        93
+      ],
+      "charged": 728,
+      "positions": 837
+    }
+  },
+  "selection": "Most supplied hits, then lowest loss, then start ID.",
+  "stage0": {
+    "bytes": 33447,
+    "path": "results/prefixw4_1837_20261126/STAGE0.json",
+    "sha256": "725b3f434518c9695a1aa50601e48167815b0a675f970cb015d5a6c983f95abb"
+  },
+  "stage2_order": [
+    "C840-en0",
+    "P840-en0",
+    "P840-en1",
+    "P840-fi0",
+    "P840-fi1",
+    "P840-shuffle"
+  ],
+  "starts": [
+    16,
+    17,
+    18,
+    13,
+    11,
+    10,
+    12,
+    15,
+    14,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "FROZEN",
+  "timer_reserve_cpu_seconds": 9,
+  "utc": "2026-11-26T12:31:13.722+00:00",
+  "workers": 2
+}
