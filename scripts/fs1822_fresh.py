@@ -13,7 +13,10 @@ from fs1822_panel import grade_plant, save_packet, search_panel, seal_panel, shu
 from fs1822_run import CUTS, OPENED_REV, OUT, PREV, WORK, checked, checkpoint, tracked
 from ft1578_runtime import ROOT, pin, write
 
-CATALOG = "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv"
+CATALOGS = (
+    "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv",
+    "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+)
 ROSTER_REV = "1c5a31d0b"
 OPEN = ("fresh-en0", "fresh-fi0", "fresh-en1", "fresh-fi1")
 SEALED = ("held-en0", "held-fi0", "held-en1", "held-fi1")
@@ -21,13 +24,25 @@ SEALED = ("held-en0", "held-fi0", "held-en1", "held-fi1")
 
 def catalog(h):
     path = WORK / "sources/fs1822-gutenberg-catalog.csv"
+    url_file = path.with_suffix(".url")
     if not path.is_file():
-        h.require_time()
-        request = Request(CATALOG, headers={"User-Agent": "Synthetic puzzle practice source audit"})
-        with urlopen(request, timeout=30) as response:
-            payload = response.read(80_000_001)
-        assert len(payload) < 80_000_001
-        path.write_bytes(payload)
+        errors = []
+        for url in CATALOGS:
+            h.require_time()
+            request = Request(url, headers={"User-Agent": "Synthetic puzzle practice source audit"})
+            try:
+                with urlopen(request, timeout=30) as response:
+                    payload = response.read(80_000_001)
+                if not payload.startswith(b"Text#,") or len(payload) >= 80_000_001:
+                    raise ValueError("Unexpected catalog format or size")
+            except (OSError, ValueError) as error:
+                errors.append(f"{url} {error}")
+                continue
+            path.write_bytes(payload)
+            url_file.write_text(url)
+            break
+        else:
+            raise OSError(" | ".join(errors))
     rows = csv.DictReader(io.StringIO(path.read_text(encoding="utf-8-sig")))
     menus = {"en": [], "fi": []}
     for row in rows:
@@ -39,7 +54,7 @@ def catalog(h):
         last_name = author.split(",", 1)[0].strip()
         if last_name and last_name != "Various":
             menus[language].append((int(number), title, last_name, {"en": "English", "fi": "Finnish"}[language]))
-    return menus, pin(path)
+    return menus, pin(path) | {"url": url_file.read_text()}
 
 
 def prior_rosters():

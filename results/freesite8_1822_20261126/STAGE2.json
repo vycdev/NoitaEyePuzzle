@@ -1,0 +1,653 @@
+{
+  "awake_seconds": 5840.309,
+  "cases": {
+    "dev-en-1": {
+      "attempts": [
+        {
+          "continued": true,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": null,
+          "prefix_verdict": null,
+          "released": [],
+          "units": [],
+          "wrong_still_held": []
+        }
+      ],
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79425,
+          "path": "generated/freesite8_1822/inputs/fs1822-dev-en-1.json",
+          "sha256": "35b45b576487028e10fd9470187b50d0a50d8e4f7226db63cec25654268e2925"
+        },
+        "output": {
+          "bytes": 39145,
+          "path": "generated/freesite8_1822/workers/fs1822-dev-en-1.json",
+          "sha256": "71857ecd46a8061fd104954de06cc6478b612e2de3199394f443969d80dd8cc5"
+        },
+        "status": "CPU_CAP",
+        "timing": {
+          "awake_seconds": 1728.308648,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 1498.92916,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 2673,
+          "free_bytes_before": 129843200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-dev-en-1.1795681297407257000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 4745707520,
+          "peak_sampled_lifetime_footprint_bytes": 2486554248,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": -27,
+          "status": "CPU_CAP"
+        },
+        "witness": null
+      },
+      "deletion_timeouts": 0,
+      "grade": {
+        "correct": null,
+        "exact": false,
+        "replays": 0,
+        "total": 1027
+      },
+      "pin_comparison": "planted",
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": false,
+      "releases": [
+        {
+          "full_verdict": null,
+          "released": [],
+          "units": [],
+          "verdict": null
+        }
+      ],
+      "wrong_pins": []
+    },
+    "dev-en-2": {
+      "attempts": [
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": true,
+          "prefix_verdict": null,
+          "released": [],
+          "units": [],
+          "wrong_still_held": []
+        }
+      ],
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79419,
+          "path": "generated/freesite8_1822/inputs/fs1822-dev-en-2.json",
+          "sha256": "a7af996d088c6ffebf97dd4eb14a7723856027c4f1bc4fb4878031ab003c0abc"
+        },
+        "output": {
+          "bytes": 79520,
+          "path": "generated/freesite8_1822/workers/fs1822-dev-en-2.json",
+          "sha256": "06f40efe50d13f9f560bfe51dfd7c1c43eb43ac79ba9eb42b3a3f4191458ec22"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 491.633959,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 476.342825,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 795,
+          "free_bytes_before": 125747200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-dev-en-2.1795683502741408000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 4605313024,
+          "peak_sampled_lifetime_footprint_bytes": 2686570216,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33372,
+          "path": "generated/freesite8_1822/workers/fs1822-dev-en-2.witness.json",
+          "sha256": "b889a4de989e6226cb8a67a1e6ad28946299f3a6d18398e0099cfbb711382c4a"
+        }
+      },
+      "deletion_timeouts": 0,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1025,
+        "differences": 2,
+        "exact": false,
+        "replays": 9,
+        "residual_positions": [
+          [
+            0,
+            73
+          ],
+          [
+            3,
+            75
+          ]
+        ],
+        "total": 1027
+      },
+      "pin_comparison": "planted",
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": true,
+      "releases": [
+        {
+          "full_verdict": true,
+          "released": [],
+          "units": [],
+          "verdict": null
+        }
+      ],
+      "wrong_pins": []
+    },
+    "dev-fi-1": {
+      "attempts": [
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": null,
+          "prefix_verdict": true,
+          "released": [],
+          "units": [],
+          "wrong_still_held": []
+        }
+      ],
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79538,
+          "path": "generated/freesite8_1822/inputs/fs1822-dev-fi-1.json",
+          "sha256": "163c37e5a65e1214ade5f09220c2a6ea54139211e8d44bd289121a2bd343bbbc"
+        },
+        "output": {
+          "bytes": 79910,
+          "path": "generated/freesite8_1822/workers/fs1822-dev-fi-1.json",
+          "sha256": "b8ea2ecb235bd13fc47a102205bcec8f2de91fef783df58198378b59994a207c"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 41.362856,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 37.466905,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 68,
+          "free_bytes_before": 125747200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-dev-fi-1.1795683237045229000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 2027814912,
+          "peak_sampled_lifetime_footprint_bytes": 1542882936,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33383,
+          "path": "generated/freesite8_1822/workers/fs1822-dev-fi-1.witness.json",
+          "sha256": "3765be89e87701eb1534e6e96f9f9a0006e6d5396e631cdebc5ead718ee8584d"
+        }
+      },
+      "deletion_timeouts": 0,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "differences": 0,
+        "exact": true,
+        "replays": 9,
+        "residual_positions": [],
+        "total": 1027
+      },
+      "pin_comparison": "planted",
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": true,
+      "releases": [
+        {
+          "released": [],
+          "units": [],
+          "verdict": true
+        }
+      ],
+      "wrong_pins": []
+    },
+    "dev-fi-3": {
+      "attempts": [
+        {
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": true,
+          "prefix_verdict": null,
+          "released": [],
+          "units": [],
+          "wrong_still_held": []
+        }
+      ],
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79358,
+          "path": "generated/freesite8_1822/inputs/fs1822-dev-fi-3.json",
+          "sha256": "5a68b58121f23afb9c2025cf67f198062dd0de378200b401342e7eb720deccd0"
+        },
+        "output": {
+          "bytes": 78356,
+          "path": "generated/freesite8_1822/workers/fs1822-dev-fi-3.json",
+          "sha256": "264c634ea7986cc01e88488cdebdd16a1166f0037ecb523c5ffc8029445e268b"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 274.851179,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 271.898373,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 441,
+          "free_bytes_before": 125337600000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-dev-fi-3.1795684217844534000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 4626546688,
+          "peak_sampled_lifetime_footprint_bytes": 2790837920,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33420,
+          "path": "generated/freesite8_1822/workers/fs1822-dev-fi-3.witness.json",
+          "sha256": "68c0b0814954092f63173c5a2719c7941f2f3c6b1b52a166825c701984e09793"
+        }
+      },
+      "deletion_timeouts": 0,
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1025,
+        "differences": 2,
+        "exact": false,
+        "replays": 9,
+        "residual_positions": [
+          [
+            1,
+            88
+          ],
+          [
+            4,
+            132
+          ]
+        ],
+        "total": 1027
+      },
+      "pin_comparison": "planted",
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": true,
+      "releases": [
+        {
+          "full_verdict": true,
+          "released": [],
+          "units": [],
+          "verdict": null
+        }
+      ],
+      "wrong_pins": []
+    },
+    "opened-fi0": {
+      "attempts": [
+        {
+          "compatible_reference_key": true,
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": false,
+          "full_verdict": true,
+          "prefix_verdict": true,
+          "released": [],
+          "units": [],
+          "wrong_still_held": []
+        }
+      ],
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79586,
+          "path": "generated/freesite8_1822/inputs/fs1822-opened-fi0.json",
+          "sha256": "85c531e0e7e672a278adf2ec198dc0c7a762160fd62b2f839998615b3d1fbd8a"
+        },
+        "output": {
+          "bytes": 80238,
+          "path": "generated/freesite8_1822/workers/fs1822-opened-fi0.json",
+          "sha256": "b6c85c3f4422fe8ad96755023e3423b4f3056338430b72b55f84894c8847e739"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 152.501963,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 150.767329,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 248,
+          "free_bytes_before": 129843200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-opened-fi0.1795680508032343000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 3974529024,
+          "peak_sampled_lifetime_footprint_bytes": 2530757944,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33390,
+          "path": "generated/freesite8_1822/workers/fs1822-opened-fi0.witness.json",
+          "sha256": "b1491b3757fb576946a334903494f720c3ceba4049c7ac6d5a2d3d2b2261f6ae"
+        }
+      },
+      "deletion_timeouts": 0,
+      "eval_cpu_seconds": 0.231114,
+      "evaluation_reference": {
+        "bytes": 33390,
+        "path": "generated/freesite8_1822/archive/workers/fs1817-s3-opened-fi0.witness.json",
+        "sha256": "a1ab43ae55b96a175a571b98ae9f83fd1f7ae84454f629fa979a5cb45b066fca"
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "correct_bounds": [
+          1027,
+          1027
+        ],
+        "exact": true,
+        "replays": 9,
+        "residual_positions": [],
+        "total": 1027,
+        "unresolved_positions": 0
+      },
+      "known_correct_pins": [
+        4,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        18,
+        19,
+        20,
+        21,
+        26,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        44,
+        45,
+        46,
+        47,
+        48,
+        51,
+        53
+      ],
+      "pin_comparison": "Planted comparisons identifiable from the committed 840 holds and wrong-pin audit",
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": true,
+      "reference_pin_disagreements": [],
+      "releases": [
+        {
+          "fixed_prefix_verdict": false,
+          "full_verdict": true,
+          "released": [],
+          "units": [],
+          "verdict": true
+        }
+      ],
+      "unknown_pins": [],
+      "wrong_pins": []
+    },
+    "opened-fi1": {
+      "attempts": [
+        {
+          "compatible_reference_key": true,
+          "continued": false,
+          "continued_verdict": null,
+          "fixed_prefix_verdict": null,
+          "full_verdict": true,
+          "prefix_verdict": null,
+          "released": [],
+          "units": [],
+          "wrong_still_held": []
+        }
+      ],
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 79338,
+          "path": "generated/freesite8_1822/inputs/fs1822-opened-fi1.json",
+          "sha256": "69fd535fc5a760bc01ea3e7155d4a96b57b01d084cbf1bc263c251e1cce35087"
+        },
+        "output": {
+          "bytes": 78275,
+          "path": "generated/freesite8_1822/workers/fs1822-opened-fi1.json",
+          "sha256": "399c6618d4826fc23646407d9d1af4aee969f6feab8c3223026dda7362231d7f"
+        },
+        "status": "LEGAL_KEY",
+        "timing": {
+          "awake_seconds": 141.389868,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 139.670091,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 229,
+          "free_bytes_before": 129843200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-opened-fi1.1795680907613322000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 4346331136,
+          "peak_sampled_lifetime_footprint_bytes": 2692910704,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": {
+          "bytes": 33417,
+          "path": "generated/freesite8_1822/workers/fs1822-opened-fi1.witness.json",
+          "sha256": "a3a4af2265467d204fb828ee72935779627d00e677ffe917dfedf1f7c7c185be"
+        }
+      },
+      "deletion_timeouts": 0,
+      "eval_cpu_seconds": 0.228393,
+      "evaluation_reference": {
+        "bytes": 33417,
+        "path": "generated/freesite8_1822/archive/workers/fs1817-s3-opened-fi1.witness.json",
+        "sha256": "f60fb1f7e4bcc2c247548116c6345227c0b9c0420e70dd5c8d1eed6552d2fc13"
+      },
+      "grade": {
+        "ciphertext_equivalent": true,
+        "correct": 1027,
+        "correct_bounds": [
+          1027,
+          1027
+        ],
+        "exact": true,
+        "replays": 9,
+        "residual_positions": [],
+        "total": 1027,
+        "unresolved_positions": 0
+      },
+      "known_correct_pins": [
+        4,
+        8,
+        10,
+        11,
+        13,
+        14,
+        17,
+        18,
+        19,
+        20,
+        26,
+        27,
+        31,
+        35,
+        37,
+        38,
+        40,
+        41,
+        44,
+        45,
+        46,
+        47
+      ],
+      "pin_comparison": "Planted comparisons identifiable from the committed 840 holds and wrong-pin audit",
+      "planted_replay": {
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "qualified": true,
+      "reference_pin_disagreements": [],
+      "releases": [
+        {
+          "full_verdict": true,
+          "released": [],
+          "units": [],
+          "verdict": null
+        }
+      ],
+      "unknown_pins": [],
+      "wrong_pins": []
+    },
+    "pilot-shuffle": {
+      "conflicts": [],
+      "decision": {
+        "input": {
+          "bytes": 78966,
+          "path": "generated/freesite8_1822/inputs/fs1822-pilot-shuffle.json",
+          "sha256": "512841eff346a61b1223b53709a1e73f60c99c56f354d702311a6136c596034d"
+        },
+        "output": {
+          "bytes": 1929,
+          "path": "generated/freesite8_1822/workers/fs1822-pilot-shuffle.json",
+          "sha256": "3c0573bc85674d6466550ce03cbaeeb16cbbc4614ddb6b14c742e9c42b24e6f5"
+        },
+        "status": "PROVED_KEYLESS",
+        "timing": {
+          "awake_seconds": 9.440551,
+          "cap_cpu_seconds": 1496,
+          "cpu_seconds": 8.926051,
+          "footprint_confirmed": true,
+          "footprint_limit_bytes": 5368709120,
+          "footprint_samples": 16,
+          "free_bytes_before": 129843200000,
+          "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1496.000000",
+          "log": {
+            "bytes": 102,
+            "path": "generated/freesite8_1822/workers/fs1822-pilot-shuffle.1795680245270302000.log",
+            "sha256": "fb34089cecfaf97ec165fa24e990922ef2db4e8671cad1836a4bd7cc46585845"
+          },
+          "peak_rss_bytes": 155664384,
+          "peak_sampled_lifetime_footprint_bytes": 114836080,
+          "peak_sampled_threads": 1,
+          "reaped": true,
+          "returncode": 0,
+          "status": "FINISHED"
+        },
+        "witness": null
+      },
+      "deletion_timeouts": 0,
+      "proof": {
+        "positions": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "rule": "same glyph, different readers",
+        "shared_clocks": 0
+      },
+      "qualified": true,
+      "releases": []
+    }
+  },
+  "gate_credit": false,
+  "incomplete": [
+    "opened-en0",
+    "opened-en1"
+  ],
+  "qualified": 5,
+  "reader_cpu_seconds": 2584.0007339999997,
+  "remaining_awake_seconds": 6759.691,
+  "seal_commit": "7475d92333f0f4f47389bdf1094c8b980abcced0",
+  "shuffle_keyless": true,
+  "status": "PASS",
+  "total_plants": 8,
+  "utc": "2026-11-26T09:18:31.334+00:00"
+}
