@@ -20,6 +20,30 @@ The next task is to test whether narrowing several uncertain moves together can 
 
 <!-- END_ROWREPAIR_1798 -->
 
+<!-- FOLDED1798 notes/pending/step1794_IDEAS_ROWS.md 1d0568865254547363ace49ebc3286487dfbacf2891160e2ba8355d4ac843c89 -->
+
+# Step 1794 pending IDEAS rows
+
+The exact solver found no contradictions among the higher-scoring development banks within its budget. Two banks changed only readers absent from the supplied text, so those banks can share the same key on all 840 letters.
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1794-PREFIX-SOUNDNESS | Compare exact common-reset paths spanning several moves against brute force and 30 known-key 840-letter decks. | NOTHING. 12,303/12,303 finite decisions agreed, including 240 missed by the one-move test. 0/30 true banks rejected and 2/2 development shuffles keyless. [Report](BANKREJECT_20261125.md) |
+| 1794-BANK-POWER | Reject at least 90% of 1789's score-leading alternatives with a median at most five CPU seconds, then walk fresh lists into frozen v4w. | UNCLEAR. 0 rejected, 0 replay-certified, 9,926 capped at median 0.789 CPU s. Two suffix-only variants are equivalent on the supplied prefix. Fresh v4w stayed gated. [Power](../results/bankreject_1794_20261125/POWER.csv) |
+
+<!-- FOLDED1798 notes/pending/step1799_IDEAS_ROWS.md dffb194b14890e0729c12e20b66d2101f0cc39f87e9b3b9f803204d88a2630ae -->
+
+# Step 1799 pending IDEAS rows
+
+The 760-letter panel stayed ungraded because two memory-capped cases could not be sealed and only one of six decision files existed. The full return profile distinguished planted L1249 layouts from random alternatives, but rarely improved the existing close bank lists and flagged no Eye residue after correction.
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1799-COPY760-CLOSE | Publish the six frozen step 1746 decisions and grade against the committed answers after publication. | UNCLEAR. Panel void. EN0/FI0 legal-key checkpoints, EN1/FI1 memory-capped and both shuffles keyless. One byte-identical original decision, zero publications and zero grades. [Audit](../results/jointpair_1746_20261124/GL1799_CLOSEOUT.json) |
+| 1799-GAP-PILOT | Rank the true non-adjacent reader map among 1,000 random maps using the whole return profile. | SIGNAL on practice. L1249 EN/FI 9/10 and 9/10, W4 7/10 and 10/10. Free moves 0/40, independent maps 1/40. [Pilot](../results/gaplayout_1799_20261126/PILOT.json) |
+| 1799-GAP-HANDOFF | Rerank the 840-letter candidate banks with glyphs from the full ciphertext. | NOTHING at the hand-off gate. 25 lists verified, one of six fresh ranks improved and median 181 → 210. 25 of 9,926 earlier leading alternatives fell below the planted score. [Ranks](../results/gaplayout_1799_20261126/B3.json) |
+| 1799-GAP-EYE | Contrast one frozen 83-residue Eye profile with four matched 200-deck groups. | NOTHING. 678 returns in 57,686 eligible pairs, no corrected enrichment or depletion and dispersion in all sampled ranges. [Eye comparison](../results/gaplayout_1799_20261126/B4.json) |
+
 <!-- ROWGEN_1797 -->
 ## Daily summary — November 26, 2026, step 1797
 
