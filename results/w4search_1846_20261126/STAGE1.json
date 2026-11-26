@@ -1,0 +1,315 @@
+{
+  "assets": {
+    "deadline.dylib": {
+      "bytes": 34240,
+      "path": "generated/w4search_1846/assets/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    "footprint-2400": {
+      "bytes": 34288,
+      "path": "generated/w4search_1846/assets/footprint-2400",
+      "sha256": "a870ba49335f0050e36ad9fd4b7f40a4c9e2051594323c8444bec4d873407e21"
+    },
+    "sh1723_footprint.dylib": {
+      "bytes": 33480,
+      "path": "generated/w4search_1846/assets/sh1723_footprint.dylib",
+      "sha256": "24d8aeb1b099fdcfe607455e0e063cdfc6f98dc65de9423723e7c3a7aa416d0b"
+    },
+    "sound-root.dylib": {
+      "bytes": 388144,
+      "path": "generated/w4search_1846/assets/sound-root.dylib",
+      "sha256": "da31150d050294baaf6b2a1f53333e2edbe7d33be969cc5e97811b937655ced2"
+    }
+  },
+  "awake_seconds": 797.531,
+  "decisions": {
+    "full-floor-en1": {
+      "candidate": {
+        "bytes": 40887,
+        "path": "generated/w4search_1846/solve/s1-full-floor-en1.json",
+        "sha256": "be590ffee341cf2fb49a7245fa2d5d1a704b4d598dbed3c0e60349d577f4c8d5"
+      },
+      "log": {
+        "bytes": 102,
+        "path": "generated/w4search_1846/logs/s1-full-floor-en1.log",
+        "sha256": "49016c6e2dbf3ca2ff9a6bd9a54adfcfdbcf52b3511ab7dc96537afcdd13c9e7"
+      },
+      "result": {
+        "active_radius": 0,
+        "build_cpu_seconds": 65.819148,
+        "distance": 0,
+        "forced_entries": 0,
+        "global_unsat": false,
+        "maximum_proved_radius": null,
+        "reader": {
+          "calls": 1,
+          "candidate_keys": 1,
+          "cnf": {
+            "clauses": 12198046,
+            "literals": 38277948,
+            "variables": 1249162
+          },
+          "failed_path_clause_sizes": {},
+          "failed_positions": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "rejected_suffix_paths": 0,
+          "sat": {
+            "conflicts": 0,
+            "decisions": 355659,
+            "propagations": 1249486,
+            "restarts": 0
+          }
+        },
+        "reader_cpu_seconds": 90.378203,
+        "rounds": [
+          {
+            "allowance_cpu_seconds": 12,
+            "cpu_seconds": 24.54458,
+            "radius": 0,
+            "status": "SAT"
+          }
+        ],
+        "status": "SAT",
+        "totalizer_thresholds": 53,
+        "variable_entries": 2155
+      },
+      "status": "SAT",
+      "timing": {
+        "awake_seconds": 98.146187,
+        "cap_awake_seconds": 3488.926093083108,
+        "cpu_seconds": 91.533333,
+        "finished_utc": "2026-11-26T14:32:05.863+00:00",
+        "free_bytes_before": 123699200000,
+        "launched_utc": "2026-11-26T14:30:27.716+00:00",
+        "peak_rss_bytes": 4199415808,
+        "peak_sampled_threads": 1,
+        "pid": 21872,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    },
+    "shuffle720-floor": {
+      "candidate": null,
+      "log": {
+        "bytes": 102,
+        "path": "generated/w4search_1846/logs/s1-shuffle720-floor.log",
+        "sha256": "49016c6e2dbf3ca2ff9a6bd9a54adfcfdbcf52b3511ab7dc96537afcdd13c9e7"
+      },
+      "result": {
+        "active_radius": 16,
+        "build_cpu_seconds": 49.224752,
+        "forced_entries": 0,
+        "global_unsat": false,
+        "maximum_proved_radius": 0,
+        "reader": {
+          "calls": 36,
+          "candidate_keys": 0,
+          "cnf": {
+            "clauses": 9075849,
+            "literals": 28070358,
+            "variables": 1052674
+          },
+          "failed_path_clause_sizes": {},
+          "failed_positions": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "rejected_suffix_paths": 0,
+          "sat": {
+            "conflicts": 15803,
+            "decisions": 82140,
+            "propagations": 854533251,
+            "restarts": 1422
+          }
+        },
+        "reader_cpu_seconds": 352.270011,
+        "rounds": [
+          {
+            "allowance_cpu_seconds": 12,
+            "cpu_seconds": 17.680452,
+            "radius": 0,
+            "status": "UNSAT"
+          },
+          {
+            "allowance_cpu_seconds": 28,
+            "cpu_seconds": 34.606977,
+            "radius": 4,
+            "status": "SLICE_CAP"
+          },
+          {
+            "allowance_cpu_seconds": 50,
+            "cpu_seconds": 51.063927,
+            "radius": 8,
+            "status": "SLICE_CAP"
+          },
+          {
+            "allowance_cpu_seconds": 85,
+            "cpu_seconds": 85.082592,
+            "radius": 12,
+            "status": "SLICE_CAP"
+          },
+          {
+            "allowance_cpu_seconds": 125,
+            "radius": 16,
+            "status": "RUNNING"
+          }
+        ],
+        "status": "SEARCHING",
+        "totalizer_thresholds": 53,
+        "variable_entries": 2158
+      },
+      "status": "MEMORY_CAP",
+      "timing": {
+        "awake_seconds": 378.590424,
+        "cap_awake_seconds": 3488.9059251660947,
+        "cpu_seconds": 367.426231,
+        "finished_utc": "2026-11-26T14:36:46.328+00:00",
+        "free_bytes_before": 123699200000,
+        "launched_utc": "2026-11-26T14:30:27.736+00:00",
+        "peak_rss_bytes": 5397954560,
+        "peak_sampled_threads": 1,
+        "pid": 21873,
+        "reaped": true,
+        "returncode": -9,
+        "watchdog": "memory"
+      }
+    }
+  },
+  "grades": {
+    "full-floor-en1": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "decoded": true,
+      "distance_to_proposal": 0,
+      "exact_move_entries": 2229,
+      "exact_move_rows": 24,
+      "exact_reset_names": 83,
+      "forward": true,
+      "hidden": 0,
+      "hidden_correct": 0,
+      "legal_distinct_key": true,
+      "letters": 1027,
+      "messages": 9,
+      "move_edits": [
+        [
+          9,
+          22,
+          30,
+          22
+        ],
+        [
+          9,
+          24,
+          37,
+          24
+        ],
+        [
+          9,
+          30,
+          22,
+          30
+        ],
+        [
+          9,
+          37,
+          24,
+          37
+        ],
+        [
+          16,
+          13,
+          78,
+          13
+        ],
+        [
+          16,
+          21,
+          31,
+          21
+        ],
+        [
+          16,
+          31,
+          21,
+          31
+        ],
+        [
+          16,
+          78,
+          13,
+          78
+        ],
+        [
+          23,
+          33,
+          65,
+          33
+        ],
+        [
+          23,
+          65,
+          71,
+          65
+        ],
+        [
+          23,
+          71,
+          80,
+          71
+        ],
+        [
+          23,
+          80,
+          33,
+          80
+        ]
+      ],
+      "move_entries": 2241,
+      "move_rows": 27,
+      "qualifies": true,
+      "reset_edits": [],
+      "reset_names": 83,
+      "residuals": [],
+      "reverse": true,
+      "status": "QUALIFIED",
+      "text_sha256": "9cfd67731a37d6e462c1839bda765c08849b0c37adb9b1b9cc2a2d6a6e628d63",
+      "total": 1027,
+      "verified_key": true,
+      "witness": {
+        "bytes": 9466,
+        "path": "results/w4search_1846_20261126/KEY_full-floor-en1.json",
+        "sha256": "4d421a2e90cef73c08f00b8fc6a386fc7dc799aa915ae28d9687aed3475d9504"
+      }
+    },
+    "shuffle720-floor": {
+      "qualifies": false,
+      "status": "MEMORY_CAP",
+      "verified_key": false
+    }
+  },
+  "input_full_control": {
+    "bytes": 21632,
+    "path": "generated/w4search_1846/full-control.packet.json",
+    "sha256": "b7870d76e1c35975596afaeb3642835e10798776b82a7370137fe1d7e7631d50"
+  },
+  "remaining_awake_seconds": 11802.469,
+  "status": "PASSED",
+  "utc": "2026-11-26T14:36:46.534+00:00"
+}

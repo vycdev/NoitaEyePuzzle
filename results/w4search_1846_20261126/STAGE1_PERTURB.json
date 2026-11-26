@@ -1,0 +1,238 @@
+{
+  "awake_seconds": 681.845,
+  "changed_destinations": [
+    4,
+    40
+  ],
+  "decisions": {
+    "full-floor-en1-perturbed": {
+      "candidate": {
+        "bytes": 41006,
+        "path": "generated/w4search_1846/solve/s1-full-floor-en1-perturbed.json",
+        "sha256": "8c00d759dff00ffaf1fc92f8e948f2507c1692ee374ef8401c101574e6602bfe"
+      },
+      "log": {
+        "bytes": 102,
+        "path": "generated/w4search_1846/logs/s1-full-floor-en1-perturbed.log",
+        "sha256": "49016c6e2dbf3ca2ff9a6bd9a54adfcfdbcf52b3511ab7dc96537afcdd13c9e7"
+      },
+      "result": {
+        "active_radius": 4,
+        "build_cpu_seconds": 68.540103,
+        "distance": 2,
+        "forced_entries": 0,
+        "global_unsat": false,
+        "maximum_proved_radius": 0,
+        "reader": {
+          "calls": 2,
+          "candidate_keys": 1,
+          "cnf": {
+            "clauses": 12198047,
+            "literals": 38277949,
+            "variables": 1249162
+          },
+          "failed_path_clause_sizes": {},
+          "failed_positions": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "rejected_suffix_paths": 0,
+          "sat": {
+            "conflicts": 2,
+            "decisions": 349681,
+            "propagations": 1268552,
+            "restarts": 0
+          }
+        },
+        "reader_cpu_seconds": 93.771829,
+        "rounds": [
+          {
+            "allowance_cpu_seconds": 12,
+            "cpu_seconds": 24.14394,
+            "radius": 0,
+            "status": "UNSAT"
+          },
+          {
+            "allowance_cpu_seconds": 28,
+            "cpu_seconds": 1.070035,
+            "radius": 4,
+            "status": "SAT"
+          }
+        ],
+        "status": "SAT",
+        "totalizer_thresholds": 53,
+        "variable_entries": 2155
+      },
+      "status": "SAT",
+      "timing": {
+        "awake_seconds": 97.020856,
+        "cap_awake_seconds": 3322.9680263749324,
+        "cpu_seconds": 94.95710199999999,
+        "finished_utc": "2026-11-26T14:34:50.696+00:00",
+        "free_bytes_before": 123699200000,
+        "launched_utc": "2026-11-26T14:33:13.675+00:00",
+        "peak_rss_bytes": 4234035200,
+        "peak_sampled_threads": 1,
+        "pid": 24334,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    }
+  },
+  "grades": {
+    "full-floor-en1-perturbed": {
+      "ciphertext_equivalent": true,
+      "correct": 1027,
+      "decoded": true,
+      "distance_to_proposal": 2,
+      "exact_move_entries": 2229,
+      "exact_move_rows": 24,
+      "exact_reset_names": 83,
+      "forward": true,
+      "hidden": 0,
+      "hidden_correct": 0,
+      "legal_distinct_key": true,
+      "letters": 1027,
+      "messages": 9,
+      "move_edits": [
+        [
+          9,
+          22,
+          30,
+          22
+        ],
+        [
+          9,
+          24,
+          37,
+          24
+        ],
+        [
+          9,
+          30,
+          22,
+          30
+        ],
+        [
+          9,
+          37,
+          24,
+          37
+        ],
+        [
+          16,
+          13,
+          78,
+          13
+        ],
+        [
+          16,
+          21,
+          31,
+          21
+        ],
+        [
+          16,
+          31,
+          21,
+          31
+        ],
+        [
+          16,
+          78,
+          13,
+          78
+        ],
+        [
+          23,
+          33,
+          65,
+          33
+        ],
+        [
+          23,
+          65,
+          71,
+          65
+        ],
+        [
+          23,
+          71,
+          80,
+          71
+        ],
+        [
+          23,
+          80,
+          33,
+          80
+        ]
+      ],
+      "move_entries": 2241,
+      "move_rows": 27,
+      "qualifies": true,
+      "reset_edits": [],
+      "reset_names": 83,
+      "residuals": [],
+      "reverse": true,
+      "status": "QUALIFIED",
+      "text_sha256": "9cfd67731a37d6e462c1839bda765c08849b0c37adb9b1b9cc2a2d6a6e628d63",
+      "total": 1027,
+      "verified_key": true,
+      "witness": {
+        "bytes": 9466,
+        "path": "results/w4search_1846_20261126/KEY_full-floor-en1-perturbed.json",
+        "sha256": "4d421a2e90cef73c08f00b8fc6a386fc7dc799aa915ae28d9687aed3475d9504"
+      }
+    }
+  },
+  "input": {
+    "answer": {
+      "bytes": 33139,
+      "path": "generated/sealw4na2_1791/evaluator/floor-en1.answer.json",
+      "sha256": "0b37bf25c4265ef48881d2f94d0508efa27bc2fbc63d69dbd7e11272548626a6"
+    },
+    "crib_sha256": "12e42633c1d770a8c9194a1b8113e45ec509750aa01b0c1021142dec5df14cd2",
+    "guess": {
+      "bytes": 23147,
+      "path": "generated/w4search_1846/full-control-perturbed.guess.json",
+      "sha256": "25bdbe8ec656dd2872953a95d138b4340b84e37e9ea4936057f26e08cc4df816"
+    },
+    "known": 720,
+    "known_by_message": [
+      67,
+      70,
+      82,
+      69,
+      98,
+      87,
+      83,
+      84,
+      80
+    ],
+    "packet": {
+      "bytes": 21632,
+      "path": "generated/w4search_1846/full-control.packet.json",
+      "sha256": "b7870d76e1c35975596afaeb3642835e10798776b82a7370137fe1d7e7631d50"
+    },
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    }
+  },
+  "perturbed_letter": 26,
+  "remaining_awake_seconds": 11918.155,
+  "status": "PASSED",
+  "utc": "2026-11-26T14:34:50.848+00:00"
+}

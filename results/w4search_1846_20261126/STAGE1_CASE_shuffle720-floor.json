@@ -1,0 +1,96 @@
+{
+  "awake_seconds": 797.327,
+  "candidate": null,
+  "log": {
+    "bytes": 102,
+    "path": "generated/w4search_1846/logs/s1-shuffle720-floor.log",
+    "sha256": "49016c6e2dbf3ca2ff9a6bd9a54adfcfdbcf52b3511ab7dc96537afcdd13c9e7"
+  },
+  "remaining_awake_seconds": 11802.673,
+  "result": {
+    "active_radius": 16,
+    "build_cpu_seconds": 49.224752,
+    "forced_entries": 0,
+    "global_unsat": false,
+    "maximum_proved_radius": 0,
+    "reader": {
+      "calls": 36,
+      "candidate_keys": 0,
+      "cnf": {
+        "clauses": 9075849,
+        "literals": 28070358,
+        "variables": 1052674
+      },
+      "failed_path_clause_sizes": {},
+      "failed_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "rejected_suffix_paths": 0,
+      "sat": {
+        "conflicts": 15803,
+        "decisions": 82140,
+        "propagations": 854533251,
+        "restarts": 1422
+      }
+    },
+    "reader_cpu_seconds": 352.270011,
+    "rounds": [
+      {
+        "allowance_cpu_seconds": 12,
+        "cpu_seconds": 17.680452,
+        "radius": 0,
+        "status": "UNSAT"
+      },
+      {
+        "allowance_cpu_seconds": 28,
+        "cpu_seconds": 34.606977,
+        "radius": 4,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 50,
+        "cpu_seconds": 51.063927,
+        "radius": 8,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 85,
+        "cpu_seconds": 85.082592,
+        "radius": 12,
+        "status": "SLICE_CAP"
+      },
+      {
+        "allowance_cpu_seconds": 125,
+        "radius": 16,
+        "status": "RUNNING"
+      }
+    ],
+    "status": "SEARCHING",
+    "totalizer_thresholds": 53,
+    "variable_entries": 2158
+  },
+  "status": "MEMORY_CAP",
+  "timing": {
+    "awake_seconds": 378.590424,
+    "cap_awake_seconds": 3488.9059251660947,
+    "cpu_seconds": 367.426231,
+    "finished_utc": "2026-11-26T14:36:46.328+00:00",
+    "free_bytes_before": 123699200000,
+    "launched_utc": "2026-11-26T14:30:27.736+00:00",
+    "peak_rss_bytes": 5397954560,
+    "peak_sampled_threads": 1,
+    "pid": 21873,
+    "reaped": true,
+    "returncode": -9,
+    "watchdog": "memory"
+  },
+  "utc": "2026-11-26T14:36:46.330+00:00"
+}

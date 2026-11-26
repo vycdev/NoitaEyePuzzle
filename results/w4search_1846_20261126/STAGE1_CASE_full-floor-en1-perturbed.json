@@ -1,0 +1,84 @@
+{
+  "awake_seconds": 681.697,
+  "candidate": {
+    "bytes": 41006,
+    "path": "generated/w4search_1846/solve/s1-full-floor-en1-perturbed.json",
+    "sha256": "8c00d759dff00ffaf1fc92f8e948f2507c1692ee374ef8401c101574e6602bfe"
+  },
+  "log": {
+    "bytes": 102,
+    "path": "generated/w4search_1846/logs/s1-full-floor-en1-perturbed.log",
+    "sha256": "49016c6e2dbf3ca2ff9a6bd9a54adfcfdbcf52b3511ab7dc96537afcdd13c9e7"
+  },
+  "remaining_awake_seconds": 11918.303,
+  "result": {
+    "active_radius": 4,
+    "build_cpu_seconds": 68.540103,
+    "distance": 2,
+    "forced_entries": 0,
+    "global_unsat": false,
+    "maximum_proved_radius": 0,
+    "reader": {
+      "calls": 2,
+      "candidate_keys": 1,
+      "cnf": {
+        "clauses": 12198047,
+        "literals": 38277949,
+        "variables": 1249162
+      },
+      "failed_path_clause_sizes": {},
+      "failed_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "rejected_suffix_paths": 0,
+      "sat": {
+        "conflicts": 2,
+        "decisions": 349681,
+        "propagations": 1268552,
+        "restarts": 0
+      }
+    },
+    "reader_cpu_seconds": 93.771829,
+    "rounds": [
+      {
+        "allowance_cpu_seconds": 12,
+        "cpu_seconds": 24.14394,
+        "radius": 0,
+        "status": "UNSAT"
+      },
+      {
+        "allowance_cpu_seconds": 28,
+        "cpu_seconds": 1.070035,
+        "radius": 4,
+        "status": "SAT"
+      }
+    ],
+    "status": "SAT",
+    "totalizer_thresholds": 53,
+    "variable_entries": 2155
+  },
+  "status": "SAT",
+  "timing": {
+    "awake_seconds": 97.020856,
+    "cap_awake_seconds": 3322.9680263749324,
+    "cpu_seconds": 94.95710199999999,
+    "finished_utc": "2026-11-26T14:34:50.696+00:00",
+    "free_bytes_before": 123699200000,
+    "launched_utc": "2026-11-26T14:33:13.675+00:00",
+    "peak_rss_bytes": 4234035200,
+    "peak_sampled_threads": 1,
+    "pid": 24334,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "utc": "2026-11-26T14:34:50.700+00:00"
+}
