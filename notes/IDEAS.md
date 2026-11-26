@@ -1,3 +1,31 @@
+<!-- BEGIN_PREFIX6_1855 -->
+## Daily summary — November 26, 2026, step 1855
+
+We tested whether solving a hidden card move using just the beginning of each practice message makes the search easier.
+With four moves hidden, the reader reproduced all nine messages on each of the four practice decks.
+With eight hidden, the correct first move was in every list, but even the shortest list had about 85 million choices.
+The three scrambled controls had no possible key, and no new readable text appeared.
+The full eight-move test stayed closed, and the next test should check how many choices survive when two moves are considered together.
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1855-PINS | Confirm the earlier four practice decks, shuffles and first stalled rows, and check for an exact duplicate. | PASS. All hashes matched, 36 messages replayed, and first stalled rows were 4, 20, 4 and 8. [Preflight](../results/prefix6_1855_20261126/pf1855_stage0.json) |
+| 1855-FOUR | Enumerate exact prefix lists and check longer glyph paths only after choosing a branch. | PASS. 35/35 toy matches, five with multiple keys, 4/4 exact four-row replays in 3.23–13.22 CPU s and 3/3 keyless shuffles. [Controls](../results/prefix6_1855_20261126/pf1855_stage1.json) |
+| 1855-POWER | Count all first moves when eight rows are hidden and test whether fewer than one million survive on at least three decks. | POWER STOP. The planted move was in 4/4 exact lists of 84,737,061 to 74,665,445,934 moves. Zero lists met the size limit. [Pilot](../results/prefix6_1855_20261126/pf1855_stage2_pilot.json) |
+| 1855-TRACKED | Apply the first-move power gate before the full eight-row and all-used W6 peels. | GATED. Zero full eight-row, all-used plant or fresh launches. [Report](PREFIX6_20261126.md) |
+
+<!-- END_PREFIX6_1855 -->
+
+<!-- FOLDED1855 notes/pending/step1854_IDEAS_ROWS.md 56bae49fa66cf2b06b26f767abfecc569eea25c1f6cb9faab5cc0d6831eb7aa6 -->
+
+# Step 1854 · 2026-11-26
+
+The short-cycle count rarely detected the planted narrow moves on fresh practice decks. The Eye score stayed closed, so the test yielded no candidate starting order or readable text.
+
+| Tier | Idea | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | When copied-window edges retain a shared cyclic advance, mixed-window three- and four-edge cycles should close at their signed offsets mod 83. | **UNCLEAR.** No exact ledger duplicate. The frozen count used body clocks below 83 and a cutoff of 85 from 320 matched free controls. English/Finnish flags were 0/20 and 2/20 for L1249, 0/20 each for free, and 0/10 each for W4 and W6. The required 16/20 per language failed, leaving the Eye graph score closed. Both scores matched 72 exact small controls. | [Report](ADVCYCLE_20261126.md) · [Pilot](../results/advcycle_1854_20261126/PILOT.json) |
+
 <!-- BEGIN_PEEL6_1851 -->
 ## Daily summary — November 26, 2026, step 1851
 
