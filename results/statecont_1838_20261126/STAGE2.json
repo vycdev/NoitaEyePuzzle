@@ -1,0 +1,41 @@
+{
+  "awake_seconds": 1486.1618451250251,
+  "cpu_seconds": 0,
+  "free_disk_bytes": 121241600000,
+  "launched": 0,
+  "observed_closed_fractions": null,
+  "observed_projected_finishes": null,
+  "planned_cases": {
+    "720-en0": {
+      "bytes": 79559,
+      "path": "generated/statecont_1838/inputs/en0-720.json",
+      "sha256": "59a2c0bf1a9165706b9a59feffccb00dab136322e1d13a785ff8148828106972"
+    },
+    "720-en1": {
+      "bytes": 79473,
+      "path": "generated/statecont_1838/inputs/en1-720.json",
+      "sha256": "d916607488100e10cd27a0d05851988be300cf4116ae83997e101a4bc1e5e9a7"
+    },
+    "855-en0": {
+      "bytes": 79169,
+      "path": "generated/statecont_1838/inputs/en0-855.json",
+      "sha256": "9fdd8f9677e618750e6992d0b726b6ac00de2c82485af77dc34dbe54095cbcc3"
+    },
+    "855-en1": {
+      "bytes": 79082,
+      "path": "generated/statecont_1838/inputs/en1-855.json",
+      "sha256": "06db668f1720ebc0bed01326dcc3dd20b6468386bf8b23d06c37c95d2859795e"
+    }
+  },
+  "planned_chunks_per_case": 4,
+  "planned_cpu_seconds_per_chunk": 450,
+  "planned_discarded_state_case": "855-en0",
+  "reason": [
+    "At the first checkpoint neither measure gave a positive closed fraction or a finite finish projection.",
+    "At the second checkpoint the repair proxy projected more than three times the control duration.",
+    "The repaired continuous and chunked runs did not produce the same exact key."
+  ],
+  "required_gain": "Strictly increasing closed fraction in all four chunks and last-two-chunk finish at most 40 CPU hours, or a legal read.",
+  "status": "GATED",
+  "utc": "2026-11-26T12:52:26.168+00:00"
+}

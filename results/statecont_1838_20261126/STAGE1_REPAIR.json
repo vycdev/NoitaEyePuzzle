@@ -1,0 +1,726 @@
+{
+  "awake_seconds": 1456.8608094172087,
+  "calibrated": false,
+  "chunks": [
+    {
+      "result": {
+        "active_query": {
+          "active": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            12,
+            13,
+            14,
+            17,
+            18,
+            19,
+            20,
+            22,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            51
+          ],
+          "phase": "hitting-set",
+          "scope": "prefix",
+          "slices": 1,
+          "started": 40.243750000000006,
+          "stop": 95.24375
+        },
+        "arena_bytes": 2903846656,
+        "before": {
+          "native_calls": 0,
+          "native_stats": {},
+          "phase": "prepare",
+          "search_cpu_seconds": 0.0
+        },
+        "checkpoint": {
+          "allocated_disk_bytes": 2089463808,
+          "bytes": 2904008087,
+          "files": [
+            {
+              "bytes": 2903863040,
+              "path": "generated/statecont_1838/runs/repair/1.bin",
+              "sha256": "be14174b0f2bea5c1afd06fa5ee6f5ea81cb97c95498328e05f0cddd88d21654"
+            },
+            {
+              "bytes": 145047,
+              "path": "generated/statecont_1838/runs/repair/1.pkl",
+              "sha256": "a5c5538736b93f70bb847e70772d15a76e677ff8d57a5f686735b8c36589435b"
+            }
+          ],
+          "generation": 1
+        },
+        "cpu_finish_projection": null,
+        "cpu_finish_scope": null,
+        "native_calls": 1,
+        "native_stats": {
+          "prefix": {
+            "conflicts": 0,
+            "decisions": 0,
+            "propagations": 28827,
+            "restarts": 0
+          }
+        },
+        "phase": "solve",
+        "proof": null,
+        "queries": [],
+        "rebased_words": 0,
+        "refutation_count": 0,
+        "replay": null,
+        "resumed_generation": 0,
+        "root_choice_log_volume_closed": 0.0,
+        "scope_mass_closed": 0.0,
+        "search_cpu_seconds": 55.928865,
+        "stage_scopes": [
+          {
+            "full": null,
+            "prefix": null,
+            "released": []
+          }
+        ],
+        "status": "CHECKPOINTED"
+      },
+      "timing": {
+        "awake_seconds": 72.28127599996515,
+        "cpu_seconds": 70.348052,
+        "footprint_confirmed": true,
+        "hard_cpu_watchdog_seconds": 110,
+        "killed_after_checkpoint": true,
+        "peak_rss_bytes": 3006234624,
+        "peak_sampled_footprint_bytes": 2429241840,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": -9
+      }
+    },
+    {
+      "result": {
+        "active_query": null,
+        "arena_bytes": 4737789328,
+        "before": {
+          "native_calls": 1,
+          "native_stats": {
+            "prefix": {
+              "conflicts": 0,
+              "decisions": 0,
+              "propagations": 28827,
+              "restarts": 0
+            }
+          },
+          "phase": "solve",
+          "search_cpu_seconds": 55.928865
+        },
+        "checkpoint": {
+          "allocated_disk_bytes": 2778804224,
+          "bytes": 4738488310,
+          "files": [
+            {
+              "bytes": 4737805712,
+              "path": "generated/statecont_1838/runs/repair/2.bin",
+              "sha256": "ae6f7c89fa948a58dbf84b31334430f6f1c38586b18967b4f79f8e5ea45a31a8"
+            },
+            {
+              "bytes": 682598,
+              "path": "generated/statecont_1838/runs/repair/2.pkl",
+              "sha256": "26646abf4558e8f9883bdf60d487a389e836e24eaeba458eeb7426445c4b1838"
+            }
+          ],
+          "generation": 2
+        },
+        "cpu_finish_projection": 610789.8213371794,
+        "cpu_finish_scope": null,
+        "native_calls": 14,
+        "native_stats": {
+          "prefix": {
+            "conflicts": 6245,
+            "decisions": 37114,
+            "propagations": 23439259,
+            "restarts": 266
+          }
+        },
+        "phase": "extend",
+        "proof": null,
+        "queries": [
+          {
+            "active": [
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              12,
+              13,
+              14,
+              17,
+              18,
+              19,
+              20,
+              22,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              51
+            ],
+            "core": null,
+            "cpu_seconds": 55.36740399999999,
+            "phase": "hitting-set",
+            "scope": "prefix",
+            "slices": 14,
+            "started": 40.243750000000006,
+            "stop": 95.24375,
+            "verdict": null
+          }
+        ],
+        "rebased_words": 1,
+        "refutation_count": 0,
+        "replay": null,
+        "resumed_generation": 1,
+        "root_choice_log_volume_closed": 0.0001675902158551068,
+        "scope_mass_closed": 0.0,
+        "search_cpu_seconds": 102.36239800000001,
+        "stage_scopes": [
+          {
+            "full": null,
+            "prefix": null,
+            "released": []
+          }
+        ],
+        "status": "CHECKPOINTED"
+      },
+      "timing": {
+        "awake_seconds": 73.05038408283144,
+        "cpu_seconds": 71.64067399999999,
+        "footprint_confirmed": true,
+        "hard_cpu_watchdog_seconds": 110,
+        "killed_after_checkpoint": true,
+        "peak_rss_bytes": 4706861056,
+        "peak_sampled_footprint_bytes": 3762999208,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": -9
+      }
+    },
+    {
+      "result": {
+        "active_query": {
+          "active": [],
+          "phase": "full",
+          "scope": "0/full",
+          "slices": 13,
+          "started": 95.611185,
+          "stop": 495.611185
+        },
+        "arena_bytes": 5418370912,
+        "before": {
+          "native_calls": 14,
+          "native_stats": {
+            "prefix": {
+              "conflicts": 6245,
+              "decisions": 37114,
+              "propagations": 23439259,
+              "restarts": 266
+            }
+          },
+          "phase": "extend",
+          "search_cpu_seconds": 102.36239800000001
+        },
+        "checkpoint": {
+          "allocated_disk_bytes": 3258736640,
+          "bytes": 5418672550,
+          "files": [
+            {
+              "bytes": 5418387296,
+              "path": "generated/statecont_1838/runs/repair/3.bin",
+              "sha256": "d74bbdf86cbfafccfe94e30d0ada83d6d765839676b565ae0d852f8589bc47fb"
+            },
+            {
+              "bytes": 285254,
+              "path": "generated/statecont_1838/runs/repair/3.pkl",
+              "sha256": "4c7d9f91f66d77c48967094d24bb24a3e3b383ce8821eb9a4a08cddbff933595"
+            }
+          ],
+          "generation": 3
+        },
+        "cpu_finish_projection": 434052.3667712632,
+        "cpu_finish_scope": null,
+        "native_calls": 27,
+        "native_stats": {
+          "0/full": {
+            "conflicts": 6460,
+            "decisions": 34981,
+            "propagations": 12734190,
+            "restarts": 533
+          },
+          "prefix": {
+            "conflicts": 6245,
+            "decisions": 37114,
+            "propagations": 23439259,
+            "restarts": 266
+          }
+        },
+        "phase": "solve",
+        "proof": null,
+        "queries": [
+          {
+            "active": [
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              12,
+              13,
+              14,
+              17,
+              18,
+              19,
+              20,
+              22,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              51
+            ],
+            "core": null,
+            "cpu_seconds": 55.36740399999999,
+            "phase": "hitting-set",
+            "scope": "prefix",
+            "slices": 14,
+            "started": 40.243750000000006,
+            "stop": 95.24375,
+            "verdict": null
+          }
+        ],
+        "rebased_words": 214656,
+        "refutation_count": 0,
+        "replay": null,
+        "resumed_generation": 2,
+        "root_choice_log_volume_closed": 0.0003410112219892625,
+        "scope_mass_closed": 0.0,
+        "search_cpu_seconds": 148.016728,
+        "stage_scopes": [
+          {
+            "full": null,
+            "prefix": null,
+            "released": []
+          }
+        ],
+        "status": "CHECKPOINTED"
+      },
+      "timing": {
+        "awake_seconds": 78.27841291693039,
+        "cpu_seconds": 76.820586,
+        "footprint_confirmed": true,
+        "hard_cpu_watchdog_seconds": 110,
+        "killed_after_checkpoint": true,
+        "peak_rss_bytes": 3955343360,
+        "peak_sampled_footprint_bytes": 2804371176,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": -9
+      }
+    },
+    {
+      "result": {
+        "active_query": null,
+        "arena_bytes": 5560670784,
+        "before": {
+          "native_calls": 27,
+          "native_stats": {
+            "0/full": {
+              "conflicts": 6460,
+              "decisions": 34981,
+              "propagations": 12734190,
+              "restarts": 533
+            },
+            "prefix": {
+              "conflicts": 6245,
+              "decisions": 37114,
+              "propagations": 23439259,
+              "restarts": 266
+            }
+          },
+          "phase": "solve",
+          "search_cpu_seconds": 148.016728
+        },
+        "cpu_finish_projection": 1292.2051004746943,
+        "cpu_finish_scope": null,
+        "native_calls": 69,
+        "native_stats": {
+          "0/full": {
+            "conflicts": 27720,
+            "decisions": 114936,
+            "propagations": 62081798,
+            "restarts": 2050
+          },
+          "prefix": {
+            "conflicts": 6245,
+            "decisions": 37114,
+            "propagations": 23439259,
+            "restarts": 266
+          }
+        },
+        "phase": "LEGAL_KEY",
+        "proof": null,
+        "queries": [
+          {
+            "active": [
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              12,
+              13,
+              14,
+              17,
+              18,
+              19,
+              20,
+              22,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              51
+            ],
+            "core": null,
+            "cpu_seconds": 55.36740399999999,
+            "phase": "hitting-set",
+            "scope": "prefix",
+            "slices": 14,
+            "started": 40.243750000000006,
+            "stop": 95.24375,
+            "verdict": null
+          },
+          {
+            "active": [],
+            "core": null,
+            "cpu_seconds": 86.20671100000001,
+            "phase": "full",
+            "scope": "0/full",
+            "slices": 55,
+            "started": 95.611185,
+            "stop": 495.611185,
+            "verdict": true
+          }
+        ],
+        "rebased_words": 411987,
+        "refutation_count": 0,
+        "replay": {
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "resumed_generation": 3,
+        "root_choice_log_volume_closed": 0.14080512678146884,
+        "scope_mass_closed": 0.0,
+        "search_cpu_seconds": 181.949103,
+        "stage_scopes": [
+          {
+            "full": null,
+            "prefix": null,
+            "released": []
+          }
+        ],
+        "status": "LEGAL_KEY"
+      },
+      "timing": {
+        "awake_seconds": 55.03149916604161,
+        "cpu_seconds": 54.112261,
+        "footprint_confirmed": true,
+        "hard_cpu_watchdog_seconds": 110,
+        "killed_after_checkpoint": false,
+        "peak_rss_bytes": 3882598400,
+        "peak_sampled_footprint_bytes": 2933362576,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0
+      }
+    }
+  ],
+  "free_disk_bytes": 121241600000,
+  "key_component_differences_between_repair_arms": {
+    "T": 4,
+    "plaintext": 0,
+    "q": 0,
+    "sites": 0
+  },
+  "measure": "cpu_finish_projection",
+  "projected_finish_cpu_seconds": [
+    null,
+    610789.8213371794
+  ],
+  "quarter_cpu_seconds": 45,
+  "read_witness": {
+    "bytes": 42570,
+    "path": "generated/statecont_1838/runs/repair-chunk-4.json",
+    "sha256": "42e170812b28d1e5e1ea3e9b26e94579d93dd5cbadca6ebd508e0bf5e5006661"
+  },
+  "same_exact_key": false,
+  "same_stock_key": {
+    "chunked": false,
+    "continuous": false
+  },
+  "shuffle": {
+    "active_query": null,
+    "arena_bytes": 16,
+    "before": {
+      "native_calls": 0,
+      "native_stats": {},
+      "phase": "prepare",
+      "search_cpu_seconds": 0.0
+    },
+    "cpu_finish_projection": null,
+    "cpu_finish_scope": 0.0002980000000007976,
+    "native_calls": 0,
+    "native_stats": {},
+    "phase": "PROVED_KEYLESS",
+    "proof": {
+      "positions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "rule": "same glyph, different readers",
+      "shared_clocks": 1
+    },
+    "queries": [],
+    "rebased_words": 0,
+    "refutation_count": 0,
+    "replay": null,
+    "resumed_generation": 0,
+    "root_choice_log_volume_closed": 0.0,
+    "scope_mass_closed": 1.0,
+    "search_cpu_seconds": 0.0002980000000007976,
+    "stage_scopes": [],
+    "status": "PROVED_KEYLESS"
+  },
+  "shuffle_timing": {
+    "awake_seconds": 9.188541082898155,
+    "cpu_seconds": 8.85922,
+    "footprint_confirmed": true,
+    "hard_cpu_watchdog_seconds": 110,
+    "killed_after_checkpoint": false,
+    "peak_rss_bytes": 156352512,
+    "peak_sampled_footprint_bytes": 115458672,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0
+  },
+  "status": "FAIL",
+  "stock_cpu_seconds": 153.562575,
+  "uninterrupted": {
+    "active_query": null,
+    "arena_bytes": 5932784192,
+    "before": {
+      "native_calls": 0,
+      "native_stats": {},
+      "phase": "prepare",
+      "search_cpu_seconds": 0.0
+    },
+    "cpu_finish_projection": 1249.4372421663566,
+    "cpu_finish_scope": null,
+    "native_calls": 64,
+    "native_stats": {
+      "0/full": {
+        "conflicts": 25537,
+        "decisions": 105520,
+        "propagations": 60481647,
+        "restarts": 2142
+      },
+      "prefix": {
+        "conflicts": 5739,
+        "decisions": 35367,
+        "propagations": 20190770,
+        "restarts": 224
+      }
+    },
+    "phase": "LEGAL_KEY",
+    "proof": null,
+    "queries": [
+      {
+        "active": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          12,
+          13,
+          14,
+          17,
+          18,
+          19,
+          20,
+          22,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          51
+        ],
+        "core": null,
+        "cpu_seconds": 57.483746999999994,
+        "phase": "hitting-set",
+        "scope": "prefix",
+        "slices": 14,
+        "started": 38.749689000000004,
+        "stop": 93.749689,
+        "verdict": null
+      },
+      {
+        "active": [],
+        "core": null,
+        "cpu_seconds": 79.64903500000001,
+        "phase": "full",
+        "scope": "0/full",
+        "slices": 50,
+        "started": 96.233469,
+        "stop": 496.233469,
+        "verdict": true
+      }
+    ],
+    "rebased_words": 0,
+    "refutation_count": 0,
+    "replay": {
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "resumed_generation": 0,
+    "root_choice_log_volume_closed": 0.14087434971508928,
+    "scope_mass_closed": 0.0,
+    "search_cpu_seconds": 176.013659,
+    "stage_scopes": [
+      {
+        "full": null,
+        "prefix": null,
+        "released": []
+      }
+    ],
+    "status": "LEGAL_KEY"
+  },
+  "uninterrupted_timing": {
+    "awake_seconds": 189.73689954192378,
+    "cpu_seconds": 185.376228,
+    "footprint_confirmed": true,
+    "hard_cpu_watchdog_seconds": 515,
+    "killed_after_checkpoint": false,
+    "peak_rss_bytes": 5911134208,
+    "peak_sampled_footprint_bytes": 3358429672,
+    "peak_sampled_threads": 1,
+    "reaped": true,
+    "returncode": 0
+  },
+  "utc": "2026-11-26T12:51:56.867+00:00"
+}
