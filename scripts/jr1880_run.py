@@ -243,8 +243,8 @@ def stage1():
 
 
 if __name__ == '__main__':
-    if sys.argv[1].isdigit():
-        worker(*sys.argv[1:])
+    if sys.argv[1] == 'worker':
+        worker(*sys.argv[2:])
     else:
         setup()
         {'stage0': stage0, 'freeze1': freeze1, 'stage1': stage1}[sys.argv[1]]()
