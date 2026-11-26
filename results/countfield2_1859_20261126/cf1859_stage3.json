@@ -1,0 +1,207 @@
+{
+  "eye_evaluations": 1,
+  "eye_scores": 2,
+  "flags": {},
+  "pilot": {
+    "bytes": 230927,
+    "path": "results/countfield2_1859_20261126/cf1859_pilot.json",
+    "sha256": "d073dae03f2ef67a4e6220707f06e459f01f6b39b51c042cbc8e11bfa659ce8c"
+  },
+  "readable_eye_text": false,
+  "rows": {
+    "A": {
+      "best": {
+        "aliases": [],
+        "id": "A/interleaved",
+        "score": 2,
+        "witness": {
+          "fits": [
+            {
+              "group": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "intercept": 111,
+              "residual": 17,
+              "step": 2
+            }
+          ],
+          "residual": 17
+        }
+      },
+      "flag": false,
+      "label": "Eye",
+      "language": null,
+      "raw_score": 2,
+      "tails": {
+        "book": {
+          "at_least": 87,
+          "draws": 240,
+          "flag": false,
+          "p": 0.3651452282157676
+        },
+        "permutation": {
+          "at_least": 94819,
+          "draws": 99999,
+          "flag": false,
+          "p": 0.9482
+        }
+      },
+      "tied_rules": [
+        {
+          "aliases": [],
+          "id": "A/interleaved",
+          "score": 2,
+          "witness": {
+            "fits": [
+              {
+                "group": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ],
+                "intercept": 111,
+                "residual": 17,
+                "step": 2
+              }
+            ],
+            "residual": 17
+          }
+        },
+        {
+          "aliases": [],
+          "id": "A/separate",
+          "score": 2,
+          "witness": {
+            "fits": [
+              {
+                "group": [
+                  0,
+                  2,
+                  4,
+                  6,
+                  8
+                ],
+                "intercept": 112,
+                "residual": 16,
+                "step": 4
+              },
+              {
+                "group": [
+                  1,
+                  3,
+                  5,
+                  7
+                ],
+                "intercept": 98,
+                "residual": 7,
+                "step": 9
+              }
+            ],
+            "residual": 16
+          }
+        }
+      ]
+    },
+    "B": {
+      "best": {
+        "aliases": [],
+        "id": "B/fork",
+        "score": 1,
+        "witness": {
+          "counts": [
+            24,
+            24,
+            24,
+            5,
+            9,
+            5,
+            20,
+            20,
+            20
+          ],
+          "intercept": 100,
+          "residual": 27
+        }
+      },
+      "flag": false,
+      "label": "Eye",
+      "language": null,
+      "raw_score": 1,
+      "tails": {
+        "book": {
+          "at_least": 209,
+          "draws": 240,
+          "flag": false,
+          "p": 0.8713692946058091
+        },
+        "permutation": {
+          "at_least": 99999,
+          "draws": 99999,
+          "flag": false,
+          "p": 1.0
+        }
+      },
+      "tied_rules": [
+        {
+          "aliases": [],
+          "id": "B/fork",
+          "score": 1,
+          "witness": {
+            "counts": [
+              24,
+              24,
+              24,
+              5,
+              9,
+              5,
+              20,
+              20,
+              20
+            ],
+            "intercept": 100,
+            "residual": 27
+          }
+        },
+        {
+          "aliases": [],
+          "id": "B/frame",
+          "score": 1,
+          "witness": {
+            "counts": [
+              50,
+              80,
+              36,
+              76,
+              63,
+              34,
+              27,
+              77,
+              33
+            ],
+            "intercept": 56,
+            "residual": 35
+          }
+        }
+      ]
+    }
+  },
+  "status": "SCORED_ONCE",
+  "unpowered": [
+    "C",
+    "D"
+  ]
+}
