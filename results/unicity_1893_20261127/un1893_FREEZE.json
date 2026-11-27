@@ -1,0 +1,400 @@
+{
+  "alphabets": [
+    4,
+    5,
+    6
+  ],
+  "awake_limit_stage": 4500,
+  "awake_seconds": 549.484,
+  "code": [
+    {
+      "bytes": 11835,
+      "path": "scripts/un1893_core.py",
+      "sha256": "bc6964c07633b6301df40cd3630e573eae90566f252ba18cdb8a8075cef56b2f"
+    },
+    {
+      "bytes": 12941,
+      "path": "scripts/un1893_count.py",
+      "sha256": "a7efaf34417f81923d2809ac32179fa97166f3c45b3a2c41b5bc5458ab3b9ed7"
+    },
+    {
+      "bytes": 8460,
+      "path": "scripts/un1893_source.py",
+      "sha256": "f6dbae57c03aa5cf3896d77206241cc87682bd3858e6362f841bde7f50f0b5f1"
+    },
+    {
+      "bytes": 15649,
+      "path": "scripts/un1893_toy.py",
+      "sha256": "6e1091801d57664b52ea0cf3fd92e7886a20efa7d0c7c8b86268875acffceb1d"
+    }
+  ],
+  "cpu_limit_total": 2500,
+  "cpu_seconds_per_dose": {
+    "free": [
+      0.12,
+      0.14,
+      0.18,
+      0.18,
+      0.26,
+      0.26,
+      0.32,
+      0.32,
+      0.42,
+      0.6
+    ],
+    "natural": [
+      0.3,
+      0.45,
+      0.7,
+      0.7,
+      1.3,
+      1.4,
+      2.1,
+      2.1,
+      2.8,
+      3.4
+    ],
+    "shuffle": [
+      0.22,
+      0.3,
+      0.45,
+      0.45,
+      0.6,
+      0.6,
+      0.95,
+      0.95,
+      1.5,
+      2.0
+    ]
+  },
+  "deck_sizes": [
+    6,
+    7,
+    8
+  ],
+  "dependency": {
+    "bytes": 5403,
+    "path": "scripts/fm1577_common.py",
+    "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+  },
+  "doses": [
+    4,
+    8,
+    16,
+    24,
+    36,
+    52,
+    75,
+    105,
+    145,
+    203
+  ],
+  "families": [
+    "L1249",
+    "W4",
+    "free"
+  ],
+  "formulas": "The object counted on each observed prefix is the number of distinct named\nplaintexts with at least one legal physical realizing key. For that ciphertext,\nall keys yielding the same named plaintext are precisely one replay-equivalence\nclass, following Step 1878. Count named pairs once. Name permutations are\nexhausted and their conditional probability scored without using class sizes\nas prior weights. This is equal weight per realizing replay class, not equal\nweight per tuple. Successful projected blocks all have an independent physical\nwitness. Exhaustion is required for an exact count or certified strict mode.\nA stronger candidate can certify loss even before exhaustion.\n\nThis is the full 3x3 card/alphabet grid with three seeds per language and law.\nThe original identity move for letter 0 is retained for both small families.\nW4 permits any support up to four on the other rows, including the identity.\nAll readers are distinct and unknown, as are the reset glyph labels. Universal\nno-double and spaced-bank priors are relaxed so that the whole grid is viable,\nincluding N=A=6 where a universal no-double bank does not exist. Free uses\narbitrary moves at every letter. It has a full coordinate renaming gauge.\n\nThe prediction is L_pred=log2(K_coord)/D with D=log2(A)-H. Both small families\nhave exactly (N! * (N)_A * M^(A-1))/N distinct all-input encoder behaviors.\nAny relabeling of coordinates preserving a complete named-input output law must\ncommute with the identity-letter's bare N-cycle: its single-letter runs from all\nreaders identify every slot and each other action can then be queried before\nsuch a run. Only rotations remain, so this quotient is exact over all inputs.\nFree quotient is (N)_A * (N!)^A, a coordinate-key ceiling; if a slot is never\nreachable from any reader under the legal full actions, extra equivalences\nare possible. Finite observation equivalence is removed by projecting SAT\nrather than using the generating class size to retune L_pred. The N-alphabet\nrandom-output version is an explicit sensitivity, since log2(A) conditions on\nreader compatibility while the coordinate key count includes those readers.\n\nToy entropy is the expected conditional source codelength per first-use class,\nfrom 96 fixed source-only seeds. Fork siblings are distinct and normalized\nsequentially, and copied classes cost zero. Main source order is two previous\nletters. Shuffle permutes the same independent class letters, subject only to\nfork inequalities, and uses the unigram model. Its prediction uses the same\nsource-only calculation with that unigram model. Source probabilities use\nsuffix interpolation on the pinned whole practice books.\n\nA dose is exactly the lexicographic topological order (clock, message) over\nthe independent classes. At a dose the solver observes all tree nodes before\nthe next new class. Equal prefixes share states and copy edges share letters.\nL_true is bracketed by the latest proved loss/non-strict result and the first\nsustained strict mode on the sampled grid, requiring all larger doses to be\ncertified strict. A missing interior result does not manufacture a crossing.\nFor a cell to pass, at least 14 of its 27 plant intervals must lie within a\nfactor 1.5 of their own predicted crossings. There are four finite-threshold\ncells (L1249/W4 x EN/FI) and two right-censored free controls, for six total.\nA free dataset qualifies for the censored control when the prediction exceeds\n203 and a different text beats or ties the true text at 203; a free cell needs\nat least 14 qualifying seeds. The 5/6 gate also requires both free cells.\nFor the shuffle control compare predicted shift versus natural in each\nsmall-family cell: all four must increase on the median prediction, and each\nmust have at least five adjudicable same-grid paired crossing intervals,\nof which a majority have a strictly later shuffle crossing. A longer exact\nlower bound can adjudicate a right-censored shuffle relative to a resolved\nnatural crossing. Unknown counts are retained as lower bounds without credit.\n\nThe per-dose CPU vectors apply to construction, enumeration and scoring.\nA fixed-order round robin over each N,A,language,seed,family keeps partially\ncompleted work replayable. The solver has a cap per call, per dose, and per\nstage. One serial worker and no production reader. There is no Eye key fit,\nplaintext scoring on Eye glyphs, puzzle-recovery gate credit, or authorization\nto decode the Eye text from this information-budget result.",
+  "framing": {
+    "classes": 203,
+    "forks": [
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        0,
+        5,
+        1
+      ],
+      [
+        0,
+        6,
+        1
+      ],
+      [
+        0,
+        7,
+        1
+      ],
+      [
+        0,
+        8,
+        1
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        5,
+        1
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        1,
+        7,
+        1
+      ],
+      [
+        1,
+        8,
+        1
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        4,
+        1
+      ],
+      [
+        2,
+        5,
+        1
+      ],
+      [
+        2,
+        6,
+        1
+      ],
+      [
+        2,
+        7,
+        1
+      ],
+      [
+        2,
+        8,
+        1
+      ],
+      [
+        3,
+        4,
+        2
+      ],
+      [
+        3,
+        5,
+        2
+      ],
+      [
+        3,
+        6,
+        2
+      ],
+      [
+        3,
+        7,
+        2
+      ],
+      [
+        3,
+        8,
+        2
+      ],
+      [
+        4,
+        5,
+        2
+      ],
+      [
+        4,
+        6,
+        3
+      ],
+      [
+        4,
+        7,
+        3
+      ],
+      [
+        4,
+        8,
+        3
+      ],
+      [
+        5,
+        6,
+        2
+      ],
+      [
+        5,
+        7,
+        2
+      ],
+      [
+        5,
+        8,
+        2
+      ],
+      [
+        6,
+        7,
+        5
+      ],
+      [
+        6,
+        8,
+        5
+      ],
+      [
+        7,
+        8,
+        5
+      ]
+    ],
+    "lengths": [
+      25,
+      26,
+      30,
+      26,
+      34,
+      31,
+      30,
+      30,
+      29
+    ],
+    "trie_nodes": 231,
+    "windows": [
+      [
+        0,
+        9,
+        1,
+        9,
+        5
+      ],
+      [
+        1,
+        17,
+        2,
+        19,
+        5
+      ],
+      [
+        3,
+        10,
+        4,
+        11,
+        4
+      ],
+      [
+        4,
+        20,
+        5,
+        17,
+        5
+      ],
+      [
+        6,
+        10,
+        7,
+        13,
+        4
+      ],
+      [
+        7,
+        21,
+        8,
+        20,
+        5
+      ]
+    ]
+  },
+  "git_base": "42ede6c367b0645acf51cad657ba638eb47fff60",
+  "precheck": {
+    "bytes": 3136,
+    "path": "results/unicity_1893_20261127/un1893_STAGE0.json",
+    "sha256": "d0f5e1c3dec88317102fe9d6311cdc3143a1311e1e6262afb4ae2eedde45d528"
+  },
+  "projection_limits": {
+    "free": 300,
+    "natural": 800,
+    "shuffle": 650
+  },
+  "prototype_oracle": {
+    "L1249": 3,
+    "W4": 3,
+    "free": 4
+  },
+  "remaining_awake_seconds": 10250.516,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "shuffles": "seed 0 for each small family, language and N,A",
+  "source_files": [
+    {
+      "bytes": 1058204,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "bytes": 772386,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "bytes": 870311,
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "bytes": 691477,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "bytes": 878149,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "bytes": 937043,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "bytes": 658382,
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  ],
+  "utc": "2026-11-27T03:44:07.485+00:00"
+}
