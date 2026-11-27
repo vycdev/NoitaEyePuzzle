@@ -1,0 +1,256 @@
+{
+  "awake_remaining_s": 12106.656,
+  "awake_s": 493.344,
+  "backend": {
+    "bytes": 5172976,
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+    "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+  },
+  "build_command": "clang++ -std=c++17 -O2 -dynamiclib scripts/cg1914_deadline.cpp -o generated/coreguide_1914/cg1914_deadline.dylib",
+  "caps": {
+    "deck_cpu_s": 2000,
+    "exhaustion": "Each admitted deck has a nominal 2,000-second cap; the aggregate step ceiling takes priority. Decks are executed serially in declared order.",
+    "max_release_per_round": 4,
+    "max_rounds": 28,
+    "pilot_cpu_s": 120,
+    "shrink_cpu_s": 60,
+    "step_cpu_s": 7000,
+    "workers": 2
+  },
+  "code": [
+    {
+      "bytes": 19048,
+      "path": "scripts/cg1914_solver.py",
+      "sha256": "4007eb65b191e645d3a9e301e893d992dc5c46320ae10d2d8bfebd7a4930836e"
+    },
+    {
+      "bytes": 769,
+      "path": "scripts/cg1914_deadline.cpp",
+      "sha256": "e55218c35dd8b27f254025bcf5b2c57334514d63e56ff476b2c74846a9d7a5ae"
+    },
+    {
+      "bytes": 8954,
+      "path": "scripts/cg1914_intake.py",
+      "sha256": "8f2cec01624f19f92d033a818a9c342ea3f37d65308333565052c561ac5020a0"
+    },
+    {
+      "bytes": 7478,
+      "path": "scripts/cg1914_toys.py",
+      "sha256": "75d640a196eafc7e911498534340a186c735330afcc3340db41a64bc773951c1"
+    },
+    {
+      "bytes": 8580,
+      "path": "scripts/cg1914_run.py",
+      "sha256": "214ef9c704f0b4797b1662cf76a7fd1ccdf78cdfa0c35cc349e97790f09f3591"
+    },
+    {
+      "bytes": 17888,
+      "path": "scripts/wr1910_solver.py",
+      "sha256": "8932cfdb97282cd5efed7cbd9a23b0e5e5a1c468ad3aabde5a641c00ae27fdf1"
+    },
+    {
+      "bytes": 10480,
+      "path": "scripts/wr1784_rule.py",
+      "sha256": "517a9d890b7af867667faf121d7e413cff448ca3630c3bdffcb473fe64aeac3a"
+    },
+    {
+      "bytes": 16653,
+      "path": "scripts/jm1896_solver.py",
+      "sha256": "0903811221ec0fae2533494acaaa5c295d4ef1b173969af3e943852b837d65c5"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 20648,
+      "path": "scripts/fl1887_intake.py",
+      "sha256": "50d142fd37213ea32e0dd320d881e384d135297c30a4ced8efc71c63af535878"
+    },
+    {
+      "bytes": 4306,
+      "path": "scripts/lw1780_layout.py",
+      "sha256": "0489e9774d12e3201db49580e0892a73dc72a3d07aba3d9bfc945ce1ef612d16"
+    }
+  ],
+  "deadline_bridge": {
+    "bytes": 34120,
+    "path": "generated/coreguide_1914/cg1914_deadline.dylib",
+    "sha256": "fa1a9800c76b75015d87164f1e5e3483ab8137b1a988437812b21199aa3f032f"
+  },
+  "decks": {
+    "EN1-600": {
+      "effective": 668,
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/coreguide_1914/inputs/cg1914_EN1-600.mask.json",
+        "sha256": "763256d6b8b46cf350aa7b7678007d21065678f6cf682b6cfc139aed8aaf4f3a",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle/generated/widenrow_1910/inputs/wr1910_EN1-600.mask.json"
+      },
+      "menu": {
+        "bytes": 4171867,
+        "path": "generated/coreguide_1914/inputs/cg1914_EN1-600.menu.json",
+        "sha256": "3bd47eb9b73fd4b707c7789fd649045398512729258eb9bb464ad3f70cc7834b",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle/generated/widenrow_1910/inputs/wr1910_EN1-600.A.json"
+      },
+      "packet": {
+        "bytes": 22489,
+        "path": "generated/coreguide_1914/inputs/cg1914_EN1-600.packet.json",
+        "sha256": "9fc01d4b0adee8a006d291b327e671cd3d7fb41e0fe7da2fe72a96b06371cb41",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle/generated/widenrow_1910/inputs/wr1910_EN1-600.packet.json"
+      },
+      "supplied": 600
+    },
+    "FA-360": {
+      "effective": 457,
+      "mask": {
+        "bytes": 9456,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-360.mask.json",
+        "sha256": "66015328dc6998a6fcd44f7212b362f492305dc7e715d40017d4c01f3edc15c4",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FA-360-frozen.mask.json"
+      },
+      "menu": {
+        "bytes": 5533019,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-360.menu.json",
+        "sha256": "71618ad4a0bdb0f9adf222313434a3185c0bec8268d28c256d131546354e498d",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FA-360.menu-A.json"
+      },
+      "packet": {
+        "bytes": 22995,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-360.packet.json",
+        "sha256": "9600d5456ce26f4caf9c3e22de0ab1cc7a428635f8dcf42a9f7b446fc109ba9c",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FA-360-frozen.packet.json"
+      },
+      "supplied": 360
+    },
+    "FA-480": {
+      "effective": 577,
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-480.mask.json",
+        "sha256": "ba4e2ecd936dd391f0c65dbeafbebed39e22df690cdfd3c5531a370e13c669ab",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle/generated/widenrow_1910/inputs/wr1910_FA-480.mask.json"
+      },
+      "menu": {
+        "bytes": 5580443,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-480.menu.json",
+        "sha256": "8ecd0ba4524daf0ad72a593428ff97e02130107097fa384f17d8cdac45f1be35",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle/generated/widenrow_1910/inputs/wr1910_FA-480.A.json"
+      },
+      "packet": {
+        "bytes": 22700,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-480.packet.json",
+        "sha256": "86daf07c26f885ee15f79e702c9889d0d941308e00fe2b16d56080875312163b",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle/generated/widenrow_1910/inputs/wr1910_FA-480.packet.json"
+      },
+      "supplied": 480
+    },
+    "FB-360": {
+      "effective": 485,
+      "mask": {
+        "bytes": 9456,
+        "path": "generated/coreguide_1914/inputs/cg1914_FB-360.mask.json",
+        "sha256": "4a853e514dd3519d2191664e08338882f93f1a43a0da6bc2b2e935fc71607597",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FB-360-frozen.mask.json"
+      },
+      "menu": {
+        "bytes": 3774171,
+        "path": "generated/coreguide_1914/inputs/cg1914_FB-360.menu.json",
+        "sha256": "616484d0fad9a041bb8abd73aa13c2d9acb54a59a195c3a209d2d7813b722041",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FB-360.menu-A.json"
+      },
+      "packet": {
+        "bytes": 22940,
+        "path": "generated/coreguide_1914/inputs/cg1914_FB-360.packet.json",
+        "sha256": "c159a2d85612684e1ef0c1a6705573f7c138cb760869e41ec9f527e46ca0eb62",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FB-360-frozen.packet.json"
+      },
+      "supplied": 360
+    },
+    "shuffle-360": {
+      "effective": 457,
+      "mask": {
+        "bytes": 9456,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-360.mask.json",
+        "sha256": "66015328dc6998a6fcd44f7212b362f492305dc7e715d40017d4c01f3edc15c4",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FA-360-frozen.mask.json"
+      },
+      "menu": {
+        "bytes": 5533019,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-360.menu.json",
+        "sha256": "71618ad4a0bdb0f9adf222313434a3185c0bec8268d28c256d131546354e498d",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FA-360.menu-A.json"
+      },
+      "packet": {
+        "bytes": 22995,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-360.packet.json",
+        "sha256": "da725891e7b123ca5db08dd7e5c05fc128e9f963e535f55f9103e3dfc1a3a8cb",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_shuffle-360.packet.json"
+      },
+      "supplied": 360
+    },
+    "shuffle-600": {
+      "effective": 668,
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-600.mask.json",
+        "sha256": "763256d6b8b46cf350aa7b7678007d21065678f6cf682b6cfc139aed8aaf4f3a",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle/generated/widenrow_1910/inputs/wr1910_EN1-600.mask.json"
+      },
+      "menu": {
+        "bytes": 4171867,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-600.menu.json",
+        "sha256": "3bd47eb9b73fd4b707c7789fd649045398512729258eb9bb464ad3f70cc7834b",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle/generated/widenrow_1910/inputs/jm1896_wr1910_shuffle-600.menu-A.json"
+      },
+      "packet": {
+        "bytes": 22489,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-600.packet.json",
+        "sha256": "ffe081d6d57ca50158c5910d8aa4cac6529f792446eae7fa0b19d0b0208a0814",
+        "source": "/Users/vycdev/code/NoitaEyePuzzle/generated/widenrow_1910/inputs/wr1910_shuffle-600.packet.json"
+      },
+      "supplied": 600
+    }
+  },
+  "grading": "Independent nine-message forward/reverse replay and >=98% planted letters with every difference certified by the recovered legal key. Any replaying shuffle key is a false read.",
+  "initial_state": "All arm A menus assumed. All rows encode every legal W4 move subject to immutable pins, adjacent supplied glyph bans and unguarded all-native prefix propagation.",
+  "intake": {
+    "bytes": 8677,
+    "path": "results/coreguide_1914_20261127/cg1914_INPUTS.json",
+    "sha256": "cd8c46a3e1b7a2996b7f799e22e640cbf0dab7949e8a2784a9b23d1d4dd2acd8"
+  },
+  "invocation_cpu_s": 0.108975,
+  "main": "Keep one incremental CaDiCaL 1.9.5 circuit per deck. Add exact lazy read constraints on replay failure and guarded wr1910-v1 prefix implications for each assumption set tested.",
+  "pilot": "Log EN1 round 1 through its decision or the first 120 solver CPU seconds, whichever comes first. Continue the same incremental state and include the pilot in the deck limit.",
+  "policy": "Opened synthetic tests, no Eye fit and zero owner-gate credit.",
+  "prior_replay": {
+    "bytes": 19502,
+    "path": "results/coreguide_1914_20261127/cg1914_STAGE0.json",
+    "sha256": "f304f5ad40bbac46a09481dcf1e19a12a5224916d1253e71266a7e24c9983005"
+  },
+  "python_sat": "1.9.dev17",
+  "release": "At most four remaining core rows per round by originally supplied distinct unequal glyph pairs (fewer first), then numeric row index. Release is permanent.",
+  "reset": "wr1910-v1 shared unknown glyph permutation, constrained by the original reset pins only.",
+  "shrink": "Take CaDiCaL failed positive row assumptions. Visit them once in row order, splitting remaining shrink CPU evenly among remaining checks. Drop a row only on confirmed UNSAT.",
+  "stage2": [
+    "EN1-600",
+    "shuffle-600"
+  ],
+  "stage3": [
+    "FA-360",
+    "FB-360",
+    "shuffle-360",
+    "FA-480"
+  ],
+  "stage3_gate": "EN1 is READ and its matched shuffle returns no legal key. A capped shuffle opens the transfer stage but does not count as proved keyless.",
+  "status": "FROZEN",
+  "stopping": "Stop at full legal replay, empty core, round limit, or CPU/awake cap. Only an empty core certifies full-family keylessness.",
+  "toys": {
+    "bytes": 942,
+    "path": "results/coreguide_1914_20261127/cg1914_TOYS.json",
+    "sha256": "c48d5356d7862a446f4397c5d780e634c63b0dda54bb8f472e52ac47d257482b"
+  },
+  "utc": "2026-11-27T09:42:06.345+00:00",
+  "version": "cg1914-v1"
+}
