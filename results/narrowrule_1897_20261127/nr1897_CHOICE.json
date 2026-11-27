@@ -1,0 +1,131 @@
+{
+  "choice": "Candidate (i): exactly four distinct globally shared W4 rows; hidden onto assignment from letters to rows.",
+  "law": "Emit from an injective non-adjacent reader bank, advance +1, then apply the selected width-at-most-four pull row. Impose the all-letter-pair no-double guard.",
+  "practice_key_prior": "One identity row (1884 space convention) and three distinct width-exactly-four rows drawn by the 1884 proposal. Uniform onto assignment of the other letters, reject keys that fail the all-letter-pair guard. Comparators use the unmodified 1884 L1249/W4/free priors conditional on distinct rows.",
+  "bit_count": "Upper bound counts unordered row palettes, onto assignments, full reset naming, and when withheld all labelled non-adjacent reader banks modulo one common cyclic rotation. Guard and the identity requirement can only reduce the bound. Baselines are the rounded effective estimates from 1893/1895, so differences are against those estimates.",
+  "bit_budgets": [
+    {
+      "alphabet": 27,
+      "rows": 4,
+      "unguarded_width_at_most_four_choices": 16725746,
+      "onto_assignments": 17983896924848400,
+      "move_bits": 145.39486106558925,
+      "supplied_upper_bits": 559.2941617359982,
+      "withheld_upper_bits": 699.3371557835874
+    },
+    {
+      "alphabet": 30,
+      "rows": 4,
+      "unguarded_width_at_most_four_choices": 16725746,
+      "onto_assignments": 1152097946520919320,
+      "move_bits": 151.3962749573689,
+      "supplied_upper_bits": 565.2955756277778,
+      "withheld_upper_bits": 716.4238838331013
+    }
+  ],
+  "target_bits": 767,
+  "slack_against_target": {
+    "supplied": 207.70583826400184,
+    "withheld": 67.66284421641262
+  },
+  "savings_vs_step1893": {
+    "L1249": {
+      "supplied": 437.70583826400184,
+      "withheld": 438.6628442164126
+    },
+    "W4": {
+      "supplied": 502.70583826400184,
+      "withheld": 521.6628442164126
+    }
+  },
+  "ledger": {
+    "consulted": [
+      {
+        "path": "notes/IDEAS.md",
+        "bytes": 4971229,
+        "sha256": "c1c05c66c5018d844a7dbcfcf50701a0cd2e012b993a91a8edd35ea43e097d27"
+      },
+      {
+        "path": "notes/EYE_FACTS.md",
+        "bytes": 179189,
+        "sha256": "958fbae492a8412d4a67940bcc6f5d09675a3f5d704b55382a3136b84d16b20c"
+      },
+      {
+        "path": "data/research-map.json",
+        "bytes": 1189814,
+        "sha256": "3f2b9119bcfe0b500b931d37f823723c4c7c6b0401957258cb142e8993f00db5"
+      }
+    ],
+    "i": "Steps 109/113, 198/817 and 1106 tested other class laws, studied literal synchronization with supplied source/class relations, or searched for hidden maps. Steps 1272, 1847\u20131850 and 1872\u20131874 counted scattered agreements for move width. Step 1888 tested nonidentity chart flanks. No matching pilot of the four-row W4 law with the exact fork-run score and revised 18-window geometry was found.",
+    "ii": "Fixed reader-relative menus and fixed shapes are covered by 1804 and 1863\u20131867. Inferring an absolute palette from the revised charts would be a new inference step, but overlaps row sharing and is more expensive. An analogous 16-row nominal upper bound is above target even with sites supplied; the ledger does not establish a data-driven discount.",
+    "iii": "The fixed reader-relative census covers nearby forms. With four eligible moved sites per row, the 27-letter reader upper-count reduction is about 93 bits before charging any unknown shared offset. An independently specified unique anchor could save at most about 140 under the non-adjacent baseline with its rotation convention. Neither closes the gap.",
+    "closed_neighbours": [
+      1802,
+      1770,
+      1769,
+      1854,
+      1804,
+      1863,
+      1864,
+      1865,
+      1866,
+      1867,
+      1740,
+      1741,
+      1742,
+      1743,
+      1744,
+      1745,
+      1272,
+      1274,
+      1847,
+      1848,
+      1849,
+      1850,
+      1872,
+      1873,
+      1874,
+      1269,
+      1271,
+      1764,
+      1765,
+      1766,
+      1807,
+      1810,
+      1888
+    ]
+  },
+  "sixteen_row_comparison": {
+    "alphabet": 27,
+    "rows": 16,
+    "unguarded_width_at_most_four_choices": 16725746,
+    "onto_assignments": 6152619745220932364906004480000,
+    "move_bits": 441.95796843257983,
+    "supplied_upper_bits": 855.8572691029887,
+    "withheld_upper_bits": 995.9002631505779
+  },
+  "statistic": {
+    "unit": "Width in distinct glyph labels of the largest contiguous same-clock identity run over the 36 opening fork pairs.",
+    "band": "The first 24 positions strictly after each fork, clipped to both bodies. Opening glyphs and the fork cell are excluded.",
+    "chart_mask": "Remove released endpoints and all cells in a shifted trimmed chart, or in a zero-offset trimmed chart that contains any nonidentity arrow. Only contiguous unmasked positions with identical glyphs extend a run.",
+    "flag": "Width at least 4, fixed before any practice scoring. Report the same score's one-sided add-one matched-control p-value separately so the flag event matches the pilot.",
+    "null": "One independent uniform glyph permutation per row, fixing every label through that row's final opening fork inclusive. This preserves the complete opening tree, within-row equality, no-doubles and the 18 supplied trimmed maps up to independent endpoint renaming.",
+    "power": "Ten matched source decks per language, four physical arms and one matched relabelled arm. At least 8/10 physical narrowed flags in each language and <=1/10 in each other cell.",
+    "eye_draws": 1999
+  },
+  "provenance": {
+    "bundle": {
+      "path": "results/chartcheck_1886_20261127/EYE_SUPPLY_R.json",
+      "bytes": 232639,
+      "sha256": "284595c9343093f87352f17fb473e9c306bb70d53ccdf227b411c9fa38497d91"
+    },
+    "recipe": {
+      "path": "results/chartcheck_1886_20261127/RECIPE_R.json",
+      "bytes": 1052,
+      "sha256": "1d9e3578473c907121efa24fbebf625e8c5bc27b8f98079c1c5949b939207584"
+    },
+    "raw_glyph_path": "data/derived/trigrams.csv",
+    "raw_glyph_access": false,
+    "practice_adapter": "scripts/ce1888_practice.py:project (1886 edited passage plus exactly 18 coordinate windows); scripts/es1884_practice.py:source_books and scripts/fs1883_sources.py:make_pair"
+  }
+}
