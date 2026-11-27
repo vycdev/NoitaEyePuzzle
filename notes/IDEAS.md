@@ -1,3 +1,24 @@
+<!-- BEGIN_WIDENROW_1910 -->
+## Daily summary — November 27, 2026 UTC, step 1910
+
+We tried to read an English practice puzzle with six hundred letters given by freeing the moves for two or four rarely seen letters.
+The computer ruled out a valid key in both searches.
+It still read both Finnish practice puzzles with four hundred and eighty letters given and checked each recovered message against its original symbols.
+The computer also ruled out a key for both shuffled puzzles in both searches.
+The answer check showed that the list for the fifth-ranked English letter still lacked a move that could replay the original messages.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1910-ENCODE / 1 | Represent every legal move of a freed row in the 1896 search. Compare full key sets and replay at full size. | PASS. Checked 48 small packets and a coupled two-row case, plus a 1,027-letter singleton replay. [Tests](../results/widenrow_1910_20261127/wr1910_TOYS.json) |
+| 1910-EN / 1 | Read EN1 with 600 supplied letters by widening the two or four least exposed rows. | MISS. Both arms proved keyless. The post-decision audit found rows 21 and 25 missing in W2 and row 21 still missing in W4. [Report](WIDENROW_20261127.md) |
+| 1910-CONTROLS / 1 | Keep both Finnish 480-letter reads and rule out keys on both glyph shuffles. | PASS. FA 1,025/1,027 and FB 1,020/1,027. Both shuffles proved keyless in both arms. [Decisions](../results/widenrow_1910_20261127/wr1910_DECISIONS.json) |
+
+| UTC date and step | Solver and supply | Result and budget |
+| --- | --- | --- |
+| 2026-11-27 · 1910 | wr1910-v1 with the 1896 reader and CaDiCaL 1.9.5, 27 sites supplied | Opened EN1 600, 0/1 reads. Finnish 480, 2/2 reads. 1,500 CPU s per solver arm, 326.05 widened-arm CPU s measured, zero owner-gate credit. [Tracked number](../results/widenrow_1910_20261127/wr1910_TRACKED_ROW.json) |
+
+<!-- END_WIDENROW_1910 -->
+
 <!-- BEGIN_JOINTL_1906 -->
 ## Daily summary — November 27, 2026 UTC, step 1906
 
@@ -38059,3 +38080,49 @@ Every practice deck built with the two-card indicator passed its exact phase che
 | 2026-11-27 / Tier 1 / 1908 Indicator | A two-card pocket with one-step feedback requires a glyph pair to fit a single reset phase. Check 10 fresh decks per language and arm at zero clashes. | **UNCLEAR.** English and Finnish zero counts were 10 and 10 for indicator, 1 and 2 for distinct L1249, 0 and 1 for distinct W4, and 3 and 1 for row relabel. English relabel and Finnish L1249 exceeded the one-pass control cap. Zero Eye reads. [Pilot](../results/newangle_1908_20261127/na1908_PILOT.json) |
 | 2026-11-27 / Tier 1 / 1908 Glyph-selected move rows | Glyph feedback picks one of two residual permutations. The inverse histories must place all emissions in a shared 27-site bank. 728.93 bits with readers hidden. | **UNTESTED.** Shortlisted with an unconditional bank constraint and optional literal-window equalities. [Protocol](../results/newangle_1908_20261127/na1908_PROTOCOL.md) |
 | 2026-11-27 / Tier 1 / 1908 Distinct strides | Distinct advances and a common swap bound each literal window chart's distance to identity or a full cycle by the post-fork move count. 736.73 bits with readers hidden. | **UNTESTED.** The chart bound is conditional on the copy premise. [Protocol](../results/newangle_1908_20261127/na1908_PROTOCOL.md) |
+
+
+<!-- folded step1902_IDEAS_ROWS.md sha256:728e25aba0db5ee66524db833236665e2d8f848cbd187038cdaf2ab987e7f59c -->
+<!-- BEGIN_SEALJM_1902 -->
+## Step 1902 · SEALJM
+
+The sealed Finnish panel returned FAIL at 480 supplied letters with 0 of 4 reads (S1 no key, S2 no key, S3 no key, S4 no key). All declared shuffles met the control rule.
+
+| Tier / step | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 / 1902 sealed | At least three fresh Finnish decks should read at 480 supplied letters. | Four unseen W4 decks, 1887 allocation, 1876 copy ties and independent shuffle proposals. | FAIL, 0/4 reads. All declared shuffles met the control rule. [Report](SEALJM_20261127.md) |
+
+| UTC date | Step | Solver and version | Known letters and result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1902 | 1896 W4 joint menu union, arm A, `fa60e4bae` | 480 supplied, FAIL, 0/4 reads | 19 starts, 1,100 proposal and 1,500 solver CPU s per case. 2203.06 Finnish solver CPU s. [Receipt](../results/sealjm_1902_20261127/TRACKED_ROW.json) |
+
+<!-- END_SEALJM_1902 -->
+
+
+<!-- folded step1909_IDEAS_ROWS.md sha256:0738d99f95f77ab46e3352fbf98534f9087403c00037ccb0d7581d65b6b69d72 -->
+# Step 1909 · W4 all-row recall at 360
+
+The all-row menus missed 15 of 27 planted-equivalent moves on FA-360 and 13 on FB-360, so the reading trials stopped at the recall gate and produced no readable text. EN1-600 missed two rows, and the missing-letter table gives the supplied uses and distinct neighbours for all three decks.
+
+| Tier | Idea | Outcome |
+| --- | --- | --- |
+| 1 | Check whether releasing every W4 row restores planted-equivalent moves to the 19-start union at 360 letters. | Recall wall on both opened Finnish decks. FA-360 12/27 rows recalled, FB-360 14/27, EN1-600 25/27. Zero exact-text witnesses constructed. Coordinated exact-text alternatives remain unresolved. [Report](WIDE360_20261127.md) · [Recall targets](../results/wide360_1909_20261127/wd1909_RECALL_TARGETS.md) |
+| 1 | Run the A8 and B readers and matched glyph shuffle only after the planted-equivalence recall check. | Gated. Zero new reads across two 360-letter decks and zero new reader calls. Historical FA-360 arm A replay proved keyless in 2.34 CPU s with zero SAT calls. No long job requested. [Closeout](../results/wide360_1909_20261127/wd1909_STAGE4.json) |
+
+| UTC date | Step | Solver and version | Supplied letters and result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1909 · opened | W4 supplied-site menu union, jm1896 / CaDiCaL 1.9.5 | 360 · 0 new reads across 2 decks, A8/B gated. 600 · EN1 recall only | 1,500 CPU s per proposed arm, 0 spent on A8/B, 2.34 on historical A replay, 155.10 measured CPU s |
+
+
+<!-- folded step1912_IDEAS_ROWS.md sha256:0c508838d668d0fcdae71f00ad518bb6464a662dd1bebc1c53903caf4c2b652e -->
+# Step 1912 · W4 supplied-glyph routes
+
+The route proposer improved supplied-read recall to 16 of 27 rows on each 360-letter deck, and all 22 misses affected supplied observations. FB-360 failed both numerical admission checks, while the relocked 1902 vault prevented grading the 480-letter recall and the gate stopped the joint solves.
+
+| Tier | Idea | Outcome |
+| --- | --- | --- |
+| 1 | Rank W4 moves from multi-step glyph paths through supplied and copied letters. | NOTHING at the frozen gate. FA-360 improved from 13 to 16, and FB-360 from 15 to 16. Zero of 22 misses were unexposed. FB's propagated product was 3.296 × 10⁶¹ against a limit of 2.879 × 10²⁵. The four 480-letter lists were produced and propagated. Their grades remain blocked by the locked truth. No readable text or owner-gate credit. [Report](ROUTEPROP_20261127.md) |
+
+| UTC date | Step | Solver and version | Supplied letters and result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1912 · opened | rp1912-v1 with jm1896 propagation | 360 · FA/FB each 16/27 supplied replay · 480 · four menus, grades unavailable | 241.10 measured CPU s through recall · 0 joint-solver CPU s · 1,500 CPU s per case conditional on pass |

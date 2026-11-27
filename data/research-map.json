@@ -14536,6 +14536,39 @@
           "path": "results/shortmsg_1900_20261127/sm1900_TRACKED.json"
         }
       ]
+    },
+    {
+      "id": "native-rare-row-w4-1910",
+      "parent": "tc-k0-unpowered-1234",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Full legal moves for rarely exposed W4 rows",
+      "entryCondition": "Opened 83-card practice decks with supplied reading sites, fixed clue masks, and verified 1896 menus.",
+      "rule": "Allow every legal W4 move on the two or four least exposed rows, and keep the original arm A restrictions on the remaining rows. Require exact nine-message replay and at least 98 percent correct letters.",
+      "observed": "EN1 at 600 supplied letters was keyless in both arms. FA and FB at 480 read 1,025 and 1,020 of 1,027 letters. Both matched shuffles were keyless in both arms. The post-decision audit found row 21 still missing a planted-equivalent move in the four-row arm.",
+      "description": "Represents the affected card positions as SAT variables with shared moves across messages.",
+      "limits": "Keylessness is scoped to the declared arm restrictions. Per-row recall holds the planted reset and other moves fixed. The opened cases carry zero owner-gate credit.",
+      "next": "Freeze a five-row arm and retest EN1-600 with both matched shuffles at the same budgets.",
+      "related": [
+        {
+          "id": "shortest-message-first-w4-1900",
+          "label": "Alternative supplied-letter allocation"
+        }
+      ],
+      "evidence": [
+        {
+          "label": "Step 1910 report",
+          "path": "notes/WIDENROW_20261127.md"
+        },
+        {
+          "label": "Post-decision row audit",
+          "path": "results/widenrow_1910_20261127/wr1910_ORACLE.json"
+        },
+        {
+          "label": "Tracked number",
+          "path": "results/widenrow_1910_20261127/wr1910_TRACKED_ROW.json"
+        }
+      ]
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",
