@@ -1,3 +1,26 @@
+<!-- BEGIN_RESTARTS_1931 -->
+## Daily summary — November 27, 2026 UTC, step 1931
+
+We tried the puzzle reader on Finnish practice messages with the starting deck hidden.
+All 32 tries read the messages when eight letter rules could change.
+The fastest try took a fraction of a second, and the slowest took more than seven seconds.
+With ten rules free, every try ran out of time, including the one that repeatedly started over.
+The second deck and the shuffled messages stayed behind the pilot gate.
+
+| Step / tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1931-CHECK / 1 | Shuffling search choices and restarting preserves the set of legal keys. | Replay the fixed order and compare seeded searches with brute force. | **PASS.** The fixed replay matched 187,226 arc trials. All 2,368 runs on 64 small decks agreed. [Checks](../results/restarts_1931_20261127/STAGE1.json) |
+| 1931-TAIL / 1 | At eight free rules, random order gives a wide runtime spread, produces some caps, and cuts the median below a quarter of the fixed time. | Run 32 seeds for 30 search CPU seconds each. | **Gate condition missed.** All 32 read with exact replay. The range was 0.037–7.449 CPU seconds, the median was 0.424, and zero capped. [Eight-row pilot](../results/restarts_1931_20261127/PILOT_K2.json) |
+| 1931-RESTART / 1 | Random order or Luby restarts make ten free rules readable within the pilot budget. | Run 32 fixed seeds at 15 seconds and one restart trial at 240 seconds. | **NOTHING at the gate.** 0/32 fixed-seed reads and 0/1 after 14 restarts. The main panel, shuffled controls and menu comparison were gated. [Pilot](../results/restarts_1931_20261127/STAGE2.json) |
+
+| UTC date / step | Solver | Mutable rows free | Known letters and result | Budget |
+| --- | --- | ---: | --- | --- |
+| 2026-11-27 / 1931 | rs1931-v1 | 8 read, 10 capped | FA had 360 direct plus 97 opening letters. It read 32/32 at eight and 0/33 at ten. FB and shuffles stayed gated. | 30 / 15 search CPU s per fixed seed and 240 for Luby. 768.925 pilot solver CPU s. [Tracked row](../results/restarts_1931_20261127/TRACKED_ROW.json) |
+
+[Report](RESTARTS_20261127.md)
+
+<!-- END_RESTARTS_1931 -->
+
 <!-- BEGIN_MENUPOS_1928 -->
 ## Daily summary — November 27, 2026 UTC, step 1928
 
