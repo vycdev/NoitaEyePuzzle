@@ -1,0 +1,140 @@
+{
+  "awake_seconds_total": 12600,
+  "cases": {
+    "dev-English": {
+      "answer_sha256": "3dc4f69c00a7a512bcdd4f5b59415de403f2b542b4a605b9320bd065fd243947",
+      "input_sha256": "83f44042915cf8774b66ff7a2bf9cf1bbd5ed7bd12cbb6ac3e02dc63b089d4cf"
+    },
+    "dev-Finnish": {
+      "answer_sha256": "eff2fc5789cb1815107c5294fbc0abcc56f80c9d494a835c0fc874acdec7d082",
+      "input_sha256": "b1ea6c5637fd3198887bc06fabf552594f4063f516761b2a4a10295716565733"
+    },
+    "test-English": {
+      "answer_sha256": "d0a701099e5bf32cb7652268ed749627c60e3e5db4ee69a54a9ca568de935af5",
+      "input_sha256": "c11909ee8cc7979d04d2b4a679e9c868ec0f3dba9ae67e57a1dfe92bb1f40b28"
+    },
+    "test-Finnish": {
+      "answer_sha256": "f280b830494b17c38bb5788abb6182f9830481edf79658f500ad3f604df41a90",
+      "input_sha256": "459c490eb2b5aa99cbe866bada937499ef77fe761bf09f540e37557018820ac3"
+    }
+  },
+  "code": [
+    {
+      "bytes": 1925,
+      "path": "scripts/as1905_clock.py",
+      "sha256": "c201ecb86c1b0d292deef1666de26e7e257f6489f88affcb0a5b6952fa8fd5f6"
+    },
+    {
+      "bytes": 8551,
+      "path": "scripts/as1905_intake.py",
+      "sha256": "87af58cf4bd0dfbbb614a015c75abe4175eac7f06a2f3ce4b6dd9afe6dc4d62f"
+    },
+    {
+      "bytes": 27302,
+      "path": "scripts/as1905_solver.py",
+      "sha256": "85b187d1481d6241d972f6548bcd24da3c98a4d7d869d26fb482d38262b36b70"
+    },
+    {
+      "bytes": 6245,
+      "path": "scripts/as1905_checks.py",
+      "sha256": "d92c8fb3de72292842cef4adfe5fd520a3cc6871df5117c9157083fb26a309ad"
+    },
+    {
+      "bytes": 10884,
+      "path": "scripts/as1905_run.py",
+      "sha256": "cd9aace613bba95f296e202a8d91152ff13482cb1a985076fb357ab5a9aa671c"
+    }
+  ],
+  "control_order": [
+    "Arc",
+    "W4",
+    "shuffle"
+  ],
+  "cpu_seconds_per_case": 900,
+  "cpu_seconds_total": 4000,
+  "engine": "CaDiCaL 1.9.5",
+  "grade": "First independently replayed exact key selected. Pass with >=98 percent correct letters, including unchanged text under a replay-equivalent key, and independent re-encryption of both plaintexts under their legal keys. Any exact key on a control fails its screen.",
+  "ladder": [
+    "600",
+    "150",
+    "opening",
+    "zero"
+  ],
+  "minimum_passing_supply": "opening",
+  "protocol": {
+    "bytes": 5301,
+    "path": "results/arcsolve_1905_20261127/as1905_PROTOCOL.md",
+    "sha256": "e370ea00ce33228e08fb07a2d32a9befe4bd374418de33ba650848803bad3823"
+  },
+  "pysat": "1.9.dev17",
+  "python": "3.12.15",
+  "recovery_gate_credit": 0,
+  "reservations": {
+    "bytes": 147069,
+    "path": "results/arcsolve_1905_20261127/as1905_RESERVATIONS.json",
+    "sha256": "f141b3c88137e1c7bf2983ce4863f850331edffd490746182e9188a86063b28c"
+  },
+  "solver": {
+    "bytes": 27302,
+    "path": "scripts/as1905_solver.py",
+    "sha256": "85b187d1481d6241d972f6548bcd24da3c98a4d7d869d26fb482d38262b36b70"
+  },
+  "stage0": {
+    "bytes": 4106,
+    "path": "results/arcsolve_1905_20261127/as1905_STAGE0.json",
+    "sha256": "98e1b9419f59a5615257115569025aea372af5d73c6c014ca2d978a9425d646b"
+  },
+  "stage1": {
+    "bytes": 4678,
+    "path": "results/arcsolve_1905_20261127/as1905_STAGE1.json",
+    "sha256": "7b9194529daea301ce41d37d1c9b013bf9b05c08ffa49fd9e9690084b5d1f129"
+  },
+  "status": "frozen before development receives a solve",
+  "supply_cuts": {
+    "150": [
+      1,
+      1,
+      1,
+      14,
+      1,
+      20,
+      17,
+      1,
+      94
+    ],
+    "600": [
+      50,
+      21,
+      117,
+      54,
+      71,
+      78,
+      102,
+      66,
+      41
+    ],
+    "opening": [
+      25,
+      25,
+      25,
+      6,
+      10,
+      6,
+      21,
+      21,
+      21
+    ],
+    "zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "zero_eye_reads": true
+}
