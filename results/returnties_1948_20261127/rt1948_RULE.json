@@ -1,0 +1,42 @@
+{
+  "awake_seconds": 415.365,
+  "development": {
+    "bytes": 723476,
+    "path": "results/returnties_1948_20261127/rt1948_DEVELOPMENT.json",
+    "sha256": "5ccf45380ffd6f67a1d0043e163780c4504a76e50352dd94f001460142f3d56a"
+  },
+  "process_cpu_seconds": 96.223,
+  "protocol": {
+    "bytes": 45890,
+    "path": "results/returnties_1948_20261127/rt1948_PROTOCOL.json",
+    "sha256": "642e228c406847c9045f0d8676e5bc62efe2e027784efffed939f137743036d3"
+  },
+  "rule": [
+    [
+      "return_length",
+      ">=",
+      5
+    ]
+  ],
+  "scripts": [
+    {
+      "bytes": 5025,
+      "path": "scripts/rt1948_cells.py",
+      "sha256": "7ea240da21ac0a012073357a0cfcbe086fd7f68a8c10daa06a46872a2cc818c6"
+    },
+    {
+      "bytes": 23378,
+      "path": "scripts/rt1948_run.py",
+      "sha256": "a43664b190df28d7b927c81e90c24b5f11317cf7f573574e0574682cc8d6da22"
+    }
+  ],
+  "seeds": {
+    "bytes": 112124,
+    "path": "results/returnties_1948_20261127/rt1948_SEEDS.json",
+    "sha256": "d4cd49d5d14ff92241c842ecd7aad6d2399217546e309c30397a69c410b13b77"
+  },
+  "selection_index": 3,
+  "status": "FROZEN_BEFORE_HOLDOUT",
+  "training_gate_failures": {},
+  "utc": "2026-11-27T19:35:37.365+00:00"
+}
