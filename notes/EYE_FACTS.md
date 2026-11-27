@@ -563,7 +563,11 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 153. **MARKEDCARDS step 1961 — the fixed-identity test stopped at the W4 power pilot.** With the frame stripped and the body clock starting at zero, count distinct glyphs seen at one clock in one body and the next clock in a different body. A common advance with non-adjacent fixed readers requires each such glyph to be marked. On **50** matched synthetic sheets per control, medians were **21 Separator16, 15 W4, 21 physical sites**, and **43/50, 21/50, 43/50** exceeded 16. The rule required every median to exceed 16. The marked-card practice gate and Eye reading stayed closed, and the 16-identity law remains unresolved. No readable text appeared. [Report](MARKEDCARDS_20261128.md) · [Pilot](../results/markedcards_1961_20261128/STAGE0.json)
 
+154. **PROTECTEDREADS step 1963 — the two-read space guard remains unresolved.** With the frame stripped and body clock zero at the first glyph, all five opening forks had disjoint consecutive-depth glyph sets across **144 cross-branch pairs** and **302 descendant pairs**. Matched pilot overlap rates were **0/50 guarded, 1/50 unguarded Separator16 and 0/50 W4**. The unguarded rate fell below the frozen 50% threshold for exploratory consistency. All **20/20** fresh guarded sheets passed and two checkers agreed on **60/60** practice sheets. Each fresh control overlapped in **0/20** sheets, with a 95% Wilson interval of **0–16.1%**. The single Eye reading yielded no readable text. [Step 1963 report](PROTECTEDREADS_20261128.md) · [Pilot](../results/protectedreads_1963_20261128/STAGE0.json) · [Eye receipt](../results/protectedreads_1963_20261128/STAGE2.json)
+
 ## Constraints for the solver lanes
+
+- **PROTECTEDREADS1963, lanes 1–2, UNRESOLVED.** Optionally keep all 16 space-move sites outside `R ∪ (R+1)` modulo 83, leaving `C(29,16)` support choices and saving 22.86 bits against the 652-bit reference. [Fact 154 hand-off](../results/protectedreads_1963_20261128/STAGE3.json)
 
 - **MARKEDCARDS1961, lanes 1–2.** Leave the fixed-identity width unresolved. The gated comparison supplies no required marked glyphs or lower bound. [Fact 153 hand-off](../results/markedcards_1961_20261128/STAGE3.json)
 
