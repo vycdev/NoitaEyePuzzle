@@ -14503,6 +14503,39 @@
           "path": "results/classq_1882_20261126/cq1882_tracked_row.json"
         }
       ]
+    },
+    {
+      "id": "shortest-message-first-w4-1900",
+      "parent": "tc-k0-unpowered-1234",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Shortest-message-first clues with the frozen W4 reader",
+      "entryCondition": "Opened 83-card practice decks with known reading sites and archived spread outcomes.",
+      "rule": "Fill the shortest messages first at the same guessed-letter count, carry copy ties forward, and compare legal nine-message reads.",
+      "observed": "Readable synthetic Finnish appeared on FA at 600. Shortest-message-first supply lost FB's spread read at 480 and FA still capped at 480. FA-600 read 1,027/1,027 · FB-600 pilot rule skipped · FA-480 cpu cap · FB-480 cpu cap · FA-360 gated · FB-360 gated · EN1-600 cpu cap. The 480-letter shuffles stayed gated because no 480-letter case read.",
+      "description": "Reallocates the original guessed letters while keeping the step 1887 W4 solver, limits and copy rule.",
+      "limits": "Three opened decks. Copy ties give different effective counts. Budget caps leave key existence unresolved. Zero Eye runs or owner-gate credit.",
+      "next": "Test alternative sets of whole short messages at 480 letters with the frozen reader, prioritizing coverage of rarely exposed moves.",
+      "related": [
+        {
+          "id": "fg1412-sealed-seven-sixteenths",
+          "label": "Earlier supplied-prefix calibration"
+        }
+      ],
+      "evidence": [
+        {
+          "label": "Step 1900 report",
+          "path": "notes/SHORTMSG_20261127.md"
+        },
+        {
+          "label": "Per-row exposure",
+          "path": "results/shortmsg_1900_20261127/sm1900_STAGE1.json"
+        },
+        {
+          "label": "Tracked rule C frontier",
+          "path": "results/shortmsg_1900_20261127/sm1900_TRACKED.json"
+        }
+      ]
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",
@@ -14543,6 +14576,6 @@
       "meaning": "No decisive test of this declared branch; broader variants remain possible."
     }
   },
-  "updated": "2026-11-26",
+  "updated": "2026-11-27",
   "version": 1
 }

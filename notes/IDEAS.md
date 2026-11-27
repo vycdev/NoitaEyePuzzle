@@ -1,3 +1,20 @@
+<!-- BEGIN_SHORTMSG_1900 -->
+## Daily summary — November 27, 2026 UTC, step 1900
+
+We tested whether knowing whole short messages helps the card puzzle reader more than the same number of letters spread across all nine messages.
+The new arrangement yielded readable Finnish at six hundred letters, while both shorter searches ran out of time and one had read with spread clues.
+The whole-message clues gained fewer letters from copied passages on both Finnish puzzles.
+We checked every returned key against the original practice messages and recorded which searches ran out of time.
+The next experiment can test alternative sets of whole short messages at 480 letters with the frozen reader, prioritizing coverage of rarely exposed moves.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1900-COVERAGE / 1 | Whole short messages provide more useful adjacent observations at equal guessed counts. | NOTHING for increased effective pair coverage. Before ties, Finnish rule C exposed 3–5 more adjacent pairs. Copy ties left it with 20–63 fewer effective letters and 4–9 fewer distinct pairs. [Exposure](../results/shortmsg_1900_20261127/sm1900_STAGE1.json) |
+| 1900-READ / 1 | Apply the frozen spread reader with shortest-message-first clues. | UNCLEAR for a lower frontier. FA-600 read 1,027/1,027 · FB-600 pilot rule skipped · FA-480 cpu cap · FB-480 cpu cap · FA-360 gated · FB-360 gated · EN1-600 cpu cap. The 480-letter shuffles stayed gated because no 480-letter case read. [Report](SHORTMSG_20261127.md) |
+| 1900-TRACKED / 1 | Compare the lowest observed rule C read with spread on each Finnish deck. | Rule C FA 600 letters, FB no observed read. Spread FA 600, FB 480. 8,116.19 measured CPU s. [Tracked number](../results/shortmsg_1900_20261127/sm1900_TRACKED.json) |
+
+<!-- END_SHORTMSG_1900 -->
+
 <!-- BEGIN_PATHCUT_1898 -->
 ## Daily summary — November 27, 2026 UTC, step 1898
 
@@ -37937,3 +37954,53 @@ Four and six shared rows fit the 767-bit target, but all three letter-free score
 | 1899-REJOIN | 1 | Trace 720 fresh four-row practice forks, using the 1897 replay and the revised 1886 windows. | Same row at 160 forks, with 131 diverging in move class on the next clock. The mask and band removed zero guaranteed synchronized clocks. Just 15/206 synchronized glyph pairs matched and zero such forks reached four distinct matching labels. [Diagnostic](../results/rowshare_1899_20261127/rs1899_STAGE1.json) |
 | 1899-ROWS | 1 | Count the 27-letter families and test clock contrast, triple contrast and a map-aware practice likelihood on fresh bilingual panels. | Withheld-site bounds R4 699.34, R6 758.15, R8 811.28 bits. R8 dropped. The best pilot result was 4/10 in one language. Every distinct and matched row-relabel comparator was at or below 1/10 per language. [Pilot](../results/rowshare_1899_20261127/rs1899_PILOT.json) |
 | 1899-EYES | 1 | Permit a single frozen score only after the practice gate. | **GATED.** Zero raw Eye reads, zero fitted keys and zero readable Eye text. [Report](ROWSHARE_20261127.md) |
+
+
+<!-- FOLDED1900 notes/pending/step1896_IDEAS_ROWS.md 2c665eeeba9f0af34a120743165047d1976e13cfb88fa927982782ca1b1cee73 -->
+# Step 1896 · Joint W4 menu search
+
+The joint solver read FA at 480 after the earlier reader missed. The 480-letter shuffle was proved keyless within the searched menu.
+
+| Tier | Idea | Outcome |
+| --- | --- | --- |
+| 1 | Exact joint search over the 19-start W4 move union, using the frozen weak-row rule | Opened outcome (a). 480: 2/2 reads · 360: 0/2 reads · 600: 0/1 reads. [Report](JOINTMENU_20261127.md) · [Receipts](../results/jointmenu_1896_20261127/) |
+
+| UTC date | Step | Solver and menu | Allocation | Known letters and result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-27 | 1896 · OPENED | W4, supplied floor sites, 19-start union, CaDiCaL with exact deck replay | 1887 frozen / 1876 tied EN1 | 480: 2/2 reads · 360: 0/2 reads · 600: 0/1 reads | 1,500 CPU s per arm; 223.59 solver CPU s measured |
+
+
+<!-- FOLDED1900 notes/pending/step1901_IDEAS_ROWS.md e3a7659d450ce08e9c9b9110452565be2b137b78e827345cc57c983a267259f0 -->
+# Step 1901 · Shared W4 row recovery
+
+The exact reader found no key or readable text on either four-row practice deck at 600 supplied letters. Both searches reached their CPU caps, so the shorter cribs and matched controls stayed gated and the shared-row line rests.
+
+| Tier | Step | Test | Verdict | Evidence |
+| --- | --- | --- | --- | --- |
+| 1 | 1901 | Recover every legal key in reduced shared-row cases and replay a supplied full key. | PASS | Ten exhaustive fixtures, 55,797 legal schedules, 22 matched keys, four rejected duplicate resets and nine exact full-size replays. |
+| 1 | 1901 | Recover English and Finnish four-row practice decks with sites and 600 spread letters supplied. | PILOT MISSED | 0/2 keys or reads. Inclusive CPU 1,202.47 and 1,201.35 seconds. Both capped and remain unresolved. |
+| 1 | 1901 | Reduce the supply and compare against two distinct-row and two matched shuffled controls. | GATED | No ladder or control runs. No sealed gate, Eye glyph access or fact 137. |
+
+[Report](SHAREDSOLVE_20261127.md) · [Receipts](../results/sharedsolve_1901_20261127/)
+
+
+<!-- FOLDED1900 notes/pending/step1903_IDEAS_ROWS.md 9e4813b81784243e00369645ca711b688974f9f6286f78904b97e6efa545fb54 -->
+# Step 1903 · Tier 1 handoff
+
+The paired-column rule predicted that after allowing one exception, no glyph could appear at neighboring clock residues across the nine messages. The practice test worked in both languages, and the Eye messages broke the rule without yielding readable text.
+
+| Date / Tier / ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 2026-11-27 / Tier 1 / FRESHANGLE1903 | A common reset with 41 paired columns and non-adjacent reader columns permits no modulo-41 neighbor clashes after omitting one spare glyph. Check exact opening and window geometry on practice decks, then take one frozen Eye reading if powered. | **NOTHING for the proposed rule.** Both plants flagged 10/10. Each distinct L1249, W4 and row-relabel control flagged 0/10 per language. One Eye reading gives 167 residual clashes, 71 conflicting glyphs and the 14.73rd percentile (lower-tail p=.1605, 1,999 draws). Fact 137. [Report](FRESHANGLE_20261127.md) |
+| 2026-11-27 / Tier 1 / FRESHANGLE1903-arc | Distinct width-four rows confined to one six-slot arc may leave a cross-body return band around a full revolution. | **UNTESTED.** Shortlist entry, at most 758 nominal bits. [Ledger check](../results/freshangle_1903_20261127/fx1903_PROTOCOL.md) |
+| 2026-11-27 / Tier 1 / FRESHANGLE1903-stencil | Distinct per-letter translations of one learned three-cycle stencil may be constrained by a short crib. | **UNTESTED.** Shortlist entry, about 732 nominal bits. [Ledger check](../results/freshangle_1903_20261127/fx1903_PROTOCOL.md) |
+
+
+<!-- FOLDED1900 notes/pending/step1904_IDEAS_ROWS.md cdf0a6265ddc6bef6466ef3be78089109b470db65a14819e2f8bd8000a75a5ef -->
+# Step 1904 · Tier 1 handoff
+
+The six-slot arc makes cards travel steadily between visits to the arc, while the length of a visit can vary. The near-revolution band passed the exploratory practice gate and flagged in the Eyes without yielding readable text.
+
+| Date / Tier / ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 2026-11-27 / Tier 1 / ARCBAND1904 | Under a common reset, distinct width-four rows confined to a six-slot arc may produce a cross-body equality excess at gaps 80–86 over both seven-clock flanks. Test the exact opening and 18-window geometry on fresh plants and matched controls, then take one frozen Eye reading if powered. | **EXPLORATORY flag.** Arc 5/10 English and 2/10 Finnish, distinct L1249 1/10 and 1/10, distinct W4 0/10 and 0/10, body relabel 1/10 and 0/10. The Eye score is at the 96.50th percentile (upper-tail p=.0355, 1,999 draws). The 27-symbol distinct-row bound is 762.12 bits with sites withheld. Fact 138. [Report](ARCBAND_20261127.md) |
