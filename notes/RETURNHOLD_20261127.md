@@ -1,0 +1,20 @@
+# Five-glyph return ties on fresh practice decks · Step 1951
+
+**The corrected gate failed.** Shared2-875 made **one false letter tie among 56 accepts (1.79%)** on unrelated pairs, above the 1% limit. All six configurations passed the related-deck thresholds and the same-opening replacement control. The Eye input stayed sealed, so the run released zero Eye ties and measured no change in crib cost or scripture candidates. No readable Eye text appeared. [Fresh holdout](../results/returnhold_1951_20261127/rh1951_STAGE2.json)
+
+This was a declared correction after the failed 1948 gate. The original control counted accepted cells even when the planted letters agreed. All 15 Shared2-875 replacement accepts that exceeded its cap were true ties. The byte-identical rule still accepts every cell in a maximal aligned post-fork run of at least five equal glyphs. It proposes letter ties. Fact 146 gives a return with unequal deck states. The replay matched all L1249 and Shared2-875 archived counts, recipe splits, deck summaries and 12 context tables. Steps 747 and 750 already checked opening and passage ties against fork inequalities. [Original report](RETURNTIES_20261127.md) · [Replay](../results/returnhold_1951_20261127/rh1951_STAGE0.json)
+
+| Configuration | Related correct / accepted | Precision | 95% lower, Wilson / deck bootstrap | Coverage | Control false / accepted, unrelated / replacement | Fresh acceptance, unrelated / replacement | 1948 acceptance, unrelated / replacement |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| L1249 | 566/566 | 100.00% | 99.33% / 100.00% | 16.79% | 0/0 · 0/0 | 0.00% · 0.00% | 0.00% · 0.00% |
+| W4 | 679/679 | 100.00% | 99.44% / 100.00% | 19.43% | 0/0 · 0/0 | 0.00% · 0.00% | 0.00% · 0.00% |
+| Separator16 | 969/969 | 100.00% | 99.61% / 100.00% | 22.99% | 0/0 · 0/0 | 0.00% · 0.00% | 0.00% · 0.00% |
+| Separator32 | 799/799 | 100.00% | 99.52% / 100.00% | 23.79% | 0/0 · 0/0 | 0.00% · 0.00% | 0.00% · 0.00% |
+| Shared2-75 | 1,244/1,245 | 99.92% | 99.55% / 99.72% | 19.78% | 0/30 (0%) · 0/0 | 0.25% · 0.00% | 0.23% · 0.71% |
+| Shared2-875 | 1,396/1,396 | 100.00% | 99.73% / 100.00% | 19.89% | **1/56 (1.79%)** · 0/0 | 0.40% · 0.00% | 0.19% · **1.75%** |
+
+The gate required 99% precision, 97% for both lower bounds and 5% related coverage. Each control allowed at most 1% false ties among accepts and required zero false ties below 20 accepts. `0/0` marks an empty control arm. The old 1% cap on all accepted equal cells still decided the verdict for L1249, W4, Separator16 and Separator32. The fresh Shared2-875 arm met that old cap at 56/14,106. Its false tie came from an English edited-template deck. A Finnish edited-template deck supplied Shared2-75’s sole related error. The bootstrap used 10,000 resamples of whole decks within recipe and book. A 100% bootstrap bound means the resamples contained zero observed errors. [Protocol](../results/returnhold_1951_20261127/rh1951_PROTOCOL.json) · [Per-deck counts](../results/returnhold_1951_20261127/rh1951_DECKS.json)
+
+The protocol and hash reached `origin/main` at `7f17b5a2e` before any of the 96 new decks per configuration were drawn. Eight new public editions cleared an ID, title and hash audit of 26,243 earlier provenance records. All 866 new seed values were disjoint from the 1948 seed manifests. The system’s awake clock started at **19:48:19 UTC**. The holdout took two workers and checkpointed at **653.955 seconds** from the start. The frozen protocol, seeds, deck counts and empty release list remain in the receipts. [Protocol hash](../results/returnhold_1951_20261127/rh1951_PROTOCOL_SHA256.json) · [Source audit](../results/returnhold_1951_20261127/rh1951_SOURCES.json) · [Stop receipt](../results/returnhold_1951_20261127/rh1951_STOP.json)
+
+The historical opening-tree estimates remain the only measured reference here, at **327/397** English and **324/370** Finnish guesses for random-480/600 supply. The return-tie line rests after this failure. [Step 1891](CRIBWORTH_20261127.md) · [Empty tie list](../results/returnhold_1951_20261127/rh1951_TIES.json)
