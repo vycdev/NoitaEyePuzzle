@@ -509,7 +509,11 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 127. **FORKLANG step 1881 — opening-tree language and text-kind pilot stayed below the power bar.** The committed glyph replay matched step 1875 on **36/36** pair depths. On 21 pinned editions with whole-family holdout, English/Finnish and formulaic/ordinary reached **55.15% / 56.16%** balanced accuracy. Matched mixed-source contrasts reached **47.57%–70.40%**, below the **75%** bar. Exact common-first-letter plus 20-letter-pair rates were **10.8168% English, 0.7430% Finnish, 0.2275% formulaic and 11.3322% ordinary**. The Federalist and Chesterfield supplied **3,500/3,504** sampled English hits. Shuffled held-out controls gave **0/32,768**. Zero Eye classifier readings or practice-language preferences. [Step 1881 report](FORKLANG_20261127.md) · [Control and power receipt](../results/forklang_1881_20261127/STAGE2.json)
 
+128. **FIELDSHIFT step 1883 — the repeated windows read as QUOTE.** The independent scan reproduced **18/18** windows and all three step 1861 chains. The frozen rule reached **91.44% balanced accuracy** on **216 FORM / 216 QUOTE** draws, with **193/216** FORM hits, **14/216** QUOTE alarms and **0/600** shifted-geometry alarms. One exploratory Eye reading found **3/4** pairs in order, **4/4** overlapping offset triangles additive, and no exact field model. W1/E2 reversed two windows. The exploratory multiplier for FORM versus QUOTE was **0.114**. No readable text or crib shape appeared. [Step 1883 report](FIELDSHIFT_20261127.md) · [Control](../results/fieldshift_1883_20261127/STAGE2.json) · [Reading](../results/fieldshift_1883_20261127/STAGE3.json)
+
 ## Constraints for the solver lanes
+
+- **FIELDSHIFT1883, lanes 1–2.** This step supplies no loadable skeleton or additional hidden-letter equalities. [Fact 128 report](FIELDSHIFT_20261127.md)
 
 - **FORKLANG1881, lanes 1–2.** Continue bilingual practice. The opening-tree pilot supplies no English or Finnish preference. [Fact 127 report](FORKLANG_20261127.md)
 
