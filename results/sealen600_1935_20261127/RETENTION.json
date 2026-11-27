@@ -1,0 +1,469 @@
+{
+  "awake_seconds": 3428.035,
+  "bytes_before": 530999904,
+  "bytes_kept": 530999904,
+  "bytes_removed": 0,
+  "files_removed": 0,
+  "note": "Per-case receipts are committed. Packet files, answers, returned witnesses and selected public book bytes allow replay or regeneration.",
+  "regeneration": [
+    "python -B scripts/se1935_sources.py",
+    "python -B scripts/se1935_run.py intake",
+    "python -B scripts/se1935_run.py rehearse",
+    "Sealed draws require the preserved vault seeds; drawing a new seal generates different packets."
+  ],
+  "removed_manifest": [],
+  "retained": [
+    {
+      "bytes": 34240,
+      "path": "generated/sealen600_1935/assets/deadline.dylib",
+      "sha256": "df06a9f3d076a3bb00bb12a813b619705eb769154befeef997ef4f6d710c3a25"
+    },
+    {
+      "bytes": 34288,
+      "path": "generated/sealen600_1935/assets/footprint-2400",
+      "sha256": "a870ba49335f0050e36ad9fd4b7f40a4c9e2051594323c8444bec4d873407e21"
+    },
+    {
+      "bytes": 2389,
+      "path": "generated/sealen600_1935/assets/footprint-2400.c",
+      "sha256": "33faf3699a16a5bda4570c32de47bfb860f915683500b6acbdcda5d29a21c067"
+    },
+    {
+      "bytes": 52400,
+      "path": "generated/sealen600_1935/assets/kernels.dylib",
+      "sha256": "4f608462ae9bee1e722ee8166b77cb1544f3b267ca8f18b74d1407c6f9b381cc"
+    },
+    {
+      "bytes": 34016,
+      "path": "generated/sealen600_1935/assets/proposal-footprint",
+      "sha256": "3d7c58a25f3c038d4796a344ba4d2e1004cc6d093f5494a1a47686ca58a55408"
+    },
+    {
+      "bytes": 35672,
+      "path": "generated/sealen600_1935/assets/rank.dylib",
+      "sha256": "40e5c7ca4e299fdb9440c93977c9f5cc80d07671a1cb40e36173479f026da363"
+    },
+    {
+      "bytes": 34288,
+      "path": "generated/sealen600_1935/assets/sh1723_footprint",
+      "sha256": "0b19d4adba61e67baf89cf23f57bad08850d88d58ff20c25b6ecde0db3f49f9f"
+    },
+    {
+      "bytes": 33480,
+      "path": "generated/sealen600_1935/assets/sh1723_footprint.dylib",
+      "sha256": "24d8aeb1b099fdcfe607455e0e063cdfc6f98dc65de9423723e7c3a7aa416d0b"
+    },
+    {
+      "bytes": 6430,
+      "path": "generated/sealen600_1935/assets/sound-rank.cpp",
+      "sha256": "647a9ba3a4745e1bc0cf17408bb07aea74f1457c5e563d5da4e9b516d9f1efda"
+    },
+    {
+      "bytes": 36416,
+      "path": "generated/sealen600_1935/assets/sound-rank.dylib",
+      "sha256": "970f0f3310b120de65612985f56d9c7e13464df5077f4595d7ec0eddcf40caff"
+    },
+    {
+      "bytes": 36811,
+      "path": "generated/sealen600_1935/assets/sound-root.cpp",
+      "sha256": "6ad1a35ef977fcab9b2568fae75394c98cba9cd6eee9374acca7cbef156c4026"
+    },
+    {
+      "bytes": 388144,
+      "path": "generated/sealen600_1935/assets/sound-root.dylib",
+      "sha256": "da31150d050294baaf6b2a1f53333e2edbe7d33be969cc5e97811b937655ced2"
+    },
+    {
+      "bytes": 411568,
+      "path": "generated/sealen600_1935/assets/sp1710_root.dylib",
+      "sha256": "70c74014639ba1af59a9ab1a13b1da61bd9872ad57aa97db30f945984be47591"
+    },
+    {
+      "bytes": 34280,
+      "path": "generated/sealen600_1935/assets/w4-footprint",
+      "sha256": "85e1625a5d52964372102658082b50d3eada0a7fec5206be6ef1121a471b2410"
+    },
+    {
+      "bytes": 33472,
+      "path": "generated/sealen600_1935/assets/w4-footprint.dylib",
+      "sha256": "6a45c8cea304b27dd5855980ff8a8021b8d5b2837d7ff3c32404f5c6276e0e30"
+    },
+    {
+      "bytes": 36408,
+      "path": "generated/sealen600_1935/assets/w4-rank.dylib",
+      "sha256": "bea508fff206fcf035253768dbe6c9e8cede4953d5bf6b6404c1b2c7d468bcae"
+    },
+    {
+      "bytes": 404672,
+      "path": "generated/sealen600_1935/assets/w4-root.dylib",
+      "sha256": "57e08b21721241a9c02cdfc6cc4115541c70164686c2e171cc9952984bab7fe2"
+    },
+    {
+      "bytes": 411568,
+      "path": "generated/sealen600_1935/assets/ws1709_root.dylib",
+      "sha256": "18023c755df602660236caa897fa6e37885d5c1465fa788f56ee60c0659c0ca6"
+    },
+    {
+      "bytes": 42747,
+      "path": "generated/sealen600_1935/evaluator/EN0-600.json",
+      "sha256": "161c5d736c471bfc5ad7f8767ce75c06d50176c779c263af58de6c484211e0e2"
+    },
+    {
+      "bytes": 54279,
+      "path": "generated/sealen600_1935/evaluator/R1.json",
+      "sha256": "25a0d7aeb19eaa41928186a14c253812cca8f4c9fe650997be4050db7fb7dd10"
+    },
+    {
+      "bytes": 53427,
+      "path": "generated/sealen600_1935/evaluator/R2.json",
+      "sha256": "c66c2ea549591ed0efcbda03743b7ae0a7a3ef53c4021402fcb3ea024b8c1822"
+    },
+    {
+      "bytes": 53653,
+      "path": "generated/sealen600_1935/evaluator/R3.json",
+      "sha256": "08a3025e09095fb1504dda5c72b5e747d5d5630fa206a15f470d7c8ba903af0e"
+    },
+    {
+      "bytes": 22655,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R1-shuffle.contiguous.json",
+      "sha256": "909ee050af962b0434ca1287615623c9beda94f66368e3f0ef5b9eff4f330753"
+    },
+    {
+      "bytes": 22282,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R1-shuffle.prefix.evidence.json",
+      "sha256": "91249f333f87dde074435b044464bcff350cb17d5bac927c43e6cc8afe9946b3"
+    },
+    {
+      "bytes": 22282,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R1-shuffle.prefix.json",
+      "sha256": "91249f333f87dde074435b044464bcff350cb17d5bac927c43e6cc8afe9946b3"
+    },
+    {
+      "bytes": 22655,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R1.contiguous.json",
+      "sha256": "52328e696ede423703a23469329f04e0b3a1410ce660af26f4a6e5fd6fe6bf68"
+    },
+    {
+      "bytes": 22282,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R1.prefix.evidence.json",
+      "sha256": "91249f333f87dde074435b044464bcff350cb17d5bac927c43e6cc8afe9946b3"
+    },
+    {
+      "bytes": 22282,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R1.prefix.json",
+      "sha256": "91249f333f87dde074435b044464bcff350cb17d5bac927c43e6cc8afe9946b3"
+    },
+    {
+      "bytes": 22633,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R2.contiguous.json",
+      "sha256": "3685b017559f63a34b67fd2191742da1681aaadfeaa678787b09d6bf279f0410"
+    },
+    {
+      "bytes": 22248,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R2.prefix.evidence.json",
+      "sha256": "d0812a8b646c4dc321f13edfdc6cf739d15c55c8a95e41c206884dc883a8d844"
+    },
+    {
+      "bytes": 22253,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R2.prefix.json",
+      "sha256": "7628b70e98824e5e777409463f484a2a14bd16bafbb202bc1613f591e7baffe1"
+    },
+    {
+      "bytes": 22600,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R3.contiguous.json",
+      "sha256": "178bb7f628cd77645a7919234e1da001783a5625e55c709ff75e5fa940100acd"
+    },
+    {
+      "bytes": 22159,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R3.prefix.evidence.json",
+      "sha256": "03fe29de79ab2d1f22e73776218a62584fb0ec63c0e1caf51d1f1e5674ceff18"
+    },
+    {
+      "bytes": 22225,
+      "path": "generated/sealen600_1935/inputs/am1894_se1935_R3.prefix.json",
+      "sha256": "263394823d187fa8b693646f8fa899f1537fc754f2f4c18baf7ef6d63643f3e4"
+    },
+    {
+      "bytes": 2149275,
+      "path": "generated/sealen600_1935/inputs/jm1896_se1935_EN0-600.menu-A.json",
+      "sha256": "393117f8d8ef65b2c086418a5c322bcccee806030a198e464b86ee5db0f57603"
+    },
+    {
+      "bytes": 19888347,
+      "path": "generated/sealen600_1935/inputs/jm1896_se1935_EN0-600.menu-B.json",
+      "sha256": "6cd7b576dda315a65e91e3c0f4d96a99b1fa67c37f1e75cf656d8e43e05a75fe"
+    },
+    {
+      "bytes": 4031259,
+      "path": "generated/sealen600_1935/inputs/jm1896_se1935_R1-shuffle.menu-A.json",
+      "sha256": "a2e547465539203358aa404d4d8a43a859d6f1683eeb403ecec3ca0d4ce39f6c"
+    },
+    {
+      "bytes": 19674523,
+      "path": "generated/sealen600_1935/inputs/jm1896_se1935_R1-shuffle.menu-B.json",
+      "sha256": "b0dd0eb103458ac0b7b1f87cbc4c674dd68db5343238e2d6a05ba2c5d36c0787"
+    },
+    {
+      "bytes": 4031259,
+      "path": "generated/sealen600_1935/inputs/jm1896_se1935_R1.menu-A.json",
+      "sha256": "a2e547465539203358aa404d4d8a43a859d6f1683eeb403ecec3ca0d4ce39f6c"
+    },
+    {
+      "bytes": 19674523,
+      "path": "generated/sealen600_1935/inputs/jm1896_se1935_R1.menu-B.json",
+      "sha256": "b0dd0eb103458ac0b7b1f87cbc4c674dd68db5343238e2d6a05ba2c5d36c0787"
+    },
+    {
+      "bytes": 2812379,
+      "path": "generated/sealen600_1935/inputs/jm1896_se1935_R2.menu-A.json",
+      "sha256": "35b0453a62916b0e8769eb22bc92877f32c7c707133811f616920fef6c9b65f2"
+    },
+    {
+      "bytes": 18256795,
+      "path": "generated/sealen600_1935/inputs/jm1896_se1935_R2.menu-B.json",
+      "sha256": "0c0c9728eb5383762b1dea80b877f07cabdeee1f5a933c24dd3b6a9371e10357"
+    },
+    {
+      "bytes": 3841563,
+      "path": "generated/sealen600_1935/inputs/jm1896_se1935_R3.menu-A.json",
+      "sha256": "dae85f6203e82a36650979b48f5624a944f36cbb49a97c1b07958967b7137059"
+    },
+    {
+      "bytes": 19102939,
+      "path": "generated/sealen600_1935/inputs/jm1896_se1935_R3.menu-B.json",
+      "sha256": "21c0b6cc3e228ad109dc489ade12ae6435068252050a15607bcc94b11bc34bfe"
+    },
+    {
+      "bytes": 1322685,
+      "path": "generated/sealen600_1935/inputs/se1935_R1-shuffle.root.json",
+      "sha256": "d0b270aad2f89fc0e704c96282c5a56a8cbe6e79237cff13cb3a32385f07c6ac"
+    },
+    {
+      "bytes": 22026,
+      "path": "generated/sealen600_1935/inputs/se1935_R1-shuffle.root.prefix",
+      "sha256": "cb525fcfbc96bce538c99964ccafaca3b752d4a0bf5068307bd993b701af48a4"
+    },
+    {
+      "bytes": 1108727,
+      "path": "generated/sealen600_1935/inputs/se1935_R1-shuffle.root.root.json",
+      "sha256": "d3e8fcba539be6ae0d5493883052ebc62980a146332bde1525bed9c8b7e16037"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/sealen600_1935/inputs/se1935_R1-shuffle.root.root.json.expansions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/sealen600_1935/inputs/se1935_R1-shuffle.root.root.json.observation.json",
+      "sha256": "fa529a4891dc71dfb8eab76f61f0386843680a3f9e12d80e60e543bd96865c0c"
+    },
+    {
+      "bytes": 695,
+      "path": "generated/sealen600_1935/inputs/se1935_R1-shuffle.root.root.json.root.json",
+      "sha256": "ffe27a941fd4d9afb781f12e6189f6dda9f92d1fe9118c84b5fbc53ec37153f8"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/sealen600_1935/inputs/se1935_R1-shuffle.root.root.json.texts.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1322685,
+      "path": "generated/sealen600_1935/inputs/se1935_R1.root.json",
+      "sha256": "d0b270aad2f89fc0e704c96282c5a56a8cbe6e79237cff13cb3a32385f07c6ac"
+    },
+    {
+      "bytes": 22026,
+      "path": "generated/sealen600_1935/inputs/se1935_R1.root.prefix",
+      "sha256": "cb525fcfbc96bce538c99964ccafaca3b752d4a0bf5068307bd993b701af48a4"
+    },
+    {
+      "bytes": 1108727,
+      "path": "generated/sealen600_1935/inputs/se1935_R1.root.root.json",
+      "sha256": "ceca55a122dab7d90f7997f9ba555f85554591a3b72dfc13e455d9887a00dc93"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/sealen600_1935/inputs/se1935_R1.root.root.json.expansions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/sealen600_1935/inputs/se1935_R1.root.root.json.observation.json",
+      "sha256": "fa529a4891dc71dfb8eab76f61f0386843680a3f9e12d80e60e543bd96865c0c"
+    },
+    {
+      "bytes": 694,
+      "path": "generated/sealen600_1935/inputs/se1935_R1.root.root.json.root.json",
+      "sha256": "12b50a369fbb4c75e3461aeded744413d66944206725340c2aab667b4bd1b471"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/sealen600_1935/inputs/se1935_R1.root.root.json.texts.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1309747,
+      "path": "generated/sealen600_1935/inputs/se1935_R2.root.json",
+      "sha256": "315247a75c17ae7b693d510adc94e8097966415ece24e96ae2283437d2e9a154"
+    },
+    {
+      "bytes": 21890,
+      "path": "generated/sealen600_1935/inputs/se1935_R2.root.prefix",
+      "sha256": "114aa8c9fb603c0b15eb0186ba454d7aa24c283b4933d98eb3dcc1395d02b8fc"
+    },
+    {
+      "bytes": 1097864,
+      "path": "generated/sealen600_1935/inputs/se1935_R2.root.root.json",
+      "sha256": "aef87902ab1c09a57a02edf48aa43937f096743c1a6f7fbe7937fe9ed9cfe121"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/sealen600_1935/inputs/se1935_R2.root.root.json.expansions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/sealen600_1935/inputs/se1935_R2.root.root.json.observation.json",
+      "sha256": "fa529a4891dc71dfb8eab76f61f0386843680a3f9e12d80e60e543bd96865c0c"
+    },
+    {
+      "bytes": 693,
+      "path": "generated/sealen600_1935/inputs/se1935_R2.root.root.json.root.json",
+      "sha256": "78aa6024caa3a4a39958731f7a5c2d3196d68bd6b8fc4f7692c6068842393d92"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/sealen600_1935/inputs/se1935_R2.root.root.json.texts.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1304192,
+      "path": "generated/sealen600_1935/inputs/se1935_R3.root.json",
+      "sha256": "bf610cd58d7e44fd2f74905c2d64388268ad58e87448d0d777dca620b98f4ce7"
+    },
+    {
+      "bytes": 21850,
+      "path": "generated/sealen600_1935/inputs/se1935_R3.root.prefix",
+      "sha256": "d0c24ce497730566cbb30eb8bcb366fd43c3575f8224eacaf8682e224d7609f9"
+    },
+    {
+      "bytes": 1093139,
+      "path": "generated/sealen600_1935/inputs/se1935_R3.root.root.json",
+      "sha256": "f5b6e30040a4c72630a0a1025be94c2995dfea1d9cefecec512b45bc7ebbd7b5"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/sealen600_1935/inputs/se1935_R3.root.root.json.expansions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/sealen600_1935/inputs/se1935_R3.root.root.json.observation.json",
+      "sha256": "fa529a4891dc71dfb8eab76f61f0386843680a3f9e12d80e60e543bd96865c0c"
+    },
+    {
+      "bytes": 695,
+      "path": "generated/sealen600_1935/inputs/se1935_R3.root.root.json.root.json",
+      "sha256": "84fd9f7481ccb13d31af7a26e7f73267e7908260b14424f64601024806855b25"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/sealen600_1935/inputs/se1935_R3.root.root.json.texts.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 9458,
+      "path": "generated/sealen600_1935/packets/EN0-600.mask.json",
+      "sha256": "d0800fb769525a859ca1933b40d8c1b5a9876bd6cefdee6a1650598a12231d2e"
+    },
+    {
+      "bytes": 22491,
+      "path": "generated/sealen600_1935/packets/EN0-600.packet.json",
+      "sha256": "bb8e473c261a9336d2bf5637fd28f10a97e3ce9b7b85653804c332828898249e"
+    },
+    {
+      "bytes": 9458,
+      "path": "generated/sealen600_1935/packets/R1-shuffle.mask.json",
+      "sha256": "8640a4150dc1ff2370848ecfe1dee5bdbe940fc3bf2929a37faf166375852f32"
+    },
+    {
+      "bytes": 22655,
+      "path": "generated/sealen600_1935/packets/R1-shuffle.packet.json",
+      "sha256": "909ee050af962b0434ca1287615623c9beda94f66368e3f0ef5b9eff4f330753"
+    },
+    {
+      "bytes": 9458,
+      "path": "generated/sealen600_1935/packets/R1.mask.json",
+      "sha256": "8640a4150dc1ff2370848ecfe1dee5bdbe940fc3bf2929a37faf166375852f32"
+    },
+    {
+      "bytes": 22655,
+      "path": "generated/sealen600_1935/packets/R1.packet.json",
+      "sha256": "52328e696ede423703a23469329f04e0b3a1410ce660af26f4a6e5fd6fe6bf68"
+    },
+    {
+      "bytes": 9458,
+      "path": "generated/sealen600_1935/packets/R2.mask.json",
+      "sha256": "f4c869eb9166dd5e25c6b55a8a3bfd0374130559dca899cc0d5098ed0cce1ecb"
+    },
+    {
+      "bytes": 22625,
+      "path": "generated/sealen600_1935/packets/R2.packet.json",
+      "sha256": "c44aa9bb6e5873976feb74c4932b0b292ff03d737eab77479f5dd0508a613482"
+    },
+    {
+      "bytes": 9458,
+      "path": "generated/sealen600_1935/packets/R3.mask.json",
+      "sha256": "f6160f348d3c078bb053615ab97dfb26065570dfd8404b975f683c6287809637"
+    },
+    {
+      "bytes": 22488,
+      "path": "generated/sealen600_1935/packets/R3.packet.json",
+      "sha256": "182e9f8740844b093e95655a2e0ae0f1828174d1acfbef00d4c3954575d757d4"
+    },
+    {
+      "bytes": 718385,
+      "path": "generated/sealen600_1935/sources/ctw1873_pg67633.txt",
+      "sha256": "81b0a7be46aa27f3da7d5a8d52c1f495efdbcba35df1e81094010293effc1fe0"
+    },
+    {
+      "bytes": 321331,
+      "path": "generated/sealen600_1935/sources/ctw1873_pg68811.txt",
+      "sha256": "4e91fcc4fe75a73a8f14ab13b6257369a1e8d99bb301156903abac02d3d11f37"
+    },
+    {
+      "bytes": 369963,
+      "path": "generated/sealen600_1935/sources/ctw1873_pg68939.txt",
+      "sha256": "4dbe8378e8efbf9dbd3652e19799fc2dfad4a5004d420c175cbf23c02d28d636"
+    },
+    {
+      "bytes": 269123,
+      "path": "generated/sealen600_1935/sources/ctw1873_pg75347.txt",
+      "sha256": "fa58b90cfd65b6ccb506218ff48ba604feff62a632a995ce3b831533a3c01d69"
+    },
+    {
+      "bytes": 1122503,
+      "path": "generated/sealen600_1935/sources/ctw1873_pg75434.txt",
+      "sha256": "5315ef9966eb062c14f337f9c832d9ff7d4b8f32af4484ad7041b85ee21a6781"
+    },
+    {
+      "bytes": 170176,
+      "path": "generated/sealen600_1935/sources/ctw1873_pg75665.txt",
+      "sha256": "6f335f76cf2161f701fa3086a4a3b7223c9dde13ac86620cb932e0d5cd9cbb18"
+    },
+    {
+      "bytes": 224447,
+      "path": "generated/sealen600_1935/sources/ctw1873_pg75786.txt",
+      "sha256": "44fc37ce18f8fd061cd52b72a8d7c3dd0a4550f4e90c158d0ed3a2f9c331020e"
+    },
+    {
+      "bytes": 9508457,
+      "path": "generated/sealen600_1935/tmp/GUTINDEX.ALL",
+      "sha256": "fe2897cd2509b085bcdae49b5d10f13e2da5c8996e7715d7015bf9589d781014"
+    }
+  ],
+  "status": "RECORDED",
+  "utc": "2026-11-27T16:11:17.053+00:00"
+}

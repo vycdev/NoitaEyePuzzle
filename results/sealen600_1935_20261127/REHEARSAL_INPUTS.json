@@ -1,0 +1,107 @@
+{
+  "awake_seconds": 758.724,
+  "packets": {
+    "EN0-600": {
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/sealen600_1935/packets/EN0-600.mask.json",
+        "sha256": "d0800fb769525a859ca1933b40d8c1b5a9876bd6cefdee6a1650598a12231d2e"
+      },
+      "packet": {
+        "bytes": 22491,
+        "path": "generated/sealen600_1935/packets/EN0-600.packet.json",
+        "sha256": "bb8e473c261a9336d2bf5637fd28f10a97e3ce9b7b85653804c332828898249e"
+      },
+      "supply": {
+        "contested": 0,
+        "copied": 60,
+        "effective": 660,
+        "original": 600,
+        "originally_conflicting": 0,
+        "wrong_copy_cells": []
+      }
+    },
+    "R1": {
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/sealen600_1935/packets/R1.mask.json",
+        "sha256": "8640a4150dc1ff2370848ecfe1dee5bdbe940fc3bf2929a37faf166375852f32"
+      },
+      "packet": {
+        "bytes": 22655,
+        "path": "generated/sealen600_1935/packets/R1.packet.json",
+        "sha256": "52328e696ede423703a23469329f04e0b3a1410ce660af26f4a6e5fd6fe6bf68"
+      },
+      "supply": {
+        "copied": 7,
+        "effective": 607,
+        "original": 600
+      }
+    },
+    "R1-shuffle": {
+      "changed": 241,
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/sealen600_1935/packets/R1-shuffle.mask.json",
+        "sha256": "8640a4150dc1ff2370848ecfe1dee5bdbe940fc3bf2929a37faf166375852f32"
+      },
+      "matched": "R1",
+      "packet": {
+        "bytes": 22655,
+        "path": "generated/sealen600_1935/packets/R1-shuffle.packet.json",
+        "sha256": "909ee050af962b0434ca1287615623c9beda94f66368e3f0ef5b9eff4f330753"
+      },
+      "supply": {
+        "copied": 7,
+        "effective": 607,
+        "original": 600
+      }
+    },
+    "R2": {
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/sealen600_1935/packets/R2.mask.json",
+        "sha256": "f4c869eb9166dd5e25c6b55a8a3bfd0374130559dca899cc0d5098ed0cce1ecb"
+      },
+      "packet": {
+        "bytes": 22625,
+        "path": "generated/sealen600_1935/packets/R2.packet.json",
+        "sha256": "c44aa9bb6e5873976feb74c4932b0b292ff03d737eab77479f5dd0508a613482"
+      },
+      "supply": {
+        "copied": 5,
+        "effective": 605,
+        "original": 600
+      }
+    },
+    "R3": {
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/sealen600_1935/packets/R3.mask.json",
+        "sha256": "f6160f348d3c078bb053615ab97dfb26065570dfd8404b975f683c6287809637"
+      },
+      "packet": {
+        "bytes": 22488,
+        "path": "generated/sealen600_1935/packets/R3.packet.json",
+        "sha256": "182e9f8740844b093e95655a2e0ae0f1828174d1acfbef00d4c3954575d757d4"
+      },
+      "supply": {
+        "copied": 48,
+        "effective": 648,
+        "original": 600
+      }
+    }
+  },
+  "read_minimum": 1007,
+  "rehearsal_rule": "At least two of R1\u2013R3 read, with R1-shuffle keyless.",
+  "schedule": [
+    "R1",
+    "EN0-600",
+    "R2",
+    "R1-shuffle",
+    "R3"
+  ],
+  "solver_cpu_per_case": 1500,
+  "status": "OPENED",
+  "utc": "2026-11-27T15:26:47.727+00:00"
+}

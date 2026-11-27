@@ -1,0 +1,19 @@
+{
+  "catalogue": {
+    "bytes": 9508457,
+    "path": "generated/sealen600_1935/tmp/GUTINDEX.ALL",
+    "sha256": "fe2897cd2509b085bcdae49b5d10f13e2da5c8996e7715d7015bf9589d781014"
+  },
+  "labels": [
+    "R1",
+    "R2",
+    "R3",
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "revision": "d67892f19c8456b91a861272ace71f0971ffcf0b",
+  "rule": "Use the pinned public GUTINDEX.ALL. Take default-English or explicitly English editions from 60000 through 79999, excluding audio and periodicals. Order by ascending SHA-256 of 'Noita/1935/book/<edition>'. Exclude any candidate whose edition number occurs as a standalone integer or with a pg prefix in allowlisted committed provenance on origin/main. Fetch in that order using the 1873 validation rule, then exclude committed title or raw/normalized SHA-256 matches and duplicate normalized books. First seven eligible editions fill R1\u2013R3, P1\u2013P4.",
+  "utc": "2026-11-27T15:21:12.506+00:00"
+}
