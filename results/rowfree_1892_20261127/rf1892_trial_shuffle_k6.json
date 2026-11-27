@@ -1,0 +1,114 @@
+{
+  "awake_seconds": 5061.393,
+  "case": "shuffle",
+  "cpu_seconds": 1503.218971,
+  "grade": null,
+  "key_found": false,
+  "mode": "release",
+  "reader_cpu_seconds": 1502.323148,
+  "released": [
+    22,
+    3,
+    7,
+    24,
+    12,
+    14
+  ],
+  "remaining_awake_seconds": 5738.607,
+  "status": "CPU_CAP",
+  "timing": {
+    "awake_seconds": 1510.189688,
+    "cap_cpu_seconds": 1500,
+    "cpu_seconds": 1502.323148,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1500.000000",
+    "log": {
+      "bytes": 102,
+      "path": "results/rowfree_1892_20261127/generated/shuffle_k6.1795753757219651000.log",
+      "sha256": "bb58ebd5d0fb52c4aa02564edbc9bea27ecd2365832e5bc180c676f00ddf0b15"
+    },
+    "peak_rss_bytes": 4409999360,
+    "reaped": true,
+    "returncode": -27,
+    "status": "CPU_CAP"
+  },
+  "trace": {
+    "cpu_seconds": 1490.83533,
+    "events": [
+      {
+        "cpu_seconds": 6.98577,
+        "phase": "winner-held",
+        "verdict": "UNSAT"
+      }
+    ],
+    "formula": {
+      "calls": 3420,
+      "candidate_keys": 0,
+      "cnf": {
+        "clauses": 7748248,
+        "literals": 22674074,
+        "variables": 648803
+      },
+      "failed_path_clause_sizes": {},
+      "failed_positions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "rejected_suffix_paths": 0,
+      "sat": {
+        "conflicts": 2242350,
+        "decisions": 26922045,
+        "propagations": 4924250342,
+        "restarts": 24994
+      }
+    },
+    "narrowed_candidate_counts": {
+      "12": 1,
+      "14": 1,
+      "22": 1718066,
+      "24": 1281,
+      "3": 4290719,
+      "7": 3237583
+    },
+    "phase": "list-held exact replay",
+    "retained_list_sizes": {
+      "1": 382,
+      "10": 1140,
+      "11": 973,
+      "13": 1011,
+      "15": 1036,
+      "16": 382,
+      "17": 1172,
+      "18": 1322,
+      "19": 645,
+      "2": 382,
+      "20": 775,
+      "21": 1441,
+      "23": 382,
+      "25": 382,
+      "26": 1896,
+      "4": 1215,
+      "5": 382,
+      "6": 382,
+      "8": 805,
+      "9": 1049
+    },
+    "root_candidate_counts": {
+      "12": 5666749,
+      "14": 5626981,
+      "22": 5683339,
+      "24": 5683339,
+      "3": 5693302,
+      "7": 5686660
+    },
+    "status": "SEARCHING"
+  },
+  "utc": "2026-11-27T04:54:27.418+00:00",
+  "witness": null
+}

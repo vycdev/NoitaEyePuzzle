@@ -1,0 +1,3554 @@
+{
+  "awake_seconds": 5381.769,
+  "case": "S2",
+  "cpu_seconds": 315.775069,
+  "grade": {
+    "certified_difference_positions": [],
+    "correct_letters": 1027,
+    "equivalent_letters": [
+      1,
+      5,
+      16,
+      22,
+      23,
+      25
+    ],
+    "raw_wrong": 6,
+    "replay": {
+      "decoded": true,
+      "forward": true,
+      "letters": 1027,
+      "messages": 9,
+      "reverse": true
+    },
+    "status": "equivalence-class key",
+    "truly_wrong": 0,
+    "wrong_letters": []
+  },
+  "key_found": true,
+  "mode": "oracle",
+  "reader_cpu_seconds": 312.026894,
+  "released": [
+    2,
+    3,
+    6,
+    21,
+    24
+  ],
+  "remaining_awake_seconds": 5418.231,
+  "status": "equivalence-class key",
+  "timing": {
+    "awake_seconds": 315.813005,
+    "cap_cpu_seconds": 1500,
+    "cpu_seconds": 312.026894,
+    "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=1500.000000",
+    "log": {
+      "bytes": 102,
+      "path": "results/rowfree_1892_20261127/generated/oracle_S2.1795755271716820000.log",
+      "sha256": "bb58ebd5d0fb52c4aa02564edbc9bea27ecd2365832e5bc180c676f00ddf0b15"
+    },
+    "peak_rss_bytes": 3818536960,
+    "reaped": true,
+    "returncode": 0,
+    "status": "FINISHED"
+  },
+  "trace": {
+    "cpu_seconds": 302.85259,
+    "events": [
+      {
+        "arm": "single-row",
+        "cpu_seconds": 10.76195,
+        "enumerated_product": 1,
+        "freed": [
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "single-row",
+        "cpu_seconds": 11.11637,
+        "enumerated_product": 1,
+        "freed": [
+          8
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "single-row",
+        "cpu_seconds": 11.61455,
+        "enumerated_product": 1,
+        "freed": [
+          11
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "single-row",
+        "cpu_seconds": 12.13419,
+        "enumerated_product": 11,
+        "freed": [
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "single-row",
+        "cpu_seconds": 12.59998,
+        "enumerated_product": 1,
+        "freed": [
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "single-row",
+        "cpu_seconds": 13.04234,
+        "enumerated_product": 1,
+        "freed": [
+          10
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "single-row",
+        "cpu_seconds": 13.5522,
+        "enumerated_product": 15,
+        "freed": [
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "single-row",
+        "cpu_seconds": 14.04008,
+        "enumerated_product": 1,
+        "freed": [
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "single-row",
+        "cpu_seconds": 14.41762,
+        "enumerated_product": 0,
+        "freed": [
+          2
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "single-row",
+        "cpu_seconds": 14.85289,
+        "enumerated_product": 1,
+        "freed": [
+          4
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1156,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 46.65693,
+        "freed": [
+          24,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          419
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 47.13008,
+        "freed": [
+          8,
+          11
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          215
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 47.63603,
+        "freed": [
+          8,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1661,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 48.27223,
+        "freed": [
+          2,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1454,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 48.78173,
+        "freed": [
+          6,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1289,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 49.36479,
+        "freed": [
+          21,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          877,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 49.90084,
+        "freed": [
+          15,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1580,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 50.49934,
+        "freed": [
+          3,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          465
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 50.88228,
+        "freed": [
+          8,
+          14
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          472
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 51.35383,
+        "freed": [
+          8,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 51.87333,
+        "freed": [
+          1,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 52.39111,
+        "freed": [
+          5,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 52.90503,
+        "freed": [
+          16,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 53.42046,
+        "freed": [
+          22,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 53.91393,
+        "freed": [
+          23,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 54.4293,
+        "freed": [
+          25,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          159
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 54.84453,
+        "freed": [
+          8,
+          24
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          821
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 55.26958,
+        "freed": [
+          8,
+          9
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          18
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 55.75591,
+        "freed": [
+          8,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          402
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 56.18935,
+        "freed": [
+          8,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          725
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 56.76215,
+        "freed": [
+          11,
+          24
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1630,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 57.1883,
+        "freed": [
+          2,
+          8
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1454,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 57.53991,
+        "freed": [
+          6,
+          8
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          17,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 57.91236,
+        "freed": [
+          7,
+          8
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          1207
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 58.3469,
+        "freed": [
+          8,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          423
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 58.72272,
+        "freed": [
+          8,
+          15
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1580,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 59.12944,
+        "freed": [
+          3,
+          8
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          506,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 59.75427,
+        "freed": [
+          14,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          26
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 60.22389,
+        "freed": [
+          8,
+          17
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          278
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 60.64234,
+        "freed": [
+          8,
+          12
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          376,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 61.04466,
+        "freed": [
+          4,
+          8
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          300,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 61.69494,
+        "freed": [
+          10,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 62.05258,
+        "freed": [
+          1,
+          8
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 62.40976,
+        "freed": [
+          5,
+          8
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 62.7642,
+        "freed": [
+          8,
+          16
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 63.12068,
+        "freed": [
+          8,
+          22
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 63.4787,
+        "freed": [
+          8,
+          23
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 63.83023,
+        "freed": [
+          8,
+          25
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          581
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 64.27425,
+        "freed": [
+          14,
+          24
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          879,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 64.86996,
+        "freed": [
+          2,
+          11
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1391,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 65.3526,
+        "freed": [
+          6,
+          11
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          295
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 66.0118,
+        "freed": [
+          11,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          123,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 66.58523,
+        "freed": [
+          3,
+          11
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          728
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 67.05154,
+        "freed": [
+          10,
+          24
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          351,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 67.57013,
+        "freed": [
+          9,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          39
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 68.07993,
+        "freed": [
+          4,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 68.57816,
+        "freed": [
+          1,
+          11
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 69.07536,
+        "freed": [
+          5,
+          11
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 69.57351,
+        "freed": [
+          11,
+          16
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 70.07216,
+        "freed": [
+          11,
+          22
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 70.56885,
+        "freed": [
+          11,
+          23
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 71.05425,
+        "freed": [
+          11,
+          25
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          146,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 71.49073,
+        "freed": [
+          2,
+          14
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1214,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 71.92319,
+        "freed": [
+          6,
+          14
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          184,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 72.31602,
+        "freed": [
+          7,
+          14
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          205
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 72.78387,
+        "freed": [
+          14,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          117,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 73.19378,
+        "freed": [
+          3,
+          14
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1664,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 73.72461,
+        "freed": [
+          2,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1459,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 74.15033,
+        "freed": [
+          6,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          245,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 74.61269,
+        "freed": [
+          7,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          793
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 75.14268,
+        "freed": [
+          20,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          585,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 75.67582,
+        "freed": [
+          15,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1578,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 76.19937,
+        "freed": [
+          3,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1335,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 76.72545,
+        "freed": [
+          2,
+          10
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1446,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 77.16249,
+        "freed": [
+          6,
+          10
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          1208
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 77.6546,
+        "freed": [
+          10,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1531,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 78.1789,
+        "freed": [
+          3,
+          10
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          12,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 78.6571,
+        "freed": [
+          14,
+          17
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          6,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 79.06114,
+        "freed": [
+          12,
+          14
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          623
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 79.51438,
+        "freed": [
+          4,
+          14
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 79.98799,
+        "freed": [
+          1,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 80.46078,
+        "freed": [
+          5,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 80.93144,
+        "freed": [
+          16,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 81.41726,
+        "freed": [
+          20,
+          22
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 81.88569,
+        "freed": [
+          20,
+          23
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 82.35239,
+        "freed": [
+          20,
+          25
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 82.79029,
+        "freed": [
+          1,
+          10
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 83.23098,
+        "freed": [
+          5,
+          10
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 83.67264,
+        "freed": [
+          10,
+          16
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 84.08867,
+        "freed": [
+          10,
+          22
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 84.52728,
+        "freed": [
+          10,
+          23
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 84.96681,
+        "freed": [
+          10,
+          25
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          136
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 85.4579,
+        "freed": [
+          2,
+          24
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          759
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 85.93581,
+        "freed": [
+          4,
+          24
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1672,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 86.49056,
+        "freed": [
+          2,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1248,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 86.92738,
+        "freed": [
+          6,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          379,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 87.36928,
+        "freed": [
+          7,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          1038
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 87.91371,
+        "freed": [
+          19,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          824,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 88.38159,
+        "freed": [
+          15,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1577,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 88.89973,
+        "freed": [
+          3,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          935
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 89.37121,
+        "freed": [
+          4,
+          9
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          552,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 89.90644,
+        "freed": [
+          17,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          64
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 90.46656,
+        "freed": [
+          4,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 90.90411,
+        "freed": [
+          1,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 91.34256,
+        "freed": [
+          5,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 91.77888,
+        "freed": [
+          16,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 92.21841,
+        "freed": [
+          19,
+          22
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 92.65384,
+        "freed": [
+          19,
+          23
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 93.09722,
+        "freed": [
+          19,
+          25
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          127
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 93.49194,
+        "freed": [
+          2,
+          6
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          128,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 93.88363,
+        "freed": [
+          6,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          86,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 94.41721,
+        "freed": [
+          2,
+          17
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          4
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 94.94033,
+        "freed": [
+          17,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          74,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 95.43266,
+        "freed": [
+          2,
+          12
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          3
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 95.87876,
+        "freed": [
+          12,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1666,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 96.41517,
+        "freed": [
+          2,
+          4
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          132
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 96.85285,
+        "freed": [
+          4,
+          6
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          946
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 97.27168,
+        "freed": [
+          4,
+          7
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          9,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 97.73777,
+        "freed": [
+          3,
+          12
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          823
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 98.21759,
+        "freed": [
+          4,
+          15
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1580,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 98.7285,
+        "freed": [
+          3,
+          4
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 99.06599,
+        "freed": [
+          1,
+          2
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 99.41288,
+        "freed": [
+          2,
+          5
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 99.78501,
+        "freed": [
+          2,
+          16
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 100.13782,
+        "freed": [
+          2,
+          22
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 100.51578,
+        "freed": [
+          2,
+          23
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 100.90279,
+        "freed": [
+          2,
+          25
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          2,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 101.39549,
+        "freed": [
+          12,
+          17
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          30
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 101.98159,
+        "freed": [
+          4,
+          17
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          254
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 102.41615,
+        "freed": [
+          4,
+          12
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 102.85083,
+        "freed": [
+          1,
+          4
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 103.28654,
+        "freed": [
+          4,
+          5
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 103.71949,
+        "freed": [
+          4,
+          16
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 104.12717,
+        "freed": [
+          4,
+          22
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 104.55974,
+        "freed": [
+          4,
+          23
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 0,
+        "cpu_seconds": 104.9965,
+        "freed": [
+          4,
+          25
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 1,
+        "cpu_seconds": 105.63261,
+        "freed": [
+          17,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 1,
+        "cpu_seconds": 106.15377,
+        "freed": [
+          2,
+          9
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 1,
+        "cpu_seconds": 106.63717,
+        "freed": [
+          3,
+          9
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 1,
+        "cpu_seconds": 107.15267,
+        "freed": [
+          9,
+          12
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 1,
+        "cpu_seconds": 107.57032,
+        "freed": [
+          2,
+          7
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 1,
+        "cpu_seconds": 108.05152,
+        "freed": [
+          2,
+          15
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 1,
+        "cpu_seconds": 108.45434,
+        "freed": [
+          15,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          0,
+          0
+        ],
+        "arm": "two-row-exact",
+        "category": 1,
+        "cpu_seconds": 108.98713,
+        "freed": [
+          7,
+          12
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          17,
+          156
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 109.55172,
+        "freed": [
+          8,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          785,
+          130
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 110.18672,
+        "freed": [
+          11,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          304,
+          165
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 110.78481,
+        "freed": [
+          13,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          779,
+          211
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 111.32504,
+        "freed": [
+          14,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          611,
+          145
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 111.93865,
+        "freed": [
+          20,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1063,
+          162
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 112.55328,
+        "freed": [
+          10,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1427,
+          114
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 113.1087,
+        "freed": [
+          9,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          73,
+          244
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 113.65929,
+        "freed": [
+          18,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          946,
+          185
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 114.22937,
+        "freed": [
+          19,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1001,
+          121
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 114.76539,
+        "freed": [
+          7,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          370,
+          64
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 115.3792,
+        "freed": [
+          11,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          667,
+          29
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 115.99036,
+        "freed": [
+          17,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          295,
+          128
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 116.52068,
+        "freed": [
+          12,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          37,
+          666
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 116.95595,
+        "freed": [
+          8,
+          10
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          495,
+          141
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 117.53694,
+        "freed": [
+          4,
+          26
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          126,
+          637
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 118.2011,
+        "freed": [
+          11,
+          14
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          148,
+          244
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 118.86874,
+        "freed": [
+          11,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          36,
+          545
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 119.48123,
+        "freed": [
+          13,
+          14
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          336,
+          43
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 120.1517,
+        "freed": [
+          13,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          24,
+          7
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 120.94323,
+        "freed": [
+          10,
+          11
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          444,
+          358
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 121.80637,
+        "freed": [
+          10,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          14,
+          1048
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 122.36339,
+        "freed": [
+          13,
+          24
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          715,
+          184
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 122.96973,
+        "freed": [
+          9,
+          11
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1051,
+          15
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 123.5276,
+        "freed": [
+          9,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          419,
+          19
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 124.13719,
+        "freed": [
+          11,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          657,
+          151
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 124.92659,
+        "freed": [
+          11,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          319,
+          23
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 125.63155,
+        "freed": [
+          13,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          98,
+          426
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 126.07332,
+        "freed": [
+          10,
+          14
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          153,
+          621
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 126.82976,
+        "freed": [
+          13,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          254,
+          108
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 127.40955,
+        "freed": [
+          7,
+          11
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          61,
+          661
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 127.95071,
+        "freed": [
+          11,
+          15
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          21,
+          529
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 128.46271,
+        "freed": [
+          20,
+          24
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1649,
+          11
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 129.08859,
+        "freed": [
+          2,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1462,
+          22
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 129.60101,
+        "freed": [
+          6,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          260,
+          12
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 130.09968,
+        "freed": [
+          7,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          19,
+          766
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 130.64838,
+        "freed": [
+          13,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          25,
+          590
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 131.29427,
+        "freed": [
+          13,
+          15
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1580,
+          11
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 131.88639,
+        "freed": [
+          3,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          96,
+          1
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 132.39005,
+        "freed": [
+          9,
+          14
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          216,
+          24
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 133.1529,
+        "freed": [
+          11,
+          17
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          587,
+          33
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 133.81723,
+        "freed": [
+          14,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          680,
+          227
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 134.29768,
+        "freed": [
+          9,
+          10
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          103,
+          111
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 134.93426,
+        "freed": [
+          11,
+          12
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          71,
+          33
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 135.61888,
+        "freed": [
+          13,
+          17
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          738,
+          118
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 136.10622,
+        "freed": [
+          14,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          156,
+          462
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 136.86635,
+        "freed": [
+          4,
+          11
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          24,
+          471
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 137.55727,
+        "freed": [
+          18,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          208,
+          22
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 138.08974,
+        "freed": [
+          12,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          270,
+          57
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 138.71608,
+        "freed": [
+          19,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          241,
+          21
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 139.37877,
+        "freed": [
+          10,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          116,
+          150
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 140.16662,
+        "freed": [
+          10,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          10
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 140.69262,
+        "freed": [
+          1,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          10
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 141.2103,
+        "freed": [
+          5,
+          13
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          10,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 141.73135,
+        "freed": [
+          13,
+          16
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          10,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 142.24918,
+        "freed": [
+          13,
+          22
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          10,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 142.76837,
+        "freed": [
+          13,
+          23
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          10,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 143.28629,
+        "freed": [
+          13,
+          25
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1,
+          721
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 143.74351,
+        "freed": [
+          14,
+          15
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          12,
+          155
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 144.24779,
+        "freed": [
+          18,
+          24
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          119,
+          967
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 144.72928,
+        "freed": [
+          19,
+          24
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          18,
+          13
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 145.20606,
+        "freed": [
+          7,
+          10
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          14,
+          424
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 145.70125,
+        "freed": [
+          10,
+          15
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1098,
+          12
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 146.31643,
+        "freed": [
+          9,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1123,
+          116
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 146.89099,
+        "freed": [
+          9,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          169,
+          34
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 147.45358,
+        "freed": [
+          12,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          471,
+          334
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 148.15854,
+        "freed": [
+          18,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          184,
+          43
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 148.63673,
+        "freed": [
+          4,
+          20
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          27,
+          440
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 149.47777,
+        "freed": [
+          10,
+          17
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          26,
+          226
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 149.97737,
+        "freed": [
+          10,
+          12
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          221,
+          93
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 150.46278,
+        "freed": [
+          4,
+          10
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1,
+          137
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 150.92099,
+        "freed": [
+          3,
+          24
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1656,
+          11
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 151.57017,
+        "freed": [
+          2,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1446,
+          11
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 152.05884,
+        "freed": [
+          6,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          841,
+          33
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 152.64805,
+        "freed": [
+          7,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          12,
+          657
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 153.24923,
+        "freed": [
+          18,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          853,
+          12
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 153.81476,
+        "freed": [
+          15,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1556,
+          11
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 154.41386,
+        "freed": [
+          3,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          141,
+          21
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 155.05695,
+        "freed": [
+          17,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          258,
+          14
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 155.55888,
+        "freed": [
+          12,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          254,
+          126
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 156.05679,
+        "freed": [
+          12,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          479,
+          650
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 156.80191,
+        "freed": [
+          4,
+          19
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          11
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 157.28969,
+        "freed": [
+          1,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          11
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 157.7884,
+        "freed": [
+          5,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          381,
+          11
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 158.28991,
+        "freed": [
+          16,
+          18
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          11,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 158.76554,
+        "freed": [
+          18,
+          22
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          11,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 159.26704,
+        "freed": [
+          18,
+          23
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          11,
+          381
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 159.76487,
+        "freed": [
+          18,
+          25
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1625,
+          90
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 162.82392,
+        "freed": [
+          2,
+          21
+        ],
+        "method": "narrowed prefix replay",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1653,
+          1283
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 166.10486,
+        "freed": [
+          2,
+          3
+        ],
+        "method": "narrowed prefix replay",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          1580,
+          90
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 166.70175,
+        "freed": [
+          3,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "alternatives": [
+          64,
+          1190
+        ],
+        "arm": "two-row-exact",
+        "category": 2,
+        "cpu_seconds": 167.17768,
+        "freed": [
+          4,
+          21
+        ],
+        "method": "native prefix",
+        "verdict": "UNSAT"
+      },
+      {
+        "arm": "exact-radius-and-unrestricted",
+        "cpu_seconds": 167.18819,
+        "verdict": "START"
+      }
+    ],
+    "replay": {
+      "backward": true,
+      "forward": true,
+      "legal": true,
+      "letters": 1027,
+      "messages": 9
+    },
+    "status": "LEGAL_KEY"
+  },
+  "utc": "2026-11-27T04:59:47.796+00:00",
+  "witness": {
+    "bytes": 102403,
+    "path": "results/rowfree_1892_20261127/generated/oracle_S2.reader.json",
+    "sha256": "1c24508cbbc62e7331c585d8813f404bc3c6c436a67b0e08debcd3e97b1cb8b7"
+  }
+}

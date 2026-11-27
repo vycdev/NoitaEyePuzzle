@@ -1,3 +1,24 @@
+<!-- BEGIN_ROWFREE_1892 -->
+## Daily summary — November 27, 2026 UTC, step 1892
+
+We tested whether a practice puzzle reader could work out several moves at the same time.
+It recovered every letter in the first Finnish practice puzzle after six moves were freed.
+A rule based on the puzzle clues found all five wrong moves on one difficult deck and three of four on the other.
+The capped puzzle used its reader allowance without a qualifying read after freeing six moves.
+The supplied-row check did find a key for that puzzle.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| RF1892-PILOT / 1 | Check whether the exact reader can infer all released L1249 moves jointly. | PASS at k = 4 and 6. Both recovered 1,027/1,027 with nine exact replays. [Pilot](../results/rowfree_1892_20261127/rf1892_stage1.json) |
+| RF1892-RANK / 1 | Require all replay-wrong winner rows inside the largest tested release size. | S2 hit 5/5, S3 hit 3/4. [Ranks](../results/rowfree_1892_20261127/rf1892_stage2.json) |
+| RF1892-READ / 1 | Read both capped decks, retain the S1 read and return no key for its shuffle. | MISS. Archived panel 2/4; S3 ineligible. [Outcomes](../results/rowfree_1892_20261127/rf1892_stage3.json) |
+
+| Date and step | Solver and supply | Result | Budget |
+| --- | --- | --- | --- |
+| 2026-11-27, 1892 | 1870 L1249, reader 5abe84da8 with joint release, 600/1,027 letters and 27 sites | Archived panel stayed at 2/4. Ranked release missed. | 1,500 CPU s per reader, 4,868.16 measured CPU s [Receipt](../results/rowfree_1892_20261127/rf1892_tracked_row.json) |
+
+<!-- END_ROWFREE_1892 -->
+
 <!-- BEGIN_FINPANEL_1885 -->
 ## Daily summary — November 27, 2026 UTC, step 1885
 
@@ -37802,3 +37823,72 @@ The English practice deck and its shuffle each finished the two- and three-move 
 | Date and step | Solver and framing | Known letters and reads | Budget |
 | --- | --- | --- | --- |
 | 2026-11-27 · 1889 | Step 1880 joint release, frozen reader `5abe84da8`, L1249 on 83 cards with all 27 sites supplied | 600/1,027, 0/1 English reader attempts, shuffle unresolved | 1,500 CPU s per enumeration and reader, 1,200 per pinned triple, 300 per other sample, 5,641.76 CPU s measured. [Tracked row](../results/jointlong_1889_20261127/jl1889_tracked_row.json) |
+
+<!-- Folded in step 1892 · notes/pending/step1890_IDEAS_ROWS.md · b9d666fb15dca4cb9707cee6ca16060cc4b4ac5791a326bc510e77fb4c90fe48 -->
+
+<!-- BEGIN_EXPOSE_1890 -->
+## Step 1890 · EXPOSE
+
+Oracle-balanced supply yielded no new readable synthetic text. The 480-letter FA pilot exposed every acting row and missed within the frozen budget.
+
+| Tier / step | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 / 1890 | Giving acting move rows adjacent uses should rescue the FA 480-letter miss. | Opened oracle pair-balanced supply with the same W4 menu, floor sites and copy ties. | FA 480 oracle miss. The 360-letter FA shuffle was gated by the pilot miss. [Report](EXPOSE_20261127.md) |
+| 1 / 1890 tracked | 2026-11-27 · opened oracle allocation, 1791 W4 and wr1784@5abe84da8. | 19 starts, 1,100 proposal and 1,500 reader CPU s per deck. | 2268.36 measured CPU s. [Tracked row](../results/expose_1890_20261127/ex1890_TRACKED_ROW.json) |
+
+<!-- END_EXPOSE_1890 -->
+
+<!-- Folded in step 1892 · notes/pending/step1891_IDEAS_ROWS.md · 5767c6c3560f34a433f0d0a5633e61116eece872c78a50f35548b3407a378782 -->
+
+# Step 1891 · Tier 1
+
+The shared opening tree matched the random 480- and 600-letter pair counts with the fewest guessed letters on practice decks and in the Eye estimates. On hard Eye ties any 50 guesses can expose at most 49 distinct adjacent pairs, and the archived reads lined up most closely with the number of fixed cells.
+
+| Tier | Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1 | CRIBWORTH1891 practice exchange rate | Narrow cribs must match random supply in usable transitions. | Five opened W4 decks, 20 random allocations per quota at 360/480/600, three geometry placements and matched no-double shuffles. | **SIGNAL on synthetic supply.** Opening tree reached random-480/600 pair counts at EN 366/499 and FI 377/502. Fixed cells led the ten archived read/miss arms at 0.72 concordance. [Practice](../results/cribworth_1891_20261127/cw1891_STAGE1.json) |
+| 1 | CRIBWORTH1891 Eye reach | A short guessed crib might approach half of random-480. | Revised hard classes replayed on public glyphs. Practice rates translate geometry to estimated pairs. | **NOTHING for short cribs.** At most 49 distinct pairs for any 50 guesses versus random-480 medians of 150.5 EN and 128.5 FI. The tree estimates were 327/397 EN and 324/370 FI at random-480/600. [Eye counts](../results/cribworth_1891_20261127/cw1891_STAGE2.json) |
+
+[Report](CRIBWORTH_20261127.md)
+
+<!-- Folded in step 1892 · notes/pending/step1893_IDEAS_ROWS.md · 82a3cf82e52a3172a599bb7952bc4892c4d172618d0bd3e537293feb671cd3b4 -->
+
+# Step 1893 · Tier 1
+
+The exact toy checks missed the calibration bar, including one six-card English L1249 text that still lost the language ranking at 203 independent letters against a prediction of 46. The 918-class Eye arithmetic is positive for L1249 and W4, but lanes 1–2 still need verified cribs or a narrower move rule to justify an Eye decoding attempt.
+
+| Tier | Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1 | UNICITY1893 toy calibration | The predicted crossing agrees within 1.5× in at least 5/6 cells, with the matched shuffle and free controls. | Frozen 198-case grid, projected replay counts and a second physical count for 69 selected points. | **UNCLEAR for transfer.** 0/6 cells passed. The physical count exhausted 59 points and eight 203-letter endpoints. Two matched shuffles demonstrably required more letters. Every free forecast fell below 203, and the endpoint ranks stayed open. [Toy census](../results/unicity_1893_20261127/un1893_STAGE1.json) · [Exact repeat](../results/unicity_1893_20261127/un1893_SUPPLEMENT.json) |
+| 1 | UNICITY1893 Eye arithmetic | Small moves might fit inside the language redundancy of 918 independent classes. | Count physical key budgets and score held-out public books after applying the tie geometry. | **Positive uncalibrated margins.** L1249 +273 to +1,352 and W4 +185 to +1,285 bits across languages and site settings. Free has about 11,341 key bits against at most 6,547 raw glyph bits. Keep verified cribs or tighten the move rule. [Budget](../results/unicity_1893_20261127/un1893_STAGE2.json) |
+
+[Report](UNICITY_L1249_20261127.md)
+
+<!-- Folded in step 1892 · notes/pending/step1894_IDEAS_ROWS.md · 3517ae4df5414067dc6fd2a0e5ab0e6c02695301c08541f68619bab7cd246335 -->
+
+# Step 1894 · Legal W4 move alternatives
+
+The program found zero legal replacements in 438 single-row checks with the other proposed moves held. The FA reader capped at 480 supplied letters, and an evaluator later verified that the existing menus could reproduce the entire Finnish text.
+
+| Date / tier / step | Hypothesis and test | Result |
+| --- | --- | --- |
+| 2026-11-27 / Tier 1 / 1894 | Widen the 19 W4 start menus on rows with at most four originally supplied adjacent uses, and test the pinned reader on FA at 480. Compare the 1890 oracle mask and keep copied letters as constraints. | NOTHING for single-row widening. 209 frozen and 229 oracle exact counts were zero. FA pilot returned no key in 1,494.03 reader CPU s. FB 480, both 360s, EN1 600 and the matched FA shuffle were gated. [Report](ALTMENU_20261127.md) |
+| 2026-11-27 / Tier 1 / 1894 diagnosis | Check whether the original rankings already contain a jointly legal set of moves. Grade by nine-message replay with the planted answer available only to the evaluator. | The original menu union contains a 1,027/1,027 key. Replacing rows 3, 6, 9 and 17 together also reproduced all nine messages with the other selected rows held. Outcome (b) for the menu union supplied to the reader. Zero recovery credit. [Witness](../results/altmenu_1894_20261127/am1894_MENU_WITNESS.json) |
+
+| UTC date | Step | Solver and menu | Allocation | Known letters and result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-27 | 1894 · OPENED | 1791 W4, `wr1784@5abe84da8`, supplied floor sites, 1876 copy ties, 19 starts, single-row alternatives on weak rows | 1887 frozen, 1890 oracle diagnosis | FA 480 original / 577 effective, no key at cap, no added moves. Later readers gated. | 1,500 proposal and 1,500 reader CPU s per deck, 12,000 total, two workers. 3,215.45 CPU s measured through closeout. [Tracked row](../results/altmenu_1894_20261127/am1894_TRACKED_ROW.json) |
+
+<!-- Folded in step 1892 · notes/pending/step1895_IDEAS_ROWS.md · ac51a9e6a32aeefb945055fc8958343a672e89ec10c8b49f0b3680fd3dae21d6 -->
+
+# Step 1895 · Tier 1
+
+The old English L1249 loss came from a differently patterned text, and an exact six-card check found the same type of loss in a fresh Finnish plant even after enforcing the no-double rule and removing the narrow families' identity row. Free moves failed to separate in enough Finnish pairs, so the Eye margin remains uncalibrated and lanes 1–2 still need verified cribs or an independently justified narrower move rule.
+
+| Tier | Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1 | UNISCALE1895 ambiguity diagnosis | Counting distinct texts and enforcing the guard explains the old long-dose loss. | Eight exact replays, three recovered pair classifications and three known-key round trips. | The old English L1249 natural winner changes the letter pattern and beats the plant by 3.44 bits. No guard-valid key exists for either text, and same-text keys contribute zero at the checked endpoints. A numerical reporting error limited pair classification to 3 of 198 selected endpoints. [Replay](../results/uniscale_1895_20261127/us1895_STAGE0.json) · [Diagnosis](../results/uniscale_1895_20261127/us1895_STAGE1.json) |
+| 1 | UNISCALE1895 guarded ladder | Free moves and a matched letter shuffle cross later than the narrow law, followed by stable deck-size ratios. | Frozen six-card pilot with 24 cases and 3,104 exact prefix ranks. | **UNCLEAR for transfer.** Free separated in 2/3 English and 1/3 Finnish pairs, shuffles in 3/3 and 2/3. A fresh Finnish natural plant lost at 203 under each family, so sizes 7–9 stayed closed. [Pilot](../results/uniscale_1895_20261127/us1895_PILOT.json) |
+| 1 | UNISCALE1895 Eye handoff | L1249 or W4 retains a positive margin at 918 classes under the six-card correction. | Pessimistic 1.833× finite crossing multiplier with separate right-censor and naming sensitivities. | Withholding sites makes both Finnish margins negative across all estimates, and other ranges straddle zero. No tested move rule establishes a positive margin. Lanes 1–2 should continue with verified cribs. About 767 effective key bits is the all-range target for an independent narrower rule under this finite scenario. [Arithmetic](../results/uniscale_1895_20261127/us1895_STAGE3.json) |
+
+[Report](UNISCALE_20261127.md)
