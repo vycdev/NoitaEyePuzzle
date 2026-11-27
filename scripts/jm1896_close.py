@@ -93,7 +93,7 @@ def arm_table(rollup, protocol):
                 cpu.append(f'{name} {arm["cpu_seconds"]:.2f}')
                 if arm["grade"] and "correct" in arm["grade"]:
                     correctness.append(f'{arm["grade"]["correct"]}/1,027')
-            desc.append(f"{name} {label}")
+            desc.append(f"{name} · {label}")
         verdict = "; ".join(desc) if desc else RESULT_LABELS[rec["status"]]
         rows.append(f"| {tag} | {quota} | {verdict} | {', '.join(correctness) or '—'} | "
                     f"{', '.join(cpu) or '—'} |")
@@ -107,10 +107,10 @@ def write_report(rollup, protocol, fa, tracked, close, decision_text, following)
     membership = fa["evaluator_only_membership"]
     toy = stage0["toys"]
     if rollup["shuffle-480"]["statuses"]:
-        shuffle = "; ".join(f"{name} {RESULT_LABELS[status].lower()}"
-                            for name, status in rollup["shuffle-480"]["statuses"].items()) + "."
+        shuffle = " ".join(f"Arm {name} result was {RESULT_LABELS[status].lower()}."
+                           for name, status in rollup["shuffle-480"]["statuses"].items())
     else:
-        shuffle = RESULT_LABELS[rollup["shuffle-480"]["status"]] + "."
+        shuffle = "Shuffle status was " + RESULT_LABELS[rollup["shuffle-480"]["status"]].lower() + "."
     result_dir = "../results/jointmenu_1896_20261127"
 
     def link(label, title):
@@ -131,7 +131,8 @@ def write_report(rollup, protocol, fa, tracked, close, decision_text, following)
         "The known key recovered and re-encrypted all 1,027 letters across nine messages. "
         f'[Step 1894](ALTMENU_20261127.md) · {link("STAGE0_START", "Ledger review")} · '
         f'{link("FA_MENUS", "Proposal replay and sizing")}', "",
-        "| Arm | Domain sizes by letter index 0–26 | Product | Evaluator witness |", "",
+        "| Arm | Domain sizes by letter index 0–26 | Product | Evaluator witness |",
+        "| --- | --- | --- | --- |",
     ]
     for name, arm in zip(("A", "B"), (ca, cb), strict=True):
         label = "Exact-text key" if membership[name]["status"] == "EXACT_TEXT_WITNESS" else "Unconfirmed"
@@ -156,7 +157,8 @@ def write_report(rollup, protocol, fa, tracked, close, decision_text, following)
         f'and disabled propagation comparisons on 40 tiny cases agreed with exhaustive replay. '
         f'{link("STAGE0", "Toy and sizing receipts")}', "",
         f'The separate 83-card sizing puzzle left {sum(stage0["capacity_toy"]["remaining_sizes"]):,} '
-        f'choices across all 27 rows after prefix propagation. The freeze admitted arm(s) '
+        f'choices across all 27 rows after prefix propagation. The freeze admitted '
+        f'{"arm" if len(protocol["arms"]) == 1 else "arms"} '
         f'{", ".join(protocol["arms"])}. Commit `{freeze["revision"][:12]}` reached origin before '
         "the first FA solver call. It pins the solver, deck and mask digests, menu order, weak-row rule, "
         "budgets and 1887 Check A. "
@@ -178,10 +180,11 @@ def write_report(rollup, protocol, fa, tracked, close, decision_text, following)
                 grade = arm["grade"]
                 msg = (f'Arm {arm_name} on {tag} certified {grade["certified"]} differing letters and '
                        f're-encrypted all {grade["replay"]["messages"]} messages in independent replay.')
+            elif stats.get("reason") == "incompatible known-prefix glyph routes":
+                msg = f"Known-prefix glyph routes proved arm {arm_name} keyless on {tag} before any SAT calls."
             else:
-                msg = (f'Arm {arm_name} on {tag} recorded {stats.get("conflicts", 0):,} conflicts in its '
-                       f'last ranking tier or full-menu solve. The recorded reason was '
-                       f'{stats.get("reason", arm["status"])}.')
+                msg = (f'Arm {arm_name} on {tag} recorded {stats.get("conflicts", 0):,} SAT conflicts '
+                       f'and returned {stats.get("reason", arm["status"])}.')
             propagated = stats.get("propagation")
             if propagated:
                 final = propagated[-1]
@@ -207,14 +210,13 @@ def write_report(rollup, protocol, fa, tracked, close, decision_text, following)
             "The diagnostic starts and union files remain available for audit.")
     lines.extend([
         "## Scope and retention", "",
-        f'Total measured task CPU through Stage 4 was {close["cumulative_cpu_seconds"]:.2f} seconds. '
+        f'Total measured task CPU through Stage 4 was {close["cumulative_cpu_seconds"]:,.2f} seconds. '
         f'Solver trials used {tracked["solver_cpu_seconds"]:.2f} CPU seconds. The Stage 4 checkpoint '
-        f'landed at {close["awake_seconds"]:.2f} awake seconds. This opened study earns zero owner-gate '
+        f'landed at {close["awake_seconds"]:,.2f} awake seconds. This opened study earns zero owner-gate '
         "credit. Only synthetic data was used. "
         f'{link("STAGE4", "Accounting")}', "",
         f'{held} The ignored `generated/jointmenu_1896/` directory holds '
-        f'{kept["bytes_after"] / (1 << 20):.1f} MiB. '
-        f'Removed {kept["bytes_removed"]:,} bytes after recording the receipts.', "",
+        f'{kept["bytes_after"] / (1 << 20):.1f} MiB.', "",
         "| UTC date | Step | Solver and menu | Allocation | Known letters and result | Budget |",
         "| --- | --- | --- | --- | --- | --- |",
         tracked["markdown"], "",
