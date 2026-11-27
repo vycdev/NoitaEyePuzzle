@@ -561,7 +561,11 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 152. **TRAILER step 1960 — neither first-occurrence checksum predicts the Eye bodies' final glyphs.** The two frozen header-stripped variants, with zero-based or one-based weights, each scored **0/9** versus the required **9/9**. Each passed **20/20** practice plants and rejected **20/20** of each W4, Separator16 and matched terminal-redraw control, with all 18 published windows, the opening forks and zero doubles preserved. The exact discovery-list upper tail was **1.000** against a **.005** per-variant notable-match bar. The family upper tail over **999** matched endpoint redraws was also **1.000**. The single exploratory reading yielded no readable text. [Report](TRAILER_20261128.md) · [Practice](../results/trailer_1960_20261128/STAGE1.json) · [Eye receipt](../results/trailer_1960_20261128/STAGE2.json)
 
+153. **MARKEDCARDS step 1961 — the fixed-identity test stopped at the W4 power pilot.** With the frame stripped and the body clock starting at zero, count distinct glyphs seen at one clock in one body and the next clock in a different body. A common advance with non-adjacent fixed readers requires each such glyph to be marked. On **50** matched synthetic sheets per control, medians were **21 Separator16, 15 W4, 21 physical sites**, and **43/50, 21/50, 43/50** exceeded 16. The rule required every median to exceed 16. The marked-card practice gate and Eye reading stayed closed, and the 16-identity law remains unresolved. No readable text appeared. [Report](MARKEDCARDS_20261128.md) · [Pilot](../results/markedcards_1961_20261128/STAGE0.json)
+
 ## Constraints for the solver lanes
+
+- **MARKEDCARDS1961, lanes 1–2.** Leave the fixed-identity width unresolved. The gated comparison supplies no required marked glyphs or lower bound. [Fact 153 hand-off](../results/markedcards_1961_20261128/STAGE3.json)
 
 - **TRAILER1960, lanes 1–2.** Exclude both frozen first-occurrence checksum trailer formulas. [Fact 152 receipt](../results/trailer_1960_20261128/STAGE2.json)
 

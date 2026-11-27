@@ -1,0 +1,23 @@
+{
+  "status": "CLOSED_AT_PILOT",
+  "utc": "2026-11-27T22:26:01.699267+00:00",
+  "awake_seconds": 384.698,
+  "research_cpu_seconds": 8.9826,
+  "free_bytes": 112230400000,
+  "stage0": "FAIL: W4 median 15 against a strictly greater than 16 rule",
+  "stage1": "GATED: no plant/control gate draws or extra round trips",
+  "stage2": "GATED: no Eye count or tail",
+  "stage3": "HANDOFF: no Eye-derived constraint",
+  "raw_eye_reads": 0,
+  "readable_text": false,
+  "one_worker": true,
+  "retained_checker": "scripts/mk1961_checker.py",
+  "retained_seeds": "RULE.json",
+  "retained_synthetic_template": {
+    "path": "generated/template.json",
+    "bytes": 15353,
+    "sha256": "3ae65154d7e213cb7b1cb8fc0206d75a2fdd59eda68f83c4fa672cddab553689",
+    "regeneration": "build_template(frame(), tick) in mk1961_practice.py with the frozen profile seeds"
+  },
+  "shortlist_preserved": true
+}
