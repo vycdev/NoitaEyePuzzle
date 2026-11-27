@@ -110,7 +110,7 @@ def load_books(split, read, pin):
         audit = dict(book=edition, split=split, raw=raw_pin, normalized_chars=len(text),
                      normalized_sha256=sha256(text.encode()).hexdigest(), prior_panels=prior_panels,
                      blocked_1875_units=len(old_tree_ranges), blocked_1877_intervals=len(old_phrase_ranges),
-                     blocks=old_tree_ranges + old_phrase_ranges)
+                     blocks=[list(span) for span in old_tree_ranges + old_phrase_ranges])
         books.append(Book(number, text, tuple(audit["blocks"]), audit))
     return books
 
