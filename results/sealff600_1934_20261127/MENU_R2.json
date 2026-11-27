@@ -1,0 +1,275 @@
+{
+  "awake_seconds": 3807.759,
+  "choices": {
+    "arms": {
+      "A": {
+        "input": {
+          "bytes": 3570331,
+          "path": "generated/sealff600_1934/inputs/jm1896_R2.menu-A.json",
+          "sha256": "842b753a50f21d094cb493969ec48b625ca35c34d08f626c82bf3ded0edb35e3"
+        },
+        "product": 88012110541154189575680000,
+        "sizes": [
+          1,
+          374,
+          332,
+          330,
+          1,
+          374,
+          332,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          374,
+          1,
+          1,
+          1,
+          1,
+          332,
+          1,
+          332,
+          1119,
+          375,
+          1
+        ]
+      },
+      "B": {
+        "input": {
+          "bytes": 13566811,
+          "path": "generated/sealff600_1934/inputs/jm1896_R2.menu-B.json",
+          "sha256": "b9d84b0a93f51d97d02cd91d89f21d08c5de1423b0536677a720d5798c83f385"
+        },
+        "product": 714079907866846150291271759040837619228932557857765471614821990400000000,
+        "sizes": [
+          1,
+          374,
+          332,
+          330,
+          749,
+          374,
+          332,
+          589,
+          782,
+          849,
+          606,
+          550,
+          780,
+          492,
+          744,
+          823,
+          374,
+          944,
+          769,
+          810,
+          939,
+          332,
+          744,
+          332,
+          1119,
+          375,
+          861
+        ]
+      }
+    },
+    "weakness": {
+      "adjacent_uses": [
+        77,
+        0,
+        0,
+        0,
+        38,
+        0,
+        0,
+        23,
+        59,
+        7,
+        32,
+        49,
+        11,
+        43,
+        21,
+        17,
+        0,
+        9,
+        37,
+        35,
+        47,
+        0,
+        5,
+        0,
+        1,
+        0,
+        80
+      ],
+      "flagged": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        16,
+        21,
+        23,
+        24,
+        25
+      ]
+    }
+  },
+  "proposal_cpu_seconds": 1100,
+  "rejection": {
+    "cpu_is_lower_bound": true,
+    "cpu_seconds": 1100,
+    "rejected_output": {
+      "bytes": 3359809,
+      "path": "generated/sealff600_1934/solve/R2.start00.json",
+      "sha256": "9a5f3f3725770c64023c6e8dd89e5f96898bf55525be61664ed53444224d6646"
+    },
+    "status": "PROPOSAL_CPU_CAP",
+    "timing": {
+      "details": "The inherited reaping assertion recorded that total CPU exceeded the 1100-second cap. Its exact final timing was lost when the batch raised.",
+      "status": "FINISHED_OVER_CAP"
+    }
+  },
+  "root_cpu_seconds": 8.636214,
+  "selection": {
+    "hits": 628,
+    "index": 18,
+    "loss": 0.047897402199418466,
+    "proposal": {
+      "bytes": 3359810,
+      "path": "generated/sealff600_1934/solve/R2.start18.json",
+      "sha256": "493c015dd9c0f92de63f7af84599d4c918a94cc51c31e125031a5cdb19957757"
+    },
+    "soft": {
+      "bytes": 1489186,
+      "path": "generated/sealff600_1934/solve/R2.start18.npz",
+      "sha256": "f7c95db3f1dbb8effdbdb71e7ea395f3c867308e75729bd023597cc24f2449c4"
+    },
+    "timing": {
+      "awake_seconds": 27.628549,
+      "cap_cpu_seconds": null,
+      "cpu_seconds": 26.484905,
+      "footprint_confirmed": true,
+      "footprint_limit_bytes": 5368709120,
+      "free_bytes_before": 120422400000,
+      "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=work-count",
+      "log": {
+        "bytes": 101,
+        "path": "generated/sealff600_1934/logs/R2.start18.1795792846782446000.log",
+        "sha256": "ddfd76695789758995e1fc40b8ee22e36bc3cbba5eebf477b75c25d0ded7de73"
+      },
+      "peak_rss_bytes": 339394560,
+      "peak_sampled_lifetime_footprint_bytes": 298533632,
+      "peak_sampled_threads": 1,
+      "reaped": true,
+      "returncode": 0,
+      "status": "FINISHED"
+    },
+    "trace": {
+      "bytes": 606,
+      "path": "generated/sealff600_1934/solve/R2.start18.trace.json",
+      "sha256": "7a3ba79fdb5ffe0327980d3f0da424614115e6c3b5e3e20ac8a0058cf6f9e9cc"
+    }
+  },
+  "starts": 18,
+  "starts_metrics": [
+    {
+      "hits": 628,
+      "index": 16,
+      "loss": 0.07278454523899155
+    },
+    {
+      "hits": 628,
+      "index": 17,
+      "loss": 0.047950403471499974
+    },
+    {
+      "hits": 628,
+      "index": 18,
+      "loss": 0.047897402199418466
+    },
+    {
+      "hits": 615,
+      "index": 13,
+      "loss": 0.05476911492565275
+    },
+    {
+      "hits": 294,
+      "index": 11,
+      "loss": 1.115815082003689
+    },
+    {
+      "hits": 624,
+      "index": 10,
+      "loss": 0.01036519522858985
+    },
+    {
+      "hits": 624,
+      "index": 12,
+      "loss": 0.012928646335761206
+    },
+    {
+      "hits": 624,
+      "index": 15,
+      "loss": 0.035731516336432435
+    },
+    {
+      "hits": 312,
+      "index": 14,
+      "loss": 1.05031133871886
+    },
+    {
+      "hits": 615,
+      "index": 9,
+      "loss": 0.06108395303890055
+    },
+    {
+      "hits": 373,
+      "index": 8,
+      "loss": 0.9976654566585268
+    },
+    {
+      "hits": 272,
+      "index": 7,
+      "loss": 1.1359130184945145
+    },
+    {
+      "hits": 272,
+      "index": 6,
+      "loss": 1.1225309999143942
+    },
+    {
+      "hits": 272,
+      "index": 5,
+      "loss": 1.1097349926627702
+    },
+    {
+      "hits": 272,
+      "index": 4,
+      "loss": 1.0989455208327066
+    },
+    {
+      "hits": 272,
+      "index": 3,
+      "loss": 1.1054394310649427
+    },
+    {
+      "hits": 274,
+      "index": 2,
+      "loss": 1.1108619577905614
+    },
+    {
+      "hits": 274,
+      "index": 1,
+      "loss": 1.1045769181630134
+    }
+  ],
+  "status": "PROPOSAL_CPU_CAP",
+  "utc": "2026-11-27T16:00:24.778+00:00"
+}

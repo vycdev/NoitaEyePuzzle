@@ -14639,6 +14639,29 @@
           "path": "results/sparseframe_1919_20261127/sf1919_TRACKED_ROW.json"
         }
       ]
+    },
+    {
+      "id": "sealed-finnish-w4-600-1934",
+      "parent": "tc-k0-unpowered-1234",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Frozen Finnish W4 readers at 600 known letters",
+      "entryCondition": "Verify both readers on the opened FB-600 packet, then test two fresh rehearsal decks and a matched shuffle.",
+      "rule": "Use the frontier-first reader with up to 1000 CPU seconds, then arm A only after a scoped keyless proof, within 1500 solver CPU seconds total. Require exact re-encryption, a certified text with at least 98% agreement, and a 3 of 4 sealed pass with four keyless shuffles and zero wrong keys.",
+      "observed": "Both readers passed the archived FB-600 replay. Both new rehearsal decks capped on the 19th proposal start before reaching a reader. The matched shuffle was proved keyless in 80.056 solver CPU seconds. The opened oracle constructed exact replay witnesses from both partial menus. The sealed panel stayed gated and the tracked count remains 720.",
+      "description": "Tests whether the known-letter benchmark moves from 720 to 600 on fresh sealed Finnish W4 practice decks.",
+      "limits": "Synthetic calibration with supplied letter-reading sites and copied-letter constraints. Zero Eye-input or owner recovery-gate credit.",
+      "next": "Freeze an 18-start proposal rule and test it on the two retained rehearsal decks and their matched shuffle.",
+      "evidence": [
+        {
+          "label": "Step 1934 report",
+          "path": "notes/SEALFF600_20261127.md"
+        },
+        {
+          "label": "Tracked result",
+          "path": "results/sealff600_1934_20261127/TRACKED_ROW.json"
+        }
+      ]
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",

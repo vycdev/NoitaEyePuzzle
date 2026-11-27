@@ -1,3 +1,67 @@
+<!-- BEGIN_SEALFF600_1934 -->
+
+## Daily summary — November 27, 2026 UTC, step 1934
+
+Two readers recovered readable Finnish from an older practice puzzle with six hundred letters supplied.
+On two fresh practice puzzles, building the lists of card moves exceeded the allotted time.
+The readers proved that the shuffled practice puzzle had no key among the allowed choices.
+The larger sealed test stayed closed because neither fresh practice puzzle reached a reader.
+The next test will try the shorter move lists on the same practice puzzles.
+
+| Step / tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1934 intake / 1 | Both frozen readers can read the archived Finnish deck with 600 supplied letters. | Match the frozen assets and all 19 proposal scores, then replay with each reader. | **PASS.** Frontier-first read 1,017/1,027 in 63.114 solver CPU s and arm A read 1,020/1,027 in 22.488 s. Both replayed all nine messages exactly. [Intake](../results/sealff600_1934_20261127/ARCHIVE_REPLAY.json) |
+| 1934 rehearsal / 1 | At least one fresh Finnish deck reads with 600 direct letters, and the matched shuffle gives no key. | Run the frozen 19-start preparation and the frontier-first portfolio under shared CPU limits. | **NOTHING at the gate.** Both decks admitted 18/19 starts and exceeded 1,100 preparation CPU s. The shuffle proved keyless in 80.056 solver CPU s. The opened oracle replayed both exact texts from the partial menus. [Decisions and oracle](../results/sealff600_1934_20261127/STAGE1.json) |
+| 1934 sealed / 1 | The portfolio reads at least three fresh decks and leaves four shuffles keyless. | Open the four-deck sealed panel after a rehearsal pass. | **UNTESTED.** The rehearsal failed at 0/2. No sealed decks or controls were evaluated. The tracked number stays at 720 supplied letters. [Tracked row](../results/sealff600_1934_20261127/TRACKED_ROW.json) |
+
+[Report](SEALFF600_20261127.md)
+
+<!-- END_SEALFF600_1934 -->
+
+<!-- Folded in step 1934 · notes/pending/step1930_IDEAS_ROWS.md · 9d64c8f9206af65896fce5ccb0f030aa9eb2c441af8e28c95aa003d5877167c4 -->
+
+## Step 1930 · Incremental W4 move frontiers
+
+The unchanged frontier reader read 0 of four reopened Finnish practice decks at 480 supplied letters. The cached reader finished the English 600-letter practice deck, and the two readers together read 0 of the four Finnish decks.
+
+| Tier / step | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 / 1930 opened | The frontier-first reader transfers to the four Finnish 480 decks missed in step 1902. | Run pinned v1 on each original packet and shuffle. | UNCLEAR · 0/4 reads with v1. [Report](FRONTIERS_20261127.md) |
+| 1 / 1930 opened | Incremental exact frontiers make EN1-600 tractable. | Filter saved move sets after every binding and check full replay. | SIGNAL · The cache gate passed. 1/1 frozen reads. [Report](FRONTIERS_20261127.md) |
+
+| UTC date | Step | Solver | Known letters and result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1930 · opened | ff1926-v1 and cached ff1930-v2 | Finnish 480 0/4, 4/4 matched controls keyless. English 600 1/1 frozen reads. | 1,500 solver CPU s/case |
+
+<!-- Folded in step 1934 · notes/pending/step1933_IDEAS_ROWS.md · 0abcf67a8158e82cf190cef7b34d98ccec0076e3dbae1642bff5becda5b67c95 -->
+
+# Step 1933 · Soft window ties
+
+Neither soft preferences nor four-glyph end trimming produced a read in the frozen pilot. The unchanged reader recovered all 1,027 letters on the new FA draw at 240 supplied letters, and its matched shuffle was keyless.
+
+| UTC date / tier / step | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2026-11-27 / Tier 1 / 1933 GP | Relabelled-window pairs can guide exact search without excluding the plant. | Prefer events with bound window partners and try their letters first. Use true moved positions and reader sites with the reset withheld. | **NOTHING within budget.** FA-240 R1 and FB-160 R1 both capped at 300 CPU s, with 48/918 and 44/918 verified events. |
+| 2026-11-27 / Tier 1 / 1933 GI | Trimming false edge pairs makes hard window ties useful below the G floor. | Freeze the shallowest error-free symmetric trim from FA's 1929 audit, then run the same pilot. | **NOTHING within budget.** Four glyphs on either side retained 217/217 correct pairs on FA and 255/256 on FB. Both decisions capped at 300 CPU s. |
+| 2026-11-27 / Tier 1 / 1933 G fallback | An independently drawn 240-letter selection can clear the no-ties reader on FA. | Replay frozen G once on R3 and check a matched shuffle. | **COMPLETE, synthetic only.** 1,027/1,027 and nine exact re-encryptions in 0.791 CPU s. Shuffle keyless. FA's shared historical floor remains 360 after the R1 cap. |
+| 2026-11-27 / Tier 1 / 1933 Eye count | The same window detector and trim give a measurable public tie supply. | Count unique window pairs and cells with the frozen rule across the nine public bodies and two synthetic controls. | **COMPLETE, count only.** The 18 Eye windows give 365 raw pairs over 363 cells and 269 trimmed pairs over 283 cells. FA and FB retain 217 and 256 pairs. |
+
+[Report](SOFTTIES_20261127.md) · [Receipts](../results/softties_1933_20261127)
+
+<!-- Folded in step 1934 · notes/pending/step1936_IDEAS_ROWS.md · c24a192210e5dac3df282dbd86a47e5620a7940951f485cc99e856235b4babce -->
+
+# Step 1936 · Prefix release at 480
+
+The frozen reader again read the FA control and rejected S3 at the prefix menus. The four-deck oracle test could not start because the planted Finnish states had been relocked, so prefix release remains untested.
+
+| UTC date / tier / step | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2026-11-27 / Tier 1 / 1936 intake | The pinned reader reproduces its Finnish control and restricted-prefix failure. | Verify the frozen sources and both binaries, replay a known key and rerun FA-480 and S3. | **COMPLETE.** FA read 1,026/1,027 with nine exact re-encryptions in 55.522 CPU s. S3 was keyless at all three prefix cutoffs in 1.929 CPU s. |
+| 2026-11-27 / Tier 1 / 1936 oracle | A planted prefix state may let the frozen reader finish a Finnish 480 deck. | Run the oracle split at 300 CPU s per case after checking the archived menus and withheld cells. | **UNCLEAR.** The relocked evaluator denied read access. Zero of four oracle attempts launched. The audit verified two forced dropped letters in S2 and one in S3. |
+| 2026-11-27 / Tier 1 / 1936 tracked number | Releasing conflict rows while retaining withheld letters may transfer to opened and fresh Finnish 480 decks. | Require at least two oracle reads before building and freezing the replacement stage. | **UNTESTED.** No stage 3 runs. The prior opened Finnish 480 result remains 0/4 with 4/4 shuffles keyless. |
+
+[Report](PREFIXREL_20261127.md) · [Receipts](../results/prefixrel_1936_20261127)
+
 <!-- BEGIN_JOINTSTALL_1932 -->
 
 ## Daily summary — November 27, 2026 UTC, step 1932

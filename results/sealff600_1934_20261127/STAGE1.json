@@ -1,0 +1,244 @@
+{
+  "awake_seconds": 3913.49,
+  "decisions": {
+    "R1": {
+      "bytes": 798,
+      "path": "results/sealff600_1934_20261127/DECISION_R1.json",
+      "sha256": "e07c64f5bf41c0988b129eef8b72be15ba7c371a7d448b9bca2615bd886f228b"
+    },
+    "R1-shuffle": {
+      "bytes": 13555,
+      "path": "results/sealff600_1934_20261127/DECISION_R1-shuffle.json",
+      "sha256": "a44850695854fb84ceb80be9a7dcbf23d19a5fb61251007320ba41d7cad8301c"
+    },
+    "R2": {
+      "bytes": 798,
+      "path": "results/sealff600_1934_20261127/DECISION_R2.json",
+      "sha256": "44e4ab9e0eb757227028c7354f3864880fd98fcc02d7bd92bf3896a837aa3d27"
+    }
+  },
+  "reads": 0,
+  "scores": {
+    "R1": {
+      "correct_letters": null,
+      "found": false,
+      "oracle": {
+        "arm_a_missing": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "completed_starts": 18,
+        "frontier_fixed": null,
+        "frontier_prefix_ladder": [],
+        "held_wrong": [],
+        "menu_complete": false,
+        "menu_membership": {
+          "A": {
+            "changed_planted_rows": [
+              1,
+              2,
+              5,
+              6,
+              16,
+              22,
+              23,
+              25
+            ],
+            "replay": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "sha256": "c721dfd4cb28137678f6b6815b33d7f33fb7f6db1d1270b9d95c04293d9fdd72",
+            "status": "EXACT_TEXT_WITNESS"
+          },
+          "B": {
+            "changed_planted_rows": [
+              1,
+              2,
+              5,
+              6,
+              16,
+              22,
+              23,
+              25
+            ],
+            "replay": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "sha256": "c721dfd4cb28137678f6b6815b33d7f33fb7f6db1d1270b9d95c04293d9fdd72",
+            "status": "EXACT_TEXT_WITNESS"
+          }
+        },
+        "no_single_row_replay_in_arm_a": [],
+        "no_single_row_replay_in_union": [],
+        "one_row_scope": "Planted reset, text and other rows fixed across complete messages.",
+        "selected": {
+          "equivalent_letters": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "raw_wrong": 8,
+          "truly_wrong": 0,
+          "wrong_letters": []
+        },
+        "union_missing": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ]
+      },
+      "read": false,
+      "reader": null,
+      "replay": null,
+      "solver_cpu_seconds": 0,
+      "status": "PROPOSAL_CPU_CAP",
+      "wrong_key": false
+    },
+    "R1-shuffle": {
+      "correct_letters": null,
+      "found": false,
+      "keyless": true,
+      "reader": "1896 arm A",
+      "replay": null,
+      "solver_cpu_seconds": 80.056337,
+      "status": "PROVED_KEYLESS"
+    },
+    "R2": {
+      "correct_letters": null,
+      "found": false,
+      "oracle": {
+        "arm_a_missing": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          16,
+          21,
+          23,
+          24,
+          25
+        ],
+        "completed_starts": 18,
+        "frontier_fixed": null,
+        "frontier_prefix_ladder": [],
+        "held_wrong": [],
+        "menu_complete": false,
+        "menu_membership": {
+          "A": {
+            "changed_planted_rows": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              16,
+              21,
+              23,
+              24,
+              25
+            ],
+            "replay": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "sha256": "ba7de3975a85f1f0c69015a702ff08af5a5232881336ee0c443cafc637c999f4",
+            "status": "EXACT_TEXT_WITNESS"
+          },
+          "B": {
+            "changed_planted_rows": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              16,
+              21,
+              23,
+              24,
+              25
+            ],
+            "replay": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "sha256": "ba7de3975a85f1f0c69015a702ff08af5a5232881336ee0c443cafc637c999f4",
+            "status": "EXACT_TEXT_WITNESS"
+          }
+        },
+        "no_single_row_replay_in_arm_a": [],
+        "no_single_row_replay_in_union": [],
+        "one_row_scope": "Planted reset, text and other rows fixed across complete messages.",
+        "selected": {
+          "equivalent_letters": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            16,
+            21,
+            23,
+            24,
+            25
+          ],
+          "raw_wrong": 10,
+          "truly_wrong": 0,
+          "wrong_letters": []
+        },
+        "union_missing": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          16,
+          21,
+          23,
+          24,
+          25
+        ]
+      },
+      "read": false,
+      "reader": null,
+      "replay": null,
+      "solver_cpu_seconds": 0,
+      "status": "PROPOSAL_CPU_CAP",
+      "wrong_key": false
+    }
+  },
+  "shuffle_has_key": false,
+  "shuffle_ran": true,
+  "status": "FAIL",
+  "utc": "2026-11-27T16:02:10.510+00:00"
+}
