@@ -1,0 +1,566 @@
+{
+  "awake_seconds": 281.171,
+  "cpu_seconds": 0.65593,
+  "eye": {
+    "frozen_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+    "input_receipt": "results/newclass_1957_20261127/EYE_ACCESS.json",
+    "path": "data/derived/trigrams.csv",
+    "prior_commit": "9982ebdf2"
+  },
+  "fork_nodes": [
+    {
+      "all_descendant_pairs": 162,
+      "children": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "cross_branch_pairs": 72,
+      "depth": 2,
+      "members": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "all_descendant_pairs": 72,
+      "children": [
+        [
+          3
+        ],
+        [
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          5
+        ]
+      ],
+      "cross_branch_pairs": 36,
+      "depth": 5,
+      "members": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "all_descendant_pairs": 32,
+      "children": [
+        [
+          4
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "cross_branch_pairs": 12,
+      "depth": 9,
+      "members": [
+        4,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "all_descendant_pairs": 18,
+      "children": [
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "cross_branch_pairs": 12,
+      "depth": 20,
+      "members": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "all_descendant_pairs": 18,
+      "children": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "cross_branch_pairs": 12,
+      "depth": 24,
+      "members": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "framing": "Strip CSV index zero. Body clock zero is CSV index one. Keep every other glyph.",
+  "gate": "Pilot stops if a guarded sheet violates or if no control violates. After the pilot push, draw 20 fresh paired seeds and a fresh extra-round-trip seed. First round-trip 200 fresh guarded messages, then require guarded 20/20 and checker agreement on all 60 sheets. Control rates and Wilson 95% intervals are descriptive.",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "looser_guard": "Fixing R alone protects the first pair. In a second-pair witness the late endpoint must be in the child that emitted space at the fork, since an ordinary first update would give D(R+2) there. The looser guard also fails if second-pair witnesses at one fork place late endpoints in multiple children. Read this from the same witnesses.",
+  "matching": "Replay the Step 1961 synthetic template and 18 equality signatures. Use one identical source per three arms, with the 1961 common clock-one space and 20% late schedule. Add a 20% space opportunity per eligible child at fork clock 2 (both children) and clock 5 (W2/W3), mutually exclusive at each fork. At clock 6 add independent 20% opportunities in W2/W3. Those leaves have no window and no window crosses the clock-2 fork. W4 reuses the 1961 key builder. Separator16 arms use uniform width-16 support and derangement conditional on no doubles, with the support restriction only in the plant.",
+  "names": [
+    "E1",
+    "W1",
+    "E2",
+    "W2",
+    "E3",
+    "W3",
+    "E4",
+    "W4",
+    "E5"
+  ],
+  "pilot_seeds": [
+    8778912737474586236,
+    4967039610739202982,
+    13766357807763643051,
+    17918116239114774277,
+    1749593684651738917,
+    1873315370809869860,
+    14342134543081885837,
+    2200110702233460338,
+    643956555563690097,
+    16773818008036085018,
+    7923874414729193234,
+    6491580605123383206,
+    15082588293787680009,
+    8938817589800853324,
+    17456331594970582997,
+    2710730563045484781,
+    2658217464110367705,
+    25177140451344448,
+    7401373653491893941,
+    12837929360184095077,
+    11240058698392902044,
+    12894904415481799202,
+    16588082909602909198,
+    3383530655837209063,
+    1389605702781398424,
+    3870255852859263965,
+    6032801537030954592,
+    2602270028972367901,
+    6004767149663004024,
+    741106772621934968,
+    6243741260162811678,
+    10173633553298417152,
+    1155268995847796689,
+    18351583693721511351,
+    8487091797378464330,
+    6803811151818288958,
+    11610016052381422900,
+    8165513107170794103,
+    13865034833040914927,
+    11395892416784102311,
+    1458092415489376367,
+    101973725729008778,
+    2477039532582861873,
+    4684215297826981888,
+    5390487248112899563,
+    1680286453624651723,
+    2492792458904557502,
+    11623296879716101438,
+    16113379231602104003,
+    9845983634265768574
+  ],
+  "proof": "With a common reset and deterministic bijective readers and updates, an identical glyph prefix determines a common state D. Read R, then use D_next[r]=D[1+P(r)] modulo 83 for a space, with identity P otherwise. Fixing R yields the second image D(R+1); fixing R and R+1 yields the third image D(R+2), even for two spaces. Consecutive images are disjoint because R has no adjacent sites.",
+  "published_pair_depths": [
+    [
+      0,
+      1,
+      24
+    ],
+    [
+      0,
+      2,
+      24
+    ],
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      0,
+      4,
+      2
+    ],
+    [
+      0,
+      5,
+      2
+    ],
+    [
+      0,
+      6,
+      2
+    ],
+    [
+      0,
+      7,
+      2
+    ],
+    [
+      0,
+      8,
+      2
+    ],
+    [
+      1,
+      2,
+      24
+    ],
+    [
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      4,
+      2
+    ],
+    [
+      1,
+      5,
+      2
+    ],
+    [
+      1,
+      6,
+      2
+    ],
+    [
+      1,
+      7,
+      2
+    ],
+    [
+      1,
+      8,
+      2
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      2,
+      5,
+      2
+    ],
+    [
+      2,
+      6,
+      2
+    ],
+    [
+      2,
+      7,
+      2
+    ],
+    [
+      2,
+      8,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      3,
+      5,
+      5
+    ],
+    [
+      3,
+      6,
+      5
+    ],
+    [
+      3,
+      7,
+      5
+    ],
+    [
+      3,
+      8,
+      5
+    ],
+    [
+      4,
+      5,
+      5
+    ],
+    [
+      4,
+      6,
+      9
+    ],
+    [
+      4,
+      7,
+      9
+    ],
+    [
+      4,
+      8,
+      9
+    ],
+    [
+      5,
+      6,
+      5
+    ],
+    [
+      5,
+      7,
+      5
+    ],
+    [
+      5,
+      8,
+      5
+    ],
+    [
+      6,
+      7,
+      20
+    ],
+    [
+      6,
+      8,
+      20
+    ],
+    [
+      7,
+      8,
+      20
+    ]
+  ],
+  "raw_eye_reads": 0,
+  "runtime": {
+    "ortools": "9.15.6755",
+    "python": [
+      3,
+      12,
+      15
+    ],
+    "workers": 1
+  },
+  "shape": "At each branching prefix of length d, compare the whole descendant sets at clocks d and d+1, then d+1 and d+2. Cross-branch counts include both body orientations for both depth pairs. Whole-set checks also cover same-child and same-body pairs. On zero-double inputs, nonbranching shared prefixes are redundant: if the earlier layer has one glyph, a repeat would be an adjacent double in one body. If the second layer branches, its comparison with the third is the first pair at the child fork.",
+  "sources": {
+    "results/commtrim_1761_20261125/PROTOCOL.json": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a",
+    "results/markedcards_1961_20261128/STAGE0.json": "a6be2304e1f9b7934ec44673838be28b2602a2691a59c8679b944d69f6046380",
+    "results/newclass_1957_20261127/EYE_ACCESS.json": "00b25bc216e4553d573b2d30bb64e31bccb1ada3233d5449e3d78856d0612436",
+    "results/relabelwidth_1953_20261127/STAGE3.json": "f2662538c5fd5b23ab77a2f244ba40ffd2a9f6f6969c754cf042813553ea7021",
+    "results/trailer_1960_20261128/EYE_FREEZE.json": "e2ca86d906d4d6acd9179b1b740b4767cc916b5bd08243da186e9fe950c53e06",
+    "results/trailer_1960_20261128/SHORTLIST.md": "c949cecb71a71e66977d3e0becc5b9a8c7def13706b529a17672001bc27469b7",
+    "scripts/cz1759_model.py": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c",
+    "scripts/el1774_model.py": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b",
+    "scripts/fm1577_common.py": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe",
+    "scripts/mk1961_practice.py": "53345ed220a39751640dcc56ccfef5162e8fea7e122089c55be2ad5c5f9a24b7",
+    "scripts/nc1957_decks.py": "cb5c1675545cb89f62751765cda7a56c8e5500a60bf0bd6687ba49b88d0ae1e5",
+    "scripts/nc1957_geometry.py": "a53bc12a880797e868830440f9ebc10b1810447e95fadefcfc1b166d52cde630",
+    "scripts/nc1957_model.py": "57f36acde7cdabbd672847f829f2a2e1f56c330843992e30fad5ef33a2f55a19",
+    "scripts/nc1957_run.py": "e41136ea15cc2917c1a62ceee0a3627bf1b82b86f4ceb91175043ca732e1f81e",
+    "scripts/nj1775_model.py": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239",
+    "scripts/pr1963_checker.py": "2ca89e2b9662cc37b5edc5806bfb477c361ccc8c50afa527ea1ec85e94b5f9e1",
+    "scripts/pr1963_practice.py": "09387596708a2a499269591c19cb24bb9c5e845bb2f0ff0f656d81aad9e5fe50",
+    "scripts/pr1963_run.py": "98777b64700833d5364e2652b5ddb3aa0fa18c539fcfde64a985a9fd5b3c7df2",
+    "scripts/ra1941_model.py": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+  },
+  "status": "FROZEN_BEFORE_PILOT",
+  "synthetic_profile_seeds": [
+    19570025,
+    19570045
+  ],
+  "totals": {
+    "all_descendant_pairs": 302,
+    "cross_branch_pairs": 144
+  },
+  "utc": "2026-11-27T22:34:41.163+00:00",
+  "variant": "frame-stripped-body-clock-zero",
+  "verdict": "Any Eye overlap is EXCLUDED exactly. A clean Eye is CONSISTENT, EXPLORATORY under rule 5 and earns one powered follow-up if unguarded Separator16 violates on at least 25/50 pilot sheets. Otherwise a clean Eye is UNRESOLVED.",
+  "windows": [
+    [
+      0,
+      52,
+      2,
+      64,
+      25
+    ],
+    [
+      1,
+      28,
+      2,
+      33,
+      28
+    ],
+    [
+      1,
+      31,
+      2,
+      71,
+      25
+    ],
+    [
+      1,
+      59,
+      2,
+      69,
+      27
+    ],
+    [
+      1,
+      61,
+      2,
+      36,
+      25
+    ],
+    [
+      4,
+      62,
+      6,
+      71,
+      28
+    ],
+    [
+      4,
+      62,
+      7,
+      74,
+      28
+    ],
+    [
+      4,
+      62,
+      8,
+      72,
+      28
+    ],
+    [
+      6,
+      56,
+      8,
+      57,
+      33
+    ],
+    [
+      6,
+      67,
+      7,
+      70,
+      34
+    ],
+    [
+      6,
+      67,
+      8,
+      68,
+      30
+    ],
+    [
+      6,
+      70,
+      8,
+      71,
+      28
+    ],
+    [
+      6,
+      71,
+      8,
+      72,
+      28
+    ],
+    [
+      6,
+      81,
+      7,
+      84,
+      26
+    ],
+    [
+      7,
+      33,
+      8,
+      32,
+      33
+    ],
+    [
+      7,
+      67,
+      8,
+      65,
+      33
+    ],
+    [
+      7,
+      73,
+      8,
+      71,
+      28
+    ],
+    [
+      7,
+      74,
+      8,
+      72,
+      28
+    ]
+  ]
+}
