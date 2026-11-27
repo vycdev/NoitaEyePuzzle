@@ -27,6 +27,8 @@ OUT = ROOT / 'results/spacemove_1968_20261128'
 GEN = OUT / 'generated'
 OLD = ROOT / 'results/opensched_1967_20261128'
 RULE = OUT / 'RULE.json'
+AMENDMENT = OUT / 'REFREEZE.json'
+RUNNER = 'scripts/sm1968_run.py'
 PRACTICE = OUT / 'PRACTICE.json'
 LIBRARY = GEN / 'sm1968.dylib'
 RULE_REL = str(RULE.relative_to(ROOT))
@@ -54,7 +56,14 @@ def elapsed():
     return clock_gettime(CLOCK_UPTIME_RAW) - start['start_awake']
 
 
+def peak_rss():
+    amount = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    return amount if sys.platform == 'darwin' else amount * 1024
+
+
 def tick():
+    if peak_rss() >= CAPS['memory_bytes'] - 512 * 2**20:
+        raise MemoryError('RSS guard reached 4.5 GiB of the 5 GiB budget')
     if elapsed() >= CAPS['awake_seconds']:
         raise TimeoutError('Three-hour measured awake limit')
 
@@ -62,13 +71,20 @@ def tick():
 def receipt(name, **fields):
     path = OUT / f'{name}.json'
     write(path, dict(utc=utc(), awake_seconds=round(elapsed(), 4),
-                     process_cpu_seconds=round(process_time(), 6), **fields))
+                     process_cpu_seconds=round(process_time(), 6), peak_rss_bytes=peak_rss(), **fields))
     print(name, fields.get('status'), round(elapsed(), 2), flush=True)
 
 
 def bounded():
-    resource.setrlimit(resource.RLIMIT_AS, (CAPS['memory_bytes'], CAPS['memory_bytes']))
-    assert resource.getrlimit(resource.RLIMIT_AS)[0] <= CAPS['memory_bytes']
+    tick()
+    try:
+        resource.setrlimit(resource.RLIMIT_AS, (CAPS['memory_bytes'], CAPS['memory_bytes']))
+    except (ValueError, OSError):
+        if sys.platform != 'darwin':
+            raise
+        print('Darwin declined RLIMIT_AS; using the per-process RSS guard', flush=True)
+    else:
+        assert resource.getrlimit(resource.RLIMIT_AS)[0] <= CAPS['memory_bytes']
 
 
 def build():
@@ -124,12 +140,39 @@ def freeze():
             source_pins={path: file_hash(path) for path in PINS}, python=sys.version.split()[0])
 
 
+def amend():
+    assert not PRACTICE.exists() and not (OUT / 'STAGE2_START.json').exists()
+    protocol = read(RULE)
+    try:
+        resource.setrlimit(resource.RLIMIT_AS, (CAPS['memory_bytes'], CAPS['memory_bytes']))
+    except (ValueError, OSError) as exc:
+        failure = str(exc)
+    else:
+        raise RuntimeError('Expected the original Darwin RLIMIT_AS failure')
+    receipt('REFREEZE', status='RESOURCE_GUARD_ONLY_BEFORE_PRACTICE_AND_EYE',
+            raw_eye_reads=0, pilot_started=False, rule_sha256=file_hash(RULE_REL),
+            original_runner_sha256=protocol['source_pins'][RUNNER],
+            revised_runner_sha256=file_hash(RUNNER),
+            original_precheck_error=f'{sys.platform} RLIMIT_AS: {failure}',
+            change='Keep the 5 GiB memory budget. When Darwin refuses RLIMIT_AS, check '
+                   'self peak RSS at normal ticks and terminate at 4.5 GiB for headroom. '
+                   'Record the largest RSS for each sheet and stage. Rule, schedule '
+                   'checks, caps, inputs, seeds, gates and estimates are unchanged.')
+
+
 def frozen():
     protocol = read(RULE)
+    amendment = read(AMENDMENT)
     assert protocol['top_n'] == LIMITS and protocol['caps'] == CAPS and protocol['eye']['path'] == EYE
-    assert all(file_hash(path) == pin for path, pin in protocol['source_pins'].items())
-    commit = git('log', '-n', '1', '--format=%H', '--', RULE_REL)
-    assert git('rev-parse', f'{commit}:{RULE_REL}') == git('hash-object', RULE_REL)
+    assert amendment['rule_sha256'] == file_hash(RULE_REL)
+    assert amendment['original_runner_sha256'] == protocol['source_pins'][RUNNER]
+    pins = {**protocol['source_pins'], RUNNER: amendment['revised_runner_sha256']}
+    assert all(file_hash(path) == pin for path, pin in pins.items())
+    rule_commit = git('log', '-n', '1', '--format=%H', '--', RULE_REL)
+    amended_path = str(AMENDMENT.relative_to(ROOT))
+    commit = git('log', '-n', '1', '--format=%H', '--', amended_path)
+    assert git('rev-parse', f'{rule_commit}:{RULE_REL}') == git('hash-object', RULE_REL)
+    assert git('rev-parse', f'{commit}:{amended_path}') == git('hash-object', amended_path)
     for path in (*OWN, 'scripts/sm1968_filter.cpp', str((OUT / 'PROOF.md').relative_to(ROOT))):
         assert git('rev-parse', f'{commit}:{path}') == git('hash-object', path)
     return protocol, commit
@@ -214,7 +257,7 @@ def sheet(case, protocol, checker, pilot_cap):
                 row = dict(status='DONE', **result)
             except TimeoutError as error:
                 row = dict(status='CAPPED', reason=str(error), cpu_seconds=round(process_time() - arm_started, 6))
-            rows.append(dict(tag=case['tag'], kind=case.get('kind', 'Eye'), k=k, arm=arm, **row))
+            rows.append(dict(tag=case['tag'], kind=case.get('kind', 'Eye'), k=k, arm=arm, peak_rss_bytes=peak_rss(), **row))
     return rows
 
 
@@ -394,14 +437,14 @@ def eye():
 def main():
     global start
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('stage', choices=('freeze', 'build', 'pilot', 'eye', 'worker1'))
+    parser.add_argument('stage', choices=('freeze', 'amend', 'build', 'pilot', 'eye', 'worker1'))
     args = parser.parse_args()
     start = read(OUT / 'START.json')
     GEN.mkdir(exist_ok=True)
     os.environ.update(TMPDIR=str(GEN), XDG_CACHE_HOME=str(GEN), OPENBLAS_NUM_THREADS='1',
                       OMP_NUM_THREADS='1', VECLIB_MAXIMUM_THREADS='1')
     tick()
-    actions = dict(freeze=freeze, build=build, pilot=pilot, eye=eye, worker1=lambda: worker(1))
+    actions = dict(freeze=freeze, amend=amend, build=build, pilot=pilot, eye=eye, worker1=lambda: worker(1))
     actions[args.stage]()
 
 
