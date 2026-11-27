@@ -1,0 +1,51 @@
+{
+  "awake_seconds": 2034.685,
+  "code": [
+    {
+      "bytes": 854,
+      "path": "scripts/jl1906_guard.py",
+      "sha256": "d0f123d6afc25c24c07ff4a3838399997fb0e67085161f4a38d498f8ffb48fe4"
+    },
+    {
+      "bytes": 4918,
+      "path": "scripts/jl1906_recover.py",
+      "sha256": "210bc206c7502a15b01c5b492903fabe8b135e59e4656a2782d5571d668712b3"
+    }
+  ],
+  "explanation": "The parent CPU sampler did not stop S3 B. A native SAT batch returned late. Preserve the run as capped, with no candidate, and charge all measured CPU. Add a kernel profiling timer with two CPU seconds of delivery margin for subsequent arms. Keep the solver, ranks, menus, order and nominal ceiling.",
+  "frozen": {
+    "bytes": 53869,
+    "path": "results/jointl_1906_20261127/freeze.json",
+    "sha256": "68fcb9912fb9ac15a8cb495115bd326734e1e12d803bf36f81016a22133543dd"
+  },
+  "interrupted_panel_cpu_charge": 1300,
+  "original_timing": {
+    "awake_seconds": 1264.09314,
+    "cpu_seconds": 1253.607106,
+    "finished_utc": "2026-11-27T08:27:41.548+00:00",
+    "launched_utc": "2026-11-27T08:06:37.450+00:00",
+    "peak_rss_bytes": 2334654464,
+    "peak_sampled_threads": 1,
+    "pid": 41185,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "probe": {
+    "awake_seconds": 2.160888,
+    "cap_awake_seconds": 8,
+    "cpu_seconds": 2.004419,
+    "finished_utc": "2026-11-27T08:29:18.688+00:00",
+    "free_bytes_before": 124108800000,
+    "launched_utc": "2026-11-27T08:29:16.527+00:00",
+    "peak_rss_bytes": 28311552,
+    "peak_sampled_threads": 1,
+    "pid": 56309,
+    "reaped": true,
+    "returncode": -27,
+    "watchdog": null
+  },
+  "remaining_awake_seconds": 10565.315,
+  "status": "WATCHDOG_CORRECTED",
+  "utc": "2026-11-27T08:29:18.692+00:00"
+}
