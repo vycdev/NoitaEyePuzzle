@@ -1,0 +1,357 @@
+--- cd1917_search.cpp
++++ dw1923_search.cpp
+@@ -1,4 +1,4 @@
+-// Complete lazy origin search for the synthetic width-four card puzzle.
++// Complete lazy origin and starting-deck search for the synthetic width-four card puzzle.
+ // A pull arc dest -> source means deck_after[dest] = deck_before[(source+1)%n].
+ #include <algorithm>
+ #include <array>
+@@ -177,7 +177,7 @@
+ struct Route {
+     std::vector<int> actions;
+     std::vector<Mask> reachable;
+-    int start, target, reset_slot, width_score;
++    int start, target, reset_glyph, width_score;
+     size_t id;
+ };
+ struct WatchPoint {
+@@ -214,7 +214,7 @@
+         all = bit(n) - 1;
+         rows.resize(a);
+         sites.resize(a);
+-        read_root.resize(n);
++        read_root.resize(n, -1);
+         reset.resize(n);
+         active_nodes.resize(a);
+         identity_nodes.resize(a);
+@@ -225,10 +225,13 @@
+         assert(std::set<int>(sites.begin(), sites.end()).size() == sites.size());
+         for (int p = 0; p < n; ++p) {
+             in >> reset[p];
+-            assert(reset[p] >= 0 && reset[p] < n);
++            assert(in && -1 <= reset[p] && reset[p] < n);
++            if (reset[p] < 0) continue;
++            if (read_root[reset[p]] >= 0) invalid = true;
+             read_root[reset[p]] = p;
++            ++bound_slots;
+         }
+-        assert(std::set<int>(reset.begin(), reset.end()).size() == reset.size());
++        supplied_slots = peak_bound_slots = bound_slots;
+         for (int x = 0; x < a; ++x) {
+             Row& row = rows[x];
+             row.init(n);
+@@ -311,7 +314,15 @@
+                 << ",\"unique_reads\":" << reads.size() << ",\"max_reads\":" << max_reads
+                 << ",\"max_read_clock\":" << max_clock
+                 << ",\"max_depth\":" << max_depth << ",\"invalid_before_search\":" << (invalid ? "true" : "false")
+-                << ",\"starting_slots_consulted\":";
++                << ",\"supplied_slots\":" << supplied_slots
++                << ",\"peak_bound_slots\":" << peak_bound_slots
++                << ",\"witness_bound_slots\":";
++        if (witnesses) receipt << witness_bound_slots;
++        else receipt << "null";
++        receipt << ",\"witness_unbound_slots\":";
++        if (witnesses) receipt << n - witness_bound_slots;
++        else receipt << "null";
++        receipt << ",\"starting_slots_consulted\":";
+         write_mask(receipt, consulted | build_consulted);
+         receipt << ",\"trace_starting_slots\":";
+         write_mask(receipt, consulted);
+@@ -337,7 +348,10 @@
+     double cpu_start, awake_start, build_cpu = 0;
+     bool capped = false, invalid = false, pilot_written = false;
+     int n = 0, a = 0, depth = 0, max_depth = 0, max_static = 0, max_reads = 0, max_clock = -1;
+-    Mask all = 0, consulted = 0, build_consulted = 0;
++    int supplied_slots = 0, bound_slots = 0, peak_bound_slots = 0, witness_bound_slots = 0;
++    Mask all = 0, consulted = 0, build_consulted = 0, opened_origins = 0;
++    std::array<Reasons, MaxCards> reset_proof{};
++    std::vector<int> reset_trail;
+     uint64_t witnesses = 0, nodes = 0, letter_trials = 0, trace_steps = 0, route_calls = 0;
+     uint64_t corridor_rejects = 0, touch_rejects = 0, backjumps = 0, polls = 0;
+     uint64_t watched_steps = 0, watched_conflicts = 0;
+@@ -388,6 +402,34 @@
+         return capped || (witnesses && !all_keys) || ((++polls & 1023) == 1 && stop_now());
+     }
+
++    // A slot collision or a glyph collision can depend on a different read.
++    // Include that read's arc and letter choices in the backjump explanation.
++    bool bind_reset(int slot, int glyph, Reasons& proof) {
++        consulted |= bit(slot);
++        if (reset[slot] == glyph) return true;
++        const int conflict = reset[slot] >= 0 ? slot : read_root[glyph];
++        if (conflict >= 0) {
++            proof |= reset_proof[conflict];
++            return false;
++        }
++        reset[slot] = glyph;
++        read_root[glyph] = slot;
++        reset_proof[slot] = proof;
++        reset_trail.push_back(slot);
++        peak_bound_slots = std::max(peak_bound_slots, ++bound_slots);
++        return true;
++    }
++
++    void rollback_reset(size_t mark) {
++        while (reset_trail.size() > mark) {
++            const int slot = reset_trail.back();
++            reset_trail.pop_back();
++            read_root[reset[slot]] = -1;
++            reset[slot] = -1;
++            --bound_slots;
++        }
++    }
++
+     void forbid_adjacent_arcs() {
+         for (const Read& r : reads) {
+             const int parent_edge = decks[r.parent].incoming;
+@@ -414,19 +456,21 @@
+         else unique.insert(std::move(cells));
+     }
+
+-    void add_route(std::vector<int> actions, int start, int target, int slot, int base,
++    void add_route(std::vector<int> actions, int start, int target, int glyph, int base,
+                    std::set<std::vector<int>>& unique_touches) {
+         if (actions.empty()) {
+             if (start != target) invalid = true;
+             return;
+         }
+-        const int begin_shifted = (start + base) % n;
+-        const int end_shifted = (target + base + int(actions.size())) % n;
+-        if (begin_shifted != end_shifted) {
+-            make_touch(actions, base, begin_shifted, unique_touches);
+-            make_touch(actions, base, end_shifted, unique_touches);
++        if (start >= 0) {
++            const int begin_shifted = (start + base) % n;
++            const int end_shifted = (target + base + int(actions.size())) % n;
++            if (begin_shifted != end_shifted) {
++                make_touch(actions, base, begin_shifted, unique_touches);
++                make_touch(actions, base, end_shifted, unique_touches);
++            }
+         }
+-        routes.push_back({std::move(actions), {}, start, target, slot, 0, routes.size()});
++        routes.push_back({std::move(actions), {}, start, target, glyph, 0, routes.size()});
+     }
+
+     void make_routes() {
+@@ -450,8 +494,8 @@
+                 const int target = sites[r.known], shifted = (target + r.clock) % n;
+                 if (base == 0 && seen.emplace(-1, id).second) {
+                     const int p = read_root[r.glyph];
+-                    build_consulted |= bit(p);
+-                    add_route(known, p, target, p, 0, unique_touches);
++                    if (p >= 0) build_consulted |= bit(p);
++                    add_route(known, p, target, r.glyph, 0, unique_touches);
+                 }
+                 const int earlier = last_glyph[r.glyph];
+                 if (earlier >= 0 && seen.emplace(earlier, id).second) {
+@@ -518,7 +562,7 @@
+     // Static layered reachability deliberately ignores correlations between
+     // multiple occurrences of a row. Every real route remains in the corridor.
+     bool corridor(Route& route) {
+-        route.reachable.push_back(bit(route.start));
++        route.reachable.push_back(route.start >= 0 ? bit(route.start) : opened_origins);
+         for (int x : route.actions) {
+             const Mask previous = route.reachable.back();
+             if (previous == all) {
+@@ -557,19 +601,29 @@
+         forbid_adjacent_arcs();
+         for (auto& row : rows) if (!row.finish_setup(n)) invalid = true;
+         if (invalid) return;
++        for (const Read& read : reads) {
++            if (read.clock != 0 || read.known < 0) continue;
++            Reasons unconditional;
++            if (!bind_reset(sites[read.known], read.glyph, unconditional)) {
++                invalid = true;
++                return;
++            }
++        }
++        for (int p = 0; p < n; ++p) if (reset[p] < 0) opened_origins |= bit(p);
+         make_routes();
+         if (invalid) return;
+         for (auto& route : routes) if (!corridor(route)) invalid = true;
+         std::stable_sort(routes.begin(), routes.end(), [](const Route& p, const Route& q) {
+-            return std::tuple(p.width_score, p.actions.size(), p.reset_slot < 0, p.id) <
+-                   std::tuple(q.width_score, q.actions.size(), q.reset_slot < 0, q.id);
++            return std::tuple(p.width_score, p.actions.size(), p.reset_glyph < 0, p.id) <
++                   std::tuple(q.width_score, q.actions.size(), q.reset_glyph < 0, q.id);
+         });
+         for (int i = 0; i < int(routes.size()); ++i) {
+             const Route& route = routes[i];
+             const WatchPoint next = watch_route(route, int(route.actions.size()) - 1, route.target);
+             route_watches.push_back(next);
+             if (next.cell >= 0) watched[next.cell].push_back(i);
+-            if (next.cell == -2) invalid = true;
++            Reasons conflict;
++            if (!accept_watch_endpoint(i, next, conflict)) invalid = true;
+         }
+     }
+
+@@ -581,22 +635,33 @@
+             pos = forward(source);
+             if (!(route.reachable[clock] & bit(pos))) return {-2, clock, pos};
+         }
+-        return {pos == route.start ? -1 : -2, -1, pos};
++        return {route.start < 0 || pos == route.start ? -1 : -2, -1, pos};
+     }
+
+-    int update_watches(int cell) {
++    bool accept_watch_endpoint(int index, WatchPoint point, Reasons& proof) {
++        const Route& route = routes[index];
++        if (point.cell == -2) {
++            explain_route(index, proof);
++            return false;
++        }
++        if (point.cell != -1 || route.start >= 0 || reset[point.pos] == route.reset_glyph) return true;
++        explain_route(index, proof);
++        return bind_reset(point.pos, route.reset_glyph, proof);
++    }
++
++    bool update_watches(int cell, Reasons& conflict) {
+         auto& bucket = watched[cell];
+         while (!bucket.empty()) {
+             const int index = bucket.back();
+             const WatchPoint old = route_watches[index];
+             const WatchPoint next = watch_route(routes[index], old.clock, old.pos);
+-            if (next.cell == -2) return index;
++            if (!accept_watch_endpoint(index, next, conflict)) return false;
+             watch_trail.push_back({index, old});
+             bucket.pop_back();
+             route_watches[index] = next;
+             if (next.cell >= 0) watched[next.cell].push_back(index);
+         }
+-        return -1;
++        return true;
+     }
+
+     void rollback_watches(size_t mark) {
+@@ -647,14 +712,14 @@
+
+     Result static_read(int index) {
+         while (index < int(routes.size()) && route_watches[index].cell == -1) {
+-            if (routes[index].reset_slot >= 0) consulted |= bit(routes[index].reset_slot);
++            if (routes[index].reset_glyph >= 0) consulted |= bit(route_watches[index].pos);
+             ++index;
+         }
+         max_static = std::max(max_static, index);
+         if (stop()) return {};
+         if (index == int(routes.size())) return chronological(0);
+         const Route& route = routes[index];
+-        if (route.reset_slot >= 0) consulted |= bit(route.reset_slot);
++        if (route.reset_glyph >= 0 && route.start >= 0) consulted |= bit(route.start);
+         return match(index, 0, -1, int(route.actions.size()) - 1, route.target, route.start, {});
+     }
+
+@@ -696,7 +761,9 @@
+         letter_levels[id] = choice;
+         Reasons proof;
+         if (choice) proof.set(choice);
+-        return match(-1, event, read.parent, read.clock - 1, sites[x], read_root[read.glyph], proof);
++        const int start = read_root[read.glyph];
++        if (start >= 0) proof |= reset_proof[start];
++        return match(-1, event, read.parent, read.clock - 1, sites[x], start, proof);
+     }
+
+     Result match(int index, int event, int deck, int clock, int pos, int start, Reasons proof) {
+@@ -718,7 +785,7 @@
+             Row& row = rows[x];
+             const int source = row.pull[pos];
+             if (source < 0) {
+-                const Mask prior = route ? route->reachable[clock] : (clock ? all : bit(start));
++                const Mask prior = route ? route->reachable[clock] : (clock || start < 0 ? all : bit(start));
+                 const Mask admissible = (prior >> 1) | ((prior & 1) << (n-1));
+                 return branch(index, event, parent, clock, pos, start, x, admissible, proof);
+             }
+@@ -730,11 +797,17 @@
+                 return {false, proof};
+             }
+         }
+-        if (!route) consulted |= bit(pos) | bit(start);
+-        if (pos != start) return {false, proof};
+-        if (route) return static_read(index + 1);
++        if (route) {
++            if (start >= 0 && pos != start) return {false, proof};
++            assert(start >= 0 || reset[pos] == route->reset_glyph);
++            return static_read(index + 1);
++        }
++        const size_t mark = reset_trail.size();
++        if (!bind_reset(pos, reads[order[event]].glyph, proof)) return {false, proof};
+         max_clock = std::max(max_clock, reads[order[event]].clock);
+-        return chronological(event + 1);
++        Result result = chronological(event + 1);
++        rollback_reset(mark);
++        return result;
+     }
+
+     Result branch(int index, int event, int deck, int clock, int p, int start, int x, Mask admissible,
+@@ -755,6 +828,7 @@
+             ++(source == p ? identity_nodes[x] : active_nodes[x]);
+             ++by_read[event];
+             const size_t mark = watch_trail.size();
++            const size_t reset_mark = reset_trail.size();
+             row.put(p, source, level);
+             phase = Touch;
+             const int conflict = blocked_touch(x, p, source, moved);
+@@ -764,16 +838,15 @@
+                 for (int cell : touches[conflict]) rows[cell / n].explain(part.conflict);
+             } else {
+                 phase = Watch;
+-                const int watch_conflict = update_watches(x*n + p);
+-                if (watch_conflict >= 0) {
++                if (!update_watches(x*n + p, part.conflict)) {
+                     ++watched_conflicts;
+-                    explain_route(watch_conflict, part.conflict);
+                 } else {
+                     part = match(index, event, deck, clock - 1, forward(source), start, proof | Reasons{}.set(level));
+                 }
+             }
+             phase = Unwind;
+             rollback_watches(mark);
++            rollback_reset(reset_mark);
+             row.undo(p, source, moved, remaining);
+             if (stop()) break;
+             if (!part.found && !part.conflict[level]) {
+@@ -790,8 +863,44 @@
+     }
+
+     void output_key(const std::vector<Points>& moves) {
++        // Leave the fitted map partial. A deterministic completion is only
++        // used to re-encrypt and serialize a legal witness.
++        auto complete = reset;
++        int glyph = 0;
++        for (int& value : complete) {
++            if (value >= 0) continue;
++            while (read_root[glyph] >= 0) ++glyph;
++            value = glyph++;
++        }
++        for (int x = 0; x < a; ++x) {
++            Mask used = 0;
++            int moved = 0;
++            for (int p = 0; p < n; ++p) {
++                const int src = moves[x][p];
++                assert(0 <= src && src < n && !(used & bit(src)));
++                used |= bit(src);
++                moved += src != p;
++                if (rows[x].policy == 0) assert((src != p) == (rows[x].active_index[p] >= 0));
++                if (rows[x].policy == 1) assert(src == rows[x].pull[p]);
++            }
++            assert(moved <= (x ? 4 : 0));
++        }
++        for (const auto& line : lines) {
++            Points deck, updated;
++            std::copy(complete.begin(), complete.end(), deck.begin());
++            for (int id : line) {
++                const int x = letters[id];
++                assert(x >= 0 && (reads[id].known < 0 || reads[id].known == x));
++                assert(deck[sites[x]] == reads[id].glyph);
++                for (int p = 0; p < n; ++p) updated[p] = deck[forward(moves[x][p])];
++                std::copy_n(updated.begin(), n, deck.begin());
++            }
++        }
+         ++witnesses;
++        witness_bound_slots = bound_slots;
+         keys << "{\"q\":";
++        array_json(keys, complete);
++        keys << ",\"q_partial\":";
+         array_json(keys, reset);
+         keys << ",\"T\":[";
+         for (int x = 0; x < a; ++x) {
