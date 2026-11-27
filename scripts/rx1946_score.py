@@ -17,6 +17,7 @@ def q_slots(n):
 
 
 def feature_bins(values):
+    values = np.asarray(values, dtype=np.int64)
     return np.concatenate((np.minimum(values[..., :5], EVENT_LIMIT),
                            values[..., 5:] // PROFILE_WIDTHS), axis=-1)
 
@@ -106,7 +107,7 @@ def predictive_bands(totals, law_index, chosen_q):
 
 
 def tests():
-    rows = np.zeros((12, 6, 9), dtype=int)
+    rows = np.zeros((12, 6, 9), dtype=np.uint64)
     rows[:, 0, 0] = 1
     from rx1946_panels import LAWS
     capacities = support([100] * 4)
@@ -118,5 +119,5 @@ def tests():
     assert frequencies(ranked, cutoff(ranked))["W4"]["flags"] == 0
     assert auc(np.zeros(3), np.zeros(4)) == .5
     assert bootstrap(rows, rows[0, 0], capacities, LAWS, 1946, draws=4, blocks=1).shape == (4, 6)
-    return ["exact Jeffreys counts", "held-out rank and cutoff mechanics", "tied ranks",
+    return ["exact Jeffreys counts from unsigned deck totals", "held-out rank and cutoff mechanics", "tied ranks",
             "balanced paired bootstrap shape"]
