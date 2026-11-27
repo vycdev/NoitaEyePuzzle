@@ -1,0 +1,45 @@
+{
+  "awake_seconds": 901.182,
+  "correction": "The freeze metadata field free_mutable_rows reports the request's nominal 7+k. Row zero is the fixed identity, so the actual mutable count is 6+k. The frozen wires correctly pin that row. No setting changed.",
+  "intake_count_correction": "The first intake attempt counted all non-null crib fields, then the archived mask separated opening letters from the 360/480 added letters. The original Stage 0 clock was retained.",
+  "scope": {
+    "FA-360": {
+      "added_crib": 360,
+      "alphabet_rows": 27,
+      "fixed_rows": [
+        0
+      ],
+      "free_mutable_k0": [
+        3,
+        5,
+        16,
+        22,
+        23,
+        25
+      ],
+      "k7_matches_step1921_13_supplied": true,
+      "mutable_rows": 26,
+      "opening_crib": 97
+    },
+    "FB-360": {
+      "added_crib": 360,
+      "alphabet_rows": 27,
+      "fixed_rows": [
+        0
+      ],
+      "free_mutable_k0": [
+        5,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "k7_matches_step1921_13_supplied": true,
+      "mutable_rows": 26,
+      "opening_crib": 125
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-27T12:53:30.182+00:00"
+}

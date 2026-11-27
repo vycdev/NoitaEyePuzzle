@@ -1,3 +1,51 @@
+<!-- BEGIN_LEARNFREE_1925 -->
+## Daily summary — November 27, 2026 UTC, step 1925
+
+The new search read Finnish practice messages with eight letter moves left open, matching the earlier search.
+Giving it fewer clues about the letter moves made it run out of time.
+Its successful readings reproduced all nine coded messages, with two letters different from the originals.
+Every possible moved set worked for the first letter taken out of the clues because that letter never appeared in the messages.
+The next test can measure the uncertainty for a letter that appears in the messages.
+
+| Step / tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1925-CHECK / 1 | Exact backjumps and learned combinations preserve legal solutions. | Enumerate complete toy key sets and independently replay five full-size controls. | **PASS.** 80 toys, 18 keyless, 32 ambiguous, 5/5 control reads. [Toys](../results/learnfree_1925_20261127/ls1925_TOYS.json) · [Replays](../results/learnfree_1925_20261127/ls1925_REPLAYS.json) |
+| 1925-LADDER / 1 | Learning reads with more moved sets withheld than the original within 120 CPU seconds. | Nest the same row withholding order within the pinned FA-360 packet. | **NOTHING at the gate.** Original reads through k=2 and learning through k=2. [Baseline](../results/learnfree_1925_20261127/ls1925_STAGE0.json) · [Pilot](../results/learnfree_1925_20261127/ls1925_STAGE2.json) |
+| 1925-AMBIGUITY / 1 | A single withheld row's moved set is identifiable with all other sets supplied. | Enumerate its legal sets with the starting deck withheld. | **NOTHING.** All 1,932,905 sets consistent because the full replay never uses the row. [Proof](../results/learnfree_1925_20261127/ls1925_AMBIGUITY_PROOF.json) |
+
+| UTC date / step | Solver | Mutable rows free | Known letters and result | Budget |
+| --- | --- | ---: | --- | --- |
+| 2026-11-27 / 1925 | ls1925-v1 | 8 | 360 + openings, FA-360 1,025/1,027, no gain over the original | 120 CPU s per rung. [Tracked row](../results/learnfree_1925_20261127/ls1925_TRACKED_ROW.json) |
+
+[Report](LEARNFREE_20261127.md)
+
+<!-- END_LEARNFREE_1925 -->
+
+<!-- Folded in step 1925 · notes/pending/step1924_IDEAS_ROWS.md · cf17062a3c01ebfa4b943da9d05a716da7593ff69f1a18f5075564d9c94a257f -->
+
+## Step 1924 · Prefix-first English W4 reading
+
+Dropping four rare rows let the English prefixes pin all 83 starting cards and 22 row moves, but the full-message reader capped even with oracle inputs. Dropping two rows left both menu misses active, and dropping six banned two true letters inside withheld prefix cells, so none of the three cutoffs passed.
+
+| Tier / step | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 / 1924 opened | Prefixes ending before known rare letters can pin enough of the deck and moves for a free W4 finish. | Drop 2, 4, or 6 mutable rows by known frequency, run the archived menu reader on prefixes, and check clamped finish feasibility with oracle inputs. | Gate closed, 0/3 pass. At four dropped rows, 83/83 starting slots and 22 moves were certified, with 515/516 prefix letters and exact prefix replay. Oracle finishes read 1,025/1,027 at two rows and capped at four and six. [Report](PREFIXFIRST_20261127.md) |
+
+| UTC date | Step | Solver | Known letters and result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1924 · opened | jm1896 Arm A prefixes and cd1917-v1 oracle feasibility | EN1-600 · 0 full prefix-first reads, 0/3 pilot rungs pass. Full runs and controls gated. | 250.711 pilot solver CPU s. [Receipt](../results/prefixfirst_1924_20261127/pf1924_TRACKED_ROW.json) |
+
+<!-- Folded in step 1925 · notes/pending/step1918_IDEAS_ROWS.md · 5bc5df969abbfae3baa5cab39e7144451086533520cc3a270adbea884405f12c -->
+
+# Step 1918 · Tier 1
+
+Gap filling and run extension fell short of the required three-row advantage across the two decks. The opened practice trials produced no readable text.
+
+| Tier / step | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 / 1918 | Placing additions next to known letters restores move rows faster than random supply. | Two opened W4 decks, 48 and 120 added letters, two seeded random draws and an oracle power check. | Gap filling and run extension fell short of the required three-row advantage across the two decks. FA 14/27 versus 14/27 and 12/27. FB 18/27 versus 14/27 and 17/27. [Report](SUPPLYSHAPE_20261127.md) |
+| 1 / 1918 tracked | The selected allocation reads below 480. | Frozen step 1896 joint arm A with 1,200 CPU s per deck and one matched shuffle. | The frozen selection chose **R1 at 480 letters**. Recall uses the all-row union. The frozen reader uses arm A, which holds rows with more than four originally supplied unequal-glyph pairs. The 24-row recall bar governed whether to try a lower count. The shuffle changed 365 glyph cells and preserved the crib and the three proposer input digests. No solve ran below 480. [Receipt](../results/supplyshape_1918_20261127/sp1918_STAGE3.json) |
+
 <!-- BEGIN_DECKWITHHELD_1923 -->
 ## Daily summary — November 27, 2026 UTC, step 1923
 

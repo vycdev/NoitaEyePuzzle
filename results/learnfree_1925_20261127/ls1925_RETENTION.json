@@ -1,0 +1,89 @@
+{
+  "awake_seconds": 1226.438,
+  "bulk_cleanup_needed": false,
+  "cleanup_threshold_kib": 1048576,
+  "exact_build": [
+    "patch -s -o generated/learnfree_1925/ls1925_search.cpp generated/deckwithheld_1923/dw1923_search.cpp < scripts/ls1925_search.patch",
+    "clang++ -std=c++20 -O3 -Wall -Wextra -Werror generated/learnfree_1925/ls1925_search.cpp -o generated/learnfree_1925/ls1925_search"
+  ],
+  "input_pins": {
+    "FA-360": {
+      "mask": {
+        "bytes": 9456,
+        "path": "generated/learnfree_1925/inputs/dw1923_FA-360_mask.json",
+        "sha256": "66015328dc6998a6fcd44f7212b362f492305dc7e715d40017d4c01f3edc15c4"
+      },
+      "packet": {
+        "bytes": 22995,
+        "path": "generated/learnfree_1925/inputs/dw1923_FA-360_packet.json",
+        "sha256": "9600d5456ce26f4caf9c3e22de0ab1cc7a428635f8dcf42a9f7b446fc109ba9c"
+      },
+      "truth": {
+        "bytes": 33154,
+        "path": "generated/learnfree_1925/inputs/dw1923_FA-360_truth.json",
+        "sha256": "6c2e30460c3a0cf1afa6faa4a90ad4f3f9e5ebae06d314498b068ea7619c0a4a"
+      }
+    },
+    "FA-480": {
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/learnfree_1925/inputs/dw1923_FA-480_mask.json",
+        "sha256": "ba4e2ecd936dd391f0c65dbeafbebed39e22df690cdfd3c5531a370e13c669ab"
+      },
+      "packet": {
+        "bytes": 22700,
+        "path": "generated/learnfree_1925/inputs/dw1923_FA-480_packet.json",
+        "sha256": "86daf07c26f885ee15f79e702c9889d0d941308e00fe2b16d56080875312163b"
+      },
+      "truth": {
+        "bytes": 33154,
+        "path": "generated/learnfree_1925/inputs/dw1923_FA-480_truth.json",
+        "sha256": "6c2e30460c3a0cf1afa6faa4a90ad4f3f9e5ebae06d314498b068ea7619c0a4a"
+      }
+    },
+    "FA-480-shuffle": {
+      "packet": {
+        "bytes": 22700,
+        "path": "generated/learnfree_1925/inputs/dw1923_FA-480-shuffle_packet.json",
+        "sha256": "380e14016c2abdad16c72e9e26e4a85e8b4b9fa0b6754f7ecd2b554e3de20603"
+      }
+    },
+    "FB-360": {
+      "mask": {
+        "bytes": 9456,
+        "path": "generated/learnfree_1925/inputs/dw1923_FB-360_mask.json",
+        "sha256": "4a853e514dd3519d2191664e08338882f93f1a43a0da6bc2b2e935fc71607597"
+      },
+      "packet": {
+        "bytes": 22940,
+        "path": "generated/learnfree_1925/inputs/dw1923_FB-360_packet.json",
+        "sha256": "c159a2d85612684e1ef0c1a6705573f7c138cb760869e41ec9f527e46ca0eb62"
+      },
+      "truth": {
+        "bytes": 33184,
+        "path": "generated/learnfree_1925/inputs/dw1923_FB-360_truth.json",
+        "sha256": "10a62354e4de5382e48fc1b417677e66b3a576f5c5f5f9550358df6432ff8d08"
+      }
+    }
+  },
+  "input_wire_manifest": {
+    "bytes": 23710,
+    "path": "results/learnfree_1925_20261127/ls1925_FREEZE.json",
+    "sha256": "637c9950e1d28a63fc9ff02a7b67ce50b1b7ab0c6fae3f03852fc59b43a4d3e7"
+  },
+  "kept": [
+    {
+      "bytes": 52487,
+      "path": "generated/learnfree_1925/ls1925_search.cpp",
+      "sha256": "6deeba16f4f3f83591eb442f86dede6bb8aa5176a56ca87ac4fcdda008bd5c76"
+    },
+    {
+      "bytes": 136256,
+      "path": "generated/learnfree_1925/ls1925_search",
+      "sha256": "a2e3a73af28eba5737a4a7d234d6bdb26d070b1c2093b1bff41012d817be865a"
+    }
+  ],
+  "size_kib": 27756,
+  "status": "COMPLETE",
+  "utc": "2026-11-27T12:58:55.439+00:00"
+}
