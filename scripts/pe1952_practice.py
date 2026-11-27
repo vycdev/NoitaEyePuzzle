@@ -5,6 +5,7 @@ from dataclasses import asdict
 from fractions import Fraction
 from functools import lru_cache
 from hashlib import sha256
+from itertools import combinations
 from random import Random
 from time import process_time
 from unittest.mock import patch
@@ -24,7 +25,10 @@ LANE2 = ROOT.with_name("NoitaEyePuzzle-lane2")
 RECIPE = "1946-T"
 GROUPS = {"advance-dominant": ("Separator16", "Separator32", "Shared2-75", "Shared2-875"),
           "per-letter": ("L1249", "W4")}
-G = 2 * TRIM + 8
+MAX_PLANTED_GAP = 8
+FLANK = 30
+CLUSTERS = (((0, 1, 2), 28), ((6, 7, 8), 24), ((3, 5), 13))
+G = 2 * TRIM + MAX_PLANTED_GAP
 TARGET = 7
 SHARED_BAND = (20, 30)
 DRAWS = 10_000
@@ -142,19 +146,27 @@ def freeze():
         "1951/holdout": historical_seeds(earlier_holdout["holdout"]),
         "1951/analysis": [earlier_holdout["bootstrap"], earlier_holdout["shuffle"]],
     }
-    cohorts = {"validation": specs("validation", DEV), "pilot": specs("pilot", PILOT)}
-    extras = {"predictive": seed("predictive"), "eye_null": seed("eye/nulls")}
+    old_plan = read(OUT / "SEEDS.json")
+    logged["step1952/unopened or retired base"] = [
+        *historical_seeds(old_plan["validation"] + old_plan["pilot"]),
+        old_plan["predictive"], old_plan["eye_null"]]
+    cohorts = {"validation": specs("planted/validation", DEV), "pilot": specs("planted/pilot", PILOT)}
+    extras = {"predictive": seed("planted/predictive"), "eye_null": seed("planted/eye/nulls")}
     fresh = [*historical_seeds(cohorts["validation"] + cohorts["pilot"]), *extras.values()]
     assert len(set(fresh)) == len(fresh)
     assert all(not set(fresh).intersection(values) for values in logged.values())
-    write(OUT / "SEEDS.json", dict(**cohorts, **extras, compared={k: len(v) for k, v in logged.items()}))
+    write(OUT / "PLANTED_SEEDS.json",
+          dict(**cohorts, **extras, compared={k: len(v) for k, v in logged.items()}))
+    detector = ROOT / "scripts/pe1952_detector.py"
+    assert pin(detector) == next(p for p in read(OUT / "FREEZE.json")["code"]
+                                 if p["path"] == str(detector.relative_to(ROOT)))
     paths = [FRAME_PATH, GEOMETRY_PATH, LOWFLOOR, TRIM_PATH, ROOT / old.FREEZE,
-             HISTORY / "rh1951_SOURCES.json", OUT / "SEEDS.json"]
+             HISTORY / "rh1951_SOURCES.json", OUT / "PLANTED_SEEDS.json", OUT / "STAGE1.json"]
     scripts = ("pe1952_detector", "pe1952_practice", "cz1759_model", "rt1948_run",
                "rh1951_sources", "rh1951_run", "rx1946_panels", "se1944_practice",
                "ra1941_model", "el1774_model", "nj1775_model", "fm1577_common",
                "ft1578_runtime", "ls1748_data", "nj1775_run")
-    write(OUT / "FREEZE.json", dict(
+    write(OUT / "PLANTED_FREEZE.json", dict(
         version=VERSION, anchor="Exact 1929/1933 signature_hits guards including opening cuts, "
         "three repeated positions, left maximality and the cap on literal agreement. No additional anchor.",
         minimum=MINIMUM, trim=TRIM, offsets=[-MAX_OFFSET, MAX_OFFSET],
@@ -164,11 +176,20 @@ def freeze():
         "domain to equality of true relative images at the two gap boundaries. Require >=95% pooled "
         "with some shared-domain support. Record full flank chart and planted alignment "
         "agreement separately. Repeat the set audit on the pilot.",
-        recipe="1946-T uses 1941 T(q) edit probabilities, the shared 1944 opening tree and the "
-        "18 published copy placements, with the corresponding four public 1951 editions.",
+        base_recipe="1946-T uses 1941 T(q) edit probabilities, the shared 1944 opening tree and "
+        "the 18 published copy placements, with the corresponding four public 1951 editions. "
+        "The first 72 base panels yielded zero qualifying links, so the new source overrides "
+        "part of the body after the original forks to plant actual resumes.",
+        planted_recipe=dict(clusters=CLUSTERS, flank_length=FLANK, max_break_length=MAX_PLANTED_GAP,
+                            layouts="Seven pairwise resumes from two triples and one pair. Each "
+                            "arm starts one clock later than its predecessor within the cluster.",
+                            gap="One uniformly drawn length per cluster, with distinct first-gap "
+                            "letters and the inherited T(q) substitutions independently on the "
+                            "other later-arm cells. Both flanks are exact source copies.",
+                            seed="SHA256 namespace of source seed followed by /gap-planting."),
         decks_per_law={"validation": DEV, "pilot": PILOT}, law_groups=GROUPS,
-        G=G, G_basis="Eight clocks is one mean edit waiting time at the slowest T(q) rate (1/8). "
-        "The trimmed gap adds eight edge positions, so use 16 as the inclusive cutoff.",
+        G=G, G_basis="Eight is the maximum planted break and the mean edit waiting time at "
+        "the slowest T(q) rate (1/8). Add eight nominally trimmed flank positions.",
         statistic="Sum of surviving image counts divided by sum of shared-domain counts "
         "on links with 1 <= trimmed gap <= G.",
         prediction={"links": TARGET, "shared_glyph_band": SHARED_BAND, "resamples": DRAWS,
@@ -223,6 +244,37 @@ def gap_product(word, pushes):
     return positions
 
 
+def plant_resumes(text, spec):
+    rng = Random(seed(f'{spec["source_seed"]}/gap-planting'))
+    planted = [row.copy() for row in text]
+    geometry, flanks = [], []
+    for cluster, start in CLUSTERS:
+        gap = rng.randint(1, MAX_PLANTED_GAP)
+        width = 2 * FLANK + gap
+        template = text[cluster[0]][start:start + width]
+        first_gap_letter = template[FLANK]
+        unused = [letter for letter in range(27) if letter != first_gap_letter]
+        fork_letters = [first_gap_letter, *rng.sample(unused, len(cluster) - 1)]
+        for offset, (message, letter) in enumerate(zip(cluster, fork_letters, strict=True)):
+            first = start + offset
+            assert first + width <= len(planted[message])
+            copy = template.copy()
+            copy[FLANK] = letter
+            if offset:
+                for t in range(FLANK + 1, FLANK + gap):
+                    if rng.randrange(8) < spec["q_eighths"]:
+                        allele = rng.randrange(26)
+                        copy[t] = allele + (allele >= template[t])
+            planted[message][first:first + width] = copy
+        for (a, i), (b, j) in combinations(enumerate(cluster), 2):
+            left, right = start + a, start + b
+            geometry.append((i, j, right - left, left + FLANK, gap))
+            flanks.extend([(i, left, j, right, FLANK),
+                           (i, left + FLANK + gap, j, right + FLANK + gap, FLANK)])
+    assert old.prefix_lengths(planted) == sources().pairs and len(geometry) == 7
+    return planted, geometry, flanks
+
+
 def audit_link(link, text, cipher, states, pushes):
     i, j = link.pair
     a, b = link.before
@@ -275,12 +327,14 @@ def sample(rows, controls):
     result = []
     for spec in rows:
         remaining()
-        text = sources().draw(spec)
+        text, plant_geometry, flanks = plant_resumes(sources().draw(spec), spec)
         replaced = [(j, replacement(spec, text, j)) for j in range(1, len(text))] if controls else []
         for law in old.LAWS:
             key = old.practice_key(law, spec["bank_seed"], spec["move_seeds"][law])
             cipher = old.roundtrip(text, key)
             assert old.prefix_lengths(cipher) == sources().pairs
+            assert not old.physical_windows(dict(n=83, ciphertext=cipher),
+                                            dict(q=key[0], T=key[1], plaintext=text), flanks)
             windows, links = detect(cipher)
             states, pushes = deck_trace(text, key, cipher)
             clean = [dict(asdict(link), gap=link.gap,
@@ -296,6 +350,7 @@ def sample(rows, controls):
                 null.extend(dict(asdict(link), gap=link.gap) for link in null_links)
             result.append(dict(label=spec["label"], law=law, book=spec["book"], q=spec["q_eighths"],
                                windows=len(windows), null_windows=null_windows,
+                               planted_breaks=plant_geometry,
                                text_sha256=old.digest(text), cipher_sha256=old.digest(cipher),
                                links=clean, null_links=null))
     return result
@@ -318,11 +373,11 @@ def truth_pass(counts):
 def stage1():
     freeze()
     examples = toys()
-    rows = sample(read(OUT / "SEEDS.json")["validation"], controls=False)
-    write(OUT / "VALIDATION_LINKS.json", rows)
+    rows = sample(read(OUT / "PLANTED_SEEDS.json")["validation"], controls=False)
+    write(OUT / "PLANTED_VALIDATION_LINKS.json", rows)
     counts = truth_summary(rows)
     passed = truth_pass(counts)
-    checkpoint("STAGE1", "PASS" if passed else "FAIL", key_trace=counts,
+    checkpoint("PLANTED_STAGE1", "PASS" if passed else "FAIL", key_trace=counts,
                by_law={law: truth_summary([row for row in rows if row["law"] == law])
                        for law in old.LAWS},
                hand_built_toys=examples, known_key_decks=len(rows), eye_input_reads=0)
@@ -354,7 +409,7 @@ def predict(rows, law):
                   for row in rows for link in row["links"] if link["gap"] <= G]
     eligible_decks = sum(any(link["gap"] <= G for link in row["links"]) for row in rows)
     counts = Counter()
-    rng = Random(seed(f'{read(OUT / "SEEDS.json")["predictive"]}/{law}'))
+    rng = Random(seed(f'{read(OUT / "PLANTED_SEEDS.json")["predictive"]}/{law}'))
     draws = 0
     if len(population) >= TARGET:
         for draws in range(1, 20 * DRAWS + 1):
@@ -401,11 +456,11 @@ def auc_score(first, second):
 
 
 def stage2():
-    assert read(OUT / "STAGE1.json")["status"] == "PASS"
-    freeze_record = read(OUT / "FREEZE.json")
+    assert read(OUT / "PLANTED_STAGE1.json")["status"] == "PASS"
+    freeze_record = read(OUT / "PLANTED_FREEZE.json")
     for spec in freeze_record["inputs"] + freeze_record["code"]:
         verify(spec)
-    rows = sample(read(OUT / "SEEDS.json")["pilot"], controls=True)
+    rows = sample(read(OUT / "PLANTED_SEEDS.json")["pilot"], controls=True)
     write(OUT / "PILOT_LINKS.json", rows)
     curves, predictions, histograms = {}, {}, {}
     for law in old.LAWS:
@@ -457,11 +512,12 @@ def stage2():
 def main(stage):
     environment(WORK)
     remaining()
-    checkpoint(f"{stage.upper()}_START", "RUNNING", free_bytes=free_disk())
+    label = "PLANTED_STAGE1" if stage == "stage1" else stage.upper()
+    checkpoint(f"{label}_START", "RUNNING", free_bytes=free_disk())
     try:
         {"stage0": stage0, "stage1": stage1, "stage2": stage2}[stage]()
     except Exception as error:
-        checkpoint(stage.upper(), "ERROR", error=repr(error), eye_input_reads=0)
+        checkpoint(label, "ERROR", error=repr(error), eye_input_reads=0)
         raise
 
 
