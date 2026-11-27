@@ -1,0 +1,500 @@
+{
+  "awake_seconds": 3360.165,
+  "build": "clang++ -std=c++20 -O3 -Wall -Wextra -Werror scripts/ff1926_frontier.cpp -o generated/frontierfirst_1926/ff1926_frontier",
+  "cleanup_needed": false,
+  "dependencies": "macOS arm64, Apple Clang C++20, Python 3.12, PySAT 1.9.dev17, archived cd1917-v1",
+  "files": 254,
+  "ignored_directory": "generated/frontierfirst_1926",
+  "regenerate_set": "Run the built binary with: profile <profile.wire.path> <new decision.json> <new output row prefix> 180 <new CLOCK_UPTIME_RAW deadline>. Inputs and pin locations are in the pilot and case receipts.",
+  "regeneration": "The freeze pins the solver inputs and build. The witness receipts carry the reset and sparse moves, which regenerate each plaintext by following the packet glyphs.",
+  "retained": [
+    {
+      "bytes": 9482,
+      "path": "generated/frontierfirst_1926/ff1926_CHECK_FA-480_full_prefix_cd1917/ff1926_keys.jsonl",
+      "sha256": "bb8002e77291dc1207b465c2ef7b716cbacf3f917d3da8aef3eb9bfc60ebff0d"
+    },
+    {
+      "bytes": 6186672,
+      "path": "generated/frontierfirst_1926/ff1926_CHECK_FA-480_sets/ff1926_set_row3.bin",
+      "sha256": "59be2ab6e60b73c6f17fdab6dfd0d80139d74350c23f47f2dc283fc486986713"
+    },
+    {
+      "bytes": 9515,
+      "path": "generated/frontierfirst_1926/ff1926_CHECK_FB-480_full_prefix_cd1917/ff1926_keys.jsonl",
+      "sha256": "1a607b713a34706d63343b0d686593cc1e7217b1220093525a0719a64530c04f"
+    },
+    {
+      "bytes": 25688,
+      "path": "generated/frontierfirst_1926/ff1926_CHECK_FB-480_sets/ff1926_set_row3.bin",
+      "sha256": "9709f89327553ae87315fcf4f03fca28ef36971985d64e6ce84c0f0b9c7fe1ff"
+    },
+    {
+      "bytes": 1760,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_EN1-600_sets/ff1926_set_row16.bin",
+      "sha256": "f9d0d0f711fd41dfdafc6e6cbefa6178469f7f00d80eca8bec24168715bf1e83"
+    },
+    {
+      "bytes": 112237032,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_EN1-600_sets/ff1926_set_row21.bin",
+      "sha256": "9459e801911d337b89d76d545132da235f51c57ad91f7ed6bec51e6c7ce88881"
+    },
+    {
+      "bytes": 730584,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_EN1-600_sets/ff1926_set_row25.bin",
+      "sha256": "9f6e652bfe663d47b5e8c668245f0bd15d8753b8e2505e2538e38769f0f60e62"
+    },
+    {
+      "bytes": 16,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_EN1-600_sets/ff1926_set_row9.bin",
+      "sha256": "9828aa06f57fe88cd869f99f2774c8bcb45512ae2873f8a510d2851c1839a24b"
+    },
+    {
+      "bytes": 9482,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_FA-480_full_prefix_cd1917/ff1926_keys.jsonl",
+      "sha256": "bb8002e77291dc1207b465c2ef7b716cbacf3f917d3da8aef3eb9bfc60ebff0d"
+    },
+    {
+      "bytes": 6186672,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_FA-480_sets/ff1926_set_row3.bin",
+      "sha256": "59be2ab6e60b73c6f17fdab6dfd0d80139d74350c23f47f2dc283fc486986713"
+    },
+    {
+      "bytes": 9515,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_FB-480_full_prefix_cd1917/ff1926_keys.jsonl",
+      "sha256": "1a607b713a34706d63343b0d686593cc1e7217b1220093525a0719a64530c04f"
+    },
+    {
+      "bytes": 25688,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_FB-480_sets/ff1926_set_row3.bin",
+      "sha256": "9709f89327553ae87315fcf4f03fca28ef36971985d64e6ce84c0f0b9c7fe1ff"
+    },
+    {
+      "bytes": 9470,
+      "path": "generated/frontierfirst_1926/ff1926_oracle_d2/ff1926_keys.jsonl",
+      "sha256": "14ae049e1b463b72f3e7446993c74de9b450e101d381a84f4bf6a7f282aa1cd0"
+    },
+    {
+      "bytes": 9469,
+      "path": "generated/frontierfirst_1926/ff1926_ordered_oracle/ff1926_frontier.jsonl",
+      "sha256": "ce78ea57a3ba90d0ae4bbb3a399a48804222efb5b585ec140ace9322b4e8ee74"
+    },
+    {
+      "bytes": 9469,
+      "path": "generated/frontierfirst_1926/ff1926_ordered_oracle_cd1917/ff1926_keys.jsonl",
+      "sha256": "ce78ea57a3ba90d0ae4bbb3a399a48804222efb5b585ec140ace9322b4e8ee74"
+    },
+    {
+      "bytes": 1760,
+      "path": "generated/frontierfirst_1926/ff1926_pilot_backbone/ff1926_set_row16.bin",
+      "sha256": "f9d0d0f711fd41dfdafc6e6cbefa6178469f7f00d80eca8bec24168715bf1e83"
+    },
+    {
+      "bytes": 112237032,
+      "path": "generated/frontierfirst_1926/ff1926_pilot_backbone/ff1926_set_row21.bin",
+      "sha256": "9459e801911d337b89d76d545132da235f51c57ad91f7ed6bec51e6c7ce88881"
+    },
+    {
+      "bytes": 730584,
+      "path": "generated/frontierfirst_1926/ff1926_pilot_backbone/ff1926_set_row25.bin",
+      "sha256": "9f6e652bfe663d47b5e8c668245f0bd15d8753b8e2505e2538e38769f0f60e62"
+    },
+    {
+      "bytes": 16,
+      "path": "generated/frontierfirst_1926/ff1926_pilot_backbone/ff1926_set_row9.bin",
+      "sha256": "9828aa06f57fe88cd869f99f2774c8bcb45512ae2873f8a510d2851c1839a24b"
+    },
+    {
+      "bytes": 192,
+      "path": "generated/frontierfirst_1926/ff1926_toy_01/ff1926_frontier.jsonl",
+      "sha256": "aa48af09b94bef555d19c47eea65a6c3209c0651e8f6edfb99b6ee670e323ad8"
+    },
+    {
+      "bytes": 16,
+      "path": "generated/frontierfirst_1926/ff1926_toy_01/ff1926_set_row1.bin",
+      "sha256": "f3edbba20da17ff836806d1fddc5d2382241db322a26ec01b84fb83458e55dfe"
+    },
+    {
+      "bytes": 106,
+      "path": "generated/frontierfirst_1926/ff1926_toy_02/ff1926_frontier.jsonl",
+      "sha256": "492716615878f6fc5fbecfe8fa3a11ebb737a26695a805d1cf351e4b21b3a145"
+    },
+    {
+      "bytes": 8,
+      "path": "generated/frontierfirst_1926/ff1926_toy_02/ff1926_set_row1.bin",
+      "sha256": "862df4c0a078e804189dbb57bcb588b492a65c5bf6f03d2494307f7f0d7c2caa"
+    },
+    {
+      "bytes": 8,
+      "path": "generated/frontierfirst_1926/ff1926_toy_02/ff1926_set_row2.bin",
+      "sha256": "862df4c0a078e804189dbb57bcb588b492a65c5bf6f03d2494307f7f0d7c2caa"
+    },
+    {
+      "bytes": 106,
+      "path": "generated/frontierfirst_1926/ff1926_toy_04/ff1926_frontier.jsonl",
+      "sha256": "7359135ec72ba858f5e17957b3b215f0d18368e394d152d5a574fcadf1487529"
+    },
+    {
+      "bytes": 16,
+      "path": "generated/frontierfirst_1926/ff1926_toy_04/ff1926_set_row1.bin",
+      "sha256": "68c1a47fa606ba9ce531f9d767b4bd30c75f0dc29828b3ced399111f4d89ae38"
+    },
+    {
+      "bytes": 8,
+      "path": "generated/frontierfirst_1926/ff1926_toy_04/ff1926_set_row2.bin",
+      "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"
+    },
+    {
+      "bytes": 612,
+      "path": "generated/frontierfirst_1926/ff1926_toy_07/ff1926_frontier.jsonl",
+      "sha256": "98efb87a1c0e26d918a2cad608b176766b0e5d8201b4f755b1b8b8e2f938f7df"
+    },
+    {
+      "bytes": 8,
+      "path": "generated/frontierfirst_1926/ff1926_toy_07/ff1926_set_row1.bin",
+      "sha256": "f5fd3a8717ae556034c1e005f35a1d2265e7fe28cb3497f30a556a410856cf45"
+    },
+    {
+      "bytes": 48,
+      "path": "generated/frontierfirst_1926/ff1926_toy_07/ff1926_set_row2.bin",
+      "sha256": "890554b3ad5cbd96fa2877237f8e580b950f80a8b6ad32117c3721232e1d6b9a"
+    },
+    {
+      "bytes": 114,
+      "path": "generated/frontierfirst_1926/ff1926_toy_08/ff1926_frontier.jsonl",
+      "sha256": "53f9b9c8092acf6aa383e409c25def1b97f0502f91ce5e36ee973a18ac679ed0"
+    },
+    {
+      "bytes": 8,
+      "path": "generated/frontierfirst_1926/ff1926_toy_08/ff1926_set_row1.bin",
+      "sha256": "f5fd3a8717ae556034c1e005f35a1d2265e7fe28cb3497f30a556a410856cf45"
+    },
+    {
+      "bytes": 16,
+      "path": "generated/frontierfirst_1926/ff1926_toy_10/ff1926_set_row2.bin",
+      "sha256": "217ae038ac692d48151eddea4f2578fe904af10fdc1581f3b6b38f871f3ad05b"
+    },
+    {
+      "bytes": 212,
+      "path": "generated/frontierfirst_1926/ff1926_toy_11/ff1926_frontier.jsonl",
+      "sha256": "592696ee84cc2ef7c68e27486e3bf568d4fe9fa1cb422d118349e62300152a25"
+    },
+    {
+      "bytes": 32,
+      "path": "generated/frontierfirst_1926/ff1926_toy_11/ff1926_set_row1.bin",
+      "sha256": "fc8c883a96451ae31b7f05b92616935cfc1459f1cd70465b864fb6b040e96087"
+    },
+    {
+      "bytes": 8,
+      "path": "generated/frontierfirst_1926/ff1926_toy_11/ff1926_set_row2.bin",
+      "sha256": "4d9cfce4b2965fc794d4792b2ee49ebfc468e0c7cb6b951f4e0ea37fc1c2a827"
+    },
+    {
+      "bytes": 108,
+      "path": "generated/frontierfirst_1926/ff1926_toy_13/ff1926_frontier.jsonl",
+      "sha256": "5e3a33dcdf82983b55077b8b47a3c393706472402a98cb7f990c1e1ea6afe2c5"
+    },
+    {
+      "bytes": 8,
+      "path": "generated/frontierfirst_1926/ff1926_toy_13/ff1926_set_row1.bin",
+      "sha256": "a6c37cd080d3b21e66551c295ccbce8648ecec1b10f43d2a13f6b55f0386b598"
+    },
+    {
+      "bytes": 122,
+      "path": "generated/frontierfirst_1926/ff1926_toy_14/ff1926_frontier.jsonl",
+      "sha256": "05d10d22381b35485c99fcb589fb8bb83268af890fc824031adcf55743c84510"
+    },
+    {
+      "bytes": 16,
+      "path": "generated/frontierfirst_1926/ff1926_toy_14/ff1926_set_row1.bin",
+      "sha256": "03f47db2d1e84bb70fcaa8ef21d28626ad401577b96910d9a2d44dbff3815c33"
+    },
+    {
+      "bytes": 8,
+      "path": "generated/frontierfirst_1926/ff1926_toy_14/ff1926_set_row2.bin",
+      "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"
+    },
+    {
+      "bytes": 528,
+      "path": "generated/frontierfirst_1926/ff1926_toy_16/ff1926_frontier.jsonl",
+      "sha256": "6ee5b4d1393d24918d21afa6cc31d6c70210abd0aa2491d41301040fe4f6c265"
+    },
+    {
+      "bytes": 24,
+      "path": "generated/frontierfirst_1926/ff1926_toy_16/ff1926_set_row1.bin",
+      "sha256": "6a004faefe95f36babc6483c03ec0ce6b2bc0c67ef65ea717942b03fe1f1eda5"
+    },
+    {
+      "bytes": 114,
+      "path": "generated/frontierfirst_1926/ff1926_toy_17/ff1926_frontier.jsonl",
+      "sha256": "b3f7e953fbd4254b40e72797744cf43455b1dd9144264ebc5701b5c2f8ffadea"
+    },
+    {
+      "bytes": 8,
+      "path": "generated/frontierfirst_1926/ff1926_toy_17/ff1926_set_row1.bin",
+      "sha256": "9ead8eafc6d910b17055f020fac98f7848cfce247d31c4b698617ba9174a7ab0"
+    },
+    {
+      "bytes": 456,
+      "path": "generated/frontierfirst_1926/ff1926_toy_19/ff1926_frontier.jsonl",
+      "sha256": "8994d22d3b2c9f7a98675b9aee9fed576b1a0416ba1e0ce50f9d82bf2dd89319"
+    },
+    {
+      "bytes": 88,
+      "path": "generated/frontierfirst_1926/ff1926_toy_19/ff1926_set_row1.bin",
+      "sha256": "0ee24988cd1b79c83a463aa6d600829948f5f49e7e8c1809dc85655a69c210d9"
+    },
+    {
+      "bytes": 16,
+      "path": "generated/frontierfirst_1926/ff1926_toy_19/ff1926_set_row2.bin",
+      "sha256": "55b7ccf75e9634c56817448e5692b68f2b37b58cc4d4509562afed01efb10c83"
+    },
+    {
+      "bytes": 270,
+      "path": "generated/frontierfirst_1926/ff1926_toy_20/ff1926_frontier.jsonl",
+      "sha256": "ea8f9c2b896bd9c2ceaa9a7661535856e8fa28428ec8122105d52102dfb2121c"
+    },
+    {
+      "bytes": 16,
+      "path": "generated/frontierfirst_1926/ff1926_toy_20/ff1926_set_row1.bin",
+      "sha256": "1663e6e5314db0758cb195bd2fd627205b9ae972c97fffee3fc9423a3dc5f2ab"
+    },
+    {
+      "bytes": 16,
+      "path": "generated/frontierfirst_1926/ff1926_toy_20/ff1926_set_row2.bin",
+      "sha256": "68c1a47fa606ba9ce531f9d767b4bd30c75f0dc29828b3ced399111f4d89ae38"
+    },
+    {
+      "bytes": 94,
+      "path": "generated/frontierfirst_1926/ff1926_toy_22/ff1926_frontier.jsonl",
+      "sha256": "b7fdcf8270877911f84465d26bb5b74b1d927865d7a562290e5dd7e9bca2bc5b"
+    },
+    {
+      "bytes": 48,
+      "path": "generated/frontierfirst_1926/ff1926_toy_22/ff1926_set_row1.bin",
+      "sha256": "4369c50567e2ca9ac8e65626aadc833360483317de97e867ef408e6b646326f4"
+    },
+    {
+      "bytes": 16,
+      "path": "generated/frontierfirst_1926/ff1926_toy_22/ff1926_set_row2.bin",
+      "sha256": "217ae038ac692d48151eddea4f2578fe904af10fdc1581f3b6b38f871f3ad05b"
+    },
+    {
+      "bytes": 122,
+      "path": "generated/frontierfirst_1926/ff1926_toy_23/ff1926_frontier.jsonl",
+      "sha256": "8b5055f3d912d0f5c0fe8d1ce1f39febf4f98d2a2bfb40024ef0d07ab3be7cf7"
+    },
+    {
+      "bytes": 8,
+      "path": "generated/frontierfirst_1926/ff1926_toy_23/ff1926_set_row1.bin",
+      "sha256": "142999fe4f605c734a210e96700656bb3ea3e9b10036c5bef4c71840a23f12ae"
+    },
+    {
+      "bytes": 80,
+      "path": "generated/frontierfirst_1926/ff1926_toy_23/ff1926_set_row2.bin",
+      "sha256": "6b7dfd1c6da19e8ef68a5b2c64608b200b516bfaa725ee8bb0d87546163e8308"
+    },
+    {
+      "bytes": 33155,
+      "path": "generated/frontierfirst_1926/ff1926_CHECK_FA-480/ff1926_witness.json",
+      "sha256": "0ed746a28d0202a802d5eb1f6e9982c6ed0b3f52c0b958a7b727f9a403b24653"
+    },
+    {
+      "bytes": 10785,
+      "path": "generated/frontierfirst_1926/ff1926_CHECK_FA-480_sets/ff1926_frontier.txt",
+      "sha256": "7bd02363a0dd56290eca209a12c9eca4ac695ea458d97651e5ad637c9c88b722"
+    },
+    {
+      "bytes": 33188,
+      "path": "generated/frontierfirst_1926/ff1926_CHECK_FB-480/ff1926_witness.json",
+      "sha256": "64a4c0796e03990796a3ad33def81677a39adcd1c00d324474c1be2014c91708"
+    },
+    {
+      "bytes": 10565,
+      "path": "generated/frontierfirst_1926/ff1926_CHECK_FB-480_sets/ff1926_frontier.txt",
+      "sha256": "bc92049dbb2eff9f0b875b74b8bd3125dc1713134218d8beb2e3eac9e4d2b2ff"
+    },
+    {
+      "bytes": 22489,
+      "path": "generated/frontierfirst_1926/ff1926_EN_shuffle_input/ff1926_EN_shuffle.packet.json",
+      "sha256": "ffe081d6d57ca50158c5910d8aa4cac6529f792446eae7fa0b19d0b0208a0814"
+    },
+    {
+      "bytes": 11470,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_EN1-600/ff1926_frontier.txt",
+      "sha256": "34cf6dd9abcac0928b34721a12bd81327c3f40c4a7b4191a08d8c93eb77e33d7"
+    },
+    {
+      "bytes": 11470,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_EN1-600_sets/ff1926_frontier.txt",
+      "sha256": "34cf6dd9abcac0928b34721a12bd81327c3f40c4a7b4191a08d8c93eb77e33d7"
+    },
+    {
+      "bytes": 33155,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_FA-480/ff1926_witness.json",
+      "sha256": "0ed746a28d0202a802d5eb1f6e9982c6ed0b3f52c0b958a7b727f9a403b24653"
+    },
+    {
+      "bytes": 10785,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_FA-480_sets/ff1926_frontier.txt",
+      "sha256": "7bd02363a0dd56290eca209a12c9eca4ac695ea458d97651e5ad637c9c88b722"
+    },
+    {
+      "bytes": 33188,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_FB-480/ff1926_witness.json",
+      "sha256": "64a4c0796e03990796a3ad33def81677a39adcd1c00d324474c1be2014c91708"
+    },
+    {
+      "bytes": 10565,
+      "path": "generated/frontierfirst_1926/ff1926_FROZEN_FB-480_sets/ff1926_frontier.txt",
+      "sha256": "bc92049dbb2eff9f0b875b74b8bd3125dc1713134218d8beb2e3eac9e4d2b2ff"
+    },
+    {
+      "bytes": 99328,
+      "path": "generated/frontierfirst_1926/ff1926_diagnostic",
+      "sha256": "26e158cc22fe3545f0a498f047b2896f8cca6ca4c0b62e9d23d0380e403ec190"
+    },
+    {
+      "bytes": 78560,
+      "path": "generated/frontierfirst_1926/ff1926_frontier",
+      "sha256": "e773a4d4d9903b238ab1a00953f464081dba714c9232a56c753e12643b7f6a4e"
+    },
+    {
+      "bytes": 11483,
+      "path": "generated/frontierfirst_1926/ff1926_ordered_oracle/ff1926_frontier.txt",
+      "sha256": "c13ddc3852c86e9b43fb04c73b057241ffdd6550bca8fd64280206b8efb6a67c"
+    },
+    {
+      "bytes": 11470,
+      "path": "generated/frontierfirst_1926/ff1926_pilot_backbone/ff1926_frontier.txt",
+      "sha256": "34cf6dd9abcac0928b34721a12bd81327c3f40c4a7b4191a08d8c93eb77e33d7"
+    },
+    {
+      "bytes": 61,
+      "path": "generated/frontierfirst_1926/ff1926_toy_00/ff1926_frontier.txt",
+      "sha256": "2a4e77c641b12c660b8eeec932053082978058826e52a7bd8234e1f44ff047db"
+    },
+    {
+      "bytes": 106,
+      "path": "generated/frontierfirst_1926/ff1926_toy_01/ff1926_frontier.txt",
+      "sha256": "6045cc2306df3094b98b081af225142f8ec5f4d159e7855f1252752d7e13297e"
+    },
+    {
+      "bytes": 137,
+      "path": "generated/frontierfirst_1926/ff1926_toy_02/ff1926_frontier.txt",
+      "sha256": "8f2e33fe1959f51b68face1f796ee789437ddece881aac8688e0612e299aa316"
+    },
+    {
+      "bytes": 92,
+      "path": "generated/frontierfirst_1926/ff1926_toy_03/ff1926_frontier.txt",
+      "sha256": "68d009becc60740494a05ad2fc85620314f5c681861fc3b5b611e89de19f2d7a"
+    },
+    {
+      "bytes": 130,
+      "path": "generated/frontierfirst_1926/ff1926_toy_04/ff1926_frontier.txt",
+      "sha256": "6e0ecf413e666db2395676f950e9c6f104d1ff2f4fb9084f186ea097ee2fc36d"
+    },
+    {
+      "bytes": 105,
+      "path": "generated/frontierfirst_1926/ff1926_toy_05/ff1926_frontier.txt",
+      "sha256": "d73b922375d4054f70e475a2030b2f75ba71dd876ece83bf0d3509b3375f2381"
+    },
+    {
+      "bytes": 77,
+      "path": "generated/frontierfirst_1926/ff1926_toy_06/ff1926_frontier.txt",
+      "sha256": "eda54dadd05850065041f122960dbc025aa20f2400e378c6aae7e53a12a099ea"
+    },
+    {
+      "bytes": 105,
+      "path": "generated/frontierfirst_1926/ff1926_toy_07/ff1926_frontier.txt",
+      "sha256": "02a67e5c148de5a45a35ecf30152a2ee1d76351b4e3cff808a15fec42c3560bd"
+    },
+    {
+      "bytes": 149,
+      "path": "generated/frontierfirst_1926/ff1926_toy_08/ff1926_frontier.txt",
+      "sha256": "5b58540238849a2f7d17e6ac05a612494025e18abf3f9eee1897ede839cc044f"
+    },
+    {
+      "bytes": 115,
+      "path": "generated/frontierfirst_1926/ff1926_toy_09/ff1926_frontier.txt",
+      "sha256": "22f9331754ae92fa527e095cea28ea4cd7a542937a7f22bee6d8914be428dd0b"
+    },
+    {
+      "bytes": 87,
+      "path": "generated/frontierfirst_1926/ff1926_toy_10/ff1926_frontier.txt",
+      "sha256": "9d8ae85cab89c293786fd79f85de6dd5f4069e20503bfb543203ee28be48123e"
+    },
+    {
+      "bytes": 117,
+      "path": "generated/frontierfirst_1926/ff1926_toy_11/ff1926_frontier.txt",
+      "sha256": "31612b563ac9811889c5b3a64e6ee657b294219d51f2318f4813b81408d6c5ba"
+    },
+    {
+      "bytes": 80,
+      "path": "generated/frontierfirst_1926/ff1926_toy_12/ff1926_frontier.txt",
+      "sha256": "d4491bf393171358c40813ba7b2b9d69dc2eac206a28d69172a84f9f4f1b2366"
+    },
+    {
+      "bytes": 126,
+      "path": "generated/frontierfirst_1926/ff1926_toy_13/ff1926_frontier.txt",
+      "sha256": "c772f730c6649303d9551d84edc663a9638bee2a17a52971e900498beb7f8334"
+    },
+    {
+      "bytes": 163,
+      "path": "generated/frontierfirst_1926/ff1926_toy_14/ff1926_frontier.txt",
+      "sha256": "f0d0226fa848045f13a2ab06d59dd664cfcc5f303a2f8d0f31f3bf95fb0b64b9"
+    },
+    {
+      "bytes": 68,
+      "path": "generated/frontierfirst_1926/ff1926_toy_15/ff1926_frontier.txt",
+      "sha256": "ce89f6d8fd0d11f47160f7ce742963f1692d18154768717cffc242006f8755e4"
+    },
+    {
+      "bytes": 93,
+      "path": "generated/frontierfirst_1926/ff1926_toy_16/ff1926_frontier.txt",
+      "sha256": "8da1948fcceb0acab3e5379efd9941c1e6429f183a6d915681b92b6974487a19"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/frontierfirst_1926/ff1926_toy_17/ff1926_frontier.txt",
+      "sha256": "a9cb9e051c52f474da513d46d0695d84293929147b71dc113f0866b9fd811bcd"
+    },
+    {
+      "bytes": 92,
+      "path": "generated/frontierfirst_1926/ff1926_toy_18/ff1926_frontier.txt",
+      "sha256": "ce9fbe108d42b4ea48ca69043b727120b5fbeba1b0fb63ec37634343dcd9bcb0"
+    },
+    {
+      "bytes": 138,
+      "path": "generated/frontierfirst_1926/ff1926_toy_19/ff1926_frontier.txt",
+      "sha256": "b763235a1b0a4911aba90f1f8778f87b53640de383348fe721e87a77b80c4202"
+    },
+    {
+      "bytes": 95,
+      "path": "generated/frontierfirst_1926/ff1926_toy_20/ff1926_frontier.txt",
+      "sha256": "bb2a7690166ab7532d1235f49197cce407435ccb319b6a16308fb98e58edd0bd"
+    },
+    {
+      "bytes": 82,
+      "path": "generated/frontierfirst_1926/ff1926_toy_21/ff1926_frontier.txt",
+      "sha256": "57dde7ffbd2a8bab6c84faccd769489784f26d1020adf8c86fd48254a209ffca"
+    },
+    {
+      "bytes": 115,
+      "path": "generated/frontierfirst_1926/ff1926_toy_22/ff1926_frontier.txt",
+      "sha256": "80102bd6af9b06b1e1ee7b6cb9e0747116fd4693a34c811caa7b91646c8b6668"
+    },
+    {
+      "bytes": 155,
+      "path": "generated/frontierfirst_1926/ff1926_toy_23/ff1926_frontier.txt",
+      "sha256": "32a28796adf660a3588938f22b81823e7b43ed56f296581240e8f06b53f0fddb"
+    }
+  ],
+  "retained_format": "Candidates store four destination bytes followed by four source bytes. Unused entries are 255. Implicit sets contain all legal moves.",
+  "seeds": {
+    "english_control": 132531423714212406674487589343638917311,
+    "toys": 192601
+  },
+  "status": "KEPT",
+  "total_bytes": 290270476,
+  "utc": "2026-11-27T13:44:36.178+00:00"
+}
