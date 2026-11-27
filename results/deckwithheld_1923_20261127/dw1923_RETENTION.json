@@ -1,0 +1,29 @@
+{
+  "awake_seconds": 492.469,
+  "binary": {
+    "bytes": 116192,
+    "path": "generated/deckwithheld_1923/dw1923_search",
+    "sha256": "8e6ea70a8e7bdb3c5ea3b1c65436910f9788c11ccab68d1d81733f3dcb6db84d"
+  },
+  "bytes": 700497,
+  "cleanup_needed": false,
+  "files": 265,
+  "freeze": {
+    "bytes": 14572,
+    "path": "results/deckwithheld_1923_20261127/dw1923_FREEZE.json",
+    "sha256": "7ac2df6bd3d8844a2b6030059401dca3dd84db389540576096d6ab04880d64da"
+  },
+  "kept": "Frozen generated C++ and native binary, original synthetic inputs, exact solver wires, toy inputs, native receipts and local witnesses.",
+  "path": "generated/deckwithheld_1923",
+  "rebuild": [
+    "patch -s -o generated/deckwithheld_1923/dw1923_search.cpp scripts/cd1917_search.cpp < scripts/dw1923_search.patch",
+    "clang++ -std=c++20 -O3 -Wall -Wextra -Werror /Users/vycdev/code/NoitaEyePuzzle/generated/deckwithheld_1923/dw1923_search.cpp -o /Users/vycdev/code/NoitaEyePuzzle/generated/deckwithheld_1923/dw1923_search"
+  ],
+  "source": {
+    "bytes": 39232,
+    "path": "generated/deckwithheld_1923/dw1923_search.cpp",
+    "sha256": "032871f59589b155cc9ebf9053d7282d8bb6d3b45147e764386b3bb8f46445ae"
+  },
+  "status": "KEPT",
+  "utc": "2026-11-27T12:32:55.470+00:00"
+}

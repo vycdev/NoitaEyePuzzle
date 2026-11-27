@@ -1,3 +1,43 @@
+<!-- BEGIN_DECKWITHHELD_1923 -->
+## Daily summary — November 27, 2026 UTC, step 1923
+
+The computer recovered the entire starting card order and read all three Finnish practice packets when given the positions that each letter moves.
+In the longer practice packet, giving the computer none of the starting cards still let it read every letter.
+Both shorter practice packets also read when given the moved positions for just twenty of the most frequent letters.
+Six letters in one shorter reading differed from the original, and that reading reproduced exactly the same nine coded messages.
+The shuffled packet and the test with deliberately wrong positions had no legal solution under the supplied clues.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1923-CHECK / 1 | Bind starting card names only when a backward trace reaches them. Compare with brute force and replay the full-size baseline. | **PASS.** 48 toys, 40,435 literal tuples, 10 keyless cases and 11 partly identified cases. Full Arm P reproduced, and the two-slot swap was rejected. [Checks](../results/deckwithheld_1923_20261127/dw1923_STAGE1.json) |
+| 1923-PILOT / 1 | Give FA-480 all moved positions and a nested sample of 83, 40, 10 or zero starting card names. | **READ at all four rungs.** Each gave 1,027/1,027 and nine exact replays in 0.009–0.022 CPU seconds. The 40-slot gate opened. [Pilot](../results/deckwithheld_1923_20261127/dw1923_STAGE2.json) |
+| 1923-WITHHELD / 1 | Give true moved positions on all rows, then on the 20 most frequent mutable rows for both 360-letter packets. Compare the matched glyph shuffle and a wrong frequent-row set. | **Synthetic feasibility.** All sets 3/3, top 20 at 360 2/2, all 83 card names correct in every read. Both controls keyless. [Frozen runs](../results/deckwithheld_1923_20261127/dw1923_STAGE3.json) |
+
+| UTC date / step | Solver and family | Known letters and result | Budget |
+| --- | --- | --- | --- |
+| 2026-11-27 / 1923 | dw1923-v1, W4 with readers and true moved sets | 360 · 2/2 with all sets and 2/2 with 20 sets. The common-rung 3-of-4 count remains unmeasured. Zero owner-gate credit. | 120 CPU s per pilot, 1,200 CPU s per main case, 3 h awake cap. [Tracked row](../results/deckwithheld_1923_20261127/dw1923_TRACKED_ROW.json) |
+
+[Report](DECKWITHHELD_20261127.md)
+
+<!-- END_DECKWITHHELD_1923 -->
+
+<!-- Folded in step 1923 · notes/pending/step1922_IDEAS_ROWS.md · 7244fb008d1731bbe20605a0c273eee70890290eae0ef518b9998114da462013 -->
+
+# Step 1922 · Tier 1 · 2026-11-27
+
+The short score picked out the right moved positions in only one of six eligible cases on each Finnish practice deck, and it also picked them once on a shuffle. Readable Finnish appeared in the two checks with moved positions supplied, while the failed score pilot kept the new search closed.
+
+| Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| Chronological read depth ranks the true moved positions of frequent W4 rows. | Top 5% ranking in at least 4/6 eligible cells on both decks with no matching shuffle preference. | Compare the true set with 200 route-pool and 200 uniform legal sets per cell at 0, 6 or 13 true rows supplied. Repeat matched row-21 cells on archived shuffles. | **NOTHING at the frozen gate.** FA-480 and FA-360 each 1/6. Shuffles 1/2. Zero keys in 8,020 calls at 512 arcs each. [Pilot](../results/beamfreq_1922_20261127/bf1922_STAGE1.json) |
+| The archived supplied-position readings reproduce byte for byte. | Both legal witnesses replay nine messages. | Re-run FA-480 Arm P and the FA-360 20-row oracle in cd1917-v1 and check independent physical replay. | **Synthetic feasibility.** FA-480 1,027/1,027 in 0.012053 CPU s, FA-360 1,021/1,027 in 0.024087 CPU s. Zero owner-gate credit. [Replays](../results/beamfreq_1922_20261127/bf1922_STAGE0_REPLAYS.json) |
+
+| UTC date | Step and solver | Known letters and tracked result | Budget |
+| --- | --- | --- | --- |
+| 2026-11-27 | 1922 · cd1917-v1 with pi1920-v1 pools | 480 and 360 · starting deck supplied, positions-free threshold unestablished, beam gate closed | 79.803 pilot CPU s; 512 arc trials per call; 3 h awake cap |
+
+[Report](BEAMFREQ_20261127.md)
+
 <!-- BEGIN_SPARSEFRAME_1919 -->
 ## Daily summary — November 27, 2026 UTC, step 1919
 
