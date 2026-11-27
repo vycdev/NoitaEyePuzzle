@@ -1,0 +1,311 @@
+{
+  "awake_seconds": 2884.619,
+  "case": "S2-shuffle",
+  "error": null,
+  "found": false,
+  "last_reader": "1896 arm A",
+  "mask": {
+    "bytes": 9459,
+    "path": "results/sealff600b_1938_20261127/generated/packets/S2-shuffle.mask.json",
+    "sha256": "1afb7f1b4a887e65baa9a856db0ddb7e54cbe3797f240074b27cca7a0d8688ba"
+  },
+  "menu": {
+    "bytes": 22646,
+    "path": "results/sealff600b_1938_20261127/MENU_S2-shuffle.json",
+    "sha256": "fc2c5ecdc9270cc00bd53fe510d4645b41452252dfe7db309e6f03b9a1709f1d"
+  },
+  "packet": {
+    "bytes": 22419,
+    "path": "results/sealff600b_1938_20261127/generated/packets/S2-shuffle.packet.json",
+    "sha256": "94f26dfd34cc1f54712510c1657cf5e326cffb56b912fd3907e034a751e8e59d"
+  },
+  "proposal_cpu_seconds": 913.243462,
+  "remaining_awake_seconds": 11515.381,
+  "replay": null,
+  "solver_cpu_seconds": 8.117408000000001,
+  "stages": {
+    "1896 arm A": {
+      "allowance": 1493.963305,
+      "filtered_sizes": [
+        1,
+        374,
+        332,
+        1,
+        1,
+        374,
+        1,
+        1115,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        374,
+        1,
+        1,
+        1,
+        1,
+        1,
+        371,
+        332,
+        1,
+        375,
+        1
+      ],
+      "partial": [
+        {
+          "candidates": null,
+          "conflicts": null,
+          "cpu_seconds": 0.028310000000000057,
+          "rank_width": 32,
+          "status": "PROVED_KEYLESS"
+        },
+        {
+          "candidates": null,
+          "conflicts": null,
+          "cpu_seconds": 0.09245000000000014,
+          "rank_width": 128,
+          "status": "PROVED_KEYLESS"
+        },
+        {
+          "candidates": null,
+          "conflicts": null,
+          "cpu_seconds": 0.2108000000000001,
+          "rank_width": 384,
+          "status": "PROVED_KEYLESS"
+        }
+      ],
+      "propagation": [],
+      "rank_width": null,
+      "reason": "incompatible known-prefix glyph routes",
+      "sat_calls": 0,
+      "solver_cpu_seconds": 2.080713,
+      "status": "PROVED_KEYLESS",
+      "timing": {
+        "awake_seconds": 2.429573,
+        "cap_awake_seconds": 11277.812104125042,
+        "cpu_seconds": 2.080713,
+        "finished_utc": "2026-11-27T16:57:39.628+00:00",
+        "free_bytes_before": 117964800000,
+        "launched_utc": "2026-11-27T16:57:37.199+00:00",
+        "peak_rss_bytes": 64831488,
+        "peak_sampled_threads": 1,
+        "pid": 43038,
+        "reaped": true,
+        "returncode": 0,
+        "watchdog": null
+      }
+    },
+    "ff1930-v2": {
+      "reported_phase_cpu_seconds": 1.2536579999999997,
+      "rungs": [
+        {
+          "active_rows": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "d": 2,
+          "dropped": [
+            1,
+            2
+          ],
+          "lengths_sum": 1027,
+          "menu_cpu_seconds": 0.5636459999999999,
+          "menu_decision": {
+            "bytes": 916,
+            "path": "results/sealff600b_1938_20261127/generated/ff1926_fr1930_frontier__S2-shuffle_d2/ff1926_prefix_decision.json",
+            "sha256": "fb5b1c2bbbb7a3a0ae725179d76ec54d026bb85c55b5234ed7c56d7a2a786ffc"
+          },
+          "menu_reason": "incompatible known-prefix glyph routes",
+          "menu_status": "PROVED_KEYLESS",
+          "prefix_lengths": [
+            98,
+            102,
+            117,
+            101,
+            136,
+            123,
+            118,
+            119,
+            113
+          ],
+          "prefix_menu": {
+            "bytes": 2462923,
+            "path": "results/sealff600b_1938_20261127/generated/ff1926_fr1930_frontier__S2-shuffle_d2/ff1926_prefix_menu.json",
+            "sha256": "b0d9c3d32967bd45486c2920562074b13097ce609fb6174d1636f8ca1f517136"
+          },
+          "prefix_packet": {
+            "bytes": 22317,
+            "path": "results/sealff600b_1938_20261127/generated/ff1926_fr1930_frontier__S2-shuffle_d2/ff1926_prefix_packet.json",
+            "sha256": "d409dc1b23be4e796ddb964993dc9dbc987e90fec3cdbcdac88dba2b7c859732"
+          },
+          "sat_calls": 0,
+          "width": null
+        },
+        {
+          "active_rows": [
+            0,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "d": 4,
+          "dropped": [
+            1,
+            2,
+            5,
+            16
+          ],
+          "lengths_sum": 1027,
+          "menu_cpu_seconds": 0.41708199999999995,
+          "menu_decision": {
+            "bytes": 899,
+            "path": "results/sealff600b_1938_20261127/generated/ff1926_fr1930_frontier__S2-shuffle_d4/ff1926_prefix_decision.json",
+            "sha256": "e0812835c6f7678d30f99d9f875f6ced6cc83f4c670c9c33c92a55e2ad6614a2"
+          },
+          "menu_reason": "incompatible known-prefix glyph routes",
+          "menu_status": "PROVED_KEYLESS",
+          "prefix_lengths": [
+            98,
+            102,
+            117,
+            101,
+            136,
+            123,
+            118,
+            119,
+            113
+          ],
+          "prefix_menu": {
+            "bytes": 1840571,
+            "path": "results/sealff600b_1938_20261127/generated/ff1926_fr1930_frontier__S2-shuffle_d4/ff1926_prefix_menu.json",
+            "sha256": "95f15dd348680914837970983c6a1c1da7047575a5c79c71717d70435b51e092"
+          },
+          "prefix_packet": {
+            "bytes": 22269,
+            "path": "results/sealff600b_1938_20261127/generated/ff1926_fr1930_frontier__S2-shuffle_d4/ff1926_prefix_packet.json",
+            "sha256": "3f9d0f52a6a2f163b0a6ba4ff03b8eaf0a767457cf537b20de6d8630503e1019"
+          },
+          "sat_calls": 0,
+          "width": null
+        },
+        {
+          "active_rows": [
+            0,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            24,
+            25,
+            26
+          ],
+          "d": 6,
+          "dropped": [
+            1,
+            2,
+            5,
+            16,
+            22,
+            23
+          ],
+          "lengths_sum": 1027,
+          "menu_cpu_seconds": 0.2729299999999999,
+          "menu_decision": {
+            "bytes": 881,
+            "path": "results/sealff600b_1938_20261127/generated/ff1926_fr1930_frontier__S2-shuffle_d6/ff1926_prefix_decision.json",
+            "sha256": "a2a0926432f2ae88bb17a1ee3ebc6822b269508f8a85963c8770c1d441f69ca4"
+          },
+          "menu_reason": "incompatible known-prefix glyph routes",
+          "menu_status": "PROVED_KEYLESS",
+          "prefix_lengths": [
+            98,
+            102,
+            117,
+            101,
+            136,
+            123,
+            118,
+            119,
+            113
+          ],
+          "prefix_menu": {
+            "bytes": 1255659,
+            "path": "results/sealff600b_1938_20261127/generated/ff1926_fr1930_frontier__S2-shuffle_d6/ff1926_prefix_menu.json",
+            "sha256": "b0c40da8a6b7a3206e50ef77cfca25df418715b2cf3eeefd0d31e41e90ba585c"
+          },
+          "prefix_packet": {
+            "bytes": 22253,
+            "path": "results/sealff600b_1938_20261127/generated/ff1926_fr1930_frontier__S2-shuffle_d6/ff1926_prefix_packet.json",
+            "sha256": "0b7a22f50456ba8c4607a4513f95e597071ed48b9741325aa7aa78bbaa425bb1"
+          },
+          "sat_calls": 0,
+          "width": null
+        }
+      ],
+      "solver_cpu_seconds": 6.036695000000001,
+      "status": "KEYLESS_PREFIX_LADDER"
+    }
+  },
+  "status": "PROVED_KEYLESS",
+  "utc": "2026-11-27T16:57:39.630+00:00",
+  "witness": null
+}
