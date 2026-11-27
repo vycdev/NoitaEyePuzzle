@@ -1,3 +1,56 @@
+## Daily summary — November 27, 2026 UTC, step 1962
+
+We tested whether knowing the opening letters could reveal both the reading positions and the special card move used for spaces in a practice version of the Noita puzzle.
+Both practice decks read with 48 opening characters per message.
+The program replayed all nine messages exactly for every key it accepted.
+Four of the four fresh practice decks met the reading rule.
+The next test should check guessed openings in a new practice panel with answers held back.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1962 joint validation / 1 | Hidden reader sites and a hidden space move can share one exact constraint model. | Replay the archived solver, enumerate 24 toys and verify the full and pinned English controls. | **PASS.** Thirty prior packet hashes matched, twenty-four toys agreed, and the full-crib and pinned-site English validations read exactly. [Stage1 Validation](../results/joincrib_1962_20261127/STAGE1_VALIDATION.json) |
+| 1962 joined cribs / 1 | The supplied space site and opening letters jointly constrain the remaining readers and the move. | Test 48, descend to 24 and 12 while a deck reads, or try a single 96-character diagnostic if both 48s miss. | **Practice reads**. 48 characters, 2/2 exact (EN1 1,027/1,027 (42.66 CPU s), FI1 1,027/1,027 (8.87 CPU s)) · 24 characters, 0/2 exact (EN1 capped (902.52 CPU s), FI1 capped (902.39 CPU s)). Fresh 4/4. [Report](JOINCRIB_20261127.md) |
+
+| UTC date | Step | Solver and inputs | Result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1962 | jc1962-v1, Separator16, space site supplied, other reader sites and move withheld | 48 opening characters per message, 4/4 fresh reads. | 900 process CPU seconds per case, two workers. [Tracked Row](../results/joincrib_1962_20261127/TRACKED_ROW.json) |
+
+<!-- Folded in step 1962 · notes/pending/step1958_IDEAS_ROWS.md · e5f23930bdecbab674371748e0f977a41076d8fb12d4fb404c9416ce1bf22424 -->
+
+# Step 1958 · Tier 1 handoff
+
+The solver read both practice decks with 12 opening letters per message, and both six-letter searches hit the time cap without a key. All four fresh decks also read at 12 letters, and every control exhausted without a key.
+
+| Idea | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1958 crib propagation validation | 1 | Known letters connect glyph reset positions to shared read sites when the space move is supplied. | Rebuild bi1954-v1 A1, compare against exhaustive toy search at 0, 2 and 5 opening letters, apply unrelated toy cribs, and replay the four full keys. | **PASS.** Historical A1 hashes and 39/9/69 nodes reproduced. All 72 toy comparisons agree, all 24 wrong cribs are keyless, and all 36 full-key messages replay. [Validation](../results/bankcrib_1958_20261127/STAGE1.json) |
+| 1958 reader-set crib ladder | 1 | A short per-message opening crib can replace a supplied reader bank for Separator16 practice decks. | Frozen EN1/FI1 ladder at 48, 24, 12 and 6 letters, with the space site and move supplied. Test six law/shuffle controls and two wrong cribs at the lowest reading rung. | **12 reads, 6 caps.** Both read 1,027/1,027 up to uncribbed naming at 48, 24 and 12, with exact replay and one plaintext pattern each. Both capped at 6 with zero keys. All eight controls exhausted keyless at 12. [Report](BANKCRIB_20261127.md) |
+| 1958 fresh crib holdout | 1 | The 12-letter result transfers to new opened draws from the step 1941 generator. | Push new seeds before generating two English and two Finnish plants with one matched shuffle each. | **4/4 read.** All four exhausted with a single plaintext pattern and 1,027/1,027 characters after renaming. All four shuffles exhausted keyless. Opened feasibility pass. [Fresh results](../results/bankcrib_1958_20261127/FRESH.json) |
+
+| UTC date / step | Solver and law | Supplied | Opening letters and distinct cells | Development and fresh results | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-27 / 1958 | bc1958-v1, Separator16 | Space site and move supplied, reader set withheld | 12 letters per message, 108 physical positions and 39 distinct opening-tree cells per deck | Development 2/2 read, both capped at 6, all eight controls keyless. Fresh 4/4 read and 4/4 shuffles keyless. | 600 solver CPU seconds per case, at most two workers. |
+
+<!-- Folded in step 1962 · notes/pending/step1961_IDEAS_ROWS.md · ebeb585a4412b80b236613f95c48ff57a52b0ba63b562b81dfd9b67ccf3231f9 -->
+
+# Step 1961 Tier 1 rows
+
+The test asked whether only 16 card identities can be moved by space, using matches one clock apart across the nine bodies. The W4 practice control's median was 15, so the frozen pilot stopped with the Eye glyphs unopened and the marked-card idea unresolved.
+
+| ID | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1961-MARKED | Space moves at most 16 fixed card identities. | Strip each frame glyph, compare both directions across bodies one clock apart and count each matching glyph once. Require each 50-draw control median to exceed 16 before the practice gate. | **UNCLEAR, stopped at the pilot.** Separator16, W4 and the equal-width physical-site control had medians **21/15/21** and exceeded 16 in **43/21/43 of 50** draws. The practice gate and Eye count stayed closed. [Pilot](../results/markedcards_1961_20261128/STAGE0.json) |
+
+<!-- Folded in step 1962 · notes/pending/step1963_IDEAS_ROWS.md · 495099c243b1202aab44a219d2bfa4d212b2cddc54ae5bfa4b6b864493b83770 -->
+
+# Step 1963 Tier 1 rows
+
+The nine Eye messages showed no shared glyph between neighboring layers at any of their five opening forks, and no readable text appeared. The same check rarely found a shared glyph on practice decks that let space move those cards, so the guard is still unresolved.
+
+| ID | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1963-PROTECTED | Space can move 16 sites only outside the fixed readers and their successors. | Strip the frame and require disjoint glyph sets at consecutive depths in each three-layer opening fan. Check 144 cross-branch pairs across five forks, with matched unguarded Separator16 and W4 controls. | **UNCLEAR, unresolved.** No Eye overlap among 302 descendant pairs. Pilot overlaps were 0/50 guarded, 1/50 unguarded and 0/50 W4. All 20 guarded practice sheets passed and both checkers agreed on all 60. Optional guarded support leaves `C(29,16)` choices. [Report](PROTECTEDREADS_20261128.md) |
+
 ## Daily summary — November 27, 2026 UTC, step 1959
 
 We tested whether opening letters could reveal the special card move used for spaces in a practice version of the Noita puzzle.
