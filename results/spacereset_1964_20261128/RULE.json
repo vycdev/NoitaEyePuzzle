@@ -1,0 +1,449 @@
+{
+  "access": {
+    "input": {
+      "frozen_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+      "input_receipt": "results/newclass_1957_20261127/EYE_ACCESS.json",
+      "path": "data/derived/trigrams.csv",
+      "prior_commit": "9982ebdf2"
+    },
+    "prediction": "Unexamined full reset feasibility for every body cell. No recovery run or named letters.",
+    "prior_published": {
+      "forks": [
+        [
+          0,
+          1,
+          24
+        ],
+        [
+          0,
+          2,
+          24
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          0,
+          5,
+          2
+        ],
+        [
+          0,
+          6,
+          2
+        ],
+        [
+          0,
+          7,
+          2
+        ],
+        [
+          0,
+          8,
+          2
+        ],
+        [
+          1,
+          2,
+          24
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          1,
+          7,
+          2
+        ],
+        [
+          1,
+          8,
+          2
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          5,
+          2
+        ],
+        [
+          2,
+          6,
+          2
+        ],
+        [
+          2,
+          7,
+          2
+        ],
+        [
+          2,
+          8,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          3,
+          6,
+          5
+        ],
+        [
+          3,
+          7,
+          5
+        ],
+        [
+          3,
+          8,
+          5
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          4,
+          6,
+          9
+        ],
+        [
+          4,
+          7,
+          9
+        ],
+        [
+          4,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          5
+        ],
+        [
+          5,
+          7,
+          5
+        ],
+        [
+          5,
+          8,
+          5
+        ],
+        [
+          6,
+          7,
+          20
+        ],
+        [
+          6,
+          8,
+          20
+        ],
+        [
+          7,
+          8,
+          20
+        ]
+      ],
+      "lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "windows": [
+        [
+          0,
+          52,
+          2,
+          64,
+          25
+        ],
+        [
+          1,
+          28,
+          2,
+          33,
+          28
+        ],
+        [
+          1,
+          31,
+          2,
+          71,
+          25
+        ],
+        [
+          1,
+          59,
+          2,
+          69,
+          27
+        ],
+        [
+          1,
+          61,
+          2,
+          36,
+          25
+        ],
+        [
+          4,
+          62,
+          6,
+          71,
+          28
+        ],
+        [
+          4,
+          62,
+          7,
+          74,
+          28
+        ],
+        [
+          4,
+          62,
+          8,
+          72,
+          28
+        ],
+        [
+          6,
+          56,
+          8,
+          57,
+          33
+        ],
+        [
+          6,
+          67,
+          7,
+          70,
+          34
+        ],
+        [
+          6,
+          67,
+          8,
+          68,
+          30
+        ],
+        [
+          6,
+          70,
+          8,
+          71,
+          28
+        ],
+        [
+          6,
+          71,
+          8,
+          72,
+          28
+        ],
+        [
+          6,
+          81,
+          7,
+          84,
+          26
+        ],
+        [
+          7,
+          33,
+          8,
+          32,
+          33
+        ],
+        [
+          7,
+          67,
+          8,
+          65,
+          33
+        ],
+        [
+          7,
+          73,
+          8,
+          71,
+          28
+        ],
+        [
+          7,
+          74,
+          8,
+          72,
+          28
+        ]
+      ]
+    }
+  },
+  "awake_seconds": 569.134,
+  "control_matching": "Step 1961 Separator16 and W4 generator. Use its pinned template, check both sides of all 18 windows against the prior synthetic signatures, preserve lengths, exact prefix tree and zero doubles. Keep the first draw with no final space in any body. The inherited space schedule can contain consecutive spaces or long words. Those source properties are recorded separately.",
+  "decision": {
+    "alternatives": "Only if EXPLORATORY. Enumerate complete legal assignments with s=0, ignore permutation of unused letter names, and write one rank transcript per class. Record simple unlabeled word and rank counts only.",
+    "caps": "A capped Eye or a capped comparison remains UNRESOLVED unless Eye UNSAT is proved.",
+    "eye_sat": "EXPLORATORY if at least 6 of 8 proved UNSAT in each control arm and every compared case resolves. Otherwise UNRESOLVED.",
+    "eye_unsat": "EXCLUDED exactly even if any controls cap.",
+    "pilot": "At least 7 of 8 reset plants SAT. Controls do not gate the Eye input.",
+    "toys": "At least 24 exact matches including SAT and UNSAT, and every planted witness valid."
+  },
+  "model": {
+    "ages": "Strip CSV index zero, begin age zero at the first body glyph, and retain all other cells. At age a the glyph coordinate minus a mod 83 is the reader.",
+    "cards": 83,
+    "nonadjacent_cyclic_readers": true,
+    "readers": 27,
+    "space_coordinate": 0,
+    "unknowns": "Bijection for all 83 glyphs, exactly 27 distinct fixed reader sites, and the reset ages. The opening and window facts do not add constraints beyond the visible prefix equality used for equivalent state sharing.",
+    "words": "1\u201312 letters, no initial, consecutive, or terminal spaces. A body may end after any 1\u201312 letters of its last word, complete or cut off. The space reads its own site before resetting. Shift gauge fixes the space site at zero."
+  },
+  "pins": {
+    "data/reference_texts/kalevala_english_pg5186.txt": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+    "data/reference_texts/kalevala_finnish_pg7000.txt": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+    "results/commtrim_1761_20261125/PROTOCOL.json": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a",
+    "results/markedcards_1961_20261128/RULE.json": "c2768a535f0c968a651bb5dbc6f590fc03b8dfaa894b4ca79e973a950fad8cb9",
+    "results/markedcards_1961_20261128/STAGE0.json": "a6be2304e1f9b7934ec44673838be28b2602a2691a59c8679b944d69f6046380",
+    "results/relabelwidth_1953_20261127/STAGE3.json": "f2662538c5fd5b23ab77a2f244ba40ffd2a9f6f6969c754cf042813553ea7021",
+    "results/spacereset_1964_20261128/START.json": "aa0cb4ecc31deeac5f222e67abb21cfc77bdba4e422f81d46179e72c63be68e8",
+    "results/trailer_1960_20261128/EYE_FREEZE.json": "e2ca86d906d4d6acd9179b1b740b4767cc916b5bd08243da186e9fe950c53e06",
+    "results/trailer_1960_20261128/SHORTLIST.md": "c949cecb71a71e66977d3e0becc5b9a8c7def13706b529a17672001bc27469b7",
+    "scripts/cz1759_model.py": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c",
+    "scripts/el1774_model.py": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b",
+    "scripts/fm1577_common.py": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe",
+    "scripts/mk1961_checker.py": "ad837f406fae46c53c5f3c641c4489cff5f9e410566e6f81d63e97278cf7e75e",
+    "scripts/mk1961_practice.py": "53345ed220a39751640dcc56ccfef5162e8fea7e122089c55be2ad5c5f9a24b7",
+    "scripts/mk1961_run.py": "e66a618c1daae8ab89252f8db0d093de608f9c99bbdf9cdf2e4c836db27cff7e",
+    "scripts/nc1957_decks.py": "cb5c1675545cb89f62751765cda7a56c8e5500a60bf0bd6687ba49b88d0ae1e5",
+    "scripts/nc1957_geometry.py": "a53bc12a880797e868830440f9ebc10b1810447e95fadefcfc1b166d52cde630",
+    "scripts/nc1957_model.py": "57f36acde7cdabbd672847f829f2a2e1f56c330843992e30fad5ef33a2f55a19",
+    "scripts/nc1957_run.py": "e41136ea15cc2917c1a62ceee0a3627bf1b82b86f4ceb91175043ca732e1f81e",
+    "scripts/nj1775_model.py": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239",
+    "scripts/ra1941_model.py": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7",
+    "scripts/sr1964_cases.py": "64f6ba49b9909fe12643543ab072ff1564983bf7bd9ce5f27de23fec24701868",
+    "scripts/sr1964_model.py": "41f7cd7ef812fe1f53792afbbaf99b302ab0d28bd2b7fc5c11a659d88fe44c67",
+    "scripts/sr1964_run.py": "3bf7eb6945b994680541c72a7c47009bd1046cb7798b0b38f000aebe88cb512d",
+    "scripts/sr1964_toys.py": "b20a12daf33a7f8547525ac661d69689f161dcd7861550200d73f8e3915e314b"
+  },
+  "plant_matching": "Four EN/FI folded-to-ASCII word samples each. Seeded word draws, with three-letter words used for the common prefix and literal copied window blocks. Greedily try every window under the padded four-cell block layout. Fill remaining cells with sampled words in range and allow a cut-off final word. Draw legal decks until zero doubles. Record every kept location and pattern separately.",
+  "process_cpu_seconds": 0.830449,
+  "raw_eye_reads": 0,
+  "seeds": {
+    "cases": {
+      "Separator16": [
+        1172078969617710436,
+        5392950189768348548,
+        11279509261256187204,
+        18419943159540176078,
+        2602702675811880463,
+        4338138237960832393,
+        12931042838337775604,
+        10950386403286541589
+      ],
+      "W4": [
+        5120044986759810780,
+        15842159247337437472,
+        1815779356921197158,
+        9817585071021312802,
+        3772191456846748406,
+        4291101094769929584,
+        5722605310743158326,
+        2804502479641819046
+      ],
+      "reset": [
+        4317452286943573830,
+        10816211137651711480,
+        4826167722500086886,
+        1675261697863857860,
+        1322610341287652452,
+        3176988075650896514,
+        11406953952804276241,
+        11630083802440641235
+      ]
+    },
+    "toys": 17612532266558364017
+  },
+  "side_remark": "For each published window report actual longest consecutive unequal run. Only if the aligned source includes the same letters and spaces does the first shared space force equality at every later cell. It is never a solver constraint.",
+  "solver": {
+    "accounting": "Aggregate process CPU, including model builds and verification, measured with process_time. One sleeping monitor stops CP-SAT with 0.20 CPU s margin.",
+    "backend": "OR-Tools CP-SAT",
+    "enumeration_cpu_budget": 300,
+    "eye": {
+      "cpu_budget": 1800,
+      "relax_budget": 75,
+      "shortcut_budget": 30
+    },
+    "hint_conflict_limit": 1000,
+    "linearization_level": 0,
+    "method": "Space-only projection, then short full-model search under repeat-frequency assumptions, then unrestricted full model with the same ciphertext-only hints. A projected UNSAT is exact. Only SAT from the shortcut counts.",
+    "pilot": {
+      "cpu_budget": 180,
+      "relax_budget": 12,
+      "shortcut_budget": 25
+    },
+    "python": [
+      3,
+      12,
+      15
+    ],
+    "random_seed": 1964,
+    "search_workers": 1,
+    "stop_monitors": 1,
+    "version": "9.15.6755"
+  },
+  "status": "FROZEN_BEFORE_ANY_SOLVE",
+  "template_sha256": "3d3491a2f7375ad526b8850919a5ca5f07af32031c65a177fed1d87ce40b5408",
+  "utc": "2026-11-27T22:50:02.134+00:00"
+}
