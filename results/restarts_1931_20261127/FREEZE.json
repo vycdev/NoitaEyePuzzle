@@ -1,0 +1,550 @@
+{
+  "awake_seconds": 463.88,
+  "base_arc_cutoff": 250000,
+  "binary": {
+    "bytes": 173592,
+    "path": "results/restarts_1931_20261127/generated/rs1931-v1",
+    "sha256": "d4ce2842571a0cedd8ea98f273075c09dd0a2daf6c4c3da9b44bcbda3cfd93f9"
+  },
+  "build": [
+    "patch -s -o results/restarts_1931_20261127/generated/rs1931-v1.cpp generated/learnfree_1925/ls1925_search.cpp < scripts/rs1931_search.patch",
+    "clang++ -std=c++20 -O3 -Wall -Wextra -Werror results/restarts_1931_20261127/generated/rs1931-v1.cpp -o results/restarts_1931_20261127/generated/rs1931-v1"
+  ],
+  "cases": {
+    "FA-360": {
+      "effective_letters": 457,
+      "ladder": {
+        "10": {
+          "mutable_rows_free": 16,
+          "rows_supplied": [
+            4,
+            8,
+            10,
+            11,
+            13,
+            14,
+            18,
+            19,
+            20,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6689,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k10-shuffle.txt",
+            "sha256": "fb66c3b3e41ec5c6b94742b5cf84f5d8c705dcd734ade329cff5f309351e1af6"
+          },
+          "wire": {
+            "bytes": 6689,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k10.txt",
+            "sha256": "e16925ce1b1459ba4a64f08f75afa98989bff5564c0c91abbbbd7b7addd0accf"
+          }
+        },
+        "13": {
+          "mutable_rows_free": 19,
+          "rows_supplied": [
+            4,
+            8,
+            11,
+            13,
+            18,
+            19,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6652,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k13-shuffle.txt",
+            "sha256": "443428864c55f17d2cc9e3d2cd988e66ac2a70b90ee0dc403c5756f210c09e7d"
+          },
+          "wire": {
+            "bytes": 6652,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k13.txt",
+            "sha256": "79aa9c51eafa905cc3604e6eb408f7e0b672fe632c42a786aff7dad4c8cf3b2c"
+          }
+        },
+        "2": {
+          "mutable_rows_free": 8,
+          "rows_supplied": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            24,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6790,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k2-shuffle.txt",
+            "sha256": "9a03d9f2fabe7064474ccf6dbe3fad70e63e09d3c8db1ee61118724f008ae893"
+          },
+          "wire": {
+            "bytes": 6790,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k2.txt",
+            "sha256": "f13a158253cee767695a23d099135f1f7483a075fbef229f82b80decc3764c12"
+          }
+        },
+        "20": {
+          "mutable_rows_free": 26,
+          "rows_supplied": [],
+          "shuffle": {
+            "bytes": 6566,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k20-shuffle.txt",
+            "sha256": "efbfb99cbdfd5d50c9d327f0b3679641ed1ee0a2900336e0ec1ec984ab042525"
+          },
+          "wire": {
+            "bytes": 6566,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k20.txt",
+            "sha256": "705316bebfc6e98928b5e0929ca6a24994d06dc5ea5f91b81862b47bc69f0f6c"
+          }
+        },
+        "4": {
+          "mutable_rows_free": 10,
+          "rows_supplied": [
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21,
+            24,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6765,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k4-shuffle.txt",
+            "sha256": "82c67197d61f57c20069f7f1c1d2980e50994281837366dfd870a121691c2e8f"
+          },
+          "wire": {
+            "bytes": 6765,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k4.txt",
+            "sha256": "d465ac6027eca7effba04dd7c6908105b34e661c59bffd32b4d92352a4432c80"
+          }
+        },
+        "7": {
+          "mutable_rows_free": 13,
+          "rows_supplied": [
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            18,
+            19,
+            20,
+            24,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6726,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k7-shuffle.txt",
+            "sha256": "f43a5dde7aeddaa9d8c210aec1989ff6be6a105926346077ccf33255eff113e3"
+          },
+          "wire": {
+            "bytes": 6726,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k7.txt",
+            "sha256": "cd6992f2f0f220b21c97d54c147c4c60eaa155620be242be4f3112a29a8bdd6c"
+          }
+        }
+      },
+      "shuffle_changed": 558,
+      "shuffle_evidence": [
+        {
+          "attempts": 2,
+          "changed": 97,
+          "eligible": 97
+        },
+        {
+          "attempts": 4,
+          "changed": 76,
+          "eligible": 77
+        },
+        {
+          "attempts": 1,
+          "changed": 25,
+          "eligible": 28
+        },
+        {
+          "attempts": 3,
+          "changed": 67,
+          "eligible": 67
+        },
+        {
+          "attempts": 6,
+          "changed": 134,
+          "eligible": 135
+        },
+        {
+          "attempts": 2,
+          "changed": 84,
+          "eligible": 87
+        },
+        {
+          "attempts": 1,
+          "changed": 17,
+          "eligible": 19
+        },
+        {
+          "attempts": 1,
+          "changed": 14,
+          "eligible": 15
+        },
+        {
+          "attempts": 1,
+          "changed": 44,
+          "eligible": 45
+        }
+      ],
+      "shuffle_packet": {
+        "bytes": 22995,
+        "path": "results/restarts_1931_20261127/generated/inputs/FA-360-shuffle.json",
+        "sha256": "386f60204d26f5a8fb57f34d911a2dadeadac4febed27a453b543e16c3ff240f"
+      },
+      "shuffle_seed": 1931201
+    },
+    "FB-360": {
+      "effective_letters": 485,
+      "ladder": {
+        "10": {
+          "mutable_rows_free": 16,
+          "rows_supplied": [
+            8,
+            10,
+            11,
+            13,
+            15,
+            18,
+            19,
+            20,
+            21,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6695,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k10-shuffle.txt",
+            "sha256": "4c0878f2a24ccde54219972a0b6994691f5d560499aa6ddc6bbc54b807199049"
+          },
+          "wire": {
+            "bytes": 6695,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k10.txt",
+            "sha256": "0d3c937c172f0917383b9167243db1818789fcbf3324f84afe537a7fb9a5f9f9"
+          }
+        },
+        "13": {
+          "mutable_rows_free": 19,
+          "rows_supplied": [
+            8,
+            11,
+            13,
+            18,
+            19,
+            20,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6657,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k13-shuffle.txt",
+            "sha256": "14bceb986e436378d8011b9d9630d637996754955f83a1dd98fdf769cad48d8e"
+          },
+          "wire": {
+            "bytes": 6657,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k13.txt",
+            "sha256": "e90b1bc1060f4e128aa3534e3723dd2587fef6bf7e9687fcf21ec149bea5a34e"
+          }
+        },
+        "20": {
+          "mutable_rows_free": 26,
+          "rows_supplied": [],
+          "shuffle": {
+            "bytes": 6567,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k20-shuffle.txt",
+            "sha256": "99285ac3da598c779bdaca8dcbe9ee30a8e26e01e729c09cc425fcc19d757788"
+          },
+          "wire": {
+            "bytes": 6567,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k20.txt",
+            "sha256": "d111091995a0b219e212830c7979b600fcd3702fb3338e0f0a672af79faea47b"
+          }
+        },
+        "4": {
+          "mutable_rows_free": 10,
+          "rows_supplied": [
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6771,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k4-shuffle.txt",
+            "sha256": "0743b8859b86d7bdf7bce8edc7258dc5bf52e15e4910db0a5c41d23b4181ff42"
+          },
+          "wire": {
+            "bytes": 6771,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k4.txt",
+            "sha256": "ce4fe3290d11b7a565469aa71b29b47adbbf5cb27cf24bb71b6a66076c747687"
+          }
+        },
+        "7": {
+          "mutable_rows_free": 13,
+          "rows_supplied": [
+            4,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6733,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k7-shuffle.txt",
+            "sha256": "91b4a7e6ea59d6423756702496c9b24f6d35eb96e8e70e6a0d591e8c3a867068"
+          },
+          "wire": {
+            "bytes": 6733,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k7.txt",
+            "sha256": "07d78a527b688805ad275900f350a3bd27896ce2f0784a753cff1467bc73ebef"
+          }
+        }
+      },
+      "shuffle_changed": 523,
+      "shuffle_evidence": [
+        {
+          "attempts": 1,
+          "changed": 85,
+          "eligible": 86
+        },
+        {
+          "attempts": 3,
+          "changed": 64,
+          "eligible": 66
+        },
+        {
+          "attempts": 1,
+          "changed": 23,
+          "eligible": 25
+        },
+        {
+          "attempts": 1,
+          "changed": 55,
+          "eligible": 60
+        },
+        {
+          "attempts": 2,
+          "changed": 132,
+          "eligible": 135
+        },
+        {
+          "attempts": 1,
+          "changed": 79,
+          "eligible": 79
+        },
+        {
+          "attempts": 1,
+          "changed": 2,
+          "eligible": 5
+        },
+        {
+          "attempts": 1,
+          "changed": 55,
+          "eligible": 58
+        },
+        {
+          "attempts": 1,
+          "changed": 28,
+          "eligible": 28
+        }
+      ],
+      "shuffle_packet": {
+        "bytes": 22940,
+        "path": "results/restarts_1931_20261127/generated/inputs/FB-360-shuffle.json",
+        "sha256": "35409ea5aaaf7ed5173d9856e86c85b9aabfd8ff39e8ee13ad1e0b3b71b2e8eb"
+      },
+      "shuffle_seed": 1931202
+    }
+  },
+  "checks": {
+    "bytes": 47486,
+    "path": "results/restarts_1931_20261127/STAGE1.json",
+    "sha256": "0e2e76cf771c63d965397fd8b85237be5208e5624503d690c64cd47f71880d82"
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "controller": {
+    "bytes": 26346,
+    "path": "scripts/rs1931_run.py",
+    "sha256": "67b6af4687390dfa039a941dc085e054d9f09f71659d78078bf5e52f14436b2e"
+  },
+  "grade": "Seal the first legal key from each arm before grading. Read means >=98% of planted letters and exact replay of all nine messages under a legal W4 key.",
+  "intake": {
+    "bytes": 88978,
+    "path": "results/restarts_1931_20261127/STAGE0.json",
+    "sha256": "645f7ebce14995710584e6c23516faa44374a37009513a6b77533204bc12a501"
+  },
+  "learning": "Keep or clear the inherited 65,536-clause table at each restart. Audit every retained clause against eligible planted keys and every found key.",
+  "main": {
+    "cpu_per_rung": 1200,
+    "keep_clauses": [
+      true,
+      false
+    ],
+    "menu_cpu": 300,
+    "menu_rule": "Identical frozen 1928 initial pools, two 150-second arms",
+    "rungs": [
+      4,
+      7,
+      10,
+      13,
+      20
+    ],
+    "seed_list": [
+      1931101,
+      1931102
+    ],
+    "shuffle": "Per-deck matched control at highest reading rung using same 1200-second budget",
+    "stop": "First capped rung without a qualified reading",
+    "workers": 2
+  },
+  "menu_cases": {
+    "FA-480": {
+      "archived": {
+        "bytes": 183491,
+        "path": "generated/menupos_1928/runs/pilot-FA-480/round0/puzzle.txt",
+        "sha256": "e94baf7cb5ca2227de289990a6a513a94da03253e2c592e5bc3b295cb1bbbe85"
+      },
+      "packet": {
+        "bytes": 22700,
+        "path": "generated/menupos_1928/inputs/jm1896_FA-480-frozen.packet.json",
+        "sha256": "86daf07c26f885ee15f79e702c9889d0d941308e00fe2b16d56080875312163b"
+      },
+      "pools": {
+        "bytes": 707141,
+        "path": "generated/menupos_1928/inputs/FA-480.sets.json",
+        "sha256": "a9be809e80f9309a3956ab1c39a2871f23574088f307f034417becfcd4eeffc6"
+      },
+      "wire": {
+        "bytes": 183491,
+        "path": "results/restarts_1931_20261127/generated/inputs/FA-480-pooled.txt",
+        "sha256": "e94baf7cb5ca2227de289990a6a513a94da03253e2c592e5bc3b295cb1bbbe85"
+      }
+    },
+    "S4": {
+      "archived": {
+        "bytes": 199452,
+        "path": "generated/menupos_1928/runs/pilot-S4/round0/puzzle.txt",
+        "sha256": "aa26e2db9e4d46e72b9d51230d1e5f39c9661ab9290c8e18c091d564b98694af"
+      },
+      "packet": {
+        "bytes": 22637,
+        "path": "generated/menupos_1928/inputs/S4.packet.json",
+        "sha256": "ddbaa36086c8be92efa646679d1d3011c2816661a506941c5e32abcd0ddd2f9d"
+      },
+      "pools": {
+        "bytes": 760051,
+        "path": "generated/menupos_1928/inputs/S4.sets.json",
+        "sha256": "4040dfdf5b69b95bfdf32c9782044c8f949f426a896e3c5057d87867cca91103"
+      },
+      "wire": {
+        "bytes": 199452,
+        "path": "results/restarts_1931_20261127/generated/inputs/S4-pooled.txt",
+        "sha256": "aa26e2db9e4d46e72b9d51230d1e5f39c9661ab9290c8e18c091d564b98694af"
+      }
+    }
+  },
+  "patch": {
+    "bytes": 20149,
+    "path": "scripts/rs1931_search.patch",
+    "sha256": "0085e168dfe42ed79741ef27ab442ff1e866faf768f6f45822a4c71fffdc865f"
+  },
+  "pilot": {
+    "gate": "At least two k=4 fixed-seed reads, one k=4 restart read, or k=2 max/min >=10 with a cap and median < one-quarter local seed-0 CPU.",
+    "plain_caps": {
+      "2": 30,
+      "4": 15
+    },
+    "restart_cap": 240,
+    "restart_keep": true,
+    "restart_seed": 1931033,
+    "seeds": [
+      1931001,
+      1931002,
+      1931003,
+      1931004,
+      1931005,
+      1931006,
+      1931007,
+      1931008,
+      1931009,
+      1931010,
+      1931011,
+      1931012,
+      1931013,
+      1931014,
+      1931015,
+      1931016,
+      1931017,
+      1931018,
+      1931019,
+      1931020,
+      1931021,
+      1931022,
+      1931023,
+      1931024,
+      1931025,
+      1931026,
+      1931027,
+      1931028,
+      1931029,
+      1931030,
+      1931031,
+      1931032
+    ]
+  },
+  "restart_rule": "Luby 1,1,2,1,1,2,4,... times base. Count W4 arcs in atomic moves of up to four arcs. Reseed ordering from the ongoing mt19937_64 stream at each epoch; rollback to the traced root. Seed 0 uses the old order.",
+  "source": {
+    "bytes": 62609,
+    "path": "results/restarts_1931_20261127/generated/rs1931-v1.cpp",
+    "sha256": "032947242111a4ba6ed088a8d51f074d34c0665f3ceb17083ea893a302159eec"
+  },
+  "utc": "2026-11-27T14:09:16.882+00:00",
+  "version": "rs1931-v1"
+}

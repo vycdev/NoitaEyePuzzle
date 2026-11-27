@@ -1,0 +1,457 @@
+--- ls1925_search.cpp
++++ rs1931-v1.cpp
+@@ -1,4 +1,4 @@
+-// Conflict learning in the lazy starting-deck search for the synthetic width-four card puzzle.
++// Seeded branching and Luby restarts for the synthetic width-four card puzzle.
+ // A pull arc dest -> source means deck_after[dest] = deck_before[(source+1)%n].
+ #include <algorithm>
+ #include <array>
+@@ -12,6 +12,7 @@
+ #include <iostream>
+ #include <limits>
+ #include <numeric>
++#include <random>
+ #include <set>
+ #include <string>
+ #include <sys/time.h>
+@@ -101,6 +102,7 @@
+     std::array<Mask, MaxCards> allowed{};
+     Mask used = 0, moved = 0, required = 0, eligible = 0, selected = 0;
+     std::vector<int> active;
++    std::vector<Mask> pool;
+     std::vector<Move> menu;
+     Move chosen;
+     int support_level = 0, move_level = 0;
+@@ -161,7 +163,34 @@
+ 
+     void init(int n) { std::fill_n(allowed.begin(), n, bit(n) - 1); }
+ 
++    // Retain the supplied sets that have at least one legal rearrangement after
++    // the adjacent-read checks. Record the union of their arcs as a relaxation.
++    bool setup_pool(int n) {
++        const auto initial = allowed;
++        Mask forced = 0, identity = 0;
++        for (int p = 0; p < n; ++p)
++            if (!(initial[p] & bit(p))) forced |= bit(p);
++        allowed.fill(0);
++        std::erase_if(pool, [&](Mask support) {
++            if (forced & ~support) return true;
++            bool viable = false;
++            each_move(support, initial, [&](Move move) {
++                viable = true;
++                int i = 0;
++                for (Mask left = support; left; left &= left - 1)
++                    allowed[first(left)] |= bit(move.source[i++]);
++                return true;
++            });
++            if (viable) identity |= ~support;
++            return !viable;
++        });
++        for (int p = 0; p < n; ++p)
++            if (identity & bit(p)) allowed[p] |= bit(p);
++        return !pool.empty();
++    }
++
+     bool finish_setup(int n) {
++        if (!pool.empty()) return setup_pool(n);
+         if (policy == 1) {
+             for (int p = 0; p < n; ++p) {
+                 if (!(allowed[p] & bit(pull[p]))) return false;
+@@ -201,6 +230,7 @@
+ };
+ struct WatchPoint {
+     int cell, clock, pos;
++    bool operator==(const WatchPoint&) const = default;
+ };
+ struct WatchChange {
+     int route;
+@@ -224,9 +254,12 @@
+ class Search {
+ public:
+     Search(std::istream& in, std::ostream& keys, double cap, double pilot, double deadline, bool all_keys,
+-           std::string pilot_name, std::ostream& learned_log, int scan_row)
++           std::string pilot_name, std::ostream& learned_log, int scan_row,
++           uint64_t seed, uint64_t arc_base, bool keep_clauses)
+         : keys(keys), learned_log(learned_log), cap(cap), pilot(pilot), deadline(deadline), all_keys(all_keys),
+-          pilot_name(std::move(pilot_name)), scan_row(scan_row), cpu_start(cpu()), awake_start(awake()) {
++          pilot_name(std::move(pilot_name)), scan_row(scan_row),
++          cpu_start(cpu()), awake_start(awake()), seed(seed), arc_base(arc_base),
++          keep_clauses(keep_clauses), random(seed) {
+         int bodies;
+         in >> n >> a >> bodies;
+         assert(2 <= n && n <= MaxCards && 1 <= a && a <= n && bodies >= 1);
+@@ -257,7 +290,28 @@
+             row.init(n);
+             int mode;
+             in >> mode;
+-            row.policy = mode;
++            assert(in && -1 <= mode && mode <= 2 && (x || mode == 1));
++            row.policy = mode == 2 ? -1 : mode;
++            if (mode == 2) {
++                int size;
++                in >> size;
++                assert(in && size > 0);
++                std::set<Mask> distinct;
++                for (int j = 0; j < size; ++j) {
++                    int width;
++                    in >> width;
++                    assert(in && (width == 0 || (2 <= width && width <= 4)));
++                    Mask support = 0;
++                    for (int k = 0; k < width; ++k) {
++                        int p;
++                        in >> p;
++                        assert(in && 0 <= p && p < n && !(support & bit(p)));
++                        support |= bit(p);
++                    }
++                    assert(distinct.insert(support).second);
++                    row.pool.push_back(support);
++                }
++            }
+             if (mode == 0) {
+                 int k;
+                 in >> k;
+@@ -325,9 +379,10 @@
+                 for (int x = 0; x < a; ++x) assert((rows[x].policy == -1) == (x == scan_row));
+                 scan_supports();
+             } else {
+-                static_read(0);
++                search_episodes();
+             }
+         }
++        const double search_cpu = elapsed_cpu();
+         dump_nogoods();
+         phase = Finish;
+         const char* status = capped ? "CAPPED" : scan_row >= 0 ? "SCANNED" : witnesses ? (all_keys ? "ENUMERATED" : "KEY") : "KEYLESS";
+@@ -335,7 +390,16 @@
+         receipt << "{\"status\":\"" << status << "\",\"solver_cpu_seconds\":" << cpu() - cpu_start
+                 << ",\"awake_seconds\":" << awake() - awake_start << ",\"build_cpu_seconds\":" << build_cpu
+                 << ",\"keys\":" << witnesses << ",\"nodes\":" << nodes << ",\"letter_trials\":" << letter_trials
+-                << ",\"cap_cause\":\"" << cap_cause << "\""
++                << ",\"search_cpu_seconds\":" << search_cpu
++                << ",\"seed\":" << seed << ",\"arc_base\":" << arc_base
++                << ",\"keep_clauses\":" << (keep_clauses ? "true" : "false")
++                << ",\"restarts\":" << restarts << ",\"clauses_carried\":" << clauses_carried
++                << ",\"discarded_clauses\":" << discarded_clauses
++                << ",\"episode_arc_budgets\":";
++        array_json(receipt, episode_budgets);
++        receipt << ",\"episode_arcs\":";
++        array_json(receipt, episode_arcs);
++        receipt << ",\"cap_cause\":\"" << cap_cause << "\""
+                 << ",\"support_trials\":" << support_trials << ",\"move_trials\":" << move_trials
+                 << ",\"learned_nogoods\":" << nogoods.size()
+                 << ",\"learning_hits\":" << learning_hits << ",\"learning_budget_skips\":" << learning_skips
+@@ -385,6 +449,18 @@
+     double cpu_start, awake_start, build_cpu = 0;
+     const char* cap_cause = "";
+     bool capped = false, invalid = false, pilot_written = false;
++    const uint64_t seed, arc_base;
++    const bool keep_clauses;
++    std::mt19937_64 random;
++    bool restart_pending = false;
++    uint64_t arc_limit = 0, episode_start = 0, restarts = 0;
++    uint64_t clauses_carried = 0, discarded_clauses = 0;
++    std::vector<uint64_t> episode_budgets, episode_arcs;
++    std::vector<Points> point_orders;
++    std::vector<std::array<int, 4>> width_orders;
++    std::vector<std::array<int, 24>> move_priorities;
++    std::vector<Points> letter_orders;
++    Points row_priorities{};
+     uint64_t support_trials = 0, move_trials = 0, learning_hits = 0, learning_skips = 0;
+     uint64_t scan_sets = 0, scan_filtered = 0, scan_refuted = 0, scan_consistent = 0, witness_mark = 0;
+     std::array<Literal, MaxLevels> decision{};
+@@ -447,8 +523,82 @@
+         return capped;
+     }
+ 
++    bool interrupted() const { return capped || restart_pending; }
++
+     bool stop() {
+-        return capped || witness_stop() || ((++polls & 1023) == 1 && stop_now());
++        if (interrupted() || witness_stop()) return true;
++        if (arc_limit && nodes - episode_start >= arc_limit) {
++            restart_pending = true;
++            return true;
++        }
++        return (++polls & 1023) == 1 && stop_now();
++    }
++
++    // With one-based episode numbers this returns 1, 1, 2, 1, 1, 2, 4, ...
++    static uint64_t luby(uint64_t episode) {
++        while (!std::has_single_bit(episode + 1)) episode -= std::bit_floor(episode) - 1;
++        return (episode + 1) / 2;
++    }
++
++    void shuffle_orders() {
++        point_orders.resize(a);
++        width_orders.resize(a);
++        move_priorities.resize(a);
++        letter_orders.resize(order.size());
++        std::iota(row_priorities.begin(), row_priorities.end(), 0);
++        std::shuffle(row_priorities.begin(), row_priorities.begin() + a, random);
++        for (int x = 0; x < a; ++x) {
++            auto& points = point_orders[x];
++            auto& widths = width_orders[x];
++            auto& moves = move_priorities[x];
++            std::iota(points.begin(), points.end(), 0);
++            std::iota(moves.begin(), moves.end(), 0);
++            widths = {0, 2, 3, 4};
++            std::shuffle(points.begin(), points.begin() + n, random);
++            std::shuffle(widths.begin(), widths.end(), random);
++            std::shuffle(moves.begin(), moves.end(), random);
++            std::shuffle(rows[x].pool.begin(), rows[x].pool.end(), random);
++        }
++        for (auto& choices : letter_orders) {
++            std::iota(choices.begin(), choices.end(), 0);
++            std::shuffle(choices.begin(), choices.begin() + a, random);
++        }
++    }
++
++    void search_episodes() {
++        const size_t root_resets = reset_trail.size();
++        const auto root_watches = arc_base ? route_watches : std::vector<WatchPoint>{};
++        for (uint64_t episode = 1; !stop_now(); ++episode) {
++            if (seed) shuffle_orders();
++            episode_start = nodes;
++            if (arc_base) {
++                arc_limit = arc_base * std::min(luby(episode),
++                    std::numeric_limits<uint64_t>::max() / arc_base);
++                episode_budgets.push_back(arc_limit);
++            }
++            static_read(0);
++            if (arc_base) episode_arcs.push_back(nodes - episode_start);
++            if (!restart_pending) break;
++
++            // A budget interruption unwinds the same trails as a failed branch,
++            // but supplies no conflict proof. Only previously proved clauses survive.
++            assert(!depth && watch_trail.empty() && reset_trail.size() == root_resets);
++            assert(route_watches == root_watches);
++            for (const Row& row : rows) assert(!row.support_level && !row.move_level);
++            ++restarts;
++            if (keep_clauses) {
++                clauses_carried = std::max(clauses_carried, uint64_t(nogoods.size()));
++            } else {
++                discarded_clauses += nogoods.size();
++                nogoods.clear();
++                indexed.clear();
++                learned.clear();
++            }
++            std::fill(letters.begin(), letters.end(), -1);
++            std::fill(letter_levels.begin(), letter_levels.end(), 0);
++            restart_pending = false;
++            phase = Branch;
++        }
+     }
+ 
+     // A slot collision or a glyph collision can depend on a different read.
+@@ -604,7 +754,11 @@
+         }
+         for (Row& row : rows) {
+             if (row.policy != -1) continue;
+-            for (int p = 0; p < n; ++p) row.allowed[p] = row.domain(p);
++            for (int p = 0; p < n; ++p) {
++                row.allowed[p] = row.domain(p);
++                if (!row.pool.empty() && count(row.allowed[p]) == 1)
++                    row.pull[p] = first(row.allowed[p]);
++            }
+         }
+     }
+ 
+@@ -854,8 +1008,13 @@
+         return needs;
+     }
+ 
+-    uint64_t support_bound(const Needs& needs) const {
++    uint64_t support_bound(const Row& row, const Needs& needs) const {
+         if (!needs.possible) return 0;
++        if (!row.pool.empty()) {
++            return std::count_if(row.pool.begin(), row.pool.end(), [&](Mask support) {
++                return !(needs.required & ~support) && !(support & ~needs.eligible) && hits(support, needs);
++            });
++        }
+         const int forced = count(needs.required), available = count(needs.eligible) - forced;
+         uint64_t ways = 1, total = 0;
+         for (int extra = 0; extra <= std::min(available, 4 - forced); ++extra) {
+@@ -869,8 +1028,9 @@
+         int best = first_row;
+         auto rank = [&](int x) {
+             const Needs needs = support_needs(x, -1, all, {});
+-            return std::tuple(support_bound(needs), -int(needs.touches.size()),
+-                              -count(watched_cells[x]), x != first_row, x);
++            return std::tuple(support_bound(rows[x], needs), -int(needs.touches.size()),
++                              -count(watched_cells[x]), !seed && x != first_row,
++                              seed ? row_priorities[x] : x);
+         };
+         auto best_rank = rank(best);
+         for (int x = 1; x < a; ++x) {
+@@ -906,7 +1066,7 @@
+             const uint64_t before = witnesses;
+             std::vector<Points> moves(a);
+             complete_rows(0, moves);
+-            assert(capped || witnesses > before);
++            assert(interrupted() || witnesses > before);
+             return {witnesses > before, {}};
+         }
+         const Read& read = reads[order[event]];
+@@ -914,7 +1074,8 @@
+         Result combined;
+         const int level = new_level();
+         decision[level] = {};
+-        for (int x = 0; x < a; ++x) {
++        for (int choice = 0; choice < a; ++choice) {
++            const int x = seed ? letter_orders[event][choice] : choice;
+             ++letter_trials;
+             Result part = emit(event, x, level);
+             if (stop()) break;
+@@ -1018,6 +1179,65 @@
+         }
+     }
+ 
++    // Enumerate combinations lazily in shuffled point order, without storing
++    // the potentially millions of moved sets or changing any support IDs.
++    template<class Visit>
++    bool extend_shuffled(Mask chosen, Mask pool, int left, const Points& points, Visit& visit) {
++        if (!left) return visit(chosen);
++        while (count(pool) >= left) {
++            const int p = points[first(pool)];
++            pool &= pool - 1;
++            if (!extend_shuffled(chosen | bit(p), pool, left - 1, points, visit)) return false;
++        }
++        return true;
++    }
++
++    template<class Visit>
++    void row_supports(int x, Mask required, Mask eligible, Visit visit) {
++        const Row& row = rows[x];
++        if (!row.pool.empty()) {
++            for (Mask support : row.pool) {
++                if ((required & ~support) || (support & ~eligible)) continue;
++                if (!visit(support)) break;
++            }
++        } else if (!seed) {
++            each_support(required, eligible, visit);
++        } else {
++            const Points& points = point_orders[x];
++            const Mask extra = eligible & ~required;
++            Mask pool = 0;
++            for (int i = 0; i < n; ++i)
++                if (extra & bit(points[i])) pool |= bit(i);
++            const int forced = count(required);
++            for (int width : width_orders[x]) {
++                if (width < forced) continue;
++                if (!extend_shuffled(required, pool, width - forced, points, visit)) break;
++            }
++        }
++    }
++
++    template<class Visit>
++    bool row_moves(int x, Mask support, const std::array<Mask, MaxCards>& permitted, Visit visit) {
++        const Row& row = rows[x];
++        if (!seed || count(support) < 3) return row.each_move(support, permitted, visit);
++        // Four moved positions allow at most nine legal derangements. Keep
++        // their canonical ranks so learned clauses are valid across episodes.
++        std::array<Move, 9> choices{};
++        int size = 0;
++        row.each_move(support, permitted, [&](Move move) {
++            assert(size < int(choices.size()));
++            choices[size++] = move;
++            return true;
++        });
++        const auto& priority = move_priorities[x];
++        std::sort(choices.begin(), choices.begin() + size, [&](const Move& left, const Move& right) {
++            return priority[left.rank] < priority[right.rank];
++        });
++        for (int i = 0; i < size; ++i)
++            if (!visit(choices[i])) return false;
++        return true;
++    }
++
+     static bool hits(Mask support, const Needs& needs) {
+         return std::all_of(needs.touches.begin(), needs.touches.end(),
+                            [support](Mask clause) { return bool(support & clause); });
+@@ -1062,7 +1282,7 @@
+     }
+ 
+     void remember(const Result& result) {
+-        if (result.found || capped || witness_stop()) return;
++        if (result.found || interrupted() || witness_stop()) return;
+         const size_t size = result.conflict.count();
+         if (!size) return;  // Unconditional conflict immediately backjumps to the root.
+         if (size > 12 || nogoods.size() >= 65'536) {
+@@ -1124,7 +1344,7 @@
+         Result combined{false, needs.proof};
+         if (!needs.possible) return combined;
+         const int level = new_level();
+-        each_support(needs.required, needs.eligible, [&](Mask support) {
++        row_supports(x, needs.required, needs.eligible, [&](Mask support) {
+             if (stop()) return false;
+             if (!viable_support(rows[x], support, needs)) return true;
+             const Result part = with_support(x, level, support, resume);
+@@ -1155,7 +1375,7 @@
+         if (row.support_level) needs.proof.set(row.support_level);
+         Result combined{false, needs.proof};
+         const int level = new_level();
+-        row.each_move(row.selected, needs.permitted, [&](Move move) {
++        row_moves(x, row.selected, needs.permitted, [&](Move move) {
+             if (stop()) return false;
+             phase = Branch;
+             ++move_trials;
+@@ -1223,16 +1443,18 @@
+         }
+         for (int x = 0; x < a; ++x) {
+             Mask used = 0;
+-            int moved = 0;
++            Mask support = 0;
+             for (int p = 0; p < n; ++p) {
+                 const int src = moves[x][p];
+                 assert(0 <= src && src < n && !(used & bit(src)));
+                 used |= bit(src);
+-                moved += src != p;
++                if (src != p) support |= bit(p);
+                 if (rows[x].policy == 0) assert((src != p) == (bool(rows[x].selected & bit(p))));
+                 if (rows[x].policy == 1) assert(src == rows[x].pull[p]);
+             }
+-            assert(moved <= (x ? 4 : 0));
++            assert(count(support) <= (x ? 4 : 0));
++            const auto& pool = rows[x].pool;
++            assert(pool.empty() || std::find(pool.begin(), pool.end(), support) != pool.end());
+         }
+         for (const auto& line : lines) {
+             Points deck, updated;
+@@ -1290,12 +1512,12 @@
+             return;
+         }
+         const auto expand = [&](Mask support) {
+-            return row.each_move(support, row.allowed, [&](Move move) { return use(support, move); });
++            return row_moves(x, support, row.allowed, [&](Move move) { return use(support, move); });
+         };
+         if (row.support_level || row.policy == 0) {
+             expand(row.selected);
+         } else {
+-            each_support(row.required, row.eligible, expand);
++            row_supports(x, row.required, row.eligible, expand);
+         }
+     }
+ 
+@@ -1306,14 +1528,20 @@
+ #ifdef __APPLE__
+     pthread_set_qos_class_self_np(QOS_CLASS_BACKGROUND, 0);
+ #endif
+-    if (argc != 11) return 2;
++    if (argc != 14) return 2;
+     const std::string mode = argv[1];
+     if (mode != "first" && mode != "all" && mode != "supports") return 2;
++    const uint64_t seed = std::stoull(argv[11]), arc_base = std::stoull(argv[12]);
++    const std::string keep = argv[13];
++    if ((arc_base && (!seed || mode != "first")) || (seed && mode == "supports")) return 2;
++    if (keep != "0" && keep != "1") return 2;
+     std::ifstream input(argv[2]);
+     std::ofstream keys(argv[3]), receipt(argv[4]), learned(argv[9]);
+     if (!input || !keys || !receipt || !learned) return 2;
+     profile();
+-    Search search(input, keys, std::stod(argv[5]), std::stod(argv[6]), std::stod(argv[7]), mode == "all", argv[8], learned, mode == "supports" ? std::stoi(argv[10]) : -1);
++    Search search(input, keys, std::stod(argv[5]), std::stod(argv[6]), std::stod(argv[7]),
++                  mode == "all", argv[8], learned, mode == "supports" ? std::stoi(argv[10]) : -1,
++                  seed, arc_base, keep == "1");
+     search.run(receipt);
+     keys.flush();
+     receipt.flush();
