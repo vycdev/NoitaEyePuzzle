@@ -50,7 +50,8 @@ def diagnosis(tag, case):
     arm = d["arm_A"]
     method = arm.get("method", "opened search reached its cap")
     detail = {
-        "NO_QUALIFYING_KEY": f"Arm A had no qualifying key by {method}.",
+        "NO_QUALIFYING_KEY": ("The blind run proved arm A keyless." if method == "full-arm blind keylessness"
+                              else f"Arm A had no qualifying key by {method}."),
         "QUALIFYING_KEY": f"An arm A qualifying key exists by {method}.",
         "UNKNOWN_AT_OPENED_CAP": f"A qualifying key in arm A remains unknown. The {method}.",
     }[arm["status"]]
@@ -66,7 +67,10 @@ def diagnosis(tag, case):
                     if reset else "")
     if d.get("exact_text_status") == "PROVED_KEYLESS":
         detail += " The opened exact-text search proved keylessness for the planted text."
-    return (f"- {tag} had {len(wrong)} truly wrong held rows {wrong}. "
+    held = ("held no truly wrong rows" if not wrong else
+            f"held one truly wrong row ({wrong[0]})" if len(wrong) == 1 else
+            f"held {len(wrong)} truly wrong rows {wrong}")
+    return (f"- {tag} {held}. "
             f"{detail} {union_detail}{reset_detail}")
 
 
@@ -260,7 +264,7 @@ def finish():
         lines += ["", "The best sealed Finnish practice result moved from 720 to 480 supplied letters."]
     misses = [(case, g) for case, g in grade["decks"].items() if not g["read"]]
     if misses:
-        lines += ["", *(diagnosis(case, g) for case, g in misses)]
+        lines += ["", *(diagnosis(case, g) for case, g in misses), ""]
     if opened:
         lines.append(link("STAGE2_OPENED", "Supplemental arm A membership check"))
     if fixed:
@@ -288,15 +292,18 @@ def finish():
             lines.append("The evaluator wrapped the single English answer record in its case mapping "
                          "after rechecking the same vault digest. "
                          + link("ENGLISH_GRADE_WIRING", "Grading adapter"))
-        lines += [diagnosis(case, g) for case, g in english["decks"].items() if not g["read"]]
+        lines += ["", *(diagnosis(case, g) for case, g in english["decks"].items() if not g["read"])]
     else:
         lines += ["", f"The English diagnostic was skipped. {english['reason'] if english else 'No diagnostic ran.'}"]
+    retained_witnesses = any("witnesses/" in item["path"] for item in retention["retained"])
+    kept_types = ("packets, masks, matched shuffles, relocked vaults, selected public source bytes "
+                  "and replay witnesses" if retained_witnesses else
+                  "packets, masks, matched shuffles, relocked vaults and selected public source bytes")
     lines += ["", f"Finnish arm A used {finnish_cpu:.2f} CPU seconds. Through closeout, the run recorded "
               f"{solver_cpu:.2f} solver and {measured:.2f} total measured CPU seconds. "
               f"The closeout checkpoint was at {intake.elapsed():.1f} awake seconds. "
               "The Eye Messages have no 480-letter crib. This practice panel authorizes no Eye run.", "",
-              f"Kept the packets, masks, matched shuffles, relocked vaults, selected public source "
-              f"bytes and replay witnesses for future comparisons ({retention['kept_bytes']:,} bytes). "
+              f"Kept the {kept_types} for future comparisons ({retention['kept_bytes']:,} bytes). "
               f"Removed {retention['removed_bytes']:,} bytes of task scratch, including all "
               "proposal starts and menu unions. " + link("RETENTION", "Retention manifest"), "",
               f"NEXT: {next_action}", ""]
