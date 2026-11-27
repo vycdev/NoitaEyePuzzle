@@ -1,0 +1,31 @@
+{
+  "awake_seconds": 1229.354,
+  "identical_g_360_digests": {
+    "FA-360": {
+      "R1": "ac1ed666a16894b63c9a6fec1b378061f1c5c9fb70252bee22d468da15ddeb75",
+      "R2": "ac1ed666a16894b63c9a6fec1b378061f1c5c9fb70252bee22d468da15ddeb75",
+      "R3": "ac1ed666a16894b63c9a6fec1b378061f1c5c9fb70252bee22d468da15ddeb75"
+    },
+    "FB-360": {
+      "R1": "5c4ae5a385f809ef88e90736c77eebb0cae643d9d4865d614b52d2bf5cbea3bd",
+      "R2": "5c4ae5a385f809ef88e90736c77eebb0cae643d9d4865d614b52d2bf5cbea3bd",
+      "R3": "5c4ae5a385f809ef88e90736c77eebb0cae643d9d4865d614b52d2bf5cbea3bd"
+    }
+  },
+  "independently_parsed_wires": 312,
+  "native_decisions": 14,
+  "regeneration": {
+    "baseline_source": "Apply scripts/dw1923_search.patch to scripts/cd1917_search.cpp, then scripts/lw1929_search.patch. Copy scripts/lw1929_global.inc next to the output.",
+    "compiler": "clang++ -std=c++20 -O3 -Wall -Wextra -Werror SOURCE -o BINARY",
+    "dependencies": "Apple clang 21.0.0 and Python 3.12. Use the exact input pins in STAGE0.json. R3 and shuffle seeds are in DRAWS.json and FREEZE.json.",
+    "preferences_source": "PYTHONPATH=scripts python -B -c 'from st1933_preferences import build_source; build_source()'",
+    "replay": "BINARY first WIRE KEYS_JSONL STATS_JSON CAP 0 DEADLINE UNUSED_JSON. Use fresh output paths and set DEADLINE to clock_gettime(CLOCK_UPTIME_RAW) + allowance. Paths, caps and expected statuses are in the stage receipts.",
+    "wires": "PYTHONPATH=scripts python -B -c 'from st1933_freeze import wire_panel; wire_panel(4)'"
+  },
+  "replayed_keys": 1,
+  "retained": "Task-local patched and rebuilt source/binaries, pinned inputs and witnesses, draw wires, and toy and native outputs for exact reproduction.",
+  "retained_generated_bytes": 3667914,
+  "solver_cpu_seconds": 1486.744864,
+  "status": "PASS",
+  "utc": "2026-11-27T15:10:08.360+00:00"
+}

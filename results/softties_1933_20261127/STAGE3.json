@@ -1,0 +1,97 @@
+{
+  "awake_seconds": 1155.913,
+  "blocker": null,
+  "cases": [
+    {
+      "arm": "G",
+      "attempt": {
+        "awake_seconds": 0.799661041936,
+        "cap": 300,
+        "forward_sweeps": 999,
+        "global_states": 455,
+        "keys": 1,
+        "keys_file": {
+          "bytes": 9734,
+          "path": "results/softties_1933_20261127/generated/runs/FA-360_R3_240_G_plant_first_300/keys.jsonl",
+          "sha256": "aa090623b1e3c138281caf4133c0f94e7b4fc64957f3f0392c1a9cca90a819e9"
+        },
+        "letter_trials": 356,
+        "max_reads": 918,
+        "native": {
+          "bytes": 3353,
+          "path": "results/softties_1933_20261127/generated/runs/FA-360_R3_240_G_plant_first_300/search.json",
+          "sha256": "c2c133530ba46b91250b1e32cb49c3608959a7fc516843eff9355e0214ab28bc"
+        },
+        "nodes": 137,
+        "peak_bound_slots": 83,
+        "solver_cpu_seconds": 0.791254,
+        "status": "KEY",
+        "unique_reads": 918,
+        "wire": {
+          "bytes": 6979,
+          "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_240/plant.G.txt",
+          "sha256": "5494140a1f67db04382f4e86b119d11b4a39ad16e7261ec41816a9387f5c1f34",
+          "ties": 0
+        }
+      },
+      "attributed_gain": false,
+      "deck": "FA-360",
+      "draw": "R3",
+      "grade": {
+        "bound_slots": 83,
+        "correct_letters": 1027,
+        "matching_planted_reset_slots": 83,
+        "messages_replayed": 9,
+        "replay_equivalent_differences": [],
+        "status": "READ",
+        "total_letters": 1027
+      },
+      "kind": "plant",
+      "paired_read": true,
+      "rung": 240,
+      "shuffle": {
+        "arm": "G",
+        "attempt": {
+          "awake_seconds": 0.00193841615692,
+          "cap": 300,
+          "forward_sweeps": 1,
+          "global_states": 0,
+          "keys": 0,
+          "keys_file": {
+            "bytes": 0,
+            "path": "results/softties_1933_20261127/generated/runs/FA-360_R3_240_G_shuffle_first_300/keys.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "letter_trials": 0,
+          "max_reads": 0,
+          "native": {
+            "bytes": 1158,
+            "path": "results/softties_1933_20261127/generated/runs/FA-360_R3_240_G_shuffle_first_300/search.json",
+            "sha256": "75e63f682b88e1abfec48f64016ec325241e419d653f29564141f14f15ba9a61"
+          },
+          "nodes": 1,
+          "peak_bound_slots": 23,
+          "solver_cpu_seconds": 0.001917,
+          "status": "KEYLESS",
+          "unique_reads": 918,
+          "wire": {
+            "bytes": 6979,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_240/shuffle.G.txt",
+            "sha256": "c13f44765a54532a908c491c5d0c1bbac94fccf8e418ac4ed9ab589ee791069d",
+            "ties": 0
+          }
+        },
+        "deck": "FA-360",
+        "draw": "R3",
+        "kind": "shuffle",
+        "rung": 240,
+        "status": "KEYLESS"
+      },
+      "status": "READ"
+    }
+  ],
+  "cpu": 1486.744864,
+  "english": [],
+  "status": "PILOT_CLOSED",
+  "utc": "2026-11-27T15:08:54.918+00:00"
+}
