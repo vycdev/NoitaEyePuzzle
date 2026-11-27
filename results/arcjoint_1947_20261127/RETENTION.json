@@ -1,0 +1,100 @@
+{
+  "allocated_bytes": 10362880,
+  "assets": {
+    "controller": [
+      {
+        "bytes": 5942,
+        "path": "scripts/aj1947_build.py",
+        "sha256": "b9df50642912c32f206425be97c5a90911f5ce1d68c011033dbd9ee2c1ebc316"
+      },
+      {
+        "bytes": 35401,
+        "path": "scripts/aj1947_relations.inc",
+        "sha256": "c85eda7eac9e3bb873c40d53571b2a479225ce07d2e9326ca1f4322545d0e3b8"
+      },
+      {
+        "bytes": 12563,
+        "path": "scripts/aj1947_run.py",
+        "sha256": "1238340fd91bd3605b5be31d996387ecf7c37e0bda2fa9c90aa9694370404ab3"
+      }
+    ],
+    "development": {
+      "FA-360": {
+        "mask": {
+          "bytes": 9456,
+          "path": "results/arcjoint_1947_20261127/generated/FA-360_mask.json",
+          "sha256": "66015328dc6998a6fcd44f7212b362f492305dc7e715d40017d4c01f3edc15c4"
+        },
+        "packet": {
+          "bytes": 22995,
+          "path": "results/arcjoint_1947_20261127/generated/FA-360_packet.json",
+          "sha256": "9600d5456ce26f4caf9c3e22de0ab1cc7a428635f8dcf42a9f7b446fc109ba9c"
+        },
+        "truth": {
+          "bytes": 33154,
+          "path": "results/arcjoint_1947_20261127/generated/FA-360_truth.json",
+          "sha256": "6c2e30460c3a0cf1afa6faa4a90ad4f3f9e5ebae06d314498b068ea7619c0a4a"
+        }
+      },
+      "FB-360": {
+        "mask": {
+          "bytes": 9456,
+          "path": "results/arcjoint_1947_20261127/generated/FB-360_mask.json",
+          "sha256": "4a853e514dd3519d2191664e08338882f93f1a43a0da6bc2b2e935fc71607597"
+        },
+        "packet": {
+          "bytes": 22940,
+          "path": "results/arcjoint_1947_20261127/generated/FB-360_packet.json",
+          "sha256": "c159a2d85612684e1ef0c1a6705573f7c138cb760869e41ec9f527e46ca0eb62"
+        },
+        "truth": {
+          "bytes": 33184,
+          "path": "results/arcjoint_1947_20261127/generated/FB-360_truth.json",
+          "sha256": "10a62354e4de5382e48fc1b417677e66b3a576f5c5f5f9550358df6432ff8d08"
+        }
+      }
+    },
+    "diagnostic": [
+      {
+        "bytes": 111396,
+        "path": "results/arcjoint_1947_20261127/generated/aj1947-pair.cpp",
+        "sha256": "bfd87bea3491ccff6f42e8025f062e35673206038ae993819e511d7846aaefc2"
+      },
+      {
+        "bytes": 252648,
+        "path": "results/arcjoint_1947_20261127/generated/aj1947-pair",
+        "sha256": "6c24e2c8a0e56c5cc0dbfe60b14325e4bf393b2b9a993fc6d09f38740e42dd47"
+      }
+    ],
+    "heldout_inputs": "None drawn",
+    "small_wires_logs_and_witnesses_retained": true,
+    "solver": [
+      {
+        "bytes": 111396,
+        "path": "results/arcjoint_1947_20261127/generated/aj1947-v1.cpp",
+        "sha256": "4cae7ccd8186ac2364636628d987902c825d50a554443f2d06b69ae4c0928814"
+      },
+      {
+        "bytes": 252648,
+        "path": "results/arcjoint_1947_20261127/generated/aj1947-v1",
+        "sha256": "3745b4dba2b088b4cbd90d7bb6ff2e43e9f3037d1372cd669ca3d345e1a02b3a"
+      }
+    ]
+  },
+  "awake_seconds": 1005.227,
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "compiler_options": [
+    "clang++",
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "generation": "scripts/aj1947_build.py: revise the verified js1932-v1 source, then compile. Pass pair for the count-only admission guard.",
+  "rationale": "Kept both solver builds, opened synthetic inputs and compact run directories for replay. Task storage was below 1 GiB.",
+  "scratch_deleted_bytes": 0,
+  "status": "KEPT",
+  "toy_seed": 194701,
+  "utc": "2026-11-27T19:27:50.230+00:00"
+}

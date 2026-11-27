@@ -1,3 +1,34 @@
+## Daily summary — November 27, 2026 UTC, step 1947
+
+We tested whether following the same card through several unknown moves could narrow the choices on a Finnish practice puzzle.
+The new checks cut two troublesome rows down to one and 27 possible sets of moved positions.
+The reader cleared every static check and reached 869 of 918 distinct reads, with no key before the five-minute processing limit.
+The supplied-row control produced readable Finnish, and the new search stopped before the larger trials and shuffles.
+The next test will revisit only the checks affected by each new move choice.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1947 intake / 1 | The ten-row stall and supplied-row read reproduce from frozen inputs. | Check the three solver freezes and replay the known FA key before testing both settings. | **PASS.** 343/461 at the ten-row cap. Supplying row 6 read 1,025/1,027 letters with nine exact replays. [Intake](../results/arcjoint_1947_20261127/STAGE0.json) |
+| 1947 arc relations / 1 | Static traces crossing free rows eliminate incompatible choices early enough for ten rows to read. | Propagate exact arc relations, check against brute force, then give FA-360 300 CPU seconds. | **NOTHING for ten-row reading.** Rows 6/17 retained 1/27 moved sets and 27 joint pairs. FA cleared 461/461 static checks, reached 869/918 reads, and capped with zero keys. FB passed the plant-retention audit. All later stages stayed gated. [Report](ARCJOINT_20261127.md) |
+
+| UTC date | Step | Solver and inputs | Free rows read | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1947 | aj1947-v1, W4 Finnish 360 plus copy-derived letters and reader sites, deck withheld | FA ten capped. FB had no reading run. No ladder reads. | 300 search CPU seconds for the pilot. [Tracked number](../results/arcjoint_1947_20261127/TRACKED_ROW.json) |
+
+<!-- Folded in step 1947 · notes/pending/step1946_IDEAS_ROWS.md · 02374516563828af4065cc64a8e68e9b204141aa408fc6b2dd5c46b80064bae6 -->
+
+# Step 1946 · Tier 1 handoff
+
+Counting agreement runs across every pair and small offset did not reliably identify the one-space-move law on practice decks. The failed power check kept the Eye measurement sealed, and no readable text appeared.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1946 intake | 1 | Step 1941's selected-pattern advantage can be checked with an all-pair detector. | Check the ledger and map, replay the four historical masks for indexing, and rebuild the pinned generators. | PASS. Closest precedent is step 1274. Six known-key round trips passed, including four 1944 cache replays. |
+| 1946 pilot | 1 | Literal returns, changed offsets and lost runs distinguish Separator16 from L1249 and W4. | Freeze 36 pairs × 13 offsets and a priced count/profile score, then use 20 fresh holdouts per configuration and one fresh 40-deck retry. | UNCLEAR. AUCs vs L1249/W4 were .7375/.7025 then .6684/.6663. False alarms were 2/20 and 7/20, then 5/40 and 3/40. Both attempts missed .85. |
+| 1946 Eye gate | 1 | A powered scan can measure whether the selected pairs carry the Eye result. | Open the Eye measurement only after the power gate passes. | GATED. Zero Eye atlas runs, key fits, decodes or recovery-gate credit. A legal Separator16 toy refutes R as a hard state tie. |
+
+[Report](RECOVERATLAS_20261127.md) · [Pilot and retry](../results/recoveratlas_1946_20261127/STAGE2.json)
+
 ## Daily summary — November 27, 2026 UTC, step 1945
 
 We tried alternate early keys on four Finnish practice puzzles.
