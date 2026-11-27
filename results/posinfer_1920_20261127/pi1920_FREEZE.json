@@ -1,0 +1,162 @@
+{
+  "awake_seconds": 675.987,
+  "binary": {
+    "bytes": 159712,
+    "path": "generated/posinfer_1920/pi1920_search",
+    "sha256": "7693c5737c60ae02c211455990f73eb8ed502049c8f548d5f73ab70195de476f"
+  },
+  "build": [
+    "clang++",
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-I",
+    "generated/posinfer_1920",
+    "scripts/pi1920_search.cpp",
+    "-o",
+    "generated/posinfer_1920/pi1920_search"
+  ],
+  "candidates": "All supports of size 0, 2, 3 or 4 admitting a derangement in the tightened arc domains, all unary touch clauses and all projected route layers. Tighten iteratively by forced source/destination and W4 support. All branching rows ordered by candidate count, then supplied letter frequency and row index. Supports ordered by descending sum of touch-position weights, ties by width then slot order.",
+  "cap": "Caps stay unresolved. The remaining global CPU/awake budget overrides per-case windows.",
+  "case_cpu_seconds": 1200,
+  "checks": {
+    "bytes": 147569,
+    "path": "results/posinfer_1920_20261127/pi1920_STAGE2.json",
+    "sha256": "62dab86ec4c28c3ff20807529e8cc45ccba095fd8579a3269b9a8a311eb74e61"
+  },
+  "diagnostic": {
+    "bytes": 3670,
+    "path": "results/posinfer_1920_20261127/pi1920_STAGE1.json",
+    "sha256": "c8bc95a8ca5e43109bc79af9ddca6cf421f6511cb37c4fb4be3f89f63beb96cf"
+  },
+  "gate": "First legal native witness sealed before evaluation. Plant needs at least 1007/1027 letters and exact replay of all nine under its legal key, certifying every residual. Stage 3 runs both controls even on a cap. Stage 4 opens only on the FA-480 plant read and a proved-keyless random reset. The shuffle with the same clamped deck uses the identical search and case cap. A found control key is reported and checked for readable text. 360 cases share settings and caps, without pilot.",
+  "inner": "Digest-pinned cd1917-v1 search and row semantics. The generated adapter adds node stopping, trace row hints and receipt access. Each partial call has 4096 arc trials, each initial leaf call 16384; capped prefixes descend and capped leaves are retried with doubling budgets. Exhaustive inner refutation is required to drop assumptions from a core, proposed by the trace then by dropping the latest remaining assignment. Short route contradictions use their decided rows as a core.",
+  "inner_source": {
+    "bytes": 34548,
+    "path": "scripts/cd1917_search.cpp",
+    "sha256": "11c67cb8dc146f3c49e794d5f5793c5655fd101d0b619c3244d2991915278033"
+  },
+  "inputs": {
+    "FA-360": {
+      "mask": {
+        "bytes": 9456,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FA-360-frozen.mask.json",
+        "sha256": "66015328dc6998a6fcd44f7212b362f492305dc7e715d40017d4c01f3edc15c4"
+      },
+      "packet": {
+        "bytes": 22995,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FA-360-frozen.packet.json",
+        "sha256": "9600d5456ce26f4caf9c3e22de0ab1cc7a428635f8dcf42a9f7b446fc109ba9c"
+      },
+      "truth": {
+        "bytes": 33154,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/evaluator/jm1896_FA.answer.json",
+        "sha256": "6c2e30460c3a0cf1afa6faa4a90ad4f3f9e5ebae06d314498b068ea7619c0a4a"
+      }
+    },
+    "FA-360-shuffle": {
+      "mask": {
+        "bytes": 9456,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FA-360-frozen.mask.json",
+        "sha256": "66015328dc6998a6fcd44f7212b362f492305dc7e715d40017d4c01f3edc15c4"
+      },
+      "packet": {
+        "bytes": 22995,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_shuffle-360.packet.json",
+        "sha256": "da725891e7b123ca5db08dd7e5c05fc128e9f963e535f55f9103e3dfc1a3a8cb"
+      },
+      "reset_source": "FA-360"
+    },
+    "FA-480": {
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/jointmenu_1896/inputs/jm1896_FA-480-frozen.mask.json",
+        "sha256": "ba4e2ecd936dd391f0c65dbeafbebed39e22df690cdfd3c5531a370e13c669ab"
+      },
+      "packet": {
+        "bytes": 22700,
+        "path": "generated/jointmenu_1896/inputs/jm1896_FA-480-frozen.packet.json",
+        "sha256": "86daf07c26f885ee15f79e702c9889d0d941308e00fe2b16d56080875312163b"
+      },
+      "truth": {
+        "bytes": 33154,
+        "path": "generated/jointmenu_1896/inputs/jm1896_FA.answer.json",
+        "sha256": "6c2e30460c3a0cf1afa6faa4a90ad4f3f9e5ebae06d314498b068ea7619c0a4a"
+      }
+    },
+    "FA-480-shuffle": {
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/jointmenu_1896/inputs/jm1896_FA-480-frozen.mask.json",
+        "sha256": "ba4e2ecd936dd391f0c65dbeafbebed39e22df690cdfd3c5531a370e13c669ab"
+      },
+      "packet": {
+        "bytes": 22700,
+        "path": "generated/clampdfs_1917/FA-480-shuffle.packet.json",
+        "sha256": "380e14016c2abdad16c72e9e26e4a85e8b4b9fa0b6754f7ecd2b554e3de20603"
+      },
+      "reset_source": "FA-480"
+    },
+    "FB-360": {
+      "mask": {
+        "bytes": 9456,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FB-360-frozen.mask.json",
+        "sha256": "4a853e514dd3519d2191664e08338882f93f1a43a0da6bc2b2e935fc71607597"
+      },
+      "packet": {
+        "bytes": 22940,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/inputs/jm1896_FB-360-frozen.packet.json",
+        "sha256": "c159a2d85612684e1ef0c1a6705573f7c138cb760869e41ec9f527e46ca0eb62"
+      },
+      "truth": {
+        "bytes": 33184,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/wide360_1909/evaluator/jm1896_FB.answer.json",
+        "sha256": "10a62354e4de5382e48fc1b417677e66b3a576f5c5f5f9550358df6432ff8d08"
+      }
+    }
+  },
+  "instrumented_inner": {
+    "bytes": 34895,
+    "path": "generated/posinfer_1920/pi1920_inner.inc",
+    "sha256": "addf453a9314f620a27634ea7570391bb7eebf5792758df0f587abd8024f932c"
+  },
+  "intake": {
+    "bytes": 24100,
+    "path": "results/posinfer_1920_20261127/pi1920_STAGE0.json",
+    "sha256": "817d17522d443044776c2036153fa994b74e7ca250f76bdd3a2fd5128ad1db98"
+  },
+  "model": "Clamped starting permutation and supplied readers. Read, advance by one, then apply each letter's shared permutation with support at most four. Row 0 fixed to identity.",
+  "pilot": "FA-480 plant from the same process at 60 CPU s. Project exhaustion at the first non-singleton support row from closed subtrees per CPU second, using one as denominator if none closed. Stop above 12000 projected CPU s. This projects coverage, without predicting the time to the first key.",
+  "plant480_pilot_cpu_seconds": 60,
+  "random_seeds": {
+    "FA-360": 191702,
+    "FA-480": 191701
+  },
+  "routes": "At most six known row applications from reset or an earlier known read of the same card. Also adjacent known unequal glyphs forbid a pull, and a pair of unequal cards within a known window at the same normalized slot requires a touch.",
+  "source": [
+    {
+      "bytes": 1748,
+      "path": "scripts/pi1920_adapt.py",
+      "sha256": "9d7867fb4bef53fbafe6e6ea3ad9dd8993f92ab9cefe5fd159d40d66e12ce615"
+    },
+    {
+      "bytes": 37346,
+      "path": "scripts/pi1920_search.cpp",
+      "sha256": "688d81af7f5f4cbee9ea8f17849aa89a85e5599f81454b5f33688738d8a82789"
+    },
+    {
+      "bytes": 23488,
+      "path": "scripts/pi1920_run.py",
+      "sha256": "4f7d7ff2046a1e92341d53896691f09debe74cad6795498d7147c96939a82b82"
+    }
+  ],
+  "status": "FROZEN",
+  "total_awake_seconds": 12600,
+  "total_cpu_seconds": 6000,
+  "tracked": "Fewest supplied letters with three reads out of four remains unestablished unless a rung has four eligible planted cases and three reads. Starting-deck supplied feasibility only.",
+  "utc": "2026-11-27T11:34:30.988+00:00",
+  "version": "pi1920-v1",
+  "workers": 1
+}
