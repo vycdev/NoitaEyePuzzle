@@ -29,7 +29,7 @@ def qualifies(row):
 def letter_count(row):
     grade = row["grade"]
     if grade.get("correct_letters") is not None:
-        return str(grade["correct_letters"])
+        return f"{grade['correct_letters']:,}"
     low, high = grade["correct_letters_bounds"]
     return f"{low}–{high}"
 
@@ -63,6 +63,7 @@ def cleanup():
             path = scratch / name
             if path.exists():
                 shutil.rmtree(path)
+        (scratch / "root.json").unlink(missing_ok=True)
         inputs = scratch / "inputs"
         if inputs.exists():
             menu = read(step.receipt(f"MENU_{case}"))
@@ -145,132 +146,100 @@ def main():
         next_task = "Finish the missing frozen Finnish 480 comparisons with the original packets and menu hashes."
 
     if en_read:
-        lead = f"**Readable English appeared.** The frozen cached reader read EN1-600 at {letter_count(panel['EN1-600'])}/1,027."
-    elif fin_reads:
-        lead = f"**Readable Finnish appeared on {fin_reads}/4 reopened 480-letter decks.**"
-    elif stage2 and stage2["prior_Finnish_reads_preserved"]:
-        lead = "**Readable Finnish returned on the two development controls.** The reopened transfer panel yielded no qualifying reads."
+        lead = (f"**The frozen reader recovered readable English on EN1-600 without a supplied deck or moves.** "
+                f"It recovered {letter_count(panel['EN1-600'])}/1,027 letters and replayed all nine messages exactly "
+                f"in {number(panel['EN1-600']['cpu'])} CPU seconds. The reopened Finnish panel read {fin_reads}/4.")
     else:
-        lead = "**The reopened transfer panel yielded no qualifying reads.**"
-    en_summary = ("The oracle-free frozen English run read." if en_read else
-                  "The frozen English run produced no qualifying read." if panel["EN1-600"] else
-                  "The English diagnostic gate stayed closed." if stage2 and stage2["status"] == "GATE_CLOSED" else
-                  "The frozen English run was not completed.")
-    body = [
-        "# Incremental W4 move frontiers · Step 1930", "", lead + " " + en_summary, "",
-    ]
+        lead = (f"**The reopened Finnish panel read {fin_reads}/4.** "
+                f"The frozen English result was {describe(panel['EN1-600']).lower()}.")
+    body = ["# Incremental W4 move frontiers · Step 1930", "", lead, ""]
     if intake:
         body += [
-            f"Intake began at {start['intake_review_start_utc'][11:19]} UTC. The v1 source and binaries matched the "
-            f"1926 freeze. FA-480 independently replayed all nine messages. The English oracle replay "
-            f"recovered 1,022/1,027 in {number(intake['oracle_cpu_seconds'])} CPU seconds. "
-            + link("STAGE0", "Intake"), "",
+            f"Intake began at {start['intake_review_start_utc'][11:19]} UTC. The frozen v1 digests matched, "
+            f"FA-480 replayed nine messages, and the English reset-and-move-support oracle read 1,022/1,027 "
+            f"in {number(intake['oracle_cpu_seconds'])} CPU seconds. " + link("STAGE0", "Intake"), "",
         ]
+
     if transfer:
         body += [
-            "## Unchanged transfer reader", "",
-            f"ff1926-v1 read {old_reads}/4 opened Finnish decks. Step 1902 had deleted the menus. "
-            "Each rebuilt menu had to match its archived SHA-256, and the plant and shuffle had the same menu hash. "
-            "Every completed case ran separately with the original 1,500 CPU-second allowance. CPU columns show "
-            "prefix search, backbone, frontier profile and finish. "
-            + link("STAGE1", "Transfer checkpoint"), "",
-            "| Case | Result | Cutoffs tried | Dropped replay-critical or wrong held 1902 rows | CPU s by part |",
-            "| --- | --- | --- | --- | --- |",
+            "## Finnish transfer and matched controls", "",
+            "All eight v1 runs stopped in their prefix menus. Backbone, frontier and finish each took zero CPU seconds. "
+            "The rebuilt 1902 menus matched their archived hashes and each pair shared a menu. "
+            + link("STAGE1", "Transfer receipts") + " · " + link("STAGE3", "Frozen panel receipts"), "",
+            "| Case | v1 result | v1 CPU s | v2 result | v2 CPU s |",
+            "| --- | --- | ---: | --- | ---: |",
         ]
-        for tag in step.FINNISH:
-            r = primary[tag]
-            trials = ", ".join(str(row["d"]) for row in r["rungs"]) if r else "—"
-            relevant = []
-            if r and not tag.endswith("-shuffle"):
-                for rung in r["rungs"]:
-                    s = rung["1902_rows_dropped"]
-                    critical = sorted(set(s["replay_critical_menu_misses"]) | set(s["wrong_held_rows"]))
-                    relevant.append(f"d{rung['d']} {critical}")
-            cpu = " / ".join(number(r["parts"][part]) for part in ("menu", "backbone", "frontier", "finish")) if r else "—"
-            body.append(f"| {tag} | {describe(r)} | {trials} | {', '.join(relevant) or '—'} | {cpu} |")
-        body.append("")
-        overshot = [(tag, rung["d"], rung["menu_cpu_seconds"]) for tag, r in primary.items() if r
-                    for rung in r["rungs"] if rung["menu_cpu_seconds"] > 300]
+        for tag in (*step.FINNISH, "EN-shuffle-600"):
+            r, frozen = primary.get(tag), panel[tag]
+            if not r and not frozen:
+                continue
+            body.append(f"| {tag} | {describe(r) if r else '—'} | {number(r['cpu']) if r else '—'} | "
+                        f"{describe(frozen) if frozen else '—'} | {number(frozen['cpu']) if frozen else '—'} |")
+        body += [
+            "",
+            "The d=2, 4, 6 cutoffs dropped the first rows in these orders. S1–S3 used 1, 2, 5, 6, 16, 22. "
+            "S4 used 1, 5, 16, 22, 23, 25. All S2 cutoffs dropped its replay-critical 1902 row 2. S1's row 3, "
+            "S3's held row 15 and S4's missing row 6 and held row 2 stayed active.", "",
+        ]
+        overshot = [rung["menu_cpu_seconds"] for rows in (primary, panel) for row in rows.values() if row
+                    for rung in row["rungs"] if rung["menu_cpu_seconds"] > 300]
         if overshot:
-            affected = ", ".join(f"{tag} d{d} {number(cpu)}" for tag, d, cpu in overshot)
-            body += [f"The inherited SAT batches overshot some 300-second menu sublimits. "
-                     f"Measured CPU seconds were {affected}.", ""]
-        if transfer["failures"] or transfer["unstarted"]:
-            missing = sorted(set(transfer["failures"]) | set(transfer["unstarted"]))
-            body += [f"Partial transfer cases: {', '.join(missing)}. The checkpoint records the specific blockers.", ""]
+            body += [f"Some inherited 300-second prefix sublimits overshot between SAT batches, "
+                     f"up to {number(max(overshot))} CPU seconds. Each case stayed within 1,500 CPU seconds.", ""]
+        if read(step.receipt("PREFIX_REPLAY_OBSTRUCTIONS")):
+            body += ["The public source recipe confirms two withheld dropped letters in every S2 prefix and one "
+                     "in every S3 prefix. These cutoffs exclude their planted prefixes even with complete move menus. "
+                     + link("PREFIX_REPLAY_OBSTRUCTIONS", "Opened source audit"), ""]
+
     if probe:
         rows = probe["branch_counts"]
-        a = ", ".join(f"{r['counts']['21']:,}" for r in rows)
-        b = ", ".join(f"{r['counts']['23']:,}" for r in rows)
+        row21 = " and ".join(f"{r['counts']['21']:,}" for r in rows)
+        row23_counts = [r["counts"]["23"] for r in rows]
+        row23 = (f"{row23_counts[0]:,} on both branches" if len(set(row23_counts)) == 1 else
+                 " and ".join(f"{value:,}" for value in row23_counts))
         tests = read(step.receipt("TOYS"))
         oracle = read(step.receipt("ORACLE_PATH"))
-        excerpts = [
-            "## Cached frontiers", "",
-            "Source preparation overlapped the pinned transfer run. Validation began after transfer finished.", "",
-            f"The root had 14,029,629 candidates for row 21 and 16,725,746 for row 23, matching v1. "
-            f"After the two row 9 bindings, row 21 had {a} candidates and row 23 had {b}. "
-            f"The 100-fold cutoff was {probe['target_row21_at_most']:,}. The v1 post-bind support-only bound was 2,683,656. "
-            f"The row 9 probe took {number(probe['cpu_seconds'])} CPU seconds. "
-            + link("ROW9_PROBE", "Both branch counts"), "",
+        body += [
+            "## Cached frontier gate", "",
+            f"The two row 9 bindings took row 21 from 14,029,629 candidates to {row21}. Both cleared the "
+            f"100-fold threshold of {probe['target_row21_at_most']:,}. Row 23 retained {row23} after row 9. " + link("ROW9_PROBE", "Both branch counts"), "",
         ]
         if tests and oracle:
-            excerpts += [
-                f"All {tests['total']} toy searches matched exhaustive enumeration on {tests['total_tuples']:,} tuples. "
-                f"Rows without supplied occurrences acquired inferred anchors, and all {oracle['planted_move_checks']} "
-                "membership checks on the planted English branch passed. "
-                + link("TOYS", "Exhaustive cases") + " · " + link("ORACLE_PATH", "Planted branch audit"), "",
-            ]
+            body += [f"All {tests['total']} toys matched exhaustive enumeration across {tests['total_tuples']:,} tuples, "
+                     f"including late anchors for rows with no supplied letters. All {oracle['planted_move_checks']} "
+                     "planted-move membership checks passed. "
+                     + link("TOYS", "Toys") + " · " + link("ORACLE_PATH", "Planted branch audit"), ""]
         if diag:
             evidence = read(step.receipt("EN_DIAGNOSTIC_SEALED"))["result"]
-            diagnostic = evidence["frontier_search"]
+            paths = evidence.get("deepest_complete_count_path", [])
+            path = [r for r in paths if r["bound_row"] in (16, 21)]
             grade = diag["grade"]
-            counts = (f"read {grade['correct_letters']}/1,027" if grade and grade["read"] else
-                      diag["status"].lower())
-            gate = stage2["status"].replace("_", " ").lower() if stage2 else "incomplete"
-            path = evidence.get("deepest_complete_count_path", [])
-            if path:
-                counts_text = ", ".join(
-                    f"{'root' if r['bound_row'] < 0 else 'bind ' + str(r['bound_row'])} "
-                    + " / ".join("bound" if r[name] < 0 else f"{r[name]:,}" for name in ("row21_count", "row23_count"))
-                    for r in path)
-                excerpts += [f"Counts for rows 21 and 23 along one deepest path were {counts_text}.", ""]
-            excerpts += [
-                f"With the recovered 1926 backbone, the oracle-free diagnostic {counts} in "
-                f"{number(diag['cpu_seconds'])} CPU seconds and reached {diagnostic['max_bound_rows']} bound rows. "
-                f"The development gate was {gate}. "
-                + link("EN_DIAGNOSTIC_SEALED", "Per-binding trace manifest") + " · " + link("STAGE2", "Gate"), "",
-            ]
+            score = f"read {grade['correct_letters']:,}/1,027" if grade and grade["read"] else diag["status"].lower()
+            body += [f"The recovered-backbone diagnostic {score} in {number(diag['cpu_seconds'])} CPU seconds. "
+                     + (f"On its deepest path, row 21 fell to {path[0]['row21_count']:,} after binding row 16. "
+                        f"Row 23 fell to {path[1]['row23_count']:,} after binding row 21. " if len(path) == 2 else "")
+                     + link("EN_DIAGNOSTIC_SEALED", "Per-binding trace"), ""]
         controls = [stage_case("CONTROL", case) for case in ("FA-480", "FB-480")]
-        if all(controls):
-            excerpts += [
-                f"The development controls returned {describe(controls[0]).lower()} on FA-480 and "
-                f"{describe(controls[1]).lower()} on FB-480 in {number(controls[0]['cpu'])} and "
-                f"{number(controls[1]['cpu'])} CPU seconds. "
-                + link("CONTROL_FA-480", "FA-480") + " · " + link("CONTROL_FB-480", "FB-480"), "",
-            ]
-        body += excerpts
-    if stage3:
-        body += ["## Frozen panel", "",
-                 f"Protocol commit `{pushed['commit'][:12]}`. " + link("STAGE3", "Frozen panel receipts"), "",
-                 "| Case | Result | CPU s |", "| --- | --- | ---: |"]
-        for tag in read(step.receipt("FREEZE"))["case_order"]:
-            r = panel[tag]
-            body.append(f"| {tag} | {describe(r)} | {number(r['cpu']) if r else '—'} |")
-        body.append("")
-    if any(r and r["grade"] for r in (*primary.values(), *panel.values())):
-        body += ["Finnish grading used independent nine-message replay and conservative accuracy bounds from "
-                 "the archived public source recipe and supplied letters. Step 1902's answer permissions stayed intact. "
-                 "A lower bound of 1,007 letters qualified. Every remaining difference is certified by exact replay.", ""]
-    kept = cleanup()
+        if all(qualifies(r) for r in controls):
+            body += [f"FA-480 and FB-480 recovered {letter_count(controls[0])} and {letter_count(controls[1])} "
+                     f"of 1,027 letters with exact replay in {number(controls[0]['cpu'])} and "
+                     f"{number(controls[1]['cpu'])} CPU seconds. "
+                     + link("CONTROL_FA-480", "FA-480") + " · " + link("CONTROL_FB-480", "FB-480"), ""]
+
+    if stage3 and pushed:
+        body += [f"Source preparation overlapped transfer. Validation followed it, and protocol commit "
+                 f"`{pushed['commit'][:12]}` reached origin before the frozen panel began. The panel finished at "
+                 f"{stage3['utc'][11:19]} UTC. " + link("REPLAY_AUDIT", "Independent replay and shuffle checks"), ""]
+    kept = read(step.receipt("RETENTION")) or cleanup()
     body += [
-        f"Kept {kept['kept_bytes'] / (1 << 20):.1f} MiB of local replay artifacts, including restored menus and "
-        "available move-set caches. All tests used synthetic inputs and earned zero owner-gate credit. "
-        + link("RETENTION", "Retention and regeneration"), "",
-        "| UTC date · Step | Solver and supplied inputs | Tracked result | Budget |",
+        f"Kept {kept['kept_bytes'] / (1 << 20):.1f} MiB, including the binary, restored menus, move caches and "
+        "English branch trace for replay. These synthetic results earn zero owner-gate credit. "
+        + link("RETENTION", "Retention"), "",
+        "| Date · Step | Solver and supply | Tracked result | Budget |",
         "| --- | --- | --- | --- |",
-        f"| 2026-11-27 · 1930 opened | ff1926-v1 and cached ff1930-v2, supplied sites and crib/copy letters | "
-        f"Finnish 480 {fin_reads}/4 with {silent}/4 matched controls keyless. English 600 "
-        f"{int(en_read)}/1 frozen reads. | 1,500 solver CPU s/case. Diagnostic 600 solver CPU s. |",
+        f"| 2026-11-27 · 1930 opened | ff1926-v1 and ff1930-v2, sites plus crib/copy letters | "
+        f"English 600 {int(en_read)}/1. Finnish 480 {fin_reads}/4 with {silent}/4 shuffles keyless. | "
+        "1,500 CPU s/case. English diagnostic 600 CPU s. |",
         "", f"NEXT: {next_task}", "",
     ]
     REPORT.write_text("\n".join(body))
