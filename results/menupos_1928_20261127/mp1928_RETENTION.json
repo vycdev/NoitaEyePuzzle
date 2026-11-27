@@ -1,0 +1,2737 @@
+{
+  "awake_seconds": 3012.922,
+  "kept_bytes": 115718680,
+  "purpose": "Preserve the frozen source, binary, rule, pools and replay witnesses; preserve verified menus as replacements for the discarded step 1902 inputs.",
+  "regenerate": {
+    "commands": [
+      [
+        "mkdir",
+        "-p",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/menupos_1928/tmp"
+      ],
+      [
+        "patch",
+        "-s",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/menupos_1928/tmp/mp1928-v1.cpp",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/learnfree_1925/ls1925_search.cpp",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/mp1928_search.patch"
+      ],
+      [
+        "clang++",
+        "-std=c++20",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/menupos_1928/tmp/mp1928-v1.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/menupos_1928/tmp/mp1928-v1"
+      ],
+      [
+        "mv",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/menupos_1928/tmp/mp1928-v1.cpp",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/menupos_1928/mp1928-v1.cpp"
+      ],
+      [
+        "mv",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/menupos_1928/tmp/mp1928-v1",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/menupos_1928/mp1928-v1"
+      ],
+      [
+        "python",
+        "-B",
+        "scripts/mp1928_intake.py",
+        "menus",
+        "0",
+        "S2",
+        "S3"
+      ],
+      [
+        "python",
+        "-B",
+        "scripts/mp1928_intake.py",
+        "menus",
+        "1",
+        "S4",
+        "S1"
+      ]
+    ],
+    "menus": "Use scripts/mp1928_intake.py menus with the pinned archived packets and step 1896 assets under a new recorded awake deadline. The menus reproduce the archived hashes. Project with mp1928_intake.pools.",
+    "native": "Apply scripts/mp1928_search.patch to the verified ls1925_search.cpp and compile with the exact argv in mp1928_FREEZE.json.",
+    "python": "Python 3.12, existing lane 2 archived menubuilder assets, Apple clang 21.",
+    "toy_seed": 192801
+  },
+  "removed_bytes": 370983808,
+  "removed_scratch": {
+    "assets": 2060542,
+    "logs": 9090,
+    "solve": 368710739,
+    "tmp": 203437
+  },
+  "retained": [
+    {
+      "bytes": 2,
+      "path": "generated/menupos_1928/.gitignore",
+      "sha256": "cdbcae15105d6b781e620813c79c7e868740d4e9cc53ce6f5fcbbc12387adf4b"
+    },
+    {
+      "bytes": 707141,
+      "path": "generated/menupos_1928/inputs/FA-480.sets.json",
+      "sha256": "a9be809e80f9309a3956ab1c39a2871f23574088f307f034417becfcd4eeffc6"
+    },
+    {
+      "bytes": 805947,
+      "path": "generated/menupos_1928/inputs/FB-480.sets.json",
+      "sha256": "dbd4f1f56c1b399853c55905ed5f2271a6cd919e9a9f68222ff48eab1b0a78a6"
+    },
+    {
+      "bytes": 9458,
+      "path": "generated/menupos_1928/inputs/S1-shuffle.mask.json",
+      "sha256": "533a66d11c3fc1e0a49543a789f952dbaaa54abd3bbf72ff5ce3b0eb8ab6e7f3"
+    },
+    {
+      "bytes": 22678,
+      "path": "generated/menupos_1928/inputs/S1-shuffle.packet.json",
+      "sha256": "72d9c707b1102312165abe720335bc7dbb50bd9425a161f5b01c96a59e7af1a3"
+    },
+    {
+      "bytes": 9458,
+      "path": "generated/menupos_1928/inputs/S1.mask.json",
+      "sha256": "533a66d11c3fc1e0a49543a789f952dbaaa54abd3bbf72ff5ce3b0eb8ab6e7f3"
+    },
+    {
+      "bytes": 22678,
+      "path": "generated/menupos_1928/inputs/S1.packet.json",
+      "sha256": "9a4699358ae30a60bafa782ac8a49ac1d1ae2a79b8c3674aadff2ae139ed19fb"
+    },
+    {
+      "bytes": 698201,
+      "path": "generated/menupos_1928/inputs/S1.sets.json",
+      "sha256": "f7104d457780a1d26f2420161b71714fb5d96e1780a90ae83c2104139455f010"
+    },
+    {
+      "bytes": 9458,
+      "path": "generated/menupos_1928/inputs/S2-shuffle.mask.json",
+      "sha256": "c7165e1fe35578dac3e8c209ba1016b39a8e9573e85b90f9d92ce9504ade1e38"
+    },
+    {
+      "bytes": 22672,
+      "path": "generated/menupos_1928/inputs/S2-shuffle.packet.json",
+      "sha256": "df6853f9b0b7f1e8561617473a0c60d466261da7b568541dd03fd51f06ab2ccc"
+    },
+    {
+      "bytes": 9458,
+      "path": "generated/menupos_1928/inputs/S2.mask.json",
+      "sha256": "c7165e1fe35578dac3e8c209ba1016b39a8e9573e85b90f9d92ce9504ade1e38"
+    },
+    {
+      "bytes": 22672,
+      "path": "generated/menupos_1928/inputs/S2.packet.json",
+      "sha256": "816fe8929bc5f44dd425fcceaa41013b25b79f50a2b697dc73a1c37451b61a09"
+    },
+    {
+      "bytes": 679944,
+      "path": "generated/menupos_1928/inputs/S2.sets.json",
+      "sha256": "9ca2f5b774a265a32e8d4d93609cb99209307befacb545ac9c2e8701d6d8e1e5"
+    },
+    {
+      "bytes": 9457,
+      "path": "generated/menupos_1928/inputs/S3-shuffle.mask.json",
+      "sha256": "4fef52b6d740334fadba9fd57f33f6eb643432057bcaacfc43fe92ea3fc8414c"
+    },
+    {
+      "bytes": 22685,
+      "path": "generated/menupos_1928/inputs/S3-shuffle.packet.json",
+      "sha256": "034c3ad412a9f6663dfb0ed7bd849633571f937cb28057f6c8f5833a3a2ae25f"
+    },
+    {
+      "bytes": 9457,
+      "path": "generated/menupos_1928/inputs/S3.mask.json",
+      "sha256": "4fef52b6d740334fadba9fd57f33f6eb643432057bcaacfc43fe92ea3fc8414c"
+    },
+    {
+      "bytes": 22685,
+      "path": "generated/menupos_1928/inputs/S3.packet.json",
+      "sha256": "1883e9fda3c8ade547b5d3feaf76dc17f2aef84029ed9c046d53e54c02af6947"
+    },
+    {
+      "bytes": 869700,
+      "path": "generated/menupos_1928/inputs/S3.sets.json",
+      "sha256": "01f733ddc80dd7662deef423b2d906806111bb0a047978c97e19dead796c7896"
+    },
+    {
+      "bytes": 9456,
+      "path": "generated/menupos_1928/inputs/S4-shuffle.mask.json",
+      "sha256": "488b39d21162b0ba567ee94665ddedf1f24c5444666b3268222ac8dbb64aa06a"
+    },
+    {
+      "bytes": 22637,
+      "path": "generated/menupos_1928/inputs/S4-shuffle.packet.json",
+      "sha256": "fe0bb767eb137fc56948e5d12dd3efeec2eeacf21b53c53e94533a47bdfe537f"
+    },
+    {
+      "bytes": 9456,
+      "path": "generated/menupos_1928/inputs/S4.mask.json",
+      "sha256": "488b39d21162b0ba567ee94665ddedf1f24c5444666b3268222ac8dbb64aa06a"
+    },
+    {
+      "bytes": 22637,
+      "path": "generated/menupos_1928/inputs/S4.packet.json",
+      "sha256": "ddbaa36086c8be92efa646679d1d3011c2816661a506941c5e32abcd0ddd2f9d"
+    },
+    {
+      "bytes": 760051,
+      "path": "generated/menupos_1928/inputs/S4.sets.json",
+      "sha256": "4040dfdf5b69b95bfdf32c9782044c8f949f426a896e3c5057d87867cca91103"
+    },
+    {
+      "bytes": 22928,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S1.contiguous.json",
+      "sha256": "753862aff583ead94813623453c5894dc019566e9d2fd7da8293e518c637ccb0"
+    },
+    {
+      "bytes": 22283,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S1.prefix.evidence.json",
+      "sha256": "0edf24a80ea92700a69f3fbb6e99fe77caae14e1ec797edba4a2c8f00bea3710"
+    },
+    {
+      "bytes": 22444,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S1.prefix.json",
+      "sha256": "2f6d66d8c689db1801d80a593b17627d56c3f212e0a910a1d7223af217952372"
+    },
+    {
+      "bytes": 22953,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S2.contiguous.json",
+      "sha256": "4d718f34f42642d81c7b30040f2162b494cfe4de7ece28d507c329deba59cef5"
+    },
+    {
+      "bytes": 22293,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S2.prefix.evidence.json",
+      "sha256": "5f91ad5be394873e012e06439be42a0c649898f215ca7631e24d0df19fa08dc1"
+    },
+    {
+      "bytes": 22464,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S2.prefix.json",
+      "sha256": "f71bd8b09242fd306d800457dc993b793ce55ce6fe95ed31ebf3a5c92590326f"
+    },
+    {
+      "bytes": 22885,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S3.contiguous.json",
+      "sha256": "eec0395f50534b2e638cc34d25db11dfbe3b527d628eccb4b4dec2cac2c07775"
+    },
+    {
+      "bytes": 22291,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S3.prefix.evidence.json",
+      "sha256": "5cfa8d4ac783cbd900f4a5f509941a6ad10aa3e3ac989429c982973f3fd43a06"
+    },
+    {
+      "bytes": 22422,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S3.prefix.json",
+      "sha256": "dd5a4d37730caad3879ed4ebc2e1ee49f9eecad31ef5017375a7f83466a53966"
+    },
+    {
+      "bytes": 22875,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S4.contiguous.json",
+      "sha256": "82635c95615993f0306422c2e978af8ec92b9d22e330991fbfe143d0023f6b04"
+    },
+    {
+      "bytes": 22262,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S4.prefix.evidence.json",
+      "sha256": "a229070d45d373238f6e19b874712347e4b539c43cddcea518f980be7589ef9e"
+    },
+    {
+      "bytes": 22412,
+      "path": "generated/menupos_1928/inputs/am1894_sj1902_S4.prefix.json",
+      "sha256": "1db8cdd225b14efc6c158f1daaf087be8b7336ff1d3be8e0ef67f9070df70aca"
+    },
+    {
+      "bytes": 9458,
+      "path": "generated/menupos_1928/inputs/jm1896_FA-480-frozen.mask.json",
+      "sha256": "ba4e2ecd936dd391f0c65dbeafbebed39e22df690cdfd3c5531a370e13c669ab"
+    },
+    {
+      "bytes": 22700,
+      "path": "generated/menupos_1928/inputs/jm1896_FA-480-frozen.packet.json",
+      "sha256": "86daf07c26f885ee15f79e702c9889d0d941308e00fe2b16d56080875312163b"
+    },
+    {
+      "bytes": 33154,
+      "path": "generated/menupos_1928/inputs/jm1896_FA.answer.json",
+      "sha256": "6c2e30460c3a0cf1afa6faa4a90ad4f3f9e5ebae06d314498b068ea7619c0a4a"
+    },
+    {
+      "bytes": 9458,
+      "path": "generated/menupos_1928/inputs/jm1896_FB-480-frozen.mask.json",
+      "sha256": "3919bc4e810b5d126819f4e33e0fc708d9b00a3d5f77d73c983c10b4f4bbd75d"
+    },
+    {
+      "bytes": 22662,
+      "path": "generated/menupos_1928/inputs/jm1896_FB-480-frozen.packet.json",
+      "sha256": "8b3777b4697a257ccb7619ce96ce03eec5801da8be63f70a43ac38bc39edc466"
+    },
+    {
+      "bytes": 33184,
+      "path": "generated/menupos_1928/inputs/jm1896_FB.answer.json",
+      "sha256": "10a62354e4de5382e48fc1b417677e66b3a576f5c5f5f9550358df6432ff8d08"
+    },
+    {
+      "bytes": 5013851,
+      "path": "generated/menupos_1928/inputs/jm1896_sj1902_S1.menu-A.json",
+      "sha256": "e1035306942b66bb783d74481ada5f3f32e447926e3292e2c5e2a51b32268615"
+    },
+    {
+      "bytes": 15607707,
+      "path": "generated/menupos_1928/inputs/jm1896_sj1902_S1.menu-B.json",
+      "sha256": "542d9b64c3d045fa23db3e1c86281ee87ef03885ff88b4526d48d8f19b9a9888"
+    },
+    {
+      "bytes": 5860827,
+      "path": "generated/menupos_1928/inputs/jm1896_sj1902_S2.menu-A.json",
+      "sha256": "703bd808c3883427598a152e6100f2915a144d431b8226d23a325206a097aca7"
+    },
+    {
+      "bytes": 14870555,
+      "path": "generated/menupos_1928/inputs/jm1896_sj1902_S2.menu-B.json",
+      "sha256": "921f331081d606d263786eca1353b29223a62cd9d8cc3e3664e519e201695fd4"
+    },
+    {
+      "bytes": 4505499,
+      "path": "generated/menupos_1928/inputs/jm1896_sj1902_S3.menu-A.json",
+      "sha256": "4cdfce3a64d8fcbcf2bfb0e6e244d05f86cad2e6479b174a7246ac23a38ee637"
+    },
+    {
+      "bytes": 19422427,
+      "path": "generated/menupos_1928/inputs/jm1896_sj1902_S3.menu-B.json",
+      "sha256": "93710bc39be55f8b9746fbdf9325276198fc03d0b63ed1a5381791b4ee7b2e0a"
+    },
+    {
+      "bytes": 3537051,
+      "path": "generated/menupos_1928/inputs/jm1896_sj1902_S4.menu-A.json",
+      "sha256": "a3856be4226d6fdf364413172b16af1d21c0167ff96acb898a74331a98a12a4f"
+    },
+    {
+      "bytes": 16858203,
+      "path": "generated/menupos_1928/inputs/jm1896_sj1902_S4.menu-B.json",
+      "sha256": "469d1e9d86124369e23dcfbfbf0bd602d27cd1e26a0b9261e96f396cff348563"
+    },
+    {
+      "bytes": 1105934,
+      "path": "generated/menupos_1928/inputs/sj1902_S1.root.json",
+      "sha256": "10cb8129d64681629599eedeaa8450d1003ee6d9b3607abe43ff6e786d17c0b5"
+    },
+    {
+      "bytes": 19074,
+      "path": "generated/menupos_1928/inputs/sj1902_S1.root.prefix",
+      "sha256": "8283371a6cd2bd88a5153ae7e5502aae3add6c8c2cda067981c4f11f0d5656fa"
+    },
+    {
+      "bytes": 926836,
+      "path": "generated/menupos_1928/inputs/sj1902_S1.root.root.json",
+      "sha256": "540edf08f987fe1e5e901aee98b0596b09ac5d317f5dab90d6b2d6d53e6b8553"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/inputs/sj1902_S1.root.root.json.expansions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/menupos_1928/inputs/sj1902_S1.root.root.json.observation.json",
+      "sha256": "fa529a4891dc71dfb8eab76f61f0386843680a3f9e12d80e60e543bd96865c0c"
+    },
+    {
+      "bytes": 1088,
+      "path": "generated/menupos_1928/inputs/sj1902_S1.root.root.json.root.json",
+      "sha256": "909b243e0b65401d42b33131ff313bd4749466b08d0ba31f12f526bcf41acefd"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/inputs/sj1902_S1.root.root.json.texts.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1108565,
+      "path": "generated/menupos_1928/inputs/sj1902_S2.root.json",
+      "sha256": "e28a2914848dbe9e1faaf3d6a8d90507f494d713fbacfd79761c695796454c0a"
+    },
+    {
+      "bytes": 19073,
+      "path": "generated/menupos_1928/inputs/sj1902_S2.root.prefix",
+      "sha256": "2dd72c617dc22f77c5c5e15ee2bc6c3d176e13a8df736f4f25898ab02b7690d9"
+    },
+    {
+      "bytes": 929051,
+      "path": "generated/menupos_1928/inputs/sj1902_S2.root.root.json",
+      "sha256": "7ece9094768bb5a6f9fdd39c24e6013aadaf86a7e5e72f920534111f732b7a12"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/inputs/sj1902_S2.root.root.json.expansions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/menupos_1928/inputs/sj1902_S2.root.root.json.observation.json",
+      "sha256": "fa529a4891dc71dfb8eab76f61f0386843680a3f9e12d80e60e543bd96865c0c"
+    },
+    {
+      "bytes": 990,
+      "path": "generated/menupos_1928/inputs/sj1902_S2.root.root.json.root.json",
+      "sha256": "f733a44569db90a0b1b64f9766991b86660deb0d81da9cf2c5c7f55e9543a4fd"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/inputs/sj1902_S2.root.root.json.texts.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1157478,
+      "path": "generated/menupos_1928/inputs/sj1902_S3.root.json",
+      "sha256": "acc2040ee6af863e00d0159f7fd7b088cd0f73488548b4983428b106241cef89"
+    },
+    {
+      "bytes": 19576,
+      "path": "generated/menupos_1928/inputs/sj1902_S3.root.prefix",
+      "sha256": "864113504a82f76f8828e1145af88d6a16a91cf28ff075583713d302447094cc"
+    },
+    {
+      "bytes": 970080,
+      "path": "generated/menupos_1928/inputs/sj1902_S3.root.root.json",
+      "sha256": "535a4da2caeacf10846246125343a24a47647d41486ec8cd82e6e7aaf0f722f4"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/inputs/sj1902_S3.root.root.json.expansions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/menupos_1928/inputs/sj1902_S3.root.root.json.observation.json",
+      "sha256": "fa529a4891dc71dfb8eab76f61f0386843680a3f9e12d80e60e543bd96865c0c"
+    },
+    {
+      "bytes": 793,
+      "path": "generated/menupos_1928/inputs/sj1902_S3.root.root.json.root.json",
+      "sha256": "bffcb529f648857c186597c2d779462266aae565a73def8454e3c70a41f7481c"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/inputs/sj1902_S3.root.root.json.texts.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1175983,
+      "path": "generated/menupos_1928/inputs/sj1902_S4.root.json",
+      "sha256": "4e4a32d2617b9ea7d3ff4b5cbb03ca3b138ad8dc0139f80181f99c304dc43579"
+    },
+    {
+      "bytes": 19809,
+      "path": "generated/menupos_1928/inputs/sj1902_S4.root.prefix",
+      "sha256": "45aa79320bea3b7c774fe09c72d3af3245a720dd3503dc8bd6d65119f648a382"
+    },
+    {
+      "bytes": 985680,
+      "path": "generated/menupos_1928/inputs/sj1902_S4.root.root.json",
+      "sha256": "831afb5ec0302da15e4b4d4b4d03e2a1b9307628eacd3b50b279051107464daf"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/inputs/sj1902_S4.root.root.json.expansions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/menupos_1928/inputs/sj1902_S4.root.root.json.observation.json",
+      "sha256": "fa529a4891dc71dfb8eab76f61f0386843680a3f9e12d80e60e543bd96865c0c"
+    },
+    {
+      "bytes": 793,
+      "path": "generated/menupos_1928/inputs/sj1902_S4.root.root.json.root.json",
+      "sha256": "a4b015f800e9d1abd6dbfac859e4e25917ef966bd6e92bc8ddd554f641da4382"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/inputs/sj1902_S4.root.root.json.texts.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 136136,
+      "path": "generated/menupos_1928/mp1928-v1",
+      "sha256": "6c51457a35e84d7311d48186c9fd70e0df50efc1c42116ae01d4d3a6dc2f9b9c"
+    },
+    {
+      "bytes": 55493,
+      "path": "generated/menupos_1928/mp1928-v1.cpp",
+      "sha256": "077ad7fc4c8ebde36c88967c7785a8fe47f046ac495e82510712f0d4a237ea24"
+    },
+    {
+      "bytes": 1135,
+      "path": "generated/menupos_1928/mp1928-v1.rule.json",
+      "sha256": "f1f8403a8e449c651377ee9a8f24c82929a422609ff1d5b41bd1ec933c0896de"
+    },
+    {
+      "bytes": 9734,
+      "path": "generated/menupos_1928/replay/keys.jsonl",
+      "sha256": "aa090623b1e3c138281caf4133c0f94e7b4fc64957f3f0392c1a9cca90a819e9"
+    },
+    {
+      "bytes": 3247,
+      "path": "generated/menupos_1928/replay/stats.json",
+      "sha256": "023942da97ceb8522c920dd4c4aac656ca53f28e4a2e47a6f88a98d73d164dfa"
+    },
+    {
+      "bytes": 9734,
+      "path": "generated/menupos_1928/runs/FA-480-true-pools/round0/keys.jsonl",
+      "sha256": "aa090623b1e3c138281caf4133c0f94e7b4fc64957f3f0392c1a9cca90a819e9"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/FA-480-true-pools/round0/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 574,
+      "path": "generated/menupos_1928/runs/FA-480-true-pools/round0/nogoods.jsonl",
+      "sha256": "8dbbaa998cd67e059f9e78ff58332958493b8b5c7473bb9411b9393b209baac0"
+    },
+    {
+      "bytes": 6888,
+      "path": "generated/menupos_1928/runs/FA-480-true-pools/round0/puzzle.txt",
+      "sha256": "194965cab92c76e04631e8f052f568d29e8593d6c367a71624f106bbf2a85bf9"
+    },
+    {
+      "bytes": 12392,
+      "path": "generated/menupos_1928/runs/FA-480-true-pools/round0/seal.json",
+      "sha256": "2a45660c2f17317280a65de957c6f7838b209332c1873fea8502a362a0ead6bb"
+    },
+    {
+      "bytes": 3446,
+      "path": "generated/menupos_1928/runs/FA-480-true-pools/round0/stats.json",
+      "sha256": "a7abd965dd1e467f5ff92e59ad30f0d72b70a43a14d826c1e2b4d00718201c28"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/pilot-FA-480/round0/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/pilot-FA-480/round0/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 7827307,
+      "path": "generated/menupos_1928/runs/pilot-FA-480/round0/nogoods.jsonl",
+      "sha256": "246518a29d1dde94304121d2c2a7a4a170c82fe59bc83b82067e68519d8a6f73"
+    },
+    {
+      "bytes": 183491,
+      "path": "generated/menupos_1928/runs/pilot-FA-480/round0/puzzle.txt",
+      "sha256": "e94baf7cb5ca2227de289990a6a513a94da03253e2c592e5bc3b295cb1bbbe85"
+    },
+    {
+      "bytes": 3373,
+      "path": "generated/menupos_1928/runs/pilot-FA-480/round0/seal.json",
+      "sha256": "21c646771fc689912410a1bf04048299c034049cba640bb7ff8ddf255f033267"
+    },
+    {
+      "bytes": 1411,
+      "path": "generated/menupos_1928/runs/pilot-FA-480/round0/stats.json",
+      "sha256": "0f1c91b0870eacf604635232d3f4a1c197ae6c4cff273cb2c5e7062c4f65ca07"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/pilot-S4/round0/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/pilot-S4/round0/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 7699472,
+      "path": "generated/menupos_1928/runs/pilot-S4/round0/nogoods.jsonl",
+      "sha256": "87cb02b6c0cd2543ed49925bc7141174bcc7ca3222e0947c01a57feaac0428e4"
+    },
+    {
+      "bytes": 199452,
+      "path": "generated/menupos_1928/runs/pilot-S4/round0/puzzle.txt",
+      "sha256": "aa26e2db9e4d46e72b9d51230d1e5f39c9661ab9290c8e18c091d564b98694af"
+    },
+    {
+      "bytes": 3304,
+      "path": "generated/menupos_1928/runs/pilot-S4/round0/seal.json",
+      "sha256": "c69309b804979840e950aa22173881455ac613679d3b816080b74c5cdc69fd57"
+    },
+    {
+      "bytes": 1396,
+      "path": "generated/menupos_1928/runs/pilot-S4/round0/stats.json",
+      "sha256": "af5efdd64bd05ad338d35ddfd8aaa4d94b108666aa8a78c6c8ef6cbbf90ffedc"
+    },
+    {
+      "bytes": 364,
+      "path": "generated/menupos_1928/runs/toys/00/keys.jsonl",
+      "sha256": "11aa21142b0d09b38ffec16da309f725f1de87545510b16d215173d41b680a67"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/00/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/00/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 71,
+      "path": "generated/menupos_1928/runs/toys/00/puzzle.txt",
+      "sha256": "95bda81fadd57d89b9cff0872ee65f6ad6eaa339719fde9a3f32c295dc12d3dc"
+    },
+    {
+      "bytes": 2022,
+      "path": "generated/menupos_1928/runs/toys/00/seal.json",
+      "sha256": "586bcb4a6aeba4595f46e65d7b5b79a3ec2ffef29ea0ef1d03a70ddfe82d8aa9"
+    },
+    {
+      "bytes": 1007,
+      "path": "generated/menupos_1928/runs/toys/00/stats.json",
+      "sha256": "6bd000e2322e7c169da029c874e2250bb5fd812cf54da070b573aae156f381ab"
+    },
+    {
+      "bytes": 103,
+      "path": "generated/menupos_1928/runs/toys/01/keys.jsonl",
+      "sha256": "d7b478cc07b16395915bab6e0957e66f3e136b441cb5ce4a14271bffb2577eed"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/01/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/01/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/menupos_1928/runs/toys/01/puzzle.txt",
+      "sha256": "3f2c25d5354a4c0c743dce5f0fe833e6cc7a5e9ce970664f914185e48f6b1c5b"
+    },
+    {
+      "bytes": 2060,
+      "path": "generated/menupos_1928/runs/toys/01/seal.json",
+      "sha256": "651ae521240e23c1b01be6d1425677f3e72c397e54a022182d6d05a77166f619"
+    },
+    {
+      "bytes": 1016,
+      "path": "generated/menupos_1928/runs/toys/01/stats.json",
+      "sha256": "05cfb43d9330ce45d5a409ec9a508115137ce2a6be97fcc73f6d1bb994ff6d44"
+    },
+    {
+      "bytes": 121,
+      "path": "generated/menupos_1928/runs/toys/02/keys.jsonl",
+      "sha256": "1e18fa29cb84278fd94e44713b592991117f19f666ae731fd24e752a591c0553"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/02/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/02/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 133,
+      "path": "generated/menupos_1928/runs/toys/02/puzzle.txt",
+      "sha256": "f95dd014417e0ccae3127394c6c6a082dba95ea6b153987aa2b3c6b30d71b07e"
+    },
+    {
+      "bytes": 2146,
+      "path": "generated/menupos_1928/runs/toys/02/seal.json",
+      "sha256": "22448feb35356161f9632bc46f5e300df91b58756163c166d5f753e3089b223a"
+    },
+    {
+      "bytes": 1039,
+      "path": "generated/menupos_1928/runs/toys/02/stats.json",
+      "sha256": "311a789e498a0da584e6ef4fecd623950f65ad869163b17c33f259abd0821855"
+    },
+    {
+      "bytes": 102,
+      "path": "generated/menupos_1928/runs/toys/03/keys.jsonl",
+      "sha256": "86cfe289589accb3bc9304980e8d7200446116742b43dafbe64a8d9cdb5724b4"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/03/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/03/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 109,
+      "path": "generated/menupos_1928/runs/toys/03/puzzle.txt",
+      "sha256": "97f98335d968fd4d801ff500b909a3446c6cde7676f5bde357aeb824a8aa5329"
+    },
+    {
+      "bytes": 2108,
+      "path": "generated/menupos_1928/runs/toys/03/seal.json",
+      "sha256": "a1a53840e3cf965d8b1dc05e8f4e66e72e01f6dc148e4038427777a86aab27fc"
+    },
+    {
+      "bytes": 1029,
+      "path": "generated/menupos_1928/runs/toys/03/stats.json",
+      "sha256": "8ac39f4d79fe81909667373284d3ec6ff23d0f234b6a6b547fc884763d566217"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/04/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/04/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/04/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 130,
+      "path": "generated/menupos_1928/runs/toys/04/puzzle.txt",
+      "sha256": "23233e56192d339c2747eba4a3ac41ba1b982fbce654fdeafeb5ea66608f1d59"
+    },
+    {
+      "bytes": 2097,
+      "path": "generated/menupos_1928/runs/toys/04/seal.json",
+      "sha256": "5a2dc7c3133ab12bdf00dfea721f29e31d4346a54d3234f7b239a30dab41b5dd"
+    },
+    {
+      "bytes": 1027,
+      "path": "generated/menupos_1928/runs/toys/04/stats.json",
+      "sha256": "e515753d8a9717f15c65c9443854eead09235057a81e6e4425c6404bf870336d"
+    },
+    {
+      "bytes": 114,
+      "path": "generated/menupos_1928/runs/toys/05/keys.jsonl",
+      "sha256": "3c5c63f48886cead7cb8fc2489e9de4fa120c0eac18269a25411b18a2ad31dec"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/05/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/05/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 119,
+      "path": "generated/menupos_1928/runs/toys/05/puzzle.txt",
+      "sha256": "ce372f4872dcec408bb4a44899ab39a44276e2987f12e1169a653c5281fa7892"
+    },
+    {
+      "bytes": 2134,
+      "path": "generated/menupos_1928/runs/toys/05/seal.json",
+      "sha256": "f446706046f7102acde2a2ea8d3b6605e796013a21a281d6123607c07028ec1a"
+    },
+    {
+      "bytes": 1034,
+      "path": "generated/menupos_1928/runs/toys/05/stats.json",
+      "sha256": "4aef5ebdab1fad2f441e003c27aef4741451a9f2345aa7febff0712ee18925d6"
+    },
+    {
+      "bytes": 216,
+      "path": "generated/menupos_1928/runs/toys/06/keys.jsonl",
+      "sha256": "adc6e231cadccc32b2f57124991409ce2bc8eb32cddb205da27186a68b90ac7c"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/06/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/06/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 129,
+      "path": "generated/menupos_1928/runs/toys/06/puzzle.txt",
+      "sha256": "1b3fdb6b032ec53a9b70cbc8022659315878670d91ecb0fde365d0dcc964700a"
+    },
+    {
+      "bytes": 2144,
+      "path": "generated/menupos_1928/runs/toys/06/seal.json",
+      "sha256": "b2509494608a8576fd104f1fe64c74876f2dd5a10b67ff385f4d996058a54b8c"
+    },
+    {
+      "bytes": 1037,
+      "path": "generated/menupos_1928/runs/toys/06/stats.json",
+      "sha256": "1a52d0bda5cb3e8d1a2b310d5bd15ace91ff13fe0fdcb2362174e8571a957d30"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/07/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/07/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/07/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 95,
+      "path": "generated/menupos_1928/runs/toys/07/puzzle.txt",
+      "sha256": "f27f15e8729e43861a6cd42f75ad0d1a32a4f771a46ec3c8ffe09d4f6968cdfa"
+    },
+    {
+      "bytes": 1986,
+      "path": "generated/menupos_1928/runs/toys/07/seal.json",
+      "sha256": "0e658d3088223de20330fcf7dd7646c242d350e5bbccccd6959f1ad5d18661e1"
+    },
+    {
+      "bytes": 1001,
+      "path": "generated/menupos_1928/runs/toys/07/stats.json",
+      "sha256": "b5fa006fbefb90931c5b0b9a7a22b17a7026deac8aee798f243ea8a85226806b"
+    },
+    {
+      "bytes": 2358,
+      "path": "generated/menupos_1928/runs/toys/08/keys.jsonl",
+      "sha256": "e45c8314c9ca31cbee5355e8b0a5bb735d165fbc6f376a9db8ee57d7c9251e6e"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/08/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 252,
+      "path": "generated/menupos_1928/runs/toys/08/nogoods.jsonl",
+      "sha256": "3ce7a04a5a3c651c062f6da25a14c802ee9469e12bea76e4c25b6f4445b2124e"
+    },
+    {
+      "bytes": 165,
+      "path": "generated/menupos_1928/runs/toys/08/puzzle.txt",
+      "sha256": "13e7ae75c1b5d02ba5c39d13655247bccd082c1a16eaa9d6456813f572f537be"
+    },
+    {
+      "bytes": 2188,
+      "path": "generated/menupos_1928/runs/toys/08/seal.json",
+      "sha256": "7609dc07e30683c6a3c02b8f3dc4317307437b608e009d7c47d7be7df749de17"
+    },
+    {
+      "bytes": 1057,
+      "path": "generated/menupos_1928/runs/toys/08/stats.json",
+      "sha256": "23747f165b2ae9f8076d3a5d9a5a5e4d1807bbcfbefe253e3079f02ea9320ac6"
+    },
+    {
+      "bytes": 198,
+      "path": "generated/menupos_1928/runs/toys/09/keys.jsonl",
+      "sha256": "83c8390bca461be6887df81e36406c5e37a73bcf7787c39f774fae5a45b91880"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/09/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/09/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 108,
+      "path": "generated/menupos_1928/runs/toys/09/puzzle.txt",
+      "sha256": "50c4c35ae1896d9fdec9fd61813e2ec503476456e8d8c4201de1d740989288d1"
+    },
+    {
+      "bytes": 2064,
+      "path": "generated/menupos_1928/runs/toys/09/seal.json",
+      "sha256": "6d428452ef5a05b9567da3478772236c266ba3c96ab6cf914bd201d412ee917c"
+    },
+    {
+      "bytes": 1020,
+      "path": "generated/menupos_1928/runs/toys/09/stats.json",
+      "sha256": "6a8d10cfe027005596370b9dc0258ad33af6fcdbb75af033f658c7b6d19146d8"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/10/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/10/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 29,
+      "path": "generated/menupos_1928/runs/toys/10/nogoods.jsonl",
+      "sha256": "19cbf812f5555ad7ef4b18c8af42edccaa25dd9e5d908790dcfbecfb755f369c"
+    },
+    {
+      "bytes": 108,
+      "path": "generated/menupos_1928/runs/toys/10/puzzle.txt",
+      "sha256": "190005b547c733c1724678263dd4e2272aa9b3cbf650d320e9d4a427129197f1"
+    },
+    {
+      "bytes": 2063,
+      "path": "generated/menupos_1928/runs/toys/10/seal.json",
+      "sha256": "1ba282e1b656c67dbed8ca677c04727b16b0bbf16ce2e549c1b6a3f6902e2c69"
+    },
+    {
+      "bytes": 1020,
+      "path": "generated/menupos_1928/runs/toys/10/stats.json",
+      "sha256": "e38afb1a3348015f3adfb53bdb397e3b8c23f57c5a642f5cb142c43963e24a04"
+    },
+    {
+      "bytes": 109,
+      "path": "generated/menupos_1928/runs/toys/11/keys.jsonl",
+      "sha256": "7b27a3528410ed54c33ea0e6d885a0b91d30be1537d22a76c26ee5069b24fe5f"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/11/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 15,
+      "path": "generated/menupos_1928/runs/toys/11/nogoods.jsonl",
+      "sha256": "04b8be73b351d3454c7ac42998d0afb39806574dd25becca819a8eeadbf22e05"
+    },
+    {
+      "bytes": 104,
+      "path": "generated/menupos_1928/runs/toys/11/puzzle.txt",
+      "sha256": "9733a49ca7c02a88c52814dcf097e9d7be4b1df2e22cfd0d9ff96dc89248e2f4"
+    },
+    {
+      "bytes": 2087,
+      "path": "generated/menupos_1928/runs/toys/11/seal.json",
+      "sha256": "dc0ec8a0754d993f2fde2ccab820bd6c51c0fd711644186117efcb66ec64ea7b"
+    },
+    {
+      "bytes": 1021,
+      "path": "generated/menupos_1928/runs/toys/11/stats.json",
+      "sha256": "f2848c3f5a2297978036d4bdf8f256a5a64bfc80963aa9dcba0277e7e9e9cf64"
+    },
+    {
+      "bytes": 546,
+      "path": "generated/menupos_1928/runs/toys/12/keys.jsonl",
+      "sha256": "be628e88641b73564fa9adf41443b511f8d7709865b0cc6d05f0ab6bbf8eba11"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/12/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/12/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 77,
+      "path": "generated/menupos_1928/runs/toys/12/puzzle.txt",
+      "sha256": "96e1bfb9619d2bdd80715685ded36d24b1d81a88b46c602f4e8b5d84da5e0de3"
+    },
+    {
+      "bytes": 2021,
+      "path": "generated/menupos_1928/runs/toys/12/seal.json",
+      "sha256": "a97e788ad57363cd0108516384d7c0af4b0bb68a9fbf3c03f69168fac72e751f"
+    },
+    {
+      "bytes": 1006,
+      "path": "generated/menupos_1928/runs/toys/12/stats.json",
+      "sha256": "6a652ea7da81672edc88f76e23bcaa9ea6db2b6d58b5c96bb15d925520f6d11b"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/13/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/13/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/13/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 108,
+      "path": "generated/menupos_1928/runs/toys/13/puzzle.txt",
+      "sha256": "a28fbe0277cfbabd6cbef705a3e6cab1cd9e9992f7022465ee651105af034b33"
+    },
+    {
+      "bytes": 1923,
+      "path": "generated/menupos_1928/runs/toys/13/seal.json",
+      "sha256": "d56c0b240ad10217f93ee4a866b320923b4a3ad98499a22ad3406f9be018bc00"
+    },
+    {
+      "bytes": 994,
+      "path": "generated/menupos_1928/runs/toys/13/stats.json",
+      "sha256": "8b7436c103ef94ff8107aab05336625982c1a6888314f49aa9dbe86558f32917"
+    },
+    {
+      "bytes": 112,
+      "path": "generated/menupos_1928/runs/toys/14/keys.jsonl",
+      "sha256": "34a9d7b6f4ea87daef32f9b20d8c14409b612c9b29a722b186c6ed30e3d5c875"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/14/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 70,
+      "path": "generated/menupos_1928/runs/toys/14/nogoods.jsonl",
+      "sha256": "a327c335e7702e1504290a61c1bc9562c75d4da6bece7407ea5e3e9a9a986c39"
+    },
+    {
+      "bytes": 106,
+      "path": "generated/menupos_1928/runs/toys/14/puzzle.txt",
+      "sha256": "36226b4a0a1a5ba6990b2c110a1850f41e27bc5cc3fe6338c2d03bd5d8075222"
+    },
+    {
+      "bytes": 2120,
+      "path": "generated/menupos_1928/runs/toys/14/seal.json",
+      "sha256": "11a27363bf34ae8256de6710db0f3f7a90b766a1274ce48723206b49e137d6ec"
+    },
+    {
+      "bytes": 1033,
+      "path": "generated/menupos_1928/runs/toys/14/stats.json",
+      "sha256": "a94c3f555bc0484418ead418eaae160f91ffde615b1c010f629735b763ade0f8"
+    },
+    {
+      "bytes": 96,
+      "path": "generated/menupos_1928/runs/toys/15/keys.jsonl",
+      "sha256": "888ea35d3362d824c78a6399960a1b5f6b15dbb7540afde80750788b1743a557"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/15/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/15/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 89,
+      "path": "generated/menupos_1928/runs/toys/15/puzzle.txt",
+      "sha256": "18a364d41bb1fd252a6f37d917d1fe26e5936fa6125b721c6597477acfcaa4d8"
+    },
+    {
+      "bytes": 2059,
+      "path": "generated/menupos_1928/runs/toys/15/seal.json",
+      "sha256": "e86ed5a5a34e43cab53b1f967f83237c0d9d81425daf6b33a0e62bb37583a11d"
+    },
+    {
+      "bytes": 1017,
+      "path": "generated/menupos_1928/runs/toys/15/stats.json",
+      "sha256": "ee360e606738e4867dede52011752aac54ae22ec6ac1b03473f84c01b16b6d3e"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/16/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/16/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/16/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 141,
+      "path": "generated/menupos_1928/runs/toys/16/puzzle.txt",
+      "sha256": "95bba4075e75d886c15f4174af10458b664dac837a989ccc568f5ebb154b8b45"
+    },
+    {
+      "bytes": 1941,
+      "path": "generated/menupos_1928/runs/toys/16/seal.json",
+      "sha256": "05f3c473e56d5446a50ebf655266a236ef447436d4abce31795d858ea99a313d"
+    },
+    {
+      "bytes": 998,
+      "path": "generated/menupos_1928/runs/toys/16/stats.json",
+      "sha256": "f538246558073c1c738f2cbcc8b90af79d556b15269ec8fff6ace3e44a86f044"
+    },
+    {
+      "bytes": 120,
+      "path": "generated/menupos_1928/runs/toys/17/keys.jsonl",
+      "sha256": "4df56838a7eb09e842c98afeebf3e1e4ab4d126434ac9e313d39fa69deacc0cd"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/17/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 103,
+      "path": "generated/menupos_1928/runs/toys/17/nogoods.jsonl",
+      "sha256": "124cd9c1755f609e9a16f2eda6cb91b01706d8472e49f1d3a31a48a15f746ff2"
+    },
+    {
+      "bytes": 140,
+      "path": "generated/menupos_1928/runs/toys/17/puzzle.txt",
+      "sha256": "1e186fdc0828298300dbc3b741fd96da2a33a703e2ecc19134f8145127fec5e6"
+    },
+    {
+      "bytes": 2168,
+      "path": "generated/menupos_1928/runs/toys/17/seal.json",
+      "sha256": "e658f19c34282613ab2f2f0982315c88e467184b8c21d0607bffeb9165662c3b"
+    },
+    {
+      "bytes": 1045,
+      "path": "generated/menupos_1928/runs/toys/17/stats.json",
+      "sha256": "8862f5054600bf2fe48b4262846a28c3e3bc93b114ea78e56c08ab9c32ea36b2"
+    },
+    {
+      "bytes": 106,
+      "path": "generated/menupos_1928/runs/toys/18/keys.jsonl",
+      "sha256": "5ffceb734adfdbd4f2af778a1e31ab69cd5a212c66851ba0ff545d8f74a4a0a9"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/18/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/18/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 121,
+      "path": "generated/menupos_1928/runs/toys/18/puzzle.txt",
+      "sha256": "459b135dca727a0ac444ef932c5dbeb191fd7fe15ddf266bcda70cd594ecf7a4"
+    },
+    {
+      "bytes": 2110,
+      "path": "generated/menupos_1928/runs/toys/18/seal.json",
+      "sha256": "9e29994ecbd0cb0b572505296a6e2903dfc06cf307ecc25603878718747235a8"
+    },
+    {
+      "bytes": 1031,
+      "path": "generated/menupos_1928/runs/toys/18/stats.json",
+      "sha256": "5ae19c089fbe3c2e1ce198a548577747e37abc2a4b0cbba865abc4859881c471"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/19/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/19/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/19/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 94,
+      "path": "generated/menupos_1928/runs/toys/19/puzzle.txt",
+      "sha256": "9fcd24ec6f8475f6a5d1551c3556c147e72e2bb8a48fb95736029dd02055cce2"
+    },
+    {
+      "bytes": 2040,
+      "path": "generated/menupos_1928/runs/toys/19/seal.json",
+      "sha256": "80d26d0affc040d8fdebbf7d3476b15cb7852551203a9767f1cae1c6151bee6e"
+    },
+    {
+      "bytes": 1013,
+      "path": "generated/menupos_1928/runs/toys/19/stats.json",
+      "sha256": "9b4365f7d2ab93b60ed803a15598015cd8033c7f2d200955d77034f75b046243"
+    },
+    {
+      "bytes": 124,
+      "path": "generated/menupos_1928/runs/toys/20/keys.jsonl",
+      "sha256": "86403170cce995e5746ff45dd22773d7a3de8e6675a4ebe361d359425546f85e"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/20/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 113,
+      "path": "generated/menupos_1928/runs/toys/20/nogoods.jsonl",
+      "sha256": "5b9016a9c4aca2ab0105792509d66f0eaae0d1e2b89ed330e39e642b49e71945"
+    },
+    {
+      "bytes": 148,
+      "path": "generated/menupos_1928/runs/toys/20/puzzle.txt",
+      "sha256": "12321b510411b026f5503bd458b65f0786290329c17b9871007c98e7c5f85cc1"
+    },
+    {
+      "bytes": 2148,
+      "path": "generated/menupos_1928/runs/toys/20/seal.json",
+      "sha256": "e8275fecd44c1db42765c4f4061c6cc4090a3d5ce4f57fa8a22a83567e70b80b"
+    },
+    {
+      "bytes": 1039,
+      "path": "generated/menupos_1928/runs/toys/20/stats.json",
+      "sha256": "6e88009f027863635452f5223407acad9ddef6286ef1dc416a8bec1632de38b4"
+    },
+    {
+      "bytes": 192,
+      "path": "generated/menupos_1928/runs/toys/21/keys.jsonl",
+      "sha256": "ddaeaa76bab3b9bd697f57f682ff4ae1c7055c63da0359902f5504eb9cc48d17"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/21/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/21/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/menupos_1928/runs/toys/21/puzzle.txt",
+      "sha256": "51a6161ed77d9e70130f4f6fc12c860bf7aabff43cd7e906b0f1107423d19573"
+    },
+    {
+      "bytes": 2090,
+      "path": "generated/menupos_1928/runs/toys/21/seal.json",
+      "sha256": "e03caab6be07800de9bf82cadf6e47af29d646341311c50ca345f06519f58eed"
+    },
+    {
+      "bytes": 1025,
+      "path": "generated/menupos_1928/runs/toys/21/stats.json",
+      "sha256": "73e5769606fbbf6c6386ef9d01b896582528372219453b23b5da64941185395a"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/22/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/22/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/22/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 94,
+      "path": "generated/menupos_1928/runs/toys/22/puzzle.txt",
+      "sha256": "9bf8171572cd2f50bdd715698d5996e75f636c801c027bb0f43ffb2dd416272f"
+    },
+    {
+      "bytes": 2080,
+      "path": "generated/menupos_1928/runs/toys/22/seal.json",
+      "sha256": "5dae2eea142187911856706c67cc1da35fbe635b39b9c646daf0ce630c14a580"
+    },
+    {
+      "bytes": 1025,
+      "path": "generated/menupos_1928/runs/toys/22/stats.json",
+      "sha256": "8b7e9162fbe72da01de9b70dc6eeb85fb682745473f8bfa61b56642a96af5825"
+    },
+    {
+      "bytes": 113,
+      "path": "generated/menupos_1928/runs/toys/23/keys.jsonl",
+      "sha256": "eb5abd04dbd1794c024700ec5a557e3771d7769bd8117e0acdff1405561de7d2"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/23/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/23/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 110,
+      "path": "generated/menupos_1928/runs/toys/23/puzzle.txt",
+      "sha256": "fb6ab8716c0772281c0c4620428edfb56afb2d6c86775d6fd9d43c8fa4e5adc0"
+    },
+    {
+      "bytes": 2078,
+      "path": "generated/menupos_1928/runs/toys/23/seal.json",
+      "sha256": "529cbb7ae9e1bb6e51afa9018a7681bff4865781a8ba2614af7c48af1d474da9"
+    },
+    {
+      "bytes": 1020,
+      "path": "generated/menupos_1928/runs/toys/23/stats.json",
+      "sha256": "25b9ad6fbff7843d21f3eb426fb102c623d569b078e3c9a770acdf90a35d6739"
+    },
+    {
+      "bytes": 1350,
+      "path": "generated/menupos_1928/runs/toys/24/keys.jsonl",
+      "sha256": "291671ba130a839413409f5c5df6c14934a7adb94871f3df03c7e56b45cd5657"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/24/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/24/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 88,
+      "path": "generated/menupos_1928/runs/toys/24/puzzle.txt",
+      "sha256": "af2f53564708fc5d743d9181183be5a8e331ab2d2397a9f8fdd216b716e29e0e"
+    },
+    {
+      "bytes": 2051,
+      "path": "generated/menupos_1928/runs/toys/24/seal.json",
+      "sha256": "68a715598fd999fe8dd4d79a04dcdee21126271933eb221581ddebcebb4b2c10"
+    },
+    {
+      "bytes": 1014,
+      "path": "generated/menupos_1928/runs/toys/24/stats.json",
+      "sha256": "a51fb9f3854e1623a282b2c4d480f8dce3b7a64accd4b593443b99d184048858"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/25/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/25/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 48,
+      "path": "generated/menupos_1928/runs/toys/25/nogoods.jsonl",
+      "sha256": "d49ff3a7a3620ce583d18a7434a0051f57ae01afc8ba4c144ef303c217c93e75"
+    },
+    {
+      "bytes": 128,
+      "path": "generated/menupos_1928/runs/toys/25/puzzle.txt",
+      "sha256": "a75e716a4ba5046558870450ee3be8da4923411778d1314a0f61b788cc77c9aa"
+    },
+    {
+      "bytes": 2045,
+      "path": "generated/menupos_1928/runs/toys/25/seal.json",
+      "sha256": "be18bed953fecb8d1b60e1d9f3b6e9cc753750fb7b517fae659a515d3a16e577"
+    },
+    {
+      "bytes": 1016,
+      "path": "generated/menupos_1928/runs/toys/25/stats.json",
+      "sha256": "408f1e629f53dab1c815debaa377002f74721ade603f271042abfe561ab0c8dc"
+    },
+    {
+      "bytes": 324,
+      "path": "generated/menupos_1928/runs/toys/26/keys.jsonl",
+      "sha256": "0f53dbd687ed4468e47e919c44ca3cd717fa4cdf99d97564c8471d6fa81f4afe"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/26/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 162,
+      "path": "generated/menupos_1928/runs/toys/26/nogoods.jsonl",
+      "sha256": "4ce99f47cb165bdcb7f59b553deaa7edf5583d3acb87bbe6a0461fe514f770af"
+    },
+    {
+      "bytes": 109,
+      "path": "generated/menupos_1928/runs/toys/26/puzzle.txt",
+      "sha256": "e76fe7893b4e7e6a087cf9da7ceaf6f8118f4e2bd84c4b975240ed5dec7734b4"
+    },
+    {
+      "bytes": 2095,
+      "path": "generated/menupos_1928/runs/toys/26/seal.json",
+      "sha256": "ef923c0490a43e89229e972f38a558b572ae25fb8fd37a35f1545f85cc719501"
+    },
+    {
+      "bytes": 1028,
+      "path": "generated/menupos_1928/runs/toys/26/stats.json",
+      "sha256": "e3da8f3b88ad47733c73e79d6e0cbae5dd8a7c0af732a13617dca9f705f85094"
+    },
+    {
+      "bytes": 98,
+      "path": "generated/menupos_1928/runs/toys/27/keys.jsonl",
+      "sha256": "d3e79afe3b26ef873299aa009d808424e79e2b5fca18d9d3e4d8fbb32cfe8cff"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/27/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/27/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 98,
+      "path": "generated/menupos_1928/runs/toys/27/puzzle.txt",
+      "sha256": "80bf51267611d45985d7c58da0a7726f5f51f5ece0e1bc356be2053b561f422a"
+    },
+    {
+      "bytes": 2096,
+      "path": "generated/menupos_1928/runs/toys/27/seal.json",
+      "sha256": "ecfe3b94c39c8d1466d3d2dcb2e37c6943f9cc7e58afe2bba7da5b5869c98a54"
+    },
+    {
+      "bytes": 1026,
+      "path": "generated/menupos_1928/runs/toys/27/stats.json",
+      "sha256": "d428738c8e08cfc04356bc0adbfe208f225403b9014d6455e1bc236372a0d922"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/28/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/28/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/28/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 123,
+      "path": "generated/menupos_1928/runs/toys/28/puzzle.txt",
+      "sha256": "e975a170724a3cd65afb049cefd014994388f2b6411bded3e82146080b92e5a0"
+    },
+    {
+      "bytes": 1940,
+      "path": "generated/menupos_1928/runs/toys/28/seal.json",
+      "sha256": "2ce296c1ddfbf1b9638e60ba8369c6cd09888ff27c4e5ae2dafd234c91fc1556"
+    },
+    {
+      "bytes": 997,
+      "path": "generated/menupos_1928/runs/toys/28/stats.json",
+      "sha256": "eceac7b31ae9a3ca63b8c29cfcfcd71473716d98c0c5029c2e2ce3422b26e7d6"
+    },
+    {
+      "bytes": 117,
+      "path": "generated/menupos_1928/runs/toys/29/keys.jsonl",
+      "sha256": "043971d6ad418cc86e5a1193d7fc0d05503936a7e8c2104d89448cc653a4ba63"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/29/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 38,
+      "path": "generated/menupos_1928/runs/toys/29/nogoods.jsonl",
+      "sha256": "8f7bd377726d804deafe8836c1ad625e128f9d970fa184991e9ca8bc3f3a0cf5"
+    },
+    {
+      "bytes": 133,
+      "path": "generated/menupos_1928/runs/toys/29/puzzle.txt",
+      "sha256": "bc8fac5f27325ec60d7572a8922672fbce85f1186dc7327d142e723596533210"
+    },
+    {
+      "bytes": 2112,
+      "path": "generated/menupos_1928/runs/toys/29/seal.json",
+      "sha256": "ce7df3c719d0875fee609e41f9f496068beae0e22099adddb1cb655878367b2b"
+    },
+    {
+      "bytes": 1032,
+      "path": "generated/menupos_1928/runs/toys/29/stats.json",
+      "sha256": "98ac48cd48f8cca7221b1bd6b0198d13376d67fb5a5acdac7688843735a2058a"
+    },
+    {
+      "bytes": 104,
+      "path": "generated/menupos_1928/runs/toys/30/keys.jsonl",
+      "sha256": "0031fdd26d41587c8339c80fe8481c0ec7acc7f4971e269fc8a4a05aea9157d6"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/30/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/30/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 116,
+      "path": "generated/menupos_1928/runs/toys/30/puzzle.txt",
+      "sha256": "f48c5b8ed25b52cbe9803a4f171260104033808e5fb0b26a4db468c6ed90f414"
+    },
+    {
+      "bytes": 2090,
+      "path": "generated/menupos_1928/runs/toys/30/seal.json",
+      "sha256": "dccc003d9090b37d27f34ae6ec208fa64f7fc1ddc7158c0a3c079ed6508aaef9"
+    },
+    {
+      "bytes": 1025,
+      "path": "generated/menupos_1928/runs/toys/30/stats.json",
+      "sha256": "522d6247140b2250ac04250d3232471942cdda0244c9435f661f141b006108d7"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/31/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/31/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/31/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 106,
+      "path": "generated/menupos_1928/runs/toys/31/puzzle.txt",
+      "sha256": "9a537ac1241cd384d5b1cc11abb60bd260185780732188a94ff289ace5696392"
+    },
+    {
+      "bytes": 2026,
+      "path": "generated/menupos_1928/runs/toys/31/seal.json",
+      "sha256": "cff5c270d7a8b36c8b9ad89d764b3e2a5279cf457f487621ea0e61db69941534"
+    },
+    {
+      "bytes": 1012,
+      "path": "generated/menupos_1928/runs/toys/31/stats.json",
+      "sha256": "b2701de299be752bce19078e26c80e3e5ded49952cdf285a4c5c9c2f7299329a"
+    },
+    {
+      "bytes": 127,
+      "path": "generated/menupos_1928/runs/toys/32/keys.jsonl",
+      "sha256": "0a30110fe2f16d99d849bf90473951a825923c8215410e89be03e91cbc429047"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/32/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1292,
+      "path": "generated/menupos_1928/runs/toys/32/nogoods.jsonl",
+      "sha256": "e07580cb8e249c76a3deab47c3c23a3302c0b968482704ff95dc4666b321aa3d"
+    },
+    {
+      "bytes": 170,
+      "path": "generated/menupos_1928/runs/toys/32/puzzle.txt",
+      "sha256": "34c5e30d703047fdc32a81294334f17b9b2e37a996ae761c3ac9c26fe3a0cf4e"
+    },
+    {
+      "bytes": 2158,
+      "path": "generated/menupos_1928/runs/toys/32/seal.json",
+      "sha256": "f9cffcb73321f96f6780b9f5369bc411a1516ea7cca37a4a5558238b6b7e6a01"
+    },
+    {
+      "bytes": 1048,
+      "path": "generated/menupos_1928/runs/toys/32/stats.json",
+      "sha256": "0c8838c8af42c8ad1a792e3beb29f17c6fc80149d2ad519d932adab288552aba"
+    },
+    {
+      "bytes": 104,
+      "path": "generated/menupos_1928/runs/toys/33/keys.jsonl",
+      "sha256": "936a4acdeea17df6df427d4400bc5b74dadbedd669916da75bb2be6b2bfe7c92"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/33/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/33/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 109,
+      "path": "generated/menupos_1928/runs/toys/33/puzzle.txt",
+      "sha256": "709a06278c65755ae4e2cd5aaf5a563d556e835532a271fb6dd38ef85c8d42b5"
+    },
+    {
+      "bytes": 2109,
+      "path": "generated/menupos_1928/runs/toys/33/seal.json",
+      "sha256": "940cfed16ade3e1dc11216c88dd7136bcd394c4d597f940636ac078fe05d58d3"
+    },
+    {
+      "bytes": 1030,
+      "path": "generated/menupos_1928/runs/toys/33/stats.json",
+      "sha256": "e185c134f57b24452c39a60ccbe793f6345a525d68a472abc240f34483029851"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/34/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/34/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/34/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 115,
+      "path": "generated/menupos_1928/runs/toys/34/puzzle.txt",
+      "sha256": "5d31699d7373ac704849a4d8771397595de679b7b8fde7f1edaf5d935fc268fd"
+    },
+    {
+      "bytes": 1922,
+      "path": "generated/menupos_1928/runs/toys/34/seal.json",
+      "sha256": "b48a47e8a8dff823e63c6ed3fcd2590a9dad1eeb466a38da2a28761fc2954403"
+    },
+    {
+      "bytes": 993,
+      "path": "generated/menupos_1928/runs/toys/34/stats.json",
+      "sha256": "d81319bd7abeb1f2c1b0a9ff875e9d3bce82d6c4e07ae931fcdea849c2e824ab"
+    },
+    {
+      "bytes": 124,
+      "path": "generated/menupos_1928/runs/toys/35/keys.jsonl",
+      "sha256": "205eac0a5ab1ce3135887787b760ea889010e0038feeb5841eb6c1f066f44168"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/35/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 188,
+      "path": "generated/menupos_1928/runs/toys/35/nogoods.jsonl",
+      "sha256": "2f97258b044ab14556fee904ec30c336f27a8e2d7744976493db315dfed7f4bb"
+    },
+    {
+      "bytes": 147,
+      "path": "generated/menupos_1928/runs/toys/35/puzzle.txt",
+      "sha256": "90ee819c3e63fe94380baba75f0ee08b315ec0d2fc28e9193a726998a9baba61"
+    },
+    {
+      "bytes": 2142,
+      "path": "generated/menupos_1928/runs/toys/35/seal.json",
+      "sha256": "be4ea0424ec7e8bb2c83dba9f8052ac7b5563e2f67c87a588b70d0f9c4c3431d"
+    },
+    {
+      "bytes": 1040,
+      "path": "generated/menupos_1928/runs/toys/35/stats.json",
+      "sha256": "2325de8f2986e6ba298bbfbfd1661828ea252377bc328f1805ad2e54b58b5306"
+    },
+    {
+      "bytes": 1820,
+      "path": "generated/menupos_1928/runs/toys/36/keys.jsonl",
+      "sha256": "f2d187a86ad5467d2ca94a13e3b1c9188470ccce0aaa5a845604736245aa9d73"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/36/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/36/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 91,
+      "path": "generated/menupos_1928/runs/toys/36/puzzle.txt",
+      "sha256": "c5321652e2b8979decd27946e38155dafdcd13c0b7ade3b017e848b1b08b6b9b"
+    },
+    {
+      "bytes": 2033,
+      "path": "generated/menupos_1928/runs/toys/36/seal.json",
+      "sha256": "1eff7c3877aa81b1bda6b95322cff3fdb732ed937319f5a44aab057dfcd7a007"
+    },
+    {
+      "bytes": 1010,
+      "path": "generated/menupos_1928/runs/toys/36/stats.json",
+      "sha256": "c43f0fda9992af77ab5068192cc34b3fb1c1fce735a714f936b5e5170297fff2"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/37/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/37/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 48,
+      "path": "generated/menupos_1928/runs/toys/37/nogoods.jsonl",
+      "sha256": "7fe1364745e9f9bec9848ba2aba44dae18c0dca06c819a983e895bff912f12a4"
+    },
+    {
+      "bytes": 106,
+      "path": "generated/menupos_1928/runs/toys/37/puzzle.txt",
+      "sha256": "2c33763da045ece0d982ea137db07ee9a780ffc64ae410b663db9916596c7589"
+    },
+    {
+      "bytes": 2073,
+      "path": "generated/menupos_1928/runs/toys/37/seal.json",
+      "sha256": "9c4a17673844a33ffece6b3a98558eb0e42b87f56ca113fcb4cbb9b724af25af"
+    },
+    {
+      "bytes": 1023,
+      "path": "generated/menupos_1928/runs/toys/37/stats.json",
+      "sha256": "0d5c6e5d8be3ab96a3fc7baba2c2e70d3cc85bff0b8e18fb2463a2828bb4a932"
+    },
+    {
+      "bytes": 114,
+      "path": "generated/menupos_1928/runs/toys/38/keys.jsonl",
+      "sha256": "dc7960693bd67b6b7136e14d7b81e67196ebe8c47c9a39a67fa34593440c05e7"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/38/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 38,
+      "path": "generated/menupos_1928/runs/toys/38/nogoods.jsonl",
+      "sha256": "1ba0c729e1f9ca708779e8c008fb12d7fad8482f754ddbccb83e19fb7100e477"
+    },
+    {
+      "bytes": 127,
+      "path": "generated/menupos_1928/runs/toys/38/puzzle.txt",
+      "sha256": "8a3dc7a75016a10121732c8a28a5e4e4c074df2e1a453ad1f2d31389c559e16c"
+    },
+    {
+      "bytes": 2141,
+      "path": "generated/menupos_1928/runs/toys/38/seal.json",
+      "sha256": "9612dc49d4ead708a9b616e4ac87bfdbe90b8004590f294057c9b89c3fb13614"
+    },
+    {
+      "bytes": 1040,
+      "path": "generated/menupos_1928/runs/toys/38/stats.json",
+      "sha256": "2a5abc0e0dfff28dbe17da11991207ef055db77064e23888d01ffcec6fd28e0e"
+    },
+    {
+      "bytes": 104,
+      "path": "generated/menupos_1928/runs/toys/39/keys.jsonl",
+      "sha256": "cf9e9a38fcc1ec6e9942f4f2361222166d39cd360465477247017287e871ae41"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/39/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/39/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 115,
+      "path": "generated/menupos_1928/runs/toys/39/puzzle.txt",
+      "sha256": "6fc68cf0db3ac5e83c33fc6dd0f7ac7dcf75037af26120ea6f6f8834b837f3a3"
+    },
+    {
+      "bytes": 2093,
+      "path": "generated/menupos_1928/runs/toys/39/seal.json",
+      "sha256": "4def0710fa9b05c3e088119e07939e7fa3969b7f8fefe3d4ff7f937c53716457"
+    },
+    {
+      "bytes": 1028,
+      "path": "generated/menupos_1928/runs/toys/39/stats.json",
+      "sha256": "f9c24088444b52d437b0b37f2452cf510777474d11a382ab9a55b30a76ab3750"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/40/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/40/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/40/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 119,
+      "path": "generated/menupos_1928/runs/toys/40/puzzle.txt",
+      "sha256": "40f8c918036a9e762b79c1669f884095bbf904196cfe7694c2c2710114d573e3"
+    },
+    {
+      "bytes": 2042,
+      "path": "generated/menupos_1928/runs/toys/40/seal.json",
+      "sha256": "86e66977fc4c39a64917b571794bf0d2b4a507f31a5881edde9e405f83350eac"
+    },
+    {
+      "bytes": 1014,
+      "path": "generated/menupos_1928/runs/toys/40/stats.json",
+      "sha256": "9a6469306596609cff181aa0f30ca421adcd624a46ef33bd27093a610b4860bc"
+    },
+    {
+      "bytes": 124,
+      "path": "generated/menupos_1928/runs/toys/41/keys.jsonl",
+      "sha256": "b61662a533033c6a16ad8c0368da1274a35e4bdf6bbe9bc80ad54611dd550778"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/41/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/41/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 147,
+      "path": "generated/menupos_1928/runs/toys/41/puzzle.txt",
+      "sha256": "f246bd47af4c37e734ea7736f99d18b664f4c185e27518d375cd36ae48cba5f1"
+    },
+    {
+      "bytes": 2172,
+      "path": "generated/menupos_1928/runs/toys/41/seal.json",
+      "sha256": "3bd0e6e9b572045c803f6bba42968c715b0dde4a5faf8476f406cf3eac919018"
+    },
+    {
+      "bytes": 1044,
+      "path": "generated/menupos_1928/runs/toys/41/stats.json",
+      "sha256": "87eeff539c923e4172597c4bf78f9d3cd5f6e25059fd18c25d400747afe0ba0f"
+    },
+    {
+      "bytes": 103,
+      "path": "generated/menupos_1928/runs/toys/42/keys.jsonl",
+      "sha256": "4d0b7818af69bd10f929c4135f57942cbdf125fa8a52c45a045ef9d07ef8bb42"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/42/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 33,
+      "path": "generated/menupos_1928/runs/toys/42/nogoods.jsonl",
+      "sha256": "4690ab2e79ac45ad4d689131ad084567757590eb0cec669b265b438db317ba54"
+    },
+    {
+      "bytes": 107,
+      "path": "generated/menupos_1928/runs/toys/42/puzzle.txt",
+      "sha256": "f4ac8db645824753ce5111a2693b944aa208354034ca90bdb52a023ffba1b716"
+    },
+    {
+      "bytes": 2079,
+      "path": "generated/menupos_1928/runs/toys/42/seal.json",
+      "sha256": "d38231bd27a2dc8c7628fefcebe1b5f46b9314bc182f73099e9773f1cf7a5118"
+    },
+    {
+      "bytes": 1020,
+      "path": "generated/menupos_1928/runs/toys/42/stats.json",
+      "sha256": "581dcf966960378f9e9898c05c7f0dd9c4a51c7990a2789421b9e1785beb550e"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/43/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/43/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/43/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 135,
+      "path": "generated/menupos_1928/runs/toys/43/puzzle.txt",
+      "sha256": "e52b594fb3ca86100a0f91a1cabf218b58f08bcdad1ec84d0a2345f48afbe7fa"
+    },
+    {
+      "bytes": 1989,
+      "path": "generated/menupos_1928/runs/toys/43/seal.json",
+      "sha256": "092683995026af9171ed9ae8479fbfe963851b24d54a0035b4fee6104b5bc2cc"
+    },
+    {
+      "bytes": 1003,
+      "path": "generated/menupos_1928/runs/toys/43/stats.json",
+      "sha256": "837e138bebef1a421cb9d11b917b6936b96038c332439714c2b466780e167364"
+    },
+    {
+      "bytes": 544,
+      "path": "generated/menupos_1928/runs/toys/44/keys.jsonl",
+      "sha256": "6b5518196825fb10e4f9ee72afb1844681745636cb179e442deb08a1b653185e"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/44/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/44/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 189,
+      "path": "generated/menupos_1928/runs/toys/44/puzzle.txt",
+      "sha256": "0dc45dba8600ddde2888d9a77aec93057eed9a349ae0fdaf2ec63efcf390d108"
+    },
+    {
+      "bytes": 2196,
+      "path": "generated/menupos_1928/runs/toys/44/seal.json",
+      "sha256": "2ca778a88428062990b5d2a2cfc6db40ef022809b753d9ce0eeca5051452466a"
+    },
+    {
+      "bytes": 1054,
+      "path": "generated/menupos_1928/runs/toys/44/stats.json",
+      "sha256": "d471b38dd5bd7559c4f1d3ab89e4ea298456b96872a2df01dbd8efe50c706332"
+    },
+    {
+      "bytes": 96,
+      "path": "generated/menupos_1928/runs/toys/45/keys.jsonl",
+      "sha256": "b30b9ab75aa8efbfa848ab45526ddfc13bc1e5886e5ddb15d95f5c4a9eb66fd6"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/45/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/45/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 91,
+      "path": "generated/menupos_1928/runs/toys/45/puzzle.txt",
+      "sha256": "be472e15555aadfc04d11d1727144606bca998ca9121da8cf9482e4bc71836c5"
+    },
+    {
+      "bytes": 2049,
+      "path": "generated/menupos_1928/runs/toys/45/seal.json",
+      "sha256": "ae9d71e677ef992cb58789d04030279c9e0c7d831fb6aeff209076744900cc45"
+    },
+    {
+      "bytes": 1014,
+      "path": "generated/menupos_1928/runs/toys/45/stats.json",
+      "sha256": "1d601a4f9229a16ce4d5665ac00a3cd8713c127d461e552f4faac980b5cc1cdd"
+    },
+    {
+      "bytes": 306,
+      "path": "generated/menupos_1928/runs/toys/46/keys.jsonl",
+      "sha256": "ec1822086b32f5f568118b059f809206acad2e8fe49ac186d1931e46c698865d"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/46/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/46/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 99,
+      "path": "generated/menupos_1928/runs/toys/46/puzzle.txt",
+      "sha256": "556ea392f3bbdbb4cdbc0140e2e7529caa82f1a1bc9772f06ef920c773d9abec"
+    },
+    {
+      "bytes": 2082,
+      "path": "generated/menupos_1928/runs/toys/46/seal.json",
+      "sha256": "ccf570339de8ccc093e5ae1bf80f16f9ecd67fe4f444a9bc99bb0c73c4db55c1"
+    },
+    {
+      "bytes": 1025,
+      "path": "generated/menupos_1928/runs/toys/46/stats.json",
+      "sha256": "74b4adf8ed1754af6c10b864c0f0258e4007c450acabeb988db3f5cfe615d86a"
+    },
+    {
+      "bytes": 119,
+      "path": "generated/menupos_1928/runs/toys/47/keys.jsonl",
+      "sha256": "81df1c3f69baf7ec1e6482fe35fd3caf3ed0c9206b96738ba72b0021000c561b"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/47/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/47/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 123,
+      "path": "generated/menupos_1928/runs/toys/47/puzzle.txt",
+      "sha256": "2577bfedb8cb1d2746a940fd5a1a7cd468efd71f4a91c105a6626b4dc6c3445f"
+    },
+    {
+      "bytes": 2126,
+      "path": "generated/menupos_1928/runs/toys/47/seal.json",
+      "sha256": "f8ea003f73b3d9c81418e31393a95fe3920fd8ac41d15e66b9396baefbc6cd4e"
+    },
+    {
+      "bytes": 1033,
+      "path": "generated/menupos_1928/runs/toys/47/stats.json",
+      "sha256": "d781f41784873e0864c43c775cffb5bbbead69346b2a96a92ea50ee51d60e0d6"
+    },
+    {
+      "bytes": 5460,
+      "path": "generated/menupos_1928/runs/toys/48/keys.jsonl",
+      "sha256": "23f83daad0455e56ae6d975203bb6628838626c1bcc6265a6fbc94c3960a0f1f"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/48/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/48/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 88,
+      "path": "generated/menupos_1928/runs/toys/48/puzzle.txt",
+      "sha256": "1ffe6bb51f1ddbfc65b29ad0bcced225e1bd8a8bf36e619e5654e0bd9ad39d86"
+    },
+    {
+      "bytes": 2019,
+      "path": "generated/menupos_1928/runs/toys/48/seal.json",
+      "sha256": "f4211748fb82f0a87a98000c446631fdd1158c80cc9e52eaf00901dd751515d7"
+    },
+    {
+      "bytes": 1008,
+      "path": "generated/menupos_1928/runs/toys/48/stats.json",
+      "sha256": "905e618491e16aa3acfa7aca293ed9b22b2c859b8136e8e9ebfd0653b0bf7f69"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/49/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/49/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/49/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 88,
+      "path": "generated/menupos_1928/runs/toys/49/puzzle.txt",
+      "sha256": "b4afd1ad74d9f02189ec76500b5def1d58b3b36d82d490ef55db27f2e98642b7"
+    },
+    {
+      "bytes": 2049,
+      "path": "generated/menupos_1928/runs/toys/49/seal.json",
+      "sha256": "8636aa5292b82ee958bbba2dc7444138a4e8a5e49df53602b537a9ccbee71fa0"
+    },
+    {
+      "bytes": 1015,
+      "path": "generated/menupos_1928/runs/toys/49/stats.json",
+      "sha256": "a83e3b994a4d5b6178d65f61a0971fee32fe665bf08d20bb34679758ec6ecfa2"
+    },
+    {
+      "bytes": 112,
+      "path": "generated/menupos_1928/runs/toys/50/keys.jsonl",
+      "sha256": "16347868ee80d13bee524f6ccd862a4c6a291948e84bfe27fabffbc555c155ba"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/50/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/50/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 103,
+      "path": "generated/menupos_1928/runs/toys/50/puzzle.txt",
+      "sha256": "4309426cf5b97f39670630ce9f674060bde3ad97b8ba32fad4037c8c09b40192"
+    },
+    {
+      "bytes": 2115,
+      "path": "generated/menupos_1928/runs/toys/50/seal.json",
+      "sha256": "c9eee2965426771d90a8a6c7d403846df580c4b927f596174ced77b0f7e0182e"
+    },
+    {
+      "bytes": 1029,
+      "path": "generated/menupos_1928/runs/toys/50/stats.json",
+      "sha256": "defbdd8a28b42b9fee2f1e3fc0676d12544bbbd71e58580c1d75947dbe4465e6"
+    },
+    {
+      "bytes": 98,
+      "path": "generated/menupos_1928/runs/toys/51/keys.jsonl",
+      "sha256": "f8e0317b70a1fc494853f21f89bdfdd589df489c1b434d7f464904e294bf6e91"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/51/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/51/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 103,
+      "path": "generated/menupos_1928/runs/toys/51/puzzle.txt",
+      "sha256": "bc9f495c4372050e1bc0fad951adfa581a5205798eca19a5330ba66650728692"
+    },
+    {
+      "bytes": 2097,
+      "path": "generated/menupos_1928/runs/toys/51/seal.json",
+      "sha256": "f0ca078eeec1007eefee1dd99c57cf5d99ae9135762d5707d4be3c37f1825b5a"
+    },
+    {
+      "bytes": 1026,
+      "path": "generated/menupos_1928/runs/toys/51/stats.json",
+      "sha256": "f01ea155eb6885a60d894398055237d158f66f98720bda8ebc0e0b37a1380b75"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/52/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/52/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/52/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 132,
+      "path": "generated/menupos_1928/runs/toys/52/puzzle.txt",
+      "sha256": "25f49717b3e01c515abc3cd2a271ef0142de053db7c0986996f2cc460204c337"
+    },
+    {
+      "bytes": 1937,
+      "path": "generated/menupos_1928/runs/toys/52/seal.json",
+      "sha256": "a1db6c52dff1a9260dd2929884f5cebedbd5b62b260c3508e3c0905022224a3b"
+    },
+    {
+      "bytes": 994,
+      "path": "generated/menupos_1928/runs/toys/52/stats.json",
+      "sha256": "af4e4dab9748285ecc77dc3e5c49f877e9c2986ac8bee2a3e61816109986c4fa"
+    },
+    {
+      "bytes": 112,
+      "path": "generated/menupos_1928/runs/toys/53/keys.jsonl",
+      "sha256": "d88c60b2ce4109226add7b0d618a7df3302cb526c31be75715b9ece9f6e9955f"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/53/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/53/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 116,
+      "path": "generated/menupos_1928/runs/toys/53/puzzle.txt",
+      "sha256": "57fb7c8cc7721d1cdfe20e3bd67b7b1958930cf2f8a01f185a89ed66e3ba9387"
+    },
+    {
+      "bytes": 2118,
+      "path": "generated/menupos_1928/runs/toys/53/seal.json",
+      "sha256": "14953f50e013f682058b748fb426c673ecef45ed8a1516bdff0c7394e6718d49"
+    },
+    {
+      "bytes": 1032,
+      "path": "generated/menupos_1928/runs/toys/53/stats.json",
+      "sha256": "c5c4238430165c957d1dec2116d13e01cbc579ebc5eb39045658abc4dc836be1"
+    },
+    {
+      "bytes": 104,
+      "path": "generated/menupos_1928/runs/toys/54/keys.jsonl",
+      "sha256": "71356dd419344844046185e68d7b9c95fbf9bfd3f97c6258d48d59f01b259687"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/54/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 29,
+      "path": "generated/menupos_1928/runs/toys/54/nogoods.jsonl",
+      "sha256": "1f163c289b29658297e3da35360f3cbb360f7cebc8a4c51586042ba95591367b"
+    },
+    {
+      "bytes": 117,
+      "path": "generated/menupos_1928/runs/toys/54/puzzle.txt",
+      "sha256": "8cdcafa0cfa7fc1892b96e274e664f04ca92307c9344a0ce5fd11a9a86929476"
+    },
+    {
+      "bytes": 2101,
+      "path": "generated/menupos_1928/runs/toys/54/seal.json",
+      "sha256": "cd1a8165cb0e14593cae670d75c50818e8973ee2294fc8590720b56cfb6b0a40"
+    },
+    {
+      "bytes": 1028,
+      "path": "generated/menupos_1928/runs/toys/54/stats.json",
+      "sha256": "f340984fdbeb4098b023eeacae36450805bd3140f2034a62f61e4f454dae18f6"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/55/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/55/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 33,
+      "path": "generated/menupos_1928/runs/toys/55/nogoods.jsonl",
+      "sha256": "0c58ec0d13f40ca704f722021eca6bbc4c98cb78bdab219a56dd3fc71d387086"
+    },
+    {
+      "bytes": 122,
+      "path": "generated/menupos_1928/runs/toys/55/puzzle.txt",
+      "sha256": "86cb7760df4db475e34c7ba00e515ef4ef5a2480ce3ee6b3bd1c40b7159e4933"
+    },
+    {
+      "bytes": 2052,
+      "path": "generated/menupos_1928/runs/toys/55/seal.json",
+      "sha256": "d0a097f06b3ddc57e1873c764ef80dfc87e8bfd32854ee5c4cf89ef5bafd1dca"
+    },
+    {
+      "bytes": 1016,
+      "path": "generated/menupos_1928/runs/toys/55/stats.json",
+      "sha256": "3534c23e0316ef57e594fdd493be67c9ab18fb14168b7e649fbaaa77f808cd5e"
+    },
+    {
+      "bytes": 640,
+      "path": "generated/menupos_1928/runs/toys/56/keys.jsonl",
+      "sha256": "eeb9b0be84a4498d6faf84b9748383321a9dae714c9a642faed9119259f2d4fd"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/56/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/56/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 155,
+      "path": "generated/menupos_1928/runs/toys/56/puzzle.txt",
+      "sha256": "d6f326f29b210754d7f4da282660e1984b842a653d1af6b840df0ce9d08deb65"
+    },
+    {
+      "bytes": 2190,
+      "path": "generated/menupos_1928/runs/toys/56/seal.json",
+      "sha256": "799c90cb1b800092f36f8c912383847c4e6e606190f2c7b3be1a1872e62ab7aa"
+    },
+    {
+      "bytes": 1055,
+      "path": "generated/menupos_1928/runs/toys/56/stats.json",
+      "sha256": "13a031efa523e4b8fd2231421b235c7a0d798d0c0d9cafc4b20ae9522c55f104"
+    },
+    {
+      "bytes": 100,
+      "path": "generated/menupos_1928/runs/toys/57/keys.jsonl",
+      "sha256": "27995dce26346eaa1e50f065f6658e4f14299a6bb4c59463b05a31f1b963c90b"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/57/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 33,
+      "path": "generated/menupos_1928/runs/toys/57/nogoods.jsonl",
+      "sha256": "70e9c46727595d5cfa427e51ece4d12bfaebdb593ee76a62484917404bd37fbd"
+    },
+    {
+      "bytes": 111,
+      "path": "generated/menupos_1928/runs/toys/57/puzzle.txt",
+      "sha256": "8d50a5bac3720ac83417daa5f193c69fa6257522f1002832cbea561f08163c6e"
+    },
+    {
+      "bytes": 2081,
+      "path": "generated/menupos_1928/runs/toys/57/seal.json",
+      "sha256": "a9fac57aaa4a7cf958b76ab1e50e8f90f7c4bfc218047b08616839b62c578df6"
+    },
+    {
+      "bytes": 1022,
+      "path": "generated/menupos_1928/runs/toys/57/stats.json",
+      "sha256": "e920e3ac5bdfd091704e1c8e10f1cf88e4528464c6ecd71a1fb7845c99370d38"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/58/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/58/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 33,
+      "path": "generated/menupos_1928/runs/toys/58/nogoods.jsonl",
+      "sha256": "88d091da6b58a0222786b4b94447e3c92db2e1cb86c87fe9e377ffa3296b1c32"
+    },
+    {
+      "bytes": 114,
+      "path": "generated/menupos_1928/runs/toys/58/puzzle.txt",
+      "sha256": "21b2c30e629c8ca0f4c547f5a2f1e45887961a2e8f11063879019b973f3534ea"
+    },
+    {
+      "bytes": 2024,
+      "path": "generated/menupos_1928/runs/toys/58/seal.json",
+      "sha256": "3529e7b0034ddb779afc5ec58296bd9368eb843b3101736b0462cd8c497870b9"
+    },
+    {
+      "bytes": 1009,
+      "path": "generated/menupos_1928/runs/toys/58/stats.json",
+      "sha256": "f87ebb3abe70b6dc6333a45459840e8eddfccf00fff94ab7c06df4655f0aee11"
+    },
+    {
+      "bytes": 120,
+      "path": "generated/menupos_1928/runs/toys/59/keys.jsonl",
+      "sha256": "54f9c883bd8a305102e71e0d4314731f590d031fcc30c9ce20c455e5aacd255a"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/59/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/59/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 121,
+      "path": "generated/menupos_1928/runs/toys/59/puzzle.txt",
+      "sha256": "917bca44ac39914d1f282183e9557478fb374765d9b4585ca2079ad57039f529"
+    },
+    {
+      "bytes": 2138,
+      "path": "generated/menupos_1928/runs/toys/59/seal.json",
+      "sha256": "6b3493c4551db919e46d9cdb576c1f1b0ace1c0a7d8b2584548b321e57a2f803"
+    },
+    {
+      "bytes": 1038,
+      "path": "generated/menupos_1928/runs/toys/59/stats.json",
+      "sha256": "faf468b690d90d849c9d06f908f011bc6870c6c9a44286fc6ceea14918da5faa"
+    },
+    {
+      "bytes": 5460,
+      "path": "generated/menupos_1928/runs/toys/60/keys.jsonl",
+      "sha256": "e448ac3e4f2c1e828ad6521c6583a584cf7651801768a11e2631834fb8212049"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/60/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/60/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 77,
+      "path": "generated/menupos_1928/runs/toys/60/puzzle.txt",
+      "sha256": "46898a62c97bdb4529b695049442c689709b191b6cf3e5572aa451905588577a"
+    },
+    {
+      "bytes": 2033,
+      "path": "generated/menupos_1928/runs/toys/60/seal.json",
+      "sha256": "8aaa5f41600aff5140ec06280afae17e2b79ab4faed112ba53f63cde910db75f"
+    },
+    {
+      "bytes": 1010,
+      "path": "generated/menupos_1928/runs/toys/60/stats.json",
+      "sha256": "b0247d968f86d5b31791822f4b11605debae1dc4616f6fe94f4f47db002d3128"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/61/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/61/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/61/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 114,
+      "path": "generated/menupos_1928/runs/toys/61/puzzle.txt",
+      "sha256": "29c07c3a0c0a41cd992e74b137198f472eb479c8e661f4bb665f4e8f11d22c28"
+    },
+    {
+      "bytes": 1941,
+      "path": "generated/menupos_1928/runs/toys/61/seal.json",
+      "sha256": "95b2dd62985091146adb12072996b9a4e7f80f513192e655ccaa1d4c43b20ff6"
+    },
+    {
+      "bytes": 998,
+      "path": "generated/menupos_1928/runs/toys/61/stats.json",
+      "sha256": "7c239d76aa90bbea7953b6f93e40f787a706cf9530576ba53dc316c024aa0509"
+    },
+    {
+      "bytes": 130,
+      "path": "generated/menupos_1928/runs/toys/62/keys.jsonl",
+      "sha256": "859e50c6844072a08d6dacc39024b0e7237e6a7b705b07d938a0db8ff54c3222"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/62/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 2828,
+      "path": "generated/menupos_1928/runs/toys/62/nogoods.jsonl",
+      "sha256": "97d0bb8feee60f651bf1790b84cb9ae32ba4974648252d973381b42d01bf4400"
+    },
+    {
+      "bytes": 130,
+      "path": "generated/menupos_1928/runs/toys/62/puzzle.txt",
+      "sha256": "889095059eb14733e1149c338b6d6a294bc4b46333429a70528c4068d3a14dff"
+    },
+    {
+      "bytes": 2193,
+      "path": "generated/menupos_1928/runs/toys/62/seal.json",
+      "sha256": "ffe0e3447338ded84b74d058f53ba350c2990d08c8b6012a5ba122286b9a7b36"
+    },
+    {
+      "bytes": 1062,
+      "path": "generated/menupos_1928/runs/toys/62/stats.json",
+      "sha256": "d6e5517f190bd9ec76de61c139b802ceadfee07bc157fb74cb2b98f2797f799d"
+    },
+    {
+      "bytes": 110,
+      "path": "generated/menupos_1928/runs/toys/63/keys.jsonl",
+      "sha256": "1a6f5caa990c5facf6a8c06cfe46ee6a3c85278aab4dedcb2dd205cb7c300ffe"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/63/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/63/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 122,
+      "path": "generated/menupos_1928/runs/toys/63/puzzle.txt",
+      "sha256": "2512a40047f94ece2a83589371b071da8720db8811ff153448d363e820dc4037"
+    },
+    {
+      "bytes": 2129,
+      "path": "generated/menupos_1928/runs/toys/63/seal.json",
+      "sha256": "d19a1d6de6ed64e6cf08fc6e5bc7f18d8b8ccc6762e9742586025752db9aed3a"
+    },
+    {
+      "bytes": 1036,
+      "path": "generated/menupos_1928/runs/toys/63/stats.json",
+      "sha256": "ee06880172a1f51e3aa36a3e5f3cc10af9ca134c3037adf2bbada629c5606f99"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/64/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/64/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/64/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 99,
+      "path": "generated/menupos_1928/runs/toys/64/puzzle.txt",
+      "sha256": "b1e46c9ad2be16c61607e91a43a7b37770e694626075582e845074492ef8d129"
+    },
+    {
+      "bytes": 2069,
+      "path": "generated/menupos_1928/runs/toys/64/seal.json",
+      "sha256": "a1ea79fedde64ef4f669f2d1d0deca1e01946dcc7d78d0a22b60abd223e0ce3f"
+    },
+    {
+      "bytes": 1021,
+      "path": "generated/menupos_1928/runs/toys/64/stats.json",
+      "sha256": "449bdac2cf0d63698d6b2009d09d40050313b6b3178ac2c69fb8e18ffd182608"
+    },
+    {
+      "bytes": 508,
+      "path": "generated/menupos_1928/runs/toys/65/keys.jsonl",
+      "sha256": "7122d4f7c887e04cbf41b1d466d3cf9b6079d52f05683abec88d05a3c0042219"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/65/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 657,
+      "path": "generated/menupos_1928/runs/toys/65/nogoods.jsonl",
+      "sha256": "1c3e5b7a7db789deaa1fcc8412b9e816d6768fd83d336bfecc877c4b88fa723f"
+    },
+    {
+      "bytes": 124,
+      "path": "generated/menupos_1928/runs/toys/65/puzzle.txt",
+      "sha256": "0be91b0f747109565ae3c3a29e76747b029bf242229bacfd44a74c8dc84a34bc"
+    },
+    {
+      "bytes": 2139,
+      "path": "generated/menupos_1928/runs/toys/65/seal.json",
+      "sha256": "00d47e1b5b65ba1490047fcd43e667d39a2dadf7c620820f41719e5f08118523"
+    },
+    {
+      "bytes": 1044,
+      "path": "generated/menupos_1928/runs/toys/65/stats.json",
+      "sha256": "34b542dde1df65c965887e94ad202519d9821626ed4b6f42e90b513b47071b3e"
+    },
+    {
+      "bytes": 108,
+      "path": "generated/menupos_1928/runs/toys/66/keys.jsonl",
+      "sha256": "4ed90f1d88bca98f201dfcb66ba998940ded1c45efd20bea01097e482e2fae44"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/66/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/66/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 108,
+      "path": "generated/menupos_1928/runs/toys/66/puzzle.txt",
+      "sha256": "838934635557719847cf4b9fe6f2c309b66f1beb9c19140e62685b9fd90db369"
+    },
+    {
+      "bytes": 2127,
+      "path": "generated/menupos_1928/runs/toys/66/seal.json",
+      "sha256": "5eb645d2d59de8483f84d8f0c208b80719876f2c16f468aace59b435af960405"
+    },
+    {
+      "bytes": 1034,
+      "path": "generated/menupos_1928/runs/toys/66/stats.json",
+      "sha256": "4ffff78f7eb62cb41c63b3c5e624de5e4398a2b6ba2b640134f068520e053e2c"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/67/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/67/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/67/nogoods.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 108,
+      "path": "generated/menupos_1928/runs/toys/67/puzzle.txt",
+      "sha256": "5ba4d404f2da1dbe225b371352912765d103fb3df465471d721c94c54d5117bc"
+    },
+    {
+      "bytes": 2006,
+      "path": "generated/menupos_1928/runs/toys/67/seal.json",
+      "sha256": "537b9a10061fd8a91568e9ea756c551f22f2fa830db01d7b784c922d185a76d2"
+    },
+    {
+      "bytes": 1006,
+      "path": "generated/menupos_1928/runs/toys/67/stats.json",
+      "sha256": "70182aaf3f7f625a1659d3ee6a5c0fd5134989091b09d5b6540b867e9ac44c6e"
+    },
+    {
+      "bytes": 384,
+      "path": "generated/menupos_1928/runs/toys/68/keys.jsonl",
+      "sha256": "b769421f9b4fb3eabc3b1730f17d0a7789a5babcf1cfd65bb4b21b4e20320f58"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/68/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 19,
+      "path": "generated/menupos_1928/runs/toys/68/nogoods.jsonl",
+      "sha256": "2d8b17f462d5322a2c07eebe485a2b73b3312dedc7a039d0306d9daed4a66925"
+    },
+    {
+      "bytes": 127,
+      "path": "generated/menupos_1928/runs/toys/68/puzzle.txt",
+      "sha256": "a61835406bf7a38b3339867688dffd22cf2107cfdd3169c92fb4a5c17f126e19"
+    },
+    {
+      "bytes": 2138,
+      "path": "generated/menupos_1928/runs/toys/68/seal.json",
+      "sha256": "2cfcdbe8987e67106243246260953bd0ea906d0a241963244121195780be1f7f"
+    },
+    {
+      "bytes": 1037,
+      "path": "generated/menupos_1928/runs/toys/68/stats.json",
+      "sha256": "27d455c3cebcd93059dbcc67f1aa411ed7fa7e040046a34d531a4b5d845ce10a"
+    },
+    {
+      "bytes": 112,
+      "path": "generated/menupos_1928/runs/toys/69/keys.jsonl",
+      "sha256": "6e3f24f492767c63032e4c7cf5948ae6129047fa5ae42182b21cdc12ec505f85"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/69/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 53,
+      "path": "generated/menupos_1928/runs/toys/69/nogoods.jsonl",
+      "sha256": "5b3219e23fbcfa58af4995666b7c241f2df854d0f05bc46b901d94b32041ddd2"
+    },
+    {
+      "bytes": 115,
+      "path": "generated/menupos_1928/runs/toys/69/puzzle.txt",
+      "sha256": "eb42b7effca6b3357c2f2c18120fda3b3523b3394947c100e96209c79b7844ab"
+    },
+    {
+      "bytes": 2139,
+      "path": "generated/menupos_1928/runs/toys/69/seal.json",
+      "sha256": "df93bd16436bcc30d6413919cd1c3c4cae6cd12560d4c82d02c6cfc8372878e9"
+    },
+    {
+      "bytes": 1038,
+      "path": "generated/menupos_1928/runs/toys/69/stats.json",
+      "sha256": "fcd22fcbf7632b16137f8b434c49a6c98a70ff9ef2526652cb87161caee7add5"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/70/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/70/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 696,
+      "path": "generated/menupos_1928/runs/toys/70/nogoods.jsonl",
+      "sha256": "9f68e1ec5a03dac483090787c349d8484f79080f05b7aca6ebc2a146a9c41117"
+    },
+    {
+      "bytes": 119,
+      "path": "generated/menupos_1928/runs/toys/70/puzzle.txt",
+      "sha256": "9a454235cef0e3af953381379a9f22214777205e72e325616603ed058d0d0273"
+    },
+    {
+      "bytes": 2065,
+      "path": "generated/menupos_1928/runs/toys/70/seal.json",
+      "sha256": "6bc47f478d595041eb7eb07b76ed8891d3c31ba37d8883b10fe6718667f578b5"
+    },
+    {
+      "bytes": 1028,
+      "path": "generated/menupos_1928/runs/toys/70/stats.json",
+      "sha256": "1e967dabb447d341184e38d182331a51aef35de63adb11e56a4cb72ff296299e"
+    },
+    {
+      "bytes": 976,
+      "path": "generated/menupos_1928/runs/toys/71/keys.jsonl",
+      "sha256": "c03710a4fc3ec57eec1a999c73a1c2241cf33b8f742f91450e68a82dd8c6c220"
+    },
+    {
+      "bytes": 0,
+      "path": "generated/menupos_1928/runs/toys/71/native.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 131,
+      "path": "generated/menupos_1928/runs/toys/71/nogoods.jsonl",
+      "sha256": "516d847145a03f2641dee1b4b3189a838fd268f1a3346b63bbddf423f1138440"
+    },
+    {
+      "bytes": 105,
+      "path": "generated/menupos_1928/runs/toys/71/puzzle.txt",
+      "sha256": "c615f5d8b06591a5498acde134e41aaf52c65218781fcae1b36c5c93e437f813"
+    },
+    {
+      "bytes": 2148,
+      "path": "generated/menupos_1928/runs/toys/71/seal.json",
+      "sha256": "f89f5d4fa7d685fd927b685801d39d14354a314b409a9e795c669a1d419bad25"
+    },
+    {
+      "bytes": 1046,
+      "path": "generated/menupos_1928/runs/toys/71/stats.json",
+      "sha256": "09089613d68f62e8dc1944747d393a296f110f3dfb27bc84c1f63bf000a1ec4c"
+    }
+  ],
+  "retained_files": 532,
+  "status": "RECORDED",
+  "utc": "2026-11-27T13:54:34.933+00:00"
+}

@@ -1,3 +1,56 @@
+<!-- BEGIN_MENUPOS_1928 -->
+## Daily summary — November 27, 2026 UTC, step 1928
+
+The old menus had enough of the correct card positions on three of the four Finnish practice decks to try a new search.
+The new search agreed with brute force on small puzzles and read all the letters when given the correct positions.
+Both trials with positions taken from the menus ran out of search time before finding a key.
+Neither trial found the proof needed to expand a menu, so the larger test stayed closed.
+The next test can use the known beginnings of the messages to narrow the lists of positions before searching.
+
+| Step / tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1928-POOL / 1 | The 1896 unions retain the true position sets on all but eight mutable rows of at least three S decks. | Project the verified unions to moved sets and audit against the pinned opened evidence. | **PASS.** S1–S4 miss 9, 8, 7 and 6–7 sets. [Coverage](../results/menupos_1928_20261127/mp1928_COVERAGE.json) |
+| 1928-CHECK / 1 | The pooled engine preserves legal W4 rearrangements with the starting deck withheld. | Compare with brute force and replay FA with the true sets. | **PASS.** 72 toy decks agree. FA read 1,027/1,027 in 0.029 CPU s. [Checks](../results/menupos_1928_20261127/mp1928_STAGE1_CHECKS.json) |
+| 1928-PILOT / 1 | Proving a pool keyless identifies rows to free and makes Finnish readable at 480 given letters. | Run frozen FA and S4 pools, releasing rows only after proof. | **NOTHING at the gate.** 0/2 reads and zero releases. Both capped. The exact S4 oracle was blocked and the panel stayed gated. [Pilot](../results/menupos_1928_20261127/mp1928_STAGE2.json) |
+
+| UTC date / step | Solver | Mutable rows free | Known letters and result | Budget |
+| --- | --- | ---: | --- | --- |
+| 2026-11-27 / 1928 | mp1928-v1 | 0 | 480 direct, 0/2 pooled reads at 577 and 603 effective | 300 search CPU s per pilot. [Tracked row](../results/menupos_1928_20261127/mp1928_TRACKED_ROW.json) |
+
+[Report](MENUPOS_20261127.md)
+
+<!-- END_MENUPOS_1928 -->
+
+<!-- Folded in step 1928 · notes/pending/step1926_IDEAS_ROWS.md · 738532eb07b0b70eb5ea488aeaa973cd56d0d8b9dc2a1a82752fd4aab784397f -->
+
+## Step 1926 · Frontier-first English W4 finish
+
+Exact deck states yielded a 20.795 CPU-second English oracle finish and a 515-of-516-letter prefix with the starting deck and moves withheld, where the full English search reached its cutoff. Both Finnish 480-letter cases read with exact replay, and FA-360 and both shuffles exhausted their prefix menus without a key.
+
+| Tier / step | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 / 1926 opened | Exact deck states at rare-letter occurrences can narrow W4 moves enough to finish EN1-600. | Replay the four-row backbone, intersect move sets across messages, and bind the smallest current set first. | Oracle gate passed, 1,022/1,027 in 20.795 CPU s. All five true moves survived, with a starting product of 9.43 × 10²¹. Frozen EN1-600 capped at 1,455.842 CPU s after 8.95 billion move tests. [Report](FRONTIERFIRST_20261127.md) |
+| 1 / 1926 opened | The frozen reader should retain existing Finnish 480 reads and reject the matched shuffles. | Give each plant and shuffle the same 1,500 CPU-second budget and require exact nine-message replay. | Finnish 480 read 2/2, FA-360 0/1, shuffles 0/2 keys. [Panel](../results/frontierfirst_1926_20261127/ff1926_STAGE3.json) |
+
+| UTC date | Step | Solver | Known letters and result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1926 · opened | ff1926-v1 with 1896 menu prefixes and cd1917-v1 | EN1-600 0/1, Finnish 480 2/2, both matched shuffles keyless at the prefix ladder. Zero owner-gate credit. | 1,500 solver CPU s per case |
+
+<!-- Folded in step 1928 · notes/pending/step1927_IDEAS_ROWS.md · 2e206ea030fe40cb2551698dad2bfee9d01d5bc92a27f69a3c347b3bb6145c4b -->
+
+## Step 1927 · W4 letter floor with moved positions supplied
+
+Synthetic Finnish read exactly at 360 direct letters on FA, while both FA and FB capped at 240 with all moved sets supplied. The pilot gate left the Eye-placed and top-20 comparisons unmeasured, and FA's matched 360-letter shuffle was keyless.
+
+| Tier / step | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 / 1927 opened | With known move positions and reader sites, the deck-withheld reader can read with 240 or fewer directly supplied letters. | Thin the original 360 direct cells with a seeded nested draw and allow 10, 60 and 300 solver CPU seconds. Verify all nine replays and shuffle the hidden glyphs after each read. | UNCLEAR for the model. FA qualified at 360 with 1,027/1,027 and one keyless control. FA and the FB check capped at 240 after 260.13M and 261.10M arc trials. Zero wrong keys. [Report](LETTERFLOOR_20261127.md) |
+| 1 / 1927 opened | Eye-style placement lowers the qualifying rung on both practice decks. | Prioritize openings, short prefixes and published window cells. Compare both random draws under all-27 and top-20 move sets if the pilot opens. | UNTESTED. The FA 240 gate closed the main panel before any placement comparison. [Protocol](../results/letterfloor_1927_20261127/FREEZE.json) |
+
+| UTC date | Step | Solver | Known letters and result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1927 · opened | dw1923-v1, deck withheld, true move positions and sites supplied | Random 1, all positions. FA lowest read 360, FB floor unmeasured, 0/2 reads at 240. Other arms and top-20 untested. | 10/60/300 CPU s per decision, 300 CPU s per shuffle, 740.077 solver CPU s overall. [Read-out](../results/letterfloor_1927_20261127/STAGE4.json) |
+
 <!-- BEGIN_LEARNFREE_1925 -->
 ## Daily summary — November 27, 2026 UTC, step 1925
 
