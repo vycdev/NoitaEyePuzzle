@@ -1,0 +1,41 @@
+{
+  "awake_seconds": 747.868,
+  "copied_and_regenerated_inputs": {
+    "bytes": 551267,
+    "files": 30,
+    "manifest": {
+      "bytes": 22319,
+      "path": "results/cribworth_1891_20261127/cw1891_INTAKE.json",
+      "sha256": "3d9387bb794d6cad9d174c8ac2e74bfd7d88ce0cc6e2f6775557c1c6d8b40dd3"
+    }
+  },
+  "cpu_scope": "Measured stage executions and archive audit. Includes Python startup. Excludes shell and Git, the failed shuffle precondition launch and development probes.",
+  "cpu_seconds": 54.215258,
+  "eye_key_fits": 0,
+  "new_readable_outputs": 0,
+  "over_1_gib_scratch": 0,
+  "owner_recovery_gate_credit": 0,
+  "reader_runs": 0,
+  "remaining_awake_seconds": 6452.132,
+  "reproduction": [
+    "Use the hash-checked lane 2 inputs specified in cw1891_INTAKE.json.",
+    "Run ~/eyeloop/venv/bin/python -B scripts/cw1891_run.py practice",
+    "Run ~/eyeloop/venv/bin/python -B scripts/cw1891_run.py eye",
+    "Run ~/eyeloop/venv/bin/python -B scripts/cw1891_archive.py"
+  ],
+  "retained_curves": {
+    "bytes": 4695055,
+    "path": "results/cribworth_1891_20261127/generated/cw1891_CURVES.json",
+    "sha256": "68ff0c5a0c5b131e77c8e3a5d1cdec0305df81892efd2377023f7cac4a95aa5b"
+  },
+  "stage_cpu_seconds": {
+    "ARCHIVE_AUDIT": 0.885041,
+    "INTAKE": 2.215429,
+    "STAGE0": 1.090032,
+    "STAGE1": 46.923061,
+    "STAGE2": 3.101695
+  },
+  "start_utc": "2026-11-27T03:13:12+00:00",
+  "status": "COMPLETE",
+  "utc": "2026-11-27T03:25:39.870+00:00"
+}
