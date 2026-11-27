@@ -1,0 +1,121 @@
+{
+  "cause": "Clang embedded the large per-propagation footprint array in every recursive search frame.",
+  "change": "Reuse heap-backed footprints and DFS states and keep propagation out of the recursive frame. Search rules and ordering are unchanged. Rerun validation and both rungs.",
+  "checkpoint": {
+    "awake_clock": 1335803.323152875,
+    "elapsed_awake": 545.6720148208551,
+    "free_bytes": 115097600000,
+    "utc": "2026-11-27T20:54:51.673+00:00"
+  },
+  "debug_temporary_storage": "The standalone sanitizer compile used Clang\u2019s default transient-object directory. The timed builds used repository-local TMPDIR.",
+  "fixed_build": {
+    "bytes": 116648,
+    "path": "results/bankinfer_1954_20261127/generated/bi1954-v1",
+    "sha256": "dca35e633ac46c300bedcc412b5c5e50a594312f65a48811a6afb7c1d9fcea1c"
+  },
+  "fixed_toy_replays": {
+    "supplied": 24,
+    "withheld": 8
+  },
+  "initial_A2_completed_cases": 0,
+  "initial_A2_key_count": 0,
+  "initial_A2_start": {
+    "awake_clock": 1335587.232812708,
+    "deadline": 1345937.6511380542,
+    "elapsed_awake": 329.58167465380393,
+    "free_bytes": 115097600000,
+    "utc": "2026-11-27T20:51:15.582+00:00"
+  },
+  "initial_A2_stop": {
+    "error": "RuntimeError('EN1-plant native exit -11: ')",
+    "finish": {
+      "awake_clock": 1335596.483179916,
+      "elapsed_awake": 338.83204186172225,
+      "free_bytes": 115097600000,
+      "utc": "2026-11-27T20:51:24.833+00:00"
+    }
+  },
+  "old_search_local_frame_bytes": 127408,
+  "old_stack_limit_kib": 8176,
+  "original_A1_summary": {
+    "EN1-L1249": {
+      "cpu_seconds": 0.004564,
+      "keys": 0,
+      "nodes": 1
+    },
+    "EN1-W4": {
+      "cpu_seconds": 0.042933,
+      "keys": 0,
+      "nodes": 1
+    },
+    "EN1-plant": {
+      "cpu_seconds": 0.783377,
+      "keys": 1,
+      "nodes": 39
+    },
+    "EN1-shuffle": {
+      "cpu_seconds": 1.147832,
+      "keys": 0,
+      "nodes": 69
+    },
+    "FI1-L1249": {
+      "cpu_seconds": 0.13038,
+      "keys": 0,
+      "nodes": 6
+    },
+    "FI1-W4": {
+      "cpu_seconds": 0.054284,
+      "keys": 0,
+      "nodes": 1
+    },
+    "FI1-plant": {
+      "cpu_seconds": 0.219924,
+      "keys": 1,
+      "nodes": 9
+    },
+    "FI1-shuffle": {
+      "cpu_seconds": 0.012414,
+      "keys": 0,
+      "nodes": 1
+    }
+  },
+  "pinned_debug_files": [
+    {
+      "bytes": 46330,
+      "path": "results/bankinfer_1954_20261127/generated/debug/pre-fix.cpp",
+      "sha256": "d6294cb4e5e8b0a334f6c6e7ff7dae2174ebe4a300b32f622899f2dd7cf3279d"
+    },
+    {
+      "bytes": 116392,
+      "path": "results/bankinfer_1954_20261127/generated/debug/pre-fix",
+      "sha256": "0ee46a8a7f661f9d17ef206e98c06a7bc9d8346f1d27682b0f3c435b85910e75"
+    },
+    {
+      "bytes": 700,
+      "path": "results/bankinfer_1954_20261127/generated/debug/pre-fix.stack.txt",
+      "sha256": "3283c207e715bb1ee6203644fce01beac8a7f075a1554ed6033a666fd11a8f20"
+    },
+    {
+      "bytes": 34709,
+      "path": "results/bankinfer_1954_20261127/generated/debug/STAGE1.json",
+      "sha256": "b7634540f2e0c93bf20313847989c90164cc8c8777e5e3ff8801c0091c4bd49a"
+    },
+    {
+      "bytes": 4276,
+      "path": "results/bankinfer_1954_20261127/generated/debug/san-status.json",
+      "sha256": "19e84c708b9f4f762233c2f7e28bf20851d7e252f962451638ef3ba954d4ecef"
+    },
+    {
+      "bytes": 0,
+      "path": "results/bankinfer_1954_20261127/generated/debug/san-log.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "sanitizer_probe": {
+    "counts_in_ladder": false,
+    "cpu_seconds": 25.001696,
+    "mechanical_keys": 0,
+    "nodes": 595,
+    "status": "CAPPED"
+  }
+}

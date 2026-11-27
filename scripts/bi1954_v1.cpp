@@ -1,0 +1,1208 @@
+// Reader-set inference for the Separator practice decks, based on sh1950-v1.
+// Once the reset and the space trigger are fixed, the reads determine the bank.
+#include <algorithm>
+#include <array>
+#include <bit>
+#include <cassert>
+#include <cmath>
+#include <cstdint>
+#include <ctime>
+#include <fstream>
+#include <iomanip>
+#include <iostream>
+#include <limits>
+#include <map>
+#include <memory>
+#include <numeric>
+#include <random>
+#include <stdexcept>
+#include <string>
+#include <tuple>
+#include <unordered_map>
+#include <utility>
+#include <vector>
+#ifdef __APPLE__
+#include <pthread.h>
+#endif
+
+namespace {
+using Mask = __uint128_t;
+constexpr int Cards = 83;
+constexpr int Letters = 27;
+constexpr unsigned char Normal = 1, Space = 2, Either = 3;
+using Domains = std::array<Mask, Cards>;
+using Slots = std::array<int, Cards>;
+
+Mask bit(int p) { return Mask{1} << p; }
+
+int count(Mask m) {
+    return std::popcount(static_cast<uint64_t>(m)) +
+           std::popcount(static_cast<uint64_t>(m >> 64));
+}
+
+int take(Mask& m) {
+    assert(m);
+    const uint64_t low = static_cast<uint64_t>(m);
+    const int p = low ? std::countr_zero(low) :
+        64 + std::countr_zero(static_cast<uint64_t>(m >> 64));
+    m &= m - 1;
+    return p;
+}
+
+int first(Mask m) { return take(m); }
+bool one(Mask m) { return m && !(m & (m - 1)); }
+
+double cpu() { return double(std::clock()) / CLOCKS_PER_SEC; }
+double awake() {
+    timespec now{};
+    clock_gettime(CLOCK_UPTIME_RAW, &now);
+    return now.tv_sec + now.tv_nsec * 1e-9;
+}
+
+std::string decimal(Mask value) {
+    std::string digits;
+    do {
+        digits += static_cast<char>('0' + value % 10);
+        value /= 10;
+    } while (value);
+    std::reverse(digits.begin(), digits.end());
+    return digits;
+}
+
+Mask product(int n, int k) {
+    Mask result = 1;
+    for (int i = 0; i < k; ++i)
+        result *= n - i;
+    return result;
+}
+
+template <typename Collection>
+void array_json(std::ostream& out, const Collection& value) {
+    bool comma = false;
+    out << '[';
+    for (const auto& x : value) {
+        if (comma)
+            out << ',';
+        comma = true;
+        out << x;
+    }
+    out << ']';
+}
+
+struct Event {
+    int parent, glyph, clue, clock;
+    std::vector<int> children;
+    int subtree = 1;
+};
+
+struct State {
+    Domains reset{};
+    Domains names{};
+    Slots push{};
+    Mask possible_sites{}, required_sites{}, bound_reads{};
+    Mask possible_move{}, required_move{};
+    std::vector<unsigned char> action;
+};
+
+struct Snapshot {
+    bool available = false;
+    std::vector<int> reset_sizes, name_sizes, move_sizes;
+    uint64_t bank_count = 0;
+    int connected = 0, last_clock = -1, forced = 0, spaces = 0;
+    int reset_bits = 0, required_sites = 0, possible_sites = 0, bound_read_sites = 0;
+    int required_move = 0, possible_move = 0;
+    uint64_t node = 0;
+};
+
+bool augment(int v, const Domains& domains, Slots& owner, Mask& seen) {
+    Mask available = domains[v] & ~seen;
+    while (available) {
+        const int p = take(available);
+        const Mask b = bit(p);
+        if (seen & b)
+            continue;
+        seen |= b;
+        if (owner[p] < 0 || augment(owner[p], domains, owner, seen)) {
+            owner[p] = v;
+            return true;
+        }
+    }
+    return false;
+}
+
+bool matching(Domains& domains, int variables, int n, bool filter, Slots* result = nullptr) {
+    Slots order{}, owner{}, pos{};
+    std::iota(order.begin(), order.begin() + variables, 0);
+    std::stable_sort(order.begin(), order.begin() + variables,
+        [&](int x, int y) { return count(domains[x]) < count(domains[y]); });
+    owner.fill(-1);
+    Mask used = 0;
+    for (int i = 0; i < variables; ++i) {
+        const int v = order[i];
+        if (Mask free = domains[v] & ~used) {
+            const int p = first(free);
+            used |= bit(p);
+            owner[p] = v;
+        } else {
+            Mask seen = 0;
+            if (!augment(v, domains, owner, seen))
+                return false;
+            // An augmenting path preserves every previously occupied slot.
+            used |= seen & ~used;
+        }
+    }
+    for (int p = 0; p < n; ++p)
+        if (owner[p] >= 0)
+            pos[owner[p]] = p;
+    if (result)
+        *result = pos;
+    if (filter) {
+        assert(variables == n);
+        // In a perfect matching an alternative edge survives exactly when it
+        // lies on an alternating cycle relative to the chosen matching.
+        Domains reach{};
+        for (int p = 0; p < n; ++p)
+            reach[p] = domains[owner[p]];
+        for (int mid = 0; mid < n; ++mid) {
+            const Mask via = bit(mid);
+            for (int p = 0; p < n; ++p)
+                if (reach[p] & via)
+                    reach[p] |= reach[mid];
+        }
+        for (int v = 0; v < n; ++v) {
+            Mask scan = domains[v];
+            const Mask back = bit(pos[v]);
+            while (scan) {
+                const int p = take(scan);
+                if (!(reach[p] & back))
+                    domains[v] &= ~bit(p);
+            }
+        }
+    }
+    return true;
+}
+
+class Solver {
+public:
+    Solver(std::istream& in, std::ostream& output, double cpu_cap, double deadline,
+           uint64_t key_limit, std::ostream& progress)
+        : out(output), log(progress), cap(cpu_cap), stop_at(deadline),
+          max_mechanics(key_limit), start_cpu(cpu()), start_awake(awake()) {
+        int messages;
+        in >> n >> a >> width >> messages;
+        if (!in || n < 3 || n > Cards || a < 2 || a > Letters || 2 * a > n ||
+            width < 0 || width > n || messages < 1)
+            throw std::runtime_error("invalid puzzle packet header");
+        full = bit(n) - 1;
+        highest = bit(n - 1);
+        initial.possible_sites = initial.possible_move = full;
+        initial.push.fill(-1);
+        initial.reset.fill(full);
+        initial.names.fill(full);
+        bool anchor = false;
+        for (int x = 0; x < a; ++x) {
+            const int p = slot(in, n);
+            if (p >= 0) {
+                initial.names[x] = bit(p);
+                anchor = true;
+            }
+        }
+        for (int p = 0; p < n; ++p) {
+            const int g = slot(in, n);
+            if (g < 0)
+                continue;
+            if (!(initial.reset[g] & bit(p)))
+                static_impossible = true;
+            initial.reset[g] = bit(p);
+            anchor = true;
+        }
+        for (int dst = 0; dst < n; ++dst) {
+            const int source = slot(in, n);
+            if (source < 0)
+                continue;
+            if (initial.push[source] >= 0)
+                static_impossible = true;
+            initial.push[source] = dst;
+            anchor = true;
+        }
+        // Unanchored positions are equivalent under one common rotation.
+        if (!anchor)
+            initial.names[a - 1] = bit(0);
+        lines.resize(messages);
+        for (auto& line : lines) {
+            int length;
+            in >> length;
+            if (!in || length < 1)
+                throw std::runtime_error("empty or invalid message");
+            int parent = -1;
+            for (int t = 0; t < length; ++t) {
+                const int clue = slot(in, a), glyph = slot(in, n);
+                if (glyph < 0)
+                    throw std::runtime_error("missing glyph");
+                auto& children = parent < 0 ? roots : events[parent].children;
+                auto hit = std::find_if(children.begin(), children.end(),
+                    [&](int i) { return events[i].glyph == glyph; });
+                int id = static_cast<int>(events.size());
+                if (hit == children.end()) {
+                    children.push_back(id);
+                    events.push_back({parent, glyph, clue, t, {}, 1});
+                    ++frequency[glyph];
+                } else {
+                    id = *hit;
+                    if (clue >= 0 && events[id].clue >= 0 && clue != events[id].clue)
+                        static_impossible = true;
+                    if (clue >= 0)
+                        events[id].clue = clue;
+                }
+                line.push_back(id);
+                parent = id;
+            }
+        }
+        for (int id = static_cast<int>(events.size()) - 1; id >= 0; --id)
+            if (events[id].parent >= 0)
+                events[events[id].parent].subtree += events[id].subtree;
+        initial.action.assign(events.size(), Either);
+        for (size_t id = 0; id < events.size(); ++id)
+            if (events[id].clue >= 0)
+                initial.action[id] = events[id].clue == a - 1 ? Space : Normal;
+        ranks.resize((a + 1) * (a + 1) * a);
+        for (int& x : ranks)
+            if (!(in >> x))
+                throw std::runtime_error("missing scoring table");
+        // An optional bank lists the sites without assigning ordinary names.
+        int bank_size = 0;
+        if (in >> bank_size) {
+            if (bank_size != a)
+                throw std::runtime_error("bad supplied bank size");
+            Mask bank = 0;
+            for (int i = 0; i < bank_size; ++i) {
+                const int p = slot(in, n);
+                if (p < 0 || (bank & bit(p)))
+                    throw std::runtime_error("bad supplied bank site");
+                bank |= bit(p);
+            }
+            initial.possible_sites = initial.required_sites = bank;
+        }
+        if (std::find(initial.push.begin(), initial.push.begin() + n, -1) !=
+            initial.push.begin() + n)
+            throw std::runtime_error("bi1954-v1 requires the space move");
+        for (int g = 0; g < n; ++g)
+            glyph_order.push_back(g);
+        std::stable_sort(glyph_order.begin(), glyph_order.end(),
+                         [&](int x, int y) { return frequency[x] > frequency[y]; });
+        for (auto* workspace : {&viable, &ordinary, &separator, &after, &read_sites})
+            workspace->resize(events.size());
+        motion.resize(events.size());
+        regular_run.resize(events.size());
+        physical_position.resize(events.size());
+        candidate_footprints.resize(n);
+    }
+
+    void run() {
+        if (!static_impossible)
+            search(std::make_unique<State>(initial), 0);
+    }
+
+    void receipt(std::ostream& row) const {
+        row << std::setprecision(12)
+            << "{\"status\":\"" << (interrupted ? "CAPPED" : limited ? "KEY_LIMIT" :
+                                     mechanics ? "EXHAUSTED_WITH_KEYS" : "KEYLESS")
+            << "\",\"cap_reason\":\"" << cap_reason << "\",\"exhausted\":"
+            << (!interrupted && !limited ? "true" : "false")
+            << ",\"cpu_seconds\":" << cpu() - start_cpu
+            << ",\"awake_seconds\":" << awake() - start_awake
+            << ",\"tree_cells\":" << events.size()
+            << ",\"nodes\":" << nodes << ",\"conflicts\":" << conflicts
+            << ",\"glyph_passes\":" << glyph_passes << ",\"rounds\":" << rounds
+            << ",\"hall_calls\":" << hall_calls << ",\"hall_rejects\":" << hall_rejects
+            << ",\"actions_forced\":" << forced_actions << ",\"motion_ties\":" << motion_ties
+            << ",\"reader_values_removed\":" << reader_values_removed
+            << ",\"reader_propagation_conflicts\":" << reader_conflicts
+            << ",\"peak_bound_read_sites\":" << peak_bound_reads
+            << ",\"first_key_cpu_seconds\":" << first_key_cpu
+            << ",\"decision_counts\":";
+        array_json(row, decisions);
+        row << ",\"max_depth\":" << peak_depth << ",\"mechanical_keys\":" << mechanics
+            << ",\"labelled_keys\":\"" << decimal(labelled_keys)
+            << "\",\"distinct_text_orbits_counted\":" << text_orbits.size()
+            << ",\"distinct_texts_at_least\":\"" << decimal(distinct_texts)
+            << "\",\"exact_text_count\":" << (!orbits_truncated && !interrupted && !limited
+                                                ? "true" : "false")
+            << ",\"count_saturated\":" << (count_saturated ? "true" : "false")
+            << ",\"saved_witnesses\":" << saved << ",\"root\":";
+        snapshot_json(row, root_snapshot);
+        row << ",\"deepest_prefix\":";
+        snapshot_json(row, best_prefix);
+        row << ",\"most_forced_actions\":";
+        snapshot_json(row, best_forced);
+        row << ",\"tightest_reset\":";
+        snapshot_json(row, best_reset);
+        row << "}\n";
+    }
+
+private:
+    std::ostream& out;
+    std::ostream& log;
+    const double cap, stop_at;
+    const uint64_t max_mechanics;
+    const double start_cpu, start_awake;
+    double next_progress = 60;
+    int n{}, a{}, width{};
+    Mask full{}, highest{};
+    State initial;
+    Slots frequency{};
+    std::vector<int> glyph_order, roots, ranks, motion, regular_run;
+    std::vector<Event> events;
+    std::vector<std::vector<int>> lines;
+    std::vector<Mask> viable, ordinary, separator, after, read_sites;
+    std::vector<std::array<unsigned char, Cards>> physical_position;
+    std::vector<Domains> candidate_footprints;
+    std::array<uint64_t, 5> decisions{};
+    uint64_t nodes = 0, conflicts = 0, rounds = 0, glyph_passes = 0, hall_calls = 0,
+             hall_rejects = 0, forced_actions = 0, motion_ties = 0, mechanics = 0,
+             saved = 0;
+    int peak_depth = 0, best_score = std::numeric_limits<int>::min();
+    int peak_bound_reads = 0;
+    uint64_t reader_values_removed = 0, reader_conflicts = 0;
+    double first_key_cpu = 0;
+    bool static_impossible = false, interrupted = false, limited = false,
+         count_saturated = false, orbits_truncated = false;
+    std::string cap_reason;
+    Mask labelled_keys = 0, distinct_texts = 0;
+    std::unordered_map<std::string, Mask> text_orbits;
+    Snapshot root_snapshot, best_prefix, best_forced, best_reset;
+
+    static int slot(std::istream& in, int bound) {
+        int x;
+        if (!(in >> x) || x < -1 || x >= bound)
+            throw std::runtime_error("invalid puzzle coordinate");
+        return x;
+    }
+
+    Mask left(Mask m) const { return ((m << 1) & full) | (m >> (n - 1)); }
+    Mask right(Mask m) const { return (m >> 1) | ((m & 1) ? highest : 0); }
+    Mask neighbors(Mask m) const { return left(m) | right(m); }
+
+    int capacity(Mask available) const {
+        if (available == full)
+            return n / 2;
+        // Cut at a missing position, then greedily take alternating sites
+        // from every contiguous run. Each run is an independent path.
+        const int cut = first(full & ~available);
+        if (cut != n - 1)
+            available = (available >> (cut + 1)) | ((available << (n - cut - 1)) & full);
+        int slots = 0;
+        while (available) {
+            const int p = take(available);
+            available &= ~bit(p + 1);
+            ++slots;
+        }
+        return slots;
+    }
+
+    bool stop() {
+        if (interrupted || limited)
+            return true;
+        const double spent = cpu() - start_cpu;
+        if (spent >= cap || awake() >= stop_at) {
+            interrupted = true;
+            cap_reason = spent >= cap ? "CPU" : "AWAKE";
+        } else if (spent >= next_progress) {
+            log << "{\"cpu_seconds\":" << spent << ",\"nodes\":" << nodes
+                << ",\"mechanical_keys\":" << mechanics << ",\"connected_prefix_cells\":"
+                << best_prefix.connected << "}\n" << std::flush;
+            next_progress += 60;
+        }
+        return interrupted;
+    }
+
+    bool hall(Domains& d, int k, bool filter = false, Slots* result = nullptr) {
+        ++hall_calls;
+        if (matching(d, k, n, filter, result))
+            return true;
+        ++hall_rejects;
+        return false;
+    }
+
+    uint64_t banks(Mask possible, Mask required) const {
+        uint64_t total = 0;
+        for (int first_bit = 0; first_bit <= 1; ++first_bit) {
+            if ((first_bit && !(possible & 1)) || (!first_bit && (required & 1)))
+                continue;
+            std::array<uint64_t, Letters + 1> prev_zero{}, prev_one{};
+            (first_bit ? prev_one : prev_zero)[first_bit] = 1;
+            for (int p = 1; p < n; ++p) {
+                std::array<uint64_t, Letters + 1> next_zero{}, next_one{};
+                if (!(required & bit(p)))
+                    for (int k = 0; k <= a; ++k)
+                        next_zero[k] = prev_zero[k] + prev_one[k];
+                if ((possible & bit(p)) && !(first_bit && p == n - 1))
+                    for (int k = 1; k <= a; ++k)
+                        next_one[k] = prev_zero[k - 1];
+                prev_zero = next_zero;
+                prev_one = next_one;
+            }
+            total += prev_zero[a] + prev_one[a];
+        }
+        return total;
+    }
+
+    bool prepare_sites(State& s, bool& changed) {
+        const auto before = std::pair{s.possible_sites, s.required_sites};
+        Mask singles = 0;
+        for (int x = 0; x < a; ++x) {
+            if (!s.names[x])
+                return false;
+            if (one(s.names[x])) {
+                if (singles & s.names[x])
+                    return false;
+                singles |= s.names[x];
+            }
+        }
+        s.required_sites |= singles;
+        const int fixed = count(s.required_sites);
+        if ((s.required_sites & ~s.possible_sites) || (s.required_sites & left(s.required_sites)) ||
+            fixed > a)
+            return false;
+        s.possible_sites &= ~neighbors(s.required_sites);
+        if (fixed == a)
+            s.possible_sites = s.required_sites;
+        if (fixed + capacity(s.possible_sites & ~s.required_sites) < a)
+            return false;
+        if (count(s.possible_sites) == a)
+            s.required_sites = s.possible_sites;
+        changed |= before != std::pair{s.possible_sites, s.required_sites};
+        for (int x = 0; x < a; ++x) {
+            const Mask own = one(s.names[x]) ? s.names[x] : 0;
+            const Mask available = s.possible_sites & (~singles | own);
+            const Mask reduced = s.names[x] & available;
+            if (!reduced)
+                return false;
+            changed |= reduced != s.names[x];
+            s.names[x] = reduced;
+        }
+        return singles == s.possible_sites || hall(s.names, a);
+    }
+
+    struct Move {
+        Domains forward{}, backward{};
+        Mask affected{};
+        bool complete = false;
+
+        Mask apply(Mask mask, const Domains& table, Mask full) const {
+            if (!mask || mask == full)
+                return mask;
+            Mask result = mask & ~affected;
+            mask &= affected;
+            while (mask) {
+                const int p = take(mask);
+                result |= table[p];
+            }
+            return result;
+        }
+    };
+
+    bool prepare_move(State& s, Move& move, bool& changed) {
+        Mask occupied = 0;
+        for (int p = 0; p < n; ++p) {
+            const int dst = s.push[p];
+            if (dst < 0)
+                continue;
+            if (occupied & bit(dst))
+                return false;
+            occupied |= bit(dst);
+            if (p == dst)
+                s.possible_move &= ~bit(p);
+            else
+                s.required_move |= bit(p) | bit(dst);
+        }
+        if ((s.required_move & ~s.possible_move) || count(s.required_move) > width ||
+            count(s.possible_move) < width)
+            return false;
+        if (count(s.possible_move) == width)
+            s.required_move = s.possible_move;
+        if (count(s.required_move) == width)
+            s.possible_move = s.required_move;
+        const int spare = width - count(s.required_move);
+        for (int p = 0; p < n; ++p) {
+            const Mask here = bit(p);
+            if (s.push[p] >= 0) {
+                move.forward[p] = bit(s.push[p]);
+                continue;
+            }
+            Mask d = !(s.required_move & here) && !(occupied & here) ? here : 0;
+            if (s.possible_move & here) {
+                Mask off = (s.possible_move & ~occupied) & ~here;
+                if (spare == 1 && !(s.required_move & here))
+                    off &= s.required_move;
+                d |= off;
+            }
+            if (!d)
+                return false;
+            move.forward[p] = d;
+        }
+        move.affected = s.possible_move;
+        bool square_search = false;
+        for (int p = 0; p < n; ++p)
+            square_search |= !one(move.forward[p]);
+        if (square_search && !hall(move.forward, n, true))
+            return false;
+        move.complete = true;
+        for (int p = 0; p < n; ++p) {
+            Mask targets = move.forward[p];
+            if (one(targets)) {
+                const int dst = first(targets);
+                changed |= s.push[p] != dst;
+                s.push[p] = dst;
+            } else {
+                move.complete = false;
+            }
+            while (targets)
+                move.backward[take(targets)] |= bit(p);
+        }
+        // In the all-singleton case a duplicate would leave an empty column.
+        for (int p = 0; p < n; ++p)
+            if (!move.backward[p])
+                return false;
+        return true;
+    }
+
+    bool forced_motion(State& s, bool& changed) {
+        std::unordered_map<int, std::vector<int>> groups;
+        std::unordered_map<int, int> successors;
+        for (size_t v = 0; v < events.size(); ++v) {
+            const int parent = events[v].parent;
+            if (parent < 0) {
+                motion[v] = 1;
+                regular_run[v] = 0;
+            } else if (motion[parent] && s.action[parent] != Either) {
+                const int edge = 2 * motion[parent] + (s.action[parent] == Space);
+                motion[v] = successors.try_emplace(edge, 2 + successors.size()).first->second;
+                regular_run[v] = s.action[parent] == Space ? 0 : regular_run[parent] + 1;
+            } else {
+                motion[v] = 0;
+                regular_run[v] = 0;
+            }
+            if (!motion[v])
+                continue;
+            groups[motion[v]].push_back(static_cast<int>(v));
+        }
+        for (const auto& [id, group] : groups) {
+            (void)id;
+            if (group.size() < 2)
+                continue;
+            std::array<unsigned char, Cards> branch{};
+            branch.fill(Either);
+            int forced_glyph = -1;
+            Slots named_glyph{}, glyph_name{};
+            named_glyph.fill(-1);
+            glyph_name.fill(-1);
+            for (const int v : group) {
+                const int g = events[v].glyph, name = events[v].clue;
+                branch[g] &= s.action[v];
+                if (!branch[g])
+                    return false;
+                if (name >= 0) {
+                    if ((named_glyph[name] >= 0 && named_glyph[name] != g) ||
+                        (glyph_name[g] >= 0 && glyph_name[g] != name))
+                        return false;
+                    named_glyph[name] = g;
+                    glyph_name[g] = name;
+                }
+                if (branch[g] == Space) {
+                    if (forced_glyph >= 0 && forced_glyph != g)
+                        return false;
+                    forced_glyph = g;
+                }
+            }
+            for (const int v : group) {
+                const int g = events[v].glyph;
+                const unsigned char reduced = forced_glyph < 0 || forced_glyph == g ?
+                    branch[g] : Normal;
+                if (s.action[v] != reduced) {
+                    s.action[v] = reduced;
+                    changed = true;
+                    ++motion_ties;
+                }
+            }
+        }
+        return true;
+    }
+
+    bool glyph_pass(State& s, const Move& move, int g, int space, bool& changed) {
+        ++glyph_passes;
+        const Mask sp = bit(space);
+        const Mask regular_sites = s.possible_sites & ~sp;
+        for (int v = static_cast<int>(events.size()) - 1; v >= 0; --v) {
+            const auto& node = events[v];
+            Mask child = full;
+            for (const int next : node.children)
+                child &= viable[next];
+            if (!child)
+                return false;
+            const bool reading = node.glyph == g;
+            Mask o = reading ? regular_sites : full;
+            if (node.clue >= 0 && node.clue != a - 1) {
+                const Mask named = s.names[node.clue];
+                if (reading)
+                    o &= named;
+                else if (one(named))
+                    o &= ~named;
+            }
+            const Mask p = reading ? sp : (full ^ sp);
+            const auto actions = s.action[v];
+            ordinary[v] = actions & Normal ? left(child) & o : 0;
+            separator[v] = actions & Space ?
+                left(move.apply(child, move.backward, full)) & p : 0;
+            viable[v] = ordinary[v] | separator[v];
+            if (!viable[v])
+                return false;
+        }
+        Mask root = s.reset[g];
+        for (const int v : roots)
+            root &= viable[v];
+        if (!root)
+            return false;
+        changed |= root != s.reset[g];
+        s.reset[g] = root;
+        for (size_t v = 0; v < events.size(); ++v) {
+            const auto& node = events[v];
+            const Mask from = node.parent < 0 ? root : after[node.parent];
+            const Mask o = from & ordinary[v], p = from & separator[v];
+            const auto reduced = static_cast<unsigned char>((o ? Normal : 0) | (p ? Space : 0));
+            if (!reduced)
+                return false;
+            if (s.action[v] != reduced) {
+                s.action[v] = reduced;
+                changed = true;
+                ++forced_actions;
+            }
+            if (!node.children.empty())
+                after[v] = right(o) | move.apply(right(p), move.forward, full);
+            if (node.glyph == g) {
+                read_sites[v] = o | p;
+                if (node.clue >= 0) {
+                    const Mask named = s.names[node.clue] & read_sites[v];
+                    if (!named)
+                        return false;
+                    changed |= named != s.names[node.clue];
+                    s.names[node.clue] = named;
+                }
+                if (one(read_sites[v])) {
+                    s.bound_reads |= read_sites[v];
+                    if (!(s.required_sites & read_sites[v])) {
+                        s.required_sites |= read_sites[v];
+                        changed = true;
+                    }
+                    peak_bound_reads = std::max(peak_bound_reads, count(s.bound_reads));
+                }
+            }
+        }
+        return true;
+    }
+
+    bool reader_footprints(State& s, int space, bool& changed) {
+        // A resolved motion prefix maps each candidate reset position to a
+        // whole footprint of read sites, even before that glyph is assigned.
+        std::array<std::vector<int>, Cards> hits;
+        for (size_t v = 0; v < events.size(); ++v) {
+            if (!motion[v])
+                continue;
+            const int parent = events[v].parent;
+            auto& here = physical_position[v];
+            if (parent < 0) {
+                std::iota(here.begin(), here.begin() + n, 0);
+            } else {
+                const auto& previous = physical_position[parent];
+                const bool move = s.action[parent] == Space;
+                for (int p = 0; p < n; ++p) {
+                    const int next = previous[p] ? previous[p] - 1 : n - 1;
+                    here[p] = move ? s.push[next] : next;
+                }
+            }
+            hits[events[v].glyph].push_back(static_cast<int>(v));
+        }
+
+        const Mask required = s.required_sites | bit(space);
+        if ((required & neighbors(required)) || count(required) > a)
+            return false;
+        const Mask allowed = s.possible_sites & ~neighbors(required);
+        if (required & ~allowed)
+            return false;
+        const int spare = a - count(required);
+        if (capacity(allowed & ~required) < spare)
+            return false;
+        struct Obligation { int glyph, minimum; Mask reachable; };
+        std::vector<Obligation> needs;
+        Mask bound = s.bound_reads;
+        auto prune = [&](int g, int p) {
+            s.reset[g] &= ~bit(p);
+            ++reader_values_removed;
+            changed = true;
+        };
+        for (const int g : glyph_order) {
+            if (hits[g].empty())
+                continue;
+            Mask candidates = s.reset[g], common = full, reachable = 0;
+            int minimum = a;
+            while (candidates) {
+                const int p = take(candidates);
+                Mask footprint = 0;
+                for (const int v : hits[g])
+                    footprint |= bit(physical_position[v][p]);
+                const Mask fresh = footprint & ~required;
+                const int extra = count(fresh);
+                if ((footprint & ~allowed) || (fresh & neighbors(fresh)) || extra > spare ||
+                    (extra > 1 && capacity((allowed & ~required) &
+                                          ~(fresh | neighbors(fresh))) < spare - extra)) {
+                    prune(g, p);
+                    continue;
+                }
+                candidate_footprints[g][p] = fresh;
+                common &= footprint;
+                reachable |= fresh;
+                minimum = std::min(minimum, extra);
+            }
+            if (!s.reset[g])
+                return false;
+            bound |= common;
+            if (minimum)
+                needs.push_back({g, minimum, reachable});
+        }
+
+        // Demands with disjoint reachable sites cannot share readers. Their
+        // minima sum, and fixing a candidate can shrink the room they share.
+        std::stable_sort(needs.begin(), needs.end(), [](const auto& x, const auto& y) {
+            return count(x.reachable) < count(y.reachable);
+        });
+        Mask packed_sites = 0;
+        int packed_minimum = 0;
+        std::vector<Obligation> packed;
+        for (const auto& need : needs) {
+            if (need.reachable & packed_sites)
+                continue;
+            packed_sites |= need.reachable;
+            packed_minimum += need.minimum;
+            packed.push_back(need);
+        }
+        if (packed_minimum > spare)
+            return false;
+        if (!packed.empty() && packed_minimum + 2 >= spare) {
+            for (const int g : glyph_order) {
+                if (hits[g].empty() || one(s.reset[g]))
+                    continue;
+                Mask candidates = s.reset[g];
+                while (candidates) {
+                    const int p = take(candidates);
+                    const Mask fresh = candidate_footprints[g][p];
+                    int extra = count(fresh);
+                    for (const auto& need : packed)
+                        if (need.glyph != g)
+                            extra += std::max(0, need.minimum - count(fresh & need.reachable));
+                    if (extra > spare)
+                        prune(g, p);
+                }
+                if (!s.reset[g])
+                    return false;
+            }
+        }
+        s.bound_reads = bound;
+        peak_bound_reads = std::max(peak_bound_reads, count(bound));
+        const Mask expanded = required | bound;
+        changed |= expanded != s.required_sites;
+        s.required_sites = expanded;
+        return !(expanded & neighbors(expanded)) && count(expanded) <= a;
+    }
+
+    // The same propagation workspace serves every DFS level. Keep its
+    // temporary stack frame out of the recursive search frame.
+    [[gnu::noinline]] bool propagate(State& s, Move& move) {
+        bool changed;
+        do {
+            ++rounds;
+            changed = false;
+            move = Move{};
+            if (stop() || !prepare_sites(s, changed) || !prepare_move(s, move, changed) ||
+                !forced_motion(s, changed))
+                return false;
+            auto previous = s.reset;
+            if (!hall(s.reset, n, true))
+                return false;
+            changed |= s.reset != previous;
+            if (!one(s.names[a - 1]))
+                break;
+            const int space = first(s.names[a - 1]);
+            for (int i = 0; i < n; ++i) {
+                if (i % 8 == 0 && stop())
+                    return false;
+                if (!glyph_pass(s, move, glyph_order[i], space, changed))
+                    return false;
+            }
+            if (s.required_sites != s.possible_sites && !reader_footprints(s, space, changed)) {
+                ++reader_conflicts;
+                return false;
+            }
+        } while (changed);
+        return true;
+    }
+
+    Snapshot snapshot(const State& s, const Move& move) const {
+        Snapshot shot;
+        shot.available = true;
+        shot.node = nodes;
+        shot.required_sites = count(s.required_sites);
+        shot.possible_sites = count(s.possible_sites);
+        shot.bound_read_sites = count(s.bound_reads);
+        shot.required_move = count(s.required_move);
+        shot.possible_move = count(s.possible_move);
+        shot.bank_count = banks(s.possible_sites, s.required_sites);
+        for (int g = 0; g < n; ++g) {
+            const int size = count(s.reset[g]);
+            shot.reset_sizes.push_back(size);
+            shot.reset_bits += size;
+            shot.move_sizes.push_back(count(move.forward[g]));
+        }
+        for (int x = 0; x < a; ++x)
+            shot.name_sizes.push_back(count(s.names[x]));
+        for (size_t v = 0; v < events.size(); ++v)
+            if (s.action[v] != Either) {
+                ++shot.forced;
+                shot.spaces += s.action[v] == Space;
+                if (motion[v]) {
+                    ++shot.connected;
+                    shot.last_clock = std::max(shot.last_clock, events[v].clock);
+                }
+            }
+        return shot;
+    }
+
+    static void snapshot_json(std::ostream& out, const Snapshot& s) {
+        if (!s.available) {
+            out << "null";
+            return;
+        }
+        out << "{\"search_node\":" << s.node << ",\"connected_prefix_cells\":" << s.connected
+            << ",\"last_connected_clock_0_based\":" << s.last_clock
+            << ",\"forced_actions\":" << s.forced << ",\"forced_spaces\":" << s.spaces
+            << ",\"reset_domain_total\":" << s.reset_bits
+            << ",\"required_reader_sites\":" << s.required_sites
+            << ",\"possible_reader_sites\":" << s.possible_sites
+            << ",\"bound_read_sites\":" << s.bound_read_sites
+            << ",\"banks_consistent_with_membership_bounds\":" << s.bank_count
+            << ",\"required_move_support\":" << s.required_move
+            << ",\"possible_move_support\":" << s.possible_move
+            << ",\"reset_sizes_by_glyph\":";
+        array_json(out, s.reset_sizes);
+        out << ",\"named_site_domain_sizes\":";
+        array_json(out, s.name_sizes);
+        out << ",\"move_destination_domain_sizes\":";
+        array_json(out, s.move_sizes);
+        out << '}';
+    }
+
+    void inspect(const State& s, const Move& move, int depth) {
+        int connected = 0, forced = 0, tightness = 0;
+        for (size_t v = 0; v < events.size(); ++v) {
+            forced += s.action[v] != Either;
+            connected += motion[v] && s.action[v] != Either;
+        }
+        for (int g = 0; g < n; ++g)
+            tightness += count(s.reset[g]);
+        const bool prefix = !best_prefix.available || connected > best_prefix.connected;
+        const bool actions = !best_forced.available || forced > best_forced.forced;
+        const bool reset = !best_reset.available || tightness < best_reset.reset_bits;
+        if (depth && !prefix && !actions && !reset)
+            return;
+        Snapshot shot = snapshot(s, move);
+        if (!depth)
+            root_snapshot = shot;
+        if (prefix)
+            best_prefix = shot;
+        if (actions)
+            best_forced = shot;
+        if (reset)
+            best_reset = std::move(shot);
+    }
+
+    int name_score(const Slots& lookup, const std::vector<std::vector<int>>& reads) const {
+        int value = 0;
+        for (const auto& line : reads) {
+            int x = a, y = a;
+            for (const int site : line) {
+                const int label = lookup[site];
+                value += ranks[((a + 1) * x + y) * a + label];
+                x = y;
+                y = label;
+            }
+        }
+        return value;
+    }
+
+    void increment(Mask& target, Mask value) {
+        if (value > ~Mask{0} - target) {
+            count_saturated = true;
+            target = ~Mask{0};
+        } else {
+            target += value;
+        }
+    }
+
+    Mask lift_key_count(int unused_glyphs, int free_names) {
+        Mask result = product(free_names, free_names);
+        for (int i = 2; i <= unused_glyphs; ++i) {
+            if (result > ~Mask{0} / i) {
+                count_saturated = true;
+                return ~Mask{0};
+            }
+            result *= i;
+        }
+        return result;
+    }
+
+    void witness(State& s) {
+        Slots origin{};
+        if (!hall(s.reset, n, false, &origin))
+            throw std::logic_error("terminal reset has no Hall completion");
+        Slots q{}, pull{}, names{}, lookup{};
+        names.fill(-1);
+        lookup.fill(-1);
+        for (int g = 0; g < n; ++g)
+            q[origin[g]] = g;
+        for (int p = 0; p < n; ++p)
+            pull[s.push[p]] = p;
+        const int space = first(s.names[a - 1]);
+        auto bind = [&](int x, int p) {
+            if ((names[x] >= 0 && names[x] != p) || (lookup[p] >= 0 && lookup[p] != x))
+                return false;
+            names[x] = p;
+            lookup[p] = x;
+            return true;
+        };
+        for (int x = 0; x < a; ++x)
+            if (one(initial.names[x]) && !bind(x, first(initial.names[x])))
+                throw std::logic_error("terminal supplied name conflict");
+        if (!bind(a - 1, space))
+            throw std::logic_error("terminal space site conflict");
+        std::vector<std::vector<int>> reads;
+        for (const auto& line : lines) {
+            Slots deck = q;
+            auto& word = reads.emplace_back();
+            for (const int v : line) {
+                const auto& evt = events[v];
+                const int p = static_cast<int>(
+                    std::find(deck.begin(), deck.begin() + n, evt.glyph) - deck.begin());
+                if (p == n || !(s.required_sites & bit(p)) ||
+                    s.action[v] != (p == space ? Space : Normal))
+                    throw std::logic_error("terminal key failed physical motion");
+                if (evt.clue >= 0 && !bind(evt.clue, p))
+                    throw std::logic_error("terminal key failed supplied letter");
+                word.push_back(p);
+                Slots prior = deck;
+                for (int k = 0; k < n; ++k)
+                    deck[k] = prior[((p == space ? pull[k] : k) + 1) % n];
+            }
+        }
+        std::vector<int> free_labels, free_slots;
+        for (int x = 0; x < a; ++x)
+            if (names[x] < 0)
+                free_labels.push_back(x);
+        for (int p = 0; p < n; ++p)
+            if ((s.required_sites & bit(p)) && lookup[p] < 0)
+                free_slots.push_back(p);
+        if (free_labels.size() != free_slots.size())
+            throw std::logic_error("terminal name cardinality");
+        Slots unnamed{};
+        unnamed.fill(-1);
+        std::string orbit;
+        int free_readers = 0;
+        for (const auto& word : reads)
+            for (const int p : word) {
+                if (lookup[p] < 0 && unnamed[p] < 0)
+                    unnamed[p] = a + free_readers++;
+                orbit += static_cast<char>(lookup[p] >= 0 ? lookup[p] : unnamed[p]);
+            }
+        int unused_glyphs = 0;
+        for (int g = 0; g < n; ++g)
+            unused_glyphs += !frequency[g] && !one(initial.reset[g]);
+        const Mask key_mass = lift_key_count(unused_glyphs, free_labels.size());
+        const Mask orbit_mass = product(free_labels.size(), free_readers);
+        increment(labelled_keys, key_mass);
+        if (text_orbits.size() < 8192) {
+            const auto [it, inserted] = text_orbits.emplace(std::move(orbit), orbit_mass);
+            if (inserted)
+                increment(distinct_texts, orbit_mass);
+            else if (it->second != orbit_mass)
+                throw std::logic_error("equivalent names produced conflicting orbit sizes");
+        } else {
+            orbits_truncated = true;
+        }
+        ++mechanics;
+        if (mechanics == 1)
+            first_key_cpu = cpu() - start_cpu;
+        for (size_t i = 0; i < free_labels.size(); ++i)
+            lookup[free_slots[i]] = free_labels[i];
+        int score = name_score(lookup, reads);
+        Slots best = lookup;
+        if (score && free_slots.size() > 1) {
+            std::mt19937_64 rng(1950 + mechanics);
+            for (int attempt = 0, current = score; attempt < 4096; ++attempt) {
+                if (attempt % 64 == 0 && stop())
+                    break;
+                const int p = free_slots[rng() % free_slots.size()];
+                const int qsite = free_slots[rng() % free_slots.size()];
+                if (p == qsite)
+                    continue;
+                std::swap(lookup[p], lookup[qsite]);
+                const int next = name_score(lookup, reads);
+                const double heat = 11000 * std::pow(0.01, (attempt % 1024) / 1023.0);
+                const double draw = std::generate_canonical<double, 53>(rng);
+                if (next >= current || draw < std::exp((next - current) / heat))
+                    current = next;
+                else
+                    std::swap(lookup[p], lookup[qsite]);
+                if (current > score) {
+                    score = current;
+                    best = lookup;
+                }
+            }
+        }
+        {
+            for (int p = 0; p < n; ++p)
+                if (best[p] >= 0)
+                    names[best[p]] = p;
+            out << "{\"q\":";
+            array_json(out, std::vector<int>(q.begin(), q.begin() + n));
+            out << ",\"sites\":";
+            array_json(out, std::vector<int>(names.begin(), names.begin() + a));
+            out << ",\"separator_row\":";
+            array_json(out, std::vector<int>(pull.begin(), pull.begin() + n));
+            out << ",\"plaintext\":[";
+            bool comma = false;
+            for (auto& word : reads) {
+                if (comma)
+                    out << ',';
+                comma = true;
+                for (int& p : word)
+                    p = best[p];
+                array_json(out, word);
+            }
+            out << "],\"language_score\":" << score
+                << ",\"labelled_key_mass\":\"" << decimal(key_mass)
+                << "\",\"text_orbit_mass\":\"" << decimal(orbit_mass) << "\"}\n" << std::flush;
+            ++saved;
+        }
+        best_score = std::max(best_score, score);
+        if (max_mechanics && mechanics >= max_mechanics)
+            limited = true;
+    }
+
+    void complete_readers(State& s, Mask optional, int missing) {
+        if (stop())
+            return;
+        if (!missing) {
+            witness(s);
+            return;
+        }
+        while (capacity(optional) >= missing && !stop()) {
+            const int p = take(optional);
+            s.required_sites |= bit(p);
+            complete_readers(s, optional & ~neighbors(bit(p)), missing - 1);
+            s.required_sites ^= bit(p);
+        }
+    }
+
+    void search(std::unique_ptr<State> state, int depth) {
+        if (stop())
+            return;
+        State& s = *state;
+        ++nodes;
+        peak_depth = std::max(depth, peak_depth);
+        Move move;
+        if (!propagate(s, move)) {
+            if (!interrupted)
+                ++conflicts;
+            return;
+        }
+        inspect(s, move, depth);
+        auto visit = [&](int type, std::unique_ptr<State> child) {
+            ++decisions[type];
+            search(std::move(child), depth + 1);
+        };
+
+        if (!one(s.names[a - 1])) {
+            Mask domain = s.names[a - 1];
+            while (domain && !stop()) {
+                auto child = std::make_unique<State>(s);
+                child->names[a - 1] = bit(take(domain));
+                visit(0, std::move(child));
+            }
+            return;
+        }
+        int action = -1, action_score = -1;
+        for (size_t i = 0; i < events.size(); ++i) {
+            if (s.action[i] != Either || !motion[i])
+                continue;
+            const auto& node = events[i];
+            const int priority = 3 * node.subtree + 4 * frequency[node.glyph] +
+                9 * (a - count(read_sites[i]));
+            if (priority > action_score) {
+                action_score = priority;
+                action = static_cast<int>(i);
+            }
+        }
+        int gvar = -1;
+        for (const int g : glyph_order) {
+            if (!frequency[g] || one(s.reset[g]))
+                continue;
+            if (gvar < 0 || count(s.reset[g]) < count(s.reset[gvar]))
+                gvar = g;
+        }
+        // Tight, frequently observed glyphs bind together distant events.
+        // Otherwise pick a space decision on a shared motion prefix.
+        if (gvar >= 0 && (action < 0 ||
+                          (count(s.reset[gvar]) <= 3 && frequency[gvar] >= 3))) {
+            Mask domain = s.reset[gvar];
+            while (domain && !stop()) {
+                auto child = std::make_unique<State>(s);
+                child->reset[gvar] = bit(take(domain));
+                visit(4, std::move(child));
+            }
+            return;
+        }
+        if (action >= 0) {
+            const auto prefer = regular_run[action] >= 5 ? Space : Normal;
+            auto child = std::make_unique<State>(s);
+            child->action[action] = prefer;
+            visit(3, std::move(child));
+            s.action[action] = Either ^ prefer;
+            visit(3, std::move(state));
+            return;
+        }
+        complete_readers(s, s.possible_sites & ~s.required_sites,
+                         a - count(s.required_sites));
+    }
+};
+}
+
+int main(int argc, char** argv) {
+    if (argc != 8) {
+        std::cerr << "bi1954-v1 packet keys receipt progress CPU-cap awake-deadline key-limit\n";
+        return 2;
+    }
+#ifdef __APPLE__
+    pthread_set_qos_class_self_np(QOS_CLASS_BACKGROUND, 0);
+#endif
+    try {
+        std::ifstream input(argv[1]);
+        std::ofstream output(argv[2]), receipt(argv[3]), progress(argv[4]);
+        if (!input || !output || !receipt || !progress)
+            throw std::runtime_error("could not open puzzle input or output");
+        Solver solver(input, output, std::stod(argv[5]), std::stod(argv[6]),
+                      std::stoull(argv[7]), progress);
+        solver.run();
+        solver.receipt(receipt);
+    } catch (const std::exception& error) {
+        std::cerr << "bi1954-v1: " << error.what() << '\n';
+        return 1;
+    }
+}

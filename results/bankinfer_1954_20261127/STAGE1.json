@@ -1,0 +1,1087 @@
+{
+  "binary": {
+    "bytes": 116648,
+    "path": "results/bankinfer_1954_20261127/generated/bi1954-v1",
+    "sha256": "dca35e633ac46c300bedcc412b5c5e50a594312f65a48811a6afb7c1d9fcea1c"
+  },
+  "counts": {
+    "supplied": 24,
+    "withheld": 8
+  },
+  "finish": {
+    "awake_clock": 1335819.114938,
+    "elapsed_awake": 561.4637999457773,
+    "free_bytes": 115097600000,
+    "utc": "2026-11-27T20:55:07.465+00:00"
+  },
+  "full_key_replays": {
+    "EN1": {
+      "characters": 1027,
+      "input": {
+        "bytes": 143665,
+        "path": "results/bankinfer_1954_20261127/generated/full-keys/EN1/input.txt",
+        "sha256": "2dcecaf3685bdc1565dde6becfd406d9a73090b5bed32e5ab1cc255668e21828"
+      },
+      "keys": {
+        "bytes": 3412,
+        "path": "results/bankinfer_1954_20261127/generated/full-keys/EN1/keys.jsonl",
+        "sha256": "4eec2287424f8d6a640ff7d09b462cda63411f0d26d1f9aa4a5d2805bd102344"
+      },
+      "messages": 9,
+      "solver": {
+        "cpu_seconds": 0.028154,
+        "distinct_texts_at_least": "1",
+        "labelled_keys": "1",
+        "mechanical_keys": 1,
+        "nodes": 1,
+        "peak_bound_read_sites": 27,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 0,
+        "status": "EXHAUSTED_WITH_KEYS"
+      }
+    },
+    "EN2": {
+      "characters": 1027,
+      "input": {
+        "bytes": 143638,
+        "path": "results/bankinfer_1954_20261127/generated/full-keys/EN2/input.txt",
+        "sha256": "bd091c638eb7efc375799bdb6c84df26a8b0a43fa1eb32d97a77cb6676acbcde"
+      },
+      "keys": {
+        "bytes": 3430,
+        "path": "results/bankinfer_1954_20261127/generated/full-keys/EN2/keys.jsonl",
+        "sha256": "110a826c73d27dedac4d0d2b46afa3c229c450a13107ae9d1183f2fec31b5891"
+      },
+      "messages": 9,
+      "solver": {
+        "cpu_seconds": 0.028413,
+        "distinct_texts_at_least": "1",
+        "labelled_keys": "1",
+        "mechanical_keys": 1,
+        "nodes": 1,
+        "peak_bound_read_sites": 24,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 0,
+        "status": "EXHAUSTED_WITH_KEYS"
+      }
+    },
+    "FI1": {
+      "characters": 1027,
+      "input": {
+        "bytes": 142607,
+        "path": "results/bankinfer_1954_20261127/generated/full-keys/FI1/input.txt",
+        "sha256": "ca2f94a0a5a7dc9bc0129b9dbfc12ae13650d313a0b47f2bd92f72c590eda544"
+      },
+      "keys": {
+        "bytes": 3387,
+        "path": "results/bankinfer_1954_20261127/generated/full-keys/FI1/keys.jsonl",
+        "sha256": "9902b889c700a4af1da365171a21a17a858e8b35198f4904e317ca1a40739857"
+      },
+      "messages": 9,
+      "solver": {
+        "cpu_seconds": 0.027712,
+        "distinct_texts_at_least": "1",
+        "labelled_keys": "1",
+        "mechanical_keys": 1,
+        "nodes": 1,
+        "peak_bound_read_sites": 22,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 0,
+        "status": "EXHAUSTED_WITH_KEYS"
+      }
+    },
+    "FI2": {
+      "characters": 1027,
+      "input": {
+        "bytes": 142644,
+        "path": "results/bankinfer_1954_20261127/generated/full-keys/FI2/input.txt",
+        "sha256": "cfea492fcc6df0d55411b0b8fb8c50228fc1cf9af36d93e631d4c11f0d066426"
+      },
+      "keys": {
+        "bytes": 3392,
+        "path": "results/bankinfer_1954_20261127/generated/full-keys/FI2/keys.jsonl",
+        "sha256": "7876f1c8fedf10fbbf8d55e779003d17213ad0d6178fb0dfc2ffb86d8a4741a4"
+      },
+      "messages": 9,
+      "solver": {
+        "cpu_seconds": 0.018404,
+        "distinct_texts_at_least": "1",
+        "labelled_keys": "1",
+        "mechanical_keys": 1,
+        "nodes": 1,
+        "peak_bound_read_sites": 21,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 0,
+        "status": "EXHAUSTED_WITH_KEYS"
+      }
+    }
+  },
+  "source": {
+    "bytes": 46730,
+    "path": "scripts/bi1954_v1.cpp",
+    "sha256": "550f6f4793759d783a201282922fb243b46cd9f86c9e6f1de5f49af0e547f869"
+  },
+  "status": "PASS",
+  "toys": [
+    {
+      "all_reset_positions_withheld": true,
+      "cards": 11,
+      "input": {
+        "bytes": 403,
+        "path": "results/bankinfer_1954_20261127/generated/toys/00/input.txt",
+        "sha256": "64c8a923e56bb6cc9678dad96c0c23c8f838f3fb44bab1b331846466e65bf09b"
+      },
+      "keys": {
+        "bytes": 27004,
+        "path": "results/bankinfer_1954_20261127/generated/toys/00/keys.jsonl",
+        "sha256": "388fff65d9bda0a4b500c7ab62ba27b70197e0c4a95981d458ab6bbaefd83639"
+      },
+      "letters": 4,
+      "seed": 5689687880898706525,
+      "solver": {
+        "cpu_seconds": 0.02748,
+        "distinct_texts_at_least": "690",
+        "labelled_keys": "726",
+        "mechanical_keys": 121,
+        "nodes": 445,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 45,
+        "reader_values_removed": 1169,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 0,
+      "width": 3
+    },
+    {
+      "all_reset_positions_withheld": true,
+      "cards": 11,
+      "input": {
+        "bytes": 404,
+        "path": "results/bankinfer_1954_20261127/generated/toys/01/input.txt",
+        "sha256": "d225250b40c435021acb022fd7229e760d3472458cd5a8a48aa1090d76288ee1"
+      },
+      "keys": {
+        "bytes": 17185,
+        "path": "results/bankinfer_1954_20261127/generated/toys/01/keys.jsonl",
+        "sha256": "7f899c81f53dc79f58cbb2578c164af94353f2bfb70aeb730c89b228f21608cd"
+      },
+      "letters": 4,
+      "seed": 10699316701651177393,
+      "solver": {
+        "cpu_seconds": 0.017285,
+        "distinct_texts_at_least": "462",
+        "labelled_keys": "462",
+        "mechanical_keys": 77,
+        "nodes": 284,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 20,
+        "reader_values_removed": 626,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 1,
+      "width": 4
+    },
+    {
+      "all_reset_positions_withheld": true,
+      "cards": 11,
+      "input": {
+        "bytes": 406,
+        "path": "results/bankinfer_1954_20261127/generated/toys/02/input.txt",
+        "sha256": "69b01f4eb87c5cac315e88e40d692c930870b1dda6516f9cb417ad72f0fd4521"
+      },
+      "keys": {
+        "bytes": 4466,
+        "path": "results/bankinfer_1954_20261127/generated/toys/02/keys.jsonl",
+        "sha256": "526775e8b8ecd6758d79e9f8d96c80a7991c286a4095e687cab4d1a28b79d467"
+      },
+      "letters": 4,
+      "seed": 17451939534216844673,
+      "solver": {
+        "cpu_seconds": 0.016639,
+        "distinct_texts_at_least": "120",
+        "labelled_keys": "120",
+        "mechanical_keys": 20,
+        "nodes": 248,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 63,
+        "reader_values_removed": 1221,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 2,
+      "width": 5
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 14,
+      "input": {
+        "bytes": 423,
+        "path": "results/bankinfer_1954_20261127/generated/toys/03/input.txt",
+        "sha256": "5d67469ea645c8d0de03ab19408b2f6aba74f578d15df274195996f97e6275f3"
+      },
+      "keys": {
+        "bytes": 0,
+        "path": "results/bankinfer_1954_20261127/generated/toys/03/keys.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "letters": 4,
+      "seed": 6441210863654813539,
+      "solver": {
+        "cpu_seconds": 0.000207,
+        "distinct_texts_at_least": "0",
+        "labelled_keys": "0",
+        "mechanical_keys": 0,
+        "nodes": 1,
+        "peak_bound_read_sites": 4,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 0,
+        "status": "KEYLESS"
+      },
+      "space_withheld": false,
+      "trial": 3,
+      "width": 3
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 15,
+      "input": {
+        "bytes": 587,
+        "path": "results/bankinfer_1954_20261127/generated/toys/04/input.txt",
+        "sha256": "39d161470998c031d63063e506ef4864676467a95eeecd048c37c416f29636ad"
+      },
+      "keys": {
+        "bytes": 1261,
+        "path": "results/bankinfer_1954_20261127/generated/toys/04/keys.jsonl",
+        "sha256": "9262e15223be972ac151ea21e0465eac4c41349f2c0366e8de1ad8373b4e7d9d"
+      },
+      "letters": 5,
+      "seed": 5231277403503957807,
+      "solver": {
+        "cpu_seconds": 0.000934,
+        "distinct_texts_at_least": "48",
+        "labelled_keys": "120",
+        "mechanical_keys": 5,
+        "nodes": 5,
+        "peak_bound_read_sites": 5,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 4,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 4,
+      "width": 4
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 16,
+      "input": {
+        "bytes": 836,
+        "path": "results/bankinfer_1954_20261127/generated/toys/05/input.txt",
+        "sha256": "cc622ee0ed66bfd661c7eca484965b2575553222cd7a62e725d78acba2cc14dc"
+      },
+      "keys": {
+        "bytes": 1843,
+        "path": "results/bankinfer_1954_20261127/generated/toys/05/keys.jsonl",
+        "sha256": "69637c89601a005c71b41d6f4d3ef521a04ce6c3feb833fa24d4d18918b4a95a"
+      },
+      "letters": 6,
+      "seed": 14625310399329786265,
+      "solver": {
+        "cpu_seconds": 0.000922,
+        "distinct_texts_at_least": "360",
+        "labelled_keys": "5040",
+        "mechanical_keys": 7,
+        "nodes": 4,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 0,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 5,
+      "width": 5
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 17,
+      "input": {
+        "bytes": 441,
+        "path": "results/bankinfer_1954_20261127/generated/toys/06/input.txt",
+        "sha256": "ad3ca99cd0961d537b0ee159a86d594c9638ef406dffbf3cf93fbc2d806fd226"
+      },
+      "keys": {
+        "bytes": 260,
+        "path": "results/bankinfer_1954_20261127/generated/toys/06/keys.jsonl",
+        "sha256": "1dc60b88db06bed6577baf4eb8501313af9fa28f0b836833d46e0e6576848dcf"
+      },
+      "letters": 4,
+      "seed": 3785638433195977534,
+      "solver": {
+        "cpu_seconds": 0.000174,
+        "distinct_texts_at_least": "6",
+        "labelled_keys": "6",
+        "mechanical_keys": 1,
+        "nodes": 1,
+        "peak_bound_read_sites": 4,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 0,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 6,
+      "width": 3
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 11,
+      "input": {
+        "bytes": 563,
+        "path": "results/bankinfer_1954_20261127/generated/toys/07/input.txt",
+        "sha256": "118b8010b708c2a7f5581e7539292d9d985debb33cdcb38061c2f8e46a4c3d42"
+      },
+      "keys": {
+        "bytes": 0,
+        "path": "results/bankinfer_1954_20261127/generated/toys/07/keys.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "letters": 5,
+      "seed": 5649100982211217260,
+      "solver": {
+        "cpu_seconds": 0.000194,
+        "distinct_texts_at_least": "0",
+        "labelled_keys": "0",
+        "mechanical_keys": 0,
+        "nodes": 1,
+        "peak_bound_read_sites": 5,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 3,
+        "status": "KEYLESS"
+      },
+      "space_withheld": false,
+      "trial": 7,
+      "width": 4
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 12,
+      "input": {
+        "bytes": 802,
+        "path": "results/bankinfer_1954_20261127/generated/toys/08/input.txt",
+        "sha256": "07f0e54803aae8babc8a9551653f0db3b3c6f9e7a7d6103ec9bba0863fc9a665"
+      },
+      "keys": {
+        "bytes": 11423,
+        "path": "results/bankinfer_1954_20261127/generated/toys/08/keys.jsonl",
+        "sha256": "9e752c335a6179927ad4a31bcf45421746bbcf3c0345ebdbd33fd80f5d6956cb"
+      },
+      "letters": 6,
+      "seed": 2174674556140258858,
+      "solver": {
+        "cpu_seconds": 0.005249,
+        "distinct_texts_at_least": "5700",
+        "labelled_keys": "5760",
+        "mechanical_keys": 48,
+        "nodes": 95,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 6,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 8,
+      "width": 5
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 13,
+      "input": {
+        "bytes": 412,
+        "path": "results/bankinfer_1954_20261127/generated/toys/09/input.txt",
+        "sha256": "8f32e1ea6700cd5870b585d6e07d1fe3589bd33238487762bd07a9756c24a8cf"
+      },
+      "keys": {
+        "bytes": 236,
+        "path": "results/bankinfer_1954_20261127/generated/toys/09/keys.jsonl",
+        "sha256": "7e7da47698e9087ac7c1d7cdaad3b81b53adce5d1fbd92e4ad91213f8cff992a"
+      },
+      "letters": 4,
+      "seed": 10395096546369032522,
+      "solver": {
+        "cpu_seconds": 0.000244,
+        "distinct_texts_at_least": "6",
+        "labelled_keys": "6",
+        "mechanical_keys": 1,
+        "nodes": 1,
+        "peak_bound_read_sites": 4,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 2,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 9,
+      "width": 3
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 14,
+      "input": {
+        "bytes": 585,
+        "path": "results/bankinfer_1954_20261127/generated/toys/10/input.txt",
+        "sha256": "bf2a76ccdcee61b6d4249667a9d8ca10cb95b5c238ae682c5483ceec7f7dca9a"
+      },
+      "keys": {
+        "bytes": 1235,
+        "path": "results/bankinfer_1954_20261127/generated/toys/10/keys.jsonl",
+        "sha256": "0a3204b7adfb6f29b10163587c93a793d35aeffe5fce7932f76e2d4bc03fa180"
+      },
+      "letters": 5,
+      "seed": 8636423554428985906,
+      "solver": {
+        "cpu_seconds": 0.000326,
+        "distinct_texts_at_least": "72",
+        "labelled_keys": "120",
+        "mechanical_keys": 5,
+        "nodes": 5,
+        "peak_bound_read_sites": 5,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 0,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 10,
+      "width": 4
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 15,
+      "input": {
+        "bytes": 818,
+        "path": "results/bankinfer_1954_20261127/generated/toys/11/input.txt",
+        "sha256": "a2bd7ddd9678c10781f7568eab79160906954d179a990ffaa33d5230bcd82a30"
+      },
+      "keys": {
+        "bytes": 6160,
+        "path": "results/bankinfer_1954_20261127/generated/toys/11/keys.jsonl",
+        "sha256": "373d007587462b90299af0929b9d44c3eb6397b5985fab7eafe00ee8084344a9"
+      },
+      "letters": 6,
+      "seed": 5554222696649596936,
+      "solver": {
+        "cpu_seconds": 0.001899,
+        "distinct_texts_at_least": "2880",
+        "labelled_keys": "2880",
+        "mechanical_keys": 24,
+        "nodes": 46,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 10,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 11,
+      "width": 5
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 16,
+      "input": {
+        "bytes": 430,
+        "path": "results/bankinfer_1954_20261127/generated/toys/12/input.txt",
+        "sha256": "b5c7722169da139966e000d40d769bf06eb8bfb2d57c35e71b969c00ffad55a5"
+      },
+      "keys": {
+        "bytes": 255,
+        "path": "results/bankinfer_1954_20261127/generated/toys/12/keys.jsonl",
+        "sha256": "7f45186ed229fd6bb10c3c6945c1d647e1c0b13b9aa8fce373e1b3cb28b42028"
+      },
+      "letters": 4,
+      "seed": 14680440461256981946,
+      "solver": {
+        "cpu_seconds": 0.000387,
+        "distinct_texts_at_least": "6",
+        "labelled_keys": "6",
+        "mechanical_keys": 1,
+        "nodes": 1,
+        "peak_bound_read_sites": 4,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 1,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 12,
+      "width": 3
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 17,
+      "input": {
+        "bytes": 605,
+        "path": "results/bankinfer_1954_20261127/generated/toys/13/input.txt",
+        "sha256": "f04db4bb1d774d008c86269adc61d8c812837ffa0965be0e5d7c3ccc4e7cb594"
+      },
+      "keys": {
+        "bytes": 265,
+        "path": "results/bankinfer_1954_20261127/generated/toys/13/keys.jsonl",
+        "sha256": "3e28ef563a8244bc16c309aa970c9299bc953daa5f7fa9bede44bb2c4031bdb2"
+      },
+      "letters": 5,
+      "seed": 17543627071925225555,
+      "solver": {
+        "cpu_seconds": 0.00019,
+        "distinct_texts_at_least": "24",
+        "labelled_keys": "48",
+        "mechanical_keys": 1,
+        "nodes": 1,
+        "peak_bound_read_sites": 5,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 0,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 13,
+      "width": 4
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 11,
+      "input": {
+        "bytes": 562,
+        "path": "results/bankinfer_1954_20261127/generated/toys/14/input.txt",
+        "sha256": "67ad0e20744c25eab6820c65dea498d77eed5c6ad490f85effd4018c6dfac0e7"
+      },
+      "keys": {
+        "bytes": 227,
+        "path": "results/bankinfer_1954_20261127/generated/toys/14/keys.jsonl",
+        "sha256": "88a3b21816dcbf0a165d20dc7896f87df7f439c27518d28a374136ade46f05f2"
+      },
+      "letters": 5,
+      "seed": 12808141892712627664,
+      "solver": {
+        "cpu_seconds": 0.000511,
+        "distinct_texts_at_least": "24",
+        "labelled_keys": "24",
+        "mechanical_keys": 1,
+        "nodes": 3,
+        "peak_bound_read_sites": 7,
+        "reader_propagation_conflicts": 1,
+        "reader_values_removed": 1,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 14,
+      "width": 5
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 12,
+      "input": {
+        "bytes": 405,
+        "path": "results/bankinfer_1954_20261127/generated/toys/15/input.txt",
+        "sha256": "2d215c82d05d78ac4e69ec958a620fca369d2be31446e12e22e1f03db866fb3e"
+      },
+      "keys": {
+        "bytes": 0,
+        "path": "results/bankinfer_1954_20261127/generated/toys/15/keys.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "letters": 4,
+      "seed": 2075909650084504964,
+      "solver": {
+        "cpu_seconds": 6.9e-05,
+        "distinct_texts_at_least": "0",
+        "labelled_keys": "0",
+        "mechanical_keys": 0,
+        "nodes": 1,
+        "peak_bound_read_sites": 3,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 1,
+        "status": "KEYLESS"
+      },
+      "space_withheld": false,
+      "trial": 15,
+      "width": 3
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 13,
+      "input": {
+        "bytes": 577,
+        "path": "results/bankinfer_1954_20261127/generated/toys/16/input.txt",
+        "sha256": "7f2c2f9fbdb887022c526acaa1293671e0c065017a091e2e52e47749ac3465e8"
+      },
+      "keys": {
+        "bytes": 1928,
+        "path": "results/bankinfer_1954_20261127/generated/toys/16/keys.jsonl",
+        "sha256": "3216bd8bbc654c8671f7b680b9ed514efe94751acf556b95417e810b71b5af08"
+      },
+      "letters": 5,
+      "seed": 11252365368562331155,
+      "solver": {
+        "cpu_seconds": 0.000967,
+        "distinct_texts_at_least": "192",
+        "labelled_keys": "192",
+        "mechanical_keys": 8,
+        "nodes": 14,
+        "peak_bound_read_sites": 5,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 1,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 16,
+      "width": 4
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 14,
+      "input": {
+        "bytes": 812,
+        "path": "results/bankinfer_1954_20261127/generated/toys/17/input.txt",
+        "sha256": "b6c54c397684df4e6a9baa8cc5451f63451bee23945701eafe09f6791c879232"
+      },
+      "keys": {
+        "bytes": 502,
+        "path": "results/bankinfer_1954_20261127/generated/toys/17/keys.jsonl",
+        "sha256": "8864cfb7bfaaff3ed9aaf9bebeafbb097bb071b7e397b47ad4a1f0640c51abbf"
+      },
+      "letters": 6,
+      "seed": 11090505420575002362,
+      "solver": {
+        "cpu_seconds": 0.000489,
+        "distinct_texts_at_least": "240",
+        "labelled_keys": "240",
+        "mechanical_keys": 2,
+        "nodes": 3,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 5,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 17,
+      "width": 5
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 15,
+      "input": {
+        "bytes": 429,
+        "path": "results/bankinfer_1954_20261127/generated/toys/18/input.txt",
+        "sha256": "10236f4c1bed16df008efe370dfe99118d26842e05023fd8cb61b8ddda80a9c8"
+      },
+      "keys": {
+        "bytes": 248,
+        "path": "results/bankinfer_1954_20261127/generated/toys/18/keys.jsonl",
+        "sha256": "7e4e7a040aca8c6a9f4a053dfd3548d1cc223d981a70107e175ecbe70cae4c57"
+      },
+      "letters": 4,
+      "seed": 9105734732585466668,
+      "solver": {
+        "cpu_seconds": 0.000205,
+        "distinct_texts_at_least": "6",
+        "labelled_keys": "6",
+        "mechanical_keys": 1,
+        "nodes": 1,
+        "peak_bound_read_sites": 4,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 3,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 18,
+      "width": 3
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 16,
+      "input": {
+        "bytes": 596,
+        "path": "results/bankinfer_1954_20261127/generated/toys/19/input.txt",
+        "sha256": "3267cd2cef3db6f2298f48e6b5cc8ee4f0dab6f6cc3e7a82591f8ff161f4372e"
+      },
+      "keys": {
+        "bytes": 0,
+        "path": "results/bankinfer_1954_20261127/generated/toys/19/keys.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "letters": 5,
+      "seed": 6905232358521751224,
+      "solver": {
+        "cpu_seconds": 0.000227,
+        "distinct_texts_at_least": "0",
+        "labelled_keys": "0",
+        "mechanical_keys": 0,
+        "nodes": 1,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 1,
+        "reader_values_removed": 0,
+        "status": "KEYLESS"
+      },
+      "space_withheld": false,
+      "trial": 19,
+      "width": 4
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 17,
+      "input": {
+        "bytes": 837,
+        "path": "results/bankinfer_1954_20261127/generated/toys/20/input.txt",
+        "sha256": "53bd028d3bc64e295533e6a568f767982db938806bd10a91905b23a28e99ae43"
+      },
+      "keys": {
+        "bytes": 12361,
+        "path": "results/bankinfer_1954_20261127/generated/toys/20/keys.jsonl",
+        "sha256": "92c869330094a654e3a4bf34bf28071a3c199e36f88f776a437abb981ea8beac"
+      },
+      "letters": 6,
+      "seed": 15466249269030048243,
+      "solver": {
+        "cpu_seconds": 0.002018,
+        "distinct_texts_at_least": "1260",
+        "labelled_keys": "5520",
+        "mechanical_keys": 46,
+        "nodes": 25,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 6,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 20,
+      "width": 5
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 11,
+      "input": {
+        "bytes": 398,
+        "path": "results/bankinfer_1954_20261127/generated/toys/21/input.txt",
+        "sha256": "7faa7485332e361e073244dc91db4862b8efa6af85c187b666a813f1b16c70c0"
+      },
+      "keys": {
+        "bytes": 224,
+        "path": "results/bankinfer_1954_20261127/generated/toys/21/keys.jsonl",
+        "sha256": "a0431a01c9038031f7cc6bc421e67bd16431b7ea5596103835b0bfc1e8ec5b91"
+      },
+      "letters": 4,
+      "seed": 16065173554961949073,
+      "solver": {
+        "cpu_seconds": 0.000364,
+        "distinct_texts_at_least": "6",
+        "labelled_keys": "6",
+        "mechanical_keys": 1,
+        "nodes": 1,
+        "peak_bound_read_sites": 4,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 0,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 21,
+      "width": 3
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 12,
+      "input": {
+        "bytes": 571,
+        "path": "results/bankinfer_1954_20261127/generated/toys/22/input.txt",
+        "sha256": "bb32ffe0e457b3a2586300e95b5893a2fb2b53e179dda85721787df999e390e7"
+      },
+      "keys": {
+        "bytes": 468,
+        "path": "results/bankinfer_1954_20261127/generated/toys/22/keys.jsonl",
+        "sha256": "190400726fd9d98d6304c1c007be585a10f194c2bf1a7846324133a5724bfb54"
+      },
+      "letters": 5,
+      "seed": 6581782114655184212,
+      "solver": {
+        "cpu_seconds": 0.000568,
+        "distinct_texts_at_least": "48",
+        "labelled_keys": "48",
+        "mechanical_keys": 2,
+        "nodes": 3,
+        "peak_bound_read_sites": 5,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 2,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": false,
+      "trial": 22,
+      "width": 4
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 13,
+      "input": {
+        "bytes": 810,
+        "path": "results/bankinfer_1954_20261127/generated/toys/23/input.txt",
+        "sha256": "c90b7925ae1c6054d6e31950ce9cd12c939bc9c4f13455040b07c36fdf0bb6ab"
+      },
+      "keys": {
+        "bytes": 0,
+        "path": "results/bankinfer_1954_20261127/generated/toys/23/keys.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "letters": 6,
+      "seed": 7397970219025137037,
+      "solver": {
+        "cpu_seconds": 0.000259,
+        "distinct_texts_at_least": "0",
+        "labelled_keys": "0",
+        "mechanical_keys": 0,
+        "nodes": 1,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 0,
+        "reader_values_removed": 0,
+        "status": "KEYLESS"
+      },
+      "space_withheld": false,
+      "trial": 23,
+      "width": 5
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 14,
+      "input": {
+        "bytes": 423,
+        "path": "results/bankinfer_1954_20261127/generated/toys/24/input.txt",
+        "sha256": "db1e4f403ef612769ceadbe39e979af0d7710b94630eb145d36e5fe610a1229a"
+      },
+      "keys": {
+        "bytes": 729,
+        "path": "results/bankinfer_1954_20261127/generated/toys/24/keys.jsonl",
+        "sha256": "1cc6701b20bf633c460c6a54c809cc1acd165fdea431b6a8d358fa0dfd0f855c"
+      },
+      "letters": 4,
+      "seed": 312397320874131082,
+      "solver": {
+        "cpu_seconds": 0.0011,
+        "distinct_texts_at_least": "18",
+        "labelled_keys": "18",
+        "mechanical_keys": 3,
+        "nodes": 19,
+        "peak_bound_read_sites": 4,
+        "reader_propagation_conflicts": 4,
+        "reader_values_removed": 0,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": true,
+      "trial": 24,
+      "width": 3
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 15,
+      "input": {
+        "bytes": 591,
+        "path": "results/bankinfer_1954_20261127/generated/toys/25/input.txt",
+        "sha256": "dfb061448a49bd4ed59de6f476c6cd43b67e33f1e6a0e9c3a776c32f6ae1937d"
+      },
+      "keys": {
+        "bytes": 2018,
+        "path": "results/bankinfer_1954_20261127/generated/toys/25/keys.jsonl",
+        "sha256": "84aa3aae4d2a2eecbebd389e9fb3dd21d1a3600d4e90c09ede79f564ce8ce811"
+      },
+      "letters": 5,
+      "seed": 3031504405810490455,
+      "solver": {
+        "cpu_seconds": 0.000897,
+        "distinct_texts_at_least": "96",
+        "labelled_keys": "192",
+        "mechanical_keys": 8,
+        "nodes": 22,
+        "peak_bound_read_sites": 7,
+        "reader_propagation_conflicts": 2,
+        "reader_values_removed": 15,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": true,
+      "trial": 25,
+      "width": 4
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 16,
+      "input": {
+        "bytes": 824,
+        "path": "results/bankinfer_1954_20261127/generated/toys/26/input.txt",
+        "sha256": "e2c4993978414fed5d2bd0d082af116e085a2c61537f7be5e80d31c4ffd77d69"
+      },
+      "keys": {
+        "bytes": 263,
+        "path": "results/bankinfer_1954_20261127/generated/toys/26/keys.jsonl",
+        "sha256": "0e791f8c67274500988e364a52c2a0027dd8979481f072bc79646aa3e4fe074f"
+      },
+      "letters": 6,
+      "seed": 16487192934362882723,
+      "solver": {
+        "cpu_seconds": 0.000997,
+        "distinct_texts_at_least": "120",
+        "labelled_keys": "120",
+        "mechanical_keys": 1,
+        "nodes": 17,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 2,
+        "reader_values_removed": 11,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": true,
+      "trial": 26,
+      "width": 5
+    },
+    {
+      "all_reset_positions_withheld": true,
+      "cards": 11,
+      "input": {
+        "bytes": 406,
+        "path": "results/bankinfer_1954_20261127/generated/toys/27/input.txt",
+        "sha256": "cc328aa893fe5284a6d3e3434b8074de466311a64a924ec634555740068cec76"
+      },
+      "keys": {
+        "bytes": 0,
+        "path": "results/bankinfer_1954_20261127/generated/toys/27/keys.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "letters": 4,
+      "seed": 12844170335383249722,
+      "solver": {
+        "cpu_seconds": 0.009018,
+        "distinct_texts_at_least": "0",
+        "labelled_keys": "0",
+        "mechanical_keys": 0,
+        "nodes": 231,
+        "peak_bound_read_sites": 7,
+        "reader_propagation_conflicts": 114,
+        "reader_values_removed": 520,
+        "status": "KEYLESS"
+      },
+      "space_withheld": true,
+      "trial": 27,
+      "width": 3
+    },
+    {
+      "all_reset_positions_withheld": true,
+      "cards": 11,
+      "input": {
+        "bytes": 403,
+        "path": "results/bankinfer_1954_20261127/generated/toys/28/input.txt",
+        "sha256": "9cf5b1257b7967d2d9f0e4939fde754405844eab756edf950d1d252f6acb739d"
+      },
+      "keys": {
+        "bytes": 136217,
+        "path": "results/bankinfer_1954_20261127/generated/toys/28/keys.jsonl",
+        "sha256": "06fa3ebf9e1a31a32df59139baec7e14ac1031bb994153777cfaa973f56623aa"
+      },
+      "letters": 4,
+      "seed": 2190408914692426939,
+      "solver": {
+        "cpu_seconds": 0.098258,
+        "distinct_texts_at_least": "2208",
+        "labelled_keys": "21852",
+        "mechanical_keys": 607,
+        "nodes": 1625,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 110,
+        "reader_values_removed": 2806,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": true,
+      "trial": 28,
+      "width": 4
+    },
+    {
+      "all_reset_positions_withheld": true,
+      "cards": 11,
+      "input": {
+        "bytes": 405,
+        "path": "results/bankinfer_1954_20261127/generated/toys/29/input.txt",
+        "sha256": "f5a65916c6847dc79d2407d6c8d408d612213c692a73b888307765681e0f735b"
+      },
+      "keys": {
+        "bytes": 11612,
+        "path": "results/bankinfer_1954_20261127/generated/toys/29/keys.jsonl",
+        "sha256": "28ab6db140dcf629dee494baacf920bdc955df5df5f31b37ef38a0aa4ce7cfeb"
+      },
+      "letters": 4,
+      "seed": 152272898551083952,
+      "solver": {
+        "cpu_seconds": 0.059573,
+        "distinct_texts_at_least": "312",
+        "labelled_keys": "312",
+        "mechanical_keys": 52,
+        "nodes": 978,
+        "peak_bound_read_sites": 7,
+        "reader_propagation_conflicts": 196,
+        "reader_values_removed": 4288,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": true,
+      "trial": 29,
+      "width": 5
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 13,
+      "input": {
+        "bytes": 416,
+        "path": "results/bankinfer_1954_20261127/generated/toys/30/input.txt",
+        "sha256": "5c3e7f90d2a0c1ed55c248edacf0fcb9b1c3ef8ffc74bb9cc5bf6a954c1179ed"
+      },
+      "keys": {
+        "bytes": 1180,
+        "path": "results/bankinfer_1954_20261127/generated/toys/30/keys.jsonl",
+        "sha256": "c0590ae17a926f02a910b22357968e654777fa5fa0d666dcfc85177358eb5147"
+      },
+      "letters": 4,
+      "seed": 4602666163614029175,
+      "solver": {
+        "cpu_seconds": 0.000971,
+        "distinct_texts_at_least": "6",
+        "labelled_keys": "30",
+        "mechanical_keys": 5,
+        "nodes": 16,
+        "peak_bound_read_sites": 6,
+        "reader_propagation_conflicts": 2,
+        "reader_values_removed": 5,
+        "status": "EXHAUSTED_WITH_KEYS"
+      },
+      "space_withheld": true,
+      "trial": 30,
+      "width": 3
+    },
+    {
+      "all_reset_positions_withheld": false,
+      "cards": 14,
+      "input": {
+        "bytes": 585,
+        "path": "results/bankinfer_1954_20261127/generated/toys/31/input.txt",
+        "sha256": "638892ae73c7437f14e2ae973af65a12491b6c1cfa86de7956a0f6ab1f7ecb0d"
+      },
+      "keys": {
+        "bytes": 0,
+        "path": "results/bankinfer_1954_20261127/generated/toys/31/keys.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "letters": 5,
+      "seed": 6207364318975281301,
+      "solver": {
+        "cpu_seconds": 0.000306,
+        "distinct_texts_at_least": "0",
+        "labelled_keys": "0",
+        "mechanical_keys": 0,
+        "nodes": 15,
+        "peak_bound_read_sites": 5,
+        "reader_propagation_conflicts": 7,
+        "reader_values_removed": 0,
+        "status": "KEYLESS"
+      },
+      "space_withheld": true,
+      "trial": 31,
+      "width": 4
+    }
+  ]
+}
