@@ -225,8 +225,9 @@ def report(row):
                   f"[Protocol]({PREFIX}/PROTOCOL.json) · [Handoff]({PREFIX}/STAGE2.json)"]
     elif row.get("blocker"):
         lines += ["", f"Recorded blocker. {row['blocker']['error']}"]
+    vault_text = " and relocked evaluator vault" if read(receipt("LIFT")) else ""
     lines += ["", f"Retained {retained['kept_bytes'] / 2**20:,.1f} MiB for replay, including the packets, "
-              f"menus, frozen readers, decisions and any evaluator vault produced. Removed "
+              f"menus, frozen readers, decisions{vault_text}. Removed "
               f"{retained['removed_bytes'] / 2**20:,.1f} MiB of regenerable work. This synthetic "
               f"calibration used zero Eye inputs and earned zero owner recovery-gate credit. "
               f"[Retention]({PREFIX}/RETENTION.json) · [Tracked row]({PREFIX}/TRACKED_ROW.json)",
@@ -242,15 +243,21 @@ def ledger(row):
                       "recreated all nine coded messages." if intake_grade.get("read")
                       else "The archived practice check did not reach a verified read.")
     if stage1:
-        rehearsal_summary = (f"The shorter preparation read {stage1['reads']['P18']} of two practice "
-                             f"puzzles and the full preparation read {stage1['reads']['P19']} of two.")
+        rehearsal_summary = (f"The reader recovered {stage1['reads']['P18']} of 2 practice puzzles with "
+                             f"the shorter list of card moves and {stage1['reads']['P19']} of 2 with the full list.")
         chosen_summary = (f"The test selected {stage1['chosen']}, and the rehearsal shuffle "
                           f"{'had no key among the allowed choices' if stage1['shuffle']['keyless'] else 'did not produce a keyless proof'}.")
     else:
         rehearsal_summary = "The two practice puzzles did not receive a complete rehearsal decision."
         chosen_summary = "The test could not choose a preparation rule from rehearsal results."
-    panel_summary = ("The larger sealed test stayed closed after the rehearsal gate failed."
-                     if row["status"] == "REHEARSAL_FAIL" else row["verdict"])
+    if row["sealed_reads"] is not None:
+        panel_summary = (f"The reader recovered {row['sealed_reads']} of 4 sealed practice puzzles, "
+                         f"ruled out a key for {row['keyless_shuffles']} of 4 shuffled puzzles, "
+                         f"and returned {row['wrong_keys']} wrong keys.")
+    elif row["status"] == "REHEARSAL_FAIL":
+        panel_summary = "The larger sealed test stayed closed after the rehearsal gate failed."
+    else:
+        panel_summary = row["verdict"]
     next_line = row["next"].rstrip(".")
     block = f"""<!-- BEGIN_SEALFF600B_1938 -->
 
@@ -313,7 +320,8 @@ def update_map(row):
 
 def close():
     setup()
-    git("pull", "--rebase", "origin", "main")
+    prior_commit = receipt("CLOSEOUT").exists()
+    git("pull", "--rebase", "--autostash", "origin", "main")
     retention()
     row = track()
     report(row)
@@ -327,7 +335,9 @@ def close():
              *sorted(OUT.glob("*.json"))]
     before = {p for p in paths if not p.exists()}
     assert before == set(folded)
-    commit = push("Report the step 1938 Finnish W4 600-letter benchmark", paths)
+    title = ("Clarify the step 1938 daily summary and retention" if prior_commit else
+             "Report the step 1938 Finnish W4 600-letter benchmark")
+    commit = push(title, paths)
     print("FINAL COMMIT", commit, flush=True)
 
 

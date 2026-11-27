@@ -3,15 +3,15 @@
 ## Daily summary — November 27, 2026 UTC, step 1938
 
 The updated reader recovered readable Finnish from the older practice puzzle and recreated all nine coded messages.
-The shorter preparation read 2 of two practice puzzles and the full preparation read 2 of two.
+The reader recovered 2 of 2 practice puzzles with the shorter list of card moves and 2 of 2 with the full list.
 The test selected P18, and the rehearsal shuffle had no key among the allowed choices.
-1 of 4 sealed decks read, 4 of 4 shuffles proved keyless, and 0 wrong keys.
+The reader recovered 1 of 4 sealed practice puzzles, ruled out a key for 4 of 4 shuffled puzzles, and returned 0 wrong keys.
 The next task is to run the omitted nineteenth proposer start on the three opened misses and test whether it restores replay-critical move rows.
 
 | Step / tier | Hypothesis | Test | Result |
 | --- | --- | --- | --- |
 | 1938 intake / 1 | The pinned v2 reader can read the 600-letter Finnish practice control. | Verify digests and run the retained FB-600 menu through the frozen reader. | **PASS.** 1,017/1,027 letters. [Receipt](../results/sealff600b_1938_20261127/FB600_REPLAY.json) |
-| 1938 rehearsal / 1 | Completing the menu allows the stronger reader to read at least one rehearsal deck. | Compare 19 and 18 starts on two opened decks, and test the matched shuffle under P19. | **PASS.** The shorter preparation read 2 of two practice puzzles and the full preparation read 2 of two. The test selected P18, and the rehearsal shuffle had no key among the allowed choices. [Receipt](../results/sealff600b_1938_20261127/STAGE1.json) |
+| 1938 rehearsal / 1 | Completing the menu allows the stronger reader to read at least one rehearsal deck. | Compare 19 and 18 starts on two opened decks, and test the matched shuffle under P19. | **PASS.** The reader recovered 2 of 2 practice puzzles with the shorter list of card moves and 2 of 2 with the full list. The test selected P18, and the rehearsal shuffle had no key among the allowed choices. [Receipt](../results/sealff600b_1938_20261127/STAGE1.json) |
 | 1938 sealed / 1 | At least three Finnish decks read at 600 supplied letters and all four shuffles are keyless. | Use the frozen selected menu and v2-first reader portfolio. | **FAIL.** 1 of 4 sealed decks read, 4 of 4 shuffles proved keyless, and 0 wrong keys. [Tracked row](../results/sealff600b_1938_20261127/TRACKED_ROW.json) |
 
 | UTC date / step | Reader and proposal rule | Known letters and result | Budget |
