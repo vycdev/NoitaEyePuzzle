@@ -559,7 +559,11 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 151. **NEWCLASS step 1957 — the Eyes exclude two alternating directional accumulators with steps 1–27 on one 83-glyph cycle.** The single frozen exploratory reading found **240** distinct directed cycles in the two lag-two rails: **2/21/96** loops/two-cycles/three-cycles on the even rail and **3/24/94** on the odd rail. A cycle would require a positive multiple of 83 in total advance. Three legal steps advance at most 81. The practice gate accepted **20/20** plants and rejected **20/20** in each of the W4, Separator16 and suffix-relabel controls, keeping all 18 published windows, the opening forks and zero doubles. The Eye tail was **.037** upper and **.970** lower across **999** matched draws. The four-glyph seam candidate stayed closed after both relabel controls rejected **0/20**. No readable text appeared. [Report](NEWCLASS_20261127.md) · [Practice](../results/newclass_1957_20261127/VOICES_PILOT.json) · [Eye receipt](../results/newclass_1957_20261127/STAGE2.json)
 
+152. **TRAILER step 1960 — neither first-occurrence checksum predicts the Eye bodies' final glyphs.** The two frozen header-stripped variants, with zero-based or one-based weights, each scored **0/9** versus the required **9/9**. Each passed **20/20** practice plants and rejected **20/20** of each W4, Separator16 and matched terminal-redraw control, with all 18 published windows, the opening forks and zero doubles preserved. The exact discovery-list upper tail was **1.000** against a **.005** per-variant notable-match bar. The family upper tail over **999** matched endpoint redraws was also **1.000**. The single exploratory reading yielded no readable text. [Report](TRAILER_20261128.md) · [Practice](../results/trailer_1960_20261128/STAGE1.json) · [Eye receipt](../results/trailer_1960_20261128/STAGE2.json)
+
 ## Constraints for the solver lanes
+
+- **TRAILER1960, lanes 1–2.** Exclude both frozen first-occurrence checksum trailer formulas. [Fact 152 receipt](../results/trailer_1960_20261128/STAGE2.json)
 
 - **NEWCLASS1957, lanes 1–2.** Exclude alternating rails with sign-fixed 1–27-step updates on a shared 83-glyph cycle. The observed lag-two graphs contain directed cycles of length at most three. [Fact 151 receipt](../results/newclass_1957_20261127/STAGE2.json)
 
