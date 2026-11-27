@@ -1,0 +1,29 @@
+{
+  "awake_seconds": 1972.329,
+  "deleted_for_size": [],
+  "frozen_binary": {
+    "bytes": 159712,
+    "path": "generated/posinfer_1920/pi1920_search",
+    "sha256": "7693c5737c60ae02c211455990f73eb8ed502049c8f548d5f73ab70195de476f"
+  },
+  "previous_frozen_binary": {
+    "bytes": 99328,
+    "path": "generated/clampdfs_1917/cd1917_search",
+    "sha256": "ef0f5e0b8568bb0ad01aac901e798a1b89263a7057ae17517e2913390cacb493"
+  },
+  "rebuild": [
+    "python scripts/pi1920_adapt.py",
+    "clang++ -std=c++20 -O3 -Wall -Wextra -Werror -I generated/posinfer_1920 scripts/pi1920_search.cpp -o generated/posinfer_1920/pi1920_search"
+  ],
+  "recorded_cpu_seconds": 1654.596685,
+  "retained": [
+    "frozen pi1920 binary and instrumented include",
+    "toy and diagnostic wires/native receipts and legal witnesses",
+    "sealed ladder wires, native receipts and support-survival audit"
+  ],
+  "retained_for": "Rebuild verification and independent replay under frozen settings.",
+  "retained_ignored_bytes": 1080225,
+  "start_utc": "2026-11-27T11:23:15+00:00",
+  "status": "PASS",
+  "utc": "2026-11-27T11:56:07.335+00:00"
+}
