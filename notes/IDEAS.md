@@ -1,3 +1,45 @@
+## Daily summary — November 27, 2026 UTC, step 1959
+
+We tested whether opening letters could reveal the special card move used for spaces in a practice version of the Noita puzzle.
+With labelled reader positions supplied, both practice decks read exactly with twenty-four opening characters per message.
+Both searches with twelve opening characters reached their processing limit without finding a key.
+The solver proved that none of the eight comparison puzzles had a valid key, and 2 of four new decks met the reading rule.
+The next test will try 36 opening characters on a new set of practice decks.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1959 opening validation / 1 | Known opening letters constrain the card move used for spaces. | Replay both step-1956 full-move controls and compare all keys and plaintext classes on twenty-four exhaustive toys. | **PASS.** Both full-move controls replayed, all twenty-four toys agreed and full-text EN1 recovered the planted key. [Validation](../results/cribmove_1959_20261127/STAGE1_VALIDATION.json) |
+| 1959 hidden space move / 1 | The opening letters and labelled reader sites provide enough information to read with the space move withheld. | Descend from 48 to 24, 12 and 6 letters, then run the paired controls and four fresh plants at the lowest dual-read rung. | **Practice reads.** Both decks read at 48 and 24, and both capped at 12. All eight controls proved keyless, with one replay class per pilot at 24. Fresh reads 2/4. [Report](CRIBMOVE_20261127.md) |
+
+| UTC date | Step | Solver and inputs | Result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1959 | cm1959-v1, Separator16, labelled reader sites supplied, space move withheld M0 | 24 opening characters per message, two exact pilots and 2/4 fresh reads. | 600 process CPU seconds per case with two workers. [Tracked row](../results/cribmove_1959_20261127/TRACKED_ROW.json) |
+
+<!-- Folded in step 1959 · notes/pending/step1960_IDEAS_ROWS.md · bf6d55b5f0a7190fbe5d5bdde9b1ea492722ce0e86f0fb681113f9f1e9ce5879 -->
+
+# Step 1960 Tier 1 rows
+
+Both frozen first-occurrence checksum formulas missed the last glyph in all nine Eye bodies after passing practice, so neither formula describes the trailers and no readable text appeared. Three untested alternatives examine which cards space can move, whether the move can affect the next two reads, and whether space resets the deck to the start.
+
+| ID | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1960-TRAILER | A first-occurrence checksum selects the last glyph from the body's discovery order. | Apply the zero-based and one-based formulas once after the known-key gate, then compare with prefix- and window-preserving terminal redraws. | **NOTHING for either formula, exact exploratory exclusion.** Per variant, 20/20 plants passed and 20/20 of each W4, Separator16 and terminal control rejected. Eye 0/9 in both variants. Exact and 999-draw family upper tails each 1.000. [Receipt](../../results/trailer_1960_20261128/STAGE2.json) |
+| 1960-MARKED | Space can only rearrange 16 marked card identities. | Count the distinct glyphs seen at neighboring body clocks across messages. The count cannot exceed 16. | **UNCLEAR, untested.** [Shortlist](../../results/trailer_1960_20261128/SHORTLIST.md) |
+| 1960-PROTECTED | Separator16's move fixes the reader sites and their immediate successors. | Require disjoint visible glyph sets at neighboring depths in the first three layers from any common prefix. | **UNCLEAR, untested.** [Shortlist](../../results/trailer_1960_20261128/SHORTLIST.md) |
+| 1960-RESET | Space restores the starting deck order. | Require a segmentation in which space glyphs agree exactly when the preceding word lengths agree, with a joint reset-coordinate assignment for all reads. | **UNCLEAR, untested.** [Shortlist](../../results/trailer_1960_20261128/SHORTLIST.md) |
+
+<!-- Folded in step 1959 · notes/pending/step1957_IDEAS_ROWS.md · fccff99b789d59a61ba1140edc99f49844bc862e039ca6f893f715a6fdebf685 -->
+
+# Step 1957 Tier 1 rows
+
+The four-glyph field-start alphabet passed 20 synthetic plants but failed both matched relabelling controls, so it was never measured on the Eye glyphs. The alternating two-voice design passed practice and the one frozen Eye reading found 240 short cycles where it requires zero, with no readable text.
+
+| ID | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1957-SEAMS | Four keyed glyphs cover all published window starts and shared fork parents. | Count distinct glyphs across the 53 nominated cells and compare with W4, Separator16 and opening- and window-preserving relabels. | **UNCLEAR, gate fail.** 20/20 plants passed, four physical control arms rejected 20/20 each, both relabel controls rejected 0/20. Eyes closed for this test. [Receipt](../../results/newclass_1957_20261127/STAGE1.json) |
+| 1957-VOICES | Two directional accumulators alternate on an 83-glyph cycle with steps 1–27 in fixed directions. | Count directed loops, two-cycles and three-cycles in each lag-two rail. | **NOTHING for this design, exact exploratory exclusion.** 20/20 plants pass and 20/20 reject in each of three controls. Eye 240 cycles versus zero allowed, upper tail .037 across 999 window- and fork-matched draws. [Receipt](../../results/newclass_1957_20261127/STAGE2.json) |
+| 1957-TRAILER | A first-occurrence checksum selects the last glyph from the body's discovery order. | Check equality-pattern checksum matches against fork- and window-preserving terminal redraws. | **UNCLEAR, deferred.** No practice or Eye test. [Shortlist](../../results/newclass_1957_20261127/SHORTLIST.md) |
+
 ## Daily summary — November 27, 2026 UTC, step 1956
 
 We tested whether the starting card order and the special move for spaces could be recovered from the practice messages.

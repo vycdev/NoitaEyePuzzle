@@ -1,0 +1,410 @@
+{
+  "awake_seconds": 1403.26,
+  "cases": {
+    "EN1-L1249": {
+      "budget_cpu_seconds": 600,
+      "input": {
+        "bytes": 12774,
+        "path": "results/cribmove_1959_20261127/generated/K24/EN1-L1249/input.json",
+        "sha256": "a1469648147582c7a8750ae3882ea0c89d85866a2a018c264a555d97b1bb3c2f"
+      },
+      "process": {
+        "awake_seconds": 1.189735,
+        "finish_utc": "2026-11-27T22:06:19.953+00:00",
+        "launch_utc": "2026-11-27T22:06:18.763+00:00",
+        "peak_rss_bytes": 64487424,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 600,
+        "process_cpu_seconds": 0.851196,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 96,
+          "path": "results/cribmove_1959_20261127/generated/K24/EN1-L1249/worker.log",
+          "sha256": "c2cd468136043ba4083441f0d9a6982997a2320c62ef867809809ddeec99db06"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 0.000432,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 0.001888,
+        "search_start_cpu": 0.814504,
+        "shape": {
+          "engine": "crib-closure",
+          "initial_conflict": "A crib board requires two glyphs at one slot"
+        },
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 0,
+          "restarts": 0
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-27T22:06:19.674+00:00",
+        "witness_count": 0
+      },
+      "reencrypted_messages": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "EN1-W4": {
+      "budget_cpu_seconds": 600,
+      "input": {
+        "bytes": 12795,
+        "path": "results/cribmove_1959_20261127/generated/K24/EN1-W4/input.json",
+        "sha256": "0c49120bd92903a863436bc11a6ac4cb5b14a157c71be537ca83d62a3a2fc137"
+      },
+      "process": {
+        "awake_seconds": 1.191168,
+        "finish_utc": "2026-11-27T22:06:19.952+00:00",
+        "launch_utc": "2026-11-27T22:06:18.761+00:00",
+        "peak_rss_bytes": 64339968,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 600,
+        "process_cpu_seconds": 0.855058,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 96,
+          "path": "results/cribmove_1959_20261127/generated/K24/EN1-W4/worker.log",
+          "sha256": "c2cd468136043ba4083441f0d9a6982997a2320c62ef867809809ddeec99db06"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 0.000418,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 0.001882,
+        "search_start_cpu": 0.818881,
+        "shape": {
+          "engine": "crib-closure",
+          "initial_conflict": "A crib board requires a glyph at two slots"
+        },
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 0,
+          "restarts": 0
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-27T22:06:19.674+00:00",
+        "witness_count": 0
+      },
+      "reencrypted_messages": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "EN1-shuffle": {
+      "budget_cpu_seconds": 600,
+      "input": {
+        "bytes": 12799,
+        "path": "results/cribmove_1959_20261127/generated/K24/EN1-shuffle/input.json",
+        "sha256": "bad9a4afaa11fda0f7e5ac38323a94dbd39432f88ac981a2f7eec577bd40d77b"
+      },
+      "process": {
+        "awake_seconds": 26.559992,
+        "finish_utc": "2026-11-27T22:06:46.518+00:00",
+        "launch_utc": "2026-11-27T22:06:19.958+00:00",
+        "peak_rss_bytes": 1794244608,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 600,
+        "process_cpu_seconds": 25.410828,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 96,
+          "path": "results/cribmove_1959_20261127/generated/K24/EN1-shuffle/worker.log",
+          "sha256": "c2cd468136043ba4083441f0d9a6982997a2320c62ef867809809ddeec99db06"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 1.874169,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 22.62633,
+        "search_start_cpu": 2.658394,
+        "shape": {
+          "cells": 918,
+          "clauses": 2893641,
+          "crib_move_pairs": 2936,
+          "engine": "lazy-move",
+          "grounded_optional_arc_cells": 77166,
+          "grounded_optional_arcs": 2858,
+          "known_cells": 107,
+          "known_space_edges": 22,
+          "transitions": 909,
+          "variables": 437813
+        },
+        "solver": {
+          "conflicts": 29346,
+          "decisions": 120550,
+          "propagations": 98900265,
+          "restarts": 1862
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-27T22:06:46.023+00:00",
+        "witness_count": 0
+      },
+      "reencrypted_messages": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "EN1-wrong-crib": {
+      "budget_cpu_seconds": 600,
+      "input": {
+        "bytes": 12796,
+        "path": "results/cribmove_1959_20261127/generated/K24/EN1-wrong-crib/input.json",
+        "sha256": "661606dc4e6193d682b5502aa3d9909e99821ae9bc11e414615559ade42d4210"
+      },
+      "process": {
+        "awake_seconds": 0.959479,
+        "finish_utc": "2026-11-27T22:06:20.922+00:00",
+        "launch_utc": "2026-11-27T22:06:19.963+00:00",
+        "peak_rss_bytes": 64258048,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 600,
+        "process_cpu_seconds": 0.808555,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 96,
+          "path": "results/cribmove_1959_20261127/generated/K24/EN1-wrong-crib/worker.log",
+          "sha256": "c2cd468136043ba4083441f0d9a6982997a2320c62ef867809809ddeec99db06"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 0.000429,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 0.000986,
+        "search_start_cpu": 0.777691,
+        "shape": {
+          "engine": "crib-closure",
+          "initial_conflict": "A crib board requires two glyphs at one slot"
+        },
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 0,
+          "restarts": 0
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-27T22:06:20.769+00:00",
+        "witness_count": 0
+      },
+      "reencrypted_messages": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "FI1-L1249": {
+      "budget_cpu_seconds": 600,
+      "input": {
+        "bytes": 12744,
+        "path": "results/cribmove_1959_20261127/generated/K24/FI1-L1249/input.json",
+        "sha256": "3950caf79bd93ee81ca5fed0019f5f64e166f1ea02c1b058a09e8aeb720c2d37"
+      },
+      "process": {
+        "awake_seconds": 1.108944,
+        "finish_utc": "2026-11-27T22:06:23.864+00:00",
+        "launch_utc": "2026-11-27T22:06:22.755+00:00",
+        "peak_rss_bytes": 64323584,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 600,
+        "process_cpu_seconds": 0.864342,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 96,
+          "path": "results/cribmove_1959_20261127/generated/K24/FI1-L1249/worker.log",
+          "sha256": "c2cd468136043ba4083441f0d9a6982997a2320c62ef867809809ddeec99db06"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 0.000442,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 0.002041,
+        "search_start_cpu": 0.828474,
+        "shape": {
+          "engine": "crib-closure",
+          "initial_conflict": "A crib board requires a glyph at two slots"
+        },
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 0,
+          "restarts": 0
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-27T22:06:23.607+00:00",
+        "witness_count": 0
+      },
+      "reencrypted_messages": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "FI1-W4": {
+      "budget_cpu_seconds": 600,
+      "input": {
+        "bytes": 12707,
+        "path": "results/cribmove_1959_20261127/generated/K24/FI1-W4/input.json",
+        "sha256": "9b4b288721741719ca231f5cb1fe4426dd4e900b82e66603a300506de600aa50"
+      },
+      "process": {
+        "awake_seconds": 1.132347,
+        "finish_utc": "2026-11-27T22:06:22.478+00:00",
+        "launch_utc": "2026-11-27T22:06:21.345+00:00",
+        "peak_rss_bytes": 64389120,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 600,
+        "process_cpu_seconds": 0.813242,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 96,
+          "path": "results/cribmove_1959_20261127/generated/K24/FI1-W4/worker.log",
+          "sha256": "c2cd468136043ba4083441f0d9a6982997a2320c62ef867809809ddeec99db06"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 0.000463,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 0.001896,
+        "search_start_cpu": 0.780539,
+        "shape": {
+          "engine": "crib-closure",
+          "initial_conflict": "A crib board requires a glyph at two slots"
+        },
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 0,
+          "restarts": 0
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-27T22:06:22.157+00:00",
+        "witness_count": 0
+      },
+      "reencrypted_messages": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "FI1-shuffle": {
+      "budget_cpu_seconds": 600,
+      "input": {
+        "bytes": 12714,
+        "path": "results/cribmove_1959_20261127/generated/K24/FI1-shuffle/input.json",
+        "sha256": "4ac6731c373e19e2f881d44038dd260d894bc85bc7c3dc49a7964767a9090f6e"
+      },
+      "process": {
+        "awake_seconds": 21.520784,
+        "finish_utc": "2026-11-27T22:06:45.704+00:00",
+        "launch_utc": "2026-11-27T22:06:24.183+00:00",
+        "peak_rss_bytes": 1542340608,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 600,
+        "process_cpu_seconds": 20.658309,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 96,
+          "path": "results/cribmove_1959_20261127/generated/K24/FI1-shuffle/worker.log",
+          "sha256": "c2cd468136043ba4083441f0d9a6982997a2320c62ef867809809ddeec99db06"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 1.726744,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 18.009095,
+        "search_start_cpu": 2.56368,
+        "shape": {
+          "cells": 918,
+          "clauses": 2623302,
+          "crib_move_pairs": 2877,
+          "engine": "lazy-move",
+          "grounded_optional_arc_cells": 55980,
+          "grounded_optional_arcs": 2799,
+          "known_cells": 107,
+          "known_space_edges": 14,
+          "transitions": 909,
+          "variables": 445321
+        },
+        "solver": {
+          "conflicts": 31690,
+          "decisions": 156819,
+          "propagations": 65034481,
+          "restarts": 2040
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-27T22:06:45.393+00:00",
+        "witness_count": 0
+      },
+      "reencrypted_messages": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "FI1-wrong-crib": {
+      "budget_cpu_seconds": 600,
+      "input": {
+        "bytes": 12724,
+        "path": "results/cribmove_1959_20261127/generated/K24/FI1-wrong-crib/input.json",
+        "sha256": "4f27a71ede3393ec6e53f2e2eb7db3504622a141956342819bef32b84606e2df"
+      },
+      "process": {
+        "awake_seconds": 1.1564,
+        "finish_utc": "2026-11-27T22:06:47.260+00:00",
+        "launch_utc": "2026-11-27T22:06:46.104+00:00",
+        "peak_rss_bytes": 64258048,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 600,
+        "process_cpu_seconds": 0.83845,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 96,
+          "path": "results/cribmove_1959_20261127/generated/K24/FI1-wrong-crib/worker.log",
+          "sha256": "c2cd468136043ba4083441f0d9a6982997a2320c62ef867809809ddeec99db06"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 0.000422,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 0.000865,
+        "search_start_cpu": 0.807542,
+        "shape": {
+          "engine": "crib-closure",
+          "initial_conflict": "A crib board requires two glyphs at one slot"
+        },
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 0,
+          "restarts": 0
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-27T22:06:46.938+00:00",
+        "witness_count": 0
+      },
+      "reencrypted_messages": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    }
+  },
+  "free_bytes": 113049600000,
+  "k": 24,
+  "quiet": true,
+  "status": "QUIET",
+  "utc": "2026-11-27T22:06:47.263+00:00"
+}

@@ -4,7 +4,7 @@ Use the macOS Python 3.12 environment in `~/eyeloop/venv`, the `python-sat` vers
 
 The intake verifies the four synthetic answers and all 16 plant/control packets against the immutable step-1956 manifest. It rebuilds the native guard and replays the archived Python model from `2dbc73090` on EN1 and FI1. Use the exact named generated files in that manifest. The predecessor's reproduction instructions regenerate those files if needed. The fresh generator uses the four pinned Gutenberg editions, the lengths and opening tree from the framing metadata, and the `FRESH_SEEDS.json` draw. The solver receives each packet's glyphs, labelled sites and opening prefix. The rest of the planted answer stays in evaluator storage, and fresh witness hashes are recorded before character scoring.
 
-In a separate run workspace, pair the start timestamp in `cm1959_intake.py` with the new UTC start for its intake. Run the archived validation and the ladder with the recorded source, crib and seed pins. The original execution sequence was
+The original execution sequence was
 
 ```sh
 ~/eyeloop/venv/bin/python -B scripts/cm1959_intake.py
@@ -16,4 +16,25 @@ In a separate run workspace, pair the start timestamp in `cm1959_intake.py` with
 ~/eyeloop/venv/bin/python -B scripts/cm1959_run.py experiment
 ```
 
-For a replay, retain the original committed seeds and regenerate the practice inputs from the pinned predecessor packets using `make_case`. Identify the selected rung from `LADDER_DECISION.json` to regenerate the fresh packets using `cm1959_fresh.generate`. The tracked stage and result receipts contain the input and witness hashes. A separate replay-class search blocks the named plaintext of the first witness. Its exhaustion proves one named replay class even if two legal keys in that class were possible.
+To replay the selected English case in a new ignored directory, regenerate its solver input directly and verify the historical digest before running it. This bypasses the original run's expired awake clock and preserves its receipts.
+
+```sh
+PYTHONPATH=scripts ~/eyeloop/venv/bin/python -B - <<'PYCODE'
+from cm1959_intake import OUT, WORK, paths
+from cm1959_run import FREEZE, make_case, run_batch, spec
+from ft1578_runtime import ROOT, awake, environment, read, verify
+import mf1956_run
+
+environment(WORK)
+paths()
+if not mf1956_run.LAUNCHER.exists() or not (WORK / "mf1956_vm.dylib").exists():
+    mf1956_run.compile_guard()
+k = read(OUT / "LADDER_DECISION.json")["k"]
+packet = make_case(WORK / "rerun" / "EN1", "EN1", "plant", k)
+original = str((WORK / f"K{k:02}" / "EN1-plant" / "input.json").relative_to(ROOT))
+verify(read(FREEZE)["practice_inputs"][original], packet)
+print(run_batch([spec("EN1", packet, "first")], awake() + 900))
+PYCODE
+```
+
+For the fresh cohort, call `cm1959_fresh.generate(read(FREEZE), read(SEEDS)["seeds"], WORK / "rerun-fresh", k)` and compare each input with `FRESH_DRAWS.json` before replay. The tracked receipts contain the input and witness hashes. The replay-class search blocks the named plaintext of the first witness. Its exhaustion proves there is one named replay class.
