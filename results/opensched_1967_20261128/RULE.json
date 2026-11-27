@@ -1,0 +1,671 @@
+{
+  "arms": [
+    "EN12",
+    "FI12",
+    "FI16"
+  ],
+  "awake_seconds": 422.579,
+  "caps": {
+    "awake_seconds": 10800,
+    "cpu_seconds_for_entire_eye_stage": 1800,
+    "cpu_seconds_per_sheet_all_counts": 120,
+    "eye_cpu_seconds_per_arm_clock": 199.0,
+    "fit_cpu_seconds_per_sheet_arm_clock": 13.0,
+    "workers": 1
+  },
+  "cases": {
+    "controls": "W4 legacy step 1961 protected profile; L1249 uses independent legal letter rows on the same generator\u2019s synthetic source, matching the opening tree, lengths and zero doubles. Measure literal retention of synthetic window signatures. Legacy controls are not sourced from the length prior.",
+    "controls_per_family": 8,
+    "plants_per_language": 4,
+    "toy_decks": 36,
+    "toy_seed": 4157660288605123985
+  },
+  "count": "Exact DFS on the space-history tree with memoized independent child factors and prefix-only baseline. Pack score-bin counts as arbitrary-precision polynomials with carry-free digits. Rank by increasing cost, then DFS edge order (continue all first, then sorted glyph labels), then ascending compatible first-child score, then Cartesian order with last child varying fastest. Handoff glyph labels are canonicalized by one body-major scan before any ranking, on practice and Eyes. Exact rational 50/90 thresholds.",
+  "equalities": "Report same glyph at same clock under equal histories and every pair whose reader offsets from space match because their glyphs are pinned by a space elsewhere in their own anchor, including space itself.",
+  "eye": {
+    "frozen_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+    "input_receipt": "results/newclass_1957_20261127/EYE_ACCESS.json",
+    "path": "data/derived/trigrams.csv",
+    "prior_commit": "9982ebdf2"
+  },
+  "filter": "Exact necessary tests: word caps and no empty words; identical glyph-prefix nodes share the space bit. Bodies with identical previous space clocks form an anchor. At each clock the space subset is empty or exactly one entire observed glyph class. Within that anchor (including reads that leave it), a glyph cannot occur at neighboring ages, and cannot be named space at two different ages. No constraints between anchor coordinates or common hidden move are fitted. After a space, its descendant anchor starts fresh for purposes of this relaxation.",
+  "framing": "Drop one frame per body. Start at first body letter with zero completed letters. Include k cells; allow last word to be cut at k. Report offsets zero-based.",
+  "geometry": {
+    "forks": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "windows": [
+      [
+        0,
+        52,
+        2,
+        64,
+        25
+      ],
+      [
+        1,
+        28,
+        2,
+        33,
+        28
+      ],
+      [
+        1,
+        31,
+        2,
+        71,
+        25
+      ],
+      [
+        1,
+        59,
+        2,
+        69,
+        27
+      ],
+      [
+        1,
+        61,
+        2,
+        36,
+        25
+      ],
+      [
+        4,
+        62,
+        6,
+        71,
+        28
+      ],
+      [
+        4,
+        62,
+        7,
+        74,
+        28
+      ],
+      [
+        4,
+        62,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        56,
+        8,
+        57,
+        33
+      ],
+      [
+        6,
+        67,
+        7,
+        70,
+        34
+      ],
+      [
+        6,
+        67,
+        8,
+        68,
+        30
+      ],
+      [
+        6,
+        70,
+        8,
+        71,
+        28
+      ],
+      [
+        6,
+        71,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        81,
+        7,
+        84,
+        26
+      ],
+      [
+        7,
+        33,
+        8,
+        32,
+        33
+      ],
+      [
+        7,
+        67,
+        8,
+        65,
+        33
+      ],
+      [
+        7,
+        73,
+        8,
+        71,
+        28
+      ],
+      [
+        7,
+        74,
+        8,
+        72,
+        28
+      ]
+    ]
+  },
+  "k": [
+    12,
+    18,
+    24
+  ],
+  "law": "Fixed reset and injective fixed readers, cyclically nonadjacent in 83 slots. Read then advance left once; only space then applies a fixed 16-slot derangement.",
+  "owned": [
+    "scripts/os1967_*.py",
+    "results/opensched_1967_20261128/",
+    "notes/OPENSCHED_20261128.md",
+    "notes/EYE_FACTS.md fact 156",
+    "notes/pending/step1967_IDEAS_ROWS.md"
+  ],
+  "pins": {
+    "data/reference_texts/kalevala_english_pg5186.txt": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+    "data/reference_texts/kalevala_finnish_pg7000.txt": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+    "results/markedcards_1961_20261128/RULE.json": "c2768a535f0c968a651bb5dbc6f590fc03b8dfaa894b4ca79e973a950fad8cb9",
+    "results/opensched_1967_20261128/PROOF.md": "337878e1a6e9977f948b08eb3874abbff0e5e3cb14afdd6cd9d1eb3839437c22",
+    "results/spacereset_1964_20261128/EYE_ACCESS.json": "f315ff0a855f71379e9b941642ad62c72c00a0010d65839dc880e40793f06fb6",
+    "scripts/cz1759_model.py": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c",
+    "scripts/el1774_model.py": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b",
+    "scripts/fm1577_common.py": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe",
+    "scripts/mk1961_practice.py": "53345ed220a39751640dcc56ccfef5162e8fea7e122089c55be2ad5c5f9a24b7",
+    "scripts/nc1957_decks.py": "cb5c1675545cb89f62751765cda7a56c8e5500a60bf0bd6687ba49b88d0ae1e5",
+    "scripts/nc1957_geometry.py": "a53bc12a880797e868830440f9ebc10b1810447e95fadefcfc1b166d52cde630",
+    "scripts/nc1957_model.py": "57f36acde7cdabbd672847f829f2a2e1f56c330843992e30fad5ef33a2f55a19",
+    "scripts/nc1957_run.py": "e41136ea15cc2917c1a62ceee0a3627bf1b82b86f4ceb91175043ca732e1f81e",
+    "scripts/nj1775_model.py": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239",
+    "scripts/os1967_cases.py": "1091c2c25114f820feacff3154248d9e4051fa28b6e21dc08c9f2a25c36e0d80",
+    "scripts/os1967_filter.py": "349debf82eeb437677fac4ba36d131bbd4f79a3de301b935b51502efe2e290c1",
+    "scripts/os1967_handoff.py": "fc29622ce8f7ef028e8dca54fcd2e954b3be9a5c7964e036d0e9bc6be58e5050",
+    "scripts/os1967_run.py": "27b44e6c096a4e7c68a2b3901536932f5d1c47c0033bc3a69407fe1ce1c8c84d",
+    "scripts/os1967_toys.py": "a7e6737cb6b9bac76820c014a9d3e04fd004b1b8d196adea9b1955ce57bca051",
+    "scripts/ra1941_model.py": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+  },
+  "prior": {
+    "EN12": {
+      "costs": [
+        [
+          0,
+          null
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "raw_lengths": [
+        4214,
+        20006,
+        31997,
+        26389,
+        18018,
+        15787,
+        12558,
+        6492,
+        4205,
+        1352,
+        1149,
+        627
+      ],
+      "tokens": 142877
+    },
+    "FI12": {
+      "costs": [
+        [
+          0,
+          null
+        ],
+        [
+          0,
+          31
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "raw_lengths": [
+        65,
+        3095,
+        2383,
+        7414,
+        12811,
+        13856,
+        7062,
+        5813,
+        3932,
+        5744,
+        4023,
+        1445
+      ],
+      "tokens": 68501
+    },
+    "FI16": {
+      "costs": [
+        [
+          0,
+          null
+        ],
+        [
+          0,
+          31
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "raw_lengths": [
+        65,
+        3095,
+        2383,
+        7414,
+        12811,
+        13856,
+        7062,
+        5813,
+        3932,
+        5744,
+        4023,
+        1445,
+        286,
+        164,
+        241,
+        111
+      ],
+      "tokens": 68501
+    }
+  },
+  "prior_eye_exposure": "Published opening tree, lengths, windows and facts through 155; the new schedule census is unexamined. This is a structural necessary-condition screen without letter guesses or Eye key fitting.",
+  "prior_rule": "Public Kalevala EN/FI within Gutenberg markers, lowercase NFKD, remove combining marks, use maximal ASCII letter tokens. Add one per admitted length. Truncate to the arm before computing age-conditional stop/stay. Convert hazards to nearest integer base-0.8 log costs. Count costs once per distinct glyph-prefix node. Normalize to the word-constrained prefix tree with no extra glyph constraints; present count and prior-mass ratios.",
+  "raw_eye_reads": 0,
+  "reading_rule": "Zero complete schedules exactly excludes within the model and length range regardless of control performance. Positive counts size a portfolio; call exploratory support only if both control families have at least six exact zeros among eight at that k. Capped is unknown and never a zero. Report less than tenfold count or prior mass cuts.",
+  "runtime": {
+    "ortools": "9.15.6755",
+    "python": "3.12.15"
+  },
+  "seeds": {
+    "EN": [
+      18145742748664182597,
+      13616321797849534950,
+      1121149875639101066,
+      13434786110094337711
+    ],
+    "FI": [
+      5719367086469584882,
+      15763868396044185641,
+      11358633869903816357,
+      11618197379814689746
+    ],
+    "L1249": [
+      14123156792130865597,
+      16414607243271769236,
+      11081031768208270319,
+      9872198955873179755,
+      17941064338033831534,
+      15896507857717219421,
+      10513047475096701761,
+      17660774462107653054
+    ],
+    "W4": [
+      2049942492515283634,
+      11092242953253597981,
+      5078911772939599765,
+      414505860985281339,
+      14668051296282219397,
+      6062803694351805871,
+      11752699783881294148,
+      17234435850257237215
+    ]
+  },
+  "stage_process_cpu_seconds": 1.064649,
+  "status": "FROZEN_BEFORE_SYNTHETIC_AND_EYE",
+  "utc": "2026-11-27T23:12:09.573+00:00"
+}
