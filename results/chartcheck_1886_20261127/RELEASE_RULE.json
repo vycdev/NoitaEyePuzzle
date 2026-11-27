@@ -1,0 +1,46 @@
+{
+  "adopted": true,
+  "adopted_weights": [
+    0.125,
+    0.25
+  ],
+  "adoption_rule": "Both higher tie-aware accuracy and lower mean log loss than uniform on eligible held-out decks.",
+  "distance_cap": 12,
+  "fit": {
+    "bytes": 11347,
+    "path": "results/chartcheck_1886_20261127/FITTED_RULE.json",
+    "sha256": "8b34dadf4eda3f708341c17bf49a2fab619bff97ac97bdbd5c3d4793d5e08eff"
+  },
+  "holdout": {
+    "all_conflict_accuracy": 0.15,
+    "conflicts": 20,
+    "correct_credit": 3.0,
+    "eligible": 8,
+    "mean_log_loss": 2.348509859159552,
+    "mean_probability_at_truth": 0.20014995740901856,
+    "tie_aware_accuracy": 0.375
+  },
+  "holdout_uniform": {
+    "all_conflict_accuracy": 0.0646143648018648,
+    "conflicts": 20,
+    "correct_credit": 1.2922872960372962,
+    "eligible": 8,
+    "mean_log_loss": 2.787322409538497,
+    "mean_probability_at_truth": 0.16153591200466202,
+    "tie_aware_accuracy": 0.16153591200466202
+  },
+  "scheme": "exp(-w_edge * capped_edge_distance - w_arrow * capped_arrow_distance)",
+  "scope": "Conditional on one false pair, included among the single chart releases",
+  "split_salt": "cc1886/v1/position-holdout",
+  "trained_weights": [
+    0.125,
+    0.25
+  ],
+  "weight_grid": [
+    0,
+    0.125,
+    0.25,
+    0.5,
+    1
+  ]
+}
