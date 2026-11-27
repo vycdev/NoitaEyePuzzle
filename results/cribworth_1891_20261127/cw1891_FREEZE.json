@@ -1,0 +1,107 @@
+{
+  "archived_read_separation": "Compare 10 keyed natural arms from 1876/1887 with rank concordance (read-versus-miss order, ties half), overall and within Finnish. Archived glyph shuffles have no planted-key row support and use a different shuffle construction. Do not include gated 360 arms.",
+  "awake_seconds": 418.323,
+  "code": [
+    {
+      "bytes": 8063,
+      "path": "scripts/cw1891_intake.py",
+      "sha256": "5a5738b6897aa6e4702b9ee438c0c12ee567a9b5f803bdc08791d641360cacb5"
+    },
+    {
+      "bytes": 7592,
+      "path": "scripts/cw1891_metrics.py",
+      "sha256": "e92bd37ac8b85c185968fc533dcfbb4d34b50e2297122c3823a2135b6e31e761"
+    },
+    {
+      "bytes": 7562,
+      "path": "scripts/cw1891_precheck.py",
+      "sha256": "fe1980dd4ff326255c1980c6faaaf1c8d5564c77b131d884e452dbc216bba54f"
+    },
+    {
+      "bytes": 16495,
+      "path": "scripts/cw1891_run.py",
+      "sha256": "129e55c89c0d0eadb9a0d142f96bc92648243e7b48f432032f8b580ba65c4a9d"
+    }
+  ],
+  "cohort": {
+    "EN0": "English",
+    "EN1": "English",
+    "FA": "Finnish",
+    "FB": "Finnish",
+    "FI0": "Finnish"
+  },
+  "comparisons": "Sweep every integer dose from zero to the full design length. Report any first crossing over 600 as outside the primary grid. Compare per-deck curves with their own random medians. For each language compare the pointwise median curve with the median of per-deck medians. Lower is better for zero-row counts.",
+  "controls": "Required 1876 and FA480 count replay, 45 planted message round trips, 918 Eye classes, 42/85/110 legacy crib cells, no-double matched letter shuffles.",
+  "dependencies": [
+    {
+      "bytes": 22448,
+      "path": "scripts/ctw1873_practice.py",
+      "sha256": "8bafd0c7ed143da6f53583b4fcc85511d995ffd8f2ff1ee3517a2f4942a789c2"
+    },
+    {
+      "bytes": 13672,
+      "path": "scripts/cr1768_geometry.py",
+      "sha256": "f85a89add1c4c94b69b339c2c29344305b1e69a1ed6e101d43d3c12a63b51af8"
+    },
+    {
+      "bytes": 4795,
+      "path": "scripts/fs1883_geometry.py",
+      "sha256": "7383c4786349cc32a577eee60f8b63786ae5865a19c91aee055c3a922dfa38da"
+    }
+  ],
+  "displayed_doses": [
+    10,
+    25,
+    50,
+    100,
+    200,
+    300,
+    400,
+    600
+  ],
+  "eye_transfer": "Use the exact opening closure from revised Eye supply as primary. Multiply the Eye structural pair count by the language median of the matched practice ratio distinct letter pairs / structural pairs at each design and integer dose. Report first crossings without rounding the estimates and deck-level sensitivity ranges. A separate optimistic count assumes all 148 retained trimmed-window edges true. Keep post-fork ties retractable.",
+  "intake": {
+    "bytes": 22319,
+    "path": "results/cribworth_1891_20261127/cw1891_INTAKE.json",
+    "sha256": "3d9387bb794d6cad9d174c8ac2e74bfd7d88ce0cc6e2f6775557c1c6d8b40dd3"
+  },
+  "placement": {
+    "post_fork_blocks": "For each message start one cell after its deepest first-difference position. Grow equally by relative depth then standard message index.",
+    "shortest_first": "Sort by full body length then standard message index. Charge whole messages by length and then charge the next prefix by length.",
+    "tree_prefixes": "Visit depth then message index. Charge once per shared reset opening class and extend every surviving branch in parallel."
+  },
+  "precheck": {
+    "bytes": 2145,
+    "path": "results/cribworth_1891_20261127/cw1891_STAGE0.json",
+    "sha256": "8bf430695e941a006596b14811a0f2101a18df45b86c563ab7e6cbcfd85f8f12"
+  },
+  "propagation": "Close each new practice allocation through glyph-derived opening classes and the deck's trimmed-window edges. All those practice links were verified true at intake. Archived measurements use their exact masks. Also keep the historical window-only one-hop reference medians for comparison.",
+  "quotas": [
+    360,
+    480,
+    600
+  ],
+  "random_draws_per_deck_and_quota": 20,
+  "random_prefix_seeds": "1873 seed(tag.lower(), f'cp1876/random/N{quota}/{i}') for i=0..19",
+  "random_rule": {
+    "bytes": 1519,
+    "path": "results/copypilot_1876_20261126/cp1876_ALLOCATION_RULE.json",
+    "sha256": "e4b3cea4e0f7d51856ce482ec616d583165e5b62a48f5b2f56235579ad13e95b"
+  },
+  "remaining_awake_seconds": 6781.677,
+  "row_support": "Count any row with a nonterminal application, including identity rows because another move there can change replay. Exclude rows never applied before a glyph.",
+  "scope": "Opened synthetic W4 practice puzzles",
+  "shuffle": "One control per deck, matched ciphertext geometry/masks, same per-message letter counts and same hard and window equality classes. For each class multiplicity signature, try 30 seeded swaps per class, refusing any adjacent double or changed first-fork difference. Practice metrics use shuffled letters in the same fixed geometry.",
+  "status": "FROZEN_BEFORE_MEASUREMENT",
+  "units": {
+    "adjacent_uses": "All physical occurrences with both adjacent cells fixed.",
+    "cells": "All fixed cells, including the closure, counted once per physical position.",
+    "distinct_pairs": "Unique ordered letter pairs with both neighboring cells fixed, no cross-message pair.",
+    "min_adjacent_uses": "Minimum both-cell exposure over letters occurring before a next glyph.",
+    "min_first_uses": "Minimum first-cell-only exposure over the same rows.",
+    "structural_pairs": "Unique ordered pairs of fixed adjacent cell-class IDs.",
+    "zero_adjacent_rows": "Number of those move rows with zero both-cell exposure.",
+    "zero_first_rows": "Number of those rows with zero first-cell exposure."
+  },
+  "utc": "2026-11-27T03:20:10.323+00:00"
+}
