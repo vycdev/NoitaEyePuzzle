@@ -1,3 +1,24 @@
+<!-- BEGIN_JOINTL_1906 -->
+## Daily summary — November 27, 2026 UTC, step 1906
+
+We tested whether combining moves from nineteen earlier guesses could read two difficult Finnish practice puzzles.
+Both missed, and the new reader recovered every letter on one of four puzzles at six hundred supplied letters.
+The earlier sealed test had read two of the same four puzzles, and this run ruled out a key for the shuffled comparison.
+Checking the planted answers showed that the combined lists still lacked several moves needed to reproduce the messages.
+The test left the shorter reading trial closed, and the next experiment can try to generate the missing moves from the clues.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1906-PORT / 1 | Check that one solver can select several legal L1249 moves at once and preserve exact deck replay. | PASS. Eighty exhaustive comparisons, singleton replay and a coupled two-row recovery passed. The original W4 solver also reproduced the FA-480 witness. [Checks](../results/jointl_1906_20261127/stage1.json) |
+| 1906-RECALL / 1 | Release the six highest-ranked rows within their 19-start menus, widening to ten after a keyless proof. | NOTHING for S2 or S3. S2 proved keyless twice and missed four replay-equivalent moves. S3 proved keyless at six and capped at ten. [Pilot](../results/jointl_1906_20261127/stage2.json) |
+| 1906-PANEL / 1 | Read at least three of four decks at 600 supplied letters with no legal shuffle key. | MISS. S4 read 1,027/1,027 with nine exact replays. S1 missed, the shuffle proved keyless and the 480 trial stayed closed. [Report](JOINTL_20261127.md) |
+
+| Date and step | Solver and supply | Result and budget |
+| --- | --- | --- |
+| 2026-11-27 · 1906 | `jl1906-v1 / jm1896`, 19-start union of L1249 moves, 600/1,027 letters and 27 sites supplied | Opened 1/4, zero gate credit. Nominal 1,200 CPU s per arm and 2,428.55 solver CPU s measured. [Tracked number](../results/jointl_1906_20261127/tracked_row.json) |
+
+<!-- END_JOINTL_1906 -->
+
 <!-- BEGIN_SHORTMSG_1900 -->
 ## Daily summary — November 27, 2026 UTC, step 1900
 
@@ -38004,3 +38025,25 @@ The six-slot arc makes cards travel steadily between visits to the arc, while th
 | Date / Tier / ID | Hypothesis and test | Result |
 | --- | --- | --- |
 | 2026-11-27 / Tier 1 / ARCBAND1904 | Under a common reset, distinct width-four rows confined to a six-slot arc may produce a cross-body equality excess at gaps 80–86 over both seven-clock flanks. Test the exact opening and 18-window geometry on fresh plants and matched controls, then take one frozen Eye reading if powered. | **EXPLORATORY flag.** Arc 5/10 English and 2/10 Finnish, distinct L1249 1/10 and 1/10, distinct W4 0/10 and 0/10, body relabel 1/10 and 0/10. The Eye score is at the 96.50th percentile (upper-tail p=.0355, 1,999 draws). The 27-symbol distinct-row bound is 762.12 bits with sites withheld. Fact 138. [Report](ARCBAND_20261127.md) |
+
+<!-- Folded in step 1906 · notes/pending/step1905_IDEAS_ROWS.md · 8e91308e92499ce7ad836f9ebd956a9b8df24eb4e117a82c34edc8f035c9e6bb -->
+
+# Step 1905 · Tier 1 handoff
+
+The six-slot arc solver recovered both held-out practice texts with 600 letters and known reader sites, and it ruled out all four matched controls. The English trial ran out of time at 150 letters, so there is still no demonstration that an opening crib can read these decks.
+
+| Date / Tier / ID | Hypothesis and test | Result |
+| --- | --- | --- |
+| 2026-11-27 / Tier 1 / ARCSOLVE1905-CIRCUIT | Replace 77 fixed-motion slots with reset and earlier-exit references, and fit 27 distinct W4 rows in the shared six-slot arc. Verify with independent exhaustive toys and a supplied-key full-size deck. | **PASS for correctness.** Eight toys agreed across 147,168 tested anchor keys. The supplied key replayed 1,027 letters across nine messages without a crib. [Checks](../results/arcsolve_1905_20261127/as1905_STAGE1.json) |
+| 2026-11-27 / Tier 1 / ARCSOLVE1905-LADDER | Freeze one exact reader before testing spread and opening cribs. Repeat the lowest shared passing rung with reader sites hidden. | **PARTIAL.** 600 known letters and sites gave 2/2 exact reads. At 150, Finnish read exactly and English capped. Hidden sites at 600 gave 1/2 qualifying reads with 1,026/1,027 correct. Opening and zero stayed closed. [Development](../results/arcsolve_1905_20261127/as1905_STAGE2.json) |
+| 2026-11-27 / Tier 1 / ARCSOLVE1905-CONTROLS | At the lowest shared passing development rung, read both fresh arc plants while matched distinct W4 and glyph relabels yield no arc key. | **PASS at 600 only.** Held-out 1,024/1,027 English and 1,027/1,027 Finnish with exact replay and certified differences. Both W4 and both shuffles proved keyless before SAT. No sealed gate or Eye read. [Report](ARCSOLVE_20261127.md) · [Held-out](../results/arcsolve_1905_20261127/as1905_STAGE3.json) |
+
+<!-- Folded in step 1906 · notes/pending/step1907_IDEAS_ROWS.md · f72c9736c8e3ad2e4f8dfbb280fd58f2ada3f4300aefc4f9ef0ee4753ea226bf -->
+
+# Step 1907 · Tier 1 rows
+
+The score maximizes a cross-body glyph-return contrast over 574 jump-length templates. The Eyes fell below the translated three-cycle cutoff and no readable text appeared.
+
+| Date / tier / idea | Prediction and test | Result |
+| --- | --- | --- |
+| 2026-11-27 / Tier 1 / STENCIL1907 | One common oriented three-cycle shifted per letter may concentrate cross-body glyph returns at sums of its own jumps. Maximize an opportunity-normalized contrast over all shapes after excluding rigid-travel residues. | **UNCLEAR.** Stencil 6/10 English and 7/10 Finnish, L1249 0/10 English and 0/10 Finnish, W4 0/10 English and 0/10 Finnish, Row relabel 0/10 English and 0/10 Finnish. The frozen Eye score was **0.468253826** at the **84.29th percentile** of 1,999 geometry-preserving relabels (upper-tail **p = 0.1575**). Leave this stencil off the current solver shortlist. The exploratory result leaves legal keys possible. [Report](STENCIL_20261127.md) |

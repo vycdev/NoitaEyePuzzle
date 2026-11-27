@@ -1,9 +1,0 @@
-# Step 1905 · Tier 1 handoff
-
-The six-slot arc solver recovered both held-out practice texts with 600 letters and known reader sites, and it ruled out all four matched controls. The English trial ran out of time at 150 letters, so there is still no demonstration that an opening crib can read these decks.
-
-| Date / Tier / ID | Hypothesis and test | Result |
-| --- | --- | --- |
-| 2026-11-27 / Tier 1 / ARCSOLVE1905-CIRCUIT | Replace 77 fixed-motion slots with reset and earlier-exit references, and fit 27 distinct W4 rows in the shared six-slot arc. Verify with independent exhaustive toys and a supplied-key full-size deck. | **PASS for correctness.** Eight toys agreed across 147,168 tested anchor keys. The supplied key replayed 1,027 letters across nine messages without a crib. [Checks](../../results/arcsolve_1905_20261127/as1905_STAGE1.json) |
-| 2026-11-27 / Tier 1 / ARCSOLVE1905-LADDER | Freeze one exact reader before testing spread and opening cribs. Repeat the lowest shared passing rung with reader sites hidden. | **PARTIAL.** 600 known letters and sites gave 2/2 exact reads. At 150, Finnish read exactly and English capped. Hidden sites at 600 gave 1/2 qualifying reads with 1,026/1,027 correct. Opening and zero stayed closed. [Development](../../results/arcsolve_1905_20261127/as1905_STAGE2.json) |
-| 2026-11-27 / Tier 1 / ARCSOLVE1905-CONTROLS | At the lowest shared passing development rung, read both fresh arc plants while matched distinct W4 and glyph relabels yield no arc key. | **PASS at 600 only.** Held-out 1,024/1,027 English and 1,027/1,027 Finnish with exact replay and certified differences. Both W4 and both shuffles proved keyless before SAT. No sealed gate or Eye read. [Report](../ARCSOLVE_20261127.md) · [Held-out](../../results/arcsolve_1905_20261127/as1905_STAGE3.json) |
