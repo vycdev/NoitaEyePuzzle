@@ -1,0 +1,488 @@
+{
+  "attempts_cap": 200,
+  "awake_seconds": 180.472,
+  "cases": 20,
+  "control_profiles": {
+    "Separator16": [
+      [
+        19570025,
+        19570045
+      ],
+      [
+        12758796792665539835,
+        11747741825442203680
+      ]
+    ],
+    "W4": [
+      [
+        19570024,
+        19570044
+      ],
+      [
+        1612615905708869274,
+        17731707661205000124
+      ]
+    ]
+  },
+  "controls": "20 matched W4, Separator16 and terminal-redraw decks. W4 and Separator16 reuse the 1957 geometry recipe and get fresh resets and background ranks. Terminal redraw keeps each prefix and samples uniformly over 83 names excluding the predecessor, constrained by the endpoint equality pattern within every protected span and its one-cell halo. All 18 listed windows, exact fork depths and no doubles must survive.",
+  "cpu_seconds": 0.091937,
+  "exact_chance": "Poisson-binomial tail under independent uniform choices from each discovery list (1/list length). Also report exact conditional terminal-domain tails and an inclusive add-one Monte Carlo upper tail for the maximum match count over the variants.",
+  "eye_decision": "Best variant by smallest discovery-list tail, ties in frozen variant order. Any mismatch excludes that variant as a universal rule. Partial matches are notable only at the Bonferroni bar and matched family tail <= family alpha. A full match is an exploratory framing flag subject to those same two reference bars.",
+  "family_alpha": "1/100",
+  "framing": "Strip one frame glyph. The last body glyph is the observed trailer.",
+  "geometry": {
+    "forks": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "windows": [
+      [
+        0,
+        52,
+        2,
+        64,
+        25
+      ],
+      [
+        1,
+        28,
+        2,
+        33,
+        28
+      ],
+      [
+        1,
+        31,
+        2,
+        71,
+        25
+      ],
+      [
+        1,
+        59,
+        2,
+        69,
+        27
+      ],
+      [
+        1,
+        61,
+        2,
+        36,
+        25
+      ],
+      [
+        4,
+        62,
+        6,
+        71,
+        28
+      ],
+      [
+        4,
+        62,
+        7,
+        74,
+        28
+      ],
+      [
+        4,
+        62,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        56,
+        8,
+        57,
+        33
+      ],
+      [
+        6,
+        67,
+        7,
+        70,
+        34
+      ],
+      [
+        6,
+        67,
+        8,
+        68,
+        30
+      ],
+      [
+        6,
+        70,
+        8,
+        71,
+        28
+      ],
+      [
+        6,
+        71,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        81,
+        7,
+        84,
+        26
+      ],
+      [
+        7,
+        33,
+        8,
+        32,
+        33
+      ],
+      [
+        7,
+        67,
+        8,
+        65,
+        33
+      ],
+      [
+        7,
+        73,
+        8,
+        71,
+        28
+      ],
+      [
+        7,
+        74,
+        8,
+        72,
+        28
+      ]
+    ]
+  },
+  "input": {
+    "frozen_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+    "input_receipt": "results/newclass_1957_20261127/EYE_ACCESS.json",
+    "path": "data/derived/trigrams.csv",
+    "prior_commit": "9982ebdf2"
+  },
+  "min_plants_per_variant": 19,
+  "min_rejections_per_control_per_variant": 18,
+  "null_draws": 999,
+  "one_worker": true,
+  "per_variant_alpha": "1/200",
+  "plant_attempts_cap_per_body": 2000,
+  "plants": "Use fresh keyed rank payloads and frozen window templates. To test both interpretations on the same 20 decks, resample unprotected tails until their checksums coincide. Additionally use 100 unconditional supplied-key messages per variant and require exact replay.",
+  "raw_eye_reads": 0,
+  "rule": "Discovery order over the payload, excluding the predecessor glyph entirely. For physical zero-based payload positions i and f_i, use sum((i+offset)*(i-f_i)) modulo list length. An eligible body has length >=3 and a nonempty list; require 9 eligible bodies and 9/9.",
+  "seeds": {
+    "Separator16": [
+      3442448219507470585,
+      297892776906802690,
+      1968431427851301140,
+      17959615051844582815,
+      3025953941615417405,
+      3215923914795887547,
+      8881112160141212528,
+      3260752578349461994,
+      5035373663599618671,
+      13662904798024631075,
+      3180686564434893755,
+      8927591318730867770,
+      18320100293080608202,
+      13465946507826840726,
+      2577866386277256133,
+      10141739312875102091,
+      11558438550711057046,
+      1966099585917099921,
+      4520896136933410908,
+      10791319851794989184
+    ],
+    "W4": [
+      6405541577116211926,
+      5628866280833546648,
+      17556619287415748093,
+      10804142257784847018,
+      9917274519538244979,
+      2145095269960217321,
+      18101380809396187709,
+      2502633191143158574,
+      366404022250988335,
+      5657173305146253709,
+      2859948197037944164,
+      13427215922373845066,
+      12662738591617203115,
+      13835576181070137175,
+      16842491766500471455,
+      4356330247839662907,
+      1381174250522537138,
+      18205472973974588546,
+      6215761994941481394,
+      1548595394754373068
+    ],
+    "eye_draws": 3639491451229014285,
+    "known_key": 15175787758693290281,
+    "plant": [
+      5288767550602884608,
+      9238609468461296027,
+      275919938366986683,
+      14097194769369563177,
+      8758971612182476506,
+      5873695832002800266,
+      16826922808394265629,
+      18074939647945361434,
+      1467030726920517982,
+      1046615632368336466,
+      4883307660544525289,
+      17846902170364491466,
+      17067520305185207541,
+      1863542659891986928,
+      3771403433628751337,
+      5671055508482615792,
+      902711916294011808,
+      2757884054210890575,
+      7462474604745063962,
+      2001790767562833639
+    ],
+    "terminal-redraw": [
+      11732315023161217264,
+      2839338422800680433,
+      15323198855831771361,
+      17204561783394782250,
+      17645436543128902664,
+      8850058704091034226,
+      11420957554096883960,
+      2632369500107680246,
+      17230215166504233859,
+      9713245156099038910,
+      3829103449988908148,
+      7376355187197252963,
+      15952619488128144993,
+      2370742728875915194,
+      7924039801989125237,
+      6289243096705120641,
+      4234781755433130187,
+      4264655890956284050,
+      13699564099609299069,
+      5875548638370534462
+    ]
+  },
+  "source_hashes": {
+    "results/commtrim_1761_20261125/PROTOCOL.json": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a",
+    "results/newclass_1957_20261127/EYE_ACCESS.json": "00b25bc216e4553d573b2d30bb64e31bccb1ada3233d5449e3d78856d0612436",
+    "results/newclass_1957_20261127/SHORTLIST.md": "22845ba6e1a1777a134fd8d1d76993bbf12e8929d61da528b0cee7b7c7e78f2d",
+    "results/newclass_1957_20261127/STAGE1.json": "51261a93146d47c34a8e172e5986b919cfd824368cd7a3985cecd13448c18f90",
+    "results/newclass_1957_20261127/STAGE2.json": "253732810ec40399fec96b57b206765bd1a2eb341bb6995a1720004223bccf00",
+    "results/relabelwidth_1953_20261127/STAGE3.json": "f2662538c5fd5b23ab77a2f244ba40ffd2a9f6f6969c754cf042813553ea7021",
+    "scripts/cz1759_model.py": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c",
+    "scripts/el1774_model.py": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b",
+    "scripts/fm1577_common.py": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe",
+    "scripts/nc1957_decks.py": "cb5c1675545cb89f62751765cda7a56c8e5500a60bf0bd6687ba49b88d0ae1e5",
+    "scripts/nc1957_geometry.py": "a53bc12a880797e868830440f9ebc10b1810447e95fadefcfc1b166d52cde630",
+    "scripts/nc1957_model.py": "57f36acde7cdabbd672847f829f2a2e1f56c330843992e30fad5ef33a2f55a19",
+    "scripts/nc1957_run.py": "e41136ea15cc2917c1a62ceee0a3627bf1b82b86f4ceb91175043ca732e1f81e",
+    "scripts/nj1775_model.py": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239",
+    "scripts/ra1941_model.py": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7",
+    "scripts/tr1960_checker.py": "a263c054517a0df70828c40e87d2acd76de859fbdef3d930d225ee0a05430cbf",
+    "scripts/tr1960_run.py": "2f4e3d5d2d1d9e22a3715886943f1f7c8fc87010a5f4232f9f3d1c026dcdf7b4"
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-27T22:11:17.472+00:00",
+  "variants": {
+    "one-based": 2,
+    "zero-based": 1
+  }
+}
