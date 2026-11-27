@@ -14600,6 +14600,37 @@
           "path": "results/coreguide_1914_20261127/cg1914_TRACKED_ROW.json"
         }
       ]
+    },
+    {
+      "id": "sparse-w4-release-frames-1919",
+      "parent": "failed-assumption-w4-widening-1914",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Sparse replay frames for W4 release rounds",
+      "entryCondition": "Opened 83-card W4 practice decks with the 1914 masks and menus.",
+      "rule": "Rebuild held rows from their menus and released rows from every legal W4 move. Shrink the scoped failed-assumption core with exact rebuilds. Release at most four rows per round.",
+      "observed": "Sparse rebuilds did not produce a readable EN1-600 solution within the frozen budget. Four-row EN1 pilot scoped keyless in 93.46 CPU seconds. Eight-row pilot capped in 300.11 CPU seconds. The EN1 audit found 2 of 2 missing rows among 8 releases, for 100.0% recall and 25.0% precision. 6 released rows already had a replay-equivalent move. Both missing rows were free after round 2. The two completed cores recalled every missing row still held, with precision 2/26 and 1/22.",
+      "description": "Tests whether the smaller replay formula lets the 1914 release policy reach a legal reading.",
+      "limits": "Core deletions are bounded. The planted-schedule audit checks single-row substitutions. Opened practice decks carry zero owner-gate credit.",
+      "next": "Retest the frozen eight-row EN1 scope with one shared update for hidden letters to reduce the cost of encoding the unknown suffix.",
+      "evidence": [
+        {
+          "label": "Step 1919 report",
+          "path": "notes/SPARSEFRAME_20261127.md"
+        },
+        {
+          "label": "Sealed decisions",
+          "path": "results/sparseframe_1919_20261127/sf1919_DECISIONS.json"
+        },
+        {
+          "label": "Post-decision audit",
+          "path": "results/sparseframe_1919_20261127/sf1919_STAGE4.json"
+        },
+        {
+          "label": "Tracked number",
+          "path": "results/sparseframe_1919_20261127/sf1919_TRACKED_ROW.json"
+        }
+      ]
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",

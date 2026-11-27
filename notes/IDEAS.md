@@ -1,3 +1,76 @@
+<!-- BEGIN_SPARSEFRAME_1919 -->
+## Daily summary — November 27, 2026 UTC, step 1919
+
+We rebuilt the card puzzle after each change so that only opened lists could try every move allowed by the rules.
+The test with four lists open showed that those moves could not replay the English clues.
+The rebuilt solver stopped without a readable answer on the English practice deck.
+The matched shuffled puzzle reached the search limit before a key was found.
+The earlier Finnish reading reproduced during setup, and the shorter Finnish trials stayed closed.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1919-EXACT / 1 | Rebuild with listed moves for held rows and native W4 moves only for released rows. Compare with exhaustive puzzle keys and the old loop. | **PASS.** 50 matched toy verdicts, full-size true-key acceptance and wrong-move rejection. [Checks](../results/sparseframe_1919_20261127/sf1919_TOYS.json) |
+| 1919-EN / 1 | Read EN1 at 600 given letters with no replaying matched-shuffle key. | EN1 600 · Capped · 360 gated. Four-row pilot scoped keyless in 93.46 CPU s. [Report](SPARSEFRAME_20261127.md) |
+| 1919-RECALL / 1 | Audit released rows against the planted schedule after sealing all decisions. | The EN1 audit found 2 of 2 missing rows among 8 releases, for 100.0% recall and 25.0% precision. 6 released rows already had a replay-equivalent move. Both missing rows were free after round 2. The two completed cores recalled every missing row still held, with precision 2/26 and 1/22. [Audit](../results/sparseframe_1919_20261127/sf1919_STAGE4.json) |
+
+| UTC date / step | Solver and family | Given letters and result | Budget |
+| --- | --- | --- | --- |
+| 2026-11-27 / 1919 | sf1919-v1, W4 / wr1910-v1 / jm1896 | EN1 600 · Capped · 360 gated | 300 CPU s per fixed-set pilot, 2,000 CPU s per deck, 60 CPU s per deletion pass, 6,000 CPU s aggregate target. [Tracked number](../results/sparseframe_1919_20261127/sf1919_TRACKED_ROW.json) |
+
+<!-- END_SPARSEFRAME_1919 -->
+
+<!-- Folded in step 1919 · notes/pending/step1917_IDEAS_ROWS.md · dac13b01e12607fd9838442154255a45c7e28e5d117a01be3c4dd45104b8d0ed -->
+
+# Step 1917 · CLAMPDFS
+
+The lazy backtracker recovered every letter of a Finnish practice puzzle when it was given the starting deck and each row’s moved positions. With the starting deck alone it reached the time cap, so the 360-letter tests stayed closed.
+
+| Tier | ID | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 1 | 1917-CLAMPDFS-CHECK | A clamped starting deck supports complete lazy W4 search at 83 cards. Compare exact sets on 36 toys and replay the full-size supplied key. | PASS. 3,623 matching toy keys across 116,385 legal tuples, seven keyless toys, both injected negatives rejected. |
+| 1 | 1917-CLAMPDFS-P480 | Trace reads with the 104 moved positions supplied. | READ. FA-480 returned 1,027/1,027 and nine exact re-encryptions in 0.019595 CPU s, 184 trials, and all 83 starting slots. |
+| 1 | 1917-CLAMPDFS-D480 | Repeat with only the starting deck and readers supplied. Compare a random reset and a matched glyph shuffle. | Capped, unresolved at 1,200.000 CPU s and 419,224,904 arc trials. Random reset keyless in 0.003175 CPU s. Shuffle capped in 480.001 CPU s. |
+| 1 | 1917-CLAMPDFS-TRACKED | Opened feasibility rung, fewest known letters for three reads in four decks. | Unestablished, 360-letter stage closed. Zero owner-gate credit. |
+
+[Report](CLAMPDFS_20261127.md)
+
+NEXT: Search the moved-position sets implied by short FA-480 card routes before testing their permutations with the Arm P backtracker.
+
+<!-- Folded in step 1919 · notes/pending/step1920_IDEAS_ROWS.md · 9dcaba0e9acb7ce3996944f739f78f517fa8afe515827dcce9f9e0c8ca2ca677 -->
+
+# Step 1920 · POSINFER
+
+Short card routes narrowed one moved-position row substantially, but the FA-480 search stopped at the pilot cutoff without reading the practice puzzle. The random reset was ruled out, the matched shuffle reached its cap, and the 360-letter stage stayed closed.
+
+| Tier | ID | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 1 | 1920-POSINFER-CHECK | Compare position-set inference and the clamped solver with exhaustive enumeration, then inject supports at 83 cards. | PASS. 4,299 matching toy keys, 6 keyless toys, exact Arm P witness at 0.024054 CPU s and one wrong set rejected. |
+| 1 | 1920-POSINFER-GIVEN | Supply different numbers of real position sets to the frozen checker. | Six of six replays with 13 or 20 rows in 0.020–1.211 CPU s. All three six-row cases capped at 120 CPU s. |
+| 1 | 1920-POSINFER-480 | Infer all moved-position sets from the clamped reset with short routes and checked nogoods. | UNCLEAR. Pilot cap at 60.001 CPU s, 3,182 calls, 1,659 nogoods, five rows decided, 0/918 chronological reads. All 27/27 true sets survived. |
+| 1 | 1920-POSINFER-CONTROLS | Compare the seeded wrong reset and matched glyph shuffle. | Random reset keyless in 0.000056 CPU s. Shuffle capped, unresolved at 1200.010 CPU s. |
+| 1 | 1920-POSINFER-TRACKED | Find the fewest known letters for three reads in four planted cases with clamped resets. | Unestablished. 360-letter gate closed. Zero owner-gate credit. |
+
+[Report](POSINFER_20261127.md)
+
+NEXT: Project longer anchored card routes onto joint moved-position constraints and measure how much they shrink the large row domains on fresh synthetic decks.
+
+<!-- Folded in step 1919 · notes/pending/step1921_IDEAS_ROWS.md · f68e0c7b279884c746d1873dd37d92d8d4c7941894f9f0344b06c899fee7521a -->
+
+# Step 1921 · Tier 1 · 2026-11-27
+
+The archived menus covered 13 FA rows and 14 FB rows at 360 supplied letters, including the fixed row, but both oracle runs hit the 120 CPU-second cap with zero chronological reads. Both decks yielded readable Finnish and exact nine-message replays with the 20 most frequent mutable rows supplied, so the failed menu oracle kept the menu search closed.
+
+| Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| Archived all-row menus cover enough informative moved sets for clamped W4 at 360. | A supplied reset and the menu-covered true moved sets yield an exact replay on at least one deck. | Convert the 1909 unions, check per-row recall by replay and use the frozen pi1920-v1 diagnostic with cd1917-v1 at 120 CPU s per case. | **NOTHING within budget.** FA 13/27 and FB 14/27 covered, 0/2 exact replays, 69/73 anchors and 0/0 chronological reads. |
+| The frequency-ranked oracle ladder reaches an exact replay at 360. | Giving the reader more frequently used moved sets lets it recover full legal keys. | Supply all 27, 20 most frequent mutable, or 13 most frequent mutable sets on each deck. | **Synthetic feasibility.** All and 20 each read 2/2 in 0.018–0.025 CPU s. Both 13-row runs capped. Zero owner-gate credit. |
+
+| UTC date | Step | Solver and version | Known letters and result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1921 | cd1917-v1 via pi1920-v1 diagnostic | 360 · 0/2 menu-oracle reads; 2/2 reads with 20 frequent mutable sets | 120 CPU s/run; 480.103440 used with intake; 3 h awake cap |
+
+[Report](MENUSEED_20261127.md)
+
 <!-- BEGIN_COREGUIDE_1914 -->
 ## Daily summary — November 27, 2026 UTC, step 1914
 

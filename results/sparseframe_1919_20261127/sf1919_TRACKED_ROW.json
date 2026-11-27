@@ -1,0 +1,26 @@
+{
+  "date_utc": "2026-11-27",
+  "step": 1919,
+  "solver": "sf1919-v1 / CaDiCaL 1.9.5",
+  "family": "W4 / wr1910-v1 / jm1896",
+  "known_letters_and_result": "EN1 600 \u00b7 Capped \u00b7 360 gated",
+  "budget": "300 CPU s per fixed-set pilot, 2,000 CPU s per deck, 60 CPU s per deletion pass, 6,000 CPU s aggregate target",
+  "opened": true,
+  "owner_gate_credit": 0,
+  "cases": {
+    "EN1-600": "CAPPED",
+    "shuffle-600": "CAPPED"
+  },
+  "pilots": {
+    "PILOT_EIGHT": "CAPPED",
+    "PILOT_FOUR": "UNSAT"
+  },
+  "english_release_audit": {
+    "hits": 2,
+    "missing": 2,
+    "precision": 0.25,
+    "recall": 1.0,
+    "selected": 8
+  },
+  "next": "Retest the frozen eight-row EN1 scope with one shared update for hidden letters to reduce the cost of encoding the unknown suffix."
+}
