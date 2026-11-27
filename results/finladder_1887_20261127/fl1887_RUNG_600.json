@@ -1,0 +1,602 @@
+{
+  "awake_seconds": 2369.306,
+  "control": {
+    "entry": {
+      "contiguous": 619,
+      "domains": {
+        "bytes": 1397356,
+        "path": "generated/finladder_1887/inputs/fl1887_shuffle-600.root.json",
+        "sha256": "b7d41e67607a7cca3da8c0fb8d8394e1145dc922b6fa22290c1793bdbb8bf18f"
+      },
+      "effective": 697,
+      "evidence": {
+        "bytes": 22118,
+        "path": "generated/finladder_1887/inputs/fl1887_fl1887_shuffle-600.prefix.evidence.json",
+        "sha256": "73de3eafdd05570432a5b71e940d5b77d97d067fca794f9fe1cceddf6db43126"
+      },
+      "packet": {
+        "bytes": 22414,
+        "path": "generated/finladder_1887/inputs/fl1887_shuffle-600.packet.json",
+        "sha256": "7589a46c9a82045d0136463587223f31a40ec4019be91dffba5a7b3ef3ad2b8b"
+      },
+      "prefix": {
+        "bytes": 22232,
+        "path": "generated/finladder_1887/inputs/fl1887_fl1887_shuffle-600.prefix.json",
+        "sha256": "e69cc113056ec82dc292cfccd06e52029ab42386b8cf6db787fe96d4c70fb249"
+      },
+      "root_timing": {
+        "awake_seconds": 8.851904,
+        "cap_cpu_seconds": 100,
+        "cpu_seconds": 8.788816,
+        "footprint_confirmed": true,
+        "footprint_limit_bytes": 5368709120,
+        "free_bytes_before": 120832000000,
+        "launcher": "RLIMIT_AS=unlimited task_footprint_limit_bytes=5368709120 CPU=100.000000",
+        "log": {
+          "bytes": 101,
+          "path": "generated/finladder_1887/logs/fl1887_shuffle-600-root.1795742098329499000.log",
+          "sha256": "4ad5101fd45b292bb446b465e1fddd0c8504fe636f56debf453b71cf3a3189d0"
+        },
+        "peak_rss_bytes": 173293568,
+        "peak_sampled_lifetime_footprint_bytes": 132596336,
+        "peak_sampled_threads": 1,
+        "reaped": true,
+        "returncode": 0,
+        "status": "FINISHED"
+      }
+    },
+    "name": "fl1887_shuffle-600",
+    "paired_tag": "fl1887_FA-600",
+    "reuse": true
+  },
+  "cpu_seconds": 2837.527787,
+  "grades": {
+    "FA": {
+      "certificate": {
+        "certified": 3,
+        "correct": 1024,
+        "differences": [
+          [
+            8,
+            105,
+            10,
+            13
+          ],
+          [
+            8,
+            108,
+            4,
+            15
+          ],
+          [
+            8,
+            112,
+            0,
+            20
+          ]
+        ],
+        "exact_planted_key": false,
+        "fixed_schedule_certificate": {
+          "certified_lower_bound": 1,
+          "cpu_seconds": 0.016085,
+          "key_count": 1,
+          "named_by_prefix": 83,
+          "phase": "complete suffix check",
+          "search_nodes": 1,
+          "status": "key found"
+        },
+        "read": true,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "reset_sha256": "439fc0697a0c7b0cdf04b6530e5055c5d3c3680b6223e4ca35680a2664f4858b",
+        "same_reset_as_plant": true
+      },
+      "contiguous": 619,
+      "diagnosis": {
+        "all_wrong_tied_for_least_base": false,
+        "all_wrong_tied_for_least_effective": false,
+        "base_ranks": {
+          "17": {
+            "equally_exposed": 1,
+            "exposed": 5,
+            "less_exposed": 10
+          },
+          "3": {
+            "equally_exposed": 8,
+            "exposed": 0,
+            "less_exposed": 0
+          }
+        },
+        "effective_ranks": {
+          "17": {
+            "equally_exposed": 1,
+            "exposed": 7,
+            "less_exposed": 11
+          },
+          "3": {
+            "equally_exposed": 8,
+            "exposed": 0,
+            "less_exposed": 0
+          }
+        },
+        "equivalent_letters": [
+          1,
+          2,
+          5,
+          16,
+          22,
+          23,
+          25
+        ],
+        "exposure": {
+          "0": {
+            "copied": 15,
+            "known_transitions": 124,
+            "original": 109,
+            "other_hidden": 53
+          },
+          "1": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "10": {
+            "copied": 1,
+            "known_transitions": 23,
+            "original": 22,
+            "other_hidden": 13
+          },
+          "11": {
+            "copied": 15,
+            "known_transitions": 47,
+            "original": 33,
+            "other_hidden": 17
+          },
+          "12": {
+            "copied": 2,
+            "known_transitions": 20,
+            "original": 19,
+            "other_hidden": 9
+          },
+          "13": {
+            "copied": 8,
+            "known_transitions": 52,
+            "original": 45,
+            "other_hidden": 31
+          },
+          "14": {
+            "copied": 2,
+            "known_transitions": 18,
+            "original": 16,
+            "other_hidden": 6
+          },
+          "15": {
+            "copied": 0,
+            "known_transitions": 6,
+            "original": 6,
+            "other_hidden": 6
+          },
+          "16": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "17": {
+            "copied": 2,
+            "known_transitions": 7,
+            "original": 5,
+            "other_hidden": 0
+          },
+          "18": {
+            "copied": 4,
+            "known_transitions": 45,
+            "original": 43,
+            "other_hidden": 17
+          },
+          "19": {
+            "copied": 7,
+            "known_transitions": 56,
+            "original": 50,
+            "other_hidden": 31
+          },
+          "2": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "20": {
+            "copied": 4,
+            "known_transitions": 22,
+            "original": 18,
+            "other_hidden": 15
+          },
+          "21": {
+            "copied": 2,
+            "known_transitions": 14,
+            "original": 12,
+            "other_hidden": 3
+          },
+          "22": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "23": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "24": {
+            "copied": 4,
+            "known_transitions": 12,
+            "original": 8,
+            "other_hidden": 7
+          },
+          "25": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "26": {
+            "copied": 12,
+            "known_transitions": 100,
+            "original": 90,
+            "other_hidden": 46
+          },
+          "3": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 1
+          },
+          "4": {
+            "copied": 9,
+            "known_transitions": 57,
+            "original": 49,
+            "other_hidden": 26
+          },
+          "5": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "6": {
+            "copied": 2,
+            "known_transitions": 4,
+            "original": 2,
+            "other_hidden": 0
+          },
+          "7": {
+            "copied": 2,
+            "known_transitions": 15,
+            "original": 13,
+            "other_hidden": 9
+          },
+          "8": {
+            "copied": 5,
+            "known_transitions": 58,
+            "original": 56,
+            "other_hidden": 28
+          },
+          "9": {
+            "copied": 1,
+            "known_transitions": 4,
+            "original": 3,
+            "other_hidden": 4
+          }
+        },
+        "raw_wrong": 9,
+        "truly_wrong": 2,
+        "wrong_letters": [
+          3,
+          17
+        ]
+      },
+      "effective": 697,
+      "proposal_cpu_seconds": 954.298523,
+      "proposal_status": "COMPLETE",
+      "read": true,
+      "reader_cpu_seconds": 745.478221,
+      "reader_status": "CERTIFIED",
+      "root_cpu_seconds": 8.869738,
+      "starts_completed": 19,
+      "witness": {
+        "bytes": 33156,
+        "path": "generated/finladder_1887/solve/fl1887_FA-600.reader.key.json",
+        "sha256": "fae961919dac02655abf7f2c931018463df09d0a04ac76d202c3c16b72fb2af8"
+      }
+    },
+    "FB": {
+      "certificate": {
+        "certified": 6,
+        "correct": 1021,
+        "differences": [
+          [
+            4,
+            120,
+            8,
+            16
+          ],
+          [
+            4,
+            132,
+            4,
+            26
+          ],
+          [
+            4,
+            133,
+            13,
+            25
+          ],
+          [
+            5,
+            89,
+            14,
+            22
+          ],
+          [
+            5,
+            107,
+            8,
+            16
+          ],
+          [
+            5,
+            117,
+            26,
+            24
+          ]
+        ],
+        "exact_planted_key": false,
+        "fixed_schedule_certificate": {
+          "certified_lower_bound": 1,
+          "cpu_seconds": 0.015624,
+          "key_count": 1,
+          "named_by_prefix": 83,
+          "phase": "complete suffix check",
+          "search_nodes": 1,
+          "status": "key found"
+        },
+        "read": true,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "reset_sha256": "0d141892429cec96bef9eb113e2f5bf952cba2f5f546474fd9cfc0dee257d7cc",
+        "same_reset_as_plant": true
+      },
+      "contiguous": 643,
+      "diagnosis": {
+        "all_wrong_tied_for_least_base": false,
+        "all_wrong_tied_for_least_effective": false,
+        "base_ranks": {
+          "3": {
+            "equally_exposed": 1,
+            "exposed": 1,
+            "less_exposed": 8
+          }
+        },
+        "effective_ranks": {
+          "3": {
+            "equally_exposed": 1,
+            "exposed": 1,
+            "less_exposed": 8
+          }
+        },
+        "equivalent_letters": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "exposure": {
+          "0": {
+            "copied": 27,
+            "known_transitions": 118,
+            "original": 94,
+            "other_hidden": 49
+          },
+          "1": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "10": {
+            "copied": 2,
+            "known_transitions": 31,
+            "original": 29,
+            "other_hidden": 13
+          },
+          "11": {
+            "copied": 12,
+            "known_transitions": 55,
+            "original": 44,
+            "other_hidden": 18
+          },
+          "12": {
+            "copied": 3,
+            "known_transitions": 10,
+            "original": 8,
+            "other_hidden": 9
+          },
+          "13": {
+            "copied": 9,
+            "known_transitions": 57,
+            "original": 49,
+            "other_hidden": 24
+          },
+          "14": {
+            "copied": 3,
+            "known_transitions": 20,
+            "original": 17,
+            "other_hidden": 9
+          },
+          "15": {
+            "copied": 7,
+            "known_transitions": 21,
+            "original": 14,
+            "other_hidden": 4
+          },
+          "16": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "17": {
+            "copied": 2,
+            "known_transitions": 11,
+            "original": 9,
+            "other_hidden": 5
+          },
+          "18": {
+            "copied": 4,
+            "known_transitions": 32,
+            "original": 28,
+            "other_hidden": 13
+          },
+          "19": {
+            "copied": 15,
+            "known_transitions": 74,
+            "original": 59,
+            "other_hidden": 26
+          },
+          "2": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "20": {
+            "copied": 6,
+            "known_transitions": 41,
+            "original": 36,
+            "other_hidden": 11
+          },
+          "21": {
+            "copied": 6,
+            "known_transitions": 24,
+            "original": 19,
+            "other_hidden": 6
+          },
+          "22": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "23": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "24": {
+            "copied": 0,
+            "known_transitions": 3,
+            "original": 3,
+            "other_hidden": 7
+          },
+          "25": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "26": {
+            "copied": 14,
+            "known_transitions": 91,
+            "original": 79,
+            "other_hidden": 35
+          },
+          "3": {
+            "copied": 0,
+            "known_transitions": 1,
+            "original": 1,
+            "other_hidden": 2
+          },
+          "4": {
+            "copied": 5,
+            "known_transitions": 35,
+            "original": 31,
+            "other_hidden": 21
+          },
+          "5": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "6": {
+            "copied": 0,
+            "known_transitions": 0,
+            "original": 0,
+            "other_hidden": 0
+          },
+          "7": {
+            "copied": 2,
+            "known_transitions": 12,
+            "original": 10,
+            "other_hidden": 12
+          },
+          "8": {
+            "copied": 6,
+            "known_transitions": 58,
+            "original": 53,
+            "other_hidden": 26
+          },
+          "9": {
+            "copied": 2,
+            "known_transitions": 18,
+            "original": 16,
+            "other_hidden": 4
+          }
+        },
+        "raw_wrong": 9,
+        "truly_wrong": 1,
+        "wrong_letters": [
+          3
+        ]
+      },
+      "effective": 725,
+      "proposal_cpu_seconds": 982.925854,
+      "proposal_status": "COMPLETE",
+      "read": true,
+      "reader_cpu_seconds": 35.467233,
+      "reader_status": "CERTIFIED",
+      "root_cpu_seconds": 8.881561,
+      "starts_completed": 19,
+      "witness": {
+        "bytes": 33187,
+        "path": "generated/finladder_1887/solve/fl1887_FB-600.reader.key.json",
+        "sha256": "054b61f229ac78f7076fe1000537775df6c3fd80b3214f5543131711d33f8514"
+      }
+    }
+  },
+  "known": 600,
+  "reads": 2,
+  "remaining_awake_seconds": 10230.694,
+  "status": "PASS",
+  "utc": "2026-11-27T01:44:30.315+00:00"
+}

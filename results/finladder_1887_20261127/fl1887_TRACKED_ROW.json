@@ -1,0 +1,66 @@
+{
+  "awake_seconds": 6575.516,
+  "budget": {
+    "awake_closeout_reserve": 360,
+    "awake_seconds": 12600,
+    "cpu_closeout_reserve": 90,
+    "full_budget_admission": true,
+    "known_letters": [
+      600,
+      480,
+      360
+    ],
+    "max_parallel_workers": 2,
+    "proposal_cpu_per_deck": 1100,
+    "reader_cpu_per_deck": 1500,
+    "root_cpu_per_case_cap": 100,
+    "shuffle_reader_cpu": 1500,
+    "threads_per_worker": 1,
+    "total_cpu": 15000
+  },
+  "date": "2026-11-27",
+  "known_letters": [
+    600,
+    480,
+    360
+  ],
+  "lowest_passing": 600,
+  "measured_cpu_seconds": 7725.908852,
+  "next": "Run the same reader on the 480-letter misses with the planted move schedules supplied to separate proposal errors from reader limits.",
+  "owner_gate_credit": false,
+  "reads": {
+    "360": null,
+    "480": 1,
+    "600": 2
+  },
+  "remaining_awake_seconds": 6024.484,
+  "removed_scratch_bytes": 406207491,
+  "result": "600 letters 2/2 \u00b7 480 letters 1/2 \u00b7 360 letters gated",
+  "retained": [
+    {
+      "bytes": 22414,
+      "path": "generated/finladder_1887/inputs/fl1887_FA-600.packet.json",
+      "sha256": "131a4852c6249e12916300c08ac6f880cd2bdb0d4db0690146517f085d5b4b3e"
+    },
+    {
+      "bytes": 9459,
+      "path": "generated/finladder_1887/inputs/fl1887_FA-600.mask.json",
+      "sha256": "a3e882f3a26c347660201bc48626b85206cb3c07f50ce29b544d4c80e7a32345"
+    },
+    {
+      "bytes": 22385,
+      "path": "generated/finladder_1887/inputs/fl1887_FB-600.packet.json",
+      "sha256": "0f9c45de3ea39da2bd33db4dd30474c405d864292ebfaad4cad84c1d9650f16d"
+    },
+    {
+      "bytes": 9460,
+      "path": "generated/finladder_1887/inputs/fl1887_FB-600.mask.json",
+      "sha256": "b31bab0b43817fc5140aff40d449cef72356b4ecc39d307b6311620f98245795"
+    }
+  ],
+  "shuffle": "CAPPED_UNRESOLVED",
+  "solver": "1791 W4 + wr1784@5abe84da8, floor sites supplied, 1876 copy-tied menu",
+  "status": "RECORDED",
+  "step": 1887,
+  "utc": "2026-11-27T02:54:36.546+00:00"
+}
