@@ -1,0 +1,271 @@
+{
+  "calibration": {
+    "attempt_cap_per_deck": 4096,
+    "attempt_cap_per_law_n": 196608,
+    "bands": "[0,10), [10,20), [20,30], (30,40), [40,50), ...; 20 and 30 both belong to the historical pilot band.",
+    "interval": "Central 95%, empirical inverse CDF at .025 and .975. Exclusion strictly outside the endpoints.",
+    "link_counts": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "method": "4096 attempts per deck and n, each uniformly sampling n distinct links. Across n, reuse prefixes of one sampled ordering. Condition per deck on the denominator band and give equally weighted distributions to decks with accepted samples for the cell. Require 2000 accepted attempts total or leave the interval missing. Link subsets may recur across independent attempts. Zero denominator is invalid.",
+    "min_accepted": 2000
+  },
+  "calibration_unit": "One deck means one reset, reader bank, and letter-move table. Each key uses its own pool of links across seeded independent source panels; across laws, source panels and bank seeds are paired. No links are shared across arms.",
+  "cohorts": {
+    "calibration": {
+      "decks_per_law": 48,
+      "panels_per_deck": 24
+    },
+    "diagnostic": {
+      "decks_per_law": 10,
+      "panels_per_deck": 1
+    },
+    "pilot": {
+      "decks_per_law": 20,
+      "panels_per_deck": 24
+    }
+  },
+  "detector": "pe1952-v1",
+  "diagnostic": "Ten independent keys per law, one panel each. Compare detected short links with the seven exact known gap boundaries using the shared glyphs on planted trimmed flanks, then use all 83 cards on those gaps. Independently check gap products against full relative maps. Diagnostic only.",
+  "eye": {
+    "access": "One read only after a passing pilot and a pushed freeze. No key fit or plaintext inference. The survival count is the unexamined target. Prior inputs include the public opening and window geometry.",
+    "allowlist": [
+      "data/derived/trigrams.csv"
+    ],
+    "geometry": "The public 18-window geometry is the unrestricted signature scan. The frozen pe1952 detector then filters to offsets -6..6. Check 18 on the unrestricted list and use that list to condition the shuffle. The exclusion test uses only the unchanged detector filters and links.",
+    "lr": "Ratio of frozen exact conditional statistic masses. Empirical zeros are reported as such. Two zeros or a missing cell leave the ratio undefined.",
+    "nulls": "Wrong offsets use nonzero right-anchor shifts within the detector offset range and all original anchor guards. Shuffle within unprotected post-fork cells and independently permute labels in each touching-by-overlap window block. Hold opening branches fixed. Retain up to 100 of at most 10000 draws with exactly the original detected windows. Report link counts and short counts.",
+    "verdict": "EXPLORATORY. Test all available intervals. For a powered exclusion, the test law must have at least one directed fresh power result as the excluded column. Report all missing and unpowered tests. Power directly measured only at 7/20..30."
+  },
+  "geometry_clarification": {
+    "calibration_effect": "None. Only the Eye runner's historical 18-window assertion and the shuffle conditioning list need the full geometry.",
+    "earlier_eye_code": {
+      "bytes": 6323,
+      "path": "scripts/pw1953_eye.py",
+      "sha256": "5745527156d7b526533fed0afc765f5fa25303038b8d916b49e41e455cb9c593"
+    },
+    "earlier_protocol": {
+      "bytes": 11008,
+      "path": "results/relabelwidth_1953_20261127/PROTOCOL.json",
+      "sha256": "d705a1e6ed60815d30ce2a8ff99122fe12f5767384fe9d3cc35d15b2fa9d0371"
+    },
+    "eye_raw_reads": 0,
+    "stage2_draws": 0,
+    "utc": "2026-11-27T20:29:38.582+00:00"
+  },
+  "laws": [
+    "L1249",
+    "W4",
+    "Separator16",
+    "Separator32",
+    "Shared2-75",
+    "Shared2-875",
+    "W8",
+    "W16",
+    "Free"
+  ],
+  "pilot": "For each of 20 fresh fixed keys per law, use the first eligible draw at n=7 and 20..30 shared within the same attempt cap. Missing deck scores do not count as passes. All nine self rates must be <=2/20 with all 20 scored. At least one directed rate >=10/20 between Separator16 and L1249/W4 or narrow and W8/W16/Free is required. Record all 81 cells and all directional powered pairs, including non-gating pairs.",
+  "pinned_code": [
+    {
+      "bytes": 12231,
+      "path": "scripts/pw1953_run.py",
+      "sha256": "90592fc7a9aa537011a73b37d40cbee2466d4befa6e61a069aff0ca0844b7509"
+    },
+    {
+      "bytes": 9913,
+      "path": "scripts/pw1953_practice.py",
+      "sha256": "4e3ec1ec5bde21685114001c4d850128d27c4c444aecfe01731a016058cd78ea"
+    },
+    {
+      "bytes": 8839,
+      "path": "scripts/pw1953_test.py",
+      "sha256": "7a3aa90ebaa6ed8aa2f584123d4bbf4d92564d70f1b1e1ba3dd346049e755f9f"
+    },
+    {
+      "bytes": 6632,
+      "path": "scripts/pw1953_eye.py",
+      "sha256": "7bc26c3ab6c87fa20e346389651ee55046a368e2b9e0a29dfce04c06d514cf42"
+    },
+    {
+      "bytes": 3826,
+      "path": "scripts/pe1952_detector.py",
+      "sha256": "dfbdd90606bc89856cd27b5b7ba744bdfdeac4dfd2fd1e1346df80fc478cc034"
+    },
+    {
+      "bytes": 26065,
+      "path": "scripts/pe1952_practice.py",
+      "sha256": "98b92424ea6048871df8ac9d7658ce3dde75458d8a1155bfdec4000c64fdde3b"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 23378,
+      "path": "scripts/rt1948_run.py",
+      "sha256": "a43664b190df28d7b927c81e90c24b5f11317cf7f573574e0574682cc8d6da22"
+    },
+    {
+      "bytes": 8973,
+      "path": "scripts/rh1951_sources.py",
+      "sha256": "1a5f72f45d91707e05c159195c81b7b257b9285144dc5fd2c586ad5787cb1310"
+    },
+    {
+      "bytes": 14530,
+      "path": "scripts/rh1951_run.py",
+      "sha256": "827d2b54ca7217c0c682af917944c2b5bf72b006dd80c5317eb9dd1b61f99d77"
+    },
+    {
+      "bytes": 10649,
+      "path": "scripts/rx1946_panels.py",
+      "sha256": "807f6c012838b0a89e9ce63ee9cf853eb17637f50826a35180a5cd73c02c796b"
+    },
+    {
+      "bytes": 8749,
+      "path": "scripts/se1944_practice.py",
+      "sha256": "7414fad080cd65b8962090374c208711c4d4cafcd25b46263743a022f4b151b0"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    }
+  ],
+  "pinned_inputs": [
+    {
+      "bytes": 8230,
+      "path": "results/relabelpersist_1952_20261127/DISJOINT_FREEZE.json",
+      "sha256": "e112ffa225f28f8112eea6a31832d4917fdd001f45036f77eb51bd3fc62aa886"
+    },
+    {
+      "bytes": 17338,
+      "path": "results/relabelpersist_1952_20261127/DISJOINT_SEEDS.json",
+      "sha256": "998acd41accb7eacd2a50f9990ed575b10306ed59ebefa6646a60675782ad549"
+    },
+    {
+      "bytes": 249646,
+      "path": "results/relabelpersist_1952_20261127/PILOT_LINKS.json",
+      "sha256": "4c593117a9f8a9311e7029be8a7cffe80e7dcb9c58fb015adad26cfa192ef211"
+    },
+    {
+      "bytes": 8171,
+      "path": "results/returnhold_1951_20261127/rh1951_SOURCES.json",
+      "sha256": "5016c8843771cf06c1c0e73d842d6faef057804d6c19293e9f3bbd585f368eee"
+    },
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 8377,
+      "path": "results/softties_1933_20261127/EYE.json",
+      "sha256": "7243d773c958a9c4e7855ce34d832c2dc4d608d33dfcab19ca2ee445d6a7e3b5"
+    },
+    {
+      "bytes": 728,
+      "path": "results/softties_1933_20261127/TRIM_RULE.json",
+      "sha256": "4f56b559c82b657bb6fb3247f01a994cb8a420330a08fbf167169f7bdc057283"
+    },
+    {
+      "bytes": 37275,
+      "path": "results/lowfloor_1929_20261127/FREEZE.json",
+      "sha256": "376c6b6f9534c605d1c7f7311d47cd6ff98995091c90e63ec7b5bbb26bd7af20"
+    },
+    {
+      "bytes": 294252,
+      "path": "results/relabelwidth_1953_20261127/SEEDS.json",
+      "sha256": "aac91032a213cf67cf48d8595802adc9639d60ebb9d1991aeaad021f187ecc6e"
+    }
+  ],
+  "replacement": "On the first panel per pilot key, replace each right arm 1..8 once with unrelated source text, keeping the full shared opening tree. For replaced j count links from pairs (i,j), i<j. Pool all gap lengths. At most 1 link per 100 replacement panels. Every law contributes 160 panels.",
+  "source": "1952 disjoint generator 1946-T with seven planted gap resumes per nine-message panel.",
+  "source_books": [
+    {
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/8/0/4/78040/78040-0.txt",
+      "id": 78040,
+      "normalized_sha256": "d0d8b3076210aef8169a518b3647821719f7d971439a89d341028bb68bbaa950",
+      "raw": {
+        "bytes": 446558,
+        "path": "results/returnhold_1951_20261127/generated/sources/pg78040.txt",
+        "sha256": "e2fcf2ff966bc3a22c65cbc1ed2a172ed9cf2f12a45734ea6b7deddf280b3d74"
+      }
+    },
+    {
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/9/8/5/79854/79854-0.txt",
+      "id": 79854,
+      "normalized_sha256": "6717f6c7c4497606c71e23c3ebdd12932b6ec70efa501263929cfdbae57c3086",
+      "raw": {
+        "bytes": 703807,
+        "path": "results/returnhold_1951_20261127/generated/sources/pg79854.txt",
+        "sha256": "6b8aaf14db7f9295c718179ef62219f0516e53a22bcc23c884e2e8a139c1ff7a"
+      }
+    },
+    {
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/1/7/0/71705/71705-0.txt",
+      "id": 71705,
+      "normalized_sha256": "efd1c1d255f6441408af1f6b6904aedadaddbb56c716c1ddcce9cd7c1438c0fe",
+      "raw": {
+        "bytes": 251543,
+        "path": "results/returnhold_1951_20261127/generated/sources/pg71705.txt",
+        "sha256": "4f7dd72758f688231cf91243713ab32e197ecc54defe9abc8d8cc6382dcd94bb"
+      }
+    },
+    {
+      "fetch_url": "https://mirrors.xmission.com/gutenberg/7/4/6/5/74653/74653-0.txt",
+      "id": 74653,
+      "normalized_sha256": "a730f1a969ca25ec8512e0df0413639ee078192ce0af9c88f3cc58221e1bed6e",
+      "raw": {
+        "bytes": 56864,
+        "path": "results/returnhold_1951_20261127/generated/sources/pg74653.txt",
+        "sha256": "cb25ae7f128b06117562aa8a6d6d900e0d2cb37ef63790f511b087744174f305"
+      }
+    }
+  ],
+  "statistic": {
+    "G": 16,
+    "definition": "Sum of surviving / shared over eligible links. Eligible links have positive trimmed gap at most G and a positive pooled denominator."
+  },
+  "version": "pw1953-v1",
+  "wide": "W8 and W16 extend the existing W4 proposal draw using a uniformly sampled support of size 8 or 16 and a uniform derangement on that support, with SPACE identity. All compose with the same advance and use the inherited separated-reader prior. The numeric width is the extra support beyond the common advance. Free uses an unconditional uniform full 83-site permutation per letter including SPACE (uniform after composition with the advance too), with the same reset and reader prior. The six inherited laws are unchanged."
+}
