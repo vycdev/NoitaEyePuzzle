@@ -1,0 +1,85 @@
+{
+  "budget": 1200,
+  "cpu_seconds": 1201.34742,
+  "cuts": [
+    50,
+    21,
+    117,
+    54,
+    71,
+    78,
+    102,
+    66,
+    41
+  ],
+  "deck": "pilot-Finnish",
+  "exit_code": 0,
+  "family": "R4",
+  "last_progress": {
+    "clean_path_clauses": 3175,
+    "conflicts": 390701,
+    "cpu_seconds": 1151.062509,
+    "decisions": 2291189,
+    "irredundant_clauses": 10959078,
+    "phase": "full_search",
+    "propagations": 1575703959,
+    "restarts": 34085,
+    "variables": 813251
+  },
+  "packet": {
+    "bytes": 21523,
+    "path": "results/sharedsolve_1901_20261127/generated/ss1901_pilot-Finnish.packet.json",
+    "sha256": "89cbcbfc2b4b392d6c3f54b3e008f1b21f87eae625a619d50963c068916c542e"
+  },
+  "readers_withheld": false,
+  "seal": {
+    "bytes": 952,
+    "path": "results/sharedsolve_1901_20261127/generated/ss1901_pilot-Finnish.sealed.json",
+    "sha256": "943a5ddf249c4edc5e2f761ae49f67da021cbebd4ac66e99147d6f8feb671e55"
+  },
+  "search": {
+    "clean_path_clauses": 3175,
+    "conflicts": 410494,
+    "decisions": 2374641,
+    "irredundant_clauses": 10951958,
+    "phases": [
+      {
+        "clean_path_clauses": 3175,
+        "conflicts": 104865,
+        "cpu_seconds": 292.224429,
+        "decisions": 870541,
+        "irredundant_clauses": 5221686,
+        "phase": "prefix_search",
+        "propagations": 362919238,
+        "restarts": 8835,
+        "result": "None",
+        "variables": 342032
+      },
+      {
+        "clean_path_clauses": 3175,
+        "conflicts": 410494,
+        "cpu_seconds": 891.110844,
+        "decisions": 2374641,
+        "irredundant_clauses": 10951958,
+        "phase": "full_search",
+        "propagations": 1660171161,
+        "restarts": 35629,
+        "result": "None",
+        "variables": 813251
+      }
+    ],
+    "propagations": 1660171161,
+    "restarts": 35629,
+    "setup_seconds": 0.000594,
+    "status": "CAPPED",
+    "stopwatch_cpu": 1199.105997,
+    "text_sha256": null,
+    "variables": 813251
+  },
+  "shape": "spread",
+  "shipped_glyphs": 1027,
+  "shuffled": false,
+  "source_seed": "ss1901/v1/pilot/Finnish/0/source/0",
+  "status": "CAPPED",
+  "supplied": 600
+}
