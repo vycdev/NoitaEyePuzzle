@@ -1,3 +1,24 @@
+<!-- BEGIN_CLASSQ_1882 -->
+## Daily summary — November 27, 2026 UTC, step 1882
+
+We tested whether following only cards that are read can make a practice puzzle easier to solve.
+The new solver matched exhaustive counts on 25 small puzzles and found all three planted answers.
+It also verified that 40 different keys produce the same practice text from the same starting deck.
+The new solver recovered 0 of two full-text practice decks within 900 CPU seconds each.
+The stopped pilot left the shorter text trials closed, and no new readable text appeared.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1882-CLASS / 1 | Search over the card paths used by the reads and count classes by text and starting deck. | PASS. All 25 counts, 3 planted classes and 40 archived equivalent keys verified. [Controls](../results/classq_1882_20261126/cq1882_stage1.json) |
+| 1882-PILOT / 1 | Compare whole move rows with the observed-move encoding on EN0 and FI0. | UNCLEAR at the tested budget. 0/2 class keys at 1,027 supplied letters. [Report](CLASSQ_20261126.md) |
+| 1882-LADDER / 1 | Require two of three legal reads at 720 supplied letters or fewer, with a matched shuffle. | The pilot stop kept all ladder searches closed. The 720-or-lower benchmark was never reached. [Ladder](../results/classq_1882_20261126/cq1882_stage3.json) |
+
+| Tracked number | Supplied letters and result | Budget |
+| --- | --- | --- |
+| 1882 · cq1882-v1 exact L1249 on 83 cards and 27 supplied sites | 1,027/1,027. 0/2 qualifying class returns. | 900 CPU s per pilot search, 3,632.73 measured CPU s. [Receipt](../results/classq_1882_20261126/cq1882_tracked_row.json) |
+
+<!-- END_CLASSQ_1882 -->
+
 <!-- BEGIN_JOINTREL_1880 -->
 ## Daily summary — November 26, 2026 UTC, step 1880
 
@@ -37649,3 +37670,29 @@ Continuous word-start passages in 24 public sources gave a maximum of 15 full ma
 | PHRASESCAN1877-EYE | 1 | Match 18 copy windows and score 36 opening forks and 15 soft ties. | No public-source set cleared the frozen crib cutoff. Best witness 15 full, 15 trimmed, 5 forks and 4 ties. All-fork, all-tie upper bound 14 full. 0 positions supplied. |
 
 [Report](PHRASESCAN_20261127.md)
+
+<!-- Folded in step 1882 · notes/pending/step1881_IDEAS_ROWS.md · 3ccd4639ef231704209d4f7fc2079aa98651141b715f32d2a48a4e27fac28801 -->
+
+# Step 1881 · Tier 1
+
+None of six opening-tree classifiers reached 75% held-out balanced accuracy on the public-text panel. Deep shared openings clustered in works with repeated salutations, so the Eye classifier stayed closed and the study gives lanes 1–2 no preference between English and Finnish.
+
+| Row | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| FORKLANG1881-POWER | 1 | Predict language, text kind or same-source draws using nine-unit prefix trees, with whole-family holdout and mixed-source controls. | NOTHING. English/Finnish 55.15%, formulaic/ordinary 56.16%. English, Finnish, formulaic and ordinary vs their mixed controls 64.26%, 47.57%, 54.23% and 70.40%. 0/6 powered, 16,384 held-out draws per side. |
+| FORKLANG1881-TAIL | 1 | Count local nine-unit sets with one common first letter and any pair sharing at least 20 letters. | UNCLEAR for language or kind. Exact panel rates English 10.8168%, Finnish 0.7430%, formulaic 0.2275%, ordinary 11.3322%. The Federalist and Chesterfield supply 3,500/3,504 sampled English hits. Shuffled held-out controls 0/32,768. |
+| FORKLANG1881-EYE | 1 | Apply only powered contrasts once, conditional on the common-reset tree premise. | NOTHING. Geometry replay agrees 36/36 with step 1875. Zero classifier readings, no odds or readable text. |
+
+[Report](FORKLANG_20261127.md)
+
+<!-- Folded in step 1882 · notes/pending/step1883_IDEAS_ROWS.md · 3df33dde5dc0e946bc6a602308e7c42efeb7808ebb51a0405f2e4ee5950864a2 -->
+
+# Step 1883 · Window order and field shifts
+
+The frozen test separated fixed-order forms from freely placed quotations on held-out controls, and the Eye windows fell on the quotation side because W1 and E2 reverse window order. Four overlapping triangles still add up, as they did for every accepted quotation control, and the run produced no readable Eye text or crib shape.
+
+| Tier 1 row | Test | Result |
+| --- | --- | --- |
+| 1883-FORM-QUOTE | Check repeated-window order, triple offset additivity and the smallest field model after step 1761 trimming. Compare fresh FORM and QUOTE controls under L1249, W4 and free moves. | 216 per arm, 193 FORM hits, 14 QUOTE alarms, 91.44% balanced accuracy. [Controls](../results/fieldshift_1883_20261127/STAGE2.json) |
+| 1883-SHIFTED-GEOMETRY | Keep Eye partners and trimmed widths and independently redraw starts. | 0/600 FORM calls against the frozen cutoff. [Controls](../results/fieldshift_1883_20261127/STAGE2.json) |
+| 1883-EYE-GEOMETRY | Apply the pushed rule once after both bars pass. | EXPLORATORY QUOTE. Order 3/4, additivity 4/4, exact field model infeasible. FORM-versus-QUOTE odds multiplier 0.114. No crib charge. Queue item 8b(iii) closed. [Report](FIELDSHIFT_20261127.md) |

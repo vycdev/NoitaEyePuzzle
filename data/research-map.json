@@ -14464,6 +14464,33 @@
           "path": "results/ladder6_1828_20261126/STAGE2.json"
         }
       ]
+    },
+    {
+      "id": "classq-l1249-1882",
+      "parent": "tc-k0-unpowered-1234",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Proposal-free L1249 move observations and equivalence classes",
+      "entryCondition": "The 1870 synthetic practice decks have supplied reading sites and 1,027 supplied letters.",
+      "rule": "Compare whole-row SAT with an exact encoding of observed move arrows. Count one class per reset and decoded text. Descend only after both class searches return a qualifying key.",
+      "observed": "All 25 toy counts, three planted toy keys and 40 archived alternatives verified. Both direct and both class searches capped with zero keys at 1,027 supplied letters. The pilot stop kept all ladder searches closed.",
+      "description": "The observation-restricted solver keeps move arrows on paths that end in a card read. Unused sites are filled by a legal completion.",
+      "limits": "The two practice decks and their archived keys were already open. Capped searches leave the puzzle law unresolved.",
+      "next": "Build an exact solver that starts with short repeated-card paths and adds longer paths only when a candidate violates them, then test both full-text practice decks.",
+      "evidence": [
+        {
+          "label": "Step 1882 report",
+          "path": "notes/CLASSQ_20261126.md"
+        },
+        {
+          "label": "Solver and supply protocol",
+          "path": "results/classq_1882_20261126/cq1882_protocol.json"
+        },
+        {
+          "label": "Case and CPU counts",
+          "path": "results/classq_1882_20261126/cq1882_tracked_row.json"
+        }
+      ]
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",
