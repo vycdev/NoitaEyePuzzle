@@ -7,7 +7,7 @@ import sys
 
 from rc1879_moves import equivalent_row, row_grades
 from se1731_panel import checked, confirm_pushed, git
-from sf1934_inputs import OPENED, VAULT, make_cases
+from sf1934_inputs import DRAW_LIMIT, OPENED, VAULT, make_cases
 from sf1934_run import (
     FF_CPU, FRONTIER_PROOFS, PROPOSAL_CPU, RESERVE, ROOT, TOTAL_CPU, WORK,
     arm_read, awake, begin, certify, checkpoint, configure, frontier_read, joint,
@@ -23,6 +23,7 @@ DESIGN_RULES = dict(
     quota=600, planted_windows=18, messages=9, letters=1027,
     model="W4, 83 cards; emit at supplied letter site, rotate once then move up to four positions; shared reset.",
     data_rule="Use 1902 independent deck and shuffle seeds, detected copy ties and allocation, at 600 direct letters.",
+    generation_admission=f"Use the first draw per reserved edition that passes the inherited copy-supply assertions. At most {DRAW_LIMIT} independent seeds per edition. Retry only for wrong copied letters or conflicts among already supplied letters, before any proposal or solve.",
     shuffle_rule="Protect effective supplied letters and detected windows; keep message glyph multisets and reuse the mask; independently regenerate proposals for each control.",
     menu_rule="Use the frozen 1791 19 starts and the 1896 arm A union and 1894 flag rule for both readers.",
     solver_cpu_seconds=TOTAL_CPU, frontier_cpu_seconds=FF_CPU,
@@ -150,13 +151,15 @@ def verify_inputs(protocol):
 def finalize_intake():
     assert read(receipt("STAGE0_REPLAY"))["status"] == "PASS"
     assert read(receipt("SOURCES"))["status"] == "RESERVED"
+    if receipt("STAGE0").exists():
+        return read(receipt("STAGE0"))
     return checkpoint("STAGE0", "PASS", build=pin(receipt("ASSETS")),
                       regression=pin(receipt("ARCHIVE_REPLAY")), sources=pin(receipt("SOURCES")))
 
 
 def rehearsal():
     finalize_intake()
-    begin("STAGE1")
+    begin("STAGE1_RESUME" if receipt("STAGE1_START").exists() else "STAGE1")
     reservation = receipt("REHEARSAL_FREEZE")
     if not reservation.exists():
         own, method = method_files()
@@ -169,7 +172,10 @@ def rehearsal():
                                     "SOURCES", "ROOT_FB-600", "MENU_FB-600", "ARCHIVE_REPLAY",
                                     "STAGE0_REPLAY", "STAGE1_START"))])
     confirm_pushed(reservation)
-    saved_design = read(reservation)
+    amendment = receipt("REHEARSAL_AMENDMENT")
+    if amendment.exists():
+        confirm_pushed(amendment)
+    saved_design = read(amendment if amendment.exists() else reservation)
     assert saved_design["rules"] == DESIGN_RULES
     reader_build = read(checked(saved_design["reader_build"]))
     for spec in saved_design["method"] + reader_build["code"] + list(reader_build["assets"].values()):

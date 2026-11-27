@@ -11,12 +11,17 @@ import sj1902_intake as wiring
 import sw1791_floor
 from ft1578_runtime import ROOT, pin, read, verify, write
 from se1731_panel import checked, git
-from sf1934_run import ARCHIVE, WORK, begin, checkpoint, receipt
+from sf1934_run import RESERVE, WORK, begin, checkpoint, receipt, remaining
 
 TAGS = ("R1", "R2", "S1", "S2", "S3", "S4")
 VAULT = WORK / "evaluator/sealed.json"
 OPENED = WORK / "evaluator/rehearsal.json"
 CATALOGUE = WORK / "sources/GUTINDEX.ALL"
+DRAW_LIMIT = 64
+
+
+class InvalidCopySupply(Exception):
+    """A detected copy conflicts with the planted text used to check the supply."""
 
 
 def source_candidates(used):
@@ -91,6 +96,33 @@ def audit_sources():
     return selected
 
 
+def admit_draw(model, book):
+    original = wiring.allocation.apply
+
+    def check_supply(*args):
+        crib, tied, counts = original(*args)
+        if counts["wrong"] or counts["supplied_conflicts"]:
+            raise InvalidCopySupply(counts)
+        return crib, tied, counts
+
+    rejects = []
+    for _ in range(DRAW_LIMIT):
+        if remaining() <= RESERVE:
+            raise TimeoutError("Awake limit while generating valid synthetic copy supplies")
+        master = randbits(160)
+        packet, truth, details = wiring.draw(model, book, master)
+        maximal, trimmed = wiring.geometry.detect(packet["ciphertext"])
+        windows = dict(maximal=maximal, trimmed=trimmed)
+        try:
+            with patch.object(wiring.allocation, "apply", check_supply):
+                supplied, mask, counts = wiring.with_supply(model, packet, truth, windows, 600)
+        except InvalidCopySupply as error:
+            rejects.append(error.args[0])
+            continue
+        return supplied, mask, counts, windows, truth, details, master, rejects
+    raise RuntimeError(f"All {DRAW_LIMIT} draws for edition {book['id']} failed the inherited copy check")
+
+
 def make_cases(tags, shuffle_tags, sealed):
     sources = read(receipt("SOURCES"))["selected"]
     books = {tag: sources[tag] for tag in tags}
@@ -104,15 +136,13 @@ def make_cases(tags, shuffle_tags, sealed):
     with patch.multiple(wiring, INPUTS=WORK / "packets", DETECTOR=detector), patch.object(
             wiring.geometry, "DETECTOR", detector):
         for tag, book in books.items():
-            master, shuffle_seed = randbits(160), randbits(160)
-            packet, truth, details = wiring.draw(model, book, master)
-            maximal, trimmed = wiring.geometry.detect(packet["ciphertext"])
-            windows = dict(maximal=maximal, trimmed=trimmed)
-            supplied, mask, counts = wiring.with_supply(model, packet, truth, windows, 600)
+            supplied, mask, counts, windows, truth, details, master, rejects = admit_draw(model, book)
+            shuffle_seed = randbits(160)
             answers[tag] = dict(key=truth, draw=details, master=master, shuffle_seed=shuffle_seed,
                                 book=book["id"], windows=windows)
             packets[tag] = wiring.packet_files(tag, supplied, mask, counts, source=book["id"],
-                                               detected_windows=len(maximal),
+                                               detected_windows=len(windows["maximal"]),
+                                               invalid_copy_draws=rejects,
                                                known_key_roundtrip=details["physical"])
             if tag not in shuffle_tags:
                 continue

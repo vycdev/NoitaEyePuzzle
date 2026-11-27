@@ -1,0 +1,135 @@
+{
+  "awake_seconds": 1307.728,
+  "discarded_partial": [
+    {
+      "bytes": 9460,
+      "path": "generated/sealff600_1934/discarded/R1-shuffle.mask.json",
+      "sha256": "5386178573606915ccf702389614fdb23cc4b3bca87b153ff661d3e78a87621e"
+    },
+    {
+      "bytes": 22426,
+      "path": "generated/sealff600_1934/discarded/R1-shuffle.packet.json",
+      "sha256": "86bd76de7c4e86e4ab8eeb53f697e83a1b90ea62e15ba3e123ce7ce20aa6c014"
+    },
+    {
+      "bytes": 9460,
+      "path": "generated/sealff600_1934/discarded/R1.mask.json",
+      "sha256": "5386178573606915ccf702389614fdb23cc4b3bca87b153ff661d3e78a87621e"
+    },
+    {
+      "bytes": 22426,
+      "path": "generated/sealff600_1934/discarded/R1.packet.json",
+      "sha256": "3432d8ee372b47a097bdf6ae7cc5baada1914fb55300994aacf6569934771154"
+    }
+  ],
+  "method": [
+    {
+      "bytes": 6071,
+      "path": "scripts/sf1934_close.py",
+      "sha256": "6f06a12c92d5734aed3b042a83d3a536cb2a7e52118513a07c802413bb755e1c"
+    },
+    {
+      "bytes": 8795,
+      "path": "scripts/sf1934_inputs.py",
+      "sha256": "8219c284c00c2d0ab88b7064e0f7748ebb3dea6a13e5276b634f029dc33f011c"
+    },
+    {
+      "bytes": 16555,
+      "path": "scripts/sf1934_panel.py",
+      "sha256": "33c4fbc9a4c92d09d9d359e609531956c7dcb6f71d95a967e68b0c6531c92d20"
+    },
+    {
+      "bytes": 11510,
+      "path": "scripts/sf1934_run.py",
+      "sha256": "a7609af4cd8a011fe397b73ddf9a4af142baffeafa0cc614a4ea8b8f65682be8"
+    },
+    {
+      "bytes": 15705,
+      "path": "scripts/sj1902_intake.py",
+      "sha256": "93eaec173e196a150c8cd40b223f771d22251851d0a731a4365edf83e16723be"
+    },
+    {
+      "bytes": 15433,
+      "path": "scripts/sj1902_run.py",
+      "sha256": "82bacbedadc2073a5bb1dc1d85907647bad6f9f583afcae3417fada25935032a"
+    },
+    {
+      "bytes": 9789,
+      "path": "scripts/sj1902_grade.py",
+      "sha256": "98ee8fc09a6ea60d461c9213fa12563afd96a776166e8f61145ed27b59422104"
+    },
+    {
+      "bytes": 6603,
+      "path": "scripts/lw1780_data.py",
+      "sha256": "3f1acea71899458cb344aca7178b2f63c14818449019894c5c4c9a3b78fa26ef"
+    },
+    {
+      "bytes": 22448,
+      "path": "scripts/ctw1873_practice.py",
+      "sha256": "8bafd0c7ed143da6f53583b4fcc85511d995ffd8f2ff1ee3517a2f4942a789c2"
+    },
+    {
+      "bytes": 1469,
+      "path": "scripts/eg1279_detect.cpp",
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    },
+    {
+      "bytes": 7842,
+      "path": "scripts/cp1876_allocate.py",
+      "sha256": "c7cb987548d71e1e42faa3cb1b902e5edf72d017daa99b6dd0be0fb4fc042a85"
+    },
+    {
+      "bytes": 11826,
+      "path": "scripts/rc1879_moves.py",
+      "sha256": "e733fbad64b0f70b2bb9df5f4ac6bed716b51d53ca7771c088ee60027ccee717"
+    },
+    {
+      "bytes": 21209,
+      "path": "scripts/if1878_floor.py",
+      "sha256": "e98239678bd369a01cad3ee8bc07eade0c95dabc21a705b8f2376299c38e7718"
+    }
+  ],
+  "order": [
+    "R1",
+    "R2",
+    "R1-shuffle"
+  ],
+  "original": {
+    "bytes": 4234,
+    "path": "results/sealff600_1934_20261127/REHEARSAL_FREEZE.json",
+    "sha256": "7eb1ea1515da1e6c9bf221b051bd668dd87da657cc0f557d1b5b8fd7ea8de296"
+  },
+  "previous_solve_calls": 0,
+  "reader_build": {
+    "bytes": 28205,
+    "path": "results/sealff600_1934_20261127/ASSETS.json",
+    "sha256": "b71bc32fc692d6d4e15c78698b074edafe369d695c0684c86a6b6cc319d39405"
+  },
+  "reason": "The initial R2 draw failed the inherited copy-supply assertion. The first partial rehearsal had no saved answer vault.",
+  "rules": {
+    "data_rule": "Use 1902 independent deck and shuffle seeds, detected copy ties and allocation, at 600 direct letters.",
+    "frontier_cpu_seconds": 1000,
+    "gate": "Rehearsal requires at least one qualifying deck and its single matched shuffle yields no key. Sealed pass requires at least three qualifying decks, four keyless controls at the full declared allowance unless proved sooner, and zero wrong keys. Caps fail.",
+    "generation_admission": "Use the first draw per reserved edition that passes the inherited copy-supply assertions. At most 64 independent seeds per edition. Retry only for wrong copied letters or conflicts among already supplied letters, before any proposal or solve.",
+    "letters": 1027,
+    "lift": "Check every preregistered digest and every decision on origin main before chmod u+r on the answer vault. Verify the vault digest on lift and relock. Any digest mismatch voids the panel.",
+    "menu_rule": "Use the frozen 1791 19 starts and the 1896 arm A union and 1894 flag rule for both readers.",
+    "messages": 9,
+    "model": "W4, 83 cards; emit at supplied letter site, rotate once then move up to four positions; shared reset.",
+    "planted_windows": 18,
+    "portfolio": "Use ff1926-v1 first. Invoke 1896 arm A only on its terminal keyless proof, with the remaining shared solver CPU allowance. A frontier proof applies only to the frozen prefix ladder or selected frontier.",
+    "proposal_cpu_seconds": 1100,
+    "quota": 600,
+    "read": "At least 98% of 1,027 letters, nine exact legal replays and the 1878 certificate for every differing letter. A same-text alternative key counts.",
+    "root_cpu_seconds": 100,
+    "shuffle_rule": "Protect effective supplied letters and detected windows; keep message glyph multisets and reuse the mask; independently regenerate proposals for each control.",
+    "solver_cpu_seconds": 1500
+  },
+  "sources": {
+    "bytes": 23426,
+    "path": "results/sealff600_1934_20261127/SOURCES.json",
+    "sha256": "ed4794b99e81930b359eb8c996316deecfb2856680d3479be335581479515b71"
+  },
+  "status": "FROZEN_BEFORE_RETRY",
+  "utc": "2026-11-27T15:18:44.734+00:00"
+}
