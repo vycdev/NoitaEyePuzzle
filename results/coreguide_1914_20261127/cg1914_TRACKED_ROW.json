@@ -1,0 +1,71 @@
+{
+  "backend": "CaDiCaL 1.9.5",
+  "budget": {
+    "per_deck_solver_cpu_s": 2000,
+    "shrink_cpu_s_per_round": 60,
+    "step_cpu_s": 7000
+  },
+  "cases": {
+    "EN1-600": {
+      "letters": 600,
+      "released": [
+        16,
+        25,
+        2,
+        15,
+        23,
+        9,
+        21,
+        6
+      ],
+      "rounds": 3,
+      "solver_cpu_s": 2000.007312,
+      "status": "CAPPED"
+    },
+    "shuffle-600": {
+      "letters": 600,
+      "released": [
+        2,
+        15,
+        6,
+        1,
+        23,
+        16,
+        25,
+        9,
+        21,
+        10,
+        22,
+        5,
+        12,
+        20,
+        3,
+        13
+      ],
+      "rounds": 5,
+      "solver_cpu_s": 2000.001101,
+      "status": "CAPPED"
+    }
+  },
+  "date_utc": "2026-11-27",
+  "historical_FA_480": {
+    "correct": 1025,
+    "letters": 480,
+    "solver": "wr1910-v1 W2",
+    "solver_cpu_s": 28.740764,
+    "total": 1027
+  },
+  "measured_cpu_s": 4116.0804,
+  "owner_gate_credit": 0,
+  "panel": "Opened synthetic practice",
+  "solver": "cg1914-v1.1",
+  "step": 1914,
+  "supplied_sites": 27,
+  "three_of_four_floor": null,
+  "unused_stage3": {
+    "FA-360": "GATED",
+    "FA-480": "GATED",
+    "FB-360": "GATED",
+    "shuffle-360": "GATED"
+  }
+}

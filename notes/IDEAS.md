@@ -1,3 +1,70 @@
+<!-- BEGIN_COREGUIDE_1914 -->
+## Daily summary — November 27, 2026 UTC, step 1914
+
+We let the computer choose which card moves to reconsider in an English practice puzzle with six hundred letters given.
+It opened both lists that lacked a move capable of reproducing the original messages.
+The English search reached its time limit without finding a readable answer.
+The matching shuffled puzzle also reached its time limit without yielding a key.
+We reproduced the earlier Finnish reading with four hundred and eighty letters given and skipped the shorter trials after the English result.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1914-EXACT / 1 | Widen only moves implicated in the failed row assumptions and compare each round with exhaustive search. | PASS. 50 small decks, 78 rounds and 42 deletion decisions matched, including cases that required two or three row releases. [Checks](../results/coreguide_1914_20261127/cg1914_TOYS.json) |
+| 1914-EN / 1 | Read EN1 at 600 letters while its matched shuffle remains keyless. | MISS. EN1 capped after 3 rounds and 8 releases. The shuffle completed 5 rounds through its terminal decision (capped) in 2,000.00 CPU seconds. [Report](COREGUIDE_20261127.md) |
+| 1914-RECALL / 1 | Check whether the released rows cover the planted replay gaps once decisions are sealed. | Both missing rows released. 6 additional rows already had replay-equivalent moves. The 360-letter reader trials stayed closed. [Audit](../results/coreguide_1914_20261127/cg1914_ORACLE.json) |
+
+| UTC date and step | Solver and supply | Result and budget |
+| --- | --- | --- |
+| 2026-11-27 · 1914 | cg1914-v1.1 / CaDiCaL 1.9.5, 27 sites supplied | Opened EN1 600, 0/1 reads. Finnish 360 gated. 2,000 solver CPU seconds per deck. Zero owner-gate credit. [Tracked number](../results/coreguide_1914_20261127/cg1914_TRACKED_ROW.json) |
+
+<!-- END_COREGUIDE_1914 -->
+
+<!-- FOLDED_step1911_IDEAS_ROWS -->
+## Step 1911 · Tier 1 rows
+
+Repeated passages survived longer as glyph bits became more skewed, and both
+letter-selected comparisons preserved every practice window. The blind pilot
+missed its power requirement, so both real-window tests stayed unopened.
+
+| Task | Hypothesis and check | Tier 1 result |
+| --- | --- | --- |
+| 1911 window survival | A glyph bit selects one of two seven-site rows after advance. Compare literal copy survival on matched English and Finnish sources. | **COMPLETE, practice only.** Median 14, 17 and 25 glyphs at 41/42, 70/13 and 80/3. Full windows 9, 68 and 207 of 432. L1249 and W4 each preserve 432/432. [Survival](../results/glyphrows_1911_20261127/gr1911_STAGE0.json) |
+| 1911 exact feasibility | Common 27-site bank and 36 fork pairs under the 18 literal windows and the 12-window backbone. Frozen bilingual practice gate. | **UNCLEAR.** All 20 plants had legal witnesses. Blind pilot across both premises: 0 accepts, 0 refutations and 160 caps across 160 blind decisions. Distinct L1249, distinct W4 and row-relabel controls. Both Eye verdicts unrun, zero reads. [Pilot](../results/glyphrows_1911_20261127/gr1911_PILOT.json) |
+
+<!-- FOLDED_step1913_IDEAS_ROWS -->
+## Step 1913 · Reset-first W4
+
+With the starting deck supplied, both 360-letter Finnish practice puzzles still reached the search limit. The 480-letter control reached the same limit, so the unknown-reset search stayed closed.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1913-EXACT / 1 | Encode every legal W4 row, then compare full and partial reset constraints with finite enumeration. | PASS. Eighteen exhaustive toy comparisons matched across 344,697 trials on 6–12 cards, including four keyless cases. [Toy checks](../results/resetfirst_1913_20261127/rf1913_STAGE1.json) |
+| 1913-ORACLE / 1 | Supply the planted reset and search all legal W4 moves on two 360-letter Finnish packets and the 480-letter positive control. | UNCLEAR. Both 360-letter searches and the 480-letter control capped without keys. Both random resets proved keyless. The shuffle capped without a key. 4,789.44 solver CPU s. [Oracle](../results/resetfirst_1913_20261127/rf1913_STAGE2.json) |
+| 1913-TRACKED / 1 | Find the smallest supplied-letter count that reads on three of four decks with clean controls. | GATE CLOSED. No qualifying rung in these opened feasibility trials. [Tracked result](../results/resetfirst_1913_20261127/rf1913_TRACKED_ROW.json) |
+
+<!-- FOLDED_step1915_IDEAS_ROWS -->
+## Step 1915 · Tier 1 rows
+
+Distinct letter strides with a shared swap preserved every planted window, and the shared opening changed the bound in the reset cycle. The blind practice pilot produced no full-size decisions, so both Eye checks stayed closed.
+
+| Task | Hypothesis and check | Tier 1 result |
+| --- | --- | --- |
+| 1915 copy transport | Compare the same reset-cycle power and the cycle at each fork on fresh projected prose. | **COMPLETE, practice only.** 216 round trips, 432/432 literal windows. The unadjusted reset-cycle bound fails at the predicted power in 46/432. [Intake](../results/strideswap_1915_20261127/ss1915_STAGE0.json) |
+| 1915 exact decision | Check the chart filter and full physical law against exhaustive tiny packets. | **COMPLETE.** 2,112 matching decisions on ungauged 3- and 5-card packets, including 1,600 keyless cases. [Freeze](../results/strideswap_1915_20261127/ss1915_FREEZE.json) |
+| 1915 bilingual pilot | Require blind plant accepts and refutations of W4, L1249 and matched-stride per-letter swaps before reading either Eye premise. | **UNCLEAR.** 160/160, 6/6 and 1/1 caps at 10, 60 and 300 CPU seconds. Both premises unrun, zero Eye reads. [Report](STRIDESWAP_20261127.md) · [Pilot](../results/strideswap_1915_20261127/ss1915_PILOT.json) |
+
+<!-- FOLDED_step1916_IDEAS_ROWS -->
+## Step 1916 · Reset-supplied W4 split
+
+FA-480 still reached the search limit after the solver was given the starting deck and every position each letter changes. That stopped the frequent-versus-rare split and the position-inference test before either ran.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1916-P / 1 | Fix each row's true changed sites with the reset supplied, then search the remaining permutations in the frozen circuit. | UNCLEAR. FA-480 capped at 299.025 solver CPU s with 27/27 row support recall and no model. The planted key replayed 1,027 letters. The FA-360, FB-360, random-reset and shuffle trials stayed behind the FA-480 stop. [Oracle decision](../results/resetsite_1916_20261127/rs1916_STAGE1.json) |
+| 1916-H / 1 | Compare position choice for the 13 most frequent and 14 least frequent letters in separate FA-360 oracle arms. | GATE CLOSED. FA-480 capped with all changed positions supplied. [Oracle freeze](../results/resetsite_1916_20261127/rs1916_ORACLE_FREEZE.json) |
+| 1916-INFER / 1 | Infer position candidates from replay mismatches and test full replay with the known reset. | GATE CLOSED before build and frozen run. [Stage 2](../results/resetsite_1916_20261127/rs1916_STAGE2.json) · [Stage 3](../results/resetsite_1916_20261127/rs1916_STAGE3.json) |
+| 1916-TRACKED / 1 | Find the lowest supply that reads on three of four decks with clean controls. | FLOOR UNESTABLISHED. Opened feasibility only, 0/1 at 480 and no 360 attempts. [Tracked result](../results/resetsite_1916_20261127/rs1916_TRACKED_ROW.json) |
+
 <!-- BEGIN_WIDENROW_1910 -->
 ## Daily summary — November 27, 2026 UTC, step 1910
 

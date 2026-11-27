@@ -14569,6 +14569,37 @@
           "path": "results/widenrow_1910_20261127/wr1910_TRACKED_ROW.json"
         }
       ]
+    },
+    {
+      "id": "failed-assumption-w4-widening-1914",
+      "parent": "native-rare-row-w4-1910",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Failed-assumption widening for W4",
+      "entryCondition": "Opened synthetic 83-card decks with fixed reading sites, original masks and step 1896 arm A menus.",
+      "rule": "Release up to four rows from each CaDiCaL failed-assumption core after a bounded deletion pass. Require full replay and at least 98 percent correct letters.",
+      "observed": "EN1-600 released both planted missing rows among eight total, then capped in round 3 after 2,000 CPU seconds. The matched shuffle result was capped after 5 rounds and 2,000.00 CPU seconds. The archived FA-480 control reproduced 1,025 of 1,027 letters. The 360-letter trials stayed closed.",
+      "description": "An incremental SAT circuit gives every row its native legal moves and enforces the menu only under its row assumption.",
+      "limits": "An empty core is required for a full-model keyless proof. Row recall holds the planted reset and other moves fixed. These opened cases carry zero owner-gate credit.",
+      "next": "Rebuild the W4 replay formula with sparse frames for held rows and test the same core-selected EN1 releases.",
+      "evidence": [
+        {
+          "label": "Step 1914 report",
+          "path": "notes/COREGUIDE_20261127.md"
+        },
+        {
+          "label": "Sealed per-round decisions",
+          "path": "results/coreguide_1914_20261127/cg1914_DECISIONS.json"
+        },
+        {
+          "label": "Post-decision row audit",
+          "path": "results/coreguide_1914_20261127/cg1914_ORACLE.json"
+        },
+        {
+          "label": "Tracked number",
+          "path": "results/coreguide_1914_20261127/cg1914_TRACKED_ROW.json"
+        }
+      ]
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",
