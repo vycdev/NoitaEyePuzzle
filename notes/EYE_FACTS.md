@@ -531,6 +531,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
 138. **ARCBAND step 1904 — EXPLORATORY six-slot return band flag.** One frozen reading counted **103/7,325** equal glyph pairs across different bodies at gaps **80–86**, against **107/10,323** and **56/4,648** at gaps **73–79** and **87–93** after the openings. The central rate exceeded the mean flank rate by **0.285 percentage points**, at the **96.50th percentile** of **1,999** geometry-preserving row relabels (upper-tail **p = .0355**). Arc plants flagged **5/10 English and 2/10 Finnish**, versus at most **1/10** in each distinct L1249, distinct W4 and row-relabel cell. Arc residence can prolong a lap, so the band is a statistical prediction. No readable text appeared. Lanes 1–2 can test a synthetic crib solver for distinct W4 rows confined to one shared arc, with a **762.12-bit** bound for 27 symbols and hidden readers. [Report](ARCBAND_20261127.md) · [Pilot](../results/arcband_1904_20261127/ab1904_PILOT.json) · [Eye receipt](../results/arcband_1904_20261127/ab1904_EYE.json)
 
+     **Step 1905 follow-up.** The exact corridor solver read both held-out arc decks at 600 supplied letters with sites given, and all four matched controls were keyless. English capped at 150, closing the opening-crib rung. Fact 138 remains exploratory and the sealed gate stays closed. [Report](ARCSOLVE_20261127.md)
+
 ## Constraints for the solver lanes
 
 - **CHARTEDGE1888, solver lanes.** The pilot supplies no Eye-based preference among L1249, W4, W6, and free moves. Keep the existing menus and the 918 hard letter-cell classes from the revised bundle. [Practice controls](../results/chartedge_1888_20261127/CLOSEOUT.json)
