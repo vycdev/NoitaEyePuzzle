@@ -1,0 +1,47 @@
+{
+  "awake_seconds": 873.815,
+  "binary_matched_freeze": {
+    "bytes": 35504,
+    "path": "generated/routeprop_1912/rp1912_rank.dylib",
+    "sha256": "dc56423abd620d0bda210d4df53c67921a46465b3f932688b77dedcc00dcb0ee"
+  },
+  "cpu_scope": "Measured study CPU through the recall checkpoint plus closeout validation and cleanup.",
+  "external_grading_blocker": "The unchanged 1902 mode-000 Finnish vault denied read. The draw seeds are held in the vault.",
+  "eye_input_access": false,
+  "freeze_commit": "468f88520518e16fcf240a52bedd649a09f7a7ca",
+  "invocation_cpu_seconds": 1.128751,
+  "lists": {
+    "bytes": 1833,
+    "path": "results/routeprop_1912_20261127/rp1912_STAGE2_LISTS.json",
+    "sha256": "b2cc231afecf46212f88733db8b6773fcf4be62bbbf826ac48f87e27f5111134"
+  },
+  "measured_cpu_seconds": 242.229607,
+  "owner_gate_credit": 0,
+  "recall": {
+    "bytes": 201733,
+    "path": "results/routeprop_1912_20261127/rp1912_STAGE2.json",
+    "sha256": "4ee3d7533269457fb21202be6d73b15548feb826f724a1ae060ca45eb1c50464"
+  },
+  "regenerate": {
+    "command": "PYTHONPATH=scripts ~/eyeloop/venv/bin/python -B -c 'from rp1912_run import *; environment(WORK / \"rp1912_tmp\"); from rp1912_routes import NativeRanking, propose; (WORK / \".gitignore\").write_text(\"*\\n\"); ranker = NativeRanking(WORK); snapshots = read(receipt(\"STAGE0\"))[\"decks\"]; [write(menu_path(tag), propose(read(source(snapshots[tag][\"packet\"])), ranker)[0]) for tag in (*F360, *SEALED, *SHUFFLES)]'",
+    "dependencies": [
+      "Python 3.12",
+      "NumPy 2.5.4",
+      "clang++ 21",
+      "pinned Step 1912 input packet"
+    ],
+    "expected_pins": {
+      "bytes": 1833,
+      "path": "results/routeprop_1912_20261127/rp1912_STAGE2_LISTS.json",
+      "sha256": "b2cc231afecf46212f88733db8b6773fcf4be62bbbf826ac48f87e27f5111134"
+    }
+  },
+  "removed_bytes": 44353693,
+  "removed_files": 11,
+  "retained_ignored_bytes": 0,
+  "solver_calls": 0,
+  "solver_cpu_seconds": 0,
+  "status": "RECALL_GATE_FAILED",
+  "utc": "2026-11-27T09:22:59.817+00:00",
+  "verified_menu_files": 8
+}
