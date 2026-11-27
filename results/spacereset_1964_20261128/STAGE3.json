@@ -1,0 +1,63 @@
+{
+  "awake_seconds": 1034.777,
+  "counts": {
+    "Separator16": {
+      "CAPPED": 0,
+      "CPU_seconds": 120.41287,
+      "SAT": 0,
+      "UNSAT": 8
+    },
+    "W4": {
+      "CAPPED": 0,
+      "CPU_seconds": 127.542487,
+      "SAT": 0,
+      "UNSAT": 8
+    },
+    "reset": {
+      "CAPPED": 0,
+      "CPU_seconds": 53.287277,
+      "SAT": 8,
+      "UNSAT": 0
+    }
+  },
+  "full_or_projection_result": {
+    "cpu_seconds": 82.944728,
+    "phases": [
+      {
+        "branches": 2798287,
+        "conflicts": 620232,
+        "cpu_seconds": 74.677588,
+        "phase": "space_only",
+        "status": "UNKNOWN",
+        "verdict": "CAPPED"
+      },
+      {
+        "age": 3,
+        "assumptions": 1,
+        "branches": 2454,
+        "conflicts": 580,
+        "cpu_seconds": 3.229015,
+        "glyph": 2,
+        "phase": "full_with_frequency_assumption",
+        "status": "INFEASIBLE",
+        "verdict": "UNSAT"
+      },
+      {
+        "branches": 284,
+        "conflicts": 54,
+        "cpu_seconds": 4.152012,
+        "phase": "full",
+        "status": "INFEASIBLE",
+        "verdict": "UNSAT"
+      }
+    ],
+    "verdict": "UNSAT"
+  },
+  "process_cpu_seconds": 83.614474,
+  "raw_eye_reads": 1,
+  "readable_text": false,
+  "space_only": "CAPPED",
+  "status": "EXCLUDED",
+  "utc": "2026-11-27T22:57:47.769+00:00",
+  "witness_saved": false
+}
