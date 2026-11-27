@@ -1,0 +1,31 @@
+{
+  "decisions_before_amendment": 0,
+  "eye_reads_before_amendment": 0,
+  "footprint_limit_bytes": 5368709120,
+  "initial_error": "Darwin returns EINVAL for RLIMIT_AS; Python reported current limit exceeds maximum limit",
+  "inputs": [
+    {
+      "bytes": 15540,
+      "path": "scripts/ss1915_run.py",
+      "sha256": "a88027c26c6426d296313e364f83ef9771264771ed50e8743f1388f45509ac40"
+    },
+    {
+      "bytes": 1632,
+      "path": "scripts/ss1915_worker.py",
+      "sha256": "544415e0e89545423fc85a872048f556c19272e8d75e2a0645e816f04d7556d8"
+    },
+    {
+      "bytes": 2389,
+      "path": "scripts/sh1723_footprint.c",
+      "sha256": "39d8f8f2e459c418551bbb2bbcffd84c36c16ea827c6b2f17204d7a5771a6300"
+    }
+  ],
+  "mechanism": "Reuse step 1723 native launcher via POSIX_SPAWN_SETEXEC with fatal XNU task footprint limit and CPU timer before exec. Worker verifies the kernel limit before importing the solver.",
+  "physics_model_and_power_rules_unchanged": true,
+  "smoke_test": {
+    "cpu_seconds": 1.283161,
+    "status": "ACCEPTED",
+    "verified_kernel_limit_bytes": 5368709120
+  },
+  "source_freeze": "fcf0e49582e7d479d178479a33860a12395aac1f"
+}

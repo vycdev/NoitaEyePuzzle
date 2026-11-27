@@ -8,6 +8,7 @@ import resource
 import shutil
 import signal
 import subprocess
+import sys
 import time
 
 for variable in ('OPENBLAS_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS', 'OMP_NUM_THREADS',
@@ -18,7 +19,6 @@ import z3
 
 from es1884_load import ROOT, digest, pin, read
 from ss1915_checks import run as check_toys
-from ss1915_exact import solve
 from ss1915_practice import (ARMS, BACKBONE, CONTRACT, FRAME, LANGUAGES, OUT, PANEL, PREMISES,
                              PRIOR, RECIPE, RELEASE, SUPPLY, books_after_1911, geometry, panel,
                              replay_reservations, selected, stage0, union_hash)
@@ -29,6 +29,11 @@ LADDER = (10, 60, 300)
 STATUSES = ('ACCEPTED', 'REFUTED', 'CAPPED')
 MIN_FREE = 6 * 1024**3
 CPU_RESERVE = 240
+FOOTPRINT = 5 * 1024**3
+NATIVE_SOURCE = ROOT / 'scripts/sh1723_footprint.c'
+LAUNCHER = WORK / 'ss1915_footprint'
+LIBRARY = WORK / 'ss1915_footprint.dylib'
+WORKER = ROOT / 'scripts/ss1915_worker.py'
 
 
 def artifact(name):
@@ -123,47 +128,63 @@ def geometry_receipt():
     return dict(opening_forks=pairs, windows=windows, backbone=BACKBONE, release=sorted(release))
 
 
-def check_freeze():
-    path = artifact('FREEZE')
-    receipt = read(path)
-    assert receipt['z3'] == z3.get_version_string()
-    assert all(pin(row['path']) == row for row in receipt['inputs'])
+def published(path):
     relative = str(path.relative_to(ROOT))
     commit = git('log', '-1', '--format=%H', '--', relative)
     assert git('rev-parse', f'{commit}:{relative}') == git('hash-object', relative)
     git('merge-base', '--is-ancestor', commit, 'origin/main')
-    return commit, receipt
+    return commit
+
+
+def check_freeze():
+    path = artifact('FREEZE')
+    receipt = read(path)
+    commit = published(path)
+    assert receipt['z3'] == z3.get_version_string()
+    amended_runner = 'scripts/ss1915_run.py'
+    for row in receipt['inputs']:
+        if row['path'] == amended_runner:
+            original = subprocess.check_output(['git', 'show', f'{commit}:{amended_runner}'], cwd=ROOT)
+            assert pin(amended_runner, original) == row
+        else:
+            assert pin(row['path']) == row
+    amendment_path = artifact('RUNTIME')
+    amendment = read(amendment_path)
+    assert amendment['source_freeze'] == commit
+    assert all(pin(row['path']) == row for row in amendment['inputs'])
+    return commit, published(amendment_path), receipt
+
+
+def worker_command(budget):
+    return [str(LAUNCHER), str(FOOTPRINT), str(budget), sys.executable, str(WORKER),
+            str(LIBRARY), str(FOOTPRINT)]
+
+
+def build_launcher():
+    check(disk=True)
+    env = dict(os.environ, TMPDIR=str(WORK), CLANG_MODULE_CACHE_PATH=str(WORK / 'clang_cache'))
+    for flags, target in (([], LAUNCHER), (['-DSH1723_LIBRARY', '-dynamiclib'], LIBRARY)):
+        subprocess.run(['clang', '-O2', *flags, str(NATIVE_SOURCE), '-o', str(target)],
+                       env=env, check=True, timeout=45)
+    check(disk=True)
+    probe = subprocess.check_output([*worker_command(3), '--probe'], text=True, timeout=10).strip()
+    assert probe == f'FOOTPRINT_ACTIVE {FOOTPRINT}'
+    event('launcher_confirmed', footprint_limit_bytes=FOOTPRINT)
 
 
 def metered_decision(packet, openings, windows, budget, label, *, eye=False):
     check(disk=True)
     response = WORK / 'decision.json'
+    request = WORK / 'decision_input.json'
     response.unlink(missing_ok=True)
+    save(request, dict(packet=packet, openings=openings, windows=windows, eye=eye))
     finish = dict(utc=datetime.now(timezone.utc).isoformat())
-    wall = START['awake_cap_seconds'] - awake()
-    child = os.fork()
-    if child == 0:
-        try:
-            current, hard = resource.getrlimit(resource.RLIMIT_AS)
-            limit = 5 * 1024**3
-            resource.setrlimit(resource.RLIMIT_AS, (limit if hard == resource.RLIM_INFINITY else min(limit, hard), hard))
-            for sig in (signal.SIGPROF, signal.SIGALRM):
-                signal.signal(sig, signal.SIG_DFL)
-            signal.setitimer(signal.ITIMER_PROF, budget)
-            signal.setitimer(signal.ITIMER_REAL, wall)
-            def checkpoint(stage, details):
-                save(response, dict(status='CAPPED', reason=stage, diagnostics=details))
-            result = solve(packet, openings, windows, build_event=checkpoint)
-            if 'reader_strides' in result and eye:
-                del result['reader_strides']
-                result['forced_numeric_stride_differences'] = []
-                result['uniqueness'] = 'unresolved; a feasible normalized cycle and powers'
-            save(response, result)
-        except BaseException:
-            import traceback
-            traceback.print_exc()
-            os._exit(1)
-        os._exit(0)
+    deadline = str(AWAKE_ORIGIN + START['awake_cap_seconds'])
+    command = [*worker_command(budget), str(request), str(response), deadline]
+    # The native launcher execs the worker in the same process after applying the cap.
+    with (WORK / 'worker_stderr.log').open('wb') as logs:
+        child = os.posix_spawn(command[0], command, os.environ,
+                               file_actions=[(os.POSIX_SPAWN_DUP2, logs.fileno(), 2)])
     try:
         _, outcome, usage = os.wait4(child, 0)
     except BaseException:
@@ -172,16 +193,19 @@ def metered_decision(packet, openings, windows, budget, label, *, eye=False):
         raise
     child_cpu = usage.ru_utime + usage.ru_stime
     status = os.waitstatus_to_exitcode(outcome)
-    if status not in (0, -signal.SIGPROF, -signal.SIGALRM):
-        raise RuntimeError(f'Solver worker exited {status} for {label}')
+    caps = {-signal.SIGPROF: 'cpu_limit', -signal.SIGXCPU: 'cpu_limit',
+            -signal.SIGALRM: 'awake_limit', -signal.SIGKILL: 'worker_killed'}
+    if status not in (0, *caps):
+        detail = (WORK / 'worker_stderr.log').read_text()
+        raise RuntimeError(f'Solver worker exited {status} for {label}: {detail}')
+    result = read(response) if response.exists() else {}
     if status:
-        progress = read(response) if response.exists() else {}
-        result = dict(status='CAPPED', reason='cpu_limit' if status == -signal.SIGPROF else 'awake_limit',
-                      checkpoint=progress)
-    else:
-        result = read(response)
+        assert 'footprint_limit_bytes' in result
+        result = dict(status='CAPPED', reason=caps[status], checkpoint=result)
+    request.unlink()
     response.unlink(missing_ok=True)
-    return dict(label=label, cpu_seconds=round(child_cpu, 6), budget_cpu_seconds=budget, **finish, **result)
+    return dict(label=label, cpu_seconds=round(child_cpu, 6), budget_cpu_seconds=budget,
+                peak_rss_bytes=usage.ru_maxrss, **finish, **result)
 
 
 def order_cases():
@@ -208,7 +232,8 @@ def dispatched_power(counts):
 
 
 def pilot():
-    commit, _ = check_freeze()
+    commit, amendment, _ = check_freeze()
+    build_launcher()
     shape = geometry()
     pairs, raw, *_ = shape
     books, _ = books_after_1911(pairs, check)
@@ -220,7 +245,8 @@ def pilot():
     event('panel_admitted', packets=len(packets), draws=len(source_draws))
     orders = list(order_cases())
     latest, results, rungs = {}, [], []
-    receipt = dict(freeze_commit=commit, source_draws=source_draws, eye_reads=0, results=results,
+    receipt = dict(freeze_commit=commit, runtime_commit=amendment, source_draws=source_draws,
+                   eye_reads=0, results=results,
                    final_union_sha256=union_hash(books), ordered_cases=len(orders), rungs=rungs)
     windows = {p: selected(raw, p) for p in PREMISES}
     enough = False
@@ -275,7 +301,8 @@ def pilot():
 def eye():
     from es1884_build import committed_rows
 
-    commit, frozen = check_freeze()
+    commit, amendment, frozen = check_freeze()
+    build_launcher()
     trial = read(artifact('PILOT'))
     assert trial['powered']
     budget = trial['rungs'][-1]['budget']
@@ -299,7 +326,7 @@ def eye():
     for premise in PREMISES:
         results[premise] = metered_decision(packet, pairs, selected(windows, premise),
                                              budget, premise, eye=True)
-        save(artifact('EYE'), dict(freeze_commit=commit, glyphs=expected, input_reads=1,
+        save(artifact('EYE'), dict(freeze_commit=commit, runtime_commit=amendment, glyphs=expected, input_reads=1,
                                   packet_sha256=digest(packet), results=results))
 
 
