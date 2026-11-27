@@ -103,9 +103,12 @@ def shuffle(text, geometry, tag):
     values = [x for row in text for x in row]
     letters = {label: values[label] for label in geometry.classes}
     signatures = defaultdict(list)
+    class_signature = {}
     for label, cells in sorted(geometry.classes.items()):
         counts = Counter(geometry.cells[i][0] for i in cells)
-        signatures[tuple(sorted(counts.items()))].append(label)
+        signature = tuple(sorted(counts.items()))
+        signatures[signature].append(label)
+        class_signature[label] = signature
     neighbors = defaultdict(set)
     exclusions = geometry.edges + [(geometry.index[a, t], geometry.index[b, t])
                                   for a, b, t in geometry.forks]
@@ -113,22 +116,45 @@ def shuffle(text, geometry, tag):
         neighbors[labels[i]].add(labels[j])
         neighbors[labels[j]].add(labels[i])
     assert all(len({values[i] for i in cells}) == 1 for cells in geometry.classes.values())
-    assert all(letters[a] != letters[b] for a, peers in neighbors.items() for b in peers)
+    assert all(label not in peers for label, peers in neighbors.items())
     seed = int.from_bytes(sha256(f"Noita/1891/{tag}/shuffle".encode()).digest()[:16], "big")
     rng = Random(seed)
-    for group in signatures.values():
-        if len(group) < 2:
+
+    def swap(a, b):
+        left, right = letters[a], letters[b]
+        if left == right:
+            return False
+        if any(letters[i] == right for i in neighbors[a] - {b}):
+            return False
+        if any(letters[i] == left for i in neighbors[b] - {a}):
+            return False
+        letters[a], letters[b] = right, left
+        return True
+
+    def stir(passes):
+        for group in signatures.values():
+            if len(group) > 1:
+                for _ in range(passes * len(group)):
+                    swap(*rng.sample(group, 2))
+
+    # Natural practice plaintext contains doubles even when its glyphs do not.
+    # Every accepted swap clears all conflicts at its two endpoints.
+    bad_edges = [(a, b) for a, peers in sorted(neighbors.items())
+                 for b in sorted(peers) if a < b and letters[a] == letters[b]]
+    for a, b in bad_edges:
+        if letters[a] != letters[b]:
             continue
-        for _ in range(30 * len(group)):
-            a, b = rng.sample(group, 2)
-            left, right = letters[a], letters[b]
-            if left == right:
-                continue
-            if any(letters[i] == right for i in neighbors[a] - {b}):
-                continue
-            if any(letters[i] == left for i in neighbors[b] - {a}):
-                continue
-            letters[a], letters[b] = right, left
+        choices = [(label, peer) for label in (a, b)
+                   for peer in signatures[class_signature[label]] if peer != label]
+        for _ in range(20):
+            rng.shuffle(choices)
+            if letters[a] != letters[b] or any(swap(label, peer) for label, peer in choices):
+                break
+            stir(1)
+        else:
+            raise ValueError(f"No same-signature double repair in {tag} for {(a, b)}")
+
+    stir(30)
     output = [[letters[labels[geometry.index[m, i]]] for i in range(length)]
               for m, length in enumerate(geometry.lengths)]
     assert all(Counter(old) == Counter(new) for old, new in zip(text, output, strict=True))

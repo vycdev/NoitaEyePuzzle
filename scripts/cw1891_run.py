@@ -53,9 +53,12 @@ def freeze():
         row_support="Count any row with a nonterminal application, including identity rows because "
                     "another move there can change replay. Exclude rows never applied before a glyph.",
         shuffle="One control per deck, matched ciphertext geometry/masks, same per-message letter "
-                "counts and same hard and window equality classes. For each class multiplicity "
-                "signature, try 30 seeded swaps per class, refusing any adjacent double or changed "
-                "first-fork difference. Practice metrics use shuffled letters in the same fixed geometry.",
+                "counts and same hard and window equality classes. Clear original adjacent text "
+                "doubles with seeded same-signature swaps that introduce zero conflicts, with at "
+                "most 20 attempts per edge and one sweep of safe swaps after a failed attempt. For each "
+                "class multiplicity signature, then try 30 seeded swaps per class, refusing any "
+                "adjacent double or changed first-fork difference. Practice metrics use shuffled "
+                "letters in the same fixed geometry.",
         comparisons="Sweep every integer dose from zero to the full design length. Report any "
                     "first crossing over 600 as outside the primary grid. Compare per-deck curves "
                     "with their own random medians. For each language compare the pointwise median "
@@ -73,6 +76,7 @@ def freeze():
         controls="Required 1876 and FA480 count replay, 45 planted message round trips, 918 "
                  "Eye classes, 42/85/110 legacy crib cells, no-double matched letter shuffles.",
         intake=pin(OUT / "cw1891_INTAKE.json"), precheck=pin(OUT / "cw1891_STAGE0.json"),
+        prior_start=pin(OUT / "cw1891_STAGE1_ATTEMPT.json"),
         dependencies=[pin(ROOT / "scripts" / name) for name in DEPENDENCIES],
         code=[pin(ROOT / f"scripts/cw1891_{name}.py") for name in scripts]))
 

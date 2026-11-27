@@ -1,6 +1,6 @@
 {
   "archived_read_separation": "Compare 10 keyed natural arms from 1876/1887 with rank concordance (read-versus-miss order, ties half), overall and within Finnish. Archived glyph shuffles have no planted-key row support and use a different shuffle construction. Do not include gated 360 arms.",
-  "awake_seconds": 418.323,
+  "awake_seconds": 532.845,
   "code": [
     {
       "bytes": 8063,
@@ -8,9 +8,9 @@
       "sha256": "5a5738b6897aa6e4702b9ee438c0c12ee567a9b5f803bdc08791d641360cacb5"
     },
     {
-      "bytes": 7592,
+      "bytes": 8552,
       "path": "scripts/cw1891_metrics.py",
-      "sha256": "e92bd37ac8b85c185968fc533dcfbb4d34b50e2297122c3823a2135b6e31e761"
+      "sha256": "e02cde0de21b9623f29ea6061784a71a962ecb8e03d549792aaaa52b727f006d"
     },
     {
       "bytes": 7562,
@@ -18,9 +18,9 @@
       "sha256": "fe1980dd4ff326255c1980c6faaaf1c8d5564c77b131d884e452dbc216bba54f"
     },
     {
-      "bytes": 16495,
+      "bytes": 16805,
       "path": "scripts/cw1891_run.py",
-      "sha256": "129e55c89c0d0eadb9a0d142f96bc92648243e7b48f432032f8b580ba65c4a9d"
+      "sha256": "ea522b9586e3b34361815efadebbff636c9958d854149c245a022520c155c63b"
     }
   ],
   "cohort": {
@@ -75,6 +75,11 @@
     "path": "results/cribworth_1891_20261127/cw1891_STAGE0.json",
     "sha256": "8bf430695e941a006596b14811a0f2101a18df45b86c563ab7e6cbcfd85f8f12"
   },
+  "prior_start": {
+    "bytes": 823,
+    "path": "results/cribworth_1891_20261127/cw1891_STAGE1_ATTEMPT.json",
+    "sha256": "18d34e8d8ed227d65b8cf93f4caf927153531977476037a64d7f1307c34ea7b3"
+  },
   "propagation": "Close each new practice allocation through glyph-derived opening classes and the deck's trimmed-window edges. All those practice links were verified true at intake. Archived measurements use their exact masks. Also keep the historical window-only one-hop reference medians for comparison.",
   "quotas": [
     360,
@@ -88,10 +93,10 @@
     "path": "results/copypilot_1876_20261126/cp1876_ALLOCATION_RULE.json",
     "sha256": "e4b3cea4e0f7d51856ce482ec616d583165e5b62a48f5b2f56235579ad13e95b"
   },
-  "remaining_awake_seconds": 6781.677,
+  "remaining_awake_seconds": 6667.155,
   "row_support": "Count any row with a nonterminal application, including identity rows because another move there can change replay. Exclude rows never applied before a glyph.",
   "scope": "Opened synthetic W4 practice puzzles",
-  "shuffle": "One control per deck, matched ciphertext geometry/masks, same per-message letter counts and same hard and window equality classes. For each class multiplicity signature, try 30 seeded swaps per class, refusing any adjacent double or changed first-fork difference. Practice metrics use shuffled letters in the same fixed geometry.",
+  "shuffle": "One control per deck, matched ciphertext geometry/masks, same per-message letter counts and same hard and window equality classes. Clear original adjacent text doubles with seeded same-signature swaps that introduce zero conflicts, with at most 20 attempts per edge and one sweep of safe swaps after a failed attempt. For each class multiplicity signature, then try 30 seeded swaps per class, refusing any adjacent double or changed first-fork difference. Practice metrics use shuffled letters in the same fixed geometry.",
   "status": "FROZEN_BEFORE_MEASUREMENT",
   "units": {
     "adjacent_uses": "All physical occurrences with both adjacent cells fixed.",
@@ -103,5 +108,5 @@
     "zero_adjacent_rows": "Number of those move rows with zero both-cell exposure.",
     "zero_first_rows": "Number of those rows with zero first-cell exposure."
   },
-  "utc": "2026-11-27T03:20:10.323+00:00"
+  "utc": "2026-11-27T03:22:04.846+00:00"
 }
