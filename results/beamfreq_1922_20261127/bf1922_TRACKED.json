@@ -1,0 +1,69 @@
+{
+  "awake_seconds": 489.551,
+  "grade": "Synthetic feasibility with reader sites and starting deck supplied",
+  "limits": {
+    "pilot_arc_trials_per_call": 512,
+    "total_awake_seconds": 10800,
+    "unopened_per_case_solver_cpu_seconds": 1200
+  },
+  "owner_gate_credit": 0,
+  "scored_positions_free_cases_run": 0,
+  "scored_positions_free_reads": 0,
+  "stage_0_oracles": [
+    {
+      "correct": 1027,
+      "cpu_seconds": 0.012053,
+      "differences": [],
+      "exact_replay_messages": 9,
+      "letters": 1027,
+      "tag": "FA-480"
+    },
+    {
+      "correct": 1021,
+      "cpu_seconds": 0.024087,
+      "differences": [
+        [
+          8,
+          105
+        ],
+        [
+          8,
+          106
+        ],
+        [
+          8,
+          107
+        ],
+        [
+          8,
+          108
+        ],
+        [
+          8,
+          110
+        ],
+        [
+          8,
+          111
+        ]
+      ],
+      "exact_replay_messages": 9,
+      "letters": 1027,
+      "tag": "FA-360"
+    }
+  ],
+  "stages": {
+    "stage_2": "CLOSED by Stage 1; bf1922-v1 beam and toy checks not built",
+    "stage_3": "CLOSED by Stage 1; all five cases unrun, zero solver CPU seconds"
+  },
+  "status": "GATE_CLOSED",
+  "tracked_number": "Fewest supplied letters with three reads in four cases remains unestablished.",
+  "unopened_stage_3": [
+    "FA-480",
+    "FA-360",
+    "FB-360",
+    "FA-480 random reset",
+    "FA-480 glyph shuffle"
+  ],
+  "utc": "2026-11-27T12:25:37.551+00:00"
+}
