@@ -1,0 +1,1103 @@
+{
+  "ambiguity": {
+    "budget_cpu_seconds": 1200,
+    "row": 2,
+    "scope": "All other mutable moved sets supplied; their internal moves are free.",
+    "wire": {
+      "bytes": 6879,
+      "path": "generated/learnfree_1925/ambiguity_FA-360_k1/puzzle.txt",
+      "sha256": "80646aaaf4a73dbda5dcc29c64ceeb464c877186cfc436456f92cc80dba330aa"
+    }
+  },
+  "awake_seconds": 699.25,
+  "binary": {
+    "bytes": 136256,
+    "path": "generated/learnfree_1925/ls1925_search",
+    "sha256": "a2e3a73af28eba5737a4a7d234d6bdb26d070b1c2093b1bff41012d817be865a"
+  },
+  "build": [
+    "clang++",
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "generated/learnfree_1925/ls1925_search.cpp",
+    "-o",
+    "generated/learnfree_1925/ls1925_search"
+  ],
+  "clock": "CLOCK_UPTIME_RAW total/stage deadlines, process CPU per solver cap",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "controller": {
+    "bytes": 27617,
+    "path": "scripts/ls1925_run.py",
+    "sha256": "fc85a8541f090f8806b3ca9e69a9ab9385bbeccd51ca5b83765a7c25b0ae5a3a"
+  },
+  "frozen_cases": {
+    "extra_base_FA-360_k10": {
+      "budget_cpu_seconds": 120,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 17,
+      "k": 10,
+      "supplied_rows": [
+        4,
+        8,
+        10,
+        11,
+        13,
+        14,
+        18,
+        19,
+        20,
+        26
+      ],
+      "wire": {
+        "bytes": 6689,
+        "path": "generated/learnfree_1925/extra_base_FA-360_k10/puzzle.txt",
+        "sha256": "e16925ce1b1459ba4a64f08f75afa98989bff5564c0c91abbbbd7b7addd0accf"
+      },
+      "wrong": null
+    },
+    "extra_base_FA-360_k13": {
+      "budget_cpu_seconds": 120,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 20,
+      "k": 13,
+      "supplied_rows": [
+        4,
+        8,
+        11,
+        13,
+        18,
+        19,
+        26
+      ],
+      "wire": {
+        "bytes": 6652,
+        "path": "generated/learnfree_1925/extra_base_FA-360_k13/puzzle.txt",
+        "sha256": "79aa9c51eafa905cc3604e6eb408f7e0b672fe632c42a786aff7dad4c8cf3b2c"
+      },
+      "wrong": null
+    },
+    "main_FA-360_k1": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 8,
+      "k": 1,
+      "supplied_rows": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6803,
+        "path": "generated/learnfree_1925/main_FA-360_k1/puzzle.txt",
+        "sha256": "d01eb78f131ab5b310d3bd94ab2f84ff0750617e366c006bfc08435c4091a011"
+      },
+      "wrong": null
+    },
+    "main_FA-360_k10": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 17,
+      "k": 10,
+      "supplied_rows": [
+        4,
+        8,
+        10,
+        11,
+        13,
+        14,
+        18,
+        19,
+        20,
+        26
+      ],
+      "wire": {
+        "bytes": 6689,
+        "path": "generated/learnfree_1925/main_FA-360_k10/puzzle.txt",
+        "sha256": "e16925ce1b1459ba4a64f08f75afa98989bff5564c0c91abbbbd7b7addd0accf"
+      },
+      "wrong": null
+    },
+    "main_FA-360_k13": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 20,
+      "k": 13,
+      "supplied_rows": [
+        4,
+        8,
+        11,
+        13,
+        18,
+        19,
+        26
+      ],
+      "wire": {
+        "bytes": 6652,
+        "path": "generated/learnfree_1925/main_FA-360_k13/puzzle.txt",
+        "sha256": "79aa9c51eafa905cc3604e6eb408f7e0b672fe632c42a786aff7dad4c8cf3b2c"
+      },
+      "wrong": null
+    },
+    "main_FA-360_k14": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 21,
+      "k": 14,
+      "supplied_rows": [
+        4,
+        8,
+        11,
+        13,
+        19,
+        26
+      ],
+      "wire": {
+        "bytes": 6641,
+        "path": "generated/learnfree_1925/main_FA-360_k14/puzzle.txt",
+        "sha256": "d3b26a6724fb1b140d6b38f0c3fc2b7648e40e6998a0d948c3e50bd59fac394e"
+      },
+      "wrong": null
+    },
+    "main_FA-360_k2": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 9,
+      "k": 2,
+      "supplied_rows": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6790,
+        "path": "generated/learnfree_1925/main_FA-360_k2/puzzle.txt",
+        "sha256": "f13a158253cee767695a23d099135f1f7483a075fbef229f82b80decc3764c12"
+      },
+      "wrong": null
+    },
+    "main_FA-360_k4": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 11,
+      "k": 4,
+      "supplied_rows": [
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6765,
+        "path": "generated/learnfree_1925/main_FA-360_k4/puzzle.txt",
+        "sha256": "d465ac6027eca7effba04dd7c6908105b34e661c59bffd32b4d92352a4432c80"
+      },
+      "wrong": null
+    },
+    "main_FA-360_k7": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 14,
+      "k": 7,
+      "supplied_rows": [
+        4,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        18,
+        19,
+        20,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6726,
+        "path": "generated/learnfree_1925/main_FA-360_k7/puzzle.txt",
+        "sha256": "cd6992f2f0f220b21c97d54c147c4c60eaa155620be242be4f3112a29a8bdd6c"
+      },
+      "wrong": null
+    },
+    "main_FB-360_k1": {
+      "budget_cpu_seconds": 1200,
+      "case": "FB-360",
+      "control": false,
+      "free_mutable_rows": 8,
+      "k": 1,
+      "supplied_rows": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6809,
+        "path": "generated/learnfree_1925/main_FB-360_k1/puzzle.txt",
+        "sha256": "79cdaca3585c9d0ef950dd3ac76eb4ca0c3c27af5ac64a8450e74a8f2792185c"
+      },
+      "wrong": null
+    },
+    "main_FB-360_k10": {
+      "budget_cpu_seconds": 1200,
+      "case": "FB-360",
+      "control": false,
+      "free_mutable_rows": 17,
+      "k": 10,
+      "supplied_rows": [
+        8,
+        10,
+        11,
+        13,
+        15,
+        18,
+        19,
+        20,
+        21,
+        26
+      ],
+      "wire": {
+        "bytes": 6695,
+        "path": "generated/learnfree_1925/main_FB-360_k10/puzzle.txt",
+        "sha256": "0d3c937c172f0917383b9167243db1818789fcbf3324f84afe537a7fb9a5f9f9"
+      },
+      "wrong": null
+    },
+    "main_FB-360_k13": {
+      "budget_cpu_seconds": 1200,
+      "case": "FB-360",
+      "control": false,
+      "free_mutable_rows": 20,
+      "k": 13,
+      "supplied_rows": [
+        8,
+        11,
+        13,
+        18,
+        19,
+        20,
+        26
+      ],
+      "wire": {
+        "bytes": 6657,
+        "path": "generated/learnfree_1925/main_FB-360_k13/puzzle.txt",
+        "sha256": "e90b1bc1060f4e128aa3534e3723dd2587fef6bf7e9687fcf21ec149bea5a34e"
+      },
+      "wrong": null
+    },
+    "main_FB-360_k14": {
+      "budget_cpu_seconds": 1200,
+      "case": "FB-360",
+      "control": false,
+      "free_mutable_rows": 21,
+      "k": 14,
+      "supplied_rows": [
+        8,
+        11,
+        13,
+        19,
+        20,
+        26
+      ],
+      "wire": {
+        "bytes": 6644,
+        "path": "generated/learnfree_1925/main_FB-360_k14/puzzle.txt",
+        "sha256": "f6cbfe5d77098cfe1d4761d071de76e01c36b9364b4ffce399ed0a9339a3d8df"
+      },
+      "wrong": null
+    },
+    "main_FB-360_k2": {
+      "budget_cpu_seconds": 1200,
+      "case": "FB-360",
+      "control": false,
+      "free_mutable_rows": 9,
+      "k": 2,
+      "supplied_rows": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6797,
+        "path": "generated/learnfree_1925/main_FB-360_k2/puzzle.txt",
+        "sha256": "0c6bd60fb26155b2f0447229e5aa3ad3ee2d0a62f666505e2fc1c78a057f604f"
+      },
+      "wrong": null
+    },
+    "main_FB-360_k4": {
+      "budget_cpu_seconds": 1200,
+      "case": "FB-360",
+      "control": false,
+      "free_mutable_rows": 11,
+      "k": 4,
+      "supplied_rows": [
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        26
+      ],
+      "wire": {
+        "bytes": 6771,
+        "path": "generated/learnfree_1925/main_FB-360_k4/puzzle.txt",
+        "sha256": "ce4fe3290d11b7a565469aa71b29b47adbbf5cb27cf24bb71b6a66076c747687"
+      },
+      "wrong": null
+    },
+    "main_FB-360_k7": {
+      "budget_cpu_seconds": 1200,
+      "case": "FB-360",
+      "control": false,
+      "free_mutable_rows": 14,
+      "k": 7,
+      "supplied_rows": [
+        4,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21,
+        26
+      ],
+      "wire": {
+        "bytes": 6733,
+        "path": "generated/learnfree_1925/main_FB-360_k7/puzzle.txt",
+        "sha256": "07d78a527b688805ad275900f350a3bd27896ce2f0784a753cff1467bc73ebef"
+      },
+      "wrong": null
+    },
+    "pilot_FA-360_k1": {
+      "budget_cpu_seconds": 120,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 8,
+      "k": 1,
+      "supplied_rows": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6803,
+        "path": "generated/learnfree_1925/pilot_FA-360_k1/puzzle.txt",
+        "sha256": "d01eb78f131ab5b310d3bd94ab2f84ff0750617e366c006bfc08435c4091a011"
+      },
+      "wrong": null
+    },
+    "pilot_FA-360_k10": {
+      "budget_cpu_seconds": 120,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 17,
+      "k": 10,
+      "supplied_rows": [
+        4,
+        8,
+        10,
+        11,
+        13,
+        14,
+        18,
+        19,
+        20,
+        26
+      ],
+      "wire": {
+        "bytes": 6689,
+        "path": "generated/learnfree_1925/pilot_FA-360_k10/puzzle.txt",
+        "sha256": "e16925ce1b1459ba4a64f08f75afa98989bff5564c0c91abbbbd7b7addd0accf"
+      },
+      "wrong": null
+    },
+    "pilot_FA-360_k13": {
+      "budget_cpu_seconds": 120,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 20,
+      "k": 13,
+      "supplied_rows": [
+        4,
+        8,
+        11,
+        13,
+        18,
+        19,
+        26
+      ],
+      "wire": {
+        "bytes": 6652,
+        "path": "generated/learnfree_1925/pilot_FA-360_k13/puzzle.txt",
+        "sha256": "79aa9c51eafa905cc3604e6eb408f7e0b672fe632c42a786aff7dad4c8cf3b2c"
+      },
+      "wrong": null
+    },
+    "pilot_FA-360_k2": {
+      "budget_cpu_seconds": 120,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 9,
+      "k": 2,
+      "supplied_rows": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6790,
+        "path": "generated/learnfree_1925/pilot_FA-360_k2/puzzle.txt",
+        "sha256": "f13a158253cee767695a23d099135f1f7483a075fbef229f82b80decc3764c12"
+      },
+      "wrong": null
+    },
+    "pilot_FA-360_k4": {
+      "budget_cpu_seconds": 120,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 11,
+      "k": 4,
+      "supplied_rows": [
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6765,
+        "path": "generated/learnfree_1925/pilot_FA-360_k4/puzzle.txt",
+        "sha256": "d465ac6027eca7effba04dd7c6908105b34e661c59bffd32b4d92352a4432c80"
+      },
+      "wrong": null
+    },
+    "pilot_FA-360_k7": {
+      "budget_cpu_seconds": 120,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 14,
+      "k": 7,
+      "supplied_rows": [
+        4,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        18,
+        19,
+        20,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6726,
+        "path": "generated/learnfree_1925/pilot_FA-360_k7/puzzle.txt",
+        "sha256": "cd6992f2f0f220b21c97d54c147c4c60eaa155620be242be4f3112a29a8bdd6c"
+      },
+      "wrong": null
+    },
+    "shuffle_FA-480_k1": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-480-shuffle",
+      "control": true,
+      "free_mutable_rows": 8,
+      "k": 1,
+      "supplied_rows": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6748,
+        "path": "generated/learnfree_1925/shuffle_FA-480_k1/puzzle.txt",
+        "sha256": "ca4902566d94f0245b260b83ae233d8f20b7fe5f16dcdf8bbe3dcbe85fc7027c"
+      },
+      "wrong": null
+    },
+    "shuffle_FA-480_k10": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-480-shuffle",
+      "control": true,
+      "free_mutable_rows": 17,
+      "k": 10,
+      "supplied_rows": [
+        4,
+        8,
+        10,
+        11,
+        13,
+        14,
+        18,
+        19,
+        20,
+        26
+      ],
+      "wire": {
+        "bytes": 6634,
+        "path": "generated/learnfree_1925/shuffle_FA-480_k10/puzzle.txt",
+        "sha256": "b4f569c47d1cd239b3cd1603c7b40d86b384d88f2b7bf929af20d6abfcd75729"
+      },
+      "wrong": null
+    },
+    "shuffle_FA-480_k13": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-480-shuffle",
+      "control": true,
+      "free_mutable_rows": 20,
+      "k": 13,
+      "supplied_rows": [
+        4,
+        8,
+        11,
+        13,
+        18,
+        19,
+        26
+      ],
+      "wire": {
+        "bytes": 6597,
+        "path": "generated/learnfree_1925/shuffle_FA-480_k13/puzzle.txt",
+        "sha256": "c6b5e354f4d15647ffde8fad03526358eb897ec46ceefe007add045412768432"
+      },
+      "wrong": null
+    },
+    "shuffle_FA-480_k2": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-480-shuffle",
+      "control": true,
+      "free_mutable_rows": 9,
+      "k": 2,
+      "supplied_rows": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6735,
+        "path": "generated/learnfree_1925/shuffle_FA-480_k2/puzzle.txt",
+        "sha256": "85ea8f1ae49200cc364b5647a121719fda4ac43490f4e46c6ece41fdb376ef8e"
+      },
+      "wrong": null
+    },
+    "shuffle_FA-480_k4": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-480-shuffle",
+      "control": true,
+      "free_mutable_rows": 11,
+      "k": 4,
+      "supplied_rows": [
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6710,
+        "path": "generated/learnfree_1925/shuffle_FA-480_k4/puzzle.txt",
+        "sha256": "527b3b40a18745682bf93036e2d078b496205a465c4f1404c5f7efa921d83031"
+      },
+      "wrong": null
+    },
+    "shuffle_FA-480_k7": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-480-shuffle",
+      "control": true,
+      "free_mutable_rows": 14,
+      "k": 7,
+      "supplied_rows": [
+        4,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        18,
+        19,
+        20,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6671,
+        "path": "generated/learnfree_1925/shuffle_FA-480_k7/puzzle.txt",
+        "sha256": "6431cc87cd382ad25a4248cd3bee58dbc26ef15dd2cc42d0dcfb97a29ba4fb83"
+      },
+      "wrong": null
+    },
+    "stretch_FA-360_k20": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": false,
+      "free_mutable_rows": 27,
+      "k": 20,
+      "supplied_rows": [],
+      "wire": {
+        "bytes": 6566,
+        "path": "generated/learnfree_1925/stretch_FA-360_k20/puzzle.txt",
+        "sha256": "705316bebfc6e98928b5e0929ca6a24994d06dc5ea5f91b81862b47bc69f0f6c"
+      },
+      "wrong": null
+    },
+    "stretch_FA-480_k20": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-480",
+      "control": false,
+      "free_mutable_rows": 27,
+      "k": 20,
+      "supplied_rows": [],
+      "wire": {
+        "bytes": 6511,
+        "path": "generated/learnfree_1925/stretch_FA-480_k20/puzzle.txt",
+        "sha256": "a56a04ac2fa4e455262d220780ca6ec240cf81c5edb9a44b4c753586cad7bc17"
+      },
+      "wrong": null
+    },
+    "wrong_FA-360_k1": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": true,
+      "free_mutable_rows": 8,
+      "k": 1,
+      "supplied_rows": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6798,
+        "path": "generated/learnfree_1925/wrong_FA-360_k1/puzzle.txt",
+        "sha256": "d777789c0f8f8b667a0035a503488c4f44b686cdf956192806115fa6885f1bc3"
+      },
+      "wrong": [
+        26,
+        [
+          54,
+          77
+        ]
+      ]
+    },
+    "wrong_FA-360_k10": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": true,
+      "free_mutable_rows": 17,
+      "k": 10,
+      "supplied_rows": [
+        4,
+        8,
+        10,
+        11,
+        13,
+        14,
+        18,
+        19,
+        20,
+        26
+      ],
+      "wire": {
+        "bytes": 6684,
+        "path": "generated/learnfree_1925/wrong_FA-360_k10/puzzle.txt",
+        "sha256": "ad23d6737e24467c6754bf95f04d9d272d93d59ea581a92112371bcb1db11b9e"
+      },
+      "wrong": [
+        26,
+        [
+          54,
+          77
+        ]
+      ]
+    },
+    "wrong_FA-360_k13": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": true,
+      "free_mutable_rows": 20,
+      "k": 13,
+      "supplied_rows": [
+        4,
+        8,
+        11,
+        13,
+        18,
+        19,
+        26
+      ],
+      "wire": {
+        "bytes": 6647,
+        "path": "generated/learnfree_1925/wrong_FA-360_k13/puzzle.txt",
+        "sha256": "c20b91a79fdd3848777cb15d3bc27e43cc1a985052a1b53cb20f097e69468ebc"
+      },
+      "wrong": [
+        26,
+        [
+          54,
+          77
+        ]
+      ]
+    },
+    "wrong_FA-360_k2": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": true,
+      "free_mutable_rows": 9,
+      "k": 2,
+      "supplied_rows": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6785,
+        "path": "generated/learnfree_1925/wrong_FA-360_k2/puzzle.txt",
+        "sha256": "01acae6e91ba9f39cc916cfb64ab3536a17fab459e060c9804e3fc5d7974d9db"
+      },
+      "wrong": [
+        26,
+        [
+          54,
+          77
+        ]
+      ]
+    },
+    "wrong_FA-360_k4": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": true,
+      "free_mutable_rows": 11,
+      "k": 4,
+      "supplied_rows": [
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6760,
+        "path": "generated/learnfree_1925/wrong_FA-360_k4/puzzle.txt",
+        "sha256": "ccc8d4b4b69204dc64a4647c452b237e559eac89b14464e51042f56cdb97add5"
+      },
+      "wrong": [
+        26,
+        [
+          54,
+          77
+        ]
+      ]
+    },
+    "wrong_FA-360_k7": {
+      "budget_cpu_seconds": 1200,
+      "case": "FA-360",
+      "control": true,
+      "free_mutable_rows": 14,
+      "k": 7,
+      "supplied_rows": [
+        4,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        18,
+        19,
+        20,
+        24,
+        26
+      ],
+      "wire": {
+        "bytes": 6721,
+        "path": "generated/learnfree_1925/wrong_FA-360_k7/puzzle.txt",
+        "sha256": "ccb3d2adec72b6b7b73747404a43c859bab10f63ddf0f401f8eca368e1b5b165"
+      },
+      "wrong": [
+        26,
+        [
+          54,
+          77
+        ]
+      ]
+    }
+  },
+  "gate": "At least one FA-360 learning pilot read at the same rung where dw1923-v1 reaches its 120 CPU-second cap.",
+  "intake": {
+    "bytes": 4378,
+    "path": "results/learnfree_1925_20261127/ls1925_INTAKE_PINS.json",
+    "sha256": "fcebed27e86901beb8ed95c21910eef67e9cb86179c52dc6e9955ab4f441ee83"
+  },
+  "learning": {
+    "clause_limit": 65536,
+    "literal_types": [
+      "exact moved set",
+      "exact row move"
+    ],
+    "max_literals": 12,
+    "row_order": "smallest relaxed support count at a live watched frontier, then most touch constraints and watched cells"
+  },
+  "main": "Highest reading pilot rung and next pilot rung (k=14 after 13), both packets, plus two controls at the highest rung. Run k=20 only if k=13 reads on both packets. Under the 50-minute awake clock, launch the main cases before any stretch.",
+  "parent": {
+    "bytes": 14572,
+    "path": "results/deckwithheld_1923_20261127/dw1923_FREEZE.json",
+    "sha256": "7ac2df6bd3d8844a2b6030059401dca3dd84db389540576096d6ab04880d64da"
+  },
+  "patch": {
+    "bytes": 41253,
+    "path": "scripts/ls1925_search.patch",
+    "sha256": "dd371186549aa819b6d0ab31c79e97d8d69e846b21388218ea5117d0aa1f3fec"
+  },
+  "rule": "First legal witness sealed before grading. Read requires >=98% and a legal exact replay of all nine messages.",
+  "source": {
+    "bytes": 52487,
+    "path": "generated/learnfree_1925/ls1925_search.cpp",
+    "sha256": "6deeba16f4f3f83591eb442f86dede6bb8aa5176a56ca87ac4fcdda008bd5c76"
+  },
+  "status": "FROZEN",
+  "tests": [
+    {
+      "bytes": 50222,
+      "path": "results/learnfree_1925_20261127/ls1925_TOYS.json",
+      "sha256": "31b822e651a79a6a6ec3363c5efa82fd44819e63c585ac138c7c3377f983124b"
+    },
+    {
+      "bytes": 109187,
+      "path": "results/learnfree_1925_20261127/ls1925_REPLAYS.json",
+      "sha256": "bce8619d30d5fd29cff82444b10e928f9168d9c1775b5f972bed00ab26c76154"
+    }
+  ],
+  "utc": "2026-11-27T12:50:08.249+00:00",
+  "version": "ls1925-v1"
+}

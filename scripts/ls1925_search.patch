@@ -1,0 +1,995 @@
+--- dw1923_search.cpp
++++ ls1925_search.cpp
+@@ -1,4 +1,4 @@
+-// Complete lazy origin and starting-deck search for the synthetic width-four card puzzle.
++// Conflict learning in the lazy starting-deck search for the synthetic width-four card puzzle.
+ // A pull arc dest -> source means deck_after[dest] = deck_before[(source+1)%n].
+ #include <algorithm>
+ #include <array>
+@@ -16,6 +16,8 @@
+ #include <string>
+ #include <sys/time.h>
+ #include <tuple>
++#include <unordered_map>
++#include <unordered_set>
+ #include <vector>
+ 
+ #ifdef __APPLE__
+@@ -62,73 +64,102 @@
+     assert(setitimer(ITIMER_PROF, &timer, nullptr) == 0);
+ }
+ 
++// The same support determines both endpoints of every nonidentity arc.
++// Rank is the order among all lexicographic permutations, including rejected ones.
++struct Move {
++    std::array<int, 4> source{};
++    int rank = -1;
++};
++
++struct Literal {
++    int row = -1;  // -1 denotes a plaintext decision, which is not retained as a nogood.
++    Mask support = 0;
++    int rank = -1;  // -1 denotes the moved set alone.
++    auto operator<=>(const Literal&) const = default;
++};
++
++struct LiteralHash {
++    size_t operator()(const Literal& literal) const {
++        const auto low = static_cast<uint64_t>(literal.support);
++        const auto high = static_cast<uint64_t>(literal.support >> 64);
++        return std::hash<uint64_t>{}(low ^ std::rotl(high, 29) ^
++                                    (uint64_t(literal.row + 1) << 48) ^ (uint64_t(literal.rank + 1) << 56));
++    }
++};
++
++struct ClauseHash {
++    size_t operator()(const std::vector<Literal>& clause) const {
++        size_t hash = 0;
++        for (const Literal& literal : clause)
++            hash = std::rotl(hash, 11) ^ LiteralHash{}(literal);
++        return hash;
++    }
++};
++
+ struct Row {
+-    Points pull, inverse, level{};
++    Points pull;
+     std::array<Mask, MaxCards> allowed{};
+-    Mask used = 0, moved = 0, required = 0;
+-    std::vector<int> assigned_levels, active;
+-    std::vector<Points> menus;
+-    std::array<std::array<uint16_t, MaxCards>, 4> matches{};
+-    Points active_index;
+-    uint16_t remaining = 0;
++    Mask used = 0, moved = 0, required = 0, eligible = 0, selected = 0;
++    std::vector<int> active;
++    std::vector<Move> menu;
++    Move chosen;
++    int support_level = 0, move_level = 0;
+     int policy = -1;  // -1 free; 0 exact support; 1 fully pinned.
+ 
+-    Row() {
+-        pull.fill(-1);
+-        inverse.fill(-1);
+-        active_index.fill(-1);
+-    }
++    Row() { pull.fill(-1); }
+ 
+-    void put(int dest, int src, int decision) {
+-        assert(pull[dest] < 0 && inverse[src] < 0);
++    void put(int dest, int src) {
+         pull[dest] = src;
+-        inverse[src] = dest;
+         used |= bit(src);
+-        level[dest] = decision;
+         if (dest != src) moved |= bit(dest) | bit(src);
+-        if (decision) assigned_levels.push_back(decision);
+-        if (policy == 0 && active_index[dest] >= 0) remaining &= matches[active_index[dest]][src];
+     }
+ 
+-    void undo(int dest, int src, Mask prior_moved, uint16_t prior_remaining) {
+-        if (level[dest]) assigned_levels.pop_back();
+-        pull[dest] = inverse[src] = -1;
+-        level[dest] = 0;
+-        used &= ~bit(src);
+-        moved = prior_moved;
+-        remaining = prior_remaining;
++    int source(int p) const {
++        if (pull[p] >= 0) return pull[p];
++        if ((support_level || policy == 0) && !(selected & bit(p))) return p;
++        return move_level ? chosen.source[count(selected & (bit(p) - 1))] : -1;
+     }
+ 
++    int reason(int p) const {
++        if (pull[p] >= 0) return 0;
++        if (selected & bit(p)) return move_level;
++        return support_level;
++    }
++
++    // Root relaxation only. No assigned search choice is used by the corridors.
+     Mask domain(int dest) const {
+-        if (policy == 0) {
+-            Mask values = 0;
+-            for (int src : active)
+-                if (remaining & matches[active_index[dest]][src]) values |= bit(src);
+-            return values;
+-        }
+-        assert(policy == -1);
+-        const Mask support = moved | required;
+         const Mask here = bit(dest);
+-        const Mask next_support = support | here;
++        const Mask next_support = required | here;
+         const int width = count(next_support);
+         Mask candidates = 0;
+         if (width < 4) candidates = allowed[dest];
+         if (width == 4) candidates = allowed[dest] & next_support;
+         candidates &= ~here;
+-        if (!(support & here)) candidates |= allowed[dest] & here;
+-        return candidates & ~used;
++        if (!(required & here)) candidates |= allowed[dest] & here;
++        return candidates;
+     }
+ 
+-    // Unconditional position constraints and earlier read decisions are the
+-    // only possible reasons a candidate is missing from this row.
+-    void explain(Reasons& reasons) const {
+-        for (int decision : assigned_levels) reasons.set(decision);
++    template<class Visit>
++    bool each_move(Mask support, const std::array<Mask, MaxCards>& permitted, Visit visit) const {
++        std::array<int, 4> dest{};
++        int width = 0, rank = 0;
++        for (Mask left = support; left; left &= left - 1) dest[width++] = first(left);
++        auto source = dest;
++        do {
++            bool valid = true;
++            for (int i = 0; i < width; ++i) {
++                if (dest[i] == source[i] || !(permitted[dest[i]] & bit(source[i]))) {
++                    valid = false;
++                    break;
++                }
++            }
++            if (valid && !visit(Move{source, rank})) return false;
++            ++rank;
++        } while (std::next_permutation(source.begin(), source.begin() + width));
++        return true;
+     }
+ 
+-    void init(int n) {
+-        const Mask all = bit(n) - 1;
+-        std::fill_n(allowed.begin(), n, all);
+-    }
++    void init(int n) { std::fill_n(allowed.begin(), n, bit(n) - 1); }
+ 
+     bool finish_setup(int n) {
+         if (policy == 1) {
+@@ -138,31 +169,19 @@
+             }
+         }
+         if (policy != 0) return true;
++        for (int p : active) selected |= bit(p);
+         for (int p = 0; p < n; ++p) {
+-            if (std::find(active.begin(), active.end(), p) != active.end()) continue;
++            if (selected & bit(p)) continue;
+             if (!(allowed[p] & bit(p))) return false;
+-            put(p, p, 0);
++            put(p, p);
+             allowed[p] = bit(p);
+         }
+-        for (int i = 0; i < int(active.size()); ++i) active_index[active[i]] = i;
+-        auto perm = active;
+-        do {
+-            Points key = pull;
+-            bool valid = true;
+-            for (int i = 0; i < int(active.size()); ++i) {
+-                const int dest = active[i], src = perm[i];
+-                if (dest == src || !(allowed[dest] & bit(src))) valid = false;
+-                key[dest] = src;
+-            }
+-            if (valid) {
+-                const auto flag = uint16_t(1 << menus.size());
+-                for (int i = 0; i < int(active.size()); ++i) matches[i][perm[i]] |= flag;
+-                remaining |= flag;
+-                menus.push_back(key);
+-            }
+-        } while (std::next_permutation(perm.begin(), perm.end()));
+-        for (int p : active) allowed[p] = domain(p);
+-        return remaining != 0;
++        each_move(selected, allowed, [&](Move move) { menu.push_back(move); return true; });
++        for (int i = 0; i < int(active.size()); ++i) {
++            allowed[active[i]] = 0;
++            for (const Move& move : menu) allowed[active[i]] |= bit(move.source[i]);
++        }
++        return !menu.empty();
+     }
+ };
+ 
+@@ -205,9 +224,9 @@
+ class Search {
+ public:
+     Search(std::istream& in, std::ostream& keys, double cap, double pilot, double deadline, bool all_keys,
+-           std::string pilot_name)
+-        : keys(keys), cap(cap), pilot(pilot), deadline(deadline), all_keys(all_keys),
+-          pilot_name(std::move(pilot_name)), cpu_start(cpu()), awake_start(awake()) {
++           std::string pilot_name, std::ostream& learned_log, int scan_row)
++        : keys(keys), learned_log(learned_log), cap(cap), pilot(pilot), deadline(deadline), all_keys(all_keys),
++          pilot_name(std::move(pilot_name)), scan_row(scan_row), cpu_start(cpu()), awake_start(awake()) {
+         int bodies;
+         in >> n >> a >> bodies;
+         assert(2 <= n && n <= MaxCards && 1 <= a && a <= n && bodies >= 1);
+@@ -221,6 +240,7 @@
+         touch_at_row.resize(a);
+         touch_at_cell.resize(a * n);
+         watched.resize(a * n);
++        watched_cells.resize(a);
+         for (int& site : sites) in >> site;
+         assert(std::set<int>(sites.begin(), sites.end()).size() == sites.size());
+         for (int p = 0; p < n; ++p) {
+@@ -252,8 +272,8 @@
+                 int src;
+                 in >> src;
+                 assert(0 <= src && src < n);
+-                if (row.inverse[src] >= 0) invalid = true;
+-                else row.put(p, src, 0);
++                if (row.used & bit(src)) invalid = true;
++                else row.put(p, src);
+             }
+             if (count(row.moved) > (x ? 4 : 0)) invalid = true;
+         }
+@@ -299,13 +319,28 @@
+     }
+ 
+     void run(std::ostream& receipt) {
+-        if (!invalid && !stop_now()) static_read(0);
++        if (!invalid && !stop_now()) {
++            if (scan_row >= 0) {
++                assert(scan_row > 0 && scan_row < a && rows[scan_row].policy == -1);
++                for (int x = 0; x < a; ++x) assert((rows[x].policy == -1) == (x == scan_row));
++                scan_supports();
++            } else {
++                static_read(0);
++            }
++        }
++        dump_nogoods();
+         phase = Finish;
+-        const char* status = capped ? "CAPPED" : witnesses ? (all_keys ? "ENUMERATED" : "KEY") : "KEYLESS";
++        const char* status = capped ? "CAPPED" : scan_row >= 0 ? "SCANNED" : witnesses ? (all_keys ? "ENUMERATED" : "KEY") : "KEYLESS";
+         receipt.precision(12);
+         receipt << "{\"status\":\"" << status << "\",\"solver_cpu_seconds\":" << cpu() - cpu_start
+                 << ",\"awake_seconds\":" << awake() - awake_start << ",\"build_cpu_seconds\":" << build_cpu
+                 << ",\"keys\":" << witnesses << ",\"nodes\":" << nodes << ",\"letter_trials\":" << letter_trials
++                << ",\"cap_cause\":\"" << cap_cause << "\""
++                << ",\"support_trials\":" << support_trials << ",\"move_trials\":" << move_trials
++                << ",\"learned_nogoods\":" << nogoods.size()
++                << ",\"learning_hits\":" << learning_hits << ",\"learning_budget_skips\":" << learning_skips
++                << ",\"scan_sets\":" << scan_sets << ",\"scan_filtered\":" << scan_filtered
++                << ",\"scan_refuted\":" << scan_refuted << ",\"scan_consistent\":" << scan_consistent
+                 << ",\"trace_steps\":" << trace_steps << ",\"route_calls\":" << route_calls
+                 << ",\"corridor_rejections\":" << corridor_rejects << ",\"touch_rejections\":" << touch_rejects
+                 << ",\"watched_steps\":" << watched_steps << ",\"watched_conflicts\":" << watched_conflicts
+@@ -342,11 +377,20 @@
+ 
+ private:
+     std::ostream& keys;
++    std::ostream& learned_log;
+     double cap, pilot, deadline;
+     bool all_keys;
+     std::string pilot_name;
++    int scan_row;
+     double cpu_start, awake_start, build_cpu = 0;
++    const char* cap_cause = "";
+     bool capped = false, invalid = false, pilot_written = false;
++    uint64_t support_trials = 0, move_trials = 0, learning_hits = 0, learning_skips = 0;
++    uint64_t scan_sets = 0, scan_filtered = 0, scan_refuted = 0, scan_consistent = 0, witness_mark = 0;
++    std::array<Literal, MaxLevels> decision{};
++    std::vector<std::vector<Literal>> nogoods;
++    std::unordered_map<Literal, std::vector<size_t>, LiteralHash> indexed;
++    std::unordered_set<std::vector<Literal>, ClauseHash> learned;
+     int n = 0, a = 0, depth = 0, max_depth = 0, max_static = 0, max_reads = 0, max_clock = -1;
+     int supplied_slots = 0, bound_slots = 0, peak_bound_slots = 0, witness_bound_slots = 0;
+     Mask all = 0, consulted = 0, build_consulted = 0, opened_origins = 0;
+@@ -363,6 +407,7 @@
+     std::vector<std::vector<int>> lines, touches, touch_at_row, touch_at_cell;
+     std::vector<Route> routes;
+     std::vector<std::vector<int>> watched;
++    std::vector<Mask> watched_cells;
+     std::vector<WatchPoint> route_watches;
+     std::vector<WatchChange> watch_trail;
+ 
+@@ -379,8 +424,10 @@
+         array_json(out, values);
+     }
+ 
++    bool witness_stop() const { return !all_keys && witnesses > witness_mark; }
++
+     bool stop_now() {
+-        if (capped || (witnesses && !all_keys)) return true;
++        if (capped || witness_stop()) return true;
+         const double time = elapsed_cpu();
+         if (!pilot_written && pilot > 0 && time >= pilot) {
+             std::ofstream out(pilot_name);
+@@ -394,12 +441,14 @@
+             assert(out);
+             pilot_written = true;
+         }
+-        capped = time >= cap || awake() >= deadline;
++        if (time >= cap) cap_cause = "CPU";
++        else if (awake() >= deadline) cap_cause = "AWAKE";
++        capped = *cap_cause;
+         return capped;
+     }
+ 
+     bool stop() {
+-        return capped || (witnesses && !all_keys) || ((++polls & 1023) == 1 && stop_now());
++        return capped || witness_stop() || ((++polls & 1023) == 1 && stop_now());
+     }
+ 
+     // A slot collision or a glyph collision can depend on a different read.
+@@ -446,7 +495,7 @@
+         std::vector<int> cells;
+         for (int i = 0; i < int(actions.size()); ++i) {
+             const int row = actions[i], p = (normalized + 2*n - (offset + i + 1) % n) % n;
+-            if (rows[row].policy == 0 && rows[row].active_index[p] >= 0) return;
++            if (rows[row].policy == 0 && (rows[row].selected & bit(p))) return;
+             if (rows[row].policy == 1 && rows[row].pull[p] != p) return;
+             if (rows[row].policy == -1 && (rows[row].allowed[p] & ~bit(p))) cells.push_back(row * n + p);
+         }
+@@ -599,7 +648,14 @@
+ 
+     void prepare() {
+         forbid_adjacent_arcs();
+-        for (auto& row : rows) if (!row.finish_setup(n)) invalid = true;
++        for (auto& row : rows) {
++            if (!row.finish_setup(n)) invalid = true;
++            if (row.policy == -1) {
++                for (int p = 0; p < n; ++p)
++                    if (!(row.allowed[p] & bit(p))) row.required |= bit(p);
++                if (count(row.required) > 4) invalid = true;
++            }
++        }
+         if (invalid) return;
+         for (const Read& read : reads) {
+             if (read.clock != 0 || read.known < 0) continue;
+@@ -612,6 +668,12 @@
+         for (int p = 0; p < n; ++p) if (reset[p] < 0) opened_origins |= bit(p);
+         make_routes();
+         if (invalid) return;
++        for (Row& row : rows) {
++            if (row.policy != -1) continue;
++            for (int p = 0; p < n; ++p)
++                if (row.allowed[p] & ~bit(p)) row.eligible |= bit(p);
++            if (row.required & ~row.eligible) invalid = true;
++        }
+         for (auto& route : routes) if (!corridor(route)) invalid = true;
+         std::stable_sort(routes.begin(), routes.end(), [](const Route& p, const Route& q) {
+             return std::tuple(p.width_score, p.actions.size(), p.reset_glyph < 0, p.id) <
+@@ -621,7 +683,7 @@
+             const Route& route = routes[i];
+             const WatchPoint next = watch_route(route, int(route.actions.size()) - 1, route.target);
+             route_watches.push_back(next);
+-            if (next.cell >= 0) watched[next.cell].push_back(i);
++            if (next.cell >= 0) watch_add(next.cell, i);
+             Reasons conflict;
+             if (!accept_watch_endpoint(i, next, conflict)) invalid = true;
+         }
+@@ -630,7 +692,7 @@
+     WatchPoint watch_route(const Route& route, int clock, int pos) {
+         for (; clock >= 0; --clock) {
+             ++watched_steps;
+-            const int x = route.actions[clock], source = rows[x].pull[pos];
++            const int x = route.actions[clock], source = rows[x].source(pos);
+             if (source < 0) return {x*n + pos, clock, pos};
+             pos = forward(source);
+             if (!(route.reachable[clock] & bit(pos))) return {-2, clock, pos};
+@@ -657,9 +719,9 @@
+             const WatchPoint next = watch_route(routes[index], old.clock, old.pos);
+             if (!accept_watch_endpoint(index, next, conflict)) return false;
+             watch_trail.push_back({index, old});
+-            bucket.pop_back();
++            watch_pop(cell);
+             route_watches[index] = next;
+-            if (next.cell >= 0) watched[next.cell].push_back(index);
++            if (next.cell >= 0) watch_add(next.cell, index);
+         }
+         return true;
+     }
+@@ -671,43 +733,156 @@
+             const int cell = route_watches[change.route].cell;
+             if (cell >= 0) {
+                 assert(watched[cell].back() == change.route);
+-                watched[cell].pop_back();
++                watch_pop(cell);
+             }
+             route_watches[change.route] = change.previous;
+-            watched[change.previous.cell].push_back(change.route);
++            watch_add(change.previous.cell, change.route);
+         }
+     }
+ 
+-    void explain_route(int index, Reasons& conflict) const {
++    void watch_add(int cell, int route) {
++        watched[cell].push_back(route);
++        watched_cells[cell / n] |= bit(cell % n);
++    }
++
++    void watch_pop(int cell) {
++        watched[cell].pop_back();
++        if (watched[cell].empty()) watched_cells[cell / n] &= ~bit(cell % n);
++    }
++
++    void explain_route(int index, Reasons& conflict, int stop_clock = -1) const {
+         const Route& route = routes[index];
+         int pos = route.target;
+-        for (int i = int(route.actions.size()) - 1; i >= 0; --i) {
++        for (int i = int(route.actions.size()) - 1; i > stop_clock; --i) {
+             const Row& row = rows[route.actions[i]];
+-            assert(row.pull[pos] >= 0);
+-            if (row.level[pos]) conflict.set(row.level[pos]);
+-            pos = forward(row.pull[pos]);
++            const int source = row.source(pos);
++            assert(source >= 0);
++            if (int level = row.reason(pos)) conflict.set(level);
++            pos = forward(source);
+             if (!(route.reachable[i] & bit(pos))) return;
+         }
+     }
+ 
+-    bool touch_possible(int id) const {
+-        for (int cell : touches[id]) {
+-            const Row& row = rows[cell / n];
+-            const int p = cell % n;
+-            if ((row.moved & bit(p)) || (row.pull[p] < 0 && count(row.moved | row.required) < 4)) return true;
++    bool update_row_watches(int x, Mask newly_bound, Reasons& conflict) {
++        phase = Watch;
++        for (Mask todo = watched_cells[x] & newly_bound; todo; todo &= todo - 1) {
++            if (!update_watches(x*n + first(todo), conflict)) {
++                ++watched_conflicts;
++                return false;
++            }
+         }
+-        return false;
++        return true;
+     }
+ 
+-    int blocked_touch(int x, int p, int source, Mask old) {
+-        if (rows[x].policy != -1) return -1;
+-        const std::vector<int>* clauses = nullptr;
+-        if (p == source) clauses = &touch_at_cell[x * n + p];
+-        else if (count(old | rows[x].required) < 4 && count(rows[x].moved | rows[x].required) == 4)
+-            clauses = &touch_at_row[x];
+-        if (!clauses) return -1;
+-        for (int id : *clauses) if (!touch_possible(id)) return id;
+-        return -1;
++    struct Needs {
++        Mask required = 0, eligible = 0;
++        std::array<Mask, MaxCards> permitted{};
++        std::vector<Mask> touches;
++        Reasons proof;
++        bool possible = true;
++    };
++
++    // If every other row in a touch clause has been ruled out, this row must
++    // hit one of its cells. Record only the chosen supports that rule them out.
++    void touch_needs(int x, Needs& needs) const {
++        for (int id : touch_at_row[x]) {
++            Mask local = 0;
++            Reasons proof;
++            bool possible_elsewhere = false;
++            for (int cell : touches[id]) {
++                const int other = cell / n, p = cell % n;
++                const Row& row = rows[other];
++                if (other == x) local |= bit(p);
++                else if (row.support_level) {
++                    if (row.selected & bit(p)) {
++                        possible_elsewhere = true;
++                        break;
++                    }
++                    proof.set(row.support_level);
++                } else if (row.eligible & bit(p)) {
++                    possible_elsewhere = true;
++                    break;
++                }
++            }
++            if (possible_elsewhere) continue;
++            local &= needs.eligible;
++            needs.proof |= proof;
++            if (!local) {
++                needs.possible = false;
++                return;
++            }
++            if (count(local) == 1) needs.required |= local;
++            else needs.touches.push_back(local);
++        }
++    }
++
++    // Each paused route already fixes the destination of its next arc.
++    // The predecessor must be in the root corridor under the watched suffix.
++    void frontier_needs(int x, Needs& needs) const {
++        for (Mask cells = watched_cells[x]; cells; cells &= cells - 1) {
++            const int p = first(cells);
++            for (int id : watched[x*n + p]) {
++                const WatchPoint& watch = route_watches[id];
++                const Mask prior = routes[id].reachable[watch.clock];
++                const Mask admissible = (prior >> 1) | ((prior & 1) << (n-1));
++                const Mask narrowed = needs.permitted[p] & admissible;
++                if (narrowed == needs.permitted[p]) continue;
++                explain_route(id, needs.proof, watch.clock);
++                needs.permitted[p] = narrowed;
++            }
++            if (!(needs.permitted[p] & bit(p))) needs.required |= bit(p);
++            if (!(needs.permitted[p] & ~bit(p))) needs.eligible &= ~bit(p);
++        }
++    }
++
++    Needs support_needs(int x, int p, Mask admissible, const Reasons& proof) const {
++        const Row& row = rows[x];
++        Needs needs;
++        needs.required = row.required;
++        needs.eligible = row.eligible;
++        needs.permitted = row.allowed;
++        frontier_needs(x, needs);
++        if (p >= 0) {
++            const Mask narrowed = needs.permitted[p] & admissible;
++            if (narrowed != needs.permitted[p]) needs.proof |= proof;
++            needs.permitted[p] = narrowed;
++            if (!(narrowed & bit(p))) needs.required |= bit(p);
++            if (!(narrowed & ~bit(p))) needs.eligible &= ~bit(p);
++        }
++        touch_needs(x, needs);
++        needs.possible &= !(needs.required & ~needs.eligible) && count(needs.required) <= 4;
++        return needs;
++    }
++
++    uint64_t support_bound(const Needs& needs) const {
++        if (!needs.possible) return 0;
++        const int forced = count(needs.required), available = count(needs.eligible) - forced;
++        uint64_t ways = 1, total = 0;
++        for (int extra = 0; extra <= std::min(available, 4 - forced); ++extra) {
++            if (extra + forced != 1) total += ways;
++            ways = ways * (available - extra) / (extra + 1);
++        }
++        return total;
++    }
++
++    int constrained_row(int first_row) const {
++        int best = first_row;
++        auto rank = [&](int x) {
++            const Needs needs = support_needs(x, -1, all, {});
++            return std::tuple(support_bound(needs), -int(needs.touches.size()),
++                              -count(watched_cells[x]), x != first_row, x);
++        };
++        auto best_rank = rank(best);
++        for (int x = 1; x < a; ++x) {
++            if (x == first_row || !watched_cells[x] || rows[x].policy != -1 || rows[x].support_level)
++                continue;
++            auto candidate = rank(x);
++            if (candidate < best_rank) {
++                best = x;
++                best_rank = candidate;
++            }
++        }
++        return best;
+     }
+ 
+     Result static_read(int index) {
+@@ -728,15 +903,17 @@
+         if (stop()) return {};
+         if (event == int(order.size())) {
+             phase = Finish;
+-            if (all_keys) enumerate(0);
+-            else finish_one();
+-            return {true, {}};
++            const uint64_t before = witnesses;
++            std::vector<Points> moves(a);
++            complete_rows(0, moves);
++            assert(capped || witnesses > before);
++            return {witnesses > before, {}};
+         }
+         const Read& read = reads[order[event]];
+         if (read.known >= 0) return emit(event, read.known, 0);
+         Result combined;
+-        const int level = ++depth;
+-        max_depth = std::max(max_depth, depth);
++        const int level = new_level();
++        decision[level] = {};
+         for (int x = 0; x < a; ++x) {
+             ++letter_trials;
+             Result part = emit(event, x, level);
+@@ -783,13 +960,18 @@
+                 if (letter_levels[edge]) proof.set(letter_levels[edge]);
+             }
+             Row& row = rows[x];
+-            const int source = row.pull[pos];
++            const int source = row.source(pos);
+             if (source < 0) {
+                 const Mask prior = route ? route->reachable[clock] : (clock || start < 0 ? all : bit(start));
+                 const Mask admissible = (prior >> 1) | ((prior & 1) << (n-1));
+-                return branch(index, event, parent, clock, pos, start, x, admissible, proof);
++                const auto resume = [&] { return match(index, event, deck, clock, pos, start, proof); };
++                if (row.policy == -1 && !row.support_level) {
++                    const int selected = index >= 0 ? constrained_row(x) : x;
++                    return branch_support(selected, selected == x ? pos : -1, admissible, proof, resume);
++                }
++                return branch_move(x, pos, event, admissible, proof, resume);
+             }
+-            if (row.level[pos]) proof.set(row.level[pos]);
++            if (int level = row.reason(pos)) proof.set(level);
+             pos = forward(source);
+             deck = parent;
+             if (route && !(route->reachable[clock] & bit(pos))) {
+@@ -810,58 +992,225 @@
+         return result;
+     }
+ 
+-    Result branch(int index, int event, int deck, int clock, int p, int start, int x, Mask admissible,
+-                  const Reasons& proof) {
+-        phase = Branch;
++    int new_level() {
++        assert(depth + 1 < MaxLevels);
++        max_depth = std::max(max_depth, ++depth);
++        return depth;
++    }
++
++    template<class Visit>
++    bool extend_support(Mask chosen, Mask pool, int left, Visit& visit) {
++        if (!left) return visit(chosen);
++        while (count(pool) >= left) {
++            const int p = first(pool);
++            pool &= pool - 1;
++            if (!extend_support(chosen | bit(p), pool, left - 1, visit)) return false;
++        }
++        return true;
++    }
++
++    template<class Visit>
++    void each_support(Mask required, Mask eligible, Visit visit) {
++        const int forced = count(required);
++        for (int width : {0, 2, 3, 4}) {
++            if (width < forced) continue;
++            if (!extend_support(required, eligible & ~required, width - forced, visit)) break;
++        }
++    }
++
++    static bool hits(Mask support, const Needs& needs) {
++        return std::all_of(needs.touches.begin(), needs.touches.end(),
++                           [support](Mask clause) { return bool(support & clause); });
++    }
++
++    bool viable_support(const Row& row, Mask support, const Needs& needs) const {
++        if (!needs.possible || (needs.required & ~support) || (support & ~needs.eligible) ||
++            !hits(support, needs)) return false;
++        bool viable = false;
++        row.each_move(support, needs.permitted, [&](Move) { viable = true; return false; });
++        return viable;
++    }
++
++    int literal_level(const Literal& literal) const {
++        const Row& row = rows[literal.row];
++        if (row.selected != literal.support) return 0;
++        if (literal.rank < 0) return row.support_level;
++        return row.chosen.rank == literal.rank ? row.move_level : 0;
++    }
++
++    bool learned_conflict(int level, Reasons& conflict) {
++        auto found = indexed.find(decision[level]);
++        if (found == indexed.end()) return false;
++        for (size_t id : found->second) {
++            Reasons proof;
++            bool violated = true;
++            for (const Literal& literal : nogoods[id]) {
++                int active = literal_level(literal);
++                if (!active) {
++                    violated = false;
++                    break;
++                }
++                proof.set(active);
++            }
++            if (violated) {
++                conflict = proof;
++                ++learning_hits;
++                return true;
++            }
++        }
++        return false;
++    }
++
++    void remember(const Result& result) {
++        if (result.found || capped || witness_stop()) return;
++        const size_t size = result.conflict.count();
++        if (!size) return;  // Unconditional conflict immediately backjumps to the root.
++        if (size > 12 || nogoods.size() >= 65'536) {
++            ++learning_skips;
++            return;
++        }
++        std::vector<Literal> clause;
++        for (int level = 1; level <= depth; ++level) {
++            if (!result.conflict[level]) continue;
++            if (decision[level].row < 0) return;
++            clause.push_back(decision[level]);
++        }
++        assert(clause.size() == size);
++        std::sort(clause.begin(), clause.end());
++        if (!learned.insert(clause).second) return;
++        for (const Literal& literal : clause) indexed[literal].push_back(nogoods.size());
++        nogoods.push_back(std::move(clause));
++    }
++
++    void dump_nogoods() {
++        for (const auto& clause : nogoods) {
++            learned_log << '[';
++            const char* delimiter = "";
++            for (const Literal& literal : clause) {
++                learned_log << delimiter << '[' << literal.row << ',';
++                write_mask(learned_log, literal.support);
++                learned_log << ',' << literal.rank << ']';
++                delimiter = ",";
++            }
++            learned_log << "]\n";
++        }
++    }
++
++    template<class Resume>
++    Result with_support(int x, int level, Mask support, Resume resume) {
+         Row& row = rows[x];
+-        Mask choices = row.domain(p) & admissible;
+-        Result combined{false, proof};
+-        if (choices != (admissible & row.allowed[p])) row.explain(combined.conflict);
+-        const int level = ++depth;
+-        max_depth = std::max(max_depth, depth);
+-        const Mask moved = row.moved;
+-        const uint16_t remaining = row.remaining;
+-        while (choices) {
+-            const int source = choices & bit(p) ? p : first(choices);
+-            choices &= ~bit(source);
+-            ++nodes;
+-            ++(source == p ? identity_nodes[x] : active_nodes[x]);
+-            ++by_read[event];
+-            const size_t mark = watch_trail.size();
+-            const size_t reset_mark = reset_trail.size();
+-            row.put(p, source, level);
+-            phase = Touch;
+-            const int conflict = blocked_touch(x, p, source, moved);
++        phase = Branch;
++        ++support_trials;
++        const size_t watches = watch_trail.size(), resets = reset_trail.size();
++        row.support_level = level;
++        row.selected = support;
++        decision[level] = {x, support, -1};
++        Result part;
++        if (!learned_conflict(level, part.conflict)) {
++            if (update_row_watches(x, all ^ support, part.conflict)) part = resume();
++            remember(part);
++        }
++        phase = Unwind;
++        rollback_watches(watches);
++        rollback_reset(resets);
++        row.support_level = 0;
++        row.selected = 0;
++        return part;
++    }
++
++    template<class Resume>
++    Result branch_support(int x, int p, Mask admissible, const Reasons& proof, Resume resume) {
++        const Needs needs = support_needs(x, p, admissible, proof);
++        Result combined{false, needs.proof};
++        if (!needs.possible) return combined;
++        const int level = new_level();
++        each_support(needs.required, needs.eligible, [&](Mask support) {
++            if (stop()) return false;
++            if (!viable_support(rows[x], support, needs)) return true;
++            const Result part = with_support(x, level, support, resume);
++            if (stop()) return false;
++            if (!part.found && !part.conflict[level]) {
++                ++backjumps;
++                combined = part;
++                return false;
++            }
++            combined.found |= part.found;
++            combined.conflict |= part.conflict;
++            return true;
++        });
++        combined.conflict.reset(level);
++        --depth;
++        remember(combined);
++        return combined;
++    }
++
++    template<class Resume>
++    Result branch_move(int x, int p, int event, Mask admissible, const Reasons& proof, Resume resume) {
++        Row& row = rows[x];
++        Needs needs;
++        needs.permitted = row.allowed;
++        frontier_needs(x, needs);
++        if ((needs.permitted[p] & admissible) != needs.permitted[p]) needs.proof |= proof;
++        needs.permitted[p] &= admissible;
++        if (row.support_level) needs.proof.set(row.support_level);
++        Result combined{false, needs.proof};
++        const int level = new_level();
++        row.each_move(row.selected, needs.permitted, [&](Move move) {
++            if (stop()) return false;
++            phase = Branch;
++            ++move_trials;
++            nodes += count(row.selected);
++            active_nodes[x] += count(row.selected);
++            by_read[event] += count(row.selected);
++            const size_t watches = watch_trail.size(), resets = reset_trail.size();
++            row.move_level = level;
++            row.chosen = move;
++            decision[level] = {x, row.selected, move.rank};
+             Result part;
+-            if (conflict >= 0) {
+-                ++touch_rejects;
+-                for (int cell : touches[conflict]) rows[cell / n].explain(part.conflict);
+-            } else {
+-                phase = Watch;
+-                if (!update_watches(x*n + p, part.conflict)) {
+-                    ++watched_conflicts;
+-                } else {
+-                    part = match(index, event, deck, clock - 1, forward(source), start, proof | Reasons{}.set(level));
+-                }
++            if (!learned_conflict(level, part.conflict)) {
++                if (update_row_watches(x, row.selected, part.conflict)) part = resume();
++                remember(part);
+             }
+             phase = Unwind;
+-            rollback_watches(mark);
+-            rollback_reset(reset_mark);
+-            row.undo(p, source, moved, remaining);
+-            if (stop()) break;
++            rollback_watches(watches);
++            rollback_reset(resets);
++            row.move_level = 0;
++            if (stop()) return false;
+             if (!part.found && !part.conflict[level]) {
+-                if (choices) ++backjumps;
+-                --depth;
+-                return part;
++                ++backjumps;
++                combined = part;
++                return false;
+             }
+             combined.found |= part.found;
+             combined.conflict |= part.conflict;
+-        }
++            return true;
++        });
+         combined.conflict.reset(level);
+         --depth;
++        remember(combined);
+         return combined;
+     }
+ 
++    void scan_supports() {
++        const Needs needs = support_needs(scan_row, -1, all, {});
++        const int level = new_level();
++        each_support(0, all, [&](Mask support) {
++            if (capped || stop_now()) return false;
++            ++scan_sets;
++            if (!viable_support(rows[scan_row], support, needs)) {
++                ++scan_filtered;
++                return true;
++            }
++            with_support(scan_row, level, support, [&] { return static_read(0); });
++            if (capped) return false;
++            if (witnesses > witness_mark) ++scan_consistent;
++            else ++scan_refuted;
++            witness_mark = witnesses;
++            return true;
++        });
++        --depth;
++    }
++
+     void output_key(const std::vector<Points>& moves) {
+         // Leave the fitted map partial. A deterministic completion is only
+         // used to re-encrypt and serialize a legal witness.
+@@ -880,7 +1229,7 @@
+                 assert(0 <= src && src < n && !(used & bit(src)));
+                 used |= bit(src);
+                 moved += src != p;
+-                if (rows[x].policy == 0) assert((src != p) == (rows[x].active_index[p] >= 0));
++                if (rows[x].policy == 0) assert((src != p) == (bool(rows[x].selected & bit(p))));
+                 if (rows[x].policy == 1) assert(src == rows[x].pull[p]);
+             }
+             assert(moved <= (x ? 4 : 0));
+@@ -917,51 +1266,39 @@
+         keys << "]}\n";
+     }
+ 
+-    void finish_one() {
+-        std::vector<Points> moves;
+-        for (const Row& row : rows) {
+-            if (row.policy == 0) {
+-                assert(row.remaining);
+-                moves.push_back(row.menus[std::countr_zero(row.remaining)]);
+-                continue;
+-            }
+-            moves.push_back(row.pull);
+-            Points& completed = moves.back();
+-            // A partial injection consists of cycles and paths. Closing each
+-            // path adds no moved vertices. All other slots can stay put.
+-            for (int p = 0; p < n; ++p) {
+-                if (!(row.moved & bit(p)) || row.inverse[p] >= 0) continue;
+-                int end = p;
+-                while (completed[end] >= 0) end = completed[end];
+-                completed[end] = p;
+-            }
+-            for (int p = 0; p < n; ++p) if (completed[p] < 0) completed[p] = p;
+-        }
+-        output_key(moves);
+-    }
+-
+-    void enumerate(int cell) {
++    void complete_rows(int x, std::vector<Points>& moves) {
+         if (stop()) return;
+-        while (cell < a*n && rows[cell / n].pull[cell % n] >= 0) ++cell;
+-        if (cell == a*n) {
+-            std::vector<Points> moves;
+-            for (const Row& row : rows) moves.push_back(row.pull);
++        if (x == a) {
+             output_key(moves);
+             return;
+         }
+-        Row& row = rows[cell / n];
+-        const int p = cell % n;
+-        const Mask moved = row.moved;
+-        const uint16_t remaining = row.remaining;
+-        Mask choices = row.domain(p);
+-        while (choices && !capped) {
+-            const int src = first(choices);
+-            choices &= choices - 1;
+-            row.put(p, src, 0);
+-            enumerate(cell + 1);
+-            row.undo(p, src, moved, remaining);
++        const Row& row = rows[x];
++        if (row.policy == 1) {
++            moves[x] = row.pull;
++            complete_rows(x + 1, moves);
++            return;
+         }
++        const auto use = [&](Mask support, const Move& move) {
++            std::iota(moves[x].begin(), moves[x].begin() + n, 0);
++            int index = 0;
++            for (Mask left = support; left; left &= left - 1) moves[x][first(left)] = move.source[index++];
++            complete_rows(x + 1, moves);
++            return !stop();
++        };
++        if (row.move_level) {
++            use(row.selected, row.chosen);
++            return;
++        }
++        const auto expand = [&](Mask support) {
++            return row.each_move(support, row.allowed, [&](Move move) { return use(support, move); });
++        };
++        if (row.support_level || row.policy == 0) {
++            expand(row.selected);
++        } else {
++            each_support(row.required, row.eligible, expand);
++        }
+     }
++
+ };
+ } // namespace
+ 
+@@ -969,16 +1306,17 @@
+ #ifdef __APPLE__
+     pthread_set_qos_class_self_np(QOS_CLASS_BACKGROUND, 0);
+ #endif
+-    if (argc != 9) return 2;
++    if (argc != 11) return 2;
+     const std::string mode = argv[1];
+-    if (mode != "first" && mode != "all") return 2;
++    if (mode != "first" && mode != "all" && mode != "supports") return 2;
+     std::ifstream input(argv[2]);
+-    std::ofstream keys(argv[3]), receipt(argv[4]);
+-    if (!input || !keys || !receipt) return 2;
++    std::ofstream keys(argv[3]), receipt(argv[4]), learned(argv[9]);
++    if (!input || !keys || !receipt || !learned) return 2;
+     profile();
+-    Search search(input, keys, std::stod(argv[5]), std::stod(argv[6]), std::stod(argv[7]), mode == "all", argv[8]);
++    Search search(input, keys, std::stod(argv[5]), std::stod(argv[6]), std::stod(argv[7]), mode == "all", argv[8], learned, mode == "supports" ? std::stoi(argv[10]) : -1);
+     search.run(receipt);
+     keys.flush();
+     receipt.flush();
+-    return keys && receipt ? 0 : 2;
++    learned.flush();
++    return keys && receipt && learned ? 0 : 2;
+ }
