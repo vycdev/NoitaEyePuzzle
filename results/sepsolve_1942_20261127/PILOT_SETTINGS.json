@@ -1,0 +1,63 @@
+{
+  "awake_seconds": 1027.884,
+  "b_controls": "Use the matched Separator16 plant's space move in all three arms.",
+  "binary": {
+    "bytes": 79160,
+    "path": "generated/sepsolve_1942/bin/ss1942-v1",
+    "sha256": "b99bd7a14d015cab3b453abfd88ee44e7e2a018fb1bc9b677dc41e9a8756ceed"
+  },
+  "budget_cpu_seconds": 120,
+  "compiler_flags": [
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic"
+  ],
+  "grading": {
+    "from": "step 1938 / fl1887_intake.certify, with Separator16 legality and forward/inverse replay",
+    "null": "Reject any null yielding an exactly re-encrypting Separator16 key, or any decoded stretch of 40 consecutive symbols whose backed-off four-gram log probability meets the training-book fifth percentile for its selected language.",
+    "panel": "At least three of four qualifying rung-c plants and zero exactly re-encrypting or readable nulls out of eight. Search failures remain unknown for family exclusion.",
+    "pilot": "At least one qualifying b/c read on D1 or D2, and one common rung b or c whose highest physical objective per trie node beats both matched nulls strictly on both decks.",
+    "plant": "At least 1007 of 1027 characters plus nine exact legal replays. For each residual, the answer and candidate legal keys both reproduce the same full ciphertext; record every changed coordinate."
+  },
+  "models": {
+    "calibration": {
+      "en": {
+        "chars": 951726,
+        "edition": 1400,
+        "min_logprob_per_char": -1.857327425932643,
+        "spans": 6947
+      },
+      "fi": {
+        "chars": 601601,
+        "edition": 11940,
+        "min_logprob_per_char": -1.9548377534409633,
+        "spans": 4391
+      }
+    },
+    "languages": {
+      "en": {
+        "bytes": 2370816,
+        "path": "generated/sepsolve_1942/bin/ss1942-en.lm",
+        "sha256": "bce275275afbc51aadad727348eeeb64df160a1e92091a7adc66939c8ebc442c"
+      },
+      "fi": {
+        "bytes": 2370816,
+        "path": "generated/sepsolve_1942/bin/ss1942-fi.lm",
+        "sha256": "3a64e438069b686d17dc39d9c9844e3fcf3b065f39fcfe724957b65f1d58bdce"
+      }
+    },
+    "numpy": "2.5.4"
+  },
+  "native_schedule_budget": 119.7,
+  "search_seed": 26486249,
+  "solver_source": {
+    "bytes": 22442,
+    "path": "scripts/ss1942_solver.cpp",
+    "sha256": "e510c979b7a7fddde54c659c8131d1a13f002659dae34462801c957351e38010"
+  },
+  "status": "FIXED_FOR_DEVELOPMENT",
+  "utc": "2026-11-27T18:00:07.196+00:00",
+  "workers": 1
+}
