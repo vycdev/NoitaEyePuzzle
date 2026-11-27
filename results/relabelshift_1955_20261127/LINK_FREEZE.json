@@ -1,0 +1,13 @@
+{
+  "version": "pg1955-v1",
+  "start_utc": "2026-11-27T20:54:58Z",
+  "start_awake_uptime_conservative": 1335809.0,
+  "hard_awake_seconds": 9000,
+  "prior_geometry_exposure": "The planner reported neighboring offsets for messages 7 and 8. No link census or images were inspected before this freeze.",
+  "anchors": "Unchanged step 1952 signature_hits guards, minimum raw width 24, absolute offset at most 6, symmetric trim 4.",
+  "pairing": "For any fixed ordered message pair take all ordered raw windows disjoint on both arms. Both raw gaps must be nonnegative. The right-minus-left offsets must differ. Unlike the same-offset case the clock shift itself supplies the break, so the shorter raw gap may be zero. No bridge at one common offset is defined across the two anchors.",
+  "gap": "The two signed arm gaps are the differences from the trimmed exclusive stops to the trimmed starts. G=16 bounds the longer arm, allowing at most eight raw clocks in either arm, exactly the step 1952 bound. Keep both arm gaps in the profile. The raw nonoverlap rule prevents trim from creating a gap.",
+  "supply": "Read only the 18 raw window coordinate tuples from the step 1953 receipt, with the same geometry function used by the detector. Count even if shared glyph support is unknown. Stop below one link.",
+  "raw_eye_access": "One deterministic execution only after the fresh practice and power gates pass and the complete test was pushed. There is no key fit.",
+  "detector_sha256": "a3a7292655ce55bf2408a8083a89dcaadf220515fbd8e5bfb20c63840ac62631"
+}
