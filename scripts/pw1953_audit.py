@@ -95,6 +95,7 @@ def closeout():
     if stage2["status"] == "FAIL":
         assert eye is None
     phases = [read(OUT / f"STAGE{i}.json") for i in range(4)]
+    phases.append(read(OUT / "PILOT_SAMPLER_FREEZE.json"))
     timing = sum(phase["cpu_seconds"] for phase in phases if phase is not None)
     scratch_bytes = sum(path.stat().st_size for path in practice.WORK.rglob("*") if path.is_file())
     practice.checkpoint("CLOSEOUT", status="PASS", tables=table_audit(tables),
