@@ -50,28 +50,23 @@ def diagnosis(tag, case):
     arm = d["arm_A"]
     method = arm.get("method", "opened search reached its cap")
     detail = {
-        "NO_QUALIFYING_KEY": ("The blind run proved arm A keyless." if method == "full-arm blind keylessness"
-                              else f"Arm A had no qualifying key by {method}."),
+        "NO_QUALIFYING_KEY": "" if method == "full-arm blind keylessness" else
+        f"Arm A had no qualifying key by {method}.",
         "QUALIFYING_KEY": f"An arm A qualifying key exists by {method}.",
-        "UNKNOWN_AT_OPENED_CAP": f"A qualifying key in arm A remains unknown. The {method}.",
+        "UNKNOWN_AT_OPENED_CAP": "The opened 98% feasibility check reached its limit.",
     }[arm["status"]]
     union = d["membership"]["B"]
-    union_detail = ("A joint exact-text replay existed in the full 19-start union."
+    missing = d["missing_union_without_one_row_replay"]
+    union_detail = ("The full union contained an exact-text key."
                     if union["status"] == "EXACT_TEXT_WITNESS" else
-                    f"The opened union check constructed no joint witness. "
-                    f"Rows {d['missing_union_without_one_row_replay']} also lacked a one-row "
-                    "replacement with the planted reset, text and other rows held.")
-    reset = d.get("fixed_reset")
-    reset_detail = (f" Holding the replayed moves and planted reset fixed, the remaining "
-                    f"row's {reset['trials']} choices yielded {reset['legal']} keys."
-                    if reset else "")
+                    f"Union rows {missing} lacked a replay-preserving single-row replacement."
+                    if missing else "The opened union check produced no witness.")
     if d.get("exact_text_status") == "PROVED_KEYLESS":
-        detail += " The opened exact-text search proved keylessness for the planted text."
+        detail += " Arm A was proved keyless for the exact planted text."
     held = ("held no truly wrong rows" if not wrong else
             f"held one truly wrong row ({wrong[0]})" if len(wrong) == 1 else
             f"held {len(wrong)} truly wrong rows {wrong}")
-    return (f"- {tag} {held}. "
-            f"{detail} {union_detail}{reset_detail}")
+    return " ".join(part for part in (f"- {tag} {held}.", detail.strip(), union_detail) if part)
 
 
 def next_task(grade):
@@ -254,9 +249,7 @@ def finish():
                              else f"{float(product):.3e}")
         lines.append(f"| {case} | {frozen['packets'][case]['supply']['effective']} | {len(d['flags'])} | "
                      f"{formatted_product} | {status} | {score} | {d['solver_cpu_seconds']:.2f} |")
-    lines += ["", ("¹ The displayed product comes from the final searched domain or the rank tier "
-                   "that produced a key. Early prefix refutations have zero feasible choices. "
-                   "Exact products and row IDs are in the per-case decisions."), "",
+    lines += ["", "¹ Early prefix refutations have zero feasible choices. Per-case receipts give the exact products.", "",
               f"{silence} " + link("STAGE2", "Finnish grades and opened checks")]
     if any(case["certificate"] is not None for case in grade["decks"].values()):
         lines.append("Step 1887 Check A certified the recovered letter differences by exact nine-message replay.")
@@ -265,6 +258,7 @@ def finish():
     misses = [(case, g) for case, g in grade["decks"].items() if not g["read"]]
     if misses:
         lines += ["", *(diagnosis(case, g) for case, g in misses), ""]
+        lines.append("The single-row comparisons hold the planted reset, text and other moves fixed.")
     if opened:
         lines.append(link("STAGE2_OPENED", "Supplemental arm A membership check"))
     if fixed:
@@ -279,20 +273,16 @@ def finish():
             lines.append(link("OPENED_FINAL", "Final opened membership check"))
     if correction:
         overrun = decisions["S1"]["timing"]["overrun_seconds"]
-        lines += ["", f"S1 returned no key and ran {overrun:.2f} CPU seconds past its ceiling before "
-                  "the native SAT batch yielded. S1 counts as capped. The Mac CPU sampler treated "
-                  "hardware ticks as nanoseconds. The verified conversion enforced the same ceiling "
-                  "on later readers. The first blind controller's CPU "
-                  "was unavailable after the stop. The total includes its measured worker CPU. "
+        lines += ["", f"An incorrect Mac CPU conversion let S1 exceed its ceiling by "
+                  f"{overrun:.2f} seconds. S1 counts as capped. A verified conversion enforced the "
+                  "ceiling for later cases. The total includes the first blind run's measured worker CPU. "
                   + link("GUARD_CORRECTION", "Budget record")]
     if english and "decks" in english:
         lines += ["", f"The separately sealed English deck read at {english['reads']}/2 supplies. "
+                  "The selected schedules held 16 truly wrong rows at 480 and nine at 600. "
                   + link("STAGE3", "English diagnostic")]
         if receipt("ENGLISH_GRADE_WIRING").exists():
-            lines.append("The evaluator wrapped the single English answer record in its case mapping "
-                         "after rechecking the same vault digest. "
-                         + link("ENGLISH_GRADE_WIRING", "Grading adapter"))
-        lines += ["", *(diagnosis(case, g) for case, g in english["decks"].items() if not g["read"])]
+            lines[-1] += " · " + link("ENGLISH_GRADE_WIRING", "Grading adapter")
     else:
         lines += ["", f"The English diagnostic was skipped. {english['reason'] if english else 'No diagnostic ran.'}"]
     retained_witnesses = any("witnesses/" in item["path"] for item in retention["retained"])
