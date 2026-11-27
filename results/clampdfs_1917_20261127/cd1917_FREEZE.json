@@ -1,0 +1,74 @@
+{
+  "awake_seconds": 673.862,
+  "awake_total": 10800,
+  "binary": {
+    "bytes": 99328,
+    "path": "generated/clampdfs_1917/cd1917_search",
+    "sha256": "ef0f5e0b8568bb0ad01aac901e798a1b89263a7057ae17517e2913390cacb493"
+  },
+  "build": [
+    "clang++",
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "scripts/cd1917_search.cpp",
+    "-o",
+    "generated/clampdfs_1917/cd1917_search"
+  ],
+  "cap_seconds": {
+    "D": 1200,
+    "P": 300,
+    "random": 10,
+    "shuffle": 480
+  },
+  "checks": {
+    "bytes": 31056,
+    "path": "results/clampdfs_1917_20261127/cd1917_STAGE1.json",
+    "sha256": "6bfeaf12d0b89cdf397aedfa701f0a648e89d900a6327d839caee4a6f0200494"
+  },
+  "clock": "Single native worker; process CPU per case; CLOCK_UPTIME_RAW total.",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "controls": "The shuffle uses the plant reset and a 480 CPU-second cap. Caps remain unresolved. A returned exact key fails the control. The random reset is a single seeded uniform permutation with a 10 CPU-second cap, against the unshuffled plant.",
+  "cpu_total": 5000,
+  "decision": "Use the first legal leaf. Persist native receipt and complete witness hash before independent physical replay or grading. The known reset is disclosed in all arms except random controls; P also receives each exact changed set, not its permutation.",
+  "engine_version": "cd1917-v1",
+  "gate": "D on FA-480 needs independent exact nine-message replay and at least 1007/1027 planted letters. Every residual must be witnessed by the legal replay key. Run Stage 2 controls even if either plant arm caps. Open Stage 3 only on a D plant read; 360 pass requires both 360 reads and both 360 controls proved keyless.",
+  "intake": {
+    "bytes": 11472,
+    "path": "results/clampdfs_1917_20261127/cd1917_STAGE0.json",
+    "sha256": "659307b04195f7c532524a3f0e881cedc9734a456da45491faca5d137f7c4a57"
+  },
+  "is_owner_gate": false,
+  "pilot_rule": "At 60 CPU s in D FA-480, snapshot throughput, linear projected nodes and max depth, continuing the identical search under the same 1200 CPU s allowance.",
+  "pilot_seconds": 60,
+  "prune": "Settle only arc cells reached by traces; check row injectivity, W4 support, anchored glyph routes and endpoint touches. Static relaxed reachability and watched routes can refute arcs early. Backjump only across choices absent from the explanation.",
+  "random_seeds": {
+    "FA-360": 191702,
+    "FA-480": 191701
+  },
+  "resource": "Native cases are sequential. Total nominal solver allowance 4880 CPU seconds. Use no additional cases if measured aggregate CPU could breach 5000 seconds.",
+  "search_order": "Merge shared glyph prefixes. Impose known-action routes from the reset or between known sightings of the same glyph, ordered by corridor width score, path length, reset anchoring first, and input discovery order. Then use all unique reads by clock, supplied first, and original body order. For unknown reads test rows 0 to 26. For move arcs try the stationary source first and then remaining sources by slot.",
+  "slot_receipt": "Zero-based starting slots consulted across prep and search, with separate trace and preprocessing lists. Independent replay also lists witness-only starting slots.",
+  "sources": [
+    {
+      "bytes": 34548,
+      "path": "scripts/cd1917_search.cpp",
+      "sha256": "11c67cb8dc146f3c49e794d5f5793c5655fd101d0b619c3244d2991915278033"
+    },
+    {
+      "bytes": 21311,
+      "path": "scripts/cd1917_run.py",
+      "sha256": "caf8ee307e7ce86178edd2ffeac26842a2ae9c77952ee0143a98e38c50acb394"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    }
+  ],
+  "status": "FROZEN",
+  "utc": "2026-11-27T10:49:20.864+00:00",
+  "workers": 1
+}
