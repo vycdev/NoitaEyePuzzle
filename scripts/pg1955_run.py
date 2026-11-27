@@ -7,6 +7,7 @@ from math import isclose
 from random import Random
 import sys
 
+from fm1577_common import encrypt
 from ft1578_runtime import ROOT, pin, read, verify, write
 from pg1955_intake import check_frozen
 from pg1955_links import G, VERSION, detect
@@ -210,7 +211,7 @@ def calibrate(sources, match, candidates):
             for j, seed_value in enumerate(item["regular"]):
                 book = (k + j) % len(sources.books)
                 text = regular(sources, Random(seed_value), book)
-                cipher = old.prior.old.encrypt(text, *key)
+                cipher = encrypt(text, *key)
                 _, rows = detect(cipher)
                 regular_pool.extend([len(survivors), len(shared), link.gap]
                                     for link, shared, survivors in rows)
@@ -255,12 +256,21 @@ def stage1():
     with with_local_sources():
         sources = Sources()
     matched = Match(target())
-    if not validate(sources, matched, seeds["validation"]):
+    repair = read(OUT / "CALIBRATION_REPAIR.json")
+    if repair is not None:
+        verify(repair["validation"])
+        verify(repair["revised_protocol"])
+        verified = read(OUT / "VALIDATION.json")["status"] == "PASS"
+    else:
+        verified = validate(sources, matched, seeds["validation"])
+    if not verified:
         checkpoint("STAGE1", status="FAIL_VALIDATION", raw_eye_reads=0)
         return
     calibrate(sources, matched, seeds["calibration"])
     tables = {law: read(table_path(law)) for law in LAWS}
     files = [OUT / name for name in ("PROTOCOL.json", "SEEDS.json", "VALIDATION.json")]
+    if repair is not None:
+        files.append(OUT / "CALIBRATION_REPAIR.json")
     files.extend(path for law in LAWS for path in (table_path(law), OUT / f"POOL_{law}.json"))
     checkpoint("STAGE1", status="FROZEN", frozen_files=[pin(path) for path in files],
                table_cells=table_audit(tables), raw_eye_reads=0)
