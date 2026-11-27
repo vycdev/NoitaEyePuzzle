@@ -1,0 +1,108 @@
+{
+  "awake_seconds": 843.947,
+  "cap_awake": 10800,
+  "code": [
+    {
+      "bytes": 13324,
+      "path": "scripts/pc1898_paths.cpp",
+      "sha256": "cab0cc3f693d94007250071cb0584c512bee4a6ace054a20a739f34fa169e628"
+    },
+    {
+      "bytes": 9901,
+      "path": "scripts/pc1898_cut.py",
+      "sha256": "159e02693e493cd39328a9dc37e3831c498d7962b2a8ef37b9c2913014f3b8bd"
+    },
+    {
+      "bytes": 10040,
+      "path": "scripts/pc1898_run.py",
+      "sha256": "666dd1191e59cc60d7049fff4ff1ec0d60f31764251546e6723357685f83a8e6"
+    },
+    {
+      "bytes": 6651,
+      "path": "scripts/pc1898_toys.py",
+      "sha256": "8aeebfbfb1615d9f267e60c8465eb8a5fe56506c5939da5bdcc06d5f744c4df0"
+    },
+    {
+      "bytes": 11352,
+      "path": "scripts/mv1401_moves.h",
+      "sha256": "42a102d926c5a3f5742dfe9205aefcf73acae0f1695a53767d75edb159c4353a"
+    },
+    {
+      "bytes": 3758,
+      "path": "scripts/mv1401_matching.h",
+      "sha256": "94fdfe7bfd4695e159fd40bd2ea81bd5277a45cdfa50f28e3a83f7d6a7d190e9"
+    },
+    {
+      "bytes": 8342,
+      "path": "scripts/rf1892_reader.py",
+      "sha256": "dd7b7cddb702265ac09eff1eb4fa4eaf2281ad54e81c7d1215245bd65b2445e2"
+    },
+    {
+      "bytes": 2138,
+      "path": "scripts/rf1892_rank.py",
+      "sha256": "c781b4b2c69fe283a7f20870af8f248ae8088c600401bc29b903d4052da3db08"
+    },
+    {
+      "bytes": 19180,
+      "path": "scripts/rf1892_run.py",
+      "sha256": "5e53cd57854b9781002ef3a0051d33c43ced76cd2b096581abec1976937ae851"
+    }
+  ],
+  "cpu_seconds": 0.004543,
+  "cuts": {
+    "card_splits": 48,
+    "cpu_per_case": 600,
+    "hidden_tail": 8,
+    "regeneration": [
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "scripts/pc1898_paths.cpp",
+        "-o",
+        "results/pathcut_1898_20261127/generated/pc1898_paths"
+      ],
+      "python -B scripts/pc1898_run.py replay"
+    ],
+    "row_splits": 144
+  },
+  "gate": "Both historic S2 broad rows below 100,000, or at least 100-fold product reduction against the unrestricted list-held release. The winner-held counts are a separate comparison under fixed guessed retained rows. After the push, every replay-wrong S2 winner row must keep a replay-equivalent move. Audit joint membership of the planted key separately.",
+  "native": {
+    "bytes": 80976,
+    "path": "results/pathcut_1898_20261127/generated/pc1898_paths",
+    "sha256": "4e87ddb746d597964e5f1f39994979f511b1662fcea5dd93820d253da2ac4a09"
+  },
+  "prior_protocol": {
+    "bytes": 27151,
+    "path": "results/rowfree_1892_20261127/rf1892_protocol.json",
+    "sha256": "ba1946c2c34f64719029a6df9424bcf4457a10819b01fb305f934bc3d1fab8bb"
+  },
+  "prior_ranking": {
+    "bytes": 26419,
+    "path": "results/rowfree_1892_20261127/rf1892_rankings.json",
+    "sha256": "4ca4cb571af3b0376304d79b1c88ede53fc361ad33ef8135356b468f97fd6c12"
+  },
+  "reader": {
+    "cpu_per_case": 1500,
+    "k": 6,
+    "revision": "5abe84da8baecad047673c88c349cb37cb382535",
+    "verdict": "At least 98% of 1,027 letters and exact legal replay of all nine messages, with every difference certified ciphertext-equivalent. The shuffle receives the full configured allowance and returns no key. S3 is diagnostic, including the post-hoc release of every zero-use row."
+  },
+  "remaining_awake_seconds": 9956.053,
+  "stage0": {
+    "bytes": 3535,
+    "path": "results/pathcut_1898_20261127/stage0.json",
+    "sha256": "cb20abdc5f5fac639cc8f4196f896bcf519f358eb720a3d5e88ae24f14a37331"
+  },
+  "stage1": {
+    "bytes": 1148,
+    "path": "results/pathcut_1898_20261127/stage1.json",
+    "sha256": "3931d7cb687ad2118ee1773f7719906d1ec052d459791a1bda9d85b60e51474d"
+  },
+  "status": "FROZEN_BEFORE_S1_OR_S2_VAULT_GRADES",
+  "total_cpu": 7000,
+  "utc": "2026-11-27T05:22:50.952+00:00",
+  "workers": 1
+}

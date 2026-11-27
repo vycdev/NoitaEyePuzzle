@@ -1,3 +1,23 @@
+<!-- BEGIN_PATHCUT_1898 -->
+## Daily summary — November 27, 2026 UTC, step 1898
+
+We tested whether following cards through the messages could rule out enough moves to make a difficult Finnish practice puzzle readable.
+Every legal answer on thirty small puzzles and both saved Finnish control keys survived.
+The two largest groups on the difficult puzzle still held more than five million possible moves each.
+The result stopped the reading trials and produced no new readable text.
+The next test can check pairs of moves together between sightings of the same card.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1898-PATH / 1 | Cut released L1249 moves by following cards through supplied reads and hidden gaps while using the retained move lists. | Sound on 30 toys and two S4 replay-equivalent keys. Kept all 3,409 legal toy keys and cut 10,790 of 11,762 wrong toy moves. [Controls](../results/pathcut_1898_20261127/toys.json) |
+| 1898-POWER / 1 | Reduce both broad S2 rows to fewer than 100,000 candidates or cut the product of six domain sizes 100-fold. | STOP. The broad rows kept 5,437,945 and 5,693,302 candidates. The product fell 1.09-fold. No new reader or vault grade. [Report](PATHCUT_20261127.md) |
+
+| Date and step | Solver and supply | Result and budget |
+| --- | --- | --- |
+| 2026-11-27, 1898 | pc1898-v1, 1870 L1249 and reader 5abe84da8, 600/1,027 letters and 27 sites supplied | Weak cut. Archived benchmark 2/4. Up to 600 CPU s per cut, zero reader CPU s. [Tracked row](../results/pathcut_1898_20261127/tracked_row.json) |
+
+<!-- END_PATHCUT_1898 -->
+
 <!-- BEGIN_ROWFREE_1892 -->
 ## Daily summary — November 27, 2026 UTC, step 1892
 
@@ -37892,3 +37912,16 @@ The old English L1249 loss came from a differently patterned text, and an exact 
 | 1 | UNISCALE1895 Eye handoff | L1249 or W4 retains a positive margin at 918 classes under the six-card correction. | Pessimistic 1.833× finite crossing multiplier with separate right-censor and naming sensitivities. | Withholding sites makes both Finnish margins negative across all estimates, and other ranges straddle zero. No tested move rule establishes a positive margin. Lanes 1–2 should continue with verified cribs. About 767 effective key bits is the all-range target for an independent narrower rule under this finite scenario. [Arithmetic](../results/uniscale_1895_20261127/us1895_STAGE3.json) |
 
 [Report](UNISCALE_20261127.md)
+
+
+<!-- Folded in step 1898 · notes/pending/step1897_IDEAS_ROWS.md · dbe87f4b2f1f4ec8471bc55ec97a7e0f7d97141688ebc93d72b90c832e3467cd -->
+
+## Step 1897 · Four shared move rows
+
+The rejoin test flagged only two of ten practice decks in each language for a four-row law that fits below the target key budget. The real glyphs stayed unopened and the solver lanes gained no evidence to restrict their move menus.
+
+| ID | Tier | Hypothesis and check | Result |
+| --- | --- | --- | --- |
+| 1897-ROWS | 1 | Four shared W4 rows fit below the conditional 767-bit target. Count row choices, letter assignments, reset naming and hidden sites. | **PASS for size.** 559.29 bits with sites supplied and 699.34 with sites withheld for 27 letters. [Choice](../results/narrowrule_1897_20261127/nr1897_CHOICE.json) |
+| 1897-REJOIN | 1 | A same-row fork can produce a literal rejoin. Flag an unmasked contiguous run with four distinct glyphs in the first 24 clocks. Require 8/10 in both languages and at most 1/10 in each control cell. | **UNCLEAR / unpowered at Eye geometry.** English/Finnish hits 2/10 and 2/10, distinct L1249 and W4 each 0/10 and 1/10, free and matched row relabels each 0/10 and 0/10. [Pilot](../results/narrowrule_1897_20261127/nr1897_PILOT.json) |
+| 1897-EYES | 1 | Use one frozen Eye count and 1,999 matched row relabels after a powered practice test. | **GATED.** Zero Eye reads, keys or readable text. [Report](NARROWRULE_20261127.md) |

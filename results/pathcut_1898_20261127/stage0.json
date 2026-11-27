@@ -1,0 +1,90 @@
+{
+  "awake_seconds": 76.504,
+  "cpu_seconds": 3.480417,
+  "free_bytes": 126976000000,
+  "historical_reader_cpu_seconds": 12.536926,
+  "launches": {
+    "S1_k6": {
+      "bytes": 848,
+      "path": "results/rowfree_1892_20261127/rf1892_launch_S1_k6.json",
+      "sha256": "d96dbce0b4b7b645087cfab825b94d98aab800dd8b5666f9754056d8bbc9122d"
+    },
+    "S2_k6": {
+      "bytes": 846,
+      "path": "results/rowfree_1892_20261127/rf1892_launch_S2_k6.json",
+      "sha256": "da05241069db424f686e5d3f0802523ed35d4f7533ef28868af27b7e357532e4"
+    },
+    "oracle_S2": {
+      "bytes": 844,
+      "path": "results/rowfree_1892_20261127/rf1892_launch_oracle_S2.json",
+      "sha256": "71e371714a5ddc6d87f513fccc1d6cdf0632b73d2e2891f4495848ce932054a7"
+    },
+    "pilot4": {
+      "bytes": 1200,
+      "path": "results/rowfree_1892_20261127/rf1892_launch_pilot4.json",
+      "sha256": "f8f1df7237b94ba382206f36b9ffa166b49a5d268020e3575d86e9355652907a"
+    },
+    "pilot6": {
+      "bytes": 1400,
+      "path": "results/rowfree_1892_20261127/rf1892_launch_pilot6.json",
+      "sha256": "656b22537989c505f9fc47b5a59aa4f137918ec0e02f49f18904ef0b9668d69f"
+    },
+    "shuffle_k6": {
+      "bytes": 868,
+      "path": "results/rowfree_1892_20261127/rf1892_launch_shuffle_k6.json",
+      "sha256": "e087b94223a37f3c7996cbceb9f283a1bcaf548bb4488723779ad61d86c04d6f"
+    }
+  },
+  "novelty": [
+    "1294, 1300, 1333, 1340 and 1435 deferred or pruned row entries during search. 1812 lazily transported W4 suffix reads.",
+    "1849 used bounded return paths to refute reader sites. 1882 constructed observed move rows during a proposal-free exact search.",
+    "5abe84da8 already adds arc-level path clauses. 1898 prefilters the complete released-row domains using card paths and retained whole-row lists to a fixed point before the reader starts."
+  ],
+  "packets": {
+    "P": {
+      "bytes": 22672,
+      "path": "results/finpanel_1885_20261127/generated/inputs/fp1885_P.packet.json",
+      "sha256": "d45defec286ef12c5b917140b98e67aca3f6a1a9501d4a4d34b7593751234568"
+    },
+    "S1": {
+      "bytes": 22632,
+      "path": "results/finpanel_1885_20261127/generated/inputs/fp1885_S1.packet.json",
+      "sha256": "759244d5bbade91bc19506eb27f4f7239de72d4a375042167d6c00245242a477"
+    },
+    "S2": {
+      "bytes": 22649,
+      "path": "results/finpanel_1885_20261127/generated/inputs/fp1885_S2.packet.json",
+      "sha256": "7bf819e1894498980a84598a16e761294a322f955e1f0479181f79f24754034a"
+    },
+    "S3": {
+      "bytes": 22645,
+      "path": "results/finpanel_1885_20261127/generated/inputs/fp1885_S3.packet.json",
+      "sha256": "0cdff674016ea822633c02d4c6cfebf29ef6324cf05526ff02bd086a98faf617"
+    },
+    "S4": {
+      "bytes": 22653,
+      "path": "results/finpanel_1885_20261127/generated/inputs/fp1885_S4.packet.json",
+      "sha256": "e56d24af8ec0dc1093092f22a1dda39daa295449e0601a25e885c1eb41820e87"
+    },
+    "shuffle": {
+      "bytes": 22632,
+      "path": "results/finpanel_1885_20261127/generated/inputs/fp1885_shuffle.packet.json",
+      "sha256": "f5522069d72888cbc459b6198b0c6340f6491dd2d90cfe045b40146bd642f8e2"
+    }
+  },
+  "s4_replayed": {
+    "decoded": true,
+    "forward": true,
+    "letters": 1027,
+    "messages": 9,
+    "reverse": true
+  },
+  "s4_witness": {
+    "bytes": 40932,
+    "path": "results/rowfree_1892_20261127/generated/pilot6.reader.json",
+    "sha256": "e5b3ec04765d72da028b4cab5d44baa38d863541715fdecbc9bf81f9d300ba31"
+  },
+  "status": "PASS",
+  "utc": "2026-11-27T05:10:03.504+00:00",
+  "vault_locked": true
+}
