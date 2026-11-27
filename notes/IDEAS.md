@@ -110,6 +110,20 @@ Both practice decks read correctly when the reader positions and the space move 
 | --- | --- | --- | --- | --- |
 | 2026-11-27 / 1950 | sh1950-v1, Separator16 | A 0, B 0, C 120, D 0 | A labelled sites and move supplied, 2/2 exact. B move supplied, 0/2 and zero keys found. C and D with all key components withheld stayed closed. Held-out recovery 0 attempts. | 600 solver CPU s per case, two workers. |
 
+<!-- Folded in step 1949 · notes/pending/step1953_IDEAS_ROWS.md · 2c2097b8f34d383d8169b72e9c749b95e54e96008bff3515a0e20f93a5215cac -->
+
+# Step 1953 · Tier 1 handoff
+
+The practice test distinguished several move laws, including sixteen-card moves from both narrow laws, with zero links in 1,440 same-opening replacements. The single Eye reading found no qualifying break links, so it ruled out no law and yielded no readable text.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1953 calibration | 1 | Wider per-letter moves leave fewer unchanged images across a break. | Replay the frozen detector, then calibrate nine priors with 48 keys each across link counts 3–12. Audit ten separate known-gap decks per law. | PASS. Replayed 41 L1249 and 41 W4 links. Filled 321 cells at 2,000 or more subsamples each and left 5,331 missing. Recovered 195/200 detected survivor sets. |
+| 1953 practice gate | 1 | A per-law survival interval can exclude at least one competing width. | Push the freeze, then test 20 fresh keys per law at seven links and 20–30 shared glyphs. | PASS. All 180 keys scored, self-exclusion 0–2/20, 46 powered directions, 9 gate-qualifying. L1249/W4 excluded W16 19/20 and 20/20. Zero links in 1,440 replacement panels. |
+| 1953 Eye reading | 1 | A practice-powered survival rule could exclude one or more move laws on the Eyes. | One frozen exploratory reading after the practice pass. | UNCLEAR. 18 unrestricted windows, 11 inside the offset range and zero links. Outside the frozen test domain. Zero law exclusions or solver constraints. |
+
+[Report](RELABELWIDTH_20261127.md) · [Power matrix](../results/relabelwidth_1953_20261127/STAGE2.json) · [Eye reading](../results/relabelwidth_1953_20261127/STAGE3.json)
+
 <!-- Folded in step 1947 · notes/pending/step1946_IDEAS_ROWS.md · 02374516563828af4065cc64a8e68e9b204141aa408fc6b2dd5c46b80064bae6 -->
 
 # Step 1946 · Tier 1 handoff
