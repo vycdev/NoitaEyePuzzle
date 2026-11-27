@@ -1,0 +1,93 @@
+{
+  "awake_seconds": 642.182,
+  "free_bytes": 113459200000,
+  "full_EN1": {
+    "budget_cpu_seconds": 600,
+    "certified_differences": 0,
+    "correct_characters": 1027,
+    "exact_key": true,
+    "input": {
+      "bytes": 20605,
+      "path": "results/cribmove_1959_20261127/generated/full/EN1/input.json",
+      "sha256": "58a33c89b42453e9b5c64f3f482e748ad43bd1fc60f224df24679fd03f10ad39"
+    },
+    "process": {
+      "awake_seconds": 6.156093,
+      "finish_utc": "2026-11-27T21:53:47.163+00:00",
+      "launch_utc": "2026-11-27T21:53:41.007+00:00",
+      "peak_rss_bytes": 763052032,
+      "peak_sampled_threads": 1,
+      "preexec_cpu_ceiling": 600,
+      "process_cpu_seconds": 5.321935,
+      "reaped": true,
+      "returncode": 0,
+      "stdout": {
+        "bytes": 96,
+        "path": "results/cribmove_1959_20261127/generated/full/EN1/worker.log",
+        "sha256": "c2cd468136043ba4083441f0d9a6982997a2320c62ef867809809ddeec99db06"
+      },
+      "watchdog": null
+    },
+    "progress": {
+      "build_cpu_seconds": 4.269939,
+      "rejected_relaxations": 0,
+      "search_cpu_seconds": 0.085247,
+      "search_start_cpu": 5.100109,
+      "shape": {
+        "cells": 918,
+        "clauses": 3585899,
+        "crib_move_pairs": 83,
+        "domain_passes": 5,
+        "engine": "fixed-move",
+        "known_cells": 918,
+        "known_space_edges": 183,
+        "root_domain_total": 4707,
+        "transitions": 909,
+        "variables": 936701
+      },
+      "solver": {
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 936701,
+        "restarts": 0
+      },
+      "status": "KEY",
+      "utc": "2026-11-27T21:53:46.918+00:00",
+      "witness_count": 1
+    },
+    "read": true,
+    "reencrypted_messages": 9,
+    "status": "KEY",
+    "total_characters": 1027,
+    "witness_count": 1,
+    "witnesses": {
+      "bytes": 13826,
+      "path": "results/cribmove_1959_20261127/generated/full/EN1/witnesses.json",
+      "sha256": "c547bbae4399269dd97cd859d1b7b03a48e45554609a8e52df431e2b70f90e9c"
+    }
+  },
+  "status": "PASS",
+  "toy_process": {
+    "awake_seconds": 25.16939,
+    "finish_utc": "2026-11-27T21:54:06.175+00:00",
+    "launch_utc": "2026-11-27T21:53:41.005+00:00",
+    "peak_rss_bytes": 126205952,
+    "peak_sampled_threads": 1,
+    "preexec_cpu_ceiling": 1800,
+    "process_cpu_seconds": 22.908203,
+    "reaped": true,
+    "returncode": 0,
+    "stdout": {
+      "bytes": 97,
+      "path": "results/cribmove_1959_20261127/generated/toys.log",
+      "sha256": "d9c311571b3395daadd30db0de3e3588f9b805d439059d420ab4c18dac8f567d"
+    },
+    "watchdog": null
+  },
+  "toys": {
+    "bytes": 8366,
+    "path": "results/cribmove_1959_20261127/TOYS.json",
+    "sha256": "d80fd8e111cc654cb062b83d69840c5c20dd00c7617e564b1bfe4dbb3ab5f8a6"
+  },
+  "utc": "2026-11-27T21:54:06.183+00:00"
+}
