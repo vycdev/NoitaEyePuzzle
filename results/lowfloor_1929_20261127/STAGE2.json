@@ -1,0 +1,347 @@
+{
+  "awake_seconds": 1027.092,
+  "cases": [
+    {
+      "arm": "G",
+      "attempts": [
+        {
+          "awake_seconds": 0.0901489579119,
+          "cpu_cap": 10,
+          "domain_rejects": 0,
+          "first_arc_at_177_reads": 68,
+          "forward_sweeps": 72,
+          "global_states": 4,
+          "keys": 1,
+          "letter_trials": 1,
+          "max_read_clock": 135,
+          "max_reads": 918,
+          "max_static_routes_matched": 410,
+          "native": {
+            "bytes": 3347,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_360_G_plant_first_10/search.json",
+            "sha256": "6ba5f6fb1a98e4165a13de205f6a93c4eef38ae5db46d2d1c27840fb885427b3"
+          },
+          "nodes": 70,
+          "peak_bound_slots": 83,
+          "solver_cpu_seconds": 0.084516,
+          "static_routes": 410,
+          "status": "KEY",
+          "tie_merges_beyond_trie": 0,
+          "unique_reads": 918,
+          "wire": {
+            "bytes": 6927,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_360/plant.G.txt",
+            "sha256": "ac1ed666a16894b63c9a6fec1b378061f1c5c9fb70252bee22d468da15ddeb75"
+          },
+          "witness_bound_slots": 83,
+          "witnesses": {
+            "bytes": 9734,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_360_G_plant_first_10/keys.jsonl",
+            "sha256": "aa090623b1e3c138281caf4133c0f94e7b4fc64957f3f0392c1a9cca90a819e9"
+          }
+        }
+      ],
+      "deck": "FA-360",
+      "draw": "R1",
+      "grade": {
+        "bound_slots": 83,
+        "correct_letters": 1027,
+        "matching_planted_reset_slots": 83,
+        "messages_replayed": 9,
+        "replay_equivalent_differences": [],
+        "status": "READ",
+        "total_letters": 1027
+      },
+      "qualified": true,
+      "rung": 360,
+      "shuffle": {
+        "attempt": {
+          "awake_seconds": 0.00645141699351,
+          "cpu_cap": 300,
+          "domain_rejects": 1,
+          "first_arc_at_177_reads": null,
+          "forward_sweeps": 1,
+          "global_states": 0,
+          "keys": 0,
+          "letter_trials": 0,
+          "max_read_clock": -1,
+          "max_reads": 0,
+          "max_static_routes_matched": 15,
+          "native": {
+            "bytes": 1323,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_360_G_shuffle_first_300/search.json",
+            "sha256": "a0170cc7137f3eaeafb779f8d4d4495f9ec49789cc87ac4bcf2c86832cfe11ce"
+          },
+          "nodes": 1,
+          "peak_bound_slots": 51,
+          "solver_cpu_seconds": 0.006319,
+          "static_routes": 410,
+          "status": "KEYLESS",
+          "tie_merges_beyond_trie": 0,
+          "unique_reads": 918,
+          "wire": {
+            "bytes": 6927,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_360/shuffle.G.txt",
+            "sha256": "6c4e3d00be69cbb215f79ebdde69bdf3ef4a324dcc381714ac3114e4bb39d4da"
+          },
+          "witness_bound_slots": null,
+          "witnesses": {
+            "bytes": 0,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_360_G_shuffle_first_300/keys.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "changed": 595,
+        "passed": true
+      },
+      "status": "READ"
+    },
+    {
+      "arm": "GT",
+      "attempts": [
+        {
+          "awake_seconds": 0.00143787497655,
+          "cpu_cap": 10,
+          "domain_rejects": 0,
+          "first_arc_at_177_reads": null,
+          "forward_sweeps": 0,
+          "global_states": 0,
+          "keys": 0,
+          "letter_trials": 0,
+          "max_read_clock": -1,
+          "max_reads": 0,
+          "max_static_routes_matched": 0,
+          "native": {
+            "bytes": 1026,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_360_GT_plant_first_10/search.json",
+            "sha256": "333ac93d6d29e38e7d8e0dc2e407400f06b43aad1604b2b4925d8451a1a03e3f"
+          },
+          "nodes": 0,
+          "peak_bound_slots": 0,
+          "solver_cpu_seconds": 0.001401,
+          "static_routes": 0,
+          "status": "KEYLESS",
+          "tie_merges_beyond_trie": 215,
+          "unique_reads": 918,
+          "wire": {
+            "bytes": 11831,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_360/plant.GT.txt",
+            "sha256": "6df91b7cf1adb09545223c85d935c15b783fb3b14fedcb49673aaca3c406222c"
+          },
+          "witness_bound_slots": null,
+          "witnesses": {
+            "bytes": 0,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_360_GT_plant_first_10/keys.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "deck": "FA-360",
+      "draw": "R1",
+      "qualified": false,
+      "rung": 360,
+      "status": "KEYLESS"
+    },
+    {
+      "arm": "G",
+      "attempts": [
+        {
+          "awake_seconds": 10.483694375,
+          "cpu_cap": 10,
+          "domain_rejects": 5194,
+          "first_arc_at_177_reads": null,
+          "forward_sweeps": 11134,
+          "global_states": 6141,
+          "keys": 0,
+          "letter_trials": 5382,
+          "max_read_clock": 64,
+          "max_reads": 84,
+          "max_static_routes_matched": 29,
+          "native": {
+            "bytes": 1730,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_240_G_plant_first_10/search.json",
+            "sha256": "1f77d278ce9c188c4fc7f2a722ee3b2876f99ea445b55083c3857ea5ce451dbc"
+          },
+          "nodes": 946,
+          "peak_bound_slots": 54,
+          "solver_cpu_seconds": 10.000653,
+          "static_routes": 29,
+          "status": "CAPPED",
+          "tie_merges_beyond_trie": 0,
+          "unique_reads": 918,
+          "wire": {
+            "bytes": 6972,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_240/plant.G.txt",
+            "sha256": "900abaa5fdf2d131ee3fc9d05598375e709b3d5fb59ab662818515d6323246f2"
+          },
+          "witness_bound_slots": null,
+          "witnesses": {
+            "bytes": 0,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_240_G_plant_first_10/keys.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "awake_seconds": 63.69724125,
+          "cpu_cap": 60,
+          "domain_rejects": 34335,
+          "first_arc_at_177_reads": 1032,
+          "forward_sweeps": 58117,
+          "global_states": 41136,
+          "keys": 0,
+          "letter_trials": 36094,
+          "max_read_clock": 75,
+          "max_reads": 294,
+          "max_static_routes_matched": 29,
+          "native": {
+            "bytes": 2178,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_240_G_plant_first_60/search.json",
+            "sha256": "435728c7523b67ba8a6b9d63cd45deaa8e0ef5b69f3b7845dd049709285fd2f8"
+          },
+          "nodes": 5229,
+          "peak_bound_slots": 83,
+          "solver_cpu_seconds": 60.000777,
+          "static_routes": 29,
+          "status": "CAPPED",
+          "tie_merges_beyond_trie": 0,
+          "unique_reads": 918,
+          "wire": {
+            "bytes": 6972,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_240/plant.G.txt",
+            "sha256": "900abaa5fdf2d131ee3fc9d05598375e709b3d5fb59ab662818515d6323246f2"
+          },
+          "witness_bound_slots": null,
+          "witnesses": {
+            "bytes": 0,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_240_G_plant_first_60/keys.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "awake_seconds": 304.355133916,
+          "cpu_cap": 300,
+          "domain_rejects": 191349,
+          "first_arc_at_177_reads": 1032,
+          "forward_sweeps": 302403,
+          "global_states": 227235,
+          "keys": 0,
+          "letter_trials": 200680,
+          "max_read_clock": 89,
+          "max_reads": 307,
+          "max_static_routes_matched": 29,
+          "native": {
+            "bytes": 2233,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_240_G_plant_first_300/search.json",
+            "sha256": "af0afca6a55829da1f28776d577268a5cb5b5cb1b1375267169735e72d306bd5"
+          },
+          "nodes": 26742,
+          "peak_bound_slots": 83,
+          "solver_cpu_seconds": 300.000144,
+          "static_routes": 29,
+          "status": "CAPPED",
+          "tie_merges_beyond_trie": 0,
+          "unique_reads": 918,
+          "wire": {
+            "bytes": 6972,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_240/plant.G.txt",
+            "sha256": "900abaa5fdf2d131ee3fc9d05598375e709b3d5fb59ab662818515d6323246f2"
+          },
+          "witness_bound_slots": null,
+          "witnesses": {
+            "bytes": 0,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_240_G_plant_first_300/keys.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "deck": "FA-360",
+      "draw": "R1",
+      "qualified": false,
+      "rung": 240,
+      "status": "CAPPED"
+    },
+    {
+      "arm": "GT",
+      "attempts": [
+        {
+          "awake_seconds": 0.00232649990357,
+          "cpu_cap": 10,
+          "domain_rejects": 1,
+          "first_arc_at_177_reads": null,
+          "forward_sweeps": 1,
+          "global_states": 0,
+          "keys": 0,
+          "letter_trials": 0,
+          "max_read_clock": -1,
+          "max_reads": 0,
+          "max_static_routes_matched": 10,
+          "native": {
+            "bytes": 1141,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_240_GT_plant_first_10/search.json",
+            "sha256": "bb75f64baa8707b8d57a4c8c47feab27039ef4729aa87817320fab200b040b30"
+          },
+          "nodes": 1,
+          "peak_bound_slots": 20,
+          "solver_cpu_seconds": 0.002244,
+          "static_routes": 39,
+          "status": "KEYLESS",
+          "tie_merges_beyond_trie": 215,
+          "unique_reads": 918,
+          "wire": {
+            "bytes": 11876,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_240/plant.GT.txt",
+            "sha256": "1f0244fabef04c236c976026409bc573751d0867dbf115fbfe7f89d1d88c81a3"
+          },
+          "witness_bound_slots": null,
+          "witnesses": {
+            "bytes": 0,
+            "path": "results/lowfloor_1929_20261127/generated/runs/FA-360_R1_240_GT_plant_first_10/keys.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "deck": "FA-360",
+      "draw": "R1",
+      "qualified": false,
+      "rung": 240,
+      "status": "KEYLESS"
+    }
+  ],
+  "cumulative_solver_cpu_seconds": 380.179042,
+  "historical_comparison": {
+    "awake_seconds": 302.409466833,
+    "cpu_cap": 300,
+    "keys": 0,
+    "letter_trials": 382062306,
+    "max_reads": 59,
+    "nodes": 260133675,
+    "peak_bound_slots": 51,
+    "solver_cpu_seconds": 300.000191,
+    "static_routes": 29,
+    "stats": {
+      "bytes": 1863,
+      "path": "results/letterfloor_1927_20261127/generated/runs/FA-360_R1_all_240_first_300/search.json",
+      "sha256": "3c9a2711e1e17991dd4ed2379dd57186c65a33462c76b03948b40d457dc3dbbc"
+    },
+    "status": "CAPPED",
+    "supplied_slots": 0,
+    "unique_reads": 918,
+    "wire": {
+      "bytes": 6970,
+      "path": "results/letterfloor_1927_20261127/generated/wires/FA-360_R1_all_240/plant.txt",
+      "sha256": "930c8cfab1146927200468de8ce64b405b6c7b15462d6019301f2d3934bac304"
+    },
+    "witness_bound_slots": null,
+    "witnesses": {
+      "bytes": 0,
+      "path": "results/letterfloor_1927_20261127/generated/runs/FA-360_R1_all_240_first_300/keys.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "progress_open": [
+    "G"
+  ],
+  "read_open": [],
+  "status": "OPEN",
+  "utc": "2026-11-27T13:41:13.134+00:00"
+}

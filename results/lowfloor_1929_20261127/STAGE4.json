@@ -1,0 +1,108 @@
+{
+  "all_reads": 4,
+  "ambiguity": [],
+  "awake_seconds": 4744.221,
+  "capped": 14,
+  "cumulative_solver_cpu_seconds": 4324.970625,
+  "english": [],
+  "floors": {
+    "FA-360": {
+      "G": {
+        "draws": {
+          "R1": {
+            "160": "CAPPED",
+            "240": "CAPPED",
+            "360": "READ"
+          },
+          "R2": {
+            "100": "CAPPED",
+            "160": "CAPPED",
+            "240": "READ"
+          }
+        },
+        "floor_both_draws": null,
+        "lowest_per_draw": {
+          "R1": 360,
+          "R2": 240
+        }
+      },
+      "GT": {
+        "draws": {
+          "R1": {
+            "100": "CAPPED",
+            "160": "CAPPED",
+            "240": "KEYLESS",
+            "360": "KEYLESS"
+          },
+          "R2": {
+            "0": "CAPPED",
+            "60": "CAPPED",
+            "100": "KEYLESS",
+            "160": "KEYLESS",
+            "240": "KEYLESS"
+          }
+        },
+        "floor_both_draws": null,
+        "lowest_per_draw": {
+          "R1": null,
+          "R2": null
+        }
+      }
+    },
+    "FB-360": {
+      "G": {
+        "draws": {
+          "R1": {
+            "100": "CAPPED",
+            "160": "CAPPED",
+            "240": "READ"
+          },
+          "R2": {
+            "100": "CAPPED",
+            "160": "CAPPED",
+            "240": "READ"
+          }
+        },
+        "floor_both_draws": 240,
+        "lowest_per_draw": {
+          "R1": 240,
+          "R2": 240
+        }
+      },
+      "GT": {
+        "draws": {
+          "R1": {
+            "0": "CAPPED",
+            "60": "KEYLESS",
+            "100": "KEYLESS",
+            "160": "KEYLESS",
+            "240": "KEYLESS"
+          },
+          "R2": {
+            "0": "CAPPED",
+            "60": "KEYLESS",
+            "100": "KEYLESS",
+            "160": "KEYLESS",
+            "240": "KEYLESS"
+          }
+        },
+        "floor_both_draws": null,
+        "lowest_per_draw": {
+          "R1": null,
+          "R2": null
+        }
+      }
+    }
+  },
+  "keyless": 13,
+  "qualifying_reads": 4,
+  "shuffle": [
+    "KEYLESS",
+    "KEYLESS",
+    "KEYLESS",
+    "KEYLESS"
+  ],
+  "status": "COMPLETE",
+  "utc": "2026-11-27T14:43:10.283+00:00",
+  "wrong_keys": 0
+}

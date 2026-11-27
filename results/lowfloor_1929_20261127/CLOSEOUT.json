@@ -1,0 +1,87 @@
+{
+  "awake_seconds": 4754.897,
+  "cumulative_solver_cpu_seconds": 4324.970625,
+  "floors": {
+    "floors": {
+      "FA-360": {
+        "G": 360,
+        "GT": null
+      },
+      "FB-360": {
+        "G": 240,
+        "GT": null
+      }
+    },
+    "reuse": "R1 and R2 differ only in order before truncation. At 360 both select the same 360 cells and their wires are byte-identical. Reuse the completed qualifying FA G result at this full-supply rung.",
+    "shared_360_wire_digests": {
+      "FA-360": {
+        "G": {
+          "plant": "ac1ed666a16894b63c9a6fec1b378061f1c5c9fb70252bee22d468da15ddeb75",
+          "shuffle": "6c4e3d00be69cbb215f79ebdde69bdf3ef4a324dcc381714ac3114e4bb39d4da"
+        },
+        "GT": {
+          "plant": "6df91b7cf1adb09545223c85d935c15b783fb3b14fedcb49673aaca3c406222c",
+          "shuffle": "051063c440a749f22a76340fa6b692c0e1d94db6744aa0a1dd42f132177fbb49"
+        }
+      },
+      "FB-360": {
+        "G": {
+          "plant": "5c4ae5a385f809ef88e90736c77eebb0cae643d9d4865d614b52d2bf5cbea3bd",
+          "shuffle": "1167ebc85f8e28341c8bc04bd4c6c909b0dd9bccdf6d641960028d49e37f12e8"
+        },
+        "GT": {
+          "plant": "ff6d38b23ede9cb0e9bc2f567fcf69d7308fc24d7b41aff7878a95ab9df923ba",
+          "shuffle": "9de800faa6fca524d4f08da5ab05468f0d5ba17acdba3910e8450c6b80456702"
+        }
+      }
+    }
+  },
+  "gt_crib_conflict_classes": {
+    "FA-360_R1_100": 0,
+    "FA-360_R1_160": 0,
+    "FA-360_R1_240": 0,
+    "FA-360_R1_360": 2,
+    "FA-360_R2_0": 0,
+    "FA-360_R2_100": 1,
+    "FA-360_R2_160": 2,
+    "FA-360_R2_240": 2,
+    "FA-360_R2_60": 0,
+    "FB-360_R1_0": 0,
+    "FB-360_R1_100": 1,
+    "FB-360_R1_160": 1,
+    "FB-360_R1_240": 1,
+    "FB-360_R1_60": 1,
+    "FB-360_R2_0": 0,
+    "FB-360_R2_100": 1,
+    "FB-360_R2_160": 1,
+    "FB-360_R2_240": 2,
+    "FB-360_R2_60": 1
+  },
+  "independent_wires": 108,
+  "regeneration": {
+    "commands": [
+      "python scripts/lw1929_intake.py",
+      "python scripts/lw1929_freeze.py",
+      "python scripts/lw1929_run.py pilot ladder readout",
+      "python scripts/lw1929_verify.py"
+    ],
+    "replay": "In an isolated scratch checkout of the frozen commit, set a fresh UTC and awake clock in START. After the first two commands restore the tracked FREEZE, TIES and FREEZE_PUSHED receipts so the binary and input pins can be checked.",
+    "requires": "Pinned step 1927 input copies, source and retention receipt from step 1923, Python 3.12 with python-sat, Apple clang and CLOCK_UPTIME_RAW. No Eye inputs."
+  },
+  "replayed_native_keys": 4,
+  "retained": {
+    "bytes": 2368932,
+    "files": 685,
+    "folder": "results/lowfloor_1929_20261127/generated",
+    "kept": "Frozen baseline and global C++ sources and binaries, exact input copies, raw and tied wires, finite fixtures, native receipts and synthetic witnesses for independent replay. Total storage is below 1 GiB.",
+    "method": "SHA-256 of sorted relative path, byte count and SHA-256 lines",
+    "sha256": "a7f4b2c67e94d47888b781e8f7fce19a8ec7a29b3b4ee44f3c6397f823f7435a"
+  },
+  "status": "PASS",
+  "utc": "2026-11-27T14:43:20.958+00:00",
+  "windows_with_false_pairs": {
+    "EN1-600": 12,
+    "FA-360": 8,
+    "FB-360": 11
+  }
+}
