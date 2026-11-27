@@ -1,0 +1,200 @@
+{
+  "archived_holdout": {
+    "bytes": 21113,
+    "path": "results/returnties_1948_20261127/rt1948_STAGE1.json",
+    "sha256": "6ac721805973ab009a040fd217436c32122d286b5e1ee519e0f07badcdd4444c"
+  },
+  "bootstrap": {
+    "method": "Resample whole decks with replacement within each of the eight recipe\u00d7book strata, keeping 12 decks per stratum. Use the same index schedule across laws. Take the 2.5th percentile (linear) of total correct / total accepted. Use zero for a replicate with no related accept.",
+    "replicates": 10000,
+    "seed": 5318365715119046081
+  },
+  "cohorts": "96 independent decks per law. Twelve decks per book within each recipe. Share the source and reader-bank draw across configurations, as in 1948. Use eight fresh books.",
+  "configurations": [
+    "Separator16",
+    "Separator32",
+    "L1249",
+    "W4",
+    "Shared2-75",
+    "Shared2-875"
+  ],
+  "correction": "Gate corrected after 1948. That frozen holdout failed its 1% acceptance cap. All 15 Shared2-875 replacement accepts were true letter ties.",
+  "counts": "Keep all post-fork equal cells. Count true and false accepted cells by deck and arm.",
+  "crib": "Reuse the frozen 1891 curves and ordering. Verify the hard baseline, then add released edges in a conditional projection. Report a second projection with the 148 revised window edges if that union is consistent.",
+  "eye": {
+    "authorization": "One deterministic read/application only if all six practice laws pass.",
+    "ciphertext_path": "data/derived/trigrams.csv",
+    "contradictions": "Test sorted edges cumulatively against hard forks, revised supply, the 1933 trim, their union and revised supply with soft ties. Withhold new fork contradictions and failures of the frozen 1886 chart on a chart-consistent baseline. Report contradictions already present in any baseline.",
+    "no_recovery_gate_credit": true,
+    "pair_groups": "1948 related and unrelated",
+    "shifted_anchor": "Require both clocks beyond the aligned fork. Treat a leading shifted equal run as an opening until its first disagreement.",
+    "shifts": [
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "gate": {
+    "coverage": 0.05,
+    "deck_bootstrap_two_sided_95_lower": 0.97,
+    "denominator_coverage": "all related post-fork equal cells",
+    "denominator_false_fraction": "accepted control cells per arm",
+    "denominator_legacy": "all post-fork equal cells per control arm",
+    "empty_control": "Pass the zero-false clause and report 0/0. An undefined legacy acceptance fails where the old cap decides.",
+    "false_fraction_max": 0.01,
+    "fewer_than": 20,
+    "legacy_cap": 0.01,
+    "legacy_cap_decides_for": [
+      "L1249",
+      "W4",
+      "Separator16",
+      "Separator32"
+    ],
+    "precision": 0.99,
+    "small_arm_false_max": 0,
+    "wilson_two_sided_95_lower": 0.97
+  },
+  "inherited": {
+    "coordinate_system": "Zero-based body clocks after removing the leading frame glyph.",
+    "filters": "No score, glyph-double, window-count or other deck filtering.",
+    "recipes": [
+      "1944-P",
+      "1946-T"
+    ],
+    "related_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "relation": "Pairs sharing a depth-20/24 fork or directly linked by a planted 1944 copy window.",
+    "replacement": "Draw unrelated same-book prose independently, paste the 24-cell shared opening back and require the original fork depths. Leave the other eight bodies and key alone. For the replacement control, score the two originally related pairs it touches.",
+    "replacement_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "template_rates_eighths": [
+      1,
+      2,
+      4
+    ]
+  },
+  "intake": {
+    "bytes": 2996,
+    "path": "results/returnhold_1951_20261127/rh1951_STAGE0.json",
+    "sha256": "cc95b466f887c16e080e57ccde92b4260b3eaedda357f8e51833a73cf14f1a7c"
+  },
+  "rule": {
+    "bytes": 1180,
+    "path": "results/returnties_1948_20261127/rt1948_RULE.json",
+    "sha256": "31beeb32df7e3a4f68f4bd4337d09d5ff79b5c7022b1376b4f61f61ab2091dda"
+  },
+  "rule_predicate": [
+    [
+      "return_length",
+      ">=",
+      5
+    ]
+  ],
+  "scripts": [
+    {
+      "bytes": 1408,
+      "path": "scripts/rh1951_runtime.py",
+      "sha256": "3e8a0e11e1c7bb6bd1e2fb1f843d086eba957391e28c5e75c13ca3e2f38d473a"
+    },
+    {
+      "bytes": 4057,
+      "path": "scripts/rh1951_intake.py",
+      "sha256": "1ba4504baaa0338db51f849c50eef7d08ee4703b53b8ab10410ee5dd0801cbfc"
+    },
+    {
+      "bytes": 8973,
+      "path": "scripts/rh1951_sources.py",
+      "sha256": "1a5f72f45d91707e05c159195c81b7b257b9285144dc5fd2c586ad5787cb1310"
+    },
+    {
+      "bytes": 14530,
+      "path": "scripts/rh1951_run.py",
+      "sha256": "827d2b54ca7217c0c682af917944c2b5bf72b006dd80c5317eb9dd1b61f99d77"
+    },
+    {
+      "bytes": 7977,
+      "path": "scripts/rh1951_eye.py",
+      "sha256": "c1a1c333b394be39a4593891f2fcbaf86fffed16eff44caa8e9a3e6172fedf15"
+    },
+    {
+      "bytes": 4965,
+      "path": "scripts/rh1951_downstream.py",
+      "sha256": "27c5d89d1c983312ae2b73553420c7219df218613f5afec744604934c75ada94"
+    },
+    {
+      "bytes": 8774,
+      "path": "scripts/rh1951_scripture.py",
+      "sha256": "418ae7300e0590c5f9e51d5948e51093c0776e5fd778edf93a6c8ea473868f47"
+    }
+  ],
+  "scripture": {
+    "matched_null": "Sample distinct valid aligned post-fork clocks uniformly without replacement within each released pair, preserving exactly its edge count.",
+    "practice": "Use each planted deck's own accepted related edges and report whether the complete known text survives all. Count empty sets separately.",
+    "scope": "Use the pinned candidates explicitly carried in the 1875/1877 outputs. Report a rank-sample comparison separately if the reproducible 1875 arrays exist. Partial texts remain unresolved at a tie when either endpoint is absent.",
+    "seed": 14253342244822278581,
+    "shuffles": 1000
+  },
+  "seeds": {
+    "bytes": 55985,
+    "path": "results/returnhold_1951_20261127/rh1951_SEEDS.json",
+    "sha256": "805c80af05245651669de1ae66dce3770de1d0b436bb13af813baf9b6b027c24"
+  },
+  "sources": {
+    "bytes": 8171,
+    "path": "results/returnhold_1951_20261127/rh1951_SOURCES.json",
+    "sha256": "5016c8843771cf06c1c0e73d842d6faef057804d6c19293e9f3bbd585f368eee"
+  }
+}

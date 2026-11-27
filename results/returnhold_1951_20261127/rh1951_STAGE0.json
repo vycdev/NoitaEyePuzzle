@@ -1,0 +1,120 @@
+{
+  "awake_seconds": 136.06,
+  "cell_tests": {
+    "aligned_mask_examples": 512,
+    "equal_cells_compared": 2048,
+    "rules": 284
+  },
+  "detector": {
+    "controls": [
+      "R gap and fork",
+      "stray agreement splits gap",
+      "L and right censoring",
+      "O exact suppresses L",
+      "O relabelled and 1929 replay",
+      "legal Separator16 R with unequal states"
+    ],
+    "status": "PASS"
+  },
+  "exact_class_tables": 12,
+  "eye_glyph_reads": 0,
+  "historical_decks": {
+    "1944-P/L1249": 48,
+    "1944-P/Shared2-875": 48,
+    "1946-T/L1249": 48,
+    "1946-T/Shared2-875": 48
+  },
+  "ledger": {
+    "distinction": "1948 already selected, tested and failed the same rule. This declared correction tests fresh decks with false-control ties and deck-level uncertainty. Opening and passage versus fork checks receive no novelty credit.",
+    "exact_duplicate": false,
+    "facts": [
+      44,
+      109,
+      110,
+      111,
+      123,
+      124,
+      129,
+      130,
+      131,
+      132,
+      144,
+      145,
+      146,
+      147
+    ],
+    "prior_fork_checks": [
+      747,
+      750
+    ]
+  },
+  "process_cpu_seconds": 37.021,
+  "revision": "c3a934809",
+  "rule": {
+    "bytes": 1180,
+    "path": "results/returnties_1948_20261127/rt1948_RULE.json",
+    "sha256": "31beeb32df7e3a4f68f4bd4337d09d5ff79b5c7022b1376b4f61f61ab2091dda"
+  },
+  "scores": {
+    "L1249": {
+      "related": {
+        "acceptance": 0.190238165245516,
+        "accepted": 647,
+        "accepted_true": 646,
+        "all_true": 2693,
+        "equal_cells": 3401,
+        "precision": 0.9984544049459042,
+        "wilson95_lower": 0.9912976467929769
+      },
+      "same_opening_replacement": {
+        "acceptance": 0.0,
+        "accepted": 0,
+        "accepted_true": 0,
+        "all_true": 170,
+        "equal_cells": 296,
+        "precision": null,
+        "wilson95_lower": null
+      },
+      "unrelated": {
+        "acceptance": 0.0,
+        "accepted": 0,
+        "accepted_true": 0,
+        "all_true": 2756,
+        "equal_cells": 5322,
+        "precision": null,
+        "wilson95_lower": null
+      }
+    },
+    "Shared2-875": {
+      "related": {
+        "acceptance": 0.18172915500839396,
+        "accepted": 1299,
+        "accepted_true": 1297,
+        "all_true": 6904,
+        "equal_cells": 7148,
+        "precision": 0.9984603541185527,
+        "wilson95_lower": 0.9944035920018615
+      },
+      "same_opening_replacement": {
+        "acceptance": 0.017462165308498253,
+        "accepted": 15,
+        "accepted_true": 15,
+        "all_true": 810,
+        "equal_cells": 859,
+        "precision": 1.0,
+        "wilson95_lower": 0.7961166989641514
+      },
+      "unrelated": {
+        "acceptance": 0.001894736842105263,
+        "accepted": 27,
+        "accepted_true": 27,
+        "all_true": 13100,
+        "equal_cells": 14250,
+        "precision": 1.0,
+        "wilson95_lower": 0.8754449702581327
+      }
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-27T19:50:35.060+00:00"
+}
