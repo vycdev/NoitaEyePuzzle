@@ -1,3 +1,20 @@
+## Daily summary — November 27, 2026 UTC, step 1945
+
+We tried alternate early keys on four Finnish practice puzzles.
+One early key recovered all 288 opening letters of its puzzle, including 67 letters the reader had to infer.
+Every alternate key failed the first check on the remaining text.
+The original early state appeared in none of the four lists, so the trial ended before the new practice puzzles and their shuffled copies.
+The next test will let the reader reconsider the specific card moves involved in a conflict.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1945 intake / 1 | The retained Finnish inputs and frozen readers reproduce the earlier failure. | Check both freezes and 16 packets, replay FA, and regenerate T4's first handoff. | **PASS.** Nine exact FA messages. T4 matched the original wire and failed at the first frontier check with all 83 reset slots right. [Intake](../results/multihand_1945_20261127/STAGE0.json) |
+| 1945 prefixes / 1 | The original early state is among the first 16 replay classes in at least two of three conflicts. | Enumerate at the archived depth by reset and text, then by text alone. Check the unchanged frontier and verify both groupings on exhaustive toys. | **NOTHING for handoff recovery.** 0/3 original states in the first 16. T3 reproduced the clipped text at rank 1. All 196 representatives in each pass conflicted. [Report](MULTIHAND_20261127.md) |
+
+| UTC date | Step | Reader and law | Known letters and tracked result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1945 | mh1945-pilot with pr1937-v1 and ff1930-v2, W4 Finnish | 480 letters plus copy ties and sites. Original states in first 16 on 0/3 conflict decks. Development and held-out panels gated. | 64 classes per case and grouping. Pilot 709.078 solver CPU s. [Tracked number](../results/multihand_1945_20261127/TRACKED_ROW.json) |
+
 <!-- BEGIN_ISOCHAIN_1943 -->
 
 ## Daily summary — November 27, 2026 UTC, step 1943
@@ -18,6 +35,25 @@ The next test will compare whether the published shifts give consistent card cha
 | 2026-11-27 / 1943 | ic1943-v1, Separator16 | 0. Pilot gate closed before all reader rungs. Held-out 0/4 attempted. | 1,500 CPU s per case planned, up to two workers. Intake and pilot used 5.759 CPU s. |
 
 <!-- END_ISOCHAIN_1943 -->
+
+<!-- Folded in step 1945 · notes/pending/step1944_IDEAS_ROWS.md · 36ab91adb4c5482e9563d83b36bb9b49cabf18e3fcc8ce9fd43529647a118af9 -->
+
+# Step 1944 · Tier 1 rows
+
+The window test could not distinguish the space-triggered shuffle from shuffles triggered by letters on practice decks. The run stopped before opening the Eye glyphs, so it leaves the separator law unresolved.
+
+| Row | Question | Result | Evidence |
+| --- | --- | --- | --- |
+| 1944-FIX / 1 | Do trimmed copy windows fit their alignment offsets on one cycle more often under Separator16? | UNCLEAR. Pilot AUC .4550 versus L1249 and .5200 versus W4, below the .85 bar. Matched null 319/3,200 at .569565. | [Pilot](../results/sepeye_1944_20261127/PILOT.json) |
+| 1944-FREE / 1 | Does an arbitrary shift per window restore separation? | UNCLEAR. Pilot AUC .4475 versus L1249 and .5125 versus W4. Matched null 319/3,200 at .578261. Eye reading closed. | [Freeze](../results/sepeye_1944_20261127/FREEZE.json) · [Report](SEPEYE_20261127.md) |
+
+<!-- Folded in step 1945 · notes/pending/ic1943_IDEAS_ROWS.md · ab925548bb9b8e5342f41f83e51b7204830c019e875d5d8814158922b24903c4 -->
+
+## Step 1943 handoff for lane 3
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1943 handoff / 1 | If the published shifts come from non-space insertions after a common deck state, the fact 144 trimmed maps must be consistent with powers of one 83-card cycle within each proposed common state. | Predeclare the +2 E1/W1 and +1 E4/E5 hypotheses at the published offsets and which windows can share each anchor. Allow one bad aligned pair per window. Test the modular links for inverse conflicts, premature cycles and agreement where windows share an anchor. Compare with same-glyph panels whose window partners are replaced by unrelated same-clock, same-length stretches. Pilot with genuine insertion plants and matched L1249 decks before interpreting chain length. | **PENDING.** Conditional prediction, requiring separate direction for any Eye measurement. [Synthetic basis](../results/isochain_1943_20261127/STAGE1.json) · [Fact 144](EYE_FACTS.md) |
 
 ## Step 1937 · Tier 1 rows
 
