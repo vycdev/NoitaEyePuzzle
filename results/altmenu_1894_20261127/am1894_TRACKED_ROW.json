@@ -1,0 +1,41 @@
+{
+  "allocation": "1887 frozen ciphertext-only allocation; 1890 oracle allocation for FA-480 diagnosis",
+  "awake_remaining": 9892.062,
+  "awake_seconds": 2707.938,
+  "budgets": {
+    "awake_seconds": 12600,
+    "proposal_cpu_seconds_per_deck": 1500,
+    "reader_cpu_seconds_per_deck": 1500,
+    "row_count_cap": 256,
+    "shuffle_reader_cpu_seconds": 1500,
+    "total_cpu_seconds": 12000,
+    "workers": 2
+  },
+  "date_utc": "2026-11-27",
+  "known_letters": {
+    "FA-480-contiguous": 480,
+    "FA-480-effective": 577,
+    "FA-480-original": 480
+  },
+  "menu": "19 starts and exact single-row additions on mutable rows with at most 4 original supplied adjacent uses",
+  "owner_gate_credit": 0,
+  "pilot_measured": {
+    "proposal_cpu": 814.218725,
+    "reader_cpu": 1494.030562,
+    "widening_cpu": 3.625261
+  },
+  "process_and_children_cpu_seconds": 0.002977,
+  "results": {
+    "EN1-600": "PILOT_READ_GATE",
+    "FA-360": "PILOT_READ_GATE",
+    "FA-360-shuffle": "PILOT_READ_GATE",
+    "FA-480": "CPU_CAP, no key, 0 new moves; exact-text witness in original menu union verified after cap",
+    "FB-360": "PILOT_READ_GATE",
+    "FB-480": "PILOT_READ_GATE"
+  },
+  "solver": "1791 W4, wr1784@5abe84da8, supplied floor sites, 1876 copy ties",
+  "status": "OPENED",
+  "step": 1894,
+  "utc": "2026-11-27T04:34:29.951+00:00",
+  "verdict": "b for the menus actually supplied to the frozen FA reader; no new single-row additions"
+}
