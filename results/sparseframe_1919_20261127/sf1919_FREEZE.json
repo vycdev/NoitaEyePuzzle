@@ -1,0 +1,287 @@
+{
+  "awake_remaining_s": 12235.016,
+  "awake_s": 364.984,
+  "backend": {
+    "bytes": 5172976,
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+    "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+  },
+  "bridge": {
+    "bytes": 34120,
+    "path": "generated/coreguide_1914/cg1914_deadline.dylib",
+    "sha256": "fa1a9800c76b75015d87164f1e5e3483ab8137b1a988437812b21199aa3f032f"
+  },
+  "budget": {
+    "deck_solver_cpu_s": 2000,
+    "deletion_cpu_s": 60,
+    "pilot_cpu_s": 300,
+    "release_width": 4,
+    "rounds": 28,
+    "scheduling": "serial, preserve aggregate CPU ceiling",
+    "step_cpu_s": 6000,
+    "workers_max": 2
+  },
+  "control": "Use the FA-480 planted reset and one singleton menu per row, with native rows 1 and 2 also pinned to their planted moves. For rejection replace the first movable held row with a locally legal transposition that fails the independent replay.",
+  "core": "The conjunction of material held-row assumptions activates the scoped formula. Unless a menu is visibly empty, the raw core is the entire material scope. An omitted assumption deactivates the scoped circuit. Each deletion rebuild independently makes every omitted row native. Accept only UNSAT deletions. Trivial pins need no assumptions.",
+  "decision": "Stop on first all-nine legal replay, empty core, or round/CPU/awake cap. Read at >=98 percent planted letters with exact replay certifying differences. Any replaying key on a shuffle fails the control. A shuffle cap remains unresolved.",
+  "encoding": "Fresh 1896 one-hot held moves and 1910 symbolic W4 for released rows in each build. Run the 1910 prefix pass before encoding and extend only after a failed exact replay.",
+  "family": "W4 / wr1910-v1 / jm1896",
+  "invocation_cpu_s": 0.074598,
+  "owner_gate_credit": 0,
+  "packets": {
+    "EN1-600": {
+      "effective": 668,
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/coreguide_1914/inputs/cg1914_EN1-600.mask.json",
+        "sha256": "763256d6b8b46cf350aa7b7678007d21065678f6cf682b6cfc139aed8aaf4f3a"
+      },
+      "menu": {
+        "bytes": 4171867,
+        "path": "generated/coreguide_1914/inputs/cg1914_EN1-600.menu.json",
+        "sha256": "3bd47eb9b73fd4b707c7789fd649045398512729258eb9bb464ad3f70cc7834b"
+      },
+      "packet": {
+        "bytes": 22489,
+        "path": "generated/coreguide_1914/inputs/cg1914_EN1-600.packet.json",
+        "sha256": "9fc01d4b0adee8a006d291b327e671cd3d7fb41e0fe7da2fe72a96b06371cb41"
+      },
+      "supplied": 600
+    },
+    "FA-360": {
+      "effective": 457,
+      "mask": {
+        "bytes": 9456,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-360.mask.json",
+        "sha256": "66015328dc6998a6fcd44f7212b362f492305dc7e715d40017d4c01f3edc15c4"
+      },
+      "menu": {
+        "bytes": 5533019,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-360.menu.json",
+        "sha256": "71618ad4a0bdb0f9adf222313434a3185c0bec8268d28c256d131546354e498d"
+      },
+      "packet": {
+        "bytes": 22995,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-360.packet.json",
+        "sha256": "9600d5456ce26f4caf9c3e22de0ab1cc7a428635f8dcf42a9f7b446fc109ba9c"
+      },
+      "supplied": 360
+    },
+    "FA-480": {
+      "effective": 577,
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-480.mask.json",
+        "sha256": "ba4e2ecd936dd391f0c65dbeafbebed39e22df690cdfd3c5531a370e13c669ab"
+      },
+      "menu": {
+        "bytes": 5580443,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-480.menu.json",
+        "sha256": "8ecd0ba4524daf0ad72a593428ff97e02130107097fa384f17d8cdac45f1be35"
+      },
+      "packet": {
+        "bytes": 22700,
+        "path": "generated/coreguide_1914/inputs/cg1914_FA-480.packet.json",
+        "sha256": "86daf07c26f885ee15f79e702c9889d0d941308e00fe2b16d56080875312163b"
+      },
+      "supplied": 480
+    },
+    "FB-360": {
+      "effective": 485,
+      "mask": {
+        "bytes": 9456,
+        "path": "generated/coreguide_1914/inputs/cg1914_FB-360.mask.json",
+        "sha256": "4a853e514dd3519d2191664e08338882f93f1a43a0da6bc2b2e935fc71607597"
+      },
+      "menu": {
+        "bytes": 3774171,
+        "path": "generated/coreguide_1914/inputs/cg1914_FB-360.menu.json",
+        "sha256": "616484d0fad9a041bb8abd73aa13c2d9acb54a59a195c3a209d2d7813b722041"
+      },
+      "packet": {
+        "bytes": 22940,
+        "path": "generated/coreguide_1914/inputs/cg1914_FB-360.packet.json",
+        "sha256": "c159a2d85612684e1ef0c1a6705573f7c138cb760869e41ec9f527e46ca0eb62"
+      },
+      "supplied": 360
+    },
+    "shuffle-360": {
+      "effective": 457,
+      "mask": {
+        "bytes": 9456,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-360.mask.json",
+        "sha256": "66015328dc6998a6fcd44f7212b362f492305dc7e715d40017d4c01f3edc15c4"
+      },
+      "menu": {
+        "bytes": 5533019,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-360.menu.json",
+        "sha256": "71618ad4a0bdb0f9adf222313434a3185c0bec8268d28c256d131546354e498d"
+      },
+      "packet": {
+        "bytes": 22995,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-360.packet.json",
+        "sha256": "da725891e7b123ca5db08dd7e5c05fc128e9f963e535f55f9103e3dfc1a3a8cb"
+      },
+      "parent": "FA-360",
+      "supplied": 360
+    },
+    "shuffle-600": {
+      "effective": 668,
+      "mask": {
+        "bytes": 9458,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-600.mask.json",
+        "sha256": "763256d6b8b46cf350aa7b7678007d21065678f6cf682b6cfc139aed8aaf4f3a"
+      },
+      "menu": {
+        "bytes": 4171867,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-600.menu.json",
+        "sha256": "3bd47eb9b73fd4b707c7789fd649045398512729258eb9bb464ad3f70cc7834b"
+      },
+      "packet": {
+        "bytes": 22489,
+        "path": "generated/coreguide_1914/inputs/cg1914_shuffle-600.packet.json",
+        "sha256": "ffe081d6d57ca50158c5910d8aa4cac6529f792446eae7fa0b19d0b0208a0814"
+      },
+      "parent": "EN1-600",
+      "supplied": 600
+    }
+  },
+  "pins": [
+    {
+      "bytes": 262,
+      "path": "results/sparseframe_1919_20261127/sf1919_START.json",
+      "sha256": "14140f12686d37ef5f27c0da8d205153708c6bc2d8d659d89edf63114052ed34"
+    },
+    {
+      "bytes": 8169,
+      "path": "results/sparseframe_1919_20261127/sf1919_STAGE0.json",
+      "sha256": "4cb07ac811179dda8048af8c7a45f4e1fed9ddbdcae1bd06cc1053d90cbf46c0"
+    },
+    {
+      "bytes": 23576,
+      "path": "results/sparseframe_1919_20261127/sf1919_TOYS.json",
+      "sha256": "9b28fc1ed12fd9cd10bcc383f3ca94ea33582864fb8cbfac453fcf5986819a9d"
+    },
+    {
+      "bytes": 4639,
+      "path": "scripts/sf1919_checks.py",
+      "sha256": "e053c86d77afea219e82d06bff31287613153a8f98c2c7139754a639ab4a2759"
+    },
+    {
+      "bytes": 7678,
+      "path": "scripts/sf1919_intake.py",
+      "sha256": "915e5fa3eab12fd2f99692221e94cc6f872e725dfb23927c549bd5515088a2fc"
+    },
+    {
+      "bytes": 15926,
+      "path": "scripts/sf1919_run.py",
+      "sha256": "690a67866af55cfcfa28222bf10a7c898eeaa6efd202529ce3923e1d802cb580"
+    },
+    {
+      "bytes": 10982,
+      "path": "scripts/sf1919_solver.py",
+      "sha256": "b4f2d6da30878e1d0ee1b51bddc6376353b3e0d0044cc553384f27162e7cf226"
+    },
+    {
+      "bytes": 19037,
+      "path": "scripts/cg1914_solver.py",
+      "sha256": "5d78297e9a79694379428f40be63945f97ad0fa215c0d9176c2e69ce51e94a52"
+    },
+    {
+      "bytes": 769,
+      "path": "scripts/cg1914_deadline.cpp",
+      "sha256": "e55218c35dd8b27f254025bcf5b2c57334514d63e56ff476b2c74846a9d7a5ae"
+    },
+    {
+      "bytes": 8954,
+      "path": "scripts/cg1914_intake.py",
+      "sha256": "8f2cec01624f19f92d033a818a9c342ea3f37d65308333565052c561ac5020a0"
+    },
+    {
+      "bytes": 7478,
+      "path": "scripts/cg1914_toys.py",
+      "sha256": "75d640a196eafc7e911498534340a186c735330afcc3340db41a64bc773951c1"
+    },
+    {
+      "bytes": 4965,
+      "path": "scripts/cg1914_audit.py",
+      "sha256": "a0326f47f9c773b92d256a0f345a961065c1cffd39199bb2f7af37c7fe05cf96"
+    },
+    {
+      "bytes": 17888,
+      "path": "scripts/wr1910_solver.py",
+      "sha256": "8932cfdb97282cd5efed7cbd9a23b0e5e5a1c468ad3aabde5a641c00ae27fdf1"
+    },
+    {
+      "bytes": 10480,
+      "path": "scripts/wr1784_rule.py",
+      "sha256": "517a9d890b7af867667faf121d7e413cff448ca3630c3bdffcb473fe64aeac3a"
+    },
+    {
+      "bytes": 16653,
+      "path": "scripts/jm1896_solver.py",
+      "sha256": "0903811221ec0fae2533494acaaa5c295d4ef1b173969af3e943852b837d65c5"
+    },
+    {
+      "bytes": 6206,
+      "path": "scripts/jm1896_toys.py",
+      "sha256": "370026b67558890a2f2ea03303ad79e9669c48ae435a804967e2f63536fd3590"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 20648,
+      "path": "scripts/fl1887_intake.py",
+      "sha256": "50d142fd37213ea32e0dd320d881e384d135297c30a4ced8efc71c63af535878"
+    },
+    {
+      "bytes": 4306,
+      "path": "scripts/lw1780_layout.py",
+      "sha256": "0489e9774d12e3201db49580e0892a73dc72a3d07aba3d9bfc945ce1ef612d16"
+    },
+    {
+      "bytes": 11826,
+      "path": "scripts/rc1879_moves.py",
+      "sha256": "e733fbad64b0f70b2bb9df5f4ac6bed716b51d53ca7771c088ee60027ccee717"
+    }
+  ],
+  "python_sat": "1.9.dev17",
+  "release": "Same 1914 order: at most four post-deletion core rows by ascending distinct supplied unequal glyph-pair count, ties by numeric row index.",
+  "stage2": [
+    "EN1-600",
+    "shuffle-600"
+  ],
+  "stage3": [
+    "FA-480",
+    "FA-360",
+    "FB-360",
+    "shuffle-360"
+  ],
+  "stage3_gate": "English reads and no replaying EN1 shuffle key, then FA-480 must read before 360.",
+  "status": "FROZEN",
+  "tier": 1,
+  "timing_pilot_rule": "Measure each fixed-scope decision without shrinking. If the four-row pilot caps, count starting clauses and variables on identical prefixes and stop.",
+  "timing_pilots": [
+    [
+      16,
+      25,
+      2,
+      15
+    ],
+    [
+      16,
+      25,
+      2,
+      15,
+      23,
+      9,
+      21,
+      6
+    ]
+  ],
+  "utc": "2026-11-27T11:03:48.985+00:00",
+  "version": "sf1919-v1"
+}
