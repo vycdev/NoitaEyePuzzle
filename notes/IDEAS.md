@@ -1,3 +1,49 @@
+## Daily summary — November 27, 2026 UTC, step 1956
+
+We tested whether the starting card order and the special move for spaces could be recovered from the practice messages.
+With the reader positions and the whole space move supplied, the program recovered the English and Finnish messages exactly.
+With half of the space move hidden, both searches reached their five-minute processing limit without finding a key.
+The six comparison puzzles also reached their limits without a key, and the two harder tests stayed closed.
+The next test will supply the list of moved positions and ask the program to recover the missing pairings.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1956 exact constraint validation / 1 | A shared-opening SAT model agrees with exhaustive physical play and recovers both decks when the move is supplied. | Rebuild four plants and their shuffles, compare key and replay-class counts on 24 toys, and run EN1/FI1 with the full move and zero letters. | **PASS.** 36 known-key messages replayed, 24/24 toys agreed, and both A cases proved one key with 1,027/1,027 characters. [Validation](../results/movefree_1956_20261127/STAGE1.json) |
+| 1956 withheld move / 1 | Labelled site hits can determine the reset and missing move entries. | Disclose eight entries to EN1 and FI1 and their three matched controls each, with 300 CPU seconds per case. | **UNCLEAR.** Both plants and all six controls capped with zero keys. Each plant retained 5,633 move pairs in the diagnostic bound. M4, M0 and replication were gated. [Report](MOVEFREE_20261127.md) |
+
+| UTC date | Step | Solver and inputs | Result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1956 | mf1956-v1, Separator16, labelled sites, M8 and 0 letters | EN1/FI1 0/2 keys and six quiet capped controls. M4/M0 gated. | 300 search CPU s per case. [Tracked number](../results/movefree_1956_20261127/TRACKED_ROW.json) |
+
+<!-- Folded in step 1956 · notes/pending/step1955_IDEAS_ROWS.md · 66da105975fe1c20cead0e662192d4ffbaf2b6632a48ea98946dc21fbdf986d2 -->
+
+# Step 1955 · Tier 1 handoff
+
+The published Eye window coordinates give three shifted links that all sample the same break between two messages. Practice decks with that shape rarely kept a glyph image across the break, so the test did not distinguish the move rules and the Eye glyphs stayed unopened.
+
+| Idea | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1955 shifted-link supply and detector | 1 | Two copies that resume at a new offset can register the effect of the moves during the gap. | Push the geometry before counting published coordinates and verify detected survivors against both full deck paths. | PASS. Three links share the first window and overlap on resumption. Replayed 20 historical L1249 decks, confirmed 1,884/1,885 survivor sets and found 0/1,720 links in same-opening replacements. |
+| 1955 matched-profile move-law power | 1 | Survival across the three overlapping links separates narrow and wide moves or separates Separator16 from L1249/W4. | Use the frozen conditional intervals on 20 fresh decks per law and require at least 10/20 exclusions in one qualifying direction. | NOTHING at this profile. 178/180 decks had zero survivors. The strongest fully scored cross-exclusion was 1/20. One W8 deck was outside the populated bands. |
+| 1955 Eye reading | 1 | A powered result could constrain the move law on the Eye Messages. | Apply the frozen test once after the matched-profile pilot passes. | GATED. Zero raw Eye reads, measured Eye survivor counts, law exclusions or solver constraints. No readable Eye text. |
+
+[Report](RELABELSHIFT_20261127.md) · [Pilot and matrix](../results/relabelshift_1955_20261127/STAGE2.json)
+
+<!-- Folded in step 1956 · notes/pending/step1954_IDEAS_ROWS.md · 6f80070c0a4dfc0c451785649dded62e7e01e941b53acc2af05ffbe09b9abea2 -->
+
+# Step 1954 · Tier 1 handoff
+
+Supplying the unlabelled reader bank, the space site and the space move recovered both practice texts up to letter naming. Inferring the bank with the space site and move supplied found zero keys on either deck in 600 CPU seconds per plant, so the all-site trial stayed gated.
+
+| Idea | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1954 reader inference validation | 1 | Observed reads can determine the reader bank once the reset deck and space action are fixed. | Rebuild the three step 1950 baseline cases, compare with exhaustive toys with and without the space site, and replay all four full keys. | **PASS.** Baseline input and key digests and 39/9/69 nodes match. Exact agreement on 24 supplied-site and eight withheld-site toys. All 36 supplied-key messages replay. [Intake](../results/bankinfer_1954_20261127/STAGE0.json) · [Validation](../results/bankinfer_1954_20261127/STAGE1.json) |
+| 1954 reader inference ladder | 1 | Reader constraints can narrow reset domains enough to read with the space site and move supplied. | Compare A1 with the bank supplied and A2 with the bank inferred. Both rungs use EN1, FI1 and six matched controls with zero letters supplied. | **PASS at A1, UNCLEAR at A2.** A1 read both decks at 1,027/1,027 up to naming with one mechanical key each, and all six controls exhausted keyless. A2 capped both plants with zero keys. The English L1249 control exhausted keyless and the other five controls capped with zero keys. B2 stayed gated with zero branches. [Report](BANKINFER_20261127.md) · [Anatomy](../results/bankinfer_1954_20261127/ANATOMY.json) |
+
+| UTC date / step | Solver and law | Supplied | Letters supplied | Result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-27 / 1954 | bi1954-v1, Separator16 | A1 unlabelled bank, space site and move. A2 space site and move. B2 move only, gated. | 0 | A1 EN1/FI1 exact up to naming, 39/9 nodes, 1/1 mechanical keys. A2 capped, 23,625/22,937 nodes, 0/0 keys. B2 zero branches. | A1 300 and A2 600 solver CPU seconds per case, including controls, with up to two workers. |
+
 ## Daily summary — November 27, 2026 UTC, step 1949
 
 We tested two ways to read Finnish practice messages while keeping the starting deck hidden.
