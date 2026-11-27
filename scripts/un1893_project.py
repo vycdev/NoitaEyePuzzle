@@ -1,6 +1,7 @@
 """Run the independent physical projector on a predeclared toy subset."""
 
 from hashlib import sha256
+from collections import defaultdict
 from itertools import permutations, product
 from math import log2, perm
 from resource import RUSAGE_CHILDREN, RUSAGE_SELF, getrusage
@@ -10,26 +11,29 @@ import numpy as np
 from pysat.solvers import Solver
 
 from un1893_core import OUT, WORK, clock, emit, eye_geometry, menu, pin, read, receipt, verify
-from un1893_count import Puzzle, Scores, canonical
+from un1893_count import Puzzle, Scores, canonical, mappings
 from un1893_source import Frame, toy_frame, toy_models
 from un1893_toy import CPU_LIMIT, seed_replay
 
 SOURCE = OUT / "un1893_project.cpp"
 BINARY = WORK / "un1893_project"
-SUPPLEMENT = OUT / "un1893_SUPPLEMENT_PROTOCOL.json"
-# Four distinct n,a settings, every family/language, four decisive dose regions.
+SUPPLEMENT = OUT / "un1893_SUPPLEMENT_PROTOCOL_V2.json"
+# Round one enumerates the long end first. Once all needed rows are reused,
+# long exact counts can be cheaper than the high-ambiguity early range.
 JOBS = (
-    (6, 4, (8, 36, 75, 203), (0, 1, 2)),
-    (6, 5, (8, 75, 203), (0,)),
-    (7, 4, (8, 75, 203), (0,)),
-    (8, 4, (8, 75, 203), (0,)),
+    (6, 4, (4, 203, 145, 105, 75, 52, 36, 24, 8), (0, 1, 2)),
+    (6, 5, (4, 203, 105, 52), (0,)),
+    (7, 4, (4, 203, 105, 52), (0,)),
+    (8, 4, (4, 203, 105, 52), (0,)),
 )
 MAX_PER_POINT = 8
 MAX_PROJECTIONS = 200_000
 
 
 def freeze():
-    return receipt("SUPPLEMENT_PROTOCOL", **clock(), order=JOBS,
+    return receipt("SUPPLEMENT_PROTOCOL_V2", **clock(), order=JOBS,
+                   preceding_protocol=pin(OUT / "un1893_SUPPLEMENT_PROTOCOL.json"),
+                   development=pin(OUT / "un1893_NATIVE_DEV.json"),
                    source=pin(SOURCE), script=pin(__file_path()), max_point_cpu=MAX_PER_POINT,
                    max_projections=MAX_PROJECTIONS,
                    class_count="Count fixed planted plaintext key classes after the rotational gauge "
@@ -102,12 +106,20 @@ def score(frame, n, a, family, lang, dose, plain, values, exact):
         assert plant in records
     else:
         records.add(plant)
+    groups = defaultdict(list)
     for p in records:
-        _, q = scorer.orbit(p, family)
-        counted += len(q)
-        assert len(q) == perm(a-1, max(p))
-        better += int(np.sum(q > true_score + 1e-9))
-        ties += int(np.sum(np.abs(q - true_score) <= 1e-9))
+        groups[max(p)].append(p)
+    for used, blocks in groups.items():
+        names = np.array(list(mappings(blocks[0], a, family)), dtype=np.int8)
+        assert len(names) == perm(a-1, used)
+        width = max(1, 64_000 // (len(names) * dose))
+        for i in range(0, len(blocks), width):
+            batch = np.array(blocks[i:i+width], dtype=np.int8)
+            all_names = names[:, batch].reshape(-1, dose)
+            scores = scorer.evaluate(all_names)
+            counted += len(scores)
+            better += int(np.sum(scores > true_score + 1e-9))
+            ties += int(np.sum(np.abs(scores - true_score) <= 1e-9))
     return dict(named=counted, better=better, tied_other=ties-1, model_top=(
         "loses" if better else "tied" if exact and ties > 1 else "strict" if exact else "unknown"))
 
@@ -150,7 +162,8 @@ def fixed_diagnostic(frame, originals, start, budget):
 def run():
     start = workers_cpu()
     stage1 = read(OUT / "un1893_STAGE1.json")
-    budget = CPU_LIMIT - stage1["cpu_seconds"] - 20
+    development = read(OUT / "un1893_NATIVE_DEV.json")["cpu_seconds"]
+    budget = CPU_LIMIT - stage1["cpu_seconds"] - development - 20
     protocol = read(SUPPLEMENT)
     for spec in (protocol["source"], protocol["script"]):
         verify(spec)
@@ -170,7 +183,7 @@ def run():
         for seed, family, lang in product(seeds, ("L1249", "W4"), ("EN", "FI")):
             raw, glyphs, digest = seed_replay(frame, n, a, family, lang, seed, "natural")
             candidates = originals[family, lang, n, a, seed]
-            for dose in (4, *doses):
+            for dose in doses:
                 available = budget - (workers_cpu() - start)
                 if available <= 12:
                     break

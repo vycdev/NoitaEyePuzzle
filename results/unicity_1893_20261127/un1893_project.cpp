@@ -282,8 +282,10 @@ private:
                 for (int j : nodes[id].children) {
                     int source = (positions[deck][nodes[j].glyph] + n - 1) % n;
                     needed |= 1 << source;
-                    if (fixed) {
-                        const Bits& constraint = allowed_by_reader[fixed_text[nodes[j].cls]][source];
+                    const int cls = nodes[j].cls;
+                    const int name = fixed ? fixed_text[cls] : plain[cls];
+                    if (name >= 0) {
+                        const Bits& constraint = allowed_by_reader[name][source];
                         for (int w = 0; w < bit_words; w++) {
                             options[w] &= constraint[w];
                         }
