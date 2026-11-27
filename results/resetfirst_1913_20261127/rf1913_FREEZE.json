@@ -1,0 +1,146 @@
+{
+  "awake_limit": 12600,
+  "awake_seconds": 541.147,
+  "checks": {
+    "bytes": 4094,
+    "path": "results/resetfirst_1913_20261127/rf1913_STAGE1.json",
+    "sha256": "902aaae2013fba25b96515159538fe2a745a6cc1c9130fd282c37766589fc3c4"
+  },
+  "cpu_reserve": 180,
+  "intake": {
+    "bytes": 4267,
+    "path": "results/resetfirst_1913_20261127/rf1913_STAGE0.json",
+    "sha256": "48d564e452279f4642493a74c380c14cc2fc244ee86b77f06975ac99529228f5"
+  },
+  "model": "Clock-adjusted card paths through a shared encrypted-prefix tree. Every W4 permutation is represented by at most four active vertices and a derangement. The packet's structural row 0 stays identity. No candidate move lists or language score. Known and one-hop copied letters are hard reads. Latent reads extend deterministically after physical replay fails. A read requires the first exact full-replay key to qualify.",
+  "native": "CaDiCaL 3.0.0, deterministic seed 1913",
+  "python": "3.12.15",
+  "python_sat": "1.9.dev17",
+  "scope": "Opened synthetic practice decks only. Zero owner-gate credit.",
+  "solver": "rf1913-v1",
+  "sources": [
+    {
+      "bytes": 7340,
+      "path": "scripts/rf1913_intake.py",
+      "sha256": "d95950fe4fbc6bbf29a286347e0897b36234afad6c69d5e2983ab54121aaf730"
+    },
+    {
+      "bytes": 17546,
+      "path": "scripts/rf1913_solver.py",
+      "sha256": "8ac1b489aac7818925fbedaa01766ed2439ad17578fcc959f071e4a6921c7db7"
+    },
+    {
+      "bytes": 6173,
+      "path": "scripts/rf1913_toys.py",
+      "sha256": "7f4664553da57740ab360e21ffd603a22bdca7974496ab03b32f3eb83f50b947"
+    },
+    {
+      "bytes": 20756,
+      "path": "scripts/rf1913_run.py",
+      "sha256": "733d08bbef7e5db7619e4bf2d6b35ac170d865df6990dd1f0a53dcdc1bef517d"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 19846,
+      "path": "scripts/sc1409_replay_sat.py",
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "bytes": 19849,
+      "path": "scripts/sc1409_sat.py",
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "bytes": 22570,
+      "path": "scripts/cq1882_solver.py",
+      "sha256": "436e2a70182db9053fbbab6155cd4b82bdb9e01ebce418cd07fd5b13d2d8a8b9"
+    },
+    {
+      "bytes": 752,
+      "path": "scripts/cq1882_deadline.cpp",
+      "sha256": "2ed45102477e2ac6c4074aa3c5d9fe04365af1ee4acdeba95d803c0751a4e9c9"
+    },
+    {
+      "bytes": 4306,
+      "path": "scripts/lw1780_layout.py",
+      "sha256": "0489e9774d12e3201db49580e0892a73dc72a3d07aba3d9bfc945ce1ef612d16"
+    },
+    {
+      "bytes": 7157,
+      "path": "scripts/nj1606_common.py",
+      "sha256": "3d12d4df07fcf093220386766522d01eb655564098df9e38686d858ebbd3a2cc"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 21209,
+      "path": "scripts/if1878_floor.py",
+      "sha256": "e98239678bd369a01cad3ee8bc07eade0c95dabc21a705b8f2376299c38e7718"
+    },
+    {
+      "bytes": 10480,
+      "path": "scripts/wr1784_rule.py",
+      "sha256": "517a9d890b7af867667faf121d7e413cff448ca3630c3bdffcb473fe64aeac3a"
+    }
+  ],
+  "stage2": {
+    "case_cpu": 1200,
+    "continuation": "Continue a capped pilot in the same solver, within the case and task CPU limits. Project formula and conflict throughput only; there is no completion-time estimator.",
+    "controls": [
+      "random-reset-1",
+      "random-reset-2",
+      "FA-360-shuffle"
+    ],
+    "groups": {
+      "A": [
+        "random-reset-1",
+        "FA-480",
+        "FA-360"
+      ],
+      "B": [
+        "random-reset-2",
+        "FB-360",
+        "FA-360-shuffle"
+      ]
+    },
+    "oracle": [
+      "FA-480",
+      "FA-360",
+      "FB-360"
+    ],
+    "pilot_cpu": 120,
+    "random_reset_seeds": {
+      "random-reset-1": 191302,
+      "random-reset-2": 191303
+    },
+    "reading": "At least 98% of all 1,027 letters correct, all residuals certified by a legal key and independent physical re-encryption of all nine messages.",
+    "rule": "Both 360 plants and the 480 positive control must read. Each null must return no exact key. Mark capped nulls explicitly unresolved. If both 360 searches cap or prove keyless, stop the reset-first route at this budget.",
+    "shuffle_reset": "Original FA-360 plant reset. The shuffle has no independent planted key.",
+    "timer_reserve_cpu": 3
+  },
+  "stage3": {
+    "allocation": "When aggregate CPU is tight, reserve enough for a matched pair with equal caps. Use the remaining budget up to 2,400 s for eligible held-out FB-360.",
+    "control": "Matched FA-360 shuffle, same per-case budget.",
+    "gate": "Only after a Stage 2 pass.",
+    "holdout": "FB-360 only if FA-360 reads. All results are opened feasibility.",
+    "ladder": [
+      4,
+      8,
+      16
+    ],
+    "ladder_cpu": 120,
+    "ladder_reveal": "For each supplied or tied read in the first k clocks, expose the reset slot of its observed card. Export only those pairs from the already opened oracle reset.",
+    "search": "No oracle input. Split on the two most-read unforced reset slots. Estimate first reads with pure advance over supplied and copied clocks, count frequency, break ties by first clock, message and slot. Order distinct-glyph assignments by combined early-read rank. Reuse clauses and add reset assumptions per cube, with 1, 4, 16, then 64 CPU s slices.",
+    "search_cpu": 2400
+  },
+  "status": "FROZEN",
+  "total_cpu_cap": 6000,
+  "utc": "2026-11-27T09:37:54.149+00:00"
+}
