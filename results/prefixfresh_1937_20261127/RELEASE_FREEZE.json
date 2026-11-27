@@ -1,0 +1,216 @@
+{
+  "awake_seconds": 4477.1,
+  "binary": {
+    "bytes": 39112,
+    "path": "results/prefixfresh_1937_20261127/generated/assets/pr1937-v1",
+    "sha256": "054f46d3fa130e769495e4f3688c506d56acc52b7a13b5741dabc42fc5063894"
+  },
+  "budgets": {
+    "optional_s_cpu": 600,
+    "proposal_cpu": 1100,
+    "root_cpu": 100,
+    "solver_cpu": 1500,
+    "workers": 2
+  },
+  "build_flags": [
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "case_order": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T1-shuffle",
+    "T2-shuffle",
+    "T3-shuffle",
+    "T4-shuffle",
+    "FA-480",
+    "FB-480"
+  ],
+  "code": [
+    {
+      "bytes": 2018,
+      "path": "scripts/pf1937_common.py",
+      "sha256": "34d8c975ba12f2eb4622ebf7d56e686456f39d6119fc0b3adc96fe8052689c74"
+    },
+    {
+      "bytes": 3359,
+      "path": "scripts/pf1937_freeze.py",
+      "sha256": "d9628fdec936dd078da15083cb95ce8aca6e4d044df110477f683da18f280ef6"
+    },
+    {
+      "bytes": 11320,
+      "path": "scripts/pf1937_inputs.py",
+      "sha256": "95151c41237e17659150610f34089f3a21b6347a80d10b7d6bcc9f9f3c763456"
+    },
+    {
+      "bytes": 2350,
+      "path": "scripts/pf1937_power.py",
+      "sha256": "c808d9090a4cf73444051b5c879d25455ecced9b6eb96f814b739a878cb20421"
+    },
+    {
+      "bytes": 22305,
+      "path": "scripts/pf1937_release.py",
+      "sha256": "88fa1eaf96dc8088fab6d03a337f95963b3ff340d669639d74f54f95ae437ec6"
+    },
+    {
+      "bytes": 5296,
+      "path": "scripts/pf1937_routes.cpp",
+      "sha256": "727e8397d9e6da5d0045cfb3fe6dc52379ec8cd268522a306705caeade64d962"
+    },
+    {
+      "bytes": 26231,
+      "path": "scripts/pf1937_run.py",
+      "sha256": "04502468deb3342041fc68c350c65a6cb6ef12e750f410db61055869c5507eed"
+    },
+    {
+      "bytes": 5912,
+      "path": "scripts/pf1937_toys.py",
+      "sha256": "2ffd5e1ea3514be1174d86fd801978030ffa825ac1a46b8d45a2660f719162f4"
+    },
+    {
+      "bytes": 32275,
+      "path": "scripts/fr1930_frontier.cpp",
+      "sha256": "8eaa1755e39bc82dbfe9da4817c2a4c09b95b0dbd6f6bfe268bbb479b45a5635"
+    },
+    {
+      "bytes": 15267,
+      "path": "scripts/fr1930_experiment.py",
+      "sha256": "ce69319a654339fdf991749867abcb75d940089722e29b5f0cc6a93828a80e82"
+    },
+    {
+      "bytes": 14278,
+      "path": "scripts/fr1930_run.py",
+      "sha256": "2458483eea9f23c154070108a7bf1a7addc2154a3535689a02fb1f33e1c04f02"
+    },
+    {
+      "bytes": 5252,
+      "path": "scripts/fr1930_grade.py",
+      "sha256": "0027ee4c363acb0de6935d3d8b4ef722e30a5dc2a1fcbd5d14380cf124d04e1a"
+    },
+    {
+      "bytes": 20219,
+      "path": "scripts/ff1926_frontier.cpp",
+      "sha256": "e48b9026aadf1d1dda6aa5f871513f782e642e13ce5b0ab17e45c41800c9a73f"
+    },
+    {
+      "bytes": 17515,
+      "path": "scripts/ff1926_run.py",
+      "sha256": "7e83fe69e4e01e486e3b4e898402d24178b23842a3993649c547f957b9121e2e"
+    },
+    {
+      "bytes": 9299,
+      "path": "scripts/ff1926_intake.py",
+      "sha256": "c92a10d03aa6d55cd2c120f8e1d62ba52794ea44cb615b5c45e95516afb4e2c7"
+    },
+    {
+      "bytes": 3742,
+      "path": "scripts/ff1926_toys.py",
+      "sha256": "06c1046be28d808ac026ec9a6029016fbf0bbc84c422ccf6cc66e6d125b39511"
+    },
+    {
+      "bytes": 16586,
+      "path": "scripts/pf1924_pilot.py",
+      "sha256": "35168c2ee768a0a7ecfd1a7237451e32f2f7b6c01c55623ecb88490d0ec71b80"
+    },
+    {
+      "bytes": 16653,
+      "path": "scripts/jm1896_solver.py",
+      "sha256": "0903811221ec0fae2533494acaaa5c295d4ef1b173969af3e943852b837d65c5"
+    },
+    {
+      "bytes": 34548,
+      "path": "scripts/cd1917_search.cpp",
+      "sha256": "11c67cb8dc146f3c49e794d5f5793c5655fd101d0b619c3244d2991915278033"
+    },
+    {
+      "bytes": 21311,
+      "path": "scripts/cd1917_run.py",
+      "sha256": "caf8ee307e7ce86178edd2ffeac26842a2ae9c77952ee0143a98e38c50acb394"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    }
+  ],
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "controls": "Use each fresh plant's Arm A menu for its matched glyph shuffle. Only a full W4 refutation counts as keyless. A refutation with remaining menu restrictions has its own scope and a cap leaves the control unresolved.",
+  "design": {
+    "bytes": 1405,
+    "path": "results/prefixfresh_1937_20261127/DESIGN.json",
+    "sha256": "43a334eccd4516d33bd5b31d13e9ceed2799b79e732cddf95661b6f0055a19ca"
+  },
+  "development": {
+    "bytes": 861,
+    "path": "results/prefixfresh_1937_20261127/STAGE3.json",
+    "sha256": "3a9f4ff475594378d493b194139f86331c9793bd282bd5a4be87fc0346d7b182"
+  },
+  "downstream": [
+    {
+      "bytes": 8696,
+      "path": "results/frontiers_1930_20261127/FREEZE.json",
+      "sha256": "66befc59c180d8cce9266162ccf8a5e537e98d9961923c04238790d7e123714f"
+    },
+    {
+      "bytes": 44912,
+      "path": "results/jointmenu_1896_20261127/jm1896_FREEZE.json",
+      "sha256": "9fb369a35340a762bfbc1ab4fe0bc5cf7e6eb274105bbc68495870b76c1b885e"
+    }
+  ],
+  "draws": {
+    "bytes": 25243,
+    "path": "results/prefixfresh_1937_20261127/DRAWS.json",
+    "sha256": "f7c669f1daeaf435ec91ea8a1b454a2aa7e6d51b3b54229568209bb8415fffc2"
+  },
+  "frozen_downstream_binaries": {
+    "inherited_binary": {
+      "bytes": 99328,
+      "path": "results/prefixrel_1936_20261127/generated/inputs/cd1917_search",
+      "sha256": "ef0f5e0b8568bb0ad01aac901e798a1b89263a7057ae17517e2913390cacb493"
+    },
+    "native": {
+      "bytes": 102336,
+      "path": "results/prefixrel_1936_20261127/generated/inputs/fr1930_frontier",
+      "sha256": "2ff638ee270af8fff29ce656480a69b2ac0b748c7cf260b3ea9aa1ae904a9da5"
+    }
+  },
+  "menu_assets": {
+    "bytes": 4449,
+    "path": "results/prefixfresh_1937_20261127/MENU_ASSETS.json",
+    "sha256": "9ae594a9965bd5ec3ee1796e01e096a1552a5a4b7f6ece4827d7f526c96399ad"
+  },
+  "owner_gate_credit": false,
+  "pysat": "1.9.dev17",
+  "python": "3.12.15",
+  "seal": "Write and pin every available held-out solver decision before opening the local held-out answer records. Grade a partial panel as incomplete.",
+  "settings": {
+    "backbone_cpu": 300,
+    "conflict_batch": 2500,
+    "depth_cpu": 180,
+    "depths": [
+      32,
+      64,
+      96,
+      null
+    ],
+    "extension": 8,
+    "frontier_profile_cpu": 180,
+    "prefix_cpu": 720,
+    "release_cap": 4,
+    "release_order": "Most opened failed constraints first, then most traced uses, then lowest row index."
+  },
+  "status": "FROZEN",
+  "success": "At least three of four plants read with 1007 of 1027 letters, all differences certified by nine exact legal re-encryptions, four keyless shuffles, and both opened regressions pass the same read rule.",
+  "toy_receipt": {
+    "bytes": 12422,
+    "path": "results/prefixfresh_1937_20261127/TOYS.json",
+    "sha256": "07e807d53bdea6d4a11464e499875341f8ac42db8e9c5ec7044b7652dcde3232"
+  },
+  "utc": "2026-11-27T16:43:58.121+00:00",
+  "version": "pr1937-v1"
+}

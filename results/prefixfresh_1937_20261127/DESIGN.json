@@ -1,0 +1,7 @@
+{
+  "baseline": "Frozen ff1930-v2, 1500 solver CPU seconds per case. Arm A menus use the step 1902 proposal pipeline. Each matched shuffle shares its plant menu as in step 1930.",
+  "prefix_release_cap": 4,
+  "prefix_release_depth_rule": "At each search depth admit every letter in withheld cells. Search successive known-left prefixes capped at depths 32, 64, 96 then the full message, keeping supplied letters at their exact positions. Release one as-yet restricted row from a proved failed replay or unsat core at a time, tie-breaking by implicated count then row number. After four releases a remaining restricted refutation or an incomplete attempt is scoped to its searched menu.",
+  "oracle": "Use the shortest dropped-row rung, d=2. Supply the planted common reset and the true moves exercised within the original planted prefixes, except the two deliberately dropped rows. Replaying with these bindings reaches the exact planted state at each message's first unbound transition. Rows never exercised before a prefix's final read remain free. Give the frozen frontier and finish up to 300 CPU seconds each.",
+  "gate": "At least half of the prefix failures must read in the oracle split, with at least one reading. Held-out success requires three of four reads, four keyless matched controls and both opened regressions reading. Below the split gate stop before construction or held-out solve."
+}
