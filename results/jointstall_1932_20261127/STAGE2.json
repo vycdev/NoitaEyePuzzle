@@ -1,0 +1,5192 @@
+{
+  "awake_seconds": 914.604,
+  "deterministic_counters": [
+    "active_arc_trials_by_row",
+    "arc_base",
+    "backjumps",
+    "cap_cause",
+    "clauses_carried",
+    "corridor_rejections",
+    "discarded_clauses",
+    "episode_arc_budgets",
+    "episode_arcs",
+    "identity_arc_trials_by_row",
+    "invalid_before_search",
+    "keep_clauses",
+    "keys",
+    "learned_nogoods",
+    "learning_budget_skips",
+    "learning_hits",
+    "letter_trials",
+    "max_depth",
+    "max_read_clock",
+    "max_reads",
+    "max_static_routes_matched",
+    "move_trials",
+    "nodes",
+    "nodes_by_read",
+    "peak_bound_slots",
+    "preprocessing_starting_slots",
+    "restarts",
+    "route_calls",
+    "scan_consistent",
+    "scan_filtered",
+    "scan_refuted",
+    "scan_sets",
+    "seed",
+    "starting_slots_consulted",
+    "static_routes",
+    "status",
+    "supplied_slots",
+    "support_trials",
+    "touch_clauses",
+    "touch_rejections",
+    "trace_starting_slots",
+    "trace_steps",
+    "unique_reads",
+    "watched_conflicts",
+    "watched_steps",
+    "witness_bound_slots",
+    "witness_unbound_slots"
+  ],
+  "off_replay": {
+    "arc_trials": 187226,
+    "awake_seconds": 0.697666082997,
+    "cap_cause": "",
+    "clauses_carried": 0,
+    "discarded_clauses": 0,
+    "episode_arcs": [],
+    "episode_budgets": [],
+    "evidence": {
+      "nogoods": {
+        "bytes": 559,
+        "path": "results/jointstall_1932_20261127/generated/off_k2/nogoods.jsonl",
+        "sha256": "ee0df30075761f2fcc7e3dfc39eec6975950e9b8318854a9b24e45db882d668b"
+      },
+      "wire": {
+        "bytes": 6790,
+        "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k2.txt",
+        "sha256": "f13a158253cee767695a23d099135f1f7483a075fbef229f82b80decc3764c12"
+      },
+      "witnesses": {
+        "bytes": 9732,
+        "path": "results/jointstall_1932_20261127/generated/off_k2/keys.jsonl",
+        "sha256": "a610081a3397a6700f6fdc62a4cdcbbfccf80c60f42012f4b7aead1f804493ea"
+      }
+    },
+    "free_exact_moves": [],
+    "free_rows": [
+      1,
+      2,
+      3,
+      5,
+      16,
+      22,
+      23,
+      25
+    ],
+    "grade": {
+      "arc_trials": 187226,
+      "bound_slots": 83,
+      "correct_free_moved_sets": 0,
+      "correct_letters": 1025,
+      "cpu_seconds": 0.555383,
+      "equivalent_differences": [
+        [
+          8,
+          110
+        ],
+        [
+          8,
+          111
+        ]
+      ],
+      "free_moved_set_mismatches": [
+        1,
+        2,
+        3,
+        5,
+        16,
+        22,
+        23,
+        25
+      ],
+      "matching_planted_read_slots": 83,
+      "messages_replayed": 9,
+      "peak_bound_slots": 83,
+      "replay_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "status": "READ",
+      "supplied_slots": 0,
+      "total_letters": 1027,
+      "unbound_at_peak": 0,
+      "unbound_slots": 0
+    },
+    "max_static_routes_matched": 461,
+    "native_status": "KEY",
+    "nogood_audit": {
+      "admissible_reference_row_tables": 1,
+      "clauses_checked": 6,
+      "clauses_with_move": 6,
+      "clauses_with_support": 0,
+      "mixed_clauses": 0,
+      "violated_by_reference": 0
+    },
+    "planted_deck_matches": 83,
+    "planted_key_exact": false,
+    "planted_row_matches": 19,
+    "restarts": 0,
+    "search_cpu_seconds": 0.555273,
+    "seed": 0,
+    "solver_cpu_seconds": 0.555383,
+    "static_routes": 461,
+    "witness_clause_audit": 0
+  },
+  "status": "PASS",
+  "toy_cases": [
+    {
+      "candidate_tables": 12,
+      "complete_keys": 12,
+      "index": 0,
+      "input": {
+        "bytes": 61,
+        "path": "results/jointstall_1932_20261127/generated/toy_00.txt",
+        "sha256": "a03d8f63c7478a3b9067a4ec9bc32a7a2e6ebab79be89ae415c56ff0213f5156"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 6,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 6,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 216,
+      "complete_keys": 0,
+      "index": 1,
+      "input": {
+        "bytes": 117,
+        "path": "results/jointstall_1932_20261127/generated/toy_01.txt",
+        "sha256": "0a5074215c65cf547e0560b63939fddcbc6ea6d613c964d9bf69914ce5b4a971"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 456,
+      "complete_keys": 0,
+      "index": 2,
+      "input": {
+        "bytes": 90,
+        "path": "results/jointstall_1932_20261127/generated/toy_02.txt",
+        "sha256": "6dec53c17bdfb4f4f27e98eca04cb97c347aae91117bd7c6e662764c3eb854e4"
+      },
+      "runs": [
+        {
+          "clauses_checked": 49,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 5,
+            "mode": 1,
+            "path_states": 7,
+            "patterns": 3,
+            "prefix_qualified_tuples": 2,
+            "reading_tuple_cost": -1,
+            "repeats": 4,
+            "rows": [
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 23
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 49,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 5,
+            "mode": 2,
+            "path_states": 7,
+            "patterns": 3,
+            "prefix_qualified_tuples": 2,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 23
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 1,
+      "complete_keys": 1,
+      "index": 3,
+      "input": {
+        "bytes": 91,
+        "path": "results/jointstall_1932_20261127/generated/toy_03.txt",
+        "sha256": "dca9b637a95b1cf503e6f304c9d44aea3d5153710e7ba19b0503362ed04db2c6"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 2,
+      "complete_keys": 1,
+      "index": 4,
+      "input": {
+        "bytes": 111,
+        "path": "results/jointstall_1932_20261127/generated/toy_04.txt",
+        "sha256": "2f7a24b4f64e8a9825ba5a0591057fed58c079d4290df6cec962b17ccdee89c7"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 9120,
+      "complete_keys": 4,
+      "index": 5,
+      "input": {
+        "bytes": 95,
+        "path": "results/jointstall_1932_20261127/generated/toy_05.txt",
+        "sha256": "e30d8caaf209ecf5c2ce79a54e85821aca933cafe66043ae7c9b94cb66cd58af"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 4,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 4,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 6,
+      "complete_keys": 1,
+      "index": 6,
+      "input": {
+        "bytes": 84,
+        "path": "results/jointstall_1932_20261127/generated/toy_06.txt",
+        "sha256": "8331618b2212921b1bfce61480b67826678d3b0d4ba8df4b9d9d36b615c0c209"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 2,
+      "complete_keys": 1,
+      "index": 7,
+      "input": {
+        "bytes": 93,
+        "path": "results/jointstall_1932_20261127/generated/toy_07.txt",
+        "sha256": "8090dbb6094223fff9f334f7f1b44ef57f12d627a69d3a15ef7efb898af95f77"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 81,
+      "complete_keys": 81,
+      "index": 8,
+      "input": {
+        "bytes": 71,
+        "path": "results/jointstall_1932_20261127/generated/toy_08.txt",
+        "sha256": "f3744c80a6d196a0a43ee3c76bcff1203180d5b0bea9f27d8fff9bd078b337b3"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 81,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 81,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 1,
+      "complete_keys": 0,
+      "index": 9,
+      "input": {
+        "bytes": 92,
+        "path": "results/jointstall_1932_20261127/generated/toy_09.txt",
+        "sha256": "eafebff1ce79d9a137b5d8989857609058ed7824eb9b42d98247febacfc8a1a9"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 216,
+      "complete_keys": 0,
+      "index": 10,
+      "input": {
+        "bytes": 84,
+        "path": "results/jointstall_1932_20261127/generated/toy_10.txt",
+        "sha256": "32c26d2b1f696f383ad7cbb90511e7c6cd66f8dd6b04839fc745182f51cc266c"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 120,
+      "complete_keys": 1,
+      "index": 11,
+      "input": {
+        "bytes": 114,
+        "path": "results/jointstall_1932_20261127/generated/toy_11.txt",
+        "sha256": "f83d45ae777469c6b6226bb1d3106308dcdfe0a7b9760a66fa1eba248710c605"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 4,
+      "complete_keys": 1,
+      "index": 12,
+      "input": {
+        "bytes": 91,
+        "path": "results/jointstall_1932_20261127/generated/toy_12.txt",
+        "sha256": "c0e1d3ff2eab373d9e9e98d94ff2d0e7c139827bf3c3591908bbe40e1d140fa3"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 2,
+      "complete_keys": 1,
+      "index": 13,
+      "input": {
+        "bytes": 93,
+        "path": "results/jointstall_1932_20261127/generated/toy_13.txt",
+        "sha256": "c5ab3cfdb74059f26bda2a67e3aed03acc60114d5ca5528967b4271aacbacf1c"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 76,
+      "complete_keys": 1,
+      "index": 14,
+      "input": {
+        "bytes": 91,
+        "path": "results/jointstall_1932_20261127/generated/toy_14.txt",
+        "sha256": "a0fd57774fa68db948e87af7e17a5cadbe138c949df8217d32a9ef4f6234221e"
+      },
+      "runs": [
+        {
+          "clauses_checked": 5,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 5,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 6,
+      "complete_keys": 1,
+      "index": 15,
+      "input": {
+        "bytes": 84,
+        "path": "results/jointstall_1932_20261127/generated/toy_15.txt",
+        "sha256": "0c0016162aae1fced8645155983ffd20aa9e484ffac314c77528615b6a1385b1"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 432,
+      "complete_keys": 108,
+      "index": 16,
+      "input": {
+        "bytes": 68,
+        "path": "results/jointstall_1932_20261127/generated/toy_16.txt",
+        "sha256": "b2f3d33ba096ea138ac1f142fc3e2ebe24ffcf2e7058f272733ddb2df35bd082"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 18,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 18,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 456,
+      "complete_keys": 0,
+      "index": 17,
+      "input": {
+        "bytes": 102,
+        "path": "results/jointstall_1932_20261127/generated/toy_17.txt",
+        "sha256": "3678da65105142abfd57529338f5059c481fb087180edebad5e245ce11c388e6"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 1,
+      "complete_keys": 0,
+      "index": 18,
+      "input": {
+        "bytes": 84,
+        "path": "results/jointstall_1932_20261127/generated/toy_18.txt",
+        "sha256": "c08dd64de8af231be96b1800f7c973bee16d9262204bcf9a3451697a94e50798"
+      },
+      "runs": [
+        {
+          "clauses_checked": 1,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 1,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 1,
+      "complete_keys": 1,
+      "index": 19,
+      "input": {
+        "bytes": 104,
+        "path": "results/jointstall_1932_20261127/generated/toy_19.txt",
+        "sha256": "4b5d3d417d4666284ce5d5c6d8202b0878f6ceb34cc9c6d6f7d842d8a63cf169"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 9720,
+      "complete_keys": 29,
+      "index": 20,
+      "input": {
+        "bytes": 121,
+        "path": "results/jointstall_1932_20261127/generated/toy_20.txt",
+        "sha256": "27a42212d09627d32995f5b8ca7c68f658fe04321d02882aa37b282488edb128"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 29,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 29,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 6,
+      "complete_keys": 1,
+      "index": 21,
+      "input": {
+        "bytes": 97,
+        "path": "results/jointstall_1932_20261127/generated/toy_21.txt",
+        "sha256": "6c2827d6d5db85a62eeefab3764afba92028473c763f20035db93454751d01ff"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 2,
+      "complete_keys": 1,
+      "index": 22,
+      "input": {
+        "bytes": 91,
+        "path": "results/jointstall_1932_20261127/generated/toy_22.txt",
+        "sha256": "c3085c0ce395865e6fcd0dd311de573007fa703d0e769864aea738c92bdb0eea"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 1,
+      "complete_keys": 1,
+      "index": 23,
+      "input": {
+        "bytes": 92,
+        "path": "results/jointstall_1932_20261127/generated/toy_23.txt",
+        "sha256": "bedf8840b29536b6a25f6199759634e09aa395db216517739cdfb54c39f1e729"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 2,
+      "complete_keys": 2,
+      "index": 24,
+      "input": {
+        "bytes": 56,
+        "path": "results/jointstall_1932_20261127/generated/toy_24.txt",
+        "sha256": "188572335f3bddcace993ed5dbf7e72c66afdae3b7b2e9f16b33475140862370"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 2,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 2,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 48,
+      "complete_keys": 0,
+      "index": 25,
+      "input": {
+        "bytes": 89,
+        "path": "results/jointstall_1932_20261127/generated/toy_25.txt",
+        "sha256": "fa64c7ce87dd440d21e85efce823ec50d84c8e7314c4f3374f25e729a9db26fe"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 9120,
+      "complete_keys": 0,
+      "index": 26,
+      "input": {
+        "bytes": 103,
+        "path": "results/jointstall_1932_20261127/generated/toy_26.txt",
+        "sha256": "c2e32a9461d470b70b8e39e511b18941b01548371d9341671067dc9ff04beffa"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 2,
+      "complete_keys": 1,
+      "index": 27,
+      "input": {
+        "bytes": 83,
+        "path": "results/jointstall_1932_20261127/generated/toy_27.txt",
+        "sha256": "9dcea01705a5e0608ef458e243d0ec4771fec04c13116f8e73c1a8de12e77d5e"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 2,
+      "complete_keys": 2,
+      "index": 28,
+      "input": {
+        "bytes": 92,
+        "path": "results/jointstall_1932_20261127/generated/toy_28.txt",
+        "sha256": "7e0749f2391e17a1c3fa0f15926a4596e08977f3f32141bb9f875d183b8b2f24"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 2,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 2,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 76,
+      "complete_keys": 8,
+      "index": 29,
+      "input": {
+        "bytes": 90,
+        "path": "results/jointstall_1932_20261127/generated/toy_29.txt",
+        "sha256": "e84d316decc7b156a267a60d0a0657674673ea939c5e5034e7409eadf928c2b6"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 8,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 8,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 12,
+      "complete_keys": 1,
+      "index": 30,
+      "input": {
+        "bytes": 94,
+        "path": "results/jointstall_1932_20261127/generated/toy_30.txt",
+        "sha256": "6a51b8951e957648c336ecaa49bdf2808aa489eabf438eb02f639f3e535a9f74"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 24,
+      "complete_keys": 1,
+      "index": 31,
+      "input": {
+        "bytes": 110,
+        "path": "results/jointstall_1932_20261127/generated/toy_31.txt",
+        "sha256": "a829b98e7f6671a6596e78613dd703382b48cb7ae73264fcc5bc71e12e12bde4"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 54,
+      "complete_keys": 54,
+      "index": 32,
+      "input": {
+        "bytes": 69,
+        "path": "results/jointstall_1932_20261127/generated/toy_32.txt",
+        "sha256": "7d39e261a751b132730562df2d59f4272096ce4f91cc25e35e77042513d535d5"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 9,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 9,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 2,
+      "complete_keys": 0,
+      "index": 33,
+      "input": {
+        "bytes": 98,
+        "path": "results/jointstall_1932_20261127/generated/toy_33.txt",
+        "sha256": "db7ba35ac3559a13bba7ffbf1d1a8b932c50c76377fcf8ab10f1e65d5160d8b6"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 1,
+      "complete_keys": 0,
+      "index": 34,
+      "input": {
+        "bytes": 93,
+        "path": "results/jointstall_1932_20261127/generated/toy_34.txt",
+        "sha256": "db97ee0c0b0c752d3e4b8173d4d76a20b6963f4b04f498cf044733e66da3c2ed"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 120,
+      "complete_keys": 1,
+      "index": 35,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_35.txt",
+        "sha256": "15ae3dd3ca21a541bbb7a4440c898e9200503b61cdac0e4ce430843818f2d71e"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 6,
+      "complete_keys": 1,
+      "index": 36,
+      "input": {
+        "bytes": 99,
+        "path": "results/jointstall_1932_20261127/generated/toy_36.txt",
+        "sha256": "de3ceda2be9afcda337b598d62aeb50aa6c6f57dc6ed25daa3cfc30cd46c439f"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 18,
+      "complete_keys": 2,
+      "index": 37,
+      "input": {
+        "bytes": 89,
+        "path": "results/jointstall_1932_20261127/generated/toy_37.txt",
+        "sha256": "3549b423273d0927b4cd7654cdb366f726f30913816ef6a6a1243dc992f2fc31"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 2,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 2,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 76,
+      "complete_keys": 1,
+      "index": 38,
+      "input": {
+        "bytes": 100,
+        "path": "results/jointstall_1932_20261127/generated/toy_38.txt",
+        "sha256": "e6c24d67d4885cec669569eeb2ea63077ede3f938b97661cf2908168bedc073f"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 1,
+      "complete_keys": 1,
+      "index": 39,
+      "input": {
+        "bytes": 90,
+        "path": "results/jointstall_1932_20261127/generated/toy_39.txt",
+        "sha256": "4efd1205ee2f2b7c6170830eba76a05a8bec6d13dce2d83b77a620b2a207aa18"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 2,
+      "index": 40,
+      "input": {
+        "bytes": 99,
+        "path": "results/jointstall_1932_20261127/generated/toy_40.txt",
+        "sha256": "dd3ee5b1987a2baa1420369e16ff10e6cbc1fca2d454cdfbdf73ee7a2cda2bdd"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 2,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 2,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 4,
+      "index": 41,
+      "input": {
+        "bytes": 104,
+        "path": "results/jointstall_1932_20261127/generated/toy_41.txt",
+        "sha256": "5fe223197603701374a5537a778b62d6e914343acbfa61ed3597cf7155fe2882"
+      },
+      "runs": [
+        {
+          "clauses_checked": 23,
+          "joint": 1,
+          "keys": 4,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 23,
+          "joint": 2,
+          "keys": 4,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 3,
+      "index": 42,
+      "input": {
+        "bytes": 124,
+        "path": "results/jointstall_1932_20261127/generated/toy_42.txt",
+        "sha256": "fc0f3a19e3227851e963f17dc23bd809ae08dcc62850785bbf5b464b1e036fb1"
+      },
+      "runs": [
+        {
+          "clauses_checked": 16,
+          "joint": 1,
+          "keys": 3,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 16,
+          "joint": 2,
+          "keys": 3,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 0,
+            "mode": 2,
+            "path_states": 4,
+            "patterns": 3,
+            "prefix_qualified_tuples": 8,
+            "reading_tuple_cost": 4,
+            "repeats": 0,
+            "rows": [
+              2
+            ],
+            "threshold": 4,
+            "tuple_trials": 9
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 9,
+      "index": 43,
+      "input": {
+        "bytes": 107,
+        "path": "results/jointstall_1932_20261127/generated/toy_43.txt",
+        "sha256": "e51165285a83c9411635e68a520581cb7159dc92cdf830648baf18fc100cbbab"
+      },
+      "runs": [
+        {
+          "clauses_checked": 3,
+          "joint": 1,
+          "keys": 9,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 3,
+          "joint": 2,
+          "keys": 9,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 0,
+            "mode": 2,
+            "path_states": 2,
+            "patterns": 1,
+            "prefix_qualified_tuples": 4,
+            "reading_tuple_cost": 0,
+            "repeats": 0,
+            "rows": [
+              2
+            ],
+            "threshold": 4,
+            "tuple_trials": 4
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 44,
+      "input": {
+        "bytes": 113,
+        "path": "results/jointstall_1932_20261127/generated/toy_44.txt",
+        "sha256": "8a457105047f040fbe2f30b9ea974c7351e039d77a0c4af5f3f49b582da8429c"
+      },
+      "runs": [
+        {
+          "clauses_checked": 9,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 9,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 0,
+            "mode": 2,
+            "path_states": 2,
+            "patterns": 1,
+            "prefix_qualified_tuples": 4,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 4
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 45,
+      "input": {
+        "bytes": 125,
+        "path": "results/jointstall_1932_20261127/generated/toy_45.txt",
+        "sha256": "0e76b5ee63cc42300ad49a694d23bef161b7aaff1bf78956a8d5505991b6faa6"
+      },
+      "runs": [
+        {
+          "clauses_checked": 53,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 53,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 0,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 1,
+            "prefix_qualified_tuples": 14,
+            "reading_tuple_cost": 6,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 20
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 46,
+      "input": {
+        "bytes": 125,
+        "path": "results/jointstall_1932_20261127/generated/toy_46.txt",
+        "sha256": "43c18122bb40a9f2c4d424733a824b8a8b08d7885f719d8196c755e6f553ad74"
+      },
+      "runs": [
+        {
+          "clauses_checked": 22,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 22,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 0,
+            "mode": 2,
+            "path_states": 2,
+            "patterns": 1,
+            "prefix_qualified_tuples": 3,
+            "reading_tuple_cost": 3,
+            "repeats": 0,
+            "rows": [
+              2
+            ],
+            "threshold": 4,
+            "tuple_trials": 3
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 47,
+      "input": {
+        "bytes": 106,
+        "path": "results/jointstall_1932_20261127/generated/toy_47.txt",
+        "sha256": "d682987cb216a198f407f366fbaa33793a3aa7872cbfda7083c3ef465847274d"
+      },
+      "runs": [
+        {
+          "clauses_checked": 6,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 6,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 0,
+            "mode": 2,
+            "path_states": 2,
+            "patterns": 1,
+            "prefix_qualified_tuples": 4,
+            "reading_tuple_cost": 3,
+            "repeats": 0,
+            "rows": [
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 4
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 48,
+      "input": {
+        "bytes": 96,
+        "path": "results/jointstall_1932_20261127/generated/toy_48.txt",
+        "sha256": "8b4dc3ef53ffdbb996375d8addd638810b62ad8b631e6577540dcd1599cec44c"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 49,
+      "input": {
+        "bytes": 115,
+        "path": "results/jointstall_1932_20261127/generated/toy_49.txt",
+        "sha256": "a9296753076e7d1ab81bbdfff7a47a2d4b01a8437028875fb890a3a92d437a62"
+      },
+      "runs": [
+        {
+          "clauses_checked": 4,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 4,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 0,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 2,
+            "prefix_qualified_tuples": 2,
+            "reading_tuple_cost": 4,
+            "repeats": 0,
+            "rows": [
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 2
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 4,
+      "index": 50,
+      "input": {
+        "bytes": 104,
+        "path": "results/jointstall_1932_20261127/generated/toy_50.txt",
+        "sha256": "8018eb6a8420eea09dbd6d1d0600cc87106190b600ba0a0a6268922faf804502"
+      },
+      "runs": [
+        {
+          "clauses_checked": 38,
+          "joint": 1,
+          "keys": 4,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 38,
+          "joint": 2,
+          "keys": 4,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 0,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 2,
+            "prefix_qualified_tuples": 6,
+            "reading_tuple_cost": 4,
+            "repeats": 0,
+            "rows": [
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 6
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 102,
+      "index": 51,
+      "input": {
+        "bytes": 85,
+        "path": "results/jointstall_1932_20261127/generated/toy_51.txt",
+        "sha256": "19897cf44bf2dc304a25f02c087f86d2742f6ff85cd8363932b34a63097eb35d"
+      },
+      "runs": [
+        {
+          "clauses_checked": 7,
+          "joint": 1,
+          "keys": 102,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 7,
+          "joint": 2,
+          "keys": 102,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 0,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 2,
+            "prefix_qualified_tuples": 9,
+            "reading_tuple_cost": 0,
+            "repeats": 0,
+            "rows": [
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 9
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 52,
+      "input": {
+        "bytes": 105,
+        "path": "results/jointstall_1932_20261127/generated/toy_52.txt",
+        "sha256": "1eca829c6787c23934253ecd1b16d1756b65f9b0b2e0105158ef106e11534756"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 5,
+      "index": 53,
+      "input": {
+        "bytes": 84,
+        "path": "results/jointstall_1932_20261127/generated/toy_53.txt",
+        "sha256": "bada4ab3e51156dfc770cbfc4a7b66019828d9ce29d9cadf7dae99705c146aaa"
+      },
+      "runs": [
+        {
+          "clauses_checked": 18,
+          "joint": 1,
+          "keys": 5,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 18,
+          "joint": 2,
+          "keys": 5,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 0,
+            "mode": 2,
+            "path_states": 2,
+            "patterns": 1,
+            "prefix_qualified_tuples": 3,
+            "reading_tuple_cost": 3,
+            "repeats": 0,
+            "rows": [
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 3
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 4,
+      "index": 54,
+      "input": {
+        "bytes": 104,
+        "path": "results/jointstall_1932_20261127/generated/toy_54.txt",
+        "sha256": "3a1254d1abbd33f325893d77ef2ef95c8a9040641b999a7f20d93b0b6f6bb0a9"
+      },
+      "runs": [
+        {
+          "clauses_checked": 15,
+          "joint": 1,
+          "keys": 4,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 15,
+          "joint": 2,
+          "keys": 4,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 0,
+            "mode": 2,
+            "path_states": 2,
+            "patterns": 1,
+            "prefix_qualified_tuples": 4,
+            "reading_tuple_cost": 3,
+            "repeats": 0,
+            "rows": [
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 4
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 2,
+      "index": 55,
+      "input": {
+        "bytes": 97,
+        "path": "results/jointstall_1932_20261127/generated/toy_55.txt",
+        "sha256": "901daf5910ac853ee9bebde18cffcb59bd818dc4e8d0ffa209263790687c3f2d"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 2,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 2,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 56,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_56.txt",
+        "sha256": "82d658e7545cf2470e21628cc30128551fcd9eefc2ea450cbd38eee3d75ac371"
+      },
+      "runs": [
+        {
+          "clauses_checked": 15,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 24,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 16,
+            "mode": 2,
+            "path_states": 7,
+            "patterns": 2,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [
+              3,
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 6
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 57,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_57.txt",
+        "sha256": "21ade3a4c952f65a54a6ec8e20d3ae53979d1f24fbdf333a1601050a404dc7e2"
+      },
+      "runs": [
+        {
+          "clauses_checked": 20,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 21,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 11,
+            "mode": 2,
+            "path_states": 5,
+            "patterns": 1,
+            "prefix_qualified_tuples": 6,
+            "reading_tuple_cost": 6,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 8
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 58,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_58.txt",
+        "sha256": "3d2335dbf23e64b494ca4b15168259e6d3423f100206b6bf8f795ddd845b230d"
+      },
+      "runs": [
+        {
+          "clauses_checked": 29,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 15,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 12,
+            "mode": 2,
+            "path_states": 8,
+            "patterns": 3,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 10,
+            "repeats": 0,
+            "rows": [
+              3,
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 8
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 59,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_59.txt",
+        "sha256": "1b6b891ebe06bfc4384eff7a03d7dd43512f1aa6a937b14adad5664e54d7e25c"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 8,
+            "mode": 2,
+            "path_states": 4,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 6,
+            "repeats": 0,
+            "rows": [
+              1,
+              2
+            ],
+            "threshold": 4,
+            "tuple_trials": 1
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 60,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_60.txt",
+        "sha256": "6b74208114adea4e88c8768ef5d87752f882ed7618a064207871729cd2352e23"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 61,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_61.txt",
+        "sha256": "f5d6afcc249365b99fefef2c9e431b69110dbc59f1e50646aa103a7f5259afcc"
+      },
+      "runs": [
+        {
+          "clauses_checked": 5,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 5,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 6,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 1,
+            "prefix_qualified_tuples": 3,
+            "reading_tuple_cost": 6,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 4
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 62,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_62.txt",
+        "sha256": "3db34800e01e50242c0f3604cbe2c7aa932d8cfcfe939fd528405869e54fb161"
+      },
+      "runs": [
+        {
+          "clauses_checked": 6,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 16,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 10,
+            "mode": 2,
+            "path_states": 7,
+            "patterns": 2,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 11,
+            "repeats": 0,
+            "rows": [
+              3,
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 8
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 63,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_63.txt",
+        "sha256": "eb0445f36f3d938ed8a89e7b61f985e72700ea34c6b8befa6beaef4942222b7e"
+      },
+      "runs": [
+        {
+          "clauses_checked": 13,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 2,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 5,
+            "mode": 2,
+            "path_states": 5,
+            "patterns": 2,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 8,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 2
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 64,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_64.txt",
+        "sha256": "b74d93443e0ae45ff7a73926f583839b08fc1b349c15ca09fced5c1484fd4047"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 4,
+      "index": 65,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_65.txt",
+        "sha256": "5a4b9c9ca903835f637e2cf4c8b024bc9a64c3c0548bf3e6028be2427b7c731f"
+      },
+      "runs": [
+        {
+          "clauses_checked": 2,
+          "joint": 1,
+          "keys": 4,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 2,
+          "joint": 2,
+          "keys": 4,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 6,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 1,
+            "prefix_qualified_tuples": 3,
+            "reading_tuple_cost": 6,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 4
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 66,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_66.txt",
+        "sha256": "5d73ea59b6be2a3da91415d5b6ca3fb1d80c6f6c2f1a17852e4f71179cd94b8f"
+      },
+      "runs": [
+        {
+          "clauses_checked": 2,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 2,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 10,
+            "mode": 2,
+            "path_states": 5,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 3,
+            "repeats": 0,
+            "rows": [
+              3,
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 2
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 67,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_67.txt",
+        "sha256": "7c9ce5be13ab690ba778c0653c3cbc16ec2dc67785968dbf6a27e95defce1d9a"
+      },
+      "runs": [
+        {
+          "clauses_checked": 14,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 12,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 10,
+            "mode": 2,
+            "path_states": 7,
+            "patterns": 3,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 7,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 7
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 68,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_68.txt",
+        "sha256": "2cff77006e58d6c84be29a882ec8e9c53725866ff9e84d3a4be6e1ea868fb0f4"
+      },
+      "runs": [
+        {
+          "clauses_checked": 8,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 10,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 16,
+            "mode": 2,
+            "path_states": 14,
+            "patterns": 2,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [
+              3,
+              1,
+              2
+            ],
+            "threshold": 4,
+            "tuple_trials": 4
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 69,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_69.txt",
+        "sha256": "5c1f9940f4cb8d37d31a808cf49e5693831d3e8b5ee310897cab2764da7116f2"
+      },
+      "runs": [
+        {
+          "clauses_checked": 7,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 7,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 13,
+            "mode": 2,
+            "path_states": 5,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 6,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 4
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 70,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_70.txt",
+        "sha256": "1f7cbbbfaaca877aab9c7aa95b129b3f8f9249040cc9ffe6e483849c604ef30a"
+      },
+      "runs": [
+        {
+          "clauses_checked": 4,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 2,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 15,
+            "mode": 2,
+            "path_states": 8,
+            "patterns": 3,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 9,
+            "repeats": 0,
+            "rows": [
+              3,
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 2
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 71,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_71.txt",
+        "sha256": "13737b96897d060e0537ebc2af48aaa2286d1385e2181ce513d485fadc6c3393"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 5,
+            "mode": 2,
+            "path_states": 5,
+            "patterns": 2,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 6,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 1
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 72,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_72.txt",
+        "sha256": "36d5515dafd9db682eed3353843604bba971dd67f0366617711c92127150a7dc"
+      },
+      "runs": [
+        {
+          "clauses_checked": 6,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 4,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 14,
+            "mode": 2,
+            "path_states": 8,
+            "patterns": 2,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [
+              1,
+              3,
+              2
+            ],
+            "threshold": 4,
+            "tuple_trials": 1
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 73,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_73.txt",
+        "sha256": "116a081bb353459c6e34d4b96494946765d744407d2d4873c7df07d23d103f5e"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 3,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 7,
+            "repeats": 0,
+            "rows": [
+              1,
+              2
+            ],
+            "threshold": 4,
+            "tuple_trials": 1
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 74,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_74.txt",
+        "sha256": "012f226e3b569561d97216b0623cea077540139bfc8446ad4f45304b9ea96de9"
+      },
+      "runs": [
+        {
+          "clauses_checked": 8,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 31,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 11,
+            "mode": 2,
+            "path_states": 13,
+            "patterns": 4,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 8,
+            "repeats": 0,
+            "rows": [
+              3,
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 12
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 75,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_75.txt",
+        "sha256": "52edd946290c2d2c65b0126f581a07c53db443fe6c995be36e4aef7eb8c4c855"
+      },
+      "runs": [
+        {
+          "clauses_checked": 2,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 8,
+            "mode": 2,
+            "path_states": 5,
+            "patterns": 2,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 4,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 1
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 76,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_76.txt",
+        "sha256": "94f7cb69a193198338ba064e615e648481cd9a1c9a2da9188e4deafa9128b566"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 77,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_77.txt",
+        "sha256": "d42e3beb9bef9b2d42c20175c7c6b67753393906e49b16b3462a0a1088f58dc6"
+      },
+      "runs": [
+        {
+          "clauses_checked": 11,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 11,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 6,
+            "mode": 2,
+            "path_states": 4,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 7,
+            "repeats": 0,
+            "rows": [
+              1,
+              2
+            ],
+            "threshold": 4,
+            "tuple_trials": 4
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 78,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_78.txt",
+        "sha256": "06fc76d397d465add950c1146909c14d236ae90edc43af763756416a816e3cdf"
+      },
+      "runs": [
+        {
+          "clauses_checked": 12,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 4,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 17,
+            "mode": 2,
+            "path_states": 16,
+            "patterns": 6,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 11,
+            "repeats": 0,
+            "rows": [
+              3,
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 4
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 79,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_79.txt",
+        "sha256": "554392572fad90e98cece1555c205ce0080ebed0cb6edc769d03397d558048f3"
+      },
+      "runs": [
+        {
+          "clauses_checked": 4,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 5,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 9,
+            "mode": 2,
+            "path_states": 4,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 7,
+            "repeats": 0,
+            "rows": [
+              1,
+              2
+            ],
+            "threshold": 4,
+            "tuple_trials": 4
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 80,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_80.txt",
+        "sha256": "31f4d989db94d6584a553d6303e06295dae010d1ea658f7d7f0458ed6f966e4d"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 81,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_81.txt",
+        "sha256": "346ff369d3b9495155ebe4defd0c1cbf06e746a30407b64b56affcf362f650c2"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 6,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 5,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 1
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 82,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_82.txt",
+        "sha256": "46b358e2e4c06d8d80b35ff0d9a2b7a56a939f1656671ab543fd079a563fbadb"
+      },
+      "runs": [
+        {
+          "clauses_checked": 3,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 2,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 9,
+            "mode": 2,
+            "path_states": 7,
+            "patterns": 2,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 9,
+            "repeats": 0,
+            "rows": [
+              3,
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 2
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 83,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_83.txt",
+        "sha256": "48d67cee3c541b28f324b0ae01e2ee80777f600466b9b54cbdc3036b7cbc11b9"
+      },
+      "runs": [
+        {
+          "clauses_checked": 2,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 2,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 5,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 1,
+            "prefix_qualified_tuples": 2,
+            "reading_tuple_cost": 4,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 2
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 84,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_84.txt",
+        "sha256": "38209a0b9067d0ae771d363f56d29d56f8336b660846d5a82788503767401bc7"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 85,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_85.txt",
+        "sha256": "ac183b6fb9a3f28d18b02a3e99f135be570368a74007e8b6f5e4751637fb7373"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 4,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 7,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 1
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 86,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_86.txt",
+        "sha256": "8496062bf1b1de83eb57f4c220478c5f33a1d21fc03a213250c7ee3c21dc563b"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 1,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 14,
+            "mode": 2,
+            "path_states": 9,
+            "patterns": 3,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 9,
+            "repeats": 0,
+            "rows": [
+              3,
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 2
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 87,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_87.txt",
+        "sha256": "ae4eb8848d4ebaab7a6d0b54c826eeb28e2572417d47aabf305d923ae7936df0"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 5,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 8,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 1
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 88,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_88.txt",
+        "sha256": "2f76183f8bd8053935c943c8efc78fc6e49b7bb1ecad33d3bf6e41acd19fa95b"
+      },
+      "runs": [
+        {
+          "clauses_checked": 27,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 30,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 15,
+            "mode": 2,
+            "path_states": 20,
+            "patterns": 6,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [
+              3,
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 12
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 89,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_89.txt",
+        "sha256": "a52aba7831ee77b69028446a11b1d547e30346a955b9362805e198063086859c"
+      },
+      "runs": [
+        {
+          "clauses_checked": 1,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 10,
+            "mode": 2,
+            "path_states": 4,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 6,
+            "repeats": 0,
+            "rows": [
+              1,
+              2
+            ],
+            "threshold": 4,
+            "tuple_trials": 1
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 90,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_90.txt",
+        "sha256": "151bec9e1e0bac27d5f04bcfa225c199f68e1ed67b5f4a13c0b1065e2b7f99db"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 2,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 12,
+            "mode": 2,
+            "path_states": 10,
+            "patterns": 3,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 9,
+            "repeats": 0,
+            "rows": [
+              2,
+              3,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 2
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 91,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_91.txt",
+        "sha256": "2bb070bf759aca39baf15b1e432e7d610fb285ce0883d118369ef4b9bfd7fa53"
+      },
+      "runs": [
+        {
+          "clauses_checked": 2,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 2,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 6,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 6,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 1
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 0,
+      "index": 92,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_92.txt",
+        "sha256": "df56a8abac1bfa3a78245f5084c30be1a3f0722db1ac786f26f9c9ec4510c8f4"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        },
+        {
+          "clauses_checked": 0,
+          "joint": 2,
+          "keys": 0,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 2,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "KEYLESS"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 93,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_93.txt",
+        "sha256": "9dd1421638f87c503de9465b5adea499cb2a2b326091c6d8830ac19685826cff"
+      },
+      "runs": [
+        {
+          "clauses_checked": 1,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 1,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 6,
+            "mode": 2,
+            "path_states": 4,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 7,
+            "repeats": 0,
+            "rows": [
+              2,
+              1
+            ],
+            "threshold": 4,
+            "tuple_trials": 2
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 13824,
+      "complete_keys": 1,
+      "index": 94,
+      "input": {
+        "bytes": 118,
+        "path": "results/jointstall_1932_20261127/generated/toy_94.txt",
+        "sha256": "53fe4c0d132358568ab971466c642a4e80b3c3203d2d32869dcb6aca301f818c"
+      },
+      "runs": [
+        {
+          "clauses_checked": 29,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 28,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 9,
+            "mode": 2,
+            "path_states": 7,
+            "patterns": 2,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 12,
+            "repeats": 0,
+            "rows": [
+              2,
+              1,
+              3
+            ],
+            "threshold": 4,
+            "tuple_trials": 6
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    },
+    {
+      "candidate_tables": 576,
+      "complete_keys": 1,
+      "index": 95,
+      "input": {
+        "bytes": 109,
+        "path": "results/jointstall_1932_20261127/generated/toy_95.txt",
+        "sha256": "bb245c6c5860b33dac1976f6eb59c56a1da51d25e2551c176ee86907744ef0c4"
+      },
+      "runs": [
+        {
+          "clauses_checked": 0,
+          "joint": 1,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": -1,
+            "mode": 1,
+            "path_states": 0,
+            "patterns": 0,
+            "prefix_qualified_tuples": 0,
+            "reading_tuple_cost": -1,
+            "repeats": 0,
+            "rows": [],
+            "threshold": 4,
+            "tuple_trials": 0
+          },
+          "status": "ENUMERATED"
+        },
+        {
+          "clauses_checked": 1,
+          "joint": 2,
+          "keys": 1,
+          "report": {
+            "fallback": false,
+            "focus_zero_based": 6,
+            "mode": 2,
+            "path_states": 3,
+            "patterns": 1,
+            "prefix_qualified_tuples": 1,
+            "reading_tuple_cost": 5,
+            "repeats": 0,
+            "rows": [
+              1,
+              2
+            ],
+            "threshold": 4,
+            "tuple_trials": 2
+          },
+          "status": "ENUMERATED"
+        }
+      ]
+    }
+  ],
+  "toys": {
+    "active_1": 1,
+    "active_2": 46,
+    "ambiguous": 20,
+    "ambiguous_with_joint": 7,
+    "arity_1": 12,
+    "arity_2": 21,
+    "arity_3": 14,
+    "candidate_tables": 539688,
+    "clauses_audited": 1013,
+    "complete_keys": 494,
+    "decks": 96,
+    "keyless": 23,
+    "keyless_with_joint": 7,
+    "runs": 192,
+    "solver_cpu_seconds": 0.08940500000000004
+  },
+  "utc": "2026-11-27T14:43:03.610+00:00"
+}

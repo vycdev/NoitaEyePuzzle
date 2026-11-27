@@ -1,0 +1,492 @@
+{
+  "awake_seconds": 976.524,
+  "binary": {
+    "bytes": 175448,
+    "path": "results/jointstall_1932_20261127/generated/js1932-v1",
+    "sha256": "ef6ab7504f4cd92257bbaa9b82f4d582089ce5e0807290c56bddfe30e13fcd87"
+  },
+  "build_command": [
+    "python scripts/js1932_build.py",
+    "clang++ -std=c++20 -O3 -Wall -Wextra -Werror results/jointstall_1932_20261127/generated/js1932-v1.cpp -o results/jointstall_1932_20261127/generated/js1932-v1"
+  ],
+  "candidate_order": "Increasing combined moved positions, then deterministic trace pattern and set order.",
+  "cases": {
+    "FA-360": {
+      "effective_letters": 457,
+      "ladder": {
+        "10": {
+          "mutable_rows_free": 16,
+          "rows_supplied": [
+            4,
+            8,
+            10,
+            11,
+            13,
+            14,
+            18,
+            19,
+            20,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6689,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k10-shuffle.txt",
+            "sha256": "fb66c3b3e41ec5c6b94742b5cf84f5d8c705dcd734ade329cff5f309351e1af6"
+          },
+          "wire": {
+            "bytes": 6689,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k10.txt",
+            "sha256": "e16925ce1b1459ba4a64f08f75afa98989bff5564c0c91abbbbd7b7addd0accf"
+          }
+        },
+        "13": {
+          "mutable_rows_free": 19,
+          "rows_supplied": [
+            4,
+            8,
+            11,
+            13,
+            18,
+            19,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6652,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k13-shuffle.txt",
+            "sha256": "443428864c55f17d2cc9e3d2cd988e66ac2a70b90ee0dc403c5756f210c09e7d"
+          },
+          "wire": {
+            "bytes": 6652,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k13.txt",
+            "sha256": "79aa9c51eafa905cc3604e6eb408f7e0b672fe632c42a786aff7dad4c8cf3b2c"
+          }
+        },
+        "2": {
+          "mutable_rows_free": 8,
+          "rows_supplied": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            24,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6790,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k2-shuffle.txt",
+            "sha256": "9a03d9f2fabe7064474ccf6dbe3fad70e63e09d3c8db1ee61118724f008ae893"
+          },
+          "wire": {
+            "bytes": 6790,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k2.txt",
+            "sha256": "f13a158253cee767695a23d099135f1f7483a075fbef229f82b80decc3764c12"
+          }
+        },
+        "20": {
+          "mutable_rows_free": 26,
+          "rows_supplied": [],
+          "shuffle": {
+            "bytes": 6566,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k20-shuffle.txt",
+            "sha256": "efbfb99cbdfd5d50c9d327f0b3679641ed1ee0a2900336e0ec1ec984ab042525"
+          },
+          "wire": {
+            "bytes": 6566,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k20.txt",
+            "sha256": "705316bebfc6e98928b5e0929ca6a24994d06dc5ea5f91b81862b47bc69f0f6c"
+          }
+        },
+        "4": {
+          "mutable_rows_free": 10,
+          "rows_supplied": [
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21,
+            24,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6765,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k4-shuffle.txt",
+            "sha256": "82c67197d61f57c20069f7f1c1d2980e50994281837366dfd870a121691c2e8f"
+          },
+          "wire": {
+            "bytes": 6765,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k4.txt",
+            "sha256": "d465ac6027eca7effba04dd7c6908105b34e661c59bffd32b4d92352a4432c80"
+          }
+        },
+        "7": {
+          "mutable_rows_free": 13,
+          "rows_supplied": [
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            18,
+            19,
+            20,
+            24,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6726,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k7-shuffle.txt",
+            "sha256": "f43a5dde7aeddaa9d8c210aec1989ff6be6a105926346077ccf33255eff113e3"
+          },
+          "wire": {
+            "bytes": 6726,
+            "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k7.txt",
+            "sha256": "cd6992f2f0f220b21c97d54c147c4c60eaa155620be242be4f3112a29a8bdd6c"
+          }
+        }
+      },
+      "shuffle_changed": 558,
+      "shuffle_evidence": [
+        {
+          "attempts": 2,
+          "changed": 97,
+          "eligible": 97
+        },
+        {
+          "attempts": 4,
+          "changed": 76,
+          "eligible": 77
+        },
+        {
+          "attempts": 1,
+          "changed": 25,
+          "eligible": 28
+        },
+        {
+          "attempts": 3,
+          "changed": 67,
+          "eligible": 67
+        },
+        {
+          "attempts": 6,
+          "changed": 134,
+          "eligible": 135
+        },
+        {
+          "attempts": 2,
+          "changed": 84,
+          "eligible": 87
+        },
+        {
+          "attempts": 1,
+          "changed": 17,
+          "eligible": 19
+        },
+        {
+          "attempts": 1,
+          "changed": 14,
+          "eligible": 15
+        },
+        {
+          "attempts": 1,
+          "changed": 44,
+          "eligible": 45
+        }
+      ],
+      "shuffle_packet": {
+        "bytes": 22995,
+        "path": "results/restarts_1931_20261127/generated/inputs/FA-360-shuffle.json",
+        "sha256": "386f60204d26f5a8fb57f34d911a2dadeadac4febed27a453b543e16c3ff240f"
+      },
+      "shuffle_seed": 1931201
+    },
+    "FB-360": {
+      "effective_letters": 485,
+      "ladder": {
+        "10": {
+          "mutable_rows_free": 16,
+          "rows_supplied": [
+            8,
+            10,
+            11,
+            13,
+            15,
+            18,
+            19,
+            20,
+            21,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6695,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k10-shuffle.txt",
+            "sha256": "4c0878f2a24ccde54219972a0b6994691f5d560499aa6ddc6bbc54b807199049"
+          },
+          "wire": {
+            "bytes": 6695,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k10.txt",
+            "sha256": "0d3c937c172f0917383b9167243db1818789fcbf3324f84afe537a7fb9a5f9f9"
+          }
+        },
+        "13": {
+          "mutable_rows_free": 19,
+          "rows_supplied": [
+            8,
+            11,
+            13,
+            18,
+            19,
+            20,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6657,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k13-shuffle.txt",
+            "sha256": "14bceb986e436378d8011b9d9630d637996754955f83a1dd98fdf769cad48d8e"
+          },
+          "wire": {
+            "bytes": 6657,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k13.txt",
+            "sha256": "e90b1bc1060f4e128aa3534e3723dd2587fef6bf7e9687fcf21ec149bea5a34e"
+          }
+        },
+        "20": {
+          "mutable_rows_free": 26,
+          "rows_supplied": [],
+          "shuffle": {
+            "bytes": 6567,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k20-shuffle.txt",
+            "sha256": "99285ac3da598c779bdaca8dcbe9ee30a8e26e01e729c09cc425fcc19d757788"
+          },
+          "wire": {
+            "bytes": 6567,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k20.txt",
+            "sha256": "d111091995a0b219e212830c7979b600fcd3702fb3338e0f0a672af79faea47b"
+          }
+        },
+        "4": {
+          "mutable_rows_free": 10,
+          "rows_supplied": [
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6771,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k4-shuffle.txt",
+            "sha256": "0743b8859b86d7bdf7bce8edc7258dc5bf52e15e4910db0a5c41d23b4181ff42"
+          },
+          "wire": {
+            "bytes": 6771,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k4.txt",
+            "sha256": "ce4fe3290d11b7a565469aa71b29b47adbbf5cb27cf24bb71b6a66076c747687"
+          }
+        },
+        "7": {
+          "mutable_rows_free": 13,
+          "rows_supplied": [
+            4,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21,
+            26
+          ],
+          "shuffle": {
+            "bytes": 6733,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k7-shuffle.txt",
+            "sha256": "91b4a7e6ea59d6423756702496c9b24f6d35eb96e8e70e6a0d591e8c3a867068"
+          },
+          "wire": {
+            "bytes": 6733,
+            "path": "results/restarts_1931_20261127/generated/inputs/FB-360_k7.txt",
+            "sha256": "07d78a527b688805ad275900f350a3bd27896ce2f0784a753cff1467bc73ebef"
+          }
+        }
+      },
+      "shuffle_changed": 523,
+      "shuffle_evidence": [
+        {
+          "attempts": 1,
+          "changed": 85,
+          "eligible": 86
+        },
+        {
+          "attempts": 3,
+          "changed": 64,
+          "eligible": 66
+        },
+        {
+          "attempts": 1,
+          "changed": 23,
+          "eligible": 25
+        },
+        {
+          "attempts": 1,
+          "changed": 55,
+          "eligible": 60
+        },
+        {
+          "attempts": 2,
+          "changed": 132,
+          "eligible": 135
+        },
+        {
+          "attempts": 1,
+          "changed": 79,
+          "eligible": 79
+        },
+        {
+          "attempts": 1,
+          "changed": 2,
+          "eligible": 5
+        },
+        {
+          "attempts": 1,
+          "changed": 55,
+          "eligible": 58
+        },
+        {
+          "attempts": 1,
+          "changed": 28,
+          "eligible": 28
+        }
+      ],
+      "shuffle_packet": {
+        "bytes": 22940,
+        "path": "results/restarts_1931_20261127/generated/inputs/FB-360-shuffle.json",
+        "sha256": "35409ea5aaaf7ed5173d9856e86c85b9aabfd8ff39e8ee13ad1e0b3b71b2e8eb"
+      },
+      "shuffle_seed": 1931202
+    }
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "detector_rule": "Four failed branches on the same farthest watched static constraint. Rewind once to the root and select up to three free rows in reverse trace order.",
+  "detector_threshold": 4,
+  "diagnosis": {
+    "bytes": 30367,
+    "path": "results/jointstall_1932_20261127/STALL.json",
+    "sha256": "432d55e6313a449079a86c444badea7aac722fff8bde54e9ccba8fffdd540e45"
+  },
+  "gate": "At least 98% characters and exact physical replay of all nine messages with a legal key.",
+  "ladder": [
+    7,
+    10,
+    13,
+    20
+  ],
+  "ladder_cpus_per_case": 1200,
+  "lift": "Hold every other row at its supplied policy. Search the unchanged static prefix for every candidate tuple. The stall-path masks only prefilter the tuple universe.",
+  "parent_binary": {
+    "bytes": 173592,
+    "path": "results/restarts_1931_20261127/generated/rs1931-v1",
+    "sha256": "d4ce2842571a0cedd8ea98f273075c09dd0a2daf6c4c3da9b44bcbda3cfd93f9"
+  },
+  "parent_source": {
+    "bytes": 62609,
+    "path": "results/restarts_1931_20261127/generated/rs1931-v1.cpp",
+    "sha256": "032947242111a4ba6ed088a8d51f074d34c0665f3ceb17083ea893a302159eec"
+  },
+  "pilot": {
+    "deck": "FA-360",
+    "k": 4,
+    "solver_cpu_cap": 300
+  },
+  "restarts": 0,
+  "scripts": [
+    {
+      "bytes": 7605,
+      "path": "scripts/js1932_run.py",
+      "sha256": "bf85d425ed7f9d5fff4dc9718ab8465fb302ae6fa15d598af89e538fa71b6881"
+    },
+    {
+      "bytes": 3564,
+      "path": "scripts/js1932_trace.py",
+      "sha256": "bf4b486dde6b76dc1dbef5382556ebd72064531d6782190f8ac429225f80f666"
+    },
+    {
+      "bytes": 10212,
+      "path": "scripts/js1932_diagnose.py",
+      "sha256": "26ab64c158aa4520cd385c95c744420b1f4b7860a583ba5e8a5aaedb047df1cf"
+    },
+    {
+      "bytes": 7190,
+      "path": "scripts/js1932_domains.cpp",
+      "sha256": "b73b0b1d128e91e9286ac98851bb8a339b52005629911ac976484d8522b45581"
+    },
+    {
+      "bytes": 9940,
+      "path": "scripts/js1932_joint.inc",
+      "sha256": "bf49bab69de2d1146f571887e5851ad1115f42463e2a7e224089d8d611c471a7"
+    },
+    {
+      "bytes": 5197,
+      "path": "scripts/js1932_build.py",
+      "sha256": "fcc1ec4a364d5658eb95a756e15944049098791f34c623bb6985036e64f0daff"
+    },
+    {
+      "bytes": 11181,
+      "path": "scripts/js1932_panel.py",
+      "sha256": "ae6c1e58539550af318dee31641146e20add269ecccc0574c510b7ef5bf1c6b7"
+    }
+  ],
+  "search_mode": "first",
+  "seed": 0,
+  "shuffle": "Same cap, at each deck's highest read produced by js1932-v1.",
+  "source": {
+    "bytes": 74056,
+    "path": "results/jointstall_1932_20261127/generated/js1932-v1.cpp",
+    "sha256": "10333c7d7703ecf79ae28c55fde3f716a107b41abf35f3970c594127ad3728e7"
+  },
+  "tests": {
+    "bytes": 133208,
+    "path": "results/jointstall_1932_20261127/STAGE2.json",
+    "sha256": "e9bacdfd712ad396d1e5f61f250a2912f63bc4eac44a88443c3d992e1d323f4a"
+  },
+  "trace_pattern_limit": 100000,
+  "utc": "2026-11-27T14:44:05.529+00:00",
+  "version": "js1932-v1"
+}
