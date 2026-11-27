@@ -1,0 +1,73 @@
+{
+  "awake_seconds_at_validation": 6127.08,
+  "budget": {
+    "awake_seconds": 10800,
+    "en1_pinned_triple_cpu_seconds_each": 1200,
+    "en1_projection_cpu_seconds": 250000,
+    "en1_sample_cpu_seconds_each": 300,
+    "enumeration_cpu_seconds_per_deck": 1500,
+    "reader_cpu_seconds_per_deck": 1500,
+    "workers": 2
+  },
+  "cards": 83,
+  "cases": {
+    "en0": {
+      "candidates_added": 0,
+      "enumeration_cpu_seconds": 108.417403,
+      "groups_seen": 2925,
+      "reader_cpu_seconds": 1493.926731,
+      "reader_status": "capped",
+      "replay_correct_candidates_added": 0,
+      "replay_scored_recall": [
+        16,
+        16,
+        27
+      ]
+    },
+    "shuffle": {
+      "candidates_added": 0,
+      "enumeration_cpu_seconds": 102.119693,
+      "groups_seen": 2925,
+      "reader_cpu_seconds": 1493.64067,
+      "reader_status": "capped",
+      "replay_correct_candidates_added": null,
+      "replay_scored_recall": null
+    }
+  },
+  "charged_stages": {
+    "en0_and_shuffle": 3211.023482,
+    "en1_retiming": 2401.504246,
+    "intake": 25.088046,
+    "protocol": 4.141202
+  },
+  "cpu_scope": "Sum of recorded intake, freeze, release and reading, and retiming stage CPU, including reader children.",
+  "date": "2026-11-27",
+  "decks_read": 0,
+  "en1_timing": {
+    "groups_sampled": 6,
+    "pinned_triples_finished": 0,
+    "projection_cpu_seconds": 1170116.987325,
+    "projection_is_lower_bound": true,
+    "total_groups": 2925
+  },
+  "freeze_commit": "20029baa5994090bcd314dc655690e3f5a090122",
+  "frozen_reader": "5abe84da8baecad047673c88c349cb37cb382535",
+  "known_letters": 600,
+  "letters_per_deck": 1027,
+  "long_job": {
+    "conditional_max_hours": 44,
+    "conditional_workers": 2,
+    "name": "jointlong_1889",
+    "requested": false
+  },
+  "measured_cpu_seconds": 5641.756976,
+  "plant_reader_runs": 1,
+  "practice_only": true,
+  "readable_text": false,
+  "shuffle_status": "capped, unresolved",
+  "solver": "Step 1880 exact conflict-guided two- and three-row L1249 release",
+  "status": "GATES_NOT_MET",
+  "step": 1889,
+  "supplied_sites": 27,
+  "utc": "2026-11-27T03:07:11.116+00:00"
+}
