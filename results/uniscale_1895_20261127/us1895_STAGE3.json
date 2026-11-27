@@ -1,0 +1,882 @@
+{
+  "awake_seconds": 1338.728,
+  "calibrated": false,
+  "censored_transfer": "Strict lower bound from the toy, shown as an arithmetic sensitivity. The unpowered six-card sample does not validate transfer.",
+  "cpu_seconds": 0.01596599999999998,
+  "extra_27_factorial_bits": 93.13684082917973,
+  "guarded_output_rate_credit_if_iid_assumed": 1471.246013253337,
+  "input": "Step 1893 hard-class aggregate, same public held-out source estimates",
+  "largest_n": 6,
+  "multiplier": 1.8333333333333333,
+  "ranges": [
+    {
+      "crossing_letters": [
+        390,
+        583
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        573.2238959519908,
+        1351.9355783777019
+      ],
+      "scenario": "historical",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.5759378620610254,
+        2.3583364059901335
+      ]
+    },
+    {
+      "crossing_letters": [
+        426,
+        638
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        480.0870551228111,
+        1258.798737548522
+      ],
+      "scenario": "extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.4410843538478368,
+        2.156532803480876
+      ]
+    },
+    {
+      "crossing_letters": [
+        714,
+        1068
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        -256.1825581584658,
+        522.5291242672452
+      ],
+      "scenario": "ratio_stress",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.5759378620610254,
+        2.3583364059901335
+      ]
+    },
+    {
+      "crossing_letters": [
+        781,
+        1168
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        -426.9334330119618,
+        351.7782494137491
+      ],
+      "scenario": "ratio_and_extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.4410843538478368,
+        2.156532803480876
+      ]
+    },
+    {
+      "crossing_letters": [
+        3763,
+        5631
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        -8052.6032267967585,
+        -7273.8915443710475
+      ],
+      "scenario": "censored_ratio_lower",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.5759378620610254,
+        2.3583364059901335
+      ]
+    },
+    {
+      "crossing_letters": [
+        4115,
+        6158
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        -8952.926021478828,
+        -8174.214339053117
+      ],
+      "scenario": "censored_ratio_lower_and_extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.4410843538478368,
+        2.156532803480876
+      ]
+    },
+    {
+      "crossing_letters": [
+        445,
+        666
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        432.1422389353381,
+        1210.853921361049
+      ],
+      "scenario": "historical",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.3802832408142016,
+        2.065546044520458
+      ]
+    },
+    {
+      "crossing_letters": [
+        481,
+        720
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        339.0053981061583,
+        1117.7170805318692
+      ],
+      "scenario": "extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.2757248286434804,
+        1.9090780035456385
+      ]
+    },
+    {
+      "crossing_letters": [
+        815,
+        1220
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        -514.8322626889958,
+        263.87941973671514
+      ],
+      "scenario": "ratio_stress",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.3802832408142016,
+        2.065546044520458
+      ]
+    },
+    {
+      "crossing_letters": [
+        882,
+        1320
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        -685.5831375424918,
+        93.12854488321909
+      ],
+      "scenario": "ratio_and_extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.2757248286434804,
+        1.9090780035456385
+      ]
+    },
+    {
+      "crossing_letters": [
+        4297,
+        6430
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        -9416.392577957733,
+        -8637.680895532023
+      ],
+      "scenario": "censored_ratio_lower",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.3802832408142016,
+        2.065546044520458
+      ]
+    },
+    {
+      "crossing_letters": [
+        4649,
+        6957
+      ],
+      "family": "L1249",
+      "lang": "EN",
+      "margin_bits": [
+        -10316.715372639805,
+        -9538.003690214093
+      ],
+      "scenario": "censored_ratio_lower_and_extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.2757248286434804,
+        1.9090780035456385
+      ]
+    },
+    {
+      "crossing_letters": [
+        416,
+        622
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        506.7320251810097,
+        1285.4437076067206
+      ],
+      "scenario": "historical",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.4772478372032523,
+        2.210650203295712
+      ]
+    },
+    {
+      "crossing_letters": [
+        452,
+        676
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        413.5951843518301,
+        1192.306866777541
+      ],
+      "scenario": "extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.3581169720219641,
+        2.0323749913107014
+      ]
+    },
+    {
+      "crossing_letters": [
+        762,
+        1140
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        -378.0843212385978,
+        400.62736118711314
+      ],
+      "scenario": "ratio_stress",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.4772478372032523,
+        2.210650203295712
+      ]
+    },
+    {
+      "crossing_letters": [
+        829,
+        1240
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        -548.8351960920936,
+        229.87648633361732
+      ],
+      "scenario": "ratio_and_extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.3581169720219641,
+        2.0323749913107014
+      ]
+    },
+    {
+      "crossing_letters": [
+        4015,
+        6008
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        -8695.357977582908,
+        -7916.646295157197
+      ],
+      "scenario": "censored_ratio_lower",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.4772478372032523,
+        2.210650203295712
+      ]
+    },
+    {
+      "crossing_letters": [
+        4367,
+        6535
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        -9595.680772264977,
+        -8816.969089839266
+      ],
+      "scenario": "censored_ratio_lower_and_extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.3581169720219641,
+        2.0323749913107014
+      ]
+    },
+    {
+      "crossing_letters": [
+        478,
+        715
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        347.86028965795936,
+        1126.5719720836703
+      ],
+      "scenario": "historical",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.284979236133569,
+        1.9229269036991006
+      ]
+    },
+    {
+      "crossing_letters": [
+        514,
+        769
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        254.7234488287795,
+        1033.4351312544904
+      ],
+      "scenario": "extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.1938847147272644,
+        1.7866071087436215
+      ]
+    },
+    {
+      "crossing_letters": [
+        876,
+        1310
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        -669.3491696975234,
+        109.36251272818754
+      ],
+      "scenario": "ratio_stress",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.284979236133569,
+        1.9229269036991006
+      ]
+    },
+    {
+      "crossing_letters": [
+        943,
+        1410
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        -840.1000445510199,
+        -61.38836212530896
+      ],
+      "scenario": "ratio_and_extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.1938847147272644,
+        1.7866071087436215
+      ]
+    },
+    {
+      "crossing_letters": [
+        4615,
+        6906
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        -10231.11808763906,
+        -9452.40640521335
+      ],
+      "scenario": "censored_ratio_lower",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.284979236133569,
+        1.9229269036991006
+      ]
+    },
+    {
+      "crossing_letters": [
+        4967,
+        7433
+      ],
+      "family": "W4",
+      "lang": "EN",
+      "margin_bits": [
+        -11131.440882321134,
+        -10352.729199895424
+      ],
+      "scenario": "censored_ratio_lower_and_extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.1938847147272644,
+        1.7866071087436215
+      ]
+    },
+    {
+      "crossing_letters": [
+        456,
+        648
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        414.2238307852924,
+        1007.2039160694255
+      ],
+      "scenario": "historical",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.417741931532935,
+        2.015758336618901
+      ]
+    },
+    {
+      "crossing_letters": [
+        499,
+        709
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        321.0869899561126,
+        914.0670752402457
+      ],
+      "scenario": "extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.2960104274076478,
+        1.8426793799963892
+      ]
+    },
+    {
+      "crossing_letters": [
+        835,
+        1188
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        -412.0914121871401,
+        180.888673096993
+      ],
+      "scenario": "ratio_stress",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.417741931532935,
+        2.015758336618901
+      ]
+    },
+    {
+      "crossing_letters": [
+        914,
+        1299
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        -582.8422870406364,
+        10.137798243496718
+      ],
+      "scenario": "ratio_and_extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.2960104274076478,
+        1.8426793799963892
+      ]
+    },
+    {
+      "crossing_letters": [
+        4403,
+        6260
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        -8179.454696128005,
+        -7586.474610843872
+      ],
+      "scenario": "censored_ratio_lower",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.417741931532935,
+        2.015758336618901
+      ]
+    },
+    {
+      "crossing_letters": [
+        4816,
+        6848
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        -9079.777490810076,
+        -8486.797405525944
+      ],
+      "scenario": "censored_ratio_lower_and_extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.2960104274076478,
+        1.8426793799963892
+      ]
+    },
+    {
+      "crossing_letters": [
+        521,
+        740
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        273.1421737686396,
+        866.1222590527727
+      ],
+      "scenario": "historical",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.2411510834387787,
+        1.764679867188636
+      ]
+    },
+    {
+      "crossing_letters": [
+        563,
+        801
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        180.00533293946,
+        772.9854182235931
+      ],
+      "scenario": "extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.1468476133190852,
+        1.6305983380768285
+      ]
+    },
+    {
+      "crossing_letters": [
+        954,
+        1356
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        -670.7411167176701,
+        -77.76103143353703
+      ],
+      "scenario": "ratio_stress",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.2411510834387787,
+        1.764679867188636
+      ]
+    },
+    {
+      "crossing_letters": [
+        1033,
+        1468
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        -841.4919915711662,
+        -248.51190628703307
+      ],
+      "scenario": "ratio_and_extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.1468476133190852,
+        1.6305983380768285
+      ]
+    },
+    {
+      "crossing_letters": [
+        5029,
+        7150
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        -9543.244047288981,
+        -8950.263962004849
+      ],
+      "scenario": "censored_ratio_lower",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.2411510834387787,
+        1.764679867188636
+      ]
+    },
+    {
+      "crossing_letters": [
+        5443,
+        7738
+      ],
+      "family": "L1249",
+      "lang": "FI",
+      "margin_bits": [
+        -10443.566841971051,
+        -9850.586756686918
+      ],
+      "scenario": "censored_ratio_lower_and_extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.1468476133190852,
+        1.6305983380768285
+      ]
+    },
+    {
+      "crossing_letters": [
+        488,
+        694
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        344.02250664868234,
+        937.0025919328154
+      ],
+      "scenario": "historical",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.3240055672200253,
+        1.8824831236866069
+      ]
+    },
+    {
+      "crossing_letters": [
+        531,
+        755
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        250.88566581950272,
+        843.8657511036358
+      ],
+      "scenario": "extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.2172327395634417,
+        1.7306725489366481
+      ]
+    },
+    {
+      "crossing_letters": [
+        895,
+        1272
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        -540.7938397709252,
+        52.18624551320795
+      ],
+      "scenario": "ratio_stress",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.3240055672200253,
+        1.8824831236866069
+      ]
+    },
+    {
+      "crossing_letters": [
+        973,
+        1383
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        -711.544714624421,
+        -118.56462934028787
+      ],
+      "scenario": "ratio_and_extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.2172327395634417,
+        1.7306725489366481
+      ]
+    },
+    {
+      "crossing_letters": [
+        4714,
+        6703
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        -8858.067496115234,
+        -8265.087410831102
+      ],
+      "scenario": "censored_ratio_lower",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.3240055672200253,
+        1.8824831236866069
+      ]
+    },
+    {
+      "crossing_letters": [
+        5128,
+        7291
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        -9758.390290797304,
+        -9165.410205513172
+      ],
+      "scenario": "censored_ratio_lower_and_extra_27_factorial",
+      "sites": "supplied",
+      "threshold_ratio_at_918": [
+        1.2172327395634417,
+        1.7306725489366481
+      ]
+    },
+    {
+      "crossing_letters": [
+        561,
+        798
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        185.150771125632,
+        778.1308564097651
+      ],
+      "scenario": "historical",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.1516819450038556,
+        1.6374718347117343
+      ]
+    },
+    {
+      "crossing_letters": [
+        604,
+        858
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        92.01393029645214,
+        684.9940155805853
+      ],
+      "scenario": "extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.0700371116537992,
+        1.5213884701678861
+      ]
+    },
+    {
+      "crossing_letters": [
+        1028,
+        1462
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        -832.0586882298508,
+        -239.07860294571765
+      ],
+      "scenario": "ratio_stress",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.1516819450038556,
+        1.6374718347117343
+      ]
+    },
+    {
+      "crossing_letters": [
+        1107,
+        1573
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        -1002.8095630833473,
+        -409.82947779921415
+      ],
+      "scenario": "ratio_and_extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.0700371116537992,
+        1.5213884701678861
+      ]
+    },
+    {
+      "crossing_letters": [
+        5420,
+        7706
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        -10393.827606171388,
+        -9800.847520887255
+      ],
+      "scenario": "censored_ratio_lower",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.1516819450038556,
+        1.6374718347117343
+      ]
+    },
+    {
+      "crossing_letters": [
+        5833,
+        8294
+      ],
+      "family": "W4",
+      "lang": "FI",
+      "margin_bits": [
+        -11294.150400853461,
+        -10701.170315569329
+      ],
+      "scenario": "censored_ratio_lower_and_extra_27_factorial",
+      "sites": "withheld",
+      "threshold_ratio_at_918": [
+        1.0700371116537992,
+        1.5213884701678861
+      ]
+    }
+  ],
+  "rate_credit_applied": false,
+  "remaining_awake_seconds": 9461.272,
+  "utc": "2026-11-27T04:56:14.735+00:00",
+  "worst_censored_ratio_lower": 9.666666666666666,
+  "worst_exact_seed_ratio": 1.8333333333333333
+}
