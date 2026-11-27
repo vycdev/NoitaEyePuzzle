@@ -1,6 +1,6 @@
 {
-  "awake_remaining_s": 12106.656,
-  "awake_s": 493.344,
+  "awake_remaining_s": 12052.365,
+  "awake_s": 547.635,
   "backend": {
     "bytes": 5172976,
     "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
@@ -19,9 +19,9 @@
   },
   "code": [
     {
-      "bytes": 19048,
+      "bytes": 19037,
       "path": "scripts/cg1914_solver.py",
-      "sha256": "4007eb65b191e645d3a9e301e893d992dc5c46320ae10d2d8bfebd7a4930836e"
+      "sha256": "5d78297e9a79694379428f40be63945f97ad0fa215c0d9176c2e69ce51e94a52"
     },
     {
       "bytes": 769,
@@ -39,9 +39,9 @@
       "sha256": "75d640a196eafc7e911498534340a186c735330afcc3340db41a64bc773951c1"
     },
     {
-      "bytes": 8580,
+      "bytes": 9151,
       "path": "scripts/cg1914_run.py",
-      "sha256": "214ef9c704f0b4797b1662cf76a7fd1ccdf78cdfa0c35cc349e97790f09f3591"
+      "sha256": "d0318b18a4c7d284ff7c095af269329f9c6ac8745c9e2c7836298a7282f06b5f"
     },
     {
       "bytes": 17888,
@@ -74,6 +74,7 @@
       "sha256": "0489e9774d12e3201db49580e0892a73dc72a3d07aba3d9bfc945ce1ef612d16"
     }
   ],
+  "correction": "v1 expected a wrapped menu at the CLI. The archived file is a bare list. The first launch failed during menu parsing before solver construction. v1.1 changes only input parsing and its preflight; solver and settings are unchanged.",
   "deadline_bridge": {
     "bytes": 34120,
     "path": "generated/coreguide_1914/cg1914_deadline.dylib",
@@ -220,7 +221,7 @@
     "path": "results/coreguide_1914_20261127/cg1914_INPUTS.json",
     "sha256": "cd8c46a3e1b7a2996b7f799e22e640cbf0dab7949e8a2784a9b23d1d4dd2acd8"
   },
-  "invocation_cpu_s": 0.108975,
+  "invocation_cpu_s": 0.670245,
   "main": "Keep one incremental CaDiCaL 1.9.5 circuit per deck. Add exact lazy read constraints on replay failure and guarded wr1910-v1 prefix implications for each assumption set tested.",
   "pilot": "Log EN1 round 1 through its decision or the first 120 solver CPU seconds, whichever comes first. Continue the same incremental state and include the pilot in the deck limit.",
   "policy": "Opened synthetic tests, no Eye fit and zero owner-gate credit.",
@@ -251,6 +252,6 @@
     "path": "results/coreguide_1914_20261127/cg1914_TOYS.json",
     "sha256": "c48d5356d7862a446f4397c5d780e634c63b0dda54bb8f472e52ac47d257482b"
   },
-  "utc": "2026-11-27T09:42:06.345+00:00",
-  "version": "cg1914-v1"
+  "utc": "2026-11-27T09:43:00.637+00:00",
+  "version": "cg1914-v1.1"
 }

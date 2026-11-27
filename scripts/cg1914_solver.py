@@ -376,7 +376,7 @@ def command(packet, menu, mask, pilot, output, deadline, budget):
                   "conflicts/s", row["conflicts_per_cpu_s"], "raw core", here.get("raw_core"),
                   "core", here.get("core"), "release", here.get("released"), flush=True)
 
-    result = solve(read(packet), read(menu)["domains"], read(mask)["mask"], float(budget),
+    result = solve(read(packet), read(menu), read(mask)["mask"], float(budget),
                    float(deadline), out.parent.parent / "cg1914_deadline.dylib", report,
                    pilot=pilot == "pilot")
     write(out, result)

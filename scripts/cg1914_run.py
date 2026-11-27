@@ -10,7 +10,7 @@ from cg1914_intake import (CPU_LIMIT, OUT, ROOT, WORK, begin, checkpoint, child,
 from cg1914_solver import PILOT_CPU, ROUND_LIMIT, ROUND_WIDTH, SHRINK_CPU
 from ft1578_runtime import pin, read, verify, write
 
-VERSION = "cg1914-v1"
+VERSION = "cg1914-v1.1"
 PER_DECK_CPU = 2000
 BRIDGE = WORK / "cg1914_deadline.dylib"
 CLOSEOUT_CPU = 15
@@ -26,6 +26,11 @@ def freeze():
     inputs = read(receipt("INPUTS"))
     retained_inputs = {tag: {name: row[name] for name in ("packet", "mask", "menu", "supplied", "effective")}
                        for tag, row in inputs["decks"].items()}
+    for row in retained_inputs.values():
+        packet = read(verify(row["packet"])["path"])
+        menus = read(verify(row["menu"])["path"])
+        assert isinstance(menus, list) and len(menus) == packet["a"]
+        assert "mask" in read(verify(row["mask"])["path"])
     checkpoint(
         "FREEZE", status="FROZEN", version=VERSION, code=list(map(pin, files)),
         build_command="clang++ -std=c++17 -O2 -dynamiclib scripts/cg1914_deadline.cpp "
@@ -56,7 +61,10 @@ def freeze():
                   step_cpu_s=CPU_LIMIT, workers=2,
                   exhaustion="Each admitted deck has a nominal 2,000-second cap; the aggregate step "
                              "ceiling takes priority. Decks are executed serially in declared order."),
-        policy="Opened synthetic tests, no Eye fit and zero owner-gate credit.")
+        policy="Opened synthetic tests, no Eye fit and zero owner-gate credit.",
+        correction="v1 expected a wrapped menu at the CLI. The archived file is a bare list. "
+                   "The first launch failed during menu parsing before solver construction. "
+                   "v1.1 changes only input parsing and its preflight; solver and settings are unchanged.")
 
 
 def git_output(*args):
