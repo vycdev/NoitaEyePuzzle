@@ -1,3 +1,37 @@
+<!-- BEGIN_ISOCHAIN_1943 -->
+
+## Daily summary — November 27, 2026 UTC, step 1943
+
+The copy windows recovered zero links on the Finnish practice deck and 26 on the English deck, below the required 60.
+Fresh decks with short inserted passages improved to 28 and 52 links.
+Some comparison puzzles produced short chains too, and every shuffled or misplaced window failed the one-to-one pairing check.
+The trial stopped before the reader ladder or the four sealed puzzles, and the windows yielded no readable text.
+The next test will compare whether the published shifts give consistent card chains more often than misplaced windows do.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1943 intake / 1 | The retained practice packets and the rebuilt generator agree. | Verify ciphertext digests and replay the development keys under the original generator. | **PASS.** 72 native messages reproduced on the original and fresh shifted controls. Four held-out answers stayed sealed. [Intake](../results/isochain_1943_20261127/STAGE0.json) |
+| 1943 window chains / 1 | Copy maps force at least 60 consecutive links of one Separator16 deck state and at most 15 under matched L1249. | Classify the planted action words, then propagate the observed glyph pairs on two original and two inserted-letter decks. | **NOTHING for recovery.** Original 0/26 links, shifted 28/52, matched L1249 up to 29. The pilot gate stopped reader development and held-out runs. [Report](ISOCHAIN_20261127.md) · [Pilot](../results/isochain_1943_20261127/STAGE1.json) |
+
+| UTC date / step | Reader and law | Known letters and result | Budget |
+| --- | --- | --- | --- |
+| 2026-11-27 / 1943 | ic1943-v1, Separator16 | 0. Pilot gate closed before all reader rungs. Held-out 0/4 attempted. | 1,500 CPU s per case planned, up to two workers. Intake and pilot used 5.759 CPU s. |
+
+<!-- END_ISOCHAIN_1943 -->
+
+## Step 1937 · Tier 1 rows
+
+The frozen reader read one of four development decks, and all three misses stopped at the prefix menus. The replacement read none of four fresh held-out decks, while both known Finnish regressions still read.
+
+| Row | Question | Result | Evidence |
+| --- | --- | --- | --- |
+| 1937-PREFIX / 1 | Is the prefix stage the first barrier for ff1930-v2 at Finnish 480? | Yes on all three development misses. All three read from the full-length planted state. With 32-cell planted prefixes, two read and D4 capped in the frontier. | [Baseline](../results/prefixfresh_1937_20261127/STAGE1.json) · [Full prefix split](../results/prefixfresh_1937_20261127/STAGE2.json) · [32-cell D4](../results/prefixfresh_1937_20261127/POWER_D4.json) |
+| 1937-RELEASE / 1 | Does freeing withheld prefix letters and releasing up to four rows read at least three fresh Finnish decks? | 0/4. Three reached a frontier handoff conflict and one exhausted its restricted menus. No shuffle returned a key. Three capped and one gave a restricted refutation. FA and FB read. | [Toy checks](../results/prefixfresh_1937_20261127/TOYS.json) · [Held-out panel](../results/prefixfresh_1937_20261127/STAGE4.json) |
+
+| UTC date | Step | Solver and family | Known letters and tracked result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1937 | pr1937-v1, W4 on 83 cards with frozen ff1930-v2 downstream | 480 direct letters plus copy ties and reader sites. Fresh Finnish 0/4. FA 1,025/1,027 and FB 1,019/1,027 with legal replay. Zero full W4 shuffle refutations. | 1,500 solver CPU s/case. 5,520.031 solver CPU s for the ten held-out and regression cases. [Tracked number](../results/prefixfresh_1937_20261127/TRACKED_ROW.json) |
+
 <!-- BEGIN_SEPSOLVE_1942 -->
 
 ## Daily summary — November 27, 2026 UTC, step 1942
