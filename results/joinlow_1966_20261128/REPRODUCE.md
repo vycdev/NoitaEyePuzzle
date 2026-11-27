@@ -16,6 +16,8 @@ From the repository root, the original run sequence was
 ~/eyeloop/venv/bin/python -B scripts/jl1966_run.py draw
 # Commit and push the one-time draw.
 ~/eyeloop/venv/bin/python -B scripts/jl1966_run.py experiment
+# The archived producer stopped on an adjacent repeat. Resume the same seeds.
+~/eyeloop/venv/bin/python -B scripts/jl1966_fresh.py
 ```
 
 Original clock and output paths belong to this run. For a new replay, use
@@ -29,8 +31,10 @@ The practice answer scoring uses the exact synthetic packets from step
 1956. If those local inputs are absent, use the recipe pinned in the
 [step 1962 reproduction note](../joincrib_1962_20261127/REPRODUCE.md).
 For a fresh regrade, pass the freeze and the saved seeds to
-`jc1962_fresh.generate` in a new ignored evaluator directory, then apply
+`jl1966_fresh.generate` in a new ignored evaluator directory, then apply
 `jl1966_cases.make_pattern` to create the solver-only inputs. The receipt
-for the fresh draw pins both packet types. The original controller held
+for the fresh draw pins both packet types and counts adjacent glyph repeats.
+The continuation producer regenerates the existing partial draw byte-for-byte.
+The original controller held
 answers in a separate evaluator directory and sealed the solver dispositions
 and witness hashes before loading answers for grading.

@@ -1,3 +1,41 @@
+## Daily summary — November 27, 2026 UTC, step 1966
+
+We tested a practice version of the Noita puzzle using only the spaces and repeated letters in each opening.
+Both practice decks read with 36 opening characters per message, and both searches at 24 characters used up their time without finding a key.
+The space-reading position can be chosen as the starting point for numbering the deck.
+None of the eight comparison puzzles had a valid key.
+Three of the four fresh practice decks read every character correctly after matching the letter names across all nine messages.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1966 symmetry and validation / 1 | Rotating the deck can place the space reader at zero while preserving every emitted glyph. | Enumerate toy moves and search at multiple absolute sites, replay v1 at 48, then validate the incremental SAT solver against toy enumeration. | **Pass.** 404,853 toy moves and 34 absolute-site searches agreed. Both 48-character practice decks read and all 24 solver toys matched enumeration. [Report](JOINLOW_20261128.md) |
+| 1966 pattern-only ladder / 1 | A pattern shorter than 48 characters can recover both practice decks with the whole key withheld. | Compare v1 and v2 at 36 characters, then descend with v2. Test eight controls and block the original plaintext classes at the selected rung. | **Practice reads at 36.** Both solvers read both decks at 36. Both v2 searches at 24 capped. All eight controls were proved keyless and each deck had one replay class. [Ladder](../results/joinlow_1966_20261128/STAGE3.json) |
+| 1966 fresh patterns / 1 | The 36-character result transfers to fresh seeded decks. | Draw four new seeds after pushing the freeze, then seal all first outputs before scoring. | **3/4 exact.** Three recovered 1,027/1,027 characters and replayed nine messages each. The fourth capped. [Fresh scores](../results/joinlow_1966_20261128/STAGE4.json) |
+
+| UTC date | Step | Solver and inputs | Result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1966 | jc1966-v2, Separator16, all key components withheld, space at zero by symmetry, pattern crib | 36 opening characters per message, 3/4 fresh reads. | 900 CPU seconds per case, two workers. [Tracked row](../results/joinlow_1966_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1966 · notes/pending/step1964_IDEAS_ROWS.md · d82a443d46baaa0261c3f14488993d3c95236267cb0644ef6de653bf63415abf -->
+
+# Step 1964 Tier 1 rows
+
+The Eye glyphs cannot be split into words of 1–12 letters under the tested deck that returns to the same starting order after every space. The solver found valid splits for all eight reset plants, rejected all sixteen non-reset controls, and produced no readable Eye text.
+
+| ID | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1964-RESET | Each space returns the deck to the same starting order. | Strip the frame, begin each body at age zero, and jointly assign a word split, a glyph bijection and 27 cyclically non-adjacent readers. Use one Eye feasibility check after the known-key toy and synthetic gates. | **NOTHING for this reset law, exactly excluded.** Reset plants 8/8 SAT, Separator16 and W4 8/8 UNSAT each, zero final caps. Eye UNSAT in 82.945 CPU seconds. [Report](SPACERESET_20261128.md) · [Receipt](../results/spacereset_1964_20261128/STAGE3.json) |
+
+<!-- Folded in step 1966 · notes/pending/step1967_IDEAS_ROWS.md · c1572ee4ee3e0365466cb4ba5398fa3646b94ae71fec4852e5636ae640c676ab -->
+
+# Step 1967 · Opening space schedules
+
+The opening glyphs constrain where spaces can fall, but tens of millions of schedules still fit the first 12 cells. Both control families also retained schedules at every depth, so lanes 1–2 have a ranked portfolio and the puzzle law remains unresolved.
+
+| ID | Hypothesis | Expected observation and test | Result |
+| --- | --- | --- | --- |
+| 1967-OPENSCHED | Shared deck motion might leave a manageable set of Separator16 space guesses. | Count exact survivors of the same-space-history and non-adjacent-reader constraints at 12, 18 and 24 cells. Compare the prior-weighted cut and planted ranks with matched W4 and L1249 sheets. | **UNCLEAR, portfolio only.** Eye 1–12-word survivors were 25,938,578 / 44,146,857,657,516 / 1,311,891,574,695,999,831,775. Both control arms returned zero-survivor rates of 0/8 at each depth. All eight plants survived. No readable text. [Report](OPENSCHED_20261128.md) |
+
 ## Daily summary — November 27, 2026 UTC, step 1962
 
 We tested whether knowing the opening letters could reveal both the reading positions and the special card move used for spaces in a practice version of the Noita puzzle.
