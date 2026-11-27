@@ -1,3 +1,26 @@
+<!-- BEGIN_SEPSOLVE_1942 -->
+
+## Daily summary — November 27, 2026 UTC, step 1942
+
+The reader recovered all the letters in both practice puzzles when given the complete keys.
+It read neither puzzle when given only the space move, and neither when given the glyphs alone.
+Both practice decks outscored both comparison decks at rung b and rung c.
+The eight comparison runs yielded no exact recreations or readable passages, and the four reserve puzzles stayed sealed.
+The next test will mark the spaces and give the reader the space move so it can track the cards.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1942 intake / 1 | The separator generator implements the declared card moves. | Compare 96 pinned keys and replay six nine-message panels under Separator16 and L1249. | **PASS.** 108 native messages reproduced exactly. [Intake](../results/sepsolve_1942_20261127/STAGE0.json) |
+| 1942 development / 1 | Early rotations and public-book language scores recover a Separator16 key from glyphs. | Compare full-key, space-only and glyphs-only rungs on two fresh decks plus both matched nulls. | **NOTHING for recovery.** Full key 2/2, space-only 0/2, glyphs only 0/2. Best projected grade 46/1,027. The holdout stayed sealed. [Ladder](../results/sepsolve_1942_20261127/STAGE1.json) |
+
+| UTC date / step | Reader and law | Known letters and result | Budget |
+| --- | --- | --- | --- |
+| 2026-11-27 / 1942 | ss1942-v1, Separator16 | 0. Rung c 0/2 development reads. Held-out 0/4 attempted. | 120 CPU s per case, one worker. |
+
+[Report](SEPSOLVE_20261127.md) · [Tracked row](../results/sepsolve_1942_20261127/TRACKED_ROW.json)
+
+<!-- END_SEPSOLVE_1942 -->
+
 <!-- BEGIN_SEALFF600B_1938 -->
 
 ## Daily summary — November 27, 2026 UTC, step 1938
