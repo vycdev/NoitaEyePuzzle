@@ -1,0 +1,177 @@
+--- ls1925_search.cpp
++++ mp1928-v1.cpp
+@@ -1,4 +1,4 @@
+-// Conflict learning in the lazy starting-deck search for the synthetic width-four card puzzle.
++// Menu-derived moved sets in the lazy starting-deck search for the synthetic width-four card puzzle.
+ // A pull arc dest -> source means deck_after[dest] = deck_before[(source+1)%n].
+ #include <algorithm>
+ #include <array>
+@@ -101,6 +101,7 @@
+     std::array<Mask, MaxCards> allowed{};
+     Mask used = 0, moved = 0, required = 0, eligible = 0, selected = 0;
+     std::vector<int> active;
++    std::vector<Mask> pool;
+     std::vector<Move> menu;
+     Move chosen;
+     int support_level = 0, move_level = 0;
+@@ -161,7 +162,34 @@
+ 
+     void init(int n) { std::fill_n(allowed.begin(), n, bit(n) - 1); }
+ 
++    // Retain the supplied sets that have at least one legal rearrangement after
++    // the adjacent-read checks. Record the union of their arcs as a relaxation.
++    bool setup_pool(int n) {
++        const auto initial = allowed;
++        Mask forced = 0, identity = 0;
++        for (int p = 0; p < n; ++p)
++            if (!(initial[p] & bit(p))) forced |= bit(p);
++        allowed.fill(0);
++        std::erase_if(pool, [&](Mask support) {
++            if (forced & ~support) return true;
++            bool viable = false;
++            each_move(support, initial, [&](Move move) {
++                viable = true;
++                int i = 0;
++                for (Mask left = support; left; left &= left - 1)
++                    allowed[first(left)] |= bit(move.source[i++]);
++                return true;
++            });
++            if (viable) identity |= ~support;
++            return !viable;
++        });
++        for (int p = 0; p < n; ++p)
++            if (identity & bit(p)) allowed[p] |= bit(p);
++        return !pool.empty();
++    }
++
+     bool finish_setup(int n) {
++        if (!pool.empty()) return setup_pool(n);
+         if (policy == 1) {
+             for (int p = 0; p < n; ++p) {
+                 if (!(allowed[p] & bit(pull[p]))) return false;
+@@ -257,7 +285,28 @@
+             row.init(n);
+             int mode;
+             in >> mode;
+-            row.policy = mode;
++            assert(in && -1 <= mode && mode <= 2 && (x || mode == 1));
++            row.policy = mode == 2 ? -1 : mode;
++            if (mode == 2) {
++                int size;
++                in >> size;
++                assert(in && size > 0);
++                std::set<Mask> distinct;
++                for (int j = 0; j < size; ++j) {
++                    int width;
++                    in >> width;
++                    assert(in && (width == 0 || (2 <= width && width <= 4)));
++                    Mask support = 0;
++                    for (int k = 0; k < width; ++k) {
++                        int p;
++                        in >> p;
++                        assert(in && 0 <= p && p < n && !(support & bit(p)));
++                        support |= bit(p);
++                    }
++                    assert(distinct.insert(support).second);
++                    row.pool.push_back(support);
++                }
++            }
+             if (mode == 0) {
+                 int k;
+                 in >> k;
+@@ -604,7 +653,11 @@
+         }
+         for (Row& row : rows) {
+             if (row.policy != -1) continue;
+-            for (int p = 0; p < n; ++p) row.allowed[p] = row.domain(p);
++            for (int p = 0; p < n; ++p) {
++                row.allowed[p] = row.domain(p);
++                if (!row.pool.empty() && count(row.allowed[p]) == 1)
++                    row.pull[p] = first(row.allowed[p]);
++            }
+         }
+     }
+ 
+@@ -854,8 +907,13 @@
+         return needs;
+     }
+ 
+-    uint64_t support_bound(const Needs& needs) const {
++    uint64_t support_bound(const Row& row, const Needs& needs) const {
+         if (!needs.possible) return 0;
++        if (!row.pool.empty()) {
++            return std::count_if(row.pool.begin(), row.pool.end(), [&](Mask support) {
++                return !(needs.required & ~support) && !(support & ~needs.eligible) && hits(support, needs);
++            });
++        }
+         const int forced = count(needs.required), available = count(needs.eligible) - forced;
+         uint64_t ways = 1, total = 0;
+         for (int extra = 0; extra <= std::min(available, 4 - forced); ++extra) {
+@@ -869,7 +927,7 @@
+         int best = first_row;
+         auto rank = [&](int x) {
+             const Needs needs = support_needs(x, -1, all, {});
+-            return std::tuple(support_bound(needs), -int(needs.touches.size()),
++            return std::tuple(support_bound(rows[x], needs), -int(needs.touches.size()),
+                               -count(watched_cells[x]), x != first_row, x);
+         };
+         auto best_rank = rank(best);
+@@ -1018,6 +1076,18 @@
+         }
+     }
+ 
++    template<class Visit>
++    void row_supports(const Row& row, Mask required, Mask eligible, Visit visit) {
++        if (row.pool.empty()) {
++            each_support(required, eligible, visit);
++            return;
++        }
++        for (Mask support : row.pool) {
++            if ((required & ~support) || (support & ~eligible)) continue;
++            if (!visit(support)) break;
++        }
++    }
++
+     static bool hits(Mask support, const Needs& needs) {
+         return std::all_of(needs.touches.begin(), needs.touches.end(),
+                            [support](Mask clause) { return bool(support & clause); });
+@@ -1124,7 +1194,7 @@
+         Result combined{false, needs.proof};
+         if (!needs.possible) return combined;
+         const int level = new_level();
+-        each_support(needs.required, needs.eligible, [&](Mask support) {
++        row_supports(rows[x], needs.required, needs.eligible, [&](Mask support) {
+             if (stop()) return false;
+             if (!viable_support(rows[x], support, needs)) return true;
+             const Result part = with_support(x, level, support, resume);
+@@ -1223,16 +1293,18 @@
+         }
+         for (int x = 0; x < a; ++x) {
+             Mask used = 0;
+-            int moved = 0;
++            Mask support = 0;
+             for (int p = 0; p < n; ++p) {
+                 const int src = moves[x][p];
+                 assert(0 <= src && src < n && !(used & bit(src)));
+                 used |= bit(src);
+-                moved += src != p;
++                if (src != p) support |= bit(p);
+                 if (rows[x].policy == 0) assert((src != p) == (bool(rows[x].selected & bit(p))));
+                 if (rows[x].policy == 1) assert(src == rows[x].pull[p]);
+             }
+-            assert(moved <= (x ? 4 : 0));
++            assert(count(support) <= (x ? 4 : 0));
++            const auto& pool = rows[x].pool;
++            assert(pool.empty() || std::find(pool.begin(), pool.end(), support) != pool.end());
+         }
+         for (const auto& line : lines) {
+             Points deck, updated;
+@@ -1295,7 +1367,7 @@
+         if (row.support_level || row.policy == 0) {
+             expand(row.selected);
+         } else {
+-            each_support(row.required, row.eligible, expand);
++            row_supports(row, row.required, row.eligible, expand);
+         }
+     }
+ 
