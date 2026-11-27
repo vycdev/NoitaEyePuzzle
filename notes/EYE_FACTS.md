@@ -533,6 +533,8 @@ Eyes. [Report](FIXEDGLYPH_20261120.md) · [Pilot](../results/fixedglyph_1494_202
 
      **Step 1905 follow-up.** The exact corridor solver read both held-out arc decks at 600 supplied letters with sites given, and all four matched controls were keyless. English capped at 150, closing the opening-crib rung. Fact 138 remains exploratory and the sealed gate stays closed. [Report](ARCSOLVE_20261127.md)
 
+139. **STENCIL step 1907 — the exploratory Eye reading fell below the translated three-cycle cutoff.** The score maximizes a cross-body glyph-return contrast over 574 jump-length templates. Stencil practice decks flagged **6/10 English and 7/10 Finnish**. Distinct L1249, distinct W4 and geometry-preserving row relabels each flagged **0/10 in both languages**. The frozen Eye score was **0.468253826**, below the **0.758786900** cutoff and at the **84.29th percentile** of 1,999 row relabels (upper-tail **p = 0.1575**). No readable text appeared. **Lanes 1–2.** Leave this stencil off the current solver shortlist. The exploratory result leaves legal keys possible. [Report](STENCIL_20261127.md) · [Pilot](../results/stencil_1907_20261127/st1907_PILOT.json) · [Eye reading](../results/stencil_1907_20261127/st1907_EYE.json)
+
 ## Constraints for the solver lanes
 
 - **CHARTEDGE1888, solver lanes.** The pilot supplies no Eye-based preference among L1249, W4, W6, and free moves. Keep the existing menus and the 918 hard letter-cell classes from the revised bundle. [Practice controls](../results/chartedge_1888_20261127/CLOSEOUT.json)
