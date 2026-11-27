@@ -1,0 +1,1128 @@
+{
+  "design": {
+    "additivity": "All three local span intersections must be nonempty. Collapse redundant triplets at the same message and oriented-offset triple. Credit if d_ij + d_jk == d_ik.",
+    "attempts_per_cell": 512,
+    "balanced_bar": 0.75,
+    "books": {
+      "dev": [
+        19,
+        45985
+      ],
+      "heldout": [
+        3152,
+        49600
+      ]
+    },
+    "count_range": [
+      14,
+      22
+    ],
+    "detector": "Core751 as replayed in 1761, maximal >=24, >=3 repeated glyphs, <=1/4 literal. Trim nine glyphs off both edges; no target-specific pruning.",
+    "dev_nulls": 192,
+    "dev_per_cell": 18,
+    "field_model": "Exact minimum number of message gaps with lengths unequal to a common monotone integer axis. Include the leading gap, omit the free trailing tail. Treat each overlapping run as rigid, permit a zero physical or reference gap, and treat unobserved span participation as unknown.",
+    "form": "Two blocks in each three- or four-message group, fixed order with common nominal field lengths and independent bounded jitter.",
+    "heldout_nulls": 600,
+    "heldout_per_cell": 36,
+    "keys": "Fresh independent reset, no-adjacent readers and moves per arm/law/draw. All three move priors conditioned on the same universal no-double rule.",
+    "laws": [
+      "L1249",
+      "W4",
+      "free"
+    ],
+    "normalization": "Lowercase letters, preserve Finnish accents, remove spaces and punctuation. Construct exact common-reset opening forks from natural fragments with distinct branch letters.",
+    "null_bar": 0.95,
+    "odds": "FORM-vs-QUOTE and FORM-vs-shifted odds update conditional on controls. Use max(observed false alarm, 1/n) for FORM readings and the same floor in the complement for QUOTE readings, plus disclose the observed hit/miss counts. No combined multiplier.",
+    "order": "Pairs with at least two windows; compare every pair of window starts. Both messages must agree on the strict order or both tie.",
+    "quote": "Same paired source, widths, passages, partners and placement floors; independent uniform starts across windows/messages conditioned only on no within-message overlaps.",
+    "reading": "One committed 18-window geometry score after freeze push. If either bar fails, publish raw statistics only. Otherwise apply the single classifier and report exploratory odds conditional on acceptance.",
+    "rule_family": "FORM only with exact geometry; weighted sum of order fraction, triangle fraction, and fraction of candidate gaps whose lengths match the inferred reference. Empty fractions contribute 0. Use one development-only menu cutoff.",
+    "selection": "First in-band accepted packets per book/law/arm. No selection on statistics or planted recall.",
+    "shifted": "Independent uniform starts in each message's detector-eligible trimmed domain, preserving all Eye partners and trimmed widths."
+  },
+  "development": {
+    "balanced_accuracy": 0.9166666666666666,
+    "form_count": 108,
+    "form_hits": 99,
+    "null_alarms": 0,
+    "null_count": 192,
+    "quote_alarms": 9,
+    "quote_count": 108,
+    "shifted_quote_fraction": 1.0
+  },
+  "exact_controls": {
+    "exhaustive": 108,
+    "hand_exact": 8,
+    "order_checks": 2,
+    "triangle_checks": 2
+  },
+  "inventory": [
+    {
+      "accepted": {
+        "FORM": 18,
+        "QUOTE": 18
+      },
+      "book": 19,
+      "detection_histograms": {
+        "FORM": {
+          "2": 1,
+          "8": 1,
+          "11": 1,
+          "13": 1,
+          "14": 3,
+          "16": 1,
+          "17": 4,
+          "18": 2,
+          "19": 5,
+          "20": 3,
+          "23": 1,
+          "24": 1,
+          "25": 1,
+          "26": 2,
+          "27": 2,
+          "31": 1
+        },
+        "QUOTE": {
+          "13": 2,
+          "14": 2,
+          "15": 5,
+          "17": 1,
+          "19": 2,
+          "20": 1,
+          "21": 1,
+          "22": 6,
+          "23": 3,
+          "24": 1,
+          "26": 1,
+          "27": 1,
+          "29": 1
+        }
+      },
+      "law": "L1249"
+    },
+    {
+      "accepted": {
+        "FORM": 18,
+        "QUOTE": 18
+      },
+      "book": 19,
+      "detection_histograms": {
+        "FORM": {
+          "1": 1,
+          "10": 1,
+          "12": 2,
+          "13": 1,
+          "15": 4,
+          "16": 3,
+          "18": 1,
+          "19": 3,
+          "20": 3,
+          "21": 2,
+          "22": 2,
+          "23": 2,
+          "25": 3,
+          "26": 2,
+          "28": 1,
+          "29": 1,
+          "32": 1,
+          "35": 1
+        },
+        "QUOTE": {
+          "3": 1,
+          "4": 1,
+          "13": 1,
+          "14": 3,
+          "15": 1,
+          "17": 3,
+          "18": 1,
+          "19": 1,
+          "20": 4,
+          "21": 4,
+          "22": 1,
+          "23": 4,
+          "25": 2,
+          "27": 1,
+          "31": 1
+        }
+      },
+      "law": "W4"
+    },
+    {
+      "accepted": {
+        "FORM": 18,
+        "QUOTE": 18
+      },
+      "book": 19,
+      "detection_histograms": {
+        "FORM": {
+          "9": 1,
+          "11": 2,
+          "13": 1,
+          "14": 1,
+          "15": 3,
+          "16": 2,
+          "17": 3,
+          "19": 5,
+          "20": 2,
+          "22": 2,
+          "23": 1,
+          "24": 1,
+          "25": 3,
+          "26": 1,
+          "31": 1
+        },
+        "QUOTE": {
+          "10": 1,
+          "11": 1,
+          "12": 4,
+          "13": 1,
+          "15": 4,
+          "16": 2,
+          "17": 2,
+          "18": 1,
+          "19": 4,
+          "21": 4,
+          "22": 1,
+          "23": 2,
+          "24": 1,
+          "25": 4,
+          "26": 1,
+          "27": 1,
+          "28": 1,
+          "33": 1
+        }
+      },
+      "law": "free"
+    },
+    {
+      "accepted": {
+        "FORM": 18,
+        "QUOTE": 18
+      },
+      "book": 45985,
+      "detection_histograms": {
+        "FORM": {
+          "4": 1,
+          "9": 1,
+          "11": 2,
+          "12": 1,
+          "15": 1,
+          "16": 2,
+          "17": 6,
+          "18": 4,
+          "19": 1,
+          "20": 1,
+          "22": 3,
+          "23": 1,
+          "24": 1,
+          "25": 1,
+          "26": 2,
+          "27": 2,
+          "29": 1,
+          "31": 1
+        },
+        "QUOTE": {
+          "9": 1,
+          "11": 1,
+          "15": 5,
+          "16": 2,
+          "17": 1,
+          "18": 2,
+          "20": 6,
+          "21": 1,
+          "22": 1,
+          "23": 6,
+          "24": 1,
+          "25": 1,
+          "26": 1,
+          "32": 2,
+          "33": 1
+        }
+      },
+      "law": "L1249"
+    },
+    {
+      "accepted": {
+        "FORM": 18,
+        "QUOTE": 18
+      },
+      "book": 45985,
+      "detection_histograms": {
+        "FORM": {
+          "10": 1,
+          "11": 1,
+          "13": 2,
+          "14": 2,
+          "15": 2,
+          "16": 2,
+          "17": 3,
+          "18": 1,
+          "19": 2,
+          "20": 1,
+          "21": 3,
+          "22": 2,
+          "24": 1,
+          "25": 3,
+          "26": 1,
+          "30": 1,
+          "35": 1
+        },
+        "QUOTE": {
+          "5": 1,
+          "9": 1,
+          "11": 2,
+          "13": 2,
+          "14": 1,
+          "16": 4,
+          "17": 1,
+          "18": 2,
+          "19": 5,
+          "20": 2,
+          "22": 3,
+          "23": 1,
+          "24": 1,
+          "26": 2,
+          "28": 1,
+          "29": 1
+        }
+      },
+      "law": "W4"
+    },
+    {
+      "accepted": {
+        "FORM": 18,
+        "QUOTE": 18
+      },
+      "book": 45985,
+      "detection_histograms": {
+        "FORM": {
+          "6": 1,
+          "9": 1,
+          "12": 2,
+          "13": 1,
+          "14": 2,
+          "15": 1,
+          "16": 2,
+          "17": 1,
+          "18": 1,
+          "19": 4,
+          "21": 4,
+          "22": 3,
+          "23": 4,
+          "24": 1,
+          "25": 1,
+          "27": 2,
+          "28": 2,
+          "29": 3,
+          "33": 2,
+          "36": 1
+        },
+        "QUOTE": {
+          "8": 1,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "16": 2,
+          "17": 2,
+          "18": 3,
+          "19": 4,
+          "20": 2,
+          "21": 1,
+          "22": 3,
+          "23": 4,
+          "24": 2,
+          "25": 1,
+          "26": 1,
+          "27": 2,
+          "28": 2,
+          "29": 1,
+          "31": 1,
+          "33": 1
+        }
+      },
+      "law": "free"
+    }
+  ],
+  "sources": [
+    {
+      "blocked_1875_units": 20,
+      "blocked_1877_intervals": 18,
+      "blocks": [
+        [
+          24948,
+          25117
+        ],
+        [
+          38073,
+          38323
+        ],
+        [
+          43125,
+          43236
+        ],
+        [
+          45700,
+          46040
+        ],
+        [
+          48215,
+          48404
+        ],
+        [
+          48632,
+          48833
+        ],
+        [
+          49065,
+          49352
+        ],
+        [
+          52062,
+          52368
+        ],
+        [
+          57480,
+          57780
+        ],
+        [
+          60851,
+          61119
+        ],
+        [
+          87597,
+          87812
+        ],
+        [
+          92917,
+          93097
+        ],
+        [
+          94424,
+          94560
+        ],
+        [
+          117385,
+          117570
+        ],
+        [
+          122490,
+          122666
+        ],
+        [
+          130013,
+          130151
+        ],
+        [
+          131030,
+          131220
+        ],
+        [
+          136554,
+          136799
+        ],
+        [
+          141169,
+          141373
+        ],
+        [
+          19045,
+          19247
+        ],
+        [
+          19421,
+          19519
+        ],
+        [
+          19118,
+          19220
+        ],
+        [
+          138184,
+          138301
+        ],
+        [
+          137353,
+          137454
+        ],
+        [
+          45213,
+          45349
+        ],
+        [
+          30267,
+          30390
+        ],
+        [
+          97638,
+          97756
+        ],
+        [
+          128687,
+          128806
+        ],
+        [
+          141258,
+          141371
+        ],
+        [
+          19495,
+          19593
+        ],
+        [
+          70764,
+          70866
+        ],
+        [
+          69589,
+          69706
+        ],
+        [
+          67376,
+          67477
+        ],
+        [
+          101824,
+          101960
+        ],
+        [
+          103152,
+          103275
+        ],
+        [
+          22098,
+          22216
+        ],
+        [
+          60242,
+          60361
+        ],
+        [
+          22878,
+          22991
+        ]
+      ],
+      "book": "PG19",
+      "normalized_chars": 144380,
+      "normalized_sha256": "3c75a5086d16d42daa2939998f8f20459de5a25b461914537fbbae6552aefad5",
+      "prior_panels": [
+        "1875",
+        "1877",
+        "1881"
+      ],
+      "raw": {
+        "bytes": 189638,
+        "path": "results/treescan_1875_20261126/generated/ts1875_pg19.txt",
+        "sha256": "538839efc9189d82073ce74392f3eb4eb6eaaf2a9b10065903dc7f577bb19022"
+      },
+      "split": "dev"
+    },
+    {
+      "blocked_1875_units": 20,
+      "blocked_1877_intervals": 18,
+      "blocks": [
+        [
+          51812,
+          52208
+        ],
+        [
+          78425,
+          78634
+        ],
+        [
+          88618,
+          89276
+        ],
+        [
+          93631,
+          93845
+        ],
+        [
+          98080,
+          98311
+        ],
+        [
+          108774,
+          109133
+        ],
+        [
+          117134,
+          117487
+        ],
+        [
+          128660,
+          128990
+        ],
+        [
+          140429,
+          140468
+        ],
+        [
+          141683,
+          141780
+        ],
+        [
+          143327,
+          143382
+        ],
+        [
+          144805,
+          144909
+        ],
+        [
+          145040,
+          145120
+        ],
+        [
+          145137,
+          145197
+        ],
+        [
+          146218,
+          146262
+        ],
+        [
+          158609,
+          158842
+        ],
+        [
+          158842,
+          158979
+        ],
+        [
+          173551,
+          174464
+        ],
+        [
+          221707,
+          221745
+        ],
+        [
+          31724,
+          32125
+        ],
+        [
+          147206,
+          147304
+        ],
+        [
+          147441,
+          147543
+        ],
+        [
+          30825,
+          30942
+        ],
+        [
+          29787,
+          29888
+        ],
+        [
+          225691,
+          225827
+        ],
+        [
+          225499,
+          225622
+        ],
+        [
+          187181,
+          187299
+        ],
+        [
+          187418,
+          187537
+        ],
+        [
+          186816,
+          186929
+        ],
+        [
+          85424,
+          85522
+        ],
+        [
+          85160,
+          85262
+        ],
+        [
+          145668,
+          145785
+        ],
+        [
+          145524,
+          145625
+        ],
+        [
+          142423,
+          142559
+        ],
+        [
+          142552,
+          142675
+        ],
+        [
+          179214,
+          179332
+        ],
+        [
+          179030,
+          179149
+        ],
+        [
+          179485,
+          179598
+        ]
+      ],
+      "book": "PG45985",
+      "normalized_chars": 237345,
+      "normalized_sha256": "1f397d4dd144746ed8d401fa728ce4ee370c783f64752e18368e2053097bee68",
+      "prior_panels": [
+        "1875",
+        "1877",
+        "1881"
+      ],
+      "raw": {
+        "bytes": 328351,
+        "path": "results/treescan_1875_20261126/generated/ts1875_pg45985.txt",
+        "sha256": "f8d5f65c0879cca2e1683d93c9b4c6b9f304f60d68e64fbcaf3349f941cf8014"
+      },
+      "split": "dev"
+    },
+    {
+      "blocked_1875_units": 20,
+      "blocked_1877_intervals": 18,
+      "blocks": [
+        [
+          514228,
+          514801
+        ],
+        [
+          55182,
+          56103
+        ],
+        [
+          68374,
+          68418
+        ],
+        [
+          70888,
+          71082
+        ],
+        [
+          97634,
+          97814
+        ],
+        [
+          103463,
+          103661
+        ],
+        [
+          108419,
+          108493
+        ],
+        [
+          112754,
+          112805
+        ],
+        [
+          127490,
+          127559
+        ],
+        [
+          128064,
+          128135
+        ],
+        [
+          150530,
+          150607
+        ],
+        [
+          153426,
+          153569
+        ],
+        [
+          155589,
+          155829
+        ],
+        [
+          157256,
+          157329
+        ],
+        [
+          175769,
+          175886
+        ],
+        [
+          210288,
+          210392
+        ],
+        [
+          239400,
+          239568
+        ],
+        [
+          255703,
+          256287
+        ],
+        [
+          295054,
+          295713
+        ],
+        [
+          309650,
+          309761
+        ],
+        [
+          110842,
+          110940
+        ],
+        [
+          109886,
+          109988
+        ],
+        [
+          130249,
+          130366
+        ],
+        [
+          131406,
+          131507
+        ],
+        [
+          108456,
+          108592
+        ],
+        [
+          109615,
+          109738
+        ],
+        [
+          131938,
+          132056
+        ],
+        [
+          131379,
+          131498
+        ],
+        [
+          129735,
+          129848
+        ],
+        [
+          130826,
+          130924
+        ],
+        [
+          130368,
+          130470
+        ],
+        [
+          171731,
+          171848
+        ],
+        [
+          172836,
+          172937
+        ],
+        [
+          233588,
+          233724
+        ],
+        [
+          233833,
+          233956
+        ],
+        [
+          131446,
+          131564
+        ],
+        [
+          131827,
+          131946
+        ],
+        [
+          129714,
+          129827
+        ]
+      ],
+      "book": "PG3152",
+      "normalized_chars": 546001,
+      "normalized_sha256": "c0936de47630c7b658ed80b67ef030942a1fd7657c532a22426662794f8b8199",
+      "prior_panels": [
+        "1875",
+        "1877",
+        "1881"
+      ],
+      "raw": {
+        "bytes": 762196,
+        "path": "results/treescan_1875_20261126/generated/ts1875_pg3152.txt",
+        "sha256": "06228bc15ba37b0debc7d7acb8a0f096ae23b730ffbc356da20933a6f27eca24"
+      },
+      "split": "heldout"
+    },
+    {
+      "blocked_1875_units": 20,
+      "blocked_1877_intervals": 18,
+      "blocks": [
+        [
+          487534,
+          487811
+        ],
+        [
+          497892,
+          498942
+        ],
+        [
+          507141,
+          507761
+        ],
+        [
+          521436,
+          521554
+        ],
+        [
+          528477,
+          528880
+        ],
+        [
+          46705,
+          46860
+        ],
+        [
+          601974,
+          602567
+        ],
+        [
+          644931,
+          645012
+        ],
+        [
+          98290,
+          98930
+        ],
+        [
+          155762,
+          156547
+        ],
+        [
+          175767,
+          176091
+        ],
+        [
+          232348,
+          233081
+        ],
+        [
+          233081,
+          233309
+        ],
+        [
+          267087,
+          267221
+        ],
+        [
+          279334,
+          279586
+        ],
+        [
+          24241,
+          24460
+        ],
+        [
+          302985,
+          303410
+        ],
+        [
+          307059,
+          307409
+        ],
+        [
+          315288,
+          315354
+        ],
+        [
+          325722,
+          326263
+        ],
+        [
+          146522,
+          146620
+        ],
+        [
+          146911,
+          147013
+        ],
+        [
+          44084,
+          44201
+        ],
+        [
+          171408,
+          171509
+        ],
+        [
+          647349,
+          647485
+        ],
+        [
+          518382,
+          518505
+        ],
+        [
+          147768,
+          147886
+        ],
+        [
+          147077,
+          147196
+        ],
+        [
+          146623,
+          146736
+        ],
+        [
+          146555,
+          146653
+        ],
+        [
+          146936,
+          147038
+        ],
+        [
+          146995,
+          147112
+        ],
+        [
+          146472,
+          146573
+        ],
+        [
+          147000,
+          147136
+        ],
+        [
+          146451,
+          146574
+        ],
+        [
+          332730,
+          332848
+        ],
+        [
+          336959,
+          337078
+        ],
+        [
+          336596,
+          336709
+        ]
+      ],
+      "book": "PG49600",
+      "normalized_chars": 671995,
+      "normalized_sha256": "34e4b2907af05090a4e58f009dcf9cad44e5c94017dada85a3879369652e4f68",
+      "prior_panels": [
+        "1875",
+        "1877",
+        "1881"
+      ],
+      "raw": {
+        "bytes": 865903,
+        "path": "results/treescan_1875_20261126/generated/ts1875_pg49600.txt",
+        "sha256": "d6dab6373d55e490a6e6cf42a14dd4836b12ed2f628b33e737b7d3d3b7de2f81"
+      },
+      "split": "heldout"
+    }
+  ],
+  "toy": [
+    {
+      "after_trim_copy": 1,
+      "arm": "FORM",
+      "case": 0,
+      "detected": 2,
+      "law": "L1249",
+      "planted": 1,
+      "recovered": 1
+    },
+    {
+      "after_trim_copy": 1,
+      "arm": "QUOTE",
+      "case": 1,
+      "detected": 1,
+      "law": "W4",
+      "planted": 1,
+      "recovered": 1
+    },
+    {
+      "after_trim_copy": 1,
+      "arm": "FORM",
+      "case": 2,
+      "detected": 2,
+      "law": "free",
+      "planted": 1,
+      "recovered": 1
+    },
+    {
+      "after_trim_copy": 1,
+      "arm": "QUOTE",
+      "case": 3,
+      "detected": 1,
+      "law": "L1249",
+      "planted": 1,
+      "recovered": 1
+    },
+    {
+      "after_trim_copy": 1,
+      "arm": "FORM",
+      "case": 4,
+      "detected": 2,
+      "law": "W4",
+      "planted": 1,
+      "recovered": 1
+    },
+    {
+      "after_trim_copy": 1,
+      "arm": "QUOTE",
+      "case": 5,
+      "detected": 1,
+      "law": "free",
+      "planted": 1,
+      "recovered": 1
+    },
+    {
+      "after_trim_copy": 0,
+      "arm": "FORM",
+      "case": 6,
+      "detected": 0,
+      "law": "L1249",
+      "planted": 1,
+      "recovered": 0
+    },
+    {
+      "after_trim_copy": 1,
+      "arm": "QUOTE",
+      "case": 7,
+      "detected": 2,
+      "law": "W4",
+      "planted": 1,
+      "recovered": 1
+    },
+    {
+      "after_trim_copy": 1,
+      "arm": "FORM",
+      "case": 8,
+      "detected": 1,
+      "law": "free",
+      "planted": 1,
+      "recovered": 1
+    },
+    {
+      "after_trim_copy": 1,
+      "arm": "QUOTE",
+      "case": 9,
+      "detected": 2,
+      "law": "L1249",
+      "planted": 1,
+      "recovered": 1
+    }
+  ]
+}

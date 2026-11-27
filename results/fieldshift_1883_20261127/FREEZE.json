@@ -1,0 +1,150 @@
+{
+  "design": {
+    "additivity": "All three local span intersections must be nonempty. Collapse redundant triplets at the same message and oriented-offset triple. Credit if d_ij + d_jk == d_ik.",
+    "attempts_per_cell": 512,
+    "balanced_bar": 0.75,
+    "books": {
+      "dev": [
+        19,
+        45985
+      ],
+      "heldout": [
+        3152,
+        49600
+      ]
+    },
+    "count_range": [
+      14,
+      22
+    ],
+    "detector": "Core751 as replayed in 1761, maximal >=24, >=3 repeated glyphs, <=1/4 literal. Trim nine glyphs off both edges; no target-specific pruning.",
+    "dev_nulls": 192,
+    "dev_per_cell": 18,
+    "field_model": "Exact minimum number of message gaps with lengths unequal to a common monotone integer axis. Include the leading gap, omit the free trailing tail. Treat each overlapping run as rigid, permit a zero physical or reference gap, and treat unobserved span participation as unknown.",
+    "form": "Two blocks in each three- or four-message group, fixed order with common nominal field lengths and independent bounded jitter.",
+    "heldout_nulls": 600,
+    "heldout_per_cell": 36,
+    "keys": "Fresh independent reset, no-adjacent readers and moves per arm/law/draw. All three move priors conditioned on the same universal no-double rule.",
+    "laws": [
+      "L1249",
+      "W4",
+      "free"
+    ],
+    "normalization": "Lowercase letters, preserve Finnish accents, remove spaces and punctuation. Construct exact common-reset opening forks from natural fragments with distinct branch letters.",
+    "null_bar": 0.95,
+    "odds": "FORM-vs-QUOTE and FORM-vs-shifted odds update conditional on controls. Use max(observed false alarm, 1/n) for FORM readings and the same floor in the complement for QUOTE readings, plus disclose the observed hit/miss counts. No combined multiplier.",
+    "order": "Pairs with at least two windows; compare every pair of window starts. Both messages must agree on the strict order or both tie.",
+    "quote": "Same paired source, widths, passages, partners and placement floors; independent uniform starts across windows/messages conditioned only on no within-message overlaps.",
+    "reading": "One committed 18-window geometry score after freeze push. If either bar fails, publish raw statistics only. Otherwise apply the single classifier and report exploratory odds conditional on acceptance.",
+    "rule_family": "FORM only with exact geometry; weighted sum of order fraction, triangle fraction, and fraction of candidate gaps whose lengths match the inferred reference. Empty fractions contribute 0. Use one development-only menu cutoff.",
+    "selection": "First in-band accepted packets per book/law/arm. No selection on statistics or planted recall.",
+    "shifted": "Independent uniform starts in each message's detector-eligible trimmed domain, preserving all Eye partners and trimmed widths."
+  },
+  "development": {
+    "balanced_accuracy": 0.9166666666666666,
+    "form_count": 108,
+    "form_hits": 99,
+    "null_alarms": 0,
+    "null_count": 192,
+    "quote_alarms": 9,
+    "quote_count": 108,
+    "shifted_quote_fraction": 1.0
+  },
+  "eye_statistic_calls": 0,
+  "heldout_draws": 0,
+  "pins": [
+    {
+      "bytes": 4447,
+      "path": "scripts/fs1883_fields.py",
+      "sha256": "1de98f54eaf8dc900d1d63175df084a43037dda32fac1799224db3d570910464"
+    },
+    {
+      "bytes": 4795,
+      "path": "scripts/fs1883_geometry.py",
+      "sha256": "7383c4786349cc32a577eee60f8b63786ae5865a19c91aee055c3a922dfa38da"
+    },
+    {
+      "bytes": 16325,
+      "path": "scripts/fs1883_pilot.py",
+      "sha256": "c6ee64ee1ed1cd8270bec4b67719a9c1567733768ab7f46e7bbf8f79771b94bc"
+    },
+    {
+      "bytes": 6470,
+      "path": "scripts/fs1883_run.py",
+      "sha256": "7bb4abd16d55db86c816e69d27598134a1f855edc909a4c698126f1ed339f454"
+    },
+    {
+      "bytes": 8770,
+      "path": "scripts/fs1883_sources.py",
+      "sha256": "c900ed67a4481f06056e07c96196c910e2899b3cf361f231a8015a82a16070f3"
+    },
+    {
+      "bytes": 1469,
+      "path": "scripts/eg1279_detect.cpp",
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    },
+    {
+      "bytes": 14406,
+      "path": "scripts/ts1875_sources.py",
+      "sha256": "7a329594f29b2beb51101c4671a62723058b3afecc4971b9332e12ab56e82b10"
+    },
+    {
+      "bytes": 11941,
+      "path": "scripts/ts1875_tree.py",
+      "sha256": "3b61f374796207892d6d1b74c1aa5b6e5ee9335834e3cb14d8c8ff97fca985b1"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 13672,
+      "path": "scripts/cr1768_geometry.py",
+      "sha256": "f85a89add1c4c94b69b339c2c29344305b1e69a1ed6e101d43d3c12a63b51af8"
+    },
+    {
+      "bytes": 9430,
+      "path": "results/fieldshift_1883_20261127/STAGE0.json",
+      "sha256": "b3f837b3ea5a6b394d923a4f715079202189324057b724c2b40894dfdd423fb3"
+    },
+    {
+      "bytes": 2288,
+      "path": "results/fieldshift_1883_20261127/CONTROL_FRAME.json",
+      "sha256": "8e8836519e672e0761d29d851a9e8652876f70e409aa1c97dd1d91f14c7e44d1"
+    },
+    {
+      "bytes": 20763,
+      "path": "results/fieldshift_1883_20261127/STAGE1.json",
+      "sha256": "9f695b72faa141067c132783f3ce32327da6c338e8df502d7ecd718948c8bb9e"
+    },
+    {
+      "bytes": 211031,
+      "path": "results/fieldshift_1883_20261127/DEVELOPMENT.json",
+      "sha256": "3ab46ddd55883e987896b1586df468cd5a68ce9960363147d2ad5acf02dc0adb"
+    },
+    {
+      "bytes": 5340,
+      "path": "scripts/fs1883_read.py",
+      "sha256": "d673a94f32119d9ff7ed3709a029927d20128a9a815f564fb9b790bc25ad0059"
+    }
+  ],
+  "rule": {
+    "cut": 3.0,
+    "weights": [
+      1,
+      1,
+      3
+    ]
+  }
+}
