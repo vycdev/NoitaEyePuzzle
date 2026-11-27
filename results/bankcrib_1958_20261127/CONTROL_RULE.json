@@ -1,0 +1,17 @@
+{
+  "checkpoint": {
+    "awake_clock": 1339854.506962958,
+    "elapsed_awake": 1341.757,
+    "free_bytes": 113049600000,
+    "utc": "2026-11-27T22:02:22.875+00:00"
+  },
+  "freeze_commit": "be11193b6f72b6212599bd4ec4f97df0f6d6b514",
+  "pass_rule": "All eight controls receive the frozen budget. Pass when none yields a legal key. A valid run can exhaust earlier. A run at the process CPU cap stays labeled CAPPED, and an awake interruption cannot pass as a full-budget control.",
+  "reason": "The initial controller used exhaustion as an additional pass condition. The task's stated pass condition is that no control yields a legal key.",
+  "scope": "Decision bookkeeping before any control launched. The solver, case selection, inputs, native budget, ladder success rule and fresh plan keep their original freeze.",
+  "source": {
+    "bytes": 2563,
+    "path": "scripts/bc1958_control_gate.py",
+    "sha256": "5e96606cea601104019e10d2e57b0cb16c5d18e7fe65e62c271c9bc48645abc9"
+  }
+}
