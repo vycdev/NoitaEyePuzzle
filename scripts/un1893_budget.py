@@ -3,11 +3,13 @@
 from collections import defaultdict
 from itertools import combinations, permutations, product
 from math import ceil, comb, factorial, fsum, log2, perm
+from random import Random
 from statistics import mean
 from time import process_time
 
-from un1893_core import (IDFLOOR, OUT, ROOT, clock, eye_geometry, guard_counts, partition,
-                         pin, read, receipt, shapes, start_stage, verify)
+from un1893_core import (IDFLOOR, OUT, ROOT, clock, emit, eye_geometry, guard_counts,
+                         independent_decrypt, independent_encrypt, independent_legal,
+                         partition, pin, read, receipt, shapes, start_stage, verify)
 from un1893_source import LetterModel, SOURCES, book, generator
 
 N, A = 83, 27
@@ -111,6 +113,30 @@ def check_counting():
         assert free_count(n, a, guarded)[0] == len(signatures)
         behavior += len(signatures)
     return dict(bank_subsets=banks, ordered_bank_checks=counts, free_distinct_behaviors=behavior)
+
+
+def practice_shape_checks(lengths):
+    """Exercise disjoint moves that specifically distinguish the two menus."""
+    rng = Random(189301)
+    readers = tuple(range(0, 3 * A, 3))
+    q = rng.sample(range(N), N)
+    text = [rng.choices(range(A), k=n) for n in lengths]
+    controls = {}
+    for law, support in (("L1249", 3), ("W4", 4)):
+        moves = [list(range(N)) for _ in range(A)]
+        remote = sorted(set(range(N)) - set(readers))
+        for x, row in enumerate(moves[1:], 1):
+            cycle = rng.sample(remote, support)
+            for d, old in zip(cycle, cycle[1:] + cycle[:1], strict=True):
+                row[d] = old
+            assert independent_legal(row, x, readers, law, N)
+            if law == "W4":
+                assert not independent_legal(row, x, readers, "L1249", N)
+        glyphs = emit(text, q, moves, readers)
+        assert glyphs == independent_encrypt(text, q, moves, readers)
+        assert independent_decrypt(glyphs, q, moves, readers) == text
+        controls[law] = dict(messages=len(text), cells=sum(lengths), nonzero_row_cycle_length=support)
+    return controls
 
 
 def key_spaces():
@@ -271,7 +297,7 @@ def run():
     for item in read(OUT / "un1893_FREEZE.json")["source_files"]:
         verify(item)
     geo, _ = eye_geometry()
-    controls = check_counting()
+    controls = check_counting() | {"practice_shape_audit": practice_shape_checks(geo.lengths)}
     counts, metadata, free = key_spaces()
     reduction = replay_reduction()
     language, classes = language_counts(geo)
