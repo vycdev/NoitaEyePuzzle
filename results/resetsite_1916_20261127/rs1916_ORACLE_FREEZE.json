@@ -1,0 +1,66 @@
+{
+  "H": {
+    "case": "FA-360",
+    "cpu_cap": 600,
+    "frequency": "Counts in planted plaintext over all nine messages, ties by row index.",
+    "groups": [
+      13,
+      14
+    ]
+  },
+  "P": {
+    "control_rule": "No exact replay key from either control. Report a cap as unresolved.",
+    "controls": [
+      "random-reset",
+      "FA-360-shuffle"
+    ],
+    "cpu_cap": 300,
+    "gate": "Run FA-480 first. Proceed past it only if its first exact replay reads.",
+    "pilot_cpu": 60,
+    "pilot_rule": "Continue in the same solver. Project conflict throughput only.",
+    "plants": [
+      "FA-480",
+      "FA-360",
+      "FB-360"
+    ],
+    "positions": "All true moved sets, with shape width and sorted slot prefix fixed by SAT clauses."
+  },
+  "awake_seconds": 130.606,
+  "baseline": {
+    "bytes": 5680,
+    "path": "results/resetfirst_1913_20261127/rf1913_FREEZE.json",
+    "sha256": "6f159fbc79f9f03ac61b932f094951bd87f86fed93b8c2083c2c4faf1446e43a"
+  },
+  "bridge": {
+    "bytes": 34056,
+    "path": "generated/resetsite_1916/rs1916_deadline.dylib",
+    "sha256": "b375c7d58b07525ad1cfca7a4f8229365a7286891a88da9c8a2bafbb08516ea1"
+  },
+  "build": [
+    "clang++",
+    "-std=c++17",
+    "-O2",
+    "-dynamiclib",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/cq1882_deadline.cpp",
+    "-o",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/resetsite_1916/rs1916_deadline.dylib"
+  ],
+  "cpu_seconds": 0.289713,
+  "intake": {
+    "bytes": 4110,
+    "path": "results/resetsite_1916_20261127/rs1916_STAGE0.json",
+    "sha256": "d5dd1254d9b45395afde193d6e580e7f6205bf8a1336550b51283964d89518de"
+  },
+  "python": "3.12.15",
+  "python_sat": "1.9.dev17",
+  "random_seed": 191302,
+  "read_rule": "First legal exact-replay key with at least 98% of the 1,027 planted letters. Replay the candidate and plant independently on all nine messages.",
+  "shuffle_oracle": "FA-360 planted reset and moved sets, also used for random-reset moved sets.",
+  "source": {
+    "bytes": 17041,
+    "path": "scripts/rs1916_run.py",
+    "sha256": "f3fe958dcc488882b3d969daf22a84e9c2d203e568cc6246f5c51600571d4c28"
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-27T10:26:51.606+00:00"
+}
