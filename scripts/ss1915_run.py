@@ -151,8 +151,15 @@ def check_freeze():
     amendment_path = artifact('RUNTIME')
     amendment = read(amendment_path)
     assert amendment['source_freeze'] == commit
-    assert all(pin(row['path']) == row for row in amendment['inputs'])
-    return commit, published(amendment_path), receipt
+    runtime_commit = published(amendment_path)
+    for row in amendment['inputs']:
+        original = subprocess.check_output(['git', 'show', f'{runtime_commit}:{row["path"]}'], cwd=ROOT)
+        assert pin(row['path'], original) == row
+    builder_path = artifact('BUILDER')
+    builder = read(builder_path)
+    assert builder['source_freeze'] == commit and builder['runtime_commit'] == runtime_commit
+    assert all(pin(row['path']) == row for row in builder['inputs'])
+    return commit, runtime_commit, published(builder_path), receipt
 
 
 def worker_command(budget):
@@ -232,7 +239,7 @@ def dispatched_power(counts):
 
 
 def pilot():
-    commit, amendment, _ = check_freeze()
+    commit, amendment, builder, _ = check_freeze()
     build_launcher()
     shape = geometry()
     pairs, raw, *_ = shape
@@ -243,10 +250,14 @@ def pilot():
     source_draws = []
     packets = panel(books, shape, check, source_draws)
     event('panel_admitted', packets=len(packets), draws=len(source_draws))
+    interrupted = read(artifact('BUILD_CHECKPOINT'))
+    assert digest(interrupted['source_draws']) == digest(source_draws)
     orders = list(order_cases())
-    latest, results, rungs = {}, [], []
-    receipt = dict(freeze_commit=commit, runtime_commit=amendment, source_draws=source_draws,
-                   eye_reads=0, results=results,
+    results = interrupted['results']
+    latest = {tuple(r['label']): r for r in results}
+    rungs = []
+    receipt = dict(freeze_commit=commit, runtime_commit=amendment, builder_commit=builder,
+                   source_draws=source_draws, eye_reads=0, results=results,
                    final_union_sha256=union_hash(books), ordered_cases=len(orders), rungs=rungs)
     windows = {p: selected(raw, p) for p in PREMISES}
     enough = False
@@ -254,13 +265,16 @@ def pilot():
         check()
         event(f'rung_{rung}_start', cpu_remaining=round(remaining(), 2))
         candidates = [key for key in orders if key[:3] in packets and
-                      (key not in latest or latest[key]['status'] == 'CAPPED')]
+                      (key not in latest or (latest[key]['status'] == 'CAPPED'
+                                             and latest[key]['budget_cpu_seconds'] < rung))]
         if rung == 300:
             # First spend the two deep slots on opposite-language, opposite-premise plants.
             priority = [('English', ARMS[0], 0, PREMISES[0]), ('Finnish', ARMS[0], 0, PREMISES[1])]
             candidates = [key for key in priority if key in candidates] + [key for key in candidates if key not in priority]
-        retain = 2*LADDER[-1] if rung == LADDER[1] else 0
-        attempted = []
+        retain = 0
+        if rung == LADDER[1]:
+            retain = (2 if remaining() > 2*LADDER[-1] + 4*rung + 16 else 1)*LADDER[-1]
+        attempted = [r for r in results if r['budget_cpu_seconds'] == rung]
         for key in candidates:
             if remaining() < rung + retain + 8:
                 break
@@ -269,6 +283,7 @@ def pilot():
             results.append(result)
             attempted.append(result)
             latest[key] = result
+            save(WORK / 'pilot_progress.json', receipt)
             if arm == ARMS[0] and result['status'] == 'REFUTED':
                 receipt.update(stop='a legal planted deck was refuted', powered=False, cells=summary(latest))
                 save(artifact('PILOT'), receipt)
@@ -301,7 +316,7 @@ def pilot():
 def eye():
     from es1884_build import committed_rows
 
-    commit, amendment, frozen = check_freeze()
+    commit, amendment, builder, frozen = check_freeze()
     build_launcher()
     trial = read(artifact('PILOT'))
     assert trial['powered']
@@ -326,7 +341,8 @@ def eye():
     for premise in PREMISES:
         results[premise] = metered_decision(packet, pairs, selected(windows, premise),
                                              budget, premise, eye=True)
-        save(artifact('EYE'), dict(freeze_commit=commit, runtime_commit=amendment, glyphs=expected, input_reads=1,
+        save(artifact('EYE'), dict(freeze_commit=commit, runtime_commit=amendment, builder_commit=builder,
+                                  glyphs=expected, input_reads=1,
                                   packet_sha256=digest(packet), results=results))
 
 

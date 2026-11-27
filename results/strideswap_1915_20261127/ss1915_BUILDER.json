@@ -1,0 +1,59 @@
+{
+  "comparison": {
+    "all_z3_assertion_asts_equal": true,
+    "command_cpu_seconds": 37.868248,
+    "full": {
+      "all_18": {
+        "assertions": 36237,
+        "baseline_cpu": 13.287876,
+        "position_states": 31582,
+        "serialized_cpu": 1.6341999999999999
+      },
+      "backbone_12": {
+        "assertions": 35918,
+        "baseline_cpu": 13.200266,
+        "position_states": 31264,
+        "serialized_cpu": 1.6518879999999996
+      }
+    },
+    "tiny": {
+      "assertions": 8660,
+      "packets": 128
+    }
+  },
+  "comparison_command": "PYTHONDONTWRITEBYTECODE=1 ~/eyeloop/venv/bin/python scripts/ss1915_builder_checks.py",
+  "deeper_allocation": "Reserve 600 CPU seconds at the 60-second rung when four later 60-second calls still fit; otherwise reserve 300 CPU seconds for one deep attempt. Previously capped cases keep their verdict at the rung already attempted.",
+  "inputs": [
+    {
+      "bytes": 3803,
+      "path": "scripts/ss1915_smtlib.py",
+      "sha256": "b83e738d111a3ffbe35f5b54a5d0cc7703193761f245ec4d13fc74905482217b"
+    },
+    {
+      "bytes": 1720,
+      "path": "scripts/ss1915_worker.py",
+      "sha256": "05d655f2fb83408f3a28b16489cceafe18aefa58ce4493e3702f491f6c2b7762"
+    },
+    {
+      "bytes": 16523,
+      "path": "scripts/ss1915_run.py",
+      "sha256": "b33a6adc8da30b43dcc5bdc542f912bf430649d41dec7b94436a60b311f81a12"
+    },
+    {
+      "bytes": 2716,
+      "path": "scripts/ss1915_builder_checks.py",
+      "sha256": "c0eaf41ea05a9396d2b235e980f966ee6e028b8a42b12d24212ff8e723c91cc6"
+    },
+    {
+      "bytes": 96025,
+      "path": "results/strideswap_1915_20261127/ss1915_BUILD_CHECKPOINT.json",
+      "sha256": "612016c8e1f879452ec3a86b4ec74c60529bfb573af1845e2677adb6c4d917b4"
+    }
+  ],
+  "model_and_assertion_order_unchanged": true,
+  "reason": "Baseline ten-second workers reached the exact filter and capped before preparing the SMT solver. Preserve completed outcomes and replay the identical synthetic panel before resuming at the next case.",
+  "runtime_commit": "cab81f041ac7e040a17d913f9361a8897ab69ac8",
+  "source_freeze": "fcf0e49582e7d479d178479a33860a12395aac1f",
+  "source_panel_unchanged": true,
+  "visited_eye_inputs": 0
+}

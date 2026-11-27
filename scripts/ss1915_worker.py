@@ -31,12 +31,15 @@ def main():
         temporary.replace(response)
 
     save(dict(status='CAPPED', reason='worker_ready'))
-    from ss1915_exact import solve
+    import ss1915_exact
+    from ss1915_smtlib import make_solver
+
+    ss1915_exact.make_solver = make_solver
 
     def checkpoint(stage, details):
         save(dict(status='CAPPED', reason=stage, diagnostics=details))
 
-    result = solve(work['packet'], work['openings'], work['windows'], build_event=checkpoint)
+    result = ss1915_exact.solve(work['packet'], work['openings'], work['windows'], build_event=checkpoint)
     if 'reader_strides' in result and work['eye']:
         del result['reader_strides']
         result['forced_numeric_stride_differences'] = []
