@@ -1,0 +1,696 @@
+{
+  "awake_seconds": 558.2536,
+  "caps": {
+    "awake_seconds": 10800,
+    "eye_process_cpu_seconds": 150,
+    "memory_bytes": 5368709120,
+    "per_arm_process_cpu_seconds": 85,
+    "per_sheet_process_cpu_seconds": 150,
+    "pilot_process_cpu_seconds": 5400,
+    "workers": 2
+  },
+  "checker": "compiled exact necessary tests, with a greedy lower bound for common support",
+  "depths": [
+    12,
+    18,
+    24
+  ],
+  "discrimination_gate": "At a depth and prior with all true plant ranks inside the checked prefix, at least six complete zero-survivor prefixes in each control arm are required. A complete full-portfolio zero also counts. Capped rows do not count as zeros.",
+  "eye": {
+    "frozen_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+    "input_receipt": "results/newclass_1957_20261127/EYE_ACCESS.json",
+    "path": "data/derived/trigrams.csv",
+    "prior_commit": "9982ebdf2"
+  },
+  "first_failure_codes": {
+    "1": "forced_reader_bank",
+    "2": "shared_move_arc_or_edge",
+    "3": "shared_support",
+    "4": "space_card_destination"
+  },
+  "framing": "Drop one frame per body. Start at first body letter with zero completed letters. Include k cells; allow last word to be cut at k. Report offsets zero-based.",
+  "geometry": {
+    "forks": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "windows": [
+      [
+        0,
+        52,
+        2,
+        64,
+        25
+      ],
+      [
+        1,
+        28,
+        2,
+        33,
+        28
+      ],
+      [
+        1,
+        31,
+        2,
+        71,
+        25
+      ],
+      [
+        1,
+        59,
+        2,
+        69,
+        27
+      ],
+      [
+        1,
+        61,
+        2,
+        36,
+        25
+      ],
+      [
+        4,
+        62,
+        6,
+        71,
+        28
+      ],
+      [
+        4,
+        62,
+        7,
+        74,
+        28
+      ],
+      [
+        4,
+        62,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        56,
+        8,
+        57,
+        33
+      ],
+      [
+        6,
+        67,
+        7,
+        70,
+        34
+      ],
+      [
+        6,
+        67,
+        8,
+        68,
+        30
+      ],
+      [
+        6,
+        70,
+        8,
+        71,
+        28
+      ],
+      [
+        6,
+        71,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        81,
+        7,
+        84,
+        26
+      ],
+      [
+        7,
+        33,
+        8,
+        32,
+        33
+      ],
+      [
+        7,
+        67,
+        8,
+        65,
+        33
+      ],
+      [
+        7,
+        73,
+        8,
+        71,
+        28
+      ],
+      [
+        7,
+        74,
+        8,
+        72,
+        28
+      ]
+    ]
+  },
+  "model": "Fixed reset and injective fixed readers, cyclically nonadjacent in 83 slots. Read then advance left once; only space then applies a fixed 16-slot derangement.",
+  "policy": "Keep each schedule rejected by none of the tests in the checked top-N. Keep all unchecked schedules. Do not complete a key, guess letters or fit to the Eyes. Compute exact integer count and 0.8**cost weight by subtracting rejected bins from the full step 1967 histogram. Report checked-prefix results and tail size. Normalize new weight to full step 1967 survivor weight. Use exact 50/90% guess counts of the whole retained portfolio, and check true masks separately.",
+  "practice": {
+    "design": "Eight step 1967 plants, eight W4, eight L1249, and two new plants per language.",
+    "fresh_seeds": {
+      "EN": [
+        1629018729817784638,
+        7929002308659723891
+      ],
+      "FI": [
+        7017917975137186215,
+        1040926324348628716
+      ]
+    },
+    "legacy_seeds": {
+      "EN": [
+        18145742748664182597,
+        13616321797849534950,
+        1121149875639101066,
+        13434786110094337711
+      ],
+      "FI": [
+        5719367086469584882,
+        15763868396044185641,
+        11358633869903816357,
+        11618197379814689746
+      ],
+      "L1249": [
+        14123156792130865597,
+        16414607243271769236,
+        11081031768208270319,
+        9872198955873179755,
+        17941064338033831534,
+        15896507857717219421,
+        10513047475096701761,
+        17660774462107653054
+      ],
+      "W4": [
+        2049942492515283634,
+        11092242953253597981,
+        5078911772939599765,
+        414505860985281339,
+        14668051296282219397,
+        6062803694351805871,
+        11752699783881294148,
+        17234435850257237215
+      ]
+    },
+    "replay_checksum": "b8d5754e0a2878ff553fbcc6f6e974a8f3685539f7dd4a5fca6eb221ef1aa184"
+  },
+  "prior_eye_exposure": "Step 1967 public geometry, counts, priors, prior ranks and required historical top-ten replay; no new shared-move filter applied before the gate.",
+  "priors": {
+    "EN12": {
+      "costs": [
+        [
+          0,
+          null
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "raw_lengths": [
+        4214,
+        20006,
+        31997,
+        26389,
+        18018,
+        15787,
+        12558,
+        6492,
+        4205,
+        1352,
+        1149,
+        627
+      ],
+      "tokens": 142877
+    },
+    "FI12": {
+      "costs": [
+        [
+          0,
+          null
+        ],
+        [
+          0,
+          31
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "raw_lengths": [
+        65,
+        3095,
+        2383,
+        7414,
+        12811,
+        13856,
+        7062,
+        5813,
+        3932,
+        5744,
+        4023,
+        1445
+      ],
+      "tokens": 68501
+    },
+    "FI16": {
+      "costs": [
+        [
+          0,
+          null
+        ],
+        [
+          0,
+          31
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "raw_lengths": [
+        65,
+        3095,
+        2383,
+        7414,
+        12811,
+        13856,
+        7062,
+        5813,
+        3932,
+        5744,
+        4023,
+        1445,
+        286,
+        164,
+        241,
+        111
+      ],
+      "tokens": 68501
+    }
+  },
+  "process_cpu_seconds": 3.17434,
+  "proof": "PROOF.md",
+  "pruning_gate": "A depth of 12 or 18 and a prior need all 12 completed plants, true schedule retained on all plants at every depth and prior, and median retained weight at most one tenth of full step 1967 weight. The unchecked tail contributes in full. Otherwise stop before Eye access.",
+  "python": "3.12.15",
+  "rank_order": "Exact DFS on the space-history tree with memoized independent child factors and prefix-only baseline. Pack score-bin counts as arbitrary-precision polynomials with carry-free digits. Rank by increasing cost, then DFS edge order (continue all first, then sorted glyph labels), then ascending compatible first-child score, then Cartesian order with last child varying fastest. Handoff glyph labels are canonicalized by one body-major scan before any ranking, on practice and Eyes. Exact rational 50/90 thresholds.",
+  "raw_eye_reads": 0,
+  "reading_rules": "Stage 0 published top-ten handoff replay uses only the old generator. New conditions are first run on the Eye labels only in Stage 4, following the pruning gate. Open the pinned raw CSV once and verify its Git blob from those bytes. Use opening lengths only. Full zero excludes within the frozen length and framing assumptions. Positive counts are portfolio sizing, with exploratory support allowed only under the paired gate. A bounded prefix zero is not a family exclusion. Capped or incomplete is unknown.",
+  "source_pins": {
+    "data/reference_texts/kalevala_english_pg5186.txt": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+    "data/reference_texts/kalevala_finnish_pg7000.txt": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+    "results/opensched_1967_20261128/REPRODUCE.md": "8c44a0318340de72aa5d4aa155127ebfd32bf58be6158012f5e2ce20a2aa43bf",
+    "results/opensched_1967_20261128/RULE.json": "67a87a6dec146f21627d802b194625994a4d3ad785a1f6dd55adf9f432003aad",
+    "results/opensched_1967_20261128/STAGE1.json": "ca554fd4a3217347b023af4d621a23a4fc2a6afa38abca7ef7666e6c115945ef",
+    "results/opensched_1967_20261128/STAGE2.json": "4dccfce5088049c2d7c231d144cf1389a5e7877147cf0cbf1ad98b383c699745",
+    "results/spacemove_1968_20261128/PROOF.md": "f1b665ea551dd78e05036cb21fd802fcec892bf9327df1022950189143bc24a2",
+    "scripts/cz1759_model.py": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c",
+    "scripts/el1774_model.py": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b",
+    "scripts/fm1577_common.py": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe",
+    "scripts/mk1961_practice.py": "53345ed220a39751640dcc56ccfef5162e8fea7e122089c55be2ad5c5f9a24b7",
+    "scripts/nc1957_decks.py": "cb5c1675545cb89f62751765cda7a56c8e5500a60bf0bd6687ba49b88d0ae1e5",
+    "scripts/nc1957_geometry.py": "a53bc12a880797e868830440f9ebc10b1810447e95fadefcfc1b166d52cde630",
+    "scripts/nc1957_model.py": "57f36acde7cdabbd672847f829f2a2e1f56c330843992e30fad5ef33a2f55a19",
+    "scripts/nc1957_run.py": "e41136ea15cc2917c1a62ceee0a3627bf1b82b86f4ceb91175043ca732e1f81e",
+    "scripts/nj1775_model.py": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239",
+    "scripts/os1967_cases.py": "1091c2c25114f820feacff3154248d9e4051fa28b6e21dc08c9f2a25c36e0d80",
+    "scripts/os1967_filter.py": "1538b39298d005501566df2a4fac62592980f3215bf323859b8fc40df28c61c0",
+    "scripts/os1967_run.py": "9d9935959738232a8a655e68ba8912819875d90927b1090f21ab84c06af705bb",
+    "scripts/os1967_toys.py": "a7e6737cb6b9bac76820c014a9d3e04fd004b1b8d196adea9b1955ce57bca051",
+    "scripts/ra1941_model.py": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7",
+    "scripts/sm1968_filter.cpp": "671f4241f5530248ce31da16382e72baff3fbc53ec552131e44d0ef26d8a36ed",
+    "scripts/sm1968_handoff.py": "2106fd9b2721984bddad78452f292f28f65688559c8417df8a5ef5a4e97e3b0c",
+    "scripts/sm1968_portfolio.py": "d0776ecc10fc186fb98a28f4df42bc8a0a49815c286aecf8ab7feae017746ce9",
+    "scripts/sm1968_run.py": "9c868fd93e246dc94f0b1b885eb5541d1a83cda62d368035dd28c21e9d8c034a",
+    "scripts/sm1968_toys.py": "d8332621fd117416feea1b8c1141f8cf7e5d529a6adc5985f917dcfba0ecddc8"
+  },
+  "status": "FROZEN_BEFORE_PRACTICE_AND_EYE",
+  "top_n": {
+    "12": {
+      "EN12": 1250000,
+      "FI12": 180000,
+      "FI16": 180000
+    },
+    "18": {
+      "EN12": 60000,
+      "FI12": 60000,
+      "FI16": 60000
+    },
+    "24": {
+      "EN12": 25000,
+      "FI12": 25000,
+      "FI16": 25000
+    }
+  },
+  "toy_seed": 19680000,
+  "utc": "2026-11-27T23:36:57.248+00:00"
+}
