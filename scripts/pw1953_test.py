@@ -2,6 +2,7 @@
 from collections import Counter, defaultdict
 from fractions import Fraction
 from math import comb
+from random import Random
 
 import numpy as np
 
@@ -108,17 +109,50 @@ def tables(rows, plans, tick):
     return result
 
 
+def eligible_suffixes(pool, n, upper):
+    """Count subsets by size and summed denominator for each pool suffix."""
+    base = [[0] * (upper + 1) for _ in range(n + 1)]
+    base[0][0] = 1
+    suffixes = [base]
+    for _, _, shared in reversed(pool):
+        prev = suffixes[-1]
+        counts = [row.copy() for row in prev]
+        for k in range(1, n + 1):
+            for total in range(shared, upper + 1):
+                counts[k][total] += prev[k - 1][total - shared]
+        suffixes.append(counts)
+    return list(reversed(suffixes))
+
+
 def deck_value(pool, seed):
     if len(pool) < TARGET:
-        return dict(value=None, reason="fewer than seven detected short-gap links", attempts=0)
-    indices, sums = candidates(pool, seed)
-    for attempt, (s, m) in enumerate(sums[:, TARGET - 1], start=1):
-        if 20 <= m <= 30:
-            sample = [pool[k] for k in indices[attempt - 1, :TARGET]]
-            return dict(value=str(Fraction(int(s), int(m))), survivors=int(s), shared=int(m),
-                        attempts=attempt, selected_links=sample,
-                        contributing_panels=len({r[0] for r in sample}))
-    return dict(value=None, reason="no matching denominator in capped draws", attempts=CAP)
+        return dict(value=None, reason="fewer than seven detected short-gap links",
+                    eligible_subsets=0)
+    suffix = eligible_suffixes(pool, TARGET, 30)
+    total = sum(suffix[0][TARGET][20:31])
+    if not total:
+        return dict(value=None, reason="no seven-link subset in the denominator band",
+                    eligible_subsets=0)
+    rank = Random(seed).randrange(total)
+    chosen, s, m = [], 0, 0
+    for i, (_, survivors, shared) in enumerate(pool):
+        size_left = TARGET - len(chosen) - 1
+        remainder = m + shared
+        with_link = (sum(suffix[i + 1][size_left][max(0, 20 - remainder):31 - remainder])
+                     if remainder <= 30 else 0)
+        if rank >= with_link:
+            rank -= with_link
+            continue
+        chosen.append(i)
+        s += survivors
+        m += shared
+        if len(chosen) == TARGET:
+            break
+    assert len(chosen) == TARGET and 20 <= m <= 30 and rank == 0
+    sample = [pool[i] for i in chosen]
+    return dict(value=str(Fraction(s, m)), survivors=s, shared=m, eligible_subsets=total,
+                selected_links=sample, selected_indices=chosen,
+                contributing_panels=len({r[0] for r in sample}))
 
 
 def test(value, cell):
@@ -207,6 +241,7 @@ def sanity():
     assert np.all(sums[:, 6] == [14, 21])
     assert all(len(set(row)) == 12 for row in indices)
     assert deck_value(pool, 1)["value"] == "2/3"
+    assert deck_value(pool, 1)["eligible_subsets"] == comb(12, 7)
     assert intervals({Fraction(0): Fraction(1, 40), Fraction(1): Fraction(39, 40)}) == (0, 1)
     assert test(Fraction(2, 3), {"interval": ["1/2", "2/3"]}) is False
     return True

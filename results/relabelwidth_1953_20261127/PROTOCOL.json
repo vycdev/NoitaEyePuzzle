@@ -73,12 +73,12 @@
     "W16",
     "Free"
   ],
-  "pilot": "For each of 20 fresh fixed keys per law, use the first eligible draw at n=7 and 20..30 shared within the same attempt cap. Missing deck scores do not count as passes. All nine self rates must be <=2/20 with all 20 scored. At least one directed rate >=10/20 between Separator16 and L1249/W4 or narrow and W8/W16/Free is required. Record all 81 cells and all directional powered pairs, including non-gating pairs.",
+  "pilot": "For each of 20 fresh fixed keys per law, exactly count seven-link subsets with 20..30 shared and use the frozen per-key seed to draw one uniformly by rank. Missing deck scores do not count as passes. All nine self rates must be <=2/20 with all 20 scored. At least one directed rate >=10/20 between Separator16 and L1249/W4 or narrow and W8/W16/Free is required. Record all 81 cells and all directional powered pairs.",
   "pinned_code": [
     {
-      "bytes": 12231,
+      "bytes": 12281,
       "path": "scripts/pw1953_run.py",
-      "sha256": "90592fc7a9aa537011a73b37d40cbee2466d4befa6e61a069aff0ca0844b7509"
+      "sha256": "1df3d744d56ae5344001471bdcabe20df4964a3bf499cabc14c6dbb97e7f70e4"
     },
     {
       "bytes": 9913,
@@ -86,9 +86,9 @@
       "sha256": "4e3ec1ec5bde21685114001c4d850128d27c4c444aecfe01731a016058cd78ea"
     },
     {
-      "bytes": 8839,
+      "bytes": 10068,
       "path": "scripts/pw1953_test.py",
-      "sha256": "7a3aa90ebaa6ed8aa2f584123d4bbf4d92564d70f1b1e1ba3dd346049e755f9f"
+      "sha256": "10a7b9d63771efb295b88dcd26f5b545325effb6b3be78a7b31c4a8c7af58c67"
     },
     {
       "bytes": 6632,
@@ -218,6 +218,7 @@
       "sha256": "aac91032a213cf67cf48d8595802adc9639d60ebb9d1991aeaad021f187ecc6e"
     }
   ],
+  "pre_pilot_sampling_clarification": "The finite calibration cap missed eligible subsets in eight of 432 calibration keys. Use exact uniform sampling for the one holdout draw per fresh key to remove that avoidable availability loss. Tables, cap for calibration, seeds, thresholds, and the conditional distribution of one accepted draw remain unchanged.",
   "replacement": "On the first panel per pilot key, replace each right arm 1..8 once with unrelated source text, keeping the full shared opening tree. For replaced j count links from pairs (i,j), i<j. Pool all gap lengths. At most 1 link per 100 replacement panels. Every law contributes 160 panels.",
   "source": "1952 disjoint generator 1946-T with seven planted gap resumes per nine-message panel.",
   "source_books": [

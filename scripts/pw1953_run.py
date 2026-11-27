@@ -79,8 +79,9 @@ def freeze_plan():
                                 "Link subsets may recur across independent attempts. Zero denominator is invalid.",
                          min_accepted=test.MIN_ACCEPTED, attempt_cap_per_deck=test.CAP,
                          attempt_cap_per_law_n=COHORTS["calibration"][0] * test.CAP),
-        pilot="For each of 20 fresh fixed keys per law, use the first eligible draw at n=7 and "
-              "20..30 shared within the same attempt cap. Missing deck scores do not count as passes. "
+        pilot="For each of 20 fresh fixed keys per law, exactly count seven-link subsets with "
+              "20..30 shared and use the frozen per-key seed to draw one uniformly by rank. "
+              "Missing deck scores do not count as passes. "
               "All nine self rates must be <=2/20 with all 20 scored. At least one directed rate "
               ">=10/20 between Separator16 and L1249/W4 or narrow and W8/W16/Free is required. "
               "Record all 81 cells and all directional powered pairs, including non-gating pairs.",
