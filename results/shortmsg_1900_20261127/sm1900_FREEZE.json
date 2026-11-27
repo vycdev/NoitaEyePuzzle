@@ -1,0 +1,130 @@
+{
+  "admission": "Sequential starts/cases. Admit full per-case allowances only. Before the two 480s, check paired root/input equality. Reserve each potential shuffle before its 480 run and keep any earned shuffle's allowance reserved across the next 480 run.",
+  "allocation": "Fill prefixes in increasing message length, breaking ties by original message order. Fill each message completely before starting the next. Apply the archived one-hop copy ties to this original supply mask.",
+  "awake_remaining": 12258.297,
+  "awake_seconds": 341.703,
+  "budgets": {
+    "awake_closeout_reserve": 300,
+    "awake_seconds": 12600,
+    "cpu_closeout_reserve": 90,
+    "per_worker_threads": 1,
+    "proposal_cpu": 1100,
+    "reader_cpu": 1500,
+    "root_cpu": 100,
+    "total_cpu": 12000,
+    "workers": 2
+  },
+  "code": [
+    {
+      "bytes": 16539,
+      "path": "scripts/sm1900_run.py",
+      "sha256": "817105ea944788b9936447eb7b0abaffabfa6b3689d521b8b3c8f667dbbe4de5"
+    },
+    {
+      "bytes": 14369,
+      "path": "scripts/sm1900_inputs.py",
+      "sha256": "dd9bf996b41dd29d9d8d345a986b671d06e9107f26a1cf35bb7a2a3b5b0681e0"
+    }
+  ],
+  "empty_prefix_transport": "The frozen proposal smoother only accepts nonempty prefixes. Serialize only nonempty prefix observations at its adapter and scorer. Empty prefixes contribute no emission, card transition or reset constraint. Keep the full nine-message tied packet for root propagation, adjacent-pair ranking and exact reading.",
+  "inputs": {
+    "bytes": 50150,
+    "path": "results/shortmsg_1900_20261127/sm1900_STAGE1.json",
+    "sha256": "490eee2d6f0a17001e92e07e9561fa01e39c2f27d4f0fe57a090130f26119bbb"
+  },
+  "intake": {
+    "bytes": 15640,
+    "path": "results/shortmsg_1900_20261127/sm1900_STAGE0.json",
+    "sha256": "225be119896577df1c270fdd08adc7b3e5a958eddce01134565340546116dd6e"
+  },
+  "invocation_cpu_seconds": 0.226201,
+  "order": [
+    "FA-600",
+    "FB-600 only if FA-600 misses",
+    "FA-480",
+    "FB-480",
+    "FA-480-shuffle if FA reads",
+    "FB-480-shuffle if FB reads",
+    "FA-360 and FB-360 only if both 480s read",
+    "EN1-600 if full budget remains"
+  ],
+  "pilot_stop": "Stop reader work when both 600 pilots miss. Advance if either reads.",
+  "previous": {
+    "bytes": 42577,
+    "path": "results/finladder_1887_20261127/fl1887_FREEZE.json",
+    "sha256": "1c8263664132f1f23c7cc74094c7e1a99ff94d8caae520d86547b41a28ee9ac1"
+  },
+  "reader": "5abe84da8baecad047673c88c349cb37cb382535",
+  "scope": "Opened synthetic practices, no owner-gate credit.",
+  "selection": "Frozen hits, loss, start ID over contiguous known prefixes",
+  "shuffle": "1887 within-message shuffle, same deck-derived seed rule, protecting tied crib, window geometry and boundary glyphs. Reuse proposals only with identical root, prefix and evidence. Any key fails the shuffle. A cap is unresolved.",
+  "sites": "All 27 supplied",
+  "start_order": [
+    16,
+    17,
+    18,
+    13,
+    11,
+    10,
+    12,
+    15,
+    14,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "FROZEN_BEFORE_PROPOSALS_OR_READERS",
+  "transport_controls": {
+    "EN1-600": {
+      "full_messages": 9,
+      "observations": 621,
+      "score_checks": 2,
+      "smoother_messages": 6
+    },
+    "FA-360": {
+      "full_messages": 9,
+      "observations": 360,
+      "score_checks": 2,
+      "smoother_messages": 4
+    },
+    "FA-480": {
+      "full_messages": 9,
+      "observations": 480,
+      "score_checks": 2,
+      "smoother_messages": 5
+    },
+    "FA-600": {
+      "full_messages": 9,
+      "observations": 623,
+      "score_checks": 2,
+      "smoother_messages": 6
+    },
+    "FB-360": {
+      "full_messages": 9,
+      "observations": 360,
+      "score_checks": 2,
+      "smoother_messages": 4
+    },
+    "FB-480": {
+      "full_messages": 9,
+      "observations": 480,
+      "score_checks": 2,
+      "smoother_messages": 5
+    },
+    "FB-600": {
+      "full_messages": 9,
+      "observations": 624,
+      "score_checks": 2,
+      "smoother_messages": 6
+    }
+  },
+  "utc": "2026-11-27T05:33:21.704+00:00",
+  "verdict": "A legal W4 key must physically re-encrypt and reverse all nine messages, with at least 98% of letters correct and a replay witness for all differing cells. A different legal key with the same text counts as a read."
+}

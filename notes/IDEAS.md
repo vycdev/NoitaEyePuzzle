@@ -37925,3 +37925,15 @@ The rejoin test flagged only two of ten practice decks in each language for a fo
 | 1897-ROWS | 1 | Four shared W4 rows fit below the conditional 767-bit target. Count row choices, letter assignments, reset naming and hidden sites. | **PASS for size.** 559.29 bits with sites supplied and 699.34 with sites withheld for 27 letters. [Choice](../results/narrowrule_1897_20261127/nr1897_CHOICE.json) |
 | 1897-REJOIN | 1 | A same-row fork can produce a literal rejoin. Flag an unmasked contiguous run with four distinct glyphs in the first 24 clocks. Require 8/10 in both languages and at most 1/10 in each control cell. | **UNCLEAR / unpowered at Eye geometry.** English/Finnish hits 2/10 and 2/10, distinct L1249 and W4 each 0/10 and 1/10, free and matched row relabels each 0/10 and 0/10. [Pilot](../results/narrowrule_1897_20261127/nr1897_PILOT.json) |
 | 1897-EYES | 1 | Use one frozen Eye count and 1,999 matched row relabels after a powered practice test. | **GATED.** Zero Eye reads, keys or readable text. [Report](NARROWRULE_20261127.md) |
+
+
+<!-- FOLDED1900 notes/pending/step1899_IDEAS_ROWS.md c0c85b3fe3db36958ba99b93e1c4cf6cfbc2dc3f7398f5b0ffea2f5f789fa975 -->
+## Step 1899 · Tier 1 · Shared move rows
+
+Four and six shared rows fit the 767-bit target, but all three letter-free scores missed the practice gate. The Eye glyphs stayed closed, and the results leave the shared-row hypothesis unresolved.
+
+| Row | Tier | Controlled work | Result |
+| --- | --- | --- | --- |
+| 1899-REJOIN | 1 | Trace 720 fresh four-row practice forks, using the 1897 replay and the revised 1886 windows. | Same row at 160 forks, with 131 diverging in move class on the next clock. The mask and band removed zero guaranteed synchronized clocks. Just 15/206 synchronized glyph pairs matched and zero such forks reached four distinct matching labels. [Diagnostic](../results/rowshare_1899_20261127/rs1899_STAGE1.json) |
+| 1899-ROWS | 1 | Count the 27-letter families and test clock contrast, triple contrast and a map-aware practice likelihood on fresh bilingual panels. | Withheld-site bounds R4 699.34, R6 758.15, R8 811.28 bits. R8 dropped. The best pilot result was 4/10 in one language. Every distinct and matched row-relabel comparator was at or below 1/10 per language. [Pilot](../results/rowshare_1899_20261127/rs1899_PILOT.json) |
+| 1899-EYES | 1 | Permit a single frozen score only after the practice gate. | **GATED.** Zero raw Eye reads, zero fitted keys and zero readable Eye text. [Report](ROWSHARE_20261127.md) |
