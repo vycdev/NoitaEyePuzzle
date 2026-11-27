@@ -1,0 +1,986 @@
+{
+  "awake_seconds": 131.755,
+  "cases": {
+    "EN1-600": {
+      "a": 6,
+      "b": 8,
+      "bound_rows": 15,
+      "correct": 0,
+      "correct_rows": 1,
+      "historical_cpu_seconds": 300.000248,
+      "original_stall": {
+        "boundary_reads": 9,
+        "last_mandatory_slots": 11,
+        "learned_projections": 0,
+        "max_bound_slots": 0,
+        "max_frontier_upper": 0,
+        "min_frontier_upper": 0,
+        "prefix_viable": 0,
+        "projection_skips": 0,
+        "rejected": 0,
+        "row": 20,
+        "segment_cells": 154,
+        "segment_lengths": [
+          15,
+          15,
+          15,
+          16,
+          12,
+          11,
+          21,
+          25,
+          24
+        ],
+        "stage": 15,
+        "tested": 0,
+        "unique_events": 70,
+        "visits": 1066846,
+        "wildcard_arc_trials": 0,
+        "withheld_cells": 0
+      },
+      "row_order": [
+        22,
+        26,
+        11,
+        8,
+        3,
+        12,
+        4,
+        5,
+        13,
+        14,
+        24,
+        19,
+        1,
+        7,
+        20,
+        6,
+        10,
+        9,
+        17,
+        2,
+        18,
+        16,
+        15,
+        25,
+        21,
+        23
+      ],
+      "rows": [
+        {
+          "all_different_destinations": [
+            0,
+            23,
+            26,
+            82
+          ],
+          "category": "b",
+          "observed_destinations": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            10,
+            12,
+            15,
+            16,
+            19,
+            21,
+            26,
+            28,
+            29,
+            34,
+            39,
+            43,
+            46,
+            47,
+            48,
+            49,
+            50,
+            54,
+            59,
+            63,
+            66,
+            68,
+            69,
+            72,
+            73,
+            76,
+            77,
+            78,
+            80,
+            81
+          ],
+          "observed_differences": [
+            {
+              "destination": 0,
+              "example_read": [
+                0,
+                6,
+                0
+              ],
+              "fitted_source": 0,
+              "planted_source": 26
+            },
+            {
+              "destination": 26,
+              "example_read": [
+                3,
+                3,
+                0
+              ],
+              "fitted_source": 26,
+              "planted_source": 23
+            }
+          ],
+          "row": 22
+        },
+        {
+          "all_different_destinations": [
+            11,
+            25,
+            70,
+            80
+          ],
+          "category": "b",
+          "observed_destinations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            11,
+            13,
+            14,
+            15,
+            18,
+            21,
+            22,
+            25,
+            27,
+            28,
+            33,
+            36,
+            38,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            53,
+            60,
+            62,
+            63,
+            65,
+            66,
+            67,
+            68,
+            71,
+            72,
+            76,
+            77,
+            79,
+            80,
+            82
+          ],
+          "observed_differences": [
+            {
+              "destination": 11,
+              "example_read": [
+                3,
+                4,
+                1
+              ],
+              "fitted_source": 11,
+              "planted_source": 70
+            },
+            {
+              "destination": 25,
+              "example_read": [
+                3,
+                3,
+                1
+              ],
+              "fitted_source": 25,
+              "planted_source": 80
+            },
+            {
+              "destination": 80,
+              "example_read": [
+                0,
+                6,
+                3
+              ],
+              "fitted_source": 80,
+              "planted_source": 25
+            }
+          ],
+          "row": 26
+        },
+        {
+          "all_different_destinations": [
+            40,
+            47,
+            50,
+            68
+          ],
+          "category": "a",
+          "observed_destinations": [
+            4,
+            8,
+            14,
+            37,
+            48,
+            67,
+            78,
+            81
+          ],
+          "observed_differences": [],
+          "row": 11
+        },
+        {
+          "all_different_destinations": [
+            11,
+            52,
+            71,
+            72
+          ],
+          "category": "a",
+          "observed_destinations": [
+            1,
+            2,
+            5,
+            9,
+            12,
+            13,
+            16,
+            19,
+            25,
+            26,
+            31,
+            39,
+            40,
+            43,
+            44,
+            45,
+            46,
+            51,
+            60,
+            63,
+            65,
+            69,
+            70,
+            74,
+            80,
+            82
+          ],
+          "observed_differences": [],
+          "row": 8
+        },
+        {
+          "all_different_destinations": [
+            12,
+            28,
+            38,
+            47
+          ],
+          "category": "b",
+          "observed_destinations": [
+            0,
+            1,
+            4,
+            11,
+            12,
+            15,
+            24,
+            25,
+            39,
+            42,
+            43,
+            44,
+            45,
+            50,
+            59,
+            62,
+            64,
+            68,
+            69,
+            73,
+            79,
+            81
+          ],
+          "observed_differences": [
+            {
+              "destination": 12,
+              "example_read": [
+                4,
+                7,
+                4
+              ],
+              "fitted_source": 12,
+              "planted_source": 28
+            }
+          ],
+          "row": 3
+        },
+        {
+          "all_different_destinations": [
+            34,
+            37,
+            40,
+            51
+          ],
+          "category": "b",
+          "observed_destinations": [
+            2,
+            6,
+            12,
+            22,
+            34,
+            42,
+            46,
+            61,
+            65,
+            78,
+            79,
+            81
+          ],
+          "observed_differences": [
+            {
+              "destination": 34,
+              "example_read": [
+                4,
+                12,
+                7
+              ],
+              "fitted_source": 34,
+              "planted_source": 51
+            }
+          ],
+          "row": 12
+        },
+        {
+          "all_different_destinations": [
+            6,
+            23,
+            24,
+            72
+          ],
+          "category": "a",
+          "observed_destinations": [
+            1,
+            5,
+            45,
+            64,
+            78
+          ],
+          "observed_differences": [],
+          "row": 4
+        },
+        {
+          "all_different_destinations": [
+            3,
+            11,
+            23,
+            40,
+            68,
+            78
+          ],
+          "category": "b",
+          "observed_destinations": [
+            0,
+            3,
+            23,
+            49,
+            61,
+            67,
+            68,
+            78
+          ],
+          "observed_differences": [
+            {
+              "destination": 3,
+              "example_read": [
+                3,
+                9,
+                5
+              ],
+              "fitted_source": 3,
+              "planted_source": 11
+            },
+            {
+              "destination": 23,
+              "example_read": [
+                3,
+                8,
+                5
+              ],
+              "fitted_source": 78,
+              "planted_source": 23
+            },
+            {
+              "destination": 68,
+              "example_read": [
+                3,
+                14,
+                5
+              ],
+              "fitted_source": 68,
+              "planted_source": 40
+            },
+            {
+              "destination": 78,
+              "example_read": [
+                3,
+                6,
+                5
+              ],
+              "fitted_source": 23,
+              "planted_source": 78
+            }
+          ],
+          "row": 5
+        },
+        {
+          "all_different_destinations": [
+            3,
+            7,
+            16,
+            70
+          ],
+          "category": "a",
+          "observed_destinations": [
+            18,
+            30,
+            43,
+            58,
+            72,
+            78,
+            82
+          ],
+          "observed_differences": [],
+          "row": 13
+        },
+        {
+          "all_different_destinations": [
+            10,
+            13,
+            25,
+            32,
+            36,
+            80
+          ],
+          "category": "b",
+          "observed_destinations": [
+            0,
+            11,
+            23,
+            24,
+            35,
+            36,
+            42,
+            43,
+            44,
+            60,
+            62,
+            63,
+            79,
+            80,
+            82
+          ],
+          "observed_differences": [
+            {
+              "destination": 36,
+              "example_read": [
+                4,
+                7,
+                6
+              ],
+              "fitted_source": 10,
+              "planted_source": 36
+            },
+            {
+              "destination": 80,
+              "example_read": [
+                4,
+                8,
+                5
+              ],
+              "fitted_source": 80,
+              "planted_source": 25
+            }
+          ],
+          "row": 14
+        },
+        {
+          "all_different_destinations": [
+            13,
+            30,
+            62,
+            67
+          ],
+          "category": "a",
+          "observed_destinations": [
+            42,
+            57,
+            61,
+            77,
+            81
+          ],
+          "observed_differences": [],
+          "row": 24
+        },
+        {
+          "all_different_destinations": [
+            8,
+            21,
+            31,
+            42,
+            70,
+            76
+          ],
+          "category": "b",
+          "observed_destinations": [
+            21,
+            41,
+            44,
+            63,
+            73,
+            78,
+            80
+          ],
+          "observed_differences": [
+            {
+              "destination": 21,
+              "example_read": [
+                5,
+                8,
+                7
+              ],
+              "fitted_source": 76,
+              "planted_source": 21
+            }
+          ],
+          "row": 19
+        },
+        {
+          "all_different_destinations": [
+            14,
+            18,
+            37,
+            68
+          ],
+          "category": "a",
+          "observed_destinations": [
+            42,
+            61
+          ],
+          "observed_differences": [],
+          "row": 1
+        },
+        {
+          "all_different_destinations": [
+            24,
+            34,
+            45,
+            48,
+            49,
+            79
+          ],
+          "category": "b",
+          "observed_destinations": [
+            0,
+            20,
+            24,
+            32,
+            40,
+            46,
+            58,
+            65,
+            75,
+            80
+          ],
+          "observed_differences": [
+            {
+              "destination": 24,
+              "example_read": [
+                4,
+                10,
+                9
+              ],
+              "fitted_source": 79,
+              "planted_source": 24
+            }
+          ],
+          "row": 7
+        }
+      ],
+      "seal": {
+        "bytes": 600,
+        "path": "results/growfree_1939_20261127/PILOT_EN1-600_SEALED.json",
+        "sha256": "27ebc93ff8acad5515aae5d2f946cb0da317162e8be69807b40ded1a5b16814b"
+      },
+      "wire": {
+        "bytes": 6482,
+        "path": "results/growfree_1939_20261127/generated/pilot_EN1-600/puzzle.txt",
+        "sha256": "a08fac358cacc318b501e275745dadf519d59cdcbb32bc72730858d185c9e4d8"
+      },
+      "witness": {
+        "bytes": 13909,
+        "path": "results/growfree_1939_20261127/generated/pilot_EN1-600/growth.json",
+        "sha256": "64211cacba8841b91850a7c8ffe7615f658a5152e3111e188045496ef558b826"
+      }
+    },
+    "R1": {
+      "a": 4,
+      "b": 4,
+      "bound_rows": 9,
+      "correct": 0,
+      "correct_rows": 1,
+      "historical_cpu_seconds": 300.000141,
+      "original_stall": {
+        "boundary_reads": 9,
+        "last_mandatory_slots": 3,
+        "learned_projections": 0,
+        "max_bound_slots": 0,
+        "max_frontier_upper": 677,
+        "min_frontier_upper": 0,
+        "prefix_viable": 0,
+        "projection_skips": 0,
+        "rejected": 0,
+        "row": 18,
+        "segment_cells": 88,
+        "segment_lengths": [
+          7,
+          7,
+          7,
+          9,
+          8,
+          26,
+          8,
+          8,
+          8
+        ],
+        "stage": 9,
+        "tested": 0,
+        "unique_events": 42,
+        "visits": 2580665,
+        "wildcard_arc_trials": 0,
+        "withheld_cells": 0
+      },
+      "row_order": [
+        4,
+        26,
+        19,
+        8,
+        13,
+        9,
+        14,
+        24,
+        18,
+        10,
+        20,
+        5,
+        7,
+        15,
+        2,
+        12,
+        17,
+        22,
+        11,
+        1,
+        3,
+        6,
+        21,
+        16,
+        23,
+        25
+      ],
+      "rows": [
+        {
+          "all_different_destinations": [
+            16,
+            41,
+            68,
+            79
+          ],
+          "category": "b",
+          "observed_destinations": [
+            0,
+            1,
+            2,
+            23,
+            26,
+            31,
+            36,
+            42,
+            44,
+            46,
+            47,
+            49,
+            58,
+            59,
+            61,
+            67,
+            76,
+            78,
+            79,
+            81
+          ],
+          "observed_differences": [
+            {
+              "destination": 79,
+              "example_read": [
+                0,
+                2,
+                0
+              ],
+              "fitted_source": 79,
+              "planted_source": 16
+            }
+          ],
+          "row": 4
+        },
+        {
+          "all_different_destinations": [
+            14,
+            44,
+            50,
+            57
+          ],
+          "category": "b",
+          "observed_destinations": [
+            0,
+            1,
+            16,
+            22,
+            25,
+            27,
+            29,
+            30,
+            32,
+            34,
+            35,
+            41,
+            42,
+            43,
+            45,
+            46,
+            48,
+            57,
+            58,
+            60,
+            61,
+            66,
+            72,
+            75,
+            77,
+            78,
+            79,
+            80,
+            82
+          ],
+          "observed_differences": [
+            {
+              "destination": 57,
+              "example_read": [
+                3,
+                2,
+                1
+              ],
+              "fitted_source": 57,
+              "planted_source": 44
+            }
+          ],
+          "row": 26
+        },
+        {
+          "all_different_destinations": [
+            4,
+            12,
+            80,
+            82
+          ],
+          "category": "b",
+          "observed_destinations": [
+            21,
+            24,
+            40,
+            42,
+            44,
+            47,
+            57,
+            59,
+            62,
+            65,
+            73,
+            74,
+            76,
+            78,
+            81,
+            82
+          ],
+          "observed_differences": [
+            {
+              "destination": 82,
+              "example_read": [
+                3,
+                7,
+                2
+              ],
+              "fitted_source": 82,
+              "planted_source": 12
+            }
+          ],
+          "row": 19
+        },
+        {
+          "all_different_destinations": [
+            50,
+            59,
+            61,
+            73
+          ],
+          "category": "b",
+          "observed_destinations": [
+            20,
+            39,
+            41,
+            43,
+            46,
+            56,
+            58,
+            64,
+            73,
+            75,
+            80,
+            81
+          ],
+          "observed_differences": [
+            {
+              "destination": 73,
+              "example_read": [
+                5,
+                5,
+                3
+              ],
+              "fitted_source": 73,
+              "planted_source": 61
+            }
+          ],
+          "row": 8
+        },
+        {
+          "all_different_destinations": [
+            3,
+            13,
+            34,
+            69
+          ],
+          "category": "a",
+          "observed_destinations": [
+            17,
+            19,
+            40,
+            42,
+            43,
+            45,
+            55,
+            57,
+            63,
+            72,
+            74,
+            78,
+            79,
+            80
+          ],
+          "observed_differences": [],
+          "row": 13
+        },
+        {
+          "all_different_destinations": [
+            21,
+            30,
+            40,
+            66
+          ],
+          "category": "a",
+          "observed_destinations": [
+            31,
+            42
+          ],
+          "observed_differences": [],
+          "row": 9
+        },
+        {
+          "all_different_destinations": [
+            32,
+            33,
+            45,
+            55
+          ],
+          "category": "a",
+          "observed_destinations": [
+            15,
+            18,
+            30,
+            39,
+            44,
+            79
+          ],
+          "observed_differences": [],
+          "row": 14
+        },
+        {
+          "all_different_destinations": [
+            9,
+            31,
+            70,
+            76
+          ],
+          "category": "a",
+          "observed_destinations": [
+            54,
+            60
+          ],
+          "observed_differences": [],
+          "row": 24
+        }
+      ],
+      "seal": {
+        "bytes": 591,
+        "path": "results/growfree_1939_20261127/PILOT_R1_SEALED.json",
+        "sha256": "337ce9c459f90f26585b53e01f1ab3eb6f1059c619eb873f5d6397b2559a400b"
+      },
+      "wire": {
+        "bytes": 6526,
+        "path": "results/growfree_1939_20261127/generated/pilot_R1/puzzle.txt",
+        "sha256": "e3fc68a377ea0d9fc7bc1886c2b5b9bcf6f6fd55a11520a09a2f2f3169536f51"
+      },
+      "witness": {
+        "bytes": 12417,
+        "path": "results/growfree_1939_20261127/generated/pilot_R1/growth.json",
+        "sha256": "20ae125e90254a21950dbadfe942fb0fdbc34dc680a5e0a91a88246402240b7c"
+      }
+    }
+  },
+  "definition": "Trace each distinct read path in the selected deepest prefix (including the first ungrown boundary read in each body) with the selected moves. A row's observed pulls are its lookups along those successful paths. Examples are zero-based body, read tick and move tick. Replay-equivalent substitutions use the step 1939 grade.",
+  "disk_free_bytes": 117964800000,
+  "status": "COMPLETE",
+  "totals": {
+    "a": 10,
+    "b": 12,
+    "correct": 0
+  },
+  "utc": "2026-11-27T16:46:42.755+00:00"
+}
