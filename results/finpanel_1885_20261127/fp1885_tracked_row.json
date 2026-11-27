@@ -1,0 +1,372 @@
+{
+  "awake_seconds": 9925.597,
+  "cards": 83,
+  "date_utc": "2026-11-27",
+  "discontinued_source_audits_cpu_seconds": null,
+  "eyes_authorized": false,
+  "incomplete_reason": null,
+  "measured_cpu_seconds": 11320.195,
+  "next": "Give the reader only the four missing move rows on each of S2 and S3 and test whether both 600-letter puzzles read.",
+  "outcomes": {
+    "S1": {
+      "letters_correct": 1027,
+      "proposal_cpu_seconds": 1012.541826,
+      "ranked_recall": {
+        "correct": 26,
+        "equivalent_only": 7,
+        "equivalent_only_letters": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          23,
+          25
+        ],
+        "missing_letters": [
+          7
+        ],
+        "raw": 19,
+        "total": 27
+      },
+      "reader_cpu_seconds": 996.659513,
+      "reads": true,
+      "returned_key": {
+        "certified_difference_positions": [],
+        "correct_letters": 1027,
+        "equivalent_letters": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          23,
+          25
+        ],
+        "raw_wrong": 7,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "status": "equivalence-class key",
+        "truly_wrong": 0,
+        "wrong_letters": []
+      },
+      "root_cpu_seconds": 8.732339,
+      "rows_fixed": 0,
+      "selected_proposal_rows": {
+        "equivalent_letters": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          23,
+          25
+        ],
+        "raw_wrong": 9,
+        "truly_wrong": 2,
+        "wrong_letters": [
+          3,
+          7
+        ]
+      },
+      "status": "equivalence-class key"
+    },
+    "S2": {
+      "letters_correct": null,
+      "proposal_cpu_seconds": 989.797609,
+      "ranked_recall": {
+        "correct": 23,
+        "equivalent_only": 6,
+        "equivalent_only_letters": [
+          1,
+          5,
+          16,
+          22,
+          23,
+          25
+        ],
+        "missing_letters": [
+          2,
+          6,
+          21,
+          24
+        ],
+        "raw": 17,
+        "total": 27
+      },
+      "reader_cpu_seconds": 1493.629415,
+      "reads": false,
+      "returned_key": null,
+      "root_cpu_seconds": 8.997934,
+      "rows_fixed": 0,
+      "selected_proposal_rows": {
+        "equivalent_letters": [
+          1,
+          5,
+          16,
+          22,
+          23,
+          25
+        ],
+        "raw_wrong": 11,
+        "truly_wrong": 5,
+        "wrong_letters": [
+          2,
+          3,
+          6,
+          21,
+          24
+        ]
+      },
+      "status": "CPU_CAP"
+    },
+    "S3": {
+      "letters_correct": null,
+      "proposal_cpu_seconds": 961.183441,
+      "ranked_recall": {
+        "correct": 23,
+        "equivalent_only": 7,
+        "equivalent_only_letters": [
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "missing_letters": [
+          1,
+          3,
+          15,
+          17
+        ],
+        "raw": 16,
+        "total": 27
+      },
+      "reader_cpu_seconds": 1493.084602,
+      "reads": false,
+      "returned_key": null,
+      "root_cpu_seconds": 9.384278,
+      "rows_fixed": 0,
+      "selected_proposal_rows": {
+        "equivalent_letters": [
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "raw_wrong": 11,
+        "truly_wrong": 4,
+        "wrong_letters": [
+          1,
+          3,
+          15,
+          17
+        ]
+      },
+      "status": "CPU_CAP"
+    },
+    "S4": {
+      "letters_correct": 1027,
+      "proposal_cpu_seconds": 959.190032,
+      "ranked_recall": {
+        "correct": 27,
+        "equivalent_only": 7,
+        "equivalent_only_letters": [
+          1,
+          2,
+          5,
+          16,
+          22,
+          23,
+          25
+        ],
+        "missing_letters": [],
+        "raw": 20,
+        "total": 27
+      },
+      "reader_cpu_seconds": 22.630706,
+      "reads": true,
+      "returned_key": {
+        "certified_difference_positions": [],
+        "correct_letters": 1027,
+        "equivalent_letters": [
+          1,
+          2,
+          5,
+          16,
+          22,
+          23,
+          25
+        ],
+        "raw_wrong": 7,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "status": "equivalence-class key",
+        "truly_wrong": 0,
+        "wrong_letters": []
+      },
+      "root_cpu_seconds": 9.094757,
+      "rows_fixed": 0,
+      "selected_proposal_rows": {
+        "equivalent_letters": [
+          1,
+          2,
+          5,
+          16,
+          22,
+          23,
+          25
+        ],
+        "raw_wrong": 7,
+        "truly_wrong": 0,
+        "wrong_letters": []
+      },
+      "status": "equivalence-class key"
+    }
+  },
+  "pilot": {
+    "letters_correct": 1025,
+    "proposal_cpu_seconds": 895.066864,
+    "ranked_recall": {
+      "correct": 26,
+      "equivalent_only": 8,
+      "equivalent_only_letters": [
+        1,
+        2,
+        5,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "missing_letters": [
+        3
+      ],
+      "raw": 18,
+      "total": 27
+    },
+    "reader_cpu_seconds": 739.748748,
+    "reads": true,
+    "returned_key": {
+      "certified_difference_positions": [
+        [
+          4,
+          126
+        ],
+        [
+          4,
+          128
+        ]
+      ],
+      "correct_letters": 1025,
+      "equivalent_letters": [
+        1,
+        2,
+        5,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "raw_wrong": 9,
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "status": "equivalence-class key",
+      "truly_wrong": 1,
+      "wrong_letters": [
+        3
+      ]
+    },
+    "root_cpu_seconds": 8.405832,
+    "rows_fixed": 0,
+    "selected_proposal_rows": {
+      "equivalent_letters": [
+        1,
+        2,
+        5,
+        6,
+        16,
+        22,
+        23,
+        25
+      ],
+      "raw_wrong": 10,
+      "truly_wrong": 2,
+      "wrong_letters": [
+        3,
+        9
+      ]
+    },
+    "status": "equivalence-class key"
+  },
+  "proposal_budget": "Unchanged fixed 19 starts",
+  "proposal_cpu_seconds": 4817.78,
+  "reader_cpu_budget_per_case": 1500,
+  "reader_cpu_seconds": 6238.694,
+  "reader_version": "5abe84da8baecad047673c88c349cb37cb382535",
+  "remaining_awake_seconds": 2674.403,
+  "root_cpu_seconds": 52.493,
+  "sealed_decks": 4,
+  "sealed_reads": 2,
+  "shuffle": {
+    "full_allowance": true,
+    "key_found": false,
+    "proposal_cpu_seconds": 0,
+    "reader_cpu_seconds": 1492.940559,
+    "root_cpu_seconds": 7.877993,
+    "rows_fixed": 0,
+    "status": "CPU_CAP"
+  },
+  "solver": "Frozen 1870 L1249 proposal pipeline and 1784 reader",
+  "stages": {
+    "stage0": {
+      "bytes": 30689,
+      "path": "results/finpanel_1885_20261127/fp1885_stage0.json",
+      "sha256": "a8beb80862d6a58594f1b0c90f93f16ed4e2915aef4196ab70f9ca80e0027de8"
+    },
+    "stage1": {
+      "bytes": 455,
+      "path": "results/finpanel_1885_20261127/fp1885_stage1.json",
+      "sha256": "24533fb9f2c380fd5f5aa62aca00bc11b608dc78e127afc3092684c660612c6f"
+    },
+    "stage2": {
+      "bytes": 1595,
+      "path": "results/finpanel_1885_20261127/fp1885_stage2.json",
+      "sha256": "a992093633f9d412b97bbd962fbb9414ac91289ce5cd1adb3b85ba362ed0aff7"
+    },
+    "stage3": {
+      "bytes": 5384,
+      "path": "results/finpanel_1885_20261127/fp1885_stage3.json",
+      "sha256": "edde24a97307e5a3df56e1ef3293f5ecef2642d7eeb1f8c2621aeb884bb7f1c3"
+    }
+  },
+  "status": "MISS",
+  "step": 1885,
+  "supplied_letters": 600,
+  "supplied_sites": 27,
+  "total_cpu_approximate_budget": 16000,
+  "total_letters": 1027,
+  "utc": "2026-11-27T03:25:12.642+00:00"
+}

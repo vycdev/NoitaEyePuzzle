@@ -1,3 +1,24 @@
+<!-- BEGIN_FINPANEL_1885 -->
+## Daily summary — November 27, 2026 UTC, step 1885
+
+We tested whether the same puzzle solver that read one Finnish practice text could work on new books.
+We checked earlier book records and reproduced the old nine-message example before drawing the new puzzles.
+The first practice puzzle yielded nearly all its Finnish letters and reproduced all nine messages.
+The sealed batch recovered 2 of four Finnish texts and the shuffled comparison returned no key within the time allowed.
+The experiment used made-up puzzle messages built from public books and kept the video game’s messages out of the test.
+
+| Step / tier | Hypothesis and test | Result |
+| --- | --- | --- |
+| FP1885-INTAKE / 1 | Audit five fresh public Finnish books and reproduce the FI0 packet. | Five editions cleared and all nine old messages replayed. [Intake](../results/finpanel_1885_20261127/fp1885_stage0.json) |
+| FP1885-P / 1 | Test the unchanged puzzle solver on one fresh opened Finnish deck with 600 supplied letters. | Read. [Report](FINPANEL_20261127.md) |
+| FP1885-PANEL / 1 | Require at least three sealed reads and a keyless matched shuffle. | MISS. [Tracked row](../results/finpanel_1885_20261127/fp1885_tracked_row.json) |
+
+| Date and step | Solver and supply | Result and budget |
+| --- | --- | --- |
+| 2026-11-27, 1885 | 1870 L1249 proposals, reader 5abe84da8, 600/1,027 letters and 27 sites supplied | MISS, 2/4 sealed. 19 starts, 1,500 CPU s per reader, 11,320.20 measured CPU s. [Receipt](../results/finpanel_1885_20261127/fp1885_tracked_row.json) |
+
+<!-- END_FINPANEL_1885 -->
+
 <!-- BEGIN_CLASSQ_1882 -->
 ## Daily summary — November 27, 2026 UTC, step 1882
 
@@ -37696,3 +37717,88 @@ The frozen test separated fixed-order forms from freely placed quotations on hel
 | 1883-FORM-QUOTE | Check repeated-window order, triple offset additivity and the smallest field model after step 1761 trimming. Compare fresh FORM and QUOTE controls under L1249, W4 and free moves. | 216 per arm, 193 FORM hits, 14 QUOTE alarms, 91.44% balanced accuracy. [Controls](../results/fieldshift_1883_20261127/STAGE2.json) |
 | 1883-SHIFTED-GEOMETRY | Keep Eye partners and trimmed widths and independently redraw starts. | 0/600 FORM calls against the frozen cutoff. [Controls](../results/fieldshift_1883_20261127/STAGE2.json) |
 | 1883-EYE-GEOMETRY | Apply the pushed rule once after both bars pass. | EXPLORATORY QUOTE. Order 3/4, additivity 4/4, exact field model infeasible. FORM-versus-QUOTE odds multiplier 0.114. No crib charge. Queue item 8b(iii) closed. [Report](FIELDSHIFT_20261127.md) |
+
+<!-- Folded in step 1885 · notes/pending/step1876_IDEAS_ROWS.md · 4bc9866ddf89067cc836eb6005f19d51045f4cfb616c9903f1b4acdcdaa68eb9 -->
+
+<!-- BEGIN_COPYPILOT_1876 -->
+## Step 1876 · COPYPILOT
+
+Copy ties fixed one wrong W4 proposal row on one of three decks, and tied and untied FI0 recovered the same readable Finnish text with 1,023 of 1,027 letters correct.
+The shuffle returned no key, and ciphertext-only allocation added an average of 62.33 more copies at 600 supplied letters and 94.62 more at 480 than random allocation, with zero wrong copies.
+
+| Tier / step | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 / 1876 | Correct window copies repair W4 proposals and increase exact-reader recovery. | Same three 1873 practice decks with 600 original letters and 47–68 added copies, the full 1791 pipeline, and a window-preserving shuffle. | NOTHING for the pilot bar. Wrong rows 17→17, 5→4, 6→6. Both arms recovered the same 1/3 legal exact-reencrypting keys and 0/3 planted keys. Shuffle keyless at the cap. [Report](COPYPILOT_20261126.md) |
+| 1 / 1876 allocation | Detected window geometry can direct prefix placement to add more correct copies. | Frozen greedy allocation at 600 and 480 against 20 step 1873 allocations per deck. | PASS for synthetic supply. 126/117/103 correct additions at both quotas. Mean gains +62.33 and +94.62, paired ranges +43 to +101 and +64 to +120. The 480-letter reader stayed gated. [Allocation grades](../results/copypilot_1876_20261126/cp1876_STAGE2.json) |
+| 1 / 1876 tracked | 2026-11-26 · 1791 W4 with `wr1784@5abe84da8` and supplied floor sites. | 600 untied and 660/668/647 tied. 19 starts per arm. | Each arm 1/3 certified keys and 0/3 planted keys. 2,400 tied and 1,446 untied reader CPU s per deck, 16,889.10 total CPU s. [Tracked row](../results/copypilot_1876_20261126/cp1876_TRACKED_ROW.json) |
+
+<!-- END_COPYPILOT_1876 -->
+
+<!-- Folded in step 1885 · notes/pending/step1884_IDEAS_ROWS.md · 88c53b83f6318226eb38ed3aa0d91e4982b915e4a75e37267de0b6c028e3095d -->
+
+# Step 1884 · Tier 1
+
+The eyes' shared openings and forks give hard constraints under a common reset, leaving 918 groups of cells that still need letters. Practice decks showed that trimmed windows and later glyph matches can tie different letters together, so the sealed panel can use them as retractable hints.
+
+| Row | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| EYESUPPLY1884-REPLAY | 1 | Combine the six constraint classes and verify their committed sources on public glyphs. | AGREES. 745 records, with 65 guards. Zero fork contradictions. A separate chart witness for abutting windows 10 and 13 proves at least one wrong trimmed tie. Ten individual releases clear necessary chart consistency. |
+| EYESUPPLY1884-PRECISION | 1 | Rebuild the constraints from ciphertext on 240 fresh known-key decks with 240 suffix shuffles and 240 physical companions. | Opening and fork 100%, window 99.76%, post-fork 85.85%, active header/guard 100.00%/100.00%. Shuffles produce 24 wrong window and 450 wrong post-fork pairs. |
+| EYESUPPLY1884-RECIPE | 1 | Freeze the exact coordinate contract, measured soft error rates, and step 1768 crib reach. | Loader and twelve exact-shape deck controls pass. K=10/25/50 fixes 42/85/110 cells on Eye geometry and 42/85/110 at the practice median. Zero named Eye letters or readable Eye text. |
+
+[Report](EYESUPPLY_20261127.md) · [Bundle](../results/eyesupply_1884_20261127/EYE_SUPPLY.json) · [Recipe](../results/eyesupply_1884_20261127/RECIPE.json)
+
+<!-- Folded in step 1885 · notes/pending/step1886_IDEAS_ROWS.md · f9d3eb4323040d28a55cd90d8a4552660f0c7243936b24d273468dd2070cc438 -->
+
+# Step 1886 · Tier 1
+
+Blind window ties from the edited-passage controls failed the chart check in about one quarter of L1249 and W4 decks with the split, and in none of the free-move decks. The revised Eye bundle releases the E4 66 / E5 67 tie at a conditional weight of 31.1%, and the weighted practice recipe passed a round-trip.
+
+| Row | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| CHARTCHECK1886-SOUND | 1 | Verify the step 1884 chart on committed public glyphs and true ties from known-key decks. | Five minimal Eye cores and ten single releases replayed. All 104 true-tie decks pass. 38/40 injected wrong ties detected. |
+| CHARTCHECK1886-RATE | 1 | Measure blind trimmed-chart failures in bilingual L1249/W4/free practice with same-offset split geometry. | 20/80, 19/80, 0/80 conditional. Both sparse-move arms meet the ordinary threshold. Matched shuffles 11/80, 13/80, 0/80 overall. Exact-abutment subset has 2, 9, 0 decks. |
+| CHARTCHECK1886-RELEASE | 1 | Validate a positional release rule on held-out practice conflicts and rank the ten Eye options. | 3/8 eligible hits versus 16.2% expected uniform accuracy. Top es1884-0587 at 31.1%; revised bundle and weighted recipe verified. Zero named Eye letters and zero readable Eye text. |
+
+[Report](CHARTCHECK_20261127.md) · [Results](../results/chartcheck_1886_20261127/MAIN_SUMMARY.json) · [Bundle](../results/chartcheck_1886_20261127/EYE_SUPPLY_R.json)
+
+<!-- Folded in step 1885 · notes/pending/step1887_IDEAS_ROWS.md · 207879b430d6362f1c1b7267ca9a61282896d9cad36ba54deb57d3a7fffad2d3 -->
+
+<!-- BEGIN_FINLADDERW4_1887 -->
+## Step 1887 · FINLADDERW4
+
+Readable synthetic Finnish appeared in the fresh ladder. The lowest passing rung on FA and FB was 600 supplied letters.
+
+| Tier / step | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 / 1887 archive | Equivalent moves should not count as wrong rows. | Replay the two FI0 keys and all six proposal arms from 1876. | FI0 certified 4/4 differing letters. Untied/tied truly wrong counts EN0 15/15, EN1 4/3, and FI0 1/1. [Report](FINLADDERW4_20261127.md) |
+| 1 / 1887 ladder | Both fresh Finnish decks should read with shorter supplied cribs. | 1791 W4, supplied floor sites, 1876 copy ties, and the pinned reader. | 600 letters 2/2 · 480 letters 1/2 · 360 letters gated. The 480-letter shuffle returned no key before its cap and remains unresolved. [Report](FINLADDERW4_20261127.md) |
+| 1 / 1887 tracked | 2026-11-27 · 1791 W4 + wr1784@5abe84da8, floor sites supplied, 1876 copy-tied menu. | 19 starts with 1,100 proposal and 1,500 reader CPU s per deck. | 7725.91 measured CPU s. [Tracked row](../results/finladder_1887_20261127/fl1887_TRACKED_ROW.json) |
+
+<!-- END_FINLADDERW4_1887 -->
+
+<!-- Folded in step 1885 · notes/pending/step1888_IDEAS_ROWS.md · 9716d37b8b628df44d56e8f80b12cdc6212aa29f9bc6d9e99433a7cd40192529 -->
+
+### Step 1888 pending Tier 1 rows
+
+The Eye-window flank test separated the small-move and free-move practice decks too weakly to open the Eye score. All 18 windows and the corrected chart release replayed, so the solver lanes can keep their existing move menus and letter classes.
+
+| Date / tier / step | Idea | Controlled work | Result | Transfer |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 / Tier 1 / step 1888 CHARTEDGE | Check whether a window's own chart continues to match past its first flank conflict. | Replayed 18 windows and the 148 retained ties. Known chart agrees at 6,005/6,005 same-letter positions. Eight EN/FI × L1249/W4/W6/free arms of ten geometry-selected decks, with a disjoint-window chance baseline. | UNCLEAR. In EN L1249/W4 then FI L1249/W4 order, 1–12 AUCs .690/.840/.580/.790 and 1–6 AUCs .605/.625/.610/.650. Both missed the 0.80 all-four bar. | Main calibration and Eye score stayed closed. Zero flank ties, additional merges, or readable text. Keep all four move menus. [Report](CHARTEDGE_20261127.md). |
+
+<!-- Folded in step 1885 · notes/pending/step1889_IDEAS_ROWS.md · de8240d3b27507cbb8c214c4ac0878121c73884982a82f312a92816914c4a115 -->
+
+# Step 1889 · English joint release at 600 letters
+
+The English practice deck and its shuffle each finished the two- and three-move search with zero additions, and both readers capped without a key. Both slow EN1 triples capped again, putting the six-group projection above the long-job limit and leaving the job unrequested.
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 1889-EN0 | A full pair and triple release can add replay-correct move rows or let the frozen reader read EN0 at 600 supplied letters. | NOTHING for the release. All 2,925 groups in 108.42 CPU s, 0 additions, 0 replay-correct additions, recall unchanged at 16/27. Reader capped in 1,493.93 CPU s, no key. [Release](../results/jointlong_1889_20261127/jl1889_stage1_en0_release.json) · [Reader](../results/jointlong_1889_20261127/jl1889_stage1_en0_reader.json) |
+| 1889-SHUFFLE | Apply the same release and reader allowances to the matched suffix shuffle. | UNCLEAR. All 2,925 groups in 102.12 CPU s with 0 additions. Reader capped in 1,493.64 CPU s without a key or a keyless proof. [Reader](../results/jointlong_1889_20261127/jl1889_stage1_shuffle_reader.json) |
+| 1889-EN1 | Retime the two capped triples and four presampled groups. Require one finished triple and at most 250,000 projected CPU s. | COST STOP. 0/2 triples under 1,200 CPU s each. Four other groups used 0.240 CPU s combined. Lower-bound projection 1,170,116.99 CPU s. EN0 added no replay-correct row or read, so neither gate passed and no 44-hour job was requested. [Timings](../results/jointlong_1889_20261127/jl1889_stage2.json) · [Decision](../results/jointlong_1889_20261127/jl1889_stage3.json) |
+
+| Date and step | Solver and framing | Known letters and reads | Budget |
+| --- | --- | --- | --- |
+| 2026-11-27 · 1889 | Step 1880 joint release, frozen reader `5abe84da8`, L1249 on 83 cards with all 27 sites supplied | 600/1,027, 0/1 English reader attempts, shuffle unresolved | 1,500 CPU s per enumeration and reader, 1,200 per pinned triple, 300 per other sample, 5,641.76 CPU s measured. [Tracked row](../results/jointlong_1889_20261127/jl1889_tracked_row.json) |
