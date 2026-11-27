@@ -1,0 +1,2538 @@
+{
+  "awake_seconds": 341.047,
+  "binary": {
+    "bytes": 117008,
+    "path": "results/softties_1933_20261127/generated/lw1933_search",
+    "sha256": "96071215744b1e431129543c9fd0270764630adecddef77493a1fbd47bcf9c5b"
+  },
+  "code": [
+    {
+      "bytes": 6331,
+      "path": "scripts/st1933_intake.py",
+      "sha256": "8d74d31e3fa87496fb41d25d15b16079ec7851742f7e76f97fe2ec4007020a64"
+    },
+    {
+      "bytes": 3374,
+      "path": "scripts/st1933_preferences.py",
+      "sha256": "349c82c34de383959b81c3c98c81bcbd08c7e661bb28278feeb739e8f3511755"
+    },
+    {
+      "bytes": 12655,
+      "path": "scripts/st1933_freeze.py",
+      "sha256": "285f5628efb591faaf15a71c058e2dc9a8e1ea63d4ac1784006f7eb091f6861f"
+    },
+    {
+      "bytes": 16888,
+      "path": "scripts/st1933_run.py",
+      "sha256": "abab76e8d863cff049eb0a60201be353611e6a2d72e3e2982bdb68d6dbd217db"
+    },
+    {
+      "bytes": 8441,
+      "path": "scripts/lf1927_inputs.py",
+      "sha256": "d2e44c0b6efd78cecc04e40862f626b9cfbd2cb97bd7d691f9648a73df6ebfd0"
+    },
+    {
+      "bytes": 25179,
+      "path": "scripts/lf1927_run.py",
+      "sha256": "301e4810a1ef9cd78c30fe548b3da36f89eea35b7366e97bd734cf83b3768d2c"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 21311,
+      "path": "scripts/cd1917_run.py",
+      "sha256": "caf8ee307e7ce86178edd2ffeac26842a2ae9c77952ee0143a98e38c50acb394"
+    },
+    {
+      "bytes": 26566,
+      "path": "scripts/dw1923_run.py",
+      "sha256": "07191ea001fcefd4deea4eb1f8b250b8ae80262479d97947a5d81bdff1939d76"
+    },
+    {
+      "bytes": 34548,
+      "path": "scripts/cd1917_search.cpp",
+      "sha256": "11c67cb8dc146f3c49e794d5f5793c5655fd101d0b619c3244d2991915278033"
+    },
+    {
+      "bytes": 16055,
+      "path": "scripts/dw1923_search.patch",
+      "sha256": "143a89c43bc0a48029eec67eaf2f98b46faf1164853cdda041b4c8fd34a09afa"
+    },
+    {
+      "bytes": 5295,
+      "path": "scripts/lw1929_search.patch",
+      "sha256": "9e1a09ad3cd9b38c4bd3e06bda2952d8d98e94316c8de9535fdf6836502a732e"
+    },
+    {
+      "bytes": 14302,
+      "path": "scripts/lw1929_global.inc",
+      "sha256": "837b87c205fbefc4dfda2fbee76a20cb5052612bf40239b9e6c1aa06b3a77789"
+    },
+    {
+      "bytes": 15103,
+      "path": "scripts/lw1929_freeze.py",
+      "sha256": "11c5767cd1be4f6c9590a289ed07345c6210cc71c581d4f1bc4269307d5d7535"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    }
+  ],
+  "draws": {
+    "bytes": 186212,
+    "path": "results/softties_1933_20261127/DRAWS.json",
+    "sha256": "8f8014cc7e96ba3897cd409f174bfd66893df67ebabc111ad86bd8b88ef272ac"
+  },
+  "g_binary": {
+    "bytes": 116784,
+    "path": "results/softties_1933_20261127/generated/lw1929_search",
+    "sha256": "8c43531488fed7cfb894d3dd02ca8a490b90eb4a700d23746c6e1e4937ef5038"
+  },
+  "g_source": {
+    "bytes": 40135,
+    "path": "results/softties_1933_20261127/generated/lw1929_search.cpp",
+    "sha256": "7632048d314823bb474dba19b6ece9b54726538c416554ed431e2319f1f4c28b"
+  },
+  "include": {
+    "bytes": 16211,
+    "path": "results/softties_1933_20261127/generated/lw1933_global.inc",
+    "sha256": "f30722964f22da2166e02301cbd658e2d3695541706d187ef6b5ee7f669cee28"
+  },
+  "intake": {
+    "bytes": 41324,
+    "path": "results/softties_1933_20261127/STAGE0.json",
+    "sha256": "0de3761906cd94c3b7855a2ddc3baed1f9ad2eeb67183991a5c84e43d8f288bd"
+  },
+  "protocol": {
+    "G": "Exact lw1929-v1 binary and traversal. Zero added ties.",
+    "GI": "Use the original exact reader with hard equality for trimmed window pairs.",
+    "GP": "All raw window pairs vote both ways; prefer more singleton partners after smallest domain. Try feasible letters by descending supporting votes, then numeric ID. No added pruning.",
+    "ambiguity": "On any first key at or below 160, seek two projected keys with the first-read cap. Recheck alternate completions of unobserved reset slots.",
+    "english": "If any Finnish case reads at or below 100, choose lowest rung, then G/GP/GI, FA/FB, R1/R2/R3. Run the same arm and rung on EN1-600 R1 plus shuffle.",
+    "eye": "After the pilot or ladder, count raw and trimmed window pairs and coverage on public ciphertext only. No plaintext or key fitting.",
+    "grading": "First key plus independent full forward, backward and decoding replay; at least 98% of the 1027 letters must match planted text. List each replay-equivalent difference.",
+    "ladder": {
+      "arms": [
+        "G",
+        "GP",
+        "GI"
+      ],
+      "cap": 300,
+      "decks": [
+        "FA-360",
+        "FB-360"
+      ],
+      "draws": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "rungs": [
+        240,
+        160,
+        100,
+        60,
+        0
+      ],
+      "stop": "After two consecutive caps per deck/draw/arm. Stop scheduling at total CPU ceiling."
+    },
+    "misplaced": "At gains below G's shared floor, shift the second endpoint +7 cells cyclically within its body for every retained pair, preserving pair count per window and overall. Use the read's cap. A read on misplaced ties disqualifies the gain.",
+    "pilot": {
+      "arms": [
+        "GP",
+        "GI"
+      ],
+      "caps": [
+        10,
+        60,
+        300
+      ],
+      "cases": [
+        [
+          "FA-360",
+          "R1",
+          240
+        ],
+        [
+          "FB-360",
+          "R1",
+          160
+        ]
+      ],
+      "closed": "If neither reads, run G once on FA-240 R3 at 300 CPU seconds and close."
+    },
+    "scope": "Opened synthetic. Reset deck withheld. All actual moved positions and reader sites supplied.",
+    "shuffle": "Step 1927 seed/rules. Run at 300 CPU seconds on every read. Re-detect ties. Any legal shuffle key disqualifies the paired read."
+  },
+  "source": {
+    "bytes": 40135,
+    "path": "results/softties_1933_20261127/generated/lw1933_search.cpp",
+    "sha256": "4f0f370772f306e63f315e14c8ddec49f345fc6f42899056a1e67eb9607d7b03"
+  },
+  "status": "FROZEN",
+  "ties": {
+    "bytes": 10910,
+    "path": "results/softties_1933_20261127/TIES.json",
+    "sha256": "8e428e97250fe5bc421dddd77fa06c6923bb392e516f4f2eb5fe1fbfe2825faf"
+  },
+  "toy_seed": 193302,
+  "toys": {
+    "bytes": 17804,
+    "path": "results/softties_1933_20261127/TOYS.json",
+    "sha256": "f7148332c9e2b06fe607966681e8852e80af5999b90de2ececdf929ea9606df2"
+  },
+  "trim": 4,
+  "trim_rule": {
+    "bytes": 728,
+    "path": "results/softties_1933_20261127/TRIM_RULE.json",
+    "sha256": "4f56b559c82b657bb6fb3247f01a994cb8a420330a08fbf167169f7bdc057283"
+  },
+  "utc": "2026-11-27T14:55:20.049+00:00",
+  "version": "lw1933-v1",
+  "wires": {
+    "EN1-600_R1_all_0": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9937,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_0/misplaced.GI.txt",
+            "sha256": "dc98cb27c110d71b4935122b0cc0de3b3ecd4bada782f619a16a48f469d94a6f",
+            "ties": 283
+          },
+          "GP": {
+            "bytes": 10850,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_0/misplaced.GP.txt",
+            "sha256": "fb13d786b29c672f430808b509cca4fa4e18434e1bec3274fc3eadbf0bba9b25",
+            "ties": 371
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7063,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_0/plant.G.txt",
+            "sha256": "8e596a7c88f6d7db76a2e57f9e4fecc5be9507cd8d27ffc3523276f7d0881a79",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9910,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_0/plant.GI.txt",
+            "sha256": "51bebf2f5e43bfa2ab8af7fb91b1fe8ecd8cd3df224999cd282b3fe3ca006ad9",
+            "ties": 283
+          },
+          "GP": {
+            "bytes": 10808,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_0/plant.GP.txt",
+            "sha256": "ab5c1007118bd553837efaf4fa6984a481155c1f5ace39f21d2d08ca0d66538e",
+            "ties": 371
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7063,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_0/shuffle.G.txt",
+            "sha256": "b7bd359d5cfcc6c795c963264886fbc7d393f188b7a7650bc9eafe168a60870e",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7063,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_0/shuffle.GI.txt",
+            "sha256": "b7bd359d5cfcc6c795c963264886fbc7d393f188b7a7650bc9eafe168a60870e",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7065,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_0/shuffle.GP.txt",
+            "sha256": "f8439ff0abaf8ff169463f7824ec5ac10f4d14a0a97936d6b80b820c6cd3d070",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 847,
+      "shuffle_seed": 194703
+    },
+    "EN1-600_R1_all_100": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9905,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_100/misplaced.GI.txt",
+            "sha256": "96f5993d7c245b91792aa554fc9fd4c74f5144709d32071597412c233648c642",
+            "ties": 283
+          },
+          "GP": {
+            "bytes": 10818,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_100/misplaced.GP.txt",
+            "sha256": "f223b32bbd7c2e6c73dbb92f68673b7f3cec9966cbb0415eef5ab5aa6f259843",
+            "ties": 371
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7031,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_100/plant.G.txt",
+            "sha256": "60c1e6278a82d28fcdeef9e9f3dc11faadf07b30e6f53b4dc75071b4346e217a",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9878,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_100/plant.GI.txt",
+            "sha256": "5214f3d48c1f198e053fa5a317d1ae328afe90690db746bc7d325ca60a297432",
+            "ties": 283
+          },
+          "GP": {
+            "bytes": 10776,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_100/plant.GP.txt",
+            "sha256": "293d7313569a25158b33a12662d97ee2d4e0dfbefd4402754f8a5842bd0ff38f",
+            "ties": 371
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7031,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_100/shuffle.G.txt",
+            "sha256": "5e4dd3df4e964dd183ab90c170de098fcbb7d659d4048c76b171f7902f8f6e46",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7031,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_100/shuffle.GI.txt",
+            "sha256": "5e4dd3df4e964dd183ab90c170de098fcbb7d659d4048c76b171f7902f8f6e46",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7033,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_100/shuffle.GP.txt",
+            "sha256": "dab06a9d4dccc6afac42610e86e4b06c07917b45098064cda8e4686b044a18f2",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 777,
+      "shuffle_seed": 194803
+    },
+    "EN1-600_R1_all_60": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9915,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_60/misplaced.GI.txt",
+            "sha256": "453051cf869c4c5f6964193a1ec7c838807a7688190769de2357caf36494afb5",
+            "ties": 283
+          },
+          "GP": {
+            "bytes": 10828,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_60/misplaced.GP.txt",
+            "sha256": "b2429c13d3ab742511bcb92a85c08bf55a6e24be5575fbcc62159317b58ae13f",
+            "ties": 371
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7041,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_60/plant.G.txt",
+            "sha256": "4e988bef46ebe3882c9464e79eccab0f0877c95d670b131cb936155254278d89",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9888,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_60/plant.GI.txt",
+            "sha256": "e21b2b06aa499dd302d6e38b7e766418ace4ec41c2481b968903e3e9eb32a55a",
+            "ties": 283
+          },
+          "GP": {
+            "bytes": 10786,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_60/plant.GP.txt",
+            "sha256": "f1f757c20f7487bfa908c900a32b3d79fe8b566e021bac79e278b6778519c39b",
+            "ties": 371
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7041,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_60/shuffle.G.txt",
+            "sha256": "1ce9c326304cf8c53c59a5ddf411098f04ea27ae6e940a5ab9d0bc4cce3e0bad",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7041,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_60/shuffle.GI.txt",
+            "sha256": "1ce9c326304cf8c53c59a5ddf411098f04ea27ae6e940a5ab9d0bc4cce3e0bad",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7043,
+            "path": "results/softties_1933_20261127/generated/wires/EN1-600_R1_all_60/shuffle.GP.txt",
+            "sha256": "59a76f97c0c7f554109737590bb8cf70ea535b246af7540319587bd8ba51f33d",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 804,
+      "shuffle_seed": 194763
+    },
+    "FA-360_R1_all_0": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9260,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_0/misplaced.GI.txt",
+            "sha256": "8cedadc6a4285c327d9cb3a08d3c66f427c37217735c327fb5e94e3fe7bd2076",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9931,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_0/misplaced.GP.txt",
+            "sha256": "dd975c37ab1a37f60f5a293faca41b55866d8f6077658a6ae4b73205292fea16",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7059,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_0/plant.G.txt",
+            "sha256": "d5b29ac179492c44da7aa0d2ac89cc85ca5d73ca549302eab22f4657fd750572",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9242,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_0/plant.GI.txt",
+            "sha256": "d8948436afe516ed20577aa7c6db9e5ac7b530b2eb9a982ccdfb7de26c2f241b",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9901,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_0/plant.GP.txt",
+            "sha256": "d18b7e55cc183a58c0911b251b62dddfd8f710c79042d78351d0643da7b948b1",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7059,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_0/shuffle.G.txt",
+            "sha256": "2ec16c4aa9245fadff738606e82ca670256ea828b10815c11b59cf6492e7ecdd",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7059,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_0/shuffle.GI.txt",
+            "sha256": "2ec16c4aa9245fadff738606e82ca670256ea828b10815c11b59cf6492e7ecdd",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7061,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_0/shuffle.GP.txt",
+            "sha256": "2b4fafc1e4bbd3912559762175e89074cd0d59b732352f3aeec7dfde282093ef",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 847,
+      "shuffle_seed": 192703
+    },
+    "FA-360_R1_all_100": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9221,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_100/misplaced.GI.txt",
+            "sha256": "3e160c78720490cda11af7de850cbe5b1a2e4cebf8d2e740a87b9c72eced313e",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9892,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_100/misplaced.GP.txt",
+            "sha256": "0ac8a90c358ec5a58b90a8d7ec1897ac45e3527b83775bc8eda98956ed2e1423",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7020,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_100/plant.G.txt",
+            "sha256": "5c065d3782ff95106567de7f9d0d69a26f32bf175c91eb3c0ac3ee19536a72ca",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9203,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_100/plant.GI.txt",
+            "sha256": "b79f9e2c0b1c80cb31e69eb2db5d2d34226347309644e92ef1415767abe88738",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9862,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_100/plant.GP.txt",
+            "sha256": "195716e56eef15ae619aa98665d9771e928633b0a91ef28c5e473d9f183b1a9c",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7020,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_100/shuffle.G.txt",
+            "sha256": "598e0524a175bd868f7eca4234e47e6ee166f27d48daab675395410b590f01af",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7020,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_100/shuffle.GI.txt",
+            "sha256": "598e0524a175bd868f7eca4234e47e6ee166f27d48daab675395410b590f01af",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7022,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_100/shuffle.GP.txt",
+            "sha256": "ac66cf8666a48035b8d8dc600d233bd79a40313fd6e3437e8c15bc70ff2082ac",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 782,
+      "shuffle_seed": 192803
+    },
+    "FA-360_R1_all_160": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9203,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_160/misplaced.GI.txt",
+            "sha256": "d142435336cd93b94dd5622f1b83698e9041e68f46c585db496385e09b65f4e4",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9874,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_160/misplaced.GP.txt",
+            "sha256": "caeece72da11d07b4233e920e3d328ef5fdcd92bf1837362ba46dd6eeae89574",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7002,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_160/plant.G.txt",
+            "sha256": "86a1b63dc624451aef3b03a0a8c5c5c9bd2d314b1418c96e437e11f136e1b35c",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9185,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_160/plant.GI.txt",
+            "sha256": "fa5a9d6cba264a56825a83fe3a681de7302dca3d6af3271eb25e17ea196d6609",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9844,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_160/plant.GP.txt",
+            "sha256": "cb31318a3e3934b207a85ba92a9d88fcaffbe81ee1877689132ff04b7557f32e",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7002,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_160/shuffle.G.txt",
+            "sha256": "6567661c4aa3588c5a51f0f89718a231cce334b59b414173a7a2b910dd9dfc83",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7002,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_160/shuffle.GI.txt",
+            "sha256": "6567661c4aa3588c5a51f0f89718a231cce334b59b414173a7a2b910dd9dfc83",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7004,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_160/shuffle.GP.txt",
+            "sha256": "cbb011296415d18516692a4079ee74d9093b3ca64a31f7f5da5f2854343e1872",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 733,
+      "shuffle_seed": 192863
+    },
+    "FA-360_R1_all_240": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9173,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_240/misplaced.GI.txt",
+            "sha256": "796724d0edf2ae40c19545c5083c9ac07cc4d253f1f7deb4dc4aaf7bb4cb56f1",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9844,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_240/misplaced.GP.txt",
+            "sha256": "956f59d101e47eb1cb8396eb1066a3a1f27b89f3158a78d842f204c329c647a5",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6972,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_240/plant.G.txt",
+            "sha256": "900abaa5fdf2d131ee3fc9d05598375e709b3d5fb59ab662818515d6323246f2",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9155,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_240/plant.GI.txt",
+            "sha256": "470307a9e6d7be637e1474ac493e15314082f275bd68a34534e991e8937f84ae",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9814,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_240/plant.GP.txt",
+            "sha256": "ba1de621a6f8a311731af4e5788cb45242ee0fc73631c54ff2a78e16db61716d",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6972,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_240/shuffle.G.txt",
+            "sha256": "3324f4a60283641770805be94763451d088ec58d2880c8de8fa1a05b3127c957",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6972,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_240/shuffle.GI.txt",
+            "sha256": "3324f4a60283641770805be94763451d088ec58d2880c8de8fa1a05b3127c957",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6974,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_240/shuffle.GP.txt",
+            "sha256": "34447b3feb2a0d96d423caf589a17ae797e5060c6d5e514d741d885473929f2b",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 682,
+      "shuffle_seed": 192943
+    },
+    "FA-360_R1_all_360": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9128,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_360/misplaced.GI.txt",
+            "sha256": "6d3fd898bb9bfbae2bd3c3fff656b2b21617d33f0b9dd0b72689275d150e5ffc",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9799,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_360/misplaced.GP.txt",
+            "sha256": "764cea093ba97e3aebe6806861dc7f357835d5b1d6f68d955d715732b7309d21",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6927,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_360/plant.G.txt",
+            "sha256": "ac1ed666a16894b63c9a6fec1b378061f1c5c9fb70252bee22d468da15ddeb75",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9110,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_360/plant.GI.txt",
+            "sha256": "12e95136e19e0b979037c51464c8b23742af815450679d945cc3dec9591ab8f2",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9769,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_360/plant.GP.txt",
+            "sha256": "715f92e5c67f17d8e81c46d341ac82c50028e58358279af6b23824e2997a174e",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6927,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_360/shuffle.G.txt",
+            "sha256": "6c4e3d00be69cbb215f79ebdde69bdf3ef4a324dcc381714ac3114e4bb39d4da",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6927,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_360/shuffle.GI.txt",
+            "sha256": "6c4e3d00be69cbb215f79ebdde69bdf3ef4a324dcc381714ac3114e4bb39d4da",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6929,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_360/shuffle.GP.txt",
+            "sha256": "adf5b79e65162380b7d10392ab91589e3efd80b5fe4623db58f2cc6749968c58",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 595,
+      "shuffle_seed": 193063
+    },
+    "FA-360_R1_all_60": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9235,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_60/misplaced.GI.txt",
+            "sha256": "a665a5d811c2d9b80ae8529e56273b58226784684ef0dffd8106f9e72ce8a87d",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9906,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_60/misplaced.GP.txt",
+            "sha256": "d45d334ad01c374faf8a87113d3681c844f791a3f83fec1690c1618145311ee8",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7034,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_60/plant.G.txt",
+            "sha256": "428013d72673fb57a71ef22dccb95f382274ddc07f9956eb20403d4a24ed16df",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9217,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_60/plant.GI.txt",
+            "sha256": "87b1c6dbab050aa8015733e64008e045e00cb7a313afd184df8c3a1123a24792",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9876,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_60/plant.GP.txt",
+            "sha256": "7fc528e9b97d570d814c485530ee84d432cbe37ea00e853297e9ac191bdd7704",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7034,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_60/shuffle.G.txt",
+            "sha256": "dbaa1ea572e54cfd0f052e9b4215c7b9fa48c2fb368e946fec4b253280e1de21",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7034,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_60/shuffle.GI.txt",
+            "sha256": "dbaa1ea572e54cfd0f052e9b4215c7b9fa48c2fb368e946fec4b253280e1de21",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7036,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R1_all_60/shuffle.GP.txt",
+            "sha256": "a189323eab7e6affa99ee822d57660edb57bb0f9e258f3933e043e76b12473b8",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 802,
+      "shuffle_seed": 192763
+    },
+    "FA-360_R2_all_0": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9260,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_0/misplaced.GI.txt",
+            "sha256": "8cedadc6a4285c327d9cb3a08d3c66f427c37217735c327fb5e94e3fe7bd2076",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9931,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_0/misplaced.GP.txt",
+            "sha256": "dd975c37ab1a37f60f5a293faca41b55866d8f6077658a6ae4b73205292fea16",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7059,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_0/plant.G.txt",
+            "sha256": "d5b29ac179492c44da7aa0d2ac89cc85ca5d73ca549302eab22f4657fd750572",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9242,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_0/plant.GI.txt",
+            "sha256": "d8948436afe516ed20577aa7c6db9e5ac7b530b2eb9a982ccdfb7de26c2f241b",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9901,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_0/plant.GP.txt",
+            "sha256": "d18b7e55cc183a58c0911b251b62dddfd8f710c79042d78351d0643da7b948b1",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7059,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_0/shuffle.G.txt",
+            "sha256": "2ec16c4aa9245fadff738606e82ca670256ea828b10815c11b59cf6492e7ecdd",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7059,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_0/shuffle.GI.txt",
+            "sha256": "2ec16c4aa9245fadff738606e82ca670256ea828b10815c11b59cf6492e7ecdd",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7061,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_0/shuffle.GP.txt",
+            "sha256": "2b4fafc1e4bbd3912559762175e89074cd0d59b732352f3aeec7dfde282093ef",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 847,
+      "shuffle_seed": 192703
+    },
+    "FA-360_R2_all_100": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9222,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_100/misplaced.GI.txt",
+            "sha256": "fdc523883da4ee7f2acee3ded49d597f85cc92643c967be517b5c9655b8c10f0",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9893,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_100/misplaced.GP.txt",
+            "sha256": "48a8041af15d9062906afb396a78ac1146be474364bc19e344a7196d958a17a5",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7021,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_100/plant.G.txt",
+            "sha256": "052b4e95eaeea66bdf82c530eb8753abeab335eccee2c541dfdb6779f596a90e",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9204,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_100/plant.GI.txt",
+            "sha256": "f387e1a7daae5bd4a0ca240cf2ff2c696a49ca20b5c7be0a1c3a8553ab4c9bda",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9863,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_100/plant.GP.txt",
+            "sha256": "7f3faa2db3f35c7d93bd55fffda9f702bf3bc44716f05a567a1a97bd1666a3fa",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7021,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_100/shuffle.G.txt",
+            "sha256": "1c84563a3459c752ba94ebe7f907e53d1b88ea73c575f549e3581701fa3b1c1e",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7021,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_100/shuffle.GI.txt",
+            "sha256": "1c84563a3459c752ba94ebe7f907e53d1b88ea73c575f549e3581701fa3b1c1e",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7023,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_100/shuffle.GP.txt",
+            "sha256": "12d30e881cb2648813e3c8555895dae159f2d4ec0fb84c76d8b5bba0a4d0df3b",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 767,
+      "shuffle_seed": 192803
+    },
+    "FA-360_R2_all_160": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9199,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_160/misplaced.GI.txt",
+            "sha256": "7ea79679acddbae7a43e81ef050a225fa8aab333450d0250cb673baadd341ea2",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9870,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_160/misplaced.GP.txt",
+            "sha256": "143fabd94c6be703b032ba9bec945349dbdc3028ef38aed3eb665840241a8d87",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6998,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_160/plant.G.txt",
+            "sha256": "7a455c23a4c8dcf580e09553845c7dc11265f76bf70649016bd6a501306f3cf0",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9181,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_160/plant.GI.txt",
+            "sha256": "fb3027ec59cf92c77b6c8f43d07905d12e18572f8442db669412b90e2158b406",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9840,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_160/plant.GP.txt",
+            "sha256": "3517e10b61d33ad9f42d7caca06d13a4b91837b5b263e01544184ba520c75ef9",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6998,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_160/shuffle.G.txt",
+            "sha256": "f701e35bf45a5b2f1146c83607fbc16d7885e1526aab3ed2cd8b9e67cea54d17",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6998,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_160/shuffle.GI.txt",
+            "sha256": "f701e35bf45a5b2f1146c83607fbc16d7885e1526aab3ed2cd8b9e67cea54d17",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7000,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_160/shuffle.GP.txt",
+            "sha256": "20928409c6e36d755451fdb440d47ae6bd256f96d240a61003dfe488d57df7de",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 722,
+      "shuffle_seed": 192863
+    },
+    "FA-360_R2_all_240": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9174,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_240/misplaced.GI.txt",
+            "sha256": "a743ff89eec733ba61b262f6a1ca7e368e92ce0edf753059b4eb47b088b073e0",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9845,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_240/misplaced.GP.txt",
+            "sha256": "5d96ff4182e02415fa455c03d851b3959df0167524083424bb6732cbc39ce374",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6973,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_240/plant.G.txt",
+            "sha256": "95d004c6a306f1a97544112b8c57a13aa6e1c5d6aef98db10a103264be96700c",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9156,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_240/plant.GI.txt",
+            "sha256": "593ca511250c947fb66e57e133b2e9fe1a6da59d88076a411d47cfd5d78ddcc1",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9815,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_240/plant.GP.txt",
+            "sha256": "462da21033aef9aaff02511cc35ed7bf4d6f40f27a5917946f2fdcbd3c2895ec",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6973,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_240/shuffle.G.txt",
+            "sha256": "c93e9990c002e459df83e3c2a949169673b72156ab3316db53de741459cf19ac",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6973,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_240/shuffle.GI.txt",
+            "sha256": "c93e9990c002e459df83e3c2a949169673b72156ab3316db53de741459cf19ac",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6975,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_240/shuffle.GP.txt",
+            "sha256": "38c1282f989e95ac0f2342fab501e5ae55e5fed80cae09d769665a122c9d613e",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 665,
+      "shuffle_seed": 192943
+    },
+    "FA-360_R2_all_360": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9128,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_360/misplaced.GI.txt",
+            "sha256": "6d3fd898bb9bfbae2bd3c3fff656b2b21617d33f0b9dd0b72689275d150e5ffc",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9799,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_360/misplaced.GP.txt",
+            "sha256": "764cea093ba97e3aebe6806861dc7f357835d5b1d6f68d955d715732b7309d21",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6927,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_360/plant.G.txt",
+            "sha256": "ac1ed666a16894b63c9a6fec1b378061f1c5c9fb70252bee22d468da15ddeb75",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9110,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_360/plant.GI.txt",
+            "sha256": "12e95136e19e0b979037c51464c8b23742af815450679d945cc3dec9591ab8f2",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9769,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_360/plant.GP.txt",
+            "sha256": "715f92e5c67f17d8e81c46d341ac82c50028e58358279af6b23824e2997a174e",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6927,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_360/shuffle.G.txt",
+            "sha256": "6c4e3d00be69cbb215f79ebdde69bdf3ef4a324dcc381714ac3114e4bb39d4da",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6927,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_360/shuffle.GI.txt",
+            "sha256": "6c4e3d00be69cbb215f79ebdde69bdf3ef4a324dcc381714ac3114e4bb39d4da",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6929,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_360/shuffle.GP.txt",
+            "sha256": "adf5b79e65162380b7d10392ab91589e3efd80b5fe4623db58f2cc6749968c58",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 595,
+      "shuffle_seed": 193063
+    },
+    "FA-360_R2_all_60": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9240,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_60/misplaced.GI.txt",
+            "sha256": "bc53d49f5bf74fcc148ed3f92bd9cf8ab7b1aa898b7bbd06faf2397fa0e624eb",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9911,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_60/misplaced.GP.txt",
+            "sha256": "c7476e9407dc43ddc73179b4575a9cf64a95de530f726de12f7238d7e5cb73b2",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7039,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_60/plant.G.txt",
+            "sha256": "4ad624d4966e38f501dc706f4d45b0ff3419bf77504240a3e156069d871da28d",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9222,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_60/plant.GI.txt",
+            "sha256": "7bc9e8b0389e11fff593457e13fa2925b406f48cee836ddac080973a68f9d510",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9881,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_60/plant.GP.txt",
+            "sha256": "4ee72edd50e3a9ed2abe936d4411b1d0112289e0c7de1e93168404b8d53dd4fe",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7039,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_60/shuffle.G.txt",
+            "sha256": "020c89d402b06f89ac9073f1246a69f0b0b7a82644563a5f404cf00bb4a4a0fb",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7039,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_60/shuffle.GI.txt",
+            "sha256": "020c89d402b06f89ac9073f1246a69f0b0b7a82644563a5f404cf00bb4a4a0fb",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7041,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R2_all_60/shuffle.GP.txt",
+            "sha256": "3f42a3a06066040170b2d7f2c02a09fb2030fbb5b5986caa41c2e945e5a4d2f5",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 802,
+      "shuffle_seed": 192763
+    },
+    "FA-360_R3_all_0": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9260,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_0/misplaced.GI.txt",
+            "sha256": "8cedadc6a4285c327d9cb3a08d3c66f427c37217735c327fb5e94e3fe7bd2076",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9931,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_0/misplaced.GP.txt",
+            "sha256": "dd975c37ab1a37f60f5a293faca41b55866d8f6077658a6ae4b73205292fea16",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7059,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_0/plant.G.txt",
+            "sha256": "d5b29ac179492c44da7aa0d2ac89cc85ca5d73ca549302eab22f4657fd750572",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9242,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_0/plant.GI.txt",
+            "sha256": "d8948436afe516ed20577aa7c6db9e5ac7b530b2eb9a982ccdfb7de26c2f241b",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9901,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_0/plant.GP.txt",
+            "sha256": "d18b7e55cc183a58c0911b251b62dddfd8f710c79042d78351d0643da7b948b1",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7059,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_0/shuffle.G.txt",
+            "sha256": "2ec16c4aa9245fadff738606e82ca670256ea828b10815c11b59cf6492e7ecdd",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7059,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_0/shuffle.GI.txt",
+            "sha256": "2ec16c4aa9245fadff738606e82ca670256ea828b10815c11b59cf6492e7ecdd",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7061,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_0/shuffle.GP.txt",
+            "sha256": "2b4fafc1e4bbd3912559762175e89074cd0d59b732352f3aeec7dfde282093ef",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 847,
+      "shuffle_seed": 192703
+    },
+    "FA-360_R3_all_100": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9225,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_100/misplaced.GI.txt",
+            "sha256": "13f5f1d7d8d046a6a4abfa83aab6d9865b87d2dafe47c2eda6264a13456eeab9",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9896,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_100/misplaced.GP.txt",
+            "sha256": "83f10b2a0d60d93b92d905d86bb5d818fba1d3e4babc864705accc33dab5ec1c",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7024,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_100/plant.G.txt",
+            "sha256": "b43b69418fb0b80da37698ebbce943dad92d57f5c7484b53453997eadd4ca321",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9207,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_100/plant.GI.txt",
+            "sha256": "b321a37b085d1c43707f0c3839fbeade72330c150b86d99ee7c4a35de5ad73e2",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9866,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_100/plant.GP.txt",
+            "sha256": "4829b238ea0c23c1d22c927c61c085130fca3a41b1a3add0f5e8f0fa70109370",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7024,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_100/shuffle.G.txt",
+            "sha256": "dd6ea10c9722b91876e112486985a2bcd245f49040f41b68fab86970c3c2a8fc",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7024,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_100/shuffle.GI.txt",
+            "sha256": "dd6ea10c9722b91876e112486985a2bcd245f49040f41b68fab86970c3c2a8fc",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7026,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_100/shuffle.GP.txt",
+            "sha256": "01c2137572d0ec8d0a4406f64862d57fbd594bdd88c31fd5f143c68ec1659f15",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 777,
+      "shuffle_seed": 192803
+    },
+    "FA-360_R3_all_160": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9201,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_160/misplaced.GI.txt",
+            "sha256": "52bb9da87a8fa88d7e9c13762008421ea9bbce9cd8f3ff36130fc197923b2882",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9872,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_160/misplaced.GP.txt",
+            "sha256": "6458a13c7f327e03647c5c475e5b2e85b77685ea802816da549bd4e1da04177c",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7000,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_160/plant.G.txt",
+            "sha256": "a0168bad6b71127c1d968e8f4e40c0859bb04d77377adc61747314376896b640",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9183,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_160/plant.GI.txt",
+            "sha256": "c772ad635d84154c6e40fbb9fa4cb7e9a70d9070300ae6fe1ca581c198d158e6",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9842,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_160/plant.GP.txt",
+            "sha256": "b190ee3fc115a9b4114c72a822b9a3036d435baa4d7515dca4d1ce0f918bc7e8",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7000,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_160/shuffle.G.txt",
+            "sha256": "98df0d4b2afcc5062bcf36e482df9eb483701d85dea0c64f5ca99596484a4475",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7000,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_160/shuffle.GI.txt",
+            "sha256": "98df0d4b2afcc5062bcf36e482df9eb483701d85dea0c64f5ca99596484a4475",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7002,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_160/shuffle.GP.txt",
+            "sha256": "4de0ce2a57fe08f5a31a66a67c93f20973f644f6a8a23ad1ed058af09ab90b7e",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 734,
+      "shuffle_seed": 192863
+    },
+    "FA-360_R3_all_240": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9180,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_240/misplaced.GI.txt",
+            "sha256": "737f8410aa0740fa4e229042f97aaf2d859228ad4c134925212cd2c0ffd7b5ae",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9851,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_240/misplaced.GP.txt",
+            "sha256": "a0000bcbc43d9316bebdda1f2ec8e00e5a739ca54cce6102fdf43eccd6f6f380",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6979,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_240/plant.G.txt",
+            "sha256": "5494140a1f67db04382f4e86b119d11b4a39ad16e7261ec41816a9387f5c1f34",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9162,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_240/plant.GI.txt",
+            "sha256": "37917d015ec3abb1b78687f446678e99907b0505b9531c411ed317138324c5ba",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9821,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_240/plant.GP.txt",
+            "sha256": "5f7ed6eb4997bff894abff1fe94130b592c5bebe46aa9a045c8ac48f8d867929",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6979,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_240/shuffle.G.txt",
+            "sha256": "c13f44765a54532a908c491c5d0c1bbac94fccf8e418ac4ed9ab589ee791069d",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6979,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_240/shuffle.GI.txt",
+            "sha256": "c13f44765a54532a908c491c5d0c1bbac94fccf8e418ac4ed9ab589ee791069d",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6981,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_240/shuffle.GP.txt",
+            "sha256": "b81338bc7fc6532f8a6708a40200aa965b9f9dc32200ae0588f728b0536a867c",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 677,
+      "shuffle_seed": 192943
+    },
+    "FA-360_R3_all_360": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9128,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_360/misplaced.GI.txt",
+            "sha256": "6d3fd898bb9bfbae2bd3c3fff656b2b21617d33f0b9dd0b72689275d150e5ffc",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9799,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_360/misplaced.GP.txt",
+            "sha256": "764cea093ba97e3aebe6806861dc7f357835d5b1d6f68d955d715732b7309d21",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6927,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_360/plant.G.txt",
+            "sha256": "ac1ed666a16894b63c9a6fec1b378061f1c5c9fb70252bee22d468da15ddeb75",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9110,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_360/plant.GI.txt",
+            "sha256": "12e95136e19e0b979037c51464c8b23742af815450679d945cc3dec9591ab8f2",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9769,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_360/plant.GP.txt",
+            "sha256": "715f92e5c67f17d8e81c46d341ac82c50028e58358279af6b23824e2997a174e",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6927,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_360/shuffle.G.txt",
+            "sha256": "6c4e3d00be69cbb215f79ebdde69bdf3ef4a324dcc381714ac3114e4bb39d4da",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6927,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_360/shuffle.GI.txt",
+            "sha256": "6c4e3d00be69cbb215f79ebdde69bdf3ef4a324dcc381714ac3114e4bb39d4da",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6929,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_360/shuffle.GP.txt",
+            "sha256": "adf5b79e65162380b7d10392ab91589e3efd80b5fe4623db58f2cc6749968c58",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 595,
+      "shuffle_seed": 193063
+    },
+    "FA-360_R3_all_60": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9237,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_60/misplaced.GI.txt",
+            "sha256": "48e90320f52af119872802e93c41927f9a6784416dc6597e120414e538afa7d8",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9908,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_60/misplaced.GP.txt",
+            "sha256": "3b83669176258b7999f2bfb9263120d33d5250216fb0e598919e17bdc69a5b9c",
+            "ties": 281
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7036,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_60/plant.G.txt",
+            "sha256": "421b34ccbbd15e998e129ee2c7c1fc6e0b386eaf59dc9cf868f3f2158c798669",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9219,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_60/plant.GI.txt",
+            "sha256": "8bb06a93c222cb5914cc7a2c20f31282661a3961f061423b10bd1a17d39a74d2",
+            "ties": 217
+          },
+          "GP": {
+            "bytes": 9878,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_60/plant.GP.txt",
+            "sha256": "4f68c27bbadd5bbc610e0b28bbcbbfee51ec0e3f721db3164ecb79f0f1823c56",
+            "ties": 281
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7036,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_60/shuffle.G.txt",
+            "sha256": "af7a586a4f8db7b15ebd45fd30401d100501fe9adbbf15dafbd6f311f2fc9d4c",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7036,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_60/shuffle.GI.txt",
+            "sha256": "af7a586a4f8db7b15ebd45fd30401d100501fe9adbbf15dafbd6f311f2fc9d4c",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7038,
+            "path": "results/softties_1933_20261127/generated/wires/FA-360_R3_all_60/shuffle.GP.txt",
+            "sha256": "3dd99a236d71561d7fadc0cc5c307032bf620724bb9c0ce45a38fbae5093eedb",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 805,
+      "shuffle_seed": 192763
+    },
+    "FB-360_R1_all_0": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9664,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_0/misplaced.GI.txt",
+            "sha256": "87dbe1810a77ac93fa5b303caa6d9875637074c90ae2e303c08d195cfec894a8",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10416,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_0/misplaced.GP.txt",
+            "sha256": "e6117673bb7f724ee9f8029471d2b083a0e578787a1a1b76f253162f38f224e0",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7068,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_0/plant.G.txt",
+            "sha256": "e931cc6fa9e2c5a2c8f010e3364f677f17a7ecdc85c36e0f0172a529f5cca608",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9640,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_0/plant.GI.txt",
+            "sha256": "e286b7dfde045cc9bfa31cd1ba977d302ae7931702883cfd70ee2f30ce62c808",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10383,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_0/plant.GP.txt",
+            "sha256": "27cd5d51f0e5b3bb3e18248fc8471b09ee6a1d723786a6445713d82896c5acf1",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7068,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_0/shuffle.G.txt",
+            "sha256": "9b0aefc9d6e3a600b69be0d445b7580ee4264460801dea983041cdd62c78f5ca",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7068,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_0/shuffle.GI.txt",
+            "sha256": "9b0aefc9d6e3a600b69be0d445b7580ee4264460801dea983041cdd62c78f5ca",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7070,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_0/shuffle.GP.txt",
+            "sha256": "df25f297e69cae0c880a214cef953edc2c1306e326576160c5e1e36c11f72ab4",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 847,
+      "shuffle_seed": 193703
+    },
+    "FB-360_R1_all_100": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9623,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_100/misplaced.GI.txt",
+            "sha256": "ebde7b46c28c9dbb8049aed78e028a532e569b8cca074e0826426a94903ae242",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10375,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_100/misplaced.GP.txt",
+            "sha256": "b38cc0f54a20a0e2b4047dd6f108df560756797c6b17c6f52915a2d6bc6e9750",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7027,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_100/plant.G.txt",
+            "sha256": "77335aad3d3e426e136daab1dad884cf19c613a509c7aa882d6f47968de81e12",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9599,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_100/plant.GI.txt",
+            "sha256": "64d262fa7a9405da854bc6427f4b049feb92e6384696807498be18f45febdc6e",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10342,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_100/plant.GP.txt",
+            "sha256": "cec0b31585152902a73927d8bdcf49e29117fc4b477df7b74364c80a9f6ba969",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7027,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_100/shuffle.G.txt",
+            "sha256": "a858f00bf0e72641ad1ffcb6e6aa96aaf29bd15d576958d88539a9d21e59dfd4",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7027,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_100/shuffle.GI.txt",
+            "sha256": "a858f00bf0e72641ad1ffcb6e6aa96aaf29bd15d576958d88539a9d21e59dfd4",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7029,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_100/shuffle.GP.txt",
+            "sha256": "2cda056f14a6e5fb929f30c55318244704bae4639c9760e1625cc52f50fdfd56",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 777,
+      "shuffle_seed": 193803
+    },
+    "FB-360_R1_all_160": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9598,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_160/misplaced.GI.txt",
+            "sha256": "ac6d52c0088ea83c85d26189f56ca8f6b266d919e87bce6c13fc67692349ff2d",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10350,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_160/misplaced.GP.txt",
+            "sha256": "7c0b3edec08738b4c1d543e0e2defc9059765902fad499a7dd3525bddfeca943",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7002,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_160/plant.G.txt",
+            "sha256": "aa81637a888b857ae319605539310734e6cef7364561f2240b7797be44ce2f59",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9574,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_160/plant.GI.txt",
+            "sha256": "1dc9ae626cb652eaefb58169fa8e369e3b9cc6f55abc86d84a3ac866b2354e7d",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10317,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_160/plant.GP.txt",
+            "sha256": "f8ef83ba5e0058a83f708c014a3f33e6f94033ebd3fc1fada9a2d87b95f8ea03",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7002,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_160/shuffle.G.txt",
+            "sha256": "158b071fa8e1f86e4f1e1d0ac7969f57d202c1b26a692c86a863ad38c16841df",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7002,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_160/shuffle.GI.txt",
+            "sha256": "158b071fa8e1f86e4f1e1d0ac7969f57d202c1b26a692c86a863ad38c16841df",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7004,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_160/shuffle.GP.txt",
+            "sha256": "36617df92705f6178a625c72f565a48096b4960b8f484ddbe05ab099f28b7192",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 723,
+      "shuffle_seed": 193863
+    },
+    "FB-360_R1_all_240": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9572,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_240/misplaced.GI.txt",
+            "sha256": "b9190f06cdd651b7ad9ac14b4e41ed9328e2354ba3b266ab2b199e615637b80a",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10324,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_240/misplaced.GP.txt",
+            "sha256": "bbf150271639dd27d41286e495935f7e3189e9445ee0dc9a7ba525b3163053b7",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6976,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_240/plant.G.txt",
+            "sha256": "a99d3f74e7aaf861facb9d286642457b7d0ab13489a6f91d55a921776ab15a00",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9548,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_240/plant.GI.txt",
+            "sha256": "90dcd905017cda6212066142bc502cf67a279cc195494b469891f30efa73d62e",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10291,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_240/plant.GP.txt",
+            "sha256": "5932ee92bc7672298885db36a17ca43110d83c5264e22d8f0722ba5f8afe5b36",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6976,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_240/shuffle.G.txt",
+            "sha256": "7137fc5b084c5144cf2fb28406e3073ab04c298563c17fee046d72106f17e380",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6976,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_240/shuffle.GI.txt",
+            "sha256": "7137fc5b084c5144cf2fb28406e3073ab04c298563c17fee046d72106f17e380",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6978,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_240/shuffle.GP.txt",
+            "sha256": "ebf4e94539192372df865359e96811586de36845b26766eaca6f7e977b49ae72",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 669,
+      "shuffle_seed": 193943
+    },
+    "FB-360_R1_all_360": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9534,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_360/misplaced.GI.txt",
+            "sha256": "5cc0f35afb2556a94bf2aaace961c0c198cf991b223451a0fa6728c69cdcf2b4",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10286,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_360/misplaced.GP.txt",
+            "sha256": "b1cbe3c65b9586d245194bc38e35f709c7a43164416afa648853639158cdbb08",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6938,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_360/plant.G.txt",
+            "sha256": "5c4ae5a385f809ef88e90736c77eebb0cae643d9d4865d614b52d2bf5cbea3bd",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9510,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_360/plant.GI.txt",
+            "sha256": "12c44ae2f987160f39c7e2d77ffb24ae900dcb2c6ca2b637d042dba9d558ca3a",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10253,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_360/plant.GP.txt",
+            "sha256": "ed56f450412a4a1b5badcb42491eeefde09a31bd0d3aaaec69e1fe0e8e061298",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6938,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_360/shuffle.G.txt",
+            "sha256": "1167ebc85f8e28341c8bc04bd4c6c909b0dd9bccdf6d641960028d49e37f12e8",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6938,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_360/shuffle.GI.txt",
+            "sha256": "1167ebc85f8e28341c8bc04bd4c6c909b0dd9bccdf6d641960028d49e37f12e8",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6940,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_360/shuffle.GP.txt",
+            "sha256": "20ad407b8813a6c5fcfb61ef5c9ea1f56a5a6ce79b7eeca015ffb67f01820d82",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 586,
+      "shuffle_seed": 194063
+    },
+    "FB-360_R1_all_60": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9641,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_60/misplaced.GI.txt",
+            "sha256": "cf16f2aa870a0115ba2306ae8dbebb3f120127cafb74c1db1ea1bdc0182147e4",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10393,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_60/misplaced.GP.txt",
+            "sha256": "f80c0388439528d00cf4dfd314732ade59212c68dec80a1765f3e74068dae355",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7045,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_60/plant.G.txt",
+            "sha256": "6c212e4fbedb2fffc09929c8193b40fce0ffa434f9be62ed87b720a68302bca0",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9617,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_60/plant.GI.txt",
+            "sha256": "032d32fd4455d223128d49afef33ae009fad10d3878fc194adc6621f860b98ed",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10360,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_60/plant.GP.txt",
+            "sha256": "00d8140ac2862eadea4c5e435df34cacd77c2fdab90d7177a0cb80b7049106fa",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7045,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_60/shuffle.G.txt",
+            "sha256": "8ae872484c8564f34ffb63f038c5629c685ab734beeb24f212ed840e9c6ae537",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7045,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_60/shuffle.GI.txt",
+            "sha256": "8ae872484c8564f34ffb63f038c5629c685ab734beeb24f212ed840e9c6ae537",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7047,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R1_all_60/shuffle.GP.txt",
+            "sha256": "d92b656343b52a9f4b5ecf08b514c85983786562eda3ca13765585e5ef4086b4",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 808,
+      "shuffle_seed": 193763
+    },
+    "FB-360_R2_all_0": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9664,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_0/misplaced.GI.txt",
+            "sha256": "87dbe1810a77ac93fa5b303caa6d9875637074c90ae2e303c08d195cfec894a8",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10416,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_0/misplaced.GP.txt",
+            "sha256": "e6117673bb7f724ee9f8029471d2b083a0e578787a1a1b76f253162f38f224e0",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7068,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_0/plant.G.txt",
+            "sha256": "e931cc6fa9e2c5a2c8f010e3364f677f17a7ecdc85c36e0f0172a529f5cca608",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9640,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_0/plant.GI.txt",
+            "sha256": "e286b7dfde045cc9bfa31cd1ba977d302ae7931702883cfd70ee2f30ce62c808",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10383,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_0/plant.GP.txt",
+            "sha256": "27cd5d51f0e5b3bb3e18248fc8471b09ee6a1d723786a6445713d82896c5acf1",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7068,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_0/shuffle.G.txt",
+            "sha256": "9b0aefc9d6e3a600b69be0d445b7580ee4264460801dea983041cdd62c78f5ca",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7068,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_0/shuffle.GI.txt",
+            "sha256": "9b0aefc9d6e3a600b69be0d445b7580ee4264460801dea983041cdd62c78f5ca",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7070,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_0/shuffle.GP.txt",
+            "sha256": "df25f297e69cae0c880a214cef953edc2c1306e326576160c5e1e36c11f72ab4",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 847,
+      "shuffle_seed": 193703
+    },
+    "FB-360_R2_all_100": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9627,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_100/misplaced.GI.txt",
+            "sha256": "f9840eb6d43e4fa7592c1ae83de8fdd30896d802a698e3a7e600456562376c7e",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10379,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_100/misplaced.GP.txt",
+            "sha256": "29cb4908a705813b7e5b87426c80d94a055fca17edfa0212abe8a6083536a52a",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7031,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_100/plant.G.txt",
+            "sha256": "114d310e24bb61f4e1f60eed7dc5f71bcd79216e458b3265cbf2bada2b91de9c",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9603,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_100/plant.GI.txt",
+            "sha256": "c1787fcb3bcc3a5247448c214cf037a7f8c46630726be9af900a928752a6983e",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10346,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_100/plant.GP.txt",
+            "sha256": "552eef3380d81d20d961b5883d667f2a7a0a6253e4b8823479f168c602d8ff83",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7031,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_100/shuffle.G.txt",
+            "sha256": "09186f380d1ef9d3c18979c61b9393a8146ab535251438f10911f7ad3b8a72ab",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7031,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_100/shuffle.GI.txt",
+            "sha256": "09186f380d1ef9d3c18979c61b9393a8146ab535251438f10911f7ad3b8a72ab",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7033,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_100/shuffle.GP.txt",
+            "sha256": "f52a69a97fc6b81e5d6ce0d61631e2151003bb055520d86cb1ae67ae909f039d",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 771,
+      "shuffle_seed": 193803
+    },
+    "FB-360_R2_all_160": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9607,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_160/misplaced.GI.txt",
+            "sha256": "4f6e20bbd0b27383cc069bfcf28d79ed162a8aa22804a9a9463f7d2c3336f1da",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10359,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_160/misplaced.GP.txt",
+            "sha256": "da1778f2f867a7f3d4f421526a53efd6797228bae7a39bba45f1e554cc19b986",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7011,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_160/plant.G.txt",
+            "sha256": "4356c63cbdc273ea4b11a224ddce2cf77826a4f89fc7e1dae5f786e6ac4d303b",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9583,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_160/plant.GI.txt",
+            "sha256": "3aad5631f7da255ca29a09375258c1df9fee7b1dc62b6ccba2917d2057d2be5c",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10326,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_160/plant.GP.txt",
+            "sha256": "0a5727d8cf9aa737a026ac15ed1c1225cbdc8d5307880055560623da22ac5ee8",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7011,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_160/shuffle.G.txt",
+            "sha256": "b026e9b0cbfb40b03d551fd25797d9225429b78f28c810c205e6a77d2c49ee1f",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7011,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_160/shuffle.GI.txt",
+            "sha256": "b026e9b0cbfb40b03d551fd25797d9225429b78f28c810c205e6a77d2c49ee1f",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7013,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_160/shuffle.GP.txt",
+            "sha256": "22d4b80c1f1b5ebc5a6c421809165c6815a0ba8b91f185369eabd47609f45a72",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 729,
+      "shuffle_seed": 193863
+    },
+    "FB-360_R2_all_240": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9575,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_240/misplaced.GI.txt",
+            "sha256": "d541f8177eaddf05f1fab9bc485d6377098f4ec654ca0c1cce4344547058476c",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10327,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_240/misplaced.GP.txt",
+            "sha256": "86d4a6790e0cd42e5d0b50f8b63e5b100e137933adcfbf14c12fd6a4c9548199",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6979,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_240/plant.G.txt",
+            "sha256": "3f00b307e9d7d0b618d16a55ab987fd837f0ccdefb52e0128434ac66b133b102",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9551,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_240/plant.GI.txt",
+            "sha256": "570896e5a5c4233fbcbabe445f11e1f8531cd92e7a4a0a9124fa3a8ad3f85072",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10294,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_240/plant.GP.txt",
+            "sha256": "c35d3e6a315c1e6d2ba6d8534e41b14a318345f383ca8e22cd568436cf70b4e4",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6979,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_240/shuffle.G.txt",
+            "sha256": "4896d7355376a8952c12d422d5e752332ef903cfabce047905e854db127f18f3",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6979,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_240/shuffle.GI.txt",
+            "sha256": "4896d7355376a8952c12d422d5e752332ef903cfabce047905e854db127f18f3",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6981,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_240/shuffle.GP.txt",
+            "sha256": "306784105acbaf9de6548bab39f44d6ae844afec49453f6205c321b24188e127",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 667,
+      "shuffle_seed": 193943
+    },
+    "FB-360_R2_all_360": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9534,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_360/misplaced.GI.txt",
+            "sha256": "5cc0f35afb2556a94bf2aaace961c0c198cf991b223451a0fa6728c69cdcf2b4",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10286,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_360/misplaced.GP.txt",
+            "sha256": "b1cbe3c65b9586d245194bc38e35f709c7a43164416afa648853639158cdbb08",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6938,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_360/plant.G.txt",
+            "sha256": "5c4ae5a385f809ef88e90736c77eebb0cae643d9d4865d614b52d2bf5cbea3bd",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9510,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_360/plant.GI.txt",
+            "sha256": "12c44ae2f987160f39c7e2d77ffb24ae900dcb2c6ca2b637d042dba9d558ca3a",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10253,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_360/plant.GP.txt",
+            "sha256": "ed56f450412a4a1b5badcb42491eeefde09a31bd0d3aaaec69e1fe0e8e061298",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6938,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_360/shuffle.G.txt",
+            "sha256": "1167ebc85f8e28341c8bc04bd4c6c909b0dd9bccdf6d641960028d49e37f12e8",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6938,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_360/shuffle.GI.txt",
+            "sha256": "1167ebc85f8e28341c8bc04bd4c6c909b0dd9bccdf6d641960028d49e37f12e8",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6940,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_360/shuffle.GP.txt",
+            "sha256": "20ad407b8813a6c5fcfb61ef5c9ea1f56a5a6ce79b7eeca015ffb67f01820d82",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 586,
+      "shuffle_seed": 194063
+    },
+    "FB-360_R2_all_60": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9644,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_60/misplaced.GI.txt",
+            "sha256": "185364289b72c16a9b88184e6536be8ca5cc4000aa6bb73eff68099d4d9a9fc1",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10396,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_60/misplaced.GP.txt",
+            "sha256": "c542059e0576e5f0311898835b1b929ec8b9f9d359fae2bf0e9a353ace543706",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7048,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_60/plant.G.txt",
+            "sha256": "95556111af05a71140acff307add123e053e309a7b8cf9e84d4bedbd1324da90",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9620,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_60/plant.GI.txt",
+            "sha256": "3951aad9b03c8887898caddddd50ef5fc7d5059f128f6ada428754ac8ed86779",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10363,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_60/plant.GP.txt",
+            "sha256": "c75c96d9884231c7d6d979be007e0793e934c7cfd6079a0b1654718cd6acfe77",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7048,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_60/shuffle.G.txt",
+            "sha256": "73f13f076ada20a3c9edfb963a369295adb41c5090083f07aefa17a0cb8dbf17",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7048,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_60/shuffle.GI.txt",
+            "sha256": "73f13f076ada20a3c9edfb963a369295adb41c5090083f07aefa17a0cb8dbf17",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7050,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R2_all_60/shuffle.GP.txt",
+            "sha256": "8a1f91a20ac571036d14128217ec6ffc8afb28e498d231843cbcedc1ae36023b",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 802,
+      "shuffle_seed": 193763
+    },
+    "FB-360_R3_all_0": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9664,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_0/misplaced.GI.txt",
+            "sha256": "87dbe1810a77ac93fa5b303caa6d9875637074c90ae2e303c08d195cfec894a8",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10416,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_0/misplaced.GP.txt",
+            "sha256": "e6117673bb7f724ee9f8029471d2b083a0e578787a1a1b76f253162f38f224e0",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7068,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_0/plant.G.txt",
+            "sha256": "e931cc6fa9e2c5a2c8f010e3364f677f17a7ecdc85c36e0f0172a529f5cca608",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9640,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_0/plant.GI.txt",
+            "sha256": "e286b7dfde045cc9bfa31cd1ba977d302ae7931702883cfd70ee2f30ce62c808",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10383,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_0/plant.GP.txt",
+            "sha256": "27cd5d51f0e5b3bb3e18248fc8471b09ee6a1d723786a6445713d82896c5acf1",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7068,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_0/shuffle.G.txt",
+            "sha256": "9b0aefc9d6e3a600b69be0d445b7580ee4264460801dea983041cdd62c78f5ca",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7068,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_0/shuffle.GI.txt",
+            "sha256": "9b0aefc9d6e3a600b69be0d445b7580ee4264460801dea983041cdd62c78f5ca",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7070,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_0/shuffle.GP.txt",
+            "sha256": "df25f297e69cae0c880a214cef953edc2c1306e326576160c5e1e36c11f72ab4",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 847,
+      "shuffle_seed": 193703
+    },
+    "FB-360_R3_all_100": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9632,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_100/misplaced.GI.txt",
+            "sha256": "813a5b00489391eab230ee717c382f4495dc6482e575a2241b5d643f4e4c72d1",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10384,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_100/misplaced.GP.txt",
+            "sha256": "70e53e764e6c2fc6c1d2a4678bc0818bdab0c1208cfe0e6bf570e507b7bd532c",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7036,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_100/plant.G.txt",
+            "sha256": "10fe18d388825f90f0a37b12460bd10f9783237247889f73ff0040e3a0e47799",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9608,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_100/plant.GI.txt",
+            "sha256": "07f78c17e5c19de8ae0d90b01cb670e19faab5507e2fff28e3b79ec484b8d96b",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10351,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_100/plant.GP.txt",
+            "sha256": "b020b82f26a2764202bb3dd11ce980c65598fea68359e852547451585b8e29cd",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7036,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_100/shuffle.G.txt",
+            "sha256": "91e7402ac55fbc678b93c4fc1fe250a138da48666874cd3d1c28c0a6262e5669",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7036,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_100/shuffle.GI.txt",
+            "sha256": "91e7402ac55fbc678b93c4fc1fe250a138da48666874cd3d1c28c0a6262e5669",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7038,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_100/shuffle.GP.txt",
+            "sha256": "63ffd31a0be6f7b82ac91ac213d2485fc4962dd33315e171801c72062f562dfa",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 787,
+      "shuffle_seed": 193803
+    },
+    "FB-360_R3_all_160": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9607,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_160/misplaced.GI.txt",
+            "sha256": "0bf9d04b4740cd6db78601b626ee69502516f6140dfd202e13240ff0c7150c14",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10359,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_160/misplaced.GP.txt",
+            "sha256": "31570c668bd79f0c35dea3a01a8d4ac213318effda6014cdf833cedef335a5d8",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7011,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_160/plant.G.txt",
+            "sha256": "7d2ece584078bdce6af8845ebd3fb63d6a810b6b43fde0019bb80f83556a9f9f",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9583,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_160/plant.GI.txt",
+            "sha256": "15ab38e07ae4a4a092e3d1761d70461a9c4993ee95806086105d3dd33d8cb8b7",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10326,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_160/plant.GP.txt",
+            "sha256": "dffd9c9365e8d8a340cf73333950716a9552fbb215f8b028d3e4a67d8809c6cb",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7011,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_160/shuffle.G.txt",
+            "sha256": "2ce9ec4bbae2f03d6f8ebddc9fb200212e367b90f9e43c6ba4bd812263d0906d",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7011,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_160/shuffle.GI.txt",
+            "sha256": "2ce9ec4bbae2f03d6f8ebddc9fb200212e367b90f9e43c6ba4bd812263d0906d",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7013,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_160/shuffle.GP.txt",
+            "sha256": "11df9785a7fa71d30929bf3bab5538ffc0b7e449d15608559627f4f380520dcd",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 740,
+      "shuffle_seed": 193863
+    },
+    "FB-360_R3_all_240": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9583,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_240/misplaced.GI.txt",
+            "sha256": "e66a314d7ee3c692786a7e1a7b94c249d7bc1c6b5deb2a6429735715a8530a4a",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10335,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_240/misplaced.GP.txt",
+            "sha256": "f4940f4f33a6b28908b7f509c19c6abf878e044f4c4654a7dd54cd3413ea0596",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6987,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_240/plant.G.txt",
+            "sha256": "52e1fd4c2cbca8515d216b5a91d49513d7b550c5a512eaa6cdbb79e7a6283721",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9559,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_240/plant.GI.txt",
+            "sha256": "9a5697098d23ffcd00d315c8b276da4961e9b03822e367666fba76c110b2b531",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10302,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_240/plant.GP.txt",
+            "sha256": "d91d6d87437c9a4a3565379bc725480d220e84bca4715efebed5dbd20fc93c58",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6987,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_240/shuffle.G.txt",
+            "sha256": "e39fef2cc35ac640fbd09cac20957cc3637831bef2118b6538fd2c746f8c0efe",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6987,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_240/shuffle.GI.txt",
+            "sha256": "e39fef2cc35ac640fbd09cac20957cc3637831bef2118b6538fd2c746f8c0efe",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6989,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_240/shuffle.GP.txt",
+            "sha256": "659f6bf7a47d958d57245a61488522d6330c3d18a978f23b247fa322c6679089",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 669,
+      "shuffle_seed": 193943
+    },
+    "FB-360_R3_all_360": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9534,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_360/misplaced.GI.txt",
+            "sha256": "5cc0f35afb2556a94bf2aaace961c0c198cf991b223451a0fa6728c69cdcf2b4",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10286,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_360/misplaced.GP.txt",
+            "sha256": "b1cbe3c65b9586d245194bc38e35f709c7a43164416afa648853639158cdbb08",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 6938,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_360/plant.G.txt",
+            "sha256": "5c4ae5a385f809ef88e90736c77eebb0cae643d9d4865d614b52d2bf5cbea3bd",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9510,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_360/plant.GI.txt",
+            "sha256": "12c44ae2f987160f39c7e2d77ffb24ae900dcb2c6ca2b637d042dba9d558ca3a",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10253,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_360/plant.GP.txt",
+            "sha256": "ed56f450412a4a1b5badcb42491eeefde09a31bd0d3aaaec69e1fe0e8e061298",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6938,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_360/shuffle.G.txt",
+            "sha256": "1167ebc85f8e28341c8bc04bd4c6c909b0dd9bccdf6d641960028d49e37f12e8",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 6938,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_360/shuffle.GI.txt",
+            "sha256": "1167ebc85f8e28341c8bc04bd4c6c909b0dd9bccdf6d641960028d49e37f12e8",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 6940,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_360/shuffle.GP.txt",
+            "sha256": "20ad407b8813a6c5fcfb61ef5c9ea1f56a5a6ce79b7eeca015ffb67f01820d82",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 586,
+      "shuffle_seed": 194063
+    },
+    "FB-360_R3_all_60": {
+      "files": {
+        "misplaced": {
+          "GI": {
+            "bytes": 9643,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_60/misplaced.GI.txt",
+            "sha256": "10460330b68ef761c1c7b11be39ef5e1cd7c35dc5ec3670b6972ae1b4c1e1a74",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10395,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_60/misplaced.GP.txt",
+            "sha256": "670086e016d7029183705db3cc2f1ae4c26f797266306d6f546e7af0a834bca2",
+            "ties": 328
+          }
+        },
+        "plant": {
+          "G": {
+            "bytes": 7047,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_60/plant.G.txt",
+            "sha256": "a09dba596b21fd11c1a5cac054192c5e6a8c94d5843b7992383b06fcbbc57680",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 9619,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_60/plant.GI.txt",
+            "sha256": "0aa70844ba5624343b56e55683c2cbfd38514a5d6f6d928f58ed401ac349de12",
+            "ties": 256
+          },
+          "GP": {
+            "bytes": 10362,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_60/plant.GP.txt",
+            "sha256": "f354c6211378649407093a0b85c59b919846c67766c08ea57e94ea7c815bc20d",
+            "ties": 328
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7047,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_60/shuffle.G.txt",
+            "sha256": "6d26eaf267abddedd29ee1cd047f77787014f06977ca3a81e484de395bbd024f",
+            "ties": 0
+          },
+          "GI": {
+            "bytes": 7047,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_60/shuffle.GI.txt",
+            "sha256": "6d26eaf267abddedd29ee1cd047f77787014f06977ca3a81e484de395bbd024f",
+            "ties": 0
+          },
+          "GP": {
+            "bytes": 7049,
+            "path": "results/softties_1933_20261127/generated/wires/FB-360_R3_all_60/shuffle.GP.txt",
+            "sha256": "991287b71a3b3befff6f7c61e9de82e85b682abbefbfd5fb1c2b0d4b13d5c640",
+            "ties": 0
+          }
+        }
+      },
+      "shuffle_changed": 811,
+      "shuffle_seed": 193763
+    }
+  }
+}
