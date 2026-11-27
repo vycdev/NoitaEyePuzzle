@@ -1,0 +1,36 @@
+{
+  "accounting": {
+    "applies_to": "First prototype call, capped at 90 wall seconds in CP-SAT, plus quick local smoke checks.",
+    "unmetered_cpu_allowance_seconds": 105
+  },
+  "geometry_development": [
+    {
+      "arm": "seam profile first construction",
+      "cpu_seconds": null,
+      "status": "pre-pilot adapter correction for the OR-Tools domain iterator"
+    },
+    {
+      "arm": "seam full detector-list generation",
+      "cpu_seconds": 388.49,
+      "status": "UNKNOWN during refinement that attempted to remove all extras"
+    },
+    {
+      "arm": "W4 full detector-list generation",
+      "cpu_seconds": 155.58,
+      "status": "refinement stopped after 108 distinct extra windows"
+    }
+  ],
+  "practice_geometry_decision": "The frozen pilots required all 18 nominated maximal windows at their exact starts and widths, recorded extras, and used no glyphs from the Eyes.",
+  "raw_eye_reads": 0,
+  "runtime": {
+    "machine": "arm64",
+    "ortools": "9.15.6755",
+    "python": "3.12.15"
+  },
+  "voice_toys": {
+    "local_transition_charts": 13778,
+    "small_independent_cycle_censuses": 20,
+    "status": "PASS",
+    "synthetic_message_roundtrips": 30
+  }
+}
