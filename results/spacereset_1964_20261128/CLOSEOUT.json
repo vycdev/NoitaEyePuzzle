@@ -1,6 +1,5 @@
 {
   "awake_seconds": 1123.254,
-  "freeze_commit": "e357881c4",
   "ignored_artifacts": {
     "bytes": 949421,
     "directory": "results/spacereset_1964_20261128/generated",
@@ -144,6 +143,7 @@
     "purpose": "Retain the small synthetic input, known-answer and witness files and per-case checkpoints for replay.",
     "removed": 0
   },
+  "local_freeze_commit_before_solving": "e357881c4",
   "raw_eye_reads": 1,
   "replay": {
     "commands": [
@@ -153,7 +153,7 @@
     ],
     "environment": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 TMPDIR=\"$PWD/results/spacereset_1964_20261128/generated\"",
     "expectation": "Synthetic input and answer digests depend on the frozen seeds and source pins. CPU timings can vary.",
-    "setup": "Use a fresh disposable checkout at the freeze commit. In that checkout create the ignored generated directory. Refresh START.json with the current start_utc and measured_awake_anchor (clock_gettime(CLOCK_UPTIME_RAW)). Remove only RULE.json, STAGE0_START.json and STAGE0.json from that disposable checkout before recreating the freeze.",
+    "setup": "Use a fresh disposable checkout at the published commit titled \u201cFreeze Noita space-reset segmentation and controls\u201d. In that checkout create the ignored generated directory. Refresh START.json with the current start_utc and measured_awake_anchor (clock_gettime(CLOCK_UPTIME_RAW)). Remove only RULE.json, STAGE0_START.json and STAGE0.json from that disposable checkout before recreating the freeze.",
     "template": "Verify step 1961 template digest. Rebuild with its frozen generator if the cached template is absent."
   },
   "stage4": "SKIPPED_BY_RULE",
