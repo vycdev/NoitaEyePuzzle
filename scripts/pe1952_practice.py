@@ -146,32 +146,38 @@ def freeze():
         "1951/holdout": historical_seeds(earlier_holdout["holdout"]),
         "1951/analysis": [earlier_holdout["bootstrap"], earlier_holdout["shuffle"]],
     }
-    old_plan = read(OUT / "SEEDS.json")
-    logged["step1952/unopened or retired base"] = [
-        *historical_seeds(old_plan["validation"] + old_plan["pilot"]),
-        old_plan["predictive"], old_plan["eye_null"]]
-    cohorts = {"validation": specs("planted/validation", DEV), "pilot": specs("planted/pilot", PILOT)}
-    extras = {"predictive": seed("planted/predictive"), "eye_null": seed("planted/eye/nulls")}
+    for prior in ("SEEDS", "PLANTED_SEEDS"):
+        old_plan = read(OUT / f"{prior}.json")
+        logged[prior] = [*historical_seeds(old_plan["validation"] + old_plan["pilot"]),
+                         old_plan["predictive"], old_plan["eye_null"]]
+    cohorts = {"validation": specs("disjoint/validation", DEV),
+               "pilot": specs("disjoint/pilot", PILOT)}
+    extras = {"predictive": seed("disjoint/predictive"), "eye_null": seed("disjoint/eye/nulls")}
     fresh = [*historical_seeds(cohorts["validation"] + cohorts["pilot"]), *extras.values()]
     assert len(set(fresh)) == len(fresh)
     assert all(not set(fresh).intersection(values) for values in logged.values())
-    write(OUT / "PLANTED_SEEDS.json",
+    write(OUT / "DISJOINT_SEEDS.json",
           dict(**cohorts, **extras, compared={k: len(v) for k, v in logged.items()}))
     detector = ROOT / "scripts/pe1952_detector.py"
-    assert pin(detector) == next(p for p in read(OUT / "FREEZE.json")["code"]
-                                 if p["path"] == str(detector.relative_to(ROOT)))
+    predecessor = next(p for p in read(OUT / "PLANTED_FREEZE.json")["code"]
+                       if p["path"] == str(detector.relative_to(ROOT)))
     paths = [FRAME_PATH, GEOMETRY_PATH, LOWFLOOR, TRIM_PATH, ROOT / old.FREEZE,
-             HISTORY / "rh1951_SOURCES.json", OUT / "PLANTED_SEEDS.json", OUT / "STAGE1.json"]
+             HISTORY / "rh1951_SOURCES.json", OUT / "DISJOINT_SEEDS.json",
+             OUT / "STAGE1.json", OUT / "PLANTED_STAGE1.json"]
     scripts = ("pe1952_detector", "pe1952_practice", "cz1759_model", "rt1948_run",
                "rh1951_sources", "rh1951_run", "rx1946_panels", "se1944_practice",
                "ra1941_model", "el1774_model", "nj1775_model", "fm1577_common",
                "ft1578_runtime", "ls1748_data", "nj1775_run")
-    write(OUT / "PLANTED_FREEZE.json", dict(
+    write(OUT / "DISJOINT_FREEZE.json", dict(
         version=VERSION, anchor="Exact 1929/1933 signature_hits guards including opening cuts, "
         "three repeated positions, left maximality and the cap on literal agreement. No additional anchor.",
         minimum=MINIMUM, trim=TRIM, offsets=[-MAX_OFFSET, MAX_OFFSET],
-        link="Consecutive trimmed anchors on one pair/offset. Positive trimmed gap and no bijection "
-        "over both anchors plus the gap. Record the raw signed gap separately. Retain empty intersections.",
+        link="Consecutive anchors on one pair/offset with at least one intervening untrimmed clock. "
+        "No bijection across both trimmed flanks and the interval between them. Report both gap "
+        "lengths. The statistic and truth audit use trimmed endpoints. Retain empty intersections.",
+        correction=dict(predecessor=predecessor, reason="Trimming previously created apparent gaps "
+                        "between overlapping or abutting raw windows. This violates the requested "
+                        "separation by a break. Keep the same anchor minimum and trim."),
         truth="On all validation related-deck links compare the observed survivor set on the shared "
         "domain to equality of true relative images at the two gap boundaries. Require >=95% pooled "
         "with some shared-domain support. Record full flank chart and planted alignment "
@@ -373,11 +379,11 @@ def truth_pass(counts):
 def stage1():
     freeze()
     examples = toys()
-    rows = sample(read(OUT / "PLANTED_SEEDS.json")["validation"], controls=False)
-    write(OUT / "PLANTED_VALIDATION_LINKS.json", rows)
+    rows = sample(read(OUT / "DISJOINT_SEEDS.json")["validation"], controls=False)
+    write(OUT / "DISJOINT_VALIDATION_LINKS.json", rows)
     counts = truth_summary(rows)
     passed = truth_pass(counts)
-    checkpoint("PLANTED_STAGE1", "PASS" if passed else "FAIL", key_trace=counts,
+    checkpoint("DISJOINT_STAGE1", "PASS" if passed else "FAIL", key_trace=counts,
                by_law={law: truth_summary([row for row in rows if row["law"] == law])
                        for law in old.LAWS},
                hand_built_toys=examples, known_key_decks=len(rows), eye_input_reads=0)
@@ -409,7 +415,7 @@ def predict(rows, law):
                   for row in rows for link in row["links"] if link["gap"] <= G]
     eligible_decks = sum(any(link["gap"] <= G for link in row["links"]) for row in rows)
     counts = Counter()
-    rng = Random(seed(f'{read(OUT / "PLANTED_SEEDS.json")["predictive"]}/{law}'))
+    rng = Random(seed(f'{read(OUT / "DISJOINT_SEEDS.json")["predictive"]}/{law}'))
     draws = 0
     if len(population) >= TARGET:
         for draws in range(1, 20 * DRAWS + 1):
@@ -456,11 +462,11 @@ def auc_score(first, second):
 
 
 def stage2():
-    assert read(OUT / "PLANTED_STAGE1.json")["status"] == "PASS"
-    freeze_record = read(OUT / "PLANTED_FREEZE.json")
+    assert read(OUT / "DISJOINT_STAGE1.json")["status"] == "PASS"
+    freeze_record = read(OUT / "DISJOINT_FREEZE.json")
     for spec in freeze_record["inputs"] + freeze_record["code"]:
         verify(spec)
-    rows = sample(read(OUT / "PLANTED_SEEDS.json")["pilot"], controls=True)
+    rows = sample(read(OUT / "DISJOINT_SEEDS.json")["pilot"], controls=True)
     write(OUT / "PILOT_LINKS.json", rows)
     curves, predictions, histograms = {}, {}, {}
     for law in old.LAWS:
@@ -512,7 +518,7 @@ def stage2():
 def main(stage):
     environment(WORK)
     remaining()
-    label = "PLANTED_STAGE1" if stage == "stage1" else stage.upper()
+    label = "DISJOINT_STAGE1" if stage == "stage1" else stage.upper()
     checkpoint(f"{label}_START", "RUNNING", free_bytes=free_disk())
     try:
         {"stage0": stage0, "stage1": stage1, "stage2": stage2}[stage]()

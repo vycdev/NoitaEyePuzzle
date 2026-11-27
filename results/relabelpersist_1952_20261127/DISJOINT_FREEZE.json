@@ -1,0 +1,209 @@
+{
+  "G": 16,
+  "G_basis": "Eight is the maximum planted break and the mean edit waiting time at the slowest T(q) rate (1/8). Add eight nominally trimmed flank positions.",
+  "anchor": "Exact 1929/1933 signature_hits guards including opening cuts, three repeated positions, left maximality and the cap on literal agreement. No additional anchor.",
+  "base_recipe": "1946-T uses 1941 T(q) edit probabilities, the shared 1944 opening tree and the 18 published copy placements, with the corresponding four public 1951 editions. The first 72 base panels yielded zero qualifying links, so the new source overrides part of the body after the original forks to plant actual resumes.",
+  "code": [
+    {
+      "bytes": 3826,
+      "path": "scripts/pe1952_detector.py",
+      "sha256": "dfbdd90606bc89856cd27b5b7ba744bdfdeac4dfd2fd1e1346df80fc478cc034"
+    },
+    {
+      "bytes": 26065,
+      "path": "scripts/pe1952_practice.py",
+      "sha256": "98b92424ea6048871df8ac9d7658ce3dde75458d8a1155bfdec4000c64fdde3b"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 23378,
+      "path": "scripts/rt1948_run.py",
+      "sha256": "a43664b190df28d7b927c81e90c24b5f11317cf7f573574e0574682cc8d6da22"
+    },
+    {
+      "bytes": 8973,
+      "path": "scripts/rh1951_sources.py",
+      "sha256": "1a5f72f45d91707e05c159195c81b7b257b9285144dc5fd2c586ad5787cb1310"
+    },
+    {
+      "bytes": 14530,
+      "path": "scripts/rh1951_run.py",
+      "sha256": "827d2b54ca7217c0c682af917944c2b5bf72b006dd80c5317eb9dd1b61f99d77"
+    },
+    {
+      "bytes": 10649,
+      "path": "scripts/rx1946_panels.py",
+      "sha256": "807f6c012838b0a89e9ce63ee9cf853eb17637f50826a35180a5cd73c02c796b"
+    },
+    {
+      "bytes": 8749,
+      "path": "scripts/se1944_practice.py",
+      "sha256": "7414fad080cd65b8962090374c208711c4d4cafcd25b46263743a022f4b151b0"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    }
+  ],
+  "correction": {
+    "predecessor": {
+      "bytes": 3678,
+      "path": "scripts/pe1952_detector.py",
+      "sha256": "21cd0668c6b3a4726b441efd6e0587dd8fe40af23829a4e7f30cf256439c6798"
+    },
+    "reason": "Trimming previously created apparent gaps between overlapping or abutting raw windows. This violates the requested separation by a break. Keep the same anchor minimum and trim."
+  },
+  "decks_per_law": {
+    "pilot": 20,
+    "validation": 12
+  },
+  "eye_access": "Zero until the practice gate passes and the freeze and predictive tables are pushed. The unexamined outcome is image survival across same-offset breaks. Used published window coordinates, trims, source geometry and the owner's event-count planning approximation.",
+  "inputs": [
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 8377,
+      "path": "results/softties_1933_20261127/EYE.json",
+      "sha256": "7243d773c958a9c4e7855ce34d832c2dc4d608d33dfcab19ca2ee445d6a7e3b5"
+    },
+    {
+      "bytes": 37275,
+      "path": "results/lowfloor_1929_20261127/FREEZE.json",
+      "sha256": "376c6b6f9534c605d1c7f7311d47cd6ff98995091c90e63ec7b5bbb26bd7af20"
+    },
+    {
+      "bytes": 728,
+      "path": "results/softties_1933_20261127/TRIM_RULE.json",
+      "sha256": "4f56b559c82b657bb6fb3247f01a994cb8a420330a08fbf167169f7bdc057283"
+    },
+    {
+      "bytes": 19005,
+      "path": "results/recoveratlas_1946_20261127/FREEZE.json",
+      "sha256": "1239a86d96a105a2603a323154bb80b45869ffc0c42e505c0e2bd6032a5a9cf7"
+    },
+    {
+      "bytes": 8171,
+      "path": "results/returnhold_1951_20261127/rh1951_SOURCES.json",
+      "sha256": "5016c8843771cf06c1c0e73d842d6faef057804d6c19293e9f3bbd585f368eee"
+    },
+    {
+      "bytes": 17338,
+      "path": "results/relabelpersist_1952_20261127/DISJOINT_SEEDS.json",
+      "sha256": "998acd41accb7eacd2a50f9990ed575b10306ed59ebefa6646a60675782ad549"
+    },
+    {
+      "bytes": 1751,
+      "path": "results/relabelpersist_1952_20261127/STAGE1.json",
+      "sha256": "2b1f9765db9fefbaa278a2201d99914879d455f6f43529af6234cad3d05faf51"
+    },
+    {
+      "bytes": 1799,
+      "path": "results/relabelpersist_1952_20261127/PLANTED_STAGE1.json",
+      "sha256": "afb923a390ee5c6468e6355a177ee1f7c9b9807e4b2230715ec9e49f3f3296de"
+    }
+  ],
+  "law_groups": {
+    "advance-dominant": [
+      "Separator16",
+      "Separator32",
+      "Shared2-75",
+      "Shared2-875"
+    ],
+    "per-letter": [
+      "L1249",
+      "W4"
+    ]
+  },
+  "link": "Consecutive anchors on one pair/offset with at least one intervening untrimmed clock. No bijection across both trimmed flanks and the interval between them. Report both gap lengths. The statistic and truth audit use trimmed endpoints. Retain empty intersections.",
+  "matched_control": "Replace one message with unrelated same-book text preserving its original common opening and exact fork lengths. Test each pair i<j once with j replaced, and count all detector links at every gap against unchanged panels (and report <=G separately).",
+  "minimum": 24,
+  "offsets": [
+    -6,
+    6
+  ],
+  "planted_recipe": {
+    "clusters": [
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        28
+      ],
+      [
+        [
+          6,
+          7,
+          8
+        ],
+        24
+      ],
+      [
+        [
+          3,
+          5
+        ],
+        13
+      ]
+    ],
+    "flank_length": 30,
+    "gap": "One uniformly drawn length per cluster, with distinct first-gap letters and the inherited T(q) substitutions independently on the other later-arm cells. Both flanks are exact source copies.",
+    "layouts": "Seven pairwise resumes from two triples and one pair. Each arm starts one clock later than its predecessor within the cluster.",
+    "max_break_length": 8,
+    "seed": "SHA256 namespace of source seed followed by /gap-planting."
+  },
+  "prediction": {
+    "dependence": "Links can share decks or windows. Draw without replacement within a replicate and report contributing deck counts. This is a pooled event prediction.",
+    "links": 7,
+    "resamples": 10000,
+    "sampling": "Sample seven distinct links uniformly within each law's pooled eligible links, accepting totals of 20 to 30 shared glyphs. Keep all law weights equal within groups. Empirical central 90% using nearest ranks.",
+    "shared_glyph_band": [
+      20,
+      30
+    ]
+  },
+  "statistic": "Sum of surviving image counts divided by sum of shared-domain counts on links with 1 <= trimmed gap <= G.",
+  "success": "Known-key truth threshold, then disjoint central 90% intervals for the two equal-law groups OR direction-free group AUC >=.85, AND at most 10% as many replacement links.",
+  "trim": 4,
+  "truth": "On all validation related-deck links compare the observed survivor set on the shared domain to equality of true relative images at the two gap boundaries. Require >=95% pooled with some shared-domain support. Record full flank chart and planted alignment agreement separately. Repeat the set audit on the pilot.",
+  "version": "pe1952-v1"
+}

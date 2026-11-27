@@ -53,15 +53,15 @@ def detect(bodies, only_pairs=None):
         assert all(chart is not None for chart in charts)
         for before, after, old, new in zip(segments[:-1], segments[1:], charts[:-1],
                                             charts[1:], strict=True):
-            gap = after[0] - before[1]
-            if gap <= 0:
+            raw_gap = after[0] - before[1] - 2 * TRIM
+            if raw_gap <= 0:
                 continue
             start, stop = before[0], after[1]
             if partial_map(left[start:stop], right[start + offset:stop + offset]) is not None:
                 continue
             shared = tuple(sorted(old.keys() & new.keys()))
             survivors = tuple(g for g in shared if old[g] == new[g])
-            links.append(Link((i, j), offset, before, after, gap - 2 * TRIM, shared, survivors))
+            links.append(Link((i, j), offset, before, after, raw_gap, shared, survivors))
     return windows, links
 
 
@@ -83,9 +83,11 @@ def toys():
     assert swapped in detect([right, left])[1]
     assert not detect([before, [chart[g] for g in before]])[1]
     assert not detect([left, [82] * 7 + right[1:]])[1]
+    assert not detect([before + after, right[1:25] + right[27:]])[1]
     one_chart = [chart[g] for g in left]
     assert not detect([left, one_chart])[1]
     return dict(positive_gap=expected.gap, signed_raw_gap=expected.raw_gap,
                 shared=len(expected.shared), survivors=list(expected.survivors),
                 controls=["forward and reverse collisions", "positive and negative offset",
-                          "one flank", "out-of-range offset", "compatible bridge"])
+                          "one flank", "out-of-range offset", "compatible bridge",
+                          "raw anchors with no intervening clock"])
