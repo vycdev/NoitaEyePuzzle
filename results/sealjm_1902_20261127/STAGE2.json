@@ -1,0 +1,286 @@
+{
+  "awake_remaining": 6414.816,
+  "awake_seconds": 6185.184,
+  "cpu_seconds": 318.45651,
+  "decks": {
+    "S1": {
+      "certificate": null,
+      "correct": null,
+      "diagnostic": {
+        "arm_A": {
+          "attempts": 1,
+          "cpu_allowance": 300,
+          "status": "UNKNOWN_AT_OPENED_CAP"
+        },
+        "cpu_seconds": 310.127152,
+        "membership": {
+          "A": {
+            "blocked_row": 3,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          },
+          "B": {
+            "blocked_row": 3,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          }
+        },
+        "missing_union_without_one_row_replay": [
+          3
+        ],
+        "planted_rows_missing_from_union": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "selected_row_grade": {
+          "equivalent_letters": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "raw_wrong": 10,
+          "truly_wrong": 2,
+          "wrong_letters": [
+            3,
+            15
+          ]
+        },
+        "truly_wrong_unflagged": 0,
+        "unflagged_wrong_rows": [],
+        "union_scope": "One-row tests use the planted reset, text and remaining rows."
+      },
+      "outcome": "CAPPED",
+      "read": false
+    },
+    "S2": {
+      "certificate": null,
+      "correct": null,
+      "diagnostic": {
+        "arm_A": {
+          "method": "full-arm blind keylessness",
+          "status": "NO_QUALIFYING_KEY"
+        },
+        "cpu_seconds": 2.695711,
+        "membership": {
+          "A": {
+            "blocked_row": 2,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          },
+          "B": {
+            "blocked_row": 2,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          }
+        },
+        "missing_union_without_one_row_replay": [
+          2
+        ],
+        "planted_rows_missing_from_union": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "selected_row_grade": {
+          "equivalent_letters": [
+            1,
+            5,
+            6,
+            16,
+            22,
+            23,
+            25
+          ],
+          "raw_wrong": 11,
+          "truly_wrong": 4,
+          "wrong_letters": [
+            2,
+            3,
+            15,
+            24
+          ]
+        },
+        "truly_wrong_unflagged": 0,
+        "unflagged_wrong_rows": [],
+        "union_scope": "One-row tests use the planted reset, text and remaining rows."
+      },
+      "outcome": "PROVED_KEYLESS",
+      "read": false
+    },
+    "S3": {
+      "certificate": null,
+      "correct": null,
+      "diagnostic": {
+        "arm_A": {
+          "method": "full-arm blind keylessness",
+          "status": "NO_QUALIFYING_KEY"
+        },
+        "cpu_seconds": 2.467012,
+        "membership": {
+          "A": {
+            "blocked_row": 15,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          },
+          "B": {
+            "changed_planted_rows": [
+              1,
+              2,
+              5,
+              6,
+              16,
+              22,
+              25
+            ],
+            "replay": {
+              "decoded": true,
+              "forward": true,
+              "letters": 1027,
+              "messages": 9,
+              "reverse": true
+            },
+            "sha256": "603cc8d5a2a1864f95655ac1ae6ca9145cc91accafb2a9242b68c00327feafb8",
+            "status": "EXACT_TEXT_WITNESS"
+          }
+        },
+        "missing_union_without_one_row_replay": [],
+        "planted_rows_missing_from_union": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          22,
+          25
+        ],
+        "selected_row_grade": {
+          "equivalent_letters": [
+            1,
+            2,
+            5,
+            6,
+            16,
+            22,
+            25
+          ],
+          "raw_wrong": 9,
+          "truly_wrong": 2,
+          "wrong_letters": [
+            15,
+            23
+          ]
+        },
+        "truly_wrong_unflagged": 1,
+        "unflagged_wrong_rows": [
+          15
+        ],
+        "union_scope": "One-row tests use the planted reset, text and remaining rows."
+      },
+      "outcome": "PROVED_KEYLESS",
+      "read": false
+    },
+    "S4": {
+      "certificate": null,
+      "correct": null,
+      "diagnostic": {
+        "arm_A": {
+          "method": "full-arm blind keylessness",
+          "status": "NO_QUALIFYING_KEY"
+        },
+        "cpu_seconds": 2.090528,
+        "membership": {
+          "A": {
+            "blocked_row": 2,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          },
+          "B": {
+            "blocked_row": 6,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          }
+        },
+        "missing_union_without_one_row_replay": [
+          6
+        ],
+        "planted_rows_missing_from_union": [
+          1,
+          5,
+          6,
+          16,
+          22,
+          23,
+          25
+        ],
+        "selected_row_grade": {
+          "equivalent_letters": [
+            1,
+            5,
+            16,
+            22,
+            23,
+            25
+          ],
+          "raw_wrong": 8,
+          "truly_wrong": 2,
+          "wrong_letters": [
+            2,
+            6
+          ]
+        },
+        "truly_wrong_unflagged": 1,
+        "unflagged_wrong_rows": [
+          2
+        ],
+        "union_scope": "One-row tests use the planted reset, text and remaining rows."
+      },
+      "outcome": "PROVED_KEYLESS",
+      "read": false
+    }
+  },
+  "lift": {
+    "bytes": 1078,
+    "path": "results/sealjm_1902_20261127/LIFT_FINNISH.json",
+    "sha256": "f1d018b3297eeac773a1b89f70aa2c72188b87059de72ea58fb1286e8aca32a5"
+  },
+  "owner_eye_run_authorized": false,
+  "reads": 0,
+  "shuffles": {
+    "S1-shuffle": {
+      "certificate": null,
+      "full_allowance": true,
+      "qualifying_control": true,
+      "status": "PROVED_KEYLESS"
+    },
+    "S2-shuffle": {
+      "certificate": null,
+      "full_allowance": true,
+      "qualifying_control": true,
+      "status": "PROVED_KEYLESS"
+    },
+    "S3-shuffle": {
+      "certificate": null,
+      "full_allowance": true,
+      "qualifying_control": true,
+      "status": "PROVED_KEYLESS"
+    },
+    "S4-shuffle": {
+      "certificate": null,
+      "full_allowance": true,
+      "qualifying_control": true,
+      "status": "PROVED_KEYLESS"
+    }
+  },
+  "status": "FAIL",
+  "utc": "2026-11-27T07:22:22.214+00:00"
+}
