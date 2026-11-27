@@ -1,0 +1,58 @@
+{
+  "awake_remaining": 9408.739,
+  "awake_seconds": 3191.261,
+  "before": {
+    "bytes": 158,
+    "path": "results/sealjm_1902_20261127/STAGE1_INITIAL_START.json",
+    "sha256": "5da1c29c11c1a930864b79fe85881d30162bcde522f80d6edd7c61f876eca21a"
+  },
+  "change": "The live meter divided Mach ticks by 1e9 as if they were nanoseconds. Convert the ticks using mach_timebase_info before applying the existing ceiling.",
+  "correction_invocation_cpu_seconds": 4.5311840000000005,
+  "design_unchanged": true,
+  "first_invocation_controller_cpu_unmeasured": true,
+  "first_invocation_measured_worker_cpu_seconds": 3891.8580540000003,
+  "mach_timebase": {
+    "denom": 3,
+    "numer": 125
+  },
+  "reaped": {
+    "awake_seconds": 1576.881249,
+    "cap_awake_seconds": 10853.17549620918,
+    "cpu_seconds": 1562.688896,
+    "finished_utc": "2026-11-27T06:29:40.731+00:00",
+    "free_bytes_before": 126156800000,
+    "launched_utc": "2026-11-27T06:03:23.842+00:00",
+    "peak_rss_bytes": 1461190656,
+    "peak_sampled_threads": 1,
+    "pid": 65800,
+    "reaped": true,
+    "returncode": 0,
+    "watchdog": null
+  },
+  "recovered_case": "S1",
+  "recovered_case_scope": "The unchanged solver reached its guard after a native SAT batch. It emitted no key at any time. Its overrun is charged to measured CPU.",
+  "sanity_control": {
+    "awake_seconds": 1.109025,
+    "cap_awake_seconds": 15,
+    "cpu_seconds": 1.092517,
+    "finished_utc": "2026-11-27T06:32:28.267+00:00",
+    "free_bytes_before": 126156800000,
+    "launched_utc": "2026-11-27T06:32:27.158+00:00",
+    "live_sample_seconds": 1.09169125,
+    "peak_rss_bytes": 42041344,
+    "peak_sampled_threads": 1,
+    "pid": 79052,
+    "reaped": true,
+    "returncode": -9,
+    "watchdog": "cpu"
+  },
+  "solver_ceiling_cpu_seconds": 1500,
+  "solver_output": {
+    "bytes": 5244,
+    "path": "generated/sealjm_1902/solve/S1.arm-A.json",
+    "sha256": "83778a90654c0678d3f4228cf65fafa04e87a9c6b68113d31f7d281eaecca1df"
+  },
+  "status": "LIVE_CPU_CONVERSION_VERIFIED",
+  "utc": "2026-11-27T06:32:28.277+00:00",
+  "vault_locked": true
+}
