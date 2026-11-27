@@ -1,0 +1,193 @@
+{
+  "allocations": {
+    "1027": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "600": [
+      56,
+      58,
+      68,
+      58,
+      82,
+      72,
+      69,
+      70,
+      67
+    ],
+    "720": [
+      67,
+      70,
+      82,
+      69,
+      98,
+      87,
+      83,
+      84,
+      80
+    ],
+    "840": [
+      78,
+      81,
+      96,
+      81,
+      114,
+      102,
+      97,
+      98,
+      93
+    ]
+  },
+  "awake_seconds": 651.527,
+  "canonical": "Fresh fixed-order SAT query for each returned reset and full text; complete its observed rows with fewest extra sites, then smallest row.",
+  "cap": {
+    "awake": 10800,
+    "cpu": 10000,
+    "workers": 2
+  },
+  "code": [
+    {
+      "bytes": 752,
+      "path": "scripts/cq1882_deadline.cpp",
+      "sha256": "2ed45102477e2ac6c4074aa3c5d9fe04365af1ee4acdeba95d803c0751a4e9c9"
+    },
+    {
+      "bytes": 22570,
+      "path": "scripts/cq1882_solver.py",
+      "sha256": "436e2a70182db9053fbbab6155cd4b82bdb9e01ebce418cd07fd5b13d2d8a8b9"
+    },
+    {
+      "bytes": 8865,
+      "path": "scripts/cq1882_checks.py",
+      "sha256": "4393c6883a7aa2dc2138488c5339be95a88fa42ba3fb3bc5b11c85e35c819104"
+    },
+    {
+      "bytes": 15235,
+      "path": "scripts/cq1882_run.py",
+      "sha256": "fc62c5b56d000633b2ef15010f21fc17597ee586e1ec84363449c3901a939c06"
+    },
+    {
+      "bytes": 19849,
+      "path": "scripts/sc1409_sat.py",
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "bytes": 19846,
+      "path": "scripts/sc1409_replay_sat.py",
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "bytes": 4991,
+      "path": "scripts/fs1808_paths.py",
+      "sha256": "b2dfaca5fbf4b431c0a8d1a072d791c4e488aa1a7aa6951563df22cf41f430d3"
+    },
+    {
+      "bytes": 12988,
+      "path": "scripts/wt1694_solver.py",
+      "sha256": "b664fa45ab458f423911d5f556963b076d6512735312256f6f2a80a95799b8eb"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 11826,
+      "path": "scripts/rc1879_moves.py",
+      "sha256": "e733fbad64b0f70b2bb9df5f4ac6bed716b51d53ca7771c088ee60027ccee717"
+    },
+    {
+      "bytes": 21209,
+      "path": "scripts/if1878_floor.py",
+      "sha256": "e98239678bd369a01cad3ee8bc07eade0c95dabc21a705b8f2376299c38e7718"
+    },
+    {
+      "bytes": 4306,
+      "path": "scripts/lw1780_layout.py",
+      "sha256": "0489e9774d12e3201db49580e0892a73dc72a3d07aba3d9bfc945ce1ef612d16"
+    },
+    {
+      "bytes": 7445,
+      "path": "scripts/ml1870_data.py",
+      "sha256": "4442bd7a9de841da4efef1bfbb9c65440904caa90fa449662a1883bda21b63c7"
+    },
+    {
+      "bytes": 7157,
+      "path": "scripts/nj1606_common.py",
+      "sha256": "3d12d4df07fcf093220386766522d01eb655564098df9e38686d858ebbd3a2cc"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    }
+  ],
+  "cut_sources": [
+    {
+      "bytes": 26193,
+      "path": "results/w4repair_1784_20261125/FREEZE.json",
+      "sha256": "9667103315b3073fcbc60841b5ea487e8ee918a4eb72eca8aed74dede6dd4841"
+    },
+    {
+      "bytes": 29004,
+      "path": "results/sealw4na2_1791_20261125/FLOOR_PROTOCOL.json",
+      "sha256": "b92c9bbf208e91a3a47a1eb3b426b53f9e7a1833e7ad8eebf9e299c8f8a78e35"
+    }
+  ],
+  "engine": {
+    "backend": "CaDiCaL 3.0.0",
+    "pysat": "1.9.dev17",
+    "seed": 1409
+  },
+  "ladder": {
+    "advance": "At least two planted decks must return an exact or same reset-and-text key with nine-message replay.",
+    "bar": "At least two qualifying decks at 720 or 600. A shuffle key fails the comparison and a capped shuffle is unresolved.",
+    "cpu_per_case": 1500,
+    "decks": [
+      "en0",
+      "en1",
+      "fi0",
+      "shuffle"
+    ],
+    "order": [
+      840,
+      720,
+      600
+    ],
+    "shuffle": "Use the exact archived 600 shuffle, or apply the same 1870 law and seed while preserving the longer supplied prefix."
+  },
+  "pilot": {
+    "advance": "Both class cases must return an exact or same reset-and-text key.",
+    "arms_in_order_per_deck": [
+      "direct",
+      "class"
+    ],
+    "cpu_per_case": 900,
+    "decks": [
+      "fi0",
+      "en0"
+    ],
+    "supplied": 1027
+  },
+  "remaining_awake_seconds": 10148.473,
+  "stage0": {
+    "bytes": 2528,
+    "path": "results/classq_1882_20261126/cq1882_stage0.json",
+    "sha256": "ba33261de5cc75887bcdc8f4e5dd6ebf1b839bae242d0df98ba44e0cf7c751b8"
+  },
+  "stage1": {
+    "bytes": 29317,
+    "path": "results/classq_1882_20261126/cq1882_stage1.json",
+    "sha256": "82c565f288663b4c01478fecbdedba56b73f3665a7d2141b361f766bdb571c38"
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-27T00:03:57.529+00:00",
+  "version": "cq1882-v1"
+}
