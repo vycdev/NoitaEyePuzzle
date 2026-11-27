@@ -1,0 +1,114 @@
+--- dw1923_search.cpp
++++ lw1929_search.cpp
+@@ -205,7 +205,7 @@
+ class Search {
+ public:
+     Search(std::istream& in, std::ostream& keys, double cap, double pilot, double deadline, bool all_keys,
+-           std::string pilot_name)
++           std::string pilot_name, int key_limit)
+         : keys(keys), cap(cap), pilot(pilot), deadline(deadline), all_keys(all_keys),
+           pilot_name(std::move(pilot_name)), cpu_start(cpu()), awake_start(awake()) {
+         int bodies;
+@@ -293,6 +293,8 @@
+             return std::tuple(p.clock, p.known < 0, p.body) < std::tuple(q.clock, q.known < 0, q.body);
+         });
+         by_read.resize(reads.size() + 1);
++        setup_global(in);
++        this->key_limit = key_limit;
+         if (!invalid) prepare();
+         build_cpu = cpu() - cpu_start;
+         phase = Branch;
+@@ -301,7 +303,7 @@
+     void run(std::ostream& receipt) {
+         if (!invalid && !stop_now()) static_read(0);
+         phase = Finish;
+-        const char* status = capped ? "CAPPED" : witnesses ? (all_keys ? "ENUMERATED" : "KEY") : "KEYLESS";
++        const char* status = all_keys && key_limit && witnesses >= unsigned(key_limit) ? "TWO_KEYS" : capped ? "CAPPED" : witnesses ? (all_keys ? "ENUMERATED" : "KEY") : "KEYLESS";
+         receipt.precision(12);
+         receipt << "{\"status\":\"" << status << "\",\"solver_cpu_seconds\":" << cpu() - cpu_start
+                 << ",\"awake_seconds\":" << awake() - awake_start << ",\"build_cpu_seconds\":" << build_cpu
+@@ -322,6 +324,11 @@
+         receipt << ",\"witness_unbound_slots\":";
+         if (witnesses) receipt << n - witness_bound_slots;
+         else receipt << "null";
++        receipt << ",\"forward_sweeps\":" << sweeps << ",\"global_states\":" << global_states
++                << ",\"domain_rejects\":" << domain_rejects << ",\"tie_merges_beyond_trie\":" << tie_groups
++                << ",\"first_arc_at_177_reads\":";
++        if (reach_177_at_arc == std::numeric_limits<uint64_t>::max()) receipt << "null";
++        else receipt << reach_177_at_arc;
+         receipt << ",\"starting_slots_consulted\":";
+         write_mask(receipt, consulted | build_consulted);
+         receipt << ",\"trace_starting_slots\":";
+@@ -370,6 +377,8 @@
+     int backward(int p) const { return p == 0 ? n - 1 : p - 1; }
+     double elapsed_cpu() const { return cpu() - cpu_start; }
+ 
++#include "lw1929_global.inc"
++
+     void write_mask(std::ostream& out, Mask mask) {
+         std::vector<int> values;
+         while (mask) {
+@@ -380,7 +389,7 @@
+     }
+ 
+     bool stop_now() {
+-        if (capped || (witnesses && !all_keys)) return true;
++        if (capped || (key_limit && witnesses >= unsigned(key_limit))) return true;
+         const double time = elapsed_cpu();
+         if (!pilot_written && pilot > 0 && time >= pilot) {
+             std::ofstream out(pilot_name);
+@@ -399,7 +408,7 @@
+     }
+ 
+     bool stop() {
+-        return capped || (witnesses && !all_keys) || ((++polls & 1023) == 1 && stop_now());
++        return capped || (key_limit && witnesses >= unsigned(key_limit)) || ((++polls & 1023) == 1 && stop_now());
+     }
+ 
+     // A slot collision or a glyph collision can depend on a different read.
+@@ -717,7 +726,11 @@
+         }
+         max_static = std::max(max_static, index);
+         if (stop()) return {};
+-        if (index == int(routes.size())) return chronological(0);
++        if (index == int(routes.size())) {
++            const uint64_t before = witnesses;
++            global_search();
++            return {witnesses > before, every_decision()};
++        }
+         const Route& route = routes[index];
+         if (route.reset_glyph >= 0 && route.start >= 0) consulted |= bit(route.start);
+         return match(index, 0, -1, int(route.actions.size()) - 1, route.target, route.start, {});
+@@ -840,6 +853,8 @@
+                 phase = Watch;
+                 if (!update_watches(x*n + p, part.conflict)) {
+                     ++watched_conflicts;
++                } else if (!check_domains(false)) {
++                    part.conflict = every_decision();
+                 } else {
+                     part = match(index, event, deck, clock - 1, forward(source), start, proof | Reasons{}.set(level));
+                 }
+@@ -954,7 +969,7 @@
+         const Mask moved = row.moved;
+         const uint16_t remaining = row.remaining;
+         Mask choices = row.domain(p);
+-        while (choices && !capped) {
++        while (choices && !stop()) {
+             const int src = first(choices);
+             choices &= choices - 1;
+             row.put(p, src, 0);
+@@ -971,12 +986,12 @@
+ #endif
+     if (argc != 9) return 2;
+     const std::string mode = argv[1];
+-    if (mode != "first" && mode != "all") return 2;
++    if (mode != "first" && mode != "all" && mode != "two") return 2;
+     std::ifstream input(argv[2]);
+     std::ofstream keys(argv[3]), receipt(argv[4]);
+     if (!input || !keys || !receipt) return 2;
+     profile();
+-    Search search(input, keys, std::stod(argv[5]), std::stod(argv[6]), std::stod(argv[7]), mode == "all", argv[8]);
++    Search search(input, keys, std::stod(argv[5]), std::stod(argv[6]), std::stod(argv[7]), mode != "first", argv[8], mode == "first" ? 1 : mode == "two" ? 2 : 0);
+     search.run(receipt);
+     keys.flush();
+     receipt.flush();

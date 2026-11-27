@@ -1,0 +1,937 @@
+{
+  "awake_seconds": 594.687,
+  "binary": {
+    "bytes": 116784,
+    "path": "results/lowfloor_1929_20261127/generated/lw1929_search",
+    "sha256": "8c43531488fed7cfb894d3dd02ca8a490b90eb4a700d23746c6e1e4937ef5038"
+  },
+  "chronological_input": {
+    "bytes": 28217,
+    "path": "results/lowfloor_1929_20261127/STAGE0.json",
+    "sha256": "6dc74e81f37546d9aa1704fd3bc72dd4f2fcb4497152abbc7c1e2661b49595a5"
+  },
+  "code": [
+    {
+      "bytes": 5295,
+      "path": "scripts/lw1929_search.patch",
+      "sha256": "9e1a09ad3cd9b38c4bd3e06bda2952d8d98e94316c8de9535fdf6836502a732e"
+    },
+    {
+      "bytes": 14302,
+      "path": "scripts/lw1929_global.inc",
+      "sha256": "837b87c205fbefc4dfda2fbee76a20cb5052612bf40239b9e6c1aa06b3a77789"
+    },
+    {
+      "bytes": 4771,
+      "path": "scripts/lw1929_intake.py",
+      "sha256": "f21c166ae620e9845cea1d3cdabf798061f7624e4f1adf3954145102aea9d630"
+    },
+    {
+      "bytes": 15103,
+      "path": "scripts/lw1929_freeze.py",
+      "sha256": "11c5767cd1be4f6c9590a289ed07345c6210cc71c581d4f1bc4269307d5d7535"
+    },
+    {
+      "bytes": 15274,
+      "path": "scripts/lw1929_run.py",
+      "sha256": "88b8fa8861e65094d533db33cbbc842b74eb671f7cbec33893a3bcb8a30c39ff"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 21311,
+      "path": "scripts/cd1917_run.py",
+      "sha256": "caf8ee307e7ce86178edd2ffeac26842a2ae9c77952ee0143a98e38c50acb394"
+    },
+    {
+      "bytes": 26566,
+      "path": "scripts/dw1923_run.py",
+      "sha256": "07191ea001fcefd4deea4eb1f8b250b8ae80262479d97947a5d81bdff1939d76"
+    },
+    {
+      "bytes": 8441,
+      "path": "scripts/lf1927_inputs.py",
+      "sha256": "d2e44c0b6efd78cecc04e40862f626b9cfbd2cb97bd7d691f9648a73df6ebfd0"
+    },
+    {
+      "bytes": 25179,
+      "path": "scripts/lf1927_run.py",
+      "sha256": "301e4810a1ef9cd78c30fe548b3da36f89eea35b7366e97bd734cf83b3768d2c"
+    },
+    {
+      "bytes": 34548,
+      "path": "scripts/cd1917_search.cpp",
+      "sha256": "11c67cb8dc146f3c49e794d5f5793c5655fd101d0b619c3244d2991915278033"
+    },
+    {
+      "bytes": 16055,
+      "path": "scripts/dw1923_search.patch",
+      "sha256": "143a89c43bc0a48029eec67eaf2f98b46faf1164853cdda041b4c8fd34a09afa"
+    }
+  ],
+  "include": {
+    "bytes": 14302,
+    "path": "results/lowfloor_1929_20261127/generated/lw1929_global.inc",
+    "sha256": "837b87c205fbefc4dfda2fbee76a20cb5052612bf40239b9e6c1aa06b3a77789"
+  },
+  "opened_synthetic_only": true,
+  "placement": {
+    "bytes": 251155,
+    "path": "results/letterfloor_1927_20261127/FREEZE.json",
+    "sha256": "e3b6b7c791d2925c023b299ec169f6c926f40d454a2da906439b272867593bbe"
+  },
+  "rule": {
+    "ambiguity": "At every rung at or below 160 that yields a key, search for two projected keys with the same terminal CPU allowance. Also check for a second full key by swapping two unobserved reset cards. Capped ambiguity is unresolved.",
+    "awakes": 10800,
+    "english": "If a Finnish case reads at 100 or below, select the lowest Finnish read and corresponding arm. Prefer a passing shuffle and then G on ties. Run EN1-600 R1 with its matched shuffle, using the same cap at that rung.",
+    "grading": "First legal key only, with all nine messages re-encrypting exactly and at least 98% of letters correct. Record positions of replay-equivalent differences and report legal keys below 98% separately. A paired read also requires a keyless or capped matched glyph shuffle at 300 CPU s.",
+    "native_workers": 2,
+    "panel": "If pilot opens, reuse its results and run both FA and FB, R1 then R2, in each arm at 240/160/100/60/0 with 300 CPU s per decision. Stop a descending path after two consecutive caps. Compute the lowest rung with paired reads on both draws.",
+    "pilot": "Run FA R1 360 then 240 in parallel G and GT, restarting at 10/60/300 CPU s only after a cap. If it closes, run FB R1 GT-240 once at 300 CPU s.",
+    "progress": "Count only events with a fixed reader letter and exact root path from the current row domains, bound to the matching glyph. Stage 2 opens for a read or 177 exact events reached by the step 1927 FA's 300-second arc total. The historical monotone peak was at most 59 through that limit.",
+    "scope": "All true moved positions and reader sites, reset deck withheld, synthetic only.",
+    "search": "Reuse the chronological reader's exact static known-letter route preprocessing with a global check after each arc trial. Then select any unresolved read by smallest feasible letter domain, an unbound glyph first, smallest origin set, clock, and body. Follow its route back to the next letter or row-arc choice. Each trial is followed by forward checking on the relaxed origin maps. Use physical replay to certify a key.",
+    "shuffles": "Reuse step 1927 shuffled glyph wires byte for byte, including their seed, unchanged supplied cells, opening tree, per-body glyph counts and no doubles.",
+    "solver_cpu": 7200,
+    "tie_selection": "Use the historical 24-glyph pattern detector without trimming. G uses the common reset trie intrinsic to the cipher. GT uses that trie plus explicit opening pairs and every predicted window pair. Re-detect windows independently on each shuffled ciphertext.",
+    "toys_seed": 192901
+  },
+  "source": {
+    "bytes": 40135,
+    "path": "results/lowfloor_1929_20261127/generated/lw1929_search.cpp",
+    "sha256": "7632048d314823bb474dba19b6ece9b54726538c416554ed431e2319f1f4c28b"
+  },
+  "status": "FROZEN",
+  "ties": {
+    "bytes": 10682,
+    "path": "results/lowfloor_1929_20261127/TIES.json",
+    "sha256": "7f0664a44b401fc4c6720c3c3c6d54a888d94faa28ed36d8056875f1012779d1"
+  },
+  "toys": {
+    "bytes": 29825,
+    "path": "results/lowfloor_1929_20261127/TOYS.json",
+    "sha256": "8ecbf6936edf377009bb24e5d5ac7714f1400ca77c2ff834d2e4a649e7032829"
+  },
+  "utc": "2026-11-27T13:34:00.726+00:00",
+  "version": "lw1929-v1",
+  "wires": {
+    "EN1-600_R1_all_0": {
+      "changed": 847,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7063,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_0/plant.G.txt",
+            "sha256": "8e596a7c88f6d7db76a2e57f9e4fecc5be9507cd8d27ffc3523276f7d0881a79"
+          },
+          "GT": {
+            "bytes": 12870,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_0/plant.GT.txt",
+            "sha256": "16c4ba70f93cc5585224bb10be2e2823b0efba39f7b5de37fe192838197497f7"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7063,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_0/shuffle.G.txt",
+            "sha256": "b7bd359d5cfcc6c795c963264886fbc7d393f188b7a7650bc9eafe168a60870e"
+          },
+          "GT": {
+            "bytes": 9129,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_0/shuffle.GT.txt",
+            "sha256": "b7b3e5a2ca6bf5c65c2542ccfc73cec8ca9af09905e772ab3d5fcfba23fed42f"
+          }
+        }
+      },
+      "seed": 194703
+    },
+    "EN1-600_R1_all_100": {
+      "changed": 777,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7031,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_100/plant.G.txt",
+            "sha256": "60c1e6278a82d28fcdeef9e9f3dc11faadf07b30e6f53b4dc75071b4346e217a"
+          },
+          "GT": {
+            "bytes": 12838,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_100/plant.GT.txt",
+            "sha256": "8e3077a038e31ac1cdda606ecc01a84f2218e47da3dd5346dfae933f1dab3320"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7031,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_100/shuffle.G.txt",
+            "sha256": "5e4dd3df4e964dd183ab90c170de098fcbb7d659d4048c76b171f7902f8f6e46"
+          },
+          "GT": {
+            "bytes": 9097,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_100/shuffle.GT.txt",
+            "sha256": "8f61556eca91475420fd26c58c79754b403b4f8d5b142018375cdfdc50e20321"
+          }
+        }
+      },
+      "seed": 194803
+    },
+    "EN1-600_R1_all_60": {
+      "changed": 804,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7041,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_60/plant.G.txt",
+            "sha256": "4e988bef46ebe3882c9464e79eccab0f0877c95d670b131cb936155254278d89"
+          },
+          "GT": {
+            "bytes": 12848,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_60/plant.GT.txt",
+            "sha256": "5940ec0412471e5d87fce8b83b83a83e527325183aaaa1da6a25ec19ef9e71df"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7041,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_60/shuffle.G.txt",
+            "sha256": "1ce9c326304cf8c53c59a5ddf411098f04ea27ae6e940a5ab9d0bc4cce3e0bad"
+          },
+          "GT": {
+            "bytes": 9107,
+            "path": "results/lowfloor_1929_20261127/generated/wires/EN1-600_R1_all_60/shuffle.GT.txt",
+            "sha256": "b335149d97ee40af1b9024f9d2fe370333e128e2af170ca5e656fd6d5119e5e0"
+          }
+        }
+      },
+      "seed": 194763
+    },
+    "FA-360_R1_all_0": {
+      "changed": 847,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7059,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_0/plant.G.txt",
+            "sha256": "d5b29ac179492c44da7aa0d2ac89cc85ca5d73ca549302eab22f4657fd750572"
+          },
+          "GT": {
+            "bytes": 11963,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_0/plant.GT.txt",
+            "sha256": "42a6c5e6f5a50ebfe9d501a5f506ba66a07d2f2c480395e0f1bfbffabf14cb7b"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7059,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_0/shuffle.G.txt",
+            "sha256": "2ec16c4aa9245fadff738606e82ca670256ea828b10815c11b59cf6492e7ecdd"
+          },
+          "GT": {
+            "bytes": 9125,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_0/shuffle.GT.txt",
+            "sha256": "f24c7f53892de5b495a44714efb4cd84766cdcf43987106e848745084da02106"
+          }
+        }
+      },
+      "seed": 192703
+    },
+    "FA-360_R1_all_100": {
+      "changed": 782,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7020,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_100/plant.G.txt",
+            "sha256": "5c065d3782ff95106567de7f9d0d69a26f32bf175c91eb3c0ac3ee19536a72ca"
+          },
+          "GT": {
+            "bytes": 11924,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_100/plant.GT.txt",
+            "sha256": "a4859fc0b34fa0827a713234809ef326d0913f3e5af93638a0cf9e97ed111436"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7020,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_100/shuffle.G.txt",
+            "sha256": "598e0524a175bd868f7eca4234e47e6ee166f27d48daab675395410b590f01af"
+          },
+          "GT": {
+            "bytes": 9086,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_100/shuffle.GT.txt",
+            "sha256": "76cd499ad2e68e93b58974724ce30f5b29b474362107ee335449bbc7e635acb1"
+          }
+        }
+      },
+      "seed": 192803
+    },
+    "FA-360_R1_all_160": {
+      "changed": 733,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7002,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_160/plant.G.txt",
+            "sha256": "86a1b63dc624451aef3b03a0a8c5c5c9bd2d314b1418c96e437e11f136e1b35c"
+          },
+          "GT": {
+            "bytes": 11906,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_160/plant.GT.txt",
+            "sha256": "63985cf60a9686fd90e42dc27e0b513df79cd535b81da62f495be405e293c82d"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7002,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_160/shuffle.G.txt",
+            "sha256": "6567661c4aa3588c5a51f0f89718a231cce334b59b414173a7a2b910dd9dfc83"
+          },
+          "GT": {
+            "bytes": 9068,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_160/shuffle.GT.txt",
+            "sha256": "120d1a79aa377ba3499772ed539532814bb01edfa8fd1ca3892cc16257a28415"
+          }
+        }
+      },
+      "seed": 192863
+    },
+    "FA-360_R1_all_240": {
+      "changed": 682,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 6972,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_240/plant.G.txt",
+            "sha256": "900abaa5fdf2d131ee3fc9d05598375e709b3d5fb59ab662818515d6323246f2"
+          },
+          "GT": {
+            "bytes": 11876,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_240/plant.GT.txt",
+            "sha256": "1f0244fabef04c236c976026409bc573751d0867dbf115fbfe7f89d1d88c81a3"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6972,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_240/shuffle.G.txt",
+            "sha256": "3324f4a60283641770805be94763451d088ec58d2880c8de8fa1a05b3127c957"
+          },
+          "GT": {
+            "bytes": 9038,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_240/shuffle.GT.txt",
+            "sha256": "a2a61556b8f57eae440563bdb8c6d08d9641e340468b4791d64db82c6370b03f"
+          }
+        }
+      },
+      "seed": 192943
+    },
+    "FA-360_R1_all_360": {
+      "changed": 595,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 6927,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_360/plant.G.txt",
+            "sha256": "ac1ed666a16894b63c9a6fec1b378061f1c5c9fb70252bee22d468da15ddeb75"
+          },
+          "GT": {
+            "bytes": 11831,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_360/plant.GT.txt",
+            "sha256": "6df91b7cf1adb09545223c85d935c15b783fb3b14fedcb49673aaca3c406222c"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6927,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_360/shuffle.G.txt",
+            "sha256": "6c4e3d00be69cbb215f79ebdde69bdf3ef4a324dcc381714ac3114e4bb39d4da"
+          },
+          "GT": {
+            "bytes": 8993,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_360/shuffle.GT.txt",
+            "sha256": "051063c440a749f22a76340fa6b692c0e1d94db6744aa0a1dd42f132177fbb49"
+          }
+        }
+      },
+      "seed": 193063
+    },
+    "FA-360_R1_all_60": {
+      "changed": 802,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7034,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_60/plant.G.txt",
+            "sha256": "428013d72673fb57a71ef22dccb95f382274ddc07f9956eb20403d4a24ed16df"
+          },
+          "GT": {
+            "bytes": 11938,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_60/plant.GT.txt",
+            "sha256": "093fb6ca4df336c7f533b4d8556712a0313449ed88b9c321f692738ddb39dfb0"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7034,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_60/shuffle.G.txt",
+            "sha256": "dbaa1ea572e54cfd0f052e9b4215c7b9fa48c2fb368e946fec4b253280e1de21"
+          },
+          "GT": {
+            "bytes": 9100,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R1_all_60/shuffle.GT.txt",
+            "sha256": "abd6c21faf1cbdfc09970cd95749e1483eb734d8797cbcec73af4dc542b7b410"
+          }
+        }
+      },
+      "seed": 192763
+    },
+    "FA-360_R2_all_0": {
+      "changed": 847,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7059,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_0/plant.G.txt",
+            "sha256": "d5b29ac179492c44da7aa0d2ac89cc85ca5d73ca549302eab22f4657fd750572"
+          },
+          "GT": {
+            "bytes": 11963,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_0/plant.GT.txt",
+            "sha256": "42a6c5e6f5a50ebfe9d501a5f506ba66a07d2f2c480395e0f1bfbffabf14cb7b"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7059,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_0/shuffle.G.txt",
+            "sha256": "2ec16c4aa9245fadff738606e82ca670256ea828b10815c11b59cf6492e7ecdd"
+          },
+          "GT": {
+            "bytes": 9125,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_0/shuffle.GT.txt",
+            "sha256": "f24c7f53892de5b495a44714efb4cd84766cdcf43987106e848745084da02106"
+          }
+        }
+      },
+      "seed": 192703
+    },
+    "FA-360_R2_all_100": {
+      "changed": 767,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7021,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_100/plant.G.txt",
+            "sha256": "052b4e95eaeea66bdf82c530eb8753abeab335eccee2c541dfdb6779f596a90e"
+          },
+          "GT": {
+            "bytes": 11925,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_100/plant.GT.txt",
+            "sha256": "aed74a046620412af6b8974b7873caa919d44d62535575c27a93f7e6b268ab13"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7021,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_100/shuffle.G.txt",
+            "sha256": "1c84563a3459c752ba94ebe7f907e53d1b88ea73c575f549e3581701fa3b1c1e"
+          },
+          "GT": {
+            "bytes": 9087,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_100/shuffle.GT.txt",
+            "sha256": "e726bc90be38412846a33a54b330d89a3d836c1e58adc9b0b25b93aa4e3f74c1"
+          }
+        }
+      },
+      "seed": 192803
+    },
+    "FA-360_R2_all_160": {
+      "changed": 722,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 6998,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_160/plant.G.txt",
+            "sha256": "7a455c23a4c8dcf580e09553845c7dc11265f76bf70649016bd6a501306f3cf0"
+          },
+          "GT": {
+            "bytes": 11902,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_160/plant.GT.txt",
+            "sha256": "35b5013f10f66d7854fdef060c48c8bb01c495d528614101079a17a9572861c0"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6998,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_160/shuffle.G.txt",
+            "sha256": "f701e35bf45a5b2f1146c83607fbc16d7885e1526aab3ed2cd8b9e67cea54d17"
+          },
+          "GT": {
+            "bytes": 9064,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_160/shuffle.GT.txt",
+            "sha256": "35aea6887237c14391c354c22f60e6506caa6568484d38fba09aaa92440f35d5"
+          }
+        }
+      },
+      "seed": 192863
+    },
+    "FA-360_R2_all_240": {
+      "changed": 665,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 6973,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_240/plant.G.txt",
+            "sha256": "95d004c6a306f1a97544112b8c57a13aa6e1c5d6aef98db10a103264be96700c"
+          },
+          "GT": {
+            "bytes": 11877,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_240/plant.GT.txt",
+            "sha256": "ab02a4675c24192e7d4d30d8c2345cedc2af00ae9ac72d4f28d919c06a916fcf"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6973,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_240/shuffle.G.txt",
+            "sha256": "c93e9990c002e459df83e3c2a949169673b72156ab3316db53de741459cf19ac"
+          },
+          "GT": {
+            "bytes": 9039,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_240/shuffle.GT.txt",
+            "sha256": "a12a121cd3cbfb6d2d4bb02a938992cb7bdbb65fdb8152d847f2b7d5eecdc083"
+          }
+        }
+      },
+      "seed": 192943
+    },
+    "FA-360_R2_all_360": {
+      "changed": 595,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 6927,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_360/plant.G.txt",
+            "sha256": "ac1ed666a16894b63c9a6fec1b378061f1c5c9fb70252bee22d468da15ddeb75"
+          },
+          "GT": {
+            "bytes": 11831,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_360/plant.GT.txt",
+            "sha256": "6df91b7cf1adb09545223c85d935c15b783fb3b14fedcb49673aaca3c406222c"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6927,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_360/shuffle.G.txt",
+            "sha256": "6c4e3d00be69cbb215f79ebdde69bdf3ef4a324dcc381714ac3114e4bb39d4da"
+          },
+          "GT": {
+            "bytes": 8993,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_360/shuffle.GT.txt",
+            "sha256": "051063c440a749f22a76340fa6b692c0e1d94db6744aa0a1dd42f132177fbb49"
+          }
+        }
+      },
+      "seed": 193063
+    },
+    "FA-360_R2_all_60": {
+      "changed": 802,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7039,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_60/plant.G.txt",
+            "sha256": "4ad624d4966e38f501dc706f4d45b0ff3419bf77504240a3e156069d871da28d"
+          },
+          "GT": {
+            "bytes": 11943,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_60/plant.GT.txt",
+            "sha256": "2aefd28b6acd75c1540c408db47ea87900bbd58946f1d23c4c4491d685fb5d2c"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7039,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_60/shuffle.G.txt",
+            "sha256": "020c89d402b06f89ac9073f1246a69f0b0b7a82644563a5f404cf00bb4a4a0fb"
+          },
+          "GT": {
+            "bytes": 9105,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FA-360_R2_all_60/shuffle.GT.txt",
+            "sha256": "05b1bcc668b638c85aa6ed17a089cb674747079ac6a4efe7f43edf57c603379e"
+          }
+        }
+      },
+      "seed": 192763
+    },
+    "FB-360_R1_all_0": {
+      "changed": 847,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7068,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_0/plant.G.txt",
+            "sha256": "e931cc6fa9e2c5a2c8f010e3364f677f17a7ecdc85c36e0f0172a529f5cca608"
+          },
+          "GT": {
+            "bytes": 12445,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_0/plant.GT.txt",
+            "sha256": "d35ffc4a4dabe775e40b285f028cd3e88ba15e749e1a6edda7bd21ae7bdf129e"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7068,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_0/shuffle.G.txt",
+            "sha256": "9b0aefc9d6e3a600b69be0d445b7580ee4264460801dea983041cdd62c78f5ca"
+          },
+          "GT": {
+            "bytes": 9134,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_0/shuffle.GT.txt",
+            "sha256": "bb217a1765db4497b1b5445c0f76d966cf9cfe3bceaffa1600aa57c39896506c"
+          }
+        }
+      },
+      "seed": 193703
+    },
+    "FB-360_R1_all_100": {
+      "changed": 777,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7027,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_100/plant.G.txt",
+            "sha256": "77335aad3d3e426e136daab1dad884cf19c613a509c7aa882d6f47968de81e12"
+          },
+          "GT": {
+            "bytes": 12404,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_100/plant.GT.txt",
+            "sha256": "2e0fa45b3785c19b83e19540c2f6e59930be6ff7f9a27f44355a15c9db99ac0e"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7027,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_100/shuffle.G.txt",
+            "sha256": "a858f00bf0e72641ad1ffcb6e6aa96aaf29bd15d576958d88539a9d21e59dfd4"
+          },
+          "GT": {
+            "bytes": 9093,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_100/shuffle.GT.txt",
+            "sha256": "171da8fc39421cca186b9a22262221713b35de4e6374f02611d37721c8149691"
+          }
+        }
+      },
+      "seed": 193803
+    },
+    "FB-360_R1_all_160": {
+      "changed": 723,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7002,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_160/plant.G.txt",
+            "sha256": "aa81637a888b857ae319605539310734e6cef7364561f2240b7797be44ce2f59"
+          },
+          "GT": {
+            "bytes": 12379,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_160/plant.GT.txt",
+            "sha256": "ef7d4e9ea55fa4293c53607bb2b2b0bad3127ff5a539942cf996615a2c7f6a33"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7002,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_160/shuffle.G.txt",
+            "sha256": "158b071fa8e1f86e4f1e1d0ac7969f57d202c1b26a692c86a863ad38c16841df"
+          },
+          "GT": {
+            "bytes": 9068,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_160/shuffle.GT.txt",
+            "sha256": "7804bc212ff89631716860d035fbc0226edf9c49a8427f56089e5c0c92c53719"
+          }
+        }
+      },
+      "seed": 193863
+    },
+    "FB-360_R1_all_240": {
+      "changed": 669,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 6976,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_240/plant.G.txt",
+            "sha256": "a99d3f74e7aaf861facb9d286642457b7d0ab13489a6f91d55a921776ab15a00"
+          },
+          "GT": {
+            "bytes": 12353,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_240/plant.GT.txt",
+            "sha256": "6b9441b82512eda9d1e3a70ade0b9b70fc8c8cababce354970bf58dc2d1b232c"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6976,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_240/shuffle.G.txt",
+            "sha256": "7137fc5b084c5144cf2fb28406e3073ab04c298563c17fee046d72106f17e380"
+          },
+          "GT": {
+            "bytes": 9042,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_240/shuffle.GT.txt",
+            "sha256": "3a93db8fefbfa9f7d52baf74b77abfc7caa69c67d42a5439da17f70f6e29102d"
+          }
+        }
+      },
+      "seed": 193943
+    },
+    "FB-360_R1_all_360": {
+      "changed": 586,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 6938,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_360/plant.G.txt",
+            "sha256": "5c4ae5a385f809ef88e90736c77eebb0cae643d9d4865d614b52d2bf5cbea3bd"
+          },
+          "GT": {
+            "bytes": 12315,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_360/plant.GT.txt",
+            "sha256": "ff6d38b23ede9cb0e9bc2f567fcf69d7308fc24d7b41aff7878a95ab9df923ba"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6938,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_360/shuffle.G.txt",
+            "sha256": "1167ebc85f8e28341c8bc04bd4c6c909b0dd9bccdf6d641960028d49e37f12e8"
+          },
+          "GT": {
+            "bytes": 9004,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_360/shuffle.GT.txt",
+            "sha256": "9de800faa6fca524d4f08da5ab05468f0d5ba17acdba3910e8450c6b80456702"
+          }
+        }
+      },
+      "seed": 194063
+    },
+    "FB-360_R1_all_60": {
+      "changed": 808,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7045,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_60/plant.G.txt",
+            "sha256": "6c212e4fbedb2fffc09929c8193b40fce0ffa434f9be62ed87b720a68302bca0"
+          },
+          "GT": {
+            "bytes": 12422,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_60/plant.GT.txt",
+            "sha256": "d1b014898dd7c653bdf18629f6ae91b456af064647bf14657632333c8eb01995"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7045,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_60/shuffle.G.txt",
+            "sha256": "8ae872484c8564f34ffb63f038c5629c685ab734beeb24f212ed840e9c6ae537"
+          },
+          "GT": {
+            "bytes": 9111,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R1_all_60/shuffle.GT.txt",
+            "sha256": "5bbe34c65e7e1c118e8d06415f75b661ee6afc83fc04e27bca085f404bda85f8"
+          }
+        }
+      },
+      "seed": 193763
+    },
+    "FB-360_R2_all_0": {
+      "changed": 847,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7068,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_0/plant.G.txt",
+            "sha256": "e931cc6fa9e2c5a2c8f010e3364f677f17a7ecdc85c36e0f0172a529f5cca608"
+          },
+          "GT": {
+            "bytes": 12445,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_0/plant.GT.txt",
+            "sha256": "d35ffc4a4dabe775e40b285f028cd3e88ba15e749e1a6edda7bd21ae7bdf129e"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7068,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_0/shuffle.G.txt",
+            "sha256": "9b0aefc9d6e3a600b69be0d445b7580ee4264460801dea983041cdd62c78f5ca"
+          },
+          "GT": {
+            "bytes": 9134,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_0/shuffle.GT.txt",
+            "sha256": "bb217a1765db4497b1b5445c0f76d966cf9cfe3bceaffa1600aa57c39896506c"
+          }
+        }
+      },
+      "seed": 193703
+    },
+    "FB-360_R2_all_100": {
+      "changed": 771,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7031,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_100/plant.G.txt",
+            "sha256": "114d310e24bb61f4e1f60eed7dc5f71bcd79216e458b3265cbf2bada2b91de9c"
+          },
+          "GT": {
+            "bytes": 12408,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_100/plant.GT.txt",
+            "sha256": "3777bb252e96a40b74a1b0c84913f346c89a198c2464b3f213e63e197cfb3510"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7031,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_100/shuffle.G.txt",
+            "sha256": "09186f380d1ef9d3c18979c61b9393a8146ab535251438f10911f7ad3b8a72ab"
+          },
+          "GT": {
+            "bytes": 9097,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_100/shuffle.GT.txt",
+            "sha256": "5c02b198d353c5dae9e50f9ec669ae35fc5b53bd0e054c7c33d8bf12921bddeb"
+          }
+        }
+      },
+      "seed": 193803
+    },
+    "FB-360_R2_all_160": {
+      "changed": 729,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7011,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_160/plant.G.txt",
+            "sha256": "4356c63cbdc273ea4b11a224ddce2cf77826a4f89fc7e1dae5f786e6ac4d303b"
+          },
+          "GT": {
+            "bytes": 12388,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_160/plant.GT.txt",
+            "sha256": "d4c5fa4d08eddfa0b4528e1834bec0e219517a521a5d9db4668534489ab2381b"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7011,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_160/shuffle.G.txt",
+            "sha256": "b026e9b0cbfb40b03d551fd25797d9225429b78f28c810c205e6a77d2c49ee1f"
+          },
+          "GT": {
+            "bytes": 9077,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_160/shuffle.GT.txt",
+            "sha256": "3afbe910c36f76ed4854d61e35cf766eed611ede0345e0419b609a9c21ece1ba"
+          }
+        }
+      },
+      "seed": 193863
+    },
+    "FB-360_R2_all_240": {
+      "changed": 667,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 6979,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_240/plant.G.txt",
+            "sha256": "3f00b307e9d7d0b618d16a55ab987fd837f0ccdefb52e0128434ac66b133b102"
+          },
+          "GT": {
+            "bytes": 12356,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_240/plant.GT.txt",
+            "sha256": "6df41553e61067945dd669a306eed3e0870ecd647d0fe4d49c5a06a6a5b1f23c"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6979,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_240/shuffle.G.txt",
+            "sha256": "4896d7355376a8952c12d422d5e752332ef903cfabce047905e854db127f18f3"
+          },
+          "GT": {
+            "bytes": 9045,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_240/shuffle.GT.txt",
+            "sha256": "7c962b666b4f40b06fee9c4d94fe60c6bc65fb53a51ce84679675551cb6c646c"
+          }
+        }
+      },
+      "seed": 193943
+    },
+    "FB-360_R2_all_360": {
+      "changed": 586,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 6938,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_360/plant.G.txt",
+            "sha256": "5c4ae5a385f809ef88e90736c77eebb0cae643d9d4865d614b52d2bf5cbea3bd"
+          },
+          "GT": {
+            "bytes": 12315,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_360/plant.GT.txt",
+            "sha256": "ff6d38b23ede9cb0e9bc2f567fcf69d7308fc24d7b41aff7878a95ab9df923ba"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 6938,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_360/shuffle.G.txt",
+            "sha256": "1167ebc85f8e28341c8bc04bd4c6c909b0dd9bccdf6d641960028d49e37f12e8"
+          },
+          "GT": {
+            "bytes": 9004,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_360/shuffle.GT.txt",
+            "sha256": "9de800faa6fca524d4f08da5ab05468f0d5ba17acdba3910e8450c6b80456702"
+          }
+        }
+      },
+      "seed": 194063
+    },
+    "FB-360_R2_all_60": {
+      "changed": 802,
+      "files": {
+        "plant": {
+          "G": {
+            "bytes": 7048,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_60/plant.G.txt",
+            "sha256": "95556111af05a71140acff307add123e053e309a7b8cf9e84d4bedbd1324da90"
+          },
+          "GT": {
+            "bytes": 12425,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_60/plant.GT.txt",
+            "sha256": "933a72b34b37f445bfe24874c200d05dad30e16613b8793c3c4fecae1a7839f3"
+          }
+        },
+        "shuffle": {
+          "G": {
+            "bytes": 7048,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_60/shuffle.G.txt",
+            "sha256": "73f13f076ada20a3c9edfb963a369295adb41c5090083f07aefa17a0cb8dbf17"
+          },
+          "GT": {
+            "bytes": 9114,
+            "path": "results/lowfloor_1929_20261127/generated/wires/FB-360_R2_all_60/shuffle.GT.txt",
+            "sha256": "cc0087e1b28b1d4f3d9c3c8ab416ac1e6e8370e24541cc6a5644c097e8f35a71"
+          }
+        }
+      },
+      "seed": 193763
+    }
+  }
+}
