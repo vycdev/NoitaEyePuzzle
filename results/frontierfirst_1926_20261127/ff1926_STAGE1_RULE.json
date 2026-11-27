@@ -1,0 +1,27 @@
+{
+  "awake_seconds": 765.917,
+  "binary": {
+    "bytes": 78560,
+    "path": "generated/frontierfirst_1926/ff1926_frontier",
+    "sha256": "e773a4d4d9903b238ab1a00953f464081dba714c9232a56c753e12643b7f6a4e"
+  },
+  "gate_product_limit": 1000000,
+  "lookahead_ticks": 128,
+  "min_correct": 1007,
+  "new_order": "Choose the currently anchored row with the fewest surviving exact moves; ties use row index.",
+  "oracle_search_cpu": 120,
+  "policy": "Infer an unknown read from its candidate-specific exact deck. Stop at a different unbound row after checking that row's read. Refresh anchors after each branch. Full replay certifies a leaf.",
+  "recovered_backbone": {
+    "bytes": 10203,
+    "path": "results/prefixfirst_1924_20261127/pf1924_EN1-600_d4_BACKBONE.json",
+    "sha256": "89d4f33e6b64c7431a9348c0f8a18150c447942b61c74bc3aa466d95978af275"
+  },
+  "source": {
+    "bytes": 20219,
+    "path": "scripts/ff1926_frontier.cpp",
+    "sha256": "e48b9026aadf1d1dda6aa5f871513f782e642e13ce5b0ab17e45c41800c9a73f"
+  },
+  "status": "FROZEN",
+  "unknown_read_cap": 96,
+  "utc": "2026-11-27T13:01:21.919+00:00"
+}

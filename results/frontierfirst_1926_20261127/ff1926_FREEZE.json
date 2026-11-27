@@ -1,0 +1,170 @@
+{
+  "awake_seconds": 1302.818,
+  "backbone_cpu_limit": 300,
+  "binaries": [
+    {
+      "bytes": 78560,
+      "path": "generated/frontierfirst_1926/ff1926_frontier",
+      "sha256": "e773a4d4d9903b238ab1a00953f464081dba714c9232a56c753e12643b7f6a4e"
+    },
+    {
+      "bytes": 99328,
+      "path": "generated/clampdfs_1917/cd1917_search",
+      "sha256": "ef0f5e0b8568bb0ad01aac901e798a1b89263a7057ae17517e2913390cacb493"
+    }
+  ],
+  "cases": {
+    "EN-shuffle-600": {
+      "menu": {
+        "bytes": 4171867,
+        "path": "generated/jointmenu_1896/inputs/jm1896_EN1-600.menu-A.json",
+        "sha256": "3bd47eb9b73fd4b707c7789fd649045398512729258eb9bb464ad3f70cc7834b"
+      },
+      "packet": {
+        "bytes": 22489,
+        "path": "generated/frontierfirst_1926/ff1926_EN_shuffle_input/ff1926_EN_shuffle.packet.json",
+        "sha256": "ffe081d6d57ca50158c5910d8aa4cac6529f792446eae7fa0b19d0b0208a0814"
+      }
+    },
+    "EN1-600": {
+      "menu": {
+        "bytes": 4171867,
+        "path": "generated/jointmenu_1896/inputs/jm1896_EN1-600.menu-A.json",
+        "sha256": "3bd47eb9b73fd4b707c7789fd649045398512729258eb9bb464ad3f70cc7834b"
+      },
+      "packet": {
+        "bytes": 22489,
+        "path": "generated/jointmenu_1896/inputs/jm1896_EN1-600-frozen.packet.json",
+        "sha256": "9fc01d4b0adee8a006d291b327e671cd3d7fb41e0fe7da2fe72a96b06371cb41"
+      }
+    },
+    "FA-360": {
+      "menu": {
+        "bytes": 5533019,
+        "path": "generated/jointmenu_1896/inputs/jm1896_FA-360.menu-A.json",
+        "sha256": "71618ad4a0bdb0f9adf222313434a3185c0bec8268d28c256d131546354e498d"
+      },
+      "packet": {
+        "bytes": 22995,
+        "path": "generated/jointmenu_1896/inputs/jm1896_FA-360-frozen.packet.json",
+        "sha256": "9600d5456ce26f4caf9c3e22de0ab1cc7a428635f8dcf42a9f7b446fc109ba9c"
+      }
+    },
+    "FA-480": {
+      "menu": {
+        "bytes": 5580443,
+        "path": "generated/jointmenu_1896/inputs/jm1896_FA-480.menu-A.json",
+        "sha256": "8ecd0ba4524daf0ad72a593428ff97e02130107097fa384f17d8cdac45f1be35"
+      },
+      "packet": {
+        "bytes": 22700,
+        "path": "generated/jointmenu_1896/inputs/jm1896_FA-480-frozen.packet.json",
+        "sha256": "86daf07c26f885ee15f79e702c9889d0d941308e00fe2b16d56080875312163b"
+      }
+    },
+    "FB-480": {
+      "menu": {
+        "bytes": 4947291,
+        "path": "generated/jointmenu_1896/inputs/jm1896_FB-480.menu-A.json",
+        "sha256": "f1015f4077dcae47bcebf1ccec0bc243b3ec816d8392f82596ef0bc3651ffab0"
+      },
+      "packet": {
+        "bytes": 22662,
+        "path": "generated/jointmenu_1896/inputs/jm1896_FB-480-frozen.packet.json",
+        "sha256": "8b3777b4697a257ccb7619ce96ce03eec5801da8be63f70a43ac38bc39edc466"
+      }
+    },
+    "shuffle-480": {
+      "menu": {
+        "bytes": 5580443,
+        "path": "generated/jointmenu_1896/inputs/jm1896_shuffle-480.menu-A.json",
+        "sha256": "8ecd0ba4524daf0ad72a593428ff97e02130107097fa384f17d8cdac45f1be35"
+      },
+      "packet": {
+        "bytes": 22700,
+        "path": "generated/jointmenu_1896/inputs/jm1896_shuffle-480.packet.json",
+        "sha256": "380e14016c2abdad16c72e9e26e4a85e8b4b9fa0b6754f7ecd2b554e3de20603"
+      }
+    }
+  },
+  "code": [
+    {
+      "bytes": 20219,
+      "path": "scripts/ff1926_frontier.cpp",
+      "sha256": "e48b9026aadf1d1dda6aa5f871513f782e642e13ce5b0ab17e45c41800c9a73f"
+    },
+    {
+      "bytes": 17515,
+      "path": "scripts/ff1926_run.py",
+      "sha256": "7e83fe69e4e01e486e3b4e898402d24178b23842a3993649c547f957b9121e2e"
+    },
+    {
+      "bytes": 9299,
+      "path": "scripts/ff1926_intake.py",
+      "sha256": "c92a10d03aa6d55cd2c120f8e1d62ba52794ea44cb615b5c45e95516afb4e2c7"
+    },
+    {
+      "bytes": 3742,
+      "path": "scripts/ff1926_toys.py",
+      "sha256": "06c1046be28d808ac026ec9a6029016fbf0bbc84c422ccf6cc66e6d125b39511"
+    },
+    {
+      "bytes": 16586,
+      "path": "scripts/pf1924_pilot.py",
+      "sha256": "35168c2ee768a0a7ecfd1a7237451e32f2f7b6c01c55623ecb88490d0ec71b80"
+    },
+    {
+      "bytes": 16653,
+      "path": "scripts/jm1896_solver.py",
+      "sha256": "0903811221ec0fae2533494acaaa5c295d4ef1b173969af3e943852b837d65c5"
+    },
+    {
+      "bytes": 34548,
+      "path": "scripts/cd1917_search.cpp",
+      "sha256": "11c67cb8dc146f3c49e794d5f5793c5655fd101d0b619c3244d2991915278033"
+    },
+    {
+      "bytes": 21311,
+      "path": "scripts/cd1917_run.py",
+      "sha256": "caf8ee307e7ce86178edd2ffeac26842a2ae9c77952ee0143a98e38c50acb394"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    }
+  ],
+  "cpu_budget_case": 1500,
+  "menu_cpu_limit": 300,
+  "min_correct": 1007,
+  "order": [
+    "EN1-600",
+    "FA-480",
+    "FB-480",
+    "FA-360",
+    "shuffle-480",
+    "EN-shuffle-600"
+  ],
+  "owner_gate_credit": false,
+  "pilot": {
+    "bytes": 46090,
+    "path": "results/frontierfirst_1926_20261127/ff1926_STAGE1.json",
+    "sha256": "be6a112efccd4132016665c108dd2090825447ba1cf42d3b43026873222bddec"
+  },
+  "profile_cpu_limit": 180,
+  "rank_ladder": [
+    2,
+    4,
+    6
+  ],
+  "selected_output": "First exact prefix in the ladder, then first ordered exact witness. Certify full replay before grading. The control menus equal the corresponding plants.",
+  "status": "FROZEN",
+  "toy_checks": {
+    "bytes": 7098,
+    "path": "results/frontierfirst_1926_20261127/ff1926_STAGE2_TOYS.json",
+    "sha256": "8abf6ac6bc016411fe620d161a99cb3ffdd79431472756e2968059e190b571ec"
+  },
+  "utc": "2026-11-27T13:10:18.822+00:00",
+  "version": "ff1926-v1",
+  "workers": 1
+}
