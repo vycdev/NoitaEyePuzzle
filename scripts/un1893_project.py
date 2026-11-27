@@ -17,22 +17,26 @@ from un1893_toy import CPU_LIMIT, seed_replay
 
 SOURCE = OUT / "un1893_project.cpp"
 BINARY = WORK / "un1893_project"
-SUPPLEMENT = OUT / "un1893_SUPPLEMENT_PROTOCOL_V2.json"
+SUPPLEMENT = OUT / "un1893_SUPPLEMENT_PROTOCOL_V3.json"
 # Round one enumerates the long end first. Once all needed rows are reused,
 # long exact counts can be cheaper than the high-ambiguity early range.
 JOBS = (
-    (6, 4, (4, 203, 145, 105, 75, 52, 36, 24, 8), (0, 1, 2)),
-    (6, 5, (4, 203, 105, 52), (0,)),
-    (7, 4, (4, 203, 105, 52), (0,)),
-    (8, 4, (4, 203, 105, 52), (0,)),
+    (6, 4, (4, 203, 145, 105, 75, 52, 36, 24, 8), (0,), ("natural", "shuffle")),
+    (6, 4, (4, 203, 145, 105, 75, 52, 36, 24, 8), (1, 2), ("natural",)),
+    (6, 5, (4, 203, 105, 52), (0,), ("natural",)),
+    (7, 4, (4, 203, 105, 52), (0,), ("natural",)),
+    (8, 4, (4, 203, 105, 52), (0,), ("natural",)),
 )
 MAX_PER_POINT = 8
 MAX_PROJECTIONS = 200_000
 
 
 def freeze():
-    return receipt("SUPPLEMENT_PROTOCOL_V2", **clock(), order=JOBS,
-                   preceding_protocol=pin(OUT / "un1893_SUPPLEMENT_PROTOCOL.json"),
+    return receipt("SUPPLEMENT_PROTOCOL_V3", **clock(), order=JOBS,
+                   preceding_protocol=pin(OUT / "un1893_SUPPLEMENT_PROTOCOL_V2.json"),
+                   amendment="Repeat the four frozen seed-zero matched shuffles at N6/A4 "
+                             "with the same physical engine. Measure this control alongside "
+                             "natural sources under the same dose and CPU ceilings.",
                    development=pin(OUT / "un1893_NATIVE_DEV.json"),
                    source=pin(SOURCE), script=pin(__file_path()), max_point_cpu=MAX_PER_POINT,
                    max_projections=MAX_PROJECTIONS,
@@ -95,8 +99,8 @@ def exact_short_crosscheck(frame, n, a, family, glyphs, dose, expected):
     assert not remaining
 
 
-def score(frame, n, a, family, lang, dose, plain, values, exact):
-    scorer = Scores(frame, toy_models(lang, a)[0], dose)
+def score(frame, a, family, lang, arm, dose, plain, values, exact):
+    scorer = Scores(frame, toy_models(lang, a)[int(arm == "shuffle")], dose)
     named = np.array(plain[:dose], dtype=np.int8)
     true_score = float(scorer.evaluate(named[np.newaxis, :])[0])
     counted = better = ties = 0
@@ -148,7 +152,7 @@ def fixed_diagnostic(frame, originals, start, budget):
     for n, a, lang, family in product((6, 7, 8), (4, 5, 6), ("EN", "FI"), ("L1249", "W4")):
         if workers_cpu() - start > min(budget / 3, 85):
             break
-        candidates = originals[family, lang, n, a, 0]
+        candidates = originals[family, lang, n, a, 0, "natural"]
         plain, glyphs, digest = seed_replay(frame, n, a, family, lang, 0, "natural")
         _, counts = project(frame, n, a, family, glyphs, 203, 1, fixed=plain)
         size = max(1, counts["physical_keys"])
@@ -175,14 +179,13 @@ def run():
     originals = {}
     for law in ("L1249", "W4"):
         for row in read(OUT / ("un1893_CURVES_" + law + ".json"))["curves"]:
-            if row["arm"] == "natural":
-                originals[law, row["lang"], row["n"], row["a"], row["seed"]] = row["curve"]
+            originals[law, row["lang"], row["n"], row["a"], row["seed"], row["arm"]] = row["curve"]
     diagnostics = fixed_diagnostic(frame, originals, start, budget)
     out = []
-    for n, a, doses, seeds in JOBS:
-        for seed, family, lang in product(seeds, ("L1249", "W4"), ("EN", "FI")):
-            raw, glyphs, digest = seed_replay(frame, n, a, family, lang, seed, "natural")
-            candidates = originals[family, lang, n, a, seed]
+    for n, a, doses, seeds, arms in JOBS:
+        for seed, family, lang, arm in product(seeds, ("L1249", "W4"), ("EN", "FI"), arms):
+            raw, glyphs, digest = seed_replay(frame, n, a, family, lang, seed, arm)
+            candidates = originals[family, lang, n, a, seed, arm]
             for dose in doses:
                 available = budget - (workers_cpu() - start)
                 if available <= 12:
@@ -193,7 +196,7 @@ def run():
                 # Scoring long projected prefixes can itself be expensive. Short
                 # and exhausted practical panels must retain exact named totals.
                 if metrics["exact"] or len(records) <= 1024:
-                    metrics.update(score(frame, n, a, family, lang, dose, raw,
+                    metrics.update(score(frame, a, family, lang, arm, dose, raw,
                                          records, metrics["exact"]))
                 if metrics["exact"] and dose == 4:
                     exact_short_crosscheck(frame, n, a, family, glyphs, dose, records)
@@ -202,7 +205,7 @@ def run():
                     assert metrics["named"] == agreement["named"]
                     assert metrics["better"] == agreement["better"]
                     assert metrics["tied_other"] == agreement["tied_other"]
-                out.append(dict(deck=n, alphabet=a, family=family, lang=lang, seed=seed,
+                out.append(dict(deck=n, alphabet=a, family=family, lang=lang, seed=seed, arm=arm,
                                 dose=dose, ciphertext_sha256=digest,
                                 independent_agreement=bool(metrics["exact"] and agreement
                                                            and agreement["complete"]),
