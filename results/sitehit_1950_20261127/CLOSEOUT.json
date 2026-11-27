@@ -1,0 +1,78 @@
+{
+  "clock": {
+    "awake_seconds": 3303.179,
+    "free_bytes": 113868800000,
+    "remaining_awake_seconds": 11096.821,
+    "utc": "2026-11-27T20:37:45.192+00:00"
+  },
+  "code": [
+    {
+      "bytes": 11919,
+      "path": "scripts/sh1950_intake.py",
+      "sha256": "90aa0a6a661ee4d6c0dca005ab9740880d6723c04348212c0572c7e0823d7af7"
+    },
+    {
+      "bytes": 18201,
+      "path": "scripts/sh1950_run.py",
+      "sha256": "e3ecd50cffaa73aed58f90d4b32b5540d77c14e349e0238fc071c9bb24d7b070"
+    },
+    {
+      "bytes": 39850,
+      "path": "scripts/sh1950_v1.cpp",
+      "sha256": "15e25f99cd72e122a45043f76b70f0c38cd1c32c55b0accac173d48608fcd068"
+    },
+    {
+      "bytes": 5798,
+      "path": "scripts/sh1950_anatomy.py",
+      "sha256": "c02a84c589711ecf481a14673427d98aaf9bb0c118477031a86d89f38a683026"
+    }
+  ],
+  "control_checks": {
+    "A": {
+      "cases": 8,
+      "null_keys": 0,
+      "null_solver_cpu_seconds": 1.618523,
+      "nulls_capped": 0,
+      "nulls_exhausted_keyless": 6,
+      "read_count": 2,
+      "total_solver_cpu_seconds": 2.80766
+    },
+    "B": {
+      "cases": 8,
+      "null_keys": 0,
+      "null_solver_cpu_seconds": 3600.003416,
+      "nulls_capped": 6,
+      "nulls_exhausted_keyless": 0,
+      "read_count": 0,
+      "total_solver_cpu_seconds": 4800.004351
+    }
+  },
+  "gates": {
+    "bytes": 428,
+    "path": "results/sitehit_1950_20261127/STAGE3.json",
+    "sha256": "e876fa52d2ade01715c89758d950976bae62902bde9689f2ef1cd66b5912be64"
+  },
+  "kept": {
+    "bytes": 6121663,
+    "contents": [
+      "compiled sh1950-v1",
+      "pinned public source bytes",
+      "opened answers",
+      "regenerated practice packets and original wires",
+      "W4, L1249 and shuffle nulls",
+      "toy and full-key validation files",
+      "ladder inputs, witnesses, progress and decisions"
+    ],
+    "deleted_bulk_bytes": 0,
+    "directory": "results/sitehit_1950_20261127/generated",
+    "filenames": 318,
+    "purpose": "reproducibility and comparison with next-stage solvers"
+  },
+  "run_inputs": "step 1941 synthetic practice draws and matched synthetic controls",
+  "solver_binary": {
+    "bytes": 97992,
+    "path": "results/sitehit_1950_20261127/generated/sh1950-v1",
+    "sha256": "239c7905f9d2aa2a46f925476a16b9330e1428417e47e55993f54b74a1a386ed"
+  },
+  "status": "COMPLETE"
+}
