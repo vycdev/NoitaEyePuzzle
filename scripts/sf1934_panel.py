@@ -104,6 +104,7 @@ def diagnose(packet, truth, decision):
                    locally_critical_missing=[x for x in critical_a if x in r["active_rows"]])
               for r in ff.get("rungs", [])]
     return dict(selected=selected, arm_a_missing=missing_a, union_missing=missing_union,
+                menu_complete=menu["status"] == "COMPLETE", completed_starts=menu["starts"],
                 no_single_row_replay_in_arm_a=critical_a, no_single_row_replay_in_union=critical_union,
                 held_wrong=[x for x in selected["wrong_letters"] if len(arm_a[x]) == 1],
                 one_row_scope="Planted reset, text and other rows fixed across complete messages.",
@@ -172,10 +173,10 @@ def rehearsal():
                                     "SOURCES", "ROOT_FB-600", "MENU_FB-600", "ARCHIVE_REPLAY",
                                     "STAGE0_REPLAY", "STAGE1_START"))])
     confirm_pushed(reservation)
-    amendment = receipt("REHEARSAL_AMENDMENT")
-    if amendment.exists():
-        confirm_pushed(amendment)
-    saved_design = read(amendment if amendment.exists() else reservation)
+    active_design = next(path for path in (receipt("REHEARSAL_GUARD"),
+                                           receipt("REHEARSAL_AMENDMENT"), reservation) if path.exists())
+    confirm_pushed(active_design)
+    saved_design = read(active_design)
     assert saved_design["rules"] == DESIGN_RULES
     reader_build = read(checked(saved_design["reader_build"]))
     for spec in saved_design["method"] + reader_build["code"] + list(reader_build["assets"].values()):

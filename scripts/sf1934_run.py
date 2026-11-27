@@ -103,6 +103,73 @@ def configure():
     configure_frontier()
 
 
+def bounded_proposals(entries, batch):
+    """Keep the frozen starts and charge saved work when a controller resumes."""
+    runner = joint.prior.runner
+    state = WORK / "solve" / f"fl1887_{batch}.json"
+    caps_path = WORK / "solve" / f"sf1934_{batch}_proposal_caps.json"
+    caps = read(caps_path) or {}
+    saved = read(state) or {}
+    spent = {case: sum(row["timing"]["cpu_seconds"] for row in saved.get(case, {}).values())
+             for case in entries}
+    for case, record in caps.items():
+        if case in spent:
+            spent[case] = record["cpu_seconds"]
+    active = {case: entry for case, entry in entries.items() if case not in caps}
+    stock_worker, stock_collect = runner.worker, runner.collect_parallel
+
+    def supervised(tag, *args, **kwargs):
+        case = tag.rsplit(".start", 1)[0]
+        job = stock_worker(tag, *args, **kwargs)
+        poll = job.poll
+
+        def capped_poll(stop=False):
+            used = task_info(job.child.pid)[1]
+            budget_stop = used is not None and spent[case] + used >= PROPOSAL_CPU - 2
+            result = poll(stop or budget_stop)
+            if result is not None:
+                spent[case] += result["cpu_seconds"]
+                if budget_stop and result["status"] == "SESSION_LIMIT":
+                    result["status"] = "PROPOSAL_CPU_CAP"
+            return result
+
+        job.poll = capped_poll
+        return job
+
+    def collect(cases, launch, accept):
+        def checked_accept(case, job, args, timing):
+            status = timing["status"]
+            if status == "FINISHED" and spent[case] <= PROPOSAL_CPU:
+                return accept(case, job, args, timing)
+            if status == "FINISHED" or status == "CPU_CAP":
+                status = "PROPOSAL_CPU_CAP"
+            if status not in {"PROPOSAL_CPU_CAP", "MEMORY_CAP", "SESSION_LIMIT"}:
+                runner.good_worker(timing)
+            caps[case] = dict(status=status, cpu_seconds=spent[case], timing=timing)
+            write(caps_path, caps)
+        return stock_collect([case for case in cases if case not in caps], launch, checked_accept)
+
+    if active:
+        # The inherited schedule reads its saved state even when some entries
+        # have been capped. It launches only the explicit active tags.
+        if saved and any(case not in saved for case in active):
+            write(state, saved | {case: {} for case in active if case not in saved})
+        with patch.multiple(runner, worker=supervised, collect_parallel=collect):
+            runner.proposals(active, tags=tuple(active), state_name=f"fl1887_{batch}")
+    saved = read(state) or {}
+    menus = {}
+    for case in entries:
+        rows = saved.get(case, {})
+        ordered = [rows[str(index)] for index in runner.STARTS if str(index) in rows]
+        status = caps[case]["status"] if case in caps else "COMPLETE"
+        if status == "COMPLETE":
+            assert len(ordered) == len(runner.STARTS)
+        menus[case] = dict(status=status, completed=len(ordered), cpu_seconds=round(spent[case], 6),
+                           rejection=caps.get(case), rows=ordered,
+                           selection=runner.choose(rows.values()) if rows else None)
+    return menus
+
+
 def make_menus(specs, batch):
     for case, spec in specs.items():
         verify(spec["packet"])
@@ -113,16 +180,16 @@ def make_menus(specs, batch):
     entries = {case: read(receipt(f"ROOT_{case}"))["entry"] for case in specs
                if not read(receipt(f"MENU_{case}"))}
     if entries:
-        menus = joint.prior.paired.proposals(entries, batch)
+        menus = bounded_proposals(entries, batch)
         for case, menu in menus.items():
             entry, spec = entries[case], specs[case]
             choice = (joint.domains(case, read(checked(spec["packet"])),
-                                    read(checked(spec["mask"]))["mask"], menu)
-                      if menu["status"] == "COMPLETE" else None)
+                                    read(checked(spec["mask"]))["mask"], menu) if menu["rows"] else None)
             checkpoint(f"MENU_{case}", menu["status"], choices=choice,
                        proposal_cpu_seconds=menu["cpu_seconds"], starts=menu["completed"],
                        root_cpu_seconds=entry["root_timing"]["cpu_seconds"],
                        selection=menu["selection"],
+                       rejection=menu["rejection"],
                        starts_metrics=[{k: row[k] for k in ("index", "hits", "loss")}
                                        for row in menu["rows"]])
     return {case: read(receipt(f"MENU_{case}")) for case in specs}
