@@ -1,0 +1,111 @@
+{
+  "awake_seconds": 5196.669,
+  "kept_by_directory": {
+    "assets": 2406593,
+    "evaluator": 200077,
+    "ff1926_ff1926_frontier__R1-P19-v1_d2": 4103152,
+    "ff1926_ff1926_frontier__R1-P19-v1_full_prefix_cd1917": 19579,
+    "ff1926_ff1926_frontier__R1-P19-v1_sets": 12509,
+    "ff1926_ff1926_frontier__R2-P19-v1_d2": 3068845,
+    "ff1926_ff1926_frontier__R2-P19-v1_full_prefix_cd1917": 19591,
+    "ff1926_ff1926_frontier__R2-P19-v1_sets": 30609,
+    "ff1926_fr1930_frontier__FB-600_d2": 3873871,
+    "ff1926_fr1930_frontier__FB-600_full_prefix_cd1917": 19653,
+    "ff1926_fr1930_frontier__FB-600_sets": 35977,
+    "ff1926_fr1930_frontier__R1-P18_d2": 4091516,
+    "ff1926_fr1930_frontier__R1-P18_full_prefix_cd1917": 19579,
+    "ff1926_fr1930_frontier__R1-P18_sets": 12511,
+    "ff1926_fr1930_frontier__R1-P19_d2": 4103161,
+    "ff1926_fr1930_frontier__R1-P19_full_prefix_cd1917": 19579,
+    "ff1926_fr1930_frontier__R1-P19_sets": 12513,
+    "ff1926_fr1930_frontier__R1-shuffle-P19_d2": 4066128,
+    "ff1926_fr1930_frontier__R1-shuffle-P19_d4": 3335310,
+    "ff1926_fr1930_frontier__R1-shuffle-P19_d6": 2562076,
+    "ff1926_fr1930_frontier__R2-P18_d2": 3049709,
+    "ff1926_fr1930_frontier__R2-P18_full_prefix_cd1917": 19591,
+    "ff1926_fr1930_frontier__R2-P18_sets": 30612,
+    "ff1926_fr1930_frontier__R2-P19_d2": 3068845,
+    "ff1926_fr1930_frontier__R2-P19_full_prefix_cd1917": 19590,
+    "ff1926_fr1930_frontier__R2-P19_sets": 30611,
+    "ff1926_fr1930_frontier__S1-shuffle_d2": 3817128,
+    "ff1926_fr1930_frontier__S1-shuffle_d4": 3232218,
+    "ff1926_fr1930_frontier__S1-shuffle_d6": 2230023,
+    "ff1926_fr1930_frontier__S1_d2": 3817132,
+    "ff1926_fr1930_frontier__S1_d4": 3232218,
+    "ff1926_fr1930_frontier__S1_d6": 2230023,
+    "ff1926_fr1930_frontier__S2-shuffle_d2": 2486748,
+    "ff1926_fr1930_frontier__S2-shuffle_d4": 1864342,
+    "ff1926_fr1930_frontier__S2-shuffle_d6": 1279386,
+    "ff1926_fr1930_frontier__S2_d2": 2486750,
+    "ff1926_fr1930_frontier__S2_d4": 1864345,
+    "ff1926_fr1930_frontier__S2_d6": 1279398,
+    "ff1926_fr1930_frontier__S3-shuffle_d2": 3695833,
+    "ff1926_fr1930_frontier__S3-shuffle_d4": 3108099,
+    "ff1926_fr1930_frontier__S3-shuffle_d6": 2488034,
+    "ff1926_fr1930_frontier__S3_d2": 3732855,
+    "ff1926_fr1930_frontier__S3_full_prefix_cd1917": 19577,
+    "ff1926_fr1930_frontier__S3_sets": 12502,
+    "ff1926_fr1930_frontier__S4-shuffle_d2": 5620252,
+    "ff1926_fr1930_frontier__S4-shuffle_d4": 4997705,
+    "ff1926_fr1930_frontier__S4-shuffle_d6": 4409212,
+    "ff1926_fr1930_frontier__S4_d2": 5620281,
+    "ff1926_fr1930_frontier__S4_d4": 4997701,
+    "ff1926_fr1930_frontier__S4_d6": 4409255,
+    "inputs": 276558262,
+    "logs": 15554,
+    "packets": 255042,
+    "solve": 682552673,
+    "sources": 622843
+  },
+  "kept_bytes": 1071167178,
+  "original_bytes": 1098052994,
+  "regenerate_command": "PYTHONPATH=scripts python -B -c 'import sys; import sb1938_run as r, sb1938_menus as m; r.setup(); start=r.awake(); r.remaining=m.remaining=lambda: 14400+start-r.awake(); r.configure(); case=sys.argv[1]; entry=r.read(r.receipt(\"ROOT_\"+case))[\"entry\"]; m.build_starts({case:entry}, r.P18, \"regenerate_\"+case)' S1-shuffle",
+  "regeneration": "For each removed control pool, substitute its case for S1-shuffle and use the original Python 3.12/PySAT environment, pinned assets and inputs. The inherited schedule supplies the same seeds and work counts.",
+  "remaining_awake_seconds": 9203.331,
+  "removed": [
+    {
+      "bytes": 3360727,
+      "path": "results/sealff600b_1938_20261127/generated/solve/S2-shuffle.start07.json",
+      "sha256": "3838681e3d5a0350ca101bc29e56b000c393538003c4bf55e764b13dfcf84629"
+    },
+    {
+      "bytes": 3360727,
+      "path": "results/sealff600b_1938_20261127/generated/solve/S4-shuffle.start12.json",
+      "sha256": "16fd4639992640cb748a182ee121b54f2f25294f205c1daec0cf9c1649021754"
+    },
+    {
+      "bytes": 3360727,
+      "path": "results/sealff600b_1938_20261127/generated/solve/S1-shuffle.start13.json",
+      "sha256": "369adc148cca743e601fc3472a0098e635be6380ef6b9fe492642584454c34fb"
+    },
+    {
+      "bytes": 3360727,
+      "path": "results/sealff600b_1938_20261127/generated/solve/S3-shuffle.start07.json",
+      "sha256": "1f822941dc0cd0a76e3a8f9e30ceaccd2fe6804c2b19c4e448fab10767bac6d9"
+    },
+    {
+      "bytes": 3360727,
+      "path": "results/sealff600b_1938_20261127/generated/solve/S3-shuffle.start13.json",
+      "sha256": "70e531a66068d0598348131c53d04c5a3c5f91cdd6fd4bacb048e0f38b07af74"
+    },
+    {
+      "bytes": 3360727,
+      "path": "results/sealff600b_1938_20261127/generated/solve/S3-shuffle.start12.json",
+      "sha256": "313bc7bc01844e8e8fa163605d7685c9362012c4282afcbca97bc54e068b7483"
+    },
+    {
+      "bytes": 3360727,
+      "path": "results/sealff600b_1938_20261127/generated/solve/S2-shuffle.start14.json",
+      "sha256": "c79033b55922f2b3c879e332bbd6ef4b266d037981845c5391177aff74e1760b"
+    },
+    {
+      "bytes": 3360727,
+      "path": "results/sealff600b_1938_20261127/generated/solve/S4-shuffle.start10.json",
+      "sha256": "e26d7a495c7f7defa1afbd84b12e2595d54f83e7ba0a573b7a662a721f529fbd"
+    }
+  ],
+  "removed_bytes": 26885816,
+  "retained": "Committed verdicts and digests, ignored packets, menus, evaluator vault, witness keys, frozen binaries, source editions and all planted proposal starts.",
+  "status": "RECORDED",
+  "utc": "2026-11-27T17:36:11.691+00:00"
+}

@@ -1,3 +1,77 @@
+<!-- BEGIN_SEALFF600B_1938 -->
+
+## Daily summary — November 27, 2026 UTC, step 1938
+
+The updated reader recovered readable Finnish from the older practice puzzle and recreated all nine coded messages.
+The shorter preparation read 2 of two practice puzzles and the full preparation read 2 of two.
+The test selected P18, and the rehearsal shuffle had no key among the allowed choices.
+1 of 4 sealed decks read, 4 of 4 shuffles proved keyless, and 0 wrong keys.
+The next task is to run the omitted nineteenth proposer start on the three opened misses and test whether it restores replay-critical move rows.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1938 intake / 1 | The pinned v2 reader can read the 600-letter Finnish practice control. | Verify digests and run the retained FB-600 menu through the frozen reader. | **PASS.** 1,017/1,027 letters. [Receipt](../results/sealff600b_1938_20261127/FB600_REPLAY.json) |
+| 1938 rehearsal / 1 | Completing the menu allows the stronger reader to read at least one rehearsal deck. | Compare 19 and 18 starts on two opened decks, and test the matched shuffle under P19. | **PASS.** The shorter preparation read 2 of two practice puzzles and the full preparation read 2 of two. The test selected P18, and the rehearsal shuffle had no key among the allowed choices. [Receipt](../results/sealff600b_1938_20261127/STAGE1.json) |
+| 1938 sealed / 1 | At least three Finnish decks read at 600 supplied letters and all four shuffles are keyless. | Use the frozen selected menu and v2-first reader portfolio. | **FAIL.** 1 of 4 sealed decks read, 4 of 4 shuffles proved keyless, and 0 wrong keys. [Tracked row](../results/sealff600b_1938_20261127/TRACKED_ROW.json) |
+
+| UTC date / step | Reader and proposal rule | Known letters and result | Budget |
+| --- | --- | --- | --- |
+| 2026-11-27 / 1938 | ff1930-v2, conditional 1896 arm A, P18 | 600 direct. 1 of 4 sealed decks read, 4 of 4 shuffles proved keyless, and 0 wrong keys. Tracked benchmark 720. | 2,400 proposal and 1,500 solver CPU s per case. |
+
+[Report](SEALFF600B_20261127.md)
+
+<!-- END_SEALFF600B_1938 -->
+
+<!-- Folded in step 1938 · notes/pending/step1935_IDEAS_ROWS.md · fdb922b46565ee7c5347912ce35bd239592db3a1c815d62745f1245543da28b0 -->
+
+## Step 1935 · Fresh English W4 at 600 letters
+
+Frozen ff1930-v2 read 0 of 3 fresh opened English W4 decks with 600 supplied letters plus copies. The rehearsal gate stopped the run before a sealed verdict.
+
+| Tier / step | Idea | Test and control | Result |
+| --- | --- | --- | --- |
+| 1 / 1935 | Transfer the frozen cached-frontier W4 reader to fresh English books. | Three opened decks, EN0, and a matched shuffle at 1,500 solver CPU s each. The sealed stage required 2/3 opened reads and a keyless shuffle. | Opened 0/3, sealed not run. [Report](../SEALEN600_20261127.md) |
+
+<!-- Folded in step 1938 · notes/pending/step1939_IDEAS_ROWS.md · db8733cb43abd0ca2aa1d8944a60ec915f5e490c5ad863db161a226e4be550a7 -->
+
+# Step 1939 · Menu-free English W4 growth
+
+The reader used one new row at a time, but both English pilots ran out of time with every selected mutable row wrong under the replay grade. The held-out test stayed closed, and the supplied-move EN1 control read all 1,027 letters.
+
+## Tier 1
+
+| UTC date · step | Test | Evidence | Verdict |
+| --- | --- | --- | --- |
+| 2026-11-27 · 1939 | Grow exact W4 move frontiers without proposal menus, with sites and 600 original English letters plus copy ties. Bind the reset lazily and backjump on origin conflicts. | EN1 and R1 capped at 300 CPU s each. EN1 grew 14 mutable rows, R1 grew 8, and none matched or replayed as substitutions. Growth stopped at row 20 with 154 cells and row 18 with 88 cells, respectively, both before withheld cells. Supplied-move EN1 replayed 1,027/1,027. | UNCLEAR within budget. Pilot gate closed, held-out panel unmeasured. |
+
+## RESEARCH_STATE
+
+| Date · step | Solver and supply | Tracked number | Budget |
+| --- | --- | --- | --- |
+| 2026-11-27 · 1939 | gm1939-v1, sites and English 600 plus copy ties | Pilot 0/2 reads. Correct mutable rows EN1 0/14, R1 0/8. Held-out panel unmeasured. | 300 CPU s/case |
+
+[Report](../GROWFREE_20261127.md) · [Tracked row](../../results/growfree_1939_20261127/TRACKED_ROW.json)
+
+<!-- Folded in step 1938 · notes/pending/step1940_IDEAS_ROWS.md · ac99ea91aa714c4e67b38759e064aae6d137f38f6c2f2c738ede7bbdda96f2d8 -->
+
+# Step 1940 · Symbolic pulls for English W4 growth
+
+Twelve of the 22 wrong rows changed a pull the fitted prefix used, so the gate for building the symbolic solver closed. The fully supplied control read all 1,027 letters, and none of the six runs with two, four or eight planted moves found an additional correct row or a readable result.
+
+## Tier 1
+
+| UTC date · step | Test | Evidence | Verdict |
+| --- | --- | --- | --- |
+| 2026-11-27 · 1940 | Audit observed pulls in the sealed EN1-600 and R1 witnesses and test the frozen gm1939-v1 oracle-prefix ladder. | Class (a)/(b) counts were EN1 6/8 and R1 4/4. Original grades were 1/15 and 1/9, with only the supplied identity correct. All six oracle rungs capped at 300 CPU s each with zero further correct rows. Supplied-move EN1 replayed 1,027/1,027. | UNCLEAR within budget. The Stage 1 gate closed at 10/22. The symbolic solver, new pilots, held-out panel and shuffles were unrun. |
+
+## RESEARCH_STATE
+
+| Date · step | Solver and supply | Tracked number | Budget |
+| --- | --- | --- | --- |
+| 2026-11-27 · 1940 | gm1939-v1 with reader sites, 600 original English letters plus copy ties and the identity row. Oracle rungs also supplied 2, 4 or 8 planted moves. | Historical pilots 0/2 reads, EN1 1/15 and R1 1/9 correct rows. Oracle 0/6 reads and zero additional correct rows. Held-out and shuffle outcomes unmeasured. | 300 solver CPU s per pilot or oracle case. The six oracle runs used 1,800.002157 solver CPU s. |
+
+[Report](../GROWSYM_20261127.md) · [Tracked row](../../results/growsym_1940_20261127/TRACKED_ROW.json)
+
 <!-- BEGIN_SEALFF600_1934 -->
 
 ## Daily summary — November 27, 2026 UTC, step 1934

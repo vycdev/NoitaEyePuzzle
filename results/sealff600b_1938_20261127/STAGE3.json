@@ -1,0 +1,582 @@
+{
+  "awake_seconds": 5108.727,
+  "keyless_shuffles": 4,
+  "owner_gate_credit": false,
+  "proposal_cpu_seconds": 7062.816431,
+  "proposal_rule": "P18",
+  "reads": 1,
+  "remaining_awake_seconds": 9291.273,
+  "scores": {
+    "S1": {
+      "certificate": null,
+      "correct_letters": null,
+      "found": false,
+      "oracle": {
+        "arm_a_missing": [
+          2,
+          5,
+          9,
+          16,
+          22,
+          23,
+          25
+        ],
+        "completed_starts": 18,
+        "frontier_fixed": null,
+        "frontier_prefix_ladder": [
+          {
+            "d": 2,
+            "dropped": [
+              5,
+              16
+            ],
+            "locally_critical_missing": [
+              2,
+              9
+            ],
+            "raw_missing": [
+              2,
+              9,
+              22,
+              23,
+              25
+            ],
+            "reason": "incompatible known-prefix glyph routes",
+            "status": "PROVED_KEYLESS"
+          },
+          {
+            "d": 4,
+            "dropped": [
+              5,
+              16,
+              22,
+              23
+            ],
+            "locally_critical_missing": [
+              2,
+              9
+            ],
+            "raw_missing": [
+              2,
+              9,
+              25
+            ],
+            "reason": "incompatible known-prefix glyph routes",
+            "status": "PROVED_KEYLESS"
+          },
+          {
+            "d": 6,
+            "dropped": [
+              5,
+              16,
+              22,
+              23,
+              25,
+              3
+            ],
+            "locally_critical_missing": [
+              2,
+              9
+            ],
+            "raw_missing": [
+              2,
+              9
+            ],
+            "reason": "incompatible known-prefix glyph routes",
+            "status": "PROVED_KEYLESS"
+          }
+        ],
+        "held_wrong": [
+          9
+        ],
+        "menu_complete": true,
+        "menu_membership": {
+          "A": {
+            "blocked_row": 2,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          },
+          "B": {
+            "blocked_row": 2,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          }
+        },
+        "no_single_row_replay_in_arm_a": [
+          2,
+          9
+        ],
+        "no_single_row_replay_in_union": [
+          2
+        ],
+        "one_row_scope": "Planted reset, text and other rows fixed across complete messages.",
+        "selected": {
+          "equivalent_letters": [
+            5,
+            16,
+            22,
+            23,
+            25
+          ],
+          "raw_wrong": 8,
+          "truly_wrong": 3,
+          "wrong_letters": [
+            1,
+            2,
+            9
+          ]
+        },
+        "union_missing": [
+          2,
+          5,
+          16,
+          22,
+          23,
+          25
+        ]
+      },
+      "proposal_cpu_seconds": 817.761738,
+      "read": false,
+      "reader": "1896 arm A",
+      "reader_stages": {
+        "1896 arm A": "PROVED_KEYLESS",
+        "ff1930-v2": "KEYLESS_PREFIX_LADDER"
+      },
+      "replay": null,
+      "solver_cpu_seconds": 11.127699,
+      "starts": 18,
+      "status": "PROVED_KEYLESS",
+      "wrong_key": false
+    },
+    "S1-shuffle": {
+      "found": false,
+      "keyless": true,
+      "proposal_cpu_seconds": 817.560821,
+      "reader": "1896 arm A",
+      "reader_stages": {
+        "1896 arm A": "PROVED_KEYLESS",
+        "ff1930-v2": "KEYLESS_PREFIX_LADDER"
+      },
+      "replay": null,
+      "solver_cpu_seconds": 11.162701999999998,
+      "starts": 18,
+      "status": "PROVED_KEYLESS",
+      "wrong_key": false
+    },
+    "S2": {
+      "certificate": null,
+      "correct_letters": null,
+      "found": false,
+      "oracle": {
+        "arm_a_missing": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          10,
+          16,
+          17,
+          21,
+          22,
+          23,
+          25
+        ],
+        "completed_starts": 18,
+        "frontier_fixed": null,
+        "frontier_prefix_ladder": [
+          {
+            "d": 2,
+            "dropped": [
+              1,
+              2
+            ],
+            "locally_critical_missing": [
+              6,
+              7,
+              10,
+              17,
+              21
+            ],
+            "raw_missing": [
+              5,
+              6,
+              7,
+              10,
+              16,
+              17,
+              21,
+              22,
+              23,
+              25
+            ],
+            "reason": "incompatible known-prefix glyph routes",
+            "status": "PROVED_KEYLESS"
+          },
+          {
+            "d": 4,
+            "dropped": [
+              1,
+              2,
+              5,
+              16
+            ],
+            "locally_critical_missing": [
+              6,
+              7,
+              10,
+              17,
+              21
+            ],
+            "raw_missing": [
+              6,
+              7,
+              10,
+              17,
+              21,
+              22,
+              23,
+              25
+            ],
+            "reason": "incompatible known-prefix glyph routes",
+            "status": "PROVED_KEYLESS"
+          },
+          {
+            "d": 6,
+            "dropped": [
+              1,
+              2,
+              5,
+              16,
+              22,
+              23
+            ],
+            "locally_critical_missing": [
+              6,
+              7,
+              10,
+              17,
+              21
+            ],
+            "raw_missing": [
+              6,
+              7,
+              10,
+              17,
+              21,
+              25
+            ],
+            "reason": "incompatible known-prefix glyph routes",
+            "status": "PROVED_KEYLESS"
+          }
+        ],
+        "held_wrong": [
+          6,
+          10,
+          17,
+          21
+        ],
+        "menu_complete": true,
+        "menu_membership": {
+          "A": {
+            "blocked_row": 6,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          },
+          "B": {
+            "blocked_row": 6,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          }
+        },
+        "no_single_row_replay_in_arm_a": [
+          6,
+          7,
+          10,
+          17,
+          21
+        ],
+        "no_single_row_replay_in_union": [
+          6,
+          7,
+          10,
+          17,
+          21
+        ],
+        "one_row_scope": "Planted reset, text and other rows fixed across complete messages.",
+        "selected": {
+          "equivalent_letters": [
+            1,
+            2,
+            5,
+            16,
+            22,
+            23,
+            25
+          ],
+          "raw_wrong": 12,
+          "truly_wrong": 5,
+          "wrong_letters": [
+            6,
+            7,
+            10,
+            17,
+            21
+          ]
+        },
+        "union_missing": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          10,
+          16,
+          17,
+          21,
+          22,
+          23,
+          25
+        ]
+      },
+      "proposal_cpu_seconds": 913.47196,
+      "read": false,
+      "reader": "1896 arm A",
+      "reader_stages": {
+        "1896 arm A": "PROVED_KEYLESS",
+        "ff1930-v2": "KEYLESS_PREFIX_LADDER"
+      },
+      "replay": null,
+      "solver_cpu_seconds": 8.229912,
+      "starts": 18,
+      "status": "PROVED_KEYLESS",
+      "wrong_key": false
+    },
+    "S2-shuffle": {
+      "found": false,
+      "keyless": true,
+      "proposal_cpu_seconds": 913.243462,
+      "reader": "1896 arm A",
+      "reader_stages": {
+        "1896 arm A": "PROVED_KEYLESS",
+        "ff1930-v2": "KEYLESS_PREFIX_LADDER"
+      },
+      "replay": null,
+      "solver_cpu_seconds": 8.117408000000001,
+      "starts": 18,
+      "status": "PROVED_KEYLESS",
+      "wrong_key": false
+    },
+    "S3": {
+      "certificate": {
+        "certified": 0,
+        "correct": 1027,
+        "differences": [],
+        "exact_planted_key": false,
+        "fixed_schedule_certificate": {
+          "certified_lower_bound": 1,
+          "cpu_seconds": 0.01532,
+          "key_count": 1,
+          "named_by_prefix": 83,
+          "phase": "complete suffix check",
+          "search_nodes": 1,
+          "status": "key found"
+        },
+        "read": true,
+        "replay": {
+          "decoded": true,
+          "forward": true,
+          "letters": 1027,
+          "messages": 9,
+          "reverse": true
+        },
+        "reset_sha256": "263391cabee72b2d670643f3c6b5fc46a201891c909a5a8feb40728781e10226",
+        "same_reset_as_plant": true
+      },
+      "correct_letters": 1027,
+      "found": true,
+      "proposal_cpu_seconds": 952.324219,
+      "read": true,
+      "reader": "ff1930-v2",
+      "reader_stages": {
+        "ff1930-v2": "KEY"
+      },
+      "replay": {
+        "decoded": true,
+        "forward": true,
+        "letters": 1027,
+        "messages": 9,
+        "reverse": true
+      },
+      "solver_cpu_seconds": 3.347535,
+      "starts": 18,
+      "status": "KEY",
+      "wrong_key": false
+    },
+    "S3-shuffle": {
+      "found": false,
+      "keyless": true,
+      "proposal_cpu_seconds": 952.137979,
+      "reader": "1896 arm A",
+      "reader_stages": {
+        "1896 arm A": "PROVED_KEYLESS",
+        "ff1930-v2": "KEYLESS_PREFIX_LADDER"
+      },
+      "replay": null,
+      "solver_cpu_seconds": 64.907453,
+      "starts": 18,
+      "status": "PROVED_KEYLESS",
+      "wrong_key": false
+    },
+    "S4": {
+      "certificate": null,
+      "correct_letters": null,
+      "found": false,
+      "oracle": {
+        "arm_a_missing": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          23,
+          25
+        ],
+        "completed_starts": 18,
+        "frontier_fixed": null,
+        "frontier_prefix_ladder": [
+          {
+            "d": 2,
+            "dropped": [
+              1,
+              2
+            ],
+            "locally_critical_missing": [
+              6
+            ],
+            "raw_missing": [
+              5,
+              6,
+              16,
+              23,
+              25
+            ],
+            "reason": "SAT refutation",
+            "status": "PROVED_KEYLESS"
+          },
+          {
+            "d": 4,
+            "dropped": [
+              1,
+              2,
+              5,
+              16
+            ],
+            "locally_critical_missing": [
+              6
+            ],
+            "raw_missing": [
+              6,
+              23,
+              25
+            ],
+            "reason": "SAT refutation",
+            "status": "PROVED_KEYLESS"
+          },
+          {
+            "d": 6,
+            "dropped": [
+              1,
+              2,
+              5,
+              16,
+              23,
+              25
+            ],
+            "locally_critical_missing": [
+              6
+            ],
+            "raw_missing": [
+              6
+            ],
+            "reason": "SAT refutation",
+            "status": "PROVED_KEYLESS"
+          }
+        ],
+        "held_wrong": [],
+        "menu_complete": true,
+        "menu_membership": {
+          "A": {
+            "blocked_row": 6,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          },
+          "B": {
+            "blocked_row": 6,
+            "status": "NO_WITNESS_CONSTRUCTED"
+          }
+        },
+        "no_single_row_replay_in_arm_a": [
+          6
+        ],
+        "no_single_row_replay_in_union": [
+          6
+        ],
+        "one_row_scope": "Planted reset, text and other rows fixed across complete messages.",
+        "selected": {
+          "equivalent_letters": [
+            1,
+            2,
+            5,
+            16,
+            23,
+            25
+          ],
+          "raw_wrong": 9,
+          "truly_wrong": 3,
+          "wrong_letters": [
+            6,
+            9,
+            24
+          ]
+        },
+        "union_missing": [
+          1,
+          2,
+          5,
+          6,
+          16,
+          23,
+          25
+        ]
+      },
+      "proposal_cpu_seconds": 848.302679,
+      "read": false,
+      "reader": "1896 arm A",
+      "reader_stages": {
+        "1896 arm A": "PROVED_KEYLESS",
+        "ff1930-v2": "KEYLESS_PREFIX_LADDER"
+      },
+      "replay": null,
+      "solver_cpu_seconds": 65.30273700000001,
+      "starts": 18,
+      "status": "PROVED_KEYLESS",
+      "wrong_key": false
+    },
+    "S4-shuffle": {
+      "found": false,
+      "keyless": true,
+      "proposal_cpu_seconds": 848.013573,
+      "reader": "1896 arm A",
+      "reader_stages": {
+        "1896 arm A": "PROVED_KEYLESS",
+        "ff1930-v2": "KEYLESS_PREFIX_LADDER"
+      },
+      "replay": null,
+      "solver_cpu_seconds": 51.45294,
+      "starts": 18,
+      "status": "PROVED_KEYLESS",
+      "wrong_key": false
+    }
+  },
+  "solver_cpu_seconds": 223.64838600000002,
+  "status": "FAIL",
+  "tracked_letters": 720,
+  "utc": "2026-11-27T17:34:43.749+00:00",
+  "wrong_keys": 0
+}

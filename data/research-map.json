@@ -14646,12 +14646,12 @@
       "kind": "test",
       "status": "calibration",
       "title": "Frozen Finnish W4 readers at 600 known letters",
-      "entryCondition": "Verify both readers on the opened FB-600 packet, then test two fresh rehearsal decks and a matched shuffle.",
-      "rule": "Use the frontier-first reader with up to 1000 CPU seconds, then arm A only after a scoped keyless proof, within 1500 solver CPU seconds total. Require exact re-encryption, a certified text with at least 98% agreement, and a 3 of 4 sealed pass with four keyless shuffles and zero wrong keys.",
-      "observed": "Both readers passed the archived FB-600 replay. Both new rehearsal decks capped on the 19th proposal start before reaching a reader. The matched shuffle was proved keyless in 80.056 solver CPU seconds. The opened oracle constructed exact replay witnesses from both partial menus. The sealed panel stayed gated and the tracked count remains 720.",
+      "entryCondition": "Step 1934 hit its preparation cap. Step 1938 checked the frozen stronger reader on FB-600 and rehearsed both fixed proposal lengths.",
+      "rule": "Use ff1930-v2 for up to 1,000 CPU seconds, with 1896 arm A after a keyless proof, within 1,500 solver CPU seconds total. Require 98% letter agreement, exact replay, three of four sealed reads, four keyless shuffles and zero wrong keys.",
+      "observed": "Step 1934 reached the preparation cap on both rehearsals. 1 of 4 sealed decks read, 4 of 4 shuffles proved keyless, and 0 wrong keys.",
       "description": "Tests whether the known-letter benchmark moves from 720 to 600 on fresh sealed Finnish W4 practice decks.",
       "limits": "Synthetic calibration with supplied letter-reading sites and copied-letter constraints. Zero Eye-input or owner recovery-gate credit.",
-      "next": "Freeze an 18-start proposal rule and test it on the two retained rehearsal decks and their matched shuffle.",
+      "next": "Run the omitted nineteenth proposer start on the three opened misses and test whether it restores replay-critical move rows.",
       "evidence": [
         {
           "label": "Step 1934 report",
@@ -14660,6 +14660,14 @@
         {
           "label": "Tracked result",
           "path": "results/sealff600_1934_20261127/TRACKED_ROW.json"
+        },
+        {
+          "label": "Step 1938 report",
+          "path": "notes/SEALFF600B_20261127.md"
+        },
+        {
+          "label": "Step 1938 tracked row",
+          "path": "results/sealff600b_1938_20261127/TRACKED_ROW.json"
         }
       ]
     }
