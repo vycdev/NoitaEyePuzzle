@@ -1,0 +1,56 @@
+{
+  "awake_seconds": 10260.935,
+  "original_evaluator_files_opened": 0,
+  "other_clones_opened": [],
+  "remaining_awake_seconds": 4139.065,
+  "reproduction_commands": [
+    "python -B scripts/cp1876_pilot.py trial",
+    "python -B scripts/cp1876_allocate.py run"
+  ],
+  "reproduction_setup": "Use the pinned 1873 inputs and 18 copied assets with the task folders and an awake anchor for the replay. Proposal state, stages, seeds and commands here refer to this run.",
+  "retention": {
+    "deleted_bytes": 0,
+    "dependency_receipts": {
+      "STAGE0": {
+        "bytes": 7918,
+        "path": "results/copypilot_1876_20261126/cp1876_STAGE0.json",
+        "sha256": "fb6115628eb756af7e0fc7d0dcdbc276c1575fb26acbbeed56de15eb94ef5e66"
+      },
+      "STAGE1_INPUTS": {
+        "bytes": 9907,
+        "path": "results/copypilot_1876_20261126/cp1876_STAGE1_INPUTS.json",
+        "sha256": "1b41c628653a4f270562d46b85f1d646bc9ac07954242d74fea34a5b89d0f7b2"
+      },
+      "STAGE1_PROPOSALS": {
+        "bytes": 12721,
+        "path": "results/copypilot_1876_20261126/cp1876_STAGE1_PROPOSALS.json",
+        "sha256": "6040ef7cde3b17ee9e90a124230c12740f33daa04f9622100d44499bf35c333c"
+      },
+      "STAGE1_SEALED": {
+        "bytes": 23503,
+        "path": "results/copypilot_1876_20261126/cp1876_STAGE1_SEALED.json",
+        "sha256": "89f8d08b9d2041c4ec8b7692a9dc9746cc07d1a072315248a93d53d08c3bea01"
+      },
+      "STAGE2": {
+        "bytes": 41245,
+        "path": "results/copypilot_1876_20261126/cp1876_STAGE2.json",
+        "sha256": "c06fb35c4ba16bec1a23707788576ddcea5a23ee2bf4bbb58941bd455716d124"
+      }
+    },
+    "kept": "All full proposals, menus, soft weights, solver traces, read decisions, puzzle packets, assets and any fresh follow-up decks",
+    "kept_bytes": 602390586,
+    "proposal_states": [
+      {
+        "bytes": 155008,
+        "path": "generated/copypilot_1876/solve/cp1876_pilot-proposals.json",
+        "sha256": "24a57db4ac53088663a9fd8226c64f11b42de2872a739cc818b9139dc0544e82"
+      }
+    ]
+  },
+  "stage1_proposals_on_origin": "918b8c4520b6bb7740d2c80737345fb2fe83c29d",
+  "stage1_seal": "918b8c4520b6bb7740d2c80737345fb2fe83c29d",
+  "status": "COMPLETE",
+  "synthetic_only": true,
+  "total_charged_cpu_seconds": 16889.100762,
+  "utc": "2026-11-27T00:58:20.981+00:00"
+}
