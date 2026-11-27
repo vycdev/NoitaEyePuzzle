@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import sys
 from time import CLOCK_UPTIME_RAW, clock_gettime, process_time
+from types import ModuleType
 import gc
 
 from mk1961_practice import build_template
@@ -29,6 +30,7 @@ PINS = (*OWN, 'results/opensched_1967_20261128/PROOF.md', SOURCE_RULE, EYE_PIN, 
 INPUTS = GEN / 'practice.json'
 HARD_SHEET = 120
 HARD_EYE = 1800
+ORIGINAL = '8b53924ef8a4a0b4c04adb7ae66f320b47079dda'
 
 
 def awake():
@@ -130,12 +132,37 @@ def freeze():
             rule_sha256=file_hash(OUT.relative_to(ROOT) / 'RULE.json'))
 
 
+def refreeze():
+    tick()
+    receipt('REFREEZE', status='IMPLEMENTATION_ONLY_FROZEN_BEFORE_EYE', raw_eye_reads=0,
+            original_commit=ORIGINAL,
+            original_rule_sha256=file_hash(OUT.relative_to(ROOT) / 'RULE.json'),
+            original_pilot=dict(status='INTERRUPTED_BY_EXECUTOR_BEFORE_EYE', complete_sheets=3,
+                                sheets_cpu=[43.227, 43.436, 48.986],
+                                cause='Long runs of empty score bins and distinguishable but '
+                                      'equivalent history states hit the per-count CPU caps.'),
+            changes='Move the adjacent-age check to the incoming arc. Forget previously used '
+                    'space glyphs absent from all remaining reads of this anchor. Index the '
+                    'lowest occupied degree separately and cache repeat exact products. '
+                    'Use one carry-free digit per coefficient sized to exceed 2 to the '
+                    'number of prefix nodes. No prefix node can belong to two subtrees '
+                    'because identical glyph prefixes have identical space histories. '
+                    'Rules, prior, seeds, tie order and official caps are unchanged. '
+                    'Repeat correctness and replay the same practice packets to verify agreement.',
+            pins={path: file_hash(path) for path in OWN})
+
+
 def verify():
     tick()
     rule = OUT.relative_to(ROOT) / 'RULE.json'
-    origin = on_origin(str(rule), *OWN)
+    amendment = OUT.relative_to(ROOT) / 'REFREEZE.json'
+    origin = on_origin(str(rule), str(amendment), *OWN)
     frozen = read(OUT / 'RULE.json')
-    assert all(file_hash(p) == sha for p, sha in frozen['pins'].items())
+    revised = read(ROOT / amendment)
+    assert revised['original_commit'] == ORIGINAL
+    assert file_hash(rule) == revised['original_rule_sha256']
+    pins = {**frozen['pins'], **revised['pins']}
+    assert all(file_hash(p) == sha for p, sha in pins.items())
     return origin, frozen
 
 
@@ -146,7 +173,7 @@ def opening_labels(body):
 
 def stage1():
     origin, frozen = verify()
-    receipt('STAGE1_START', status='START', frozen_on_origin=origin, raw_eye_reads=0)
+    receipt('STAGE1_OPT_START', status='START', frozen_on_origin=origin, raw_eye_reads=0)
     toys = toy_checks(frozen['cases']['toy_seed'], tick)
     f = setup(frozen)
     template = build_template(f, tick)
@@ -174,13 +201,36 @@ def stage1():
                         census.clear()
                         sound.append(dict(tag=tag, k=k, arm=arm, admitted=passed))
                         if not passed:
-                            receipt('STAGE1', status='STOP_PRUNED_PLANT', checks=sound, toys=toys)
+                            receipt('STAGE1_OPT', status='STOP_PRUNED_PLANT', checks=sound, toys=toys)
                             raise RuntimeError(f'Pruned true schedule on {tag} {k} {arm}')
-    write(INPUTS, packets)
-    receipt('STAGE1', status='PASS', raw_eye_reads=0, toy_decks=len(toys),
-            toy_survivor_sets=toys, planted_membership=sound, practice_sha256=file_hash(INPUTS.relative_to(ROOT)),
+    assert packets == read(INPUTS)
+    comparisons = compare_original(packets, frozen)
+    receipt('STAGE1_OPT', status='PASS', raw_eye_reads=0, toy_decks=len(toys),
+            toy_survivor_sets=toys, planted_membership=sound, exact_original_matches=comparisons,
+            practice_sha256=file_hash(INPUTS.relative_to(ROOT)),
             cases=[{key: packet[key] for key in ('tag', 'cipher_sha256', 'opening_sha256', 'info')}
                    for packet in packets])
+
+
+def compare_original(packets, frozen):
+    original = ModuleType('os1967_filter_original')
+    exec(compile(git('show', f'{ORIGINAL}:scripts/os1967_filter.py'), 'original', 'exec'),
+         original.__dict__)
+    compared = []
+    for packet in (packets[0], packets[4], packets[8], packets[16]):
+        k = 12
+        glyphs = [row[:k] for row in packet['glyphs']]
+        masks = [m & ((1 << k) - 1) for m in packet['source_masks']]
+        for arm in ARMS:
+            costs = frozen['prior'][arm]['costs']
+            pair = [make(glyphs, costs, tick) for make in (Census, original.Census)]
+            first, old = pair
+            assert first.coefficients(first.roots) == old.coefficients(old.roots)
+            assert first.rank(masks) == old.rank(masks)
+            for c in pair:
+                c.clear()
+            compared.append(dict(tag=packet['tag'], k=k, arm=arm, coefficients_and_rank=True))
+    return compared
 
 
 def solve(glyphs, costs, cap, masks=None):
@@ -212,10 +262,10 @@ def solve(glyphs, costs, cap, masks=None):
 
 def stage2():
     origin, frozen = verify()
-    correctness = read(OUT / 'STAGE1.json')
+    correctness = read(OUT / 'STAGE1_OPT.json')
     assert correctness['status'] == 'PASS'
     assert file_hash(INPUTS.relative_to(ROOT)) == correctness['practice_sha256']
-    receipt('STAGE2_START', status='START', frozen_on_origin=origin, raw_eye_reads=0)
+    receipt('STAGE2_OPT_START', status='START', frozen_on_origin=origin, raw_eye_reads=0)
     cap_per = frozen['caps']['fit_cpu_seconds_per_sheet_arm_clock']
     rows = []
     for packet in read(INPUTS):
@@ -289,4 +339,4 @@ read_clock = read(OUT / 'START.json')
 
 if __name__ == '__main__':
     assert os.environ.get('OPENBLAS_NUM_THREADS') == '1' and os.environ.get('OMP_NUM_THREADS') == '1'
-    {'freeze': freeze, 'correctness': stage1, 'pilot': stage2, 'eye': stage3}[sys.argv[1]]()
+    {'freeze': freeze, 'refreeze': refreeze, 'correctness': stage1, 'pilot': stage2, 'eye': stage3}[sys.argv[1]]()

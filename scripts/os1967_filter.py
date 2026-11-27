@@ -29,18 +29,40 @@ class Census:
         self.max_word = len(costs) - 1
         self.costs = costs
         self.classes = prefix_classes(glyphs)
-        self.roots = ((0, 0, (1 << self.bodies) - 1, 0, 0),)
-        self.digit = (self.k * self.bodies + 8) // 8
+        self.roots = ((0, 0, (1 << self.bodies) - 1, 0),)
+        prefix_nodes = sum(len(set(column)) for column in self.classes)
+        self.digit = (prefix_nodes + 8) // 8
         self.width = 8 * self.digit
         self.digit_mask = (1 << self.width) - 1
         self.tick = tick
         self.filtered = filtered
-        # Use per-instance caches: releasing an instance releases the census.
+        self.window = tuple(
+            tuple(tuple(self.bits(row[t:end]) for end in range(t, self.k + 1))
+                  for t in range(self.k))
+            for row in glyphs
+        )
+        # Per-instance caches are released after each census.
         self.glyph_groups = lru_cache(None)(self.glyph_groups)
         self.node_count = lru_cache(None)(self.node_count)
         self.edges = lru_cache(None)(self.edges)
+        self.visible_until = lru_cache(None)(self.visible_until)
         self.polynomial = lru_cache(None)(self.polynomial)
+        self.multiply = lru_cache(2048)(self.multiply)
         self.coefficients = lru_cache(None)(self.coefficients)
+
+    @staticmethod
+    def bits(glyphs):
+        bits = 0
+        for glyph in glyphs:
+            bits |= 1 << glyph
+        return bits
+
+    def visible_until(self, start, t, mask):
+        end = min(start + self.max_word + 1, self.k)
+        bits = 0
+        for i in members(mask):
+            bits |= self.window[i][t][end - t]
+        return bits
 
     def glyph_groups(self, t, mask):
         groups = {}
@@ -54,7 +76,7 @@ class Census:
 
     def edges(self, state):
         self.tick()
-        start, t, mask, previous, used_spaces = state
+        start, t, mask, used_spaces = state
         age = t - start
         stay_cost, space_cost = self.costs[age]
         if not self.filtered:
@@ -65,19 +87,17 @@ class Census:
                 group = self.classes[t][i]
                 groups[group] = groups.get(group, 0) | (1 << i)
             if len(groups) > 1:
-                children = tuple((start, t, group, 0, 0) for group in groups.values())
+                children = tuple((start, t, group, 0) for group in groups.values())
                 return ((0, 0, children),)
             choices = ((0, mask),)
             present = 0
         else:
             choices = self.glyph_groups(t, mask)
             present = sum(1 << glyph for glyph, _ in choices)
-            if present & previous:
-                return ()
         result = []
         for glyph, spaces in ((-1, 0), *choices):
             ordinary = mask ^ spaces
-            if ordinary and stay_cost is None or spaces and space_cost is None:
+            if (ordinary and stay_cost is None) or (spaces and space_cost is None):
                 continue
             bit = (1 << glyph) if spaces and self.filtered else 0
             if bit & used_spaces:
@@ -90,37 +110,58 @@ class Census:
             children = []
             if t + 1 < self.k:
                 if ordinary:
-                    children.append((start, t + 1, ordinary, present, used_spaces | bit))
+                    if self.filtered and any(present & (1 << g)
+                                             for g, _ in self.glyph_groups(t + 1, ordinary)):
+                        continue
+                    active = ((used_spaces | bit) & self.visible_until(start, t + 1, ordinary)
+                              if self.filtered else 0)
+                    children.append((start, t + 1, ordinary, active))
                 if spaces:
-                    children.append((t + 1, t + 1, spaces, 0, 0))
+                    children.append((t + 1, t + 1, spaces, 0))
             result.append((spaces, score, tuple(children)))
         return tuple(result)
 
+    @staticmethod
+    def multiply(left, right):
+        return left * right
+
     def polynomial(self, states):
+        # Store the lowest occupied degree separately. Large runs of zero digits
+        # would otherwise dominate the cost of exact integer multiplication.
         if not states:
-            return 1
+            return 0, 1
         if len(states) > 1:
-            product = 1
+            total_offset, product = 0, 1
             for state in states:
-                product *= self.polynomial((state,))
-                if not product:
-                    break
-            return product
-        result = 0
+                offset, value = self.polynomial((state,))
+                if not value:
+                    return 0, 0
+                total_offset += offset
+                product = self.multiply(product, value) if product > 1 and value > 1 else product * value
+            return total_offset, product
+        terms = []
         for _, score, children in self.edges(states[0]):
-            result += self.polynomial(children) << (self.width * score)
-        return result
+            offset, value = self.polynomial(children)
+            if value:
+                terms.append((offset + score, value))
+        if not terms:
+            return 0, 0
+        lowest = min(offset for offset, _ in terms)
+        return lowest, sum(value << (self.width * (offset - lowest)) for offset, value in terms)
 
     def coefficients(self, states):
-        value = self.polynomial(states)
+        offset, value = self.polynomial(states)
         digits = value.to_bytes(((value.bit_length() + self.width - 1) // self.width) * self.digit, 'little')
-        return tuple(int.from_bytes(digits[i:i + self.digit], 'little')
-                     for i in range(0, len(digits), self.digit))
+        return (0,) * offset + tuple(int.from_bytes(digits[i:i + self.digit], 'little')
+                                     for i in range(0, len(digits), self.digit))
 
     def count_at(self, states, score):
         if score < 0:
             return 0
-        return (self.polynomial(states) >> (self.width * score)) & self.digit_mask
+        offset, value = self.polynomial(states)
+        if score < offset:
+            return 0
+        return (value >> (self.width * (score - offset))) & self.digit_mask
 
     def options(self, children, score):
         if not children:
@@ -157,7 +198,7 @@ class Census:
 
     def contains(self, masks):
         def admitted(state):
-            _, t, mask, _, _ = state
+            _, t, mask, _ = state
             spaces = sum(1 << i for i in members(mask) if masks[i] & (1 << t))
             return any(selected == spaces and all(admitted(child) for child in children)
                        for selected, _, children in self.edges(state))
@@ -171,7 +212,7 @@ class Census:
         earlier = sum(self.coefficients(self.roots)[:score])
         @lru_cache(None)
         def trace(state):
-            _, t, mask, _, _ = state
+            _, t, mask, _ = state
             spaces = sum(1 << i for i in members(mask) if masks[i] & (1 << t))
             for selected, cost, children in self.edges(state):
                 if selected == spaces:
@@ -218,7 +259,7 @@ class Census:
         raise IndexError('Schedule rank exceeds survivor count')
 
     def _unrank(self, state, score, index, result):
-        _, t, _, _, _ = state
+        _, t, _, _ = state
         for spaces, cost, children in self.edges(state):
             count = self.count_at(children, score - cost)
             if index >= count:
@@ -241,7 +282,7 @@ class Census:
 
     def clear(self):
         for cache in (self.glyph_groups, self.node_count, self.edges,
-                      self.polynomial, self.coefficients):
+                      self.polynomial, self.coefficients, self.visible_until, self.multiply):
             cache.cache_clear()
 
 
