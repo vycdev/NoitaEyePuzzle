@@ -1,0 +1,379 @@
+{
+  "awake_seconds": 1198.207,
+  "checked": 3,
+  "corrected_historical_forecasts": [
+    {
+      "case": [
+        "L1249",
+        "EN",
+        6,
+        4,
+        0,
+        "natural"
+      ],
+      "exact_crossing_bracket": [
+        203,
+        null
+      ],
+      "observed_203_non_strict": true,
+      "old_predicted": 46.2906882,
+      "posterior_name_entropy_bits_by_dose": {},
+      "prediction_with_endpoint_replay_discount": 46.290687901629106,
+      "prediction_with_max_possible_post_orbit_discount": 42.84004811006365,
+      "true_replay_class_keys": 1
+    },
+    {
+      "case": [
+        "L1249",
+        "EN",
+        6,
+        4,
+        0,
+        "shuffle"
+      ],
+      "exact_crossing_bracket": [
+        203,
+        null
+      ],
+      "observed_203_non_strict": true,
+      "old_predicted": 64.8575705,
+      "posterior_name_entropy_bits_by_dose": {},
+      "prediction_with_endpoint_replay_discount": 64.85757049969519,
+      "prediction_with_max_possible_post_orbit_discount": 60.022902368901775,
+      "true_replay_class_keys": 1
+    },
+    {
+      "case": [
+        "L1249",
+        "FI",
+        6,
+        4,
+        0,
+        "natural"
+      ],
+      "exact_crossing_bracket": [
+        8,
+        24
+      ],
+      "observed_203_non_strict": false,
+      "old_predicted": 53.149517,
+      "posterior_name_entropy_bits_by_dose": {},
+      "prediction_with_endpoint_replay_discount": 53.14951709515121,
+      "prediction_with_max_possible_post_orbit_discount": 49.18760062977583,
+      "true_replay_class_keys": 1
+    }
+  ],
+  "cpu_seconds": 15.003252,
+  "historical_distinct_exhausted": 248,
+  "independent_pair_oracle": {
+    "L1249": {
+      "normalized_pair_count": 60,
+      "shape_count": 8
+    },
+    "W4": {
+      "normalized_pair_count": 120,
+      "shape_count": 8
+    },
+    "free": {
+      "normalized_pair_count": 168,
+      "shape_count": 4
+    }
+  },
+  "outcomes": [
+    {
+      "anchor_required_in_old_domain": true,
+      "better": 1,
+      "case": [
+        "L1249",
+        "EN",
+        6,
+        4,
+        0,
+        "natural",
+        203
+      ],
+      "census": {
+        "different": {
+          "guard_invalid_pair_bits": 2.584962500721156,
+          "guard_invalid_pairs": 6,
+          "guarded_pairs": 0,
+          "named_text_bits": 2.584962500721156,
+          "named_texts": 6,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": 2.584962500721156,
+          "physical_pairs": 6,
+          "texts_without_guarded_key": 6
+        },
+        "rename": {
+          "guard_invalid_pair_bits": 2.321928094887362,
+          "guard_invalid_pairs": 5,
+          "guarded_pairs": 0,
+          "named_text_bits": 2.321928094887362,
+          "named_texts": 5,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": 2.321928094887362,
+          "physical_pairs": 5,
+          "texts_without_guarded_key": 5
+        },
+        "same_text": {
+          "guard_invalid_pair_bits": 0.0,
+          "guard_invalid_pairs": 1,
+          "guarded_pairs": 0,
+          "named_text_bits": 0.0,
+          "named_texts": 1,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": 0.0,
+          "physical_pairs": 1,
+          "texts_without_guarded_key": 1
+        }
+      },
+      "competing": {
+        "different": {
+          "guard_invalid_pair_bits": 0.0,
+          "guard_invalid_pairs": 1,
+          "guarded_pairs": 0,
+          "named_text_bits": 0.0,
+          "named_texts": 1,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": 0.0,
+          "physical_pairs": 1,
+          "texts_without_guarded_key": 1
+        },
+        "rename": {
+          "guard_invalid_pair_bits": null,
+          "guard_invalid_pairs": 0,
+          "guarded_pairs": 0,
+          "named_text_bits": null,
+          "named_texts": 0,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": null,
+          "physical_pairs": 0,
+          "texts_without_guarded_key": 0
+        },
+        "same_text": {
+          "guard_invalid_pair_bits": null,
+          "guard_invalid_pairs": 0,
+          "guarded_pairs": 0,
+          "named_text_bits": null,
+          "named_texts": 0,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": null,
+          "physical_pairs": 0,
+          "texts_without_guarded_key": 0
+        }
+      },
+      "exact": true,
+      "model_top": "loses",
+      "named": 12,
+      "native_cpu": 0.651174,
+      "native_steps": 1393951,
+      "original_predicted": 46.2906882,
+      "projected": 2,
+      "same_shape_named_orbit": 6,
+      "same_shape_orbit_bits": 2.584962500721156,
+      "score_advantage_bits": {
+        "different": 3.4389331007290025,
+        "rename": -34.28377791455392
+      },
+      "tied_other": 0
+    },
+    {
+      "anchor_required_in_old_domain": true,
+      "better": 1,
+      "case": [
+        "L1249",
+        "EN",
+        6,
+        4,
+        0,
+        "shuffle",
+        203
+      ],
+      "census": {
+        "different": {
+          "guard_invalid_pair_bits": null,
+          "guard_invalid_pairs": 0,
+          "guarded_pairs": 0,
+          "named_text_bits": null,
+          "named_texts": 0,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": null,
+          "physical_pairs": 0,
+          "texts_without_guarded_key": 0
+        },
+        "rename": {
+          "guard_invalid_pair_bits": 2.321928094887362,
+          "guard_invalid_pairs": 5,
+          "guarded_pairs": 0,
+          "named_text_bits": 2.321928094887362,
+          "named_texts": 5,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": 2.321928094887362,
+          "physical_pairs": 5,
+          "texts_without_guarded_key": 5
+        },
+        "same_text": {
+          "guard_invalid_pair_bits": 0.0,
+          "guard_invalid_pairs": 1,
+          "guarded_pairs": 0,
+          "named_text_bits": 0.0,
+          "named_texts": 1,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": 0.0,
+          "physical_pairs": 1,
+          "texts_without_guarded_key": 1
+        }
+      },
+      "competing": {
+        "different": {
+          "guard_invalid_pair_bits": null,
+          "guard_invalid_pairs": 0,
+          "guarded_pairs": 0,
+          "named_text_bits": null,
+          "named_texts": 0,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": null,
+          "physical_pairs": 0,
+          "texts_without_guarded_key": 0
+        },
+        "rename": {
+          "guard_invalid_pair_bits": 0.0,
+          "guard_invalid_pairs": 1,
+          "guarded_pairs": 0,
+          "named_text_bits": 0.0,
+          "named_texts": 1,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": 0.0,
+          "physical_pairs": 1,
+          "texts_without_guarded_key": 1
+        },
+        "same_text": {
+          "guard_invalid_pair_bits": null,
+          "guard_invalid_pairs": 0,
+          "guarded_pairs": 0,
+          "named_text_bits": null,
+          "named_texts": 0,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": null,
+          "physical_pairs": 0,
+          "texts_without_guarded_key": 0
+        }
+      },
+      "exact": true,
+      "model_top": "loses",
+      "named": 6,
+      "native_cpu": 0.590762,
+      "native_steps": 1243256,
+      "original_predicted": 64.8575705,
+      "projected": 1,
+      "same_shape_named_orbit": 6,
+      "same_shape_orbit_bits": 2.584962500721156,
+      "score_advantage_bits": {
+        "different": null,
+        "rename": 0.7855345936560525
+      },
+      "tied_other": 0
+    },
+    {
+      "anchor_required_in_old_domain": true,
+      "better": 0,
+      "case": [
+        "L1249",
+        "FI",
+        6,
+        4,
+        0,
+        "natural",
+        203
+      ],
+      "census": {
+        "different": {
+          "guard_invalid_pair_bits": null,
+          "guard_invalid_pairs": 0,
+          "guarded_pairs": 0,
+          "named_text_bits": null,
+          "named_texts": 0,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": null,
+          "physical_pairs": 0,
+          "texts_without_guarded_key": 0
+        },
+        "rename": {
+          "guard_invalid_pair_bits": 3.4594316186372973,
+          "guard_invalid_pairs": 11,
+          "guarded_pairs": 0,
+          "named_text_bits": 3.4594316186372973,
+          "named_texts": 11,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": 3.4594316186372973,
+          "physical_pairs": 11,
+          "texts_without_guarded_key": 11
+        },
+        "same_text": {
+          "guard_invalid_pair_bits": 0.0,
+          "guard_invalid_pairs": 1,
+          "guarded_pairs": 0,
+          "named_text_bits": 0.0,
+          "named_texts": 1,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": 0.0,
+          "physical_pairs": 1,
+          "texts_without_guarded_key": 1
+        }
+      },
+      "competing": {
+        "different": {
+          "guard_invalid_pair_bits": null,
+          "guard_invalid_pairs": 0,
+          "guarded_pairs": 0,
+          "named_text_bits": null,
+          "named_texts": 0,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": null,
+          "physical_pairs": 0,
+          "texts_without_guarded_key": 0
+        },
+        "rename": {
+          "guard_invalid_pair_bits": null,
+          "guard_invalid_pairs": 0,
+          "guarded_pairs": 0,
+          "named_text_bits": null,
+          "named_texts": 0,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": null,
+          "physical_pairs": 0,
+          "texts_without_guarded_key": 0
+        },
+        "same_text": {
+          "guard_invalid_pair_bits": null,
+          "guard_invalid_pairs": 0,
+          "guarded_pairs": 0,
+          "named_text_bits": null,
+          "named_texts": 0,
+          "named_with_guarded_key": 0,
+          "physical_pair_bits": null,
+          "physical_pairs": 0,
+          "texts_without_guarded_key": 0
+        }
+      },
+      "exact": true,
+      "model_top": "strict",
+      "named": 12,
+      "native_cpu": 0.481989,
+      "native_steps": 963892,
+      "original_predicted": 53.149517,
+      "projected": 2,
+      "same_shape_named_orbit": 12,
+      "same_shape_orbit_bits": 3.584962500721156,
+      "score_advantage_bits": {
+        "different": null,
+        "rename": -53.494790692445235
+      },
+      "tied_other": 0
+    }
+  ],
+  "recovery_budget": 16.0,
+  "remaining_awake_seconds": 9601.793,
+  "target": 198,
+  "utc": "2026-11-27T04:53:54.213+00:00"
+}
