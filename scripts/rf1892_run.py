@@ -169,8 +169,13 @@ def answers():
     """Read the committed archive only following both publication checks."""
     confirm_pushed(path("protocol"))
     confirm_pushed(path("rankings"))
+    amendment = read(path("runner_correction"))
+    if amendment:
+        confirm_pushed(path("runner_correction"))
+        assert amendment["original_protocol"] == pin(path("protocol"))
     for spec in read(path("protocol"))["code"]:
-        verify(spec)
+        replacement = amendment["runner"] if amendment and spec["path"] == amendment["runner"]["path"] else spec
+        verify(replacement)
     lift = read(archive("lift"))
     for tag, revision in lift["decisions"].items():
         assert confirm_pushed(archive(f"decision_{tag}")) == revision
@@ -206,7 +211,6 @@ def count_checks():
 
 
 def reader(tag, label, released, *, pilot_truth=None, oracle_truth=None):
-    from lw1780_layout import install
     from sh1723_run import Worker
     import sh1723_run
     import wr1784_repair
@@ -221,7 +225,6 @@ def reader(tag, label, released, *, pilot_truth=None, oracle_truth=None):
         return checkpoint(f"skip_{label}", status="TOTAL_CPU_LIMIT", case=tag, spent_trial_cpu_seconds=previous)
     if remaining() <= RESERVE:
         return checkpoint(f"skip_{label}", status="AWAKE_LIMIT", case=tag)
-    install()
     free_disk()
     report = decision(tag)
     packet_path = packet(tag)
@@ -331,7 +334,7 @@ def grade_ranking():
     with answers() as keys:
         for tag in CASES:
             pkt = read(packet(tag))
-            truth = load(read(archive("seal"))["pilot"]) if tag == "P" else keys[tag]["answer"]
+            truth = (load(read(archive("seal"))["pilot"]) if tag == "P" else keys[tag])["answer"]
             selected = load(decision(tag)["selected"]["proposal"])["T"]
             wrong = row_grades(pkt, truth, selected)["wrong_letters"]
             order = [entry["row"] for entry in ranks[tag]]
