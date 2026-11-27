@@ -1,3 +1,21 @@
+## Daily summary — November 27, 2026 UTC, step 1949
+
+We tested two ways to read Finnish practice messages while keeping the starting deck hidden.
+Both methods read one deck with ten unknown move rules and reproduced all nine messages.
+Passing a short list of move choices to the earlier reader let that deck read with twelve unknown rules, and the shuffled copy had no legal key.
+The second deck still stalled, and both decks reached the processing limit with sixteen unknown rules.
+The next test will use letters already read to narrow the remaining moves during the search.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1949 intake and validation / 1 | The frozen roots and supplied-row reading reproduce, and incremental domains agree with exhaustive checks. | Verify the three predecessors, replay all nine messages of both keys, recover the supplied-row control and compare both arms to brute force. | **PASS.** Row-6 control recovered 1,025/1,027 with nine exact replays. Forty toys, 1,188 full queue comparisons and both planted paths passed. [Validation](../results/arcqueue_1949_20261127/STAGE1.json) |
+| 1949 queue and handoff / 1 | Queuing affected relations or handing off the small domains reads ten-free-row practice decks. | Give Q and H up to 300 search CPU seconds each on FA and FB. | **Practice read on FA.** Both arms read 1,025/1,027 with nine exact replays. Both FB runs capped at 646/918 with zero keys. [Pilot](../results/arcqueue_1949_20261127/STAGE2_FINAL.json) |
+| 1949 wider ladder / 1 | A ten-row read extends to both decks with twelve or more free rows. | Use the 10/60/300-second ladder, matched shuffles at reading rungs, and stop at the first dual cap. | **Partial.** H read FA at 12 in 49.704 CPU s, and its shuffle was keyless. Q capped on both at 12, H capped on FB at 12 and on both at 16 before handoff. The fresh panel stayed gated. [Report](ARCQUEUE_20261127.md) |
+
+| UTC date | Step | Solver and inputs | Free rows read | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1949 | aq1949-v1 Q and H, W4 Finnish 360 plus copy-derived letters and reader sites, starting deck withheld | FA read with 10 in Q and 12 in H. FB capped. | 300 search CPU s per pilot case, 10/60/300 on the ladder and 300 per matched shuffle. [Tracked number](../results/arcqueue_1949_20261127/TRACKED_ROW.json) |
+
 ## Daily summary — November 27, 2026 UTC, step 1947
 
 We tested whether following the same card through several unknown moves could narrow the choices on a Finnish practice puzzle.
@@ -14,6 +32,83 @@ The next test will revisit only the checks affected by each new move choice.
 | UTC date | Step | Solver and inputs | Free rows read | Budget |
 | --- | --- | --- | --- | --- |
 | 2026-11-27 | 1947 | aj1947-v1, W4 Finnish 360 plus copy-derived letters and reader sites, deck withheld | FA ten capped. FB had no reading run. No ladder reads. | 300 search CPU seconds for the pilot. [Tracked number](../results/arcjoint_1947_20261127/TRACKED_ROW.json) |
+
+<!-- Folded in step 1949 · notes/pending/step1941_IDEAS_ROWS.md · 4a5c78b526a0c4f8d3374e18334dab4d20aa65f09c794fac0261bf28917091c5 -->
+
+# Step 1941 · Recovery after differences
+
+A 16- or 32-card move on the space letter, with ordinary letters sharing one advance, reproduced both the returns to agreement and the unrelated-pair counts. The opened 16-card reader found no keys or readable text on any of the four plants or four shuffles at 0, 50 or 120 supplied letters.
+
+## Tier 1
+
+| UTC date · step | Test | Evidence | Verdict |
+| --- | --- | --- | --- |
+| 2026-11-27 · 1941 | Replay the four public recovery patterns and post-opening agreement across 36 pairs. | All four literal patterns matched. E1/W1 returns lasted 4, 13 and 1 reads. Across 30 unrelated pairs the four counts were 12/492, 19/600, 5/600, 17/1,409. Step 1774 reproduced 160 archived pilot records and step 1775 matched its committed non-adjacent example. | PASS for replay. The 17 in the +2 chart counts distinct glyphs. |
+| 2026-11-27 · 1941 | Compare seven move families on the frozen recovery and unrelated-pair score. | Larger power pilot cleared 4/5 separator plants and 5/5 L1249 controls. Across 98,304 keys per setting, the 16-card and 32-card versions passed at 713×/708× and 269×/267× versus L1249/W4. Nominal costs are 652.27 and 746.52 bits. | SIGNAL for the practice law. Both baselines had zero joint hits. Substituting their conservative 95% upper bounds still clears 20×. |
+| 2026-11-27 · 1941 | Run the frozen 16-card separator reader on four opened plants and four matched shuffles. | 32/32 exhaustive toys, four full-key controls and 24 timed checks. At 0/50/120 letters, plants read 0/4 at every rung. All runs capped with zero keys. The deepest chronological read was at clock 9. Shuffles first differ at 25. | UNCLEAR for recovery within 1,500 CPU seconds per case. Zero recovery-gate credit. |
+
+## Proposed EYE_FACTS entry
+
+**RECOVERAFTER1941 — literal returns constrain the relative deck permutation on the glyphs read.** If two branches share a literal hidden suffix under fixed emit-then-permute updates, the same relative glyph permutation relates their emissions throughout that suffix. Equal emitted glyphs identify fixed points of that permutation. The control has unequal nine-card states and four consecutive equal reads after the differing letter. On the public bodies, E1/W1 has literal returns of lengths 4, 13 and 1 and a 20-read shifted chart with 17 distinct glyphs and zero fixed images. The 16- and 32-card separator laws pass a conditioned replay against L1249/W4 at 713×/708× and 269×/267× after the menu penalty, with all four unrelated bins covered. The calibration uses published patterns and assumed source copies. The opened reader capped in all 24 practice runs.
+
+[Report](RECOVERAFTER_20261127.md) · [Pattern control](../results/recoverafter_1941_20261127/STAGE0.json) · [Calibration](../results/recoverafter_1941_20261127/STAGE2.json) · [Ladder](../results/recoverafter_1941_20261127/STAGE3.json)
+
+<!-- Folded in step 1949 · notes/pending/step1948_IDEAS_ROWS.md · e4196ff845d6b7e3832d5d7caa26698545388383160c8bc16aae668fbd3aa440 -->
+
+# Step 1948 · Tier 1 handoff
+
+A run of five equal glyphs usually tied the same letters on practice decks, but the rule accepted too many cells after an unrelated message replaced W1 with its opening preserved. The failure closed the Eye, crib and scripture checks, and no readable text appeared.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1948 intake | 1 | A cross-law return-cell precision test is a distinct use of the existing detector and tree. | Read the listed facts and ledger, replay both detector snapshots, and reproduce known-key checks. | PASS. No exact repeat, six archived digests, 12 fresh deck round trips and 162 native message checks. |
+| 1948 calibration | 1 | Same-clock equal cells after a difference block can supply a high-precision tie across five laws. | Select one rule from 284 contexts and test it on 96 held-out decks per configuration with two controls. | NOTHING for hard ties. The five-glyph rule had 99.63% worst precision, 98.67% worst Wilson lower bound and 16.28% worst coverage. Shared2-875 accepted 15/859 replacement cells (1.75% versus a 1% cap). |
+| 1948 Eye and crib | 1 | A passing rule adds letter links and can reject pinned scripture witnesses. | Apply once after the practice gate and replay the 1891 curve and 1875/1877 filter. | GATED. Zero Eye reads, released ties, crib recalculations or candidate tests. |
+
+[Report](RETURNTIES_20261127.md) · [Holdout](../results/returnties_1948_20261127/rt1948_STAGE1.json)
+
+<!-- Folded in step 1949 · notes/pending/step1951_IDEAS_ROWS.md · 95405c8d1193909c6635e70a4596aabddab79af8e006a815f2292d7525f13302 -->
+
+# Step 1951 · Tier 1 handoff
+
+The five-glyph rule failed its corrected practice test because one of the 56 ties it made between unrelated message pairs joined different planted letters. The Eye scan stayed sealed, so no crib costs or scripture candidates were reevaluated and no readable Eye text appeared.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1951 intake | 1 | The 1948 rule can be replayed exactly before correcting the control. | Verify the frozen hash and replay L1249 and Shared2-875. Check the ledger and facts 44, 109–111, 123–124, 129–132 and 144–147. | PASS. Counts, splits and 12 context tables match. Steps 747 and 750 already checked ties against forks. |
+| 1951 holdout | 1 | The frozen return rule clears a control that counts false letter ties and a precision bound that resamples whole decks. | Freeze before drawing 96 new decks per law from eight audited public editions, with the two 1948 control arms. | NOTHING. Shared2-875 makes 1/56 false ties on unrelated pairs (1.79%, cap 1%). All six related arms pass. The worst precision, deck-bootstrap bound and coverage are 99.92%, 99.72% and 16.79%. |
+| 1951 Eye and crib | 1 | A passing rule might reduce crib cost and reject pinned scripture candidates. | Apply the frozen rule once after a passing holdout and replay the two downstream measurements. | GATED. Zero Eye reads, ties released or scripture candidates screened. The return-tie line rests. |
+
+[Report](RETURNHOLD_20261127.md) · [Holdout](../results/returnhold_1951_20261127/rh1951_STAGE2.json)
+
+<!-- Folded in step 1949 · notes/pending/step1952_IDEAS_ROWS.md · dabdf9bacc387f07b5a1a137a51de3379bdd97ec9d1b8b6dc9f00139ad77e497 -->
+
+# Step 1952 · Tier 1 handoff
+
+Across six practice move laws, 60.3% to 98.7% of shared glyphs kept their image across short breaks, but the two law groups overlapped at the planned sample size. The power gate failed, so the Eye survival count remains unmeasured and no readable Eye text appeared.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1952 intake and detector | 1 | A trimmed same-offset relabelling link measures which observed cards keep their relative image. | Replay 1951, apply the 1933 minimum and trim, and check both sides of each detected gap against full deck states. | PASS after correction. Twelve archived law summaries replayed. The base generator yielded zero links. Requiring a true gap after planting resumes gave 95/98 exact survivor sets on fresh decks. |
+| 1952 pilot | 1 | Short-gap image survival separates advance-dominant and per-letter move laws. | Twenty fresh decks per law, sampled down to seven links and 20–30 shared glyphs with same-opening replacements. | UNCLEAR. AUC 0.763 versus 0.85 and overlapping 90% intervals of 50–100% and 63.3–88.0%. Zero replacement links versus 201 related. |
+| 1952 Eye reading | 1 | A powered survival statistic could constrain relative move width. | Read the Eye input only after the frozen practice gate passes. | GATED. Zero Eye input reads, width constraints, fact updates or recovery-gate credit. |
+
+[Report](RELABELPERSIST_20261127.md) · [Predictive tables](../results/relabelpersist_1952_20261127/PREDICTIVE.json)
+
+<!-- Folded in step 1949 · notes/pending/step1950_IDEAS_ROWS.md · 0358470f2da295617ad7bf95e206f0b691d87a10c67e826680d9df63903e3d79 -->
+
+# Step 1950 · 2026-11-27
+
+Both practice decks read correctly when the reader positions and the space move were supplied, and all six matched controls were ruled out at that rung. With just the space move supplied, the solver ran out of time on both decks without finding a key, so the more difficult trials and the independent panel stayed closed.
+
+| Idea | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1950 site-hit replay | 1 | All occurrences of a glyph can jointly constrain its reset position. | Replay the four pinned plants and shuffles, count the exact reset matches given their motion, validate the new solver against independent physical enumeration. | **PASS.** 918 distinct cells and 1,487.299 nominal bits per plant, with 413.899 exact bits conditional on sites and motion. All 1,024 wrong keys failed after at most five hits. 30 exact-count and two existence toys agreed. All 36 supplied-key messages replayed. [Intake](../results/sitehit_1950_20261127/STAGE0.json) · [Validation](../results/sitehit_1950_20261127/STAGE1.json) |
+| 1950 site-hit ladder | 1 | Exact site hits can recover the reset deck with supplied sites and move, then recover the reader bank with the move alone. | Run the two development plants and their W4, L1249 and shuffle controls at each rung. | **PASS at A, UNCLEAR at B.** Both plants read 1,027/1,027 at A with one exact key each; all six controls exhausted keyless. Rung B capped both plants at 600 CPU s with zero keys found. All six B controls also capped with zero keys, and the ladder stopped before C and D. [Report](SITEHIT_20261127.md) · [Ladder](../results/sitehit_1950_20261127/STAGE2.json) |
+
+| Date / step | Solver and law | Letters | Result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 / 1950 | sh1950-v1, Separator16 | A 0, B 0, C 120, D 0 | A labelled sites and move supplied, 2/2 exact. B move supplied, 0/2 and zero keys found. C and D with all key components withheld stayed closed. Held-out recovery 0 attempts. | 600 solver CPU s per case, two workers. |
 
 <!-- Folded in step 1947 · notes/pending/step1946_IDEAS_ROWS.md · 02374516563828af4065cc64a8e68e9b204141aa408fc6b2dd5c46b80064bae6 -->
 

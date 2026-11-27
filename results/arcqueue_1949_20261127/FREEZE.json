@@ -1,0 +1,129 @@
+{
+  "awake_seconds": 616.461,
+  "binary": {
+    "bytes": 271640,
+    "path": "results/arcqueue_1949_20261127/generated/aq1949-v1",
+    "sha256": "ca161fe0cfe576cdf61273872dc88c3068f795ae62f8af881a9859fb22d1797d"
+  },
+  "compile": [
+    "clang++",
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "results/arcqueue_1949_20261127/generated/aq1949-v1.cpp",
+    "-o",
+    "results/arcqueue_1949_20261127/generated/aq1949-v1"
+  ],
+  "controls_cpu": 300,
+  "free_rows": {
+    "FA-360": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      16,
+      17,
+      22,
+      23,
+      25
+    ],
+    "FB-360": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      16,
+      22,
+      23,
+      24,
+      25
+    ]
+  },
+  "gate": "FA read with zero wrong keys by Q, or FA and FB read with zero wrong keys by H",
+  "handoff": {
+    "combination_order": "Smallest domain changes fastest",
+    "maximum_full_moves": 64,
+    "per_call": "Remaining search CPU divided by the number of remaining combinations, with a 0.05 s minimum and a 0.05 s overall guard",
+    "reader": "js1932-v1 fixed seed, joint heuristic disabled, same backward reader as the row-6 control"
+  },
+  "implementation": [
+    {
+      "bytes": 19282,
+      "path": "scripts/aq1949_run.py",
+      "sha256": "9ea62d173d86e1ec0c0a71b33674e803f4468dac81e4916ba7cefa192fb9c157"
+    },
+    {
+      "bytes": 6705,
+      "path": "scripts/aq1949_build.py",
+      "sha256": "ae663b2394803d0f46128ea9ae0b65b9e478b3834a6c3c06f54f2ff455cf82ba"
+    },
+    {
+      "bytes": 14087,
+      "path": "scripts/aq1949_queue.inc",
+      "sha256": "790c842015fc54139a84c3596a5db5613194e3b90ef0befb92fd0ba773a304c4"
+    }
+  ],
+  "ladder_cpu": [
+    10,
+    60,
+    300
+  ],
+  "parent": {
+    "aj1947-v1": {
+      "binary": {
+        "bytes": 252648,
+        "path": "results/arcjoint_1947_20261127/generated/aj1947-v1",
+        "sha256": "3745b4dba2b088b4cbd90d7bb6ff2e43e9f3037d1372cd669ca3d345e1a02b3a"
+      },
+      "source": {
+        "bytes": 111396,
+        "path": "results/arcjoint_1947_20261127/generated/aj1947-v1.cpp",
+        "sha256": "4cae7ccd8186ac2364636628d987902c825d50a554443f2d06b69ae4c0928814"
+      }
+    },
+    "dw1923-v1": {
+      "binary": {
+        "bytes": 116192,
+        "path": "generated/deckwithheld_1923/dw1923_search",
+        "sha256": "8e6ea70a8e7bdb3c5ea3b1c65436910f9788c11ccab68d1d81733f3dcb6db84d"
+      },
+      "source": {
+        "bytes": 39232,
+        "path": "generated/deckwithheld_1923/dw1923_search.cpp",
+        "sha256": "032871f59589b155cc9ebf9053d7282d8bb6d3b45147e764386b3bb8f46445ae"
+      }
+    },
+    "js1932-v1": {
+      "binary": {
+        "bytes": 175448,
+        "path": "results/jointstall_1932_20261127/generated/js1932-v1",
+        "sha256": "ef6ab7504f4cd92257bbaa9b82f4d582089ce5e0807290c56bddfe30e13fcd87"
+      },
+      "source": {
+        "bytes": 74056,
+        "path": "results/jointstall_1932_20261127/generated/js1932-v1.cpp",
+        "sha256": "10333c7d7703ecf79ae28c55fde3f716a107b41abf35f3970c594127ad3728e7"
+      }
+    }
+  },
+  "pilot_cpu": 300,
+  "read_rule": "At least 98% letters with every difference certified by a legal exact replay of all nine",
+  "seed": 0,
+  "source": {
+    "bytes": 126990,
+    "path": "results/arcqueue_1949_20261127/generated/aq1949-v1.cpp",
+    "sha256": "92fb4b0a4da4bd16be9bac131b635ef94baa2f4273d1caea2edd5314aa7c88e4"
+  },
+  "stage1": {
+    "bytes": 18601,
+    "path": "results/arcqueue_1949_20261127/STAGE1.json",
+    "sha256": "a82b0abf7d5b86facb8f9131ef7573a0a79cebd85c9238c5a329850e118be79c"
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-27T19:43:04.463+00:00",
+  "version": "aq1949-v1"
+}

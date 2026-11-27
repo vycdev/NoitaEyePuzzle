@@ -1,0 +1,115 @@
+{
+  "allocated_bytes_after": 757059584,
+  "allocated_bytes_before": 2034651136,
+  "archive_savings_bytes": 6797058876,
+  "archives": [
+    {
+      "packed": {
+        "bytes": 345491368,
+        "path": "results/arcqueue_1949_20261127/generated/pilot-Q-FB-360/arc-events.jsonl.gz",
+        "sha256": "7e5c43930b2fef9b96d56d59ac28c214985b1e98711dae3d1fa9f82151a00b71"
+      },
+      "raw": {
+        "bytes": 2712917166,
+        "path": "results/arcqueue_1949_20261127/generated/pilot-Q-FB-360/arc-events.jsonl",
+        "sha256": "9f7e3a298c3e83433758f126599e1aa59f75ced59c5252f1043714886f8770e4"
+      },
+      "raw_hash_verified": true,
+      "trial": "CAPPED"
+    },
+    {
+      "packed": {
+        "bytes": 249043277,
+        "path": "results/arcqueue_1949_20261127/generated/ladder-Q-FA-360-12-300/arc-events.jsonl.gz",
+        "sha256": "5145e2aff2f89de81e2ddc6469ed4bac389d12068fde4ff515fa455cc173c615"
+      },
+      "raw": {
+        "bytes": 1883004561,
+        "path": "results/arcqueue_1949_20261127/generated/ladder-Q-FA-360-12-300/arc-events.jsonl",
+        "sha256": "65a0a6c059ecb859d44b0e55d148869cf31d5cecde43a5c05b3fb5808b5489e1"
+      },
+      "raw_hash_verified": true,
+      "trial": "CAPPED"
+    },
+    {
+      "packed": {
+        "bytes": 48590520,
+        "path": "results/arcqueue_1949_20261127/generated/ladder-Q-FA-360-12-60/arc-events.jsonl.gz",
+        "sha256": "ca823f6785fd4517a2fe57e93f35c68437050f409b0883230b2059d56709d721"
+      },
+      "raw": {
+        "bytes": 338560250,
+        "path": "results/arcqueue_1949_20261127/generated/ladder-Q-FA-360-12-60/arc-events.jsonl",
+        "sha256": "8bbbe2fc7331814da0e57ebc98df1d2d109f56124f11cf3f7ece5b969e0fe4a6"
+      },
+      "raw_hash_verified": true,
+      "trial": "CAPPED"
+    },
+    {
+      "packed": {
+        "bytes": 317672682,
+        "path": "results/arcqueue_1949_20261127/generated/ladder-Q-FB-360-12-300/arc-events.jsonl.gz",
+        "sha256": "ab07b195e4a22e552f09af983e0e172fba3b795aa214a22f2a3361228aa661d2"
+      },
+      "packed_trimmed": true,
+      "raw": {
+        "bytes": 2496787834,
+        "path": "results/arcqueue_1949_20261127/generated/ladder-Q-FB-360-12-300/arc-events.jsonl",
+        "sha256": "e0ac405fdd13d50832e89b19befd2c13e1467adc89124d3586bf1d7322fabe54"
+      },
+      "raw_hash_verified": true,
+      "trial": "CAPPED"
+    },
+    {
+      "packed": {
+        "bytes": 51067627,
+        "path": "results/arcqueue_1949_20261127/generated/ladder-Q-FB-360-12-60/arc-events.jsonl.gz",
+        "sha256": "f9cda57e5695dff1a750235bc8562d7f35e4ae12f95a4e4e99e73719c11ba655"
+      },
+      "raw": {
+        "bytes": 377654539,
+        "path": "results/arcqueue_1949_20261127/generated/ladder-Q-FB-360-12-60/arc-events.jsonl",
+        "sha256": "50585a903143fbec346177e5b6f1007e2c18aec84055502916b9705146fdba11"
+      },
+      "raw_hash_verified": true,
+      "trial": "CAPPED"
+    }
+  ],
+  "awake_seconds": 4686.295,
+  "generated_bytes_after": 737205041,
+  "generated_bytes_before": 1922766064,
+  "raw_trace": "B trial/parent/row/full/depth; P trial/row/viable/revisions then row:sets:moves for changed domains; E trial/later choices/outcome or final check code; U rolls back a reset-only snapshot. Check codes 0 backward, 1 propagation, 2 replay, 3 learned.",
+  "regenerate_h": "Use the Q source, replace aq1949_handoff.SCOPE with aq1949_handoff.ALL_UNBOUND, and compile with the same flags to aq1949-v1-handoff as specified in HANDOFF_SCOPE.json",
+  "regenerate_q": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=scripts python -c 'from aq1949_build import build; from aq1949_run import awake; build(awake()+60)'",
+  "retained": "Frozen engine and generated source, deck and decision pins, grading witnesses, final toy and audit evidence, pilot trace and small ladder traces. No held-out data drawn if Stage 4 is gated.",
+  "scratch_deleted_bytes": 569004381,
+  "search_call_caches_removed": 13043,
+  "source_and_binary": {
+    "H": {
+      "binary": {
+        "bytes": 271648,
+        "path": "results/arcqueue_1949_20261127/generated/aq1949-v1-handoff",
+        "sha256": "be8608d96e3caf5e32924eca4a2a2e1e0f30b9c45250e71fc3e7728ffb6c9551"
+      },
+      "source": {
+        "bytes": 126989,
+        "path": "results/arcqueue_1949_20261127/generated/aq1949-v1-handoff.cpp",
+        "sha256": "81937e179df582ca0bf161fa12ba7a75eb261a3cc0267e94ad001918b186e2ad"
+      }
+    },
+    "Q": {
+      "binary": {
+        "bytes": 271640,
+        "path": "results/arcqueue_1949_20261127/generated/aq1949-v1",
+        "sha256": "ca161fe0cfe576cdf61273872dc88c3068f795ae62f8af881a9859fb22d1797d"
+      },
+      "source": {
+        "bytes": 126990,
+        "path": "results/arcqueue_1949_20261127/generated/aq1949-v1.cpp",
+        "sha256": "92fb4b0a4da4bd16be9bac131b635ef94baa2f4273d1caea2edd5314aa7c88e4"
+      }
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-27T20:50:54.313+00:00"
+}
