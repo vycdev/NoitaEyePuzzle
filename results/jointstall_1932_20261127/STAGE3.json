@@ -1,0 +1,92 @@
+{
+  "awake_seconds": 1311.375,
+  "result": {
+    "arc_trials": 7906510,
+    "cap_cause": "CPU",
+    "clauses_carried": 0,
+    "control": false,
+    "cpu_cap": 300,
+    "deck": "FA-360",
+    "discarded_clauses": 0,
+    "episode_arcs": [],
+    "episode_budgets": [],
+    "evidence": {
+      "nogoods": {
+        "bytes": 5577317,
+        "path": "results/jointstall_1932_20261127/generated/pilot_FA_k4/nogoods.jsonl",
+        "sha256": "c40bf59eea227a918b181b9b52320c66063ee47737619d4c17abe11cce1c6e57"
+      },
+      "wire": {
+        "bytes": 6765,
+        "path": "results/restarts_1931_20261127/generated/inputs/FA-360_k4.txt",
+        "sha256": "d465ac6027eca7effba04dd7c6908105b34e661c59bffd32b4d92352a4432c80"
+      },
+      "witnesses": {
+        "bytes": 0,
+        "path": "results/jointstall_1932_20261127/generated/pilot_FA_k4/keys.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "free_rows": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      16,
+      17,
+      22,
+      23,
+      25
+    ],
+    "grade": {
+      "arc_trials": 7906510,
+      "bound_slots": null,
+      "correct_letters": null,
+      "cpu_seconds": 300.350554,
+      "equivalent_differences": null,
+      "messages_replayed": 0,
+      "peak_bound_slots": 80,
+      "status": "CAPPED",
+      "supplied_slots": 0,
+      "unbound_at_peak": 3,
+      "unbound_slots": null
+    },
+    "joint": {
+      "fallback": false,
+      "focus_zero_based": 343,
+      "mode": 1,
+      "path_states": 5392,
+      "patterns": 595,
+      "prefix_qualified_tuples": 0,
+      "reading_tuple_cost": -1,
+      "repeats": 4,
+      "rows": [
+        17,
+        6
+      ],
+      "threshold": 4,
+      "tuple_trials": 3660081
+    },
+    "k": 4,
+    "max_static_routes_matched": 343,
+    "native_status": "CAPPED",
+    "nogood_audit": {
+      "admissible_reference_row_tables": 1,
+      "clauses_checked": 65536,
+      "clauses_with_move": 64469,
+      "clauses_with_support": 65527,
+      "mixed_clauses": 64460,
+      "violated_by_reference": 0
+    },
+    "restarts": 0,
+    "rows_free": 10,
+    "search_cpu_seconds": 300.01974,
+    "seed": 0,
+    "solver_awake_seconds": 307.24206475,
+    "solver_cpu_seconds": 300.350554,
+    "static_routes": 461
+  },
+  "status": "CLOSED",
+  "utc": "2026-11-27T14:49:40.382+00:00"
+}

@@ -1,3 +1,42 @@
+<!-- BEGIN_JOINTSTALL_1932 -->
+
+## Daily summary — November 27, 2026 UTC, step 1932
+
+We reproduced a stall in Finnish practice messages with ten letter rules left free.
+Giving the reader rule 6 was enough to recover readable Finnish, and giving rules 6 and 17 together was faster.
+The stuck clue eliminated nearly all pairs of choices for those two rules, while billions of pairs still fit the clues checked so far.
+The new search tried more than three million pairs and ran out of time at the same clue.
+The larger trials and shuffled controls stayed gated.
+
+| Step / tier | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1932-TRACE / 1 | A small group of free rows explains the first unresolved static read at ten free rows. | Trace constraint 344 on four seed orders and supply each row or the on-trace pair. | **Diagnostic pass.** Rows 17 and 6 are on the trace. Row 6 alone and the pair read with nine exact replays in 43.323 and 0.544 solver CPU s. [Stall](../results/jointstall_1932_20261127/STALL.json) |
+| 1932-DOMAIN / 1 | The stopped clue sharply reduces the joint domain of the two rows. | Count distinct moved-set pairs for the first 343 and 344 constraints with all other moves clamped. | **Diagnostic pass.** The pair count drops from 691,638,438,577 to 3,706,365,331. The joint projection products are 1,703,365,660,731 and 1,688,478,373,080. [Counts](../results/jointstall_1932_20261127/STALL.json) |
+| 1932-JOINT / 1 | Cheapest-first exact pair branching can read FA-360 with ten free rows. | Check against brute force and run the frozen, oracle-free pilot. | **NOTHING at the gate.** Agreement on 96 toys. The pilot tried 3,660,081 pairs, capped at 343/461 in 300.020 search CPU s, and returned zero keys. [Pilot](../results/jointstall_1932_20261127/STAGE3.json) |
+
+| UTC date / step | Solver | Mutable rows free | Known letters and result | Budget |
+| --- | --- | ---: | --- | --- |
+| 2026-11-27 / 1932 | js1932-v1 | 8 read in baseline, 10 capped in pilot | FA had 360 direct and 97 opening letters. FB, higher rungs and shuffles stayed gated. | 300 pilot search CPU s, 1,200 per gated ladder rung. [Tracked row](../results/jointstall_1932_20261127/TRACKED_ROW.json) |
+
+[Report](JOINTSTALL_20261127.md)
+
+<!-- END_JOINTSTALL_1932 -->
+
+<!-- Folded in step 1932 · notes/pending/step1929_IDEAS_ROWS.md · 82960f619a43313c95dccb1e0bac1ac0f3f097b5d0967f7b8a33a438f90c1800 -->
+
+## Step 1929 · Global W4 reader with moved positions supplied
+
+Global ordering read synthetic FB at 240 letters on both draws and FA at 240 on one draw, with exact re-encryption and keyless shuffles. The shared G floors were 360 for FA and 240 for FB, while mandatory window ties produced no readability.
+
+| Tier / step | Hypothesis and expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 1 / 1929 opened | Global most-constrained-first order may read below the chronological reader's 240-letter wall. | Use the two archived nested draws with the deck withheld and every true moved position and reader site supplied. Require exact re-encryption and at least 98% plaintext agreement, with a matched shuffle after each read. | NOTHING below 240 within the budget. G read FA twice and FB twice at 1,027/1,027 with four keyless controls. FA's first 240-letter draw reached 307 of 918 events in 26,742 arc trials and capped. The historical FA cap reached 59 in 260,133,675 arcs. [Report](LOWFLOOR_20261127.md) |
+| 1 / 1929 opened | Identical opening prefixes and constant glyph relabellings can offer useful letter equalities. | Add the proven opening ties and all pairs from the frozen 24-glyph detector to G. Check both arms against exhaustive toy keys before solving. | NOTHING for hard window ties. Opening ties had 240/240 correct pairs per deck. Window ties had 266/281 correct on FA and 301/328 on FB. GT proved keyless on 13 cases and capped on six. [Tie audit](../results/lowfloor_1929_20261127/TIES.json) |
+
+| UTC date | Step | Solver and supplied information | Status | Floor | Budget |
+| --- | ---: | --- | --- | --- | --- |
+| 2026-11-27 | 1929 | lw1929-v1, deck withheld, true moved positions and reader sites supplied | Opened synthetic | G FA 360, FB 240. GT no shared read. | Pilot 10/60/300 CPU s, ladder and shuffles at 300 CPU s. [Read-out](../results/lowfloor_1929_20261127/STAGE4.json) |
+
 <!-- BEGIN_RESTARTS_1931 -->
 ## Daily summary — November 27, 2026 UTC, step 1931
 
