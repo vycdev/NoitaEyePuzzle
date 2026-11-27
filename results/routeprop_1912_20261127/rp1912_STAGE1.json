@@ -1,0 +1,292 @@
+{
+  "awake_seconds": 562.862,
+  "code": [
+    {
+      "bytes": 32973,
+      "path": "scripts/rp1912_run.py",
+      "sha256": "21ba5704e16a80fe3f27db5f410eb28b5c2371cbfb768334b8e9dbf7e62578f1"
+    },
+    {
+      "bytes": 11759,
+      "path": "scripts/rp1912_routes.py",
+      "sha256": "24f1588d5b168c528ea1c212d05e7b9377bc442dfc2151ca00a6b12387c1cae6"
+    },
+    {
+      "bytes": 4330,
+      "path": "scripts/rp1912_rank.cpp",
+      "sha256": "38376bb44ec2f1272d4d7a12888a66528b81f5a60d1868876962680c6a44177f"
+    },
+    {
+      "bytes": 16653,
+      "path": "scripts/jm1896_solver.py",
+      "sha256": "0903811221ec0fae2533494acaaa5c295d4ef1b173969af3e943852b837d65c5"
+    },
+    {
+      "bytes": 4607,
+      "path": "scripts/sj1902_watchdog.py",
+      "sha256": "fd55a2e5717fdd6a7283df772b0851e64e3e7b450eb599fdf280aa8917877461"
+    }
+  ],
+  "development_cpu_seconds": 10.259067,
+  "development_decks": [],
+  "gate": {
+    "fb_recall_min": 24,
+    "missed_row_split": "Trace each supplied read backwards using the true wheels and full planted text. Class (i) has zero paths crossing a changed edge of the missed row; class (ii) has a crossing. Also test whether deleting the move changes any supplied read.",
+    "missing_truth_rule": "A comparison with unavailable truth cannot count as a newly recalled row. Report the failed or unverified clauses separately.",
+    "newly_recalled_min": 2,
+    "previously_missing_rows": {
+      "S1": 3,
+      "S2": 2,
+      "S4": 6
+    },
+    "product_max": 28793341490163505871616000,
+    "product_source": {
+      "bytes": 10600,
+      "path": "results/sealjm_1902_20261127/DECISION_S2.json",
+      "sha256": "f73935ee65a53eeac282eff005b16a2f329a715baca259649c96403edebcd416"
+    },
+    "recall_rule": "Fix the planted reset, text and all other moves. Replay every supplied and copied glyph. Also report the historical all-glyph comparison where truth is readable.",
+    "sealed_comparison": "Score the three historically missing rows under the current supplied-and-copied rule and report full replay separately."
+  },
+  "holdout_note": "Historical 360 menus were replayed during mandatory intake. No target deck was proposed on or used for generator design or tuning.",
+  "intake": {
+    "bytes": 14377,
+    "path": "results/routeprop_1912_20261127/rp1912_STAGE0.json",
+    "sha256": "7466c64d69c54880a99b12a6a0c1fc6484d92b507a6f744f8c7f66329de39ddc"
+  },
+  "invocation_cpu_seconds": 9.989243,
+  "measured_cpu_seconds": 25.383939,
+  "native": {
+    "bytes": 35504,
+    "path": "generated/routeprop_1912/rp1912_rank.dylib",
+    "sha256": "dc56423abd620d0bda210d4df53c67921a46465b3f932688b77dedcc00dcb0ee"
+  },
+  "numpy": "2.5.4",
+  "proposer": {
+    "fallback": "If the joint observation relaxation contradicts, use adjacent-only local arcs. If an individual hard row is empty, fall back just for that row. A contradictory local row may be empty.",
+    "legacy_seed": false,
+    "penalty_per_changed_card": 0.4,
+    "prior_blend": 0.3,
+    "prior_move_probability": 0.045,
+    "pseudocount": 24,
+    "ranking": "Enumerate every sparse permutation, score summed smoothed path evidence on its edges minus 0.4 per displaced card, then break ties by support loop order.",
+    "row_cap": 256,
+    "soft_sweeps": 5,
+    "soundness": "All supplied and copied letters and their sites must be correct, the reset must be common across message starts and a permutation, and every row must be one common W4 permutation. The untruncated enumerator is complete for the stated per-glyph relaxation. Each physical solution provides a witness path for every condition. The cap can discard consistent choices.",
+    "sweeps": 6,
+    "version": "rp1912-v1"
+  },
+  "pysat": "1.9.dev17",
+  "solve": {
+    "acceptance": "At least 98 percent correct. A single legal key re-encrypts all nine messages and certifies all residual differences. Each shuffle must prove keyless or cap with no candidate. Push decisions before grading.",
+    "cpu_per_case": 1500,
+    "cpu_total_limit": 6500,
+    "shuffle_seed": 1912360,
+    "solve_cases": [
+      "FB-360",
+      "FA-360",
+      "FA-360-shuffle",
+      "FB-360-shuffle"
+    ]
+  },
+  "status": "FROZEN_TOY_VALIDATED",
+  "tests": [
+    {
+      "candidates_checked": 574,
+      "deck_cards": 6,
+      "eligible_in_relaxation": 194,
+      "independent_replay_consistent": 9,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 1222,
+      "deck_cards": 7,
+      "eligible_in_relaxation": 22,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 2314,
+      "deck_cards": 8,
+      "eligible_in_relaxation": 63,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 4018,
+      "deck_cards": 9,
+      "eligible_in_relaxation": 1569,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 6529,
+      "deck_cards": 10,
+      "eligible_in_relaxation": 1841,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 10069,
+      "deck_cards": 11,
+      "eligible_in_relaxation": 3022,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 14887,
+      "deck_cards": 12,
+      "eligible_in_relaxation": 4523,
+      "independent_replay_consistent": 5,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 574,
+      "deck_cards": 6,
+      "eligible_in_relaxation": 5,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 1222,
+      "deck_cards": 7,
+      "eligible_in_relaxation": 14,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 2314,
+      "deck_cards": 8,
+      "eligible_in_relaxation": 164,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 4018,
+      "deck_cards": 9,
+      "eligible_in_relaxation": 65,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 6529,
+      "deck_cards": 10,
+      "eligible_in_relaxation": 1920,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 10069,
+      "deck_cards": 11,
+      "eligible_in_relaxation": 4467,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "candidates_checked": 14887,
+      "deck_cards": 12,
+      "eligible_in_relaxation": 8579,
+      "independent_replay_consistent": 4,
+      "known_block_lengths": [
+        9,
+        4,
+        7,
+        4,
+        8,
+        4
+      ]
+    }
+  ],
+  "utc": "2026-11-27T09:17:48.863+00:00"
+}
