@@ -1,3 +1,78 @@
+## Daily summary — November 28, 2026 UTC, step 1978
+
+We tested whether two practice messages with the same history of spaces give clues about each other's letters.
+The earlier Finnish result replayed all nine messages and matched the saved answer.
+The new rules preserved every valid answer in twenty-four small practice puzzles.
+An hour of processor time per practice deck produced no readable text.
+The next step is to split the 24-cell practice search by the space card’s landing site and test whether that fixes more reader sites.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1978 intake / 1 | The archived Finnish practice read still reproduces. | Rebuild the earlier solver, replay the 36-cell packet and compare both opening trees. | **PASS.** All 1,027 cells in 31.21 CPU s, nine exact re-encryptions and a matching witness hash. Both pilots already have the required opening tree. [Receipt](../results/crossbody_1978_20261128/STAGE0.json) |
+| 1978 exact clauses / 1 | Shared space histories and the common space move can constrain readers beyond the opening. | Check all five clause settings on 24 tiny decks, verify the planted keys and count cross-body comparisons. | **PASS.** Exact agreement on 712 keys and 276 replay classes, all 8 physical assignments retained. The 24-cell crib left 9 English and 27 Finnish cells compared beyond it. [Report](CROSSBODY_20261128.md) |
+| 1978 shortened crib / 1 | The new clauses let the pattern-only join read at 24 cells or fewer. | Compare the frozen solvers at 24 with 900 CPU seconds per case and descend only after a read. | **UNCLEAR.** v1 0/2 and v2 0/2 at 24. [Tracked row](../results/crossbody_1978_20261128/TRACKED_ROW.json) |
+| 1978 long diagnostic / 1 | With a longer budget the stronger 24-cell arm recovers a key or steadily fixes reader sites. | Run two single-thread workers with 3,600 CPU seconds per deck. | **UNCLEAR.** v2 read 0/2. English stayed at three fixed sites. Finnish went from ten to eleven by 600 CPU s and held there. [Receipt](../results/crossbody_1978_20261128/STAGE5.json) |
+
+| UTC date | Step | Solver and inputs | Rung and reads | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 | 1978 | jc1978-v1 abc-v1 and jc1966-v2, Separator16, cribs only | 0/2 v1 and 0/2 v2 at 24 | 900 CPU s per short case and 3,600 per long case. [Tracked row](../results/crossbody_1978_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1978 · notes/pending/step1975_IDEAS_ROWS.md · 3c860e30f7297733eb1d678a55eecdf615e5dd7f234b1c9cbb7a4a0ebf65a734 -->
+
+# Step 1975 Tier 1 rows
+
+| Tier | Candidate | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Count unnamed full opening patterns under the Separator16 pairwise rules | COMPLETE. Exactly 3,919,466,032,744,759,003,033,747,102,251,947 survive at 12 cells and 522,657,754,345,046,437 at nine. The origin and translation checks passed 25 exhaustive toys. All eight planted patterns survived and two streamed ranks matched. | [Report](OPENPATTERN_20261128b.md) · [Exact census](../results/openpattern_1975_20261128/STAGE3.json) |
+| 1 | Fit the 12-cell ranked portfolio in 48 hours on two workers | DOES NOT FIT. The 50% / 90% portfolios require 4.702e30 / 9.146e31 guesses under English and 1.768e31 / 1.587e32 under Finnish. At the move-supplied 1965 throughput the long job covers about 9,984 rejections. | [Budget](../results/openpattern_1975_20261128/PORTFOLIO_CHECK.json) · [Median plant](../results/openpattern_1975_20261128/PILOT_MEDIAN.json) |
+
+The repaired count leaves roughly four decillion full 12-cell patterns. Checking those patterns one by one will not fit the long job at either measured cost, and the run produced no readable text.
+
+<!-- Folded in step 1978 · notes/pending/step1976_IDEAS_ROWS.md · c0922f7e92e2262f6b3b489f2731b186f96f5bb5ad91d72b9d02b938a42a6cef -->
+
+# Step 1976 · Tier 1 handoff
+
+Spaces alone let the supplied-move Separator16 solver recover both practice decks at 18 opening cells per body, while both 12-cell searches capped before finding a key. At 18 cells all four fresh synthetic decks read and all twelve development and matched-shuffle controls exhausted without a key.
+
+| Idea | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1976 partial crib enumeration | 1 | A cell marked ordinary can use any non-space reader without losing legal keys. | Compare both partial crib modes with chronological exhaustive replay on 24 toys at three lengths, and compare C-full with sf1965-v1. | **PASS.** 144 partial-crib counts agree and all planted keys survive. The baseline and four toys match C-full verdicts, nodes and witness bytes. All 24 shifted wrong schedules exhaust keyless, eight renamings preserve counts, and four supplied keys replay. [Validation](../results/cribcontent_1976_20261128/STAGE1.json) |
+| 1976 spaces-only ladder | 1 | The opening space schedule can replace ordinary-letter equality when the move is supplied. | Freeze K24, K18 and K12 on EN1 and FI1. Infer the reset, reader set and space site. | **2/2 at K24 and K18.** All four reads recover 1,027/1,027 after one renaming and replay all nine bodies. Both K12 cases cap at zero keys. K18 is the lowest reading rung, with 69 distinct opening-tree cells. [Report](CRIBCONTENT_20261128.md) |
+| 1976 controls and opened transfer | 1 | The spaces-only K18 read transfers to fresh synthetic practice decks. | Two each of W4, L1249, shuffled glyphs and wrong schedules, then four new plants with one matched shuffle each. | **4/4 fresh read.** Eight development controls and four fresh shuffles exhaust keyless. Three plants have one replay class and one Finnish plant has two. This is an opened feasibility pass. [Checkpoint](../results/cribcontent_1976_20261128/STAGE4.json) |
+| 1976 wrong-schedule throughput | 1 | Small spacing errors are usually rejected within the near-miss budget. | Test five tree-compatible wrong schedules on each K18 development deck at 240 CPU seconds each. | **8/10 exhaust keyless, two cap, zero false reads.** Median 0.097 CPU s overall and 0.032 among exhaustions. Including caps yields 45.6 exhausted rejections per CPU hour, about 4,381 for a 48-hour two-worker job. [Near misses](../results/cribcontent_1976_20261128/STAGE5.json) |
+
+| Date | Step | Solver and model | Key supply | Crib and lowest reading depth | Development and fresh results | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1976 | cc1976-v1, Separator16 | Space move supplied, reader set, space site and reset withheld | Spaces only, 18 cells per message and 69 distinct opening-tree cells | Development 2/2 at K18. Both K12 cases capped. All eight development controls and four fresh shuffles exhausted keyless. Fresh 4/4 read. | 1,200 CPU s per plant, 600 per control or shuffle, 240 per near miss, two workers. [Tracked number](../results/cribcontent_1976_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1978 · notes/pending/step1979_IDEAS_ROWS.md · 9f1fc06155e310071a1de80db594b2664b47743ea76f079fef48683f2d0dbb8a -->
+
+Pattern-crib glyph returns distinguished nearby space moves in English, but weak separation in Finnish stopped the search. Both practice decks read with their planted move supplied, and the pilot gave no random-start read.
+
+| Date | Step | Tier | Idea | Outcome | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1979 | 1 | Use graded consistency to guide local search over the withheld Separator16 space move. | Pilot stop. Pattern return AUC through four changed arrows 0.882 EN / 0.693 FI; at eight 0.6994 / 0.625. Exact pattern DFS tied all 280 edited or random plant evaluations at zero. Both W4 controls emitted zero keys. | [Report](MOVEANNEAL_20261128.md) · [Freeze](../results/moveanneal_1979_20261128/FREEZE.json) |
+
+| Date | Step | Solver | Family version | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1979 | ma1979-v1 | Separator16 with the space move withheld; 83 cards | Spaces-only and pattern-only, K24; pattern glyph returns selected | Pilot stop; zero random-start reads, restarts, handoffs or fresh plants. Both practice decks read at planted move with pattern crib. | 0.12 exact CPU s/evaluation; 15.93 CPU s across 1,128 pilot evaluations. |
+
+NEXT: Use repeated space glyphs to constrain the move's support directly and measure support recovery on fresh synthetic Separator16 decks.
+
+<!-- Folded in step 1978 · notes/pending/step1981_IDEAS_ROWS.md · b219d988e680ab6a9de6be5f0d10bbc4a64301f19265e196872eb4dd3c18e420 -->
+
+Supplying the 16 touched positions let the exact solver recover every arrow and read both practice decks from their K24 equality patterns. Spaces alone capped keyless, and the crib-only ranker missed a full top-24 capture on all six decks.
+
+| Date | Step | Tier | Idea | Outcome | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1981 | 1 | Split the Separator16 move into touched positions and arrows, then infer the touched positions from repeated glyphs near spaces. | The supplied-support pattern runs read 2/2 decks, recovered 32/32 arrows, and re-encrypted 18/18 messages. Both spaces-only runs capped keyless and all four controls exhausted keyless. Inferred support captured 0/6 full top-24 sets, with median top-16 hits 3.5 versus 3 for shuffles and 4 for W4. | [Report](MOVESUPPORT_20261128.md) |
+
+| Date | Step | Solver | Family version | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1981 | su1981-v1 and ss1981-v1 | Separator16 with supplied support or with support ranked from the crib | Equality pattern and spaces-only at K24, 107 distinct cells per deck | Supplied support read 2/2 pattern and 0/2 spaces-only. The four controls exhausted keyless. Inferred support captured 0/6 full top-24 sets. The K24 joint handoff, K18 and fresh reads were gated out. | 1,200 CPU s per solver plant, 120 per solver control, at most two workers. Ranking took under 2.3 CPU s per case. |
+
+NEXT: Measure support identifiability on fresh synthetic decks with the full space schedule supplied, using exact constraints across multiple spaces.
+
 ## Daily summary — November 28, 2026 UTC, step 1977
 
 We tested whether copied passages reveal the special card move used for spaces in a practice version of the puzzle.
