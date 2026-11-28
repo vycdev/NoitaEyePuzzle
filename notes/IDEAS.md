@@ -1,3 +1,43 @@
+## Daily summary on November 28, 2026 UTC for step 1990
+
+Both practice decks read in full when the solver was told which cards move.
+The new checker explained rejections much faster than the old method.
+Every final explanation still rejected the guess when tested on its own.
+The English explanations included too many card facts, so the fresh tests stayed closed.
+The next test should look for the few shared facts that rule out an entire path.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1990 explanation trace / 1 | A root rejection can name the membership facts it used. | Compare 8,000 practice and control root states and all 8,748 toy memberships, then replay each reason alone. | **PASS.** Zero mismatches, zero replay failures, and zero legal supports excluded across 14,170 explanations. [Oracle](../results/explainrefute_1990_20261128/ORACLE.json) |
+| 1990 explanation speed and size / 1 | The reasons are short and cheap enough to reuse in the K24 learned search. | Time 20 archived refuted guesses per deck with independent verification and bounded splitting. | **NOTHING for the joint gate.** English cost 27.82 ms and 10 facts. Finnish cost 2.65 ms and one fact. English exceeded four facts. [Report](EXPLAINREFUTE_20261128.md) |
+
+| Date | Step | Solver | Family version | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1990 | ex1990-v1, cl1990-v1 gated | Separator16 with the move and support withheld | Opening equality pattern and spaces at K24 | Fresh K24 not run. The EN1 median explanation used 10 facts against a limit of 4. Best tracked withheld practice read remains K36 with jc1966-v2. | 20 archived refuted proposals per deck, 50 ms median CPU gate, planned 1,200 CPU s per fresh case unused. [Tracked row](../results/explainrefute_1990_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1990 · notes/pending/step1988_IDEAS_ROWS.md · 78b4bca78343adf3beecbeff6e92b25ac0af893739b7cea603f680037f042fe1 -->
+
+# Step 1988 · Post-fork move laws
+
+Separator16 averaged more post-fork agreements than W4 and L1249, but the held-out classifier seldom gave 10:1 odds between those laws. The practice gate kept the Eye glyph file closed, and no readable text or new crib constraints appeared.
+
+| Idea | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1988-POSTFORKLAW | 1 | Space-only movement gives a distinct post-fork agreement curve. | Freeze four masked clock bands and a joint density on 1,600 development sheets, then grade 800 sheets from held-out books. | **UNCLEAR.** Correct 10:1 counts per 100 for Separator16/W4 were EN 6/0 and FI 8/0. Separator16/L1249 were EN 6/1 and FI 14/2. Separator16 cleared both odds bars on EN 5/100 and FI 3/100 against a 70/100 gate. [Pilot](../results/postforklaw_1988_20261128/PILOT.json) |
+| 1988-POSTFORK-GUARD | 1 | Equal pre-read space histories preserve the deck and make glyph agreement an exact letter constraint. | Replay the archived 34/31 result from position receipts and exercise the pre-read boundary on 96 known-key toy forks. | **PASS, conditional invariant.** 1,632 checks passed. Stage 2 remained gated. [Intake](../results/postforklaw_1988_20261128/STAGE0.json) · [Report](POSTFORKLAW_20261128.md) |
+
+<!-- Folded in step 1990 · notes/pending/step1989_IDEAS_ROWS.md · a5e044fd4ed79129286084271adcab58d29e01c46292c75a8b4fa77eb7d699ee -->
+
+Keeping the space move away from the readers and their next positions still left too many possible move supports to read either practice deck, and no new readable text appeared. The same rule ruled out both of the earlier practice decks whose space moves were unrestricted.
+
+| Date | Step | Tier | Idea | Outcome | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1989 | 1 | Protect the reader sites and their successors in the Separator16 root support census. | **NOTHING.** The guarded Finnish pilot passed with 48 block-two survivors. English capped with 3,143 at block two and Finnish with 1,780 at block three. All six controls exhausted and the 16 guarded toys matched all 17 oracle keys. | [Report](GUARDSUPPORT_20261128.md) |
+
+| Date | Step | Solver | Family version | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1989 | gs1989-v1 | Guarded Separator16, narrower than the K36 record, with move and support withheld | K24 opening equality pattern with spaces, 107 distinct prefix-tree cells per deck | 0/2 reads. English capped at block two and Finnish at block three. K18, K12 and spaces-only were gated. | 2,400 native CPU s per deck, eight-site blocks and 256 carried states. Actual English 243.273 CPU s and Finnish 139.106 CPU s. [Tracked row](results/guardsupport_1989_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 1987
 
 The rebuilt solver read the three practice examples that came with hints about which cards move.
