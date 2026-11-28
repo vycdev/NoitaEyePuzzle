@@ -1,0 +1,622 @@
+{
+  "answers": {
+    "EN1": {
+      "bytes": 11613,
+      "path": "results/movefree_1956_20261127/generated/EN1-answer.json",
+      "sha256": "b4fad3f4db8888897b10af6c5e7dd159ae615db94d78fd86fa7654ae0dd4b994"
+    },
+    "FI1": {
+      "bytes": 11588,
+      "path": "results/movefree_1956_20261127/generated/FI1-answer.json",
+      "sha256": "78aa59da1b4101807076492e2784419624ad6f151616e8d0de580460da8ae9e1"
+    }
+  },
+  "budgets": {
+    "ceiling": 300,
+    "control": 120,
+    "fresh": 1200,
+    "partial": 600,
+    "probe": 120,
+    "unsupplied": 1200
+  },
+  "cases": {
+    "ceiling": {
+      "EN1": {
+        "cap": 300,
+        "disclosure": {
+          "bytes": 730,
+          "path": "results/supportsat_1983_20261128/generated/ceiling/EN1/support.json",
+          "sha256": "211a3c4dc5d629eb05709d4b762be4440ebb7add23cb9574e28473435606323b"
+        },
+        "group": "ceiling",
+        "packet": {
+          "bytes": 12515,
+          "path": "results/supportsat_1983_20261128/generated/ceiling/EN1/input.json",
+          "sha256": "47653c8749ee8a49be9724b65d2ab84c354ab257758dae6f903954ffe586e557"
+        },
+        "truth": "EN1"
+      },
+      "FI1": {
+        "cap": 300,
+        "disclosure": {
+          "bytes": 730,
+          "path": "results/supportsat_1983_20261128/generated/ceiling/FI1/support.json",
+          "sha256": "bd915ca8ec04df45f8112f69424975488c22820288b44ee67931743c690e3786"
+        },
+        "group": "ceiling",
+        "packet": {
+          "bytes": 12435,
+          "path": "results/supportsat_1983_20261128/generated/ceiling/FI1/input.json",
+          "sha256": "3e85fc5dc2df0d6a3507c511bf7924d36ec0359f220076e3b2c6374122a718d8"
+        },
+        "truth": "FI1"
+      }
+    },
+    "controls": {
+      "EN1-L1249": {
+        "cap": 120,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/controls/EN1-L1249/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "controls",
+        "packet": {
+          "bytes": 12490,
+          "path": "results/supportsat_1983_20261128/generated/controls/EN1-L1249/input.json",
+          "sha256": "d7b9b66e38f2fec19da6eefaae357f34189bbb9e54b0bd8644a95fe996b14d11"
+        },
+        "truth": null
+      },
+      "EN1-W4": {
+        "cap": 120,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/controls/EN1-W4/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "controls",
+        "packet": {
+          "bytes": 12511,
+          "path": "results/supportsat_1983_20261128/generated/controls/EN1-W4/input.json",
+          "sha256": "f5d47ef426e32c24ee4d4f700fbaf973462e87ab4c59b210d5f1e2b2a628dee2"
+        },
+        "truth": null
+      },
+      "EN1-shuffle": {
+        "cap": 120,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/controls/EN1-shuffle/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "controls",
+        "packet": {
+          "bytes": 12515,
+          "path": "results/supportsat_1983_20261128/generated/controls/EN1-shuffle/input.json",
+          "sha256": "326bd2682677461e26c2a0751d49c826181bcb1b2c31c5611b07378fac50a2d6"
+        },
+        "truth": null
+      },
+      "EN1-wrong-crib": {
+        "cap": 120,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/controls/EN1-wrong-crib/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "controls",
+        "packet": {
+          "bytes": 12517,
+          "path": "results/supportsat_1983_20261128/generated/controls/EN1-wrong-crib/input.json",
+          "sha256": "6cd74edacf0db8b8ee188c886788081920c912d1658acd1d03431e069da75a26"
+        },
+        "truth": null
+      },
+      "FI1-L1249": {
+        "cap": 120,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/controls/FI1-L1249/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "controls",
+        "packet": {
+          "bytes": 12465,
+          "path": "results/supportsat_1983_20261128/generated/controls/FI1-L1249/input.json",
+          "sha256": "2332d531886e7c8bf0ec938db5221d9491e34e2f50a7e9b682ea13080118bb3e"
+        },
+        "truth": null
+      },
+      "FI1-W4": {
+        "cap": 120,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/controls/FI1-W4/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "controls",
+        "packet": {
+          "bytes": 12428,
+          "path": "results/supportsat_1983_20261128/generated/controls/FI1-W4/input.json",
+          "sha256": "49c11cf17477eaa339c8faf8adcb644852d641661b6a062ad9dae3e30d8bb5c5"
+        },
+        "truth": null
+      },
+      "FI1-shuffle": {
+        "cap": 120,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/controls/FI1-shuffle/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "controls",
+        "packet": {
+          "bytes": 12435,
+          "path": "results/supportsat_1983_20261128/generated/controls/FI1-shuffle/input.json",
+          "sha256": "2233db388331f22ee161a84ab424df02adffc4e39eb9555f580d85eee5ebdbb6"
+        },
+        "truth": null
+      },
+      "FI1-wrong-crib": {
+        "cap": 120,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/controls/FI1-wrong-crib/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "controls",
+        "packet": {
+          "bytes": 12424,
+          "path": "results/supportsat_1983_20261128/generated/controls/FI1-wrong-crib/input.json",
+          "sha256": "ed8558535738b9ea170e93e5bd04a183238505ef2266a56ac156a6ac7b800266"
+        },
+        "truth": null
+      }
+    },
+    "k18": {
+      "EN1": {
+        "cap": 1200,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/k18/EN1/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "k18",
+        "packet": {
+          "bytes": 11997,
+          "path": "results/supportsat_1983_20261128/generated/k18/EN1/input.json",
+          "sha256": "6b2b766d5376d65d95851215ab157c5e2bd49814a73c28a19e3d39dc98a1edfb"
+        },
+        "truth": "EN1"
+      },
+      "FI1": {
+        "cap": 1200,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/k18/FI1/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "k18",
+        "packet": {
+          "bytes": 11922,
+          "path": "results/supportsat_1983_20261128/generated/k18/FI1/input.json",
+          "sha256": "9d865e95791590caf9b20aa6d6b9be700436fe6ee182b19f6ec03fe0254b912c"
+        },
+        "truth": "FI1"
+      }
+    },
+    "partial": {
+      "EN1-s12": {
+        "cap": 600,
+        "disclosure": {
+          "bytes": 169,
+          "path": "results/supportsat_1983_20261128/generated/partial/EN1-s12/support.json",
+          "sha256": "d51d3217868cc3dced8f2abf367ab1dc5933b060205b8ef8a3a6e56293d2c933"
+        },
+        "group": "partial",
+        "packet": {
+          "bytes": 12515,
+          "path": "results/supportsat_1983_20261128/generated/partial/EN1-s12/input.json",
+          "sha256": "47653c8749ee8a49be9724b65d2ab84c354ab257758dae6f903954ffe586e557"
+        },
+        "sb1982": {
+          "conflicts": 12079,
+          "cpu_seconds": 600.000307,
+          "read": false,
+          "status": "CAPPED"
+        },
+        "truth": "EN1"
+      },
+      "EN1-s4": {
+        "cap": 600,
+        "disclosure": {
+          "bytes": 105,
+          "path": "results/supportsat_1983_20261128/generated/partial/EN1-s4/support.json",
+          "sha256": "42b6d6e3841ec5276c5c506229a15cdb57ec0ec4f4ef5a7648722e7579d169b1"
+        },
+        "group": "partial",
+        "packet": {
+          "bytes": 12515,
+          "path": "results/supportsat_1983_20261128/generated/partial/EN1-s4/input.json",
+          "sha256": "47653c8749ee8a49be9724b65d2ab84c354ab257758dae6f903954ffe586e557"
+        },
+        "sb1982": {
+          "conflicts": 15962,
+          "cpu_seconds": 600.000531,
+          "read": false,
+          "status": "CAPPED"
+        },
+        "truth": "EN1"
+      },
+      "EN1-s8": {
+        "cap": 600,
+        "disclosure": {
+          "bytes": 138,
+          "path": "results/supportsat_1983_20261128/generated/partial/EN1-s8/support.json",
+          "sha256": "9b3544c4c7a642ce93ffd8ebce4788dafbce59730b12311869968a790bec4e38"
+        },
+        "group": "partial",
+        "packet": {
+          "bytes": 12515,
+          "path": "results/supportsat_1983_20261128/generated/partial/EN1-s8/input.json",
+          "sha256": "47653c8749ee8a49be9724b65d2ab84c354ab257758dae6f903954ffe586e557"
+        },
+        "sb1982": {
+          "conflicts": 16656,
+          "cpu_seconds": 600.00086,
+          "read": false,
+          "status": "CAPPED"
+        },
+        "truth": "EN1"
+      },
+      "FI1-s4": {
+        "cap": 600,
+        "disclosure": {
+          "bytes": 107,
+          "path": "results/supportsat_1983_20261128/generated/partial/FI1-s4/support.json",
+          "sha256": "ec66ce88b600cef4e0a1208db235f139ec68c7a350d6b1b34ab8596f96a9f3dc"
+        },
+        "group": "partial",
+        "packet": {
+          "bytes": 12435,
+          "path": "results/supportsat_1983_20261128/generated/partial/FI1-s4/input.json",
+          "sha256": "3e85fc5dc2df0d6a3507c511bf7924d36ec0359f220076e3b2c6374122a718d8"
+        },
+        "sb1982": {
+          "conflicts": 5109,
+          "cpu_seconds": 600.001941,
+          "read": false,
+          "status": "CAPPED"
+        },
+        "truth": "FI1"
+      },
+      "FI1-s8": {
+        "cap": 600,
+        "disclosure": {
+          "bytes": 138,
+          "path": "results/supportsat_1983_20261128/generated/partial/FI1-s8/support.json",
+          "sha256": "a14f8589d30371b1dc7b98cc6931b941b8c1e288982f1407dbccab10e73f41c0"
+        },
+        "group": "partial",
+        "packet": {
+          "bytes": 12435,
+          "path": "results/supportsat_1983_20261128/generated/partial/FI1-s8/input.json",
+          "sha256": "3e85fc5dc2df0d6a3507c511bf7924d36ec0359f220076e3b2c6374122a718d8"
+        },
+        "sb1982": {
+          "conflicts": 9614,
+          "cpu_seconds": 600.000559,
+          "read": false,
+          "status": "CAPPED"
+        },
+        "truth": "FI1"
+      }
+    },
+    "probes": {
+      "EN1-partial-wrong-1": {
+        "cap": 120,
+        "design": "Exact step 1982 probe",
+        "disclosure": {
+          "bytes": 138,
+          "path": "results/supportsat_1983_20261128/generated/probes/EN1-partial-wrong-1/support.json",
+          "sha256": "e8c428b6f3484411f40681ebb96b9698466400bfc3a394caecbd979ffb22ef20"
+        },
+        "group": "probes",
+        "packet": {
+          "bytes": 12515,
+          "path": "results/supportsat_1983_20261128/generated/probes/EN1-partial-wrong-1/input.json",
+          "sha256": "47653c8749ee8a49be9724b65d2ab84c354ab257758dae6f903954ffe586e557"
+        },
+        "truth": "EN1"
+      },
+      "EN1-partial-wrong-2": {
+        "cap": 120,
+        "design": "Random('sj1983-v1/EN1/partial-wrong-2')",
+        "disclosure": {
+          "bytes": 138,
+          "path": "results/supportsat_1983_20261128/generated/probes/EN1-partial-wrong-2/support.json",
+          "sha256": "e654b490d1cb11a8aa54cf3d845a5be39e8b891c254393363ac7ce859334516d"
+        },
+        "group": "probes",
+        "packet": {
+          "bytes": 12515,
+          "path": "results/supportsat_1983_20261128/generated/probes/EN1-partial-wrong-2/input.json",
+          "sha256": "47653c8749ee8a49be9724b65d2ab84c354ab257758dae6f903954ffe586e557"
+        },
+        "truth": "EN1"
+      },
+      "FI1-partial-wrong-1": {
+        "cap": 120,
+        "design": "Exact step 1982 probe",
+        "disclosure": {
+          "bytes": 139,
+          "path": "results/supportsat_1983_20261128/generated/probes/FI1-partial-wrong-1/support.json",
+          "sha256": "ddc46b349614395fc73bb32366e33d69634bd487116555f7614f2c3f532246fe"
+        },
+        "group": "probes",
+        "packet": {
+          "bytes": 12435,
+          "path": "results/supportsat_1983_20261128/generated/probes/FI1-partial-wrong-1/input.json",
+          "sha256": "3e85fc5dc2df0d6a3507c511bf7924d36ec0359f220076e3b2c6374122a718d8"
+        },
+        "truth": "FI1"
+      },
+      "FI1-partial-wrong-2": {
+        "cap": 120,
+        "design": "Random('sj1983-v1/FI1/partial-wrong-2')",
+        "disclosure": {
+          "bytes": 138,
+          "path": "results/supportsat_1983_20261128/generated/probes/FI1-partial-wrong-2/support.json",
+          "sha256": "23ca87a78ecf6ea21da7e641dad49a16459bcc2809901f921061d195a6af53b4"
+        },
+        "group": "probes",
+        "packet": {
+          "bytes": 12435,
+          "path": "results/supportsat_1983_20261128/generated/probes/FI1-partial-wrong-2/input.json",
+          "sha256": "3e85fc5dc2df0d6a3507c511bf7924d36ec0359f220076e3b2c6374122a718d8"
+        },
+        "truth": "FI1"
+      }
+    },
+    "unsupplied": {
+      "EN1": {
+        "cap": 1200,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/unsupplied/EN1/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "unsupplied",
+        "packet": {
+          "bytes": 12515,
+          "path": "results/supportsat_1983_20261128/generated/unsupplied/EN1/input.json",
+          "sha256": "47653c8749ee8a49be9724b65d2ab84c354ab257758dae6f903954ffe586e557"
+        },
+        "truth": "EN1"
+      },
+      "FI1": {
+        "cap": 1200,
+        "disclosure": {
+          "bytes": 72,
+          "path": "results/supportsat_1983_20261128/generated/unsupplied/FI1/support.json",
+          "sha256": "1ba9a41c3b6e7e2bed2ee36789a799cfc69259ca1757ca59b9d025a6191a5f72"
+        },
+        "group": "unsupplied",
+        "packet": {
+          "bytes": 12435,
+          "path": "results/supportsat_1983_20261128/generated/unsupplied/FI1/input.json",
+          "sha256": "3e85fc5dc2df0d6a3507c511bf7924d36ec0359f220076e3b2c6374122a718d8"
+        },
+        "truth": "FI1"
+      }
+    }
+  },
+  "coordinates": "The ceiling uses 83 units relative to the space reader. Cardinality and arrow clauses apply to 83 support literals in the same gauge in every arm. Stage 2 uses the archived absolute subsets with an existential space offset, as in 1982. Only positive membership is supplied in those arms.",
+  "crib": "pattern and known space class",
+  "disk_launch_floor": 6442450944,
+  "eye_input": false,
+  "family": "Separator16",
+  "fresh": {
+    "frame": {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    "fresh_books": {
+      "EN1": {
+        "bytes": 452746,
+        "path": "results/movefree_1956_20261127/generated/pg71463.txt",
+        "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+      },
+      "EN2": {
+        "bytes": 41810,
+        "path": "results/movefree_1956_20261127/generated/pg79786.txt",
+        "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+      },
+      "FI1": {
+        "bytes": 67291,
+        "path": "results/movefree_1956_20261127/generated/pg75321.txt",
+        "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+      },
+      "FI2": {
+        "bytes": 153998,
+        "path": "results/movefree_1956_20261127/generated/pg73321.txt",
+        "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+      }
+    },
+    "fresh_labels": [
+      "fresh-EN1",
+      "fresh-EN2",
+      "fresh-FI1",
+      "fresh-FI2"
+    ],
+    "source_plan": {
+      "bytes": 7998,
+      "path": "results/recoverafter_1941_20261127/PRACTICE_FREEZE.json",
+      "sha256": "3c78f65a49bd7a4c5c2d8001263b31d9a9f58a0a2e2dca71125b8b47b682cfcc"
+    }
+  },
+  "gates": {
+    "ceiling": "Both K24 pilots must read.",
+    "partial": "Any exact partial read from a case 1982 capped, including either s=8 trial, opens the withheld trial.",
+    "unsupplied": "Run the four controls on the first reading deck in EN1, FI1 order. Only keyless or capped controls open K18. Run four fresh plants at the lowest K reading both pilots. At least 3 of 4 exact reads pass opened feasibility."
+  },
+  "hard_awake_seconds": 10800,
+  "launcher": {
+    "bytes": 33952,
+    "path": "results/supportsat_1983_20261128/generated/sj1983_limit",
+    "sha256": "c993aa40d66202927b4cfb663e9a7f835accad4846021e1cd94416a5fbf584a1"
+  },
+  "max_workers": 2,
+  "memory_limit_bytes": 5368709120,
+  "metrics_precheck": {
+    "bound_reader_count": 1,
+    "bound_reader_sites": {
+      "0": 7
+    },
+    "remaining_reader_choices": 3,
+    "retained_learned_clauses": 0
+  },
+  "opening_tree_clauses": false,
+  "previous": {
+    "bytes": 77152,
+    "path": "results/supportbranch_1982_20261128/PILOT_FREEZE.json",
+    "sha256": "7dfe831a283b0daa97b160085c22f683d9fcbb6481000f02cb15646b0ea67339"
+  },
+  "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+  "python_sat": "1.9.dev17",
+  "sampling": "Stop at the first physical key. Hash outputs before evaluating any worker's witness. Require 1027/1027 after one global crib-anchored bijection and nine re-encrypted messages. A CPU cap does not establish absence of keys.",
+  "scipy": "1.18.1",
+  "solver": "jc1983-v1",
+  "source": [
+    {
+      "bytes": 5156,
+      "path": "scripts/sj1983_run.py",
+      "sha256": "869f678f59230d0b47eb31a79c557e49dedce10fc171434708f0dcf7735a6ed9"
+    },
+    {
+      "bytes": 14729,
+      "path": "scripts/sj1983_pilot.py",
+      "sha256": "4bb24b497fa2678d2a3f744caa0e384d576b208de77b8929f13463f373e0f41a"
+    },
+    {
+      "bytes": 3099,
+      "path": "scripts/sj1983_worker.py",
+      "sha256": "ba6a84ac42f982620e92ab19c6dde73840f5e1095675956815eb6795a6eea837"
+    },
+    {
+      "bytes": 9720,
+      "path": "scripts/sj1983_model.py",
+      "sha256": "aafe1afccab5a41ff5cdb86a205bf34707f67f7550bf5aba45c329ef0256766b"
+    },
+    {
+      "bytes": 2350,
+      "path": "scripts/sj1983_toys.py",
+      "sha256": "6e5ca8eb8782bdd5371aaa1e01a231778b29bf32e728cecca3b4eb373ff08b4c"
+    },
+    {
+      "bytes": 7129,
+      "path": "scripts/cb1978_model.py",
+      "sha256": "eddcefd475f13394164c45b21ccd498596b3290f3990d285bc230ccd6aba784c"
+    },
+    {
+      "bytes": 1964,
+      "path": "scripts/cb1978_metrics.py",
+      "sha256": "3cbd339c927a2e7c3e2c159f4f10995c0c67f72638540fd69ff2f116af9c3b48"
+    },
+    {
+      "bytes": 10344,
+      "path": "scripts/jl1966_model.py",
+      "sha256": "27e66757b6d4354619f55b60d8e83597f86521d161bfa4da4bc96901fbfd9210"
+    },
+    {
+      "bytes": 16048,
+      "path": "scripts/jc1962_model.py",
+      "sha256": "1b395c69eb667061daf8f72f281be88f04b72c3c24469e86cc1fdd14b82d0a9b"
+    },
+    {
+      "bytes": 12587,
+      "path": "scripts/mf1956_model.py",
+      "sha256": "38f96f0c58a84a6ac5b807e417c98b19b303304ff7528f3179362a537fe4a796"
+    },
+    {
+      "bytes": 8504,
+      "path": "scripts/cm1959_model.py",
+      "sha256": "3ba5eb50aa062513012d234010e1228a9fc4af164d0edb23acbb1a4594d10425"
+    },
+    {
+      "bytes": 9615,
+      "path": "scripts/ss1981_score.py",
+      "sha256": "b0eb967159d380cf05339f2b24e7168390264875b17adbe5545ef1e6add6bb5b"
+    },
+    {
+      "bytes": 1314,
+      "path": "scripts/jl1966_limit.c",
+      "sha256": "ed7f0bf035fc489451855b04021bb03ca7ef0265771c4896214e058999a5b9d6"
+    },
+    {
+      "bytes": 2649,
+      "path": "scripts/sh1723_limit.c",
+      "sha256": "54aada6f269062b44661fd49825e23921050655d854188d50e38e68a154064d7"
+    },
+    {
+      "bytes": 5208,
+      "path": "scripts/jl1966_cases.py",
+      "sha256": "4a8e5731048c4754a860dd71cfc33a49820783687570e20a9113b90d375dd0c8"
+    },
+    {
+      "bytes": 18711,
+      "path": "scripts/jl1966_run.py",
+      "sha256": "a118b8419d447feb92d07e6daf6a0c25fb87294534ae6420fb64c73d90c22076"
+    },
+    {
+      "bytes": 4416,
+      "path": "scripts/jl1966_fresh.py",
+      "sha256": "1c32aa256a6274e22157ebdae0a491d57170d676e4cf7f92f63cca21bf0cddf3"
+    },
+    {
+      "bytes": 5386,
+      "path": "scripts/jc1962_cases.py",
+      "sha256": "3d467e19fe36a453e3dedc6ea984ca8553e32cf671905501a0afba874b8cfc37"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 19036,
+      "path": "scripts/mf1956_run.py",
+      "sha256": "1450fce060619b66742be5f7f70deb508d962ff6f54040b306e85d81a818d4e2"
+    },
+    {
+      "bytes": 7914,
+      "path": "scripts/jc1962_toys.py",
+      "sha256": "5839e972cc4e48729d9d9f257062b7c5afbb7d6df07260a5fa0e64c768c3beb7"
+    },
+    {
+      "bytes": 6644,
+      "path": "scripts/cb1978_validate.py",
+      "sha256": "c4cbb88daaf195d564cefd2a8befc12803bbb79877c873316dfe387ece8ef106"
+    }
+  ],
+  "stage_awake_seconds": [
+    900,
+    3600,
+    3600,
+    2700
+  ],
+  "validation": [
+    {
+      "bytes": 23037,
+      "path": "results/supportsat_1983_20261128/STAGE0.json",
+      "sha256": "4c14fd1a501c6bf8d44d0e67b448f9a491daf59da0796ba62e36033ba31ed899"
+    },
+    {
+      "bytes": 2111,
+      "path": "results/supportsat_1983_20261128/TOYS.json",
+      "sha256": "5dc268d8c881ea8cfd3c1410ccbba81b8fc3ac1583beb3b1dc33c166928e2c82"
+    }
+  ]
+}
