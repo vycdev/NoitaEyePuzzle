@@ -1,0 +1,127 @@
+{
+  "followups": "An improvement reads at s=8 or s=4. Any s=0 read opens W4 and matched glyph shuffles with support withheld and 1200 CPU seconds each, followed by K18 on the reading deck and four fresh plants after a seed push.",
+  "grading": "Seal each worker's first mechanical witness and independently re-encrypt all nine messages before and after one global crib-anchored renaming. A read requires 1027/1027. Each allowed-fraction sample is conditional on its supplied in-cards and uses only sound learned rules. Report the unconditional estimate too.",
+  "hard_memory_bytes": 5368709120,
+  "native": {
+    "bytes": 190960,
+    "path": "results/corelearn_1985_20261128/generated/cl1985-native.dylib",
+    "sha256": "05252607ffdcfb1c38721f1f24f8ce2ec873db0fe104920fbe2afae6c6b9125e"
+  },
+  "pilot": {
+    "bytes": 6598,
+    "path": "results/corelearn_1985_20261128/PILOT_FREEZE.json",
+    "sha256": "8da00e1099fdb92eca72c59e971cf14a55bdd7965127436e6ee8aa2ed0bdfe40"
+  },
+  "pilot_result": {
+    "bytes": 95205,
+    "path": "results/corelearn_1985_20261128/STAGE1.json",
+    "sha256": "a2d0b9162b44122ae034bc1694f41ff6790e4ed1dcb23599bf0d91c346931173"
+  },
+  "precheck": {
+    "planted": {
+      "nodes": 1,
+      "status": "KEY_LIMIT",
+      "witness": {
+        "bytes": 3293,
+        "path": "results/corelearn_1985_20261128/generated/native-precheck/planted-library/keys.jsonl",
+        "sha256": "6b9781491bc6d2523a25edab561bebfea700d0d119d39be994c55f7541860c7c"
+      }
+    },
+    "wrong": {
+      "nodes": 1,
+      "status": "KEYLESS",
+      "witness": {
+        "bytes": 0,
+        "path": "results/corelearn_1985_20261128/generated/native-precheck/wrong-library/keys.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "proposer": "For each proposal, greedily require in-cards in priority order whenever the remaining membership clauses admit an exact-width completion. The priority uses normalized step 1981 crib log odds, signed rule activity and seeded Gumbel noise after the first proposal, stronger every eighth proposal.",
+  "pysat": "1.9.dev17",
+  "rules": "Minisat22 encodes membership and exactly 16 touched cards using a sequential counter. Full supports go to sb1982's unmodified glyph-path engine. The pushed pilot's shrink rule and fresh-state verification remain in use. Apply the negated verified core as a clause. No pilot cores, answers or path clauses enter the membership engine. Capped full supports are skipped for scheduling only.",
+  "rung_sequence": [
+    {
+      "cases": [
+        {
+          "cap": 600,
+          "packet": {
+            "bytes": 23937,
+            "path": "results/corelearn_1985_20261128/generated/ladder/EN1-s8/case.json",
+            "sha256": "c45ab11e354460a509da6d42c25799916a6014798ca8f5a142d4081dd3dda9b0"
+          },
+          "tag": "EN1-s8"
+        },
+        {
+          "cap": 600,
+          "packet": {
+            "bytes": 23857,
+            "path": "results/corelearn_1985_20261128/generated/ladder/FI1-s8/case.json",
+            "sha256": "95f50186094fdd8ccde4b73c9d2033ebba23a05835d3660e87d035a127b39b20"
+          },
+          "tag": "FI1-s8"
+        }
+      ],
+      "s": 8
+    },
+    {
+      "cases": [
+        {
+          "cap": 600,
+          "packet": {
+            "bytes": 23906,
+            "path": "results/corelearn_1985_20261128/generated/ladder/EN1-s4/case.json",
+            "sha256": "7fa3851ee6baf64ded9184ee7f1466ec64a5fb735dd41a0edbc2cd3966448c04"
+          },
+          "tag": "EN1-s4"
+        },
+        {
+          "cap": 600,
+          "packet": {
+            "bytes": 23826,
+            "path": "results/corelearn_1985_20261128/generated/ladder/FI1-s4/case.json",
+            "sha256": "a784c42cccc6367b0b43b7e3a54b2da62fe8fe3fcebe633013fc1cce26ddae1a"
+          },
+          "tag": "FI1-s4"
+        }
+      ],
+      "s": 4
+    },
+    {
+      "cases": [
+        {
+          "cap": 1200,
+          "packet": {
+            "bytes": 23872,
+            "path": "results/corelearn_1985_20261128/generated/ladder/EN1-s0/case.json",
+            "sha256": "4381df8780288854d29bf152753f6c4c5331e055897207bf8a2675c98886312a"
+          },
+          "tag": "EN1-s0"
+        },
+        {
+          "cap": 1200,
+          "packet": {
+            "bytes": 23792,
+            "path": "results/corelearn_1985_20261128/generated/ladder/FI1-s0/case.json",
+            "sha256": "71bb66a03133ede17f2cc97195ffdb11256ef1c3cb6069e0e4441602edf0cb44"
+          },
+          "tag": "FI1-s0"
+        }
+      ],
+      "s": 0
+    }
+  ],
+  "runner": {
+    "bytes": 16856,
+    "path": "scripts/cl1985_search.py",
+    "sha256": "fa6bb1d318365a209b1ce608167f61773bf2ad2eb69d80cc6635e5a88a3aeb87"
+  },
+  "solver": "cl1985-v1",
+  "stage_awake_seconds": 4500,
+  "workers": 2,
+  "wrapper": {
+    "bytes": 970,
+    "path": "scripts/cl1985_native.cpp",
+    "sha256": "e6ac7a5d7847da60e2ab813794d7a0e51f324c742695899d39cb69855acc0482"
+  }
+}
