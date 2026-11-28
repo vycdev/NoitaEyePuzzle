@@ -1,0 +1,142 @@
+{
+  "archived_36": {
+    "hash_matches": true,
+    "packet": {
+      "bytes": 13537,
+      "path": "results/softwindow_1972_20261128/generated/archive/input.json",
+      "sha256": "2011bb343aa670b5b7f24f528a9099aed843fdab9856bbf31f633ae68f2588a3"
+    },
+    "replayed_messages": 9,
+    "witness": {
+      "bytes": 13997,
+      "path": "results/windowjoin_1969_20261128/generated/archive-replay/witnesses.json",
+      "sha256": "3af564a131cc0ac188bf42f6a82cd16e6e4c9c7b09db3d45def3c1e92e742263"
+    }
+  },
+  "archived_core": {
+    "archived_ids": [
+      0,
+      1
+    ],
+    "case": {
+      "budget_cpu_seconds": 900,
+      "input": {
+        "bytes": 12654,
+        "path": "results/softwindow_1972_20261128/generated/archive-core/EN1/input.json",
+        "sha256": "99af4646302494642daa999587ffd23e50018f041d0ee5159bf7e2d9918db8f5"
+      },
+      "process": {
+        "awake_seconds": 7.938109,
+        "finish_utc": "2026-11-28T00:15:20.466+00:00",
+        "launch_utc": "2026-11-28T00:15:12.528+00:00",
+        "peak_rss_bytes": 407175168,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 6.891352,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/softwindow_1972_20261128/generated/archive-core/EN1/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 4.36227,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 0.004233,
+        "shape": {
+          "absent_letters": [
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 24,
+          "active_window_cells": 0,
+          "cells": 918,
+          "clauses": 2450199,
+          "crib_move_pairs": 6512,
+          "engine": "jc1969-v3",
+          "entry_charts": 0,
+          "grounded_optional_arc_cells": 141438,
+          "grounded_optional_arcs": 6429,
+          "known_cells": 107,
+          "known_space_edges": 22,
+          "overlap_conflicts": [
+            [
+              0,
+              1
+            ]
+          ],
+          "reader_domains": [
+            1,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            1,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            1
+          ],
+          "transitions": 22,
+          "variables": 60984,
+          "warm_horizons": [
+            {
+              "horizon": 24,
+              "status": "UNSAT"
+            }
+          ],
+          "windows": 2
+        },
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 1077,
+          "restarts": 0
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-28T00:15:20.089+00:00",
+        "window_core": [
+          0,
+          1
+        ]
+      },
+      "reencrypted_messages": 0,
+      "sites_bound": 3,
+      "sites_bound_basis": "singleton domains at crib preparation, a lower bound on forced sites",
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "source": {
+      "bytes": 1532,
+      "path": "results/windowjoin_1969_20261128/CORE_WITNESSES.json",
+      "sha256": "a90972c851edc6d7bcb1c342d993e59792f8d877029cfac1aef8472c3550e640"
+    }
+  },
+  "awake_seconds": 101.469,
+  "frozen_sources_verified": 48,
+  "utc": "2026-11-28T00:15:20.469+00:00"
+}
