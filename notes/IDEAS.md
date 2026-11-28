@@ -1,3 +1,20 @@
+## Daily summary on November 28, 2026 UTC for step 2039
+
+We tested how much of a practice message's word spacing reveals the starting card order when the card move is supplied.
+The spaces from five bodies and their shared openings gave the unique starting order on all four practice sheets.
+The schedules within the smaller limit fell short of the test, and some searches ran out of time.
+No new readable text appeared, so the trial on fresh messages stayed closed.
+The next test will give a different solver the same partial spacing and ask it to prove which starting orders can match the rest of the message.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2039 / 1 / deck rung | Enough supplied spaces from a few bodies or early horizons determine the starting deck with the move supplied. | Eight cuts on four archived practice sheets, exact uniqueness checks and four tied flips per control. | **CALIBRATION.** The five-body cut fixed 4/4 at 181.19–204.14 legal bits and its controls were 4/4 empty. Gate R failed. [Report](DECKRUNG_20261128.md) |
+| 2039 / 1 / body-ordered recovery | The smallest qualifying schedule can be searched with a deck check over its decided cells. | Run on fresh practice and matched shuffles only after R. | **GATED OFF.** Four fresh plants and two shuffles prepared. The body-ordered search and G grade stayed gated. [Gates](../results/deckrung_2039_20261128/GATES.json) |
+
+| Date | Step | Solver | Supplied | Known letters | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2039 | rg2039-deck | Separator move, unit advance and rung space flags | 0 | Five bodies fixed 4/4, none qualified at 120 bits. Body-ordered search gated. | 60 CPU s per fit, 1448.54 process CPU s. [Tracked row](../results/deckrung_2039_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 2035
 
 We tested a puzzle-solving program on practice messages with about the same amount of information per hidden setting as the game messages.
@@ -40036,3 +40053,65 @@ The short-gap score recognized more planted reader spacings than the original sc
 **Proposed EYE_FACTS entry, next free.** **BANKSTEP step 2037 — all-spacings Separator16 pilot gives no information at Eye size.** On six legal spacings, correct detections were 28/48 with the legacy all-gap score and 38/48 with the survival-weighted short-gap score. Spacings 4, 7, 10 and 41 necessarily violate the 27-site separated-reader condition. Both false-alarm gates passed, with 1/40 and 3/40 fresh random-bank flags and 0/16 shuffled flags each. Both frozen power gates failed, stopping the Eye profile and any bank hand-off. [Report](BANKSTEP_20261128.md) · [Grades](../results/bankstep_2037_20261128/STAGE1.json)
 
 NEXT: Preregister a fresh short-gap pilot across all 15 legal spacings with move-size-matched random banks and the same shuffle controls.
+
+<!-- Folded in step 2039 · notes/pending/step2038_IDEAS_ROWS.md · 8f4525afa9be455f65df7fe59d36a92a39dda253d526d2111dce316690f5d442 -->
+
+# Step 2038 · BANKSCAN · lane 3
+
+The short-gap test found 39 of 60 English and 53 of 60 Finnish practice banks at move size 16, falling short of the required 45 in each language. Both scores passed the false-alarm checks, so the stall was a lack of detection power and the Eye bodies stayed unopened.
+
+| Step / tier | Hypothesis | Test | Result |
+|---|---|---|---|
+| 2038 / Tier 1 / correctness | Every proposed plant is a legal separated bank, and undisturbed rotations produce no returns at forbidden gaps. | Enumerate translations, replay the committed 2037 count vector, and replay two new pure rotations. | PASS. All 1,245 translated banks legal, 15/15 archived scores exact, 0/1,200 forbidden returns on pure rotations. [Receipt](../results/bankscan_2038_20261128/STAGE0.json) |
+| 2038 / Tier 1 / power | Legal-only maxT can identify a regular reader bank under Separator16 at Eye size. | Freeze both scores over 15 spacings, calibrate with 400 random-bank sheets and grade 120 move-size-16 plants, 80 independent random banks and 16 shuffles. | UNCLEAR / UNPOWERED. Survival EN 39/60, FI 53/60, 11/15 spacings at ≥6/8. Unit EN 33/60, FI 45/60, 5/15 spacings at ≥6/8. Fresh null flags 5/80 and 3/80, shuffles 0/16 each. Both P fail and F pass. [Pilot](../results/bankscan_2038_20261128/STAGE1.json) |
+| 2038 / Tier 1 / Eye placement | A powered legal-only score could flag or exclude a spacing on the Eyes under the declared move law. | Run one frozen return profile only if a statistic clears both gates. | GATED OFF. Zero Eye body reads, all 15 legal spacings untested, no exclusions or flags. [Stop](../results/bankscan_2038_20261128/STAGE2.json) |
+
+**Proposed EYE_FACTS entry, next free.** **BANKSCAN step 2038 · Legal-only Separator16 return scan gives no information at Eye size.** The primary short-gap maxT identified 92/120 planted spacings, reaching 11/15 spacings at ≥6/8. English was 39/60 against a required 45/60, and Finnish was 53/60. The secondary unit score identified 78/120, with 33/60 English, 45/60 Finnish and 5/15 spacings at ≥6/8. Both scores passed false-alarm controls, 5/80 and 3/80 fresh null flags and 0/16 shuffles each. Descriptive move-size-6 detections were 60/60 for both, and move-size-32 detections were 12/60 and 7/60. The power stop kept the Eyes unopened and produced no spacing exclusion or flag. [Report](BANKSCAN_20261128.md) · [Grades](../results/bankscan_2038_20261128/STAGE1.json)
+
+NEXT: Test branching on short space-schedule blocks in the joint Separator solver on fresh practice sheets with unrestricted separated readers.
+
+<!-- Folded in step 2039 · notes/pending/step2040_IDEAS_ROWS.md · b34b209dbb7ae343ad4257dc4bc636cbfb3800bfe4913b0f272c1bdadec183ee -->
+
+# Step 2040 · Tier 1 handoff
+
+Step 1980 already tested a joint Separator16 reader given only space positions and found no keys on two practice sheets at nine or twelve cells per body. The duplicate rule stopped step 2040 before it could test longer openings or estimate a ranked guess list.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2040 / 1 | Space positions alone can support a nine-body practice read with all key fields withheld. | Check the ledger and map before testing `bk2040-v1` on fresh Separator16 practice sheets. | **DUPLICATE STOP.** Step 1980 used `jc1980-v1` with the same crib information and recorded 0/2 reads at both nine and twelve cells per body. [Report](BREAKCRIB_20261128.md) |
+
+| Date | Step | Solver | Crib and depth | Result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2040 | `bk2040-v1` planned | Nothing supplied but 60 break cells per body, shared cells counted once | Duplicate stop at Stage 0. Zero sheets or controls run. Pricing gated. | 0 solver CPU s used. Planned 1,200 CPU s per true or shuffled case and 300 per wrong pattern. [Checkpoint](../results/breakcrib_2040_20261128/STAGE0.json) |
+
+<!-- Folded in step 2039 · notes/pending/step2041_IDEAS_ROWS.md · 50a4787d498eec159055aea4594d133ec9b1bf2d1c0087cdb9916a5a925b408c -->
+
+# Step 2041 · Tier 1 handoff
+
+All 246 repaired Eye copy pairs occur after a common opening fork, and every pair compares different clocks. That geometry closed the practice pilot and the Eye glyph read, so the proposed agreement test gives no estimate of how many cards a space move touches.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2041 FIXSIZE | 1 | Same-clock glyph agreement in post-fork copies can bracket Separator move size. | Check the 18 repaired windows for equal clocks before known-key checks and a bilingual Gate P. | NOTHING for this panel. Zero of 246 unique pairs share a clock or a phase modulo 83. The known-key check and Gate P did not run. Zero Eye glyph reads and no readable text. [Report](FIXSIZE_20261128.md) |
+
+## Proposed EYE_FACTS entry
+
+**FIXSIZE step 2041 — the repaired copy panel has no equal-clock comparisons.** The fact 166 spans give 281 pair occurrences and 246 unique alignments across 18 windows. All 246 follow their fact 106 opening forks. The signed offsets are −25, −2, −1, +1, +3, +5, +9, +10, +12 and +40, so zero pairs share a clock or a phase modulo 83. Two coordinate counts agreed. The geometry stop closed the practice pilot and Eye glyph read, with no move-size interval or lower bound. [Report](FIXSIZE_20261128.md) · [Coordinates and offsets](../results/fixsize_2041_20261128/STAGE0.json)
+
+<!-- Folded in step 2039 · notes/pending/step2033_IDEAS_ROWS.md · 906221d799839d73e5f0f9125e31ee25c8d4423cb69f10392402483ade120739 -->
+
+# Step 2033 · Schedule landscape with the move supplied
+
+On four practice sheets, the score rose as schedules moved away from the planted one, and all 1,800 tested schedules had a legal change that lowered both the score and the distance. Starting from random schedules, the annealer recovered zero of four schedules or decks and produced no readable text.
+
+| Test / tier | Hypothesis | Method | Result |
+| --- | --- | --- | --- |
+| 2033 score and updates / 1 | A full schedule and supplied move can be graded quickly with zero reserved for exact replay. | Check the incremental score against a physical deck/bank oracle on 24 toys and replay the truth on all eight practice sheets. | **PASS.** The oracle and scorer agreed on all 3,223 candidate schedules, including 66 legal ones. The exact fit recovered 8/8 decks at supplied truth. Incremental scoring took 0.82–0.87 ms CPU per evaluation. [Intake](../results/schedland_2033_20261128/STAGE0.json) |
+| 2033 schedule landscape / 1 | Legal schedules near the truth have lower scores and downhill steps. | Freeze a draw of 50 legal schedules per distance and 50 uniform legal schedules on each of four sheets. Exhaust closer legal neighbors when no descent is found. | **Gate L passed 4/4.** Median scores increased through 128. Every bin had 50/50 descents. At truth, random and 12/16 wrong moves scored 402/234 in EN1 and 206/128 in FI1. [Landscape](../results/schedland_2033_20261128/LANDSCAPE.json) |
+| 2033 random-start search / 1 | A frozen local search can follow the score to a legal full replay from a random schedule. | Alternate unrestricted and banded annealing on four holdback plants and three controls. | **G1 failed.** Best plant V values were 2, 2, 4 and 1, still 162–209 decisions from truth. W4, shuffle and wrong-move controls reached 1, 2 and 2. No zero, no read and Stage 3 stayed gated. [Report](SCHEDLAND_20261128.md) |
+
+| Date | Step | Solver | Supplied | Known letters | Result | Budget |
+| --- | --- | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2033 | sl2033-v1 exact-zero replay and simulated annealing | Separator16 move, unit advance, native opening ties and language label | 0 | 0/4 schedules or decks recovered, 0/3 controls scored zero, no reader attempts. | 1,200 CPU s per case, 8,400.009 G1 CPU s, two workers. [Tracked row](../results/schedland_2033_20261128/TRACKED_ROW.json) |
+
+NEXT: Test a graded full-bank violation score on fixed-density synthetic schedules.

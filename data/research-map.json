@@ -14730,6 +14730,33 @@
           "path": "results/lazysat_2026_20261128/TRACKED_ROW.json"
         }
       ]
+    },
+    {
+      "id": "deckrung-2039-partial-space-schedule",
+      "parent": "deck-shuffles",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Starting deck from partial Separator space schedules",
+      "entryCondition": "True move, unit advance, zero named letters and preregistered binary space flags on four archived practice sheets.",
+      "rule": "Test five body counts and three horizons with 60 CPU seconds per fit. Require an exact unique deck and rejected flip controls on at least three sheets within 120 legal bits.",
+      "observed": "The five-body schedule plus shared openings was the smallest successful measured rung. It fixed 4/4 exact unique decks at 181.19–204.14 bits. Gate R failed and body-ordered recovery stayed gated.",
+      "limits": "Capped fits leave uniqueness unresolved. Counts impose the 2027 word rules. Only synthetic sheets were used.",
+      "next": "With the move and a 120-bit space schedule supplied, use SAT to test whether any deck other than the planted one fits all nine bodies.",
+      "description": "Compares binary space-flag cuts while checking all nine ciphertext bodies and one separated reader bank.",
+      "evidence": [
+        {
+          "label": "Step 2039 report",
+          "path": "notes/DECKRUNG_20261128.md"
+        },
+        {
+          "label": "Rung and control results",
+          "path": "results/deckrung_2039_20261128/STAGE1.json"
+        },
+        {
+          "label": "Tracked row",
+          "path": "results/deckrung_2039_20261128/TRACKED_ROW.json"
+        }
+      ]
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",
