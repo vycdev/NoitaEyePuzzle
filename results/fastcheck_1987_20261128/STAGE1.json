@@ -1,0 +1,1854 @@
+{
+  "awake_seconds": 1339.983,
+  "free_bytes": 117145600000,
+  "freeze_commit": "c422e65e8535ba05fcbbcadbf4bb449da2e13b21",
+  "oracle": {
+    "bytes": 4736,
+    "path": "results/fastcheck_1987_20261128/ORACLE.json",
+    "sha256": "76fa97d2773f058f170e876a3753ef4ff41ea149ca0709e7b4ecf202fd66515c"
+  },
+  "panels": {
+    "EN1": {
+      "cold_read_fast": 0.048952,
+      "cold_read_reference": 0.065107,
+      "kinds": {
+        "bad1": {
+          "fast": 0.0017580000000023688,
+          "paired_speedup": 8.180064565888298,
+          "reference": 0.015059000000000822
+        },
+        "bad2": {
+          "fast": 0.0014185000000010994,
+          "paired_speedup": 9.77704668028635,
+          "reference": 0.013859500000003244
+        },
+        "partial12": {
+          "fast": 0.009552999999996814,
+          "paired_speedup": 4.649166441977126,
+          "reference": 0.046938499999996
+        },
+        "partial8": {
+          "fast": 0.009414000000003142,
+          "paired_speedup": 4.5862480762979825,
+          "reference": 0.042647499999998395
+        },
+        "reference": {
+          "fast": 0.04013200000000072,
+          "paired_speedup": 1.5409398983354716,
+          "reference": 0.06184100000000026
+        },
+        "uniform": {
+          "fast": 0.0011950000000027217,
+          "paired_speedup": 11.229045643132027,
+          "reference": 0.013507000000004155
+        },
+        "verify": {
+          "fast": 0.0032639999999943825,
+          "paired_speedup": 6.39186328486892,
+          "reference": 0.021269499999998498
+        }
+      },
+      "read_fast": 0.04150300000000584,
+      "read_reference": 0.0655050000000017,
+      "root_fast": 0.002390499999998852,
+      "root_median_paired_speedup": 7.564782149849085,
+      "root_reference": 0.016903000000001,
+      "shrink_fast": 2.2765180000000003,
+      "shrink_reference": 2.9435244999999997,
+      "shrink_samples": [
+        [
+          {
+            "core": [
+              10,
+              15,
+              17,
+              21,
+              31,
+              34,
+              39,
+              43,
+              45,
+              51,
+              60,
+              61,
+              74,
+              77,
+              80
+            ],
+            "probes": {
+              "CAPPED": 101,
+              "KEYLESS": 22
+            },
+            "shrink_cpu_seconds": 5.75943,
+            "tag": "near1-01",
+            "verification_cpu_seconds": 0.025459,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59059,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/near1-01/input.txt",
+              "sha256": "348f479553988adfe7c2330ae2a047b30e56440484d7d49e5492474405b378dd"
+            }
+          },
+          {
+            "core": [
+              -82,
+              -79,
+              -15,
+              -11
+            ],
+            "probes": {
+              "CAPPED": 80,
+              "KEYLESS": 25
+            },
+            "shrink_cpu_seconds": 4.420422,
+            "tag": "near1-02",
+            "verification_cpu_seconds": 0.022245,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59026,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/near1-02/input.txt",
+              "sha256": "37906f9d68dda8147ec0a026b9146210e0f8b615f0184dd4bdad95ed146675d1"
+            }
+          },
+          {
+            "core": [
+              -5,
+              -1,
+              8
+            ],
+            "probes": {
+              "CAPPED": 66,
+              "KEYLESS": 24
+            },
+            "shrink_cpu_seconds": 3.959632,
+            "tag": "near1-03",
+            "verification_cpu_seconds": 0.019983,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59020,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/near1-03/input.txt",
+              "sha256": "ce7326de03c9fdf331dbb597aed54f4729bba384cdfb8e909d3b5049e46ec4e9"
+            }
+          },
+          {
+            "core": [
+              -6,
+              -4
+            ],
+            "probes": {
+              "CAPPED": 42,
+              "KEYLESS": 17
+            },
+            "shrink_cpu_seconds": 2.342969,
+            "tag": "near1-04",
+            "verification_cpu_seconds": 0.01526,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/near1-04/input.txt",
+              "sha256": "ec1ac3d4cd96288d011cb1c8aa4a8c09f7c2d7e107d76007135e7c4eec16f89b"
+            }
+          },
+          {
+            "core": [
+              2,
+              10,
+              15,
+              17,
+              21,
+              31,
+              33,
+              34,
+              39,
+              45,
+              51,
+              61,
+              74,
+              77,
+              80
+            ],
+            "probes": {
+              "CAPPED": 111,
+              "KEYLESS": 12
+            },
+            "shrink_cpu_seconds": 5.773117,
+            "tag": "near1-05",
+            "verification_cpu_seconds": 0.023541,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59058,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/near1-05/input.txt",
+              "sha256": "546d6d6cc767c9ad7b7c531325bf97e9bc8c6e333945f023d056dcb1d2844ef2"
+            }
+          },
+          {
+            "core": [
+              -80,
+              -78,
+              -75,
+              -73,
+              -5
+            ],
+            "probes": {
+              "CAPPED": 76,
+              "KEYLESS": 27
+            },
+            "shrink_cpu_seconds": 4.664842,
+            "tag": "near2-01",
+            "verification_cpu_seconds": 0.019171,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59028,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/near2-01/input.txt",
+              "sha256": "d4cd1b9dca596b195d60f4740f257cd6c469bd1f4e1ddf09cf294577a0c60e63"
+            }
+          },
+          {
+            "core": [
+              7
+            ],
+            "probes": {
+              "CAPPED": 13,
+              "KEYLESS": 23
+            },
+            "shrink_cpu_seconds": 1.113088,
+            "tag": "near2-02",
+            "verification_cpu_seconds": 0.013111,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59016,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/near2-02/input.txt",
+              "sha256": "d5a4bd5b22b0d06854aae8b90bf0b1d6a377e0ab48a8191d3f648bc96804d92e"
+            }
+          },
+          {
+            "core": [
+              -10,
+              -4
+            ],
+            "probes": {
+              "CAPPED": 61,
+              "KEYLESS": 25
+            },
+            "shrink_cpu_seconds": 3.636537,
+            "tag": "near2-03",
+            "verification_cpu_seconds": 0.020825,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/near2-03/input.txt",
+              "sha256": "c12a0328c5244a7f455822a52316f4a05c6fe2b701645cc2703478ac1dc5788e"
+            }
+          },
+          {
+            "core": [
+              10,
+              15,
+              17,
+              18,
+              21,
+              33,
+              34,
+              39,
+              43,
+              45,
+              61,
+              64,
+              74,
+              77,
+              80
+            ],
+            "probes": {
+              "CAPPED": 110,
+              "KEYLESS": 13
+            },
+            "shrink_cpu_seconds": 5.818339,
+            "tag": "near2-04",
+            "verification_cpu_seconds": 0.033185,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59059,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/near2-04/input.txt",
+              "sha256": "85d3f646d4c74a7c62e03cb0be4740a1f2b03d1462cdd7b87943791e08096fe4"
+            }
+          },
+          {
+            "core": [
+              5,
+              10,
+              15,
+              17,
+              21,
+              27,
+              31,
+              34,
+              39,
+              45,
+              51,
+              61,
+              74,
+              77
+            ],
+            "probes": {
+              "CAPPED": 101,
+              "KEYLESS": 19
+            },
+            "shrink_cpu_seconds": 5.680657,
+            "tag": "near2-05",
+            "verification_cpu_seconds": 0.030941,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59055,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/near2-05/input.txt",
+              "sha256": "90b5668de8ac9b868fa2a8185a9bdfaa8c391687ca9f0b7c75a0e5e85c558575"
+            }
+          },
+          {
+            "core": [
+              -6,
+              -5
+            ],
+            "probes": {
+              "CAPPED": 41,
+              "KEYLESS": 18
+            },
+            "shrink_cpu_seconds": 2.362078,
+            "tag": "random-01",
+            "verification_cpu_seconds": 0.014036,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/random-01/input.txt",
+              "sha256": "7b94cf0212abb44b354aa89fda5f70a9d7525e429762f3638b6f5edaa5539989"
+            }
+          },
+          {
+            "core": [
+              -10,
+              -5
+            ],
+            "probes": {
+              "CAPPED": 42,
+              "KEYLESS": 20
+            },
+            "shrink_cpu_seconds": 2.473469,
+            "tag": "random-02",
+            "verification_cpu_seconds": 0.019614,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/random-02/input.txt",
+              "sha256": "ac79d9b6e8044804cedd997fe4273745f351dc1de1f9b717910016e8911c732a"
+            }
+          },
+          {
+            "core": [
+              -79,
+              -77
+            ],
+            "probes": {
+              "CAPPED": 73,
+              "KEYLESS": 18
+            },
+            "shrink_cpu_seconds": 4.020087,
+            "tag": "random-03",
+            "verification_cpu_seconds": 0.015937,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59020,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/random-03/input.txt",
+              "sha256": "3367a5e4216d0afaf518d20faa5440fb97bdb32a6e3d3e7a71ef19662c5c3e9a"
+            }
+          },
+          {
+            "core": [
+              -10,
+              -4
+            ],
+            "probes": {
+              "CAPPED": 38,
+              "KEYLESS": 18
+            },
+            "shrink_cpu_seconds": 2.274016,
+            "tag": "random-04",
+            "verification_cpu_seconds": 0.021059,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/random-04/input.txt",
+              "sha256": "c12a0328c5244a7f455822a52316f4a05c6fe2b701645cc2703478ac1dc5788e"
+            }
+          },
+          {
+            "core": [
+              -10,
+              -5
+            ],
+            "probes": {
+              "CAPPED": 46,
+              "KEYLESS": 23
+            },
+            "shrink_cpu_seconds": 2.704649,
+            "tag": "random-05",
+            "verification_cpu_seconds": 0.019476,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/random-05/input.txt",
+              "sha256": "ac79d9b6e8044804cedd997fe4273745f351dc1de1f9b717910016e8911c732a"
+            }
+          },
+          {
+            "core": [
+              -10,
+              -5
+            ],
+            "probes": {
+              "CAPPED": 36,
+              "KEYLESS": 22
+            },
+            "shrink_cpu_seconds": 2.195589,
+            "tag": "random-06",
+            "verification_cpu_seconds": 0.019465,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/random-06/input.txt",
+              "sha256": "ac79d9b6e8044804cedd997fe4273745f351dc1de1f9b717910016e8911c732a"
+            }
+          },
+          {
+            "core": [
+              3
+            ],
+            "probes": {
+              "CAPPED": 13,
+              "KEYLESS": 23
+            },
+            "shrink_cpu_seconds": 0.989816,
+            "tag": "random-07",
+            "verification_cpu_seconds": 0.012944,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59016,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/random-07/input.txt",
+              "sha256": "ced67861f3dcb67dbf4111d68f19eb30ff5e2f909ca5fa194bc05a7d67fcae97"
+            }
+          },
+          {
+            "core": [
+              -78,
+              -77,
+              -73
+            ],
+            "probes": {
+              "CAPPED": 53,
+              "KEYLESS": 26
+            },
+            "shrink_cpu_seconds": 3.1824,
+            "tag": "random-08",
+            "verification_cpu_seconds": 0.018133,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59023,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/random-08/input.txt",
+              "sha256": "2c39b288dac6643ac871b2c3c6d3aae67cd31fec2f8bb87fe8081718c69a1015"
+            }
+          },
+          {
+            "core": [
+              3
+            ],
+            "probes": {
+              "CAPPED": 13,
+              "KEYLESS": 23
+            },
+            "shrink_cpu_seconds": 1.116869,
+            "tag": "random-09",
+            "verification_cpu_seconds": 0.012973,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59016,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/random-09/input.txt",
+              "sha256": "ced67861f3dcb67dbf4111d68f19eb30ff5e2f909ca5fa194bc05a7d67fcae97"
+            }
+          },
+          {
+            "core": [
+              3
+            ],
+            "probes": {
+              "CAPPED": 17,
+              "KEYLESS": 30
+            },
+            "shrink_cpu_seconds": 1.630715,
+            "tag": "random-10",
+            "verification_cpu_seconds": 0.013001,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59016,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/0/random-10/input.txt",
+              "sha256": "ced67861f3dcb67dbf4111d68f19eb30ff5e2f909ca5fa194bc05a7d67fcae97"
+            }
+          }
+        ],
+        [
+          {
+            "core": [
+              10,
+              15,
+              17,
+              21,
+              31,
+              34,
+              39,
+              43,
+              45,
+              51,
+              60,
+              61,
+              74,
+              77,
+              80
+            ],
+            "probes": {
+              "CAPPED": 104,
+              "KEYLESS": 26
+            },
+            "shrink_cpu_seconds": 5.741026,
+            "tag": "near1-01",
+            "verification_cpu_seconds": 0.00373999999999,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59059,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/near1-01/input.txt",
+              "sha256": "348f479553988adfe7c2330ae2a047b30e56440484d7d49e5492474405b378dd"
+            }
+          },
+          {
+            "core": [
+              -82,
+              -79,
+              -15,
+              -11
+            ],
+            "probes": {
+              "CAPPED": 55,
+              "KEYLESS": 29
+            },
+            "shrink_cpu_seconds": 2.74452,
+            "tag": "near1-02",
+            "verification_cpu_seconds": 0.00347500000001,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59026,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/near1-02/input.txt",
+              "sha256": "37906f9d68dda8147ec0a026b9146210e0f8b615f0184dd4bdad95ed146675d1"
+            }
+          },
+          {
+            "core": [
+              -5,
+              -1,
+              8
+            ],
+            "probes": {
+              "CAPPED": 56,
+              "KEYLESS": 26
+            },
+            "shrink_cpu_seconds": 3.07357,
+            "tag": "near1-03",
+            "verification_cpu_seconds": 0.00189499999999,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59020,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/near1-03/input.txt",
+              "sha256": "ce7326de03c9fdf331dbb597aed54f4729bba384cdfb8e909d3b5049e46ec4e9"
+            }
+          },
+          {
+            "core": [
+              -6,
+              -4
+            ],
+            "probes": {
+              "CAPPED": 41,
+              "KEYLESS": 18
+            },
+            "shrink_cpu_seconds": 2.068727,
+            "tag": "near1-04",
+            "verification_cpu_seconds": 0.00130000000001,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/near1-04/input.txt",
+              "sha256": "ec1ac3d4cd96288d011cb1c8aa4a8c09f7c2d7e107d76007135e7c4eec16f89b"
+            }
+          },
+          {
+            "core": [
+              2,
+              6,
+              10,
+              15,
+              17,
+              21,
+              31,
+              33,
+              34,
+              39,
+              45,
+              51,
+              61,
+              77,
+              80
+            ],
+            "probes": {
+              "CAPPED": 108,
+              "KEYLESS": 17
+            },
+            "shrink_cpu_seconds": 5.827698,
+            "tag": "near1-05",
+            "verification_cpu_seconds": 0.024015,
+            "verification_nodes": 7,
+            "verification_wire": {
+              "bytes": 59057,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/near1-05/input.txt",
+              "sha256": "6ad4919695c8fed47d1a247df0b21e442a44a9b641774a7c9f95c961605b2c29"
+            }
+          },
+          {
+            "core": [
+              -83,
+              -82,
+              -80,
+              -76,
+              -48
+            ],
+            "probes": {
+              "CAPPED": 66,
+              "KEYLESS": 31
+            },
+            "shrink_cpu_seconds": 4.039048,
+            "tag": "near2-01",
+            "verification_cpu_seconds": 0.044326,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59029,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/near2-01/input.txt",
+              "sha256": "1a67860fde9ae47cc76236f04e4c42c5c0839a045b24f448ece7ed0c1fafeb66"
+            }
+          },
+          {
+            "core": [
+              7
+            ],
+            "probes": {
+              "CAPPED": 13,
+              "KEYLESS": 23
+            },
+            "shrink_cpu_seconds": 0.691106,
+            "tag": "near2-02",
+            "verification_cpu_seconds": 3.30000000019e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59016,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/near2-02/input.txt",
+              "sha256": "d5a4bd5b22b0d06854aae8b90bf0b1d6a377e0ab48a8191d3f648bc96804d92e"
+            }
+          },
+          {
+            "core": [
+              -10,
+              -4
+            ],
+            "probes": {
+              "CAPPED": 48,
+              "KEYLESS": 27
+            },
+            "shrink_cpu_seconds": 2.450993,
+            "tag": "near2-03",
+            "verification_cpu_seconds": 0.00204299999999,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/near2-03/input.txt",
+              "sha256": "c12a0328c5244a7f455822a52316f4a05c6fe2b701645cc2703478ac1dc5788e"
+            }
+          },
+          {
+            "core": [
+              10,
+              15,
+              17,
+              18,
+              21,
+              33,
+              34,
+              39,
+              43,
+              45,
+              61,
+              64,
+              74,
+              77,
+              80
+            ],
+            "probes": {
+              "CAPPED": 103,
+              "KEYLESS": 26
+            },
+            "shrink_cpu_seconds": 5.771552,
+            "tag": "near2-04",
+            "verification_cpu_seconds": 0.005629,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59059,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/near2-04/input.txt",
+              "sha256": "85d3f646d4c74a7c62e03cb0be4740a1f2b03d1462cdd7b87943791e08096fe4"
+            }
+          },
+          {
+            "core": [
+              5,
+              10,
+              15,
+              17,
+              21,
+              27,
+              31,
+              34,
+              39,
+              45,
+              51,
+              61,
+              74,
+              77
+            ],
+            "probes": {
+              "CAPPED": 101,
+              "KEYLESS": 22
+            },
+            "shrink_cpu_seconds": 5.654894,
+            "tag": "near2-05",
+            "verification_cpu_seconds": 0.005146,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59055,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/near2-05/input.txt",
+              "sha256": "90b5668de8ac9b868fa2a8185a9bdfaa8c391687ca9f0b7c75a0e5e85c558575"
+            }
+          },
+          {
+            "core": [
+              -6,
+              -5
+            ],
+            "probes": {
+              "CAPPED": 40,
+              "KEYLESS": 19
+            },
+            "shrink_cpu_seconds": 2.033906,
+            "tag": "random-01",
+            "verification_cpu_seconds": 0.000910000000005,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/random-01/input.txt",
+              "sha256": "7b94cf0212abb44b354aa89fda5f70a9d7525e429762f3638b6f5edaa5539989"
+            }
+          },
+          {
+            "core": [
+              -10,
+              -5
+            ],
+            "probes": {
+              "CAPPED": 41,
+              "KEYLESS": 20
+            },
+            "shrink_cpu_seconds": 2.08987,
+            "tag": "random-02",
+            "verification_cpu_seconds": 0.00169500000001,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/random-02/input.txt",
+              "sha256": "ac79d9b6e8044804cedd997fe4273745f351dc1de1f9b717910016e8911c732a"
+            }
+          },
+          {
+            "core": [
+              -79,
+              -77
+            ],
+            "probes": {
+              "CAPPED": 42,
+              "KEYLESS": 28
+            },
+            "shrink_cpu_seconds": 2.195878,
+            "tag": "random-03",
+            "verification_cpu_seconds": 0.001338,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59020,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/random-03/input.txt",
+              "sha256": "3367a5e4216d0afaf518d20faa5440fb97bdb32a6e3d3e7a71ef19662c5c3e9a"
+            }
+          },
+          {
+            "core": [
+              -10,
+              -4
+            ],
+            "probes": {
+              "CAPPED": 42,
+              "KEYLESS": 22
+            },
+            "shrink_cpu_seconds": 2.150861,
+            "tag": "random-04",
+            "verification_cpu_seconds": 0.00225499999999,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/random-04/input.txt",
+              "sha256": "c12a0328c5244a7f455822a52316f4a05c6fe2b701645cc2703478ac1dc5788e"
+            }
+          },
+          {
+            "core": [
+              -10,
+              -5
+            ],
+            "probes": {
+              "CAPPED": 44,
+              "KEYLESS": 20
+            },
+            "shrink_cpu_seconds": 2.357158,
+            "tag": "random-05",
+            "verification_cpu_seconds": 0.001857,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/random-05/input.txt",
+              "sha256": "ac79d9b6e8044804cedd997fe4273745f351dc1de1f9b717910016e8911c732a"
+            }
+          },
+          {
+            "core": [
+              -10,
+              -5
+            ],
+            "probes": {
+              "CAPPED": 34,
+              "KEYLESS": 22
+            },
+            "shrink_cpu_seconds": 1.762309,
+            "tag": "random-06",
+            "verification_cpu_seconds": 0.001993,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59018,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/random-06/input.txt",
+              "sha256": "ac79d9b6e8044804cedd997fe4273745f351dc1de1f9b717910016e8911c732a"
+            }
+          },
+          {
+            "core": [
+              3
+            ],
+            "probes": {
+              "CAPPED": 13,
+              "KEYLESS": 23
+            },
+            "shrink_cpu_seconds": 0.679867,
+            "tag": "random-07",
+            "verification_cpu_seconds": 4.00000000127e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59016,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/random-07/input.txt",
+              "sha256": "ced67861f3dcb67dbf4111d68f19eb30ff5e2f909ca5fa194bc05a7d67fcae97"
+            }
+          },
+          {
+            "core": [
+              -78,
+              -77,
+              -73
+            ],
+            "probes": {
+              "CAPPED": 53,
+              "KEYLESS": 26
+            },
+            "shrink_cpu_seconds": 2.684832,
+            "tag": "random-08",
+            "verification_cpu_seconds": 0.00168099999999,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59023,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/random-08/input.txt",
+              "sha256": "2c39b288dac6643ac871b2c3c6d3aae67cd31fec2f8bb87fe8081718c69a1015"
+            }
+          },
+          {
+            "core": [
+              3
+            ],
+            "probes": {
+              "CAPPED": 13,
+              "KEYLESS": 23
+            },
+            "shrink_cpu_seconds": 0.691494,
+            "tag": "random-09",
+            "verification_cpu_seconds": 3.09999999786e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59016,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/random-09/input.txt",
+              "sha256": "ced67861f3dcb67dbf4111d68f19eb30ff5e2f909ca5fa194bc05a7d67fcae97"
+            }
+          },
+          {
+            "core": [
+              3
+            ],
+            "probes": {
+              "CAPPED": 16,
+              "KEYLESS": 28
+            },
+            "shrink_cpu_seconds": 0.93498,
+            "tag": "random-10",
+            "verification_cpu_seconds": 5.40000000058e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 59016,
+              "path": "results/fastcheck_1987_20261128/generated/speed/EN1/shrink/1/random-10/input.txt",
+              "sha256": "ced67861f3dcb67dbf4111d68f19eb30ff5e2f909ca5fa194bc05a7d67fcae97"
+            }
+          }
+        ]
+      ]
+    },
+    "EN1-W4": {
+      "kinds": {
+        "bad1": {
+          "fast": 0.0006859999999733191,
+          "paired_speedup": 5.067190884930929,
+          "reference": 0.003490999999996802
+        },
+        "bad2": {
+          "fast": 0.0006865000000004784,
+          "paired_speedup": 5.057286583334881,
+          "reference": 0.0034944999999879656
+        },
+        "partial12": {
+          "fast": 0.0006720000000086657,
+          "paired_speedup": 5.153732530426877,
+          "reference": 0.0034744999999816173
+        },
+        "partial8": {
+          "fast": 0.0006710000000111904,
+          "paired_speedup": 5.157195954696789,
+          "reference": 0.0034769999999753054
+        },
+        "reference": {
+          "fast": 0.0007219999999961146,
+          "paired_speedup": 4.983379501426914,
+          "reference": 0.0035980000000108703
+        },
+        "uniform": {
+          "fast": 0.0006860000000301625,
+          "paired_speedup": 5.071376585805432,
+          "reference": 0.0034929999999917527
+        },
+        "verify": {
+          "fast": 0.0006989999999973406,
+          "paired_speedup": 4.941344778239874,
+          "reference": 0.0034539999999765314
+        }
+      },
+      "root_fast": 0.0006820000000402615,
+      "root_median_paired_speedup": 5.090444978804134,
+      "root_reference": 0.0034880000000043765
+    },
+    "EN1-shuffle": {
+      "kinds": {
+        "bad1": {
+          "fast": 0.0018724999999903957,
+          "paired_speedup": 8.207930307462881,
+          "reference": 0.015497999999979584
+        },
+        "bad2": {
+          "fast": 0.0014680000000169002,
+          "paired_speedup": 9.67592015332403,
+          "reference": 0.01444150000000377
+        },
+        "partial12": {
+          "fast": 0.009863499999994474,
+          "paired_speedup": 4.621794119129389,
+          "reference": 0.04901599999999462
+        },
+        "partial8": {
+          "fast": 0.009547000000026173,
+          "paired_speedup": 4.577712828783995,
+          "reference": 0.045694999999994934
+        },
+        "reference": {
+          "fast": 0.0032530000000292603,
+          "paired_speedup": 6.405164463524054,
+          "reference": 0.020836000000031163
+        },
+        "uniform": {
+          "fast": 0.0011959999999930915,
+          "paired_speedup": 11.318493150657599,
+          "reference": 0.013518999999973857
+        },
+        "verify": {
+          "fast": 0.002789000000007036,
+          "paired_speedup": 7.020239320297895,
+          "reference": 0.019081500000027063
+        }
+      },
+      "root_fast": 0.0015045000000100117,
+      "root_median_paired_speedup": 9.753463701774308,
+      "root_reference": 0.014460499999984222
+    },
+    "FI1": {
+      "cold_read_fast": 0.063376,
+      "cold_read_reference": 0.074067,
+      "kinds": {
+        "bad1": {
+          "fast": 0.0019020000000011805,
+          "paired_speedup": 8.477755335059694,
+          "reference": 0.016930500000000848
+        },
+        "bad2": {
+          "fast": 0.0009024999999951433,
+          "paired_speedup": 16.761352933489373,
+          "reference": 0.015245999999990545
+        },
+        "partial12": {
+          "fast": 0.01803049999999473,
+          "paired_speedup": 4.107969876055638,
+          "reference": 0.06900299999998083
+        },
+        "partial8": {
+          "fast": 0.018736000000004083,
+          "paired_speedup": 3.953692659881497,
+          "reference": 0.07275849999999195
+        },
+        "reference": {
+          "fast": 0.04613200000000006,
+          "paired_speedup": 1.5736365212868888,
+          "reference": 0.07259500000000685
+        },
+        "uniform": {
+          "fast": 0.0008719999999584616,
+          "paired_speedup": 17.364787112351124,
+          "reference": 0.015170000000011896
+        },
+        "verify": {
+          "fast": 0.009612000000004173,
+          "paired_speedup": 4.0365004114836704,
+          "reference": 0.03914249999998276
+        }
+      },
+      "read_fast": 0.04817400000001726,
+      "read_reference": 0.07440300000001798,
+      "root_fast": 0.0026065000000130567,
+      "root_median_paired_speedup": 7.570159763896494,
+      "root_reference": 0.018842500000005202,
+      "shrink_fast": 1.1464180000000002,
+      "shrink_reference": 1.524197,
+      "shrink_samples": [
+        [
+          {
+            "core": [
+              -82,
+              -81,
+              -74,
+              -73,
+              -67,
+              -60,
+              -56,
+              -5
+            ],
+            "probes": {
+              "CAPPED": 69,
+              "KEYLESS": 43
+            },
+            "shrink_cpu_seconds": 5.035161,
+            "tag": "near1-01",
+            "verification_cpu_seconds": 0.042319,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62295,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/near1-01/input.txt",
+              "sha256": "51df0c8eda11d299dd75731c171caf7fd8f40098580e8f5b0ce4bfd6c6a3574b"
+            }
+          },
+          {
+            "core": [
+              -12
+            ],
+            "probes": {
+              "CAPPED": 26,
+              "KEYLESS": 16
+            },
+            "shrink_cpu_seconds": 1.592789,
+            "tag": "near1-02",
+            "verification_cpu_seconds": 0.014955,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/near1-02/input.txt",
+              "sha256": "75720dd2fafc4faf91754ce982bb207348aea573ab286670d46608536d4c2a5c"
+            }
+          },
+          {
+            "core": [
+              1,
+              27,
+              29,
+              32,
+              39,
+              43,
+              47,
+              53,
+              56,
+              78
+            ],
+            "probes": {
+              "CAPPED": 95,
+              "KEYLESS": 24
+            },
+            "shrink_cpu_seconds": 5.60757,
+            "tag": "near1-03",
+            "verification_cpu_seconds": 0.044291,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62302,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/near1-03/input.txt",
+              "sha256": "fac48d5c2266c36d1375714ce490ddb34630d7bfc3bea6edc4f2a49d1fe44549"
+            }
+          },
+          {
+            "core": [
+              -28,
+              -25,
+              -20,
+              -18
+            ],
+            "probes": {
+              "CAPPED": 62,
+              "KEYLESS": 41
+            },
+            "shrink_cpu_seconds": 4.277369,
+            "tag": "near1-04",
+            "verification_cpu_seconds": 0.019661,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62284,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/near1-04/input.txt",
+              "sha256": "92bf278c3be50d771887ad8639fd8c58cea00513eacda9ec7645f61a0c336678"
+            }
+          },
+          {
+            "core": [
+              1,
+              25,
+              27,
+              29,
+              43,
+              47,
+              53,
+              56,
+              64,
+              69
+            ],
+            "probes": {
+              "CAPPED": 90,
+              "KEYLESS": 32
+            },
+            "shrink_cpu_seconds": 5.565788,
+            "tag": "near1-05",
+            "verification_cpu_seconds": 0.041343,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62302,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/near1-05/input.txt",
+              "sha256": "7700af100a2ef13e3fb7507a7ee5e23dcb6160f42566d115d98e33f2053f63e0"
+            }
+          },
+          {
+            "core": [
+              -16
+            ],
+            "probes": {
+              "CAPPED": 23,
+              "KEYLESS": 17
+            },
+            "shrink_cpu_seconds": 1.514234,
+            "tag": "near2-01",
+            "verification_cpu_seconds": 0.015048,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/near2-01/input.txt",
+              "sha256": "b269e0a66e3b52759dc58c9fad0c81b387cd1b4ecda0882c5aa753f792e00e35"
+            }
+          },
+          {
+            "core": [
+              -13
+            ],
+            "probes": {
+              "CAPPED": 18,
+              "KEYLESS": 20
+            },
+            "shrink_cpu_seconds": 1.27567,
+            "tag": "near2-02",
+            "verification_cpu_seconds": 0.015101,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/near2-02/input.txt",
+              "sha256": "3480f8bd3eeb3d5e607c7ed1204cc2e5500c3332274594aa6af1e5c36a74e718"
+            }
+          },
+          {
+            "core": [
+              -8,
+              5
+            ],
+            "probes": {
+              "CAPPED": 58,
+              "KEYLESS": 28
+            },
+            "shrink_cpu_seconds": 3.693311,
+            "tag": "near2-03",
+            "verification_cpu_seconds": 0.016534,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62276,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/near2-03/input.txt",
+              "sha256": "bcfc40d023e7464e2bd319a4b191aaf83740ffc5e74f2c96718a2b831ece186e"
+            }
+          },
+          {
+            "core": [
+              -8,
+              -1
+            ],
+            "probes": {
+              "CAPPED": 40,
+              "KEYLESS": 32
+            },
+            "shrink_cpu_seconds": 2.969475,
+            "tag": "near2-04",
+            "verification_cpu_seconds": 0.017549,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62276,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/near2-04/input.txt",
+              "sha256": "eefaab9da430d1c1fd1132894ab96384ad77161dbbd2fa52be6912ecd46479f0"
+            }
+          },
+          {
+            "core": [
+              -15
+            ],
+            "probes": {
+              "CAPPED": 8,
+              "KEYLESS": 17
+            },
+            "shrink_cpu_seconds": 0.678101,
+            "tag": "near2-05",
+            "verification_cpu_seconds": 0.015108,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/near2-05/input.txt",
+              "sha256": "2f22efcb2f03a814cf3d1faaafd8f589931ed4e7b31f9738f806323d83fb5a09"
+            }
+          },
+          {
+            "core": [
+              -15
+            ],
+            "probes": {
+              "CAPPED": 15,
+              "KEYLESS": 16
+            },
+            "shrink_cpu_seconds": 1.056289,
+            "tag": "random-01",
+            "verification_cpu_seconds": 0.015081,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/random-01/input.txt",
+              "sha256": "2f22efcb2f03a814cf3d1faaafd8f589931ed4e7b31f9738f806323d83fb5a09"
+            }
+          },
+          {
+            "core": [
+              -15
+            ],
+            "probes": {
+              "CAPPED": 19,
+              "KEYLESS": 16
+            },
+            "shrink_cpu_seconds": 1.289143,
+            "tag": "random-02",
+            "verification_cpu_seconds": 0.015196,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/random-02/input.txt",
+              "sha256": "2f22efcb2f03a814cf3d1faaafd8f589931ed4e7b31f9738f806323d83fb5a09"
+            }
+          },
+          {
+            "core": [
+              -12
+            ],
+            "probes": {
+              "CAPPED": 19,
+              "KEYLESS": 21
+            },
+            "shrink_cpu_seconds": 1.53416,
+            "tag": "random-03",
+            "verification_cpu_seconds": 0.015249,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/random-03/input.txt",
+              "sha256": "75720dd2fafc4faf91754ce982bb207348aea573ab286670d46608536d4c2a5c"
+            }
+          },
+          {
+            "core": [
+              -16
+            ],
+            "probes": {
+              "CAPPED": 15,
+              "KEYLESS": 14
+            },
+            "shrink_cpu_seconds": 1.011916,
+            "tag": "random-04",
+            "verification_cpu_seconds": 0.015115,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/random-04/input.txt",
+              "sha256": "b269e0a66e3b52759dc58c9fad0c81b387cd1b4ecda0882c5aa753f792e00e35"
+            }
+          },
+          {
+            "core": [
+              -8,
+              -1
+            ],
+            "probes": {
+              "CAPPED": 26,
+              "KEYLESS": 19
+            },
+            "shrink_cpu_seconds": 1.587482,
+            "tag": "random-05",
+            "verification_cpu_seconds": 0.017693,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62276,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/random-05/input.txt",
+              "sha256": "eefaab9da430d1c1fd1132894ab96384ad77161dbbd2fa52be6912ecd46479f0"
+            }
+          },
+          {
+            "core": [
+              -16
+            ],
+            "probes": {
+              "CAPPED": 20,
+              "KEYLESS": 16
+            },
+            "shrink_cpu_seconds": 1.282739,
+            "tag": "random-06",
+            "verification_cpu_seconds": 0.015273,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/random-06/input.txt",
+              "sha256": "b269e0a66e3b52759dc58c9fad0c81b387cd1b4ecda0882c5aa753f792e00e35"
+            }
+          },
+          {
+            "core": [
+              -15
+            ],
+            "probes": {
+              "CAPPED": 14,
+              "KEYLESS": 16
+            },
+            "shrink_cpu_seconds": 0.994647,
+            "tag": "random-07",
+            "verification_cpu_seconds": 0.015252,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/random-07/input.txt",
+              "sha256": "2f22efcb2f03a814cf3d1faaafd8f589931ed4e7b31f9738f806323d83fb5a09"
+            }
+          },
+          {
+            "core": [
+              -12
+            ],
+            "probes": {
+              "CAPPED": 7,
+              "KEYLESS": 16
+            },
+            "shrink_cpu_seconds": 0.628419,
+            "tag": "random-08",
+            "verification_cpu_seconds": 0.015379,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/random-08/input.txt",
+              "sha256": "75720dd2fafc4faf91754ce982bb207348aea573ab286670d46608536d4c2a5c"
+            }
+          },
+          {
+            "core": [
+              -9
+            ],
+            "probes": {
+              "CAPPED": 15,
+              "KEYLESS": 15
+            },
+            "shrink_cpu_seconds": 1.021473,
+            "tag": "random-09",
+            "verification_cpu_seconds": 0.015217,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62274,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/random-09/input.txt",
+              "sha256": "8259fc17c8241550fc05cb55ded191e402688dae38c53f721ca1851fd5b8dca3"
+            }
+          },
+          {
+            "core": [
+              -7,
+              -1
+            ],
+            "probes": {
+              "CAPPED": 30,
+              "KEYLESS": 25
+            },
+            "shrink_cpu_seconds": 2.031276,
+            "tag": "random-10",
+            "verification_cpu_seconds": 0.01764,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62276,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/0/random-10/input.txt",
+              "sha256": "6f3326dc9874fa81a107ac7f7588242018ba61c0c0088c47efdb2d975d811c57"
+            }
+          }
+        ],
+        [
+          {
+            "core": [
+              23,
+              25,
+              29,
+              32,
+              43,
+              47,
+              53,
+              64
+            ],
+            "probes": {
+              "CAPPED": 89,
+              "KEYLESS": 32
+            },
+            "shrink_cpu_seconds": 5.245586,
+            "tag": "near1-01",
+            "verification_cpu_seconds": 0.026998,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62296,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/near1-01/input.txt",
+              "sha256": "e5e0f98c77280add037a74d9d60c68ecfb911156f7441be004882eced1fdedea"
+            }
+          },
+          {
+            "core": [
+              -12
+            ],
+            "probes": {
+              "CAPPED": 24,
+              "KEYLESS": 17
+            },
+            "shrink_cpu_seconds": 1.252922,
+            "tag": "near1-02",
+            "verification_cpu_seconds": 3.80000000177e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/near1-02/input.txt",
+              "sha256": "75720dd2fafc4faf91754ce982bb207348aea573ab286670d46608536d4c2a5c"
+            }
+          },
+          {
+            "core": [
+              29,
+              32,
+              39,
+              43,
+              47,
+              53,
+              56,
+              78
+            ],
+            "probes": {
+              "CAPPED": 94,
+              "KEYLESS": 26
+            },
+            "shrink_cpu_seconds": 5.509651,
+            "tag": "near1-03",
+            "verification_cpu_seconds": 0.040047,
+            "verification_nodes": 3,
+            "verification_wire": {
+              "bytes": 62296,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/near1-03/input.txt",
+              "sha256": "64e24dd4b8c4e2186cf5fff494f7eb832348d623a356cfd7914904d0d7a70a3a"
+            }
+          },
+          {
+            "core": [
+              -28,
+              -25,
+              -20,
+              -18
+            ],
+            "probes": {
+              "CAPPED": 66,
+              "KEYLESS": 41
+            },
+            "shrink_cpu_seconds": 3.782262,
+            "tag": "near1-04",
+            "verification_cpu_seconds": 0.00206300000002,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62284,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/near1-04/input.txt",
+              "sha256": "92bf278c3be50d771887ad8639fd8c58cea00513eacda9ec7645f61a0c336678"
+            }
+          },
+          {
+            "core": [
+              25,
+              29,
+              43,
+              47,
+              53,
+              56,
+              64,
+              69
+            ],
+            "probes": {
+              "CAPPED": 92,
+              "KEYLESS": 28
+            },
+            "shrink_cpu_seconds": 5.317984,
+            "tag": "near1-05",
+            "verification_cpu_seconds": 0.038868,
+            "verification_nodes": 3,
+            "verification_wire": {
+              "bytes": 62296,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/near1-05/input.txt",
+              "sha256": "6fc46ff80e9e6a7be00fca9827d421313dc8570dca42e945f56c734aa67f1632"
+            }
+          },
+          {
+            "core": [
+              -16
+            ],
+            "probes": {
+              "CAPPED": 22,
+              "KEYLESS": 18
+            },
+            "shrink_cpu_seconds": 1.238358,
+            "tag": "near2-01",
+            "verification_cpu_seconds": 3.70000000203e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/near2-01/input.txt",
+              "sha256": "b269e0a66e3b52759dc58c9fad0c81b387cd1b4ecda0882c5aa753f792e00e35"
+            }
+          },
+          {
+            "core": [
+              -13
+            ],
+            "probes": {
+              "CAPPED": 19,
+              "KEYLESS": 21
+            },
+            "shrink_cpu_seconds": 1.005302,
+            "tag": "near2-02",
+            "verification_cpu_seconds": 3.29999999735e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/near2-02/input.txt",
+              "sha256": "3480f8bd3eeb3d5e607c7ed1204cc2e5500c3332274594aa6af1e5c36a74e718"
+            }
+          },
+          {
+            "core": [
+              -8,
+              5
+            ],
+            "probes": {
+              "CAPPED": 62,
+              "KEYLESS": 27
+            },
+            "shrink_cpu_seconds": 3.334575,
+            "tag": "near2-03",
+            "verification_cpu_seconds": 0.001149,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62276,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/near2-03/input.txt",
+              "sha256": "bcfc40d023e7464e2bd319a4b191aaf83740ffc5e74f2c96718a2b831ece186e"
+            }
+          },
+          {
+            "core": [
+              -8,
+              -1
+            ],
+            "probes": {
+              "CAPPED": 37,
+              "KEYLESS": 29
+            },
+            "shrink_cpu_seconds": 2.210961,
+            "tag": "near2-04",
+            "verification_cpu_seconds": 0.00149300000004,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62276,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/near2-04/input.txt",
+              "sha256": "eefaab9da430d1c1fd1132894ab96384ad77161dbbd2fa52be6912ecd46479f0"
+            }
+          },
+          {
+            "core": [
+              -15
+            ],
+            "probes": {
+              "CAPPED": 8,
+              "KEYLESS": 17
+            },
+            "shrink_cpu_seconds": 0.416342,
+            "tag": "near2-05",
+            "verification_cpu_seconds": 4.59999999975e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/near2-05/input.txt",
+              "sha256": "2f22efcb2f03a814cf3d1faaafd8f589931ed4e7b31f9738f806323d83fb5a09"
+            }
+          },
+          {
+            "core": [
+              -9
+            ],
+            "probes": {
+              "CAPPED": 19,
+              "KEYLESS": 22
+            },
+            "shrink_cpu_seconds": 1.054478,
+            "tag": "random-01",
+            "verification_cpu_seconds": 5.79999999673e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62274,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/random-01/input.txt",
+              "sha256": "8259fc17c8241550fc05cb55ded191e402688dae38c53f721ca1851fd5b8dca3"
+            }
+          },
+          {
+            "core": [
+              -15
+            ],
+            "probes": {
+              "CAPPED": 17,
+              "KEYLESS": 16
+            },
+            "shrink_cpu_seconds": 0.899837,
+            "tag": "random-02",
+            "verification_cpu_seconds": 3.90000000152e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/random-02/input.txt",
+              "sha256": "2f22efcb2f03a814cf3d1faaafd8f589931ed4e7b31f9738f806323d83fb5a09"
+            }
+          },
+          {
+            "core": [
+              -12
+            ],
+            "probes": {
+              "CAPPED": 16,
+              "KEYLESS": 21
+            },
+            "shrink_cpu_seconds": 0.913794,
+            "tag": "random-03",
+            "verification_cpu_seconds": 4.30000000051e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/random-03/input.txt",
+              "sha256": "75720dd2fafc4faf91754ce982bb207348aea573ab286670d46608536d4c2a5c"
+            }
+          },
+          {
+            "core": [
+              -16
+            ],
+            "probes": {
+              "CAPPED": 15,
+              "KEYLESS": 14
+            },
+            "shrink_cpu_seconds": 0.770144,
+            "tag": "random-04",
+            "verification_cpu_seconds": 4.30000000051e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/random-04/input.txt",
+              "sha256": "b269e0a66e3b52759dc58c9fad0c81b387cd1b4ecda0882c5aa753f792e00e35"
+            }
+          },
+          {
+            "core": [
+              -8,
+              -1
+            ],
+            "probes": {
+              "CAPPED": 24,
+              "KEYLESS": 20
+            },
+            "shrink_cpu_seconds": 1.253607,
+            "tag": "random-05",
+            "verification_cpu_seconds": 0.00153,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62276,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/random-05/input.txt",
+              "sha256": "eefaab9da430d1c1fd1132894ab96384ad77161dbbd2fa52be6912ecd46479f0"
+            }
+          },
+          {
+            "core": [
+              -16
+            ],
+            "probes": {
+              "CAPPED": 18,
+              "KEYLESS": 14
+            },
+            "shrink_cpu_seconds": 0.917075,
+            "tag": "random-06",
+            "verification_cpu_seconds": 4.99999999874e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/random-06/input.txt",
+              "sha256": "b269e0a66e3b52759dc58c9fad0c81b387cd1b4ecda0882c5aa753f792e00e35"
+            }
+          },
+          {
+            "core": [
+              -15
+            ],
+            "probes": {
+              "CAPPED": 13,
+              "KEYLESS": 16
+            },
+            "shrink_cpu_seconds": 0.675526,
+            "tag": "random-07",
+            "verification_cpu_seconds": 3.90000000152e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/random-07/input.txt",
+              "sha256": "2f22efcb2f03a814cf3d1faaafd8f589931ed4e7b31f9738f806323d83fb5a09"
+            }
+          },
+          {
+            "core": [
+              -12
+            ],
+            "probes": {
+              "CAPPED": 7,
+              "KEYLESS": 16
+            },
+            "shrink_cpu_seconds": 0.371761,
+            "tag": "random-08",
+            "verification_cpu_seconds": 3.89999999584e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62275,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/random-08/input.txt",
+              "sha256": "75720dd2fafc4faf91754ce982bb207348aea573ab286670d46608536d4c2a5c"
+            }
+          },
+          {
+            "core": [
+              -9
+            ],
+            "probes": {
+              "CAPPED": 15,
+              "KEYLESS": 15
+            },
+            "shrink_cpu_seconds": 0.763511,
+            "tag": "random-09",
+            "verification_cpu_seconds": 3.69999999634e-05,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62274,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/random-09/input.txt",
+              "sha256": "8259fc17c8241550fc05cb55ded191e402688dae38c53f721ca1851fd5b8dca3"
+            }
+          },
+          {
+            "core": [
+              -7,
+              -1
+            ],
+            "probes": {
+              "CAPPED": 28,
+              "KEYLESS": 26
+            },
+            "shrink_cpu_seconds": 1.509461,
+            "tag": "random-10",
+            "verification_cpu_seconds": 0.00147599999997,
+            "verification_nodes": 1,
+            "verification_wire": {
+              "bytes": 62276,
+              "path": "results/fastcheck_1987_20261128/generated/speed/FI1/shrink/1/random-10/input.txt",
+              "sha256": "6f3326dc9874fa81a107ac7f7588242018ba61c0c0088c47efdb2d975d811c57"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  "status": "GATE_STOP",
+  "utc": "2026-11-28T05:34:40.986+00:00"
+}

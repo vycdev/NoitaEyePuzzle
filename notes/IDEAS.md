@@ -1,3 +1,44 @@
+## Daily summary on November 28, 2026 UTC for step 1987
+
+The rebuilt solver read the three practice examples that came with hints about which cards move.
+The faster checker made the same decisions on eight thousand practice and control guesses.
+It checked the two practice decks 7.6 and 7.6 times faster.
+Turning a rejection into a short rule remained too slow to try fresh decks with the touched cards hidden.
+The next test should trace the card facts behind each rejection so the solver may learn rules with fewer repeat checks.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1987 fast glyph paths / 1 | Reusing unchanged path domains and packet tables speeds up the same root check. | Compare complete state hashes and keys on 12 exhaustive toys and 8,000 practice and control queries, then time the frozen mix. | **PASS.** Zero mismatches. Root checks sped up 7.56× on EN1 and 7.57× on FI1. [Report](FASTCHECK_20261128.md) |
+| 1987 learned search speed / 1 | The faster checker brings the existing three deletion sweeps down to one CPU second per rejected proposal. | Keep the step 1985 probes, caps and shrink order on 20 proposals per deck and engine. | **NOTHING for the gate.** Median shrink 2.28 CPU s on EN1 and 1.15 CPU s on FI1. Fresh K24 stayed closed. [Timing](../results/fastcheck_1987_20261128/STAGE1.json) |
+
+| Date | Step | Solver | Family version | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1987 | fc1987-v1, cl1987-v1 gated | Separator16 with the move and support withheld | Equality pattern and spaces at K24 | No fresh searches under the speed gate. Best unsupplied practice read is K36 with jc1966-v2. | 2,000 root checks per deck, 20 shrink trials per practice deck and engine, one worker. Planned 1,200 CPU s per fresh case unused. [Tracked row](../results/fastcheck_1987_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1987 · notes/pending/step1980_IDEAS_ROWS.md · b93c020af77f3283bd1ccd55374dc033bfec0c4859a6411dedd33c03986f4628 -->
+
+# Step 1980 · Tier 1 handoff
+
+The withheld-move solver proved only 3 of 40 wrong 12-cell space guesses impossible, and the supplied-move solver proved 20 of 40. Both true schedules survived, and the weak withheld-move result closed the nine-cell benchmark and fresh tests.
+
+| Idea | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1980 spaces-only exact join | 1 | An opening cell can be forced ordinary without giving its letter name, while keeping all legal Separator16 keys in the model. | Compare complete canonical key sets on 24 toys and replay the two practice decks at 36 cells with the complete unnamed pattern. | **PASS.** Eight cases each with zero, one or multiple keys matched exactly. The 36-cell replays each read 1,027/1,027 and re-encrypted all nine messages. The four true binary intake cases survived. [Intake](../results/spacerefute_1980_20261128/STAGE0.json) |
+| 1980 wrong-space rejection | 1 | The exact join can eliminate wrong spaces-only guesses without the move quickly enough to justify branch pruning. | Freeze 10 near and 10 random surviving wrong guesses per practice deck at 12 and nine cells with a 120 CPU-second cap. Pair with the move-supplied ceiling and matched W4 and shuffle controls. | **NOTHING for the gate.** At 12 cells the withheld arm proved 2/20 English and 1/20 Finnish wrong guesses impossible, all by crib-board closure. The supplied arm proved 10/20 on each. Zero true refutations. The 25% early-stop rule closed the nine-cell benchmark and fresh stage. [Report](SPACEREFUTE_20261128.md) |
+| 1980 matched wrong-law controls | 1 | The frozen test detects incompatibility on W4 and matched shuffled decks. | Apply the same binary schedules to both controls with a 120 CPU-second cap. | **UNCLEAR.** 108/168 trials finished by the awake cutoff. The withheld arm proved 4 impossible and the supplied arm proved 13. 91 completed trials capped. [Controls](../results/spacerefute_1980_20261128/STAGE2_K12_CONTROLS.json) |
+
+<!-- Folded in step 1987 · notes/pending/step1986_IDEAS_ROWS.md · a74ce0b32be845120ed9cf210cbdf25a02c1b6e0edb221ab8c0a161e5fd6c89b -->
+
+Checking every top-ranked mask still left many possible sets of touched cards, so the census read neither practice deck. Finnish passed the two-block pilot with 51 possibilities and reached the 256-state carry limit at the next block, while English reached the limit one block earlier.
+
+| Date | Step | Tier | Idea | Outcome | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1986 | 1 | Census successive eight-card masks ranked by one-space crib comparisons and carry forward only states that survive root propagation. | **NOTHING.** Sixteen exhaustive toys recovered all 41 legal keys. K24 frontiers were EN1 20 → 2,283 and FI1 15 → 51 → 1,516. Both capped before fixing a 16-card support and all four controls yielded zero keys. | [Report](ROOTCENSUS_20261128.md) |
+
+| Date | Step | Solver | Family version | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1986 | mc1986-v1 | Separator16 with the space move and support withheld | K24 opening equality pattern, 107 distinct prefix-tree cells per practice deck | 0/2 reads. EN1 capped at block 2 and FI1 at block 3. Best unsupplied practice read is K36 with jc1966-v2. | 2,400 CPU s per deck, 256 carried states, eight-card blocks, one native worker. Actual EN1 398.676 CPU s and FI1 233.459 CPU s. [Tracked row](../results/rootcensus_1986_20261128/TRACKED_ROW.json) |
+
 ## Daily summary — November 28, 2026 UTC, step 1985
 
 Three earlier practice reads reproduced exactly.

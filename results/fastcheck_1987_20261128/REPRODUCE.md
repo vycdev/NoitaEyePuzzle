@@ -9,8 +9,10 @@ explicitly pinned ladder rule streams, from their published local paths.
 Work in a disposable checkout when replaying the tracked checkpoints. Keep
 the original receipts. Use the same checkout path to reproduce the macOS
 dynamic library hashes, which include the absolute install name. Place the
-archived step 1985 launcher at its pinned generated path. All commands below
-use that launcher, which checks the macOS private address-space budget.
+archived step 1985 launcher at its pinned generated path. Back up the copied
+receipts and remove the copied `STAGE0_START.json` and `STAGE1_START.json` so
+the runner creates fresh awake deadlines. All commands below use the launcher,
+which checks the macOS private address-space budget.
 
 ```sh
 py=~/eyeloop/venv/bin/python
@@ -30,7 +32,12 @@ contradictory case the hash describes the state at rejection. The full-read
 comparison uses the ordinary command-line and C entry points.
 
 For the timing replay, restore the published timing freeze and oracle
-receipt and use a current awake-clock checkpoint. The benchmark insists on
-an origin-published freeze and rechecks the pinned files. The standalone
+receipt after regeneration. Keep the new awake-clock checkpoints. Run
+
+```sh
+"$limit" 5368709120 2600 "$py" -B scripts/fc1987_oracle.py benchmark
+```
+
+The benchmark insists on an origin-published freeze and rechecks the pinned files. The standalone
 binary accepts the same arguments as the original `sb1982-v1`.
 The shared library exports `cl1985_check` with its original signature.
