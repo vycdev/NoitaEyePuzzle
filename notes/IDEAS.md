@@ -1,3 +1,20 @@
+## Daily summary on November 28, 2026 UTC for step 2044
+
+We tested how quickly the starting deck rules can reject one or two wrong guesses about where words are separated on practice sheets.
+Most wrong guesses were rejected when the next few correct choices were supplied, especially near the end of the chosen order.
+When the program had to choose the rest of the spaces itself, too many wrong paths lasted until its time limit.
+The fresh reading test stayed closed, and no readable text appeared.
+The next test will use the quick checks on early guesses and save the full deck search for complete spacing choices.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2044 / 1 / supplied lookahead | The exact deck check quickly catches individual wrong space decisions when the move is supplied. | Check 160 single and 40 adjacent double errors across four archived sheets through six lookahead horizons. | **CALIBRATION.** 136/160 singles and 39/40 doubles were proved empty. Tied singles were 62/80 versus 74/80 untied. Two sheets used diagnostic waivers for inherited word violations. [Report](FLIPREFUTE_20261128.md) |
+| 2044 / 1 / withheld continuations | Chronological pruning makes a full schedule search affordable. | Measure 80 wrong subtrees and paired true prefixes at the same depths. | **NOTHING for Gate F.** 43/80 were proved empty, and observed-work projections were 5,654–8,343 CPU seconds. Gate G stayed closed. [Profiles](../results/fliprefute_2044_20261128/STAGE1B.json) |
+
+| Date | Step | Solver | Supplied | Known letters | Result | Budget |
+| --- | --- | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2044 | fr2044-dfs with step 2039 exact deck consistency | Space move, unit advance and diagnostic truth prefixes | 0 | Gate F failed 0/4. No fresh search, reader run or readable text. | 100,000 deck nodes per probe, 2 million schedule nodes or 20 CPU seconds per subtree, one worker. 2,183.68 native solver CPU seconds. [Tracked row](../results/fliprefute_2044_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 2039
 
 We tested how much of a practice message's word spacing reveals the starting card order when the card move is supplied.
@@ -40115,3 +40132,31 @@ On four practice sheets, the score rose as schedules moved away from the planted
 | 2026-11-28 | 2033 | sl2033-v1 exact-zero replay and simulated annealing | Separator16 move, unit advance, native opening ties and language label | 0 | 0/4 schedules or decks recovered, 0/3 controls scored zero, no reader attempts. | 1,200 CPU s per case, 8,400.009 G1 CPU s, two workers. [Tracked row](../results/schedland_2033_20261128/TRACKED_ROW.json) |
 
 NEXT: Test a graded full-bank violation score on fixed-density synthetic schedules.
+
+<!-- Folded in step 2044 · notes/pending/step2042_IDEAS_ROWS.md · 9dc3fd42e4d6e2bcd81b7edbc16c9fbfc2511903d1e8c70331a0c189987fabc4 -->
+
+# Step 2042 · Tier 1 handoff
+
+The 246 repaired copy positions gave a cycle test that flagged only 0 of 20 English and 2 of 20 Finnish Separator16 practice sheets. The two flagged fits recovered zero and one true deck adjacencies, and the Eye glyphs stayed unopened.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2042 SHAREDCYCLE | 1 | Perturbed powers of one 83-card advance should give more offset-correct copy arrows on Separator16 sheets than on matched controls. | Rebuild the 18 repaired windows, verify the fixed optimizer and mixed-window cycle count, then apply a frozen practice gate against three matched control laws. | UNCLEAR for the Eye family and order. Gate P failed on power at cutoff 133. Separator16 flagged 0/20 EN and 2/20 FI, and every control group flagged at most 1/20. No Eye glyphs or readable text. [Report](SHAREDCYCLE_20261128.md) |
+
+## Proposed EYE_FACTS entry
+
+**SHAREDCYCLE step 2042 — the repaired-window common-advance score missed its Separator16 practice gate.** All 246 distinct alignments across 18 windows reproduced step 2041’s signed-offset counts. A frozen common-order fit flagged **0/20 English and 2/20 Finnish** Separator16 sheets against a **16/20** requirement in each language. The six validation control groups had **0–1 flags out of 20** each. The two flagged Separator16 fits shared **0 and 1 of 83** directed adjacencies with their respective planted orders. The Eye glyphs stayed unopened, leaving no Eye score, cyclic deck order or readable text. [Report](SHAREDCYCLE_20261128.md) · [Practice gate](../results/sharedcycle_2042_20261128/STAGE2.json)
+
+<!-- Folded in step 2044 · notes/pending/step2043_IDEAS_ROWS.md · db239f00e66c892ae6db7cb11e74c96c8efac505a116cd9933d06ec61960af0a -->
+
+# Step 2043 · Tier 1 handoff
+
+Held-out language density bands excluded all seven archived sparse schedules, and the new bank grade raised two scores from 1 to 948. The frozen pilot recovered 0/4 exact decks and 0/4 plants met the near-truth criterion, so the fresh and reader stages stayed closed with no readable text.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2043 DENSEBANK | 1 | Per-body language density and a graded bank failure could remove sparse false minima in the move-supplied Separator16 puzzle. | Verify the exact replay score on 24 toys and eight archived replays, rescore seven sealed minima, then anneal four plants and two controls. | **Gate C passed; Gate P failed.** All seven old minima were out of band. The pilot found 0/4 exact decks and 0/2 control replays. Distances were 182–253 on plants, with no graded bank failures in 3,554,491 evaluations. [Report](DENSEBANK_20261128.md) |
+
+| Date | Step | Solver | Version and supplied data | Result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2043 | sl2043-v1 | Separator16 with move and unit advance supplied, 0 known letters | Gate C pass. Gate P 0/4 exact and 0/4 close below controls, 0/2 legal controls. Gate G closed. | 300 CPU s per case, 2 workers, 1,800.005 measured CPU s. [Tracked row](../results/densebank_2043_20261128/TRACKED_ROW.json) |
