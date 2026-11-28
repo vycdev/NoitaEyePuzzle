@@ -1,0 +1,45 @@
+{
+  "aborted_launch_logs": {
+    "EN1-s8": "RLIMIT_AS=504994201600 private_vm_budget=5368709120 hard_CPU=620\n",
+    "FI1-s8": "RLIMIT_AS=504994201600 private_vm_budget=5368709120 hard_CPU=620\nTraceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle/scripts/cl1985_search.py\", line 368, in <module>\n    main()\n  File \"/Users/vycdev/code/NoitaEyePuzzle/scripts/cl1985_search.py\", line 362, in main\n    worker(Path(args.packet), args.cap, args.deadline)\n  File \"/Users/vycdev/code/NoitaEyePuzzle/scripts/cl1985_search.py\", line 172, in worker\n    stream.write(json.dumps(info, sort_keys=True) + \"\\n\")\n                 ^^^^\nNameError: name 'json' is not defined. Did you forget to import 'json'?\n"
+  },
+  "search": {
+    "EN1-s0": {
+      "all_learned_proposals_obey_previous_rules": true,
+      "no_duplicate_learned_proposals": true,
+      "planted_support_survives": true,
+      "verified_packet_digests": 222
+    },
+    "EN1-s4": {
+      "all_learned_proposals_obey_previous_rules": true,
+      "no_duplicate_learned_proposals": true,
+      "planted_support_survives": true,
+      "verified_packet_digests": 117
+    },
+    "EN1-s8": {
+      "all_learned_proposals_obey_previous_rules": true,
+      "no_duplicate_learned_proposals": true,
+      "planted_support_survives": true,
+      "verified_packet_digests": 112
+    },
+    "FI1-s0": {
+      "all_learned_proposals_obey_previous_rules": true,
+      "no_duplicate_learned_proposals": true,
+      "planted_support_survives": true,
+      "verified_packet_digests": 239
+    },
+    "FI1-s4": {
+      "all_learned_proposals_obey_previous_rules": true,
+      "no_duplicate_learned_proposals": true,
+      "planted_support_survives": true,
+      "verified_packet_digests": 124
+    },
+    "FI1-s8": {
+      "all_learned_proposals_obey_previous_rules": true,
+      "no_duplicate_learned_proposals": true,
+      "planted_support_survives": true,
+      "verified_packet_digests": 119
+    }
+  },
+  "status": "PASS"
+}

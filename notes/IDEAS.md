@@ -1,3 +1,32 @@
+## Daily summary — November 28, 2026 UTC, step 1985
+
+Three earlier practice reads reproduced exactly.
+The solver learned short rules that ruled out many groups of touched cards.
+All eighty rules from the larger practice and control decks passed a separate soundness check.
+The six larger practice searches produced no readable text.
+The next test should trace which card facts the solver used when it rejected a group.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1985 intake / 1 | The earlier support-only reads and rapid wrong-support checks reproduce. | Rebuild both native solvers and compare five witness-stream hashes. | **PASS.** Three full practice reads, 27 exact message re-encryptions and two root refutations. [Intake](../results/corelearn_1985_20261128/STAGE0.json) |
+| 1985 learned support conflicts / 1 | Short native refutations can guide the search for the hidden touched cards. | Verify rules on 12 toys and four panels, then learn from proposals at s=8, s=4 and s=0. | **UNCLEAR.** Median rule size 2 EN1 and 1 FI1. 0/6 exact, 6 capped. [Report](CORELEARN_20261128.md) |
+
+| Date | Step | Solver | Family version | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1985 | cl1985-v1 | Separator16, move withheld and support partly supplied or withheld | Equality pattern and spaces at K24 | 0/6 exact, 6 capped. Withheld-support benchmark K36 (jc1966-v2). | 600 CPU s each at s=8 and s=4, 1,200 each at s=0. [Tracked row](../results/corelearn_1985_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1985 · notes/pending/step1984_IDEAS_ROWS.md · f86c7eebe4cb8bd3a0448fccc4351770aaf4e85bc0bf1a42d02990c5744e0ad7 -->
+
+None of the tested guesses let the solver read a K24 practice deck within two minutes of CPU time. Every sampled wrong guess for the eight- and twelve-card membership splits was rejected at the root, so a full root scan is cheap to test.
+
+| Date | Step | Tier | Idea | Outcome | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1984 | 1 | Split the Separator16 practice search on reader offsets, card membership, or the space glyph's landing. | All 16 true cubes capped. Of 80 wrong cubes, 48 exhausted, 44 at the root, and 32 capped. The Finnish three-offset cube forced eight of 16 in-cards at the root. | [Report](CUBESPLIT_20261128.md) |
+
+| Date | Step | Solver | Family version | Cube family | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1984 | cs1984-v1 | Separator16 with the move and support withheld before splitting | A1–A3 reader offsets, B4/B8/B12 membership, C landing, C + A1 | Spaces and ordinary-letter equality pattern at K24 per message | 0/16 true-cube reads on EN1 and FI1. The full enumeration was gated out. Tracked unsupplied rung is K36 with jc1966-v2. | 120 CPU s per cube, 96 cubes, two workers. |
+
 ## Daily summary — November 28, 2026 UTC, step 1983
 
 Both earlier practice reads reproduced exactly.
