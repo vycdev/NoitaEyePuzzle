@@ -1,0 +1,3709 @@
+{
+  "accounting_recovery": {
+    "interrupted": [
+      "practice-A-FI2",
+      "practice-A-L1249-EN2"
+    ],
+    "physical_membership_replayed": {
+      "practice-A-FI2": "Full physical replay under both premises implies every nested rung."
+    },
+    "raw": {
+      "bytes": 114456,
+      "sha256": "f114121aa9f7ef0c987dcddf396c281388eb989f3e8a8c6d152e52a0678b306f"
+    },
+    "rule": "No verdict, no CPU estimate and no gate credit for interrupted workers. Synthetic physical replay rechecks any affected planted model."
+  },
+  "awake_seconds": 3662.462,
+  "controller_cpu_seconds": 3.292013,
+  "gates": {
+    "A": {
+      "E": {
+        "controls_unsat": 0,
+        "cpu_seconds": 942.565476,
+        "passed": false,
+        "plants_sat": 0
+      },
+      "F": {
+        "controls_unsat": 0,
+        "cpu_seconds": 928.033661,
+        "passed": false,
+        "plants_sat": 0
+      },
+      "passed": false
+    },
+    "B": {
+      "E": {
+        "controls_unsat": 0,
+        "cpu_seconds": 1187.459227,
+        "passed": false,
+        "plants_sat": 0
+      },
+      "F": {
+        "controls_unsat": 0,
+        "cpu_seconds": 1155.928002,
+        "passed": false,
+        "plants_sat": 0
+      },
+      "passed": false
+    }
+  },
+  "jobs": {
+    "practice-A-EN1": {
+      "label": "EN1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 111.83303000000001,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 491559,
+              "grounded_arcs": 32,
+              "physical_transitions": 109,
+              "refinements": 2,
+              "rung": 1,
+              "solve_cpu_seconds": 2.782431,
+              "status": "CAPPED",
+              "variables": 116554
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 794977,
+              "grounded_arcs": 48,
+              "physical_transitions": 198,
+              "refinements": 1,
+              "rung": 2,
+              "solve_cpu_seconds": 5.682865,
+              "status": "CAPPED",
+              "variables": 176843
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1096805,
+              "grounded_arcs": 64,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 4.241152999999999,
+              "status": "CAPPED",
+              "variables": 229788
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1719377,
+              "grounded_arcs": 64,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 5.146857999999998,
+              "status": "CAPPED",
+              "variables": 369455
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1920313,
+              "grounded_arcs": 64,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 12.768023000000003,
+              "status": "CAPPED",
+              "variables": 405983
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2262245,
+              "grounded_arcs": 64,
+              "physical_transitions": 560,
+              "refinements": 0,
+              "rung": 18,
+              "solve_cpu_seconds": 76.950357,
+              "status": "CAPPED",
+              "variables": 478575
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 111.71921200000001,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 442707,
+              "grounded_arcs": 0,
+              "physical_transitions": 109,
+              "refinements": 0,
+              "rung": 1,
+              "solve_cpu_seconds": 2.5271789999999896,
+              "status": "CAPPED",
+              "variables": 116554
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 701773,
+              "grounded_arcs": 0,
+              "physical_transitions": 198,
+              "refinements": 0,
+              "rung": 2,
+              "solve_cpu_seconds": 2.8303949999999958,
+              "status": "CAPPED",
+              "variables": 176843
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 944689,
+              "grounded_arcs": 0,
+              "physical_transitions": 263,
+              "refinements": 0,
+              "rung": 4,
+              "solve_cpu_seconds": 4.356972999999996,
+              "status": "CAPPED",
+              "variables": 229788
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1567261,
+              "grounded_arcs": 0,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 7.383398,
+              "status": "CAPPED",
+              "variables": 369455
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1768197,
+              "grounded_arcs": 0,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 7.655547000000013,
+              "status": "CAPPED",
+              "variables": 405983
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2235569,
+              "grounded_arcs": 16,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 82.79371,
+              "status": "CAPPED",
+              "variables": 478575
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 231.894145,
+      "truth_audits": {
+        "E": {
+          "cpu_seconds": 4.496729000000016,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        },
+        "F": {
+          "cpu_seconds": 3.736378000000002,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        }
+      },
+      "variant": "A"
+    },
+    "practice-A-EN2": {
+      "label": "EN2",
+      "premises": {
+        "E": {
+          "cpu_seconds": 111.60767899999999,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 506045,
+              "grounded_arcs": 48,
+              "physical_transitions": 109,
+              "refinements": 3,
+              "rung": 1,
+              "solve_cpu_seconds": 2.496437,
+              "status": "CAPPED",
+              "variables": 114904
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 942193,
+              "grounded_arcs": 110,
+              "physical_transitions": 198,
+              "refinements": 4,
+              "rung": 2,
+              "solve_cpu_seconds": 3.1905110000000008,
+              "status": "CAPPED",
+              "variables": 175853
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1404869,
+              "grounded_arcs": 174,
+              "physical_transitions": 263,
+              "refinements": 4,
+              "rung": 4,
+              "solve_cpu_seconds": 4.640171,
+              "status": "CAPPED",
+              "variables": 226158
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2041343,
+              "grounded_arcs": 174,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 7.501326999999998,
+              "status": "CAPPED",
+              "variables": 368135
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2280511,
+              "grounded_arcs": 174,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 8.967770999999999,
+              "status": "CAPPED",
+              "variables": 410933
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2761711,
+              "grounded_arcs": 190,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 82.69716600000001,
+              "status": "CAPPED",
+              "variables": 485340
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 111.96651800000001,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 481609,
+              "grounded_arcs": 32,
+              "physical_transitions": 109,
+              "refinements": 2,
+              "rung": 1,
+              "solve_cpu_seconds": 2.3062910000000016,
+              "status": "CAPPED",
+              "variables": 114904
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 788999,
+              "grounded_arcs": 48,
+              "physical_transitions": 198,
+              "refinements": 1,
+              "rung": 2,
+              "solve_cpu_seconds": 3.3989949999999993,
+              "status": "CAPPED",
+              "variables": 175853
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1133851,
+              "grounded_arcs": 80,
+              "physical_transitions": 263,
+              "refinements": 2,
+              "rung": 4,
+              "solve_cpu_seconds": 4.174413000000001,
+              "status": "CAPPED",
+              "variables": 226158
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1770325,
+              "grounded_arcs": 80,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 5.138965999999996,
+              "status": "CAPPED",
+              "variables": 368135
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2114325,
+              "grounded_arcs": 96,
+              "physical_transitions": 468,
+              "refinements": 1,
+              "rung": 12,
+              "solve_cpu_seconds": 7.575393999999989,
+              "status": "CAPPED",
+              "variables": 410933
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2595525,
+              "grounded_arcs": 112,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 87.40159899999998,
+              "status": "CAPPED",
+              "variables": 485340
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 228.246422,
+      "truth_audits": {
+        "E": {
+          "cpu_seconds": 2.393174000000016,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        },
+        "F": {
+          "cpu_seconds": 2.19725600000001,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        }
+      },
+      "variant": "A"
+    },
+    "practice-A-FI1": {
+      "label": "FI1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 111.603741,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 489573,
+              "grounded_arcs": 32,
+              "physical_transitions": 109,
+              "refinements": 2,
+              "rung": 1,
+              "solve_cpu_seconds": 2.243857,
+              "status": "CAPPED",
+              "variables": 116224
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 922075,
+              "grounded_arcs": 96,
+              "physical_transitions": 198,
+              "refinements": 4,
+              "rung": 2,
+              "solve_cpu_seconds": 3.067881,
+              "status": "CAPPED",
+              "variables": 175853
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1219931,
+              "grounded_arcs": 112,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 4.3031,
+              "status": "CAPPED",
+              "variables": 228138
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1864349,
+              "grounded_arcs": 112,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 5.198274000000001,
+              "status": "CAPPED",
+              "variables": 371435
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2075381,
+              "grounded_arcs": 112,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 7.337009999999999,
+              "status": "CAPPED",
+              "variables": 409613
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2537293,
+              "grounded_arcs": 128,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 87.637063,
+              "status": "CAPPED",
+              "variables": 481215
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 111.92467900000001,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 489553,
+              "grounded_arcs": 32,
+              "physical_transitions": 109,
+              "refinements": 2,
+              "rung": 1,
+              "solve_cpu_seconds": 3.958669999999998,
+              "status": "CAPPED",
+              "variables": 116224
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 833351,
+              "grounded_arcs": 64,
+              "physical_transitions": 198,
+              "refinements": 2,
+              "rung": 2,
+              "solve_cpu_seconds": 2.989784,
+              "status": "CAPPED",
+              "variables": 175853
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1131207,
+              "grounded_arcs": 80,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 4.012546999999998,
+              "status": "CAPPED",
+              "variables": 228138
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1775625,
+              "grounded_arcs": 80,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 7.294337000000013,
+              "status": "CAPPED",
+              "variables": 371435
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1986657,
+              "grounded_arcs": 80,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 7.449251000000004,
+              "status": "CAPPED",
+              "variables": 409613
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2323129,
+              "grounded_arcs": 80,
+              "physical_transitions": 560,
+              "refinements": 0,
+              "rung": 18,
+              "solve_cpu_seconds": 83.49077600000001,
+              "status": "CAPPED",
+              "variables": 481215
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 232.649726,
+      "truth_audits": {
+        "E": {
+          "cpu_seconds": 4.775044999999977,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        },
+        "F": {
+          "cpu_seconds": 4.199019000000021,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        }
+      },
+      "variant": "A"
+    },
+    "practice-A-FI2": {
+      "detail": "",
+      "label": "FI2",
+      "premises": {
+        "E": {
+          "deepest_rung": null,
+          "detail": "process CPU limit signal",
+          "status": "NO_VERDICT"
+        },
+        "F": {
+          "deepest_rung": null,
+          "detail": "process CPU limit signal",
+          "status": "NO_VERDICT"
+        }
+      },
+      "returncode": -24,
+      "status": "ERROR",
+      "truth_audits": "Full physical replay under both premises implies every nested rung.",
+      "variant": "A"
+    },
+    "practice-A-L1249-EN2": {
+      "detail": "",
+      "label": "L1249-EN2",
+      "premises": {
+        "E": {
+          "deepest_rung": null,
+          "detail": "process CPU limit signal",
+          "status": "NO_VERDICT"
+        },
+        "F": {
+          "deepest_rung": null,
+          "detail": "process CPU limit signal",
+          "status": "NO_VERDICT"
+        }
+      },
+      "returncode": -24,
+      "status": "ERROR",
+      "truth_audits": {},
+      "variant": "A"
+    },
+    "practice-A-L1249-FI1": {
+      "label": "L1249-FI1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 120.89431499999999,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 438755,
+              "grounded_arcs": 0,
+              "physical_transitions": 109,
+              "refinements": 0,
+              "rung": 1,
+              "solve_cpu_seconds": 3.682965,
+              "status": "CAPPED",
+              "variables": 115894
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 744159,
+              "grounded_arcs": 16,
+              "physical_transitions": 198,
+              "refinements": 1,
+              "rung": 2,
+              "solve_cpu_seconds": 3.652794000000001,
+              "status": "CAPPED",
+              "variables": 176513
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1042015,
+              "grounded_arcs": 32,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 4.47781,
+              "status": "CAPPED",
+              "variables": 228798
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1682461,
+              "grounded_arcs": 32,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 12.691257,
+              "status": "CAPPED",
+              "variables": 371435
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1892583,
+              "grounded_arcs": 32,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 7.8218630000000005,
+              "status": "CAPPED",
+              "variables": 409448
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2357557,
+              "grounded_arcs": 48,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 84.159129,
+              "status": "CAPPED",
+              "variables": 481545
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 119.560981,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 463151,
+              "grounded_arcs": 16,
+              "physical_transitions": 109,
+              "refinements": 1,
+              "rung": 1,
+              "solve_cpu_seconds": 3.0793960000000027,
+              "status": "CAPPED",
+              "variables": 115894
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 812907,
+              "grounded_arcs": 48,
+              "physical_transitions": 198,
+              "refinements": 2,
+              "rung": 2,
+              "solve_cpu_seconds": 2.968344000000002,
+              "status": "CAPPED",
+              "variables": 176513
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1051851,
+              "grounded_arcs": 48,
+              "physical_transitions": 263,
+              "refinements": 0,
+              "rung": 4,
+              "solve_cpu_seconds": 4.7718849999999975,
+              "status": "CAPPED",
+              "variables": 228798
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1692297,
+              "grounded_arcs": 48,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 10.853090999999978,
+              "status": "CAPPED",
+              "variables": 371435
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1902419,
+              "grounded_arcs": 48,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 8.042610000000025,
+              "status": "CAPPED",
+              "variables": 409448
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2618273,
+              "grounded_arcs": 96,
+              "physical_transitions": 560,
+              "refinements": 3,
+              "rung": 18,
+              "solve_cpu_seconds": 85.82257100000001,
+              "status": "CAPPED",
+              "variables": 481545
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 240.631254,
+      "truth_audits": {},
+      "variant": "A"
+    },
+    "practice-A-L1249-FI2": {
+      "label": "L1249-FI2",
+      "premises": {
+        "E": {
+          "cpu_seconds": 121.52865200000001,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 463171,
+              "grounded_arcs": 16,
+              "physical_transitions": 109,
+              "refinements": 1,
+              "rung": 1,
+              "solve_cpu_seconds": 3.2784699999999996,
+              "status": "CAPPED",
+              "variables": 115894
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 770561,
+              "grounded_arcs": 32,
+              "physical_transitions": 198,
+              "refinements": 1,
+              "rung": 2,
+              "solve_cpu_seconds": 3.0046239999999997,
+              "status": "CAPPED",
+              "variables": 176843
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1131301,
+              "grounded_arcs": 64,
+              "physical_transitions": 263,
+              "refinements": 2,
+              "rung": 4,
+              "solve_cpu_seconds": 4.470650000000001,
+              "status": "CAPPED",
+              "variables": 229788
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1771747,
+              "grounded_arcs": 64,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 10.258371,
+              "status": "CAPPED",
+              "variables": 372425
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1992875,
+              "grounded_arcs": 64,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 7.991962000000001,
+              "status": "CAPPED",
+              "variables": 412253
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2457935,
+              "grounded_arcs": 80,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 88.362764,
+              "status": "CAPPED",
+              "variables": 484185
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 117.988427,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 438735,
+              "grounded_arcs": 0,
+              "physical_transitions": 109,
+              "refinements": 0,
+              "rung": 1,
+              "solve_cpu_seconds": 2.831830999999994,
+              "status": "CAPPED",
+              "variables": 115894
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 746125,
+              "grounded_arcs": 16,
+              "physical_transitions": 198,
+              "refinements": 1,
+              "rung": 2,
+              "solve_cpu_seconds": 2.980755000000002,
+              "status": "CAPPED",
+              "variables": 176843
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 989041,
+              "grounded_arcs": 16,
+              "physical_transitions": 263,
+              "refinements": 0,
+              "rung": 4,
+              "solve_cpu_seconds": 7.853277999999989,
+              "status": "CAPPED",
+              "variables": 229788
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1629487,
+              "grounded_arcs": 16,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 6.2020980000000066,
+              "status": "CAPPED",
+              "variables": 372425
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1850615,
+              "grounded_arcs": 16,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 8.09733,
+              "status": "CAPPED",
+              "variables": 412253
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2315675,
+              "grounded_arcs": 32,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 85.58715799999999,
+              "status": "CAPPED",
+              "variables": 484185
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 239.677281,
+      "truth_audits": {},
+      "variant": "A"
+    },
+    "practice-A-W4-EN1": {
+      "label": "W4-EN1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 124.41102500000001,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 463171,
+              "grounded_arcs": 16,
+              "physical_transitions": 109,
+              "refinements": 1,
+              "rung": 1,
+              "solve_cpu_seconds": 3.4772,
+              "status": "CAPPED",
+              "variables": 115894
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 766589,
+              "grounded_arcs": 32,
+              "physical_transitions": 198,
+              "refinements": 1,
+              "rung": 2,
+              "solve_cpu_seconds": 3.005878,
+              "status": "CAPPED",
+              "variables": 176183
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1064445,
+              "grounded_arcs": 48,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 6.933986000000001,
+              "status": "CAPPED",
+              "variables": 228468
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1706877,
+              "grounded_arcs": 48,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 5.6936350000000004,
+              "status": "CAPPED",
+              "variables": 371435
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1924943,
+              "grounded_arcs": 48,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 8.630351999999998,
+              "status": "CAPPED",
+              "variables": 410768
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2397947,
+              "grounded_arcs": 64,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 92.304991,
+              "status": "CAPPED",
+              "variables": 484020
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 116.04287199999999,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 438735,
+              "grounded_arcs": 0,
+              "physical_transitions": 109,
+              "refinements": 0,
+              "rung": 1,
+              "solve_cpu_seconds": 2.920948999999993,
+              "status": "CAPPED",
+              "variables": 115894
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 786505,
+              "grounded_arcs": 32,
+              "physical_transitions": 198,
+              "refinements": 2,
+              "rung": 2,
+              "solve_cpu_seconds": 3.5581650000000025,
+              "status": "CAPPED",
+              "variables": 176183
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1025449,
+              "grounded_arcs": 32,
+              "physical_transitions": 263,
+              "refinements": 0,
+              "rung": 4,
+              "solve_cpu_seconds": 7.403119000000004,
+              "status": "CAPPED",
+              "variables": 228468
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1667881,
+              "grounded_arcs": 32,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 5.357422000000014,
+              "status": "CAPPED",
+              "variables": 371435
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1885947,
+              "grounded_arcs": 32,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 8.829628999999983,
+              "status": "CAPPED",
+              "variables": 410768
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2233511,
+              "grounded_arcs": 32,
+              "physical_transitions": 560,
+              "refinements": 0,
+              "rung": 18,
+              "solve_cpu_seconds": 83.46397400000001,
+              "status": "CAPPED",
+              "variables": 484020
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 240.580718,
+      "truth_audits": {},
+      "variant": "A"
+    },
+    "practice-A-W4-EN2": {
+      "label": "W4-EN2",
+      "premises": {
+        "E": {
+          "cpu_seconds": 120.194476,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 461185,
+              "grounded_arcs": 16,
+              "physical_transitions": 109,
+              "refinements": 1,
+              "rung": 1,
+              "solve_cpu_seconds": 4.1123899999999995,
+              "status": "CAPPED",
+              "variables": 115564
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 726209,
+              "grounded_arcs": 16,
+              "physical_transitions": 198,
+              "refinements": 0,
+              "rung": 2,
+              "solve_cpu_seconds": 3.059595999999999,
+              "status": "CAPPED",
+              "variables": 176843
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 965153,
+              "grounded_arcs": 16,
+              "physical_transitions": 263,
+              "refinements": 0,
+              "rung": 4,
+              "solve_cpu_seconds": 6.450257000000001,
+              "status": "CAPPED",
+              "variables": 229128
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1605599,
+              "grounded_arcs": 16,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 9.604084,
+              "status": "CAPPED",
+              "variables": 371765
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2037301,
+              "grounded_arcs": 48,
+              "physical_transitions": 468,
+              "refinements": 2,
+              "rung": 12,
+              "solve_cpu_seconds": 8.102251000000003,
+              "status": "CAPPED",
+              "variables": 411758
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 7283837,
+              "grounded_arcs": 672,
+              "physical_transitions": 560,
+              "refinements": 41,
+              "rung": 18,
+              "solve_cpu_seconds": 84.397299,
+              "status": "CAPPED",
+              "variables": 485010
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 119.538335,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 461165,
+              "grounded_arcs": 16,
+              "physical_transitions": 109,
+              "refinements": 1,
+              "rung": 1,
+              "solve_cpu_seconds": 3.297290000000004,
+              "status": "CAPPED",
+              "variables": 115564
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 770541,
+              "grounded_arcs": 32,
+              "physical_transitions": 198,
+              "refinements": 1,
+              "rung": 2,
+              "solve_cpu_seconds": 3.120748000000006,
+              "status": "CAPPED",
+              "variables": 176843
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1068397,
+              "grounded_arcs": 48,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 4.255811999999992,
+              "status": "CAPPED",
+              "variables": 229128
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1708843,
+              "grounded_arcs": 48,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 5.5691380000000095,
+              "status": "CAPPED",
+              "variables": 371765
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1930881,
+              "grounded_arcs": 48,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 9.737623000000013,
+              "status": "CAPPED",
+              "variables": 411758
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2404383,
+              "grounded_arcs": 64,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 89.67665300000002,
+              "status": "CAPPED",
+              "variables": 485010
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 240.053456,
+      "truth_audits": {},
+      "variant": "A"
+    },
+    "practice-A-W4-FI1": {
+      "label": "W4-FI1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 120.492558,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 577621,
+              "grounded_arcs": 91,
+              "physical_transitions": 109,
+              "refinements": 6,
+              "rung": 1,
+              "solve_cpu_seconds": 2.55537,
+              "status": "CAPPED",
+              "variables": 115894
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 836687,
+              "grounded_arcs": 91,
+              "physical_transitions": 198,
+              "refinements": 0,
+              "rung": 2,
+              "solve_cpu_seconds": 4.880940000000001,
+              "status": "CAPPED",
+              "variables": 176183
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1071659,
+              "grounded_arcs": 91,
+              "physical_transitions": 263,
+              "refinements": 0,
+              "rung": 4,
+              "solve_cpu_seconds": 4.2659199999999995,
+              "status": "CAPPED",
+              "variables": 227808
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1698203,
+              "grounded_arcs": 91,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 6.107036000000001,
+              "status": "CAPPED",
+              "variables": 368135
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1912297,
+              "grounded_arcs": 91,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 7.830242000000002,
+              "status": "CAPPED",
+              "variables": 406808
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2377769,
+              "grounded_arcs": 107,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 90.538415,
+              "status": "CAPPED",
+              "variables": 478905
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 119.29263700000001,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 531821,
+              "grounded_arcs": 61,
+              "physical_transitions": 109,
+              "refinements": 4,
+              "rung": 1,
+              "solve_cpu_seconds": 2.5663470000000075,
+              "status": "CAPPED",
+              "variables": 115894
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 835239,
+              "grounded_arcs": 77,
+              "physical_transitions": 198,
+              "refinements": 1,
+              "rung": 2,
+              "solve_cpu_seconds": 5.262642,
+              "status": "CAPPED",
+              "variables": 176183
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1129123,
+              "grounded_arcs": 93,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 4.646923999999984,
+              "status": "CAPPED",
+              "variables": 227808
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1755667,
+              "grounded_arcs": 93,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 8.798980999999998,
+              "status": "CAPPED",
+              "variables": 368135
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1969761,
+              "grounded_arcs": 93,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 7.7978840000000105,
+              "status": "CAPPED",
+              "variables": 406808
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2309793,
+              "grounded_arcs": 93,
+              "physical_transitions": 560,
+              "refinements": 0,
+              "rung": 18,
+              "solve_cpu_seconds": 85.839257,
+              "status": "CAPPED",
+              "variables": 478905
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 239.911052,
+      "truth_audits": {},
+      "variant": "A"
+    },
+    "practice-A-shuffle-EN1": {
+      "label": "shuffle-EN1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 0.0,
+          "deepest_rung": 18,
+          "inherited_from": "EN1",
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 491559,
+              "grounded_arcs": 32,
+              "physical_transitions": 109,
+              "refinements": 2,
+              "rung": 1,
+              "solve_cpu_seconds": 2.782431,
+              "status": "CAPPED",
+              "variables": 116554
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 794977,
+              "grounded_arcs": 48,
+              "physical_transitions": 198,
+              "refinements": 1,
+              "rung": 2,
+              "solve_cpu_seconds": 5.682865,
+              "status": "CAPPED",
+              "variables": 176843
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1096805,
+              "grounded_arcs": 64,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 4.241152999999999,
+              "status": "CAPPED",
+              "variables": 229788
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1719377,
+              "grounded_arcs": 64,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 5.146857999999998,
+              "status": "CAPPED",
+              "variables": 369455
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1920313,
+              "grounded_arcs": 64,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 12.768023000000003,
+              "status": "CAPPED",
+              "variables": 405983
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2262245,
+              "grounded_arcs": 64,
+              "physical_transitions": 560,
+              "refinements": 0,
+              "rung": 18,
+              "solve_cpu_seconds": 76.950357,
+              "status": "CAPPED",
+              "variables": 478575
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 0.0,
+          "deepest_rung": 18,
+          "inherited_from": "EN1",
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 442707,
+              "grounded_arcs": 0,
+              "physical_transitions": 109,
+              "refinements": 0,
+              "rung": 1,
+              "solve_cpu_seconds": 2.5271789999999896,
+              "status": "CAPPED",
+              "variables": 116554
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 701773,
+              "grounded_arcs": 0,
+              "physical_transitions": 198,
+              "refinements": 0,
+              "rung": 2,
+              "solve_cpu_seconds": 2.8303949999999958,
+              "status": "CAPPED",
+              "variables": 176843
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 944689,
+              "grounded_arcs": 0,
+              "physical_transitions": 263,
+              "refinements": 0,
+              "rung": 4,
+              "solve_cpu_seconds": 4.356972999999996,
+              "status": "CAPPED",
+              "variables": 229788
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1567261,
+              "grounded_arcs": 0,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 7.383398,
+              "status": "CAPPED",
+              "variables": 369455
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1768197,
+              "grounded_arcs": 0,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 7.655547000000013,
+              "status": "CAPPED",
+              "variables": 405983
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2235569,
+              "grounded_arcs": 16,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 82.79371,
+              "status": "CAPPED",
+              "variables": 478575
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 0.0,
+      "truth_audits": {},
+      "variant": "A"
+    },
+    "practice-A-shuffle-FI1": {
+      "label": "shuffle-FI1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 0.0,
+          "deepest_rung": 18,
+          "inherited_from": "FI1",
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 489573,
+              "grounded_arcs": 32,
+              "physical_transitions": 109,
+              "refinements": 2,
+              "rung": 1,
+              "solve_cpu_seconds": 2.243857,
+              "status": "CAPPED",
+              "variables": 116224
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 922075,
+              "grounded_arcs": 96,
+              "physical_transitions": 198,
+              "refinements": 4,
+              "rung": 2,
+              "solve_cpu_seconds": 3.067881,
+              "status": "CAPPED",
+              "variables": 175853
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1219931,
+              "grounded_arcs": 112,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 4.3031,
+              "status": "CAPPED",
+              "variables": 228138
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1864349,
+              "grounded_arcs": 112,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 5.198274000000001,
+              "status": "CAPPED",
+              "variables": 371435
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2075381,
+              "grounded_arcs": 112,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 7.337009999999999,
+              "status": "CAPPED",
+              "variables": 409613
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2537293,
+              "grounded_arcs": 128,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 87.637063,
+              "status": "CAPPED",
+              "variables": 481215
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 0.0,
+          "deepest_rung": 18,
+          "inherited_from": "FI1",
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 489553,
+              "grounded_arcs": 32,
+              "physical_transitions": 109,
+              "refinements": 2,
+              "rung": 1,
+              "solve_cpu_seconds": 3.958669999999998,
+              "status": "CAPPED",
+              "variables": 116224
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 833351,
+              "grounded_arcs": 64,
+              "physical_transitions": 198,
+              "refinements": 2,
+              "rung": 2,
+              "solve_cpu_seconds": 2.989784,
+              "status": "CAPPED",
+              "variables": 175853
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1131207,
+              "grounded_arcs": 80,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 4.012546999999998,
+              "status": "CAPPED",
+              "variables": 228138
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1775625,
+              "grounded_arcs": 80,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 7.294337000000013,
+              "status": "CAPPED",
+              "variables": 371435
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1986657,
+              "grounded_arcs": 80,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 7.449251000000004,
+              "status": "CAPPED",
+              "variables": 409613
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2323129,
+              "grounded_arcs": 80,
+              "physical_transitions": 560,
+              "refinements": 0,
+              "rung": 18,
+              "solve_cpu_seconds": 83.49077600000001,
+              "status": "CAPPED",
+              "variables": 481215
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 0.0,
+      "truth_audits": {},
+      "variant": "A"
+    },
+    "practice-B-EN1": {
+      "label": "EN1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 112.736792,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 706055,
+              "grounded_arcs": 173,
+              "physical_transitions": 109,
+              "refinements": 7,
+              "rung": 1,
+              "solve_cpu_seconds": 2.3863239999999997,
+              "status": "CAPPED",
+              "variables": 116252
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1056037,
+              "grounded_arcs": 204,
+              "physical_transitions": 198,
+              "refinements": 1,
+              "rung": 2,
+              "solve_cpu_seconds": 7.17078,
+              "status": "CAPPED",
+              "variables": 176541
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1427823,
+              "grounded_arcs": 239,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 4.0460899999999995,
+              "status": "CAPPED",
+              "variables": 229486
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2611095,
+              "grounded_arcs": 328,
+              "physical_transitions": 450,
+              "refinements": 3,
+              "rung": 8,
+              "solve_cpu_seconds": 5.178929,
+              "status": "CAPPED",
+              "variables": 369153
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3623933,
+              "grounded_arcs": 449,
+              "physical_transitions": 468,
+              "refinements": 4,
+              "rung": 12,
+              "solve_cpu_seconds": 7.417688999999999,
+              "status": "CAPPED",
+              "variables": 405681
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 11769059,
+              "grounded_arcs": 1431,
+              "physical_transitions": 560,
+              "refinements": 38,
+              "rung": 18,
+              "solve_cpu_seconds": 82.22393199999999,
+              "status": "CAPPED",
+              "variables": 478273
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 110.645178,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 721295,
+              "grounded_arcs": 183,
+              "physical_transitions": 109,
+              "refinements": 8,
+              "rung": 1,
+              "solve_cpu_seconds": 2.4560030000000097,
+              "status": "CAPPED",
+              "variables": 116252
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1387005,
+              "grounded_arcs": 327,
+              "physical_transitions": 198,
+              "refinements": 6,
+              "rung": 2,
+              "solve_cpu_seconds": 2.9332160000000016,
+              "status": "CAPPED",
+              "variables": 176541
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2236499,
+              "grounded_arcs": 491,
+              "physical_transitions": 263,
+              "refinements": 6,
+              "rung": 4,
+              "solve_cpu_seconds": 4.2375920000000065,
+              "status": "CAPPED",
+              "variables": 229486
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3258631,
+              "grounded_arcs": 550,
+              "physical_transitions": 450,
+              "refinements": 2,
+              "rung": 8,
+              "solve_cpu_seconds": 5.578470999999993,
+              "status": "CAPPED",
+              "variables": 369153
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3676035,
+              "grounded_arcs": 583,
+              "physical_transitions": 468,
+              "refinements": 1,
+              "rung": 12,
+              "solve_cpu_seconds": 16.492310000000003,
+              "status": "CAPPED",
+              "variables": 405681
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 11616607,
+              "grounded_arcs": 1528,
+              "physical_transitions": 560,
+              "refinements": 33,
+              "rung": 18,
+              "solve_cpu_seconds": 74.65978199999998,
+              "status": "CAPPED",
+              "variables": 478273
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 232.266167,
+      "truth_audits": {
+        "E": {
+          "cpu_seconds": 4.4784799999999905,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        },
+        "F": {
+          "cpu_seconds": 3.756536000000011,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        }
+      },
+      "variant": "B"
+    },
+    "practice-B-EN2": {
+      "label": "EN2",
+      "premises": {
+        "E": {
+          "cpu_seconds": 111.660309,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 874667,
+              "grounded_arcs": 290,
+              "physical_transitions": 109,
+              "refinements": 12,
+              "rung": 1,
+              "solve_cpu_seconds": 2.323143,
+              "status": "CAPPED",
+              "variables": 114602
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1689739,
+              "grounded_arcs": 486,
+              "physical_transitions": 198,
+              "refinements": 8,
+              "rung": 2,
+              "solve_cpu_seconds": 3.0156599999999996,
+              "status": "CAPPED",
+              "variables": 175551
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2042865,
+              "grounded_arcs": 520,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 6.584661,
+              "status": "CAPPED",
+              "variables": 225856
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3279841,
+              "grounded_arcs": 614,
+              "physical_transitions": 450,
+              "refinements": 3,
+              "rung": 8,
+              "solve_cpu_seconds": 5.413991000000001,
+              "status": "CAPPED",
+              "variables": 367833
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 5465415,
+              "grounded_arcs": 907,
+              "physical_transitions": 468,
+              "refinements": 11,
+              "rung": 12,
+              "solve_cpu_seconds": 7.516236000000003,
+              "status": "CAPPED",
+              "variables": 410631
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 15488427,
+              "grounded_arcs": 2102,
+              "physical_transitions": 560,
+              "refinements": 46,
+              "rung": 18,
+              "solve_cpu_seconds": 84.41354,
+              "status": "CAPPED",
+              "variables": 485038
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 119.88313799999999,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 905167,
+              "grounded_arcs": 310,
+              "physical_transitions": 109,
+              "refinements": 12,
+              "rung": 1,
+              "solve_cpu_seconds": 2.3516209999999944,
+              "status": "CAPPED",
+              "variables": 114602
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1578181,
+              "grounded_arcs": 457,
+              "physical_transitions": 198,
+              "refinements": 7,
+              "rung": 2,
+              "solve_cpu_seconds": 2.838915,
+              "status": "CAPPED",
+              "variables": 175551
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1929781,
+              "grounded_arcs": 490,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 5.391103000000001,
+              "status": "CAPPED",
+              "variables": 225856
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3186903,
+              "grounded_arcs": 587,
+              "physical_transitions": 450,
+              "refinements": 3,
+              "rung": 8,
+              "solve_cpu_seconds": 6.204523000000009,
+              "status": "CAPPED",
+              "variables": 367833
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 5282723,
+              "grounded_arcs": 864,
+              "physical_transitions": 468,
+              "refinements": 10,
+              "rung": 12,
+              "solve_cpu_seconds": 7.592799999999983,
+              "status": "CAPPED",
+              "variables": 410631
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 15696083,
+              "grounded_arcs": 2101,
+              "physical_transitions": 560,
+              "refinements": 51,
+              "rung": 18,
+              "solve_cpu_seconds": 93.50186000000002,
+              "status": "CAPPED",
+              "variables": 485038
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 236.569722,
+      "truth_audits": {
+        "E": {
+          "cpu_seconds": 2.2324640000000215,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        },
+        "F": {
+          "cpu_seconds": 2.1729899999999986,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        }
+      },
+      "variant": "B"
+    },
+    "practice-B-FI1": {
+      "label": "FI1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 128.43093,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 969593,
+              "grounded_arcs": 347,
+              "physical_transitions": 109,
+              "refinements": 14,
+              "rung": 1,
+              "solve_cpu_seconds": 2.3078089999999998,
+              "status": "CAPPED",
+              "variables": 115922
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1863899,
+              "grounded_arcs": 574,
+              "physical_transitions": 198,
+              "refinements": 10,
+              "rung": 2,
+              "solve_cpu_seconds": 3.0501110000000002,
+              "status": "CAPPED",
+              "variables": 175551
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2781507,
+              "grounded_arcs": 754,
+              "physical_transitions": 263,
+              "refinements": 7,
+              "rung": 4,
+              "solve_cpu_seconds": 9.170504,
+              "status": "CAPPED",
+              "variables": 227836
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4031201,
+              "grounded_arcs": 848,
+              "physical_transitions": 450,
+              "refinements": 3,
+              "rung": 8,
+              "solve_cpu_seconds": 5.557997,
+              "status": "CAPPED",
+              "variables": 371133
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 5364809,
+              "grounded_arcs": 1004,
+              "physical_transitions": 468,
+              "refinements": 6,
+              "rung": 12,
+              "solve_cpu_seconds": 7.742615999999998,
+              "status": "CAPPED",
+              "variables": 409311
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 14529933,
+              "grounded_arcs": 2092,
+              "physical_transitions": 560,
+              "refinements": 44,
+              "rung": 18,
+              "solve_cpu_seconds": 98.556018,
+              "status": "CAPPED",
+              "variables": 480913
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 95.62523900000002,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 806291,
+              "grounded_arcs": 240,
+              "physical_transitions": 109,
+              "refinements": 9,
+              "rung": 1,
+              "solve_cpu_seconds": 2.213273000000015,
+              "status": "CAPPED",
+              "variables": 115922
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1598313,
+              "grounded_arcs": 431,
+              "physical_transitions": 198,
+              "refinements": 8,
+              "rung": 2,
+              "solve_cpu_seconds": 2.4021199999999965,
+              "status": "CAPPED",
+              "variables": 175551
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2567455,
+              "grounded_arcs": 627,
+              "physical_transitions": 263,
+              "refinements": 8,
+              "rung": 4,
+              "solve_cpu_seconds": 3.326410999999979,
+              "status": "CAPPED",
+              "variables": 227836
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3432373,
+              "grounded_arcs": 662,
+              "physical_transitions": 450,
+              "refinements": 1,
+              "rung": 8,
+              "solve_cpu_seconds": 12.310609,
+              "status": "CAPPED",
+              "variables": 371133
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4090915,
+              "grounded_arcs": 728,
+              "physical_transitions": 468,
+              "refinements": 2,
+              "rung": 12,
+              "solve_cpu_seconds": 6.418149999999997,
+              "status": "CAPPED",
+              "variables": 409311
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 14927863,
+              "grounded_arcs": 2025,
+              "physical_transitions": 560,
+              "refinements": 50,
+              "rung": 18,
+              "solve_cpu_seconds": 66.245891,
+              "status": "CAPPED",
+              "variables": 480913
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 231.14042,
+      "truth_audits": {
+        "E": {
+          "cpu_seconds": 2.7422650000000033,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        },
+        "F": {
+          "cpu_seconds": 4.018956000000003,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        }
+      },
+      "variant": "B"
+    },
+    "practice-B-FI2": {
+      "label": "FI2",
+      "premises": {
+        "E": {
+          "cpu_seconds": 112.97295700000001,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 761743,
+              "grounded_arcs": 216,
+              "physical_transitions": 109,
+              "refinements": 9,
+              "rung": 1,
+              "solve_cpu_seconds": 2.501917,
+              "status": "CAPPED",
+              "variables": 114602
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1402459,
+              "grounded_arcs": 350,
+              "physical_transitions": 198,
+              "refinements": 5,
+              "rung": 2,
+              "solve_cpu_seconds": 3.3859459999999997,
+              "status": "CAPPED",
+              "variables": 175551
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2363083,
+              "grounded_arcs": 546,
+              "physical_transitions": 263,
+              "refinements": 8,
+              "rung": 4,
+              "solve_cpu_seconds": 4.031779,
+              "status": "CAPPED",
+              "variables": 226516
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3535513,
+              "grounded_arcs": 625,
+              "physical_transitions": 450,
+              "refinements": 3,
+              "rung": 8,
+              "solve_cpu_seconds": 19.764682999999998,
+              "status": "CAPPED",
+              "variables": 369483
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3984457,
+              "grounded_arcs": 659,
+              "physical_transitions": 468,
+              "refinements": 1,
+              "rung": 12,
+              "solve_cpu_seconds": 7.254103999999998,
+              "status": "CAPPED",
+              "variables": 410136
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 11528297,
+              "grounded_arcs": 1559,
+              "physical_transitions": 560,
+              "refinements": 37,
+              "rung": 18,
+              "solve_cpu_seconds": 71.709586,
+              "status": "CAPPED",
+              "variables": 482893
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 111.688469,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 879225,
+              "grounded_arcs": 293,
+              "physical_transitions": 109,
+              "refinements": 14,
+              "rung": 1,
+              "solve_cpu_seconds": 2.246112999999994,
+              "status": "CAPPED",
+              "variables": 114602
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1863109,
+              "grounded_arcs": 549,
+              "physical_transitions": 198,
+              "refinements": 11,
+              "rung": 2,
+              "solve_cpu_seconds": 3.0662279999999953,
+              "status": "CAPPED",
+              "variables": 175551
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2958161,
+              "grounded_arcs": 780,
+              "physical_transitions": 263,
+              "refinements": 9,
+              "rung": 4,
+              "solve_cpu_seconds": 4.176860000000005,
+              "status": "CAPPED",
+              "variables": 226516
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4328467,
+              "grounded_arcs": 894,
+              "physical_transitions": 450,
+              "refinements": 4,
+              "rung": 8,
+              "solve_cpu_seconds": 4.9967379999999935,
+              "status": "CAPPED",
+              "variables": 369483
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4554643,
+              "grounded_arcs": 894,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 18.793277999999987,
+              "status": "CAPPED",
+              "variables": 410136
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 12777973,
+              "grounded_arcs": 1855,
+              "physical_transitions": 560,
+              "refinements": 40,
+              "rung": 18,
+              "solve_cpu_seconds": 74.86741,
+              "status": "CAPPED",
+              "variables": 482893
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 235.101779,
+      "truth_audits": {
+        "E": {
+          "cpu_seconds": 5.046346999999997,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        },
+        "F": {
+          "cpu_seconds": 5.0276560000000075,
+          "physically_checked_rungs": [
+            1,
+            2,
+            4,
+            8,
+            12,
+            18
+          ],
+          "pinned_full_cnf": "SAT"
+        }
+      },
+      "variant": "B"
+    },
+    "practice-B-L1249-EN2": {
+      "label": "L1249-EN2",
+      "premises": {
+        "E": {
+          "cpu_seconds": 120.776759,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 767241,
+              "grounded_arcs": 217,
+              "physical_transitions": 109,
+              "refinements": 9,
+              "rung": 1,
+              "solve_cpu_seconds": 2.5639140000000005,
+              "status": "CAPPED",
+              "variables": 115262
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1407957,
+              "grounded_arcs": 351,
+              "physical_transitions": 198,
+              "refinements": 6,
+              "rung": 2,
+              "solve_cpu_seconds": 3.089414999999999,
+              "status": "CAPPED",
+              "variables": 176211
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2146089,
+              "grounded_arcs": 485,
+              "physical_transitions": 263,
+              "refinements": 5,
+              "rung": 4,
+              "solve_cpu_seconds": 4.658462,
+              "status": "CAPPED",
+              "variables": 227836
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3203877,
+              "grounded_arcs": 551,
+              "physical_transitions": 450,
+              "refinements": 2,
+              "rung": 8,
+              "solve_cpu_seconds": 19.341976,
+              "status": "CAPPED",
+              "variables": 370143
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4078875,
+              "grounded_arcs": 648,
+              "physical_transitions": 468,
+              "refinements": 3,
+              "rung": 12,
+              "solve_cpu_seconds": 11.153843000000002,
+              "status": "CAPPED",
+              "variables": 409971
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 12865001,
+              "grounded_arcs": 1696,
+              "physical_transitions": 560,
+              "refinements": 43,
+              "rung": 18,
+              "solve_cpu_seconds": 75.585152,
+              "status": "CAPPED",
+              "variables": 482233
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 118.570409,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 782481,
+              "grounded_arcs": 227,
+              "physical_transitions": 109,
+              "refinements": 12,
+              "rung": 1,
+              "solve_cpu_seconds": 2.396345999999994,
+              "status": "CAPPED",
+              "variables": 115262
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1453689,
+              "grounded_arcs": 372,
+              "physical_transitions": 198,
+              "refinements": 5,
+              "rung": 2,
+              "solve_cpu_seconds": 3.4260089999999934,
+              "status": "CAPPED",
+              "variables": 176211
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2398055,
+              "grounded_arcs": 563,
+              "physical_transitions": 263,
+              "refinements": 7,
+              "rung": 4,
+              "solve_cpu_seconds": 4.1600039999999865,
+              "status": "CAPPED",
+              "variables": 227836
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3638725,
+              "grounded_arcs": 657,
+              "physical_transitions": 450,
+              "refinements": 3,
+              "rung": 8,
+              "solve_cpu_seconds": 5.493149999999986,
+              "status": "CAPPED",
+              "variables": 370143
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3859853,
+              "grounded_arcs": 657,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 17.91771399999999,
+              "status": "CAPPED",
+              "variables": 409971
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 13162005,
+              "grounded_arcs": 1774,
+              "physical_transitions": 560,
+              "refinements": 43,
+              "rung": 18,
+              "solve_cpu_seconds": 80.753691,
+              "status": "CAPPED",
+              "variables": 482233
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 240.083469,
+      "truth_audits": {},
+      "variant": "B"
+    },
+    "practice-B-L1249-FI1": {
+      "label": "L1249-FI1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 119.899858,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 689875,
+              "grounded_arcs": 165,
+              "physical_transitions": 109,
+              "refinements": 8,
+              "rung": 1,
+              "solve_cpu_seconds": 2.4442639999999995,
+              "status": "CAPPED",
+              "variables": 115592
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1301851,
+              "grounded_arcs": 288,
+              "physical_transitions": 198,
+              "refinements": 5,
+              "rung": 2,
+              "solve_cpu_seconds": 3.202566,
+              "status": "CAPPED",
+              "variables": 176211
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2203289,
+              "grounded_arcs": 465,
+              "physical_transitions": 263,
+              "refinements": 7,
+              "rung": 4,
+              "solve_cpu_seconds": 4.226675,
+              "status": "CAPPED",
+              "variables": 228496
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3247103,
+              "grounded_arcs": 525,
+              "physical_transitions": 450,
+              "refinements": 2,
+              "rung": 8,
+              "solve_cpu_seconds": 20.784257999999998,
+              "status": "CAPPED",
+              "variables": 371133
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3894683,
+              "grounded_arcs": 591,
+              "physical_transitions": 468,
+              "refinements": 2,
+              "rung": 12,
+              "solve_cpu_seconds": 12.193759999999997,
+              "status": "CAPPED",
+              "variables": 409146
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 12533291,
+              "grounded_arcs": 1628,
+              "physical_transitions": 560,
+              "refinements": 38,
+              "rung": 18,
+              "solve_cpu_seconds": 72.607788,
+              "status": "CAPPED",
+              "variables": 481243
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 120.60843799999999,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 772259,
+              "grounded_arcs": 219,
+              "physical_transitions": 109,
+              "refinements": 9,
+              "rung": 1,
+              "solve_cpu_seconds": 2.628506999999999,
+              "status": "CAPPED",
+              "variables": 115592
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1429427,
+              "grounded_arcs": 361,
+              "physical_transitions": 198,
+              "refinements": 6,
+              "rung": 2,
+              "solve_cpu_seconds": 3.3807100000000077,
+              "status": "CAPPED",
+              "variables": 176211
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2248559,
+              "grounded_arcs": 517,
+              "physical_transitions": 263,
+              "refinements": 6,
+              "rung": 4,
+              "solve_cpu_seconds": 11.682638999999995,
+              "status": "CAPPED",
+              "variables": 228496
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3526999,
+              "grounded_arcs": 615,
+              "physical_transitions": 450,
+              "refinements": 3,
+              "rung": 8,
+              "solve_cpu_seconds": 7.637389999999982,
+              "status": "CAPPED",
+              "variables": 371133
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4637517,
+              "grounded_arcs": 747,
+              "physical_transitions": 468,
+              "refinements": 5,
+              "rung": 12,
+              "solve_cpu_seconds": 7.973032999999987,
+              "status": "CAPPED",
+              "variables": 409146
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 13100593,
+              "grounded_arcs": 1751,
+              "physical_transitions": 560,
+              "refinements": 39,
+              "rung": 18,
+              "solve_cpu_seconds": 83.397491,
+              "status": "CAPPED",
+              "variables": 481243
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 241.359009,
+      "truth_audits": {},
+      "variant": "B"
+    },
+    "practice-B-L1249-FI2": {
+      "label": "L1249-FI2",
+      "premises": {
+        "E": {
+          "cpu_seconds": 120.529426,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 831793,
+              "grounded_arcs": 258,
+              "physical_transitions": 109,
+              "refinements": 11,
+              "rung": 1,
+              "solve_cpu_seconds": 2.5377180000000004,
+              "status": "CAPPED",
+              "variables": 115592
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1436473,
+              "grounded_arcs": 379,
+              "physical_transitions": 198,
+              "refinements": 6,
+              "rung": 2,
+              "solve_cpu_seconds": 3.007982,
+              "status": "CAPPED",
+              "variables": 176541
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1900309,
+              "grounded_arcs": 439,
+              "physical_transitions": 263,
+              "refinements": 2,
+              "rung": 4,
+              "solve_cpu_seconds": 8.855924000000002,
+              "status": "CAPPED",
+              "variables": 229486
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3123603,
+              "grounded_arcs": 530,
+              "physical_transitions": 450,
+              "refinements": 3,
+              "rung": 8,
+              "solve_cpu_seconds": 6.047803000000002,
+              "status": "CAPPED",
+              "variables": 372123
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4524161,
+              "grounded_arcs": 708,
+              "physical_transitions": 468,
+              "refinements": 6,
+              "rung": 12,
+              "solve_cpu_seconds": 7.897411000000002,
+              "status": "CAPPED",
+              "variables": 411951
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 11749219,
+              "grounded_arcs": 1557,
+              "physical_transitions": 560,
+              "refinements": 33,
+              "rung": 18,
+              "solve_cpu_seconds": 87.821298,
+              "status": "CAPPED",
+              "variables": 483883
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 120.262445,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 708167,
+              "grounded_arcs": 177,
+              "physical_transitions": 109,
+              "refinements": 7,
+              "rung": 1,
+              "solve_cpu_seconds": 2.4721210000000013,
+              "status": "CAPPED",
+              "variables": 115592
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1455185,
+              "grounded_arcs": 348,
+              "physical_transitions": 198,
+              "refinements": 8,
+              "rung": 2,
+              "solve_cpu_seconds": 3.2569790000000154,
+              "status": "CAPPED",
+              "variables": 176541
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2196711,
+              "grounded_arcs": 482,
+              "physical_transitions": 263,
+              "refinements": 5,
+              "rung": 4,
+              "solve_cpu_seconds": 4.976225999999997,
+              "status": "CAPPED",
+              "variables": 229486
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3208885,
+              "grounded_arcs": 539,
+              "physical_transitions": 450,
+              "refinements": 2,
+              "rung": 8,
+              "solve_cpu_seconds": 6.4802899999999966,
+              "status": "CAPPED",
+              "variables": 372123
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3430013,
+              "grounded_arcs": 539,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 18.022543000000013,
+              "status": "CAPPED",
+              "variables": 411951
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 11023215,
+              "grounded_arcs": 1435,
+              "physical_transitions": 560,
+              "refinements": 32,
+              "rung": 18,
+              "solve_cpu_seconds": 80.66184999999999,
+              "status": "CAPPED",
+              "variables": 483883
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 241.272093,
+      "truth_audits": {},
+      "variant": "B"
+    },
+    "practice-B-W4-EN1": {
+      "label": "W4-EN1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 119.634125,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 757019,
+              "grounded_arcs": 209,
+              "physical_transitions": 109,
+              "refinements": 8,
+              "rung": 1,
+              "solve_cpu_seconds": 2.5124299999999997,
+              "status": "CAPPED",
+              "variables": 115592
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1249619,
+              "grounded_arcs": 291,
+              "physical_transitions": 198,
+              "refinements": 3,
+              "rung": 2,
+              "solve_cpu_seconds": 3.0220469999999997,
+              "status": "CAPPED",
+              "variables": 175881
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2145219,
+              "grounded_arcs": 467,
+              "physical_transitions": 263,
+              "refinements": 7,
+              "rung": 4,
+              "solve_cpu_seconds": 4.284923999999998,
+              "status": "CAPPED",
+              "variables": 228166
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2787651,
+              "grounded_arcs": 467,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 11.702733000000002,
+              "status": "CAPPED",
+              "variables": 371133
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3235037,
+              "grounded_arcs": 502,
+              "physical_transitions": 468,
+              "refinements": 1,
+              "rung": 12,
+              "solve_cpu_seconds": 7.890085000000003,
+              "status": "CAPPED",
+              "variables": 410466
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3582601,
+              "grounded_arcs": 502,
+              "physical_transitions": 560,
+              "refinements": 0,
+              "rung": 18,
+              "solve_cpu_seconds": 86.210868,
+              "status": "CAPPED",
+              "variables": 483718
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 119.918227,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 778363,
+              "grounded_arcs": 223,
+              "physical_transitions": 109,
+              "refinements": 10,
+              "rung": 1,
+              "solve_cpu_seconds": 2.5379920000000027,
+              "status": "CAPPED",
+              "variables": 115592
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1452109,
+              "grounded_arcs": 369,
+              "physical_transitions": 198,
+              "refinements": 6,
+              "rung": 2,
+              "solve_cpu_seconds": 3.2265489999999915,
+              "status": "CAPPED",
+              "variables": 175881
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2335431,
+              "grounded_arcs": 540,
+              "physical_transitions": 263,
+              "refinements": 6,
+              "rung": 4,
+              "solve_cpu_seconds": 5.2251679999999965,
+              "status": "CAPPED",
+              "variables": 228166
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3194065,
+              "grounded_arcs": 573,
+              "physical_transitions": 450,
+              "refinements": 1,
+              "rung": 8,
+              "solve_cpu_seconds": 19.942054999999982,
+              "status": "CAPPED",
+              "variables": 371133
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3856141,
+              "grounded_arcs": 640,
+              "physical_transitions": 468,
+              "refinements": 2,
+              "rung": 12,
+              "solve_cpu_seconds": 8.153052000000002,
+              "status": "CAPPED",
+              "variables": 410466
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4476579,
+              "grounded_arcs": 674,
+              "physical_transitions": 560,
+              "refinements": 1,
+              "rung": 18,
+              "solve_cpu_seconds": 76.29296400000001,
+              "status": "CAPPED",
+              "variables": 483718
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 239.700988,
+      "truth_audits": {},
+      "variant": "B"
+    },
+    "practice-B-W4-EN2": {
+      "label": "W4-EN2",
+      "premises": {
+        "E": {
+          "cpu_seconds": 119.61025599999999,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 712305,
+              "grounded_arcs": 181,
+              "physical_transitions": 109,
+              "refinements": 8,
+              "rung": 1,
+              "solve_cpu_seconds": 2.4835260000000003,
+              "status": "CAPPED",
+              "variables": 115262
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1173581,
+              "grounded_arcs": 250,
+              "physical_transitions": 198,
+              "refinements": 3,
+              "rung": 2,
+              "solve_cpu_seconds": 7.948726,
+              "status": "CAPPED",
+              "variables": 176541
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1851859,
+              "grounded_arcs": 365,
+              "physical_transitions": 263,
+              "refinements": 4,
+              "rung": 4,
+              "solve_cpu_seconds": 4.752549999999999,
+              "status": "CAPPED",
+              "variables": 228826
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2925479,
+              "grounded_arcs": 433,
+              "physical_transitions": 450,
+              "refinements": 2,
+              "rung": 8,
+              "solve_cpu_seconds": 5.642361000000001,
+              "status": "CAPPED",
+              "variables": 371463
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4395785,
+              "grounded_arcs": 618,
+              "physical_transitions": 468,
+              "refinements": 7,
+              "rung": 12,
+              "solve_cpu_seconds": 9.073861000000004,
+              "status": "CAPPED",
+              "variables": 411456
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4743847,
+              "grounded_arcs": 618,
+              "physical_transitions": 560,
+              "refinements": 0,
+              "rung": 18,
+              "solve_cpu_seconds": 85.33047200000001,
+              "status": "CAPPED",
+              "variables": 484708
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 120.280931,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 735175,
+              "grounded_arcs": 196,
+              "physical_transitions": 109,
+              "refinements": 7,
+              "rung": 1,
+              "solve_cpu_seconds": 2.5979480000000024,
+              "status": "CAPPED",
+              "variables": 115262
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1386193,
+              "grounded_arcs": 333,
+              "physical_transitions": 198,
+              "refinements": 6,
+              "rung": 2,
+              "solve_cpu_seconds": 3.1398420000000016,
+              "status": "CAPPED",
+              "variables": 176541
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2504225,
+              "grounded_arcs": 565,
+              "physical_transitions": 263,
+              "refinements": 10,
+              "rung": 4,
+              "solve_cpu_seconds": 4.240852999999987,
+              "status": "CAPPED",
+              "variables": 228826
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3537749,
+              "grounded_arcs": 624,
+              "physical_transitions": 450,
+              "refinements": 2,
+              "rung": 8,
+              "solve_cpu_seconds": 5.602086999999983,
+              "status": "CAPPED",
+              "variables": 371463
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3984809,
+              "grounded_arcs": 657,
+              "physical_transitions": 468,
+              "refinements": 1,
+              "rung": 12,
+              "solve_cpu_seconds": 14.422971999999987,
+              "status": "CAPPED",
+              "variables": 411456
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 12225455,
+              "grounded_arcs": 1643,
+              "physical_transitions": 560,
+              "refinements": 36,
+              "rung": 18,
+              "solve_cpu_seconds": 86.03572,
+              "status": "CAPPED",
+              "variables": 484708
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 240.180105,
+      "truth_audits": {},
+      "variant": "B"
+    },
+    "practice-B-W4-FI1": {
+      "label": "W4-FI1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 121.207815,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 654777,
+              "grounded_arcs": 142,
+              "physical_transitions": 109,
+              "refinements": 5,
+              "rung": 1,
+              "solve_cpu_seconds": 2.417471,
+              "status": "CAPPED",
+              "variables": 115592
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1218203,
+              "grounded_arcs": 250,
+              "physical_transitions": 198,
+              "refinements": 4,
+              "rung": 2,
+              "solve_cpu_seconds": 3.398364999999999,
+              "status": "CAPPED",
+              "variables": 175881
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2241767,
+              "grounded_arcs": 461,
+              "physical_transitions": 263,
+              "refinements": 8,
+              "rung": 4,
+              "solve_cpu_seconds": 4.682504999999999,
+              "status": "CAPPED",
+              "variables": 227506
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2868311,
+              "grounded_arcs": 461,
+              "physical_transitions": 450,
+              "refinements": 0,
+              "rung": 8,
+              "solve_cpu_seconds": 13.22637,
+              "status": "CAPPED",
+              "variables": 367833
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3311725,
+              "grounded_arcs": 496,
+              "physical_transitions": 468,
+              "refinements": 1,
+              "rung": 12,
+              "solve_cpu_seconds": 7.785831999999999,
+              "status": "CAPPED",
+              "variables": 406506
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3651757,
+              "grounded_arcs": 496,
+              "physical_transitions": 560,
+              "refinements": 0,
+              "rung": 18,
+              "solve_cpu_seconds": 85.578691,
+              "status": "CAPPED",
+              "variables": 478603
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 118.44552800000001,
+          "deepest_rung": 18,
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 726479,
+              "grounded_arcs": 189,
+              "physical_transitions": 109,
+              "refinements": 7,
+              "rung": 1,
+              "solve_cpu_seconds": 2.3723170000000096,
+              "status": "CAPPED",
+              "variables": 115592
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1309995,
+              "grounded_arcs": 302,
+              "physical_transitions": 198,
+              "refinements": 4,
+              "rung": 2,
+              "solve_cpu_seconds": 3.236143999999996,
+              "status": "CAPPED",
+              "variables": 175881
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2056401,
+              "grounded_arcs": 438,
+              "physical_transitions": 263,
+              "refinements": 5,
+              "rung": 4,
+              "solve_cpu_seconds": 4.538319000000001,
+              "status": "CAPPED",
+              "variables": 227506
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2897145,
+              "grounded_arcs": 472,
+              "physical_transitions": 450,
+              "refinements": 1,
+              "rung": 8,
+              "solve_cpu_seconds": 13.490952000000021,
+              "status": "CAPPED",
+              "variables": 367833
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3111239,
+              "grounded_arcs": 472,
+              "physical_transitions": 468,
+              "refinements": 0,
+              "rung": 12,
+              "solve_cpu_seconds": 17.960099999999983,
+              "status": "CAPPED",
+              "variables": 406506
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3451271,
+              "grounded_arcs": 472,
+              "physical_transitions": 560,
+              "refinements": 0,
+              "rung": 18,
+              "solve_cpu_seconds": 72.381046,
+              "status": "CAPPED",
+              "variables": 478603
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 239.790157,
+      "truth_audits": {},
+      "variant": "B"
+    },
+    "practice-B-shuffle-EN1": {
+      "label": "shuffle-EN1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 0.0,
+          "deepest_rung": 18,
+          "inherited_from": "EN1",
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 706055,
+              "grounded_arcs": 173,
+              "physical_transitions": 109,
+              "refinements": 7,
+              "rung": 1,
+              "solve_cpu_seconds": 2.3863239999999997,
+              "status": "CAPPED",
+              "variables": 116252
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1056037,
+              "grounded_arcs": 204,
+              "physical_transitions": 198,
+              "refinements": 1,
+              "rung": 2,
+              "solve_cpu_seconds": 7.17078,
+              "status": "CAPPED",
+              "variables": 176541
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1427823,
+              "grounded_arcs": 239,
+              "physical_transitions": 263,
+              "refinements": 1,
+              "rung": 4,
+              "solve_cpu_seconds": 4.0460899999999995,
+              "status": "CAPPED",
+              "variables": 229486
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2611095,
+              "grounded_arcs": 328,
+              "physical_transitions": 450,
+              "refinements": 3,
+              "rung": 8,
+              "solve_cpu_seconds": 5.178929,
+              "status": "CAPPED",
+              "variables": 369153
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3623933,
+              "grounded_arcs": 449,
+              "physical_transitions": 468,
+              "refinements": 4,
+              "rung": 12,
+              "solve_cpu_seconds": 7.417688999999999,
+              "status": "CAPPED",
+              "variables": 405681
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 11769059,
+              "grounded_arcs": 1431,
+              "physical_transitions": 560,
+              "refinements": 38,
+              "rung": 18,
+              "solve_cpu_seconds": 82.22393199999999,
+              "status": "CAPPED",
+              "variables": 478273
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 0.0,
+          "deepest_rung": 18,
+          "inherited_from": "EN1",
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 721295,
+              "grounded_arcs": 183,
+              "physical_transitions": 109,
+              "refinements": 8,
+              "rung": 1,
+              "solve_cpu_seconds": 2.4560030000000097,
+              "status": "CAPPED",
+              "variables": 116252
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1387005,
+              "grounded_arcs": 327,
+              "physical_transitions": 198,
+              "refinements": 6,
+              "rung": 2,
+              "solve_cpu_seconds": 2.9332160000000016,
+              "status": "CAPPED",
+              "variables": 176541
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2236499,
+              "grounded_arcs": 491,
+              "physical_transitions": 263,
+              "refinements": 6,
+              "rung": 4,
+              "solve_cpu_seconds": 4.2375920000000065,
+              "status": "CAPPED",
+              "variables": 229486
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3258631,
+              "grounded_arcs": 550,
+              "physical_transitions": 450,
+              "refinements": 2,
+              "rung": 8,
+              "solve_cpu_seconds": 5.578470999999993,
+              "status": "CAPPED",
+              "variables": 369153
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3676035,
+              "grounded_arcs": 583,
+              "physical_transitions": 468,
+              "refinements": 1,
+              "rung": 12,
+              "solve_cpu_seconds": 16.492310000000003,
+              "status": "CAPPED",
+              "variables": 405681
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 11616607,
+              "grounded_arcs": 1528,
+              "physical_transitions": 560,
+              "refinements": 33,
+              "rung": 18,
+              "solve_cpu_seconds": 74.65978199999998,
+              "status": "CAPPED",
+              "variables": 478273
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 0.0,
+      "truth_audits": {},
+      "variant": "B"
+    },
+    "practice-B-shuffle-FI1": {
+      "label": "shuffle-FI1",
+      "premises": {
+        "E": {
+          "cpu_seconds": 0.0,
+          "deepest_rung": 18,
+          "inherited_from": "FI1",
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 969593,
+              "grounded_arcs": 347,
+              "physical_transitions": 109,
+              "refinements": 14,
+              "rung": 1,
+              "solve_cpu_seconds": 2.3078089999999998,
+              "status": "CAPPED",
+              "variables": 115922
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1863899,
+              "grounded_arcs": 574,
+              "physical_transitions": 198,
+              "refinements": 10,
+              "rung": 2,
+              "solve_cpu_seconds": 3.0501110000000002,
+              "status": "CAPPED",
+              "variables": 175551
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2781507,
+              "grounded_arcs": 754,
+              "physical_transitions": 263,
+              "refinements": 7,
+              "rung": 4,
+              "solve_cpu_seconds": 9.170504,
+              "status": "CAPPED",
+              "variables": 227836
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4031201,
+              "grounded_arcs": 848,
+              "physical_transitions": 450,
+              "refinements": 3,
+              "rung": 8,
+              "solve_cpu_seconds": 5.557997,
+              "status": "CAPPED",
+              "variables": 371133
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 5364809,
+              "grounded_arcs": 1004,
+              "physical_transitions": 468,
+              "refinements": 6,
+              "rung": 12,
+              "solve_cpu_seconds": 7.742615999999998,
+              "status": "CAPPED",
+              "variables": 409311
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 14529933,
+              "grounded_arcs": 2092,
+              "physical_transitions": 560,
+              "refinements": 44,
+              "rung": 18,
+              "solve_cpu_seconds": 98.556018,
+              "status": "CAPPED",
+              "variables": 480913
+            }
+          ],
+          "status": "CAPPED"
+        },
+        "F": {
+          "cpu_seconds": 0.0,
+          "deepest_rung": 18,
+          "inherited_from": "FI1",
+          "method": "CaDiCaL",
+          "rungs": [
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 806291,
+              "grounded_arcs": 240,
+              "physical_transitions": 109,
+              "refinements": 9,
+              "rung": 1,
+              "solve_cpu_seconds": 2.213273000000015,
+              "status": "CAPPED",
+              "variables": 115922
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 1598313,
+              "grounded_arcs": 431,
+              "physical_transitions": 198,
+              "refinements": 8,
+              "rung": 2,
+              "solve_cpu_seconds": 2.4021199999999965,
+              "status": "CAPPED",
+              "variables": 175551
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 2567455,
+              "grounded_arcs": 627,
+              "physical_transitions": 263,
+              "refinements": 8,
+              "rung": 4,
+              "solve_cpu_seconds": 3.326410999999979,
+              "status": "CAPPED",
+              "variables": 227836
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 3432373,
+              "grounded_arcs": 662,
+              "physical_transitions": 450,
+              "refinements": 1,
+              "rung": 8,
+              "solve_cpu_seconds": 12.310609,
+              "status": "CAPPED",
+              "variables": 371133
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 4090915,
+              "grounded_arcs": 728,
+              "physical_transitions": 468,
+              "refinements": 2,
+              "rung": 12,
+              "solve_cpu_seconds": 6.418149999999997,
+              "status": "CAPPED",
+              "variables": 409311
+            },
+            {
+              "chart_closure": "NO_CONTRADICTION",
+              "clauses": 14927863,
+              "grounded_arcs": 2025,
+              "physical_transitions": 560,
+              "refinements": 50,
+              "rung": 18,
+              "solve_cpu_seconds": 66.245891,
+              "status": "CAPPED",
+              "variables": 480913
+            }
+          ],
+          "status": "CAPPED"
+        }
+      },
+      "total_cpu_seconds": 0.0,
+      "truth_audits": {},
+      "variant": "B"
+    }
+  },
+  "status": "COMPLETE",
+  "utc": "2026-11-28T13:03:22.887595+00:00"
+}
