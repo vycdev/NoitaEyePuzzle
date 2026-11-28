@@ -88,8 +88,11 @@ def pattern(prefixes, space):
 
 
 def sheet(raw, k):
+    # First-occurrence order can change when each archived row is shortened.
+    a = raw["reader_count"]
+    crib, _ = pattern([row[:k] for row in raw["pattern"]], a - 1)
     return dict(n=raw["n"], a=raw["reader_count"], width=raw["width"],
-                glyphs=raw["ciphertext"], crib=[row[:k] for row in raw["pattern"]])
+                glyphs=raw["ciphertext"], crib=crib)
 
 
 def packet(cipher, plain, n, a, width, k):

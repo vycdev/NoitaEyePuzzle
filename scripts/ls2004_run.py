@@ -202,8 +202,17 @@ def require_frozen():
     if not commit or sp.check_output(["git", "status", "--porcelain", "--", rel]):
         raise RuntimeError("Commit the freeze before any solver runs")
     plan = read(FREEZE)
+    errata = OUT / "INTAKE_ERRATUM.json"
+    changed = {}
+    if errata.is_file():
+        rel = str(errata.relative_to(ROOT))
+        assert sp.check_output(["git", "log", "-1", "--format=%H", "--", rel], text=True).strip()
+        assert not sp.check_output(["git", "status", "--porcelain", "--", rel])
+        row = read(errata)
+        verify(row["freeze"])
+        changed = {spec["path"]: spec for spec in row["source"]}
     for spec in (*plan["source"], plan["executable"], *plan["co2000"]["tables"].values()):
-        verify(spec)
+        verify(changed.get(spec["path"], spec))
     return plan, commit
 
 
@@ -215,8 +224,9 @@ def oracle(plan, commit):
     base = plan["su1981"]["baseline"]
     folder = ROOT / base["wire"]["path"]
     paths = case_paths(folder.parent)
-    sp.run(command(ROOT / plan["su1981"]["binary"]["path"], paths, 1200, deadline(), 0),
-           timeout=timeout(), check=True)
+    if not paths["receipt"].is_file():
+        sp.run(command(ROOT / plan["su1981"]["binary"]["path"], paths, 1200, deadline(), 0),
+               timeout=timeout(), check=True)
     verify(base["original_key"], paths["keys"])
     (witness,) = lines(paths["keys"])
     raw = read(paths["input"])
@@ -227,10 +237,12 @@ def oracle(plan, commit):
     assert old["read"]
     old.update(cpu_seconds=read(paths["receipt"])["first_key_cpu_seconds"],
                files={name: pin(paths[name]) for name in ("wire", "keys", "receipt")})
-    toys = ls2004_oracle.validate(native)
-    checkpoint("TOYS", status="PASS", toy_cases=TOYS, comparisons=len(toys),
-               full_classes=sum(t["oracle-full"] for t in toys),
-               prefix_classes=sum(t["oracle-crib"] for t in toys), rows=toys)
+    if not (OUT / "TOYS.json").is_file():
+        toys = ls2004_oracle.validate(native)
+        checkpoint("TOYS", status="PASS", toy_cases=TOYS, comparisons=len(toys),
+                   full_classes=sum(t["oracle-full"] for t in toys),
+                   prefix_classes=sum(t["oracle-crib"] for t in toys), rows=toys)
+    assert read(OUT / "TOYS.json")["status"] == "PASS"
     cases, answers, refs, _ = dev_cases(plan)
     got = {}
     for tag in ORACLE:
