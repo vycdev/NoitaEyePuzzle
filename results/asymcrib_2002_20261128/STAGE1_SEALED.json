@@ -1,0 +1,1225 @@
+{
+  "awake_seconds": 2259.451,
+  "cases": {
+    "A/EN1": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": null,
+      "input": {
+        "bytes": 12942,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/A/EN1/input.json",
+        "sha256": "59503228397081a24b801dcb5d856c4cb59c01269930fbbf4ba646eb7d87d4e0"
+      },
+      "process": {
+        "awake_seconds": 1023.126317,
+        "finish_utc": "2026-11-28T09:12:43.534+00:00",
+        "launch_utc": "2026-11-28T08:55:40.404+00:00",
+        "peak_rss_bytes": 3415228416,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 902.085358,
+        "reaped": true,
+        "returncode": -27,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/A/EN1/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 9.304018,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 884.681585,
+        "shape": {
+          "absent_letters": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "cells": 918,
+          "clauses": 6324350,
+          "crib_move_pairs": 6848,
+          "engine": "jc1966-v2",
+          "grounded_optional_arc_cells": 202950,
+          "grounded_optional_arcs": 6765,
+          "known_cells": 155,
+          "known_space_edges": 30,
+          "reader_domains": [
+            80,
+            80,
+            80,
+            1,
+            80,
+            80,
+            80,
+            80,
+            1,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            1
+          ],
+          "transitions": 784,
+          "variables": 630951,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 40.287899,
+              "horizon": 72,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 41.555855,
+              "horizon": 84,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 41.230757,
+              "horizon": 104,
+              "status": "PREFIX_CAP"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 547682,
+          "decisions": 2257599,
+          "propagations": 2157460187,
+          "restarts": 41501
+        },
+        "status": "SEARCHING",
+        "utc": "2026-11-28T09:12:37.262+00:00"
+      },
+      "reencrypted_messages": 0,
+      "seed": 0,
+      "status": "CAPPED",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "A/EN1-W4": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": null,
+      "input": {
+        "bytes": 12963,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/A/EN1-W4/input.json",
+        "sha256": "80ae0878742c39cabfa56de7ec81e1a7ec5d51f2cddbdd52a1750a806556b796"
+      },
+      "process": {
+        "awake_seconds": 3.025316,
+        "finish_utc": "2026-11-28T08:55:21.613+00:00",
+        "launch_utc": "2026-11-28T08:55:18.588+00:00",
+        "peak_rss_bytes": 64536576,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 2.553982,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/A/EN1-W4/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 0.025287,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 0.001955,
+        "shape": {
+          "engine": "crib-closure",
+          "initial_conflict": "A crib board requires two glyphs at one slot"
+        },
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 0,
+          "restarts": 0
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-28T08:55:21.472+00:00"
+      },
+      "reencrypted_messages": 0,
+      "seed": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "A/EN1-shuffle": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": null,
+      "input": {
+        "bytes": 12942,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/A/EN1-shuffle/input.json",
+        "sha256": "c00b45513e460e58e251f1aef7865a2be313c3797813a61df734607e8cbb5287"
+      },
+      "process": {
+        "awake_seconds": 104.850509,
+        "finish_utc": "2026-11-28T08:57:03.445+00:00",
+        "launch_utc": "2026-11-28T08:55:18.594+00:00",
+        "peak_rss_bytes": 3147382784,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 93.472524,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/A/EN1-shuffle/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 9.100609,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 81.702612,
+        "shape": {
+          "absent_letters": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 84,
+          "cells": 918,
+          "clauses": 5411432,
+          "crib_move_pairs": 6859,
+          "engine": "jc1966-v2",
+          "grounded_optional_arc_cells": 203280,
+          "grounded_optional_arcs": 6776,
+          "known_cells": 155,
+          "known_space_edges": 30,
+          "reader_domains": [
+            81,
+            81,
+            81,
+            1,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            1
+          ],
+          "transitions": 522,
+          "variables": 434326,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 41.440456,
+              "horizon": 72,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "horizon": 84,
+              "status": "UNSAT"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 26017,
+          "decisions": 164216,
+          "propagations": 61607577,
+          "restarts": 278
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-28T08:57:03.052+00:00"
+      },
+      "reencrypted_messages": 0,
+      "seed": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "A/EN2": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": null,
+      "input": {
+        "bytes": 12963,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/A/EN2/input.json",
+        "sha256": "27e2f1822253f97e6667ccc0163868e2937df5ec316d69e17a07bf646358a22b"
+      },
+      "process": {
+        "awake_seconds": 1002.044096,
+        "finish_utc": "2026-11-28T09:20:25.562+00:00",
+        "launch_utc": "2026-11-28T09:03:43.515+00:00",
+        "peak_rss_bytes": 3398696960,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 902.480339,
+        "reaped": true,
+        "returncode": -27,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/A/EN2/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 3.801787,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 892.896194,
+        "shape": {
+          "absent_letters": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "cells": 918,
+          "clauses": 6171338,
+          "crib_move_pairs": 6872,
+          "engine": "jc1966-v2",
+          "grounded_optional_arc_cells": 196881,
+          "grounded_optional_arcs": 6789,
+          "known_cells": 155,
+          "known_space_edges": 29,
+          "reader_domains": [
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            1,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            1
+          ],
+          "transitions": 783,
+          "variables": 630682,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 40.588276,
+              "horizon": 72,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 46.539618,
+              "horizon": 84,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 41.985922,
+              "horizon": 104,
+              "status": "PREFIX_CAP"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 896634,
+          "decisions": 4109822,
+          "propagations": 2495031975,
+          "restarts": 54218
+        },
+        "status": "SEARCHING",
+        "utc": "2026-11-28T09:20:20.496+00:00"
+      },
+      "reencrypted_messages": 0,
+      "seed": 0,
+      "status": "CAPPED",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "A/FI1": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": 71.597947,
+      "input": {
+        "bytes": 12925,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/A/FI1/input.json",
+        "sha256": "dd4dde99641f082c5eef4a35aa3a08d4ad3fa1345f364cae092c7d78f0168c7a"
+      },
+      "process": {
+        "awake_seconds": 81.470741,
+        "finish_utc": "2026-11-28T09:02:50.636+00:00",
+        "launch_utc": "2026-11-28T09:01:29.165+00:00",
+        "peak_rss_bytes": 1956020224,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 71.708421,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/A/FI1/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 8.012436,
+        "rejected_relaxations": 14,
+        "search_cpu_seconds": 61.133467,
+        "shape": {
+          "absent_letters": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "cells": 918,
+          "clauses": 5475829,
+          "crib_move_pairs": 6386,
+          "engine": "jc1966-v2",
+          "grounded_optional_arc_cells": 116769,
+          "grounded_optional_arcs": 6304,
+          "known_cells": 155,
+          "known_space_edges": 18,
+          "reader_domains": [
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            1
+          ],
+          "transitions": 772,
+          "variables": 612016,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 39.713027,
+              "horizon": 72,
+              "status": "PREFIX_KEY"
+            },
+            {
+              "cpu_seconds": 5.971649,
+              "horizon": 84,
+              "status": "PREFIX_KEY"
+            },
+            {
+              "cpu_seconds": 10.689902,
+              "horizon": 104,
+              "status": "PREFIX_KEY"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 46798,
+          "decisions": 820938,
+          "propagations": 146489062,
+          "restarts": 1206
+        },
+        "status": "KEY",
+        "utc": "2026-11-28T09:02:50.237+00:00"
+      },
+      "reencrypted_messages": 9,
+      "seed": 0,
+      "status": "KEY",
+      "witness_count": 1,
+      "witnesses": {
+        "bytes": 13854,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/A/FI1/witnesses.json",
+        "sha256": "08e3ebe77f36aa82b7a5564c7317ca5cf97947a1f68bad6e97306127b7dd0248"
+      }
+    },
+    "A/FI1-W4": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": null,
+      "input": {
+        "bytes": 12917,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/A/FI1-W4/input.json",
+        "sha256": "3c5a926bc552ffbc466b6ef23b0ca81ac41cc2e33804711238df5d58c2bdc019"
+      },
+      "process": {
+        "awake_seconds": 3.121764,
+        "finish_utc": "2026-11-28T08:55:25.195+00:00",
+        "launch_utc": "2026-11-28T08:55:22.073+00:00",
+        "peak_rss_bytes": 64520192,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 2.524431,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/A/FI1-W4/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 0.025657,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 0.00196,
+        "shape": {
+          "engine": "crib-closure",
+          "initial_conflict": "Two labelled readers forced to the same site"
+        },
+        "solver": {
+          "conflicts": 0,
+          "decisions": 0,
+          "propagations": 0,
+          "restarts": 0
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-28T08:55:24.935+00:00"
+      },
+      "reencrypted_messages": 0,
+      "seed": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "A/FI1-shuffle": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": null,
+      "input": {
+        "bytes": 12925,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/A/FI1-shuffle/input.json",
+        "sha256": "589a07786f0d9b5ceefefb9a48af7cd0345ba0799e90b945b16a56d93a317b65"
+      },
+      "process": {
+        "awake_seconds": 14.481433,
+        "finish_utc": "2026-11-28T08:55:40.131+00:00",
+        "launch_utc": "2026-11-28T08:55:25.650+00:00",
+        "peak_rss_bytes": 779173888,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 11.431395,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/A/FI1-shuffle/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 8.047818,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 0.611742,
+        "shape": {
+          "absent_letters": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 72,
+          "cells": 918,
+          "clauses": 4118360,
+          "crib_move_pairs": 6386,
+          "engine": "jc1966-v2",
+          "grounded_optional_arc_cells": 113472,
+          "grounded_optional_arcs": 6304,
+          "known_cells": 155,
+          "known_space_edges": 18,
+          "reader_domains": [
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            1
+          ],
+          "transitions": 402,
+          "variables": 339691,
+          "warm_horizons": [
+            {
+              "horizon": 72,
+              "status": "UNSAT"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 1798,
+          "decisions": 6181,
+          "propagations": 1131642,
+          "restarts": 3
+        },
+        "status": "KEYLESS",
+        "utc": "2026-11-28T08:55:39.743+00:00"
+      },
+      "reencrypted_messages": 0,
+      "seed": 0,
+      "status": "KEYLESS",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "A/FI2": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": 180.903859,
+      "input": {
+        "bytes": 12914,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/A/FI2/input.json",
+        "sha256": "f4cc22de655365baa32c872cb8b7fdacf489a2d95516e81b21a8b9c4189cbc36"
+      },
+      "process": {
+        "awake_seconds": 189.439146,
+        "finish_utc": "2026-11-28T09:23:35.451+00:00",
+        "launch_utc": "2026-11-28T09:20:26.011+00:00",
+        "peak_rss_bytes": 2892021760,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 180.987646,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/A/FI2/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 6.336642,
+        "rejected_relaxations": 6,
+        "search_cpu_seconds": 172.35892,
+        "shape": {
+          "absent_letters": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "cells": 918,
+          "clauses": 5351414,
+          "crib_move_pairs": 6350,
+          "engine": "jc1966-v2",
+          "grounded_optional_arc_cells": 142886,
+          "grounded_optional_arcs": 6268,
+          "known_cells": 155,
+          "known_space_edges": 22,
+          "reader_domains": [
+            79,
+            1,
+            79,
+            79,
+            79,
+            1,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            1,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            1
+          ],
+          "transitions": 776,
+          "variables": 608144,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 40.130274,
+              "horizon": 72,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.103428,
+              "horizon": 84,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.036486,
+              "horizon": 104,
+              "status": "PREFIX_CAP"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 251194,
+          "decisions": 3756342,
+          "propagations": 614501358,
+          "restarts": 16517
+        },
+        "status": "KEY",
+        "utc": "2026-11-28T09:23:35.197+00:00"
+      },
+      "reencrypted_messages": 9,
+      "seed": 0,
+      "status": "KEY",
+      "witness_count": 1,
+      "witnesses": {
+        "bytes": 13750,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/A/FI2/witnesses.json",
+        "sha256": "e70ef50f1d6bf914b9337dcd62be8ecba13776f471e2496a84303594da8f6459"
+      }
+    },
+    "M/EN1": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": 239.783315,
+      "input": {
+        "bytes": 12912,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/M/EN1/input.json",
+        "sha256": "04cc27e4c828008f876be9004f32aab2aede08f3b6fa5d2a8c11bfe614c3bcd8"
+      },
+      "process": {
+        "awake_seconds": 264.968557,
+        "finish_utc": "2026-11-28T09:01:28.835+00:00",
+        "launch_utc": "2026-11-28T08:57:03.865+00:00",
+        "peak_rss_bytes": 2656665600,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 240.049415,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/M/EN1/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 5.928248,
+        "rejected_relaxations": 7,
+        "search_cpu_seconds": 231.513505,
+        "shape": {
+          "absent_letters": [
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "cells": 918,
+          "clauses": 6244366,
+          "crib_move_pairs": 6845,
+          "engine": "jc1966-v2",
+          "grounded_optional_arc_cells": 195861,
+          "grounded_optional_arcs": 6762,
+          "known_cells": 152,
+          "known_space_edges": 28,
+          "reader_domains": [
+            80,
+            80,
+            80,
+            1,
+            80,
+            80,
+            80,
+            80,
+            1,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            1
+          ],
+          "transitions": 785,
+          "variables": 632027,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 40.677417,
+              "horizon": 29,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.989645,
+              "horizon": 41,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 43.975847,
+              "horizon": 61,
+              "status": "PREFIX_CAP"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 102748,
+          "decisions": 2078190,
+          "propagations": 443757960,
+          "restarts": 4317
+        },
+        "status": "KEY",
+        "utc": "2026-11-28T09:01:28.167+00:00"
+      },
+      "reencrypted_messages": 9,
+      "seed": 0,
+      "status": "KEY",
+      "witness_count": 1,
+      "witnesses": {
+        "bytes": 13926,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/M/EN1/witnesses.json",
+        "sha256": "1537de83f366ec0c3c26e9767dbf2284876480008dfc3195a832a76d685abf2e"
+      }
+    },
+    "M/EN2": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": null,
+      "input": {
+        "bytes": 12934,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/M/EN2/input.json",
+        "sha256": "a1b520b7374107d27e276acc3f5424811593997f15ef8e148a30ae62e9b017ee"
+      },
+      "process": {
+        "awake_seconds": 941.535906,
+        "finish_utc": "2026-11-28T09:28:25.372+00:00",
+        "launch_utc": "2026-11-28T09:12:43.838+00:00",
+        "peak_rss_bytes": 3554983936,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 902.30432,
+        "reaped": true,
+        "returncode": -27,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/M/EN2/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 2.410957,
+        "rejected_relaxations": 0,
+        "search_cpu_seconds": 894.866767,
+        "shape": {
+          "absent_letters": [
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "cells": 918,
+          "clauses": 5957221,
+          "crib_move_pairs": 6869,
+          "engine": "jc1966-v2",
+          "grounded_optional_arc_cells": 183222,
+          "grounded_optional_arcs": 6786,
+          "known_cells": 152,
+          "known_space_edges": 27,
+          "reader_domains": [
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            1,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            81,
+            1
+          ],
+          "transitions": 784,
+          "variables": 631758,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 40.281083,
+              "horizon": 29,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.152435,
+              "horizon": 41,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.201902,
+              "horizon": 61,
+              "status": "PREFIX_CAP"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 1085511,
+          "decisions": 5124818,
+          "propagations": 2510450540,
+          "restarts": 69707
+        },
+        "status": "SEARCHING",
+        "utc": "2026-11-28T09:28:21.182+00:00"
+      },
+      "reencrypted_messages": 0,
+      "seed": 0,
+      "status": "CAPPED",
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "M/FI1": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": 46.340284,
+      "input": {
+        "bytes": 12891,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/M/FI1/input.json",
+        "sha256": "2f676937d1fc84f1ab9ccd0e43077e6975c752bebefe31533b81823ebfc26112"
+      },
+      "process": {
+        "awake_seconds": 52.170655,
+        "finish_utc": "2026-11-28T09:03:43.200+00:00",
+        "launch_utc": "2026-11-28T09:02:51.029+00:00",
+        "peak_rss_bytes": 1467367424,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 46.454792,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/M/FI1/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 2.103814,
+        "rejected_relaxations": 13,
+        "search_cpu_seconds": 43.134305,
+        "shape": {
+          "absent_letters": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "cells": 918,
+          "clauses": 5432035,
+          "crib_move_pairs": 6383,
+          "engine": "jc1966-v2",
+          "grounded_optional_arc_cells": 110643,
+          "grounded_optional_arcs": 6301,
+          "known_cells": 152,
+          "known_space_edges": 17,
+          "reader_domains": [
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            1
+          ],
+          "transitions": 774,
+          "variables": 613645,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 1.227024,
+              "horizon": 29,
+              "status": "PREFIX_KEY"
+            },
+            {
+              "cpu_seconds": 5.149458,
+              "horizon": 41,
+              "status": "PREFIX_KEY"
+            },
+            {
+              "cpu_seconds": 13.562141,
+              "horizon": 61,
+              "status": "PREFIX_KEY"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 70686,
+          "decisions": 1526901,
+          "propagations": 260424483,
+          "restarts": 3837
+        },
+        "status": "KEY",
+        "utc": "2026-11-28T09:03:43.040+00:00"
+      },
+      "reencrypted_messages": 9,
+      "seed": 0,
+      "status": "KEY",
+      "witness_count": 1,
+      "witnesses": {
+        "bytes": 13853,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/M/FI1/witnesses.json",
+        "sha256": "40aea8a1e759ff5ee0fa49749fdb867f7752e04321382c9da02c5cfe90d51419"
+      }
+    },
+    "M/FI2": {
+      "budget_cpu_seconds": 900,
+      "first_key_cpu_seconds": 61.905507,
+      "input": {
+        "bytes": 12884,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/M/FI2/input.json",
+        "sha256": "da0ec73889248b0c2bfdf04daead9bd7c4976ad8199bf24bc48973b81e763bf2"
+      },
+      "process": {
+        "awake_seconds": 64.891273,
+        "finish_utc": "2026-11-28T09:24:40.721+00:00",
+        "launch_utc": "2026-11-28T09:23:35.833+00:00",
+        "peak_rss_bytes": 1952169984,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 61.992048,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/asymcrib_2002_20261128/generated/pilot/M/FI2/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 1.673139,
+        "rejected_relaxations": 14,
+        "search_cpu_seconds": 59.417722,
+        "shape": {
+          "absent_letters": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "cells": 918,
+          "clauses": 5319659,
+          "crib_move_pairs": 6333,
+          "engine": "jc1966-v2",
+          "grounded_optional_arc_cells": 140161,
+          "grounded_optional_arcs": 6251,
+          "known_cells": 152,
+          "known_space_edges": 22,
+          "reader_domains": [
+            79,
+            1,
+            79,
+            79,
+            79,
+            1,
+            79,
+            79,
+            79,
+            79,
+            79,
+            1,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            1
+          ],
+          "transitions": 779,
+          "variables": 610319,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 38.508742,
+              "horizon": 29,
+              "status": "PREFIX_KEY"
+            },
+            {
+              "cpu_seconds": 1.015125,
+              "horizon": 41,
+              "status": "PREFIX_KEY"
+            },
+            {
+              "cpu_seconds": 4.65712,
+              "horizon": 61,
+              "status": "PREFIX_KEY"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 92979,
+          "decisions": 1449708,
+          "propagations": 255107274,
+          "restarts": 4506
+        },
+        "status": "KEY",
+        "utc": "2026-11-28T09:24:40.602+00:00"
+      },
+      "reencrypted_messages": 9,
+      "seed": 0,
+      "status": "KEY",
+      "witness_count": 1,
+      "witnesses": {
+        "bytes": 13751,
+        "path": "results/asymcrib_2002_20261128/generated/pilot/M/FI2/witnesses.json",
+        "sha256": "d8d28a297b4f3806bed84001817ad2924c8c956b6c6dabad9461211ccab28863"
+      }
+    }
+  },
+  "cpu_seconds": 3418.044671,
+  "status": "SEALED",
+  "utc": "2026-11-28T09:28:25.453+00:00"
+}

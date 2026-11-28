@@ -1,0 +1,165 @@
+{
+  "awake_seconds": 2486.871,
+  "concentration_helps": false,
+  "controls": {
+    "calls": 4,
+    "keys": 0,
+    "proved_keyless": 4,
+    "unresolved": 0
+  },
+  "freeze_commit": "871d0329bc28668f32307fc0485274445f47fa21",
+  "gate1": false,
+  "panel_cpu_seconds": 3418.044671,
+  "reads": {
+    "A": 2,
+    "M": 3
+  },
+  "status": "FAIL",
+  "utc": "2026-11-28T09:32:12.873+00:00",
+  "whole_diagnostic": {
+    "cases": {
+      "EN1": {
+        "beyond_crib_characters": 699,
+        "beyond_crib_correct_characters": 699,
+        "beyond_crib_correct_letters": 24,
+        "beyond_crib_distinct_letters": 24,
+        "budget_cpu_seconds": 900,
+        "certified_differences": 0,
+        "correct_characters": 1027,
+        "exact_key": false,
+        "first_key_cpu_seconds": 210.546803,
+        "input": {
+          "bytes": 13544,
+          "path": "results/asymcrib_2002_20261128/generated/whole/EN1/input.json",
+          "sha256": "98efaffd99ae5de5b51a5d5560456abccd3c1a9cca31b3704880b29bf8ae35f4"
+        },
+        "naming_map": {
+          "0": 5,
+          "1": 19,
+          "2": 18,
+          "3": 1,
+          "4": 0,
+          "5": 13,
+          "6": 4,
+          "7": 8,
+          "8": 7,
+          "9": 17,
+          "10": 11,
+          "11": 14,
+          "12": 21,
+          "13": 2,
+          "14": 20,
+          "15": 6,
+          "16": 3,
+          "17": 22,
+          "18": 12,
+          "19": 15,
+          "20": 25,
+          "21": 9,
+          "22": 16,
+          "23": 24,
+          "24": 10,
+          "25": 23,
+          "26": 26
+        },
+        "passed_text_threshold": true,
+        "process": {
+          "awake_seconds": 226.56972,
+          "finish_utc": "2026-11-28T09:32:12.861+00:00",
+          "launch_utc": "2026-11-28T09:28:26.290+00:00",
+          "peak_rss_bytes": 4061478912,
+          "peak_sampled_threads": 1,
+          "preexec_cpu_ceiling": 900,
+          "process_cpu_seconds": 210.70283,
+          "reaped": true,
+          "returncode": 0,
+          "stdout": {
+            "bytes": 65,
+            "path": "results/asymcrib_2002_20261128/generated/whole/EN1/worker.log",
+            "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+          },
+          "watchdog": null
+        },
+        "progress": {
+          "build_cpu_seconds": 12.653449,
+          "rejected_relaxations": 7,
+          "search_cpu_seconds": 195.78405,
+          "shape": {
+            "absent_letters": [
+              20,
+              21,
+              22,
+              23,
+              24,
+              25
+            ],
+            "active_horizon": 136,
+            "cells": 918,
+            "clauses": 7265297,
+            "crib_move_pairs": 6841,
+            "engine": "jc1966-v2",
+            "grounded_optional_arc_cells": 270631,
+            "grounded_optional_arcs": 6758,
+            "known_cells": 219,
+            "known_space_edges": 39,
+            "reader_domains": [
+              80,
+              80,
+              80,
+              1,
+              80,
+              80,
+              80,
+              80,
+              1,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              80,
+              1
+            ],
+            "transitions": 730,
+            "variables": 589017,
+            "warm_horizons": []
+          },
+          "solver": {
+            "conflicts": 131474,
+            "decisions": 1864083,
+            "propagations": 490177841,
+            "restarts": 4793
+          },
+          "status": "KEY",
+          "utc": "2026-11-28T09:32:12.672+00:00"
+        },
+        "read": true,
+        "reencrypted_messages": 9,
+        "seed": 0,
+        "status": "KEY",
+        "total_characters": 1027,
+        "unnamed_characters": 22,
+        "unnamed_letters": 6,
+        "unnamed_letters_used": 4,
+        "witness_count": 1,
+        "witnesses": {
+          "bytes": 13927,
+          "path": "results/asymcrib_2002_20261128/generated/whole/EN1/witnesses.json",
+          "sha256": "9ddacafb0a9813b0dfc6abde427e457903c6de12ac8f313a01f095ea0b609d38"
+        }
+      }
+    },
+    "cpu_seconds": 210.70283
+  }
+}

@@ -1,3 +1,22 @@
+## Daily summary on November 28, 2026 UTC for step 2002
+
+We tested whether putting most clues on one message helps read all nine practice messages.
+The concentrated clues read two of four decks, and spreading nearly the same number of clues read three.
+Giving every clue for the longest message recovered an English deck that had reached the time limit with the shorter clue.
+The reader ruled out all four controls, and the shorter and fresh tests stayed closed when concentration missed its target.
+The next test should start the search at the end of each supplied clue before trying the unknown part of that message.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2002 concentrated pattern / 1 | One long opening teaches a shared space move that makes eight short openings sufficient. | Give the longest message 72 cells and each other message 24, then compare against 29 cells on every message with the same 900-second budget. | **NOTHING for a concentration advantage.** Concentrated 2/4, spread 3/4, all five exact. All four concentrated controls proved keyless. The 12-cell, zero-cell and fresh rungs stayed gated. [Report](ASYMCRIB_20261128.md) |
+| 2002 whole-message diagnostic / 1 | The entire longest message can rescue a deck that capped at 72 cells. | Try the first concentrated miss with all 136 cells on the longest message and 24 on each other message. | **One exact practice read.** EN1 read all 1,027 characters in 210.55 CPU seconds and replayed all nine messages. [Diagnostic](../results/asymcrib_2002_20261128/STAGE1.json) |
+
+| Date | Step | Solver | Version | Known cells | Development and fresh result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2002 | jc1966-v2 asymmetric packets | Separator16, nothing supplied | one message 72, eight messages 24 | 2/4 development reads and 4/4 keyless controls. Fresh gated. | 900 CPU s per case, two workers. |
+| 2026-11-28 | 2002 | jc1966-v2 asymmetric packets | Separator16, nothing supplied | nine messages 29 | 3/4 development reads. Fresh gated. | 900 CPU s per case, two workers. |
+| 2026-11-28 | 2002 | jc1966-v2 asymmetric packets | Separator16, nothing supplied | one message 136, eight messages 24 | 1/1 diagnostic read. Fresh gated. | 900 CPU s, one worker. [Tracked rows](../results/asymcrib_2002_20261128/TRACKED_ROWS.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 1999
 
 The original reader recovered all four new English practice decks and all four new Finnish decks within 900 seconds per deck.
@@ -15,6 +34,31 @@ Rehearse ranked 36-cell opening guesses on sealed practice decks with one 450 CP
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-11-28 | 1999 | jc1966-v2, fresh seed 0 | Separator16 | 36 pattern cells per message, zero named letters, zero supplied key components | EN 4/4 and FI 4/4 by 900, EN 4/4 and FI 4/4 by 1,800. Robust rung passed. | 1,800 CPU s per case, 900 s checkpoint, two workers. |
 | 2026-11-28 | 1999 | sj1999-v1, seed portfolio | Separator16 | 36 pattern cells per message, zero named letters, zero supplied key components | On the single archived English deck, seed 0 read at 1,654.27 CPU s and the short portfolio read zero at either rung. No 1,800-second baseline caps were eligible for rescue. All 16 control calls proved keyless. | Four seeds at 225 and 450 CPU s each, 900 and 1,800 CPU s total. [Tracked rows](../results/seedjoin_1999_20261128/TRACKED_ROWS.json) |
+
+<!-- Folded in step 2002 · notes/pending/step2000_IDEAS_ROWS.md · 12e3a9d0ca5549caddb0dc0d86009cacd109b715ebab5ec115e4f68f645bb500 -->
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2000 CIPHERONLY | 1 | A supplied starting deck leaves enough structure to recover Separator16's unknown readers, letter names and space move from glyphs alone. | Freeze a two-language n-gram annealer with a non-adjacent bank, verify eight known-key sheets, and run four blind fixed-deck plants and two matched controls for 600 CPU seconds each. | **CEILING GATE FAILED ON CONTROLS.** 4/4 plants read and replayed exactly with 1,025/1,027 English 1, 1,027/1,027 English 2, 1,024/1,027 Finnish 1 and 1,021/1,027 Finnish 2. All four recovered the space site and full 16-card move. Both controls exceeded their frozen score cutoffs, with 0/2 legal full replays. Deck repair and deck-withheld tests stayed closed. [Report](CIPHERONLY_20261128.md) |
+
+With the correct starting deck supplied, the method read four synthetic sheets without a crib and reproduced every glyph. Both controls scored above their cutoffs, so the run stopped before testing whether the deck itself could be recovered.
+
+<!-- Folded in step 2002 · notes/pending/step2001_IDEAS_ROWS.md · a3a0e58bfafae2412b1f954a3216b7d9730ea1bfcb496c42fe9274dad5cb13dc -->
+
+# Step 2001 · Tier 1 handoff
+
+The new solver recovered every character of both Finnish practice decks from the first 36 cells of each message, and all four controls were ruled out. Both English development decks reached the time limit, so the shorter opening tests and the fresh panel stayed gated.
+
+| Idea | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2001 permutation and replay oracle | 1 | A permutation model and symmetry breaks preserve the legal keys and complete plaintext classes. | Exhaustively enumerate both symmetry settings on 16 English and Finnish toys and fix five full-size planted keys and mutations. | **PASS.** 34,532 raw keys, 4,447 after symmetry breaking, 935 classes, five feasible planted keys, and fifteen infeasible mutations. [Oracle](../results/cpsat_2001_20261128/TOYS.json) |
+| 2001 nothing-supplied CP-SAT pilot at 36 cells | 1 | The independent solver can match the baseline at 36 cells and earn a 24-cell comparison. | Give the four archived development decks, the paired 1993 deck and four controls 900 CPU seconds each. | **Gate failed.** Both Finnish decks read all 1,027 characters and replayed all nine messages. The two English decks and the paired 1993 deck capped. All four controls were proved keyless. [Report](CPSAT_20261128.md) |
+
+| Date | Step | Solver and family | Pattern cells per message | Development and fresh result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2001 | cp2001-v1, Separator16, m=16, nothing supplied | 36 | 2/4 exact dev, 0/1 paired, 4/4 controls keyless, fresh gated | 900 CPU s per case, two workers |
+
+[Tracked row](../results/cpsat_2001_20261128/TRACKED_ROW.json)
 
 <!-- Folded in step 1999 · notes/pending/step1997_IDEAS_ROWS.md · 442f81d3af6dc567a6f02faa0bdf4325efadb8f21587e234a335a917c22585ee -->
 
