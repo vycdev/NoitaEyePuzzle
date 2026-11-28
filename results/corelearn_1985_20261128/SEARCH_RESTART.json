@@ -1,0 +1,57 @@
+{
+  "awake_seconds": 1173.281,
+  "change": "Import json for verified rule serialization. Search and budgets are unchanged.",
+  "failed": {
+    "EN1-s8": {
+      "empty_rule_stream": true,
+      "failure": "Stopped and reaped by the controller after FI1 exited.",
+      "worker_log": {
+        "bytes": 65,
+        "path": "results/corelearn_1985_20261128/generated/ladder/EN1-s8/worker.log",
+        "sha256": "157bb02dda86ee6bbf33c256558d08a355683ce6c77da8628bd4ca14819caced"
+      }
+    },
+    "FI1-s8": {
+      "empty_rule_stream": true,
+      "failure": "NameError: name 'json' is not defined. Did you forget to import 'json'?",
+      "worker_log": {
+        "bytes": 585,
+        "path": "results/corelearn_1985_20261128/generated/ladder/FI1-s8/worker.log",
+        "sha256": "f9f7268a503fc1e5b97a4f7db38b950b314aac01a5746175179c7e3a0ece6c44"
+      }
+    }
+  },
+  "free_bytes": 117145600000,
+  "original_freeze": "c5973be39",
+  "smoke_test": {
+    "cap_reason": "",
+    "cores": 1,
+    "cores_file": {
+      "bytes": 301,
+      "path": "results/corelearn_1985_20261128/generated/restart-precheck/rule-save/learned.jsonl",
+      "sha256": "bb0aa7baa4ca9d710c0060e45a693bb78424faf5a51d136357c6f329a66c46d7"
+    },
+    "cpu_seconds": 0.021561,
+    "full_support_caps": 0,
+    "k": 2,
+    "mean_core_size": 1,
+    "packet": {
+      "bytes": 1368,
+      "path": "results/corelearn_1985_20261128/generated/restart-precheck/rule-save/case.json",
+      "sha256": "045d7c5207c188a9060f0419dc9131521dea17de66b27f38729de19e33f3be82"
+    },
+    "proposals": 1,
+    "sample": {
+      "allowed": 0,
+      "conditional_fraction": 0.0,
+      "draws": 65536,
+      "estimated_unconditional_fraction": 0.0,
+      "supply_fraction": 0.06666666666666667
+    },
+    "status": "KEYLESS",
+    "witness": null
+  },
+  "status": "FIXED",
+  "uncredited_aborted_workers": 2,
+  "utc": "2026-11-28T04:22:29.286+00:00"
+}

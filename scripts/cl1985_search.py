@@ -4,6 +4,7 @@ import argparse
 from collections import Counter
 import ctypes
 from itertools import chain
+import json
 from math import log, sqrt
 import os
 from random import Random
@@ -28,7 +29,7 @@ from ss1981_score import rank_support
 from su1981_run import COMPILE, case_paths
 
 LIBRARY = WORK / "cl1985-native.dylib"
-FREEZE = OUT / "SEARCH_FREEZE.json"
+FREEZE = OUT / "SEARCH_FREEZE_R2.json"
 LADDER = ((8, 600), (4, 600), (0, 1200))
 
 
