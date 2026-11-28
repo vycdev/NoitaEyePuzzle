@@ -1,0 +1,616 @@
+{
+  "cases": {
+    "EN1-W4-K24-pattern": {
+      "blocks": [
+        {
+          "block": 1,
+          "carried": 0,
+          "child_cpu_seconds": 0.8426740000000166,
+          "common_excluded_sites": [],
+          "common_required_sites": [],
+          "exact_count": true,
+          "frontier": {
+            "bytes": 3,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-W4-K24-pattern/frontier-1.json",
+            "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+          },
+          "masks": 256,
+          "newly_forced_in_histogram": {},
+          "newly_forced_out_histogram": {},
+          "parent_or_cardinality_rejects": 0,
+          "planted_state": null,
+          "required_in_histogram": {},
+          "root_call_cpu_mean": 0.00323263671875,
+          "root_call_cpu_median": 0.00337,
+          "root_call_cpu_total": 0.827555,
+          "root_calls": 256,
+          "root_capped": 0,
+          "root_node_histogram": {
+            "0": 256
+          },
+          "root_outcomes": {
+            "bytes": 6193,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-W4-K24-pattern/block-1-roots.txt",
+            "sha256": "ac5d3d1d87dcd4e5f42c617fb64251a6251c80266e65e88d72edb8c26ef1269b"
+          },
+          "root_rejects": 256,
+          "sites": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "survivors": 0
+        },
+        {
+          "block": 2,
+          "carried": 0,
+          "child_cpu_seconds": 0.0,
+          "common_excluded_sites": [],
+          "common_required_sites": [],
+          "exact_count": true,
+          "frontier": {
+            "bytes": 3,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-W4-K24-pattern/frontier-2.json",
+            "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+          },
+          "masks": 0,
+          "newly_forced_in_histogram": {},
+          "newly_forced_out_histogram": {},
+          "parent_or_cardinality_rejects": 0,
+          "planted_state": null,
+          "required_in_histogram": {},
+          "root_call_cpu_mean": null,
+          "root_call_cpu_median": null,
+          "root_call_cpu_total": 0,
+          "root_calls": 0,
+          "root_capped": 0,
+          "root_node_histogram": {},
+          "root_outcomes": {
+            "bytes": 0,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-W4-K24-pattern/block-2-roots.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "root_rejects": 0,
+          "sites": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "survivors": 0
+        }
+      ],
+      "cpu_seconds": 0.8426740000000166,
+      "guard_checker_forks": null,
+      "input": {
+        "bytes": 23865,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-W4-K24-pattern/input.json",
+        "sha256": "dfaad5dc04536d4e05bcbfb7118ae46768658922d28967c8b7d7500306d11d27"
+      },
+      "keys": 0,
+      "language": "EN",
+      "origin": "Step 1950 synthetic practice text",
+      "rank": {
+        "bytes": 1699,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-W4-K24-pattern/rank.json",
+        "sha256": "a28a3b77e2c3f3e0ceae0698a02f2852ae49113f1003b0028c948a230a26ea60"
+      },
+      "read": false,
+      "status": "PREFIX",
+      "terminal_reads": [],
+      "wire": {
+        "bytes": 49228,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-W4-K24-pattern/input.txt",
+        "sha256": "b99e3bc72198f815ed5cf34c695d7d0e0c732877844df4d7bfc958c747e7de80"
+      },
+      "witnesses": []
+    },
+    "EN1-plant-K24-pattern": {
+      "blocks": [
+        {
+          "block": 1,
+          "carried": 15,
+          "child_cpu_seconds": 4.790693,
+          "common_excluded_sites": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "common_required_sites": [
+            3,
+            4
+          ],
+          "exact_count": true,
+          "frontier": {
+            "bytes": 1008,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-plant-K24-pattern/frontier-1.json",
+            "sha256": "fdfd0295c8bcbb58551164419351583b997279814377c90a8f46fa338fbac104"
+          },
+          "masks": 256,
+          "newly_forced_in_histogram": {
+            "0": 5,
+            "1": 5,
+            "3": 5
+          },
+          "newly_forced_out_histogram": {
+            "3": 8,
+            "5": 5,
+            "6": 1,
+            "7": 1
+          },
+          "parent_or_cardinality_rejects": 0,
+          "planted_state": {
+            "newly_forced_in": 3,
+            "possible_in": 71,
+            "required_in": 6,
+            "retained": true
+          },
+          "required_in_histogram": {
+            "4": 2,
+            "5": 2,
+            "6": 5,
+            "7": 3,
+            "8": 2,
+            "9": 1
+          },
+          "root_call_cpu_mean": 0.0180498828125,
+          "root_call_cpu_median": 0.0137275,
+          "root_call_cpu_total": 4.62077,
+          "root_calls": 256,
+          "root_capped": 0,
+          "root_node_histogram": {
+            "1": 256
+          },
+          "root_outcomes": {
+            "bytes": 16760,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-plant-K24-pattern/block-1-roots.txt",
+            "sha256": "4f2f136e4126911750160789eef2cd7441afd75181bfe6d1b6f62ddf713c7a4d"
+          },
+          "root_rejects": 241,
+          "sites": [
+            82,
+            4,
+            3,
+            2,
+            5,
+            6,
+            76,
+            80
+          ],
+          "survivors": 15
+        },
+        {
+          "block": 2,
+          "carried": 256,
+          "child_cpu_seconds": 238.482792,
+          "common_excluded_sites": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "common_required_sites": [
+            3,
+            4
+          ],
+          "exact_count": true,
+          "frontier": {
+            "bytes": 17260,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-plant-K24-pattern/frontier-2.json",
+            "sha256": "0a646877a9b0aeec4a0a68b13b96cce0ebccbbe10291c3f43f200617d1eb5dea"
+          },
+          "masks": 3840,
+          "newly_forced_in_histogram": {
+            "0": 1215,
+            "1": 1065,
+            "2": 863
+          },
+          "newly_forced_out_histogram": {
+            "0": 3143
+          },
+          "parent_or_cardinality_rejects": 513,
+          "planted_state": {
+            "newly_forced_in": 0,
+            "possible_in": 65,
+            "required_in": 7,
+            "retained": false
+          },
+          "required_in_histogram": {
+            "4": 2,
+            "5": 12,
+            "6": 37,
+            "7": 86,
+            "8": 177,
+            "9": 331,
+            "10": 526,
+            "11": 650,
+            "12": 598,
+            "13": 424,
+            "14": 259,
+            "15": 41
+          },
+          "root_call_cpu_mean": 0.07099289269612263,
+          "root_call_cpu_median": 0.055126,
+          "root_call_cpu_total": 236.193354,
+          "root_calls": 3327,
+          "root_capped": 0,
+          "root_node_histogram": {
+            "1": 3327
+          },
+          "root_outcomes": {
+            "bytes": 373085,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-plant-K24-pattern/block-2-roots.txt",
+            "sha256": "701f43b35a5ac51709c2325b33a42e3f2014a011b63720fc1f55d1487d163881"
+          },
+          "root_rejects": 184,
+          "sites": [
+            77,
+            22,
+            63,
+            62,
+            24,
+            61,
+            23,
+            26
+          ],
+          "survivors": 3143
+        }
+      ],
+      "cpu_seconds": 243.273485,
+      "guard_checker_forks": 5,
+      "input": {
+        "bytes": 23827,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-plant-K24-pattern/input.json",
+        "sha256": "de8069e08cc92e6b0121df599d5db32139f57b6f0e5d971de428829a52671ba4"
+      },
+      "keys": 0,
+      "language": "EN",
+      "origin": "Step 1950 synthetic practice text",
+      "rank": {
+        "bytes": 1660,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-plant-K24-pattern/rank.json",
+        "sha256": "3cea83d4a340d75b667ec149f3e3e3ac43ad881a47b7ba80e1c041c4ef08069b"
+      },
+      "read": false,
+      "status": "FRONTIER_CAP",
+      "terminal_reads": [],
+      "wire": {
+        "bytes": 59050,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-plant-K24-pattern/input.txt",
+        "sha256": "0f8a42e72aa947ee3a06eab97797f34251989c73e2fdee504870a66b6cabcbda"
+      },
+      "witnesses": []
+    },
+    "EN1-shuffle-K24-pattern": {
+      "blocks": [
+        {
+          "block": 1,
+          "carried": 0,
+          "child_cpu_seconds": 2.6348859999999945,
+          "common_excluded_sites": [],
+          "common_required_sites": [],
+          "exact_count": true,
+          "frontier": {
+            "bytes": 3,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-shuffle-K24-pattern/frontier-1.json",
+            "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+          },
+          "masks": 256,
+          "newly_forced_in_histogram": {},
+          "newly_forced_out_histogram": {},
+          "parent_or_cardinality_rejects": 0,
+          "planted_state": null,
+          "required_in_histogram": {},
+          "root_call_cpu_mean": 0.009854953125,
+          "root_call_cpu_median": 0.0110315,
+          "root_call_cpu_total": 2.522868,
+          "root_calls": 256,
+          "root_capped": 0,
+          "root_node_histogram": {
+            "1": 256
+          },
+          "root_outcomes": {
+            "bytes": 11935,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-shuffle-K24-pattern/block-1-roots.txt",
+            "sha256": "f30595e002626c0ab1a80c12dc5941eaf43fe99f6f0f6726c76fd86a84969133"
+          },
+          "root_rejects": 256,
+          "sites": [
+            82,
+            4,
+            3,
+            5,
+            2,
+            6,
+            7,
+            1
+          ],
+          "survivors": 0
+        },
+        {
+          "block": 2,
+          "carried": 0,
+          "child_cpu_seconds": 0.0,
+          "common_excluded_sites": [],
+          "common_required_sites": [],
+          "exact_count": true,
+          "frontier": {
+            "bytes": 3,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-shuffle-K24-pattern/frontier-2.json",
+            "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+          },
+          "masks": 0,
+          "newly_forced_in_histogram": {},
+          "newly_forced_out_histogram": {},
+          "parent_or_cardinality_rejects": 0,
+          "planted_state": null,
+          "required_in_histogram": {},
+          "root_call_cpu_mean": null,
+          "root_call_cpu_median": null,
+          "root_call_cpu_total": 0,
+          "root_calls": 0,
+          "root_capped": 0,
+          "root_node_histogram": {},
+          "root_outcomes": {
+            "bytes": 0,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-shuffle-K24-pattern/block-2-roots.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "root_rejects": 0,
+          "sites": [
+            76,
+            11,
+            79,
+            77,
+            80,
+            66,
+            65,
+            64
+          ],
+          "survivors": 0
+        }
+      ],
+      "cpu_seconds": 2.6348859999999945,
+      "guard_checker_forks": 5,
+      "input": {
+        "bytes": 23826,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-shuffle-K24-pattern/input.json",
+        "sha256": "b18fdc4dc3fd52fb6aa293d640b2f56fed8ecb9d3cb6ccc900cbb9b002199975"
+      },
+      "keys": 0,
+      "language": "EN",
+      "origin": "Step 1950 synthetic practice text",
+      "rank": {
+        "bytes": 1660,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-shuffle-K24-pattern/rank.json",
+        "sha256": "6ddbc09748ab32848254bf27b599a434e1215d1d8783908961fadaf81991e5c8"
+      },
+      "read": false,
+      "shuffle_attempts": [
+        1,
+        6,
+        4,
+        3,
+        5,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "PREFIX",
+      "terminal_reads": [],
+      "wire": {
+        "bytes": 59070,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/EN1-shuffle-K24-pattern/input.txt",
+        "sha256": "c56670f0b223a5ed1fb9392a3bb1b8571b9b1b1196f9d5e482a60d61209bb9e0"
+      },
+      "witnesses": []
+    },
+    "FI1-plant-K24-pattern": {
+      "blocks": [
+        {
+          "block": 1,
+          "carried": 1,
+          "child_cpu_seconds": 4.495294999999999,
+          "common_excluded_sites": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            80,
+            81
+          ],
+          "common_required_sites": [
+            10,
+            82
+          ],
+          "exact_count": true,
+          "frontier": {
+            "bytes": 73,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/FI1-plant-K24-pattern/frontier-1.json",
+            "sha256": "f67aed180eb4708f264e61206799505bc9ed6186e8ef468f479da9e6632fd1ed"
+          },
+          "masks": 256,
+          "newly_forced_in_histogram": {
+            "1": 1
+          },
+          "newly_forced_out_histogram": {
+            "9": 1
+          },
+          "parent_or_cardinality_rejects": 0,
+          "planted_state": {
+            "newly_forced_in": 1,
+            "possible_in": 67,
+            "required_in": 2,
+            "retained": true
+          },
+          "required_in_histogram": {
+            "2": 1
+          },
+          "root_call_cpu_mean": 0.01732162109375,
+          "root_call_cpu_median": 0.0179245,
+          "root_call_cpu_total": 4.434335,
+          "root_calls": 256,
+          "root_capped": 0,
+          "root_node_histogram": {
+            "1": 256
+          },
+          "root_outcomes": {
+            "bytes": 14829,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/FI1-plant-K24-pattern/block-1-roots.txt",
+            "sha256": "68ce2d72c51c1581a44f611e076342039b4c52f02d76580e19bc3193d450c6fc"
+          },
+          "root_rejects": 255,
+          "sites": [
+            7,
+            82,
+            4,
+            6,
+            0,
+            80,
+            1,
+            2
+          ],
+          "survivors": 1
+        },
+        {
+          "block": 2,
+          "carried": 48,
+          "child_cpu_seconds": 3.95849400000003,
+          "common_excluded_sites": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            80,
+            81
+          ],
+          "common_required_sites": [
+            10,
+            82
+          ],
+          "exact_count": true,
+          "frontier": {
+            "bytes": 3363,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/FI1-plant-K24-pattern/frontier-2.json",
+            "sha256": "8cfc00810a3a7a1dc945cf3616b393ed2631427d6acc7386f90f9c2445ce964c"
+          },
+          "masks": 256,
+          "newly_forced_in_histogram": {
+            "1": 48
+          },
+          "newly_forced_out_histogram": {
+            "0": 32,
+            "4": 16
+          },
+          "parent_or_cardinality_rejects": 192,
+          "planted_state": {
+            "newly_forced_in": 1,
+            "possible_in": 58,
+            "required_in": 4,
+            "retained": true
+          },
+          "required_in_histogram": {
+            "4": 2,
+            "5": 9,
+            "6": 16,
+            "7": 14,
+            "8": 6,
+            "9": 1
+          },
+          "root_call_cpu_mean": 0.061467015624999996,
+          "root_call_cpu_median": 0.056832499999999994,
+          "root_call_cpu_total": 3.9338889999999997,
+          "root_calls": 64,
+          "root_capped": 0,
+          "root_node_histogram": {
+            "1": 64
+          },
+          "root_outcomes": {
+            "bytes": 6733,
+            "path": "results/guardsupport_1989_20261128/generated/pilot/FI1-plant-K24-pattern/block-2-roots.txt",
+            "sha256": "d0f5bc1f7c2f090627c767fd8e77b2086f27377992f5cfdea02b3c04ec863839"
+          },
+          "root_rejects": 16,
+          "sites": [
+            3,
+            75,
+            9,
+            69,
+            77,
+            74,
+            72,
+            78
+          ],
+          "survivors": 48
+        }
+      ],
+      "cpu_seconds": 8.453789000000029,
+      "guard_checker_forks": 5,
+      "input": {
+        "bytes": 23830,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/FI1-plant-K24-pattern/input.json",
+        "sha256": "6754b3c29fa4b058ccd971fe6e807629a240a380aa02be8c1114e423ed8c6f82"
+      },
+      "keys": 0,
+      "language": "FI",
+      "origin": "Step 1950 synthetic practice text",
+      "rank": {
+        "bytes": 1660,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/FI1-plant-K24-pattern/rank.json",
+        "sha256": "59c910b9cfe8152607758ea45f63d2f173cabfddddde1b518fca75e019b1a2ce"
+      },
+      "read": false,
+      "status": "PREFIX",
+      "terminal_reads": [],
+      "wire": {
+        "bytes": 59268,
+        "path": "results/guardsupport_1989_20261128/generated/pilot/FI1-plant-K24-pattern/input.txt",
+        "sha256": "6ed272d41313f93ecdbc7b6860306bb2b12c7e00e471ce35f91ff55ef378dbdb"
+      },
+      "witnesses": []
+    }
+  },
+  "checkpoint": {
+    "awake_clock": 1367366.596593583,
+    "elapsed_awake": 742.033,
+    "free_bytes": 117145600000,
+    "utc": "2026-11-28T05:40:55.035+00:00"
+  },
+  "controls_keyless": true,
+  "freeze_commit": "d88fdc96b1cc70cba2dd845cd5ff5a237c956784",
+  "qualifying_decks": [
+    "FI1"
+  ],
+  "status": "GATE_PASS"
+}
