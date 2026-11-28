@@ -1,0 +1,182 @@
+{
+  "archived_sources": [
+    {
+      "bytes": 10344,
+      "path": "results/windowjoin_1969_20261128/generated/7a33c9c97/jl1966_model.py",
+      "sha256": "27e66757b6d4354619f55b60d8e83597f86521d161bfa4da4bc96901fbfd9210"
+    },
+    {
+      "bytes": 2351,
+      "path": "results/windowjoin_1969_20261128/generated/7a33c9c97/jl1966_worker.py",
+      "sha256": "495ffe75b50fddef7c07ef31bd27f076f00ab5109334365dc6b0549876886192"
+    },
+    {
+      "bytes": 1314,
+      "path": "results/windowjoin_1969_20261128/generated/7a33c9c97/jl1966_limit.c",
+      "sha256": "ed7f0bf035fc489451855b04021bb03ca7ef0265771c4896214e058999a5b9d6"
+    },
+    {
+      "bytes": 2649,
+      "path": "results/windowjoin_1969_20261128/generated/7a33c9c97/sh1723_limit.c",
+      "sha256": "54aada6f269062b44661fd49825e23921050655d854188d50e38e68a154064d7"
+    }
+  ],
+  "awake_seconds": 241.76,
+  "base": "7a33c9c97",
+  "case": {
+    "beyond_crib_characters": 703,
+    "beyond_crib_correct_characters": 703,
+    "beyond_crib_correct_letters": 24,
+    "beyond_crib_distinct_letters": 24,
+    "budget_cpu_seconds": 900,
+    "certified_differences": 0,
+    "correct_characters": 1027,
+    "exact_key": true,
+    "input": {
+      "bytes": 13537,
+      "path": "results/windowjoin_1969_20261128/generated/archive-replay/input.json",
+      "sha256": "2011bb343aa670b5b7f24f528a9099aed843fdab9856bbf31f633ae68f2588a3"
+    },
+    "naming_map": {
+      "0": 14,
+      "1": 4,
+      "2": 12,
+      "3": 17,
+      "4": 24,
+      "5": 19,
+      "6": 7,
+      "7": 0,
+      "8": 1,
+      "9": 21,
+      "10": 22,
+      "11": 3,
+      "12": 18,
+      "13": 5,
+      "14": 20,
+      "15": 10,
+      "16": 13,
+      "17": 2,
+      "18": 15,
+      "19": 8,
+      "20": 6,
+      "21": 9,
+      "22": 16,
+      "23": 11,
+      "24": 25,
+      "25": 23,
+      "26": 26
+    },
+    "process": {
+      "awake_seconds": 168.670086,
+      "finish_utc": "2026-11-27T23:54:16.987+00:00",
+      "launch_utc": "2026-11-27T23:51:28.317+00:00",
+      "peak_rss_bytes": 2852700160,
+      "peak_sampled_threads": 1,
+      "preexec_cpu_ceiling": 900,
+      "process_cpu_seconds": 163.390561,
+      "reaped": true,
+      "returncode": 0,
+      "stdout": {
+        "bytes": 65,
+        "path": "results/windowjoin_1969_20261128/generated/archive-replay/worker.log",
+        "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+      },
+      "watchdog": null
+    },
+    "progress": {
+      "build_cpu_seconds": 7.496811,
+      "rejected_relaxations": 11,
+      "search_cpu_seconds": 153.542534,
+      "shape": {
+        "absent_letters": [
+          24,
+          25
+        ],
+        "active_horizon": 136,
+        "cells": 918,
+        "clauses": 6579619,
+        "crib_move_pairs": 6172,
+        "engine": "jc1966-v2",
+        "grounded_optional_arc_cells": 247636,
+        "grounded_optional_arcs": 6090,
+        "known_cells": 215,
+        "known_space_edges": 40,
+        "reader_domains": [
+          1,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          1,
+          79,
+          79,
+          79,
+          1,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          1
+        ],
+        "transitions": 734,
+        "variables": 569079,
+        "warm_horizons": [
+          {
+            "cpu_seconds": 42.807856,
+            "horizon": 36,
+            "status": "PREFIX_CAP"
+          },
+          {
+            "cpu_seconds": 44.96359,
+            "horizon": 48,
+            "status": "PREFIX_CAP"
+          },
+          {
+            "cpu_seconds": 39.938984,
+            "horizon": 68,
+            "status": "PREFIX_KEY"
+          }
+        ]
+      },
+      "solver": {
+        "conflicts": 69673,
+        "decisions": 1630301,
+        "propagations": 201075637,
+        "restarts": 3138
+      },
+      "status": "KEY",
+      "utc": "2026-11-27T23:54:16.626+00:00"
+    },
+    "read": true,
+    "reencrypted_messages": 9,
+    "status": "KEY",
+    "total_characters": 1027,
+    "unnamed_characters": 2,
+    "unnamed_letters": 2,
+    "unnamed_letters_used": 2,
+    "witness_count": 1,
+    "witnesses": {
+      "bytes": 13997,
+      "path": "results/windowjoin_1969_20261128/generated/archive-replay/witnesses.json",
+      "sha256": "3af564a131cc0ac188bf42f6a82cd16e6e4c9c7b09db3d45def3c1e92e742263"
+    }
+  },
+  "hashes": {
+    "input": true,
+    "witnesses": true
+  },
+  "sources_verified": 36,
+  "utc": "2026-11-27T23:54:17.760+00:00"
+}
