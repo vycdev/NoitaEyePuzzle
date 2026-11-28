@@ -1,0 +1,32 @@
+{
+  "awake_s": 473.031,
+  "block": 8,
+  "controls": {
+    "W4": "fi1",
+    "shuffle": "en1"
+  },
+  "cpu_budget": {
+    "dfs_each": 300,
+    "each_leaf": 191,
+    "full_per_sheet": 1800,
+    "guide_total": 2500
+  },
+  "dfs_rule": "Single-cell depth-first search from ciphertext-only root, order by next-bit hazard. Probe both children, stack only proven viable siblings, inherit feasible reader sites.",
+  "free_disk_bytes": 102809600000,
+  "gate": "At least 3 of 4 with true path, projected <=1800 CPU s and DFS depth >=50%.",
+  "method": "Prior-weighted sampling without replacement.",
+  "minimum_depth": "ceil(percent*cells/100)",
+  "move_ablation": "EN2 at 50%, 2014 12-card-overlap move and phase-only.",
+  "percent_depths": [
+    10,
+    25,
+    50,
+    75,
+    100
+  ],
+  "product_rule": "Exact survival of all continuations at five measured points and root eight. Interpolate local survival fractions and probe costs by depth at the other windows. Multiply expected survivors across successive blocks. Add 191 CPU s per predicted leaf. This conditions on the true parent.",
+  "status": "DECLARED",
+  "utc": "2026-11-28T16:18:22.033+00:00",
+  "worker_limit": 2,
+  "wrong_sample_per_point": 200
+}

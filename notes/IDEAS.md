@@ -1,3 +1,20 @@
+## Daily summary on November 28, 2026 UTC for step 2021
+
+We tested whether the reader bank could find the spaces in four practice sheets when it was told the card move used at a space.
+All four real schedules survived, but many wrong guesses were still possible through the first quarter.
+The bank ruled out nearly all sampled wrong guesses by halfway, and the phase rule ruled out none of those sampled guesses.
+The four capped searches reached between 46 and 80 percent of the schedule and reached no complete schedule.
+The pilot missed its budget target and produced no readable text, so the next test is to use the matching passages to reject early guesses.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2021 prefix soundness / 1 | The bank and phase clause preserve every true prefix in shared clock order. | Replay the archived English 2 ceiling and a wrong schedule, check 384 planted toy keys, and compare the tree with flat enumeration on 12 toys. | **PASS.** All 6,947 planted prefixes survived. Both enumerations retained 337 schedules, including all 331 legal ones. [Intake](../results/banktree_2021_20261128/STAGE0.json) |
+| 2021 bank-pruned space search / 1 | The reader bank and phase rules can replace supplied space decisions within the move-supplied budget. | Test 200 wrong continuations at each of five depths in four plants and two controls, then search each plant from the root for 300 CPU seconds. | **G1 failed, 0/4.** All four truths survived, halfway rejection was 96.5–100%, and projected schedule counts were 10^33.8–10^43.0. Root DFS reached halfway on 3/4. [Report](BANKTREE_20261128.md) |
+
+| Date | Step | Solver | Supplied | Withheld | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2021 | bt2021 clock-ordered tree and ds2017 reader-bank probe | Separator16 move | Starting deck, space schedule and reader sites | 0 | G1 failed. 0 complete schedules in capped root DFS and no downstream read or control replay. | Four 300-CPU-second searches and 1,225.465 native CPU seconds total. Downstream cap was 1,800 CPU s per sheet. [Tracked row](../results/banktree_2021_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 2017
 
 We gave the program the card move it uses at spaces and tested how many opening spaces it needed to recover the starting deck.

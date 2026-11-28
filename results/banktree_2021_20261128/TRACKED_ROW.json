@@ -1,0 +1,86 @@
+{
+  "budget": {
+    "dfs_cpu_s_each": 300,
+    "downstream_cpu_s_per_sheet": 1800,
+    "pilot_native_cpu_s": 1225.46525,
+    "projected_cpu_s_per_leaf": 191,
+    "workers_max": 2
+  },
+  "family": "Separator16",
+  "known_letters": 0,
+  "pilot_reference_schedule_used_only_for_local_rejection_curves": true,
+  "result": {
+    "capped_dfs": {
+      "en1": {
+        "bank_rejected": 271428,
+        "capped": true,
+        "cpu_s": 300.000448,
+        "depth_fraction": 0.8,
+        "entered": 271555,
+        "leaves": 0,
+        "live_frontier": 127,
+        "max_depth": 184,
+        "phase_rejected": 0,
+        "total_depth": 230
+      },
+      "en2": {
+        "bank_rejected": 166239,
+        "capped": true,
+        "cpu_s": 300.000143,
+        "depth_fraction": 0.46396396396396394,
+        "entered": 166364,
+        "leaves": 0,
+        "live_frontier": 125,
+        "max_depth": 206,
+        "phase_rejected": 0,
+        "total_depth": 444
+      },
+      "fi1": {
+        "bank_rejected": 268626,
+        "capped": true,
+        "cpu_s": 300.000844,
+        "depth_fraction": 0.517426273458445,
+        "entered": 268734,
+        "leaves": 0,
+        "live_frontier": 108,
+        "max_depth": 193,
+        "phase_rejected": 0,
+        "total_depth": 373
+      },
+      "fi2": {
+        "bank_rejected": 238562,
+        "capped": true,
+        "cpu_s": 300.000737,
+        "depth_fraction": 0.6596385542168675,
+        "entered": 238690,
+        "leaves": 0,
+        "live_frontier": 128,
+        "max_depth": 219,
+        "phase_rejected": 0,
+        "total_depth": 332
+      }
+    },
+    "complete_dfs_schedules": 0,
+    "controls_replayed": 0,
+    "g1": "FAIL",
+    "log10_projected_leaves": [
+      33.84024188075639,
+      42.964518562937336
+    ],
+    "new_decks_from_root": 0,
+    "planted_paths": "4/4",
+    "qualify": "0/4",
+    "reads": 0
+  },
+  "solver": "bt2021 using the exact ds2017 bank probe and projected 2016 phase clauses",
+  "step": 2021,
+  "supplied": [
+    "16-card space move"
+  ],
+  "withheld": [
+    "starting deck",
+    "space schedule",
+    "reader sites",
+    "letter names"
+  ]
+}
