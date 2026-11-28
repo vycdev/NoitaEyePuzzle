@@ -1,0 +1,102 @@
+{
+  "answer_commitments": {
+    "price-en1": "d7e6ef0631f7599341128216b59ed1a170518694af776e6ea996d67fac6bdf85",
+    "price-en2": "1826d118662f3d6beba12e220f93a2cd0c14ddf40baf82e88cc48fabc989d4f1",
+    "price-fi1": "d8bc08736e4848555a681f904f0db810d38f3f24b8e795e4a7c71a266c16c89a",
+    "price-fi2": "9223afe11e417036a625fed20ca9c3e65d8be01c0f259addcdbaf7434baa59e6"
+  },
+  "answer_hash_serialization": "Python ordered repr",
+  "awake_s": 459.26693054195493,
+  "controls": {
+    "en-shuffle": {
+      "family": "shuffle",
+      "parent": "price-en1",
+      "per_body_counts": true,
+      "seed": 12837792938841011653,
+      "shuffle_attempts": [
+        2,
+        4,
+        2,
+        2,
+        14,
+        3,
+        3,
+        9,
+        2
+      ]
+    },
+    "en-wrong12": {
+      "family": "wrong12",
+      "parent": "price-en1",
+      "seed": 12608517805641640315,
+      "shared_active_arrows": 12
+    },
+    "fi-shuffle": {
+      "family": "shuffle",
+      "parent": "price-fi1",
+      "per_body_counts": true,
+      "seed": 3662098453792916848,
+      "shuffle_attempts": [
+        1,
+        2,
+        2,
+        2,
+        5,
+        4,
+        3,
+        2,
+        4
+      ]
+    },
+    "fi-wrong12": {
+      "family": "wrong12",
+      "parent": "price-fi1",
+      "seed": 9295908048201419072,
+      "shared_active_arrows": 12
+    }
+  },
+  "packets": {
+    "en-shuffle": {
+      "bytes": 10966,
+      "path": "results/deckanneal_2046_20261128/generated/P/case-04.json",
+      "sha256": "597153750d39bb33de22e79168376c74659d01b196259e2614c581fa7e52f8eb"
+    },
+    "en-wrong12": {
+      "bytes": 10966,
+      "path": "results/deckanneal_2046_20261128/generated/P/case-05.json",
+      "sha256": "f3892f2c549de953448e67e63a52f032cb04ff1caad90b3599c179866a1fac8a"
+    },
+    "fi-shuffle": {
+      "bytes": 10989,
+      "path": "results/deckanneal_2046_20261128/generated/P/case-06.json",
+      "sha256": "d1b2deb5f5736a1ffe8ff44912b478b1bc28c8ff7b72ac7d05d3bd2634718b3e"
+    },
+    "fi-wrong12": {
+      "bytes": 10989,
+      "path": "results/deckanneal_2046_20261128/generated/P/case-07.json",
+      "sha256": "91e4da46f916ee75d1118f4accb9df06e1360f734d048a075f14dfd7a99a194c"
+    },
+    "price-en1": {
+      "bytes": 10966,
+      "path": "results/deckanneal_2046_20261128/generated/P/case-00.json",
+      "sha256": "1f9fbd3f3a9d1f3fa273e8beb29222de7104622e140e19d3dfbae6b3a318566d"
+    },
+    "price-en2": {
+      "bytes": 11001,
+      "path": "results/deckanneal_2046_20261128/generated/P/case-01.json",
+      "sha256": "86f7307b5b475e16cd9ec87369264cd9380a7edcfb033d82c03a47aca57bd01b"
+    },
+    "price-fi1": {
+      "bytes": 10989,
+      "path": "results/deckanneal_2046_20261128/generated/P/case-02.json",
+      "sha256": "f222a005eeb311dd895bb266a430734c1b1adecb68364c860a00022eacf45b56"
+    },
+    "price-fi2": {
+      "bytes": 10991,
+      "path": "results/deckanneal_2046_20261128/generated/P/case-03.json",
+      "sha256": "75f46c541c5cdb5a1ea1e385a21efd02a2b5452ec10698d8680ffba8544f6c65"
+    }
+  },
+  "status": "READY",
+  "utc": "2026-11-28T22:20:36.264+00:00"
+}

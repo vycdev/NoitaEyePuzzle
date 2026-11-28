@@ -1,0 +1,103 @@
+{
+  "annealer": "Uniform random start each 30 process-CPU seconds. Metropolis at geometric temperature 8 to 0.15 per epoch (shorten the last epoch to the cap). 70% uniform transposition, 20% uniform oriented 3-cycle, 10% reversal of a non-wrapping uniformly located segment with a uniformly drawn length 3\u20139. Retain first lowest S and stop at the first S=0 or CPU/awake cap.",
+  "awake_s": 458.7189664589241,
+  "base": {
+    "bytes": 4501,
+    "path": "results/deckanneal_2046_20261128/FREEZE.json",
+    "sha256": "01f050887a4a8093702ebd478307520c793dc4b1dd87647b73a19bc7170e7eb5"
+  },
+  "build": {
+    "binary": {
+      "bytes": 53776,
+      "path": "results/deckanneal_2046_20261128/generated/da2046-v1.dylib",
+      "sha256": "10cd6661fa771601ecfa409b333d798d4299da9bec042271079a7a2fa47da256"
+    },
+    "command": [
+      "clang++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-dynamiclib",
+      "scripts/da2046_v1.cpp",
+      "-o",
+      "results/deckanneal_2046_20261128/generated/da2046-v1.dylib"
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)"
+  },
+  "control_seeds": {
+    "en-shuffle": 12837792938841011653,
+    "en-wrong12": 12608517805641640315,
+    "fi-shuffle": 3662098453792916848,
+    "fi-wrong12": 9295908048201419072
+  },
+  "controls": {
+    "en-shuffle": [
+      "shuffle",
+      "price-en1"
+    ],
+    "en-wrong12": [
+      "wrong12",
+      "price-en1"
+    ],
+    "fi-shuffle": [
+      "shuffle",
+      "price-fi1"
+    ],
+    "fi-wrong12": [
+      "wrong12",
+      "price-fi1"
+    ]
+  },
+  "cpu_budget": 300,
+  "deck_class": "Raw transposition distance to truth. Exact class allows only rotation symmetries of the supplied move and any assignment of unused glyphs. S=0 and independent re-encryption are also required.",
+  "files": [
+    {
+      "bytes": 13270,
+      "path": "scripts/da2046_search.py",
+      "sha256": "050f70a73637052fcdd064965afbfc00caee913d042ab6f307bf21e005ae3305"
+    },
+    {
+      "bytes": 9209,
+      "path": "scripts/db2043_cases.py",
+      "sha256": "b5b7253f1950587047c06380d35c956c842884c35b08204fe7f15b8772666ad0"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    }
+  ],
+  "plants": [
+    "price-en1",
+    "price-en2",
+    "price-fi1",
+    "price-fi2"
+  ],
+  "prior_gate": {
+    "bytes": 15711,
+    "path": "results/deckanneal_2046_20261128/LANDSCAPE.json",
+    "sha256": "3437890d302a4e9c53325c9ed84f4cd85c8b75bb447e79006727851e74443ff7"
+  },
+  "search_seeds": {
+    "en-shuffle": 7640521120030037735,
+    "en-wrong12": 1670252657686301675,
+    "fi-shuffle": 10280723478642640853,
+    "fi-wrong12": 10041970043319802462,
+    "price-en1": 5066538134967740701,
+    "price-en2": 12908414384845477819,
+    "price-fi1": 14157102278222346891,
+    "price-fi2": 9941060604507105677
+  },
+  "status": "FROZEN",
+  "success": "At least 2/4 exact class legal, or at least 3/4 strictly below the lowest control score per language and within 16 swaps of the planted deck.",
+  "utc": "2026-11-28T22:20:35.716+00:00",
+  "workers": 2
+}

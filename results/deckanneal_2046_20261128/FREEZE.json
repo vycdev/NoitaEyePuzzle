@@ -1,0 +1,123 @@
+{
+  "awake_s": 348.44382837507874,
+  "build": {
+    "binary": {
+      "bytes": 53776,
+      "path": "results/deckanneal_2046_20261128/generated/da2046-v1.dylib",
+      "sha256": "10cd6661fa771601ecfa409b333d798d4299da9bec042271079a7a2fa47da256"
+    },
+    "command": [
+      "clang++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-dynamiclib",
+      "scripts/da2046_v1.cpp",
+      "-o",
+      "results/deckanneal_2046_20261128/generated/da2046-v1.dylib"
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)"
+  },
+  "files": [
+    {
+      "bytes": 15080,
+      "path": "scripts/da2046_v1.cpp",
+      "sha256": "c79d1b57acc2d68fdb8c702a03d10b44c38c7bc326e958c5d761c042fc4763fe"
+    },
+    {
+      "bytes": 8298,
+      "path": "scripts/da2046_model.py",
+      "sha256": "5b12816eae029e61aaeceab08449c2d9f2c2d386ca1100f6627fd856eb05fc47"
+    },
+    {
+      "bytes": 15385,
+      "path": "scripts/da2046_run.py",
+      "sha256": "aee206e4e6e31101b2032200af53ac26c6a5b1871cbef37c35da012c1b9210d7"
+    },
+    {
+      "bytes": 21513,
+      "path": "scripts/sl2033_run.py",
+      "sha256": "7cb77fb1c61be2789ed4d241854f006d2be22d1594a9dba0e5e4d84988cd6bd2"
+    },
+    {
+      "bytes": 13119,
+      "path": "scripts/sl2033_model.py",
+      "sha256": "ab26f0abf38cc807b974cb4242508e34768c206ca4c22f924c06c261b6fe93cb"
+    },
+    {
+      "bytes": 5344,
+      "path": "scripts/wb2008_model.py",
+      "sha256": "8d3e8eee6b06c5a2f965afd88b82a8e36c6480d2bf29023dbce5ca6eb2abc748"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 5715,
+      "path": "scripts/ws1993_cases.py",
+      "sha256": "916c9a722ad0ae84fa14f3bb2fb315f9a4d5c06a292a285f7f6223334a4a2167"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    }
+  ],
+  "nearest_prior": {
+    "difference": "Separately mutated the separator site and used the step 2008 window/concentration guide. No exact graded bank score minimized over sites or distance-shell test.",
+    "report": {
+      "bytes": 3156,
+      "path": "notes/MOVEDECK_20261128.md",
+      "sha256": "91f29976f6baae53be446efba41dd616132ae9fff37af466d3db59d0af1f2ee2"
+    },
+    "step": 2014
+  },
+  "pilot": {
+    "cascade": "Count physical body cells with different forced space decisions. Primary at the minimizing separator, secondary holding the planted separator fixed.",
+    "descent": "Any single swap strictly decreasing S and exact transposition distance to the planted reset deck. Test a random order of all within-cycle swap pairs until a witness or exhaustion.",
+    "distances": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "gate": "At least three of four satisfy strict median rise at d=1,2,4,8,16, d=16 median strictly below random fifth percentile, and at least 45/50 descending decks in every shell through d=16.",
+    "random_samples": 200,
+    "rng_seed_base": 20460100,
+    "sheets": [
+      "price-en1",
+      "price-en2",
+      "price-fi1",
+      "price-fi2"
+    ],
+    "shell_samples": 50,
+    "shells": "At each step sample uniformly over transpositions merging two cycles of the relative permutation. This gives exact swap distance, with a declared shell sampling law.",
+    "uniform": "Uniform random permutations. The empirical fifth percentile is the 10th of 200 sorted scores."
+  },
+  "score": "Min over feasible separator sites of out-of-bank ordinary reads under an exact shared cyclic nonadjacent bank, plus one per adjacent space pair, each 21-letter window, and inconsistent opening decision. Equal-prefix decisions are identically tied. Leading and trailing spaces allowed. Lowest separator coordinate breaks score ties.",
+  "solver": "da2046-v1",
+  "stage0": {
+    "bytes": 16874,
+    "path": "results/deckanneal_2046_20261128/STAGE0.json",
+    "sha256": "48378394f574886acf2fe8e25284c523e488e0a2b53335ba61c939fb47852ef3"
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-28T22:18:45.442+00:00"
+}
