@@ -1,0 +1,5 @@
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2000 CIPHERONLY | 1 | A supplied starting deck leaves enough structure to recover Separator16's unknown readers, letter names and space move from glyphs alone. | Freeze a two-language n-gram annealer with a non-adjacent bank, verify eight known-key sheets, and run four blind fixed-deck plants and two matched controls for 600 CPU seconds each. | **CEILING GATE FAILED ON CONTROLS.** 4/4 plants read and replayed exactly with 1,025/1,027 English 1, 1,027/1,027 English 2, 1,024/1,027 Finnish 1 and 1,021/1,027 Finnish 2. All four recovered the space site and full 16-card move. Both controls exceeded their frozen score cutoffs, with 0/2 legal full replays. Deck repair and deck-withheld tests stayed closed. [Report](../CIPHERONLY_20261128.md) |
+
+With the correct starting deck supplied, the method read four synthetic sheets without a crib and reproduced every glyph. Both controls scored above their cutoffs, so the run stopped before testing whether the deck itself could be recovered.
