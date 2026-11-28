@@ -1,0 +1,279 @@
+{
+  "checkpoint": {
+    "awake_clock": 1351179.5801195,
+    "elapsed_awake": 548.931,
+    "free_bytes": 111411200000,
+    "utc": "2026-11-28T01:11:07.935+00:00"
+  },
+  "closeout_reserve_seconds": 180,
+  "controls": {
+    "cpu_seconds": 600,
+    "each": 2,
+    "kinds": [
+      "W4",
+      "L1249",
+      "shuffle",
+      "wrong"
+    ],
+    "rule": "Eight completed runs with zero legal keys within budget. A CPU cap with zero keys counts toward the within-budget result and remains unresolved. An awake stop or any legal key fails the control pass.",
+    "shuffle": "Historical shuffle if it preserves the crib, else use the historical seed and preserve the K-prefix and step 1941's 120 original cells.",
+    "wrong": "Move one space by one cell in every full body. Prefer shifts inside the crib, then across its boundary, then outside for bodies that have no possible shift touching their K cells. Record which bodies change within the crib. Prefer seed-ordered edits compatible with the shared tree."
+  },
+  "cpu_seconds": 1200,
+  "crib": {
+    "beyond": "No crib constraint beyond k.",
+    "full": "All opening equality classes and space; class labels are arbitrary.",
+    "half": "Space plus all occurrences of floor(half) of the observed ordinary classes, sampled by the uniform Python sampler with the SHA-256 seed namespace 19761128. Undisclosed cells allow any ordinary letter.",
+    "space": "Exact opening space positions; every other opening cell allows any ordinary letter.",
+    "tree": "Merge repeated ciphertext prefixes as in step 1965"
+  },
+  "executable": {
+    "bytes": 135672,
+    "path": "results/cribcontent_1976_20261128/generated/cc1976-v1",
+    "sha256": "de7a565147c3837d789789f40d2221106b561fb5d9af8359a85834d239a7617d"
+  },
+  "files": [
+    {
+      "bytes": 61533,
+      "path": "scripts/cc1976_v1.cpp",
+      "sha256": "820f69a9f864ebe7e1326c64c597d417c27163e90df496cb1e9c48a4b72aecc9"
+    },
+    {
+      "bytes": 18295,
+      "path": "scripts/cc1976_run.py",
+      "sha256": "3ea9a11be1227c560a1e5ac5349f7ae4da370ebaade864d0b9888c7d3e714e07"
+    },
+    {
+      "bytes": 11673,
+      "path": "scripts/cc1976_toys.py",
+      "sha256": "32042651090ff6fc03123d68b9db5b80ad18534f108cde9a20625c08f0b0d03f"
+    },
+    {
+      "bytes": 15627,
+      "path": "scripts/cc1976_followup.py",
+      "sha256": "1511a423cc11c2ba0e6d78f4c0664468526c991bec8b0aa1f57e37abbedaa78b"
+    },
+    {
+      "bytes": 56531,
+      "path": "scripts/sf1965_v1.cpp",
+      "sha256": "3485c2e946f0d6bcc7d1188a26b960066f08f68a54ebcbc37c72b42a8fb8ec69"
+    },
+    {
+      "bytes": 20390,
+      "path": "scripts/sf1965_run.py",
+      "sha256": "55c128ff2573e457307288eb0a15bbf50654714d572dcde475449edf6e1e72c6"
+    },
+    {
+      "bytes": 11095,
+      "path": "scripts/sf1965_toys.py",
+      "sha256": "a1dfa97b3ecede488a63f1ea258affb716c00cbdc013f6d4d288a79c6eb1d9b1"
+    },
+    {
+      "bytes": 18016,
+      "path": "scripts/bc1958_run.py",
+      "sha256": "72a61802766ce079055485b080b4b0aa6d467b82cdc73958cca25685281391a3"
+    },
+    {
+      "bytes": 15215,
+      "path": "scripts/bi1954_run.py",
+      "sha256": "17859e2ea1dd71f6d04749156489e94f04827e08815aa913bebb4d6be0292db0"
+    },
+    {
+      "bytes": 18201,
+      "path": "scripts/sh1950_run.py",
+      "sha256": "e3ecd50cffaa73aed58f90d4b32b5540d77c14e349e0238fc071c9bb24d7b070"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 10661,
+      "path": "scripts/ra1941_intake.py",
+      "sha256": "0cab0938c8b61a6b8342eced050cae8150c9f72a90489d260abf845600e6c5dc"
+    },
+    {
+      "bytes": 2868,
+      "path": "scripts/ra1941_sources.py",
+      "sha256": "5fc4f46a56cb7dc90eeff15a44c8d3647328b97ee064b5b407ddfce3d1f970c5"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 23645,
+      "path": "results/sitehit_1950_20261127/STAGE0.json",
+      "sha256": "66d5954a04ad9cade365aef874e2acc20b6cb956b04fa7b51b3322cb28e84660"
+    },
+    {
+      "bytes": 7998,
+      "path": "results/recoverafter_1941_20261127/PRACTICE_FREEZE.json",
+      "sha256": "3c78f65a49bd7a4c5c2d8001263b31d9a9f58a0a2e2dca71125b8b47b682cfcc"
+    },
+    {
+      "bytes": 1520,
+      "path": "results/cribcontent_1976_20261128/STAGE0.json",
+      "sha256": "f08493c364df18d323fdb8dc5ac8789c5604211ab7f3258775f8fad91a28486e"
+    },
+    {
+      "bytes": 122078,
+      "path": "results/cribcontent_1976_20261128/STAGE1.json",
+      "sha256": "734d58e3889ca2e5211e089b50700ff8595fd1b059474a540a8f8dc2ea0a9cda"
+    },
+    {
+      "bytes": 452746,
+      "path": "results/sitehit_1950_20261127/generated/pg71463.txt",
+      "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+    },
+    {
+      "bytes": 41810,
+      "path": "results/sitehit_1950_20261127/generated/pg79786.txt",
+      "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+    },
+    {
+      "bytes": 67291,
+      "path": "results/sitehit_1950_20261127/generated/pg75321.txt",
+      "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+    },
+    {
+      "bytes": 153998,
+      "path": "results/sitehit_1950_20261127/generated/pg73321.txt",
+      "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+    },
+    {
+      "bytes": 11613,
+      "path": "results/sitehit_1950_20261127/generated/EN1-answer.json",
+      "sha256": "b4fad3f4db8888897b10af6c5e7dd159ae615db94d78fd86fa7654ae0dd4b994"
+    },
+    {
+      "bytes": 22504,
+      "path": "results/sitehit_1950_20261127/generated/EN1-plant.json",
+      "sha256": "6d1ac725714ff8338f0da8d56d7daa15f56c0e2340da703d846394920b3f8afe"
+    },
+    {
+      "bytes": 22500,
+      "path": "results/sitehit_1950_20261127/generated/EN1-W4.json",
+      "sha256": "1c88273c4f3f5d6879eaf59e1aec4e6fd607b8c6ca2ff22b398583560718a369"
+    },
+    {
+      "bytes": 22479,
+      "path": "results/sitehit_1950_20261127/generated/EN1-L1249.json",
+      "sha256": "d0973a45ca6b0a9dd528dcdcd28afaf5599f2dc4bcf1b1683da340c1c7f0c05f"
+    },
+    {
+      "bytes": 22504,
+      "path": "results/sitehit_1950_20261127/generated/EN1-shuffle.json",
+      "sha256": "c6c0459b7960b8d38a1727e12fd2da5e2ddbdf9d36154d837af0b0a35f06cde9"
+    },
+    {
+      "bytes": 11588,
+      "path": "results/sitehit_1950_20261127/generated/FI1-answer.json",
+      "sha256": "78aa59da1b4101807076492e2784419624ad6f151616e8d0de580460da8ae9e1"
+    },
+    {
+      "bytes": 22447,
+      "path": "results/sitehit_1950_20261127/generated/FI1-plant.json",
+      "sha256": "2c3b3a06bdd1b7ad48073923633a667f7ea4ca20d6e4689d609e58dbabeb5b84"
+    },
+    {
+      "bytes": 22440,
+      "path": "results/sitehit_1950_20261127/generated/FI1-W4.json",
+      "sha256": "6fbff8a290d2b512e9e08561b081e79a9572f06d55079e78405e3d1fb4d2a831"
+    },
+    {
+      "bytes": 22477,
+      "path": "results/sitehit_1950_20261127/generated/FI1-L1249.json",
+      "sha256": "8d4e7914c631e255679f53d066b8d719c8b2bd8cf3c7302793f51a232d4f2ae5"
+    },
+    {
+      "bytes": 22447,
+      "path": "results/sitehit_1950_20261127/generated/FI1-shuffle.json",
+      "sha256": "4dd8eae65cf8e4df587c4fb065bbb70172d2399daab4bfc271d294aba56e20de"
+    }
+  ],
+  "fresh": {
+    "english": 2,
+    "finnish": 2,
+    "plant_cpu_seconds": 1200,
+    "rule": "After controls pass, push post-freeze seeds before drawing four plants with the corrected step 1941 generator. Three of four reads pass the opened feasibility check. Run and report one matched post-fork shuffle per plant.",
+    "shuffle_cpu_seconds": 600
+  },
+  "key_limit": 0,
+  "ladder": [
+    24,
+    18,
+    12
+  ],
+  "ladder_rule": "C-space at K24, K18 and K12. Descend only when both decks read on the preceding rung. If both K24 pilots fail to read, test C-half at K24 for anatomy only. Follow-up uses the lowest C-space rung with a read, even if only one deck read there.",
+  "launch_floor_bytes": 6442450944,
+  "model": "Separator16",
+  "near": {
+    "cpu_seconds": 240,
+    "edits": [
+      "one shift",
+      "two shifts",
+      "one added",
+      "one removed",
+      "one post-fork pair swap"
+    ],
+    "per_deck": 5,
+    "remaining_awake_seconds": 1800,
+    "rule": "Use seed order and preserve shared-tree consistency. Report every legal witness as a false read and include CPU caps in throughput."
+  },
+  "pass_rule": "Select the first legal key with no language scores. Independently replay all witnesses and use one best ordinary-letter bijection across all nine messages, fixing space and any supplied equality names. A read requires at least 98 percent agreement and legal same-ciphertext replay certifying every residual. Count plaintext patterns under that bijection; report lower bounds for capped searches.",
+  "ranks": "All zero",
+  "solver": "cc1976-v1",
+  "supplied": [
+    "space move"
+  ],
+  "synthetic_only": true,
+  "withheld": [
+    "reader set",
+    "space site",
+    "reset"
+  ],
+  "workers": 2
+}
