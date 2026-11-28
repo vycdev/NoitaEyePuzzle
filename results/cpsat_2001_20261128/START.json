@@ -1,0 +1,295 @@
+{
+  "awake_seconds": 14400,
+  "axes": "Read, advance +1, then apply one 16-support bijection on space only. As in jc1966-v2, allow any distinct reader sites. The generator samples separated sites.",
+  "closeout_reserve": 120,
+  "cutoffs": {
+    "stage2": {
+      "cases": [
+        "fresh-EN1",
+        "fresh-EN2",
+        "fresh-FI1",
+        "fresh-FI2",
+        "1993-EN1-m16",
+        "fresh-EN1-W4",
+        "fresh-EN1-shuffle",
+        "fresh-FI1-W4",
+        "fresh-FI1-shuffle"
+      ],
+      "cpu_seconds": 900,
+      "gate": "3/4 archived dev reads plus zero control keys",
+      "k": 36
+    },
+    "stage3": {
+      "cases": [
+        "fresh-EN1",
+        "fresh-EN2",
+        "fresh-FI1",
+        "fresh-FI2"
+      ],
+      "cpu_seconds": 1800,
+      "gate": "2/4 dev reads",
+      "k": 24
+    },
+    "stage3_info": {
+      "cases": [
+        "fresh-EN1",
+        "fresh-EN2",
+        "fresh-FI1",
+        "fresh-FI2"
+      ],
+      "cpu_seconds": 1800,
+      "k": 30,
+      "trigger": "Run once only if 24-cell gate misses"
+    },
+    "stage4": {
+      "cases": [
+        "EN1a",
+        "EN2a",
+        "FI1a",
+        "FI2a",
+        "EN1b",
+        "EN2b",
+        "FI1b",
+        "FI2b",
+        "EN1a-W4",
+        "EN1a-shuffle",
+        "FI1a-W4",
+        "FI1a-shuffle"
+      ],
+      "cpu_seconds": 1800,
+      "gate": "3/4 exact reads per language and zero control keys",
+      "k": 24,
+      "required_remaining_awake": 9000
+    }
+  },
+  "dev_control_seed": "cp2001-paired-controls-v1",
+  "executable": "/Users/vycdev/eyeloop/venv/bin/python",
+  "extend_beyond_failure": 8,
+  "family": "Separator16, m=16, no supplied key components",
+  "final_lookahead": 24,
+  "fresh_generator": {
+    "book_pins": {
+      "EN1": {
+        "bytes": 452746,
+        "path": "results/movefree_1956_20261127/generated/pg71463.txt",
+        "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+      },
+      "EN2": {
+        "bytes": 41810,
+        "path": "results/movefree_1956_20261127/generated/pg79786.txt",
+        "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+      },
+      "FI1": {
+        "bytes": 67291,
+        "path": "results/movefree_1956_20261127/generated/pg75321.txt",
+        "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+      },
+      "FI2": {
+        "bytes": 153998,
+        "path": "results/movefree_1956_20261127/generated/pg73321.txt",
+        "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+      }
+    },
+    "control_parents": [
+      "EN1a",
+      "FI1a"
+    ],
+    "frame": {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    "plants": [
+      "EN1a",
+      "EN2a",
+      "FI1a",
+      "FI2a",
+      "EN1b",
+      "EN2b",
+      "FI1b",
+      "FI2b"
+    ],
+    "sampler": "Existing middle-half book source, opening tree P, separated bank, Separator16",
+    "source_plan": {
+      "bytes": 7998,
+      "path": "results/recoverafter_1941_20261127/PRACTICE_FREEZE.json",
+      "sha256": "3c78f65a49bd7a4c5c2d8001263b31d9a9f58a0a2e2dca71125b8b47b682cfcc"
+    }
+  },
+  "fresh_seed_policy": "Draw eight independent 128-bit seeds once after the stage-3 gate. Commit and push seeds before generating the decks. Seal all outputs before grading.",
+  "input": {
+    "bytes": 7847,
+    "path": "results/cpsat_2001_20261128/STAGE0.json",
+    "sha256": "13dd37c699987e67889c0c4514deba69edeae7c166aeb3996951a0915f43df74"
+  },
+  "launcher": {
+    "bytes": 33952,
+    "path": "results/cpsat_2001_20261128/generated/cp2001_limit",
+    "sha256": "995002c7484e95a579781d834a153d59b83bdda8be82bdf77908aff305edf366"
+  },
+  "max_workers": 2,
+  "memory_private_bytes": 5368709120,
+  "ortools": "9.15.6755",
+  "ortools_binary": {
+    "bytes": 2310864,
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/ortools/sat/python/cp_model_helper.so",
+    "sha256": "44b60624ddbe134c9ecc0a74778b2ff551bd73e61898d0301a4df7eee185d755"
+  },
+  "parameters": {
+    "cp_model_probing_level": 0,
+    "linearization_level": 0,
+    "log_search_progress": true,
+    "log_to_stdout": false,
+    "num_workers": 1,
+    "random_seed": 2001,
+    "symmetry_level": 0
+  },
+  "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+  "scope": "Synthetic practice only",
+  "scoring": "First full CP candidate only. Require exact physical replay of all nine messages, with one optimum renaming of letters absent from the crib. Development reads require at least 98 percent. Fresh reads require 100 percent.",
+  "source": [
+    {
+      "bytes": 10192,
+      "path": "scripts/cp2001_data.py",
+      "sha256": "2c215bde1b10b47c9f64edde95f73b993760583634fbc74c058ec6781d21182b"
+    },
+    {
+      "bytes": 4137,
+      "path": "scripts/cp2001_fresh.py",
+      "sha256": "a2fe6f52c0cdd2fe7ed471448cd7b16ad364656792f39375698dd9a8fa65366a"
+    },
+    {
+      "bytes": 1314,
+      "path": "scripts/cp2001_limit.c",
+      "sha256": "ed7f0bf035fc489451855b04021bb03ca7ef0265771c4896214e058999a5b9d6"
+    },
+    {
+      "bytes": 11756,
+      "path": "scripts/cp2001_model.py",
+      "sha256": "e1369f9c2076bad457f10f0441c349b491fb3612825ab218dad45c9c979b6010"
+    },
+    {
+      "bytes": 11161,
+      "path": "scripts/cp2001_oracle.py",
+      "sha256": "a9c5129b0f5d193d50534ed5ad4fd7d4fff091e670ae377869fa55bd9035b976"
+    },
+    {
+      "bytes": 16167,
+      "path": "scripts/cp2001_run.py",
+      "sha256": "4ae1789cca3bb9b8bc76f00a6303369cb55d35e4d5e5577c675506bae92cf28f"
+    },
+    {
+      "bytes": 3483,
+      "path": "scripts/cp2001_worker.py",
+      "sha256": "6dd0187791169729cb69680416c93f2c268b7a176c807080b2923bf7a55a98b5"
+    },
+    {
+      "bytes": 2649,
+      "path": "scripts/sh1723_limit.c",
+      "sha256": "54aada6f269062b44661fd49825e23921050655d854188d50e38e68a154064d7"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    }
+  ],
+  "start_clock": {
+    "hard_awake_seconds": 14400,
+    "initial_free_bytes": 117145600000,
+    "meter": "macOS CLOCK_UPTIME_RAW",
+    "start_awake": 1377543.514047916,
+    "start_utc": "2026-11-28T08:30:32+00:00"
+  },
+  "symmetry": "Rotate space site to zero, index known letters by first crib occurrence, and order absent labels by reader position.",
+  "toy_layouts": [
+    [
+      4,
+      2,
+      2
+    ],
+    [
+      4,
+      3,
+      3
+    ],
+    [
+      5,
+      3,
+      2
+    ],
+    [
+      5,
+      3,
+      3
+    ],
+    [
+      5,
+      4,
+      4
+    ],
+    [
+      6,
+      3,
+      2
+    ],
+    [
+      6,
+      4,
+      3
+    ],
+    [
+      7,
+      4,
+      2
+    ]
+  ],
+  "toy_seed": 200300,
+  "version": "cp2001-v1",
+  "warm_lookaheads_wall_seconds": [
+    [
+      0,
+      45
+    ],
+    [
+      12,
+      90
+    ]
+  ],
+  "workers_per_case": 1
+}
