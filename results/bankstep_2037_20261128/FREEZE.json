@@ -1,0 +1,613 @@
+{
+  "step": 2037,
+  "version": "bs2037-v1",
+  "frozen_utc": "2026-11-28T20:59:03.591+00:00",
+  "awake_budget_seconds": 9000,
+  "workers": 1,
+  "ledger_check": {
+    "paths": [
+      "notes/IDEAS.md",
+      "data/research-map.json",
+      "notes/EYE_FACTS.md"
+    ],
+    "related": [
+      "notes/READERSTEP_20261111.md",
+      "notes/SHORTGAP_20261116.md",
+      "notes/GAPLAYOUT_20261126.md",
+      "notes/SEPCOMPAT_20261128.md",
+      "notes/BANKGAP_20261128.md"
+    ],
+    "exact_space_only_precedent": false
+  },
+  "model": "27 non-adjacent readers on an 83-card circle; uniformly shuffled reader assignment. Read, advance once, then permute exactly m cards only after a space. Uniform shared reset. Step 2034 source projection with its five forks and 18 literal copy windows. Step 2000 held-out pilot books, third prose quarter. Condition on universal zero doubles, and require full alphabet coverage on m>0 practice sheets.",
+  "seeds": {
+    "source": "Unmodified step 2011 derivation of bs2037-v1/<label> passed to step 2034 draw_source",
+    "other": "First 16 SHA-256 bytes of bs2037-v1/<label>/<bank|reset|space|shuffle>, big endian.",
+    "label": "<arm>/m<width>/s<spacing or random>/<en|fi>/<1-based index>",
+    "arms": [
+      "correctness",
+      "calibration",
+      "plant",
+      "fresh-null",
+      "shuffle",
+      "fresh-plant"
+    ]
+  },
+  "counter": "Count each within-body pair of clocks once through its later shared opening node. Count opportunities and equal glyphs. No deduplication for later copy windows.",
+  "statistics": {
+    "unit": "1323 unit contrast over gaps 2..82 and all 41 spacings",
+    "survival": "1328 weighted finite-population contrast over gaps 2..40 and all 41 spacings, with weights (1 - 0.17*16/83)^g and no fitted centering",
+    "mask": "For s=1..41, forbidden when g mod 83 is outside \u00b1s*{0..26}.",
+    "threshold": "Strict exceedance of the linearly interpolated empirical 95th percentile of 200 null maxT values, independently for each statistic.",
+    "identification": "Require a unique maximum at the planted spacing, above threshold."
+  },
+  "pilot": {
+    "calibration_per_language_per_move": 20,
+    "fresh_null_per_language_per_move": 4,
+    "null_move_sizes": [
+      6,
+      11,
+      16,
+      24,
+      32
+    ],
+    "planted_m16": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      10,
+      13,
+      20,
+      27,
+      41
+    ],
+    "per_spacing_per_language": 4,
+    "descriptive_m32": [
+      2,
+      3
+    ],
+    "glyph_shuffle_m16": {
+      "random": 8,
+      "spacing3": 8,
+      "per_language": 4
+    },
+    "shuffle": "Independent fresh keys at m=16. Shuffle each body's glyph multiset after its last fork cell, conditional on zero doubles. Preserve fork tree and glyph counts."
+  },
+  "geometry": {
+    "by_spacing": {
+      "1": {
+        "index_distance_to_adjacency": 1,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "2": {
+        "index_distance_to_adjacency": 41,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "3": {
+        "index_distance_to_adjacency": 28,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "4": {
+        "index_distance_to_adjacency": 21,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "5": {
+        "index_distance_to_adjacency": 33,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "6": {
+        "index_distance_to_adjacency": 14,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "7": {
+        "index_distance_to_adjacency": 12,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "8": {
+        "index_distance_to_adjacency": 31,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "9": {
+        "index_distance_to_adjacency": 37,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "10": {
+        "index_distance_to_adjacency": 25,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "11": {
+        "index_distance_to_adjacency": 15,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            82,
+            0
+          ]
+        ]
+      },
+      "12": {
+        "index_distance_to_adjacency": 7,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "13": {
+        "index_distance_to_adjacency": 32,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "14": {
+        "index_distance_to_adjacency": 6,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "15": {
+        "index_distance_to_adjacency": 11,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            82,
+            0
+          ]
+        ]
+      },
+      "16": {
+        "index_distance_to_adjacency": 26,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "17": {
+        "index_distance_to_adjacency": 39,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "18": {
+        "index_distance_to_adjacency": 23,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            82,
+            0
+          ]
+        ]
+      },
+      "19": {
+        "index_distance_to_adjacency": 35,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "20": {
+        "index_distance_to_adjacency": 29,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "21": {
+        "index_distance_to_adjacency": 4,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "22": {
+        "index_distance_to_adjacency": 34,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "23": {
+        "index_distance_to_adjacency": 18,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            82,
+            0
+          ]
+        ]
+      },
+      "24": {
+        "index_distance_to_adjacency": 38,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "25": {
+        "index_distance_to_adjacency": 10,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "26": {
+        "index_distance_to_adjacency": 16,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "27": {
+        "index_distance_to_adjacency": 40,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "28": {
+        "index_distance_to_adjacency": 3,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "29": {
+        "index_distance_to_adjacency": 20,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            82,
+            0
+          ]
+        ]
+      },
+      "30": {
+        "index_distance_to_adjacency": 36,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "31": {
+        "index_distance_to_adjacency": 8,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            82,
+            0
+          ]
+        ]
+      },
+      "32": {
+        "index_distance_to_adjacency": 13,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "33": {
+        "index_distance_to_adjacency": 5,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            82,
+            0
+          ]
+        ]
+      },
+      "34": {
+        "index_distance_to_adjacency": 22,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "35": {
+        "index_distance_to_adjacency": 19,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "36": {
+        "index_distance_to_adjacency": 30,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "37": {
+        "index_distance_to_adjacency": 9,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "38": {
+        "index_distance_to_adjacency": 24,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            82,
+            0
+          ]
+        ]
+      },
+      "39": {
+        "index_distance_to_adjacency": 17,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            82,
+            0
+          ]
+        ]
+      },
+      "40": {
+        "index_distance_to_adjacency": 27,
+        "separated": true,
+        "adjacent_sites_at_origin_zero": []
+      },
+      "41": {
+        "index_distance_to_adjacency": 2,
+        "separated": false,
+        "adjacent_sites_at_origin_zero": [
+          [
+            82,
+            0
+          ]
+        ]
+      }
+    },
+    "unit_advance_pilot_legal": [
+      2,
+      3,
+      5,
+      13,
+      20,
+      27
+    ],
+    "blocked": [
+      4,
+      7,
+      10,
+      41
+    ],
+    "resolution": "Preserve non-adjacency and requested gate denominators. Draw and grade every legal arm, and record impossible arms as undrawn. No substitutions."
+  },
+  "gates": {
+    "P": "At least 30/40 correct per language and at least seven of the ten m=16 arms with at least 6/8. Ineligible arms earn zero credit. Descriptive m=32 gets zero gate credit.",
+    "F": "At most 4/40 fresh null and 2/16 glyph-shuffle maxima above threshold.",
+    "selection": "Each statistic must pass P and F separately. Use unit if both pass."
+  },
+  "stage2": {
+    "scope": "Only after a pass. Generate eight new m=16 plants per separated s=2..41, 4/language. Score one naming-free Eye profile, compare every common 1319 gap and its opening cuts. The 1319 receipt contains gaps 4,7,...,40 only. No key fitting.",
+    "prior_eye_information": "Published body lengths, opening tree, zero doubles, 18 copy windows and 1319's fixed-spacing partial return vector. The unexamined prediction is placement of the frozen 41-spacing contrast under the new plant laws.",
+    "p": "(1 + number of all 240 null maxima >= Eye maxT) / 241",
+    "flag": "p <= 0.01 flags the argmax as exploratory for one powered follow-up.",
+    "exclusion": "At least 14/16 correct detections and Eye z_s below every m=16 plant's z_s. Arms with eight total sheets cannot meet this rule."
+  },
+  "inputs": [
+    {
+      "path": "results/windowlegal_2011_20261128/EYE_LAYOUT.json",
+      "bytes": 3571,
+      "sha256": "b018482832c43c8b1dc86f16e75f66bd61b5f300eb4a77c879308e75e429e6de"
+    },
+    {
+      "path": "results/schedprice_2027_20261128/TIES.json",
+      "bytes": 47898,
+      "sha256": "8f7f3d341f436587f433895201652e778c9a4f26e5ca2f4bfc859eac88487e0b"
+    },
+    {
+      "path": "results/cipheronly_2000_20261128/PROTOCOL.json",
+      "bytes": 13252,
+      "sha256": "3788fee3647f4e117c5fb607ead506533e6aa734ebf76512d4834f54ea905398"
+    },
+    {
+      "path": "results/bankgap_2036_20261128/STAGE0.json",
+      "bytes": 2495,
+      "sha256": "f0a149cfc72900fc8a4d43de234d0584fe4dcacf1acd467c12ce9ec82a18fefa"
+    },
+    {
+      "path": "results/readerstep_1323_20261111/BULK_MANIFEST.json",
+      "bytes": 385343,
+      "sha256": "bc905b3e0fb809645da0b3c807138bb6aa5f99f425f95edb39163ce50a5042b5"
+    },
+    {
+      "path": "results/eyegeom_1279_20261110/EYE_GEOMETRY.json",
+      "bytes": 252692,
+      "sha256": "87d80f9d7d5659ff07e372a677de64fee911d5ed9f8e44b7d2f3ec9629032693"
+    },
+    {
+      "path": "results/eyegeom_1279_20261110/SOURCES.json",
+      "bytes": 4945,
+      "sha256": "3702ff20ab9decf47a50f421bf35605d7ac756a034db7f5128e77dc32836100c"
+    },
+    {
+      "path": "results/tiesize_2034_20261128/generated/sheets/intake/intake-SEP16-en1.json",
+      "bytes": 17534,
+      "sha256": "eccc94825e949de082d2b07f0029676e620a6e024c572fd60b72d8f78be7e953"
+    },
+    {
+      "path": "results/tiesize_2034_20261128/generated/sheets/pilot/pilot-SEP16-fi1.json",
+      "bytes": 17520,
+      "sha256": "a3726660a645f270e19526758b9b9201084edc9b13eb32fa9f15866845b53a2e"
+    },
+    {
+      "bytes": 1070329,
+      "path": "generated/eyelike_1774/sources/pg1260.txt",
+      "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+    },
+    {
+      "bytes": 123345,
+      "path": "generated/eyelike_1774/sources/pg71242.txt",
+      "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+    },
+    {
+      "bytes": 310816,
+      "path": "generated/eg1279/books/en0.txt",
+      "sha256": "3e2463487d3b046df1c08d0d2b018b69c0dc0e8e414919ffba260582e4e98ddd"
+    },
+    {
+      "bytes": 169218,
+      "path": "generated/eg1279/books/en1.txt",
+      "sha256": "bfa1f83eff47af2947538b66e60c92540fa952f40b24799091f5838ae05a83aa"
+    }
+  ],
+  "code": [
+    {
+      "path": "scripts/rs1323_common.py",
+      "bytes": 10245,
+      "sha256": "e5a89602c7a5c1013437fcadf71e0b974a83277586de3810239cfca84171128c"
+    },
+    {
+      "path": "scripts/rs1323_run.py",
+      "bytes": 22136,
+      "sha256": "fa7721f801b186600b8cfecefd0e1765e01ffd204c7fb5e27b0330d555209cbd"
+    },
+    {
+      "path": "scripts/eg1279_priors.py",
+      "bytes": 8762,
+      "sha256": "bf7e60fef577d44038d7cc5f9230da9efc219f3f70f3eb8ea275eb1deb204ec9"
+    },
+    {
+      "path": "scripts/eg1279_common.py",
+      "bytes": 4689,
+      "sha256": "928ab9de3c3ffa361e8e897bb80d3f3fbff6aec472006219909b2c636749fe92"
+    },
+    {
+      "path": "scripts/eg1279_generator.py",
+      "bytes": 6093,
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "path": "scripts/sg1328_common.py",
+      "bytes": 13043,
+      "sha256": "adfa49c9230950d1b5580369e1e0e617abc7528f9455dea35cfe12bbfdf186c1"
+    },
+    {
+      "path": "scripts/bg2036_model.py",
+      "bytes": 10982,
+      "sha256": "5ff394ccefdaef9c710a12ee5169d913821b70fd61f65202fc537796942cbd50"
+    },
+    {
+      "path": "scripts/bg2036_profile.py",
+      "bytes": 5223,
+      "sha256": "5043d6ed2b05b45a53c114427f5d4d7c16ee84a316a17555a1954f7789d0e359"
+    },
+    {
+      "path": "scripts/tz2034_model.py",
+      "bytes": 5803,
+      "sha256": "c0b16e0096a72042e1c2e23c462c9db179f618d87eb021d4bfc2ebe395d62f6e"
+    },
+    {
+      "path": "scripts/wl2011_cases.py",
+      "bytes": 9945,
+      "sha256": "665b06194191bc0c4b87c6aaf1d7e2c9694e731d86b08840cf61369216bfc29f"
+    },
+    {
+      "path": "scripts/nj1775_model.py",
+      "bytes": 3926,
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "path": "scripts/fm1577_common.py",
+      "bytes": 5403,
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "path": "scripts/cd1917_intake.py",
+      "bytes": 11211,
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "path": "scripts/ra1941_model.py",
+      "bytes": 4356,
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "path": "scripts/bs2037_run.py",
+      "bytes": 18836,
+      "sha256": "059abeb6f54f4b662bc3647b6668777c96bfe5cde9022c9ed5e50dc6a87c2526"
+    },
+    {
+      "path": "scripts/bs2037_score.py",
+      "bytes": 4196,
+      "sha256": "e6ad3a4af3b149725b97b221586b648d62632e6689422416e92c5a7489001410"
+    },
+    {
+      "path": "scripts/bs2037_model.py",
+      "bytes": 5268,
+      "sha256": "e43d925d5fea0fc5ba793f41e457e061b68c6860ce2b670d4b7aa6de32c8fff4"
+    },
+    {
+      "path": "scripts/bs2037_replay.py",
+      "bytes": 4241,
+      "sha256": "54f955f2bc50b3e0c247eca7cb8103bb10981d0d31c9028120450276f04d49ce"
+    }
+  ],
+  "eye_commitment": {
+    "bytes": 22756,
+    "frozen_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+    "input_receipt": "results/newclass_1957_20261127/EYE_ACCESS.json",
+    "path": "data/derived/trigrams.csv",
+    "prior_commit": "9982ebdf2",
+    "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+  },
+  "legacy_eye_receipt": "results/idprior_1319_20261111/POWER.json",
+  "freeze_cpu_seconds": 1.116401
+}
