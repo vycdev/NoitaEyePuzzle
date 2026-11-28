@@ -1,0 +1,685 @@
+{
+  "awake_seconds": 476.064,
+  "baseline": "Prefix tree with word constraints and all ordinary partitions of at most 26 classes. The conditional partition prior sums to one per schedule, so its weighted mass equals the prefix-only schedule mass.",
+  "body_order": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4",
+    "east5"
+  ],
+  "caps": {
+    "closeout_reserve": 240,
+    "eye_per_depth": {
+      "9": 120,
+      "10": 160,
+      "11": 160,
+      "12": 2200
+    },
+    "hard_awake_seconds": 10800,
+    "pilot_per_sheet_depth": {
+      "9": 35,
+      "10": 55,
+      "11": 55,
+      "12": 285
+    },
+    "workers": 1
+  },
+  "conditions": "Step 1974 PROOF rules 1\u20134 as audited in PROOF_AUDIT.md. Pairwise placement only. Keep every admitted unnamed pattern up to 26 ordinary classes. The 1968 shared-move test is outside this relaxation and will not be used to discard full patterns.",
+  "depths": [
+    12,
+    11,
+    10,
+    9
+  ],
+  "eye": {
+    "frozen_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+    "input_receipt": "results/newclass_1957_20261127/EYE_ACCESS.json",
+    "path": "data/derived/trigrams.csv",
+    "prior_commit": "9982ebdf2"
+  },
+  "fallback": "After a capped 12-cell count try 11 then 10 then 9 at fixed caps. For every pilot also count 9 to permit a depth-matched median if needed. A capped prefix is only a lower bound on survivors and mass. Upper bound the unseen schedules with unrestricted ordinary partitions; report coverage lower bounds from an optimistic top-weight envelope.",
+  "framing": "Drop one frame per body. Start at first body letter with zero completed letters. Include k cells; allow last word to be cut at k. Report offsets zero-based.",
+  "geometry": {
+    "forks": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "windows": [
+      [
+        0,
+        52,
+        2,
+        64,
+        25
+      ],
+      [
+        1,
+        28,
+        2,
+        33,
+        28
+      ],
+      [
+        1,
+        31,
+        2,
+        71,
+        25
+      ],
+      [
+        1,
+        59,
+        2,
+        69,
+        27
+      ],
+      [
+        1,
+        61,
+        2,
+        36,
+        25
+      ],
+      [
+        4,
+        62,
+        6,
+        71,
+        28
+      ],
+      [
+        4,
+        62,
+        7,
+        74,
+        28
+      ],
+      [
+        4,
+        62,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        56,
+        8,
+        57,
+        33
+      ],
+      [
+        6,
+        67,
+        7,
+        70,
+        34
+      ],
+      [
+        6,
+        67,
+        8,
+        68,
+        30
+      ],
+      [
+        6,
+        70,
+        8,
+        71,
+        28
+      ],
+      [
+        6,
+        71,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        81,
+        7,
+        84,
+        26
+      ],
+      [
+        7,
+        33,
+        8,
+        32,
+        33
+      ],
+      [
+        7,
+        67,
+        8,
+        65,
+        33
+      ],
+      [
+        7,
+        73,
+        8,
+        71,
+        28
+      ],
+      [
+        7,
+        74,
+        8,
+        72,
+        28
+      ]
+    ]
+  },
+  "historical_exposure": "Step 1967 canonically relabeled openings were used solely to reproduce schedule counts before freeze. Raw glyphs stay sealed until the fresh plant gate and origin freeze both pass.",
+  "law": "Fixed reset and injective fixed readers, cyclically nonadjacent in 83 slots. Read then advance left once; only space then applies a fixed 16-slot derangement.",
+  "median": "At a given depth, report medians across exact plants and the lower middle plant ordered by total surviving patterns, breaking ties by case.",
+  "pilot_gate": "The exact planted pattern in all eight fresh physical Separator16 plants must pass at 12 cells even when the census caps. A cap leaves rank unknown at that depth. W4 and L1249 are comparison sheets. Select the first fully ranked EN and FI plants for handoff replay.",
+  "pins": {
+    "data/reference_texts/kalevala_english_pg5186.txt": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+    "data/reference_texts/kalevala_finnish_pg7000.txt": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+    "results/openpattern_1974_20261128/PROOF.md": "d3220ab77d1a12bd4e604dd5a1d6724f76f0ffc4a255f9ddc8d880dd41630736",
+    "results/openpattern_1975_20261128/PROOF_AUDIT.md": "2b7bccfbcfcd6575327b1c9fd663b0cc773b72ea8d34d1f0d166242d35650636",
+    "results/opensched_1967_20261128/HANDOFF.json": "e500a0076fc80a51a768a01db313db31fa365f4a586db04a8bfe5866bd6da790",
+    "results/opensched_1967_20261128/RULE.json": "67a87a6dec146f21627d802b194625994a4d3ad785a1f6dd55adf9f432003aad",
+    "results/spacemove_1968_20261128/PROOF.md": "f1b665ea551dd78e05036cb21fd802fcec892bf9327df1022950189143bc24a2",
+    "scripts/cz1759_model.py": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c",
+    "scripts/el1774_model.py": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b",
+    "scripts/fm1577_common.py": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe",
+    "scripts/mk1961_practice.py": "53345ed220a39751640dcc56ccfef5162e8fea7e122089c55be2ad5c5f9a24b7",
+    "scripts/nc1957_decks.py": "cb5c1675545cb89f62751765cda7a56c8e5500a60bf0bd6687ba49b88d0ae1e5",
+    "scripts/nc1957_geometry.py": "a53bc12a880797e868830440f9ebc10b1810447e95fadefcfc1b166d52cde630",
+    "scripts/nc1957_model.py": "57f36acde7cdabbd672847f829f2a2e1f56c330843992e30fad5ef33a2f55a19",
+    "scripts/nc1957_run.py": "e41136ea15cc2917c1a62ceee0a3627bf1b82b86f4ceb91175043ca732e1f81e",
+    "scripts/nj1775_model.py": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239",
+    "scripts/op1975_count.cpp": "90b6896cb87aca9fc6095567c2d61b4d6ed8eb60ac19fc3ab09e889dd34d1fcc",
+    "scripts/op1975_handoff.py": "ffe9223c0da106adcda7b9d8b980cef0b3abdb99a32aec4ebe9872267789a413",
+    "scripts/op1975_model.py": "0c09f74e908aa174415fd91f23cde27f4c1c3797c7a557ef60d411f743afce55",
+    "scripts/op1975_run.py": "ea87346baece0452f89a0fd14e7ca7b6914cc37d26e11dea1acf0ca4f540b9c6",
+    "scripts/op1975_toys.py": "d8bb0460834ffc5f8274da83e50a34ddca1bd316e885d2d5c8df17b4b46ea96f",
+    "scripts/os1967_cases.py": "1091c2c25114f820feacff3154248d9e4051fa28b6e21dc08c9f2a25c36e0d80",
+    "scripts/os1967_filter.py": "1538b39298d005501566df2a4fac62592980f3215bf323859b8fc40df28c61c0",
+    "scripts/os1967_run.py": "9d9935959738232a8a655e68ba8912819875d90927b1090f21ab84c06af705bb",
+    "scripts/os1967_toys.py": "a7e6737cb6b9bac76820c014a9d3e04fd004b1b8d196adea9b1955ce57bca051",
+    "scripts/ra1941_model.py": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+  },
+  "portfolio": {
+    "cpu_hours": 96,
+    "timings": {
+      "cases": 20,
+      "cpu_seconds": 623.072668,
+      "effective_cpu_seconds_per_rejection": 34.615148222222224,
+      "exhausted": 18,
+      "median_exhausted_cpu_seconds": 0.0736575,
+      "observed_rejections_per_cpu_hour": 104.00071023497374,
+      "rung": "12 cells, move supplied, synthetic named-opening near misses",
+      "solver": "sf1965-v1",
+      "source": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/spacefree_1965_20261127/NEAR.json",
+      "source_sha256": "7c0b593afaac16bc8ea3642d58395de5cc50201d63a014595f9dde93136e19b8",
+      "withheld_move_12_cell_rate": null,
+      "withheld_move_prior_receipt": "results/joinlow_1966_20261128/K24_v2.json",
+      "withheld_move_solver": "jc1966-v2"
+    },
+    "wall_hours": 48,
+    "workers": 2
+  },
+  "prior_rule": "Use the step 1967 quantized word-length hazards once per distinct glyph-prefix node. For ordinary letters use an exchangeable effective-alphabet mixture calibrated to the unigram repeat probability in the same public tokens of length 1\u201312. Hold 1/32 of the mixture at all 26 letters. Interpolate the remaining pair collision moment between consecutive reciprocal alphabet sizes. For ell ordinary nodes and b classes each pattern gets mixture mass sum(weight * falling_factorial(width,b)/width**ell). This ignores distance and word dependence after the word-length prior.",
+  "priors": {
+    "EN12": {
+      "collision_probability": "27604503359/412106222025",
+      "costs": [
+        [
+          0,
+          null
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "counts": {
+        "a": 45961,
+        "b": 8798,
+        "c": 12264,
+        "d": 25648,
+        "e": 83810,
+        "f": 16557,
+        "g": 13960,
+        "h": 46248,
+        "i": 42034,
+        "j": 703,
+        "k": 6875,
+        "l": 28700,
+        "m": 17552,
+        "n": 46112,
+        "o": 48681,
+        "p": 9195,
+        "q": 504,
+        "r": 40375,
+        "s": 44037,
+        "t": 57436,
+        "u": 15138,
+        "v": 5947,
+        "w": 14635,
+        "x": 527,
+        "y": 9988,
+        "z": 270
+      },
+      "letters": 641955,
+      "mixture": [
+        [
+          14,
+          "2876997030971/11429079224160"
+        ],
+        [
+          15,
+          "4097461733717/5714539612080"
+        ],
+        [
+          26,
+          "1/32"
+        ]
+      ],
+      "raw_lengths": [
+        4214,
+        20006,
+        31997,
+        26389,
+        18018,
+        15787,
+        12558,
+        6492,
+        4205,
+        1352,
+        1149,
+        627
+      ],
+      "tokens": 142877
+    },
+    "FI12": {
+      "collision_probability": "1365377776/16178097675",
+      "costs": [
+        [
+          0,
+          null
+        ],
+        [
+          0,
+          31
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "counts": {
+        "a": 71427,
+        "b": 10,
+        "c": 11,
+        "d": 26,
+        "e": 36482,
+        "f": 10,
+        "g": 221,
+        "h": 13190,
+        "i": 49859,
+        "j": 5547,
+        "k": 26230,
+        "l": 29691,
+        "m": 13188,
+        "n": 41799,
+        "o": 26317,
+        "p": 10836,
+        "q": 0,
+        "r": 10266,
+        "s": 30123,
+        "t": 35926,
+        "u": 21551,
+        "v": 12973,
+        "w": 5,
+        "x": 2,
+        "y": 4920,
+        "z": 0
+      },
+      "letters": 440610,
+      "mixture": [
+        [
+          11,
+          "730120998629/2243362877600"
+        ],
+        [
+          12,
+          "721568394523/1121681438800"
+        ],
+        [
+          26,
+          "1/32"
+        ]
+      ],
+      "raw_lengths": [
+        65,
+        3095,
+        2383,
+        7414,
+        12811,
+        13856,
+        7062,
+        5813,
+        3932,
+        5744,
+        4023,
+        1445
+      ],
+      "tokens": 68501
+    }
+  },
+  "ranking": "Descending exact rational weight, then increasing (word cost, ordinary nodes, ordinary classes), then DFS schedule edge order from step 1967 (ordinary child first) and lexicographic first-occurrence class labels. First rank is one. Report exact conditional 50/90% counts.",
+  "raw_eye_reads": 0,
+  "seeds": {
+    "EN": [
+      4915166152435788326,
+      5198339263040638196,
+      11818765506226407945,
+      11139084754418965255
+    ],
+    "FI": [
+      1651988060460221870,
+      14940960447261548078,
+      10365080678739802247,
+      10382388663943926235
+    ],
+    "L1249": [
+      1987925894754088421,
+      16153325530986032436,
+      16632985046664252712,
+      6844033852588560856
+    ],
+    "W4": [
+      18185217739304530658,
+      9415894096511636121,
+      17857627510706216000,
+      3570816536766369007
+    ]
+  },
+  "status": "FROZEN_BEFORE_FRESH_PILOT_AND_EYE",
+  "utc": "2026-11-28T00:45:37.064+00:00"
+}
