@@ -1,0 +1,107 @@
+{
+  "advice": "Benchmark reusing glyph-path propagation state between sibling nodes on synthetic 18-cell decks.",
+  "binaries": {
+    "baseline": {
+      "bytes": 155160,
+      "path": "results/spaceorder_1997_20261128/generated/archive/cc1992-v1",
+      "sha256": "d06fce68a36f8274e0316004c0c8e72e1ffdfbe79ae6b6315d7098b44314dce5"
+    },
+    "binary": {
+      "bytes": 173832,
+      "path": "results/spaceorder_1997_20261128/generated/so1997-v1",
+      "sha256": "607e646ae3ebcf1b42cc2d384bf567f6cdba8af6b71ee1a53206b81a3ab78a1d"
+    },
+    "diagnostic_copy": {
+      "bytes": 171944,
+      "path": "results/spaceorder_1997_20261128/generated/archive/cc1992-v1-site-trace",
+      "sha256": "07995ce0e35d9491288ea8891f13f56322e426fde24289e6c5b3c3b6eedeafc9"
+    }
+  },
+  "checkpoint": {
+    "awake": 1377118.012267083,
+    "elapsed_awake": 2308.485,
+    "free_bytes": 117145600000,
+    "utc": "2026-11-28T08:23:26.496+00:00"
+  },
+  "dev_inputs": {
+    "EN1": {
+      "input": {
+        "bytes": 24160,
+        "path": "results/spaceorder_1997_20261128/generated/dev-inputs/EN1/input.json",
+        "sha256": "1c4eae8913f28b9ea15e4bd903d83e00c0242e5fa6480c4a3afd6b9ffb32fe8c"
+      },
+      "wire": {
+        "bytes": 49012,
+        "path": "results/spaceorder_1997_20261128/generated/dev-inputs/EN1/input.txt",
+        "sha256": "003b03de237fad77c699f4fe2cd5dc2d88e3501abdbbbbe89242ba2c19f1e781"
+      }
+    },
+    "FI1": {
+      "input": {
+        "bytes": 24106,
+        "path": "results/spaceorder_1997_20261128/generated/dev-inputs/FI1/input.json",
+        "sha256": "722354091cc7cc90aac2b24525129f807c10786786658409495f03fc7fde3fae"
+      },
+      "wire": {
+        "bytes": 48958,
+        "path": "results/spaceorder_1997_20261128/generated/dev-inputs/FI1/input.txt",
+        "sha256": "897d4327aff07888b8112cb9396169758c8665802368b280c00374de738248f3"
+      }
+    }
+  },
+  "dev_outputs": {
+    "bytes": 2981,
+    "path": "results/spaceorder_1997_20261128/DEV_SEALED.json",
+    "sha256": "b7d806daadb6c1cdd5c1449ba86a83123a9ef64cdc728a75c3bb758e1077b171"
+  },
+  "freeze_commit": "b807351bd3a2a3d6bbfdc8dd0c61e91a2bc60211",
+  "fresh_inputs_generated": 0,
+  "independently_reverified": {
+    "EN1-LDS": {
+      "characters": 1027,
+      "key": {
+        "bytes": 3389,
+        "path": "results/spaceorder_1997_20261128/generated/dev/EN1-LDS/keys.jsonl",
+        "sha256": "8f458ca1cd766c729e41f0e674de5cf74348fbd665c54308e63cc598ee1262f0"
+      },
+      "reencrypted_messages": 9
+    },
+    "FI1-Luby": {
+      "characters": 1027,
+      "key": {
+        "bytes": 3462,
+        "path": "results/spaceorder_1997_20261128/generated/dev/FI1-Luby/keys.jsonl",
+        "sha256": "bab6c24efc39bc6fc855041beb26b4d826a72efdd0e4dee0f75394d69b296825"
+      },
+      "reencrypted_messages": 9
+    }
+  },
+  "own_generated_bytes": 1251849,
+  "own_generated_files": 52,
+  "report": {
+    "bytes": 3997,
+    "path": "notes/SPACEORDER_20261128.md",
+    "sha256": "fd1e5ae17ca75686cc3f054c314b72a31a3026e33eba1620898fc6f1fd489b56"
+  },
+  "seed_receipt": {
+    "bytes": 12563,
+    "path": "results/spaceorder_1997_20261128/START.json",
+    "sha256": "5745cdb68c0eacd3bcb3ea1b55c13f28a2ade7efd002245c7153fbff2003ec68"
+  },
+  "staged_artifact_check": "scripts/check_artifact_budget.py",
+  "start": {
+    "awake": 1374809.5276957501,
+    "free_bytes": 117145600000,
+    "hard_awake_seconds": 10800,
+    "recorded_utc": "2026-11-28T07:46:02.114+00:00",
+    "utc": "2026-11-28T07:44:58+00:00"
+  },
+  "status": "COMPLETE",
+  "synthetic_only": true,
+  "tracked_row": {
+    "bytes": 1143,
+    "path": "results/spaceorder_1997_20261128/TRACKED_ROW.json",
+    "sha256": "ee20c67b21555c4bddc97c8f148122a2889682d397b9b86f385810d5372f5510"
+  },
+  "workspace_only": true
+}

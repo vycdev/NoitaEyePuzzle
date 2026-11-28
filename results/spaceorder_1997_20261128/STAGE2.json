@@ -1,0 +1,1567 @@
+{
+  "archived": {
+    "EN1": {
+      "cap_reason": "",
+      "cpu_seconds": 209.227849,
+      "first_key_cpu_seconds": 209.227273,
+      "nodes": 9560
+    },
+    "FI1": {
+      "cap_reason": "CPU",
+      "cpu_seconds": 600.000558,
+      "first_key_cpu_seconds": 0,
+      "nodes": 27606
+    }
+  },
+  "cases": {
+    "EN1-LDS": {
+      "cap_reason": "",
+      "cpu_seconds": 194.287046,
+      "exhausted": false,
+      "first_key_correct": 1027,
+      "first_key_cpu_seconds": 194.286564,
+      "independent_replay_messages": 9,
+      "keys": 1,
+      "nodes": 8859,
+      "option": "LDS",
+      "progress": {
+        "active_restart_node_budget": 0,
+        "cap_discrepancy": -1,
+        "cap_phase": "",
+        "decision_counts": [
+          0,
+          0,
+          0,
+          8232,
+          621
+        ],
+        "first_action_visits": [
+          {
+            "event": 620,
+            "ordinary": 5,
+            "space": 6
+          }
+        ],
+        "iteration_log": [
+          {
+            "cpu_seconds": 0.497425,
+            "index": 0,
+            "iteration": "lds_layer",
+            "nodes": 24,
+            "total_nodes": 24
+          },
+          {
+            "cpu_seconds": 4.43897,
+            "index": 1,
+            "iteration": "lds_layer",
+            "nodes": 187,
+            "total_nodes": 211
+          },
+          {
+            "cpu_seconds": 18.8923,
+            "index": 2,
+            "iteration": "lds_layer",
+            "nodes": 659,
+            "total_nodes": 870
+          },
+          {
+            "cpu_seconds": 56.0369,
+            "index": 3,
+            "iteration": "lds_layer",
+            "nodes": 1639,
+            "total_nodes": 2509
+          },
+          {
+            "cpu_seconds": 126.041,
+            "index": 4,
+            "iteration": "lds_layer",
+            "nodes": 3164,
+            "total_nodes": 5673
+          }
+        ],
+        "lds_bound": 5,
+        "lds_deferred_this_layer": 779,
+        "max_depth": 30,
+        "nodes_in_active_iteration": 3186,
+        "restarts_completed": 0
+      },
+      "read": true,
+      "site": 14,
+      "status": "KEY_LIMIT"
+    },
+    "EN1-Luby": {
+      "cap_reason": "CPU",
+      "cpu_seconds": 600.000163,
+      "exhausted": false,
+      "first_key_correct": null,
+      "first_key_cpu_seconds": null,
+      "independent_replay_messages": 0,
+      "keys": 0,
+      "nodes": 29412,
+      "option": "Luby",
+      "progress": {
+        "active_restart_node_budget": 128,
+        "cap_discrepancy": -1,
+        "cap_path": [
+          {
+            "active": 1,
+            "branch_node": 29313,
+            "kind": "action",
+            "unvisited_siblings": [
+              2
+            ],
+            "variable": 620
+          },
+          {
+            "active": 2,
+            "branch_node": 29314,
+            "kind": "action",
+            "unvisited_siblings": [
+              1
+            ],
+            "variable": 621
+          },
+          {
+            "active": 1,
+            "branch_node": 29315,
+            "kind": "action",
+            "unvisited_siblings": [
+              2
+            ],
+            "variable": 622
+          },
+          {
+            "active": 1,
+            "branch_node": 29316,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 623
+          },
+          {
+            "active": 1,
+            "branch_node": 29324,
+            "kind": "action",
+            "unvisited_siblings": [
+              2
+            ],
+            "variable": 624
+          },
+          {
+            "active": 2,
+            "branch_node": 29325,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 625
+          },
+          {
+            "active": 1,
+            "branch_node": 29406,
+            "kind": "action",
+            "unvisited_siblings": [
+              2
+            ],
+            "variable": 626
+          },
+          {
+            "active": 1,
+            "branch_node": 29407,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 12
+          },
+          {
+            "active": 1,
+            "branch_node": 29409,
+            "kind": "action",
+            "unvisited_siblings": [
+              2
+            ],
+            "variable": 13
+          },
+          {
+            "active": 2,
+            "branch_node": 29410,
+            "kind": "action",
+            "unvisited_siblings": [
+              1
+            ],
+            "variable": 14
+          },
+          {
+            "active": 2,
+            "branch_node": 29411,
+            "kind": "action",
+            "unvisited_siblings": [
+              1
+            ],
+            "variable": 15
+          }
+        ],
+        "cap_phase": "glyph_paths",
+        "cap_reset_entries": 4331,
+        "decision_counts": [
+          0,
+          0,
+          0,
+          27877,
+          1534
+        ],
+        "first_action_visits": [
+          {
+            "event": 620,
+            "ordinary": 44,
+            "space": 39
+          }
+        ],
+        "first_divergence_on_active_path": {
+          "active": 1,
+          "branch_node": 29313,
+          "depth": 1,
+          "kind": "action",
+          "planted_value": 2,
+          "unvisited_siblings": [
+            2
+          ],
+          "variable": 620
+        },
+        "iteration_log": [
+          {
+            "cpu_seconds": 2.34861,
+            "index": 0,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 128
+          },
+          {
+            "cpu_seconds": 4.6429,
+            "index": 1,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 256
+          },
+          {
+            "cpu_seconds": 9.58095,
+            "index": 2,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 512
+          },
+          {
+            "cpu_seconds": 11.9046,
+            "index": 3,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 640
+          },
+          {
+            "cpu_seconds": 14.246,
+            "index": 4,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 768
+          },
+          {
+            "cpu_seconds": 19.3881,
+            "index": 5,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 1024
+          },
+          {
+            "cpu_seconds": 29.2612,
+            "index": 6,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 1536
+          },
+          {
+            "cpu_seconds": 32.0051,
+            "index": 7,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 1664
+          },
+          {
+            "cpu_seconds": 34.384,
+            "index": 8,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 1792
+          },
+          {
+            "cpu_seconds": 39.3703,
+            "index": 9,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 2048
+          },
+          {
+            "cpu_seconds": 41.8737,
+            "index": 10,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 2176
+          },
+          {
+            "cpu_seconds": 44.4677,
+            "index": 11,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 2304
+          },
+          {
+            "cpu_seconds": 49.3787,
+            "index": 12,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 2560
+          },
+          {
+            "cpu_seconds": 59.2295,
+            "index": 13,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 3072
+          },
+          {
+            "cpu_seconds": 80.2376,
+            "index": 14,
+            "iteration": "luby_restart",
+            "nodes": 1024,
+            "total_nodes": 4096
+          },
+          {
+            "cpu_seconds": 82.8113,
+            "index": 15,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 4224
+          },
+          {
+            "cpu_seconds": 85.4061,
+            "index": 16,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 4352
+          },
+          {
+            "cpu_seconds": 90.977,
+            "index": 17,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 4608
+          },
+          {
+            "cpu_seconds": 93.618,
+            "index": 18,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 4736
+          },
+          {
+            "cpu_seconds": 96.2926,
+            "index": 19,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 4864
+          },
+          {
+            "cpu_seconds": 102.012,
+            "index": 20,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 5120
+          },
+          {
+            "cpu_seconds": 112.635,
+            "index": 21,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 5632
+          },
+          {
+            "cpu_seconds": 115.192,
+            "index": 22,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 5760
+          },
+          {
+            "cpu_seconds": 117.527,
+            "index": 23,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 5888
+          },
+          {
+            "cpu_seconds": 123.029,
+            "index": 24,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 6144
+          },
+          {
+            "cpu_seconds": 125.566,
+            "index": 25,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 6272
+          },
+          {
+            "cpu_seconds": 128.202,
+            "index": 26,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 6400
+          },
+          {
+            "cpu_seconds": 133.658,
+            "index": 27,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 6656
+          },
+          {
+            "cpu_seconds": 143.605,
+            "index": 28,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 7168
+          },
+          {
+            "cpu_seconds": 165.492,
+            "index": 29,
+            "iteration": "luby_restart",
+            "nodes": 1024,
+            "total_nodes": 8192
+          },
+          {
+            "cpu_seconds": 205.882,
+            "index": 30,
+            "iteration": "luby_restart",
+            "nodes": 2048,
+            "total_nodes": 10240
+          },
+          {
+            "cpu_seconds": 208.318,
+            "index": 31,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 10368
+          },
+          {
+            "cpu_seconds": 211.074,
+            "index": 32,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 10496
+          },
+          {
+            "cpu_seconds": 216.409,
+            "index": 33,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 10752
+          },
+          {
+            "cpu_seconds": 219.044,
+            "index": 34,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 10880
+          },
+          {
+            "cpu_seconds": 221.605,
+            "index": 35,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 11008
+          },
+          {
+            "cpu_seconds": 226.957,
+            "index": 36,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 11264
+          },
+          {
+            "cpu_seconds": 237.732,
+            "index": 37,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 11776
+          },
+          {
+            "cpu_seconds": 240.21,
+            "index": 38,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 11904
+          },
+          {
+            "cpu_seconds": 242.395,
+            "index": 39,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 12032
+          },
+          {
+            "cpu_seconds": 248.071,
+            "index": 40,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 12288
+          },
+          {
+            "cpu_seconds": 250.294,
+            "index": 41,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 12416
+          },
+          {
+            "cpu_seconds": 253.065,
+            "index": 42,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 12544
+          },
+          {
+            "cpu_seconds": 258.142,
+            "index": 43,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 12800
+          },
+          {
+            "cpu_seconds": 269.167,
+            "index": 44,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 13312
+          },
+          {
+            "cpu_seconds": 289.579,
+            "index": 45,
+            "iteration": "luby_restart",
+            "nodes": 1024,
+            "total_nodes": 14336
+          },
+          {
+            "cpu_seconds": 292.135,
+            "index": 46,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 14464
+          },
+          {
+            "cpu_seconds": 294.829,
+            "index": 47,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 14592
+          },
+          {
+            "cpu_seconds": 299.612,
+            "index": 48,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 14848
+          },
+          {
+            "cpu_seconds": 302.106,
+            "index": 49,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 14976
+          },
+          {
+            "cpu_seconds": 304.592,
+            "index": 50,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 15104
+          },
+          {
+            "cpu_seconds": 309.631,
+            "index": 51,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 15360
+          },
+          {
+            "cpu_seconds": 320.091,
+            "index": 52,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 15872
+          },
+          {
+            "cpu_seconds": 322.67,
+            "index": 53,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 16000
+          },
+          {
+            "cpu_seconds": 325.221,
+            "index": 54,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 16128
+          },
+          {
+            "cpu_seconds": 330.296,
+            "index": 55,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 16384
+          },
+          {
+            "cpu_seconds": 333.075,
+            "index": 56,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 16512
+          },
+          {
+            "cpu_seconds": 335.545,
+            "index": 57,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 16640
+          },
+          {
+            "cpu_seconds": 340.874,
+            "index": 58,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 16896
+          },
+          {
+            "cpu_seconds": 350.747,
+            "index": 59,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 17408
+          },
+          {
+            "cpu_seconds": 371.519,
+            "index": 60,
+            "iteration": "luby_restart",
+            "nodes": 1024,
+            "total_nodes": 18432
+          },
+          {
+            "cpu_seconds": 412.749,
+            "index": 61,
+            "iteration": "luby_restart",
+            "nodes": 2048,
+            "total_nodes": 20480
+          },
+          {
+            "cpu_seconds": 499.786,
+            "index": 62,
+            "iteration": "luby_restart",
+            "nodes": 4096,
+            "total_nodes": 24576
+          },
+          {
+            "cpu_seconds": 502.534,
+            "index": 63,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 24704
+          },
+          {
+            "cpu_seconds": 505.189,
+            "index": 64,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 24832
+          },
+          {
+            "cpu_seconds": 510.649,
+            "index": 65,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 25088
+          },
+          {
+            "cpu_seconds": 513.089,
+            "index": 66,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 25216
+          },
+          {
+            "cpu_seconds": 515.948,
+            "index": 67,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 25344
+          },
+          {
+            "cpu_seconds": 521.23,
+            "index": 68,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 25600
+          },
+          {
+            "cpu_seconds": 531.61,
+            "index": 69,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 26112
+          },
+          {
+            "cpu_seconds": 534.293,
+            "index": 70,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 26240
+          },
+          {
+            "cpu_seconds": 537.13,
+            "index": 71,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 26368
+          },
+          {
+            "cpu_seconds": 542.348,
+            "index": 72,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 26624
+          },
+          {
+            "cpu_seconds": 544.889,
+            "index": 73,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 26752
+          },
+          {
+            "cpu_seconds": 547.399,
+            "index": 74,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 26880
+          },
+          {
+            "cpu_seconds": 552.753,
+            "index": 75,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 27136
+          },
+          {
+            "cpu_seconds": 564.046,
+            "index": 76,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 27648
+          },
+          {
+            "cpu_seconds": 584.363,
+            "index": 77,
+            "iteration": "luby_restart",
+            "nodes": 1024,
+            "total_nodes": 28672
+          },
+          {
+            "cpu_seconds": 587.163,
+            "index": 78,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 28800
+          },
+          {
+            "cpu_seconds": 589.846,
+            "index": 79,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 28928
+          },
+          {
+            "cpu_seconds": 595.344,
+            "index": 80,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 29184
+          },
+          {
+            "cpu_seconds": 597.927,
+            "index": 81,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 29312
+          }
+        ],
+        "lds_bound": 0,
+        "lds_deferred_this_layer": 0,
+        "max_depth": 62,
+        "nodes_in_active_iteration": 100,
+        "restarts_completed": 82,
+        "tightest_reset_entries": 1960
+      },
+      "read": false,
+      "site": 14,
+      "status": "CAPPED"
+    },
+    "FI1-LDS": {
+      "cap_reason": "CPU",
+      "cpu_seconds": 600.000513,
+      "exhausted": false,
+      "first_key_correct": null,
+      "first_key_cpu_seconds": null,
+      "independent_replay_messages": 0,
+      "keys": 0,
+      "nodes": 25807,
+      "option": "LDS",
+      "progress": {
+        "active_restart_node_budget": 0,
+        "cap_discrepancy": 7,
+        "cap_path": [
+          {
+            "active": 1,
+            "branch_node": 24755,
+            "kind": "action",
+            "unvisited_siblings": [
+              2
+            ],
+            "variable": 620
+          },
+          {
+            "active": 1,
+            "branch_node": 24756,
+            "kind": "action",
+            "unvisited_siblings": [
+              2
+            ],
+            "variable": 621
+          },
+          {
+            "active": 1,
+            "branch_node": 24757,
+            "kind": "action",
+            "unvisited_siblings": [
+              2
+            ],
+            "variable": 622
+          },
+          {
+            "active": 1,
+            "branch_node": 24758,
+            "kind": "action",
+            "unvisited_siblings": [
+              2
+            ],
+            "variable": 624
+          },
+          {
+            "active": 1,
+            "branch_node": 24759,
+            "kind": "action",
+            "unvisited_siblings": [
+              2
+            ],
+            "variable": 625
+          },
+          {
+            "active": 2,
+            "branch_node": 24760,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 627
+          },
+          {
+            "active": 1,
+            "branch_node": 25067,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 12
+          },
+          {
+            "active": 2,
+            "branch_node": 25576,
+            "kind": "action",
+            "unvisited_siblings": [
+              1
+            ],
+            "variable": 13
+          },
+          {
+            "active": 1,
+            "branch_node": 25577,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 14
+          },
+          {
+            "active": 1,
+            "branch_node": 25648,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 15
+          },
+          {
+            "active": 1,
+            "branch_node": 25706,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 16
+          },
+          {
+            "active": 1,
+            "branch_node": 25719,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 17
+          },
+          {
+            "active": 2,
+            "branch_node": 25746,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 20
+          },
+          {
+            "active": 1,
+            "branch_node": 25760,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 21
+          },
+          {
+            "active": 1,
+            "branch_node": 25772,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 23
+          },
+          {
+            "active": 1,
+            "branch_node": 25780,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 825
+          },
+          {
+            "active": 2,
+            "branch_node": 25782,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 100
+          },
+          {
+            "active": 1,
+            "branch_node": 25798,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 630
+          },
+          {
+            "active": 1,
+            "branch_node": 25803,
+            "kind": "action",
+            "unvisited_siblings": [
+              2
+            ],
+            "variable": 375
+          },
+          {
+            "active": 2,
+            "branch_node": 25804,
+            "kind": "action",
+            "unvisited_siblings": [],
+            "variable": 377
+          }
+        ],
+        "cap_phase": "glyph_paths",
+        "cap_reset_entries": 3956,
+        "decision_counts": [
+          0,
+          0,
+          0,
+          21719,
+          4079
+        ],
+        "first_action_visits": [
+          {
+            "event": 620,
+            "ordinary": 8,
+            "space": 8
+          }
+        ],
+        "first_divergence_on_active_path": {
+          "active": 1,
+          "branch_node": 24758,
+          "depth": 4,
+          "kind": "action",
+          "planted_value": 2,
+          "unvisited_siblings": [
+            2
+          ],
+          "variable": 624
+        },
+        "iteration_log": [
+          {
+            "cpu_seconds": 0.283622,
+            "index": 0,
+            "iteration": "lds_layer",
+            "nodes": 13,
+            "total_nodes": 13
+          },
+          {
+            "cpu_seconds": 3.08914,
+            "index": 1,
+            "iteration": "lds_layer",
+            "nodes": 108,
+            "total_nodes": 121
+          },
+          {
+            "cpu_seconds": 11.1541,
+            "index": 2,
+            "iteration": "lds_layer",
+            "nodes": 337,
+            "total_nodes": 458
+          },
+          {
+            "cpu_seconds": 34.1675,
+            "index": 3,
+            "iteration": "lds_layer",
+            "nodes": 925,
+            "total_nodes": 1383
+          },
+          {
+            "cpu_seconds": 83.2653,
+            "index": 4,
+            "iteration": "lds_layer",
+            "nodes": 2011,
+            "total_nodes": 3394
+          },
+          {
+            "cpu_seconds": 170.547,
+            "index": 5,
+            "iteration": "lds_layer",
+            "nodes": 3675,
+            "total_nodes": 7069
+          },
+          {
+            "cpu_seconds": 311.69,
+            "index": 6,
+            "iteration": "lds_layer",
+            "nodes": 6249,
+            "total_nodes": 13318
+          },
+          {
+            "cpu_seconds": 575.438,
+            "index": 7,
+            "iteration": "lds_layer",
+            "nodes": 11436,
+            "total_nodes": 24754
+          }
+        ],
+        "lds_bound": 8,
+        "lds_deferred_this_layer": 575,
+        "max_depth": 37,
+        "nodes_in_active_iteration": 1053,
+        "restarts_completed": 0,
+        "tightest_reset_entries": 1657
+      },
+      "read": false,
+      "site": 21,
+      "status": "CAPPED"
+    },
+    "FI1-Luby": {
+      "cap_reason": "",
+      "cpu_seconds": 428.542752,
+      "exhausted": false,
+      "first_key_correct": 1027,
+      "first_key_cpu_seconds": 428.542253,
+      "independent_replay_messages": 9,
+      "keys": 1,
+      "nodes": 19566,
+      "option": "Luby",
+      "progress": {
+        "active_restart_node_budget": 2048,
+        "cap_discrepancy": -1,
+        "cap_phase": "",
+        "decision_counts": [
+          0,
+          0,
+          0,
+          17941,
+          1624
+        ],
+        "first_action_visits": [
+          {
+            "event": 620,
+            "ordinary": 34,
+            "space": 28
+          }
+        ],
+        "iteration_log": [
+          {
+            "cpu_seconds": 2.89708,
+            "index": 0,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 128
+          },
+          {
+            "cpu_seconds": 5.78792,
+            "index": 1,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 256
+          },
+          {
+            "cpu_seconds": 11.5172,
+            "index": 2,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 512
+          },
+          {
+            "cpu_seconds": 14.0014,
+            "index": 3,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 640
+          },
+          {
+            "cpu_seconds": 16.6879,
+            "index": 4,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 768
+          },
+          {
+            "cpu_seconds": 22.6893,
+            "index": 5,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 1024
+          },
+          {
+            "cpu_seconds": 34.2974,
+            "index": 6,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 1536
+          },
+          {
+            "cpu_seconds": 36.7114,
+            "index": 7,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 1664
+          },
+          {
+            "cpu_seconds": 39.5206,
+            "index": 8,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 1792
+          },
+          {
+            "cpu_seconds": 44.9218,
+            "index": 9,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 2048
+          },
+          {
+            "cpu_seconds": 47.8352,
+            "index": 10,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 2176
+          },
+          {
+            "cpu_seconds": 50.6571,
+            "index": 11,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 2304
+          },
+          {
+            "cpu_seconds": 56.0882,
+            "index": 12,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 2560
+          },
+          {
+            "cpu_seconds": 67.7647,
+            "index": 13,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 3072
+          },
+          {
+            "cpu_seconds": 88.9964,
+            "index": 14,
+            "iteration": "luby_restart",
+            "nodes": 1024,
+            "total_nodes": 4096
+          },
+          {
+            "cpu_seconds": 91.4895,
+            "index": 15,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 4224
+          },
+          {
+            "cpu_seconds": 94.5382,
+            "index": 16,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 4352
+          },
+          {
+            "cpu_seconds": 99.5364,
+            "index": 17,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 4608
+          },
+          {
+            "cpu_seconds": 102.52,
+            "index": 18,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 4736
+          },
+          {
+            "cpu_seconds": 104.966,
+            "index": 19,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 4864
+          },
+          {
+            "cpu_seconds": 110.144,
+            "index": 20,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 5120
+          },
+          {
+            "cpu_seconds": 121.966,
+            "index": 21,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 5632
+          },
+          {
+            "cpu_seconds": 124.846,
+            "index": 22,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 5760
+          },
+          {
+            "cpu_seconds": 127.698,
+            "index": 23,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 5888
+          },
+          {
+            "cpu_seconds": 133.558,
+            "index": 24,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 6144
+          },
+          {
+            "cpu_seconds": 136.033,
+            "index": 25,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 6272
+          },
+          {
+            "cpu_seconds": 138.519,
+            "index": 26,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 6400
+          },
+          {
+            "cpu_seconds": 144.42,
+            "index": 27,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 6656
+          },
+          {
+            "cpu_seconds": 155.814,
+            "index": 28,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 7168
+          },
+          {
+            "cpu_seconds": 176.286,
+            "index": 29,
+            "iteration": "luby_restart",
+            "nodes": 1024,
+            "total_nodes": 8192
+          },
+          {
+            "cpu_seconds": 223.712,
+            "index": 30,
+            "iteration": "luby_restart",
+            "nodes": 2048,
+            "total_nodes": 10240
+          },
+          {
+            "cpu_seconds": 226.568,
+            "index": 31,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 10368
+          },
+          {
+            "cpu_seconds": 229.51,
+            "index": 32,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 10496
+          },
+          {
+            "cpu_seconds": 235.442,
+            "index": 33,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 10752
+          },
+          {
+            "cpu_seconds": 237.976,
+            "index": 34,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 10880
+          },
+          {
+            "cpu_seconds": 241.117,
+            "index": 35,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 11008
+          },
+          {
+            "cpu_seconds": 246.729,
+            "index": 36,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 11264
+          },
+          {
+            "cpu_seconds": 257.341,
+            "index": 37,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 11776
+          },
+          {
+            "cpu_seconds": 259.917,
+            "index": 38,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 11904
+          },
+          {
+            "cpu_seconds": 263.05,
+            "index": 39,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 12032
+          },
+          {
+            "cpu_seconds": 268.31,
+            "index": 40,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 12288
+          },
+          {
+            "cpu_seconds": 271.39,
+            "index": 41,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 12416
+          },
+          {
+            "cpu_seconds": 274.225,
+            "index": 42,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 12544
+          },
+          {
+            "cpu_seconds": 279.542,
+            "index": 43,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 12800
+          },
+          {
+            "cpu_seconds": 291.274,
+            "index": 44,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 13312
+          },
+          {
+            "cpu_seconds": 313.067,
+            "index": 45,
+            "iteration": "luby_restart",
+            "nodes": 1024,
+            "total_nodes": 14336
+          },
+          {
+            "cpu_seconds": 315.812,
+            "index": 46,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 14464
+          },
+          {
+            "cpu_seconds": 318.717,
+            "index": 47,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 14592
+          },
+          {
+            "cpu_seconds": 324.481,
+            "index": 48,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 14848
+          },
+          {
+            "cpu_seconds": 326.693,
+            "index": 49,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 14976
+          },
+          {
+            "cpu_seconds": 329.719,
+            "index": 50,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 15104
+          },
+          {
+            "cpu_seconds": 335.182,
+            "index": 51,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 15360
+          },
+          {
+            "cpu_seconds": 345.801,
+            "index": 52,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 15872
+          },
+          {
+            "cpu_seconds": 348.662,
+            "index": 53,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 16000
+          },
+          {
+            "cpu_seconds": 351.822,
+            "index": 54,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 16128
+          },
+          {
+            "cpu_seconds": 357.627,
+            "index": 55,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 16384
+          },
+          {
+            "cpu_seconds": 360.192,
+            "index": 56,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 16512
+          },
+          {
+            "cpu_seconds": 363.046,
+            "index": 57,
+            "iteration": "luby_restart",
+            "nodes": 128,
+            "total_nodes": 16640
+          },
+          {
+            "cpu_seconds": 368.678,
+            "index": 58,
+            "iteration": "luby_restart",
+            "nodes": 256,
+            "total_nodes": 16896
+          },
+          {
+            "cpu_seconds": 380.296,
+            "index": 59,
+            "iteration": "luby_restart",
+            "nodes": 512,
+            "total_nodes": 17408
+          },
+          {
+            "cpu_seconds": 403.403,
+            "index": 60,
+            "iteration": "luby_restart",
+            "nodes": 1024,
+            "total_nodes": 18432
+          }
+        ],
+        "lds_bound": 0,
+        "lds_deferred_this_layer": 0,
+        "max_depth": 57,
+        "nodes_in_active_iteration": 1134,
+        "restarts_completed": 61
+      },
+      "read": true,
+      "site": 21,
+      "status": "KEY_LIMIT"
+    }
+  },
+  "checkpoint": {
+    "awake": 1376975.024779375,
+    "elapsed_awake": 2165.497,
+    "free_bytes": 117145600000,
+    "utc": "2026-11-28T08:21:03.508+00:00"
+  },
+  "freeze_commit": "b807351bd3a2a3d6bbfdc8dd0c61e91a2bc60211",
+  "gate_threshold_en": 52.3075,
+  "picked": "LDS",
+  "scores": {
+    "LDS": {
+      "reads": 1,
+      "summed_cpu_s": 794.287077
+    },
+    "Luby": {
+      "reads": 1,
+      "summed_cpu_s": 1028.542416
+    }
+  },
+  "status": "FAIL"
+}
