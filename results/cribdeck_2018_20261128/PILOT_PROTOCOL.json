@@ -1,0 +1,127 @@
+{
+  "awake_s": 403.287,
+  "budget_cpu_s": 600,
+  "build": {
+    "bytes": 93688,
+    "path": "results/cribdeck_2018_20261128/generated/cd2018-v1",
+    "sha256": "620ac335de4132256c8902c1ea90ed7418efac3464b9e5983cb766582890b6a7"
+  },
+  "control_pair": [
+    "archived fi2-W4",
+    "en2 shuffled independently after all 36 crib cells"
+  ],
+  "fixed_layout_samples": 48,
+  "gate_24_reads": 3,
+  "gate_30_reads": 3,
+  "gate_36_reads": 4,
+  "move_sizes": [
+    2,
+    35
+  ],
+  "native_controls": {
+    "dev-en11": [
+      {
+        "altered_crib_errors": 1,
+        "cells": 36,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      },
+      {
+        "altered_crib_errors": 1,
+        "cells": 24,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      }
+    ],
+    "dev-fi21": [
+      {
+        "altered_crib_errors": 1,
+        "cells": 36,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      },
+      {
+        "altered_crib_errors": 1,
+        "cells": 24,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      }
+    ],
+    "en1": [
+      {
+        "altered_crib_errors": 1,
+        "cells": 36,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      },
+      {
+        "altered_crib_errors": 1,
+        "cells": 24,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      }
+    ],
+    "en2": [
+      {
+        "altered_crib_errors": 1,
+        "cells": 36,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      },
+      {
+        "altered_crib_errors": 1,
+        "cells": 24,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      }
+    ],
+    "fi1": [
+      {
+        "altered_crib_errors": 1,
+        "cells": 36,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      },
+      {
+        "altered_crib_errors": 1,
+        "cells": 24,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      }
+    ],
+    "fi2": [
+      {
+        "altered_crib_errors": 51,
+        "cells": 36,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      },
+      {
+        "altered_crib_errors": 40,
+        "cells": 24,
+        "correct_crib_errors": 0,
+        "covered": 1027
+      }
+    ]
+  },
+  "order": "36 including 2 controls, then 24 on a positive control, then 30 on 24 failure",
+  "qualification": "2012 pilot rule: named >=1007 characters, true size, legal nine-body replay",
+  "relations": {
+    "bytes": 8233,
+    "path": "scripts/cd2018_relations.py",
+    "sha256": "ea9e92bfca85bc2834601e8c43d673669373022188336f0d98e92040300cf195"
+  },
+  "runner": {
+    "bytes": 22108,
+    "path": "scripts/cd2018_run.py",
+    "sha256": "ff56fdb35d1f38e62af8ad66eff2e1d3b0626a619af07d10f696a3930c1f20a1"
+  },
+  "seed_root": "2026-11-28/noita-eye-practice/step-2018/cribdeck/v1",
+  "source": {
+    "bytes": 32660,
+    "path": "scripts/cd2018_v1.cpp",
+    "sha256": "ff44404a4145fdacc61e2def5d6c183f45eaa90bbb84de293fc1ab0a8e9cb86c"
+  },
+  "status": "FIXED_BEFORE_PILOT",
+  "utc": "2026-11-28T15:14:20.672+00:00"
+}
