@@ -1,0 +1,158 @@
+{
+  "awake_s": 450.818014,
+  "build": {
+    "binary": {
+      "bytes": 36624,
+      "path": "results/schedland_2033_20261128/generated/sl2033_v1.dylib",
+      "sha256": "f9c36acd9144ef536d4c8adeefdc16da9b2e3f5a23c9bc1f73ce81784b1b60ed"
+    },
+    "command": [
+      "clang++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-dynamiclib",
+      "scripts/sl2033_v1.cpp",
+      "-o",
+      "results/schedland_2033_20261128/generated/sl2033_v1.dylib"
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "controller_cpu_s": 0.01158300000000001,
+    "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]"
+  },
+  "files": [
+    {
+      "bytes": 11877,
+      "path": "scripts/sl2033_v1.cpp",
+      "sha256": "f08a08ac059194f75a4a7ced0fbc34ee4e1fef7158ab8293f92d08fe5ff069cb"
+    },
+    {
+      "bytes": 13119,
+      "path": "scripts/sl2033_model.py",
+      "sha256": "ab26f0abf38cc807b974cb4242508e34768c206ca4c22f924c06c261b6fe93cb"
+    },
+    {
+      "bytes": 21513,
+      "path": "scripts/sl2033_run.py",
+      "sha256": "7cb77fb1c61be2789ed4d241854f006d2be22d1594a9dba0e5e4d84988cd6bd2"
+    },
+    {
+      "bytes": 5344,
+      "path": "scripts/wb2008_model.py",
+      "sha256": "8d3e8eee6b06c5a2f965afd88b82a8e36c6480d2bf29023dbce5ca6eb2abc748"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    }
+  ],
+  "g1": {
+    "condition": "L pass",
+    "controls": [
+      "W4",
+      "counts/zero-doubles/opening tree shuffle",
+      "12/16 correct wrong move"
+    ],
+    "cpu_s_case": 1200,
+    "success": "3/4 legal reads at >=98% with exact nine-body re-encryption, and no V=0 on any matched control",
+    "tags": [
+      "price-en3",
+      "price-en4",
+      "price-fi3",
+      "price-fi4"
+    ]
+  },
+  "input": {
+    "price-en1": {
+      "bytes": 29949,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-en1.json",
+      "sha256": "6d8b0d34241bebf2f30006066951f916240fcdbb81fc5de4baff20bf634200f9"
+    },
+    "price-en2": {
+      "bytes": 29977,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-en2.json",
+      "sha256": "6d8631dccba6b0ba43e252362ceb488c10312796b4400184031628c9f87a5205"
+    },
+    "price-en3": {
+      "bytes": 30218,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-en3.json",
+      "sha256": "0e637d76857c6d66806ff38db07e237ce86334d8d040067d9feaa5db088e590e"
+    },
+    "price-en4": {
+      "bytes": 30081,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-en4.json",
+      "sha256": "73dc1937287d69e1d22de7e9b07186d99f47208c666bf7844f96366d0442e9b2"
+    },
+    "price-fi1": {
+      "bytes": 30655,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-fi1.json",
+      "sha256": "b8d0276f1fb41973a4c9dc8e03dc2dac5c67cd9fcc4e7c788c51530258726449"
+    },
+    "price-fi2": {
+      "bytes": 30116,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-fi2.json",
+      "sha256": "98f009caecdd86508c0006ba6b78203aab71f7a729d148e39f5c4bd0a90cc7d5"
+    },
+    "price-fi3": {
+      "bytes": 30872,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-fi3.json",
+      "sha256": "3f06e830fa876e1e9b9c8f73118c123d1e056c6b9ad7f0de1e065e60132aeb76"
+    },
+    "price-fi4": {
+      "bytes": 29798,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-fi4.json",
+      "sha256": "33182d9c193cec70376f0175f625f52e51c867bdec7dc81f0c8acd96ebaf2e34"
+    }
+  },
+  "pilot": {
+    "descent": "Any legal flip, adjacent shift, or arbitrary one-space/one-letter swap that strictly lowers both V and Hamming distance. Exhaust all closer flips and swaps when no witness is found. Distance counts prefix classes once. Median is the usual mean of the two central values.",
+    "distances": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "gate": "At least 3 of 4 sheets pass all three checks. Median V strictly increases at d=1,2,4,8,16,32. Random median strictly above the d=32 median. At least 25/50 descending samples in each of d=1,2,4,8,16.",
+    "random": "Exact uniform over grammar-legal assignments, using integer prefix-forest counts. Measure decrease in Hamming distance from the same truth.",
+    "samples_per_bin": 50,
+    "seed": 20330100,
+    "shells": "Independent increasing legal Hamming flip walks from the planting. Each step flips one new decision with a fair addition/removal choice when both exist. Resample walks blocked before the target.",
+    "tags": [
+      "price-en1",
+      "price-en2",
+      "price-fi1",
+      "price-fi2"
+    ],
+    "wrong": "For each named sheet evaluate one independent width-16 derangement on random support, and rotate the images of four active arrows of the true move, retaining width 16 and 12 true active arrows.",
+    "wrong_seed": 20330200,
+    "wrong_sheets": [
+      "price-en1",
+      "price-fi1"
+    ]
+  },
+  "scope": "Full nine resets/bodies, native equal ciphertext prefixes tied, no adjacent spaces, at most 20 letters in a word. Leading and trailing spaces allowed. No named letters, copy-window ties or corpus in the score.",
+  "score": "For each separator coordinate, compute two losses over all space anchors: the loss from choosing one best glyph per slot, and the loss from choosing one best slot per glyph after subtracting ordinary reads at the separator or its no-double forbidden site. Grade is twice their sum. An otherwise zero grade requires exactly fitting the whole deck and a common legal bank, or costs one. V is the minimum across separator coordinates.",
+  "solver": "sl2033-v1",
+  "stage0": {
+    "bytes": 14983,
+    "path": "results/schedland_2033_20261128/STAGE0.json",
+    "sha256": "25d651b6d207dd80e346759123d39bfb94d284aad02dfbdaf5f3bd2532eda42c"
+  },
+  "stage3": {
+    "condition": "G1 pass",
+    "cpu_s_case": 1200,
+    "fresh_cases": 4,
+    "move_portfolio": "For the first EN and FI: truth plus seven wrong moves",
+    "success": "3/4 sealed fresh reads at >=98% and exact replay"
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-28T19:57:22.820+00:00"
+}

@@ -1,0 +1,571 @@
+{
+  "awake_s": 450.325941,
+  "benchmark_seed": 20330022,
+  "build": {
+    "binary": {
+      "bytes": 36624,
+      "path": "results/schedland_2033_20261128/generated/sl2033_v1.dylib",
+      "sha256": "f9c36acd9144ef536d4c8adeefdc16da9b2e3f5a23c9bc1f73ce81784b1b60ed"
+    },
+    "command": [
+      "clang++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-dynamiclib",
+      "scripts/sl2033_v1.cpp",
+      "-o",
+      "results/schedland_2033_20261128/generated/sl2033_v1.dylib"
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "controller_cpu_s": 0.01158300000000001,
+    "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]"
+  },
+  "cpu_s": 26.012366,
+  "intake_pins": {
+    "STAGE3.json": {
+      "bytes": 66190,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/STAGE3.json",
+      "sha256": "9d814cd7411800f031987b46b194a11d8a4688ccf9bafe28f8802adfd4c376c9"
+    },
+    "TIES.json": {
+      "bytes": 47898,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/TIES.json",
+      "sha256": "8f7f3d341f436587f433895201652e778c9a4f26e5ca2f4bfc859eac88487e0b"
+    }
+  },
+  "ledger": "No exact repeat in notes/IDEAS.md. Step 1979 varied the move, 1283\u20131384 varied W4 actions and other key parts, and 2021/2022 searched schedule trees. 2031 did supplied-move schedule SAT.",
+  "oracle": {
+    "cpu_s": 3.071822,
+    "rows": [
+      {
+        "candidates": 9,
+        "cards": 5,
+        "control": false,
+        "enumerated_keys": 720,
+        "flips": 4,
+        "readers": 2,
+        "shifts": 6,
+        "swaps": 4,
+        "toy": 0,
+        "valid": 1
+      },
+      {
+        "candidates": 34,
+        "cards": 6,
+        "control": false,
+        "enumerated_keys": 6480,
+        "flips": 8,
+        "readers": 2,
+        "shifts": 4,
+        "swaps": 6,
+        "toy": 1,
+        "valid": 2
+      },
+      {
+        "candidates": 59,
+        "cards": 7,
+        "control": true,
+        "enumerated_keys": 80640,
+        "flips": 8,
+        "readers": 2,
+        "shifts": 4,
+        "swaps": 4,
+        "toy": 2,
+        "valid": 1
+      },
+      {
+        "candidates": 90,
+        "cards": 5,
+        "control": false,
+        "enumerated_keys": 600,
+        "flips": 8,
+        "readers": 2,
+        "shifts": 6,
+        "swaps": 2,
+        "toy": 3,
+        "valid": 3
+      },
+      {
+        "candidates": 248,
+        "cards": 6,
+        "control": false,
+        "enumerated_keys": 6480,
+        "flips": 8,
+        "readers": 2,
+        "shifts": 2,
+        "swaps": 6,
+        "toy": 4,
+        "valid": 1
+      },
+      {
+        "candidates": 154,
+        "cards": 7,
+        "control": true,
+        "enumerated_keys": 70560,
+        "flips": 2,
+        "readers": 3,
+        "shifts": 2,
+        "swaps": 2,
+        "toy": 5,
+        "valid": 24
+      },
+      {
+        "candidates": 45,
+        "cards": 5,
+        "control": false,
+        "enumerated_keys": 720,
+        "flips": 6,
+        "readers": 2,
+        "shifts": 8,
+        "swaps": 2,
+        "toy": 6,
+        "valid": 2
+      },
+      {
+        "candidates": 248,
+        "cards": 6,
+        "control": false,
+        "enumerated_keys": 5760,
+        "flips": 6,
+        "readers": 2,
+        "shifts": 8,
+        "swaps": 4,
+        "toy": 7,
+        "valid": 1
+      },
+      {
+        "candidates": 154,
+        "cards": 7,
+        "control": true,
+        "enumerated_keys": 105840,
+        "flips": 8,
+        "readers": 2,
+        "shifts": 0,
+        "swaps": 0,
+        "toy": 8,
+        "valid": 2
+      },
+      {
+        "candidates": 23,
+        "cards": 5,
+        "control": false,
+        "enumerated_keys": 720,
+        "flips": 8,
+        "readers": 2,
+        "shifts": 2,
+        "swaps": 2,
+        "toy": 9,
+        "valid": 1
+      },
+      {
+        "candidates": 58,
+        "cards": 6,
+        "control": false,
+        "enumerated_keys": 10080,
+        "flips": 4,
+        "readers": 2,
+        "shifts": 4,
+        "swaps": 0,
+        "toy": 10,
+        "valid": 1
+      },
+      {
+        "candidates": 154,
+        "cards": 7,
+        "control": true,
+        "enumerated_keys": 55440,
+        "flips": 2,
+        "readers": 3,
+        "shifts": 6,
+        "swaps": 2,
+        "toy": 11,
+        "valid": 0
+      },
+      {
+        "candidates": 9,
+        "cards": 5,
+        "control": false,
+        "enumerated_keys": 240,
+        "flips": 4,
+        "readers": 2,
+        "shifts": 2,
+        "swaps": 0,
+        "toy": 12,
+        "valid": 2
+      },
+      {
+        "candidates": 248,
+        "cards": 6,
+        "control": false,
+        "enumerated_keys": 5760,
+        "flips": 8,
+        "readers": 2,
+        "shifts": 4,
+        "swaps": 0,
+        "toy": 13,
+        "valid": 1
+      },
+      {
+        "candidates": 154,
+        "cards": 7,
+        "control": true,
+        "enumerated_keys": 100800,
+        "flips": 10,
+        "readers": 2,
+        "shifts": 8,
+        "swaps": 6,
+        "toy": 14,
+        "valid": 0
+      },
+      {
+        "candidates": 20,
+        "cards": 5,
+        "control": false,
+        "enumerated_keys": 480,
+        "flips": 6,
+        "readers": 2,
+        "shifts": 6,
+        "swaps": 2,
+        "toy": 15,
+        "valid": 1
+      },
+      {
+        "candidates": 248,
+        "cards": 6,
+        "control": false,
+        "enumerated_keys": 6480,
+        "flips": 10,
+        "readers": 2,
+        "shifts": 10,
+        "swaps": 2,
+        "toy": 16,
+        "valid": 2
+      },
+      {
+        "candidates": 233,
+        "cards": 7,
+        "control": true,
+        "enumerated_keys": 60480,
+        "flips": 10,
+        "readers": 3,
+        "shifts": 6,
+        "swaps": 0,
+        "toy": 17,
+        "valid": 7
+      },
+      {
+        "candidates": 74,
+        "cards": 5,
+        "control": false,
+        "enumerated_keys": 960,
+        "flips": 4,
+        "readers": 2,
+        "shifts": 4,
+        "swaps": 0,
+        "toy": 18,
+        "valid": 2
+      },
+      {
+        "candidates": 248,
+        "cards": 6,
+        "control": false,
+        "enumerated_keys": 8640,
+        "flips": 4,
+        "readers": 2,
+        "shifts": 2,
+        "swaps": 2,
+        "toy": 19,
+        "valid": 2
+      },
+      {
+        "candidates": 154,
+        "cards": 7,
+        "control": true,
+        "enumerated_keys": 75600,
+        "flips": 8,
+        "readers": 2,
+        "shifts": 2,
+        "swaps": 6,
+        "toy": 20,
+        "valid": 1
+      },
+      {
+        "candidates": 78,
+        "cards": 5,
+        "control": false,
+        "enumerated_keys": 960,
+        "flips": 0,
+        "readers": 2,
+        "shifts": 4,
+        "swaps": 0,
+        "toy": 21,
+        "valid": 1
+      },
+      {
+        "candidates": 248,
+        "cards": 6,
+        "control": false,
+        "enumerated_keys": 7200,
+        "flips": 4,
+        "readers": 2,
+        "shifts": 6,
+        "swaps": 6,
+        "toy": 22,
+        "valid": 1
+      },
+      {
+        "candidates": 233,
+        "cards": 7,
+        "control": true,
+        "enumerated_keys": 85680,
+        "flips": 8,
+        "readers": 3,
+        "shifts": 2,
+        "swaps": 8,
+        "toy": 23,
+        "valid": 7
+      }
+    ],
+    "seed": 20330011,
+    "totals": {
+      "candidates": 3223,
+      "enumerated_keys": 697320,
+      "flips": 148,
+      "shifts": 108,
+      "swaps": 66,
+      "valid": 66
+    }
+  },
+  "practice": {
+    "price-en1": {
+      "decisions": 929,
+      "exact_nodes": 16,
+      "exact_probes": 1,
+      "input": {
+        "bytes": 29949,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-en1.json",
+        "sha256": "6d8b0d34241bebf2f30006066951f916240fcdbb81fc5de4baff20bf634200f9"
+      },
+      "literal_deck_equal": true,
+      "performance": {
+        "batch_cpu_s": 2.596325999999999,
+        "batch_evaluations_per_cpu_s": 1109.2597770850043,
+        "by_kind": {
+          "flip": 960,
+          "shift": 960,
+          "swap": 960
+        },
+        "evaluations": 2880,
+        "evaluations_per_cpu_s": 1169.9360556824422,
+        "full_rebuild_crosschecks": 96,
+        "measured_cpu_s": 2.4616730000000304
+      },
+      "planted_space_decisions": 178,
+      "truth_V": 0,
+      "truth_cpu_s": 0.008230000000000182,
+      "zero_witness": true
+    },
+    "price-en2": {
+      "decisions": 924,
+      "exact_nodes": 11,
+      "exact_probes": 1,
+      "input": {
+        "bytes": 29977,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-en2.json",
+        "sha256": "6d8631dccba6b0ba43e252362ceb488c10312796b4400184031628c9f87a5205"
+      },
+      "literal_deck_equal": true,
+      "performance": {
+        "batch_cpu_s": 2.4914870000000002,
+        "batch_evaluations_per_cpu_s": 1155.936193927562,
+        "by_kind": {
+          "flip": 960,
+          "shift": 960,
+          "swap": 960
+        },
+        "evaluations": 2880,
+        "evaluations_per_cpu_s": 1216.5552899034299,
+        "full_rebuild_crosschecks": 96,
+        "measured_cpu_s": 2.367340000000012
+      },
+      "planted_space_decisions": 160,
+      "truth_V": 0,
+      "truth_cpu_s": 0.008481999999999879,
+      "zero_witness": true
+    },
+    "price-en3": {
+      "decisions": 912,
+      "exact_nodes": 16,
+      "exact_probes": 1,
+      "input": {
+        "bytes": 30218,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-en3.json",
+        "sha256": "0e637d76857c6d66806ff38db07e237ce86334d8d040067d9feaa5db088e590e"
+      },
+      "literal_deck_equal": true,
+      "performance": {
+        "batch_cpu_s": 2.5675939999999997,
+        "batch_evaluations_per_cpu_s": 1121.6726632014252,
+        "by_kind": {
+          "flip": 960,
+          "shift": 960,
+          "swap": 960
+        },
+        "evaluations": 2880,
+        "evaluations_per_cpu_s": 1180.0676736031085,
+        "full_rebuild_crosschecks": 96,
+        "measured_cpu_s": 2.4405380000000143
+      },
+      "planted_space_decisions": 159,
+      "truth_V": 0,
+      "truth_cpu_s": 0.008049999999999002,
+      "zero_witness": true
+    },
+    "price-en4": {
+      "decisions": 912,
+      "exact_nodes": 12,
+      "exact_probes": 1,
+      "input": {
+        "bytes": 30081,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-en4.json",
+        "sha256": "73dc1937287d69e1d22de7e9b07186d99f47208c666bf7844f96366d0442e9b2"
+      },
+      "literal_deck_equal": true,
+      "performance": {
+        "batch_cpu_s": 2.6507780000000007,
+        "batch_evaluations_per_cpu_s": 1086.4734806158792,
+        "by_kind": {
+          "flip": 960,
+          "shift": 960,
+          "swap": 960
+        },
+        "evaluations": 2880,
+        "evaluations_per_cpu_s": 1144.6131247381802,
+        "full_rebuild_crosschecks": 96,
+        "measured_cpu_s": 2.5161340000000205
+      },
+      "planted_space_decisions": 160,
+      "truth_V": 0,
+      "truth_cpu_s": 0.008226999999999762,
+      "zero_witness": true
+    },
+    "price-fi1": {
+      "decisions": 923,
+      "exact_nodes": 23,
+      "exact_probes": 1,
+      "input": {
+        "bytes": 30655,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-fi1.json",
+        "sha256": "b8d0276f1fb41973a4c9dc8e03dc2dac5c67cd9fcc4e7c788c51530258726449"
+      },
+      "literal_deck_equal": true,
+      "performance": {
+        "batch_cpu_s": 2.568262999999998,
+        "batch_evaluations_per_cpu_s": 1121.3804816718546,
+        "by_kind": {
+          "flip": 960,
+          "shift": 960,
+          "swap": 960
+        },
+        "evaluations": 2880,
+        "evaluations_per_cpu_s": 1179.5307187888236,
+        "full_rebuild_crosschecks": 96,
+        "measured_cpu_s": 2.4416489999999893
+      },
+      "planted_space_decisions": 119,
+      "truth_V": 0,
+      "truth_cpu_s": 0.007449000000001149,
+      "zero_witness": true
+    },
+    "price-fi2": {
+      "decisions": 928,
+      "exact_nodes": 20,
+      "exact_probes": 1,
+      "input": {
+        "bytes": 30116,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-fi2.json",
+        "sha256": "98f009caecdd86508c0006ba6b78203aab71f7a729d148e39f5c4bd0a90cc7d5"
+      },
+      "literal_deck_equal": true,
+      "performance": {
+        "batch_cpu_s": 2.5732289999999978,
+        "batch_evaluations_per_cpu_s": 1119.2163620105332,
+        "by_kind": {
+          "flip": 960,
+          "shift": 960,
+          "swap": 960
+        },
+        "evaluations": 2880,
+        "evaluations_per_cpu_s": 1178.6632485432538,
+        "full_rebuild_crosschecks": 96,
+        "measured_cpu_s": 2.443445999999984
+      },
+      "planted_space_decisions": 118,
+      "truth_V": 0,
+      "truth_cpu_s": 0.007180999999999216,
+      "zero_witness": true
+    },
+    "price-fi3": {
+      "decisions": 928,
+      "exact_nodes": 19,
+      "exact_probes": 1,
+      "input": {
+        "bytes": 30872,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-fi3.json",
+        "sha256": "3f06e830fa876e1e9b9c8f73118c123d1e056c6b9ad7f0de1e065e60132aeb76"
+      },
+      "literal_deck_equal": true,
+      "performance": {
+        "batch_cpu_s": 2.5957139999999974,
+        "batch_evaluations_per_cpu_s": 1109.5213108994299,
+        "by_kind": {
+          "flip": 960,
+          "shift": 960,
+          "swap": 960
+        },
+        "evaluations": 2880,
+        "evaluations_per_cpu_s": 1168.154644205668,
+        "full_rebuild_crosschecks": 96,
+        "measured_cpu_s": 2.465426999999959
+      },
+      "planted_space_decisions": 118,
+      "truth_V": 0,
+      "truth_cpu_s": 0.007231000000000876,
+      "zero_witness": true
+    },
+    "price-fi4": {
+      "decisions": 923,
+      "exact_nodes": 21,
+      "exact_probes": 1,
+      "input": {
+        "bytes": 29798,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/schedprice_2027_20261128/generated/sheets/price-fi4.json",
+        "sha256": "33182d9c193cec70376f0175f625f52e51c867bdec7dc81f0c8acd96ebaf2e34"
+      },
+      "literal_deck_equal": true,
+      "performance": {
+        "batch_cpu_s": 2.5549490000000006,
+        "batch_evaluations_per_cpu_s": 1127.2240659206893,
+        "by_kind": {
+          "flip": 960,
+          "shift": 960,
+          "swap": 960
+        },
+        "evaluations": 2880,
+        "evaluations_per_cpu_s": 1187.788543944475,
+        "full_rebuild_crosschecks": 96,
+        "measured_cpu_s": 2.4246739999999782
+      },
+      "planted_space_decisions": 117,
+      "truth_V": 0,
+      "truth_cpu_s": 0.007709000000001964,
+      "zero_witness": true
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-28T19:57:22.327+00:00"
+}
