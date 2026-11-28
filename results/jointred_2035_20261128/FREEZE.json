@@ -1,0 +1,323 @@
+{
+  "awake_s": 345.801,
+  "budgets_cpu_s": {
+    "ladder": 900,
+    "multiplicity": 300,
+    "pilot": 600
+  },
+  "case_plan": {
+    "ladder": {
+      "31": [
+        {
+          "band": 4,
+          "control": true,
+          "label": "rung-31-en1",
+          "lang": "en",
+          "n": 31
+        },
+        {
+          "band": 4,
+          "control": true,
+          "label": "rung-31-fi1",
+          "lang": "fi",
+          "n": 31
+        },
+        {
+          "band": 5,
+          "control": false,
+          "label": "rung-31-en2",
+          "lang": "en",
+          "n": 31
+        },
+        {
+          "band": 5,
+          "control": false,
+          "label": "rung-31-fi2",
+          "lang": "fi",
+          "n": 31
+        }
+      ],
+      "39": [
+        {
+          "band": 6,
+          "control": true,
+          "label": "rung-39-en1",
+          "lang": "en",
+          "n": 39
+        },
+        {
+          "band": 6,
+          "control": true,
+          "label": "rung-39-fi1",
+          "lang": "fi",
+          "n": 39
+        },
+        {
+          "band": 7,
+          "control": false,
+          "label": "rung-39-en2",
+          "lang": "en",
+          "n": 39
+        },
+        {
+          "band": 7,
+          "control": false,
+          "label": "rung-39-fi2",
+          "lang": "fi",
+          "n": 39
+        }
+      ],
+      "47": [
+        {
+          "band": 8,
+          "control": true,
+          "label": "rung-47-en1",
+          "lang": "en",
+          "n": 47
+        },
+        {
+          "band": 8,
+          "control": true,
+          "label": "rung-47-fi1",
+          "lang": "fi",
+          "n": 47
+        },
+        {
+          "band": 9,
+          "control": false,
+          "label": "rung-47-en2",
+          "lang": "en",
+          "n": 47
+        },
+        {
+          "band": 9,
+          "control": false,
+          "label": "rung-47-fi2",
+          "lang": "fi",
+          "n": 47
+        }
+      ],
+      "59": [
+        {
+          "band": 10,
+          "control": true,
+          "label": "rung-59-en1",
+          "lang": "en",
+          "n": 59
+        },
+        {
+          "band": 10,
+          "control": true,
+          "label": "rung-59-fi1",
+          "lang": "fi",
+          "n": 59
+        },
+        {
+          "band": 11,
+          "control": false,
+          "label": "rung-59-en2",
+          "lang": "en",
+          "n": 59
+        },
+        {
+          "band": 11,
+          "control": false,
+          "label": "rung-59-fi2",
+          "lang": "fi",
+          "n": 59
+        }
+      ],
+      "71": [
+        {
+          "band": 12,
+          "control": true,
+          "label": "rung-71-en1",
+          "lang": "en",
+          "n": 71
+        },
+        {
+          "band": 12,
+          "control": true,
+          "label": "rung-71-fi1",
+          "lang": "fi",
+          "n": 71
+        },
+        {
+          "band": 13,
+          "control": false,
+          "label": "rung-71-en2",
+          "lang": "en",
+          "n": 71
+        },
+        {
+          "band": 13,
+          "control": false,
+          "label": "rung-71-fi2",
+          "lang": "fi",
+          "n": 71
+        }
+      ],
+      "83": [
+        {
+          "band": 14,
+          "control": true,
+          "label": "rung-83-en1",
+          "lang": "en",
+          "n": 83
+        },
+        {
+          "band": 14,
+          "control": true,
+          "label": "rung-83-fi1",
+          "lang": "fi",
+          "n": 83
+        },
+        {
+          "band": 15,
+          "control": false,
+          "label": "rung-83-en2",
+          "lang": "en",
+          "n": 83
+        },
+        {
+          "band": 15,
+          "control": false,
+          "label": "rung-83-fi2",
+          "lang": "fi",
+          "n": 83
+        }
+      ]
+    },
+    "pilot": [
+      {
+        "band": 2,
+        "control": true,
+        "label": "pilot-31-en",
+        "lang": "en",
+        "n": 31
+      },
+      {
+        "band": 2,
+        "control": true,
+        "label": "pilot-31-fi",
+        "lang": "fi",
+        "n": 31
+      },
+      {
+        "band": 3,
+        "control": true,
+        "label": "pilot-39-en",
+        "lang": "en",
+        "n": 39
+      },
+      {
+        "band": 3,
+        "control": true,
+        "label": "pilot-39-fi",
+        "lang": "fi",
+        "n": 39
+      }
+    ]
+  },
+  "commit_source": "c09967e91",
+  "generator": {
+    "bytes": 25944,
+    "path": "results/jointred_2035_20261128/GENERATOR.json",
+    "sha256": "063b19d1d2bd13fcd3a7b31d170258a7b79373c12a2019d6cbcb88602abbf1f0"
+  },
+  "interval": "OLS of log rung medians on deck size. Use a conditional within-rung bootstrap of successful cases for the 95% interval. Single-worker CPU per sheet.",
+  "ladder_gate": "At least three of four recoveries to continue. Report any shuffle witness.",
+  "multiplicity": "Rebuild a successful chart with saved external lazy clauses, block its physical space schedule, then run for 300 additional CPU seconds. Backend-internal clauses are rebuilt.",
+  "original_build": [
+    {
+      "bytes": 23641,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/jx2032_run.py",
+      "sha256": "2c204e73798457bbdc7997934f4e6fd900ddd83a2b052b4ec186f8ffbba772c0"
+    },
+    {
+      "bytes": 11597,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/jx2032_model.py",
+      "sha256": "0b7a79bef3e8ef6a9ef5a464c92e198450c4846b0812722f3e00491573e147e3"
+    },
+    {
+      "bytes": 11616,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/jx2032_v1.py",
+      "sha256": "77ac97ba3d74789229b38d63f92a610d0a81f4820a11d7e8172dde7fa02f8be5"
+    },
+    {
+      "bytes": 8152,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/jx2032_oracle.py",
+      "sha256": "ae98996e2973db95e13ab25280f656b5622d3e000599761c5c7559d0b2342c8d"
+    },
+    {
+      "bytes": 15812,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/ls2026_v1.py",
+      "sha256": "60b325a01d429c406983e4c8d97bd895f7f66274bacdcf0bae218cceab7e6383"
+    },
+    {
+      "bytes": 6284,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 5344,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/wb2008_model.py",
+      "sha256": "8d3e8eee6b06c5a2f965afd88b82a8e36c6480d2bf29023dbce5ca6eb2abc748"
+    },
+    {
+      "bytes": 10097,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/wd2007_model.py",
+      "sha256": "feae9737667047c148ed9334430a4993d653833dcb2bd27c811e6f6efe2a68d2"
+    },
+    {
+      "bytes": 2465,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/wj1969_windows.py",
+      "sha256": "f8508efe71f37e1c313e8c67b75da9546e6d4a54fee14a24192bf6124c78d493"
+    },
+    {
+      "bytes": 4795,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/fs1883_geometry.py",
+      "sha256": "7383c4786349cc32a577eee60f8b63786ae5865a19c91aee055c3a922dfa38da"
+    },
+    {
+      "bytes": 8550,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 6314,
+      "path": "results/jointred_2035_20261128/generated/build/jx2032/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    }
+  ],
+  "pilot_gate": "All four shuffles keyless (unsat or CPU-capped) and at least one of two plants recovered at either rung. Start the ladder at the smallest passing pilot rung.",
+  "seals": "Packets and evaluator keys separate. Seal worker output hashes before grading.",
+  "search_inputs": [
+    "nine synthetic glyph bodies",
+    "deck size",
+    "reader count",
+    "move size",
+    "reader separation and word limits"
+  ],
+  "software": [
+    {
+      "bytes": 25001,
+      "path": "scripts/jr2035_run.py",
+      "sha256": "f335636bf738f193f626600ec3771c6250f5f3f000b6ab8d95ec8e873df6c3be"
+    },
+    {
+      "bytes": 5837,
+      "path": "scripts/jr2035_model.py",
+      "sha256": "896671a4a1cd177c48503924af51ed0a3d82eb1b905ae19ed6989cdb434d6551"
+    },
+    {
+      "bytes": 4233,
+      "path": "scripts/jr2035_solver.py",
+      "sha256": "311ba1e5b34f957ddd4d2853265271e88858c1af1287e62597375e425a2693a0"
+    }
+  ],
+  "solver": "jx2032-v1",
+  "status": "frozen",
+  "success": "Legal nine-body replay and exact planted reading under one global bijection, spaces fixed. Track exact coordinate key and different-text legal witnesses separately.",
+  "utc": "2026-11-28T20:17:48.798+00:00"
+}

@@ -1,3 +1,20 @@
+## Daily summary on November 28, 2026 UTC for step 2035
+
+We tested a puzzle-solving program on practice messages with about the same amount of information per hidden setting as the game messages.
+It found no usable key at either of the two smallest deck sizes before the time limit.
+Four shuffled controls also reached the limit without a valid key.
+No readable text appeared, and the larger decks were checked with their answers supplied.
+The next test will use smaller decks to find where the program can recover a key on its own.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2035 matched redundancy checks / 1 | Scaling reader sites alongside the deck preserves the nominal puzzle constraints per hidden setting. | Rebuild the frozen solver, redo the archive and exhaustive toy checks, and test two supplied-key sheets at each of six sizes. | **PASS.** 12/12 known-key round trips and chart checks, with redundancy from 2.5484 to 2.5519. The old 27-card sheet replayed with 3/3 all-reader keys, with 0/3 obeying the space rules. [Checks](../results/jointred_2035_20261128/STAGE0.json) |
+| 2035 joint SAT pilot / 1 | The joint solver can recover hidden settings when the reader count is scaled to the game ratio. | One English and one Finnish plant, plus both matched shuffles, at each of 31 and 39 cards. | **UNCLEAR.** Both sizes had 0/2 recoveries and 0/2 legal shuffle keys, with eight caps overall. No readable output, timing projection or multiplicity test. [Report](JOINTRED_20261128.md) |
+
+| Date | Step | Solver | Family | Known letters | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2035 | jx2032-v1 | Separator with scaled reader and move sizes, nonadjacent readers and the post-space guard | 0 | 31 and 39 cards each 0/2 recoveries, 0/2 legal shuffle keys, all capped. Larger searches gated. | 600 CPU s per pilot case, two workers, 4,809.45 process CPU s measured. [Tracked row](../results/jointred_2035_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 2032
 
 We tested whether a solver could recover the hidden card settings from nine practice messages at a time.
@@ -39972,3 +39989,50 @@ The supplied-move SAT solver learned short clauses on the English and Finnish pr
 | Date | Step | Solver | Supplied | Known letters | Result | Budget |
 | --- | ---: | --- | --- | ---: | --- | --- |
 | 2026-11-28 | 2031 | ss2031-v1, CaDiCaL with explicit reset deck and exact replay clauses | Separator16 move, nine practice ciphertext bodies, reset rule and native openings. Main arm also uses 246 repaired copy pairs and hard phase clauses. | 0 | Main EN 0/1, FI 0/1 schedules and decks. Ties and phase off EN 0/1, FI 0/1. No readable text. G1 and controls gated. | 600 CPU s per arm per sheet, 2,405.521 CPU s across four searches, two workers. [Pilot](../results/schedsat_2031_20261128/STAGE1.json) |
+
+
+<!-- Folded in step 2035 · notes/pending/step2034_IDEAS_ROWS.md · 8e20b72e1d737f2e980e735fdd30e242481b1349782620b387ea23d732e2ea5d -->
+
+# Step 2034 pending Tier 1 rows
+
+The repaired Eye copy ties still give 31 pair drops, 143 endpoint offsets, 11 whole windows and a 78-glyph component with five singletons. On 56 practice sheets the tie graph gave no usable move-size or family distinction beyond geometry, so lanes 1 and 2 have no tie-based reason to narrow their portfolios.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2034 TIESIZE size | 1 | Tie-graph scores track the number of cards moved at a space. | Five Separator sizes, eight sheets each, with a frozen 0.85 AUC and monotone-median gate. | **NOTHING for a size bracket.** Best complete endpoint AUC 0.6797 for singleton count, with nonmonotone medians. Caps prevented four endpoint AUCs, and each of those medians reversed between sizes 11 and 32. [Pilot](../results/tiesize_2034_20261128/STAGE1.json) |
+| 2034 TIESIZE family | 1 | The same graph separates only-space moves from a separate move per token. | Separator16 and FREE16 with independently relabelled windows as the geometry control. | **NOTHING for a family verdict.** Best direct AUC 0.7031 for largest component. FREE16 versus RANDREL reached 0.9688 on the same statistic. Neither primary gate qualified for a fresh batch. [Report](TIESIZE_20261128.md) |
+
+## Proposed EYE_FACTS entry
+
+171. **SPACETRIM step 2030 and TIESIZE step 2034 · copy-tie graph and deck practice.** Under the 246 repaired position pairs, the nine Eye bodies need at least **31 distinct pair drops**, **143 endpoint offsets** under the six-per-end or whole-window rule, or **11 of 18 whole-window drops** to admit a fixed space class marking 10–25% of cells. All single-window deletions remain infeasible. The component split is **78 plus five singletons**. The minimum cut with at least ten glyphs on each side is **11** pairs, or **14** if both sides must stay connected. The step 2030 Separator16 ranges were A **24–31**, B **94–158**, C **10–13**, balanced cut **10–14**, and connected cut **11–17**. Fixed per-letter controls had components no larger than **4**. Step 2034 found no move-size or family information beyond geometry across the five tested Separator sizes and FREE16. The best complete size and family AUCs were **0.6797** and **0.7031**, below **0.85**, and the size medians were nonmonotone. The Eye largest component was inside the central 90% of every keyed arm. No bracket or version preference carries forward to lanes 1 and 2. [Step 2030](SPACETRIM_20261128.md) · [Step 2034](TIESIZE_20261128.md)
+
+<!-- Folded in step 2035 · notes/pending/step2036_IDEAS_ROWS.md · 172b2b769ae4a8fbc2ba063499f98409b38d33cea5551aa4d0bf2af0b15e0a9a -->
+
+# Step 2036 · BANKGAP
+
+Short gaps between matching glyphs distinguished some planted reader layouts from random layouts, but the matched shuffles failed the required range checks and the missing-gap test found only five of eight. The Eyes stayed unopened and no readable text appeared.
+
+| Date / tier / step | Hypothesis and expected observation | Test | Result and receipt |
+|---|---|---|---|
+| 2026-11-28 / Tier 1 / 2036 correctness | Shared-opening short returns without space displacement must match the signed reader difference. | Hand toy, independent brute force and physical tracks on two retained Separator16 sheets. | PASS. 254/364 short returns undisplaced, 256/364 exact reader offsets, and all 108 offset mismatches have a space displacement. Across all gaps all 18 absent-bank returns have a space displacement. [Receipt](../results/bankgap_2036_20261128/STAGE0.json) |
+| 2026-11-28 / Tier 1 / 2036 gates | Structured banks separate from random banks with central matched controls, and a missing bank gap is recognizable. | Seven arms × eight bilingual sheets, 112 controls, frozen gaps 2–20 and four scores. | NOTHING under the frozen decision. P 0/6 despite best AUCs AP2/AP3/ORDER 1.000, BLOCK 0.750, SYM 0.781, MISS 0.719. D 5/8, needs 6/8. Stage 2 gated off. [Grades](../results/bankgap_2036_20261128/STAGE1.json) · [Report](BANKGAP_20261128.md) |
+
+**Proposed EYE_FACTS entry, next free.** **BANKGAP step 2036 — short-gap Separator16 reader-bank fingerprint failed the Eye-size controls.** Tie-deduplicated within-body returns at gaps 2–20 gave AUC 1.000 for AP2 parity, AP3 mod-3 and alphabet-ordered AP2 parity. None of six structured arms passed the paired shuffle and clock range gate. The normalized minimum identified the planted missing distance on 5/8, below 6/8. Known-key tracking found space displacement at all 108 short exact-offset mismatches. The Eyes stayed unopened. [Report](BANKGAP_20261128.md) · [Pilot](../results/bankgap_2036_20261128/STAGE1.json)
+
+NEXT: Measure whether known space-free intervals improve reader-bank discrimination on fresh Separator16 practice sheets.
+
+<!-- Folded in step 2035 · notes/pending/step2037_IDEAS_ROWS.md · 58be33e3f7a176991279876d7b806ad591fbf68c1ff664c9ce9a1c297f10d8fb -->
+
+# Step 2037 · BANKSTEP · lane 3
+
+The short-gap score recognized more planted reader spacings than the original score, and both passed the false-alarm checks. Neither passed the power gate, and four requested spacings could never meet the separated-reader rule, so the Eye messages stayed unopened and nothing readable appeared.
+
+| Step and tier | Hypothesis | Test | Result |
+|---|---|---|---|
+| 2037 / Tier 1 / correctness | Opening-deduplicated forbidden returns detect departures from the undisturbed reader geometry. | Rebuild the archived 1323 packet and ten vectors, replay two 2036 known-key sheets, and track pure rotations, spacing-3 Separator16 and a spacing-15 advance-5 conjugate. | PASS. Archive hashes matched, pure forbidden returns 0/2,387, and 326/326 forbidden Separator16 returns showed actual space displacement. Both transformed score vectors agreed. [Receipt](../results/bankstep_2037_20261128/STAGE0.json) |
+| 2037 / Tier 1 / power | The historical all-spacings contrast is powered at Eye size under Separator16. | Compare frozen unit and survival maxT scores with 200 calibration, 40 fresh null, 16 shuffle and 64 legal planted sheets, including 16 descriptive move-size-32 plants. | UNCLEAR / UNPOWERED. Unit EN 10/24 and FI 18/24, survival EN 18/24 and FI 20/24 on eligible arms. Four of ten spacings violate separation, leaving at most six eligible against the required seven. At least 6/8 correct in one arm for unit and four for survival. False alarms 1/40 and 3/40, both 0/16 on shuffles. Both P fail and F pass. [Pilot](../results/bankstep_2037_20261128/STAGE1.json) |
+| 2037 / Tier 1 / Eye placement | A powered spacing score can flag a bank or exclude a sampled spacing. | One naming-free Eye profile only after a pilot statistic passes both gates. | GATED OFF. Zero Eye reads. All 41 spacings untested on Eyes, with no exclusions or flags. [Stop](../results/bankstep_2037_20261128/STAGE2.json) |
+
+**Proposed EYE_FACTS entry, next free.** **BANKSTEP step 2037 — all-spacings Separator16 pilot gives no information at Eye size.** On six legal spacings, correct detections were 28/48 with the legacy all-gap score and 38/48 with the survival-weighted short-gap score. Spacings 4, 7, 10 and 41 necessarily violate the 27-site separated-reader condition. Both false-alarm gates passed, with 1/40 and 3/40 fresh random-bank flags and 0/16 shuffled flags each. Both frozen power gates failed, stopping the Eye profile and any bank hand-off. [Report](BANKSTEP_20261128.md) · [Grades](../results/bankstep_2037_20261128/STAGE1.json)
+
+NEXT: Preregister a fresh short-gap pilot across all 15 legal spacings with move-size-matched random banks and the same shuffle controls.

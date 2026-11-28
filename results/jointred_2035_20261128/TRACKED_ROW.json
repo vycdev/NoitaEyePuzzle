@@ -1,0 +1,123 @@
+{
+  "budget": {
+    "awake_cap_s": 12600,
+    "gated_ladder_cpu_s_per_case": 900,
+    "gated_multiplicity_cpu_s_per_case": 300,
+    "measured_pilot_process_cpu_s": 4809.448539999999,
+    "pilot_cpu_s_per_case": 600,
+    "workers": 2
+  },
+  "date": "2026-11-28",
+  "exact_keys": 0,
+  "extrapolation": "unmeasured",
+  "family": "Redundancy-matched synthetic Separator sheets",
+  "known_letters": 0,
+  "known_spaces": 0,
+  "multiplicity_readings": null,
+  "multiplicity_sheets_tested": 0,
+  "pilot_gate": "failed",
+  "readable_outputs": 0,
+  "rungs": {
+    "31": {
+      "cells": 275,
+      "constraint_bits": 448.87375926236604,
+      "known_key_checks_passed": 2,
+      "ladder": "gated",
+      "moved": 6,
+      "nominal_key_bits": 176.0299003365183,
+      "pilot": {
+        "all_shuffles_keyless": true,
+        "alternatives": 0,
+        "complete": true,
+        "cpu_process_s": 2404.207347,
+        "exact_keys": 0,
+        "practice": 2,
+        "practice_caps": 2,
+        "recovered": 0,
+        "recovered_cpu_s": [],
+        "shuffle_caps": 2,
+        "shuffle_keys": 0,
+        "shuffles": 2
+      },
+      "readers": 10,
+      "redundancy": 2.549985874014864,
+      "status": "pilot capped"
+    },
+    "39": {
+      "cells": 394,
+      "constraint_bits": 624.4752252841355,
+      "known_key_checks_passed": 2,
+      "ladder": "gated",
+      "moved": 8,
+      "nominal_key_bits": 244.7138932389232,
+      "pilot": {
+        "all_shuffles_keyless": true,
+        "alternatives": 0,
+        "complete": true,
+        "cpu_process_s": 2405.241193,
+        "exact_keys": 0,
+        "practice": 2,
+        "practice_caps": 2,
+        "recovered": 0,
+        "recovered_cpu_s": [],
+        "shuffle_caps": 2,
+        "shuffle_keys": 0,
+        "shuffles": 2
+      },
+      "readers": 13,
+      "redundancy": 2.551858486736743,
+      "status": "pilot capped"
+    },
+    "47": {
+      "cells": 478,
+      "constraint_bits": 787.5997664010389,
+      "known_key_checks_passed": 2,
+      "ladder": "gated",
+      "moved": 9,
+      "nominal_key_bits": 309.06047385781136,
+      "pilot": null,
+      "readers": 15,
+      "redundancy": 2.548367821254904,
+      "status": "known-key checks only"
+    },
+    "59": {
+      "cells": 650,
+      "constraint_bits": 1062.5650983468663,
+      "known_key_checks_passed": 2,
+      "ladder": "gated",
+      "moved": 11,
+      "nominal_key_bits": 416.42722285674915,
+      "pilot": null,
+      "readers": 19,
+      "redundancy": 2.5516225645804824,
+      "status": "known-key checks only"
+    },
+    "71": {
+      "cells": 839,
+      "constraint_bits": 1364.3693521325945,
+      "known_key_checks_passed": 2,
+      "ladder": "gated",
+      "moved": 14,
+      "nominal_key_bits": 534.9610101471351,
+      "pilot": null,
+      "readers": 23,
+      "redundancy": 2.5504089573880155,
+      "status": "known-key checks only"
+    },
+    "83": {
+      "cells": 1027,
+      "constraint_bits": 1663.8960312714094,
+      "known_key_checks_passed": 2,
+      "ladder": "gated",
+      "moved": 16,
+      "nominal_key_bits": 652.2709052829492,
+      "pilot": null,
+      "readers": 27,
+      "redundancy": 2.5509278702989615,
+      "status": "known-key checks only"
+    }
+  },
+  "solver": "jx2032-v1",
+  "step": 2035,
+  "version": "Separator with scaled move size and reader count, no-double guard"
+}
