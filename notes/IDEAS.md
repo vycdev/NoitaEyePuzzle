@@ -1,3 +1,44 @@
+## Daily summary on November 28, 2026 UTC for step 1999
+
+The original reader recovered all four new English practice decks and all four new Finnish decks within 900 seconds per deck.
+The slowest new deck took just over 304 seconds.
+The long run recovered the archived English deck after 1,654 seconds, and the short portfolio found zero keys.
+The reader proved 16 of 16 control searches keyless and found 0 control keys.
+Rehearse ranked 36-cell opening guesses on sealed practice decks with one 450 CPU-second baseline call per guess and measure the total cost to a verified read.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1999 baseline replication / 1 | Thirty-six pattern cells are enough to read at least three new decks in each language. | Run the original reader on four held-out English and four held-out Finnish decks with W4 and glyph-shuffle controls. | **Practice pass.** EN 4/4 and FI 4/4 at both 900 and 1,800 CPU seconds. [Report](SEEDJOIN_20261128.md) |
+| 1999 seed portfolio / 1 | A change to the solver’s starting order rescues at least half of the long-run caps at equal budget. | Try three additional seeds on every baseline cap and the step 1993 English size-16 deck. Run four controls under every seed. | **Long run won the paired comparison.** On the single archived English deck, seed 0 read at 1,654.27 CPU s and the short portfolio read zero at either rung. No 1,800-second baseline caps were eligible for rescue. All 16 control calls proved keyless. [Portfolio](../results/seedjoin_1999_20261128/STAGE3.json) |
+
+| Date | Step | Solver | Family | Known letters and crib | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1999 | jc1966-v2, fresh seed 0 | Separator16 | 36 pattern cells per message, zero named letters, zero supplied key components | EN 4/4 and FI 4/4 by 900, EN 4/4 and FI 4/4 by 1,800. Robust rung passed. | 1,800 CPU s per case, 900 s checkpoint, two workers. |
+| 2026-11-28 | 1999 | sj1999-v1, seed portfolio | Separator16 | 36 pattern cells per message, zero named letters, zero supplied key components | On the single archived English deck, seed 0 read at 1,654.27 CPU s and the short portfolio read zero at either rung. No 1,800-second baseline caps were eligible for rescue. All 16 control calls proved keyless. | Four seeds at 225 and 450 CPU s each, 900 and 1,800 CPU s total. [Tracked rows](../results/seedjoin_1999_20261128/TRACKED_ROWS.json) |
+
+<!-- Folded in step 1999 · notes/pending/step1997_IDEAS_ROWS.md · 442f81d3af6dc567a6f02faa0bdf4325efadb8f21587e234a335a917c22585ee -->
+
+# Step 1997 · Tier 1 handoff
+
+Changing the order of the space decisions recovered the English and Finnish practice messages with different search methods. The selected method stayed too slow, so the fresh check and the trial that would rotate through unknown sites did not run.
+
+| Idea | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1997 exact search-order oracle | 1 | Changing branch order preserves legal keys and replay classes. | Compare exhaustive limited-discrepancy and randomized restart runs with the archived reader, including runs with a forced space site. | **PASS.** All 204 archived cases and 109 forced-site cases matched. Seed zero with restarts disabled reproduced every baseline node count and witness stream. [Oracle](../results/spaceorder_1997_20261128/ORACLE.json) |
+| 1997 supplied-site search order at 12 cells | 1 | Revisiting both sides of early space decisions makes a supplied-site read fast enough to continue. | Give each order 600 CPU seconds on English and Finnish with the move and site supplied. Pick by reads and then summed time. | **Gate failed.** Limited discrepancy read English in 194.29 CPU s and Luby read Finnish in 428.54 CPU s. Both keys replayed all nine messages. The selected limited-discrepancy method missed the 52.31-second English threshold and capped on Finnish. Fresh cases, controls, wrong-site probes and site rotation stayed gated. [Report](SPACEORDER_20261128.md) |
+
+| Date | Step | Solver and version | Key supply | Crib | Development and fresh result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1997 | so1997-v1, Separator16, limited discrepancy and Luby restarts | Space move and space site supplied. Site-withheld run gated | Spaces only, 12 cells per message and 39 distinct cells | 1/2 exact per option. Fresh gated at zero cases | 600 CPU seconds per dev run, two workers. [Tracked row](../results/spaceorder_1997_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1999 · notes/pending/step1998_IDEAS_ROWS.md · 840a6689533c86428bc37b3d4fbd204428eb6abb8b272c8d641e8103a63d4823 -->
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1998 SEPVALUE | 1 | A geometric starting order leaves unusually many early equal sites when only spaces move cards. | Freeze one collision maximum over 720 orders and 82 advances, K83, with 360 random-start references and a cutoff of 238. Gate the exploration on held-out Separator16 detection and matched controls in both languages. | **NOTHING on the Eyes.** English/Finnish detections were 9/10 and 10/10, with 0/30 control flags per language. The single Eye maximum was 217, tail 186/361. [Report](SEPVALUE_20261128.md) |
+
+The screen found most ordered practice decks when spaces moved 16 cards and found none when spaces moved 32. The one Eye reading fell below the cutoff, leaving the starting deck unknown.
+
 ## Daily summary on November 28, 2026 UTC for step 1995
 
 Telling the reader how many cards move let it read three of the four practice decks.
