@@ -1,0 +1,1088 @@
+{
+  "actual_input": false,
+  "baseline": {
+    "bytes": 59333,
+    "path": "results/fastcheck_1987_20261128/STAGE1.json",
+    "sha256": "20920c90dcae12e03eff869aef7bfffc2a4455b7e4e320da0a12fa3700802b50"
+  },
+  "binaries": [
+    {
+      "bytes": 229344,
+      "path": "results/explainrefute_1990_20261128/generated/fc1987-v1.dylib",
+      "sha256": "83c9b89641b6230a58089f9bc5090f5bae9fb387af86986a027402d56ad27f7b"
+    },
+    {
+      "bytes": 286704,
+      "path": "results/explainrefute_1990_20261128/generated/ex1990-v1.dylib",
+      "sha256": "05331ee207e161426cce1c874e6316d983bb9dc8d3d7e9b2459746c2815e96ff"
+    }
+  ],
+  "budget": {
+    "memory_bytes": 5368709120,
+    "stage_awake_s": 4800,
+    "workers": 1
+  },
+  "clock": "Process CPU from writing proposal through tracing and independent root replay. Includes the bounded divide-and-conquer call for rules over two facts.",
+  "cpu_median_max": 0.05,
+  "oracle": {
+    "bytes": 4729,
+    "path": "results/explainrefute_1990_20261128/ORACLE.json",
+    "sha256": "6cafb08f33fb9ed6928ca067b23a76395f75f3788e33d5deff6fe1c1d1ddbad1"
+  },
+  "panels": {
+    "EN1": {
+      "packet": {
+        "bytes": 59014,
+        "path": "results/explainrefute_1990_20261128/generated/pilot/EN1/packet/input.txt",
+        "sha256": "97e3a410a63a830b8e4328dd1122694173021d943a3fe953fd20abf659bc43c5"
+      },
+      "planted_support": [
+        5,
+        9,
+        14,
+        16,
+        20,
+        30,
+        32,
+        33,
+        38,
+        42,
+        44,
+        50,
+        60,
+        73,
+        76,
+        79
+      ],
+      "samples": [
+        {
+          "old_cpu": 5.741026,
+          "old_size": 15,
+          "support": [
+            5,
+            9,
+            14,
+            16,
+            20,
+            30,
+            33,
+            38,
+            42,
+            44,
+            50,
+            59,
+            60,
+            73,
+            76,
+            79
+          ],
+          "tag": "near1-01"
+        },
+        {
+          "old_cpu": 2.74452,
+          "old_size": 4,
+          "support": [
+            5,
+            9,
+            16,
+            20,
+            23,
+            30,
+            32,
+            33,
+            38,
+            42,
+            44,
+            50,
+            60,
+            73,
+            76,
+            79
+          ],
+          "tag": "near1-02"
+        },
+        {
+          "old_cpu": 3.07357,
+          "old_size": 3,
+          "support": [
+            5,
+            7,
+            9,
+            14,
+            16,
+            30,
+            32,
+            33,
+            38,
+            42,
+            44,
+            50,
+            60,
+            73,
+            76,
+            79
+          ],
+          "tag": "near1-03"
+        },
+        {
+          "old_cpu": 2.068727,
+          "old_size": 2,
+          "support": [
+            9,
+            14,
+            16,
+            20,
+            30,
+            32,
+            33,
+            38,
+            42,
+            44,
+            48,
+            50,
+            60,
+            73,
+            76,
+            79
+          ],
+          "tag": "near1-04"
+        },
+        {
+          "old_cpu": 5.827698,
+          "old_size": 15,
+          "support": [
+            1,
+            5,
+            9,
+            14,
+            16,
+            20,
+            30,
+            32,
+            33,
+            38,
+            44,
+            50,
+            60,
+            73,
+            76,
+            79
+          ],
+          "tag": "near1-05"
+        },
+        {
+          "old_cpu": 4.039048,
+          "old_size": 5,
+          "support": [
+            5,
+            9,
+            14,
+            16,
+            20,
+            30,
+            32,
+            33,
+            38,
+            39,
+            42,
+            50,
+            56,
+            60,
+            73,
+            76
+          ],
+          "tag": "near2-01"
+        },
+        {
+          "old_cpu": 0.691106,
+          "old_size": 1,
+          "support": [
+            5,
+            6,
+            14,
+            16,
+            20,
+            30,
+            32,
+            33,
+            38,
+            42,
+            50,
+            60,
+            73,
+            76,
+            77,
+            79
+          ],
+          "tag": "near2-02"
+        },
+        {
+          "old_cpu": 2.450993,
+          "old_size": 2,
+          "support": [
+            5,
+            14,
+            16,
+            20,
+            30,
+            32,
+            33,
+            38,
+            42,
+            44,
+            49,
+            50,
+            60,
+            73,
+            74,
+            76
+          ],
+          "tag": "near2-03"
+        },
+        {
+          "old_cpu": 5.771552,
+          "old_size": 15,
+          "support": [
+            5,
+            9,
+            14,
+            16,
+            17,
+            20,
+            32,
+            33,
+            38,
+            42,
+            44,
+            60,
+            63,
+            73,
+            76,
+            79
+          ],
+          "tag": "near2-04"
+        },
+        {
+          "old_cpu": 5.654894,
+          "old_size": 14,
+          "support": [
+            4,
+            5,
+            9,
+            14,
+            16,
+            20,
+            26,
+            30,
+            33,
+            38,
+            44,
+            50,
+            60,
+            73,
+            76,
+            79
+          ],
+          "tag": "near2-05"
+        },
+        {
+          "old_cpu": 2.033906,
+          "old_size": 2,
+          "support": [
+            1,
+            10,
+            18,
+            24,
+            29,
+            30,
+            32,
+            36,
+            49,
+            60,
+            63,
+            64,
+            71,
+            75,
+            76,
+            77
+          ],
+          "tag": "random-01"
+        },
+        {
+          "old_cpu": 2.08987,
+          "old_size": 2,
+          "support": [
+            18,
+            20,
+            28,
+            30,
+            32,
+            36,
+            37,
+            39,
+            41,
+            42,
+            53,
+            62,
+            64,
+            69,
+            74,
+            79
+          ],
+          "tag": "random-02"
+        },
+        {
+          "old_cpu": 2.195878,
+          "old_size": 2,
+          "support": [
+            5,
+            12,
+            14,
+            17,
+            25,
+            28,
+            43,
+            51,
+            53,
+            57,
+            58,
+            61,
+            63,
+            71,
+            77,
+            80
+          ],
+          "tag": "random-03"
+        },
+        {
+          "old_cpu": 2.150861,
+          "old_size": 2,
+          "support": [
+            8,
+            11,
+            12,
+            13,
+            19,
+            26,
+            30,
+            34,
+            39,
+            50,
+            57,
+            62,
+            63,
+            67,
+            70,
+            73
+          ],
+          "tag": "random-04"
+        },
+        {
+          "old_cpu": 2.357158,
+          "old_size": 2,
+          "support": [
+            0,
+            5,
+            16,
+            23,
+            26,
+            29,
+            34,
+            35,
+            41,
+            44,
+            48,
+            51,
+            57,
+            60,
+            69,
+            77
+          ],
+          "tag": "random-05"
+        },
+        {
+          "old_cpu": 1.762309,
+          "old_size": 2,
+          "support": [
+            12,
+            15,
+            19,
+            31,
+            32,
+            34,
+            42,
+            48,
+            49,
+            54,
+            63,
+            65,
+            68,
+            69,
+            74,
+            76
+          ],
+          "tag": "random-06"
+        },
+        {
+          "old_cpu": 0.679867,
+          "old_size": 1,
+          "support": [
+            2,
+            5,
+            9,
+            10,
+            18,
+            19,
+            25,
+            30,
+            45,
+            51,
+            52,
+            56,
+            60,
+            67,
+            69,
+            73
+          ],
+          "tag": "random-07"
+        },
+        {
+          "old_cpu": 2.684832,
+          "old_size": 3,
+          "support": [
+            9,
+            23,
+            35,
+            40,
+            41,
+            45,
+            48,
+            50,
+            53,
+            54,
+            57,
+            59,
+            60,
+            65,
+            71,
+            80
+          ],
+          "tag": "random-08"
+        },
+        {
+          "old_cpu": 0.691494,
+          "old_size": 1,
+          "support": [
+            2,
+            9,
+            17,
+            21,
+            24,
+            35,
+            36,
+            44,
+            46,
+            54,
+            55,
+            65,
+            67,
+            76,
+            77,
+            78
+          ],
+          "tag": "random-09"
+        },
+        {
+          "old_cpu": 0.93498,
+          "old_size": 1,
+          "support": [
+            2,
+            8,
+            10,
+            12,
+            16,
+            17,
+            19,
+            25,
+            32,
+            34,
+            35,
+            39,
+            45,
+            70,
+            78,
+            82
+          ],
+          "tag": "random-10"
+        }
+      ]
+    },
+    "FI1": {
+      "packet": {
+        "bytes": 62272,
+        "path": "results/explainrefute_1990_20261128/generated/pilot/FI1/packet/input.txt",
+        "sha256": "486dbc27f01e1cd49a69ec303745dfeb3cb4f55dd8d554af54dce381ab2b196d"
+      },
+      "planted_support": [
+        0,
+        8,
+        11,
+        12,
+        14,
+        15,
+        24,
+        26,
+        28,
+        31,
+        42,
+        46,
+        52,
+        55,
+        63,
+        77
+      ],
+      "samples": [
+        {
+          "old_cpu": 5.245586,
+          "old_size": 8,
+          "support": [
+            0,
+            8,
+            11,
+            12,
+            14,
+            15,
+            22,
+            24,
+            26,
+            28,
+            31,
+            42,
+            46,
+            52,
+            63,
+            77
+          ],
+          "tag": "near1-01"
+        },
+        {
+          "old_cpu": 1.252922,
+          "old_size": 1,
+          "support": [
+            0,
+            8,
+            12,
+            14,
+            15,
+            24,
+            26,
+            28,
+            31,
+            42,
+            46,
+            52,
+            55,
+            61,
+            63,
+            77
+          ],
+          "tag": "near1-02"
+        },
+        {
+          "old_cpu": 5.509651,
+          "old_size": 8,
+          "support": [
+            0,
+            8,
+            11,
+            12,
+            14,
+            15,
+            26,
+            28,
+            31,
+            38,
+            42,
+            46,
+            52,
+            55,
+            63,
+            77
+          ],
+          "tag": "near1-03"
+        },
+        {
+          "old_cpu": 3.782262,
+          "old_size": 4,
+          "support": [
+            0,
+            8,
+            11,
+            12,
+            14,
+            15,
+            26,
+            28,
+            31,
+            42,
+            46,
+            52,
+            55,
+            63,
+            69,
+            77
+          ],
+          "tag": "near1-04"
+        },
+        {
+          "old_cpu": 5.317984,
+          "old_size": 8,
+          "support": [
+            0,
+            8,
+            11,
+            12,
+            14,
+            15,
+            24,
+            26,
+            28,
+            42,
+            46,
+            52,
+            55,
+            63,
+            68,
+            77
+          ],
+          "tag": "near1-05"
+        },
+        {
+          "old_cpu": 1.238358,
+          "old_size": 1,
+          "support": [
+            0,
+            8,
+            11,
+            12,
+            14,
+            20,
+            24,
+            26,
+            28,
+            31,
+            42,
+            46,
+            52,
+            57,
+            63,
+            77
+          ],
+          "tag": "near2-01"
+        },
+        {
+          "old_cpu": 1.005302,
+          "old_size": 1,
+          "support": [
+            0,
+            7,
+            8,
+            11,
+            14,
+            15,
+            24,
+            26,
+            28,
+            37,
+            42,
+            46,
+            52,
+            55,
+            63,
+            77
+          ],
+          "tag": "near2-02"
+        },
+        {
+          "old_cpu": 3.334575,
+          "old_size": 2,
+          "support": [
+            0,
+            4,
+            8,
+            11,
+            12,
+            14,
+            15,
+            24,
+            28,
+            31,
+            40,
+            42,
+            46,
+            55,
+            63,
+            77
+          ],
+          "tag": "near2-03"
+        },
+        {
+          "old_cpu": 2.210961,
+          "old_size": 2,
+          "support": [
+            8,
+            11,
+            12,
+            14,
+            15,
+            24,
+            28,
+            31,
+            42,
+            46,
+            52,
+            55,
+            63,
+            73,
+            77,
+            80
+          ],
+          "tag": "near2-04"
+        },
+        {
+          "old_cpu": 0.416342,
+          "old_size": 1,
+          "support": [
+            0,
+            3,
+            8,
+            11,
+            15,
+            16,
+            24,
+            26,
+            28,
+            31,
+            42,
+            46,
+            52,
+            55,
+            63,
+            77
+          ],
+          "tag": "near2-05"
+        },
+        {
+          "old_cpu": 1.054478,
+          "old_size": 1,
+          "support": [
+            2,
+            7,
+            11,
+            12,
+            13,
+            19,
+            20,
+            21,
+            27,
+            35,
+            43,
+            46,
+            50,
+            66,
+            68,
+            70
+          ],
+          "tag": "random-01"
+        },
+        {
+          "old_cpu": 0.899837,
+          "old_size": 1,
+          "support": [
+            0,
+            4,
+            12,
+            15,
+            17,
+            18,
+            20,
+            22,
+            29,
+            30,
+            35,
+            47,
+            60,
+            63,
+            67,
+            77
+          ],
+          "tag": "random-02"
+        },
+        {
+          "old_cpu": 0.913794,
+          "old_size": 1,
+          "support": [
+            0,
+            2,
+            4,
+            21,
+            25,
+            27,
+            29,
+            33,
+            40,
+            42,
+            49,
+            57,
+            58,
+            63,
+            67,
+            68
+          ],
+          "tag": "random-03"
+        },
+        {
+          "old_cpu": 0.770144,
+          "old_size": 1,
+          "support": [
+            3,
+            12,
+            14,
+            20,
+            29,
+            30,
+            37,
+            39,
+            40,
+            43,
+            49,
+            66,
+            70,
+            74,
+            77,
+            78
+          ],
+          "tag": "random-04"
+        },
+        {
+          "old_cpu": 1.253607,
+          "old_size": 2,
+          "support": [
+            2,
+            11,
+            13,
+            17,
+            22,
+            25,
+            35,
+            44,
+            47,
+            48,
+            53,
+            59,
+            63,
+            70,
+            72,
+            74
+          ],
+          "tag": "random-05"
+        },
+        {
+          "old_cpu": 0.917075,
+          "old_size": 1,
+          "support": [
+            1,
+            6,
+            19,
+            25,
+            28,
+            29,
+            39,
+            45,
+            46,
+            49,
+            59,
+            60,
+            68,
+            73,
+            74,
+            80
+          ],
+          "tag": "random-06"
+        },
+        {
+          "old_cpu": 0.675526,
+          "old_size": 1,
+          "support": [
+            0,
+            2,
+            4,
+            10,
+            17,
+            25,
+            30,
+            31,
+            39,
+            49,
+            50,
+            51,
+            55,
+            59,
+            62,
+            76
+          ],
+          "tag": "random-07"
+        },
+        {
+          "old_cpu": 0.371761,
+          "old_size": 1,
+          "support": [
+            2,
+            8,
+            12,
+            18,
+            19,
+            20,
+            31,
+            32,
+            39,
+            41,
+            46,
+            49,
+            53,
+            60,
+            71,
+            79
+          ],
+          "tag": "random-08"
+        },
+        {
+          "old_cpu": 0.763511,
+          "old_size": 1,
+          "support": [
+            9,
+            18,
+            26,
+            28,
+            30,
+            38,
+            39,
+            40,
+            43,
+            45,
+            50,
+            56,
+            60,
+            63,
+            71,
+            79
+          ],
+          "tag": "random-09"
+        },
+        {
+          "old_cpu": 1.509461,
+          "old_size": 2,
+          "support": [
+            14,
+            17,
+            19,
+            22,
+            25,
+            26,
+            35,
+            50,
+            51,
+            52,
+            53,
+            55,
+            58,
+            59,
+            73,
+            75
+          ],
+          "tag": "random-10"
+        }
+      ]
+    }
+  },
+  "per_deck_proposals": 20,
+  "refinement": "Use the signed reason order for a bounded QuickXplain split over the verified reason only. Max eight probes and 25 ms CPU including initial explain/replay. A surviving or unfinished probe cannot prove a rule.",
+  "seeds": {
+    "deck": 19900120261128,
+    "toys": 19900020261128
+  },
+  "size_med_multiplier": 2,
+  "solver": "ex1990-v1",
+  "sources": [
+    {
+      "bytes": 646,
+      "path": "scripts/ex1990_api.hpp",
+      "sha256": "95b2ee5102e7f2dabe309b276285bf8f45053c08fe839aa087a0cd0c8c9c460d"
+    },
+    {
+      "bytes": 16651,
+      "path": "scripts/ex1990_build.py",
+      "sha256": "5c77be0705829faadfdd02f64e8d014c0af86e0d54801f3fde86ecda9a62dae6"
+    },
+    {
+      "bytes": 2491,
+      "path": "scripts/ex1990_move.hpp",
+      "sha256": "568ff0ddec08e6dab238906fa7da550eb2d5688c513862b20db26c2fd879d0d5"
+    },
+    {
+      "bytes": 14585,
+      "path": "scripts/ex1990_oracle.py",
+      "sha256": "d3a42e74dd028a56f69f0bd7ed5ad960b49482f8f8bb6b8de9d7a6116918651d"
+    },
+    {
+      "bytes": 12243,
+      "path": "scripts/ex1990_path_proof.hpp",
+      "sha256": "cfa31a0293b9e2d48ddaa970c74711d0c9fd7caaa39e21e1afd1536cd2b3202f"
+    },
+    {
+      "bytes": 6814,
+      "path": "scripts/ex1990_run.py",
+      "sha256": "82ea493a0a032aeb71009b43ec8f50e62a8a9fcb2eacc9a52860154527954e45"
+    },
+    {
+      "bytes": 10350,
+      "path": "scripts/ex1990_trace.hpp",
+      "sha256": "b87c7b37d933ff9fe438c89c1845efc26cd5b36ac2e745772f2f9fecc95cabfa"
+    },
+    {
+      "bytes": 84365,
+      "path": "scripts/sb1982_v1.cpp",
+      "sha256": "7bfee7192971e77bb00c4cc91876e5985d5e6f20cefeef24d405f3183b7ada2b"
+    },
+    {
+      "bytes": 7141,
+      "path": "scripts/fc1987_build.py",
+      "sha256": "5ba61f2ce667d6db7fbbc4f936f1fff689a328726f3728ba547455623ec0ca4b"
+    },
+    {
+      "bytes": 8188,
+      "path": "scripts/fc1987_paths.hpp",
+      "sha256": "3db85803f61d72d2d4d947e1bda401eee6bbe69ea7ac3947c789e169c8ba764c"
+    },
+    {
+      "bytes": 3796,
+      "path": "scripts/fc1987_api.hpp",
+      "sha256": "17d8dc7cfe41ba639a2f1c9768c136de9fd6917e09d01fdebad0f340c221ea7a"
+    },
+    {
+      "bytes": 1555,
+      "path": "scripts/fc1987_reuse.hpp",
+      "sha256": "ff2ce55e691591a917d305d62cb7da264b0afbd80a1f38568449888d43c84c44"
+    },
+    {
+      "bytes": 1213,
+      "path": "scripts/fc1987_probe.hpp",
+      "sha256": "fde5fafce11c1ed73b36cab34456d0dfaeae0efba58122684b09a2cbfa56e7d5"
+    },
+    {
+      "bytes": 16903,
+      "path": "scripts/cl1985_pilot.py",
+      "sha256": "238561764c4b0bab919d6b18f26b0fdd1817354028736aa67700764bc16a43a5"
+    }
+  ]
+}
