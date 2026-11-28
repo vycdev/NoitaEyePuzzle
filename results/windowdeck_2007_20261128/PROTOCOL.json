@@ -1,0 +1,221 @@
+{
+  "archived_reader_origin_hashes": {
+    "dr2003_grade.py": "0d049ec1ad068b7a9d9a8bcead39dedbdd7c64de608d5e2568c8fcc5ff009647",
+    "dr2003_run.py": "b383c12190c43628eaba7253004caee4f2f87a2d3ec97c8601ff9404071ff633",
+    "dr2003_v1.cpp": "5369b69a42bccdd605f52f571d8816f35efedcac5d6930b8fa494fddb15d3847"
+  },
+  "archived_reader_revision": "baa324048",
+  "awake_s": 664.509,
+  "budgets": {
+    "ceiling_cpu_cap": 120,
+    "maximum_workers": 2,
+    "oracle_hot_cpu": 3,
+    "oracle_proof_wall_s": 45,
+    "reader_cpu": 900,
+    "withheld_cpu": 450
+  },
+  "build": [
+    "clang++",
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "ceiling": "Supply move and all true pre-window space decisions, optimize the same vote score with single-worker CP-SAT, bound forced positions across optimal completions and record the first sealed result's distances. Stop if 3/4 sealed positions are over 16 swaps away.",
+  "chain": "Unchanged dr2003-v1 Mode 1, in gauge with advance 1, from each recovered deck. Accept only a legal exact nine-body replay. Require 3/4 plants and 0/2 controls. Feasibility only.",
+  "cohorts": {
+    "dev": {
+      "en1": "EN1",
+      "en2": "EN2",
+      "fi1": "FI1",
+      "fi2": "FI2"
+    },
+    "oracle": {
+      "en1": "EN1",
+      "en2": "EN2",
+      "en3": "EN1",
+      "en4": "EN2",
+      "fi1": "FI1",
+      "fi2": "FI2",
+      "fi3": "FI1",
+      "fi4": "FI2"
+    }
+  },
+  "controls": {
+    "W4": "fi1",
+    "shuffle": "en1"
+  },
+  "detector": {
+    "bytes": 33560,
+    "path": "results/windowdeck_2007_20261128/generated/eg1279_detector.dylib",
+    "sha256": "c60afa05e34d51fb12072688e57fda73b678b7f5d7bcc797915b94d7eb98d591"
+  },
+  "detector_name": "Detector",
+  "evidence_only": "Synthetic only. Synthetic framing and practice inputs are allowlisted through listed archive receipts. No Eye ciphertext or actual-input run.",
+  "exact_repeat": "None in IDEAS and research map. CK1225 used external transport families, EF1247 checked conjugacy under keys, and 1969 used detected windows in a crib join.",
+  "executable": {
+    "bytes": 56760,
+    "path": "results/windowdeck_2007_20261128/generated/wd2007-v1",
+    "sha256": "f71e6c29195b074497b3ae62c3b06e260a8bbca43b2d221803c8bf7059388e19"
+  },
+  "gauge": "Minimize transposition distance over the full AGL(1,83) affine orbit; also report rotation-only after both decks are in unit coordinates.",
+  "input_pins": {
+    "geometry": {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    "source_plan": {
+      "bytes": 7998,
+      "path": "results/recoverafter_1941_20261127/PRACTICE_FREEZE.json",
+      "sha256": "3c78f65a49bd7a4c5c2d8001263b31d9a9f58a0a2e2dca71125b8b47b682cfcc"
+    },
+    "sources": {
+      "EN1": {
+        "id": 71463,
+        "normalized_sha256": "4e1e60c691d87d320b98b0e7e74330a3beeca74b102d6905a91a10525ab46d58",
+        "raw": {
+          "bytes": 452746,
+          "path": "results/windowdeck_2007_20261128/generated/sources/pg71463.txt",
+          "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+        },
+        "upstream": {
+          "bytes": 452746,
+          "path": "results/movefree_1956_20261127/generated/pg71463.txt",
+          "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+        }
+      },
+      "EN2": {
+        "id": 79786,
+        "normalized_sha256": "93d52ad1b07c5d5d83d8ba53e06a381a7dc7d3186cb2b16a67c2d0c249d23c9a",
+        "raw": {
+          "bytes": 41810,
+          "path": "results/windowdeck_2007_20261128/generated/sources/pg79786.txt",
+          "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+        },
+        "upstream": {
+          "bytes": 41810,
+          "path": "results/movefree_1956_20261127/generated/pg79786.txt",
+          "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+        }
+      },
+      "FI1": {
+        "id": 75321,
+        "normalized_sha256": "bc5ec01361c44c2c7aa9e16c301c142b859be4d3c46ec4339266ed2091ad4530",
+        "raw": {
+          "bytes": 67291,
+          "path": "results/windowdeck_2007_20261128/generated/sources/pg75321.txt",
+          "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+        },
+        "upstream": {
+          "bytes": 67291,
+          "path": "results/movefree_1956_20261127/generated/pg75321.txt",
+          "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+        }
+      },
+      "FI2": {
+        "id": 73321,
+        "normalized_sha256": "980ccda39a01ce2910fc38b1978a50de71978258e57426d4b45d57dd139d8269",
+        "raw": {
+          "bytes": 153998,
+          "path": "results/windowdeck_2007_20261128/generated/sources/pg73321.txt",
+          "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+        },
+        "upstream": {
+          "bytes": 153998,
+          "path": "results/movefree_1956_20261127/generated/pg73321.txt",
+          "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+        }
+      }
+    }
+  },
+  "master_seeds": {
+    "dev": {
+      "en1": 9758090209163995753,
+      "en2": 9812211210246404085,
+      "fi1": 5266023060072468720,
+      "fi2": 10819245091464390085
+    },
+    "oracle": {
+      "en1": 8555520373462363621,
+      "en2": 733294269004708797,
+      "en3": 13302961053828189707,
+      "en4": 2200655846717024301,
+      "fi1": 15276660353468475591,
+      "fi2": 15572607367565686941,
+      "fi3": 2281107517199847577,
+      "fi4": 3764172619410958707
+    }
+  },
+  "model": "83 positions, unit advance, 16 moved sites, shared-prefix schedule bits",
+  "objective": "One vote per distinct ordered glyph arrow within each separate detected window if D0 R_right inv(R_left) inv(D0) maps its first glyph to its second. Each arrow may fail independently. No reader-bank constraint in the window objective. Compare scores as exact fractions of available votes across sheets.",
+  "oracle": "Native and scalar checks on all planted windows and detected literal copies. For each known complete hypothesis, test all one-transposition alternatives at fixed move and true schedule, and a 3-CPU-second joint hot-start search. Higher score or a non-gauge tie that cannot replay at its own move falsifies the joint planted objective. If neither is witnessed, use the frozen exact joint decision model. Require 7/8 certified successes. Never retune on these sheets.",
+  "replay_equivalence": "At the candidate move, enumerate all 83 possible space reader sites. Each determines all space times from ciphertext. A legal bank must include the space site, include all occupied letter sites, forbid adjacent sites, extend to 27 readers and obey the no-double predicate. Replay-equivalent ties are allowed.",
+  "seed_rule": "First 8 bytes of SHA-256 wd2007-v1/<label>, big-endian",
+  "source_pins": [
+    {
+      "bytes": 4552,
+      "path": "scripts/wd2007_archive.py",
+      "sha256": "459cf35c7b350fadab909ae32008c9ec5ec4c022e0d43021c50d21a655dfd1f8"
+    },
+    {
+      "bytes": 7138,
+      "path": "scripts/wd2007_cases.py",
+      "sha256": "d1b8bc3dfb3f10cec2952baf4aee8da19e79ed31f9e30fc2596fb4fc3c7417d9"
+    },
+    {
+      "bytes": 10097,
+      "path": "scripts/wd2007_model.py",
+      "sha256": "feae9737667047c148ed9334430a4993d653833dcb2bd27c811e6f6efe2a68d2"
+    },
+    {
+      "bytes": 15578,
+      "path": "scripts/wd2007_run.py",
+      "sha256": "27f46fab4582bd9f6b11559c58c08eec3454ad67d5607c668c66798d1b6156bc"
+    },
+    {
+      "bytes": 13650,
+      "path": "scripts/wd2007_search.py",
+      "sha256": "e93e50428792d916a6d91edb6ca79ffad92cf21dacf98ae705fda1815518a601"
+    },
+    {
+      "bytes": 12281,
+      "path": "scripts/wd2007_v1.cpp",
+      "sha256": "ab8f15d2a65e2b89a0a19e2fa2cd24b0f6eb5ba22ea4f1a11bdf94a6fda089f1"
+    },
+    {
+      "bytes": 4526,
+      "path": "scripts/wj1969_cases.py",
+      "sha256": "6bc79e81d17ae3325e2fbcbb2b86d5ef75d26bd29ffb42f832bdb31fcbf05a80"
+    },
+    {
+      "bytes": 2465,
+      "path": "scripts/wj1969_windows.py",
+      "sha256": "f8508efe71f37e1c313e8c67b75da9546e6d4a54fee14a24192bf6124c78d493"
+    },
+    {
+      "bytes": 4795,
+      "path": "scripts/fs1883_geometry.py",
+      "sha256": "7383c4786349cc32a577eee60f8b63786ae5865a19c91aee055c3a922dfa38da"
+    },
+    {
+      "bytes": 1469,
+      "path": "scripts/eg1279_detect.cpp",
+      "sha256": "8682608b32f62d9c8f9d202cea9d0a4fe86a1ab3a4adc976719afb3cfc832035"
+    }
+  ],
+  "status": "FROZEN_BEFORE_DRAW",
+  "toolchain": {
+    "clang": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "ortools": "9.15.6755",
+    "python": "3.12.15",
+    "z3": "5.3.2.0"
+  },
+  "toy_checks": {
+    "affine_brute_force_comparisons": 1740,
+    "toy_map_values": 1620
+  },
+  "utc": "2026-11-28T10:44:04.501+00:00",
+  "withheld": "Four dev plants plus one copy-span-preserving glyph shuffle and one W4 using the same copied words. 3/4 plants must be within 16 swaps on the full affine metric and strictly above both optimized control fractions. Retain inputs and seal all outputs before grading."
+}
