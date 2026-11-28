@@ -1,0 +1,357 @@
+{
+  "arms": {
+    "A": "bt2021 bank and phase, supplied Separator16 move; intersect its available space sites with the shared chart probe",
+    "B": "sr2025 root, move withheld with legal support 2 to 35; independent joint chart and reader propagation in coordinates with the space reader at zero"
+  },
+  "awake_seconds": 566.645318,
+  "bank_prior": {
+    "bytes": 4800,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/banktree_2021_20261128/PRIOR.json",
+    "sha256": "3d6c7dab0537057ef52ce59f3be2a76e13b5de6a4ade97fe5d0f276030127398"
+  },
+  "builds": {
+    "bt": {
+      "bytes": 111176,
+      "path": "results/windowtie_2028_20261128/generated/bt2021",
+      "sha256": "d3dc8470dc054d1c584c6b13c1d2f800077192908c8eaa57cf97707f24c04190"
+    },
+    "sr": {
+      "bytes": 57304,
+      "path": "results/windowtie_2028_20261128/generated/sr2025",
+      "sha256": "c9f3c72172dc477a7d3299f946ce7b37782a1b9e662839394b55d1156a5d8cf5"
+    },
+    "tie": {
+      "bytes": 75656,
+      "path": "results/windowtie_2028_20261128/generated/wt2028-ties",
+      "sha256": "a5a71ea82ba4766296c07637362b4cab7a2ebe089db0aa2f3d48391efb508e10"
+    }
+  },
+  "case_plan": {
+    "bytes": 815043,
+    "path": "results/windowtie_2028_20261128/generated/PILOT_PLAN.json",
+    "sha256": "2ec57ecea157e3aae9034669b58c3ae7ef767108df61ae0a7626971b0c815e0a"
+  },
+  "depth": "Ceiling of the percentage of clock-ordered shared opening nodes. Same retained cut per sheet.",
+  "diagnostic_cut_percent": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    35,
+    50,
+    75,
+    100
+  ],
+  "gate": {
+    "all_real_truths_survive": true,
+    "depth_percent": 25,
+    "max_check_cpu_s": 2.0,
+    "out_of": 8,
+    "qualifying_sheets": 6,
+    "rejection_percent": 90,
+    "score": "A cutoff counts only proved rejection under the per-check budget. A real arm must qualify on six sheets and retain truth at all cuts. The control must not account for its improvement: a truth-preserving realignment reaching at least the real rate on six qualifying sheets would veto it. Raw sham rejections that also reject truth supply no qualifying improvement.",
+    "stage2": "Only passing arms. Four new 2 EN/2 FI legal practice sheets; size 2\u201335; one FI leading space. Reveal flags through the fifth shared space node. At most 1,200 CPU seconds per case, truth among at most 64 complete survivors on >=3/4. Arm A continues to the supplied-move mf2023 deck and co2000-v1 reader, >=98% on >=3/4; B stops at schedules. W4, ciphertext shuffle and wrong-window controls require 0/3."
+  },
+  "hazard": [
+    0.16794702146993684,
+    0.010002570034037891,
+    0.029042539360110697,
+    0.15480065868515758,
+    0.19302018499951745,
+    0.23929560698444052,
+    0.24299638438311605,
+    0.27852933914078476,
+    0.31071350083239313,
+    0.3277064096747265,
+    0.4101305269569742,
+    0.4093428246462722,
+    0.4411791139248884,
+    0.5209307242639483,
+    0.5693534934267127,
+    0.5928710319063747,
+    0.61631135240113,
+    0.5195933102289435,
+    0.6513265095119934,
+    0.46351824817518245,
+    0.4894289340101523,
+    0.463131067961165,
+    0.45882352941176474,
+    0.5035,
+    0.43000000000000005,
+    0.6278260869565218,
+    0.5408333333333334,
+    0.5,
+    0.3775,
+    0.3775,
+    0.3775,
+    0.3775,
+    0.3775,
+    0.5
+  ],
+  "inputs": {
+    "heldout_cut_receipt": {
+      "bytes": 66190,
+      "path": "results/schedprice_2027_20261128/STAGE3.json",
+      "sha256": "9d814cd7411800f031987b46b194a11d8a4688ccf9bafe28f8802adfd4c376c9"
+    },
+    "historical_cut_receipt": {
+      "bytes": 9398,
+      "path": "results/schedprice_2027_20261128/STAGE1.json",
+      "sha256": "847b2b6eb286bd75527b64895411f4a0053d9e04f6869f3c6615a18e944bbcd7"
+    },
+    "sheets": {
+      "price-en1": {
+        "copied_position_checks": 24817,
+        "cuts": [
+          52,
+          61,
+          71,
+          0,
+          62,
+          0,
+          64,
+          67,
+          72
+        ],
+        "input": {
+          "bytes": 29949,
+          "path": "results/schedprice_2027_20261128/generated/sheets/price-en1.json",
+          "sha256": "6d8b0d34241bebf2f30006066951f916240fcdbb81fc5de4baff20bf634200f9"
+        },
+        "retained": {
+          "bytes": 29949,
+          "path": "results/windowtie_2028_20261128/generated/price-en1.json",
+          "sha256": "6d8b0d34241bebf2f30006066951f916240fcdbb81fc5de4baff20bf634200f9"
+        },
+        "shared_decisions": 359
+      },
+      "price-en2": {
+        "copied_position_checks": 24817,
+        "cuts": [
+          53,
+          58,
+          68,
+          0,
+          64,
+          0,
+          71,
+          74,
+          74
+        ],
+        "input": {
+          "bytes": 29977,
+          "path": "results/schedprice_2027_20261128/generated/sheets/price-en2.json",
+          "sha256": "6d8631dccba6b0ba43e252362ceb488c10312796b4400184031628c9f87a5205"
+        },
+        "retained": {
+          "bytes": 29977,
+          "path": "results/windowtie_2028_20261128/generated/price-en2.json",
+          "sha256": "6d8631dccba6b0ba43e252362ceb488c10312796b4400184031628c9f87a5205"
+        },
+        "shared_decisions": 369
+      },
+      "price-en3": {
+        "copied_position_checks": 24817,
+        "cuts": [
+          54,
+          59,
+          69,
+          0,
+          62,
+          0,
+          71,
+          74,
+          72
+        ],
+        "input": {
+          "bytes": 30218,
+          "path": "results/schedprice_2027_20261128/generated/sheets/price-en3.json",
+          "sha256": "0e637d76857c6d66806ff38db07e237ce86334d8d040067d9feaa5db088e590e"
+        },
+        "retained": {
+          "bytes": 30218,
+          "path": "results/windowtie_2028_20261128/generated/price-en3.json",
+          "sha256": "0e637d76857c6d66806ff38db07e237ce86334d8d040067d9feaa5db088e590e"
+        },
+        "shared_decisions": 360
+      },
+      "price-en4": {
+        "copied_position_checks": 24817,
+        "cuts": [
+          52,
+          61,
+          71,
+          0,
+          61,
+          0,
+          85,
+          88,
+          71
+        ],
+        "input": {
+          "bytes": 30081,
+          "path": "results/schedprice_2027_20261128/generated/sheets/price-en4.json",
+          "sha256": "73dc1937287d69e1d22de7e9b07186d99f47208c666bf7844f96366d0442e9b2"
+        },
+        "retained": {
+          "bytes": 30081,
+          "path": "results/windowtie_2028_20261128/generated/price-en4.json",
+          "sha256": "73dc1937287d69e1d22de7e9b07186d99f47208c666bf7844f96366d0442e9b2"
+        },
+        "shared_decisions": 386
+      },
+      "price-fi1": {
+        "copied_position_checks": 24817,
+        "cuts": [
+          53,
+          60,
+          70,
+          0,
+          74,
+          0,
+          83,
+          86,
+          66
+        ],
+        "input": {
+          "bytes": 30655,
+          "path": "results/schedprice_2027_20261128/generated/sheets/price-fi1.json",
+          "sha256": "b8d0276f1fb41973a4c9dc8e03dc2dac5c67cd9fcc4e7c788c51530258726449"
+        },
+        "retained": {
+          "bytes": 30655,
+          "path": "results/windowtie_2028_20261128/generated/price-fi1.json",
+          "sha256": "b8d0276f1fb41973a4c9dc8e03dc2dac5c67cd9fcc4e7c788c51530258726449"
+        },
+        "shared_decisions": 394
+      },
+      "price-fi2": {
+        "copied_position_checks": 24817,
+        "cuts": [
+          50,
+          61,
+          71,
+          0,
+          58,
+          0,
+          67,
+          70,
+          68
+        ],
+        "input": {
+          "bytes": 30116,
+          "path": "results/schedprice_2027_20261128/generated/sheets/price-fi2.json",
+          "sha256": "98f009caecdd86508c0006ba6b78203aab71f7a729d148e39f5c4bd0a90cc7d5"
+        },
+        "retained": {
+          "bytes": 30116,
+          "path": "results/windowtie_2028_20261128/generated/price-fi2.json",
+          "sha256": "98f009caecdd86508c0006ba6b78203aab71f7a729d148e39f5c4bd0a90cc7d5"
+        },
+        "shared_decisions": 352
+      },
+      "price-fi3": {
+        "copied_position_checks": 24817,
+        "cuts": [
+          53,
+          60,
+          70,
+          0,
+          68,
+          0,
+          77,
+          80,
+          78
+        ],
+        "input": {
+          "bytes": 30872,
+          "path": "results/schedprice_2027_20261128/generated/sheets/price-fi3.json",
+          "sha256": "3f06e830fa876e1e9b9c8f73118c123d1e056c6b9ad7f0de1e065e60132aeb76"
+        },
+        "retained": {
+          "bytes": 30872,
+          "path": "results/windowtie_2028_20261128/generated/price-fi3.json",
+          "sha256": "3f06e830fa876e1e9b9c8f73118c123d1e056c6b9ad7f0de1e065e60132aeb76"
+        },
+        "shared_decisions": 393
+      },
+      "price-fi4": {
+        "copied_position_checks": 24817,
+        "cuts": [
+          0,
+          59,
+          69,
+          0,
+          61,
+          0,
+          70,
+          73,
+          71
+        ],
+        "input": {
+          "bytes": 29798,
+          "path": "results/schedprice_2027_20261128/generated/sheets/price-fi4.json",
+          "sha256": "33182d9c193cec70376f0175f625f52e51c867bdec7dc81f0c8acd96ebaf2e34"
+        },
+        "retained": {
+          "bytes": 29798,
+          "path": "results/windowtie_2028_20261128/generated/price-fi4.json",
+          "sha256": "33182d9c193cec70376f0175f625f52e51c867bdec7dc81f0c8acd96ebaf2e34"
+        },
+        "shared_decisions": 328
+      }
+    },
+    "ties": {
+      "bytes": 47898,
+      "path": "results/schedprice_2027_20261128/TIES.json",
+      "sha256": "8f7f3d341f436587f433895201652e778c9a4f26e5ca2f4bfc859eac88487e0b"
+    }
+  },
+  "primary_cut_percent": [
+    10,
+    25
+  ],
+  "sampling": "Step 2025 weighted exponential race. Fix true parent. Select first 25 distinct wrong eight-bit continuations, plus the true continuation. Freeze exact requests as a packet.",
+  "scripts": [
+    {
+      "bytes": 35811,
+      "path": "scripts/wt2028_run.py",
+      "sha256": "f576b8aceb28ea92063a156e3808ac9a933640ee3fbdb780fe695ac91cdefc9e"
+    },
+    {
+      "bytes": 20652,
+      "path": "scripts/wt2028_ties.cpp",
+      "sha256": "a604832ff97a71b7fcf11b6240f4715f5aba001660fec401c049791b520e1b89"
+    },
+    {
+      "bytes": 18240,
+      "path": "scripts/sr2025_pilot.py",
+      "sha256": "989f334409e76a3adea387c797174ba84157abab507cce0e013bb42f492c6431"
+    },
+    {
+      "bytes": 18223,
+      "path": "scripts/sr2025_run.py",
+      "sha256": "0bef13a6a63112e4862384c778c4de1392acd01cfa0a92df3d33b35bf8e80e7d"
+    },
+    {
+      "bytes": 23342,
+      "path": "scripts/bt2021_run.py",
+      "sha256": "4a763dbbcb8f81e3ac15f2ebdcf96ea0b59eebb3a5bd2dd56f52e513c9c1b832"
+    },
+    {
+      "bytes": 5945,
+      "path": "scripts/bt2021_inputs.py",
+      "sha256": "8c801544b17857506471a8fbe49a3b20868df62821b9bccf52d97573a2f8e80e"
+    }
+  ],
+  "status": "FROZEN",
+  "utc": "2026-11-28T18:48:54.646+00:00",
+  "variants": {
+    "augmented_no_ties": "Run the chart propagator with zero windows on baseline survivors where real rejects. This measures ordinary bank/path strengthening on the actual gains, and adds no gate condition.",
+    "baseline": "Identical native queries and parents, with no window ties.",
+    "real": "T1 with transitive equality closure and T2 with a shared transitive chart, common reader bank and reversible actions. Keep unresolved probes.",
+    "realigned": "Same windows and unique pair count, random coherent shifts in [-4,4] per body within legal extents. Shifts chosen without glyph values or answers. Static chart failures and rejection of truth are reported."
+  },
+  "wrong_per_case_and_cut": 25
+}
