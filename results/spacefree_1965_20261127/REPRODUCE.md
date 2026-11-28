@@ -19,14 +19,16 @@ ancestry and the binary hash before it dispatches a timed case.
 ~/eyeloop/venv/bin/python -B scripts/sf1965_toys.py
 ~/eyeloop/venv/bin/python -B scripts/sf1965_run.py ladder
 ~/eyeloop/venv/bin/python -B scripts/sf1965_run.py controls
-~/eyeloop/venv/bin/python -B scripts/sf1965_fresh.py run
+~/eyeloop/venv/bin/python -B scripts/sf1965_fresh_1941.py
 ~/eyeloop/venv/bin/python -B scripts/sf1965_near.py
 ```
 
 Run the fresh stage only after a control pass and with the committed
-`FRESH_SEEDS.json`. Its `draw` subcommand is for a new cohort and must be
-followed by a seed commit and push before generation. Skip gated stages per
-the checkpoint. The solver uses the compile flags in `sh1950_run.COMPILE`.
+`FRESH_SEEDS.json` and the pushed
+[generator correction](FRESH_GENERATOR_CORRECTION.json). The original
+`sf1965_fresh.py draw` subcommand draws a new cohort and requires a seed
+commit and push before generation. Skip gated stages per the checkpoint.
+The solver uses the compile flags in `sh1950_run.COMPILE`.
 Keep temp, binaries, packets, and witnesses under this task's ignored
 `generated/` directory. Rebuild the binary there with
 `clang++ -std=c++20 -O3 -Wall -Wextra -Werror scripts/sf1965_v1.cpp -o
