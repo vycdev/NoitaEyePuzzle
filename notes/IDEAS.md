@@ -1,3 +1,20 @@
+## Daily summary — November 28, 2026 UTC, step 1977
+
+We tested whether copied passages reveal the special card move used for spaces in a practice version of the puzzle.
+Both practice decks read completely from twelve opening characters per message when we supplied the correct move.
+The search timed out on both decks with the move withheld, even with every space position supplied.
+Small changes to the planted move gave no additional matches, and the total number of moves that fit remains unknown.
+The next test should use repeated symbols at known spaces to rule out possible moves before searching the full decks.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1977 intake / 1 | The previous depth-first solver can still read the copied pilots with the space move supplied. | Reproduce the archived English witness and run the two copied decks at 12 opening characters per message. | **PASS.** The archive matched the witness hash and 56 nodes. The copied decks each read 1,027 characters and re-encrypted all nine bodies. [Intake](../results/movewindow_1977_20261128/STAGE0.json) |
+| 1977 move search / 1 | Verified copy relabellings and known space positions narrow the whole 16-card move to at most 16 candidates. | Compare the exact model with brute force on 24 toy decks. Freeze the solver, then search both copied pilots with the move withheld. | **UNCLEAR.** Both searches capped with zero verified classes. A separate check fit each revealed move and rejected 1,296 nearby variants per deck. The total class counts remain unresolved. [Report](MOVEWINDOW_20261128.md) |
+
+| UTC date | Step | Solver and inputs | Rung and reads | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 | 1977 | mw1977-v1 plus sf1965-v1, Separator16, all key fields withheld, oracle windows and full space masks on rung A, 12-letter pattern crib reserved for hand-off | A capped at zero verified classes on both decks. B, C, hand-offs, controls and fresh cases stayed behind the gate. Supplied-move intake read 2/2. | A target 1,200 solver CPU s per deck, observed 1,200.23 and 1,205.09. [Tracked row](../results/movewindow_1977_20261128/TRACKED_ROW.json) |
+
 ## Daily summary — November 28, 2026 UTC, step 1972
 
 We tested whether copied passages could help solve a practice puzzle from shorter openings.
