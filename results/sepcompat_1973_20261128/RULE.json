@@ -1,0 +1,522 @@
+{
+  "G": 24,
+  "alternate_sources": {
+    "en": {
+      "book": 79786,
+      "clone": "lane1",
+      "middle_half_tokens": 18856,
+      "path": "results/movefree_1956_20261127/generated/pg79786.txt",
+      "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4",
+      "title": "His sacred family"
+    },
+    "fi": {
+      "book": 75321,
+      "clone": "lane1",
+      "middle_half_tokens": 30373,
+      "path": "results/movefree_1956_20261127/generated/pg75321.txt",
+      "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99",
+      "title": "Kuolemaan tuomittu"
+    }
+  },
+  "arms": {
+    "L1249": "Step 1970 shared L1249 on S-A sources.",
+    "N1": "Step 1970 independent per-body keys, cycling its three N1 laws in archived order (67 Separator16, 67 W4, 66 L1249). Use S-A sources.",
+    "S-A": "Step 1970 shared Separator16 including universal no-double conditioning.",
+    "S-A holdout": "100 further S-A sheets from disjoint prose and key seeds.",
+    "S-B": "Exact ra1941_model.key('Separator16', bank_seed, move_seed), also used by the 1965 and 1966 practice draws. Step 1942 ss1942_inputs.frozen_key returns identical keys for identical seeds. No rejection for doubles.",
+    "S-C": "S-A reader bank and reset; uniformly choose the space move's 16-site support from the 27 reader sites and uniformly derange that support. This always satisfies the universal no-double constraint.",
+    "S-D": "S-A mechanic on alternate prose. Apply step 1970 normalization and the identical tree and literal-copy projection.",
+    "W4": "Step 1970 shared W4 on S-A sources."
+  },
+  "awake_seconds": 190.95558070810512,
+  "baseline_sources": {
+    "en": {
+      "book": 1400,
+      "middle_half_tokens": 475864,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    "fi": {
+      "book": 11940,
+      "middle_half_tokens": 300802,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    }
+  },
+  "budget_awake_seconds": 9000,
+  "counts": {
+    "L1249": 200,
+    "N1": 200,
+    "S-A": 200,
+    "S-A holdout": 100,
+    "S-B": 200,
+    "S-C": 200,
+    "S-D": 200,
+    "W4": 200
+  },
+  "dependencies": {
+    "results/commtrim_1761_20261125/PROTOCOL.json": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a",
+    "results/editcells_1267_20261110/HANDOFF.json": "f7544c566cc679956328a5b27ccf4bf0a72b349b73232e7812017e43a3c2c72d",
+    "results/extraties_1246_20261110/OVERLAP_REPLAY1246.json": "3a5b0747b2fd26a835c80cb2c11777a91d23fc689f63d4c265a5ad06ba328fdd",
+    "results/markedcards_1961_20261128/RULE.json": "c2768a535f0c968a651bb5dbc6f590fc03b8dfaa894b4ca79e973a950fad8cb9",
+    "results/near_class_replication_20261025/SOURCES.json": "2bd7b13a8a7b53db261a02d50fcd7c8087e3e9c8ba118006c95ab4d195cd5492",
+    "results/overlap_1251_20261110/WINDOWS.json": "dd36ee5796ddbe050ef2a4f312324529823af4287a5be6408052779b15cff77b",
+    "results/recoverafter_1941_20261127/PRACTICE_FREEZE.json": "3c78f65a49bd7a4c5c2d8001263b31d9a9f58a0a2e2dca71125b8b47b682cfcc",
+    "results/relabelwidth_1953_20261127/STAGE3.json": "f2662538c5fd5b23ab77a2f244ba40ffd2a9f6f6969c754cf042813553ea7021",
+    "results/returngeom_1970_20261128/RULE.json": "856084181eabf4f442603868f95fedf9cb61a4f2e243247e1ff75960d85f34ce",
+    "results/returngeom_1970_20261128/STAGE2.json": "b1eadf7544407d473ea96c700fba8adb2587dfc77fb186d70b5567a6f2631e9d",
+    "results/returngeom_1970_20261128/STAGE3.json": "57079b4abc09c084ecf5f92843eb99e402b8fb66df3e2dabb90499a4df332c6b",
+    "results/sepcompat_1973_20261128/STAGE0.json": "7deda9af9338aa5ffcb01f340ccf9a44ff69178c11596a3ce902ae35d6d8794a",
+    "results/softties_1933_20261127/EYE.json": "7243d773c958a9c4e7855ce34d832c2dc4d608d33dfcab19ca2ee445d6a7e3b5",
+    "scripts/cr1413_common.py": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6",
+    "scripts/cz1759_model.py": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c",
+    "scripts/cz1760_packets.py": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795",
+    "scripts/eg1279_generator.py": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1",
+    "scripts/el1774_model.py": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b",
+    "scripts/fm1577_common.py": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe",
+    "scripts/mk1961_practice.py": "53345ed220a39751640dcc56ccfef5162e8fea7e122089c55be2ad5c5f9a24b7",
+    "scripts/nc1957_decks.py": "cb5c1675545cb89f62751765cda7a56c8e5500a60bf0bd6687ba49b88d0ae1e5",
+    "scripts/nc1957_geometry.py": "a53bc12a880797e868830440f9ebc10b1810447e95fadefcfc1b166d52cde630",
+    "scripts/nc1957_model.py": "57f36acde7cdabbd672847f829f2a2e1f56c330843992e30fad5ef33a2f55a19",
+    "scripts/nc1957_run.py": "e41136ea15cc2917c1a62ceee0a3627bf1b82b86f4ceb91175043ca732e1f81e",
+    "scripts/nj1775_model.py": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239",
+    "scripts/ra1941_model.py": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7",
+    "scripts/rg1970_measure.py": "07b7d241ec14c836414856dc0b57bc6c07b261c8fdf779bd69ebb68822301b2c",
+    "scripts/rg1970_practice.py": "6fc211f08a655a71adfd9ceb95283553f6cb5559839d3254e3db28376837f14f",
+    "scripts/rg1970_run.py": "a395061b7ef86dc219309546e8d298514ae1a79a2275decbb223659674ca3542",
+    "scripts/sc1973_run.py": "5d1fc82975d1d8ee82dc441adec8e908148263c34c3cf0264cfd7e0a9d0077f2",
+    "scripts/ss1942_generator.cpp": "9dce052f735a44f87550b3f644f55e055d7209d4f00aa21b2cc2a3c59a7a1c5e",
+    "scripts/ss1942_inputs.py": "89921b2f1f4141d0b84a38e6f301aad750c0c782ec864ff511eb4c20bce1bd60"
+  },
+  "form": "exposure_weighted",
+  "frame": {
+    "copy_windows": [
+      [
+        0,
+        52,
+        2,
+        64,
+        25
+      ],
+      [
+        1,
+        28,
+        2,
+        33,
+        28
+      ],
+      [
+        1,
+        31,
+        2,
+        71,
+        25
+      ],
+      [
+        1,
+        59,
+        2,
+        69,
+        27
+      ],
+      [
+        1,
+        61,
+        2,
+        36,
+        25
+      ],
+      [
+        4,
+        62,
+        6,
+        71,
+        28
+      ],
+      [
+        4,
+        62,
+        7,
+        74,
+        28
+      ],
+      [
+        4,
+        62,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        56,
+        8,
+        57,
+        33
+      ],
+      [
+        6,
+        67,
+        7,
+        70,
+        34
+      ],
+      [
+        6,
+        67,
+        8,
+        68,
+        30
+      ],
+      [
+        6,
+        70,
+        8,
+        71,
+        28
+      ],
+      [
+        6,
+        71,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        81,
+        7,
+        84,
+        26
+      ],
+      [
+        7,
+        33,
+        8,
+        32,
+        33
+      ],
+      [
+        7,
+        67,
+        8,
+        65,
+        33
+      ],
+      [
+        7,
+        73,
+        8,
+        71,
+        28
+      ],
+      [
+        7,
+        74,
+        8,
+        72,
+        28
+      ]
+    ],
+    "forks": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "opening_tree": [
+      [
+        2,
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      [
+        9,
+        [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        20,
+        [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      [
+        24,
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    ]
+  },
+  "fresh_panels_generated": 0,
+  "gate": {
+    "failure": "If either condition fails, report UNDERPOWERED without computing fresh Eye placements or a compatibility verdict.",
+    "held_out": "At most 3% of held-out S-A strictly below the S-A 1st percentile.",
+    "independent": "At least 50% of N1 strictly below the pooled 800 Separator16 1st percentile."
+  },
+  "language_balance": "Alternate English and Finnish within each arm.",
+  "mask": "Before counting within-body pairs, keep every shared opening cell only in its lowest-index body. Exclude any pair with a discarded endpoint, both endpoints inside the shared opening, or both endpoints inside the same copy-window span. Use identical zero-based coordinates for all sheets and the Eye. Count all eligible opportunities, and every equal-glyph pair, including nonconsecutive returns. Retain lag 1 in audits and omit it from T.",
+  "practice_envelope": "Compare each archived deck with the S-A 5th to 95th percentiles. Also report its full empirical S-A percentile and range status.",
+  "process_cpu_seconds": 1.865677,
+  "quantiles": "Nearest rank (ceil(n*p)), retaining all scores and ties.",
+  "replay": "First three sheets in each arm including holdout; two counters, known-key decrypt and exact re-encrypt, plus a second physical Separator16 encryptor.",
+  "scope": "Pre-exposed Eye statistic. The return statistic, frame and mask are unchanged.",
+  "seeds": {
+    "S_B_subseeds": "Derive bank and move from the key seed with the ss1942_inputs.derive labels plant/bank and plant/move.",
+    "derivation": "First eight SHA-256 bytes, unsigned big endian, of SEPCOMPAT1973/v1/ plus the indicated label.",
+    "key": "key/{arm}/{i}",
+    "source": "main/source/{i} or holdout/source/{i}"
+  },
+  "statistic": "Arithmetic mean of 36 Pearson correlations, one for each body pair. Compute hit count / eligible opportunities per gap, optionally subtract the fixed equal-law N1 development mean rate and/or multiply each value by sqrt(exposure) when named weighted. Center each row across lag 2..G. Constant rows have zero correlation.",
+  "status": "FROZEN_BEFORE_GENERATION",
+  "utc": "2026-11-28T00:16:52.294247+00:00",
+  "verdict": {
+    "compatible": "At least one Separator16 placement is at or above 5%.",
+    "disfavoured": "All four Separator16 placements are strictly below 1%.",
+    "placement": "(Number strictly below Eye T + 0.5 * number equal) / n.",
+    "tension": "Otherwise."
+  },
+  "workers": 1
+}
