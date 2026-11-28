@@ -1,0 +1,225 @@
+{
+  "books": {
+    "EN1": {
+      "bytes": 452746,
+      "path": "results/sitehit_1950_20261127/generated/pg71463.txt",
+      "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+    },
+    "EN2": {
+      "bytes": 41810,
+      "path": "results/sitehit_1950_20261127/generated/pg79786.txt",
+      "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+    },
+    "FI1": {
+      "bytes": 67291,
+      "path": "results/sitehit_1950_20261127/generated/pg75321.txt",
+      "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+    },
+    "FI2": {
+      "bytes": 153998,
+      "path": "results/sitehit_1950_20261127/generated/pg73321.txt",
+      "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+    }
+  },
+  "candidate_size": 24,
+  "controls": "For each case, encode the same source with an independently planted Separator16 key, then shuffle post-fork glyphs including opening cells where mutable. Preserve the opening tree, glyph multiset and adjacent equality counts. Grade against this independent move's support. W4 uses an independent uniform 16-slot reference for comparison and reports ranks of any true W4 space-move cards.",
+  "coordinate": "Set the space reader to zero by rotation. No planted coordinates enter the scorer.",
+  "deadline_awake_seconds": 2700,
+  "development_pins": [
+    {
+      "bytes": 11613,
+      "path": "results/sitehit_1950_20261127/generated/EN1-answer.json",
+      "sha256": "b4fad3f4db8888897b10af6c5e7dd159ae615db94d78fd86fa7654ae0dd4b994"
+    },
+    {
+      "bytes": 11588,
+      "path": "results/sitehit_1950_20261127/generated/FI1-answer.json",
+      "sha256": "78aa59da1b4101807076492e2784419624ad6f151616e8d0de580460da8ae9e1"
+    },
+    {
+      "bytes": 22504,
+      "path": "results/sitehit_1950_20261127/generated/EN1-plant.json",
+      "sha256": "6d1ac725714ff8338f0da8d56d7daa15f56c0e2340da703d846394920b3f8afe"
+    },
+    {
+      "bytes": 22500,
+      "path": "results/sitehit_1950_20261127/generated/EN1-W4.json",
+      "sha256": "1c88273c4f3f5d6879eaf59e1aec4e6fd607b8c6ca2ff22b398583560718a369"
+    },
+    {
+      "bytes": 22447,
+      "path": "results/sitehit_1950_20261127/generated/FI1-plant.json",
+      "sha256": "2c3b3a06bdd1b7ad48073923633a667f7ea4ca20d6e4689d609e58dbabeb5b84"
+    },
+    {
+      "bytes": 22440,
+      "path": "results/sitehit_1950_20261127/generated/FI1-W4.json",
+      "sha256": "6fbff8a290d2b512e9e08561b081e79a9572f06d55079e78405e3d1fb4d2a831"
+    }
+  ],
+  "gate": "Pass if 4 of 6 true supports lie entirely in the top 24 and the median top-16 count exceeds each matched-control median by at least 4. Seal scores before grading. If passed, use the top 24 as a joint support candidate universe.",
+  "k": 24,
+  "score": "Use exact ordinary-run reader offsets and pairwise spacing constraints. For each distinct one-space glyph match/mismatch, average over compatible pair placements and a uniform 16-position derangement. Sum log likelihood ratios for membership, ranking forced positions first and excluded positions last. Break ties by ascending relative coordinate. Inconsistent controls have no evidence and all ranks are tied before tie-break.",
+  "seeds": {
+    "dev-EN1": {
+      "bank": 9970220891206975106,
+      "move": 2472358465924981649,
+      "shuffle": 4183544435944104483,
+      "shuffle_bank": 16109346023969062936,
+      "shuffle_move": 16862828207758643876,
+      "source": 2781752881666955003,
+      "w4_bank": 393838292293530238,
+      "w4_move": 9816521117610274192,
+      "w4_reference": 8888647927645702136
+    },
+    "dev-FI1": {
+      "bank": 987632052008688065,
+      "move": 4184410359223579075,
+      "shuffle": 7708243637070598995,
+      "shuffle_bank": 3263799049917945462,
+      "shuffle_move": 9021152751192078170,
+      "source": 5363289429571131489,
+      "w4_bank": 17792162852428069508,
+      "w4_move": 13026366543144924595,
+      "w4_reference": 7590147430505630118
+    },
+    "fresh-EN1": {
+      "bank": 11336664612600196195,
+      "move": 17095639231095573673,
+      "shuffle": 249804493349007658,
+      "shuffle_bank": 5182014549599524844,
+      "shuffle_move": 17084478125747435967,
+      "source": 12853836392319649988,
+      "w4_bank": 2380281076945246976,
+      "w4_move": 12898558470761028702,
+      "w4_reference": 17270702537785963956
+    },
+    "fresh-EN2": {
+      "bank": 5491592817291418773,
+      "move": 6664471264524014314,
+      "shuffle": 8070038397842353441,
+      "shuffle_bank": 10387123851733864431,
+      "shuffle_move": 8522741482413883756,
+      "source": 4022189142142473065,
+      "w4_bank": 16018745651982232634,
+      "w4_move": 16151818709966067832,
+      "w4_reference": 2279230758912408080
+    },
+    "fresh-FI1": {
+      "bank": 772062884542929597,
+      "move": 11729018362581371251,
+      "shuffle": 7377022659127563262,
+      "shuffle_bank": 2054437112739333727,
+      "shuffle_move": 14379116119646704334,
+      "source": 1019212417272943549,
+      "w4_bank": 5611926554426448934,
+      "w4_move": 13634267444085683130,
+      "w4_reference": 13066439616387790395
+    },
+    "fresh-FI2": {
+      "bank": 8051370628678933420,
+      "move": 2976622081664778698,
+      "shuffle": 5825445533743612726,
+      "shuffle_bank": 16789533917566223145,
+      "shuffle_move": 29608723889026705,
+      "source": 3459824903024948940,
+      "w4_bank": 6405158446984067391,
+      "w4_move": 8339050559274788807,
+      "w4_reference": 1542952315674723636
+    }
+  },
+  "solver": "ss1981-v1",
+  "source_pins": [
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 7998,
+      "path": "results/recoverafter_1941_20261127/PRACTICE_FREEZE.json",
+      "sha256": "3c78f65a49bd7a4c5c2d8001263b31d9a9f58a0a2e2dca71125b8b47b682cfcc"
+    },
+    {
+      "bytes": 23645,
+      "path": "results/sitehit_1950_20261127/STAGE0.json",
+      "sha256": "66d5954a04ad9cade365aef874e2acc20b6cb956b04fa7b51b3322cb28e84660"
+    },
+    {
+      "bytes": 115230,
+      "path": "results/movesupport_1981_20261128/STAGE1.json",
+      "sha256": "6945dbd1d664dfe494cabc7304887c40ca8f8929d819d97dcb94d94508445546"
+    },
+    {
+      "bytes": 1123,
+      "path": "results/movesupport_1981_20261128/STAGE2_TOYS.json",
+      "sha256": "c0fbc5d48cb704ab1687da58f397f843d459f8b1ed8ac5da7417128c82688722"
+    },
+    {
+      "bytes": 9615,
+      "path": "scripts/ss1981_score.py",
+      "sha256": "b0eb967159d380cf05339f2b24e7168390264875b17adbe5545ef1e6add6bb5b"
+    },
+    {
+      "bytes": 13450,
+      "path": "scripts/ss1981_run.py",
+      "sha256": "9f54dd505ae82375f5273510c6d36aa6dbff675574f011511cc8ba90a0b16595"
+    },
+    {
+      "bytes": 15366,
+      "path": "scripts/su1981_run.py",
+      "sha256": "7c736a7fe7ee41e102dee502b1d17aab10eb3cca518ea1910fd977a63faa7a6a"
+    },
+    {
+      "bytes": 18016,
+      "path": "scripts/bc1958_run.py",
+      "sha256": "72a61802766ce079055485b080b4b0aa6d467b82cdc73958cca25685281391a3"
+    },
+    {
+      "bytes": 5208,
+      "path": "scripts/jl1966_cases.py",
+      "sha256": "4a8e5731048c4754a860dd71cfc33a49820783687570e20a9113b90d375dd0c8"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    }
+  ],
+  "workers": 1
+}
