@@ -1,0 +1,163 @@
+{
+  "awake_seconds": 503.513615,
+  "build": {
+    "binaries": [
+      {
+        "bytes": 33944,
+        "path": "results/windowcrib_2048_20261128/generated/build/limit",
+        "sha256": "9e65afa806435cf90c60ea252abbe84b2b8794543350b508e3a88d29aa26e86b"
+      },
+      {
+        "bytes": 33488,
+        "path": "results/windowcrib_2048_20261128/generated/build/mf1956_vm.dylib",
+        "sha256": "7996bd905e74390dd3c0f395226abb85750a9efb3938b417980f622987f2b259"
+      }
+    ],
+    "sources": [
+      {
+        "bytes": 1314,
+        "path": "scripts/jl1966_limit.c",
+        "sha256": "ed7f0bf035fc489451855b04021bb03ca7ef0265771c4896214e058999a5b9d6"
+      },
+      {
+        "bytes": 2649,
+        "path": "scripts/sh1723_limit.c",
+        "sha256": "54aada6f269062b44661fd49825e23921050655d854188d50e38e68a154064d7"
+      }
+    ]
+  },
+  "geometry": {
+    "bytes": 26121,
+    "path": "results/windowcrib_2048_20261128/GEOMETRY.json",
+    "sha256": "3965d7d071db8f5ea91d863ad6fef3e3ec8477540f96040d87e412c7296a567b"
+  },
+  "historical_positive": {
+    "active_reader_sites_exact": true,
+    "archive_answer": {
+      "bytes": 11600,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/softwindow_1972_20261128/generated/pilot-evaluator/FI1-answer.json",
+      "sha256": "f9bd5cc43a7baaf0246c88eb1f27e80d2465c6aedef29fc7ee6adf7edc726435"
+    },
+    "archive_input": {
+      "bytes": 13536,
+      "path": "results/softwindow_1972_20261128/generated/oracle-24/FI1/input.json",
+      "sha256": "4dd706405d8e4ed9545aae2888d1b34d35dad52cc2db3731a0a277c0fa53be7f"
+    },
+    "beyond_crib_characters": 811,
+    "beyond_crib_correct_characters": 811,
+    "beyond_crib_correct_letters": 20,
+    "beyond_crib_distinct_letters": 20,
+    "certified_differences": 0,
+    "correct_characters": 1027,
+    "cpu_budget": 900,
+    "exact_key": false,
+    "exact_key_class": true,
+    "exact_unnamed_plaintext": true,
+    "historical_cpu_seconds": 437.165184,
+    "input": {
+      "bytes": 13536,
+      "path": "results/windowcrib_2048_20261128/generated/positive/input.json",
+      "sha256": "4dd706405d8e4ed9545aae2888d1b34d35dad52cc2db3731a0a277c0fa53be7f"
+    },
+    "legal_replay_equivalence": true,
+    "matched_witness_hash": false,
+    "measured_worker_cpu_seconds": 359.844852,
+    "planted_pairs": 365,
+    "raw_named_correct": 131,
+    "read": true,
+    "reencrypted_messages": 9,
+    "reset_and_move_exact": true,
+    "residual_differences": [],
+    "returned_reader_bank_separated": false,
+    "solver": {
+      "conflicts": 271742,
+      "decisions": 3034065,
+      "propagations": 1020600051,
+      "restarts": 23427
+    },
+    "total_characters": 1027,
+    "unnamed_characters": 7,
+    "unnamed_letters": 8,
+    "unnamed_letters_used": 3,
+    "witness_count": 1,
+    "witnesses": {
+      "bytes": 13871,
+      "path": "results/windowcrib_2048_20261128/generated/positive/witnesses.json",
+      "sha256": "612936c1f85ee365cc347c0b73927a58c8df51a6238783372c409c1e5fed03e4"
+    }
+  },
+  "ledger": {
+    "exact_repeat": false,
+    "nearest": [
+      "1969: detected windows at 36 and 24; different geometry",
+      "1972: planted oracle at 24 and 18; different geometry",
+      "2013: exact repaired geometry; schedule-first rather than pattern join",
+      "2020: 30-cell pattern join without windows",
+      "2041: coordinate-only move-size check"
+    ],
+    "searched": [
+      "notes/IDEAS.md",
+      "data/research-map.json"
+    ]
+  },
+  "status": "PASS",
+  "toys": {
+    "archive_harness": {
+      "bytes": 21887,
+      "path": "results/windowcrib_2048_20261128/generated/toys.json",
+      "sha256": "2587361e5c0b024818d97682ae1b9531e21615a44541c0581ad1a0fbbb07c1e8"
+    },
+    "count": 84,
+    "separated": {
+      "checks": [
+        {
+          "pattern_cells": 0,
+          "satisfiable": true,
+          "trial": 0
+        },
+        {
+          "pattern_cells": 7,
+          "satisfiable": true,
+          "trial": 0
+        },
+        {
+          "pattern_cells": 0,
+          "satisfiable": false,
+          "trial": 1
+        },
+        {
+          "pattern_cells": 7,
+          "satisfiable": false,
+          "trial": 1
+        },
+        {
+          "pattern_cells": 0,
+          "satisfiable": true,
+          "trial": 2
+        },
+        {
+          "pattern_cells": 7,
+          "satisfiable": true,
+          "trial": 2
+        },
+        {
+          "pattern_cells": 0,
+          "satisfiable": false,
+          "trial": 3
+        },
+        {
+          "pattern_cells": 7,
+          "satisfiable": false,
+          "trial": 3
+        }
+      ],
+      "status": "PASS"
+    },
+    "tally": {
+      "ambiguous": 12,
+      "keyless": 36,
+      "unique": 36
+    }
+  },
+  "utc": "2026-11-28T23:00:23.538+00:00"
+}
