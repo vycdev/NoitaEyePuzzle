@@ -1,0 +1,93 @@
+{
+  "cases": {
+    "EN1": {
+      "decision_counts": [
+        0,
+        0,
+        0,
+        9170,
+        406
+      ],
+      "frontier": null,
+      "glyph_cpu_fraction": 0.939271755357959,
+      "wrong_sites": {
+        "capped": 3,
+        "cases": 6,
+        "cpu_total_seconds": 475.11192500000004,
+        "exhausted_cpu_seconds": [
+          0.028261,
+          115.047154,
+          0.035478
+        ],
+        "exhausted_keyless": 3,
+        "keys": 0,
+        "median_cpu_seconds": 117.523642
+      }
+    },
+    "FI1": {
+      "decision_counts": [
+        0,
+        0,
+        0,
+        25188,
+        2438
+      ],
+      "frontier": {
+        "active": {
+          "ambiguous_glyphs": 73,
+          "values": 2862,
+          "values_above_one_per_glyph": 2779
+        },
+        "active_depth": 41,
+        "cap_phase": "glyph_paths",
+        "first_reset_branch": null,
+        "pending_action_subtrees": 21,
+        "pending_reset_subtrees": 0,
+        "planted_branch": {
+          "active": 2,
+          "branch_node": 1,
+          "depth": 1,
+          "kind": "action",
+          "planted_value": 1,
+          "unvisited_siblings": [
+            1
+          ],
+          "variable": 620,
+          "where": "unvisited_sibling"
+        },
+        "root": {
+          "ambiguous_glyphs": 81,
+          "values": 6350,
+          "values_above_one_per_glyph": 6267
+        },
+        "tightest_visited": {
+          "ambiguous_glyphs": 70,
+          "values": 2230,
+          "values_above_one_per_glyph": 2147
+        }
+      },
+      "glyph_cpu_fraction": 0.9482539781238003,
+      "wrong_sites": {
+        "capped": 6,
+        "cases": 6,
+        "cpu_total_seconds": 720.002277,
+        "exhausted_cpu_seconds": [],
+        "exhausted_keyless": 0,
+        "keys": 0,
+        "median_cpu_seconds": 120.0003255
+      }
+    }
+  },
+  "checkpoint": {
+    "awake": 1374572.627248458,
+    "elapsed_awake": 1680.0908301251475,
+    "free_bytes": 117145600000,
+    "utc": "2026-11-28T07:41:01.098+00:00"
+  },
+  "stage1": {
+    "bytes": 31063,
+    "path": "results/siteround_1994_20261128/STAGE1.json",
+    "sha256": "c464f4577ba01c8cd99d11d1c1266ff7671fd7987ca651b6d8b21d838a1c0d1b"
+  },
+  "status": "RECORDED"
+}

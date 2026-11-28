@@ -1,0 +1,259 @@
+--- ss1992_v1.cpp
++++ sr1994_trace.cpp
+@@ -148,6 +148,21 @@
+     int required_move = 0, possible_move = 0;
+     uint64_t node = 0;
+ };
++
++struct Branch {
++    const char* kind;
++    uint64_t point;
++    int variable;
++    int active;
++    Mask pending;
++};
++
++std::vector<int> values(Mask domain) {
++    std::vector<int> result;
++    while (domain)
++        result.push_back(take(domain));
++    return result;
++}
+ 
+ bool augment(int v, const Domains& domains, Slots& owner, Mask& seen) {
+     Mask available = domains[v] & ~seen;
+@@ -220,9 +235,9 @@
+ class Solver {
+ public:
+     Solver(std::istream& in, std::ostream& output, double cpu_cap, double deadline,
+-           uint64_t key_limit, std::ostream& progress)
++           uint64_t key_limit, std::ostream& progress, bool scan_root)
+         : out(output), log(progress), cap(cpu_cap), stop_at(deadline),
+-          max_mechanics(key_limit), start_cpu(cpu()), start_awake(awake()) {
++          max_mechanics(key_limit), start_cpu(cpu()), start_awake(awake()), root_only(scan_root) {
+         int messages;
+         in >> n >> a >> width >> messages;
+         if (!in || n < 3 || n > Cards || a < 2 || a > Letters || 2 * a > n ||
+@@ -356,17 +371,17 @@
+         if (!static_impossible) {
+             space_unresolved = initial.names[a - 1];
+             search(std::make_unique<State>(initial), 0);
+-            if (!interrupted && !limited)
++            if (!interrupted && !limited && !root_only)
+                 space_unresolved = 0;
+         }
+     }
+ 
+     void receipt(std::ostream& row) const {
+         row << std::setprecision(12)
+-            << "{\"status\":\"" << (interrupted ? "CAPPED" : limited ? "KEY_LIMIT" :
++            << "{\"status\":\"" << (interrupted ? "CAPPED" : root_only ? "ROOT_ONLY" : limited ? "KEY_LIMIT" :
+                                      mechanics ? "EXHAUSTED_WITH_KEYS" : "KEYLESS")
+             << "\",\"cap_reason\":\"" << cap_reason << "\",\"exhausted\":"
+-            << (!interrupted && !limited ? "true" : "false")
++            << (!interrupted && !limited && !root_only ? "true" : "false")
+             << ",\"cpu_seconds\":" << cpu() - start_cpu
+             << ",\"awake_seconds\":" << awake() - start_awake
+             << ",\"tree_cells\":" << events.size()
+@@ -416,7 +431,7 @@
+             << ",\"labelled_keys\":\"" << decimal(labelled_keys)
+             << "\",\"distinct_text_orbits_counted\":" << text_orbits.size()
+             << ",\"distinct_texts_at_least\":\"" << decimal(distinct_texts)
+-            << "\",\"exact_text_count\":" << (!orbits_truncated && !interrupted && !limited
++            << "\",\"exact_text_count\":" << (!orbits_truncated && !interrupted && !limited && !root_only
+                                                 ? "true" : "false")
+             << ",\"count_saturated\":" << (count_saturated ? "true" : "false")
+             << ",\"saved_witnesses\":" << saved << ",\"root\":";
+@@ -427,7 +442,22 @@
+         snapshot_json(row, best_forced);
+         row << ",\"tightest_reset\":";
+         snapshot_json(row, best_reset);
+-        row << "}\n";
++        row << ",\"root_space_site_values\":";
++        array_json(row, values(root_space_domain));
++        row << ",\"cap_phase\":\"" << cap_phase << "\",\"cap_reset_domain_sizes\":";
++        array_json(row, cap_reset_sizes);
++        row << ",\"cap_path\":[";
++        for (size_t i = 0; i < cap_path.size(); ++i) {
++            const auto& frame = cap_path[i];
++            if (i)
++                row << ',';
++            row << "{\"kind\":\"" << frame.kind << "\",\"branch_node\":" << frame.point
++                << ",\"variable\":" << frame.variable << ",\"active\":" << frame.active
++                << ",\"unvisited_siblings\":";
++            array_json(row, values(frame.pending));
++            row << '}';
++        }
++        row << "]}\n";
+     }
+ 
+ private:
+@@ -436,6 +466,10 @@
+     const double cap, stop_at;
+     const uint64_t max_mechanics;
+     const double start_cpu, start_awake;
++    const bool root_only;
++    const char* cap_phase = "";
++    std::vector<Branch> path, cap_path;
++    std::vector<int> cap_reset_sizes;
+     double next_progress = 60;
+     int n{}, a{}, width{};
+     Mask full{}, highest{};
+@@ -868,13 +902,17 @@
+         return slots;
+     }
+ 
+-    bool stop() {
++    bool stop(const char* phase, const State* state) {
+         if (interrupted || limited)
+             return true;
+         const double spent = cpu() - start_cpu;
+         if (spent >= cap || awake() >= stop_at) {
+             interrupted = true;
+             cap_reason = spent >= cap ? "CPU" : "AWAKE";
++            cap_phase = phase;
++            cap_path = path;
++            for (int g = 0; g < n; ++g)
++                cap_reset_sizes.push_back(count(state->reset[g]));
+         } else if (spent >= next_progress) {
+             log << "{\"cpu_seconds\":" << spent << ",\"nodes\":" << nodes
+                 << ",\"mechanical_keys\":" << mechanics << ",\"connected_prefix_cells\":"
+@@ -1248,7 +1286,8 @@
+             changed = false;
+             move = Move{};
+             double started = cpu();
+-            const bool framed = !stop() && prepare_sites(s, changed) && prepare_move(s, move, changed) &&
++            const bool framed = !stop("propagation", &s) && prepare_sites(s, changed) &&
++                prepare_move(s, move, changed) &&
+                 (crib_components.empty() || propagate_crib(s, changed)) && forced_motion(s, changed);
+             framing_cpu += cpu() - started;
+             if (!framed)
+@@ -1273,7 +1312,8 @@
+             bool viable_paths = true;
+             last_path_glyph = -1;
+             for (int i = 0; i < n && viable_paths; ++i)
+-                viable_paths = !(i % 8 == 0 && stop()) && glyph_pass(s, move, glyph_order[i], changed);
++                viable_paths = !(i % 8 == 0 && stop("glyph_paths", &s)) &&
++                    glyph_pass(s, move, glyph_order[i], changed);
+             glyph_cpu += cpu() - started;
+             if (!viable_paths)
+                 return false;
+@@ -1513,7 +1553,7 @@
+         if (score && free_slots.size() > 1) {
+             std::mt19937_64 rng(1950 + mechanics);
+             for (int attempt = 0, current = score; attempt < 4096; ++attempt) {
+-                if (attempt % 64 == 0 && stop())
++                if (attempt % 64 == 0 && stop("witness", &s))
+                     break;
+                 const int p = free_slots[rng() % free_slots.size()];
+                 const int qsite = free_slots[rng() % free_slots.size()];
+@@ -1565,13 +1605,13 @@
+     }
+ 
+     void complete_readers(State& s, Mask optional, int missing) {
+-        if (stop())
++        if (stop("reader_completion", &s))
+             return;
+         if (!missing) {
+             witness(s);
+             return;
+         }
+-        while (capacity(optional) >= missing && !stop()) {
++        while (capacity(optional) >= missing && !stop("reader_completion", &s)) {
+             const int p = take(optional);
+             s.required_sites |= bit(p);
+             complete_readers(s, optional & ~neighbors(bit(p)), missing - 1);
+@@ -1580,7 +1620,7 @@
+     }
+ 
+     void search(std::unique_ptr<State> state, int depth) {
+-        if (stop())
++        if (stop("node_entry", state.get()))
+             return;
+         State& s = *state;
+         ++nodes;
+@@ -1594,6 +1634,8 @@
+         if (!depth)
+             space_unresolved = root_space_domain = s.names[a - 1];
+         inspect(s, move, depth);
++        if (root_only)
++            return;
+         auto visit = [&](int type, std::unique_ptr<State> child) {
+             ++decisions[type];
+             search(std::move(child), depth + 1);
+@@ -1601,14 +1643,20 @@
+ 
+         if (!one(s.names[a - 1])) {
+             Mask domain = s.names[a - 1];
+-            while (domain && !stop()) {
++            path.push_back({"space_site", nodes, a - 1, -1, domain});
++            while (domain && !stop("space_site_siblings", &s)) {
+                 auto child = std::make_unique<State>(s);
+-                const Mask candidate = bit(take(domain));
++                const int site = take(domain);
++                const Mask candidate = bit(site);
+                 child->names[a - 1] = candidate;
++                path.back().active = site;
++                path.back().pending = domain;
+                 visit(0, std::move(child));
++                path.back().active = -1;
+                 if (!interrupted && !limited)
+                     space_unresolved &= ~candidate;
+             }
++            path.pop_back();
+             return;
+         }
+         int action = -1, action_score = -1;
+@@ -1635,20 +1683,30 @@
+         if (gvar >= 0 && (action < 0 ||
+                           (count(s.reset[gvar]) <= 3 && frequency[gvar] >= 3))) {
+             Mask domain = s.reset[gvar];
+-            while (domain && !stop()) {
++            path.push_back({"reset", nodes, gvar, -1, domain});
++            while (domain && !stop("reset_siblings", &s)) {
+                 auto child = std::make_unique<State>(s);
+-                child->reset[gvar] = bit(take(domain));
++                const int site = take(domain);
++                child->reset[gvar] = bit(site);
++                path.back().active = site;
++                path.back().pending = domain;
+                 visit(4, std::move(child));
++                path.back().active = -1;
+             }
++            path.pop_back();
+             return;
+         }
+         if (action >= 0) {
+             const auto prefer = regular_run[action] >= 5 ? Space : Normal;
+             auto child = std::make_unique<State>(s);
+             child->action[action] = prefer;
++            path.push_back({"action", nodes, action, prefer, bit(Either ^ prefer)});
+             visit(3, std::move(child));
+             s.action[action] = Either ^ prefer;
++            path.back().active = s.action[action];
++            path.back().pending = 0;
+             visit(3, std::move(state));
++            path.pop_back();
+             return;
+         }
+         complete_readers(s, s.possible_sites & ~s.required_sites,
+@@ -1658,8 +1716,8 @@
+ }
+ 
+ int main(int argc, char** argv) {
+-    if (argc != 8) {
+-        std::cerr << "cc1992-v1 packet keys receipt progress CPU-cap awake-deadline key-limit\n";
++    if (argc != 8 && (argc != 9 || std::string(argv[8]) != "root")) {
++        std::cerr << "cc1992-v1-site-trace packet keys receipt progress CPU-cap awake-deadline key-limit [root]\n";
+         return 2;
+     }
+ #ifdef __APPLE__
+@@ -1671,7 +1729,7 @@
+         if (!input || !output || !receipt || !progress)
+             throw std::runtime_error("could not open puzzle input or output");
+         Solver solver(input, output, std::stod(argv[5]), std::stod(argv[6]),
+-                      std::stoull(argv[7]), progress);
++                      std::stoull(argv[7]), progress, argc == 9);
+         solver.run();
+         solver.receipt(receipt);
+     } catch (const std::exception& error) {
