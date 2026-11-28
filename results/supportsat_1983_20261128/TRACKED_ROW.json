@@ -1,0 +1,41 @@
+{
+  "budget_cpu_seconds": {
+    "ceiling": 300,
+    "partial": 600,
+    "partial_wrong": 120,
+    "withheld": 1200
+  },
+  "ceiling": {
+    "EN1": {
+      "conflicts": 172477,
+      "correct_characters": 1027,
+      "cpu_seconds": 138.810791,
+      "status": "KEY"
+    },
+    "FI1": {
+      "conflicts": 309824,
+      "correct_characters": null,
+      "cpu_seconds": 300.357845,
+      "status": "CAPPED"
+    }
+  },
+  "crib": "K24 equality pattern and known space class for the first 24 cells of every message",
+  "date_utc": "2026-11-28",
+  "execution": {
+    "controls": 0,
+    "fresh": 0,
+    "full_support": 2,
+    "k18": 0,
+    "partial": 0,
+    "withheld": 0,
+    "wrong_partial_probes": 0
+  },
+  "family_version": "Separator16 with partly or entirely withheld space-move support",
+  "freeze_commit": "269c36a87284a1cd938b261140322923eab862a2",
+  "owner_recovery_gate_credit": false,
+  "previous": "jc1966-v2",
+  "result": "1/2 with full support, EN1 exact, FI1 capped keyless. Partial and withheld tests gated.",
+  "solver": "jc1983-v1",
+  "step": 1983,
+  "withheld_tracked_k": 36
+}

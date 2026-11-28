@@ -1,3 +1,32 @@
+## Daily summary — November 28, 2026 UTC, step 1983
+
+Both earlier practice reads reproduced exactly.
+The new rules preserved every valid answer in twenty-four small practice puzzles.
+When all sixteen touched cards were disclosed, the new solver recovered all 1,027 characters of the English practice text.
+The Finnish run reached its time limit, which stopped the tests with fewer disclosed cards.
+The next test should teach the new solver to reuse contradictions found by the faster card-tracking method.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1983 intake / 1 | The baseline joint and support-only searches reproduce their saved reads. | Replay the K36 Finnish and K24 English packets and compare witness hashes. | **PASS.** Two exact reads and 18 exact message re-encryptions. CPU times were 30.763 and 0.062 seconds. [Intake](../results/supportsat_1983_20261128/STAGE0.json) |
+| 1983 support clauses / 1 | Membership and one-space return clauses preserve the legal keys and help the joint search propagate. | Compare complete key sets on 24 small decks, then test two frozen K24 pilots with all 16 touched positions disclosed. | **UNCLEAR.** All 168 oracle comparisons agreed. EN1 read in 138.811 CPU s. FI1 capped with nine moved arrows bound. The ceiling gate stopped the partial ladder and withheld runs. [Report](SUPPORTSAT_20261128.md) |
+
+| Date | Step | Solver | Family version | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1983 | jc1983-v1 | Separator16 with partly or entirely withheld space-move support | Pattern and space class at K24 | Full-support ceiling 1/2, English exact and Finnish capped. Partial and withheld rungs gated. The withheld tracked read stays at K36. | 300 CPU s per ceiling deck. Frozen partial cases had 600, probes 120, and withheld cases 1,200. [Tracked row](../results/supportsat_1983_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1983 · notes/pending/step1982_IDEAS_ROWS.md · 4e7b72eede1c0e71daacb7e59a481bbb192375ac1a3e0611c5814c158e97552d -->
+
+The K24 equality pattern and 12 supplied touched cards let the solver read the Finnish practice deck end to end. Both decks reached the CPU cap with eight cards supplied, and all 40 wrong full supports exhausted at the root.
+
+| Date | Step | Tier | Idea | Outcome | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1982 | 1 | Branch on whether each card belongs to the Separator16 space move, using exact one-space glyph constraints and the prior arrow propagation. | All 40 wrong full supports exhausted in one node each. Both eight-member wrong probes capped. FI1 read 1,027/1,027 and re-encrypted 9/9 with 12 in-cards, and the other five ladder cases capped keyless. | [Report](SUPPORTBRANCH_20261128.md) |
+
+| Date | Step | Solver | Family version | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1982 | sb1982-v1 | Separator16 with partly supplied space-move support | Equality pattern at K24, 107 distinct tree cells per deck | FI1 read at 12 supplied in-cards in 1.959 CPU s and 89 nodes. EN1 at 12 and both decks at eight and four capped without a key. The unsupplied stage was gated out. | 600 CPU s per ladder case, 120 per refutation probe, two workers. |
+
 ## Daily summary — November 28, 2026 UTC, step 1978
 
 We tested whether two practice messages with the same history of spaces give clues about each other's letters.
