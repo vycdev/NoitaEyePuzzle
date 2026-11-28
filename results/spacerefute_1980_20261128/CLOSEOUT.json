@@ -1,0 +1,757 @@
+{
+  "awake_seconds": 10654.428,
+  "pruning_audit_inputs": "Two synthetic nine-cell openings for resident move-domain closure",
+  "retained": [
+    {
+      "bytes": 33952,
+      "path": "results/spacerefute_1980_20261128/generated/sr1980_limit",
+      "sha256": "7b39da732f5117a171924595b732810cecc506fe5ace2ec462af8c93d9f1ede6"
+    },
+    {
+      "bytes": 135672,
+      "path": "results/spacerefute_1980_20261128/generated/cc1976-v1",
+      "sha256": "de7a565147c3837d789789f40d2221106b561fb5d9af8359a85834d239a7617d"
+    },
+    {
+      "bytes": 1082,
+      "path": "results/spacerefute_1980_20261128/generated/next-closure-inputs/EN1-K9.json",
+      "sha256": "57b0cd6cfa2826f3c3caf05f6c2576c2df5285444842a98fb6a204861b0d6aa6"
+    },
+    {
+      "bytes": 1048,
+      "path": "results/spacerefute_1980_20261128/generated/next-closure-inputs/FI1-K9.json",
+      "sha256": "4238877ef022a028ec9c07b3dcc3a180eb23a2d3ad3911ac1307ecd992594259"
+    }
+  ],
+  "stage2": {
+    "awake_seconds": 10650.19,
+    "depths": [
+      {
+        "controls_complete": false,
+        "depth": 12,
+        "pass_at_depth": false,
+        "plants_complete": true,
+        "under_quarter": true,
+        "withheld_wrong_refutations": {
+          "EN1": 2,
+          "FI1": 1
+        }
+      }
+    ],
+    "freeze_utc": "2026-11-28T02:25:57.016+00:00",
+    "k9_closed_early_stop": true,
+    "stage3_authorized": false,
+    "status": "FAIL",
+    "utc": "2026-11-28T05:13:33.244+00:00"
+  },
+  "status": "AUDITED",
+  "timed": {
+    "K12_CONTROLS": {
+      "awake_censored": 4,
+      "completed": 108,
+      "groups": {
+        "W4": {
+          "supplied": {
+            "all": {
+              "by_deck": {
+                "EN1": {
+                  "cases": 14,
+                  "cpu_seconds": 1200.254051,
+                  "cpu_seconds_per_proof_with_caps": 300.06351275000003,
+                  "last_horizons": {},
+                  "median_proof_cpu_seconds": 0.013145,
+                  "outcomes": {
+                    "CAPPED": 10,
+                    "KEYLESS": 4
+                  },
+                  "p90_proof_cpu_seconds": 0.121444,
+                  "proofs_per_cpu_hour": 11.99746002773541,
+                  "remaining_cpu_seconds": 0.125491,
+                  "sampled_cpu_split": {
+                    "glyph_paths": 1153.975908,
+                    "letter_domains": 0.677946,
+                    "other": 1.446061,
+                    "reader_footprints": 30.339657,
+                    "reset_matching": 6.708225,
+                    "setup": 0.054478,
+                    "site_move_crib_motion": 6.926285,
+                    "witnesses": 0
+                  },
+                  "solver_counts": {}
+                },
+                "FI1": {
+                  "cases": 14,
+                  "cpu_seconds": 1288.965832,
+                  "cpu_seconds_per_proof_with_caps": 322.241458,
+                  "last_horizons": {},
+                  "median_proof_cpu_seconds": 0.0112535,
+                  "outcomes": {
+                    "CAPPED": 10,
+                    "KEYLESS": 4
+                  },
+                  "p90_proof_cpu_seconds": 88.845868,
+                  "proofs_per_cpu_hour": 11.171746870633882,
+                  "remaining_cpu_seconds": 0.111107,
+                  "sampled_cpu_split": {
+                    "glyph_paths": 1240.401792,
+                    "letter_domains": 0.776303,
+                    "other": 1.551538,
+                    "reader_footprints": 30.888848,
+                    "reset_matching": 7.527157,
+                    "setup": 0.052788,
+                    "site_move_crib_motion": 7.656299,
+                    "witnesses": 0
+                  },
+                  "solver_counts": {}
+                }
+              },
+              "cases": 28,
+              "cpu_seconds": 2489.219883,
+              "cpu_seconds_per_proof_with_caps": 311.152485375,
+              "last_horizons": {},
+              "median_proof_cpu_seconds": 0.012128,
+              "outcomes": {
+                "CAPPED": 20,
+                "KEYLESS": 8
+              },
+              "p90_proof_cpu_seconds": 88.845868,
+              "proof_modes": {
+                "search": 8
+              },
+              "proofs_per_cpu_hour": 11.569889906748747,
+              "remaining_cpu_seconds": 0.236598,
+              "sampled_cpu_split": {
+                "glyph_paths": 2394.3777,
+                "letter_domains": 1.454249,
+                "other": 2.997599,
+                "reader_footprints": 61.228505,
+                "reset_matching": 14.235382,
+                "setup": 0.107266,
+                "site_move_crib_motion": 14.582584,
+                "witnesses": 0
+              },
+              "solver_counts": {}
+            }
+          },
+          "withheld": {
+            "all": {
+              "by_deck": {
+                "EN1": {
+                  "cases": 14,
+                  "cpu_seconds": 1565.341997,
+                  "cpu_seconds_per_proof_with_caps": 1565.341997,
+                  "last_horizons": {
+                    "44": 13
+                  },
+                  "median_proof_cpu_seconds": 2.323211,
+                  "outcomes": {
+                    "CAPPED": 13,
+                    "KEYLESS": 1
+                  },
+                  "p90_proof_cpu_seconds": 2.323211,
+                  "proofs_per_cpu_hour": 2.299816913428152,
+                  "remaining_cpu_seconds": 57.568024,
+                  "sampled_cpu_split": {
+                    "cadical": 1465.327442,
+                    "extend": 21.586004,
+                    "parse_and_build": 20.860527
+                  },
+                  "solver_counts": {
+                    "conflicts": 5372274,
+                    "decisions": 30549027,
+                    "propagations": 2437674287,
+                    "restarts": 404983
+                  }
+                },
+                "FI1": {
+                  "cases": 14,
+                  "cpu_seconds": 1565.006281,
+                  "cpu_seconds_per_proof_with_caps": 1565.006281,
+                  "last_horizons": {
+                    "44": 13
+                  },
+                  "median_proof_cpu_seconds": 2.311342,
+                  "outcomes": {
+                    "CAPPED": 13,
+                    "KEYLESS": 1
+                  },
+                  "p90_proof_cpu_seconds": 2.311342,
+                  "proofs_per_cpu_hour": 2.3003102567100817,
+                  "remaining_cpu_seconds": 57.314846,
+                  "sampled_cpu_split": {
+                    "cadical": 1470.74219,
+                    "extend": 21.525455,
+                    "extract": 0.025891,
+                    "lazy_move_grounding": 0.013964,
+                    "parse_and_build": 15.383935
+                  },
+                  "solver_counts": {
+                    "conflicts": 5643914,
+                    "decisions": 35356314,
+                    "lazy_cuts": 315,
+                    "propagations": 2755684589,
+                    "rejected_relaxations": 1,
+                    "restarts": 342083
+                  }
+                }
+              },
+              "cases": 28,
+              "cpu_seconds": 3130.348278,
+              "cpu_seconds_per_proof_with_caps": 1565.174139,
+              "last_horizons": {
+                "44": 26
+              },
+              "median_proof_cpu_seconds": 2.3172765,
+              "outcomes": {
+                "CAPPED": 26,
+                "KEYLESS": 2
+              },
+              "p90_proof_cpu_seconds": 2.323211,
+              "proof_modes": {
+                "Crib boards leave a move destination without a source": 2
+              },
+              "proofs_per_cpu_hour": 2.300063558614675,
+              "remaining_cpu_seconds": 114.88287,
+              "sampled_cpu_split": {
+                "cadical": 2936.069632,
+                "extend": 43.111459,
+                "extract": 0.025891,
+                "lazy_move_grounding": 0.013964,
+                "parse_and_build": 36.244462
+              },
+              "solver_counts": {
+                "conflicts": 11016188,
+                "decisions": 65905341,
+                "lazy_cuts": 315,
+                "propagations": 5193358876,
+                "rejected_relaxations": 1,
+                "restarts": 747066
+              }
+            }
+          }
+        },
+        "shuffle": {
+          "supplied": {
+            "all": {
+              "by_deck": {
+                "EN1": {
+                  "cases": 14,
+                  "cpu_seconds": 1200.174976,
+                  "cpu_seconds_per_proof_with_caps": 400.05832533333336,
+                  "last_horizons": {},
+                  "median_proof_cpu_seconds": 0.01519,
+                  "outcomes": {
+                    "AWAKE_LIMIT_BEFORE_START": 1,
+                    "CAPPED": 10,
+                    "KEYLESS": 3
+                  },
+                  "p90_proof_cpu_seconds": 0.047974,
+                  "proofs_per_cpu_hour": 8.998687871325856,
+                  "remaining_cpu_seconds": 0.120509,
+                  "sampled_cpu_split": {
+                    "glyph_paths": 1161.77484,
+                    "letter_domains": 0.667493,
+                    "other": 1.416681,
+                    "reader_footprints": 23.334462,
+                    "reset_matching": 6.784528,
+                    "setup": 0.052159,
+                    "site_move_crib_motion": 6.024304,
+                    "witnesses": 0
+                  },
+                  "solver_counts": {}
+                },
+                "FI1": {
+                  "cases": 14,
+                  "cpu_seconds": 1320.122525,
+                  "cpu_seconds_per_proof_with_caps": 660.0612625,
+                  "last_horizons": {},
+                  "median_proof_cpu_seconds": 0.0113875,
+                  "outcomes": {
+                    "AWAKE_LIMIT_BEFORE_START": 1,
+                    "CAPPED": 11,
+                    "KEYLESS": 2
+                  },
+                  "p90_proof_cpu_seconds": 0.011837,
+                  "proofs_per_cpu_hour": 5.454039199884117,
+                  "remaining_cpu_seconds": 0.107533,
+                  "sampled_cpu_split": {
+                    "glyph_paths": 1275.497532,
+                    "letter_domains": 0.779337,
+                    "other": 1.566463,
+                    "reader_footprints": 27.268114,
+                    "reset_matching": 7.596461,
+                    "setup": 0.050867,
+                    "site_move_crib_motion": 7.256218,
+                    "witnesses": 0
+                  },
+                  "solver_counts": {}
+                }
+              },
+              "cases": 28,
+              "cpu_seconds": 2520.297501,
+              "cpu_seconds_per_proof_with_caps": 504.0595002,
+              "last_horizons": {},
+              "median_proof_cpu_seconds": 0.012736,
+              "outcomes": {
+                "AWAKE_LIMIT_BEFORE_START": 2,
+                "CAPPED": 21,
+                "KEYLESS": 5
+              },
+              "p90_proof_cpu_seconds": 0.047974,
+              "proof_modes": {
+                "search": 5
+              },
+              "proofs_per_cpu_hour": 7.142013985594155,
+              "remaining_cpu_seconds": 0.228042,
+              "sampled_cpu_split": {
+                "glyph_paths": 2437.272372,
+                "letter_domains": 1.44683,
+                "other": 2.983144,
+                "reader_footprints": 50.602576,
+                "reset_matching": 14.380989,
+                "setup": 0.103026,
+                "site_move_crib_motion": 13.280522,
+                "witnesses": 0
+              },
+              "solver_counts": {}
+            }
+          },
+          "withheld": {
+            "all": {
+              "by_deck": {
+                "EN1": {
+                  "cases": 14,
+                  "cpu_seconds": 1551.651117,
+                  "cpu_seconds_per_proof_with_caps": 1551.651117,
+                  "last_horizons": {
+                    "44": 13
+                  },
+                  "median_proof_cpu_seconds": 2.376575,
+                  "outcomes": {
+                    "AWAKE_LIMIT": 1,
+                    "CAPPED": 12,
+                    "KEYLESS": 1
+                  },
+                  "p90_proof_cpu_seconds": 2.376575,
+                  "proofs_per_cpu_hour": 2.320109179543097,
+                  "remaining_cpu_seconds": 58.072106,
+                  "sampled_cpu_split": {
+                    "cadical": 1451.301438,
+                    "extend": 21.512206,
+                    "parse_and_build": 20.765367
+                  },
+                  "solver_counts": {
+                    "conflicts": 5629174,
+                    "decisions": 22807925,
+                    "propagations": 2218723941,
+                    "restarts": 304145
+                  }
+                },
+                "FI1": {
+                  "cases": 14,
+                  "cpu_seconds": 1551.31762,
+                  "cpu_seconds_per_proof_with_caps": 1551.31762,
+                  "last_horizons": {
+                    "44": 13
+                  },
+                  "median_proof_cpu_seconds": 2.370797,
+                  "outcomes": {
+                    "AWAKE_LIMIT": 1,
+                    "CAPPED": 12,
+                    "KEYLESS": 1
+                  },
+                  "p90_proof_cpu_seconds": 2.370797,
+                  "proofs_per_cpu_hour": 2.320607948744887,
+                  "remaining_cpu_seconds": 62.03451,
+                  "sampled_cpu_split": {
+                    "cadical": 1452.445011,
+                    "extend": 21.498991,
+                    "parse_and_build": 15.339108
+                  },
+                  "solver_counts": {
+                    "conflicts": 6082694,
+                    "decisions": 24984352,
+                    "propagations": 2449259540,
+                    "restarts": 334425
+                  }
+                }
+              },
+              "cases": 28,
+              "cpu_seconds": 3102.968737,
+              "cpu_seconds_per_proof_with_caps": 1551.4843685,
+              "last_horizons": {
+                "44": 26
+              },
+              "median_proof_cpu_seconds": 2.373686,
+              "outcomes": {
+                "AWAKE_LIMIT": 2,
+                "CAPPED": 24,
+                "KEYLESS": 2
+              },
+              "p90_proof_cpu_seconds": 2.376575,
+              "proof_modes": {
+                "Crib boards leave a move destination without a source": 2
+              },
+              "proofs_per_cpu_hour": 2.320358537340945,
+              "remaining_cpu_seconds": 120.106616,
+              "sampled_cpu_split": {
+                "cadical": 2903.746449,
+                "extend": 43.011197,
+                "parse_and_build": 36.104475
+              },
+              "solver_counts": {
+                "conflicts": 11711868,
+                "decisions": 47792277,
+                "propagations": 4667983481,
+                "restarts": 638570
+              }
+            }
+          }
+        }
+      },
+      "missing": {
+        "not_launched": 56
+      },
+      "planned": 168,
+      "recorded": 112
+    },
+    "K12_PLANTS": {
+      "awake_censored": 0,
+      "completed": 84,
+      "groups": {
+        "plant": {
+          "supplied": {
+            "true": {
+              "by_deck": {
+                "EN1": {
+                  "cases": 1,
+                  "cpu_seconds": 120.009731,
+                  "cpu_seconds_per_proof_with_caps": null,
+                  "last_horizons": {},
+                  "median_proof_cpu_seconds": null,
+                  "outcomes": {
+                    "CAPPED": 1
+                  },
+                  "p90_proof_cpu_seconds": null,
+                  "proofs_per_cpu_hour": 0.0,
+                  "remaining_cpu_seconds": 0.008995,
+                  "sampled_cpu_split": {
+                    "glyph_paths": 116.667503,
+                    "letter_domains": 0.068204,
+                    "other": 0.148433,
+                    "reader_footprints": 1.755233,
+                    "reset_matching": 0.676155,
+                    "setup": 0.003896,
+                    "site_move_crib_motion": 0.681312,
+                    "witnesses": 0
+                  },
+                  "solver_counts": {}
+                },
+                "FI1": {
+                  "cases": 1,
+                  "cpu_seconds": 120.009706,
+                  "cpu_seconds_per_proof_with_caps": null,
+                  "last_horizons": {},
+                  "median_proof_cpu_seconds": null,
+                  "outcomes": {
+                    "CAPPED": 1
+                  },
+                  "p90_proof_cpu_seconds": null,
+                  "proofs_per_cpu_hour": 0.0,
+                  "remaining_cpu_seconds": 0.009288,
+                  "sampled_cpu_split": {
+                    "glyph_paths": 115.337196,
+                    "letter_domains": 0.074763,
+                    "other": 0.151873,
+                    "reader_footprints": 2.818401,
+                    "reset_matching": 0.71326,
+                    "setup": 0.00378,
+                    "site_move_crib_motion": 0.901145,
+                    "witnesses": 0
+                  },
+                  "solver_counts": {}
+                }
+              },
+              "cases": 2,
+              "cpu_seconds": 240.019437,
+              "cpu_seconds_per_proof_with_caps": null,
+              "last_horizons": {},
+              "median_proof_cpu_seconds": null,
+              "outcomes": {
+                "CAPPED": 2
+              },
+              "p90_proof_cpu_seconds": null,
+              "proof_modes": {},
+              "proofs_per_cpu_hour": 0.0,
+              "remaining_cpu_seconds": 0.018283,
+              "sampled_cpu_split": {
+                "glyph_paths": 232.004699,
+                "letter_domains": 0.142967,
+                "other": 0.300306,
+                "reader_footprints": 4.573634,
+                "reset_matching": 1.389415,
+                "setup": 0.007676,
+                "site_move_crib_motion": 1.582457,
+                "witnesses": 0
+              },
+              "solver_counts": {}
+            },
+            "wrong": {
+              "by_deck": {
+                "EN1": {
+                  "cases": 20,
+                  "cpu_seconds": 1216.22676,
+                  "cpu_seconds_per_proof_with_caps": 121.622676,
+                  "last_horizons": {},
+                  "median_proof_cpu_seconds": 0.020968,
+                  "outcomes": {
+                    "CAPPED": 10,
+                    "KEYLESS": 10
+                  },
+                  "p90_proof_cpu_seconds": 0.749048,
+                  "proofs_per_cpu_hour": 29.599743389957972,
+                  "remaining_cpu_seconds": 0.190094,
+                  "sampled_cpu_split": {
+                    "glyph_paths": 1179.443952,
+                    "letter_domains": 0.678589,
+                    "other": 1.467699,
+                    "reader_footprints": 20.846586,
+                    "reset_matching": 6.865585,
+                    "setup": 0.08135,
+                    "site_move_crib_motion": 6.652905,
+                    "witnesses": 0
+                  },
+                  "solver_counts": {}
+                },
+                "FI1": {
+                  "cases": 20,
+                  "cpu_seconds": 1200.347933,
+                  "cpu_seconds_per_proof_with_caps": 120.0347933,
+                  "last_horizons": {},
+                  "median_proof_cpu_seconds": 0.017190999999999998,
+                  "outcomes": {
+                    "CAPPED": 10,
+                    "KEYLESS": 10
+                  },
+                  "p90_proof_cpu_seconds": 0.041881,
+                  "proofs_per_cpu_hour": 29.99130419629756,
+                  "remaining_cpu_seconds": 0.174643,
+                  "sampled_cpu_split": {
+                    "glyph_paths": 1156.918256,
+                    "letter_domains": 0.746813,
+                    "other": 1.512127,
+                    "reader_footprints": 26.295402,
+                    "reset_matching": 7.007163,
+                    "setup": 0.077025,
+                    "site_move_crib_motion": 7.616504,
+                    "witnesses": 0
+                  },
+                  "solver_counts": {}
+                }
+              },
+              "cases": 40,
+              "cpu_seconds": 2416.574693,
+              "cpu_seconds_per_proof_with_caps": 120.82873465,
+              "last_horizons": {},
+              "median_proof_cpu_seconds": 0.017305,
+              "outcomes": {
+                "CAPPED": 20,
+                "KEYLESS": 20
+              },
+              "p90_proof_cpu_seconds": 0.095223,
+              "proof_modes": {
+                "search": 20
+              },
+              "proofs_per_cpu_hour": 29.794237359416062,
+              "remaining_cpu_seconds": 0.364737,
+              "sampled_cpu_split": {
+                "glyph_paths": 2336.362208,
+                "letter_domains": 1.425402,
+                "other": 2.979826,
+                "reader_footprints": 47.141988,
+                "reset_matching": 13.872748,
+                "setup": 0.158375,
+                "site_move_crib_motion": 14.269409,
+                "witnesses": 0
+              },
+              "solver_counts": {}
+            }
+          },
+          "withheld": {
+            "true": {
+              "by_deck": {
+                "EN1": {
+                  "cases": 1,
+                  "cpu_seconds": 120.250237,
+                  "cpu_seconds_per_proof_with_caps": null,
+                  "last_horizons": {
+                    "44": 1
+                  },
+                  "median_proof_cpu_seconds": null,
+                  "outcomes": {
+                    "CAPPED": 1
+                  },
+                  "p90_proof_cpu_seconds": null,
+                  "proofs_per_cpu_hour": 0.0,
+                  "remaining_cpu_seconds": 2.751437,
+                  "sampled_cpu_split": {
+                    "cadical": 114.215547,
+                    "extend": 1.741213,
+                    "parse_and_build": 1.54204
+                  },
+                  "solver_counts": {
+                    "conflicts": 455498,
+                    "decisions": 789186,
+                    "propagations": 120048668,
+                    "restarts": 19075
+                  }
+                },
+                "FI1": {
+                  "cases": 1,
+                  "cpu_seconds": 120.195011,
+                  "cpu_seconds_per_proof_with_caps": null,
+                  "last_horizons": {
+                    "44": 1
+                  },
+                  "median_proof_cpu_seconds": null,
+                  "outcomes": {
+                    "CAPPED": 1
+                  },
+                  "p90_proof_cpu_seconds": null,
+                  "proofs_per_cpu_hour": 0.0,
+                  "remaining_cpu_seconds": 6.369823,
+                  "sampled_cpu_split": {
+                    "cadical": 111.08053,
+                    "extend": 1.709544,
+                    "parse_and_build": 1.035114
+                  },
+                  "solver_counts": {
+                    "conflicts": 460595,
+                    "decisions": 2336749,
+                    "propagations": 199264990,
+                    "restarts": 27797
+                  }
+                }
+              },
+              "cases": 2,
+              "cpu_seconds": 240.445248,
+              "cpu_seconds_per_proof_with_caps": null,
+              "last_horizons": {
+                "44": 2
+              },
+              "median_proof_cpu_seconds": null,
+              "outcomes": {
+                "CAPPED": 2
+              },
+              "p90_proof_cpu_seconds": null,
+              "proof_modes": {},
+              "proofs_per_cpu_hour": 0.0,
+              "remaining_cpu_seconds": 9.12126,
+              "sampled_cpu_split": {
+                "cadical": 225.296077,
+                "extend": 3.450757,
+                "parse_and_build": 2.577154
+              },
+              "solver_counts": {
+                "conflicts": 916093,
+                "decisions": 3125935,
+                "propagations": 319313658,
+                "restarts": 46872
+              }
+            },
+            "wrong": {
+              "by_deck": {
+                "EN1": {
+                  "cases": 20,
+                  "cpu_seconds": 2169.68593,
+                  "cpu_seconds_per_proof_with_caps": 1084.842965,
+                  "last_horizons": {
+                    "44": 18
+                  },
+                  "median_proof_cpu_seconds": 2.515796,
+                  "outcomes": {
+                    "CAPPED": 18,
+                    "KEYLESS": 2
+                  },
+                  "p90_proof_cpu_seconds": 2.53287,
+                  "proofs_per_cpu_hour": 3.318452638903364,
+                  "remaining_cpu_seconds": 96.79327,
+                  "sampled_cpu_split": {
+                    "cadical": 2009.592044,
+                    "extend": 30.652564,
+                    "parse_and_build": 32.648052
+                  },
+                  "solver_counts": {
+                    "conflicts": 6900672,
+                    "decisions": 30123402,
+                    "propagations": 2803583889,
+                    "restarts": 450756
+                  }
+                },
+                "FI1": {
+                  "cases": 20,
+                  "cpu_seconds": 2287.203721,
+                  "cpu_seconds_per_proof_with_caps": 2287.203721,
+                  "last_horizons": {
+                    "44": 19
+                  },
+                  "median_proof_cpu_seconds": 2.520796,
+                  "outcomes": {
+                    "CAPPED": 19,
+                    "KEYLESS": 1
+                  },
+                  "p90_proof_cpu_seconds": 2.520796,
+                  "proofs_per_cpu_hour": 1.573974354337805,
+                  "remaining_cpu_seconds": 95.640557,
+                  "sampled_cpu_split": {
+                    "cadical": 2129.324021,
+                    "extend": 32.261164,
+                    "parse_and_build": 29.977979
+                  },
+                  "solver_counts": {
+                    "conflicts": 7281764,
+                    "decisions": 42028275,
+                    "propagations": 3324506548,
+                    "restarts": 374202
+                  }
+                }
+              },
+              "cases": 40,
+              "cpu_seconds": 4456.889651,
+              "cpu_seconds_per_proof_with_caps": 1485.6298836666667,
+              "last_horizons": {
+                "44": 37
+              },
+              "median_proof_cpu_seconds": 2.520796,
+              "outcomes": {
+                "CAPPED": 37,
+                "KEYLESS": 3
+              },
+              "p90_proof_cpu_seconds": 2.53287,
+              "proof_modes": {
+                "Crib boards leave a move destination without a source": 3
+              },
+              "proofs_per_cpu_hour": 2.423214583645073,
+              "remaining_cpu_seconds": 192.433827,
+              "sampled_cpu_split": {
+                "cadical": 4138.916065,
+                "extend": 62.913728,
+                "parse_and_build": 62.626031
+              },
+              "solver_counts": {
+                "conflicts": 14182436,
+                "decisions": 72151677,
+                "propagations": 6128090437,
+                "restarts": 824958
+              }
+            }
+          }
+        }
+      },
+      "missing": {},
+      "planned": 84,
+      "recorded": 84
+    }
+  },
+  "utc": "2026-11-28T05:13:37.482+00:00"
+}

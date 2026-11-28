@@ -1,0 +1,781 @@
+{
+  "awake_seconds": 587.498,
+  "binaries": [
+    {
+      "bytes": 33952,
+      "path": "results/spacerefute_1980_20261128/generated/sr1980_limit",
+      "sha256": "7b39da732f5117a171924595b732810cecc506fe5ace2ec462af8c93d9f1ede6"
+    },
+    {
+      "bytes": 135672,
+      "path": "results/spacerefute_1980_20261128/generated/cc1976-v1",
+      "sha256": "de7a565147c3837d789789f40d2221106b561fb5d9af8359a85834d239a7617d"
+    }
+  ],
+  "cases": {
+    "EN1-pattern36": {
+      "exact_read": {
+        "beyond_crib_correct": 703,
+        "correct": 1027,
+        "messages_reencrypted": 9,
+        "total": 1027
+      },
+      "input": {
+        "bytes": 13537,
+        "path": "results/spacerefute_1980_20261128/generated/intake/EN1-pattern36/input.json",
+        "sha256": "2011bb343aa670b5b7f24f528a9099aed843fdab9856bbf31f633ae68f2588a3"
+      },
+      "process": {
+        "awake_seconds": 179.698712,
+        "finish_utc": "2026-11-28T02:22:40.346+00:00",
+        "launch_utc": "2026-11-28T02:19:40.646+00:00",
+        "peak_rss_bytes": 3170959360,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 240,
+        "process_cpu_seconds": 175.548106,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/spacerefute_1980_20261128/generated/intake/EN1-pattern36/worker.log",
+          "sha256": "5475a3547c0e6af696fc94af02b92ea042f59a9c1c24dcb74f88ab2d17df6bcd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "profile": {
+          "cadical": 160.28746599999988,
+          "extend": 4.470288000000011,
+          "extract": 0.9618319999999869,
+          "lazy_cuts": 4806,
+          "lazy_move_grounding": 0.2928850000001546,
+          "parse_and_build": 6.890083,
+          "rejected_relaxations": 8
+        },
+        "shape": {
+          "absent_letters": [
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "cells": 918,
+          "clauses": 6590399,
+          "crib_move_pairs": 6172,
+          "engine": "jc1980-v1",
+          "grounded_optional_arc_cells": 248406,
+          "grounded_optional_arcs": 6090,
+          "known_cells": 215,
+          "known_space_edges": 40,
+          "ordinary_cells": 0,
+          "reader_domains": [
+            1,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            1,
+            79,
+            79,
+            79,
+            1,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            79,
+            1
+          ],
+          "transitions": 734,
+          "variables": 569079,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 40.038172,
+              "horizon": 36,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 56.53385,
+              "horizon": 48,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.34273399999999,
+              "horizon": 68,
+              "status": "PREFIX_CAP"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 73542,
+          "decisions": 746352,
+          "propagations": 189586947,
+          "restarts": 3015
+        },
+        "status": "KEY",
+        "worker_cpu_seconds": 173.016624
+      },
+      "status": "KEY",
+      "witness": {
+        "bytes": 11497,
+        "path": "results/spacerefute_1980_20261128/generated/intake/EN1-pattern36/witness.json",
+        "sha256": "5838ccac1e47daefaff99e53062f5a498235c2a2485e93b90e7d6a6743a84687"
+      }
+    },
+    "EN1-true-K12": {
+      "input": {
+        "bytes": 11600,
+        "path": "results/spacerefute_1980_20261128/generated/intake/EN1-true-K12/input.json",
+        "sha256": "596e99a4a29c9a7bf8a41a82b37cedcd5e463d765730829b40168ad1f254a4b6"
+      },
+      "planted_key_replay": 9,
+      "process": {
+        "awake_seconds": 122.638437,
+        "finish_utc": "2026-11-28T02:21:43.290+00:00",
+        "launch_utc": "2026-11-28T02:19:40.651+00:00",
+        "peak_rss_bytes": 1096122368,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 120,
+        "process_cpu_seconds": 120.239988,
+        "reaped": true,
+        "returncode": -27,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/spacerefute_1980_20261128/generated/intake/EN1-true-K12/worker.log",
+          "sha256": "1e0426effeb34d7d2f4a4fb9c0d34ba10d2deae0a04042dcebcc52da187caf72"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "profile": {
+          "cadical": 112.26344499999996,
+          "extend": 1.6362319999999997,
+          "parse_and_build": 1.4692850000000002
+        },
+        "shape": {
+          "absent_letters": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 44,
+          "cells": 918,
+          "clauses": 1740447,
+          "crib_move_pairs": 6880,
+          "engine": "jc1980-v1",
+          "grounded_optional_arc_cells": 40782,
+          "grounded_optional_arcs": 6797,
+          "known_cells": 6,
+          "known_space_edges": 6,
+          "ordinary_cells": 33,
+          "reader_domains": [
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            1
+          ],
+          "transitions": 254,
+          "variables": 244055,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 40.020666000000006,
+              "horizon": 12,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.089771000000006,
+              "horizon": 24,
+              "status": "PREFIX_CAP"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 457444,
+          "decisions": 684060,
+          "propagations": 125613905,
+          "restarts": 7644
+        },
+        "status": "SEARCHING",
+        "worker_cpu_seconds": 115.483732
+      },
+      "status": "CAPPED",
+      "witness": null
+    },
+    "EN1-true-K9": {
+      "input": {
+        "bytes": 11330,
+        "path": "results/spacerefute_1980_20261128/generated/intake/EN1-true-K9/input.json",
+        "sha256": "aee9959be1b5f03fc03b6edc414d7ed3c097c058038427c5ef97be403d8c02b7"
+      },
+      "planted_key_replay": 9,
+      "process": {
+        "awake_seconds": 123.517318,
+        "finish_utc": "2026-11-28T02:23:47.223+00:00",
+        "launch_utc": "2026-11-28T02:21:43.704+00:00",
+        "peak_rss_bytes": 895352832,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 120,
+        "process_cpu_seconds": 120.195885,
+        "reaped": true,
+        "returncode": -27,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/spacerefute_1980_20261128/generated/intake/EN1-true-K9/worker.log",
+          "sha256": "1e0426effeb34d7d2f4a4fb9c0d34ba10d2deae0a04042dcebcc52da187caf72"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "profile": {
+          "cadical": 114.30480900000006,
+          "extend": 1.5739670000000032,
+          "parse_and_build": 0.8735149999999998
+        },
+        "shape": {
+          "absent_letters": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 41,
+          "cells": 918,
+          "clauses": 1393144,
+          "crib_move_pairs": 6887,
+          "engine": "jc1980-v1",
+          "grounded_optional_arc_cells": 20412,
+          "grounded_optional_arcs": 6804,
+          "known_cells": 3,
+          "known_space_edges": 3,
+          "ordinary_cells": 21,
+          "reader_domains": [
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            1
+          ],
+          "transitions": 239,
+          "variables": 231404,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 40.016503,
+              "horizon": 9,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.120343999999996,
+              "horizon": 21,
+              "status": "PREFIX_CAP"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 554621,
+          "decisions": 1044688,
+          "propagations": 117220054,
+          "restarts": 24642
+        },
+        "status": "SEARCHING",
+        "worker_cpu_seconds": 116.894547
+      },
+      "status": "CAPPED",
+      "witness": null
+    },
+    "FI1-pattern36": {
+      "exact_read": {
+        "beyond_crib_correct": 703,
+        "correct": 1027,
+        "messages_reencrypted": 9,
+        "total": 1027
+      },
+      "input": {
+        "bytes": 13454,
+        "path": "results/spacerefute_1980_20261128/generated/intake/FI1-pattern36/input.json",
+        "sha256": "2ab4cc1379c2cde97a623c080a284f9a82e56a407ca1a00c9ecd9a93068d65eb"
+      },
+      "process": {
+        "awake_seconds": 35.618712,
+        "finish_utc": "2026-11-28T02:23:16.323+00:00",
+        "launch_utc": "2026-11-28T02:22:40.704+00:00",
+        "peak_rss_bytes": 1064681472,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 240,
+        "process_cpu_seconds": 34.079406,
+        "reaped": true,
+        "returncode": 0,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/spacerefute_1980_20261128/generated/intake/FI1-pattern36/worker.log",
+          "sha256": "5475a3547c0e6af696fc94af02b92ea042f59a9c1c24dcb74f88ab2d17df6bcd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "profile": {
+          "cadical": 22.518570000000004,
+          "extend": 4.1108839999999995,
+          "extract": 0.881453000000004,
+          "lazy_cuts": 2980,
+          "lazy_move_grounding": 0.18754399999999727,
+          "parse_and_build": 3.743626,
+          "rejected_relaxations": 9
+        },
+        "shape": {
+          "absent_letters": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "cells": 918,
+          "clauses": 4147357,
+          "crib_move_pairs": 3492,
+          "engine": "jc1980-v1",
+          "grounded_optional_arc_cells": 98544,
+          "grounded_optional_arcs": 3413,
+          "known_cells": 215,
+          "known_space_edges": 28,
+          "ordinary_cells": 0,
+          "reader_domains": [
+            1,
+            76,
+            76,
+            76,
+            1,
+            76,
+            1,
+            76,
+            1,
+            76,
+            1,
+            76,
+            76,
+            1,
+            76,
+            76,
+            76,
+            76,
+            76,
+            76,
+            76,
+            76,
+            76,
+            76,
+            76,
+            76,
+            1
+          ],
+          "transitions": 722,
+          "variables": 486658,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 0.3423059999999998,
+              "horizon": 36,
+              "status": "PREFIX_KEY"
+            },
+            {
+              "cpu_seconds": 1.1094149999999994,
+              "horizon": 48,
+              "status": "PREFIX_KEY"
+            },
+            {
+              "cpu_seconds": 4.288615,
+              "horizon": 68,
+              "status": "PREFIX_KEY"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 19919,
+          "decisions": 416663,
+          "propagations": 43989954,
+          "restarts": 685
+        },
+        "status": "KEY",
+        "worker_cpu_seconds": 31.466439
+      },
+      "status": "KEY",
+      "witness": {
+        "bytes": 11357,
+        "path": "results/spacerefute_1980_20261128/generated/intake/FI1-pattern36/witness.json",
+        "sha256": "5f8d2a94325a3f00030f2fa27241e7ff4e7403ddb12dc63920ee33a189dbf92f"
+      }
+    },
+    "FI1-true-K12": {
+      "input": {
+        "bytes": 11546,
+        "path": "results/spacerefute_1980_20261128/generated/intake/FI1-true-K12/input.json",
+        "sha256": "026d987a272a000f0832477976ef84ecff365d2554f6b15b7813518540ddcf0b"
+      },
+      "planted_key_replay": 9,
+      "process": {
+        "awake_seconds": 122.55039,
+        "finish_utc": "2026-11-28T02:25:19.285+00:00",
+        "launch_utc": "2026-11-28T02:23:16.733+00:00",
+        "peak_rss_bytes": 904364032,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 120,
+        "process_cpu_seconds": 120.195183,
+        "reaped": true,
+        "returncode": -27,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/spacerefute_1980_20261128/generated/intake/FI1-true-K12/worker.log",
+          "sha256": "1e0426effeb34d7d2f4a4fb9c0d34ba10d2deae0a04042dcebcc52da187caf72"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "profile": {
+          "cadical": 113.92383400000001,
+          "extend": 1.6884330000000034,
+          "parse_and_build": 1.021344
+        },
+        "shape": {
+          "absent_letters": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 44,
+          "cells": 918,
+          "clauses": 1453796,
+          "crib_move_pairs": 6889,
+          "engine": "jc1980-v1",
+          "grounded_optional_arc_cells": 20418,
+          "grounded_optional_arcs": 6806,
+          "known_cells": 3,
+          "known_space_edges": 3,
+          "ordinary_cells": 36,
+          "reader_domains": [
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            1
+          ],
+          "transitions": 251,
+          "variables": 242801,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 40.078886,
+              "horizon": 12,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.124961,
+              "horizon": 24,
+              "status": "PREFIX_CAP"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 445865,
+          "decisions": 3995204,
+          "propagations": 222509491,
+          "restarts": 6910
+        },
+        "status": "SEARCHING",
+        "worker_cpu_seconds": 116.775001
+      },
+      "status": "CAPPED",
+      "witness": null
+    },
+    "FI1-true-K9": {
+      "input": {
+        "bytes": 11276,
+        "path": "results/spacerefute_1980_20261128/generated/intake/FI1-true-K9/input.json",
+        "sha256": "8ac545eaf1999431a6bdbf94e66b8799aed7d832d567144fffcc58feaa464edd"
+      },
+      "planted_key_replay": 9,
+      "process": {
+        "awake_seconds": 121.961828,
+        "finish_utc": "2026-11-28T02:25:49.624+00:00",
+        "launch_utc": "2026-11-28T02:23:47.661+00:00",
+        "peak_rss_bytes": 764477440,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 120,
+        "process_cpu_seconds": 120.192932,
+        "reaped": true,
+        "returncode": -27,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/spacerefute_1980_20261128/generated/intake/FI1-true-K9/worker.log",
+          "sha256": "1e0426effeb34d7d2f4a4fb9c0d34ba10d2deae0a04042dcebcc52da187caf72"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "profile": {
+          "cadical": 114.04618299999997,
+          "extend": 1.5979410000000058,
+          "parse_and_build": 0.9822600000000001
+        },
+        "shape": {
+          "absent_letters": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 41,
+          "cells": 918,
+          "clauses": 1392640,
+          "crib_move_pairs": 6889,
+          "engine": "jc1980-v1",
+          "grounded_optional_arc_cells": 20418,
+          "grounded_optional_arcs": 6806,
+          "known_cells": 3,
+          "known_space_edges": 3,
+          "ordinary_cells": 21,
+          "reader_domains": [
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            82,
+            1
+          ],
+          "transitions": 239,
+          "variables": 231404,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 40.05766,
+              "horizon": 9,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.042798,
+              "horizon": 21,
+              "status": "PREFIX_CAP"
+            }
+          ]
+        },
+        "solver": {
+          "conflicts": 499553,
+          "decisions": 1375938,
+          "propagations": 200420316,
+          "restarts": 31612
+        },
+        "status": "SEARCHING",
+        "worker_cpu_seconds": 116.768363
+      },
+      "status": "CAPPED",
+      "witness": null
+    }
+  },
+  "practice_answers": {
+    "EN1": {
+      "bytes": 11613,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/movefree_1956_20261127/generated/EN1-answer.json",
+      "sha256": "b4fad3f4db8888897b10af6c5e7dd159ae615db94d78fd86fa7654ae0dd4b994"
+    },
+    "FI1": {
+      "bytes": 11588,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/movefree_1956_20261127/generated/FI1-answer.json",
+      "sha256": "78aa59da1b4101807076492e2784419624ad6f151616e8d0de580460da8ae9e1"
+    }
+  },
+  "practice_packet": {
+    "bytes": 192383,
+    "path": "results/joinlow_1966_20261128/PRACTICE_PACKETS.json",
+    "sha256": "23d3775a36857e023c7190b6de6680208e92c4506cc128d5dbd5ca2188e6d9bc"
+  },
+  "status": "PASS",
+  "toys": 24,
+  "utc": "2026-11-28T02:25:50.501+00:00"
+}

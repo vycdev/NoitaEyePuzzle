@@ -1,0 +1,240 @@
+{
+  "awake_seconds": 594.013,
+  "binaries": [
+    {
+      "bytes": 33952,
+      "path": "results/spacerefute_1980_20261128/generated/sr1980_limit",
+      "sha256": "7b39da732f5117a171924595b732810cecc506fe5ace2ec462af8c93d9f1ede6"
+    },
+    {
+      "bytes": 135672,
+      "path": "results/spacerefute_1980_20261128/generated/cc1976-v1",
+      "sha256": "de7a565147c3837d789789f40d2221106b561fb5d9af8359a85834d239a7617d"
+    }
+  ],
+  "controls": {
+    "decks": [
+      "W4",
+      "shuffle"
+    ],
+    "schedules": "All 21 unchanged guesses on each matched body",
+    "supplied_move": "The matching Separator16 pilot move in both controls."
+  },
+  "environment": {
+    "backend": "cadical195",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+    "python_sat": "1.9.dev17",
+    "repo_head": "4a3ca9c486d76222be5aead87f70e1eac3706818"
+  },
+  "filter": {
+    "near": "5 each at one and two moves of distinct shared tree cells, when available",
+    "random": "10 uniform without replacement outside the complete near pool",
+    "random_seed": 19801128,
+    "step": 1967,
+    "support": [
+      [
+        0,
+        null
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        null,
+        0
+      ]
+    ],
+    "true": "Always add planted masks; legacy EN1 begins with a space outside the word prior.",
+    "word_lengths": [
+      1,
+      12
+    ]
+  },
+  "inputs": [
+    {
+      "bytes": 192383,
+      "path": "results/joinlow_1966_20261128/PRACTICE_PACKETS.json",
+      "sha256": "23d3775a36857e023c7190b6de6680208e92c4506cc128d5dbd5ca2188e6d9bc"
+    },
+    {
+      "bytes": 23475,
+      "path": "results/movefree_1956_20261127/STAGE0.json",
+      "sha256": "8d8eaea2f10760816aad378d814a94fbbe2e3e27475f3f16e86c1acf2d644c84"
+    },
+    {
+      "bytes": 25148,
+      "path": "results/spacerefute_1980_20261128/GUESS_SETS.json",
+      "sha256": "52c8b4094f7d8fe7e033f7334990d48e0e115ef0b2e7eaa4b8af92674d17d7c0"
+    },
+    {
+      "bytes": 11613,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/movefree_1956_20261127/generated/EN1-answer.json",
+      "sha256": "b4fad3f4db8888897b10af6c5e7dd159ae615db94d78fd86fa7654ae0dd4b994"
+    },
+    {
+      "bytes": 11588,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/movefree_1956_20261127/generated/FI1-answer.json",
+      "sha256": "78aa59da1b4101807076492e2784419624ad6f151616e8d0de580460da8ae9e1"
+    }
+  ],
+  "order": {
+    "depths": [
+      12,
+      9
+    ],
+    "within_depth": [
+      "plant",
+      "W4 and shuffle"
+    ]
+  },
+  "solver": {
+    "cpu_seconds": 120,
+    "incremental_lookahead": [
+      0,
+      12,
+      32
+    ],
+    "reader_geometry": {
+      "supplied": "Distinct and cyclically nonadjacent sites, as in cc1976-v1",
+      "withheld": "Distinct sites, as in jc1966-v2"
+    },
+    "supplied": "cc1976-v1, original pilot move; all ranks zero; stop at first legal key",
+    "warm_cpu": 40,
+    "withheld": "jc1980-v1, space-zero rotation gauge; no key supplied",
+    "workers": 2
+  },
+  "sources": [
+    {
+      "bytes": 20571,
+      "path": "scripts/sr1980_run.py",
+      "sha256": "f203720fe07a13712afe7c8e17fe5a3d9986aba0c31dac527100089ea384b62f"
+    },
+    {
+      "bytes": 1252,
+      "path": "scripts/sr1980_worker.py",
+      "sha256": "43b3c8d20a917008c2522a5c8dac72749e9b1a6225381045eb934ca718d6c771"
+    },
+    {
+      "bytes": 12895,
+      "path": "scripts/sr1980_model.py",
+      "sha256": "1aba907d386a02ffeda00fa6e25bfcb4509a45c2fead40eeead7a15c846c2b98"
+    },
+    {
+      "bytes": 4070,
+      "path": "scripts/sr1980_toys.py",
+      "sha256": "934049c2a52d9ecf9e5f185977db0af7596f93b4cf0e4f2c226d76dbe45f989d"
+    },
+    {
+      "bytes": 4260,
+      "path": "scripts/sr1980_guesses.py",
+      "sha256": "156933d344141392532b561a34c01ab8afa27e3125ebae6802552d1827bd80cc"
+    },
+    {
+      "bytes": 61533,
+      "path": "scripts/cc1976_v1.cpp",
+      "sha256": "820f69a9f864ebe7e1326c64c597d417c27163e90df496cb1e9c48a4b72aecc9"
+    },
+    {
+      "bytes": 13800,
+      "path": "scripts/os1967_filter.py",
+      "sha256": "1538b39298d005501566df2a4fac62592980f3215bf323859b8fc40df28c61c0"
+    },
+    {
+      "bytes": 10344,
+      "path": "scripts/jl1966_model.py",
+      "sha256": "27e66757b6d4354619f55b60d8e83597f86521d161bfa4da4bc96901fbfd9210"
+    },
+    {
+      "bytes": 5208,
+      "path": "scripts/jl1966_cases.py",
+      "sha256": "4a8e5731048c4754a860dd71cfc33a49820783687570e20a9113b90d375dd0c8"
+    },
+    {
+      "bytes": 1314,
+      "path": "scripts/jl1966_limit.c",
+      "sha256": "ed7f0bf035fc489451855b04021bb03ca7ef0265771c4896214e058999a5b9d6"
+    },
+    {
+      "bytes": 2649,
+      "path": "scripts/sh1723_limit.c",
+      "sha256": "54aada6f269062b44661fd49825e23921050655d854188d50e38e68a154064d7"
+    },
+    {
+      "bytes": 12587,
+      "path": "scripts/mf1956_model.py",
+      "sha256": "38f96f0c58a84a6ac5b807e417c98b19b303304ff7528f3179362a537fe4a796"
+    },
+    {
+      "bytes": 16048,
+      "path": "scripts/jc1962_model.py",
+      "sha256": "1b395c69eb667061daf8f72f281be88f04b72c3c24469e86cc1fdd14b82d0a9b"
+    },
+    {
+      "bytes": 8504,
+      "path": "scripts/cm1959_model.py",
+      "sha256": "3ba5eb50aa062513012d234010e1228a9fc4af164d0edb23acbb1a4594d10425"
+    },
+    {
+      "bytes": 19036,
+      "path": "scripts/mf1956_run.py",
+      "sha256": "1450fce060619b66742be5f7f70deb508d962ff6f54040b306e85d81a818d4e2"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    }
+  ],
+  "stage2_pass": "At both depths and on each deck, at least 10/20 wrong plant guesses proved keyless with move withheld; no true guess refuted; all paired controls proved keyless in both arms.",
+  "stage2_stop": "If fewer than 10 of the 40 K12 wrong moves-withheld guesses are proved keyless, close K9 after recording the completed K12 arms and controls.",
+  "stage3": "Only after a pass. Four new plants, two per language, frozen cap and candidate plan.",
+  "status": "FROZEN",
+  "utc": "2026-11-28T02:25:57.016+00:00"
+}
