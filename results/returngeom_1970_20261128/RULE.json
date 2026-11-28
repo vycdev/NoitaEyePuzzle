@@ -1,0 +1,2887 @@
+{
+  "G": 24,
+  "N1_q95": 0.07837094293199205,
+  "arm_definitions": {
+    "L1249": "Random 27-site non-adjacent bank; rank zero identity, other rows drawn uniformly from identity, three-cycles and two disjoint swaps, as in the step 1262 move prior.",
+    "N1": "Nine independent keys from the corresponding shared law. Pooled N1 gives the three laws equal weight. Ages and masks remain identical.",
+    "N2": "Independent uniform start per body and uniform choice other than previous glyph at every step. This implements the requested direct no-doubles sequence; step 1248 C0nd used a shared random action-table law.",
+    "Separator16": "Random 27-site non-adjacent reader bank; one 16-site derangement on space only. Emit, advance, apply the optional move.",
+    "W4": "Random 27-site non-adjacent bank; rank zero identity, each other rank exact four-site random derangement, as in the step 1262 move prior.",
+    "key_conditioning": "Reject bad update rows until every reader pair prohibits adjacent equal glyphs. Reset order independently uniform per key.",
+    "shared": "One key and reset for the nine bodies.",
+    "source": "Step 1961 frame and bank, with step 1759/1761 tree-source prose projection, middle halves of public PG1400 and PG11940, and literal copies tied by published coordinates. No ciphertext-based rejection."
+  },
+  "counts": {
+    "cutoff_per_N1_law": 80,
+    "development": 40,
+    "fresh_per_arm": 80,
+    "handoff_validation": 5
+  },
+  "dependencies": {
+    "results/commtrim_1761_20261125/PROTOCOL.json": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a",
+    "results/editcells_1267_20261110/HANDOFF.json": "f7544c566cc679956328a5b27ccf4bf0a72b349b73232e7812017e43a3c2c72d",
+    "results/extraties_1246_20261110/OVERLAP_REPLAY1246.json": "3a5b0747b2fd26a835c80cb2c11777a91d23fc689f63d4c265a5ad06ba328fdd",
+    "results/markedcards_1961_20261128/RULE.json": "c2768a535f0c968a651bb5dbc6f590fc03b8dfaa894b4ca79e973a950fad8cb9",
+    "results/near_class_replication_20261025/SOURCES.json": "2bd7b13a8a7b53db261a02d50fcd7c8087e3e9c8ba118006c95ab4d195cd5492",
+    "results/overlap_1251_20261110/WINDOWS.json": "dd36ee5796ddbe050ef2a4f312324529823af4287a5be6408052779b15cff77b",
+    "results/relabelwidth_1953_20261127/STAGE3.json": "f2662538c5fd5b23ab77a2f244ba40ffd2a9f6f6969c754cf042813553ea7021",
+    "results/softties_1933_20261127/EYE.json": "7243d773c958a9c4e7855ce34d832c2dc4d608d33dfcab19ca2ee445d6a7e3b5",
+    "scripts/cr1413_common.py": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6",
+    "scripts/cz1759_model.py": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c",
+    "scripts/cz1760_packets.py": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795",
+    "scripts/eg1279_generator.py": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1",
+    "scripts/el1774_model.py": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b",
+    "scripts/fm1577_common.py": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe",
+    "scripts/mk1961_practice.py": "53345ed220a39751640dcc56ccfef5162e8fea7e122089c55be2ad5c5f9a24b7",
+    "scripts/nc1957_decks.py": "cb5c1675545cb89f62751765cda7a56c8e5500a60bf0bd6687ba49b88d0ae1e5",
+    "scripts/nc1957_geometry.py": "a53bc12a880797e868830440f9ebc10b1810447e95fadefcfc1b166d52cde630",
+    "scripts/nc1957_model.py": "57f36acde7cdabbd672847f829f2a2e1f56c330843992e30fad5ef33a2f55a19",
+    "scripts/nc1957_run.py": "e41136ea15cc2917c1a62ceee0a3627bf1b82b86f4ceb91175043ca732e1f81e",
+    "scripts/nj1775_model.py": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239",
+    "scripts/ra1941_model.py": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7",
+    "scripts/rg1970_measure.py": "07b7d241ec14c836414856dc0b57bc6c07b261c8fdf779bd69ebb68822301b2c",
+    "scripts/rg1970_practice.py": "6fc211f08a655a71adfd9ceb95283553f6cb5559839d3254e3db28376837f14f",
+    "scripts/rg1970_run.py": "a395061b7ef86dc219309546e8d298514ae1a79a2275decbb223659674ca3542"
+  },
+  "diagnostic_n1_template": [
+    0.0,
+    0.016801980803063037,
+    0.0098340083804844,
+    0.012905831390444232,
+    0.011282110098934232,
+    0.011457648171434874,
+    0.011402825159017412,
+    0.01082527217407999,
+    0.011365557696496824,
+    0.011130539385366634,
+    0.011592861738683012,
+    0.01208955031899543,
+    0.011502043908922115,
+    0.01220543075723432,
+    0.011042679821078098,
+    0.012006331849068857,
+    0.011530403344572957,
+    0.012253066607595177,
+    0.011964775464069249,
+    0.011778257225481342,
+    0.010944005666453968,
+    0.011842472342399334,
+    0.011599564320732551,
+    0.011876217596130518,
+    0.012014452957645241,
+    0.011490021714679834,
+    0.012210369983714778,
+    0.011834237578395202,
+    0.012436621315283246,
+    0.011007028122716207,
+    0.011523469880213895,
+    0.011592323198404716,
+    0.011481807452371116,
+    0.011780047266489947,
+    0.011249884597054016,
+    0.012026758797269447,
+    0.01096503609867821,
+    0.011850822035005423,
+    0.011354200746099934,
+    0.012585311702856929
+  ],
+  "eye_pin": {
+    "frozen_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+    "input_receipt": "results/newclass_1957_20261127/EYE_ACCESS.json",
+    "path": "data/derived/trigrams.csv",
+    "prior_commit": "9982ebdf2"
+  },
+  "eye_rule": "Strictly above calibration N1 q95 yields EXPLORATORY. Otherwise, at or below fresh N1 median and strictly below fresh Separator16 q05 yields LACKS_SIGNAL under the sampled prior. Other scores are UNRESOLVED.",
+  "form": "exposure_weighted",
+  "frame": {
+    "copy_windows": [
+      [
+        0,
+        52,
+        2,
+        64,
+        25
+      ],
+      [
+        1,
+        28,
+        2,
+        33,
+        28
+      ],
+      [
+        1,
+        31,
+        2,
+        71,
+        25
+      ],
+      [
+        1,
+        59,
+        2,
+        69,
+        27
+      ],
+      [
+        1,
+        61,
+        2,
+        36,
+        25
+      ],
+      [
+        4,
+        62,
+        6,
+        71,
+        28
+      ],
+      [
+        4,
+        62,
+        7,
+        74,
+        28
+      ],
+      [
+        4,
+        62,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        56,
+        8,
+        57,
+        33
+      ],
+      [
+        6,
+        67,
+        7,
+        70,
+        34
+      ],
+      [
+        6,
+        67,
+        8,
+        68,
+        30
+      ],
+      [
+        6,
+        70,
+        8,
+        71,
+        28
+      ],
+      [
+        6,
+        71,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        81,
+        7,
+        84,
+        26
+      ],
+      [
+        7,
+        33,
+        8,
+        32,
+        33
+      ],
+      [
+        7,
+        67,
+        8,
+        65,
+        33
+      ],
+      [
+        7,
+        73,
+        8,
+        71,
+        28
+      ],
+      [
+        7,
+        74,
+        8,
+        72,
+        28
+      ]
+    ],
+    "forks": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "opening_tree": [
+      [
+        2,
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      [
+        9,
+        [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        20,
+        [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      [
+        24,
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    ]
+  },
+  "gate": "Fresh Separator16 vs equal-law pooled N1 AUC >= .85, plus pooled N1 and N2 strict cutoff exceedance <= .10. Report same-law and N2 AUCs and per-law N1 false alarms as scope checks. AUC uses half credit for ties.",
+  "handoff": "Use gaps with positive residual in at least 5 of 9 bodies. Order by support descending, mean residual descending, gap ascending. Five fresh Separator16 sheets compare ranking AUC with chance .5, against the top quartile of ordered reader-pair multiplicities and separately against the top quartile of source endpoint compatible rates. Include ties at the top-quartile boundary.",
+  "mask": "Before counting within-body pairs, keep every shared opening cell only in its lowest-index body. Exclude any pair with a discarded endpoint, both endpoints inside the shared opening, or both endpoints inside the same copy-window span. Use identical zero-based coordinates for all sheets and the Eye. Count all eligible opportunities, and every equal-glyph pair, including nonconsecutive returns. Retain lag 1 in audits and omit it from T.",
+  "n1_development_template": [
+    0.0,
+    0.016328700542309914,
+    0.009841541623049154,
+    0.012736764501209157,
+    0.01115425066160672,
+    0.011922709094778999,
+    0.010766052505220069,
+    0.009988268683563643,
+    0.012071330969889585,
+    0.011072960816876786,
+    0.01182632914833451,
+    0.01157726279857651,
+    0.01097226868327323,
+    0.012153248650400563,
+    0.010650692938122035,
+    0.011887449976979167,
+    0.011628203869033276,
+    0.012568650653911615,
+    0.012136873479885464,
+    0.011799431070949868,
+    0.010668500893070126,
+    0.012063878370987921,
+    0.011806680207488636,
+    0.011724299464105095,
+    0.011991779982230076,
+    0.011384750424915406,
+    0.012357161507406157,
+    0.011929376637947773,
+    0.012211546779256793,
+    0.010927774108121539,
+    0.011549442144504948,
+    0.011580062844363536,
+    0.011506969100339784,
+    0.011780047266489947,
+    0.011249884597054016,
+    0.012026758797269447,
+    0.01096503609867821,
+    0.011850822035005423,
+    0.011354200746099934,
+    0.012585311702856929
+  ],
+  "prespecified_failure_diagnostic": "If underpowered, compare fresh same-form primary AUC against dropping only the copy-window mask; fixed development template uses the same alternative mask.",
+  "quantiles": "Nearest rank, ceil(n*p). The fixed N1 cutoff uses a separate pre-freeze calibration sample and strict exceedance. Eye placement uses 100*(strictly lower + 0.5*equal)/n on fresh evaluation scores.",
+  "seeds": {
+    "cutoff": [
+      {
+        "key_seeds": {
+          "N1/L1249": 9344596262459255486,
+          "N1/Separator16": 4434924312000839264,
+          "N1/W4": 2332111884361519289
+        },
+        "language": "en",
+        "source_seed": 15148526936289958104
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 13420066095482567244,
+          "N1/Separator16": 12769669057929785999,
+          "N1/W4": 8626512759686818061
+        },
+        "language": "fi",
+        "source_seed": 5030728248506534302
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 9035352011398006688,
+          "N1/Separator16": 9760812446842240801,
+          "N1/W4": 14046331486337996782
+        },
+        "language": "en",
+        "source_seed": 11248445671671272203
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 18391062076352343047,
+          "N1/Separator16": 14875111800242918117,
+          "N1/W4": 17349694850383421442
+        },
+        "language": "fi",
+        "source_seed": 16838511283581876500
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 9410825411199943839,
+          "N1/Separator16": 11689290027116622002,
+          "N1/W4": 10755702677218002018
+        },
+        "language": "en",
+        "source_seed": 1054748256386532129
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 10037156875814364247,
+          "N1/Separator16": 16957125398855864932,
+          "N1/W4": 15630528257303157844
+        },
+        "language": "fi",
+        "source_seed": 7652511588392002837
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 5957220734347324337,
+          "N1/Separator16": 8006235235121592737,
+          "N1/W4": 5966554821157129951
+        },
+        "language": "en",
+        "source_seed": 8694956193567906544
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12587798613179643417,
+          "N1/Separator16": 803107128778414434,
+          "N1/W4": 3616084072723583350
+        },
+        "language": "fi",
+        "source_seed": 14065079184679744974
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12102160986107942666,
+          "N1/Separator16": 6476953968095161346,
+          "N1/W4": 3138437110922934190
+        },
+        "language": "en",
+        "source_seed": 9945915953923727551
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4104310359664227887,
+          "N1/Separator16": 1695373793256971969,
+          "N1/W4": 15848471462487382176
+        },
+        "language": "fi",
+        "source_seed": 10155055785779559923
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 17845459560276482407,
+          "N1/Separator16": 7377456848595261842,
+          "N1/W4": 6876339674858407747
+        },
+        "language": "en",
+        "source_seed": 16020655308127595995
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 9855236123908875488,
+          "N1/Separator16": 8516900260188760827,
+          "N1/W4": 14856886929744221593
+        },
+        "language": "fi",
+        "source_seed": 13716382557608930597
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 5678643590683513427,
+          "N1/Separator16": 13329801752274373892,
+          "N1/W4": 15627615982498334829
+        },
+        "language": "en",
+        "source_seed": 11683363725192283374
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 14585557914388373677,
+          "N1/Separator16": 3673097833191901338,
+          "N1/W4": 12663216965783146313
+        },
+        "language": "fi",
+        "source_seed": 820652372542826087
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 6560898511121611306,
+          "N1/Separator16": 15644054667898988893,
+          "N1/W4": 4635286214016504781
+        },
+        "language": "en",
+        "source_seed": 17688514171816831991
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 8001673872689249299,
+          "N1/Separator16": 1688806017894232502,
+          "N1/W4": 11099607697365197746
+        },
+        "language": "fi",
+        "source_seed": 17527294034077528273
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 6136492768926410416,
+          "N1/Separator16": 8206170706018278212,
+          "N1/W4": 18349714398412401083
+        },
+        "language": "en",
+        "source_seed": 12971220521098406612
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 5016584558384884927,
+          "N1/Separator16": 9824706581051168373,
+          "N1/W4": 7431170028833528178
+        },
+        "language": "fi",
+        "source_seed": 18370618361600846333
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 6325506579564056038,
+          "N1/Separator16": 7792418630419605314,
+          "N1/W4": 13753848321912965636
+        },
+        "language": "en",
+        "source_seed": 18023834409998571332
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 290320030488158803,
+          "N1/Separator16": 13037052923813761033,
+          "N1/W4": 15461585074135924082
+        },
+        "language": "fi",
+        "source_seed": 4855404058528116964
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 5003991155371486,
+          "N1/Separator16": 1036638997214343021,
+          "N1/W4": 6541657967718218328
+        },
+        "language": "en",
+        "source_seed": 17476713714881154973
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 15131649391503706859,
+          "N1/Separator16": 11711664853578698610,
+          "N1/W4": 4001124213673214906
+        },
+        "language": "fi",
+        "source_seed": 17378427945452203219
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12529020674894410805,
+          "N1/Separator16": 13458389237327004802,
+          "N1/W4": 4368909350685893138
+        },
+        "language": "en",
+        "source_seed": 13431642052694697308
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 18292461651811996777,
+          "N1/Separator16": 13377274929008129013,
+          "N1/W4": 13369456240480409984
+        },
+        "language": "fi",
+        "source_seed": 17833982335137700476
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12239187674775516558,
+          "N1/Separator16": 9453560742633585853,
+          "N1/W4": 4541166515510223030
+        },
+        "language": "en",
+        "source_seed": 15791982996555843644
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4943256939967419555,
+          "N1/Separator16": 13009647198212167087,
+          "N1/W4": 17163889878428545149
+        },
+        "language": "fi",
+        "source_seed": 13101681910227413711
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16005110514034684448,
+          "N1/Separator16": 1307483073141071455,
+          "N1/W4": 2937043486824487459
+        },
+        "language": "en",
+        "source_seed": 17416797100976682791
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 5758130525035921797,
+          "N1/Separator16": 5834760088058915816,
+          "N1/W4": 5585654962405917642
+        },
+        "language": "fi",
+        "source_seed": 15098042723469206053
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 9827854074278840380,
+          "N1/Separator16": 17528941205553596478,
+          "N1/W4": 65753304689257943
+        },
+        "language": "en",
+        "source_seed": 17190578203574221321
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16395915945565551851,
+          "N1/Separator16": 1180603935326414191,
+          "N1/W4": 17752182550762768642
+        },
+        "language": "fi",
+        "source_seed": 16720446054747301834
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 10004952866880779985,
+          "N1/Separator16": 18098121651798097273,
+          "N1/W4": 6525218018454989815
+        },
+        "language": "en",
+        "source_seed": 6154010129747375232
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7339164274954943591,
+          "N1/Separator16": 2297582886600076999,
+          "N1/W4": 11470025876283524098
+        },
+        "language": "fi",
+        "source_seed": 4036691778633995699
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 17952690463822015067,
+          "N1/Separator16": 9618223271720194452,
+          "N1/W4": 8093341590159043258
+        },
+        "language": "en",
+        "source_seed": 7163337462500636989
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 17126356748340330523,
+          "N1/Separator16": 13631593595669232154,
+          "N1/W4": 2684230872570552375
+        },
+        "language": "fi",
+        "source_seed": 1309533405046559382
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 8424873571934536213,
+          "N1/Separator16": 5528197795378932266,
+          "N1/W4": 4315475422974218380
+        },
+        "language": "en",
+        "source_seed": 6132781549121743361
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 18217166331177710004,
+          "N1/Separator16": 9750013887227584616,
+          "N1/W4": 12363666227031697839
+        },
+        "language": "fi",
+        "source_seed": 17156117140293915713
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 17662111076539398739,
+          "N1/Separator16": 4931410764248570004,
+          "N1/W4": 2355961823110222809
+        },
+        "language": "en",
+        "source_seed": 14857598268919194512
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3377332362148211882,
+          "N1/Separator16": 9644195319625605126,
+          "N1/W4": 11865695863517103504
+        },
+        "language": "fi",
+        "source_seed": 11891023578243176084
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 10979834194591102338,
+          "N1/Separator16": 3326331936792922906,
+          "N1/W4": 14077799293939813845
+        },
+        "language": "en",
+        "source_seed": 6867754157358969098
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12971429572160125528,
+          "N1/Separator16": 1262567845439179634,
+          "N1/W4": 2606662187961703626
+        },
+        "language": "fi",
+        "source_seed": 8877689139308106047
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 13788733161672156847,
+          "N1/Separator16": 11459381316519109662,
+          "N1/W4": 9510716647777343660
+        },
+        "language": "en",
+        "source_seed": 12264165963837457870
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3661514214508743780,
+          "N1/Separator16": 17871105862988243962,
+          "N1/W4": 15918504011504314098
+        },
+        "language": "fi",
+        "source_seed": 1823800777878940015
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 17994758174213098571,
+          "N1/Separator16": 17193320638785942710,
+          "N1/W4": 6195373429219259497
+        },
+        "language": "en",
+        "source_seed": 3354717102185017340
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 11212027277419596323,
+          "N1/Separator16": 7924331716606002104,
+          "N1/W4": 150550170723407818
+        },
+        "language": "fi",
+        "source_seed": 6827824519233996034
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 10655746839531145534,
+          "N1/Separator16": 7694612289378781424,
+          "N1/W4": 13483031180201431619
+        },
+        "language": "en",
+        "source_seed": 18267250679250865558
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 10229457161811160432,
+          "N1/Separator16": 7830069441204266219,
+          "N1/W4": 5932466204178365368
+        },
+        "language": "fi",
+        "source_seed": 12203777933570832936
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 13967941294950231780,
+          "N1/Separator16": 10865986545413690222,
+          "N1/W4": 10073807399124162198
+        },
+        "language": "en",
+        "source_seed": 13603247857828543792
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 14552172833631834352,
+          "N1/Separator16": 9595583213801685655,
+          "N1/W4": 17659377345272463082
+        },
+        "language": "fi",
+        "source_seed": 6229781636094465950
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 17476511376833154991,
+          "N1/Separator16": 14599777528325171572,
+          "N1/W4": 558888239959473986
+        },
+        "language": "en",
+        "source_seed": 1536494879164810828
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 11383222605989298033,
+          "N1/Separator16": 2731329515007600253,
+          "N1/W4": 3098820144840664662
+        },
+        "language": "fi",
+        "source_seed": 12573134329124001755
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3460021828135986783,
+          "N1/Separator16": 6375957827749458826,
+          "N1/W4": 9397622621142933165
+        },
+        "language": "en",
+        "source_seed": 12095566263267641095
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3132242035268049326,
+          "N1/Separator16": 8192128893875706869,
+          "N1/W4": 7091071459032768638
+        },
+        "language": "fi",
+        "source_seed": 13652507713787586161
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 15678387512827498757,
+          "N1/Separator16": 4164249205818881671,
+          "N1/W4": 1351468759911310875
+        },
+        "language": "en",
+        "source_seed": 6401369349723361510
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 857580892624485866,
+          "N1/Separator16": 5221315427438987865,
+          "N1/W4": 10932982423944193420
+        },
+        "language": "fi",
+        "source_seed": 12610542101257531050
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12495548938390611154,
+          "N1/Separator16": 9681200184967151296,
+          "N1/W4": 15435889360716972794
+        },
+        "language": "en",
+        "source_seed": 12158443199140112159
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16277018828348597468,
+          "N1/Separator16": 10058802583524368248,
+          "N1/W4": 15044756535945485119
+        },
+        "language": "fi",
+        "source_seed": 11343375830096452028
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3920667028782859864,
+          "N1/Separator16": 15959851838572836552,
+          "N1/W4": 16191978130467203696
+        },
+        "language": "en",
+        "source_seed": 10517539582779463099
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 774154517678997799,
+          "N1/Separator16": 13558802817444311555,
+          "N1/W4": 2082081274532318522
+        },
+        "language": "fi",
+        "source_seed": 12649540240179937383
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4139945480857905748,
+          "N1/Separator16": 16352976376780403418,
+          "N1/W4": 675311919605054473
+        },
+        "language": "en",
+        "source_seed": 488272045172136714
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3638902747593429016,
+          "N1/Separator16": 12055948552218759847,
+          "N1/W4": 9692055723538678297
+        },
+        "language": "fi",
+        "source_seed": 2001356340390339685
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 11759487382226016453,
+          "N1/Separator16": 5815873572487132949,
+          "N1/W4": 3897632443830942419
+        },
+        "language": "en",
+        "source_seed": 9799246341512389275
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 5233528504141345625,
+          "N1/Separator16": 6996629711000419009,
+          "N1/W4": 9260673512902380007
+        },
+        "language": "fi",
+        "source_seed": 12094702560714650768
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1138114728034034274,
+          "N1/Separator16": 10485703083599546520,
+          "N1/W4": 6726522294449054067
+        },
+        "language": "en",
+        "source_seed": 3076949999770451394
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7608356220242275145,
+          "N1/Separator16": 14295174125355753246,
+          "N1/W4": 10061308242900032233
+        },
+        "language": "fi",
+        "source_seed": 10278582526997853965
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7635171048454337083,
+          "N1/Separator16": 2424799408224455335,
+          "N1/W4": 8707983873330358313
+        },
+        "language": "en",
+        "source_seed": 15832641687591962900
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4381245778890235837,
+          "N1/Separator16": 3728534391009699199,
+          "N1/W4": 15339678402188376554
+        },
+        "language": "fi",
+        "source_seed": 8903473065408255532
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 5163490541750403989,
+          "N1/Separator16": 8948633690558307692,
+          "N1/W4": 12708973722454896176
+        },
+        "language": "en",
+        "source_seed": 13249270670812519819
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 8668768079794760597,
+          "N1/Separator16": 739732607381701403,
+          "N1/W4": 13174624789041818889
+        },
+        "language": "fi",
+        "source_seed": 10261599033873900561
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 10843735126524004601,
+          "N1/Separator16": 6289010479981061732,
+          "N1/W4": 16879037220529897438
+        },
+        "language": "en",
+        "source_seed": 9063192474506448278
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 9820458546920757275,
+          "N1/Separator16": 6128853714154543866,
+          "N1/W4": 5583742977309815475
+        },
+        "language": "fi",
+        "source_seed": 7726255357702769200
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 13726595378410966483,
+          "N1/Separator16": 1881674486276927548,
+          "N1/W4": 3141145311639541694
+        },
+        "language": "en",
+        "source_seed": 16209187818343275453
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4622056104096741761,
+          "N1/Separator16": 15682232593292204954,
+          "N1/W4": 8102230348630406634
+        },
+        "language": "fi",
+        "source_seed": 5928737227908206238
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12148986491086102243,
+          "N1/Separator16": 5174510020162543220,
+          "N1/W4": 10929709086737551262
+        },
+        "language": "en",
+        "source_seed": 15916251106213292477
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3095139553549443567,
+          "N1/Separator16": 3286529303308406837,
+          "N1/W4": 17416385008085871022
+        },
+        "language": "fi",
+        "source_seed": 538571514092404314
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 8181542575502421864,
+          "N1/Separator16": 17106861083950146943,
+          "N1/W4": 8342877431562148703
+        },
+        "language": "en",
+        "source_seed": 15432821679601883125
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4302544741417666528,
+          "N1/Separator16": 12995676859727460602,
+          "N1/W4": 5583242613582047554
+        },
+        "language": "fi",
+        "source_seed": 9538506100903681157
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 15152961791473029910,
+          "N1/Separator16": 4343016562779314617,
+          "N1/W4": 2835887844316615015
+        },
+        "language": "en",
+        "source_seed": 603160516330757248
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 11452937334981411706,
+          "N1/Separator16": 6450004075800867794,
+          "N1/W4": 3279169019052122126
+        },
+        "language": "fi",
+        "source_seed": 12637072499756996660
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7769169769463982410,
+          "N1/Separator16": 2738297631623730515,
+          "N1/W4": 12050822028470932707
+        },
+        "language": "en",
+        "source_seed": 6099698635080295250
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3464101442563953433,
+          "N1/Separator16": 6951824918549364767,
+          "N1/W4": 5553079177168607328
+        },
+        "language": "fi",
+        "source_seed": 1827130171365725346
+      }
+    ],
+    "development": [
+      {
+        "key_seeds": {
+          "N1/L1249": 11352653930620877533,
+          "N1/Separator16": 12617644290477932599,
+          "N1/W4": 9054131783968144238,
+          "N2": 18082352681885787567,
+          "shared/L1249": 12353054716829720240,
+          "shared/Separator16": 16311764678709174585,
+          "shared/W4": 1901129162339602699
+        },
+        "language": "en",
+        "source_seed": 12735167674045549312
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 8398354339294602752,
+          "N1/Separator16": 15086286402372738092,
+          "N1/W4": 15782069491922660355,
+          "N2": 9873525906823524582,
+          "shared/L1249": 963612174639744732,
+          "shared/Separator16": 5488669901808810513,
+          "shared/W4": 13277777648651819740
+        },
+        "language": "fi",
+        "source_seed": 13793274253206393497
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7137265597577196564,
+          "N1/Separator16": 6770399216269576152,
+          "N1/W4": 11755288058387908657,
+          "N2": 14773817998145882498,
+          "shared/L1249": 12618508226323461087,
+          "shared/Separator16": 1949220209421191653,
+          "shared/W4": 6766897677031372971
+        },
+        "language": "en",
+        "source_seed": 14815529207626129811
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 15038030674451571151,
+          "N1/Separator16": 7212564672643476390,
+          "N1/W4": 9583516325551307386,
+          "N2": 14977931829694108058,
+          "shared/L1249": 5680655646182895221,
+          "shared/Separator16": 9719552899285652842,
+          "shared/W4": 12117155220801918095
+        },
+        "language": "fi",
+        "source_seed": 14582485068330685004
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16968663344525316735,
+          "N1/Separator16": 7682368186602869737,
+          "N1/W4": 3063848698646537899,
+          "N2": 18280030996597351251,
+          "shared/L1249": 13508611784896059537,
+          "shared/Separator16": 9629671963332793567,
+          "shared/W4": 6210655139587984419
+        },
+        "language": "en",
+        "source_seed": 11519439666296813131
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 8509213099760990162,
+          "N1/Separator16": 14012297843767220516,
+          "N1/W4": 16531120244746771338,
+          "N2": 6851000455821676179,
+          "shared/L1249": 5492674243981674498,
+          "shared/Separator16": 17187218348285412269,
+          "shared/W4": 8635632301026871941
+        },
+        "language": "fi",
+        "source_seed": 17826581483059276867
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 13948760140349936287,
+          "N1/Separator16": 16858566976487166813,
+          "N1/W4": 8249520971579051557,
+          "N2": 6959878426775700204,
+          "shared/L1249": 12862946601902195639,
+          "shared/Separator16": 4235787297723188050,
+          "shared/W4": 8240476975792785696
+        },
+        "language": "en",
+        "source_seed": 2400723514428620342
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1627801648067791246,
+          "N1/Separator16": 18144525254730402297,
+          "N1/W4": 14560637792102976345,
+          "N2": 15014459732384789872,
+          "shared/L1249": 12362309388871773748,
+          "shared/Separator16": 9386321056968408054,
+          "shared/W4": 828986582607997239
+        },
+        "language": "fi",
+        "source_seed": 4666606362449056955
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12924592500133518851,
+          "N1/Separator16": 11542638336558025448,
+          "N1/W4": 4808796551622468558,
+          "N2": 7995616430031353174,
+          "shared/L1249": 3237753338344078819,
+          "shared/Separator16": 4204425339129337681,
+          "shared/W4": 9197716659479390404
+        },
+        "language": "en",
+        "source_seed": 7788378165096645894
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12113622619293609383,
+          "N1/Separator16": 1240346984430219886,
+          "N1/W4": 17327777800109597115,
+          "N2": 5904771667409687277,
+          "shared/L1249": 7239773425432602045,
+          "shared/Separator16": 17941251292177615069,
+          "shared/W4": 2994147262794474486
+        },
+        "language": "fi",
+        "source_seed": 13605992814507005190
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12666069523400998258,
+          "N1/Separator16": 3247101830651442904,
+          "N1/W4": 2752897484877715387,
+          "N2": 7415943927829776452,
+          "shared/L1249": 361327356512330490,
+          "shared/Separator16": 16953193483117414940,
+          "shared/W4": 7684334753813532732
+        },
+        "language": "en",
+        "source_seed": 10301669826764177551
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 11539903330017075196,
+          "N1/Separator16": 10933019974744232479,
+          "N1/W4": 8447827595683556577,
+          "N2": 7677219683155355721,
+          "shared/L1249": 17619605973208784664,
+          "shared/Separator16": 3404682295812938643,
+          "shared/W4": 4349245069363295638
+        },
+        "language": "fi",
+        "source_seed": 11540933567544467543
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7513411148949631155,
+          "N1/Separator16": 1031530745693670140,
+          "N1/W4": 15461406447592326023,
+          "N2": 11024014318566954885,
+          "shared/L1249": 8347194474887614819,
+          "shared/Separator16": 5485118629897877174,
+          "shared/W4": 3752245274443805067
+        },
+        "language": "en",
+        "source_seed": 12674808851306245293
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16609801865583418134,
+          "N1/Separator16": 14148358841152419830,
+          "N1/W4": 7161634685519672721,
+          "N2": 10114064372094565129,
+          "shared/L1249": 7699146724692228213,
+          "shared/Separator16": 5776101183585871845,
+          "shared/W4": 6826861224788353600
+        },
+        "language": "fi",
+        "source_seed": 8686084201420028518
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 13360718492493940450,
+          "N1/Separator16": 16804206806643477093,
+          "N1/W4": 10333188574794441870,
+          "N2": 1573644234385700836,
+          "shared/L1249": 5732124418736932555,
+          "shared/Separator16": 1362638523518189377,
+          "shared/W4": 454943142690655427
+        },
+        "language": "en",
+        "source_seed": 4021930279082694070
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 13895740734972681905,
+          "N1/Separator16": 3774089933236429190,
+          "N1/W4": 1186886784886363029,
+          "N2": 9442439433760188699,
+          "shared/L1249": 9982922029228330288,
+          "shared/Separator16": 16801389605824749587,
+          "shared/W4": 228582704065833110
+        },
+        "language": "fi",
+        "source_seed": 13298915990896617295
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4762877065621731077,
+          "N1/Separator16": 16432009637336438199,
+          "N1/W4": 2718648760384475096,
+          "N2": 13522655290984919937,
+          "shared/L1249": 331566319928306461,
+          "shared/Separator16": 5668452628113189549,
+          "shared/W4": 4291818450369175691
+        },
+        "language": "en",
+        "source_seed": 14613987823269323485
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 18125161689679105205,
+          "N1/Separator16": 16542519102929719949,
+          "N1/W4": 6091491259125077127,
+          "N2": 6232767894352291491,
+          "shared/L1249": 3518510016123955170,
+          "shared/Separator16": 16271671518018447829,
+          "shared/W4": 521197657438175114
+        },
+        "language": "fi",
+        "source_seed": 3569337177605137425
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 17018732715192546428,
+          "N1/Separator16": 5332237582376590002,
+          "N1/W4": 1055855721020088454,
+          "N2": 5114195428631199114,
+          "shared/L1249": 685980045125231542,
+          "shared/Separator16": 8642538112034187278,
+          "shared/W4": 14527910947114355142
+        },
+        "language": "en",
+        "source_seed": 58823725129339655
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 17356612424274164655,
+          "N1/Separator16": 3437174621001727473,
+          "N1/W4": 8272500978616646437,
+          "N2": 12598864119769877460,
+          "shared/L1249": 2648237398892640870,
+          "shared/Separator16": 10151460464589403832,
+          "shared/W4": 13184073224878511073
+        },
+        "language": "fi",
+        "source_seed": 9932778714173849563
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 9352089292874808369,
+          "N1/Separator16": 11756085734380241231,
+          "N1/W4": 16661764231595624755,
+          "N2": 1565498971212805227,
+          "shared/L1249": 6835425989946873090,
+          "shared/Separator16": 8653797866888499082,
+          "shared/W4": 18430235936745255307
+        },
+        "language": "en",
+        "source_seed": 7724800395782422138
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3154087641851742406,
+          "N1/Separator16": 9875865609104279798,
+          "N1/W4": 8516925708365594453,
+          "N2": 17154348436482003103,
+          "shared/L1249": 10416994423614387209,
+          "shared/Separator16": 1968828637511242566,
+          "shared/W4": 10399449491439880944
+        },
+        "language": "fi",
+        "source_seed": 13930005776903675878
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 11923768606094920717,
+          "N1/Separator16": 16674954667881967260,
+          "N1/W4": 11707943253305724057,
+          "N2": 17144170522206204583,
+          "shared/L1249": 5955120979364494750,
+          "shared/Separator16": 8894932005509030453,
+          "shared/W4": 9901145751566104613
+        },
+        "language": "en",
+        "source_seed": 18157199368542691863
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4093153321535335001,
+          "N1/Separator16": 1582336213133698914,
+          "N1/W4": 6966687588604632510,
+          "N2": 15073549146222696547,
+          "shared/L1249": 15329354121366101537,
+          "shared/Separator16": 17642829821461385083,
+          "shared/W4": 13863290580720324471
+        },
+        "language": "fi",
+        "source_seed": 11323189675164520950
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 2104990041700035177,
+          "N1/Separator16": 1653428581745119937,
+          "N1/W4": 13204318162136148443,
+          "N2": 13356754076061672554,
+          "shared/L1249": 726636568645223254,
+          "shared/Separator16": 3576637345528908326,
+          "shared/W4": 75386261311720050
+        },
+        "language": "en",
+        "source_seed": 12771163023517090738
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 9042982942952455452,
+          "N1/Separator16": 8900557491013543671,
+          "N1/W4": 4148117722861301046,
+          "N2": 10488695942792011437,
+          "shared/L1249": 16602552711536745766,
+          "shared/Separator16": 2876145730992089939,
+          "shared/W4": 8749104089514151883
+        },
+        "language": "fi",
+        "source_seed": 1784193619005472422
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4017021529693741018,
+          "N1/Separator16": 8566640908137024056,
+          "N1/W4": 16859237003562410322,
+          "N2": 9435374027460705987,
+          "shared/L1249": 11877071981437168885,
+          "shared/Separator16": 15978603901531362141,
+          "shared/W4": 13080074590586571581
+        },
+        "language": "en",
+        "source_seed": 17091315872337676580
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 6303449369336537361,
+          "N1/Separator16": 3488240607757841804,
+          "N1/W4": 6121565483070597442,
+          "N2": 2968662331257234104,
+          "shared/L1249": 10954948017081298344,
+          "shared/Separator16": 2730416402572209996,
+          "shared/W4": 15670478045034157283
+        },
+        "language": "fi",
+        "source_seed": 16795693877544376294
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 5324585561051136148,
+          "N1/Separator16": 15374126941981524048,
+          "N1/W4": 12791941287446248035,
+          "N2": 1697632763200616714,
+          "shared/L1249": 6985803106142672909,
+          "shared/Separator16": 3411000600291582116,
+          "shared/W4": 9514572089657805212
+        },
+        "language": "en",
+        "source_seed": 3070623792098847015
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16300115059260973977,
+          "N1/Separator16": 4053908854692009626,
+          "N1/W4": 11573726415993299129,
+          "N2": 1745142035697129968,
+          "shared/L1249": 18229553735100129199,
+          "shared/Separator16": 4252983743500113626,
+          "shared/W4": 11159569247329797304
+        },
+        "language": "fi",
+        "source_seed": 5583721761622305810
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 15028024236936764404,
+          "N1/Separator16": 12245073804755585335,
+          "N1/W4": 4918391254420072947,
+          "N2": 9603104704793885625,
+          "shared/L1249": 11198700763945987500,
+          "shared/Separator16": 16729878852591769262,
+          "shared/W4": 2365224814291750498
+        },
+        "language": "en",
+        "source_seed": 12523050435047241403
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16901856508936133877,
+          "N1/Separator16": 8323656643088806240,
+          "N1/W4": 6671524929584779377,
+          "N2": 8666558334210956982,
+          "shared/L1249": 10970242119588523281,
+          "shared/Separator16": 15766042969989042698,
+          "shared/W4": 17114313470810685273
+        },
+        "language": "fi",
+        "source_seed": 7415511229770511568
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 9671424104210888878,
+          "N1/Separator16": 3560220552065730060,
+          "N1/W4": 8022671319108440706,
+          "N2": 12633010847203844155,
+          "shared/L1249": 14799582129098198829,
+          "shared/Separator16": 9389997443805843402,
+          "shared/W4": 15251678438676575701
+        },
+        "language": "en",
+        "source_seed": 4840345030980682280
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3574866151829016287,
+          "N1/Separator16": 6341929527678139980,
+          "N1/W4": 532288931831813526,
+          "N2": 8513841854382107014,
+          "shared/L1249": 2663043027232616533,
+          "shared/Separator16": 2799681522270694847,
+          "shared/W4": 9004801813683032491
+        },
+        "language": "fi",
+        "source_seed": 16513200738219018378
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12336247647424190161,
+          "N1/Separator16": 14863128932858153266,
+          "N1/W4": 16513992771676827474,
+          "N2": 11723033656862581137,
+          "shared/L1249": 3254004784972440765,
+          "shared/Separator16": 3691600033179338687,
+          "shared/W4": 10667218022544338487
+        },
+        "language": "en",
+        "source_seed": 5857426527984093664
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 18443895676874046968,
+          "N1/Separator16": 7553562637778041826,
+          "N1/W4": 13727690461021269276,
+          "N2": 3667343616089465305,
+          "shared/L1249": 10442293747253113341,
+          "shared/Separator16": 9802483940181624750,
+          "shared/W4": 2184730355458053983
+        },
+        "language": "fi",
+        "source_seed": 4723245498702421732
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1886813295963846297,
+          "N1/Separator16": 17309295934342135818,
+          "N1/W4": 9718267819458473265,
+          "N2": 6476043990344681683,
+          "shared/L1249": 1130713906975498204,
+          "shared/Separator16": 1048306338372187507,
+          "shared/W4": 15680402975719155160
+        },
+        "language": "en",
+        "source_seed": 5581350285285489081
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 15480737752551990236,
+          "N1/Separator16": 14896320524691785923,
+          "N1/W4": 17507872720186293020,
+          "N2": 16351480132856698178,
+          "shared/L1249": 16893297689999430837,
+          "shared/Separator16": 292089560712290549,
+          "shared/W4": 10412615660662768806
+        },
+        "language": "fi",
+        "source_seed": 10494690983205930006
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 13776016803154951603,
+          "N1/Separator16": 16267672287331736135,
+          "N1/W4": 8042781171074296025,
+          "N2": 13271777695336378754,
+          "shared/L1249": 1007268213435987915,
+          "shared/Separator16": 694206629472253989,
+          "shared/W4": 4081713214610023158
+        },
+        "language": "en",
+        "source_seed": 12929074820734343662
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12767099440430315216,
+          "N1/Separator16": 17083214557496099554,
+          "N1/W4": 1230004494330224351,
+          "N2": 6884516867629410216,
+          "shared/L1249": 4844847539801842691,
+          "shared/Separator16": 16382262255661584383,
+          "shared/W4": 11868747061328717722
+        },
+        "language": "fi",
+        "source_seed": 2211415368755296
+      }
+    ],
+    "eye_renaming": 6177060252345338466,
+    "fresh": [
+      {
+        "key_seeds": {
+          "N1/L1249": 4969097422660238449,
+          "N1/Separator16": 17364671769130779356,
+          "N1/W4": 8909845944284495102,
+          "N2": 3302480002840124514,
+          "shared/L1249": 13738551985961694770,
+          "shared/Separator16": 11827409477086308257,
+          "shared/W4": 13231500272854574503
+        },
+        "language": "en",
+        "source_seed": 1615411568404826725
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 13973469785912228386,
+          "N1/Separator16": 7571579817380731678,
+          "N1/W4": 11196660770383509420,
+          "N2": 12602038952513068413,
+          "shared/L1249": 4157695948727531368,
+          "shared/Separator16": 14765101398808454108,
+          "shared/W4": 2699479341567318780
+        },
+        "language": "fi",
+        "source_seed": 15477165617987599733
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 6990526464940116570,
+          "N1/Separator16": 17574412407738446778,
+          "N1/W4": 15737836816473765771,
+          "N2": 7036491321352777975,
+          "shared/L1249": 11438006771564240,
+          "shared/Separator16": 16127820617971769786,
+          "shared/W4": 2680426249421484311
+        },
+        "language": "en",
+        "source_seed": 7994788419927481870
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1064872684218056986,
+          "N1/Separator16": 17641742600479044950,
+          "N1/W4": 16932905868844144078,
+          "N2": 1902301437010836808,
+          "shared/L1249": 762963199664202323,
+          "shared/Separator16": 14819906937260743054,
+          "shared/W4": 14006043051924430064
+        },
+        "language": "fi",
+        "source_seed": 6598150109743107252
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 18063427679380497341,
+          "N1/Separator16": 15924847427974531520,
+          "N1/W4": 16651943690890491893,
+          "N2": 12620388241693698120,
+          "shared/L1249": 518118414435124893,
+          "shared/Separator16": 135310121269203106,
+          "shared/W4": 14407114471463351926
+        },
+        "language": "en",
+        "source_seed": 10115933374147761062
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 8635433285594023232,
+          "N1/Separator16": 6956839575396723557,
+          "N1/W4": 15779578083856366290,
+          "N2": 9672162357314929899,
+          "shared/L1249": 1724823443278247120,
+          "shared/Separator16": 9310417878622088871,
+          "shared/W4": 18074151580332618610
+        },
+        "language": "fi",
+        "source_seed": 853433671668345745
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1153594030205848512,
+          "N1/Separator16": 6323219319137136615,
+          "N1/W4": 10708245198801025176,
+          "N2": 14129244059862481324,
+          "shared/L1249": 1961143110115966684,
+          "shared/Separator16": 3239811925138068620,
+          "shared/W4": 5743696275815443903
+        },
+        "language": "en",
+        "source_seed": 15689184367557623555
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 18208856298811146784,
+          "N1/Separator16": 16588802467776813999,
+          "N1/W4": 1870254175285391484,
+          "N2": 12395354280922543567,
+          "shared/L1249": 8394996227649898071,
+          "shared/Separator16": 3707769595380280193,
+          "shared/W4": 15720008668346527657
+        },
+        "language": "fi",
+        "source_seed": 17618387122795540957
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12704928607524035943,
+          "N1/Separator16": 2394714468655991363,
+          "N1/W4": 15261518507061424720,
+          "N2": 9274344989070852724,
+          "shared/L1249": 2107223590783203005,
+          "shared/Separator16": 1251320322328910350,
+          "shared/W4": 13849956678976911693
+        },
+        "language": "en",
+        "source_seed": 17372150017133066570
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 2899816701961421484,
+          "N1/Separator16": 2390315439308786929,
+          "N1/W4": 2730837295001908488,
+          "N2": 16728413736072028508,
+          "shared/L1249": 16405712241616164436,
+          "shared/Separator16": 8187903522759417820,
+          "shared/W4": 6438904728318754806
+        },
+        "language": "fi",
+        "source_seed": 15221468036445260747
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 6199179617186640449,
+          "N1/Separator16": 9660898979311361947,
+          "N1/W4": 6697197795806305293,
+          "N2": 17197431879768113940,
+          "shared/L1249": 3522499330959635557,
+          "shared/Separator16": 16843871620700238746,
+          "shared/W4": 12445681378868049757
+        },
+        "language": "en",
+        "source_seed": 17149062644938450567
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1293499322100844713,
+          "N1/Separator16": 9093944239566026896,
+          "N1/W4": 7773264386461331153,
+          "N2": 18158312147004133449,
+          "shared/L1249": 16002449357960086202,
+          "shared/Separator16": 18241627215991715490,
+          "shared/W4": 3842924757343089455
+        },
+        "language": "fi",
+        "source_seed": 7833019082935020705
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1272107520677735789,
+          "N1/Separator16": 17692414730327858648,
+          "N1/W4": 8149512542810558307,
+          "N2": 9196202682378445825,
+          "shared/L1249": 6835536837319168355,
+          "shared/Separator16": 1124280549190737519,
+          "shared/W4": 16432835369328300936
+        },
+        "language": "en",
+        "source_seed": 16546413766197883481
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1526212293245398138,
+          "N1/Separator16": 13107871509859711420,
+          "N1/W4": 12421578203739010229,
+          "N2": 5249337781993959130,
+          "shared/L1249": 3740445589637972107,
+          "shared/Separator16": 15642583008620863177,
+          "shared/W4": 1259992829991265916
+        },
+        "language": "fi",
+        "source_seed": 14349132554138236074
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12897673446220838966,
+          "N1/Separator16": 8215455820877846024,
+          "N1/W4": 1478486746319171219,
+          "N2": 2561626718796508132,
+          "shared/L1249": 11772044844120079051,
+          "shared/Separator16": 16460464508101231267,
+          "shared/W4": 12001212679668593370
+        },
+        "language": "en",
+        "source_seed": 8302971289967610758
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16668572328229999142,
+          "N1/Separator16": 5145223154284452485,
+          "N1/W4": 1027312301685797426,
+          "N2": 286327227640829083,
+          "shared/L1249": 6469144073733704290,
+          "shared/Separator16": 4587409402819023869,
+          "shared/W4": 10540049623919844416
+        },
+        "language": "fi",
+        "source_seed": 13281109581450093636
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 15329801992254363380,
+          "N1/Separator16": 1573573513789154348,
+          "N1/W4": 17773107893670357765,
+          "N2": 16926325941855768384,
+          "shared/L1249": 10920382497555135097,
+          "shared/Separator16": 11847076783379646074,
+          "shared/W4": 114606845487571995
+        },
+        "language": "en",
+        "source_seed": 13183787415159056770
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1255444612015924205,
+          "N1/Separator16": 8749526376774387016,
+          "N1/W4": 13099866075382960172,
+          "N2": 4625235653180510599,
+          "shared/L1249": 17138577265006495308,
+          "shared/Separator16": 14471592541888451707,
+          "shared/W4": 8571296880859409457
+        },
+        "language": "fi",
+        "source_seed": 13930866366685530468
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 11521242769927129040,
+          "N1/Separator16": 17239168346924327966,
+          "N1/W4": 3335625443675275551,
+          "N2": 395170528735835725,
+          "shared/L1249": 7793759802635286277,
+          "shared/Separator16": 1728239568299252502,
+          "shared/W4": 6236293436979385902
+        },
+        "language": "en",
+        "source_seed": 11115426313225868484
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3031895481932930551,
+          "N1/Separator16": 10862638834146671207,
+          "N1/W4": 11856847433589983255,
+          "N2": 15260306692747328913,
+          "shared/L1249": 5840171079852714159,
+          "shared/Separator16": 4264803457751293404,
+          "shared/W4": 2339953000637108883
+        },
+        "language": "fi",
+        "source_seed": 9337961669735937034
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12036229008510039452,
+          "N1/Separator16": 16603069524390054359,
+          "N1/W4": 1179837389718605042,
+          "N2": 14748356933111585930,
+          "shared/L1249": 13832309857692722891,
+          "shared/Separator16": 14911537141253812476,
+          "shared/W4": 3871497584999559071
+        },
+        "language": "en",
+        "source_seed": 12624139532268378688
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 14635032250564510959,
+          "N1/Separator16": 13062379106250116741,
+          "N1/W4": 10817920797597832958,
+          "N2": 16595615695007649551,
+          "shared/L1249": 3458148169667028925,
+          "shared/Separator16": 9515645373769901268,
+          "shared/W4": 15036770044811360681
+        },
+        "language": "fi",
+        "source_seed": 12446577558663809143
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 10410798669593565653,
+          "N1/Separator16": 4345945663821348718,
+          "N1/W4": 7565404458106971627,
+          "N2": 11108359729632858034,
+          "shared/L1249": 255474007937731373,
+          "shared/Separator16": 16448872715762887945,
+          "shared/W4": 8010859134206503328
+        },
+        "language": "en",
+        "source_seed": 2482360387545283860
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 14471505092716275737,
+          "N1/Separator16": 6282672348771269162,
+          "N1/W4": 4536990737877888104,
+          "N2": 471816647047637114,
+          "shared/L1249": 3583556781485897333,
+          "shared/Separator16": 3333759992734300194,
+          "shared/W4": 4380109297356471937
+        },
+        "language": "fi",
+        "source_seed": 7807386110526365063
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 6047578187983215601,
+          "N1/Separator16": 8836590257846345454,
+          "N1/W4": 8108638515892853199,
+          "N2": 17743721172079164346,
+          "shared/L1249": 8748419707368856980,
+          "shared/Separator16": 6024725611613297154,
+          "shared/W4": 16464059232226468740
+        },
+        "language": "en",
+        "source_seed": 10929788786266390896
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 17077185639623613218,
+          "N1/Separator16": 3340309364231705665,
+          "N1/W4": 100176904673574240,
+          "N2": 3396324137378369659,
+          "shared/L1249": 3941822771147518668,
+          "shared/Separator16": 327709075471974864,
+          "shared/W4": 9348915852451419753
+        },
+        "language": "fi",
+        "source_seed": 7566033443818553659
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7372158501616198847,
+          "N1/Separator16": 13128396119904701157,
+          "N1/W4": 49560973941209609,
+          "N2": 17636673458853880443,
+          "shared/L1249": 12795403349459705242,
+          "shared/Separator16": 17788728852986653019,
+          "shared/W4": 5524104305478074819
+        },
+        "language": "en",
+        "source_seed": 1516020452032907150
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7622640282012744596,
+          "N1/Separator16": 15954033376177027550,
+          "N1/W4": 4416385004645694986,
+          "N2": 2466938427018036541,
+          "shared/L1249": 10175032426156606721,
+          "shared/Separator16": 10567996447230516283,
+          "shared/W4": 13551173465823742389
+        },
+        "language": "fi",
+        "source_seed": 5505859870178103876
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 15368146959912719225,
+          "N1/Separator16": 8764989887445825470,
+          "N1/W4": 1434999627792209076,
+          "N2": 13050457754593819722,
+          "shared/L1249": 16042159863686631165,
+          "shared/Separator16": 10728827652522734060,
+          "shared/W4": 3329885974800745997
+        },
+        "language": "en",
+        "source_seed": 7414712200268113438
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 275682273404916303,
+          "N1/Separator16": 8170582671717181269,
+          "N1/W4": 10584000046365240568,
+          "N2": 6766818562131877543,
+          "shared/L1249": 15427224178055503541,
+          "shared/Separator16": 3799908630640888365,
+          "shared/W4": 10118975310341868069
+        },
+        "language": "fi",
+        "source_seed": 16900265105258591969
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1905954990278493763,
+          "N1/Separator16": 539765902658372965,
+          "N1/W4": 1982818640180137467,
+          "N2": 14266367535336287170,
+          "shared/L1249": 12448289334696918356,
+          "shared/Separator16": 6965241591487169044,
+          "shared/W4": 13288706265381323041
+        },
+        "language": "en",
+        "source_seed": 10751318466344034487
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12766249192262499145,
+          "N1/Separator16": 284972267223423114,
+          "N1/W4": 15748061655680795026,
+          "N2": 16490189548452281310,
+          "shared/L1249": 4861685801588571109,
+          "shared/Separator16": 14662785109199148960,
+          "shared/W4": 5987649437875982420
+        },
+        "language": "fi",
+        "source_seed": 249478809010144309
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12176880340313973761,
+          "N1/Separator16": 17430941331561214799,
+          "N1/W4": 7224835539493135062,
+          "N2": 11982409936440092544,
+          "shared/L1249": 10724993494376546901,
+          "shared/Separator16": 11115543700858182911,
+          "shared/W4": 16411094236798718323
+        },
+        "language": "en",
+        "source_seed": 15176458620714891305
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7737494774816766302,
+          "N1/Separator16": 9735466589155814640,
+          "N1/W4": 8868975847138877424,
+          "N2": 3378067805731532503,
+          "shared/L1249": 16334083310702374949,
+          "shared/Separator16": 15650079194182176226,
+          "shared/W4": 8386484780471256246
+        },
+        "language": "fi",
+        "source_seed": 10954569773962906513
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 6755172394475751871,
+          "N1/Separator16": 10266480392909194586,
+          "N1/W4": 4562544545594801606,
+          "N2": 6931904526683674033,
+          "shared/L1249": 18356662073647395097,
+          "shared/Separator16": 1997448399841269873,
+          "shared/W4": 3554972969310899329
+        },
+        "language": "en",
+        "source_seed": 11882133758239405237
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16553987334718215457,
+          "N1/Separator16": 2245456632417089821,
+          "N1/W4": 18036054510664841930,
+          "N2": 883453096946448260,
+          "shared/L1249": 15450806243333967943,
+          "shared/Separator16": 15206060671402465145,
+          "shared/W4": 2676769797747647997
+        },
+        "language": "fi",
+        "source_seed": 13215029797434233956
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 8087081343716200391,
+          "N1/Separator16": 3260068715123306603,
+          "N1/W4": 2382004469160889754,
+          "N2": 5464692820504848544,
+          "shared/L1249": 11273185670217516892,
+          "shared/Separator16": 17169251245315675063,
+          "shared/W4": 9678669705619121342
+        },
+        "language": "en",
+        "source_seed": 9792841419004287018
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1641698441030291224,
+          "N1/Separator16": 1444193629412807092,
+          "N1/W4": 7777580842825794315,
+          "N2": 2351519061241173377,
+          "shared/L1249": 2459435259691275721,
+          "shared/Separator16": 16386515209586876750,
+          "shared/W4": 15835379216174393211
+        },
+        "language": "fi",
+        "source_seed": 183506577710722284
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16593678720474473041,
+          "N1/Separator16": 8117436830358109577,
+          "N1/W4": 1803365654954101183,
+          "N2": 14509386432127113967,
+          "shared/L1249": 11970594143012768384,
+          "shared/Separator16": 4791758564963906564,
+          "shared/W4": 14824796617424273030
+        },
+        "language": "en",
+        "source_seed": 267748164368145717
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 2063038640431230782,
+          "N1/Separator16": 17325295957539012472,
+          "N1/W4": 14761595427275203710,
+          "N2": 10269810779512111543,
+          "shared/L1249": 7643675525620466587,
+          "shared/Separator16": 2522103264075720183,
+          "shared/W4": 10345658720187317564
+        },
+        "language": "fi",
+        "source_seed": 16131419534104317127
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16558416847786984262,
+          "N1/Separator16": 16444181674858772562,
+          "N1/W4": 17121526447183753067,
+          "N2": 11878937642796336010,
+          "shared/L1249": 14903741635351913473,
+          "shared/Separator16": 2361708084930672954,
+          "shared/W4": 17611041595156310839
+        },
+        "language": "en",
+        "source_seed": 15729603465005444393
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 8332262994352312244,
+          "N1/Separator16": 3289879245045101013,
+          "N1/W4": 5858121393230737000,
+          "N2": 9805797990011158833,
+          "shared/L1249": 476202490808648513,
+          "shared/Separator16": 11810604036876277490,
+          "shared/W4": 5531539285746698491
+        },
+        "language": "fi",
+        "source_seed": 8581163593155227279
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7963885181625047465,
+          "N1/Separator16": 16361024036185629088,
+          "N1/W4": 4123754537536226714,
+          "N2": 14469354835984560770,
+          "shared/L1249": 40531480011396694,
+          "shared/Separator16": 17264887914114600000,
+          "shared/W4": 1717584609360726553
+        },
+        "language": "en",
+        "source_seed": 2641526921850894249
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 6380452800747831714,
+          "N1/Separator16": 7822963000290819100,
+          "N1/W4": 77939186167748908,
+          "N2": 5514072437689399463,
+          "shared/L1249": 17066175588179701919,
+          "shared/Separator16": 7354075598192097405,
+          "shared/W4": 15289796099502998161
+        },
+        "language": "fi",
+        "source_seed": 5030581637019631566
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 10632769566917838096,
+          "N1/Separator16": 10650551251319745430,
+          "N1/W4": 12556553542941483091,
+          "N2": 7545138968290308674,
+          "shared/L1249": 6684712975052200830,
+          "shared/Separator16": 634559762501592705,
+          "shared/W4": 3201482067720014038
+        },
+        "language": "en",
+        "source_seed": 4285356762366283066
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4284427559603923580,
+          "N1/Separator16": 17481485327668263185,
+          "N1/W4": 17647797326786318713,
+          "N2": 11899098465099269394,
+          "shared/L1249": 17401853314400768274,
+          "shared/Separator16": 17635871699307295980,
+          "shared/W4": 5402943315340786640
+        },
+        "language": "fi",
+        "source_seed": 7787934502954046819
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 15723557212162994409,
+          "N1/Separator16": 16348787542398505306,
+          "N1/W4": 2086198371020624206,
+          "N2": 11154217850858529870,
+          "shared/L1249": 7329063995420844876,
+          "shared/Separator16": 1280355570123067702,
+          "shared/W4": 12444477826390138536
+        },
+        "language": "en",
+        "source_seed": 7026682292078265429
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4216779319322353711,
+          "N1/Separator16": 8646707722606709989,
+          "N1/W4": 163738017591614788,
+          "N2": 12046689312852231624,
+          "shared/L1249": 13763864317215762993,
+          "shared/Separator16": 17324054510452672627,
+          "shared/W4": 17933508899684639410
+        },
+        "language": "fi",
+        "source_seed": 2432115991674154834
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4024712784674175768,
+          "N1/Separator16": 7210093003981753792,
+          "N1/W4": 14551993094043132806,
+          "N2": 11882732766210274936,
+          "shared/L1249": 5291344585101279499,
+          "shared/Separator16": 17895458338539772938,
+          "shared/W4": 4238868672053133197
+        },
+        "language": "en",
+        "source_seed": 17606090684818371891
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 9155485124632106937,
+          "N1/Separator16": 998881352608208580,
+          "N1/W4": 12075151742224462772,
+          "N2": 14195644938168745889,
+          "shared/L1249": 7364838050552458237,
+          "shared/Separator16": 16853019352265722549,
+          "shared/W4": 12090675864675277822
+        },
+        "language": "fi",
+        "source_seed": 6583142202243343820
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4098286244041889875,
+          "N1/Separator16": 2053573429308573336,
+          "N1/W4": 16908209057812579881,
+          "N2": 4129392123080792921,
+          "shared/L1249": 17018325293796065335,
+          "shared/Separator16": 8321231340884074568,
+          "shared/W4": 4956430275190622699
+        },
+        "language": "en",
+        "source_seed": 1158187258845781789
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7188690998297884543,
+          "N1/Separator16": 8941810626992933258,
+          "N1/W4": 15799647178767103317,
+          "N2": 8931616132113719524,
+          "shared/L1249": 1995429570222157647,
+          "shared/Separator16": 7651058482719608984,
+          "shared/W4": 7890830984598109086
+        },
+        "language": "fi",
+        "source_seed": 12304606642430243586
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 10103524250779861180,
+          "N1/Separator16": 15405811821996084636,
+          "N1/W4": 162900501637798257,
+          "N2": 7521015103901729708,
+          "shared/L1249": 4340844269635568441,
+          "shared/Separator16": 16294262733551507904,
+          "shared/W4": 14984561498469842571
+        },
+        "language": "en",
+        "source_seed": 11291751961681361614
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3035963260713921501,
+          "N1/Separator16": 13532841340866460850,
+          "N1/W4": 5546584085065468382,
+          "N2": 2478533943612922166,
+          "shared/L1249": 15669408400237649905,
+          "shared/Separator16": 982699143120330092,
+          "shared/W4": 13245408315573272273
+        },
+        "language": "fi",
+        "source_seed": 8392719343219683088
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 14740320625780712807,
+          "N1/Separator16": 3088564433994169708,
+          "N1/W4": 6297951619030961346,
+          "N2": 9884877896950566678,
+          "shared/L1249": 18125674335612253388,
+          "shared/Separator16": 13428899684854601798,
+          "shared/W4": 3838890527317662444
+        },
+        "language": "en",
+        "source_seed": 5046751235926944528
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1169587902028370204,
+          "N1/Separator16": 7142639074382660582,
+          "N1/W4": 180538076467168553,
+          "N2": 16710156859539500029,
+          "shared/L1249": 9135039690764644228,
+          "shared/Separator16": 2386562004903080198,
+          "shared/W4": 2002970048200351163
+        },
+        "language": "fi",
+        "source_seed": 9915559573483559640
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 8365511876896936235,
+          "N1/Separator16": 15401506949529447411,
+          "N1/W4": 10717501360443341240,
+          "N2": 17944223623226784588,
+          "shared/L1249": 3315090585459847927,
+          "shared/Separator16": 8473455622601321467,
+          "shared/W4": 5685390842636094176
+        },
+        "language": "en",
+        "source_seed": 14955407770300825952
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 4231474149874212923,
+          "N1/Separator16": 17223766822917308640,
+          "N1/W4": 1713919315927418310,
+          "N2": 3526789868915837440,
+          "shared/L1249": 13653229547053242330,
+          "shared/Separator16": 5601783803743074279,
+          "shared/W4": 3575771092111042578
+        },
+        "language": "fi",
+        "source_seed": 9631368950855069102
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 744846333469992035,
+          "N1/Separator16": 16118143183288977960,
+          "N1/W4": 3998242381863479850,
+          "N2": 16464610896761496328,
+          "shared/L1249": 14248326933818171447,
+          "shared/Separator16": 17970635070545175029,
+          "shared/W4": 5966403266263087610
+        },
+        "language": "en",
+        "source_seed": 6959429814259185689
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 1197085081611902486,
+          "N1/Separator16": 1938259365788028582,
+          "N1/W4": 14810236678379929988,
+          "N2": 7829721783847197197,
+          "shared/L1249": 18157089992119966095,
+          "shared/Separator16": 2633768044729737998,
+          "shared/W4": 4046187064964283674
+        },
+        "language": "fi",
+        "source_seed": 2541218744318554851
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 10655174318352150932,
+          "N1/Separator16": 1617191467756714747,
+          "N1/W4": 3509768450490957194,
+          "N2": 17412174795842297294,
+          "shared/L1249": 8253937942182770650,
+          "shared/Separator16": 12134824634051896877,
+          "shared/W4": 3772278243016149538
+        },
+        "language": "en",
+        "source_seed": 294726938745280252
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 18067175011734772271,
+          "N1/Separator16": 12451480577150329257,
+          "N1/W4": 14842300047348214088,
+          "N2": 14172377502066033268,
+          "shared/L1249": 4451152738710552749,
+          "shared/Separator16": 1626270674147222796,
+          "shared/W4": 3377858533653817024
+        },
+        "language": "fi",
+        "source_seed": 6944880534875872820
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 18085206187312259175,
+          "N1/Separator16": 17280324394070307338,
+          "N1/W4": 16895513549973275529,
+          "N2": 14707947361523907649,
+          "shared/L1249": 12917724148043699012,
+          "shared/Separator16": 2045024608550707660,
+          "shared/W4": 11919829588543829543
+        },
+        "language": "en",
+        "source_seed": 8582056913265344321
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 2218247838223103588,
+          "N1/Separator16": 13698334116573433431,
+          "N1/W4": 17679546534011738504,
+          "N2": 7783159576805155571,
+          "shared/L1249": 4125468975194808216,
+          "shared/Separator16": 5308012247090687540,
+          "shared/W4": 17546234048068630916
+        },
+        "language": "fi",
+        "source_seed": 15428470939323603470
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12775421892147908188,
+          "N1/Separator16": 8961131485899112402,
+          "N1/W4": 825326000570002229,
+          "N2": 16503372917573529749,
+          "shared/L1249": 6756310423086151344,
+          "shared/Separator16": 9614159451998069825,
+          "shared/W4": 15909204074363630156
+        },
+        "language": "en",
+        "source_seed": 13613369658497866385
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 7501037438999092190,
+          "N1/Separator16": 7860356418211605392,
+          "N1/W4": 13981002324568318078,
+          "N2": 12770116541512265860,
+          "shared/L1249": 16740453931134422988,
+          "shared/Separator16": 2790670370966781774,
+          "shared/W4": 4885187452120894171
+        },
+        "language": "fi",
+        "source_seed": 8658091811873750775
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 18419373900429370513,
+          "N1/Separator16": 15239896789310885588,
+          "N1/W4": 17291582352153582667,
+          "N2": 15923241507354790978,
+          "shared/L1249": 15001133042526154784,
+          "shared/Separator16": 4317623425253701413,
+          "shared/W4": 10722043847703945582
+        },
+        "language": "en",
+        "source_seed": 1017027601728384059
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16038391233854527143,
+          "N1/Separator16": 291302498264302284,
+          "N1/W4": 3158688109561476609,
+          "N2": 6953714715066657649,
+          "shared/L1249": 10232539642742498946,
+          "shared/Separator16": 557367352501818132,
+          "shared/W4": 6929464077707605761
+        },
+        "language": "fi",
+        "source_seed": 14599593010046642080
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 14876011282226156501,
+          "N1/Separator16": 446968213269205365,
+          "N1/W4": 13509169082747595897,
+          "N2": 310081058722908712,
+          "shared/L1249": 13757641878665956424,
+          "shared/Separator16": 9210420985663831272,
+          "shared/W4": 539964014057085225
+        },
+        "language": "en",
+        "source_seed": 15204527140017576623
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 14089288064412550585,
+          "N1/Separator16": 2018865508963778909,
+          "N1/W4": 3385357290880205335,
+          "N2": 17931143031080983415,
+          "shared/L1249": 4410501967838483764,
+          "shared/Separator16": 16392224164922978985,
+          "shared/W4": 11991297035278165423
+        },
+        "language": "fi",
+        "source_seed": 15521737654662686701
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12847892464015545711,
+          "N1/Separator16": 8288441792896289186,
+          "N1/W4": 17490099338715392241,
+          "N2": 10677262293802257451,
+          "shared/L1249": 10565369514656032263,
+          "shared/Separator16": 12978327974635657427,
+          "shared/W4": 2004597378814120135
+        },
+        "language": "en",
+        "source_seed": 7726844968346654096
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 2071984113928547840,
+          "N1/Separator16": 6140770895869654851,
+          "N1/W4": 13285283589806181264,
+          "N2": 15579731465619013620,
+          "shared/L1249": 17330084686048719037,
+          "shared/Separator16": 6700190810166065706,
+          "shared/W4": 17998696868362849399
+        },
+        "language": "fi",
+        "source_seed": 9311360942256153293
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 6564412916202709497,
+          "N1/Separator16": 17909496252464115737,
+          "N1/W4": 10452234294921726214,
+          "N2": 15750180068235085678,
+          "shared/L1249": 13014346569311701999,
+          "shared/Separator16": 13970897287835459276,
+          "shared/W4": 5164967814101506830
+        },
+        "language": "en",
+        "source_seed": 11503179058191027494
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 12882165661122292498,
+          "N1/Separator16": 10684193508392561378,
+          "N1/W4": 5313818780537916915,
+          "N2": 15330260599988736548,
+          "shared/L1249": 18257230996255612600,
+          "shared/Separator16": 6336676554259437620,
+          "shared/W4": 17625090080421733404
+        },
+        "language": "fi",
+        "source_seed": 8175151040993932035
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 6213600732480229765,
+          "N1/Separator16": 10876092855009081467,
+          "N1/W4": 421276594291887149,
+          "N2": 16925578666703425411,
+          "shared/L1249": 9073438929083918207,
+          "shared/Separator16": 11134906879661854448,
+          "shared/W4": 13273613105211498365
+        },
+        "language": "en",
+        "source_seed": 12773956283440117919
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 16919737912407327740,
+          "N1/Separator16": 9275915677627654581,
+          "N1/W4": 2319326989562702143,
+          "N2": 15869920053385310500,
+          "shared/L1249": 5132872565394107059,
+          "shared/Separator16": 9763703474416857370,
+          "shared/W4": 7173221599215821859
+        },
+        "language": "fi",
+        "source_seed": 730047284048319494
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 13127043751488856695,
+          "N1/Separator16": 15591084659000186324,
+          "N1/W4": 13843042155378056376,
+          "N2": 5014555668296257745,
+          "shared/L1249": 2317826135756906053,
+          "shared/Separator16": 11890171700979829345,
+          "shared/W4": 8184499227302672114
+        },
+        "language": "en",
+        "source_seed": 16658344663576390603
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 2577402159530262327,
+          "N1/Separator16": 3566700065349322628,
+          "N1/W4": 17044354710873663653,
+          "N2": 999015476310001229,
+          "shared/L1249": 5411762829264583632,
+          "shared/Separator16": 16931791566583013964,
+          "shared/W4": 17505026875765712484
+        },
+        "language": "fi",
+        "source_seed": 16175047555180033383
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 165919615811793421,
+          "N1/Separator16": 6745341635272724148,
+          "N1/W4": 7930070681551060566,
+          "N2": 8442501226746924978,
+          "shared/L1249": 12793303223425803368,
+          "shared/Separator16": 3293008005509896183,
+          "shared/W4": 15428184514072874086
+        },
+        "language": "en",
+        "source_seed": 8157574219011270952
+      },
+      {
+        "key_seeds": {
+          "N1/L1249": 3145912720274304210,
+          "N1/Separator16": 2587464369762192291,
+          "N1/W4": 13605815148191605974,
+          "N2": 908065931587047516,
+          "shared/L1249": 9362544699249560935,
+          "shared/Separator16": 5210070327676246273,
+          "shared/W4": 10876822320432017687
+        },
+        "language": "fi",
+        "source_seed": 5115490946361751363
+      }
+    ],
+    "handoff": [
+      {
+        "key_seeds": {
+          "shared/Separator16": 3009251133455356714
+        },
+        "language": "en",
+        "source_seed": 4986645594772569441
+      },
+      {
+        "key_seeds": {
+          "shared/Separator16": 3770097855555163898
+        },
+        "language": "fi",
+        "source_seed": 12470169748214384618
+      },
+      {
+        "key_seeds": {
+          "shared/Separator16": 4360812057488188546
+        },
+        "language": "en",
+        "source_seed": 7301989242760027987
+      },
+      {
+        "key_seeds": {
+          "shared/Separator16": 1946846131173480466
+        },
+        "language": "fi",
+        "source_seed": 17840351391619002562
+      },
+      {
+        "key_seeds": {
+          "shared/Separator16": 7649346377960693352
+        },
+        "language": "en",
+        "source_seed": 11235629175186833702
+      }
+    ]
+  },
+  "selection": "40 development sheets per arm on paired sources, each centered option uses the N1 development template leaving out the matched source index. Prefer options with <=10% N2 flags at dev pooled-N1 q95, then maximize Separator16-vs-pooled-N1 AUC, then same-law AUC, then first in the committed menu order.",
+  "sources": {
+    "en": {
+      "book": 1400,
+      "middle_half_tokens": 475864,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    "fi": {
+      "book": 11940,
+      "middle_half_tokens": 300802,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    }
+  },
+  "statistic": "Arithmetic mean of 36 Pearson correlations, one for each body pair. Compute hit count / eligible opportunities per gap, optionally subtract the fixed equal-law N1 development mean rate and/or multiply each value by sqrt(exposure) when named weighted. Center each row across lag 2..G. Constant rows have zero correlation.",
+  "status": "FROZEN_BEFORE_STAGE2"
+}
