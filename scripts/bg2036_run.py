@@ -27,6 +27,7 @@ KNOWN = (f"{PRACTICE}/intake/intake-SEP16-en1.json", f"{PRACTICE}/pilot/pilot-SE
 BOOKS = "results/cipheronly_2000_20261128/PROTOCOL.json"
 CODE = tuple(f"scripts/{name}.py" for name in ("bg2036_run", "bg2036_model", "bg2036_profile",
                                              "tz2034_model", "sp2027_model", "wl2011_cases"))
+AMENDMENT = OUT / "FREEZE_AMENDMENT.json"
 NAMES = ("east1", "west1", "east2", "west2", "east3", "west3", "east4", "west4", "east5")
 LANGS = ("en", "fi")
 CONTROL_NAMES = ("glyph_shuffle", "clock_shuffle")
@@ -240,7 +241,17 @@ def require_freeze():
     committed = subprocess.check_output(["git", "show", f"HEAD:{path}"], cwd=ROOT)
     assert committed == (ROOT / path).read_bytes()
     frozen = read(path)
-    for entry in frozen["code"] + frozen["public_metadata"] + frozen["books"]:
+    code = {entry["path"]: entry for entry in frozen["code"]}
+    if AMENDMENT.exists():
+        amendment_path = AMENDMENT.relative_to(ROOT)
+        disk_check()
+        assert subprocess.check_output(["git", "show", f"HEAD:{amendment_path}"], cwd=ROOT) == AMENDMENT.read_bytes()
+        amendment = read(AMENDMENT)
+        assert amendment["original_freeze"] == pin(path)
+        for entry in amendment["updated_code"]:
+            assert entry["path"] in code
+            code[entry["path"]] = entry
+    for entry in list(code.values()) + frozen["public_metadata"] + frozen["books"]:
         assert pin(entry["path"]) == entry
     return frozen
 
@@ -321,7 +332,10 @@ def grade(panels, baseline, permitted=None):
 
 def phase1():
     started = process_time()
-    begin("STAGE1")
+    repeated = (OUT / "STAGE1_START.json").exists()
+    if repeated:
+        assert AMENDMENT.exists() and not (OUT / "STAGE1.json").exists()
+    begin("STAGE1_RESTART" if repeated else "STAGE1")
     frozen = require_freeze()
     panels, source = batch("pilot", ARMS, frozen)
     baseline = means([x["profile"]["short"] for x in panels["RANDOM"]])

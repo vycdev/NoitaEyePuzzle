@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-28T20:44:10.225378+00:00",
+  "original_freeze": {
+    "path": "results/bankgap_2036_20261128/FREEZE.json",
+    "bytes": 9405,
+    "sha256": "e6e12b4d6e6c8feadf77fca0028715121a11f60d08aa7377c0ec9b7076113f26"
+  },
+  "updated_code": [
+    {
+      "path": "scripts/bg2036_model.py",
+      "bytes": 10982,
+      "sha256": "5ff394ccefdaef9c710a12ee5169d913821b70fd61f65202fc537796942cbd50"
+    },
+    {
+      "path": "scripts/bg2036_run.py",
+      "bytes": 22867,
+      "sha256": "c7fc775284d532163899669e57d478bc30685610d3f4462f35cdea6900b0de93"
+    }
+  ],
+  "correction": "Retain both transformed distances when drawing MISS banks. Preserve the first attempt checkpoint and require the committed amendment before same-seed replay.",
+  "failed_attempt": "SAMPLER_FAILURE.json",
+  "correctness": "SAMPLER_CHECK.json",
+  "protocol_changes": [],
+  "retry_rule": "Rerun full pilot from original seeds; no first-attempt profiles were scored or saved."
+}

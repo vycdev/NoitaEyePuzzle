@@ -27,9 +27,9 @@ def miss_coordinates(n, distance):
 
     choices = [(max(centered(s), centered(s * distance)), centered(s), s)
                for s in range(1, n) if gcd(s, n) == 1]
-    width, other, scale = min(choices)
+    _, _, scale = min(choices)
+    other, width = sorted((centered(scale), centered(scale * distance)))
     return width, other, scale
-
 
 
 def miss_bank(n, count, distance, rng=None, check=lambda: None):
