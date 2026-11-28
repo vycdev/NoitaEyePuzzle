@@ -1,0 +1,634 @@
+{
+  "awake_seconds": 2943.423,
+  "cases": {
+    "EN1": {
+      "anatomy": {
+        "dropped": [],
+        "false_dropped": 0,
+        "false_initial": 24,
+        "false_kept": 24,
+        "remaining_false_segments": [
+          12,
+          13,
+          21,
+          28,
+          36,
+          43,
+          51,
+          59,
+          67,
+          68,
+          79,
+          80,
+          98,
+          99,
+          105,
+          106,
+          107,
+          116,
+          125,
+          126,
+          133,
+          134,
+          140,
+          141
+        ],
+        "segments": 142,
+        "true_dropped": 0
+      },
+      "beyond_crib_characters": 811,
+      "beyond_crib_distinct_letters": 24,
+      "budget_cpu_seconds": 900,
+      "certified_differences": null,
+      "class_count_exact": false,
+      "class_fingerprints": null,
+      "correct_characters": null,
+      "exact_key": null,
+      "input": {
+        "bytes": 13554,
+        "path": "results/softwindow_1972_20261128/generated/soft-24/EN1/input.json",
+        "sha256": "812ffe3eedd3b48741aa34bdb5e2567409637045e14defc214e35e94a540131d"
+      },
+      "process": {
+        "awake_seconds": 922.768128,
+        "finish_utc": "2026-11-28T01:02:41.640+00:00",
+        "launch_utc": "2026-11-28T00:47:18.867+00:00",
+        "peak_rss_bytes": 2907275264,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 901.30804,
+        "reaped": true,
+        "returncode": -27,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/softwindow_1972_20261128/generated/soft-24/EN1/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 4.389182,
+        "class_count_lower_bound": 0,
+        "first_key_cpu_seconds": null,
+        "rejected_relaxations": 0,
+        "retractions": [],
+        "search_cpu_seconds": 893.559467,
+        "segments_total": 142,
+        "shape": {
+          "absent_letters": [
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "active_window_cells": 536,
+          "cells": 918,
+          "clauses": 5935122,
+          "crib_move_pairs": 6512,
+          "engine": "jc1969-v3",
+          "entry_charts": 142,
+          "grounded_optional_arc_cells": 141438,
+          "grounded_optional_arcs": 6429,
+          "known_cells": 107,
+          "known_space_edges": 22,
+          "overlap_conflicts": [],
+          "reader_domains": [
+            1,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            1,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            1
+          ],
+          "transitions": 824,
+          "variables": 649673,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 40.367649,
+              "horizon": 24,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.479946,
+              "horizon": 36,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 41.754148,
+              "horizon": 56,
+              "status": "PREFIX_CAP"
+            }
+          ],
+          "windows": 142
+        },
+        "solver": {
+          "conflicts": 535911,
+          "decisions": 3707436,
+          "propagations": 1457527560,
+          "restarts": 34832
+        },
+        "status": "SEARCHING",
+        "utc": "2026-11-28T01:02:40.517+00:00"
+      },
+      "read": false,
+      "reencrypted_messages": 0,
+      "replay_classes_lower_bound": 0,
+      "sites_bound": 3,
+      "status": "CAPPED",
+      "total_characters": 1027,
+      "unnamed_characters": 21,
+      "unnamed_letters": 5,
+      "unnamed_letters_used": 4,
+      "witness_count": 0,
+      "witnesses": null
+    },
+    "FI1": {
+      "anatomy": {
+        "dropped": [
+          {
+            "false_cells": [
+              [
+                [
+                  1,
+                  24
+                ],
+                [
+                  2,
+                  29
+                ]
+              ],
+              [
+                [
+                  1,
+                  25
+                ],
+                [
+                  2,
+                  30
+                ]
+              ],
+              [
+                [
+                  1,
+                  26
+                ],
+                [
+                  2,
+                  31
+                ]
+              ],
+              [
+                [
+                  1,
+                  27
+                ],
+                [
+                  2,
+                  32
+                ]
+              ]
+            ],
+            "offset": 0,
+            "segment": 8,
+            "span": [
+              1,
+              24,
+              2,
+              29,
+              4
+            ],
+            "window": 1
+          },
+          {
+            "false_cells": [
+              [
+                [
+                  1,
+                  60
+                ],
+                [
+                  2,
+                  35
+                ]
+              ]
+            ],
+            "offset": 0,
+            "segment": 30,
+            "span": [
+              1,
+              60,
+              2,
+              35,
+              4
+            ],
+            "window": 4
+          },
+          {
+            "false_cells": [],
+            "offset": 0,
+            "segment": 37,
+            "span": [
+              1,
+              62,
+              2,
+              72,
+              4
+            ],
+            "window": 5
+          },
+          {
+            "false_cells": [
+              [
+                [
+                  4,
+                  60
+                ],
+                [
+                  6,
+                  69
+                ]
+              ],
+              [
+                [
+                  4,
+                  61
+                ],
+                [
+                  6,
+                  70
+                ]
+              ]
+            ],
+            "offset": 0,
+            "segment": 44,
+            "span": [
+              4,
+              60,
+              6,
+              69,
+              4
+            ],
+            "window": 6
+          }
+        ],
+        "false_dropped": 3,
+        "false_initial": 29,
+        "false_kept": 26,
+        "remaining_false_segments": [
+          0,
+          7,
+          16,
+          22,
+          43,
+          51,
+          52,
+          53,
+          60,
+          61,
+          62,
+          69,
+          71,
+          93,
+          94,
+          105,
+          116,
+          124,
+          125,
+          126,
+          134,
+          135,
+          144,
+          145,
+          153,
+          154
+        ],
+        "segments": 155,
+        "true_dropped": 1
+      },
+      "beyond_crib_characters": 811,
+      "beyond_crib_distinct_letters": 20,
+      "budget_cpu_seconds": 900,
+      "certified_differences": null,
+      "class_count_exact": false,
+      "class_fingerprints": null,
+      "correct_characters": null,
+      "exact_key": null,
+      "input": {
+        "bytes": 13476,
+        "path": "results/softwindow_1972_20261128/generated/soft-24/FI1/input.json",
+        "sha256": "cd137d0269590813610fcc8d43273212d04a9d71e94a547ef6df77f0b212a741"
+      },
+      "process": {
+        "awake_seconds": 922.483434,
+        "finish_utc": "2026-11-28T01:02:41.359+00:00",
+        "launch_utc": "2026-11-28T00:47:18.871+00:00",
+        "peak_rss_bytes": 2615951360,
+        "peak_sampled_threads": 1,
+        "preexec_cpu_ceiling": 900,
+        "process_cpu_seconds": 901.04501,
+        "reaped": true,
+        "returncode": -27,
+        "stdout": {
+          "bytes": 65,
+          "path": "results/softwindow_1972_20261128/generated/soft-24/FI1/worker.log",
+          "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+        },
+        "watchdog": null
+      },
+      "progress": {
+        "build_cpu_seconds": 3.124233,
+        "class_count_lower_bound": 0,
+        "first_key_cpu_seconds": null,
+        "rejected_relaxations": 1,
+        "retractions": [
+          {
+            "dropped": 8,
+            "horizon": 36,
+            "initial_core": [
+              8
+            ],
+            "shrink_cpu_seconds": 0.910574,
+            "shrunk_core": [
+              8
+            ]
+          },
+          {
+            "dropped": 37,
+            "horizon": 136,
+            "initial_core": [
+              1,
+              2,
+              3,
+              4,
+              9,
+              10,
+              11,
+              12,
+              16,
+              17,
+              18,
+              23,
+              24,
+              25,
+              30,
+              31,
+              32,
+              37,
+              38,
+              71,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131
+            ],
+            "shrink_cpu_seconds": 52.459332,
+            "shrunk_core": [
+              3,
+              4,
+              9,
+              16,
+              17,
+              18,
+              25,
+              30,
+              31,
+              32,
+              37,
+              71,
+              126,
+              127,
+              128,
+              129
+            ]
+          },
+          {
+            "dropped": 30,
+            "horizon": 136,
+            "initial_core": [
+              2,
+              3,
+              4,
+              9,
+              10,
+              16,
+              17,
+              18,
+              24,
+              25,
+              30,
+              31,
+              32,
+              71,
+              126,
+              127,
+              128,
+              129
+            ],
+            "shrink_cpu_seconds": 63.70314,
+            "shrunk_core": [
+              3,
+              9,
+              16,
+              18,
+              24,
+              25,
+              30,
+              31,
+              32,
+              71,
+              126,
+              127,
+              128
+            ]
+          },
+          {
+            "dropped": 44,
+            "horizon": 136,
+            "initial_core": [
+              1,
+              2,
+              9,
+              10,
+              16,
+              17,
+              18,
+              24,
+              25,
+              31,
+              32,
+              44,
+              45,
+              46,
+              53,
+              54,
+              62,
+              71,
+              72,
+              73,
+              74,
+              75,
+              83,
+              84,
+              85,
+              86,
+              95,
+              96,
+              97,
+              106,
+              117,
+              126,
+              127,
+              128,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              146
+            ],
+            "shrink_cpu_seconds": 46.701083,
+            "shrunk_core": [
+              9,
+              44,
+              45,
+              46,
+              53,
+              71,
+              84,
+              95,
+              126,
+              127,
+              128,
+              134,
+              135,
+              136
+            ]
+          }
+        ],
+        "search_cpu_seconds": 884.016622,
+        "segments_total": 155,
+        "shape": {
+          "absent_letters": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "active_horizon": 136,
+          "active_window_cells": 588,
+          "cells": 918,
+          "clauses": 5306182,
+          "crib_move_pairs": 6112,
+          "engine": "jc1969-v3",
+          "entry_charts": 155,
+          "grounded_optional_arc_cells": 89439,
+          "grounded_optional_arcs": 6031,
+          "known_cells": 107,
+          "known_space_edges": 14,
+          "overlap_conflicts": [],
+          "reader_domains": [
+            1,
+            78,
+            78,
+            78,
+            1,
+            78,
+            1,
+            78,
+            1,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            1
+          ],
+          "transitions": 816,
+          "variables": 637588,
+          "warm_horizons": [
+            {
+              "cpu_seconds": 41.722151,
+              "horizon": 24,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.970448,
+              "horizon": 36,
+              "status": "PREFIX_CAP"
+            },
+            {
+              "cpu_seconds": 40.879898,
+              "horizon": 56,
+              "status": "PREFIX_CAP"
+            }
+          ],
+          "windows": 155
+        },
+        "solver": {
+          "conflicts": 381297,
+          "decisions": 5443142,
+          "propagations": 2134252939,
+          "restarts": 39542
+        },
+        "status": "SEARCHING",
+        "utc": "2026-11-28T01:02:29.534+00:00"
+      },
+      "read": false,
+      "reencrypted_messages": 0,
+      "replay_classes_lower_bound": 0,
+      "sites_bound": 5,
+      "status": "CAPPED",
+      "total_characters": 1027,
+      "unnamed_characters": 7,
+      "unnamed_letters": 8,
+      "unnamed_letters_used": 3,
+      "witness_count": 0,
+      "witnesses": null
+    }
+  },
+  "k": 24,
+  "reads": 0,
+  "utc": "2026-11-28T01:02:42.434+00:00"
+}

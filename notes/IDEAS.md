@@ -1,3 +1,21 @@
+## Daily summary — November 28, 2026 UTC, step 1972
+
+We tested whether copied passages could help solve a practice puzzle from shorter openings.
+With verified copy clues, the Finnish deck read completely from 24 opening characters per message.
+The English deck and both 18-character trials used up their time without finding a key.
+When the program could remove mistaken copy clues, both 24-character trials still ran out of time with mistaken clues left active.
+The next test should check whether the correct clues found by the copy detector are enough to read the Finnish deck.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1972 intake / 1 | The archived 36-opening witness and 24-opening conflict both replay. | Match the English witness by hash and re-encrypt it. Confirm the two whole-window assumptions form an incompatible union. | **PASS.** Nine messages replayed. Native core [0, 1] in 6.89 CPU s. [Receipt](../results/softwindow_1972_20261128/STAGE0_REPLAY.json) |
+| 1972 oracle / 1 | Verified copying can read the full-key-withheld practice deck from 24 or fewer openings. | Give v3 just the true planted copy pairs and the opening pattern at 24 and 18. | **1/2 at 24, 0/2 at 18.** Finnish 1,027/1,027 and nine exact replays in 437.17 CPU s at 24. English 24 and both 18 cases capped. [Oracle](../results/softwindow_1972_20261128/STAGE1.json) |
+| 1972 detected segments / 1 | Core-guided segment retraction lets detected copies support a read at 24. | Freeze the four-cell assumption solver after 84 exhaustive cases, 12 contaminated toys and a known-key replay. Run English and Finnish. | **NOTHING within budget.** Both capped, zero keys. English dropped 0 false and 0 true with 24 false kept. Finnish dropped 3 false and 1 true with 26 false kept. One Finnish shrink used 63.70 CPU s against 60. Ladder, controls and fresh stayed closed. [Report](SOFTWINDOW_20261128.md) |
+
+| UTC date | Step | Solver and inputs | Known cells and result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 | 1972 | jw1972-v1, jc1969-v3 oracle, all key components withheld, opening pattern and copy pairs | 24 per message, 107 distinct per deck. Oracle 1/2, detected 0/2. Oracle at 18 per message, 69 distinct, 0/2. Zero controls or fresh runs after the detected pilot stopped. | 900 CPU s per case with at most two workers. [Tracked row](../results/softwindow_1972_20261128/TRACKED_ROW.json) |
+
 ## Daily summary — November 28, 2026 UTC, step 1969
 
 We tested whether copied passages could reduce the amount of an opening needed to solve a practice version of the Noita puzzle.
@@ -14,6 +32,55 @@ The next test should let the solver drop conflicting copy pairs and measure how 
 | UTC date | Step | Solver and inputs | Result | Budget |
 | --- | --- | --- | --- | --- |
 | 2026-11-28 | 1969 | jc1969-v3, Separator16, all key components withheld, opening pattern plus detected window equalities | 0/2 at 36 and 24 characters per message, both proved keyless at each rung. Fresh panel unrun after the pilot stopped. | 900 CPU seconds per case, two-worker planned limit. [Tracked row](../results/windowjoin_1969_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1972 · notes/pending/step1971_IDEAS_ROWS.md · b6f3ef691e840d8a409e7b095a54bb22e3c5db0afd41eb2cd42210f20d6f93d1 -->
+
+# Step 1971 · Learning the Separator16 space move · Tier 1
+
+| Step | Hypothesis and test | Result | Evidence |
+| --- | --- | --- | --- |
+| 1971 / validation | A shared partial injection can preserve the depth-first solver's exact key counts while withholding the move. Reproduce the supplied-move K12 intake and compare against exhaustive toys. | **PASS.** Archived EN1 digest and 56 nodes reproduced. Four supplied-move crib-format checks, 72 withheld-move toy comparisons, 24 wrong patterns, eight renamings and four full keys passed. | [Intake](../results/movelearn_1971_20261128/STAGE0.json) · [Validation](../results/movelearn_1971_20261128/STAGE1.json) |
+| 1971 / K24 pilot | Binding move arrows during glyph-path propagation can read both development decks with only their opening equality patterns. | **UNCLEAR.** EN1 and FI1 capped at 1,200 CPU seconds each with 17,332 and 37,910 nodes, zero keys, and 12 and 11 peak new arrows. K18 and K12 were gated out. | [K24](../results/movelearn_1971_20261128/K24.json) |
+| 1971 / M8 anatomy | Supplying eight planted arrows can expose where the remaining search stalls. | **UNCLEAR.** Both capped with zero keys. EN1 and FI1 reached 24 and 22 peak bound sites, with eight and six additional arrows. Glyph path passes used 98.3% and 98.8% of CPU. | [M8](../results/movelearn_1971_20261128/M8.json) · [Report](MOVELEARN_20261128.md) |
+
+| Date | Step | Solver, law and supply | Lowest reading rung | Development and fresh outcomes | Budget |
+| --- | ---: | --- | --- | --- | --- |
+| 2026-11-28 | 1971 | ml1971-v1, Separator16, every supply withheld, pattern-only crib | None. K24 tested 107 distinct opening-tree cells per deck. | Development 0/2 at K24. Fresh 0 run of 4 planned. Controls and near misses were gated out. | 1,200 solver CPU seconds per plant or M8 case, at most two workers. |
+
+Both fully withheld practice decks ran out of time at 24 opening cells per message after the solver learned some move arrows. Giving it eight arrows let it follow more of each message tree before both searches again ran out of time without readable text.
+
+<!-- Folded in step 1972 · notes/pending/step1974_IDEAS_ROWS.md · eee75ebdc70cb6f56f6850c7a70f2a9af2fd5b7a04563039067e29b394bc4072 -->
+
+# Step 1974 Tier 1 rows
+
+| Tier | Candidate | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Full letter-equality opening portfolios under Separator16 | INCOMPLETE at the required toy stop. Eight toys reached, seven exact count and rank matches, all eight true patterns retained. The eighth gave 5,463 native versus 5,211 exhaustive patterns. | [Report](OPENPATTERN_20261128.md) · [Toy receipt](../results/openpattern_1974_20261128/STAGE1.json) |
+| 1 | Size a two-worker, 48-hour attempt at 12 cells | UNKNOWN. The step 1967 intake reproduced the space-only counts, and the move-supplied near-miss receipts imply about 9,984 rejections per long job. The new pattern census stopped at validation. | [Intake](../results/openpattern_1974_20261128/STAGE0.json) · [1965 timings](../results/spacefree_1965_20261127/NEAR.json) |
+
+The space-only replay matched, but the full-pattern counter allowed a repeated letter to land on the space reader on the eighth toy. The validation stop leaves the size of the Eye opening portfolio and the long-job decision open.
+
+<!-- Folded in step 1972 · notes/pending/step1973_IDEAS_ROWS.md · c19ec30217dcf372ae9b17365cbc31aa4d29a1d6ae1a99796c593d0ad01eaec6 -->
+
+# Step 1973 · Separator16 return-gap compatibility · Tier 1
+
+| Step | Test | Result | Evidence |
+| --- | --- | --- | --- |
+| 1973 / shared-key power | Hold the step 1970 score and mask fixed. Compare four Separator16 nuisance choices, W4 and L1249 references, pooled independent keys and a separate S-A holdout. | UNCLEAR / UNDERPOWERED. Independent 86/200 below pooled q01, required at least 100/200. S-A holdout 2/100, limit 3/100. Eye T=.028373 reproduced. Fresh Eye placements gated off. | [Freeze](../results/sepcompat_1973_20261128/RULE.json) · [Power](../results/sepcompat_1973_20261128/POWER.json) |
+| 1973 / practice comparison | Reuse the frozen counter on EN1/FI1 originals, 1969 copied pilots and regenerated 1965/1966 plants. | UNCLEAR / INDICATIVE. Original EN1 alone below Eye and the S-A central envelope. Copied EN1 is within .000429 of Eye. All other decks score higher. Both counters agree on 12/12. No readable text. | [Report](SEPCOMPAT_20261128.md) · [Practice](../results/sepcompat_1973_20261128/STAGE3.json) |
+
+The comparison missed its power target, so it left open whether one shared Separator16 key can explain the Eyes. The copied English practice pilot had nearly the same return-gap agreement as the Eyes, while ten other practice decks scored higher and the original English deck scored lower.
+
+<!-- Folded in step 1972 · notes/pending/step1970_IDEAS_ROWS.md · 42e4c0ab2151baf756c1775da69ce4ad68ea6a39aaeb326f97bcefaf70b8286b -->
+
+# Step 1970 · Return gaps across Eye bodies · Tier 1
+
+| Step | Test | Result | Evidence |
+| --- | --- | --- | --- |
+| 1970 / calibration | Compare correlations of masked return-gap rates at gaps 2–24 for shared and independent keys. | Fresh pooled-N1 AUCs .964/.952/.901 for Separator16/W4/L1249. N1 false alarms 6/240 and direct no-doubles N2 false alarms 1/80 at the frozen cutoff. | [Rule](../results/returngeom_1970_20261128/RULE.json) · [Pilot](../results/returngeom_1970_20261128/STAGE2.json) |
+| 1970 / Eye measurement | One frozen cross-body return-gap score after the power gate. | UNRESOLVED. T=.028373, percentile 74.58 in N1, 81.25 in N2 and 1.25/5.00/12.50 in the shared plants. Zero candidate gaps released or readable text. | [Report](RETURNGEOM_20261128.md) · [Eye receipt](../results/returngeom_1970_20261128/STAGE3.json) |
+
+The practice test distinguished common reader keys from independent keys, with few false alarms. The Eyes fell low among the shared Separator16 practice sheets and above the independent-key median, so the frozen rule left shared reader geometry unresolved.
 
 <!-- Folded in step 1969 · notes/pending/step1968_IDEAS_ROWS.md · 699ca1611903b1fb260ac64929ede4bdf2b45da4733117ec45ef64b50803a425 -->
 
