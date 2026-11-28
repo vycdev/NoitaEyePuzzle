@@ -1,0 +1,237 @@
+{
+  "binaries": [
+    {
+      "bytes": 155480,
+      "path": "results/rootcensus_1986_20261128/generated/mc1986-v1",
+      "sha256": "49e52bfbf447b5b549a61cb0f312c4956b45a2aafdade4ba5ef04d7eec810d47"
+    },
+    {
+      "bytes": 154072,
+      "path": "results/rootcensus_1986_20261128/generated/su1981-v1",
+      "sha256": "dd8e7e5e73d9709f99b3b8d868b663ecffdc7689379adfd153a7425d038f26b5"
+    }
+  ],
+  "block_size": 8,
+  "deck_cpu_seconds": 2400,
+  "extra_full_controls": [
+    [
+      "EN1",
+      "L1249"
+    ],
+    [
+      "EN1",
+      "wrong"
+    ]
+  ],
+  "frontier_cap": 256,
+  "inputs": [
+    {
+      "bytes": 11613,
+      "path": "results/sitehit_1950_20261127/generated/EN1-answer.json",
+      "sha256": "b4fad3f4db8888897b10af6c5e7dd159ae615db94d78fd86fa7654ae0dd4b994"
+    },
+    {
+      "bytes": 11588,
+      "path": "results/sitehit_1950_20261127/generated/FI1-answer.json",
+      "sha256": "78aa59da1b4101807076492e2784419624ad6f151616e8d0de580460da8ae9e1"
+    },
+    {
+      "bytes": 22504,
+      "path": "results/sitehit_1950_20261127/generated/EN1-plant.json",
+      "sha256": "6d1ac725714ff8338f0da8d56d7daa15f56c0e2340da703d846394920b3f8afe"
+    },
+    {
+      "bytes": 22447,
+      "path": "results/sitehit_1950_20261127/generated/FI1-plant.json",
+      "sha256": "2c3b3a06bdd1b7ad48073923633a667f7ea4ca20d6e4689d609e58dbabeb5b84"
+    },
+    {
+      "bytes": 22500,
+      "path": "results/sitehit_1950_20261127/generated/EN1-W4.json",
+      "sha256": "1c88273c4f3f5d6879eaf59e1aec4e6fd607b8c6ca2ff22b398583560718a369"
+    },
+    {
+      "bytes": 22504,
+      "path": "results/sitehit_1950_20261127/generated/EN1-shuffle.json",
+      "sha256": "c6c0459b7960b8d38a1727e12fd2da5e2ddbdf9d36154d837af0b0a35f06cde9"
+    },
+    {
+      "bytes": 22479,
+      "path": "results/sitehit_1950_20261127/generated/EN1-L1249.json",
+      "sha256": "d0973a45ca6b0a9dd528dcdcd28afaf5599f2dc4bcf1b1683da340c1c7f0c05f"
+    }
+  ],
+  "k": 24,
+  "launch_floor_gib": 6,
+  "mode": "pattern",
+  "pilot_cases": [
+    [
+      "EN1",
+      "plant"
+    ],
+    [
+      "FI1",
+      "plant"
+    ],
+    [
+      "EN1",
+      "W4"
+    ],
+    [
+      "EN1",
+      "shuffle"
+    ]
+  ],
+  "pilot_rule": "Two blocks, both controls keyless, and on at least one practice deck a complete second block with at most 64 survivors. Audit planted support only after sealing all native results.",
+  "rank": "1984 family B in its space-zero gauge. Sort sites by descending expected one-space endpoint touches, then ascending index. An inconsistent geometry or spaces-only crib has no rank, so use the tied site-index order.",
+  "reader": "su1981-v1",
+  "reader_rule": "Invoke su1981-v1 separately once per unique complete support as it arrives. Use one mechanical witness, charge reader CPU to the same deck budget and independently re-encrypt every witnessed message.",
+  "root_kernel": "cs1984-v1",
+  "root_rule": "Census all masks in subset-bit order per carried state. Reject inherited membership contradictions and impossible cardinalities, then use one fresh cs1984 root without invoking search. Carry only its fixed-point required and possible membership bounds. Count a complete overflowing block while retaining only the first 256 states. No continuation after overflow.",
+  "solver": "mc1986-v1",
+  "sources": [
+    {
+      "bytes": 3141,
+      "path": "scripts/mc1986_v1.cpp",
+      "sha256": "da0e5e80b352e36221431121b16b0b6e7ca2c4f6c40d1af093da170dc53c385d"
+    },
+    {
+      "bytes": 579,
+      "path": "scripts/mc1986_root.inc",
+      "sha256": "078950c2940be21f20cc7e4807094ef524312e60446ab5dca41f0bee5b8be1b4"
+    },
+    {
+      "bytes": 6651,
+      "path": "scripts/mc1986_run.py",
+      "sha256": "79c6395035feeddaf8e6f04fb02dd34e80ea8c07a32cd039bc80b5d3d617ef94"
+    },
+    {
+      "bytes": 25693,
+      "path": "scripts/mc1986_census.py",
+      "sha256": "120f4c3a532174f24cbe1b4228b60a0b22a2396d4feb4f489ccc5a19c5780223"
+    },
+    {
+      "bytes": 2659,
+      "path": "scripts/mc1986_toys.py",
+      "sha256": "6fd794dae52a038af9048ce26bdff71f780ba1b8b23d3a1a75a62d7437dffe84"
+    },
+    {
+      "bytes": 84523,
+      "path": "scripts/cs1984_v1.cpp",
+      "sha256": "6bdfc3247e19ad24dc3c6bd601421a1cbe15c7f0393495f5b7842bb1dc1018e7"
+    },
+    {
+      "bytes": 6765,
+      "path": "scripts/cs1984_cubes.py",
+      "sha256": "2913ae2ceec696a219f28eed86b0f25c80bf9fe0cdee5e3b0100dbe12d01dd37"
+    },
+    {
+      "bytes": 4511,
+      "path": "scripts/cs1984_toys.py",
+      "sha256": "2d9aa30015fb90bd5b373be116a8810ea0491fed12e505f169f3844263ff1972"
+    },
+    {
+      "bytes": 5475,
+      "path": "scripts/sb1982_run.py",
+      "sha256": "dc912334cc904ae8ca02adbf0a7f5440929ef934a5c7da62ddcfcfb8f8459c69"
+    },
+    {
+      "bytes": 14601,
+      "path": "scripts/sb1982_pilot.py",
+      "sha256": "014257757421a8a799938a90eecbcac8f369b47661f58accea3d01c6f11b78bb"
+    },
+    {
+      "bytes": 2565,
+      "path": "scripts/sb1982_opening.py",
+      "sha256": "3349321e532cdeda037400a218a111b436378a8b75c31f693fa27d32368f1e38"
+    },
+    {
+      "bytes": 9615,
+      "path": "scripts/ss1981_score.py",
+      "sha256": "b0eb967159d380cf05339f2b24e7168390264875b17adbe5545ef1e6add6bb5b"
+    },
+    {
+      "bytes": 68789,
+      "path": "scripts/su1981_v1.cpp",
+      "sha256": "3df4e46469bfb0811cc120367fee19e29345e31e31535a11fde5d8ad28bc38f9"
+    },
+    {
+      "bytes": 15366,
+      "path": "scripts/su1981_run.py",
+      "sha256": "7c736a7fe7ee41e102dee502b1d17aab10eb3cca518ea1910fd977a63faa7a6a"
+    },
+    {
+      "bytes": 5791,
+      "path": "scripts/su1981_toys.py",
+      "sha256": "e830f03b06db25e2b9f3fdb030d1c174294d1ccfae86da02ba9bed54bc8b20a9"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 18295,
+      "path": "scripts/cc1976_run.py",
+      "sha256": "3ea9a11be1227c560a1e5ac5349f7ae4da370ebaade864d0b9888c7d3e714e07"
+    },
+    {
+      "bytes": 15627,
+      "path": "scripts/cc1976_followup.py",
+      "sha256": "1511a423cc11c2ba0e6d78f4c0664468526c991bec8b0aa1f57e37abbedaa78b"
+    },
+    {
+      "bytes": 20390,
+      "path": "scripts/sf1965_run.py",
+      "sha256": "55c128ff2573e457307288eb0a15bbf50654714d572dcde475449edf6e1e72c6"
+    },
+    {
+      "bytes": 5208,
+      "path": "scripts/jl1966_cases.py",
+      "sha256": "4a8e5731048c4754a860dd71cfc33a49820783687570e20a9113b90d375dd0c8"
+    },
+    {
+      "bytes": 18016,
+      "path": "scripts/bc1958_run.py",
+      "sha256": "72a61802766ce079055485b080b4b0aa6d467b82cdc73958cca25685281391a3"
+    },
+    {
+      "bytes": 15215,
+      "path": "scripts/bi1954_run.py",
+      "sha256": "17859e2ea1dd71f6d04749156489e94f04827e08815aa913bebb4d6be0292db0"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    }
+  ],
+  "stage2_rule": "Continue the same K24 pilot states on both practice decks and both pilot controls, charging pilot CPU. Add EN1 L1249 and EN1 wrong-crib controls. On a practice read, try both decks at K18 then K12 and one EN1 spaces-only K24 diagnostic. If both read at a common rung, push four fresh seed sets before drawing.",
+  "success": "A practice read is exact plaintext up to one crib-anchored naming bijection with exact re-encryption. Opened feasibility only.",
+  "validation": {
+    "bytes": 3992,
+    "path": "results/rootcensus_1986_20261128/TOYS.json",
+    "sha256": "1afdea05f2581ea572d93030e8071898dcce97aea1e085800128c01dc7034e60"
+  },
+  "worker_limit": 1
+}
