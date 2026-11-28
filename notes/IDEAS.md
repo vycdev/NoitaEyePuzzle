@@ -1,3 +1,31 @@
+## Daily summary on November 28, 2026 UTC for step 2005
+
+The new reader got all four practice decks right when given 36 opening clues per message.
+Its typical running time fell from about 86 seconds to 37 seconds.
+Neither reader found a text when given only 24 opening clues.
+Two shuffled checks reached the time limit, so the fresh test stayed closed.
+Both readers recovered all four decks in the 30-clue comparison.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2005 symmetry oracle / 1 | Cumulative reader ordering preserves every replay class. | Exhaust physical and SAT keys on 16 planted and two impossible decks. | **PASS.** 2,556 raw keys, 253 kept under either encoding, 232 replay classes and 48 rejected mutations. [Oracle](../results/symbreak_2005_20261128/ORACLE.json) |
+| 2005 short pattern reader / 1 | Compact ordering makes 24 pattern cells sufficient. | Compare the archived and new joins at 36 and 24 cells, then check 30 cells if the 24-cell read gate fails. | **24-cell gate failed.** 36 cells 4/4 vs 4/4, 24 cells 0/4 vs 0/4, 30 cells 4/4 vs 4/4. Fresh panel gated. The 36-cell median fell from 86.16 to 37.32 CPU seconds. [Report](SYMBREAK_20261128.md) |
+
+| Date | Step | Reader and family version | Cells per message | Development and fresh result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2005 | js2005-v1, Separator16 m=16 | 36, 24, 30 | 36 cells 4/4 vs 4/4, 24 cells 0/4 vs 0/4, 30 cells 4/4 vs 4/4. Fresh panel gated. | 900 CPU s per case at 36 cells, 1,800 at 24 and 30, two workers, four hours awake. |
+
+<!-- Folded in step 2005 · notes/pending/step2011_IDEAS_ROWS.md · 766286089a3b77ba5ac707225f27b0b7b0556bb5863d74090d7551152ae6661b -->
+
+# Step 2011 Tier 1 rows
+
+Two overlapping Eye windows require different glyphs to occupy the same deck position if both are exact copies. This rules out both tested move-size rules under either word limit for the full windows, and no readable text appeared.
+
+| ID | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2011-WINDOW16 | One shared advance and a 16-card space move explain all 18 full literal copies. | Check exact window transports at word limits 12 and 16 after the synthetic pilot. | **NOTHING for the full-copy premise.** Both Eye checks prove infeasibility at rung 12 from windows 12 and 13. Both singleton deletions are satisfiable. Per premise, 0/4 plants found and 0/8 controls rejected with keys withheld. [Report](WINDOWLEGAL_20261128.md) |
+| 2011-WINDOW35 | Letting the space move affect anywhere from 2 to 35 cards restores feasibility. | Repeat the frozen transport checks with a variable move size. | **NOTHING for the full-copy premise.** Both Eye checks have the same minimal failing pair and the same 0/4 plant, 0/8 control outcome. The proof is independent of move size. [Proof receipts](../results/windowlegal_2011_20261128/EYE_RESULTS.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 2002
 
 We tested whether putting most clues on one message helps read all nine practice messages.

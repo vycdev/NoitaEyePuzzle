@@ -38,7 +38,9 @@ mkdir -p results/symbreak_2005_20261128/generated
 ```
 
 The original timed run executed `scripts/sb2005_run.py freeze`, committed its
-result, then executed `scripts/sb2005_run.py pilot`. The controller reads the
-archived four-deck comparison and uses the saved awake clock and two
-single-threaded workers. Keep the archived and task-local native builds,
-packets and witnesses to check the receipt hashes and re-encrypt each text.
+result, then executed `scripts/sb2005_run.py pilot` and
+`scripts/sb2005_run.py development`. The failed 24-cell gate triggered the
+30-cell comparison on the same opened decks. The controller reads the archived
+four-deck comparison and uses the saved awake clock and two single-threaded
+workers. The retention manifest lists the native build, input packets and
+witnesses used for the final checks. [Manifest](RETAINED.json) · [Replay audit](REPLAY_CHECK.json)

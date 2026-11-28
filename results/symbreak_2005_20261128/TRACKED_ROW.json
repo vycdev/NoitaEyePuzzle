@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-28",
+  "step": 2005,
+  "solver": "js2005-v1",
+  "comparison": "jc1966-v2",
+  "family_version": "Separator16 m=16, no supplied key components",
+  "pattern_cells": [
+    36,
+    24,
+    30
+  ],
+  "development": {
+    "36": {
+      "js2005-v1": {
+        "reads": 4,
+        "cpu_seconds": 155.859393,
+        "outcomes": {
+          "KEY": 4
+        }
+      },
+      "jc1966-v2": {
+        "reads": 4,
+        "cpu_seconds": 338.995614,
+        "source": "archived step 1999"
+      }
+    },
+    "24": {
+      "js2005-v1": {
+        "reads": 0,
+        "cpu_seconds": 7212.524835,
+        "outcomes": {
+          "CAPPED": 4
+        }
+      },
+      "jc1966-v2": {
+        "reads": 0,
+        "cpu_seconds": 7212.165723,
+        "outcomes": {
+          "CAPPED": 4
+        }
+      }
+    },
+    "30": {
+      "js2005-v1": {
+        "reads": 4,
+        "cpu_seconds": 1247.041474,
+        "outcomes": {
+          "KEY": 4
+        }
+      },
+      "jc1966-v2": {
+        "reads": 4,
+        "cpu_seconds": 1171.000828,
+        "outcomes": {
+          "KEY": 4
+        }
+      }
+    }
+  },
+  "fresh_status": "GATED",
+  "budget": {
+    "pilot_cpu_seconds": 900,
+    "development_cpu_seconds": 1800,
+    "diagnostic_cpu_seconds": 1800,
+    "workers": 2,
+    "hard_awake_seconds": 14400
+  },
+  "controls_24": {
+    "EN1-W4": {
+      "status": "KEYLESS",
+      "cpu_seconds": 1.045499
+    },
+    "EN1-shuffle": {
+      "status": "CAPPED",
+      "cpu_seconds": 1805.506349
+    },
+    "FI1-W4": {
+      "status": "KEYLESS",
+      "cpu_seconds": 1.106402
+    },
+    "FI1-shuffle": {
+      "status": "CAPPED",
+      "cpu_seconds": 1804.877086
+    }
+  }
+}
