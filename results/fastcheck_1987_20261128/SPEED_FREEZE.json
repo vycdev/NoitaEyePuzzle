@@ -1,0 +1,231 @@
+{
+  "actual_input": false,
+  "builds": [
+    {
+      "bytes": 191704,
+      "path": "results/fastcheck_1987_20261128/generated/fc1987-v1",
+      "sha256": "ed61186a0daef9534b59615fa46617ffb5c264936a8bc52964afd4735b551e7c"
+    },
+    {
+      "bytes": 229344,
+      "path": "results/fastcheck_1987_20261128/generated/fc1987-v1.dylib",
+      "sha256": "83c9b89641b6230a58089f9bc5090f5bae9fb387af86986a027402d56ad27f7b"
+    },
+    {
+      "bytes": 192640,
+      "path": "results/fastcheck_1987_20261128/generated/fc1987-reference-probe.dylib",
+      "sha256": "c0f44c457233d2760396d6179bf711676eea17e6c9dc37cfb93eb41f627aaec7"
+    }
+  ],
+  "caps": {
+    "disk_floor_bytes": 6442450944,
+    "memory_bytes": 5368709120,
+    "root_cpu_seconds": 10
+  },
+  "decks": {
+    "EN1": {
+      "fixpoint_stream_sha256": "d1cb92a0b9fb938f900e6e40b78dbf81b2f41188a26c1966d471f7c000d51f38",
+      "full_checks": 1,
+      "kinds": {
+        "bad1": 350,
+        "bad2": 350,
+        "partial12": 300,
+        "partial8": 300,
+        "reference": 1,
+        "uniform": 283,
+        "verify": 416
+      },
+      "packet": {
+        "bytes": 59014,
+        "path": "results/fastcheck_1987_20261128/generated/oracle/EN1/packet/input.txt",
+        "sha256": "97e3a410a63a830b8e4328dd1122694173021d943a3fe953fd20abf659bc43c5"
+      },
+      "query_set": {
+        "bytes": 1057072,
+        "path": "results/fastcheck_1987_20261128/generated/oracle/EN1/queries.json",
+        "sha256": "2fbd95837fbaf5cc28a960fd59a548c41ca776305f9a0533e99e8a924ebfbfac"
+      },
+      "reads": [
+        {
+          "key_sha256": "6b9781491bc6d2523a25edab561bebfea700d0d119d39be994c55f7541860c7c",
+          "kind": "reference",
+          "nodes": 1,
+          "query": 68
+        }
+      ],
+      "verdicts": {
+        "refuted": 1452,
+        "survived": 548
+      }
+    },
+    "EN1-W4": {
+      "fixpoint_stream_sha256": "449c8e84e6f191974c41eb9cd65a93d32689b5267ecd07e05485afa199a2fa0f",
+      "full_checks": 0,
+      "kinds": {
+        "bad1": 350,
+        "bad2": 350,
+        "partial12": 300,
+        "partial8": 300,
+        "reference": 1,
+        "uniform": 698,
+        "verify": 1
+      },
+      "packet": {
+        "bytes": 49231,
+        "path": "results/fastcheck_1987_20261128/generated/oracle/EN1-W4/packet/input.txt",
+        "sha256": "40ba06c6ef9d4dfbfcbbc860e72b7df235cf917c0c8bf5506817f23a0a7abc61"
+      },
+      "query_set": {
+        "bytes": 1374608,
+        "path": "results/fastcheck_1987_20261128/generated/oracle/EN1-W4/queries.json",
+        "sha256": "60e7a13347ec35c57b77ef5ccfa72f5eb8adb46ea608a70493749442639a69e5"
+      },
+      "reads": [],
+      "verdicts": {
+        "refuted": 2000
+      }
+    },
+    "EN1-shuffle": {
+      "fixpoint_stream_sha256": "bca2c522f9255c1e98f6802c4e447370487fd6392faf5e8a91a1a02f2fb4cdc8",
+      "full_checks": 0,
+      "kinds": {
+        "bad1": 350,
+        "bad2": 350,
+        "partial12": 300,
+        "partial8": 300,
+        "reference": 1,
+        "uniform": 681,
+        "verify": 18
+      },
+      "packet": {
+        "bytes": 59014,
+        "path": "results/fastcheck_1987_20261128/generated/oracle/EN1-shuffle/packet/input.txt",
+        "sha256": "a1bfcb447a4912fd1407bc94c1ab0d464bc940fb23f354e947508564f402912d"
+      },
+      "query_set": {
+        "bytes": 1360564,
+        "path": "results/fastcheck_1987_20261128/generated/oracle/EN1-shuffle/queries.json",
+        "sha256": "e5a77092ea7dfdfcfc32a669fdc988dafb5ca90402767f01b99153776d39a0ef"
+      },
+      "reads": [],
+      "verdicts": {
+        "refuted": 1446,
+        "survived": 554
+      }
+    },
+    "FI1": {
+      "fixpoint_stream_sha256": "2e46faba0a49f182ad0db55ec4b8c33c14510fe34c0f7fae9c181b016ba344c9",
+      "full_checks": 1,
+      "kinds": {
+        "bad1": 350,
+        "bad2": 350,
+        "partial12": 300,
+        "partial8": 300,
+        "reference": 1,
+        "uniform": 243,
+        "verify": 456
+      },
+      "packet": {
+        "bytes": 62272,
+        "path": "results/fastcheck_1987_20261128/generated/oracle/FI1/packet/input.txt",
+        "sha256": "486dbc27f01e1cd49a69ec303745dfeb3cb4f55dd8d554af54dce381ab2b196d"
+      },
+      "query_set": {
+        "bytes": 1004602,
+        "path": "results/fastcheck_1987_20261128/generated/oracle/FI1/queries.json",
+        "sha256": "ccd8b49bca49ed4a29396df6f8e6d19068a4c5211cb63cce875fc68dd6e8659c"
+      },
+      "reads": [
+        {
+          "key_sha256": "433a509cd8a65b56572bfafcfed9c8dbbf67ad06def6344b31a042a5701283aa",
+          "kind": "reference",
+          "nodes": 1,
+          "query": 563
+        }
+      ],
+      "verdicts": {
+        "refuted": 1551,
+        "survived": 449
+      }
+    }
+  },
+  "full_reads": "9 repeated true-support reads and one standalone cold read per engine and practice deck. Compare the key on every read.",
+  "oracle": {
+    "bytes": 4736,
+    "path": "results/fastcheck_1987_20261128/ORACLE.json",
+    "sha256": "76fa97d2773f058f170e876a3753ef4ff41ea149ca0709e7b4ecf202fd66515c"
+  },
+  "projection": "345600 CPU seconds divided by measured median root check CPU gives a root-screen-only ceiling for one 48-hour, two-worker job. A second ceiling charges the median three-sweep shrink per rejected proposal.",
+  "query_seed": 19870200,
+  "reference": {
+    "bytes": 190960,
+    "path": "results/fastcheck_1987_20261128/generated/cl1985-native.dylib",
+    "sha256": "05252607ffdcfb1c38721f1f24f8ce2ec873db0fe104920fbe2afae6c6b9125e"
+  },
+  "root_gate": "Median paired reference/fast native CPU ratio >=5 on EN1 and FI1. Repeat the oracle queries in their frozen order without hashing. Include packet opening, parse or prepared-cache lookup, and root propagation.",
+  "shrink_gate": "Median of 20 unchanged step-1985 shrink calls <=1 CPU s on each plant. Use all archived pilot proposals in the original order and original seed tags. Use the same in-process check interface as step 1985's learned search.",
+  "solver": "fc1987-v1",
+  "source": [
+    {
+      "bytes": 3796,
+      "path": "scripts/fc1987_api.hpp",
+      "sha256": "17d8dc7cfe41ba639a2f1c9768c136de9fd6917e09d01fdebad0f340c221ea7a"
+    },
+    {
+      "bytes": 7141,
+      "path": "scripts/fc1987_build.py",
+      "sha256": "5ba61f2ce667d6db7fbbc4f936f1fff689a328726f3728ba547455623ec0ca4b"
+    },
+    {
+      "bytes": 15349,
+      "path": "scripts/fc1987_oracle.py",
+      "sha256": "1f6305587ecd31099aa6aa8caf935cab91dcb2b754dae137e9ad45b107aa880b"
+    },
+    {
+      "bytes": 8188,
+      "path": "scripts/fc1987_paths.hpp",
+      "sha256": "3db85803f61d72d2d4d947e1bda401eee6bbe69ea7ac3947c789e169c8ba764c"
+    },
+    {
+      "bytes": 1213,
+      "path": "scripts/fc1987_probe.hpp",
+      "sha256": "fde5fafce11c1ed73b36cab34456d0dfaeae0efba58122684b09a2cbfa56e7d5"
+    },
+    {
+      "bytes": 4024,
+      "path": "scripts/fc1987_profile.py",
+      "sha256": "e4c869a569499f00b416fb22c0d2a0f8efd9d0400cb14e6830c452e646acae48"
+    },
+    {
+      "bytes": 1555,
+      "path": "scripts/fc1987_reuse.hpp",
+      "sha256": "ff2ce55e691591a917d305d62cb7da264b0afbd80a1f38568449888d43c84c44"
+    },
+    {
+      "bytes": 7449,
+      "path": "scripts/fc1987_run.py",
+      "sha256": "a624dde08d2a32d3478d2f3a579b250f9ad19795fe718ca681c7ca07951a4d4d"
+    },
+    {
+      "bytes": 16871,
+      "path": "scripts/cl1985_search.py",
+      "sha256": "941c3f24943e1f7a730e7e206235fbbe9c44de02c249a44861ce6f0c914b65c1"
+    },
+    {
+      "bytes": 16903,
+      "path": "scripts/cl1985_pilot.py",
+      "sha256": "238561764c4b0bab919d6b18f26b0fdd1817354028736aa67700764bc16a43a5"
+    },
+    {
+      "bytes": 970,
+      "path": "scripts/cl1985_native.cpp",
+      "sha256": "e6ac7a5d7847da60e2ab813794d7a0e51f324c742695899d39cb69855acc0482"
+    },
+    {
+      "bytes": 84365,
+      "path": "scripts/sb1982_v1.cpp",
+      "sha256": "7bfee7192971e77bb00c4cc91876e5985d5e6f20cefeef24d405f3183b7ada2b"
+    }
+  ],
+  "workers": 1
+}

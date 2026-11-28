@@ -1,0 +1,169 @@
+{
+  "awake_seconds": 224.64,
+  "builds": {
+    "cl1985-native.dylib": {
+      "bytes": 190960,
+      "path": "results/fastcheck_1987_20261128/generated/cl1985-native.dylib",
+      "sha256": "05252607ffdcfb1c38721f1f24f8ce2ec873db0fe104920fbe2afae6c6b9125e"
+    },
+    "sb1982-v1": {
+      "bytes": 190696,
+      "path": "results/fastcheck_1987_20261128/generated/sb1982-v1",
+      "sha256": "e923a8d076b3771d27b7bab09187da2f3d7c3b5ff9d67ac6e2c54353b31ad2cf"
+    },
+    "su1981-v1": {
+      "bytes": 154072,
+      "path": "results/fastcheck_1987_20261128/generated/su1981-v1",
+      "sha256": "dd8e7e5e73d9709f99b3b8d868b663ecffdc7689379adfd153a7425d038f26b5"
+    }
+  },
+  "cases": {
+    "EN1-wrong1-01": {
+      "cpu_seconds": 0.017837,
+      "nodes": 1,
+      "status": "KEYLESS",
+      "witness": {
+        "bytes": 0,
+        "path": "results/fastcheck_1987_20261128/generated/intake/EN1-wrong1-01/keys.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "FI1-s12": {
+      "correct": 1027,
+      "cpu_seconds": 1.853889,
+      "nodes": 89,
+      "reencrypted_messages": 9,
+      "status": "KEY_LIMIT",
+      "witness": {
+        "bytes": 3157,
+        "path": "results/fastcheck_1987_20261128/generated/intake/FI1-s12/keys.jsonl",
+        "sha256": "17abcb443121e13c8921daab687a7b2cb8addac11194178e44e0fe4e8914268b"
+      }
+    },
+    "FI1-wrong2-01": {
+      "cpu_seconds": 0.017291,
+      "nodes": 1,
+      "status": "KEYLESS",
+      "witness": {
+        "bytes": 0,
+        "path": "results/fastcheck_1987_20261128/generated/intake/FI1-wrong2-01/keys.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "su-EN1-plant-pattern": {
+      "correct": 1027,
+      "cpu_seconds": 0.062493,
+      "nodes": 1,
+      "reencrypted_messages": 9,
+      "status": "KEY_LIMIT",
+      "witness": {
+        "bytes": 3293,
+        "path": "results/fastcheck_1987_20261128/generated/intake/su-EN1-plant-pattern/keys.jsonl",
+        "sha256": "010ac3e8d975fe57423f66e1b37a8d73d49dd31f532a5daddb2925a962ad4a7b"
+      }
+    },
+    "su-FI1-plant-pattern": {
+      "correct": 1027,
+      "cpu_seconds": 0.036998,
+      "nodes": 1,
+      "reencrypted_messages": 9,
+      "status": "KEY_LIMIT",
+      "witness": {
+        "bytes": 3157,
+        "path": "results/fastcheck_1987_20261128/generated/intake/su-FI1-plant-pattern/keys.jsonl",
+        "sha256": "17abcb443121e13c8921daab687a7b2cb8addac11194178e44e0fe4e8914268b"
+      }
+    }
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "free_bytes": 117145600000,
+  "origin": "08078a1430070dbd3a977ef25bd9e329986c3a82",
+  "profile": {
+    "EN1": {
+      "counts": {
+        "glyph_passes": 1431,
+        "nodes": 40,
+        "rounds": 48,
+        "tree_cells": 36720
+      },
+      "glyph_fraction": 0.1938887477940365,
+      "outcomes": {
+        "KEYLESS": 40
+      },
+      "phase_cpu": {
+        "glyph_paths": 0.1190950000000002,
+        "move": 0.0019310000000002001,
+        "reader_footprints": 0.0009789999999998999,
+        "relative_bridges": 0.012099999999998568,
+        "site_crib_motion_reset_hall": 0.005269999999999499
+      },
+      "queries": 40,
+      "total_cpu": 0.6142440000000002
+    },
+    "EN1-W4": {
+      "counts": {
+        "glyph_passes": 0,
+        "nodes": 0,
+        "rounds": 0,
+        "tree_cells": 36720
+      },
+      "glyph_fraction": 0.0,
+      "outcomes": {
+        "KEYLESS": 40
+      },
+      "phase_cpu": {
+        "glyph_paths": 0,
+        "move": 0,
+        "reader_footprints": 0,
+        "relative_bridges": 0,
+        "site_crib_motion_reset_hall": 0
+      },
+      "queries": 40,
+      "total_cpu": 0.135239
+    },
+    "EN1-shuffle": {
+      "counts": {
+        "glyph_passes": 1302,
+        "nodes": 40,
+        "rounds": 45,
+        "tree_cells": 36720
+      },
+      "glyph_fraction": 0.1931807741073984,
+      "outcomes": {
+        "KEYLESS": 40
+      },
+      "phase_cpu": {
+        "glyph_paths": 0.12615399999999902,
+        "move": 0.0020880000000004,
+        "reader_footprints": 0.0009179999999999,
+        "relative_bridges": 0.012770000000000729,
+        "site_crib_motion_reset_hall": 0.0058540000000007015
+      },
+      "queries": 40,
+      "total_cpu": 0.653036
+    },
+    "FI1": {
+      "counts": {
+        "glyph_passes": 713,
+        "nodes": 40,
+        "rounds": 45,
+        "tree_cells": 36720
+      },
+      "glyph_fraction": 0.13455665609382989,
+      "outcomes": {
+        "KEYLESS": 40
+      },
+      "phase_cpu": {
+        "glyph_paths": 0.09124999999999901,
+        "move": 0.0010689999999967,
+        "reader_footprints": 0.000614,
+        "relative_bridges": 0.0034810000000019005,
+        "site_crib_motion_reset_hall": 0.004598999999999
+      },
+      "queries": 40,
+      "total_cpu": 0.678153
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-28T05:16:05.640+00:00"
+}
