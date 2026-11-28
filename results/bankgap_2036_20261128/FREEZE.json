@@ -1,0 +1,287 @@
+{
+  "step": 2036,
+  "version": "bg2036-v1",
+  "frozen_utc": "2026-11-28T20:42:43.037087+00:00",
+  "budget_awake_seconds": 9000,
+  "workers": 1,
+  "model": "83 circular sites, 27 separated readers (A\u2013Z plus space), one shared reset per sheet, unit advance after every read, only space then permutes 16 cards. Universal no doubles, all 83 glyphs used. Step 2034 opening/copy/word projection.",
+  "arms": {
+    "RANDOM": "Uniform separated sites with uniformly permuted readers.",
+    "AP2": "27 steps of 2 from a uniform offset, random assignment.",
+    "AP3": "27 steps of 3 from a uniform offset, random assignment.",
+    "BLOCK": "Three 9-site step-2 runs; minimum three-site advance between runs, uniform weak composition of spare gaps, uniform offset, random assignment.",
+    "SYM": "Uniform reflection center and 13 separated pairs, random assignment.",
+    "MISS": "Uniform separated set conditional on no signed distance d*, via exact circular counts and rank sampling, random assignment.",
+    "ORDER": "AP2 from uniform offset, a\u2013z then space along progression."
+  },
+  "cases": {
+    "count_per_arm": 8,
+    "per_language": 4,
+    "pilot_quarter_zero_index": 1,
+    "fresh_quarter_zero_index": 2,
+    "source_and_key_proposal_seeds_shared_across_arms_by_replicate": true,
+    "arm_bank_seeds_separate": true,
+    "bank_seed_note": "Every arm has its own independent bank stream and offset; sources, reset and space proposal streams are paired.",
+    "fresh_arms": "RANDOM plus each P-passing arm and MISS if D passes.",
+    "MISS_targets_in_en_then_fi_order": {
+      "pilot": [
+        11,
+        6,
+        4,
+        7,
+        5,
+        9,
+        8,
+        3
+      ],
+      "fresh": [
+        6,
+        10,
+        12,
+        9,
+        4,
+        11,
+        3,
+        8
+      ]
+    }
+  },
+  "seeds": {
+    "function": "First 16 SHA-256 bytes of bg2036-v1/<label>, big endian. Step 2011 source law uses the bg2036-v1 namespace and the same source label for each replicate across arms.",
+    "replicate_label": "<pilot|fresh>/<en|fi><index 1..4>",
+    "stream_suffixes": [
+      "bank/<arm>",
+      "reset",
+      "space_move",
+      "<arm>/glyph_shuffle",
+      "<arm>/clock_shuffle"
+    ]
+  },
+  "profile": {
+    "pair": "Within-body clocks t<u, test glyph equality; count only from the lowest body sharing the history through u. No deduplication of copy-window ties.",
+    "primary_actual_gaps": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "secondary_residues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "clock_sign": "Undisplaced reader difference r_t - r_u == u - t mod 83."
+  },
+  "controls": {
+    "glyph_shuffle": "Independently permute each body's multiset after its last opening fork cell, reject adjacency anywhere and retain exact counts and tree.",
+    "clock_shuffle": "Permute common clock labels within identical active-body/opening partition strata, fixing fork clocks. Use absolute new gaps, with unchanged row membership and glyphs. No adjacency conditioning."
+  },
+  "statistics": {
+    "baseline": "Pooled eight pilot RANDOM mean h(d), used unchanged for both batches and Eyes.",
+    "pearson": "Sum of squared deviations divided by per-gap baseline.",
+    "minimum": "Minimum of observed h(d) / baseline h(d) over d=2..20.",
+    "parity": "Absolute departure of even-gap share from RANDOM mean share.",
+    "mod3": "Total variation distance of mod-3 shares from RANDOM mean shares.",
+    "zero_bin": "Use denominator/expected value 0.5 only for baseline-zero bins.",
+    "zero_total": "Empty observed profile has zero parity and mod-3 imbalance.",
+    "pilot_self_centering": "Pilot RANDOM is used to estimate the common reference. Fresh RANDOM comparisons are out of sample."
+  },
+  "decisions": {
+    "bands": "Empirical inverse CDF at equal tails, inclusive. With eight rows the central 90% and 95% bands both span observed min to max.",
+    "P": "Per arm, at least one statistic has orientation-adjusted AUC >= 0.85, ties half, and all eight values of each matched control fall inside the corresponding RANDOM central 90% interval. Freeze passing statistic and direction in pilot. Fresh replication requires the same statistic/direction and control rule.",
+    "D": "MISS argmin of h(d)/baseline among d=2..12 (ties choose smallest d) is correct on >=6/8. Reapply in fresh MISS if it was admitted.",
+    "eye_placement": "On any Stage 1 pass, score once. Report rank counts by arm/batch and h gaps outside pooled RANDOM empirical 95% bands, pointwise.",
+    "favoured": "Same replicated P statistic/direction on both batches: Eye score in both arm central 90% bands and beyond both RANDOM 95% bands on the arm side.",
+    "excluded": "Same replicated P statistic/direction on both batches: Eye score within both RANDOM central 90% bands and beyond both arm 95% bands toward RANDOM. This only screens the sampled prior.",
+    "solver_handoff": "Only a favoured arm produces EXPLORATORY allowed bank families. D alone does not establish MISS presence or certify a site exclusion."
+  },
+  "known": [
+    {
+      "path": "results/tiesize_2034_20261128/generated/sheets/intake/intake-SEP16-en1.json",
+      "bytes": 17534,
+      "sha256": "eccc94825e949de082d2b07f0029676e620a6e024c572fd60b72d8f78be7e953"
+    },
+    {
+      "path": "results/tiesize_2034_20261128/generated/sheets/pilot/pilot-SEP16-fi1.json",
+      "bytes": 17520,
+      "sha256": "a3726660a645f270e19526758b9b9201084edc9b13eb32fa9f15866845b53a2e"
+    }
+  ],
+  "books": [
+    {
+      "bytes": 1070329,
+      "path": "generated/eyelike_1774/sources/pg1260.txt",
+      "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+    },
+    {
+      "bytes": 123345,
+      "path": "generated/eyelike_1774/sources/pg71242.txt",
+      "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+    }
+  ],
+  "public_metadata": [
+    {
+      "path": "results/schedprice_2027_20261128/TIES.json",
+      "bytes": 47898,
+      "sha256": "8f7f3d341f436587f433895201652e778c9a4f26e5ca2f4bfc859eac88487e0b"
+    },
+    {
+      "path": "results/windowlegal_2011_20261128/EYE_LAYOUT.json",
+      "bytes": 3571,
+      "sha256": "b018482832c43c8b1dc86f16e75f66bd61b5f300eb4a77c879308e75e429e6de"
+    },
+    {
+      "path": "results/cipheronly_2000_20261128/PROTOCOL.json",
+      "bytes": 13252,
+      "sha256": "3788fee3647f4e117c5fb607ead506533e6aa734ebf76512d4834f54ea905398"
+    },
+    {
+      "path": "results/windowlegal_2011_20261128/EYE_ACCESS.json",
+      "bytes": 624,
+      "sha256": "12d3a83a0bf31142554d8d03fd10a0671591eb7d4581155dd755684ac1069e2c"
+    },
+    {
+      "path": "results/schedprice_2027_20261128/EYE_ACCESS.json",
+      "bytes": 220,
+      "sha256": "2c7e097f8d431a510aa6265dfd2d07af0110f1a15acdf554e178fb8e4a0ed2ba"
+    }
+  ],
+  "code": [
+    {
+      "path": "scripts/bg2036_run.py",
+      "bytes": 22141,
+      "sha256": "2874eb01dfa9a1985d942b18023428861ceec76632205d6ac1dc79d986a84cbc"
+    },
+    {
+      "path": "scripts/bg2036_model.py",
+      "bytes": 10918,
+      "sha256": "6f9f604c5edb804b423e0124ac04c0eed008e27a4d03df43222782621106f03b"
+    },
+    {
+      "path": "scripts/bg2036_profile.py",
+      "bytes": 5223,
+      "sha256": "5043d6ed2b05b45a53c114427f5d4d7c16ee84a316a17555a1954f7789d0e359"
+    },
+    {
+      "path": "scripts/tz2034_model.py",
+      "bytes": 5803,
+      "sha256": "c0b16e0096a72042e1c2e23c462c9db179f618d87eb021d4bfc2ebe395d62f6e"
+    },
+    {
+      "path": "scripts/sp2027_model.py",
+      "bytes": 10352,
+      "sha256": "25b452f16d4fd7a3d59efe19988e412ac3ec56538f7fe1dcb1ffff914e3b4315"
+    },
+    {
+      "path": "scripts/wl2011_cases.py",
+      "bytes": 9945,
+      "sha256": "665b06194191bc0c4b87c6aaf1d7e2c9694e731d86b08840cf61369216bfc29f"
+    }
+  ],
+  "eye_commitment": {
+    "bytes": 22756,
+    "frozen_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+    "input_receipt": "results/newclass_1957_20261127/EYE_ACCESS.json",
+    "path": "data/derived/trigrams.csv",
+    "prior_commit": "9982ebdf2",
+    "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+  },
+  "prior_all_nine_facts": "Body lengths, opening tie tree, zero doubles, and 18 copy windows.",
+  "predeclared_unexamined_observation": "The joint within-body tie-deduplicated h(2..20) against Separator16 reader-bank practice arms, with mod-83 residues secondary.",
+  "eye_access": "Only after P passes for any arm or D passes. One body-glyph profile, no naming or fit."
+}
