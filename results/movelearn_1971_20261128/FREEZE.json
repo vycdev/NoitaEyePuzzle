@@ -1,0 +1,250 @@
+{
+  "branch_order": "Prefer a touched move row with at most eight destinations if it is no wider than the best reset-glyph domain. Use domain size, descending touch count, then source index to order rows, and diagonal then ascending destination within each row. Otherwise use sf1965-v1 reset and action branching. Complete remaining move rows at terminal paths.",
+  "case_cpu_seconds": 1200,
+  "checkpoint": {
+    "awake_clock": 1347764.033030416,
+    "elapsed_awake": 407.368,
+    "free_bytes": 112230400000,
+    "utc": "2026-11-28T00:14:12.372+00:00"
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "controls": {
+    "cpu_seconds": 600,
+    "kinds": [
+      "W4",
+      "L1249",
+      "shuffle",
+      "wrong"
+    ],
+    "per_kind": 2,
+    "rule": "Pass if all eight exhausted or reached their CPU cap with zero keys. Report caps distinctly. Keep the space schedule in the two wrong patterns."
+  },
+  "copy_window_clauses": false,
+  "distinct_opening_tree_cells": {
+    "12": {
+      "EN1": 39,
+      "FI1": 39
+    },
+    "18": {
+      "EN1": 69,
+      "FI1": 69
+    },
+    "24": {
+      "EN1": 107,
+      "FI1": 107
+    }
+  },
+  "encoding": "Partial shared injection, with demand-driven row branching and exact support bounds, keeps the 1965 glyph and reader propagation reusable.",
+  "executable": {
+    "bytes": 152472,
+    "path": "results/movelearn_1971_20261128/generated/ml1971-v1",
+    "sha256": "4099c78da05fcf663a0763f113963bee12ce15afe52623b2c7f79158231f7c48"
+  },
+  "files": [
+    {
+      "bytes": 64225,
+      "path": "scripts/ml1971_v1.cpp",
+      "sha256": "c8246f4654d66a8f5b2b3804600f71140b0609e11d7ab88fe16ab7c19ce2f4ac"
+    },
+    {
+      "bytes": 22648,
+      "path": "scripts/ml1971_run.py",
+      "sha256": "5e6633b31dc9e186aa33cacf72d0ca4aff74e00fcd318e3c67867b275b82750b"
+    },
+    {
+      "bytes": 12891,
+      "path": "scripts/ml1971_toys.py",
+      "sha256": "9f5630019522bac9232a62f699480d841e1d79344f5c850f4b007d4f191d2997"
+    },
+    {
+      "bytes": 192383,
+      "path": "results/joinlow_1966_20261128/PRACTICE_PACKETS.json",
+      "sha256": "23d3775a36857e023c7190b6de6680208e92c4506cc128d5dbd5ca2188e6d9bc"
+    },
+    {
+      "bytes": 4694,
+      "path": "results/joinlow_1966_20261128/SYMMETRY_TOYS.json",
+      "sha256": "9c514ef725a3f35a49f467d8b4b47d351e7b25cfacef48d208e09100be1401e6"
+    },
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 7998,
+      "path": "results/recoverafter_1941_20261127/PRACTICE_FREEZE.json",
+      "sha256": "3c78f65a49bd7a4c5c2d8001263b31d9a9f58a0a2e2dca71125b8b47b682cfcc"
+    },
+    {
+      "bytes": 23645,
+      "path": "results/sitehit_1950_20261127/STAGE0.json",
+      "sha256": "66d5954a04ad9cade365aef874e2acc20b6cb956b04fa7b51b3322cb28e84660"
+    },
+    {
+      "bytes": 180,
+      "path": "results/movelearn_1971_20261128/START.json",
+      "sha256": "1f046f90e5ad40a011d95e28028060e643952a861fe46473d2b889f08223023f"
+    },
+    {
+      "bytes": 1213,
+      "path": "results/movelearn_1971_20261128/STAGE0.json",
+      "sha256": "5e1f7abc0bebff6e95c3d7499475539cb99eb2b12a39b0aa60c490e2739e4dc6"
+    },
+    {
+      "bytes": 28235,
+      "path": "results/movelearn_1971_20261128/STAGE1.json",
+      "sha256": "1d324bed6bc39499e276f0fb86fc82e0d34c11b1b8636465b5d027e38e1084b0"
+    },
+    {
+      "bytes": 18016,
+      "path": "scripts/bc1958_run.py",
+      "sha256": "72a61802766ce079055485b080b4b0aa6d467b82cdc73958cca25685281391a3"
+    },
+    {
+      "bytes": 15215,
+      "path": "scripts/bi1954_run.py",
+      "sha256": "17859e2ea1dd71f6d04749156489e94f04827e08815aa913bebb4d6be0292db0"
+    },
+    {
+      "bytes": 18201,
+      "path": "scripts/sh1950_run.py",
+      "sha256": "e3ecd50cffaa73aed58f90d4b32b5540d77c14e349e0238fc071c9bb24d7b070"
+    },
+    {
+      "bytes": 5208,
+      "path": "scripts/jl1966_cases.py",
+      "sha256": "4a8e5731048c4754a860dd71cfc33a49820783687570e20a9113b90d375dd0c8"
+    },
+    {
+      "bytes": 20390,
+      "path": "scripts/sf1965_run.py",
+      "sha256": "55c128ff2573e457307288eb0a15bbf50654714d572dcde475449edf6e1e72c6"
+    },
+    {
+      "bytes": 7323,
+      "path": "scripts/sf1965_near.py",
+      "sha256": "7071ff9c87ec0c6618a0e0235af33bee67585aada371ea81997da0707b1b045e"
+    },
+    {
+      "bytes": 4930,
+      "path": "scripts/sf1965_fresh_1941.py",
+      "sha256": "61fcc845514172d8054cbc242b590f2adaf452a15cb6e018bfae9eeb138d3beb"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 2868,
+      "path": "scripts/ra1941_sources.py",
+      "sha256": "5fc4f46a56cb7dc90eeff15a44c8d3647328b97ee064b5b407ddfce3d1f970c5"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 11613,
+      "path": "results/sitehit_1950_20261127/generated/EN1-answer.json",
+      "sha256": "b4fad3f4db8888897b10af6c5e7dd159ae615db94d78fd86fa7654ae0dd4b994"
+    },
+    {
+      "bytes": 11588,
+      "path": "results/sitehit_1950_20261127/generated/FI1-answer.json",
+      "sha256": "78aa59da1b4101807076492e2784419624ad6f151616e8d0de580460da8ae9e1"
+    },
+    {
+      "bytes": 22504,
+      "path": "results/sitehit_1950_20261127/generated/EN1-plant.json",
+      "sha256": "6d1ac725714ff8338f0da8d56d7daa15f56c0e2340da703d846394920b3f8afe"
+    },
+    {
+      "bytes": 22447,
+      "path": "results/sitehit_1950_20261127/generated/FI1-plant.json",
+      "sha256": "2c3b3a06bdd1b7ad48073923633a667f7ea4ca20d6e4689d609e58dbabeb5b84"
+    },
+    {
+      "bytes": 452746,
+      "path": "results/sitehit_1950_20261127/generated/pg71463.txt",
+      "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+    },
+    {
+      "bytes": 41810,
+      "path": "results/sitehit_1950_20261127/generated/pg79786.txt",
+      "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+    },
+    {
+      "bytes": 67291,
+      "path": "results/sitehit_1950_20261127/generated/pg75321.txt",
+      "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+    },
+    {
+      "bytes": 153998,
+      "path": "results/sitehit_1950_20261127/generated/pg73321.txt",
+      "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+    }
+  ],
+  "fresh": {
+    "case_cpu_seconds": 1200,
+    "labels": [
+      "EN1",
+      "EN2",
+      "FI1",
+      "FI2"
+    ],
+    "required_reads": 3,
+    "rule": "Run only after control pass. Draw and push four new seed sets after freeze and before generation. Use step 1941 with step 1965's corrected repeat handling and one adjacency-matched shuffle per plant. Opened feasibility only.",
+    "shuffle_cpu_seconds": 600
+  },
+  "gauge": "space site 0 using step 1966 Stage 0 rotation; no key information supplied",
+  "key_limit": 0,
+  "ladder": [
+    24,
+    18,
+    12
+  ],
+  "ladder_rule": "K24 for both. Descend only while the previous rung reads both. Use the smallest rung with any read for the follow-ups. If neither K24 reads and both completed their CPU budgets or exhausted, run K24 M8 on both.",
+  "law": "Separator16",
+  "m8": "In the rotated gauge, supply only the eight nonidentity pull-row entries with smallest SHA-256 of ML1971/M8/{EN1 or FI1}/{entry index}. Branch counts and peak bound arrows include speculative branches. M8 earns no fully withheld read credit.",
+  "near": {
+    "counts_per_deck": {
+      "boundary": 1,
+      "fork-swap": 1,
+      "letter": 2,
+      "two-edit": 1
+    },
+    "cpu_seconds": 240,
+    "minimum_awake_left": 1800,
+    "rule": "Run at the lowest reading rung, if available, with the first eligible patterns in 1965's frozen order. Compare any key after one ordinary-letter renaming, preserving space. Treat a wrong-pattern key as a false read candidate."
+  },
+  "no_eye_run": true,
+  "propagation": "Glyph paths constrain arrows at forced spaces with a singleton input or output. Disjoint path endpoints require support hits. Perfect matching, support packing, and fixed points precede branching. Retain the exact 1965 crib graph wherever the motion map is initially complete. Use deterministic fragments for reader footprints.",
+  "rank_scores": "All zero; no language ranking.",
+  "read_rule": "Select the first legal representative. Require >=98% agreement after one bijection of uncribbed letters, retaining space and opening classes. Independently replay all witnesses and the selected aligned witness on all nine messages. Count plaintext replay classes up to uncribbed renaming, with a lower bound when capped.",
+  "solver": "ml1971-v1",
+  "supplied": [],
+  "workers": 2
+}
