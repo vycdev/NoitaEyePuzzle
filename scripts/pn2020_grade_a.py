@@ -4,7 +4,7 @@ import argparse
 from itertools import chain
 
 from pn2020_runtime import LANE1, OUT, ROOT, SB, WORK, awake, checkpoint, co, hard_deadline
-from pn2020_runtime import pin, read, verify
+from pn2020_runtime import pin, read, verify, write
 import pn2020_run as runner
 from pn2020_sheets import ORDER, frozen
 from dr2012_model import SPACE, encrypt, legal, make_key, replay, trace
@@ -114,7 +114,9 @@ def archive_check():
 
 def reopen(label, plan, commit):
     grade = OUT / f"{label}.json"
-    if (OUT / f"{label}_INITIAL_GRADE.json").exists():
+    certificate = OUT / f"{label}_REPLAY_CERTIFICATE.json"
+    if certificate.exists():
+        verify(read(certificate)["grade"], grade)
         return read(grade)
     packets = read(OUT / f"{label}_PACKETS.json")["cases"]
     seal = runner.load_seal(label, packets)
@@ -122,11 +124,15 @@ def reopen(label, plan, commit):
     paths = {tag: ROOT / case["input"]["path"] for tag, case in seal.items()}
     for tag, case in cases.items():
         assert digest(case) == seal[tag]["answer_commitment_sha256"]
-    original = read(grade)
-    runner.write_once(OUT / f"{label}_INITIAL_GRADE.json", original)
+    initial = OUT / f"{label}_INITIAL_GRADE.json"
+    if not initial.exists():
+        runner.write_once(initial, read(grade))
     runner.a_grade = pattern_grade
     depth = plan["A"]["pattern_cells_per_body"] if label == "A" else plan["optional"]["pattern_cells_per_body"]
-    return runner.grade(label, cases, paths, seal, plan["A"]["cpu_seconds"], depth, commit)
+    result = runner.grade(label, cases, paths, seal, plan["A"]["cpu_seconds"], depth, commit)
+    write(certificate, dict(initial_grade=pin(initial), grade=pin(grade),
+                            sealed_outputs=pin(OUT / f"{label}_SEAL.json")))
+    return result
 
 
 def finish():
