@@ -1,0 +1,55 @@
+{
+  "awake_seconds": 5388.536,
+  "dependencies": "clang++ C++20, Python 3.12, source pins in RULE.json",
+  "exact_coverage_cut_checks": 8,
+  "location": "generated/",
+  "pack_encoding": "macOS little-endian uint64 indexes and plain-text sheet",
+  "packs": {
+    "eyes-k12": {
+      "files": {
+        "index.0": {
+          "sha256": "9804534069b7edaa98ce52c59e8365f8fa7bd12e4b0d308356b51cced6af4dcc",
+          "size": 202595824
+        },
+        "index.1": {
+          "sha256": "4a2538a4f0f1021319b6b2e67da39173d2f639651b9567073439df68f285a43d",
+          "size": 202595824
+        },
+        "ranked.json": {
+          "sha256": "05be4677e66a2a9e2a5659506304db1b8f79a9751c363f03babe58012ffb73fa",
+          "size": 9918173
+        },
+        "sheet.wire": {
+          "sha256": "ad4af7df48b08e7e1bfc6cc82031e8c20da3c804e352d9befe82b6508e407e18",
+          "size": 22185
+        }
+      },
+      "regeneration": "~/eyeloop/venv/bin/python -B scripts/op1975_repack.py eyes 12 --awake-seconds 2200"
+    },
+    "eyes-k9": {
+      "files": {
+        "index.0": {
+          "sha256": "803df011d1807da7fb0c46b8e622c573f763eb3bbb692d25f6cb99eff27cd9c4",
+          "size": 201424
+        },
+        "index.1": {
+          "sha256": "4e98054acedd49f8ff7695af0dcd514eac01cb8a1315e1e64a3cf3704e168cfc",
+          "size": 201424
+        },
+        "ranked.json": {
+          "sha256": "628ca435ebcae4f40fe1b31abd1fa51aa73be9170b0f61fe68ce0011ddd8b376",
+          "size": 1646246
+        },
+        "sheet.wire": {
+          "sha256": "9e20ab7d5c0de05ff5d6f369d503ef9c59aba9699b2754b8a19c8b169e7a12f1",
+          "size": 7972
+        }
+      },
+      "regeneration": "~/eyeloop/venv/bin/python -B scripts/op1975_repack.py eyes 9 --awake-seconds 120"
+    }
+  },
+  "replay_depth": 9,
+  "replay_pack_identical": true,
+  "status": "VERIFIED",
+  "utc": "2026-11-28T02:07:29.567+00:00"
+}

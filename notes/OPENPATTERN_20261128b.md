@@ -1,0 +1,35 @@
+# Full opening patterns under Separator16 · Step 1975
+
+**A 12-cell Eye attempt guessing one full pattern at a time does not fit 48 hours on two workers.** Exactly **3,919,466,032,744,759,003,033,747,102,251,947** unnamed patterns survive the frozen conditions at 12 cells, **1.511e26 times** the 25,938,578 space-only schedules. At nine cells, **522,657,754,345,046,437** survive, **2.076e13 times** the space-only count from a same-depth replay of the step 1967 rule. No readable text appeared. [Exact counts](../results/openpattern_1975_20261128/STAGE3.json) · [Nine-cell replay](../results/openpattern_1975_20261128/PORTFOLIO_CHECK.json)
+
+| Sheet and prior | Prior kept | Guesses for 50% / 90% | Multiple of space-only guesses |
+| --- | ---: | ---: | ---: |
+| Eyes 12, English | 14.192% | 4.702e30 / 9.146e31 | 5.869e25 / 1.070e26 |
+| Eyes 12, Finnish | 5.583% | 1.768e31 / 1.587e32 | 4.883e27 / 3.562e27 |
+| Eyes 9, English | 26.246% | 1.338e15 / 2.515e16 | 3.423e12 / 9.213e12 |
+| Eyes 9, Finnish | 15.331% | 1.824e16 / 1.306e17 | 3.041e14 / 3.140e14 |
+| Median plant 12, English | 5.401% | 1.486e30 / 3.103e31 | 2.361e25 / 4.303e25 |
+| Median plant 12, Finnish | 3.407% | 5.849e30 / 6.052e31 | 1.555e27 / 1.417e27 |
+
+Prior kept is relative to the word-constrained prefix tree before the four glyph and coordinate conditions. The ranking combines step 1967’s word-length costs with letter repeats calibrated on the same public English and Finnish Kalevala editions. The 50% and 90% thresholds refer to retained prior weight. The count leaves simultaneous placement across several components and feasibility under one shared move unresolved. [Rule](../results/openpattern_1975_20261128/RULE.json) · [Proof audit](../results/openpattern_1975_20261128/PROOF_AUDIT.md)
+
+## Solver budget
+
+The **sf1965-v1** 12-cell rung supplied the move and named openings. It exhausted 18 of 20 near misses in 623.073 CPU seconds including two caps, or **104.001 rejections per CPU hour**. Median exhaustion took **0.07366 CPU seconds**. The long job permits 96 CPU hours, enough for **9,984** rejections at the measured throughput or **4,691,986** if every guess costs the median. The move-withheld **jc1966-v2** has no 12-cell rate. All rows below use the move-supplied 12-cell reference, including the nine-cell projections. [Timing receipt](../results/spacefree_1965_20261127/NEAR.json) · [Move-withheld rung](../results/joinlow_1966_20261128/K24_v2.json)
+
+| Sheet and prior | CPU hours at measured throughput, 50% / 90% | CPU hours at median cost, 50% / 90% | CPU seconds per guess needed, 50% / 90% |
+| --- | ---: | ---: | ---: |
+| Eyes 12, English | 4.521e28 / 8.794e29 | 9.620e25 / 1.871e27 | 7.350e-26 / 3.779e-27 |
+| Eyes 12, Finnish | 1.700e29 / 1.526e30 | 3.618e26 / 3.248e27 | 1.955e-26 / 2.177e-27 |
+| Eyes 9, English | 1.287e13 / 2.418e14 | 2.738e10 / 5.146e11 | 2.582e-10 / 1.374e-11 |
+| Eyes 9, Finnish | 1.754e14 / 1.256e15 | 3.733e11 / 2.673e12 | 1.894e-11 / 2.646e-12 |
+| Median plant 12, English | 1.429e28 / 2.984e29 | 3.040e25 / 6.349e26 | 2.326e-25 / 1.114e-26 |
+| Median plant 12, Finnish | 5.624e28 / 5.819e29 | 1.197e26 / 1.238e27 | 5.909e-26 / 5.711e-27 |
+
+## Validation and delivery
+
+The intake matched 25,938,578 schedules, English **80,120 / 854,863**, Finnish **3,621 / 44,559**, and the old toy’s **5,463 / 5,211** disagreement. The origin fix restored 5,211 on that toy. A fresh witness exposed two incompatible translations accepted together. Both fixes implement the existing proof. The final battery matched every survivor list, rank and coverage threshold on **25/25** toys, with eight dedicated space-stress sheets and all planted patterns retained. [Intake](../results/openpattern_1975_20261128/STAGE0.json) · [Toys](../results/openpattern_1975_20261128/STAGE1.json)
+
+All **8/8** Separator16 plants retained their true patterns. Seven counted exactly at 12 cells. FI3 hit its 285-second cap, counted **1.617e28** patterns at 11 cells and has a **9.089e34** upper bound at 12. Its partial 12-cell count already exceeds both middle plants. The survivor-count midpoint is **2.587e33**. The tables use the lower-middle plant, EN2, with **2.529e33** survivors and planted English/Finnish ranks **5.219e29 / 1.172e33**. W4 reached nine cells on all four sheets. L1249 reached 12 on three sheets and 11 on one. The receipts include every available rank and threshold and each capped bound. [Pilot](../results/openpattern_1975_20261128/STAGE2.json) · [Median](../results/openpattern_1975_20261128/PILOT_MEDIAN.json)
+
+The first Eye precheck stopped on numbering differences between 12-cell labels and truncated 24-cell labels. The resumed count used the committed canonical labels from the same pinned input, relabeled at each depth. The 12-cell census took **226.25 awake seconds**. The ranked stream returned both checked plants at their reported ranks, with 269 and 256 forced cross-body pairs. The nine-cell Eye handoff regenerated byte-for-byte. [Intake correction](../results/openpattern_1975_20261128/RULE_AMENDMENT.json) · [Handoff](../results/openpattern_1975_20261128/HANDOFF_MANIFEST.json) · [Reproduction](../results/openpattern_1975_20261128/REPRODUCE.md)
