@@ -17,6 +17,109 @@ The next test should start the search at the end of each supplied clue before tr
 | 2026-11-28 | 2002 | jc1966-v2 asymmetric packets | Separator16, nothing supplied | nine messages 29 | 3/4 development reads. Fresh gated. | 900 CPU s per case, two workers. |
 | 2026-11-28 | 2002 | jc1966-v2 asymmetric packets | Separator16, nothing supplied | one message 136, eight messages 24 | 1/1 diagnostic read. Fresh gated. | 900 CPU s, one worker. [Tracked rows](../results/asymcrib_2002_20261128/TRACKED_ROWS.json) |
 
+<!-- Folded in step 2005 · notes/pending/step2003_IDEAS_ROWS.md · bf89d648ef4ec9e9d17ee7a6aafe4d58218d389f7f8b92243b1fa2a58e138ef4 -->
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2003 DECKREPAIR | 1 | Crib-free Separator16 search can repair a perturbed starting deck using first-space constraints and reader-bank refits. | Verify eight known-key sheets. Run two English shuffles and two Finnish W4 controls, then the same four held-out plants from 16 and four transpositions at 900 CPU seconds each. | **NOTHING.** Controls gave 0/4 exact replays. Both rungs gave 0/4 reads, with 742–766 best coverage at k=16 and 745–751 at k=4. The initializer corrected zero positions on all eight starts. The basin rule closed k=40 and the withheld-deck-and-advance stage. [Report](DECKREPAIR_20261128.md) |
+
+| Date | Step | Reader | Known letters | Deepest condition with a read | Budget |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-11-28 | 2003 | dr2003-v1, Separator16 | 0 | None. Four transpositions 0/4, 16 transpositions 0/4, deck and advance withheld gated. | 900 CPU s/case, 10,800.004 CPU s total. [Tracked number](../results/deckrepair_2003_20261128/TRACKED_ROW.json) |
+
+The search read none of the four synthetic sheets from a 16-swap starting deck or from a four-swap starting deck, and the matched controls produced no exact replay. The opening-based initializer corrected no cards, and the test stopped before hiding the starting deck completely.
+
+<!-- Folded in step 2005 · notes/pending/step2004_IDEAS_ROWS.md · 8e733f6ff88a3d9768a62060b129fb019174138e0db9befaf5419a6af55aac91 -->
+
+# Step 2004 · Tier 1 handoff
+
+The 24-cell reader recovered all four practice texts after one evaluator renaming when given the exact space support. The language score had no way to rank the 400 tested near or distant wrong support guesses because none admitted even a crib-only key, so the withheld-support and fresh searches stayed gated.
+
+| Idea | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2004 completion oracle | 1 | A guessed space support can be completed against a crib and graded across every body. | Replay one archived su1981-v1 witness, enumerate 24 toy support guesses and verify two full-size support-supplied reads. | **PASS.** 14 full-body and 27 crib-only key classes matched. Archived read 0.047642 CPU s and new oracle reads 0.073203 and 0.061181 CPU s. [Oracle](../results/lmsupport_2004_20261128/STAGE0.json) |
+| 2004 support language score | 1 | Whole-body letter scores improve as a guessed support moves toward the planted support. | Score 720 K24 calls at overlaps 0, 4, 8, 12, 14 and 16 across two English and two Finnish plants plus matched W4 and shuffle controls. | **NOTHING.** 0/4 gradients. All 400 wrong plant guesses and all 120 W4 calls exhausted crib-keyless. Shuffle scored 3/20 at 14 and 20/20 at 16, with zero full keys. All 80 true-support calls replayed. Median 0.005316 CPU s. Guided and fresh stages gated. [Report](LMSUPPORT_20261128.md) |
+
+| Date | Step | Solver and family version | Pattern cells per message | Development and fresh result | Budget |
+| --- | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2004 | ls2004-v1, Separator16 m=16 | 24 | 0/4 plant score gradients, 4/4 supplied-support replays, withheld-support development and fresh gated | 720 calls, 10.23248 CPU s, two workers. Guided allocation 1,800 CPU s per case. |
+
+[Tracked row](../results/lmsupport_2004_20261128/TRACKED_ROW.json)
+
+<!-- Folded in step 2005 · notes/pending/step2006_IDEAS_ROWS.md · 44535d92422aa00568795289cf45c49b046e8a86f4b79f6e981aae950733fd0d -->
+
+# Step 2006 · Tier 1 handoff
+
+The coincidence search failed to rebuild any practice deck closely enough to try reading it. 3 of the four practice sheets beat the stronger optimized control, and no readable text appeared.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2006 advance and scoring oracle | 1 | Conjugating the coordinates removes the positive advance, and undisturbed glyph phases can identify the reset deck. | Exact frame and physical replay, transposition perturbations, and two coincidence objectives on eight known-key sheets. | **Gauge proved, objective oracle missed.** 1,910 toy replays, eight full-size sheets, and 72 distance checks passed. True capped scores were 59.8–69.7% of the best measured scores. [Oracle](../results/deckchain_2006_20261128/STAGE0.json) |
+| 2006 language-free deck pilot | 1 | Weighted phase coincidences recover a close enough starting deck without a crib or letter model. | Freeze and push dc2006-v1. Compare 300-CPU-second fits on four held-out plants and two matched controls, then apply the 16-transposition gate. | **NOTHING for this search.** 0/4 qualified, planted scores 2,827,980, 2,835,693, 2,859,240, 2,942,447, controls 2,795,685, 2,828,767, distances 73, 71, 67, 69. 1797.049 CPU s. [Report](DECKCHAIN_20261128.md) |
+
+| Date | Step | Solver and family | Known letters and supplied key | Chained reads | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2006 | dc2006-v1 + dr2003-v1 (gated), Separator16 | 0, deck and advance withheld | 0/4 observed, 0 reader attempts | 300 CPU s for deck search, 900 CPU s for reader per sheet, two workers. [Tracked row](../results/deckchain_2006_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 2005 · notes/pending/step2007_IDEAS_ROWS.md · effa3ad9c8f2aea3c423b9d0b461af06574b4fb755a9241f24bea22b383958df -->
+
+# Step 2007 · Separator16 starting deck from repeated windows
+
+A one-swap wrong deck outscored the planted deck on one practice sheet and tied it on three others even with the move and space times supplied. The remaining four proofs timed out, so the run stopped before the withheld search or reader and produced no new readable text.
+
+| Idea | Tier | Expected observation | Test | Outcome |
+|---|---|---|---|---|
+| 2007 window-map deck recovery | 1 | Repeated glyph relabellings favor the planted starting deck under the exact Separator16 entrance maps. | Freeze distinct-arrow scoring and shared-prefix space decisions. Replay the prior reader and detector. Check eight fresh known-key sheets, all 144 planted window maps, and all 3,403 single transpositions per sheet. | **NOTHING at the objective gate.** 0/8 certified, one strictly better wrong deck, three replay-incompatible ties, four proof caps. Ceiling, withheld controls and reader stayed gated. [Report](WINDOWDECK_20261128.md) |
+
+| Date | Step | Solver and family | Known letters | Result | Budget |
+|---|---:|---|---:|---|---|
+| 2026-11-28 | 2007 | wd2007-v1, Separator16 with exactly 16 moved sites, dr2003-v1 at baa324048 gated | 0 for the intended crib-free run | OBJECTIVE_ORACLE_MISS, 0/8 certified. Four dev sheets generated and detected only. No withheld distances, optimized control scores or chained reads. | 220.289 CPU s for Stage 0. Gated caps of 120, 450 and 900 CPU s per sheet, two-worker limit. [Oracle](../results/windowdeck_2007_20261128/STAGE0.json) |
+
+<!-- Folded in step 2005 · notes/pending/step2008_IDEAS_ROWS.md · d4706fe2b638b862688b296107f76a4a37aceb949431786baaf0af73d32fb351 -->
+
+# Step 2008 · Tier 1 handoff
+
+Requiring one shared reader bank rejected all four archived wrong decks and certified the true deck on all eight fresh neighborhood tests. Three practice decks came within 16 swaps with the move and early space times supplied, and withholding those clues left all four at least 69 swaps away with no new readable text.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2008 shared-bank objective | 1 | One legal reader table across a whole sheet resolves the wrong decks tied by independent window votes. | Replay four archived witnesses. With the move and space times supplied, check all single and double transpositions and eight hot starts on each fresh sheet. | **Practice oracle passed 8/8.** All four archived witnesses and all 45,600,200 fresh neighbors were illegal. 2.05 ms median CPU per archived deck evaluation and 490.93 CPU s for the fresh oracle. [Oracle](../results/windowbank_2008_20261128/STAGE1.json) |
+| 2008 shared-bank power and withheld search | 1 | The shared table and windows can recover a deck within the reader's proposed 16-swap range. | Supply the move and pre-window space decisions on 2 EN and 2 FI sheets, then withhold all key fields on those sheets and two matched controls. | **NOTHING for the withheld search.** Pilot distances 28/0/2/2 with one legal replay. Withheld distances 71/71/70/69. All four plants and both controls scored −1 without a legal replay. Reader gated. [Report](WINDOWBANK_20261128.md) |
+
+| Date | Step | Solver and family | Known letters and supplied key | Result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2008 | wb2008-v1, Separator16 unit advance, shared 27-site bank | Zero named letter identities. Oracle supplied the move and all space flags. Pilot supplied the move and 279/548/472/407 flags. Withheld supplied neither. | Oracle 8/8, pilot 3/4 within 16 swaps with 1/4 legal, withheld 0/4 qualify with 0/2 legal controls, chained reader 0 attempts. | Per sheet 60 CPU s oracle hot search, 150 s pilot, 450 s withheld and 900 s gated reader. Two workers. [Tracked row](../results/windowbank_2008_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 2005 · notes/pending/step2009_IDEAS_ROWS.md · 814d309097e955cc1bd8965d729a6b19467fde15862bf953852165292f171a8a -->
+
+# Step 2009 · Tier 1 handoff
+
+Zero doubles were 15.24 times as likely with separated readers and a safe space move as with unrestricted readers, and only 1.045 times as likely as with separated readers alone. Both joins read three of four synthetic sheets at 30 pattern cells, and the 1.473× speedup fell short of the gate for trying 24 cells.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2009 zero doubles | 1 | Separated readers and a space card sent outside the bank make zero doubles more common. | Replay fact 79, measure three priors on held-out prose, and exhaust 16 toy key sets. | **Measured.** 1,600/1,600 with both clauses, 1,531/1,600 with separated readers alone, and 105/1,600 unrestricted. All toy keys and replay classes agreed. [Likelihood](../results/noadjjoin_2009_20261128/LIKELIHOOD.json) |
+| 2009 paired join | 1 | Posting those clauses helps the join read shorter patterns. | Compare A and B on four zero-double sheets at 30 cells and check W4 and glyph-shuffle controls. | **NOTHING under the frozen gate.** Both arms read 3/4 exactly up to renaming. Median speedup 1.473× against 1.50×. Four controls proved keyless. The 24-cell and fresh panels stayed closed. [Report](NOADJJOIN_20261128.md) |
+
+| Date | Step | Solver and version | Known cells | Result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2009 | jc1966-v2 seed 0 and nj2009-v1 | 30 pattern cells per message, zero named letters or supplied key components | A 3/4 and B 3/4, all 1,027/1,027 after renaming. B controls 4/4 keyless. | 300 CPU s per trial, two workers. |
+| 2026-11-28 | 2009 | jc1966-v2 seed 0 and nj2009-v1 | 24 pattern cells per message | Both arms and fresh panel gated at 30 cells. | 900 CPU s planned per trial, 0 used. [Tracked rows](../results/noadjjoin_2009_20261128/TRACKED_ROWS.json) |
+
+<!-- Folded in step 2005 · notes/pending/step2010_IDEAS_ROWS.md · d09448ed6992f644eefb0c60eeefe5e04f7b4571bca3003aa73f201ef1584be1 -->
+
+# Step 2010 · Tier 1 handoff
+
+The 20-second sweep ruled out 67 of 165 wrong move sizes, and all five true sizes survived. Every deck missed the refutation threshold, so the fresh plants and both controls had zero attempts.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2010 size-blind refutation | 1 | Quickly ruling out wrong move sizes makes the size-blind reader cost about one known-size run. | Try each exact support size 2–35 on five practice decks with 36 pattern cells per message. Replay-check each key. | **NOTHING for the cheap sweep.** 67/165 wrong sizes proved keyless, 98 capped, zero found keys. 0/5 decks reached 28 refutations. One true size reproduced the archived Finnish text and re-encrypted all nine messages. Four true sizes capped. [Report](SIZEREFUTE_20261128.md) |
+
+| Date | Step | Solver and version | Family version | Known cells and supplied key | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2010 | `ws1993-v1` with `jc1966-v2` exact-support builder and `sr2010` profile wrapper | Separator, move size withheld across 2–35 | 36 pattern cells per message, 215 distinct opening-tree cells, zero named letters and zero supplied key components | 9/13/20/11/14 of 33 wrong sizes proved keyless on English 11, English 21, Finnish 21, Finnish 11 and English 16. 0/5 qualified. True size 1 key and 4 caps. 0 plants and 0 controls attempted in the fresh panel. | 20 CPU s per size, 2,584.43 CPU s for all 170 trials, at most two workers. 2,400 CPU s per fresh sheet planned, gate closed. [Tracked row](../results/sizerefute_2010_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 1999
 
 The original reader recovered all four new English practice decks and all four new Finnish decks within 900 seconds per deck.
