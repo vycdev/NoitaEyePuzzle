@@ -1,0 +1,205 @@
+{
+  "archive": {
+    "bytes": 186557,
+    "path": "results/spaces12_1992_20261128/TOY_ORACLE.json",
+    "sha256": "ab4f04647e24ca2fcaaeb3df6bcae4d3d163f1a4d2caa261df8f455f2b52fa46"
+  },
+  "build": {
+    "binary": {
+      "bytes": 173832,
+      "path": "results/spaceorder_1997_20261128/generated/so1997-v1",
+      "sha256": "607e646ae3ebcf1b42cc2d384bf567f6cdba8af6b71ee1a53206b81a3ab78a1d"
+    },
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "flags": [
+      "-std=c++20",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "header": {
+      "bytes": 8063,
+      "path": "results/spaceorder_1997_20261128/generated/build/ss1992_paths.hpp",
+      "sha256": "c05f1bd688639171ce5c0ccef7de5aefd8f59b5707cf600f9846648dc4ce2f33"
+    },
+    "patch": {
+      "bytes": 13309,
+      "path": "scripts/so1997_order.patch",
+      "sha256": "c34ddcd5237ced61898e9ad771e564eedc022841695cdd7f09729fe5df5cac67"
+    },
+    "source": {
+      "bytes": 76964,
+      "path": "results/spaceorder_1997_20261128/generated/build/order.cpp",
+      "sha256": "df791679ff6e04a0eac95a53fada0546905a9e603bb61fc8ef2413d5311d4224"
+    }
+  },
+  "checkpoint": {
+    "awake": 1375893.88677525,
+    "elapsed_awake": 1084.359,
+    "free_bytes": 117145600000,
+    "utc": "2026-11-28T08:03:02.364+00:00"
+  },
+  "checks": {
+    "LDS": {
+      "cases": 204,
+      "duplicate_witnesses": 0,
+      "keys": 88487,
+      "nodes": 910806,
+      "positive_lds_bound": 72,
+      "replay_classes": 88027,
+      "restarts": 0
+    },
+    "Luby": {
+      "cases": 204,
+      "duplicate_witnesses": 879465,
+      "keys": 88487,
+      "nodes": 1926145,
+      "positive_lds_bound": 0,
+      "replay_classes": 88027,
+      "restarts": 3594
+    },
+    "baseline": {
+      "cases": 204,
+      "keys": 88487,
+      "nodes": 181505,
+      "replay_classes": 88027
+    },
+    "random": {
+      "cases": 204,
+      "duplicate_witnesses": 0,
+      "keys": 88487,
+      "nodes": 181505,
+      "positive_lds_bound": 0,
+      "replay_classes": 88027,
+      "restarts": 0
+    },
+    "seed0": {
+      "cases": 204,
+      "duplicate_witnesses": 0,
+      "keys": 88487,
+      "nodes": 181505,
+      "positive_lds_bound": 0,
+      "replay_classes": 88027,
+      "restarts": 0
+    }
+  },
+  "deterministic_node_ceiling": {
+    "LDS": {
+      "cap_reason": "NODE",
+      "nodes": 1
+    },
+    "Luby": {
+      "cap_reason": "NODE",
+      "nodes": 1
+    }
+  },
+  "forced_site_checks": [
+    {
+      "keys": 9,
+      "sites": 11,
+      "trial": 0
+    },
+    {
+      "keys": 1,
+      "sites": 12,
+      "trial": 1
+    },
+    {
+      "keys": 8,
+      "sites": 13,
+      "trial": 2
+    },
+    {
+      "keys": 1,
+      "sites": 14,
+      "trial": 3
+    },
+    {
+      "keys": 1,
+      "sites": 15,
+      "trial": 4
+    },
+    {
+      "keys": 3,
+      "sites": 16,
+      "trial": 5
+    },
+    {
+      "keys": 1,
+      "sites": 17,
+      "trial": 6
+    },
+    {
+      "keys": 1,
+      "sites": 11,
+      "trial": 7
+    }
+  ],
+  "forced_totals": {
+    "LDS": {
+      "cases": 109,
+      "duplicate_witnesses": 0,
+      "keys": 25,
+      "nodes": 66,
+      "positive_lds_bound": 2,
+      "replay_classes": 25,
+      "restarts": 0
+    },
+    "Luby": {
+      "cases": 109,
+      "duplicate_witnesses": 0,
+      "keys": 25,
+      "nodes": 60,
+      "positive_lds_bound": 0,
+      "replay_classes": 25,
+      "restarts": 0
+    },
+    "baseline": {
+      "cases": 109,
+      "keys": 25,
+      "nodes": 60,
+      "replay_classes": 25
+    },
+    "random": {
+      "cases": 109,
+      "duplicate_witnesses": 0,
+      "keys": 25,
+      "nodes": 60,
+      "positive_lds_bound": 0,
+      "replay_classes": 25,
+      "restarts": 0
+    },
+    "seed0": {
+      "cases": 109,
+      "duplicate_witnesses": 0,
+      "keys": 25,
+      "nodes": 60,
+      "positive_lds_bound": 0,
+      "replay_classes": 25,
+      "restarts": 0
+    }
+  },
+  "options": {
+    "LDS": [
+      "lds"
+    ],
+    "Luby": [
+      "random",
+      "19971128",
+      "128"
+    ],
+    "random": [
+      "random",
+      "19971128",
+      "0"
+    ],
+    "seed0": [
+      "random",
+      "0",
+      "0"
+    ]
+  },
+  "seed_zero_byte_identical": true,
+  "status": "PASS"
+}

@@ -1,0 +1,300 @@
+--- trace.cpp
++++ order.cpp
+@@ -20,6 +20,7 @@
+ #include <string>
+ #include <tuple>
+ #include <unordered_map>
++#include <unordered_set>
+ #include <utility>
+ #include <vector>
+ #ifdef __APPLE__
+@@ -149,6 +150,25 @@
+     uint64_t node = 0;
+ };
+ 
++enum class Schedule { Dfs, Lds, Random };
++
++struct SearchOrder {
++    Schedule schedule = Schedule::Dfs;
++    uint64_t seed = 0, restart_unit = 0;
++    bool root_only = false;
++    uint64_t node_cap = 0;
++};
++
++// One-based Luby sequence: 1, 1, 2, 1, 1, 2, 4, ...
++uint64_t luby(uint64_t index) {
++    for (;;) {
++        const uint64_t block = std::bit_floor(index + 1);
++        if (index == block - 1)
++            return block / 2;
++        index -= block - 1;
++    }
++}
++
+ struct Branch {
+     const char* kind;
+     uint64_t point;
+@@ -235,9 +255,10 @@
+ class Solver {
+ public:
+     Solver(std::istream& in, std::ostream& output, double cpu_cap, double deadline,
+-           uint64_t key_limit, std::ostream& progress, bool scan_root)
++           uint64_t key_limit, std::ostream& progress, SearchOrder ordering)
+         : out(output), log(progress), cap(cpu_cap), stop_at(deadline),
+-          max_mechanics(key_limit), start_cpu(cpu()), start_awake(awake()), root_only(scan_root) {
++          max_mechanics(key_limit), start_cpu(cpu()), start_awake(awake()),
++          order(ordering), root_only(order.root_only), rng(order.seed) {
+         int messages;
+         in >> n >> a >> width >> messages;
+         if (!in || n < 3 || n > Cards || a < 2 || a > Letters || 2 * a > n ||
+@@ -370,7 +391,35 @@
+     void run() {
+         if (!static_impossible) {
+             space_unresolved = initial.names[a - 1];
+-            search(std::make_unique<State>(initial), 0);
++            if (order.schedule == Schedule::Lds) {
++                // Each leaf belongs to exactly one discrepancy layer.
++                do {
++                    lds_deferred = 0;
++                    search(std::make_unique<State>(initial), 0, 0, 0);
++                    if (interrupted || limited || !lds_deferred)
++                        break;
++                    log_iteration("lds_layer", lds_bound, nodes - iteration_start);
++                    iteration_start = nodes;
++                    ++lds_bound;
++                } while (true);
++            } else {
++                do {
++                    restart_pending = false;
++                    iteration_start = nodes;
++                    if (order.restart_unit) {
++                        const uint64_t factor = luby(restarts + 1);
++                        attempt_budget = factor > std::numeric_limits<uint64_t>::max() / order.restart_unit
++                            ? std::numeric_limits<uint64_t>::max() : factor * order.restart_unit;
++                        // Seed zero restores the old ordering only when restarts are disabled.
++                        rng.seed(order.seed + 0x9e3779b97f4a7c15ULL * restarts);
++                    }
++                    search(std::make_unique<State>(initial), 0, 0, 0);
++                    if (!restart_pending || interrupted || limited)
++                        break;
++                    log_iteration("luby_restart", restarts, nodes - iteration_start);
++                    ++restarts;
++                } while (true);
++            }
+             if (!interrupted && !limited && !root_only)
+                 space_unresolved = 0;
+         }
+@@ -457,6 +506,24 @@
+             array_json(row, values(frame.pending));
+             row << '}';
+         }
++        row << "],\"schedule\":\"" << (order.schedule == Schedule::Lds ? "lds" :
++                                             order.schedule == Schedule::Random ? "random" : "dfs")
++            << "\",\"lds_bound\":" << lds_bound
++            << ",\"lds_deferred_this_layer\":" << lds_deferred
++            << ",\"cap_discrepancy\":" << cap_discrepancy
++            << ",\"restarts_completed\":" << restarts
++            << ",\"nodes_in_active_iteration\":" << nodes - iteration_start
++            << ",\"active_restart_node_budget\":" << attempt_budget
++            << ",\"restart_duplicate_witnesses\":" << duplicate_witnesses
++            << ",\"first_action_visits\":[";
++        bool comma = false;
++        for (const auto& [event, visits] : first_actions) {
++            if (comma)
++                row << ',';
++            comma = true;
++            row << "{\"event\":" << event << ",\"ordinary\":" << visits[0]
++                << ",\"space\":" << visits[1] << '}';
++        }
+         row << "]}\n";
+     }
+ 
+@@ -466,7 +533,15 @@
+     const double cap, stop_at;
+     const uint64_t max_mechanics;
+     const double start_cpu, start_awake;
++    const SearchOrder order;
+     const bool root_only;
++    std::mt19937_64 rng;
++    int lds_bound = 0, current_discrepancy = 0, cap_discrepancy = -1;
++    uint64_t lds_deferred = 0, restarts = 0, iteration_start = 0, attempt_budget = 0;
++    uint64_t duplicate_witnesses = 0;
++    bool restart_pending = false;
++    std::map<int, std::array<uint64_t, 2>> first_actions;
++    std::unordered_set<std::string> restart_witnesses;
+     const char* cap_phase = "";
+     std::vector<Branch> path, cap_path;
+     std::vector<int> cap_reset_sizes;
+@@ -902,15 +977,24 @@
+         return slots;
+     }
+ 
+-    bool stop(const char* phase, const State* state) {
+-        if (interrupted || limited)
++    void log_iteration(const char* kind, uint64_t index, uint64_t visited) {
++        log << "{\"iteration\":\"" << kind << "\",\"index\":" << index
++            << ",\"nodes\":" << visited << ",\"total_nodes\":" << nodes
++            << ",\"cpu_seconds\":" << cpu() - start_cpu << "}\n" << std::flush;
++    }
++
++    bool stop(const char* phase, const State* state, bool entering_node = false) {
++        if (interrupted || limited || restart_pending)
+             return true;
+         const double spent = cpu() - start_cpu;
+-        if (spent >= cap || awake() >= stop_at) {
++        const bool over_nodes = entering_node && order.node_cap && nodes >= order.node_cap;
++        if (spent >= cap || awake() >= stop_at || over_nodes) {
+             interrupted = true;
+-            cap_reason = spent >= cap ? "CPU" : "AWAKE";
++            cap_reason = spent >= cap ? "CPU" : over_nodes ? "NODE" : "AWAKE";
+             cap_phase = phase;
+             cap_path = path;
++            if (order.schedule == Schedule::Lds)
++                cap_discrepancy = current_discrepancy;
+             for (int g = 0; g < n; ++g)
+                 cap_reset_sizes.push_back(count(state->reset[g]));
+         } else if (spent >= next_progress) {
+@@ -1475,6 +1559,23 @@
+         for (int p = 0; p < n; ++p)
+             pull[s.push[p]] = p;
+         const int space = first(s.names[a - 1]);
++        if (order.restart_unit) {
++            // The reset, occupied reader bank and space site identify a mechanical
++            // representative. The move and fixed-name constraints are common.
++            std::string identity;
++            identity.reserve(n + a + 1);
++            for (int p = 0; p < n; ++p)
++                identity += static_cast<char>(q[p]);
++            identity += static_cast<char>(space);
++            Mask bank = s.required_sites;
++            while (bank)
++                identity += static_cast<char>(take(bank));
++            if (!restart_witnesses.insert(std::move(identity)).second) {
++                ++duplicate_witnesses;
++                witness_cpu += cpu() - started;
++                return;
++            }
++        }
+         auto bind = [&](int x, int p) {
+             if ((names[x] >= 0 && names[x] != p) || (lookup[p] >= 0 && lookup[p] != x))
+                 return false;
+@@ -1619,9 +1720,13 @@
+         }
+     }
+ 
+-    void search(std::unique_ptr<State> state, int depth) {
+-        if (stop("node_entry", state.get()))
++    void search(std::unique_ptr<State> state, int depth, int discrepancy, int action_depth) {
++        if (stop("node_entry", state.get(), true))
+             return;
++        if (order.restart_unit && nodes - iteration_start >= attempt_budget) {
++            restart_pending = true;
++            return;
++        }
+         State& s = *state;
+         ++nodes;
+         peak_depth = std::max(depth, peak_depth);
+@@ -1638,7 +1743,7 @@
+             return;
+         auto visit = [&](int type, std::unique_ptr<State> child) {
+             ++decisions[type];
+-            search(std::move(child), depth + 1);
++            search(std::move(child), depth + 1, discrepancy, action_depth);
+         };
+ 
+         if (!one(s.names[a - 1])) {
+@@ -1653,7 +1758,7 @@
+                 path.back().pending = domain;
+                 visit(0, std::move(child));
+                 path.back().active = -1;
+-                if (!interrupted && !limited)
++                if (!interrupted && !limited && !restart_pending && order.schedule != Schedule::Lds)
+                     space_unresolved &= ~candidate;
+             }
+             path.pop_back();
+@@ -1698,26 +1803,52 @@
+         }
+         if (action >= 0) {
+             const auto prefer = regular_run[action] >= 5 ? Space : Normal;
+-            auto child = std::make_unique<State>(s);
+-            child->action[action] = prefer;
+-            path.push_back({"action", nodes, action, prefer, bit(Either ^ prefer)});
+-            visit(3, std::move(child));
+-            s.action[action] = Either ^ prefer;
+-            path.back().active = s.action[action];
+-            path.back().pending = 0;
+-            visit(3, std::move(state));
++            std::array<unsigned char, 2> choices{prefer, static_cast<unsigned char>(Either ^ prefer)};
++            const bool lds = order.schedule == Schedule::Lds;
++            // Spend a discrepancy shallowly first within each layer. The cost
++            // is relative to the original heuristic, regardless of action type.
++            if ((lds && discrepancy < lds_bound) ||
++                (order.schedule == Schedule::Random && (order.seed || order.restart_unit) && (rng() & 1)))
++                std::swap(choices[0], choices[1]);
++            if (lds && discrepancy == lds_bound)
++                ++lds_deferred;
++            path.push_back({"action", nodes, action, -1, bit(Normal) | bit(Space)});
++            for (size_t i = 0; i < choices.size(); ++i) {
++                const auto choice = choices[i];
++                const int next = discrepancy + (lds && choice != prefer);
++                if (lds && next > lds_bound)
++                    continue;
++                if (stop("action_siblings", &s))
++                    break;
++                auto child = i + 1 == choices.size() || (lds && discrepancy == lds_bound)
++                    ? std::move(state) : std::make_unique<State>(s);
++                child->action[action] = choice;
++                path.back().active = choice;
++                path.back().pending &= ~bit(choice);
++                if (!action_depth)
++                    ++first_actions[action][choice == Space];
++                ++decisions[3];
++                current_discrepancy = next;
++                search(std::move(child), depth + 1, next, action_depth + 1);
++                current_discrepancy = discrepancy;
++                path.back().active = -1;
++                if (restart_pending || interrupted || limited)
++                    break;
++            }
+             path.pop_back();
+             return;
+         }
+-        complete_readers(s, s.possible_sites & ~s.required_sites,
+-                         a - count(s.required_sites));
++        if (order.schedule != Schedule::Lds || discrepancy == lds_bound)
++            complete_readers(s, s.possible_sites & ~s.required_sites,
++                             a - count(s.required_sites));
+     }
+ };
+ }
+ 
+ int main(int argc, char** argv) {
+-    if (argc != 8 && (argc != 9 || std::string(argv[8]) != "root")) {
+-        std::cerr << "cc1992-v1-site-trace packet keys receipt progress CPU-cap awake-deadline key-limit [root]\n";
++    if (argc != 8 && argc != 9 && argc != 11) {
++        std::cerr << "so1997-v1 packet keys receipt progress CPU-cap awake-deadline key-limit "
++                     "[root | lds | random seed luby-unit]\n";
+         return 2;
+     }
+ #ifdef __APPLE__
+@@ -1728,8 +1859,19 @@
+         std::ofstream output(argv[2]), receipt(argv[3]), progress(argv[4]);
+         if (!input || !output || !receipt || !progress)
+             throw std::runtime_error("could not open puzzle input or output");
++        SearchOrder order;
++        if (argc == 9 && std::string(argv[8]) == "root")
++            order.root_only = true;
++        else if (argc == 9 && std::string(argv[8]) == "lds")
++            order.schedule = Schedule::Lds;
++        else if (argc == 11 && std::string(argv[8]) == "random")
++            order = {Schedule::Random, std::stoull(argv[9]), std::stoull(argv[10]), false};
++        else if (argc != 8)
++            throw std::runtime_error("invalid search order");
++        if (const char* limit = std::getenv("SO1997_NODE_CAP"))
++            order.node_cap = std::stoull(limit);
+         Solver solver(input, output, std::stod(argv[5]), std::stod(argv[6]),
+-                      std::stoull(argv[7]), progress, argc == 9);
++                      std::stoull(argv[7]), progress, order);
+         solver.run();
+         solver.receipt(receipt);
+     } catch (const std::exception& error) {

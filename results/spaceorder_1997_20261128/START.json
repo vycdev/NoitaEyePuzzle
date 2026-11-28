@@ -1,0 +1,329 @@
+{
+  "algorithm": {
+    "LDS": "Exact discrepancy layers 0, 1, ... over space-or-ordinary decisions only. Spend a discrepancy shallowly first within a layer. Distance is from the unchanged cc1992-v1 heuristic. Exhaust once no decision deferred an alternate.",
+    "Luby": "A fair seeded swap at each binary space-or-ordinary branch. Luby cutoffs count propagated node entries. Reinitialize from the root on each restart. Attempt RNG seed is seed + 0x9e3779b97f4a7c15 times restart index modulo 2^64. Count each mechanical representative once.",
+    "common": "Use the original variable selection, reset-value order, propagation, completion and naming. Seed 0 with zero restart unit uses baseline order."
+  },
+  "archived_w4": {
+    "input": {
+      "bytes": 24156,
+      "path": "results/spaces12_1992_20261128/generated/pilot/EN1-W4/input.json",
+      "sha256": "f82599017c63fa206a51838d0fcedaa9889053bb8d4c401444afd699a8c2f7f1"
+    },
+    "wire": {
+      "bytes": 49008,
+      "path": "results/spaces12_1992_20261128/generated/pilot/EN1-W4/input.txt",
+      "sha256": "c16dcb7e9c3aa4af76f397c6df132ed5ce5c2fdcf4f21ecbbe98d6c6d0d126eb"
+    }
+  },
+  "baseline": {
+    "bytes": 155160,
+    "path": "results/spaceorder_1997_20261128/generated/archive/cc1992-v1",
+    "sha256": "d06fce68a36f8274e0316004c0c8e72e1ffdfbe79ae6b6315d7098b44314dce5"
+  },
+  "binary": {
+    "bytes": 173832,
+    "path": "results/spaceorder_1997_20261128/generated/so1997-v1",
+    "sha256": "607e646ae3ebcf1b42cc2d384bf567f6cdba8af6b71ee1a53206b81a3ab78a1d"
+  },
+  "clock": {
+    "awake": 1374809.5276957501,
+    "free_bytes": 117145600000,
+    "hard_awake_seconds": 10800,
+    "recorded_utc": "2026-11-28T07:46:02.114+00:00",
+    "utc": "2026-11-28T07:44:58+00:00"
+  },
+  "dev_answer_pins": {
+    "EN1": {
+      "bytes": 11613,
+      "path": "results/sitehit_1950_20261127/generated/EN1-answer.json",
+      "sha256": "b4fad3f4db8888897b10af6c5e7dd159ae615db94d78fd86fa7654ae0dd4b994"
+    },
+    "FI1": {
+      "bytes": 11588,
+      "path": "results/sitehit_1950_20261127/generated/FI1-answer.json",
+      "sha256": "78aa59da1b4101807076492e2784419624ad6f151616e8d0de580460da8ae9e1"
+    }
+  },
+  "distinct_crib_cells": 39,
+  "files": [
+    {
+      "bytes": 31179,
+      "path": "scripts/so1997_run.py",
+      "sha256": "2594e051ab3b376615652a313ed325b46969c87017e4f21636149f6c392d47ed"
+    },
+    {
+      "bytes": 6722,
+      "path": "scripts/so1997_oracle.py",
+      "sha256": "6ab7fdf8558199f36bcb11e1e70b79398f639142a65d266447a28aaa3e2ce4e5"
+    },
+    {
+      "bytes": 10566,
+      "path": "scripts/so1997_round.py",
+      "sha256": "7962e7de23aa20e331036893afec511c7bcf56958685f25862caf0942b2e48de"
+    },
+    {
+      "bytes": 13309,
+      "path": "scripts/so1997_order.patch",
+      "sha256": "c34ddcd5237ced61898e9ad771e564eedc022841695cdd7f09729fe5df5cac67"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 18295,
+      "path": "scripts/cc1976_run.py",
+      "sha256": "3ea9a11be1227c560a1e5ac5349f7ae4da370ebaade864d0b9888c7d3e714e07"
+    },
+    {
+      "bytes": 15627,
+      "path": "scripts/cc1976_followup.py",
+      "sha256": "1511a423cc11c2ba0e6d78f4c0664468526c991bec8b0aa1f57e37abbedaa78b"
+    },
+    {
+      "bytes": 25312,
+      "path": "scripts/ss1992_panels.py",
+      "sha256": "10167bd6310e1aab7497955641ad133ab56a40090d5bf3dcb4288b00bc0ae63c"
+    },
+    {
+      "bytes": 4112,
+      "path": "scripts/sr1994_diagnose.py",
+      "sha256": "8ed3a92b8c70d4fb8388a7f7a9122ec5779368805282b03eafe18edcc8faf229"
+    },
+    {
+      "bytes": 20390,
+      "path": "scripts/sf1965_run.py",
+      "sha256": "55c128ff2573e457307288eb0a15bbf50654714d572dcde475449edf6e1e72c6"
+    },
+    {
+      "bytes": 18016,
+      "path": "scripts/bc1958_run.py",
+      "sha256": "72a61802766ce079055485b080b4b0aa6d467b82cdc73958cca25685281391a3"
+    },
+    {
+      "bytes": 15215,
+      "path": "scripts/bi1954_run.py",
+      "sha256": "17859e2ea1dd71f6d04749156489e94f04827e08815aa913bebb4d6be0292db0"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 2868,
+      "path": "scripts/ra1941_sources.py",
+      "sha256": "5fc4f46a56cb7dc90eeff15a44c8d3647328b97ee064b5b407ddfce3d1f970c5"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "bytes": 184,
+      "path": "results/spaceorder_1997_20261128/CLOCK.json",
+      "sha256": "97656cd1882eaee01e2cdad6fa02640fe060a3801ad3e8faa5c2a1ab7fda85b1"
+    },
+    {
+      "bytes": 2540,
+      "path": "results/spaceorder_1997_20261128/STAGE0.json",
+      "sha256": "72f4fea0c6390bdf1056c8bf300b45d43d222470631c51e03d206702b31b3657"
+    },
+    {
+      "bytes": 4181,
+      "path": "results/spaceorder_1997_20261128/ORACLE.json",
+      "sha256": "acad0601ecddcbbf973131d2e7e8b0c83338c8890a4f8d36dba0190e1e1ee84d"
+    },
+    {
+      "bytes": 6484,
+      "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+      "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+    },
+    {
+      "bytes": 7998,
+      "path": "results/recoverafter_1941_20261127/PRACTICE_FREEZE.json",
+      "sha256": "3c78f65a49bd7a4c5c2d8001263b31d9a9f58a0a2e2dca71125b8b47b682cfcc"
+    },
+    {
+      "bytes": 23645,
+      "path": "results/sitehit_1950_20261127/STAGE0.json",
+      "sha256": "66d5954a04ad9cade365aef874e2acc20b6cb956b04fa7b51b3322cb28e84660"
+    },
+    {
+      "bytes": 928,
+      "path": "results/cribcontent_1976_20261128/FRESH_SEEDS.json",
+      "sha256": "9adf17225e507a55b5244840be6b472378d8058f8f301a0f53922ead6030c92b"
+    },
+    {
+      "bytes": 14950,
+      "path": "results/spaces12_1992_20261128/FREEZE.json",
+      "sha256": "8045869ccca8e0b91857024ab70e75d9982735898087653a098619680f012b2e"
+    },
+    {
+      "bytes": 31063,
+      "path": "results/siteround_1994_20261128/STAGE1.json",
+      "sha256": "c464f4577ba01c8cd99d11d1c1266ff7671fd7987ca651b6d8b21d838a1c0d1b"
+    },
+    {
+      "bytes": 2225,
+      "path": "results/siteround_1994_20261128/DIAGNOSTICS.json",
+      "sha256": "6ec94364cb394c676723280997a710eb1cc60635580aaa6d277a1a81baa9de8f"
+    }
+  ],
+  "input_pins": {
+    "EN1": {
+      "input": {
+        "bytes": 24160,
+        "path": "results/spaceorder_1997_20261128/generated/dev-inputs/EN1/input.json",
+        "sha256": "1c4eae8913f28b9ea15e4bd903d83e00c0242e5fa6480c4a3afd6b9ffb32fe8c"
+      },
+      "wire": {
+        "bytes": 49012,
+        "path": "results/spaceorder_1997_20261128/generated/dev-inputs/EN1/input.txt",
+        "sha256": "003b03de237fad77c699f4fe2cd5dc2d88e3501abdbbbbe89242ba2c19f1e781"
+      }
+    },
+    "FI1": {
+      "input": {
+        "bytes": 24106,
+        "path": "results/spaceorder_1997_20261128/generated/dev-inputs/FI1/input.json",
+        "sha256": "722354091cc7cc90aac2b24525129f807c10786786658409495f03fc7fde3fae"
+      },
+      "wire": {
+        "bytes": 48958,
+        "path": "results/spaceorder_1997_20261128/generated/dev-inputs/FI1/input.txt",
+        "sha256": "897d4327aff07888b8112cb9396169758c8665802368b280c00374de738248f3"
+      }
+    }
+  },
+  "k": 12,
+  "options": {
+    "LDS": [
+      "lds"
+    ],
+    "Luby": [
+      "random",
+      "19971128",
+      "128"
+    ]
+  },
+  "rank_scores": "Zeroes",
+  "solver": "so1997-v1 on cc1992-v1-site-trace",
+  "stage2": {
+    "cpu_cap": 600,
+    "first_legal_key": true,
+    "gate": "Picked option reads FI1 or reads EN1 by 52.3075 CPU seconds.",
+    "grade": "Independently replay all nine messages and require 1027/1027 after one global ordinary-letter renaming fixing space.",
+    "pick": "Most exact dev reads, then lowest summed CPU time including capped runs, using first-key time for a read. Final tie goes to LDS.",
+    "sites": {
+      "EN1": 14,
+      "FI1": 21
+    }
+  },
+  "stage3": {
+    "control_rule": "One archived EN1 W4 copy supplied the EN1 Separator16 parent move and space site. One new run-preserving shuffle of fresh EN1 with its original space clues, move and site.",
+    "cpu_cap": 600,
+    "gate": "At least 3/4 exact picked-option reads and zero keys in both controls.",
+    "generation": "Use the 1976 generator's books, source draw, framing and Separator16 key draw. Give both solvers the identical true-site wire.",
+    "labels": [
+      "EN1",
+      "EN2",
+      "FI1",
+      "FI2"
+    ],
+    "run_rule": "First legal key on plants. Full ceiling or finite exhaustion on controls. Any control key fails. Seal before grading.",
+    "seed_roles": [
+      "source",
+      "bank",
+      "move",
+      "shuffle",
+      "wrong_sites"
+    ],
+    "seed_rule": "Freeze independent 64-bit seeds now, excluding prior 1976 and 1992 seeds. After a passing pilot, publish the release receipt before generating the cohort.",
+    "seeds": {
+      "EN1": {
+        "bank": 8201349652066988774,
+        "move": 12744489362762575242,
+        "shuffle": 13578010055287149916,
+        "source": 5676860328277644815,
+        "wrong_sites": 6183567937095893045
+      },
+      "EN2": {
+        "bank": 15274065469470103382,
+        "move": 16042491325035101553,
+        "shuffle": 15336577869897597493,
+        "source": 15885074206915903321,
+        "wrong_sites": 13180059649542052222
+      },
+      "FI1": {
+        "bank": 13927366907421900149,
+        "move": 6615433531643162811,
+        "shuffle": 7154506944475805998,
+        "source": 7703238410476440948,
+        "wrong_sites": 8168370521071824430
+      },
+      "FI2": {
+        "bank": 2326457489533886410,
+        "move": 3926394828875748176,
+        "shuffle": 2008228595459464954,
+        "source": 15394428139445940109,
+        "wrong_sites": 5467444030230470170
+      }
+    },
+    "source_pins": {
+      "EN1": {
+        "bytes": 452746,
+        "path": "results/sitehit_1950_20261127/generated/pg71463.txt",
+        "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+      },
+      "EN2": {
+        "bytes": 41810,
+        "path": "results/sitehit_1950_20261127/generated/pg79786.txt",
+        "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+      },
+      "FI1": {
+        "bytes": 67291,
+        "path": "results/sitehit_1950_20261127/generated/pg75321.txt",
+        "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+      },
+      "FI2": {
+        "bytes": 153998,
+        "path": "results/sitehit_1950_20261127/generated/pg73321.txt",
+        "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+      }
+    },
+    "wrong_site_cpu_cap": 120,
+    "wrong_site_rule": "After a complete fresh panel, draw six wrong sites per plant from all root-viable space sites, excluding the true site, with its own frozen seed. If fewer than six are root-viable, use the remaining draws from root-rejected sites.",
+    "wrong_sites_per_plant": 6
+  },
+  "stage4": {
+    "cpu_cap": 2400,
+    "first_slice_cpu": 1,
+    "gate": "Stage 3 passes and every plant's 2 * root-unresolved-sites * pooled median successful picked-option first-read time is at most 2400 CPU s.",
+    "minimum_exact": 3,
+    "resume_test": "Interrupt the toy controller with SIGKILL after a durable capped slice. Compare the resumed and uninterrupted slice verdicts, nodes and witness stream by deterministic node ceilings.",
+    "schedule": "Withhold the site. Enumerate root-viable sites in ascending order. Give each active site one from-root run per round, initially one CPU second and double each successive round. Exclude exhausted sites. Record slice and replay before advancing. Charge and retry an interrupted slice within the total budget.",
+    "stop": "Stop at the first independently replayed legal key or at the allowance. Seal each plant's result before using the answer to grade its read. No planted key or plaintext steers site or branch order."
+  },
+  "supplied": [
+    "space move",
+    "space site (except the round-robin)",
+    "spaces in the 12-cell crib"
+  ],
+  "synthetic_only": true,
+  "unit": "process CPU seconds",
+  "workers": 2
+}
