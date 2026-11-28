@@ -1,3 +1,20 @@
+## Daily summary on November 28, 2026 UTC for step 2032
+
+We tested whether a solver could recover the hidden card settings from nine practice messages at a time.
+Neither 31-card practice sheet nor either shuffled control produced a key before the time limit.
+The 27-card check found a key that reproduced every glyph, with 94 word-space decisions different from the original.
+No readable recovery appeared, so the test stopped before measuring larger decks.
+The next test will check whether a language score can pick out the original reading at 27 cards.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2032 clause oracle / 1 | Joint chart conflicts preserve all replay-legal keys. | Rebuild one archived key, replay English and Finnish known-key sheets at all seven sizes, and enumerate 16 toy sheets. | **PASS.** 14/14 known-key replays, 3,802,200 toy reset/move pairs, and 5,142 clauses checked against all 8,273 legal named keys on their own sheets. [Checks](../results/jointscale_2032_20261128/STAGE0.json) |
+| 2032 joint lazy SAT size test / 1 | Refining guessed spaces, moves and decks can recover a key without a crib. | Two 31-card practice sheets and two matched shuffles, followed by one 27-card diagnostic. | **UNCLEAR at 31 cards, pilot stopped.** 0/2 recoveries, 0/2 legal shuffle keys and four caps. The 27-card case replayed 429/429 glyphs with only 335/429 correct space decisions. No readable recovery. [Report](JOINTSCALE_20261128.md) |
+
+| Date | Step | Solver | Family | Known letters | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2032 | jx2032-v1 | Separator with 27 reader sites, unit advance, and 6 or 5 moved cards on decks of 31 or 27 | 0 | 31 cards 0/2 recoveries and 0/2 legal shuffle keys. 27 cards 1/1 legal replay and 0/1 recoveries. No passing four-sheet rung or 83-card projection. | 600 CPU s per pilot or diagnostic, two workers, 2,453.24 CPU s measured. [Tracked row](../results/jointscale_2032_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 2026
 
 We gave the program the early spaces in four practice sheets and asked it to recover the card move and starting deck.
@@ -39924,3 +39941,34 @@ The Eye messages have no fixed class of glyphs that can mark a normal share of w
 ## Proposed EYE_FACTS entry
 
 **SPACECLASS step 2029 — repaired copies rule out a fixed space-glyph class at 10–25% density.** The 246 repaired aligned pairs force 78 glyphs to share one role. An east1 adjacency rules them out as spaces, leaving at most 33 of 1,027 cells below the 103 required. CP-SAT and complete component enumeration agree. The independently checked 72-rule minimal core uses 70 aligned pairs, one west1 adjacency and the density floor. At 30 letters with no density rule, the empty set and glyph 27 alone are the two solutions. The pilot qualifies 7/8 dedicated-space sheets and rejects 8/8 Separator16 sheets. No readable text appeared. [Report](../SPACECLASS_20261128.md) · [Exact receipt](../../results/spaceclass_2029_20261128/STAGE2.json)
+
+<!-- Folded in step 2032 · notes/pending/step2030_IDEAS_ROWS.md · 27bb960174d65e9c894c7a4f9d14a34612d9d62970e933ac769463af9005f7b2 -->
+
+# Step 2030 pending Tier 1 rows
+
+A fixed space class for the Eyes requires dropping at least 31 aligned pairs, paying 143 endpoint offsets, or discarding 11 of the 18 repaired windows. The copy ties leave at most six observed glyph classes, and separating at least ten glyphs on each side of the largest component takes 11 pair drops, within the Separator16 practice range.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2030 SPACETRIM pilot | 1 | Small endpoint and pair errors still permit recovery of a dedicated space class. | Compare six exact toys, eight corrupted dedicated-space sheets and eight Separator16 controls. | **Gate passed.** Toy parity 6/6. A recovered 6/8 plants within 64 classes, and 8/8 Separator16 A minima exceeded every positive A. B recovered all four endpoint plants within their error counts. [Pilot](../results/spacetrim_2030_20261128/STAGE1.json) |
+| 2030 SPACETRIM Eyes | 1 | A few repaired-window endpoint errors hide a fixed space class. | Minimise distinct pair drops, six-per-end trims or whole-window charges, and whole-window count. Check every single-window deletion. | **NOTHING for a small repair.** Exact costs 31, 143 and 11 with 2, 3 and 2 classes. All 18 single-window deletions remain infeasible. All costs fall within the Separator16 ranges. No schedule export or readable text. [Eye report](SPACETRIM_20261128.md) |
+| 2030 SPACETRIM partition | 1 | A fixed glyph partition could survive the copy ties and still divide the main component. | Find a minimum pair cut with at least ten glyphs on each side. Compare Separator16 and fixed per-letter practice. | **NOTHING for a balanced split at zero cost.** Eye cut 11 pairs, Separator16 10–14. Requiring connected sides gives 14 and 11–17. All four fixed-set controls already split by grouping components no larger than four. A conditional partition can still group the six Eye components. [Cut witnesses](../results/spacetrim_2030_20261128/STAGE2.json) |
+
+## Proposed EYE_FACTS entry
+
+**SPACETRIM step 2030 · robustness of the step 2029 fixed-space exclusion.** Under the 246 distinct repaired pairs, the nine Eye bodies require at least 31 arbitrary pair drops, 143 endpoint offsets under the six-per-end or full-window rule, or 11 of 18 whole-window drops to admit a fixed class marking 10–25% of cells. Dropping any one window leaves the test infeasible. The pilot recovered 6/8 dedicated-space plants at the minimum pair-drop cost, and Separator16 needed 24–31 pair drops. Any property preserved by copying is constant on the 78-glyph component and the five singletons, allowing up to six observed classes. The minimum cut with ten or more glyphs per side of the large component removes 11 pairs, within Separator16's 10–14. Requiring connected sides raises the Eye cut to 14, within Separator16's 11–17. Fixed per-letter controls have components no larger than four and admit a balanced partition at zero cost across their existing components. These bounds assume the declared copied positions. [Report](SPACETRIM_20261128.md)
+
+<!-- Folded in step 2032 · notes/pending/step2031_IDEAS_ROWS.md · 6ca2bc61a31828ac5cf73e01fbb9087b2368e734babfcae7219789469ab90bae -->
+
+## Daily summary on November 28, 2026 UTC for step 2031
+
+The supplied-move SAT solver learned short clauses on the English and Finnish practice sheets and reached the cap with zero keys, zero fixed pre-window decisions, and no readable text. Turning off the window and phase rules gave the same recovery outcome, and the failed pilot gate left the remaining plants and wrong-move controls untested.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2031 correctness / 1 | Explicit deck slots allow replay conflicts that preserve every legal schedule and deck. | Compare complete SAT and literal enumeration on 24 toys in both arms with eight perturbed controls. | **PASS.** 56/56 runs agreed, with 581,040 deck/site candidates, 80 legal solutions, and 1,534 checks of 1,060 learned clauses against legal solutions. [Oracle](../results/schedsat_2031_20261128/STAGE0.json) |
+| 2031 recovery / 1 | Short clauses and hard window and phase rules make the supplied-move schedule tractable. | Freeze two main and two matched ablation runs, each at 600 CPU s. | **P failed.** 0/2 keys with the rules and 0/2 without. Main median/p90 9/17 literals versus step 2022 medians of 155–198 decisions. Main fixed 0/359 English and 0/394 Finnish. All 40,129 replay clauses passed the post-seal truth check. G1, wrong moves and Stage 3 stayed gated. [Report](SCHEDSAT_20261128.md) |
+
+| Date | Step | Solver | Supplied | Known letters | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2031 | ss2031-v1, CaDiCaL with explicit reset deck and exact replay clauses | Separator16 move, nine practice ciphertext bodies, reset rule and native openings. Main arm also uses 246 repaired copy pairs and hard phase clauses. | 0 | Main EN 0/1, FI 0/1 schedules and decks. Ties and phase off EN 0/1, FI 0/1. No readable text. G1 and controls gated. | 600 CPU s per arm per sheet, 2,405.521 CPU s across four searches, two workers. [Pilot](../results/schedsat_2031_20261128/STAGE1.json) |
