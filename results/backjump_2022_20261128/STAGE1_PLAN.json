@@ -1,0 +1,54 @@
+{
+  "awake_s": 460.157,
+  "caps_cpu_s": {
+    "downstream": 1800,
+    "per_leaf": 191,
+    "root": 600,
+    "wrong_root": 30
+  },
+  "depths_percent": [
+    10,
+    25,
+    50
+  ],
+  "estimate": "Decompose the full tree into one planted schedule and its unique wrong sibling at each depth. Assign sibling counts to the nearest sampled median flip positions, and multiply by mean measured per-root CPU work and completions. Charge 191 CPU s for every estimated leaf including truth. Capped cost is optimistic, with no claim about an upper bound for unseen work.",
+  "free_disk_bytes": 102809600000,
+  "gate": "At least three plants must refute at least 18 of 20 at each cut with median proved horizon at most 64, and estimate at most 1800 CPU seconds.",
+  "horizon": "For an exhausted leafless subtree, the deepest original check following the flip certifies an upper horizon. A viable prefix one decision shallower gives a lower horizon. A censored root only contributes a lower horizon.",
+  "input_manifest": {
+    "bytes": 82642,
+    "path": "results/backjump_2022_20261128/generated/pilot-jobs.json",
+    "sha256": "75c0dacb0ed90b341495fdbfdf7842032c9aff8294d956a1f21f946d14990359"
+  },
+  "job_queue_sizes": [
+    213,
+    212
+  ],
+  "pins": [
+    {
+      "bytes": 1340998,
+      "path": "results/backjump_2022_20261128/generated/pilot-worker1.in",
+      "sha256": "ee377a3ee66b9b33613c545d1e7b0e67116e838d2ee6d9c40641913fe4f7bef4"
+    },
+    {
+      "bytes": 1335507,
+      "path": "results/backjump_2022_20261128/generated/pilot-worker2.in",
+      "sha256": "a0b9b53236c376311b400d2f88be6db7813562b4753f355930304dd5dede4876"
+    }
+  ],
+  "root_cases": [
+    "en1",
+    "en2",
+    "fi1",
+    "fi2",
+    "W4",
+    "shuffle",
+    "wrong-move"
+  ],
+  "root_selection": "For each ceil(percent * shared decisions) cut, sample distinct single-bit flips from the preceding 24 decisions including the cut. Each prefix ends at its flip. Use exponential-race sampling weighted by the opposite bit's conditional hazard.",
+  "roots_per_case_and_cut": 20,
+  "scopes": "Only synthetic dev sheets and controls.",
+  "status": "DECLARED",
+  "utc": "2026-11-28T16:43:12.161+00:00",
+  "wrong_move_overlap": 12
+}

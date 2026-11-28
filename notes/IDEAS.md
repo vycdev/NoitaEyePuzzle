@@ -1,3 +1,62 @@
+## Daily summary on November 28, 2026 UTC for step 2022
+
+We tested whether a wrong guess about an early space was quickly ruled out on four practice sheets.
+Most early wrong guesses stayed possible for dozens of later decisions before their trials ran out of time.
+The program reused many records of failed guesses, but the four searches from the beginning found no complete space schedule.
+A similar wrong card move ruled out the known schedule early, while the search with spaces withheld still had branches to try.
+The test missed its target and produced no readable text, so the next test will use matching passages to rule out earlier guesses.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2022 conflict search soundness / 1 | Learned combinations and backjumps preserve every legal space schedule. | Replay the archived English 2 curve and compare backjumping, plain search and flat enumeration on 384 toy keys. | **PASS.** 256 curve rows matched. The three methods agreed on 10,639 survivors, including all 10,467 legal schedules. [Intake](../results/backjump_2022_20261128/STAGE0.json) |
+| 2022 wrong-root horizon / 1 | The bank makes wrong early space decisions impossible soon enough to search the whole schedule. | Flip one space decision near 10%, 25% or 50% on four plants, two controls and one wrong-move case. Also start the four plants and the wrong move from the root. | **G1 failed, 0/4.** Practice refutations were 7/58, 16/62 and 39/62. The longest viable paths in capped trials imply median lower horizons of 145, 103 and 82 decisions. [Report](BACKJUMP_20261128.md) |
+
+| Date | Step | Solver | Supplied | Withheld | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2022 | bj2022 conflict-directed backjumping | Separator16 move | Deck, space schedule and reader sites | 0 | G1 failed, 0 complete schedules in four plant root searches. Wrong move also capped. Deck, reads and control replays stayed gated. | 600 CPU s per root search, 30 CPU s per wrong root, two workers. The stage checked 317/420 wrong roots in 7,929.076 native CPU s. [Tracked row](../results/backjump_2022_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 2022 · notes/pending/step2024_IDEAS_ROWS.md · 9b397a33b8e8c2769b462aa3bc0c7a5fdaec8503996acb77f508d47542979c10 -->
+
+# Step 2024 · Tier 1 handoff
+
+Propagating the possible reader sites across whole intervals left most sites possible and found no complete move on the four archived sheets. Two of four single-flag errors were rejected at the root, and the supplied-move replay still recovered the archived Finnish deck and reproduced all nine bodies.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2024 propagated move search | 1 | Whole-interval reader-site propagation can expose the true move before placing the starting deck. | Carry every glyph's site domain through the supplied spaces with a shared separated bank and distinct reset slots. Search two English and two Finnish archives across sizes 2–35. | **UNCLEAR.** Seven sheet-and-size searches exhausted, 129 capped, zero complete moves and four unresolved ranks. Root domains averaged 77.28–78.43 of 83 sites. Two of four flag flips proved impossible. [Report](MOVEPROP_20261128.md) |
+
+| Date | Step | Solver and version | Known letters and supplied information | Result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2024 | mp2024-v1 | 0 named letters, unit advance, 407–548 supplied pre-window space decisions | Zero new reads and no fresh gate drawn. The supplied-move Finnish deck was exact and replayed 9/9 bodies. | 1,437.87 CPU s archived pilot, 144.36 CPU s single-flip probes, 1,582.23 CPU s total. [Stage 1](../results/moveprop_2024_20261128/STAGE1.json) |
+
+<!-- Folded in step 2022 · notes/pending/step2019_IDEAS_ROWS.md · 9a2b93525cedf84e4d1e44aae13a85c1adbb3333c14bf581fad8d3e23819cf0e -->
+
+# Step 2019 · Tier 1 handoff
+
+With true pre-window space decisions and the move size withheld, the search recovered both English decks and moves, and the fresh size-11 English sheet yielded all 1,027 characters with exact replay. Both Finnish proposals were 70 swaps off, the three controls yielded zero legal keys, and one qualifying read out of four closed the fresh panel.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2019 space decisions, move withheld | 1 | True opening space decisions let a size-blind window search recover the starting deck without the move. | Scout all widths 2–35 using pre-window space anchors and the shared reader-bank check, then send legal decks to co2012-v1. Four plants and wrong-schedule, W4 and glyph-shuffle controls. | **G1 failed.** Exact decks and full moves 2/4, exact chained read 1/4, legal controls 0/3. Affine distances 0, 0, 70, 70, median 35. [Report](SPACEDECK_20261128.md) |
+
+| Date | Step | Solver and version | Known letters and supplied information | Result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2019 | sd2019-v1 → co2012-v1 | Zero named letters. Unit advance and 407–548 true pre-window space decisions per plant. | Exact decks and moves 2/4, one 1,027/1,027 read, zero legal controls in three. Fresh panel gated. | 900 window CPU s per case, 1,200 reader CPU s per legal deck, two workers. 6,781.55 search CPU s total. [Tracked row](../results/spacedeck_2019_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 2022 · notes/pending/step2023_IDEAS_ROWS.md · 1d369117f326fd8305f819f94500b43c7a9f11c4852fa849dd5508046eb0369a -->
+
+# Step 2023 · Tier 1 handoff
+
+The true move fit the reader bank on all four archived sheets, but the capped move-first searches found no complete moves at sizes 2–35. With the true move supplied, checking the rest of each message during deck placement recovered both Finnish decks exactly and replayed all nine bodies of each sheet.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2023 move before deck | 1 | Supplied pre-window space decisions let a bank check rank the true move before deck search. | Assign move arrows from the trajectories of space-pinned glyphs on two English and two Finnish archives. Run separate deck controls with the move supplied. | **G1 failed.** True move fits 4/4, zero complete candidates seen at each size 2–35, all four ranks unresolved. The full-body deck control was exact 4/4. [Report](MOVEFIRST_20261128.md) |
+
+| Date | Step | Solver and version | Known letters and supplied information | Result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2023 | mf2023-move and mf2023-deck, Stage 1 | Zero named letters. Unit advance and 407–548 true pre-window space decisions. Move supplied for deck controls. | No new move-first read. Exact decks with the move supplied 2/4 on the original prefix search and 4/4 with earlier full-body checks. Fresh plants and controls gated. | 270 CPU s per move search. 1,234.22 CPU s pilot and audit, plus 358.04 CPU s archived rerun. [Tracked row](../results/movefirst_2023_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 2021
 
 We tested whether the reader bank could find the spaces in four practice sheets when it was told the card move used at a space.
