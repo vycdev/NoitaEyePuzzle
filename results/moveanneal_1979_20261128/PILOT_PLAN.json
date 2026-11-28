@@ -1,0 +1,67 @@
+{
+  "cap_cpu_seconds": 0.12,
+  "gate": "Both plants: pooled d=0/2/4 AUC >= .90, d=8 AUC >= .70, nonincreasing mean across finite distance groups, every measured evaluation < .5 CPU seconds. Both W4 controls must fail the same curve predicate for the selected score.",
+  "input_receipt": {
+    "bytes": 23645,
+    "path": "results/sitehit_1950_20261127/STAGE0.json",
+    "sha256": "66d5954a04ad9cade365aef874e2acc20b6cb956b04fa7b51b3322cb28e84660"
+  },
+  "inputs": [
+    {
+      "bytes": 11613,
+      "path": "results/sitehit_1950_20261127/generated/EN1-answer.json",
+      "sha256": "b4fad3f4db8888897b10af6c5e7dd159ae615db94d78fd86fa7654ae0dd4b994"
+    },
+    {
+      "bytes": 11588,
+      "path": "results/sitehit_1950_20261127/generated/FI1-answer.json",
+      "sha256": "78aa59da1b4101807076492e2784419624ad6f151616e8d0de580460da8ae9e1"
+    },
+    {
+      "bytes": 22504,
+      "path": "results/sitehit_1950_20261127/generated/EN1-plant.json",
+      "sha256": "6d1ac725714ff8338f0da8d56d7daa15f56c0e2340da703d846394920b3f8afe"
+    },
+    {
+      "bytes": 22500,
+      "path": "results/sitehit_1950_20261127/generated/EN1-W4.json",
+      "sha256": "1c88273c4f3f5d6879eaf59e1aec4e6fd607b8c6ca2ff22b398583560718a369"
+    },
+    {
+      "bytes": 22447,
+      "path": "results/sitehit_1950_20261127/generated/FI1-plant.json",
+      "sha256": "2c3b3a06bdd1b7ad48073923633a667f7ea4ca20d6e4689d609e58dbabeb5b84"
+    },
+    {
+      "bytes": 22440,
+      "path": "results/sitehit_1950_20261127/generated/FI1-W4.json",
+      "sha256": "6fbff8a290d2b512e9e08561b081e79a9572f06d55079e78405e3d1fb4d2a831"
+    }
+  ],
+  "k": 24,
+  "key_limit": 1,
+  "metrics": {
+    "exact_depth": "Most motion-connected forced cells at an exact DFS fixed point",
+    "prefix": "Longest complete opening-tree clock with joint glyph-to-origin matching",
+    "returns": "Most compatible same-glyph pairs and distinct-space-glyph pairs at one common space site"
+  },
+  "modes": [
+    "space",
+    "pattern"
+  ],
+  "moves": "All 83 pull arrows in the original coordinate frame. One d=0 exists. Distance 1 is impossible for permutations. For d=2/4/8/12/16 use 20 distinct legal rows per distance. Baseline uses 40 independent uniform support/derangement draws excluding duplicates or overlap. Same moves for both cribs.",
+  "null": "Each historical W4 packet gets the same plaintext crib and a d=0 reference taken from the other language's independent Separator16 key.",
+  "ranking": "Prefer gate pass, then highest minimum standardized AUC over the four plant threshold checks, then average of those four standardized AUCs. Resolve exact ties in listed crib and metric order.",
+  "runner": {
+    "bytes": 20899,
+    "path": "scripts/ma1979_run.py",
+    "sha256": "3de91341b12d4b865c6a72c0088cf29d75e3ffc46d3bef7ca5e0925670911695"
+  },
+  "sampling": "For each edit attempt choose a uniform support replacement count in 0..min(floor(d/2),width,n-width), apply forced edits, choose remaining edited rows uniformly, then permute their remaining targets. Reject illegal draws and duplicates. This is an edit-stratified generator and is not a uniform sampler of the full conditional Hamming ring.",
+  "seed": 19791128,
+  "source": {
+    "bytes": 10863,
+    "path": "scripts/ma1979_v1.cpp",
+    "sha256": "e1ae23ce98fac526a540a2fe46ddb3e4087a6f6fd4c3a0eaf2a7aa83cf86cd86"
+  }
+}
