@@ -1,3 +1,45 @@
+## Daily summary on November 28, 2026 UTC for step 2014
+
+We gave the program only the card move used at a space and asked it to read nine practice messages at a time.
+The program read 0 of four archived practice sheets.
+The swap check finished 27 neighborhoods and found 0 legal candidates across its calls.
+The alternate-cipher and shuffled sheets yielded no legal replay, and the near wrong move remained unresolved.
+The fresh test stayed closed when the pilot missed its target.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2014 move-supplied reader / 1 | The supplied space move lets window matches locate a starting deck, with exact swaps and the letter reader finishing the read. | Run a move-only window-bank search, exact one- and two-swap polish, and co2000 naming on four archived plants with three controls. | **NOTHING at this budget.** Pilot 0/4 reads with 0/3 legal controls. Fresh panel stayed closed. [Report](MOVEDECK_20261128.md) · [Tracked row](../results/movedeck_2014_20261128/TRACKED_ROW.json) |
+
+| Date | Step | Solver | Supplied | Withheld | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2014 | md2014-v1 | Separator16 move | Deck, space times and reader sites | 0 | Pilot 0/4 reads with 0/3 legal controls. Fresh panel stayed closed. | 900 CPU s per pilot case, 1,800 per fresh case if reached, two workers. |
+
+<!-- Folded in step 2014 · notes/pending/step2013_IDEAS_ROWS.md · efc0e579307a409ab518beb17873db7675fc0295d2f83998f08f0a47dfac107a -->
+
+# Step 2013 Tier 1 rows
+
+The four-glyph trim still had contradictions, so the pilot used all 18 windows with 23 more aligned pairs removed. The solver did not find any of the four practice solutions in 1,200 CPU seconds each, and neither Eye check reached a verdict or produced readable text.
+
+| ID | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2013-WINDOWPWR | The frozen window solver can find three of four fresh Separator16 practice solutions at the normal Eye budget. | Withhold keys on four zero-double sheets with the repaired Eye alignment and opening tree. Run all six rungs at 1,200 CPU seconds per sheet. | **UNCLEAR for the law.** The gate failed at 0/4. Every true key passed every rung, and every blind rung capped. [Pilot](../../results/windowimply_2013_20261128/STAGE1.json) |
+| 2013-WINDOWIMPLY | Exact probes can narrow true space counts on the window stretches. | After the practice gate, compare the 31 frozen stretch ranges on satisfiable plants, matched W4 and glyph shuffle. | **UNCLEAR.** The failed practice gate skipped all probes and both control comparisons. [Gate](../../results/windowimply_2013_20261128/STAGE2.json) |
+| 2013-TRIMEYE | Exact feasibility can exclude the 16-card move on the repaired Eye windows. | Run one reduced 600 CPU-second check each for 1–12 and 1–16 letters per word. | **UNCLEAR.** Both reached rung 18 and capped. The retained 246 pairs passed the law-free checks and yielded no exact exclusion or space-count rule. [Report](../WINDOWIMPLY_20261128.md) |
+
+<!-- Folded in step 2014 · notes/pending/step2015_IDEAS_ROWS.md · 7de2481f94178b1a6c2307a423b5edfd32f8b233919b8e8b1f8fc6acf8fd6391 -->
+
+# Step 2015 · Tier 1 handoff
+
+Two tests used glyph repeats to guess where spaces fell in practice messages, and both performed around chance. The real glyphs stayed unopened and no readable text appeared.
+
+| Idea | Tier | Prediction and test | Result |
+| --- | --- | --- | --- |
+| 2015 short repeat bridges | 1 | A space weakens the bank's gap-2 repeat enrichment and can create rarer gap-3 repeats. Score each cell by the weighted contrast between bracketing and flanking repeats. | **NOTHING.** Plant 0.4941 AUC, W4 0.5037, shuffle 0.4976, advance only 0.5062. Plants 0/8 at the 0.70 gate. Four known-key sheets and the toy passed. |
+| 2015 same-clock overlap drop | 1 | A space move can break agreement between equal advanced decks. Score local losses minus gains with peers that have already forked. | **NOTHING.** Plant 0.4897 AUC, W4 0.5166, shuffle 0.4982, advance only 0.5399. Plants 0/8 at the 0.70 gate. Four known-key sheets and the toy passed. |
+| 2015 glyph phase fragments | 1 | Cyclic neighbor residues in one glyph's observation clocks force a motion beyond ordinary advance. Rank glyphs by the minimum forced phase cuts per observation interval. | **UNTESTED.** The shortlist defines the score and its displaced-card truth target. |
+
+[Report](../SPACETRACE_20261128.md) · [Frozen shortlist and gate](../../results/spacetrace_2015_20261128/SHORTLIST.md) · [Eye gate](../../results/spacetrace_2015_20261128/STAGE3.json)
+
 ## Daily summary on November 28, 2026 UTC for step 2005
 
 The new reader got all four practice decks right when given 36 opening clues per message.
