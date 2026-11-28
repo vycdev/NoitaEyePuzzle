@@ -1,0 +1,194 @@
+{
+  "arms": [
+    "SEP6",
+    "SEP11",
+    "SEP16",
+    "SEP24",
+    "SEP32",
+    "FREE16",
+    "RANDREL"
+  ],
+  "awake_s": 375.055,
+  "b_omitted": "Endpoint trimming is a fifth optimization per sheet.",
+  "book_slices": {
+    "fresh": "third quarter",
+    "intake": "first quarter",
+    "pilot": "second quarter"
+  },
+  "books": {
+    "en": {
+      "id": 1260,
+      "normalized_sha256": "b33611f519d87fcf90c879c70f278b6a22dab987340ffea2a09a70526fb4a5a9",
+      "raw": {
+        "bytes": 1070329,
+        "path": "generated/eyelike_1774/sources/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      "source_pin": {
+        "bytes": 1070329,
+        "path": "generated/singleton770_1652/sources/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      "title": "Jane Eyre"
+    },
+    "fi": {
+      "id": 71242,
+      "normalized_sha256": "9b526856f6b45c39529e2fe77a03c353070912b173557f829c56115b63abe54c",
+      "raw": {
+        "bytes": 123345,
+        "path": "generated/eyelike_1774/sources/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      },
+      "source_pin": {
+        "bytes": 123345,
+        "path": "generated/singleton770_1652/sources/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      },
+      "title": "Syd\u00e4nmailta"
+    }
+  },
+  "budget": {
+    "cpu_seconds_per_sheet": 120,
+    "max_processes": 2,
+    "order": [
+      "cut",
+      "A",
+      "C",
+      "connected"
+    ],
+    "threads_per_solver": 1,
+    "timeout": "Each solve uses remaining CPU allowance as a conservative wall timeout. Capped objectives never contribute a numeric observation."
+  },
+  "cut": "The largest component, 10+ glyphs per side. The connected cut requires both induced sides connected.",
+  "family": "One 83-card deck reset per body, 27 separated readers, shared +1 advance. Separator moves only for space. FREE16 moves 16 cards for every token. Independent support and derangement draws per token, conditioned on universal zero doubles.",
+  "inputs": [
+    {
+      "bytes": 47898,
+      "path": "results/schedprice_2027_20261128/TIES.json",
+      "sha256": "8f7f3d341f436587f433895201652e778c9a4f26e5ca2f4bfc859eac88487e0b"
+    },
+    {
+      "bytes": 3571,
+      "path": "results/windowlegal_2011_20261128/EYE_LAYOUT.json",
+      "sha256": "b018482832c43c8b1dc86f16e75f66bd61b5f300eb4a77c879308e75e429e6de"
+    },
+    {
+      "bytes": 13252,
+      "path": "results/cipheronly_2000_20261128/PROTOCOL.json",
+      "sha256": "3788fee3647f4e117c5fb607ead506533e6aa734ebf76512d4834f54ea905398"
+    }
+  ],
+  "language_draws": {
+    "en": 4,
+    "fi": 4
+  },
+  "model": "tz2034-v1",
+  "null": "Independent right-glyph permutations for all 18 windows over the 83 observed labels. For a shared coordinate pair use the chart from its first listed support, keep all original deletion supports, and score fixed classes on the unmodified keyed parent body.",
+  "rules": {
+    "F": "SEP16 versus FREE16 AUC >= 0.85.",
+    "N": "At least one contrast endpoint versus RANDREL must attain oriented AUC >= 0.85. Freeze the strongest qualifying anchor and its direction, using contrast order for ties.",
+    "S": "SEP6 versus SEP32 AUC >= 0.85, and all five medians weakly monotone in its direction with strict change across the endpoints.",
+    "auc": "All 64 inter-arm comparisons with half credit for ties. Choose orientation from pilot. Any nonexact values prevent a gate for that comparison.",
+    "auc_threshold": 0.85,
+    "confirmation": "Generate eight new sheets per selected arm plus RANDREL. Use the same statistic, orientation, median rule, null anchor and thresholds.",
+    "eye": "Report inclusive lower and upper empirical tails and linear 5th/95th percentiles. For the prespecified statistic only, two-batch outside status uses the same tail, 16 exact values required, and <=1/16 as extreme for stronger portfolio advice.",
+    "selection": "Per gate select highest contrast AUC passing N, resolving ties by stats order."
+  },
+  "seed_scheme": "SHA-256 tz2034-v1/{phase}/{arm}/{lang}{index} with per-draw suffixes. Step 2011 source generator takes the same label with tz2034-v1 prefix.",
+  "sources": [
+    {
+      "bytes": 5803,
+      "path": "scripts/tz2034_model.py",
+      "sha256": "c0b16e0096a72042e1c2e23c462c9db179f618d87eb021d4bfc2ebe395d62f6e"
+    },
+    {
+      "bytes": 3101,
+      "path": "scripts/tz2034_replay.py",
+      "sha256": "6d00a67fd05098bc0722c8579ba7e1f8d8b9601f8947a33450183006c8900d05"
+    },
+    {
+      "bytes": 14596,
+      "path": "scripts/tz2034_run.py",
+      "sha256": "05f6f2b6b4f389341ac494e397746b84eb79518d56e13f54871adc344a442ae9"
+    },
+    {
+      "bytes": 2190,
+      "path": "scripts/tz2034_runtime.py",
+      "sha256": "0bab0dd011efd6ec145a1656751895b8441f19d0b4a5d0c9eb633c9ce78e7b1d"
+    },
+    {
+      "bytes": 8252,
+      "path": "scripts/tz2034_solver.py",
+      "sha256": "e4e667677b65d6f82928087ffa717535141511821b457b8a1b803a50132771e5"
+    },
+    {
+      "bytes": 10445,
+      "path": "scripts/tr2030_model.py",
+      "sha256": "a497d4fcce404d27833184c836da858e971a293ba64f7590591506ee66853eef"
+    },
+    {
+      "bytes": 10316,
+      "path": "scripts/sc2029_model.py",
+      "sha256": "89856dd3b97043991902740bbf09747455bb6bc15a9b1fbdd6b49f051ca7b397"
+    },
+    {
+      "bytes": 10352,
+      "path": "scripts/sp2027_model.py",
+      "sha256": "25b452f16d4fd7a3d59efe19988e412ac3ec56538f7fe1dcb1ffff914e3b4315"
+    },
+    {
+      "bytes": 9945,
+      "path": "scripts/wl2011_cases.py",
+      "sha256": "665b06194191bc0c4b87c6aaf1d7e2c9694e731d86b08840cf61369216bfc29f"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    }
+  ],
+  "stats": [
+    "A",
+    "C",
+    "cut",
+    "connected",
+    "largest",
+    "singletons"
+  ],
+  "status": "FROZEN",
+  "utc": "2026-11-28T20:01:06.057437+00:00",
+  "versions": {
+    "ortools": "9.15.6755",
+    "python-sat": "1.9.dev17"
+  }
+}
