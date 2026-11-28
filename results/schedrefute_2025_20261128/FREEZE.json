@@ -1,0 +1,217 @@
+{
+  "archived": [
+    "en2",
+    "en11",
+    "fi1",
+    "fi2"
+  ],
+  "awake_s": 430.14,
+  "bank": {
+    "derived": [
+      {
+        "bytes": 2249,
+        "path": "results/schedrefute_2025_20261128/generated/build/ds2017_probe.inc",
+        "sha256": "d6c2bce0c19d4e733e82255c946447a8ccb0c1b1d3eba723b24c9d9673d7e20c"
+      },
+      {
+        "bytes": 11631,
+        "path": "results/schedrefute_2025_20261128/generated/build/ds2017_md2014.inc",
+        "sha256": "c6511330c4fe38320b6b5c665807408f7c06b7d8c90562c5bc50929fdb4560b3"
+      }
+    ],
+    "frozen_binary": {
+      "bytes": 111176,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/banktree_2021_20261128/generated/bt2021",
+      "sha256": "d3dc8470dc054d1c584c6b13c1d2f800077192908c8eaa57cf97707f24c04190"
+    },
+    "frozen_source": {
+      "bytes": 13488,
+      "path": "scripts/bt2021_tree.cpp",
+      "sha256": "0c0e9aff9cb19daf4419780e64afd2bfbf216b90a4bb2b61ebe2d4979fd46415"
+    },
+    "width_adapter_binary": {
+      "bytes": 111184,
+      "path": "results/schedrefute_2025_20261128/generated/build/sr2025-bt-width",
+      "sha256": "1a603040349043f1a7cba38cdf5a74a5889707e935a1db845ac8cc4669b2d3a8"
+    },
+    "width_adapter_build": {
+      "child_cpu_s": 7.11477,
+      "free_bytes_before": 102400000000,
+      "returncode": 0
+    },
+    "width_adapter_change": "Accept move supports from 2 to 35",
+    "width_adapter_source": {
+      "bytes": 13514,
+      "path": "results/schedrefute_2025_20261128/generated/build/sr2025_bt_width.cpp",
+      "sha256": "6837f96dd7f0044ec6a364a277a8357d1b627e916fd26403431786e08f94f28a"
+    }
+  },
+  "bank_prior": {
+    "bytes": 4800,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/banktree_2021_20261128/PRIOR.json",
+    "sha256": "3d6c7dab0537057ef52ce59f3be2a76e13b5de6a4ade97fe5d0f276030127398"
+  },
+  "block_size": 8,
+  "books": {
+    "EN1": {
+      "id": 71463,
+      "normalized_sha256": "4e1e60c691d87d320b98b0e7e74330a3beeca74b102d6905a91a10525ab46d58",
+      "raw": {
+        "bytes": 452746,
+        "path": "results/spacedeck_2019_20261128/generated/archive/pg71463.txt",
+        "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+      },
+      "upstream": {
+        "bytes": 452746,
+        "path": "results/movefree_1956_20261127/generated/pg71463.txt",
+        "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+      }
+    },
+    "EN2": {
+      "id": 79786,
+      "normalized_sha256": "93d52ad1b07c5d5d83d8ba53e06a381a7dc7d3186cb2b16a67c2d0c249d23c9a",
+      "raw": {
+        "bytes": 41810,
+        "path": "results/spacedeck_2019_20261128/generated/archive/pg79786.txt",
+        "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+      },
+      "upstream": {
+        "bytes": 41810,
+        "path": "results/movefree_1956_20261127/generated/pg79786.txt",
+        "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+      }
+    },
+    "FI1": {
+      "id": 75321,
+      "normalized_sha256": "bc5ec01361c44c2c7aa9e16c301c142b859be4d3c46ec4339266ed2091ad4530",
+      "raw": {
+        "bytes": 67291,
+        "path": "results/spacedeck_2019_20261128/generated/archive/pg75321.txt",
+        "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+      },
+      "upstream": {
+        "bytes": 67291,
+        "path": "results/movefree_1956_20261127/generated/pg75321.txt",
+        "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+      }
+    },
+    "FI2": {
+      "id": 73321,
+      "normalized_sha256": "980ccda39a01ce2910fc38b1978a50de71978258e57426d4b45d57dd139d8269",
+      "raw": {
+        "bytes": 153998,
+        "path": "results/spacedeck_2019_20261128/generated/archive/pg73321.txt",
+        "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+      },
+      "upstream": {
+        "bytes": 153998,
+        "path": "results/movefree_1956_20261127/generated/pg73321.txt",
+        "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+      }
+    }
+  },
+  "cpu_cap_per_call_s": 2,
+  "decision_order": "Clock then first eligible body. Identical whole glyph prefixes share a bit. Depth is ceil(fraction times shared pre-window decision count).",
+  "development": {
+    "english1": {
+      "book": "EN1",
+      "move_size": 4,
+      "sheet_seed": 12146874811188499299,
+      "size_seed": 7518996377198509321,
+      "starts_with_space": false
+    },
+    "english2": {
+      "book": "EN2",
+      "move_size": 8,
+      "sheet_seed": 14538980753386963398,
+      "size_seed": 12936536076361337056,
+      "starts_with_space": false
+    },
+    "finnish1": {
+      "book": "FI1",
+      "move_size": 8,
+      "sheet_seed": 13098094291099649925,
+      "size_seed": 7745683480341550034,
+      "starts_with_space": true
+    },
+    "finnish2": {
+      "book": "FI2",
+      "move_size": 19,
+      "sheet_seed": 14901916978128965454,
+      "size_seed": 1534146667955974597,
+      "starts_with_space": true
+    }
+  },
+  "draw": "1760 copied practice source, 2019 window detector and 1942 key law. Set cell 0 to space in every Finnish body before copy projection. Retries derive the source, bank and move from the sheet seed and attempt index. First legal draw, max 256.",
+  "engine": {
+    "bytes": 57304,
+    "path": "results/schedrefute_2025_20261128/generated/build/sr2025-v1",
+    "sha256": "c9f3c72172dc477a7d3299f946ce7b37782a1b9e662839394b55d1156a5d8cf5"
+  },
+  "fractions_percent": [
+    5,
+    10,
+    25,
+    50
+  ],
+  "free_disk_bytes": 101990400000,
+  "g1": "At least 6/8 sheets have mean block rejection at 10% and 25% >=90%, all true prefixes survive, qualifying-sheet median check <=1 CPU s. Cross-sheet assay expectation reported separately. An unproved or capped alternative counts as surviving.",
+  "g2": "Only after G1: no-space-first depth-first search from empty prefix, root checks at all nodes; 1200 CPU s per new sheet and per W4/shuffle control, at most two workers. Require truth among at most 64 complete surviving schedules on >=3/4 dev sheets and zero complete schedules on both controls.",
+  "g3": "Only after G2 and with time left: run sd2019-v1 for 900 CPU s on top surviving schedules for one English and one Finnish sheet, then co2000-v1 and exact nine-body replay. No owner panel in this step.",
+  "geometry": {
+    "bytes": 6484,
+    "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+    "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+  },
+  "known_letters": 0,
+  "mismatch": {
+    "donors": {
+      "en11": "fi2",
+      "en2": "fi1",
+      "english1": "finnish1",
+      "english2": "finnish2",
+      "fi1": "en2",
+      "fi2": "en11",
+      "finnish1": "english1",
+      "finnish2": "english2"
+    },
+    "expectation": "Refute each cross-sheet control at each tested cut. Also test the entire pre-window mask for each sheet. Paired positions and flags fixed."
+  },
+  "sampling": {
+    "anywhere": "25 draws with replacement, uniform over the supplied prefix; toggle one bit, copy all other bits through the cut.",
+    "block": "2021 weighted exponential-race order over distinct wrong 8-bit strings using the pinned prior and the true prefix to cut minus 8.",
+    "count_each": 25,
+    "recent": "25 draws with replacement, uniform over the last eight positions; toggle one bit, copy all other bits through the cut.",
+    "seed_definition": "SHA256(sr2025-v1/curve/tag/cut/kind)[:8], unsigned big endian"
+  },
+  "sources": [
+    {
+      "bytes": 18223,
+      "path": "scripts/sr2025_run.py",
+      "sha256": "0bef13a6a63112e4862384c778c4de1392acd01cfa0a92df3d33b35bf8e80e7d"
+    },
+    {
+      "bytes": 18240,
+      "path": "scripts/sr2025_pilot.py",
+      "sha256": "989f334409e76a3adea387c797174ba84157abab507cce0e013bb42f492c6431"
+    },
+    {
+      "bytes": 19581,
+      "path": "scripts/sr2025_v1.cpp",
+      "sha256": "bd8cdf0c03c6cda1534cd320cb27c7e90fb5349e036dba5bf31f29b73b3d0c75"
+    },
+    {
+      "bytes": 5945,
+      "path": "scripts/bt2021_inputs.py",
+      "sha256": "8c801544b17857506471a8fbe49a3b20868df62821b9bccf52d97573a2f8e80e"
+    },
+    {
+      "bytes": 23342,
+      "path": "scripts/bt2021_run.py",
+      "sha256": "4a763dbbcb8f81e3ac15f2ebdcf96ea0b59eebb3a5bd2dd56f52e513c9c1b832"
+    }
+  ],
+  "status": "FROZEN",
+  "utc": "2026-11-28T18:05:36.141+00:00",
+  "worker_limit": 2
+}

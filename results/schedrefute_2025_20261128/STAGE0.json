@@ -1,0 +1,787 @@
+{
+  "archived_replays": {
+    "en2-10": {
+      "flip": {
+        "body_1_based": 6,
+        "flipped": 1,
+        "original": 0,
+        "position_0_based": 7,
+        "relative_depth": 0.0945945945945946,
+        "supplied_prefix_length": 74
+      },
+      "flip_shared_decision_1_based": 17,
+      "historic": {
+        "bytes": 21698,
+        "path": "results/moveprop_2024_20261128/generated/probes/en2-10/packet.json",
+        "sha256": "92c6fbee1897bce42412c41363f58ebb54f473859e8ff68f8861e7c04b124d45"
+      },
+      "mp2024_process": {
+        "child_cpu_s": 0.011087,
+        "free_bytes_before": 102400000000,
+        "returncode": 0
+      },
+      "mp2024_root_cpu_s": 0.004189,
+      "results": {
+        "altered_body_only": {
+          "cells": 74,
+          "child_cpu_s": 0.007308,
+          "cpu_s": 0.000831,
+          "free_bytes_before": 102400000000,
+          "groups": 15,
+          "reason": "survives",
+          "returncode": 0,
+          "rounds": 4,
+          "spaces": 15
+        },
+        "chronological_prefix": {
+          "cells": 174,
+          "certificate": {
+            "active_in_group": -1,
+            "constraint": "shared reset-slot permutation",
+            "endpoint_columns": [
+              "body0",
+              "clock0",
+              "interval",
+              "glyph",
+              "offset",
+              "space_flag"
+            ],
+            "endpoints": [
+              [
+                0,
+                7,
+                2,
+                72,
+                4,
+                1
+              ],
+              [
+                1,
+                7,
+                2,
+                72,
+                4,
+                1
+              ],
+              [
+                2,
+                7,
+                2,
+                72,
+                4,
+                1
+              ],
+              [
+                4,
+                7,
+                7,
+                72,
+                3,
+                1
+              ],
+              [
+                5,
+                7,
+                7,
+                22,
+                3,
+                1
+              ],
+              [
+                5,
+                13,
+                12,
+                22,
+                4,
+                1
+              ],
+              [
+                5,
+                19,
+                13,
+                22,
+                5,
+                0
+              ],
+              [
+                6,
+                7,
+                7,
+                72,
+                3,
+                1
+              ],
+              [
+                6,
+                20,
+                16,
+                72,
+                1,
+                0
+              ],
+              [
+                7,
+                7,
+                7,
+                72,
+                3,
+                1
+              ],
+              [
+                8,
+                7,
+                7,
+                72,
+                3,
+                1
+              ]
+            ],
+            "gap_path": [
+              2,
+              2
+            ],
+            "glyphs": [
+              72,
+              22
+            ],
+            "group": 7,
+            "interval_bodies_0_based": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "kind": "duplicate_singleton",
+            "pinned_site": 3,
+            "trace": {
+              "bytes": 8492,
+              "path": "results/schedrefute_2025_20261128/generated/replay/en2-10-chronological_prefix.out",
+              "sha256": "e52ac80df052a209b6ecfa9306b310901aa215da81e8d2c1980d4e9110ce289e"
+            },
+            "union_size": -1
+          },
+          "child_cpu_s": 0.00758,
+          "cpu_s": 0.000988,
+          "free_bytes_before": 102400000000,
+          "groups": 17,
+          "reason": "slot",
+          "returncode": 0,
+          "rounds": 1,
+          "spaces": 47
+        },
+        "reproduced": {
+          "cells": 548,
+          "certificate": {
+            "active_in_group": -1,
+            "constraint": "shared reset-slot permutation",
+            "endpoint_columns": [
+              "body0",
+              "clock0",
+              "interval",
+              "glyph",
+              "offset",
+              "space_flag"
+            ],
+            "endpoints": [
+              [
+                0,
+                7,
+                2,
+                72,
+                4,
+                1
+              ],
+              [
+                0,
+                32,
+                9,
+                22,
+                3,
+                1
+              ],
+              [
+                1,
+                7,
+                2,
+                72,
+                4,
+                1
+              ],
+              [
+                1,
+                51,
+                18,
+                22,
+                3,
+                1
+              ],
+              [
+                2,
+                7,
+                2,
+                72,
+                4,
+                1
+              ],
+              [
+                2,
+                33,
+                21,
+                72,
+                3,
+                0
+              ],
+              [
+                2,
+                60,
+                27,
+                22,
+                3,
+                1
+              ],
+              [
+                4,
+                7,
+                30,
+                72,
+                3,
+                1
+              ],
+              [
+                4,
+                33,
+                35,
+                72,
+                4,
+                0
+              ],
+              [
+                5,
+                7,
+                30,
+                22,
+                3,
+                1
+              ],
+              [
+                5,
+                13,
+                43,
+                22,
+                4,
+                1
+              ],
+              [
+                5,
+                19,
+                44,
+                22,
+                5,
+                0
+              ],
+              [
+                5,
+                22,
+                44,
+                72,
+                8,
+                0
+              ],
+              [
+                5,
+                55,
+                51,
+                72,
+                3,
+                0
+              ],
+              [
+                6,
+                7,
+                30,
+                72,
+                3,
+                1
+              ],
+              [
+                6,
+                20,
+                56,
+                72,
+                1,
+                0
+              ],
+              [
+                6,
+                28,
+                57,
+                72,
+                4,
+                0
+              ],
+              [
+                6,
+                32,
+                58,
+                22,
+                2,
+                1
+              ],
+              [
+                6,
+                33,
+                59,
+                72,
+                0,
+                0
+              ],
+              [
+                7,
+                7,
+                30,
+                72,
+                3,
+                1
+              ],
+              [
+                7,
+                46,
+                70,
+                72,
+                3,
+                0
+              ],
+              [
+                8,
+                7,
+                30,
+                72,
+                3,
+                1
+              ],
+              [
+                8,
+                62,
+                83,
+                72,
+                1,
+                0
+              ],
+              [
+                8,
+                63,
+                83,
+                22,
+                2,
+                0
+              ],
+              [
+                8,
+                71,
+                84,
+                72,
+                6,
+                1
+              ]
+            ],
+            "gap_path": [
+              2,
+              2
+            ],
+            "glyphs": [
+              72,
+              22
+            ],
+            "group": 30,
+            "interval_bodies_0_based": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "kind": "duplicate_singleton",
+            "pinned_site": 3,
+            "trace": {
+              "bytes": 19911,
+              "path": "results/schedrefute_2025_20261128/generated/replay/en2-10-reproduced.out",
+              "sha256": "e84e7f5374a5118256b6c8658032ed8e3c84cf69e9d32a49183e3e2a983404cd"
+            },
+            "union_size": -1
+          },
+          "child_cpu_s": 0.012148,
+          "cpu_s": 0.003759,
+          "free_bytes_before": 102400000000,
+          "groups": 88,
+          "reason": "slot",
+          "returncode": 0,
+          "rounds": 1,
+          "spaces": 125
+        },
+        "restored": {
+          "cells": 548,
+          "child_cpu_s": 0.011783,
+          "cpu_s": 0.005833,
+          "free_bytes_before": 102400000000,
+          "groups": 88,
+          "reason": "survives",
+          "returncode": 0,
+          "rounds": 4,
+          "spaces": 124
+        }
+      }
+    },
+    "fi1-50": {
+      "flip": {
+        "body_1_based": 1,
+        "flipped": 1,
+        "original": 0,
+        "position_0_based": 26,
+        "relative_depth": 0.5,
+        "supplied_prefix_length": 52
+      },
+      "flip_shared_decision_1_based": 84,
+      "historic": {
+        "bytes": 21050,
+        "path": "results/moveprop_2024_20261128/generated/probes/fi1-50/packet.json",
+        "sha256": "6db6d7804c1a2d389c13c094ab4c5a1c8dbd2f80323131ed9cee54291bafbb83"
+      },
+      "mp2024_process": {
+        "child_cpu_s": 0.009389,
+        "free_bytes_before": 102400000000,
+        "returncode": 0
+      },
+      "mp2024_root_cpu_s": 0.002938,
+      "results": {
+        "altered_body_only": {
+          "cells": 52,
+          "child_cpu_s": 0.006477,
+          "cpu_s": 0.000443,
+          "free_bytes_before": 102400000000,
+          "groups": 8,
+          "reason": "survives",
+          "returncode": 0,
+          "rounds": 3,
+          "spaces": 7
+        },
+        "chronological_prefix": {
+          "cells": 145,
+          "child_cpu_s": 0.006909,
+          "cpu_s": 0.000944,
+          "free_bytes_before": 102400000000,
+          "groups": 9,
+          "reason": "survives",
+          "returncode": 0,
+          "rounds": 3,
+          "spaces": 25
+        },
+        "reproduced": {
+          "cells": 472,
+          "certificate": {
+            "active_in_group": -1,
+            "constraint": "shared reset-slot permutation",
+            "endpoint_columns": [
+              "body0",
+              "clock0",
+              "interval",
+              "glyph",
+              "offset",
+              "space_flag"
+            ],
+            "endpoints": [
+              [
+                0,
+                11,
+                2,
+                27,
+                7,
+                0
+              ],
+              [
+                0,
+                26,
+                3,
+                27,
+                7,
+                1
+              ],
+              [
+                1,
+                11,
+                2,
+                27,
+                7,
+                0
+              ],
+              [
+                1,
+                26,
+                3,
+                14,
+                7,
+                1
+              ],
+              [
+                1,
+                43,
+                9,
+                14,
+                5,
+                0
+              ],
+              [
+                2,
+                11,
+                2,
+                27,
+                7,
+                0
+              ],
+              [
+                4,
+                56,
+                25,
+                27,
+                8,
+                1
+              ],
+              [
+                6,
+                22,
+                28,
+                27,
+                2,
+                0
+              ],
+              [
+                6,
+                37,
+                30,
+                27,
+                0,
+                0
+              ],
+              [
+                6,
+                39,
+                30,
+                14,
+                2,
+                0
+              ],
+              [
+                6,
+                43,
+                30,
+                14,
+                6,
+                1
+              ],
+              [
+                8,
+                22,
+                28,
+                27,
+                2,
+                0
+              ],
+              [
+                8,
+                23,
+                28,
+                14,
+                3,
+                0
+              ],
+              [
+                8,
+                41,
+                43,
+                14,
+                2,
+                0
+              ]
+            ],
+            "gap_path": [
+              1,
+              3,
+              15
+            ],
+            "glyphs": [
+              27,
+              14
+            ],
+            "group": 3,
+            "interval_bodies_0_based": [
+              0,
+              1,
+              2
+            ],
+            "kind": "duplicate_singleton",
+            "pinned_site": 7,
+            "trace": {
+              "bytes": 14131,
+              "path": "results/schedrefute_2025_20261128/generated/replay/fi1-50-reproduced.out",
+              "sha256": "c8d9ff5ba333928b728fd257214d014672d565b9e45fcad4abb07af38722b8a8"
+            },
+            "union_size": -1
+          },
+          "child_cpu_s": 0.010655,
+          "cpu_s": 0.002733,
+          "free_bytes_before": 102400000000,
+          "groups": 47,
+          "reason": "slot",
+          "returncode": 0,
+          "rounds": 1,
+          "spaces": 64
+        },
+        "restored": {
+          "cells": 472,
+          "child_cpu_s": 0.00939,
+          "cpu_s": 0.003437,
+          "free_bytes_before": 102400000000,
+          "groups": 47,
+          "reason": "survives",
+          "returncode": 0,
+          "rounds": 3,
+          "spaces": 63
+        }
+      }
+    }
+  },
+  "awake_s": 323.659,
+  "bank": {
+    "derived": [
+      {
+        "bytes": 2249,
+        "path": "results/schedrefute_2025_20261128/generated/build/ds2017_probe.inc",
+        "sha256": "d6c2bce0c19d4e733e82255c946447a8ccb0c1b1d3eba723b24c9d9673d7e20c"
+      },
+      {
+        "bytes": 11631,
+        "path": "results/schedrefute_2025_20261128/generated/build/ds2017_md2014.inc",
+        "sha256": "c6511330c4fe38320b6b5c665807408f7c06b7d8c90562c5bc50929fdb4560b3"
+      }
+    ],
+    "frozen_binary": {
+      "bytes": 111176,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/banktree_2021_20261128/generated/bt2021",
+      "sha256": "d3dc8470dc054d1c584c6b13c1d2f800077192908c8eaa57cf97707f24c04190"
+    },
+    "frozen_source": {
+      "bytes": 13488,
+      "path": "scripts/bt2021_tree.cpp",
+      "sha256": "0c0e9aff9cb19daf4419780e64afd2bfbf216b90a4bb2b61ebe2d4979fd46415"
+    },
+    "width_adapter_binary": {
+      "bytes": 111184,
+      "path": "results/schedrefute_2025_20261128/generated/build/sr2025-bt-width",
+      "sha256": "1a603040349043f1a7cba38cdf5a74a5889707e935a1db845ac8cc4669b2d3a8"
+    },
+    "width_adapter_build": {
+      "child_cpu_s": 7.11477,
+      "free_bytes_before": 102400000000,
+      "returncode": 0
+    },
+    "width_adapter_change": "Accept move supports from 2 to 35",
+    "width_adapter_source": {
+      "bytes": 13514,
+      "path": "results/schedrefute_2025_20261128/generated/build/sr2025_bt_width.cpp",
+      "sha256": "6837f96dd7f0044ec6a364a277a8357d1b627e916fd26403431786e08f94f28a"
+    }
+  },
+  "free_disk_bytes": 102400000000,
+  "known_round_trip": {
+    "body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "decoded_equals_archive": true,
+    "encryptors_agree": true,
+    "glyphs": 1027,
+    "packet": {
+      "bytes": 21050,
+      "path": "results/spacedeck_2019_20261128/generated/stage2/packets/fi1.json",
+      "sha256": "f927fad90a691583857c378b050dcc66d39fa2c4e48556e9f7bf8dc9aef29ba0"
+    }
+  },
+  "mp2024_build": {
+    "bytes": 58584,
+    "path": "results/schedrefute_2025_20261128/generated/build/mp2024-v1",
+    "sha256": "2dcf948378e4ff2d94f2b78192998976e667751055c38f4ab7edd09cbbef25ad"
+  },
+  "mp2024_build_process": {
+    "child_cpu_s": 4.446027,
+    "free_bytes_before": 102400000000,
+    "returncode": 0
+  },
+  "oracle": {
+    "bytes": 37936,
+    "child_cpu_s": 2.505365,
+    "free_bytes_before": 102400000000,
+    "path": "results/schedrefute_2025_20261128/generated/build/sr2025-oracle",
+    "returncode": 0,
+    "sha256": "4429978ec30c75202450d806619e97dd62fddebd7f9266c56cd7ad4c63526898"
+  },
+  "partial_input": "Per-body length omits unknown suffix; no zero padding or trailing move.",
+  "sources": [
+    {
+      "bytes": 19581,
+      "path": "scripts/sr2025_v1.cpp",
+      "sha256": "bd8cdf0c03c6cda1534cd320cb27c7e90fb5349e036dba5bf31f29b73b3d0c75"
+    },
+    {
+      "bytes": 3491,
+      "path": "scripts/sr2025_oracle.cpp",
+      "sha256": "a16305396a7ea2bba629947ba09b7f69bf9d14db2b217f26a2a11858111991f8"
+    },
+    {
+      "bytes": 18223,
+      "path": "scripts/sr2025_run.py",
+      "sha256": "0bef13a6a63112e4862384c778c4de1392acd01cfa0a92df3d33b35bf8e80e7d"
+    },
+    {
+      "bytes": 27124,
+      "path": "scripts/mp2024_v1.cpp",
+      "sha256": "375da9c1cdefe39f07f7bd082c94542df52c28e9ac35e696697831cb32c5e456"
+    }
+  ],
+  "sr2025_build": {
+    "bytes": 57304,
+    "path": "results/schedrefute_2025_20261128/generated/build/sr2025-v1",
+    "sha256": "c9f3c72172dc477a7d3299f946ce7b37782a1b9e662839394b55d1156a5d8cf5"
+  },
+  "sr2025_build_process": {
+    "child_cpu_s": 3.723543,
+    "free_bytes_before": 102400000000,
+    "returncode": 0
+  },
+  "status": "PASS",
+  "toy_builds": [
+    {
+      "bytes": 57000,
+      "child_cpu_s": 3.588137,
+      "free_bytes_before": 102400000000,
+      "path": "results/schedrefute_2025_20261128/generated/build/sr2025-v1-5",
+      "returncode": 0,
+      "sha256": "34bd37a73a8e3de1954bde5b36ecb804753c50ef8123ad3c64cbfceaee4fc0d8"
+    },
+    {
+      "bytes": 57000,
+      "child_cpu_s": 3.654419,
+      "free_bytes_before": 102400000000,
+      "path": "results/schedrefute_2025_20261128/generated/build/sr2025-v1-6",
+      "returncode": 0,
+      "sha256": "748833a9f2bbad5f2ec8b0c0dea0ca70ba957d69de4eb3088e7dbfae73eebd08"
+    }
+  ],
+  "utc": "2026-11-28T18:03:49.660+00:00"
+}
