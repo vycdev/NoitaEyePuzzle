@@ -1,0 +1,828 @@
+{
+  "books": {
+    "EN1": {
+      "bytes": 452746,
+      "path": "results/movefree_1956_20261127/generated/pg71463.txt",
+      "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+    },
+    "EN2": {
+      "bytes": 41810,
+      "path": "results/movefree_1956_20261127/generated/pg79786.txt",
+      "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+    },
+    "FI1": {
+      "bytes": 67291,
+      "path": "results/movefree_1956_20261127/generated/pg75321.txt",
+      "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+    },
+    "FI2": {
+      "bytes": 153998,
+      "path": "results/movefree_1956_20261127/generated/pg73321.txt",
+      "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+    }
+  },
+  "deficit": {
+    "early_clocks_zero_based": [
+      0,
+      39
+    ],
+    "lower_tail_max": 0.05,
+    "max_controls_each": 1,
+    "min_plants": 6,
+    "null_draws": 399
+  },
+  "eye": {
+    "access": "once, passing parts only; no keys or plaintext",
+    "blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+    "frame": "Drop raw CSV index 0",
+    "lower_tail": "(1 + count <= Eye) / 400",
+    "null_seed": 16938474960553985343,
+    "order": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "path": "data/derived/trigrams.csv",
+    "statistic": "Cross-body equal-glyph pairs at cyclic clock offsets \u00b11"
+  },
+  "files": {
+    "results/joinlow_1966_20261128/FREEZE.json": {
+      "bytes": 10669,
+      "sha256": "78e5545634e55ab05eb2b6be21ce114891cbf1e96bc165648e34ec8df2476109"
+    },
+    "results/openpattern_1975_20261128/REPRODUCE.md": {
+      "bytes": 2580,
+      "sha256": "5d48ef5dc97e4cc8de8040f9ea641ac18745719e1c4c9487b3df9dd6cbdb9e94"
+    },
+    "results/opensched_1967_20261128/PROOF.md": {
+      "bytes": 3321,
+      "sha256": "337878e1a6e9977f948b08eb3874abbff0e5e3cb14afdd6cd9d1eb3839437c22"
+    },
+    "results/opensched_1967_20261128/REPRODUCE.md": {
+      "bytes": 2994,
+      "sha256": "8c44a0318340de72aa5d4aa155127ebfd32bf58be6158012f5e2ce20a2aa43bf"
+    },
+    "results/phasecert_2016_20261128/PROTOCOL.md": {
+      "bytes": 6303,
+      "sha256": "6864f7be966b0eda66c583401ebf73832b8ebc432dbb6d67e27f0f22746d6f49"
+    },
+    "results/phasecert_2016_20261128/START.json": {
+      "bytes": 331,
+      "sha256": "db4d4d21223a927d9274836c71c87b6a1f376d8e6e91f43bd96711b3fb73588d"
+    },
+    "results/spacetrace_2015_20261128/FREEZE.json": {
+      "bytes": 19435,
+      "sha256": "f7d8eb924e0f503d401ca45ab23b5fa20f4ee6d37a236c7d08ac80ecb03944b6"
+    },
+    "results/spacetrace_2015_20261128/SHORTLIST.md": {
+      "bytes": 9041,
+      "sha256": "ac9af2fab4aae006ba66bf0b2d69e1bfcfae8da18183ee62e36f609e6d12aff2"
+    },
+    "results/spacetrace_2015_20261128/START.json": {
+      "bytes": 298,
+      "sha256": "ee16eb98d17e34b4b43c035fb7287ad92e997d27397e6f3322da8aa194abce56"
+    },
+    "results/windowimply_2013_20261128/STAGE0.json": {
+      "bytes": 108961,
+      "sha256": "d6eeb721974b01ef008b43275642cf3eda8442be487186a2b0779d48aa67e95e"
+    },
+    "scripts/cr1413_common.py": {
+      "bytes": 9674,
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    "scripts/cz1759_model.py": {
+      "bytes": 6861,
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    "scripts/cz1760_packets.py": {
+      "bytes": 5942,
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    "scripts/cz1760_rule.py": {
+      "bytes": 4532,
+      "sha256": "fb02df5d9db62099fa59d9fc6545de5f133dad4a4bbe5f73df38dabf461379b5"
+    },
+    "scripts/cz1760_runtime.py": {
+      "bytes": 3145,
+      "sha256": "75e209f18a7ecf1b92c59fdfd1240953238af244371b764042a8f68b53575ac2"
+    },
+    "scripts/eg1279_generator.py": {
+      "bytes": 6093,
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    "scripts/el1774_model.py": {
+      "bytes": 6068,
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    "scripts/fm1577_common.py": {
+      "bytes": 5403,
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    "scripts/jp1746_model.py": {
+      "bytes": 8550,
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    "scripts/ls1748_data.py": {
+      "bytes": 10243,
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    "scripts/mk1961_practice.py": {
+      "bytes": 8278,
+      "sha256": "53345ed220a39751640dcc56ccfef5162e8fea7e122089c55be2ad5c5f9a24b7"
+    },
+    "scripts/nc1957_run.py": {
+      "bytes": 14365,
+      "sha256": "e41136ea15cc2917c1a62ceee0a3627bf1b82b86f4ceb91175043ca732e1f81e"
+    },
+    "scripts/nj1775_model.py": {
+      "bytes": 3926,
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    "scripts/nj1775_run.py": {
+      "bytes": 24416,
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    "scripts/nj2009_clauses.py": {
+      "bytes": 1017,
+      "sha256": "15ab151f29b625e17d78a49d783207502fb73986efba6539fbf7dad9893441fe"
+    },
+    "scripts/os1967_filter.py": {
+      "bytes": 13800,
+      "sha256": "1538b39298d005501566df2a4fac62592980f3215bf323859b8fc40df28c61c0"
+    },
+    "scripts/pc2016_phase.py": {
+      "bytes": 9368,
+      "sha256": "3d87bb6a2a1da247f0245c344b18a40c23ac2ee76924ba682d3642d363db365b"
+    },
+    "scripts/pc2016_run.py": {
+      "bytes": 18473,
+      "sha256": "2a1fe4f74923104139b05b34f37f16f0a1b4343721e0ec326ae06d37343e5842"
+    },
+    "scripts/pc2016_toys.py": {
+      "bytes": 5426,
+      "sha256": "4b8f4c480d49b2ad49a2f9a3b5410ef1d23556869c421f9be68996391fc3d120"
+    },
+    "scripts/ra1941_model.py": {
+      "bytes": 4356,
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    "scripts/ra1941_practice.py": {
+      "bytes": 21785,
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    "scripts/st2015_run.py": {
+      "bytes": 18896,
+      "sha256": "09f8cf1765a37af560139553855013dfa17943f61304f6eef2733ce2ff8351b0"
+    },
+    "scripts/st2015_scores.py": {
+      "bytes": 3914,
+      "sha256": "3327931a92be73616ab9d27962651ebdbc2ecf0243101d38e7958ddbb8b71531"
+    },
+    "scripts/wj1969_windows.py": {
+      "bytes": 2465,
+      "sha256": "f8508efe71f37e1c313e8c67b75da9546e6d4a54fee14a24192bf6124c78d493"
+    },
+    "scripts/wl2011_cases.py": {
+      "bytes": 9945,
+      "sha256": "665b06194191bc0c4b87c6aaf1d7e2c9694e731d86b08840cf61369216bfc29f"
+    },
+    "scripts/wl2011_runtime.py": {
+      "bytes": 2252,
+      "sha256": "e5fadf2118a64056249746326c15dc6f1895a92f00be8f1a1f2b65631e724666"
+    }
+  },
+  "layout": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "n": 83,
+    "opening_pairs": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ],
+    "opening_tree": [
+      [
+        2,
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      [
+        9,
+        [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        20,
+        [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      [
+        24,
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    ],
+    "windows": [
+      [
+        0,
+        56,
+        2,
+        68,
+        17
+      ],
+      [
+        1,
+        32,
+        2,
+        37,
+        20
+      ],
+      [
+        1,
+        35,
+        2,
+        75,
+        17
+      ],
+      [
+        1,
+        63,
+        2,
+        73,
+        19
+      ],
+      [
+        1,
+        65,
+        2,
+        40,
+        17
+      ],
+      [
+        4,
+        81,
+        6,
+        90,
+        5
+      ],
+      [
+        4,
+        66,
+        7,
+        78,
+        20
+      ],
+      [
+        4,
+        66,
+        8,
+        76,
+        20
+      ],
+      [
+        6,
+        60,
+        8,
+        61,
+        13
+      ],
+      [
+        6,
+        71,
+        7,
+        74,
+        18
+      ],
+      [
+        6,
+        71,
+        8,
+        72,
+        2
+      ],
+      [
+        6,
+        74,
+        8,
+        75,
+        15
+      ],
+      [
+        6,
+        90,
+        8,
+        91,
+        2
+      ],
+      [
+        6,
+        90,
+        7,
+        93,
+        11
+      ],
+      [
+        7,
+        37,
+        8,
+        36,
+        25
+      ],
+      [
+        7,
+        71,
+        8,
+        69,
+        21
+      ],
+      [
+        7,
+        78,
+        8,
+        76,
+        19
+      ],
+      [
+        7,
+        78,
+        8,
+        76,
+        20
+      ]
+    ]
+  },
+  "protocol": "results/phasecert_2016_20261128/PROTOCOL.md",
+  "schedule": {
+    "depths": [
+      12,
+      24
+    ],
+    "median_bits_min": 3,
+    "primary_depth": 24,
+    "required_truth": 8,
+    "word_caps": {
+      "EN": 12,
+      "FI": 16
+    }
+  },
+  "seeds": {
+    "correctness": {
+      "EN1": {
+        "W4/bank": 7658003379858554101,
+        "W4/moves": 9505610881736313719,
+        "null/W4": 2437204428762095951,
+        "null/plant": 17245268832270525189,
+        "null/shuffle": 3482604620174775639,
+        "null/unrestricted": 5722831469799066874,
+        "plant/bank": 4165119034966253961,
+        "plant/conditional-space": 5082824686577671788,
+        "plant/moves": 2390366476115843677,
+        "shuffle": 5368895990613257033,
+        "source": 8631004636698282920,
+        "source/fork-colors": 4058012112400561569,
+        "unrestricted": 17493678171364450584
+      },
+      "EN2": {
+        "W4/bank": 9032986785367789168,
+        "W4/moves": 2966309388332173661,
+        "null/W4": 10605800956309469557,
+        "null/plant": 5547441690800090979,
+        "null/shuffle": 12000622479432080093,
+        "null/unrestricted": 2807421822069651238,
+        "plant/bank": 606098477313585900,
+        "plant/conditional-space": 6672127758614573311,
+        "plant/moves": 3691224881145267398,
+        "shuffle": 7805049843710809118,
+        "source": 7640300127826871329,
+        "source/fork-colors": 6707185226516012512,
+        "unrestricted": 11946055370485669775
+      },
+      "FI1": {
+        "W4/bank": 7105422801871605319,
+        "W4/moves": 12868814317915866131,
+        "null/W4": 17881431360061962627,
+        "null/plant": 3747527250974693639,
+        "null/shuffle": 18183122537649214359,
+        "null/unrestricted": 15800388096565126038,
+        "plant/bank": 17935019745298175835,
+        "plant/conditional-space": 4290587916609327543,
+        "plant/moves": 10683259608751543019,
+        "shuffle": 12177090393076624377,
+        "source": 1160201229654368137,
+        "source/fork-colors": 5253734313129535268,
+        "unrestricted": 262075353873325686
+      },
+      "FI2": {
+        "W4/bank": 7658774797559039316,
+        "W4/moves": 6212602989963149665,
+        "null/W4": 1991358895011746803,
+        "null/plant": 8127268168631500210,
+        "null/shuffle": 6533386948052615550,
+        "null/unrestricted": 6198784141157600329,
+        "plant/bank": 6726475433457357371,
+        "plant/conditional-space": 8139399917551072960,
+        "plant/moves": 16252458413907457461,
+        "shuffle": 17297000630725967683,
+        "source": 909119027846783863,
+        "source/fork-colors": 13285642832563451345,
+        "unrestricted": 6249370950301266560
+      }
+    },
+    "pilot": {
+      "EN1-1": {
+        "W4/bank": 14613850785728338572,
+        "W4/moves": 16292447646902288974,
+        "null/W4": 2614555213773939445,
+        "null/plant": 116055146565649506,
+        "null/shuffle": 7336884973748426304,
+        "null/unrestricted": 7745160173411238606,
+        "plant/bank": 8346807833126979045,
+        "plant/conditional-space": 8961638319985371570,
+        "plant/moves": 9130760710482090714,
+        "shuffle": 11450085431085149638,
+        "source": 10447800821510989674,
+        "source/fork-colors": 11997446444590990046,
+        "unrestricted": 11467114001840006379
+      },
+      "EN1-2": {
+        "W4/bank": 9100055481694104455,
+        "W4/moves": 12457971344218802878,
+        "null/W4": 16041422891227260244,
+        "null/plant": 18213999286641657533,
+        "null/shuffle": 5235537535970515781,
+        "null/unrestricted": 5107438441016693574,
+        "plant/bank": 13689714336796802885,
+        "plant/conditional-space": 11036239517544372481,
+        "plant/moves": 2413739388667317634,
+        "shuffle": 6998595420550404700,
+        "source": 15674517019870337283,
+        "source/fork-colors": 17792848966071472154,
+        "unrestricted": 17536612678722737260
+      },
+      "EN2-1": {
+        "W4/bank": 3306174661040707092,
+        "W4/moves": 17774953549718134236,
+        "null/W4": 960918467887779703,
+        "null/plant": 7434760853134398611,
+        "null/shuffle": 15261679486240711752,
+        "null/unrestricted": 9515328015088660998,
+        "plant/bank": 1058655058529889376,
+        "plant/conditional-space": 9576437425470630921,
+        "plant/moves": 7977883600547182675,
+        "shuffle": 6235021189024689479,
+        "source": 17011043917385760026,
+        "source/fork-colors": 5789521908899895776,
+        "unrestricted": 7649392595271095095
+      },
+      "EN2-2": {
+        "W4/bank": 6324876538849451515,
+        "W4/moves": 14181574519108838359,
+        "null/W4": 13896484829775065362,
+        "null/plant": 1670234016967361648,
+        "null/shuffle": 10528796910251030025,
+        "null/unrestricted": 12506195158877097687,
+        "plant/bank": 8766643215262554491,
+        "plant/conditional-space": 8807604290283113545,
+        "plant/moves": 7373755063747762503,
+        "shuffle": 15445878852395540222,
+        "source": 15847104967605694709,
+        "source/fork-colors": 12490170128057094856,
+        "unrestricted": 15800895871633123153
+      },
+      "FI1-1": {
+        "W4/bank": 2046173898456439134,
+        "W4/moves": 17466113889576175528,
+        "null/W4": 5739826912888096422,
+        "null/plant": 6033432695207740623,
+        "null/shuffle": 5416979430794006875,
+        "null/unrestricted": 9968509723529605991,
+        "plant/bank": 169635231138201582,
+        "plant/conditional-space": 881808071538262179,
+        "plant/moves": 1473164161093509461,
+        "shuffle": 3617829310476332339,
+        "source": 10963597715062539025,
+        "source/fork-colors": 14844438091902942589,
+        "unrestricted": 13008959542935740671
+      },
+      "FI1-2": {
+        "W4/bank": 17868628747544880243,
+        "W4/moves": 2767811156303184454,
+        "null/W4": 11748582403863847520,
+        "null/plant": 741117303584450601,
+        "null/shuffle": 17247437080519608000,
+        "null/unrestricted": 1489709585541580753,
+        "plant/bank": 11471915417208189065,
+        "plant/conditional-space": 4209873015245480931,
+        "plant/moves": 5243650097041560795,
+        "shuffle": 17211491021517381113,
+        "source": 14620020516963969725,
+        "source/fork-colors": 4466049986878122143,
+        "unrestricted": 9808673853273818081
+      },
+      "FI2-1": {
+        "W4/bank": 16812676681763911628,
+        "W4/moves": 3146093687034798736,
+        "null/W4": 4690862173308360047,
+        "null/plant": 7280057673210383564,
+        "null/shuffle": 7614267917908334284,
+        "null/unrestricted": 11752503050199891059,
+        "plant/bank": 3985696066592099628,
+        "plant/conditional-space": 729372653117288624,
+        "plant/moves": 8735768156920869951,
+        "shuffle": 3305379202446622986,
+        "source": 8505555964457504794,
+        "source/fork-colors": 4472423302070195845,
+        "unrestricted": 17372295905059859792
+      },
+      "FI2-2": {
+        "W4/bank": 14695102138933811919,
+        "W4/moves": 4902181711574282483,
+        "null/W4": 4067254099801867572,
+        "null/plant": 12994991144507482890,
+        "null/shuffle": 10880590611972707342,
+        "null/unrestricted": 1802784218632263058,
+        "plant/bank": 15646943236535259652,
+        "plant/conditional-space": 6772249982323358331,
+        "plant/moves": 15473681182674326109,
+        "shuffle": 9431429961591043402,
+        "source": 236505458846475711,
+        "source/fork-colors": 13462921117219104988,
+        "unrestricted": 7744053328677838958
+      }
+    }
+  },
+  "stage0_checkout": "db26896771db5afeb40cccda1d8014bd688c4d6e",
+  "status": "FROZEN_BEFORE_DRAWS",
+  "suite": {
+    "correctness": [
+      "EN1",
+      "EN2",
+      "FI1",
+      "FI2"
+    ],
+    "pilot": [
+      "EN1-1",
+      "EN1-2",
+      "EN2-1",
+      "EN2-2",
+      "FI1-1",
+      "FI1-2",
+      "FI2-1",
+      "FI2-2"
+    ]
+  },
+  "unrestricted_rejection_limit": 2000,
+  "versions": {
+    "numpy": "2.5.4",
+    "pysat": "1.9.dev17",
+    "python": "3.12.15"
+  }
+}
