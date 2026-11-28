@@ -205,7 +205,7 @@ def freeze():
                "witness. Record kernel-accounted worker CPU separately. All case ceilings are CPU time.",
         scope="Synthetic puzzle practice only. No Eye input or actual-input authorization.")
     write(OUT / "FREEZE.json", plan)
-    checkpoint("FREEZE", "READY_TO_PUSH", protocol=pin(OUT / "FREEZE.json"))
+    checkpoint("FREEZE_READY", "READY_TO_PUSH", protocol=pin(OUT / "FREEZE.json"))
 
 
 def protocol():

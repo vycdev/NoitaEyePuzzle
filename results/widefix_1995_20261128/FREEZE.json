@@ -1,11 +1,208 @@
 {
-  "awake_seconds": 218.825,
-  "free_bytes": 117145600000,
-  "protocol": {
-    "bytes": 6858,
-    "path": "results/widefix_1995_20261128/FREEZE.json",
-    "sha256": "a2e035f15a2e5e160cc3188a2bb484ef7631c20e2feb4573aa267f8e3faa8e3b"
+  "archived_costs": {
+    "bytes": 11139,
+    "path": "results/widesep_1993_20261128/BUDGET.json",
+    "sha256": "26350d0b8cce5aba2a7fee3581eb99ee27dfcd71c247ad06866a42459c2a0aa9"
   },
-  "status": "READY_TO_PUSH",
-  "utc": "2026-11-28T07:36:21.825+00:00"
+  "archived_dev": {
+    "bytes": 5262,
+    "path": "results/widesep_1993_20261128/DEV_PACKETS.json",
+    "sha256": "eb3dec34186a839d8b7c3b6fdd80748a54d0e944bf5cbba2f1153de928fe80ca"
+  },
+  "archived_fresh_results": {
+    "bytes": 15232,
+    "path": "results/joinlow_1966_20261128/STAGE4.json",
+    "sha256": "0515b8289e83d0b9a56baa1c063b8a49b202585a7895b00bfd915b19b4f15bc4"
+  },
+  "archived_wide_results": {
+    "bytes": 42317,
+    "path": "results/widesep_1993_20261128/STAGE2.json",
+    "sha256": "b41f141b7c81a25dce8d8043068d293074f41e83a4b8c54dd371ce98ac699616"
+  },
+  "books": {
+    "EN1": {
+      "bytes": 452746,
+      "path": "results/movefree_1956_20261127/generated/pg71463.txt",
+      "sha256": "fa6a304bd63d74fdbbbe62f36f6962713651a58531e8abe594154e74410bb6f5"
+    },
+    "EN2": {
+      "bytes": 41810,
+      "path": "results/movefree_1956_20261127/generated/pg79786.txt",
+      "sha256": "c6382db8b6f9eb87bf447d3692f0f6227c1f9c22f3244768a7cb8c4b7ddd61b4"
+    },
+    "FI1": {
+      "bytes": 67291,
+      "path": "results/movefree_1956_20261127/generated/pg75321.txt",
+      "sha256": "52d0d48225a9d50b425cbbcf0a3b52c4e37ee48e08239616b6d44087128acd99"
+    },
+    "FI2": {
+      "bytes": 153998,
+      "path": "results/movefree_1956_20261127/generated/pg73321.txt",
+      "sha256": "2b8efeb4d9309b2f8ccec557b11946edd2fc111040a3b064f2790026b506da98"
+    }
+  },
+  "builds": {
+    "jl1966": {
+      "freeze": {
+        "bytes": 10669,
+        "path": "results/joinlow_1966_20261128/FREEZE.json",
+        "sha256": "78e5545634e55ab05eb2b6be21ce114891cbf1e96bc165648e34ec8df2476109"
+      },
+      "guard_library": {
+        "bytes": 33488,
+        "path": "results/widefix_1995_20261128/generated/jl1966/mf1956_vm.dylib",
+        "sha256": "e0f8fd8085e505743ab36641ad6ba5b20372a1efbcbbc130df9f74984253c1e0"
+      },
+      "launcher": {
+        "bytes": 33952,
+        "path": "results/widefix_1995_20261128/generated/jl1966/jl1966_limit",
+        "sha256": "d5b65bc226b829f73db5bf2de39032948d548617d68f58a7c1ca534eaedf15e7"
+      },
+      "source_count": 36
+    },
+    "ws1993": {
+      "freeze": {
+        "bytes": 12627,
+        "path": "results/widesep_1993_20261128/FREEZE.json",
+        "sha256": "f225a6e9c1222f53a8d06753460e8061d098243242b298caa1d8822176e16ff3"
+      },
+      "guard_library": {
+        "bytes": 33488,
+        "path": "results/widefix_1995_20261128/generated/ws1993/mf1956_vm.dylib",
+        "sha256": "27d40eca199e7d693873d2ecec8a69897c660cd0e696c3280305d75b363917e5"
+      },
+      "launcher": {
+        "bytes": 33952,
+        "path": "results/widefix_1995_20261128/generated/ws1993/ws1993_limit",
+        "sha256": "8ad5b97d3f47c5afbf673f170980abf0ab15cb578195bc94148c19f707b68af5"
+      },
+      "source_count": 41
+    }
+  },
+  "closeout_reserve_seconds": 180,
+  "frame": {
+    "bytes": 6484,
+    "path": "results/commtrim_1761_20261125/PROTOCOL.json",
+    "sha256": "38f08a204057baee129e04a16b90d34a4955250fc122360505c90feec4f5e77a"
+  },
+  "fresh": "Use one fresh 128-bit seed per edition EN1, EN2, FI1 and FI2. Push the draw before generation. Use the step-1966 public books and source/key samplers, plus step-1993 matched W4 and glyph-shuffle controls for each plant. No redraws. Retain adjacent repeats allowed by the model.",
+  "hard_awake_seconds": 10800,
+  "inherited_freezes": {
+    "jl1966": {
+      "bytes": 10669,
+      "path": "results/joinlow_1966_20261128/FREEZE.json",
+      "sha256": "78e5545634e55ab05eb2b6be21ce114891cbf1e96bc165648e34ec8df2476109"
+    },
+    "ws1993": {
+      "bytes": 12627,
+      "path": "results/widesep_1993_20261128/FREEZE.json",
+      "sha256": "f225a6e9c1222f53a8d06753460e8061d098243242b298caa1d8822176e16ff3"
+    }
+  },
+  "k": 36,
+  "max_workers": 2,
+  "named_letters": 0,
+  "private_bytes_per_worker": 5368709120,
+  "scope": "Synthetic puzzle practice only. No Eye input or actual-input authorization.",
+  "scoring": "Seal first witness hashes and statuses before opening evaluator files. A read requires at least 98% correct characters after one shared crib-anchored renaming and exact physical re-encryption of all nine messages under a legal key. Report exact agreement separately. Any valid control key fails. Keyless timeouts are unresolved. A failed worker is an incomplete case.",
+  "sizes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "source_plan": {
+    "bytes": 7998,
+    "path": "results/recoverafter_1941_20261127/PRACTICE_FREEZE.json",
+    "sha256": "3c78f65a49bd7a4c5c2d8001263b31d9a9f58a0a2e2dca71125b8b47b682cfcc"
+  },
+  "sources": [
+    {
+      "bytes": 17054,
+      "path": "scripts/wf1995_run.py",
+      "sha256": "2663ad52e4a80908d2f1bf075733ecd5a133a69b595d6e7e671968504ac9fdb9"
+    },
+    {
+      "bytes": 857,
+      "path": "scripts/wf1995_worker.py",
+      "sha256": "e5615952a7b61da3062c4ed9b76ea9f7011436a7acdb75fea7f775631cdca1de"
+    }
+  ],
+  "stage0": {
+    "bytes": 11813,
+    "path": "results/widefix_1995_20261128/STAGE0.json",
+    "sha256": "d2da5d7fa57e1227a49015abdb2200af1796236464174667207320e8240c3d7c"
+  },
+  "stage1": {
+    "branch_rule": "A if at least two plants read. B otherwise. Any verified control key fails the control check.",
+    "cap_cpu_seconds": 900,
+    "controls_per_plant": [
+      "W4",
+      "shuffle"
+    ],
+    "plant_sizes": {
+      "EN1-m11": 11,
+      "EN2-m21": 21,
+      "FI1-m21": 21,
+      "FI2-m11": 11
+    },
+    "reader": "ws1993-v1"
+  },
+  "stage2A": {
+    "cap_cpu_seconds": 2400,
+    "gate_min_reads": 3,
+    "oracle": "At least twelve finite toys, agreeing exactly with the free-size legal key set. Kill and resume must preserve the verdict stream.",
+    "projection": "34 times the median Stage 1 first-key CPU seconds for reads, times two",
+    "projection_limit_cpu_seconds": 2400,
+    "reader": "mr1995-v1 using ws1993-v1",
+    "samples": 4,
+    "size_draw": "Uniformly draw from 2 through 35 excluding 16, with the dedicated size subseed.",
+    "slices": "Ascending fixed-size bit cost in each round. Double the per-size CPU ceiling each round."
+  },
+  "stage2B": {
+    "cap_cpu_seconds": 1800,
+    "prior_fresh_reads_at_900": 3,
+    "reader": "jc1966-v2",
+    "report_at_cpu_seconds": [
+      900,
+      1800
+    ],
+    "samples": 4,
+    "size": 16
+  },
+  "support_bounds": [
+    2,
+    35
+  ],
+  "timing": "Sample process CPU seconds immediately when the solver hands off its first full witness. Record kernel-accounted worker CPU separately. All case ceilings are CPU time."
 }
