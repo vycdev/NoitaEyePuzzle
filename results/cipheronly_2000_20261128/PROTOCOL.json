@@ -1,0 +1,581 @@
+{
+  "awake_s": 550.923,
+  "build": [
+    "clang++",
+    "-O3",
+    "-std=c++20",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "decision": {
+    "body_reencrypt": true,
+    "cells": 1027,
+    "correct_chars_min": 1007,
+    "equivalence": "recovered key legal and exact re-encryption of all nine bodies",
+    "nulls": "no exact legal decode and no full-candidate letter score above the language-specific maximum of ten random-key reference scores",
+    "qualification": "Do not grade an incomplete budget as a search failure."
+  },
+  "executable": {
+    "bytes": 92616,
+    "path": "results/cipheronly_2000_20261128/generated/co2000-v1",
+    "sha256": "098e654641b1a4239cf3bda93a1d0c4574e4b7861b348d676e705e571544b58f"
+  },
+  "framing": {
+    "header_letters_scored": 0,
+    "headers": [
+      50,
+      80,
+      36,
+      76,
+      63,
+      34,
+      27,
+      77,
+      33
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "opening_pairs": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ]
+  },
+  "input_pins": [
+    {
+      "bytes": 26606,
+      "path": "results/forkdrift3_1850_20261126/STAGE0.json",
+      "sha256": "49ac390954d94a8cf73989290496e3198c493019d9d91f6d17abf317359a14e6"
+    },
+    {
+      "bytes": 13246,
+      "path": "results/editneigh2_1842_20261126/PROTOCOL.json",
+      "sha256": "8d4604671565bf01521d955a40710b9bcde9951e8515b2510bace58682d76ff6"
+    },
+    {
+      "bytes": 20906,
+      "path": "scripts/co2000_v1.cpp",
+      "sha256": "865269066f781dd702d3cf71981d80ca66ca4be249fe76051d96dcd1c2d45b84"
+    },
+    {
+      "bytes": 30338,
+      "path": "scripts/co2000_run.py",
+      "sha256": "b80b19dd1332769bb3cd73e7dbd521a0ce03298adebd7fcdda5e01c0930fe613"
+    },
+    {
+      "bytes": 6838,
+      "path": "scripts/sv1998_practice.py",
+      "sha256": "ddf409f85ccb0779e0d099c960d7438038c823dd0dde916cd43ed5da29d22b0a"
+    },
+    {
+      "bytes": 6991,
+      "path": "scripts/sz1996_practice.py",
+      "sha256": "31225566a92481343607eecb2efd021fee7d99ea94342a3b38df0db458319582"
+    },
+    {
+      "bytes": 5715,
+      "path": "scripts/ws1993_cases.py",
+      "sha256": "916c9a722ad0ae84fa14f3bb2fb315f9a4d5c06a292a285f7f6223334a4a2167"
+    },
+    {
+      "bytes": 8709,
+      "path": "scripts/pl1988_model.py",
+      "sha256": "c13174e024906089b23a7ddb2bc9446bf5508e20ebcbf7d60d2c5f27edad6abf"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 10639,
+      "path": "scripts/en1840_pilot.py",
+      "sha256": "3d80a34214567f5cbffbcf5e01384177849d9a8b3ddf72bc666ea1e8eb2bfef6"
+    }
+  ],
+  "model": "Separate interpolated character 1\u20134-grams with literal interword spaces, three boundary tokens at each reset and after a blank, and no cross-book n-grams. Add-one unigrams and backoff pseudocounts 16/24/36. Blanks cost log2(27) bits.",
+  "model_pins": {
+    "en": {
+      "normalized_lengths": [
+        692498
+      ],
+      "normalized_sha256": [
+        "8b24b0eae3ad224d80fc42a9e43a8c12c6a7e2666139201202fc4b9c1ec910dc"
+      ],
+      "pin": {
+        "bytes": 2370924,
+        "path": "results/cipheronly_2000_20261128/generated/en.lm",
+        "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+      },
+      "unigram_counts": [
+        43830,
+        9491,
+        14229,
+        23183,
+        72592,
+        12617,
+        10588,
+        35632,
+        40097,
+        919,
+        3357,
+        23004,
+        15378,
+        39650,
+        42025,
+        8709,
+        649,
+        33978,
+        34943,
+        49335,
+        15786,
+        6006,
+        12726,
+        1004,
+        13241,
+        970,
+        128559
+      ]
+    },
+    "fi": {
+      "normalized_lengths": [
+        766474,
+        810390,
+        519447,
+        601601
+      ],
+      "normalized_sha256": [
+        "d77ba89656fbdf53f721edf489c95133c972cd5a593754b48fc6c68949300b2b",
+        "d5ba53d9d3d6462542c1a92b4ad179fb917e14098aedbb59994fb03b826e55b8",
+        "9432588af77221e95e47a0da529459e2fcca7a65057c52d3051348c2a83c3616",
+        "43c01dab4b6d255c9132389bb438d2945ec21ae7168b4b59b3e248fee497bc5d"
+      ],
+      "pin": {
+        "bytes": 2370924,
+        "path": "results/cipheronly_2000_20261128/generated/fi.lm",
+        "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+      },
+      "unigram_counts": [
+        411057,
+        823,
+        323,
+        14011,
+        186046,
+        655,
+        1776,
+        59249,
+        253789,
+        45129,
+        125862,
+        134308,
+        77288,
+        226564,
+        117698,
+        41478,
+        34,
+        49202,
+        163768,
+        215047,
+        116528,
+        53064,
+        94,
+        54,
+        35138,
+        136,
+        368791
+      ]
+    }
+  },
+  "plant_books": {
+    "development": {
+      "en": "en0",
+      "fi": "fi0"
+    },
+    "intake": {
+      "en": "en0",
+      "fi": "fi0"
+    },
+    "pilot": {
+      "en": "en1",
+      "fi": "fi1"
+    }
+  },
+  "plant_specs": {
+    "en0": {
+      "id": 1400,
+      "normalized_sha256": "683aec693356efa0ca4aa6bc8ab18dade6cdd6e5d5e95caa60606e2de9e764d1",
+      "raw": {
+        "bytes": 1033801,
+        "path": "generated/eyelike_1774/sources/pg1400.txt",
+        "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+      },
+      "source_pin": {
+        "bytes": 1033801,
+        "path": "generated/singleton770_1652/sources/pg1400.txt",
+        "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+      },
+      "title": "Great Expectations"
+    },
+    "en1": {
+      "id": 1260,
+      "normalized_sha256": "b33611f519d87fcf90c879c70f278b6a22dab987340ffea2a09a70526fb4a5a9",
+      "raw": {
+        "bytes": 1070329,
+        "path": "generated/eyelike_1774/sources/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      "source_pin": {
+        "bytes": 1070329,
+        "path": "generated/singleton770_1652/sources/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      "title": "Jane Eyre"
+    },
+    "fi0": {
+      "id": 65928,
+      "normalized_sha256": "bb7f28656881fec3727ae2fcc664b4061f2ad48a49329ae53a786a3c611ca088",
+      "raw": {
+        "bytes": 432088,
+        "path": "generated/eyelike_1774/sources/pg65928.txt",
+        "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+      },
+      "source_pin": {
+        "bytes": 432088,
+        "path": "generated/singleton770_1652/sources/pg65928.txt",
+        "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+      },
+      "title": "Toisten ihmisten lapset"
+    },
+    "fi1": {
+      "id": 71242,
+      "normalized_sha256": "9b526856f6b45c39529e2fe77a03c353070912b173557f829c56115b63abe54c",
+      "raw": {
+        "bytes": 123345,
+        "path": "generated/eyelike_1774/sources/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      },
+      "source_pin": {
+        "bytes": 123345,
+        "path": "generated/singleton770_1652/sources/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      },
+      "title": "Syd\u00e4nmailta"
+    }
+  },
+  "reference_rule": "20 fresh Separator16 practice sheets, one independently drawn legal wrong bank/space move per sheet, with true reset and advance reused; 10 references per language. Freeze each maximum before the dev draws.",
+  "search": "24 CPU-timed annealing epochs alternating full structural, progressive structural (12/24/48/83/full) and full joint letter/coverage objectives. Exact best-weight separated bank when refitting. Feasible first-space sites and required prefix sites are enforced if at least one remains at fixed deck. Zero first-space survivors triggers the same-budget relaxed diagnostic search. The engine records highest full-model score, max coverage, and the selected exact/decode witness or max combined objective, without opening answers.",
+  "solver_fields": [
+    "nine synthetic ciphertext bodies",
+    "matching language",
+    "search seed",
+    "physical starting deck and advance only where specified"
+  ],
+  "stages": {
+    "blind_cpu": 1200,
+    "ceiling_cpu": 600,
+    "controls": {
+      "en1-shuffle": "en1",
+      "fi1-W4": "fi1"
+    },
+    "dev": [
+      "en1",
+      "en2",
+      "fi1",
+      "fi2"
+    ],
+    "dev_rule": "3/4 at the deck-supplied ceiling, 3/4 at k=40, 2/4 deck-withheld",
+    "fresh": [
+      "en1",
+      "en2",
+      "en3",
+      "en4",
+      "fi1",
+      "fi2",
+      "fi3",
+      "fi4"
+    ],
+    "fresh_rule": "4+4 fresh; evaluate >=3/4 separately in each language. Matched fresh controls are en1-shuffle and fi1-W4. Close the run at the global deadline if full budgets cannot be completed.",
+    "intake": [
+      "en1",
+      "en2",
+      "en3",
+      "en4",
+      "fi1",
+      "fi2",
+      "fi3",
+      "fi4"
+    ],
+    "near_cpu": 180,
+    "near_rule": "largest k with at least 3/4 passing",
+    "perturbed_swaps": [
+      4,
+      16,
+      40
+    ],
+    "references": [
+      "en1",
+      "en2",
+      "en3",
+      "en4",
+      "en5",
+      "en6",
+      "en7",
+      "en8",
+      "en9",
+      "en10",
+      "fi1",
+      "fi2",
+      "fi3",
+      "fi4",
+      "fi5",
+      "fi6",
+      "fi7",
+      "fi8",
+      "fi9",
+      "fi10"
+    ]
+  },
+  "status": "FROZEN",
+  "synthetic_only": true,
+  "task": "co2000-v1",
+  "training_pins": {
+    "en": {
+      "1342": {
+        "bytes": 772386,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      }
+    },
+    "fi": {
+      "11940": {
+        "bytes": 691477,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      "13691": {
+        "bytes": 878149,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+      },
+      "13920": {
+        "bytes": 937043,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      },
+      "36190": {
+        "bytes": 598274,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      }
+    }
+  },
+  "utc": "2026-11-28T08:22:35.925+00:00",
+  "worker_limit": 2
+}
