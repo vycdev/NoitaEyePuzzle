@@ -1,3 +1,30 @@
+## Daily summary — November 28, 2026 UTC, step 1969
+
+We tested whether copied passages could reduce the amount of an opening needed to solve a practice version of the Noita puzzle.
+The copy finder recovered 86 percent of the planted letter pairs, and 91 percent of the pairs it found really were equal.
+Both practice messages read with 36 opening characters per message when the solver left the detected copies out.
+When the solver required all detected copies to be exact, it found a contradiction in both practice decks at 36 and 24 characters per message.
+The next test should let the solver drop conflicting copy pairs and measure how often it reads new practice messages.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1969 copy detector / 1 | Fixed glyph relabellings can recover long copied plaintext stretches. | Use the historical untrimmed glyph scan on two copied pilots and eight additional draws, then score distinct letter pairs against the practice answers. | **86.30% recall, 90.97% equality precision.** The detector recovered 3,150/3,650 planted pairs and proposed 322 false ties. [Report](WINDOWJOIN_20261128.md) |
+| 1969 window join / 1 | Detected copy equalities can open Separator16 at 24 characters with the full key withheld. | Add window equalities, entry-deck glyph maps and overlap clauses. Validate against 84 exhaustive toy comparisons and run both pilots at 36 and 24. | **NOTHING at the pilot gate.** Both copied pilots read at 36 with v2. With detected window ties, both pilots were proved keyless at both rungs. Two overlapping windows explained each 24-character failure. [Pilot](../results/windowjoin_1969_20261128/STAGE3.json) |
+
+| UTC date | Step | Solver and inputs | Result | Budget |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 | 1969 | jc1969-v3, Separator16, all key components withheld, opening pattern plus detected window equalities | 0/2 at 36 and 24 characters per message, both proved keyless at each rung. Fresh panel unrun after the pilot stopped. | 900 CPU seconds per case, two-worker planned limit. [Tracked row](../results/windowjoin_1969_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1969 · notes/pending/step1968_IDEAS_ROWS.md · 699ca1611903b1fb260ac64929ede4bdf2b45da4733117ec45ef64b50803a425 -->
+
+# Step 1968 · Tier 1
+
+A shared 16-card space move reduced the 12-cell synthetic portfolios slightly, with the strongest prior-weight cut at 1.97%. Neither control law produced a zero, so both gates failed, the Eye check stayed closed, and no readable text appeared.
+
+| Step | Tier | Idea | Test | Result | Receipts |
+| --- | --- | --- | --- | --- | --- |
+| 1968 | 1 | Pin space-card coordinates and link the moved sites across histories. | Freeze a shared-move filter on the 1967-ranked schedules at 12, 18 and 24 cells under EN12, FI12 and FI16. Keep the unchecked tail. Use 12 Separator16 plants, eight W4 and eight L1249 sheets. | **NOTHING for the gates.** All 108 true schedules survived. Median 12-cell prior retained 98.034%, 99.259% and 99.278%. Both control arms had 0/8 zeros in every checked prefix. 52,220,000 rank checks in 1,247.311 CPU seconds. | [Report](SPACEMOVE_20261128.md) · [Pilot](../results/spacemove_1968_20261128/STAGE2.json) |
+
 ## Daily summary — November 27, 2026 UTC, step 1966
 
 We tested a practice version of the Noita puzzle using only the spaces and repeated letters in each opening.
