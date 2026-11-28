@@ -1,0 +1,208 @@
+{
+  "awake_seconds": 2712.493,
+  "cpu_budget": 900,
+  "input": {
+    "bytes": 13529,
+    "path": "results/cpsat_2001_20261128/generated/STAGE2/1993-EN1-m16/attempt-01/input.json",
+    "sha256": "900be10d1f35eb8928fe80464a671109de282b5bca18b2588aa640a030a8fbc7"
+  },
+  "launcher_log": {
+    "bytes": 65,
+    "path": "results/cpsat_2001_20261128/generated/STAGE2/1993-EN1-m16/attempt-01/launch.log",
+    "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+  },
+  "process": {
+    "awake_seconds": 1016.578168,
+    "cpu_seconds": 901.402422,
+    "finish_utc": "2026-11-28T09:15:44.497+00:00",
+    "launch_utc": "2026-11-28T08:58:47.915+00:00",
+    "peak_rss_bytes": 1610973184,
+    "pid": 32862,
+    "reaped": true,
+    "returncode": -27
+  },
+  "remaining_awake_seconds": 11687.507,
+  "search_log": {
+    "1": {
+      "initial": [
+        "#Variables: 2'630 (1'629 primary variables)",
+        "#kAllDiff: 41",
+        "#kElement: 604",
+        "#kInverse: 2",
+        "#kLinear1: 167 (#enforced: 166)",
+        "#kLinear2: 221",
+        "#kLinear3: 780",
+        "#kLinearN: 1 (#terms: 83)"
+      ],
+      "presolved": [
+        "#Variables: 63'433 (62'418 primary variables)",
+        "#kAllDiff: 37",
+        "#kAtMostOne: 820 (#literals: 3'031)",
+        "#kBoolAnd: 6'544 (#enforced: 6'544) (#literals: 16'365)",
+        "#kExactlyOne: 326 (#literals: 26'416)",
+        "#kLinear1: 122'158 (#enforced: 122'158)",
+        "#kLinear2: 45'761 (#enforced: 45'759)",
+        "#kLinear3: 691",
+        "#kLinearN: 1 (#terms: 83)"
+      ],
+      "progress": []
+    },
+    "2": {
+      "initial": [
+        "#Variables: 6'634 (4'559 primary variables)",
+        "#kAllDiff: 41",
+        "#kElement: 1'779",
+        "#kInverse: 2",
+        "#kLinear1: 365 (#enforced: 364)",
+        "#kLinear2: 1'385 (#enforced: 1'164)",
+        "#kLinear3: 1'854",
+        "#kLinearN: 1 (#terms: 83)"
+      ],
+      "presolved": [
+        "#Variables: 157'431 (155'245 primary variables)",
+        "#kAllDiff: 37",
+        "#kAtMostOne: 820 (#literals: 3'031)",
+        "#kBoolAnd: 6'868 (#enforced: 6'868) (#literals: 17'013)",
+        "#kExactlyOne: 434 (#literals: 29'332)",
+        "#kLinear1: 297'688 (#enforced: 297'688)",
+        "#kLinear2: 137'115 (#enforced: 137'113)",
+        "#kLinear3: 1'754",
+        "#kLinearN: 1 (#terms: 83)"
+      ],
+      "progress": []
+    },
+    "3": {
+      "initial": [
+        "#Variables: 14'655 (10'544 primary variables)",
+        "#kAllDiff: 41",
+        "#kElement: 3'923",
+        "#kInverse: 2",
+        "#kLinear1: 581 (#enforced: 580)",
+        "#kLinear2: 4'779 (#enforced: 4'558)",
+        "#kLinear3: 3'890",
+        "#kLinearN: 1 (#terms: 83)"
+      ],
+      "presolved": [
+        "#Variables: 336'062 (331'743 primary variables)",
+        "#kAllDiff: 36",
+        "#kAtMostOne: 820 (#literals: 3'031)",
+        "#kBoolAnd: 7'267 (#enforced: 7'267) (#literals: 17'811)",
+        "#kExactlyOne: 542 (#literals: 32'248)",
+        "#kLinear1: 633'670 (#enforced: 633'670)",
+        "#kLinear2: 311'613 (#enforced: 311'611)",
+        "#kLinear3: 3'779",
+        "#kLinearN: 1 (#terms: 83)"
+      ],
+      "progress": []
+    }
+  },
+  "solver_log": {
+    "bytes": 30626,
+    "path": "results/cpsat_2001_20261128/generated/STAGE2/1993-EN1-m16/attempt-01/solver.log",
+    "sha256": "aceec00a9a2039e7429b3e7d76963538e6b3395ca60169307a183765579af817"
+  },
+  "status": "CPU_CAP",
+  "utc": "2026-11-28T09:15:44.502+00:00",
+  "witness": null,
+  "worker": {
+    "phases": [
+      {
+        "attempt": 1,
+        "branches": 130567,
+        "conflicts": 5455,
+        "crib": 36,
+        "deterministic_seconds": 6.430153856539414,
+        "end_cpu": 39.504667,
+        "horizon": [
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36
+        ],
+        "shape": {
+          "constraints": 1816,
+          "constraints_by_type": {
+            "all_diff": 41,
+            "element": 604,
+            "inverse": 2,
+            "linear": 1169
+          },
+          "trie_cells": 215,
+          "variables": 2630
+        },
+        "start_cpu": 0.125614,
+        "status": "UNKNOWN",
+        "wall_seconds": 45.002413000000004,
+        "warm_wall_seconds": 45
+      },
+      {
+        "attempt": 2,
+        "branches": 83221,
+        "conflicts": 3860,
+        "crib": 36,
+        "deterministic_seconds": 7.044641131724942,
+        "end_cpu": 121.356868,
+        "horizon": [
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "shape": {
+          "constraints": 5427,
+          "constraints_by_type": {
+            "all_diff": 41,
+            "element": 1779,
+            "inverse": 2,
+            "linear": 3605
+          },
+          "trie_cells": 323,
+          "variables": 6634
+        },
+        "start_cpu": 39.883404,
+        "status": "UNKNOWN",
+        "wall_seconds": 90.04688300000001,
+        "warm_wall_seconds": 90
+      },
+      {
+        "attempt": 3,
+        "crib": 36,
+        "horizon": [
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60
+        ],
+        "shape": {
+          "constraints": 13217,
+          "constraints_by_type": {
+            "all_diff": 41,
+            "element": 3923,
+            "inverse": 2,
+            "linear": 9251
+          },
+          "trie_cells": 431,
+          "variables": 14655
+        },
+        "start_cpu": 122.063981,
+        "warm_wall_seconds": null
+      }
+    ],
+    "status": "RUNNING"
+  }
+}

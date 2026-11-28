@@ -1,0 +1,90 @@
+{
+  "awake_seconds": 2305.694,
+  "cpu_budget": 900,
+  "input": {
+    "bytes": 13484,
+    "path": "results/cpsat_2001_20261128/generated/STAGE2/fresh-FI1-W4/attempt-01/input.json",
+    "sha256": "495fe2819a9a335bd0ba02873a819bc5bf9f2fc3258b8b906da62fe03436341d"
+  },
+  "launcher_log": {
+    "bytes": 65,
+    "path": "results/cpsat_2001_20261128/generated/STAGE2/fresh-FI1-W4/attempt-01/launch.log",
+    "sha256": "cb1e341950b3ad74a42cab9642e99ba0bc2ab135dce9b08cfecbc9ad939213cd"
+  },
+  "process": {
+    "awake_seconds": 6.206784,
+    "cpu_seconds": 3.368472,
+    "finish_utc": "2026-11-28T09:08:57.701+00:00",
+    "launch_utc": "2026-11-28T09:08:51.494+00:00",
+    "peak_rss_bytes": 125009920,
+    "pid": 43140,
+    "reaped": true,
+    "returncode": 0
+  },
+  "remaining_awake_seconds": 12094.306,
+  "search_log": {
+    "1": {
+      "initial": [
+        "#Variables: 2'207 (1'320 primary variables)",
+        "#kAllDiff: 28",
+        "#kElement: 446",
+        "#kInverse: 2",
+        "#kLinear1: 167 (#enforced: 166)",
+        "#kLinear2: 242",
+        "#kLinear3: 650",
+        "#kLinearN: 1 (#terms: 83)"
+      ],
+      "presolved": [],
+      "progress": [
+        "Problem closed by presolve."
+      ]
+    }
+  },
+  "solver_log": {
+    "bytes": 1808,
+    "path": "results/cpsat_2001_20261128/generated/STAGE2/fresh-FI1-W4/attempt-01/solver.log",
+    "sha256": "7ea37667e07282cc300b003eb1a91ed46674a52f535c9a4ae5aca76dc3c53d39"
+  },
+  "status": "KEYLESS",
+  "utc": "2026-11-28T09:08:57.702+00:00",
+  "witness": null,
+  "worker": {
+    "phases": [
+      {
+        "attempt": 1,
+        "branches": 0,
+        "conflicts": 0,
+        "crib": 36,
+        "deterministic_seconds": 0.0,
+        "end_cpu": 0.072934,
+        "horizon": [
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36
+        ],
+        "shape": {
+          "constraints": 1536,
+          "constraints_by_type": {
+            "all_diff": 28,
+            "element": 446,
+            "inverse": 2,
+            "linear": 1060
+          },
+          "trie_cells": 215,
+          "variables": 2207
+        },
+        "start_cpu": 0.054803,
+        "status": "INFEASIBLE",
+        "wall_seconds": 0.016959000000000002,
+        "warm_wall_seconds": 45
+      }
+    ],
+    "status": "KEYLESS"
+  }
+}
