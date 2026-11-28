@@ -1,0 +1,1120 @@
+{
+  "awake_s": 1643.783788,
+  "case_count": 6,
+  "control_floor": 90,
+  "controller_cpu_s": 6.976511,
+  "evaluator": {
+    "price-en1": {
+      "bytes": 11603,
+      "path": "results/densebank_2043_20261128/generated/pilot/evaluator/price-en1.answer.json",
+      "sha256": "634ab76c6f953e5cf4794cb212200d0fda5caf23c098f9f9d7737819b796d228"
+    },
+    "price-en2": {
+      "bytes": 11595,
+      "path": "results/densebank_2043_20261128/generated/pilot/evaluator/price-en2.answer.json",
+      "sha256": "ae904009155de633925b88a32e518af40fba811fc77e1ce2ff785a8f7b4dd2fb"
+    },
+    "price-fi1": {
+      "bytes": 11620,
+      "path": "results/densebank_2043_20261128/generated/pilot/evaluator/price-fi1.answer.json",
+      "sha256": "ac8be89ced4c50bb721d731947352108646a6d3cf732aa9a0e47a98d07ebf066"
+    },
+    "price-fi2": {
+      "bytes": 11599,
+      "path": "results/densebank_2043_20261128/generated/pilot/evaluator/price-fi2.answer.json",
+      "sha256": "44a93990a8c701df2ec76b6c9cbb673a5e324fc4478a665491b6b1e792453687"
+    }
+  },
+  "exact_decks": 0,
+  "eye_reads": 0,
+  "legal_controls": 0,
+  "missing": [],
+  "plants_close_below_controls": 0,
+  "rows": {
+    "price-en1": {
+      "G": 0,
+      "V": 102,
+      "accepted": 144446,
+      "best": {
+        "body_bands": [
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            18,
+            24
+          ]
+        ],
+        "body_spaces": [
+          15,
+          16,
+          18,
+          16,
+          22,
+          19,
+          18,
+          19,
+          18
+        ],
+        "outside_bodies": [],
+        "tied_space_decisions": 127
+      },
+      "best_Vprime": 102,
+      "cpu_s": 300.000814,
+      "distance": 253,
+      "epochs": [
+        {
+          "best_Vprime": 136,
+          "cpu_s": 100.001372,
+          "end_Vprime": 136,
+          "end_spaces": [
+            15,
+            17,
+            18,
+            17,
+            22,
+            19,
+            18,
+            19,
+            18
+          ],
+          "start_Vprime": 492
+        },
+        {
+          "best_Vprime": 130,
+          "cpu_s": 200.001041,
+          "end_Vprime": 130,
+          "end_spaces": [
+            15,
+            16,
+            18,
+            16,
+            22,
+            19,
+            18,
+            19,
+            18
+          ],
+          "start_Vprime": 460
+        },
+        {
+          "best_Vprime": 102,
+          "cpu_s": 300.000386,
+          "end_Vprime": 104,
+          "end_spaces": [
+            15,
+            16,
+            18,
+            16,
+            22,
+            19,
+            18,
+            19,
+            18
+          ],
+          "start_Vprime": 458
+        }
+      ],
+      "evaluations": 458319,
+      "exact_nodes": 0,
+      "exact_plant_deck": false,
+      "exact_probes": 0,
+      "graded_failures": 0,
+      "legal_replay": false,
+      "max_G": 0,
+      "parent": "price-en1",
+      "proposals": 1125494,
+      "reference": {
+        "body_bands": [
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            18,
+            24
+          ]
+        ],
+        "body_spaces": [
+          18,
+          16,
+          17,
+          21,
+          27,
+          27,
+          25,
+          26,
+          25
+        ],
+        "outside_bodies": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "tied_space_decisions": 178
+      },
+      "status": "CPU_CAP"
+    },
+    "price-en2": {
+      "G": 0,
+      "V": 104,
+      "accepted": 141933,
+      "best": {
+        "body_bands": [
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            18,
+            24
+          ]
+        ],
+        "body_spaces": [
+          15,
+          16,
+          18,
+          16,
+          22,
+          19,
+          18,
+          19,
+          18
+        ],
+        "outside_bodies": [],
+        "tied_space_decisions": 128
+      },
+      "best_Vprime": 104,
+      "cpu_s": 300.001618,
+      "distance": 246,
+      "epochs": [
+        {
+          "best_Vprime": 128,
+          "cpu_s": 100.000366,
+          "end_Vprime": 128,
+          "end_spaces": [
+            15,
+            16,
+            18,
+            16,
+            22,
+            19,
+            18,
+            19,
+            18
+          ],
+          "start_Vprime": 472
+        },
+        {
+          "best_Vprime": 104,
+          "cpu_s": 200.000013,
+          "end_Vprime": 108,
+          "end_spaces": [
+            15,
+            16,
+            18,
+            16,
+            22,
+            19,
+            18,
+            19,
+            18
+          ],
+          "start_Vprime": 484
+        },
+        {
+          "best_Vprime": 104,
+          "cpu_s": 300.001189,
+          "end_Vprime": 112,
+          "end_spaces": [
+            15,
+            16,
+            18,
+            16,
+            22,
+            21,
+            18,
+            19,
+            18
+          ],
+          "start_Vprime": 488
+        }
+      ],
+      "evaluations": 460246,
+      "exact_nodes": 0,
+      "exact_plant_deck": false,
+      "exact_probes": 0,
+      "graded_failures": 0,
+      "legal_replay": false,
+      "max_G": 0,
+      "parent": "price-en2",
+      "proposals": 1122712,
+      "reference": {
+        "body_bands": [
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            18,
+            24
+          ]
+        ],
+        "body_spaces": [
+          17,
+          16,
+          19,
+          21,
+          23,
+          22,
+          19,
+          22,
+          21
+        ],
+        "outside_bodies": [],
+        "tied_space_decisions": 160
+      },
+      "status": "CPU_CAP"
+    },
+    "price-fi1": {
+      "G": 0,
+      "V": 26,
+      "accepted": 122109,
+      "best": {
+        "body_bands": [
+          [
+            11,
+            16
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            13,
+            19
+          ]
+        ],
+        "body_spaces": [
+          12,
+          11,
+          13,
+          11,
+          15,
+          14,
+          13,
+          13,
+          15
+        ],
+        "outside_bodies": [],
+        "tied_space_decisions": 89
+      },
+      "best_Vprime": 26,
+      "cpu_s": 300.000759,
+      "distance": 188,
+      "epochs": [
+        {
+          "best_Vprime": 26,
+          "cpu_s": 100.000231,
+          "end_Vprime": 28,
+          "end_spaces": [
+            12,
+            11,
+            13,
+            11,
+            15,
+            14,
+            14,
+            13,
+            14
+          ],
+          "start_Vprime": 346
+        },
+        {
+          "best_Vprime": 26,
+          "cpu_s": 200.000809,
+          "end_Vprime": 50,
+          "end_spaces": [
+            11,
+            11,
+            14,
+            12,
+            17,
+            14,
+            14,
+            13,
+            13
+          ],
+          "start_Vprime": 330
+        },
+        {
+          "best_Vprime": 26,
+          "cpu_s": 300.00020700000005,
+          "end_Vprime": 64,
+          "end_spaces": [
+            13,
+            11,
+            13,
+            11,
+            15,
+            14,
+            13,
+            13,
+            13
+          ],
+          "start_Vprime": 356
+        }
+      ],
+      "evaluations": 413106,
+      "exact_nodes": 0,
+      "exact_plant_deck": false,
+      "exact_probes": 0,
+      "graded_failures": 0,
+      "legal_replay": false,
+      "max_G": 0,
+      "parent": "price-fi1",
+      "proposals": 1104699,
+      "reference": {
+        "body_bands": [
+          [
+            11,
+            16
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            13,
+            19
+          ]
+        ],
+        "body_spaces": [
+          12,
+          11,
+          15,
+          14,
+          17,
+          18,
+          14,
+          16,
+          15
+        ],
+        "outside_bodies": [],
+        "tied_space_decisions": 119
+      },
+      "status": "CPU_CAP"
+    },
+    "price-fi2": {
+      "G": 0,
+      "V": 40,
+      "accepted": 123223,
+      "best": {
+        "body_bands": [
+          [
+            11,
+            16
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            13,
+            19
+          ]
+        ],
+        "body_spaces": [
+          11,
+          11,
+          14,
+          11,
+          15,
+          14,
+          15,
+          14,
+          14
+        ],
+        "outside_bodies": [],
+        "tied_space_decisions": 96
+      },
+      "best_Vprime": 40,
+      "cpu_s": 300.00066,
+      "distance": 182,
+      "epochs": [
+        {
+          "best_Vprime": 50,
+          "cpu_s": 100.00062799999999,
+          "end_Vprime": 50,
+          "end_spaces": [
+            11,
+            11,
+            14,
+            12,
+            16,
+            15,
+            14,
+            13,
+            13
+          ],
+          "start_Vprime": 338
+        },
+        {
+          "best_Vprime": 50,
+          "cpu_s": 200.001334,
+          "end_Vprime": 54,
+          "end_spaces": [
+            11,
+            11,
+            13,
+            11,
+            15,
+            14,
+            13,
+            13,
+            13
+          ],
+          "start_Vprime": 328
+        },
+        {
+          "best_Vprime": 40,
+          "cpu_s": 300.00021699999996,
+          "end_Vprime": 40,
+          "end_spaces": [
+            11,
+            11,
+            13,
+            11,
+            16,
+            14,
+            15,
+            14,
+            14
+          ],
+          "start_Vprime": 324
+        }
+      ],
+      "evaluations": 388360,
+      "exact_nodes": 0,
+      "exact_plant_deck": false,
+      "exact_probes": 0,
+      "graded_failures": 0,
+      "legal_replay": false,
+      "max_G": 0,
+      "parent": "price-fi2",
+      "proposals": 1068454,
+      "reference": {
+        "body_bands": [
+          [
+            11,
+            16
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            13,
+            19
+          ]
+        ],
+        "body_spaces": [
+          12,
+          11,
+          16,
+          13,
+          16,
+          15,
+          15,
+          18,
+          16
+        ],
+        "outside_bodies": [],
+        "tied_space_decisions": 118
+      },
+      "status": "CPU_CAP"
+    },
+    "shuffle": {
+      "G": 0,
+      "V": 90,
+      "accepted": 282608,
+      "best": {
+        "body_bands": [
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            18,
+            24
+          ]
+        ],
+        "body_spaces": [
+          15,
+          16,
+          18,
+          16,
+          22,
+          20,
+          18,
+          19,
+          18
+        ],
+        "outside_bodies": [],
+        "tied_space_decisions": 128
+      },
+      "best_Vprime": 90,
+      "cpu_s": 300.000406,
+      "distance": 254,
+      "epochs": [
+        {
+          "best_Vprime": 116,
+          "cpu_s": 100.000004,
+          "end_Vprime": 120,
+          "end_spaces": [
+            15,
+            16,
+            18,
+            16,
+            22,
+            19,
+            18,
+            19,
+            18
+          ],
+          "start_Vprime": 484
+        },
+        {
+          "best_Vprime": 112,
+          "cpu_s": 200.000266,
+          "end_Vprime": 112,
+          "end_spaces": [
+            15,
+            16,
+            18,
+            16,
+            22,
+            19,
+            18,
+            19,
+            18
+          ],
+          "start_Vprime": 490
+        },
+        {
+          "best_Vprime": 90,
+          "cpu_s": 300.00025,
+          "end_Vprime": 92,
+          "end_spaces": [
+            15,
+            16,
+            18,
+            16,
+            22,
+            19,
+            18,
+            20,
+            18
+          ],
+          "start_Vprime": 486
+        }
+      ],
+      "evaluations": 945407,
+      "exact_nodes": 0,
+      "exact_plant_deck": false,
+      "exact_probes": 0,
+      "graded_failures": 0,
+      "legal_replay": false,
+      "max_G": 0,
+      "parent": "price-en1",
+      "proposals": 2319056,
+      "reference": {
+        "body_bands": [
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            18,
+            24
+          ]
+        ],
+        "body_spaces": [
+          18,
+          16,
+          17,
+          21,
+          27,
+          27,
+          25,
+          26,
+          25
+        ],
+        "outside_bodies": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "tied_space_decisions": 178
+      },
+      "status": "CPU_CAP"
+    },
+    "wrong12": {
+      "G": 0,
+      "V": 94,
+      "accepted": 273536,
+      "best": {
+        "body_bands": [
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            18,
+            24
+          ]
+        ],
+        "body_spaces": [
+          15,
+          16,
+          18,
+          16,
+          22,
+          19,
+          19,
+          19,
+          18
+        ],
+        "outside_bodies": [],
+        "tied_space_decisions": 131
+      },
+      "best_Vprime": 94,
+      "cpu_s": 300.000471,
+      "distance": 255,
+      "epochs": [
+        {
+          "best_Vprime": 116,
+          "cpu_s": 100.000396,
+          "end_Vprime": 120,
+          "end_spaces": [
+            15,
+            16,
+            18,
+            16,
+            22,
+            19,
+            18,
+            19,
+            18
+          ],
+          "start_Vprime": 484
+        },
+        {
+          "best_Vprime": 94,
+          "cpu_s": 200.00000599999998,
+          "end_Vprime": 94,
+          "end_spaces": [
+            15,
+            17,
+            18,
+            16,
+            22,
+            19,
+            18,
+            19,
+            18
+          ],
+          "start_Vprime": 492
+        },
+        {
+          "best_Vprime": 94,
+          "cpu_s": 300.000315,
+          "end_Vprime": 98,
+          "end_spaces": [
+            15,
+            16,
+            19,
+            16,
+            22,
+            19,
+            18,
+            19,
+            20
+          ],
+          "start_Vprime": 462
+        }
+      ],
+      "evaluations": 889053,
+      "exact_nodes": 0,
+      "exact_plant_deck": false,
+      "exact_probes": 0,
+      "graded_failures": 0,
+      "legal_replay": false,
+      "max_G": 0,
+      "parent": "price-en1",
+      "proposals": 2184256,
+      "reference": {
+        "body_bands": [
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            18,
+            24
+          ]
+        ],
+        "body_spaces": [
+          18,
+          16,
+          17,
+          21,
+          27,
+          27,
+          25,
+          26,
+          25
+        ],
+        "outside_bodies": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "tied_space_decisions": 178
+      },
+      "status": "CPU_CAP"
+    }
+  },
+  "seal": {
+    "bytes": 1538,
+    "path": "results/densebank_2043_20261128/STAGE2_SEAL.json",
+    "sha256": "93e6199a35064085787a10f0a536a60620a716e97952522dde6ffc83c668e33b"
+  },
+  "status": "FAIL",
+  "utc": "2026-11-28T22:06:03.767+00:00",
+  "worker_cpu_s": 1800.004728
+}

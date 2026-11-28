@@ -1,0 +1,2190 @@
+{
+  "anneal": {
+    "accept": "Metropolis on Vprime, using geometrically falling process-CPU temperature.",
+    "cap": "CPU cutoff between scores, safeguard at next whole CPU second.",
+    "epoch_cpu_s": 100,
+    "move_rule": "Equal probabilities for same-body space relocation by 2\u20138 clocks, adjacent space/letter swap, and a global paired add/remove. The pair may flip two letters or two spaces, or exchange a space and letter. Reject a grammar/band violation in any body. Tied opening decisions flip together. Opposite global parity enters through fresh starts.",
+    "selection": "First lowest Vprime, stop at first zero, full witness audit.",
+    "snapshots_cpu_s": 20,
+    "start": "Exact uniform legal band-conditioned starts, independent each epoch.",
+    "temperatures": {
+      "en": [
+        15,
+        0.46875
+      ],
+      "fi": [
+        14,
+        0.4375
+      ]
+    },
+    "workers": 2
+  },
+  "archive_sheet_sources": {
+    "en0": {
+      "id": 1400,
+      "normalized_sha256": "683aec693356efa0ca4aa6bc8ab18dade6cdd6e5d5e95caa60606e2de9e764d1",
+      "raw": {
+        "bytes": 1033801,
+        "path": "generated/eyelike_1774/sources/pg1400.txt",
+        "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+      },
+      "source_pin": {
+        "bytes": 1033801,
+        "path": "generated/singleton770_1652/sources/pg1400.txt",
+        "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+      },
+      "title": "Great Expectations"
+    },
+    "en1": {
+      "id": 1260,
+      "normalized_sha256": "b33611f519d87fcf90c879c70f278b6a22dab987340ffea2a09a70526fb4a5a9",
+      "raw": {
+        "bytes": 1070329,
+        "path": "generated/eyelike_1774/sources/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      "source_pin": {
+        "bytes": 1070329,
+        "path": "generated/singleton770_1652/sources/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      "title": "Jane Eyre"
+    },
+    "fi0": {
+      "id": 65928,
+      "normalized_sha256": "bb7f28656881fec3727ae2fcc664b4061f2ad48a49329ae53a786a3c611ca088",
+      "raw": {
+        "bytes": 432088,
+        "path": "generated/eyelike_1774/sources/pg65928.txt",
+        "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+      },
+      "source_pin": {
+        "bytes": 432088,
+        "path": "generated/singleton770_1652/sources/pg65928.txt",
+        "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+      },
+      "title": "Toisten ihmisten lapset"
+    },
+    "fi1": {
+      "id": 71242,
+      "normalized_sha256": "9b526856f6b45c39529e2fe77a03c353070912b173557f829c56115b63abe54c",
+      "raw": {
+        "bytes": 123345,
+        "path": "generated/eyelike_1774/sources/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      },
+      "source_pin": {
+        "bytes": 123345,
+        "path": "generated/singleton770_1652/sources/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      },
+      "title": "Syd\u00e4nmailta"
+    }
+  },
+  "awake_s": 565.753387,
+  "bands": {
+    "en": {
+      "98": [
+        15,
+        21
+      ],
+      "101": [
+        16,
+        22
+      ],
+      "102": [
+        16,
+        22
+      ],
+      "113": [
+        18,
+        24
+      ],
+      "117": [
+        18,
+        25
+      ],
+      "118": [
+        18,
+        25
+      ],
+      "119": [
+        19,
+        25
+      ],
+      "123": [
+        19,
+        26
+      ],
+      "136": [
+        22,
+        29
+      ]
+    },
+    "fi": {
+      "98": [
+        11,
+        16
+      ],
+      "101": [
+        11,
+        17
+      ],
+      "102": [
+        11,
+        17
+      ],
+      "113": [
+        13,
+        19
+      ],
+      "117": [
+        13,
+        19
+      ],
+      "118": [
+        13,
+        19
+      ],
+      "119": [
+        13,
+        19
+      ],
+      "123": [
+        14,
+        20
+      ],
+      "136": [
+        15,
+        22
+      ]
+    }
+  },
+  "build": {
+    "binaries": [
+      {
+        "bytes": 36624,
+        "path": "results/densebank_2043_20261128/generated/sl2033_v1.dylib",
+        "sha256": "f9c36acd9144ef536d4c8adeefdc16da9b2e3f5a23c9bc1f73ce81784b1b60ed"
+      },
+      {
+        "bytes": 35264,
+        "path": "results/densebank_2043_20261128/generated/db2043_bank.dylib",
+        "sha256": "2c05d26f13187a8171e963613fd41fc8ede0d0b01de171b9cbb5816e27187fc1"
+      }
+    ],
+    "commands": [
+      [
+        "clang++",
+        "-std=c++20",
+        "-O3",
+        "-DNDEBUG",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-dynamiclib",
+        "scripts/db2043_bank.cpp",
+        "-o",
+        "results/densebank_2043_20261128/generated/db2043_bank.dylib"
+      ]
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+    "unchanged_legacy_binary": {
+      "bytes": 36624,
+      "path": "results/schedland_2033_20261128/generated/sl2033_v1.dylib",
+      "sha256": "f9c36acd9144ef536d4c8adeefdc16da9b2e3f5a23c9bc1f73ce81784b1b60ed"
+    }
+  },
+  "density_rule": "All overlapping windows from first through last of L consecutive letters in the central 80% (normalized characters) of each disjoint public book. Pool counts by language. Inclusive nearest-rank 5th and 95th percentiles. For a body of N cells admit S iff S lies within the interval at L=N-S. These sets are contiguous. No answer space count enters the table or worker.",
+  "density_sources": {
+    "en": [
+      {
+        "file": {
+          "bytes": 772386,
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+          "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+        },
+        "normalized_sha256": "cffaeb620d29feb0ff785d097f6e1b14b53faf0f1eac851c9fb206d18823f4e1",
+        "pg": 1342,
+        "public_url": "https://www.gutenberg.org/ebooks/1342",
+        "span": [
+          69249,
+          623248
+        ]
+      }
+    ],
+    "fi": [
+      {
+        "file": {
+          "bytes": 878149,
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+          "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+        },
+        "normalized_sha256": "936c68788ce0bc66090badfed0f33357f9fb87c941e18e9934feac5c3463112a",
+        "pg": 13691,
+        "public_url": "https://www.gutenberg.org/ebooks/13691",
+        "span": [
+          76647,
+          689826
+        ]
+      },
+      {
+        "file": {
+          "bytes": 937043,
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+          "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+        },
+        "normalized_sha256": "5e24168ed177f66e5b7c14e87f32039502ea63bf8fa57cdea7880df9f2c171f5",
+        "pg": 13920,
+        "public_url": "https://www.gutenberg.org/ebooks/13920",
+        "span": [
+          81039,
+          729351
+        ]
+      }
+    ]
+  },
+  "diagnostic": {
+    "distances": [
+      8,
+      32,
+      128
+    ],
+    "rule": "Fresh draws in archived monotone legal Hamming shells, no search. Random draws are exactly uniform conditioned on all body bands.",
+    "samples_per_bin": 50,
+    "seeds": {
+      "price-en1": 5298555468567832427,
+      "price-en2": 3194473402261394334,
+      "price-fi1": 12092398093996446030,
+      "price-fi2": 11070452552386587110
+    }
+  },
+  "eye_reads": 0,
+  "files": [
+    {
+      "bytes": 6713,
+      "path": "scripts/db2043_bank.cpp",
+      "sha256": "f0251ca05e923e3cece954b373a5c748fffcc6bcd5790cb2202522321a7b3229"
+    },
+    {
+      "bytes": 5546,
+      "path": "scripts/db2043_model.py",
+      "sha256": "fee924f8c6bba2b13e306549e21a6d2203fa9db822eecbe1a8060bc7135b2e40"
+    },
+    {
+      "bytes": 9209,
+      "path": "scripts/db2043_cases.py",
+      "sha256": "b5b7253f1950587047c06380d35c956c842884c35b08204fe7f15b8772666ad0"
+    },
+    {
+      "bytes": 19267,
+      "path": "scripts/db2043_run.py",
+      "sha256": "7bc5f49e727a9f8239442e896ca510eb48aa8eae0671065eae5878129a158b4b"
+    },
+    {
+      "bytes": 18152,
+      "path": "scripts/db2043_search.py",
+      "sha256": "9a61ffc6b2d8b6ff410ebc9900c6e5e231c29e28541f6fd967aa47796195a10a"
+    },
+    {
+      "bytes": 11877,
+      "path": "scripts/sl2033_v1.cpp",
+      "sha256": "f08a08ac059194f75a4a7ced0fbc34ee4e1fef7158ab8293f92d08fe5ff069cb"
+    },
+    {
+      "bytes": 13119,
+      "path": "scripts/sl2033_model.py",
+      "sha256": "ab26f0abf38cc807b974cb4242508e34768c206ca4c22f924c06c261b6fe93cb"
+    },
+    {
+      "bytes": 21513,
+      "path": "scripts/sl2033_run.py",
+      "sha256": "7cb77fb1c61be2789ed4d241854f006d2be22d1594a9dba0e5e4d84988cd6bd2"
+    },
+    {
+      "bytes": 5344,
+      "path": "scripts/wb2008_model.py",
+      "sha256": "8d3e8eee6b06c5a2f965afd88b82a8e36c6480d2bf29023dbce5ca6eb2abc748"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 8709,
+      "path": "scripts/pl1988_model.py",
+      "sha256": "c13174e024906089b23a7ddb2bc9446bf5508e20ebcbf7d60d2c5f27edad6abf"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 5715,
+      "path": "scripts/ws1993_cases.py",
+      "sha256": "916c9a722ad0ae84fa14f3bb2fb315f9a4d5c06a292a285f7f6223334a4a2167"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 27173,
+      "path": "scripts/dr2012_v1.cpp",
+      "sha256": "b7ea5ab8fc25c58e7d2d91f3a814883980e4f8eb7dddce1423ad33d38de8e4a9"
+    }
+  ],
+  "fresh": {
+    "control_seeds": {
+      "W4": 14901398764575795707,
+      "shuffle": 5789900916703824294,
+      "wrong12": 11302668856130876204
+    },
+    "controls": {
+      "W4": "fresh-fi2",
+      "shuffle": "fresh-en2",
+      "wrong12": "fresh-en1"
+    },
+    "cpu_s_per_case": 1200,
+    "gate": "At least 3/4 Vprime=0 with exact planted deck and nine-body replay. No legal control replays. Seal all before grading.",
+    "plants": [
+      "fresh-en1",
+      "fresh-en2",
+      "fresh-fi1",
+      "fresh-fi2"
+    ],
+    "seeds": {
+      "W4": 6443199944702431301,
+      "fresh-en1": 1362636976444974372,
+      "fresh-en2": 2900725251138808603,
+      "fresh-fi1": 11815131010298810099,
+      "fresh-fi2": 6443199944702431301,
+      "shuffle": 2900725251138808603,
+      "wrong12": 1362636976444974372
+    },
+    "source_rule": "Single-seed recursive tree draws on disjoint books. Project legacy copy windows, reject grammar or identical corpus windows. The density band does not select plants."
+  },
+  "fresh_frame": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "opening_pairs": [
+      [
+        0,
+        1,
+        22
+      ],
+      [
+        0,
+        2,
+        22
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        0,
+        5,
+        1
+      ],
+      [
+        0,
+        6,
+        1
+      ],
+      [
+        0,
+        7,
+        1
+      ],
+      [
+        0,
+        8,
+        1
+      ],
+      [
+        1,
+        2,
+        22
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        5,
+        1
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        1,
+        7,
+        1
+      ],
+      [
+        1,
+        8,
+        1
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        4,
+        1
+      ],
+      [
+        2,
+        5,
+        1
+      ],
+      [
+        2,
+        6,
+        1
+      ],
+      [
+        2,
+        7,
+        1
+      ],
+      [
+        2,
+        8,
+        1
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        3,
+        5,
+        4
+      ],
+      [
+        3,
+        6,
+        4
+      ],
+      [
+        3,
+        7,
+        4
+      ],
+      [
+        3,
+        8,
+        4
+      ],
+      [
+        4,
+        5,
+        4
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        4,
+        7,
+        7
+      ],
+      [
+        4,
+        8,
+        7
+      ],
+      [
+        5,
+        6,
+        4
+      ],
+      [
+        5,
+        7,
+        4
+      ],
+      [
+        5,
+        8,
+        4
+      ],
+      [
+        6,
+        7,
+        19
+      ],
+      [
+        6,
+        8,
+        19
+      ],
+      [
+        7,
+        8,
+        19
+      ]
+    ],
+    "opening_tree": [
+      [
+        1,
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        4,
+        [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      [
+        7,
+        [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        19,
+        [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      [
+        22,
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    ],
+    "planted_windows": [
+      [
+        0,
+        52,
+        2,
+        64,
+        25
+      ],
+      [
+        1,
+        28,
+        2,
+        33,
+        28
+      ],
+      [
+        1,
+        31,
+        2,
+        71,
+        25
+      ],
+      [
+        1,
+        59,
+        2,
+        69,
+        27
+      ],
+      [
+        1,
+        61,
+        2,
+        36,
+        25
+      ],
+      [
+        4,
+        62,
+        6,
+        71,
+        28
+      ],
+      [
+        4,
+        62,
+        7,
+        74,
+        28
+      ],
+      [
+        4,
+        62,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        56,
+        8,
+        57,
+        33
+      ],
+      [
+        6,
+        67,
+        7,
+        70,
+        34
+      ],
+      [
+        6,
+        67,
+        8,
+        68,
+        30
+      ],
+      [
+        6,
+        70,
+        8,
+        71,
+        28
+      ],
+      [
+        6,
+        71,
+        8,
+        72,
+        28
+      ],
+      [
+        6,
+        81,
+        7,
+        84,
+        26
+      ],
+      [
+        7,
+        33,
+        8,
+        32,
+        33
+      ],
+      [
+        7,
+        67,
+        8,
+        65,
+        33
+      ],
+      [
+        7,
+        73,
+        8,
+        71,
+        28
+      ],
+      [
+        7,
+        74,
+        8,
+        72,
+        28
+      ]
+    ]
+  },
+  "fresh_seeds": {
+    "fresh-en1": {
+      "bank": 16870704079334824033,
+      "move": 7401753130696501484,
+      "source": 10173007046290009288
+    },
+    "fresh-en2": {
+      "bank": 4874517127288099948,
+      "move": 15156964519509584904,
+      "source": 2912462190534805618
+    },
+    "fresh-fi1": {
+      "bank": 17941496205001337626,
+      "move": 13067491647028928030,
+      "source": 12139604052905295059
+    },
+    "fresh-fi2": {
+      "bank": 7271027901622778297,
+      "move": 5630958164312202059,
+      "source": 1010818442272232251
+    }
+  },
+  "fresh_sources": {
+    "en": {
+      "file": {
+        "bytes": 407719,
+        "path": "results/deckready_2012_20261128/generated/text84.txt",
+        "sha256": "be90ec7c7437871c4440f4a40f56e89665876053089719d049c35dfa8637779f"
+      },
+      "normalized_sha256": "be90ec7c7437871c4440f4a40f56e89665876053089719d049c35dfa8637779f",
+      "pg": 84,
+      "public_url": "https://www.gutenberg.org/ebooks/84",
+      "span": [
+        40771,
+        366947
+      ]
+    },
+    "fi": {
+      "file": {
+        "bytes": 598274,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      "normalized_sha256": "e22e357d3f6a1fe6963abdb04a35caf7e1760f427bc9d0c5582872fdef2e29e0",
+      "pg": 36190,
+      "public_url": "https://www.gutenberg.org/ebooks/36190",
+      "span": [
+        51944,
+        467502
+      ]
+    }
+  },
+  "historical": {
+    "FREEZE": {
+      "bytes": 6560,
+      "path": "results/schedland_2033_20261128/FREEZE.json",
+      "sha256": "8e1bd7fada681d1c7f0e2364f5571bb2bc64edc6ec3163d8cb6bd2e881bce626"
+    },
+    "G1_FREEZE": {
+      "bytes": 4662,
+      "path": "results/schedland_2033_20261128/G1_FREEZE.json",
+      "sha256": "47d88084412a7011dd78aed12a61e4c98f0d40f19dbcc2654c59d0e493d34cd1"
+    },
+    "G1_PACKETS": {
+      "bytes": 2113,
+      "path": "results/schedland_2033_20261128/G1_PACKETS.json",
+      "sha256": "0338cc8fbab276a4f80568297448f3793439c9eb77579bc4bd658f6b05f13e7d"
+    },
+    "G1_SEAL": {
+      "bytes": 1604,
+      "path": "results/schedland_2033_20261128/G1_SEAL.json",
+      "sha256": "9e4cae04a067e7ff15bc9324a3227faba914834720cd015c4654d416fd3df3bd"
+    },
+    "LANDSCAPE": {
+      "bytes": 19934,
+      "path": "results/schedland_2033_20261128/LANDSCAPE.json",
+      "sha256": "9a6af61e24dc01ba73a7716d72633d977fa0e61c332b95b0582c36eaa9c015e8"
+    },
+    "STAGE0": {
+      "bytes": 14983,
+      "path": "results/schedland_2033_20261128/STAGE0.json",
+      "sha256": "25d651b6d207dd80e346759123d39bfb94d284aad02dfbdaf5f3bd2532eda42c"
+    },
+    "STAGE2": {
+      "bytes": 19925,
+      "path": "results/schedland_2033_20261128/STAGE2.json",
+      "sha256": "f678e6102fb2f9400d7fb7ce84b5a95dae67e42bac5095992b609a5ff0f796b3"
+    }
+  },
+  "letter_count_quantiles": {
+    "en": {
+      "49": {
+        "quantiles": [
+          8,
+          14
+        ],
+        "windows": 451223
+      },
+      "50": {
+        "quantiles": [
+          8,
+          14
+        ],
+        "windows": 451222
+      },
+      "51": {
+        "quantiles": [
+          9,
+          14
+        ],
+        "windows": 451221
+      },
+      "52": {
+        "quantiles": [
+          9,
+          15
+        ],
+        "windows": 451220
+      },
+      "53": {
+        "quantiles": [
+          9,
+          15
+        ],
+        "windows": 451219
+      },
+      "54": {
+        "quantiles": [
+          9,
+          15
+        ],
+        "windows": 451218
+      },
+      "55": {
+        "quantiles": [
+          9,
+          15
+        ],
+        "windows": 451217
+      },
+      "56": {
+        "quantiles": [
+          10,
+          16
+        ],
+        "windows": 451216
+      },
+      "57": {
+        "quantiles": [
+          10,
+          16
+        ],
+        "windows": 451215
+      },
+      "58": {
+        "quantiles": [
+          10,
+          16
+        ],
+        "windows": 451214
+      },
+      "59": {
+        "quantiles": [
+          10,
+          16
+        ],
+        "windows": 451213
+      },
+      "60": {
+        "quantiles": [
+          10,
+          17
+        ],
+        "windows": 451212
+      },
+      "61": {
+        "quantiles": [
+          11,
+          17
+        ],
+        "windows": 451211
+      },
+      "62": {
+        "quantiles": [
+          11,
+          17
+        ],
+        "windows": 451210
+      },
+      "63": {
+        "quantiles": [
+          11,
+          17
+        ],
+        "windows": 451209
+      },
+      "64": {
+        "quantiles": [
+          11,
+          18
+        ],
+        "windows": 451208
+      },
+      "65": {
+        "quantiles": [
+          11,
+          18
+        ],
+        "windows": 451207
+      },
+      "66": {
+        "quantiles": [
+          12,
+          18
+        ],
+        "windows": 451206
+      },
+      "67": {
+        "quantiles": [
+          12,
+          19
+        ],
+        "windows": 451205
+      },
+      "68": {
+        "quantiles": [
+          12,
+          19
+        ],
+        "windows": 451204
+      },
+      "69": {
+        "quantiles": [
+          12,
+          19
+        ],
+        "windows": 451203
+      },
+      "70": {
+        "quantiles": [
+          12,
+          19
+        ],
+        "windows": 451202
+      },
+      "71": {
+        "quantiles": [
+          13,
+          20
+        ],
+        "windows": 451201
+      },
+      "72": {
+        "quantiles": [
+          13,
+          20
+        ],
+        "windows": 451200
+      },
+      "73": {
+        "quantiles": [
+          13,
+          20
+        ],
+        "windows": 451199
+      },
+      "74": {
+        "quantiles": [
+          13,
+          20
+        ],
+        "windows": 451198
+      },
+      "75": {
+        "quantiles": [
+          13,
+          21
+        ],
+        "windows": 451197
+      },
+      "76": {
+        "quantiles": [
+          14,
+          21
+        ],
+        "windows": 451196
+      },
+      "77": {
+        "quantiles": [
+          14,
+          21
+        ],
+        "windows": 451195
+      },
+      "78": {
+        "quantiles": [
+          14,
+          21
+        ],
+        "windows": 451194
+      },
+      "79": {
+        "quantiles": [
+          14,
+          22
+        ],
+        "windows": 451193
+      },
+      "80": {
+        "quantiles": [
+          14,
+          22
+        ],
+        "windows": 451192
+      },
+      "81": {
+        "quantiles": [
+          15,
+          22
+        ],
+        "windows": 451191
+      },
+      "82": {
+        "quantiles": [
+          15,
+          22
+        ],
+        "windows": 451190
+      },
+      "83": {
+        "quantiles": [
+          15,
+          23
+        ],
+        "windows": 451189
+      },
+      "84": {
+        "quantiles": [
+          15,
+          23
+        ],
+        "windows": 451188
+      },
+      "85": {
+        "quantiles": [
+          15,
+          23
+        ],
+        "windows": 451187
+      },
+      "86": {
+        "quantiles": [
+          16,
+          23
+        ],
+        "windows": 451186
+      },
+      "87": {
+        "quantiles": [
+          16,
+          24
+        ],
+        "windows": 451185
+      },
+      "88": {
+        "quantiles": [
+          16,
+          24
+        ],
+        "windows": 451184
+      },
+      "89": {
+        "quantiles": [
+          16,
+          24
+        ],
+        "windows": 451183
+      },
+      "90": {
+        "quantiles": [
+          16,
+          24
+        ],
+        "windows": 451182
+      },
+      "91": {
+        "quantiles": [
+          17,
+          25
+        ],
+        "windows": 451181
+      },
+      "92": {
+        "quantiles": [
+          17,
+          25
+        ],
+        "windows": 451180
+      },
+      "93": {
+        "quantiles": [
+          17,
+          25
+        ],
+        "windows": 451179
+      },
+      "94": {
+        "quantiles": [
+          17,
+          26
+        ],
+        "windows": 451178
+      },
+      "95": {
+        "quantiles": [
+          17,
+          26
+        ],
+        "windows": 451177
+      },
+      "96": {
+        "quantiles": [
+          18,
+          26
+        ],
+        "windows": 451176
+      },
+      "97": {
+        "quantiles": [
+          18,
+          26
+        ],
+        "windows": 451175
+      },
+      "98": {
+        "quantiles": [
+          18,
+          27
+        ],
+        "windows": 451174
+      },
+      "99": {
+        "quantiles": [
+          18,
+          27
+        ],
+        "windows": 451173
+      },
+      "100": {
+        "quantiles": [
+          18,
+          27
+        ],
+        "windows": 451172
+      },
+      "101": {
+        "quantiles": [
+          19,
+          27
+        ],
+        "windows": 451171
+      },
+      "102": {
+        "quantiles": [
+          19,
+          28
+        ],
+        "windows": 451170
+      },
+      "103": {
+        "quantiles": [
+          19,
+          28
+        ],
+        "windows": 451169
+      },
+      "104": {
+        "quantiles": [
+          19,
+          28
+        ],
+        "windows": 451168
+      },
+      "105": {
+        "quantiles": [
+          19,
+          28
+        ],
+        "windows": 451167
+      },
+      "106": {
+        "quantiles": [
+          20,
+          29
+        ],
+        "windows": 451166
+      },
+      "107": {
+        "quantiles": [
+          20,
+          29
+        ],
+        "windows": 451165
+      },
+      "108": {
+        "quantiles": [
+          20,
+          29
+        ],
+        "windows": 451164
+      },
+      "109": {
+        "quantiles": [
+          20,
+          29
+        ],
+        "windows": 451163
+      },
+      "110": {
+        "quantiles": [
+          21,
+          30
+        ],
+        "windows": 451162
+      },
+      "111": {
+        "quantiles": [
+          21,
+          30
+        ],
+        "windows": 451161
+      },
+      "112": {
+        "quantiles": [
+          21,
+          30
+        ],
+        "windows": 451160
+      },
+      "113": {
+        "quantiles": [
+          21,
+          30
+        ],
+        "windows": 451159
+      },
+      "114": {
+        "quantiles": [
+          21,
+          31
+        ],
+        "windows": 451158
+      },
+      "115": {
+        "quantiles": [
+          22,
+          31
+        ],
+        "windows": 451157
+      },
+      "116": {
+        "quantiles": [
+          22,
+          31
+        ],
+        "windows": 451156
+      },
+      "117": {
+        "quantiles": [
+          22,
+          31
+        ],
+        "windows": 451155
+      },
+      "118": {
+        "quantiles": [
+          22,
+          32
+        ],
+        "windows": 451154
+      },
+      "119": {
+        "quantiles": [
+          22,
+          32
+        ],
+        "windows": 451153
+      },
+      "120": {
+        "quantiles": [
+          23,
+          32
+        ],
+        "windows": 451152
+      },
+      "121": {
+        "quantiles": [
+          23,
+          32
+        ],
+        "windows": 451151
+      },
+      "122": {
+        "quantiles": [
+          23,
+          33
+        ],
+        "windows": 451150
+      },
+      "123": {
+        "quantiles": [
+          23,
+          33
+        ],
+        "windows": 451149
+      },
+      "124": {
+        "quantiles": [
+          23,
+          33
+        ],
+        "windows": 451148
+      },
+      "125": {
+        "quantiles": [
+          24,
+          33
+        ],
+        "windows": 451147
+      },
+      "126": {
+        "quantiles": [
+          24,
+          34
+        ],
+        "windows": 451146
+      },
+      "127": {
+        "quantiles": [
+          24,
+          34
+        ],
+        "windows": 451145
+      },
+      "128": {
+        "quantiles": [
+          24,
+          34
+        ],
+        "windows": 451144
+      },
+      "129": {
+        "quantiles": [
+          24,
+          34
+        ],
+        "windows": 451143
+      },
+      "130": {
+        "quantiles": [
+          25,
+          35
+        ],
+        "windows": 451142
+      },
+      "131": {
+        "quantiles": [
+          25,
+          35
+        ],
+        "windows": 451141
+      },
+      "132": {
+        "quantiles": [
+          25,
+          35
+        ],
+        "windows": 451140
+      },
+      "133": {
+        "quantiles": [
+          25,
+          35
+        ],
+        "windows": 451139
+      },
+      "134": {
+        "quantiles": [
+          25,
+          36
+        ],
+        "windows": 451138
+      },
+      "135": {
+        "quantiles": [
+          26,
+          36
+        ],
+        "windows": 451137
+      },
+      "136": {
+        "quantiles": [
+          26,
+          36
+        ],
+        "windows": 451136
+      }
+    },
+    "fi": {
+      "49": {
+        "quantiles": [
+          5,
+          10
+        ],
+        "windows": 1086218
+      },
+      "50": {
+        "quantiles": [
+          6,
+          10
+        ],
+        "windows": 1086216
+      },
+      "51": {
+        "quantiles": [
+          6,
+          11
+        ],
+        "windows": 1086214
+      },
+      "52": {
+        "quantiles": [
+          6,
+          11
+        ],
+        "windows": 1086212
+      },
+      "53": {
+        "quantiles": [
+          6,
+          11
+        ],
+        "windows": 1086210
+      },
+      "54": {
+        "quantiles": [
+          6,
+          11
+        ],
+        "windows": 1086208
+      },
+      "55": {
+        "quantiles": [
+          6,
+          11
+        ],
+        "windows": 1086206
+      },
+      "56": {
+        "quantiles": [
+          6,
+          11
+        ],
+        "windows": 1086204
+      },
+      "57": {
+        "quantiles": [
+          7,
+          12
+        ],
+        "windows": 1086202
+      },
+      "58": {
+        "quantiles": [
+          7,
+          12
+        ],
+        "windows": 1086200
+      },
+      "59": {
+        "quantiles": [
+          7,
+          12
+        ],
+        "windows": 1086198
+      },
+      "60": {
+        "quantiles": [
+          7,
+          12
+        ],
+        "windows": 1086196
+      },
+      "61": {
+        "quantiles": [
+          7,
+          12
+        ],
+        "windows": 1086194
+      },
+      "62": {
+        "quantiles": [
+          7,
+          13
+        ],
+        "windows": 1086192
+      },
+      "63": {
+        "quantiles": [
+          7,
+          13
+        ],
+        "windows": 1086190
+      },
+      "64": {
+        "quantiles": [
+          7,
+          13
+        ],
+        "windows": 1086188
+      },
+      "65": {
+        "quantiles": [
+          8,
+          13
+        ],
+        "windows": 1086186
+      },
+      "66": {
+        "quantiles": [
+          8,
+          13
+        ],
+        "windows": 1086184
+      },
+      "67": {
+        "quantiles": [
+          8,
+          14
+        ],
+        "windows": 1086182
+      },
+      "68": {
+        "quantiles": [
+          8,
+          14
+        ],
+        "windows": 1086180
+      },
+      "69": {
+        "quantiles": [
+          8,
+          14
+        ],
+        "windows": 1086178
+      },
+      "70": {
+        "quantiles": [
+          8,
+          14
+        ],
+        "windows": 1086176
+      },
+      "71": {
+        "quantiles": [
+          8,
+          14
+        ],
+        "windows": 1086174
+      },
+      "72": {
+        "quantiles": [
+          9,
+          14
+        ],
+        "windows": 1086172
+      },
+      "73": {
+        "quantiles": [
+          9,
+          15
+        ],
+        "windows": 1086170
+      },
+      "74": {
+        "quantiles": [
+          9,
+          15
+        ],
+        "windows": 1086168
+      },
+      "75": {
+        "quantiles": [
+          9,
+          15
+        ],
+        "windows": 1086166
+      },
+      "76": {
+        "quantiles": [
+          9,
+          15
+        ],
+        "windows": 1086164
+      },
+      "77": {
+        "quantiles": [
+          9,
+          15
+        ],
+        "windows": 1086162
+      },
+      "78": {
+        "quantiles": [
+          9,
+          16
+        ],
+        "windows": 1086160
+      },
+      "79": {
+        "quantiles": [
+          10,
+          16
+        ],
+        "windows": 1086158
+      },
+      "80": {
+        "quantiles": [
+          10,
+          16
+        ],
+        "windows": 1086156
+      },
+      "81": {
+        "quantiles": [
+          10,
+          16
+        ],
+        "windows": 1086154
+      },
+      "82": {
+        "quantiles": [
+          10,
+          16
+        ],
+        "windows": 1086152
+      },
+      "83": {
+        "quantiles": [
+          10,
+          17
+        ],
+        "windows": 1086150
+      },
+      "84": {
+        "quantiles": [
+          10,
+          17
+        ],
+        "windows": 1086148
+      },
+      "85": {
+        "quantiles": [
+          10,
+          17
+        ],
+        "windows": 1086146
+      },
+      "86": {
+        "quantiles": [
+          11,
+          17
+        ],
+        "windows": 1086144
+      },
+      "87": {
+        "quantiles": [
+          11,
+          17
+        ],
+        "windows": 1086142
+      },
+      "88": {
+        "quantiles": [
+          11,
+          17
+        ],
+        "windows": 1086140
+      },
+      "89": {
+        "quantiles": [
+          11,
+          18
+        ],
+        "windows": 1086138
+      },
+      "90": {
+        "quantiles": [
+          11,
+          18
+        ],
+        "windows": 1086136
+      },
+      "91": {
+        "quantiles": [
+          11,
+          18
+        ],
+        "windows": 1086134
+      },
+      "92": {
+        "quantiles": [
+          11,
+          18
+        ],
+        "windows": 1086132
+      },
+      "93": {
+        "quantiles": [
+          11,
+          18
+        ],
+        "windows": 1086130
+      },
+      "94": {
+        "quantiles": [
+          12,
+          19
+        ],
+        "windows": 1086128
+      },
+      "95": {
+        "quantiles": [
+          12,
+          19
+        ],
+        "windows": 1086126
+      },
+      "96": {
+        "quantiles": [
+          12,
+          19
+        ],
+        "windows": 1086124
+      },
+      "97": {
+        "quantiles": [
+          12,
+          19
+        ],
+        "windows": 1086122
+      },
+      "98": {
+        "quantiles": [
+          12,
+          19
+        ],
+        "windows": 1086120
+      },
+      "99": {
+        "quantiles": [
+          12,
+          19
+        ],
+        "windows": 1086118
+      },
+      "100": {
+        "quantiles": [
+          12,
+          20
+        ],
+        "windows": 1086116
+      },
+      "101": {
+        "quantiles": [
+          13,
+          20
+        ],
+        "windows": 1086114
+      },
+      "102": {
+        "quantiles": [
+          13,
+          20
+        ],
+        "windows": 1086112
+      },
+      "103": {
+        "quantiles": [
+          13,
+          20
+        ],
+        "windows": 1086110
+      },
+      "104": {
+        "quantiles": [
+          13,
+          20
+        ],
+        "windows": 1086108
+      },
+      "105": {
+        "quantiles": [
+          13,
+          21
+        ],
+        "windows": 1086106
+      },
+      "106": {
+        "quantiles": [
+          13,
+          21
+        ],
+        "windows": 1086104
+      },
+      "107": {
+        "quantiles": [
+          13,
+          21
+        ],
+        "windows": 1086102
+      },
+      "108": {
+        "quantiles": [
+          14,
+          21
+        ],
+        "windows": 1086100
+      },
+      "109": {
+        "quantiles": [
+          14,
+          21
+        ],
+        "windows": 1086098
+      },
+      "110": {
+        "quantiles": [
+          14,
+          22
+        ],
+        "windows": 1086096
+      },
+      "111": {
+        "quantiles": [
+          14,
+          22
+        ],
+        "windows": 1086094
+      },
+      "112": {
+        "quantiles": [
+          14,
+          22
+        ],
+        "windows": 1086092
+      },
+      "113": {
+        "quantiles": [
+          14,
+          22
+        ],
+        "windows": 1086090
+      },
+      "114": {
+        "quantiles": [
+          14,
+          22
+        ],
+        "windows": 1086088
+      },
+      "115": {
+        "quantiles": [
+          15,
+          22
+        ],
+        "windows": 1086086
+      },
+      "116": {
+        "quantiles": [
+          15,
+          23
+        ],
+        "windows": 1086084
+      },
+      "117": {
+        "quantiles": [
+          15,
+          23
+        ],
+        "windows": 1086082
+      },
+      "118": {
+        "quantiles": [
+          15,
+          23
+        ],
+        "windows": 1086080
+      },
+      "119": {
+        "quantiles": [
+          15,
+          23
+        ],
+        "windows": 1086078
+      },
+      "120": {
+        "quantiles": [
+          15,
+          23
+        ],
+        "windows": 1086076
+      },
+      "121": {
+        "quantiles": [
+          15,
+          24
+        ],
+        "windows": 1086074
+      },
+      "122": {
+        "quantiles": [
+          16,
+          24
+        ],
+        "windows": 1086072
+      },
+      "123": {
+        "quantiles": [
+          16,
+          24
+        ],
+        "windows": 1086070
+      },
+      "124": {
+        "quantiles": [
+          16,
+          24
+        ],
+        "windows": 1086068
+      },
+      "125": {
+        "quantiles": [
+          16,
+          24
+        ],
+        "windows": 1086066
+      },
+      "126": {
+        "quantiles": [
+          16,
+          24
+        ],
+        "windows": 1086064
+      },
+      "127": {
+        "quantiles": [
+          16,
+          25
+        ],
+        "windows": 1086062
+      },
+      "128": {
+        "quantiles": [
+          16,
+          25
+        ],
+        "windows": 1086060
+      },
+      "129": {
+        "quantiles": [
+          17,
+          25
+        ],
+        "windows": 1086058
+      },
+      "130": {
+        "quantiles": [
+          17,
+          25
+        ],
+        "windows": 1086056
+      },
+      "131": {
+        "quantiles": [
+          17,
+          25
+        ],
+        "windows": 1086054
+      },
+      "132": {
+        "quantiles": [
+          17,
+          26
+        ],
+        "windows": 1086052
+      },
+      "133": {
+        "quantiles": [
+          17,
+          26
+        ],
+        "windows": 1086050
+      },
+      "134": {
+        "quantiles": [
+          17,
+          26
+        ],
+        "windows": 1086048
+      },
+      "135": {
+        "quantiles": [
+          17,
+          26
+        ],
+        "windows": 1086046
+      },
+      "136": {
+        "quantiles": [
+          18,
+          26
+        ],
+        "windows": 1086044
+      }
+    }
+  },
+  "pilot": {
+    "control_seeds": {
+      "shuffle": 1916551081362137368,
+      "wrong12": 232814628272581232
+    },
+    "controls": {
+      "shuffle": "price-en1",
+      "wrong12": "price-en1"
+    },
+    "cpu_s_per_case": 300,
+    "gate": "At least 2/4 exact planted decks with Vprime=0, or at least 3/4 have Vprime strictly below both complete controls and are within 64 decisions.",
+    "plants": [
+      "price-en1",
+      "price-en2",
+      "price-fi1",
+      "price-fi2"
+    ],
+    "seeds": {
+      "price-en1": 1608158498146555831,
+      "price-en2": 1978473873032767390,
+      "price-fi1": 8607302532375127341,
+      "price-fi2": 9359496388436637466,
+      "shuffle": 1608158498146555831,
+      "wrong12": 1608158498146555831
+    }
+  },
+  "reader": {
+    "correct_letters_percentage": 98,
+    "cpu_s_per_case": 1200,
+    "executable": {
+      "bytes": 93224,
+      "path": "results/deckready_2012_20261128/generated/co2012-v1",
+      "sha256": "7b36d03439c48808b11af53a7f98b6c2205bc614b5e69f485c021bcb5a77e5eb"
+    },
+    "freeze": {
+      "bytes": 16153,
+      "path": "results/deckready_2012_20261128/FREEZE.json",
+      "sha256": "c2741e586cf3c1c23dede04c480fd4a514c35c530afba9e02c1b250b961b9f17"
+    },
+    "models": {
+      "en": {
+        "bytes": 2370924,
+        "path": "results/deckready_2012_20261128/generated/co2000/en.lm",
+        "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+      },
+      "fi": {
+        "bytes": 2370924,
+        "path": "results/deckready_2012_20261128/generated/co2000/fi.lm",
+        "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+      }
+    }
+  },
+  "score": "Use sl2033-v1 unchanged. Only when V=1, get G from zero-anchor separator sites. Exact read-edit count for <=7 cards, weighted independent-path relaxation at 83. The relaxation shares one reader bank across pinned glyphs, permits independent unpinned origins/banks, and omits bank cardinality after verifying feasible size. A failed exact fit supplies a floor of one. Report N_letter+1 for impossible separator banks. Vprime=V+G. A zero always has a native exact witness.",
+  "solver": "sl2043-v1",
+  "status": "FROZEN",
+  "utc": "2026-11-28T21:48:05.743+00:00"
+}
