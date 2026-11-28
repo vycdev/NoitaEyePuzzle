@@ -1,0 +1,376 @@
+{
+  "binaries": [
+    {
+      "bytes": 155560,
+      "path": "results/guardsupport_1989_20261128/generated/gs1989-v1",
+      "sha256": "ab22737f17ea2480979072f9b03f1afc7123fe63b087993a851ad70c83b76f9d"
+    },
+    {
+      "bytes": 154080,
+      "path": "results/guardsupport_1989_20261128/generated/gs1989-reader-v1",
+      "sha256": "eb895ba76dfd9b13b30a7867a224eb94fb56d6ba799189586378841212ed8afc"
+    }
+  ],
+  "block_size": 8,
+  "build_products": [
+    {
+      "bytes": 85388,
+      "path": "results/guardsupport_1989_20261128/generated/gs1989_root_kernel.inc",
+      "sha256": "cfa8cdf5f41da7ba5d32884e30d3070b83db349879c4c2ccd59937998eee1d2c"
+    },
+    {
+      "bytes": 68852,
+      "path": "results/guardsupport_1989_20261128/generated/gs1989_reader.cpp",
+      "sha256": "3c823f75eea9f0815d83bcb4658a608e0b3fe1b8118b5c58a221a28bf9e95c5e"
+    }
+  ],
+  "checker_sources": [
+    {
+      "bytes": 5484,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/pr1963_checker.py",
+      "sha256": "2ca89e2b9662cc37b5edc5806bfb477c361ccc8c50afa527ea1ec85e94b5f9e1"
+    },
+    {
+      "bytes": 4246,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/pr1963_practice.py",
+      "sha256": "09387596708a2a499269591c19cb24bb9c5e845bb2f0ff0f656d81aad9e5fe50"
+    },
+    {
+      "bytes": 15012,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/pr1963_run.py",
+      "sha256": "98777b64700833d5364e2652b5ddb3aa0fa18c539fcfde64a985a9fd5b3c7df2"
+    },
+    {
+      "bytes": 433,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/protectedreads_1963_20261128/STAGE3.json",
+      "sha256": "e4742bc3c886d438c30e7665b9bfb057839866b7e1292eb6c37a878c7b79971c"
+    }
+  ],
+  "control_rule": "W4 uses capped ordinary rows with the no-double filter and a guarded width-four space row. Glyph shuffle uses a separately drawn guarded English deck and keeps every opening cell and per-body multiset and double count. The other controls are step 1950 L1249, a wrong space schedule on guarded EN, and step 1986's unguarded EN1 and FI1 decks.",
+  "crib": {
+    "length_per_message": 24,
+    "mode": "pattern"
+  },
+  "deck_cpu_seconds": 2400,
+  "eyes_accessed": false,
+  "frontier_cap": 256,
+  "guard": "A required moved site excludes itself and its predecessor from every reader domain. Required readers exclude themselves and successors from possible support. Run the clauses around bridge propagation each root round and restrict the terminal reader identically.",
+  "inherited_sources": [
+    {
+      "bytes": 3141,
+      "path": "scripts/mc1986_v1.cpp",
+      "sha256": "da0e5e80b352e36221431121b16b0b6e7ca2c4f6c40d1af093da170dc53c385d"
+    },
+    {
+      "bytes": 579,
+      "path": "scripts/mc1986_root.inc",
+      "sha256": "078950c2940be21f20cc7e4807094ef524312e60446ab5dca41f0bee5b8be1b4"
+    },
+    {
+      "bytes": 6651,
+      "path": "scripts/mc1986_run.py",
+      "sha256": "79c6395035feeddaf8e6f04fb02dd34e80ea8c07a32cd039bc80b5d3d617ef94"
+    },
+    {
+      "bytes": 25693,
+      "path": "scripts/mc1986_census.py",
+      "sha256": "120f4c3a532174f24cbe1b4228b60a0b22a2396d4feb4f489ccc5a19c5780223"
+    },
+    {
+      "bytes": 2659,
+      "path": "scripts/mc1986_toys.py",
+      "sha256": "6fd794dae52a038af9048ce26bdff71f780ba1b8b23d3a1a75a62d7437dffe84"
+    },
+    {
+      "bytes": 84523,
+      "path": "scripts/cs1984_v1.cpp",
+      "sha256": "6bdfc3247e19ad24dc3c6bd601421a1cbe15c7f0393495f5b7842bb1dc1018e7"
+    },
+    {
+      "bytes": 6765,
+      "path": "scripts/cs1984_cubes.py",
+      "sha256": "2913ae2ceec696a219f28eed86b0f25c80bf9fe0cdee5e3b0100dbe12d01dd37"
+    },
+    {
+      "bytes": 4511,
+      "path": "scripts/cs1984_toys.py",
+      "sha256": "2d9aa30015fb90bd5b373be116a8810ea0491fed12e505f169f3844263ff1972"
+    },
+    {
+      "bytes": 5475,
+      "path": "scripts/sb1982_run.py",
+      "sha256": "dc912334cc904ae8ca02adbf0a7f5440929ef934a5c7da62ddcfcfb8f8459c69"
+    },
+    {
+      "bytes": 14601,
+      "path": "scripts/sb1982_pilot.py",
+      "sha256": "014257757421a8a799938a90eecbcac8f369b47661f58accea3d01c6f11b78bb"
+    },
+    {
+      "bytes": 2565,
+      "path": "scripts/sb1982_opening.py",
+      "sha256": "3349321e532cdeda037400a218a111b436378a8b75c31f693fa27d32368f1e38"
+    },
+    {
+      "bytes": 9615,
+      "path": "scripts/ss1981_score.py",
+      "sha256": "b0eb967159d380cf05339f2b24e7168390264875b17adbe5545ef1e6add6bb5b"
+    },
+    {
+      "bytes": 68789,
+      "path": "scripts/su1981_v1.cpp",
+      "sha256": "3df4e46469bfb0811cc120367fee19e29345e31e31535a11fde5d8ad28bc38f9"
+    },
+    {
+      "bytes": 15366,
+      "path": "scripts/su1981_run.py",
+      "sha256": "7c736a7fe7ee41e102dee502b1d17aab10eb3cca518ea1910fd977a63faa7a6a"
+    },
+    {
+      "bytes": 5791,
+      "path": "scripts/su1981_toys.py",
+      "sha256": "e830f03b06db25e2b9f3fdb030d1c174294d1ccfae86da02ba9bed54bc8b20a9"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 18295,
+      "path": "scripts/cc1976_run.py",
+      "sha256": "3ea9a11be1227c560a1e5ac5349f7ae4da370ebaade864d0b9888c7d3e714e07"
+    },
+    {
+      "bytes": 15627,
+      "path": "scripts/cc1976_followup.py",
+      "sha256": "1511a423cc11c2ba0e6d78f4c0664468526c991bec8b0aa1f57e37abbedaa78b"
+    },
+    {
+      "bytes": 20390,
+      "path": "scripts/sf1965_run.py",
+      "sha256": "55c128ff2573e457307288eb0a15bbf50654714d572dcde475449edf6e1e72c6"
+    },
+    {
+      "bytes": 5208,
+      "path": "scripts/jl1966_cases.py",
+      "sha256": "4a8e5731048c4754a860dd71cfc33a49820783687570e20a9113b90d375dd0c8"
+    },
+    {
+      "bytes": 18016,
+      "path": "scripts/bc1958_run.py",
+      "sha256": "72a61802766ce079055485b080b4b0aa6d467b82cdc73958cca25685281391a3"
+    },
+    {
+      "bytes": 15215,
+      "path": "scripts/bi1954_run.py",
+      "sha256": "17859e2ea1dd71f6d04749156489e94f04827e08815aa913bebb4d6be0292db0"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    }
+  ],
+  "ladder": {
+    "full_controls": [
+      [
+        "EN1",
+        "W4"
+      ],
+      [
+        "EN1",
+        "shuffle"
+      ],
+      [
+        "EN1",
+        "L1249"
+      ],
+      [
+        "EN1",
+        "wrong"
+      ],
+      [
+        "EN1",
+        "unguarded"
+      ],
+      [
+        "FI1",
+        "unguarded"
+      ]
+    ],
+    "pattern_k": [
+      24,
+      18,
+      12
+    ],
+    "rule": "Continue the carried K24 states with pilot CPU charged. If any practice deck reads, try both at K18 and K12. Use spaces-only on both at the lowest pattern K that read and draw two English plus two Finnish fresh opened practice plants there, with seeds pushed before drawing."
+  },
+  "min_free_gib": 6,
+  "model": "Read, advance deck left by one, then use a uniform 16-card derangement only for space. Draw its support uniformly from the 29 sites outside the 27 non-adjacent readers and their successors.",
+  "native_workers": 1,
+  "owner_recovery_gate_credit": false,
+  "pilot": {
+    "blocks": 2,
+    "cases": [
+      [
+        "EN1",
+        "plant"
+      ],
+      [
+        "FI1",
+        "plant"
+      ],
+      [
+        "EN1",
+        "W4"
+      ],
+      [
+        "EN1",
+        "shuffle"
+      ]
+    ],
+    "gate": "At least one practice deck completes block 2 with at most 64 survivors. Both controls produce no keys. Report any incomplete counts as lower bounds."
+  },
+  "rank": "Use step 1986's ranked B8 site order unchanged, including sites the guard can later rule out. Rank by expected one-space endpoint touches, with site index ties. Spaces-only or inconsistent geometry uses site order.",
+  "read_rule": "One mechanical key per complete carried support, charging each native read to the same deck budget. Independently check the guard and re-encrypt every witnessed message. Opened practice reads require complete text agreement under one crib-anchored relabeling. Controls must return no keys in the pilot.",
+  "reader": "gs1989-reader-v1",
+  "root_rule": "Enumerate all subset-bit masks of each fixed rank block. Apply inherited and width skips, then one root propagation call per mask. Carry fixed-point support bounds only. Count a full overflowing block and keep its first 256 survivors, then stop.",
+  "seeds": {
+    "EN1": {
+      "bank": 19891101,
+      "move": 19891102
+    },
+    "FI1": {
+      "bank": 19891111,
+      "move": 19891112
+    },
+    "W4": {
+      "bank": 19891121,
+      "move": 19891122
+    },
+    "shuffle": {
+      "bank": 19891131,
+      "move": 19891132,
+      "shuffle": 19891133
+    }
+  },
+  "solver": "gs1989-v1",
+  "sources": [
+    {
+      "bytes": 2014,
+      "path": "scripts/gs1989_build.py",
+      "sha256": "c853a1d967428e43ddeabdbffe30219911963311ed55b75d5acc40a3dba8a48a"
+    },
+    {
+      "bytes": 24806,
+      "path": "scripts/gs1989_census.py",
+      "sha256": "98bcb079dd93c0a125151968f97e4d22e44eb9c715a6b915e60f1be517be818f"
+    },
+    {
+      "bytes": 1044,
+      "path": "scripts/gs1989_guard.inc",
+      "sha256": "179b5282907a23bae0c7cb848b7ff449fc13759373186415cfb01cc30af3827b"
+    },
+    {
+      "bytes": 6015,
+      "path": "scripts/gs1989_plants.py",
+      "sha256": "8aaf1bd1ba69926cb0247acf7bd2ca8897239728474735e8a07cbebe34338569"
+    },
+    {
+      "bytes": 6518,
+      "path": "scripts/gs1989_run.py",
+      "sha256": "f337a5d28c65906a9c323afa5119c43164273104471ea08236d64bbf23ba916f"
+    },
+    {
+      "bytes": 5418,
+      "path": "scripts/gs1989_toys.py",
+      "sha256": "498fd8dda524267c6b04574c5cecd24c7970404fc61cefdc8919dec5b97c019d"
+    },
+    {
+      "bytes": 3134,
+      "path": "scripts/gs1989_v1.cpp",
+      "sha256": "c385b585c76a0ab821aac2caf6adfbd655122e3a590610d8536faab05dde3b67"
+    }
+  ],
+  "stage0": {
+    "bytes": 4374,
+    "path": "results/guardsupport_1989_20261128/STAGE0.json",
+    "sha256": "182aef87dd260a8ca195b0b66a9c151545cc0273605a268a84f5a02ade7cae44"
+  },
+  "synthetic_input_pins": [
+    {
+      "bytes": 11613,
+      "path": "results/sitehit_1950_20261127/generated/EN1-answer.json",
+      "sha256": "b4fad3f4db8888897b10af6c5e7dd159ae615db94d78fd86fa7654ae0dd4b994"
+    },
+    {
+      "bytes": 11588,
+      "path": "results/sitehit_1950_20261127/generated/FI1-answer.json",
+      "sha256": "78aa59da1b4101807076492e2784419624ad6f151616e8d0de580460da8ae9e1"
+    },
+    {
+      "bytes": 22504,
+      "path": "results/sitehit_1950_20261127/generated/EN1-plant.json",
+      "sha256": "6d1ac725714ff8338f0da8d56d7daa15f56c0e2340da703d846394920b3f8afe"
+    },
+    {
+      "bytes": 22447,
+      "path": "results/sitehit_1950_20261127/generated/FI1-plant.json",
+      "sha256": "2c3b3a06bdd1b7ad48073923633a667f7ea4ca20d6e4689d609e58dbabeb5b84"
+    },
+    {
+      "bytes": 22479,
+      "path": "results/sitehit_1950_20261127/generated/EN1-L1249.json",
+      "sha256": "d0973a45ca6b0a9dd528dcdcd28afaf5599f2dc4bcf1b1683da340c1c7f0c05f"
+    }
+  ],
+  "total_solver_processes": 2,
+  "toy_oracle": {
+    "bytes": 24238,
+    "path": "results/guardsupport_1989_20261128/TOYS.json",
+    "sha256": "c87ea8d1b6734cce2788ffef6bf2660a34d6668323aafb2c1098b0ea3d3bf235"
+  },
+  "toy_seeds": [
+    19890000,
+    19890001,
+    19890002,
+    19890003,
+    19890004,
+    19890005,
+    19890006,
+    19890007,
+    19890008,
+    19890009,
+    19890010,
+    19890011,
+    19890012,
+    19890013,
+    19890014,
+    19890015,
+    19890016,
+    19890017,
+    19890018,
+    19890019
+  ]
+}
