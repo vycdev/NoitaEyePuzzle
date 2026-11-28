@@ -1,3 +1,20 @@
+## Daily summary on November 28, 2026 UTC for step 2047
+
+We tested whether quick consistency checks could guide the search for the starting card order on four practice sheets.
+Choosing the space decision with the fewest possible values went deeper overall on the two older examples.
+All four practice searches and both shuffled controls ran out of time without finding a starting card order.
+The diagnostic proved 58 of 80 wrong guesses impossible, and no readable text appeared.
+The next test can use later repeated symbols to catch wrong space guesses sooner.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2047 / 1 / whole schedule | Fast consistency checks can leave deck fitting until a complete schedule and still recover the starting deck. | Check 12 tiny cases and 1,262 archived prefixes, choose an order on two legal archives, then run four fresh sheets and two shuffles. | **Gate P FAIL.** 0/4 exact decks, 0/2 shuffle decks. Gate G stayed closed. [Report](PROPFIRST_20261128.md) |
+| 2047 / 1 / wrong continuations | Cheap propagation can eliminate more wrong space continuations under equal-time caps. | Test 40 tied and 40 untied single-flip subtrees and their matched true prefixes on the fresh sheets. | **CALIBRATION.** 58/80 wrong subtrees extinct, 22/40 tied and 36/40 untied. Step 2044 proved 43/80 extinct on a different archive sample. [Trials](../results/propfirst_2047_20261128/DIAGNOSTIC.json) |
+
+| Date | Step | Solver | Supplied | Known letters | Result | Budget |
+| --- | --- | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2047 | pp2047-v1 | Space move, unit advance and framing | 0 | Gate P failed with 0/4 exact decks and 0/2 shuffle decks. No readable text appeared. | 600 CPU s per fresh search, 120 per archive and order, 20 or 2 million nodes per diagnostic, two workers. 4,996.50 native CPU s. [Tracked row](../results/propfirst_2047_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 2044
 
 We tested how quickly the starting deck rules can reject one or two wrong guesses about where words are separated on practice sheets.
@@ -40160,3 +40177,36 @@ Held-out language density bands excluded all seven archived sparse schedules, an
 | Date | Step | Solver | Version and supplied data | Result | Budget |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-28 | 2043 | sl2043-v1 | Separator16 with move and unit advance supplied, 0 known letters | Gate C pass. Gate P 0/4 exact and 0/4 close below controls, 0/2 legal controls. Gate G closed. | 300 CPU s per case, 2 workers, 1,800.005 measured CPU s. [Tracked row](../results/densebank_2043_20261128/TRACKED_ROW.json) |
+
+
+<!-- Folded in step 2047 · notes/pending/step2045_IDEAS_ROWS.md · d826337d2bf533ebc12c7292e48d4f217414ffd968b5f0c4a061d722874f1052 -->
+
+# Step 2045 Tier 1 rows
+
+Splitting the practice reader into restartable searches passed the replay checks, but every planted search at 24 and 27 opening cells stalled before it recovered a key. One control was proved keyless and the shuffled control still had an open search, so no 48-hour job was requested.
+
+| Tier | Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1 | Make js2005-v1 resumable using reader-site bands | Split enumeration preserves keys and replay classes, and a restart skips closed work | Exhaustive toys, two archived 36-cell sheets, interrupted and uninterrupted sweeps | PASS. 17 toys, 74 cubes, 368 keys, 322 replay classes. Both archived keys matched exactly and replayed nine bodies each. Restart repeated zero closed cubes. [Correctness](../results/longcrib_2045_20261128/STAGE1.json) |
+| 1 | Price the 24-cell sweep for a 48-hour job | At least three plants price at ≤50,000 CPU s, every reached true cube reads, controls prove keyless | Eight bands per sheet, four archived plants and two controls, 1,200 CPU s apiece | UNCLEAR for eventual exhaustion. Zero of four finite prices or reads. Both English sheets resolved 0/8, Finnish 1 resolved 7/8 and Finnish 2 resolved 2/8. W4 resolved 8/8 and the shuffle 7/8, with zero legal keys. Gate J failed. [Grade](../results/longcrib_2045_20261128/STAGE2.json) |
+| 1 | Price the 27-cell sweep for a 48-hour job | At least three plants price at ≤50,000 CPU s and every reached true cube reads | Same partition and budget, same four archived plants | UNCLEAR for eventual exhaustion. Zero of four finite prices or reads. Both English sheets resolved 0/8 and both Finnish sheets resolved 7/8. Gate J failed. [Report](LONGCRIB_20261128.md) |
+
+| Date | Step | Reader | Supplied | Rung | Development result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2045 | js2005-v1 cube split | Opening equality pattern, no key components or letter names | 24 cells per message | 0/4 reads, 9/32 cubes resolved, 0/4 finite prices. Controls returned zero keys, with 1/2 proved keyless. | 1,200 CPU s per sheet, two workers |
+| 2026-11-28 | 2045 | js2005-v1 cube split | Opening equality pattern, no key components or letter names | 27 cells per message | 0/4 reads, 14/32 cubes resolved, 0/4 finite prices. Fresh practice record remains 30. | 1,200 CPU s per sheet, two workers |
+
+
+<!-- Folded in step 2047 · notes/pending/step2046_IDEAS_ROWS.md · 6ced4f02299f3671b85b416e0443d5c9f247abbc7954577b45be2bcf405f3d21 -->
+
+# Step 2046 · Tier 1 handoff
+
+All four practice sheets had scores that rose as the deck moved away from truth. The frozen random-start search recovered no exact decks and produced no readable text, so the fresh panel and reader stayed closed.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2046 DECKANNEAL | 1 | Forced space decisions and an exact shared-bank score can guide move-supplied reset deck recovery. | Check the native score on the 24 archived toys and eight planted decks, measure exact swap-distance shells, and run the frozen random-start search on four plants and four controls. | **C passed, L2 passed 4/4, P failed.** All 2,000 landscape samples had a downhill swap toward truth. The pilot recovered 0/4 decks, ending 76–78 swaps away, with 0/4 legal control replays. G and the reader stayed closed. [Report](DECKANNEAL_20261128.md) |
+
+| Date | Step | Solver | Version and supplied data | Result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2046 | da2046-v1 | Separator16 with move and unit advance supplied, deck and schedule withheld, 0 known letters | Gate C 24/24 archive toys and 8/8 plants. L2 4/4. P 0/4 exact decks and 0/4 near and below controls, 0/4 legal controls. G closed. | 300 CPU s each on 8 cases and 2 workers, 2,400.000 pilot CPU s. [Tracked row](../results/deckanneal_2046_20261128/TRACKED_ROW.json) |

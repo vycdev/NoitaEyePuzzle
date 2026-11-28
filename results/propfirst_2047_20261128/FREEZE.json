@@ -1,0 +1,381 @@
+{
+  "actual_input": false,
+  "awake_cap_s": 10800,
+  "awake_clock": "CLOCK_UPTIME_RAW",
+  "awake_s": 606.313,
+  "branches": [
+    0,
+    1
+  ],
+  "builds": {
+    "pp2047-v1": {
+      "bytes": 76008,
+      "path": "results/propfirst_2047_20261128/generated/build/pp2047-v1",
+      "sha256": "a524cb48bb4819f004ff15e6f16729e6540bf0fa89dbcb133e5bac7ab54a83d4"
+    },
+    "pp2047-v1-toy": {
+      "bytes": 59472,
+      "path": "results/propfirst_2047_20261128/generated/build/pp2047-v1-toy",
+      "sha256": "973b3843b841700ed8393ba0fd019936dcdf99a5a930f46cfd566cc611f380d4"
+    }
+  },
+  "co2012": {
+    "cpu_s": 1200,
+    "executable": {
+      "bytes": 93224,
+      "path": "results/deckrung_2039_20261128/generated/build/co2012-v1",
+      "sha256": "7b36d03439c48808b11af53a7f98b6c2205bc614b5e69f485c021bcb5a77e5eb"
+    },
+    "models": {
+      "en": {
+        "bytes": 2370924,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/cipheronly_2000_20261128/generated/en.lm",
+        "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+      },
+      "fi": {
+        "bytes": 2370924,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/cipheronly_2000_20261128/generated/fi.lm",
+        "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+      }
+    }
+  },
+  "cohorts": {
+    "dev": {
+      "controls": {
+        "shuffle-en": {
+          "kind": "shuffle",
+          "parent": "en1",
+          "seed": 5663002799119992142
+        },
+        "shuffle-fi": {
+          "kind": "shuffle",
+          "parent": "fi1",
+          "seed": 1599560992451233943
+        }
+      },
+      "move_sizes": {
+        "en1": 16,
+        "en2": 16,
+        "fi1": 16,
+        "fi2": 16
+      },
+      "plant_labels": {
+        "en1": "propfirst-2047/v1/dev/en1",
+        "en2": "propfirst-2047/v1/dev/en2",
+        "fi1": "propfirst-2047/v1/dev/fi1",
+        "fi2": "propfirst-2047/v1/dev/fi2"
+      },
+      "reader_seeds": {}
+    },
+    "panel": {
+      "controls": {
+        "shuffle": {
+          "kind": "shuffle",
+          "parent": "en1",
+          "seed": 7179124004351255211
+        },
+        "w4": {
+          "kind": "W4",
+          "parent": "fi1",
+          "seed": 167137275016857536
+        }
+      },
+      "move_sizes": {
+        "en1": 10,
+        "en2": 4,
+        "fi1": 9,
+        "fi2": 4
+      },
+      "plant_labels": {
+        "en1": "propfirst-2047/v1/panel/en1",
+        "en2": "propfirst-2047/v1/panel/en2",
+        "fi1": "propfirst-2047/v1/panel/fi1",
+        "fi2": "propfirst-2047/v1/panel/fi2"
+      },
+      "reader_seeds": {
+        "en1": 2952789925396690189,
+        "en2": 1932493072321819174,
+        "fi1": 7934132403393227523,
+        "fi2": 17698639576368716020,
+        "shuffle": 9987035653110428125,
+        "w4": 8022140961940709844
+      }
+    }
+  },
+  "dev_cpu_s": 600,
+  "diagnostic": {
+    "cpu_s": 20,
+    "node_cap": 2000000,
+    "per_type_per_sheet": 10,
+    "rule": "One equally ranked stratum for each eligible single flip with the rest of the full schedule fixed, separately by tie status. Search with the prior bits plus the flip, withholding subsequent bits. Search matched true prefixes through the wrong root's deepest tested decision. No deck enumeration in either diagnostic arm, even at the horizon.",
+    "seeds": {
+      "en1": 3871035658697874480,
+      "en2": 1614078225345844656,
+      "fi1": 6241890606590964419,
+      "fi2": 4085778988588355579
+    }
+  },
+  "framing": "Step 2044 B9 order and cut: maximum observed shared opening or latest detected window start; fixed repaired copy ties projected to the cut. Controls use the matched parent's cut. A word rule applies throughout every generated practice body and within the searched cut for fitted schedules.",
+  "gate_g": "At least 3 of 4 exact unique decks within 1,200 CPU seconds each, nine-body replay, and co2012-v1 with the move withheld returns a legal selected reading agreeing in at least 98% of characters. Both controls keyless and no returned wrong replaying deck. Freeze and seal both cohorts before their own search.",
+  "gate_p": "At least 2 of 4 exact unique decks with nine-body replay and neither shuffle yields a deck, 600 CPU seconds per case.",
+  "generator": "Step 2044 froze only archived sheets. Use the inherited step 2039 generator, rg2039_run.generate calling frozen dr2012_model.draw and Sheets. Reject only complete bodies that break the word rules. Draw in fixed tag order with at most 1,000 candidates per tag and exclude repeated source fragments.",
+  "inputs": {
+    "books": {
+      "en0": {
+        "id": 1400,
+        "local": {
+          "bytes": 1033801,
+          "path": "results/deckrung_2039_20261128/generated/books/pg1400.txt",
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        },
+        "normalized_sha256": "683aec693356efa0ca4aa6bc8ab18dade6cdd6e5d5e95caa60606e2de9e764d1",
+        "raw": {
+          "bytes": 1033801,
+          "path": "generated/eyelike_1774/sources/pg1400.txt",
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        },
+        "source_pin": {
+          "bytes": 1033801,
+          "path": "generated/singleton770_1652/sources/pg1400.txt",
+          "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+        },
+        "title": "Great Expectations"
+      },
+      "en1": {
+        "id": 1260,
+        "local": {
+          "bytes": 1070329,
+          "path": "results/deckrung_2039_20261128/generated/books/pg1260.txt",
+          "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+        },
+        "normalized_sha256": "b33611f519d87fcf90c879c70f278b6a22dab987340ffea2a09a70526fb4a5a9",
+        "raw": {
+          "bytes": 1070329,
+          "path": "generated/eyelike_1774/sources/pg1260.txt",
+          "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+        },
+        "source_pin": {
+          "bytes": 1070329,
+          "path": "generated/singleton770_1652/sources/pg1260.txt",
+          "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+        },
+        "title": "Jane Eyre"
+      },
+      "fi0": {
+        "id": 65928,
+        "local": {
+          "bytes": 432088,
+          "path": "results/deckrung_2039_20261128/generated/books/pg65928.txt",
+          "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+        },
+        "normalized_sha256": "bb7f28656881fec3727ae2fcc664b4061f2ad48a49329ae53a786a3c611ca088",
+        "raw": {
+          "bytes": 432088,
+          "path": "generated/eyelike_1774/sources/pg65928.txt",
+          "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+        },
+        "source_pin": {
+          "bytes": 432088,
+          "path": "generated/singleton770_1652/sources/pg65928.txt",
+          "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+        },
+        "title": "Toisten ihmisten lapset"
+      },
+      "fi1": {
+        "id": 71242,
+        "local": {
+          "bytes": 123345,
+          "path": "results/deckrung_2039_20261128/generated/books/pg71242.txt",
+          "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+        },
+        "normalized_sha256": "9b526856f6b45c39529e2fe77a03c353070912b173557f829c56115b63abe54c",
+        "raw": {
+          "bytes": 123345,
+          "path": "generated/eyelike_1774/sources/pg71242.txt",
+          "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+        },
+        "source_pin": {
+          "bytes": 123345,
+          "path": "generated/singleton770_1652/sources/pg71242.txt",
+          "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+        },
+        "title": "Syd\u00e4nmailta"
+      }
+    },
+    "earlier_source_offsets": {
+      "bytes": 9092,
+      "path": "results/deckrung_2039_20261128/STAGE0.json",
+      "sha256": "3acae35e724df7cc097005eee4f9579e33e98329c9414b906d2a95857b5a2e74"
+    },
+    "geometry": {
+      "bytes": 26606,
+      "path": "results/forkdrift3_1850_20261126/STAGE0.json",
+      "sha256": "49ac390954d94a8cf73989290496e3198c493019d9d91f6d17abf317359a14e6"
+    },
+    "repaired_ties": {
+      "bytes": 44179,
+      "path": "results/windowimply_2013_20261128/FREEZE.json",
+      "sha256": "5a521ec0b137935e38a3617af94de1f560bbd57a72d865e99b94f9bdec71120b"
+    }
+  },
+  "order": "fail-first",
+  "order_selection": {
+    "bytes": 6857,
+    "path": "results/propfirst_2047_20261128/ORDER.json",
+    "sha256": "eb09cc9b97f64bb960cbc8b612bdef90a91ce132aa0f8b143ba81ce23435b9e0"
+  },
+  "panel_cpu_s": 1200,
+  "propagation": "Contiguous flags on each body, with step 2039 forced reset slots, separated bank and per-glyph remaining-slot checks. Unassigned gaps stop charts.",
+  "search": "Letter before space. Fail-first uses all surviving values under the propagator and word clauses, including when a tie assigns across a gap. Tie by step 2044's static order. At a complete pre-window schedule use the remaining per-case CPU budget for deck enumeration capped at two witnesses. Only a single deck with exhausted alternatives and complete replay is returned.",
+  "source": [
+    {
+      "bytes": 40160,
+      "path": "scripts/pp2047_run.py",
+      "sha256": "4cf19542e80c5d38b165285e3507c869ca327acb2b2ae7e58976fb93905bd367"
+    },
+    {
+      "bytes": 13161,
+      "path": "scripts/pp2047_search.cpp",
+      "sha256": "d594ccf4db8b2d436ab138edd90b12d45b5ddcdeaa4e2c5fd544ddb90700efff"
+    },
+    {
+      "bytes": 24270,
+      "path": "scripts/fr2044_run.py",
+      "sha256": "0f86cbd3da4edd7452af69cc272499ba4dc835a244b5a93724c514e054c83fbb"
+    },
+    {
+      "bytes": 10921,
+      "path": "scripts/rg2039_run.py",
+      "sha256": "89c266fbb33db4eda5851248429c138adde71024b80a4005f8be8593a9f0b165"
+    },
+    {
+      "bytes": 6229,
+      "path": "scripts/rg2039_deck.cpp",
+      "sha256": "40b046c765400af8d1157acf15c2a9afb5682869d9406c514478b1a98c543fef"
+    },
+    {
+      "bytes": 19615,
+      "path": "scripts/sd2019_v1.cpp",
+      "sha256": "81454fac7909ce9b5da75e71b542b96d340ef132fc0d5e1b7850d9cfcbb4aa65"
+    },
+    {
+      "bytes": 9050,
+      "path": "scripts/sd2019_wb.cpp",
+      "sha256": "1e01b5baa49c35182128c5034510354c01a80d0552f6299d946c389bcb6b0699"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 27173,
+      "path": "scripts/dr2012_v1.cpp",
+      "sha256": "b7ea5ab8fc25c58e7d2d91f3a814883980e4f8eb7dddce1423ad33d38de8e4a9"
+    },
+    {
+      "bytes": 8709,
+      "path": "scripts/pl1988_model.py",
+      "sha256": "c13174e024906089b23a7ddb2bc9446bf5508e20ebcbf7d60d2c5f27edad6abf"
+    },
+    {
+      "bytes": 6093,
+      "path": "scripts/eg1279_generator.py",
+      "sha256": "9b5a3648882cd364e8f3a9594af16e7a8a1cbbe466c51eff652ca68a1766c4d1"
+    },
+    {
+      "bytes": 4795,
+      "path": "scripts/fs1883_geometry.py",
+      "sha256": "7383c4786349cc32a577eee60f8b63786ae5865a19c91aee055c3a922dfa38da"
+    },
+    {
+      "bytes": 10352,
+      "path": "scripts/sp2027_model.py",
+      "sha256": "25b452f16d4fd7a3d59efe19988e412ac3ec56538f7fe1dcb1ffff914e3b4315"
+    },
+    {
+      "bytes": 5344,
+      "path": "scripts/wb2008_model.py",
+      "sha256": "8d3e8eee6b06c5a2f965afd88b82a8e36c6480d2bf29023dbce5ca6eb2abc748"
+    },
+    {
+      "bytes": 10097,
+      "path": "scripts/wd2007_model.py",
+      "sha256": "feae9737667047c148ed9334430a4993d653833dcb2bd27c811e6f6efe2a68d2"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 6838,
+      "path": "scripts/sv1998_practice.py",
+      "sha256": "ddf409f85ccb0779e0d099c960d7438038c823dd0dde916cd43ed5da29d22b0a"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 5715,
+      "path": "scripts/ws1993_cases.py",
+      "sha256": "916c9a722ad0ae84fa14f3bb2fb315f9a4d5c06a292a285f7f6223334a4a2167"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 7070,
+      "path": "scripts/ds2017_schedules.py",
+      "sha256": "8366425aa8840d0396d9f2098182a24898e9081362d3b48ecc4a8caf38c6f507"
+    },
+    {
+      "bytes": 8767,
+      "path": "scripts/nc1957_model.py",
+      "sha256": "57f36acde7cdabbd672847f829f2a2e1f56c330843992e30fad5ef33a2f55a19"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 6991,
+      "path": "scripts/sz1996_practice.py",
+      "sha256": "31225566a92481343607eecb2efd021fee7d99ea94342a3b38df0db458319582"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    }
+  ],
+  "status": "FROZEN",
+  "utc": "2026-11-28T22:49:54.311+00:00",
+  "version": "pp2047-v1",
+  "workers": 2
+}
