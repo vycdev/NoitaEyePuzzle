@@ -1,0 +1,188 @@
+{
+  "awake_seconds": 371.014,
+  "dependencies": {
+    "ortools": "9.15.6755",
+    "z3-solver": "5.3.2.0"
+  },
+  "eye": {
+    "arms": [
+      {
+        "density": true,
+        "limit": 20
+      },
+      {
+        "density": false,
+        "limit": 30
+      }
+    ],
+    "framing": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "permission": "Owner-orchestrator step 2029, RESEARCH_STATE queue item 0",
+    "pin": {
+      "bytes": 22756,
+      "frozen_blob": "1692167dbf64cd33fdd2ecff856624df33f04e6e",
+      "input_receipt": "results/newclass_1957_20261127/EYE_ACCESS.json",
+      "path": "data/derived/trigrams.csv",
+      "prior_commit": "9982ebdf2",
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    "reads": 1,
+    "robust_nonempty": "Report whether any assignment actually marks a space."
+  },
+  "gate": {
+    "eye_feasible_on_failed_gate": "uninformative",
+    "observed_bound": 65,
+    "positive_recovery_minimum": 6,
+    "positive_solution_maximum": 64,
+    "separator_feasible_maximum": 2
+  },
+  "inputs": [
+    {
+      "bytes": 44179,
+      "path": "results/windowimply_2013_20261128/FREEZE.json",
+      "sha256": "5a521ec0b137935e38a3617af94de1f560bbd57a72d865e99b94f9bdec71120b"
+    },
+    {
+      "bytes": 3571,
+      "path": "results/windowlegal_2011_20261128/EYE_LAYOUT.json",
+      "sha256": "b018482832c43c8b1dc86f16e75f66bd61b5f300eb4a77c879308e75e429e6de"
+    },
+    {
+      "bytes": 624,
+      "path": "results/windowlegal_2011_20261128/EYE_ACCESS.json",
+      "sha256": "12d3a83a0bf31142554d8d03fd10a0671591eb7d4581155dd755684ac1069e2c"
+    },
+    {
+      "bytes": 47898,
+      "path": "results/schedprice_2027_20261128/TIES.json",
+      "sha256": "8f7f3d341f436587f433895201652e778c9a4f26e5ca2f4bfc859eac88487e0b"
+    },
+    {
+      "bytes": 14638,
+      "path": "results/schedprice_2027_20261128/FREEZE.json",
+      "sha256": "11b3614260b54a34858957430f73f40c34764c36600453da7ae3b53f56767ac9"
+    },
+    {
+      "bytes": 9398,
+      "path": "results/schedprice_2027_20261128/STAGE1.json",
+      "sha256": "847b2b6eb286bd75527b64895411f4a0053d9e04f6869f3c6615a18e944bbcd7"
+    },
+    {
+      "bytes": 66190,
+      "path": "results/schedprice_2027_20261128/STAGE3.json",
+      "sha256": "9d814cd7411800f031987b46b194a11d8a4688ccf9bafe28f8802adfd4c376c9"
+    },
+    {
+      "bytes": 26613,
+      "path": "results/windowtie_2028_20261128/STAGE0.json",
+      "sha256": "1e92ee59afc4fa660ba93da386dc570544f4d98d5038db5fffbac918c89db41e"
+    }
+  ],
+  "model": "sc2029-v1",
+  "negative": {
+    "random_bijective_relabellings_per_sheet": 8,
+    "sheets": 8
+  },
+  "positive": {
+    "generator": "two disjoint rotating decks with a shared reset",
+    "sizes": [
+      12,
+      14,
+      16,
+      18,
+      13,
+      15,
+      17,
+      18
+    ],
+    "source": "Step 2027's four EN and four FI held-out, window-projected prose packets"
+  },
+  "rules": {
+    "C1": "Forbid sequential space cells within each unframed body.",
+    "C2": "A block of limit+1 cells must contain a space if space occurs on both sides.",
+    "C3": "Tie glyph roles at each of the 246 published repaired aligned pairs.",
+    "C4": "Between 10% and 25% of body cells inclusive, rounded inward."
+  },
+  "scripts": [
+    {
+      "bytes": 23296,
+      "path": "scripts/sc2029_run.py",
+      "sha256": "d2d2f799d9f127343c82f36b2b9ec62762c1695fbd382de257b6db344363fa68"
+    },
+    {
+      "bytes": 10316,
+      "path": "scripts/sc2029_model.py",
+      "sha256": "89856dd3b97043991902740bbf09747455bb6bc15a9b1fbdd6b49f051ca7b397"
+    },
+    {
+      "bytes": 10352,
+      "path": "scripts/sp2027_model.py",
+      "sha256": "25b452f16d4fd7a3d59efe19988e412ac3ec56538f7fe1dcb1ffff914e3b4315"
+    },
+    {
+      "bytes": 4795,
+      "path": "scripts/fs1883_geometry.py",
+      "sha256": "7383c4786349cc32a577eee60f8b63786ae5865a19c91aee055c3a922dfa38da"
+    }
+  ],
+  "stage3": {
+    "cuts": "Step 2027 TIES and published Eye cuts",
+    "max_partitions": 64,
+    "rank": "Compare paired schedules under all bijective relabellings of the Eye labels.",
+    "required": "Pilot pass and primary Eye SAT"
+  },
+  "status": "FROZEN",
+  "synthetic_inputs": [
+    {
+      "bytes": 29949,
+      "path": "results/schedprice_2027_20261128/generated/sheets/price-en1.json",
+      "sha256": "6d8b0d34241bebf2f30006066951f916240fcdbb81fc5de4baff20bf634200f9"
+    },
+    {
+      "bytes": 29977,
+      "path": "results/schedprice_2027_20261128/generated/sheets/price-en2.json",
+      "sha256": "6d8631dccba6b0ba43e252362ceb488c10312796b4400184031628c9f87a5205"
+    },
+    {
+      "bytes": 30218,
+      "path": "results/schedprice_2027_20261128/generated/sheets/price-en3.json",
+      "sha256": "0e637d76857c6d66806ff38db07e237ce86334d8d040067d9feaa5db088e590e"
+    },
+    {
+      "bytes": 30081,
+      "path": "results/schedprice_2027_20261128/generated/sheets/price-en4.json",
+      "sha256": "73dc1937287d69e1d22de7e9b07186d99f47208c666bf7844f96366d0442e9b2"
+    },
+    {
+      "bytes": 30655,
+      "path": "results/schedprice_2027_20261128/generated/sheets/price-fi1.json",
+      "sha256": "b8d0276f1fb41973a4c9dc8e03dc2dac5c67cd9fcc4e7c788c51530258726449"
+    },
+    {
+      "bytes": 30116,
+      "path": "results/schedprice_2027_20261128/generated/sheets/price-fi2.json",
+      "sha256": "98f009caecdd86508c0006ba6b78203aab71f7a729d148e39f5c4bd0a90cc7d5"
+    },
+    {
+      "bytes": 30872,
+      "path": "results/schedprice_2027_20261128/generated/sheets/price-fi3.json",
+      "sha256": "3f06e830fa876e1e9b9c8f73118c123d1e056c6b9ad7f0de1e065e60132aeb76"
+    },
+    {
+      "bytes": 29798,
+      "path": "results/schedprice_2027_20261128/generated/sheets/price-fi4.json",
+      "sha256": "33182d9c193cec70376f0175f625f52e51c867bdec7dc81f0c8acd96ebaf2e34"
+    }
+  ],
+  "utc": "2026-11-28T19:03:27.015463+00:00",
+  "worker_count": 1
+}
