@@ -1,0 +1,57 @@
+{
+  "budget": {
+    "total_native_cpu_s": 5772.38656,
+    "true_cpu_s_per_sheet_per_rung": 300,
+    "workers": 2,
+    "wrong_survivor_cpu_s_per_sheet_per_rung": 18.94736842105263
+  },
+  "evidence": "results/deckseed_2017_20261128/GATES.json",
+  "guessed_portfolio": "Gated by the ranked-branch and exact-deck pilot.",
+  "known_letters": 0,
+  "model": "Separator16",
+  "result": {
+    "exact_per_rung": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "5": 0,
+      "8": 0,
+      "all": 3
+    },
+    "eye_access": false,
+    "full_panel": "GATED",
+    "g1": "FAIL",
+    "g2": "GATED",
+    "qualifying_ranks_per_rung": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "5": 0,
+      "8": 0,
+      "all": 0
+    },
+    "readable_search_output": false,
+    "smallest_three_exact_rung": "all",
+    "wrong_prefix_impossible": 5
+  },
+  "solver": "wb2008-v1 initialization with seeded md2014 search and exact polish",
+  "step": 2017,
+  "supplied": [
+    "16-card space move",
+    "true prefix decisions on each pilot rung"
+  ],
+  "supplied_pilot_k": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    "all pre-window"
+  ],
+  "target_configuration": "Move supplied, deck and space times withheld, first k shared space events guessed.",
+  "withheld": [
+    "initial deck",
+    "space times outside the supplied clock cut",
+    "reader-bank sites and letter names"
+  ]
+}

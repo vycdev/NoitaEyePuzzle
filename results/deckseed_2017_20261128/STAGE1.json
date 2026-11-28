@@ -1,0 +1,4728 @@
+{
+  "awake_s": 3692.141,
+  "controller_cpu_s": 14.937032,
+  "errors": {},
+  "missing": [],
+  "rungs": {
+    "1": {
+      "en1": {
+        "fixed_cells": 16,
+        "positive_nodes": 1,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "rank": 41,
+              "status": "ranked"
+            },
+            "18": {
+              "rank": 24468,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 331439,
+              "status": "ranked"
+            }
+          },
+          "FI12": {
+            "12": {
+              "rank": 598,
+              "status": "ranked"
+            },
+            "18": {
+              "rank": 74628,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 523811,
+              "status": "ranked"
+            }
+          },
+          "FI16": {
+            "12": {
+              "rank": 569,
+              "status": "ranked"
+            },
+            "18": {
+              "rank": 80002,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 330431,
+              "status": "ranked"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000341,
+              "exhaustive": false,
+              "leaves": 11320487,
+              "mode": "ceiling",
+              "nodes": 30772352,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.935193,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5412319,
+              "requested_cpu_s": 59.934865000000016,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 22.450112,
+              "doubles": 48294979,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449918000000004,
+              "singles": 76704,
+              "sites": 73
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 22.142131,
+              "doubles": 52469265,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.44985333333334,
+              "singles": 85847,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 22.607222,
+              "doubles": 50979229,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.60371450000001,
+              "singles": 78661,
+              "sites": 70
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 22.606667,
+              "doubles": 45600659,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.60020700000001,
+              "singles": 67386,
+              "sites": 58
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 299.75646,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 1,
+          "probe_cpu_s": 0.014794,
+          "reencrypting_decks": 0,
+          "selected_swaps": 69,
+          "sheet": "en1",
+          "status": "SEARCHED",
+          "viable_space_sites": 82,
+          "witness": {
+            "bytes": 1850,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-1-true/witness.json",
+            "sha256": "cb5907a5c696440d9357e3f260cfbe960faf26fb969b459e41f5199f972db16b"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473967,
+              "exhaustive": false,
+              "leaves": 715600,
+              "mode": "ceiling",
+              "nodes": 1945280,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.72208,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 309727,
+              "requested_cpu_s": 3.7218928947368406,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371186,
+              "doubles": 3707997,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3710058552631574,
+              "singles": 6567,
+              "sites": 7
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371768,
+              "doubles": 3050521,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709458070175433,
+              "singles": 4706,
+              "sites": 6
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371159,
+              "doubles": 2796920,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3705347105263153,
+              "singles": 4170,
+              "sites": 5
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.374606,
+              "doubles": 3970786,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.36991042105263,
+              "singles": 8434,
+              "sites": 22
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.702064,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 1,
+          "probe_cpu_s": 0.017298,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en1",
+          "status": "SEARCHED",
+          "viable_space_sites": 82,
+          "witness": {
+            "bytes": 1847,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-1-wrong/witness.json",
+            "sha256": "3d349ac1e1c1d2d5ed192fadc6f15a88b0ddd62ecabe24e1ab66138e4ac79679"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "EN12",
+          "rank": 1
+        }
+      },
+      "en2": {
+        "fixed_cells": 16,
+        "positive_nodes": 1,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "rank": 23492,
+              "status": "ranked"
+            },
+            "18": {
+              "rank": 41593893,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 12392925581,
+              "status": "ranked"
+            }
+          },
+          "FI12": {
+            "12": {
+              "rank": 30088,
+              "status": "ranked"
+            },
+            "18": {
+              "rank": 12386235,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 870665830,
+              "status": "ranked"
+            }
+          },
+          "FI16": {
+            "12": {
+              "rank": 30261,
+              "status": "ranked"
+            },
+            "18": {
+              "rank": 14345874,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 1159575300,
+              "status": "ranked"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000304,
+              "exhaustive": false,
+              "leaves": 10839808,
+              "mode": "ceiling",
+              "nodes": 29465728,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.938336,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5212127,
+              "requested_cpu_s": 59.93795300000001,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.372,
+              "doubles": 1868533,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449904250000003,
+              "singles": 13676,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.359765,
+              "doubles": 1960304,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.809205666666667,
+              "singles": 13898,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.751917,
+              "doubles": 2484447,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.533925999999994,
+              "singles": 14446,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.729541,
+              "doubles": 2465548,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 88.315935,
+              "singles": 14446,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 212.16360600000002,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 1,
+          "probe_cpu_s": 0.011743,
+          "reencrypting_decks": 0,
+          "selected_swaps": 71,
+          "sheet": "en2",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1859,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-1-true/witness.json",
+            "sha256": "39ee6f09fbb23305a939a16b7ae4f02f225650a3cd8a235deb70d295f37bcc23"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.474042,
+              "exhaustive": false,
+              "leaves": 673479,
+              "mode": "ceiling",
+              "nodes": 1830784,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.712779,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 298815,
+              "requested_cpu_s": 3.7126398947368395,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.372113,
+              "doubles": 3580441,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3710178552631573,
+              "singles": 7398,
+              "sites": 11
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371831,
+              "doubles": 2509788,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.370652807017543,
+              "singles": 3074,
+              "sites": 2
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.374578,
+              "doubles": 3436173,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3700637105263143,
+              "singles": 5987,
+              "sites": 7
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.368992,
+              "doubles": 2767558,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.365549421052627,
+              "singles": 4563,
+              "sites": 6
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.700811,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 1,
+          "probe_cpu_s": 0.026476,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en2",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1857,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-1-wrong/witness.json",
+            "sha256": "6bece260cc953af33a53a617a963385fd285640f6166d4ac807fe0f5240d06ab"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "EN12",
+          "rank": 1
+        }
+      },
+      "fi1": {
+        "fixed_cells": 7,
+        "positive_nodes": 1,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000115,
+              "exhaustive": false,
+              "leaves": 11285712,
+              "mode": "ceiling",
+              "nodes": 30677824,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.941631,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5398463,
+              "requested_cpu_s": 59.941421000000005,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.640623,
+              "doubles": 1476060,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.4499475,
+              "singles": 8047,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.285505,
+              "doubles": 939608,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.719722333333333,
+              "singles": 7499,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 1.045787,
+              "doubles": 1899478,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.436831,
+              "singles": 8416,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.876896,
+              "doubles": 1738294,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 87.827875,
+              "singles": 8297,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 212.79902099999998,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 1,
+          "probe_cpu_s": 0.008464,
+          "reencrypting_decks": 0,
+          "selected_swaps": 71,
+          "sheet": "fi1",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1858,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-1-true/witness.json",
+            "sha256": "036925ea80f2c67cdbb26508331308444dcae4d7352985cad6cc3b9a2314b4c2"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473996,
+              "exhaustive": false,
+              "leaves": 714446,
+              "mode": "ceiling",
+              "nodes": 1942144,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.71366,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 301247,
+              "requested_cpu_s": 3.713572894736841,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.373677,
+              "doubles": 3711089,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3710308552631574,
+              "singles": 8334,
+              "sites": 13
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370423,
+              "doubles": 3534334,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.370148807017543,
+              "singles": 7384,
+              "sites": 19
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.376402,
+              "doubles": 3110268,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.370011710526314,
+              "singles": 5217,
+              "sites": 7
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.366152,
+              "doubles": 2407336,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3636214210526276,
+              "singles": 2739,
+              "sites": 3
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.699899000000002,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 1,
+          "probe_cpu_s": 0.025589,
+          "reencrypting_decks": 0,
+          "selected_swaps": 69,
+          "sheet": "fi1",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1856,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-1-wrong/witness.json",
+            "sha256": "ed7e6fea3aae97dba2c10c4710b9961c2cfd81c77bcdfcd9519c1fa3d6183d4e"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "FI16",
+          "rank": 1
+        }
+      },
+      "fi2": {
+        "fixed_cells": 6,
+        "positive_nodes": 1,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.00012,
+              "exhaustive": false,
+              "leaves": 10761664,
+              "mode": "ceiling",
+              "nodes": 29253312,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.942466,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5460063,
+              "requested_cpu_s": 59.942081999999985,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.137041,
+              "doubles": 668438,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449903999999997,
+              "singles": 7124,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.218805,
+              "doubles": 745955,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.887524999999993,
+              "singles": 6967,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.401561,
+              "doubles": 1232143,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.721884999999986,
+              "singles": 7849,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.403026,
+              "doubles": 1240686,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 89.04220899999999,
+              "singles": 7849,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 211.11081700000003,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 1,
+          "probe_cpu_s": 0.007798,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "fi2",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1857,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-1-true/witness.json",
+            "sha256": "482d35bd9705806e0f32daaa98ae8fbd04dcde5e83e1c1df19982fefef286036"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473909,
+              "exhaustive": false,
+              "leaves": 735518,
+              "mode": "ceiling",
+              "nodes": 1999424,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.717133,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 334015,
+              "requested_cpu_s": 3.7167658947368407,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371172,
+              "doubles": 2923380,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709608552631574,
+              "singles": 3838,
+              "sites": 3
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370965,
+              "doubles": 3513436,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.37089047368421,
+              "singles": 6203,
+              "sites": 11
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.37532,
+              "doubles": 2839960,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.370853210526315,
+              "singles": 4936,
+              "sites": 7
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.369343,
+              "doubles": 3978916,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3663864210526313,
+              "singles": 8173,
+              "sites": 11
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.700325,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 1,
+          "probe_cpu_s": 0.022483,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "fi2",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1855,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-1-wrong/witness.json",
+            "sha256": "1ee15ca15d7372126a2e1de38a0ff35f3c8ee5ee442f366bd5583ea334435a22"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "FI16",
+          "rank": 1
+        }
+      }
+    },
+    "2": {
+      "en1": {
+        "fixed_cells": 40,
+        "positive_nodes": 2,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "rank": 1101,
+              "status": "ranked"
+            },
+            "18": {
+              "rank": 295415,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 12555202,
+              "status": "ranked"
+            }
+          },
+          "FI12": {
+            "12": {
+              "rank": 3284,
+              "status": "ranked"
+            },
+            "18": {
+              "rank": 323426,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 17283165,
+              "status": "ranked"
+            }
+          },
+          "FI16": {
+            "12": {
+              "rank": 3201,
+              "status": "ranked"
+            },
+            "18": {
+              "rank": 354813,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 7940943,
+              "status": "ranked"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000164,
+              "exhaustive": false,
+              "leaves": 10943638,
+              "mode": "ceiling",
+              "nodes": 29747968,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.923389,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5214975,
+              "requested_cpu_s": 59.923029,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 22.45039,
+              "doubles": 44787922,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449910000000003,
+              "singles": 66895,
+              "sites": 60
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 22.452055,
+              "doubles": 50752048,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449750000000005,
+              "singles": 83268,
+              "sites": 78
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 22.449935,
+              "doubles": 45208831,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.448597500000005,
+              "singles": 64965,
+              "sites": 55
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 22.448201,
+              "doubles": 48831066,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.44726000000003,
+              "singles": 76951,
+              "sites": 75
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 299.75094099999995,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 2,
+          "probe_cpu_s": 0.026807,
+          "reencrypting_decks": 0,
+          "selected_swaps": 71,
+          "sheet": "en1",
+          "status": "SEARCHED",
+          "viable_space_sites": 82,
+          "witness": {
+            "bytes": 1849,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-2-true/witness.json",
+            "sha256": "bcf0503857916bade968eafc56509a23eda15424034e320cb061e831a23b5690"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473865,
+              "exhaustive": false,
+              "leaves": 680802,
+              "mode": "ceiling",
+              "nodes": 1850688,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.717709,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 302431,
+              "requested_cpu_s": 3.7174198947368415,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.374237,
+              "doubles": 3464559,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709803552631579,
+              "singles": 6854,
+              "sites": 11
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.372196,
+              "doubles": 2658397,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3698948070175436,
+              "singles": 3873,
+              "sites": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.369013,
+              "doubles": 3518398,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.368744210526315,
+              "singles": 7455,
+              "sites": 16
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.368944,
+              "doubles": 3453100,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3684754210526293,
+              "singles": 6352,
+              "sites": 9
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.697837,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 2,
+          "probe_cpu_s": 0.021873,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en1",
+          "status": "SEARCHED",
+          "viable_space_sites": 82,
+          "witness": {
+            "bytes": 1847,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-2-wrong/witness.json",
+            "sha256": "e9268b006dc6b478b146bd010ffb13ec9980690ee6c7c39bbf6c43cc1cffc633"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "EN12",
+          "rank": 1
+        }
+      },
+      "en2": {
+        "fixed_cells": 19,
+        "positive_nodes": 2,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000256,
+              "exhaustive": false,
+              "leaves": 10486243,
+              "mode": "ceiling",
+              "nodes": 28504640,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.938303,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5005279,
+              "requested_cpu_s": 59.938001,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.251583,
+              "doubles": 1652236,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.4499245,
+              "singles": 13366,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.251061,
+              "doubles": 1651501,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.849371666666666,
+              "singles": 13366,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.249666,
+              "doubles": 1651569,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.648527,
+              "singles": 13366,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.252673,
+              "doubles": 1651858,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 89.04738800000001,
+              "singles": 13366,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 210.95528499999998,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 2,
+          "probe_cpu_s": 0.011743,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en2",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1859,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-2-true/witness.json",
+            "sha256": "ee8a61d2d1fec8c43789d93196f8b77e9c5eea8b4c1932b6669a2ec2b795ed23"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473896,
+              "exhaustive": false,
+              "leaves": 645885,
+              "mode": "ceiling",
+              "nodes": 1755776,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.698793,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 291967,
+              "requested_cpu_s": 3.6983838947368417,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371395,
+              "doubles": 5282414,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709503552631577,
+              "singles": 15776,
+              "sites": 29
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371157,
+              "doubles": 5226606,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.370802140350877,
+              "singles": 15711,
+              "sites": 30
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370827,
+              "doubles": 5213024,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3706247105263154,
+              "singles": 15652,
+              "sites": 29
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371178,
+              "doubles": 5342289,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3704224210526306,
+              "singles": 15819,
+              "sites": 28
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.698124,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 2,
+          "probe_cpu_s": 0.040878,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en2",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1856,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-2-wrong/witness.json",
+            "sha256": "02b2be2ba6bc9c978166f26a11fcf99c0b6941419d48f5704075b441b6221b22"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "EN12",
+          "rank": 1
+        }
+      },
+      "fi1": {
+        "fixed_cells": 24,
+        "positive_nodes": 2,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000082,
+              "exhaustive": false,
+              "leaves": 10588872,
+              "mode": "ceiling",
+              "nodes": 28783616,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.934515,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5165439,
+              "requested_cpu_s": 59.93397700000001,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.120086,
+              "doubles": 625047,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.4498655,
+              "singles": 7046,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.118831,
+              "doubles": 626705,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.89312533333334,
+              "singles": 7046,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.118036,
+              "doubles": 625873,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.78027250000001,
+              "singles": 7046,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.118663,
+              "doubles": 626306,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 89.44250900000003,
+              "singles": 7046,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 210.42615399999997,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 2,
+          "probe_cpu_s": 0.015941,
+          "reencrypting_decks": 0,
+          "selected_swaps": 68,
+          "sheet": "fi1",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1850,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-2-true/witness.json",
+            "sha256": "e23f2d63d1749957f16735b05239e0656d47acb45719d5b9e1f9db7ecdd5714f"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.474005,
+              "exhaustive": false,
+              "leaves": 663308,
+              "mode": "ceiling",
+              "nodes": 1803136,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.708769,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 289631,
+              "requested_cpu_s": 3.7085228947368405,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371121,
+              "doubles": 5785339,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709911052631574,
+              "singles": 19441,
+              "sites": 43
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371123,
+              "doubles": 5687193,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.370947807017543,
+              "singles": 18378,
+              "sites": 37
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371173,
+              "doubles": 5862870,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3708602105263141,
+              "singles": 19055,
+              "sites": 36
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.37098,
+              "doubles": 5981388,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3705474210526276,
+              "singles": 19593,
+              "sites": 38
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.697801000000002,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 2,
+          "probe_cpu_s": 0.03063,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "fi1",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1847,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-2-wrong/witness.json",
+            "sha256": "b939689e079a7ca679bf67de9c12921aabd5a0a3e8852777ef7be54c6678ee12"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "FI16",
+          "rank": 1
+        }
+      },
+      "fi2": {
+        "fixed_cells": 18,
+        "positive_nodes": 2,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000082,
+              "exhaustive": false,
+              "leaves": 10362071,
+              "mode": "ceiling",
+              "nodes": 28167104,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.937564,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5401663,
+              "requested_cpu_s": 59.93710300000002,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.399743,
+              "doubles": 1239793,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449884750000002,
+              "singles": 7849,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 1.09905,
+              "doubles": 1973416,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.799932000000002,
+              "singles": 8474,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.731907,
+              "doubles": 1610668,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.150373,
+              "singles": 8174,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.341282,
+              "doubles": 1062946,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 87.568839,
+              "singles": 7642,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 212.522443,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 2,
+          "probe_cpu_s": 0.012815,
+          "reencrypting_decks": 0,
+          "selected_swaps": 69,
+          "sheet": "fi2",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1858,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-2-true/witness.json",
+            "sha256": "79e853baa9b6a5e1d9a7bc06fca631a30bbcff2f531cbe2483a65878b71fcc90"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473799,
+              "exhaustive": false,
+              "leaves": 705240,
+              "mode": "ceiling",
+              "nodes": 1917120,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.716026,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 325663,
+              "requested_cpu_s": 3.715955894736841,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.372513,
+              "doubles": 5275499,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3710351052631577,
+              "singles": 15758,
+              "sites": 31
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371431,
+              "doubles": 5869145,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3705424736842104,
+              "singles": 18089,
+              "sites": 36
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370323,
+              "doubles": 6174319,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.370098210526316,
+              "singles": 19765,
+              "sites": 43
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370963,
+              "doubles": 6036566,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.369873421052631,
+              "singles": 20218,
+              "sites": 67
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.698458,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 2,
+          "probe_cpu_s": 0.023403,
+          "reencrypting_decks": 0,
+          "selected_swaps": 69,
+          "sheet": "fi2",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1846,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-2-wrong/witness.json",
+            "sha256": "ca91a260e2a07c435ec5d1ec3cfe1512a195d0dba9a5a264eac3f7df0387e055"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "FI16",
+          "rank": 1
+        }
+      }
+    },
+    "3": {
+      "en1": {
+        "fixed_cells": 49,
+        "positive_nodes": 3,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "rank": 619892,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 32410610,
+              "status": "ranked"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "rank": 495257,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 44437360,
+              "status": "ranked"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "rank": 545606,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 22501531,
+              "status": "ranked"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000244,
+              "exhaustive": false,
+              "leaves": 10542067,
+              "mode": "ceiling",
+              "nodes": 28656384,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.913833,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5246015,
+              "requested_cpu_s": 59.91338899999998,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 22.451476,
+              "doubles": 45930655,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449889,
+              "singles": 68597,
+              "sites": 60
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 22.452477,
+              "doubles": 43699404,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449359999999995,
+              "singles": 66172,
+              "sites": 60
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 22.451052,
+              "doubles": 38430290,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.447801499999997,
+              "singles": 47001,
+              "sites": 31
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 20.852426,
+              "doubles": 46973165,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.44455099999999,
+              "singles": 79481,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 298.157875,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 3,
+          "probe_cpu_s": 0.036367,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en1",
+          "status": "SEARCHED",
+          "viable_space_sites": 82,
+          "witness": {
+            "bytes": 1849,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-3-true/witness.json",
+            "sha256": "325eecc2badecc99e3912613fab07d201159ecfbef965385cd81d1e4bfea2ee3"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473953,
+              "exhaustive": false,
+              "leaves": 656598,
+              "mode": "ceiling",
+              "nodes": 1784896,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.713056,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 296863,
+              "requested_cpu_s": 3.7125708947368414,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.373696,
+              "doubles": 3018411,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709313552631577,
+              "singles": 5690,
+              "sites": 15
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371314,
+              "doubles": 4487837,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3700098070175433,
+              "singles": 11036,
+              "sites": 18
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.373329,
+              "doubles": 2751958,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.369357710526315,
+              "singles": 4070,
+              "sites": 6
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.366466,
+              "doubles": 3339887,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.36538642105263,
+              "singles": 6387,
+              "sites": 16
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.698448,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 3,
+          "probe_cpu_s": 0.026634,
+          "reencrypting_decks": 0,
+          "selected_swaps": 69,
+          "sheet": "en1",
+          "status": "SEARCHED",
+          "viable_space_sites": 82,
+          "witness": {
+            "bytes": 1847,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-3-wrong/witness.json",
+            "sha256": "e1bcc4cc21f9b6b370f9f32cffb38b0dabbf31f464a0cf8a26078630fdb5e2d3"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "EN12",
+          "rank": 89
+        }
+      },
+      "en2": {
+        "fixed_cells": 32,
+        "positive_nodes": 3,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000375,
+              "exhaustive": false,
+              "leaves": 9783658,
+              "mode": "ceiling",
+              "nodes": 26594816,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.933086,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5050559,
+              "requested_cpu_s": 59.932888000000005,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.248639,
+              "doubles": 1645855,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.4499505,
+              "singles": 13285,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.247233,
+              "doubles": 1644986,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.850387666666666,
+              "singles": 13285,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.250773,
+              "doubles": 1652954,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.651965000000004,
+              "singles": 13366,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.22525,
+              "doubles": 1652381,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 89.053157,
+              "singles": 13366,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 210.922093,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 3,
+          "probe_cpu_s": 0.016737,
+          "reencrypting_decks": 0,
+          "selected_swaps": 71,
+          "sheet": "en2",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1851,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-3-true/witness.json",
+            "sha256": "8b8868b865b4b5500f892561c7ec21c24bae882854d4275f9cba6bc5d193048a"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473903,
+              "exhaustive": false,
+              "leaves": 679107,
+              "mode": "ceiling",
+              "nodes": 1846080,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.721944,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 287551,
+              "requested_cpu_s": 3.7215418947368404,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371806,
+              "doubles": 5375073,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709521052631573,
+              "singles": 16167,
+              "sites": 29
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371032,
+              "doubles": 5226390,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.37066747368421,
+              "singles": 15865,
+              "sites": 31
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370661,
+              "doubles": 5218952,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.370485210526315,
+              "singles": 15387,
+              "sites": 28
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370423,
+              "doubles": 5253794,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3703094210526316,
+              "singles": 15870,
+              "sites": 28
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.697481999999997,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 3,
+          "probe_cpu_s": 0.017713,
+          "reencrypting_decks": 0,
+          "selected_swaps": 69,
+          "sheet": "en2",
+          "status": "SEARCHED",
+          "viable_space_sites": 16,
+          "witness": {
+            "bytes": 1849,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-3-wrong/witness.json",
+            "sha256": "22f7dc1bc00ee552caf94bd546e04db2cbf6bf42995ae5b76f86bab629358a50"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "EN12",
+          "rank": 1
+        }
+      },
+      "fi1": {
+        "fixed_cells": 63,
+        "positive_nodes": 3,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000253,
+              "exhaustive": false,
+              "leaves": 10347803,
+              "mode": "ceiling",
+              "nodes": 28128320,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.913852,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5100159,
+              "requested_cpu_s": 59.913537000000005,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.118129,
+              "doubles": 626350,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449921250000003,
+              "singles": 7046,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.119917,
+              "doubles": 626281,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.893852,
+              "singles": 7046,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.11927,
+              "doubles": 625587,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.78081950000001,
+              "singles": 7046,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.117574,
+              "doubles": 625862,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 89.44236900000001,
+              "singles": 7046,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 210.42520499999998,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 3,
+          "probe_cpu_s": 0.03621,
+          "reencrypting_decks": 0,
+          "selected_swaps": 69,
+          "sheet": "fi1",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1850,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-3-true/witness.json",
+            "sha256": "850e70212330522c323b5648ebf52843c15a1cf9fe27f74bc996ccb944cf360a"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473944,
+              "exhaustive": false,
+              "leaves": 646239,
+              "mode": "ceiling",
+              "nodes": 1756736,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.692724,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 297055,
+              "requested_cpu_s": 3.6925478947368413,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.377743,
+              "doubles": 5703542,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3710086052631576,
+              "singles": 18421,
+              "sites": 35
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.369235,
+              "doubles": 11121259,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3687638070175432,
+              "singles": 36094,
+              "sites": 74
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.368683,
+              "doubles": 12966449,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.368528210526315,
+              "singles": 40487,
+              "sites": 81
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.368515,
+              "doubles": 12385891,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.368373421052631,
+              "singles": 39865,
+              "sites": 80
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.697509999999998,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 3,
+          "probe_cpu_s": 0.046666,
+          "reencrypting_decks": 0,
+          "selected_swaps": 68,
+          "sheet": "fi1",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1858,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-3-wrong/witness.json",
+            "sha256": "1d529e99b512d6cf0aaa441408c41c8b6f33e954d94bfb50f90a3654db2ef6dd"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "FI16",
+          "rank": 47
+        }
+      },
+      "fi2": {
+        "fixed_cells": 26,
+        "positive_nodes": 3,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000233,
+              "exhaustive": false,
+              "leaves": 10187255,
+              "mode": "ceiling",
+              "nodes": 27691904,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.937285,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5134879,
+              "requested_cpu_s": 59.9371,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.130903,
+              "doubles": 656228,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.44995375,
+              "singles": 7124,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.081267,
+              "doubles": 655746,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.889637333333336,
+              "singles": 7124,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.125843,
+              "doubles": 655198,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.793822500000005,
+              "singles": 7124,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.12297,
+              "doubles": 655078,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 89.461802,
+              "singles": 7124,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 210.411168,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 3,
+          "probe_cpu_s": 0.012667,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "fi2",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1850,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-3-true/witness.json",
+            "sha256": "96429f5693aafeb7ace15fb61f068fc7836ee6f96de32b9c8a2a80c57dcae99b"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.474002,
+              "exhaustive": false,
+              "leaves": 673950,
+              "mode": "ceiling",
+              "nodes": 1832064,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.689398,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 291263,
+              "requested_cpu_s": 3.68904389473684,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371418,
+              "doubles": 5781878,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709641052631572,
+              "singles": 18828,
+              "sites": 43
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370916,
+              "doubles": 5308447,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3708128070175427,
+              "singles": 16303,
+              "sites": 32
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371419,
+              "doubles": 5445677,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3707612105263145,
+              "singles": 17036,
+              "sites": 38
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370219,
+              "doubles": 4201815,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3701034210526295,
+              "singles": 11574,
+              "sites": 21
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.697484,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 3,
+          "probe_cpu_s": 0.050112,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "fi2",
+          "status": "SEARCHED",
+          "viable_space_sites": 82,
+          "witness": {
+            "bytes": 1848,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-3-wrong/witness.json",
+            "sha256": "afa5d5f5b4c1c3d54cf82a44ab4e48d527452b691370b3c4b138809a12f9ac72"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "FI16",
+          "rank": 43
+        }
+      }
+    },
+    "5": {
+      "en1": {
+        "fixed_cells": 72,
+        "positive_nodes": 5,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "rank": 56223114,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 274612579934,
+              "status": "ranked"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "rank": 72672676,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 24807850959,
+              "status": "ranked"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "rank": 87143594,
+              "status": "ranked"
+            },
+            "24": {
+              "rank": 18309938235,
+              "status": "ranked"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000086,
+              "exhaustive": false,
+              "leaves": 10792532,
+              "mode": "ceiling",
+              "nodes": 29337216,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.89886,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5249119,
+              "requested_cpu_s": 59.898599000000004,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 12.945323,
+              "doubles": 35914369,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449934749999997,
+              "singles": 70910,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 21.077973,
+              "doubles": 47907152,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 25.618138666666663,
+              "singles": 81324,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 19.70236,
+              "doubles": 45043075,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 27.888221499999986,
+              "singles": 77663,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 26.318249,
+              "doubles": 55748768,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 36.07408299999997,
+              "singles": 88162,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 289.994166,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 5,
+          "probe_cpu_s": 0.051315,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en1",
+          "status": "SEARCHED",
+          "viable_space_sites": 80,
+          "witness": {
+            "bytes": 1849,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-5-true/witness.json",
+            "sha256": "7395445c81018fff141c885c27ca950c1cbc1f43156ee0216af901192fc15c29"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473938,
+              "exhaustive": false,
+              "leaves": 661826,
+              "mode": "ceiling",
+              "nodes": 1799104,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.683515,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 294495,
+              "requested_cpu_s": 3.68309589473684,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371053,
+              "doubles": 3072920,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709478552631573,
+              "singles": 5226,
+              "sites": 6
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371155,
+              "doubles": 3645059,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709128070175431,
+              "singles": 8887,
+              "sites": 22
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371298,
+              "doubles": 2463658,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3707917105263148,
+              "singles": 3104,
+              "sites": 2
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371947,
+              "doubles": 3244520,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3702854210526283,
+              "singles": 5255,
+              "sites": 6
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.69903,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 5,
+          "probe_cpu_s": 0.056124,
+          "reencrypting_decks": 0,
+          "selected_swaps": 69,
+          "sheet": "en1",
+          "status": "SEARCHED",
+          "viable_space_sites": 77,
+          "witness": {
+            "bytes": 1848,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-5-wrong/witness.json",
+            "sha256": "3791742f24ebdf04a22ec28c076dc198eef0c712966dae91154c8943c39bb66f"
+          }
+        },
+        "wrong_generator": {
+          "depth": 24,
+          "prior": "EN12",
+          "rank": 1
+        }
+      },
+      "en2": {
+        "fixed_cells": 63,
+        "positive_nodes": 5,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000259,
+              "exhaustive": false,
+              "leaves": 9226483,
+              "mode": "ceiling",
+              "nodes": 25080256,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.92371,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5034911,
+              "requested_cpu_s": 59.92332800000001,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.249809,
+              "doubles": 1651527,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449904500000002,
+              "singles": 13366,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.211238,
+              "doubles": 1651436,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.849936333333336,
+              "singles": 13366,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.25165,
+              "doubles": 1650827,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.6692855,
+              "singles": 13366,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.248208,
+              "doubles": 1651365,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 89.08692099999999,
+              "singles": 13366,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 210.91128700000002,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 5,
+          "probe_cpu_s": 0.026413,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en2",
+          "status": "SEARCHED",
+          "viable_space_sites": 55,
+          "witness": {
+            "bytes": 1860,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-5-true/witness.json",
+            "sha256": "c5e71513795cda9c8bbf8223cd37f03781fa12b53e5490c4101cd6a9f6ea5e26"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.47385,
+              "exhaustive": false,
+              "leaves": 643674,
+              "mode": "ceiling",
+              "nodes": 1749760,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.725976,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 286815,
+              "requested_cpu_s": 3.725898894736841,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.960531,
+              "doubles": 5245253,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3710333552631573,
+              "singles": 25672,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.894755,
+              "doubles": 5244603,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.50786747368421,
+              "singles": 25672,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.955723,
+              "doubles": 5245188,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.8144237105263148,
+              "singles": 25672,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.945798,
+              "doubles": 5243993,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 2.6731244210526306,
+              "singles": 25672,
+              "sites": 83
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 16.970042,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 5,
+          "probe_cpu_s": 0.013409,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en2",
+          "status": "SEARCHED",
+          "viable_space_sites": 28,
+          "witness": {
+            "bytes": 1848,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-5-wrong/witness.json",
+            "sha256": "ff0a2db84b6eb4aa6101fa21fd1faebe9015c1b2622160cb91eea4f0ad0d8185"
+          }
+        },
+        "wrong_generator": {
+          "depth": 12,
+          "prior": "EN12",
+          "rank": 18
+        }
+      },
+      "fi1": {
+        "fixed_cells": 98,
+        "positive_nodes": 5,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000356,
+              "exhaustive": false,
+              "leaves": 10351312,
+              "mode": "ceiling",
+              "nodes": 28137856,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.893419,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5133311,
+              "requested_cpu_s": 59.892972,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.122682,
+              "doubles": 626498,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.44988825,
+              "singles": 7046,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.120449,
+              "doubles": 625133,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.892290333333335,
+              "singles": 7046,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.121663,
+              "doubles": 625284,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.778211,
+              "singles": 7046,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.082156,
+              "doubles": 625576,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 89.43475899999999,
+              "singles": 7046,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 210.397397,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 5,
+          "probe_cpu_s": 0.056672,
+          "reencrypting_decks": 0,
+          "selected_swaps": 68,
+          "sheet": "fi1",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1850,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-5-true/witness.json",
+            "sha256": "68da3a4ee50a4e28a5b70e763944c0f01f4462d1d7e8b125aa1082f708e984af"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.474141,
+              "exhaustive": false,
+              "leaves": 654928,
+              "mode": "ceiling",
+              "nodes": 1780352,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.712179,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 294335,
+              "requested_cpu_s": 3.711907894736842,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.372105,
+              "doubles": 5588253,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.370984855263158,
+              "singles": 17759,
+              "sites": 36
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370732,
+              "doubles": 5765892,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.370611473684211,
+              "singles": 19041,
+              "sites": 40
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371047,
+              "doubles": 5748286,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3705512105263162,
+              "singles": 18770,
+              "sites": 42
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370286,
+              "doubles": 5913191,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3700554210526334,
+              "singles": 18760,
+              "sites": 34
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.697598999999997,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 5,
+          "probe_cpu_s": 0.027109,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "fi1",
+          "status": "SEARCHED",
+          "viable_space_sites": 30,
+          "witness": {
+            "bytes": 1847,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-5-wrong/witness.json",
+            "sha256": "d8cc5f8b62c57b46a05c5c99fd888df96a369a1b1cf3754f9a3a9d49b702e979"
+          }
+        },
+        "wrong_generator": {
+          "depth": 18,
+          "prior": "FI16",
+          "rank": 41
+        }
+      },
+      "fi2": {
+        "fixed_cells": 81,
+        "positive_nodes": 5,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000364,
+              "exhaustive": false,
+              "leaves": 10045683,
+              "mode": "ceiling",
+              "nodes": 27307072,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.898208,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5121439,
+              "requested_cpu_s": 59.897717000000014,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.128937,
+              "doubles": 654537,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.44987725,
+              "singles": 7124,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 1.179592,
+              "doubles": 1902438,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.890190666666665,
+              "singles": 8474,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.127768,
+              "doubles": 654910,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.24548999999999,
+              "singles": 7124,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.129102,
+              "doubles": 655757,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 88.36321199999998,
+              "singles": 7124,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 211.51589,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 5,
+          "probe_cpu_s": 0.051919,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "fi2",
+          "status": "SEARCHED",
+          "viable_space_sites": 83,
+          "witness": {
+            "bytes": 1850,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-5-true/witness.json",
+            "sha256": "405dc7f0a40f347bdc01066e6b04c17863ab36556f67d32fba771ba90c591d4e"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473965,
+              "exhaustive": false,
+              "leaves": 657306,
+              "mode": "ceiling",
+              "nodes": 1786816,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.725628,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 299231,
+              "requested_cpu_s": 3.725231894736841,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371339,
+              "doubles": 5765103,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709536052631575,
+              "singles": 18679,
+              "sites": 38
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371022,
+              "doubles": 5638708,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3708251403508764,
+              "singles": 17711,
+              "sites": 35
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370942,
+              "doubles": 6070664,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3707267105263146,
+              "singles": 19389,
+              "sites": 36
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370645,
+              "doubles": 5826113,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3705114210526297,
+              "singles": 18890,
+              "sites": 43
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.697502,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 5,
+          "probe_cpu_s": 0.013961,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "fi2",
+          "status": "SEARCHED",
+          "viable_space_sites": 9,
+          "witness": {
+            "bytes": 1849,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-5-wrong/witness.json",
+            "sha256": "8d705fb0fd0cdf4a35470f4a0629df067b2b20f204cee032e57742b228410435"
+          }
+        },
+        "wrong_generator": {
+          "depth": 18,
+          "prior": "FI16",
+          "rank": 13
+        }
+      }
+    },
+    "8": {
+      "en1": {
+        "fixed_cells": 85,
+        "positive_nodes": 8,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "too_shallow"
+            },
+            "24": {
+              "rank": 20322466503902,
+              "status": "ranked"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "too_shallow"
+            },
+            "24": {
+              "rank": 10599599606044,
+              "status": "ranked"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "too_shallow"
+            },
+            "24": {
+              "rank": 10769335561876,
+              "status": "ranked"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000312,
+              "exhaustive": false,
+              "leaves": 10758912,
+              "mode": "ceiling",
+              "nodes": 29245824,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.89972,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5243647,
+              "requested_cpu_s": 59.899445,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 22.454592,
+              "doubles": 39299516,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.44993125,
+              "singles": 54375,
+              "sites": 45
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 17.673775,
+              "doubles": 42981261,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.44837766666667,
+              "singles": 76058,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 16.976327,
+              "doubles": 43442429,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 24.835679,
+              "singles": 78459,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 32.695541,
+              "doubles": 61166150,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 32.69503099999997,
+              "singles": 84129,
+              "sites": 64
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 299.75051,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 8,
+          "probe_cpu_s": 0.050243,
+          "reencrypting_decks": 0,
+          "selected_swaps": 71,
+          "sheet": "en1",
+          "status": "SEARCHED",
+          "viable_space_sites": 74,
+          "witness": {
+            "bytes": 1850,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-8-true/witness.json",
+            "sha256": "a006e965de07679cea5c5f1410c294aabc3845fd54394519ece79124be092c9b"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473933,
+              "exhaustive": false,
+              "leaves": 679014,
+              "mode": "ceiling",
+              "nodes": 1845824,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.674581,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 295903,
+              "requested_cpu_s": 3.67433489473684,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.372674,
+              "doubles": 3411929,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709911052631574,
+              "singles": 7699,
+              "sites": 20
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.376203,
+              "doubles": 2954111,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3704301403508765,
+              "singles": 4315,
+              "sites": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.367784,
+              "doubles": 2775595,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3675437105263146,
+              "singles": 4659,
+              "sites": 6
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.367528,
+              "doubles": 3748842,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.367303421052629,
+              "singles": 7258,
+              "sites": 10
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.697593,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 8,
+          "probe_cpu_s": 0.06489,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en1",
+          "status": "SEARCHED",
+          "viable_space_sites": 69,
+          "witness": {
+            "bytes": 1849,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-8-wrong/witness.json",
+            "sha256": "a54cee7da7ae2dcb5d8e7a46a8875c9c9ca9f51e7e512937e393c25d4703a83a"
+          }
+        },
+        "wrong_generator": {
+          "depth": 24,
+          "matched_count_minimum": true,
+          "prior": "EN12"
+        }
+      },
+      "en2": {
+        "fixed_cells": 96,
+        "positive_nodes": 8,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "outside_support"
+            },
+            "18": {
+              "status": "outside_support"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000104,
+              "exhaustive": false,
+              "leaves": 9531900,
+              "mode": "ceiling",
+              "nodes": 25910464,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.932346,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5037503,
+              "requested_cpu_s": 59.93221900000002,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.248982,
+              "doubles": 1651204,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449968250000005,
+              "singles": 13366,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.247113,
+              "doubles": 1651360,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.850297,
+              "singles": 13366,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.246841,
+              "doubles": 1643884,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.651889,
+              "singles": 13286,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.200061,
+              "doubles": 1651516,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 89.056937,
+              "singles": 13366,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 210.893124,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 8,
+          "probe_cpu_s": 0.017677,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en2",
+          "status": "SEARCHED",
+          "viable_space_sites": 19,
+          "witness": {
+            "bytes": 1851,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-8-true/witness.json",
+            "sha256": "6056483e2cd5cd878c68d0328bdcd67aa4033546750e96e46e10ca151ff414af"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473819,
+              "exhaustive": false,
+              "leaves": 660839,
+              "mode": "ceiling",
+              "nodes": 1796416,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.724371,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 288223,
+              "requested_cpu_s": 3.724054894736841,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371052,
+              "doubles": 5035828,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709736052631576,
+              "singles": 14529,
+              "sites": 27
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371276,
+              "doubles": 5354572,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.37094747368421,
+              "singles": 15706,
+              "sites": 31
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.372225,
+              "doubles": 5455017,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.370783210526315,
+              "singles": 15988,
+              "sites": 29
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.369556,
+              "doubles": 5512747,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3693414210526313,
+              "singles": 16481,
+              "sites": 31
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.697582999999998,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 8,
+          "probe_cpu_s": 0.015284,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "en2",
+          "status": "SEARCHED",
+          "viable_space_sites": 6,
+          "witness": {
+            "bytes": 1848,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-8-wrong/witness.json",
+            "sha256": "8edd5fe3d508430a247e9d9bf7698de2dede5adab1fb6aefd563df74f0619326"
+          }
+        },
+        "wrong_generator": {
+          "depth": 18,
+          "prior": "EN12",
+          "rank": 4
+        }
+      },
+      "fi1": {
+        "fixed_cells": 140,
+        "positive_nodes": 8,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "too_shallow"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "too_shallow"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "too_shallow"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000181,
+              "exhaustive": false,
+              "leaves": 10351548,
+              "mode": "ceiling",
+              "nodes": 28138496,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.909324,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5155199,
+              "requested_cpu_s": 59.90898700000001,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.12025,
+              "doubles": 626710,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449915750000002,
+              "singles": 7046,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.115827,
+              "doubles": 608895,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.89313766666667,
+              "singles": 6967,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.118572,
+              "doubles": 626161,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.78179300000001,
+              "singles": 7046,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.119098,
+              "doubles": 625877,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 89.44501400000001,
+              "singles": 7046,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 210.424084,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 8,
+          "probe_cpu_s": 0.040832,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "fi1",
+          "status": "SEARCHED",
+          "viable_space_sites": 44,
+          "witness": {
+            "bytes": 1850,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-8-true/witness.json",
+            "sha256": "5901f7e343b701ecd73223553d0ab7c0f55b44ac1021fa6254f449b1822cd935"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 9.473938,
+              "exhaustive": false,
+              "leaves": 672069,
+              "mode": "ceiling",
+              "nodes": 1826944,
+              "requested_cpu_s": 9.473684210526315
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 3.717673,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 293311,
+              "requested_cpu_s": 3.7172718947368404,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.371718,
+              "doubles": 5925563,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3709523552631575,
+              "singles": 19333,
+              "sites": 37
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370807,
+              "doubles": 5860281,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3706971403508768,
+              "singles": 19502,
+              "sites": 42
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370742,
+              "doubles": 6165963,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3706422105263147,
+              "singles": 20105,
+              "sites": 40
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 1.370757,
+              "doubles": 5766272,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 1.3705424210526296,
+              "singles": 18784,
+              "sites": 40
+            }
+          ],
+          "condition": "wrong",
+          "cpu_s": 18.697583,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 8,
+          "probe_cpu_s": 0.021948,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "fi1",
+          "status": "SEARCHED",
+          "viable_space_sites": 15,
+          "witness": {
+            "bytes": 1859,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-8-wrong/witness.json",
+            "sha256": "795ceb617b80fa4b1a8e127ca5b45192e7f3331dae891cf2e8fe35cb371e6e8e"
+          }
+        },
+        "wrong_generator": {
+          "depth": 24,
+          "matched_count_minimum": true,
+          "prior": "FI16"
+        }
+      },
+      "fi2": {
+        "fixed_cells": 117,
+        "positive_nodes": 8,
+        "ranks": {
+          "EN12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "too_shallow"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "too_shallow"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "12": {
+              "status": "too_shallow"
+            },
+            "18": {
+              "status": "too_shallow"
+            },
+            "24": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000436,
+              "exhaustive": false,
+              "leaves": 10429433,
+              "mode": "ceiling",
+              "nodes": 28350208,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.902318,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5201567,
+              "requested_cpu_s": 59.901899,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.127527,
+              "doubles": 656552,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.449895249999997,
+              "singles": 7124,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.12927,
+              "doubles": 655355,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 29.89068466666667,
+              "singles": 7124,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.120608,
+              "doubles": 616104,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 44.771392000000006,
+              "singles": 6967,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.115451,
+              "doubles": 655417,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 89.42217600000001,
+              "singles": 7124,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 210.443275,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 8,
+          "probe_cpu_s": 0.047665,
+          "reencrypting_decks": 0,
+          "selected_swaps": 70,
+          "sheet": "fi2",
+          "status": "SEARCHED",
+          "viable_space_sites": 73,
+          "witness": {
+            "bytes": 1850,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-8-true/witness.json",
+            "sha256": "93fef737398d87aea84d9d3ca4843c35515cd5fb045aadbf96b85a8fe516285e"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [],
+          "condition": "wrong",
+          "cpu_s": 0.006712,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": 8,
+          "probe_cpu_s": 0.006712,
+          "reencrypting_decks": 0,
+          "selected_swaps": null,
+          "sheet": "fi2",
+          "status": "PREFIX_INFEASIBLE",
+          "viable_space_sites": 0,
+          "witness": {
+            "bytes": 48,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-8-wrong/witness.json",
+            "sha256": "7302f52caeb23f1cccdb05d09b420cac4fdb03f28458c6b399c2d395151ef814"
+          }
+        },
+        "wrong_generator": {
+          "depth": 24,
+          "matched_count_minimum": true,
+          "prior": "FI16"
+        }
+      }
+    },
+    "all": {
+      "en1": {
+        "fixed_cells": 279,
+        "positive_nodes": 47,
+        "ranks": {
+          "EN12": {
+            "74": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "74": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "74": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.00048,
+              "exhaustive": false,
+              "leaves": 7328166,
+              "mode": "ceiling",
+              "nodes": 20292160,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.945156,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5286175,
+              "requested_cpu_s": 59.94498900000001,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 3.821577,
+              "doubles": 12163637,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 22.44995825,
+              "singles": 32502,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 8.206401,
+              "doubles": 17369964,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 28.65941866666667,
+              "singles": 30902,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": false,
+              "cpu_s": 38.894039,
+              "doubles": 71587440,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 38.88592750000001,
+              "singles": 92704,
+              "sites": 67
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 28.387062,
+              "doubles": 63147170,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 38.877815999999996,
+              "singles": 96329,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 289.259246,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": "all",
+          "probe_cpu_s": 0.004531,
+          "reencrypting_decks": 0,
+          "selected_swaps": 26,
+          "sheet": "en1",
+          "status": "SEARCHED",
+          "viable_space_sites": 1,
+          "witness": {
+            "bytes": 1850,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-all-true/witness.json",
+            "sha256": "8f431b69337a0ef27a55219576700b3e2e195a109bf4e8904299adcc09e79d40"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [],
+          "condition": "wrong",
+          "cpu_s": 0.003939,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": "all",
+          "probe_cpu_s": 0.003939,
+          "reencrypting_decks": 0,
+          "selected_swaps": null,
+          "sheet": "en1",
+          "status": "PREFIX_INFEASIBLE",
+          "viable_space_sites": 0,
+          "witness": {
+            "bytes": 48,
+            "path": "results/deckseed_2017_20261128/generated/runs/en1-all-wrong/witness.json",
+            "sha256": "7302f52caeb23f1cccdb05d09b420cac4fdb03f28458c6b399c2d395151ef814"
+          }
+        },
+        "wrong_generator": {
+          "depth": 74,
+          "matched_count_minimum": true,
+          "prior": "EN12"
+        }
+      },
+      "en2": {
+        "fixed_cells": 548,
+        "positive_nodes": 92,
+        "ranks": {
+          "EN12": {
+            "80": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "80": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "80": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 0.012178,
+              "exhaustive": true,
+              "leaves": 64,
+              "mode": "ceiling",
+              "nodes": 734,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 5.24852,
+              "epochs": 1,
+              "legal": 1,
+              "mode": "search",
+              "proposals": 458721,
+              "requested_cpu_s": 209.92933299999999,
+              "shortlist": 1
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 17.144991,
+              "doubles": 5787222,
+              "legal": 1,
+              "mode": "polish",
+              "requested_cpu_s": 294.480813,
+              "singles": 16526,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 22.414178,
+          "exact_cpu_s": 0.020666999999999998,
+          "exact_deck": true,
+          "k": "all",
+          "probe_cpu_s": 0.008489,
+          "reencrypting_decks": 1,
+          "selected_swaps": 0,
+          "sheet": "en2",
+          "status": "SEARCHED",
+          "viable_space_sites": 1,
+          "witness": {
+            "bytes": 4042,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-all-true/witness.json",
+            "sha256": "2bc2e99fe26bf388f6966421cb1e174668abbaee8a8b5fecbdc697c1cd806cff"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [],
+          "condition": "wrong",
+          "cpu_s": 0.008143,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": "all",
+          "probe_cpu_s": 0.008143,
+          "reencrypting_decks": 0,
+          "selected_swaps": null,
+          "sheet": "en2",
+          "status": "PREFIX_INFEASIBLE",
+          "viable_space_sites": 0,
+          "witness": {
+            "bytes": 48,
+            "path": "results/deckseed_2017_20261128/generated/runs/en2-all-wrong/witness.json",
+            "sha256": "7302f52caeb23f1cccdb05d09b420cac4fdb03f28458c6b399c2d395151ef814"
+          }
+        },
+        "wrong_generator": {
+          "depth": 80,
+          "matched_count_minimum": true,
+          "prior": "EN12"
+        }
+      },
+      "fi1": {
+        "fixed_cells": 472,
+        "positive_nodes": 46,
+        "ranks": {
+          "EN12": {
+            "80": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "80": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "80": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000379,
+              "exhaustive": false,
+              "leaves": 7519531,
+              "mode": "ceiling",
+              "nodes": 22043968,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.941794,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5218943,
+              "requested_cpu_s": 59.941458999999995,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 8.472103,
+              "doubles": 4113228,
+              "legal": 1,
+              "mode": "polish",
+              "requested_cpu_s": 22.44991625,
+              "singles": 9802,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 9.115874,
+              "doubles": 4211882,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 27.109187333333335,
+              "singles": 9896,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 5.769102,
+              "doubles": 3543342,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 36.105844000000005,
+              "singles": 9497,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.618568,
+              "doubles": 1242147,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 66.442586,
+              "singles": 7849,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 233.925982,
+          "exact_cpu_s": 214.145308,
+          "exact_deck": true,
+          "k": "all",
+          "probe_cpu_s": 0.008162,
+          "reencrypting_decks": 1,
+          "selected_swaps": 0,
+          "sheet": "fi1",
+          "status": "SEARCHED",
+          "viable_space_sites": 1,
+          "witness": {
+            "bytes": 4020,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-all-true/witness.json",
+            "sha256": "0bce8847b2ca32125dfe451f5d714b47977df2a38e63397b4953c2cb7c1a542c"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [],
+          "condition": "wrong",
+          "cpu_s": 0.007652,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": "all",
+          "probe_cpu_s": 0.007652,
+          "reencrypting_decks": 0,
+          "selected_swaps": null,
+          "sheet": "fi1",
+          "status": "PREFIX_INFEASIBLE",
+          "viable_space_sites": 0,
+          "witness": {
+            "bytes": 48,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi1-all-wrong/witness.json",
+            "sha256": "7302f52caeb23f1cccdb05d09b420cac4fdb03f28458c6b399c2d395151ef814"
+          }
+        },
+        "wrong_generator": {
+          "depth": 80,
+          "matched_count_minimum": true,
+          "prior": "FI16"
+        }
+      },
+      "fi2": {
+        "fixed_cells": 407,
+        "positive_nodes": 47,
+        "ranks": {
+          "EN12": {
+            "80": {
+              "status": "outside_support"
+            }
+          },
+          "FI12": {
+            "80": {
+              "status": "outside_support"
+            }
+          },
+          "FI16": {
+            "80": {
+              "status": "outside_support"
+            }
+          }
+        },
+        "true": {
+          "budget_cpu_s": 300,
+          "calls": [
+            {
+              "awake_capped": false,
+              "cpu_s": 150.000454,
+              "exhaustive": false,
+              "leaves": 6142588,
+              "mode": "ceiling",
+              "nodes": 30286528,
+              "requested_cpu_s": 150.0
+            },
+            {
+              "awake_capped": false,
+              "cpu_s": 59.942449,
+              "epochs": 40,
+              "legal": 0,
+              "mode": "search",
+              "proposals": 5257503,
+              "requested_cpu_s": 59.942104000000015,
+              "shortlist": 4
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 7.234779,
+              "doubles": 3988815,
+              "legal": 1,
+              "mode": "polish",
+              "requested_cpu_s": 22.44991375,
+              "singles": 9662,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 1.417666,
+              "doubles": 1711636,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 27.521625333333333,
+              "singles": 8236,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.130555,
+              "doubles": 655276,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 40.573605,
+              "singles": 7124,
+              "sites": 83
+            },
+            {
+              "awake_capped": false,
+              "complete": true,
+              "cpu_s": 0.748556,
+              "doubles": 1336921,
+              "legal": 0,
+              "mode": "polish",
+              "requested_cpu_s": 81.01665500000001,
+              "singles": 7916,
+              "sites": 83
+            }
+          ],
+          "condition": "true",
+          "cpu_s": 219.481901,
+          "exact_cpu_s": 216.108322,
+          "exact_deck": true,
+          "k": "all",
+          "probe_cpu_s": 0.007442,
+          "reencrypting_decks": 1,
+          "selected_swaps": 0,
+          "sheet": "fi2",
+          "status": "SEARCHED",
+          "viable_space_sites": 1,
+          "witness": {
+            "bytes": 4022,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-all-true/witness.json",
+            "sha256": "24fbfd09319f3b0cc6c0439fe8b57ace15200fd5d1baa5af75b7fb991fea9e66"
+          }
+        },
+        "wrong": {
+          "budget_cpu_s": 18.94736842105263,
+          "calls": [],
+          "condition": "wrong",
+          "cpu_s": 0.004831,
+          "exact_cpu_s": null,
+          "exact_deck": false,
+          "k": "all",
+          "probe_cpu_s": 0.004831,
+          "reencrypting_decks": 0,
+          "selected_swaps": null,
+          "sheet": "fi2",
+          "status": "PREFIX_INFEASIBLE",
+          "viable_space_sites": 0,
+          "witness": {
+            "bytes": 48,
+            "path": "results/deckseed_2017_20261128/generated/runs/fi2-all-wrong/witness.json",
+            "sha256": "7302f52caeb23f1cccdb05d09b420cac4fdb03f28458c6b399c2d395151ef814"
+          }
+        },
+        "wrong_generator": {
+          "depth": 80,
+          "matched_count_minimum": true,
+          "prior": "FI16"
+        }
+      }
+    }
+  },
+  "status": "COMPLETE",
+  "total_native_cpu_s": 5772.38656,
+  "utc": "2026-11-28T16:01:03.165+00:00"
+}

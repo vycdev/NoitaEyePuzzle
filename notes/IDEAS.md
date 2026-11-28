@@ -1,3 +1,56 @@
+## Daily summary on November 28, 2026 UTC for step 2017
+
+We gave the program the card move it uses at spaces and tested how many opening spaces it needed to recover the starting deck.
+Giving it up to eight spaces recovered no decks, while giving it every space before the matching passages recovered three of four.
+The word-length guesser missed both Finnish openings because they begin with a space.
+The reader bank ruled out five wrong guesses before search, and the other wrong guesses yielded no valid replay within their budgets.
+The guessed search and fresh test stayed closed, and no readable text appeared.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2017 supplied openings / 1 | The first few shared spaces can seed the move-supplied search for a starting deck. | Supply 1, 2, 3, 5, 8, or all pre-window space events on four archived plants. Initialize with the window reader bank and use move-supplied search and swap polish. | **NOTHING for a small opening seed.** No exact deck through eight spaces. All pre-window flags recovered 3/4, with distances 26, 0, 0, 0. [Report](DECKSEED_20261128.md) |
+| 2017 ranked guesses and bank pruning / 1 | Ranked opening guesses cover three true prefixes within 2,000 guesses, and the reader bank rejects wrong seeds. | Measure the first covering ranks by prior and test a wrong schedule with the same number of spaces for every plant and rung. | **G1 failed.** At most 1/4 ranked within 2,000. The bank proved 5/24 wrong schedules impossible, and all 24 gave zero legal replays in the pilot. The guessed and fresh stages stayed gated. [Gate receipt](../results/deckseed_2017_20261128/GATES.json) |
+
+| Date | Step | Solver | Supplied | Withheld | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2017 | wb2008-v1 plus seeded md2014 search and polish | Separator16 move and truth flags at the pilot cuts | Deck, reader sites, and space times outside the cut | 0 | No exact decks through eight shared spaces, 3/4 with 46–92 pre-window spaces among successes. Ranked guessing gated. | 300 CPU s per true branch and 18.95 per surviving wrong control, two workers, 5,772.387 native CPU s. [Tracked row](../results/deckseed_2017_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 2017 · notes/pending/step2012_IDEAS_ROWS.md · d5cefc895e470391606d836258ab49199c1bf0f67cecf673379649c95966e233 -->
+
+# Step 2012 · Tier 1 handoff
+
+With the starting deck and advance supplied, the reader recovered readable text on five of six development sheets and all four fresh sealed sheets, and every read recovered the hidden size. None of the ten matched controls yielded a legal key, and independent replay reproduced all nine bodies for every read.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2012 deck-supplied reader | 1 | A reader given the starting deck and advance can recover text with the move size and all letter names withheld. | Committed co2012-v1 with moves of 2–35 cards, then sealed six pilot plants and four fresh plants with matched W4 and glyph-shuffle controls. Verified all selected reads independently. | **Passed the synthetic gate.** Pilot 5/6 with sizes 11, 16, 16, 16 and 21. Fresh 4/4 with sizes 2, 3, 4 and 11. Three fresh texts were exact, and the single residual character was ciphertext-equivalent. Legal control keys 0/2 and 0/8. [Report](DECKREADY_20261128.md) |
+
+| Date | Step | Solver and version | Family version | Known cells and supplied key | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2012 | `co2012-v1` | Separator, move size withheld across 2–35 | Zero named letters. Starting deck and advance supplied. | Pilot 5/6 legal reads with true size. Fresh 4/4 legal reads, all with true size. Legal matched control keys 0/2 pilot and 0/8 fresh. | 900 and 1,200 CPU s per case, respectively. 3,695.46 pilot and 10,335.41 fresh CPU s, at most two workers. [Tracked row](../results/deckready_2012_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 2017 · notes/pending/step2016_IDEAS_ROWS.md · d6d8b4ed95498088ceb4dc8d6c4b8731736acd2b2696cd7a4488427bad679146 -->
+
+# Step 2016 · PHASECERT
+
+With separated readers, a glyph seen at neighboring clock residues proves that a space moved its card. The early count was too weak to test on the Eye Messages, and the clauses left all existing opening schedule counts unchanged, so no Eye text was read.
+
+| Tier 1 row | Hypothesis and test | Result |
+| --- | --- | --- |
+| 2016-PHASE-DEFICIT | Shared reset and clock suppress equal glyphs across bodies at cyclic offsets ±1. Count early pairs once per opening node and compare with per-body count-preserving zero-double shuffles. | **UNCLEAR, power gate failed.** Early flags at .05 were 1/8 plants, 2/8 W4, 0/8 shuffles and 2/8 unrestricted Separator16. Eye glyphs stayed unopened. [Pilot](../results/phasecert_2016_20261128/STAGE2.json) |
+| 2016-PHASE-CLAUSE | Equal glyphs at neighboring clock residues with separated readers force physical space displacement. Compare exact opening schedule counts with and without the projected clauses. | **Exact implication, NOTHING for extra schedule pruning.** All 407 known-key plant clauses and 850 fresh plant clauses held. Unrestricted readers falsified 10/441 stronger clauses in correctness. Truth survived 8/8 at both depths and all arms removed 0 bits. [Report](PHASECERT_20261128.md) |
+
+<!-- Folded in step 2017 · notes/pending/step2018_IDEAS_ROWS.md · 0bec2f1b7e1447a5b8420d7bc50ac27ec1aa1cc8fbfcfb579eb96360ac36a8da -->
+
+# Step 2018 Tier 1 rows
+
+The opening crib fixed one to five starting-deck positions on each of the six practice sheets, with the same counts at 18, 24, 30 and 36 cells per message. The size-blind reader recovered one Finnish sheet at 36 cells, so the four-read gate closed the shorter-crib tests.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2018 move-independent deck relations / 1 | The pattern before the first space anchors enough cards to start a size-blind search. | Join all nine resets by shared glyph and reader class, then prove which fragment translations are unique. Audit against full toy keys and six planted decks. | **1–5 fixed of 83.** Eight corrected toy checks matched 28 full keys. All four crib lengths fixed the same positions. [Intake](../results/cribdeck_2018_20261128/STAGE0.json) · [Toy audit](../results/cribdeck_2018_20261128/TOY_AUDIT.json) |
+| 2018 size-blind crib-fixed oracle / 1 | The crib and certified cards are enough to recover the rest of the deck and move. | Run cd2018-v1 with the true anchored cards, a 36-cell crib and sizes 2–35, at 600 CPU s per case. | **Gate failed, 1/6.** Finnish 1 recovered 1,024/1,027 with the exact deck and move. Five plants capped. Legal control keys 0/2. The 24-cell crib-only row stayed unrun. [Report](CRIBDECK_20261128.md) · [Tracked row](../results/cribdeck_2018_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 2014
 
 We gave the program only the card move used at a space and asked it to read nine practice messages at a time.

@@ -1,0 +1,40 @@
+--- a/scripts/md2014_window.cpp
++++ b/scripts/md2014_window.cpp
+@@ -47 +47,5 @@ struct Shortlist {
+-void search(const Packet& input, const Move& move, const Timer& timer, RNG& rng) {
++void search(const Packet& input, const Move& move, const Timer& timer, RNG& rng
++#ifdef DS2017
++            , const Deck& seeded, int seed_site
++#endif
++) {
+@@ -74,0 +79,6 @@ void search(const Packet& input, const Move& move, const Timer& timer, RNG& rng)
++#ifdef DS2017
++        if (epoch == 0) {
++            deck = inverse(seeded);
++            space = seed_site;
++        } else
++#endif
+@@ -160,0 +171,4 @@ struct Legality {
++#ifdef DS2017
++                if (input.flags[cell] >= 0 && input.flags[cell] != (site == space))
++                    return dependencies;
++#endif
+@@ -182 +196,5 @@ struct Swap {
+-void polish(const Packet& input, const Move& move, const Timer& timer, Deck deck) {
++void polish(const Packet& input, const Move& move, const Timer& timer, Deck deck
++#ifdef DS2017
++            , int first_site
++#endif
++) {
+@@ -199 +217,6 @@ void polish(const Packet& input, const Move& move, const Timer& timer, Deck deck
+-    for (int site = 0; site < Cards; ++site) {
++    for (int index = 0; index < Cards; ++index) {
++#ifdef DS2017
++        const int site = wrap(index + first_site);
++#else
++        const int site = index;
++#endif
+@@ -237,0 +261 @@ void polish(const Packet& input, const Move& move, const Timer& timer, Deck deck
++#ifndef DS2017
+@@ -272,0 +297 @@ int main() {
++#endif
