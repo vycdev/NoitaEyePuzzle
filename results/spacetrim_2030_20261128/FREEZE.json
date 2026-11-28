@@ -1,0 +1,881 @@
+{
+  "awake_seconds": 399.633,
+  "costs": {
+    "A": "Distinct repaired aligned coordinate pairs, with occurrence deduplication",
+    "B": "Window endpoint offsets, each comprising one cell at each aligned end. No double charge within a window; full drop costs its width.",
+    "C": "Window count, with a shared tie surviving any retained support"
+  },
+  "density": [
+    0.1,
+    0.25
+  ],
+  "export_rule": "Gate passes, and Eye A or B is inside that objective's full positive range and strictly below every negative minimum for that objective.",
+  "gate": "A is the common pair-error measure: at least 6/8 positives recover their planted class at minimum <= planted pair errors with at most 64 classes, and at least 6/8 negative A minima exceed the largest positive A. B and C recovery are separate.",
+  "homophonic": {
+    "generator": "independent draws from fixed disjoint per-token glyph pools on the same practice source and copy geometry",
+    "pool_sizes": [
+      4,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "tags": [
+      "price-en1",
+      "price-en2",
+      "price-fi1",
+      "price-fi2"
+    ],
+    "tokens": 27
+  },
+  "input_pins": [
+    {
+      "bytes": 47898,
+      "path": "results/schedprice_2027_20261128/TIES.json",
+      "sha256": "8f7f3d341f436587f433895201652e778c9a4f26e5ca2f4bfc859eac88487e0b"
+    },
+    {
+      "bytes": 37795,
+      "path": "results/spaceclass_2029_20261128/STAGE2.json",
+      "sha256": "2cf25a6d2d29d9f148aeafa734382a03e5f2419702f28ecd9fb6a52fd9b3e3a9"
+    },
+    {
+      "bytes": 26613,
+      "path": "results/windowtie_2028_20261128/STAGE0.json",
+      "sha256": "1e92ee59afc4fa660ba93da386dc570544f4d98d5038db5fffbac918c89db41e"
+    }
+  ],
+  "max_end_trim": 6,
+  "model": "tr2030-v1",
+  "ortools": "9.15.6755",
+  "pilot_design": {
+    "price-en1": {
+      "arm": "endpoints",
+      "injection": [
+        {
+          "end": "right",
+          "pairs": [
+            [
+              [
+                4,
+                90
+              ],
+              [
+                6,
+                99
+              ]
+            ]
+          ],
+          "restored_true_pairs": [
+            [
+              [
+                4,
+                86
+              ],
+              [
+                6,
+                95
+              ]
+            ],
+            [
+              [
+                4,
+                87
+              ],
+              [
+                6,
+                96
+              ]
+            ],
+            [
+              [
+                4,
+                88
+              ],
+              [
+                6,
+                97
+              ]
+            ],
+            [
+              [
+                4,
+                89
+              ],
+              [
+                6,
+                98
+              ]
+            ]
+          ],
+          "window": 6
+        }
+      ],
+      "planted_errors": 1,
+      "role_mismatches": 1
+    },
+    "price-en2": {
+      "arm": "endpoints",
+      "injection": [
+        {
+          "end": "right",
+          "pairs": [
+            [
+              [
+                6,
+                98
+              ],
+              [
+                8,
+                99
+              ]
+            ],
+            [
+              [
+                6,
+                99
+              ],
+              [
+                8,
+                100
+              ]
+            ]
+          ],
+          "restored_true_pairs": [
+            [
+              [
+                6,
+                89
+              ],
+              [
+                8,
+                90
+              ]
+            ],
+            [
+              [
+                6,
+                90
+              ],
+              [
+                8,
+                91
+              ]
+            ],
+            [
+              [
+                6,
+                91
+              ],
+              [
+                8,
+                92
+              ]
+            ],
+            [
+              [
+                6,
+                92
+              ],
+              [
+                8,
+                93
+              ]
+            ],
+            [
+              [
+                6,
+                93
+              ],
+              [
+                8,
+                94
+              ]
+            ],
+            [
+              [
+                6,
+                94
+              ],
+              [
+                8,
+                95
+              ]
+            ],
+            [
+              [
+                6,
+                95
+              ],
+              [
+                8,
+                96
+              ]
+            ],
+            [
+              [
+                6,
+                96
+              ],
+              [
+                8,
+                97
+              ]
+            ],
+            [
+              [
+                6,
+                97
+              ],
+              [
+                8,
+                98
+              ]
+            ]
+          ],
+          "window": 12
+        },
+        {
+          "end": "right",
+          "pairs": [
+            [
+              [
+                4,
+                90
+              ],
+              [
+                6,
+                99
+              ]
+            ]
+          ],
+          "restored_true_pairs": [
+            [
+              [
+                4,
+                86
+              ],
+              [
+                6,
+                95
+              ]
+            ],
+            [
+              [
+                4,
+                87
+              ],
+              [
+                6,
+                96
+              ]
+            ],
+            [
+              [
+                4,
+                88
+              ],
+              [
+                6,
+                97
+              ]
+            ],
+            [
+              [
+                4,
+                89
+              ],
+              [
+                6,
+                98
+              ]
+            ]
+          ],
+          "window": 6
+        }
+      ],
+      "planted_errors": 3,
+      "role_mismatches": 2
+    },
+    "price-en3": {
+      "arm": "wrong_pairs",
+      "injection": [
+        {
+          "inserted_before_offset": 7,
+          "pairs": [
+            [
+              [
+                1,
+                17
+              ],
+              [
+                2,
+                94
+              ]
+            ]
+          ],
+          "window": 5
+        },
+        {
+          "inserted_before_offset": 10,
+          "pairs": [
+            [
+              [
+                6,
+                104
+              ],
+              [
+                7,
+                52
+              ]
+            ]
+          ],
+          "window": 10
+        },
+        {
+          "inserted_before_offset": 13,
+          "pairs": [
+            [
+              [
+                7,
+                102
+              ],
+              [
+                8,
+                4
+              ]
+            ]
+          ],
+          "window": 16
+        }
+      ],
+      "planted_errors": 3,
+      "role_mismatches": 3
+    },
+    "price-en4": {
+      "arm": "wrong_pairs",
+      "injection": [
+        {
+          "inserted_before_offset": 11,
+          "pairs": [
+            [
+              [
+                7,
+                29
+              ],
+              [
+                8,
+                112
+              ]
+            ]
+          ],
+          "window": 15
+        },
+        {
+          "inserted_before_offset": 8,
+          "pairs": [
+            [
+              [
+                0,
+                86
+              ],
+              [
+                2,
+                38
+              ]
+            ]
+          ],
+          "window": 1
+        },
+        {
+          "inserted_before_offset": 7,
+          "pairs": [
+            [
+              [
+                1,
+                98
+              ],
+              [
+                2,
+                14
+              ]
+            ]
+          ],
+          "window": 3
+        }
+      ],
+      "planted_errors": 3,
+      "role_mismatches": 3
+    },
+    "price-fi1": {
+      "arm": "endpoints",
+      "injection": [
+        {
+          "end": "left",
+          "pairs": [
+            [
+              [
+                0,
+                49
+              ],
+              [
+                2,
+                61
+              ]
+            ],
+            [
+              [
+                0,
+                50
+              ],
+              [
+                2,
+                62
+              ]
+            ],
+            [
+              [
+                0,
+                51
+              ],
+              [
+                2,
+                63
+              ]
+            ]
+          ],
+          "restored_true_pairs": [
+            [
+              [
+                0,
+                52
+              ],
+              [
+                2,
+                64
+              ]
+            ],
+            [
+              [
+                0,
+                53
+              ],
+              [
+                2,
+                65
+              ]
+            ],
+            [
+              [
+                0,
+                54
+              ],
+              [
+                2,
+                66
+              ]
+            ],
+            [
+              [
+                0,
+                55
+              ],
+              [
+                2,
+                67
+              ]
+            ]
+          ],
+          "window": 1
+        }
+      ],
+      "planted_errors": 3,
+      "role_mismatches": 1
+    },
+    "price-fi2": {
+      "arm": "endpoints",
+      "injection": [
+        {
+          "end": "right",
+          "pairs": [
+            [
+              [
+                4,
+                90
+              ],
+              [
+                8,
+                100
+              ]
+            ],
+            [
+              [
+                4,
+                91
+              ],
+              [
+                8,
+                101
+              ]
+            ],
+            [
+              [
+                4,
+                92
+              ],
+              [
+                8,
+                102
+              ]
+            ]
+          ],
+          "restored_true_pairs": [
+            [
+              [
+                4,
+                86
+              ],
+              [
+                8,
+                96
+              ]
+            ],
+            [
+              [
+                4,
+                87
+              ],
+              [
+                8,
+                97
+              ]
+            ],
+            [
+              [
+                4,
+                88
+              ],
+              [
+                8,
+                98
+              ]
+            ],
+            [
+              [
+                4,
+                89
+              ],
+              [
+                8,
+                99
+              ]
+            ]
+          ],
+          "window": 8
+        },
+        {
+          "end": "right",
+          "pairs": [
+            [
+              [
+                1,
+                86
+              ],
+              [
+                2,
+                61
+              ]
+            ],
+            [
+              [
+                1,
+                87
+              ],
+              [
+                2,
+                62
+              ]
+            ]
+          ],
+          "restored_true_pairs": [
+            [
+              [
+                1,
+                82
+              ],
+              [
+                2,
+                57
+              ]
+            ],
+            [
+              [
+                1,
+                83
+              ],
+              [
+                2,
+                58
+              ]
+            ],
+            [
+              [
+                1,
+                84
+              ],
+              [
+                2,
+                59
+              ]
+            ],
+            [
+              [
+                1,
+                85
+              ],
+              [
+                2,
+                60
+              ]
+            ]
+          ],
+          "window": 5
+        },
+        {
+          "end": "left",
+          "pairs": [
+            [
+              [
+                6,
+                55
+              ],
+              [
+                8,
+                56
+              ]
+            ]
+          ],
+          "restored_true_pairs": [
+            [
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                57
+              ]
+            ],
+            [
+              [
+                6,
+                57
+              ],
+              [
+                8,
+                58
+              ]
+            ],
+            [
+              [
+                6,
+                58
+              ],
+              [
+                8,
+                59
+              ]
+            ],
+            [
+              [
+                6,
+                59
+              ],
+              [
+                8,
+                60
+              ]
+            ]
+          ],
+          "window": 9
+        }
+      ],
+      "planted_errors": 6,
+      "role_mismatches": 3
+    },
+    "price-fi3": {
+      "arm": "wrong_pairs",
+      "injection": [
+        {
+          "inserted_before_offset": 11,
+          "pairs": [
+            [
+              [
+                6,
+                101
+              ],
+              [
+                7,
+                16
+              ]
+            ]
+          ],
+          "window": 10
+        },
+        {
+          "inserted_before_offset": 9,
+          "pairs": [
+            [
+              [
+                7,
+                115
+              ],
+              [
+                8,
+                78
+              ]
+            ]
+          ],
+          "window": 18
+        },
+        {
+          "inserted_before_offset": 8,
+          "pairs": [
+            [
+              [
+                6,
+                72
+              ],
+              [
+                8,
+                30
+              ]
+            ]
+          ],
+          "window": 12
+        }
+      ],
+      "planted_errors": 3,
+      "role_mismatches": 3
+    },
+    "price-fi4": {
+      "arm": "wrong_pairs",
+      "injection": [
+        {
+          "inserted_before_offset": 12,
+          "pairs": [
+            [
+              [
+                4,
+                109
+              ],
+              [
+                7,
+                45
+              ]
+            ]
+          ],
+          "window": 7
+        },
+        {
+          "inserted_before_offset": 11,
+          "pairs": [
+            [
+              [
+                7,
+                44
+              ],
+              [
+                8,
+                76
+              ]
+            ]
+          ],
+          "window": 18
+        },
+        {
+          "inserted_before_offset": 10,
+          "pairs": [
+            [
+              [
+                1,
+                57
+              ],
+              [
+                2,
+                37
+              ]
+            ]
+          ],
+          "window": 2
+        }
+      ],
+      "planted_errors": 3,
+      "role_mismatches": 3
+    }
+  },
+  "practice_pins": {
+    "PRACTICE_ANSWERS.json": {
+      "bytes": 1142,
+      "path": "results/spaceclass_2029_20261128/generated/PRACTICE_ANSWERS.json",
+      "sha256": "5189d197e344d26d67168b4d33375c4d63bbbd060e2d2f9fb5247f1ae4998ba3"
+    },
+    "PRACTICE_INPUTS.json": {
+      "bytes": 198140,
+      "path": "results/spaceclass_2029_20261128/generated/PRACTICE_INPUTS.json",
+      "sha256": "738bbe678643a2a93642e24122761719fcf10f99f398ee12f5090f442a195587"
+    },
+    "PRACTICE_SEAL.json": {
+      "bytes": 48287,
+      "path": "results/spaceclass_2029_20261128/generated/PRACTICE_SEAL.json",
+      "sha256": "5a1fc983bddb4e95e27a33fb1e45ce8df90768afdc1781a7921deb03ffab3149"
+    }
+  },
+  "script_pins": [
+    {
+      "bytes": 25718,
+      "path": "scripts/tr2030_run.py",
+      "sha256": "b841b7fa155b4c0d0b74c68c3189d997c01071c7e24340d110bb5d84ef80bfac"
+    },
+    {
+      "bytes": 10445,
+      "path": "scripts/tr2030_model.py",
+      "sha256": "a497d4fcce404d27833184c836da858e971a293ba64f7590591506ee66853eef"
+    },
+    {
+      "bytes": 10316,
+      "path": "scripts/sc2029_model.py",
+      "sha256": "89856dd3b97043991902740bbf09747455bb6bc15a9b1fbdd6b49f051ca7b397"
+    },
+    {
+      "bytes": 23296,
+      "path": "scripts/sc2029_run.py",
+      "sha256": "d2d2f799d9f127343c82f36b2b9ec62762c1695fbd382de257b6db344363fa68"
+    }
+  ],
+  "utc": "2026-11-28T19:16:52.366585+00:00",
+  "word_limit": 20,
+  "workers": 1
+}
