@@ -1,0 +1,258 @@
+{
+  "base": "sf1965-v1 via step 1971's exact arrow-learning branch",
+  "binary": {
+    "bytes": 154072,
+    "path": "results/movesupport_1981_20261128/generated/su1981-v1",
+    "sha256": "dd8e7e5e73d9709f99b3b8d868b663ecffdc7689379adfd153a7425d038f26b5"
+  },
+  "compile": [
+    "clang++",
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "control_supports": "EN1 removes four true positions and inserts four sampled outside. EN1-W4 uses a uniform 16-position sample. Both use each crib and independent 120 CPU-second caps. SHA-256 of su1981/EN1/<kind> seeds the draws.",
+  "coordinates": "Unrotated support only. The reset, space reader and ordinary readers are free.",
+  "dependencies": [
+    {
+      "bytes": 18295,
+      "path": "scripts/cc1976_run.py",
+      "sha256": "3ea9a11be1227c560a1e5ac5349f7ae4da370ebaade864d0b9888c7d3e714e07"
+    },
+    {
+      "bytes": 20390,
+      "path": "scripts/sf1965_run.py",
+      "sha256": "55c128ff2573e457307288eb0a15bbf50654714d572dcde475449edf6e1e72c6"
+    },
+    {
+      "bytes": 18016,
+      "path": "scripts/bc1958_run.py",
+      "sha256": "72a61802766ce079055485b080b4b0aa6d467b82cdc73958cca25685281391a3"
+    },
+    {
+      "bytes": 15215,
+      "path": "scripts/bi1954_run.py",
+      "sha256": "17859e2ea1dd71f6d04749156489e94f04827e08815aa913bebb4d6be0292db0"
+    },
+    {
+      "bytes": 5208,
+      "path": "scripts/jl1966_cases.py",
+      "sha256": "4a8e5731048c4754a860dd71cfc33a49820783687570e20a9113b90d375dd0c8"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    }
+  ],
+  "eye_input": false,
+  "gate": "At least one plant, on either crib, gives 1027/1027 after one global renaming fixing space and the crib classes, and re-encrypts all nine messages under a legal key. Both control supports must stay keyless for handoff. A capped control is unresolved.",
+  "hard_awake_cap": 10800,
+  "inputs": {
+    "EN1-W4-pattern": {
+      "control": true,
+      "cpu_cap": 120,
+      "pins": {
+        "input": {
+          "bytes": 23972,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-W4-pattern/input.json",
+          "sha256": "a3ced8ffb5774e5162418abd96e5874f39435e57e319308a171ddd9e4a37d4c4"
+        },
+        "wire": {
+          "bytes": 48944,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-W4-pattern/input.txt",
+          "sha256": "472425a0aef827ad72d41c28c469809817e359e1454f61d48b1a085356b89c8b"
+        }
+      }
+    },
+    "EN1-W4-spaces": {
+      "control": true,
+      "cpu_cap": 120,
+      "pins": {
+        "input": {
+          "bytes": 24094,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-W4-spaces/input.json",
+          "sha256": "9976a079e09ec2ea0f9e8961a561807e0489de614c6b047ce2daaf319d027835"
+        },
+        "wire": {
+          "bytes": 49066,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-W4-spaces/input.txt",
+          "sha256": "75a0f1ed19df2b35fa7c554172c41f0fa1e39b1b60ab787aa4be4f3cc95a5bb1"
+        }
+      }
+    },
+    "EN1-plant-pattern": {
+      "control": false,
+      "cpu_cap": 1200,
+      "pins": {
+        "input": {
+          "bytes": 23977,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-plant-pattern/input.json",
+          "sha256": "7b8b06f3f267d6748158aa06965e2217e0a64b7d82e94c1e544284dbf68274fa"
+        },
+        "wire": {
+          "bytes": 48949,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-plant-pattern/input.txt",
+          "sha256": "9d587119fcc4c6a3efe250cf03a10cceca7b128fb572d5609c0d6f0dcbc4076c"
+        }
+      }
+    },
+    "EN1-plant-spaces": {
+      "control": false,
+      "cpu_cap": 1200,
+      "pins": {
+        "input": {
+          "bytes": 24099,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-plant-spaces/input.json",
+          "sha256": "e2ae8f2d849b12e2283cadce067969af2f961d7bb97d51f7c8b4c93b0fd9c5e4"
+        },
+        "wire": {
+          "bytes": 49071,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-plant-spaces/input.txt",
+          "sha256": "e79b7a87ecb275f2afa2d057c8c58cf01602bca79a3e89ad8c722ee12e820c70"
+        }
+      }
+    },
+    "EN1-swapped-pattern": {
+      "control": true,
+      "cpu_cap": 120,
+      "pins": {
+        "input": {
+          "bytes": 23977,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-swapped-pattern/input.json",
+          "sha256": "679b387b86095c7c3169425da492ef4b084bf227f9f528e93c67087c60eaae4c"
+        },
+        "wire": {
+          "bytes": 48949,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-swapped-pattern/input.txt",
+          "sha256": "7b2edeb97c2574bfbf814bfbb5ba075424917554e3d59d1174c0e72c711c107b"
+        }
+      }
+    },
+    "EN1-swapped-spaces": {
+      "control": true,
+      "cpu_cap": 120,
+      "pins": {
+        "input": {
+          "bytes": 24099,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-swapped-spaces/input.json",
+          "sha256": "ec90bec4730a9af04993519e91d792cd751a628c48ef745f6eb82e7593f14af8"
+        },
+        "wire": {
+          "bytes": 49071,
+          "path": "results/movesupport_1981_20261128/generated/K24/EN1-swapped-spaces/input.txt",
+          "sha256": "ce64764b262ac9fdda13365a90f48406dd596df12bfae1b2ba2edb19856608dd"
+        }
+      }
+    },
+    "FI1-plant-pattern": {
+      "control": false,
+      "cpu_cap": 1200,
+      "pins": {
+        "input": {
+          "bytes": 23898,
+          "path": "results/movesupport_1981_20261128/generated/K24/FI1-plant-pattern/input.json",
+          "sha256": "27d53b8098a352a95646fca7cf00f40a0747a5878d90f8697f2477c8e2a1deab"
+        },
+        "wire": {
+          "bytes": 48870,
+          "path": "results/movesupport_1981_20261128/generated/K24/FI1-plant-pattern/input.txt",
+          "sha256": "5283d8e2f7e5e83dfeb363728c198d33358d726265a523bbd1f12632af0898fc"
+        }
+      }
+    },
+    "FI1-plant-spaces": {
+      "control": false,
+      "cpu_cap": 1200,
+      "pins": {
+        "input": {
+          "bytes": 24046,
+          "path": "results/movesupport_1981_20261128/generated/K24/FI1-plant-spaces/input.json",
+          "sha256": "c4ac4fadb2816890f248191ac077f2c0697692e26aa90082f10ca78a8ba660c1"
+        },
+        "wire": {
+          "bytes": 49018,
+          "path": "results/movesupport_1981_20261128/generated/K24/FI1-plant-spaces/input.txt",
+          "sha256": "ae36257bc6464308a6cb579d65e9f8cb9b77717858df731c12b265092ebf9ec0"
+        }
+      }
+    }
+  },
+  "k": 24,
+  "key_limit": 1,
+  "next_stage": "Only after the gate passes, design and freeze a crib-only support ranker before generating or grading new plants.",
+  "prior_receipt": {
+    "bytes": 23645,
+    "path": "results/sitehit_1950_20261127/STAGE0.json",
+    "sha256": "66d5954a04ad9cade365aef874e2acc20b6cb956b04fa7b51b3322cb28e84660"
+  },
+  "runner": {
+    "bytes": 15366,
+    "path": "scripts/su1981_run.py",
+    "sha256": "7c736a7fe7ee41e102dee502b1d17aab10eb3cca518ea1910fd977a63faa7a6a"
+  },
+  "selection": "The first exact mechanical witness in deterministic search order. Seal all native outputs before grading.",
+  "solver": "su1981-v1",
+  "source": {
+    "bytes": 68789,
+    "path": "scripts/su1981_v1.cpp",
+    "sha256": "3df4e46469bfb0811cc120367fee19e29345e31e31535a11fde5d8ad28bc38f9"
+  },
+  "stage_awake_cap": 3600,
+  "synthetic_inputs": [
+    {
+      "bytes": 11613,
+      "path": "results/sitehit_1950_20261127/generated/EN1-answer.json",
+      "sha256": "b4fad3f4db8888897b10af6c5e7dd159ae615db94d78fd86fa7654ae0dd4b994"
+    },
+    {
+      "bytes": 22504,
+      "path": "results/sitehit_1950_20261127/generated/EN1-plant.json",
+      "sha256": "6d1ac725714ff8338f0da8d56d7daa15f56c0e2340da703d846394920b3f8afe"
+    },
+    {
+      "bytes": 22500,
+      "path": "results/sitehit_1950_20261127/generated/EN1-W4.json",
+      "sha256": "1c88273c4f3f5d6879eaf59e1aec4e6fd607b8c6ca2ff22b398583560718a369"
+    },
+    {
+      "bytes": 11588,
+      "path": "results/sitehit_1950_20261127/generated/FI1-answer.json",
+      "sha256": "78aa59da1b4101807076492e2784419624ad6f151616e8d0de580460da8ae9e1"
+    },
+    {
+      "bytes": 22447,
+      "path": "results/sitehit_1950_20261127/generated/FI1-plant.json",
+      "sha256": "2c3b3a06bdd1b7ad48073923633a667f7ea4ca20d6e4689d609e58dbabeb5b84"
+    }
+  ],
+  "timing": "Each primary case gets 1200 process CPU seconds subject to the shared awake limit. Plants run first.",
+  "toy_source": {
+    "bytes": 5791,
+    "path": "scripts/su1981_toys.py",
+    "sha256": "e830f03b06db25e2b9f3fdb030d1c174294d1ccfae86da02ba9bed54bc8b20a9"
+  },
+  "validation": {
+    "bytes": 17498,
+    "path": "results/movesupport_1981_20261128/TOYS.json",
+    "sha256": "5fcd594169a812fd2016d1ff537ec6b2f6b62f9fb19940932f25bfb933007509"
+  },
+  "visit_order": [
+    "EN1-plant-pattern",
+    "EN1-plant-spaces",
+    "FI1-plant-pattern",
+    "FI1-plant-spaces",
+    "EN1-swapped-pattern",
+    "EN1-swapped-spaces",
+    "EN1-W4-pattern",
+    "EN1-W4-spaces"
+  ],
+  "worker_limit": 2
+}
