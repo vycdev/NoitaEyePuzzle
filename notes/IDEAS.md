@@ -1,3 +1,20 @@
+## Daily summary on November 28, 2026 UTC for step 2026
+
+We gave the program the early spaces in four practice sheets and asked it to recover the card move and starting deck.
+The program recovered 0 of four valid pairs overall and 0 of two on the Finnish sheets.
+Most recorded conflicts needed only three facts, and the solver spent most of its time finding the next guess.
+The runs with deliberately altered inputs produced 0 valid keys, and the pilot fell short of the fresh test threshold.
+No new readable text appeared, so the next test will use repeated readings of a space glyph to constrain the move directly.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2026 replay oracle / 1 | Short conflicts preserve every replay-legal move. | Compare the SAT move sets with exhaustive deck and move enumeration on leading-space toys. | **PASS.** 234 replay-legal move matches on 24 exhaustive sheets. All four archived planted charts passed. [Oracle](../results/lazysat_2026_20261128/STAGE0_TOYS.json) |
+| 2026 lazy SAT for the space move / 1 | Local replay conflicts let SAT recover the move and starting deck from supplied spaces alone. | Run four archives at the true size and check ten space flips, count-preserving shuffles and sizes off by one. | **UNCLEAR, G1 failed.** G1 failed. 0/4 replay-legal move-and-deck pairs, 0/2 Finnish. 0/8 legal control keys. Plant clauses median 3, maximum 135. G2 and Stage 3 gated. [Report](LAZYSAT_20261128.md) |
+
+| Date | Step | Solver | Supplied | Withheld | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2026 | ls2026-v1 | 407–548 true pre-window space decisions, unit advance and true move size | space move and starting deck, reader bank and names | 0 | G1 failed. 0/4 replay-legal move-and-deck pairs, 0/2 Finnish. 0/8 legal control keys. Plant clauses median 3, maximum 135. G2 and Stage 3 gated. | 900 CPU s per case, two workers. 7,432.72 CPU s across 12 Stage 1 jobs. [Tracked row](../results/lazysat_2026_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 2022
 
 We tested whether a wrong guess about an early space was quickly ruled out on four practice sheets.
@@ -39832,3 +39849,78 @@ The route proposer improved supplied-read recall to 16 of 27 rows on each 360-le
 | UTC date | Step | Solver and version | Supplied letters and result | Budget |
 | --- | --- | --- | --- | --- |
 | 2026-11-27 | 1912 · opened | rp1912-v1 with jm1896 propagation | 360 · FA/FB each 16/27 supplied replay · 480 · four menus, grades unavailable | 241.10 measured CPU s through recall · 0 joint-solver CPU s · 1,500 CPU s per case conditional on pass |
+
+<!-- Folded in step 2026 · notes/pending/step2020_IDEAS_ROWS.md · e40911cba3986bae0862e64aa5e156d11b3b59e9409d9fa3df01be3f049a2d44 -->
+
+# Step 2020 · Tier 1 handoff
+
+Three of four fresh practice sheets yielded every character from a 30-cell opening pattern after one shared renaming per sheet. The deck-supplied reader missed all four large space moves, and neither panel yielded a legal control key.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2020 Panel A / 1 | Thirty equality cells per body suffice for the unknown-key js2005-v1 reader on fresh practice sheets. | Use four sealed Separator16 plants, two languages, and two matched controls. Give the reader no key fields and 1,800 CPU seconds per case. | **Gate passed.** 3/4 exact after one shared renaming, all three with nine-body replay. The other plant capped. Both controls proved keyless. [Grade](../../results/panel30_2020_20261128/A.json) |
+| 2020 Panel B / 1 | co2012-v1 finds large space moves from the starting deck and advance. | Search sizes 2–35 on four sealed sheets drawn at sizes 22–35 and two matched controls, with zero crib cells and 1,200 CPU seconds per case. | **Gate failed.** 0/4 reads at planted sizes 24, 24, 29, and 31. All plants and controls reached their caps, with 0/2 control keys. [Grade](../../results/panel30_2020_20261128/B.json) |
+
+| Date | Step | Reader | Supplied | Fresh sealed result | CPU cap |
+| --- | ---: | --- | --- | --- | ---: |
+| 2026-11-28 | 2020 | js2005-v1 | 30 equality cells per body, no key fields or named letters | 3/4 exact reads, 0/2 legal control keys | 1,800 s per case |
+| 2026-11-28 | 2020 | co2012-v1 | Deck and advance, zero crib cells, planted sizes sampled from 22–35 | 0/4 reads, 0/2 legal control keys | 1,200 s per case |
+
+[Report](../PANEL30_20261128.md) · [Tracked number rows](../../results/panel30_2020_20261128/TRACKED_ROWS.json)
+
+<!-- Folded in step 2026 · notes/pending/step2025_IDEAS_ROWS.md · 69e61dd330c78737e368614880af668a11b5b604b517ea20263531ef1b4fb544 -->
+
+# Step 2025 · Tier 1 handoff
+
+The fast check kept every true prefix, but at 10% and 25% depth it rejected only 16% and 22% of wrong eight-decision guesses on the four paired practice sheets, compared with 28% and 42% when the move was supplied. None of the eight sheets met the pruning gate, so the schedule search stayed closed and no new text appeared.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2025 partial-prefix soundness | 1 | A root slot contradiction survives leaving each body's later space decisions unknown. | Rebuild mp2024-v1, replay both archived collisions and exhaust legal moves, decks and banks on 24 toy sheets. | **PASS.** Both slot collisions replayed. All 838 rejected partial prefixes had no legal completion and 263/263 true prefixes survived. The supplied-key Finnish replay matched all 1,027 glyphs. [Intake](../../results/schedrefute_2025_20261128/STAGE0.json) |
+| 2025 move-withheld schedule refutation | 1 | Root slot conflicts reject enough wrong early space bits to support a search from the empty schedule. | Probe three error types at four cuts on eight sheets, with the move-supplied bank on matching queries from four archives. | **NOTHING.** G1 0/8, true prefixes 32/32. All-sheet eight-bit rates at 10% and 25% were 19/200 and 32/200. Every paired root rejection was also caught by the bank. [Report](../SCHEDREFUTE_20261128.md) |
+
+| Date | Step | Solver | Supplied | Withheld | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | ---: | --- | --- |
+| 2026-11-28 | 2025 | sr2025-v1 | Synthetic glyph prefixes and guessed space flags | Later space flags, move, support, deck and reader sites | 0 | G1 failed 0/8. No new reads or owner-gate credit. | 2 CPU s per check, 29.233 native pilot CPU s including paired bank and parity. [Pilot](../../results/schedrefute_2025_20261128/STAGE1.json) |
+
+<!-- Folded in step 2026 · notes/pending/step2027_IDEAS_ROWS.md · f6ce7f601ea3326339284d7d8fbf36319efb756189e013a4368725bd1e428242 -->
+
+# Step 2027 · Tier 1 handoff
+
+Shared openings and copied passages cut the Eye layout from 483 raw space decisions to 315, and basic word rules leave about 219 bits of freedom. Five guessed spaces fit the practice budget, but every full practice schedule was far too expensive and no Eye text was recovered.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2027 schedule count | 1 | Shared headers and repaired copies leave few independent space guesses before the last window. | Replay the historical cut and collapse all stipulated ties on the Eye glyph layout and eight practice sheets. Apply no adjacent spaces and a 20-letter cap inside each cut. | **NOTHING for a small search.** 483 → 384 → 315 raw/tied bits and 218.90044–218.90209 legal log₂ bits. 131/246 repaired pairs reach the cut, 69 at both endpoints. All eight truths satisfy every tie. [Counts](../../results/schedprice_2027_20261128/STAGE1.json) |
+| 2027 fork boundaries | 1 | Matched shared-header forks occur near word starts more often than shuffled line roles at the same depths. | Test 200 always-boundary groups in each language, then held-out disjoint natural groups with the Eye topology and depths within two cells. | **UNCLEAR for a bilingual prior.** Positive 100% vs 55.6%. English 81.5% vs 68.0% (48 groups), Finnish 66.7% vs 57.1% (10 groups). Finnish misses the 20-group bar. [Pilot](../../results/schedprice_2027_20261128/STAGE2.json) |
+| 2027 schedule price | 1 | A frozen prior plus exact ties puts the true full prefix within 2¹⁷ guesses on at least three sheets per language. | Rank eight fresh zero-double Separator16 sheets with held-out natural headers and planted copies. Validate ranking against 30 enumerated toys. | **NOTHING · CLOSED.** 0/4 per language at the full stretch. Median full ranks 187.56 and 153.49 bits. Through five spaces 4/4 in each language, at six 1/4 English and 2/4 Finnish. No Eye text, key fit or recovery credit. [Report](../SCHEDPRICE_20261128.md) |
+
+## Proposed EYE_FACTS entry
+
+**SCHEDPRICE step 2027 — the last-window cut leaves about 219 bits of space schedules.** The step 2017/2021 cutoff is strictly before the latest detected window start in each body, yielding **483** cells. Shared opening prefixes leave **384** binary classes. Conditionally equating the **246** repaired alignments from fact 166 leaves **315** classes. **131** unique aligned pairs touch at least one cut cell and **69** touch two. With no adjacent spaces and at most 20 successive letters inside each cut there are **218.90044–218.90209 log₂** assignments. All eight practice truths pass all stipulated equalities. The result is a glyph-layout count under those premises. [Counts](../../results/schedprice_2027_20261128/STAGE1.json) · [Ties](../../results/schedprice_2027_20261128/TIES.json)
+
+<!-- Folded in step 2026 · notes/pending/step2028_IDEAS_ROWS.md · 95a449245e6e63c6d67edcb9aed8d5168eba9a90735a160f24b0eaecae83156d -->
+
+# Step 2028 · Tier 1 handoff
+
+Copied windows helped reject wrong early space guesses when the move was supplied, but the gain fell short of the search gate and disappeared when the move was withheld. The five-space search, deck recovery and reading stayed gated, and no new text appeared.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2028 window-tied schedule pruning | 1 | Repaired window equalities and constant glyph relabelling reject at least 90% of wrong eight-decision continuations at quarter depth on at least six practice sheets. | Run matched bt2021 and sr2025-v1 baselines, then add T1 and T2. Use 24 exhaustive toys, eight retained practice sheets, a randomized realignment, and a window-free ablation. | **NOTHING for the gated search.** Supplied-move quarter depth 70.5% → 86%, 4/8 qualify. Withheld 40% → 40%, 0/8 qualify. Both keep 72/72 true prefixes. The random charts reject all truth. T2 first adds supplied-move cuts at 20%; T1 first directly constrains assigned decisions at depths 149–172. [Report](../WINDOWTIE_20261128.md) |
+| 2028 tracked numbers | 1 | wt2028-ties with bt2021 or sr2025-v1 | Supplied practice glyphs, repaired coordinates and guessed space prefixes, plus the move for bt2021. Reset deck and reader bank withheld in both arms. Zero known named letters. | Gate 4/8 supplied and 0/8 withheld, no schedules, decks or reads attempted. Limit 2 CPU s/check and 12,600 awake s. Maximum 0.178/0.0234 CPU s, pilot 49.10 CPU s. [Gate](../../results/windowtie_2028_20261128/FREEZE.json) · [Results](../../results/windowtie_2028_20261128/STAGE1.json) |
+
+<!-- Folded in step 2026 · notes/pending/step2029_IDEAS_ROWS.md · ecaec9f3411b3954a870ec37e24335db799ef3d77980ae3d146e0e314f99fa90 -->
+
+# Step 2029 pending Tier 1 rows
+
+The Eye messages have no fixed class of glyphs that can mark a normal share of word spaces while honoring the repaired copies and the no-double-space rule. The same check recovered seven of eight dedicated-space practice classes within the size limit and rejected every Separator16 practice sheet.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2029 SPACECLASS pilot | 1 | A fixed space class can distinguish dedicated-space practice from Separator16 practice. | Compare six brute-force toys, eight dedicated-space sheets, eight paired Separator16 sheets and 64 label permutations. | **Gate passed.** Complete toy parity 6/6, 7/8 dedicated classes recovered within 64 solutions, 0/8 Separator16 and 0/64 relabellings feasible. [Pilot](../../results/spaceclass_2029_20261128/STAGE1.json) |
+| 2029 SPACECLASS Eye | 1 | A fixed glyph class could mark normal spaces under the 246 repaired aligned pairs. | Enforce no adjacent spaces, at most 20 letters between spaces, aligned roles and 10–25% density. Repeat at 30 letters without the density rule. | **NOTHING for the fixed class at 10–25%.** The main component covers 994/1,027 cells and an internal adjacency excludes it from the class. 72-rule minimal core verified. The relaxed arm has exactly two partitions, one nonempty. No readable text. [Report](../SPACECLASS_20261128.md) |
+
+## Proposed EYE_FACTS entry
+
+**SPACECLASS step 2029 — repaired copies rule out a fixed space-glyph class at 10–25% density.** The 246 repaired aligned pairs force 78 glyphs to share one role. An east1 adjacency rules them out as spaces, leaving at most 33 of 1,027 cells below the 103 required. CP-SAT and complete component enumeration agree. The independently checked 72-rule minimal core uses 70 aligned pairs, one west1 adjacency and the density floor. At 30 letters with no density rule, the empty set and glyph 27 alone are the two solutions. The pilot qualifies 7/8 dedicated-space sheets and rejects 8/8 Separator16 sheets. No readable text appeared. [Report](../SPACECLASS_20261128.md) · [Exact receipt](../../results/spaceclass_2029_20261128/STAGE2.json)

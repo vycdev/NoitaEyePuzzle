@@ -19,6 +19,10 @@
   "history": [
     {
       "date": "2026-11-28",
+      "summary": "Step 2026 · G1 failed. 0/4 replay-legal move-and-deck pairs, 0/2 Finnish. 0/8 legal control keys. Plant clauses median 3, maximum 135. G2 and Stage 3 gated."
+    },
+    {
+      "date": "2026-11-28",
       "summary": "Step 2005 · The compact Separator16 symmetry clauses cut the median at 36 cells from 86.16 to 37.32 CPU seconds. Both readers read four opened decks at 30 cells and all eight 24-cell searches capped. The fresh panel stayed gated."
     },
     {
@@ -14700,6 +14704,30 @@
         {
           "label": "Step 1938 tracked row",
           "path": "results/sealff600b_1938_20261127/TRACKED_ROW.json"
+        }
+      ]
+    },
+    {
+      "id": "lazysat-2026-space-move",
+      "parent": "deck-shuffles",
+      "kind": "test",
+      "status": "inconclusive",
+      "title": "Lazy SAT for the Separator space move",
+      "entryCondition": "407–548 true pre-window space decisions, unit advance and true move size. Zero known letters.",
+      "rule": "Propose a move and starting deck, learn local path conflicts, and require exact replay of all nine bodies.",
+      "observed": "G1 failed. 0/4 replay-legal move-and-deck pairs, 0/2 Finnish. 0/8 legal control keys. Plant clauses median 3, maximum 135. G2 and Stage 3 gated.",
+      "limits": "900 CPU s per case, two workers. 7,432.72 CPU s across 12 Stage 1 jobs. Archived synthetic sheets.",
+      "next": "Project walks between repeated space glyphs into move-only constraints, then test whether they produce a prefix-consistent move on either Finnish archive.",
+      "revisitWhen": "A move-only constraint set produces prefix-consistent proposals on the Finnish archives.",
+      "description": "2026-11-28, step 2026, ls2026-v1. space move and starting deck, reader bank and names withheld. 0 named letters. G1 failed. 0/4 replay-legal move-and-deck pairs, 0/2 Finnish. 0/8 legal control keys. Plant clauses median 3, maximum 135. G2 and Stage 3 gated.",
+      "evidence": [
+        {
+          "label": "Step 2026 report",
+          "path": "notes/LAZYSAT_20261128.md"
+        },
+        {
+          "label": "Step 2026 tracked row",
+          "path": "results/lazysat_2026_20261128/TRACKED_ROW.json"
         }
       ]
     }

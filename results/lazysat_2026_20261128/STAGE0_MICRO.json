@@ -1,0 +1,145 @@
+{
+  "awake_s": 1063.71,
+  "chosen": "cadical195",
+  "cpu_s": 1146.8277469999998,
+  "rows": {
+    "cadical195": {
+      "chart_entries": 1378,
+      "child_cpu_s": 573.467184,
+      "child_peak_rss_bytes": 633339904,
+      "clauses": {
+        "2": 65,
+        "3": 21495,
+        "4": 1,
+        "5": 9,
+        "6": 19,
+        "7": 1
+      },
+      "counts": {
+        "path_clauses": 21552,
+        "proposals": 38,
+        "replay_bank_clauses": 32,
+        "replay_flag_clauses": 6,
+        "sat_slices": 34
+      },
+      "cpu_s": 564.776671,
+      "exit_code": -24,
+      "hard_stop_signal": 24,
+      "initial_clauses": 909652,
+      "iterations": 38,
+      "job": {
+        "backend": "cadical195",
+        "cap": 570,
+        "deadline": 1413068.862480041,
+        "name": "micro-cadical195",
+        "packet": "fi1",
+        "widths": [
+          16
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 1224,
+      "longest_examples": [
+        {
+          "clause": [
+            -25451,
+            -28112,
+            -925,
+            -1009,
+            -1261,
+            -1438,
+            -1681
+          ],
+          "kind": "replay_bank_clauses"
+        }
+      ],
+      "max_clause": 7,
+      "median_clause": 3.0,
+      "planted": null,
+      "prelaunch_free_bytes": 99942400000,
+      "replayed_bodies": [],
+      "rss_bytes": 633339904,
+      "sat_stats": {
+        "conflicts": 198990,
+        "decisions": 3321339,
+        "propagations": 1791104577,
+        "restarts": 6060
+      },
+      "size_status": {
+        "16": "running"
+      },
+      "stage": "SAT proposals",
+      "status": "cap",
+      "transitions": 1295
+    },
+    "glucose4": {
+      "chart_entries": 1378,
+      "child_cpu_s": 573.360563,
+      "child_peak_rss_bytes": 231817216,
+      "clauses": {
+        "2": 43,
+        "3": 4223,
+        "5": 3,
+        "6": 2
+      },
+      "counts": {
+        "path_clauses": 4264,
+        "proposals": 7,
+        "replay_bank_clauses": 6,
+        "replay_flag_clauses": 1,
+        "sat_slices": 47
+      },
+      "cpu_s": 566.39385,
+      "exit_code": -24,
+      "hard_stop_signal": 24,
+      "initial_clauses": 909652,
+      "iterations": 7,
+      "job": {
+        "backend": "glucose4",
+        "cap": 570,
+        "deadline": 1413068.862480041,
+        "name": "micro-glucose4",
+        "packet": "fi1",
+        "widths": [
+          16
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 1224,
+      "longest_examples": [
+        {
+          "clause": [
+            -25883,
+            -26621,
+            -1681,
+            -1933,
+            -2433,
+            -2689
+          ],
+          "kind": "replay_bank_clauses"
+        }
+      ],
+      "max_clause": 6,
+      "median_clause": 3.0,
+      "planted": null,
+      "prelaunch_free_bytes": 99942400000,
+      "replayed_bodies": [],
+      "rss_bytes": 231817216,
+      "sat_stats": {
+        "conflicts": 238099,
+        "decisions": 2935886,
+        "propagations": 2410482324,
+        "restarts": 885
+      },
+      "size_status": {
+        "16": "running"
+      },
+      "stage": "SAT proposals",
+      "status": "cap",
+      "transitions": 1295
+    }
+  },
+  "rule": "exact key, any prefix-consistent key, prefix-model rate, proposal rate",
+  "status": "pass",
+  "utc": "2026-11-28T18:22:20.714+00:00"
+}

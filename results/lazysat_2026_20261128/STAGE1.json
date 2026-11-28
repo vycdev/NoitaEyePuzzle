@@ -1,0 +1,989 @@
+{
+  "G1": false,
+  "awake_s": 4999.158,
+  "blocker": null,
+  "cpu_s": 7432.7197750000005,
+  "legal_control_keys": [],
+  "legal_plant_keys": 0,
+  "missing": [],
+  "plant_clause_histogram": {
+    "2": 288,
+    "3": 62612,
+    "4": 9,
+    "5": 14,
+    "6": 35,
+    "7": 5,
+    "13": 1,
+    "25": 1,
+    "26": 2,
+    "40": 1,
+    "75": 1,
+    "76": 21,
+    "77": 35,
+    "78": 44,
+    "79": 49,
+    "80": 32,
+    "81": 12,
+    "82": 5,
+    "87": 4,
+    "88": 31,
+    "89": 72,
+    "90": 81,
+    "91": 50,
+    "92": 32,
+    "93": 11,
+    "94": 3,
+    "95": 2,
+    "96": 7,
+    "97": 18,
+    "98": 19,
+    "99": 24,
+    "100": 19,
+    "101": 9,
+    "102": 8,
+    "103": 5,
+    "104": 4,
+    "105": 1,
+    "106": 1,
+    "107": 1,
+    "115": 6,
+    "116": 18,
+    "117": 26,
+    "118": 31,
+    "119": 28,
+    "120": 18,
+    "127": 4,
+    "128": 1,
+    "135": 9
+  },
+  "plant_max_clause": 135,
+  "plant_median_clause": 3.0,
+  "rows": {
+    "en11": {
+      "chart_entries": 1634,
+      "child_cpu_s": 901.342289,
+      "child_peak_rss_bytes": 709328896,
+      "clauses": {
+        "100": 19,
+        "101": 9,
+        "102": 8,
+        "103": 5,
+        "104": 4,
+        "105": 1,
+        "106": 1,
+        "107": 1,
+        "115": 6,
+        "116": 18,
+        "117": 26,
+        "118": 31,
+        "119": 28,
+        "120": 18,
+        "127": 4,
+        "128": 1,
+        "13": 1,
+        "135": 9,
+        "2": 95,
+        "25": 1,
+        "26": 2,
+        "3": 20423,
+        "4": 1,
+        "40": 1,
+        "5": 1,
+        "75": 1,
+        "76": 21,
+        "77": 35,
+        "78": 44,
+        "79": 49,
+        "80": 32,
+        "81": 12,
+        "82": 5,
+        "87": 4,
+        "88": 31,
+        "89": 72,
+        "90": 81,
+        "91": 50,
+        "92": 32,
+        "93": 11,
+        "94": 3,
+        "95": 2,
+        "96": 7,
+        "97": 18,
+        "98": 19,
+        "99": 24
+      },
+      "counts": {
+        "minimum_bad_chart_links": 0,
+        "path_clauses": 20514,
+        "prefix_models": 747,
+        "proposals": 935,
+        "replay_bank_clauses": 753,
+        "sat_slices": 14
+      },
+      "cpu_s": 898.412381,
+      "exit_code": -24,
+      "hard_stop_signal": 24,
+      "initial_clauses": 1061556,
+      "iterations": 935,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "en11",
+        "packet": "en11",
+        "role": "plant",
+        "widths": [
+          11
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 1462,
+      "longest_examples": [
+        {
+          "clause": [
+            -23814,
+            -24043,
+            -24116,
+            -24322,
+            -24378,
+            -24552,
+            -24729,
+            -24806,
+            -24999,
+            -25018,
+            -25142,
+            -25209,
+            -25285,
+            -25493,
+            -25567,
+            -25664,
+            -25696,
+            -25940,
+            -26065,
+            -26163,
+            -26227,
+            -26419,
+            -26546,
+            -26625,
+            -26719,
+            -26754,
+            -26901,
+            -27024,
+            -27226,
+            -27379,
+            -27473,
+            -27530,
+            -27714,
+            -27758,
+            -27900,
+            -27947,
+            -28288,
+            -28474,
+            -28507,
+            -28635,
+            -28710,
+            -28736,
+            -28865,
+            -28974,
+            -29053,
+            -29225,
+            -29268,
+            -29329,
+            -29463,
+            -29741,
+            -29883,
+            -29891,
+            -28,
+            -85,
+            -169,
+            -253,
+            -337,
+            -421,
+            -505,
+            -589,
+            -673,
+            -811,
+            -841,
+            -925,
+            -1009,
+            -1093,
+            -1177,
+            -1265,
+            -1345,
+            -1429,
+            -1513,
+            -1653,
+            -1713,
+            -1765,
+            -1849,
+            -1933,
+            -2017,
+            -2101,
+            -2185,
+            -2287,
+            -2353,
+            -2437,
+            -2521,
+            -2605,
+            -2689,
+            -2773,
+            -2857,
+            -2941,
+            -3025,
+            -3109,
+            -3193,
+            -3277,
+            -3361,
+            -3445,
+            -3487,
+            -3613,
+            -3697,
+            -3751,
+            -3865,
+            -3949,
+            -4033,
+            -4117,
+            -4201,
+            -4285,
+            -4337,
+            -4453,
+            -4537,
+            -4621,
+            -4705,
+            -4789,
+            -4873,
+            -4957,
+            -5041,
+            -5125,
+            -5209,
+            -5239,
+            -5377,
+            -5461,
+            -5545,
+            -5629,
+            -5713,
+            -5797,
+            -5881,
+            -5965,
+            -6049,
+            -6133,
+            -6217,
+            -6268,
+            -6385,
+            -6469,
+            -6553,
+            -6637,
+            -6721,
+            -6805,
+            -6889
+          ],
+          "kind": "replay_bank_clauses"
+        }
+      ],
+      "max_clause": 135,
+      "median_clause": 3.0,
+      "partial_statistics": true,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 709328896,
+      "sat_stats": {
+        "conflicts": 141804,
+        "decisions": 20877959,
+        "propagations": 1812208935,
+        "restarts": 6494
+      },
+      "size_status": {
+        "11": "running"
+      },
+      "stage": "SAT proposals",
+      "status": "cap",
+      "transitions": 1551
+    },
+    "en11-size": {
+      "chart_entries": 1634,
+      "child_cpu_s": 211.399656,
+      "child_peak_rss_bytes": 661471232,
+      "clauses": {
+        "2": 24,
+        "3": 6311
+      },
+      "counts": {
+        "minimum_bad_chart_links": 216,
+        "path_clauses": 6334,
+        "proposals": 13,
+        "replay_bank_clauses": 1,
+        "sat_slices": 8
+      },
+      "cpu_s": 210.069456,
+      "exit_code": 0,
+      "initial_clauses": 1061556,
+      "iterations": 13,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "en11-size",
+        "packet": "en11",
+        "role": "wrong-size",
+        "widths": [
+          10
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 1462,
+      "longest_examples": [
+        {
+          "clause": [
+            -152428,
+            -152994,
+            509
+          ],
+          "kind": "path_clauses"
+        }
+      ],
+      "max_clause": 3,
+      "median_clause": 3.0,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 661471232,
+      "sat_stats": {
+        "conflicts": 52626,
+        "decisions": 352693,
+        "propagations": 621161043,
+        "restarts": 2270
+      },
+      "size_status": {
+        "10": "exhausted"
+      },
+      "stage": "SAT proposals",
+      "status": "unsat",
+      "transitions": 1551
+    },
+    "en2": {
+      "chart_entries": 2512,
+      "child_cpu_s": 900.747917,
+      "child_peak_rss_bytes": 1011728384,
+      "clauses": {
+        "2": 2,
+        "3": 3108,
+        "4": 1,
+        "6": 1,
+        "7": 1
+      },
+      "counts": {
+        "minimum_bad_chart_links": 498,
+        "path_clauses": 3110,
+        "proposals": 3,
+        "replay_bank_clauses": 2,
+        "replay_flag_clauses": 1,
+        "sat_slices": 38
+      },
+      "cpu_s": 890.414186,
+      "exit_code": -24,
+      "hard_stop_signal": 24,
+      "initial_clauses": 1614193,
+      "iterations": 3,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "en2",
+        "packet": "en2",
+        "role": "plant",
+        "widths": [
+          16
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 2304,
+      "longest_examples": [
+        {
+          "clause": [
+            -25797,
+            -26880,
+            -2354,
+            -2436,
+            -2521,
+            -2773,
+            -2857
+          ],
+          "kind": "replay_bank_clauses"
+        }
+      ],
+      "max_clause": 7,
+      "median_clause": 3.0,
+      "partial_statistics": true,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 1011728384,
+      "sat_stats": {
+        "conflicts": 159315,
+        "decisions": 3916277,
+        "propagations": 2418125109,
+        "restarts": 9028
+      },
+      "size_status": {
+        "16": "running"
+      },
+      "stage": "SAT proposals",
+      "status": "cap",
+      "transitions": 2429
+    },
+    "en2-shuffle": {
+      "chart_entries": 2560,
+      "child_cpu_s": 5.044491,
+      "child_peak_rss_bytes": 323895296,
+      "clauses": {},
+      "counts": {},
+      "cpu_s": 3.6438450000000002,
+      "exit_code": 0,
+      "initial_clauses": 172836,
+      "iterations": 0,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "en2-shuffle",
+        "packet": "en2-shuffle",
+        "role": "shuffle",
+        "widths": [
+          16
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 2348,
+      "longest_examples": [],
+      "max_clause": null,
+      "median_clause": null,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 323895296,
+      "sat_stats": {
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 121,
+        "restarts": 0
+      },
+      "size_status": {
+        "16": "exhausted"
+      },
+      "stage": "SAT proposals",
+      "status": "unsat",
+      "transitions": 2477
+    },
+    "en2-size": {
+      "chart_entries": 2512,
+      "child_cpu_s": 900.640974,
+      "child_peak_rss_bytes": 1022148608,
+      "clauses": {},
+      "counts": {
+        "sat_slices": 46
+      },
+      "cpu_s": 891.929804,
+      "exit_code": -24,
+      "hard_stop_signal": 24,
+      "initial_clauses": 1614193,
+      "iterations": 0,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "en2-size",
+        "packet": "en2",
+        "role": "wrong-size",
+        "widths": [
+          17
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 2304,
+      "longest_examples": [],
+      "max_clause": null,
+      "median_clause": null,
+      "partial_statistics": true,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 1022148608,
+      "sat_stats": {
+        "conflicts": 184080,
+        "decisions": 3794180,
+        "propagations": 2539212687,
+        "restarts": 8369
+      },
+      "size_status": {
+        "17": "running"
+      },
+      "stage": "SAT proposals",
+      "status": "cap",
+      "transitions": 2429
+    },
+    "en2-wrong": {
+      "chart_entries": 2513,
+      "child_cpu_s": 5.865476999999999,
+      "child_peak_rss_bytes": 461438976,
+      "clauses": {},
+      "counts": {},
+      "cpu_s": 4.333801,
+      "exit_code": 0,
+      "initial_clauses": 1615436,
+      "iterations": 0,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "en2-wrong",
+        "packet": "en2-wrong",
+        "role": "wrong",
+        "widths": [
+          16
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 2302,
+      "longest_examples": [],
+      "max_clause": null,
+      "median_clause": null,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 461438976,
+      "sat_stats": {
+        "conflicts": 131,
+        "decisions": 490,
+        "propagations": 1520522,
+        "restarts": 1
+      },
+      "size_status": {
+        "16": "exhausted"
+      },
+      "stage": "SAT proposals",
+      "status": "unsat",
+      "transitions": 2430
+    },
+    "fi1": {
+      "chart_entries": 1378,
+      "child_cpu_s": 900.716911,
+      "child_peak_rss_bytes": 686276608,
+      "clauses": {
+        "2": 97,
+        "3": 26156,
+        "4": 2,
+        "5": 9,
+        "6": 25,
+        "7": 1
+      },
+      "counts": {
+        "minimum_bad_chart_links": 251,
+        "path_clauses": 26244,
+        "proposals": 46,
+        "replay_bank_clauses": 39,
+        "replay_flag_clauses": 7,
+        "sat_slices": 50
+      },
+      "cpu_s": 896.463479,
+      "exit_code": -24,
+      "hard_stop_signal": 24,
+      "initial_clauses": 909652,
+      "iterations": 46,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "fi1",
+        "packet": "fi1",
+        "role": "plant",
+        "widths": [
+          16
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 1224,
+      "longest_examples": [
+        {
+          "clause": [
+            -25451,
+            -28112,
+            -925,
+            -1009,
+            -1261,
+            -1438,
+            -1681
+          ],
+          "kind": "replay_bank_clauses"
+        }
+      ],
+      "max_clause": 7,
+      "median_clause": 3.0,
+      "partial_statistics": true,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 686276608,
+      "sat_stats": {
+        "conflicts": 266346,
+        "decisions": 4373886,
+        "propagations": 2421808477,
+        "restarts": 8622
+      },
+      "size_status": {
+        "16": "running"
+      },
+      "stage": "SAT proposals",
+      "status": "cap",
+      "transitions": 1295
+    },
+    "fi1-shuffle": {
+      "chart_entries": 1437,
+      "child_cpu_s": 3.688745,
+      "child_peak_rss_bytes": 215842816,
+      "clauses": {},
+      "counts": {},
+      "cpu_s": 2.294881,
+      "exit_code": 0,
+      "initial_clauses": 400273,
+      "iterations": 0,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "fi1-shuffle",
+        "packet": "fi1-shuffle",
+        "role": "shuffle",
+        "widths": [
+          16
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 1285,
+      "longest_examples": [],
+      "max_clause": null,
+      "median_clause": null,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 215842816,
+      "sat_stats": {
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 915,
+        "restarts": 0
+      },
+      "size_status": {
+        "16": "exhausted"
+      },
+      "stage": "SAT proposals",
+      "status": "unsat",
+      "transitions": 1354
+    },
+    "fi1-size": {
+      "chart_entries": 1378,
+      "child_cpu_s": 900.642195,
+      "child_peak_rss_bytes": 673513472,
+      "clauses": {
+        "2": 226,
+        "3": 31485,
+        "4": 4,
+        "5": 6,
+        "6": 26,
+        "7": 5
+      },
+      "counts": {
+        "minimum_bad_chart_links": 236,
+        "path_clauses": 31694,
+        "proposals": 58,
+        "replay_bank_clauses": 48,
+        "replay_flag_clauses": 10,
+        "sat_slices": 52
+      },
+      "cpu_s": 894.561922,
+      "exit_code": -24,
+      "hard_stop_signal": 24,
+      "initial_clauses": 909652,
+      "iterations": 58,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "fi1-size",
+        "packet": "fi1",
+        "role": "wrong-size",
+        "widths": [
+          15
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 1224,
+      "longest_examples": [
+        {
+          "clause": [
+            -26622,
+            -30042,
+            -421,
+            -1750,
+            -2017,
+            -3175,
+            -3445
+          ],
+          "kind": "replay_bank_clauses"
+        }
+      ],
+      "max_clause": 7,
+      "median_clause": 3.0,
+      "partial_statistics": true,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 673513472,
+      "sat_stats": {
+        "conflicts": 294693,
+        "decisions": 3562001,
+        "propagations": 2644224451,
+        "restarts": 9361
+      },
+      "size_status": {
+        "15": "running"
+      },
+      "stage": "SAT proposals",
+      "status": "cap",
+      "transitions": 1295
+    },
+    "fi1-wrong": {
+      "chart_entries": 1395,
+      "child_cpu_s": 900.6469410000001,
+      "child_peak_rss_bytes": 677117952,
+      "clauses": {
+        "2": 347,
+        "3": 27924,
+        "4": 4,
+        "5": 8,
+        "6": 17,
+        "7": 6,
+        "8": 1
+      },
+      "counts": {
+        "minimum_bad_chart_links": 259,
+        "path_clauses": 28258,
+        "proposals": 49,
+        "replay_bank_clauses": 41,
+        "replay_flag_clauses": 8,
+        "sat_slices": 51
+      },
+      "cpu_s": 894.541082,
+      "exit_code": -24,
+      "hard_stop_signal": 24,
+      "initial_clauses": 917424,
+      "iterations": 49,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "fi1-wrong",
+        "packet": "fi1-wrong",
+        "role": "wrong",
+        "widths": [
+          16
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 1239,
+      "longest_examples": [
+        {
+          "clause": [
+            -24241,
+            -25978,
+            -2185,
+            -2678,
+            -3445,
+            -3697,
+            -3949,
+            -4201
+          ],
+          "kind": "replay_bank_clauses"
+        }
+      ],
+      "max_clause": 8,
+      "median_clause": 3.0,
+      "partial_statistics": true,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 677117952,
+      "sat_stats": {
+        "conflicts": 283797,
+        "decisions": 3961997,
+        "propagations": 2515063024,
+        "restarts": 9095
+      },
+      "size_status": {
+        "16": "running"
+      },
+      "stage": "SAT proposals",
+      "status": "cap",
+      "transitions": 1312
+    },
+    "fi2": {
+      "chart_entries": 1437,
+      "child_cpu_s": 900.9604790000001,
+      "child_peak_rss_bytes": 678805504,
+      "clauses": {
+        "2": 94,
+        "3": 12925,
+        "4": 5,
+        "5": 4,
+        "6": 9,
+        "7": 3
+      },
+      "counts": {
+        "minimum_bad_chart_links": 276,
+        "path_clauses": 13018,
+        "proposals": 22,
+        "replay_bank_clauses": 21,
+        "replay_flag_clauses": 1,
+        "sat_slices": 53
+      },
+      "cpu_s": 898.072217,
+      "exit_code": -24,
+      "hard_stop_signal": 24,
+      "initial_clauses": 950270,
+      "iterations": 22,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "fi2",
+        "packet": "fi2",
+        "role": "plant",
+        "widths": [
+          16
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 1288,
+      "longest_examples": [
+        {
+          "clause": [
+            -24674,
+            -25556,
+            -2815,
+            -3109,
+            -5377,
+            -5461,
+            -5713
+          ],
+          "kind": "replay_bank_clauses"
+        }
+      ],
+      "max_clause": 7,
+      "median_clause": 3.0,
+      "partial_statistics": true,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 678805504,
+      "sat_stats": {
+        "conflicts": 250895,
+        "decisions": 4491851,
+        "propagations": 2554370433,
+        "restarts": 11009
+      },
+      "size_status": {
+        "16": "running"
+      },
+      "stage": "SAT proposals",
+      "status": "cap",
+      "transitions": 1354
+    },
+    "fi2-size": {
+      "chart_entries": 1437,
+      "child_cpu_s": 900.624732,
+      "child_peak_rss_bytes": 682459136,
+      "clauses": {
+        "2": 44,
+        "3": 10598,
+        "4": 1,
+        "5": 4,
+        "6": 4,
+        "7": 3,
+        "8": 1
+      },
+      "counts": {
+        "minimum_bad_chart_links": 288,
+        "path_clauses": 10638,
+        "proposals": 17,
+        "replay_bank_clauses": 16,
+        "replay_flag_clauses": 1,
+        "sat_slices": 58
+      },
+      "cpu_s": 890.3342809999999,
+      "exit_code": -24,
+      "hard_stop_signal": 24,
+      "initial_clauses": 950270,
+      "iterations": 17,
+      "job": {
+        "backend": "cadical195",
+        "cap": 900,
+        "deadline": 1424438.5139192466,
+        "frozen": true,
+        "name": "fi2-size",
+        "packet": "fi2",
+        "role": "wrong-size",
+        "widths": [
+          17
+        ]
+      },
+      "key": null,
+      "lazy_transitions": 1288,
+      "longest_examples": [
+        {
+          "clause": [
+            -26717,
+            -27762,
+            -169,
+            -1681,
+            -1849,
+            -2689,
+            -3025,
+            -6754
+          ],
+          "kind": "replay_bank_clauses"
+        }
+      ],
+      "max_clause": 8,
+      "median_clause": 3.0,
+      "partial_statistics": true,
+      "planted": null,
+      "prelaunch_free_bytes": 98304000000,
+      "replayed_bodies": [],
+      "rss_bytes": 682459136,
+      "sat_stats": {
+        "conflicts": 263703,
+        "decisions": 5697879,
+        "propagations": 2777414221,
+        "restarts": 13269
+      },
+      "size_status": {
+        "17": "running"
+      },
+      "stage": "SAT proposals",
+      "status": "cap",
+      "transitions": 1354
+    }
+  },
+  "status": "fail",
+  "utc": "2026-11-28T19:27:56.174+00:00"
+}

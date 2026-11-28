@@ -1,8 +1,0 @@
-# Step 2028 · Tier 1 handoff
-
-Copied windows helped reject wrong early space guesses when the move was supplied, but the gain fell short of the search gate and disappeared when the move was withheld. The five-space search, deck recovery and reading stayed gated, and no new text appeared.
-
-| Step | Tier | Hypothesis | Test | Result |
-| --- | --- | --- | --- | --- |
-| 2028 window-tied schedule pruning | 1 | Repaired window equalities and constant glyph relabelling reject at least 90% of wrong eight-decision continuations at quarter depth on at least six practice sheets. | Run matched bt2021 and sr2025-v1 baselines, then add T1 and T2. Use 24 exhaustive toys, eight retained practice sheets, a randomized realignment, and a window-free ablation. | **NOTHING for the gated search.** Supplied-move quarter depth 70.5% → 86%, 4/8 qualify. Withheld 40% → 40%, 0/8 qualify. Both keep 72/72 true prefixes. The random charts reject all truth. T2 first adds supplied-move cuts at 20%; T1 first directly constrains assigned decisions at depths 149–172. [Report](../WINDOWTIE_20261128.md) |
-| 2028 tracked numbers | 1 | wt2028-ties with bt2021 or sr2025-v1 | Supplied practice glyphs, repaired coordinates and guessed space prefixes, plus the move for bt2021. Reset deck and reader bank withheld in both arms. Zero known named letters. | Gate 4/8 supplied and 0/8 withheld, no schedules, decks or reads attempted. Limit 2 CPU s/check and 12,600 awake s. Maximum 0.178/0.0234 CPU s, pilot 49.10 CPU s. [Gate](../../results/windowtie_2028_20261128/FREEZE.json) · [Results](../../results/windowtie_2028_20261128/STAGE1.json) |
