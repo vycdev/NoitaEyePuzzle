@@ -1,3 +1,55 @@
+## Daily summary on November 28, 2026 UTC for step 1995
+
+Telling the reader how many cards move let it read three of the four practice decks.
+The same four decks had all reached the time limit when that number was hidden.
+Both Finnish examples and one of the two English examples read in full.
+Trying every possible size worked on small decks, but the estimated cost was above the limit for new decks.
+The next test should check whether the fixed-size reader can repeat its earlier success on a fresh set of English and Finnish decks.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 1995 supplied-size diagnostic / 1 | Giving the space-move size makes the same 36 pattern cells usable on off-16 decks. | Replay the four step-1993 packets and their W4 and shuffle controls with the true size supplied. | **PASS on the paired diagnostic.** Three decks read exactly and one English deck capped. Step 1993 capped on all four. All eight controls were proved keyless. [Report](WIDEFIX_20261128.md) |
+| 1995 resumable size portfolio / 1 | Trying fixed sizes in order can recover the same legal keys as the size-free search at an affordable cost. | Compare complete key sets and killed-and-resumed verdicts on 12 toys, then apply the 2,400 CPU-second projection gate. | **Oracle pass, projection fail.** All 11,820 keys and 12 restarted streams matched. Projected 2,710.81 CPU seconds per case, so the fresh panel stayed closed. [Projection](../results/widefix_1995_20261128/STAGE2A.json) |
+
+| Date | Step | Solver | Family version | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1995 | ws1993-v1 and mr1995-v1 | Separator with true off-16 support size supplied in the diagnostic | 36 pattern cells per message, 215 distinct tree cells, zero named letters | Diagnostic 3/4 exact, EN 1/2 and FI 2/2, with eight keyless controls. Portfolio projection 2,710.81 CPU s, fresh gated. | 900 CPU s per diagnostic case and 2,400 CPU s portfolio projection gate, two workers. [Tracked row](../results/widefix_1995_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1995 · notes/pending/step1991_IDEAS_ROWS.md · cd5211e25522bcd4674960b9a2800e604000dbba3813c2a4fcdfa3ea024eb611 -->
+
+The ranked-guess runner verified the English practice key, while the Finnish plant reached its CPU limit. The restart test passed, and 240 matched control calls produced 0 verified reads.
+
+| Date | Step | Tier | Idea | Outcome | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1991 | 1 | Resume ranked Separator16 space guesses and verify every returned key. | **Rehearsal missed.** 36/36 toy verdicts agree. English read at rank 7 and Finnish capped at rank 11. 0/240 controls read and 85 capped. The restart replay matched. Zero readable outputs. | [Report](EYEHARNESS_20261128.md) |
+
+| Date | Step | Solver | Family version | Crib and K | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1991 | eh1991-v1 with cc1976-v1 | Separator16 with the move supplied | First 80 K18 ranked space schedules per stream with fixed planted ranks | 1/2 verified plant reads, 0/240 control reads. | 45 CPU s per call, up to two concurrent rehearsal readers. Median 45.09 s, 90th percentile 45.11 s, and 55.1% capped on plant wrong guesses. [Panel](../results/eyeharness_1991_20261128/STAGE2.json) |
+
+<!-- Folded in step 1995 · notes/pending/step1994_IDEAS_ROWS.md · 82bda9c5f682874c5343d0558805163f0e3f9da506e5013690b98857d4835b19 -->
+
+# Step 1994 · Tier 1 handoff
+
+With the true space site supplied, the English practice deck read exactly in 209 CPU seconds, while Finnish used all 600 seconds in the wrong side of its first space-or-ordinary split. English was too slow for the round-robin gate, and three wrong sites exhausted keyless while the remaining nine capped.
+
+| Idea | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1994 supplied space site at K12 | 1 | Once the space site is fixed, an exact read may be fast enough to try the remaining sites in rotation. | Reproduce the archived English K18 witness. Time the original search order with the true K12 sites supplied. Compare twice the projected search cost with 2,400 CPU seconds. | **Gate failed.** English read 1,027/1,027 with exact re-encryption at 9,560 nodes and 209.23 CPU s, giving a 19,667 CPU s projection. Finnish capped at 27,606 nodes with zero keys and 2,862 candidate reset entries at the interrupted node. Round-robin and fresh runs stayed gated. [Report](SITEROUND_20261128.md) |
+| 1994 wrong space sites | 1 | A wrong space site can often be ruled out cheaply once the move is supplied. | Draw six wrong sites per deck from the archived open sites with frozen seeds and a 120 CPU-second cap. | **UNCLEAR.** Three of six English sites exhausted in 0.028–115.047 CPU s. The other three English sites and all six Finnish sites capped. Zero keys, 99.6 CPU s per wrong site on average. [Pilot](../results/siteround_1994_20261128/STAGE1.json) |
+
+| Date | Step | Solver and model | Key supply | Crib | Development and fresh results | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 1994 | cc1992-v1, Separator16, supplied-site trace | Space move and space site supplied | Spaces only, 12 cells per message and 39 distinct tree cells | Development 1/2 exact, zero wrong-site keys, fresh gated at 0 cases run | 600 CPU s per true site, 120 per wrong site, two workers. [Tracked row](../results/siteround_1994_20261128/TRACKED_ROW.json) |
+
+<!-- Folded in step 1995 · notes/pending/step1996_IDEAS_ROWS.md · 6e3db405a028f47d35c78b4386484fceddd09cc8ce1a49cf96e59751f618ec00 -->
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 1996 SPACESIZE | 1 | Three glyph agreement counts can bracket how many cards a space moves on one Separator sheet. | Freeze on 320 development sheets. Use 200 fresh family sheets and 120 matched controls per language. Require at least 90% true-size coverage, 50% narrow sets and at most 10% narrow shuffles. | **NOTHING.** EN coverage 195/200 and narrow 87/200. FI coverage 177/200 and narrow 103/200. EN/FI narrow shuffles 31/40 and 29/40. Zero Eye reads. [Report](SPACESIZE_20261128.md) |
+
+The glyph counts could often narrow the size on small moves, but they also gave narrow sets for most shuffled controls. The practice gate failed, so the Eye glyphs stayed closed and the Separator attempt still needs to carry the size blind.
+
 ## Daily summary on November 28, 2026 UTC for step 1993
 
 The space move can cover two to thirty-five cards under the original counting rules.
