@@ -1,0 +1,75 @@
+{
+  "admission": {
+    "eye_run": {
+      "config_sha256": "SHA-256 of materialized EYE_CONFIG.json",
+      "cpu_cap": 45,
+      "depth": 12,
+      "insertion_sha256": null,
+      "limit": 44559,
+      "name": "eye_separator16_1991",
+      "packet_sha256": "a43dd267adb08f6c655375b7c777b8beedec625432c15571c1faeb1089e00935",
+      "prior": "FI12",
+      "rank_packet_sha256": null
+    },
+    "path": "results/eyeharness_1991_20261128/EYE_ADMISSION.json",
+    "required_fields": {
+      "owner_gate_passed": true,
+      "planted_cases": 4,
+      "qualified_plants": "Integer >= 3",
+      "readable_matched_nulls": 0,
+      "sealed_before_reveal": true,
+      "single_eye_run_authorized": true
+    }
+  },
+  "frozen_runner_commit": "2fe7f3cf34f692b44c483627b4cf32c433ea6419",
+  "pre_submit_checks": [
+    "Use a move-withheld reader on inputs with the same nine-body framing, alphabet, Separator16 law, ranking prior and ordered schedule stream, solver settings and resource budget as the authorized Eye run. Freeze the full reader command and hashes, frame, inputs and null-generation rules, depth, rank limit, CPU and job budgets, settings, and success rule before creating fresh plants. Use no planted-schedule insertion for the owner gate.",
+    "Run four fresh blind plants and matched nulls under that freeze. Seal the raw outputs before revealing answers. Require at least three plants with at least 98% named-character accuracy, exact recovery wherever equivalence is trivial, and a legal key that independently re-encrypts all nine messages exactly. Certify every residual difference by equal-ciphertext legal replay. Require zero readable matched nulls under the frozen readability check.",
+    "Check the single actual-input run is owner-authorized after the gate pass, and that the authorization has never been used. Write the exact gate-linked admission descriptor. Confirm the reader receives no supplied move, reset deck, reader bank, or answer file.",
+    "Verify the Eye packet SHA-256 and committed source blob against EYE_PACKET.json. Check the launcher, reader and readability assets are present and hash-verified in the job copy. Check confirmed freeze hashes, the name and output location, and that no prior attempt already used the authorization.",
+    "Only a later authorized step may extract the request object and submit it under the long-job contract. Resume the same result directory after restart."
+  ],
+  "reader_slot": {
+    "config_path": "results/eyeharness_1991_20261128/EYE_CONFIG.json",
+    "pinning": "Replace the rehearsal adapter and executable pins with the exact gated reader, solver, and required assets. Retain the frozen runner, launcher, rank generator, handoff and readability pins.",
+    "reader_contract": "The runner appends --packet PATH --guess PATH --cpu-cap SECONDS --verdict PATH --key PATH. A single process returns status refuted, read or capped and supplies one Separator16 JSON key for read.",
+    "replace": {
+      "purpose": "eye",
+      "reader": [
+        "<ABSOLUTE_READER_COMMAND_USING_{root}_OR_{python}>"
+      ],
+      "reader_status_aliases": {}
+    },
+    "source_config": "results/eyeharness_1991_20261128/CONFIG.json"
+  },
+  "request": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/eh1991_run.py",
+      "--config",
+      "results/eyeharness_1991_20261128/EYE_CONFIG.json",
+      "--name",
+      "eye_separator16_1991",
+      "--packet",
+      "results/eyeharness_1991_20261128/generated/eye-input.json",
+      "--prior",
+      "FI12",
+      "--depth",
+      "12",
+      "--limit",
+      "44559",
+      "--cpu-cap",
+      "45",
+      "--eye-admission",
+      "results/eyeharness_1991_20261128/EYE_ADMISSION.json"
+    ],
+    "max_hours": 48,
+    "name": "eye_separator16_1991",
+    "purpose": "Try ranked Finnish opening-space guesses on the nine Noita Eye bodies and retain only independently re-encrypted reader outputs.",
+    "step": 1991,
+    "workers": 1
+  },
+  "status": "TEMPLATE_ONLY_GATE_REQUIRED",
+  "submitted": false
+}
