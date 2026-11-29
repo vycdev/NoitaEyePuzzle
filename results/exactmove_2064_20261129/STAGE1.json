@@ -1,0 +1,632 @@
+{
+  "awake_s": 430.566,
+  "kick_required": true,
+  "l3_passed": 4,
+  "pilot": {
+    "d4": {
+      "cpu_range_s": [
+        1.134976,
+        6.049664
+      ],
+      "cpu_s": 43.423679,
+      "exact_texts": 4,
+      "legal_keys": 7,
+      "n": 8,
+      "reads": 6
+    },
+    "d8": {
+      "cpu_range_s": [
+        1.16808,
+        6.871393
+      ],
+      "cpu_s": 27.865403,
+      "exact_texts": 0,
+      "legal_keys": 3,
+      "n": 8,
+      "reads": 2
+    },
+    "random": {
+      "cpu_range_s": [
+        1.436546,
+        2.330297
+      ],
+      "cpu_s": 15.888256,
+      "exact_texts": 0,
+      "legal_keys": 0,
+      "n": 8,
+      "reads": 0
+    }
+  },
+  "rows": {
+    "en1-d4-0": {
+      "accepted_move_edits": 7,
+      "correct_chars": null,
+      "coverage": 643,
+      "cpu_s": 1.134976,
+      "evaluations": 27224,
+      "final_score": 410,
+      "legal_key": false,
+      "move_distance": 7,
+      "read": false,
+      "role": "d4",
+      "start_move_distance": 4,
+      "start_score": 617,
+      "steps": 7,
+      "stop": "local-minimum",
+      "support": 22,
+      "terminal": {
+        "equal_neighbors": 0,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 416
+      },
+      "wrong_cards": 0
+    },
+    "en1-d4-1": {
+      "accepted_move_edits": 4,
+      "correct_chars": 956,
+      "coverage": 1027,
+      "cpu_s": 6.040268,
+      "evaluations": 13612,
+      "final_score": 0,
+      "legal_key": true,
+      "move_distance": 0,
+      "read": false,
+      "role": "d4",
+      "start_move_distance": 4,
+      "start_score": 580,
+      "steps": 4,
+      "stop": "score-zero",
+      "support": 10,
+      "terminal": null,
+      "wrong_cards": 0
+    },
+    "en1-d8-0": {
+      "accepted_move_edits": 9,
+      "correct_chars": null,
+      "coverage": 612,
+      "cpu_s": 1.435451,
+      "evaluations": 34030,
+      "final_score": 463,
+      "legal_key": false,
+      "move_distance": 13,
+      "read": false,
+      "role": "d8",
+      "start_move_distance": 8,
+      "start_score": 845,
+      "steps": 9,
+      "stop": "local-minimum",
+      "support": 26,
+      "terminal": {
+        "equal_neighbors": 0,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 466
+      },
+      "wrong_cards": 0
+    },
+    "en1-d8-1": {
+      "accepted_move_edits": 8,
+      "correct_chars": 956,
+      "coverage": 1027,
+      "cpu_s": 6.577526,
+      "evaluations": 27224,
+      "final_score": 0,
+      "legal_key": true,
+      "move_distance": 0,
+      "read": false,
+      "role": "d8",
+      "start_move_distance": 8,
+      "start_score": 946,
+      "steps": 8,
+      "stop": "score-zero",
+      "support": 10,
+      "terminal": null,
+      "wrong_cards": 0
+    },
+    "en1-random-0": {
+      "accepted_move_edits": 16,
+      "correct_chars": null,
+      "coverage": 575,
+      "cpu_s": 2.255709,
+      "evaluations": 57851,
+      "final_score": 500,
+      "legal_key": false,
+      "move_distance": 26,
+      "read": false,
+      "role": "random",
+      "start_move_distance": 16,
+      "start_score": 902,
+      "steps": 16,
+      "stop": "local-minimum",
+      "support": 25,
+      "terminal": {
+        "equal_neighbors": 0,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 502
+      },
+      "wrong_cards": 0
+    },
+    "en1-random-1": {
+      "accepted_move_edits": 10,
+      "correct_chars": null,
+      "coverage": 577,
+      "cpu_s": 1.436546,
+      "evaluations": 37433,
+      "final_score": 516,
+      "legal_key": false,
+      "move_distance": 23,
+      "read": false,
+      "role": "random",
+      "start_move_distance": 17,
+      "start_score": 845,
+      "steps": 10,
+      "stop": "local-minimum",
+      "support": 24,
+      "terminal": {
+        "equal_neighbors": 1,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 516
+      },
+      "wrong_cards": 0
+    },
+    "en2-d4-0": {
+      "accepted_move_edits": 4,
+      "certified_differences": [],
+      "correct_chars": 1027,
+      "coverage": 1027,
+      "cpu_s": 6.041958,
+      "evaluations": 13612,
+      "final_score": 0,
+      "legal_key": true,
+      "move_distance": 0,
+      "read": true,
+      "role": "d4",
+      "start_move_distance": 4,
+      "start_score": 612,
+      "steps": 4,
+      "stop": "score-zero",
+      "support": 12,
+      "terminal": null,
+      "wrong_cards": 0
+    },
+    "en2-d4-1": {
+      "accepted_move_edits": 4,
+      "certified_differences": [],
+      "correct_chars": 1027,
+      "coverage": 1027,
+      "cpu_s": 6.049664,
+      "evaluations": 13612,
+      "final_score": 0,
+      "legal_key": true,
+      "move_distance": 0,
+      "read": true,
+      "role": "d4",
+      "start_move_distance": 4,
+      "start_score": 560,
+      "steps": 4,
+      "stop": "score-zero",
+      "support": 12,
+      "terminal": null,
+      "wrong_cards": 0
+    },
+    "en2-d8-0": {
+      "accepted_move_edits": 12,
+      "correct_chars": null,
+      "coverage": 594,
+      "cpu_s": 2.03884,
+      "evaluations": 44239,
+      "final_score": 503,
+      "legal_key": false,
+      "move_distance": 18,
+      "read": false,
+      "role": "d8",
+      "start_move_distance": 8,
+      "start_score": 685,
+      "steps": 12,
+      "stop": "local-minimum",
+      "support": 33,
+      "terminal": {
+        "equal_neighbors": 0,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 504
+      },
+      "wrong_cards": 0
+    },
+    "en2-d8-1": {
+      "accepted_move_edits": 7,
+      "correct_chars": null,
+      "coverage": 579,
+      "cpu_s": 1.16808,
+      "evaluations": 27224,
+      "final_score": 507,
+      "legal_key": false,
+      "move_distance": 15,
+      "read": false,
+      "role": "d8",
+      "start_move_distance": 8,
+      "start_score": 752,
+      "steps": 7,
+      "stop": "local-minimum",
+      "support": 29,
+      "terminal": {
+        "equal_neighbors": 0,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 509
+      },
+      "wrong_cards": 0
+    },
+    "en2-random-0": {
+      "accepted_move_edits": 14,
+      "correct_chars": null,
+      "coverage": 555,
+      "cpu_s": 2.083384,
+      "evaluations": 51045,
+      "final_score": 539,
+      "legal_key": false,
+      "move_distance": 31,
+      "read": false,
+      "role": "random",
+      "start_move_distance": 19,
+      "start_score": 978,
+      "steps": 14,
+      "stop": "local-minimum",
+      "support": 31,
+      "terminal": {
+        "equal_neighbors": 0,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 540
+      },
+      "wrong_cards": 0
+    },
+    "en2-random-1": {
+      "accepted_move_edits": 12,
+      "correct_chars": null,
+      "coverage": 562,
+      "cpu_s": 1.757805,
+      "evaluations": 44239,
+      "final_score": 517,
+      "legal_key": false,
+      "move_distance": 29,
+      "read": false,
+      "role": "random",
+      "start_move_distance": 19,
+      "start_score": 842,
+      "steps": 12,
+      "stop": "local-minimum",
+      "support": 24,
+      "terminal": {
+        "equal_neighbors": 0,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 522
+      },
+      "wrong_cards": 0
+    },
+    "fi1-d4-0": {
+      "accepted_move_edits": 4,
+      "certified_differences": [
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "correct_chars": 1023,
+      "coverage": 1027,
+      "cpu_s": 6.033142,
+      "evaluations": 13612,
+      "final_score": 0,
+      "legal_key": true,
+      "move_distance": 0,
+      "read": true,
+      "role": "d4",
+      "start_move_distance": 4,
+      "start_score": 472,
+      "steps": 4,
+      "stop": "score-zero",
+      "support": 12,
+      "terminal": null,
+      "wrong_cards": 0
+    },
+    "fi1-d4-1": {
+      "accepted_move_edits": 4,
+      "certified_differences": [
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "correct_chars": 1023,
+      "coverage": 1027,
+      "cpu_s": 6.032377,
+      "evaluations": 13612,
+      "final_score": 0,
+      "legal_key": true,
+      "move_distance": 0,
+      "read": true,
+      "role": "d4",
+      "start_move_distance": 4,
+      "start_score": 515,
+      "steps": 4,
+      "stop": "score-zero",
+      "support": 12,
+      "terminal": null,
+      "wrong_cards": 0
+    },
+    "fi1-d8-0": {
+      "accepted_move_edits": 10,
+      "certified_differences": [
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "correct_chars": 1023,
+      "coverage": 1027,
+      "cpu_s": 6.871393,
+      "evaluations": 34030,
+      "final_score": 0,
+      "legal_key": true,
+      "move_distance": 0,
+      "read": true,
+      "role": "d8",
+      "start_move_distance": 8,
+      "start_score": 679,
+      "steps": 10,
+      "stop": "score-zero",
+      "support": 12,
+      "terminal": null,
+      "wrong_cards": 0
+    },
+    "fi1-d8-1": {
+      "accepted_move_edits": 8,
+      "certified_differences": [
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "correct_chars": 1023,
+      "coverage": 1027,
+      "cpu_s": 6.59581,
+      "evaluations": 27224,
+      "final_score": 0,
+      "legal_key": true,
+      "move_distance": 0,
+      "read": true,
+      "role": "d8",
+      "start_move_distance": 8,
+      "start_score": 560,
+      "steps": 8,
+      "stop": "score-zero",
+      "support": 12,
+      "terminal": null,
+      "wrong_cards": 0
+    },
+    "fi1-random-0": {
+      "accepted_move_edits": 12,
+      "correct_chars": null,
+      "coverage": 599,
+      "cpu_s": 1.771595,
+      "evaluations": 44239,
+      "final_score": 465,
+      "legal_key": false,
+      "move_distance": 31,
+      "read": false,
+      "role": "random",
+      "start_move_distance": 19,
+      "start_score": 735,
+      "steps": 12,
+      "stop": "local-minimum",
+      "support": 27,
+      "terminal": {
+        "equal_neighbors": 0,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 467
+      },
+      "wrong_cards": 0
+    },
+    "fi1-random-1": {
+      "accepted_move_edits": 14,
+      "correct_chars": null,
+      "coverage": 607,
+      "cpu_s": 2.074836,
+      "evaluations": 51045,
+      "final_score": 490,
+      "legal_key": false,
+      "move_distance": 32,
+      "read": false,
+      "role": "random",
+      "start_move_distance": 18,
+      "start_score": 740,
+      "steps": 14,
+      "stop": "local-minimum",
+      "support": 30,
+      "terminal": {
+        "equal_neighbors": 1,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 490
+      },
+      "wrong_cards": 0
+    },
+    "fi2-d4-0": {
+      "accepted_move_edits": 4,
+      "certified_differences": [],
+      "correct_chars": 1027,
+      "coverage": 1027,
+      "cpu_s": 6.042233,
+      "evaluations": 13612,
+      "final_score": 0,
+      "legal_key": true,
+      "move_distance": 0,
+      "read": true,
+      "role": "d4",
+      "start_move_distance": 4,
+      "start_score": 436,
+      "steps": 4,
+      "stop": "score-zero",
+      "support": 14,
+      "terminal": null,
+      "wrong_cards": 0
+    },
+    "fi2-d4-1": {
+      "accepted_move_edits": 4,
+      "certified_differences": [],
+      "correct_chars": 1027,
+      "coverage": 1027,
+      "cpu_s": 6.049061,
+      "evaluations": 13612,
+      "final_score": 0,
+      "legal_key": true,
+      "move_distance": 0,
+      "read": true,
+      "role": "d4",
+      "start_move_distance": 4,
+      "start_score": 466,
+      "steps": 4,
+      "stop": "score-zero",
+      "support": 14,
+      "terminal": null,
+      "wrong_cards": 0
+    },
+    "fi2-d8-0": {
+      "accepted_move_edits": 11,
+      "correct_chars": null,
+      "coverage": 735,
+      "cpu_s": 1.722124,
+      "evaluations": 40836,
+      "final_score": 323,
+      "legal_key": false,
+      "move_distance": 11,
+      "read": false,
+      "role": "d8",
+      "start_move_distance": 8,
+      "start_score": 634,
+      "steps": 11,
+      "stop": "local-minimum",
+      "support": 27,
+      "terminal": {
+        "equal_neighbors": 2,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 323
+      },
+      "wrong_cards": 0
+    },
+    "fi2-d8-1": {
+      "accepted_move_edits": 9,
+      "correct_chars": null,
+      "coverage": 641,
+      "cpu_s": 1.456179,
+      "evaluations": 34030,
+      "final_score": 398,
+      "legal_key": false,
+      "move_distance": 13,
+      "read": false,
+      "role": "d8",
+      "start_move_distance": 8,
+      "start_score": 675,
+      "steps": 9,
+      "stop": "local-minimum",
+      "support": 30,
+      "terminal": {
+        "equal_neighbors": 0,
+        "invalid_neighbors": 1,
+        "lowest_neighbor": 400
+      },
+      "wrong_cards": 0
+    },
+    "fi2-random-0": {
+      "accepted_move_edits": 15,
+      "correct_chars": null,
+      "coverage": 582,
+      "cpu_s": 2.178084,
+      "evaluations": 54448,
+      "final_score": 522,
+      "legal_key": false,
+      "move_distance": 35,
+      "read": false,
+      "role": "random",
+      "start_move_distance": 24,
+      "start_score": 896,
+      "steps": 15,
+      "stop": "local-minimum",
+      "support": 35,
+      "terminal": {
+        "equal_neighbors": 1,
+        "invalid_neighbors": 2808,
+        "lowest_neighbor": 522
+      },
+      "wrong_cards": 0
+    },
+    "fi2-random-1": {
+      "accepted_move_edits": 17,
+      "correct_chars": null,
+      "coverage": 634,
+      "cpu_s": 2.330297,
+      "evaluations": 61254,
+      "final_score": 463,
+      "legal_key": false,
+      "move_distance": 34,
+      "read": false,
+      "role": "random",
+      "start_move_distance": 23,
+      "start_score": 819,
+      "steps": 17,
+      "stop": "local-minimum",
+      "support": 34,
+      "terminal": {
+        "equal_neighbors": 0,
+        "invalid_neighbors": 1177,
+        "lowest_neighbor": 464
+      },
+      "wrong_cards": 0
+    }
+  },
+  "status": "SEARCH_WALL",
+  "utc": "2026-11-29T03:55:53.681+00:00"
+}
