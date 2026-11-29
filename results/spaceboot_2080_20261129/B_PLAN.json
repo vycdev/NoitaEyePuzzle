@@ -1,0 +1,119 @@
+{
+  "arms": [
+    "e8",
+    "glyph-shuffle",
+    "random-deck"
+  ],
+  "awake_s": 489.178,
+  "band_end_exclusive": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    144
+  ],
+  "budget_cpu_s": 1500,
+  "build_receipt": {
+    "bytes": 7940,
+    "path": "results/spaceboot_2080_20261129/STAGE0.json",
+    "sha256": "e978258508b53a1dfef7e9df9263e53084babeb433fd28d8c6e59f5e10afdd76"
+  },
+  "continuation": {
+    "clock_sheets_min": 6,
+    "controls_edge_sheets_max": 2,
+    "edge_rule": "One or more correctly forced nonidentity edges and no wrong edge",
+    "edge_sheets_min": 6
+  },
+  "eligibility": "Track one reset origin per position through known pulls and both branches of prior abstentions. Abstain wherever the space origin is uncertain. The supplied card name is an estimate.",
+  "forcer": {
+    "acceptance": "Only vote on hit-count differences certified under the partial row",
+    "cpu_s": 12,
+    "support_menu": [
+      8,
+      16
+    ]
+  },
+  "free_bytes": 84787200000,
+  "initial_move_edges": 0,
+  "known_letters": 0,
+  "labels": [
+    "archived-en1-e8",
+    "archived-en2-e8",
+    "archived-fi1-e8",
+    "archived-fi2-e8",
+    "fresh-en1-e8",
+    "fresh-en2-e8",
+    "fresh-fi1-e8",
+    "fresh-fi2-e8"
+  ],
+  "pilot_index": {
+    "bytes": 4125,
+    "path": "results/scoutrepair_2070_20261129/STAGE1_INPUTS.json",
+    "sha256": "22a71f395554fe35de8194f142fa1c0d6c33c767870ebac0cc238e67049e7289"
+  },
+  "provenance": "The archived-en1-e8 answer was used for the separate known-key round trip and repair-path check. It is excluded from solver inputs.",
+  "score": "For the band, (missed assessed true spaces + inserted spaces) / confident positive space claims. Zero confident positive claims cannot pass. Abstained true spaces are also counted and reported separately.",
+  "seed": "sb2080-v1/2026-11-29/gate-B",
+  "sources": [
+    {
+      "bytes": 6974,
+      "path": "scripts/sb2080_build.py",
+      "sha256": "ff9fe8487a3c1d0ee75325c5319c2d3ddf5eaa2871b03a5d6e0453121f6b4b9a"
+    },
+    {
+      "bytes": 10877,
+      "path": "scripts/sb2080_gate.py",
+      "sha256": "391b3d0bda5e14120b91a688edd35a551a82ad93905be99116dc8e751d94ff66"
+    },
+    {
+      "bytes": 8988,
+      "path": "scripts/sb2080_v1.py",
+      "sha256": "de8fc88b125de34cda31e46bea72b3582d8d35bc4740cf58f5e198c8fc0b878d"
+    },
+    {
+      "bytes": 9866,
+      "path": "scripts/sc2071_force.cpp",
+      "sha256": "83b4adc5f1535304b6ec30bdd4571ca17830d2682151ee2a0b312e3758be55e3"
+    },
+    {
+      "bytes": 5255,
+      "path": "scripts/sc2071_force.py",
+      "sha256": "7a538e9beae8a8da5f83e10a3b7884712900190c61037e71dfaf08f576eb210e"
+    },
+    {
+      "bytes": 10810,
+      "path": "scripts/sc2071_est.py",
+      "sha256": "46cba50afc2fdbebf08f17e71634859773b4fa982aba56088ec196ff7aebbfd4"
+    },
+    {
+      "bytes": 16853,
+      "path": "scripts/sr2070_loop.py",
+      "sha256": "e1b18d93bd86987cd439fc30670bc84b38559d1565d0fd1c1b5fd78357e6b6cc"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 6085,
+      "path": "scripts/md2062_model.py",
+      "sha256": "c5b70545a02d2ea9191b4338395057fa3bedb3e16327ed8170556fbe7ae1953a"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    }
+  ],
+  "status": "FROZEN_BEFORE_PILOT_GRADING",
+  "supplied": [
+    "advance",
+    "glyphs",
+    "deck",
+    "space",
+    "naming_seed"
+  ],
+  "utc": "2026-11-29T10:23:57.177+00:00"
+}
