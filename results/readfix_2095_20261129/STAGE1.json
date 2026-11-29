@@ -1,0 +1,1040 @@
+{
+  "awake_s": 2577.926,
+  "coverage_fault_count": 4,
+  "cpu_s": 990.116991,
+  "doubled": {
+    "budget_cpu_s": 600,
+    "grade": {
+      "active_pairs": 1,
+      "best_pair_sites": [
+        16,
+        32
+      ],
+      "best_pair_sizes": [
+        16,
+        15
+      ],
+      "completed_roles": 0,
+      "coverage": 664,
+      "exact": false,
+      "full_coverage_without_legal_role": 0,
+      "k": 64,
+      "legal_keys": 0,
+      "miss": "budget expired with edges unresolved on the true pair",
+      "native_cpu_s": 582.000687,
+      "pair_count": 253,
+      "physical_witness": false,
+      "prefix_equivalent_alternatives_carried": 179,
+      "prefix_trials": 20853,
+      "read": false,
+      "reverse_only_completions": 0,
+      "second_mover": null,
+      "true_extra_in_top_k": true,
+      "true_extra_site_rank": 1,
+      "true_pair_coverage": 664,
+      "true_pair_in_portfolio": true,
+      "wrong_extra_site_in_best_pair": false,
+      "wrong_pair": false
+    },
+    "run": {
+      "awake_s": 611.253,
+      "cpu_s": 582.010424,
+      "exit": 0,
+      "input": {
+        "bytes": 3305,
+        "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN2-1-2x.in",
+        "sha256": "ab38566ae4d9a7efa0deef83bfaad041f6807205339d3be8639b5207d91470cf"
+      },
+      "output": {
+        "bytes": 4856,
+        "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN2-1-2x.out",
+        "sha256": "b5e27e6659fa87405cc143a4b3ab91187cec73360f7273ef3c9a4dc553f9ca3c"
+      },
+      "stderr": {
+        "bytes": 0,
+        "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN2-1-2x.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "sheet": "pilot-EN2-1"
+  },
+  "fault": "Full-body bank coverage promotes over-width extra rows before the legal 12-card bound is applied",
+  "meter_binary": {
+    "bytes": 169472,
+    "path": "results/readfix_2095_20261129/generated/rf2095-meter",
+    "sha256": "eae50a39dc8259348995fda18e82000bf69283520f11e2d7e725965938a3cf93"
+  },
+  "meter_source": {
+    "bytes": 47134,
+    "path": "results/readfix_2095_20261129/generated/rf2095-meter.cpp",
+    "sha256": "3f1933b948d476fcddcacfbaffd51e6f6d2bf87669f87c8d28236dff082fe8f5"
+  },
+  "rows": {
+    "dev-FI1-1": {
+      "approximate_extra_fires": 43,
+      "archived_coverage": 682,
+      "archived_widths_space_extra": [
+        16,
+        15
+      ],
+      "clock_first_by_body": [
+        20,
+        20,
+        20,
+        8,
+        10,
+        11,
+        11,
+        11,
+        11
+      ],
+      "first_divergence": {
+        "best_card_edges": [],
+        "best_site": 59,
+        "body": 4,
+        "clock": 8,
+        "first_differing_move_clock": 5,
+        "first_differing_move_site": 18,
+        "glyph": 62,
+        "planted_site": 45,
+        "true_card_edges": [
+          [
+            5,
+            18,
+            61,
+            47
+          ]
+        ]
+      },
+      "meter": {
+        "best_update_count": 43,
+        "budget_cpu_s": 120,
+        "first_best": {
+          "coverage": 575,
+          "source": "annealing trial",
+          "weighted": 2718,
+          "widths_sorted_site_order": [
+            15,
+            15
+          ]
+        },
+        "grade": {
+          "active_pairs": 1,
+          "best_pair_sites": [
+            18,
+            68
+          ],
+          "best_pair_sizes": [
+            16,
+            16
+          ],
+          "completed_roles": 0,
+          "coverage": 674,
+          "exact": false,
+          "full_coverage_without_legal_role": 0,
+          "k": 64,
+          "legal_keys": 0,
+          "miss": "budget expired with edges unresolved on the true pair",
+          "native_cpu_s": 102.000442,
+          "pair_count": 314,
+          "physical_witness": false,
+          "prefix_equivalent_alternatives_carried": 16,
+          "prefix_trials": 11111,
+          "read": false,
+          "reverse_only_completions": 0,
+          "second_mover": null,
+          "true_extra_in_top_k": true,
+          "true_extra_site_rank": 64,
+          "true_pair_coverage": 674,
+          "true_pair_in_portfolio": true,
+          "wrong_extra_site_in_best_pair": false,
+          "wrong_pair": false
+        },
+        "last_best": {
+          "coverage": 674,
+          "source": "annealing trial",
+          "weighted": 3121,
+          "widths_sorted_site_order": [
+            16,
+            16
+          ]
+        },
+        "run": {
+          "awake_s": 104.471,
+          "cpu_s": 102.012488,
+          "exit": 0,
+          "input": {
+            "bytes": 3282,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/dev-FI1-1-meter.in",
+            "sha256": "764378f42873a3a9284504c8bfd5f0c1920ebd111e0554670bba3c9258fd2032"
+          },
+          "output": {
+            "bytes": 5903,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/dev-FI1-1-meter.out",
+            "sha256": "2de02c4c9f3aaed25e7bdc03d24f06418c225c35d3e279e0a1b951cd58ca879a"
+          },
+          "stderr": {
+            "bytes": 1297,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/dev-FI1-1-meter.log",
+            "sha256": "7fc171acd882278a80e0dbc045ee2e8ee09ac7a89f292943ce299aee21c0a96b"
+          }
+        },
+        "width_counts": {
+          "admitted epoch proposals": {
+            "above_12": 7103903,
+            "by_extra_width": [
+              3292,
+              0,
+              9698,
+              5064,
+              8789,
+              10666,
+              14459,
+              26116,
+              31863,
+              48567,
+              79453,
+              151310,
+              236570,
+              472695,
+              975018,
+              2165301,
+              3490889
+            ],
+            "total": 7729750
+          },
+          "admitted prefix proposals": {
+            "above_12": 4206,
+            "by_extra_width": [
+              1469,
+              0,
+              1967,
+              10,
+              399,
+              16,
+              701,
+              61,
+              960,
+              144,
+              518,
+              259,
+              401,
+              30,
+              384,
+              658,
+              3134
+            ],
+            "total": 11111
+          },
+          "epoch starts and prefix parents": {
+            "above_12": 74,
+            "by_extra_width": [
+              11,
+              0,
+              2,
+              0,
+              1,
+              0,
+              3,
+              0,
+              2,
+              2,
+              2,
+              1,
+              1,
+              0,
+              7,
+              1,
+              66
+            ],
+            "total": 99
+          },
+          "full-body scores (overlap with previous tallies)": {
+            "above_12": 6017322,
+            "by_extra_width": [
+              2212,
+              0,
+              6441,
+              3904,
+              6243,
+              8328,
+              10834,
+              21351,
+              23830,
+              37558,
+              62600,
+              122434,
+              184277,
+              377194,
+              792341,
+              1826270,
+              3021517
+            ],
+            "total": 6507334
+          }
+        }
+      },
+      "native_truth_completion": true,
+      "planted_coverage": 1027,
+      "planted_widths": [
+        13,
+        10
+      ],
+      "supplied_sites": [
+        68,
+        18
+      ],
+      "support_excess": 3,
+      "true_extra_fires": 62,
+      "truth_audit": {
+        "awake_s": 0.245,
+        "cpu_s": 0.01691,
+        "exit": 0,
+        "input": {
+          "bytes": 3759,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/dev-FI1-1-truth.in",
+          "sha256": "3589d8222dc9a075be2db3150e41c19d90d66e7578424847fdfe333dafe57390"
+        },
+        "output": {
+          "bytes": 5029,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/dev-FI1-1-truth.out",
+          "sha256": "8ce25ec905b2037f859c60784f3121e567d2548871a5fa683313634107a31b58"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/dev-FI1-1-truth.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "wrongly_credited_cells": [
+        452,
+        452
+      ]
+    },
+    "pilot-EN1-1": {
+      "approximate_extra_fires": 19,
+      "archived_coverage": 685,
+      "archived_widths_space_extra": [
+        15,
+        16
+      ],
+      "clock_first_by_body": [
+        11,
+        11,
+        11,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "first_divergence": {
+        "best_card_edges": [],
+        "best_site": 76,
+        "body": 4,
+        "clock": 5,
+        "first_differing_move_clock": 3,
+        "first_differing_move_site": 7,
+        "glyph": 36,
+        "planted_site": 51,
+        "true_card_edges": [
+          [
+            3,
+            7,
+            77,
+            52
+          ]
+        ]
+      },
+      "meter": {
+        "best_update_count": 53,
+        "budget_cpu_s": 120,
+        "first_best": {
+          "coverage": 580,
+          "source": "annealing trial",
+          "weighted": 2735,
+          "widths_sorted_site_order": [
+            16,
+            15
+          ]
+        },
+        "grade": {
+          "active_pairs": 1,
+          "best_pair_sites": [
+            7,
+            78
+          ],
+          "best_pair_sizes": [
+            15,
+            16
+          ],
+          "completed_roles": 0,
+          "coverage": 666,
+          "exact": false,
+          "full_coverage_without_legal_role": 0,
+          "k": 64,
+          "legal_keys": 0,
+          "miss": "budget expired with edges unresolved on the true pair",
+          "native_cpu_s": 102.00078,
+          "pair_count": 307,
+          "physical_witness": false,
+          "prefix_equivalent_alternatives_carried": 78,
+          "prefix_trials": 9674,
+          "read": false,
+          "reverse_only_completions": 0,
+          "second_mover": null,
+          "true_extra_in_top_k": true,
+          "true_extra_site_rank": 10,
+          "true_pair_coverage": 666,
+          "true_pair_in_portfolio": true,
+          "wrong_extra_site_in_best_pair": false,
+          "wrong_pair": false
+        },
+        "last_best": {
+          "coverage": 666,
+          "source": "annealing trial",
+          "weighted": 3089,
+          "widths_sorted_site_order": [
+            15,
+            16
+          ]
+        },
+        "run": {
+          "awake_s": 107.009,
+          "cpu_s": 102.009595,
+          "exit": 0,
+          "input": {
+            "bytes": 3275,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-1-meter.in",
+            "sha256": "8e5b541913559c6caae0a4f6a158ec9137c30fa1ed26c17fa99bf04e345acbf7"
+          },
+          "output": {
+            "bytes": 5643,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-1-meter.out",
+            "sha256": "a3b4d96973c7924fcc0a4252a423f905ca1901d7a72378bfef5ed21f3607a36e"
+          },
+          "stderr": {
+            "bytes": 1548,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-1-meter.log",
+            "sha256": "04995dbc529f522c33366a220d01b335f59f69aaf3996e7bb2116a6bbc337f73"
+          }
+        },
+        "width_counts": {
+          "admitted epoch proposals": {
+            "above_12": 4230176,
+            "by_extra_width": [
+              221678,
+              0,
+              592709,
+              208409,
+              244316,
+              184268,
+              189642,
+              183272,
+              198604,
+              204979,
+              224706,
+              255945,
+              312455,
+              432149,
+              629916,
+              1154272,
+              2013839
+            ],
+            "total": 7251159
+          },
+          "admitted prefix proposals": {
+            "above_12": 1175,
+            "by_extra_width": [
+              984,
+              0,
+              1721,
+              972,
+              486,
+              1708,
+              55,
+              1093,
+              108,
+              683,
+              225,
+              132,
+              332,
+              96,
+              155,
+              176,
+              748
+            ],
+            "total": 9674
+          },
+          "epoch starts and prefix parents": {
+            "above_12": 45,
+            "by_extra_width": [
+              7,
+              0,
+              5,
+              3,
+              0,
+              9,
+              1,
+              13,
+              2,
+              2,
+              2,
+              3,
+              7,
+              1,
+              2,
+              2,
+              40
+            ],
+            "total": 99
+          },
+          "full-body scores (overlap with previous tallies)": {
+            "above_12": 3765550,
+            "by_extra_width": [
+              165540,
+              0,
+              442082,
+              156726,
+              186209,
+              141655,
+              149587,
+              144824,
+              159606,
+              164382,
+              180490,
+              204510,
+              250742,
+              355762,
+              529479,
+              1014654,
+              1865655
+            ],
+            "total": 6111903
+          }
+        }
+      },
+      "native_truth_completion": true,
+      "planted_coverage": 1027,
+      "planted_widths": [
+        16,
+        12
+      ],
+      "supplied_sites": [
+        7,
+        78
+      ],
+      "support_excess": 4,
+      "true_extra_fires": 27,
+      "truth_audit": {
+        "awake_s": 0.412,
+        "cpu_s": 0.017646,
+        "exit": 0,
+        "input": {
+          "bytes": 3752,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-1-truth.in",
+          "sha256": "dfd3e6765f3ab24adecd06e2b7cf39eb2ec39b0382e90ebc8592b37ac8498dc9"
+        },
+        "output": {
+          "bytes": 4772,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-1-truth.out",
+          "sha256": "0808f187232844e15a78feb85f59441a5129d05d4ab91328eee3629948a6e5ad"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-1-truth.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "wrongly_credited_cells": [
+        470,
+        470
+      ]
+    },
+    "pilot-EN1-2": {
+      "approximate_extra_fires": 23,
+      "archived_coverage": 651,
+      "archived_widths_space_extra": [
+        16,
+        16
+      ],
+      "clock_first_by_body": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "first_divergence": {
+        "best_card_edges": [],
+        "best_site": 23,
+        "body": 1,
+        "clock": 5,
+        "first_differing_move_clock": 3,
+        "first_differing_move_site": 77,
+        "glyph": 20,
+        "planted_site": 41,
+        "true_card_edges": [
+          [
+            3,
+            77,
+            24,
+            42
+          ]
+        ]
+      },
+      "meter": {
+        "best_update_count": 50,
+        "budget_cpu_s": 120,
+        "first_best": {
+          "coverage": 550,
+          "source": "annealing trial",
+          "weighted": 2602,
+          "widths_sorted_site_order": [
+            16,
+            16
+          ]
+        },
+        "grade": {
+          "active_pairs": 1,
+          "best_pair_sites": [
+            41,
+            77
+          ],
+          "best_pair_sizes": [
+            16,
+            16
+          ],
+          "completed_roles": 0,
+          "coverage": 644,
+          "exact": false,
+          "full_coverage_without_legal_role": 0,
+          "k": 64,
+          "legal_keys": 0,
+          "miss": "budget expired with edges unresolved on the true pair",
+          "native_cpu_s": 102.000865,
+          "pair_count": 235,
+          "physical_witness": false,
+          "prefix_equivalent_alternatives_carried": 91,
+          "prefix_trials": 12037,
+          "read": false,
+          "reverse_only_completions": 0,
+          "second_mover": null,
+          "true_extra_in_top_k": true,
+          "true_extra_site_rank": 63,
+          "true_pair_coverage": 644,
+          "true_pair_in_portfolio": true,
+          "wrong_extra_site_in_best_pair": false,
+          "wrong_pair": false
+        },
+        "last_best": {
+          "coverage": 644,
+          "source": "annealing trial",
+          "weighted": 2991,
+          "widths_sorted_site_order": [
+            16,
+            16
+          ]
+        },
+        "run": {
+          "awake_s": 105.42,
+          "cpu_s": 102.011873,
+          "exit": 0,
+          "input": {
+            "bytes": 3268,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-2-meter.in",
+            "sha256": "92ecdf81e45ed564ef0d52d16bc15884c29a6fcc8cdd0b2c81ebea60c32f2ce5"
+          },
+          "output": {
+            "bytes": 4623,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-2-meter.out",
+            "sha256": "c89afdd8577edd35e2f5fbd3164c7f379992221b0151d7f67211ad7dfede92b4"
+          },
+          "stderr": {
+            "bytes": 1442,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-2-meter.log",
+            "sha256": "f854e54e328422ebde8cafbedefc2c43a2eb4b1648a07df53bde04bb29f8304b"
+          }
+        },
+        "width_counts": {
+          "admitted epoch proposals": {
+            "above_12": 7319082,
+            "by_extra_width": [
+              466,
+              0,
+              1601,
+              1089,
+              2432,
+              3122,
+              5258,
+              8460,
+              14762,
+              27118,
+              49015,
+              94484,
+              186769,
+              390802,
+              879733,
+              2113222,
+              3935325
+            ],
+            "total": 7713658
+          },
+          "admitted prefix proposals": {
+            "above_12": 4349,
+            "by_extra_width": [
+              164,
+              0,
+              816,
+              12,
+              1462,
+              184,
+              1378,
+              101,
+              795,
+              24,
+              1051,
+              93,
+              1608,
+              152,
+              1380,
+              712,
+              2105
+            ],
+            "total": 12037
+          },
+          "epoch starts and prefix parents": {
+            "above_12": 64,
+            "by_extra_width": [
+              5,
+              0,
+              4,
+              0,
+              4,
+              2,
+              5,
+              1,
+              2,
+              0,
+              3,
+              1,
+              8,
+              1,
+              7,
+              9,
+              47
+            ],
+            "total": 99
+          },
+          "full-body scores (overlap with previous tallies)": {
+            "above_12": 6184332,
+            "by_extra_width": [
+              246,
+              0,
+              715,
+              484,
+              1105,
+              1602,
+              2709,
+              4906,
+              9212,
+              17644,
+              33599,
+              67126,
+              137898,
+              299798,
+              699554,
+              1752132,
+              3432848
+            ],
+            "total": 6461578
+          }
+        }
+      },
+      "native_truth_completion": true,
+      "planted_coverage": 1027,
+      "planted_widths": [
+        16,
+        12
+      ],
+      "supplied_sites": [
+        41,
+        77
+      ],
+      "support_excess": 4,
+      "true_extra_fires": 49,
+      "truth_audit": {
+        "awake_s": 0.398,
+        "cpu_s": 0.014909,
+        "exit": 0,
+        "input": {
+          "bytes": 3745,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-2-truth.in",
+          "sha256": "e37b1001ef2eb908c64546bbfd57ba32ddef66a8358cad79ce7a9d0ded97f58a"
+        },
+        "output": {
+          "bytes": 3749,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-2-truth.out",
+          "sha256": "76436f868fa8d2c764bb9c307ce07d4a1eb6de20d30f09e6784f46f43cd2ca39"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN1-2-truth.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "wrongly_credited_cells": [
+        504,
+        504
+      ]
+    },
+    "pilot-EN2-1": {
+      "approximate_extra_fires": 31,
+      "archived_coverage": 660,
+      "archived_widths_space_extra": [
+        16,
+        16
+      ],
+      "clock_first_by_body": [
+        4,
+        4,
+        4,
+        9,
+        9,
+        6,
+        9,
+        9,
+        9
+      ],
+      "first_divergence": {
+        "best_card_edges": [
+          [
+            3,
+            16,
+            28,
+            44
+          ]
+        ],
+        "best_site": 44,
+        "body": 1,
+        "clock": 4,
+        "first_differing_move_clock": 3,
+        "first_differing_move_site": 16,
+        "glyph": 80,
+        "planted_site": 28,
+        "true_card_edges": []
+      },
+      "meter": {
+        "best_update_count": 48,
+        "budget_cpu_s": 120,
+        "first_best": {
+          "coverage": 576,
+          "source": "annealing trial",
+          "weighted": 2705,
+          "widths_sorted_site_order": [
+            14,
+            16
+          ]
+        },
+        "grade": {
+          "active_pairs": 1,
+          "best_pair_sites": [
+            16,
+            32
+          ],
+          "best_pair_sizes": [
+            16,
+            16
+          ],
+          "completed_roles": 0,
+          "coverage": 657,
+          "exact": false,
+          "full_coverage_without_legal_role": 0,
+          "k": 64,
+          "legal_keys": 0,
+          "miss": "budget expired with edges unresolved on the true pair",
+          "native_cpu_s": 102.000343,
+          "pair_count": 253,
+          "physical_witness": false,
+          "prefix_equivalent_alternatives_carried": 35,
+          "prefix_trials": 14192,
+          "read": false,
+          "reverse_only_completions": 0,
+          "second_mover": null,
+          "true_extra_in_top_k": true,
+          "true_extra_site_rank": 1,
+          "true_pair_coverage": 657,
+          "true_pair_in_portfolio": true,
+          "wrong_extra_site_in_best_pair": false,
+          "wrong_pair": false
+        },
+        "last_best": {
+          "coverage": 657,
+          "source": "annealing trial",
+          "weighted": 3048,
+          "widths_sorted_site_order": [
+            16,
+            16
+          ]
+        },
+        "run": {
+          "awake_s": 104.526,
+          "cpu_s": 102.005615,
+          "exit": 0,
+          "input": {
+            "bytes": 3305,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN2-1-meter.in",
+            "sha256": "7668f9346edb6107c16a6231bf65e29fc07679dc5affc2bd2daef408aa4cd31a"
+          },
+          "output": {
+            "bytes": 4851,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN2-1-meter.out",
+            "sha256": "36d6bc82786afc6d40ac51cdfb7dcbc71affcfbb2a190258ca08ce5b48ce6d04"
+          },
+          "stderr": {
+            "bytes": 1398,
+            "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN2-1-meter.log",
+            "sha256": "8cbc669c990ea8137849a1d3dd656c01837f2e905f5404ac418a728c06bb8e80"
+          }
+        },
+        "width_counts": {
+          "admitted epoch proposals": {
+            "above_12": 7027943,
+            "by_extra_width": [
+              807,
+              0,
+              2685,
+              1271,
+              3160,
+              3772,
+              5952,
+              8904,
+              13520,
+              23883,
+              43818,
+              81661,
+              161690,
+              348570,
+              817123,
+              2094206,
+              3768044
+            ],
+            "total": 7379066
+          },
+          "admitted prefix proposals": {
+            "above_12": 6750,
+            "by_extra_width": [
+              492,
+              0,
+              655,
+              6,
+              404,
+              332,
+              426,
+              314,
+              1147,
+              306,
+              1612,
+              1056,
+              692,
+              706,
+              113,
+              509,
+              5422
+            ],
+            "total": 14192
+          },
+          "epoch starts and prefix parents": {
+            "above_12": 65,
+            "by_extra_width": [
+              5,
+              0,
+              2,
+              0,
+              2,
+              2,
+              1,
+              0,
+              6,
+              2,
+              8,
+              4,
+              2,
+              1,
+              2,
+              3,
+              59
+            ],
+            "total": 99
+          },
+          "full-body scores (overlap with previous tallies)": {
+            "above_12": 5945929,
+            "by_extra_width": [
+              390,
+              0,
+              1374,
+              613,
+              1597,
+              1845,
+              3207,
+              5240,
+              8205,
+              15353,
+              29470,
+              56659,
+              117251,
+              263868,
+              646255,
+              1748901,
+              3286905
+            ],
+            "total": 6187133
+          }
+        }
+      },
+      "native_truth_completion": true,
+      "planted_coverage": 1027,
+      "planted_widths": [
+        15,
+        6
+      ],
+      "supplied_sites": [
+        32,
+        16
+      ],
+      "support_excess": 4,
+      "true_extra_fires": 33,
+      "truth_audit": {
+        "awake_s": 0.41,
+        "cpu_s": 0.017531,
+        "exit": 0,
+        "input": {
+          "bytes": 3782,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN2-1-truth.in",
+          "sha256": "a4aaf8018bff26939c40dc730fb291f03cba8753a21fd2faa9e4b69049cc5559"
+        },
+        "output": {
+          "bytes": 3976,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN2-1-truth.out",
+          "sha256": "0bcf14353d9d213b79c14686bc79d71bf7a60da37fb4ab1fedb034b901e4e598"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readfix_2095_20261129/generated/diagnosis/pilot-EN2-1-truth.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "wrongly_credited_cells": [
+        452,
+        452
+      ]
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-29T17:02:37.936+00:00"
+}

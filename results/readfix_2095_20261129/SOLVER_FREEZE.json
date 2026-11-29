@@ -1,0 +1,195 @@
+{
+  "awake_s": 2636.693,
+  "certification": {
+    "differences": "each difference certified by that same legal replay key",
+    "law": "exact all-nine re-encryption",
+    "lengths": "unchanged",
+    "min_correct": 1007
+  },
+  "cpu_s": 900,
+  "flags": [
+    "clang++",
+    "-O3",
+    "-std=c++20",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "fresh": {
+    "bar_total": 7,
+    "books_by_tag": {
+      "EN1-1": "G-EN1",
+      "EN1-2": "G-EN1",
+      "EN2-1": "G-EN2",
+      "EN2-2": "G-EN2",
+      "FI1-1": "G-FI1",
+      "FI1-2": "G-FI1",
+      "FI2-1": "P-FI2",
+      "FI2-2": "P-FI2"
+    },
+    "owner_gate": false,
+    "root": "step2095/fresh/v1",
+    "seed_derivation": "SHA-256(root/tag/reader) first eight bytes, big endian"
+  },
+  "full_widths": {
+    "extra": [
+      4,
+      12
+    ],
+    "space": [
+      8,
+      16
+    ]
+  },
+  "input_fields": [
+    "exact deck",
+    "advance",
+    "space site",
+    "extra site",
+    "nine synthetic glyph bodies"
+  ],
+  "known_plaintext_letters": 0,
+  "naming_reserve_cpu_s": 18,
+  "opened": {
+    "bar_english": 7,
+    "bar_total": 15,
+    "controls": [
+      [
+        "shuffle",
+        "dev-EN1-1",
+        209501
+      ],
+      [
+        "shuffle",
+        "dev-FI1-2",
+        209502
+      ],
+      [
+        "wrong-deck",
+        "dev-EN2-1",
+        209503
+      ],
+      [
+        "wrong-deck",
+        "dev-FI2-1",
+        209504
+      ]
+    ],
+    "controls_policy": "Shuffle tails or randomize non-prelude deck entries while keeping a viable identical straight prelude; no legal key under the same 900 CPU s setting.",
+    "input_order": "Archived reads first, then archived misses, then controls.",
+    "lose_no_earlier_read": true
+  },
+  "optional_race": {
+    "code": {
+      "bytes": 6423,
+      "path": "results/readfix_2095_20261129/generated/assets/tm2084_race.inc",
+      "sha256": "aac675000893ff31f7dd3d86782be52afd17e885b04dccf3bd9a1244666f2c45"
+    },
+    "extra_supplied": false,
+    "minimum_remaining_awake_s": 3600,
+    "report_only": true,
+    "space_supplied": true
+  },
+  "pins": [
+    {
+      "bytes": 183944,
+      "path": "results/readfix_2095_20261129/generated/rf2095-v1",
+      "sha256": "506550269f060b66d9eb0c609ed82caf12cb9d0e0a1ac8a4ea0c4e0ecc52eb34"
+    },
+    {
+      "bytes": 45982,
+      "path": "results/readfix_2095_20261129/generated/rf2095-v1.cpp",
+      "sha256": "75427fa915f21def1864a581f98c2282d6179294f5f8bbb9ea8e9328fca2bc27"
+    },
+    {
+      "bytes": 6511,
+      "path": "scripts/rf2095_build.py",
+      "sha256": "8abeb583946f671b522edfd9d73dbd0c6e99267def78e6ef2771e7d4aec3a6f5"
+    },
+    {
+      "bytes": 11134,
+      "path": "scripts/rf2095_pilot.py",
+      "sha256": "fdfa259b1b11c04a7d2bbb6f92d3edb823b7ee5c8878edcf834681efaeb1d59a"
+    },
+    {
+      "bytes": 11738,
+      "path": "scripts/rf2095_run.py",
+      "sha256": "3efc66114e34986a695cafdbcb101ba69ff2527fbd1a5fc3e92c2925ac1423de"
+    },
+    {
+      "bytes": 11545,
+      "path": "scripts/rf2095_diagnose.py",
+      "sha256": "1738c9f575246392ed8c12946075518c1bc162f53926f7dfa24b88c9335b9816"
+    },
+    {
+      "bytes": 44860,
+      "path": "results/readfix_2095_20261129/generated/assets/tm2077_v1.cpp",
+      "sha256": "e9c2441aa90689b41caca4c19591b171c9afec4b48bf9b31a7472c887fe18697"
+    },
+    {
+      "bytes": 27173,
+      "path": "results/readfix_2095_20261129/generated/assets/dr2012_v1.cpp",
+      "sha256": "b7ea5ab8fc25c58e7d2d91f3a814883980e4f8eb7dddce1423ad33d38de8e4a9"
+    },
+    {
+      "bytes": 2731,
+      "path": "results/readfix_2095_20261129/generated/assets/tm2084_race.py",
+      "sha256": "1f0f686321d7ae692eb0a562ed91f707e721fb68111246755d7e49e67421e08f"
+    },
+    {
+      "bytes": 6423,
+      "path": "results/readfix_2095_20261129/generated/assets/tm2084_race.inc",
+      "sha256": "aac675000893ff31f7dd3d86782be52afd17e885b04dccf3bd9a1244666f2c45"
+    },
+    {
+      "bytes": 2370924,
+      "path": "results/readfix_2095_20261129/generated/assets/en.lm",
+      "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+    },
+    {
+      "bytes": 2370924,
+      "path": "results/readfix_2095_20261129/generated/assets/fi.lm",
+      "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+    },
+    {
+      "bytes": 1070329,
+      "path": "results/readfix_2095_20261129/generated/assets/pg1260.txt",
+      "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+    },
+    {
+      "bytes": 1033801,
+      "path": "results/readfix_2095_20261129/generated/assets/pg1400.txt",
+      "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+    },
+    {
+      "bytes": 432088,
+      "path": "results/readfix_2095_20261129/generated/assets/pg65928.txt",
+      "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+    },
+    {
+      "bytes": 244645,
+      "path": "results/readfix_2095_20261129/generated/assets/pg43000.txt",
+      "sha256": "93a7dada80051b0259dde20275780fc07efd1278a58c8065c6b39d86e1ead9ad"
+    },
+    {
+      "bytes": 44228,
+      "path": "results/readfix_2095_20261129/generated/tm2084-v1.cpp",
+      "sha256": "272fd28a9311a002787d11c4e5016e0b9a477190a967f2523bb9c95b71e3abd1"
+    },
+    {
+      "bytes": 18563,
+      "path": "results/readfix_2095_20261129/INPUTS.json",
+      "sha256": "e135b8359f60d147f0960176357933113a2e0abb9c7a420e0edadc27ab60605a"
+    },
+    {
+      "bytes": 27063,
+      "path": "results/readfix_2095_20261129/STAGE1.json",
+      "sha256": "baa6cf4763783e66e5c805c5f4695b473b6fc849b58fae1062add7b3a62a6fef"
+    }
+  ],
+  "solver": "rf2095-v1",
+  "status": "FROZEN",
+  "support_rule": "Known space role keeps upper 16; extra role stays at or below 12 in all scored rows.",
+  "utc": "2026-11-29T17:03:36.703+00:00",
+  "worker_count": 1
+}

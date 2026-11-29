@@ -1,0 +1,258 @@
+{
+  "audit": {
+    "answer": {
+      "bytes": 24237,
+      "path": "results/readfix_2095_20261129/generated/intake/EN-audit.json",
+      "sha256": "4bd9bef215918551f12205163baa044e1b17ce2c44630a18560864da54e2dbea"
+    },
+    "bodies": 9,
+    "book": "G-EN1",
+    "cells": 1027,
+    "root": "step2095/intake/v1",
+    "run": {
+      "awake_s": 0.768,
+      "cpu_s": 0.017001,
+      "exit": 0,
+      "input": {
+        "bytes": 3798,
+        "path": "results/readfix_2095_20261129/generated/intake/EN-audit.in",
+        "sha256": "5f9b867aa0c08bc9e2e6e679d5e87317eac95060c423b538db9aabe294b9c14d"
+      },
+      "output": {
+        "bytes": 9317,
+        "path": "results/readfix_2095_20261129/generated/intake/EN-audit.out",
+        "sha256": "5cce05a931e651f451f6e1c36685843d60e077eb426240793b13caf3e99c086a"
+      },
+      "stderr": {
+        "bytes": 0,
+        "path": "results/readfix_2095_20261129/generated/intake/EN-audit.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "widths": [
+      9,
+      4
+    ]
+  },
+  "awake_s": 1502.3,
+  "cpu_s": 1111.951025,
+  "replays": {
+    "dev-EN1-1": {
+      "observed": {
+        "best_pair_sizes": [
+          11,
+          12
+        ],
+        "correct_chars": 1027,
+        "coverage": 1027,
+        "exact": true,
+        "read": true
+      },
+      "recorded": {
+        "best_pair_sizes": [
+          11,
+          12
+        ],
+        "correct_chars": 1027,
+        "coverage": 1027,
+        "exact": true,
+        "read": true
+      },
+      "reproduced": true,
+      "run": {
+        "awake_s": 43.668,
+        "cpu_s": 27.713775,
+        "exit": 0,
+        "input": {
+          "bytes": 3288,
+          "path": "results/readfix_2095_20261129/generated/intake/dev-EN1-1.in",
+          "sha256": "a731b9fe65f6d8fee125718af670433def3e1f23bd289e1b6f4b4367df1bcaf9"
+        },
+        "output": {
+          "bytes": 5284,
+          "path": "results/readfix_2095_20261129/generated/intake/dev-EN1-1.out",
+          "sha256": "f084efd332e46eeaa694486211dd33c295f4afe18f21a1507aadf12839abc15b"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readfix_2095_20261129/generated/intake/dev-EN1-1.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "dev-FI1-1": {
+      "observed": {
+        "best_pair_sizes": [
+          16,
+          16
+        ],
+        "correct_chars": null,
+        "coverage": 682,
+        "exact": false,
+        "read": false
+      },
+      "recorded": {
+        "best_pair_sizes": [
+          15,
+          16
+        ],
+        "correct_chars": null,
+        "coverage": 682,
+        "exact": false,
+        "read": false
+      },
+      "reproduced": true,
+      "run": {
+        "awake_s": 287.928,
+        "cpu_s": 282.007157,
+        "exit": 0,
+        "input": {
+          "bytes": 3286,
+          "path": "results/readfix_2095_20261129/generated/intake/dev-FI1-1.in",
+          "sha256": "48098fd3ff1570b17c27aefcec1caddfb16d87e7e02c8d272818a61646eaabf5"
+        },
+        "output": {
+          "bytes": 5905,
+          "path": "results/readfix_2095_20261129/generated/intake/dev-FI1-1.out",
+          "sha256": "b1bc61ae7e91f6b39a1ea16b3ca474447acc710066fe19f8d34a6d30e4e07181"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readfix_2095_20261129/generated/intake/dev-FI1-1.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "pilot-EN1-1": {
+      "observed": {
+        "best_pair_sizes": [
+          16,
+          12
+        ],
+        "correct_chars": 1027,
+        "coverage": 1027,
+        "exact": true,
+        "read": true
+      },
+      "recorded": {
+        "best_pair_sizes": [
+          15,
+          16
+        ],
+        "correct_chars": null,
+        "coverage": 685,
+        "exact": false,
+        "read": false
+      },
+      "reproduced": false,
+      "run": {
+        "awake_s": 428.942,
+        "cpu_s": 238.194335,
+        "exit": 0,
+        "input": {
+          "bytes": 3279,
+          "path": "results/readfix_2095_20261129/generated/intake/pilot-EN1-1.in",
+          "sha256": "da3ca8ee72c4c32d3cc170f1ed8cdd9f279f0abd514c503779ba5fca1095c379"
+        },
+        "output": {
+          "bytes": 6254,
+          "path": "results/readfix_2095_20261129/generated/intake/pilot-EN1-1.out",
+          "sha256": "96cf3ae2c8f0c929618a6075b27012ea0137705df613470adf87c24e228b9374"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readfix_2095_20261129/generated/intake/pilot-EN1-1.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "pilot-EN1-2": {
+      "observed": {
+        "best_pair_sizes": [
+          16,
+          16
+        ],
+        "correct_chars": null,
+        "coverage": 646,
+        "exact": false,
+        "read": false
+      },
+      "recorded": {
+        "best_pair_sizes": [
+          16,
+          16
+        ],
+        "correct_chars": null,
+        "coverage": 651,
+        "exact": false,
+        "read": false
+      },
+      "reproduced": false,
+      "run": {
+        "awake_s": 291.333,
+        "cpu_s": 282.009083,
+        "exit": 0,
+        "input": {
+          "bytes": 3272,
+          "path": "results/readfix_2095_20261129/generated/intake/pilot-EN1-2.in",
+          "sha256": "1a6b5c2350e461feb050eadc06b76385c3c720f27fad6eb78855a0f7ff7412f1"
+        },
+        "output": {
+          "bytes": 4626,
+          "path": "results/readfix_2095_20261129/generated/intake/pilot-EN1-2.out",
+          "sha256": "d15885b21908e54fecf2dd15d1aecca70856a4f4447341ad633329a41c4a3bca"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readfix_2095_20261129/generated/intake/pilot-EN1-2.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "pilot-EN2-1": {
+      "observed": {
+        "best_pair_sizes": [
+          16,
+          16
+        ],
+        "correct_chars": null,
+        "coverage": 668,
+        "exact": false,
+        "read": false
+      },
+      "recorded": {
+        "best_pair_sizes": [
+          16,
+          16
+        ],
+        "correct_chars": null,
+        "coverage": 660,
+        "exact": false,
+        "read": false
+      },
+      "reproduced": false,
+      "run": {
+        "awake_s": 287.811,
+        "cpu_s": 282.009674,
+        "exit": 0,
+        "input": {
+          "bytes": 3309,
+          "path": "results/readfix_2095_20261129/generated/intake/pilot-EN2-1.in",
+          "sha256": "c0123b7001df8a3df8c12a18e5f841b6a1fcf327b88a2f3d1a53e536c09cef95"
+        },
+        "output": {
+          "bytes": 4854,
+          "path": "results/readfix_2095_20261129/generated/intake/pilot-EN2-1.out",
+          "sha256": "3d47ccc9e0823c45575fb52d0de1c9b3bc186db7d4db4cdbc75fe7296bdf4a4e"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readfix_2095_20261129/generated/intake/pilot-EN2-1.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-29T16:44:42.306+00:00"
+}
