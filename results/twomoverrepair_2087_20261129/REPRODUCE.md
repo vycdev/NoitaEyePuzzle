@@ -25,6 +25,13 @@ and push `sweep_protocol` before `stage2`. Freeze and push `gate_protocol`
 before `stage3`. The gate uses both supplied sites if Stage 2 misses either
 bar. Keep the original outcome if the gate fails.
 
+This run used the same gate with a staggered start. After seven Stage 2 cases
+finished, `python -B scripts/tr2087_schedule.py freeze` sealed and graded those
+seven. Their counts alone met both bars. Once the resulting protocol was
+pushed, `python -B scripts/tr2087_schedule.py gate` ran with one worker until
+the eighth pilot case finished. The late pilot retained its original budget.
+The gate drawing, search, and grading rules were the same as the sequential run.
+
 A stage can resume with the same runner and intact ignored directory. Completed
 native trial receipts are verified before use. The runner samples no truth
 during execution, passes only its input wire to each native process, and
