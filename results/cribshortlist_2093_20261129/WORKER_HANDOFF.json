@@ -1,0 +1,41 @@
+{
+  "awake_seconds": 2359.616,
+  "dispatcher": "keydeckjob_2091",
+  "dispatcher_accepted": 1795968377,
+  "first_observed_utc": "2026-11-29T16:19:24Z",
+  "free_bytes": 80691200000,
+  "initial_pilot_start_utc": "2026-11-29T15:47:31Z",
+  "interrupted": [
+    {
+      "build_cpu_s": 6.408832,
+      "progress": {
+        "bytes": 1414,
+        "path": "results/cribshortlist_2093_20261129/generated/stage2_true/8e81cda48b5dcb2b85f9-interrupted-1/status.json",
+        "sha256": "b1561686af72d0477df7b1322c2550998df97fc6f5b2b901de1e4c04547c7ee9"
+      },
+      "search_cpu_s": 1595.074711,
+      "tag": "8e81cda48b5dcb2b85f9",
+      "utc": "2026-11-29T16:20:25.956+00:00"
+    },
+    {
+      "build_cpu_s": 6.078693,
+      "progress": {
+        "bytes": 1435,
+        "path": "results/cribshortlist_2093_20261129/generated/stage2_true/570d925d19d9e9dd6225/status.json",
+        "sha256": "4ce6ea769088e44337be0b0df7a9afcdf79307f64f523aedc0a246588f8428f5"
+      },
+      "search_cpu_s": 1167.634088,
+      "tag": "570d925d19d9e9dd6225",
+      "utc": "2026-11-29T16:20:21.746+00:00"
+    }
+  ],
+  "prior_workers": 2,
+  "reaped_by_owned_controller": true,
+  "reason": "The dispatcher activated step 2091 after launch. Cross-session signalling was denied. The pilot session was interrupted and reaped its own children. Completed receipts remain eligible.",
+  "remaining_awake_seconds": 12040.384,
+  "sampled_interrupted_cpu_s_lower_bound": 2775.196324,
+  "status": "RESUME_WITH_ONE",
+  "trigger_utc": "2026-11-29T16:06:17+00:00",
+  "utc": "2026-11-29T16:20:57.626+00:00",
+  "workers": 1
+}

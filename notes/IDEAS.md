@@ -1,3 +1,23 @@
+<!-- Step 2093 daily entry -->
+
+## Daily summary on November 29, 2026 UTC for step 2093
+
+We compared 8,240 recorded opening guesses.
+Most guesses had no close neighbours.
+The old half-minute test suggests two longer checks would cover nine out of ten guesses.
+The longer reader failed on two openings we knew were correct.
+The hidden-answer test stayed closed and we left the original puzzle untouched.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2093 / 1 | A short rejection pass leaves few enough opening guesses for the full reader. | Count neighbours in 8,240 recorded guesses, then give surviving practice openings the 2020 read budget. | **NOTHING.** Price passed at two projected 90th-percentile survivors. True openings yielded 0/6 reads, with 2 completed and the stop rule triggered. Near misses and shuffle controls stayed gated. P28 stayed closed. [Report](CRIBSHORTLIST_20261129.md) |
+
+| Date | Step | Solver | Supplied | Cells per body | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2093 | js2005-v1 two-tier | No key components or letter names | 30 | Price passed at two projected 90th-percentile survivors. True openings yielded 0/6 reads, with 2 completed and the stop rule triggered. Near misses and shuffle controls stayed gated. P28 stayed closed. | 30 CPU s filter, 1,800 CPU s per read, up to two workers before the dispatcher handoff and one after, 2,227.93 CPU s in completed pilot calls. [Tracked row](../results/cribshortlist_2093_20261129/TRACKED_ROW.json) |
+
+<!-- End step 2093 daily entry -->
+
 <!-- Step 2089 daily entry -->
 
 ## Daily summary on November 29, 2026 UTC for step 2089
@@ -40865,3 +40885,42 @@ We rebuilt the recorded deck pool and reproduced the earlier Eye score and its t
 | 2090 / 1 / pool replay | The remaining fixed reset orders and the frozen coverage scores can be reconstructed from the recorded recipes. | Stream in earliest source order, check exact equality, hash all seven source streams, replay the archived menu, and compare batched scores. | **PASS.** 34,584,717 distinct decks; 34,561,994 after the exclusions. Both archived menu hashes reproduced. Archived maximum 132/179 and all ten settings matched. All 328,000 synthetic setting comparisons agreed. [Pool](../results/keydeckrest_2090_20261129/POOL.json) · [Replay](../results/keydeckrest_2090_20261129/REPLAY_2088.json) |
 | 2090 / 1 / synthetic power | Correct recorded resets show unusually concentrated openings at full-pool scale. | Six English/Finnish Separator cells, 60 paired sheets, nested random samples, and exact menu-wide nulls on two calibration sheets. | **PASS at 3,456 decks.** Every cell gave 10/10 planted hits and 0/10 random flags. **UNCLEAR at full size.** Exact validation maxima 138, 137 and 137 fell below the sparse forecasts. Fallback bar 140. The larger nested samples and full matched controls exceeded the time budget. [Power](../results/keydeckrest_2090_20261129/STAGE1.json) |
 | 2090 / 1 / new Eye screen | A remaining literal reset order yields unusual 32-clock Eye concentration. | Require a complete powered six-cell pilot before the full menu and up to 200 relabellings. | **UNCLEAR.** The new Eye pass stayed gated. Zero of 200 Eye nulls scored, and no readable text appeared. [Report](KEYDECKREST_20261129.md) |
+
+
+<!-- Folded in step 2093 · notes/pending/step2091_IDEAS_ROWS.md · 80e9b529fa002ac40f81d00d878c335f5c0b31605ab6b18953c295109fcaef67 -->
+
+# Step 2091 · Tier 1 rows
+
+We rebuilt the deck pool and replayed all 60 practice pairs. We requested a resumable job that will compare the Eye glyphs with relabelling nulls only if the synthetic power gate passes.
+
+| Step / tier | Hypothesis and expected observation | Test | Outcome |
+| --- | --- | --- | --- |
+| 2091 / 1 / reproducibility | The remaining literal deck pool and the practice sheets can be reproduced exactly. | Check the seven stream hashes, archived menu, 60 sheet manifests and 328,000 setting scores. | **PASS.** 34,561,994 remaining decks and all practice checks matched. Archived 132/179 checked by receipt and menu replay. [Report](KEYDECKJOB_20261129.md) |
+| 2091 / 1 / full-pool power | Literal planted decks clear a separately calibrated exact bar in all six cells while random resets seldom clear it. | Nine exact null maxima per language, 10 plant witnesses and 10 exact controls per cell. | **REQUESTED.** The resume and stop-before-Eye tests passed. Synthetic power is pending. [Protocol](../results/keydeckjob_2091_20261129/PROTOCOL.json) |
+| 2091 / 1 / Eye comparison | A remaining literal reset gives rare 32-clock coverage. | After the durable power pass, compare the full-pool Eye maximum with up to 200 exact global relabellings. | **GATED.** The scheduler request was written. Step 2091 opened no Eye glyphs and ran no reader. [Request](../results/keydeckjob_2091_20261129/STAGE2.json) |
+
+
+<!-- Folded in step 2093 · notes/pending/step2094_IDEAS_ROWS.md · 831ccfaefd0872c9430937625673adc433c7c860d1025d2eebf4eb4391e707d1 -->
+
+# Step 2094 · Tier 1 rows
+
+The copy-window detector found mostly true same-letter pairs, but their replay checks ranked badly scrambled decks too weakly to justify a repair trial. The known key read every practice character and no new readable text appeared.
+
+| Step / tier | Hypothesis and expected observation | Test | Outcome |
+| --- | --- | --- | --- |
+| 2094 / 1 / ties | Ciphertext copy windows reveal equal reader sites when the move and space site are supplied. | Detect and trim windows on ten archived synthetic sheets, compare to the true forced replay, and hash-check the instruments. | **PASS instrument.** 892/937 true claims. The known key reads 1027/1027 with exact nine-body re-encryption. [Intake](../results/tierepair_2094_20261129/STAGE0.json) |
+| 2094 / 1 / power | Tie violations order decks at 48–64 wrong cards with rho at least .50 on 5/6 sheets and gap-matched shuffles below .20. | Twenty paired draws each at 0, 8, 24, 48, 64 and 83 on six sheets. Freeze weight 8 on two separate sheets. | **NOTHING at the declared bar.** Detected ties .084–.430, 0/6; shuffle absolute rho below .20 on 4/6; preset 246 ties 1/6. [Report](TIEREPAIR_20261129.md) |
+| 2094 / 1 / repair and P29 | The tie penalty restores readable text with a 64-scrambled start. | Proceed only if power qualifies. | **GATED.** A, B, C and stretch unrun. P29 undrawn. Zero new readable text. [Frozen protocol](../results/tierepair_2094_20261129/PROTOCOL.json) |
+
+
+<!-- Folded in step 2093 · notes/pending/step2092_IDEAS_ROWS.md · 4ea0c8628188ecd0031549f51d6231febf2aa6003fbe43a4d71a859f9f431e02 -->
+
+# Step 2092 · Second-move inference
+
+P26 passed with three certified practice reads and three keyless controls. On exact decks, residual seeding recovered seven of eight hidden moves, compared with five and seven for the random controls, so the 24-card repair and P27 stayed closed.
+
+| ID | Hypothesis / expected observation | Test / numerical result | Tier 1 outcome | Receipt |
+| --- | --- | --- | --- | --- |
+| 2092-P26 | Complete the frozen 2087 random-deck control | 3/4 certified plants. W4, glyph-shuffle and random-deck controls keyless at 386, 397 and 372. Rerun 1,798.009 CPU s. | PASS (synthetic) | results/secondmove_2092_20261129/P26.json |
+| 2092-M2 | Space-only conflicts seed the withheld move and beat both controls by three sheets | 7/8 certified reads at 519.712 CPU s. Random 5/8 at 168.944 CPU s. True-width random 7/8 at 152.249 CPU s. Residual seed median three edits. | FAIL (comparative bar) | results/secondmove_2092_20261129/STAGE1.json |
+| 2092-P27 | Joint repair of 24 scrambled cards and a withheld second move | Pilot and P27 stayed closed after the Stage 1 margin of +2 and 0. | NOT RUN | results/secondmove_2092_20261129/DOWNSTREAM.json |
