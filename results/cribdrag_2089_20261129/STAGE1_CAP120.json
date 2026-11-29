@@ -1,0 +1,111 @@
+{
+  "awake_seconds": 8408.131,
+  "by_group": {
+    "plant/bank": {
+      "expected": 160,
+      "legal_keys": 0,
+      "mean_cpu_s": 2.19610055625,
+      "outcomes": {
+        "KEYLESS": 160
+      },
+      "proof_cpu_s": {
+        "deciles": [
+          1.8003194,
+          1.8628198,
+          1.9518998,
+          2.1834119999999997,
+          2.3417465,
+          2.3721471999999997,
+          2.4087265,
+          2.4544014,
+          2.4801328000000002
+        ],
+        "max": 2.541639,
+        "median": 2.3417465,
+        "min": 1.643701
+      },
+      "received": 160
+    },
+    "plant/near": {
+      "expected": 160,
+      "legal_keys": 0,
+      "mean_cpu_s": 42.50778761875,
+      "outcomes": {
+        "CAPPED": 97,
+        "KEYLESS": 62,
+        "STOP_RULE": 1
+      },
+      "proof_cpu_s": {
+        "deciles": [
+          2.2495900000000004,
+          2.5174818,
+          6.3586479,
+          7.331773,
+          7.81738,
+          8.4727434,
+          9.7633812,
+          13.7825142,
+          27.6402048
+        ],
+        "max": 98.453405,
+        "median": 7.81738,
+        "min": 1.77853
+      },
+      "received": 160
+    },
+    "plant/public": {
+      "expected": 0,
+      "legal_keys": 0,
+      "mean_cpu_s": null,
+      "outcomes": {},
+      "proof_cpu_s": null,
+      "received": 0
+    },
+    "plant/true": {
+      "expected": 8,
+      "legal_keys": 0,
+      "mean_cpu_s": 120.2888925,
+      "outcomes": {
+        "CAPPED": 8
+      },
+      "proof_cpu_s": null,
+      "received": 8
+    },
+    "shuffle/all": {
+      "expected": 328,
+      "legal_keys": 0,
+      "mean_cpu_s": 12.750021298780489,
+      "outcomes": {
+        "CAPPED": 112,
+        "KEYLESS": 216
+      },
+      "proof_cpu_s": {
+        "deciles": [
+          1.792776,
+          1.875314,
+          2.0112315,
+          2.248523,
+          2.362151,
+          2.428887,
+          2.4736965,
+          2.552127,
+          8.5373675
+        ],
+        "max": 25.275985,
+        "median": 2.362151,
+        "min": 1.642797
+      },
+      "received": 328
+    }
+  },
+  "cap_cpu_s": 120,
+  "decisive_stop": "33 wrong plant cribs exhausted 120 CPU seconds. At most 287 can be refuted.",
+  "free_bytes": 83968000000,
+  "legal_keys": 0,
+  "pass_short_screen": false,
+  "remaining_awake_seconds": 4191.869,
+  "status": "NO_PASS",
+  "utc": "2026-11-29T15:35:04.169+00:00",
+  "wrong_expected": 320,
+  "wrong_proved": 222
+}

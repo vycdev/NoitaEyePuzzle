@@ -1,3 +1,23 @@
+<!-- Step 2089 daily entry -->
+
+## Daily summary on November 29, 2026 UTC for step 2089
+
+We checked which recorded guesses cover the opening of all nine puzzle messages.
+We found 8,240 distinct patterns long enough for the reader.
+The reader ruled out 216 of 320 wrong guesses on practice sheets within half a minute each.
+The practice test fell short of the rule for going on to the test with hidden answers.
+The original puzzle stayed closed and no readable Eye text appeared.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2089 / 1 | Thirty opening equality cells per body can rule out wrong recorded guesses quickly and preserve the true opening. | Eight practice sheets, 20 recorded guesses and 20 near misses each, paired tree-preserving shuffles and the frozen js2005-v1 reader. | **PILOT STOP.** 216/320 wrong cribs proved keyless at 30 CPU s. 222/320 proofs established by 120 CPU s before stop. 0 wrong-crib keys and 0 shuffle keys. No cap qualified. Zero Eye calls. [Report](CRIBDRAG_20261129.md) |
+
+| Date | Step | Solver | Setting | Cells per body | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2089 | js2005-v1 | Exact width 16, equality-only | 30 | 216/320 wrong cribs proved keyless at 30 CPU s. 222/320 proofs established by 120 CPU s before stop. 0 wrong-crib keys and 0 shuffle keys. No cap qualified. Zero Eye calls. | 30 and 120 CPU s, two workers, 12,600 awake seconds, 13,744.78 pilot CPU s. [Tracked row](../results/cribdrag_2089_20261129/TRACKED_ROW.json) |
+
+<!-- End step 2089 daily entry -->
+
 <!-- Step 2084 daily entry -->
 
 ## Daily summary on November 29, 2026 UTC for step 2084
@@ -40806,3 +40826,42 @@ The early scoring test flagged every planted deck in English and Finnish practic
 | --- | --- | --- | --- |
 | 2086 / 1 | Natural digit-order resets yield unusual early residue concentration under Separator. | Replay step 1802, then score six F orders and 82 advances at 32 clocks on ten natural and ten paired random resets per language and move size, with 1,000 renamings per sheet. Score the powered F menu once on the Eyes with 2,000 renamings. | **NOTHING.** The six cells each hit 10/10 plants, and the random flags were 1/60. Eye top 123/179, digit order (2, 1, 0), advance 75, p = .32734. [Pilot](../results/keydeck_2086_20261129/STAGE1.json) |
 | 2086 / 1 | A recorded literal keyword deck gives unusual early Eye residue coverage under the same reset and space-move rule. | Freeze 3,000 decks and 82 advances. Use the same six synthetic cells and 200 renamings per sheet, then a single powered Eye comparison with 2,000 remapped maxima. | **NOTHING.** All six cells hit 10/10 with 0/60 random flags. Eye top 130/179, developer K120 numeric mix, advance 14, p = .18941. [Report](KEYDECK_20261129.md) · [Eye receipt](../results/keydeck_2086_20261129/STAGE3.json) |
+
+
+<!-- Folded in step 2089 · notes/pending/step2087_IDEAS_ROWS.md · e1dc9e90d1c3fab53d539937632636ee1fd18f446a41c722370987924921223b -->
+
+# Step 2087 · Two-mover deck repair
+
+The site-withheld pilot passed with 7/8 certified reads. The sealed fresh subset gave 3 readable practice texts before a control hit the overall time limit.
+
+| ID | Hypothesis / expected observation | Test / numerical result | Tier 1 outcome | Receipt |
+| --- | --- | --- | --- | --- |
+| 2087-K2 | Exact two-mover replay repairs 24 scrambled cards with both sites and moves supplied | 7/8 certified reads, 0/8 with the frozen one-mover control. True-deck zero 8/8. | SIGNAL (synthetic) | results/twomoverrepair_2087_20261129/STAGE1.json |
+| 2087-S2 | Scout 26 input-ranked extra sites and repair the top three | 7/8 certified reads, 7/8 true sites in the top three. | SIGNAL (synthetic) | results/twomoverrepair_2087_20261129/STAGE2.json |
+| 2087-P26 | Fresh site-withheld two-mover gate | 3 certified practice reads. The cutoff left random-deck unfinished. | UNCLEAR | results/twomoverrepair_2087_20261129/STAGE3_PARTIAL.json |
+
+
+<!-- Folded in step 2089 · notes/pending/step2088_IDEAS_ROWS.md · 0345006cb574b7707fd9ed7cd06a7184f528c20e6dd84622592271cdcaf8af08 -->
+
+# Step 2088 · Tier 1 rows
+
+We counted the recorded deck pool and tested the 19,723 new decks that fit the measured budget. Every planted sheet passed the practice test, and the Eye score was ordinary with no readable text.
+
+| Step / tier | Hypothesis and expected observation | Test | Outcome |
+| --- | --- | --- | --- |
+| 2088 / 1 / reset coverage replay | A faster implementation preserves the frozen opening scores and reset geometry. | Rebuild the 2086 menu, replay its two Eye maxima and three planted pairs, and compare 10 sheets by 200 decks across all advances with identity and renamed labels. | **PASS.** Replayed 123/179 and 130/179, plus 328,000 matching scores. A fresh Separator16 sheet re-encrypted all nine bodies with zero doubles. [Replay](../results/keydeckfull_2088_20261129/REGRESSION.json) |
+| 2088 / 1 / menu power | Recorded decks yield unusually concentrated openings in Separator practice at move sizes 8, 12 and 16. | Freeze 19,723 decks from 34,581,717 exact new decks, with 200 relabellings per sheet. Test ten planted and ten paired uniform resets per language and move size. | **PASS.** All six cells gave 10/10 planted hits. Size-12 English gave 1/10 random flags, and the other five cells gave 0/10. [Pilot](../results/keydeckfull_2088_20261129/STAGE1.json) |
+| 2088 / 1 / Eye coverage | A newly screened literal reset deck unusually concentrates the Eye openings. | A single frozen 32-clock scan, all 82 advances, 500 global relabellings and the complete menu maximum. | **NOTHING.** Best 132/179, p = .15968. No reader ran. The cap left 34,561,994 decks unscored. [Report](KEYDECKFULL_20261129.md) · [Eye results](../results/keydeckfull_2088_20261129/STAGE2.json) |
+
+
+<!-- Folded in step 2089 · notes/pending/step2090_IDEAS_ROWS.md · 46c22d64c89645bad95f88933898607ea475bae7710a11021be9f47c4ffc7d4a -->
+
+# Step 2090 · Tier 1 rows
+
+We rebuilt the recorded deck pool and reproduced the earlier Eye score and its ten best settings. The smallest practice samples passed in all six groups, and the full Eye test stayed gated when calibration reached its 50-minute cap.
+
+| Step / tier | Hypothesis and expected observation | Test | Outcome |
+| --- | --- | --- | --- |
+| 2090 / 1 / pool replay | The remaining fixed reset orders and the frozen coverage scores can be reconstructed from the recorded recipes. | Stream in earliest source order, check exact equality, hash all seven source streams, replay the archived menu, and compare batched scores. | **PASS.** 34,584,717 distinct decks; 34,561,994 after the exclusions. Both archived menu hashes reproduced. Archived maximum 132/179 and all ten settings matched. All 328,000 synthetic setting comparisons agreed. [Pool](../results/keydeckrest_2090_20261129/POOL.json) · [Replay](../results/keydeckrest_2090_20261129/REPLAY_2088.json) |
+| 2090 / 1 / synthetic power | Correct recorded resets show unusually concentrated openings at full-pool scale. | Six English/Finnish Separator cells, 60 paired sheets, nested random samples, and exact menu-wide nulls on two calibration sheets. | **PASS at 3,456 decks.** Every cell gave 10/10 planted hits and 0/10 random flags. **UNCLEAR at full size.** Exact validation maxima 138, 137 and 137 fell below the sparse forecasts. Fallback bar 140. The larger nested samples and full matched controls exceeded the time budget. [Power](../results/keydeckrest_2090_20261129/STAGE1.json) |
+| 2090 / 1 / new Eye screen | A remaining literal reset order yields unusual 32-clock Eye concentration. | Require a complete powered six-cell pilot before the full menu and up to 200 relabellings. | **UNCLEAR.** The new Eye pass stayed gated. Zero of 200 Eye nulls scored, and no readable text appeared. [Report](KEYDECKREST_20261129.md) |

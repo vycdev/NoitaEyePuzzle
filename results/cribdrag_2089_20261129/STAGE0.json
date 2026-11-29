@@ -1,0 +1,61 @@
+{
+  "awake_seconds": 307.213,
+  "build": {
+    "backend": {
+      "bytes": 5172976,
+      "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+      "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+    },
+    "commands": [
+      [
+        "clang",
+        "-O2",
+        "scripts/jl1966_limit.c",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle/results/cribdrag_2089_20261129/generated/build/jl1966_limit"
+      ],
+      [
+        "clang",
+        "-O2",
+        "-dynamiclib",
+        "-DSH1723_LIBRARY",
+        "scripts/sh1723_limit.c",
+        "-Wl,-install_name,/Users/vycdev/code/NoitaEyePuzzle/results/joinlow_1966_20261128/generated/mf1956_vm.dylib",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle/results/cribdrag_2089_20261129/generated/build/mf1956_vm.dylib"
+      ]
+    ],
+    "guard": {
+      "bytes": 33488,
+      "path": "results/cribdrag_2089_20261129/generated/build/mf1956_vm.dylib",
+      "sha256": "e0f8fd8085e505743ab36641ad6ba5b20372a1efbcbbc130df9f74984253c1e0"
+    },
+    "launcher": {
+      "bytes": 33952,
+      "path": "results/cribdrag_2089_20261129/generated/build/js2005-v1",
+      "sha256": "d5b65bc226b829f73db5bf2de39032948d548617d68f58a7c1ca534eaedf15e7"
+    },
+    "source_pins_verified": 46
+  },
+  "free_bytes": 83968000000,
+  "glyph_cells": 1027,
+  "known_key": {
+    "bytes": 22786,
+    "path": "results/cribdrag_2089_20261129/generated/known_key_roundtrip.json",
+    "sha256": "07b6260017e32c08d64130242c73cab5f234a7d6e6cc4762508925007d7524c9"
+  },
+  "qualifying_patterns": 0,
+  "remaining_awake_seconds": 12292.787,
+  "repeat_check": {
+    "result": "No exact repeat found",
+    "searched": [
+      "notes/IDEAS.md",
+      "data/research-map.json",
+      "nine named bank reports",
+      "2020 and 2048 protocols"
+    ]
+  },
+  "replayed_bodies": 9,
+  "status": "PASS",
+  "utc": "2026-11-29T13:20:03.213+00:00"
+}

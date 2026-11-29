@@ -1,9 +1,0 @@
-# Step 2090 · Tier 1 rows
-
-We rebuilt the recorded deck pool and reproduced the earlier Eye score and its ten best settings. The smallest practice samples passed in all six groups, and the full Eye test stayed gated when calibration reached its 50-minute cap.
-
-| Step / tier | Hypothesis and expected observation | Test | Outcome |
-| --- | --- | --- | --- |
-| 2090 / 1 / pool replay | The remaining fixed reset orders and the frozen coverage scores can be reconstructed from the recorded recipes. | Stream in earliest source order, check exact equality, hash all seven source streams, replay the archived menu, and compare batched scores. | **PASS.** 34,584,717 distinct decks; 34,561,994 after the exclusions. Both archived menu hashes reproduced. Archived maximum 132/179 and all ten settings matched. All 328,000 synthetic setting comparisons agreed. [Pool](../../results/keydeckrest_2090_20261129/POOL.json) · [Replay](../../results/keydeckrest_2090_20261129/REPLAY_2088.json) |
-| 2090 / 1 / synthetic power | Correct recorded resets show unusually concentrated openings at full-pool scale. | Six English/Finnish Separator cells, 60 paired sheets, nested random samples, and exact menu-wide nulls on two calibration sheets. | **PASS at 3,456 decks.** Every cell gave 10/10 planted hits and 0/10 random flags. **UNCLEAR at full size.** Exact validation maxima 138, 137 and 137 fell below the sparse forecasts. Fallback bar 140. The larger nested samples and full matched controls exceeded the time budget. [Power](../../results/keydeckrest_2090_20261129/STAGE1.json) |
-| 2090 / 1 / new Eye screen | A remaining literal reset order yields unusual 32-clock Eye concentration. | Require a complete powered six-cell pilot before the full menu and up to 200 relabellings. | **UNCLEAR.** The new Eye pass stayed gated. Zero of 200 Eye nulls scored, and no readable text appeared. [Report](../KEYDECKREST_20261129.md) |

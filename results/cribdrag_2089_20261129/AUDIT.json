@@ -1,0 +1,147 @@
+{
+  "awake_seconds": 8502.064,
+  "bank_hashes_verified": 8240,
+  "eye_calls": 0,
+  "eye_files_opened": 0,
+  "eye_keys": 0,
+  "free_bytes": 83968000000,
+  "holdout_correction": {
+    "awake_seconds": 1169.097,
+    "carried_cpu_s": 331.913113,
+    "carried_exact_calls": 20,
+    "carry_rule": "Reuse only completed rows with the identical opaque input SHA-256. Keep excluded calls archived.",
+    "excluded_calls": 25,
+    "excluded_cpu_s": 373.286234,
+    "extra_interrupted_children": 2,
+    "free_bytes": 83968000000,
+    "interrupted_cpu_ceiling_s": 60.5,
+    "remaining_awake_seconds": 11430.903,
+    "status": "SEALED",
+    "utc": "2026-11-29T13:34:25.102+00:00"
+  },
+  "inputs_verified": 656,
+  "notes": "The inventory was broadened through published parent-menu receipts before the final bank audit. The earlier setup smoke stopped before any wrong crib ran. The final pilot draws from the pinned 980 banks.",
+  "pilot_calls": 704,
+  "pilot_children_cpu_s": 13744.777691,
+  "price": [
+    {
+      "basis": "Short-pass point estimate uses step 980 real-pattern samples on synthetic parent sheets. The 1132 bank and the Eyes were not timed. Second-pass cost assumes every cap uses all 1,800 seconds.",
+      "cap": 30,
+      "mean_cpu_s": 2.1961005562500002,
+      "median_cpu_s": 2.3417465,
+      "pattern_count": 8240,
+      "plant_bank_sample_n": 160,
+      "second_pass_full_cap_forecast_cpu_s": 0.0,
+      "short_pass_point_cpu_s": 18095.868583500003,
+      "short_pass_worst_cpu_s": 247200,
+      "unresolved": 0
+    },
+    {
+      "basis": "Short-pass point estimate uses step 980 real-pattern samples on synthetic parent sheets. The 1132 bank and the Eyes were not timed. Second-pass cost assumes every cap uses all 1,800 seconds.",
+      "cap": 120,
+      "mean_cpu_s": 2.1961005562500002,
+      "median_cpu_s": 2.3417465,
+      "pattern_count": 8240,
+      "plant_bank_sample_n": 160,
+      "second_pass_full_cap_forecast_cpu_s": 0.0,
+      "short_pass_point_cpu_s": 18095.868583500003,
+      "short_pass_worst_cpu_s": 988800,
+      "unresolved": 0
+    }
+  ],
+  "proof_engines": [
+    {
+      "engine": "crib-closure",
+      "kind": "bank",
+      "proofs": 160,
+      "target": "plant"
+    },
+    {
+      "engine": "crib-closure",
+      "kind": "near",
+      "proofs": 14,
+      "target": "plant"
+    },
+    {
+      "engine": "js2005-v1",
+      "kind": "near",
+      "proofs": 48,
+      "target": "plant"
+    },
+    {
+      "engine": "crib-closure",
+      "kind": "bank",
+      "proofs": 160,
+      "target": "shuffle"
+    },
+    {
+      "engine": "crib-closure",
+      "kind": "near",
+      "proofs": 14,
+      "target": "shuffle"
+    },
+    {
+      "engine": "js2005-v1",
+      "kind": "near",
+      "proofs": 42,
+      "target": "shuffle"
+    }
+  ],
+  "remaining_awake_seconds": 4097.936,
+  "smoke_completed_calls": 6,
+  "smoke_completed_cpu_s": 180.928666,
+  "smoke_interrupted_calls": 2,
+  "smoke_interrupted_cpu_ceiling_s": 60.5,
+  "status": "PASS",
+  "true_by_sheet": {
+    "EN1": {
+      "cpu_s": 120.299352,
+      "key": false,
+      "size": 15,
+      "status": "CAPPED"
+    },
+    "EN2": {
+      "cpu_s": 120.296268,
+      "key": false,
+      "size": 10,
+      "status": "CAPPED"
+    },
+    "EN3": {
+      "cpu_s": 120.326519,
+      "key": false,
+      "size": 15,
+      "status": "CAPPED"
+    },
+    "EN4": {
+      "cpu_s": 120.30137,
+      "key": false,
+      "size": 9,
+      "status": "CAPPED"
+    },
+    "FI1": {
+      "cpu_s": 120.244812,
+      "key": false,
+      "size": 16,
+      "status": "CAPPED"
+    },
+    "FI2": {
+      "cpu_s": 120.296621,
+      "key": false,
+      "size": 8,
+      "status": "CAPPED"
+    },
+    "FI3": {
+      "cpu_s": 120.258614,
+      "key": false,
+      "size": 11,
+      "status": "CAPPED"
+    },
+    "FI4": {
+      "cpu_s": 120.287584,
+      "key": false,
+      "size": 16,
+      "status": "CAPPED"
+    }
+  },
+  "utc": "2026-11-29T15:36:38.103+00:00"
+}
