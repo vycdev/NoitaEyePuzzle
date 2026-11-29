@@ -1,3 +1,19 @@
+## Daily summary on November 29, 2026 UTC for step 2063
+
+We tested whether following every space in nine practice messages could uncover the same hidden card move.
+The search found no complete move on four new sheets, even with every starting card supplied.
+Showing the search the true moves afterward confirmed that all four would pass its rules.
+Because the timed trials reached none of those moves, we stopped before testing the sheets with missing cards.
+The next test will look backward from possible reading positions to rule out bad choices sooner.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2063 / 1 / lazy whole-message move search | Growing a move across successive spaces could identify it before the reader fills missing cards. | Four new 0-hole sheets, sizes 8, 10, 12 and 14, space site given, move and size hidden. | **UNCLEAR beyond the tested search.** 0/4 full moves at 600 CPU s each, 225–243 of 1,027 reads on deepest branches. All four planted branches passed the post-seal check. The 16-hole pilot and P8 stayed closed. [Report](MOVELAZY_20261129.md) |
+
+| Date | Step | Solver and version | Known letters | Result | Budget |
+| --- | --- | --- | ---: | --- | --- |
+| 2026-11-29 | 2063 | mm2063-v1 with dh2054-diagnostic | 0 | 0/4 complete moves at zero holes. Pilot 0 tested. P8 gated. [Tracked row](../results/movelazy_2063_20261129/TRACKED_ROW.json) | 600 CPU s per sheet, 2,400.000 total |
+
 ## Daily summary on November 29, 2026 UTC for step 2060
 
 We tested whether the first spaces could reveal the hidden card move when sixteen starting positions were blank.
@@ -40420,3 +40436,24 @@ Whole-message descent repaired all eight fresh paired corruptions and all five s
 | Date | Step | Solver and version | Known letters | Result | Budget |
 | --- | ---: | --- | ---: | --- | --- |
 | 2026-11-29 | 2059 | Supplied-space-move and supplied-site whole-message descent, nd2059-v1 | 0 | P4 passed, exact nine-body replay 4/4 at both e=8 and e=16, 3/4 identical plaintexts at both. | 600 CPU s per run on two workers. Pilot 162.206 CPU s, P4 69.767 CPU s, extension 40.663 CPU s. |
+
+<!-- Folded in step 2063 · notes/pending/step2062_IDEAS_ROWS.md · 9212dc07aaaf77930e584fafc884b268ee255633b0d6ffafe0dbb314087cc97d -->
+
+# Step 2062 · Tier 1 handoff
+
+The old practice sheet read exactly after all sixteen wrong cards were repaired. A small deck then exposed a scoring error, so the run stopped before testing any hidden moves on fresh sheets.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2062 / 1 / whole-message move descent | The forced-replay score may guide a search for a hidden space move with the starting deck and space site supplied. | Rebuild the earlier scorer, reproduce one archived repair, compare 240 full-size edits with physical replay and check toy descent paths against exhaustive banks. | **UNCLEAR for move recovery.** The archive read 1,027/1,027 with nine-body replay in 5.568 CPU s. On an 11-card toy the native score was 62 and the exact score was 64. The correctness stop kept L3, the pilot and P7 closed. [Report](MOVEDESCENT_20261129.md) |
+
+<!-- Folded in step 2063 · notes/pending/step2064_IDEAS_ROWS.md · c9e6ee899ba72205b64ee926f54d8b5badc6ae4430c98a952235460adddf2f9d -->
+
+# Step 2064 · Tier 1 handoff
+
+The corrected score ranked the planted space move first on all four practice sheets, and eight nearby starts produced qualifying reads. Every random start stalled, one two-card kick still yielded no key, and the joint move-and-deck gate stayed closed.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2064 / 1 / exact move descent | An exact whole-message score may guide recovery of a withheld space move from a random start with the true deck supplied. | Fixed-cardinality score audited against 6,000 exhaustive banks, 241 move edits, 240 deck swaps and 40 toy paths. Check four bilingual landscapes and 24 starts at sizes 10–14 with zero known letters. | **SEARCH WALL.** L3 4/4, lowest wrong scores 60–128. Qualifying reads 6/8 at distance 4, 2/8 at distance 8, 0/8 random in 43.424, 27.865 and 15.888 CPU s. Kick 500 to 495, no legal key. P7 and controls closed. [Report](EXACTMOVE_20261129.md) |
+| 2064 / 1 / lane 2 nd2059-v1 stalls | The old price floor might have created the three retained deck stalls. | Re-score each deck and all 3,403 swaps with the exact bank count. Re-run the archived e=16 repair. | **NOTHING on the three stalls.** Scores unchanged at 398, 114 and 69, with zero downhill swaps in each neighborhood. The archived repair still read all 1,027 characters with exact nine-body replay after eight swaps in 5.551 CPU s. [Receipt](results/exactmove_2064_20261129/STAGE0.json) |

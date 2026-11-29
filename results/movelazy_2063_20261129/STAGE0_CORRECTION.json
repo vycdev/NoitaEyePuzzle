@@ -1,0 +1,28 @@
+{
+  "awake_s": 775.902,
+  "cause": "The first build incorrectly rejected consecutive plaintext spaces, which a legal move can encode as different adjacent glyphs.",
+  "effect": "Toy 5 at 13 cards with no holes lost one legal swap. The alternate reads consecutive spaces at clocks 3 and 4 in bodies 3 and 5.",
+  "final_correctness": {
+    "bytes": 32110,
+    "path": "results/movelazy_2063_20261129/STAGE0.json",
+    "sha256": "70e90276fd2c3bc0483cefd72954326d6285da195f3bf235db16e5e56b298500"
+  },
+  "first_binary": {
+    "bytes": 216488,
+    "path": "results/movelazy_2063_20261129/generated/build/mm2063-first-check",
+    "sha256": "db28a53235eb86d2e0277b2d5e86fa05a7dcc8fe92f74a41b159ea877f1a874b"
+  },
+  "first_failure": {
+    "bytes": 166,
+    "path": "results/movelazy_2063_20261129/STAGE0_FIRST_CHECK.json",
+    "sha256": "9e5a60734912e28a9c6fd0e6a1600baee8b59c856ec93b57b2fc484be060f10a"
+  },
+  "first_transcript": {
+    "bytes": 283,
+    "path": "results/movelazy_2063_20261129/generated/toys/05-h0/first_check.out",
+    "sha256": "b3bcda356db20361564a0f611a2723579e0657d710c3ea7ee76813f70cfa3356"
+  },
+  "status": "FIXED_BEFORE_TIMED_TRIALS",
+  "stopped_before": "Stage 1",
+  "utc": "2026-11-29T03:51:16.905+00:00"
+}
