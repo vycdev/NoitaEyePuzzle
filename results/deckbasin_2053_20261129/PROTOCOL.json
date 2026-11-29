@@ -1,0 +1,73 @@
+{
+  "clock": {
+    "awake": 1436643.495304333,
+    "awake_basis": "CLOCK_UPTIME_RAW; initial UTC-to-awake mapping on the always-awake Mac",
+    "limit_awake_s": 10800,
+    "max_workers": 2,
+    "recorded_utc": "2026-11-29T00:55:50.744828+00:00",
+    "utc": "2026-11-29T00:55:32+00:00"
+  },
+  "gate0": {
+    "archive": "co2000 en2, rebuilt reader replay of archived sealed read; also independently timed glyph-only repeat",
+    "rank_min_per_width": 9,
+    "ranking": "same archived sheet, learned archived bank and row are the warm state, common random stream within each pair; 10 independently drawn pairs each at k=1 and k=8; exact sign agreement including ties",
+    "toy_widths": [
+      4,
+      16
+    ],
+    "true_budget_cpu_s": 300,
+    "true_start": "independent ld2053 search, archived en2 only, true reset, no sites, names or move supplied",
+    "true_start_matches_min": 1027
+  },
+  "ledger_check": {
+    "exact_repeat": false,
+    "paths": [
+      "notes/IDEAS.md",
+      "data/research-map.json"
+    ],
+    "related_reports": [
+      "CIPHERONLY_20261128",
+      "DECKREPAIR_20261128",
+      "MOVEDECK_20261128",
+      "DECKANNEAL_20261128",
+      "ORDERSCAN_20261128"
+    ]
+  },
+  "model_pins": {
+    "en": {
+      "bytes": 2370924,
+      "path": "results/cipheronly_2000_20261128/generated/en.lm",
+      "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+    },
+    "fi": {
+      "bytes": 2370924,
+      "path": "results/cipheronly_2000_20261128/generated/fi.lm",
+      "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+    }
+  },
+  "pilot": {
+    "control_match": "Per language, one W4 and one count-matched shuffle sharing the first plant at the chosen move width.",
+    "control_width": "Smallest m <= 8 with at least 3/4 complete k=16 qualifications, or m=8 if no such width.",
+    "cpu_s": 300,
+    "cutoff": "Minimum of the two k=4 ranked plant scores per language, fixed before any matched control fit or search.",
+    "gate": "At the control width and m <= 8, at least 3/4 k=16 plants with >=1007 characters correct and exact legal nine-body replay. Four complete controls with no legal full replay and no score above that language cutoff.",
+    "known_letters": 0,
+    "plants_per_language_per_width": 2,
+    "reserve_awake_s": 90,
+    "score": "Step 2000 language score with seven additional bit losses per uncovered symbol; full read selected over a partial score.",
+    "starts": [
+      "4 random transpositions",
+      "16 random transpositions",
+      "48 random transpositions",
+      "os2049 language-selected space anchor",
+      "uniform random permutation"
+    ],
+    "widths": [
+      4,
+      8,
+      16
+    ]
+  },
+  "scope": "Synthetic practice only. No actual Eyes, private fixture, or step 2050/2052 result inputs.",
+  "source_revision": "cd4a8606019d4a7b5e5775b248917d75142d94c8"
+}
