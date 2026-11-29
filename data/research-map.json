@@ -14757,6 +14757,38 @@
           "path": "results/deckrung_2039_20261128/TRACKED_ROW.json"
         }
       ]
+    },
+    {
+      "id": "spaceclock-2071-near-deck",
+      "parent": "deck-shuffles",
+      "kind": "test",
+      "status": "inconclusive",
+      "title": "Space-clock estimation with sixteen unmarked wrong cards",
+      "entryCondition": "Separator practice glyphs, a supplied space site, and a near deck with 16 unmarked errors. Zero known letters. The tolerance control also has true or perturbed space clocks.",
+      "rule": "Rank space moves of sizes 8–16 by replay agreement, then estimate clocks using a noisy transported deck, shared glyph openings, and a word-length prior.",
+      "observed": "Gate O first ranks were 8/8, 8/8, 1/8 and 0/8 at 0%, 10%, 20% and 30% clock replacements. Gate C qualified 0/8. Near-deck drop and insert errors were 71.64% and 40.66%. The repair pilot and P15 remained gated.",
+      "limits": "Synthetic development sheets, one corruption draw per sheet and level, and bounded move and clock searches. 73.613 CPU s for O and 111.675 CPU s for C. The known-key replay read all nine bodies.",
+      "next": "On fresh practice sheets with sixteen wrong cards, test whether supplying the moved slots lets a shared-opening beam recover space clocks within the 10% tolerance while the permutation stays hidden.",
+      "revisitWhen": "A separate moved-slot diagnostic recovers clocks within the demonstrated tolerance on practice sheets with sixteen errors.",
+      "description": "Step 2071, November 29, 2026. Space emissions recovered hidden moves from supplied clocks at 10% perturbation, while the blind clock estimator failed the tolerance threshold.",
+      "evidence": [
+        {
+          "label": "Step 2071 report",
+          "path": "notes/SPACECLOCK_20261129.md"
+        },
+        {
+          "label": "Tolerance curve",
+          "path": "results/spaceclock_2071_20261129/STAGE0.json"
+        },
+        {
+          "label": "Clock estimator and control errors",
+          "path": "results/spaceclock_2071_20261129/STAGE1.json"
+        },
+        {
+          "label": "Tracked row",
+          "path": "results/spaceclock_2071_20261129/TRACKED_ROW.json"
+        }
+      ]
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",

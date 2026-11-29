@@ -1,0 +1,111 @@
+{
+  "awake_s": 236.046,
+  "build": {
+    "binary": {
+      "bytes": 56336,
+      "path": "results/spaceclock_2071_20261129/generated/build/sc2071-force",
+      "sha256": "bc900e392734e4c3a1c9b35c961a9260fc31073fc83ef81423bf7df976cc6808"
+    },
+    "source": {
+      "bytes": 9866,
+      "path": "scripts/sc2071_force.cpp",
+      "sha256": "83b4adc5f1535304b6ec30bdd4571ca17830d2682151ee2a0b312e3758be55e3"
+    }
+  },
+  "build_receipt": {
+    "bytes": 7920,
+    "path": "results/spaceclock_2071_20261129/BUILD.json",
+    "sha256": "103b407b529b1bec19834e7f3c9d56779e7ba2b224f47a516b4b1d2699d24d1a"
+  },
+  "case_tags": [
+    "B-P-EN1",
+    "B-P-EN2",
+    "B-G-EN1",
+    "B-G-EN2",
+    "B-P-FI1",
+    "B-P-FI2",
+    "B-G-FI1",
+    "B-G-FI2"
+  ],
+  "caveat": "Bounded beam search on 83 cards, exhaustive on the two tiny controls.",
+  "corruption": {
+    "counts": "Round globally to nearest true count fraction, half up. Drop true cells and insert the same count from original nonspaces, uniform without replacement across all nine bodies.",
+    "levels": [
+      0,
+      10,
+      20,
+      30
+    ]
+  },
+  "dev_source": {
+    "bytes": 20798,
+    "path": "results/windowmove_2068_20261129/STAGE0.json",
+    "sha256": "38ffa05311a7a3996f5c8e51b5430444324fd4eb42d4c697baeadcd4c212c28a"
+  },
+  "objective": "Count exact space glyphs under replay on claimed clocks and supplied deck. Rank ties by single-update edge votes, smaller support, then move row.",
+  "pass_rule": "First move planted or replay-equivalent under original deck and bank, at least 6 of 8 at 10% corruption. No retuning after this curve.",
+  "prefix": {
+    "all_reuses_zero_corruption": true,
+    "keep": [
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "scripts": [
+    {
+      "bytes": 1883,
+      "path": "scripts/sc2071_common.py",
+      "sha256": "8e80d9c4698ce74c775a3212fbc5dda2d1faddfc39043589eebd7ce1f82d40d0"
+    },
+    {
+      "bytes": 5255,
+      "path": "scripts/sc2071_force.py",
+      "sha256": "7a538e9beae8a8da5f83e10a3b7884712900190c61037e71dfaf08f576eb210e"
+    },
+    {
+      "bytes": 6198,
+      "path": "scripts/sc2071_tolerance.py",
+      "sha256": "f265e85777accb5f99365a2c194abd6c73313d8f813845145683748597070ac6"
+    }
+  ],
+  "search": {
+    "beam": 16,
+    "cpu_cap_per_call": 120,
+    "descents": 160,
+    "paths": 3,
+    "widths": [
+      8,
+      16
+    ],
+    "worker_count": 1
+  },
+  "seed_root": "step-2071/2026-11-29/sc2071-v1/gate-O",
+  "status": "FROZEN_BEFORE_RUN",
+  "toys": [
+    {
+      "cards": 6,
+      "cpu_s": 0.003304,
+      "eligible": 599,
+      "exact_top_scores": [
+        7,
+        6,
+        6
+      ],
+      "total": 720
+    },
+    {
+      "cards": 7,
+      "cpu_s": 0.005739,
+      "eligible": 4319,
+      "exact_top_scores": [
+        7,
+        6,
+        6
+      ],
+      "total": 5040
+    }
+  ],
+  "utc": "2026-11-29T06:32:41.047+00:00"
+}

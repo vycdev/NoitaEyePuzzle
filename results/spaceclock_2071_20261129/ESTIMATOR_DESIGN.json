@@ -1,0 +1,468 @@
+{
+  "awake_s": 544.047,
+  "build": {
+    "binary": {
+      "bytes": 57208,
+      "path": "results/spaceclock_2071_20261129/generated/build/sc2071-est",
+      "sha256": "4d09b1bf05648121217f2fb23c61fc64fe633c822a1c73fb61630dcb065d97ee"
+    },
+    "source": {
+      "bytes": 6665,
+      "path": "scripts/sc2071_est.cpp",
+      "sha256": "deabbe75b7965f2d83ffe89875f74bebee7426bb8c286405d8e42100e4b0a9f7"
+    }
+  },
+  "design_root": "step-2071/2026-11-29/sc2071-v1/estimator-design",
+  "language_hazard": [
+    0.0,
+    0.01938688616021257,
+    0.1485872197947215,
+    0.21077592830271935,
+    0.2677136331149886,
+    0.27656166417033556,
+    0.2838230081585699,
+    0.28209364203578813,
+    0.3007477418201871,
+    0.29874353384242447,
+    0.30194868270094377,
+    0.3045682095757889,
+    0.3019627688686246,
+    0.30200481934212176,
+    0.3020653487167544,
+    0.30126486847850203,
+    0.30162965977039324,
+    0.30147642315347134
+  ],
+  "sheets": {
+    "P-EN1": {
+      "errors": {
+        "balanced_error": 0.59375,
+        "bodies": [
+          {
+            "dropped": 16,
+            "inserted": 8,
+            "true": 18
+          },
+          {
+            "dropped": 16,
+            "inserted": 7,
+            "true": 19
+          },
+          {
+            "dropped": 14,
+            "inserted": 6,
+            "true": 22
+          },
+          {
+            "dropped": 14,
+            "inserted": 6,
+            "true": 20
+          },
+          {
+            "dropped": 24,
+            "inserted": 15,
+            "true": 26
+          },
+          {
+            "dropped": 16,
+            "inserted": 9,
+            "true": 21
+          },
+          {
+            "dropped": 16,
+            "inserted": 10,
+            "true": 23
+          },
+          {
+            "dropped": 18,
+            "inserted": 7,
+            "true": 22
+          },
+          {
+            "dropped": 17,
+            "inserted": 9,
+            "true": 21
+          }
+        ],
+        "drop_fraction": 0.7864583333333334,
+        "dropped": 151,
+        "insert_fraction": 0.4010416666666667,
+        "inserted": 77,
+        "slices": [
+          {
+            "dropped": 37,
+            "end_exclusive": 20,
+            "inserted": 4,
+            "start": 0,
+            "true": 46
+          },
+          {
+            "dropped": 21,
+            "end_exclusive": 40,
+            "inserted": 14,
+            "start": 20,
+            "true": 30
+          },
+          {
+            "dropped": 28,
+            "end_exclusive": 60,
+            "inserted": 8,
+            "start": 40,
+            "true": 35
+          },
+          {
+            "dropped": 19,
+            "end_exclusive": 80,
+            "inserted": 20,
+            "start": 60,
+            "true": 26
+          },
+          {
+            "dropped": 22,
+            "end_exclusive": 100,
+            "inserted": 19,
+            "start": 80,
+            "true": 27
+          },
+          {
+            "dropped": 24,
+            "end_exclusive": 144,
+            "inserted": 12,
+            "start": 100,
+            "true": 28
+          }
+        ],
+        "space_count": 192
+      },
+      "estimate_timing": {
+        "child_cpu_s": 4.198303,
+        "main_cpu_s": 0.6562979999999998
+      },
+      "guess_is_planted_move": false,
+      "oracle_errors": {
+        "balanced_error": 0.0078125,
+        "bodies": [
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 18
+          },
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 19
+          },
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 22
+          },
+          {
+            "dropped": 1,
+            "inserted": 0,
+            "true": 20
+          },
+          {
+            "dropped": 1,
+            "inserted": 0,
+            "true": 26
+          },
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 21
+          },
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 23
+          },
+          {
+            "dropped": 1,
+            "inserted": 0,
+            "true": 22
+          },
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 21
+          }
+        ],
+        "drop_fraction": 0.015625,
+        "dropped": 3,
+        "insert_fraction": 0.0,
+        "inserted": 0,
+        "slices": [
+          {
+            "dropped": 0,
+            "end_exclusive": 20,
+            "inserted": 0,
+            "start": 0,
+            "true": 46
+          },
+          {
+            "dropped": 1,
+            "end_exclusive": 40,
+            "inserted": 0,
+            "start": 20,
+            "true": 30
+          },
+          {
+            "dropped": 0,
+            "end_exclusive": 60,
+            "inserted": 0,
+            "start": 40,
+            "true": 35
+          },
+          {
+            "dropped": 0,
+            "end_exclusive": 80,
+            "inserted": 0,
+            "start": 60,
+            "true": 26
+          },
+          {
+            "dropped": 1,
+            "end_exclusive": 100,
+            "inserted": 0,
+            "start": 80,
+            "true": 27
+          },
+          {
+            "dropped": 1,
+            "end_exclusive": 144,
+            "inserted": 0,
+            "start": 100,
+            "true": 28
+          }
+        ],
+        "space_count": 192
+      },
+      "oracle_timing": {
+        "child_cpu_s": 0.2648980000000005,
+        "main_cpu_s": 0.01695599999999997
+      },
+      "trace": {
+        "bytes": 27713,
+        "path": "results/spaceclock_2071_20261129/generated/design-P-EN1.json",
+        "sha256": "2844ce13812a05261408edee8a71b7a240a8a2cf0a5b45a7de17c3dc4832cfc9"
+      }
+    },
+    "P-FI1": {
+      "errors": {
+        "balanced_error": 0.6011904761904762,
+        "bodies": [
+          {
+            "dropped": 12,
+            "inserted": 6,
+            "true": 15
+          },
+          {
+            "dropped": 16,
+            "inserted": 4,
+            "true": 19
+          },
+          {
+            "dropped": 15,
+            "inserted": 8,
+            "true": 20
+          },
+          {
+            "dropped": 10,
+            "inserted": 9,
+            "true": 14
+          },
+          {
+            "dropped": 13,
+            "inserted": 12,
+            "true": 19
+          },
+          {
+            "dropped": 16,
+            "inserted": 10,
+            "true": 21
+          },
+          {
+            "dropped": 14,
+            "inserted": 11,
+            "true": 19
+          },
+          {
+            "dropped": 15,
+            "inserted": 7,
+            "true": 22
+          },
+          {
+            "dropped": 13,
+            "inserted": 11,
+            "true": 19
+          }
+        ],
+        "drop_fraction": 0.7380952380952381,
+        "dropped": 124,
+        "insert_fraction": 0.4642857142857143,
+        "inserted": 78,
+        "slices": [
+          {
+            "dropped": 14,
+            "end_exclusive": 20,
+            "inserted": 2,
+            "start": 0,
+            "true": 25
+          },
+          {
+            "dropped": 22,
+            "end_exclusive": 40,
+            "inserted": 9,
+            "start": 20,
+            "true": 34
+          },
+          {
+            "dropped": 26,
+            "end_exclusive": 60,
+            "inserted": 15,
+            "start": 40,
+            "true": 30
+          },
+          {
+            "dropped": 20,
+            "end_exclusive": 80,
+            "inserted": 18,
+            "start": 60,
+            "true": 24
+          },
+          {
+            "dropped": 28,
+            "end_exclusive": 100,
+            "inserted": 22,
+            "start": 80,
+            "true": 34
+          },
+          {
+            "dropped": 14,
+            "end_exclusive": 144,
+            "inserted": 12,
+            "start": 100,
+            "true": 21
+          }
+        ],
+        "space_count": 168
+      },
+      "estimate_timing": {
+        "child_cpu_s": 3.7454089999999987,
+        "main_cpu_s": 0.37362500000000054
+      },
+      "guess_is_planted_move": false,
+      "oracle_errors": {
+        "balanced_error": 0.008928571428571428,
+        "bodies": [
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 15
+          },
+          {
+            "dropped": 1,
+            "inserted": 0,
+            "true": 19
+          },
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 20
+          },
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 14
+          },
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 19
+          },
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 21
+          },
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 19
+          },
+          {
+            "dropped": 0,
+            "inserted": 0,
+            "true": 22
+          },
+          {
+            "dropped": 2,
+            "inserted": 0,
+            "true": 19
+          }
+        ],
+        "drop_fraction": 0.017857142857142856,
+        "dropped": 3,
+        "insert_fraction": 0.0,
+        "inserted": 0,
+        "slices": [
+          {
+            "dropped": 0,
+            "end_exclusive": 20,
+            "inserted": 0,
+            "start": 0,
+            "true": 25
+          },
+          {
+            "dropped": 0,
+            "end_exclusive": 40,
+            "inserted": 0,
+            "start": 20,
+            "true": 34
+          },
+          {
+            "dropped": 1,
+            "end_exclusive": 60,
+            "inserted": 0,
+            "start": 40,
+            "true": 30
+          },
+          {
+            "dropped": 0,
+            "end_exclusive": 80,
+            "inserted": 0,
+            "start": 60,
+            "true": 24
+          },
+          {
+            "dropped": 0,
+            "end_exclusive": 100,
+            "inserted": 0,
+            "start": 80,
+            "true": 34
+          },
+          {
+            "dropped": 2,
+            "end_exclusive": 144,
+            "inserted": 0,
+            "start": 100,
+            "true": 21
+          }
+        ],
+        "space_count": 168
+      },
+      "oracle_timing": {
+        "child_cpu_s": 0.2742760000000022,
+        "main_cpu_s": 0.01713499999999968
+      },
+      "trace": {
+        "bytes": 27268,
+        "path": "results/spaceclock_2071_20261129/generated/design-P-FI1.json",
+        "sha256": "e0fb70c898a95caf4eb7298a3bf92d5fa97729721ee3b7c892ff445f42f034f0"
+      }
+    }
+  },
+  "status": "COMPLETE",
+  "utc": "2026-11-29T06:37:49.049+00:00"
+}

@@ -1,3 +1,23 @@
+<!-- Step 2071 daily entry -->
+
+## Daily summary on November 29, 2026 UTC for step 2071
+
+We tested whether a deck with sixteen wrong cards could still reveal where spaces occur in nine practice messages.
+When we supplied the space positions and replaced one in ten, the program found the correct card move on all eight sheets.
+When the program guessed the positions itself, it missed about seven in ten spaces and fell short on every sheet despite beating the comparison controls overall.
+Only the check with the full key read the practice text, so the repair pilot and fresh test did not start.
+The next test can supply the moved slots to see whether that is enough to find the spaces while the move itself stays hidden.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2071 / 1 | Near-deck glyphs reveal space clocks accurate enough to recover the space move with no known letters. | Rank moves under corrupted or truncated true space clocks, then compare estimated clocks against glyph-shuffle, fully wrong deck and prior-only controls. | **NOTHING for Gate C.** Gate O first ranks were 8/8, 8/8, 1/8, 0/8 at 0, 10, 20, 30% replacement. Near-deck drops and inserts were 71.64% and 40.66% of the true count. C 0/8. [Report](SPACECLOCK_20261129.md) |
+
+| Date | Step | Solver and supplied inputs | Known letters | Result | Budget |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-11-29 | 2071 | sc2071-v1, glyphs, space site, deck with 16 unmarked errors. O also gets perturbed clocks. | 0 | O passed, C 0/8, pilot and P15 each 0 tested. [Tracked row](../results/spaceclock_2071_20261129/TRACKED_ROW.json) | O 73.613 CPU s with 120 CPU s per call. C 111.675 CPU s. One native worker. |
+
+<!-- End step 2071 daily entry -->
+
 <!-- Step 2068 daily entry -->
 
 ## Daily summary on November 29, 2026 UTC for step 2068
