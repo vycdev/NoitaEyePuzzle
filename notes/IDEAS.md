@@ -1,3 +1,23 @@
+<!-- Step 2077 daily entry -->
+
+## Daily summary on November 29, 2026 UTC for step 2077
+
+We tested practice puzzles where a space and one other letter move the cards.
+The opening screen kept 64 possible sites for the second letter.
+The reader matched every letter on 1 of 8 older practice sheets and read 0 of 2 fresh single-mover checks.
+It matched every letter on 1 of 8 fresh practice sheets.
+The final test stayed closed, and we left the original puzzle alone.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2077 / 1 | A reader that keeps competing extra movers and tests both role assignments can unlock the two-mover link. | Zero-letter synthetic development and fresh pilot. | Opened development 1/8 exact. Fresh single-mover checks 0/2. Archived single-mover checks 2/2. Fresh pilot 1/8 exact and 3/8 equivalent-grade. P21 stayed closed and no gate sheets or controls were drawn. [Report](TWOMOVERPORT_20261129.md) |
+
+| Date | Step | Reader and family | Supplied | Known letters | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2077 | tm2077-v1, Separator two-mover v1, widths 8–16 and 4–12 | Nine synthetic glyph bodies, exact deck and advance, two public language tables | 0 | Opened development 1/8 exact. Fresh single-mover checks 0/2. Archived single-mover checks 2/2. Fresh pilot 1/8 exact and 3/8 equivalent-grade. P21 stayed closed and no gate sheets or controls were drawn. [Tracked row](../results/twomoverport_2077_20261129/TRACKED_ROW.json) | 480 development / 900 pilot / 1,800 P21 CPU s per sheet, two workers |
+
+<!-- End step 2077 daily entry -->
+
 <!-- Step 2073 daily entry -->
 
 ## Daily summary on November 29, 2026 UTC for step 2073
@@ -40644,3 +40664,78 @@ One Finnish practice sheet read all nine messages exactly on its first set of sh
 | Date | Step | Solver and family version | Known letters | Result | Budget |
 | --- | ---: | --- | ---: | --- | --- |
 | 2026-11-29 | 2074 | cr2074-v1 with br2061-v1 K, Separator16 | 0 | 1/4 agreement passes, 1/4 exact nine-body practice reads, no fresh gate | 204.481 pilot CPU s, 22.880 CPU s for successful preflight, two workers |
+
+
+<!-- Folded in step 2077 · notes/pending/step2075_IDEAS_ROWS.md · d286a6859592165dd9e7fdc27869d65d80b314c965a0761c84d8bafe6eef9f6d -->
+
+# Step 2075 · Tier 1 handoff
+
+With the space move supplied, the sweep found the planted site and restored the deck on all four fresh 24-card scrambles, and three texts met the owner's 98% rule with exact re-encryption. All four controls stayed keyless, and even one transposition edit to the supplied move blocked the read on the single sheet tested at that distance.
+
+| Step / tier | Question | Check | Result |
+| --- | --- | --- | --- |
+| 2075 / 1 / correctness | Can the frozen reader and scorer be rebuilt, and which sites does the supplied move rule out? | Match br2061-v1 and 2046 hashes, check a known-key replay, and count move-legal sites independently. | **PASS.** 1,027/1,027 and all nine bodies at zero. Median 83 legal sites. [Stage 0](../results/siterepair_2075_20261129/STAGE0.json) |
+| 2075 / 1 / pilot | Does descending at every legal site put the planted site first? | Eight development sheets with new 24-card scrambles and frozen 10.7 CPU s descent per site, then K repair at the top three. | **PASS.** 8/8 first ranks, exact texts and decks. 413.717 CPU s. [Pilot](../results/siterepair_2075_20261129/STAGE1.json) |
+| 2075 / 1 / P19 | Can frozen sw2075-v1 read fresh sheets at 24 scrambled cards with site withheld? | Four sealed plants and W4, shuffle, random-key and wrong-move controls. Up to 1,200 CPU s per sheet. | **PASS.** 3/4 certified reads, 1/4 identical, 4/4 exact decks and first ranks, zero wrong-site zeros, 0/4 control keys. 5,344.335 scored CPU s. Two interrupted control attempts were archived and restarted from unchanged packets. [P19](../results/siterepair_2075_20261129/STAGE2.json) |
+| 2075 / 1 / extension | How do larger scrambles and edited moves affect recovery? | One site-withheld sheet each at 32 and 48 wrong cards, and one supplied-site sheet each with 1, 2 and 4 move edits at 16 wrong cards. | **REPORT ONLY.** Two exact decks and certified reads with site withheld. Edited-move cases left 16, 20 and 64 wrong cards at S = 180, 202 and 368. 832.113 CPU s. [Extension](../results/siterepair_2075_20261129/STAGE3.json) |
+
+| Date | Step | Solver and version | Supplied | Known letters | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-29 | 2075 | sw2075-v1 around br2061-v1, Separator | Glyphs, space move and unmarked 24-card scramble | 0 | Pilot 8/8 exact, P19 3/4 98% plus exact re-encryption and all controls keyless. | Two workers, 1,200 CPU s per sheet, 6,590.165 scored CPU s across pilot, P19 and extension. [Report](SITEREPAIR_20261129.md) |
+
+
+<!-- Folded in step 2077 · notes/pending/step2076_IDEAS_ROWS.md · 9f604e7f0cdda31b46003e8408ffc108d8439375661984248defb0ac85427d8e -->
+
+# Step 2076 Tier 1 rows
+
+Restart repair read four of eight practice sheets with the move and size withheld, up from two in step 2070 and below the six needed for P20. The re-scout missed the right move on two sheets and scored it below a different move on two more.
+
+| Date | Step | Hypothesis | Expected observation | Test | Result |
+| --- | ---: | --- | --- | --- | --- |
+| 2026-11-29 | 2076 | With the exact move, restarting from the supplied eight-wrong deck can restore the correct deck as reliably as repairing the drifted deck. | At least three of four supplied-deck starts yield qualifying reads. | Run full br2061 arm K on both starts for four step 2070 misses with the exact move. | PASS for the diagnostic. Both starts restored 4/4 exact decks and read 3/4. Drifted starts took 63.395 CPU s and supplied starts took 62.409 CPU s. [Report](RESTARTREPAIR_20261129.md) |
+| 2026-11-29 | 2076 | Full restart repair followed by a re-scout can recover both the move and deck from eight unmarked errors. | At least six of eight pilot sheets qualify, then three of four fresh sheets qualify with controls passing. | Freeze rr2076-v1 with a 1,500 CPU s case cap and seal all eight pilot outputs before grading. | NOTHING for the gate. Four reads in 10,957.567 CPU s. Re-scout omitted two exact moves and presented two more that the score did not select. P20 closed before generation. [Report](RESTARTREPAIR_20261129.md) |
+
+
+<!-- Folded in step 2077 · notes/pending/step2078_IDEAS_ROWS.md · d9bc98a77c0f7534fc356542976159a2e503999c7ed924a43bf19c7b264e8c0d -->
+
+# Step 2078 · Separator deck recombination
+
+The known-key practice control read all 1,027 characters and re-encrypted all nine bodies at score zero. A toy crossover failed on a single swapped pair, so neither pilot arm nor the fresh gate ran.
+
+| Date | Step | Tier | Hypothesis and test | Result | Evidence |
+| --- | ---: | ---: | --- | --- | --- |
+| 2026-11-29 | 2078 | 1 | Recombine stalled Separator decks by taking disjoint cycles from each parent. Preflight tests all children of 20 toy pairs against independent physical replay. | UNCLEAR. Frozen builds and nine-body known-key replay pass. Pair 2 returns two empty cycles for one transposition because the toy inverse vector is unsized. Stage 0 stops. | [Stage 0](../results/recombrepair_2078_20261129/STAGE0.json) |
+| 2026-11-29 | 2078 | 1 | With move and site supplied, crossover should read at least 4/6 development sheets from 64 scrambled cards and beat matched independent restarts by at least two reads before P22 opens. | UNCLEAR. Both arms unrun, 0 pilot CPU s, P22 unopened, no recovery result. | [Report](RECOMBREPAIR_20261129.md) |
+
+
+<!-- Folded in step 2077 · notes/pending/step2080_IDEAS_ROWS.md · 121aa5897132b0d25f6ed40002d320ef0d29121ed149b78a7deaf00362e3704b -->
+
+# Step 2080 Tier 1 rows
+
+The bootstrap estimated space clocks within tolerance on seven of eight practice sheets, but it could not determine a single move edge. The clocks it could assess gave the same score to different moves, so the run stopped before the full pilot or fresh sheets.
+
+| Date | Step | Hypothesis | Expected observation | Test | Result |
+| --- | ---: | --- | --- | --- | --- |
+| 2026-11-29 | 2080 | On a deck with eight unmarked errors, space clocks before the first unknown update are accurate enough to begin move recovery. | At least six of eight sheets pass the band-one clock limit and force a correct edge with zero wrong edges. | Pool the nine bodies and shared openings, abstain on unknown move paths, rank with sc2071-force, and compare matched glyph shuffles and random decks. | NOTHING for move recovery. Clock tolerance passed 7/8 with 4 misses and 0 insertions across 72 positive claims. All three arms forced 0 edges. The 8 plant jobs used 2.293 CPU s. B closed before full pilot or P23. [Report](SPACEBOOT_20261129.md) |
+
+
+<!-- Folded in step 2077 · notes/pending/step2081_IDEAS_ROWS.md · 4b9f43a9c80f66b0cd29c476f660b907aab87e7ff38767f63106de09c57a6951 -->
+
+# Step 2081 Tier 1 rows
+
+The true deck gave a full practice read, but the copy windows supplied too few correct offsets to build a starter deck. All eight window seeds missed Gate W, so the repair pilot, fresh tests and Eye count stayed closed.
+
+| Date | Step | Hypothesis | Expected observation | Test | Result |
+| --- | ---: | --- | --- | --- | --- |
+| 2026-11-29 | 2081 | Post-fork window relabellings retain enough reset-deck offsets to seed the supplied-move reader. | At least 70% of kept pairs give the true offset and the seed has at most 40 wrong cards on at least 6/8 bilingual practice sheets. | Filter mixed-window cycles on two precheck and eight new Separator16 sheets, place components by exact S and compare with bodywise window-preserving shuffles and independent keys. | **NOTHING.** W 0/8. Only 5–22 of 246 offsets were true per sheet. The filter kept 13/464 correct on plants, 5/489 on shuffles and 5/464 under independent keys. Plant seeds had 80–83 wrong cards. The pilot, P24 and Eye count stayed closed. [Report](WINDOWSEED_20261129.md) |
+
+
+<!-- Folded in step 2077 · notes/pending/step2082_IDEAS_ROWS.md · 5d4257603ce1646ae3d497ebd4a260bceba40f7f7b498adaf741b4f89e20e1ff -->
+
+# Step 2082 Tier 1 rows
+
+Same-clock glyph matches distinguished shared 8- and 12-card space moves from the pooled controls, but 16-card moves missed the power gate. The old Eye counts reproduced from published totals, and this step made no new Eye reading or shared-reset verdict.
+
+| Date | Step | Hypothesis | Test | Result |
+| --- | ---: | --- | --- | --- |
+| 2026-11-29 | 2082 | A shared reset deck leaves an excess of post-fork glyph matches at the same body clock through 63. | Twenty bilingual practice sheets per arm with shared sizes 8, 12 and 16, independent resets, FREE16 and count-preserving position shuffles. Require 18/20 per size above the pooled independent and shuffle 95th percentile. | **UNPOWERED.** Cutoff 59. Shared flags 20/20, 18/20 and 12/20. Independent resets 2/20, position shuffles 0/20 and FREE16 0/20. The published Eye count reconstructs 77/2,028. The fresh Eye comparison, offset scan and candidate links stayed closed. [Report](SAMECLOCK_20261129.md) |
