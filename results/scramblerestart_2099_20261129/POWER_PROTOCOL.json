@@ -1,0 +1,60 @@
+{
+  "archived": "The archived joint output's second move is used even if it equals truth.",
+  "arm_order": [
+    "true",
+    "edit1",
+    "edit2",
+    "edit4",
+    "edit8",
+    "archived"
+  ],
+  "awake_s": 135.844,
+  "cap_cpu_s": 45,
+  "case_order": [
+    "G-EN1",
+    "G-EN2",
+    "P-EN1",
+    "P-FI2",
+    "R-FI",
+    "P-FI1"
+  ],
+  "distance_diagnostic": "For each adjacent distance pair report strict S2 increases, ties, decreases and median signed increase. Also report whether each wrong distance beats, ties or loses to truth. No additional pass criterion.",
+  "implementation": {
+    "bytes": 8839,
+    "path": "scripts/sr2099_power.py",
+    "sha256": "dcb8c58475c12446358c3f633e7e0e856cb79571b3e220b095469879ed646a33"
+  },
+  "input_source": {
+    "cases": {
+      "bytes": 4318,
+      "path": "results/jointmove_2096_20261129/STAGE1_INPUTS.json",
+      "sha256": "e5c771dd0da8718c11be7374e43dcb0bf2dc9e2601ab7abf0fc474fe61e46da2"
+    },
+    "outputs": {
+      "bytes": 3732,
+      "path": "results/jointmove_2096_20261129/STAGE1_SEAL.json",
+      "sha256": "39ce178258e5cbf2a37ef81ec49f875b1d92af722684ed4097f78a0eb0c042db"
+    },
+    "protocol": {
+      "bytes": 13359,
+      "path": "results/jointmove_2096_20261129/PROTOCOL.json",
+      "sha256": "f7d5fb847af59fef627935fb2c6fb7d8862f72bd5e0935797a22deecd1cc04b1"
+    }
+  },
+  "known_letters": 0,
+  "native_cap_cpu_s": 44.75,
+  "pass_rule": "At least 5/6 true moves finish at S2=0; at least 4/6 sheets have the true move lowest and Spearman >= 0.6; median Spearman across all six is >= 0.6.",
+  "perturbation": "One independent seeded walk per requested distance. At each step sample uniformly among legal pull-entry transpositions that increase the minimum transposition distance from truth by exactly one. Width 4 to 12 inclusive at every step.",
+  "prior": "step-2099/2026-11-29/scramble-restart/STAGE1/<book>/<distance>",
+  "ranking": "True move must tie or beat the lowest S2 across all six arms. Report ties. Compute Spearman on the five predeclared distances, using average ranks for ties and zero for a constant score. The archived arm is a separate comparator.",
+  "runtime": {
+    "bytes": 5501,
+    "path": "scripts/sr2099_runtime.py",
+    "sha256": "bf8c57394be962ec8f13f845149a704151470c173efac388c792b69d4f22f96b"
+  },
+  "solver": "tr2087-v1",
+  "start": "Every arm receives the archived original 24-card scramble and the archived search seed.",
+  "status": "FROZEN",
+  "utc": "2026-11-29T20:12:33.844+00:00",
+  "workers": 1
+}
