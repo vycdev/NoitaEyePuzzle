@@ -1,3 +1,23 @@
+<!-- Step 2073 daily entry -->
+
+## Daily summary on November 29, 2026 UTC for step 2073
+
+We tested practice puzzles where a space and one other letter moved the cards.
+The original reader decoded 0 of 4 practice sheets.
+The new reader matched every letter on 2 of 8 two-mover sheets.
+It read 2 of 2 single-mover checks.
+The fresh test stayed closed and we left the original puzzle alone.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2073 / 1 | The exact deck is enough for a reader to discover a second moving letter and both hidden rows. | Two-language synthetic baseline and blind pilot at zero known letters. | **UNCLEAR.** Baseline 0/4 reads. Pilot 2/8 exact, 2/8 equivalent-grade, single-mover controls 2/2. P17 stayed closed. No fresh plants or controls were drawn. [Report](TWOMOVER_20261129.md) |
+
+| Date | Step | Reader and family | Supplied | Known letters | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-29 | 2073 | tm2073-v1, Separator with space and one further moving letter, widths 8–16 and 4–12 | Nine glyph bodies, exact deck, unit advance, and two archived language tables | 0 | Baseline 0/4 reads. Pilot 2/8 exact, 2/8 equivalent-grade, single-mover controls 2/2. P17 stayed closed. No fresh plants or controls were drawn. [Tracked row](../results/twomover_2073_20261129/TRACKED_ROW.json) | 600 baseline / 900 pilot / 1,800 P17 CPU s per sheet, two workers |
+
+<!-- End step 2073 daily entry -->
+
 <!-- Step 2072 daily entry -->
 
 ## Daily summary on November 29, 2026 UTC for step 2072
@@ -40579,3 +40599,48 @@ With the right deck, the scout recovered all four moves, and scout-seeded descen
 | --- | --- | --- | --- |
 | 2065 / 1 / supplied-deck scout | The co2012-v1 size schedule can recover a withheld move at widths 10–14 with the true deck and space site supplied. | Hash-matched rebuilds, one known-key round trip, one archived distance-four read and four true-deck scouts capped at 400 CPU s each. | **POSITIVE CONTROL.** Four exact moves in 1,256.594 CPU s. Both replay checks recovered 1,027/1,027 characters and re-encrypted nine bodies each. [Report](SCOUTDESCENT_20261129.md) |
 | 2065 / 1 / scout-seeded joint descent | A fixed-budget scout with eight unmarked wrong cards supplies a move close enough for joint exact-score descent. | Eight bilingual development sheets and four frozen fresh P9 sheets, zero letters, move and width withheld, supplied space site, 900 CPU s per case. | **UNCLEAR for transfer.** Pilot 5/8 reads in 2,056.059 CPU s and report-only four-card comparison 1/2 in 813.890 CPU s. P9 1/4 in 1,258.028 CPU s including controls. Positive passed with zero edits, and all three nulls stayed keyless. Fresh misses were one opening refusal, one distant seed and one in-basin stall. [Report](SCOUTDESCENT_20261129.md) |
+
+
+<!-- Folded in step 2073 · notes/pending/step2069_IDEAS_ROWS.md · 6b17f4827544da85c80a249f0e87c839c9fdca5b77f5b359a1cec2e268490835 -->
+
+# Step 2069 · Tier 1 handoff
+
+Growing the forced-replay horizon from early reads left 77–81 deck cards wrong at handoff and produced no reads from random starts, so the fresh gate stayed closed. On two fresh 24-card scrambles, the withheld-site check found the planted site as the sole zero-score winner and reproduced both full practice texts.
+
+| Step / tier | Question | Check | Result |
+| --- | --- | --- | --- |
+| 2069 / 1 / replay check | Does truncated forced replay preserve the puzzle score? | Rebuild 2046 and br2061-v1, check 570 archived decks, 24 toys and four full-size development sheets against full or independent physical replay. | **PASS.** Both frozen build hashes match. Truncated scores are nondecreasing in the horizon, with zero on every planted prefix. [Receipts](../results/horizondescent_2069_20261129/STAGE0.json) |
+| 2069 / 1 / curriculum | Can early clocks seed br2061-v1 from uniform decks with the move and site supplied? | Eight paired starts, 600 CPU s per arm. Check touched reset slots at zero score and compare against full-message K. | **FAIL.** Neither arm read any sheet. 0/8 handoffs qualified. At clock 24 five zero-score decks had 0–3 of 59–61 touched positions correct. At 48 none reached zero. P13 and controls gated off. [Report](HORIZONDESCENT_20261129.md) |
+| 2069 / 1 / site | Can frozen K identify the space site from a fresh 24-card scramble with the move supplied? | Two fresh sheets. Consider all 83 sites per sheet and try each legal site at 10.7 CPU s. | **REPORT ONLY.** Sites 7 and 45 are unique zero-score winners. Both decks exact and both reads 1,027/1,027. [Receipts](../results/horizondescent_2069_20261129/STAGE3.json) |
+
+| Date | Step | Solver and family version | Known letters | Result | Budget |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-11-29 | 2069 | hd2069-v1 and br2061-v1 K, Separator16 family | 0 | Pilot failed, P13 closed, two exact report-only site reads | Two workers. Pilot 9,600.060 CPU s, site 1,756.189 CPU s, 12,600 measured awake s cap. |
+
+
+<!-- Folded in step 2073 · notes/pending/step2070_IDEAS_ROWS.md · cd153b337f3924306e0090ad2d4773287712a845439056a0a4ec5174057fd3db -->
+
+# Step 2070 Tier 1 rows
+
+The scout got past all three old refusals, and the loop read two of eight practice sheets compared with five in step 2065. Repair usually made the deck less accurate, so the fresh gate stayed closed.
+
+| Date | Step | Hypothesis | Expected observation | Test | Result |
+| --- | ---: | --- | --- | --- | --- |
+| 2026-11-29 | 2070 | Exact-score swaps at opening conflicts let the move scout feed a useful seed into fixed-move deck repair. | At least six reads and at most one refusal on the eight archived pilot packets. | Run the tolerant co2012 scout, frozen br2061 repair, re-scout and bounded em2064 refinement with zero known letters. | NOTHING for the pilot gate. Two exact reads and zero refusals in 10,322.037 CPU s versus five reads and three refusals in step 2065. Four misses ended with the exact move and a wrong deck. [Report](SCOUTREPAIR_20261129.md) |
+| 2026-11-29 | 2070 | Holding an already nearby move fixed can preserve a good deck through repair on the retained EN2 stall. | Deck errors fall from eight and the next scout completes a replay. | Report only from the three P9 EN2 moves at distances 6, 5 and 3. | NOTHING within this budget. The repaired decks had 45, 39 and 38 wrong cards. Final scores were 334, 316 and 280 in 2,707.557 CPU s total. [Receipt](../results/scoutrepair_2070_20261129/EN2.json) |
+
+
+<!-- Folded in step 2073 · notes/pending/step2074_IDEAS_ROWS.md · 991ada009ea20ba28bfee7714ad28c51024cdbc82026f0273f342eb869e660c3 -->
+
+# Step 2074 · Tier 1 handoff
+
+One Finnish practice sheet read all nine messages exactly on its first set of short descents. Only one of four sheets met the agreement rule, so the baseline comparison, site screen, fresh gate and longer trajectories stayed closed.
+
+| Step / tier | Question | Check | Result |
+| --- | --- | --- | --- |
+| 2074 / 1 / replay checks | Does the consensus wrapper preserve the frozen deck repair in single-run mode? | Rebuild the step 2046 score and br2061-v1. Two known-key round trips and two archived K runs with one finisher and no restarts. | **PASS.** Both hashes match, both known decks score zero and recover 1,027/1,027, both archived outputs match after masking CPU fields. No exact repeat in the ledger review. [Receipt](../results/consensusrepair_2074_20261129/STAGE0.json) |
+| 2074 / 1 / consensus agreement | Does agreement across short runs identify correct cards on 48-card scrambles with the move and site supplied? | Four archived development sheets, four 15 CPU s K slices per sheet. Compare agreement among the top three finishers with disagreeing slots. Require at least 85% correct and a 15-point gap on 3/4. | **STOP, 1/4.** Agreed 24/28, 39/49, 83/83, 26/51, versus disagreement 28/55, 14/34, empty, 2/32. The third practice sheet read exactly before any restart. The stop closed 1b, 1c, P18 and Stage 3. [Report](CONSENSUSREPAIR_20261129.md) |
+
+| Date | Step | Solver and family version | Known letters | Result | Budget |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-11-29 | 2074 | cr2074-v1 with br2061-v1 K, Separator16 | 0 | 1/4 agreement passes, 1/4 exact nine-body practice reads, no fresh gate | 204.481 pilot CPU s, 22.880 CPU s for successful preflight, two workers |

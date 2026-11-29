@@ -1,0 +1,45 @@
+{
+  "awake_limit_s": 12600,
+  "baseline": {
+    "cpu_s": 2400.000734,
+    "reads": 0,
+    "tested": 4
+  },
+  "budget_cpu_s": {
+    "baseline": 600,
+    "p17": 1800,
+    "pilot": 900
+  },
+  "date": "2026-11-29",
+  "family": "Separator with space and one further moving letter, widths 8\u201316 and 4\u201312",
+  "known_letters": 0,
+  "next": "Test a reader that tries both mover-role assignments before enforcing row sizes, on fresh two-mover sheets with zero known letters and the exact deck supplied.",
+  "p17": {
+    "cpu_s": 0,
+    "nulls": 0,
+    "nulls_keyless": 0,
+    "reads": 0,
+    "separator_controls": 0,
+    "separator_reads": 0,
+    "status": "GATED",
+    "tested": 0
+  },
+  "pilot": {
+    "cpu_s": 6058.943629,
+    "exact": 2,
+    "named_witnesses": 2,
+    "partial_mover_sites": 8,
+    "reads": 2,
+    "separator_controls": 2,
+    "separator_reads": 2,
+    "tested": 8,
+    "wrong_mover_names": 0,
+    "wrong_partial_mover_sites": 5
+  },
+  "result": "Baseline 0/4 reads. Pilot 2/8 exact, 2/8 equivalent-grade, single-mover controls 2/2. P17 stayed closed. No fresh plants or controls were drawn.",
+  "solver": "tm2073-v1",
+  "step": 2073,
+  "supplied": "Nine glyph bodies, exact deck, unit advance, and two archived language tables",
+  "total_search_cpu_s": 8458.944363,
+  "workers": 2
+}

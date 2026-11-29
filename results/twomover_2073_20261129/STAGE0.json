@@ -1,0 +1,171 @@
+{
+  "archive": {
+    "original_seal": {
+      "bytes": 3280,
+      "path": "results/readerreach_2056_20261129/generated/stage2/solver/case-12.in",
+      "sha256": "83aa4c1bd61b33cb18f77f6256f78773c3af35e7020db3d5de02c47cd65d57c1"
+    },
+    "result": {
+      "accepted": 6051368,
+      "awake_cap": false,
+      "candidate_space_size": 16,
+      "correct_chars": 1027,
+      "coverage": 1027,
+      "coverage_by_size": {
+        "16": 1027
+      },
+      "cpu_s": 44.741155,
+      "epochs": 2,
+      "equivalent_differences": [],
+      "evaluations": 10688083,
+      "exact": true,
+      "exact_evaluations": 1,
+      "legal_keys": 7,
+      "prelude_spaces": [
+        64,
+        49,
+        34,
+        29,
+        24
+      ],
+      "proposals": 12987776,
+      "read": true,
+      "replayed_bodies": 9
+    },
+    "run": {
+      "cpu_s": 44.741155,
+      "log": {
+        "bytes": 184,
+        "path": "results/twomover_2073_20261129/generated/ARCHIVED/16-en-1.log",
+        "sha256": "fb31e4a828cf9f1e6a8ded55944b40183bce6cf11f5a054d9db2aefe7545c443"
+      },
+      "output": {
+        "bytes": 5018,
+        "path": "results/twomover_2073_20261129/generated/ARCHIVED/16-en-1.out",
+        "sha256": "907f0899112add68459fa1e1da1487b83dd2b808de68ae01deb243e298d611ad"
+      },
+      "recovered_after": "Completed native run. Receipt field collision fixed."
+    },
+    "tag": "16-en-1"
+  },
+  "audited_bodies": 18,
+  "awake_s": 209.97,
+  "binary": {
+    "bytes": 93224,
+    "path": "results/twomover_2073_20261129/generated/co2012-v1",
+    "sha256": "7b36d03439c48808b11af53a7f98b6c2205bc614b5e69f485c021bcb5a77e5eb"
+  },
+  "books": {
+    "G-EN1": {
+      "file": {
+        "bytes": 1070329,
+        "path": "results/windowmove_2068_20261129/generated/books/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      "id": 1260,
+      "lex_limit": 12
+    },
+    "G-EN2": {
+      "file": {
+        "bytes": 1033801,
+        "path": "results/windowmove_2068_20261129/generated/books/pg1400.txt",
+        "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+      },
+      "id": 1400,
+      "lex_limit": 12
+    },
+    "G-FI1": {
+      "file": {
+        "bytes": 432088,
+        "path": "results/windowmove_2068_20261129/generated/books/pg65928.txt",
+        "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+      },
+      "id": 65928,
+      "lex_limit": 16
+    },
+    "G-FI2": {
+      "file": {
+        "bytes": 123345,
+        "path": "results/windowmove_2068_20261129/generated/books/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      },
+      "id": 71242,
+      "lex_limit": 16
+    }
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "duplicate": false,
+  "ledger_hit_lines": [
+    88,
+    409,
+    3242,
+    3330,
+    34338,
+    39997,
+    40010,
+    40147,
+    40506
+  ],
+  "map_hits": [],
+  "models": [
+    {
+      "bytes": 2370924,
+      "path": "results/sitescreen_2066_20261129/generated/en.lm",
+      "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+    },
+    {
+      "bytes": 2370924,
+      "path": "results/sitescreen_2066_20261129/generated/fi.lm",
+      "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+    }
+  ],
+  "new_known_key_audits": {
+    "G-EN1": {
+      "answer_sha256": "2bc2a5c50531e2955554a96d82e2da7b7ece5c5297bacbdda4456c4bf0b94926",
+      "book": 1260,
+      "eligible_count": 15,
+      "fires": [
+        199,
+        71
+      ],
+      "glyph_sha256": "82d3ba2acf42f23bcb18df8ffdd1ae9b03dc57af28c5a67e8a3969f045a9e695",
+      "move_draws": [
+        1,
+        1
+      ],
+      "movers": [
+        26,
+        13
+      ],
+      "sizes": [
+        14,
+        5
+      ]
+    },
+    "G-FI1": {
+      "answer_sha256": "f2a6432907914e1029cbebb346d582d1cc1d5ef06bcafec0abc2ea4719afdf0c",
+      "book": 65928,
+      "eligible_count": 13,
+      "fires": [
+        164,
+        46
+      ],
+      "glyph_sha256": "500bd22d0ec481a85f2a24df83f706785fc9b708038834e479a40e8fcb2f2774",
+      "move_draws": [
+        2,
+        1
+      ],
+      "movers": [
+        26,
+        18
+      ],
+      "sizes": [
+        15,
+        6
+      ]
+    }
+  },
+  "prior_assessment": "1897 and 1899 are shared-row counts and diagnostics. 2012, 2056 and 2066 are one-mover readers or audits.",
+  "status": "PASS",
+  "utc": "2026-11-29T07:08:41.970+00:00"
+}
