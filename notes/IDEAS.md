@@ -1,3 +1,23 @@
+<!-- Step 2097 daily entry -->
+
+## Daily summary on November 29, 2026 UTC for step 2097
+
+We tested whether short openings can recover practice messages when the number of moved cards is unknown.
+The reader recovered 2 of two archived sheets when given the number of moved cards.
+The short check left a median of 7 possible sizes on the practice sheets.
+The longer search recovered 3 of four practice sheets, and the controls produced no key.
+The original puzzle stayed untouched, and the next test depends on these practice results.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2097 / 1 | A 30-cell Separator crib can be read with the move size withheld across 8–16 cards. | Check the true-size reader first, then profile wrong sizes and test a bounded portfolio if the baseline qualifies. | **PRACTICE PASS.** True-size baseline 2/2 reads (EN1 size 15 key and EN2 size 10 key). The short screen proved 0 true sizes keyless. Median surviving sizes 7.0. Range filter refuted 40/40 recorded-bank cribs. Portfolio 3/4 reads, 3 exact, 4 sheets attempted. Matched controls attempted 3/3 with 0 keys. P31 gated awake. [Report](SIZEFREECRIB_20261129.md) |
+
+| Date | Step | Reader | Setting | Cells per body | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2097 | js2005-v1 and sp2097-v1 | Move size withheld, 8–16 cards | 30 | True-size baseline 2/2 reads (EN1 size 15 key and EN2 size 10 key). The short screen proved 0 true sizes keyless. Median surviving sizes 7.0. Range filter refuted 40/40 recorded-bank cribs. Portfolio 3/4 reads, 3 exact, 4 sheets attempted. Matched controls attempted 3/3 with 0 keys. P31 gated awake. | 1,800 CPU s per baseline case, 30 per size screen, 2,400 per portfolio sheet, one worker, 11,718.99 worker CPU s consumed. [Tracked row](../results/sizefreecrib_2097_20261129/TRACKED_ROW.json) |
+
+<!-- End step 2097 daily entry -->
+
 <!-- Step 2093 daily entry -->
 
 ## Daily summary on November 29, 2026 UTC for step 2093
@@ -40924,3 +40944,34 @@ P26 passed with three certified practice reads and three keyless controls. On ex
 | 2092-P26 | Complete the frozen 2087 random-deck control | 3/4 certified plants. W4, glyph-shuffle and random-deck controls keyless at 386, 397 and 372. Rerun 1,798.009 CPU s. | PASS (synthetic) | results/secondmove_2092_20261129/P26.json |
 | 2092-M2 | Space-only conflicts seed the withheld move and beat both controls by three sheets | 7/8 certified reads at 519.712 CPU s. Random 5/8 at 168.944 CPU s. True-width random 7/8 at 152.249 CPU s. Residual seed median three edits. | FAIL (comparative bar) | results/secondmove_2092_20261129/STAGE1.json |
 | 2092-P27 | Joint repair of 24 scrambled cards and a withheld second move | Pilot and P27 stayed closed after the Stage 1 margin of +2 and 0. | NOT RUN | results/secondmove_2092_20261129/DOWNSTREAM.json |
+
+
+<!-- Folded in step 2097 · notes/pending/step2095_IDEAS_ROWS.md · 497056c098935167922923891a1ce8707c8ed23de32914db4ba4fca5699b41f8 -->
+
+# Step 2095 · Tier 1 rows
+
+The old reader favored rows that moved too many cards and gave coverage credit to hundreds of cells at the wrong sites. With the 12-card cap and a 900 CPU-second budget, it read three of the four original misses, and the fresh batch passed.
+
+| Step / tier | Hypothesis and expected observation | Test | Outcome |
+| --- | --- | --- | --- |
+| 2095 / 1 / intake | The archived reader and coverage can be reproduced. | Rebuild both pinned binaries, replay a fresh known key, and test the archived success and misses. | **PASS.** Nine fresh bodies re-encrypted exactly. Archived English success repeated at 1,027 and Finnish miss at 682. Five search replays gave 2/4 EN and 0/1 FI reads. [Intake](../results/readfix_2095_20261129/STAGE0.json) |
+| 2095 / 1 / diagnosis | Over-limit extra rows can win the bank score ahead of legal keys. | Audit four planted paths, first divergences, over-width proposal counts and one doubled-budget replay. | **PASS.** Four legal truths and four over-width winners. The winners diverged by cell 4–8, with 452–504 wrong-site cells credited. The 600 CPU-second replay gave 664 cells and no key. [Diagnosis](../results/readfix_2095_20261129/STAGE1.json) |
+| 2095 / 1 / opened pilot | Enforce the 12-card maximum before scoring and qualify at 15/16. | Freeze rf2095-v1 and run sixteen opened sheets and four controls with both sites supplied. | **PASS.** 15/16 certified, 7/8 EN and 8/8 FI, 10 exact. All earlier reads retained. Zero keys in two shuffled sheets and two wrong decks. [Pilot](../results/readfix_2095_20261129/STAGE2.json) |
+| 2095 / 1 / confirmation | The frozen cap reads at least seven of eight fresh sheets. | Four new English and four new Finnish synthetic sheets. | **PASS.** PASS, 8/8 certified (4/4 EN, 4/4 FI), 6 exact. Optional race closed. [Confirmation](../results/readfix_2095_20261129/STAGE3.json) |
+
+| Date | Step | Solver | Family and supplied inputs | Known letters | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-29 | 2095 | rf2095-v1 | Separator two-mover, exact deck, advance and both sites | 0 | Opened 15/16, 10 exact, controls 0/4 keys. Fresh PASS, 8/8 certified (4/4 EN, 4/4 FI), 6 exact. | 900 CPU s per pilot or fresh case, one worker, 10,800 awake s total. [Tracked row](../results/readfix_2095_20261129/TRACKED_ROW.json) |
+
+
+<!-- Folded in step 2097 · notes/pending/step2096_IDEAS_ROWS.md · 70035c32c25bb96679df894305d0d5b5e0a58702cb6508605f3e900d4ff45ad7 -->
+
+# Step 2096 · Tier 1 rows
+
+Growing and shrinking the second move fixed the archived Finnish stall on its exact deck. With 24 scrambled cards, the new solver certified 3 of 8 completed synthetic sheets and P30 was closed.
+
+| ID | Hypothesis / expected observation | Test / numerical result | Tier 1 outcome | Receipt |
+| --- | --- | --- | --- | --- |
+| 2096-WIDTH | Exact grow and shrink moves can escape an undersized move. | 24 toy checks and 432 verified neighbors. P-FI2 score 359 to 0 in 0.300 CPU s. | PASS (synthetic) | results/jointmove_2096_20261129/ARCHIVED_P_FI2.json |
+| 2096-JOINT | Alternate move and deck descent with the second move and size hidden at 24 scrambled cards. | Joint 3/8 completed (1 exact, 3 score zero), fixed random move 0/7 completed (0 exact, 0 score zero), baseline 8/8 with 0 replacements. | BAR MISSED | results/jointmove_2096_20261129/STAGE1.json |
+| 2096-P30 | Read at least three sealed sheets with matched controls keyless. | Closed. The joint arm missed the five-read bar. | CLOSED | results/jointmove_2096_20261129/P30.json |

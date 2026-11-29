@@ -1,0 +1,118 @@
+{
+  "awake_s": 509.092,
+  "backend": {
+    "bytes": 5172976,
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+    "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+  },
+  "builds": [
+    {
+      "bytes": 33952,
+      "path": "results/sizefreecrib_2097_20261129/generated/build/js2005-v1",
+      "sha256": "d5b65bc226b829f73db5bf2de39032948d548617d68f58a7c1ca534eaedf15e7"
+    },
+    {
+      "bytes": 33488,
+      "path": "results/sizefreecrib_2097_20261129/generated/build/mf1956_vm.dylib",
+      "sha256": "e0f8fd8085e505743ab36641ad6ba5b20372a1efbcbbc130df9f74984253c1e0"
+    }
+  ],
+  "comparison": "Terminal decision, key presence and replay count. Warm-stage timings vary.",
+  "comparison_recovery": "An initial assertion included warm-stage timing. The completed worker receipt was used to confirm the required decision without launching a new call.",
+  "free_bytes": 76185600000,
+  "historical_cpu_s": 425.345488,
+  "identical_normalized_decision": true,
+  "log_matches": true,
+  "remaining_awake_s": 13890.908,
+  "row": {
+    "awake_s": 422.853146,
+    "build_cpu_seconds": 6.679667,
+    "cap_cpu_s": 1800,
+    "code": 0,
+    "cpu_s": 395.404661,
+    "first_key_cpu_seconds": null,
+    "free_before": 76185600000,
+    "input": {
+      "bytes": 13003,
+      "path": "results/sizefreecrib_2097_20261129/generated/replay/EN1/input.json",
+      "sha256": "123c2b554bdac31ca38b37803dec133e0562ca35cd83ca8c1f963e162c3dd648"
+    },
+    "key": false,
+    "progress": {
+      "absent_letters": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "active_horizon": 136,
+      "cells": 918,
+      "clauses": 6433271,
+      "crib_move_pairs": 6699,
+      "cumulative_reader_order": {
+        "clauses": 1218,
+        "variables": 324
+      },
+      "engine": "js2005-v1",
+      "grounded_optional_arc_cells": 218361,
+      "grounded_optional_arcs": 6617,
+      "known_cells": 161,
+      "known_space_edges": 33,
+      "reader_domains": [
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        1
+      ],
+      "transitions": 781,
+      "variables": 623180,
+      "warm_horizons": [
+        {
+          "cpu_seconds": 40.293122,
+          "horizon": 30,
+          "status": "PREFIX_CAP"
+        },
+        {
+          "cpu_seconds": 40.140004,
+          "horizon": 42,
+          "status": "PREFIX_CAP"
+        },
+        {
+          "cpu_seconds": 40.112058,
+          "horizon": 62,
+          "status": "PREFIX_CAP"
+        }
+      ]
+    },
+    "reencrypted_bodies": 0,
+    "search_cpu_seconds": 386.224897,
+    "status": "KEYLESS",
+    "tag": "EN1"
+  },
+  "source_pins": 46,
+  "status": "PASS",
+  "utc": "2026-11-29T17:11:23.092+00:00"
+}

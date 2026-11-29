@@ -1,0 +1,131 @@
+{
+  "books": {
+    "D1": {
+      "catalog": "https://www.gutenberg.org/ebooks/79804",
+      "file": {
+        "bytes": 471650,
+        "path": "results/sizefreecrib_2097_20261129/generated/books/pg79804.txt",
+        "sha256": "70503be2d69a5b08f179a0c5074d99b5d214f3351c5f827f2be500cd0e9547c2"
+      },
+      "id": 79804,
+      "language": "EN",
+      "lex_limit": 12,
+      "url": "https://mirrors.xmission.com/gutenberg/7/9/8/0/79804/79804-0.txt"
+    },
+    "D2": {
+      "catalog": "https://www.gutenberg.org/ebooks/79524",
+      "file": {
+        "bytes": 224959,
+        "path": "results/sizefreecrib_2097_20261129/generated/books/pg79524.txt",
+        "sha256": "a38cbb21a384675d3873f49d442f2567cb0a7b58241587906716142b9f8c4eea"
+      },
+      "id": 79524,
+      "language": "FI",
+      "lex_limit": 16,
+      "url": "https://mirrors.xmission.com/gutenberg/7/9/5/2/79524/79524-0.txt"
+    },
+    "D3": {
+      "catalog": "https://www.gutenberg.org/ebooks/79855",
+      "file": {
+        "bytes": 423943,
+        "path": "results/sizefreecrib_2097_20261129/generated/books/pg79855.txt",
+        "sha256": "2e97ac920ef550a1a097ca83624e860710878abc266caf66fd3e02011a82b4bf"
+      },
+      "id": 79855,
+      "language": "EN",
+      "lex_limit": 12,
+      "url": "https://mirrors.xmission.com/gutenberg/7/9/8/5/79855/79855-0.txt"
+    },
+    "D4": {
+      "catalog": "https://www.gutenberg.org/ebooks/79287",
+      "file": {
+        "bytes": 219931,
+        "path": "results/sizefreecrib_2097_20261129/generated/books/pg79287.txt",
+        "sha256": "7ad595ef1f0133ef6893fac22321a161352f806781ae31d9313b7dfe8e0c6939"
+      },
+      "id": 79287,
+      "language": "FI",
+      "lex_limit": 16,
+      "url": "https://mirrors.xmission.com/gutenberg/7/9/2/8/79287/79287-0.txt"
+    }
+  },
+  "control_order": [
+    "full-shuffle",
+    "tree-shuffle",
+    "near"
+  ],
+  "dev_order": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "draw_rule": "Two English and two Finnish books in the declared order. Draw four independent uniform sizes from 8\u201316. Reject the tuple unless it includes 16. No outcome selection.",
+  "holdout_sources": [
+    {
+      "bytes": 6247,
+      "path": "results/cribdrag_2089_20261129/PILOT_PLAN.json",
+      "sha256": "58413e122181e52d37e9d52b8a6d3bec4764601d22c012d88ac698a2e652f0ac"
+    },
+    {
+      "bytes": 44344,
+      "path": "results/panel30_2020_20261128/FREEZE.json",
+      "sha256": "f97ca2ea3ab7145a15558ea1f77fa27841cb485f506a117c4fa3021a068f96f1"
+    },
+    {
+      "bytes": 17670,
+      "path": "results/seedjoin_1999_20261128/FREEZE.json",
+      "sha256": "02ddacadb642b54c43690403a1d03e375181fd9d6d627bdcd4373705dc81ee0b"
+    },
+    {
+      "bytes": 10669,
+      "path": "results/joinlow_1966_20261128/FREEZE.json",
+      "sha256": "78e5545634e55ab05eb2b6be21ce114891cbf1e96bc165648e34ec8df2476109"
+    },
+    {
+      "bytes": 13691,
+      "path": "results/symbreak_2005_20261128/FREEZE.json",
+      "sha256": "e790d9b8de497dad7748d700643feb82b3d01cc2cc0994b4ad88d4c1668605a9"
+    },
+    {
+      "bytes": 10286,
+      "path": "results/windowmove_2068_20261129/INTAKE_BUILD.json",
+      "sha256": "a883021f13c25c34c4f34a82bb1d93384873655294f183fbfcf7feafa32d5588"
+    }
+  ],
+  "portfolio_cap": 2400,
+  "portfolio_order": "Ascending numerical sizes per round, skipping proved keyless arms.",
+  "portfolio_slice": "Resume durable rounds using mr1995-v1. Restart a capped arm with 60, 120, 240, 480, ... CPU seconds before clipping to the remaining case budget. Keep all nine arms if price fails.",
+  "previous_sheets": {
+    "EN1": {
+      "bytes": 13003,
+      "path": "results/cribshortlist_2093_20261129/generated/stage2_true/e4152015d1fd6bf66e07/input.json",
+      "sha256": "123c2b554bdac31ca38b37803dec133e0562ca35cd83ca8c1f963e162c3dd648"
+    },
+    "EN2": {
+      "bytes": 13004,
+      "path": "results/cribshortlist_2093_20261129/generated/stage2_true/8e81cda48b5dcb2b85f9/input.json",
+      "sha256": "6b34c60b61b738fc80fa89e995a0f1eb31e68d6e8a792ce2425032a8ffb48340"
+    }
+  },
+  "range": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "root": "1d05b41999c903c87cb5e587615b26a8",
+  "screen_cap": 30,
+  "soundness": "Zero true sizes proved keyless.",
+  "status": "FROZEN_BEFORE_DRAWS",
+  "stop_after_true_misses": 2,
+  "survivor_median_max": 4,
+  "wrong_bank": "First 20 archived recorded-bank cribs in saved step 2089 order for each of EN1 and EN2, excluding any true crib.",
+  "wrong_bank_count": 40,
+  "wrong_bank_min_refuted": 36
+}

@@ -1,0 +1,216 @@
+{
+  "attempted": 2,
+  "awake_s": 1060.914,
+  "cap_cpu_s": 1800,
+  "cases": [
+    {
+      "accuracy": 1.0,
+      "build_cpu_seconds": 6.816072,
+      "cap_cpu_s": 1800,
+      "code": null,
+      "correct": 1027,
+      "cpu_basis": "Worker process CPU at first key. Reaped total unavailable after the controller stopped during grading.",
+      "cpu_s": 299.478132,
+      "difference_positions": [],
+      "first_key_cpu_seconds": 299.478132,
+      "input": {
+        "bytes": 13003,
+        "path": "results/sizefreecrib_2097_20261129/generated/baseline/EN1/input.json",
+        "sha256": "6c0d4ba4843d9dece6156eb40f972b9c8d4b85415d6aa962568749d408f9f96e"
+      },
+      "key": true,
+      "kind": "true",
+      "planted_width": 15,
+      "progress": {
+        "absent_letters": [
+          22,
+          23,
+          24,
+          25
+        ],
+        "active_horizon": 136,
+        "cells": 918,
+        "clauses": 6542169,
+        "crib_move_pairs": 6699,
+        "cumulative_reader_order": {
+          "clauses": 1218,
+          "variables": 324
+        },
+        "engine": "js2005-v1",
+        "grounded_optional_arc_cells": 226154,
+        "grounded_optional_arcs": 6617,
+        "known_cells": 161,
+        "known_space_edges": 33,
+        "reader_domains": [
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          1
+        ],
+        "transitions": 781,
+        "variables": 623078,
+        "warm_horizons": [
+          {
+            "cpu_seconds": 40.876995,
+            "horizon": 30,
+            "status": "PREFIX_CAP"
+          },
+          {
+            "cpu_seconds": 41.06939,
+            "horizon": 42,
+            "status": "PREFIX_CAP"
+          },
+          {
+            "cpu_seconds": 41.232784,
+            "horizon": 62,
+            "status": "PREFIX_CAP"
+          }
+        ]
+      },
+      "read": true,
+      "recovery": "Recovered completed solver output after adding missing empty edit metadata.",
+      "reencrypted_bodies": 9,
+      "search_cpu_seconds": 290.369179,
+      "selected": {
+        "bytes": 12009,
+        "path": "results/sizefreecrib_2097_20261129/generated/baseline/EN1/certified_key.json",
+        "sha256": "e18b43c9cbf673de3e719e1f5d450098e80af8949b67e59d92313a5930bcecb6"
+      },
+      "sheet": "EN1",
+      "status": "KEY",
+      "tag": "EN1",
+      "target": "plant"
+    },
+    {
+      "accuracy": 1.0,
+      "awake_s": 120.381576,
+      "build_cpu_seconds": 6.723617,
+      "cap_cpu_s": 1800,
+      "code": 0,
+      "correct": 1027,
+      "cpu_s": 111.143388,
+      "difference_positions": [],
+      "first_key_cpu_seconds": 110.940898,
+      "free_before": 76185600000,
+      "input": {
+        "bytes": 13004,
+        "path": "results/sizefreecrib_2097_20261129/generated/baseline/EN2/input.json",
+        "sha256": "8e6f5b29d57a545b5f5694b858f4fbcdb4b95e6584dc581f8eba9f82ea5f55eb"
+      },
+      "key": true,
+      "kind": "true",
+      "planted_width": 10,
+      "progress": {
+        "absent_letters": [
+          22,
+          23,
+          24,
+          25
+        ],
+        "active_horizon": 136,
+        "cells": 918,
+        "clauses": 6401058,
+        "crib_move_pairs": 6856,
+        "cumulative_reader_order": {
+          "clauses": 1206,
+          "variables": 320
+        },
+        "engine": "js2005-v1",
+        "grounded_optional_arc_cells": 206791,
+        "grounded_optional_arcs": 6774,
+        "known_cells": 161,
+        "known_space_edges": 30,
+        "reader_domains": [
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          1,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          1
+        ],
+        "transitions": 778,
+        "variables": 626423,
+        "warm_horizons": [
+          {
+            "cpu_seconds": 40.965846,
+            "horizon": 30,
+            "status": "PREFIX_CAP"
+          },
+          {
+            "cpu_seconds": 9.731664,
+            "horizon": 42,
+            "status": "PREFIX_KEY"
+          },
+          {
+            "cpu_seconds": 19.591834,
+            "horizon": 62,
+            "status": "PREFIX_KEY"
+          }
+        ]
+      },
+      "read": true,
+      "reencrypted_bodies": 9,
+      "search_cpu_seconds": 101.968024,
+      "selected": {
+        "bytes": 12008,
+        "path": "results/sizefreecrib_2097_20261129/generated/baseline/EN2/certified_key.json",
+        "sha256": "eda0c328f3de4f21b670b3a2806e666ac43411feeed75195de7924de6402d09e"
+      },
+      "sheet": "EN2",
+      "status": "KEY",
+      "tag": "EN2",
+      "target": "plant"
+    }
+  ],
+  "cpu_s": 410.62152000000003,
+  "free_bytes": 76185600000,
+  "planned": 2,
+  "reads": 2,
+  "remaining_awake_s": 13339.086,
+  "status": "PASS",
+  "utc": "2026-11-29T17:20:34.916+00:00"
+}

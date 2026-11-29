@@ -1,0 +1,47 @@
+{
+  "ascending_sizes": true,
+  "budget": "2,400 CPU seconds including the recorded screening CPU. Reserve one second for CPU-limit delivery and debit actual CPU for each call.",
+  "conditional_controls": [
+    "full-shuffle",
+    "tree-shuffle",
+    "near"
+  ],
+  "dev_order": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "orders": "Ascending fixed sizes in each round. Start with surviving sizes if the price rule passes, otherwise start with all nine. Drop proved-keyless arms from further rounds.",
+  "profile": {
+    "bytes": 61254,
+    "path": "results/sizefreecrib_2097_20261129/STAGE1.json",
+    "sha256": "f3b0ee14c78c0a7407018a7a17f477de47ef69ec902c87fc759be6dd366623ea"
+  },
+  "scoring": "At least three of four true reads, each >=1007/1027 with a legal nine-body replay. Any shuffle key or a near-miss key below the read threshold fails the pilot.",
+  "slices": "mr1995-v1 durable round order. Cold-start each capped arm at 60, 120, 240, 480 and successively doubled CPU ceilings until clipped by the total cap.",
+  "sources": [
+    {
+      "bytes": 16750,
+      "path": "scripts/sf2097_stages.py",
+      "sha256": "92d7cfc79f263c7761f9079b621a8bae2175fb1696b3495e21b46ad5430bd9fb"
+    },
+    {
+      "bytes": 6772,
+      "path": "scripts/sf2097_cases.py",
+      "sha256": "1a01a6b1bfc81fc5b22a3548fd28d3cad5aaafaa25ad2aee2d1827f8519eb4b6"
+    },
+    {
+      "bytes": 9955,
+      "path": "scripts/sf2097_search.py",
+      "sha256": "608d0d587db8c270d797e9f043bfc19bc75ab52a148f1ce2b273b36e9e15d648"
+    },
+    {
+      "bytes": 9283,
+      "path": "scripts/wf1995_portfolio.py",
+      "sha256": "395441906375de3c43a6f56940976a5a23dfb9447546f91d7a1521cb23d3fb19"
+    }
+  ],
+  "stop": "Choose the first key that re-encrypts all bodies. Stop after two failed true cribs.",
+  "use_refutation": false
+}
