@@ -1,0 +1,120 @@
+{
+  "awake_s": 372.964,
+  "cap": "600 process CPU seconds total. Prefixes get at most a third. If that cap is reached, hand off the current deck and record the last horizon. Ranking and naming count against the cap.",
+  "comparison_fields": [
+    "exact_read",
+    "final <=32 wrong",
+    "median paired wrong-card reduction"
+  ],
+  "decision": "Require at least 4/8 curriculum handoffs at <=32 wrong positions or an exact read. Compare final exact-read counts first, final <=32-wrong counts second, then the median paired reduction in final wrong positions; require a strict improvement. No retry or tuning.",
+  "exact": "All 1027 glyphs re-encrypt under a legal key and at least 1007 planted characters agree. Also report strictly identical named text.",
+  "floor": "Zero or at least 96 completed kick-descent sweeps without strict improvement. Check the floor between finished kick descents. Reset the count on a strict improvement.",
+  "full": 136,
+  "matched": "Run unmodified br2061-v1 K with identical initial deck and kick seed for each pair.",
+  "scoring": "Fixed separator and move, shared bank, truncate each body independently. Use the same prefix for conflict rank and single-swap tie-breaking.",
+  "seeds": {
+    "method": "First eight SHA-256 bytes, little-endian, slash-separated labels.",
+    "namespace": "step-2069/2026-11-29/hd2069-v1",
+    "pilot": [
+      [
+        "en1",
+        1,
+        6792024988559680598,
+        14023285004339191324
+      ],
+      [
+        "en1",
+        2,
+        7182937277343516650,
+        11673464722521551629
+      ],
+      [
+        "en2",
+        1,
+        17601280160422749419,
+        8903344270721311544
+      ],
+      [
+        "en2",
+        2,
+        5165386881024587601,
+        6842632560758770259
+      ],
+      [
+        "fi1",
+        1,
+        7885483363049236850,
+        12741516953065786018
+      ],
+      [
+        "fi1",
+        2,
+        3732827239005618985,
+        6233414275039255986
+      ],
+      [
+        "fi2",
+        1,
+        10246721912307591201,
+        12065542046739155283
+      ],
+      [
+        "fi2",
+        2,
+        10952250652387115301,
+        9195226933056521021
+      ]
+    ]
+  },
+  "selector": "One uniform deck per run. Use the most recent accepted prefix deck and frozen K at full horizon.",
+  "sources": [
+    {
+      "bytes": 2990,
+      "path": "scripts/hd2069_common.py",
+      "sha256": "badf61231daa1c96c090009c2c310db11b01c2cc9119fcd39f0d5d3571861f71"
+    },
+    {
+      "bytes": 3929,
+      "path": "scripts/hd2069_entry.hpp",
+      "sha256": "2fbd8400e550cecb1784495ffd6b880a18f7a9565c8a9a960dd0abad2663ddda"
+    },
+    {
+      "bytes": 620,
+      "path": "scripts/hd2069_prefix.hpp",
+      "sha256": "deddac16ce523fd4d68e81272edc95a4768c13f20c278fe29ab2605fe8865223"
+    },
+    {
+      "bytes": 26819,
+      "path": "scripts/hd2069_run.py",
+      "sha256": "f9f1cfc5328e09f1b29b4a86e673364a1438516f60cb0c22d4421e9dd8998d62"
+    },
+    {
+      "bytes": 1698,
+      "path": "scripts/hd2069_score.cpp",
+      "sha256": "a3d62ee71f3b0cafa261433537100630c0dd161274fb9bc47ec152de6af4d948"
+    },
+    {
+      "bytes": 14544,
+      "path": "scripts/hd2069_stage0.py",
+      "sha256": "f7725a2b1cb686a922138d87e3fccf02da93181669b6c778c4572254d8e5270d"
+    }
+  ],
+  "stage0": {
+    "bytes": 25676,
+    "path": "results/horizondescent_2069_20261129/STAGE0.json",
+    "sha256": "39fc7acffc8ac538c7f56be7e9ba76462dd93a19c4d6e1fa1f0b08ad14781274"
+  },
+  "stages": [
+    16,
+    24,
+    36,
+    48,
+    72,
+    108
+  ],
+  "status": "PREREGISTERED",
+  "sweep": "3,403 single swaps. Use frozen br2061 K kick sizes 2\u20134, top 24, and at most 20 sideways moves.",
+  "utc": "2026-11-29T05:13:27.965+00:00",
+  "wall": "Report each horizon's wrong-card range and median. The wall is the first horizon with the best median among all horizons completed by every run.",
+  "zero_accuracy": "At 24 and 48 grade only zero scores. Count literal slot agreement plus distinct replacement cards whose observed physical read sites match every occurrence of that glyph in both replays. Record denominators for planted-touched and candidate-touched reset positions."
+}
