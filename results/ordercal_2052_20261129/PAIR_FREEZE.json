@@ -1,0 +1,110 @@
+{
+  "K": 10,
+  "arms": {
+    "C0nd": 10,
+    "SEP16": 10,
+    "SEP8": 10,
+    "W4": 10,
+    "surrogate": 20
+  },
+  "balance": "Each arm half EN half FI. Surrogate parents per size are five EN and five FI.",
+  "calibration": {
+    "bytes": 77195,
+    "path": "results/ordercal_2052_20261129/STAGE1.json",
+    "sha256": "8ebbaae5cf5f42e29bfa2da011c66dc1dd61d67abc1b3ac416bf83c76a587c02"
+  },
+  "calibration_freeze": {
+    "bytes": 14347,
+    "path": "results/ordercal_2052_20261129/CAL_FREEZE.json",
+    "sha256": "3f41684f441e4edfe968b57591afc32d4238fc74d0f2214cfb386755c4e05794"
+  },
+  "code": [
+    {
+      "bytes": 11927,
+      "path": "scripts/oc2052_pairs.py",
+      "sha256": "2d4dcca3010ca1b8ed41a1934c9c08ec4c34f2237ba3752a24f6f38485875694"
+    },
+    {
+      "bytes": 7296,
+      "path": "scripts/oc2052_euler.py",
+      "sha256": "0e28a2f6a6a0c39161b27e8a98b0194a129a17952ed729eb9f16ad1ff1fc0fbe"
+    },
+    {
+      "bytes": 3305,
+      "path": "scripts/oc2052_runtime.py",
+      "sha256": "ca82d5781cace2e673b661045daa9df3c098bde703ab578753d758e00fe948e8"
+    },
+    {
+      "bytes": 5659,
+      "path": "scripts/oc2052_practice.py",
+      "sha256": "7b306bf5dfc5b25b47d24cf05ed9dd149e11605371cd6c07a102f64945f4309d"
+    },
+    {
+      "bytes": 24496,
+      "path": "scripts/os2049_run.py",
+      "sha256": "df0b4ee0c3e6bbd8be809e1ad5e4d35bc30b320e7e618fe64c358f97d81c2a41"
+    },
+    {
+      "bytes": 6991,
+      "path": "scripts/sv1998_eye.py",
+      "sha256": "e45a82f96cc046b24079898f56aff92a1c56278d3b0d22141489deca66145f7d"
+    }
+  ],
+  "cohort": "New parent draws in the second halves of the two normalized public books; disjoint from calibration source spans.",
+  "cutoff": 500,
+  "cutoff_basis": "2049 exceeded its cutoff by 460. Use a predeclared rounded 500-point minimum effect; pilot can veto with false alarms or insufficient detection.",
+  "detection": "D >= 500 score points.",
+  "eye": {
+    "access": "At most one raw read, only after Gate C; recompute the original score and 10 surrogate scores. Keep scalar receipts and discard all fitted orders and Eye glyph sequences.",
+    "archive": {
+      "bytes": 8848,
+      "path": "results/valuedeck_1852_20261126/STAGE0.json",
+      "sha256": "fa0a2d00aa97f92f932e2e7cf4a9913697bf6906f39b1a5a66c0994c57f17c5c"
+    },
+    "blob": "f3f0b29eea5d4b306ac47277de5cbb07b4607813",
+    "expected_body_sha256": "558eeb3c6b462d87407518f3063bafbeabcc5a57fcb4e3b44a0e3a9adef903b6",
+    "path": "data/derived/messages.json",
+    "prediction": "Excess of one fitted glyph-order score beyond exact per-body directed consecutive-pair counts and the exact shared openings.",
+    "prior_all_nine": "Archived score 9339 and cutoff 8879; published lengths, exact opening tree, mask from copy geometry, zero doubles, body digest and blob identity."
+  },
+  "gate": "At least 14 detections of the 20 pooled SEP8/SEP16 practice sheets, with <=2 detections separately in each of the three control groups. Report power at each size.",
+  "null_control": "One independently seeded surrogate of a fresh practice parent at each of 20 slots supplies a pseudo-original. Compare it with 10 new surrogates under the same constraints.",
+  "pair_checks": "All full-body directed pair counts, glyph marginals, fixed prefix and exact forks validated for every accepted surrogate. Copy windows are not conditioned. The original 666-cell clock mask is reused unchanged.",
+  "scorer": {
+    "binary": {
+      "bytes": 39648,
+      "path": "results/ordercal_2052_20261129/generated/os2049_native",
+      "sha256": "94a3b299e4f8294bff414f1840163e10d09582af08477fd32e1f2534a140e215"
+    },
+    "config": {
+      "cpu_budget_s": 1.25,
+      "depth": 137,
+      "objective": "pair",
+      "per_start": 16384
+    },
+    "mask_sha256": "dbcb809626407a67bfca125923771076984dc0655a9fe598c257fe4a57249bb8",
+    "optimizer_seed": 3922374213784478259,
+    "prior": {
+      "bytes": 5637,
+      "path": "results/orderscan_2049_20261128/FREEZE.json",
+      "sha256": "8a7799f110c1c4b7349994b088e7ae4fff701aa821ff2e9f909e97892439c8eb"
+    }
+  },
+  "seeds": "SHA-256 oc2052-v1/euler/{label}/reference/{0..9}; null base suffix /base; Eye label eye.",
+  "source_pins": {
+    "en": {
+      "bytes": 772386,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    "fi": {
+      "bytes": 691477,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    }
+  },
+  "statistic": "D = original fitted score minus median of 10 fitted surrogate scores.",
+  "status": "FROZEN_BEFORE_PAIR_PILOT_DRAWS",
+  "surrogate": "Uniform labeled Euler trails on each residual directed pair multigraph; fix each body up to its deepest shared prefix and resample jointly until all 36 prefix lengths match. The fork inequalities are conditioned without fixing post-prefix glyphs.",
+  "utc": "2026-11-29T01:13:00.824+00:00"
+}
