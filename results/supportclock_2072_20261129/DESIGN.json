@@ -1,0 +1,482 @@
+{
+  "awake_s": 274.749,
+  "native": {
+    "binary": {
+      "bytes": 58248,
+      "path": "results/supportclock_2072_20261129/generated/build/sp2072-est",
+      "sha256": "2defdb17521a82f92a3ea5142b664bcb68a7405d65bddaf3ebd05ff40c5acc42"
+    },
+    "control": "PASS 9 derangements, 13944 marginal checks",
+    "source": {
+      "bytes": 10870,
+      "path": "scripts/sp2072_est.cpp",
+      "sha256": "1f311296411fe6b25bdbf101889c99d2d6d0952f7704d28fccbecac97750b9c6"
+    }
+  },
+  "selected": 1.0,
+  "selection": "Minimize pooled drop plus insert then drops, favor conditioning in a tie.",
+  "status": "COMPLETE",
+  "trials": {
+    "0.0": {
+      "P-EN1": {
+        "errors": {
+          "balanced_error": 0.3567708333333333,
+          "bodies": [
+            {
+              "dropped": 5,
+              "inserted": 6,
+              "true": 18
+            },
+            {
+              "dropped": 6,
+              "inserted": 6,
+              "true": 19
+            },
+            {
+              "dropped": 6,
+              "inserted": 3,
+              "true": 22
+            },
+            {
+              "dropped": 9,
+              "inserted": 5,
+              "true": 20
+            },
+            {
+              "dropped": 12,
+              "inserted": 10,
+              "true": 26
+            },
+            {
+              "dropped": 13,
+              "inserted": 12,
+              "true": 21
+            },
+            {
+              "dropped": 7,
+              "inserted": 5,
+              "true": 23
+            },
+            {
+              "dropped": 12,
+              "inserted": 7,
+              "true": 22
+            },
+            {
+              "dropped": 7,
+              "inserted": 6,
+              "true": 21
+            }
+          ],
+          "drop_fraction": 0.4010416666666667,
+          "dropped": 77,
+          "insert_fraction": 0.3125,
+          "inserted": 60,
+          "slices": [
+            {
+              "dropped": 3,
+              "end_exclusive": 20,
+              "inserted": 0,
+              "start": 0,
+              "true": 46
+            },
+            {
+              "dropped": 8,
+              "end_exclusive": 40,
+              "inserted": 3,
+              "start": 20,
+              "true": 30
+            },
+            {
+              "dropped": 11,
+              "end_exclusive": 60,
+              "inserted": 5,
+              "start": 40,
+              "true": 35
+            },
+            {
+              "dropped": 14,
+              "end_exclusive": 80,
+              "inserted": 16,
+              "start": 60,
+              "true": 26
+            },
+            {
+              "dropped": 18,
+              "end_exclusive": 100,
+              "inserted": 21,
+              "start": 80,
+              "true": 27
+            },
+            {
+              "dropped": 23,
+              "end_exclusive": 144,
+              "inserted": 15,
+              "start": 100,
+              "true": 28
+            }
+          ],
+          "space_count": 192
+        },
+        "files": {
+          "cpu_s": 0.3020039999999997,
+          "input": {
+            "bytes": 11065,
+            "path": "results/supportclock_2072_20261129/generated/design/P-EN1-condition-0.0.in.json",
+            "sha256": "5f9d6951df41f8eb21dec86c0f2999a74e6bc98278d8b984f51b2412e48411c1"
+          },
+          "output": {
+            "bytes": 3913,
+            "path": "results/supportclock_2072_20261129/generated/design/P-EN1-condition-0.0.out.json",
+            "sha256": "bebf60359ac0c8aa5446ddb479d614da8b3b2d03b7deaa945200b97002865c55"
+          }
+        }
+      },
+      "P-FI1": {
+        "errors": {
+          "balanced_error": 0.44642857142857145,
+          "bodies": [
+            {
+              "dropped": 8,
+              "inserted": 5,
+              "true": 15
+            },
+            {
+              "dropped": 11,
+              "inserted": 5,
+              "true": 19
+            },
+            {
+              "dropped": 8,
+              "inserted": 6,
+              "true": 20
+            },
+            {
+              "dropped": 7,
+              "inserted": 7,
+              "true": 14
+            },
+            {
+              "dropped": 9,
+              "inserted": 6,
+              "true": 19
+            },
+            {
+              "dropped": 11,
+              "inserted": 5,
+              "true": 21
+            },
+            {
+              "dropped": 11,
+              "inserted": 10,
+              "true": 19
+            },
+            {
+              "dropped": 11,
+              "inserted": 6,
+              "true": 22
+            },
+            {
+              "dropped": 13,
+              "inserted": 11,
+              "true": 19
+            }
+          ],
+          "drop_fraction": 0.5297619047619048,
+          "dropped": 89,
+          "insert_fraction": 0.3630952380952381,
+          "inserted": 61,
+          "slices": [
+            {
+              "dropped": 1,
+              "end_exclusive": 20,
+              "inserted": 0,
+              "start": 0,
+              "true": 25
+            },
+            {
+              "dropped": 12,
+              "end_exclusive": 40,
+              "inserted": 3,
+              "start": 20,
+              "true": 34
+            },
+            {
+              "dropped": 17,
+              "end_exclusive": 60,
+              "inserted": 13,
+              "start": 40,
+              "true": 30
+            },
+            {
+              "dropped": 19,
+              "end_exclusive": 80,
+              "inserted": 18,
+              "start": 60,
+              "true": 24
+            },
+            {
+              "dropped": 23,
+              "end_exclusive": 100,
+              "inserted": 12,
+              "start": 80,
+              "true": 34
+            },
+            {
+              "dropped": 17,
+              "end_exclusive": 144,
+              "inserted": 15,
+              "start": 100,
+              "true": 21
+            }
+          ],
+          "space_count": 168
+        },
+        "files": {
+          "cpu_s": 0.3186479999999996,
+          "input": {
+            "bytes": 11109,
+            "path": "results/supportclock_2072_20261129/generated/design/P-FI1-condition-0.0.in.json",
+            "sha256": "24940dfc82ffa5a3b44367ddaa82c99e65f91bcfb936222a9e582e780f2ad86e"
+          },
+          "output": {
+            "bytes": 3616,
+            "path": "results/supportclock_2072_20261129/generated/design/P-FI1-condition-0.0.out.json",
+            "sha256": "686892ab95aa3a77ad742f0f14734b5fdf8e23033581c69e3ab74752a15f39a9"
+          }
+        }
+      }
+    },
+    "1.0": {
+      "P-EN1": {
+        "errors": {
+          "balanced_error": 0.24739583333333334,
+          "bodies": [
+            {
+              "dropped": 5,
+              "inserted": 7,
+              "true": 18
+            },
+            {
+              "dropped": 5,
+              "inserted": 4,
+              "true": 19
+            },
+            {
+              "dropped": 5,
+              "inserted": 2,
+              "true": 22
+            },
+            {
+              "dropped": 5,
+              "inserted": 5,
+              "true": 20
+            },
+            {
+              "dropped": 8,
+              "inserted": 4,
+              "true": 26
+            },
+            {
+              "dropped": 7,
+              "inserted": 6,
+              "true": 21
+            },
+            {
+              "dropped": 6,
+              "inserted": 3,
+              "true": 23
+            },
+            {
+              "dropped": 9,
+              "inserted": 7,
+              "true": 22
+            },
+            {
+              "dropped": 4,
+              "inserted": 3,
+              "true": 21
+            }
+          ],
+          "drop_fraction": 0.28125,
+          "dropped": 54,
+          "insert_fraction": 0.21354166666666666,
+          "inserted": 41,
+          "slices": [
+            {
+              "dropped": 1,
+              "end_exclusive": 20,
+              "inserted": 0,
+              "start": 0,
+              "true": 46
+            },
+            {
+              "dropped": 4,
+              "end_exclusive": 40,
+              "inserted": 2,
+              "start": 20,
+              "true": 30
+            },
+            {
+              "dropped": 9,
+              "end_exclusive": 60,
+              "inserted": 4,
+              "start": 40,
+              "true": 35
+            },
+            {
+              "dropped": 6,
+              "end_exclusive": 80,
+              "inserted": 6,
+              "start": 60,
+              "true": 26
+            },
+            {
+              "dropped": 16,
+              "end_exclusive": 100,
+              "inserted": 17,
+              "start": 80,
+              "true": 27
+            },
+            {
+              "dropped": 18,
+              "end_exclusive": 144,
+              "inserted": 12,
+              "start": 100,
+              "true": 28
+            }
+          ],
+          "space_count": 192
+        },
+        "files": {
+          "cpu_s": 0.8530350000000002,
+          "input": {
+            "bytes": 11065,
+            "path": "results/supportclock_2072_20261129/generated/design/P-EN1-condition-1.0.in.json",
+            "sha256": "5f9d6951df41f8eb21dec86c0f2999a74e6bc98278d8b984f51b2412e48411c1"
+          },
+          "output": {
+            "bytes": 3968,
+            "path": "results/supportclock_2072_20261129/generated/design/P-EN1-condition-1.0.out.json",
+            "sha256": "907a1650c93559c33e1bbde0864258d67072de5355a4a449377d5292414cfc89"
+          }
+        }
+      },
+      "P-FI1": {
+        "errors": {
+          "balanced_error": 0.37797619047619047,
+          "bodies": [
+            {
+              "dropped": 5,
+              "inserted": 7,
+              "true": 15
+            },
+            {
+              "dropped": 8,
+              "inserted": 4,
+              "true": 19
+            },
+            {
+              "dropped": 6,
+              "inserted": 6,
+              "true": 20
+            },
+            {
+              "dropped": 5,
+              "inserted": 4,
+              "true": 14
+            },
+            {
+              "dropped": 5,
+              "inserted": 4,
+              "true": 19
+            },
+            {
+              "dropped": 10,
+              "inserted": 4,
+              "true": 21
+            },
+            {
+              "dropped": 11,
+              "inserted": 10,
+              "true": 19
+            },
+            {
+              "dropped": 12,
+              "inserted": 8,
+              "true": 22
+            },
+            {
+              "dropped": 10,
+              "inserted": 8,
+              "true": 19
+            }
+          ],
+          "drop_fraction": 0.42857142857142855,
+          "dropped": 72,
+          "insert_fraction": 0.3273809523809524,
+          "inserted": 55,
+          "slices": [
+            {
+              "dropped": 0,
+              "end_exclusive": 20,
+              "inserted": 0,
+              "start": 0,
+              "true": 25
+            },
+            {
+              "dropped": 6,
+              "end_exclusive": 40,
+              "inserted": 2,
+              "start": 20,
+              "true": 34
+            },
+            {
+              "dropped": 11,
+              "end_exclusive": 60,
+              "inserted": 7,
+              "start": 40,
+              "true": 30
+            },
+            {
+              "dropped": 15,
+              "end_exclusive": 80,
+              "inserted": 17,
+              "start": 60,
+              "true": 24
+            },
+            {
+              "dropped": 23,
+              "end_exclusive": 100,
+              "inserted": 15,
+              "start": 80,
+              "true": 34
+            },
+            {
+              "dropped": 17,
+              "end_exclusive": 144,
+              "inserted": 14,
+              "start": 100,
+              "true": 21
+            }
+          ],
+          "space_count": 168
+        },
+        "files": {
+          "cpu_s": 0.6846319999999997,
+          "input": {
+            "bytes": 11109,
+            "path": "results/supportclock_2072_20261129/generated/design/P-FI1-condition-1.0.in.json",
+            "sha256": "24940dfc82ffa5a3b44367ddaa82c99e65f91bcfb936222a9e582e780f2ad86e"
+          },
+          "output": {
+            "bytes": 3726,
+            "path": "results/supportclock_2072_20261129/generated/design/P-FI1-condition-1.0.out.json",
+            "sha256": "b72f0f8bc516de521703f3b8914b7251c357fa1190754d2055b51a45d0e90f3e"
+          }
+        }
+      }
+    }
+  },
+  "utc": "2026-11-29T06:51:13.749+00:00"
+}

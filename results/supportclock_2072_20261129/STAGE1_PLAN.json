@@ -1,0 +1,85 @@
+{
+  "awake_s": 274.751,
+  "cohort": [
+    "B-P-EN1",
+    "B-P-EN2",
+    "B-G-EN1",
+    "B-G-EN2",
+    "B-P-FI1",
+    "B-P-FI2",
+    "B-G-FI1",
+    "B-G-FI2"
+  ],
+  "conditioning": 1.0,
+  "controls": {
+    "glyph_shuffle": "Original support and deck with form-matched shuffled glyphs.",
+    "prior_only": "Represent word gaps and shared paths without deck or glyph emissions.",
+    "wrong_support": "One uniform same-size support distinct from truth."
+  },
+  "design": {
+    "bytes": 12594,
+    "path": "results/supportclock_2072_20261129/DESIGN.json",
+    "sha256": "daa0732f7c6e8126eb4b6b3536bf28e3026f284effb7bbe996ff096601c8722e"
+  },
+  "hidden": [
+    "move permutation",
+    "identities of wrong cards",
+    "all letters",
+    "space clocks"
+  ],
+  "pass_rule": "Both fractions at most .10 on at least 5/8, and a strict lower drop plus insert count than same-size wrong support on at least 6/8.",
+  "previous_clock_results": {
+    "bytes": 73030,
+    "path": "results/spaceclock_2071_20261129/STAGE1.json",
+    "sha256": "0e2ef4001191e895224b241bbf3f5e9b866002b501c99d6f727cd0a62ad0e6ea"
+  },
+  "roles": [
+    "true_support",
+    "wrong_support",
+    "glyph_shuffle",
+    "prior_only"
+  ],
+  "score": "Pooled drop and insertion counts each divided by true spaces, as in step 2071.",
+  "seed_root": "step-2072/2026-11-29/sp2072-v1/gate-S",
+  "settings": {
+    "beam": 144,
+    "one_worker": true,
+    "reliability": 0.97
+  },
+  "source_inputs": {
+    "bytes": 20798,
+    "path": "results/windowmove_2068_20261129/STAGE0.json",
+    "sha256": "38ffa05311a7a3996f5c8e51b5430444324fd4eb42d4c697baeadcd4c212c28a"
+  },
+  "sources": [
+    {
+      "bytes": 10870,
+      "path": "scripts/sp2072_est.cpp",
+      "sha256": "1f311296411fe6b25bdbf101889c99d2d6d0952f7704d28fccbecac97750b9c6"
+    },
+    {
+      "bytes": 4470,
+      "path": "scripts/sp2072_est.py",
+      "sha256": "1c02a9e7d82a41689056e6ca5fcc1e2dc791a26d530ef6ad4e965e21df1675cd"
+    },
+    {
+      "bytes": 2349,
+      "path": "scripts/sp2072_common.py",
+      "sha256": "36b2cfbd3db6d4504d0504d69e213e4ec172d8babbfc61e5478af4d68b24ad90"
+    },
+    {
+      "bytes": 7814,
+      "path": "scripts/sp2072_gate.py",
+      "sha256": "60f04104ab3ec6b1ed76e0f9a0b0eb6244e695d9c849d1d2d7b6e1408861d0d8"
+    }
+  ],
+  "status": "FROZEN_BEFORE_GRADING",
+  "supplied": [
+    "glyphs",
+    "near deck",
+    "space site",
+    "moved slots",
+    "deck error count"
+  ],
+  "utc": "2026-11-29T06:51:13.751+00:00"
+}

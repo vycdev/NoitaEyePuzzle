@@ -1,0 +1,82 @@
+{
+  "analysis": "Repeat the fixed support-only estimate on distinct fresh eight-error sheets. Include the true-move clock estimate on the same sheets as a positive control.",
+  "archived_e8_packets": {
+    "archived-en1-e8": false,
+    "archived-en2-e8": false,
+    "archived-fi1-e8": false,
+    "archived-fi2-e8": false,
+    "fresh-en1-e8": false,
+    "fresh-en2-e8": false,
+    "fresh-fi1-e8": false,
+    "fresh-fi2-e8": false
+  },
+  "awake_s": 519.095,
+  "book_pins": {
+    "G-EN1": {
+      "bytes": 1070329,
+      "path": "results/windowmove_2068_20261129/generated/books/pg1260.txt",
+      "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+    },
+    "G-EN2": {
+      "bytes": 1033801,
+      "path": "results/windowmove_2068_20261129/generated/books/pg1400.txt",
+      "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+    },
+    "G-FI1": {
+      "bytes": 432088,
+      "path": "results/windowmove_2068_20261129/generated/books/pg65928.txt",
+      "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+    },
+    "G-FI2": {
+      "bytes": 123345,
+      "path": "results/windowmove_2068_20261129/generated/books/pg71242.txt",
+      "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+    },
+    "P-EN1": {
+      "bytes": 464063,
+      "path": "results/windowmove_2068_20261129/generated/books/pg2081.txt",
+      "sha256": "8755b97129a6fcabb648c2c00c0ed1e65628d57c582f7f33fc437640e09e928c"
+    },
+    "P-EN2": {
+      "bytes": 418975,
+      "path": "results/windowmove_2068_20261129/generated/books/pg34219.txt",
+      "sha256": "d23317a9bc198453a906167fdd1e83f56059029c982a9c7028858ade67d7b181"
+    },
+    "P-FI1": {
+      "bytes": 378109,
+      "path": "results/windowmove_2068_20261129/generated/books/pg11879.txt",
+      "sha256": "5090f3e062b0919a50ef6e477cc8ffcc00086786ee509d8f8281da7b579437e5"
+    },
+    "P-FI2": {
+      "bytes": 244645,
+      "path": "results/windowmove_2068_20261129/generated/books/pg43000.txt",
+      "sha256": "93a7dada80051b0259dde20275780fc07efd1278a58c8065c6b39d86e1ead9ad"
+    }
+  },
+  "errors": 8,
+  "gate_plan": {
+    "bytes": 2458,
+    "path": "results/supportclock_2072_20261129/STAGE1_PLAN.json",
+    "sha256": "0c9741ac8925898e9fa1a43c030dde7495dbcd47d16b9675481cd5cf3163c182"
+  },
+  "lexical_retry": "Try the original book with five seed suffixes, then the same-language books in P1, P2, G1, G2 order with two distinct seeds apiece.",
+  "one_worker": true,
+  "program": {
+    "bytes": 7869,
+    "path": "scripts/sp2072_dose.py",
+    "sha256": "514ac8e5a1153547b67dea0e12202849c43bf7a532531ad2112e7cfa53921891"
+  },
+  "seed_root": "step-2072/2026-11-29/sp2072-v1/eight-error-report",
+  "sheets": {
+    "G-EN1": 12,
+    "G-EN2": 14,
+    "G-FI1": 12,
+    "G-FI2": 10,
+    "P-EN1": 10,
+    "P-EN2": 11,
+    "P-FI1": 14,
+    "P-FI2": 13
+  },
+  "status": "REPORT_ONLY",
+  "utc": "2026-11-29T06:55:18.096+00:00"
+}

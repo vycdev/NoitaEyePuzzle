@@ -1,3 +1,23 @@
+<!-- Step 2072 daily entry -->
+
+## Daily summary on November 29, 2026 UTC for step 2072
+
+We tested whether knowing which slots move would reveal where spaces appear in eight practice puzzles with sixteen cards out of place.
+The right slots helped on every sheet, but the program still missed 43 percent of the spaces and inserted too many false spaces.
+It fell short on all eight of the cleaner practice sheets as well, while supplying the full move brought every cleaner sheet within tolerance.
+The known-key check reproduced the practice text, and the clock estimates yielded no new reading.
+The next test can measure how much of the move must be known to track the spaces accurately.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2072 / 1 | The moved slots are enough to estimate space clocks from a near deck and no known letters. | Give the 2071 clock approach the true slot set on eight rung-B sheets and compare same-size wrong slots, glyph shuffle and prior alone. Check eight new cleaner sheets as a report-only diagnostic. | **NOTHING for Gate S.** 0/8 within tolerance and 8/8 better than wrong slots. Missed/inserted 43.14%/29.21%. E8 0/8 with slots alone, 8/8 with the full move. [Report](SUPPORTCLOCK_20261129.md) |
+
+| Date | Step | Solver and supplied inputs | Known letters | Result | Budget |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-11-29 | 2072 | sp2072-est, glyphs, space site, moved slots, deck with 16 unmarked errors | 0 | Gate S 0/8. Gate U, pilot and P16 each 0 tested. [Tracked row](../results/supportclock_2072_20261129/TRACKED_ROW.json) | Gate S 16.022 CPU s. Completed E8 diagnostic 22.053 CPU s. One worker, 12,600 awake s cap. |
+
+<!-- End step 2072 daily entry -->
+
 <!-- Step 2071 daily entry -->
 
 ## Daily summary on November 29, 2026 UTC for step 2071
