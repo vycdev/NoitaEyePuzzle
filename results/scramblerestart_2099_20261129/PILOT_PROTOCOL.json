@@ -1,0 +1,213 @@
+{
+  "awake_s": 2145.428,
+  "cpu_s_per_case": 1200,
+  "family": "tm2073 two-mover Separator",
+  "gate": {
+    "books": [
+      "P12-EN1",
+      "P12-EN2",
+      "P12-FI1",
+      "P12-FI2"
+    ],
+    "controls": [
+      "W4",
+      "glyph-shuffle",
+      "random-deck"
+    ],
+    "controls_keyless": true,
+    "min_certified": 3,
+    "minimum_awake_s": 5400,
+    "name": "P33",
+    "same_solver_and_budget": true,
+    "w4_attempts_per_parent": 4
+  },
+  "known_letters": 0,
+  "pilot": {
+    "baseline": "Frozen tr2087-v1 with the true second move and same deck and seed; replace misses within book/early stratum by incrementing the draw ordinal.",
+    "books": [
+      "P-EN1",
+      "P-EN2",
+      "G-EN2",
+      "P-FI1",
+      "G-FI1",
+      "R-FI"
+    ],
+    "comparison": "Report-only jm2096-v1 on identical cases and seeds, only if at least 45 awake minutes remain after controls.",
+    "control": "One legal random true-width move; hold fixed for the full K24 cap; all controls must stay keyless.",
+    "control_books": [
+      "G-FI1",
+      "P-EN2"
+    ],
+    "early": "At least five bodies fire by clock 20",
+    "force_early": [
+      "P-EN1",
+      "P-FI1"
+    ],
+    "min_certified": 4
+  },
+  "pins": [
+    {
+      "bytes": 17627,
+      "path": "scripts/sr2099_pilot.py",
+      "sha256": "48ef6e88042687f80ab2c2285c73d87bfbd0fbbd98764fb3b535f0f2ba341af4"
+    },
+    {
+      "bytes": 7556,
+      "path": "scripts/sr2099_entry.hpp",
+      "sha256": "2770270faf7b5a8c98765218b1567ad0b64b632974ec4fe53a15141a75a80fa9"
+    },
+    {
+      "bytes": 20716,
+      "path": "results/scramblerestart_2099_20261129/STAGE1.json",
+      "sha256": "08312d8bbaca5e63bf9796a93d7361955edec050df659297282f56989ca5be7d"
+    },
+    {
+      "bytes": 579,
+      "path": "results/scramblerestart_2099_20261129/PILOT_SMOKE.json",
+      "sha256": "22ca3a2c7ea4e284db2d175a10854bd6b1fe2a7c86d7e10d484742391302e26d"
+    },
+    {
+      "bytes": 2503,
+      "path": "results/scramblerestart_2099_20261129/POWER_PROTOCOL.json",
+      "sha256": "86e6f1f6e2044eeecef8cfdbc597d1d48391e8543931e713fd4fa7af68eec8bd"
+    },
+    {
+      "bytes": 25680,
+      "path": "results/windowmove_2068_20261129/GEOMETRY.json",
+      "sha256": "e979ba2a6e6e2b87e59e3fe61c4eda8753d0353b46be403e9b39702f2de0ecc0"
+    },
+    {
+      "bytes": 10286,
+      "path": "results/windowmove_2068_20261129/INTAKE_BUILD.json",
+      "sha256": "a883021f13c25c34c4f34a82bb1d93384873655294f183fbfcf7feafa32d5588"
+    },
+    {
+      "bytes": 1379,
+      "path": "results/near_class_replication_20261025/SOURCES.json",
+      "sha256": "2bd7b13a8a7b53db261a02d50fcd7c8087e3e9c8ba118006c95ab4d195cd5492"
+    },
+    {
+      "bytes": 2370924,
+      "path": "results/deckerr_2055_20261129/generated/en.lm",
+      "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+    },
+    {
+      "bytes": 2370924,
+      "path": "results/deckerr_2055_20261129/generated/fi.lm",
+      "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+    },
+    {
+      "bytes": 211720,
+      "path": "results/scramblerestart_2099_20261129/generated/build/jm2096-v1",
+      "sha256": "d95a13511ef9cd11a43ce7f69dfcb95d9d8a6ec417d6421a79d1374e92d56ba7"
+    },
+    {
+      "bytes": 185800,
+      "path": "results/scramblerestart_2099_20261129/generated/build/tr2087-v1",
+      "sha256": "6e234e6df85918d9ed4e559b20c0ece6c1272533e2218a1033fbd063f22e3a41"
+    },
+    {
+      "bytes": 7027,
+      "path": "results/scramblerestart_2099_20261129/generated/build/sr2099_k24.hpp",
+      "sha256": "a9319b54d337f951182e041c9e086fc7a752dc216c1d51e0ab609faa89ccf59f"
+    },
+    {
+      "bytes": 27739,
+      "path": "results/scramblerestart_2099_20261129/generated/build/sr2099_reader.cpp",
+      "sha256": "cd6e8b5861fb6a35e52cc7b4b249903ccd9a925b8081f81b4005c8f1fb6b6563"
+    },
+    {
+      "bytes": 194312,
+      "path": "results/scramblerestart_2099_20261129/generated/build/jm2099-v1",
+      "sha256": "fc5b61f54f73610e892dd876f8bf3f2c484a7475d7b70377dea275300e64c993"
+    },
+    {
+      "bytes": 464063,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg2081.txt",
+      "sha256": "8755b97129a6fcabb648c2c00c0ed1e65628d57c582f7f33fc437640e09e928c"
+    },
+    {
+      "bytes": 418975,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg34219.txt",
+      "sha256": "d23317a9bc198453a906167fdd1e83f56059029c982a9c7028858ade67d7b181"
+    },
+    {
+      "bytes": 1033801,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg1400.txt",
+      "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+    },
+    {
+      "bytes": 378109,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg11879.txt",
+      "sha256": "5090f3e062b0919a50ef6e477cc8ffcc00086786ee509d8f8281da7b579437e5"
+    },
+    {
+      "bytes": 432088,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg65928.txt",
+      "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+    },
+    {
+      "bytes": 691477,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "bytes": 415658,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg79726.txt",
+      "sha256": "6c3f271cd064b9f0aba4a2ba03c982117c7d3fbe1827ea64bdfbaae3405a0ad0"
+    },
+    {
+      "bytes": 393691,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg75548.txt",
+      "sha256": "35167d3939814220e51a732bbb5ed15ed51e32e69c0e5c93dc1a754e02903f98"
+    },
+    {
+      "bytes": 144973,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg76577.txt",
+      "sha256": "318fea7f5880a8a12673224414e4a365e4e8c274d3ba0d7b8b4ded139f968ae0"
+    },
+    {
+      "bytes": 370522,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg79728.txt",
+      "sha256": "74f55cbffa1a90d9b88f71b6389217d76533a18492d0eb5d00d2baa390ff85ec"
+    }
+  ],
+  "restart": {
+    "cpu_s": 7,
+    "proposal": "Cycle through original, space-only 6-second K24 shadow, and best restart deck. Each cycle ranks the best residual and random seed per width and takes three from each arm. Freeze the context deck for three round-robin sweeps of 2096 width-changing descent. Judge every distinct seed and strict downhill step. Expand the three best previous restart results and same-support kicks on their context decks. Only the original-scramble repairs rank the retained results. Reuse a move's first repair. Stop on score zero and run the inherited naming.",
+    "rationale": "Five true moves reached zero with under 0.5 CPU s of repair, and the slowest used about 5.86 s. Seven seconds covers these while allowing repeated proposals.",
+    "seed": "Archived K24 schedule with each new case's search seed reset at every candidate and the identical original deck.",
+    "selection": "Smallest repaired S2, then lexicographic move and deck.",
+    "stage1_repair_cpu_s": {
+      "G-EN1": 0.339533,
+      "G-EN2": 0.285173,
+      "P-EN1": 0.272731,
+      "P-FI1": 5.8587110000000004,
+      "P-FI2": 0.433075,
+      "R-FI": 0.459257
+    }
+  },
+  "rule": {
+    "bodies": 9,
+    "min_correct": 1007,
+    "require_legal_exact_ciphertext_replay": true,
+    "seal_outputs_before_grading": true
+  },
+  "seed_namespace": "step-2099/2026-11-29/scramble-restart",
+  "solver": "jm2099-v1",
+  "status": "FROZEN",
+  "supplied": [
+    "original 24-scrambled deck",
+    "glyphs",
+    "first move and width",
+    "both sites",
+    "advance=1"
+  ],
+  "utc": "2026-11-29T20:46:03.421+00:00",
+  "withheld": [
+    "second move and width",
+    "scramble locations",
+    "plaintext"
+  ],
+  "workers": 1
+}
