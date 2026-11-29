@@ -1,0 +1,276 @@
+{
+  "advances": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+  ],
+  "awake_seconds": 495.491567,
+  "benchmark": {
+    "cpu_seconds": 1.5918210000000013,
+    "decks": 3000,
+    "relabellings": 16,
+    "timing_data": "Independent uniform glyph bytes, synthetic timing only",
+    "wall_seconds": 2.3808122500777245
+  },
+  "cpu_seconds": 9.893511,
+  "cutoff": 32,
+  "decks": 3000,
+  "estimated_one_worker_seconds_at_3000": 3589.0744669921696,
+  "eye_reads": 0,
+  "inputs": {
+    "missing": {
+      "game_current": "Exact archived game/translation source edition absent in this clone.",
+      "game_october": "Exact archived game/translation source edition absent in this clone.",
+      "game_translation_0": "Exact archived game/translation source edition absent in this clone.",
+      "game_translation_1": "Exact archived game/translation source edition absent in this clone."
+    },
+    "restored": {
+      "english_dwyl": {
+        "bytes": 4234910,
+        "count": 370105,
+        "path": "generated/kd2086/dictionary/english_dwyl.txt",
+        "sha256": "739db711cdb5ea923b38d47e81482d51f50307e5119eedc01d6fd22f6ebdd202"
+      },
+      "finnish_kotus": {
+        "bytes": 1207845,
+        "count": 91567,
+        "path": "generated/kd2086/dictionary/finnish_kotus.txt",
+        "sha256": "6e298cfd666440ad09c34f01a143664719ab9f256e04bbe3eb5299f126302484"
+      },
+      "frequent_en": {
+        "bytes": 51802,
+        "path": "generated/kd2086/dictionary/frequent_en.json",
+        "sha256": "3a60061d3ba6f0670f60a59d156bd954a7903b58e918ac61d6c415b8f9f73c93"
+      },
+      "frequent_fi": {
+        "bytes": 63505,
+        "path": "generated/kd2086/dictionary/frequent_fi.json",
+        "sha256": "3e5ff2c2ce8bc70554bf27745903c0c54c29a932494904a007f396b497fc2002"
+      },
+      "kalevala_en": {
+        "bytes": 77174,
+        "count": 8936,
+        "path": "generated/kd2086/dictionary/kalevala_en.txt",
+        "sha256": "f298b9af9a746fb4d7787d911a3e41097dba40c1c9ebd3dd31b1ca6db02a9542"
+      },
+      "kalevala_fi": {
+        "bytes": 219737,
+        "count": 20713,
+        "path": "generated/kd2086/dictionary/kalevala_fi.txt",
+        "sha256": "c5ad63c698adc5de8ed88fac1390b21ec7ee97209f7fdfc8e55cf1afa6054734"
+      },
+      "wordfreq_en": {
+        "bytes": 2684380,
+        "count": 289382,
+        "path": "generated/kd2086/dictionary/wordfreq_en.txt",
+        "sha256": "30905d7dd39b2cb5a7d0d8298d8f71a68d685ee1588e8c07b683aea43ccb7ff3"
+      },
+      "wordfreq_fi": {
+        "bytes": 9499561,
+        "count": 721884,
+        "path": "generated/kd2086/dictionary/wordfreq_fi.txt",
+        "sha256": "3468bcf784bb3c1ff1b6a75f2d3043b15adcb595b64c526256ef1b7b96a7ea7d"
+      }
+    }
+  },
+  "menu": {
+    "bytes": 901151,
+    "path": "results/keydeck_2086_20261129/MENU.jsonl",
+    "sha256": "b12ce27a64157089b8d55630be2fb793d11cb9cc0e239a4607f3884ecbb59694"
+  },
+  "packed_rank_sha256": "b058d1967f281786b9128ca60d504b8488cd375b5242a03c83b03a4583a55879",
+  "selected_sources": {
+    "altar-card-trick": 18,
+    "developer-procedures": 265,
+    "developer-sweeps": 386,
+    "dictionary-game-registry": 386,
+    "dictionary-one-word": 386,
+    "dictionary-pairs": 386,
+    "environmental-ASCII": 260,
+    "environmental-numeric": 126,
+    "environmental-word-schedules": 386,
+    "oct10-rank-mask": 401
+  },
+  "selection": "Keep exact card-trick and direct developer decks and first eight rank-mask keywords first, then round-robin across named source groups. Within finite groups use a frozen seeded shuffle; sample the large dictionary draws by seeded word or pair index and constructor. Reject exact duplicates and the whole affine orbit of F/F2 ranks. Truncate at the benchmark budget.",
+  "selection_order": [
+    "oct10-rank-mask",
+    "developer-sweeps",
+    "environmental-literals",
+    "environmental-word-schedules",
+    "dictionary-one-word",
+    "dictionary-pairs",
+    "dictionary-game-registry"
+  ],
+  "settings": 246000,
+  "skipped_during_selection": {
+    "exact_duplicate": 495,
+    "natural_orbit": 143,
+    "unsupported": 77
+  },
+  "source_counts": {
+    "altar_candidates": 3,
+    "art_literal_spellings": 7630,
+    "art_numeric_views": 4430,
+    "art_profiles": 973,
+    "available_dictionary_words_by_language": {
+      "en": 549440,
+      "fi": 773352
+    },
+    "developer_spellings": 177,
+    "oct10_registry_words": 1176,
+    "recorded_ordered_pair_declarations": 50000000
+  },
+  "source_pins": [
+    {
+      "bytes": 10371,
+      "path": "results/card_trick_key_sweep_20261023/PROTOCOL.json",
+      "sha256": "63713bf67d1bb3e802c1059808a22e876d065b5524621e8261f488dc3bc2a9d3"
+    },
+    {
+      "bytes": 52474,
+      "path": "results/developer_passphrases_20261024/KEYS.json",
+      "sha256": "1712f5e92ca14d534162335e40b5111bc0bed69d7062bba2e5a7fd69e4ac05d2"
+    },
+    {
+      "bytes": 169455,
+      "path": "results/tier1_keyword_rank_deck_20261010/KEY_TRIAL_ROWS.md",
+      "sha256": "3f4ba937ff7faaed75bd64b6c51859605333074913759b78fc296d28b4f31453"
+    },
+    {
+      "bytes": 462645,
+      "path": "results/environmental_keys_20261025/CANDIDATES.csv",
+      "sha256": "7586c8da714220a5a7372a5022b6d6b639e7106ed7d485e38717a471a05faf91"
+    },
+    {
+      "bytes": 3975,
+      "path": "results/environmental_keys_20261025/material_addendum/CANDIDATES.csv",
+      "sha256": "dc05725c070aa319459fc05540f60fad809c36d80b8ba2bfd514f99b475fe989"
+    },
+    {
+      "bytes": 3987,
+      "path": "scripts/kd2086_words.py",
+      "sha256": "d86b51f15b64a578c9bb88cdea11202cf556d7303191dbd03a9e9645a564c808"
+    },
+    {
+      "bytes": 15464,
+      "path": "scripts/kd2086_menu.py",
+      "sha256": "d1b7d428cf2df9b946016b190740161a7411e975a2808095eac64a1ee63057d6"
+    },
+    {
+      "bytes": 3770,
+      "path": "scripts/kd2086_score.cpp",
+      "sha256": "7008a84e4712045194ac29d908c6d0eeb244350221a55e39c77ba028225b3ab8"
+    },
+    {
+      "bytes": 22377,
+      "path": "scripts/tier1_keyword_deck.py",
+      "sha256": "dafb4551d1746e7c2e867855a4408b57c4ed77a0cefa32b7135ae8a40937953b"
+    },
+    {
+      "bytes": 23545,
+      "path": "scripts/tier1_rc4_hold_deck.py",
+      "sha256": "2719aaa548b3a96d8d69e369952d9a5059a5805136f00eae8209fd9e32f6eaa3"
+    },
+    {
+      "bytes": 27001,
+      "path": "scripts/tier1_solitaire83_cyclic.py",
+      "sha256": "1cbb677ab28b0b36474d832839c0ba2f6ef5e6861f22b40d20c78d62f4921679"
+    },
+    {
+      "bytes": 35397,
+      "path": "scripts/tier1_game_seeded_keyword_autokey.py",
+      "sha256": "f84d1ff366bce42dc64da037b9286beace2717159c4f25cfc0bd7b02349f24e4"
+    },
+    {
+      "bytes": 30740,
+      "path": "scripts/tier1_game_seeded_xgak.py",
+      "sha256": "9e0b18b590c768a91fd4d5059ca145e8ba4f76d83d949e82792ace85d7244b33"
+    }
+  ],
+  "status": "FROZEN",
+  "unavailable_or_outside_scope": [
+    "Exact October/current game dictionary components and complete Noita supplemental union require game assets absent here. The tracked 1,176-key registry contributes its documented spellings.",
+    "Altar A\u2013Z transcription candidates without a recorded 83-card construction; the linked card-trick recipes provide the tested lifts.",
+    "Integer artwork seed searches and action banks are separate historical settings. Only recorded literal rank/reset recipes and direct word-to-CRC resets enter this menu."
+  ],
+  "utc": "2026-11-29T11:38:19.495+00:00"
+}

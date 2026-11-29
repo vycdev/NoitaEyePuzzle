@@ -1,0 +1,105 @@
+{
+  "awake_seconds": 211.615103,
+  "books": {
+    "en": [
+      {
+        "bytes": 1033801,
+        "path": "generated/eyelike_1774/sources/pg1400.txt",
+        "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+      },
+      {
+        "bytes": 1070329,
+        "path": "generated/eyelike_1774/sources/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      }
+    ],
+    "fi": [
+      {
+        "bytes": 432088,
+        "path": "generated/eyelike_1774/sources/pg65928.txt",
+        "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+      },
+      {
+        "bytes": 123345,
+        "path": "generated/eyelike_1774/sources/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      }
+    ]
+  },
+  "corpus_preprocessing": "Step 2082 middle-half A27 folding, with disjoint additional quarters inside the middle half. Books held out from 1802.",
+  "corpus_slices": {
+    "check": 0,
+    "dev": 2,
+    "keyword": 3,
+    "natural": 1
+  },
+  "cpu_seconds": 10.613625,
+  "eye_release": "Only independently powered menus. F2 historical secondary stays out unless independently powered. Top 10 by coverage, then deck index, then ascending advance. Stop keyword path if PASS2 fails.",
+  "frame": "Published step 1802 post-marker lengths and opening tree, using step 2034 repaired copy projection for practice",
+  "gate": "Strict p<.01, keyed >=8/10 and random <=1/10 per size and language.",
+  "geometry_pins": [
+    {
+      "bytes": 3571,
+      "path": "results/windowlegal_2011_20261128/EYE_LAYOUT.json",
+      "sha256": "b018482832c43c8b1dc86f16e75f66bd61b5f300eb4a77c879308e75e429e6de"
+    },
+    {
+      "bytes": 47898,
+      "path": "results/schedprice_2027_20261128/TIES.json",
+      "sha256": "8f7f3d341f436587f433895201652e778c9a4f26e5ca2f4bfc859eac88487e0b"
+    }
+  ],
+  "null": "Uniform independent global permutations for each paired sheet. Include ties in the plus-one tail. Draw counts 1000/200/2000.",
+  "rule": "Coverage of the 27 busiest residues, keeping one representative per shared opening node",
+  "seed": "First 128 bits of SHA256(kd2086-v1/<label>), big endian. A shared advance is drawn uniformly from 1..82.",
+  "selection_if_pass1_fails": "12 fresh dev sheets (one natural/random pair per cell); maximize difference in hit counts, then keyed hits, then mean keyed-minus-random null-percentile margin, then shorter cutoff.",
+  "source_pins": [
+    {
+      "bytes": 16979,
+      "path": "scripts/kd2086_run.py",
+      "sha256": "0344cddaa1619784d17106a24895ff9eb0b00b38b756718999426a04914a5586"
+    },
+    {
+      "bytes": 3770,
+      "path": "scripts/kd2086_score.cpp",
+      "sha256": "7008a84e4712045194ac29d908c6d0eeb244350221a55e39c77ba028225b3ab8"
+    },
+    {
+      "bytes": 2912,
+      "path": "scripts/nd1802_score.cpp",
+      "sha256": "a469a66f1162e3d059a0e37e2a142a5f71dad97533812421373096c0d863cf95"
+    },
+    {
+      "bytes": 23400,
+      "path": "scripts/nd1802_run.py",
+      "sha256": "c8fb734bc8a4bdb86e84e6a8f5759c9047fe55213bb6c478998b08ddd6b6ea33"
+    },
+    {
+      "bytes": 3764,
+      "path": "scripts/sc2082k_pilot.py",
+      "sha256": "7e908279bc93ea0161b3fb7df61ee574fa099b64557cc524b8ee48da0d113007"
+    },
+    {
+      "bytes": 5803,
+      "path": "scripts/tz2034_model.py",
+      "sha256": "c0b16e0096a72042e1c2e23c462c9db179f618d87eb021d4bfc2ebe395d62f6e"
+    },
+    {
+      "bytes": 9945,
+      "path": "scripts/wl2011_cases.py",
+      "sha256": "665b06194191bc0c4b87c6aaf1d7e2c9694e731d86b08840cf61369216bfc29f"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    }
+  ],
+  "synthetic_model": "Unit advance, then the space-only no-double move on 8, 12 or 16 sites. Paired uniform shared reset with identical prose, sites and move.",
+  "utc": "2026-11-29T11:33:35.618+00:00"
+}
