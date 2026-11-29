@@ -1,0 +1,200 @@
+{
+  "awake_s": 1068.584,
+  "bar": {
+    "early": "second mover first fires by one-based clock 20 in at least five bodies",
+    "hit": "one support covers at least 75% of true support cards",
+    "max_relabel_hits": 3,
+    "min_opened_hits": 10,
+    "separator16": "report only: no true support exists",
+    "sheets": 14,
+    "top_k": 10
+  },
+  "books": {
+    "G-EN1": {
+      "bytes": 1070329,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg1260.txt",
+      "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+    },
+    "G-EN2": {
+      "bytes": 1033801,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg1400.txt",
+      "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+    },
+    "G-FI1": {
+      "bytes": 432088,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg65928.txt",
+      "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+    },
+    "P-EN1": {
+      "bytes": 464063,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg2081.txt",
+      "sha256": "8755b97129a6fcabb648c2c00c0ed1e65628d57c582f7f33fc437640e09e928c"
+    },
+    "P-EN2": {
+      "bytes": 418975,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg34219.txt",
+      "sha256": "d23317a9bc198453a906167fdd1e83f56059029c982a9c7028858ade67d7b181"
+    },
+    "P-FI1": {
+      "bytes": 378109,
+      "path": "results/scramblerestart_2099_20261129/generated/books/pg11879.txt",
+      "sha256": "5090f3e062b0919a50ef6e477cc8ffcc00086786ee509d8f8281da7b579437e5"
+    },
+    "P-FI2": {
+      "bytes": 244645,
+      "path": "results/jointmove_2096_20261129/generated/books/pg43000.txt",
+      "sha256": "93a7dada80051b0259dde20275780fc07efd1278a58c8065c6b39d86e1ead9ad"
+    },
+    "R-FI": {
+      "bytes": 691477,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    }
+  },
+  "checks": {
+    "cpu_s": 0.8743029999999999,
+    "cross_reset_glyph_checks": 5976,
+    "exact_subset_ranks": 2460,
+    "exact_support_implications": 0,
+    "global_glyph_permutation_invariant": true,
+    "known_schedule_bodies": 9,
+    "known_schedule_clocks": 256,
+    "parent_cpu_s": 0.9302420000000002
+  },
+  "controls": {
+    "independent_glyph_permutation": "Each body gets a fresh uniform permutation.",
+    "separator16": "One independently drawn width-16 space-only sheet per opened case, matched by book. A deterministic uniform eligible passive site is the decoy."
+  },
+  "inputs": [
+    "glyphs",
+    "space site",
+    "space pull",
+    "second site",
+    "advance fixed at one"
+  ],
+  "opened_cases": {
+    "2096": [
+      "P-EN1",
+      "P-EN2",
+      "G-EN1",
+      "G-EN2",
+      "P-FI1",
+      "P-FI2",
+      "G-FI1",
+      "R-FI"
+    ],
+    "2099": [
+      "P-EN1",
+      "P-EN2",
+      "G-EN2",
+      "P-FI1",
+      "G-FI1",
+      "R-FI"
+    ]
+  },
+  "pins": [
+    {
+      "bytes": 16554,
+      "path": "scripts/ss2104_support.py",
+      "sha256": "216adabfede43650fbd5077cd8b0dc02446fe1daafa5e4ab48a6ad01689e00bc"
+    },
+    {
+      "bytes": 13075,
+      "path": "scripts/ss2104_rank.cpp",
+      "sha256": "bff731286387849e14066b98a7c11ffa820a0483a77d15c24e867e11967283ea"
+    },
+    {
+      "bytes": 56648,
+      "path": "results/supportseed_2104_20261130/generated/build/ss2104-v1",
+      "sha256": "351f923cbb3995ff640a21cb2a32b1d960c2c9a17dfabc374ee06574098e9801"
+    },
+    {
+      "bytes": 5400,
+      "path": "scripts/ss2104_runtime.py",
+      "sha256": "4be5132d595d7c07d8d226b97cf09f6b6687908812a75274d4e27b2faed26675"
+    },
+    {
+      "bytes": 7124,
+      "path": "results/supportseed_2104_20261130/STAGE0.json",
+      "sha256": "780b9b9ada7003a42471c1ca4e8ec99796b17f2c610a8c7ed5e4578f9582dbdc"
+    },
+    {
+      "bytes": 25680,
+      "path": "results/windowmove_2068_20261129/GEOMETRY.json",
+      "sha256": "e979ba2a6e6e2b87e59e3fe61c4eda8753d0353b46be403e9b39702f2de0ecc0"
+    },
+    {
+      "bytes": 10286,
+      "path": "results/windowmove_2068_20261129/INTAKE_BUILD.json",
+      "sha256": "a883021f13c25c34c4f34a82bb1d93384873655294f183fbfcf7feafa32d5588"
+    },
+    {
+      "bytes": 1379,
+      "path": "results/near_class_replication_20261025/SOURCES.json",
+      "sha256": "2bd7b13a8a7b53db261a02d50fcd7c8087e3e9c8ba118006c95ab4d195cd5492"
+    },
+    {
+      "bytes": 5119,
+      "path": "scripts/tm2073_sheets.py",
+      "sha256": "8f6578b97691889ae82de4051d2b6ae8fabce4550139ad7813d52409f08bd67f"
+    },
+    {
+      "bytes": 12099,
+      "path": "scripts/wc2048_sheets.py",
+      "sha256": "546c97dc2a416ba4ac7fd7f1d5492497440a2535212f657ced66f37656d93b0e"
+    },
+    {
+      "bytes": 12618,
+      "path": "results/scramblerestart_2099_20261129/STAGE2_INPUTS.json",
+      "sha256": "b68b3e267c873a22e813bd180e317c74f03896a2a50001af2ea5b0e637871f39"
+    },
+    {
+      "bytes": 4318,
+      "path": "results/jointmove_2096_20261129/STAGE1_INPUTS.json",
+      "sha256": "e5c771dd0da8718c11be7374e43dcb0bf2dc9e2601ab7abf0fc474fe61e46da2"
+    }
+  ],
+  "rank": {
+    "candidate_count": 115797922116948,
+    "exact_true_rank": true,
+    "order": "descending additive support score, smaller width, lexicographic slots",
+    "units": "round(20 * per-card z-score - 12), or -12 for a flat vector",
+    "widths": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "seals": "Seal ciphertext-only ranker outputs for all arms before evaluating opened truths.",
+  "seed_namespace": "step-2104/2026-11-30/support-seeded",
+  "shadow": {
+    "action_prior": {
+      "extra": 0.07,
+      "passive": 0.76,
+      "space": 0.17
+    },
+    "beam_per_stratum": 64,
+    "cross_pair_weight": "(2 + min(observed common prefix, 8)) / 10",
+    "cuts": [
+      12,
+      20,
+      28,
+      36,
+      44,
+      52
+    ],
+    "evidence": "Intersect reset-coordinate masks across consistent prefix histories, and post-fire masks when a common prefix includes the hypothesized first fire. Vote for pre/post slot candidates when cross-body narrowing yields an overlap deficit relative to random slots. Discount broad masks and subtract a .15-weight vote for unchanged coincident singletons.",
+    "max_word": 20,
+    "min_post_fire_clocks": 4,
+    "retain_per_stratum": 8
+  },
+  "solver": "ss2104-v1",
+  "status": "FROZEN",
+  "utc": "2026-11-29T23:51:35.590+00:00"
+}

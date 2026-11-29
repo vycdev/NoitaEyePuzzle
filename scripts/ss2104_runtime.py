@@ -43,6 +43,7 @@ def configure():
     interruptible()
     runtime.WORK, runtime.BUILD, runtime.SEED = WORK, BUILD, ROOT_SEED
     runtime.setup()
+    runtime.build.pinned_file = copy_local
     previous.WORK, previous.BUILD, previous.PROGRAM = WORK, BUILD, BUILD / "jm2099-v1"
 
 
@@ -51,6 +52,17 @@ def copy_local(spec, destination):
     destination.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(source, destination)
     return dict(source=str(source.relative_to(ROOT)), copy=verify(spec, destination))
+
+
+def book_source(book):
+    spec = model.books()[book]["file"]
+    basename = f"pg{model.books()[book]['id']}.txt"
+    candidates = (ROOT / spec["path"], PRIOR / "generated/books" / basename,
+                  DEV / "generated/books" / basename)
+    for path in candidates:
+        if path.is_file():
+            return verify(spec, path)
+    raise FileNotFoundError(f"Pinned book absent from the named local archives: {basename}")
 
 
 def intake(end):
@@ -80,7 +92,7 @@ def intake(end):
     assert grade["correct"] == model.CELLS and grade["certificate"]["exact_bodies"] == 9
 
     book = model.books()["G-EN1"]
-    book_copy = copy_local(book["file"], WORK / "books" / f"pg{book['id']}.txt")
+    book_copy = copy_local(book_source("G-EN1"), WORK / "books" / f"pg{book['id']}.txt")
     label = "known-key"
     fresh = model.draw("STAGE0", label, "G-EN1", lambda: check(end))
     known = model.packet(fresh, "STAGE0", label, true=True)

@@ -12,8 +12,8 @@ import time
 from dh2050_build import FLAGS
 from wm2068_sheets import seed
 
-from ss2104_runtime import (BUILD, DEV, OUT, PRIOR, ROOT, ROOT_SEED, WORK, begin, check, checkpoint,
-                            configure, copy_local, model, pin, read, runtime, verify, write)
+from ss2104_runtime import (BUILD, DEV, OUT, PRIOR, ROOT, ROOT_SEED, WORK, begin, book_source, check,
+                            checkpoint, configure, copy_local, model, pin, read, runtime, verify, write)
 
 PROGRAM = BUILD / "ss2104-v1"
 WIDTHS = tuple(range(4, 13))
@@ -198,7 +198,7 @@ def freeze():
     started = time.process_time()
     checks = proof_checks(end)
     checks["parent_cpu_s"] = time.process_time() - started
-    books = {book: verify(model.books()[book]["file"]) for _, _, names in OPENED for book in names}
+    books = {book: book_source(book) for _, _, names in OPENED for book in names}
     checkpoint("STAGE1_PROTOCOL", status="FROZEN", solver="ss2104-v1", seed_namespace=ROOT_SEED,
                opened_cases={str(step): list(books) for step, _, books in OPENED},
                inputs=["glyphs", "space site", "space pull", "second site", "advance fixed at one"],
@@ -256,9 +256,9 @@ def evaluate(row, support):
                 hits=sum(4 * n >= 3 * len(support) for n in overlaps))
 
 
-def single_control(book, label, end):
+def single_control(book, label, source, end):
     info = model.books()[book]
-    copy_local(info["file"], WORK / "books" / f"pg{info['id']}.txt")
+    copy_local(source, WORK / "books" / f"pg{info['id']}.txt")
     model.tm.book_assets = model.local_book
     sheet = model.tm.draw(f"{ROOT_SEED}/separator16", label, book, lambda: check(end), extra=0)
     rng = Random(seed(ROOT_SEED, "decoy-site", label))
@@ -281,7 +281,7 @@ def pilot():
     output, total_cpu = {}, 0.
     for label, book, entry in archive_cases():
         packet = projection(entry_json(entry["packet"]))
-        single, control = single_control(book, label, end)
+        single, control = single_control(book, label, frozen["books"][book], end)
         control_path = folder / f"{label}-separator16-certificate.json"
         write(control_path, control)
         output[label] = {}
