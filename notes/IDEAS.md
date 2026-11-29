@@ -1,3 +1,63 @@
+## Daily summary on November 29, 2026 UTC for step 2050
+
+We tested how many starting cards the puzzle reader could leave blank.
+It read all four new practice sheets with eight blanks and recovered every card's starting position.
+All four searches reached the time limit with sixteen blanks.
+The four checks with altered inputs produced no complete key.
+The next test can supply the hidden move and check whether the reader can fill sixteen blanks on its own.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2050 / 1 / deck-hole reader | A reader can leave at least 16 starting positions blank and still recover the text with the move and letter names withheld. | On four held-out sheets, test uniformly nested holes at 8, 16, 32 and 64, stopping each ladder at its first cap. Run W4, shuffle and two wrong-card controls at the largest reading rung. | **CALIBRATION. Gate P failed.** Eight holes read 4/4 with exact nine-body replay and 1,026–1,027 correct characters. All four 16-hole searches capped. At eight holes all four controls capped keyless. Gate G stayed closed. [Report](DECKHOLES_20261129.md) |
+
+| Date | Step | Solver | Family version | Known letters | Deck holes | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- | --- |
+| 2026-11-29 | 2050 | dh2050-v1 | Separator16 geometry, unit advance, planted move size 2–11 and blind search 2–35 | 0 | 8 and 16 tested, 32 and 64 closed after caps | 8 holes with 75 slots supplied read 4/4. At 16 holes, 0/4. Gate P failed and Gate G stayed closed. | 600 CPU s per case, two single-threaded workers, 6,120.916 CPU s total. [Tracked row](../results/deckholes_2050_20261129/TRACKED_ROW.json) |
+
+<!-- Folded in step 2050 · notes/pending/step2051_IDEAS_ROWS.md · 7d47aab62a3ff071825307f5de9940d8a3d18e9d63ff7bfa9e492708d92fc5c7 -->
+
+# Step 2051 · Tier 1 handoff
+
+Giving the program all 27 reader sites still produced no readable text on the four practice sheets with no opening letters. The copy-window probes found only the fixed space site, and both shifted reader banks ran out of time before the program could rule them out.
+
+| Step | Tier | Hypothesis and test | Result |
+| --- | --- | --- | --- |
+| 2051-PROBE | 1 | Test whether the 246 copy pairs and shared openings force reader sites on four retained zero-cell sheets. | Only site 0 was fixed on each sheet. All four kept 80 singles, 3,081 pairs and 76,076 triples under the recorded constraints. Rank follow-up capped within the 60 CPU-second allowance. All four 12-cell controls were keyless. [Probe receipt](../results/sitecube_2051_20261129/STAGE1_FINAL.json) |
+| 2051-LADDER | 1 | Supply anonymous true sites at 27, 9, 3 and 1 to the zero-cell Separator16 window join. | UNCLEAR. All four plants and both shifted-site controls capped at 27. The lower rungs, wrong-cube pricing and fresh split stayed gated. [Report](SITECUBE_20261129.md) |
+
+| Date | Step | Solver | Family version | Known letters | Site values supplied | Result | Budget |
+| --- | --- | --- | --- | ---: | --- | --- | --- |
+| 2026-11-29 | 2051 | ws2051-v1 | Separator16, 83 cards, 27 separated readers, 246 window ties | 0 | 26 anonymous ordinary coordinates and the space-zero gauge on all attempted ladder cases | 0/4 reads and 0/2 keyless shifted controls. Gate S failed. | 60 CPU s per probe, 600 CPU s per ladder case, two workers. [Tracked row](../results/sitecube_2051_20261129/TRACKED_ROW.json) |
+
+<!-- Folded in step 2050 · notes/pending/step2049_IDEAS_ROWS.md · 751928a838b7d742aaf513ab5fe17f7ca7b5aeafe2be507aea684387446b3463 -->
+
+# Step 2049 · ORDERSCAN
+
+A fitted circular card order separated small space moves from shuffled glyphs on practice sheets. The Eyes scored above all twenty of their shuffles, which makes eight moved cards a practical starting point while leaving larger moves in play.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | ---: | --- | --- | --- |
+| 2049 ORDERSCAN | 1 | One cyclic glyph order concentrates clock-adjusted reader sites when space moves are small. | Freeze a masked pair-count score, threshold 8,879 and 1.25 CPU seconds per sheet. Use 10 English and 10 Finnish plants at each of 0, 2, 4, 8 and 16, plus matched shuffles and W4. | **EXPLORATORY flag.** Plants flagged 20/20, 20/20, 20/20, 17/20 and 6/20. Shuffles flagged 0/20 and W4 0/10. Gate P passed. The Eyes scored 9,339, above all 20 Eye shuffles. Eight is the largest powered size. No readable text. [Report](ORDERSCAN_20261128.md) |
+
+## Proposed EYE_FACTS entry
+
+**ORDERSCAN step 2049 (EXPLORATORY).** Fact — the one frozen fitted cyclic order gave an Eye shifted-site collision score of **9,339** on 666 masked observations, above the **8,879** cutoff. Control — Eye-matched glyph shuffles scored **7,147–8,131** (upper tail **1/21**). Held-out Separator sizes 0/2/4/8/16 flagged **20/20, 20/20, 20/20, 17/20, 6/20**, with **0/20** glyph-shuffle and **0/10** W4 flags. Eight is the largest powered size and a solver priority. The Eye score is also within the size-16 pilot range. Source — step 2049, [Eye reading](../results/orderscan_2049_20261128/STAGE3.json), [pilot](../results/orderscan_2049_20261128/STAGE2.json), [report](ORDERSCAN_20261128.md).
+
+<!-- Folded in step 2050 · notes/pending/step2048_IDEAS_ROWS.md · 5df0fbbb749df7299a83adc01fddcaf3caf19e42eebdd833c6cdbe38afdb8950 -->
+
+# Step 2048 · Tier 1 handoff
+
+The archived Finnish practice sheet read exactly at 24 opening cells, but none of the four fresh sheets read at either 12 or zero cells with the 246 exact copy ties. Both wrong-geometry controls and both within-body shuffles were proved keyless, so the failed pilot kept the fresh recovery gate closed.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2048 positive control | 1 | The hard-oracle window join reproduces the archived Finnish read. | Compare 84 archived toy cases and eight separation checks against enumeration, then rerun the Finnish 24-cell packet. | **PASS.** 1,027/1,027 after one shared renaming and nine-body replay in 359.845 CPU s. Reset, move and active readers matched. [Audit](../results/windowcrib_2048_20261128/STAGE0.json) |
+| 2048 window crib | 1 | The 246 exact Eye-geometry copy ties make the full-key-withheld join usable at 12 or zero opening cells. | Two English and two Finnish held-out synthetic sheets at both rungs, with four matched controls and 600 CPU s per case. | **UNCLEAR.** 0/4 at each rung. All eight searches capped at full horizon with one or two reader sites fixed by crib preparation, and all four controls were proved keyless. Gate G stayed closed. [Report](WINDOWCRIB_20261128.md) |
+
+| Date | Step | Solver | Family version | Pattern cells needed | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2048 | wc2048-v1 | Separator16, 83 cards, unit advance, 27 separated sites, 246 exact copy ties and all key fields withheld | Unestablished at this geometry. 0/4 at 12 and 0/4 at zero. | 600 CPU s per pilot case, two single-threaded workers. [Tracked row](../results/windowcrib_2048_20261128/TRACKED_ROW.json) |
+
 ## Daily summary on November 28, 2026 UTC for step 2047
 
 We tested whether quick consistency checks could guide the search for the starting card order on four practice sheets.
