@@ -1,0 +1,574 @@
+{
+  "awake_s": 4273.64,
+  "by_language": {
+    "EN": 2,
+    "FI": 2
+  },
+  "controls_clear": true,
+  "cpu_s": 3590.743799,
+  "evaluator": [
+    {
+      "bytes": 28073,
+      "path": "results/readgate_2098_20261129/generated/evaluator/case-01.json",
+      "sha256": "e89c64394b7e7c64b1d3113f29800887028916d1eb27dcac7d4c2dc851084899"
+    },
+    {
+      "bytes": 29269,
+      "path": "results/readgate_2098_20261129/generated/evaluator/case-02.json",
+      "sha256": "1c363f06f04353854a00660d58ed0f2092a67d8715623dc3254f29669907557e"
+    },
+    {
+      "bytes": 14106,
+      "path": "results/readgate_2098_20261129/generated/evaluator/case-03.json",
+      "sha256": "23ca7ebb3e14644306276815a55832c2dc4287216ad316f2739ad6591e6db20c"
+    },
+    {
+      "bytes": 29313,
+      "path": "results/readgate_2098_20261129/generated/evaluator/case-04.json",
+      "sha256": "6f0028e561944a1e938f46a2f85d9ca039dcf15ec0d5abc9141df1cfbabf1a29"
+    },
+    {
+      "bytes": 29308,
+      "path": "results/readgate_2098_20261129/generated/evaluator/case-05.json",
+      "sha256": "c1af0c3c6e368f55550e8c95a280ccb6778ebfff0d5b9a9c4e54e45e41453a93"
+    },
+    {
+      "bytes": 14048,
+      "path": "results/readgate_2098_20261129/generated/evaluator/case-06.json",
+      "sha256": "7117ea074ded5318ccab0c0c2a3bfc252e76fdade75abe087f233ee643e59eae"
+    },
+    {
+      "bytes": 29249,
+      "path": "results/readgate_2098_20261129/generated/evaluator/case-07.json",
+      "sha256": "855e6aba5291566bb3b55558bf063aa99a1dd9636ad01e8e12dfa3d72b0023d4"
+    },
+    {
+      "bytes": 65871,
+      "path": "results/readgate_2098_20261129/generated/evaluator/case-08.json",
+      "sha256": "0ac72d457080da4db60a598182977c6215888dcd52c088d07b2d6ed9980286d6"
+    }
+  ],
+  "evaluator_root": {
+    "bytes": 48,
+    "path": "results/readgate_2098_20261129/generated/evaluator/root.json",
+    "sha256": "31be730b0cae87a7c5b6baa33ba39622777590ca394bd2882ac7069560fd0ae6"
+  },
+  "exact": 2,
+  "reads": 4,
+  "rows": {
+    "case-01": {
+      "book": "G-EN1",
+      "coverage": 1027,
+      "hints": [
+        55,
+        70
+      ],
+      "label": "separator16",
+      "legal_keys": 0,
+      "native_cpu_s": 882.002303,
+      "physical_witness": false,
+      "readable": false,
+      "role": "separator16",
+      "run": {
+        "awake_s": 934.548,
+        "cpu_s": 882.009009,
+        "exit": 0,
+        "input": {
+          "bytes": 3273,
+          "path": "results/readgate_2098_20261129/generated/gate/case-01.in",
+          "sha256": "ffad9720367530dc25256ac0921f20a3ff95bb59b8a5c9e079792c114e332723"
+        },
+        "output": {
+          "bytes": 5835,
+          "path": "results/readgate_2098_20261129/generated/gate/case-01.out",
+          "sha256": "9a70ec0e5524e857bbc17ed32eb73195cea0e2c4dafa3c0ea4dbb01fa830a672"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readgate_2098_20261129/generated/gate/case-01.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "status": "COMPLETE"
+    },
+    "case-02": {
+      "active_pairs": 1,
+      "best_pair_sites": [
+        33,
+        39
+      ],
+      "best_pair_sizes": [
+        9,
+        13
+      ],
+      "book": "G-FI1",
+      "completed_roles": 1,
+      "correct_chars": 1021,
+      "coverage": 1027,
+      "equivalent_differences": [
+        [
+          5,
+          78,
+          1,
+          5
+        ],
+        [
+          5,
+          119,
+          22,
+          1
+        ],
+        [
+          6,
+          44,
+          1,
+          5
+        ],
+        [
+          7,
+          87,
+          1,
+          5
+        ],
+        [
+          8,
+          90,
+          1,
+          5
+        ],
+        [
+          9,
+          88,
+          1,
+          5
+        ]
+      ],
+      "exact": false,
+      "first_wrong_cell": [
+        5,
+        78,
+        1,
+        5
+      ],
+      "full_coverage_without_legal_role": 0,
+      "hints": [
+        39,
+        33
+      ],
+      "k": 64,
+      "label": "FI1",
+      "legal_keys": 1,
+      "miss": "equivalent names or trajectory",
+      "native_cpu_s": 22.257558,
+      "pair_count": 299,
+      "physical_witness": true,
+      "prefix_equivalent_alternatives_carried": 22,
+      "prefix_trials": 3520,
+      "read": true,
+      "recovered_sizes": [
+        13,
+        9
+      ],
+      "replayed_bodies": 9,
+      "reverse_only_completions": 1,
+      "role": "plant",
+      "roles_swapped": false,
+      "run": {
+        "awake_s": 23.353,
+        "cpu_s": 22.264619,
+        "exit": 0,
+        "input": {
+          "bytes": 3267,
+          "path": "results/readgate_2098_20261129/generated/gate/case-02.in",
+          "sha256": "cc734c71c910b0784b5b2f0eca154925ea27ace3039f8154c8c9cbb071eb80d2"
+        },
+        "output": {
+          "bytes": 6173,
+          "path": "results/readgate_2098_20261129/generated/gate/case-02.out",
+          "sha256": "73f8963c0c1630bf9325ac431802781522063b219dbdf44983c495e7c86b7cc9"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readgate_2098_20261129/generated/gate/case-02.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "second_mover": 21,
+      "status": "COMPLETE",
+      "true_extra_in_top_k": true,
+      "true_extra_site_rank": 8,
+      "true_pair_coverage": 1027,
+      "true_pair_in_portfolio": true,
+      "witness_sha256": "956b2840dbfc8553da427c50c0d761603ed5d8f997fd6ee7596dd733e2e93f5c",
+      "wrong_extra_site_in_best_pair": false,
+      "wrong_named_extra_mover": false,
+      "wrong_pair": false,
+      "wrong_space_role": false
+    },
+    "case-03": {
+      "book": null,
+      "construction": {
+        "shuffle_attempts": [
+          3,
+          2,
+          1,
+          8,
+          2,
+          1,
+          2,
+          4,
+          6
+        ],
+        "straight_cells_preserved": 48
+      },
+      "coverage": 627,
+      "hints": [
+        42,
+        25
+      ],
+      "label": "shuffle",
+      "legal_keys": 0,
+      "native_cpu_s": 882.000816,
+      "physical_witness": false,
+      "readable": false,
+      "role": "shuffle",
+      "run": {
+        "awake_s": 946.804,
+        "cpu_s": 882.010041,
+        "exit": 0,
+        "input": {
+          "bytes": 3276,
+          "path": "results/readgate_2098_20261129/generated/gate/case-03.in",
+          "sha256": "6d5b0e41556636e1bee0e4ca4fd8415510ee67ce4575145452858a206485ad93"
+        },
+        "output": {
+          "bytes": 5614,
+          "path": "results/readgate_2098_20261129/generated/gate/case-03.out",
+          "sha256": "34eecbbdcf66afd2ff27799f9f26059bd646a9092883e69e5724ac185f3c3a31"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readgate_2098_20261129/generated/gate/case-03.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "status": "COMPLETE"
+    },
+    "case-04": {
+      "active_pairs": 1,
+      "best_pair_sites": [
+        25,
+        42
+      ],
+      "best_pair_sizes": [
+        11,
+        11
+      ],
+      "book": "G-EN1",
+      "completed_roles": 1,
+      "correct_chars": 1027,
+      "coverage": 1027,
+      "equivalent_differences": [],
+      "exact": true,
+      "first_wrong_cell": null,
+      "full_coverage_without_legal_role": 0,
+      "hints": [
+        42,
+        25
+      ],
+      "k": 64,
+      "label": "EN1",
+      "legal_keys": 1,
+      "native_cpu_s": 15.711358,
+      "pair_count": 301,
+      "physical_witness": true,
+      "prefix_equivalent_alternatives_carried": 0,
+      "prefix_trials": 328,
+      "read": true,
+      "recovered_sizes": [
+        11,
+        11
+      ],
+      "replayed_bodies": 9,
+      "reverse_only_completions": 1,
+      "role": "plant",
+      "roles_swapped": false,
+      "run": {
+        "awake_s": 17.226,
+        "cpu_s": 15.718429,
+        "exit": 0,
+        "input": {
+          "bytes": 3275,
+          "path": "results/readgate_2098_20261129/generated/gate/case-04.in",
+          "sha256": "4c7db343981c7d31e7d5e9b210991138cdfdbd07e26a9f0237357173e64692bd"
+        },
+        "output": {
+          "bytes": 6205,
+          "path": "results/readgate_2098_20261129/generated/gate/case-04.out",
+          "sha256": "2499be5e3faea66bd0130b2ff895c2c5f8f1254730ee4f9efe8f61b1984eaf52"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readgate_2098_20261129/generated/gate/case-04.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "second_mover": 18,
+      "status": "COMPLETE",
+      "true_extra_in_top_k": true,
+      "true_extra_site_rank": 55,
+      "true_pair_coverage": 1027,
+      "true_pair_in_portfolio": true,
+      "witness_sha256": "154d9f58b5f463cdea3ea091c661c5742e97f7be2c3d723fe95f39d5e90a6a62",
+      "wrong_extra_site_in_best_pair": false,
+      "wrong_named_extra_mover": false,
+      "wrong_pair": false,
+      "wrong_space_role": false
+    },
+    "case-05": {
+      "active_pairs": 1,
+      "best_pair_sites": [
+        18,
+        26
+      ],
+      "best_pair_sizes": [
+        10,
+        9
+      ],
+      "book": "G-EN2",
+      "completed_roles": 1,
+      "correct_chars": 1027,
+      "coverage": 1027,
+      "equivalent_differences": [],
+      "exact": true,
+      "first_wrong_cell": null,
+      "full_coverage_without_legal_role": 0,
+      "hints": [
+        18,
+        26
+      ],
+      "k": 64,
+      "label": "EN2",
+      "legal_keys": 1,
+      "native_cpu_s": 15.834163,
+      "pair_count": 348,
+      "physical_witness": true,
+      "prefix_equivalent_alternatives_carried": 6,
+      "prefix_trials": 492,
+      "read": true,
+      "recovered_sizes": [
+        10,
+        9
+      ],
+      "replayed_bodies": 9,
+      "reverse_only_completions": 0,
+      "role": "plant",
+      "roles_swapped": false,
+      "run": {
+        "awake_s": 17.377,
+        "cpu_s": 15.841746,
+        "exit": 0,
+        "input": {
+          "bytes": 3289,
+          "path": "results/readgate_2098_20261129/generated/gate/case-05.in",
+          "sha256": "f88ca4844ca4c8e8fafd6b43da9a739a83175cce0e336b696a6103e78ceb79ec"
+        },
+        "output": {
+          "bytes": 7057,
+          "path": "results/readgate_2098_20261129/generated/gate/case-05.out",
+          "sha256": "1e36c331892a0a14ce9ceb3d97c2266ff102b21303869e2dc33d953703e401be"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readgate_2098_20261129/generated/gate/case-05.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "second_mover": 2,
+      "status": "COMPLETE",
+      "true_extra_in_top_k": true,
+      "true_extra_site_rank": 53,
+      "true_pair_coverage": 1027,
+      "true_pair_in_portfolio": true,
+      "witness_sha256": "0f4035495dd327d14e56ad3af4026f34ac988561123d4bba5f6bae482a03f51e",
+      "wrong_extra_site_in_best_pair": false,
+      "wrong_named_extra_mover": false,
+      "wrong_pair": false,
+      "wrong_space_role": false
+    },
+    "case-06": {
+      "book": null,
+      "construction": {
+        "straight_cells_preserved": 72,
+        "unfixed_deck_slots": 70,
+        "wrong_deck_slots": 69
+      },
+      "coverage": 625,
+      "hints": [
+        39,
+        33
+      ],
+      "label": "wrong-deck",
+      "legal_keys": 0,
+      "native_cpu_s": 882.000097,
+      "physical_witness": false,
+      "readable": false,
+      "role": "wrong-deck",
+      "run": {
+        "awake_s": 969.916,
+        "cpu_s": 882.009425,
+        "exit": 0,
+        "input": {
+          "bytes": 3268,
+          "path": "results/readgate_2098_20261129/generated/gate/case-06.in",
+          "sha256": "be69e6c0c3bba0491cda9c668cdee8a3eb6121dcf6a1919e2b1ada97ef8c05a1"
+        },
+        "output": {
+          "bytes": 4400,
+          "path": "results/readgate_2098_20261129/generated/gate/case-06.out",
+          "sha256": "33698496d40165ec73fc560230d7a401ba74a5d68ffee3236df2db73511c60c3"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readgate_2098_20261129/generated/gate/case-06.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "status": "COMPLETE"
+    },
+    "case-07": {
+      "active_pairs": 1,
+      "best_pair_sites": [
+        38,
+        70
+      ],
+      "best_pair_sizes": [
+        9,
+        7
+      ],
+      "book": "P-FI2",
+      "completed_roles": 1,
+      "correct_chars": 1025,
+      "coverage": 1027,
+      "equivalent_differences": [
+        [
+          8,
+          45,
+          1,
+          5
+        ],
+        [
+          9,
+          44,
+          1,
+          5
+        ]
+      ],
+      "exact": false,
+      "first_wrong_cell": [
+        8,
+        45,
+        1,
+        5
+      ],
+      "full_coverage_without_legal_role": 0,
+      "hints": [
+        38,
+        70
+      ],
+      "k": 64,
+      "label": "FI2",
+      "legal_keys": 1,
+      "miss": "equivalent names or trajectory",
+      "native_cpu_s": 8.881558,
+      "pair_count": 288,
+      "physical_witness": true,
+      "prefix_equivalent_alternatives_carried": 4,
+      "prefix_trials": 328,
+      "read": true,
+      "recovered_sizes": [
+        9,
+        7
+      ],
+      "replayed_bodies": 9,
+      "reverse_only_completions": 0,
+      "role": "plant",
+      "roles_swapped": false,
+      "run": {
+        "awake_s": 10.654,
+        "cpu_s": 8.886053,
+        "exit": 0,
+        "input": {
+          "bytes": 3275,
+          "path": "results/readgate_2098_20261129/generated/gate/case-07.in",
+          "sha256": "4777225963c8a04b4639397d36c31004cfdc4446d1badf9c54fa540ced02fea3"
+        },
+        "output": {
+          "bytes": 6100,
+          "path": "results/readgate_2098_20261129/generated/gate/case-07.out",
+          "sha256": "a2978a29e6ce4938c8844d1aea7940daa9ba02554d45f1b16c6087daed328895"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readgate_2098_20261129/generated/gate/case-07.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "second_mover": 4,
+      "status": "COMPLETE",
+      "true_extra_in_top_k": true,
+      "true_extra_site_rank": 47,
+      "true_pair_coverage": 1027,
+      "true_pair_in_portfolio": true,
+      "witness_sha256": "d58510fdc0d36ddc2314458aa21c29307f1ba8895015cc78d2a1c74f11557511",
+      "wrong_extra_site_in_best_pair": false,
+      "wrong_named_extra_mover": false,
+      "wrong_pair": false,
+      "wrong_space_role": false
+    },
+    "case-08": {
+      "book": null,
+      "coverage": 647,
+      "failed_draws": [],
+      "hints": [
+        42,
+        25
+      ],
+      "label": "W4",
+      "legal_keys": 0,
+      "native_cpu_s": 882.000307,
+      "parent": "EN1",
+      "parent_hints": [
+        42,
+        25
+      ],
+      "physical_witness": false,
+      "readable": false,
+      "role": "W4",
+      "run": {
+        "awake_s": 1023.143,
+        "cpu_s": 882.004477,
+        "exit": 0,
+        "input": {
+          "bytes": 3276,
+          "path": "results/readgate_2098_20261129/generated/gate/case-08.in",
+          "sha256": "b2c1f5b557837c3cdc3bab5bbd2faef660cde55370831472bba7d2f96092b43b"
+        },
+        "output": {
+          "bytes": 5469,
+          "path": "results/readgate_2098_20261129/generated/gate/case-08.out",
+          "sha256": "4ea650d338c0215da9f57e33e7fa9cc453666c0f7542badadc9ab3a8bfb77ec1"
+        },
+        "stderr": {
+          "bytes": 0,
+          "path": "results/readgate_2098_20261129/generated/gate/case-08.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "seed_index": 0,
+      "status": "COMPLETE"
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-29T20:27:21.646+00:00"
+}
