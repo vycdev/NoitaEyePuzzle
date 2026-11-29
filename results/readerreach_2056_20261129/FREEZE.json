@@ -1,0 +1,592 @@
+{
+  "awake_s": 1284.777,
+  "binary": {
+    "bytes": 93224,
+    "path": "results/readerreach_2056_20261129/generated/co2012-v1",
+    "sha256": "7b36d03439c48808b11af53a7f98b6c2205bc614b5e69f485c021bcb5a77e5eb"
+  },
+  "blinding": "Only wire packets and model paths are given to solver subprocesses. The controller holds answer objects in memory and seals every output before writing or evaluating the answers. Solver processes run from the packet directory.",
+  "books": {
+    "en": {
+      "bytes": 870311,
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    "fi": {
+      "bytes": 878149,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    }
+  },
+  "controls": [
+    [
+      "W4",
+      "W4",
+      "12-en-1"
+    ],
+    [
+      "shuffle",
+      "shuffle",
+      "12-fi-1"
+    ],
+    [
+      "wrong-en",
+      "wrong-deck",
+      "12-en-2"
+    ],
+    [
+      "wrong-fi",
+      "wrong-deck",
+      "12-fi-2"
+    ]
+  ],
+  "diagnostic": {
+    "choose": "On pass use the first fresh 12 English and Finnish cases. On fail select the first capped size-12 plant from fresh then pilot.",
+    "fail_budget_cpu_s": 1200,
+    "fail_width": 12,
+    "minimum_remaining_awake_s": 2700,
+    "pass_budget_cpu_s": 600,
+    "pass_holes": 8
+  },
+  "dispatch_order": [
+    "12-en-1",
+    "12-fi-1",
+    "14-en-1",
+    "14-fi-1",
+    "12-en-2",
+    "12-fi-2",
+    "14-en-2",
+    "14-fi-2",
+    "W4",
+    "shuffle",
+    "wrong-en",
+    "wrong-fi",
+    "16-en-1",
+    "16-fi-1"
+  ],
+  "framing": {
+    "cells": 1027,
+    "forks": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "receipt": {
+      "bytes": 26606,
+      "path": "results/forkdrift3_1850_20261126/STAGE0.json",
+      "sha256": "49ac390954d94a8cf73989290496e3198c493019d9d91f6d17abf317359a14e6"
+    },
+    "zero_doubles": true
+  },
+  "freeze_reference": {
+    "bytes": 16153,
+    "path": "results/deckready_2012_20261128/FREEZE.json",
+    "sha256": "c2741e586cf3c1c23dede04c480fd4a514c35c530afba9e02c1b250b961b9f17"
+  },
+  "models": {
+    "en": {
+      "bytes": 2370924,
+      "path": "results/readerreach_2056_20261129/generated/models/en.lm",
+      "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+    },
+    "fi": {
+      "bytes": 2370924,
+      "path": "results/readerreach_2056_20261129/generated/models/fi.lm",
+      "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+    }
+  },
+  "pass_rule": {
+    "body_count": 9,
+    "certification": "Both plaintexts independently re-encrypt to the same nine ciphertext bodies under legal keys. Size 16 is descriptive.",
+    "max_controls_with_legal_key": 0,
+    "minimum_correct_chars": 1007,
+    "n_by_size": {
+      "12": 4,
+      "14": 4,
+      "16": 2
+    },
+    "reads_required": {
+      "12": 3,
+      "14": 3
+    }
+  },
+  "pilot": {
+    "bytes": 51277,
+    "path": "results/readerreach_2056_20261129/STAGE1.json",
+    "sha256": "595871ab06d0a52d47f4c2c92a96949e0de5d98aa346cb94655e26dae40f6d2c"
+  },
+  "plant_cases": [
+    [
+      "12-en-1",
+      "en",
+      12
+    ],
+    [
+      "12-fi-1",
+      "fi",
+      12
+    ],
+    [
+      "14-en-1",
+      "en",
+      14
+    ],
+    [
+      "14-fi-1",
+      "fi",
+      14
+    ],
+    [
+      "16-en-1",
+      "en",
+      16
+    ],
+    [
+      "16-fi-1",
+      "fi",
+      16
+    ],
+    [
+      "12-en-2",
+      "en",
+      12
+    ],
+    [
+      "12-fi-2",
+      "fi",
+      12
+    ],
+    [
+      "14-en-2",
+      "en",
+      14
+    ],
+    [
+      "14-fi-2",
+      "fi",
+      14
+    ]
+  ],
+  "prior_source_fragments": [
+    "045c68b9bcfd6ed790848dc9f6503d31bf95d60f28b0df61a6dc8d18328faa5c",
+    "0599a78c911359f35e2f609196701c7d13bfca8dff989982f27e624b6c5ce4c6",
+    "0b80804d2550aaee6833eff3c59a631a463d784f7c046131508219f51104e52c",
+    "0debb2b0c2a0378b2629a5e8375b9a460008d4655e6dd2f6df09b1e4fad11ed7",
+    "10341d646cdfd688d6409183705d1d28d2a73f64d980db578ffd67cf2246b1bf",
+    "12c7ff2f9f0cf3de890428646292fc57110db4fad36d394d182dd1e8b5b1e00e",
+    "12ea812004d27657141d433900eb060b26cc519bf2fb9db6c294497848ecd29b",
+    "1ae45afcc74b21e0a22e0d28e6cf1edb066f0177a290a49a764d64653e65d8d3",
+    "1d04c92cb01cd52f8cd3d7b8a36cde6b2f82cf388fe1bb35ee68839e37637ead",
+    "271371e1b826c270332481c61efa1ff05f469fdedfc1e6bde2b31e2e56448d9c",
+    "2ad18e36be948beab603a0feb8b6afa6c59dd97af14bff68fb52920f40dc31a1",
+    "2b39c5b023b1e8598f4e4c1bc81a95de38565199727fcb31915db40bd899076c",
+    "31489ff791a63a9f3d25ec3ecd64aa4d27e5a3abe163134c591e683d2f0513d8",
+    "34ede04e74884622fe56f1f2bab849d58db5df934d3c50a0c06ddb6102d29154",
+    "3546392a65a4f451bb28c1bd24bd3a48ca8fdbe997fd2afb8d2fd115e584b2a9",
+    "3d75a4430b4dfb2b3482c105eaaeb33656fa7b1d46ba8ab5a7855535bd159328",
+    "3f30c2a895f9afecf77596c204d610ca5f049b419e706dc29744ed7cc5b4ecd8",
+    "44d87c0dd485365b988777d96299e09808cf28c6b938df2dec354e497eb25e22",
+    "4709db78ee4f55e9822b79f6287f8aad1e7e37760582613fc92b73f33c8da258",
+    "4e4e77773cf0ebabdaaaa9f013e17c3dcb9669940a7db21d095edf4164f20583",
+    "503fbd1e6758cef3f539435bc908d8ad160d6c75c133fa37a18d2f596f4fc7dd",
+    "510226e55f44e9de62ecc68a2d8be780f5debe3c55d82aebed35808d5c2ccc14",
+    "511992f304e43e689f628f86670b7450853a3d03453fe52dcacf20a3e60d55c0",
+    "5656eed5f1496e48a39f7b61aaa690f58545fe15ef7c2e735f8ada03d193fc04",
+    "5ba78b32bb06c0ed89bc74cad19eab6fbaa91a37b032e4cb44259723d21d8565",
+    "5d05a17bd3f4c56d0e78f6783b3580a316981c5389b106e5ac3bda3f3da47aec",
+    "5e0b5fb45df9978f305718f197b4532d8d128a5ecdf4ae76a9f5e512820c7f97",
+    "6462ee9b8197a2194acf6daab2805015e2cbe9e24e4fcfc11d070b135d8e5dd9",
+    "64b65d89ddbe29233404bd8d3d306a866ed4504d454296ad15571ae3b1b0bbe7",
+    "695165b4ed3a984663eca5f690a44355295b3e632fbd6c283e4ffc0742889e7e",
+    "720c1c6f563f0be5d22f017c1585d9157d47eb94ef0c2a01be03dc252e52966e",
+    "735675a07684a89827b0454aef360018101eea2533b0e2d5f64abe8d9b8888a0",
+    "74e057f30757443e48d4fb4506c60abd5233137f74c908c1eca94ca4d8284988",
+    "76a7803f27afbfb1dcd97e3ccd72ccf7921fd1cfda24c71e8d975b36d3de1899",
+    "7b01f872883e5cf96fdbcd6502da0b262711afe29804e8151806028a08e69c1d",
+    "7c8707f8db8adb8cbf6ded1394173a7f29a232d7f4be2dea20fa0f7b54530fb2",
+    "7d980b5e00fb25b64e43e783a48b5eb0c987c82ebb6649640c2b3b1d5926f92c",
+    "80b76e3b2f96605ad36a4345495972b2bd486db60b19ce3e1c07453d38da41f6",
+    "8ce004e69ed3102857ee68ef4c378f1bcddbeab64d381fff637e809b75f13ad5",
+    "90e1bd5ef07cdf081272f94c5042fe488f48a08638ac4ec1987ea52b1500cbfa",
+    "93ddf3096120084d131144a850db280f7fe7916b2d3ec7138fc456b99e8f8f15",
+    "946c1e2f7ecd722fa58172f3856c4aaec589ffa8c1f5bd15b1937356427d6ef2",
+    "96b48a0c90cf5982d9bc628a7c74413c473a6922d496d00e9412f897a00698e6",
+    "96ca9da344172b685d9bdec64e2f299294474171a07d2ca902f0279ee9bceb2f",
+    "994716e1eea36a5639a9908c3638c6e018463eb22145a7361aed2fee3939672d",
+    "9957183066e8b5fa9a8de09300082141549fe3bdb1c30a15a568f7c392333753",
+    "9cfd17efa6777f6b1ce3c0e36bdb4d2e14cd80d39c06f82eac7fffc9e814b231",
+    "a8aaf267c7f7580b8d5d14f760c092dfec9bff323ee7f0e6ffdda25de7e069e1",
+    "ac3a31f38df28b528fc1cbbc633018b790e50acd6c9e5979f87036a2e7dd980c",
+    "ae33ea937725f1f1889e7db2040c6894bfc94a715682b077ca5ed3167dcde1ee",
+    "b2b71b5d717197300e2314f6875d3aa8cc5fc74a78da05ef582d8c57a4133926",
+    "b39f3fd0d0164e417989a06f432d88c471181bf4fefc23cbfd3c0f8b1df412d7",
+    "b87b07501c3d4323849468fb2ffaa9ab40a3b2dd0013a54271c98a9faada6d7e",
+    "bafee56504f4312331ac36ddcc39b11db83cf6406c0b6a82dbcd11568659bfa3",
+    "bb5f7ac89470ab2e5fc4353b53123b6cb6ca00f6fcd114ede53e2f46d651b476",
+    "cc10d876e1b9a049ba38873ac4999aa43b58de88e61140554cc5b4a859456a4c",
+    "cd567a6970e90421d1a16d074e44e027379bea86653127064197862b2d8a6733",
+    "cf41d7ec6d31ca836779cb2ad2089fb33a237481c7fa769749fcf5c5dbf7336d",
+    "d98f3b0114ec3a11c00d5d239c10f820b47f7c8d6e0f358758abdab4b2877bcf",
+    "da26ef4fd0301061bff0276e66b82c8735184e05583677605eae302158d76dea",
+    "eaace4131de124d0d2edfa0438e0a799c0b1842f7e69e10946ce3f45c9a6d881",
+    "ed3625e73dede81b3a1f8cf3a1f6812b01b16abbb4c9bfc317fb71045a0f0454",
+    "eed041c1c45da2e2aa1d1748e950ca52351e3a9fa4873ee6235c9d0ff9ba615a",
+    "f014ab5d961d035349303cb91fa2a757184e83a0de5f4061923c7d79f9c504f3",
+    "f2d132aa40a9e7643417251563176abfc046fcacd96b30ad2c5c35bea1175fac",
+    "f2d75b5cd7197561145260e554a6c05ebd3f06b844bba0230916448a602ad447",
+    "f641d65e5985b4e4b7c1bf4082bfb4575a399fe831caf494a267134a5d75e655",
+    "f78bf1a71ffe92bab09c87a22ea9b2940df1703523c18d7389cb890967f95e50",
+    "f93ed321593f29fbbcd5e5a664e90e01dc3457d63bb28e1fdea4f509ff2fc011",
+    "fda9635062f234eec3e3ec3a3970155f13736c0d0ecd3d59315852b962117ea4"
+  ],
+  "reader": "co2012-v1",
+  "remaining_awake_s": 11315.223,
+  "seed_rule": {
+    "generator": "Step 2052 labels with phase <root>/fresh and index <tag>. Advance drawn uniformly from 1 to 82 using <root>/<key label>/advance.",
+    "root": "noita-eye-practice/2026-11-29/step2056/9b281a44",
+    "worker": "uint64 big-endian first 8 SHA-256 bytes of UTF-8 <root>/fresh/search/<tag>",
+    "wrong_deck": "Random.sample of 16 distinct physical slots with <root>/<control tag>/swaps seed, paired in drawn order."
+  },
+  "sources": [
+    {
+      "bytes": 25563,
+      "path": "scripts/rr2056_run.py",
+      "sha256": "bf85d90324f25dcb5fd80cd02f121305cf8aebd101dc735f4798bf2252f39cf9"
+    },
+    {
+      "bytes": 3489,
+      "path": "scripts/rr2056_sheets.py",
+      "sha256": "dc8b9dd05800fe4c9d6664c88c5550de572f5cb33347408b7e6c767b65f705dd"
+    },
+    {
+      "bytes": 8543,
+      "path": "scripts/rr2056_diagnostic.py",
+      "sha256": "772340934c4fbea16739b3709d207adeca29902c2cefbcd9edaceeeb389dc617"
+    },
+    {
+      "bytes": 27173,
+      "path": "scripts/dr2012_v1.cpp",
+      "sha256": "b7ea5ab8fc25c58e7d2d91f3a814883980e4f8eb7dddce1423ad33d38de8e4a9"
+    },
+    {
+      "bytes": 33571,
+      "path": "scripts/dr2012_run.py",
+      "sha256": "ebb52ce948fa764a0f13536725be101bff13b1fa29d63b3830a4aea2506ebe6c"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 5659,
+      "path": "scripts/oc2052_practice.py",
+      "sha256": "7b306bf5dfc5b25b47d24cf05ed9dd149e11605371cd6c07a102f64945f4309d"
+    },
+    {
+      "bytes": 5756,
+      "path": "scripts/os2049_practice.py",
+      "sha256": "2ba00cf0e3d98984add1d0687288023b794155965a412b6427fe192b3f45cc68"
+    },
+    {
+      "bytes": 5715,
+      "path": "scripts/ws1993_cases.py",
+      "sha256": "916c9a722ad0ae84fa14f3bb2fb315f9a4d5c06a292a285f7f6223334a4a2167"
+    },
+    {
+      "bytes": 8709,
+      "path": "scripts/pl1988_model.py",
+      "sha256": "c13174e024906089b23a7ddb2bc9446bf5508e20ebcbf7d60d2c5f27edad6abf"
+    },
+    {
+      "bytes": 6991,
+      "path": "scripts/sz1996_practice.py",
+      "sha256": "31225566a92481343607eecb2efd021fee7d99ea94342a3b38df0db458319582"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 940,
+      "path": "scripts/dh2050_build.py",
+      "sha256": "487ecca13d7e443e0dee934854214f10d92a7ed70265c335c4e9bd04f823709c"
+    },
+    {
+      "bytes": 28739,
+      "path": "scripts/dh2050_run.py",
+      "sha256": "00f995d90ea2759d55b65efccee35bc38b0b6b57cb2464656cfd898fca0036f8"
+    },
+    {
+      "bytes": 10172,
+      "path": "scripts/dh2050_reader.patch",
+      "sha256": "b8cd181254fdc4f8b4fa591ed71847301ed10affb15c14edbb966f06d201f4df"
+    },
+    {
+      "bytes": 6725,
+      "path": "scripts/dh2050_search.hpp",
+      "sha256": "4c3f17da158671f3d698fd7c8defc08f9c2d357117841d1cde83e508fc967eba"
+    },
+    {
+      "bytes": 7651,
+      "path": "scripts/dh2050_replay.hpp",
+      "sha256": "30c5c4d848c9c91d78753433320b6fd71e23d0c8a23dbcf4e19634ce3b6a960e"
+    },
+    {
+      "bytes": 5831,
+      "path": "scripts/dh2050_toy.cpp",
+      "sha256": "794c3c206c8680c1876d5f1652b28b5a7ffbf5cff33f1e470be0f1de87b3d1dc"
+    }
+  ],
+  "specifications": {
+    "cpu_budget_s": 1200,
+    "match": "W4 and shuffle preserve exact opening forks, zero doubles, advance, deck and per-body glyph counts. W4 also shares the bank. Each wrong-deck control keeps its parent's glyphs and swaps 8 disjoint pairs.",
+    "search_widths": [
+      2,
+      35
+    ],
+    "selection": "Last improving legal witness from the frozen native reader.",
+    "supplied": [
+      "glyphs",
+      "starting deck",
+      "advance",
+      "both language tables"
+    ],
+    "withheld": [
+      "size",
+      "all letters",
+      "language",
+      "readers",
+      "plaintext"
+    ],
+    "worker_limit": 2
+  },
+  "status": "FROZEN",
+  "step": 2056,
+  "synthetic_only": true,
+  "utc": "2026-11-29T01:55:09.781+00:00"
+}
