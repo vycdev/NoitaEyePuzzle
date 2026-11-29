@@ -1,3 +1,22 @@
+## Daily summary on November 29, 2026 UTC for step 2054
+
+We tested whether the hidden move or the missing cards slowed the puzzle reader.
+It read all four old practice sheets with sixteen blanks when we supplied the move and the position that reads spaces.
+With the move hidden, all four old sheets with twelve blanks reached the time limit.
+The new opening check sped up one old eight-blank sheet, and all four fresh sixteen-blank sheets reached the time limit.
+The next test will try to work out the hidden move directly from the first spaces.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2054 / 1 / deck-hole cost | Giving the move and space site can separate the blind search bottleneck from the hole-binding cost. | On four retained sheets use the original 16-hole masks with the move and space site supplied, and nested 12-hole masks with both withheld. | **CALIBRATION.** Given 16-hole 4/4 reads in 10.453–162.471 CPU s, with 1,026–1,027 correct characters and exact replay. Blind 12-hole 0/4 at 600 CPU s. Frozen decision selected blind move search. [Report](HOLECOST_20261129.md) |
+| 2054 / 1 / opening filter | An exact opening filter and fairer allocation across move sizes can support fresh reads with at least 16 blanks. | Exhaustive toys, archived byte checks, then four bilingual practice sheets and four matched controls under the committed freeze. | **UNCLEAR for eventual recovery. P2 failed.** 35 toys and both byte checks passed. At 16 holes all four plants and four controls capped with zero legal keys. Gate G closed. [Gate receipt](../results/holecost_2054_20261129/STAGE2.json) |
+
+| Date | Step | Solver | Family version | Known letters | Deck holes | Move | Result | Budget |
+| --- | ---: | --- | --- | ---: | ---: | --- | --- | --- |
+| 2026-11-29 | 2054 | dh2050-v1 diagnostic | Separator16, 83 cards, unit advance, 27 separated sites | 0 | 16 | Supplied with space site | 4/4 reads, exact re-encryption on all nine bodies each | 300 CPU s per case |
+| 2026-11-29 | 2054 | dh2050-v1 diagnostic | Separator16 | 0 | 12 | Withheld | 0/4 reads, all capped | 600 CPU s per case |
+| 2026-11-29 | 2054 | dh2054-v1 repaired freeze | Separator16, planted sizes 2–11, search sizes 2–35 | 0 | 16 | Withheld | P2 0/4 reads, 0/4 controls with a legal key. The demonstrated blind frontier remains eight blanks. [Tracked row](../results/holecost_2054_20261129/TRACKED_ROW.json) | 600 CPU s per case, 4,800.008 total, two workers |
+
 ## Daily summary on November 29, 2026 UTC for step 2050
 
 We tested how many starting cards the puzzle reader could leave blank.
@@ -40305,3 +40324,32 @@ W4 crossed the practice cutoff too often, so the consecutive-pair test could not
 **ORDERCAL step 2052 — consecutive-pair follow-up unpowered.** Step 2049's Eye score of 9,339 is within the central 90% at Separator sizes 8, 10, 12 and 14 in fresh synthetic practice. The control for D used ten surrogates per sheet with unchanged directed pairs and opening forks. Gate C measured Free per-letter permutations 0/10, Separator size 16 8/10, Separator size 8 10/10, W4 6/10, Surrogate of practice 1/20. Gate C withheld the Eye read, so this adds only a calibration to the archived exploratory score. [Pilot](../results/ordercal_2052_20261129/STAGE2.json)
 
 NEXT: Benchmark co2012-v1 on fresh synthetic Separator sheets at sizes 12 and 14 with the starting deck and advance supplied, no crib, and its existing CPU budget.
+
+<!-- Folded in step 2054 · notes/pending/step2055_IDEAS_ROWS.md · ab21e68e8cf652b8544569f76ff69ecc001b94ff691e2fe11f65434d5e418970 -->
+
+# Step 2055 · Tier 1 handoff
+
+Replay conflicts put both misplaced cards in the top eight on only one of four practice sheets, so the repair trial stayed closed. No fresh sheet read, and the archived eight-blank sheet reproduced all 1,027 characters.
+
+| Date / tier / test | Hypothesis | Check | Result |
+| --- | --- | --- | --- |
+| 2026-11-29 / Tier 1 / 2055 archived reader | The frozen deck-hole reader reproduces the archived English eight-blank read. | Rebuild against Lane 1's pins, then replay within 400 CPU s. Check the conflict observer on 13- and 17-card toys. | **PASS.** Exact 1,027-character read in 336.44 CPU s, all nine bodies re-encrypted and 1,952 toy prefixes matched. [Report](DECKERR_20261129.md) |
+| 2026-11-29 / Tier 1 / 2055 wrong-card localization | Exact replay failures locate every wrong starting card in an eight-position suspect list. | Four fresh bilingual Separator sheets, 2/4/8 independent unmarked wrong positions and matching true-deck baselines. Move withheld, zero known letters. | **Lz failed.** All errors in the top eight on 1/4, 1/4 and 0/4 sheets. Median ranks 19, 15 and 34. Zero legal keys on 12 wrong starts and four true decks. The observer saw full candidates only at move size 16. Gate P and the sealed panel stayed closed. [Ranks](../results/deckerr_2055_20261129/STAGE1.json) |
+
+| Solver | Family | Supplied | Known letters | Result | Budget |
+| --- | --- | --- | ---: | --- | --- |
+| ec2055-probe on dh2050-v1 | Separator16, unit advance and variable-size space move | Nine glyph bodies and deck with 2, 4 or 8 unmarked wrong positions, move withheld | 0 | Lz failed at all three counts. No legal key or read on 12 altered decks. | 300 CPU s per run, 4,482.04 CPU s across 16 pilot runs including true-deck baselines. |
+
+<!-- Folded in step 2054 · notes/pending/step2057_IDEAS_ROWS.md · 5fb3917727f1e34513b28fd5f5023e2e834cec0cfd6c33f3fa22717e7360eb70 -->
+
+# Step 2057 · Tier 1 handoff
+
+With the true move and space site supplied, exact replay put both wrong cards first on all four two-error practice sheets and missed at least one wrong card on every four- and eight-error sheet. All four true decks read exactly, the twelve wrong decks produced no legal read, and the blank-masking trial stayed closed.
+
+| Date / tier / test | Hypothesis | Check | Result |
+| --- | --- | --- | --- |
+| 2026-11-29 / Tier 1 / 2057 supplied-move localization | Exact replay breaks localize wrong starting cards once the move and space site are known. | Freeze the 2055 observer on one supplied full replay. Compare top-2e suspects and median ranks with seeded random rankings on four fresh bilingual sheets. | **B passed 4/4. Lz2 failed.** All wrong cards inside cutoff on 4/4, 0/4 and 0/4 sheets at e=2/4/8, with median ranks 1.5/19/40.5 versus random 34.5/45/29.5. In the two clock checks, the break was at a later read of a wrong card. Gate P stayed closed. [Report](ERRLOCAL_20261129.md) |
+
+| Solver | Family | Supplied | Wrong cards e | Known letters | Result | Budget |
+| --- | --- | --- | --- | ---: | --- | --- |
+| ew2057 supplied-move probe on dh2050-v1 | Separator, unit advance, move sizes 8/12/12/14 | Nine practice bodies, starting deck, true space move and space site | 0, 2, 4, 8 | 0 | Exact reads 4/4, 0/4, 0/4, 0/4. Lz2 failed at both required error counts. | 570 CPU s for the reader plus 30 for ranking per run. 22.341 CPU s across 16 runs. [Receipt](../results/errlocal_2057_20261129/STAGE1.json) |

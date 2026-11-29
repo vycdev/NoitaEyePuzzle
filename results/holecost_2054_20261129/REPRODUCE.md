@@ -39,7 +39,7 @@ at 0.25 seconds and double up to 32 seconds, divided across eligible space sites
 The two- and three-card move probe retains its 18-second cap. Full replay and
 letter scoring use the original rules and limits.
 
-The original freeze at commit `e9b719f3a` includes an inherited rejection loop
+The original `FREEZE.json` pins a build with an inherited rejection loop
 that can stall when a two-card support is precisely the space site and its
 predecessor. The only derangement of that support is forbidden. The interrupted
 launch had zero complete outputs and was sealed in `ABORTED_P2_SEAL.json`.
