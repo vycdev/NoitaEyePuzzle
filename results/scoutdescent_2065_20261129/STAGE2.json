@@ -1,0 +1,861 @@
+{
+  "all_nulls_keyless": true,
+  "awake_s": 3989.259,
+  "cpu_s": 1258.028126,
+  "positive": true,
+  "reads": 1,
+  "rows": {
+    "W4": {
+      "correct_chars": null,
+      "coverage": 614,
+      "cpu_s": 5.481026,
+      "errors": 83,
+      "fallback": {
+        "exposed_edges": 0,
+        "first_conflict": {
+          "body": 3,
+          "index": 2,
+          "kind": "adjacent-reader-sites",
+          "site": 82
+        },
+        "prefix_lengths": [
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "native supplied-site prelude rejected; identity completion has no legal scout width",
+        "width": 0
+      },
+      "legal_key": false,
+      "read": false,
+      "scout": [],
+      "scout_cpu_s": 0.005886,
+      "supplied_site_admitted": false,
+      "tried": [
+        {
+          "accepted_deck_swaps": 39,
+          "accepted_edits": 51,
+          "cpu_s": 5.472987,
+          "evaluations": 272240,
+          "final_score": 446,
+          "final_support": 21,
+          "initial_score": -1,
+          "rank": 1,
+          "seed_width": 0,
+          "source": "identity-fallback",
+          "stop": "local-minimum",
+          "terminal": {
+            "deck": {
+              "equal_neighbors": 9,
+              "lowest_neighbor": 446
+            },
+            "move": {
+              "equal_neighbors": 0,
+              "lowest_neighbor": 460
+            }
+          }
+        }
+      ],
+      "winner": {
+        "accepted_deck_swaps": 39,
+        "accepted_edits": 51,
+        "cpu_s": 5.472987,
+        "evaluations": 272240,
+        "final_score": 446,
+        "final_support": 21,
+        "initial_score": -1,
+        "rank": 1,
+        "seed_width": 0,
+        "source": "identity-fallback",
+        "stop": "local-minimum",
+        "terminal": {
+          "deck": {
+            "equal_neighbors": 9,
+            "lowest_neighbor": 446
+          },
+          "move": {
+            "equal_neighbors": 0,
+            "lowest_neighbor": 460
+          }
+        }
+      }
+    },
+    "en1": {
+      "certified_differences": [],
+      "correct_chars": 1027,
+      "coverage": 1027,
+      "cpu_s": 408.486288,
+      "errors": 8,
+      "legal_key": true,
+      "read": true,
+      "replayed_bodies": 9,
+      "scout": [
+        {
+          "covered": 704,
+          "distance": 2,
+          "prefix": 193,
+          "width": 16
+        },
+        {
+          "covered": 648,
+          "distance": 2,
+          "prefix": 174,
+          "width": 12
+        },
+        {
+          "covered": 724,
+          "distance": 1,
+          "prefix": 173,
+          "width": 14
+        },
+        {
+          "covered": 696,
+          "distance": 2,
+          "prefix": 170,
+          "width": 13
+        },
+        {
+          "covered": 623,
+          "distance": 3,
+          "prefix": 154,
+          "width": 11
+        },
+        {
+          "covered": 655,
+          "distance": 3,
+          "prefix": 149,
+          "width": 10
+        },
+        {
+          "covered": 553,
+          "distance": 13,
+          "prefix": 149,
+          "width": 8
+        },
+        {
+          "covered": 565,
+          "distance": 18,
+          "prefix": 147,
+          "width": 15
+        },
+        {
+          "covered": 559,
+          "distance": 17,
+          "prefix": 144,
+          "width": 9
+        }
+      ],
+      "scout_cpu_s": 400.003387,
+      "supplied_site_admitted": true,
+      "tried": [
+        {
+          "accepted_deck_swaps": 7,
+          "accepted_edits": 9,
+          "cpu_s": 0.944974,
+          "distance": 0,
+          "evaluations": 47642,
+          "final_score": 0,
+          "final_support": 13,
+          "initial_score": 507,
+          "rank": 1,
+          "seed_width": 16,
+          "source": "full-native-candidate",
+          "stop": "score-zero",
+          "terminal": {},
+          "wrong_cards": 0
+        },
+        {
+          "accepted_deck_swaps": 7,
+          "accepted_edits": 9,
+          "cpu_s": 0.910592,
+          "distance": 0,
+          "evaluations": 47642,
+          "final_score": 0,
+          "final_support": 13,
+          "initial_score": 678,
+          "rank": 2,
+          "seed_width": 12,
+          "source": "full-native-candidate",
+          "stop": "score-zero",
+          "terminal": {},
+          "wrong_cards": 0
+        },
+        {
+          "accepted_deck_swaps": 7,
+          "accepted_edits": 8,
+          "cpu_s": 0.915785,
+          "distance": 0,
+          "evaluations": 47642,
+          "final_score": 0,
+          "final_support": 13,
+          "initial_score": 466,
+          "rank": 3,
+          "seed_width": 14,
+          "source": "full-native-candidate",
+          "stop": "score-zero",
+          "terminal": {},
+          "wrong_cards": 0
+        }
+      ],
+      "winner": {
+        "accepted_deck_swaps": 7,
+        "accepted_edits": 9,
+        "cpu_s": 0.944974,
+        "distance": 0,
+        "evaluations": 47642,
+        "final_score": 0,
+        "final_support": 13,
+        "initial_score": 507,
+        "rank": 1,
+        "seed_width": 16,
+        "source": "full-native-candidate",
+        "stop": "score-zero",
+        "terminal": {},
+        "wrong_cards": 0
+      }
+    },
+    "en2": {
+      "correct_chars": null,
+      "coverage": 744,
+      "cpu_s": 408.561,
+      "errors": 8,
+      "legal_key": false,
+      "read": false,
+      "scout": [
+        {
+          "covered": 674,
+          "distance": 6,
+          "prefix": 199,
+          "width": 16
+        },
+        {
+          "covered": 638,
+          "distance": 5,
+          "prefix": 155,
+          "width": 11
+        },
+        {
+          "covered": 668,
+          "distance": 3,
+          "prefix": 127,
+          "width": 12
+        },
+        {
+          "covered": 640,
+          "distance": 5,
+          "prefix": 124,
+          "width": 10
+        },
+        {
+          "covered": 571,
+          "distance": 12,
+          "prefix": 121,
+          "width": 8
+        },
+        {
+          "covered": 569,
+          "distance": 15,
+          "prefix": 117,
+          "width": 13
+        },
+        {
+          "covered": 587,
+          "distance": 16,
+          "prefix": 116,
+          "width": 14
+        },
+        {
+          "covered": 553,
+          "distance": 16,
+          "prefix": 116,
+          "width": 9
+        },
+        {
+          "covered": 528,
+          "distance": 20,
+          "prefix": 116,
+          "width": 15
+        }
+      ],
+      "scout_cpu_s": 400.004124,
+      "supplied_site_admitted": true,
+      "tried": [
+        {
+          "accepted_deck_swaps": 19,
+          "accepted_edits": 22,
+          "cpu_s": 2.603724,
+          "distance": 3,
+          "evaluations": 136120,
+          "final_score": 292,
+          "final_support": 14,
+          "initial_score": 526,
+          "rank": 1,
+          "seed_width": 16,
+          "source": "full-native-candidate",
+          "stop": "local-minimum",
+          "terminal": {
+            "deck": {
+              "equal_neighbors": 6,
+              "lowest_neighbor": 292
+            },
+            "move": {
+              "equal_neighbors": 0,
+              "lowest_neighbor": 327
+            }
+          },
+          "wrong_cards": 29
+        },
+        {
+          "accepted_deck_swaps": 16,
+          "accepted_edits": 18,
+          "cpu_s": 2.11894,
+          "distance": 3,
+          "evaluations": 115702,
+          "final_score": 332,
+          "final_support": 11,
+          "initial_score": 566,
+          "rank": 2,
+          "seed_width": 11,
+          "source": "full-native-candidate",
+          "stop": "local-minimum",
+          "terminal": {
+            "deck": {
+              "equal_neighbors": 5,
+              "lowest_neighbor": 332
+            },
+            "move": {
+              "equal_neighbors": 0,
+              "lowest_neighbor": 376
+            }
+          },
+          "wrong_cards": 24
+        },
+        {
+          "accepted_deck_swaps": 27,
+          "accepted_edits": 29,
+          "cpu_s": 3.831905,
+          "distance": 5,
+          "evaluations": 190568,
+          "final_score": 308,
+          "final_support": 15,
+          "initial_score": 488,
+          "rank": 3,
+          "seed_width": 12,
+          "source": "full-native-candidate",
+          "stop": "local-minimum",
+          "terminal": {
+            "deck": {
+              "equal_neighbors": 10,
+              "lowest_neighbor": 308
+            },
+            "move": {
+              "equal_neighbors": 0,
+              "lowest_neighbor": 330
+            }
+          },
+          "wrong_cards": 32
+        }
+      ],
+      "winner": {
+        "accepted_deck_swaps": 19,
+        "accepted_edits": 22,
+        "cpu_s": 2.603724,
+        "distance": 3,
+        "evaluations": 136120,
+        "final_score": 292,
+        "final_support": 14,
+        "initial_score": 526,
+        "rank": 1,
+        "seed_width": 16,
+        "source": "full-native-candidate",
+        "stop": "local-minimum",
+        "terminal": {
+          "deck": {
+            "equal_neighbors": 6,
+            "lowest_neighbor": 292
+          },
+          "move": {
+            "equal_neighbors": 0,
+            "lowest_neighbor": 327
+          }
+        },
+        "wrong_cards": 29
+      }
+    },
+    "fi1": {
+      "correct_chars": null,
+      "coverage": 699,
+      "cpu_s": 3.012966,
+      "errors": 8,
+      "fallback": {
+        "distance": 12,
+        "exposed_edges": 0,
+        "first_conflict": {
+          "body": 6,
+          "index": 10,
+          "kind": "adjacent-reader-sites",
+          "site": 22
+        },
+        "prefix_lengths": [
+          5,
+          5,
+          5,
+          11,
+          11,
+          6,
+          10,
+          10,
+          10
+        ],
+        "reason": "native supplied-site prelude rejected; identity completion has no legal scout width",
+        "width": 0
+      },
+      "legal_key": false,
+      "read": false,
+      "scout": [],
+      "scout_cpu_s": 0.007608,
+      "supplied_site_admitted": false,
+      "tried": [
+        {
+          "accepted_deck_swaps": 24,
+          "accepted_edits": 31,
+          "cpu_s": 3.003193,
+          "distance": 15,
+          "evaluations": 170150,
+          "final_score": 337,
+          "final_support": 12,
+          "initial_score": -1,
+          "rank": 1,
+          "seed_width": 0,
+          "source": "identity-fallback",
+          "stop": "local-minimum",
+          "terminal": {
+            "deck": {
+              "equal_neighbors": 0,
+              "lowest_neighbor": 338
+            },
+            "move": {
+              "equal_neighbors": 0,
+              "lowest_neighbor": 354
+            }
+          },
+          "wrong_cards": 29
+        }
+      ],
+      "winner": {
+        "accepted_deck_swaps": 24,
+        "accepted_edits": 31,
+        "cpu_s": 3.003193,
+        "distance": 15,
+        "evaluations": 170150,
+        "final_score": 337,
+        "final_support": 12,
+        "initial_score": -1,
+        "rank": 1,
+        "seed_width": 0,
+        "source": "identity-fallback",
+        "stop": "local-minimum",
+        "terminal": {
+          "deck": {
+            "equal_neighbors": 0,
+            "lowest_neighbor": 338
+          },
+          "move": {
+            "equal_neighbors": 0,
+            "lowest_neighbor": 354
+          }
+        },
+        "wrong_cards": 29
+      }
+    },
+    "fi2": {
+      "correct_chars": null,
+      "coverage": 689,
+      "cpu_s": 414.7083,
+      "errors": 8,
+      "legal_key": false,
+      "read": false,
+      "scout": [
+        {
+          "covered": 594,
+          "distance": 18,
+          "prefix": 159,
+          "width": 16
+        },
+        {
+          "covered": 590,
+          "distance": 14,
+          "prefix": 140,
+          "width": 14
+        },
+        {
+          "covered": 600,
+          "distance": 19,
+          "prefix": 138,
+          "width": 15
+        },
+        {
+          "covered": 574,
+          "distance": 13,
+          "prefix": 138,
+          "width": 8
+        },
+        {
+          "covered": 551,
+          "distance": 16,
+          "prefix": 135,
+          "width": 9
+        },
+        {
+          "covered": 566,
+          "distance": 18,
+          "prefix": 133,
+          "width": 12
+        },
+        {
+          "covered": 542,
+          "distance": 19,
+          "prefix": 133,
+          "width": 10
+        },
+        {
+          "covered": 545,
+          "distance": 16,
+          "prefix": 131,
+          "width": 13
+        },
+        {
+          "covered": 572,
+          "distance": 16,
+          "prefix": 125,
+          "width": 11
+        }
+      ],
+      "scout_cpu_s": 400.003798,
+      "supplied_site_admitted": true,
+      "tried": [
+        {
+          "accepted_deck_swaps": 33,
+          "accepted_edits": 42,
+          "cpu_s": 5.093477,
+          "distance": 27,
+          "evaluations": 231404,
+          "final_score": 380,
+          "final_support": 26,
+          "initial_score": 843,
+          "rank": 1,
+          "seed_width": 16,
+          "source": "full-native-candidate",
+          "stop": "local-minimum",
+          "terminal": {
+            "deck": {
+              "equal_neighbors": 3,
+              "lowest_neighbor": 380
+            },
+            "move": {
+              "equal_neighbors": 0,
+              "lowest_neighbor": 397
+            }
+          },
+          "wrong_cards": 43
+        },
+        {
+          "accepted_deck_swaps": 32,
+          "accepted_edits": 36,
+          "cpu_s": 4.51973,
+          "distance": 12,
+          "evaluations": 224598,
+          "final_score": 375,
+          "final_support": 15,
+          "initial_score": 665,
+          "rank": 2,
+          "seed_width": 14,
+          "source": "full-native-candidate",
+          "stop": "local-minimum",
+          "terminal": {
+            "deck": {
+              "equal_neighbors": 2,
+              "lowest_neighbor": 375
+            },
+            "move": {
+              "equal_neighbors": 0,
+              "lowest_neighbor": 395
+            }
+          },
+          "wrong_cards": 39
+        },
+        {
+          "accepted_deck_swaps": 34,
+          "accepted_edits": 38,
+          "cpu_s": 5.089263,
+          "distance": 23,
+          "evaluations": 238210,
+          "final_score": 381,
+          "final_support": 20,
+          "initial_score": 735,
+          "rank": 3,
+          "seed_width": 15,
+          "source": "full-native-candidate",
+          "stop": "local-minimum",
+          "terminal": {
+            "deck": {
+              "equal_neighbors": 4,
+              "lowest_neighbor": 381
+            },
+            "move": {
+              "equal_neighbors": 0,
+              "lowest_neighbor": 388
+            }
+          },
+          "wrong_cards": 45
+        }
+      ],
+      "winner": {
+        "accepted_deck_swaps": 32,
+        "accepted_edits": 36,
+        "cpu_s": 4.51973,
+        "distance": 12,
+        "evaluations": 224598,
+        "final_score": 375,
+        "final_support": 15,
+        "initial_score": 665,
+        "rank": 2,
+        "seed_width": 14,
+        "source": "full-native-candidate",
+        "stop": "local-minimum",
+        "terminal": {
+          "deck": {
+            "equal_neighbors": 2,
+            "lowest_neighbor": 375
+          },
+          "move": {
+            "equal_neighbors": 0,
+            "lowest_neighbor": 395
+          }
+        },
+        "wrong_cards": 39
+      }
+    },
+    "positive": {
+      "certified_differences": [],
+      "correct_chars": 1027,
+      "coverage": 1027,
+      "cpu_s": 5.691611,
+      "errors": 0,
+      "legal_key": true,
+      "read": true,
+      "replayed_bodies": 9,
+      "scout_cpu_s": 0,
+      "supplied_site_admitted": null,
+      "tried": [
+        {
+          "accepted_deck_swaps": 0,
+          "accepted_edits": 0,
+          "cpu_s": 7.4e-05,
+          "distance": 0,
+          "evaluations": 0,
+          "final_score": 0,
+          "final_support": 13,
+          "initial_score": 0,
+          "rank": 1,
+          "seed_width": 13,
+          "source": "supplied-positive-control",
+          "stop": "score-zero",
+          "terminal": {},
+          "wrong_cards": 0
+        }
+      ],
+      "winner": {
+        "accepted_deck_swaps": 0,
+        "accepted_edits": 0,
+        "cpu_s": 7.4e-05,
+        "distance": 0,
+        "evaluations": 0,
+        "final_score": 0,
+        "final_support": 13,
+        "initial_score": 0,
+        "rank": 1,
+        "seed_width": 13,
+        "source": "supplied-positive-control",
+        "stop": "score-zero",
+        "terminal": {},
+        "wrong_cards": 0
+      }
+    },
+    "random-deck": {
+      "correct_chars": null,
+      "coverage": 663,
+      "cpu_s": 6.705723,
+      "errors": 83,
+      "fallback": {
+        "distance": 10,
+        "exposed_edges": 0,
+        "first_conflict": {
+          "body": 3,
+          "index": 4,
+          "kind": "adjacent-reader-sites",
+          "site": 72
+        },
+        "prefix_lengths": [
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "reason": "native supplied-site prelude rejected; identity completion has no legal scout width",
+        "width": 0
+      },
+      "legal_key": false,
+      "read": false,
+      "scout": [],
+      "scout_cpu_s": 0.006539,
+      "supplied_site_admitted": false,
+      "tried": [
+        {
+          "accepted_deck_swaps": 47,
+          "accepted_edits": 64,
+          "cpu_s": 6.697234,
+          "distance": 27,
+          "evaluations": 326688,
+          "final_score": 409,
+          "final_support": 23,
+          "initial_score": -1,
+          "rank": 1,
+          "seed_width": 0,
+          "source": "identity-fallback",
+          "stop": "local-minimum",
+          "terminal": {
+            "deck": {
+              "equal_neighbors": 3,
+              "lowest_neighbor": 409
+            },
+            "move": {
+              "equal_neighbors": 0,
+              "lowest_neighbor": 416
+            }
+          },
+          "wrong_cards": 82
+        }
+      ],
+      "winner": {
+        "accepted_deck_swaps": 47,
+        "accepted_edits": 64,
+        "cpu_s": 6.697234,
+        "distance": 27,
+        "evaluations": 326688,
+        "final_score": 409,
+        "final_support": 23,
+        "initial_score": -1,
+        "rank": 1,
+        "seed_width": 0,
+        "source": "identity-fallback",
+        "stop": "local-minimum",
+        "terminal": {
+          "deck": {
+            "equal_neighbors": 3,
+            "lowest_neighbor": 409
+          },
+          "move": {
+            "equal_neighbors": 0,
+            "lowest_neighbor": 416
+          }
+        },
+        "wrong_cards": 82
+      }
+    },
+    "shuffle": {
+      "correct_chars": null,
+      "coverage": 618,
+      "cpu_s": 5.381212,
+      "errors": 0,
+      "fallback": {
+        "exposed_edges": 0,
+        "first_conflict": {
+          "body": 3,
+          "index": 6,
+          "kind": "adjacent-reader-sites",
+          "site": 32
+        },
+        "prefix_lengths": [
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "reason": "native supplied-site prelude rejected; identity completion has no legal scout width",
+        "width": 0
+      },
+      "legal_key": false,
+      "read": false,
+      "scout": [],
+      "scout_cpu_s": 0.006173,
+      "supplied_site_admitted": false,
+      "tried": [
+        {
+          "accepted_deck_swaps": 39,
+          "accepted_edits": 50,
+          "cpu_s": 5.373068,
+          "evaluations": 272240,
+          "final_score": 447,
+          "final_support": 17,
+          "initial_score": -1,
+          "rank": 1,
+          "seed_width": 0,
+          "source": "identity-fallback",
+          "stop": "local-minimum",
+          "terminal": {
+            "deck": {
+              "equal_neighbors": 3,
+              "lowest_neighbor": 447
+            },
+            "move": {
+              "equal_neighbors": 0,
+              "lowest_neighbor": 455
+            }
+          }
+        }
+      ],
+      "winner": {
+        "accepted_deck_swaps": 39,
+        "accepted_edits": 50,
+        "cpu_s": 5.373068,
+        "evaluations": 272240,
+        "final_score": 447,
+        "final_support": 17,
+        "initial_score": -1,
+        "rank": 1,
+        "seed_width": 0,
+        "source": "identity-fallback",
+        "stop": "local-minimum",
+        "terminal": {
+          "deck": {
+            "equal_neighbors": 3,
+            "lowest_neighbor": 447
+          },
+          "move": {
+            "equal_neighbors": 0,
+            "lowest_neighbor": 455
+          }
+        }
+      }
+    }
+  },
+  "status": "FAIL",
+  "utc": "2026-11-29T05:08:27.270+00:00"
+}
