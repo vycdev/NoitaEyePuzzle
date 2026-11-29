@@ -1,0 +1,5573 @@
+{
+  "awake_s": 618.456,
+  "chosen": "A",
+  "counts": {
+    "A": {
+      "2058-stall": {
+        "24": {
+          "cpu_s": 11.534156,
+          "exact": 2,
+          "exact_text": 2,
+          "legal": 2,
+          "n": 2
+        },
+        "8": {
+          "cpu_s": 16.777002,
+          "exact": 3,
+          "exact_text": 3,
+          "legal": 3,
+          "n": 3
+        }
+      },
+      "new-dev": {
+        "16": {
+          "cpu_s": 22.381327,
+          "exact": 4,
+          "exact_text": 2,
+          "legal": 4,
+          "n": 4
+        },
+        "8": {
+          "cpu_s": 22.25556,
+          "exact": 4,
+          "exact_text": 2,
+          "legal": 4,
+          "n": 4
+        }
+      }
+    },
+    "B": {
+      "2058-stall": {
+        "24": {
+          "cpu_s": 11.531809,
+          "exact": 2,
+          "exact_text": 2,
+          "legal": 2,
+          "n": 2
+        },
+        "8": {
+          "cpu_s": 16.771587,
+          "exact": 3,
+          "exact_text": 3,
+          "legal": 3,
+          "n": 3
+        }
+      },
+      "new-dev": {
+        "16": {
+          "cpu_s": 22.379837,
+          "exact": 4,
+          "exact_text": 2,
+          "legal": 4,
+          "n": 4
+        },
+        "8": {
+          "cpu_s": 22.24316,
+          "exact": 4,
+          "exact_text": 2,
+          "legal": 4,
+          "n": 4
+        }
+      }
+    },
+    "C": {
+      "2058-stall": {
+        "24": {
+          "cpu_s": 1.201115,
+          "exact": 0,
+          "exact_text": 0,
+          "legal": 0,
+          "n": 2
+        },
+        "8": {
+          "cpu_s": 0.969259,
+          "exact": 0,
+          "exact_text": 0,
+          "legal": 0,
+          "n": 3
+        }
+      },
+      "new-dev": {
+        "16": {
+          "cpu_s": 8.388164,
+          "exact": 0,
+          "exact_text": 0,
+          "legal": 0,
+          "n": 4
+        },
+        "8": {
+          "cpu_s": 5.773366,
+          "exact": 0,
+          "exact_text": 0,
+          "legal": 0,
+          "n": 4
+        }
+      }
+    }
+  },
+  "cpu_s": 162.206342,
+  "fragments": {
+    "bytes": 37173,
+    "path": "results/nearrepair_2059_20261129/generated/stage1/fragments.json",
+    "sha256": "f629610729e13928b972040976895a29da4830c2dd339df36c20ff83481b115f"
+  },
+  "rows": {
+    "A-dev-en1-e16": {
+      "accepted_moves": 8,
+      "arm": "A",
+      "certified_differences": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "clock_cap": false,
+      "correct_chars": 1023,
+      "cpu_s": 5.626387,
+      "errors": 16,
+      "exact_read": true,
+      "exact_text": false,
+      "exact_witnesses": 53,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 16,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 67,
+          "initial_score": 607,
+          "moves": [
+            {
+              "depth": 76,
+              "pair": [
+                25,
+                82
+              ],
+              "score": 472,
+              "vote_rank": 0
+            },
+            {
+              "depth": 77,
+              "pair": [
+                53,
+                59
+              ],
+              "score": 322,
+              "vote_rank": 0
+            },
+            {
+              "depth": 77,
+              "pair": [
+                2,
+                36
+              ],
+              "score": 239,
+              "vote_rank": 0
+            },
+            {
+              "depth": 168,
+              "pair": [
+                1,
+                61
+              ],
+              "score": 203,
+              "vote_rank": 0
+            },
+            {
+              "depth": 180,
+              "pair": [
+                65,
+                71
+              ],
+              "score": 118,
+              "vote_rank": 0
+            },
+            {
+              "depth": 180,
+              "pair": [
+                6,
+                73
+              ],
+              "score": 40,
+              "vote_rank": 0
+            },
+            {
+              "depth": 220,
+              "pair": [
+                20,
+                76
+              ],
+              "score": 20,
+              "vote_rank": 1
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                44,
+                80
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 27224,
+          "phase": "A",
+          "rankings": 1,
+          "score_trajectory": [
+            607,
+            472,
+            322,
+            239,
+            203,
+            118,
+            40,
+            20,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "4439050e0c88e6983dbb268d55c45be6c7eff8f5f8478a37580576396b7dc8a1",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-dev-en1-e8": {
+      "accepted_moves": 4,
+      "arm": "A",
+      "certified_differences": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "clock_cap": false,
+      "correct_chars": 1023,
+      "cpu_s": 5.566678,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": false,
+      "exact_witnesses": 57,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 8,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 76,
+          "initial_score": 265,
+          "moves": [
+            {
+              "depth": 153,
+              "pair": [
+                47,
+                59
+              ],
+              "score": 154,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                45,
+                60
+              ],
+              "score": 65,
+              "vote_rank": 0
+            },
+            {
+              "depth": 414,
+              "pair": [
+                17,
+                40
+              ],
+              "score": 30,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                10,
+                39
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 13612,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            265,
+            154,
+            65,
+            30,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "4734f193f7b9e348c50c6e94c71824fff367bcb8713823f61b2f5f0e335bf17c",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-dev-en2-e16": {
+      "accepted_moves": 8,
+      "arm": "A",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.590965,
+      "errors": 16,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 64,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 16,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 67,
+          "initial_score": 331,
+          "moves": [
+            {
+              "depth": 67,
+              "pair": [
+                11,
+                42
+              ],
+              "score": 294,
+              "vote_rank": 0
+            },
+            {
+              "depth": 67,
+              "pair": [
+                13,
+                59
+              ],
+              "score": 260,
+              "vote_rank": 0
+            },
+            {
+              "depth": 67,
+              "pair": [
+                56,
+                68
+              ],
+              "score": 206,
+              "vote_rank": 0
+            },
+            {
+              "depth": 67,
+              "pair": [
+                3,
+                55
+              ],
+              "score": 164,
+              "vote_rank": 0
+            },
+            {
+              "depth": 67,
+              "pair": [
+                27,
+                52
+              ],
+              "score": 121,
+              "vote_rank": 0
+            },
+            {
+              "depth": 67,
+              "pair": [
+                2,
+                73
+              ],
+              "score": 73,
+              "vote_rank": 0
+            },
+            {
+              "depth": 121,
+              "pair": [
+                17,
+                23
+              ],
+              "score": 33,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                26,
+                67
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 27224,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            331,
+            294,
+            260,
+            206,
+            164,
+            121,
+            73,
+            33,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "549b606883d2222b0db4b3cdbc023e16475a5cf6dfd3e02da47f21cb8fd2576f",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-dev-en2-e8": {
+      "accepted_moves": 4,
+      "arm": "A",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.565008,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 56,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 8,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 175,
+          "initial_score": 209,
+          "moves": [
+            {
+              "depth": 175,
+              "pair": [
+                19,
+                62
+              ],
+              "score": 113,
+              "vote_rank": 0
+            },
+            {
+              "depth": 175,
+              "pair": [
+                30,
+                31
+              ],
+              "score": 69,
+              "vote_rank": 0
+            },
+            {
+              "depth": 257,
+              "pair": [
+                70,
+                82
+              ],
+              "score": 30,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                12,
+                18
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 13612,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            209,
+            113,
+            69,
+            30,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "14eb4c1f6dba87c46a45e762a2492f3791bdcedb3d53498f2bd6b4685a2047d3",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-dev-fi1-e16": {
+      "accepted_moves": 8,
+      "arm": "A",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.57595,
+      "errors": 16,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 83,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 16,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 39,
+          "initial_score": 338,
+          "moves": [
+            {
+              "depth": 48,
+              "pair": [
+                3,
+                36
+              ],
+              "score": 231,
+              "vote_rank": 0
+            },
+            {
+              "depth": 48,
+              "pair": [
+                48,
+                54
+              ],
+              "score": 170,
+              "vote_rank": 0
+            },
+            {
+              "depth": 48,
+              "pair": [
+                23,
+                73
+              ],
+              "score": 126,
+              "vote_rank": 0
+            },
+            {
+              "depth": 48,
+              "pair": [
+                41,
+                78
+              ],
+              "score": 94,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                34,
+                80
+              ],
+              "score": 55,
+              "vote_rank": 0
+            },
+            {
+              "depth": 149,
+              "pair": [
+                21,
+                42
+              ],
+              "score": 29,
+              "vote_rank": 0
+            },
+            {
+              "depth": 183,
+              "pair": [
+                9,
+                29
+              ],
+              "score": 7,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                19,
+                39
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 27224,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            338,
+            231,
+            170,
+            126,
+            94,
+            55,
+            29,
+            7,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "3a1cd0ad007ebb7e35ba7ced83b10a4babdfc951868cda218e1952e482e8e271",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-dev-fi1-e8": {
+      "accepted_moves": 4,
+      "arm": "A",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.565891,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 77,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 8,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 81,
+          "initial_score": 185,
+          "moves": [
+            {
+              "depth": 81,
+              "pair": [
+                37,
+                74
+              ],
+              "score": 97,
+              "vote_rank": 0
+            },
+            {
+              "depth": 132,
+              "pair": [
+                41,
+                55
+              ],
+              "score": 38,
+              "vote_rank": 0
+            },
+            {
+              "depth": 156,
+              "pair": [
+                14,
+                39
+              ],
+              "score": 19,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                52,
+                61
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 13612,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            185,
+            97,
+            38,
+            19,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "11ff048c950aaebe6a56d16f1dc3636da088eb66282bf829d54a374b116dea8d",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-dev-fi2-e16": {
+      "accepted_moves": 8,
+      "arm": "A",
+      "certified_differences": [
+        [
+          2,
+          24
+        ]
+      ],
+      "clock_cap": false,
+      "correct_chars": 1026,
+      "cpu_s": 5.588025,
+      "errors": 16,
+      "exact_read": true,
+      "exact_text": false,
+      "exact_witnesses": 139,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 16,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 67,
+          "initial_score": 422,
+          "moves": [
+            {
+              "depth": 150,
+              "pair": [
+                15,
+                58
+              ],
+              "score": 215,
+              "vote_rank": 0
+            },
+            {
+              "depth": 150,
+              "pair": [
+                32,
+                73
+              ],
+              "score": 145,
+              "vote_rank": 0
+            },
+            {
+              "depth": 150,
+              "pair": [
+                47,
+                52
+              ],
+              "score": 106,
+              "vote_rank": 0
+            },
+            {
+              "depth": 150,
+              "pair": [
+                31,
+                37
+              ],
+              "score": 77,
+              "vote_rank": 0
+            },
+            {
+              "depth": 225,
+              "pair": [
+                45,
+                76
+              ],
+              "score": 52,
+              "vote_rank": 0
+            },
+            {
+              "depth": 225,
+              "pair": [
+                43,
+                78
+              ],
+              "score": 31,
+              "vote_rank": 0
+            },
+            {
+              "depth": 343,
+              "pair": [
+                14,
+                72
+              ],
+              "score": 8,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                46,
+                50
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 27224,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            422,
+            215,
+            145,
+            106,
+            77,
+            52,
+            31,
+            8,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "6a0992a1b2aab15a940057e2d18e650fb6b9b0c84881381457517dedec376b80",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-dev-fi2-e8": {
+      "accepted_moves": 4,
+      "arm": "A",
+      "certified_differences": [
+        [
+          2,
+          24
+        ]
+      ],
+      "clock_cap": false,
+      "correct_chars": 1026,
+      "cpu_s": 5.557983,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": false,
+      "exact_witnesses": 113,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 8,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 103,
+          "initial_score": 379,
+          "moves": [
+            {
+              "depth": 162,
+              "pair": [
+                58,
+                72
+              ],
+              "score": 178,
+              "vote_rank": 0
+            },
+            {
+              "depth": 176,
+              "pair": [
+                50,
+                69
+              ],
+              "score": 39,
+              "vote_rank": 0
+            },
+            {
+              "depth": 254,
+              "pair": [
+                32,
+                46
+              ],
+              "score": 14,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                9,
+                37
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 13612,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            379,
+            178,
+            39,
+            14,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "5cebb26d60584c44ae268f386b310e4a8101aa975f4df1e28a15ae6cfa997e43",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-old-en1-e8": {
+      "accepted_moves": 3,
+      "arm": "A",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.552508,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 61,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 5,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 405,
+          "initial_score": 60,
+          "moves": [
+            {
+              "depth": 405,
+              "pair": [
+                8,
+                46
+              ],
+              "score": 33,
+              "vote_rank": 0
+            },
+            {
+              "depth": 345,
+              "pair": [
+                14,
+                16
+              ],
+              "score": 18,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                14,
+                37
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 10209,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            60,
+            33,
+            18,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "2058-stall",
+      "score_zero": true,
+      "selected_key_sha256": "3def94779936ee0e874ade467d647238211d28236d365957fb756cdb3fbdf544",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-old-en2-e24": {
+      "accepted_moves": 31,
+      "arm": "A",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.823256,
+      "errors": 24,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 77,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 35,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 176,
+          "initial_score": 675,
+          "moves": [
+            {
+              "depth": 93,
+              "pair": [
+                3,
+                36
+              ],
+              "score": 583,
+              "vote_rank": 0
+            },
+            {
+              "depth": 93,
+              "pair": [
+                78,
+                80
+              ],
+              "score": 524,
+              "vote_rank": 0
+            },
+            {
+              "depth": 93,
+              "pair": [
+                33,
+                42
+              ],
+              "score": 495,
+              "vote_rank": 0
+            },
+            {
+              "depth": 93,
+              "pair": [
+                23,
+                75
+              ],
+              "score": 462,
+              "vote_rank": 0
+            },
+            {
+              "depth": 93,
+              "pair": [
+                9,
+                59
+              ],
+              "score": 438,
+              "vote_rank": 0
+            },
+            {
+              "depth": 93,
+              "pair": [
+                31,
+                64
+              ],
+              "score": 419,
+              "vote_rank": 1791
+            },
+            {
+              "depth": 93,
+              "pair": [
+                14,
+                37
+              ],
+              "score": 402,
+              "vote_rank": 69
+            },
+            {
+              "depth": 93,
+              "pair": [
+                20,
+                39
+              ],
+              "score": 382,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                35,
+                72
+              ],
+              "score": 369,
+              "vote_rank": 0
+            },
+            {
+              "depth": 77,
+              "pair": [
+                6,
+                21
+              ],
+              "score": 353,
+              "vote_rank": 0
+            },
+            {
+              "depth": 77,
+              "pair": [
+                39,
+                80
+              ],
+              "score": 336,
+              "vote_rank": 0
+            },
+            {
+              "depth": 77,
+              "pair": [
+                32,
+                60
+              ],
+              "score": 322,
+              "vote_rank": 657
+            },
+            {
+              "depth": 77,
+              "pair": [
+                2,
+                59
+              ],
+              "score": 303,
+              "vote_rank": 1079
+            },
+            {
+              "depth": 77,
+              "pair": [
+                1,
+                39
+              ],
+              "score": 285,
+              "vote_rank": 0
+            },
+            {
+              "depth": 102,
+              "pair": [
+                45,
+                78
+              ],
+              "score": 261,
+              "vote_rank": 87
+            },
+            {
+              "depth": 102,
+              "pair": [
+                2,
+                4
+              ],
+              "score": 242,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                12,
+                78
+              ],
+              "score": 219,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                23,
+                75
+              ],
+              "score": 168,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                1,
+                15
+              ],
+              "score": 151,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                6,
+                10
+              ],
+              "score": 135,
+              "vote_rank": 0
+            },
+            {
+              "depth": 117,
+              "pair": [
+                6,
+                81
+              ],
+              "score": 116,
+              "vote_rank": 0
+            },
+            {
+              "depth": 117,
+              "pair": [
+                40,
+                41
+              ],
+              "score": 96,
+              "vote_rank": 0
+            },
+            {
+              "depth": 117,
+              "pair": [
+                45,
+                70
+              ],
+              "score": 80,
+              "vote_rank": 0
+            },
+            {
+              "depth": 117,
+              "pair": [
+                15,
+                56
+              ],
+              "score": 66,
+              "vote_rank": 0
+            },
+            {
+              "depth": 102,
+              "pair": [
+                20,
+                57
+              ],
+              "score": 53,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                6,
+                78
+              ],
+              "score": 40,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                6,
+                56
+              ],
+              "score": 29,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                41,
+                55
+              ],
+              "score": 21,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                14,
+                20
+              ],
+              "score": 15,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                27,
+                45
+              ],
+              "score": 10,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                20,
+                27
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 105493,
+          "phase": "A",
+          "rankings": 5,
+          "score_trajectory": [
+            675,
+            583,
+            524,
+            495,
+            462,
+            438,
+            419,
+            402,
+            382,
+            369,
+            353,
+            336,
+            322,
+            303,
+            285,
+            261,
+            242,
+            219,
+            168,
+            151,
+            135,
+            116,
+            96,
+            80,
+            66,
+            53,
+            40,
+            29,
+            21,
+            15,
+            10,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "2058-stall",
+      "score_zero": true,
+      "selected_key_sha256": "63e666ea8fd78939c1576c5f3e31ac65e36c2d3e61048ffa145be95fc57693db",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-old-en2-e8": {
+      "accepted_moves": 5,
+      "arm": "A",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.608588,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 51,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 6,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 419,
+          "initial_score": 70,
+          "moves": [
+            {
+              "depth": 58,
+              "pair": [
+                61,
+                81
+              ],
+              "score": 44,
+              "vote_rank": 0
+            },
+            {
+              "depth": 58,
+              "pair": [
+                6,
+                57
+              ],
+              "score": 32,
+              "vote_rank": 1037
+            },
+            {
+              "depth": 300,
+              "pair": [
+                57,
+                61
+              ],
+              "score": 26,
+              "vote_rank": 0
+            },
+            {
+              "depth": 419,
+              "pair": [
+                57,
+                79
+              ],
+              "score": 14,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                56,
+                79
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 17015,
+          "phase": "A",
+          "rankings": 1,
+          "score_trajectory": [
+            70,
+            44,
+            32,
+            26,
+            14,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "2058-stall",
+      "score_zero": true,
+      "selected_key_sha256": "5be71c681ef222fd9f31f6682abbfe312ed965c5a15a1e3293b7a4699d94fdf3",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-old-fi2-e24": {
+      "accepted_moves": 22,
+      "arm": "A",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.7109,
+      "errors": 24,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 62,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 32,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 272,
+          "initial_score": 510,
+          "moves": [
+            {
+              "depth": 201,
+              "pair": [
+                58,
+                81
+              ],
+              "score": 445,
+              "vote_rank": 0
+            },
+            {
+              "depth": 201,
+              "pair": [
+                28,
+                66
+              ],
+              "score": 378,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                43,
+                69
+              ],
+              "score": 338,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                43,
+                64
+              ],
+              "score": 306,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                14,
+                37
+              ],
+              "score": 271,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                4,
+                82
+              ],
+              "score": 247,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                15,
+                21
+              ],
+              "score": 220,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                62,
+                64
+              ],
+              "score": 199,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                8,
+                31
+              ],
+              "score": 168,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                0,
+                32
+              ],
+              "score": 151,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                24,
+                58
+              ],
+              "score": 132,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                32,
+                41
+              ],
+              "score": 117,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                25,
+                36
+              ],
+              "score": 102,
+              "vote_rank": 0
+            },
+            {
+              "depth": 129,
+              "pair": [
+                19,
+                30
+              ],
+              "score": 84,
+              "vote_rank": 0
+            },
+            {
+              "depth": 277,
+              "pair": [
+                19,
+                75
+              ],
+              "score": 62,
+              "vote_rank": 0
+            },
+            {
+              "depth": 277,
+              "pair": [
+                11,
+                66
+              ],
+              "score": 49,
+              "vote_rank": 0
+            },
+            {
+              "depth": 277,
+              "pair": [
+                1,
+                11
+              ],
+              "score": 31,
+              "vote_rank": 0
+            },
+            {
+              "depth": 274,
+              "pair": [
+                17,
+                52
+              ],
+              "score": 25,
+              "vote_rank": 7
+            },
+            {
+              "depth": 274,
+              "pair": [
+                25,
+                57
+              ],
+              "score": 18,
+              "vote_rank": 0
+            },
+            {
+              "depth": 274,
+              "pair": [
+                25,
+                31
+              ],
+              "score": 9,
+              "vote_rank": 0
+            },
+            {
+              "depth": 198,
+              "pair": [
+                13,
+                54
+              ],
+              "score": 5,
+              "vote_rank": 24
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                17,
+                54
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 74866,
+          "phase": "A",
+          "rankings": 2,
+          "score_trajectory": [
+            510,
+            445,
+            378,
+            338,
+            306,
+            271,
+            247,
+            220,
+            199,
+            168,
+            151,
+            132,
+            117,
+            102,
+            84,
+            62,
+            49,
+            31,
+            25,
+            18,
+            9,
+            5,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "2058-stall",
+      "score_zero": true,
+      "selected_key_sha256": "deecf38fed7088616762d1fa15cce8874b56bf68f9b38f23ff95760b587cc8c6",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "A-old-fi2-e8": {
+      "accepted_moves": 11,
+      "arm": "A",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.615906,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 71,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 18,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 275,
+          "initial_score": 397,
+          "moves": [
+            {
+              "depth": 204,
+              "pair": [
+                19,
+                77
+              ],
+              "score": 289,
+              "vote_rank": 0
+            },
+            {
+              "depth": 204,
+              "pair": [
+                31,
+                56
+              ],
+              "score": 245,
+              "vote_rank": 0
+            },
+            {
+              "depth": 147,
+              "pair": [
+                0,
+                60
+              ],
+              "score": 211,
+              "vote_rank": 0
+            },
+            {
+              "depth": 147,
+              "pair": [
+                21,
+                26
+              ],
+              "score": 169,
+              "vote_rank": 0
+            },
+            {
+              "depth": 147,
+              "pair": [
+                10,
+                49
+              ],
+              "score": 135,
+              "vote_rank": 0
+            },
+            {
+              "depth": 206,
+              "pair": [
+                60,
+                69
+              ],
+              "score": 113,
+              "vote_rank": 0
+            },
+            {
+              "depth": 206,
+              "pair": [
+                7,
+                25
+              ],
+              "score": 90,
+              "vote_rank": 2091
+            },
+            {
+              "depth": 206,
+              "pair": [
+                25,
+                41
+              ],
+              "score": 63,
+              "vote_rank": 0
+            },
+            {
+              "depth": 300,
+              "pair": [
+                37,
+                60
+              ],
+              "score": 44,
+              "vote_rank": 0
+            },
+            {
+              "depth": 300,
+              "pair": [
+                33,
+                38
+              ],
+              "score": 38,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                6,
+                33
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 37433,
+          "phase": "A",
+          "rankings": 1,
+          "score_trajectory": [
+            397,
+            289,
+            245,
+            211,
+            169,
+            135,
+            113,
+            90,
+            63,
+            44,
+            38,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "2058-stall",
+      "score_zero": true,
+      "selected_key_sha256": "b561449176e8ef7ae17c890ba44ae5b7f3b5a3896031b927d185a8e032e5ec3d",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-dev-en1-e16": {
+      "accepted_moves": 8,
+      "arm": "B",
+      "certified_differences": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "clock_cap": false,
+      "correct_chars": 1023,
+      "cpu_s": 5.626706,
+      "errors": 16,
+      "exact_read": true,
+      "exact_text": false,
+      "exact_witnesses": 53,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 16,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 67,
+          "initial_score": 607,
+          "moves": [
+            {
+              "depth": 76,
+              "pair": [
+                25,
+                82
+              ],
+              "score": 472,
+              "vote_rank": 0
+            },
+            {
+              "depth": 77,
+              "pair": [
+                53,
+                59
+              ],
+              "score": 322,
+              "vote_rank": 0
+            },
+            {
+              "depth": 77,
+              "pair": [
+                2,
+                36
+              ],
+              "score": 239,
+              "vote_rank": 0
+            },
+            {
+              "depth": 168,
+              "pair": [
+                1,
+                61
+              ],
+              "score": 203,
+              "vote_rank": 0
+            },
+            {
+              "depth": 180,
+              "pair": [
+                65,
+                71
+              ],
+              "score": 118,
+              "vote_rank": 0
+            },
+            {
+              "depth": 180,
+              "pair": [
+                6,
+                73
+              ],
+              "score": 40,
+              "vote_rank": 0
+            },
+            {
+              "depth": 220,
+              "pair": [
+                20,
+                76
+              ],
+              "score": 20,
+              "vote_rank": 1
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                44,
+                80
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 27224,
+          "phase": "A",
+          "rankings": 1,
+          "score_trajectory": [
+            607,
+            472,
+            322,
+            239,
+            203,
+            118,
+            40,
+            20,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "4439050e0c88e6983dbb268d55c45be6c7eff8f5f8478a37580576396b7dc8a1",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-dev-en1-e8": {
+      "accepted_moves": 4,
+      "arm": "B",
+      "certified_differences": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "clock_cap": false,
+      "correct_chars": 1023,
+      "cpu_s": 5.567437,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": false,
+      "exact_witnesses": 57,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 8,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 76,
+          "initial_score": 265,
+          "moves": [
+            {
+              "depth": 153,
+              "pair": [
+                47,
+                59
+              ],
+              "score": 154,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                45,
+                60
+              ],
+              "score": 65,
+              "vote_rank": 0
+            },
+            {
+              "depth": 414,
+              "pair": [
+                17,
+                40
+              ],
+              "score": 30,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                10,
+                39
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 13612,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            265,
+            154,
+            65,
+            30,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "4734f193f7b9e348c50c6e94c71824fff367bcb8713823f61b2f5f0e335bf17c",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-dev-en2-e16": {
+      "accepted_moves": 8,
+      "arm": "B",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.592944,
+      "errors": 16,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 64,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 16,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 67,
+          "initial_score": 331,
+          "moves": [
+            {
+              "depth": 67,
+              "pair": [
+                11,
+                42
+              ],
+              "score": 294,
+              "vote_rank": 0
+            },
+            {
+              "depth": 67,
+              "pair": [
+                13,
+                59
+              ],
+              "score": 260,
+              "vote_rank": 0
+            },
+            {
+              "depth": 67,
+              "pair": [
+                56,
+                68
+              ],
+              "score": 206,
+              "vote_rank": 0
+            },
+            {
+              "depth": 67,
+              "pair": [
+                3,
+                55
+              ],
+              "score": 164,
+              "vote_rank": 0
+            },
+            {
+              "depth": 67,
+              "pair": [
+                27,
+                52
+              ],
+              "score": 121,
+              "vote_rank": 0
+            },
+            {
+              "depth": 67,
+              "pair": [
+                2,
+                73
+              ],
+              "score": 73,
+              "vote_rank": 0
+            },
+            {
+              "depth": 121,
+              "pair": [
+                17,
+                23
+              ],
+              "score": 33,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                26,
+                67
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 27224,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            331,
+            294,
+            260,
+            206,
+            164,
+            121,
+            73,
+            33,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "549b606883d2222b0db4b3cdbc023e16475a5cf6dfd3e02da47f21cb8fd2576f",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-dev-en2-e8": {
+      "accepted_moves": 4,
+      "arm": "B",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.562961,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 56,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 8,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 175,
+          "initial_score": 209,
+          "moves": [
+            {
+              "depth": 175,
+              "pair": [
+                19,
+                62
+              ],
+              "score": 113,
+              "vote_rank": 0
+            },
+            {
+              "depth": 175,
+              "pair": [
+                30,
+                31
+              ],
+              "score": 69,
+              "vote_rank": 0
+            },
+            {
+              "depth": 257,
+              "pair": [
+                70,
+                82
+              ],
+              "score": 30,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                12,
+                18
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 13612,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            209,
+            113,
+            69,
+            30,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "14eb4c1f6dba87c46a45e762a2492f3791bdcedb3d53498f2bd6b4685a2047d3",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-dev-fi1-e16": {
+      "accepted_moves": 8,
+      "arm": "B",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.573155,
+      "errors": 16,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 83,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 16,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 39,
+          "initial_score": 338,
+          "moves": [
+            {
+              "depth": 48,
+              "pair": [
+                3,
+                36
+              ],
+              "score": 231,
+              "vote_rank": 0
+            },
+            {
+              "depth": 48,
+              "pair": [
+                48,
+                54
+              ],
+              "score": 170,
+              "vote_rank": 0
+            },
+            {
+              "depth": 48,
+              "pair": [
+                23,
+                73
+              ],
+              "score": 126,
+              "vote_rank": 0
+            },
+            {
+              "depth": 48,
+              "pair": [
+                41,
+                78
+              ],
+              "score": 94,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                34,
+                80
+              ],
+              "score": 55,
+              "vote_rank": 0
+            },
+            {
+              "depth": 149,
+              "pair": [
+                21,
+                42
+              ],
+              "score": 29,
+              "vote_rank": 0
+            },
+            {
+              "depth": 183,
+              "pair": [
+                9,
+                29
+              ],
+              "score": 7,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                19,
+                39
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 27224,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            338,
+            231,
+            170,
+            126,
+            94,
+            55,
+            29,
+            7,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "3a1cd0ad007ebb7e35ba7ced83b10a4babdfc951868cda218e1952e482e8e271",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-dev-fi1-e8": {
+      "accepted_moves": 4,
+      "arm": "B",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.546008,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 77,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 8,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 81,
+          "initial_score": 185,
+          "moves": [
+            {
+              "depth": 81,
+              "pair": [
+                37,
+                74
+              ],
+              "score": 97,
+              "vote_rank": 0
+            },
+            {
+              "depth": 132,
+              "pair": [
+                41,
+                55
+              ],
+              "score": 38,
+              "vote_rank": 0
+            },
+            {
+              "depth": 156,
+              "pair": [
+                14,
+                39
+              ],
+              "score": 19,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                52,
+                61
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 13612,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            185,
+            97,
+            38,
+            19,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "11ff048c950aaebe6a56d16f1dc3636da088eb66282bf829d54a374b116dea8d",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-dev-fi2-e16": {
+      "accepted_moves": 8,
+      "arm": "B",
+      "certified_differences": [
+        [
+          2,
+          24
+        ]
+      ],
+      "clock_cap": false,
+      "correct_chars": 1026,
+      "cpu_s": 5.587032,
+      "errors": 16,
+      "exact_read": true,
+      "exact_text": false,
+      "exact_witnesses": 139,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 16,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 67,
+          "initial_score": 422,
+          "moves": [
+            {
+              "depth": 150,
+              "pair": [
+                15,
+                58
+              ],
+              "score": 215,
+              "vote_rank": 0
+            },
+            {
+              "depth": 150,
+              "pair": [
+                32,
+                73
+              ],
+              "score": 145,
+              "vote_rank": 0
+            },
+            {
+              "depth": 150,
+              "pair": [
+                47,
+                52
+              ],
+              "score": 106,
+              "vote_rank": 0
+            },
+            {
+              "depth": 150,
+              "pair": [
+                31,
+                37
+              ],
+              "score": 77,
+              "vote_rank": 0
+            },
+            {
+              "depth": 225,
+              "pair": [
+                45,
+                76
+              ],
+              "score": 52,
+              "vote_rank": 0
+            },
+            {
+              "depth": 225,
+              "pair": [
+                43,
+                78
+              ],
+              "score": 31,
+              "vote_rank": 0
+            },
+            {
+              "depth": 343,
+              "pair": [
+                14,
+                72
+              ],
+              "score": 8,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                46,
+                50
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 27224,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            422,
+            215,
+            145,
+            106,
+            77,
+            52,
+            31,
+            8,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "6a0992a1b2aab15a940057e2d18e650fb6b9b0c84881381457517dedec376b80",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-dev-fi2-e8": {
+      "accepted_moves": 4,
+      "arm": "B",
+      "certified_differences": [
+        [
+          2,
+          24
+        ]
+      ],
+      "clock_cap": false,
+      "correct_chars": 1026,
+      "cpu_s": 5.566754,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": false,
+      "exact_witnesses": 113,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 8,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 103,
+          "initial_score": 379,
+          "moves": [
+            {
+              "depth": 162,
+              "pair": [
+                58,
+                72
+              ],
+              "score": 178,
+              "vote_rank": 0
+            },
+            {
+              "depth": 176,
+              "pair": [
+                50,
+                69
+              ],
+              "score": 39,
+              "vote_rank": 0
+            },
+            {
+              "depth": 254,
+              "pair": [
+                32,
+                46
+              ],
+              "score": 14,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                9,
+                37
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 13612,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            379,
+            178,
+            39,
+            14,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "new-dev",
+      "score_zero": true,
+      "selected_key_sha256": "5cebb26d60584c44ae268f386b310e4a8101aa975f4df1e28a15ae6cfa997e43",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-old-en1-e8": {
+      "accepted_moves": 3,
+      "arm": "B",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.545409,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 61,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 5,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 405,
+          "initial_score": 60,
+          "moves": [
+            {
+              "depth": 405,
+              "pair": [
+                8,
+                46
+              ],
+              "score": 33,
+              "vote_rank": 0
+            },
+            {
+              "depth": 345,
+              "pair": [
+                14,
+                16
+              ],
+              "score": 18,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                14,
+                37
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 10209,
+          "phase": "A",
+          "rankings": 0,
+          "score_trajectory": [
+            60,
+            33,
+            18,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "2058-stall",
+      "score_zero": true,
+      "selected_key_sha256": "3def94779936ee0e874ade467d647238211d28236d365957fb756cdb3fbdf544",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-old-en2-e24": {
+      "accepted_moves": 31,
+      "arm": "B",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.826257,
+      "errors": 24,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 77,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 35,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 176,
+          "initial_score": 675,
+          "moves": [
+            {
+              "depth": 93,
+              "pair": [
+                3,
+                36
+              ],
+              "score": 583,
+              "vote_rank": 0
+            },
+            {
+              "depth": 93,
+              "pair": [
+                78,
+                80
+              ],
+              "score": 524,
+              "vote_rank": 0
+            },
+            {
+              "depth": 93,
+              "pair": [
+                33,
+                42
+              ],
+              "score": 495,
+              "vote_rank": 0
+            },
+            {
+              "depth": 93,
+              "pair": [
+                23,
+                75
+              ],
+              "score": 462,
+              "vote_rank": 0
+            },
+            {
+              "depth": 93,
+              "pair": [
+                9,
+                59
+              ],
+              "score": 438,
+              "vote_rank": 0
+            },
+            {
+              "depth": 93,
+              "pair": [
+                31,
+                64
+              ],
+              "score": 419,
+              "vote_rank": 1791
+            },
+            {
+              "depth": 93,
+              "pair": [
+                14,
+                37
+              ],
+              "score": 402,
+              "vote_rank": 69
+            },
+            {
+              "depth": 93,
+              "pair": [
+                20,
+                39
+              ],
+              "score": 382,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                35,
+                72
+              ],
+              "score": 369,
+              "vote_rank": 0
+            },
+            {
+              "depth": 77,
+              "pair": [
+                6,
+                21
+              ],
+              "score": 353,
+              "vote_rank": 0
+            },
+            {
+              "depth": 77,
+              "pair": [
+                39,
+                80
+              ],
+              "score": 336,
+              "vote_rank": 0
+            },
+            {
+              "depth": 77,
+              "pair": [
+                32,
+                60
+              ],
+              "score": 322,
+              "vote_rank": 657
+            },
+            {
+              "depth": 77,
+              "pair": [
+                2,
+                59
+              ],
+              "score": 303,
+              "vote_rank": 1079
+            },
+            {
+              "depth": 77,
+              "pair": [
+                1,
+                39
+              ],
+              "score": 285,
+              "vote_rank": 0
+            },
+            {
+              "depth": 102,
+              "pair": [
+                45,
+                78
+              ],
+              "score": 261,
+              "vote_rank": 87
+            },
+            {
+              "depth": 102,
+              "pair": [
+                2,
+                4
+              ],
+              "score": 242,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                12,
+                78
+              ],
+              "score": 219,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                23,
+                75
+              ],
+              "score": 168,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                1,
+                15
+              ],
+              "score": 151,
+              "vote_rank": 0
+            },
+            {
+              "depth": 123,
+              "pair": [
+                6,
+                10
+              ],
+              "score": 135,
+              "vote_rank": 0
+            },
+            {
+              "depth": 117,
+              "pair": [
+                6,
+                81
+              ],
+              "score": 116,
+              "vote_rank": 0
+            },
+            {
+              "depth": 117,
+              "pair": [
+                40,
+                41
+              ],
+              "score": 96,
+              "vote_rank": 0
+            },
+            {
+              "depth": 117,
+              "pair": [
+                45,
+                70
+              ],
+              "score": 80,
+              "vote_rank": 0
+            },
+            {
+              "depth": 117,
+              "pair": [
+                15,
+                56
+              ],
+              "score": 66,
+              "vote_rank": 0
+            },
+            {
+              "depth": 102,
+              "pair": [
+                20,
+                57
+              ],
+              "score": 53,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                6,
+                78
+              ],
+              "score": 40,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                6,
+                56
+              ],
+              "score": 29,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                41,
+                55
+              ],
+              "score": 21,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                14,
+                20
+              ],
+              "score": 15,
+              "vote_rank": 0
+            },
+            {
+              "depth": 233,
+              "pair": [
+                27,
+                45
+              ],
+              "score": 10,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                20,
+                27
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 105493,
+          "phase": "A",
+          "rankings": 5,
+          "score_trajectory": [
+            675,
+            583,
+            524,
+            495,
+            462,
+            438,
+            419,
+            402,
+            382,
+            369,
+            353,
+            336,
+            322,
+            303,
+            285,
+            261,
+            242,
+            219,
+            168,
+            151,
+            135,
+            116,
+            96,
+            80,
+            66,
+            53,
+            40,
+            29,
+            21,
+            15,
+            10,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "2058-stall",
+      "score_zero": true,
+      "selected_key_sha256": "63e666ea8fd78939c1576c5f3e31ac65e36c2d3e61048ffa145be95fc57693db",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-old-en2-e8": {
+      "accepted_moves": 5,
+      "arm": "B",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.611279,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 51,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 6,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 419,
+          "initial_score": 70,
+          "moves": [
+            {
+              "depth": 58,
+              "pair": [
+                61,
+                81
+              ],
+              "score": 44,
+              "vote_rank": 0
+            },
+            {
+              "depth": 58,
+              "pair": [
+                6,
+                57
+              ],
+              "score": 32,
+              "vote_rank": 1037
+            },
+            {
+              "depth": 300,
+              "pair": [
+                57,
+                61
+              ],
+              "score": 26,
+              "vote_rank": 0
+            },
+            {
+              "depth": 419,
+              "pair": [
+                57,
+                79
+              ],
+              "score": 14,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                56,
+                79
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 17015,
+          "phase": "A",
+          "rankings": 1,
+          "score_trajectory": [
+            70,
+            44,
+            32,
+            26,
+            14,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "2058-stall",
+      "score_zero": true,
+      "selected_key_sha256": "5be71c681ef222fd9f31f6682abbfe312ed965c5a15a1e3293b7a4699d94fdf3",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-old-fi2-e24": {
+      "accepted_moves": 22,
+      "arm": "B",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.705552,
+      "errors": 24,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 62,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 32,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 272,
+          "initial_score": 510,
+          "moves": [
+            {
+              "depth": 201,
+              "pair": [
+                58,
+                81
+              ],
+              "score": 445,
+              "vote_rank": 0
+            },
+            {
+              "depth": 201,
+              "pair": [
+                28,
+                66
+              ],
+              "score": 378,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                43,
+                69
+              ],
+              "score": 338,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                43,
+                64
+              ],
+              "score": 306,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                14,
+                37
+              ],
+              "score": 271,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                4,
+                82
+              ],
+              "score": 247,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                15,
+                21
+              ],
+              "score": 220,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                62,
+                64
+              ],
+              "score": 199,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                8,
+                31
+              ],
+              "score": 168,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                0,
+                32
+              ],
+              "score": 151,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                24,
+                58
+              ],
+              "score": 132,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                32,
+                41
+              ],
+              "score": 117,
+              "vote_rank": 0
+            },
+            {
+              "depth": 120,
+              "pair": [
+                25,
+                36
+              ],
+              "score": 102,
+              "vote_rank": 0
+            },
+            {
+              "depth": 129,
+              "pair": [
+                19,
+                30
+              ],
+              "score": 84,
+              "vote_rank": 0
+            },
+            {
+              "depth": 277,
+              "pair": [
+                19,
+                75
+              ],
+              "score": 62,
+              "vote_rank": 0
+            },
+            {
+              "depth": 277,
+              "pair": [
+                11,
+                66
+              ],
+              "score": 49,
+              "vote_rank": 0
+            },
+            {
+              "depth": 277,
+              "pair": [
+                1,
+                11
+              ],
+              "score": 31,
+              "vote_rank": 0
+            },
+            {
+              "depth": 274,
+              "pair": [
+                17,
+                52
+              ],
+              "score": 25,
+              "vote_rank": 7
+            },
+            {
+              "depth": 274,
+              "pair": [
+                25,
+                57
+              ],
+              "score": 18,
+              "vote_rank": 0
+            },
+            {
+              "depth": 274,
+              "pair": [
+                25,
+                31
+              ],
+              "score": 9,
+              "vote_rank": 0
+            },
+            {
+              "depth": 198,
+              "pair": [
+                13,
+                54
+              ],
+              "score": 5,
+              "vote_rank": 24
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                17,
+                54
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 74866,
+          "phase": "A",
+          "rankings": 2,
+          "score_trajectory": [
+            510,
+            445,
+            378,
+            338,
+            306,
+            271,
+            247,
+            220,
+            199,
+            168,
+            151,
+            132,
+            117,
+            102,
+            84,
+            62,
+            49,
+            31,
+            25,
+            18,
+            9,
+            5,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "2058-stall",
+      "score_zero": true,
+      "selected_key_sha256": "deecf38fed7088616762d1fa15cce8874b56bf68f9b38f23ff95760b587cc8c6",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "B-old-fi2-e8": {
+      "accepted_moves": 11,
+      "arm": "B",
+      "certified_differences": [],
+      "clock_cap": false,
+      "correct_chars": 1027,
+      "cpu_s": 5.614899,
+      "errors": 8,
+      "exact_read": true,
+      "exact_text": true,
+      "exact_witnesses": 71,
+      "final_depth": 1027,
+      "final_score": 0,
+      "initial_wrong": 18,
+      "legal_key": true,
+      "phases": [
+        {
+          "depth_trials": 0,
+          "initial_depth": 275,
+          "initial_score": 397,
+          "moves": [
+            {
+              "depth": 204,
+              "pair": [
+                19,
+                77
+              ],
+              "score": 289,
+              "vote_rank": 0
+            },
+            {
+              "depth": 204,
+              "pair": [
+                31,
+                56
+              ],
+              "score": 245,
+              "vote_rank": 0
+            },
+            {
+              "depth": 147,
+              "pair": [
+                0,
+                60
+              ],
+              "score": 211,
+              "vote_rank": 0
+            },
+            {
+              "depth": 147,
+              "pair": [
+                21,
+                26
+              ],
+              "score": 169,
+              "vote_rank": 0
+            },
+            {
+              "depth": 147,
+              "pair": [
+                10,
+                49
+              ],
+              "score": 135,
+              "vote_rank": 0
+            },
+            {
+              "depth": 206,
+              "pair": [
+                60,
+                69
+              ],
+              "score": 113,
+              "vote_rank": 0
+            },
+            {
+              "depth": 206,
+              "pair": [
+                7,
+                25
+              ],
+              "score": 90,
+              "vote_rank": 2091
+            },
+            {
+              "depth": 206,
+              "pair": [
+                25,
+                41
+              ],
+              "score": 63,
+              "vote_rank": 0
+            },
+            {
+              "depth": 300,
+              "pair": [
+                37,
+                60
+              ],
+              "score": 44,
+              "vote_rank": 0
+            },
+            {
+              "depth": 300,
+              "pair": [
+                33,
+                38
+              ],
+              "score": 38,
+              "vote_rank": 0
+            },
+            {
+              "depth": 1027,
+              "pair": [
+                6,
+                33
+              ],
+              "score": 0,
+              "vote_rank": 0
+            }
+          ],
+          "neighbors_scored": 37433,
+          "phase": "A",
+          "rankings": 1,
+          "score_trajectory": [
+            397,
+            289,
+            245,
+            211,
+            169,
+            135,
+            113,
+            90,
+            63,
+            44,
+            38,
+            0
+          ],
+          "stop": "score-zero"
+        }
+      ],
+      "replayed_bodies": 9,
+      "role": "2058-stall",
+      "score_zero": true,
+      "selected_key_sha256": "b561449176e8ef7ae17c890ba44ae5b7f3b5a3896031b927d185a8e032e5ec3d",
+      "swap_distance": 0,
+      "wrong_left": 0
+    },
+    "C-dev-en1-e16": {
+      "accepted_moves": 21,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 1.964697,
+      "errors": 16,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 186,
+      "final_score": 882,
+      "initial_wrong": 16,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 3264,
+          "initial_depth": 67,
+          "initial_score": 607,
+          "moves": [
+            {
+              "depth": 77,
+              "pair": [
+                24,
+                53
+              ],
+              "score": 599,
+              "vote_rank": 4
+            },
+            {
+              "depth": 95,
+              "pair": [
+                27,
+                53
+              ],
+              "score": 607,
+              "vote_rank": 2
+            },
+            {
+              "depth": 95,
+              "pair": [
+                4,
+                58
+              ],
+              "score": 622,
+              "vote_rank": 10
+            },
+            {
+              "depth": 108,
+              "pair": [
+                1,
+                36
+              ],
+              "score": 615,
+              "vote_rank": 1
+            },
+            {
+              "depth": 117,
+              "pair": [
+                1,
+                4
+              ],
+              "score": 612,
+              "vote_rank": 4
+            },
+            {
+              "depth": 122,
+              "pair": [
+                25,
+                49
+              ],
+              "score": 639,
+              "vote_rank": 7
+            },
+            {
+              "depth": 126,
+              "pair": [
+                2,
+                27
+              ],
+              "score": 637,
+              "vote_rank": 6
+            },
+            {
+              "depth": 129,
+              "pair": [
+                0,
+                5
+              ],
+              "score": 658,
+              "vote_rank": 6
+            },
+            {
+              "depth": 130,
+              "pair": [
+                8,
+                57
+              ],
+              "score": 671,
+              "vote_rank": 12
+            },
+            {
+              "depth": 108,
+              "pair": [
+                13,
+                62
+              ],
+              "score": 701,
+              "vote_rank": 16
+            },
+            {
+              "depth": 140,
+              "pair": [
+                1,
+                61
+              ],
+              "score": 700,
+              "vote_rank": 1
+            },
+            {
+              "depth": 138,
+              "pair": [
+                23,
+                43
+              ],
+              "score": 740,
+              "vote_rank": 3
+            },
+            {
+              "depth": 162,
+              "pair": [
+                23,
+                49
+              ],
+              "score": 737,
+              "vote_rank": 1
+            },
+            {
+              "depth": 167,
+              "pair": [
+                25,
+                78
+              ],
+              "score": 760,
+              "vote_rank": 2
+            },
+            {
+              "depth": 168,
+              "pair": [
+                7,
+                66
+              ],
+              "score": 893,
+              "vote_rank": 13
+            },
+            {
+              "depth": 171,
+              "pair": [
+                0,
+                65
+              ],
+              "score": 891,
+              "vote_rank": 7
+            },
+            {
+              "depth": 175,
+              "pair": [
+                6,
+                32
+              ],
+              "score": 885,
+              "vote_rank": 8
+            },
+            {
+              "depth": 176,
+              "pair": [
+                53,
+                67
+              ],
+              "score": 885,
+              "vote_rank": 1
+            },
+            {
+              "depth": 180,
+              "pair": [
+                5,
+                39
+              ],
+              "score": 888,
+              "vote_rank": 15
+            },
+            {
+              "depth": 162,
+              "pair": [
+                0,
+                20
+              ],
+              "score": 860,
+              "vote_rank": 1
+            },
+            {
+              "depth": 186,
+              "pair": [
+                36,
+                64
+              ],
+              "score": 882,
+              "vote_rank": 2
+            }
+          ],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 204,
+          "score_trajectory": [
+            607,
+            599,
+            607,
+            622,
+            615,
+            612,
+            639,
+            637,
+            658,
+            671,
+            701,
+            700,
+            740,
+            737,
+            760,
+            893,
+            891,
+            885,
+            885,
+            888,
+            860,
+            882
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "new-dev",
+      "score_zero": false,
+      "swap_distance": 27,
+      "wrong_left": 35
+    },
+    "C-dev-en1-e8": {
+      "accepted_moves": 5,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 0.780536,
+      "errors": 8,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 358,
+      "final_score": 155,
+      "initial_wrong": 8,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 1088,
+          "initial_depth": 76,
+          "initial_score": 265,
+          "moves": [
+            {
+              "depth": 214,
+              "pair": [
+                45,
+                63
+              ],
+              "score": 265,
+              "vote_rank": 2
+            },
+            {
+              "depth": 233,
+              "pair": [
+                47,
+                59
+              ],
+              "score": 167,
+              "vote_rank": 1
+            },
+            {
+              "depth": 320,
+              "pair": [
+                17,
+                40
+              ],
+              "score": 143,
+              "vote_rank": 1
+            },
+            {
+              "depth": 356,
+              "pair": [
+                10,
+                39
+              ],
+              "score": 116,
+              "vote_rank": 1
+            },
+            {
+              "depth": 358,
+              "pair": [
+                5,
+                50
+              ],
+              "score": 155,
+              "vote_rank": 2
+            }
+          ],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 68,
+          "score_trajectory": [
+            265,
+            265,
+            167,
+            143,
+            116,
+            155
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "new-dev",
+      "score_zero": false,
+      "swap_distance": 3,
+      "wrong_left": 5
+    },
+    "C-dev-en2-e16": {
+      "accepted_moves": 24,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 2.318921,
+      "errors": 16,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 297,
+      "final_score": 687,
+      "initial_wrong": 16,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 3536,
+          "initial_depth": 67,
+          "initial_score": 331,
+          "moves": [
+            {
+              "depth": 121,
+              "pair": [
+                3,
+                20
+              ],
+              "score": 386,
+              "vote_rank": 1
+            },
+            {
+              "depth": 129,
+              "pair": [
+                47,
+                59
+              ],
+              "score": 393,
+              "vote_rank": 1
+            },
+            {
+              "depth": 131,
+              "pair": [
+                8,
+                27
+              ],
+              "score": 421,
+              "vote_rank": 8
+            },
+            {
+              "depth": 165,
+              "pair": [
+                1,
+                23
+              ],
+              "score": 495,
+              "vote_rank": 6
+            },
+            {
+              "depth": 174,
+              "pair": [
+                56,
+                76
+              ],
+              "score": 525,
+              "vote_rank": 4
+            },
+            {
+              "depth": 192,
+              "pair": [
+                2,
+                47
+              ],
+              "score": 521,
+              "vote_rank": 1
+            },
+            {
+              "depth": 194,
+              "pair": [
+                50,
+                56
+              ],
+              "score": 489,
+              "vote_rank": 1
+            },
+            {
+              "depth": 207,
+              "pair": [
+                57,
+                76
+              ],
+              "score": 504,
+              "vote_rank": 1
+            },
+            {
+              "depth": 228,
+              "pair": [
+                11,
+                23
+              ],
+              "score": 496,
+              "vote_rank": 1
+            },
+            {
+              "depth": 240,
+              "pair": [
+                17,
+                23
+              ],
+              "score": 500,
+              "vote_rank": 1
+            },
+            {
+              "depth": 241,
+              "pair": [
+                0,
+                67
+              ],
+              "score": 512,
+              "vote_rank": 8
+            },
+            {
+              "depth": 243,
+              "pair": [
+                2,
+                38
+              ],
+              "score": 513,
+              "vote_rank": 1
+            },
+            {
+              "depth": 256,
+              "pair": [
+                47,
+                59
+              ],
+              "score": 511,
+              "vote_rank": 1
+            },
+            {
+              "depth": 257,
+              "pair": [
+                43,
+                67
+              ],
+              "score": 507,
+              "vote_rank": 5
+            },
+            {
+              "depth": 265,
+              "pair": [
+                2,
+                11
+              ],
+              "score": 525,
+              "vote_rank": 16
+            },
+            {
+              "depth": 269,
+              "pair": [
+                39,
+                64
+              ],
+              "score": 561,
+              "vote_rank": 2
+            },
+            {
+              "depth": 131,
+              "pair": [
+                6,
+                26
+              ],
+              "score": 587,
+              "vote_rank": 2
+            },
+            {
+              "depth": 274,
+              "pair": [
+                1,
+                26
+              ],
+              "score": 586,
+              "vote_rank": 2
+            },
+            {
+              "depth": 236,
+              "pair": [
+                1,
+                20
+              ],
+              "score": 578,
+              "vote_rank": 16
+            },
+            {
+              "depth": 282,
+              "pair": [
+                14,
+                54
+              ],
+              "score": 621,
+              "vote_rank": 3
+            },
+            {
+              "depth": 140,
+              "pair": [
+                2,
+                74
+              ],
+              "score": 657,
+              "vote_rank": 11
+            },
+            {
+              "depth": 283,
+              "pair": [
+                7,
+                74
+              ],
+              "score": 679,
+              "vote_rank": 1
+            },
+            {
+              "depth": 294,
+              "pair": [
+                46,
+                52
+              ],
+              "score": 683,
+              "vote_rank": 3
+            },
+            {
+              "depth": 297,
+              "pair": [
+                7,
+                76
+              ],
+              "score": 687,
+              "vote_rank": 3
+            }
+          ],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 221,
+          "score_trajectory": [
+            331,
+            386,
+            393,
+            421,
+            495,
+            525,
+            521,
+            489,
+            504,
+            496,
+            500,
+            512,
+            513,
+            511,
+            507,
+            525,
+            561,
+            587,
+            586,
+            578,
+            621,
+            657,
+            679,
+            683,
+            687
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "new-dev",
+      "score_zero": false,
+      "swap_distance": 28,
+      "wrong_left": 32
+    },
+    "C-dev-en2-e8": {
+      "accepted_moves": 12,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 1.425868,
+      "errors": 8,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 273,
+      "final_score": 424,
+      "initial_wrong": 8,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 2176,
+          "initial_depth": 175,
+          "initial_score": 209,
+          "moves": [
+            {
+              "depth": 111,
+              "pair": [
+                28,
+                70
+              ],
+              "score": 220,
+              "vote_rank": 2
+            },
+            {
+              "depth": 176,
+              "pair": [
+                15,
+                28
+              ],
+              "score": 230,
+              "vote_rank": 6
+            },
+            {
+              "depth": 188,
+              "pair": [
+                31,
+                62
+              ],
+              "score": 225,
+              "vote_rank": 15
+            },
+            {
+              "depth": 206,
+              "pair": [
+                17,
+                45
+              ],
+              "score": 308,
+              "vote_rank": 1
+            },
+            {
+              "depth": 210,
+              "pair": [
+                22,
+                79
+              ],
+              "score": 387,
+              "vote_rank": 3
+            },
+            {
+              "depth": 235,
+              "pair": [
+                19,
+                31
+              ],
+              "score": 372,
+              "vote_rank": 3
+            },
+            {
+              "depth": 245,
+              "pair": [
+                10,
+                17
+              ],
+              "score": 370,
+              "vote_rank": 1
+            },
+            {
+              "depth": 175,
+              "pair": [
+                4,
+                15
+              ],
+              "score": 365,
+              "vote_rank": 14
+            },
+            {
+              "depth": 246,
+              "pair": [
+                12,
+                50
+              ],
+              "score": 377,
+              "vote_rank": 8
+            },
+            {
+              "depth": 257,
+              "pair": [
+                17,
+                42
+              ],
+              "score": 387,
+              "vote_rank": 1
+            },
+            {
+              "depth": 264,
+              "pair": [
+                12,
+                18
+              ],
+              "score": 384,
+              "vote_rank": 1
+            },
+            {
+              "depth": 273,
+              "pair": [
+                2,
+                82
+              ],
+              "score": 424,
+              "vote_rank": 9
+            }
+          ],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 136,
+          "score_trajectory": [
+            209,
+            220,
+            230,
+            225,
+            308,
+            387,
+            372,
+            370,
+            365,
+            377,
+            387,
+            384,
+            424
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "new-dev",
+      "score_zero": false,
+      "swap_distance": 12,
+      "wrong_left": 17
+    },
+    "C-dev-fi1-e16": {
+      "accepted_moves": 25,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 2.389472,
+      "errors": 16,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 398,
+      "final_score": 226,
+      "initial_wrong": 16,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 3808,
+          "initial_depth": 39,
+          "initial_score": 338,
+          "moves": [
+            {
+              "depth": 123,
+              "pair": [
+                36,
+                80
+              ],
+              "score": 329,
+              "vote_rank": 1
+            },
+            {
+              "depth": 149,
+              "pair": [
+                21,
+                42
+              ],
+              "score": 310,
+              "vote_rank": 1
+            },
+            {
+              "depth": 183,
+              "pair": [
+                29,
+                54
+              ],
+              "score": 311,
+              "vote_rank": 1
+            },
+            {
+              "depth": 218,
+              "pair": [
+                39,
+                78
+              ],
+              "score": 311,
+              "vote_rank": 1
+            },
+            {
+              "depth": 243,
+              "pair": [
+                23,
+                73
+              ],
+              "score": 277,
+              "vote_rank": 11
+            },
+            {
+              "depth": 254,
+              "pair": [
+                13,
+                78
+              ],
+              "score": 304,
+              "vote_rank": 9
+            },
+            {
+              "depth": 255,
+              "pair": [
+                3,
+                4
+              ],
+              "score": 321,
+              "vote_rank": 13
+            },
+            {
+              "depth": 267,
+              "pair": [
+                34,
+                36
+              ],
+              "score": 316,
+              "vote_rank": 1
+            },
+            {
+              "depth": 297,
+              "pair": [
+                4,
+                36
+              ],
+              "score": 287,
+              "vote_rank": 1
+            },
+            {
+              "depth": 305,
+              "pair": [
+                32,
+                54
+              ],
+              "score": 366,
+              "vote_rank": 1
+            },
+            {
+              "depth": 309,
+              "pair": [
+                39,
+                54
+              ],
+              "score": 340,
+              "vote_rank": 1
+            },
+            {
+              "depth": 325,
+              "pair": [
+                0,
+                19
+              ],
+              "score": 339,
+              "vote_rank": 2
+            },
+            {
+              "depth": 327,
+              "pair": [
+                9,
+                32
+              ],
+              "score": 333,
+              "vote_rank": 1
+            },
+            {
+              "depth": 333,
+              "pair": [
+                17,
+                32
+              ],
+              "score": 341,
+              "vote_rank": 3
+            },
+            {
+              "depth": 242,
+              "pair": [
+                3,
+                80
+              ],
+              "score": 271,
+              "vote_rank": 14
+            },
+            {
+              "depth": 342,
+              "pair": [
+                32,
+                39
+              ],
+              "score": 195,
+              "vote_rank": 1
+            },
+            {
+              "depth": 188,
+              "pair": [
+                4,
+                48
+              ],
+              "score": 197,
+              "vote_rank": 13
+            },
+            {
+              "depth": 350,
+              "pair": [
+                4,
+                39
+              ],
+              "score": 188,
+              "vote_rank": 1
+            },
+            {
+              "depth": 372,
+              "pair": [
+                4,
+                80
+              ],
+              "score": 173,
+              "vote_rank": 1
+            },
+            {
+              "depth": 369,
+              "pair": [
+                2,
+                7
+              ],
+              "score": 187,
+              "vote_rank": 1
+            },
+            {
+              "depth": 373,
+              "pair": [
+                4,
+                7
+              ],
+              "score": 198,
+              "vote_rank": 3
+            },
+            {
+              "depth": 297,
+              "pair": [
+                2,
+                80
+              ],
+              "score": 201,
+              "vote_rank": 2
+            },
+            {
+              "depth": 375,
+              "pair": [
+                63,
+                80
+              ],
+              "score": 207,
+              "vote_rank": 1
+            },
+            {
+              "depth": 369,
+              "pair": [
+                4,
+                7
+              ],
+              "score": 188,
+              "vote_rank": 3
+            },
+            {
+              "depth": 398,
+              "pair": [
+                7,
+                12
+              ],
+              "score": 226,
+              "vote_rank": 1
+            }
+          ],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 238,
+          "score_trajectory": [
+            338,
+            329,
+            310,
+            311,
+            311,
+            277,
+            304,
+            321,
+            316,
+            287,
+            366,
+            340,
+            339,
+            333,
+            341,
+            271,
+            195,
+            197,
+            188,
+            173,
+            187,
+            198,
+            201,
+            207,
+            188,
+            226
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "new-dev",
+      "score_zero": false,
+      "swap_distance": 13,
+      "wrong_left": 15
+    },
+    "C-dev-fi1-e8": {
+      "accepted_moves": 22,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 2.04686,
+      "errors": 8,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 395,
+      "final_score": 232,
+      "initial_wrong": 8,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 3264,
+          "initial_depth": 81,
+          "initial_score": 185,
+          "moves": [
+            {
+              "depth": 141,
+              "pair": [
+                32,
+                41
+              ],
+              "score": 241,
+              "vote_rank": 1
+            },
+            {
+              "depth": 167,
+              "pair": [
+                0,
+                37
+              ],
+              "score": 250,
+              "vote_rank": 7
+            },
+            {
+              "depth": 213,
+              "pair": [
+                7,
+                41
+              ],
+              "score": 272,
+              "vote_rank": 6
+            },
+            {
+              "depth": 216,
+              "pair": [
+                2,
+                55
+              ],
+              "score": 271,
+              "vote_rank": 9
+            },
+            {
+              "depth": 219,
+              "pair": [
+                3,
+                37
+              ],
+              "score": 305,
+              "vote_rank": 7
+            },
+            {
+              "depth": 239,
+              "pair": [
+                11,
+                32
+              ],
+              "score": 322,
+              "vote_rank": 2
+            },
+            {
+              "depth": 261,
+              "pair": [
+                52,
+                61
+              ],
+              "score": 302,
+              "vote_rank": 1
+            },
+            {
+              "depth": 281,
+              "pair": [
+                3,
+                39
+              ],
+              "score": 302,
+              "vote_rank": 1
+            },
+            {
+              "depth": 300,
+              "pair": [
+                11,
+                55
+              ],
+              "score": 291,
+              "vote_rank": 1
+            },
+            {
+              "depth": 305,
+              "pair": [
+                41,
+                70
+              ],
+              "score": 270,
+              "vote_rank": 1
+            },
+            {
+              "depth": 307,
+              "pair": [
+                2,
+                12
+              ],
+              "score": 309,
+              "vote_rank": 2
+            },
+            {
+              "depth": 311,
+              "pair": [
+                26,
+                71
+              ],
+              "score": 360,
+              "vote_rank": 2
+            },
+            {
+              "depth": 320,
+              "pair": [
+                27,
+                41
+              ],
+              "score": 378,
+              "vote_rank": 1
+            },
+            {
+              "depth": 328,
+              "pair": [
+                37,
+                80
+              ],
+              "score": 387,
+              "vote_rank": 1
+            },
+            {
+              "depth": 330,
+              "pair": [
+                37,
+                74
+              ],
+              "score": 371,
+              "vote_rank": 1
+            },
+            {
+              "depth": 334,
+              "pair": [
+                46,
+                74
+              ],
+              "score": 367,
+              "vote_rank": 1
+            },
+            {
+              "depth": 340,
+              "pair": [
+                0,
+                74
+              ],
+              "score": 345,
+              "vote_rank": 1
+            },
+            {
+              "depth": 342,
+              "pair": [
+                26,
+                71
+              ],
+              "score": 306,
+              "vote_rank": 1
+            },
+            {
+              "depth": 347,
+              "pair": [
+                0,
+                39
+              ],
+              "score": 302,
+              "vote_rank": 8
+            },
+            {
+              "depth": 371,
+              "pair": [
+                7,
+                32
+              ],
+              "score": 261,
+              "vote_rank": 1
+            },
+            {
+              "depth": 379,
+              "pair": [
+                7,
+                70
+              ],
+              "score": 235,
+              "vote_rank": 1
+            },
+            {
+              "depth": 395,
+              "pair": [
+                12,
+                14
+              ],
+              "score": 232,
+              "vote_rank": 1
+            }
+          ],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 204,
+          "score_trajectory": [
+            185,
+            241,
+            250,
+            272,
+            271,
+            305,
+            322,
+            302,
+            302,
+            291,
+            270,
+            309,
+            360,
+            378,
+            387,
+            371,
+            367,
+            345,
+            306,
+            302,
+            261,
+            235,
+            232
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "new-dev",
+      "score_zero": false,
+      "swap_distance": 10,
+      "wrong_left": 11
+    },
+    "C-dev-fi2-e16": {
+      "accepted_moves": 14,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 1.715074,
+      "errors": 16,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 377,
+      "final_score": 140,
+      "initial_wrong": 16,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 2448,
+          "initial_depth": 67,
+          "initial_score": 422,
+          "moves": [
+            {
+              "depth": 150,
+              "pair": [
+                15,
+                58
+              ],
+              "score": 215,
+              "vote_rank": 1
+            },
+            {
+              "depth": 225,
+              "pair": [
+                45,
+                73
+              ],
+              "score": 191,
+              "vote_rank": 1
+            },
+            {
+              "depth": 228,
+              "pair": [
+                9,
+                72
+              ],
+              "score": 199,
+              "vote_rank": 8
+            },
+            {
+              "depth": 249,
+              "pair": [
+                7,
+                37
+              ],
+              "score": 204,
+              "vote_rank": 2
+            },
+            {
+              "depth": 279,
+              "pair": [
+                32,
+                45
+              ],
+              "score": 166,
+              "vote_rank": 1
+            },
+            {
+              "depth": 295,
+              "pair": [
+                63,
+                76
+              ],
+              "score": 168,
+              "vote_rank": 3
+            },
+            {
+              "depth": 317,
+              "pair": [
+                7,
+                20
+              ],
+              "score": 172,
+              "vote_rank": 1
+            },
+            {
+              "depth": 326,
+              "pair": [
+                43,
+                78
+              ],
+              "score": 152,
+              "vote_rank": 1
+            },
+            {
+              "depth": 343,
+              "pair": [
+                53,
+                73
+              ],
+              "score": 163,
+              "vote_rank": 1
+            },
+            {
+              "depth": 353,
+              "pair": [
+                0,
+                46
+              ],
+              "score": 171,
+              "vote_rank": 2
+            },
+            {
+              "depth": 355,
+              "pair": [
+                45,
+                63
+              ],
+              "score": 159,
+              "vote_rank": 1
+            },
+            {
+              "depth": 126,
+              "pair": [
+                0,
+                50
+              ],
+              "score": 146,
+              "vote_rank": 9
+            },
+            {
+              "depth": 375,
+              "pair": [
+                0,
+                46
+              ],
+              "score": 138,
+              "vote_rank": 1
+            },
+            {
+              "depth": 377,
+              "pair": [
+                11,
+                63
+              ],
+              "score": 140,
+              "vote_rank": 1
+            }
+          ],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 153,
+          "score_trajectory": [
+            422,
+            215,
+            191,
+            199,
+            204,
+            166,
+            168,
+            172,
+            152,
+            163,
+            171,
+            159,
+            146,
+            138,
+            140
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "new-dev",
+      "score_zero": false,
+      "swap_distance": 10,
+      "wrong_left": 14
+    },
+    "C-dev-fi2-e8": {
+      "accepted_moves": 13,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 1.520102,
+      "errors": 8,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 335,
+      "final_score": 349,
+      "initial_wrong": 8,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 2176,
+          "initial_depth": 103,
+          "initial_score": 379,
+          "moves": [
+            {
+              "depth": 162,
+              "pair": [
+                58,
+                72
+              ],
+              "score": 178,
+              "vote_rank": 1
+            },
+            {
+              "depth": 236,
+              "pair": [
+                46,
+                50
+              ],
+              "score": 186,
+              "vote_rank": 1
+            },
+            {
+              "depth": 254,
+              "pair": [
+                2,
+                32
+              ],
+              "score": 186,
+              "vote_rank": 1
+            },
+            {
+              "depth": 262,
+              "pair": [
+                1,
+                9
+              ],
+              "score": 244,
+              "vote_rank": 9
+            },
+            {
+              "depth": 267,
+              "pair": [
+                32,
+                34
+              ],
+              "score": 248,
+              "vote_rank": 1
+            },
+            {
+              "depth": 272,
+              "pair": [
+                9,
+                81
+              ],
+              "score": 258,
+              "vote_rank": 3
+            },
+            {
+              "depth": 267,
+              "pair": [
+                4,
+                74
+              ],
+              "score": 286,
+              "vote_rank": 13
+            },
+            {
+              "depth": 273,
+              "pair": [
+                52,
+                81
+              ],
+              "score": 286,
+              "vote_rank": 16
+            },
+            {
+              "depth": 276,
+              "pair": [
+                9,
+                81
+              ],
+              "score": 279,
+              "vote_rank": 2
+            },
+            {
+              "depth": 281,
+              "pair": [
+                36,
+                50
+              ],
+              "score": 297,
+              "vote_rank": 1
+            },
+            {
+              "depth": 296,
+              "pair": [
+                61,
+                74
+              ],
+              "score": 284,
+              "vote_rank": 7
+            },
+            {
+              "depth": 333,
+              "pair": [
+                21,
+                38
+              ],
+              "score": 346,
+              "vote_rank": 3
+            },
+            {
+              "depth": 335,
+              "pair": [
+                46,
+                48
+              ],
+              "score": 349,
+              "vote_rank": 1
+            }
+          ],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 136,
+          "score_trajectory": [
+            379,
+            178,
+            186,
+            186,
+            244,
+            248,
+            258,
+            286,
+            286,
+            279,
+            297,
+            284,
+            346,
+            349
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "new-dev",
+      "score_zero": false,
+      "swap_distance": 13,
+      "wrong_left": 17
+    },
+    "C-old-en1-e8": {
+      "accepted_moves": 4,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 0.653088,
+      "errors": 8,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 463,
+      "final_score": 61,
+      "initial_wrong": 5,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 816,
+          "initial_depth": 405,
+          "initial_score": 60,
+          "moves": [
+            {
+              "depth": 390,
+              "pair": [
+                16,
+                55
+              ],
+              "score": 74,
+              "vote_rank": 6
+            },
+            {
+              "depth": 407,
+              "pair": [
+                16,
+                61
+              ],
+              "score": 73,
+              "vote_rank": 1
+            },
+            {
+              "depth": 447,
+              "pair": [
+                8,
+                46
+              ],
+              "score": 46,
+              "vote_rank": 1
+            },
+            {
+              "depth": 463,
+              "pair": [
+                23,
+                37
+              ],
+              "score": 61,
+              "vote_rank": 1
+            }
+          ],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 51,
+          "score_trajectory": [
+            60,
+            74,
+            73,
+            46,
+            61
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "2058-stall",
+      "score_zero": false,
+      "swap_distance": 5,
+      "wrong_left": 6
+    },
+    "C-old-en2-e24": {
+      "accepted_moves": 10,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 1.036605,
+      "errors": 24,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 196,
+      "final_score": 779,
+      "initial_wrong": 35,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 1632,
+          "initial_depth": 176,
+          "initial_score": 675,
+          "moves": [
+            {
+              "depth": 176,
+              "pair": [
+                15,
+                59
+              ],
+              "score": 679,
+              "vote_rank": 1
+            },
+            {
+              "depth": 177,
+              "pair": [
+                8,
+                59
+              ],
+              "score": 713,
+              "vote_rank": 11
+            },
+            {
+              "depth": 180,
+              "pair": [
+                35,
+                48
+              ],
+              "score": 742,
+              "vote_rank": 1
+            },
+            {
+              "depth": 187,
+              "pair": [
+                9,
+                56
+              ],
+              "score": 736,
+              "vote_rank": 6
+            },
+            {
+              "depth": 177,
+              "pair": [
+                3,
+                10
+              ],
+              "score": 717,
+              "vote_rank": 11
+            },
+            {
+              "depth": 189,
+              "pair": [
+                40,
+                41
+              ],
+              "score": 715,
+              "vote_rank": 3
+            },
+            {
+              "depth": 86,
+              "pair": [
+                19,
+                54
+              ],
+              "score": 779,
+              "vote_rank": 8
+            },
+            {
+              "depth": 195,
+              "pair": [
+                54,
+                79
+              ],
+              "score": 778,
+              "vote_rank": 1
+            },
+            {
+              "depth": 189,
+              "pair": [
+                0,
+                38
+              ],
+              "score": 781,
+              "vote_rank": 3
+            },
+            {
+              "depth": 196,
+              "pair": [
+                23,
+                38
+              ],
+              "score": 779,
+              "vote_rank": 2
+            }
+          ],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 102,
+          "score_trajectory": [
+            675,
+            679,
+            713,
+            742,
+            736,
+            717,
+            715,
+            779,
+            778,
+            781,
+            779
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "2058-stall",
+      "score_zero": false,
+      "swap_distance": 31,
+      "wrong_left": 42
+    },
+    "C-old-en2-e8": {
+      "accepted_moves": 0,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 0.168203,
+      "errors": 8,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 419,
+      "final_score": 70,
+      "initial_wrong": 6,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 272,
+          "initial_depth": 419,
+          "initial_score": 70,
+          "moves": [],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 17,
+          "score_trajectory": [
+            70
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "2058-stall",
+      "score_zero": false,
+      "swap_distance": 5,
+      "wrong_left": 6
+    },
+    "C-old-fi2-e24": {
+      "accepted_moves": 0,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 0.16451,
+      "errors": 24,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 272,
+      "final_score": 510,
+      "initial_wrong": 32,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 272,
+          "initial_depth": 272,
+          "initial_score": 510,
+          "moves": [],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 17,
+          "score_trajectory": [
+            510
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "2058-stall",
+      "score_zero": false,
+      "swap_distance": 22,
+      "wrong_left": 32
+    },
+    "C-old-fi2-e8": {
+      "accepted_moves": 0,
+      "arm": "C",
+      "certified_differences": null,
+      "clock_cap": false,
+      "correct_chars": null,
+      "cpu_s": 0.147968,
+      "errors": 8,
+      "exact_read": false,
+      "exact_text": false,
+      "exact_witnesses": 0,
+      "final_depth": 275,
+      "final_score": 397,
+      "initial_wrong": 18,
+      "legal_key": false,
+      "phases": [
+        {
+          "depth_trials": 272,
+          "initial_depth": 275,
+          "initial_score": 397,
+          "moves": [],
+          "neighbors_scored": 0,
+          "phase": "C",
+          "rankings": 17,
+          "score_trajectory": [
+            397
+          ],
+          "stop": "no-depth-improvement"
+        }
+      ],
+      "replayed_bodies": 0,
+      "role": "2058-stall",
+      "score_zero": false,
+      "swap_distance": 11,
+      "wrong_left": 18
+    }
+  },
+  "selection": "Most exact nine-body reads (at least 98% of planted names plus verified full re-encryption) over the eight new-dev runs; break ties A, B, C.",
+  "status": "PASS",
+  "utc": "2026-11-29T02:59:54.457+00:00"
+}
