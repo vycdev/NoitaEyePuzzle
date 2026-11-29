@@ -1,3 +1,20 @@
+## Daily summary on November 29, 2026 UTC for step 2060
+
+We tested whether the first spaces could reveal the hidden card move when sixteen starting positions were blank.
+The reader recovered both new practice texts when we supplied the move.
+With the move hidden, the new method recovered none of the ten practice sheets and missed every planted move.
+The first word after a space left at least two thousand possible moves on every sheet, so the fresh test stayed closed.
+The next test will follow more spaces to see whether they reveal more of the move.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2060 / 1 / supplied move | The reader can fill 16 holes when given the space site and a move of size 12 or 14. | Two new step-2012 sheets, zero known letters, true moves supplied, 300 CPU s each. | **CALIBRATION.** Gate B 2/2 exact with nine-body re-encryption, 11.623 and 38.087 CPU s. [Gate B](../results/moveinfer_2060_20261129/GATE_B.json) |
+| 2060 / 1 / first-space inference | Shared first spaces and the following reads can identify a move before the binder runs. | Exact first-space constraints and a ranked move list, then supplied-move binding. Eight retained sheets and two dev sheets with 16 holes, zero known letters and the site supplied. | **UNCLEAR for eventual recovery.** 0/10 reads or legal keys, planted or proved replay-equivalent moves 0/10 in the ranked lists. At least 2,145 same-size prefix completions per sheet with the planted deck and bank held fixed. P5 and Stage 3 stayed gated. [Report](MOVEINFER_20261129.md) |
+
+| Date | Step | Solver and version | Known letters | Result | Budget |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-11-29 | 2060 | mi2060-v1 with dh2054-diagnostic | 0 | Gate B 2/2 exact; blind 16-hole pilot 0/8 retained and 0/2 dev. [Tracked row](../results/moveinfer_2060_20261129/TRACKED_ROW.json) | 300 CPU s per baseline, 600 CPU s per pilot sheet; 31.568 inferrer and 2,174.389 binder CPU s in the pilot |
+
 ## Daily summary on November 29, 2026 UTC for step 2054
 
 We tested whether the hidden move or the missing cards slowed the puzzle reader.
@@ -40368,3 +40385,38 @@ With the true space move and site supplied, the swap peel recovered every letter
 | Date | Step | Solver | Version | Known letters | Result | Budget |
 | --- | ---: | --- | --- | ---: | --- | --- |
 | 2026-11-29 | 2058 | Supplied-move conflict-guided starting-deck peel | pr2058-v1 | 0 | Exact named reads e=0 4/4, e=4 4/4, e=8 1/4, e=24 0/2. Heavier paired and scramble arms stayed closed. | 600 CPU s per sheet, 3e+4 swaps per path. 53.962 CPU s on the fresh panel. [Receipt](../results/peelrepair_2058_20261129/STAGE2.json) |
+
+<!-- Folded in step 2060 · notes/pending/step2056_IDEAS_ROWS.md · 7e34be1435839fe1325ae8e37db16098ad9d1f0ce45072c061d34abf80e9afc8 -->
+
+# Step 2056 · 2026-11-29
+
+With the exact deck and advance, the reader recovered readable text on all four fresh sheets at size 12 and all four at size 14. Both size-16 sheets also read, and none of the four controls yielded a legal key.
+
+| Step / tier | Hypothesis and prediction | Test | Result |
+| --- | --- | --- | --- |
+| 2056 / Tier 1 / reader reach | co2012-v1 reads Separator sheets at the move sizes that match step 2052’s order score. | Exact starting deck and advance, sizes 2–35 searched, zero known letters, two workers. | 12 cards 4/4, 14 cards 4/4, 16 cards 2/2, 0/4 control keys [Report](READERREACH_20261129.md) |
+
+| Date | Step | Reader | Supplied information | Result by planted size | CPU seconds per case |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2056 | co2012-v1 | Starting deck and advance. Move size withheld, 0 known letters. | 12 cards 4/4, 14 cards 4/4, 16 cards 2/2, 0/4 control keys | 1,200 |
+
+**Proposed EYE_FACTS row**
+
+**READERREACH step 2056 · exact-deck benchmark.** Step 2052 placed the archived Eye order score inside the central 90% of Separator practice at sizes 8, 10, 12 and 14. With a cap of 1,200 CPU seconds per case on fresh synthetic sheets with the full correct starting deck and advance, the blind co2012-v1 reader returned 4/4 reads at size 12, 4/4 at size 14, and 2/2 at size 16. 0/4 controls returned a legal key. Reads met 98% plus exact replay equivalence. [Fresh results](../results/readerreach_2056_20261129/STAGE2.json)
+
+NEXT: Test the eight-hole reader on fresh size-12 practice sheets with the true move size supplied.
+
+<!-- Folded in step 2060 · notes/pending/step2059_IDEAS_ROWS.md · f92d1de4e035ebbe1bce73e96f457f5f3845453347a9659ebadd533b56cd4056 -->
+
+# Step 2059 · Tier 1 handoff
+
+Whole-message descent repaired all eight fresh paired corruptions and all five starting decks left by the earlier peel, with exact nine-body replay and no legal keys in any negative control. It replayed both 32-card paired trials and one of two 16-card scrambles, whose failed run had no lower-scoring single swap.
+
+| Step | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2059 · Tier 1 · Near-truth descent | Whole-message score can repair unmarked starting-deck errors given the true space move and site. | Literal score audit and paired A/B/C pilot, followed by sealed bilingual P4 with random decks, W4 and glyph shuffle. | **PASS.** A and B each replayed 4/4 at e=8 and 4/4 at e=16 in development, with 2/4 identical texts per rung. C read 0/4 at both. A repaired all five archived stalls and replayed all eight fresh runs. Three of four fresh reads at each rung were letter-identical and the fourth differed by one certified equivalent character. All true controls read without swaps. Negative controls yielded 0/4 legal keys. [Report](NEARREPAIR_20261129.md) |
+| 2059 · Tier 1 · Local minima | The same solver can handle larger paired errors and arbitrary cycle shapes. | Two fresh sheets per paired rung at 24, 32 and 48, plus two shared fresh sheets at 8 and 16 scrambled cards. | **PARTIAL.** Paired 2/2, 2/2, 0/2; scramble 2/2, 1/2. All three failed extended runs had zero downhill single swaps. All 13 first-break lookahead stalls had a downhill swap toward the planted deck. [Extension](../results/nearrepair_2059_20261129/STAGE3.json) |
+
+| Date | Step | Solver and version | Known letters | Result | Budget |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-11-29 | 2059 | Supplied-space-move and supplied-site whole-message descent, nd2059-v1 | 0 | P4 passed, exact nine-body replay 4/4 at both e=8 and e=16, 3/4 identical plaintexts at both. | 600 CPU s per run on two workers. Pilot 162.206 CPU s, P4 69.767 CPU s, extension 40.663 CPU s. |
