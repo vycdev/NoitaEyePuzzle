@@ -26,3 +26,9 @@ python -B scripts/sr2099_pilot.py gate
 ```
 
 The comparison observes the remaining-time cutoff. The gate draws inputs only after a passing pilot, checks the 90-minute threshold after sealing, and refuses to run again after its execution receipt exists. Solver wires contain neither planted answers nor evaluator paths. The fixed-width control gets the width solely to draw its fixed move.
+
+The optional post-seal diagnostic uses P-FI1 from `STAGE2_INPUTS.json`. Load its
+packet and the true second pull from its evaluator sheet, then call
+`sr2099_runtime.native_trial(packet, "K", 7.25, end, WORK / "postseal",
+"p-fi1-true-seven", pull=truth)` after `setup()` with a fresh awake deadline
+`end`. The wrapper's quarter-second reserve gives a seven-second native cap.
