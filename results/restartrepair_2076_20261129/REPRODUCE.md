@@ -1,6 +1,6 @@
 # Reproduce step 2076
 
-Use the step 2070 lane 3 storage, Apple Clang and the Python 3.12 research environment. Run in a fresh copy of the step-owned output directory or preserve the recorded JSON checkpoints. Start from the repository root. Record the UTC and macOS `CLOCK_UPTIME_RAW` start together in `START.json`; set `hard_awake_s` to 14400. The controller reserves three minutes for closeout.
+Use the step 2070 lane 3 storage, Apple Clang and the Python 3.12 research environment. Run in a fresh copy of the step-owned output directory or preserve the recorded JSON checkpoints. Start from the repository root. Record the UTC and macOS `CLOCK_UPTIME_RAW` start together in `START.json` with `hard_awake_s` set to 14400. The controller reserves three minutes for closeout.
 
 ```sh
 ~/eyeloop/venv/bin/python -B scripts/rr2076_run.py stage0
@@ -21,3 +21,5 @@ Commit and push the freeze before Stage 2. Each case may use up to 1,500 CPU sec
 ```
 
 The evaluator stores new sheets and answers separately from the solver folder. Only the solver packets are given to the solver controller, whose final outputs are sealed before grading. Software separation is by inputs and process, without a filesystem permission boundary. CPU-based native phases can change search trajectories across repeats. The original run's exact outputs are identified by their hashes in the seal and retention receipts.
+
+The post-seal candidate audit compares each move in the retained re-scout stdout with the evaluator move using the transposition distance in `md2062_model.py`. It leaves the frozen selection and grades in place.
