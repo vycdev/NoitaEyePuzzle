@@ -5,7 +5,7 @@ import subprocess
 import sys
 
 import dh2054_run as run
-from dh2054_run import BUILD, MODELS, OLD, OUT, ROOT, RUNGS, TAGS, WORK, check, checkpoint
+from dh2054_run import BUILD, MODELS, OLD, OUT, REPAIRED, ROOT, RUNGS, TAGS, WORK, check, checkpoint
 from ft1578_runtime import awake, pin, read, verify, write
 from dr2012_model import CELLS, MIN_CORRECT, N, draw, make_key, replay, shuffle_control, w4_control
 
@@ -14,16 +14,19 @@ from hashlib import sha256
 from random import Random
 
 # dh2050_run's import sets its historical sandbox before dh2054_run resets it.
+FREEZE_NAME = "FREEZE_REPAIR" if REPAIRED else "FREEZE"
+SEED_ROOT = run.SEED_ROOT + "/bounded-move-draw" if REPAIRED else run.SEED_ROOT
 
 
 def derive(label):
-    return int.from_bytes(sha256(f"{run.SEED_ROOT}/{label}".encode()).digest()[:8], "big")
+    return int.from_bytes(sha256(f"{SEED_ROOT}/{label}".encode()).digest()[:8], "big")
 
 
 def freeze():
     check(2)
     diagnostic = read(OUT / "STAGE1.json")
-    correctness = read(OUT / "CORRECTNESS.json")
+    correctness_path = OUT / ("CORRECTNESS_REPAIRED.json" if REPAIRED else "CORRECTNESS.json")
+    correctness = read(correctness_path)
     assert diagnostic["status"] == "COMPLETE" and correctness["status"] == "PASS"
     previous = read(OLD / "FREEZE.json")
     plans = {}
@@ -32,7 +35,7 @@ def freeze():
         for tag in TAGS:
             stem = f"stage{stage}/{tag}"
             plans[str(stage)][tag] = {
-                "draw": f"{run.SEED_ROOT}/{stem}",
+                "draw": f"{SEED_ROOT}/{stem}",
                 **{name: derive(f"{stem}/{name}") for name in ("size", "holes", "W4", "shuffle", "wrong")},
                 "work": {str(h): {role: derive(f"{stem}/{h}/{role}/worker")
                                   for role in ("plant", "W4", "shuffle", "wrong")} for h in RUNGS},
@@ -41,15 +44,20 @@ def freeze():
     native = [source_dir / name for name in ("dr2012_v1.cpp", "dh2050_reader.patch", "dh2050_replay.hpp",
                                             "dh2050_search.hpp", "dh2050_toy.cpp")]
     current = sorted(source_dir.glob("dh2054_*"))
-    checkpoint("FREEZE", status="FROZEN_BEFORE_DRAWS", reader="dh2054-v1",
+    abort = OUT / "ABORTED_P2.json"
+    checkpoint(FREEZE_NAME, status="FROZEN_BEFORE_DRAWS", reader="dh2054-v1",
                family="Separator16 geometry; one space permutation; shared unit advance; nine resets",
                decision=diagnostic["wall"], native_change=correctness["native_change"],
+               interrupted_attempt=pin(abort) if REPAIRED else None,
+               termination_repair=("Skip an impossible size-2 support and bound the permutation draw"
+                                   if REPAIRED else None),
                sources=[pin(p) for p in [*native, *current, *dependencies()]],
                builds=[pin(BUILD / item) for item in ("dh2054-v1", "dh2054-v1.cpp", "dh2054-toy",
                                                        "dh2054_prefix_replay.hpp", "dh2054_search.hpp")],
-               assets=[pin(p) for p in [*MODELS, ROOT / GEOMETRY, OUT / "CORRECTNESS.json",
-                                        OUT / "STAGE1.json", OLD / "STAGE1.json", run.prior.OLD / "STAGE3.json"]],
-               books=previous["books"], seed_root=run.SEED_ROOT, plans=plans,
+               assets=[pin(p) for p in [*MODELS, ROOT / GEOMETRY, correctness_path,
+                                        OUT / "STAGE1.json", OLD / "STAGE1.json", run.prior.OLD / "STAGE3.json",
+                                        *([abort] if REPAIRED else [])]],
+               books=previous["books"], seed_root=SEED_ROOT, plans=plans,
                framing=previous["framing"],
                tools=dict(python=sys.version.split()[0],
                           clang=subprocess.check_output(["clang++", "--version"], text=True).splitlines()[0]),
@@ -57,6 +65,7 @@ def freeze():
                            per_mutation_prefix_trials=3, fresh_row_attempt_limit=128,
                            cpu_slice_initial=.25, cpu_slice_maximum=32, cpu_slice_multiplier=2,
                            small_move_budget=18, full_probe_binding_limits=[192, 2048],
+                           permutation_draw_limit=128 if REPAIRED else None,
                            prelude_binding_limit=16384),
                generator=dict(source="Step 2012 dr2012_model.draw and the step 2050 word filter",
                               exact_fragment_exclusions="2012 fresh starts, 2050 attempted windows and "
@@ -79,7 +88,7 @@ def freeze():
 
 
 def frozen():
-    path = OUT / "FREEZE.json"
+    path = OUT / f"{FREEZE_NAME}.json"
     assert path.read_bytes() == subprocess.check_output(["git", "show", f"HEAD:{path.relative_to(ROOT)}"])
     data = read(path)
     for item in (*data["sources"], *data["builds"], *data["assets"],
@@ -94,6 +103,8 @@ def generate(stage, freeze_data):
     previous = read(run.prior.OLD / "STAGE3.json")
     old_attempts = read(OLD / "STAGE1.json")["attempted_source_windows"]
     excluded = [previous["rows"][tag]["source"] for tag in TAGS] + old_attempts
+    if freeze_data.get("interrupted_attempt"):
+        excluded += read(ROOT / freeze_data["interrupted_attempt"]["path"])["attempted_source_windows"]
     if stage == 3:
         excluded += read(OUT / "STAGE2.json")["attempted_source_windows"]
     remember_fragments(factory, freeze_data, excluded)
@@ -132,6 +143,33 @@ def controls(stage, plants, plans):
     return {"W4": (w4, tag), "shuffle": (shuffle_control(plants["fi1"], plans["fi1"]["shuffle"]), "fi1")}
 
 
+def archive_abort():
+    check(2)
+    assert not (OUT / "STAGE2.json").exists()
+    aborted = WORK / "aborted_stage2"
+    (WORK / "stage2").rename(aborted)
+    start = OUT / "STAGE2_ABORTED_START.json"
+    (OUT / "STAGE2_START.json").rename(start)
+    files = sorted(aborted.iterdir())
+    assert all("\nsearch " not in p.read_text() and "\nexact " not in p.read_text()
+               for p in files if p.suffix == ".out")
+    checkpoint("ABORTED_P2_SEAL", status="INTERRUPTED_BEFORE_ANY_COMPLETE_OUTPUT",
+               start=pin(start), files=[pin(p) for p in files])
+    original = read(OUT / "FREEZE.json")
+    plants, attempts = generate(2, original)
+    for tag in TAGS:
+        plan = original["plans"]["2"][tag]
+        deck, _, _ = partial_deck(plants[tag], plan, 16)
+        original_wire = (aborted / f"{tag}-h16.in").read_text().splitlines()
+        rebuilt = run.prior.wire(plants[tag]["glyphs"], deck, 1, 600, plan["work"]["16"]["plant"], 0)
+        assert original_wire[1:] == rebuilt.splitlines()[1:]
+    checkpoint("ABORTED_P2", status="UNSCORED_IMPLEMENTATION_INTERRUPTION", completed_outputs=0,
+               last_en1_log=(aborted / "en1-h16.log").read_text().splitlines()[-1],
+               cause="An impossible size-2 support has only one derangement and that move "
+                     "maps the preceding site to space. The rejection loop could never exit.",
+               attempted_source_windows=attempts, seal=pin(OUT / "ABORTED_P2_SEAL.json"))
+
+
 def trial(stage):
     check(stage)
     data = frozen()
@@ -143,7 +181,7 @@ def trial(stage):
         assert p2["status"] == "PASS"
         rungs = (p2["largest_common_rung"],)
 
-    checkpoint(f"STAGE{stage}_START", status="RUNNING", freeze=pin(OUT / "FREEZE.json"),
+    checkpoint(f"STAGE{stage}_START", status="RUNNING", freeze=pin(OUT / f"{FREEZE_NAME}.json"),
                budget_cpu_s=budget, rungs=list(rungs))
     plants, attempts = generate(stage, data)
     plans = data["plans"][str(stage)]
@@ -210,9 +248,11 @@ def trial(stage):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("freeze", "stage2", "stage3"))
+    parser.add_argument("action", choices=("archive_abort", "freeze", "stage2", "stage3"))
     action = parser.parse_args().action
-    if action == "freeze":
+    if action == "archive_abort":
+        archive_abort()
+    elif action == "freeze":
         freeze()
     else:
         trial(int(action[-1]))

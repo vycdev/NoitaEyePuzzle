@@ -2,6 +2,7 @@
 
 import argparse
 from datetime import datetime
+import os
 from pathlib import Path
 from random import Random
 import subprocess
@@ -14,7 +15,8 @@ from sz1996_practice import digest
 
 OUT = ROOT / "results/holecost_2054_20261129"
 WORK = OUT / "generated"
-BUILD = WORK / "build"
+REPAIRED = os.environ.get("DH2054_REPAIRED") == "1"
+BUILD = WORK / ("build_repaired" if REPAIRED else "build")
 OLD = prior.OUT
 TAGS = prior.TAGS
 RUNGS = (16, 24, 32)

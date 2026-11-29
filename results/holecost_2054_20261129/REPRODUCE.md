@@ -39,15 +39,23 @@ at 0.25 seconds and double up to 32 seconds, divided across eligible space sites
 The two- and three-card move probe retains its 18-second cap. Full replay and
 letter scoring use the original rules and limits.
 
-Use the committed `FREEZE.json` to reproduce the scored stages with the same
-sources, readers, exact seeds, masks and grading. Keep answers in the Python
-controller until the output seals are written. Pass the native reader only its
-input packet and the two language tables.
+The original freeze at commit `e9b719f3a` includes an inherited rejection loop
+that can stall when a two-card support is precisely the space site and its
+predecessor. The only derangement of that support is forbidden. The interrupted
+launch had zero complete outputs and was sealed in `ABORTED_P2_SEAL.json`.
+The repaired draw skips that support and caps the internal permutation draws.
+The corrected build, fresh seed namespace and exclusions are pinned in
+`FREEZE_REPAIR.json`. The aborted source windows are excluded.
+
+Use the repaired freeze to reproduce the scored stages with the same sources,
+reader, seeds, masks and grading. Keep answers in the Python controller until
+the output seals are written. Pass the native reader only its input packet and
+the two language tables.
 
 ```sh
-python -B scripts/dh2054_gate.py stage2
+DH2054_REPAIRED=1 python -B scripts/dh2054_gate.py stage2
 # Available only after a P2 pass.
-python -B scripts/dh2054_gate.py stage3
+DH2054_REPAIRED=1 python -B scripts/dh2054_gate.py stage3
 ```
 
 A repeat may produce different times and different search trajectories.

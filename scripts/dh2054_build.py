@@ -167,6 +167,23 @@ def move_first(source):
                 return result;
             }
             result.push = identity();""")
+    source = replace_once(source, """            images = support;
+            do {
+                std::shuffle(images.begin(), images.begin() + size, rng);""",
+                          """            // With exactly these two slots the only derangement is forbidden.
+            const auto pair_has = [&](int p) { return support[0] == p || support[1] == p; };
+            if (size == 2 && pair_has(mod(space - 1)) && pair_has(space)) continue;
+            images = support;
+            int row_tries = 0;
+            do {
+                std::shuffle(images.begin(), images.begin() + size, rng);""")
+    source = replace_once(source, """            } while (result.push[mod(space - 1)] == space ||
+                     std::inner_product(support.begin(), support.begin() + size, images.begin(),
+                                        0, std::plus<>(), std::equal_to<>()));""",
+                          """            } while ((result.push[mod(space - 1)] == space ||
+                       std::inner_product(support.begin(), support.begin() + size, images.begin(),
+                                          0, std::plus<>(), std::equal_to<>())) && ++row_tries < 128);
+            if (row_tries == 128) continue;""")
     source = replace_once(source, "            if (refit(result, search_trace(result, Cells), false)) return result;",
                           """            if (holes.count && prefix_rank(result) < 0) continue;
             if (refit(result, search_trace(result, Cells), false)) return result;""")

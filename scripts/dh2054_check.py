@@ -2,8 +2,10 @@
 
 import subprocess
 
-from dh2054_build import build_successor
-from dh2054_run import BUILD, OLD, OUT, ROOT, WORK, check, checkpoint, commands, deadline, decoded, old_case, prior
+from dh2054_build import build, build_successor
+from dh2054_run import (
+    BUILD, OLD, OUT, REPAIRED, ROOT, WORK, check, checkpoint, commands, deadline, decoded, old_case, prior,
+)
 from ft1578_runtime import awake, pin, read, verify, write
 from dr2012_model import CELLS, replay, trace
 
@@ -23,7 +25,8 @@ def regression(label, case, previous_output, inp, budget):
     fields = lines[0].split()
     fields[-2:] = [str(budget), str(deadline(2))]
     lines[0] = " ".join(fields) + "\n"
-    packet = WORK / f"check-{label}.in"
+    attempt = "repaired-" if REPAIRED else ""
+    packet = WORK / f"check-{attempt}{label}.in"
     packet.write_text("".join(lines))
     result, log = packet.with_suffix(".out"), packet.with_suffix(".log")
     with packet.open() as incoming, result.open("w") as out, log.open("w") as err:
@@ -53,8 +56,11 @@ def main():
     check(2)
     diagno = read(OUT / "STAGE1.json")
     assert diagno["status"] == "COMPLETE" and diagno["wall"] == "move"
-    checkpoint("CORRECTNESS_START", status="RUNNING", archived_h8_order=["fi2", "en1"],
+    suffix = "_REPAIRED" if REPAIRED else ""
+    checkpoint(f"CORRECTNESS{suffix}_START", status="RUNNING", archived_h8_order=["fi2", "en1"],
                archived_h0_sheet="step2012 fresh en1", h8_budget=600, h0_budget=1200)
+    if not (BUILD / "dh2050_v1.cpp").is_file():
+        build(BUILD)
     build_successor(BUILD)
     output = subprocess.check_output([str(BUILD / "dh2054-toy")], text=True, timeout=90)
     columns = ("cards", "trial", "holes", "corruption", "brute_keys", "exact_keys", "prefix_keys")
@@ -62,7 +68,7 @@ def main():
     assert len(toys) == 35 and {(r["cards"], r["holes"]) for r in toys} == {
         (n, h) for n in range(13, 18) for h in range(7)
     }
-    checkpoint("TOYS", status="PASS", rows=toys, space_site_move_pairs=sum(2 * r["cards"] for r in toys),
+    checkpoint(f"TOYS{suffix}", status="PASS", rows=toys, space_site_move_pairs=sum(2 * r["cards"] for r in toys),
                checked_keys=sum(row["brute_keys"] for row in toys))
     h0 = read(arch_file("en1.json"))
     archive = read(prior.OLD / "STAGE3_PACKETS.json")["cases"]["en1"]
@@ -79,7 +85,7 @@ def main():
             break
     happy = all(result["decoded_bytes_equal"] and result["identical_chars"] == CELLS
                 for result in (full, holes))
-    checkpoint("CORRECTNESS", status="PASS" if happy else "FAIL", toys=pin(OUT / "TOYS.json"),
+    checkpoint(f"CORRECTNESS{suffix}", status="PASS" if happy else "FAIL", toys=pin(OUT / f"TOYS{suffix}.json"),
                regressions=[full, *hole_trials], native_change="Exact opening and first-space screen with "
                "prefix completion hints, and doubling CPU slices independently for each move size",
                build=pin(BUILD / "dh2054-v1"))
