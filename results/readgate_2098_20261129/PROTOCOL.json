@@ -1,0 +1,275 @@
+{
+  "adjudication": {
+    "controls": "No full legal or unnamed physical witness and no readable output.",
+    "exact": "All nine bodies independently re-encrypt under a legal supplied-input key.",
+    "eye_permission": false,
+    "minimum_correct": 1007,
+    "required_plants": 3,
+    "residual": "Every changed cell in the recovered text is certified by the same replay.",
+    "retry": "No solver tuning, replacement draws based on solver results, or solver reruns."
+  },
+  "awake_s": 307.313,
+  "binary": {
+    "bytes": 183944,
+    "path": "results/readgate_2098_20261129/generated/rf2095-v1",
+    "sha256": "506550269f060b66d9eb0c609ed82caf12cb9d0e0a1ac8a4ea0c4e0ecc52eb34"
+  },
+  "book_index": {
+    "bytes": 10286,
+    "path": "results/windowmove_2068_20261129/INTAKE_BUILD.json",
+    "sha256": "a883021f13c25c34c4f34a82bb1d93384873655294f183fbfcf7feafa32d5588"
+  },
+  "books": {
+    "EN1": {
+      "file": {
+        "bytes": 1070329,
+        "path": "results/windowmove_2068_20261129/generated/books/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      "id": 1260,
+      "lex_limit": 12
+    },
+    "EN2": {
+      "file": {
+        "bytes": 1033801,
+        "path": "results/windowmove_2068_20261129/generated/books/pg1400.txt",
+        "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+      },
+      "id": 1400,
+      "lex_limit": 12
+    },
+    "FI1": {
+      "file": {
+        "bytes": 432088,
+        "path": "results/windowmove_2068_20261129/generated/books/pg65928.txt",
+        "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+      },
+      "id": 65928,
+      "lex_limit": 16
+    },
+    "FI2": {
+      "file": {
+        "bytes": 244645,
+        "path": "results/windowmove_2068_20261129/generated/books/pg43000.txt",
+        "sha256": "93a7dada80051b0259dde20275780fc07efd1278a58c8065c6b39d86e1ead9ad"
+      },
+      "id": 43000,
+      "lex_limit": 16
+    }
+  },
+  "budget": {
+    "case_cpu_s": 900,
+    "gate_controls_use_same_cap": true,
+    "naming_reserve_cpu_s": 18,
+    "native_completion_cpu_tolerance_s": 0.15,
+    "no_witness_expected_cpu_s": 882,
+    "total_awake_s": 12600
+  },
+  "build_inputs": [
+    {
+      "bytes": 27173,
+      "path": "results/readgate_2098_20261129/generated/assets/dr2012_v1.cpp",
+      "sha256": "b7ea5ab8fc25c58e7d2d91f3a814883980e4f8eb7dddce1423ad33d38de8e4a9"
+    },
+    {
+      "bytes": 2370924,
+      "path": "results/readgate_2098_20261129/generated/assets/en.lm",
+      "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+    },
+    {
+      "bytes": 2370924,
+      "path": "results/readgate_2098_20261129/generated/assets/fi.lm",
+      "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+    },
+    {
+      "bytes": 1070329,
+      "path": "results/readgate_2098_20261129/generated/assets/pg1260.txt",
+      "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+    },
+    {
+      "bytes": 1033801,
+      "path": "results/readgate_2098_20261129/generated/assets/pg1400.txt",
+      "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+    },
+    {
+      "bytes": 432088,
+      "path": "results/readgate_2098_20261129/generated/assets/pg65928.txt",
+      "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+    },
+    {
+      "bytes": 244645,
+      "path": "results/readgate_2098_20261129/generated/assets/pg43000.txt",
+      "sha256": "93a7dada80051b0259dde20275780fc07efd1278a58c8065c6b39d86e1ead9ad"
+    },
+    {
+      "bytes": 6423,
+      "path": "results/readgate_2098_20261129/generated/assets/tm2084_race.inc",
+      "sha256": "aac675000893ff31f7dd3d86782be52afd17e885b04dccf3bd9a1244666f2c45"
+    },
+    {
+      "bytes": 45982,
+      "path": "results/readgate_2098_20261129/generated/rf2095-v1.cpp",
+      "sha256": "75427fa915f21def1864a581f98c2282d6179294f5f8bbb9ea8e9328fca2bc27"
+    }
+  ],
+  "controls": {
+    "W4": "P26's exact-count synthetic W4 ciphertext with the EN1 plant's practice deck; try parents EN1, EN2, FI1, FI2 in order with four W4 seeds each until completion; keep parent sites if viable, else choose a seed-shuffled viable oriented pair, prioritizing the parent's space site; no actual Eye inputs",
+    "separator16": "fresh G-EN1 one-mover plant and a seeded decoy from its nonspace readers",
+    "shuffle": "EN1 via step 2095 matched glyph shuffle with straight prelude fixed",
+    "wrong-deck": "FI1 via step 2095 random permutation of non-prelude deck slots"
+  },
+  "family": {
+    "cards": 83,
+    "extra_width": [
+      4,
+      12
+    ],
+    "observed_adjacent_doubles": 0,
+    "readers": 27,
+    "reset": "before every body",
+    "space_width": [
+      8,
+      16
+    ]
+  },
+  "framing": {
+    "advance": 1,
+    "known_letters": 0,
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "supplied": [
+      "glyph bodies",
+      "exact deck",
+      "advance",
+      "space site",
+      "extra site"
+    ]
+  },
+  "gate": "P32",
+  "geometry": {
+    "bytes": 25680,
+    "path": "results/windowmove_2068_20261129/GEOMETRY.json",
+    "sha256": "e979ba2a6e6e2b87e59e3fe61c4eda8753d0353b46be403e9b39702f2de0ecc0"
+  },
+  "optional_race": {
+    "case_order": [
+      "EN1-1",
+      "EN1-2",
+      "EN2-1",
+      "EN2-2",
+      "FI1-1",
+      "FI1-2",
+      "FI2-1",
+      "FI2-2"
+    ],
+    "code": {
+      "bytes": 6423,
+      "path": "results/readfix_2095_20261129/generated/assets/tm2084_race.inc",
+      "sha256": "aac675000893ff31f7dd3d86782be52afd17e885b04dccf3bd9a1244666f2c45"
+    },
+    "cpu_s": 900,
+    "letters": 0,
+    "minimum_remaining_awake_s": 3600,
+    "native_mode": 6,
+    "prior_cases": {
+      "bytes": 18268,
+      "path": "results/readfix_2095_20261129/STAGE3.json",
+      "sha256": "b3907a7b9c894fc50f264742865b4ab2741292315d87cbc89679fb5732a56ed9"
+    },
+    "prior_race_available": false,
+    "report_only": true,
+    "supplied": "same opened 2095 decks, advances, space sites, and reader seeds"
+  },
+  "prior_freeze": {
+    "bytes": 5786,
+    "path": "results/readfix_2095_20261129/SOLVER_FREEZE.json",
+    "sha256": "10a5e491dbea497fce5464d65d37d2c907bbc4f39d4fd1b1eb06b5a2ee18e042"
+  },
+  "sampling": {
+    "commitment": "case, root and input wire hashes only; push before solver launch",
+    "derivation": "unchanged tm2073_sheets and wm2068_sheets.seed; same derivation for search, control and opaque packet order",
+    "release": "all outputs hashed before grading or writing evaluator files",
+    "root": "step2098/P32/ followed by a hidden fresh 128-bit random hex root",
+    "tags": {
+      "EN1": "G-EN1",
+      "EN2": "G-EN2",
+      "FI1": "G-FI1",
+      "FI2": "P-FI2"
+    }
+  },
+  "solver": "rf2095-v1",
+  "sources": [
+    {
+      "bytes": 6967,
+      "path": "scripts/rg2098_run.py",
+      "sha256": "986e51332e733f5692b66437f55c22b4b07c7f1d7b1b7ff7a8b0be272b75aae1"
+    },
+    {
+      "bytes": 19737,
+      "path": "scripts/rg2098_gate.py",
+      "sha256": "1d4edc961e27fc564ef57a9099ac34780800e102b78caccf0c3f51c837ace707"
+    },
+    {
+      "bytes": 5119,
+      "path": "scripts/tm2073_sheets.py",
+      "sha256": "8f6578b97691889ae82de4051d2b6ae8fabce4550139ad7813d52409f08bd67f"
+    },
+    {
+      "bytes": 8163,
+      "path": "scripts/wm2068_sheets.py",
+      "sha256": "a5bd90e7e8ac623c7d972794b6efe78caa33685ee8b753ca2b97c67938e9ff97"
+    },
+    {
+      "bytes": 12099,
+      "path": "scripts/wc2048_sheets.py",
+      "sha256": "546c97dc2a416ba4ac7fd7f1d5492497440a2535212f657ced66f37656d93b0e"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 6511,
+      "path": "scripts/rf2095_build.py",
+      "sha256": "8abeb583946f671b522edfd9d73dbd0c6e99267def78e6ef2771e7d4aec3a6f5"
+    },
+    {
+      "bytes": 11134,
+      "path": "scripts/rf2095_pilot.py",
+      "sha256": "fdfa259b1b11c04a7d2bbb6f92d3edb823b7ee5c8878edcf834681efaeb1d59a"
+    },
+    {
+      "bytes": 11738,
+      "path": "scripts/rf2095_run.py",
+      "sha256": "3efc66114e34986a695cafdbcb101ba69ff2527fbd1a5fc3e92c2925ac1423de"
+    },
+    {
+      "bytes": 30706,
+      "path": "scripts/tm2077_run.py",
+      "sha256": "724886053f7a6fe643db55fa94ca55a69ef65195cf39ce54d0b71d3417c2cee2"
+    },
+    {
+      "bytes": 35249,
+      "path": "scripts/tm2073_run.py",
+      "sha256": "98a62403b242ccf86382de9e317ed08b3f72a069bff2f6c938f44afb2c1cb38f"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    }
+  ],
+  "status": "FROZEN",
+  "utc": "2026-11-29T19:21:15.314+00:00",
+  "workers": 1
+}
