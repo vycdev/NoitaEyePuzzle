@@ -1,0 +1,51 @@
+{
+  "step": 2094,
+  "version": "tq2094-v1",
+  "workers": 1,
+  "hard_awake_s": 12600,
+  "scope": "Synthetic Separator16 practice only. The reset deck is the only component under repair. Space move and space site are supplied. Practice geometry uses the coordinate-only step 2013 freeze. No Eye glyphs or prior answers.",
+  "ties": {
+    "primary": "Run the frozen step 1969 untrimmed historical glyph-window detector independently on each synthetic ciphertext, then use step 2013 four-cell endpoint and deterministic minimum-loss chart trims. Derive forks from the ciphertext. Deduplicate aligned cell pairs, without any plaintext or key filter.",
+    "geometry_diagnostic": "Score the 246 fact 166 aligned pairs at the exact step 2081 generator coordinates on the same synthetic draws. This stronger input has the copy placement built into the source. Grade and report it separately, with its own matched random pairs.",
+    "controls": "Random distinct interbody cell pairs beyond their shared opening, excluding the detected ties and preserving exact signed clock-gap counts. Fix one independently seeded list per sheet and arm, shared across all decks.",
+    "penalty": "Count unequal pre-read sites along the candidate's own complete forced replay. All detected pairs have equal weight. Omit the optional fact 168 displacement clauses to isolate the copy-window term."
+  },
+  "intake": {
+    "cap_awake_s": 1800,
+    "sheets": "All ten archived step 2081 synthetic sheets",
+    "checks": "Rebuild and hash-match br2061-v1 and em2064-v1. Compare native score with exhaustive five-card deck and swap enumeration and independent full-size physical replays. Check known-key native 1027-character read and independently re-encrypt nine bodies. Check that every true tie has equal sites on every true deck; record each false detected tie."
+  },
+  "power": {
+    "cap_awake_s": 1200,
+    "weight_sheets": ["preflight-en1", "preflight-fi1"],
+    "power_sheets": ["dev-en1", "dev-en2", "dev-en3", "dev-fi1", "dev-fi2", "dev-fi3"],
+    "wrong_card_counts": [0, 8, 24, 48, 64, 83],
+    "draws_per_count_per_sheet": 20,
+    "draw_rule": "Choose positions uniformly and derange their cards uniformly by rejection. Form all arms on the same draws.",
+    "weight_candidates": [1, 2, 4, 8],
+    "weight_rule": "Maximize the mean Spearman correlation of S + weight times violations with wrong-card count on the pooled 48/64 draws within each of the two calibration sheets. Resolve a tie in favor of the smaller weight.",
+    "decision": "On the forty 48/64 draws within a sheet, require violation Spearman rho at least .50 on at least five of six sheets and absolute shuffled-pair rho below .20 on all six. Also report the 48/64/83 correlations and partial rank correlations with S removed as diagnostics. A failure closes Stage 2 and P29."
+  },
+  "repair": {
+    "condition": "The power gate passes.",
+    "sheets": "Six fresh 2081-geometry synthetic sheets from the pinned tz2034 public books' fresh quarter. Use phase step2094-repair, alternating EN1/FI1 through EN3/FI3. Use separate seeds from the archived ten or P29.",
+    "per_arm_cpu_s": 400,
+    "start": "Exactly 64 scrambled cards. The three arms share each start and seed.",
+    "arms": {
+      "A": "Original hash-verified br2061-v1 minimizing exact S, kick arm K with top 24.",
+      "B": "Same kick-and-descend minimizing S + frozen weight times ciphertext-detected tie violations.",
+      "C": "Arm B with a signed-gap-matched random tie list."
+    },
+    "selection": "Use the final solver output and independent exact nine-body replay and naming grade. A read needs at least 1007 of 1027 correct characters and a legal key that re-encrypts all nine bodies. Seal the three outputs before grading each sheet. Stop after three B failures.",
+    "bar": "B reads at least four of six, with A and C each at most one of six.",
+    "stretch": "Report-only B from independent uniformly random decks on a separate EN and FI practice sheet, within the remaining budget."
+  },
+  "P29": {
+    "condition": "Stage 2 passes and at least 4200 awake seconds remain. Otherwise retain the frozen candidate and this protocol without drawing gate sheets.",
+    "freeze": "Commit the source, solver builds and weight pins, sheet generator and framing, seeds, CPU caps, negative construction, lexical grading and success rules before generating the blind packets.",
+    "plants": "Four fresh 2081-geometry sheets, two EN and two FI using the pinned tz2034 fresh quarter and distinct step2094-P29 seed namespace. Use 64 scrambled cards with move and site supplied. Run only arm B at 400 CPU seconds each.",
+    "nulls": "A matched W4 shipment whose post-opening glyph positions are shuffled while preserving per-body counts and no doubles, and a held-out matched Separator16 packet with only its gap-matched random tie list. Release the corresponding 64-scrambled starting deck, move/site and no answers. Nulls must return no legal full key and no readable text.",
+    "decision": "Seal all outputs before evaluator reveal. At least 3/4 plants need >=98% correct and a legal exact nine-body re-encryption certificate for the entire recovered plaintext, including any differing cells. If plaintext is unique, exact recovery is required. Both nulls must be keyless.",
+    "eye_hold": "This step remains synthetic even on a P29 pass."
+  }
+}
