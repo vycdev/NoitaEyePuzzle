@@ -1,0 +1,83 @@
+{
+  "awake_s": 1089.54,
+  "flags": [
+    "clang++",
+    "-O3",
+    "-std=c++20",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "native_source": {
+    "bytes": 44228,
+    "path": "results/twomoversite_2084_20261129/generated/tm2084-v1.cpp",
+    "sha256": "272fd28a9311a002787d11c4e5016e0b9a477190a967f2523bb9c95b71e3abd1"
+  },
+  "program": {
+    "bytes": 183944,
+    "path": "results/twomoversite_2084_20261129/generated/tm2084-v1",
+    "sha256": "d7ec94c671dc395f46ed99d8b5b480a1873c6f482e30318f118959ca1ac9e517"
+  },
+  "score": {
+    "caveat": "A contradiction refutes the tested rows, leaving the site eligible with other rows.",
+    "cumulative_search_cpu_fractions": [
+      0.78,
+      0.87,
+      0.92,
+      0.96,
+      1.0
+    ],
+    "features": 1,
+    "full_path": "Promote a legal full replay with both observed moves essential. Then name letters using the archived English and Finnish models.",
+    "naming_reserve_cpu_s": 18,
+    "partner_caps": [
+      "all",
+      10,
+      6,
+      4,
+      3
+    ],
+    "retained_sites": [
+      32,
+      16,
+      8,
+      4,
+      4
+    ],
+    "rule": "For each candidate extra site, take the deepest first exact chronological prefix contradiction observed across partner sites and tested rows. The body order breaks ties within a clock. Each recorded orientation must allow the extra row's upper width limit. Use the opening rank to break remaining ties.",
+    "start_sites": 64,
+    "width_extra": [
+      4,
+      12
+    ],
+    "width_space": [
+      8,
+      16
+    ]
+  },
+  "solver": "tm2084-v1",
+  "sources": [
+    {
+      "bytes": 44860,
+      "path": "scripts/tm2077_v1.cpp",
+      "sha256": "e9c2441aa90689b41caca4c19591b171c9afec4b48bf9b31a7472c887fe18697"
+    },
+    {
+      "bytes": 27173,
+      "path": "scripts/dr2012_v1.cpp",
+      "sha256": "b7ea5ab8fc25c58e7d2d91f3a814883980e4f8eb7dddce1423ad33d38de8e4a9"
+    },
+    {
+      "bytes": 2731,
+      "path": "scripts/tm2084_race.py",
+      "sha256": "1f0f686321d7ae692eb0a562ed91f707e721fb68111246755d7e49e67421e08f"
+    },
+    {
+      "bytes": 6423,
+      "path": "scripts/tm2084_race.inc",
+      "sha256": "aac675000893ff31f7dd3d86782be52afd17e885b04dccf3bd9a1244666f2c45"
+    }
+  ],
+  "status": "FROZEN",
+  "utc": "2026-11-29T11:31:48.544+00:00"
+}

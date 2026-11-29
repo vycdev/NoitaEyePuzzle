@@ -1,3 +1,23 @@
+<!-- Step 2084 daily entry -->
+
+## Daily summary on November 29, 2026 UTC for step 2084
+
+We tested practice puzzles where both the space and one other letter move the cards.
+When given both of their sites, the reader recovered 12 of 16 practice sheets.
+The earlier score counted cells that landed at the wrong sites.
+The opened race read 7/16 sheets and kept 11/16 true extra sites in the last four.
+Fresh pilot stayed closed, and P25 stayed closed.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2084 / 1 | Contradictions in the early glyphs can rank extra mover sites more effectively than cell coverage. | Supplied-site ceiling and a 64-site race with exact replay on synthetic sheets. | **UNCLEAR.** With both sites supplied, the reader recovered 12/16 sheets, 8/16 exactly. The opened race read 7/16 sheets and kept 11/16 true extra sites in the last four. Fresh pilot stayed closed. P25 stayed closed. [Report](TWOMOVERSITE_20261129.md) |
+
+| Date | Step | Reader and family | Supplied | Known letters | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2084 | tm2084-v1, Separator two-mover v1, widths 8–16 and 4–12 | Nine synthetic glyph bodies, exact deck and advance, two public language models | 0 | With both sites supplied, the reader recovered 12/16 sheets, 8/16 exactly. The opened race read 7/16 sheets and kept 11/16 true extra sites in the last four. Fresh pilot stayed closed. P25 stayed closed. [Tracked row](../results/twomoversite_2084_20261129/TRACKED_ROW.json) | 300 ceiling / 900 development and pilot / 1,800 P25 CPU s per sheet, two workers |
+
+<!-- End step 2084 daily entry -->
+
 <!-- Step 2077 daily entry -->
 
 ## Daily summary on November 29, 2026 UTC for step 2077
@@ -40739,3 +40759,50 @@ Same-clock glyph matches distinguished shared 8- and 12-card space moves from th
 | Date | Step | Hypothesis | Test | Result |
 | --- | ---: | --- | --- | --- |
 | 2026-11-29 | 2082 | A shared reset deck leaves an excess of post-fork glyph matches at the same body clock through 63. | Twenty bilingual practice sheets per arm with shared sizes 8, 12 and 16, independent resets, FREE16 and count-preserving position shuffles. Require 18/20 per size above the pooled independent and shuffle 95th percentile. | **UNPOWERED.** Cutoff 59. Shared flags 20/20, 18/20 and 12/20. Independent resets 2/20, position shuffles 0/20 and FREE16 0/20. The published Eye count reconstructs 77/2,028. The fresh Eye comparison, offset scan and candidate links stayed closed. [Report](SAMECLOCK_20261129.md) |
+
+
+<!-- Folded in step 2084 · notes/pending/step2083_IDEAS_ROWS.md · c56440db7bd6711e620ff3f7d9b031716e68ce531c5c7f25baa4e8fbfbbbf88f -->
+
+# Step 2083 Tier 1 rows
+
+The early-fork count distinguished shared Separator resets from independent resets in practice, but it could not reliably separate space-only moves from sparse four-card letter moves. The pilot kept the Eye glyphs closed, leaving the published early-low, late-high split without a new mover-law verdict.
+
+| Date | Step | Hypothesis | Test | Result |
+| --- | ---: | --- | --- | --- |
+| 2026-11-29 | 2083 | The first 16 clocks after early forks distinguish shared space-only moves from per-letter moves and independent resets. | Freeze depths 2/5/9 vs 20/24 after the mismatch. Draw 40 bilingual sheets per arm under each of independent prose and related templates. Require P AUC ≥ .90 against FREE16 and SPARSE-4 and ≥ .85 against independent resets at every Separator size. | **UNPOWERED.** In size order 8/12/16, P AUCs against FREE16 were .933/.875/.846, against SPARSE-4 .775/.674/.633, and against independent resets .980/.946/.940. No fresh Eye count or reference placement. [Report](FORKDEPTH_20261129.md) |
+
+**Lanes 1 and 2.** The practice overlap leaves Separator16, sparse letter moves and the other tested laws without a ranking for the published Eye split. This step gives no reason to change the target of the crib-free chain or add an agreement constraint. If a powered comparison later contradicts Separator16 in favor of SPARSE-k, the reader and rehearsal must apply a fixed sparse permutation after each letter read and advance, plus the 16-card space move. Any ties inferred from matching space histories alone would then need a state check that also accounts for the intervening letter moves.
+
+
+<!-- Folded in step 2084 · notes/pending/step2079_IDEAS_ROWS.md · 9e3ccec58a32f2dddf20ee0107d80beeaf7a1ba3ab629bd2232907311fea3193 -->
+
+# Step 2079
+
+Mixing stalled decks gave a lower score than independent restarts on all six synthetic sheets with 64 scrambled cards, but neither method read a sheet. The trial stopped before generating the fresh gate sheets, and the final decks and progress logs were saved.
+
+| Date | Step | Hypothesis | Expected observation | Test | Result |
+| --- | ---: | --- | --- | --- | --- |
+| 2026-11-29 | 2079 | Exact-score cycle crossover combines useful card assignments from stalled Separator decks. | At least four exact reads in six paired practice sheets and a lead of two over independent restarts, followed by at least three owner-certified reads in four fresh sheets with keyless controls. | rx2079-v1 versus frozen br2061-v1 K restarts. Move and site supplied, zero known letters, 64 scrambled cards, 1,200 CPU s per sheet per arm. | NOTHING at this budget. Both arms read 0/6. Of 413 mixed children, 16 beat both parents before descent and 127 after. Crossover improved all six final scores. P22 stayed undrawn. [Report](RECOMBREPAIR2_20261129.md) |
+
+
+<!-- Folded in step 2084 · notes/pending/step2085_IDEAS_ROWS.md · 21d6b9441c1799d40664f5474bd79266fe3c15053be6042e36ef76b44724d936 -->
+
+# Step 2085 · Tier 1 rows
+
+Step 1802 already ran a bilingual pilot for early concentration on natural reset decks, so step 2085 replayed its saved scores and closed at the ledger check. Both archived Eye scores were common under random glyph relabelling, and no new Eye glyphs were opened.
+
+| Step / Tier | Hypothesis and expected observation | Test | Outcome |
+| --- | --- | --- | --- |
+| 2085 / 1 | An early natural reset order makes elapsed-advance residues concentrate on a small bank of sites. | Replay step 1802’s digit-order and direction-order menu counts, 240 pilot tails and two Eye tails from saved histograms. | **DUPLICATE · archived NOTHING.** At T = 32, natural L1249 hit 9/10 EN and 9/10 FI, W4 hit 9/10 EN and 10/10 FI, and random resets hit 0/40. Archived Eye coverage 123/179 and 128/179 had p = .31477 and .23908. The proposed Separator16, keyword-mixed and FREE16 tests were not run. [Report](NATURALDECK_20261129.md) · [Receipt](../results/naturaldeck_2085_20261129/STAGE0.json) |
+
+
+<!-- Folded in step 2084 · notes/pending/step2086_IDEAS_ROWS.md · bebd321121dbc4ab4abd6c4f1d81d082b70f4bdbc557a740ba0261be6f8189ef -->
+
+# Step 2086 · Tier 1 rows
+
+The early scoring test flagged every planted deck in English and Finnish practice. Both Eye scores were ordinary under random glyph renaming, and no readable text appeared.
+
+| Step / Tier | Hypothesis and expected observation | Test | Outcome |
+| --- | --- | --- | --- |
+| 2086 / 1 | Natural digit-order resets yield unusual early residue concentration under Separator. | Replay step 1802, then score six F orders and 82 advances at 32 clocks on ten natural and ten paired random resets per language and move size, with 1,000 renamings per sheet. Score the powered F menu once on the Eyes with 2,000 renamings. | **NOTHING.** The six cells each hit 10/10 plants, and the random flags were 1/60. Eye top 123/179, digit order (2, 1, 0), advance 75, p = .32734. [Pilot](../results/keydeck_2086_20261129/STAGE1.json) |
+| 2086 / 1 | A recorded literal keyword deck gives unusual early Eye residue coverage under the same reset and space-move rule. | Freeze 3,000 decks and 82 advances. Use the same six synthetic cells and 200 renamings per sheet, then a single powered Eye comparison with 2,000 remapped maxima. | **NOTHING.** All six cells hit 10/10 with 0/60 random flags. Eye top 130/179, developer K120 numeric mix, advance 14, p = .18941. [Report](KEYDECK_20261129.md) · [Eye receipt](../results/keydeck_2086_20261129/STAGE3.json) |
