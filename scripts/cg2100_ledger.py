@@ -74,7 +74,7 @@ def install():
                             ("Gate verdict", "STAGE2.json"), ("Projected Eye screen cost", "EYE_PLAN_COST.json")):
         if (OUT / filename).exists():
             evidence.append(dict(label=label, path=f"{RESULTS}/{filename}"))
-    node = dict(id=NODE, parent="sizefreecrib-2097-portfolio", kind="test",
+    node = dict(id=NODE, parent="sizefreecrib-2097-portfolio", kind="gate",
                 status=close["map_status"], title="Sealed P31 30-cell opening recovery gate",
                 entryCondition="Four fresh synthetic nine-body sheets, a 30-cell crib and move support withheld across 8–16.",
                 rule="Recover at least 98% on three of four sheets, certify every residual and replay all nine bodies. "

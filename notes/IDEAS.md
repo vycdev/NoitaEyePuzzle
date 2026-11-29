@@ -1,3 +1,23 @@
+<!-- Step 2100 daily entry -->
+
+## Daily summary on November 29, 2026 UTC for step 2100
+
+We tested a short opening on four sealed practice sheets with the move size hidden.
+The reader recovered 3 of the four sheets.
+It proved that 1 of the three comparison sheets had no legal key.
+The timing estimate puts the planned puzzle screen inside a two-day job under the stated assumptions.
+The original puzzle stayed closed during this test.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2100 / 1 | A 30-cell Separator opening identifies the full text even with the move size withheld. | Run the unchanged 2097 portfolio on four sealed synthetic sheets and three equally budgeted controls. | **GATE FAIL.** P31 failed with 3/4 reads, 1/3 controls proved keyless, 2 control caps and 0 control keys. The gate used 8,730.70 CPU seconds. No Eye calls. [Report](CRIBGATE_20261129.md) |
+
+| Date | Step | Reader | Setting | Cells per body | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2100 | js2005-v1 frozen 2097 portfolio | Move size withheld, 8–16 cards | 30 | P31 failed with 3/4 reads, 1/3 controls proved keyless, 2 control caps and 0 control keys. The gate used 8,730.70 CPU seconds. No Eye calls. | 2,400 CPU s per sheet including size screen, two workers, 14,400 awake seconds total. [Tracked row](../results/cribgate_2100_20261129/TRACKED_ROW.json) |
+
+<!-- End step 2100 daily entry -->
+
 <!-- Step 2097 daily entry -->
 
 ## Daily summary on November 29, 2026 UTC for step 2097
@@ -40975,3 +40995,35 @@ Growing and shrinking the second move fixed the archived Finnish stall on its ex
 | 2096-WIDTH | Exact grow and shrink moves can escape an undersized move. | 24 toy checks and 432 verified neighbors. P-FI2 score 359 to 0 in 0.300 CPU s. | PASS (synthetic) | results/jointmove_2096_20261129/ARCHIVED_P_FI2.json |
 | 2096-JOINT | Alternate move and deck descent with the second move and size hidden at 24 scrambled cards. | Joint 3/8 completed (1 exact, 3 score zero), fixed random move 0/7 completed (0 exact, 0 score zero), baseline 8/8 with 0 replacements. | BAR MISSED | results/jointmove_2096_20261129/STAGE1.json |
 | 2096-P30 | Read at least three sealed sheets with matched controls keyless. | Closed. The joint arm missed the five-read bar. | CLOSED | results/jointmove_2096_20261129/P30.json |
+
+
+<!-- Folded in step 2100 · notes/pending/step2098_IDEAS_ROWS.md · 78548dd3a9a394b4aa0befe5286a4123be05759b90a2f1475a32e97c581a1b28 -->
+
+# Step 2098 · Tier 1 rows
+
+The frozen reader certified 4 of four fresh practice sheets and returned witnesses on 0 of four controls. With the second site hidden, it read 4 of 8 completed sheets and kept 4 true sites among the finalists.
+
+| Step / tier | Hypothesis and expected observation | Test | Outcome |
+| --- | --- | --- | --- |
+| 2098 / 1 / P32 | The frozen reader can certify at least three fresh sheets while the controls stay keyless. | Seal four plants and four controls with both sites supplied. | **PASS, 4/4 certified reads (2/2 English, 2/2 Finnish), 2 exact, 0/4 control witnesses. 3,590.744 measured CPU s.** [Gate](../results/readgate_2098_20261129/STAGE2.json) |
+| 2098 / 1 / site race | The frozen race can keep the true second site in contention with only the space site supplied. | Race the eight opened confirmation sheets. | **COMPLETE, 4/8 certified reads, true site in the last four on 4/8, 8/8 calls complete. 5,837.870 measured CPU s.** [Race](../results/readgate_2098_20261129/STAGE3.json) |
+
+| Date | Step | Solver | Family and supplied inputs | Known letters | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-29 | 2098 | rf2095-v1 | Separator two-mover v1, exact deck, advance and both sites supplied | 0 | PASS, 4/4 certified reads (2/2 English, 2/2 Finnish), 2 exact, 0/4 control witnesses. 3,590.744 measured CPU s. | 900 CPU s/case, 18 s naming reserve, one worker |
+| 2026-11-29 | 2098 | rf2095-v1 | Separator two-mover v1, exact deck, advance and space site supplied | 0 | COMPLETE, 4/8 certified reads, true site in the last four on 4/8, 8/8 calls complete. 5,837.870 measured CPU s. | 900 CPU s/case, 18 s naming reserve, one worker |
+
+
+<!-- Folded in step 2100 · notes/pending/step2101_IDEAS_ROWS.md · 7086f94cf503a8207bc237c295336bf2e5bb06b56396389292e998cdb4067f29 -->
+
+# Step 2101 · Tier 1 rows
+
+All four exact glyph checks reproduced on the committed tables, including three scoped exclusions and the inventory of 83 labels with zero adjacent doubles. Framing, reading order and the shared reset remain open, so the three rows below specify matched tests for those premises.
+
+| Step / tier | Hypothesis and expected observation | Test and matched control | Outcome |
+| --- | --- | --- | --- |
+| 2101 / 1 / frame | An external first glyph behaves differently from an encrypted first letter under the early fixed-reader model. | Compare 12-cell space-schedule survival with the first glyph inserted or stripped on paired bilingual Separator plants, with encrypted-first and independent external frames matched on the opening tree and zero doubles. | **UNCLEAR, proposed.** The direct 1827 pilot passed 0/4 cells. |
+| 2101 / 1 / reading order | A wrong within-body traversal loses repeat-checked copy windows on held-out suffixes. | Compare the canonical and within-row-pair reversal orders against planted reversals and length-, opening-, count- and zero-double-matched shuffles. | **UNCLEAR, proposed.** Step 1824 gated the alternative-order test. |
+| 2101 / 1 / shared reset | A shared reset leaves excess post-fork zero-offset agreements among glyphs absent from both prefixes. | Contrast offsets 0 versus ±1 and ±2 on plants paired by prose, opening tree, copy mask and zero doubles, with shared and independent resets at sizes 8, 12 and 16. | **UNCLEAR, proposed.** Step 2082 flagged 12/20 shared-size-16 plants with its different statistic, below 18/20. |
+
+[Audit and exact results](FOUNDATION_AUDIT_20261129.md) · [Ranked weak points](../results/foundation_2101_20261129/WEAK_POINTS.json)
