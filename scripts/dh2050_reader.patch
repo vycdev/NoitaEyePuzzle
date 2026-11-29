@@ -1,0 +1,216 @@
+--- dr2012_v1.cpp
++++ dh2050_v1.cpp
+@@ -13,6 +13,7 @@
+ #include <pthread.h>
+ #include <time.h>
+ #include <vector>
++#include "dh2050_replay.hpp"
+ 
+ namespace {
+ constexpr int N = 83, Letters = 27, Space = 26, MinWidth = 2, MaxWidth = 35, Unknown = 27;
+@@ -171,6 +172,7 @@
+     Text sites{};
+     Deck counts{};
+     bool separated = true;
++    int bound = 0;
+ };
+ 
+ template<bool CheckSeparation = false>
+@@ -233,7 +235,7 @@
+         int start = packet.bounds[line], end = std::min(packet.bounds[line + 1], start + horizon);
+         int context = Begin;
+         for (int i = start; i < end; ++i) {
+-            int letter = name[path.sites[i]];
++            int letter = path.sites[i] < 0 ? Unknown : name[path.sites[i]];
+             if (text) (*text)[i] = letter;
+             if (letter == Unknown) {
+                 result.letters += UnknownScore;
+@@ -260,8 +262,11 @@
+     }
+ };
+ 
++#include "dh2050_search.hpp"
++
+ class Search {
+     const Packet& packet;
++    HoleSearch holes;
+     std::mt19937_64 rng;
+     std::array<Mask, N> forces{};
+     std::vector<int> spaces;
+@@ -281,6 +286,10 @@
+     }
+ 
+     bool time_left(double until) const { return elapsed < until && awake < awake_deadline; }
++
++    Trace search_trace(const Key& key, int horizon) {
++        return holes.count ? holes.project(key, horizon) : trace(packet, key, horizon);
++    }
+ 
+     void move_row(Key& key, bool flexible) {
+         Deck& row = key.push;
+@@ -353,8 +362,10 @@
+             } while (result.push[mod(space - 1)] == space ||
+                      std::inner_product(support.begin(), support.begin() + size, images.begin(),
+                                         0, std::plus<>(), std::equal_to<>()));
+-        } while (!refit(result, trace(packet, result, Cells), false));
+-        return result;
++            if (holes.count && !choose_bank(space, result.push[mod(space - 1)], Deck{},
++                                            forces[space], result.readers)) continue;
++            if (refit(result, search_trace(result, Cells), false)) return result;
++        } while (true);
+     }
+ 
+     static bool better_coverage(Score value, const Winner& other) {
+@@ -372,11 +383,33 @@
+         }
+     }
+ 
+-    void record(const Key& key, Score value, int size) {
+-        if (better_coverage(value, covered)) covered.save(key, value);
++    bool exact_probe(const Key& key, int size, uint64_t cap) {
++        return holes.exact(key, forces[key.readers[Space]], cap, [&](Key witness) {
++            const auto path = trace<true>(packet, witness, Cells, forces[witness.readers[Space]]);
++            if (!path.separated || !refit(witness, path, false))
++                throw std::runtime_error("inconsistent hole witness");
++            const auto value = score(packet, witness, path, Cells, model);
++            if (value.covered != Cells) throw std::runtime_error("incomplete hole witness");
++            ++exact_evals;
++            if (better_coverage(value, covered)) covered.save(witness, value);
++            if (better_coverage(value, by_size[size])) by_size[size].save(witness, value);
++            exact_record(witness, value, model);
++            return true;
++        });
++    }
++
++    void record(const Key& key, Score value, int size, const Trace& path, bool may_probe) {
++        const bool improved = better_coverage(value, by_size[size]);
++        if (better_coverage(value, covered)) {
++            covered.save(key, value);
++            holes.projected_bound = path.bound;
++        }
+         if (better_coverage(value, by_size[size])) by_size[size].save(key, value);
+         if (!ranked.present || value.objective() > ranked.score.objective()) ranked.save(key, value);
+-        if (value.covered == Cells) {
++        if (holes.count) {
++            if (may_probe && (value.covered >= 935 || improved || evaluations % 512 == 0))
++                exact_probe(key, size, 192);
++        } else if (value.covered == Cells) {
+             ++exact_evals;
+             exact_record(key, value, model);
+         }
+@@ -400,7 +433,7 @@
+         if (!allowed(moves) || (!flexible && moves != size) || key.push[mod(space - 1)] == space)
+             return false;
+         size = moves;
+-        path = trace(packet, key, horizon);
++        path = search_trace(key, horizon);
+         if (arm >= 91 || !valid_bank(key, forces[space])) return refit(key, path, true);
+         return true;
+     }
+@@ -417,9 +450,9 @@
+             const double phase = (elapsed - opening) / span;
+             const int horizon = progressive ? horizons[std::min(4, static_cast<int>(phase / .14))] : Cells;
+             if (horizon != last_horizon) {
+-                path = trace(packet, current, horizon);
++                path = search_trace(current, horizon);
+                 value = score(packet, current, path, horizon, model);
+-                if (horizon == Cells) record(current, value, size);
++                if (horizon == Cells) record(current, value, size, path, true);
+                 last_horizon = horizon;
+             }
+             const double temperature = (structural ? 15 : 50) * std::pow(.015, phase);
+@@ -434,7 +467,7 @@
+                 if (!alter(candidate, horizon, candidate_path, structural, trial_size, flexible)) continue;
+                 ++evaluations;
+                 const Score trial = score(packet, candidate, candidate_path, horizon, model);
+-                if (horizon == Cells) record(candidate, trial, trial_size);
++                if (horizon == Cells) record(candidate, trial, trial_size, candidate_path, candidate.push != current.push);
+                 const double delta = objective(trial) - objective(value);
+                 if (delta >= 0 || uniform() < std::exp(delta / temperature)) {
+                     current = candidate;
+@@ -446,8 +479,11 @@
+             }
+             tick();
+         }
+-        if (time_left(budget) && !exact.present)
+-            record(current, score(packet, current, trace(packet, current, Cells), Cells, model), size);
++        if (time_left(budget) && !exact.present) {
++            const auto full = search_trace(current, Cells);
++            record(current, score(packet, current, full, Cells, model), size, full, true);
++            if (holes.count && !exact.present) exact_probe(current, size, 2048);
++        }
+         std::cerr << "epoch " << epochs << " cpu " << elapsed << " width " << size
+                   << " coverage " << (covered.present ? covered.score.covered : 0)
+                   << " model " << model << " proposals " << proposals << '\n';
+@@ -494,12 +530,16 @@
+             if (!time_left(until)) return;
+             const int s = key.readers[Space];
+             if (key.push[mod(s - 1)] == s) return;
++            if (holes.count) {
++                exact_probe(key, size, 192);
++                return;
++            }
+             const auto path = trace<true>(packet, key, Cells, forces[s]);
+             if (!path.separated) return;
+             Key complete = key;
+             if (!refit(complete, path, false)) return;
+             const auto value = score(packet, complete, path, Cells, model);
+-            if (value.covered == Cells) record(complete, value, size);
++            if (value.covered == Cells) record(complete, value, size, path, false);
+         };
+         for (int size : {2, 3}) {
+             for (int s : spaces) {
+@@ -538,12 +578,16 @@
+ public:
+     Search(const Packet& packet_, const Key& seed, uint64_t random_seed,
+            double start, double budget_, double deadline)
+-        : packet(packet_), rng(random_seed), cpu_start(start), budget(budget_), awake_deadline(deadline) {
++        : packet(packet_), holes(packet_, seed.reset, start + budget_, deadline),
++          rng(random_seed), cpu_start(start), budget(budget_), awake_deadline(deadline) {
+         std::vector<std::pair<int, int>> order;
+         for (int s = 0; s < N; ++s) {
+-            Mask required = prelude(packet, seed.reset, s);
++            if (holes.count && holes.expired()) break;
++            Mask required = holes.count ? holes.safe_prelude(packet, seed.reset, s)
++                                        : prelude(packet, seed.reset, s);
+             Bank sample;
+-            if (choose_bank(s, -1, Deck{}, required, sample)) {
++            if (choose_bank(s, -1, Deck{}, required, sample) &&
++                (!holes.count || holes.prelude(s, required))) {
+                 forces[s] = required;
+                 order.emplace_back(-std::count(required.begin(), required.end(), true), s);
+             }
+@@ -613,7 +657,8 @@
+         for (int size = MinWidth; size <= MaxWidth; ++size)
+             std::cout << ' ' << (by_size[size].present ? by_size[size].score.covered : -1);
+         std::cout << '\n';
+-        if (covered.present) print("coverage", covered);
++        if (holes.count) holes.print(exact.present ? Cells : (covered.present ? covered.score.covered : 0));
++        else if (covered.present) print("coverage", covered);
+     }
+ 
+     static void print(const char* label, const Winner& row) {
+@@ -648,14 +693,21 @@
+         double budget = 0, deadline = 0;
+         std::cin >> mode >> key.advance >> seed >> budget >> deadline;
+         for (int& glyph : key.reset) std::cin >> glyph;
+-        if (!std::cin || (mode != -1 && mode != 0) || !permutation(key.reset) ||
++        Mask glyph_seen{};
++        for (int glyph : key.reset) {
++            if (mode == 1 && glyph == -1) continue;
++            if (glyph < 0 || glyph >= N || glyph_seen[glyph])
++                throw std::runtime_error("invalid starting deck");
++            glyph_seen[glyph] = true;
++        }
++        if (!std::cin || (mode != -1 && mode != 0 && mode != 1) ||
+             key.advance < 1 || key.advance >= N) throw std::runtime_error("initial deck or mode");
+         Deck physical = key.reset;
+         for (int i = 0; i < N; ++i) key.reset[i] = physical[i * key.advance % N];
+         Packet packet;
+         packet.read_bodies(mode == -1);
+         packet.read_model(argv[1], 0);
+-        if (mode == 0) {
++        if (mode >= 0) {
+             packet.read_model(argv[2], 1);
+             Search(packet, key, seed, start, budget, deadline).run(key);
+         } else {
