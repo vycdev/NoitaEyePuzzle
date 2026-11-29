@@ -1,0 +1,72 @@
+{
+  "awake_s": 185.572,
+  "builds": {
+    "models": {
+      "en": {
+        "bytes": 2370924,
+        "path": "results/deckholes_2050_20261129/generated/en.lm",
+        "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+      },
+      "fi": {
+        "bytes": 2370924,
+        "path": "results/deckholes_2050_20261129/generated/fi.lm",
+        "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+      }
+    },
+    "reader": {
+      "bytes": 93224,
+      "path": "results/decksync_2067_20261129/generated/build/co2012-v1",
+      "sha256": "7b36d03439c48808b11af53a7f98b6c2205bc614b5e69f485c021bcb5a77e5eb"
+    },
+    "repair": {
+      "bytes": 172152,
+      "path": "results/decksync_2067_20261129/generated/build/nd2059-v1",
+      "sha256": "1682df5e645678123c366b81caf47afeaa6b3d4bf8fd789695b4d5f948824ae6"
+    },
+    "repair_sources": [
+      {
+        "bytes": 30824,
+        "path": "results/decksync_2067_20261129/generated/build/nd2059_reader.cpp",
+        "sha256": "a58fe1d2ac57c650bdd9c7cb09982051b920c095cc5da5ad06864653e84ee412"
+      },
+      {
+        "bytes": 11077,
+        "path": "results/decksync_2067_20261129/generated/build/nd2059_fixed_scorer.hpp",
+        "sha256": "ff1ec9ef86faa1b5b919a287657e5a9cc03cd71125af5fff3e3e6a7b7906790f"
+      }
+    ]
+  },
+  "free_disk_bytes": 91340800000,
+  "known_replay": {
+    "checks": "physical and coordinate",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "sheet": "en-size08"
+  },
+  "ledger": {
+    "exact_repeat": false,
+    "neighbors": {
+      "1303": "Supplied letters and fixed readers under L1249; no blind estimator ran.",
+      "1942": "Joint approximate progressive alphabet and language search.",
+      "2046": "Random-start whole-message score with move supplied.",
+      "2049": "Aggregate unnormalized clock collision score and cyclic swap fitting; no pairwise rank or confidence-directed synchronization."
+    },
+    "searched": [
+      "notes/IDEAS.md",
+      "data/research-map.json"
+    ],
+    "starting_head": "24fc62313"
+  },
+  "literal_vote_pairs": 7569,
+  "status": "PASS",
+  "utc": "2026-11-29T04:28:13.573+00:00"
+}

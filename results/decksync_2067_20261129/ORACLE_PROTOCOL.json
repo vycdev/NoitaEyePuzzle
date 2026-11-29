@@ -1,0 +1,43 @@
+{
+  "awake_s": 185.574,
+  "clock_bins": [
+    0,
+    8,
+    16,
+    32,
+    48,
+    64,
+    83,
+    102,
+    137
+  ],
+  "confidence": "Difference of two largest centered opportunity-normalized scores; stable pair-order ties.",
+  "controls": "199 independent clock permutations within every body and plant",
+  "distinct_pairs": 3403,
+  "grade": "At least 30% unique top on the 500 most confident pairs per sheet, pooled across eight sheets; pooled weighted true-offset vote rate strictly above empirical control p95.",
+  "half_life": 32,
+  "new_sizes": {
+    "en-new08": 8,
+    "en-new16": 16,
+    "fi-new12": 12,
+    "fi-newfree": 12
+  },
+  "observation_mask": "Deduplicate exact shared ciphertext prefixes; use same clock mask on nulls.",
+  "seed_namespace": "2026-11-29/noita-practice/step-2067/sy2067-v1/de10c483",
+  "source_pins": [
+    {
+      "bytes": 11050,
+      "path": "scripts/sy2067_run.py",
+      "sha256": "1862804c9bfe0b9b522986d8e8e6b7c9f41688c33028640c1a05b7e6c7c9fa4e"
+    },
+    {
+      "bytes": 5810,
+      "path": "scripts/sy2067_oracle.py",
+      "sha256": "6f20b44061544c5dd36667afd10a619e1935975c46296ab6af732fd16ca2a571"
+    }
+  ],
+  "status": "FROZEN_FOR_DEVELOPMENT",
+  "utc": "2026-11-29T04:28:13.575+00:00",
+  "variance_floor": 0.25,
+  "vote": "Cross-correlation of clock half-life weighted glyph counts. Rank excludes zero. Weighted rate includes all voted offsets."
+}

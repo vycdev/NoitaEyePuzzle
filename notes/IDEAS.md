@@ -1,3 +1,20 @@
+## Daily summary on November 29, 2026 UTC for step 2067
+
+We tested whether the times at which symbols appeared could reveal the cards' starting order.
+The clock guesses beat the shuffled examples and fell short of the required accuracy.
+The useful clues faded as moves carried cards away from their starting positions.
+We stopped before trying deck repair, and no readable text appeared.
+The next test will count how many starting positions the early clues can pin down when the reader positions are given.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2067 / 1 / pairwise clock offsets | High-confidence clock differences can seed a nearly correct starting deck from glyphs alone. | Eight zero-double practice sheets, weighted offset votes and 199 within-body clock permutations per sheet. | **Gate O failed.** True offsets first on 633/4,000 and globally on 121/500. True vote rate 2.863% vs 1.220% shuffled 95th percentile. No seed, repair, or reader trials. [Report](DECKSYNC_20261129.md) |
+
+| Date | Step | Solver and version | Known letters | Result | Budget |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-11-29 | 2067 | sy2067 Stage 0 votes, glyphs only, planted key for grading | 0 | Gate O failed. Stage 1, P11 and the size report stayed closed. [Tracked row](../results/decksync_2067_20261129/TRACKED_ROW.json) | 31.460 Python CPU s for Stage 0, one worker, 12,600 awake s cap. |
+
+
 ## Daily summary on November 29, 2026 UTC for step 2066
 
 We checked whether the practice reader already found the space position with only the starting deck and advance supplied.
