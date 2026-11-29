@@ -1,3 +1,23 @@
+<!-- Step 2068 daily entry -->
+
+## Daily summary on November 29, 2026 UTC for step 2068
+
+We tested whether repeated passages reveal how the cards move when the text reaches a space.
+With every card in its right place, the solver read 4 of eight practice puzzles.
+It read 2 of eight when sixteen cards started in the wrong places.
+The wrong-clock and different-move examples yielded 0 complete readings of all nine messages.
+The result kept the fresh test closed, and the original puzzle stayed untouched.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2068 / 1 / window-seeded space move | Repeated passages give a usable seed for the hidden space move with sixteen wrong cards. | Eight bilingual practice sheets at both deck rungs, two wrong-clock controls and W4. | **PILOT FAIL.** A 4/8, B 2/8. P12 stayed closed. [Report](WINDOWMOVE_20261129.md) |
+
+| Date | Step | Solver and version | Known letters | Result | Budget |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2068 | wm2068-v1, site and 246 ties supplied, exact deck or 16 unmarked errors | 0 | A 4/8, B 2/8. P12 stayed closed. [Tracked row](../results/windowmove_2068_20261129/TRACKED_ROW.json) | 7840.203 CPU s across the pilot, 600 CPU s per run, 2 workers. |
+
+<!-- End step 2068 daily entry -->
+
 ## Daily summary on November 29, 2026 UTC for step 2067
 
 We tested whether the times at which symbols appeared could reveal the cards' starting order.
@@ -40490,3 +40510,32 @@ The corrected score ranked the planted space move first on all four practice she
 | --- | --- | --- | --- |
 | 2064 / 1 / exact move descent | An exact whole-message score may guide recovery of a withheld space move from a random start with the true deck supplied. | Fixed-cardinality score audited against 6,000 exhaustive banks, 241 move edits, 240 deck swaps and 40 toy paths. Check four bilingual landscapes and 24 starts at sizes 10–14 with zero known letters. | **SEARCH WALL.** L3 4/4, lowest wrong scores 60–128. Qualifying reads 6/8 at distance 4, 2/8 at distance 8, 0/8 random in 43.424, 27.865 and 15.888 CPU s. Kick 500 to 495, no legal key. P7 and controls closed. [Report](EXACTMOVE_20261129.md) |
 | 2064 / 1 / lane 2 nd2059-v1 stalls | The old price floor might have created the three retained deck stalls. | Re-score each deck and all 3,403 swaps with the exact bank count. Re-run the archived e=16 repair. | **NOTHING on the three stalls.** Scores unchanged at 398, 114 and 69, with zero downhill swaps in each neighborhood. The archived repair still read all 1,027 characters with exact nine-body replay after eight swaps in 5.551 CPU s. [Receipt](results/exactmove_2064_20261129/STAGE0.json) |
+
+
+<!-- Folded in step 2068 · notes/pending/step2061_IDEAS_ROWS.md · a541c2b763ee13f7a4087588c64152a1a5cd4af0fdd0e9192551dedc4af545a7 -->
+
+# Step 2061 · Tier 1 handoff
+
+Kick-and-descend passed the fresh puzzle-sheet gate at 24 scrambled and 48 paired wrong cards, with the space move and site supplied and no known letters. Kicks recovered several stalled decks, and a separate search across all candidate space sites found the planted site on both 16-card scrambles.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2061 · BASINREACH pilot | 1 | Two-swap lookahead or kicks widen the basin of whole-message deck descent. | Compare L and K on eight bilingual development sheets and three archived local minima, with top-24 conflict votes and up to 600 CPU s per run. | **PASS.** L read 4/4 at 24 scrambled, 2/4 at 48 paired and 0/3 archived. K read 4/4, 4/4 and 1/3. K was frozen before the fresh draw. [Pilot](../results/basinreach_2061_20261129/PILOT.json) |
+| 2061 · BASINREACH P6 | 1 | The frozen arm repairs fresh 24-card scrambles and 48-card paired starts. | Four new sheets per rung, eight unchanged true controls, two random deck starts, W4 and matched glyph shuffle. | **PASS.** Both rungs read 4/4, with 4/4 and 2/4 identical names. All eight true decks read unchanged and zero of four negative controls yielded a legal key. All eight repairs converged before any kick. [P6](../results/basinreach_2061_20261129/STAGE2.json) |
+| 2061 · BASINREACH extension | 1 | The frozen arm can repair larger errors, and a site sweep can recover the supplied site. | Two sheets per extended rung at 1,200 CPU s each and two all-site descents with 16 scrambled cards and the move supplied. | **PARTIAL.** Reads were 2/2 at 32 scrambled, 1/2 at 48 scrambled, 1/2 at 64 paired and 0/2 from random decks. The planted site uniquely won both all-site sweeps, with exact nine-body reads in 93.504 CPU s total. [Extension](../results/basinreach_2061_20261129/STAGE3.json) |
+
+| Date | Step | Solver and version | Known letters | Result | Budget |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-11-29 | 2061 | Whole-message deck descent with conflict-guided kicks, br2061-v1 | 0 | P6 passed. Exact reads 4/4 at 24 scrambled and 4/4 at 48 paired. Zero of four negative controls yielded a legal key. | Two workers. Pilot 1,305.698 CPU s, P6 2,489.624 CPU s, extension 5,207.900 CPU s. |
+
+
+<!-- Folded in step 2068 · notes/pending/step2065_IDEAS_ROWS.md · 2c1d26de6c79403213fc4a76776b6a9828d1874a19a6c8cc59512875bff532df -->
+
+# Step 2065 · Tier 1 handoff
+
+With the right deck, the scout recovered all four moves, and scout-seeded descent read five of eight practice sheets with eight wrong cards. The frozen method read one of four fresh sheets, with two seed failures and one descent stall, so the harder tests stayed closed.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2065 / 1 / supplied-deck scout | The co2012-v1 size schedule can recover a withheld move at widths 10–14 with the true deck and space site supplied. | Hash-matched rebuilds, one known-key round trip, one archived distance-four read and four true-deck scouts capped at 400 CPU s each. | **POSITIVE CONTROL.** Four exact moves in 1,256.594 CPU s. Both replay checks recovered 1,027/1,027 characters and re-encrypted nine bodies each. [Report](SCOUTDESCENT_20261129.md) |
+| 2065 / 1 / scout-seeded joint descent | A fixed-budget scout with eight unmarked wrong cards supplies a move close enough for joint exact-score descent. | Eight bilingual development sheets and four frozen fresh P9 sheets, zero letters, move and width withheld, supplied space site, 900 CPU s per case. | **UNCLEAR for transfer.** Pilot 5/8 reads in 2,056.059 CPU s and report-only four-card comparison 1/2 in 813.890 CPU s. P9 1/4 in 1,258.028 CPU s including controls. Positive passed with zero edits, and all three nulls stayed keyless. Fresh misses were one opening refusal, one distant seed and one in-basin stall. [Report](SCOUTDESCENT_20261129.md) |
