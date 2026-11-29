@@ -1,0 +1,925 @@
+{
+  "aim": "Unexamined prediction: binding P-model separation on the E statistic, then one H16 (d+1 through d+16) E/L placement against frozen references. Historical all-nine tree, repaired copy geometry and mismatch-inclusive totals were used.",
+  "alphabet": "abcdefghijklmnopqrstuvwxyz \u00e4",
+  "arms": [
+    "SEP8",
+    "SEP12",
+    "SEP16",
+    "SPARSE-2",
+    "SPARSE-4",
+    "FREE16",
+    "W4",
+    "INDEPENDENT",
+    "SHUFFLE"
+  ],
+  "awake_seconds": 341.565855,
+  "books": {
+    "audit": {
+      "en": [
+        {
+          "id": 1400,
+          "pin": {
+            "bytes": 1033801,
+            "path": "generated/eyelike_1774/sources/pg1400.txt",
+            "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+          },
+          "token_27_frequency": 0,
+          "token_sha256": "afac1232fdc3153f0b93e7e2b18f1d80f9fc08ebdd3ef1a4fd04cd354614de06",
+          "tokens": 475403
+        }
+      ],
+      "fi": [
+        {
+          "id": 65928,
+          "pin": {
+            "bytes": 432088,
+            "path": "generated/eyelike_1774/sources/pg65928.txt",
+            "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+          },
+          "token_27_frequency": 8928,
+          "token_sha256": "d127edf31880456c3dac8a8c2aa663a145e9dfc1aa6d938cd5b5861fcb4ebb9f",
+          "tokens": 183229
+        }
+      ]
+    },
+    "pilot": {
+      "en": [
+        {
+          "id": 79525,
+          "pin": {
+            "bytes": 639497,
+            "path": "generated/noadj_1775/sources/pg79525.txt",
+            "sha256": "6e12e71c660999f1293db72ef9ea3dc41e708efe504ada5da4b5fe0b4b03308d"
+          },
+          "token_27_frequency": 0,
+          "token_sha256": "1150fde06fc47f7598e4712fe310882acd9b1a75d781d7c6ed9950589cc80ad1",
+          "tokens": 297916
+        },
+        {
+          "id": 79731,
+          "pin": {
+            "bytes": 361727,
+            "path": "generated/noadj_1775/sources/pg79731.txt",
+            "sha256": "9a8f85ace727f161cf212508567a63b30b4efe083bf6b0c8cde72bc84a385be4"
+          },
+          "token_27_frequency": 0,
+          "token_sha256": "dc548a7477f7ff406d7d02fdff7ba8b439c39051cbbd7d01d26f74bea859da7c",
+          "tokens": 171498
+        }
+      ],
+      "fi": [
+        {
+          "id": 79898,
+          "pin": {
+            "bytes": 302148,
+            "path": "generated/noadj_1775/sources/pg79898.txt",
+            "sha256": "44cfd06883c8bdbfc6017580eba11319f335340d1e44ec1c3f660ae8265a86fb"
+          },
+          "token_27_frequency": 6762,
+          "token_sha256": "7a5535997dc6296765d67a7fe767f8d0ae8e8a21e1b831c44e1a0fed5369bd4c",
+          "tokens": 135720
+        },
+        {
+          "id": 79956,
+          "pin": {
+            "bytes": 287237,
+            "path": "generated/noadj_1775/sources/pg79956.txt",
+            "sha256": "54e7e168663c84bb15eed660f36126cdc3aec0a100bae3def1c8f20a0e7de2b2"
+          },
+          "token_27_frequency": 5042,
+          "token_sha256": "125fc9ad451292ff80439fbc5b3e00d0d8439ba921dd9a74665f212bf4f6be0d",
+          "tokens": 133868
+        }
+      ]
+    },
+    "reference": {
+      "en": [
+        {
+          "id": 1260,
+          "pin": {
+            "bytes": 1070329,
+            "path": "generated/eyelike_1774/sources/pg1260.txt",
+            "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+          },
+          "token_27_frequency": 0,
+          "token_sha256": "de8f2963e95997eff3fc1bab80481e51399f4576dd3392fb75f2cd0a992623f4",
+          "tokens": 488948
+        }
+      ],
+      "fi": [
+        {
+          "id": 71242,
+          "pin": {
+            "bytes": 123345,
+            "path": "generated/eyelike_1774/sources/pg71242.txt",
+            "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+          },
+          "token_27_frequency": 2288,
+          "token_sha256": "0a501fc924de05caa51046677209e83e4063e7a4b83e0e4176be3ba8def7ed30",
+          "tokens": 45929
+        }
+      ]
+    }
+  },
+  "code_pins": [
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 20246,
+      "path": "scripts/cg1426_pool.py",
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "bytes": 1211,
+      "path": "scripts/cl1466_engine.py",
+      "sha256": "35c1ed05b77af56e80e62845ec0adff9c8549e354f33ffeb6d7e853464761238"
+    },
+    {
+      "bytes": 9449,
+      "path": "scripts/cn1420_run.py",
+      "sha256": "ed476c1a92e7ec881e6e070d18e24f74db4045268ae5c27f795fe6209c861a89"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 11129,
+      "path": "scripts/cs1464_engine.py",
+      "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 4532,
+      "path": "scripts/cz1760_rule.py",
+      "sha256": "fb02df5d9db62099fa59d9fc6545de5f133dad4a4bbe5f73df38dabf461379b5"
+    },
+    {
+      "bytes": 3145,
+      "path": "scripts/cz1760_runtime.py",
+      "sha256": "75e209f18a7ecf1b92c59fdfd1240953238af244371b764042a8f68b53575ac2"
+    },
+    {
+      "bytes": 13124,
+      "path": "scripts/dc1483_lean.py",
+      "sha256": "05a9a323e4215bd2016b302b3973cbb65826ef1dd4ff7a065247ad7bdc5883e9"
+    },
+    {
+      "bytes": 4144,
+      "path": "scripts/ds1484_packets.py",
+      "sha256": "873ed90f4fc456f7baf5ba232d7281c65cac764d96efde1f78ad09ee2162921c"
+    },
+    {
+      "bytes": 6739,
+      "path": "scripts/ds1484_watch.py",
+      "sha256": "977a6171df0efb9832d0c8e5e2f61e819a24f1dfdf5b85867db6fbe3f2ffa6ee"
+    },
+    {
+      "bytes": 7070,
+      "path": "scripts/ds2017_schedules.py",
+      "sha256": "8366425aa8840d0396d9f2098182a24898e9081362d3b48ecc4a8caf38c6f507"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 21533,
+      "path": "scripts/el1774_run.py",
+      "sha256": "dbdcc9118d4e959d3ade3205981ad69190c45d11187176214ab8b1bd154aa164"
+    },
+    {
+      "bytes": 1860,
+      "path": "scripts/fd2083_counts.py",
+      "sha256": "e520fd7234468b98f10591ed7562a44b5898ae51ca88b17b53627d9f6cba7173"
+    },
+    {
+      "bytes": 9596,
+      "path": "scripts/fd2083_practice.py",
+      "sha256": "fd6cf7b064011f01d4115ab60ebbf6735b2ab32c1440585107694be544b29f78"
+    },
+    {
+      "bytes": 23368,
+      "path": "scripts/fd2083_run.py",
+      "sha256": "a24e8eb9cc575330423cd5a60a91106842107ccad48fa3dc35c2abc747d5dc11"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 4795,
+      "path": "scripts/fs1883_geometry.py",
+      "sha256": "7383c4786349cc32a577eee60f8b63786ae5865a19c91aee055c3a922dfa38da"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 5585,
+      "path": "scripts/hi1827_model.py",
+      "sha256": "f5aae8f28adb7df24de8d9107794eeb15e3ad4a2bb8a6f37ff61d546996ad319"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 5708,
+      "path": "scripts/kn25_1493_eager.py",
+      "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 8278,
+      "path": "scripts/mk1961_practice.py",
+      "sha256": "53345ed220a39751640dcc56ccfef5162e8fea7e122089c55be2ad5c5f9a24b7"
+    },
+    {
+      "bytes": 2497,
+      "path": "scripts/nc1957_decks.py",
+      "sha256": "cb5c1675545cb89f62751765cda7a56c8e5500a60bf0bd6687ba49b88d0ae1e5"
+    },
+    {
+      "bytes": 5563,
+      "path": "scripts/nc1957_geometry.py",
+      "sha256": "a53bc12a880797e868830440f9ebc10b1810447e95fadefcfc1b166d52cde630"
+    },
+    {
+      "bytes": 8767,
+      "path": "scripts/nc1957_model.py",
+      "sha256": "57f36acde7cdabbd672847f829f2a2e1f56c330843992e30fad5ef33a2f55a19"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "bytes": 1017,
+      "path": "scripts/nj2009_clauses.py",
+      "sha256": "15ab151f29b625e17d78a49d783207502fb73986efba6539fbf7dad9893441fe"
+    },
+    {
+      "bytes": 29838,
+      "path": "scripts/nm1399_run.py",
+      "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+    },
+    {
+      "bytes": 13800,
+      "path": "scripts/os1967_filter.py",
+      "sha256": "1538b39298d005501566df2a4fac62592980f3215bf323859b8fc40df28c61c0"
+    },
+    {
+      "bytes": 10661,
+      "path": "scripts/ra1941_intake.py",
+      "sha256": "0cab0938c8b61a6b8342eced050cae8150c9f72a90489d260abf845600e6c5dc"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 19201,
+      "path": "scripts/ra1941_run.py",
+      "sha256": "3a8fb144a96bf625e3c9b8a08e7636a779f41f21e6ea3479c40ce5b6a6d59f7e"
+    },
+    {
+      "bytes": 2868,
+      "path": "scripts/ra1941_sources.py",
+      "sha256": "5fc4f46a56cb7dc90eeff15a44c8d3647328b97ee064b5b407ddfce3d1f970c5"
+    },
+    {
+      "bytes": 3832,
+      "path": "scripts/rn1770_audit.py",
+      "sha256": "58d5c4de5bd02a48007d6bf8019c0314b10125c5a53b10da6a0e465c10dff9b7"
+    },
+    {
+      "bytes": 4060,
+      "path": "scripts/rn1770_measure.py",
+      "sha256": "590b9da56979885995a7a940f855ae59252190fdc69f16b6893b90b53d362fd0"
+    },
+    {
+      "bytes": 5633,
+      "path": "scripts/rr1769_measure.py",
+      "sha256": "04b051f344207e105e1d39d316261c1c75a782cef9b6ce4c4969f7324747b07c"
+    },
+    {
+      "bytes": 14271,
+      "path": "scripts/rs1752_solver.py",
+      "sha256": "a961b326f7d90d91f7fcf491bbedb48e356464f2092730170e8f325a86dac5db"
+    },
+    {
+      "bytes": 5193,
+      "path": "scripts/sc1409_replay_io.py",
+      "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+    },
+    {
+      "bytes": 19846,
+      "path": "scripts/sc1409_replay_sat.py",
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "bytes": 19849,
+      "path": "scripts/sc1409_sat.py",
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "bytes": 10316,
+      "path": "scripts/sc2029_model.py",
+      "sha256": "89856dd3b97043991902740bbf09747455bb6bc15a9b1fbdd6b49f051ca7b397"
+    },
+    {
+      "bytes": 5108,
+      "path": "scripts/sc2082k_counts.py",
+      "sha256": "51dc77ca65640cc462c273c2ed277bed12a0588d590a6d82c2f0133afebfb7dd"
+    },
+    {
+      "bytes": 10352,
+      "path": "scripts/sp2027_model.py",
+      "sha256": "25b452f16d4fd7a3d59efe19988e412ac3ec56538f7fe1dcb1ffff914e3b4315"
+    },
+    {
+      "bytes": 10445,
+      "path": "scripts/tr2030_model.py",
+      "sha256": "a497d4fcce404d27833184c836da858e971a293ba64f7590591506ee66853eef"
+    },
+    {
+      "bytes": 5803,
+      "path": "scripts/tz2034_model.py",
+      "sha256": "c0b16e0096a72042e1c2e23c462c9db179f618d87eb021d4bfc2ebe395d62f6e"
+    },
+    {
+      "bytes": 3101,
+      "path": "scripts/tz2034_replay.py",
+      "sha256": "6d00a67fd05098bc0722c8579ba7e1f8d8b9601f8947a33450183006c8900d05"
+    },
+    {
+      "bytes": 2190,
+      "path": "scripts/tz2034_runtime.py",
+      "sha256": "0bab0dd011efd6ec145a1656751895b8441f19d0b4a5d0c9eb633c9ce78e7b1d"
+    },
+    {
+      "bytes": 5344,
+      "path": "scripts/wb2008_model.py",
+      "sha256": "8d3e8eee6b06c5a2f965afd88b82a8e36c6480d2bf29023dbce5ca6eb2abc748"
+    },
+    {
+      "bytes": 10097,
+      "path": "scripts/wd2007_model.py",
+      "sha256": "feae9737667047c148ed9334430a4993d653833dcb2bd27c811e6f6efe2a68d2"
+    },
+    {
+      "bytes": 2465,
+      "path": "scripts/wj1969_windows.py",
+      "sha256": "f8508efe71f37e1c313e8c67b75da9546e6d4a54fee14a24192bf6124c78d493"
+    },
+    {
+      "bytes": 9945,
+      "path": "scripts/wl2011_cases.py",
+      "sha256": "665b06194191bc0c4b87c6aaf1d7e2c9694e731d86b08840cf61369216bfc29f"
+    },
+    {
+      "bytes": 2252,
+      "path": "scripts/wl2011_runtime.py",
+      "sha256": "e5fadf2118a64056249746326c15dc6f1895a92f00be8f1a1f2b65631e724666"
+    },
+    {
+      "bytes": 1964,
+      "path": "scripts/zr1750_budget.py",
+      "sha256": "7534d0343fc4415797caa50ac7432a8dcfcb9b6615410de45209b4d6bb2e0105"
+    },
+    {
+      "bytes": 5753,
+      "path": "scripts/zr1750_data.py",
+      "sha256": "151603566e3cffc39425a0d42a59ccbb724eb0ea88ba830e1f7dbe047b6afb64"
+    }
+  ],
+  "controls": "Matched donor controls cycle the Separator sizes per language. Independent uniform reset permutations retain only the tree equalities/inequalities, with shared readers and moves. Position shuffles fix each prefix through its last fork, per-body counts, lengths and zero doubles; copies are free.",
+  "draws_per_arm_model": {
+    "pilot": 40,
+    "reference": 200
+  },
+  "early_depths": [
+    2,
+    5,
+    9
+  ],
+  "eye_shuffles": 200,
+  "free_bytes": 84377600000,
+  "geometry": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "n": 83,
+    "opening_pairs": [
+      [
+        0,
+        1,
+        24
+      ],
+      [
+        0,
+        2,
+        24
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        24
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        1,
+        8,
+        2
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        2,
+        7,
+        2
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        8,
+        5
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        6,
+        7,
+        20
+      ],
+      [
+        6,
+        8,
+        20
+      ],
+      [
+        7,
+        8,
+        20
+      ]
+    ],
+    "opening_tree": [
+      [
+        2,
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      [
+        9,
+        [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        20,
+        [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      [
+        24,
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    ],
+    "windows": [
+      [
+        0,
+        56,
+        2,
+        68,
+        17
+      ],
+      [
+        1,
+        32,
+        2,
+        37,
+        20
+      ],
+      [
+        1,
+        35,
+        2,
+        75,
+        17
+      ],
+      [
+        1,
+        63,
+        2,
+        73,
+        19
+      ],
+      [
+        1,
+        65,
+        2,
+        40,
+        17
+      ],
+      [
+        4,
+        81,
+        6,
+        90,
+        5
+      ],
+      [
+        4,
+        66,
+        7,
+        78,
+        20
+      ],
+      [
+        4,
+        66,
+        8,
+        76,
+        20
+      ],
+      [
+        6,
+        60,
+        8,
+        61,
+        13
+      ],
+      [
+        6,
+        71,
+        7,
+        74,
+        18
+      ],
+      [
+        6,
+        71,
+        8,
+        72,
+        2
+      ],
+      [
+        6,
+        74,
+        8,
+        75,
+        15
+      ],
+      [
+        6,
+        90,
+        8,
+        91,
+        2
+      ],
+      [
+        6,
+        90,
+        7,
+        93,
+        11
+      ],
+      [
+        7,
+        37,
+        8,
+        36,
+        25
+      ],
+      [
+        7,
+        71,
+        8,
+        69,
+        21
+      ],
+      [
+        7,
+        78,
+        8,
+        76,
+        19
+      ],
+      [
+        7,
+        78,
+        8,
+        76,
+        20
+      ]
+    ]
+  },
+  "geometry_pins": [
+    {
+      "bytes": 3571,
+      "path": "results/windowlegal_2011_20261128/EYE_LAYOUT.json",
+      "sha256": "b018482832c43c8b1dc86f16e75f66bd61b5f300eb4a77c879308e75e429e6de"
+    },
+    {
+      "bytes": 47898,
+      "path": "results/schedprice_2027_20261128/TIES.json",
+      "sha256": "8f7f3d341f436587f433895201652e778c9a4f26e5ca2f4bfc859eac88487e0b"
+    },
+    {
+      "bytes": 24534,
+      "path": "results/sameclock_2082_20261129/PROTOCOL.json",
+      "sha256": "57ed2d85ba0c774c74899a00538a617cf708e2027bf900be6b713b85312e3cd7"
+    },
+    {
+      "bytes": 142717,
+      "path": "results/postdiv_1272_20261110/EYE.json",
+      "sha256": "3f639a120e2c1d8c124cba22602303ca23078843ef81efad614dee687633b26a"
+    },
+    {
+      "bytes": 4107,
+      "path": "results/postdiv_1272_20261110/CURVE.csv",
+      "sha256": "92a9de350f5a3db9a16be70727ae481abf0c31f71216486baf7e3ab4d445342f"
+    }
+  ],
+  "keys": "A common random 83-card reset and 28 cyclically separated random readers. Emit, advance +1, then apply the fixed token permutation. Conditioning each row on universal zero adjacent doubles. W4 retains rank zero identity.",
+  "late_depths": [
+    20,
+    24
+  ],
+  "models": [
+    "P",
+    "T"
+  ],
+  "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+  "python_sat": "1.9.dev17",
+  "rules": {
+    "against_separator": "Eye E strictly below every Separator E 5th percentile under both P and T.",
+    "eye": "One EXPLORATORY fresh count, only after a passing pilot and committed reference freeze. Rule selected after published Eye counts. 200 position shuffles; no key fit.",
+    "frame": "Remove original glyph 0. Body clock 0 is original glyph 1, as in step 2082.",
+    "inside_separator": "If Eye E lies in any Separator central 90% interval under P, then no contradiction and the 2082 band replay gives a definition artefact.",
+    "otherwise": "Unresolved.",
+    "pilot": "Pool 20 EN and 20 FI per arm per text model. Score E with larger Separator as positive. AUC gives half credit to ties. Require every threshold under P for each Separator size.",
+    "placement": "Report marginal midrank percentiles and inclusive plus-one tails. The joint central 90% region uses the empirical inverse-CDF 90th percentile of the maximum absolute marginal midrank displacement from 50, with boundary ties included. Also report inclusion in both marginal central 90% intervals.",
+    "primary": "For H16, E sums counts at depths 2, 5 and 9. L sums depths 20 and 24.",
+    "reference": "Pool 100 EN and 100 FI new draws per arm and text model, on books absent from audit and pilot. Use linear empirical 5th and 95th percentiles and inclusive bounds.",
+    "report_only": "Per-depth hit/opportunity counts at H8, H16 and H32, and E/L at all three widths.",
+    "window": "For each of the 36 pairwise forks at d, compare equal-clock glyphs at d+1 through d+H, inclusive, within both bodies. Do not mask copies or deduplicate pairs."
+  },
+  "seeds": "SHA-256 first 128 bits; namespace fd2083-v1/PHASE/MODEL/LANG/INDEX",
+  "status": "FROZEN_BEFORE_ANY_SHEETS",
+  "text": "Step 1272 P or T before step 2034 copy/fork and word-bound projection. Crop middle half of each Gutenberg body. Fold accents except \u00e4. T changes each eligible non-leading child token with probability 1/8, uniformly to another token before projection and forced fork edits.",
+  "thresholds": {
+    "FREE16": 0.9,
+    "INDEPENDENT": 0.85,
+    "SPARSE-4": 0.9
+  },
+  "utc": "2026-11-29T11:10:51.565830+00:00",
+  "windows": [
+    8,
+    16,
+    32
+  ]
+}
