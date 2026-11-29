@@ -1,3 +1,19 @@
+## Daily summary on November 29, 2026 UTC for step 2066
+
+We checked whether the practice reader already found the space position with only the starting deck and advance supplied.
+Two earlier experiments had used those same inputs and recovered readable practice text.
+The reader ranked the true space position in the first three choices on ten earlier sheets and four development sheets.
+The duplicate check ended the step before another timed reading trial.
+The next test will check whether the same idea can still rank the space position when sixteen starting cards are missing.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2066 / 1 / space-site screen | Reads up to the first space can rank its position before the reader searches for the move. | Check the frozen reader and reconstruct sealed prior inputs, then compare its ordering with independent full-deck and toy checks. | **EXACT REPEAT.** Steps 2012 and 2056 already withheld the site. Development ranks 3, 1, 3, 2. Fifteen toy decks retained every legal site. [Report](SITESCREEN_20261129.md) |
+
+| Date | Step | Solver and version | Known letters | Result | Budget |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-11-29 | 2066 | co2012-v1 Stage 0 audit, full deck and advance supplied | 0 | Exact-repeat stop after intake. No new recovery trials. [Tracked row](../results/sitescreen_2066_20261129/TRACKED_ROW.json) | 12,600 awake s limit. Stage 0 at 186.711 awake s, four native screens 0.012686 CPU s. |
+
 ## Daily summary on November 29, 2026 UTC for step 2063
 
 We tested whether following every space in nine practice messages could uncover the same hidden card move.
