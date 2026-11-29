@@ -1,0 +1,282 @@
+{
+  "assumptions": [
+    "Use the 40 archived timings on two practice sheets as an empirical rate benchmark.",
+    "Transfer step 2093's fixed-size near-neighbour rates to the new range screen. Its census includes one true opening, assumes distant wrong openings are refuted, and assumes the true opening is uniformly located among the recorded patterns.",
+    "The per-call 90th-percentile rate multiplied by 8,240 is a pricing scenario. The shortlisted-count percentile comes from step 2093's transferred model. No end-to-end percentile was measured on the range model or on the original puzzle.",
+    "The 48-hour calculation is conditional on these transfer assumptions and available throughput.",
+    "A legal solver witness supports a candidate only after full physical replay and meaningful reading. The matched controls must stay keyless. Original puzzle inputs require a passing P31 gate."
+  ],
+  "bank_order": {
+    "file": {
+      "bytes": 27999838,
+      "path": "results/cribdrag_2089_20261129/generated/BANK_PATTERNS.json",
+      "sha256": "ff86616afaa5a062d1607c51cf691ce4ac1c817573c85704116460b8e96b813c"
+    },
+    "manifest": {
+      "bytes": 645290,
+      "path": "results/cribdrag_2089_20261129/SCREENED_PATTERNS.json",
+      "sha256": "2357ff49b0bbc760a826ded5730c73093d3c475d1221cbe50a24054f400ae999"
+    },
+    "order_sha256": "d1ca70c8ca7d9db254e3001797abad2acafb9f7b80317b2277b872343da2902b",
+    "patterns": 8240
+  },
+  "census_receipt": {
+    "bytes": 5160,
+    "path": "results/cribshortlist_2093_20261129/STAGE1.json",
+    "sha256": "ded1a4d622addbd1ae942d23e8d4dcec01a495fa45259f790e122bbc4ae5084f"
+  },
+  "controls": {
+    "costing": "Each is charged the same projected shortlist as the target for planning.",
+    "matching": "Both controls use the same 8,240 openings, ordering, tiers and caps.",
+    "recipes": [
+      "Zero-double within-body glyph shuffle",
+      "Zero-double suffix shuffle preserving the first 30 glyphs of each body"
+    ]
+  },
+  "first_tier": {
+    "disposition": "Advance all non-refuted openings in the saved order. Retain any legal range witness.",
+    "eye_cap_cpu_s": 247200,
+    "eye_empirical_p90_rate_scenario_cpu_s": 19599.50744,
+    "eye_expected_cpu_s": 19413.905972,
+    "per_pattern_cap": 30,
+    "reader": "Frozen sp2097-v1 range model, move sizes 8\u201316 inclusive"
+  },
+  "job": {
+    "absolute_cap_cpu_s": 60069600,
+    "absolute_cap_fits": false,
+    "expected_cpu_s": 67442.75120310124,
+    "expected_ideal_wall_hours": 9.367048778208506,
+    "fits_in_projection": true,
+    "hours": 48,
+    "nominal_cpu_capacity_s": 345600,
+    "p90_rate_and_shortlist_scenario_cpu_s": 73198.52232,
+    "price_scenario_ideal_wall_hours": 10.166461433333334,
+    "workers": 2
+  },
+  "second_tier": {
+    "disposition": "Run the frozen portfolio for every survivor in saved step 2089 order.",
+    "expected_survivors": 1.2779212898751735,
+    "eye_expected_cpu_s": 3067.0110957004163,
+    "eye_p90_cpu_s": 4800,
+    "p90_survivors": 2,
+    "per_pattern_cap": 2400,
+    "reader": "Frozen js2005-v1 portfolio including its own exact-size screen"
+  },
+  "status": "PROJECTION_ONLY",
+  "timing": {
+    "max_cpu_s": 2.399554,
+    "mean_cpu_s": 2.35605655,
+    "min_cpu_s": 2.307447,
+    "p90_cpu_s": 2.378581,
+    "recorded_cpu_s": 94.242262,
+    "refuted": 40,
+    "runs": 40,
+    "wrong_openings": [
+      {
+        "cpu_s": 2.360221,
+        "sheet": "EN2",
+        "tag": "04d2fe6b36e89a1148db"
+      },
+      {
+        "cpu_s": 2.349791,
+        "sheet": "EN1",
+        "tag": "08ef6473bf84e557f4aa"
+      },
+      {
+        "cpu_s": 2.345882,
+        "sheet": "EN1",
+        "tag": "0c5bd15150b34590448b"
+      },
+      {
+        "cpu_s": 2.364579,
+        "sheet": "EN1",
+        "tag": "10d0fee353ce1cdf5b0c"
+      },
+      {
+        "cpu_s": 2.370319,
+        "sheet": "EN2",
+        "tag": "10ece6eea272d9004b0c"
+      },
+      {
+        "cpu_s": 2.307447,
+        "sheet": "EN2",
+        "tag": "20422964d0f9120ad5ec"
+      },
+      {
+        "cpu_s": 2.35933,
+        "sheet": "EN1",
+        "tag": "2451a4feee60dba79152"
+      },
+      {
+        "cpu_s": 2.380114,
+        "sheet": "EN1",
+        "tag": "288ba138356736b7984c"
+      },
+      {
+        "cpu_s": 2.36077,
+        "sheet": "EN2",
+        "tag": "31bb67346b32a4c6c59c"
+      },
+      {
+        "cpu_s": 2.382636,
+        "sheet": "EN2",
+        "tag": "3a7d68212aa05dd5f4f0"
+      },
+      {
+        "cpu_s": 2.35118,
+        "sheet": "EN2",
+        "tag": "4679bd84de52b284f722"
+      },
+      {
+        "cpu_s": 2.323708,
+        "sheet": "EN2",
+        "tag": "4a5c69db26f9d921f670"
+      },
+      {
+        "cpu_s": 2.357564,
+        "sheet": "EN2",
+        "tag": "4e1ef4cefd22ff7334dd"
+      },
+      {
+        "cpu_s": 2.361474,
+        "sheet": "EN2",
+        "tag": "5717d62b8d4a858afc49"
+      },
+      {
+        "cpu_s": 2.352165,
+        "sheet": "EN1",
+        "tag": "58affd113d4d7146ad12"
+      },
+      {
+        "cpu_s": 2.374382,
+        "sheet": "EN1",
+        "tag": "5e28f3de70464be0060e"
+      },
+      {
+        "cpu_s": 2.320677,
+        "sheet": "EN2",
+        "tag": "65f74604c6d144ea6131"
+      },
+      {
+        "cpu_s": 2.363823,
+        "sheet": "EN1",
+        "tag": "6b696e4f2aa69ff3233e"
+      },
+      {
+        "cpu_s": 2.366356,
+        "sheet": "EN2",
+        "tag": "75ee4fdcf50240c62a01"
+      },
+      {
+        "cpu_s": 2.368668,
+        "sheet": "EN2",
+        "tag": "78c6f52cf9654b1ae54d"
+      },
+      {
+        "cpu_s": 2.399554,
+        "sheet": "EN2",
+        "tag": "9d1f1ec58933fe8ac07f"
+      },
+      {
+        "cpu_s": 2.314096,
+        "sheet": "EN1",
+        "tag": "9f1b03b01cf93f831e10"
+      },
+      {
+        "cpu_s": 2.345418,
+        "sheet": "EN1",
+        "tag": "a3b315fb16a73b270a6e"
+      },
+      {
+        "cpu_s": 2.348207,
+        "sheet": "EN1",
+        "tag": "a82a2bfedc63d72a05aa"
+      },
+      {
+        "cpu_s": 2.358427,
+        "sheet": "EN2",
+        "tag": "afa1469e4310a594158e"
+      },
+      {
+        "cpu_s": 2.33547,
+        "sheet": "EN2",
+        "tag": "b0a2f03b5ccd7d9c5876"
+      },
+      {
+        "cpu_s": 2.379961,
+        "sheet": "EN2",
+        "tag": "b5b7333f43deb281d705"
+      },
+      {
+        "cpu_s": 2.336097,
+        "sheet": "EN1",
+        "tag": "c10a2c2eea1d4112e008"
+      },
+      {
+        "cpu_s": 2.37069,
+        "sheet": "EN1",
+        "tag": "c5cc633b7629e15c4359"
+      },
+      {
+        "cpu_s": 2.362547,
+        "sheet": "EN1",
+        "tag": "c8c3cfc9896d6892dfec"
+      },
+      {
+        "cpu_s": 2.372818,
+        "sheet": "EN1",
+        "tag": "cdcfd4db3df2a2b5994c"
+      },
+      {
+        "cpu_s": 2.342906,
+        "sheet": "EN2",
+        "tag": "d9f38d01fc7bb63d1377"
+      },
+      {
+        "cpu_s": 2.370608,
+        "sheet": "EN1",
+        "tag": "dce15f8d3344c01df8eb"
+      },
+      {
+        "cpu_s": 2.319362,
+        "sheet": "EN2",
+        "tag": "ddba638c632d668c486c"
+      },
+      {
+        "cpu_s": 2.331433,
+        "sheet": "EN1",
+        "tag": "e29a760f3dd8f1298c60"
+      },
+      {
+        "cpu_s": 2.37269,
+        "sheet": "EN2",
+        "tag": "eacaa702e2b4eacb55fe"
+      },
+      {
+        "cpu_s": 2.365432,
+        "sheet": "EN2",
+        "tag": "eaf5630d22eef554b9a8"
+      },
+      {
+        "cpu_s": 2.347802,
+        "sheet": "EN1",
+        "tag": "f19862948fa97a33fabd"
+      },
+      {
+        "cpu_s": 2.378581,
+        "sheet": "EN1",
+        "tag": "f7074edefd429c51af01"
+      },
+      {
+        "cpu_s": 2.369077,
+        "sheet": "EN1",
+        "tag": "f828ff23d8e0cf5f460a"
+      }
+    ]
+  },
+  "timing_receipt": {
+    "bytes": 61254,
+    "path": "results/sizefreecrib_2097_20261129/STAGE1.json",
+    "sha256": "f3b0ee14c78c0a7407018a7a17f477de47ef69ec902c87fc759be6dd366623ea"
+  }
+}

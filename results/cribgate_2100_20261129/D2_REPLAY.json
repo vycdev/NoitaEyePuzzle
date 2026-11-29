@@ -1,0 +1,104 @@
+{
+  "expected": {
+    "bodies": 9,
+    "correct": 1027,
+    "differences": [],
+    "read": true,
+    "recovered_size": 10,
+    "status": "KEY"
+  },
+  "input": {
+    "bytes": 13000,
+    "path": "results/sizefreecrib_2097_20261129/generated/profile/D2-input.json",
+    "sha256": "454daa1bc254defabd6a57ca3fd3f18509b30795be2782545a3d5c946f5fcc96"
+  },
+  "new_cpu_s": 306.704925,
+  "normalized_match": true,
+  "note": "Compare recovery, size, score and legal replay. Warm-search timing can move the winning slice.",
+  "observed": {
+    "bodies": 9,
+    "correct": 1027,
+    "differences": [],
+    "read": true,
+    "recovered_size": 10,
+    "status": "KEY"
+  },
+  "old_cpu_s": 313.593771,
+  "row": {
+    "certified_key": {
+      "bytes": 12046,
+      "path": "results/cribgate_2100_20261129/generated/replay/D2/slice-002/certified_key.json",
+      "sha256": "e2537ebccce458ab8ee39a561fdaa74dcff4bec526955cdfa783983e83cec5f3"
+    },
+    "correct": 1027,
+    "cpu_s": 306.704925,
+    "differences": [],
+    "interrupted_charge": 0,
+    "journal": {
+      "bytes": 7639,
+      "path": "results/cribgate_2100_20261129/generated/replay/D2/journal.json",
+      "sha256": "f1cedd68a751fb621a5b5ba4182cd9051b66fc8a6fe69d3d591840adf8006f04"
+    },
+    "key": {
+      "awake_s": 56.130072,
+      "cap": 60,
+      "code": 0,
+      "cpu_ceiling": 60,
+      "cpu_s": 53.048934,
+      "first_key_cpu_s": 52.868112,
+      "free_before": 89702400000,
+      "input": {
+        "bytes": 13001,
+        "path": "results/cribgate_2100_20261129/generated/replay/D2/slice-002/input.json",
+        "sha256": "ee71c03f7f76c3af92c7d5068953ee604263ea639290c3ab675fd6a055c0b998"
+      },
+      "key_size": 10,
+      "m": 10,
+      "reencrypted_bodies": 9,
+      "round": 0,
+      "status": "KEY",
+      "watchdog": null,
+      "width": 10,
+      "witness": {
+        "bytes": 13945,
+        "path": "results/cribgate_2100_20261129/generated/replay/D2/slice-002/witnesses.json",
+        "sha256": "4dd3b29fbb9c008f55404293695082ff6198a72c5b4ec5b49f4c288e5ab06894"
+      }
+    },
+    "portfolio_sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "read": true,
+    "recovered_size": 10,
+    "screen_cpu_s": 232.096119,
+    "spent_by_size": {
+      "10": 83.171448,
+      "11": 30.133513,
+      "12": 30.133705,
+      "13": 30.137691,
+      "14": 30.144107,
+      "15": 30.146005,
+      "16": 30.146574,
+      "8": 19.368847,
+      "9": 23.323035
+    },
+    "status": "KEY",
+    "surviving": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  }
+}
