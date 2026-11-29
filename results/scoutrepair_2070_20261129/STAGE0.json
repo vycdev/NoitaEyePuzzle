@@ -1,0 +1,215 @@
+{
+  "archived_code": [
+    {
+      "bytes": 6009,
+      "path": "scripts/sd2065_build.py",
+      "sha256": "bed268642d51c0d065327abf67b2f0ca23d187d74ab7c61ea159ff4b0467e128"
+    },
+    {
+      "bytes": 6934,
+      "path": "scripts/sd2065_descent.py",
+      "sha256": "1d48559eca23bb0e869bc884c188322446257cdf8c022962a3ddebafa1fc67c3"
+    },
+    {
+      "bytes": 7861,
+      "path": "scripts/sd2065_probe.py",
+      "sha256": "12f99d08638cfbebb9ceafeb423a7d8c6b9a1bd2a47953cd6c70c721a58acc60"
+    },
+    {
+      "bytes": 23733,
+      "path": "scripts/sd2065_run.py",
+      "sha256": "4a9bb4ce24b3b60f37d1db02b7d51bfbbe9b00e20f073e503e2d7ddaba946694"
+    },
+    {
+      "bytes": 1075,
+      "path": "scripts/sd2065_scout.hpp",
+      "sha256": "b28a7129086b8f04911683de8285b49ccb99fe06b0501eea5b6c26b08e653754"
+    },
+    {
+      "bytes": 27173,
+      "path": "scripts/dr2012_v1.cpp",
+      "sha256": "b7ea5ab8fc25c58e7d2d91f3a814883980e4f8eb7dddce1423ad33d38de8e4a9"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 6085,
+      "path": "scripts/md2062_model.py",
+      "sha256": "c5b70545a02d2ea9191b4338395057fa3bedb3e16327ed8170556fbe7ae1953a"
+    },
+    {
+      "bytes": 3782,
+      "path": "scripts/em2064_score.cpp",
+      "sha256": "748af79728a8db7ddd2fbc426aa4705be8b228a2f6a2e92eb3d4ee5213e49123"
+    },
+    {
+      "bytes": 1264,
+      "path": "scripts/em2064_bank.hpp",
+      "sha256": "aed2059fa538ab04be63e9bb5447ec6e595b7dddba6861b173ed7e8737cd8eb1"
+    },
+    {
+      "bytes": 9026,
+      "path": "scripts/em2064_scorer.hpp",
+      "sha256": "453840135e16454a1e01d4ce4a4688575392333e59498497e50234c3c15e1b0a"
+    },
+    {
+      "bytes": 8709,
+      "path": "scripts/pl1988_model.py",
+      "sha256": "c13174e024906089b23a7ddb2bc9446bf5508e20ebcbf7d60d2c5f27edad6abf"
+    },
+    {
+      "bytes": 4479,
+      "path": "scripts/pr2058_frames.py",
+      "sha256": "007b68e14f92293fae1fe959d53178bee6b0ed8172c72d610d6a0b1a14c3ed2a"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    }
+  ],
+  "awake_s": 1083.499,
+  "build_replay": {
+    "bytes": 9210,
+    "path": "results/scoutrepair_2070_20261129/BUILDS.json",
+    "sha256": "c59f0eae6a4fad89637ea6716a149d52c5c644d139b33c19be0fac41dcd6a09a"
+  },
+  "builds": {
+    "binary": {
+      "bytes": 93168,
+      "path": "results/scoutrepair_2070_20261129/generated/build/sr2070-scout",
+      "sha256": "f75a7e4a7a45424126be63a4df64cbc7f518aad662559ce0e111f0cc90ad2a79"
+    },
+    "command": [
+      "clang++",
+      "-O3",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/scoutrepair_2070_20261129/generated/build/sr2070_scout.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/scoutrepair_2070_20261129/generated/build/sr2070-scout"
+    ],
+    "source": {
+      "bytes": 28402,
+      "path": "results/scoutrepair_2070_20261129/generated/build/sr2070_scout.cpp",
+      "sha256": "0e3d5a35bc11313eda0c99906e6f6a2579340c64302c365cfc54a46ff17376f9"
+    }
+  },
+  "design": {
+    "archived-en1-e8": {
+      "admissible": 1,
+      "admitted_cells": [
+        85
+      ],
+      "cpu_s": 0.087635,
+      "hole_retained": 69,
+      "pairs": 1842,
+      "singles": 163
+    },
+    "archived-en2-e8": {
+      "admissible": 3,
+      "admitted_cells": [
+        57,
+        57,
+        57
+      ],
+      "cpu_s": 0.101658,
+      "hole_retained": 9,
+      "pairs": 2144,
+      "singles": 243
+    },
+    "archived-fi2-e8": {
+      "admissible": 3,
+      "admitted_cells": [
+        79,
+        84,
+        84
+      ],
+      "cpu_s": 0.080164,
+      "hole_retained": 0,
+      "pairs": 1668,
+      "singles": 163
+    }
+  },
+  "exact_moves": 4,
+  "rows": {
+    "en1": {
+      "branch": "unchanged scout",
+      "cpu_s": 310.274664,
+      "distance": 0,
+      "output": {
+        "bytes": 7484,
+        "path": "results/scoutrepair_2070_20261129/generated/stage0/en1-scout.json",
+        "sha256": "40bc7acbb1344de526aa00ea3ab66702c62feb757ca4c787849b6830b43d0cba"
+      },
+      "prefix": 1027,
+      "previous_distance": 0
+    },
+    "en2": {
+      "branch": "unchanged scout",
+      "cpu_s": 314.408786,
+      "distance": 0,
+      "output": {
+        "bytes": 10703,
+        "path": "results/scoutrepair_2070_20261129/generated/stage0/en2-scout.json",
+        "sha256": "602306b4cab790184fbfae6cfe807ce9b3c28191cea6e2ab514ec0f8573fa93e"
+      },
+      "prefix": 1027,
+      "previous_distance": 0
+    },
+    "fi1": {
+      "branch": "unchanged scout",
+      "cpu_s": 314.14452,
+      "distance": 0,
+      "output": {
+        "bytes": 10708,
+        "path": "results/scoutrepair_2070_20261129/generated/stage0/fi1-scout.json",
+        "sha256": "604a226ec3d789386c3762111fb4e322a3844f9ef364f41b35ff5a4c14b5cda7"
+      },
+      "prefix": 1027,
+      "previous_distance": 0
+    },
+    "fi2": {
+      "branch": "unchanged scout",
+      "cpu_s": 318.123753,
+      "distance": 0,
+      "output": {
+        "bytes": 13940,
+        "path": "results/scoutrepair_2070_20261129/generated/stage0/fi2-scout.json",
+        "sha256": "2b943f484faceb53cc8035b5dba09d8a8018ffbb4660f158a7ced2cd096f1433"
+      },
+      "prefix": 1027,
+      "previous_distance": 0
+    }
+  },
+  "status": "PASS",
+  "total_cpu_s": 1256.951723,
+  "toy_checks": [
+    {
+      "admitted": 1,
+      "best_pair": 3,
+      "best_single": 4,
+      "cards": 9,
+      "pairs": 111,
+      "prelude_checks": 120,
+      "singles": 8
+    },
+    {
+      "admitted": 3,
+      "best_pair": 1,
+      "best_single": 2,
+      "cards": 11,
+      "pairs": 274,
+      "prelude_checks": 309,
+      "singles": 34
+    }
+  ],
+  "utc": "2026-11-29T05:31:54.502+00:00"
+}
