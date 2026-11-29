@@ -15,7 +15,7 @@ def replay_packets(phase, manifest, deadline, restore):
         if restore and not path.exists():
             experiment.save(path, packet)
         assert experiment.pin(path) == row['file']
-        assert packet == read(path)
+        assert digest(packet) == digest(read(path))
         regenerated += 1
     return regenerated
 
