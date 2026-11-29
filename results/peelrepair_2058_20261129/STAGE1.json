@@ -1,0 +1,1851 @@
+{
+  "awake_s": 392.655,
+  "choice_rule": "Most exact reads, then narrower beam, then smaller K. Require 3 of 8 exact.",
+  "chosen": {
+    "beam": 3,
+    "k": 16
+  },
+  "counts": {
+    "k16b1": {
+      "4": {
+        "cpu_s": 5.881685,
+        "exact": 1,
+        "legal_keys": 1,
+        "n": 4,
+        "reads": 1
+      },
+      "8": {
+        "cpu_s": 0.219302,
+        "exact": 0,
+        "legal_keys": 0,
+        "n": 4,
+        "reads": 0
+      }
+    },
+    "k16b3": {
+      "4": {
+        "cpu_s": 17.166324,
+        "exact": 3,
+        "legal_keys": 3,
+        "n": 4,
+        "reads": 3
+      },
+      "8": {
+        "cpu_s": 6.789819,
+        "exact": 1,
+        "legal_keys": 1,
+        "n": 4,
+        "reads": 1
+      }
+    },
+    "k4b1": {
+      "4": {
+        "cpu_s": 11.540431,
+        "exact": 2,
+        "legal_keys": 2,
+        "n": 4,
+        "reads": 2
+      },
+      "8": {
+        "cpu_s": 0.158676,
+        "exact": 0,
+        "legal_keys": 0,
+        "n": 4,
+        "reads": 0
+      }
+    }
+  },
+  "cpu_s": 41.756237,
+  "rows": {
+    "k16b1-en1-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 10,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          82,
+          13
+        ],
+        [
+          33,
+          77
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.13954,
+      "errors": 4,
+      "exact_text": false,
+      "final_depth": 513,
+      "initial_depth": 198,
+      "k": 16,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 11,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 202,
+          "positions": [
+            1,
+            13
+          ],
+          "rank": 13
+        },
+        {
+          "depth": 240,
+          "positions": [
+            2,
+            33
+          ],
+          "rank": 7
+        },
+        {
+          "depth": 243,
+          "positions": [
+            4,
+            13
+          ],
+          "rank": 10
+        },
+        {
+          "depth": 261,
+          "positions": [
+            33,
+            77
+          ],
+          "rank": 10
+        },
+        {
+          "depth": 308,
+          "positions": [
+            4,
+            70
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 351,
+          "positions": [
+            2,
+            77
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 360,
+          "positions": [
+            4,
+            45
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 376,
+          "positions": [
+            4,
+            13
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 388,
+          "positions": [
+            1,
+            82
+          ],
+          "rank": 7
+        },
+        {
+          "depth": 513,
+          "positions": [
+            1,
+            13
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 176,
+      "witnesses": 0,
+      "wrong_left": 3
+    },
+    "k16b1-en1-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 3,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          16,
+          8
+        ],
+        [
+          43,
+          58
+        ],
+        [
+          66,
+          61
+        ],
+        [
+          82,
+          79
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.047056,
+      "errors": 8,
+      "exact_text": false,
+      "final_depth": 198,
+      "initial_depth": 57,
+      "k": 16,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 4,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 177,
+          "positions": [
+            0,
+            58
+          ],
+          "rank": 5
+        },
+        {
+          "depth": 185,
+          "positions": [
+            12,
+            66
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 198,
+          "positions": [
+            10,
+            16
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 64,
+      "witnesses": 0,
+      "wrong_left": 11
+    },
+    "k16b1-en2-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 4,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          74,
+          36
+        ],
+        [
+          62,
+          49
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.071285,
+      "errors": 4,
+      "exact_text": false,
+      "final_depth": 428,
+      "initial_depth": 126,
+      "k": 16,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 5,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 300,
+          "positions": [
+            29,
+            36
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 349,
+          "positions": [
+            49,
+            62
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 384,
+          "positions": [
+            36,
+            48
+          ],
+          "rank": 3
+        },
+        {
+          "depth": 428,
+          "positions": [
+            29,
+            74
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 80,
+      "witnesses": 0,
+      "wrong_left": 3
+    },
+    "k16b1-en2-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 4,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          14,
+          3
+        ],
+        [
+          79,
+          5
+        ],
+        [
+          25,
+          82
+        ],
+        [
+          32,
+          4
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.06384,
+      "errors": 8,
+      "exact_text": false,
+      "final_depth": 229,
+      "initial_depth": 76,
+      "k": 16,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 5,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 122,
+          "positions": [
+            5,
+            79
+          ],
+          "rank": 6
+        },
+        {
+          "depth": 141,
+          "positions": [
+            0,
+            3
+          ],
+          "rank": 6
+        },
+        {
+          "depth": 150,
+          "positions": [
+            0,
+            69
+          ],
+          "rank": 7
+        },
+        {
+          "depth": 229,
+          "positions": [
+            15,
+            24
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 80,
+      "witnesses": 0,
+      "wrong_left": 10
+    },
+    "k16b1-fi1-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 4,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          1,
+          18
+        ],
+        [
+          21,
+          82
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.074021,
+      "errors": 4,
+      "exact_text": false,
+      "final_depth": 313,
+      "initial_depth": 252,
+      "k": 16,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 5,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 279,
+          "positions": [
+            1,
+            4
+          ],
+          "rank": 8
+        },
+        {
+          "depth": 292,
+          "positions": [
+            18,
+            82
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 301,
+          "positions": [
+            4,
+            46
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 313,
+          "positions": [
+            17,
+            21
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 80,
+      "witnesses": 0,
+      "wrong_left": 7
+    },
+    "k16b1-fi1-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 4,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          31,
+          5
+        ],
+        [
+          13,
+          56
+        ],
+        [
+          33,
+          45
+        ],
+        [
+          8,
+          78
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.070359,
+      "errors": 8,
+      "exact_text": false,
+      "final_depth": 392,
+      "initial_depth": 123,
+      "k": 16,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 5,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 260,
+          "positions": [
+            8,
+            78
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 320,
+          "positions": [
+            5,
+            11
+          ],
+          "rank": 8
+        },
+        {
+          "depth": 332,
+          "positions": [
+            56,
+            65
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 392,
+          "positions": [
+            22,
+            60
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 80,
+      "witnesses": 0,
+      "wrong_left": 10
+    },
+    "k16b1-fi2-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 2,
+      "awake_cap": false,
+      "beam": 1,
+      "correct_chars": 1027,
+      "corruption": [
+        [
+          57,
+          67
+        ],
+        [
+          44,
+          31
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 5.596839,
+      "equivalence_differences": 0,
+      "errors": 4,
+      "exact_text": true,
+      "final_depth": 1027,
+      "initial_depth": 49,
+      "k": 16,
+      "legal_key": true,
+      "native_cpu_s": 5.593367,
+      "qualifying_read": true,
+      "rankings": 2,
+      "replayed_bodies": 9,
+      "role": "paired",
+      "selected_key_sha256": "fccb2573d717289b4aed87e929cc159b1a3e580bcbbce5c2fb69d621e3d09584",
+      "stop": "complete",
+      "swaps": [
+        {
+          "depth": 273,
+          "positions": [
+            57,
+            67
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 1027,
+          "positions": [
+            31,
+            44
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 32,
+      "witnesses": 102,
+      "wrong_left": 0
+    },
+    "k16b1-fi2-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 2,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          59,
+          55
+        ],
+        [
+          26,
+          60
+        ],
+        [
+          69,
+          38
+        ],
+        [
+          46,
+          30
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.038047,
+      "errors": 8,
+      "exact_text": false,
+      "final_depth": 382,
+      "initial_depth": 76,
+      "k": 16,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 3,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 111,
+          "positions": [
+            26,
+            60
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 382,
+          "positions": [
+            38,
+            69
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 48,
+      "witnesses": 0,
+      "wrong_left": 4
+    },
+    "k16b3-en1-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 5,
+      "beam": 3,
+      "correct_chars": null,
+      "corruption": [
+        [
+          82,
+          13
+        ],
+        [
+          33,
+          77
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.246623,
+      "errors": 4,
+      "exact_text": false,
+      "final_depth": 388,
+      "initial_depth": 198,
+      "k": 16,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 20,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 202,
+          "positions": [
+            1,
+            13
+          ],
+          "rank": 13
+        },
+        {
+          "depth": 240,
+          "positions": [
+            2,
+            33
+          ],
+          "rank": 7
+        },
+        {
+          "depth": 243,
+          "positions": [
+            13,
+            33
+          ],
+          "rank": 11
+        },
+        {
+          "depth": 308,
+          "positions": [
+            45,
+            77
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 388,
+          "positions": [
+            13,
+            58
+          ],
+          "rank": 2
+        }
+      ],
+      "trial_replays": 320,
+      "witnesses": 0,
+      "wrong_left": 8
+    },
+    "k16b3-en1-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 18,
+      "beam": 3,
+      "correct_chars": null,
+      "corruption": [
+        [
+          16,
+          8
+        ],
+        [
+          43,
+          58
+        ],
+        [
+          66,
+          61
+        ],
+        [
+          82,
+          79
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.602165,
+      "errors": 8,
+      "exact_text": false,
+      "final_depth": 419,
+      "initial_depth": 57,
+      "k": 16,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 49,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 177,
+          "positions": [
+            0,
+            58
+          ],
+          "rank": 5
+        },
+        {
+          "depth": 185,
+          "positions": [
+            51,
+            66
+          ],
+          "rank": 3
+        },
+        {
+          "depth": 217,
+          "positions": [
+            16,
+            72
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 238,
+          "positions": [
+            79,
+            82
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 255,
+          "positions": [
+            6,
+            8
+          ],
+          "rank": 12
+        },
+        {
+          "depth": 270,
+          "positions": [
+            72,
+            74
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 275,
+          "positions": [
+            0,
+            72
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 297,
+          "positions": [
+            6,
+            16
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 307,
+          "positions": [
+            2,
+            43
+          ],
+          "rank": 7
+        },
+        {
+          "depth": 336,
+          "positions": [
+            6,
+            8
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 340,
+          "positions": [
+            12,
+            31
+          ],
+          "rank": 8
+        },
+        {
+          "depth": 355,
+          "positions": [
+            8,
+            74
+          ],
+          "rank": 10
+        },
+        {
+          "depth": 374,
+          "positions": [
+            56,
+            58
+          ],
+          "rank": 8
+        },
+        {
+          "depth": 389,
+          "positions": [
+            51,
+            61
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 396,
+          "positions": [
+            51,
+            66
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 407,
+          "positions": [
+            56,
+            58
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 416,
+          "positions": [
+            0,
+            74
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 419,
+          "positions": [
+            12,
+            31
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 784,
+      "witnesses": 0,
+      "wrong_left": 5
+    },
+    "k16b3-en2-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 2,
+      "awake_cap": false,
+      "beam": 3,
+      "correct_chars": 1027,
+      "corruption": [
+        [
+          74,
+          36
+        ],
+        [
+          62,
+          49
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 5.647896,
+      "equivalence_differences": 0,
+      "errors": 4,
+      "exact_text": true,
+      "final_depth": 1027,
+      "initial_depth": 126,
+      "k": 16,
+      "legal_key": true,
+      "native_cpu_s": 5.6439,
+      "qualifying_read": true,
+      "rankings": 4,
+      "replayed_bodies": 9,
+      "role": "paired",
+      "selected_key_sha256": "5c1af60f73b1f512689a12e4f29c75909511f5d0f440f33266b94d36108c30cd",
+      "stop": "complete",
+      "swaps": [
+        {
+          "depth": 300,
+          "positions": [
+            36,
+            74
+          ],
+          "rank": 4
+        },
+        {
+          "depth": 1027,
+          "positions": [
+            49,
+            62
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 64,
+      "witnesses": 50,
+      "wrong_left": 0
+    },
+    "k16b3-en2-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 6,
+      "beam": 3,
+      "correct_chars": null,
+      "corruption": [
+        [
+          14,
+          3
+        ],
+        [
+          79,
+          5
+        ],
+        [
+          25,
+          82
+        ],
+        [
+          32,
+          4
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.231388,
+      "errors": 8,
+      "exact_text": false,
+      "final_depth": 291,
+      "initial_depth": 76,
+      "k": 16,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 19,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 122,
+          "positions": [
+            5,
+            79
+          ],
+          "rank": 6
+        },
+        {
+          "depth": 141,
+          "positions": [
+            0,
+            3
+          ],
+          "rank": 6
+        },
+        {
+          "depth": 150,
+          "positions": [
+            32,
+            69
+          ],
+          "rank": 9
+        },
+        {
+          "depth": 230,
+          "positions": [
+            12,
+            27
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 239,
+          "positions": [
+            25,
+            82
+          ],
+          "rank": 3
+        },
+        {
+          "depth": 291,
+          "positions": [
+            0,
+            49
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 304,
+      "witnesses": 0,
+      "wrong_left": 9
+    },
+    "k16b3-fi1-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 2,
+      "awake_cap": false,
+      "beam": 3,
+      "correct_chars": 1027,
+      "corruption": [
+        [
+          1,
+          18
+        ],
+        [
+          21,
+          82
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 5.651299,
+      "equivalence_differences": 0,
+      "errors": 4,
+      "exact_text": true,
+      "final_depth": 1027,
+      "initial_depth": 252,
+      "k": 16,
+      "legal_key": true,
+      "native_cpu_s": 5.648022,
+      "qualifying_read": true,
+      "rankings": 4,
+      "replayed_bodies": 9,
+      "role": "paired",
+      "selected_key_sha256": "20e3fefad96ae3e18f608e7c1978c4298fb10476f2301143fc9cab48de6612e5",
+      "stop": "complete",
+      "swaps": [
+        {
+          "depth": 279,
+          "positions": [
+            1,
+            18
+          ],
+          "rank": 9
+        },
+        {
+          "depth": 1027,
+          "positions": [
+            21,
+            82
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 64,
+      "witnesses": 89,
+      "wrong_left": 0
+    },
+    "k16b3-fi1-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 4,
+      "awake_cap": false,
+      "beam": 3,
+      "correct_chars": 1027,
+      "corruption": [
+        [
+          31,
+          5
+        ],
+        [
+          13,
+          56
+        ],
+        [
+          33,
+          45
+        ],
+        [
+          8,
+          78
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 5.663249,
+      "equivalence_differences": 0,
+      "errors": 8,
+      "exact_text": true,
+      "final_depth": 1027,
+      "initial_depth": 123,
+      "k": 16,
+      "legal_key": true,
+      "native_cpu_s": 5.659117,
+      "qualifying_read": true,
+      "rankings": 10,
+      "replayed_bodies": 9,
+      "role": "paired",
+      "selected_key_sha256": "20e3fefad96ae3e18f608e7c1978c4298fb10476f2301143fc9cab48de6612e5",
+      "stop": "complete",
+      "swaps": [
+        {
+          "depth": 260,
+          "positions": [
+            8,
+            78
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 320,
+          "positions": [
+            5,
+            31
+          ],
+          "rank": 10
+        },
+        {
+          "depth": 451,
+          "positions": [
+            13,
+            56
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 1027,
+          "positions": [
+            33,
+            45
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 160,
+      "witnesses": 89,
+      "wrong_left": 0
+    },
+    "k16b3-fi2-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 2,
+      "awake_cap": false,
+      "beam": 3,
+      "correct_chars": 1027,
+      "corruption": [
+        [
+          57,
+          67
+        ],
+        [
+          44,
+          31
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 5.620506,
+      "equivalence_differences": 0,
+      "errors": 4,
+      "exact_text": true,
+      "final_depth": 1027,
+      "initial_depth": 49,
+      "k": 16,
+      "legal_key": true,
+      "native_cpu_s": 5.616849,
+      "qualifying_read": true,
+      "rankings": 4,
+      "replayed_bodies": 9,
+      "role": "paired",
+      "selected_key_sha256": "fccb2573d717289b4aed87e929cc159b1a3e580bcbbce5c2fb69d621e3d09584",
+      "stop": "complete",
+      "swaps": [
+        {
+          "depth": 273,
+          "positions": [
+            57,
+            67
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 1027,
+          "positions": [
+            31,
+            44
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 64,
+      "witnesses": 102,
+      "wrong_left": 0
+    },
+    "k16b3-fi2-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 4,
+      "beam": 3,
+      "correct_chars": null,
+      "corruption": [
+        [
+          59,
+          55
+        ],
+        [
+          26,
+          60
+        ],
+        [
+          69,
+          38
+        ],
+        [
+          46,
+          30
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.293017,
+      "errors": 8,
+      "exact_text": false,
+      "final_depth": 382,
+      "initial_depth": 76,
+      "k": 16,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 23,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 111,
+          "positions": [
+            26,
+            60
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 123,
+          "positions": [
+            4,
+            69
+          ],
+          "rank": 11
+        },
+        {
+          "depth": 234,
+          "positions": [
+            38,
+            69
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 382,
+          "positions": [
+            4,
+            38
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 368,
+      "witnesses": 0,
+      "wrong_left": 4
+    },
+    "k4b1-en1-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 8,
+      "awake_cap": false,
+      "beam": 1,
+      "correct_chars": 1027,
+      "corruption": [
+        [
+          82,
+          13
+        ],
+        [
+          33,
+          77
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 5.719317,
+      "equivalence_differences": 0,
+      "errors": 4,
+      "exact_text": true,
+      "final_depth": 1027,
+      "initial_depth": 198,
+      "k": 4,
+      "legal_key": true,
+      "native_cpu_s": 5.714287,
+      "qualifying_read": true,
+      "rankings": 8,
+      "replayed_bodies": 9,
+      "role": "paired",
+      "selected_key_sha256": "7003517e48bab94b448a7638272c6842f58ebfc6cfe6e8f072370318f72eaf65",
+      "stop": "complete",
+      "swaps": [
+        {
+          "depth": 202,
+          "positions": [
+            32,
+            74
+          ],
+          "rank": 4
+        },
+        {
+          "depth": 212,
+          "positions": [
+            33,
+            70
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 243,
+          "positions": [
+            13,
+            82
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 261,
+          "positions": [
+            1,
+            77
+          ],
+          "rank": 3
+        },
+        {
+          "depth": 295,
+          "positions": [
+            70,
+            77
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 376,
+          "positions": [
+            32,
+            74
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 495,
+          "positions": [
+            33,
+            70
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 1027,
+          "positions": [
+            1,
+            33
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 32,
+      "witnesses": 71,
+      "wrong_left": 0
+    },
+    "k4b1-en1-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 2,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          16,
+          8
+        ],
+        [
+          43,
+          58
+        ],
+        [
+          66,
+          61
+        ],
+        [
+          82,
+          79
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.035946,
+      "errors": 8,
+      "exact_text": false,
+      "final_depth": 177,
+      "initial_depth": 57,
+      "k": 4,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 3,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 141,
+          "positions": [
+            58,
+            60
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 177,
+          "positions": [
+            7,
+            58
+          ],
+          "rank": 2
+        }
+      ],
+      "trial_replays": 12,
+      "witnesses": 0,
+      "wrong_left": 10
+    },
+    "k4b1-en2-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 4,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          74,
+          36
+        ],
+        [
+          62,
+          49
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.070139,
+      "errors": 4,
+      "exact_text": false,
+      "final_depth": 428,
+      "initial_depth": 126,
+      "k": 4,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 5,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 300,
+          "positions": [
+            29,
+            36
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 349,
+          "positions": [
+            49,
+            62
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 384,
+          "positions": [
+            36,
+            48
+          ],
+          "rank": 3
+        },
+        {
+          "depth": 428,
+          "positions": [
+            29,
+            74
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 20,
+      "witnesses": 0,
+      "wrong_left": 3
+    },
+    "k4b1-en2-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 1,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          14,
+          3
+        ],
+        [
+          79,
+          5
+        ],
+        [
+          25,
+          82
+        ],
+        [
+          32,
+          4
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.027445,
+      "errors": 8,
+      "exact_text": false,
+      "final_depth": 122,
+      "initial_depth": 76,
+      "k": 4,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 2,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 122,
+          "positions": [
+            17,
+            79
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 8,
+      "witnesses": 0,
+      "wrong_left": 9
+    },
+    "k4b1-fi1-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 8,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          1,
+          18
+        ],
+        [
+          21,
+          82
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.12661,
+      "errors": 4,
+      "exact_text": false,
+      "final_depth": 401,
+      "initial_depth": 252,
+      "k": 4,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 9,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 279,
+          "positions": [
+            1,
+            38
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 292,
+          "positions": [
+            18,
+            82
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 297,
+          "positions": [
+            38,
+            40
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 319,
+          "positions": [
+            21,
+            41
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 327,
+          "positions": [
+            41,
+            82
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 335,
+          "positions": [
+            11,
+            70
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 395,
+          "positions": [
+            38,
+            42
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 401,
+          "positions": [
+            20,
+            41
+          ],
+          "rank": 2
+        }
+      ],
+      "trial_replays": 36,
+      "witnesses": 0,
+      "wrong_left": 10
+    },
+    "k4b1-fi1-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 3,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          31,
+          5
+        ],
+        [
+          13,
+          56
+        ],
+        [
+          33,
+          45
+        ],
+        [
+          8,
+          78
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.057412,
+      "errors": 8,
+      "exact_text": false,
+      "final_depth": 392,
+      "initial_depth": 123,
+      "k": 4,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 4,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 260,
+          "positions": [
+            8,
+            78
+          ],
+          "rank": 2
+        },
+        {
+          "depth": 320,
+          "positions": [
+            5,
+            74
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 392,
+          "positions": [
+            56,
+            65
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 16,
+      "witnesses": 0,
+      "wrong_left": 8
+    },
+    "k4b1-fi2-e4": {
+      "accepted_swap_cap": 16,
+      "accepted_swaps": 2,
+      "awake_cap": false,
+      "beam": 1,
+      "correct_chars": 1027,
+      "corruption": [
+        [
+          57,
+          67
+        ],
+        [
+          44,
+          31
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 5.624365,
+      "equivalence_differences": 0,
+      "errors": 4,
+      "exact_text": true,
+      "final_depth": 1027,
+      "initial_depth": 49,
+      "k": 4,
+      "legal_key": true,
+      "native_cpu_s": 5.621184,
+      "qualifying_read": true,
+      "rankings": 2,
+      "replayed_bodies": 9,
+      "role": "paired",
+      "selected_key_sha256": "fccb2573d717289b4aed87e929cc159b1a3e580bcbbce5c2fb69d621e3d09584",
+      "stop": "complete",
+      "swaps": [
+        {
+          "depth": 273,
+          "positions": [
+            57,
+            67
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 1027,
+          "positions": [
+            31,
+            44
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 8,
+      "witnesses": 102,
+      "wrong_left": 0
+    },
+    "k4b1-fi2-e8": {
+      "accepted_swap_cap": 28,
+      "accepted_swaps": 2,
+      "beam": 1,
+      "correct_chars": null,
+      "corruption": [
+        [
+          59,
+          55
+        ],
+        [
+          26,
+          60
+        ],
+        [
+          69,
+          38
+        ],
+        [
+          46,
+          30
+        ]
+      ],
+      "cpu_cap_s": 600,
+      "cpu_s": 0.037873,
+      "errors": 8,
+      "exact_text": false,
+      "final_depth": 382,
+      "initial_depth": 76,
+      "k": 4,
+      "legal_key": false,
+      "qualifying_read": false,
+      "rankings": 3,
+      "replayed_bodies": 0,
+      "role": "paired",
+      "stop": "no-improvement",
+      "swaps": [
+        {
+          "depth": 111,
+          "positions": [
+            26,
+            60
+          ],
+          "rank": 1
+        },
+        {
+          "depth": 382,
+          "positions": [
+            38,
+            69
+          ],
+          "rank": 1
+        }
+      ],
+      "trial_replays": 12,
+      "witnesses": 0,
+      "wrong_left": 4
+    }
+  },
+  "status": "PASS",
+  "utc": "2026-11-29T02:42:19.656+00:00"
+}
