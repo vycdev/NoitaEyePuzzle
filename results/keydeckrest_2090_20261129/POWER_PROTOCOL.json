@@ -1,0 +1,383 @@
+{
+  "cases": [
+    [
+      8,
+      "en",
+      0
+    ],
+    [
+      8,
+      "en",
+      1
+    ],
+    [
+      8,
+      "en",
+      2
+    ],
+    [
+      8,
+      "en",
+      3
+    ],
+    [
+      8,
+      "en",
+      4
+    ],
+    [
+      8,
+      "en",
+      5
+    ],
+    [
+      8,
+      "en",
+      6
+    ],
+    [
+      8,
+      "en",
+      7
+    ],
+    [
+      8,
+      "en",
+      8
+    ],
+    [
+      8,
+      "en",
+      9
+    ],
+    [
+      8,
+      "fi",
+      0
+    ],
+    [
+      8,
+      "fi",
+      1
+    ],
+    [
+      8,
+      "fi",
+      2
+    ],
+    [
+      8,
+      "fi",
+      3
+    ],
+    [
+      8,
+      "fi",
+      4
+    ],
+    [
+      8,
+      "fi",
+      5
+    ],
+    [
+      8,
+      "fi",
+      6
+    ],
+    [
+      8,
+      "fi",
+      7
+    ],
+    [
+      8,
+      "fi",
+      8
+    ],
+    [
+      8,
+      "fi",
+      9
+    ],
+    [
+      12,
+      "en",
+      0
+    ],
+    [
+      12,
+      "en",
+      1
+    ],
+    [
+      12,
+      "en",
+      2
+    ],
+    [
+      12,
+      "en",
+      3
+    ],
+    [
+      12,
+      "en",
+      4
+    ],
+    [
+      12,
+      "en",
+      5
+    ],
+    [
+      12,
+      "en",
+      6
+    ],
+    [
+      12,
+      "en",
+      7
+    ],
+    [
+      12,
+      "en",
+      8
+    ],
+    [
+      12,
+      "en",
+      9
+    ],
+    [
+      12,
+      "fi",
+      0
+    ],
+    [
+      12,
+      "fi",
+      1
+    ],
+    [
+      12,
+      "fi",
+      2
+    ],
+    [
+      12,
+      "fi",
+      3
+    ],
+    [
+      12,
+      "fi",
+      4
+    ],
+    [
+      12,
+      "fi",
+      5
+    ],
+    [
+      12,
+      "fi",
+      6
+    ],
+    [
+      12,
+      "fi",
+      7
+    ],
+    [
+      12,
+      "fi",
+      8
+    ],
+    [
+      12,
+      "fi",
+      9
+    ],
+    [
+      16,
+      "en",
+      0
+    ],
+    [
+      16,
+      "en",
+      1
+    ],
+    [
+      16,
+      "en",
+      2
+    ],
+    [
+      16,
+      "en",
+      3
+    ],
+    [
+      16,
+      "en",
+      4
+    ],
+    [
+      16,
+      "en",
+      5
+    ],
+    [
+      16,
+      "en",
+      6
+    ],
+    [
+      16,
+      "en",
+      7
+    ],
+    [
+      16,
+      "en",
+      8
+    ],
+    [
+      16,
+      "en",
+      9
+    ],
+    [
+      16,
+      "fi",
+      0
+    ],
+    [
+      16,
+      "fi",
+      1
+    ],
+    [
+      16,
+      "fi",
+      2
+    ],
+    [
+      16,
+      "fi",
+      3
+    ],
+    [
+      16,
+      "fi",
+      4
+    ],
+    [
+      16,
+      "fi",
+      5
+    ],
+    [
+      16,
+      "fi",
+      6
+    ],
+    [
+      16,
+      "fi",
+      7
+    ],
+    [
+      16,
+      "fi",
+      8
+    ],
+    [
+      16,
+      "fi",
+      9
+    ]
+  ],
+  "fit": "Nearest-rank quantiles at .01 and .99. Regress each quantile on log10(menu size), then predict both at the full count. Largest exact validation maximum plus 2 is the common bar if any exact maximum falls outside its predicted 98% interval.",
+  "gate": "Require ten complete pairs per cell; at least eight keyed and at most one random arm strictly above the full bar. Each keyed witness above the bar suffices. A random arm below the bar requires exhaustion of the full pool. Require 100 nulls at all three sizes in each case before Eye release.",
+  "generator": "Step 2034 opening geometry and step 2088 Separator move supports 8, 12 and 16.",
+  "limited_schedule": "Complete 0.01% cohorts first. Fit exploratory sparse validation curves on the two validation sheets, then run at least the first three exact validation draws if timing allows. Use remaining time to balance larger menus across the six cells. Sparse fits cannot release the Eyes.",
+  "nulls": "100 iid permutations per case; the same seed-ordered stream is nested over the three sample sizes. A reset bijection gives exactly the same coupled null scores for both arms. Held-out validation permutations use an independent namespace.",
+  "pair": "Full reset index uniform on all unscreened decks, advance uniform 1..82. Random reset shares the passage, readers and space move. Three nested diagnostics draw one independent uniform reset index conditional on each sample.",
+  "pool": {
+    "bytes": 4738,
+    "path": "results/keydeckrest_2090_20261129/POOL.json",
+    "sha256": "e88876624af7b7b58e308b0b34ef30ff5ca940a666e8957fd4e1a5ed3c980dd3"
+  },
+  "scorer": {
+    "bytes": 9684,
+    "path": "scripts/kr2090_score.cpp",
+    "sha256": "bd46971c081f0701fe0ae5a3a79f62fd983f138b31d40a3630bbe03666c4b99e"
+  },
+  "seeds": "First 128 bits of SHA-256 of namespace kr2090-v1 and slash-separated labels.",
+  "source_pins": {
+    "en": [
+      {
+        "bytes": 449141,
+        "path": "generated/gaplayout_1799/sources/pg79991.txt",
+        "sha256": "318fc2edba2b20d6847feaee8e97922523cbf3f030bb25d589f07103c122dbc4"
+      },
+      {
+        "bytes": 142551,
+        "path": "generated/gaplayout_1799/sources/pg79979.txt",
+        "sha256": "56a35e4674dea317720d99472047a49cb901f88993262d0de09f63c00ef30f18"
+      }
+    ],
+    "fi": [
+      {
+        "bytes": 284797,
+        "path": "generated/gaplayout_1799/sources/pg60494.txt",
+        "sha256": "27cd8018f585aaacc6bbdacd06dd279b9419cb2b6d2f8b0a84cfe23704413f54"
+      },
+      {
+        "bytes": 491296,
+        "path": "generated/gaplayout_1799/sources/pg51111.txt",
+        "sha256": "177e3e1ceb85ec8bcbaaa289f57f691d4921201095ab0232b7599d37355efc0c"
+      }
+    ]
+  },
+  "source_slice": "Fourth quarter of the normalized middle half; held-out step 1799 editions.",
+  "subsample_sizes": [
+    3456,
+    34562,
+    345620
+  ],
+  "subsamples": "One iid uniform sample without replacement per sheet at size 345620. The two smaller sizes are its ordered prefixes.",
+  "utc": "2026-11-29T14:07:26.091+00:00",
+  "validation_minimum": "Three exact maxima across two preselected sheets; target three per sheet when the budget permits.",
+  "validation_order": [
+    [
+      0,
+      0
+    ],
+    [
+      59,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      59,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      59,
+      2
+    ]
+  ],
+  "witnesses": "Independent count for each planted reset. Check all nine bodies by decryption and independent physical re-encryption."
+}
