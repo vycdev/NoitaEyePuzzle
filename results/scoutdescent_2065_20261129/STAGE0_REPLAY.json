@@ -1,0 +1,203 @@
+{
+  "archived": {
+    "bodies": 9,
+    "correct": 1027,
+    "cpu_s": 6.388401,
+    "final_score": 0,
+    "identical_path": true,
+    "initial_distance": 4,
+    "input": {
+      "bytes": 11707,
+      "path": "results/exactmove_2064_20261129/generated/pilot/solver/en2-d4-0.json",
+      "sha256": "c725595afc8a7a84f765976f11bc46b91c0898aebc85811a2c6d725cfa05c6ff"
+    },
+    "label": "en2-d4-0",
+    "output": {
+      "bytes": 19272,
+      "path": "results/scoutdescent_2065_20261129/generated/archived-d4-final.json",
+      "sha256": "0e9fd83f72f0a82a69451bb5e7ad48858a87426cec343c1f28d75c490f1ef559"
+    }
+  },
+  "awake_s": 244.54,
+  "builds": {
+    "commands": [
+      [
+        "clang++",
+        "-O3",
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-dynamiclib",
+        "-DEM2064_ARCHIVED=0",
+        "-install_name",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/exactmove_2064_20261129/generated/build/em2064-v1.dylib",
+        "scripts/em2064_score.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/scoutdescent_2065_20261129/generated/build/em2064-v1.dylib"
+      ],
+      [
+        "clang++",
+        "-O3",
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/movedescent_2062_20261129/generated/build/near/scripts",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/exactmove_2064_20261129/generated/build/em2064_reader.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/scoutdescent_2065_20261129/generated/build/em2064-reader"
+      ],
+      [
+        "clang++",
+        "-O3",
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/dr2012_v1.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/scoutdescent_2065_20261129/generated/build/co2012-v1"
+      ],
+      [
+        "clang++",
+        "-O3",
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/scoutdescent_2065_20261129/generated/build/sd2065_scout.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/scoutdescent_2065_20261129/generated/build/sd2065-scout"
+      ]
+    ],
+    "derived_source": {
+      "bytes": 28331,
+      "path": "results/scoutdescent_2065_20261129/generated/build/sd2065_scout.cpp",
+      "sha256": "6535f0a314533beee5c0279f26e1763924aa4dd0f26e13d59493c38a74e8833b"
+    },
+    "inherited_sources": [
+      {
+        "bytes": 27173,
+        "path": "scripts/dr2012_v1.cpp",
+        "sha256": "b7ea5ab8fc25c58e7d2d91f3a814883980e4f8eb7dddce1423ad33d38de8e4a9"
+      },
+      {
+        "bytes": 11077,
+        "path": "results/movedescent_2062_20261129/generated/build/near/nd2059_fixed_scorer.hpp",
+        "sha256": "ff1ec9ef86faa1b5b919a287657e5a9cc03cd71125af5fff3e3e6a7b7906790f"
+      },
+      {
+        "bytes": 30824,
+        "path": "results/movedescent_2062_20261129/generated/build/near/nd2059_reader.cpp",
+        "sha256": "a58fe1d2ac57c650bdd9c7cb09982051b920c095cc5da5ad06864653e84ee412"
+      },
+      {
+        "bytes": 7651,
+        "path": "results/movedescent_2062_20261129/generated/build/near/scripts/dh2050_replay.hpp",
+        "sha256": "30c5c4d848c9c91d78753433320b6fd71e23d0c8a23dbcf4e19634ce3b6a960e"
+      },
+      {
+        "bytes": 6725,
+        "path": "results/movedescent_2062_20261129/generated/build/near/scripts/dh2050_search.hpp",
+        "sha256": "4c3f17da158671f3d698fd7c8defc08f9c2d357117841d1cde83e508fc967eba"
+      },
+      {
+        "bytes": 7211,
+        "path": "results/movedescent_2062_20261129/generated/build/near/scripts/ec2055_probe.hpp",
+        "sha256": "bb1218a4b4f6b173c6c058d2b6a511b36dad2791f73ca61c78684bd10ce1f673"
+      },
+      {
+        "bytes": 2637,
+        "path": "results/movedescent_2062_20261129/generated/build/near/scripts/ew2057_probe.hpp",
+        "sha256": "0f793719503ff9507a2576269f957bc0ad1817fbf7e63c2bb2ef3d8df096a0a4"
+      },
+      {
+        "bytes": 2612,
+        "path": "results/movedescent_2062_20261129/generated/build/near/scripts/ew2057_reader.hpp",
+        "sha256": "58a099b5893b2458f16558555169bb28119ba14af6ee982f5309b8405979d1e4"
+      },
+      {
+        "bytes": 4917,
+        "path": "results/movedescent_2062_20261129/generated/build/near/scripts/pr2058_peel.hpp",
+        "sha256": "576ad478d83725aeb28caf9f3904c55bb634fa2ebadac3d5c8460009d0f04df7"
+      },
+      {
+        "bytes": 3962,
+        "path": "results/movedescent_2062_20261129/generated/build/near/scripts/nd2059_entry.hpp",
+        "sha256": "abd57c1f2fe7ca4c5ab8196b246793fe9d84e0614ffa81303c867baeb9a7d462"
+      },
+      {
+        "bytes": 6899,
+        "path": "results/movedescent_2062_20261129/generated/build/near/scripts/nd2059_descent.hpp",
+        "sha256": "1bb7ab7dbb0e9d173c24b6632dc7b419b377081b6dfcb9b352900846d1b68855"
+      }
+    ],
+    "models": [
+      {
+        "bytes": 2370924,
+        "path": "results/scoutdescent_2065_20261129/generated/build/en.lm",
+        "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+      },
+      {
+        "bytes": 2370924,
+        "path": "results/scoutdescent_2065_20261129/generated/build/fi.lm",
+        "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+      }
+    ],
+    "named_reader_source": {
+      "bytes": 30962,
+      "path": "results/exactmove_2064_20261129/generated/build/em2064_reader.cpp",
+      "sha256": "56574c46d2083ea7600d5c38679485d6f9154254a222b57126c01585b4c2d639"
+    },
+    "original_co": {
+      "bytes": 93224,
+      "path": "results/scoutdescent_2065_20261129/generated/build/co2012-v1",
+      "sha256": "7b36d03439c48808b11af53a7f98b6c2205bc614b5e69f485c021bcb5a77e5eb"
+    },
+    "original_reader": {
+      "bytes": 188880,
+      "path": "results/scoutdescent_2065_20261129/generated/build/em2064-reader",
+      "sha256": "61f05f62809552da1c64b1fe82a8e75a23f281c79f4e151766d25a14adf7df99"
+    },
+    "original_scorer": {
+      "bytes": 54304,
+      "path": "results/scoutdescent_2065_20261129/generated/build/em2064-v1.dylib",
+      "sha256": "dbf0900bbdd8cde9829ce11161921e45c1c1c5b664b93a5693b43e8d0af870c5"
+    },
+    "scout": {
+      "bytes": 93168,
+      "path": "results/scoutdescent_2065_20261129/generated/build/sd2065-scout",
+      "sha256": "479b03f009963b3430d47db603ef55f28e3dc4c83b19e6b8806afa6ee06b0689"
+    }
+  },
+  "development_sheets": {
+    "bytes": 109430,
+    "path": "results/exactmove_2064_20261129/generated/stage1/sheets.json",
+    "sha256": "19fb7d6f51c12959bd2225dd9704cf298dd9e8d00ad0bd8b83ad2c2847f84e11"
+  },
+  "known": {
+    "bodies": 9,
+    "correct": 1027,
+    "cpu_s": 0.005661,
+    "exact_score": 0,
+    "input": {
+      "bytes": 3598,
+      "path": "results/scoutdescent_2065_20261129/generated/known.in",
+      "sha256": "256f8b8f3d42cf7ab09e4e4dc70298bd4c4b86b78551adb0e8dff0500368ac79"
+    },
+    "output": {
+      "bytes": 2719,
+      "path": "results/scoutdescent_2065_20261129/generated/known.out",
+      "sha256": "00b40ee6d6c2227be5c1b9580109ac2db26131d80921869d6fb240e322fa38e1"
+    }
+  },
+  "scout_cpu_cap_s": 400,
+  "status": "PASS",
+  "utc": "2026-11-29T04:06:02.540+00:00"
+}

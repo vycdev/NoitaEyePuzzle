@@ -1,0 +1,183 @@
+{
+  "awake_s": 2872.014,
+  "budget": {
+    "naming_reserve": 12,
+    "scout_cpu_s": 400,
+    "total_cpu_s": 900,
+    "worker_limit": 2
+  },
+  "builds": [
+    {
+      "bytes": 93168,
+      "path": "results/scoutdescent_2065_20261129/generated/build/sd2065-scout",
+      "sha256": "479b03f009963b3430d47db603ef55f28e3dc4c83b19e6b8806afa6ee06b0689"
+    },
+    {
+      "bytes": 54304,
+      "path": "results/scoutdescent_2065_20261129/generated/build/em2064-v1.dylib",
+      "sha256": "dbf0900bbdd8cde9829ce11161921e45c1c1c5b664b93a5693b43e8d0af870c5"
+    },
+    {
+      "bytes": 188880,
+      "path": "results/scoutdescent_2065_20261129/generated/build/em2064-reader",
+      "sha256": "61f05f62809552da1c64b1fe82a8e75a23f281c79f4e151766d25a14adf7df99"
+    },
+    {
+      "bytes": 2370924,
+      "path": "results/scoutdescent_2065_20261129/generated/build/en.lm",
+      "sha256": "5afc366650ee9ba0a1549f50cf4eda7bedc801810b745fdb35deb903763482bb"
+    },
+    {
+      "bytes": 2370924,
+      "path": "results/scoutdescent_2065_20261129/generated/build/fi.lm",
+      "sha256": "b8780ef45c3933a715fb74b84bf64305f3d9d4598edb2990ed550f5c5e13ddea"
+    }
+  ],
+  "code": [
+    {
+      "bytes": 6009,
+      "path": "scripts/sd2065_build.py",
+      "sha256": "bed268642d51c0d065327abf67b2f0ca23d187d74ab7c61ea159ff4b0467e128"
+    },
+    {
+      "bytes": 6934,
+      "path": "scripts/sd2065_descent.py",
+      "sha256": "1d48559eca23bb0e869bc884c188322446257cdf8c022962a3ddebafa1fc67c3"
+    },
+    {
+      "bytes": 7861,
+      "path": "scripts/sd2065_probe.py",
+      "sha256": "12f99d08638cfbebb9ceafeb423a7d8c6b9a1bd2a47953cd6c70c721a58acc60"
+    },
+    {
+      "bytes": 23733,
+      "path": "scripts/sd2065_run.py",
+      "sha256": "4a9bb4ce24b3b60f37d1db02b7d51bfbbe9b00e20f073e503e2d7ddaba946694"
+    },
+    {
+      "bytes": 1075,
+      "path": "scripts/sd2065_scout.hpp",
+      "sha256": "b28a7129086b8f04911683de8285b49ccb99fe06b0501eea5b6c26b08e653754"
+    },
+    {
+      "bytes": 27173,
+      "path": "scripts/dr2012_v1.cpp",
+      "sha256": "b7ea5ab8fc25c58e7d2d91f3a814883980e4f8eb7dddce1423ad33d38de8e4a9"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 6085,
+      "path": "scripts/md2062_model.py",
+      "sha256": "c5b70545a02d2ea9191b4338395057fa3bedb3e16327ed8170556fbe7ae1953a"
+    },
+    {
+      "bytes": 3782,
+      "path": "scripts/em2064_score.cpp",
+      "sha256": "748af79728a8db7ddd2fbc426aa4705be8b228a2f6a2e92eb3d4ee5213e49123"
+    },
+    {
+      "bytes": 1264,
+      "path": "scripts/em2064_bank.hpp",
+      "sha256": "aed2059fa538ab04be63e9bb5447ec6e595b7dddba6861b173ed7e8737cd8eb1"
+    },
+    {
+      "bytes": 9026,
+      "path": "scripts/em2064_scorer.hpp",
+      "sha256": "453840135e16454a1e01d4ce4a4688575392333e59498497e50234c3c15e1b0a"
+    },
+    {
+      "bytes": 8709,
+      "path": "scripts/pl1988_model.py",
+      "sha256": "c13174e024906089b23a7ddb2bc9446bf5508e20ebcbf7d60d2c5f27edad6abf"
+    },
+    {
+      "bytes": 4479,
+      "path": "scripts/pr2058_frames.py",
+      "sha256": "007b68e14f92293fae1fe959d53178bee6b0ed8172c72d610d6a0b1a14c3ed2a"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    }
+  ],
+  "errors": 8,
+  "family": "Separator, 83 cards, unit advance, nine reset bodies, 27 independent readers",
+  "gate": "at least 3 of 4 plants with at least 1007/1027 correct, nine exact replays and all residuals certified equivalent; positive control passes and all three nulls keyless",
+  "inputs": [
+    {
+      "bytes": 29409,
+      "path": "results/movedescent_2062_20261129/generated/archive-inputs/results/peelrepair_2058_20261129/generated/framing.json",
+      "sha256": "d37e034ea2fc341d18c1185d9318abfaac900a0917aa8133aab608d687092f41"
+    },
+    {
+      "bytes": 415658,
+      "path": "results/movedescent_2062_20261129/generated/archive-inputs/results/deckerr_2055_20261129/generated/books/pg79726.txt",
+      "sha256": "6c3f271cd064b9f0aba4a2ba03c982117c7d3fbe1827ea64bdfbaae3405a0ad0"
+    },
+    {
+      "bytes": 393691,
+      "path": "results/movedescent_2062_20261129/generated/archive-inputs/results/deckerr_2055_20261129/generated/books/pg75548.txt",
+      "sha256": "35167d3939814220e51a732bbb5ed15ed51e32e69c0e5c93dc1a754e02903f98"
+    },
+    {
+      "bytes": 144973,
+      "path": "results/movedescent_2062_20261129/generated/archive-inputs/results/deckerr_2055_20261129/generated/books/pg76577.txt",
+      "sha256": "318fea7f5880a8a12673224414e4a365e4e8c274d3ba0d7b8b4ded139f968ae0"
+    },
+    {
+      "bytes": 370522,
+      "path": "results/movedescent_2062_20261129/generated/archive-inputs/results/deckerr_2055_20261129/generated/books/pg79728.txt",
+      "sha256": "74f55cbffa1a90d9b88f71b6389217d76533a18492d0eb5d00d2baa390ff85ec"
+    },
+    {
+      "bytes": 30313,
+      "path": "results/movedescent_2062_20261129/generated/archive-inputs/results/peelrepair_2058_20261129/generated/stage2/fragments.json",
+      "sha256": "3aebdc9309dae4a64804ce2cefa59a04e8d74d1cad401415b8fd0b136c989fb6"
+    },
+    {
+      "bytes": 56773,
+      "path": "results/movedescent_2062_20261129/generated/archive-inputs/results/nearrepair_2059_20261129/generated/stage3/fragments.json",
+      "sha256": "a434c1a14972936b7bcc34dcb7b1ce930a0e96f9e493c78e6b7181e6f3fce59a"
+    },
+    {
+      "bytes": 61673,
+      "path": "results/exactmove_2064_20261129/generated/stage1/fragments.json",
+      "sha256": "0f4c80019df61bd53a1aae139534db87afc495f189bddd954a9adb57d7252d58"
+    },
+    {
+      "bytes": 73433,
+      "path": "results/scoutdescent_2065_20261129/generated/stage1/fragments.json",
+      "sha256": "6a3355da7908a2f260a1528d0d7416e6f0c837fbd56178a6053e24625b9af030"
+    }
+  ],
+  "known_letters": 0,
+  "labels": "stage2 and P9 per code",
+  "nulls": [
+    "count-matched W4 on EN2 with an e=83 deck",
+    "count-matched glyph shuffle on FI1 with the parent deck",
+    "FI2 with an e=83 deck"
+  ],
+  "plants": {
+    "en1": 13,
+    "en2": 10,
+    "fi1": 14,
+    "fi2": 11
+  },
+  "positive_control": "true deck and move on EN1, zero accepted edits, qualifying replay",
+  "seed_namespace": "step-2065/2026-11-29/sd2065-v1",
+  "selection": "best scout width by strict prefix sum then forced bank hits; at most three descents; keep lowest final S then earlier scout rank",
+  "status": "READY_FOR_COMMIT_BEFORE_DRAW",
+  "utc": "2026-11-29T04:49:50.021+00:00",
+  "withheld": [
+    "plaintext",
+    "letter names",
+    "space move",
+    "size",
+    "wrong deck slots"
+  ]
+}
