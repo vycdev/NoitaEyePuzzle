@@ -1,0 +1,80 @@
+{
+  "awake_seconds": 2439.8988127091434,
+  "forbidden_phase_e_callback_invoked": false,
+  "inspected_checkpoint": true,
+  "result": {
+    "cpu_seconds": 161.62599400000002,
+    "eye_disposition": "UNOPENED",
+    "eye_input": null,
+    "eye_maximum": null,
+    "k": 0,
+    "literal_line": "CLOSED",
+    "null_maxima": [],
+    "power": {
+      "cells": {
+        "toy-en": {
+          "controls": [
+            132
+          ],
+          "controls_above": 0,
+          "passed": false,
+          "plants": [
+            169
+          ],
+          "plants_above": 1,
+          "threshold": 132
+        },
+        "toy-fi": {
+          "controls": [
+            127
+          ],
+          "controls_above": 1,
+          "passed": false,
+          "plants": [
+            172
+          ],
+          "plants_above": 1,
+          "threshold": 125
+        }
+      },
+      "historical_140_miss": null,
+      "recorded_utc": "2026-11-29T15:44:42.566+00:00",
+      "status": "FAIL",
+      "threshold_null_maxima": {
+        "toy-en": 132,
+        "toy-fi": 125
+      },
+      "thresholds": {
+        "en": 132,
+        "fi": 125
+      }
+    },
+    "protocol": {
+      "bytes": 29853,
+      "path": "results/keydeckjob_2091_20261129/PROTOCOL.json",
+      "sha256": "d7b354ae2dadb005e96cdba13d0b5600d406c466489ca045dd034f728e583dae"
+    },
+    "reader_runs": 0,
+    "spent_awake_seconds": 163.31263487506658,
+    "status": "POWER_FAIL",
+    "timings": {
+      "P-control-0": {
+        "awake_seconds": 0.10584608395583928,
+        "awake_seconds_per_draw": 0.05292304197791964,
+        "cpu_seconds": 0.20387999999999806,
+        "draws": 2
+      },
+      "P-threshold-0": {
+        "awake_seconds": 0.10432066698558629,
+        "awake_seconds_per_draw": 0.05216033349279314,
+        "cpu_seconds": 0.2063840000000141,
+        "draws": 2
+      }
+    },
+    "top10": null,
+    "ungraded_final_batch": [],
+    "utc": "2026-11-29T15:44:42.568+00:00"
+  },
+  "status": "PASS",
+  "utc": "2026-11-29T15:44:42.908+00:00"
+}
