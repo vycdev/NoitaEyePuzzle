@@ -1,0 +1,110 @@
+{
+  "synthetic": {
+    "satisfying": {
+      "raw_lengths": {
+        "A": 4,
+        "B": 3
+      },
+      "body_lengths": {
+        "A": 3,
+        "B": 2
+      },
+      "frames": {
+        "A": 0,
+        "B": 7
+      },
+      "raw_cells": 7,
+      "body_cells": 5,
+      "distinct_raw_labels": 4,
+      "distinct_body_labels": 3,
+      "body_pair_count": 3,
+      "body_repeat_count": 0
+    },
+    "violating": {
+      "raw_lengths": {
+        "A": 4,
+        "B": 3
+      },
+      "body_lengths": {
+        "A": 3,
+        "B": 2
+      },
+      "frames": {
+        "A": 0,
+        "B": 7
+      },
+      "raw_cells": 7,
+      "body_cells": 5,
+      "distinct_raw_labels": 4,
+      "distinct_body_labels": 3,
+      "body_pair_count": 3,
+      "body_repeat_count": 1
+    }
+  },
+  "inputs": {
+    "data/derived/trigrams.csv": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+    "data/derived/messages.json": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "published": {
+    "raw_lengths": {
+      "east1": 99,
+      "west1": 103,
+      "east2": 118,
+      "west2": 102,
+      "east3": 137,
+      "west3": 124,
+      "east4": 119,
+      "west4": 120,
+      "east5": 114
+    },
+    "body_lengths": {
+      "east1": 98,
+      "west1": 102,
+      "east2": 117,
+      "west2": 101,
+      "east3": 136,
+      "west3": 123,
+      "east4": 118,
+      "west4": 119,
+      "east5": 113
+    },
+    "frames": {
+      "east1": 50,
+      "west1": 80,
+      "east2": 36,
+      "west2": 76,
+      "east3": 63,
+      "west3": 34,
+      "east4": 27,
+      "west4": 77,
+      "east5": 33
+    },
+    "raw_cells": 1036,
+    "body_cells": 1027,
+    "distinct_raw_labels": 83,
+    "distinct_body_labels": 83,
+    "body_pair_count": 1018,
+    "body_repeat_count": 0
+  },
+  "expected_body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "checks": {
+    "lengths": true,
+    "nine_messages": true,
+    "body_cells": true,
+    "body_labels": true,
+    "adjacent_pairs": true,
+    "zero_doubles": true,
+    "companion_table": true
+  },
+  "verdict": "AGREE"
+}

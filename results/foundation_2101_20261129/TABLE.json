@@ -1,0 +1,217 @@
+{
+  "step": 2101,
+  "order": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4",
+    "east5"
+  ],
+  "canonical_input": "data/derived/trigrams.csv",
+  "input_receipt": "GLYPHS.json",
+  "selection": "Kept the four finite checks that bound the comparator families or define the input. Combined the hidden alphabet, deck size and read/update rule in one row because they jointly define the practice model. Split the zero-double observation from its statistical interpretation. Kept first-glyph framing and reading order separate because they change different coordinates. Omitted other local-move menus, copy-tie proposals and known-key solver performance from the ten rows because the route does not require their exclusions or conclusions.",
+  "entries": [
+    {
+      "id": "G1",
+      "class": "EXACT",
+      "statement": "The committed transcription contains 9 bodies, 83 observed body labels, 1,027 body cells and zero repeats in 1,018 neighboring body pairs.",
+      "facts": [
+        1,
+        2,
+        79,
+        114
+      ],
+      "steps": [
+        1058,
+        1071,
+        1774,
+        1856
+      ],
+      "conditions": [
+        "Canonical orthodox trigram grouping and indices",
+        "Remove the first glyph by convention",
+        "Do not join separate bodies"
+      ],
+      "receipt": "GLYPHS.json"
+    },
+    {
+      "id": "X1",
+      "class": "EXACT",
+      "statement": "Pure one-step cyclic advance with 27 separated readers fails with independent or common resets. With a common reset it also fails when the 27 readers may be adjacent.",
+      "facts": [
+        95,
+        96
+      ],
+      "steps": [
+        1807,
+        1810
+      ],
+      "conditions": [
+        "A1 and A3",
+        "One fixed reader per letter on a cycle of 83 distinct cards",
+        "The separated independent-reset proof needs a single body",
+        "The widened-bank proof requires a single reset and glyph naming across bodies",
+        "No separator or other move"
+      ],
+      "receipt": "PURE.json"
+    },
+    {
+      "id": "X2",
+      "class": "EXACT",
+      "statement": "Shared clock-only symbol maps cannot guarantee zero doubles for every adjacent plaintext pair; the separate period-83 version fails even with unrelated body maps.",
+      "facts": [
+        45
+      ],
+      "steps": [
+        1277
+      ],
+      "additional_source": "research-map node period83-universal-norepeat; historical first-eight scope",
+      "conditions": [
+        "A1 and A3, with aligned clocks for the shared-map argument",
+        "All plaintext pairs are legal and must emit different neighboring glyphs",
+        "For the independent-body argument only, period equals 83"
+      ],
+      "receipt": "STATELESS.json"
+    },
+    {
+      "id": "X3",
+      "class": "EXACT",
+      "statement": "One fixed deck reset at every space fails for 1–12-letter words with 27 cyclically separated readers.",
+      "facts": [
+        155
+      ],
+      "steps": [
+        1964
+      ],
+      "conditions": [
+        "A1 and A3",
+        "Starts at word age zero",
+        "Common bijective 83-card reset, fixed read sites and unit advance within a word",
+        "Final word may be cut off",
+        "The 1–12 bound is a premise of this exclusion",
+        "Space emits from a fixed site included among the 27 separated readers, then replaces the deck with the common starting order"
+      ],
+      "receipt": "WORD_RESET.json"
+    },
+    {
+      "id": "A1",
+      "class": "ASSUMED",
+      "statement": "The first glyph is external framing and consumes no plaintext or deck update.",
+      "facts": [
+        100,
+        102,
+        116
+      ],
+      "steps": [
+        1827,
+        1833,
+        1860
+      ],
+      "evidence": "No powered direct frame-in versus frame-out verdict. The conditional 83^-8 bound is for free moves plus a shared reset and matching hidden openings. Tested checksum and indicator menus yielded no frame evidence."
+    },
+    {
+      "id": "S1",
+      "class": "STATISTICAL",
+      "statement": "The route starts every body from the same deck and naming.",
+      "facts": [
+        99,
+        157,
+        158,
+        179,
+        180
+      ],
+      "steps": [
+        1826,
+        1970,
+        1973,
+        2082,
+        2083
+      ],
+      "evidence": "1970 masked return correlation .028373 was at percentiles 74.58 independent reset, 81.25 uniform no-double, 1.25 shared Separator16, 5.00 shared W4, 12.50 shared L1249. It gives no shared-reset verdict. 1973 power was 86/200 against independent keys, 43% versus the 50% bar. 2082 found size-16 power 12/20 versus the required 18/20."
+    },
+    {
+      "id": "A2",
+      "class": "ASSUMED",
+      "statement": "Use exactly 83 cards, an A27–A30 normalized source inventory with a designated space, one fixed site per symbol and a unit advance after each read.",
+      "facts": [
+        1,
+        78,
+        103,
+        145,
+        156,
+        161,
+        168
+      ],
+      "steps": [
+        1058,
+        1071,
+        1771,
+        1834,
+        1944,
+        1967,
+        1988,
+        2016
+      ],
+      "evidence": "The full mechanical and source specification has never been established on the Eyes. Fact 1 establishes the observed support only. Fact 103 had an unpowered alphabet-size pilot, with growth-plus-returns within ±3 in 2/20 cells. Facts 145/161 did not identify Separator16. Once an arbitrary full advance is assumed to be one 83-cycle, unit advance just names its coordinates. A27 counts the space among its 27 symbols in the cited runner. Neither the actual used-letter count nor whether a second mover is present is established."
+    },
+    {
+      "id": "A3",
+      "class": "ASSUMED",
+      "statement": "Within each message, the published glyph order is the plaintext clock order; E1,W1,…,E5 is the sheet order without interleaving.",
+      "facts": [
+        1,
+        98
+      ],
+      "steps": [
+        1058,
+        1071,
+        1824
+      ],
+      "evidence": "The physical transcription replayed, but the matched alternative-order branch stayed closed in 1824. Independent parsing with a reset makes permutation of complete bodies observationally invisible unless a cross-body order rule is added."
+    },
+    {
+      "id": "S2",
+      "class": "STATISTICAL",
+      "statement": "The masked post-fork agreement weighs against the tested freely scrambling letter actions.",
+      "facts": [
+        44,
+        109,
+        110,
+        111,
+        123,
+        161,
+        180
+      ],
+      "steps": [
+        1274,
+        1847,
+        1848,
+        1850,
+        1872,
+        1988,
+        2083
+      ],
+      "evidence": "1274 observed 12/80, corrected p=.005858 in each of eight fresh C0nd natural/template cells; omitting E1/W1 gave 4/64 and p=.1113–.2226. In 1872, 34 positions exceeded 31 with tail .003 against the matched shared opening-child relabeling reference. In 1988 only 5/100 EN and 3/100 FI Separator16 sheets cleared both 10:1 W4 and L1249 comparisons."
+    },
+    {
+      "id": "S3",
+      "class": "STATISTICAL",
+      "statement": "The observed zero doubles favor separated reader sites under the tested Separator16 priors.",
+      "facts": [
+        79,
+        80,
+        164
+      ],
+      "steps": [
+        1774,
+        1775,
+        2009
+      ],
+      "evidence": "Matched held-out EN/FI prose with the step 1966 opening tree gave zero doubles in 1600/1600 separated plus space-card guard, 105/1600 unrestricted, and 1531/1600 separated without the guard. The likelihood ratios are 15.24 and 1.045 for those comparisons; overlapping banks can still yield zero doubles."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "synthetic": {
+    "satisfying": {
+      "bodies": {
+        "A": [
+          8,
+          0,
+          2,
+          8
+        ],
+        "B": [
+          3,
+          7,
+          3,
+          4,
+          2,
+          3
+        ]
+      },
+      "status": "OPTIMAL",
+      "solver_cpu_seconds": 0.033317,
+      "branches": 201,
+      "conflicts": 2,
+      "model_variables": 75,
+      "model_constraints": 148
+    },
+    "violating": {
+      "bodies": {
+        "A": [
+          0,
+          1
+        ],
+        "B": [
+          1,
+          2
+        ]
+      },
+      "status": "INFEASIBLE",
+      "solver_cpu_seconds": 0.001574,
+      "branches": 0,
+      "conflicts": 0,
+      "model_variables": 36,
+      "model_constraints": 57
+    }
+  },
+  "published": {
+    "status": "INFEASIBLE",
+    "solver_cpu_seconds": 62.604341,
+    "branches": 962378,
+    "conflicts": 140322,
+    "model_variables": 14973,
+    "model_constraints": 43099
+  },
+  "assumptions": {
+    "cycle": 83,
+    "reader_sites_including_space": 27,
+    "min_word": 1,
+    "max_word": 12,
+    "space_emits": true,
+    "start_age": 0,
+    "allow_cutoff": true,
+    "separated_readers": true
+  },
+  "wall_limit_seconds": 880,
+  "total_cpu_seconds": 64.599536,
+  "verdict": "AGREE"
+}

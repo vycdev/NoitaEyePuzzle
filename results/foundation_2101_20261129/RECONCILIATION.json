@@ -1,0 +1,30 @@
+{
+  "exact": 4,
+  "rederived": 4,
+  "agree": 4,
+  "disagree": 0,
+  "not_rederived": 0,
+  "method": "The audit scripts used the published fact statements, data conventions and map descriptions. Historical proof receipts were opened only after the corresponding new receipt and its digest were recorded.",
+  "entries": {
+    "G1": {
+      "recorded_sha256": "303e22df8327c6bc1fa6bd7866f1f65c37ee36fd7c02856fcb79dbc621f27a2f",
+      "historical": ["results/eyelike_1774_20261125/STAGE0.json", "results/countfield_1856_20261126/STAGE0.json"],
+      "comparison": "Same lengths, first glyphs, 1,027 body cells, and 0 of 1,018 doubles. The new CSV/JSON check compares every label."
+    },
+    "X1": {
+      "recorded_sha256": "42293e003fe54af672decb1fab833e2a9aa3bf74551114cf89b06010970ca316",
+      "historical": ["results/jointrule_1807_20261126/STAGE3.json", "results/driftrule_1810_20261126/STAGE4.json"],
+      "comparison": "Both 1807 witnesses recur at the same one-based stripped coordinates. The independent widened proof uses 35 label-phase observations of glyphs 64 and 13. Every one of their 82 distinct relative placements requires at least 28 bank sites. Step 1810's 35-cell core uses different observations and reported a separate lower bound of 30 on core size. This audit reproduces exclusion and provides its own finite certificate."
+    },
+    "X2": {
+      "recorded_sha256": "70453fba333356fc9332cd7a8f201e63f34d92b1bbc93fecad2a44f576ba18a4",
+      "historical": ["results/resync_1277_20261110/NO_DOUBLE.json", "results/periodic_norepeat_v1/RESULT.json"],
+      "comparison": "Same 59 overlaps at 46 clock pairs and 47 at 38 after omitting E1/W1. The three periodic witnesses match the separate first-eight historical scope."
+    },
+    "X3": {
+      "recorded_sha256": "dcf24038c5a23a70c53d0414ee074169a246c06adbc3035b5c93c4e7447919a1",
+      "historical": ["results/spacereset_1964_20261128/STAGE3.json", "notes/SPACERESET_20261128.md"],
+      "comparison": "Both full models prove infeasibility with an emitted space, a common fixed reset, 27 separated sites including space, and a possible final cutoff. The original full phase alone took 4.152 CPU seconds, the original entire check took 82.945 seconds, and the independently written full solver used 62.604 seconds. The original capped space-only relaxation and copy-window counts are separate from the exact exclusion."
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "clock": "UTC paired with Python time.monotonic on the awake Mac",
+  "start_utc": "2026-11-29T22:21:05Z",
+  "hard_deadline_utc_if_continuously_awake": "2026-11-30T01:21:05Z",
+  "start_monotonic_approx_s": 1513776.8,
+  "stages": [
+    {
+      "stage": 0,
+      "start_utc": "2026-11-29T22:21:05Z",
+      "end_utc": "2026-11-29T22:22:28Z",
+      "end_monotonic_s": 1513859.779,
+      "cap_minutes": 15,
+      "checkpoint": "GLYPHS.json",
+      "free_disk_gib": 82,
+      "comparison_note": "Corrected an interim local length vector to Fact 1; the two committed tables agree."
+    },
+    {
+      "stage": 1,
+      "start_utc": "2026-11-29T22:22:28Z",
+      "end_utc": "2026-11-29T22:23:41Z",
+      "end_monotonic_s": 1513932.622,
+      "cap_minutes": 45,
+      "checkpoint": "TABLE.json"
+    },
+    {
+      "stage": 2,
+      "start_utc": "2026-11-29T22:23:41Z",
+      "end_utc": "2026-11-29T22:27:09Z",
+      "end_monotonic_s": 1514140.785,
+      "cap_minutes": 75,
+      "per_exact_cpu_cap_minutes": 15,
+      "checkpoint": "RECONCILIATION.json"
+    },
+    {
+      "stage": 3,
+      "start_utc": "2026-11-29T22:27:09Z",
+      "end_utc": "2026-11-29T22:29:35Z",
+      "end_monotonic_s": 1514286.504,
+      "cap_minutes": 30,
+      "checkpoint": "WEAK_POINTS.json"
+    }
+  ],
+  "research_awake_seconds_approx": 509.7,
+  "runtime": {
+    "python": "3.12.15",
+    "ortools": "9.15.6755",
+    "workers": 1
+  },
+  "retention": "Only task scripts, notes and compact JSON. No ignored payload or cache was kept."
+}
