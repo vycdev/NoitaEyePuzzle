@@ -1,3 +1,29 @@
+<!-- Step 2186 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2186
+
+An early build lists a tree scene with separate image layers.
+Its tree-area rules name an egg that can produce worms.
+A later sampled version adds an egg whose hatch list names longlegs.
+A player described a bird and egg in the opening, but no source links these candidates to the handwritten list.
+No readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2186 / 1 | Trace the sheet’s tree and bird ideas through dated game and maker records. | Complete timed source reading, follow the scene and bird branches, and check the remaining maker sources. | **INCOMPLETE CHECKPOINT.** Five source groups, five information items, zero ideas; 120-minute minimum unmet. [Report](gather/GATHER_2186.md) |
+
+<!-- End step 2186 daily entry -->
+
+<!-- Folded pending step2185_IDEAS_ROWS.md -->
+
+# Step 2185 pending rows — incomplete
+
+Tier 1 | Published extraction-order reading | INCOMPLETE | 10 text bodies, 5 information rows, 0 ideas; 1.5 conservative active reading minutes. [Checkpoint](../gather/GATHER_2185.md).
+
+Published examples use solved clues, route endpoints and answer lengths to signal how to order or select results. These examples do not establish an order for the Eye messages, and the requested extended reading remains unfinished.
+
+<!-- End folded pending step2185_IDEAS_ROWS.md -->
+
 <!-- Step 2184 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2184

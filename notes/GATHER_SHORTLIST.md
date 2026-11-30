@@ -1,6 +1,6 @@
 # Gathering shortlist · November 30, 2026
 
-Twenty untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list.
+Twenty untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Step 2186 adds no glyph ideas; its tree and egg candidate needs further source reading before any interpretation.
 
 1. [I2140-3](gather/GATHER_2140.md#ideas) Two dictionary reset glyphs. Repeated pairs give a sharp necessary condition on a small fixed menu. About 20–40 minutes.
 2. [I2135-1](gather/GATHER_2135.md#ideas) Space falls on a fixed side of wraps by panel parity. It uses published layout and can be checked on withheld copies. About 25–45 minutes.

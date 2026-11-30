@@ -1,0 +1,15 @@
+# Step 2186 reading checkpoint
+
+Start: 2026-11-30 21:45:12 UTC. First checkpoint: 21:45:56 UTC. Active reading not separately timed in this initial mixed search/read batch; credit 0 minutes, not elapsed time. The 120-minute minimum is unmet.
+
+Owner note transcribes `PUU PIXEL SCENE` and `MUNA + LINTU`; F2164-20 does not claim either identifies a particular implemented object. The February 24, 2020 maker note says enemies hatched from eggs sometimes lost their charm; the March 30, 2021 official body mentions Jungle trees blocking projectiles. These bodies were already credited for other passages in steps 2164 and 2156. They do not connect either detail to the undated sheet. The April 2024 Epilogue 2 itch body is the next readable source: https://nollagames.itch.io/noita/devlog/711710/noita-epilogue-2-update .
+
+Archive tree API returned an access error through the web reader. Check pinned individual ordinary paths using a generic client; do not open Eye assets or executables. No experiments or Eye screens were run.
+
+## Archive and curator batch, checkpoint 2026-11-30 21:47:21 UTC
+
+Mixed reading, searching and fetching from 21:46:06 to 21:47:21; the active portions were not separately clocked, so credit 0 minutes. Cumulative conservatively credited reading: 0 minutes. Inventory API works through a generic client even though the web reader could not fetch it. The September 2019 tree scene list contains eight layered records. The same build's tree biome script registers an egg marker and points to a worm egg; the worm projectile names the worm hatch list. July 2020's script also includes a purple egg; its corresponding hatch list names longlegs, not a bird. These are source-code conditions and candidates, not proof of actual spawn, an authored narrative sequence or a relationship with the sheet. The same named scene and script files are present in selected July 2020, October 2020 and April 2021 snapshots. No continuous history is implied. The remainder of the DiGRA study was sampled; no sheet-specific attribution was found. The Epilogue 2 body is already S2173-6. Next read the cited scene inclusion and a bird-specific ordinary entity/spawn rule; continue the required timed reading.
+
+## Follow-up and documentation checkpoint, 2026-11-30 21:49:27 UTC
+
+The 2019 scene index includes the tree scene list; the index does not establish a connection to the handwritten sheet. A player discussion dated October 7, 2019 describes a bird followed by an egg in the opening. It is not a maker statement. No separate continuous active-reading interval was clocked; conservatively credited reading remains 0 minutes, and the 120-minute requirement is not met. The four inventory snapshots and their specific scope are recorded in the report. The opening interview, maker sources, and a direct bird sequence remain open. System `python3` could not run the map builder because it lacks `Path.write_text(newline=...)`; the specified 3.12 virtual environment runs it successfully. Map tests pass 11/11. This checkpoint is incomplete and is not an exhaustive finding.
