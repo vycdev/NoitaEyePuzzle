@@ -14,6 +14,7 @@ Sources were read on 2026-11-30. An issue's open state is a snapshot, not eviden
 | --- | --- |
 | S2200-1 | [Azertinv, fuzzer issues 2 and 3](https://github.com/Azertinv/cipher_fuzzer/issues/2), [shared-isomorph issue](https://github.com/Azertinv/cipher_fuzzer/issues/3), opened November 21, 2022. Requirements for a sample and a proposed measurement, both open when checked. The fuzzer README already has prior credit. |
 | S2200-2 | [Azertinv, fuzzer issue 15 and author reply](https://github.com/Azertinv/cipher_fuzzer/issues/15), November 25, 2022. Proposed changes to the available cipher component, including an unresolved injectivity check. |
+| S2200-4 | [Cracklepappy, February 11, 2021 Reddit reply](https://www.reddit.com/r/noita/comments/ledvuk/comment/gmvq78c/), read via [public reply archive](https://arctic-shift.photon-reddit.com/api/comments/search?link_id=ledvuk&limit=100). The author describes a three-bit conversion and Baconian step and says the attempt was unfinished. The parent reply is already S2133-120. |
 | S2200-3 | [EloWeld, deck-solver issue 1](https://github.com/CyclohexAnon/noita_deck_cipher_sat/issues/1), August 13, 2026. A third party alleges an encoding bug and claims a different solver route could scale. The author gives no concrete run, version pin or supporting demonstration in this issue; the comments count is zero. This does not establish a defect or a result. |
 
 ## Information
@@ -22,6 +23,7 @@ Sources were read on 2026-11-30. An issue's open state is a snapshot, not eviden
 | --- | --- |
 | F2200-1 | S2200-1: “Probably need #2 fixed before trying this.” The author proposes a shared-isomorph measurement and makes the sample-text task a probable prerequisite. The sample request specifies shared starts and shared sections at different indices, with different material between; no completed experiment, number of messages or search bounds is stated. |
 | F2200-2 | S2200-2: “have to check that it doesn't encrypt 2 plain letters to 1 cipher letter”. This is an author's proposed condition for a possible multiplier, not evidence it was implemented or tested. |
+| F2200-4 | S2200-4: “so far I haven't been able to crack it from here”. The writer reported promising English-like coincidence and chi-square without numbers, message coverage, grouping details or a follow-up. This is the author's reported stopping point at the timestamp, not evidence that the route was exhausted or that its reported statistics were independently validated. |
 | F2200-3 | S2200-3: “silently prohibits about 96% of legitimate keys”. This is the issue author's unverified allegation concerning an 83-symbol encoding, not an accepted correction, a demonstrated Eye run or a general limit on the model. The exact affected revision is unknown. |
 
 ## Ideas
