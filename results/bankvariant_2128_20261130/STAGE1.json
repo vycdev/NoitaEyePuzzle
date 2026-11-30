@@ -1,0 +1,194 @@
+{
+  "awake_s": 791.587,
+  "bank_start_partition": {
+    "all_nine_tokens_equal": 8240,
+    "entries": 8240
+  },
+  "calls": {
+    "bytes": 353131,
+    "path": "results/bankvariant_2128_20261130/STAGE1_CALLS.jsonl",
+    "sha256": "09c94ed9a2748994a47c57f51d969fd4bec9edde9fd22a461f7c25cf0102b15d"
+  },
+  "freeze": {
+    "bytes": 8422,
+    "path": "results/bankvariant_2128_20261130/FREEZE.json",
+    "sha256": "a82327c130573d17508b6b8a6896c86ab5a2b0b64286309491874a0df9d58b24"
+  },
+  "plants": {
+    "bytes": 4359,
+    "path": "results/bankvariant_2128_20261130/PLANTS.json",
+    "sha256": "6f7edc17b9c960f1469aea16b8255253f9a916a791ff07644f1c828534b2598f"
+  },
+  "remaining_awake_s": 10008.413,
+  "status": "COMPLETE",
+  "utc": "2026-11-30T09:23:14.591+00:00",
+  "variants": {
+    "V1": {
+      "exact_bank_positives": 2,
+      "misaligned_draws": [],
+      "resources": {
+        "launcher_guard": [
+          "RLIMIT_AS=504994201600 private_vm_budget=5368709120 hard_CPU=14400"
+        ],
+        "max_rss_bytes": 1403502592,
+        "max_sampled_threads": 1,
+        "memory_private_bytes": [
+          5305384960,
+          5301141504,
+          5301501952
+        ],
+        "minimum_free_before_launch": 87244800000,
+        "process_launches": 3
+      },
+      "status": "PASS",
+      "true": [
+        {
+          "awake_s": 31.093923,
+          "bank_index": 911,
+          "cpu_s": 30.132718,
+          "kind": "true",
+          "sheet": "V1-low",
+          "status": "SURVIVES_CAPPED",
+          "variant": "V1"
+        },
+        {
+          "awake_s": 31.085969,
+          "bank_index": 3949,
+          "cpu_s": 30.127648,
+          "kind": "true",
+          "sheet": "V1-high",
+          "status": "SURVIVES_CAPPED",
+          "variant": "V1"
+        }
+      ],
+      "true_survived": 2,
+      "worker_cpu_s": 87.56059600000002,
+      "wrong_reasons": {
+        "A crib board requires two glyphs at one slot": 134,
+        "Crib boards leave a move destination without a source": 2,
+        "Incompatible cyclic reader offsets": 143,
+        "SAT proof": 2,
+        "Two labelled readers forced to the same site": 119
+      },
+      "wrong_refuted": 400,
+      "wrong_trials": 400
+    },
+    "V2": {
+      "exact_bank_positives": 0,
+      "misaligned_draws": [
+        {
+          "awake_s": 0.000968,
+          "bank_index": 649,
+          "cpu_s": 0.0003220000000001555,
+          "kind": "drawn_but_misaligned",
+          "reason": "Clock-zero equality partition",
+          "sheet": "V2-8",
+          "status": "REFUTED",
+          "variant": "V2"
+        },
+        {
+          "awake_s": 0.001053,
+          "bank_index": 2651,
+          "cpu_s": 0.000332000000000221,
+          "kind": "drawn_but_misaligned",
+          "reason": "Clock-zero equality partition",
+          "sheet": "V2-12",
+          "status": "REFUTED",
+          "variant": "V2"
+        }
+      ],
+      "resources": {
+        "launcher_guard": [
+          "RLIMIT_AS=504994201600 private_vm_budget=5368709120 hard_CPU=14400"
+        ],
+        "max_rss_bytes": 2277834752,
+        "max_sampled_threads": 1,
+        "memory_private_bytes": [
+          5301403648,
+          5305712640,
+          5305860096
+        ],
+        "minimum_free_before_launch": 86835200000,
+        "process_launches": 3
+      },
+      "status": "NO_EXACT_BANK_PLANT_AT_CLOCK_ZERO",
+      "true": [
+        {
+          "awake_s": 30.906914,
+          "bank_index": 649,
+          "cpu_s": 30.18138,
+          "kind": "true",
+          "sheet": "V2-8",
+          "status": "SURVIVES_CAPPED",
+          "variant": "V2"
+        },
+        {
+          "awake_s": 31.168213,
+          "bank_index": 2651,
+          "cpu_s": 30.170997,
+          "kind": "true",
+          "sheet": "V2-12",
+          "status": "SURVIVES_CAPPED",
+          "variant": "V2"
+        }
+      ],
+      "true_survived": 2,
+      "worker_cpu_s": 60.450675000000004,
+      "wrong_reasons": {
+        "Clock-zero equality partition": 400
+      },
+      "wrong_refuted": 400,
+      "wrong_trials": 400
+    },
+    "base": {
+      "exact_bank_positives": 2,
+      "misaligned_draws": [],
+      "resources": {
+        "launcher_guard": [
+          "RLIMIT_AS=504994201600 private_vm_budget=5368709120 hard_CPU=14400"
+        ],
+        "max_rss_bytes": 1722351616,
+        "max_sampled_threads": 1,
+        "memory_private_bytes": [
+          5305761792,
+          5305597952,
+          5305729024
+        ],
+        "minimum_free_before_launch": 87244800000,
+        "process_launches": 3
+      },
+      "status": "PASS",
+      "true": [
+        {
+          "awake_s": 30.785519,
+          "bank_index": 1993,
+          "cpu_s": 30.136194,
+          "kind": "true",
+          "sheet": "base-8",
+          "status": "SURVIVES_CAPPED",
+          "variant": "base"
+        },
+        {
+          "awake_s": 30.589647,
+          "bank_index": 3013,
+          "cpu_s": 30.146057,
+          "kind": "true",
+          "sheet": "base-12",
+          "status": "SURVIVES_CAPPED",
+          "variant": "base"
+        }
+      ],
+      "true_survived": 2,
+      "worker_cpu_s": 136.12154099999998,
+      "wrong_reasons": {
+        "A crib board requires two glyphs at one slot": 233,
+        "Crib boards leave a move destination without a source": 10,
+        "Incompatible cyclic reader offsets": 49,
+        "SAT proof": 12,
+        "Two labelled readers forced to the same site": 96
+      },
+      "wrong_refuted": 400,
+      "wrong_trials": 400
+    }
+  }
+}

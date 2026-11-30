@@ -1,0 +1,22 @@
+--- step-2125 (base contract)
++++ step-2128 V1 (size union)
+@@ -1,6 +1,6 @@
+ model: one space mover, common reset, fixed readers
+-allowed move support: 8-16
++allowed move support: 4-7 or 17-24
+ published raw glyph index for crib clock t: t+1
+ crib clocks: 0-29
+ decision routine: frozen sf2097_model.build + jl1966_model.next_key
+-one 30 CPU-second timer for the 8-16 range
++one 30 CPU-second timer across frozen range calls, 4-7 then 17-24
+--- step-2125 (base contract)
++++ step-2128 V2 (frame inside)
+@@ -1,6 +1,7 @@
+ model: one space mover, common reset, fixed readers
+ allowed move support: 8-16
+-published raw glyph index for crib clock t: t+1
++published raw glyph index for crib clock t: t
+ crib clocks: 0-29
++clock-zero precheck: glyph and crib token equality partitions must agree
+ decision routine: frozen sf2097_model.build + jl1966_model.next_key
+ one 30 CPU-second timer for the 8-16 range

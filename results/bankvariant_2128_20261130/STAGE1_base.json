@@ -1,0 +1,53 @@
+{
+  "awake_s": 620.838,
+  "exact_bank_positives": 2,
+  "misaligned_draws": [],
+  "remaining_awake_s": 10179.162,
+  "resources": {
+    "launcher_guard": [
+      "RLIMIT_AS=504994201600 private_vm_budget=5368709120 hard_CPU=14400"
+    ],
+    "max_rss_bytes": 1722351616,
+    "max_sampled_threads": 1,
+    "memory_private_bytes": [
+      5305761792,
+      5305597952,
+      5305729024
+    ],
+    "minimum_free_before_launch": 87244800000,
+    "process_launches": 3
+  },
+  "status": "PASS",
+  "true": [
+    {
+      "awake_s": 30.785519,
+      "bank_index": 1993,
+      "cpu_s": 30.136194,
+      "kind": "true",
+      "sheet": "base-8",
+      "status": "SURVIVES_CAPPED",
+      "variant": "base"
+    },
+    {
+      "awake_s": 30.589647,
+      "bank_index": 3013,
+      "cpu_s": 30.146057,
+      "kind": "true",
+      "sheet": "base-12",
+      "status": "SURVIVES_CAPPED",
+      "variant": "base"
+    }
+  ],
+  "true_survived": 2,
+  "utc": "2026-11-30T09:20:23.840+00:00",
+  "worker_cpu_s": 136.12154099999998,
+  "wrong_reasons": {
+    "A crib board requires two glyphs at one slot": 233,
+    "Crib boards leave a move destination without a source": 10,
+    "Incompatible cyclic reader offsets": 49,
+    "SAT proof": 12,
+    "Two labelled readers forced to the same site": 96
+  },
+  "wrong_refuted": 400,
+  "wrong_trials": 400
+}
