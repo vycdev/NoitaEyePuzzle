@@ -39,6 +39,8 @@ This is a **work-in-progress checkpoint**, not a completed gathering run. The re
 
 | S2191-25 | Yves Gyldén, [*The Contribution of the Cryptographic Bureaus in the World War*](https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/friedman-documents/publications/FOLDER_213/41760699079984.pdf), 1935 translation, pp. 45–53. | Retrospective general account drawing on other writers, with editor William Friedman’s correction concerning a different historical example. |
 
+| S2191-26 | Marcel Givierge, [“Problems of Code”](https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/friedman-documents/publications/FOLDER_205/41762559080174.pdf), 1926 translation, pp. 15–25. | Participant retrospective; translated and annotated by Friedman. It is the cited account underlying parts of S2191-25, not independent corroboration. |
+
 ## Information
 
 All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies examples; this pass did not recalculate them.
@@ -77,7 +79,8 @@ All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies e
 
 | F2191-30 | S2191-25 pp. 46–47: “frequency of the corresponding code group and its place”. | Gyldén says recurrent final periods helped expose other sentence boundaries, and describes comparing group frequency, location and combinations with known message styles, probable contents and external events. This is a general retrospective method, not a documented blind discovery of an unknown layout in one specified intercept; it assumes stable code groups and a terminal convention. |
 
-| F2191-31 | S2191-25 pp. 52–53: “frequency and places in the respective codes”. | Gyldén reports that a submarine-code change preserved group frequencies and positions while changing group appearance; comparison against the older, already known code supported a superencipherment hypothesis. This is a retrospective, conditional comparison with a prior baseline, not a way to identify unknown layouts from one collection. Friedman disputes Gyldén’s separate description of a German army code and warns its solutions were not as quick as the text suggests. |
+| F2191-31 | S2191-25 pp. 52–53: “frequency and places in the respective codes”. | Gyldén reports that a submarine-code change preserved group frequencies and positions while changing group appearance; comparison against the earlier observed group series supported a superencipherment hypothesis. The underlying code groups had not themselves been seen in clear, according to S2191-26. This is a retrospective, conditional comparison with a prior baseline, not a way to identify unknown layouts from one collection. Friedman disputes Gyldén’s separate description of a German army code and warns its solutions were not as quick as the text suggests. |
+| F2191-32 | S2191-26 pp. 18–19, 23–24: “original groups which are not known”. | In Givierge’s account, both submarine series were already superenciphered; repeated group frequency and positional letter correspondences allowed a hypothesized relationship to be checked across other groups. His separate daily-report example uses captured obsolete codebooks, known routines and similar transmission circumstances to propose meanings in a later book. Nulls, changing aliases and multiple codebooks complicated the work. Neither example establishes an Eye layout. |
 
 ## Historical sequence and premises
 

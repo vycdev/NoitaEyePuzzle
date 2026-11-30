@@ -111,3 +111,7 @@ Read Gyldén's 1935 translation pp. 45–48. His general discussion uses recurre
 ## Twenty-fifth checkpoint, 2026-11-30 22:29 UTC
 
 Read Gyldén pp. 49–53, including his examples of incomplete messages, changes in code use and the German submarine comparison. The latter uses an older code as a baseline for group frequencies and positions. Friedman separately corrects the name and conditions of an army code and disputes the impression of easy recovery. This mixed retrieval-and-reading stage is uncredited toward independently timed active reading. Next readable: Givierge's cited Questions de chiffre pp. 61–68, if a public body is obtainable, or Hooker's 1928 account.
+
+## Twenty-sixth checkpoint, 2026-11-30 22:30:34 UTC
+
+Read Givierge's 1926 translated retrospective pp. 15–25, the source for parts of Gyldén's discussion. For the submarine example he explicitly states that the original code groups were unknown and both compared series had been superenciphered; repeated-group frequencies and correspondence across other groups supplied the comparison. His separate daily-report example depends on captured obsolete codebooks, routine and transmission circumstances. This mixed search-and-reading stage is not independently timed; credited active reading remains 0.267 minutes, plus an unmeasured earlier reading period. Next readable: Givierge pp. 25–31 on call-sign changes and limitations; Hooker 1928 is indexed by SAGE but its body is restricted on that route.
