@@ -1,3 +1,33 @@
+<!-- Step 2199 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2199
+
+A Finnish epic tells how a craftsman made the Sampo and how others carried it away.
+The story calls it a decorated lid and describes it breaking in the sea.
+Scholars have offered several interpretations of what the object represents.
+Game files use Sampo as an internal name, but no source read connects the handwritten sheet to a specific game feature.
+No readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2199 / 1 | Gather original literary, curator and game evidence for Sampo and the lore-sheet names. | Complete timed reading and unresolved dictionary, game and exhibition routes. | **WORKING CHECKPOINT.** [Report](gather/GATHER_2199.md); the required 120 minutes of active reading remain unmet. |
+
+<!-- End step 2199 daily entry -->
+
+<!-- Folded pending step2198_IDEAS_ROWS.md -->
+
+# Step 2198 pending rows — partial checkpoint
+
+Bacon and Wilkins give readers a key to carrier forms, while their examples use more than one way to turn those forms into a message. Later writers disagree about whether historical printed forms can be classified consistently; their premises and worksheet corrections matter.
+
+| Date / Tier / ID | Deferred idea | Prediction, future comparison and rough cost | Status |
+| --- | --- | --- | --- |
+| 2026-11-30 / Tier 1 / I2198-1 | [Independent carrier-form classification](../gather/GATHER_2198.md) | A two-form carrier should admit reproducible blinded visual classes across impressions and readers; compare published glyph images with matched non-message artwork, retaining uncertain cases. About 1–2 days to locate suitable copies and design controls, plus review. | NOT RUN; gathering only, no Eye classifications or family narrowing. |
+
+This checkpoint does not meet the requested 120 minutes of active reading; the remaining named readings and lane 2 list remain open. No readable Eye text appeared.
+
+<!-- End folded pending step2198_IDEAS_ROWS.md -->
+
 <!-- Folded pending step2195_IDEAS_ROWS.md -->
 
 # Step 2195 handoff

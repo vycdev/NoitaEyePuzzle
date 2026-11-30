@@ -1,0 +1,15 @@
+# Step 2199 working checkpoint
+
+Start: 2026-11-30 23:03:23 UTC. Hard deadline 2026-12-01 02:03:23 UTC. The required 120 minutes are active reading, not elapsed wall time.
+
+| UTC interval | Passage and action | Scope |
+| --- | --- | --- |
+| 23:03:23–23:04:06 | Prior notes 2164, 2168, 2170, 2192 and LORE_CLUES: matching passages; SKS index route | Prior overlap and generated-page locator. |
+| 23:04:06–23:04:57 | SKS 1849 edition runo 10, lines 1–510, and SKS Sampo essay | Read forging, four rejected products, mills, roots and return; 1999 commentary attributes cosmic pillar interpretation to Holmberg 1918. |
+| 23:04:57–23:06:09 | Archive index and earliest Sampo item/pickup/normal-ending files, localization keys; Ateneum schools caption and section 3.10 | Earliest manifest is 910936296980076528; script and labels do not establish lore sheet use. |
+| 23:06:09–23:07:10 | SKS runo 39 through departure and first Lemminkäinen encounter; runo 42 lines 1–250 | Only those portions read, not whole poems; 42 has negotiations, sleep, ox, removal. |
+
+Intervals include retrieval, inspection and note writing; they are not a claim of separately measured active reading. Continue the poems and source routes. Date boundaries use UTC.
+| 23:07:10–23:09:08 | SKS 1849 runo 42 lines 251–560; runo 43 complete; remaining runo 39 and all of 40–41 | Louhi wakes after crane's cry; sea obstacles precede pursuit and breaking; a pike-bone kantele is made on the outward journey and heard by people and creatures. Also attempted Kotus etymological site; ordinary client received a challenge. |
+| 23:09:30–23:10:00 | Parpola 2006, pp. 174–175 | Read the historical world-pillar account and competing etymological discussion. Do not equate his taivaanpönkkä with the sheet transcription taivaan nuppi. |
+| 23:10:12–23:11:27 | 2019 ending sequence complete, 2021 lines 151–274, item/pickup; National Gallery Finna catalogue A I 759:1 and Ateneum's 1896 caption | Identified ordinary entity-removal branch, and distinguished the 1895 woodcut from the 1896 painting. |
