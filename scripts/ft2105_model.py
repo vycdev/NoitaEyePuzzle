@@ -121,7 +121,7 @@ def pick_initials(source, label):
 def synthetic_body(source, label, phase):
     geometry = layout()
     midpoint = len(source.tokens) // 2
-    section = source.tokens[:midpoint] if phase == "pilot" else source.tokens[midpoint:]
+    section = source.tokens[:midpoint] if phase.startswith("pilot") else source.tokens[midpoint:]
     return draw_source(geometry, section, f"ft2105-v1/{label}", parts())[0]
 
 
@@ -151,18 +151,26 @@ def paired_sheet(phase, lang, size, i, source):
         raise TimeoutError("Closeout reserve reached during sheet generation")
     label = f"{phase}/{lang}/{size}/{i}"
     text = synthetic_body(source, label, phase)
-    key = draw_key(size, label)
+    # Condition only on the shared body inventory, before assigning either
+    # arm's first glyphs. Separator sheets can occasionally omit a card.
+    for attempt in range(100):
+        key = draw_key(size, f"{label}/attempt-{attempt}")
+        outside_key = key | {"q": key["q"][1:] + key["q"][:1]}
+        outside_body = encrypt_checked(text, outside_key)
+        if len({g for row in outside_body for g in row}) == N:
+            break
+    else:
+        raise RuntimeError(f"No full-inventory synthetic key drawn for {label}")
     initials = pick_initials(source, label)
     inside_text = [[a, *row] for a, row in zip(initials, text, strict=True)]
     inside = encrypt_checked(inside_text, key)
     # Every first letter applies the same pure advance. A rotated initial
     # deck in the outside arm makes its suffix exactly equal.
-    outside_key = key | {"q": key["q"][1:] + key["q"][:1]}
-    outside_body = encrypt_checked(text, outside_key)
     assert [row[1:] for row in inside] == outside_body
     outside = matched_outside(outside_body, label)
     for arm in (inside, outside):
         check_geometry(arm, layout())
         assert len({g for row in arm for g in row}) == N
     return {"inside": inside, "outside": outside, "known_key": key,
-            "body_tokens": text, "inside_initials": initials, "label": label}
+            "body_tokens": text, "inside_initials": initials, "label": label,
+            "inventory_key_attempts": attempt + 1}

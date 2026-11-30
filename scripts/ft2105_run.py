@@ -14,11 +14,14 @@ from ft2105_stat import WEIGHTS, check_dp, frame_rank
 REPEATS = 10
 CELLS = tuple(product(LANGUAGES, SIZES))
 REQUIRED_CELLS = 4
+PROTOCOL = OUT / "FREEZE_V2.json"
 
 
 def freeze():
     assert read(OUT / "STAGE1.json")["status"] == "COMPLETED"
-    begin("STAGE2")
+    if not (OUT / "STAGE2_START.json").exists():
+        begin("STAGE2")
+    begin("STAGE2_V2")
     start = process_time()
     verify = [ROOT / "scripts" / f"{name}.py" for name in (
         "ft2105_model", "ft2105_stat", "ft2105_run", "ft2105_runtime", "ft2105_exact",
@@ -26,8 +29,10 @@ def freeze():
         "nj1775_model", "ra1941_model", "wl2011_cases")]
     pins = list(map(pin, [*verify, LAYOUT, BOOK_PROTOCOL]))
     checkpoint(
-        "FREEZE", status="FROZEN", books=use_book_inputs(), pins=pins,
+        PROTOCOL.stem, status="FROZEN", books=use_book_inputs(), pins=pins,
         geometry=layout(), cells=CELLS, pairs_per_cell=REPEATS, gap_weights=WEIGHTS,
+        prior_freeze=pin(OUT / "FREEZE.json"),
+        amendment="The original cohort aborted during generation at its full-inventory assertion after retaining 19 pairs. No cohort counts or outcomes were reviewed. The replacement explicitly conditions on full shared-suffix inventory before either set of first glyphs is assigned, with disjoint seeds and the original statistic and decision rule.",
         stage0_only_fixture_precedes_freeze=True,
         sheet_rule="83 cards, shared reset per arm, 27 separated sites, plus-one advance then exact-size space-only derangement. Condition on the universal no-double guard. The published opening tree and all nine body lengths match.",
         book_rule="Alternate two preselected public books per language, using disjoint halves of their normalized interior for pilot and confirmation. Source offsets and nine distinct weighted sentence-initial letters use independent labeled seeds.",
@@ -38,13 +43,13 @@ def freeze():
                   "pilot_pass": "at least 8/10 inside and 9/10 outside in at least four cells, and the planted-effect check passes"},
         planted_effect="A legal Separator16 alternating-reader fixture repeats a reader to plant even-gap header matches. Compare with nine labels outside the entire fixture suffix. Require both intended classifications and strictly larger inside raw score. This checks the signal direction and implementation.",
         stage3_rule="Only after pilot pass, seal 10 fresh pairs per cell, 60 per arm. Score the pinned CSV once. Percentiles are pooled within-arm midranks. Call INSIDE if exact OUTSIDE tail <=.10, fresh OUTSIDE upper plus-one tail <=.05, and inside rank is in [5%,95%]. Call OUTSIDE if the classifier calls outside, fresh INSIDE lower plus-one tail <=.05 and outside rank is in [5%,95%]. Otherwise unresolved. All three are exploratory.",
-        seed_scheme="First 128 bits of SHA-256 ft2105-v1/{phase}/{language}/{size}/{pair}/... (except the seeded inherited source builder and planted-effect fixture).",
+        seed_scheme="First 128 bits of SHA-256 ft2105-v1/{phase}/{language}/{size}/{pair}/... with pilot-v2 and fresh-v2 phases, and at most 100 suffix-only inventory key retries. The inherited source builder and the planted-effect fixture have their own labels.",
         cpu_s=process_time() - start,
     )
 
 
 def validate_freeze():
-    frozen = read(OUT / "FREEZE.json")
+    frozen = read(PROTOCOL)
     for item in frozen["pins"]:
         assert pin(ROOT / item["path"]) == item
     assert frozen["gap_weights"] == {str(gap): weight for gap, weight in WEIGHTS.items()}
@@ -91,7 +96,7 @@ def stage2():
     start = process_time()
     frozen = validate_freeze()
     effect = planted_effect()
-    scores = score_phase("pilot", frozen)
+    scores = score_phase("pilot-v2", frozen)
     counts = {}
     for lang, size in CELLS:
         group = [p for p in scores if (p["language"], p["size"]) == (lang, size)]
@@ -102,7 +107,7 @@ def stage2():
     cells_passed = sum(row["pass"] for row in counts.values())
     success = effect["pass"] and cells_passed >= REQUIRED_CELLS
     checkpoint("STAGE2", status="PASS" if success else "POWER_MISS",
-               freeze=pin(OUT / "FREEZE.json"), effect=effect,
+               freeze=pin(PROTOCOL), effect=effect,
                cells_passed=cells_passed, counts=counts, scores=scores,
                cpu_s=process_time() - start)
 
@@ -136,11 +141,11 @@ def stage3():
     start = process_time()
     frozen = validate_freeze()
     pilot = read(OUT / "STAGE2.json")
-    assert pilot["freeze"] == pin(OUT / "FREEZE.json")
+    assert pilot["freeze"] == pin(PROTOCOL)
     if pilot["status"] != "PASS":
         checkpoint("STAGE3", status="GATED", eye_parses=0, reason="Frozen pilot power rule", cpu_s=0)
         return
-    rows = score_phase("fresh", frozen)
+    rows = score_phase("fresh-v2", frozen)
     checkpoint("STAGE3_CONTROLS", status="SEALED", scores=rows, cpu_s=process_time() - start)
     expected = next(p for p in read(OUT / "STAGE0.json")["puzzle_hash_only"]
                     if p["path"] == "data/derived/trigrams.csv")
