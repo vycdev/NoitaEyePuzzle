@@ -1,0 +1,80 @@
+{
+  "archived_build": {
+    "bytes": 5819,
+    "path": "results/cribchain_2123_20261130/CC2123_FREEZE.json",
+    "sha256": "1593aa744af08fb5de59c0317701fd4f7abbf130aff61cd8d714083f7d297be6"
+  },
+  "branches": {
+    "S": "At least three S: build size sharing only.",
+    "U": "At least three U: build widening only.",
+    "mixed": "Build both with at least 9,000 awake seconds left. Otherwise build the part covering more misses; equal coverage selects size sharing."
+  },
+  "development": {
+    "known_size_witnesses": 10,
+    "new_reads": 2,
+    "old_reads_retained": 5,
+    "on_failure": "No fresh draw",
+    "opened_sheets": 10,
+    "reads": 7,
+    "sheet_cpu_s": 2400,
+    "size_withheld": true,
+    "toys": 8
+  },
+  "diagnosis": {
+    "O": "Any other outcome. Name the other outcome, including a censored count or an unfinished run.",
+    "S": "The frozen chain proposes the true move at the true size. Record separate judging and reading outcomes.",
+    "U": "The frozen chain omits the true move and a separate replay audit certifies more than 2,000 opening-equivalent moves. Mark an empty shortlist explicitly.",
+    "frozen_shortlist": 2000,
+    "order": [
+      "FI2",
+      "fresh-EN2",
+      "fresh-FI1",
+      "EN1",
+      "EN3"
+    ],
+    "projected_count_cap": 10000,
+    "sheet_cpu_s": 2400,
+    "stage_awake_s": 2700,
+    "supplied": "true size only"
+  },
+  "diagnostic_source": {
+    "bytes": 9366,
+    "path": "scripts/mp2130_diagnose.py",
+    "sha256": "4e59b1a33b593ce698a665feed0dc6379e60b71f877698681da29619fb8f15ad"
+  },
+  "fresh": {
+    "books": "four previously unused public books",
+    "cap_is_unresolved": true,
+    "controls": [
+      "tree-shuffle",
+      "W4"
+    ],
+    "english_reads": 1,
+    "exact_reencryptions": 9,
+    "languages": [
+      "EN",
+      "EN",
+      "FI",
+      "FI"
+    ],
+    "minimum_correct": 1007,
+    "minimum_reads": 3,
+    "outputs_sealed_before_grading": true,
+    "plants": 4,
+    "sheet_cpu_s": 2400,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  },
+  "p40": "Seal four new plants, W4, tree shuffle and glyph shuffle only after passing the fresh pilot. Do not run.",
+  "question": "Can the branch chosen by five true-size diagnoses read the 30-cell opening pilot?",
+  "scope": "One-mover Separator16, synthetic inputs only. Preserve cc2123-v1 and its judge, repair, and namer."
+}

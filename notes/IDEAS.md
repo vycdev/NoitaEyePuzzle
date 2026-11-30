@@ -1,3 +1,23 @@
+<!-- Step 2130 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2130
+
+The earlier method again read all nine practice messages on its Finnish replay in 155.79 CPU seconds.
+The five old failures broke down as 3 helped by giving the shuffle size, 0 with too many compatible shuffles, and 2 with other causes.
+The chosen test used shared sizes to find shuffle candidates from the opening.
+The new method read 7 of ten previously opened practice sheets.
+The new-book trial read 2 of four practice sheets, and the next task is to benchmark a compact opening formula that links repeated glyphs on fresh English practice sheets with the sizes withheld.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2130 / 1 | Sharing what the opening proves across move sizes or using body glyphs to guide proposals may recover more space moves. | Replay five misses at the true size, then apply the preregistered branch and its development bar. | **UNCLEAR.** 3 S, 0 U, 2 O. Shared sizes. Opened 7/10 with 2/5 misses rescued and 5/5 old reads retained. Fresh 2/4 with zero English reads. [Report](MOVEPROPOSE_20261130.md) |
+
+| Date | Step | Reader | Setting | Cells per body | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2130 | cc2130-v1 | Unit-advance one-mover Separator16, sizes 8–16, shared sizes | 30 | 3 S, 0 U, 2 O. Shared sizes. Opened 7/10 with 2/5 misses rescued and 5/5 old reads retained. Fresh 2/4 with zero English reads. | 2,400 CPU seconds per sheet. Stage 1 at most 45 awake minutes. [Tracked row](../results/movepropose_2130_20261130/TRACKED_ROW.json) |
+
+<!-- End step 2130 daily entry -->
+
 <!-- Step 2123 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2123
@@ -41439,3 +41459,179 @@ The range checker ruled out all 8,240 recorded Eye openings at reshuffle sizes 4
 | --- | --- | --- | --- |
 | 2128 / 1 | A recorded opening might survive with a smaller or larger space reshuffle. | Run the frozen range checker at sizes 4–7 and 17–24 after exact bank plants at sizes 5 and 20. | **NOTHING.** Both true cribs capped, 400/400 wrong cribs refuted, and 8,240/8,240 Eye cribs refuted in 102.10 worker CPU seconds. Fact 189. [Report](BANKVARIANT_20261130.md) |
 | 2128 / 1 | A recorded opening might fit when its first token is aligned to the first published glyph. | Verify the inside-frame range checker on synthetic sheets and try the unchanged bank at clock zero in published fork geometry. | **NOTHING for this bank.** All 8,240 entries share their first token across bodies. The inside geometry requires nine distinct initials, so neither exact plant was eligible and no Eye calls ran for this variant. Both synthetic cribs incorporating the distinct initials survived at the cap. [Controls](../results/bankvariant_2128_20261130/STAGE1_V2.json) |
+
+
+<!-- Folded in step 2130 · notes/pending/step2127_IDEAS_ROWS.md · 6a9375bbec4800f21affb3827bbe1732b0f9a71e52d8ba9b8363e07161f11b69 -->
+
+# Step 2127 · Tier 1 rows
+
+The range checker left 62 of 95 near misses open and rejected every random bank crib. The checked ladder fell short on fresh sheets.
+
+| Date | Step | Solver | Family and setting | Known cells per body | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-30 | 2127 | tt2127-v1 triage | Separator, move size 8–16 withheld | 30 | Development 14/20 wrongs refuted, 2/2 truths survive. Fresh 20/32 wrongs refuted, median 75.0%, 4/4 truths survive, 3/4 controls refuted. | 300 CPU s per case, two workers, 125.7 CPU s mean per wrong in the main, four measured awake hours maximum. [Tracked row](../results/cribtriage_2127_20261130/TRACKED_ROW.json) |
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | ---: | --- | --- | --- |
+| 2127 / 1 · Range survivors | 1 | Fork-preserving near misses remain after the fast range check. | Four new sheets and two opened sheets with five edit classes and matched random bank guesses. | **SUPPORTED on practice sheets.** 62/95 near misses stayed open. 12/12 bank cribs refuted. [Report](CRIBTRIAGE_20261130.md) |
+| 2127 / 2 · Checked proof triage | 1 | A short checked ladder refutes most surviving wrong openings while retaining true ones. | Prove over all nine sizes at 42, 68 and full depth, with a fixed-size fallback and independent LRAT checks. | **FRESH FAIL.** Development 14/20 wrongs refuted, 2/2 truths survive. Fresh 20/32 wrongs refuted, median 75.0%, 4/4 truths survive, 3/4 controls refuted. [Report](CRIBTRIAGE_20261130.md) |
+
+
+<!-- Folded in step 2130 · notes/pending/step2129_IDEAS_ROWS.md · 3352b9b314eafd112067864dd9fa2d18f7f6a483db46a564d64deea2a9fd7ea2 -->
+
+# Step 2129 · Tier 1 rows
+
+The five-language harvest found no nine-opening sets within one book and selected three million distinct patterns from cross-book sets. The range checker screened 3,000,000 patterns under both variants, with 0 survivors and no readable Eye text.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2129 / 1 | Real editorial starts can reproduce the exact nine-body opening tree. | Count starts in 460 book scopes and five language pools, then apply the seeded cap. | **YES in the language pools.** 61,106,417,733,627 positional nine-unit sets, zero within-book sets, and 600,000 distinct selected patterns per language. [Report](CORPUSTREE_20261130.md) |
+| 2129 / 1 | A harvested opening might survive the 30-token range screen. | Verify five plants at sizes 5, 8, 12, 16 and 20 before screening the published order at sizes 4–24. | **NOTHING for the screened bank**. 3,000,000/3,000,000 fully screened, 0 survivors. Fact 190. Five true cribs survived and every sheet rejected 400/400 wrong cribs. [Eye verdicts](../results/corpustree_2129_20261130/STAGE2.json) |
+
+NEXT: Test on practice sheets whether the same-site proof can rule out whole branches of the unsampled source trie.
+
+
+<!-- Folded in step 2130 · notes/pending/step2131_IDEAS_ROWS.md · 0d4c4bcfa325a31233b5dffe167ebae0601a5ad92ecbed60ba975c14fe075acb -->
+
+# Step 2131 · Tier 1 gathering rows
+
+The community and archive review logged 70 sources and 10 new information items, including two public claims of Hermetic quotations that remain unverified. The eight ideas below have predictions and rough costs for future work, and this gathering step ran zero puzzle experiments.
+
+| Step / tier | Hypothesis | Future check | Result |
+| --- | --- | --- | --- |
+| 2131 / 1 · I2131-1 | The two claimed Hermetic fragments fit the full repeat patterns of their stated Eye windows. | Fix the exact editions, windows and normalization, then compare full equality and inequality patterns with a selection-matched baseline. 30–60 min after sourcing. | **GATHERED.** [Source and scope](../gather/GATHER_2131.md#ideas) |
+| 2131 / 1 · I2131-2 | Three planar projections of each trigram give classes that improve copied-passage agreement. | Fix the geometry and compare all 64 axis choices with equally sized random partitions. 45–90 min. | **GATHERED.** [Source and scope](../gather/GATHER_2131.md#ideas) |
+| 2131 / 1 · I2131-3 | Two occurrence webs jointly force eight substitution alphabets if their published arrows are accepted. | Allow alphabets to be shared across webs and seek a seven-alphabet assignment or exact impossibility certificate. 45–90 min. | **GATHERED.** [Source and scope](../gather/GATHER_2131.md#ideas) |
+| 2131 / 1 · I2131-4 | Finnish consonant gradation creates near-copy differences concentrated at specific consonant alternations. | Compare actual strong and weak grade forms with length- and edit-matched ordinary inflections on practice texts. 60–90 min. | **GATHERED.** [Source and scope](../gather/GATHER_2131.md#ideas) |
+| 2131 / 1 · I2131-5 | The unused glyphs provide a margin that protects frequently used or branching labels. | Compare one-pupil neighbour degree with count and distinct successors under a common relabelling. 20–40 min. | **GATHERED.** [Source and scope](../gather/GATHER_2131.md#ideas) |
+| 2131 / 1 · I2131-6 | Physical rows follow a literal nonogram run grammar. | Fix the mapping and check the runs, gaps and width, then any column consistency. 20–45 min. | **GATHERED.** [Source and scope](../gather/GATHER_2131.md#ideas) |
+| 2131 / 1 · I2131-7 | A fixed inverse cosine transform of physical row pairs reconstructs unusually coherent rows. | Fix the transform at native widths and compare smoothness and edge alignment with common relabellings. 30–60 min. | **GATHERED.** [Source and scope](../gather/GATHER_2131.md#ideas) |
+| 2131 / 1 · I2131-8 | Conditional coding across bit planes shortens the description of held-out panels. | Use fixed probability coding with whole-family holdouts and matched common relabellings. 30–60 min. | **GATHERED.** [Source and scope](../gather/GATHER_2131.md#ideas) |
+
+
+<!-- Folded in step 2130 · notes/pending/step2132_IDEAS_ROWS.md · 1e93ab73df9038f44ed0155ba2516d24d15525acbad65d3704b72333722fe923 -->
+
+# Step 2132 · Tier 1 rows
+
+We read 71 sources on deck ciphers, cipher identification and solved puzzles, and recorded 35 information items new to the repository. Five ideas have proposed checks and cost estimates, and this gathering step produced no readable Eye text.
+
+| Step / tier | Hypothesis | Proposed check | Result |
+| --- | --- | --- | --- |
+| 2132 / 1 | An escape run of length 1–5 signals an equally long stretch of filler. | Learn one control-glyph pool on training bodies and compare restored repeated contexts with same-density skip controls on held-out bodies. | Gathered, untested. [I2132-1](../gather/GATHER_2132.md#ideas) |
+| 2132 / 1 | A plaintext-dependent four-pile deal makes the next raw deck read differ from the last. | Derive the reachable permutations for the 83-card deal and compare short return counts with matched no-double controls. | Gathered, untested. [I2132-2](../gather/GATHER_2132.md#ideas) |
+| 2132 / 1 | Repeated passages encoded at different phases share an unknown glyph-to-coordinate cube. | Infer coordinate ties by undoing the weaving in each copy, and check them on held-out copy pairs and no-copy controls. | Gathered, untested. [I2132-3](../gather/GATHER_2132.md#ideas) |
+| 2132 / 1 | A score that estimates whole masked spans can rank anonymous token sequences with sparse known letters. | Compare a bounded completion score with the existing partial score, sharing anchors and adding wrong-sequence controls. | Gathered, untested. [I2132-4](../gather/GATHER_2132.md#ideas) |
+| 2132 / 1 | A fixed diagonal step wraps at boundaries between authored row bands. | Select one shared split on five bodies and compare interior and wrap repeats on four held-out bodies. | Gathered, untested. [I2132-5](../gather/GATHER_2132.md#ideas) |
+
+
+<!-- Folded in step 2130 · notes/pending/step2133_IDEAS_ROWS.md · c7b03eed1ab131aa0f393cfaf64c58462962f0ad8dc3394edd95d686e191a888 -->
+
+# Step 2133 · Tier 1 gathering rows
+
+The Discord export, community project reports and six shared documents yielded 129 sources and 23 information items, with no verified readable Eye text. Four new proposals have predictions and rough costs for a future authorized test.
+
+| Step / tier | Hypothesis | Future check | Result |
+| --- | --- | --- | --- |
+| 2133 / 1 · I2133-1 | Two nearly equal cyclic tracks leave track membership and bounded relative drift across genuine copies. | Qualify a fixed phase-ordering procedure in known-cycle practice panels and compare with matched single-track and shuffled-clock controls. About 1–2 hours. | **GATHERED.** [Source and scope](../gather/GATHER_2133.md#ideas) |
+| 2133 / 1 · I2133-2 | Alternating 41-site read banks make odd-distance glyph returns require a word boundary. | Use returns as interval constraints on fixed crib boundaries, with matched practice messages and controls. About 45–90 minutes. | **GATHERED.** [Source and scope](../gather/GATHER_2133.md#ideas) |
+| 2133 / 1 · I2133-3 | Most letters use balanced shuffled spellings and a few special classes carry a count lead of two. | Find the minimum exceptional classes for a common alphabet of 27 under a five-alias cap. Compare with practice homophones and shuffled controls. About 1–2 hours. | **GATHERED.** [Source and scope](../gather/GATHER_2133.md#ideas) |
+| 2133 / 1 · I2133-4 | A splice at one native row boundary changes the inherited raw-glyph copy tree by one subtree reattachment. | Qualify quartet evidence on practice panels with known splices and chance collisions, then check the fixed boundary menu when authorized. About 45–90 minutes. | **GATHERED.** [Source and scope](../gather/GATHER_2133.md#ideas) |
+
+
+<!-- Folded in step 2130 · notes/pending/step2134_IDEAS_ROWS.md · 1db85287dfa771f12138a5de1fe9834195495844942fee065a6aaa1649c02bb2 -->
+
+# November 30, 2026 · Step 2134 · Lane 2
+
+I read 61 public sources and recorded 32 new facts about Finnish source texts, stepping machines, historical codebooks and puzzle ciphers. Seven ideas are described with possible checks, and no Eye text was recovered.
+
+| Tier | Idea and predicted result | Possible check and rough cost | Status |
+| --- | --- | --- | --- |
+| 1 | [I2134-1](../gather/GATHER_2134.md#ideas) Attested variants of one runosong supply shared openings and shifted exact text islands separated by whole-line edits. | Compare one indexed genre to held-out singers and same-edition and unrelated-song controls. About 2–4 hours. | UNTESTED (gathering) |
+| 1 | [I2134-2](../gather/GATHER_2134.md#ideas) A kontinkieli-like fixed companion and word reset give the same paired head and tail markers at variable separations across bodies. | Compare a fixed marker pair to equally repetitive controls on held-out bodies. About 2 hours. | UNTESTED (gathering) |
+| 1 | [I2134-3](../gather/GATHER_2134.md#ideas) A fast outer ring and inner stage holding each of three settings for five symbols give commuting maps when the inner states agree and map breaks near unmatched turns. | Compare aligned and cross-turn copies against one-ring and generic deck controls. About 3–5 hours. | UNTESTED (gathering) |
+| 1 | [I2134-4](../gather/GATHER_2134.md#ideas) One strong binary pin clock leaves a reproducible partition of residue-frequency profiles under a static glyph naming. | Compare the leading eigenvector's sign groups in held-out bodies for six fixed periods against matched controls. About 2–4 hours. | UNTESTED (gathering) |
+| 1 | [I2134-5](../gather/GATHER_2134.md#ideas) A fixed eraser glyph cancels itself and its preceding token, letting a copy map resume after a two-cell gap. | Compare held-out extension of matching contexts with fixed erasure pairs, marker-only omission and matched masks. About 2–3 hours. | UNTESTED (gathering) |
+| 1 | [I2134-6](../gather/GATHER_2134.md#ideas) A glyph is sometimes a passthrough that leaves the running deck unchanged. Selective omission retains more shifted-copy ties than omitting the whole glyph class. | Use one fixed candidate label and matched skip budgets on independent copy comparisons. About 3–4 hours. | UNTESTED (gathering) |
+| 1 | [I2134-7](../gather/GATHER_2134.md#ideas) Periodic integer offsets without wrap leave recurring phase minima and a fixed spacing between two frequent low ranks. | Compare held-out ranks across period and phase against modular and shuffled controls. About 2 hours. | UNTESTED (gathering) |
+
+
+<!-- Folded in step 2130 · notes/pending/step2135_IDEAS_ROWS.md · 4feca265de5b3922baa08999e4d8f67bed774b5a44669a60c61f4c9a386c2d78 -->
+
+# Step 2135 · Tier 1 gathering rows
+
+This pass reviewed 532 sources and recorded 28 information items, including archived wiki changes and published practice-cipher results. Four proposals have concrete predictions and rough costs, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis | Future check | Result |
+| --- | --- | --- | --- |
+| 2135 / 1 · I2135-1 | The side of the visible space at each native wrap follows the parity of the panel number within its east or west series. | Propagate the fixed space side across registered copies and compare with held-out practice and parity controls. About 25–45 minutes. | **GATHERED.** [Source and scope](../gather/GATHER_2135.md#ideas) |
+| 2135 / 1 · I2135-2 | Each unsigned wheel distance controls a fixed orientation and may flip one running direction bit. | Check the parity constraints for equal-length edges on a supplied fixed chart, using practice controls. About 45–90 minutes including implementation. | **GATHERED.** [Source and scope](../gather/GATHER_2135.md#ideas) |
+| 2135 / 1 · I2135-3 | A common-reset checksum decoder uses at most two states per residue, and merging two states forces equal successors on any shared next glyph. | Check exact two-class partition feasibility under each allowed bias, with exhaustive tiny machines as controls. About 60–120 minutes. | **GATHERED.** [Source and scope](../gather/GATHER_2135.md#ideas) |
+| 2135 / 1 · I2135-4 | Two overlapping return windows in the prefix reversal/right rotation model share a physical path for their common card and selecting ranks. | Join the exact path supports on known-key controls and compare with the separate-window baseline. About 45–90 minutes. | **GATHERED.** [Source and scope](../gather/GATHER_2135.md#ideas) |
+
+
+<!-- Folded in step 2130 · notes/pending/step2136_IDEAS_ROWS.md · 735343f27800b9e8ddb623295697858d82c4fc53a7977e5755fec0ff6ee73140 -->
+
+# November 30, 2026 · Step 2136 · Lane 2
+
+I read 35 public sources and recorded 30 new information items about classical cipher reconstruction, homophone cycling, card tricks and historical key instructions. Five ideas are recorded for later checking, and no readable Eye text appeared.
+
+| Tier | Idea and predicted result | Possible check and rough cost | Status |
+| --- | --- | --- | --- |
+| 1 | [I2136-1](../gather/GATHER_2136.md#ideas) One common plaintext pair overwrites earlier state, so an aligned copy rejoins literally or settles into one fixed map per role at the next pair. | Compare early and late pairs in copy windows with pair-feedback and persistent-deck controls. About 2–3 hours. | UNTESTED (gathering) |
+| 1 | [I2136-2](../gather/GATHER_2136.md#ideas) Copy relabellings carry strongly alternating filtered glyph pairs to strongly alternating pairs under occurrence cycling. | Learn alternation outside the windows and check score transfer against controls preserving the opening tree, counts and zero doubles. About 2–4 hours. | UNTESTED (gathering) |
+| 1 | [I2136-3](../gather/GATHER_2136.md#ideas) One of two common glyph bipartitions separates every aligned pair in a body under a prepared riffle and cut. | Infer balanced partitions on training bodies and require the same rule on held-out bodies and prepared-riffle controls. About 3–4 hours. | UNTESTED (gathering) |
+| 1 | [I2136-4](../gather/GATHER_2136.md#ideas) Five-cell blocks contain distinct labels and the fifth card's ordinal within the set equals the sum of the five ranks modulo five. | Learn one shared numbering on training frames and check the modular choice and display order on held-out frames. About 3–5 hours. | UNTESTED (gathering) |
+| 1 | [I2136-5](../gather/GATHER_2136.md#ideas) A delimiter appears chiefly where two neighbouring letter codes could be parsed as one longer code. | Compare held-out copy extension at prespecified collision contexts with noncollision, arbitrary-null and erasure controls. About 3–4 hours. | UNTESTED (gathering) |
+
+
+<!-- Folded in step 2130 · notes/pending/step2137_IDEAS_ROWS.md · 64a07c4912e636614e2752244175e34d52c4618e4922f7c82bb8a4a3b601230a -->
+
+# Step 2137 · Tier 1 gathering handoff
+
+We read 41 public sources and recorded 34 new information items about parallel passages, cipher commands, Finnish wordplay and puzzle design. Four ideas came out of the reading, and no Eye text was recovered or tested.
+
+| Tier and ID | Origin | Prediction | Later test and rough cost | Status |
+| --- | --- | --- | --- | --- |
+| Tier 1 · I2137-1 | Pozdniakov, Horley, Kober, Ventris and Thomas, F2137-1, 2, 5, 6 and 10 | In a local chart aligned by a copy map, contrasts that preserve the stem and contrasts that preserve the ending slot form independent relationships. Three supported corners constrain the sign role at a fourth. | Learn on synthetic families with supplied boundaries, then use only short contexts at copy edges. Withhold whole families and compare against a single arbitrary class partition and matched no-double templates. About 3–4 hours. | Gathered, untested. [Report](../gather/GATHER_2137.md#ideas) |
+| Tier 1 · I2137-2 | Vienna cipher instructions, historical terminology and Typex, F2137-16, 18, 19 and 21 | A boundary-only control changes a two-cell parse for exactly one four-cell unit. A map change should begin after the trigger and close at that unit's end. The same control inside a unit is literal. | Use synthetic 83-label, near-flat no-double plants. Hold out complete windows and predict where their map change closes. Compare with persistent, immediate and phase-shuffled controls. About 3 hours. | Gathered, untested. [Report](../gather/GATHER_2137.md#ideas) |
+| Tier 1 · I2137-3 | SigLA, Indus and Voynich studies, F2137-9 and 11–13 | Authored line edges have different conditional sign roles on opposite sides, and those roles transfer across copy maps where both passages cross a line edge. | Freeze a six-cell neighborhood around documented breaks. Compare transfer on held-out bodies against shifted, length-matched boundaries and a no-double control with the same opening tree. About 2 hours. | Gathered, untested. [Report](../gather/GATHER_2137.md#ideas) |
+| Tier 1 · I2137-4 | Ojansuu and Harrikari, F2137-23–25 | A fixed three-cell insertion surrounded by copies of the first short vowel produces many distinct equal-flank instances. The pattern should recur in relabelled windows under a locally repeat-preserving reader. | Compare held-out equal flanks around learned middles in mapped synthetic Finnish passages with independent-flank insertion and unmodified Finnish controls. About 2 hours. | Gathered, untested. [Report](../gather/GATHER_2137.md#ideas) |
+
+
+<!-- Folded in step 2130 · notes/pending/step2138_IDEAS_ROWS.md · d34c2ecad94cceb75b62de09f4be58392aec4a623e4d82f20be8863a26639bd5 -->
+
+# Step 2138 · Tier 1 gathering rows
+
+The pass read 121 sources and recorded nine information items, including the organizer's published West 5 construction and the participant accounts of the 2023 clue release. It proposes three untested checks and found no readable text from the nine Noita messages.
+
+| Step / tier | Hypothesis | Future check | Result |
+| --- | --- | --- | --- |
+| 2138 / 1 · I2138-1 | A single unequal input under an unordered-pair edge-card action limits the output map to order dividing two or three. | Check partial copied-passage maps for compatible chains and cycles under an independently justified single-edit alignment, with induced-edge and ordinary-swap controls. About 45–75 minutes. | **GATHERED.** [Source and scope](../gather/GATHER_2138.md#ideas) |
+| 2138 / 1 · I2138-2 | One visible marker toggles a clock two glyphs later. With per-panel phases, at most 11 glyphs may occur in both corrected phases. | Check all 83 marker choices and at most 256 relative reset phases after calibrating against marker plants, fixed-phase plants and no-double shuffles. About 30–60 minutes. | **GATHERED.** [Source and scope](../gather/GATHER_2138.md#ideas) |
+| 2138 / 1 · I2138-3 | Two reserved glyphs mark a save and a restore of variable encoder state. Each matched pair is followed by the same two-letter header. | Check complete alternating marker pairs for literal two-glyph header equality, with a toy encoder and matched rare-glyph controls. About 30–60 minutes. | **GATHERED.** [Source and scope](../gather/GATHER_2138.md#ideas) |
+
+
+<!-- Folded in step 2130 · notes/pending/step2139_IDEAS_ROWS.md · 0accf3dcc8e5af42bb6314a8b08ebafd9756c0788975d0e8cd7e57943f1e612f -->
+
+# Step 2139 · Tier 1 gathering handoff
+
+This pass read 32 public sources and recorded 31 new information items about repeated inscriptions, historical cipher rules and challenge solutions. It gathered three ideas for later review and left the Eye input unopened.
+
+| Tier and ID | Origin | Prediction | Later test and rough cost | Status |
+| --- | --- | --- | --- | --- |
+| Tier 1 · I2139-1 | Polig, Donnelly, Valério and Ferrara, F2139-3–7 | An optional physical glyph variation changes one cell in an aligned role. The same replacement recurs in an unrelated context, with the other two cell roles unchanged under an independently learned chart. | Learn the chart away from proposed replacements, withhold whole window families, and compare transfer against independent-role and arbitrary one-cell changes. About 2–3 hours. | Gathered, untested. [Report](../gather/GATHER_2139.md#ideas) |
+| Tier 1 · I2139-2 | Delastelle and the Code Book Stage 7 team, F2139-12–13 and F2139-26 | If a block operation separates and recombines three coordinate channels, selected pairings should have repeatable joint profiles and restore component equalities across the relabelled windows. | Calibrate channel pairing on synthetic controls with a frozen width menu. Hold out bodies and compare component-equality transfer with matched single-channel marginals and aligned gap controls. About 2–3 hours. | Gathered, untested. [Report](../gather/GATHER_2139.md#ideas) |
+| Tier 1 · I2139-3 | Mulcahy, F2139-25 | Under one three-class partition and one body-relative triplet phase, the next two-class triplet repeats the class missing from the previous two-class triplet. All-distinct triplets can intervene. | Freeze class size and occurrence bounds, infer the class assignment on training bodies, and check held-out bodies and compatible windows against triplet-frequency and matched no-double controls. About 1–2 hours. | Gathered, untested. [Report](../gather/GATHER_2139.md#ideas) |
+
+
+<!-- Folded in step 2130 · notes/pending/step2140_IDEAS_ROWS.md · b2524a6dffc332c26033e3b19546a7dfede7f39e27fcb1d1fdbd691ef651c943 -->
+
+# Step 2140 · Tier 1 gathering rows
+
+This pass read 242 sources, including 205 Null-H3x field reports and 22 Lab report bodies, and recorded 32 information items. It gathered three ideas for future tests, with no experiment or verified reading of the nine messages.
+
+| Step / tier | Hypothesis | Future check | Result |
+| --- | --- | --- | --- |
+| 2140 / 1 · I2140-1 | East 5 and East 4 are the two views of a designed stereogram. [Source](https://bsky.app/profile/tailor.is-grow.ing/post/3mtvo4fcxl22a) | Compare registered body patches for coherent regions at multiple horizontal disparities, masking literal copies and using planted stereo pairs and matched controls. About 45–75 minutes. | **GATHERED.** [Scope](../gather/GATHER_2140.md#ideas) |
+| 2140 / 1 · I2140-2 | The first glyph in each panel selects inverted triangles that take the eye directly above as an extra digit. [Source](https://bsky.app/profile/quiznos.bsky.social/post/3mqpccyztv22k) | Freeze the reported column readout, padding and Unicode framing. Compare whole output to same-count anchors in the same geometry. About 30–60 minutes. | **GATHERED.** [Scope](../gather/GATHER_2140.md#ideas) |
+| 2140 / 1 · I2140-3 | Two fixed observed labels both reset a growing greedy LZW dictionary. [Source basis](https://noita-research-lab.cee.wtf/evidence/files/6f03115e3dc351ce7e346519e89da4ca9ba23c967f60ac4bc91eb1a8e27c7ac4.txt) | Every repeated ordered code pair requires one of the two labels to delete a pair endpoint or separate the occurrences. Check all 3,403 label pairs with two-Clear plants and matched shuffles. About 20–40 minutes. | **GATHERED.** [Scope](../gather/GATHER_2140.md#ideas) |

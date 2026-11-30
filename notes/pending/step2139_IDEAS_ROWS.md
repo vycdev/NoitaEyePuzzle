@@ -1,9 +1,0 @@
-# Step 2139 · Tier 1 gathering handoff
-
-This pass read 32 public sources and recorded 31 new information items about repeated inscriptions, historical cipher rules and challenge solutions. It gathered three ideas for later review and left the Eye input unopened.
-
-| Tier and ID | Origin | Prediction | Later test and rough cost | Status |
-| --- | --- | --- | --- | --- |
-| Tier 1 · I2139-1 | Polig, Donnelly, Valério and Ferrara, F2139-3–7 | An optional physical glyph variation changes one cell in an aligned role. The same replacement recurs in an unrelated context, with the other two cell roles unchanged under an independently learned chart. | Learn the chart away from proposed replacements, withhold whole window families, and compare transfer against independent-role and arbitrary one-cell changes. About 2–3 hours. | Gathered, untested. [Report](../gather/GATHER_2139.md#ideas) |
-| Tier 1 · I2139-2 | Delastelle and the Code Book Stage 7 team, F2139-12–13 and F2139-26 | If a block operation separates and recombines three coordinate channels, selected pairings should have repeatable joint profiles and restore component equalities across the relabelled windows. | Calibrate channel pairing on synthetic controls with a frozen width menu. Hold out bodies and compare component-equality transfer with matched single-channel marginals and aligned gap controls. About 2–3 hours. | Gathered, untested. [Report](../gather/GATHER_2139.md#ideas) |
-| Tier 1 · I2139-3 | Mulcahy, F2139-25 | Under one three-class partition and one body-relative triplet phase, the next two-class triplet repeats the class missing from the previous two-class triplet. All-distinct triplets can intervene. | Freeze class size and occurrence bounds, infer the class assignment on training bodies, and check held-out bodies and compatible windows against triplet-frequency and matched no-double controls. About 1–2 hours. | Gathered, untested. [Report](../gather/GATHER_2139.md#ideas) |
