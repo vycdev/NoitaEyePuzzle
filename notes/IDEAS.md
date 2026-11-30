@@ -1,3 +1,21 @@
+<!-- Step 2144 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2144
+
+We read twenty-six sources about the makers, their older games and Noita's release history.
+We recorded twenty new facts, including when the developers changed the graphics and text in the orb rooms.
+An older game by Arvi Teikari shows how he used visual tricks and transformed words in puzzles.
+We gathered three new ideas for later review, folded the pending rows and made a twenty-idea reading list.
+No readable Eye text appeared, and reading the remaining Abstractica-era materials is the next gathering task.
+
+| Step / tier | Hypothesis | Future check | Result |
+| --- | --- | --- | --- |
+| 2144 / 1 · I2144-1 | A glyph lists the allowed horizontal and vertical span lengths of its outlined region. | Use a fixed native-gap rule and compare exact sets of spans and clue digits against toy regions and same-geometry shuffled clues. About 30–60 minutes. | **GATHERED.** [Scope](gather/GATHER_2144.md#ideas) |
+| 2144 / 1 · I2144-2 | First-direction classes encode rooms with fixed visit lengths, and successive visits have unequal lengths. | Check maximal class runs across panels against toy visits and class-count-matched shuffles. About 20–40 minutes. | **GATHERED.** [Scope](gather/GATHER_2144.md#ideas) |
+| 2144 / 1 · I2144-3 | Straight glyph triples on both axes follow a shared command grammar with verb-specific arguments. | Fit roles on training panels, then compare the grammar's crossings and accepted starts with single-axis and shuffled controls. About 1–2 hours. | **GATHERED.** [Scope](gather/GATHER_2144.md#ideas) |
+
+<!-- End step 2144 daily entry -->
+
 <!-- Step 2130 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2130
@@ -41648,3 +41666,14 @@ This pass read 23 public sources and recorded 29 new facts about stepping-machin
 | Tier 1 · I2141-1 | PURPLE sixes and homologs, F2141-9–12 | A small subset of glyphs shares a short clock. Credible copies preserve membership and repeat the same label arrows for the same ordered phase pair. | Train the class and phase charts away from held-out windows. Compare membership and arrow transfer against matched no-double and phase-blind class controls. About 2–3 hours. | Gathered, untested. [Report](../gather/GATHER_2141.md#ideas) |
 | Tier 1 · I2141-2 | Shulman and the ACA Morse rules, F2141-16–19 and F2141-23 | Three outer glyph roles give bounded Morse runs and consistent symbol boundaries across copied windows. Complete body reads also preserve an even inner letter count under the pair-layer variant. | Freeze a letter-only grammar with inner parity and equal-capacity comparison grammars. Check complete boundary and parity transfer in held-out bodies and copied windows. About 2–3 hours. | Gathered, untested. [Report](../gather/GATHER_2141.md#ideas) |
 | Tier 1 · I2141-3 | Tunny holds and delayed limitation, F2141-7–8 | Two projected components hold together unusually often even when the whole glyph changes. The inferred hold traces change their concordance at a consistent small lag after eligible opening forks. | Calibrate a fixed component and lag menu on synthetic packets against independent holds and a common autonomous clock. Then check held-out fork concordance if separately authorized. About 3–4 hours. | Gathered, untested. [Report](../gather/GATHER_2141.md#ideas) |
+
+# Step 2142 · Tier 1 gathering rows
+
+Read 67 sources and gathered 22 information items from Lab reports, Null-H3x guides and tools, branch changes and old local notes. Four ideas are recorded for later testing, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2142 / 1 · I2142-1 | Two local affine return windows must fit one injective glyph chart. [Lab four-segment report](https://noita-research-lab.cee.wtf/evidence/files/a9a90fd4c6ef81061d516698716af1dfd6e9e0fbbe0101879628ce9625a361ee.txt) | Join local chart candidates through one affine coordinate change before trying full panels. Check surviving keys and costs against separate windows on fresh synthetic cases. About 60–100 minutes for a small comparison. | **GATHERED.** [Scope](gather/GATHER_2142.md#ideas) |
+| 2142 / 1 · I2142-2 | Known aligned windows could represent conjugate three-strand braids under the published crossing assignment. [Lab braid report](https://noita-research-lab.cee.wtf/evidence/files/d2bdee6d75257d76cbd35b1b1afb332872f8485babc1447978354881e1d69987.txt) | Check signed crossing totals and endpoint permutation cycle types on the fixed alignments. Use direction-count matched reorderings for the cycle-type comparison. About 25–45 minutes. | **GATHERED.** [Scope](gather/GATHER_2142.md#ideas) |
+| 2142 / 1 · I2142-3 | Score progressive glyph charts with relative n-grams that cancel the panel base. [Field Guide 1](https://github.com/Null-H3x/Eyes/blob/6b35e5174e8b0efb283d30e90772e7d3dca8e070/cipher%20data/Field%20Guide%201) | Freeze a source ring and test whether a base-free score ranks planted charts above scrambled charts and transfers across panel offsets. Compare recoveries with the explicit-base objective. About 60–120 minutes on synthetics. | **GATHERED.** [Scope](gather/GATHER_2142.md#ideas) |
+| 2142 / 1 · I2142-4 | Rebase adjacent rotation on the second common glyph with a shared selector-count bound and unknown ranks. [Local second-anchor note](ADJACENT_SECOND_ANCHOR.md) | Include the omitted selector in the shared support and preserve legal first-head choices. Compare exact tiny key sets and fresh synthetic search work against first anchoring. About 45–90 minutes. | **GATHERED.** [Scope](gather/GATHER_2142.md#ideas) |
