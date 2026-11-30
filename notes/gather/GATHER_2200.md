@@ -1,0 +1,41 @@
+# Step 2200 — community search boundaries, partial checkpoint
+
+No readable Eye text appeared or was sought.  
+Azertinv's public fuzzer tracker separates a proposed shared-pattern measure from the sample text needed to support it.  
+Another contributor disputed a deck-solver encoding, but the allegation and its scope have not been independently checked.  
+Earlier reports already cover the principal Doomke, Azertinv, awpr and CyclohexAnon bodies.  
+The requested 120 minutes of reading and continuation are not yet complete.
+
+## Sources
+
+Sources were read on 2026-11-30. An issue's open state is a snapshot, not evidence that no work occurred outside the tracker.
+
+| ID | Distinct body and scope |
+| --- | --- |
+| S2200-1 | [Azertinv, fuzzer issues 2 and 3](https://github.com/Azertinv/cipher_fuzzer/issues/2), [shared-isomorph issue](https://github.com/Azertinv/cipher_fuzzer/issues/3), opened November 21, 2022. Requirements for a sample and a proposed measurement, both open when checked. The fuzzer README already has prior credit. |
+| S2200-2 | [Azertinv, fuzzer issue 15 and author reply](https://github.com/Azertinv/cipher_fuzzer/issues/15), November 25, 2022. Proposed changes to the available cipher component, including an unresolved injectivity check. |
+| S2200-3 | [EloWeld, deck-solver issue 1](https://github.com/CyclohexAnon/noita_deck_cipher_sat/issues/1), August 13, 2026. A third party alleges an encoding bug and claims a different solver route could scale. The author gives no concrete run, version pin or supporting demonstration in this issue; the comments count is zero. This does not establish a defect or a result. |
+
+## Information
+
+| ID | Passage and relevance |
+| --- | --- |
+| F2200-1 | S2200-1: “Probably need #2 fixed before trying this.” The author proposes a shared-isomorph measurement and makes the sample-text task a probable prerequisite. The sample request specifies shared starts and shared sections at different indices, with different material between; no completed experiment, number of messages or search bounds is stated. |
+| F2200-2 | S2200-2: “have to check that it doesn't encrypt 2 plain letters to 1 cipher letter”. This is an author's proposed condition for a possible multiplier, not evidence it was implemented or tested. |
+| F2200-3 | S2200-3: “silently prohibits about 96% of legitimate keys”. This is the issue author's unverified allegation concerning an 83-symbol encoding, not an accepted correction, a demonstrated Eye run or a general limit on the model. The exact affected revision is unknown. |
+
+## Ideas
+
+| ID | Origin, prediction and future comparison |
+| --- | --- |
+| — | No distinct new glyph prediction identified. A proposal to complete a fuzzer component is not itself a prediction about the published glyphs. |
+
+## Already covered
+
+The [row tally](../../results/gather_2159_20261130/EMERALD_ROWS.md) credits Doomke's 36 first-message settings to S2157-18/F2157-15. It credits the Azertinv novel-cipher README and driver to S2159-42, awpr's plots to S2159-80, and CyclohexAnon's README and small counts to S2159-82/F2159-27. [Dykoine's guidelines](GATHER_2157.md) already have S2157-12/F2157-12; his stated filtering bottleneck and shared-pad reasoning are not counted again. The [fuzzer README](../SOURCES.md) was already credited as a synthetic mechanism search. Historical commits supply titles but not evidence of completed search coverage.
+
+## Found, not read
+
+The separate [Novel Cipher explanation](https://docs.google.com/document/d/1lLrICsL__b9Asn1P4O0bRMaqWeLU7-hjxDZCxnGpTlg/edit) still returned HTTP 410. Doomke's paste page displayed no follow-up comments; [the profile](https://pastebin.com/u/Doomke) lists two other output-oriented pastes which remained closed. The pinned Discord archive starts in 2025 and cannot itself provide the requested 2021–2022 posts. The earlier public forum pages, linked prose appendices and the remaining lane 3 continuation need further reading. An unavailable route is not a claim that no other public discussion exists.
+
+This is an incomplete checkpoint, not a finished pass. [Timed receipts](../../results/gather_2200_20261130/CHECKPOINTS.md) record the intervals; none of the required 120 minutes is claimed merely because a download or idle time elapsed. No glyph calculation, solver run, claimed-answer artifact or sealed material was used.
