@@ -77,3 +77,11 @@ Kober 1948 pp. 83–85 and 92–93 were read from the public scan, and the p. 93
 ## Checkpoint 19: unfinished handoff
 
 Checkpoint time 2026-11-30 23:44:01 UTC, 25 minutes 44 seconds after the recorded start. Actual active reading was not instrumented separately from retrieval and writing and is less than this wall interval; it cannot be stated precisely or counted as the required 120 minutes. This is an incomplete checkpoint, not a finished gathering run. The user's requested minimum and remaining source reading are outstanding. The task-owned generated directory, approximately 79 MiB before cleanup, was removed after the source locators and notes were recorded; no bulk scratch was retained. No Eye input or solution-claim artifacts were opened and no experiment or comparison was conducted.
+
+## Checkpoint 20
+
+The earlier handoff did not end research. Kober pp. 97 and 100 were inspected again, but the noun-pattern and isolated-mark cautions were already covered in steps 2137 and 2139; no new item is claimed. The 23:45:30–23:45:37 UTC mixed interval includes source display, and is not credited as a precisely timed reading interval. Previous cleanup removed generated files; Kober's public copy was fetched again solely to continue the reading.
+
+## Checkpoint 21
+
+At 23:45:37 UTC the elapsed wall time since 23:18:17 was 27 minutes 20 seconds. Active reading was not separately measured and was less than this wall interval. The requested 120 minutes was not met. The re-fetched generated files were deleted after the locators and notes were recorded; no scratch inputs were retained.
