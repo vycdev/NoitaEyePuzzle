@@ -1,0 +1,93 @@
+{
+  "archived_synthetic_controls": {
+    "fa2101_glyphs": {
+      "cpu_s": 0.0007760000000001099,
+      "satisfying": "PASS",
+      "violating": "PASS"
+    },
+    "fa2101_pure": {
+      "cpu_s": 0.0011290000000001577,
+      "satisfying": "PASS",
+      "violating": "PASS"
+    },
+    "fa2101_stateless": {
+      "cpu_s": 0.0004340000000002675,
+      "satisfying": "PASS",
+      "violating": "PASS"
+    },
+    "fa2101_word_reset": {
+      "cpu_s": 0.027421000000000362,
+      "satisfying": {
+        "bodies": {
+          "A": [
+            8,
+            0,
+            2,
+            8
+          ],
+          "B": [
+            3,
+            7,
+            3,
+            4,
+            2,
+            3
+          ]
+        },
+        "branches": 201,
+        "conflicts": 2,
+        "model_constraints": 148,
+        "model_variables": 75,
+        "solver_cpu_seconds": 0.019287,
+        "status": "OPTIMAL"
+      },
+      "violating": {
+        "bodies": {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            1,
+            2
+          ]
+        },
+        "branches": 0,
+        "conflicts": 0,
+        "model_constraints": 57,
+        "model_variables": 36,
+        "solver_cpu_seconds": 0.001665,
+        "status": "INFEASIBLE"
+      }
+    }
+  },
+  "awake_s": 285.416,
+  "cpu_s": 0.11582399999999993,
+  "puzzle_hash_only": [
+    {
+      "bytes": 22756,
+      "path": "data/derived/trigrams.csv",
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    {
+      "bytes": 834847,
+      "path": "data/derived/messages.json",
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "separator_clock_zero": {
+    "first_36_fork_lengths_match": true,
+    "first_letters_all_nonspace": true,
+    "roundtrip": true,
+    "space_support": 16,
+    "status": "SAT_WITNESS",
+    "synthetic_cells": 1036
+  },
+  "separator_fixture": {
+    "bytes": 17543,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/tiesize_2034_20261128/generated/sheets/pilot/pilot-SEP16-en1.json",
+    "sha256": "fd23db470e3fdb890c8ae860a7268048fb4da82d84da5b01f77364d892f99cd1"
+  },
+  "status": "PASS",
+  "utc": "2026-11-30T00:04:25.417043+00:00"
+}
