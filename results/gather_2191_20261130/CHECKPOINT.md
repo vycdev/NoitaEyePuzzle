@@ -69,3 +69,11 @@ Read Lee–Sabnani pp. 210–212, including the checking and cross-verification 
 ## Seventeenth checkpoint, 2026-11-30 22:17:39 UTC
 
 Read Verhoeff chapter 5 pp. 102–111. The first bi-quinary construction reports all single errors and adjacent transpositions but only 5/9 twin and 2/3 jump-transposition detection; the generalization reports 8/9 for each. These claims require its numeric mapping, code and error definitions; they do not reveal an unknown Eye field. Next readable: original conference references and remaining MIT 2020 puzzle pairs, then other lane 2 leads.
+
+## Eighteenth checkpoint, 2026-11-30 22:19 UTC
+
+Read the Blue Book passage of Parker's public government history and the relevant pages of the NSA Driscoll history. They supply a comparison to the American route, whose prior Red Book experience informed expected kinds of entries; they do not disclose the requested first recognition of a message layout, and neither is the requested GYP-1 archival pages. Next readable: Parker's immediate source references, especially publicly accessible Safford records; then continue the lane 2 list.
+
+## Nineteenth checkpoint, 2026-11-30 22:19:54 UTC
+
+Read Safford's 1952 retrospective SRH-149 pp. 7 and 10–11 through the public transcription linked by the cited official histories. It gives cipher-before-code reconstruction and says no cribs or expected texts, but does not explain the initial layout recognition; earlier codebook access is described separately. The reviewer warns that this is not an official or certified complete history. Next readable: Safford-related source references and remaining MIT 2020 pairs; requested OP-20-GYP-1 pages remain a locator.

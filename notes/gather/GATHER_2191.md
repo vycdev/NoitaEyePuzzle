@@ -42,6 +42,11 @@ This is a **work-in-progress checkpoint**, not a completed gathering run. The re
 
 | S2191-18 | J. Verhoeff, [*Error Detecting Decimal Codes*](https://ir.cwi.nl/pub/13045/13045D.pdf), 1969, ch. 5, pp. 102–111. | Previously unread bi-quinary constructions and detection limits. |
 
+| S2191-19 | Frederick D. Parker, [*Pearl Harbor Revisited*](https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-gpo52783/pdf/GOVPUB-D-PURL-gpo52783.pdf), “Recovering the Blue Book”, p. 21. | Public government history cited by Rijneveld; not the requested OP-20-GYP-1 archival pages. |
+| S2191-20 | National Security Agency, [*The Neglected Giant: Agnes Meyer Driscoll*](https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-gpo73633/pdf/GOVPUB-D-PURL-gpo73633.pdf), pp. 16–18. | Later history of the American effort; describes prior code knowledge and provisional filing. |
+
+| S2191-21 | Laurance F. Safford, [*A Brief History of Communications Intelligence in the United States*, SRH-149](https://www.ibiblio.org/pha/ultra/SRH-149.html), 1952, pp. 7 and 10–11. | Public transcription of participant’s retrospective archival account; reviewer notes it is neither an official history nor certified complete or accurate. |
+
 ## Information
 
 All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies examples; this pass did not recalculate them.
@@ -85,13 +90,18 @@ All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies e
 
 | F2191-23 | S2191-18 pp. 102, 104–105, 109–110: “without regard for the jump errors”. | Verhoeff says his first bi-quinary code detects all single-digit errors and adjacent transpositions, but reports twin and jump-transposition detection rates of 5/9 and 2/3. His generalized construction reports 8/9 for each. Those are different error classes and constructions; the guarantee depends on the specified numeric mapping and check equations. |
 
+| F2191-24 | S2191-19 p. 21: “never used without a cipher”. | Parker says the cipher layer had to be removed before the Blue code could be reconstructed and attributes the 1933 U.S. recovery to Safford, Dyer and Driscoll. His source quotes Safford on lack of cribs or translations; it does not describe the first layout inference in enough detail to compare it with the Dutch one. |
+| F2191-25 | S2191-20 pp. 16–18: “suspected meanings in a card file”. | The NSA history says the American team knew what kinds of entries to expect from the earlier Red Book, broke superencipherment first, and recorded provisional meanings. It describes mixed alphabetic segments retrospectively, without documenting a first unknown-field discovery. This prior knowledge does not by itself contradict Safford’s narrower crib claim. |
+
+| F2191-26 | S2191-21 pp. 10–11: “the cipher first had to be stripped off”. | Safford presents cipher removal before codebook reconstruction and says there were no cribs or expected texts for that effort. His retrospective does not identify the observations that first exposed its layout. On p. 7 he separately describes access to an earlier codebook, so the no-crib claim must not be generalized to mean no prior code knowledge. |
+
 ## Ideas
 
 No distinct idea admitted at this checkpoint. The historical paths require a justified common transform, related messages and independent anchors; none follows solely from a repeated Eye opening. Existing framing and alignment proposals are listed below.
 
 ## Already covered
 
-[Step 2160](GATHER_2160.md) covers JN-25 additive reuse and alignment, relays and contextual clues; [step 2166](GATHER_2166.md) covers synchronization and framing; [step 2181](GATHER_2181.md) covers Popham and Marryat port roles; [step 2188](GATHER_2188.md) covers supplied identifier fields and checks. [Eye facts](../EYE_FACTS.md#existing-record-collected-before-the-new-eye-measurements) facts 3 and 7 describe observed opening branches and conditional source equalities, and fact 21 limits jointly literal copies. Fact 116 is a scoped previous frame-indicator screen. The [developer record](../DEV_STATEMENTS.md#verified-recorded-statements) confirms a message, not a field layout. The existing IDEAS and research-map entries are records of models and prior screens, not authentication of this historical system in the Eyes.
+[Step 2151](GATHER_2151.md) F2151-16 and I2151-5 already cover length-dependent column cuts and inferred breaks; [step 2160](GATHER_2160.md) covers JN-25 additive reuse and alignment, relays and contextual clues; [step 2166](GATHER_2166.md) covers synchronization and framing; [step 2181](GATHER_2181.md) covers Popham and Marryat port roles; [step 2188](GATHER_2188.md) covers supplied identifier fields and checks. [Eye facts](../EYE_FACTS.md#existing-record-collected-before-the-new-eye-measurements) facts 3 and 7 describe observed opening branches and conditional source equalities, and fact 21 limits jointly literal copies. Fact 116 is a scoped previous frame-indicator screen. The [developer record](../DEV_STATEMENTS.md#verified-recorded-statements) confirms a message, not a field layout. The existing IDEAS and research-map entries are records of models and prior screens, not authentication of this historical system in the Eyes.
 
 ## Found, not read
 
