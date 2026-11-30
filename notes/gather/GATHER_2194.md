@@ -20,7 +20,6 @@ Each body below was read on November 30, 2026 UTC. Game-data sources are an inde
 | S2194-4 | [Burning Garbage Bins](https://niilotakalainen.bandcamp.com/track/burning-garbage-bins), track page: credits and album affiliation. |
 | S2194-5 | [Pyramidista kuuluu kummia](https://niilotakalainen.bandcamp.com/track/out-take-i-pyramidista-kuuluu-kummia), track page: credits and album affiliation. |
 | S2194-6 | [Torni](https://niilotakalainen.bandcamp.com/track/out-take-iv-torni), track page: title, credits and album affiliation. |
-| S2194-7 | [June 23, 2020 scene list][jscenes], machine placement lines and surroundings. |
 | S2194-8 | [June base machine][jbase], particle, callback and audio components. |
 | S2194-9 | [June machine 00 entity][j00xml], complete definition. |
 | S2194-10 | [June machine 00 kick][j00], complete script. |
@@ -29,7 +28,6 @@ Each body below was read on November 30, 2026 UTC. Game-data sources are an inde
 | S2194-13 | [June machine 03 kick][j03], complete script. |
 | S2194-14 | [June audio-dead callback][jdead], complete script. |
 | S2194-15 | [June reset callback][jreset], complete script. |
-| S2194-16 | [February 3, 2021 scene list][fscenes], machine placements and surroundings; these placements already have credit in GATHER_2156. |
 | S2194-17 | [February base machine][fbase], particle, callback and audio components. |
 | S2194-18 | [February machine 00 entity][f00xml], complete definition. |
 | S2194-19 | [February machine 01 entity][f01xml], complete definition. |
@@ -42,10 +40,11 @@ Each body below was read on November 30, 2026 UTC. Game-data sources are an inde
 | S2194-26 | [February audio-dead callback][fdead], complete script. |
 | S2194-27 | [February reset callback][freset], complete script. |
 | S2194-28 | [February animal effects][fanimal], complete script. |
-| S2194-29 | Nolla [release notes archive](https://noitagame.com/release_notes/), October 19 and 29 and November 24, 2020 entries on sound and machines. |
+| S2194-29 | Nolla [release notes archive](https://noitagame.com/release_notes/), October 19 and 29, 2020 entries on sound. |
 | S2194-30 | Same release-notes archive, March 30, 2021 entries on audio, teleporters and redacted secrets. |
-| S2194-31 | Same release-notes archive, April 8, 2024 entries on audio, music and modding. The April 30 combined text repeats these entries and is not separate credit. |
+| S2194-31 | Same release-notes archive, April 8, 2024 modding passage on audio; general and bug-fix portions of the same update already have credit in GATHER_2173 and GATHER_2192. The April 30 combined text repeats these entries and is not separate credit. |
 | S2194-33 | [Cumulative beta notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/8b8a87508508b1e6b42bb0f1b7417359dcfeae96/NOITA_BUILDS_RELEASE_NOTES/8914002450628658655/_release_notes.txt), December 2020 to March 2021: audio and surrounding entries. |
+| S2194-45 | [Grimrock ambient-track production excerpt](https://indie.rpgwatch.com/games/legend-of-grimrock-477/news.html), July 19, 2012 publisher date: reproduced maker excerpt; the original linked article could not be opened. |
 | S2194-41 | [Kick the Cart!](https://niilotakalainen.bandcamp.com/track/kick-the-cart), track page: album affiliation and credits. |
 | S2194-42 | [The Walls Want Your Attention](https://niilotakalainen.bandcamp.com/track/the-walls-want-your-attention), track page: album affiliation and credits. |
 | S2194-43 | [Kolmisilmä](https://niilotakalainen.bandcamp.com/track/kolmisilma), track page: album affiliation and credits. |
@@ -64,10 +63,10 @@ Each body below was read on November 30, 2026 UTC. Game-data sources are an inde
 | --- | --- | --- |
 | F2194-1 | S2194-1–2, 2026-11-30: “mixed and reimagined for standalone listening.” | The artists describe 23 and 20 tracks respectively from a dynamic score. Volume 2 names Snowy Depths and Hiisi Base; volume 3 names Underground Jungle, the Vault and Temple of the Arts. These are album-level descriptions, not specific track-to-location mappings. |
 | F2194-2 | S2194-3–6 and S2194-41–43, 2026-11-30: “from Noita Official Soundtrack vol. 2” and “from Noita Official Soundtrack vol. 3”. | The sampled separate track pages supply names and album affiliations, not further placement or implementation explanations in the returned bodies. A title alone does not establish a location. |
-| F2194-3 | S2194-7–15, 2026-11-30: `GameEntityPlaySound( entity, "00" )` and `if src == -1 then`. | The June 00 entity binds a kick script. Each of four inspected June scripts selects a corresponding 00–03 event if the latest source is −1, enables components tagged `fx`, and adds `fish_attractor`. The base identifies `music/ancient_tracks` and `music.snd`. The other three June entity definitions bind their correspondingly numbered scripts (S2194-35–37). Event labels alone do not identify audible recordings. |
-| F2194-4 | S2194-16–28, 2026-11-30: `GameAddFlagRun( "musicmachine1" )` and `script_kick`. | In the February sample, four entity definitions bind their respective scripts; each corresponding kick script adds a numbered run flag as well as the sound request. The base now names `music.bank`. The June kick scripts sampled above contain no such flag call. This is a comparison of these two dated snapshots, not proof of the first change date or ultimate flag use. |
+| F2194-3 | S2194-8–15 and S2194-35–37, 2026-11-30: `GameEntityPlaySound( entity, "00" )` and `if src == -1 then`. | The June 00 entity binds a kick script. Each of four inspected June scripts selects a corresponding 00–03 event if the latest source is −1, enables components tagged `fx`, and adds `fish_attractor`. The base identifies `music/ancient_tracks` and `music.snd`. The other three June entity definitions bind their correspondingly numbered scripts (S2194-35–37). Event labels alone do not identify audible recordings. |
+| F2194-4 | S2194-17–28, 2026-11-30: `GameAddFlagRun( "musicmachine1" )` and `script_kick`. | In the February sample, four entity definitions bind their respective scripts; each corresponding kick script adds a numbered run flag as well as the sound request. The base now names `music.bank`. The June kick scripts sampled above contain no such flag call. This is a comparison of these two dated snapshots, not proof of the first change date or ultimate flag use. |
 | F2194-5 | S2194-26–28, 2026-11-30: `EntityRemoveTag( entity, "fish_attractor" )` and `"helpless_animal"`. | The audio-dead callback and startup reset disable tagged effects and remove the attraction tag. A separately enabled periodic script searches for nearby tagged animals, excludes those with a fish AI component, and probabilistically creates particle effects or requests a `confused` sound. This describes script behavior; no player-facing purpose or audio content is established. |
-| F2194-6 | S2194-29, 2026-11-30: “Music machines have more health”. | The November 24 notes say copies were added in certain locations to reduce loss and health increased to make accidental detonation harder. These are a documented player-facing preservation rationale, not a reason to infer any specific machine's soundtrack title. |
+| F2194-6 | [S2173-4](GATHER_2173.md#sources), 2026-11-30: “Music machines have more health”. | The November 24 notes say copies were added in certain locations to reduce loss and health increased to make accidental detonation harder. These are a documented player-facing preservation rationale, not a reason to infer any specific machine's soundtrack title. |
 | F2194-7 | S2194-30, 2026-11-30: “Some disabled teleporters started playing audio after loading game”. | The March 2021 notes list a defect involving a transition object. The same release redacts its secrets, so it does not identify a hidden cue or relate the teleporter to one. |
 | F2194-8 | S2194-31, 2026-11-30: `audio_music_trigger_without_danger` and “Used in watercave.” | The 2024 notes identify a biome property and one use. They separately mention unnamed side-area music and a final boss blocking miniboss music. The notes do not prove the engine's full trigger condition, identify the music, or tie these entries together. |
 | F2194-9 | S2194-32, 2026-11-30: “a small teaser of the battle music”. | The reproduced 2017 Druidstone developer update credits music to Scoring Helsinki and describes a work-in-progress battle-music teaser. It concerns a different game and does not establish a Noita cue or any Eye connection. |
@@ -78,6 +77,9 @@ Each body below was read on November 30, 2026 UTC. Game-data sources are an inde
 
 | F2194-12 | S2194-40, 2026-11-30: Pekka describes an “intense project”. | The band member recalls the soundtrack work in a 2022 retrospective, alongside a return to making an album. The interview does not identify a location, implementation or Eye clue. |
 
+
+| F2194-14 | S2194-45, 2026-11-30: “one good looping ambient soundscape”. | The reproduced account says an existing Kaarlonen soundscape was reused for Grimrock and an unnamed first-person author made further tracks under budget constraints. This excerpt does not establish a Noita cue or identify the speaker; the original body remains unavailable. |
+
 ## Ideas
 
 | ID | Origin | Prediction about glyphs | Future test and cost |
@@ -86,11 +88,11 @@ Each body below was read on November 30, 2026 UTC. Game-data sources are an inde
 
 ## Already covered
 
-The soundtrack volume 1 and sampled documentary part 1 have prior credit in [GATHER_2164](GATHER_2164.md); February scene placements in [GATHER_2156](GATHER_2156.md); music books in [GATHER_2161](GATHER_2161.md); and the New Game Plus progress cue in [GATHER_2192](GATHER_2192.md). The December 17 unnamed secret audio and December 21 search items are already credited in [GATHER_2156](GATHER_2156.md). These do not identify an Eye-specific cue.
+The June 23 music-machine placements were already recorded in [GATHER_2150](GATHER_2150.md); the February placements are in GATHER_2156. The November 24 machine-protection passage appears in a previously credited release-notes section ([S2173-4](GATHER_2173.md#sources)); F2194-6 records its newly noticed content without claiming a new source. The Hapatus homepage was already read in [GATHER_2176](GATHER_2176.md), including the biography and projects; its music section gives no named Noita cue. The Assembly programme description duplicates the already credited [2014 talk](GATHER_2164.md); no captions after 17:30 were obtained in this pass. The soundtrack volume 1 and sampled documentary part 1 have prior credit in [GATHER_2164](GATHER_2164.md); February scene placements in [GATHER_2156](GATHER_2156.md); music books in [GATHER_2161](GATHER_2161.md); and the New Game Plus progress cue in [GATHER_2192](GATHER_2192.md). The December 17 unnamed secret audio and December 21 search items are already credited in [GATHER_2156](GATHER_2156.md). These do not identify an Eye-specific cue.
 
 ## Found, not read
 
-[You Have Angered the Gods](https://niilotakalainen.bandcamp.com/track/you-have-angered-the-gods) track page returned a reader cache miss. [Documentary part 2](https://www.youtube.com/watch?v=88-ecdOAvs8): its public player response offered no caption track, though the description and credits were accessible. No spoken content was read. The Grimrock II primary scripting reference returned 403; its community-posted copy is S2194-39. The `music_machine_00_kick.lua` reference in both base entities returned 404 for the February snapshot; this limits a full account of kick handling. The earlier museum transcript through 23:24 and later machine-draft transcript are credited in GATHER_2150 and GATHER_2164. The remaining named maker routes and track pages remain to be read.
+[Original Grimrock ambient-track article](https://www.grimrock.net/2012/07/18/making-of-grimrock-ambient-tracks/) returned a reader cache miss; only the separately credited excerpt was read. [You Have Angered the Gods](https://niilotakalainen.bandcamp.com/track/you-have-angered-the-gods) track page returned a reader cache miss. [Documentary part 2](https://www.youtube.com/watch?v=88-ecdOAvs8): its public player response offered no caption track, though the description and credits were accessible. No spoken content was read. The Grimrock II primary scripting reference returned 403; its community-posted copy is S2194-39. The `music_machine_00_kick.lua` reference in both base entities returned 404 for the February snapshot; this limits a full account of kick handling. The earlier museum transcript through 23:24 and later machine-draft transcript are credited in GATHER_2150 and GATHER_2164. The remaining named maker routes and track pages remain to be read.
 
 ## Reading and limits
 

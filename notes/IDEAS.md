@@ -22,7 +22,7 @@ No readable Eye text appeared.
 
 | Step / tier | Hypothesis or approach | Future check | Result |
 | --- | --- | --- | --- |
-| 2194 / 1 | Gather maker evidence for sound cues at locations, transitions and optional discoveries. | Continue the isolated timed reading and the remaining track, maker and curator sources. | **INTERIM CHECKPOINT.** 43 bodies or dated body sections, 12 information items, zero ideas; 50 seconds of separately timed reading. [Report](gather/GATHER_2194.md) |
+| 2194 / 1 | Gather maker evidence for sound cues at locations, transitions and optional discoveries. | Continue the isolated timed reading and the remaining track, maker and curator sources. | **INTERIM CHECKPOINT.** 42 bodies or dated body sections, 13 information items, zero ideas; 56 seconds of separately timed reading. [Report](gather/GATHER_2194.md) |
 
 <!-- End step 2194 daily entry -->
 
