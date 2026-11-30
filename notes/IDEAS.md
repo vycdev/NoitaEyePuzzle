@@ -1,3 +1,19 @@
+<!-- Step 2171 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2171
+
+We started reading the makers' accounts of dungeon puzzles and their earlier games.
+A Grimrock manual says players can find spell instructions on scrolls or discover some by experimenting.
+A developer excerpt describes the runes as having an underlying logic that players could understand.
+Druidstone's developers explained why they moved toward handmade levels, but the requested reading remains incomplete.
+No readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2171 / 1 | Read maker accounts of dungeon clues and how players learn their rules. | Continue the Grimrock and Druidstone primary sources and remaining lane 1 routes, and complete the required reading period. | **INCOMPLETE CHECKPOINT.** Seven source bodies, four information items, no ideas. [Report](gather/GATHER_2171.md) |
+
+<!-- End step 2171 daily entry -->
+
 <!-- Step 2169 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2169
