@@ -15153,6 +15153,49 @@
           "path": "results/twomoverdiag_2111_20261130/CX2111_V1_SHA256.json"
         }
       ]
+    },
+    {
+      "id": "cribchain-2123-opening",
+      "parent": "twomoverdiag-2111-baseline",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Opening crib as a space-move proposer for deck repair",
+      "entryCondition": "Six opened synthetic one-mover Separator twins with 30 known cells per body and unit advance.",
+      "rule": "Require five supplied-move reads from a 24-card scramble with exact naming. Start the chain only if at least four true sizes have 2,000 or fewer proved candidate moves.",
+      "observed": "Baseline 5/6 with supplied move and 5/6 exact names. The proved true-size shortlist met the 2,000-move cutoff on 4/6. Branch A. Pilot fail at 3/6 opened and 2/4 fresh.",
+      "description": "Tier 1 step 2123 on November 30, 2026.",
+      "limits": "One-mover synthetic Separator decks, unit advance, 30 cells per body. Slot numbers are relative to space. Capped searches leave candidate counts or individual slot assignments unresolved.",
+      "next": "Share learned opening constraints across move sizes and measure true-move recall on fresh 30-cell practice sheets within 2,400 CPU seconds.",
+      "evidence": [
+        {
+          "label": "Report",
+          "path": "notes/CRIBCHAIN_20261130.md"
+        },
+        {
+          "label": "True-move baseline",
+          "path": "results/cribchain_2123_20261130/STAGE0.json"
+        },
+        {
+          "label": "Tracked result",
+          "path": "results/cribchain_2123_20261130/TRACKED_ROW.json"
+        },
+        {
+          "label": "Opening census",
+          "path": "results/cribchain_2123_20261130/STAGE1.json"
+        },
+        {
+          "label": "Preregistered branch",
+          "path": "results/cribchain_2123_20261130/PREREG.json"
+        },
+        {
+          "label": "Repair-chain pilot",
+          "path": "results/cribchain_2123_20261130/STAGE2.json"
+        },
+        {
+          "label": "W4 budget continuation",
+          "path": "results/cribchain_2123_20261130/W4_BUDGET.json"
+        }
+      ]
     }
   ],
   "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion. The owner explicitly requested the October28 round2 family-discrimination entry; this is a conditional predictive screen with recorded power/control limits, not a Tier2 promotion. The owner explicitly requested the October 28 marathon 5 matched-null/groupoid entry; it records retrospective screens and positional identities, not a Tier2 promotion. The owner requested the October 28 selection-matched family follow-up; its existing detector node now records independent-null diagnostics, the finite disjoint-source obstruction and descriptive P2 comparisons.",

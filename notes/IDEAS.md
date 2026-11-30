@@ -1,3 +1,23 @@
+<!-- Step 2123 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2123
+
+We asked whether the first thirty known cells of each practice message pin down the card move used for spaces.
+With the move supplied, 5 of six practice sheets were restored and named exactly.
+The openings alone gave a proved short list on 4 of the six practice sheets.
+The repair chain read 3 opened practice sheets and 2 of four new sheets.
+The pilot missed its target, so the next sealed test stayed closed.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2123 / 1 | Thirty known opening cells per body narrow the space move enough to start whole-sheet card repair. | Check repair with the true move, then count distinct legal moves and forced cards at each size from 8 to 16. | **PILOT FAIL.** Baseline 5/6 with supplied move and 5/6 exact names. The proved true-size shortlist met the 2,000-move cutoff on 4/6. Branch A. Pilot fail at 3/6 opened and 2/4 fresh. [Report](CRIBCHAIN_20261130.md) |
+
+| Date | Step | Reader | Setting | Cells per body | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2123 | cc2123 opening census + br2061-v1 + co2012 naming | Unit-advance one-mover Separator, sizes 8–16 | 30 | Baseline 5/6 with supplied move and 5/6 exact names. The proved true-size shortlist met the 2,000-move cutoff on 4/6. Branch A. Pilot fail at 3/6 opened and 2/4 fresh. | 600 CPU seconds per supplied-move case, 60 for the naming bridge, up to one hour awake for the two-worker census. Pilot 2,400 CPU seconds per sheet. [Tracked row](../results/cribchain_2123_20261130/TRACKED_ROW.json) |
+
+<!-- End step 2123 daily entry -->
+
 <!-- Step 2111 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2111
@@ -41331,3 +41351,91 @@ The new test compared cards that appeared at different times in two messages and
 | Idea | Expected observation | Test | Result |
 | --- | --- | --- | --- |
 | 2120 / 1 · Unequal-clock returns | An inherited deck depletes neighboring-phase returns and enriches same-reader returns after one complete turn | Freeze the full-suffix score, repair the branch-local draw to inherit its own realized prefixes, set each size’s cutoff on separate nulls, and run the bilingual pilot | **UNCLEAR.** Sizes 8 and 12 met both AUC bars. The branch-local and shuffle checks failed. Eyes gated and 1a(iii) closed at Eye size. [Report](SHAREDRETURN_20261130.md) |
+
+
+<!-- Folded in step 2123 · notes/pending/step2121_IDEAS_ROWS.md · 28f608aff9a8b92ae2373a97fb704de3d634c87d8a16d36d38f8d6c21f458ada -->
+
+# Step 2121 · Tier 1 rows
+
+The frozen reader recovered both Finnish practice sheets exactly and ran out of time on both English sheets, so the shared-deck baseline fell short of the three reads required. The separate-deck sheets and shortened cribs stayed untested, leaving the meaning of an Eye crib screen unresolved.
+
+| Date | Step | Solver | Family and setting | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2121 | Frozen P37 reader | Paired shared and branch-local Separator decks at Eye geometry, sizes 10/14/15/8 | 30 cells per body, equality pattern and spaces | Shared baseline 2/4. FI1 and FI2 each 1,027/1,027 with legal nine-body replay. EN1 and EN2 capped. Branch-local and cut-crib runs gated. | 2,400 reader CPU s/sheet, two workers, 7,900.27 measured CPU s overall |
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 2121 / 1 · Separate decks under the true opening crib | The frozen P37 reader reads three shared-deck controls and checked outcomes on their twins distinguish sensitivity to separate decks | Fresh bilingual paired plants, sealed shared-deck baseline, then a conditional frozen reader and LRAT proof arm | **UNCLEAR.** The baseline stopped the comparison at 2/4. All eight known-key sheets passed round trip with zero doubles. [Report](BRANCHCRIB_20261130.md) |
+
+
+<!-- Folded in step 2123 · notes/pending/step2122_IDEAS_ROWS.md · 572a3576c6931f06cffe4fbcf7454555d9433ef3e9a34d199833e0f69beb444a -->
+
+# Step 2122 · Tier 1 rows
+
+Both old English sheets became readable when the solver received the right move size and had enough time in one try. The revised schedule read two of four new English sheets and the Finnish sheet, so the next sealed test stayed closed even though all four controls were ruled out.
+
+| Date | Step | Solver | Family and setting | Known cells per body | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-30 | 2122 | cs2122-v1 | Separator, move size 8–16 withheld | 30 | Fresh English 2/4 exact, Finnish 1/1 exact, fresh and opened controls 36/36 sizes keyless with checked proofs. P38 gated. | 2,400 CPU s per sheet, two workers, 7,607.59 CPU s in the fresh pilot. [Tracked row](../results/englishcrib_2122_20261130/TRACKED_ROW.json) |
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | ---: | --- | --- | --- |
+| 2122 / 1 · Supplied move size | 1 | A longer uninterrupted reader visit can recover the two opened English sheets. | Run the frozen reader at each true size for up to 1,200 CPU s and profile the proof formula. | **SUPPORTED on both development sheets.** Exact at 434.73 and 266.63 CPU s. Initial builds finished in 7.14–7.66 CPU s on EN2. Later refinement rounds and a native CPU accounting error explain its proof caps. [Report](ENGLISHCRIB_20261130.md) |
+| 2122 / 2 · Proof-first reader | 1 | Checked proof slices can focus longer reader visits on the sizes most likely to read, with the size withheld. | Freeze 95 CPU s per proof size and up to 480 CPU s per reader visit before drawing five plants and a tree-preserving shuffle. | **PILOT FAIL.** Both English misses received a 480-second true-size visit. Two English and one Finnish sheet read exactly. All four controls had nine verified proofs. P38 and Eye pricing remained gated. [Report](ENGLISHCRIB_20261130.md) |
+
+
+<!-- Folded in step 2123 · notes/pending/step2124_IDEAS_ROWS.md · 1552d0675da5c499055872dc50ed693b12da78efce17c26b0764e7c66ea074cc -->
+
+# Step 2124 · Tier 1 rows
+
+The frozen range checker rejected all 23 bank cribs on every plant and every control using only the opening glyphs. The pilot therefore could not tell Separator ciphertext from the matched shuffles, and the Eye file stayed closed.
+
+| Date | Step | Solver | Family and setting | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2124 | tg2103-v1 range tier | Separator with one space move of size 8–16, paired opening-preserving shuffles, W4 and two report-only branch-local sheets | 30 cells per body, equality pattern and spaces | **FAIL.** R=1.00 on 4/4 plants, 5/5 controls and 2/2 report-only sheets. All 253 bank refutations came from the opening constraints. All 4 true cribs survived at the cap. Eye screen gated off. Survivor count and full-bank price unmeasured. | 30 CPU s per call, two workers, 897.68 measured experiment CPU s |
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 2124 / 1 · Range-check the Eye openings | Bank cribs are refuted substantially more often on Separator plants than on glyph shuffles sharing the openings | Same 23 cribs on four plants, four matched shuffles, opened W4 and two report-only sheets, followed by a conditional Eye comparison | **NOTHING.** Median gap 0.00 and all 92 paired bank decisions agreed. The range check filtered these openings without distinguishing their suffixes. [Report](RANGECHECK_20261130.md) |
+
+
+<!-- Folded in step 2123 · notes/pending/step2125_IDEAS_ROWS.md · f0ada48c7882ab0d2a996625ad2ca9a6fe2fe91e07460d710adcc6bad2bc43a2 -->
+
+# Step 2125 · Tier 1 rows
+
+The range checker ruled out all 8,240 recorded Eye openings under the one-space-mover model at sizes 8–16. Both openings planted on practice sheets survived, all 400 wrong practice guesses were rejected, and no Eye text was read.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2125 / 1 | At least one recorded opening may survive the frozen one-space-mover range check on the Eye messages. | Screen the whole 8,240-pattern bank in frozen random order, after two exact bank-planted controls, with first glyph stripped and published order. | **NOTHING.** Eye 8,240/8,240 refuted, zero survivors. Practice 2/2 exact bank plants survived the cap and 400/400 wrong cribs refuted. The recorded bank is excluded within the tested model. [Report](EYEBANK_20261130.md) |
+
+| Date | Step | Solver | Setting | Cells per body | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-30 | 2125 | tg2103-v1 range tier | One space mover, sizes 8–16, published order, first glyph stripped | 30 | Full bank refuted, including 8,234 opening contradictions and six SAT refutations. No capped Eye cribs or reader calls. | 30 CPU s per crib, two workers, 51.86 worker CPU s for Eye and 82.19 for practice. [Eye checkpoint](../results/eyebank_2125_20261130/EYE_CHECKPOINT.json) |
+
+
+<!-- Folded in step 2123 · notes/pending/step2126_IDEAS_ROWS.md · be39c984f3f345296d7778871244f69d8fac910a1ebd50899931f79645979fa3 -->
+
+# Step 2126 · Tier 1 rows
+
+The partial range checker ruled out 7.5% of wrong 15-clock opening guesses on the median practice sheet, below the 90% gate. The search and random controls stayed closed, so the run produced no Eye shortlist or readable text.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2126 / 1 | The frozen range tier prunes enough partial bank-free openings to make exhaustive space-first search practical. | Extend the range checker to partial spaces and letter equalities, verify it exhaustively on 16 toys, then compare the true path against up to 40 one-edit neighbors at six depths on four fresh practice sheets. | **NOTHING.** At 15 clocks the four sheets refuted 1/40, 2/40, 5/40 and 4/40. Zero sheets met 90%. All 24 true probes capped and their separate key replays passed. Enumeration and Eye stages stayed gated. [Report](OPENTREE_20261130.md) |
+
+| Date | Step | Solver | Setting | Cells per body | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2126 | ot2126-v1 | Separator16 with size withheld, published fork tree, partial space and equality assignments | 5–30 | 80 refutations and 822 caps in 902 calls. Before glyph checks, word lengths 1–20 allow about 1.43×10³³ space placements at 30 clocks. [Pilot](../results/opentree_2126_20261130/STAGE1.json) | One cooperative CPU second per check, one worker, 940.04 measured checker CPU seconds. |
+
+
+<!-- Folded in step 2123 · notes/pending/step2128_IDEAS_ROWS.md · a7a3155ab07c11dc1531aa3d9aa54a82a2af78956a341e1972bd52bf0c505c70 -->
+
+# Step 2128 · Tier 1 rows
+
+The range checker ruled out all 8,240 recorded Eye openings at reshuffle sizes 4–7 and 17–24 after both exact practice openings survived and all 400 wrong guesses were rejected. The inside-frame screen remained gated because the recorded openings share a first token and the published first glyphs are all distinct, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2128 / 1 | A recorded opening might survive with a smaller or larger space reshuffle. | Run the frozen range checker at sizes 4–7 and 17–24 after exact bank plants at sizes 5 and 20. | **NOTHING.** Both true cribs capped, 400/400 wrong cribs refuted, and 8,240/8,240 Eye cribs refuted in 102.10 worker CPU seconds. Fact 189. [Report](BANKVARIANT_20261130.md) |
+| 2128 / 1 | A recorded opening might fit when its first token is aligned to the first published glyph. | Verify the inside-frame range checker on synthetic sheets and try the unchanged bank at clock zero in published fork geometry. | **NOTHING for this bank.** All 8,240 entries share their first token across bodies. The inside geometry requires nine distinct initials, so neither exact plant was eligible and no Eye calls ran for this variant. Both synthetic cribs incorporating the distinct initials survived at the cap. [Controls](../results/bankvariant_2128_20261130/STAGE1_V2.json) |
