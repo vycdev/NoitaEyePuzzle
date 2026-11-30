@@ -1,3 +1,19 @@
+<!-- Step 2169 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2169
+
+We checked an early wiki capture and an official game update for the history of the ordinary runes.
+The wiki capture describes a different set of writing and does not provide an ordinary rune chart.
+The makers reported a spelling correction without naming the item it affected.
+The first evidence for the ordinary letter Q and the required reading period remain incomplete.
+No readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2169 / 1 | Trace the first ordinary rune key and maker changes through dated sources. | Complete the required reading window and find a dated example linking the ordinary Q sign to a known Q. | **INCOMPLETE CHECKPOINT.** Two new sources, one information item, no ideas. [Report](gather/GATHER_2169.md) |
+
+<!-- End step 2169 daily entry -->
+
 <!-- Step 2168 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2168
