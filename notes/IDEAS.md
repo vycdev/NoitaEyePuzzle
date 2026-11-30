@@ -1,3 +1,43 @@
+<!-- Step 2161 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2161
+
+We spent at least 63 minutes reading and checking 38 sources, and recorded 28 findings about how the makers hid writing.
+We reviewed 64 forum replies, including one in which the developer explains why spells with ordinary programming names were renamed in the game.
+Early rune readers combined inscriptions, and later accounts explain that an Emerald Tablet displays the same words in English when the player waits.
+The creator of Grey Room confirmed that a decoration is a digit, and players documented a reflected instruction in the Meditation Chamber.
+The press records still give no exact build identifier or Eye-panel sighting, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2161 / 1 | Read the remaining developer replies, the makers' other codes, early Noita rune and music solutions, and October 14 press accounts. | Follow the dated comments behind the September 30, 2019 rune chart for the first evidenced Q and the first confirmed complete alphabet. About 30–45 minutes. | **GATHERED.** 38 sources, 28 information items, 2 ideas and 64 forum replies. No readable Eye text. [Report](gather/GATHER_2161.md) |
+| 2161 / 1 · I2161-1 | A second written display could give players a reference for a fixed Eye reading chart, as an Emerald Tablet does for ordinary runes. | Locate a documented pair of the same inscription in two scripts. About 45–60 minutes. If found, a later authorized check of repeated positions would take another 45–75 minutes. | **GATHERED.** Untested and conditional on an independent pair. [Scope](gather/GATHER_2161.md#ideas) |
+| 2161 / 1 · I2161-2 | A documented pair of views of the same inscription could fix a single reflection of Eye position and pupil direction, as in the account of the Meditation Chamber. | Seek a same-object pair and independent orientation record. About 30–45 minutes. With both, allow another 30–45 minutes for an authorized comparison against wrong views. | **GATHERED.** Untested and conditional on finding both records. [Scope](gather/GATHER_2161.md#ideas) |
+
+<!-- End step 2161 daily entry -->
+
+<!-- Step 2159 · Tier 1 gathering rows -->
+
+Read 82 sources and recorded 28 information items, including Fryke's three musical mappings, two releases of the Eye Inspector, and a recovered November 2020 caption whose picture is missing. Five testable ideas are ready for a later step, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2159 / 1 · I2159-1 | Some equality constraints and fixed-top contradictions depend on the version of the isomorph catalogue and which columns are linked. [Macuyiko's analysis](https://github.com/Macuyiko/noita-eyes/blob/88180e43277bcae56584691d12b0cb4a3a121313/some_witnesses/FORMAL.md#L129-L157) | Match exact panel windows across 50/5, 100/3 and the constructive policy. Check whole-core and repeat-anchor links against the same common-top constraint. About 45–75 minutes. | **GATHERED.** [Scope](gather/GATHER_2159.md#ideas) |
+| 2159 / 1 · I2159-2 | dshebib's vector rule can create a seventeenth symbol, exceeding the capacity of one nibble. [Published code](https://github.com/dshebib/noita-eyes-vectorized/blob/46fa0df1bb5dca47eac9e5781c576eeea6380f7d/eyeVectorizer.py) | Verify the abstract range and any explicit escape, exclusion or merge before testing reversible byte framing across all panels. About 35–60 minutes. | **GATHERED.** [Scope](gather/GATHER_2159.md#ideas) |
+| 2159 / 1 · I2159-3 | A delayed inverse can heal a single deck fork when the intervening common update commutes with the relative perturbation and the output guards also agree. [Unrun remainder](MARATHON11_REMAINDER_SCREEN_20261029.md) | Fix ordering and prove the one-fork identity. Test small commuting and noncommuting synthetic controls before checking proposed rejoin patterns. About 45–75 minutes. | **GATHERED.** [Scope](gather/GATHER_2159.md#ideas) |
+| 2159 / 1 · I2159-4 | Toboter's occurrence loop can omit terminal matches and some matches in a longer panel. [Pinned code](https://github.com/ToboterXP/EyeGlyphs/blob/ef689ec79aea9bd490718fd0eb71e90dd7c3a52c/isomorphs.py#L50-L97) | Calibrate on planted unequal-length panels and compare exact historical occurrence locators before nested-pattern suppression. About 25–45 minutes. | **GATHERED.** [Scope](gather/GATHER_2159.md#ideas) |
+| 2159 / 1 · I2159-5 | If the Lumikki forward-triggered direction chart carries information, repeated body contours should survive after masking literal copies. [Pinned code](https://github.com/ThePhoenix78/Noita_Eyes_Tool/blob/7e4085a9308e701359fd3e7afb856bdaa2492966/graphical_approach.py#L25-L54) | Hold the chart and reading order fixed. Compare closed walks and shared turns with shape-matched controls. About 40–60 minutes. | **GATHERED.** [Scope](gather/GATHER_2159.md#ideas) |
+
+<!-- Step 2160 · Tier 1 gathering rows -->
+
+We read public accounts of hand ciphers, grilles and enciphered codes, including the evidence used to align messages, recover keys and name units of text. The reading produced three untested Eye ideas about an unchanged digit, a restricted codebook under a reused additive, and matching prefixes under two-row pairing.
+
+| Tier and ID | Origin | Prediction | Deferred check and rough cost | Status |
+| --- | --- | --- | --- | --- |
+| Tier 1 · I2160-1 | A.E.F. Three Number Code, with Mendelsohn’s per-digit slider as a comparison. [F2160-8 and F2160-39](gather/GATHER_2160.md#information) | Independently identified copies under different keys agree in the same one of three base-five coordinates. The remaining two coordinates obey a common partial bijection within each message pair. | Fix the copy locators and three coordinate choices. Require forward and reverse mappings to predict held-out copies. Use 32 synthetic plants and 32 matched controls. About 1–2 hours with under one CPU minute. [Report](gather/GATHER_2160.md#ideas) | Gathered, untested. |
+| Tier 1 · I2160-2 | Christensen and Donovan’s JN-25 examples and Barker’s aligned additive worksheet. [F2160-4–5, F2160-38 and F2160-45–46](gather/GATHER_2160.md#information) | Under a documented reuse alignment, each column lies in a single base-five digitwise translate of an independently specified restricted codebook. A projection based on digit sums preserves its phase magnitude across the shift. | Fix alignment and digit order first. Count possible translates and compare 32 restricted-code plants with 32 matched random-codebook controls at the same occupancy and no-double rule. About 1.5–2 hours with up to two CPU minutes. [Report](gather/GATHER_2160.md#ideas) | Gathered, untested. |
+| Tier 1 · I2160-3 | The 1941 Double Playfair manual and Charles David’s 27-letter opening that yields six shared pairs. [F2160-19–20](gather/GATHER_2160.md#information) | When glyphs name vertical pairs under a common key and start, a shared source prefix ending inside the second row gives a shared body prefix whose length is the source prefix length minus the row width. | Require independent anchors for source prefix length, row width and the glyph-to-pair framing. Predict held-out fork positions in 16 paired plants and 16 matched serial controls, including incorrect-width controls. About 1–2 hours with under one CPU minute. [Report](gather/GATHER_2160.md#ideas) | Gathered, untested. |
+
 <!-- Step 2156 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2156
