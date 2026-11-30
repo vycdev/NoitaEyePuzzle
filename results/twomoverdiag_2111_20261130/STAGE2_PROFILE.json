@@ -1,0 +1,466 @@
+{
+  "checkpoint": {
+    "bytes": 1540,
+    "path": "results/twomoverdiag_2111_20261130/STAGE2.json",
+    "sha256": "ab2727e0353e88ca15c1b7214cc08a0e9a56562a5fd3a602a99ecbba9225e64c"
+  },
+  "cost_curves": {
+    "extra_size": {
+      "12": {
+        "completed": 1,
+        "cpu_s": 4720.928714,
+        "exact": 0,
+        "full_branches": 17,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "EN3",
+          "Fresh-FI"
+        ]
+      },
+      "4": {
+        "completed": 1,
+        "cpu_s": 2398.633433,
+        "exact": 0,
+        "full_branches": 1,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "FI1"
+        ]
+      },
+      "5": {
+        "completed": 1,
+        "cpu_s": 2398.867243,
+        "exact": 0,
+        "full_branches": 20,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "EN1"
+        ]
+      },
+      "6": {
+        "completed": 1,
+        "cpu_s": 1098.11709,
+        "exact": 0,
+        "full_branches": 6,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "EN2"
+        ]
+      },
+      "7": {
+        "completed": 2,
+        "cpu_s": 5819.121612,
+        "exact": 0,
+        "full_branches": 32,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "FI2",
+          "FI3",
+          "Fresh-EN"
+        ]
+      }
+    },
+    "space_size": {
+      "10": {
+        "completed": 1,
+        "cpu_s": 2398.633433,
+        "exact": 0,
+        "full_branches": 1,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "FI1"
+        ]
+      },
+      "11": {
+        "completed": 1,
+        "cpu_s": 2398.867243,
+        "exact": 0,
+        "full_branches": 20,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "EN1"
+        ]
+      },
+      "12": {
+        "completed": 1,
+        "cpu_s": 2398.756323,
+        "exact": 0,
+        "full_branches": 8,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "FI2"
+        ]
+      },
+      "14": {
+        "completed": 2,
+        "cpu_s": 3496.871217,
+        "exact": 0,
+        "full_branches": 29,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "EN2",
+          "Fresh-EN"
+        ]
+      },
+      "15": {
+        "completed": 0,
+        "cpu_s": 2322.064353,
+        "exact": 0,
+        "full_branches": 16,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "EN3"
+        ]
+      },
+      "8": {
+        "completed": 1,
+        "cpu_s": 3420.475523,
+        "exact": 0,
+        "full_branches": 2,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "FI3",
+          "Fresh-FI"
+        ]
+      }
+    },
+    "unique_firings": {
+      "1": {
+        "completed": 1,
+        "cpu_s": 2398.754127,
+        "exact": 0,
+        "full_branches": 23,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "Fresh-EN"
+        ]
+      },
+      "10": {
+        "completed": 1,
+        "cpu_s": 4720.697786,
+        "exact": 0,
+        "full_branches": 17,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "EN3",
+          "FI1"
+        ]
+      },
+      "3": {
+        "completed": 1,
+        "cpu_s": 2398.864361,
+        "exact": 0,
+        "full_branches": 1,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "Fresh-FI"
+        ]
+      },
+      "4": {
+        "completed": 0,
+        "cpu_s": 1021.611162,
+        "exact": 0,
+        "full_branches": 1,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "FI3"
+        ]
+      },
+      "5": {
+        "completed": 3,
+        "cpu_s": 5895.740656,
+        "exact": 0,
+        "full_branches": 34,
+        "max_horizon": 136,
+        "reads": 0,
+        "sheets": [
+          "EN1",
+          "EN2",
+          "FI2"
+        ]
+      }
+    }
+  },
+  "cpu_s": 16435.668092,
+  "rows": {
+    "EN1": {
+      "conflicts": {
+        "early_search": 956494,
+        "full_search": 636685
+      },
+      "conflicts_per_search_s": 748.96,
+      "continuation_arms": 24,
+      "correct": null,
+      "cpu_by_phase": {
+        "early_search": 1047.121318,
+        "extension": 148.62814,
+        "full_search": 1080.062683,
+        "initial_build": 114.228665,
+        "other": 8.826437
+      },
+      "cpu_s": 2398.867243,
+      "exact": false,
+      "first_key": null,
+      "full_branches": 20,
+      "full_search_cpu_s": 1080.062683,
+      "highest_completed_horizon": 136,
+      "per_call": {
+        "bytes": 46676,
+        "path": "results/twomoverdiag_2111_20261130/STAGE2_EN1.json",
+        "sha256": "dd9905088404c0e9d47b7095455ccde0d9c956d1c00a61c94b490c822f93f06b"
+      },
+      "read": false,
+      "reencrypted_bodies": 0,
+      "spent_by_size": {
+        "8\u201316": 2398.867243
+      },
+      "status": "CAPPED"
+    },
+    "EN2": {
+      "conflicts": {
+        "early_search": 386614,
+        "full_search": 343952
+      },
+      "conflicts_per_search_s": 754.85,
+      "continuation_arms": 10,
+      "correct": null,
+      "cpu_by_phase": {
+        "early_search": 473.451239,
+        "extension": 54.189871,
+        "full_search": 494.378418,
+        "initial_build": 70.107104,
+        "other": 5.990458
+      },
+      "cpu_s": 1098.11709,
+      "exact": false,
+      "first_key": null,
+      "full_branches": 6,
+      "full_search_cpu_s": 494.378418,
+      "highest_completed_horizon": 136,
+      "per_call": {
+        "bytes": 22293,
+        "path": "results/twomoverdiag_2111_20261130/STAGE2_EN2.json",
+        "sha256": "9eb60b5f5a82f4bc65271b384e8ea217a09ce7dcbac678e045f14714d07f6d21"
+      },
+      "read": false,
+      "reencrypted_bodies": 0,
+      "spent_by_size": {
+        "8\u201316": 1098.11709
+      },
+      "status": "CAPPED"
+    },
+    "EN3": {
+      "conflicts": {
+        "early_search": 865752,
+        "full_search": 699187
+      },
+      "conflicts_per_search_s": 754.32,
+      "continuation_arms": 22,
+      "correct": null,
+      "cpu_by_phase": {
+        "early_search": 954.46692,
+        "extension": 129.595023,
+        "full_search": 1120.172812,
+        "initial_build": 109.882099,
+        "other": 7.947499
+      },
+      "cpu_s": 2322.064353,
+      "exact": false,
+      "first_key": null,
+      "full_branches": 16,
+      "full_search_cpu_s": 1120.172812,
+      "highest_completed_horizon": 136,
+      "per_call": {
+        "bytes": 42592,
+        "path": "results/twomoverdiag_2111_20261130/STAGE2_EN3.json",
+        "sha256": "08b387e092f641d5b32a351a17821289bc333c2390cf5ac4df150cfaccba686a"
+      },
+      "read": false,
+      "reencrypted_bodies": 0,
+      "spent_by_size": {
+        "8\u201316": 2322.064353
+      },
+      "status": "AWAKE_LIMIT"
+    },
+    "FI1": {
+      "conflicts": {
+        "early_search": 46746,
+        "full_search": 1694574
+      },
+      "conflicts_per_search_s": 729.32,
+      "continuation_arms": 1,
+      "correct": null,
+      "cpu_by_phase": {
+        "early_search": 42.368126,
+        "extension": 6.636308,
+        "full_search": 2345.211951,
+        "initial_build": 2.020011,
+        "other": 2.397037
+      },
+      "cpu_s": 2398.633433,
+      "exact": false,
+      "first_key": null,
+      "full_branches": 1,
+      "full_search_cpu_s": 2345.211951,
+      "highest_completed_horizon": 136,
+      "per_call": {
+        "bytes": 2550,
+        "path": "results/twomoverdiag_2111_20261130/STAGE2_FI1.json",
+        "sha256": "85ea2485d65b8c4fdadd51166385257b01c60b00a9d4c79ec8ef8ec52ae8612b"
+      },
+      "read": false,
+      "reencrypted_bodies": 0,
+      "spent_by_size": {
+        "8\u201316": 2398.633433
+      },
+      "status": "CAPPED"
+    },
+    "FI2": {
+      "conflicts": {
+        "early_search": 354854,
+        "full_search": 1255472
+      },
+      "conflicts_per_search_s": 705.74,
+      "continuation_arms": 9,
+      "correct": null,
+      "cpu_by_phase": {
+        "early_search": 401.227898,
+        "extension": 58.088255,
+        "full_search": 1880.537075,
+        "initial_build": 53.827234,
+        "other": 5.075861
+      },
+      "cpu_s": 2398.756323,
+      "exact": false,
+      "first_key": null,
+      "full_branches": 8,
+      "full_search_cpu_s": 1880.537075,
+      "highest_completed_horizon": 136,
+      "per_call": {
+        "bytes": 19928,
+        "path": "results/twomoverdiag_2111_20261130/STAGE2_FI2.json",
+        "sha256": "356123d92d54bb7208bd856eff9df6adfd8b4264292271c9224e73f7d5f3542f"
+      },
+      "read": false,
+      "reencrypted_bodies": 0,
+      "spent_by_size": {
+        "8\u201316": 2398.756323
+      },
+      "status": "CAPPED"
+    },
+    "FI3": {
+      "conflicts": {
+        "early_search": 71257,
+        "full_search": 711892
+      },
+      "conflicts_per_search_s": 808.44,
+      "continuation_arms": 2,
+      "correct": null,
+      "cpu_by_phase": {
+        "early_search": 78.859967,
+        "extension": 7.673144,
+        "full_search": 889.851553,
+        "initial_build": 41.270103,
+        "other": 3.956395
+      },
+      "cpu_s": 1021.611162,
+      "exact": false,
+      "first_key": null,
+      "full_branches": 1,
+      "full_search_cpu_s": 889.851553,
+      "highest_completed_horizon": 136,
+      "per_call": {
+        "bytes": 8659,
+        "path": "results/twomoverdiag_2111_20261130/STAGE2_FI3.json",
+        "sha256": "67634bc16c7f9d29e2f2ec07ac215e867ffd94beebd9217d386f870d0357ac49"
+      },
+      "read": false,
+      "reencrypted_bodies": 0,
+      "spent_by_size": {
+        "8\u201316": 1021.611162
+      },
+      "status": "AWAKE_LIMIT"
+    },
+    "Fresh-EN": {
+      "conflicts": {
+        "early_search": 1120697,
+        "full_search": 608681
+      },
+      "conflicts_per_search_s": 818.72,
+      "continuation_arms": 23,
+      "correct": null,
+      "cpu_by_phase": {
+        "early_search": 1174.687103,
+        "extension": 168.013971,
+        "full_search": 937.60996,
+        "initial_build": 108.957681,
+        "other": 9.485412
+      },
+      "cpu_s": 2398.754127,
+      "exact": false,
+      "first_key": null,
+      "full_branches": 23,
+      "full_search_cpu_s": 937.60996,
+      "highest_completed_horizon": 136,
+      "per_call": {
+        "bytes": 47594,
+        "path": "results/twomoverdiag_2111_20261130/STAGE2_Fresh-EN.json",
+        "sha256": "ea922677ef5c44953f6d69d9e968f4e34ccdabed390873313144624012678863"
+      },
+      "read": false,
+      "reencrypted_bodies": 0,
+      "spent_by_size": {
+        "8\u201316": 2398.754127
+      },
+      "status": "CAPPED"
+    },
+    "Fresh-FI": {
+      "conflicts": {
+        "early_search": 58343,
+        "full_search": 1320162
+      },
+      "conflicts_per_search_s": 583.16,
+      "continuation_arms": 1,
+      "correct": null,
+      "cpu_by_phase": {
+        "early_search": 56.871723,
+        "extension": 7.090276,
+        "full_search": 2306.983244,
+        "initial_build": 24.593352,
+        "other": 3.325766
+      },
+      "cpu_s": 2398.864361,
+      "exact": false,
+      "first_key": null,
+      "full_branches": 1,
+      "full_search_cpu_s": 2306.983244,
+      "highest_completed_horizon": 136,
+      "per_call": {
+        "bytes": 5514,
+        "path": "results/twomoverdiag_2111_20261130/STAGE2_Fresh-FI.json",
+        "sha256": "706c18a49e8e4e4c651c137d5f144c772a681e17d62721e70aacda9bdd786931"
+      },
+      "read": false,
+      "reencrypted_bodies": 0,
+      "spent_by_size": {
+        "8\u201316": 2398.864361
+      },
+      "status": "CAPPED"
+    }
+  }
+}

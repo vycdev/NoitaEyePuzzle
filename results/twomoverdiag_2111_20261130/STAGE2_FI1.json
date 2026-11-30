@@ -1,0 +1,112 @@
+{
+  "calls": [
+    {
+      "built_to": 136,
+      "cap": 2400,
+      "conflict_samples_truncated": 0,
+      "conflicts": {
+        "early_search": 46746,
+        "full_search": 1694574
+      },
+      "conflicts_per_search_s": 729.32,
+      "continuation_arms": 1,
+      "cpu_by_phase": {
+        "early_search": 42.368126,
+        "extension": 6.636308,
+        "full_search": 2345.211951,
+        "initial_build": 2.020011,
+        "other": 2.397037
+      },
+      "cpu_s": 2398.633433,
+      "full_branches": 1,
+      "last_phase": {
+        "conflicts": 1694574,
+        "cpu_s": 2345.212,
+        "horizon": 136,
+        "phase": "search",
+        "role": 19,
+        "truncated": false
+      },
+      "opening_witnesses": 0,
+      "segments": [
+        {
+          "conflicts": null,
+          "cpu_s": 2.02,
+          "horizon": 30,
+          "phase": "initial_build",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": null,
+          "cpu_s": 0.0014,
+          "horizon": 30,
+          "phase": "extension",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": 8077,
+          "cpu_s": 9.2215,
+          "horizon": 30,
+          "phase": "search",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": null,
+          "cpu_s": 0.9653,
+          "horizon": 42,
+          "phase": "extension",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": 17556,
+          "cpu_s": 14.0926,
+          "horizon": 42,
+          "phase": "search",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": null,
+          "cpu_s": 1.6191,
+          "horizon": 62,
+          "phase": "extension",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": 21113,
+          "cpu_s": 19.054,
+          "horizon": 62,
+          "phase": "search",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": null,
+          "cpu_s": 4.0504,
+          "horizon": 136,
+          "phase": "extension",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": 1694574,
+          "cpu_s": 2345.212,
+          "horizon": 136,
+          "phase": "search",
+          "role": 19,
+          "truncated": false
+        }
+      ],
+      "selected_witness": null,
+      "status": "CAPPED",
+      "stop": null,
+      "width": null
+    }
+  ],
+  "case": "FI1"
+}

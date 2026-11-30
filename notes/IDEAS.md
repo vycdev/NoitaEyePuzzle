@@ -1,3 +1,23 @@
+<!-- Step 2111 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2111
+
+We compared practice messages with one card move against the same messages with two.
+The comparisons recovered 1 one-move sheets and 2 sheets when both move sizes were known.
+The follow-up recovered 0 of six previously used sheets and 0 of two fresh sheets.
+The readable results came from synthetic practice sheets.
+Measure which reset cards and space-move wires the 30-cell openings determine on the one-mover twins.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2111 / 1 | Removing the second move or giving the space-move size will explain the earlier crib search failure. | Re-encrypt six matched twins, run the supplied-size ladder, and rerun the range baseline on eight practice sheets. | **FAIL (PARTIAL BUDGET)**. Twins 1/6, size supplied 2/6, rerun 0/6 opened and 0/2 fresh. [Report](TWOMOVERDIAG_20261130.md) |
+
+| Date | Step | Reader | Setting | Cells per body | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2111 | cx2111-v1 | 30 cells per body. Second site and move supplied, space size withheld. | 30 | Twins 1/6, size supplied 2/6, rerun 0/6 opened and 0/2 fresh. | Twin 1,200, ladder 600, rerun 2,400 CPU seconds per sheet. [Tracked row](../results/twomoverdiag_2111_20261130/TRACKED_ROW.json) |
+
+<!-- End step 2111 daily entry -->
+
 <!-- Step 2108 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2108
@@ -41157,3 +41177,157 @@ The new proof engine ruled out every move size for the tree-shuffle control and 
 | 2106 / exact frame | 1 | The fixed word-reset exclusion survives reading the first glyph at clock zero. | Verify step 2101's glyph hashes and check all 1,036 cells with a 1–12-letter word limit. | **HOLDS.** The committed model and a separately checked SAT certificate both exclude the declared reset rule. 43.84 CPU s overall. [Certificate](../results/controlproof_2106_20261130/STAGE0B.json) |
 
 [Step report](CONTROLPROOF_20261130.md)
+
+
+<!-- Folded in step 2111 · notes/pending/step2109_IDEAS_ROWS.md · 26cbd1971f54a56f071f9331e55d6ebad2bf41af5bc6ee77cd6cb9cf5af3a0fd -->
+
+# Step 2109 · Tier 1 rows
+
+P34 passed with 3 of 4 synthetic plants meeting the recovery rule and 4 of 4 controls keyless. The consistency pilot failed, with 10 of 10 one-mover plants and 8 of 10 matched shuffles reaching clock 30.
+
+| Date | Step | Solver | Family and setting | Known letters | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-30 | 2109 | rs2102-v1 arm A | P34, exact deck, advance and space site supplied, second site withheld | 0 | PASS, 3/4 certified, 3 exact, 4/4 controls keyless, 4/4 at full budget | 900 CPU s per case, 18 s naming reserve, one worker, 6,206.833 CPU s used |
+| 2026-11-30 | 2109 | bf2107-v1 | Bank-free word-like opening consistency | 0 | FAIL, 10/10 Separator, 8/10 shuffle, 4/4 two-mover | 30 CPU s per sheet, one worker |
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 2109 / 1 · P34 | At least 3/4 planted reads with all four controls keyless | Previously sealed wires, unchanged race, all outputs sealed before evaluator | **SIGNAL**. 3/4 certified, 4/4 keyless. [Report](P34GATE_20261130.md) |
+| 2109 / 2 · Opening compatibility | Frozen word-like pattern search separates Separator16 openings from tree-preserving shuffles | 10 pairs, 4 report-only two-mover plants, then the puzzle only if separation holds | **NOTHING**. **10/10 Separator plants**, depth 30, 0 CPU caps. **8/10 matched shuffles**, depth 22–30, 2 CPU caps. **4/4 two-mover plants**, depth 30, 0 CPU caps. Stage 3 stayed closed because the pilot missed its separation bar. Eye glyph reads 0. [Report](P34GATE_20261130.md) |
+
+Research map · Link [step 2109](P34GATE_20261130.md) to the step 2102 site-withheld race and 2107 bank-free prefix nodes. P34 PASS with 3/4 certified and 4/4 controls keyless. Opening pilot FAIL with 10/10 Separator plants and 8/10 shuffles at clock 30. Stage 3 stayed closed because the pilot missed its separation bar. Eye glyph reads 0.
+
+
+<!-- Folded in step 2111 · notes/pending/step2110_IDEAS_ROWS.md · 49b6a86819018c61a4c97a07eda8133bd0d307c8a33ef5d5f9f763ac6f00d6b4 -->
+
+# Step 2110 pending Tier 1 rows
+
+Independent proofs ruled out all nine move sizes on both the W4 and tree-shuffle controls, and no readable text appeared. The W4 cost qualified P37, so seven fresh packets were sealed without a solver run.
+
+| Date | Step | Solver | Family and setting | Known cells per body | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-30 | 2110 | wp2110-v1 inverse glyph transport and checked LRAT | Separator16, move size withheld across 8–16 | 30 | W4 and tree shuffle each 9/9 keyless. W4 total 3,787.35 CPU s. P37 sealed and unrun. | Up to 3,000 CPU s per size, one worker. Frozen 4,735 CPU s proof and 2,400 CPU s reader per sheet. |
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2110 / crib drag | 1 | The 30-cell crib rules out the archived W4 sheet at move sizes 13–16. | Require an independent proof or physically replayed key at each size, then recheck smaller sizes and the tree-shuffle control. | **CONTROL PASS.** Keyless at 13/14/15/16 in 356.24/582.41/1,054.66/1,306.50 CPU s. Both controls proved 9/9, no witnesses. P37 sealed with its fixed per-sheet budget. [Report](W4PROOF_20261130.md) |
+
+
+<!-- Folded in step 2111 · notes/pending/step2112_IDEAS_ROWS.md · 112fd97999e3776f31a387c498bb6fa4a805a99b9378feeda292f9f0ab7ecc1d -->
+
+# Step 2112 · Tier 1 rows
+
+The shared-move solver agreed with exhaustive enumeration on all 12 toys and admitted all ten archived true opening patterns. Three opened plants capped at 300 CPU seconds, ruling out the eight-plant calibration bar before any fresh sheets or Eye glyphs were opened.
+
+| Date | Step | Solver | Family and setting | Known letters | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-30 | 2112 | sc2112-v1 | Shared reset, unit advance and one size 8–16 space move, word-like openings | 0 in calibration | POWER MISS, 3 opened plants and 2 shuffles capped, at most 7/10 plant witnesses possible, Stage 2 and Eye closed | 300 CPU s per sheet, 1,502.711 CPU s on five completed trials, one worker |
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 2112 / 1 · Shared-move opening consistency | One reset and space move admit Separator16 plants and exhaust matched tree-preserving shuffles | Replay 2109, brute-force 12 toys, audit all ten paired fixed paths, and calibrate glyph-only before a fresh pilot | **NOTHING for separation.** 99/99 toy verdicts agree, 10/10 true paths admitted, 10/10 matched fixed paths refuted by the retained 2109 checks. Three calibration plants and two matched shuffles capped, closing Stage 2 with zero draws and Stage 3 with zero Eye reads. [Report](SHAREDMOVE_20261130.md) |
+
+
+<!-- Folded in step 2111 · notes/pending/step2113_IDEAS_ROWS.md · 48f7b46f14358de2ea2b7616336731c8b97c91023fd9b3ccc74a4373a22b47a2 -->
+
+# Step 2113 pending Tier 1 rows
+
+The fixed reader recovered 2/4 planted sheets at the required accuracy. The independent proof checker cleared every move size on 3/3 controls.
+
+| Date | Step | Solver | Family and setting | Known cells per body | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-30 | 2113 | Composed js2005-v1 portfolio plus pc2106 successor proofs | Separator16, move sizes 8–16 withheld | 30 | GATE FAIL. The fixed reader recovered 2/4 planted sheets at the required accuracy. The independent proof checker cleared every move size on 3/3 controls. | 7,135 CPU s per sheet |
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2113 / crib drag | 1 | The frozen composition reads at least three fresh plants and proves all three controls keyless. | Run sealed P37 with four plants and the W4, glyph-shuffle and tree-shuffle controls. | **GATE FAIL.** The fixed reader recovered 2/4 planted sheets at the required accuracy. The independent proof checker cleared every move size on 3/3 controls. [Report](P37RUN_20261130.md) |
+
+
+<!-- Folded in step 2111 · notes/pending/step2114_IDEAS_ROWS.md · 3494fb7c36e0dd913ce4eec8dee3bdc03df766f7e3b27bad2cfc71aa355207fb -->
+
+# Step 2114 · Tier 1 rows
+
+Every planted reading order won all ten of its trials, but 49 of 50 shuffled sheets tied at zero and the frozen rule awarded those wins to the published order. The shuffle gate therefore kept the Eye comparison closed, and the separate literal-deck job also finished with the Eyes unopened after a failed power check.
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 2114 / 1 · Physical reading order | The true clock has the most aligned pairs in repeat-checked copy windows. | Replay the physical layout and original detector, then compare five frozen traversals on 10 Separator16 plants and 10 matched shuffles each. | **UNCLEAR for the Eyes.** Reader matched 1,027 glyphs and 18 windows. Each planted clock won 10/10 outright. Canonical won 49/50 shuffles on all-zero ties, breaching the 4/10 per-cohort bar. Eye comparison gated. [Report](READORDER_20261130.md) |
+| 2091 / collection · Remaining literal decks | Every planted cell clears its power and random-reset bars. | Collect the completed 34,561,994-deck scan with 18 threshold shuffles and 60 random-reset controls. | **NOTHING for the frozen power gate.** 59/60 plants passed, but Finnish size 8 flagged 2/10 controls versus the 1/10 allowance. No Eye scoring or readable text. [Result](../results/keydeckjob_2091_collect/RESULT.json) |
+
+
+<!-- Folded in step 2111 · notes/pending/step2115_IDEAS_ROWS.md · d943bc28f63b21288693d795eb183589039023f1d5010e5519fdc3be6a5390a3 -->
+
+# Step 2115 · Tier 1 row
+
+The fresh pilot separated five reading orders, but the right-to-left and bottom-to-top orders tied on sixteen of their twenty planted sheets and right-to-left won the other four. The ordinary shuffles passed and three off-menu cohorts failed, so the Eye glyphs stayed unopened and P37's published order remains an assumption.
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 2115 / 1 · Physical reading order with tied scores abstaining | The planted order wins at least 9/10 in every cohort, and matched controls rarely select any order. | Compare the five legacy and two added whole-row-pair traversals on bilingual Separator16 plants, matched shuffles and positive-score off-menu plants. | **NOTHING for the pilot gate.** The reversal pair tied 16/20 and right-to-left won 4/20 by 1–8. The other five earned 10/10 each. All ordinary shuffle cohorts passed, and 3/7 off-menu cohorts failed. No Eye scoring, readable text or fact 187. [Report](READORDER2_20261130.md) |
+
+
+<!-- Folded in step 2111 · notes/pending/step2116_IDEAS_ROWS.md · a240249429e367fa9b78d76168aedc8b6dd906e8ca07b8f3ced06ce9a700435f -->
+
+# Step 2116 · Tier 1 row
+
+The opening test broke the reversal ties, and all seven planted reading orders won all ten of their trials. The published order won the single Eye comparison by 336 aligned pairs, with every matched shuffle abstaining and all 30 P37 crib clocks inside the scored opening region.
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 2116 / 1 · Direction-sensitive opening prefix | The opening tree filters the reversal pair before copy windows rank eligible traversals. | Freeze seven classes, calibrate A on independent resets, and require ten-plant cohorts with paired controls before one Eye comparison. | **SIGNAL for reading order within the tested menu.** True class 70/70, shuffle wins 2/70 and independent-reset wins 3/70. Off-menu winners were nearest by within-pair direction on 12/27 selections. Published wins the Eye comparison 365 to 29 with all 20 shuffle leads at zero. No readable text. [Report](READORDER3_20261130.md) |
+
+
+<!-- Folded in step 2111 · notes/pending/step2117_IDEAS_ROWS.md · 9b4f529fedd8419c6a9b4b6bbd7ea7c5122ef4fa90e5053afd20855cbcea8cd5 -->
+
+# Step 2117 · Tier 1 row
+
+When two sibling branches each read a glyph seen at the fork one clock later, the glyphs constrain which cards the second mover touched. The frozen test found a usable constraint on zero of ten two-mover sheets, so the deck-link hand-off and Eye reading stayed closed.
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 2117 / 1 · Second-mover support from immediate fork rejoins | Two distinct fork letters that each displace a card force a second move and restrict its support. | Freeze the glyph-only fork rule and test ten bilingual two-mover sheets against matched Separator16 and count-preserving shuffle sheets. | **NOTHING.** Correct constraints 0/10, narrower than shuffle 0/10, confident controls 0/10 in each arm. Both movers coincided at a fork in just 2/10 plants. Eye and hand-off stages stayed closed. [Report](SECONDFIRE_20261130.md) |
+
+
+<!-- Folded in step 2111 · notes/pending/step2118_IDEAS_ROWS.md · 375be0ab1e2857efa991607d22be83d0ae6c5456a39f4476b41fa96f3c25771e -->
+
+# Step 2118 · Tier 1 rows
+
+Assigning spaces before card transport agreed with brute force on all 12 toys and admitted all ten supplied true opening paths. Both archived plants and both matched shuffles capped at 300 CPU seconds each, before the fresh pilot or Eye reading.
+
+| Date | Step | Solver | Family and setting | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2118 | ss2118-v1 | Shared reset, 27 separated readers and one size 8–16 space move, 30-clock word-like openings | 0 in cost pilot | COST MISS. Four caps, 902/1,243 reached placements refuted, zero witnesses, zero exhausted sheets | 300 CPU s per sheet, 1,200.044 metered CPU s total, one worker |
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 2118 / 1 · Space-first shared-move consistency | Fixing spaces first lets two archived plants replay and both matched shuffles exhaust within budget | Count placements before search, verify the fixed-placement model on toys and true paths, then run the four archived glyph-only cases | **UNCLEAR for consistency.** 99/99 toy verdicts agree, 10/10 true paths admit the legal shared state and 1,027/1,027 full-sheet cells re-encrypt. Each opened sheet starts with about 1.25 × 10³³ tree-and-word placements. Four caps closed fresh drawing and Eye access. [Report](SHAREDSPACE_20261130.md) |
+
+
+<!-- Folded in step 2111 · notes/pending/step2119_IDEAS_ROWS.md · 5c452c590091bb43b1a990eca628572f985fe35dd4af5c1420b2929a0fc40445 -->
+
+# Step 2119 · Tier 1 rows
+
+The equal-clock test failed to reliably tell one shared deck from separate decks that preserve the same openings. The Eye glyphs stayed unopened, and the shared-deck assumption remains unresolved.
+
+| Date | Step | Solver | Family and setting | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2119 | sp2119-v1 | Separator space moves of 8/12/16 cards and a descriptive two-mover cohort, nine-body fork tree, matched prefix-preserving branch decks | 0 | Pilot gate missed. K32 masked prose/template AUC .923/.938, .863/.915, .883/.930. Separator null flags 7–12/20 per cell. | 20 pairs per cell, 320 keyed sheets and 20 shuffles, one worker, 21.95 CPU s including replay |
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 2119 / 1 · Shared deck after the forks | Shared decks have more equal-clock than offset matches after controlling for opening glyphs and copy windows | Freeze K32 masked score, K16 and early/late summaries, and a matched branch-switch null preserving the complete opening tree | **UNCLEAR.** Size 8 alone met both primary AUC targets, every Separator cell missed the false-alarm bar, and 0/20 suffix shuffles flagged. No size and K passed the full decision rule. Eye score gated. Close queue item 1a(iii) as unpowered for this test. [Report](SHAREDPOST_20261130.md) |
+
+
+<!-- Folded in step 2111 · notes/pending/step2120_IDEAS_ROWS.md · 2bca662c0ec9d40a34ef75dc2607679441c0ea2aeea6267768a1cf0e7dfa4e01 -->
+
+# Step 2120 · Tier 1 rows
+
+The new test compared cards that appeared at different times in two messages and still gave too many false alarms on practice sheets. The Eye messages stayed unopened, and this line of testing closed without resolving whether they share a deck after a fork.
+
+| Date | Step | Solver | Family and setting | Known letters | Result | Budget |
+| --- | ---: | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2120 | sr2120-v1 | Masked unequal-clock returns at lags 1/2/81/82/83, shared vs branch-local Separator8/12/16 decks and descriptive two-mover arm | 0 | Pilot unpowered. Full-suffix prose/templates AUC .9125/.9825, .9900/.8550, .7300/.8300. Three branch-local cells flagged 4/20 and the size-12 shuffle control flagged 9/20. | 320 independent calibration nulls, 320 keyed pilot sheets and 20 shuffles, one worker, 61.61 stage CPU s |
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| 2120 / 1 · Unequal-clock returns | An inherited deck depletes neighboring-phase returns and enriches same-reader returns after one complete turn | Freeze the full-suffix score, repair the branch-local draw to inherit its own realized prefixes, set each size’s cutoff on separate nulls, and run the bilingual pilot | **UNCLEAR.** Sizes 8 and 12 met both AUC bars. The branch-local and shuffle checks failed. Eyes gated and 1a(iii) closed at Eye size. [Report](SHAREDRETURN_20261130.md) |

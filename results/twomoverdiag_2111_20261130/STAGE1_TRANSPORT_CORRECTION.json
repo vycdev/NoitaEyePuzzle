@@ -1,0 +1,20 @@
+{
+  "amended_driver": {
+    "bytes": 19468,
+    "path": "scripts/td2111_run.py",
+    "sha256": "cc331c64124e2d193ede3adcfe2020715727f7aa668bb69be66fd7cab5d9c94c"
+  },
+  "amended_worker": {
+    "bytes": 3819,
+    "path": "scripts/td2111_worker.py",
+    "sha256": "00301cad7aa37f67fb7003c5adfd5db8a486a47f6224dab1e5c0341b94f5ea45"
+  },
+  "awake_s": 521.445,
+  "cause": "The observer replaced sys.argv while the frozen worker held the original list.",
+  "deadline": 1536803.676014625,
+  "free_bytes": 88064000000,
+  "recovery": "Mutate argv in place, debit rejected and interrupted launches, resume each existing slice and share worker slots between cases.",
+  "remaining_awake_s": 13878.555,
+  "status": "RESUMED",
+  "utc": "2026-11-30T03:13:55.447+00:00"
+}

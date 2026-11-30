@@ -1,0 +1,116 @@
+{
+  "calls": [
+    {
+      "built_to": 136,
+      "cap": 600,
+      "conflict_samples_truncated": 0,
+      "conflicts": {
+        "early_search": 19771,
+        "full_search": 43702
+      },
+      "conflicts_per_search_s": 432.81,
+      "continuation_arms": 1,
+      "cpu_by_phase": {
+        "early_search": 36.740528,
+        "extension": 6.738954,
+        "full_search": 109.913551,
+        "initial_build": 2.020993,
+        "other": 2.386583
+      },
+      "cpu_s": 157.800609,
+      "full_branches": 1,
+      "last_phase": {
+        "conflicts": 43702,
+        "cpu_s": 109.9136,
+        "horizon": 136,
+        "phase": "search",
+        "role": 19,
+        "truncated": false
+      },
+      "opening_witnesses": 0,
+      "segments": [
+        {
+          "conflicts": null,
+          "cpu_s": 2.021,
+          "horizon": 30,
+          "phase": "initial_build",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": null,
+          "cpu_s": 0.0013,
+          "horizon": 30,
+          "phase": "extension",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": 5147,
+          "cpu_s": 5.6927,
+          "horizon": 30,
+          "phase": "search",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": null,
+          "cpu_s": 0.9689,
+          "horizon": 42,
+          "phase": "extension",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": 4190,
+          "cpu_s": 11.737,
+          "horizon": 42,
+          "phase": "search",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": null,
+          "cpu_s": 1.6161,
+          "horizon": 62,
+          "phase": "extension",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": 10434,
+          "cpu_s": 19.3109,
+          "horizon": 62,
+          "phase": "search",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": null,
+          "cpu_s": 4.1527,
+          "horizon": 136,
+          "phase": "extension",
+          "role": 19,
+          "truncated": false
+        },
+        {
+          "conflicts": 43702,
+          "cpu_s": 109.9136,
+          "horizon": 136,
+          "phase": "search",
+          "role": 19,
+          "truncated": false
+        }
+      ],
+      "selected_witness": {
+        "bytes": 12631,
+        "path": "results/twomoverdiag_2111_20261130/generated/stage1/S-FI1/key.json",
+        "sha256": "f67d31f5292ba3fedba52d61482108e1a033d02d5e7a9148f85a6cd83ae467e2"
+      },
+      "status": "KEY",
+      "stop": null,
+      "width": null
+    }
+  ],
+  "case": "S-FI1"
+}
