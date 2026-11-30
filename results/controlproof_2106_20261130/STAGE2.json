@@ -1,0 +1,937 @@
+{
+  "comparison": {
+    "W4": {
+      "per_size_cpu_s": {
+        "10": 381.146435,
+        "11": 451.318156,
+        "12": 451.281115,
+        "13": 272.943735,
+        "14": 210.748421,
+        "15": 210.739364,
+        "16": 210.720416,
+        "8": 38.776214,
+        "9": 171.523442
+      },
+      "proved": [
+        8,
+        9,
+        10
+      ],
+      "total_cpu_s": 2399.197298
+    },
+    "tree-shuffle": {
+      "per_size_cpu_s": {
+        "10": 40.429617,
+        "11": 82.375276,
+        "12": 341.126957,
+        "13": 409.359548,
+        "14": 575.425356,
+        "15": 451.201748,
+        "16": 451.306691,
+        "8": 22.438272,
+        "9": 25.29177
+      },
+      "proved": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "total_cpu_s": 2398.955235
+    }
+  },
+  "cpu_s": 2495.472308,
+  "elapsed_awake_s": 5899.339,
+  "optional": {},
+  "remaining_awake_s": 8500.661,
+  "sheets": {
+    "W4": {
+      "budget": 2400,
+      "cpu_s": 2380.381647,
+      "known_size": null,
+      "name": "W4",
+      "packaging_cpu_s": 0,
+      "prior_cpu_charge_s": 0,
+      "rows": [
+        {
+          "build_cpu_s": 7.614596,
+          "cap": 266.44444344444446,
+          "certificate": {
+            "checker_log": {
+              "bytes": 461,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/8/check.log",
+              "sha256": "909af6e730cb0042d19bfc72994f845b48287090020fd941ac2e8fa707e67218"
+            },
+            "cnf": {
+              "bytes": 43741178,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/8/formula.cnf",
+              "sha256": "0307552de02266843f57b60075468f7201ebe6cbe8abb01c513a7beb8f5816b8"
+            },
+            "drat": {
+              "bytes": 2193128,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/8/refutation.drat",
+              "sha256": "6a554278c0a66ad5113e98557c5fc4f412162fe1ec0f33d925c8d672696267e9"
+            },
+            "packed_drat": {
+              "bytes": 831779,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/8/refutation.drat.gz",
+              "sha256": "19d50d1fccb2de285160b9cfc14b8266d751510cb31507d6c9317b0c96e584f2"
+            }
+          },
+          "checker_cpu_s": 3.713749999999999,
+          "cpu_s": 16.232141,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1825112,
+            "transports": 440,
+            "variables": 313685
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1825112,
+            "transports": 440,
+            "variables": 313685
+          },
+          "solver_cpu_s": 12.518376,
+          "stats": {
+            "conflicts": 1210,
+            "decisions": 5204,
+            "propagations": 22086668,
+            "restarts": 104
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 8
+        },
+        {
+          "build_cpu_s": 7.4959099999999985,
+          "cap": 297.7189925,
+          "certificate": {
+            "checker_log": {
+              "bytes": 465,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/9/check.log",
+              "sha256": "1dd7ef54bb82a3f3d396e95f5206361ff7b5f34de6eba64d537b2648dfde0353"
+            },
+            "cnf": {
+              "bytes": 43746856,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/9/formula.cnf",
+              "sha256": "6d54d76894aa4bcd2b97cdd53acd9d63795084a7e8bdd050cf9ff0bda67cb1e2"
+            },
+            "drat": {
+              "bytes": 5038035,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/9/refutation.drat",
+              "sha256": "691c2229afd644bb95fed59d4f90950f368c6976484f1583c4d921da850e9f5f"
+            },
+            "packed_drat": {
+              "bytes": 1979820,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/9/refutation.drat.gz",
+              "sha256": "082b30ebcc38c7ecb995eae13ace651672375f6e0a7ab22b462a799be72cd764"
+            }
+          },
+          "checker_cpu_s": 10.404494999999997,
+          "cpu_s": 36.737704,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1825376,
+            "transports": 440,
+            "variables": 313817
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1825376,
+            "transports": 440,
+            "variables": 313817
+          },
+          "solver_cpu_s": 26.333195,
+          "stats": {
+            "conflicts": 4594,
+            "decisions": 27272,
+            "propagations": 86983858,
+            "restarts": 353
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 9
+        },
+        {
+          "build_cpu_s": 7.263811000000004,
+          "cap": 334.99917457142857,
+          "certificate": {
+            "checker_log": {
+              "bytes": 467,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/10/check.log",
+              "sha256": "5e3ed32e028eb2151b12b29be08ab15dc8e9bc6498393262061d5efb922fb8ae"
+            },
+            "cnf": {
+              "bytes": 43752443,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/10/formula.cnf",
+              "sha256": "318cefa532a1598d9bfa0976cb27301e62a40195e85fe71c04014ac105554209"
+            },
+            "drat": {
+              "bytes": 21919332,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/10/refutation.drat",
+              "sha256": "5a70f311ae30f486e82aaf3d1c3e1d6d47dd6a4ad2fbf1fc137694303b0cd5d4"
+            },
+            "packed_drat": {
+              "bytes": 9208627,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/10/refutation.drat.gz",
+              "sha256": "b145adfd2c308ff47cd8535957648bc85390fcc9ac6408fd2667f8a569b51169"
+            }
+          },
+          "checker_cpu_s": 16.840066000000007,
+          "cpu_s": 62.424354,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1825632,
+            "transports": 440,
+            "variables": 313945
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1825632,
+            "transports": 440,
+            "variables": 313945
+          },
+          "solver_cpu_s": 45.584276,
+          "stats": {
+            "conflicts": 10917,
+            "decisions": 55353,
+            "propagations": 170489758,
+            "restarts": 850
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 10
+        },
+        {
+          "build_cpu_s": 7.3198560000000015,
+          "cap": 380.4243536666667,
+          "certificate": {
+            "checker_log": {
+              "bytes": 469,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/11/check.log",
+              "sha256": "3ac8a5d8057aaeaeaf073f6267fffa0da291bd577a1dd57b7f2a10785a71a04d"
+            },
+            "cnf": {
+              "bytes": 43757895,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/11/formula.cnf",
+              "sha256": "85e3203503abe98971800618b11020284653866820d4aa4af185310b41ee65e5"
+            },
+            "drat": {
+              "bytes": 14881405,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/11/refutation.drat",
+              "sha256": "c2b570a2f42d000f85ffacfb8bfddbd8390bc8a875e619d159c1528c70eba0e0"
+            },
+            "packed_drat": {
+              "bytes": 6019352,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/11/refutation.drat.gz",
+              "sha256": "15d2b3c4bf7abe808176038c26db73bc0eda2b36bb2f4be7ae743d88ac672f2d"
+            }
+          },
+          "checker_cpu_s": 27.233033000000006,
+          "cpu_s": 109.726776,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1825880,
+            "transports": 440,
+            "variables": 314069
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1825880,
+            "transports": 440,
+            "variables": 314069
+          },
+          "solver_cpu_s": 82.49372499999998,
+          "stats": {
+            "conflicts": 23371,
+            "decisions": 109622,
+            "propagations": 351994415,
+            "restarts": 1558
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 11
+        },
+        {
+          "build_cpu_s": 7.294022000000012,
+          "cap": 434.5582346,
+          "certificate": {
+            "checker_log": {
+              "bytes": 469,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/12/check.log",
+              "sha256": "ce3698d667b05300de40c5199a2fe568023401877ccbbeb2064c04498eb196c9"
+            },
+            "cnf": {
+              "bytes": 43763644,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/12/formula.cnf",
+              "sha256": "125e53ecb92ab7abb3114e617acd062e3148a0632dc9f18c8d3b1be00be5bd39"
+            },
+            "drat": {
+              "bytes": 23326786,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/12/refutation.drat",
+              "sha256": "89d0601422032e31c1c6363d66e64604f478f5b4b43f04a2515ce5a2f55b4d1f"
+            },
+            "packed_drat": {
+              "bytes": 9754298,
+              "path": "results/controlproof_2106_20261130/generated/sheets/W4/12/refutation.drat.gz",
+              "sha256": "96d6c6f5105cc1bac953cc5936c65e5a671e94a8f718c464dbc1c0f04f9013f1"
+            }
+          },
+          "checker_cpu_s": 54.57531899999998,
+          "cpu_s": 218.119315,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1826120,
+            "transports": 440,
+            "variables": 314189
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1826120,
+            "transports": 440,
+            "variables": 314189
+          },
+          "solver_cpu_s": 163.54397600000001,
+          "stats": {
+            "conflicts": 49173,
+            "decisions": 259105,
+            "propagations": 758236296,
+            "restarts": 3354
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 12
+        },
+        {
+          "build_cpu_s": 7.588548999999944,
+          "cap": 488.65935525,
+          "cpu_s": 482.918047,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1826352,
+            "transports": 440,
+            "variables": 314305
+          },
+          "reason": "CHECKER_CAP",
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1826352,
+            "transports": 440,
+            "variables": 314305
+          },
+          "solver_cpu_s": 394.24930299999994,
+          "stats": {
+            "conflicts": 109080,
+            "decisions": 465543,
+            "propagations": 1664873002,
+            "restarts": 6318
+          },
+          "status": "UNKNOWN",
+          "version": "pc2106-v1",
+          "width": 13
+        },
+        {
+          "build_cpu_s": 7.574301999999989,
+          "cap": 490.5645606666667,
+          "cpu_s": 497.332948,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1826576,
+            "transports": 440,
+            "variables": 314417
+          },
+          "reason": "CPU_CAP",
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1826576,
+            "transports": 440,
+            "variables": 314417
+          },
+          "status": "UNKNOWN",
+          "version": "pc2106-v1",
+          "width": 14
+        },
+        {
+          "build_cpu_s": 7.592914000000064,
+          "cap": 487.17159000000004,
+          "cpu_s": 490.170992,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1826792,
+            "transports": 440,
+            "variables": 314525
+          },
+          "reason": "CPU_CAP",
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1826792,
+            "transports": 440,
+            "variables": 314525
+          },
+          "status": "UNKNOWN",
+          "version": "pc2106-v1",
+          "width": 15
+        },
+        {
+          "build_cpu_s": 7.898218000000001,
+          "cap": 458.33771200000024,
+          "cpu_s": 466.71937,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1827000,
+            "transports": 440,
+            "variables": 314629
+          },
+          "reason": "CPU_CAP",
+          "refinements": 0,
+          "restart_charge_cpu_s": 8,
+          "search_and_check_cpu_s": 458.71937,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1827000,
+            "transports": 440,
+            "variables": 314629
+          },
+          "status": "UNKNOWN",
+          "version": "pc2106-v1",
+          "width": 16
+        }
+      ],
+      "status": "UNKNOWN"
+    },
+    "tree-shuffle": {
+      "budget": 2400,
+      "cpu_s": 115.090661,
+      "known_size": null,
+      "name": "tree-shuffle",
+      "packaging_cpu_s": 0.910134,
+      "prior_cpu_charge_s": 0,
+      "rows": [
+        {
+          "build_cpu_s": 6.658190000000047,
+          "cap": 264.44444355555555,
+          "certificate": {
+            "checker_log": {
+              "bytes": 453,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/8/check.log",
+              "sha256": "1ae2e2270238b0b5feb2368c98451990cd75e517d731686638b8d2a6e5deeb8c"
+            },
+            "cnf": {
+              "bytes": 35925141,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/8/formula.cnf",
+              "sha256": "73e2a32c5b92acdcde4b2d366bac9e1ef4342532d953e7612517cfdea725494e"
+            },
+            "drat": {
+              "bytes": 711845,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/8/refutation.drat",
+              "sha256": "45e61076f680a43e5eae1419a84611a6de90bb57538e2a61411f2ecf2c6219d0"
+            },
+            "packed_drat": {
+              "bytes": 300654,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/8/refutation.drat.gz",
+              "sha256": "d76133f4b9771d32cd488a8d090dcca6dbde4a1b542599090696dcf36a776127"
+            }
+          },
+          "checker_cpu_s": 2.478281000000038,
+          "cpu_s": 9.69519,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1512398,
+            "transports": 295,
+            "variables": 288001
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1512398,
+            "transports": 295,
+            "variables": 288001
+          },
+          "solver_cpu_s": 7.216893000000027,
+          "stats": {
+            "conflicts": 87,
+            "decisions": 1223,
+            "propagations": 1282309,
+            "restarts": 4
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 8
+        },
+        {
+          "build_cpu_s": 6.639557000000025,
+          "cap": 296.28608575,
+          "certificate": {
+            "checker_log": {
+              "bytes": 456,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/9/check.log",
+              "sha256": "e07d63464b762fffea7d6ecb8a8a5734e2744b920d26375f2a81aaca19170c70"
+            },
+            "cnf": {
+              "bytes": 35931229,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/9/formula.cnf",
+              "sha256": "b92d3d6a59e609b0e28d9a70de851311b4e95a7a5eccebd8a828e7973774f589"
+            },
+            "drat": {
+              "bytes": 1030560,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/9/refutation.drat",
+              "sha256": "87ac6fe90c525be14b6b1b0bc300bc1f49748325302ca5f29a61fcc6f46d4dfd"
+            },
+            "packed_drat": {
+              "bytes": 468919,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/9/refutation.drat.gz",
+              "sha256": "d633f0970e8ff85afebc1a84703207739c978fdb17e8f6ca4369e7beef2d89da"
+            }
+          },
+          "checker_cpu_s": 2.6096709999999916,
+          "cpu_s": 10.377524,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1512662,
+            "transports": 295,
+            "variables": 288133
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1512662,
+            "transports": 295,
+            "variables": 288133
+          },
+          "solver_cpu_s": 7.767843000000028,
+          "stats": {
+            "conflicts": 159,
+            "decisions": 1230,
+            "propagations": 3459976,
+            "restarts": 15
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 9
+        },
+        {
+          "build_cpu_s": 6.796202999999991,
+          "cap": 337.1276368571429,
+          "certificate": {
+            "checker_log": {
+              "bytes": 458,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/10/check.log",
+              "sha256": "f51efff6b65ffebaf384322b1b02e346179102187be463124d34f59b9dabfe6b"
+            },
+            "cnf": {
+              "bytes": 35937365,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/10/formula.cnf",
+              "sha256": "b93e6b20bd2dfa48a11f68e66be18c2b62cd514b3443b039ee92e35b7c70f774"
+            },
+            "drat": {
+              "bytes": 3078144,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/10/refutation.drat",
+              "sha256": "9cc50469611d4fff098701eff7d54105aba7a1d10627566324aa7aef695a8eb6"
+            },
+            "packed_drat": {
+              "bytes": 1199542,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/10/refutation.drat.gz",
+              "sha256": "d7a64552149c7d6f316bf98e31355242dcc62b467cb27dc9d5bbe5ab055ce2c1"
+            }
+          },
+          "checker_cpu_s": 2.980862000000002,
+          "cpu_s": 11.313935,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1512918,
+            "transports": 295,
+            "variables": 288261
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1512918,
+            "transports": 295,
+            "variables": 288261
+          },
+          "solver_cpu_s": 8.333063999999979,
+          "stats": {
+            "conflicts": 312,
+            "decisions": 560,
+            "propagations": 4094554,
+            "restarts": 11
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 10
+        },
+        {
+          "build_cpu_s": 6.86378400000001,
+          "cap": 391.42725449999995,
+          "certificate": {
+            "checker_log": {
+              "bytes": 459,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/11/check.log",
+              "sha256": "ea40f25a61f55990e327601b56d1f09d8d42790f47587678cf1072dc91ecfa1a"
+            },
+            "cnf": {
+              "bytes": 35943097,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/11/formula.cnf",
+              "sha256": "b3b265100fcd00a8d1b822e3d210d30af51c34e2284af0ef4059869c16e8041c"
+            },
+            "drat": {
+              "bytes": 1006706,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/11/refutation.drat",
+              "sha256": "4b8f75617b4408028ab05000700ac6bc6ce33b1b54814ce6b71286627ee024a4"
+            },
+            "packed_drat": {
+              "bytes": 457772,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/11/refutation.drat.gz",
+              "sha256": "0d6d082ed35879e0d53cac3e33759ea540161684a761d23b77bf291238888b35"
+            }
+          },
+          "checker_cpu_s": 2.7122849999999517,
+          "cpu_s": 11.275439,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1513166,
+            "transports": 295,
+            "variables": 288385
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1513166,
+            "transports": 295,
+            "variables": 288385
+          },
+          "solver_cpu_s": 8.56314500000002,
+          "stats": {
+            "conflicts": 290,
+            "decisions": 2311,
+            "propagations": 5423917,
+            "restarts": 38
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 11
+        },
+        {
+          "build_cpu_s": 6.770462000000009,
+          "cap": 467.45365059999995,
+          "certificate": {
+            "checker_log": {
+              "bytes": 459,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/12/check.log",
+              "sha256": "7cacf9d7bdfece7c995434a31255bbb393a8ebb6b7b316e0273fb9daa4d39b52"
+            },
+            "cnf": {
+              "bytes": 35948433,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/12/formula.cnf",
+              "sha256": "118feb33aaf39cdfe83f01a74255d1f71b62f9ca70dfb3110b8ab262722669d6"
+            },
+            "drat": {
+              "bytes": 2760805,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/12/refutation.drat",
+              "sha256": "a2cad8cb95648860e8a52c0d6865da52e589844953c9ffc446c1fbf84bb60214"
+            },
+            "packed_drat": {
+              "bytes": 1082850,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/12/refutation.drat.gz",
+              "sha256": "cb9cf06fd6b32ca8d251e1a285e03672e2d80d1e5a947fb32b5cc3a09afe5a79"
+            }
+          },
+          "checker_cpu_s": 3.1952310000000352,
+          "cpu_s": 12.224075,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1513406,
+            "transports": 295,
+            "variables": 288505
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1513406,
+            "transports": 295,
+            "variables": 288505
+          },
+          "solver_cpu_s": 9.028829999999914,
+          "stats": {
+            "conflicts": 530,
+            "decisions": 2438,
+            "propagations": 6490940,
+            "restarts": 47
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 12
+        },
+        {
+          "build_cpu_s": 6.828542000000084,
+          "cap": 581.25623275,
+          "certificate": {
+            "checker_log": {
+              "bytes": 461,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/13/check.log",
+              "sha256": "33d5799d156741a41c02b9e28dc99ad213fc521aa1e38944e1c156b7d2409d21"
+            },
+            "cnf": {
+              "bytes": 35953738,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/13/formula.cnf",
+              "sha256": "756ccd93829356f65e1f57c767e0884ee21b4f7f79107c82a1d74d31f78ddcd5"
+            },
+            "drat": {
+              "bytes": 2752075,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/13/refutation.drat",
+              "sha256": "1f61d45c0dd1ab338dafbe581cda417796bbc929c1caf109b16dc7f3fc756e8a"
+            },
+            "packed_drat": {
+              "bytes": 1068634,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/13/refutation.drat.gz",
+              "sha256": "030ff318404991ae9918c5425846d41e9467afd9db5c663ea566eb1a2631436e"
+            }
+          },
+          "checker_cpu_s": 3.171553000000017,
+          "cpu_s": 12.869104,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1513638,
+            "transports": 295,
+            "variables": 288621
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1513638,
+            "transports": 295,
+            "variables": 288621
+          },
+          "solver_cpu_s": 9.697538000000009,
+          "stats": {
+            "conflicts": 934,
+            "decisions": 8733,
+            "propagations": 10978671,
+            "restarts": 29
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 13
+        },
+        {
+          "build_cpu_s": 6.760687999999959,
+          "cap": 770.7120243333333,
+          "certificate": {
+            "checker_log": {
+              "bytes": 460,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/14/check.log",
+              "sha256": "7c7986628122fc09ba845a4b2e139241b84234c104bb815397ccb0ae8a9abf09"
+            },
+            "cnf": {
+              "bytes": 35958653,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/14/formula.cnf",
+              "sha256": "f6871fbd8426e13e9500444171065c63a74e9f3f028926ff6f146023e33bc1a5"
+            },
+            "drat": {
+              "bytes": 2750399,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/14/refutation.drat",
+              "sha256": "da972012e2020560eb5f65635bb225f0acfe1859c0b95ee80385099ff5f4ad91"
+            },
+            "packed_drat": {
+              "bytes": 1069295,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/14/refutation.drat.gz",
+              "sha256": "1d3f18f95d703afdf4c4914bf20d12cf2fb5fac5a6b6c797e2cba3e52eb3e4cc"
+            }
+          },
+          "checker_cpu_s": 3.285633999999959,
+          "cpu_s": 12.853271,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1513862,
+            "transports": 295,
+            "variables": 288733
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1513862,
+            "transports": 295,
+            "variables": 288733
+          },
+          "solver_cpu_s": 9.567624000000023,
+          "stats": {
+            "conflicts": 1231,
+            "decisions": 8928,
+            "propagations": 8158444,
+            "restarts": 89
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 14
+        },
+        {
+          "build_cpu_s": 6.803774999999973,
+          "cap": 1149.6325024999999,
+          "certificate": {
+            "checker_log": {
+              "bytes": 461,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/15/check.log",
+              "sha256": "4816ddf3c69ee1efb0fb7fed632a49f7b6867962cbd1b66a13138f25aa40ee06"
+            },
+            "cnf": {
+              "bytes": 35963175,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/15/formula.cnf",
+              "sha256": "4e8347a3fa3a408253305aad8b70df05cbaf1ef4792d00a33a0aae1804e5485b"
+            },
+            "drat": {
+              "bytes": 2997641,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/15/refutation.drat",
+              "sha256": "c6761909b8c3dfe64a8453a2e91979b7a368a25b1d9d4485a291c96d70e09f69"
+            },
+            "packed_drat": {
+              "bytes": 1174526,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/15/refutation.drat.gz",
+              "sha256": "44f65038a5531c4837016b4c77fcd0d5e815e2e10a4f4b48e44168ce0ef31125"
+            }
+          },
+          "checker_cpu_s": 4.007364000000052,
+          "cpu_s": 17.157704,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1514078,
+            "transports": 295,
+            "variables": 288841
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1514078,
+            "transports": 295,
+            "variables": 288841
+          },
+          "solver_cpu_s": 13.150327999999945,
+          "stats": {
+            "conflicts": 2169,
+            "decisions": 12531,
+            "propagations": 21771596,
+            "restarts": 198
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 15
+        },
+        {
+          "build_cpu_s": 6.788373999999976,
+          "cap": 2282.087743,
+          "certificate": {
+            "checker_log": {
+              "bytes": 464,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/16/check.log",
+              "sha256": "c7e918a88bf813e0ad4286c6a84febc63367075958b94cdd4f6a139014e81ee7"
+            },
+            "cnf": {
+              "bytes": 35967758,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/16/formula.cnf",
+              "sha256": "0538c880bea45ae91351dff7deeb26d1e9efba62837442501dad8619f33d1752"
+            },
+            "drat": {
+              "bytes": 6599471,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/16/refutation.drat",
+              "sha256": "c884d45a0bf13158cdd5c0ddca14782f3b566620c4529ab9f6b3cad36ea2a7c4"
+            },
+            "packed_drat": {
+              "bytes": 2608172,
+              "path": "results/controlproof_2106_20261130/generated/sheets/tree-shuffle/16/refutation.drat.gz",
+              "sha256": "fa170412f0399c8d50dbe6cfdfabf19eb910892381b43a54fba63f4d4cbd17e4"
+            }
+          },
+          "checker_cpu_s": 4.780452999999966,
+          "cpu_s": 17.324419,
+          "initial": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1514286,
+            "transports": 295,
+            "variables": 288945
+          },
+          "refinement_anchors": [],
+          "refinements": 0,
+          "shape": {
+            "added_anchors": 0,
+            "anchors": 161,
+            "clauses": 1514286,
+            "transports": 295,
+            "variables": 288945
+          },
+          "solver_cpu_s": 12.54395199999999,
+          "stats": {
+            "conflicts": 1892,
+            "decisions": 10474,
+            "propagations": 17754843,
+            "restarts": 124
+          },
+          "status": "KEYLESS",
+          "version": "pc2106-v1",
+          "width": 16
+        }
+      ],
+      "status": "KEYLESS"
+    }
+  },
+  "status": "FAIL",
+  "utc": "2026-11-30T01:56:21.372+00:00"
+}

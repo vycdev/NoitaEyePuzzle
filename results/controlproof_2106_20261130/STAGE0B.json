@@ -1,0 +1,103 @@
+{
+  "committed_solver_cpu_s": 21.457725,
+  "cpu_s": 43.842017999999996,
+  "elapsed_awake_s": 547.727,
+  "published": {
+    "certificate": {
+      "checker_log": {
+        "bytes": 464,
+        "path": "results/controlproof_2106_20261130/generated/clock_zero/full/check.log",
+        "sha256": "aef5641ef9248ca238716212a589dc079300130794d0a3cf8d67e0526f3d5338"
+      },
+      "cnf": {
+        "bytes": 5246187,
+        "path": "results/controlproof_2106_20261130/generated/clock_zero/full/formula.cnf",
+        "sha256": "0e1fd12f51faee33ff0c26a63769d2439d1251cee115589d6ca83ea8f62412e8"
+      },
+      "drat": {
+        "bytes": 6328726,
+        "path": "results/controlproof_2106_20261130/generated/clock_zero/full/refutation.drat",
+        "sha256": "dd5bacb9c8259c6942e367ff9c87607647f576aea996d3a20d38b312f9e4884d"
+      }
+    },
+    "clauses": 300263,
+    "cnf": {
+      "bytes": 5246187,
+      "path": "results/controlproof_2106_20261130/generated/clock_zero/full/formula.cnf",
+      "sha256": "0e1fd12f51faee33ff0c26a63769d2439d1251cee115589d6ca83ea8f62412e8"
+    },
+    "solver_cpu_s": 16.948704,
+    "stats": {
+      "conflicts": 31998,
+      "decisions": 182266,
+      "propagations": 41707724,
+      "restarts": 1706
+    },
+    "status": "UNSAT",
+    "total_cpu_s": 22.250751,
+    "variables": 49049
+  },
+  "remaining_awake_s": 13852.273,
+  "status": "HOLDS",
+  "synthetic": {
+    "satisfying": {
+      "clauses": 743,
+      "cnf": {
+        "bytes": 8873,
+        "path": "results/controlproof_2106_20261130/generated/clock_zero/satisfying/formula.cnf",
+        "sha256": "7fafe176b1c981964d45907238b07ca1434cf716d3c33f79130da7ba27f37c89"
+      },
+      "solver_cpu_s": 0.00682300000000069,
+      "stats": {
+        "conflicts": 8,
+        "decisions": 30,
+        "propagations": 411,
+        "restarts": 0
+      },
+      "status": "SAT",
+      "total_cpu_s": 0.008334999999998871,
+      "variables": 233,
+      "witness": {
+        "bytes": 133,
+        "path": "results/controlproof_2106_20261130/generated/clock_zero/satisfying/witness.json",
+        "sha256": "2aefd3b064d7aa0a2b8235860a631171d846c5dbd065bd39606f984faa1e3c08"
+      }
+    },
+    "violating": {
+      "certificate": {
+        "checker_log": {
+          "bytes": 432,
+          "path": "results/controlproof_2106_20261130/generated/clock_zero/violating/check.log",
+          "sha256": "618cca67262aa96e89d083645e41cdd453cea5bae41a138c095ed3ab5ff05f33"
+        },
+        "cnf": {
+          "bytes": 3454,
+          "path": "results/controlproof_2106_20261130/generated/clock_zero/violating/formula.cnf",
+          "sha256": "04eaf2020ffcbdbb0fb22ff2e0c83da88e40437859c2ae799a5e67d9ec156f64"
+        },
+        "drat": {
+          "bytes": 750,
+          "path": "results/controlproof_2106_20261130/generated/clock_zero/violating/refutation.drat",
+          "sha256": "8cc6e78f4b07f9c448433df661f5afdb2060560f3aaba6d3bea789799a8e56a3"
+        }
+      },
+      "clauses": 310,
+      "cnf": {
+        "bytes": 3454,
+        "path": "results/controlproof_2106_20261130/generated/clock_zero/violating/formula.cnf",
+        "sha256": "04eaf2020ffcbdbb0fb22ff2e0c83da88e40437859c2ae799a5e67d9ec156f64"
+      },
+      "solver_cpu_s": 0.0034269999999985146,
+      "stats": {
+        "conflicts": 10,
+        "decisions": 15,
+        "propagations": 175,
+        "restarts": 1
+      },
+      "status": "UNSAT",
+      "total_cpu_s": 0.12520699999999607,
+      "variables": 126
+    }
+  },
+  "utc": "2026-11-30T00:27:09.732+00:00"
+}

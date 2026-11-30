@@ -1,0 +1,237 @@
+{
+  "allocation": "One exact fixed-size call at each size, smallest first. Each takes the remaining CPU budget less a two-second reserve, divided by the count of sizes still untried.",
+  "archived_origins": {
+    "2097-near": {
+      "bytes": 13013,
+      "path": "results/sizefreecrib_2097_20261129/generated/portfolio/near/packet.json",
+      "sha256": "092c99cef56e8a4503ac25126f9d18362c666fcae74f55f30018e5189b417a6b"
+    },
+    "2097-tree-shuffle": {
+      "bytes": 13000,
+      "path": "results/sizefreecrib_2097_20261129/generated/portfolio/tree-shuffle/packet.json",
+      "sha256": "23c7958ee1d4d464163f1c8273aafd4168aef732434f61e7c2526a1720fed82f"
+    },
+    "D1": {
+      "bytes": 12974,
+      "path": "results/sizefreecrib_2097_20261129/generated/profile/D1-input.json",
+      "sha256": "d4ea3f96f69f50525420cd23ca6757a9a78b5dff9c1b46834dc65fb9b69467c5"
+    },
+    "D2": {
+      "bytes": 13000,
+      "path": "results/sizefreecrib_2097_20261129/generated/profile/D2-input.json",
+      "sha256": "454daa1bc254defabd6a57ca3fd3f18509b30795be2782545a3d5c946f5fcc96"
+    },
+    "D3": {
+      "bytes": 13013,
+      "path": "results/sizefreecrib_2097_20261129/generated/profile/D3-input.json",
+      "sha256": "72a0b009f8618b558f30ec5212bd59e7c8668d27f8b6cac3328da7aa99f6bc9b"
+    },
+    "D4": {
+      "bytes": 12987,
+      "path": "results/sizefreecrib_2097_20261129/generated/profile/D4-input.json",
+      "sha256": "5a0540b8d34f247d104b90785a81919d5d67911ccf49e7e04a37a5c1d9fe37b2"
+    },
+    "EN1": {
+      "bytes": 13039,
+      "path": "results/cribgate_2100_20261129/generated/solver/inputs/37bcfbacc8652141839b.json",
+      "sha256": "2f5347047b42a0cfa2a49fb4424dbdb7fadad8e8be466d7c5c3fb83465bcb29e"
+    },
+    "EN2": {
+      "bytes": 13017,
+      "path": "results/cribgate_2100_20261129/generated/solver/inputs/8392165ea380915fc973.json",
+      "sha256": "49db3a8adb83b93cb54fbb98a51840d817c773536cbc395eb300fe5136b76d34"
+    },
+    "FI1": {
+      "bytes": 12967,
+      "path": "results/cribgate_2100_20261129/generated/solver/inputs/ea51b31a7350176392ad.json",
+      "sha256": "8a089f182371c8f40042a6c9df0d07e41e533dec5756df878c9fa80cf857bb02"
+    },
+    "FI2": {
+      "bytes": 13005,
+      "path": "results/cribgate_2100_20261129/generated/solver/inputs/278bf0b3f821374cb593.json",
+      "sha256": "c1dfe24339980250613e9269a03d8d73ff233be836cc594f001e559f8aafc04f"
+    },
+    "W4": {
+      "bytes": 13061,
+      "path": "results/cribgate_2100_20261129/generated/solver/inputs/2c2b8356f9b697f21bec.json",
+      "sha256": "90aafd56607a58fc8d1df65cfdae9036367b02535218cda81bcee6ffdbeddf49"
+    },
+    "tree-shuffle": {
+      "bytes": 12967,
+      "path": "results/cribgate_2100_20261129/generated/solver/inputs/3f9a1c3ca40a5df0e855.json",
+      "sha256": "148351f61c8c83177e47b7c61105cc216970b94bf0b50f6f550fd544b6ed8e33"
+    }
+  },
+  "cap_scope": "Count formula build, solving, and independent checking. Packaging is recorded separately.",
+  "control_bar": "Both P31 W4 and tree-shuffle require verified proofs at all nine sizes. Only after this pass run the two optional legacy controls if the time cap permits.",
+  "control_budget_cpu_s": 2400,
+  "control_order": [
+    "W4",
+    "tree-shuffle"
+  ],
+  "elapsed_awake_s": 857.723,
+  "optional_order": [
+    "2097-tree-shuffle",
+    "2097-near"
+  ],
+  "packets": {
+    "2097-near": {
+      "bytes": 13013,
+      "path": "results/controlproof_2106_20261130/generated/inputs/2097-near.json",
+      "sha256": "092c99cef56e8a4503ac25126f9d18362c666fcae74f55f30018e5189b417a6b"
+    },
+    "2097-tree-shuffle": {
+      "bytes": 13000,
+      "path": "results/controlproof_2106_20261130/generated/inputs/2097-tree-shuffle.json",
+      "sha256": "23c7958ee1d4d464163f1c8273aafd4168aef732434f61e7c2526a1720fed82f"
+    },
+    "D1": {
+      "bytes": 12974,
+      "path": "results/controlproof_2106_20261130/generated/inputs/D1.json",
+      "sha256": "d4ea3f96f69f50525420cd23ca6757a9a78b5dff9c1b46834dc65fb9b69467c5"
+    },
+    "D2": {
+      "bytes": 13000,
+      "path": "results/controlproof_2106_20261130/generated/inputs/D2.json",
+      "sha256": "454daa1bc254defabd6a57ca3fd3f18509b30795be2782545a3d5c946f5fcc96"
+    },
+    "D3": {
+      "bytes": 13013,
+      "path": "results/controlproof_2106_20261130/generated/inputs/D3.json",
+      "sha256": "72a0b009f8618b558f30ec5212bd59e7c8668d27f8b6cac3328da7aa99f6bc9b"
+    },
+    "D4": {
+      "bytes": 12987,
+      "path": "results/controlproof_2106_20261130/generated/inputs/D4.json",
+      "sha256": "5a0540b8d34f247d104b90785a81919d5d67911ccf49e7e04a37a5c1d9fe37b2"
+    },
+    "EN1": {
+      "bytes": 13039,
+      "path": "results/controlproof_2106_20261130/generated/inputs/EN1.json",
+      "sha256": "2f5347047b42a0cfa2a49fb4424dbdb7fadad8e8be466d7c5c3fb83465bcb29e"
+    },
+    "EN2": {
+      "bytes": 13017,
+      "path": "results/controlproof_2106_20261130/generated/inputs/EN2.json",
+      "sha256": "49db3a8adb83b93cb54fbb98a51840d817c773536cbc395eb300fe5136b76d34"
+    },
+    "FI1": {
+      "bytes": 12967,
+      "path": "results/controlproof_2106_20261130/generated/inputs/FI1.json",
+      "sha256": "8a089f182371c8f40042a6c9df0d07e41e533dec5756df878c9fa80cf857bb02"
+    },
+    "FI2": {
+      "bytes": 13005,
+      "path": "results/controlproof_2106_20261130/generated/inputs/FI2.json",
+      "sha256": "c1dfe24339980250613e9269a03d8d73ff233be836cc594f001e559f8aafc04f"
+    },
+    "W4": {
+      "bytes": 13061,
+      "path": "results/controlproof_2106_20261130/generated/inputs/W4.json",
+      "sha256": "90aafd56607a58fc8d1df65cfdae9036367b02535218cda81bcee6ffdbeddf49"
+    },
+    "tree-shuffle": {
+      "bytes": 12967,
+      "path": "results/controlproof_2106_20261130/generated/inputs/tree-shuffle.json",
+      "sha256": "148351f61c8c83177e47b7c61105cc216970b94bf0b50f6f550fd544b6ed8e33"
+    }
+  },
+  "remaining_awake_s": 13542.277,
+  "sizes": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "sources": [
+    {
+      "bytes": 9823,
+      "path": "scripts/cp2106_run.py",
+      "sha256": "926b14cdbb8bc9fbb595187a1dcb94d69d19da24878f7fbf82e0fa2709ca4623"
+    },
+    {
+      "bytes": 12829,
+      "path": "scripts/cp2106_model.py",
+      "sha256": "9a49fe4a1d54acc8aa7d4a13af431f1907047c7790bfe4c63551af8bfeb45161"
+    },
+    {
+      "bytes": 11496,
+      "path": "scripts/cp2106_engine.py",
+      "sha256": "1b857ffc687e20f09a3a423c8db2313970303c076b0c53c297ea4352bcbbc8cb"
+    },
+    {
+      "bytes": 5376,
+      "path": "scripts/cp2106_intake.py",
+      "sha256": "c4274a0468632232e13ce7dc08c5bc9e497c0ff5df602888cbea1a05b81b5b2e"
+    },
+    {
+      "bytes": 6345,
+      "path": "scripts/cp2106_reset.py",
+      "sha256": "cd6f8c4bc5294a1df3926448b20e13d446e6e746c227c4472a2934c206d38f0b"
+    },
+    {
+      "bytes": 2976,
+      "path": "scripts/cp2106_proof.py",
+      "sha256": "93486952561bc47c8670e2d267f7df3bfbc6b1f4de7cb2dd9e495c3785740e50"
+    }
+  ],
+  "stage3_bar": "Both primary controls pass and at least 3600 measured awake seconds remain.",
+  "status": "FROZEN_BEFORE_STAGE1",
+  "truth": {
+    "D1": {
+      "known_size": 10,
+      "planted_roundtrip": true
+    },
+    "D2": {
+      "known_size": 10,
+      "planted_roundtrip": true
+    },
+    "D3": {
+      "known_size": 9,
+      "planted_roundtrip": true
+    },
+    "D4": {
+      "known_size": 16,
+      "planted_roundtrip": true
+    },
+    "EN1": {
+      "known_size": 11,
+      "planted_roundtrip": true
+    },
+    "EN2": {
+      "known_size": 10,
+      "planted_roundtrip": true
+    },
+    "FI1": {
+      "known_size": 9,
+      "planted_roundtrip": true
+    },
+    "FI2": {
+      "known_size": 8,
+      "planted_roundtrip": true
+    }
+  },
+  "truth_bar": "No complete proof at a true size and no unchecked reported proof. A false refutation or failed certificate aborts immediately.",
+  "truth_budget_cpu_s": 300,
+  "truth_order": [
+    "EN1",
+    "FI1",
+    "EN2",
+    "FI2",
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "truth_prior_cpu_s": {
+    "EN1": 205
+  },
+  "utc": "2026-11-30T00:32:19.730+00:00",
+  "verdict_rule": "KEY requires independent whole-sheet replay. KEYLESS requires a verified DRAT proof. A CPU or artifact cap leaves UNKNOWN.",
+  "version": "pc2106-v1"
+}
