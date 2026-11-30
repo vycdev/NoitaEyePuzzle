@@ -1,0 +1,109 @@
+{
+  "awake_s": 483.674,
+  "by_sheet": {
+    "EN": {
+      "count": 201,
+      "counts": {
+        "REFUTED": 200,
+        "SURVIVES_CAPPED": 1
+      },
+      "cpu_s": 30.452061,
+      "refuted_cpu_mean_s": 0.0015947249999999945
+    },
+    "FI": {
+      "count": 201,
+      "counts": {
+        "REFUTED": 200,
+        "SURVIVES_CAPPED": 1
+      },
+      "cpu_s": 51.73929899999999,
+      "refuted_cpu_mean_s": 0.10817267999999995
+    }
+  },
+  "calls": {
+    "bytes": 79281,
+    "path": "results/eyebank_2125_20261130/STAGE1_CALLS.jsonl",
+    "sha256": "18d12b121ccad75a4a5de739ed295b4ddbcb1f61431ee50d2770a80f56731011"
+  },
+  "controls": {
+    "bytes": 1326,
+    "path": "results/eyebank_2125_20261130/PLANTS.json",
+    "sha256": "da204cfc5c56ed55c196c034df053ea67f0d8fc55ead44f5fed4bc72b6717859"
+  },
+  "elapsed_awake_s": 54.58261266699992,
+  "eye_awake_s_left": 11516.326,
+  "freeze": {
+    "bytes": 5189,
+    "path": "results/eyebank_2125_20261130/FREEZE.json",
+    "sha256": "53597530a988fa3ac825b7e9ac996d442a8df8f60bbfe611b18bc7ce0bd6029d"
+  },
+  "planted": [
+    {
+      "awake_s": 31.465792,
+      "bank_index": 738,
+      "by_size": {
+        "10": "UNRESOLVED_CPU_CAP",
+        "11": "UNRESOLVED_CPU_CAP",
+        "12": "UNRESOLVED_CPU_CAP",
+        "13": "UNRESOLVED_CPU_CAP",
+        "14": "UNRESOLVED_CPU_CAP",
+        "15": "UNRESOLVED_CPU_CAP",
+        "16": "UNRESOLVED_CPU_CAP",
+        "8": "UNRESOLVED_CPU_CAP",
+        "9": "UNRESOLVED_CPU_CAP"
+      },
+      "cpu_s": 30.133116,
+      "planted": true,
+      "sheet": "EN",
+      "status": "SURVIVES_CAPPED"
+    },
+    {
+      "awake_s": 31.471292,
+      "bank_index": 2957,
+      "by_size": {
+        "10": "UNRESOLVED_CPU_CAP",
+        "11": "UNRESOLVED_CPU_CAP",
+        "12": "UNRESOLVED_CPU_CAP",
+        "13": "UNRESOLVED_CPU_CAP",
+        "14": "UNRESOLVED_CPU_CAP",
+        "15": "UNRESOLVED_CPU_CAP",
+        "16": "UNRESOLVED_CPU_CAP",
+        "8": "UNRESOLVED_CPU_CAP",
+        "9": "UNRESOLVED_CPU_CAP"
+      },
+      "cpu_s": 30.104763,
+      "planted": true,
+      "sheet": "FI",
+      "status": "SURVIVES_CAPPED"
+    }
+  ],
+  "resources": {
+    "launcher_guard": [
+      "RLIMIT_AS=504994201600 private_vm_budget=5368709120 hard_CPU=14400"
+    ],
+    "max_rss_bytes": 1435713536,
+    "max_sampled_threads": 1,
+    "memory_private_bytes": [
+      5306269696,
+      5306253312,
+      5306171392,
+      5301665792
+    ],
+    "minimum_free_before_launch": 87244800000,
+    "process_launches": 4
+  },
+  "status": "PASS",
+  "total": {
+    "count": 402,
+    "counts": {
+      "REFUTED": 400,
+      "SURVIVES_CAPPED": 2
+    },
+    "cpu_s": 82.19135999999999,
+    "refuted_cpu_mean_s": 0.05488370249999997
+  },
+  "utc": "2026-11-30T08:34:02.676+00:00",
+  "wrong_survival_rate": 0.0,
+  "wrong_survivors": 0,
+  "wrong_trials": 400
+}

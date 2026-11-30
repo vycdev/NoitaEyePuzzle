@@ -1,0 +1,147 @@
+{
+  "archive": {
+    "bytes": 20993,
+    "path": "results/rangecheck_2124_20261130/IMPORTED.json",
+    "sha256": "c9b7f7e55b0f396e753cd2f7190b15ef53abaefa57f503c4ac19d25a62ffefeb"
+  },
+  "bank_size": 8240,
+  "batch": true,
+  "cpu_cap_per_crib_s": 30,
+  "depth_per_body": 30,
+  "eye_input": "data/derived/trigrams.csv",
+  "eye_order": "published order, strip the first glyph of each body",
+  "eye_stop_rule": {
+    "checkpoint_every": 250,
+    "closeout_reserve_s": 2400,
+    "deadline_awake": 1562070.118142208,
+    "first_sample": 500,
+    "hard_deadline_awake": 1564470.118142208,
+    "stop_if_survivors_gt": 50
+  },
+  "harness": [
+    {
+      "bytes": 4535,
+      "path": "scripts/eb2125_plants.py",
+      "sha256": "1eeca55752772d8b3a48f3eb048d61ae56c0f7dc7c91944e1facefe09c90f3a8"
+    },
+    {
+      "bytes": 8441,
+      "path": "scripts/eb2125_pool.py",
+      "sha256": "f76a566567e77293a2e0a9808c1dd02553ea316f2f678dfd38d6df54e045b692"
+    },
+    {
+      "bytes": 5284,
+      "path": "scripts/eb2125_protocol.py",
+      "sha256": "f719797c960d743f079f18624b8aaf57e9679b80b6f0b89228db4c4fe4b5a4bf"
+    },
+    {
+      "bytes": 4144,
+      "path": "scripts/eb2125_replay.py",
+      "sha256": "bc571729529b79ac82f82c2705a2c31eaccf1ca2bee05707740d2fa84984434e"
+    },
+    {
+      "bytes": 13060,
+      "path": "scripts/eb2125_run.py",
+      "sha256": "77ef354ab8da03256602dc21ac237f1f551b9b8ff391d26dd958aa381d1222e2"
+    },
+    {
+      "bytes": 2809,
+      "path": "scripts/eb2125_worker.py",
+      "sha256": "033ec9a93051a8cc6ad9fcc1c9b78dd83526f044734c20eb99e708eb75aa6922"
+    }
+  ],
+  "model": "tg2103-v1 all-size range decision",
+  "order": {
+    "bytes": 64813,
+    "path": "results/eyebank_2125_20261130/BANK_ORDER.json",
+    "sha256": "a3c9b22f274310bee686ef53f1fe8f29bdd9741473dffa32027f8233eff63d3f"
+  },
+  "order_seed": "eb2125/20261130/bank-order/v1",
+  "outcomes": {
+    "REFUTED": "all sizes 8\u201316 proved impossible within cap",
+    "SURVIVES_CAPPED": "the all-size call hit its CPU cap",
+    "SURVIVES_CONSISTENT": "the all-size formula certified a consistent assignment"
+  },
+  "parent_freeze": {
+    "bytes": 3132,
+    "path": "results/rangecheck_2124_20261130/FREEZE.json",
+    "sha256": "c245bd5b9897aabfb3cae0230ce0e2a40e631b8c4cfe5f881fa487b67932bcf7"
+  },
+  "per_size_statuses": {
+    "capped": "all sizes unresolved because the all-size call capped",
+    "consistent": "one certified size if available; other sizes unresolved"
+  },
+  "positive_control": {
+    "books": {
+      "EN": {
+        "catalog": "https://www.gutenberg.org/ebooks/21137",
+        "download": "https://gutenberg.pglaf.org/2/1/1/3/21137/21137.txt",
+        "file": {
+          "bytes": 602936,
+          "path": "results/eyebank_2125_20261130/generated/books/pg21137.txt",
+          "sha256": "9df0292f462a157ece949c86cd9f741fbda8c81a2296254943ad804fa44cbdf1"
+        },
+        "normalized_sha256": "dae5e41c397a837c24118d08e37c78541da4ae5197d9e7fe0a3d90684735c226",
+        "number": 21137
+      },
+      "FI": {
+        "catalog": "https://www.gutenberg.org/ebooks/44423",
+        "download": "https://mirrors.xmission.com/gutenberg/4/4/4/2/44423/44423-0.txt",
+        "file": {
+          "bytes": 91266,
+          "path": "results/eyebank_2125_20261130/generated/books/pg44423.txt",
+          "sha256": "ad53ee8735f62085ade37766becdf29d7063e0e42a54dd47d8483162f0689ffc"
+        },
+        "normalized_sha256": "7d3fe7fc783254d34d404d86b2a9f6bdf4b8dc06514bcc4ed76a70ba29c995e5",
+        "number": 44423
+      }
+    },
+    "draw": "one uniform entry from each declared source bank; one uniform size 8\u201316 per entry",
+    "forms": {
+      "EN": {
+        "bytes": 922302,
+        "path": "results/marathon68_980_20261103/MENUS980/A27_real_ac9eb856c10d3ccdfe0ff1df3708af592515133998b46e4693de3e2301d2d9eb.jsonl",
+        "sha256": "ac9eb856c10d3ccdfe0ff1df3708af592515133998b46e4693de3e2301d2d9eb"
+      },
+      "FI": {
+        "bytes": 942897,
+        "path": "results/marathon68_980_20261103/MENUS980/A30_real_efc1983c340d1fc5861866f8a5992d2809bbbafa136b2b08e21f7f39a7405b52.jsonl",
+        "sha256": "efc1983c340d1fc5861866f8a5992d2809bbbafa136b2b08e21f7f39a7405b52"
+      }
+    },
+    "pass_rule": "both true cribs must survive; >4 wrong survivors warns but permits Eye screen",
+    "seed": "eb2125/20261130/bank-plants/v1",
+    "source_banks": {
+      "EN": "980 A27_real",
+      "FI": "980 A30_real"
+    },
+    "suffix": "nine independent continuous windows from the middle half of each public book",
+    "wrong_cribs_per_plant": 200,
+    "wrong_order": "first 200 in frozen order excluding truth"
+  },
+  "private_memory_cap_per_worker_bytes": 5368709120,
+  "sampler": {
+    "bytes": 242362,
+    "path": "results/rangecheck_2124_20261130/SAMPLER.json",
+    "sha256": "a46db74862b948cde351fd013e091c6a0e3604c8d3a6d9584daee780d967ee23"
+  },
+  "sizes": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "stage0": {
+    "bytes": 576,
+    "path": "results/eyebank_2125_20261130/STAGE0.json",
+    "sha256": "de3abcc0fd4cc75ec7d34ee86db83080d481b21642eae8c2321f80749c8a4a9b"
+  },
+  "step": 2125,
+  "utc": "2026-11-30T08:33:08.052+00:00",
+  "workers": 2
+}

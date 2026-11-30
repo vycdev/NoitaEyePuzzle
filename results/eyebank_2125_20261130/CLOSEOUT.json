@@ -1,0 +1,109 @@
+{
+  "awake_s": 578.32,
+  "control": {
+    "bytes": 2806,
+    "path": "results/eyebank_2125_20261130/STAGE1.json",
+    "sha256": "de3f3a79b9a3bcf9fa31a5bdd5b3bb53842191b33dccb4f8a4d73b643cc8f9c7"
+  },
+  "corrections": [
+    {
+      "bytes": 220,
+      "path": "results/eyebank_2125_20261130/STAGE0_RECEIPT_RETRY.json",
+      "sha256": "a7992cf51f7a7b8e764964a9bf33dfd9a2ffe9db9c983d8843298f695b42cfdd"
+    },
+    {
+      "bytes": 219,
+      "path": "results/eyebank_2125_20261130/STAGE0_RECEIPT_RETRY2.json",
+      "sha256": "91eeb89e5d8fc23dfd93b47076277060e589d842c72a99e1de09132ddf4b05be"
+    },
+    {
+      "bytes": 282,
+      "path": "results/eyebank_2125_20261130/STAGE0_REPLAY_EARLY_START.json",
+      "sha256": "b454467b9111875b9d5d645544d46bfe5277b31df8ad9bf79d29a53342bdbecd"
+    }
+  ],
+  "cpu_s": {
+    "archived_batch_replay": 0.4142120000000018,
+    "archived_original_probe": 2.757519,
+    "eye_decisions": 51.860043,
+    "freeze": 1.923177,
+    "one_successful_toy_and_pin_audit": 26.816244,
+    "practice_decisions": 82.19135999999999,
+    "receipt_check": 0.112421
+  },
+  "eye_awake_s_left": 11421.68,
+  "input_allowlist": {
+    "books": {
+      "EN": {
+        "catalog": "https://www.gutenberg.org/ebooks/21137",
+        "download": "https://gutenberg.pglaf.org/2/1/1/3/21137/21137.txt",
+        "file": {
+          "bytes": 602936,
+          "path": "results/eyebank_2125_20261130/generated/books/pg21137.txt",
+          "sha256": "9df0292f462a157ece949c86cd9f741fbda8c81a2296254943ad804fa44cbdf1"
+        },
+        "normalized_sha256": "dae5e41c397a837c24118d08e37c78541da4ae5197d9e7fe0a3d90684735c226",
+        "number": 21137
+      },
+      "FI": {
+        "catalog": "https://www.gutenberg.org/ebooks/44423",
+        "download": "https://mirrors.xmission.com/gutenberg/4/4/4/2/44423/44423-0.txt",
+        "file": {
+          "bytes": 91266,
+          "path": "results/eyebank_2125_20261130/generated/books/pg44423.txt",
+          "sha256": "ad53ee8735f62085ade37766becdf29d7063e0e42a54dd47d8483162f0689ffc"
+        },
+        "normalized_sha256": "7d3fe7fc783254d34d404d86b2a9f6bdf4b8dc06514bcc4ed76a70ba29c995e5",
+        "number": 44423
+      }
+    },
+    "eye_after_control": {
+      "bytes": 22756,
+      "path": "data/derived/trigrams.csv",
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    "form_sources": {
+      "EN": {
+        "bytes": 922302,
+        "path": "results/marathon68_980_20261103/MENUS980/A27_real_ac9eb856c10d3ccdfe0ff1df3708af592515133998b46e4693de3e2301d2d9eb.jsonl",
+        "sha256": "ac9eb856c10d3ccdfe0ff1df3708af592515133998b46e4693de3e2301d2d9eb"
+      },
+      "FI": {
+        "bytes": 942897,
+        "path": "results/marathon68_980_20261103/MENUS980/A30_real_efc1983c340d1fc5861866f8a5992d2809bbbafa136b2b08e21f7f39a7405b52.jsonl",
+        "sha256": "efc1983c340d1fc5861866f8a5992d2809bbbafa136b2b08e21f7f39a7405b52"
+      }
+    },
+    "inherited": {
+      "bytes": 20993,
+      "path": "results/rangecheck_2124_20261130/IMPORTED.json",
+      "sha256": "c9b7f7e55b0f396e753cd2f7190b15ef53abaefa57f503c4ac19d25a62ffefeb"
+    },
+    "sampler": {
+      "bytes": 242362,
+      "path": "results/rangecheck_2124_20261130/SAMPLER.json",
+      "sha256": "a46db74862b948cde351fd013e091c6a0e3604c8d3a6d9584daee780d967ee23"
+    }
+  },
+  "journal_ordinal_count": 8240,
+  "scope": {
+    "eye_decodes": 0,
+    "eye_input_reads_before_practice": 0,
+    "frame": "published order; strip first glyph",
+    "model": "one space mover, sizes 8\u201316",
+    "reader_runs": 0
+  },
+  "scratch": {
+    "bytes_kept": 758588,
+    "bytes_removed": 0,
+    "file_count": 18,
+    "free_bytes": 87244800000
+  },
+  "screen": {
+    "bytes": 473,
+    "path": "results/eyebank_2125_20261130/STAGE2.json",
+    "sha256": "c31b7b84643dc0fef0b083a1b1b5b0fda51a9e115cc1176f8272acbdc899f0be"
+  },
+  "status": "VERIFIED",
+  "utc": "2026-11-30T08:35:37.323+00:00"
+}
