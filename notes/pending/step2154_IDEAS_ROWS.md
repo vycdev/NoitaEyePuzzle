@@ -1,0 +1,8 @@
+# Step 2154 · Tier 1 gathering rows
+
+We read 28 documents and recorded 21 new information items about how The Beast and early Perplex City players used separate clues to fix settings, letter positions and reading order. Two conditional Eye ideas came from the rally's separate rank and letter numbers and a first-wave Perplex City card whose hidden clue only showed clearly in a second photo.
+
+| Tier and ID | Origin | Prediction | Later check and rough cost | Status |
+| --- | --- | --- | --- | --- |
+| Tier 1 · I2154-1 | May 2001 ARM invitation and line-up cue, plus the April 2005 Perplex City parcel ordinals. [F2154-6 and F2154-17](../gather/GATHER_2154.md#information) | An independently supplied row-pair rank and extraction offset should identify matching glyphs at the same ranks in withheld parallel panels, even across gaps. | Give public source discovery 45 min. With both fields independently established, spend 60–90 min on synthetic panels and rank-only, offset-only and joint matched permutations. Freeze before predicting equalities in a withheld panel. | Gathered, untested. [Report](../gather/GATHER_2154.md#ideas) |
+| Tier 1 · I2154-2 | SteveC's May 2005 account of an oblique image of wave 1 card #025. [F2154-18](../gather/GATHER_2154.md#information) | If a view reveals an authored overlay, two independent registered view pairs of the same Eye panel should show the same added marks at the same glyph cells. | Give public capture discovery 45 min. With two documented view pairs, budget 60–75 min after separate direction to register on non-glyph landmarks and validate the specified marks against ordinary texture, shifted registrations and re-encoding controls. | Gathered, untested. [Report](../gather/GATHER_2154.md#ideas) |
