@@ -1,9 +1,0 @@
-# Step 2152 · Tier 1 gathering rows
-
-Read 24 sources and recorded six new information items, including early archived transcriptions labelled West 1 and East 4 and a dated attribution for the trigram order. Three ideas from the old notes have test descriptions and rough costs, and no readable Eye text appeared.
-
-| Step / tier | Hypothesis or approach | Future check | Result |
-| --- | --- | --- | --- |
-| 2152 / 1 · I2152-1 | Each body starts at an independent digit offset inside a serialized coordinate block. [Breadth screen](../BREADTH_SCREEN.md#leading-short-block-framing) | Require a shared block width from 2–32 and a codebook of at most 30 triples across complete blocks and partial boundary observations. Begin with an exact support filter and planted cuts. About 1–2 hours for that filter and controls. | **GATHERED.** [Scope](../gather/GATHER_2152.md#ideas) |
-| 2152 / 1 · I2152-2 | The additive mod-83 interval model has a candidate period from 65–82. [Luna checkpoint](../LUNA_BREADTH_CHECKPOINT.md#independent-periodic-key-exclusion) | At one common period, require a scale per body that puts every phase group into an arc of at most 30 consecutive ranks. Include groups with three entries and verify by literal arc-start enumeration. About 30–45 minutes. | **GATHERED.** [Scope](../gather/GATHER_2152.md#ideas) |
-| 2152 / 1 · I2152-3 | A glyph's fixed inverse difference constrains which ranks can occur on complete paths through a body. [Matching and path design](../PLAINTEXT_DIFFERENCE_MATCHING_PATHS.md#conditional-wholebody-paths-can-reject-a-shared-inverse-value) | For each conditioned glyph, keep the ranks that occur on complete paths under some candidate inverse difference. Intersect these position domains across glyphs and compare the added pruning on exhaustive tiny controls and planted messages. About 1–2 hours. | **GATHERED.** [Scope](../gather/GATHER_2152.md#ideas) |

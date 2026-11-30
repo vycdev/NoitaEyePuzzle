@@ -1,3 +1,19 @@
+<!-- Step 2153 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2153
+
+We read nine documents and added eight pieces of information about Noita's build history and museum exhibition.
+The public build archive has a gap from July 27 to the October 15 launch, and the launch files describe a Snowy Depths teleporter called the buried eye.
+The sampled scene lists do not explicitly name the Eye Messages.
+The museum's written account describes late additions for players to discover, and the museum's interview page has no transcript for the remaining speech.
+No readable Eye text or new glyph hypothesis appeared, and the next source to read is the February 3, 2021 build's scene list.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2153 / 1 | Trace the earliest public Eye scene references through dated build texts and the museum's written chronology. | Read the February 3, 2021 beta's ordinary scene list and any explicitly named text references. About 20–30 minutes. | **GATHERED.** Nine sources, eight information items and zero new ideas. The launch text identifies a named teleporter, and an explicit panel reference remains unresolved in the sampled files. [Scope](gather/GATHER_2153.md) |
+
+<!-- End step 2153 daily entry -->
+
 <!-- Step 2150 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2150
@@ -41793,3 +41809,16 @@ Read 17 public sources and recorded 23 facts about automated decipherment and hi
 | 2151 / 1 · I2151-3 | Synchronized periodic substitution should yield similar vowel/consonant partitions for each phase from the incoming and outgoing neighbours independently. [Moler and Morrison](https://languagelog.ldc.upenn.edu/myl/Moler1983.pdf#page=7) | Freeze how the two partitions align and compare on separate bodies against phase-scrambled, shared-prefix and no-double controls. About 2–3 hours for a small period menu. | **GATHERED.** [Scope](gather/GATHER_2151.md#ideas) |
 | 2151 / 1 · I2151-4 | A shared odd-width readout of alternating hidden roles should retain one signed role profile while moving the short-column cuts by whole glyphs at different body lengths. [1934 War Department report](https://www.nsa.gov/Portals/75/documents/news-features/declassified-documents/friedman-documents/publications/FOLDER_269/41784769082379.pdf#page=11) | Infer profiles and order from synthetic training lengths. Predict phase at the cuts for a withheld length remainder and compare to independent column orders and matched opening controls. About 2–3 hours. | **GATHERED.** [Scope](gather/GATHER_2151.md#ideas) |
 | 2151 / 1 · I2151-5 | Two incomplete-column passes with the same key should leave width-multiple differences between some anchored output spans and predictable breaks at a different length. [Givierge, ch. XII](https://cnum.cnam.fr/PDF/cnum_8Y88.pdf#page=214) | Supply partial source ranks on synthetic packets, retain all possible ranks for repeated labels, and ask one two-pass order to predict held-out breaks against distinct-order and single-pass controls. About 3–5 hours with known anchor geometry. | **GATHERED.** [Scope](gather/GATHER_2151.md#ideas) |
+
+
+<!-- Folded in step 2153 · notes/pending/step2152_IDEAS_ROWS.md · 5a6887ce35382d16e90ed79c204dbba9c944ff3db1481d2a44bd9956b0b8a0c9 -->
+
+## Step 2152 · Tier 1 gathering rows
+
+Read 24 sources and recorded six new information items, including early archived transcriptions labelled West 1 and East 4 and a dated attribution for the trigram order. Three ideas from the old notes have test descriptions and rough costs, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2152 / 1 · I2152-1 | Each body starts at an independent digit offset inside a serialized coordinate block. [Breadth screen](BREADTH_SCREEN.md#leading-short-block-framing) | Require a shared block width from 2–32 and a codebook of at most 30 triples across complete blocks and partial boundary observations. Begin with an exact support filter and planted cuts. About 1–2 hours for that filter and controls. | **GATHERED.** [Scope](gather/GATHER_2152.md#ideas) |
+| 2152 / 1 · I2152-2 | The additive mod-83 interval model has a candidate period from 65–82. [Luna checkpoint](LUNA_BREADTH_CHECKPOINT.md#independent-periodic-key-exclusion) | At one common period, require a scale per body that puts every phase group into an arc of at most 30 consecutive ranks. Include groups with three entries and verify by literal arc-start enumeration. About 30–45 minutes. | **GATHERED.** [Scope](gather/GATHER_2152.md#ideas) |
+| 2152 / 1 · I2152-3 | A glyph's fixed inverse difference constrains which ranks can occur on complete paths through a body. [Matching and path design](PLAINTEXT_DIFFERENCE_MATCHING_PATHS.md#conditional-wholebody-paths-can-reject-a-shared-inverse-value) | For each conditioned glyph, keep the ranks that occur on complete paths under some candidate inverse difference. Intersect these position domains across glyphs and compare the added pruning on exhaustive tiny controls and planted messages. About 1–2 hours. | **GATHERED.** [Scope](gather/GATHER_2152.md#ideas) |

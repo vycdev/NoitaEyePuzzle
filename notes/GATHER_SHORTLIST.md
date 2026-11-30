@@ -21,4 +21,4 @@ Twenty untested ideas from the gathering notes, ranked by a judgment of plausibi
 17. [I2142-1](gather/GATHER_2142.md#ideas) Local affine windows must share one injective chart. It closes a stated gap in the published window filter. About 60–100 minutes.
 18. [I2143-2](gather/GATHER_2143.md#ideas) A shared swap partner must avoid every next reader site across bodies. The published forks make a sharp constraint under supplied readers. About 1–2 hours.
 19. [I2147-4](gather/GATHER_2147.md#ideas) Rotated banks of 28, 28 and 27 glyphs must preserve the same count alignment across bodies. Held-out counts give a check in about 1–2 hours.
-20. [I2144-1](gather/GATHER_2144.md#ideas) Lohkous-style clues encode a region's exact orthogonal span lengths. Once the regions are fixed, each clue must match an exact set. About 30–60 minutes.
+20. [I2152-2](gather/GATHER_2152.md#ideas) One common additive period from 65 to 82 puts every phase group in a cyclic arc of at most 30 ranks after a scale per body. This fills a finite gap in the older menu. About 30–45 minutes.
