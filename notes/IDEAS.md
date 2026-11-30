@@ -1,3 +1,19 @@
+<!-- Step 2164 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2164
+
+We read three official trailers and older developer accounts to see what the makers had shown before launch.
+Three preview recordings show the same October 12 test version, including a session the day before release.
+Its notes date two changes to the way Emerald Tablet writing appeared.
+A photographed development note mentions hiding secret writing in background art, and its author and date are still unknown.
+No readable Eye text appeared, and the sources leave the panels' arrival date open.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2164 / 1 | Read maker footage and archival publicity, then date the October 14 press copy and compare the clues Nolla publicly described. | Date and attribute the museum's handwritten secret-language sheet using public exhibition images and recorded maker talks. About 45–60 minutes. | **GATHERED.** 98 minutes 26 seconds of reading and source checks, 40 sources, 34 findings and no new glyph idea. Three recordings show the October 12 beta stamp. No readable Eye text. [Report](gather/GATHER_2164.md) |
+
+<!-- End step 2164 daily entry -->
+
 <!-- Step 2161 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2161
@@ -15,6 +31,37 @@ The press records still give no exact build identifier or Eye-panel sighting, an
 | 2161 / 1 · I2161-2 | A documented pair of views of the same inscription could fix a single reflection of Eye position and pupil direction, as in the account of the Meditation Chamber. | Seek a same-object pair and independent orientation record. About 30–45 minutes. With both, allow another 30–45 minutes for an authorized comparison against wrong views. | **GATHERED.** Untested and conditional on finding both records. [Scope](gather/GATHER_2161.md#ideas) |
 
 <!-- End step 2161 daily entry -->
+
+<!-- Step 2162 gathering handoff -->
+Public Chinese, Russian, Japanese and English sources give three concrete ideas about indexing books, holding cards and resetting after double letters. The archive and Steam follow-ups sharpen which claims are observations, and no verified readable Eye text appeared.
+
+| Step / tier | Idea | Proposed check and cost | Status |
+| --- | --- | --- | --- |
+| 2162 / 1 · I2162-1 | The pupil direction selects one of five Grand Alchemy books and physical ordinal selects a letter. [Russian proposal](https://web.archive.org/web/20240411220229id_/https://2ch.hk/v/res/46148221.html#48139013) | Check coverage of the pinned English texts first. Predeclare the 120 assignments and compare exact indexing against wrong-book controls. About 30–60 minutes. | **GATHERED.** [Scope](gather/GATHER_2162.md#ideas) |
+| 2162 / 1 · I2162-2 | Use one fixed private holding slot per letter and advance a shared ring after the swap. A ciphertext repeat at distance two forces a source double followed by the next read site. [Perseus’s proposal](https://steamcommunity.com/app/881100/discussions/0/4700161534027181070/?ctp=2#c595156326734133736) | Establish the release condition on small states, then price a corpus-window comparison against shared and movable reserves. About 60–100 minutes. | **GATHERED.** [Scope](gather/GATHER_2162.md#ideas) |
+| 2162 / 1 · I2162-3 | Reset immediately after emitting the second of two equal adjacent source letters. A copied phrase must then share the ciphertext suffix after its first internal double. [sdlwdr’s proposal](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/silm%C3%A4-cryptography-817530812454010910.md#L57391-L57409) | Fix an event order and declared phrase coordinates, then compare source candidates with no-reset and word-reset controls in a future authorized run. About 45–75 minutes. | **GATHERED.** [Scope](gather/GATHER_2162.md#ideas) |
+
+<!-- End step 2162 gathering handoff -->
+
+<!-- Step 2163 gathering handoff -->
+We read public work on hidden permutations, focusing on what observations make the published methods possible. The reading suggests two untested ways to predict Eye glyph relationships from independent anchors, one using known action words and one using shifted rows.
+
+| Tier and ID | Origin | Prediction | Deferred check and rough cost | Status |
+| --- | --- | --- | --- | --- |
+| Tier 1 · I2163-1 | Own reasoning from Touikan and Kapovich–Myasnikov. [F2163-15 and F2163-16](gather/GATHER_2163.md#information) | At a fixed reader, folding known action words that return to that site forces further equal endpoint glyphs on withheld crib intervals. | Keep discovery and holdout intervals disjoint. Compare with exact word reuse using 32 true and 32 corrupted crib plants. About 1–2 hours to set up and under one CPU minute. [Report](gather/GATHER_2163.md#ideas) | Gathered, untested. |
+| Tier 1 · I2163-2 | Own reasoning from Rijneveld’s Blue Code reconstruction. [F2163-17](gather/GATHER_2163.md#information) | At an independently fixed width, shared glyphs in a one-cell shifted row pair constrain column ranks. The inferred chart predicts relative positions in a withheld pair. | Use fixed row locators and controls preserving width and overlap count. About one hour and under one CPU minute. [Report](gather/GATHER_2163.md#ideas) | Gathered, untested. |
+
+<!-- End step 2163 gathering handoff -->
+
+<!-- Step 2165 gathering handoff -->
+
+A western player screenshot survives from November 2, 2020, and two January 2021 East Lake posts still have image links, with no verified West 1 or East 4 capture among them. The February 7, 2021 transcription remains the earliest dated record naming both panels, and the wiki’s paired side collections date to April 4, 2021.
+
+| Tier | ID | Candidate | Prediction | Result and deferred cost | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| 1 | I2165-1 | World-x Rainbow Trail color class combined with pupil direction | If a fixed coordinate color class contributes to the reading, the same glyph in a panel preserves its class across independently located seeds under one origin and phase rule. | Gathered, untested. Allow 45–75 minutes after a documented color rule and two independently identified placements are available. | [GATHER_2165](gather/GATHER_2165.md#ideas) |
+
+<!-- End step 2165 gathering handoff -->
 
 <!-- Step 2159 · Tier 1 gathering rows -->
 

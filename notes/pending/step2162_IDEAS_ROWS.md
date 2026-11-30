@@ -1,9 +1,0 @@
-# Step 2162 · Tier 1 gathering rows
-
-Public Chinese, Russian, Japanese and English sources give three concrete ideas about indexing books, holding cards and resetting after double letters. The archive and Steam follow-ups sharpen which claims are observations, and no verified readable Eye text appeared.
-
-| Step / tier | Idea | Proposed check and cost | Status |
-| --- | --- | --- | --- |
-| 2162 / 1 · I2162-1 | The pupil direction selects one of five Grand Alchemy books and physical ordinal selects a letter. [Russian proposal](https://web.archive.org/web/20240411220229id_/https://2ch.hk/v/res/46148221.html#48139013) | Check coverage of the pinned English texts first. Predeclare the 120 assignments and compare exact indexing against wrong-book controls. About 30–60 minutes. | **GATHERED.** [Scope](../gather/GATHER_2162.md#ideas) |
-| 2162 / 1 · I2162-2 | Use one fixed private holding slot per letter and advance a shared ring after the swap. A ciphertext repeat at distance two forces a source double followed by the next read site. [Perseus’s proposal](https://steamcommunity.com/app/881100/discussions/0/4700161534027181070/?ctp=2#c595156326734133736) | Establish the release condition on small states, then price a corpus-window comparison against shared and movable reserves. About 60–100 minutes. | **GATHERED.** [Scope](../gather/GATHER_2162.md#ideas) |
-| 2162 / 1 · I2162-3 | Reset immediately after emitting the second of two equal adjacent source letters. A copied phrase must then share the ciphertext suffix after its first internal double. [sdlwdr’s proposal](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/silm%C3%A4-cryptography-817530812454010910.md#L57391-L57409) | Fix an event order and declared phrase coordinates, then compare source candidates with no-reset and word-reset controls in a future authorized run. About 45–75 minutes. | **GATHERED.** [Scope](../gather/GATHER_2162.md#ideas) |
