@@ -1,0 +1,402 @@
+{
+  "additionally_scheduled": 98,
+  "awake_s": 1867.255,
+  "bank_archive": {
+    "bytes": 27999838,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/cribdrag_2089_20261129/generated/BANK_PATTERNS.json",
+    "sha256": "ff86616afaa5a062d1607c51cf691ce4ac1c817573c85704116460b8e96b813c"
+  },
+  "books": {
+    "EN-A": {
+      "catalog": "https://www.gutenberg.org/ebooks/74103",
+      "file": {
+        "bytes": 809881,
+        "path": "results/cribtriage_2127_20261130/generated/books/pg74103.txt",
+        "sha256": "3d77b60d4f1fcdd06bfcca8baee1c40b0522adb0ea697170b12beb4112bf791d"
+      },
+      "id": 74103,
+      "language": "EN",
+      "lex_limit": 12,
+      "url": "https://mirrors.xmission.com/gutenberg/7/4/1/0/74103/74103-0.txt"
+    },
+    "EN-B": {
+      "catalog": "https://www.gutenberg.org/ebooks/71615",
+      "file": {
+        "bytes": 532371,
+        "path": "results/cribtriage_2127_20261130/generated/books/pg71615.txt",
+        "sha256": "6d38b9370f8e3a2364f03ebecdbfdd3d9436747943aba3b48e417bc1d240c8b8"
+      },
+      "id": 71615,
+      "language": "EN",
+      "lex_limit": 12,
+      "url": "https://mirrors.xmission.com/gutenberg/7/1/6/1/71615/71615-0.txt"
+    },
+    "FI-A": {
+      "catalog": "https://www.gutenberg.org/ebooks/77285",
+      "file": {
+        "bytes": 112702,
+        "path": "results/cribtriage_2127_20261130/generated/books/pg77285.txt",
+        "sha256": "053fddf216080954846a00eb343ef8ecd831bca3db7502becda3c04fb04295b8"
+      },
+      "id": 77285,
+      "language": "FI",
+      "lex_limit": 16,
+      "url": "https://mirrors.xmission.com/gutenberg/7/7/2/8/77285/77285-0.txt"
+    },
+    "FI-B": {
+      "catalog": "https://www.gutenberg.org/ebooks/76237",
+      "file": {
+        "bytes": 54865,
+        "path": "results/cribtriage_2127_20261130/generated/books/pg76237.txt",
+        "sha256": "e1fac5abcca3d51dae09b6b505a9fbff38cb62eb7c49c44c491ff5c248414bb5"
+      },
+      "id": 76237,
+      "language": "FI",
+      "lex_limit": 16,
+      "url": "https://mirrors.xmission.com/gutenberg/7/6/2/3/76237/76237-0.txt"
+    }
+  },
+  "cohorts": {
+    "EN-A": {
+      "near_miss_survivors": 12,
+      "nearly_sufficient": false,
+      "per_edit": {
+        "bank": {
+          "capped": 0,
+          "generated": 2,
+          "survivors": 0,
+          "tested": 2
+        },
+        "break": {
+          "capped": 2,
+          "generated": 22,
+          "survivors": 2,
+          "tested": 3
+        },
+        "merge": {
+          "capped": 2,
+          "generated": 22,
+          "survivors": 2,
+          "tested": 3
+        },
+        "recolour": {
+          "capped": 3,
+          "generated": 28,
+          "survivors": 3,
+          "tested": 3
+        },
+        "split": {
+          "capped": 3,
+          "generated": 22,
+          "survivors": 3,
+          "tested": 3
+        },
+        "two": {
+          "capped": 2,
+          "generated": 54,
+          "survivors": 2,
+          "tested": 3
+        }
+      },
+      "total_cpu_s": 405.600148,
+      "truth": {
+        "awake_s": 30.821606,
+        "cpu_s": 30.118613,
+        "edit": "truth",
+        "id": "truth",
+        "sheet": "EN-A",
+        "status": "SURVIVES_CAPPED"
+      }
+    },
+    "EN-B": {
+      "near_miss_survivors": 10,
+      "nearly_sufficient": false,
+      "per_edit": {
+        "bank": {
+          "capped": 0,
+          "generated": 2,
+          "survivors": 0,
+          "tested": 2
+        },
+        "break": {
+          "capped": 2,
+          "generated": 22,
+          "survivors": 2,
+          "tested": 3
+        },
+        "merge": {
+          "capped": 2,
+          "generated": 22,
+          "survivors": 2,
+          "tested": 3
+        },
+        "recolour": {
+          "capped": 2,
+          "generated": 28,
+          "survivors": 2,
+          "tested": 3
+        },
+        "split": {
+          "capped": 3,
+          "generated": 22,
+          "survivors": 3,
+          "tested": 3
+        },
+        "two": {
+          "capped": 1,
+          "generated": 54,
+          "survivors": 1,
+          "tested": 3
+        }
+      },
+      "total_cpu_s": 349.497192,
+      "truth": {
+        "awake_s": 30.852031,
+        "cpu_s": 30.122605,
+        "edit": "truth",
+        "id": "truth",
+        "sheet": "EN-B",
+        "status": "SURVIVES_CAPPED"
+      }
+    },
+    "EN3": {
+      "near_miss_survivors": 10,
+      "nearly_sufficient": false,
+      "per_edit": {
+        "bank": {
+          "capped": 0,
+          "generated": 2,
+          "survivors": 0,
+          "tested": 2
+        },
+        "break": {
+          "capped": 1,
+          "generated": 22,
+          "survivors": 1,
+          "tested": 3
+        },
+        "merge": {
+          "capped": 2,
+          "generated": 22,
+          "survivors": 2,
+          "tested": 3
+        },
+        "recolour": {
+          "capped": 2,
+          "generated": 28,
+          "survivors": 2,
+          "tested": 3
+        },
+        "split": {
+          "capped": 3,
+          "generated": 22,
+          "survivors": 3,
+          "tested": 3
+        },
+        "two": {
+          "capped": 2,
+          "generated": 54,
+          "survivors": 2,
+          "tested": 3
+        }
+      },
+      "total_cpu_s": 356.38973300000004,
+      "truth": {
+        "awake_s": 33.523781,
+        "cpu_s": 30.102223000000002,
+        "edit": "truth",
+        "id": "truth",
+        "sheet": "EN3",
+        "status": "SURVIVES_CAPPED"
+      }
+    },
+    "FI-A": {
+      "near_miss_survivors": 8,
+      "nearly_sufficient": false,
+      "per_edit": {
+        "bank": {
+          "capped": 0,
+          "generated": 2,
+          "survivors": 0,
+          "tested": 2
+        },
+        "break": {
+          "capped": 0,
+          "generated": 22,
+          "survivors": 0,
+          "tested": 4
+        },
+        "merge": {
+          "capped": 2,
+          "generated": 22,
+          "survivors": 2,
+          "tested": 4
+        },
+        "recolour": {
+          "capped": 3,
+          "generated": 28,
+          "survivors": 3,
+          "tested": 4
+        },
+        "split": {
+          "capped": 3,
+          "generated": 22,
+          "survivors": 3,
+          "tested": 4
+        },
+        "two": {
+          "capped": 0,
+          "generated": 54,
+          "survivors": 0,
+          "tested": 4
+        }
+      },
+      "total_cpu_s": 353.472888,
+      "truth": {
+        "awake_s": 30.947049,
+        "cpu_s": 30.115372999999998,
+        "edit": "truth",
+        "id": "truth",
+        "sheet": "FI-A",
+        "status": "SURVIVES_CAPPED"
+      }
+    },
+    "FI-B": {
+      "near_miss_survivors": 11,
+      "nearly_sufficient": false,
+      "per_edit": {
+        "bank": {
+          "capped": 0,
+          "generated": 2,
+          "survivors": 0,
+          "tested": 2
+        },
+        "break": {
+          "capped": 2,
+          "generated": 22,
+          "survivors": 2,
+          "tested": 3
+        },
+        "merge": {
+          "capped": 2,
+          "generated": 22,
+          "survivors": 2,
+          "tested": 3
+        },
+        "recolour": {
+          "capped": 3,
+          "generated": 28,
+          "survivors": 3,
+          "tested": 3
+        },
+        "split": {
+          "capped": 3,
+          "generated": 22,
+          "survivors": 3,
+          "tested": 3
+        },
+        "two": {
+          "capped": 1,
+          "generated": 54,
+          "survivors": 1,
+          "tested": 3
+        }
+      },
+      "total_cpu_s": 385.697153,
+      "truth": {
+        "awake_s": 30.954682,
+        "cpu_s": 30.116780999999996,
+        "edit": "truth",
+        "id": "truth",
+        "sheet": "FI-B",
+        "status": "SURVIVES_CAPPED"
+      }
+    },
+    "FI1": {
+      "near_miss_survivors": 11,
+      "nearly_sufficient": false,
+      "per_edit": {
+        "bank": {
+          "capped": 0,
+          "generated": 2,
+          "survivors": 0,
+          "tested": 2
+        },
+        "break": {
+          "capped": 2,
+          "generated": 22,
+          "survivors": 2,
+          "tested": 3
+        },
+        "merge": {
+          "capped": 1,
+          "generated": 22,
+          "survivors": 1,
+          "tested": 3
+        },
+        "recolour": {
+          "capped": 3,
+          "generated": 28,
+          "survivors": 3,
+          "tested": 3
+        },
+        "split": {
+          "capped": 3,
+          "generated": 22,
+          "survivors": 3,
+          "tested": 3
+        },
+        "two": {
+          "capped": 2,
+          "generated": 54,
+          "survivors": 2,
+          "tested": 3
+        }
+      },
+      "total_cpu_s": 376.603567,
+      "truth": {
+        "awake_s": 30.877557,
+        "cpu_s": 30.125928000000002,
+        "edit": "truth",
+        "id": "truth",
+        "sheet": "FI1",
+        "status": "SURVIVES_CAPPED"
+      }
+    }
+  },
+  "fork_geometry": {
+    "bytes": 25680,
+    "path": "results/windowmove_2068_20261129/GEOMETRY.json",
+    "sha256": "e979ba2a6e6e2b87e59e3fe61c4eda8753d0353b46be403e9b39702f2de0ecc0"
+  },
+  "quotas": {
+    "bank": 2,
+    "break": 22,
+    "merge": 22,
+    "recolour": 28,
+    "split": 22,
+    "two": 54
+  },
+  "range_stop": "PASS",
+  "sampled_pools": true,
+  "source_admission": {
+    "matches": [],
+    "paths": [
+      "scripts/*.py",
+      "notes/*.md",
+      "data/reference_texts/*",
+      "results/*/*BOOK*.json",
+      "results/*/PILOT_PLAN.json",
+      "results/*/*PROTOCOL.json",
+      "results/*/P[0-9][0-9]_FREEZE.json",
+      ":!notes/pending/*",
+      ":!scripts/ct2127_*",
+      ":!results/*_2123_*/*",
+      ":!results/*_2126_*/*",
+      ":!results/*_2127_*/*"
+    ],
+    "revision": "2d044b77c682f3ca659adcf3c1289f58943b7013"
+  },
+  "status": "PASS",
+  "utc": "2026-11-30T09:19:08.264+00:00"
+}

@@ -1,0 +1,176 @@
+{
+  "awake_s": 3685.084,
+  "build_manifest": {
+    "bytes": 27869,
+    "path": "results/cribtriage_2127_20261130/BUILDS.json",
+    "sha256": "a9bc7552189860ede728a97a59118bb88516d2f12269fbb9b2d182bf9d6ededc"
+  },
+  "cap_cpu_s": 300,
+  "case_index": {
+    "bytes": 3540,
+    "path": "results/cribtriage_2127_20261130/MAIN_INDEX.json",
+    "sha256": "bc18d7df37da31e41426313caabaad21824579130895b1758bd719cbebef5198"
+  },
+  "checks": "Independent LRAT for every eliminated size. Whole-sheet physical replay for any key.",
+  "corrected_watchdog": "125/3 ns per Mach tick",
+  "horizons_and_cpu": [
+    [
+      "joint",
+      42,
+      18
+    ],
+    [
+      "joint",
+      68,
+      37
+    ],
+    [
+      "joint",
+      null,
+      86
+    ],
+    [
+      "fixed",
+      null,
+      16
+    ]
+  ],
+  "input_cases": {
+    "bytes": 735687,
+    "path": "results/cribtriage_2127_20261130/MAIN_INPUTS.json",
+    "sha256": "afd0dbab626419898a61c530e434f5a635ca3ddb3c022b0d4806075cb7d33a10"
+  },
+  "later_step_after_pass": "No Eye invocation in step 2127",
+  "margin_cpu_s": 3,
+  "panel": "main",
+  "range_backend": {
+    "bytes": 5172976,
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+    "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+  },
+  "sample_seed": "ct2127/tt2127-v1/wrong-opening-sample",
+  "scope": "30 cells per body, synthetic Separator opening triage",
+  "scripts": [
+    {
+      "bytes": 3428,
+      "path": "scripts/ct2127_common.py",
+      "sha256": "b8e61f48fa0a8fd065844eb263ed9d633ba0afdaf3d26e4b25fa7ce69a99fa89"
+    },
+    {
+      "bytes": 17670,
+      "path": "scripts/ct2127_pools.py",
+      "sha256": "0b8504177f78e07646470f0be331b75abc60cee8fb6a1d64f510318fd37f58bf"
+    },
+    {
+      "bytes": 5074,
+      "path": "scripts/ct2127_preflight.py",
+      "sha256": "0cf94670e499ab9d833d71eb832984c775733ba422a408a6ad5fe2052df549f0"
+    },
+    {
+      "bytes": 11023,
+      "path": "scripts/ct2127_proof.py",
+      "sha256": "cf5ef4090f96d40a0b01e378c26dc40d417c816b1cff2c7f5d4498a22b2e5dfe"
+    },
+    {
+      "bytes": 6690,
+      "path": "scripts/ct2127_range.py",
+      "sha256": "c79e7f68e208eef1a2dd45f41c80cf1c3f73502016545b209ca3f6ce183e5cb3"
+    },
+    {
+      "bytes": 19160,
+      "path": "scripts/ct2127_run.py",
+      "sha256": "0ac04c91a623fce6e638b3b1cd425cf247c9b84b9852405b82cd4b0b3c1b2440"
+    }
+  ],
+  "selection": {
+    "EN-A": {
+      "available": 12,
+      "requested": 8,
+      "sampled": [
+        "060",
+        "088",
+        "017",
+        "081",
+        "025",
+        "011",
+        "026",
+        "051"
+      ]
+    },
+    "EN-B": {
+      "available": 10,
+      "requested": 8,
+      "sampled": [
+        "016",
+        "088",
+        "008",
+        "060",
+        "047",
+        "079",
+        "064",
+        "024"
+      ]
+    },
+    "FI-A": {
+      "available": 8,
+      "requested": 8,
+      "sampled": [
+        "047",
+        "034",
+        "054",
+        "024",
+        "082",
+        "090",
+        "092",
+        "060"
+      ]
+    },
+    "FI-B": {
+      "available": 11,
+      "requested": 8,
+      "sampled": [
+        "088",
+        "023",
+        "052",
+        "047",
+        "141",
+        "058",
+        "085",
+        "004"
+      ]
+    }
+  },
+  "sizes": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "stage1": {
+    "bytes": 9691,
+    "path": "results/cribtriage_2127_20261130/STAGE1.json",
+    "sha256": "2b96aea57a9a789b40ce5943575b7b98eff22047f6ff2f0ccafb7b5640987fdf"
+  },
+  "status": "FROZEN",
+  "success": {
+    "main_controls": "all nine sizes have checked UNSAT",
+    "median_main": 0.8,
+    "pilot": 0.7,
+    "truth": "all survive at planted size"
+  },
+  "toys": {
+    "bytes": 242002,
+    "path": "results/cribtriage_2127_20261130/TOYS.json",
+    "sha256": "db1e48754aa0c9d7a64506eb10f7ffb653b58444d8a9e89afc4ddffb1ded6462"
+  },
+  "truth_cap_cpu_s": 300,
+  "utc": "2026-11-30T09:49:26.101+00:00",
+  "version": "tt2127-v1",
+  "witness": "Any prefix assignment must re-encrypt all nine complete bodies before acceptance.",
+  "workers": 2
+}
