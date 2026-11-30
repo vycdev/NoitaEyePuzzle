@@ -42077,3 +42077,52 @@ The early public build files define a radioactive form of gold and refer interna
 | Step / tier | Approach | Result |
 | --- | --- | --- |
 | 2170 / 1 | Trace the museum lore sheet through dated public builds and release notes. | INCOMPLETE: 7 preliminary source bodies, 4 information items, 0 ideas; no readable Eye text. [Checkpoint](gather/GATHER_2170.md). |
+
+<!-- Folded step2166_IDEAS_ROWS.md; sha256 dda291fbd2872a3ad615d9463d7a78b84f52181feae14c4149bce3102f1173ed -->
+
+# Step 2166 · Tier 1 gathering rows
+
+We read public work on how a known dictionary, explicit flags or extra position labels let a reader find symbol boundaries. One untested idea predicts that legal pairs of published glyphs never appear across another pair's boundary under a fixed shared dictionary.
+
+| Tier and ID | Origin | Prediction | Deferred check and rough cost | Status |
+| --- | --- | --- | --- | --- |
+| Tier 1 · I2166-1 | Golomb, Gordon and Welch's pair dictionary, [F2166-1–2](gather/GATHER_2166.md#information) | Pair whole glyphs from the first body glyph, the second glyph of each published message. Allow one terminal partial pair. An aligned pair cannot start with an observed aligned tail and finish with an observed aligned head under one shared comma-free dictionary. | Freeze framing. Count newly forbidden pair types when adding held-out body groups in 32 comma-free and 32 ordinary pair-dictionary packets. Match alphabet and dictionary sizes, body lengths, pair and glyph count distributions, no doubles and the opening equality pattern. About 45–60 minutes to set up and under one CPU minute to score. [Report](gather/GATHER_2166.md#ideas) | Gathered, untested. |
+
+
+<!-- Folded step2174_IDEAS_ROWS.md; sha256 803121da922625ecaad6fefe8d6fbaf783223ebcbcc73f29616e0b7b2c2d31df -->
+
+# Step 2174 pending rows · progress only
+
+A known partial reader can narrow the current state by excluding starts that cannot produce an observed word. Chosen-input identification results need more information than the published glyphs alone provide.
+
+| Date / Tier / ID | Idea | Status |
+| --- | --- | --- |
+| 2026-11-30 / Tier 1 / 2174-1 | With a separately supplied partial reader, compare later outputs after fragments that map all surviving phases to the same current state. | UNTESTED; fixed-reader premise and input/output pairing absent. See [progress note](gather/GATHER_2174.md). |
+
+
+<!-- Folded step2175_IDEAS_ROWS.md; sha256 69f351b252b7262e5b7570b8fcf957616e9d01d05b872957443b1ede920f3e8c -->
+
+# Step 2175 pending ledger rows
+
+The public archive retains a readable copy of Lymm's November 22 practice generator under the message ID, and its manifest associates it with the original attachment. Neither published November example supplies a reproducible winning map or trial count; the required reading pass remains in progress.
+
+| Step / tier | Idea or evidence | Status |
+| --- | --- | --- |
+| 2175 / 1 | Recovered practice generator provenance and distinction between its defaults and the two earlier selected examples. | Gathering checkpoint; no test, key fit or Eye read. [Report](gather/GATHER_2175.md) · [provenance](../results/gather_2175_20261130/PROVENANCE.md). |
+
+<!-- Step 2176 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2176
+
+We looked for records explaining the proposed encrypted leaderboard on the museum's handwritten list.
+The list still has no known date or named author, and its proposal has not been linked to a shipped feature.
+An earlier archive greeting offered recognition to people who opened the game's files, but no source connects that greeting to the list.
+The exhibition researchers describe collecting notes, interviews and builds, while a later traveling exhibition used different display materials.
+No readable Eye text appeared, and the required two hours of reading remain unfinished.
+
+| Step / tier | Work | Status |
+| --- | --- | --- |
+| 2176 / 1 | Trace the leaderboard proposal through official and curator sources. | **INCOMPLETE CHECKPOINT.** Three new bodies, three information items, zero ideas; no isolated active-reading time credited. [Report](gather/GATHER_2176.md). |
+
+<!-- End step 2176 daily entry -->
+
