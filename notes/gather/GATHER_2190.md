@@ -2,7 +2,7 @@
 
 The photographed sheet reads “IT IS NEITHER WISE NOR”.
 An archived game plan attributes a different word order to Philalethes.
-An English book printed in 1909 gives the sheet's exact opening in a statement attributed to Luther.
+An English periodical printed in 1909 gives the sheet's exact opening in a statement attributed to Luther.
 Neither record proves what the writer of the undated sheet intended.
 No readable Eye text appeared.
 
