@@ -1,3 +1,49 @@
+<!-- Step 2180 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2180
+
+We traced records of the traveling Noita exhibition to two Finnish cities.
+A Kouvola program lists the exhibition in November 2022, and the museum reports further touring in 2023.
+A separate listing dates the Myyrmäki library display in November 2023.
+The records do not identify the handwritten lore sheet, and the required reading period remains incomplete.
+No readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2180 / 1 | Trace the traveling exhibition and donated notes through venue and curator records. | Continue source reading for the required duration and identify dated panels or photographed objects. | **INCOMPLETE CHECKPOINT.** Four sources, four information items, no ideas; active reading was not separately measured. [Report](gather/GATHER_2180.md) |
+
+<!-- End step 2180 daily entry -->
+
+<!-- Folded pending step2177_IDEAS_ROWS.md -->
+
+# Step 2177 pending ledger
+
+A passive protocol monitor can identify a current state from an observed identifying trace when its model and both input and output are supplied. A separate code example shows that a bound measured in codewords need not bound the number of visible symbols when the dictionary is infinite.
+
+No new Tier 1 idea row is proposed. This is an incomplete checkpoint, not a completed two-hour gathering pass; see [step 2177](../gather/GATHER_2177.md).
+
+<!-- End folded pending step2177_IDEAS_ROWS.md -->
+
+<!-- Folded pending step2178_IDEAS_ROWS.md -->
+
+# Step 2178 pending rows
+
+The partial reading describes readiness, validation, lookup and substitution procedures in historical visual signals. It establishes no distinct testable Eye idea, and the required reading duration and several named source bodies remain incomplete.
+
+No qualifying new Tier 1 rows.
+
+<!-- End folded pending step2178_IDEAS_ROWS.md -->
+
+<!-- Folded pending step2179_IDEAS_ROWS.md -->
+
+# Step 2179 lane 3 handoff — incomplete checkpoint
+
+The chart poster sought to credit its maker, while the named candidate was only a guess and a later ambiguous reply cannot be assigned safely. The chart's own later caption says it compares a subset of reading orders; the required reading pass is incomplete, and no readable Eye text appeared.
+
+No new Tier 1 idea rows qualify at this checkpoint.
+
+<!-- End folded pending step2179_IDEAS_ROWS.md -->
+
 <!-- Step 2173 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2173
