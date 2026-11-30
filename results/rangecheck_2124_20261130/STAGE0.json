@@ -1,0 +1,91 @@
+{
+  "awake_s": 461.412,
+  "cost": {
+    "design": {
+      "20": {
+        "eye_nominal_cap_s": 3900.0,
+        "eye_projected_s": 486.58860167712004,
+        "pilot_projected_s": 1367.9303784159383
+      },
+      "21": {
+        "eye_nominal_cap_s": 4095.0,
+        "eye_projected_s": 510.918031760976,
+        "pilot_projected_s": 1432.9876731663178
+      },
+      "22": {
+        "eye_nominal_cap_s": 4290.0,
+        "eye_projected_s": 535.2474618448321,
+        "pilot_projected_s": 1498.0449679166973
+      },
+      "23": {
+        "eye_nominal_cap_s": 4485.0,
+        "eye_projected_s": 559.576891928688,
+        "pilot_projected_s": 1563.102262667077
+      }
+    },
+    "minimum_n_projected_s": {
+      "eye": 486.58860167712004,
+      "pilot": 1367.9303784159383
+    },
+    "n": 23,
+    "observed_worker_cpu_per_awake_s": 1.7968245597749508,
+    "probe_groups": {
+      "EN1": {
+        "R": 1.0,
+        "calls": 5,
+        "counts": {
+          "REFUTED": 5
+        },
+        "cpu_s": 13.416325,
+        "max_cpu_s": 2.724564,
+        "mean_cpu_s": 2.683265,
+        "median_cpu_s": 2.690198,
+        "min_cpu_s": 2.646979,
+        "prefix_refuted": 5
+      },
+      "EN1-shuffle": {
+        "R": 1.0,
+        "calls": 5,
+        "counts": {
+          "REFUTED": 5
+        },
+        "cpu_s": 13.377505,
+        "max_cpu_s": 2.720809,
+        "mean_cpu_s": 2.675501,
+        "median_cpu_s": 2.689111,
+        "min_cpu_s": 2.629578,
+        "prefix_refuted": 5
+      }
+    },
+    "projected_cpu_per_call": {
+      "plant": 3.3627475000000002,
+      "shuffle": 3.36138875
+    }
+  },
+  "cpu_s": 88.46123200000001,
+  "known": {
+    "awake_s": 30.629707,
+    "cpu_s": 30.161162,
+    "crib_id": "true",
+    "free_bytes_before": 87244800000,
+    "input_sha256": "ff026925ecb173f781994d65012ddaf085b14dffd7c688f630f1620980265ed4",
+    "peak_rss": 1752711168,
+    "sampled_threads": 1,
+    "sheet": "known",
+    "status": "SURVIVES_CAPPED",
+    "watchdog": null,
+    "worker_exit": -27
+  },
+  "known_adjacent_doubles": 0,
+  "known_roundtrip_characters": 1027,
+  "probe_awake_s": 14.911767459008843,
+  "probe_calls": 10,
+  "remaining_awake_s": 12138.588,
+  "status": "PASS",
+  "toy_receipt": {
+    "bytes": 3666,
+    "path": "results/rangecheck_2124_20261130/STAGE0_TOYS.json",
+    "sha256": "0cb811c81355aab23e39207c969a6f25907ec95b3cd3751937a9b8256def791b"
+  },
+  "utc": "2026-11-30T08:12:34.413+00:00"
+}

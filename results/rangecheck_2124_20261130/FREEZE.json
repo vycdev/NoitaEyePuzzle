@@ -1,0 +1,111 @@
+{
+  "awake_stage_targets_s": [
+    1800,
+    3600,
+    4500
+  ],
+  "call_cap_cpu_s": 30,
+  "cutoff": "Midpoint of minimum plant R and maximum R among controls at or below 0.40",
+  "eye_controls": "12 independently seeded 2089 suffix shuffles with cutoff 52; fixed glyphs at clocks 0\u201351, per-body lengths and histograms, zero doubles",
+  "eye_input": "data/derived/trigrams.csv",
+  "eye_order": "published, strip first glyph of each body",
+  "eye_reading": "SEPARATOR-LIKE if R_eye >= T and strictly above >=11 of 12 shuffles; NOT SEPARATOR-LIKE if R_eye < T and in inclusive shuffle range; UNRESOLVED otherwise",
+  "harness": [
+    {
+      "bytes": 5020,
+      "path": "scripts/rc2124_protocol.py",
+      "sha256": "9afe547b2324610c58514c506ff27b9c8269a3a8d9df8221ad349488d9abb599"
+    },
+    {
+      "bytes": 25835,
+      "path": "scripts/rc2124_run.py",
+      "sha256": "57845de01bcf9ea14a61a5dbc002436ceba09916a4ec515553a7d0f4eb4ca00f"
+    },
+    {
+      "bytes": 1061,
+      "path": "scripts/rc2124_worker.py",
+      "sha256": "302adec284d54b230b26474fbced543da112c9d9c3c1f3a96ea2c3ad19b0d127"
+    }
+  ],
+  "memory_bytes": 5368709120,
+  "model": "tg2103-v1 first tier status only",
+  "outcomes": {
+    "REFUTED": "all nine sizes proved impossible within cap",
+    "SURVIVES_CAPPED": "CPU cap",
+    "SURVIVES_CONSISTENT": "frozen range decision accepted internally, no witness emitted"
+  },
+  "pilot_controls": [
+    "EN1-shuffle",
+    "EN2-shuffle",
+    "FI1-shuffle",
+    "FI2-shuffle",
+    "2100-W4"
+  ],
+  "pilot_pass": "4/4 true cribs survive; each plant R >= 0.80; >=4/5 control R <= 0.40; plant median R minus control median R >= 0.40",
+  "pilot_plants": {
+    "EN1": 8,
+    "EN2": 13,
+    "FI1": 10,
+    "FI2": 16
+  },
+  "pilot_shuffles": "2089 recipe, fixed through clock 29; per-body histograms and no doubles",
+  "report_only": [
+    "2121-EN1-branch",
+    "2121-FI1-branch"
+  ],
+  "sample_first_n": 23,
+  "sampler": {
+    "bytes": 242362,
+    "path": "results/rangecheck_2124_20261130/SAMPLER.json",
+    "sha256": "a46db74862b948cde351fd013e091c6a0e3604c8d3a6d9584daee780d967ee23"
+  },
+  "seeds": {
+    "eye_shuffles": "rc2124/20261130/eye-shuffles/v1",
+    "known": "rc2124/20261130/known/v1",
+    "pilot_shuffles": "rc2124/20261130/pilot-shuffles/v1",
+    "plants": "rc2124/20261130/plants/v1",
+    "sample": "rc2124/20261130/bank/v1"
+  },
+  "selected_bank_indices": [
+    709,
+    7532,
+    6530,
+    2216,
+    7990,
+    3678,
+    5281,
+    6779,
+    1378,
+    832,
+    5054,
+    5429,
+    5328,
+    3853,
+    3525,
+    3636,
+    6570,
+    1913,
+    1209,
+    4633,
+    7359,
+    2835,
+    644
+  ],
+  "sheets": {
+    "bytes": 196906,
+    "path": "results/rangecheck_2124_20261130/PILOT_SHEETS.json",
+    "sha256": "fbf68cc2afb0cd0242f2946a2f56bff4ad2b650f5847898d1aed4c33e6f5b3cf"
+  },
+  "sources": {
+    "bytes": 20993,
+    "path": "results/rangecheck_2124_20261130/IMPORTED.json",
+    "sha256": "c9b7f7e55b0f396e753cd2f7190b15ef53abaefa57f503c4ac19d25a62ffefeb"
+  },
+  "statistic": "R = refuted bank cribs / n, omitting the true-crib check",
+  "step": 2124,
+  "width": [
+    8,
+    16
+  ],
+  "workers": 2
+}
