@@ -1,3 +1,45 @@
+<!-- Step 2194 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2194
+
+The soundtrack releases group music by broad areas.
+Game scripts request numbered sound events when ordinary music machines are kicked.
+A later version also records flags during those callbacks.
+The makers said extra copies and tougher machines would help prevent their loss, but the reading pass remains incomplete.
+No readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2194 / 1 | Gather maker evidence for sound cues at locations, transitions and optional discoveries. | Continue the isolated timed reading and the remaining track, maker and curator sources. | **INTERIM CHECKPOINT.** 38 bodies or dated body sections, 10 information items, zero ideas; 43 seconds of separately timed reading. [Report](gather/GATHER_2194.md) |
+
+<!-- End step 2194 daily entry -->
+
+<!-- Folded pending step2191_IDEAS_ROWS.md -->
+
+# Step 2191 pending rows — work in progress
+
+The Blue Code account describes how a repeat under an assumed common permutation, then shifting columns across related telegrams, suggested structure before every part was named. Known code groups and outside context were essential later checks; a convincing wrong arrangement also stalled the analysts, and no Eye text was read.
+
+| Tier | Item | Status |
+| --- | --- | --- |
+| 1 | Historical layout evidence, source gathering | **INCOMPLETE CHECKPOINT.** [Report](gather/GATHER_2191.md). The required 120 active-reading minutes are not yet met; no new idea is admitted and no Eye test ran. |
+
+<!-- End folded pending step2191_IDEAS_ROWS.md -->
+
+
+<!-- Folded pending step2193_IDEAS_ROWS.md -->
+
+# Step 2193 — incomplete gathering checkpoint
+
+Player reports sometimes supply a world label and a capture but omit the seed, game build, mod setup and numbered panel. A 2024 wiki edit dates a later-known entry/reset qualification, while the required reading time and source route remain incomplete.
+
+| Tier 1 row | Scope | Status |
+| --- | --- | --- |
+| 2193-SIGHTING-CONTEXT | Read player reports and distinguish world labels, captures and conditions from inferred panel identities. | INCOMPLETE; see [report](gather/GATHER_2193.md) and [checkpoint](../results/gather_2193_20261130/CHECKPOINTS.md). No Eye experiment or new readable text. |
+
+<!-- End folded pending step2193_IDEAS_ROWS.md -->
+
+
 <!-- Step 2192 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2192
