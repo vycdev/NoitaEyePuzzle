@@ -65,3 +65,15 @@ At 23:39:01 UTC the journal's cached text was inspected for Cadogan, Driessen an
 ## Checkpoint 16
 
 Reviewed Woudhuizen 2007 pp. 701, 704 and 718–719 via the public author HTML excerpt, and compared its stated claims with Schmutz–Mäder pp. 5–7. The 2007 article itself restricts its line-end observation to tablet c, while the review's 34-attestation countertable covers the whole corpus; these are not identical denominators. Woudhuizen reads c line 15 as seven overseers rather than Dhorme's proposed year, using the same final strokes. No separate physical observation or language anchor was established by this comparison. Reading time within this mixed browsing interval was not separately measured.
+
+## Checkpoint 17
+
+Kober 1948 pp. 87 and 90–91, beyond the passage credited in 2137, were read after retrieving the public PDF. In her discussion of Linear A tablet HT 117a, ten entries each have one vertical stroke, followed by a recurrent group and one horizontal stroke, which she treats as a sum of ten. I inspected the page image and Fig. 4, which draws the group; this is Kober's account, not an examination of the original tablet or an independently recomputed archaeological record. Her structural interpretation of total differs from a claim to have assigned phonetic values. This mixed reading interval is not independently timed.
+
+## Checkpoint 18
+
+Kober 1948 pp. 83–85 and 92–93 were read from the public scan, and the p. 93 image was inspected. She reproduces two of her own prior transcription corrections: one printing error and one based on a misleading photograph. This is a distinct source passage from 2137, not a second credit for the article. Its example illustrates provenance and correction of observations before assigning meanings.
+
+## Checkpoint 19: unfinished handoff
+
+Checkpoint time 2026-11-30 23:44:01 UTC, 25 minutes 44 seconds after the recorded start. Actual active reading was not instrumented separately from retrieval and writing and is less than this wall interval; it cannot be stated precisely or counted as the required 120 minutes. This is an incomplete checkpoint, not a finished gathering run. The user's requested minimum and remaining source reading are outstanding. The task-owned generated directory, approximately 79 MiB before cleanup, was removed after the source locators and notes were recorded; no bulk scratch was retained. No Eye input or solution-claim artifacts were opened and no experiment or comparison was conducted.
