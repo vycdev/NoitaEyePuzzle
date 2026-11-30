@@ -1,3 +1,23 @@
+<!-- Step 2107 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2107
+
+We used public books to order opening guesses on eight practice sheets.
+The card check kept every correct partial opening.
+The search still grew too quickly to reach a correct opening within the practice budget.
+We stopped before asking the reader for a continuation, and no readable text appeared.
+The next test should prioritize whole openings by how closely their word patterns resemble prose.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2107 / 1 | A word-pattern order and a partial-crib contradiction check make a bank-free Separator opening search affordable. | Check every true prefix on eight opened synthetic sheets, compare matched wrong extensions, and project the two-worker cost. | **NOTHING.** All 1,288 true prefixes survived across 8/8 sheets. 0/8 sheets projected within 2,400 CPU seconds. The full search projected 1.59e+169 two-worker hours, 556.8 bits above budget. Stage 2 stayed closed. [Report](BANKFREEOPEN_20261130.md) |
+
+| Date | Step | Reader | Setting | Cells per body | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2107 | bf2107-v1 | Move size withheld, 8–16 cards | 30 | All 1,288 true prefixes survived across 8/8 sheets. 0/8 sheets projected within 2,400 CPU seconds. The full search projected 1.59e+169 two-worker hours, 556.8 bits above budget. Stage 2 stayed closed. | 2,400 CPU seconds per sheet and up to 40 hours at two workers. [Tracked row](../results/bankfreeopen_2107_20261130/TRACKED_ROW.json) |
+
+<!-- End step 2107 daily entry -->
+
 <!-- Step 2103 daily entry -->
 
 ## Daily summary on November 30, 2026 for step 2103
