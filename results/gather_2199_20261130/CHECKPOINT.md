@@ -1,6 +1,6 @@
 # Step 2199 working checkpoint
 
-Start: 2026-11-30 23:03:23 UTC. Hard deadline 2026-12-01 02:03:23 UTC. The required 120 minutes are active reading, not elapsed wall time.
+Start: 2026-11-30 23:03:23 UTC. Hard deadline 2026-12-01 02:03:23 UTC. The required 120 minutes are active reading, not elapsed wall time. At 23:40:52 UTC only 37 minutes 29 seconds had elapsed since start, so the active reading total is necessarily less than that and has not been separately measured.
 
 | UTC interval | Passage and action | Scope |
 | --- | --- | --- |
@@ -43,3 +43,6 @@ Intervals include retrieval, inspection and note writing; they are not a claim o
 | 23:38:01–23:38:13 | SKVR I1 54 digital TEI, lines 226–400 | Read the retrieval, chase and breaking; this record attributes the breaking to Väinämöinen. The opening, normalization and notes remain unread. |
 | 23:38:13–23:38:28 | SKVR I1 54 digital TEI, lines 1–89 | Read the arrival at Pohjola; with the previously read passages this completes the verse-text body. The normalized text and notes remain unread. |
 | 23:38:40–23:38:50 | [SKVR I1 79a digital TEI](https://aineistot.finlit.fi/exist/apps/skvr/api/document/main%2Fskvr01100791.xml), header and lines 100–240 | Read Lönnrot's 1833 record of Ontrei Malini on the bargain and journey. It is an additional version by the same named singer as I1 79 and is not counted as independent confirmation of a game connection. |
+| 23:39:30–23:39:40 | Harva 1943, “Sampo jauhaa”, and opening of “Sampo suolamyllynä meressä” | Read the quoted grinding traditions and noticed Harva's 1843 date disagrees with the SKVR I1 54 header's 1834; no manuscript was checked. |
+| 23:40:47–23:40:52 | Finna public API, ordinary Noita exhibition title query | Generic client received HTTP 403; no collection result or item inventory was read. The blockage is not evidence that a record does not exist. |
+| 23:40:52–23:41:25 | SKVR I1 54, textual note 16 | Read the edition's notation on the word rendered “Kannen”; the manuscript itself remains uninspected. |
