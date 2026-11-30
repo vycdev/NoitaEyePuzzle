@@ -33,3 +33,11 @@ Read the July 2020 History of Dance puzzle and visually inspected its official s
 ## Eighth checkpoint, 2026-11-30 22:10 UTC
 
 Visually inspected Puzzled Pint's supplied 2019.12 code sheet: it explicitly maps letters to multiple symbol systems and gives no example of deducing unknown field layout. No new idea. Next readable: July 2020 remaining puzzle/solution pairs and MIT 2020 pairs; original Murray instructions remain a locator.
+
+## Ninth checkpoint, 2026-11-30 22:11 UTC
+
+Read newly targeted p. 8 of Popham's 1803 instructions: a single flag number may be split across ship locations in rough weather with a specified location precedence; different accompanying signals distinguish numbers and ship names. It is an operational convention supplied to users, not a discovery of unknown fields. Next readable: the rest of the July 2020 solution set and MIT 2020 pairs; original Murray instructions remain a locator.
+
+## Tenth checkpoint, 2026-11-30 22:11:48 UTC
+
+Read the 2020 MIT Town Hall Meeting archive and its solution through the public static pages. Three speakers had different message transformations, visible to other players but not the sender; the current archive discloses the rules and the original chat is unavailable. It is an interactive black-box design, not a reported passive layout discovery. Next readable: additional MIT 2020 pairs and the rest of July 2020 solutions; original Murray instructions remain a locator.

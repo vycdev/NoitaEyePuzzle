@@ -28,6 +28,10 @@ This is a **work-in-progress checkpoint**, not a completed gathering run. The re
 
 | S2191-11 | Puzzled Pint, [Code Sheet, 2019.12](https://puzzledpint.org/files/2415/7835/9513/CodeSheet-201912.pdf), visually inspected. | The archive gives solvers an explicit reference chart; it is not an unknown-system analysis. |
 
+| S2191-12 | Home Popham, [*Telegraphic Signals; or Marine Vocabulary*](https://archive.org/details/bub_gb_qxZEAAAAYAAJ), newly read p. 8. | Operational instructions; pp. 6–7 and 9 were already read in step 2181. |
+
+| S2191-13 | Jan Chong and Doug Zongker, [*Town Hall Meeting* archive](https://www.mit.edu/~puzzle/2020/puzzle/town_hall_meeting/), 2020, puzzle and [official solution](https://www.mit.edu/~puzzle/2020/puzzle/town_hall_meeting/solution/). | The live chat is no longer reproduced; the archive discloses its rules in the puzzle page. |
+
 ## Information
 
 All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies examples; this pass did not recalculate them.
@@ -54,6 +58,10 @@ All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies e
 | F2191-14 | S2191-9–10: “printing both pages” (puzzle), “Line up the location puzzle” (solution). | The puzzle gives two printed sheets and clues linking songs to artists; the official solution draws their connections into crosses, aligns the earlier sheet underneath and takes letters at the intersections in the supplied clue order. The intended overlay depends on the explicit sheet cue and solved links, not on a general resemblance between graphics. |
 
 | F2191-15 | S2191-11: “Code Sheet”. | The supplied chart aligns Latin letters with decimal, binary, ternary, hexadecimal, Morse, Braille, semaphore and pigpen representations. The shared rows are part of the given reference, not inferred from an unknown message; this yielded no distinct Eye prediction. |
+
+| F2191-16 | S2191-12 p. 8: “two upper flags”. | In rough weather a single numerical signal could be split between two positions on the ship, with a stated precedence of positions. A number, a ship name and a vocabulary word also use different accompanying signals. A recipient needs both positional order and the selection convention; a static fragment is not necessarily a complete unit. |
+
+| F2191-17 | S2191-13: “speakers were not shown their own transformations”. | The original interactive puzzle assigned each participant one of three different transformations; players saw others’ transformed messages and had to identify which speaker could produce an answer. The current archive tells readers the rules and cannot establish how a particular team discovered them. It is not a passive static ciphertext example. |
 
 ## Ideas
 
