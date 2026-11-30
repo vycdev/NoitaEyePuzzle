@@ -1,0 +1,104 @@
+{
+  "expected": {
+    "bodies": 9,
+    "correct": 1027,
+    "differences": [],
+    "read": true,
+    "recovered_size": 10,
+    "status": "KEY"
+  },
+  "input": {
+    "bytes": 13000,
+    "path": "results/sizefreecrib_2097_20261129/generated/profile/D2-input.json",
+    "sha256": "454daa1bc254defabd6a57ca3fd3f18509b30795be2782545a3d5c946f5fcc96"
+  },
+  "new_cpu_s": 746.251525,
+  "normalized_match": true,
+  "note": "Compare recovery, size, score and legal replay. Warm-search timing can move the winning slice.",
+  "observed": {
+    "bodies": 9,
+    "correct": 1027,
+    "differences": [],
+    "read": true,
+    "recovered_size": 10,
+    "status": "KEY"
+  },
+  "old_cpu_s": 313.593771,
+  "row": {
+    "certified_key": {
+      "bytes": 12046,
+      "path": "results/twomovercrib_2108_20261130/generated/replay/D2/slice-009/certified_key.json",
+      "sha256": "e2537ebccce458ab8ee39a561fdaa74dcff4bec526955cdfa783983e83cec5f3"
+    },
+    "correct": 1027,
+    "cpu_s": 746.251525,
+    "differences": [],
+    "interrupted_charge": 0,
+    "journal": {
+      "bytes": 11907,
+      "path": "results/twomovercrib_2108_20261130/generated/replay/D2/journal.json",
+      "sha256": "7eb66990891d95878f95b6d7cfadbc4dc8fa88a9c856bfb520d65bea27e803ca"
+    },
+    "key": {
+      "awake_s": 93.391743,
+      "cap": 120,
+      "code": 0,
+      "cpu_ceiling": 120,
+      "cpu_s": 66.640513,
+      "first_key_cpu_s": 66.411795,
+      "free_before": 87654400000,
+      "input": {
+        "bytes": 13001,
+        "path": "results/twomovercrib_2108_20261130/generated/replay/D2/slice-009/input.json",
+        "sha256": "ee71c03f7f76c3af92c7d5068953ee604263ea639290c3ab675fd6a055c0b998"
+      },
+      "key_size": 10,
+      "m": 10,
+      "reencrypted_bodies": 9,
+      "round": 1,
+      "status": "KEY",
+      "watchdog": null,
+      "width": 10,
+      "witness": {
+        "bytes": 13945,
+        "path": "results/twomovercrib_2108_20261130/generated/replay/D2/slice-009/witnesses.json",
+        "sha256": "4dd3b29fbb9c008f55404293695082ff6198a72c5b4ec5b49f4c288e5ab06894"
+      }
+    },
+    "portfolio_sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "read": true,
+    "recovered_size": 10,
+    "screen_cpu_s": 234.306854,
+    "spent_by_size": {
+      "10": 156.967544,
+      "11": 90.317538,
+      "12": 90.318538,
+      "13": 90.335155,
+      "14": 90.320292,
+      "15": 90.323268,
+      "16": 90.323847,
+      "8": 21.105946,
+      "9": 26.239397
+    },
+    "status": "KEY",
+    "surviving": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  }
+}

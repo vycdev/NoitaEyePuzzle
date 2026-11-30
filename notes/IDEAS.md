@@ -1,3 +1,23 @@
+<!-- Step 2108 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2108
+
+We built a practice reader for a deck where two letters can move cards.
+The new checks agreed with brute force on twelve small puzzles.
+The supplied-move baseline recovered 0 of six new practice sheets.
+That result closed the test with the second move and its site withheld.
+Benchmark exact 30-cell space-move constraints on the six retained sheets with the second move and its site supplied, and record the first legal opening key.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2108 / 1 | A two-mover card rule can recover at least three of six sheets from 30-cell openings. | First give the second move and its site to the reader, then withhold them if five sheets read. | **BASELINE FAIL**. The supplied-move baseline read 0/6. The crib-only stage stayed closed. The baseline needed five reads at 1,200 CPU seconds per sheet. Total 7,382.37 CPU seconds. [Report](TWOMOVERCRIB_20261130.md) |
+
+| Date | Step | Reader | Setting | Cells per body | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2108 | cx2108-v1 | Two active move rows, deck withheld | 30 | The supplied-move baseline read 0/6. The crib-only stage stayed closed. The baseline needed five reads at 1,200 CPU seconds per sheet. | 1,200 CPU s per baseline, 2,400 per development sheet, up to two workers. [Tracked row](../results/twomovercrib_2108_20261130/TRACKED_ROW.json) |
+
+<!-- End step 2108 daily entry -->
+
 <!-- Step 2107 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2107
@@ -41108,3 +41128,32 @@ Pure advance, position-only maps and the inventory/doubles exclusion still hold 
 | 2105 / frame power | 1 | Early separated-reader returns identify an encrypted first glyph. | Freeze a 12-clock return rank, then run 10 matched INSIDE/OUTSIDE pairs in each EN/FI by size 8/12/16 cell. | **UNCLEAR.** Correct INSIDE/OUTSIDE calls EN 3/10, 1/8, 1/7 and FI 3/10, 1/9, 3/10, each out of ten per arm. The effect passed and 0/6 cells met the bar. Stage 3 stayed gated. [Pilot](../results/frametest_2105_20261130/STAGE2.json) |
 
 The step 2100 and eh1991-v1 plans retain their frame assumption. A future clock-zero variant would price a nine-cell opening extension and shifted clock on synthetic cases before any Eye run. A second equal-cost variant would bring step 2100's projected two-worker wall time to 18.7–20.3 hours. [Report](FRAMETEST_20261130.md)
+
+
+<!-- Folded in step 2108 · notes/pending/step2102_IDEAS_ROWS.md · b103b8d8cd2c74d6e535ba9ef9c9307ad2db42b5370a18dff4c669fbe8a7dfea -->
+
+# Step 2102 · Tier 1 rows
+
+The filter kept 8 of 8 true sites and left a median of 72 candidates, so the pilot used arm A. The pilot read 6 of 8 fresh synthetic sheets and left 2 of 2 controls keyless.
+
+| Date | Step | Solver | Family and setting | Known letters | Result | Budget |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 2026-11-30 | 2102 | rf2095-v1 race, rs2102-v1 arm A | Exact deck, advance and space site supplied, second site withheld | 0 | PASS, 6/8 certified (6 exact), 2/2 keyless controls. 6,264.100 CPU s. | 900 CPU s per case, 18 s naming reserve, one worker |
+
+| Idea | Expected observation | Test | Result |
+| --- | --- | --- | --- |
+| Step 2102, second site withheld | Broadening opening admission gives ≥6/8 synthetic reads and keyless controls | Preregistered prefix filter or all 80 ranked sites, frozen race | **SIGNAL**, 6/8 certified and 2/2 keyless. Synthetic reader only. [Report](READSITE_20261130.md) |
+
+
+<!-- Folded in step 2108 · notes/pending/step2106_IDEAS_ROWS.md · c79b12cc53be98f62ded684fa6c1b8da21d30b27e06cb53b7e8ad12d5725cc1f -->
+
+# Step 2106 pending Tier 1 rows
+
+The new proof engine ruled out every move size for the tree-shuffle control and five of nine for W4, so the next sealed gate stayed on hold. The full clock-zero word-reset check confirmed the earlier exclusion, and no new readable text appeared.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2106 / crib drag | 1 | An inverse-glyph proof engine can certify both capped Separator controls. | Use the same 30-cell cribs, sizes 8–16 and 2,400 CPU seconds per control. Check every proof separately. | **PARTIAL.** Tree-shuffle proved 9/9 in 115.09 CPU s, up from 6/9. W4 proved sizes 8–12 in 2,380.38 CPU s, up from sizes 8–10. W4 size 13 reached solver UNSAT and capped in proof checking. Sizes 14–16 capped in search. Zero of eight true sizes were refuted across 72 calls. P37 stayed gated. [Receipts](../results/controlproof_2106_20261130/STAGE2.json) |
+| 2106 / exact frame | 1 | The fixed word-reset exclusion survives reading the first glyph at clock zero. | Verify step 2101's glyph hashes and check all 1,036 cells with a 1–12-letter word limit. | **HOLDS.** The committed model and a separately checked SAT certificate both exclude the declared reset rule. 43.84 CPU s overall. [Certificate](../results/controlproof_2106_20261130/STAGE0B.json) |
+
+[Step report](CONTROLPROOF_20261130.md)

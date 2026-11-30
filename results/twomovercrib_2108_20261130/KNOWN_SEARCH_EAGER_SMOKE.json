@@ -1,0 +1,120 @@
+{
+  "awake_s": 998.467,
+  "free_bytes": null,
+  "planted_extra": 12,
+  "remaining_awake_s": 13401.533,
+  "status": "CAPPED",
+  "utc": "2026-11-30T01:49:53.470+00:00",
+  "widths": [
+    8,
+    11
+  ],
+  "worker": {
+    "attempts": [
+      {
+        "clauses": 4359497,
+        "cpu_s": 88.96385099999999,
+        "grounded_arcs": 166200,
+        "horizon": 136,
+        "passes": [
+          {
+            "cpu_s": 14.027989999999999,
+            "horizon": 30,
+            "status": "CAP"
+          },
+          {
+            "cpu_s": 27.386245000000002,
+            "horizon": 42,
+            "status": "CAP"
+          },
+          {
+            "cpu_s": 48.420700000000004,
+            "horizon": 62,
+            "status": "CAP"
+          },
+          {
+            "cpu_s": 88.963836,
+            "horizon": 136,
+            "status": "CAP"
+          }
+        ],
+        "role": 12,
+        "solver_stats": {
+          "conflicts": 47169,
+          "decisions": 547725,
+          "propagations": 138739052,
+          "restarts": 2237
+        },
+        "stage": "full",
+        "status": "CAP",
+        "variables": 614573
+      }
+    ],
+    "static_refuted": {
+      "0": "No compatible crib reader sites",
+      "1": "No compatible crib reader sites",
+      "2": "No compatible crib reader sites",
+      "3": "No compatible crib reader sites",
+      "4": "No source for a move destination",
+      "5": "No compatible crib reader sites",
+      "6": "No compatible crib reader sites",
+      "7": "No compatible crib reader sites",
+      "8": "No compatible crib reader sites",
+      "9": "No compatible crib reader sites",
+      "11": "No compatible crib reader sites",
+      "13": "No compatible crib reader sites",
+      "14": "No compatible crib reader sites",
+      "15": "No compatible crib reader sites",
+      "17": "No compatible crib reader sites",
+      "18": "No compatible crib reader sites",
+      "19": "No compatible crib reader sites",
+      "20": "No compatible crib reader sites",
+      "21": "No compatible crib reader sites",
+      "24": "No compatible crib reader sites"
+    },
+    "static_roles": {
+      "12": {
+        "boards": 29,
+        "fixed_cards": 47,
+        "forced_move_arcs": 83,
+        "reader_domains": [
+          67,
+          71,
+          69,
+          69,
+          47,
+          47,
+          70,
+          64,
+          47,
+          72,
+          72,
+          70,
+          1,
+          65,
+          65,
+          71,
+          72,
+          1,
+          47,
+          60,
+          1,
+          71,
+          72,
+          72,
+          70,
+          72,
+          1
+        ],
+        "site_bits": 101.29021014173904,
+        "unknown_move_edges": 30,
+        "unpinned_root_cards": 77
+      }
+    },
+    "status": "CAPPED",
+    "unresolved": [
+      12
+    ],
+    "worker_cpu_s": 90.097133
+  }
+}
