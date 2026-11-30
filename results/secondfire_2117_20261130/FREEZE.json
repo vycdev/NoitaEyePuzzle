@@ -1,0 +1,210 @@
+{
+  "bars": {
+    "cohort_size": 10,
+    "correct": "Confident and every reported clause contains a full true second footprint.",
+    "correct_two_mover": 8,
+    "max_confident_one_mover": 2,
+    "max_confident_shuffle": 2,
+    "narrower": "Strictly smaller single-clause subset-universe count.",
+    "narrower_than_matched_shuffle": 8
+  },
+  "books": {
+    "G-EN1": {
+      "file": {
+        "bytes": 1070329,
+        "path": "results/secondfire_2117_20261130/generated/books/pg1260.txt",
+        "sha256": "a85181542f116b6c01e373787d5b919017f8b45bf836955eed7866c598cf09bf"
+      },
+      "id": 1260,
+      "lex_limit": 12
+    },
+    "G-EN2": {
+      "file": {
+        "bytes": 1033801,
+        "path": "results/secondfire_2117_20261130/generated/books/pg1400.txt",
+        "sha256": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500"
+      },
+      "id": 1400,
+      "lex_limit": 12
+    },
+    "G-FI1": {
+      "file": {
+        "bytes": 432088,
+        "path": "results/secondfire_2117_20261130/generated/books/pg65928.txt",
+        "sha256": "a94601b36f685a7af7bc38ac6390b807c6a5bd1d2d668ec3780e5938b07f5462"
+      },
+      "id": 65928,
+      "lex_limit": 16
+    },
+    "G-FI2": {
+      "file": {
+        "bytes": 123345,
+        "path": "results/secondfire_2117_20261130/generated/books/pg71242.txt",
+        "sha256": "af7bc48c92c37c4b88f41eed0793925157f9d08254cb323d42e465f891d3b5ef"
+      },
+      "id": 71242,
+      "lex_limit": 16
+    }
+  },
+  "candidate_seed_rule": "Use the frozen root plus tag and zero-based rejection index. Pick first matching timing stratum.",
+  "clock": "one-based emission; the triggered move follows advance",
+  "draw_cap_per_stratum": 64,
+  "early_rule": "At least five bodies first emit the second mover by one-based clock 20.",
+  "eye_shuffle_seeds": [
+    360919454454119690,
+    5203639339592253094,
+    1013794742137703311,
+    3786835258746485101,
+    14553321273896492298,
+    10824666132709535977,
+    1219245971962339088,
+    14020586827906203590,
+    4953872471405807895,
+    13862584532679569912,
+    11432818050676603488,
+    12719878924128659632,
+    4699171208123927808,
+    16924606426749863744,
+    1757423116181555991,
+    10034794899027967477,
+    63751173947399345,
+    2556589203217779175,
+    6985999395140630686,
+    12240702118278665409
+  ],
+  "handoff_order": [
+    "EN1",
+    "EN2",
+    "EN3",
+    "EN4"
+  ],
+  "matching": "One-mover and two-mover sheets share plaintext, readers, reset and the same exact 16-card space permuter. tm2073's extra=1 supplies the 4\u201312-card move, and its paired extra=0 draw supplies the exact 16-card space permuter. Each shuffle permutes beyond the last fork of each body, keeps literal fork prefixes and body glyph counts, and rejects adjacent doubles.",
+  "panel": {
+    "EN1": [
+      "G-EN1",
+      "early"
+    ],
+    "EN2": [
+      "G-EN2",
+      "late"
+    ],
+    "EN3": [
+      "G-EN1",
+      "early"
+    ],
+    "EN4": [
+      "G-EN2",
+      "late"
+    ],
+    "EN5": [
+      "G-EN1",
+      "early"
+    ],
+    "FI1": [
+      "G-FI1",
+      "late"
+    ],
+    "FI2": [
+      "G-FI2",
+      "early"
+    ],
+    "FI3": [
+      "G-FI1",
+      "late"
+    ],
+    "FI4": [
+      "G-FI2",
+      "early"
+    ],
+    "FI5": [
+      "G-FI1",
+      "late"
+    ]
+  },
+  "pins": [
+    {
+      "bytes": 5088,
+      "path": "scripts/sf2117_stat.py",
+      "sha256": "ef70e2c8087bf1912e00e6c0f5b14d27253704c8c1d01a2005c4a03fb7d7865b"
+    },
+    {
+      "bytes": 17312,
+      "path": "scripts/sf2117_pilot.py",
+      "sha256": "24d148d1db2ddb4158d9ff0da4c32de477d1e0bc664dbc9a1f8c51efae12ed86"
+    },
+    {
+      "bytes": 5119,
+      "path": "scripts/tm2073_sheets.py",
+      "sha256": "8f6578b97691889ae82de4051d2b6ae8fabce4550139ad7813d52409f08bd67f"
+    },
+    {
+      "bytes": 12099,
+      "path": "scripts/wc2048_sheets.py",
+      "sha256": "546c97dc2a416ba4ac7fd7f1d5492497440a2535212f657ced66f37656d93b0e"
+    },
+    {
+      "bytes": 9945,
+      "path": "scripts/wl2011_cases.py",
+      "sha256": "665b06194191bc0c4b87c6aaf1d7e2c9694e731d86b08840cf61369216bfc29f"
+    },
+    {
+      "bytes": 8163,
+      "path": "scripts/wm2068_sheets.py",
+      "sha256": "a5bd90e7e8ac623c7d972794b6efe78caa33685ee8b753ca2b97c67938e9ff97"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 25680,
+      "path": "results/windowmove_2068_20261129/GEOMETRY.json",
+      "sha256": "e979ba2a6e6e2b87e59e3fe61c4eda8753d0353b46be403e9b39702f2de0ecc0"
+    },
+    {
+      "bytes": 10286,
+      "path": "results/windowmove_2068_20261129/INTAKE_BUILD.json",
+      "sha256": "a883021f13c25c34c4f34a82bb1d93384873655294f183fbfcf7feafa32d5588"
+    }
+  ],
+  "rationale": "All children start the fork on the same deck. The advanced origin of any fork glyph is one behind a reader, outside the separated bank. It can be read at the next clock only if the child moves it. Different fork glyphs mean different letters, so a space-only model can mark at most one child. A same-clock rejoin on a third child's fork glyph can force that card into both supports.",
+  "round_trip": [
+    "G-EN1",
+    "round-trip"
+  ],
+  "seed_root": "step-2117/2026-11-30/secondfire-v1",
+  "statistic": "sf2117-v1",
+  "statistic_inputs": [
+    "glyph bodies",
+    "pairwise common prefix lengths",
+    "clock",
+    "83 slots"
+  ],
+  "statistic_rule": "At a fork, mark each child that reads any fork glyph one clock later. If two children are marked, the second support contains one entire marked glyph set, identified by its advanced origin slots at that fork. More than two marked children makes the two-mover model incompatible and the statistic abstains. Otherwise absence of a clause also abstains. Sheet width is the smallest per-clause subset-universe count, without combining glyph identities across clocks. Abstention gives full width.",
+  "status": "FROZEN",
+  "synthetic_shuffle_seeds": {
+    "EN1": 16226371722276532634,
+    "EN2": 16820907937015824414,
+    "EN3": 17077571859720557554,
+    "EN4": 11139036104763912782,
+    "EN5": 9022312376677563514,
+    "FI1": 16878275909189882585,
+    "FI2": 1236578330210481460,
+    "FI3": 7842100287770844943,
+    "FI4": 17378386428285964601,
+    "FI5": 3996632988705769257
+  },
+  "widths": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "workers": 1
+}
