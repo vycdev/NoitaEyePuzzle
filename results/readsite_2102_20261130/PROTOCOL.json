@@ -1,0 +1,206 @@
+{
+  "adjudication": {
+    "actual_input_permission": false,
+    "all_differences_certified_by_replay": true,
+    "controls_keyless_including_unnamed_witnesses": true,
+    "correct_min": 1007,
+    "exact_legal_all_nine_replay": true,
+    "required_reads": 6,
+    "seal_all_outputs_before_grading": true,
+    "total_cells": 1027
+  },
+  "arm_A": "All ranked sites distinct from the supplied space site. Run only compatible pairs.",
+  "arm_B": {
+    "floor": 16,
+    "keep_unknown": true,
+    "prefix": "Shared exact prefix trace with two bounded common permutations and one bank.",
+    "prefix_clocks": 24,
+    "prelude": "Exact no-adjacent bank extension up to the first trigger per body.",
+    "rlimit": 60000,
+    "timeout_ms": 500,
+    "top_up": "Raw opening rank among remaining sites. Report prior refutations separately.",
+    "z3": "5.3.2"
+  },
+  "arms_build": [
+    {
+      "bytes": 183944,
+      "path": "results/readsite_2102_20261130/generated/rs2102-v1",
+      "sha256": "57041ff2ad6f9e39a5ab306f8f0c60c441fd2be85feeaba3fa283ddfd496b656"
+    },
+    {
+      "bytes": 47479,
+      "path": "results/readsite_2102_20261130/generated/rs2102-v1.cpp",
+      "sha256": "89829cca28c020d733a17a2612ca0fdd8b3786e108d3cf6fc7d8529e07ba16e1"
+    },
+    {
+      "bytes": 7029,
+      "path": "results/readsite_2102_20261130/generated/assets/rs2102_race.inc",
+      "sha256": "91694f4342e031dfdb8be01f3bd596e493e83700bf007e28901e81c0f004d57f"
+    }
+  ],
+  "awake_s": 1129.783,
+  "bonus_gate_controls": {
+    "W4": "P32 W4 generator, four seeds per parent in plant order. Prefer the parent's space site among viable opening pairs.",
+    "wrong-deck": "FI1-1 matched 2095 wrong-deck draw."
+  },
+  "build": {
+    "bytes": 3363,
+    "path": "results/readsite_2102_20261130/BUILD.json",
+    "sha256": "f8390515c3ec1bd553305086a883aaa2fee894ff2af543eb2061ac19aca93d4a"
+  },
+  "cases": {
+    "advance": 1,
+    "books": {
+      "EN1": 1342,
+      "EN2": 2701,
+      "FI1": 11940,
+      "FI2": 10481
+    },
+    "known_letters": 0,
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "max_word_length": {
+      "EN": 12,
+      "FI": 16
+    },
+    "plants": 8,
+    "sheets_per_book": 2,
+    "source_url": "https://www.gutenberg.org/cache/epub/{id}/pg{id}.txt",
+    "supplied": [
+      "nine glyph bodies",
+      "deck",
+      "advance",
+      "space site"
+    ],
+    "zero_doubles": true
+  },
+  "choice": {
+    "B_median_filter_cpu_s_below": 120,
+    "B_median_survivors_at_most": 64,
+    "B_minimum_true_survivors": 8,
+    "otherwise": "A"
+  },
+  "controls": {
+    "separator16": "Independent first English book draw with space move only.",
+    "shuffle": "EN1-1 with matched 2095 glyph shuffle."
+  },
+  "geometry": {
+    "bytes": 25680,
+    "path": "results/windowmove_2068_20261129/GEOMETRY.json",
+    "sha256": "e979ba2a6e6e2b87e59e3fe61c4eda8753d0353b46be403e9b39702f2de0ecc0"
+  },
+  "order": "Seeded random order, with pilot controls first to reserve their full budgets.",
+  "schedule": {
+    "cpu_s": 900,
+    "extra_support": [
+      4,
+      12
+    ],
+    "filter_cpu_included": true,
+    "fractions": [
+      0.78,
+      0.87,
+      0.92,
+      0.96,
+      1.0
+    ],
+    "naming_reserve": 18,
+    "partners": [
+      "all",
+      10,
+      6,
+      4,
+      3
+    ],
+    "space_support": [
+      8,
+      16
+    ],
+    "widths": [
+      32,
+      16,
+      8,
+      4,
+      4
+    ]
+  },
+  "search_seed": "wm2068_sheets.seed(root, tag, 'reader')",
+  "sources": [
+    {
+      "bytes": 8949,
+      "path": "scripts/rs2102_run.py",
+      "sha256": "29c2385a34f9963286fd77115ff47e784b437edbddb8b9402b66ee41de920fe1"
+    },
+    {
+      "bytes": 15798,
+      "path": "scripts/rs2102_prefix.py",
+      "sha256": "d664a180f09941c337f7c56400c9d099f2f512657c4a7b96ddd02fb3e9801ce2"
+    },
+    {
+      "bytes": 15709,
+      "path": "scripts/rs2102_pilot.py",
+      "sha256": "428baa44f735956c108f157a2dbb65c5c7121297874bcd31981a7f75621e3a0d"
+    },
+    {
+      "bytes": 5119,
+      "path": "scripts/tm2073_sheets.py",
+      "sha256": "8f6578b97691889ae82de4051d2b6ae8fabce4550139ad7813d52409f08bd67f"
+    },
+    {
+      "bytes": 8163,
+      "path": "scripts/wm2068_sheets.py",
+      "sha256": "a5bd90e7e8ac623c7d972794b6efe78caa33685ee8b753ca2b97c67938e9ff97"
+    },
+    {
+      "bytes": 12099,
+      "path": "scripts/wc2048_sheets.py",
+      "sha256": "546c97dc2a416ba4ac7fd7f1d5492497440a2535212f657ced66f37656d93b0e"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 11738,
+      "path": "scripts/rf2095_run.py",
+      "sha256": "3efc66114e34986a695cafdbcb101ba69ff2527fbd1a5fc3e92c2925ac1423de"
+    },
+    {
+      "bytes": 11134,
+      "path": "scripts/rf2095_pilot.py",
+      "sha256": "fdfa259b1b11c04a7d2bbb6f92d3edb823b7ee5c8878edcf834681efaeb1d59a"
+    },
+    {
+      "bytes": 30706,
+      "path": "scripts/tm2077_run.py",
+      "sha256": "724886053f7a6fe643db55fa94ca55a69ef65195cf39ce54d0b71d3417c2cee2"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    }
+  ],
+  "stage2_root": "step2102/pilot/ plus hidden secrets.token_hex(16)",
+  "stage3_root": "step2102/P34/ plus hidden secrets.token_hex(16)",
+  "status": "FROZEN",
+  "utc": "2026-11-29T22:53:24.787+00:00",
+  "wrong_site_checks": {
+    "books": [
+      "G-EN1",
+      "G-FI1"
+    ],
+    "root": "step2102/wrong-site/v1",
+    "rule": "First ranked, nonadjacent wrong pivot with a forced neighbor conflict by clock 12. Check the same finite SMT law."
+  }
+}
