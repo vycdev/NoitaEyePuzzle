@@ -1,3 +1,15 @@
+<!-- Folded pending step2195_IDEAS_ROWS.md -->
+
+# Step 2195 handoff
+
+The partial documentary reading found an older Caboose page and dated community explanations of why extending a repeated pattern is an assumption. No Eye text was recovered and the required reading duration and source route remain incomplete.
+
+| Tier | Idea | Status |
+| --- | --- | --- |
+| 1 | No new idea. | Documentary observations and existing overlap only; see [partial report](gather/GATHER_2195.md). |
+
+<!-- End folded pending step2195_IDEAS_ROWS.md -->
+
 <!-- Step 2194 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2194
@@ -10,7 +22,7 @@ No readable Eye text appeared.
 
 | Step / tier | Hypothesis or approach | Future check | Result |
 | --- | --- | --- | --- |
-| 2194 / 1 | Gather maker evidence for sound cues at locations, transitions and optional discoveries. | Continue the isolated timed reading and the remaining track, maker and curator sources. | **INTERIM CHECKPOINT.** 38 bodies or dated body sections, 10 information items, zero ideas; 43 seconds of separately timed reading. [Report](gather/GATHER_2194.md) |
+| 2194 / 1 | Gather maker evidence for sound cues at locations, transitions and optional discoveries. | Continue the isolated timed reading and the remaining track, maker and curator sources. | **INTERIM CHECKPOINT.** 43 bodies or dated body sections, 12 information items, zero ideas; 50 seconds of separately timed reading. [Report](gather/GATHER_2194.md) |
 
 <!-- End step 2194 daily entry -->
 

@@ -46,6 +46,11 @@ Each body below was read on November 30, 2026 UTC. Game-data sources are an inde
 | S2194-30 | Same release-notes archive, March 30, 2021 entries on audio, teleporters and redacted secrets. |
 | S2194-31 | Same release-notes archive, April 8, 2024 entries on audio, music and modding. The April 30 combined text repeats these entries and is not separate credit. |
 | S2194-33 | [Cumulative beta notes](https://github.com/acidflow-noita/noita-wayback-machine/blob/8b8a87508508b1e6b42bb0f1b7417359dcfeae96/NOITA_BUILDS_RELEASE_NOTES/8914002450628658655/_release_notes.txt), December 2020 to March 2021: audio and surrounding entries. |
+| S2194-41 | [Kick the Cart!](https://niilotakalainen.bandcamp.com/track/kick-the-cart), track page: album affiliation and credits. |
+| S2194-42 | [The Walls Want Your Attention](https://niilotakalainen.bandcamp.com/track/the-walls-want-your-attention), track page: album affiliation and credits. |
+| S2194-43 | [Kolmisilmä](https://niilotakalainen.bandcamp.com/track/kolmisilma), track page: album affiliation and credits. |
+| S2194-40 | [From Grotto year-end interview](https://tuonelamagazine.com/2022-in-music-from-grotto/), January 6, 2023: full written interview on the band’s 2022 and Noita soundtrack work. |
+| S2194-39 | [Grimrock II modding forum copy](https://mail.grimrock.net/forum/viewtopic.php?t=18720), October 6, 2023: community-posted scripting-reference passages on sound definitions, positional playback and sound components. The primary site returned 403; the post is a later reproduction. |
 | S2194-35 | [June machine 01 entity][j01xml], complete definition. |
 | S2194-36 | [June machine 02 entity][j02xml], complete definition. |
 | S2194-37 | [June machine 03 entity][j03xml], complete definition. |
@@ -58,7 +63,7 @@ Each body below was read on November 30, 2026 UTC. Game-data sources are an inde
 | ID | Source, date read and brief exact excerpt | Finding and relevance |
 | --- | --- | --- |
 | F2194-1 | S2194-1–2, 2026-11-30: “mixed and reimagined for standalone listening.” | The artists describe 23 and 20 tracks respectively from a dynamic score. Volume 2 names Snowy Depths and Hiisi Base; volume 3 names Underground Jungle, the Vault and Temple of the Arts. These are album-level descriptions, not specific track-to-location mappings. |
-| F2194-2 | S2194-3–6, 2026-11-30: “from Noita Official Soundtrack vol. 2” and “from Noita Official Soundtrack vol. 3”. | The sampled separate track pages supply names and album affiliations, not further placement or implementation explanations in the returned bodies. A title alone does not establish a location. |
+| F2194-2 | S2194-3–6 and S2194-41–43, 2026-11-30: “from Noita Official Soundtrack vol. 2” and “from Noita Official Soundtrack vol. 3”. | The sampled separate track pages supply names and album affiliations, not further placement or implementation explanations in the returned bodies. A title alone does not establish a location. |
 | F2194-3 | S2194-7–15, 2026-11-30: `GameEntityPlaySound( entity, "00" )` and `if src == -1 then`. | The June 00 entity binds a kick script. Each of four inspected June scripts selects a corresponding 00–03 event if the latest source is −1, enables components tagged `fx`, and adds `fish_attractor`. The base identifies `music/ancient_tracks` and `music.snd`. The other three June entity definitions bind their correspondingly numbered scripts (S2194-35–37). Event labels alone do not identify audible recordings. |
 | F2194-4 | S2194-16–28, 2026-11-30: `GameAddFlagRun( "musicmachine1" )` and `script_kick`. | In the February sample, four entity definitions bind their respective scripts; each corresponding kick script adds a numbered run flag as well as the sound request. The base now names `music.bank`. The June kick scripts sampled above contain no such flag call. This is a comparison of these two dated snapshots, not proof of the first change date or ultimate flag use. |
 | F2194-5 | S2194-26–28, 2026-11-30: `EntityRemoveTag( entity, "fish_attractor" )` and `"helpless_animal"`. | The audio-dead callback and startup reset disable tagged effects and remove the attraction tag. A separately enabled periodic script searches for nearby tagged animals, excludes those with a fish AI component, and probabilistically creates particle effects or requests a `confused` sound. This describes script behavior; no player-facing purpose or audio content is established. |
@@ -68,6 +73,10 @@ Each body below was read on November 30, 2026 UTC. Game-data sources are an inde
 | F2194-9 | S2194-32, 2026-11-30: “a small teaser of the battle music”. | The reproduced 2017 Druidstone developer update credits music to Scoring Helsinki and describes a work-in-progress battle-music teaser. It concerns a different game and does not establish a Noita cue or any Eye connection. |
 
 | F2194-10 | S2194-34, 2026-11-30: “a deliberate design choice”. | In this pre-release account of a different game, the makers say Grimrock II gameplay would use ambience and sound effects for immersion, with a cinematic score for the intro and outro. This is a contemporaneous plan, not a Noita implementation or a verified inventory of the released game. |
+
+| F2194-11 | S2194-39, 2026-11-30: `playSoundAt(sound, level, x, y)` and `maxDistance`. | The reproduced editor reference describes positional playback, a range, loops and a dynamic sound component. It describes tools available to authors of a different game, not a particular authored cue in Noita. |
+
+| F2194-12 | S2194-40, 2026-11-30: Pekka describes an “intense project”. | The band member recalls the soundtrack work in a 2022 retrospective, alongside a return to making an album. The interview does not identify a location, implementation or Eye clue. |
 
 ## Ideas
 
@@ -81,7 +90,7 @@ The soundtrack volume 1 and sampled documentary part 1 have prior credit in [GAT
 
 ## Found, not read
 
-[Documentary part 2](https://www.youtube.com/watch?v=88-ecdOAvs8): its public player response offered no caption track, though the description and credits were accessible. No spoken content was read. The `music_machine_00_kick.lua` reference in both base entities returned 404 for the February snapshot; this limits a full account of kick handling. The earlier museum transcript through 23:24 and later machine-draft transcript are credited in GATHER_2150 and GATHER_2164. The remaining named maker routes and track pages remain to be read.
+[You Have Angered the Gods](https://niilotakalainen.bandcamp.com/track/you-have-angered-the-gods) track page returned a reader cache miss. [Documentary part 2](https://www.youtube.com/watch?v=88-ecdOAvs8): its public player response offered no caption track, though the description and credits were accessible. No spoken content was read. The Grimrock II primary scripting reference returned 403; its community-posted copy is S2194-39. The `music_machine_00_kick.lua` reference in both base entities returned 404 for the February snapshot; this limits a full account of kick handling. The earlier museum transcript through 23:24 and later machine-draft transcript are credited in GATHER_2150 and GATHER_2164. The remaining named maker routes and track pages remain to be read.
 
 ## Reading and limits
 
