@@ -1,3 +1,29 @@
+<!-- Folded pending step2200_IDEAS_ROWS.md continuation -->
+
+# Step 2200 pending continuation — incomplete
+
+No new Tier 1 idea is proposed; these archive passages add context rather than a distinct glyph prediction. The sources state limits on a wiki catalogue, historical coincidence and chaining studies, and several uncompleted or unspecified searches.
+
+| Kind | Source | Status |
+| --- | --- | --- |
+| Information | [GATHER_2200 F2200-9–21](gather/GATHER_2200.md) | Additional documentary context; no search or new cipher result. The timed reading pass continues. |
+
+<!-- End folded pending step2200_IDEAS_ROWS.md continuation -->
+
+<!-- Folded pending step2201_IDEAS_ROWS.md continuation -->
+
+# Step 2201 handoff — provisional
+
+The 1946 Byblos reading starts with a proposed numerical date and reuses those assigned values across other proposed words. A separately inscribed spatula has repeated marks, but its proposed numerical meaning has no independent bilingual confirmation in the passages read.
+
+| Tier | ID | Source | Proposed action |
+| --- | --- | --- | --- |
+| — | — | No new idea counted in this checkpoint. | No action proposed. |
+
+This is an incomplete reading checkpoint. Do not fold a final count until the required reading time and source review are complete.
+
+<!-- End folded pending step2201_IDEAS_ROWS.md continuation -->
+
 <!-- Folded pending step2200 continuation -->
 
 # Step 2200 pending continuation — incomplete
