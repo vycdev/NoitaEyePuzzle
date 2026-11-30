@@ -1,3 +1,19 @@
+<!-- Step 2192 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2192
+
+The makers describe progress shown after a run and a hint for entering a new game mode.
+A dated game script records a persistent flag and sound when its entry conditions are met.
+Another script records a boss reward and related persistent flags.
+The connection to the handwritten secret-language reward remains unproven, and the reading pass is incomplete.
+No readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2192 / 1 | Gather maker evidence for hidden milestone rewards, feedback and persistence. | Complete timed reading, follow the flags to their display and persistence definitions, and finish the maker route. | **INCOMPLETE CHECKPOINT.** Six source bodies, nine information items, zero ideas; separately measured reading time is zero. [Report](gather/GATHER_2192.md) |
+
+<!-- End step 2192 daily entry -->
+
 <!-- Step 2190 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2190

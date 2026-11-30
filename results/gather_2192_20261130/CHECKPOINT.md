@@ -1,0 +1,11 @@
+# Step 2192 reading checkpoint
+
+Start: 2026-11-30 22:07:54 UTC. Hard cap: 2026-12-01 01:07:54 UTC awake time (Mac is stated not to sleep). Do not count source discovery, fetching, drafting or waiting as reading.
+
+First batch, 22:07:54–22:08:20 UTC: overlap and locators, official 1.0, Epilogue and Epilogue 2 passages. This span includes tool fetching and discovery; active reading not separately isolated, so credited active time is **0 minutes**, not 26 seconds. Next unread: original dated progression and reward definitions referenced by the April 2021 miniboss spell-unlock and in-game progress entries. Prior credit: GATHER_2164 on the arcane action, secret reward and museum interview; GATHER_2156 on the developer's mod/progress reply; GATHER_2176 on the DiGRA paper's introduction, research project, streaming and conclusion.
+
+Status: INCOMPLETE; the 120-minute active reading minimum has not been reached. No experiments, Eye inputs, game or private or sealed material were opened.
+
+Second batch, 22:08:20–22:10:15 UTC: Epilogue secret/UI and miniboss passages, Epilogue 2 save warning, March 2023 hotfix and two March 2021 archived scripts. Searching, fetching and drafting are interleaved with reading, so the active portion is not reliably isolated; credit **0 additional minutes**, cumulative **0 measured minutes**, rather than counting elapsed time. Next unread: the dated definitions that consume the alchemist flags and the ordinary progress interface localization, then unvisited maker records. Do not equate this checkpoint with a completed 120-minute pass.
+
+Third batch, 22:10:15–22:11:21 UTC: read the matching entries in the dated gun-action definitions and reviewed their relation to the boss callback. Fetching, drafting and validation were interleaved, so no additional reading minutes can be isolated. Cumulative separately measured reading: 0 minutes; total elapsed is under four minutes, an upper bound rather than reading time. Next unread: the consumer of `spawn_requires_flag` and the localized progress labels, followed by the remaining named maker sources. The 120-minute minimum and full route are not complete; the failure to isolate reading time is a bookkeeping limitation of this attempt, not a source-access blocker.
