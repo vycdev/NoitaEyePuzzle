@@ -77,3 +77,27 @@ Read the Blue Book passage of Parker's public government history and the relevan
 ## Nineteenth checkpoint, 2026-11-30 22:19:54 UTC
 
 Read Safford's 1952 retrospective SRH-149 pp. 7 and 10–11 through the public transcription linked by the cited official histories. It gives cipher-before-code reconstruction and says no cribs or expected texts, but does not explain the initial layout recognition; earlier codebook access is described separately. The reviewer warns that this is not an official or certified complete history. Next readable: Safford-related source references and remaining MIT 2020 pairs; requested OP-20-GYP-1 pages remain a locator.
+
+## Twentieth checkpoint, 2026-11-30 22:20:51 UTC
+
+Visually inspected Rijneveld's appendix G annotation and appendix F's description of the repeated November telegrams. The red stepped marks are the author's displayed segmentation and the letters are selected repetitions; they are not an independent measurement of the Eyes. The chronology and known-code premises remain as described above. Next readable: original Nuboer 1981 supplement if a public no-login body can be located, otherwise further cited primary documents and remaining lane 2 leads.
+
+## Twenty-first checkpoint, 2026-11-30 22:21 UTC
+
+Read the Penny Park Guide archival print instructions and official solution. Registration marks in the archive are explicitly later aids absent from the professionally printed original; the solution derives a sequence of folding and overlay instructions from five subpuzzles. The brochure body itself remains unread, so no complete pair is claimed. Next readable: the brochure itself, then the remaining lane 2 leads.
+
+## Twenty-second checkpoint, 2026-11-30 22:22 UTC
+
+Visually inspected both sides of the Penny Park brochure: the guide prints clue and how-to sections, map, word grid and cut-out coins. The physical brochure and solver actions are part of the evidence; the modern archive separately supplies registration marks. Next readable: further 2020 puzzle pairs and the remaining lane 2 leads.
+
+Timing clarification: start was 21:59:44 UTC. Stage timestamps record cumulative awake elapsed, not active reading: retrieval, searching, writing, staging, rebasing and pushing are interspersed. Because reading intervals were not independently started and stopped, exact active minutes cannot be reconstructed; the elapsed clock is an upper bound, not a reading-time claim. A continuation must independently time active reading and overhead.
+
+## Twenty-third checkpoint, 2026-11-30 22:23 UTC
+
+Visually inspected Playing with Matches and read its official solution and author notes. Individual match movements are transferred by original position into a common grid, and the result is read as semaphore; several intended equations use unusual conventions. The linked 2018 Mathsticks source returned a gateway error on the checked route. Next readable: that inspiration if an accessible body is found, and other remaining lane 2 leads.
+
+Instrumented reading began at 22:24:13 UTC, after the earlier uninstrumented session. First interval 22:24:13–22:24:17, four seconds, rereading Rijneveld §§6.1–6.4 and comparing its toy and historical timelines. Recorded active-reading time from instrumented intervals: 0.067 minutes. Fetching, searching, writing and all earlier time remain separate and uncredited because not individually timed. Next: §§6.4–6.7.4 and diagrams.
+
+Instrumented reading interval 22:24:40–22:24:44 UTC: four seconds, §§6.4–6.6; cumulative independently timed reading 0.133 minutes. The author labels the checksum calculation academic because Nuboer already recognized common groups; the 50-symbol decryption assumes both the figure and the corrected order. Fetching, searching, writing and pre-instrumentation time remain uncredited. Next: §§6.7.1–6.7.4.
+
+Instrumented reading interval 22:25:02–22:25:06 UTC: four seconds, §§6.6.3–6.7.2; cumulative independently timed reading 0.200 minutes. The later example supplies a July figure and equal-transform full-grid prefixes, and only then seeks common previously known groups. Next: §§6.7.3–6.8 and the example's limits.
