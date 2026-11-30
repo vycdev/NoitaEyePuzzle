@@ -1,0 +1,324 @@
+{
+  "bf2107": {
+    "files": [
+      {
+        "bytes": 8145,
+        "path": "scripts/bf2107_pilot.py",
+        "sha256": "b6e69dc9391f59153cdad11f5e8ae23da026222dd2594398dfb740e75fa3c071"
+      },
+      {
+        "bytes": 8826,
+        "path": "scripts/bf2107_search.py",
+        "sha256": "210404cfdea63f6d12674a69cfdd1ee95763d8c00078823bbdd1a66aefdb9fb6"
+      },
+      {
+        "bytes": 6864,
+        "path": "scripts/bf2107_refute.cpp",
+        "sha256": "4eacf83abbb7cc4a48726babafb856c20329e60b348f52fd2d372082cf105256"
+      },
+      {
+        "bytes": 34880,
+        "path": "results/p34gate_2109_20261130/generated/bf/bf2107-v1.dylib",
+        "role": "build",
+        "sha256": "a18a75a0b3588855159bd15d0882d4c59e3ebc632075b8c6d1701e2f5c82dbf4",
+        "upstream": "/Users/vycdev/code/NoitaEyePuzzle/results/bankfreeopen_2107_20261130/generated/build/bf2107-v1.dylib"
+      },
+      {
+        "bytes": 2612811,
+        "path": "results/p34gate_2109_20261130/generated/bf/lexicon.json.gz",
+        "role": "lexicon",
+        "sha256": "7be780664471dbd040c76298cee6dced8a7ada3233ddfecaf70d83d2d558ec09",
+        "upstream": "/Users/vycdev/code/NoitaEyePuzzle/results/bankfreeopen_2107_20261130/generated/lexicon.json.gz"
+      }
+    ],
+    "geometry": {
+      "bytes": 25680,
+      "path": "results/windowmove_2068_20261129/GEOMETRY.json",
+      "sha256": "e979ba2a6e6e2b87e59e3fe61c4eda8753d0353b46be403e9b39702f2de0ecc0"
+    },
+    "protocol": {
+      "bytes": 26126,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/bankfreeopen_2107_20261130/BF2107_V1.json",
+      "sha256": "601d5b637f6779348d79f5f7685a46cb94764f33447499e645b2ffb75d3ea712"
+    }
+  },
+  "clock_poll_candidates": 64,
+  "clocks": 30,
+  "code": [
+    {
+      "bytes": 11904,
+      "path": "scripts/pg2109_gate.py",
+      "sha256": "d0715609740445144cbaed300f8b1f39993b67826dd55596f61669d6faa997da"
+    },
+    {
+      "bytes": 19336,
+      "path": "scripts/pg2109_consistency.py",
+      "sha256": "603d529650996ad84391d4b1b5f1470625016255cecfd9b02a6945e0a573faca"
+    },
+    {
+      "bytes": 8826,
+      "path": "scripts/bf2107_search.py",
+      "sha256": "210404cfdea63f6d12674a69cfdd1ee95763d8c00078823bbdd1a66aefdb9fb6"
+    },
+    {
+      "bytes": 8145,
+      "path": "scripts/bf2107_pilot.py",
+      "sha256": "b6e69dc9391f59153cdad11f5e8ae23da026222dd2594398dfb740e75fa3c071"
+    },
+    {
+      "bytes": 6864,
+      "path": "scripts/bf2107_refute.cpp",
+      "sha256": "4eacf83abbb7cc4a48726babafb856c20329e60b348f52fd2d372082cf105256"
+    },
+    {
+      "bytes": 24992,
+      "path": "scripts/cd2089_run.py",
+      "sha256": "1b410b9a59cc9a942e7d2d76e9ce4cf38aad868fc8dad934d52d320c565f5daf"
+    },
+    {
+      "bytes": 9848,
+      "path": "scripts/cd2089_banks.py",
+      "sha256": "098542a265bc6bd5dd03c1af2b75fece351a9ba687513e1451b3baf057b1a847"
+    },
+    {
+      "bytes": 5119,
+      "path": "scripts/tm2073_sheets.py",
+      "sha256": "8f6578b97691889ae82de4051d2b6ae8fabce4550139ad7813d52409f08bd67f"
+    },
+    {
+      "bytes": 8163,
+      "path": "scripts/wm2068_sheets.py",
+      "sha256": "a5bd90e7e8ac623c7d972794b6efe78caa33685ee8b753ca2b97c67938e9ff97"
+    },
+    {
+      "bytes": 12099,
+      "path": "scripts/wc2048_sheets.py",
+      "sha256": "546c97dc2a416ba4ac7fd7f1d5492497440a2535212f657ced66f37656d93b0e"
+    },
+    {
+      "bytes": 9945,
+      "path": "scripts/wl2011_cases.py",
+      "sha256": "665b06194191bc0c4b87c6aaf1d7e2c9694e731d86b08840cf61369216bfc29f"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 23400,
+      "path": "scripts/nd1802_run.py",
+      "sha256": "c8fb734bc8a4bdb86e84e6a8f5759c9047fe55213bb6c478998b08ddd6b6ea33"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    }
+  ],
+  "cpu_seconds_per_sheet": 30,
+  "eye": {
+    "access": "One read of the pinned public file only after the durable Stage 2 pass.",
+    "companion": "Keep first glyph at clock 0, evaluate values[:30], add 1 to every fork",
+    "fitted_parameters": 0,
+    "input_pin": {
+      "bytes": 834847,
+      "path": "data/derived/messages.json",
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    "new_prediction": "Whether an untouched 30-clock Eye opening has any witness in the fixed word class under bf2107-v1, relative to matched column shuffles.",
+    "order": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "previously_known": "All-nine published opening equality tree, lengths, copied-window coordinates, and absence of adjacent doubles in stripped bodies. Archive ciphertext pin.",
+    "primary": "Stripped first glyph, evaluate values[1:31]"
+  },
+  "geometry": {
+    "bytes": 25680,
+    "path": "results/windowmove_2068_20261129/GEOMETRY.json",
+    "sha256": "e979ba2a6e6e2b87e59e3fe61c4eda8753d0353b46be403e9b39702f2de0ecc0"
+  },
+  "id": "pg2109-bf2107-v1",
+  "pilot": {
+    "books": {
+      "107": {
+        "catalogue": "https://www.gutenberg.org/ebooks/107",
+        "file": {
+          "bytes": 810679,
+          "path": "results/p34gate_2109_20261130/generated/books/pg107.txt",
+          "sha256": "155f617e301b7e6561eda781d550513bb13066e3b33e22c95f6a75efb8041043"
+        },
+        "id": 107,
+        "language": "EN",
+        "lex_limit": 12,
+        "title": "Far from the Madding Crowd",
+        "url": "https://mirrors.xmission.com/gutenberg/1/0/107/107-0.txt"
+      },
+      "48958": {
+        "catalogue": "https://www.gutenberg.org/ebooks/48958",
+        "file": {
+          "bytes": 117655,
+          "path": "results/p34gate_2109_20261130/generated/books/pg48958.txt",
+          "sha256": "fe0bd813a8db3c6f7d1cb7e6a41f556caa558fb1ff95a9f06df15c772d525ca8"
+        },
+        "id": 48958,
+        "language": "FI",
+        "lex_limit": 12,
+        "title": "Mestari Nyke",
+        "url": "https://mirrors.xmission.com/gutenberg/4/8/9/5/48958/48958-0.txt"
+      },
+      "78081": {
+        "catalogue": "https://www.gutenberg.org/ebooks/78081",
+        "file": {
+          "bytes": 189043,
+          "path": "results/p34gate_2109_20261130/generated/books/pg78081.txt",
+          "sha256": "24f718a96623d91822b30f2c261c9262a81ab7d4b431478d0b2cfac9853f7e0b"
+        },
+        "id": 78081,
+        "language": "FI",
+        "lex_limit": 12,
+        "title": "Huligaani",
+        "url": "https://mirrors.xmission.com/gutenberg/7/8/0/8/78081/78081-0.txt"
+      },
+      "883": {
+        "catalogue": "https://www.gutenberg.org/ebooks/883",
+        "file": {
+          "bytes": 1904511,
+          "path": "results/p34gate_2109_20261130/generated/books/pg883.txt",
+          "sha256": "c28bfdf3d9a98ebec8aba8fc0dcc73eaf7de831e65ace472b2068c6e82857b64"
+        },
+        "id": 883,
+        "language": "EN",
+        "lex_limit": 12,
+        "title": "Our Mutual Friend",
+        "url": "https://mirrors.xmission.com/gutenberg/8/8/883/883-0.txt"
+      }
+    },
+    "diagnostic": "Score the planted true pattern separately on its own glyphs and its matched shuffle. Keep truth outside the depth-first search.",
+    "generation": "2068 geometry including all published forks and copied windows; 2089 one-mover generator at supplied support, unconditioned opening prose; 2073 generator for the report-only panel with one nonspace mover, support 4\u201312. Source word limit 12 for both languages. One matched shuffle per Separator plant.",
+    "max_shuffles": 1,
+    "min_plants": 9,
+    "root": "step2109/bf2107-power/v1",
+    "separator": [
+      {
+        "book": 107,
+        "label": "P01",
+        "size": 8
+      },
+      {
+        "book": 48958,
+        "label": "P02",
+        "size": 9
+      },
+      {
+        "book": 883,
+        "label": "P03",
+        "size": 10
+      },
+      {
+        "book": 78081,
+        "label": "P04",
+        "size": 11
+      },
+      {
+        "book": 107,
+        "label": "P05",
+        "size": 12
+      },
+      {
+        "book": 48958,
+        "label": "P06",
+        "size": 13
+      },
+      {
+        "book": 883,
+        "label": "P07",
+        "size": 14
+      },
+      {
+        "book": 78081,
+        "label": "P08",
+        "size": 15
+      },
+      {
+        "book": 107,
+        "label": "P09",
+        "size": 16
+      },
+      {
+        "book": 48958,
+        "label": "P10",
+        "size": 16
+      }
+    ],
+    "two_mover": [
+      {
+        "book": 107,
+        "label": "T01"
+      },
+      {
+        "book": 48958,
+        "label": "T02"
+      },
+      {
+        "book": 883,
+        "label": "T03"
+      },
+      {
+        "book": 78081,
+        "label": "T04"
+      }
+    ]
+  },
+  "search": "Depth-first in the exact bf2107-v1 lexicon order over clock-major canonical first-use letter classes and a fixed space marker. Preserve all fork choices. Prune word-boundary prefixes only when their branch cannot extend to the word class, and prune a glyph trace only on adjacent equal glyphs or a nonzero bf2107-v1 result.",
+  "shuffle": {
+    "eye_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "eye_label": "Eye",
+    "pilot_index": 1,
+    "rule": "Frozen 2107 per-clock permutation, redraw to preserve zero doubles",
+    "seed": "Little-endian first eight bytes of SHA256(root/shuffle/label/index)"
+  },
+  "statistic": "Deepest fully visited consistent clock across all nine paths. Binary true on first class member surviving the relaxation through clock 30 within 30 process CPU seconds. Exhaustion and CPU cutoff are recorded separately. Rank high to low by depth, with a rank interval for ties.",
+  "status": "FROZEN_BEFORE_SYNTHETIC_DRAW",
+  "word_class": {
+    "letter_classes": 26,
+    "max_word": 12,
+    "min_spaces_per_body": 3,
+    "min_word": 1,
+    "root_letter": true,
+    "same_plaintext_letter_adjacent_allowed": true,
+    "space_marker": 26,
+    "terminal_partial_word": true,
+    "zero_adjacent_glyph_doubles": true
+  },
+  "worker_count": 1
+}
