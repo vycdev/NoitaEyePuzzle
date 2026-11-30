@@ -57,3 +57,11 @@ Read 23:36:10 UTC through the time of this checkpoint, mixed with finding and fe
 ## Checkpoint 14
 
 The rest of Schmutz–Mäder pp. 8–9 was inspected. The authors propose another object as a parallel for three personal names and describe a frequency-based classification as proof; both claims depend on their additional premises and were not independently checked. The comparison source, Garbini et al. 2004, remains unread. At the preceding checkpoint, the recorded source-reading windows were mixed with retrieval, thinking and documentation; they are not an instrumented total of active reading. Even the entire start-to-checkpoint wall time is less than 20 minutes, well short of 120, so this is not a completed run.
+
+## Checkpoint 15
+
+At 23:39:01 UTC the journal's cached text was inspected for Cadogan, Driessen and Ferrara, 2009, pp. 147–150 and 157–160. The journal's direct PDF route returns 404 and the web cache would not supply the page-image screenshot, so diagrams were not inspected and no source is counted at this point. Their text distinguishes a three-sign post-firing graffito on one pot from a jar inscribed in wet clay, and considers the jar's function uncertain. It discusses sign variants and reports an extra vertical stroke in one sign relative to the normalized form. This paper is a separate, partial substitute, not Ferrara's inaccessible dissertation.
+
+## Checkpoint 16
+
+Reviewed Woudhuizen 2007 pp. 701, 704 and 718–719 via the public author HTML excerpt, and compared its stated claims with Schmutz–Mäder pp. 5–7. The 2007 article itself restricts its line-end observation to tablet c, while the review's 34-attestation countertable covers the whole corpus; these are not identical denominators. Woudhuizen reads c line 15 as seven overseers rather than Dhorme's proposed year, using the same final strokes. No separate physical observation or language anchor was established by this comparison. Reading time within this mixed browsing interval was not separately measured.
