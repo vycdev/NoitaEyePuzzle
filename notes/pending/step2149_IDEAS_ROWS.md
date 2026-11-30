@@ -1,9 +1,0 @@
-# Step 2149 · Tier 1 gathering rows
-
-Read 23 sources and recorded four new information items, including a February 2021 forum link to the original Eye document. Three proposals from older local notes have test designs and rough costs, and no readable Eye text appeared.
-
-| Step / tier | Hypothesis or approach | Future check | Result |
-| --- | --- | --- | --- |
-| 2149 / 1 · I2149-1 | In the adjacent-swap model, overlapping return factors must agree on pairs of event ranks even if each rank separately looks legal. [Paired returns](../ADJACENT_PAIRED_RETURNS.md#what-remains-to-advance) | Keep binary rank projections, compose them around actual cycles of overlapping factors with predeclared rank ties, and compare against the unary fixed point on literal tiny and planted controls. About 1–2 hours. | **GATHERED.** [Scope](../gather/GATHER_2149.md#ideas) |
-| 2149 / 1 · I2149-2 | A rotate-and-affine-pull mechanism may need an offset outside the original menu while retaining the fixed ASCII-minus-32 rank book. [Four offset-affine shuffles](../AFFINE_SHUFFLE_FOUR.md), [fixed-shuffle returns](../ROTATION_SHUFFLE_ABA.md) | One multiplier, offset and common card chart must satisfy all return and adjacent-edge constraints. Cover the full finite offset menu with independent known-key checks, preserving the 86 existing certificates. About 1–2 hours for the necessary filter. | **GATHERED.** [Scope](../gather/GATHER_2149.md#ideas) |
-| 2149 / 1 · I2149-3 | A glyph may encode the current rank plus a multiple of the previous rank modulo 83, followed by one shared output map. [Sum-image scope](../PLAINTEXT_MEMORY_Q_SUM.md#scope-and-preservation) | For coefficients other than 0 and ±1, require coverage of all 83 interior labels and count exact intermediate-rank overlaps for adjacent glyph pairs. Check the first-event exemption on plants. About 30–60 minutes. | **GATHERED.** [Scope](../gather/GATHER_2149.md#ideas) |

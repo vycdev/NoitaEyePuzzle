@@ -1,3 +1,19 @@
+<!-- Step 2150 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2150
+
+We added fourteen public sources, twelve facts and one idea for later review.
+The orb-room graphics from the June 2020 update were already in the May 29 beta.
+The missing number in April 2021 points to the image that slime reveals in the Lava Lake room.
+An archived discussion attributes the Earthquake circle to Teikari's art tool, and the linked clip was unavailable.
+No readable Eye text appeared, and the new idea about counting positions around a circle stayed untested.
+
+| Step / tier | Hypothesis | Future check | Result |
+| --- | --- | --- | --- |
+| 2150 / 1 · I2150-1 | A 32-position clock inspired by the Earthquake ring adds eight on wrap. In shifted copies, the glyph offset has two possible values eight apart. | Require one common reset phase to predict which steps change the offset in held-out copy windows. Compare with steady advance and matched false copies. About 45–75 minutes with anchored copies supplied. | **GATHERED.** [Scope](gather/GATHER_2150.md#ideas) |
+
+<!-- End step 2150 daily entry -->
+
 <!-- Step 2146 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2146
@@ -41734,3 +41750,46 @@ Read 45 sources and recorded 32 information items, including dated West and East
 | 2148 / 1 · I2148-2 | On one additive wheel, two distinct copied families each contain one adjacent action swap, with the wheel offset restored immediately afterward. [Piecewise wheel](WHEEL_PIECEWISE.md) | Enumerate two isolated cell exceptions while requiring equal offsets on either side, using a planted two-swap control and substitution contrasts. About 45–90 minutes. | **GATHERED.** [Scope](gather/GATHER_2148.md#ideas) |
 | 2148 / 1 · I2148-3 | A fixed unprinted action repeats once per letter of the just-completed word, preserving whole-word isomorphs while allowing midword breaks. [Pandodlak's archive post](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/silm%C3%A4-cryptography-817530812454010910.md#L57380-L57391) | Compare exact repeat-pattern preservation for whole-word and midword matches against no-action and constant-step controls. About 60–90 minutes. | **GATHERED.** [Scope](gather/GATHER_2148.md#ideas) |
 | 2148 / 1 · I2148-4 | One two-dimensional Euclidean distance chart can meet all 13 registered comparisons and the six conditionally spelled sites. [Lab 27](https://noita-research-lab.cee.wtf/evidence/files/ba8f7bf49ab05ba52ef9416c76678665961584dde399fc3b9844e51f4fbfd34c.txt) | Price bounded rank-two feasibility with small planted charts and independent exact witness checking. About 1–2 hours for qualification. | **GATHERED.** [Scope](gather/GATHER_2148.md#ideas) |
+
+
+<!-- Folded in step 2150 · notes/pending/step2147_IDEAS_ROWS.md · f9d6babff8ab788c75f7f7e8e9c86cb5c7bef24461b04f1b7d493f68692c6be7 -->
+
+## Step 2147 · Tier 1 gathering rows
+
+Read 30 public sources and recorded 33 information items on published pair-cipher breaks, historical field ciphers, and four alternate-reality games. Five ideas are recorded for later review, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2147 / 1 · I2147-1 | A two-square-like transparent pair rule should show the same direct or reversed pair-frequency advantage in the same phase across bodies under an independently fixed glyph projection. [Army technical manual](https://www.navy-radio.com/manuals/cryptan-tm-32-220-7008.pdf) | Compare both phases and a boundary-preserving shuffle, then check the signed advantage on held-out bodies. About 1–2 hours with a supplied projection. | **GATHERED.** [Scope](gather/GATHER_2147.md#ideas) |
+| 2147 / 1 · I2147-2 | If a normalized glyph encodes two letters, a partial dictionary assigning only glyphs recurring across bodies may supply enough uninterrupted six-letter contexts to transfer to a withheld body. [Biermann's solve account](https://scienceblogs.de/klausis-krypto-kolumne/2019/08/13/norbert-biermann-solves-bigram-challenge-and-sets-a-new-world-record/) | Compare held-out accuracy and coverage of the repeated-type dictionary with full-dictionary and single-letter-unit controls at equal scoring budgets. About 2–3 hours with the read layer supplied. | **GATHERED.** [Scope](gather/GATHER_2147.md#ideas) |
+| 2147 / 1 · I2147-3 | Under a shared incomplete rectangular readout, a shared suffix displaced by d components should tie column fragments d places apart on a single latent cycle, with start and end constrained by the body lengths. [Friedman's RICHI example](https://www.nsa.gov/Portals/75/documents/news-features/declassified-documents/friedman-documents/publications/FOLDER_268/41784789082381.pdf) | Use known synthetic suffix pairs to propose a width and cycle. Predict fragment links at a second displacement and check independent-order controls. About 2–4 hours. | **GATHERED.** [Scope](gather/GATHER_2147.md#ideas) |
+| 2147 / 1 · I2147-4 | Three contiguous numeric banks of 28, 28 and 27 glyphs could represent rotated copies of the same 28 source symbols with one missing slot. Their frequency profiles should align under the same rotations across bodies. [Mexican disk account](https://www.kopaldev.de/2022/08/22/i-implemented-the-mexican-army-cipher-disk-and-also-its-cryptanalysis-in-cryptool-2/) | Compare a training-only 28×28 shift menu on no-double controls with held-out bank counts and matched alternatives. About 1–2 hours. | **GATHERED.** [Scope](gather/GATHER_2147.md#ideas) |
+| 2147 / 1 · I2147-5 | A fixed reader and independently ordered pair of clipped messages should reveal both one common motif and complementary end/start parts of a short tag. [Sombra's first clue](https://wiki.gamedetectives.net/w/Sombra_ARG#Ana_Origin_Video) | Compare a predeclared seam tag and a separate motif alignment with simulations whose edges or readers are independent. About 1–2 hours with reader and ordering cue supplied. | **GATHERED.** [Scope](gather/GATHER_2147.md#ideas) |
+
+
+<!-- Folded in step 2150 · notes/pending/step2149_IDEAS_ROWS.md · b6cb7f997f78cd3301fe2162bd29964e5634b4a963c0581cb287f701eb0dde6d -->
+
+## Step 2149 · Tier 1 gathering rows
+
+Read 23 sources and recorded four new information items, including a February 2021 forum link to the original Eye document. Three proposals from older local notes have test designs and rough costs, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2149 / 1 · I2149-1 | In the adjacent-swap model, overlapping return factors must agree on pairs of event ranks even if each rank separately looks legal. [Paired returns](ADJACENT_PAIRED_RETURNS.md#what-remains-to-advance) | Keep binary rank projections, compose them around actual cycles of overlapping factors with predeclared rank ties, and compare against the unary fixed point on literal tiny and planted controls. About 1–2 hours. | **GATHERED.** [Scope](gather/GATHER_2149.md#ideas) |
+| 2149 / 1 · I2149-2 | A rotate-and-affine-pull mechanism may need an offset outside the original menu while retaining the fixed ASCII-minus-32 rank book. [Four offset-affine shuffles](AFFINE_SHUFFLE_FOUR.md), [fixed-shuffle returns](ROTATION_SHUFFLE_ABA.md) | One multiplier, offset and common card chart must satisfy all return and adjacent-edge constraints. Cover the full finite offset menu with independent known-key checks, preserving the 86 existing certificates. About 1–2 hours for the necessary filter. | **GATHERED.** [Scope](gather/GATHER_2149.md#ideas) |
+| 2149 / 1 · I2149-3 | A glyph may encode the current rank plus a multiple of the previous rank modulo 83, followed by one shared output map. [Sum-image scope](PLAINTEXT_MEMORY_Q_SUM.md#scope-and-preservation) | For coefficients other than 0 and ±1, require coverage of all 83 interior labels and count exact intermediate-rank overlaps for adjacent glyph pairs. Check the first-event exemption on plants. About 30–60 minutes. | **GATHERED.** [Scope](gather/GATHER_2149.md#ideas) |
+
+
+<!-- Folded in step 2150 · notes/pending/step2151_IDEAS_ROWS.md · d215ef0fc19a03813fa4f09c8d6eecfd89c1da22fa26af35208f4658a47d9d33 -->
+
+## Step 2151 · Tier 1 gathering rows
+
+Read 17 public sources and recorded 23 facts about automated decipherment and historical methods that used several messages under one setting. Five ideas are ready for later review, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2151 / 1 · I2151-1 | A fixed relabelling with shuffling confined to framed spans preserves their repeat multiplicities across source copies. [Hauer and Kondrak](https://aclanthology.org/Q16-1006.pdf#page=7) | Supply independent boundaries, then compare multiplicity agreement on held-out copied spans to ordered-isomorph counts and to length- and no-double-matched controls. About 1–2 hours with supplied boundaries. | **GATHERED.** [Scope](gather/GATHER_2151.md#ideas) |
+| 2151 / 1 · I2151-2 | If one fixed homophone map serves all bodies, learning to predict cipher recurrences could identify more shared letter classes and help predict recurrence distances in unread suffixes. [Kambhatla, Born and Sarkar](https://aclanthology.org/2023.findings-eacl.160.pdf#page=5) | Compare small models with and without recurrence prediction on synthetic 83-label packs. Score withheld recurrence distances and homophone pairs beyond shared openings, with independently keyed controls. About 4–8 CPU hours plus setup. | **GATHERED.** [Scope](gather/GATHER_2151.md#ideas) |
+| 2151 / 1 · I2151-3 | Synchronized periodic substitution should yield similar vowel/consonant partitions for each phase from the incoming and outgoing neighbours independently. [Moler and Morrison](https://languagelog.ldc.upenn.edu/myl/Moler1983.pdf#page=7) | Freeze how the two partitions align and compare on separate bodies against phase-scrambled, shared-prefix and no-double controls. About 2–3 hours for a small period menu. | **GATHERED.** [Scope](gather/GATHER_2151.md#ideas) |
+| 2151 / 1 · I2151-4 | A shared odd-width readout of alternating hidden roles should retain one signed role profile while moving the short-column cuts by whole glyphs at different body lengths. [1934 War Department report](https://www.nsa.gov/Portals/75/documents/news-features/declassified-documents/friedman-documents/publications/FOLDER_269/41784769082379.pdf#page=11) | Infer profiles and order from synthetic training lengths. Predict phase at the cuts for a withheld length remainder and compare to independent column orders and matched opening controls. About 2–3 hours. | **GATHERED.** [Scope](gather/GATHER_2151.md#ideas) |
+| 2151 / 1 · I2151-5 | Two incomplete-column passes with the same key should leave width-multiple differences between some anchored output spans and predictable breaks at a different length. [Givierge, ch. XII](https://cnum.cnam.fr/PDF/cnum_8Y88.pdf#page=214) | Supply partial source ranks on synthetic packets, retain all possible ranks for repeated labels, and ask one two-pass order to predict held-out breaks against distinct-order and single-pass controls. About 3–5 hours with known anchor geometry. | **GATHERED.** [Scope](gather/GATHER_2151.md#ideas) |
