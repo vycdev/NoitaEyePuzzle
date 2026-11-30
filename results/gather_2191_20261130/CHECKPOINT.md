@@ -17,3 +17,19 @@ Read S2191-1 §§6.7.3 and bibliography, S2191-2 American comparison and conclus
 ## Fourth checkpoint, 2026-11-30 22:05 UTC
 
 Read Rees volume 35 TELEGRAPH opening, French and English telegraph portions via the public Internet Archive OCR. Rees describes a distinct small flag for word mode and an agreed or signalled key; he also says intermediate relay operators copy symbols without knowing the meaning. These are his contemporary descriptions, not an observed adversarial discovery, and the French operating claims should not be silently promoted to an independently verified protocol. Next readable: original Murray instructions and Marryat plate 3, followed by the remaining lane 2 list. Exact active reading was not separately instrumented at the start; cumulative reading is less than total elapsed and cannot be certified as 120 minutes.
+
+## Fifth checkpoint, 2026-11-30 22:06:35 UTC
+
+Read the official Night Vision Goggles solution and author notes. Its matching empty-cell and feeder-letter totals follow supplied answers and a title-supported chess rule; parity resolves an ordering, and the author notes an alternate within-word direction. The original puzzle is graphical and remains unread; no full source-pair credit is claimed. Rees source is accessible in public OCR; the inspected tenth-edition Marryat scan lists plate 3 but no textual hit for it, so it remains unverified. Next readable: original Murray instructions, remaining Marryat plate route, then MIT 2020 pairs and Puzzled Pint.
+
+## Sixth checkpoint, 2026-11-30 22:08 UTC
+
+Visually read the 1796 Admiralty telegraph plate in the Royal Museums Greenwich collection. Its explanation identifies all-open as inactive, all-shut as attention, four alphabet courses and additional order shapes. It is an officer-on-duty print, not proven to be an official Murray instruction manual. Next readable: original Murray instructions if publicly accessible, then other unread lane 2 works; compare Rees's statements against the plate.
+
+## Seventh checkpoint, 2026-11-30 22:09 UTC
+
+Read the July 2020 History of Dance puzzle and visually inspected its official solution page. The two sheets and instructions are supplied: artist/song links produce crosses, the old location sheet is aligned underneath, and numbered clues determine the extracted-letter order. This does not independently justify overlaying Eye messages. The 1847 Marryat scan's foldout is visibly folded on PDF page 7; plate 3 is not readable there. Next readable: original Murray instructions if accessible, the rest of the July 2020 puzzle/solution set and the MIT 2020 pairs. Cumulative active reading has not been instrumented separately; total elapsed is under 10 minutes.
+
+## Eighth checkpoint, 2026-11-30 22:10 UTC
+
+Visually inspected Puzzled Pint's supplied 2019.12 code sheet: it explicitly maps letters to multiple symbol systems and gives no example of deducing unknown field layout. No new idea. Next readable: July 2020 remaining puzzle/solution pairs and MIT 2020 pairs; original Murray instructions remain a locator.

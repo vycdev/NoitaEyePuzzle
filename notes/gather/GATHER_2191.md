@@ -12,12 +12,21 @@ This is a **work-in-progress checkpoint**, not a completed gathering run. The re
 
 | ID | Body and location read, 2026-11-30 UTC | Scope |
 | --- | --- | --- |
-| S2191-1 | Joost Rijneveld, [*How the Dutch broke the Japanese Blue Code in the late 1930s*](https://joostrijneveld.nl/theses/japanesebluecode/20130705_bsc_japanese_blue_code.pdf), §§2.4, 3–6.7.3, pp. 4–27, bibliography and appendices B–C. | Thesis using Nuboer's postwar notes, with explicit modern reconstructions and worked historical examples. |
+| S2191-1 | Joost Rijneveld, [*How the Dutch broke the Japanese Blue Code in the late 1930s*](https://joostrijneveld.nl/theses/japanesebluecode/20130705_bsc_japanese_blue_code.pdf), §§2.4, 3–6.7.3, pp. 4–27, 29–31, bibliography and appendices B–C. | Thesis using Nuboer's postwar notes, with explicit modern reconstructions and worked historical examples. |
 | S2191-2 | Rijneveld, [2014 thesis summary](https://joostrijneveld.nl/theses/japanesebluecode/20141126_summary_japanese_blue_code.pdf), American effort and conclusions. | Same author's summary; not independent corroboration. |
 | S2191-3 | Colin B. Burke, [*It Wasn't All Magic*](https://userpages.umbc.edu/~burke/BurkeITWRO.pdf), pp. 49–53, Gee Whizzer and traffic analysis. | Previously unread passages; machinery and communication metadata, with no example identifying unknown message fields from ciphertext. |
 | S2191-4 | Bart Jacobs and Rowin Jansen, [“1935: Ontsluieringen in de Oost”](https://www.cs.ru.nl/B.Jacobs/PAPERS/nog-meer-wereldgeschiedenis-1935.pdf), pp. 535–537. | Later Dutch overview using the same Nuboer legacy and citing S2191-1, not independent evidence of the event. |
 | S2191-6 | Abraham Rees, [*The Cyclopædia*, vol. 35, “Telegraph”](https://archive.org/details/cyclopaediaoruni35rees), opening, French and English telegraph passages. | Contemporary descriptive account; several operating claims are presented without an independent manual or analyst case. |
 | S2191-5 | [Royal Signals telegraph compilation](https://www.royal-signals.org.uk/Datasheets/Telegraph.php), “The Telegraph Installed in London” and following paragraphs. | Secondary transcription; contains a Swedish observer's description adjacent to editorial Murray headings. Attribution uncertain; no primary Murray manual claimed. |
+
+| S2191-7 | [*Night Vision Goggles* official solution](https://2020.galacticpuzzlehunt.com/solution/night-vision-goggles), mechanics and author notes. | Unread lane-list solution; original puzzle is graphical and was not inspected, so this is not a complete puzzle/solution pair. |
+
+| S2191-8 | [*View of the Telegraph erected on the Admiralty Office*](https://www.rmg.co.uk/collections/objects/rmgc-object-142153), 1796 print, digitally viewed. | Contemporary plate attributed on its face to an officer on duty; not shown to be the original official instruction manual. |
+
+| S2191-9 | Bernard Sanders, [*History of Dance* puzzle](https://puzzledpint.org/files/8715/9456/9819/01_July2020_MainSet_3-4.pdf), July 2020, two pages. | Author-provided layout and printed instructions. |
+| S2191-10 | [Official solution](https://puzzledpint.org/archive-files/7515/9484/8886/04_July2020_Solutions.pdf), *History of Dance* page, visually read. | Worked puzzle solution; answer is unrelated to the Eyes. |
+
+| S2191-11 | Puzzled Pint, [Code Sheet, 2019.12](https://puzzledpint.org/files/2415/7835/9513/CodeSheet-201912.pdf), visually inspected. | The archive gives solvers an explicit reference chart; it is not an unknown-system analysis. |
 
 ## Information
 
@@ -38,6 +47,14 @@ All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies e
 
 | F2191-11 | S2191-6, “French Telegraph”: “a small flag was hoisted”. | Rees says a flag signalled when signs stood for words rather than letters, while a separate agreed or signalled key supplied the sign meanings. Relay operators could repeat signs without knowing them. These are his operational claims, not demonstrated discoveries by outside analysts; a visible mode distinction alone need not reveal the words. |
 
+| F2191-12 | S2191-7: “the number of squares on the board without words”. | The solution uses a matching total to support placing feeder-answer letters into empty cells, after feeder words and the title supply a knight-move mechanic. The source also gives parity to distinguish two possible orderings and notes an alternative within-word direction; these are author-intended operations, not observations about Eye glyphs. |
+
+| F2191-13 | S2191-8, “Explanation of the Telegraph”: “the Ports all open”. | The illustrated all-open state indicates inactivity and the all-shut state calls attention. The plate sets out four alphabet courses as well as separate shapes for specified orders. Its account independently shows what a contemporary recipient had to know, but does not demonstrate how an unaided observer inferred the system. |
+
+| F2191-14 | S2191-9–10: “printing both pages” (puzzle), “Line up the location puzzle” (solution). | The puzzle gives two printed sheets and clues linking songs to artists; the official solution draws their connections into crosses, aligns the earlier sheet underneath and takes letters at the intersections in the supplied clue order. The intended overlay depends on the explicit sheet cue and solved links, not on a general resemblance between graphics. |
+
+| F2191-15 | S2191-11: “Code Sheet”. | The supplied chart aligns Latin letters with decimal, binary, ternary, hexadecimal, Morse, Braille, semaphore and pigpen representations. The shared rows are part of the given reference, not inferred from an unknown message; this yielded no distinct Eye prediction. |
+
 ## Ideas
 
 No distinct idea admitted at this checkpoint. The historical paths require a justified common transform, related messages and independent anchors; none follows solely from a repeated Eye opening. Existing framing and alignment proposals are listed below.
@@ -50,7 +67,7 @@ No distinct idea admitted at this checkpoint. The historical paths require a jus
 
 - Nuboer, 1977, Netherlands Institute of Military History collection 070, inventory 4.18, appendices 2 and 5, and 1981 *The Cryptogram* 47, March–April, pp. 1–8: cited in S2191-1; no public body located yet. Do not treat thesis paraphrases as direct readings of the manuscripts.
 - [NARA RG 38 finding aid](https://www.maritime.org/doc/nara/cranensglibrary.php), Box 116, 5750/202, *History of OP-20-GYP-1*, pp. 110–112 and 160–173: listing is a locator, not page images; no actual pages found yet.
-- Original Murray instructions, Marryat plate 3, Popham's full worked example, and lane 2's unread puzzle and synchronization sources remain to be examined. The Royal Signals compilation does not resolve Murray attribution.
+- Original Murray instructions, Marryat plate 3, Popham's full worked example, the rest of the July 2020 puzzle and solution set, and lane 2's unread puzzle and synchronization sources remain to be examined. The graphical Night Vision Goggles puzzle remains unread although its solution was read. The Royal Signals compilation does not resolve Murray attribution.
 
 ## Checkpoints
 
