@@ -1,0 +1,9 @@
+# Step 2141 · Tier 1 gathering handoff
+
+This pass read 23 public sources and recorded 29 new facts about stepping-machine breaks, layered puzzles and historical cipher rules. It gathered three ideas for later review and left the Eye input unopened.
+
+| Tier and ID | Origin | Prediction | Later test and rough cost | Status |
+| --- | --- | --- | --- | --- |
+| Tier 1 · I2141-1 | PURPLE sixes and homologs, F2141-9–12 | A small subset of glyphs shares a short clock. Credible copies preserve membership and repeat the same label arrows for the same ordered phase pair. | Train the class and phase charts away from held-out windows. Compare membership and arrow transfer against matched no-double and phase-blind class controls. About 2–3 hours. | Gathered, untested. [Report](../gather/GATHER_2141.md#ideas) |
+| Tier 1 · I2141-2 | Shulman and the ACA Morse rules, F2141-16–19 and F2141-23 | Three outer glyph roles give bounded Morse runs and consistent symbol boundaries across copied windows. Complete body reads also preserve an even inner letter count under the pair-layer variant. | Freeze a letter-only grammar with inner parity and equal-capacity comparison grammars. Check complete boundary and parity transfer in held-out bodies and copied windows. About 2–3 hours. | Gathered, untested. [Report](../gather/GATHER_2141.md#ideas) |
+| Tier 1 · I2141-3 | Tunny holds and delayed limitation, F2141-7–8 | Two projected components hold together unusually often even when the whole glyph changes. The inferred hold traces change their concordance at a consistent small lag after eligible opening forks. | Calibrate a fixed component and lag menu on synthetic packets against independent holds and a common autonomous clock. Then check held-out fork concordance if separately authorized. About 3–4 hours. | Gathered, untested. [Report](../gather/GATHER_2141.md#ideas) |
