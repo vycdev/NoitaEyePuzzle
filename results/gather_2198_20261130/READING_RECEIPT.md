@@ -10,4 +10,5 @@ Start 2026-11-30 22:49:17 UTC; hard stop 2026-12-01 01:49:17 UTC. Minimum reques
 These wall intervals are upper bounds for active source reading: they include fetches and tooling. They do not establish the requested minimum. Further reading and precise timing remain necessary.
 
 - 22:54:20–22:58:05 UTC: read Wilkins pp. 111–117 and the Riverbank foreword on the prologue; examined a Porta diagram, the original-source comparison in Baconiana 1901, and Friedman p. 232; drafted the preliminary source and information tables. Time includes documentation and fetching, so it is only an upper bound on reading.
-- 22:58:05–23:01:30 UTC: inspected Goudy discussion in Friedman pp. 218–220 and Miller plate X; read Gallup introduction pp. 1–2 and 10; read selected pages of Curtis's 1939 response. Includes research, documentation and checkpoint publication; only an upper bound on reading.
+- 22:58:05–23:01:09 UTC: inspected Goudy discussion in Friedman pp. 218–220 and Miller plate X; read Gallup introduction pp. 1–2 and 10; read selected pages of Curtis's 1939 response. Includes research, documentation and checkpoint publication; only an upper bound on reading.
+- By 23:01:09 UTC: also read Ewen’s own 1935 pp. 70–74 as a focused follow-up; this overlaps the preceding interval.

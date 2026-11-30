@@ -20,6 +20,7 @@ Dates are UTC, 2026-11-30. These are source bodies or specific illustrations act
 | S2198-6 | Riverbank Laboratories, [*Lessons in the Greatest Work of Sir Francis Bacon*](https://tile.loc.gov/storage-services/public/gdcmassbookdig/lessonsingreates00faly/lessonsingreates00faly.pdf), instruction sheet 1, 1916 | Contemporary proponent training instructions and material-access claims; not independent validation. |
 | S2198-8 | [*Baconiana*, 1901, pp. 15–16 and plates](https://francisbaconsociety.co.uk/wp-content/uploads/2021/03/1901_Vol-IX-New-Series_No-33-36.pdf#page=23) | Contemporary report on a facsimile mix-up between 1623 and 1624 and plates from both, not independently authenticated against original copies. |
 | S2198-9 | G. B. Curtis, [“A Study in Elizabethan Typography,” *Baconiana* 1939](https://francisbaconsociety.co.uk/wp-content/uploads/2021/03/1939_Baconiana_No-92.pdf#page=24), pp. 9, 13, 15, 18–19 | Direct response to Ewen with plates, access and working-assignment caveats. Read selected passages, not every plate. |
+| S2198-10 | C. L’Estrange Ewen, [“The Gallup Decipher,” *Baconiana*, 1935, pp. 70–74](https://sirbacon.org/archives/baconiana/1935_Baconiana_No%2083.pdf) | Direct account of his comparison of three British Museum copies; his alignment is later challenged by Curtis. |
 | S2198-7 | Della Porta, [illustrated alphabet](https://sourcelibrary.org/gallery/image/6a0a26ce489395e89e449d2f-2), image labelled p. 118 by host | Cropped original illustration inspected, with Latin letter labels and stroke-and-dot signs. Edition and actual printed pagination need independent confirmation. |
 
 ## Information
@@ -46,6 +47,8 @@ Dates are UTC, 2026-11-30. These are source bodies or specific illustrations act
 
 | F2198-15 | S2198-9 p. 18–19: “never explained” | Curtis examines individual letter impressions and argues certain forms differ, but says Gallup never explained every factor that reverses the classification of marked letters. His proposed visual differences are not a complete independent classifier. |
 | F2198-16 | S2198-9 pp. 13, 15: “not altogether warranted” | Curtis acknowledges the constructed Baxter test does not establish a cipher in early books and says the choice between two candidate museum copies is an assumption. He describes reproductions losing some detail, underscoring why copies and image quality must be identified. |
+
+| F2198-17 | S2198-10 pp. 70–74: “except on half a dozen pages” | Ewen says the three museum copies represent two settings overall, but approximately six pages escaped redistribution of type. He maps the alleged shorter and longer results to copies using italic counts; Curtis later challenges the underlying alignment, so the shared-page argument and copying assumptions must both be checked. |
 
 ## Ideas
 
