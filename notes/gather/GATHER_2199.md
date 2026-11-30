@@ -6,7 +6,7 @@ The Society records several competing interpretations of what the Sampo means.
 An early game object has an internal Sampo name and separate player-facing wording.
 No readable Eye text appeared.
 
-Lane 1, Tier 1. **Working checkpoint: the required 120 minutes of active reading have not been reached.** The sheet's author, date and intended references remain unknown. Reading, retrieval and documentation are interleaved; the clock receipt does not count the whole interval as active reading.
+Lane 1, Tier 1. **Working checkpoint: the required 120 minutes of active reading have not been reached.** The sheet's author, date and intended references remain unknown. As a literal gloss of the owner's transcription, *sammon varastus* means “the theft of the Sampo”; *sammas* has documented senses including boundary marker and pillar, and *kirjokansi* is used poetically for the Sampo or sky. *Taivaan nuppi* literally suggests a knob or top of the sky, but its intended referent is unverified. Reading, retrieval and documentation are interleaved; the clock receipt does not count the whole interval as active reading.
 
 ## Sources
 
@@ -25,7 +25,8 @@ Lane 1, Tier 1. **Working checkpoint: the required 120 minutes of active reading
 | S2199-11 | Asiasanasto, [sammas](https://asiasanasto.fi/sana/sammas) entry, etymology section credited to *Suomen etymologinen sanakirja*, Kotus, explicitly marked as modified; [kirjokansi](https://asiasanasto.fi/sana/kirjokansi) meaning section. These are third-party presentations, not the inaccessible original Kotus entry. |
 | S2199-12 | CSC Sanat, [etymological data for *sambas*](https://sanat.csc.fi/wiki/Etymologiadata:imsm:sambas), the section explicitly labeled “SSA:n sana-artikkeli” and its subsequent table of competing etymologies. This reproduces the *Suomen sanojen alkuperä* entry; direct Kotus delivery remains inaccessible. |
 | S2199-13 | E. N. Setälä, [“Mikä on Sampo?”](https://www.salakirjat.net/files/mika_on_sampo.html), *Virittäjä* 1897, main argument and reported 1817 oral account, as transcribed by Salakirjat. Historical interpretation, not a current consensus. |
-| S2199-14 | Uno Harva, [*Sammon ryöstö*](https://asiasanasto.fi/kirjat/2190-harva-uno-sammon-ryosto), 1943, chapters “Sampo ja kirjokansi kosintarunon ansiotyönä”, “Sammon takominen ja taivaan taonta” “Sampo ja kirjokansi ryöstörunossa”, “Sampo kansanmiesten ja oppineiden tulkitsemana”, and “Sammon lopullinen kohtalo”, public Projekti Lönnrot transcription. |
+| S2199-14 | Uno Harva, [*Sammon ryöstö*](https://asiasanasto.fi/kirjat/2190-harva-uno-sammon-ryosto), 1943, chapters “Sampo ja kirjokansi kosintarunon ansiotyönä”, “Sammon takominen ja taivaan taonta” “Sampo ja kirjokansi ryöstörunossa”, “Sampo kansanmiesten ja oppineiden tulkitsemana”, “Sammon lopullinen kohtalo”, and “Sampotarinan varhaisin muistiinpano”, public Projekti Lönnrot transcription. |
+| S2199-15 | SKS, [SKVR VII5 Metsäs. 10, digital TEI](https://aineistot.finlit.fi/exist/apps/skvr/api/document/main%2Fskvr07300100.xml), complete header, transcription, normalized text and note; catalogue identifies Gottlund, Säfsnäs, 1817 and Maja Hindricksdoter Turpoinen. The header records August 30, 1817. This is a digital edition, not the original manuscript. |
 
 ## Information
 
@@ -53,6 +54,8 @@ Lane 1, Tier 1. **Working checkpoint: the required 120 minutes of active reading
 | F2199-20 | S2199-14, 2026-11-30 UTC: “kirjokannen” and “kirjokannan”. | In one fragment Harva says the original form is uncertain, and discusses cover and post readings in their local textual contexts. This uncertainty belongs to his analysis of oral variants; it does not revise the owner’s sheet transcription. |
 | F2199-21 | S2199-14, 2026-11-30 UTC: “ei kuitenkaan todennäköisesti ole hyväksyttävä”. | Harva quotes Setälä’s 1921 reconsideration of his earlier flying-creature hypothesis. The earlier 1897 reading is therefore a dated position, not a timeless account of Setälä’s view; the 1921 source itself was not consulted. |
 | F2199-22 | S2199-14, 2026-11-30 UTC: “maa köyhä, meri pohatta”. | Harva quotes a recorded oral version where the Sampo ends in the sea and compares other outcomes. His argument about which account is oldest is a historical inference, while the 1849 epic’s fragments reach shore. Neither establishes the game sheet’s source. |
+| F2199-23 | S2199-14, 2026-11-30 UTC: “Maija Henrikintytär Turpeisen”. | Harva identifies the teller of the flying-Sammas account and dates Gottlund’s recording to 1817 and publication to 1818. This is Harva’s account of the provenance; neither original manuscript nor publication was independently checked. |
+| F2199-24 | S2199-15, 2026-11-30 UTC: “Länsi pa Sammas pilvee.” | In the SKVR digital transcription, the retrieved Sammas flies into a cloud; Jompajnen strikes off two toes, one reaches the sea and another land. The recorded prose variant differs from the 1849 epic and provides no evidence of use in Noita’s sheet. |
 
 ## Ideas
 
@@ -66,7 +69,7 @@ The sheet image, approximate transcription and attribution limits are [F2164-20]
 
 ## Found, not read
 
-`RESEARCH_STATE.md` was absent from the repository, so the specified lane 1 continuation could not be located. [The 2019 Aalto panel at 1:39–1:40](https://www.youtube.com/watch?v=Mr3E_voEG8Y&t=5940s) has an unverified automatic-caption lead about player discoveries, but the audio excerpt could not be listened to in this environment and the speaker identity was not checked; it is not counted as a maker statement. Dictionary entries and the remaining requested routes remain open. The Kotus etymological dictionary returned a browser challenge to a generic client; it was not bypassed. The early localized body at `translations/common.csv` was present; the same path returned 404 in manifests 2326595580679356504 and 90479188171354545. These are bounded access results, not evidence that localization did not exist.
+`RESEARCH_STATE.md` was absent from the repository, so the specified lane 1 continuation could not be located. [The 2019 Aalto panel at 1:39–1:40](https://www.youtube.com/watch?v=Mr3E_voEG8Y&t=5940s) has an unverified automatic-caption lead about player discoveries, but the audio excerpt could not be listened to in this environment and the speaker identity was not checked; it is not counted as a maker statement. The 1817 original manuscript remains unread. The SKVR digital entry was located through the public search and document APIs after the browser host proved unavailable (S2199-15). Dictionary entries and the remaining requested routes remain open. The Kotus etymological dictionary returned a browser challenge to a generic client; it was not bypassed. The early localized body at `translations/common.csv` was present; the same path returned 404 in manifests 2326595580679356504 and 90479188171354545. These are bounded access results, not evidence that localization did not exist.
 
 ## Checkpoints and limits
 
