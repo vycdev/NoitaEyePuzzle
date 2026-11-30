@@ -1,3 +1,23 @@
+<!-- Step 2103 daily entry -->
+
+## Daily summary on November 30, 2026 for step 2103
+
+We tested whether a quick check helps the reader rule out misleading openings on practice sheets.
+The rebuilt reader recovered all 1,027 characters of an older practice sheet.
+The quick check ruled out 0 of eight correct openings.
+The two checks together proved that 0 of four comparison sheets had no legal key.
+The fresh test stayed closed, and the next test can reuse work across search attempts.
+
+| Step / tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- |
+| 2103 / 1 | A range check rules out misleading openings before the size-withheld Separator reader needs to search them. | Run the saved range and portfolio in order on opened controls. Seal P35 only if the controls clear. | **UNCLEAR.** The range refuted 0/8 true cribs. Of four opened controls, 0 proved keyless, 4 capped and 0 returned a key. P35 stayed closed. Accounted CPU was 14,905.16 seconds. [Report](TWOTIERGATE_20261130.md) |
+
+| Date | Step | Reader | Setting | Cells per body | Result | Budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2103 | tg2103-v1, sp2097-v1 then js2005-v1 | Unknown move support across sizes 8–16 | 30 | The range refuted 0/8 true cribs. Of four opened controls, 0 proved keyless, 4 capped and 0 returned a key. P35 stayed closed. Accounted CPU was 14,905.16 seconds. | 2,400 CPU seconds per sheet across both tiers, two workers. [Tracked row](../results/twotiergate_2103_20261130/TRACKED_ROW.json) |
+
+<!-- End step 2103 daily entry -->
+
 <!-- Step 2100 daily entry -->
 
 ## Daily summary on November 29, 2026 UTC for step 2100
@@ -41027,3 +41047,44 @@ All four exact glyph checks reproduced on the committed tables, including three 
 | 2101 / 1 / shared reset | A shared reset leaves excess post-fork zero-offset agreements among glyphs absent from both prefixes. | Contrast offsets 0 versus ±1 and ±2 on plants paired by prose, opening tree, copy mask and zero doubles, with shared and independent resets at sizes 8, 12 and 16. | **UNCLEAR, proposed.** Step 2082 flagged 12/20 shared-size-16 plants with its different statistic, below 18/20. |
 
 [Audit and exact results](FOUNDATION_AUDIT_20261129.md) · [Ranked weak points](../results/foundation_2101_20261129/WEAK_POINTS.json)
+
+
+<!-- Folded in step 2103 · notes/pending/step2099_IDEAS_ROWS.md · 22fd88cf79177ca0a9854ee322dfe7ae3bcbf790fef109b357405c9b39783246 -->
+
+# Step 2099 · Tier 1 rows
+
+Starting deck repair from the original scramble gave the true second move the best score on all six archived sheets. With the second move, its size and 24 deck cards withheld, the new search read two of six fresh synthetic sheets exactly, both random-move controls stayed keyless, and P33 stayed closed.
+
+| ID | Hypothesis / expected observation | Test / numerical result | Tier 1 outcome | Receipt |
+| --- | --- | --- | --- | --- |
+| 2099-POWER | Repair from a common scramble ranks the true move and worsens with edit distance. | True move read and ranked first on 6/6, median Spearman .95 across distances 0/1/2/4/8. | PASS (synthetic) | results/scramblerestart_2099_20261129/STAGE1.json |
+| 2099-JOINT | Seven-second restart scoring yields at least four blind reads among six new 24-scrambled sheets. | 2/6 exact, true-move baseline 6/6 with 0 replacements, 0/2 fixed-random reads at full budget. | BAR MISSED | results/scramblerestart_2099_20261129/STAGE2.json |
+| 2099-P33 | At least three sealed sheets read with all three nulls keyless. | Closed at the pilot prerequisite. | CLOSED | results/scramblerestart_2099_20261129/P33.json |
+
+
+<!-- Folded in step 2103 · notes/pending/step2104_IDEAS_ROWS.md · dfc9a7dc70bcef4357fc5dc076004b63e479c5c304afa19d65a53f64da14ac8c -->
+
+# Step 2104 · Tier 1 rows
+
+A ranking made from the synthetic ciphertext and the known space action missed the required card overlap on all fourteen archived examples, whether the second move happened early or late. The old solver reread one synthetic example in full, and the failed ranking test closed the new search and its gate.
+
+| ID | Hypothesis / expected observation | Test / numerical result | Tier 1 outcome | Receipt |
+| --- | --- | --- | --- | --- |
+| 2104-INTAKE | Frozen replay and known-key round trip reproduce all nine bodies. | Both hashes matched, archived P-EN2 reread 1,027/1,027, and the new known-key sheet had S2 = 0. Intake used 716.863 native CPU s. | PASS (synthetic) | results/supportseed_2104_20261130/STAGE0.json |
+| 2104-POWER | One of the first ten deck-independent supports covers at least 75% of true cards on 10/14 opened sheets and at most 3/14 relabelled sheets. | Opened 0/14 (early 0/10, late 0/4), relabelled 0/14, and 14 Separator16 controls gave first-place margins 0–7. Native panel 18.449 CPU s. | BAR MISSED | results/supportseed_2104_20261130/STAGE1.json |
+| 2104-JOINT | Support-seeded restart search certifies at least four of six new sheets. | Closed at the Stage 1 prerequisite. | CLOSED | results/supportseed_2104_20261130/STAGE2.json |
+| 2104-P36 | Three of four sealed sheets read with all three nulls keyless. | Closed before draw. | CLOSED | results/supportseed_2104_20261130/P36.json |
+
+
+<!-- Folded in step 2103 · notes/pending/step2105_IDEAS_ROWS.md · b4a0b1a3d5ba4a2611d0b8a871092176d237ae4f60c53771ac93600958fd9cda -->
+
+# Step 2105 pending Tier 1 rows
+
+Pure advance, position-only maps and the inventory/doubles exclusion still hold with the first glyph inside the deck, while the full word-reset check needs a separately authorized read. The paired English and Finnish pilot passed zero of six cells, so the first glyph remains assumed to be an outside frame and no readable Eye text appeared.
+
+| Step | Tier | Hypothesis | Test | Result |
+| --- | --- | --- | --- | --- |
+| 2105 / exact frame | 1 | The four exact exclusions survive with the first glyph at clock zero. | Shift the published phase and clock witnesses and check a partial word-reset model. | **HOLDS** for pure advance, universal zero-double position-only maps and inventory/doubles. **UNCLEAR** for 1–12-letter word resets. The 209-cell relaxation admits a completion in 15.866 CPU s. Full word-reset input lies outside the Stage 3 rule. The added Separator16 opening constraints have a legal synthetic witness. [Certificate](../results/frametest_2105_20261130/STAGE1.json) |
+| 2105 / frame power | 1 | Early separated-reader returns identify an encrypted first glyph. | Freeze a 12-clock return rank, then run 10 matched INSIDE/OUTSIDE pairs in each EN/FI by size 8/12/16 cell. | **UNCLEAR.** Correct INSIDE/OUTSIDE calls EN 3/10, 1/8, 1/7 and FI 3/10, 1/9, 3/10, each out of ten per arm. The effect passed and 0/6 cells met the bar. Stage 3 stayed gated. [Pilot](../results/frametest_2105_20261130/STAGE2.json) |
+
+The step 2100 and eh1991-v1 plans retain their frame assumption. A future clock-zero variant would price a nine-cell opening extension and shifted clock on synthetic cases before any Eye run. A second equal-cost variant would bring step 2100's projected two-worker wall time to 18.7–20.3 hours. [Report](FRAMETEST_20261130.md)

@@ -1,0 +1,732 @@
+{
+  "archived_oracle": {
+    "bytes": 3694,
+    "path": "results/sizefreecrib_2097_20261129/ORACLE.json",
+    "sha256": "bcb04303f02d05094b5ef2f7210a0a3c2cf8292b0ae6abce2458186ba7e7592d"
+  },
+  "backend": {
+    "bytes": 5172976,
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+    "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+  },
+  "budget_cpu_s": 2400,
+  "builds": [
+    {
+      "bytes": 33952,
+      "path": "results/twotiergate_2103_20261130/generated/build/js2005-v1",
+      "sha256": "d5b65bc226b829f73db5bf2de39032948d548617d68f58a7c1ca534eaedf15e7"
+    },
+    {
+      "bytes": 33488,
+      "path": "results/twotiergate_2103_20261130/generated/build/mf1956_vm.dylib",
+      "sha256": "e0f8fd8085e505743ab36641ad6ba5b20372a1efbcbbc130df9f74984253c1e0"
+    }
+  ],
+  "eye_contract": {
+    "bytes": 7792,
+    "path": "results/cribgate_2100_20261129/EYE_PLAN_COST.json",
+    "sha256": "fc7d5fad8fa354922d56e30122fe40f3b0003dad019b9a8989f41fc967c1c127"
+  },
+  "id": "tg2103-v1",
+  "pilot": {
+    "answers": {
+      "2097-D1": {
+        "file": {
+          "bytes": 22798,
+          "path": "results/sizefreecrib_2097_20261129/generated/profile/D1-answer.json",
+          "sha256": "bf504f0b287cc7fd10478e0ce16ad210f815db110eba44ffdc8cad9441960b55"
+        }
+      },
+      "2097-D2": {
+        "file": {
+          "bytes": 23229,
+          "path": "results/sizefreecrib_2097_20261129/generated/profile/D2-answer.json",
+          "sha256": "a2d946eaed529184388e56be4d08185b2e216ed3b03c79efcddfaf2a7220971c"
+        }
+      },
+      "2097-D3": {
+        "file": {
+          "bytes": 22853,
+          "path": "results/sizefreecrib_2097_20261129/generated/profile/D3-answer.json",
+          "sha256": "7c70317f573e41a736ba214b701201bd6d61a2c5894b1ed6b54003d22dbfe5f7"
+        }
+      },
+      "2097-D4": {
+        "file": {
+          "bytes": 23338,
+          "path": "results/sizefreecrib_2097_20261129/generated/profile/D4-answer.json",
+          "sha256": "b71b38d5943e5dae51f97b9e9350c922a8ae760744b40124f54804291d98efc4"
+        }
+      },
+      "2100-EN1": {
+        "file": {
+          "bytes": 156160,
+          "path": "results/cribgate_2100_20261129/generated/evaluator/answers.json",
+          "sha256": "2ba9c6f2c00db96b00701862c20c184493269c8075dfe2dd7c1fd540283bc60f"
+        },
+        "role": "EN1"
+      },
+      "2100-EN2": {
+        "file": {
+          "bytes": 156160,
+          "path": "results/cribgate_2100_20261129/generated/evaluator/answers.json",
+          "sha256": "2ba9c6f2c00db96b00701862c20c184493269c8075dfe2dd7c1fd540283bc60f"
+        },
+        "role": "EN2"
+      },
+      "2100-FI1": {
+        "file": {
+          "bytes": 156160,
+          "path": "results/cribgate_2100_20261129/generated/evaluator/answers.json",
+          "sha256": "2ba9c6f2c00db96b00701862c20c184493269c8075dfe2dd7c1fd540283bc60f"
+        },
+        "role": "FI1"
+      },
+      "2100-FI2": {
+        "file": {
+          "bytes": 156160,
+          "path": "results/cribgate_2100_20261129/generated/evaluator/answers.json",
+          "sha256": "2ba9c6f2c00db96b00701862c20c184493269c8075dfe2dd7c1fd540283bc60f"
+        },
+        "role": "FI2"
+      }
+    },
+    "controls": [
+      "2100-W4",
+      "2100-tree-shuffle",
+      "2097-tree-shuffle",
+      "2097-near"
+    ],
+    "packets": {
+      "2097-D1": {
+        "bytes": 12974,
+        "path": "results/sizefreecrib_2097_20261129/generated/profile/D1-input.json",
+        "sha256": "d4ea3f96f69f50525420cd23ca6757a9a78b5dff9c1b46834dc65fb9b69467c5"
+      },
+      "2097-D2": {
+        "bytes": 13000,
+        "path": "results/sizefreecrib_2097_20261129/generated/profile/D2-input.json",
+        "sha256": "454daa1bc254defabd6a57ca3fd3f18509b30795be2782545a3d5c946f5fcc96"
+      },
+      "2097-D3": {
+        "bytes": 13013,
+        "path": "results/sizefreecrib_2097_20261129/generated/profile/D3-input.json",
+        "sha256": "72a0b009f8618b558f30ec5212bd59e7c8668d27f8b6cac3328da7aa99f6bc9b"
+      },
+      "2097-D4": {
+        "bytes": 12987,
+        "path": "results/sizefreecrib_2097_20261129/generated/profile/D4-input.json",
+        "sha256": "5a0540b8d34f247d104b90785a81919d5d67911ccf49e7e04a37a5c1d9fe37b2"
+      },
+      "2097-near": {
+        "bytes": 13013,
+        "path": "results/sizefreecrib_2097_20261129/generated/portfolio/near/packet.json",
+        "sha256": "092c99cef56e8a4503ac25126f9d18362c666fcae74f55f30018e5189b417a6b"
+      },
+      "2097-tree-shuffle": {
+        "bytes": 13000,
+        "path": "results/sizefreecrib_2097_20261129/generated/portfolio/tree-shuffle/packet.json",
+        "sha256": "23c7958ee1d4d464163f1c8273aafd4168aef732434f61e7c2526a1720fed82f"
+      },
+      "2100-EN1": {
+        "bytes": 13039,
+        "path": "results/cribgate_2100_20261129/generated/solver/inputs/37bcfbacc8652141839b.json",
+        "sha256": "2f5347047b42a0cfa2a49fb4424dbdb7fadad8e8be466d7c5c3fb83465bcb29e"
+      },
+      "2100-EN2": {
+        "bytes": 13017,
+        "path": "results/cribgate_2100_20261129/generated/solver/inputs/8392165ea380915fc973.json",
+        "sha256": "49db3a8adb83b93cb54fbb98a51840d817c773536cbc395eb300fe5136b76d34"
+      },
+      "2100-FI1": {
+        "bytes": 12967,
+        "path": "results/cribgate_2100_20261129/generated/solver/inputs/ea51b31a7350176392ad.json",
+        "sha256": "8a089f182371c8f40042a6c9df0d07e41e533dec5756df878c9fa80cf857bb02"
+      },
+      "2100-FI2": {
+        "bytes": 13005,
+        "path": "results/cribgate_2100_20261129/generated/solver/inputs/278bf0b3f821374cb593.json",
+        "sha256": "c1dfe24339980250613e9269a03d8d73ff233be836cc594f001e559f8aafc04f"
+      },
+      "2100-W4": {
+        "bytes": 13061,
+        "path": "results/cribgate_2100_20261129/generated/solver/inputs/2c2b8356f9b697f21bec.json",
+        "sha256": "90aafd56607a58fc8d1df65cfdae9036367b02535218cda81bcee6ffdbeddf49"
+      },
+      "2100-tree-shuffle": {
+        "bytes": 12967,
+        "path": "results/cribgate_2100_20261129/generated/solver/inputs/3f9a1c3ca40a5df0e855.json",
+        "sha256": "148351f61c8c83177e47b7c61105cc216970b94bf0b50f6f550fd544b6ed8e33"
+      }
+    },
+    "power": "All four controls must be proved keyless across 8\u201316. Any surviving size or legal key closes the pilot before sealing.",
+    "report_only": [
+      "2100-EN1",
+      "2097-D3"
+    ],
+    "soundness": "Zero true sizes refuted by the range, plus the archived 12-toy audit."
+  },
+  "portfolio": {
+    "bytes": 1811,
+    "path": "results/sizefreecrib_2097_20261129/PORTFOLIO_PLAN.json",
+    "sha256": "ea6405bd858c8bb6b6efe40374fd34e817b5f913e3a70e9a4c809e1df469d583"
+  },
+  "scope": "Synthetic Noita puzzle sheets only",
+  "sizes": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "source": [
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 9848,
+      "path": "scripts/cd2089_banks.py",
+      "sha256": "098542a265bc6bd5dd03c1af2b75fece351a9ba687513e1451b3baf057b1a847"
+    },
+    {
+      "bytes": 24992,
+      "path": "scripts/cd2089_run.py",
+      "sha256": "1b410b9a59cc9a942e7d2d76e9ce4cf38aad868fc8dad934d52d320c565f5daf"
+    },
+    {
+      "bytes": 20246,
+      "path": "scripts/cg1426_pool.py",
+      "sha256": "ea5c923de94f128930dab4c5fdb45241f27daa9a1b172d67ea5427082bb75ae4"
+    },
+    {
+      "bytes": 6606,
+      "path": "scripts/cg2100_runtime.py",
+      "sha256": "5a2ccae36b3cd3ead21a9083ded9f2a15b4778d223525528cb6d329b300a6959"
+    },
+    {
+      "bytes": 1211,
+      "path": "scripts/cl1466_engine.py",
+      "sha256": "35c1ed05b77af56e80e62845ec0adff9c8549e354f33ffeb6d7e853464761238"
+    },
+    {
+      "bytes": 4043,
+      "path": "scripts/cm1959_intake.py",
+      "sha256": "98ffa40f476caa74ca54e1156eb208ee4ab8b22bd75df379c933bf48df8c2283"
+    },
+    {
+      "bytes": 8504,
+      "path": "scripts/cm1959_model.py",
+      "sha256": "3ba5eb50aa062513012d234010e1228a9fc4af164d0edb23acbb1a4594d10425"
+    },
+    {
+      "bytes": 16205,
+      "path": "scripts/cm1959_run.py",
+      "sha256": "700c1bba537bc0c1e886c2aae067607462cc83afec4952d4830c9cd93b46e3b2"
+    },
+    {
+      "bytes": 9449,
+      "path": "scripts/cn1420_run.py",
+      "sha256": "ed476c1a92e7ec881e6e070d18e24f74db4045268ae5c27f795fe6209c861a89"
+    },
+    {
+      "bytes": 9674,
+      "path": "scripts/cr1413_common.py",
+      "sha256": "4b3552092bba2a8b52865005eb7773b4a6b657cc5c6d87f5e34fbebcfcbd08f6"
+    },
+    {
+      "bytes": 11129,
+      "path": "scripts/cs1464_engine.py",
+      "sha256": "9ad4ce0f801a76243abb76dbb5ed3ba470b90beda0b2f8db1ea3b7c744fa9871"
+    },
+    {
+      "bytes": 13221,
+      "path": "scripts/cs2093_census.py",
+      "sha256": "4d707d135c3352c4e786547a33d9886c18130c9faeba70c3bd6c0bd05f70e72e"
+    },
+    {
+      "bytes": 8125,
+      "path": "scripts/cs2093_pilot.py",
+      "sha256": "cb6124ed83a0ee870bbba246e67574cea7f93d2bcc1afb4d3f0b17bbc8f78281"
+    },
+    {
+      "bytes": 11097,
+      "path": "scripts/cs2093_run.py",
+      "sha256": "29c6fa9abbf1c36b46a4427fd40252339069b23326eefd7b36ade8a23f3bf2af"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    },
+    {
+      "bytes": 7176,
+      "path": "scripts/cz1759_packets.py",
+      "sha256": "c7d63398bdec227a46a188942708355bc748fe1332fba70c2db50ef6c9a87b0d"
+    },
+    {
+      "bytes": 6314,
+      "path": "scripts/cz1759_sources.py",
+      "sha256": "e75d7a14ff2a946e8dc363226d023e0ad566205dd7c839a270f6f7bd3814e55b"
+    },
+    {
+      "bytes": 5942,
+      "path": "scripts/cz1760_packets.py",
+      "sha256": "5e782115da687f4483af9cbcfd172903ccc50e4b5f65e399a96f4a42a6e36795"
+    },
+    {
+      "bytes": 4532,
+      "path": "scripts/cz1760_rule.py",
+      "sha256": "fb02df5d9db62099fa59d9fc6545de5f133dad4a4bbe5f73df38dabf461379b5"
+    },
+    {
+      "bytes": 3145,
+      "path": "scripts/cz1760_runtime.py",
+      "sha256": "75e209f18a7ecf1b92c59fdfd1240953238af244371b764042a8f68b53575ac2"
+    },
+    {
+      "bytes": 13124,
+      "path": "scripts/dc1483_lean.py",
+      "sha256": "05a9a323e4215bd2016b302b3973cbb65826ef1dd4ff7a065247ad7bdc5883e9"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 4144,
+      "path": "scripts/ds1484_packets.py",
+      "sha256": "873ed90f4fc456f7baf5ba232d7281c65cac764d96efde1f78ad09ee2162921c"
+    },
+    {
+      "bytes": 6739,
+      "path": "scripts/ds1484_watch.py",
+      "sha256": "977a6171df0efb9832d0c8e5e2f61e819a24f1dfdf5b85867db6fbe3f2ffa6ee"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 21533,
+      "path": "scripts/el1774_run.py",
+      "sha256": "dbdcc9118d4e959d3ade3205981ad69190c45d11187176214ab8b1bd154aa164"
+    },
+    {
+      "bytes": 24411,
+      "path": "scripts/en1840_measure.py",
+      "sha256": "c9cbbb9a19cca8ef2261e99dafbb4afad0264dcd5ab166267d3d2eff48a7d05d"
+    },
+    {
+      "bytes": 10639,
+      "path": "scripts/en1840_pilot.py",
+      "sha256": "3d80a34214567f5cbffbcf5e01384177849d9a8b3ddf72bc666ea1e8eb2bfef6"
+    },
+    {
+      "bytes": 5403,
+      "path": "scripts/fm1577_common.py",
+      "sha256": "e8f720970a90108a8d29ee45c6ba3283b933609eb57714c4f81408e188420efe"
+    },
+    {
+      "bytes": 4795,
+      "path": "scripts/fs1883_geometry.py",
+      "sha256": "7383c4786349cc32a577eee60f8b63786ae5865a19c91aee055c3a922dfa38da"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 5585,
+      "path": "scripts/hi1827_model.py",
+      "sha256": "f5aae8f28adb7df24de8d9107794eeb15e3ad4a2bb8a6f37ff61d546996ad319"
+    },
+    {
+      "bytes": 5386,
+      "path": "scripts/jc1962_cases.py",
+      "sha256": "3d467e19fe36a453e3dedc6ea984ca8553e32cf671905501a0afba874b8cfc37"
+    },
+    {
+      "bytes": 2616,
+      "path": "scripts/jc1962_fresh.py",
+      "sha256": "c819a2365ae2088f12524055e281065c6e152b740a5f56c0fed4c9ce965aa4b2"
+    },
+    {
+      "bytes": 16048,
+      "path": "scripts/jc1962_model.py",
+      "sha256": "1b395c69eb667061daf8f72f281be88f04b72c3c24469e86cc1fdd14b82d0a9b"
+    },
+    {
+      "bytes": 7914,
+      "path": "scripts/jc1962_toys.py",
+      "sha256": "5839e972cc4e48729d9d9f257062b7c5afbb7d6df07260a5fa0e64c768c3beb7"
+    },
+    {
+      "bytes": 5208,
+      "path": "scripts/jl1966_cases.py",
+      "sha256": "4a8e5731048c4754a860dd71cfc33a49820783687570e20a9113b90d375dd0c8"
+    },
+    {
+      "bytes": 10344,
+      "path": "scripts/jl1966_model.py",
+      "sha256": "27e66757b6d4354619f55b60d8e83597f86521d161bfa4da4bc96901fbfd9210"
+    },
+    {
+      "bytes": 18711,
+      "path": "scripts/jl1966_run.py",
+      "sha256": "a118b8419d447feb92d07e6daf6a0c25fb87294534ae6420fb64c73d90c22076"
+    },
+    {
+      "bytes": 2351,
+      "path": "scripts/jl1966_worker.py",
+      "sha256": "495ffe75b50fddef7c07ef31bd27f076f00ab5109334365dc6b0549876886192"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 5708,
+      "path": "scripts/kn25_1493_eager.py",
+      "sha256": "66f2d2ce2c26638aac613e9b450389a2ce85c42cd1d35d1902b47ad8012699ea"
+    },
+    {
+      "bytes": 8299,
+      "path": "scripts/lb1394_common.py",
+      "sha256": "f2662df67b0c108626d90e4fadef9e9d44d9c088a2fc19740cc18904cd6fbe7c"
+    },
+    {
+      "bytes": 10243,
+      "path": "scripts/ls1748_data.py",
+      "sha256": "9ff41de45c9b4ca86f7d569ef3668c351a875cd5bb38b0107fd12fb6a38eb6bc"
+    },
+    {
+      "bytes": 8126,
+      "path": "scripts/mf1956_fixed.py",
+      "sha256": "8a5003e1a0d9e93c832c963b90aa4d25987af23d8879860fe74791c526c63832"
+    },
+    {
+      "bytes": 2868,
+      "path": "scripts/mf1956_intake.py",
+      "sha256": "af4dbb8c797a6cd77f452ea9e6dbe4a0a1d31e32f2f1566705f3fe0737e4e326"
+    },
+    {
+      "bytes": 12587,
+      "path": "scripts/mf1956_model.py",
+      "sha256": "38f96f0c58a84a6ac5b807e417c98b19b303304ff7528f3179362a537fe4a796"
+    },
+    {
+      "bytes": 19036,
+      "path": "scripts/mf1956_run.py",
+      "sha256": "1450fce060619b66742be5f7f70deb508d962ff6f54040b306e85d81a818d4e2"
+    },
+    {
+      "bytes": 6137,
+      "path": "scripts/mf1956_toys.py",
+      "sha256": "e7ca90612b2eccd97d730c8b9a5314c31f7ac9beaa3e53def4eeade516432d59"
+    },
+    {
+      "bytes": 9026,
+      "path": "scripts/mf1956_worker.py",
+      "sha256": "886db86954cf481923c2b6fa1b7de45ebd9856dc8ab8b0bea049689fc97c4396"
+    },
+    {
+      "bytes": 8278,
+      "path": "scripts/mk1961_practice.py",
+      "sha256": "53345ed220a39751640dcc56ccfef5162e8fea7e122089c55be2ad5c5f9a24b7"
+    },
+    {
+      "bytes": 2497,
+      "path": "scripts/nc1957_decks.py",
+      "sha256": "cb5c1675545cb89f62751765cda7a56c8e5500a60bf0bd6687ba49b88d0ae1e5"
+    },
+    {
+      "bytes": 5563,
+      "path": "scripts/nc1957_geometry.py",
+      "sha256": "a53bc12a880797e868830440f9ebc10b1810447e95fadefcfc1b166d52cde630"
+    },
+    {
+      "bytes": 8767,
+      "path": "scripts/nc1957_model.py",
+      "sha256": "57f36acde7cdabbd672847f829f2a2e1f56c330843992e30fad5ef33a2f55a19"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 24416,
+      "path": "scripts/nj1775_run.py",
+      "sha256": "7971b3f5aa60594ca7993b7315b326094ccde32746baf709bb8637f168de200c"
+    },
+    {
+      "bytes": 1017,
+      "path": "scripts/nj2009_clauses.py",
+      "sha256": "15ab151f29b625e17d78a49d783207502fb73986efba6539fbf7dad9893441fe"
+    },
+    {
+      "bytes": 29838,
+      "path": "scripts/nm1399_run.py",
+      "sha256": "99e3e04959a2c6c7be19db8c1ee7da5c8c891b712c8f897b5ba166b58384b5fd"
+    },
+    {
+      "bytes": 8709,
+      "path": "scripts/pl1988_model.py",
+      "sha256": "c13174e024906089b23a7ddb2bc9446bf5508e20ebcbf7d60d2c5f27edad6abf"
+    },
+    {
+      "bytes": 10135,
+      "path": "scripts/pn2020_runtime.py",
+      "sha256": "8be97ddb294eb8fc66fa96f78470b5b5f28312a7d5d0386e054e15c1f53c503a"
+    },
+    {
+      "bytes": 16079,
+      "path": "scripts/pn2020_sheets.py",
+      "sha256": "86707a486aaf75a11c9d94eec55a26faf19e5e6639613113c33b5fa248e978ab"
+    },
+    {
+      "bytes": 4246,
+      "path": "scripts/pr1963_practice.py",
+      "sha256": "09387596708a2a499269591c19cb24bb9c5e845bb2f0ff0f656d81aad9e5fe50"
+    },
+    {
+      "bytes": 10661,
+      "path": "scripts/ra1941_intake.py",
+      "sha256": "0cab0938c8b61a6b8342eced050cae8150c9f72a90489d260abf845600e6c5dc"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 21785,
+      "path": "scripts/ra1941_practice.py",
+      "sha256": "c2327917eb4d85e4a58877d748f16571b836cb9de78fc02114530bf481adbd10"
+    },
+    {
+      "bytes": 19201,
+      "path": "scripts/ra1941_run.py",
+      "sha256": "3a8fb144a96bf625e3c9b8a08e7636a779f41f21e6ea3479c40ce5b6a6d59f7e"
+    },
+    {
+      "bytes": 2868,
+      "path": "scripts/ra1941_sources.py",
+      "sha256": "5fc4f46a56cb7dc90eeff15a44c8d3647328b97ee064b5b407ddfce3d1f970c5"
+    },
+    {
+      "bytes": 3832,
+      "path": "scripts/rn1770_audit.py",
+      "sha256": "58d5c4de5bd02a48007d6bf8019c0314b10125c5a53b10da6a0e465c10dff9b7"
+    },
+    {
+      "bytes": 4060,
+      "path": "scripts/rn1770_measure.py",
+      "sha256": "590b9da56979885995a7a940f855ae59252190fdc69f16b6893b90b53d362fd0"
+    },
+    {
+      "bytes": 5633,
+      "path": "scripts/rr1769_measure.py",
+      "sha256": "04b051f344207e105e1d39d316261c1c75a782cef9b6ce4c4969f7324747b07c"
+    },
+    {
+      "bytes": 14271,
+      "path": "scripts/rs1752_solver.py",
+      "sha256": "a961b326f7d90d91f7fcf491bbedb48e356464f2092730170e8f325a86dac5db"
+    },
+    {
+      "bytes": 2620,
+      "path": "scripts/sb2005_model.py",
+      "sha256": "523d75b6b84f739b254d55191b6684ba7bfb2ce4aa48262c567fcef7fb64e1d2"
+    },
+    {
+      "bytes": 9214,
+      "path": "scripts/sb2005_oracle.py",
+      "sha256": "c2a35ebafd378c2f4bbf3aea97b9b6669ce50dd3856bb8928d38cd01d9a9dea4"
+    },
+    {
+      "bytes": 12193,
+      "path": "scripts/sb2005_run.py",
+      "sha256": "db986585fb3bc916a353276583fccd28e0daf671fb0fa108d05dd6b0c17e7ca6"
+    },
+    {
+      "bytes": 958,
+      "path": "scripts/sb2005_worker.py",
+      "sha256": "ebb505e053deff83133c592fb2da910d88261106207a58846700028f314bb8e5"
+    },
+    {
+      "bytes": 5193,
+      "path": "scripts/sc1409_replay_io.py",
+      "sha256": "59d1a3764e74342be39b53ca632cb850c2019295e7baef2dac8e6ed77b62e502"
+    },
+    {
+      "bytes": 19846,
+      "path": "scripts/sc1409_replay_sat.py",
+      "sha256": "47e3dee6bdf12a9e0546b775da8ddb7bbe79743b5ccf35b94cdf7dccd26ca3af"
+    },
+    {
+      "bytes": 19849,
+      "path": "scripts/sc1409_sat.py",
+      "sha256": "500926eec491bc4c62c432cc7723a2d9c6ddb319485814de1a4de66f6caea747"
+    },
+    {
+      "bytes": 6772,
+      "path": "scripts/sf2097_cases.py",
+      "sha256": "1a01a6b1bfc81fc5b22a3548fd28d3cad5aaafaa25ad2aee2d1827f8519eb4b6"
+    },
+    {
+      "bytes": 1379,
+      "path": "scripts/sf2097_model.py",
+      "sha256": "74ae3704444b7482d187e7c73341c6a6f5d14a1dde38b0637eec405cfee8b95a"
+    },
+    {
+      "bytes": 2730,
+      "path": "scripts/sf2097_oracle.py",
+      "sha256": "b34c8f625fbafd66bdf1cf44e09dcfb3c49f7dfe56f4f10cbc4adae53e78caae"
+    },
+    {
+      "bytes": 4093,
+      "path": "scripts/sf2097_run.py",
+      "sha256": "0254feec716ff1d299e12c2531f437ff79e1445911b1a468871857bf7428b104"
+    },
+    {
+      "bytes": 9955,
+      "path": "scripts/sf2097_search.py",
+      "sha256": "608d0d587db8c270d797e9f043bfc19bc75ab52a148f1ce2b273b36e9e15d648"
+    },
+    {
+      "bytes": 286,
+      "path": "scripts/sf2097_worker.py",
+      "sha256": "288bd40bf936a2fefaba3d83477802a47c4577a1df07dd5cbeeee1beb4630ae5"
+    },
+    {
+      "bytes": 11919,
+      "path": "scripts/sh1950_intake.py",
+      "sha256": "90aa0a6a661ee4d6c0dca005ab9740880d6723c04348212c0572c7e0823d7af7"
+    },
+    {
+      "bytes": 3532,
+      "path": "scripts/sj1999_cases.py",
+      "sha256": "7872f7247f479a9ff31589595356aeb643436d3f501876b5f9112b09a905d299"
+    },
+    {
+      "bytes": 16999,
+      "path": "scripts/sj1999_run.py",
+      "sha256": "c7950837e41090c13ee44796924819fd7b13e84aa813c3103e27d823d09a4d01"
+    },
+    {
+      "bytes": 6838,
+      "path": "scripts/sv1998_practice.py",
+      "sha256": "ddf409f85ccb0779e0d099c960d7438038c823dd0dde916cd43ed5da29d22b0a"
+    },
+    {
+      "bytes": 4994,
+      "path": "scripts/sv1998_stat.py",
+      "sha256": "295e46140ba30213d2df171f827d30581e9854e37046654b323ff6622673faa3"
+    },
+    {
+      "bytes": 6991,
+      "path": "scripts/sz1996_practice.py",
+      "sha256": "31225566a92481343607eecb2efd021fee7d99ea94342a3b38df0db458319582"
+    },
+    {
+      "bytes": 12000,
+      "path": "scripts/tg2103_pilot.py",
+      "sha256": "1d488d9be3a2e6e951ff42e9affc984d0abd4d8ec4588bf0e36581c6299efaed"
+    },
+    {
+      "bytes": 4854,
+      "path": "scripts/tg2103_run.py",
+      "sha256": "3b9b3b8bebd009016cb9ac1fb7dc95634beef8dbf00553796a9f110ad9ec72df"
+    },
+    {
+      "bytes": 4725,
+      "path": "scripts/vd1852_stat.py",
+      "sha256": "f30704847bf382c34b1e37e17cd66b2b6ba7b1b17a259655387842cd2354e8ff"
+    },
+    {
+      "bytes": 12099,
+      "path": "scripts/wc2048_sheets.py",
+      "sha256": "546c97dc2a416ba4ac7fd7f1d5492497440a2535212f657ced66f37656d93b0e"
+    },
+    {
+      "bytes": 9283,
+      "path": "scripts/wf1995_portfolio.py",
+      "sha256": "395441906375de3c43a6f56940976a5a23dfb9447546f91d7a1521cb23d3fb19"
+    },
+    {
+      "bytes": 17054,
+      "path": "scripts/wf1995_run.py",
+      "sha256": "2663ad52e4a80908d2f1bf075733ecd5a133a69b595d6e7e671968504ac9fdb9"
+    },
+    {
+      "bytes": 5061,
+      "path": "scripts/wj1969_model.py",
+      "sha256": "2b97a7ce2dd061606ac7ce38dbe1a29de527d874e98b8a66ea4753e67bc44a5b"
+    },
+    {
+      "bytes": 2465,
+      "path": "scripts/wj1969_windows.py",
+      "sha256": "f8508efe71f37e1c313e8c67b75da9546e6d4a54fee14a24192bf6124c78d493"
+    },
+    {
+      "bytes": 9945,
+      "path": "scripts/wl2011_cases.py",
+      "sha256": "665b06194191bc0c4b87c6aaf1d7e2c9694e731d86b08840cf61369216bfc29f"
+    },
+    {
+      "bytes": 2252,
+      "path": "scripts/wl2011_runtime.py",
+      "sha256": "e5fadf2118a64056249746326c15dc6f1895a92f00be8f1a1f2b65631e724666"
+    },
+    {
+      "bytes": 5715,
+      "path": "scripts/ws1993_cases.py",
+      "sha256": "916c9a722ad0ae84fa14f3bb2fb315f9a4d5c06a292a285f7f6223334a4a2167"
+    },
+    {
+      "bytes": 5460,
+      "path": "scripts/ws1993_model.py",
+      "sha256": "74e226f6c02d033a131df0ccc31127cd3b91092137567f66cdbc975cf82e04fb"
+    },
+    {
+      "bytes": 21519,
+      "path": "scripts/ws1993_run.py",
+      "sha256": "009420e3ee033e3ce838b2b96488edc6bf33a6959e40ca06fecf8e167fa5ce6b"
+    },
+    {
+      "bytes": 1964,
+      "path": "scripts/zr1750_budget.py",
+      "sha256": "7534d0343fc4415797caa50ac7432a8dcfcb9b6615410de45209b4d6bb2e0105"
+    },
+    {
+      "bytes": 5753,
+      "path": "scripts/zr1750_data.py",
+      "sha256": "151603566e3cffc39425a0d42a59ccbb724eb0ea88ba830e1f7dbe047b6afb64"
+    }
+  ],
+  "tier1": {
+    "cap": 30,
+    "proof": "One all-size range call. KEYLESS refutes all nine. Any other result supplies no individual size refutations. Retain any legal witness.",
+    "width": [
+      8,
+      16
+    ]
+  },
+  "tier2": {
+    "rule": "Run the unchanged 2097 screen and portfolio on all range survivors. Debit actual range CPU before the portfolio slices. Preserve the 30-second exact screens, arm order and slice ceilings. Prefer an earlier legal range witness if available.",
+    "screen_cpu_s": 30,
+    "use_refutation": false
+  },
+  "workers": 2
+}
