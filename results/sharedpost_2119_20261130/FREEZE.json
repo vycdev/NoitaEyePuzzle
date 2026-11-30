@@ -1,0 +1,657 @@
+{
+  "alphabet": "abcdefghijklmnopqrstuvwxyz \u00e4",
+  "awake_s": 407.3936040420085,
+  "books": {
+    "en": [
+      {
+        "book_id": 79525,
+        "bytes": 639497,
+        "path": "generated/noadj_1775/sources/pg79525.txt",
+        "sha256": "6e12e71c660999f1293db72ef9ea3dc41e708efe504ada5da4b5fe0b4b03308d"
+      },
+      {
+        "book_id": 79731,
+        "bytes": 361727,
+        "path": "generated/noadj_1775/sources/pg79731.txt",
+        "sha256": "9a8f85ace727f161cf212508567a63b30b4efe083bf6b0c8cde72bc84a385be4"
+      }
+    ],
+    "fi": [
+      {
+        "book_id": 79898,
+        "bytes": 302148,
+        "path": "generated/noadj_1775/sources/pg79898.txt",
+        "sha256": "44cfd06883c8bdbfc6017580eba11319f335340d1e44ec1c3f660ae8265a86fb"
+      },
+      {
+        "book_id": 79956,
+        "bytes": 287237,
+        "path": "generated/noadj_1775/sources/pg79956.txt",
+        "sha256": "54e7e168663c84bb15eed660f36126cdc3aec0a100bae3def1c8f20a0e7de2b2"
+      }
+    ]
+  },
+  "code": [
+    {
+      "bytes": 25198,
+      "path": "scripts/sp2119_run.py",
+      "sha256": "5d6438e79152a57e980db01d17c05825efdbdb939bd8257e21b201ef4461e8b0"
+    },
+    {
+      "bytes": 2836,
+      "path": "scripts/sp2119_score.py",
+      "sha256": "8e9c016cc9d151565341f8c43a14f108e6678ac27f657b6bb1ef25a31e459d67"
+    },
+    {
+      "bytes": 7464,
+      "path": "scripts/sp2119_model.py",
+      "sha256": "ad656dc68d91f179507b765d163489d10c62a0d91562513e1183ffa9080e6fa5"
+    },
+    {
+      "bytes": 9596,
+      "path": "scripts/fd2083_practice.py",
+      "sha256": "fd6cf7b064011f01d4115ab60ebbf6735b2ab32c1440585107694be544b29f78"
+    },
+    {
+      "bytes": 9945,
+      "path": "scripts/wl2011_cases.py",
+      "sha256": "665b06194191bc0c4b87c6aaf1d7e2c9694e731d86b08840cf61369216bfc29f"
+    },
+    {
+      "bytes": 5108,
+      "path": "scripts/sc2082k_counts.py",
+      "sha256": "51dc77ca65640cc462c273c2ed277bed12a0588d590a6d82c2f0133afebfb7dd"
+    },
+    {
+      "bytes": 3926,
+      "path": "scripts/nj1775_model.py",
+      "sha256": "7fa54e67535586289fcb4aad414dd98b38aea5ace00b7e7d3782965b25caf239"
+    },
+    {
+      "bytes": 6068,
+      "path": "scripts/el1774_model.py",
+      "sha256": "d59debb000baa135e80cafab246a2a6885ad0e9bebacc7c8b54cd9a99d729c1b"
+    },
+    {
+      "bytes": 8163,
+      "path": "scripts/wm2068_sheets.py",
+      "sha256": "a5bd90e7e8ac623c7d972794b6efe78caa33685ee8b753ca2b97c67938e9ff97"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 4356,
+      "path": "scripts/ra1941_model.py",
+      "sha256": "62a0c26fc4d28e3aa6c726c72d5ec63a13b62932d73adb10e2530396c06df0f7"
+    },
+    {
+      "bytes": 8278,
+      "path": "scripts/mk1961_practice.py",
+      "sha256": "53345ed220a39751640dcc56ccfef5162e8fea7e122089c55be2ad5c5f9a24b7"
+    },
+    {
+      "bytes": 8550,
+      "path": "scripts/jp1746_model.py",
+      "sha256": "4c9c260206a6c95ac1ed4f110494240b0fe0274fa85da298ea639e572d027aca"
+    },
+    {
+      "bytes": 6861,
+      "path": "scripts/cz1759_model.py",
+      "sha256": "0c0921f34b6cd52e7cd7cf2c03f67f964939c0cf8518e597b119e6ecf805df7c"
+    }
+  ],
+  "depth_bins": {
+    "early": [
+      2,
+      5,
+      9
+    ],
+    "late": [
+      20,
+      24
+    ]
+  },
+  "eye": {
+    "bin_edges": [
+      -10,
+      0,
+      10,
+      20,
+      30
+    ],
+    "historical_sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+    "likelihood_ratio": "Probability mass ratio for the observed fixed score bin. Jeffreys +0.5 to every bin in both arms. Also report the same smoothed ratio for the binary cutoff event.",
+    "path": "data/derived/trigrams.csv",
+    "ranks": "midrank percentiles and inclusive plus-one tails, by cell and in the equal-weight mixture of jointly qualifying sizes across both text kinds",
+    "read_rule": "Single byte read only on frozen gate pass; no fit",
+    "shuffles": 20
+  },
+  "fallback_awake_remaining_at_stage1": 480,
+  "fallback_n": 10,
+  "families": [
+    "SEP8",
+    "SEP12",
+    "SEP16",
+    "two-mover"
+  ],
+  "gate": {
+    "auc": "all H1-H0 pairs, half credit to exact ties, one pooled EN/FI cohort per cell",
+    "max_h0_flags": 2,
+    "min_auc": {
+      "independent": 0.9,
+      "template": 0.8
+    },
+    "min_joint_size_passes": 2,
+    "threshold": 10,
+    "threshold_rule": ">=10 excess per thousand, fixed before draws as a ~1 percentage-point positive margin; check all six Separator cells. The 10-draw fallback permits at most one flag per cell.",
+    "two_mover": "descriptive, same sample sizes, excluded from gate"
+  },
+  "h0": "Independent uniform card-label completions for the outgoing children at every fork. Fix the emitted prefix and any literal child prefix before the next split. Reject a node draw if its children collide at the fork clock. Use the same plaintext, reader bank, unit advance and move maps as H1.",
+  "h1": "Step 2034 one shared random 83-card reset, common unit advance, 28 separated readers, identity except a universally no-double space move of size 8/12/16. Step 2073 companion samples space size 8..16 plus a letter with at least 20 uses and a 4..12-card move. Same laws in both key arms.",
+  "historical": {
+    "early": [
+      12,
+      480
+    ],
+    "late": [
+      17,
+      96
+    ]
+  },
+  "initial_erratum": "Archived prefix validators take three-field rows, while the new counter precomputes a fourth field for pair length. Pass the three-field projection to the validators. The first known-key audit aborted at this adapter; hypotheses, seeds, statistics and decision rule are unchanged. No pilot, shuffle or Eye input was opened.",
+  "initial_pin": {
+    "bytes": 12251,
+    "path": "results/sharedpost_2119_20261130/FREEZE_INITIAL.json",
+    "sha256": "1301be201146a67be8cde69fc917144e906ec18c4eff92eaf9bf7b183ed1e902"
+  },
+  "layout": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "n": 83,
+    "opening_pairs": [
+      [
+        0,
+        1,
+        24,
+        98
+      ],
+      [
+        0,
+        2,
+        24,
+        98
+      ],
+      [
+        0,
+        3,
+        2,
+        98
+      ],
+      [
+        0,
+        4,
+        2,
+        98
+      ],
+      [
+        0,
+        5,
+        2,
+        98
+      ],
+      [
+        0,
+        6,
+        2,
+        98
+      ],
+      [
+        0,
+        7,
+        2,
+        98
+      ],
+      [
+        0,
+        8,
+        2,
+        98
+      ],
+      [
+        1,
+        2,
+        24,
+        102
+      ],
+      [
+        1,
+        3,
+        2,
+        101
+      ],
+      [
+        1,
+        4,
+        2,
+        102
+      ],
+      [
+        1,
+        5,
+        2,
+        102
+      ],
+      [
+        1,
+        6,
+        2,
+        102
+      ],
+      [
+        1,
+        7,
+        2,
+        102
+      ],
+      [
+        1,
+        8,
+        2,
+        102
+      ],
+      [
+        2,
+        3,
+        2,
+        101
+      ],
+      [
+        2,
+        4,
+        2,
+        117
+      ],
+      [
+        2,
+        5,
+        2,
+        117
+      ],
+      [
+        2,
+        6,
+        2,
+        117
+      ],
+      [
+        2,
+        7,
+        2,
+        117
+      ],
+      [
+        2,
+        8,
+        2,
+        113
+      ],
+      [
+        3,
+        4,
+        5,
+        101
+      ],
+      [
+        3,
+        5,
+        5,
+        101
+      ],
+      [
+        3,
+        6,
+        5,
+        101
+      ],
+      [
+        3,
+        7,
+        5,
+        101
+      ],
+      [
+        3,
+        8,
+        5,
+        101
+      ],
+      [
+        4,
+        5,
+        5,
+        123
+      ],
+      [
+        4,
+        6,
+        9,
+        118
+      ],
+      [
+        4,
+        7,
+        9,
+        119
+      ],
+      [
+        4,
+        8,
+        9,
+        113
+      ],
+      [
+        5,
+        6,
+        5,
+        118
+      ],
+      [
+        5,
+        7,
+        5,
+        119
+      ],
+      [
+        5,
+        8,
+        5,
+        113
+      ],
+      [
+        6,
+        7,
+        20,
+        118
+      ],
+      [
+        6,
+        8,
+        20,
+        113
+      ],
+      [
+        7,
+        8,
+        20,
+        113
+      ]
+    ],
+    "opening_tree": [
+      [
+        2,
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      [
+        9,
+        [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        20,
+        [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      [
+        24,
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    ],
+    "windows": [
+      [
+        0,
+        56,
+        2,
+        68,
+        17
+      ],
+      [
+        1,
+        32,
+        2,
+        37,
+        20
+      ],
+      [
+        1,
+        35,
+        2,
+        75,
+        17
+      ],
+      [
+        1,
+        63,
+        2,
+        73,
+        19
+      ],
+      [
+        1,
+        65,
+        2,
+        40,
+        17
+      ],
+      [
+        4,
+        81,
+        6,
+        90,
+        5
+      ],
+      [
+        4,
+        66,
+        7,
+        78,
+        20
+      ],
+      [
+        4,
+        66,
+        8,
+        76,
+        20
+      ],
+      [
+        6,
+        60,
+        8,
+        61,
+        13
+      ],
+      [
+        6,
+        71,
+        7,
+        74,
+        18
+      ],
+      [
+        6,
+        71,
+        8,
+        72,
+        2
+      ],
+      [
+        6,
+        74,
+        8,
+        75,
+        15
+      ],
+      [
+        6,
+        90,
+        8,
+        91,
+        2
+      ],
+      [
+        6,
+        90,
+        7,
+        93,
+        11
+      ],
+      [
+        7,
+        37,
+        8,
+        36,
+        25
+      ],
+      [
+        7,
+        71,
+        8,
+        69,
+        21
+      ],
+      [
+        7,
+        78,
+        8,
+        76,
+        19
+      ],
+      [
+        7,
+        78,
+        8,
+        76,
+        20
+      ]
+    ]
+  },
+  "metadata_inputs": [
+    {
+      "bytes": 44179,
+      "path": "results/windowimply_2013_20261128/FREEZE.json",
+      "sha256": "5a521ec0b137935e38a3617af94de1f560bbd57a72d865e99b94f9bdec71120b"
+    },
+    {
+      "bytes": 47898,
+      "path": "results/schedprice_2027_20261128/TIES.json",
+      "sha256": "8f7f3d341f436587f433895201652e778c9a4f26e5ca2f4bfc859eac88487e0b"
+    },
+    {
+      "bytes": 3571,
+      "path": "results/windowlegal_2011_20261128/EYE_LAYOUT.json",
+      "sha256": "b018482832c43c8b1dc86f16e75f66bd61b5f300eb4a77c879308e75e429e6de"
+    },
+    {
+      "bytes": 4107,
+      "path": "results/postdiv_1272_20261110/CURVE.csv",
+      "sha256": "92a9de350f5a3db9a16be70727ae481abf0c31f71216486baf7e3ab4d445342f"
+    }
+  ],
+  "model": "sp2119-v1",
+  "n_per_cell": 20,
+  "offsets": [
+    0,
+    -1,
+    1,
+    -2,
+    2
+  ],
+  "primary_k": 32,
+  "python": "3.12.15 (main, Oct 21 2026, 17:38:27) [Clang 23.1.3 ]",
+  "python_sat": "1.9.dev17",
+  "sanity_shuffle": "20 shuffles of the preselected pilot SEP12/template/en/00 H1 sheet. Permute each suffix after its final fork mismatch, conditional on zero doubles, preserving each body's glyph histogram.",
+  "seed_rule": "SHA256(sp2119-v1/label) first 128 bits",
+  "source": "Step 2083 P-model branches, four pinned public books (EN/FI, 10 of each language per cell). Both project onto the exact opening tree, nonadjacent spaces and max word length 12. Independent uses no copy ties. Template also uses all 18 repaired shifted windows as exact token-copy ties.",
+  "statistic": "Pool across all 36 cross-child leaf pairs at their first fork d. Use d+1 through d+K in both bodies. Exclude either endpoint in a repaired copy window or with a label seen in that pair's common prefix [0,d). Count by signed offset and normalize each by its eligible cells. Score 1000 times zero-offset rate minus average nonzero-offset rate. Primary K32 masked, pooled. K16, early/late and unmasked are descriptive.",
+  "status": "FROZEN_BEFORE_PILOT_DRAWS",
+  "text_kinds": [
+    "independent",
+    "template"
+  ],
+  "utc": "2026-11-30T06:07:54.395349+00:00",
+  "windows": [
+    16,
+    32
+  ],
+  "worker_count": 1
+}
