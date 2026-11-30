@@ -1,3 +1,15 @@
+<!-- Folded pending step2200_IDEAS_ROWS.md -->
+
+# Step 2200 pending rows — incomplete
+
+No new Tier 1 idea is proposed: the documentary leads do not yet give a distinct glyph prediction. Azertinv's open fuzzer issues specify a sample with shared sections at different positions before a proposed shared-isomorph measure, while a separate third-party deck-encoding allegation remains unverified.
+
+| Kind | Source | Status |
+| --- | --- | --- |
+| Information | [GATHER_2200 F2200-1–5](gather/GATHER_2200.md) | Documentary leads; no search or new cipher result. The 120-minute reading pass is incomplete. |
+
+<!-- End folded pending step2200_IDEAS_ROWS.md -->
+
 <!-- Step 2199 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2199
@@ -22,7 +34,7 @@ Bacon and Wilkins give readers a key to carrier forms, while their examples use 
 
 | Date / Tier / ID | Deferred idea | Prediction, future comparison and rough cost | Status |
 | --- | --- | --- | --- |
-| 2026-11-30 / Tier 1 / I2198-1 | [Independent carrier-form classification](../gather/GATHER_2198.md) | A two-form carrier should admit reproducible blinded visual classes across impressions and readers; compare published glyph images with matched non-message artwork, retaining uncertain cases. About 1–2 days to locate suitable copies and design controls, plus review. | NOT RUN; gathering only, no Eye classifications or family narrowing. |
+| 2026-11-30 / Tier 1 / I2198-1 | [Independent carrier-form classification](gather/GATHER_2198.md) | A two-form carrier should admit reproducible blinded visual classes across impressions and readers; compare published glyph images with matched non-message artwork, retaining uncertain cases. About 1–2 days to locate suitable copies and design controls, plus review. | NOT RUN; gathering only, no Eye classifications or family narrowing. |
 
 This checkpoint does not meet the requested 120 minutes of active reading; the remaining named readings and lane 2 list remain open. No readable Eye text appeared.
 
