@@ -1,0 +1,314 @@
+{
+  "awake_s": 1400.167,
+  "awake_s_remaining": 12999.833,
+  "calls": 902,
+  "checker_cpu_s": 940.0446820000012,
+  "depth15_median_refuted_rate": 0.07500000000000001,
+  "journal": {
+    "bytes": 182515,
+    "path": "results/opentree_2126_20261130/CALLS.json",
+    "sha256": "8a2ba19072f797b498969a46a28d915fcf94d5b6398de835a3e3c524acb1fe7f"
+  },
+  "pricing": {
+    "calls_in_1800_at_depth15_median": 1553,
+    "full_no_pruning_leaf_cpu_s": 1.6571208707782473e+33,
+    "median_depth15_s": 1.1587135000000046,
+    "note": "Illustrative no-pruning price, excluding equality branches and internal calls",
+    "space_only_counts": {
+      "5": 30,
+      "8": 7830,
+      "10": 517376,
+      "12": 68355252,
+      "15": 94226836678,
+      "20": 15798969945307584,
+      "25": 465302111904133641148904,
+      "30": 1430138572458369082811251718669600
+    }
+  },
+  "qualifies_at_depth15": 0,
+  "rows": {
+    "EN1": [
+      {
+        "capped": 13,
+        "consistent": 0,
+        "depth": 5,
+        "mean_cpu_s": 0.960282857142857,
+        "median_cpu_s": 1.0219685,
+        "rate": 0.07142857142857142,
+        "refuted": 1,
+        "truth": "CAPPED",
+        "wrong": 14
+      },
+      {
+        "capped": 38,
+        "consistent": 0,
+        "depth": 10,
+        "mean_cpu_s": 1.0891481250000004,
+        "median_cpu_s": 1.1516725,
+        "rate": 0.05,
+        "refuted": 2,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 39,
+        "consistent": 0,
+        "depth": 15,
+        "mean_cpu_s": 1.121390100000001,
+        "median_cpu_s": 1.152797999999997,
+        "rate": 0.025,
+        "refuted": 1,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 40,
+        "consistent": 0,
+        "depth": 20,
+        "mean_cpu_s": 1.1536361000000022,
+        "median_cpu_s": 1.1574634999999986,
+        "rate": 0.0,
+        "refuted": 0,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 40,
+        "consistent": 0,
+        "depth": 25,
+        "mean_cpu_s": 1.1527486249999996,
+        "median_cpu_s": 1.1591719999999839,
+        "rate": 0.0,
+        "refuted": 0,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 39,
+        "consistent": 0,
+        "depth": 30,
+        "mean_cpu_s": 1.1341439500000015,
+        "median_cpu_s": 1.1690639999999917,
+        "rate": 0.025,
+        "refuted": 1,
+        "truth": "CAPPED",
+        "wrong": 40
+      }
+    ],
+    "EN2": [
+      {
+        "capped": 15,
+        "consistent": 0,
+        "depth": 5,
+        "mean_cpu_s": 0.9235471176470552,
+        "median_cpu_s": 1.0272489999999834,
+        "rate": 0.11764705882352941,
+        "refuted": 2,
+        "truth": "CAPPED",
+        "wrong": 17
+      },
+      {
+        "capped": 37,
+        "consistent": 0,
+        "depth": 10,
+        "mean_cpu_s": 1.0743214000000052,
+        "median_cpu_s": 1.1679440000000056,
+        "rate": 0.075,
+        "refuted": 3,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 38,
+        "consistent": 0,
+        "depth": 15,
+        "mean_cpu_s": 1.1074903499999962,
+        "median_cpu_s": 1.1680635000000166,
+        "rate": 0.05,
+        "refuted": 2,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 39,
+        "consistent": 0,
+        "depth": 20,
+        "mean_cpu_s": 1.1293486499999985,
+        "median_cpu_s": 1.162187500000016,
+        "rate": 0.025,
+        "refuted": 1,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 37,
+        "consistent": 0,
+        "depth": 25,
+        "mean_cpu_s": 1.067783775000001,
+        "median_cpu_s": 1.1549485000000175,
+        "rate": 0.075,
+        "refuted": 3,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 35,
+        "consistent": 0,
+        "depth": 30,
+        "mean_cpu_s": 0.9576441999999972,
+        "median_cpu_s": 1.0959939999999904,
+        "rate": 0.125,
+        "refuted": 5,
+        "truth": "CAPPED",
+        "wrong": 40
+      }
+    ],
+    "FI1": [
+      {
+        "capped": 21,
+        "consistent": 0,
+        "depth": 5,
+        "mean_cpu_s": 1.1090180869565134,
+        "median_cpu_s": 1.2176789999999755,
+        "rate": 0.08695652173913043,
+        "refuted": 2,
+        "truth": "CAPPED",
+        "wrong": 23
+      },
+      {
+        "capped": 32,
+        "consistent": 0,
+        "depth": 10,
+        "mean_cpu_s": 0.9309469000000036,
+        "median_cpu_s": 1.0510889999999904,
+        "rate": 0.2,
+        "refuted": 8,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 35,
+        "consistent": 0,
+        "depth": 15,
+        "mean_cpu_s": 1.2674986999999986,
+        "median_cpu_s": 1.51027049999999,
+        "rate": 0.125,
+        "refuted": 5,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 31,
+        "consistent": 0,
+        "depth": 20,
+        "mean_cpu_s": 0.8614732000000146,
+        "median_cpu_s": 1.1100460000000112,
+        "rate": 0.225,
+        "refuted": 9,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 35,
+        "consistent": 0,
+        "depth": 25,
+        "mean_cpu_s": 0.9318592250000023,
+        "median_cpu_s": 1.0550720000000524,
+        "rate": 0.125,
+        "refuted": 5,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 35,
+        "consistent": 0,
+        "depth": 30,
+        "mean_cpu_s": 0.9438010750000074,
+        "median_cpu_s": 1.0419974999999795,
+        "rate": 0.125,
+        "refuted": 5,
+        "truth": "CAPPED",
+        "wrong": 40
+      }
+    ],
+    "FI2": [
+      {
+        "capped": 22,
+        "consistent": 0,
+        "depth": 5,
+        "mean_cpu_s": 1.1600974166666826,
+        "median_cpu_s": 1.103561500000012,
+        "rate": 0.08333333333333333,
+        "refuted": 2,
+        "truth": "CAPPED",
+        "wrong": 24
+      },
+      {
+        "capped": 33,
+        "consistent": 0,
+        "depth": 10,
+        "mean_cpu_s": 0.9051137000000125,
+        "median_cpu_s": 1.040162500000008,
+        "rate": 0.175,
+        "refuted": 7,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 36,
+        "consistent": 0,
+        "depth": 15,
+        "mean_cpu_s": 1.0237515999999942,
+        "median_cpu_s": 1.0527385000000322,
+        "rate": 0.1,
+        "refuted": 4,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 39,
+        "consistent": 0,
+        "depth": 20,
+        "mean_cpu_s": 1.0471009999999894,
+        "median_cpu_s": 1.053643500000021,
+        "rate": 0.025,
+        "refuted": 1,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 35,
+        "consistent": 0,
+        "depth": 25,
+        "mean_cpu_s": 0.941125349999993,
+        "median_cpu_s": 1.0501909999999839,
+        "rate": 0.125,
+        "refuted": 5,
+        "truth": "CAPPED",
+        "wrong": 40
+      },
+      {
+        "capped": 34,
+        "consistent": 0,
+        "depth": 30,
+        "mean_cpu_s": 0.9017679250000071,
+        "median_cpu_s": 1.0377065000000698,
+        "rate": 0.15,
+        "refuted": 6,
+        "truth": "CAPPED",
+        "wrong": 40
+      }
+    ]
+  },
+  "sheets": {
+    "bytes": 11448,
+    "path": "results/opentree_2126_20261130/SHEETS.json",
+    "sha256": "f67468da0c73666c86105cda8922cd1bcf6798fdc1b04b64f61f13187e779082"
+  },
+  "stage_cpu_s": 942.0134810000001,
+  "status": "FAIL_PRUNING_GATE",
+  "truth": {
+    "CAPPED": 24
+  },
+  "utc": "2026-11-30T09:04:48.174+00:00"
+}
