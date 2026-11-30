@@ -32,6 +32,16 @@ This is a **work-in-progress checkpoint**, not a completed gathering run. The re
 
 | S2191-13 | Jan Chong and Doug Zongker, [*Town Hall Meeting* archive](https://www.mit.edu/~puzzle/2020/puzzle/town_hall_meeting/), 2020, puzzle and [official solution](https://www.mit.edu/~puzzle/2020/puzzle/town_hall_meeting/solution/). | The live chat is no longer reproduced; the archive discloses its rules in the puzzle page. |
 
+| S2191-14 | Matt Cleinman, [*Nations of the World*](https://puzzledpint.org/files/9915/9456/9820/01_July2020_MainSet_5.pdf), 2020, puzzle and [official solution](https://puzzledpint.org/archive-files/7515/9484/8886/04_July2020_Solutions.pdf), solution p. 5, visually inspected. | Shape identification and a directed chain specified by the puzzle. |
+
+| S2191-15 | Brian Enigma, [*Beyond Thunderdome*](https://puzzledpint.org/files/7015/9456/9820/01_July2020_MainSet_6.pdf), 2020, puzzle and [official solution](https://puzzledpint.org/archive-files/7515/9484/8886/04_July2020_Solutions.pdf), solution p. 4, visually inspected. | The ring and zigzag paths and numbered extraction are supplied. |
+
+| S2191-16 | D. Lee et al., [*Passive Testing and Applications to Network Management*](https://www.ieee-icnp.org/1997/papers/1997-12.pdf), 1997, §§2–6. | Newly obtained original for the lane 2 passive-state list. |
+
+| S2191-17 | David Lee and Krishan Sabnani, [*Reverse-Engineering of Communication Protocols*](https://www.ieee-icnp.org/1993/papers/1993-22.pdf), 1993, pp. 208–212, visually read. | The word “reverse engineering” here refers to a supplied reference and a controlled single-change setting. |
+
+| S2191-18 | J. Verhoeff, [*Error Detecting Decimal Codes*](https://ir.cwi.nl/pub/13045/13045D.pdf), 1969, ch. 5, pp. 102–111. | Previously unread bi-quinary constructions and detection limits. |
+
 ## Information
 
 All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies examples; this pass did not recalculate them.
@@ -62,6 +72,18 @@ All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies e
 | F2191-16 | S2191-12 p. 8: “two upper flags”. | In rough weather a single numerical signal could be split between two positions on the ship, with a stated precedence of positions. A number, a ship name and a vocabulary word also use different accompanying signals. A recipient needs both positional order and the selection convention; a static fragment is not necessarily a complete unit. |
 
 | F2191-17 | S2191-13: “speakers were not shown their own transformations”. | The original interactive puzzle assigned each participant one of three different transformations; players saw others’ transformed messages and had to identify which speaker could produce an answer. The current archive tells readers the rules and cannot establish how a particular team discovered them. It is not a passive static ciphertext example. |
+
+| F2191-18 | S2191-14: “Each new country led to another.” | The solution identifies outlines, anagrams the mixed-up words into other countries, chains the outlined countries accordingly and indexes their names by printed numbers. This is a supplied ordering cue and reuses the chaining idea covered in GATHER_2185, not a new inference about Eye layouts. |
+
+| F2191-19 | S2191-15: “Words do not overlap”. | The puzzle explicitly specifies two ring paths and a zigzag, clue lengths and numbered extraction points; its solution fills them accordingly. It is an example of a provided layout, not a way to infer an unknown layout. No new idea. |
+
+| F2191-20 | S2191-16 §3.1: “may not be monotonically decreasing”. | With a supplied nondeterministic machine and observed input/output pairs, a single candidate state can branch into several next states; an empty set contradicts the supplied model, while a nonempty set alone does not establish a unique original state. The earlier GATHER_2177 treatment of passive homing already requires visible input as well as output; output-only Eye glyphs do not satisfy that premise. |
+
+| F2191-21 | S2191-16 §4: “no discrepancy does not necessarily imply”. | Passive observations can reveal a contradiction with a supplied control model, but passing an observed trace does not establish conformance; the authors describe hidden inputs and composite-state explosion as separate limitations. This is a general warning about interpreting compatibility, not evidence for a particular Eye mechanism. |
+
+| F2191-22 | S2191-17 p. 209: “a reliable reset”. | Their exact single-change procedure assumes a known minimal strongly connected specification, chosen input/output tests, a reliable reset and an implementation with no more states. This is stronger than passive output-only observation; the title alone does not establish a general solution to unknown message structure. |
+
+| F2191-23 | S2191-18 pp. 102, 104–105, 109–110: “without regard for the jump errors”. | Verhoeff says his first bi-quinary code detects all single-digit errors and adjacent transpositions, but reports twin and jump-transposition detection rates of 5/9 and 2/3. His generalized construction reports 8/9 for each. Those are different error classes and constructions; the guarantee depends on the specified numeric mapping and check equations. |
 
 ## Ideas
 

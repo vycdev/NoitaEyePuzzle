@@ -41,3 +41,31 @@ Read newly targeted p. 8 of Popham's 1803 instructions: a single flag number may
 ## Tenth checkpoint, 2026-11-30 22:11:48 UTC
 
 Read the 2020 MIT Town Hall Meeting archive and its solution through the public static pages. Three speakers had different message transformations, visible to other players but not the sender; the current archive discloses the rules and the original chat is unavailable. It is an interactive black-box design, not a reported passive layout discovery. Next readable: additional MIT 2020 pairs and the rest of July 2020 solutions; original Murray instructions remain a locator.
+
+## Eleventh checkpoint, 2026-11-30 22:13 UTC
+
+Visually read Nations of the World and its official solution: identified country outlines, anagrammed names, a given chaining instruction and printed number indices. This is substantially covered by GATHER_2185's route-order examples. Next readable: other July 2020 pairs and MIT 2020 pairs, then the remaining lane 2 sources.
+
+## Twelfth checkpoint, 2026-11-30 22:14 UTC
+
+Visually read Beyond Thunderdome and its solution. Ring and zigzag geometry, starts, word lengths and extraction indices are explicit. This is a negative example for unknown-layout inference. Next readable: other July 2020 pairs and MIT 2020 pairs; then the remaining lane 2 sources.
+
+## Thirteenth checkpoint, 2026-11-30 22:15 UTC
+
+Read Lee et al. 1997 §§2–3.1, the previously unread original passive-testing reference. Its model and input/output trace are supplied; deterministic homing reduces candidate current states, but nondeterministic next-state candidates can grow. It tests agreement with that model, not an unknown plaintext-only sequence. Next readable: continuation of Lee et al. §§3–5 and its source references; then the remaining lane 2 list.
+
+## Fourteenth checkpoint, 2026-11-30 22:15:16 UTC
+
+Read the remainder of Lee et al. through §§3–6. Unobservable moves introduce branching and a missed-event interval expands possible states; the authors explicitly distinguish no observed discrepancy from proof of conformance. The empirical SS7 numbers are conditional on their generated I/O traces and fault collection, not an Eye benchmark. Next readable: Lee–Sabnani 1993 reverse engineering reference, if public; then Verhoeff chapter 5.
+
+## Fifteenth checkpoint, 2026-11-30 22:16 UTC
+
+Visually read Lee–Sabnani 1993 pp. 208–209 from the conference's public scan. Their change-localization problem assumes a known deterministic specification, reliable reset, controlled tests, and an implementation state bound; it is not glyph-only passive identification. Next readable: their §§3–5 or Verhoeff chapter 5; no idea admitted.
+
+## Sixteenth checkpoint, 2026-11-30 22:16:50 UTC
+
+Read Lee–Sabnani pp. 210–212, including the checking and cross-verification procedures. The procedure actively resets and applies distinguishing inputs to both hypotheses and the implementation; it confirms the single-change candidate with another checking experiment. This supports the stated stronger-input caveat, with no new idea. Next readable: Verhoeff chapter 5, and the remaining lane 2 sources.
+
+## Seventeenth checkpoint, 2026-11-30 22:17:39 UTC
+
+Read Verhoeff chapter 5 pp. 102–111. The first bi-quinary construction reports all single errors and adjacent transpositions but only 5/9 twin and 2/3 jump-transposition detection; the generalization reports 8/9 for each. These claims require its numeric mapping, code and error definitions; they do not reveal an unknown Eye field. Next readable: original conference references and remaining MIT 2020 puzzle pairs, then other lane 2 leads.
