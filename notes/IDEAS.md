@@ -1,3 +1,31 @@
+<!-- Step 2182 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2182
+
+We checked several accounts by and about the makers of earlier games.
+Purho described encouraging creative solutions in Crayon Physics Deluxe.
+Earlier research had already recorded the main postmortem and stage-presentation accounts.
+The required sustained reading remains incomplete and these sources do not establish an Eye rule.
+No readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2182 / 1 | Read maker accounts of optional rules and cues. | Continue the named recordings and written sources, with separately timed active reading. | **INCOMPLETE CHECKPOINT.** One new body, zero findings, zero ideas; no active reading minutes credited. [Report](gather/GATHER_2182.md) |
+
+<!-- End step 2182 daily entry -->
+
+<!-- Folded pending step2181_IDEAS_ROWS.md -->
+
+# Step 2181 pending rows — incomplete
+
+Popham's 1803 flag instructions show how marker position selects a codebook entry and how a receiver asks for a particular word to be repeated. Marryat's port instructions also depend on flag position, while Chappe separates relay service from correspondence; the required sustained reading remains unfinished.
+
+| Tier | Item | Status |
+| --- | --- | --- |
+| 1 | Gather original operating rules and codebook examples on selectors, boundaries and repeat conventions. | INCOMPLETE; 3 bodies (one previously credited), 6 information rows, 0 new ideas; no Eye test or readable text. See [step 2181](../gather/GATHER_2181.md). |
+
+<!-- End folded pending step2181_IDEAS_ROWS.md -->
+
 <!-- Step 2180 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2180
