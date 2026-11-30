@@ -1,0 +1,57 @@
+# Step 2191 — recognizing layouts before naming their parts
+
+- A visible wrapper can expose boundaries without revealing a message.
+- Similar symbol inventories suggested a repeat under a shared transposition.
+- Comparing related messages of different lengths exposed column-like segments.
+- Known code groups and outside context then supplied checks and names.
+- No readable Eye text appeared; this is source reading, not an Eye test.
+
+This is a **work-in-progress checkpoint**, not a completed gathering run. The required 120 minutes of active reading have not yet been reached. The account below distinguishes the author's reconstruction from Nuboer's expressly documented steps; no historical example was recomputed.
+
+## Sources
+
+| ID | Body and location read, 2026-11-30 UTC | Scope |
+| --- | --- | --- |
+| S2191-1 | Joost Rijneveld, [*How the Dutch broke the Japanese Blue Code in the late 1930s*](https://joostrijneveld.nl/theses/japanesebluecode/20130705_bsc_japanese_blue_code.pdf), §§2.4, 3–6.7.3, pp. 4–27, bibliography and appendices B–C. | Thesis using Nuboer's postwar notes, with explicit modern reconstructions and worked historical examples. |
+| S2191-2 | Rijneveld, [2014 thesis summary](https://joostrijneveld.nl/theses/japanesebluecode/20141126_summary_japanese_blue_code.pdf), American effort and conclusions. | Same author's summary; not independent corroboration. |
+| S2191-3 | Colin B. Burke, [*It Wasn't All Magic*](https://userpages.umbc.edu/~burke/BurkeITWRO.pdf), pp. 49–53, Gee Whizzer and traffic analysis. | Previously unread passages; machinery and communication metadata, with no example identifying unknown message fields from ciphertext. |
+| S2191-4 | Bart Jacobs and Rowin Jansen, [“1935: Ontsluieringen in de Oost”](https://www.cs.ru.nl/B.Jacobs/PAPERS/nog-meer-wereldgeschiedenis-1935.pdf), pp. 535–537. | Later Dutch overview using the same Nuboer legacy and citing S2191-1, not independent evidence of the event. |
+| S2191-6 | Abraham Rees, [*The Cyclopædia*, vol. 35, “Telegraph”](https://archive.org/details/cyclopaediaoruni35rees), opening, French and English telegraph passages. | Contemporary descriptive account; several operating claims are presented without an independent manual or analyst case. |
+| S2191-5 | [Royal Signals telegraph compilation](https://www.royal-signals.org.uk/Datasheets/Telegraph.php), “The Telegraph Installed in London” and following paragraphs. | Secondary transcription; contains a Swedish observer's description adjacent to editorial Murray headings. Attribution uncertain; no primary Murray manual claimed. |
+
+## Information
+
+All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies examples; this pass did not recalculate them.
+
+| ID | Source and brief exact excerpt | Finding and relevance |
+| --- | --- | --- |
+| F2191-1 | S2191-1 §3: “address headers were always transmitted in plain text”. | The stated pre-August-1937 wrapper included sender/recipient signs, a nine-digit identifier, and rows on hone sheets ending in code-indicator marks. This is the author's description of the format, not a proven chronological account of how every field was first identified. Available addresses, dates, vessels and timing were independent aids; 1937 procedure changed. |
+| F2191-2 | S2191-1 §§5.1–5.2: “eight identical symbols”. | Two lines from departure telegrams had eight matching symbols out of nine in different orders. Assuming the same position permutation and one-symbol shifted overlap produced a candidate order; the memoir does not say explicitly how Nuboer found it. The author's manual derivation is reconstruction. Shared inventory is weaker than a proven repeated underlying text. |
+| F2191-3 | S2191-1 §5.2: “groups of four Kana symbols”. | On applying the candidate permutation across the messages, more repetitions appeared and were recognized as four-symbol groups. These were repeated code groups after reversal, not evidence that the full messages were identical. Subsequent codebook reconstruction used further material and outside vessel information. |
+| F2191-4 | S2191-1 §§6.2–6.3: “jumps to the right”. | A likely correction pair suggested 10–11 vertical columns. A later timed series was sorted by length and similarity; matching symbols were connected and their shifting boundary patterns supported array segmentation. The key premise is related material transformed with the same geometry; this does not establish a general length-to-layout law. |
+| F2191-5 | S2191-1 §§6.3–6.4: “not at all well-formed code”. | A rival transposition made many known groups from the first forty symbols but misled the analysts for months. Later ordering of columns used already known four-symbol code groups; the memoir's evidence is not blind field discovery from repetitions alone. |
+| F2191-6 | S2191-1 §6.5: “through comparison with other telegrams”. | The author says the exact recovery of the grid is sparsely documented and infers a plausible method from annotations. Blank cells, inserted nulls and a required rotation of the candidate column order complicate interpretation; one blank caused an apparent overlap conflict. The 50-symbol worked example in §6.6 assumes the reconstructed grid and ordering. |
+| F2191-7 | S2191-1 §6.7: “not able to decrypt all messages”. | The found figure and order did not generalize across all months and days; later recovery supplied the appropriate figure and relied on matching code groups. Layout recurrence depended on changing operational settings, not merely on resemblance. |
+| F2191-8 | S2191-2 conclusions: “proof is not quite complete”. | The author presents strong similarities between the Dutch dot code and the American Blue Code but states the identification lacks a shared named telegram. Treat Blue Code as the author's supported identification, not an independently proven identity. |
+| F2191-9 | S2191-3 p. 53: “timing and numbers of messages”. | Traffic analysis used callsigns, timing, volume and other external observations when message contents were unavailable. Its radio/network premises do not exist automatically for a static puzzle collection; the passage does not claim unknown internal field boundaries were recovered. |
+| F2191-10 | S2191-5, “The Telegraph Installed in London”: “two separate signals”. | A contemporary observer describes shutter states as a course indicator followed by a letter action, and criticizes the resulting speed. This is a recipient-facing description of a known system, not a retrospective analyst discovery; the surrounding editorial headings do not establish authorship by Murray. |
+
+| F2191-11 | S2191-6, “French Telegraph”: “a small flag was hoisted”. | Rees says a flag signalled when signs stood for words rather than letters, while a separate agreed or signalled key supplied the sign meanings. Relay operators could repeat signs without knowing them. These are his operational claims, not demonstrated discoveries by outside analysts; a visible mode distinction alone need not reveal the words. |
+
+## Ideas
+
+No distinct idea admitted at this checkpoint. The historical paths require a justified common transform, related messages and independent anchors; none follows solely from a repeated Eye opening. Existing framing and alignment proposals are listed below.
+
+## Already covered
+
+[Step 2160](GATHER_2160.md) covers JN-25 additive reuse and alignment, relays and contextual clues; [step 2166](GATHER_2166.md) covers synchronization and framing; [step 2181](GATHER_2181.md) covers Popham and Marryat port roles; [step 2188](GATHER_2188.md) covers supplied identifier fields and checks. [Eye facts](../EYE_FACTS.md#existing-record-collected-before-the-new-eye-measurements) facts 3 and 7 describe observed opening branches and conditional source equalities, and fact 21 limits jointly literal copies. Fact 116 is a scoped previous frame-indicator screen. The [developer record](../DEV_STATEMENTS.md#verified-recorded-statements) confirms a message, not a field layout. The existing IDEAS and research-map entries are records of models and prior screens, not authentication of this historical system in the Eyes.
+
+## Found, not read
+
+- Nuboer, 1977, Netherlands Institute of Military History collection 070, inventory 4.18, appendices 2 and 5, and 1981 *The Cryptogram* 47, March–April, pp. 1–8: cited in S2191-1; no public body located yet. Do not treat thesis paraphrases as direct readings of the manuscripts.
+- [NARA RG 38 finding aid](https://www.maritime.org/doc/nara/cranensglibrary.php), Box 116, 5750/202, *History of OP-20-GYP-1*, pp. 110–112 and 160–173: listing is a locator, not page images; no actual pages found yet.
+- Original Murray instructions, Marryat plate 3, Popham's full worked example, and lane 2's unread puzzle and synchronization sources remain to be examined. The Royal Signals compilation does not resolve Murray attribution.
+
+## Checkpoints
+
+Start 2026-11-30 21:59:44 UTC. [Stage receipts](../../results/gather_2191_20261130/CHECKPOINT.md) identify next sections and preserve the distinction between active reading and overhead. No Eye input, frozen or sealed materials, private fixture, solver, screen or measurement was opened or run.
