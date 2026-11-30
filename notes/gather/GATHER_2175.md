@@ -16,6 +16,7 @@ Read 2026-11-30 UTC. Existing archive and DeckLab bodies retain their earlier so
 | S2175-2 | [ISOCOPY](../ISOCOPY_20261109.md), November 9, 2026 | Fixed entrance charts and the conditional full-copy hypothesis. The report's rejection does not exclude partial copies. |
 | S2175-3 | [COPYSPAN](../COPYSPAN_20261109.md), November 9, 2026 | The inherited copy windows used unsupported full-span alignments; remaining source ties are assumptions. |
 | S2175-4 | [UNEQUALFORK83](../UNEQUALFORK83_20261122.md), November 22, 2026 | A specified shared-opening model and signed pairings missed its pilot power gate; public read stayed closed. |
+| S2175-5 | [LINKEDFORK83](../LINKEDFORK83_20261122.md), November 22, 2026 | The first unread report predecessor links relative maps under bounded site changes; the matched pilot did not support public transfer. |
 
 ## Information
 

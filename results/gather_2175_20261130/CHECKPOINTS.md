@@ -9,3 +9,6 @@ Conservative UTC start 2026-11-30 21:01:23. Mac is stated never to sleep, so UTC
 | DeckLab early documentation | 21:02:24 | 21:02:37 | Initial and February 22 README revisions read. More history and independent source tracing remain. |
 
 Do not treat elapsed stage time as a validated substantive-reading total; source retrieval, extraction, overlap searching and note taking are interleaved.
+| Archive and local conditional reports | 21:02:37 | 21:07:03 | Read additional November 21–24 discussion and the named local reports, then the first unread linked predecessor. The new archive passages supply no selected example map. Public Part 55/56 bodies remain unavailable through the attempted routes. |
+
+The material was retrieved and inspected in short interleaved bursts. The clock does not separately measure reading versus retrieval, searching, drafting and Git; therefore the elapsed interval is only an upper bound on actual reading time. The 120-minute substantive-reading requirement remains unmet at this checkpoint.
