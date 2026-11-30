@@ -1,3 +1,19 @@
+<!-- Step 2172 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2172
+
+We checked player accounts of clues in the second Grimrock game.
+One guide describes a forest sign and later instructions for understanding its words.
+Another account describes a scroll below the Archives and related signs.
+The requested long reading pass remains incomplete and the accounts do not identify the individual puzzle maker.
+No readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2172 / 1 | Read maker and player accounts of physical clues and their interpreters. | Continue the named public routes and separately measure substantive reading time. | **INCOMPLETE CHECKPOINT.** Seven source bodies or excerpts, four information items, no ideas. [Report](gather/GATHER_2172.md) |
+
+<!-- End step 2172 daily entry -->
+
 <!-- Step 2171 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2171
