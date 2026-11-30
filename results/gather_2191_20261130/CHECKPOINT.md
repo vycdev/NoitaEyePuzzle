@@ -101,3 +101,13 @@ Instrumented reading began at 22:24:13 UTC, after the earlier uninstrumented ses
 Instrumented reading interval 22:24:40–22:24:44 UTC: four seconds, §§6.4–6.6; cumulative independently timed reading 0.133 minutes. The author labels the checksum calculation academic because Nuboer already recognized common groups; the 50-symbol decryption assumes both the figure and the corrected order. Fetching, searching, writing and pre-instrumentation time remain uncredited. Next: §§6.7.1–6.7.4.
 
 Instrumented reading interval 22:25:02–22:25:06 UTC: four seconds, §§6.6.3–6.7.2; cumulative independently timed reading 0.200 minutes. The later example supplies a July figure and equal-transform full-grid prefixes, and only then seeks common previously known groups. Next: §§6.7.3–6.8 and the example's limits.
+
+Instrumented reading interval 22:25:59–22:26:03 UTC: four seconds, §6.7.3; cumulative independently timed reading 0.267 minutes. The example uses an already specified checksum to complete code groups and discard arrangements that strand transmitted symbols; the code-group meaning is distinct from its form. Next: §§6.7.4–6.8 and results limitations.
+
+## Twenty-fourth checkpoint, 2026-11-30 22:28:40 UTC
+
+Read Gyldén's 1935 translation pp. 45–48. His general discussion uses recurrent group position and frequency, known communications style, and external event context; terminal punctuation can reveal other sentence boundaries. It does not document the first discovery sequence for a particular intercept. Friedman's editorial correction on p. 48 concerns a different case and illustrates a limit on the retrospective account. This search-and-reading stage was not separately timed and adds no credited reading minutes. Next readable: Gyldén pp. 49–53, especially changes in code practice and documented limitations, then thesis references if publicly available.
+
+## Twenty-fifth checkpoint, 2026-11-30 22:29 UTC
+
+Read Gyldén pp. 49–53, including his examples of incomplete messages, changes in code use and the German submarine comparison. The latter uses an older code as a baseline for group frequencies and positions. Friedman separately corrects the name and conditions of an army code and disputes the impression of easy recovery. This mixed retrieval-and-reading stage is uncredited toward independently timed active reading. Next readable: Givierge's cited Questions de chiffre pp. 61–68, if a public body is obtainable, or Hooker's 1928 account.

@@ -37,6 +37,8 @@ This is a **work-in-progress checkpoint**, not a completed gathering run. The re
 | S2191-23 | Asher Walkover and Wei-Hwa Huang, [*Penny Park Guide* archive](https://www.mit.edu/~puzzle/2020/puzzle/visitor_guide/) and [official solution](https://www.mit.edu/~puzzle/2020/puzzle/visitor_guide/solution/), 2020. | Archive printing guidance, both sides of the illustrated brochure and solution visually inspected. |
 | S2191-24 | Josh Alman, Colin Lu and Leon Zhou, [*Playing with Matches*](https://2019.galacticpuzzlehunt.com/puzzle/playing-with-matches.html) and its [solution](https://2019.galacticpuzzlehunt.com/solution/playing-with-matches.html), 2019; main image and author notes. | Matchstick moves and their shared grid register; the linked 2018 Mathsticks inspiration was unavailable through the checked route. |
 
+| S2191-25 | Yves Gyldén, [*The Contribution of the Cryptographic Bureaus in the World War*](https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/friedman-documents/publications/FOLDER_213/41760699079984.pdf), 1935 translation, pp. 45–53. | Retrospective general account drawing on other writers, with editor William Friedman’s correction concerning a different historical example. |
+
 ## Information
 
 All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies examples; this pass did not recalculate them.
@@ -53,43 +55,42 @@ All excerpts below are from bodies read on 2026-11-30 UTC. The source supplies e
 | F2191-8 | S2191-2 conclusions: “proof is not quite complete”. | The author presents strong similarities between the Dutch dot code and the American Blue Code but states the identification lacks a shared named telegram. Treat Blue Code as the author's supported identification, not an independently proven identity. |
 | F2191-9 | S2191-3 p. 53: “timing and numbers of messages”. | Traffic analysis used callsigns, timing, volume and other external observations when message contents were unavailable. Its radio/network premises do not exist automatically for a static puzzle collection; the passage does not claim unknown internal field boundaries were recovered. |
 | F2191-10 | S2191-5, “The Telegraph Installed in London”: “two separate signals”. | A contemporary observer describes shutter states as a course indicator followed by a letter action, and criticizes the resulting speed. This is a recipient-facing description of a known system, not a retrospective analyst discovery; the surrounding editorial headings do not establish authorship by Murray. |
-
 | F2191-11 | S2191-6, “French Telegraph”: “a small flag was hoisted”. | Rees says a flag signalled when signs stood for words rather than letters, while a separate agreed or signalled key supplied the sign meanings. Relay operators could repeat signs without knowing them. These are his operational claims, not demonstrated discoveries by outside analysts; a visible mode distinction alone need not reveal the words. |
-
 | F2191-12 | S2191-7: “the number of squares on the board without words”. | The solution uses a matching total to support placing feeder-answer letters into empty cells, after feeder words and the title supply a knight-move mechanic. The source also gives parity to distinguish two possible orderings and notes an alternative within-word direction; these are author-intended operations, not observations about Eye glyphs. |
-
 | F2191-13 | S2191-8, “Explanation of the Telegraph”: “the Ports all open”. | The illustrated all-open state indicates inactivity and the all-shut state calls attention. The plate sets out four alphabet courses as well as separate shapes for specified orders. Its account independently shows what a contemporary recipient had to know, but does not demonstrate how an unaided observer inferred the system. |
-
 | F2191-14 | S2191-9–10: “printing both pages” (puzzle), “Line up the location puzzle” (solution). | The puzzle gives two printed sheets and clues linking songs to artists; the official solution draws their connections into crosses, aligns the earlier sheet underneath and takes letters at the intersections in the supplied clue order. The intended overlay depends on the explicit sheet cue and solved links, not on a general resemblance between graphics. |
-
 | F2191-15 | S2191-11: “Code Sheet”. | The supplied chart aligns Latin letters with decimal, binary, ternary, hexadecimal, Morse, Braille, semaphore and pigpen representations. The shared rows are part of the given reference, not inferred from an unknown message; this yielded no distinct Eye prediction. |
-
 | F2191-16 | S2191-12 p. 8: “two upper flags”. | In rough weather a single numerical signal could be split between two positions on the ship, with a stated precedence of positions. A number, a ship name and a vocabulary word also use different accompanying signals. A recipient needs both positional order and the selection convention; a static fragment is not necessarily a complete unit. |
-
 | F2191-17 | S2191-13: “speakers were not shown their own transformations”. | The original interactive puzzle assigned each participant one of three different transformations; players saw others’ transformed messages and had to identify which speaker could produce an answer. The current archive tells readers the rules and cannot establish how a particular team discovered them. It is not a passive static ciphertext example. |
-
 | F2191-18 | S2191-14: “Each new country led to another.” | The solution identifies outlines, anagrams the mixed-up words into other countries, chains the outlined countries accordingly and indexes their names by printed numbers. This is a supplied ordering cue and reuses the chaining idea covered in GATHER_2185, not a new inference about Eye layouts. |
-
 | F2191-19 | S2191-15: “Words do not overlap”. | The puzzle explicitly specifies two ring paths and a zigzag, clue lengths and numbered extraction points; its solution fills them accordingly. It is an example of a provided layout, not a way to infer an unknown layout. No new idea. |
-
 | F2191-20 | S2191-16 §3.1: “may not be monotonically decreasing”. | With a supplied nondeterministic machine and observed input/output pairs, a single candidate state can branch into several next states; an empty set contradicts the supplied model, while a nonempty set alone does not establish a unique original state. The earlier GATHER_2177 treatment of passive homing already requires visible input as well as output; output-only Eye glyphs do not satisfy that premise. |
-
 | F2191-21 | S2191-16 §4: “no discrepancy does not necessarily imply”. | Passive observations can reveal a contradiction with a supplied control model, but passing an observed trace does not establish conformance; the authors describe hidden inputs and composite-state explosion as separate limitations. This is a general warning about interpreting compatibility, not evidence for a particular Eye mechanism. |
-
 | F2191-22 | S2191-17 p. 209: “a reliable reset”. | Their exact single-change procedure assumes a known minimal strongly connected specification, chosen input/output tests, a reliable reset and an implementation with no more states. This is stronger than passive output-only observation; the title alone does not establish a general solution to unknown message structure. |
-
 | F2191-23 | S2191-18 pp. 102, 104–105, 109–110: “without regard for the jump errors”. | Verhoeff says his first bi-quinary code detects all single-digit errors and adjacent transpositions, but reports twin and jump-transposition detection rates of 5/9 and 2/3. His generalized construction reports 8/9 for each. Those are different error classes and constructions; the guarantee depends on the specified numeric mapping and check equations. |
-
 | F2191-24 | S2191-19 p. 21: “never used without a cipher”. | Parker says the cipher layer had to be removed before the Blue code could be reconstructed and attributes the 1933 U.S. recovery to Safford, Dyer and Driscoll. His source quotes Safford on lack of cribs or translations; it does not describe the first layout inference in enough detail to compare it with the Dutch one. |
 | F2191-25 | S2191-20 pp. 16–18: “suspected meanings in a card file”. | The NSA history says the American team knew what kinds of entries to expect from the earlier Red Book, broke superencipherment first, and recorded provisional meanings. It describes mixed alphabetic segments retrospectively, without documenting a first unknown-field discovery. This prior knowledge does not by itself contradict Safford’s narrower crib claim. |
-
 | F2191-26 | S2191-21 pp. 10–11: “the cipher first had to be stripped off”. | Safford presents cipher removal before codebook reconstruction and says there were no cribs or expected texts for that effort. His retrospective does not identify the observations that first exposed its layout. On p. 7 he separately describes access to an earlier codebook, so the no-crib claim must not be generalized to mean no prior code knowledge. |
-
 | F2191-27 | S2191-22: “special 8-page Cm supplement”. | This review locates Nuboer’s 1981 English account and summarizes known external anchors, but it does not reproduce the source body or resolve the early figure’s exact discovery. It is not independent access to the memoir. |
-
 | F2191-28 | S2191-23: “front and back should match up exactly”. | The archive supplies double-sided printing and registration guidance, and the solution uses several intermediate clue instructions to cut, connect, fold and align parts of the brochure. The archival registration marks are a later aid, and the page says the original professional brochures lacked them. The brochure offers multiple printed guidance sections; the precise original handling still depended on the supplied physical handout and solver actions. |
-
 | F2191-29 | S2191-24 solution: “their original positions”. | The authors say the moved matchsticks are copied from their original coordinates into one common empty grid, producing semaphore letters. They also document several unconventional equation interpretations. This is a solved, constructed extraction with supplied geometry; it does not establish a shared layer or alignment in the Eyes. |
+
+| F2191-30 | S2191-25 pp. 46–47: “frequency of the corresponding code group and its place”. | Gyldén says recurrent final periods helped expose other sentence boundaries, and describes comparing group frequency, location and combinations with known message styles, probable contents and external events. This is a general retrospective method, not a documented blind discovery of an unknown layout in one specified intercept; it assumes stable code groups and a terminal convention. |
+
+| F2191-31 | S2191-25 pp. 52–53: “frequency and places in the respective codes”. | Gyldén reports that a submarine-code change preserved group frequencies and positions while changing group appearance; comparison against the older, already known code supported a superencipherment hypothesis. This is a retrospective, conditional comparison with a prior baseline, not a way to identify unknown layouts from one collection. Friedman disputes Gyldén’s separate description of a German army code and warns its solutions were not as quick as the text suggests. |
+
+## Historical sequence and premises
+
+This table follows S2191-1 §§3–6.7 and reports the author's reconstruction. It does not treat the later, supplied solution of the worked example as knowledge the original analysts had at the outset.
+
+| Stage | Available observations or supplied knowledge | What was learned or used later |
+| --- | --- | --- |
+| Initial wrapper | Intercepts had plain addresses, nine-digit serial/date-like groups, a repeated row mark and known transmission context. The author gives the format retrospectively; the order in which the identifier subfields were identified is not specified. | Address organization and vessel movements helped interpret traffic; changed wartime headers later curtailed that evidence. |
+| April 1935 rows | Two departure messages from the same squadron contained nine-symbol rows with eight matching symbols in different orders. | The candidate order assumes a shared permutation and an eight-symbol overlap; the memoir does not document the exact path to that permutation. Repeated four-symbol code forms then emerged. This is not a proof of identical whole underlying messages. |
+| First codebook | Recurrent four-symbol forms, message context and outside vessel references were available after the first transformation was undone. | Naming and table structure developed from prior material and outside records; form recurrence and natural-language meaning are separate achievements. |
+| September–November 1935 | A probable correction pair suggested vertical columns. A subsequent timed series gave related messages of several lengths, arranged by length and similarity. | Repeated-symbol alignments with stepped offsets suggested column boundaries. Known code groups ordered growing columns; the rival valid-group hypothesis showed why local validity alone could mislead. |
+| Reconstructing the figure | The ordering and common code groups were available, along with annotated comparisons across telegrams. | The author says the exact derivation is incompletely documented. Nulls, omitted cells and a rotation of the order complicate the reconstruction. His later worked decode starts with the completed figure and order. |
+| New dates and settings | Previously recovered figure and code groups plus two long messages believed to share a permutation were supplied in the 1936 example. | Lengths, plausible group placements and the known check relation constrain the order. The earlier figure and order fail across other changes, so this is not a general unknown-format recipe. |
 
 ## Ideas
 
