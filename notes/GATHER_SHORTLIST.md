@@ -12,13 +12,13 @@ Twenty untested ideas from the gathering notes, ranked by a judgment of plausibi
 8. [I2142-2](gather/GATHER_2142.md#ideas) Copied passages give conjugate braids. Published crossings and exact invariants make the first check small. About 25–45 minutes.
 9. [I2131-6](gather/GATHER_2131.md#ideas) Literal nonogram runs. Native widths and mandatory gaps give an inexpensive whole-row check. About 20–45 minutes.
 10. [I2131-3](gather/GATHER_2131.md#ideas) Two published occurrence webs may share alphabets. A seven-alphabet witness or impossibility result would directly address the reported minimum. About 45–90 minutes.
-11. [I2138-1](gather/GATHER_2138.md#ideas) Unordered-pair card actions constrain the order of copy maps. Partial chains supply a precise invariant if the single-edit alignment is justified. About 45–75 minutes.
-12. [I2135-4](gather/GATHER_2135.md#ideas) Overlapping return windows share physical card paths. Joining their support uses constraints each window loses on its own. About 45–90 minutes.
-13. [I2146-2](gather/GATHER_2146.md#ideas) A missing glyph in one display route must be the same label at every one-sided gap in anchored copies. The check takes about 45–90 minutes.
-14. [I2133-4](gather/GATHER_2133.md#ideas) A native row splice changes the copy tree by one reattachment. A fixed boundary menu keeps the comparison narrow. About 45–90 minutes.
+11. [I2155-2](gather/GATHER_2155.md#ideas) Alternating one- and two-character overlaps force codeword equalities. A duplicate word or overfull boundary class would settle the specified widths. About 45–75 minutes.
+12. [I2138-1](gather/GATHER_2138.md#ideas) Unordered-pair card actions constrain the order of copy maps. Partial chains supply a precise invariant if the single-edit alignment is justified. About 45–75 minutes.
+13. [I2135-4](gather/GATHER_2135.md#ideas) Overlapping return windows share physical card paths. Joining their support uses constraints each window loses on its own. About 45–90 minutes.
+14. [I2146-2](gather/GATHER_2146.md#ideas) A missing glyph in one display route must be the same label at every one-sided gap in anchored copies. The check takes about 45–90 minutes.
 15. [I2145-2](gather/GATHER_2145.md#ideas) Cycle-length groups compete for eligible labels. Capacity matching can certify when a given low-support partition fails. About 60–120 minutes.
-16. [I2148-2](gather/GATHER_2148.md#ideas) An adjacent action swap in each of two copied passages creates two isolated exceptions with restored offsets. The exact bounded check takes about 45–90 minutes.
-17. [I2142-1](gather/GATHER_2142.md#ideas) Local affine windows must share one injective chart. It closes a stated gap in the published window filter. About 60–100 minutes.
-18. [I2143-2](gather/GATHER_2143.md#ideas) A shared swap partner must avoid every next reader site across bodies. The published forks make a sharp constraint under supplied readers. About 1–2 hours.
-19. [I2147-4](gather/GATHER_2147.md#ideas) Rotated banks of 28, 28 and 27 glyphs must preserve the same count alignment across bodies. Held-out counts give a check in about 1–2 hours.
+16. [I2150-1](gather/GATHER_2150.md#ideas) A wrap on a 32-position clock adds eight. One reset phase has to predict when the offset changes in held-out copies. About 45–75 minutes with anchors supplied.
+17. [I2148-2](gather/GATHER_2148.md#ideas) An adjacent action swap in each of two copied passages creates two isolated exceptions with restored offsets. The exact bounded check takes about 45–90 minutes.
+18. [I2142-1](gather/GATHER_2142.md#ideas) Local affine windows must share one injective chart. It closes a stated gap in the published window filter. About 60–100 minutes.
+19. [I2151-1](gather/GATHER_2151.md#ideas) Shuffling within a complete span preserves its repeat multiplicities. With independently supplied spans, compare transferred agreement against exact-order and matched shuffle controls. About 1–2 hours.
 20. [I2152-2](gather/GATHER_2152.md#ideas) One common additive period from 65 to 82 puts every phase group in a cyclic arc of at most 30 ranks after a scale per body. This fills a finite gap in the older menu. About 30–45 minutes.

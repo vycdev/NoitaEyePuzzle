@@ -1,3 +1,19 @@
+<!-- Step 2156 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2156
+
+We read 51 sources and recorded 36 new findings about the game files and the people who made its puzzles.
+The cave background used to decide where an Eye panel can appear stayed the same across all 230 available builds.
+The February 3, 2021 beta lists a snowy pillar and a pickup that reveals hidden platforms, while the nine panels are confirmed by the earlier examination of the October 2020 game code.
+The Helsinki course organizer places Olli Harjola's lecture in autumn 2014, and a March 17, 2021 player account gives a second early report of the Cauldron.
+No readable Eye text or new idea for deciphering it appeared, and the day-before-launch press build offers a possible way to narrow the date.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2156 / 1 | Trace candidate Eye-related files through the full public inventory and date maker statements about secrets. | Read public October 14, 2020 press-build records for an explicit Eye-panel reference and a verifiable build identifier. About 45–60 minutes. | **GATHERED.** 51 sources, 36 information items and zero new ideas. The archive names distinct decorations, scene items and scripts. The existing October build still gives the earliest confirmation of the nine panels. [Scope](gather/GATHER_2156.md) |
+
+<!-- End step 2156 daily entry -->
+
 <!-- Step 2153 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2153
@@ -13,6 +29,54 @@ No readable Eye text or new glyph hypothesis appeared, and the next source to re
 | 2153 / 1 | Trace the earliest public Eye scene references through dated build texts and the museum's written chronology. | Read the February 3, 2021 beta's ordinary scene list and any explicitly named text references. About 20–30 minutes. | **GATHERED.** Nine sources, eight information items and zero new ideas. The launch text identifies a named teleporter, and an explicit panel reference remains unresolved in the sampled files. [Scope](gather/GATHER_2153.md) |
 
 <!-- End step 2153 daily entry -->
+
+<!-- Step 2154 gathering handoff -->
+
+We read 28 documents and recorded 21 new information items about how The Beast and early Perplex City players used separate clues to fix settings, letter positions and reading order. Two conditional Eye ideas came from the rally's separate rank and letter numbers and a first-wave Perplex City card whose hidden clue only showed clearly in a second photo.
+
+| Tier and ID | Origin | Prediction | Later check and rough cost | Status |
+| --- | --- | --- | --- | --- |
+| Tier 1 · I2154-1 | May 2001 ARM invitation and line-up cue, plus the April 2005 Perplex City parcel ordinals. [F2154-6 and F2154-17](gather/GATHER_2154.md#information) | An independently supplied row-pair rank and extraction offset should identify matching glyphs at the same ranks in withheld parallel panels, even across gaps. | Give public source discovery 45 min. With both fields independently established, spend 60–90 min on synthetic panels and rank-only, offset-only and joint matched permutations. Freeze before predicting equalities in a withheld panel. | Gathered, untested. [Report](gather/GATHER_2154.md#ideas) |
+| Tier 1 · I2154-2 | SteveC's May 2005 account of an oblique image of wave 1 card #025. [F2154-18](gather/GATHER_2154.md#information) | If a view reveals an authored overlay, two independent registered view pairs of the same Eye panel should show the same added marks at the same glyph cells. | Give public capture discovery 45 min. With two documented view pairs, budget 60–75 min after separate direction to register on non-glyph landmarks and validate the specified marks against ordinary texture, shifted registrations and re-encoding controls. | Gathered, untested. [Report](gather/GATHER_2154.md#ideas) |
+
+<!-- End step 2154 gathering handoff -->
+
+<!-- Step 2155 gathering handoff -->
+
+Read 22 sources and recorded four new information items, including the dated August Summit discussion and FuryForged's account of the PAM5 withdrawal after community scrutiny. Two older notes yielded future checks for fixed-hold decks and alternating codeword overlaps, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2155 / 1 · I2155-1 | Three fixed-hold cycle occupants must share one consistent set of relative shifts. [Fixed-hold pair bound](HOLD_ASSIGNMENT_PAIR_BOUND.md#model-and-bound) | Maximize three pair intersections jointly for each selected triple, tighten the cycle floor and compare with the grouped minimum on tiny exhaustive and full-size supplied-key controls. About 1–2 hours. | **GATHERED.** [Scope](gather/GATHER_2155.md#ideas) |
+| 2155 / 1 · I2155-2 | One fixed-width injective codebook uses alternating overlaps of one and two characters, with a starting parity for each body. [Overlapping-codeword theorem](OVERLAP_FAMILY_BOUND.md#model-and-exact-bound) | At widths 3–5, use the forced equalities to check for duplicate codewords and an overfull width-five boundary class. Include literal tiny and alternating-stride controls. About 45–75 minutes. | **GATHERED.** [Scope](gather/GATHER_2155.md#ideas) |
+
+<!-- End step 2155 gathering handoff -->
+
+<!-- Step 2157 gathering handoff -->
+
+Read 86 sources and recorded 37 information items, including the original 2022 three-coordinate PAM5 notes and later changes to FuryForged's video description. Five future checks came from those notes, Lymm's theory and the older project record, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2157 / 1 · I2157-1 | A raw linear deck difference still covers the field when every coefficient is distinct and the deck is restricted to one parity. [Older range theorem](LINEAR_DECK_RANGE.md#boundaries-that-matter) | Test the six-residue floor for even permutations of each normalized quadruple and the twenty-block sumset argument. About 45–75 minutes. | **GATHERED.** [Scope](gather/GATHER_2157.md#ideas) |
+| 2157 / 1 · I2157-2 | A period-four collision cipher needs a common codebook across its four phase supports. [Old phase bound](COLLISION_PERIOD_INVENTORY.md#family-and-cancellation) | After signed drift removal, test whether the four translated complements can contain the same omitted triple for any consistent correction path. About 90–120 minutes. | **GATHERED.** [Scope](gather/GATHER_2157.md#ideas) |
+| 2157 / 1 · I2157-3 | The complete 83-type support identifies a common reading chart more robustly with center fixed. [Lymm's Why 83?](https://docs.google.com/document/d/1H3dpTLw8oE5TGQLsjQEk4O9tT8B106N93AH1e5-ag2c/export?format=txt) | Compare the 720 relabelling and coordinate maps on abstract support, predicting minimum replacement distances two and three. About 30–45 minutes. | **GATHERED.** [Scope](gather/GATHER_2157.md#ideas) |
+| 2157 / 1 · I2157-4 | The complementary three-coordinate PAM5 classes can hold at most 81 points if they retain the old within-class distance rule. [Original subset draft](https://github.com/lastCoyotes/eyeGlyphs/blob/fe6a7666631b354ff2fc1c2cd8b2c996ad54e272/subsetmap3dPam5.txt) | Independently verify the four disjoint matching bounds in the abstract five-level grid. About 30–45 minutes. | **GATHERED.** [Scope](gather/GATHER_2157.md#ideas) |
+| 2157 / 1 · I2157-5 | A nonassociative loop table can retain perfectly isomorphic licensed actions. [Lymm's loop proof](https://github.com/Lymm37/eye-messages/wiki/Proof-that-non%E2%80%90associativity-breaks-perfect-isomorphism) | Check the stated ten-element table trade, its all-or-zero fixed points and the corrected proof scope with the left inverse property or licensed product closure. About 25–40 minutes. | **GATHERED.** [Scope](gather/GATHER_2157.md#ideas) |
+
+<!-- End step 2157 gathering handoff -->
+
+<!-- Step 2158 gathering handoff -->
+
+We read 33 public works and recorded 48 information items on decipherment with unknown keys or writing systems, including where the results depended on the right language, period or reading order being supplied. The reading produced three untested Eye ideas about cycling after a warm-up, distinguishing a period from its multiple, and using an independent grid clue to predict row breaks.
+
+| Tier and ID | Origin | Prediction | Deferred check and rough cost | Status |
+| --- | --- | --- | --- | --- |
+| Tier 1 · I2158-1 | King and Bahler's partly sequential Zodiac example and Sanguino et al.'s intersection of repeated-label spans. [F2158-24–25 and F2158-36](gather/GATHER_2158.md#information) | If all bodies change at a common early position to fixed disjoint cyclic pools, any two labels in a shared pool must alternate after the cutoff. | A graph of pairwise violations can certify that at least 31 pools are needed for the permitted suffixes. Check 16 plants and 16 matched no-double controls first. About 1–1.5 hours total with up to five CPU minutes. [Report](gather/GATHER_2158.md#ideas) | Gathered, untested. |
+| Tier 1 · I2158-2 | Clark's period-6 example favored 12, while Kaeding supplied the true period. [F2158-3 and F2158-22](gather/GATHER_2158.md#information) | Under a shared period and reset, pooling equivalent phases of a multiple should retain held-out adjacency evidence beyond the repeated openings. | Fix five small divisor/multiple pairs and validate pooled phase counts on 64 synthetic packets with length, opening and no-double controls. About 60–90 minutes total with up to two CPU minutes. [Report](gather/GATHER_2158.md#ideas) | Gathered, untested. |
+| Tier 1 · I2158-3 | Yi's distinct row interior and wrap pairs, and Senderhauf's independently supplied grid clue. [F2158-5 and F2158-18](gather/GATHER_2158.md#information) | If an independently specified grid order is right, its interior transition profile should also predict wraps on held-out bodies. | Require a documented independent width and order, then compare 32 synthetic grid and no-grid packets plus wrong-order controls. Mask repeated openings and joins between bodies. About 60 minutes with under one CPU minute. [Report](gather/GATHER_2158.md#ideas) | Gathered, untested. |
+
+<!-- End step 2158 gathering handoff -->
 
 <!-- Step 2150 daily entry -->
 

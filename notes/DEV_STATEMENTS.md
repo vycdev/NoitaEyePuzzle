@@ -1,9 +1,11 @@
 # Developer statements about the Eyes
 
-Updated 2026-10-16. This is a source register, not a list of cipher instructions.
+Updated 2026-11-30. This is a source register.
 Spoken quotations below were checked against public automatic captions and
 their surrounding context; audio was not independently checked. Recording,
 publication and inferred event dates are distinguished. Coverage is incomplete.
+
+**Helsinki lecture date:** Olli Sinerma's [course blog](https://pelikurssi2014.blogspot.com/2014/08/luennot-tulevat-tanne-kuhan-ne-on.html) lists Olli Harjola and Johannes Vuorinen in lecture IV. The [autumn 2014 university schedule](https://archive.cs.helsinki.fi/www-edit.cs.helsinki.fi/opinnot/syksy14opetus.html) makes September 25 the likely slot, assuming the published weekly sequence held. Tuomas Honkala's article describes their talks in that order and refers to September 2014 in its body, despite the page's January 20, 2014 header. His account of the discarded *Swapper* puzzles remains a reporter's account. [Step 2156 date check](gather/GATHER_2156.md#information)
 
 **October16 supplied-video access:** the complete automatic captions of
 [FuryForged's video](https://www.youtube.com/watch?v=RI9DDwTVcBI) are now read,
@@ -176,6 +178,9 @@ Complex encodings remain a creative hypothesis, tested separately in S02.
 | --- | --- | --- |
 | Knowledge and authorship | [Hempuli's direct post](https://forums.somethingawful.com/showthread.php?goto=post&postid=537966622#post537966622), February 23, 2024, 19:54; site timezone unknown | “I literally do not know how the Eye messages work or what they say”. He identifies Sun Quest as his and Metal Egg as Antti's, with Cauldron/Eyes belonging to the other two programmers. This does not individually name the Eye author. |
 | Possible future disclosure | [Follow-up post](https://forums.somethingawful.com/showthread.php?goto=post&postid=537979767#post537979767), February 24, 2024, 12:43; site timezone unknown | “I wouldn't count on it”, responding to whether other developers would eventually reveal their secrets. No promised reveal or deadline. |
+| Eye insertion date | [The same February 23, 2024 reply](https://forums.somethingawful.com/showthread.php?goto=post&postid=537966622#post537966622), full context read November 30, 2026 | “I don't even know when exactly they were added.” Teikari recalls the informal secret-making arrangements and is unsure whether he was thinking of 1.0 or Epilogue. The [existing October build evidence](TYPOGRAPHY_AND_RENDER_TRACE_20261024.md) supplies the independent date. |
+| Handcrafted puzzles during Early Access | [Teikari's archived AMA reply](https://web.archive.org/web/20200314091552id_/https://www.reddit.com/r/Games/comments/d7cqjz/we_are_nolla_games_the_team_behind_the_upcoming/#f0zf472), September 21, 2019, 19:24:43 UTC | He describes “some more hand-crafted bits that are almost like puzzles” and says he would like to add more during Early Access. |
+| Surface and underground secrets | [Harjola's archived AMA reply](https://web.archive.org/web/20200314091552id_/https://www.reddit.com/r/Games/comments/d7cqjz/we_are_nolla_games_the_team_behind_the_upcoming/#f0za4dw), September 21, 2019, 18:23:55 UTC | “probably some secrets both above and below ground”. The reply discusses the surface generally, with no named panel. |
 
 ## Attributed written Q&A and solved-secret design
 
@@ -284,12 +289,16 @@ nor an individual cipher author. This is a sourced Noita design convention,
 not an Eye instruction or evidence of one shared mechanism for all secrets.
 Its one-based alphabet motivates the separately logged A59 Tier 1 screen.
 
-In the [original AMA](https://www.reddit.com/r/Games/comments/d7cqjz/), dated
-September 21, 2019, **Petri Purho / gummikana** (identified by the introduction)
-[explains](https://www.reddit.com/r/Games/comments/d7cqjz/comment/f0z9s5f/)
-that mod support was initially disabled because “we want to keep some of the
-secrets secret”. The comment's individual timestamp remains unverified. This
-is general secrecy context; it gives no Eye method, plaintext or solvability.
+In the AMA on September 21, 2019 at 18:19:45 UTC, **Petri Purho / gummikana**
+says mod support was initially disabled because “we want to keep some of the
+secrets secret”. The introduction identifies his account. The timestamp comes
+from [the archived AMA comment](https://web.archive.org/web/20200314091552id_/https://www.reddit.com/r/Games/comments/d7cqjz/we_are_nolla_games_the_team_behind_the_upcoming/#f0z9s5f).
+
+Step 2156 also found the [original social post](https://web.archive.org/web/20190928184204id_/https://twitter.com/NollaGames/status/1178016734843936768)
+with the known BACKGROUND line and a September 28, 2019 timestamp of 18:40:50 UTC.
+The [January 2020 copy of the blog](https://web.archive.org/web/20200106131603id_/https://devlog.noitagame.com/post/188006360798/huge-thanks-to-all-of-you-for-your-support-and-the)
+and the current blog give the same clock reading of 18:43:53 with different UTC offsets.
+The [step 2156 note](gather/GATHER_2156.md#information) records both values.
 
 [Into the Depths: Noita — Part5](https://thespelunkyshowlike.libsyn.com/into-the-depths-noita-part-5),
 published **May 29, 2020**, names Harjola and Purho as guests.
