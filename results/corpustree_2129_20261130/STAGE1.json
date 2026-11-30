@@ -1,0 +1,91 @@
+{
+  "awake_s": 2060.268,
+  "control_journal": {
+    "bytes": 806398,
+    "path": "results/corpustree_2129_20261130/generated/controls.jsonl",
+    "sha256": "3fa6bbbff2d4dc2a6c3b89d90b5025984cafaf5a1283b9b50d4e0f80d803c676"
+  },
+  "controller_cpu_s": 97.04520600000001,
+  "early_failure": null,
+  "groups": {
+    "V1-20": {
+      "language": "FI",
+      "move_size": 20,
+      "pass": true,
+      "true_status": "SURVIVES_CAPPED",
+      "worker_cpu_s": 170.51991599999997,
+      "wrong_statuses": {
+        "REFUTED": 400
+      }
+    },
+    "V1-5": {
+      "language": "EN",
+      "move_size": 5,
+      "pass": true,
+      "true_status": "SURVIVES_CAPPED",
+      "worker_cpu_s": 272.1734040000002,
+      "wrong_statuses": {
+        "REFUTED": 400
+      }
+    },
+    "base-12": {
+      "language": "EN",
+      "move_size": 12,
+      "pass": true,
+      "true_status": "SURVIVES_CAPPED",
+      "worker_cpu_s": 36.679429000000454,
+      "wrong_statuses": {
+        "REFUTED": 400
+      }
+    },
+    "base-16": {
+      "language": "ES",
+      "move_size": 16,
+      "pass": true,
+      "true_status": "SURVIVES_CAPPED",
+      "worker_cpu_s": 41.84849300000004,
+      "wrong_statuses": {
+        "REFUTED": 400
+      }
+    },
+    "base-8": {
+      "language": "EN",
+      "move_size": 8,
+      "pass": true,
+      "true_status": "SURVIVES_CAPPED",
+      "worker_cpu_s": 45.11954899999977,
+      "wrong_statuses": {
+        "REFUTED": 400
+      }
+    }
+  },
+  "plants": {
+    "bytes": 40594,
+    "path": "results/corpustree_2129_20261130/PLANTS.json",
+    "sha256": "74906764b6a6c164a6bd3d8064532a898ea2efc8d49e00f69f4f16a27a214525"
+  },
+  "remaining_awake_s": 12339.732,
+  "required_calls": 2005,
+  "resources": {
+    "launcher_guard": [
+      "RLIMIT_AS=504994201600 private_vm_budget=5368709120 hard_CPU=14400"
+    ],
+    "max_rss_bytes": 1688207360,
+    "max_sampled_threads": 1,
+    "memory_private_bytes": [
+      5306187776,
+      5306089472,
+      5305450496,
+      5301403648,
+      5305942016,
+      5301190656,
+      5301387264
+    ],
+    "minimum_free_before_launch": 84377600000,
+    "process_launches": 7
+  },
+  "status": "PASS",
+  "total_calls": 2005,
+  "utc": "2026-11-30T10:04:53.277+00:00",
+  "worker_cpu_s": 566.3407910000004
+}

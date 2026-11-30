@@ -1,0 +1,48 @@
+{
+  "certificate": "For each component, site(a) = site(origin(a)) + delta(a) mod 83. Distinct readers sharing an origin and offset violate the frozen at-most-one-site clause for every placement, independently of mover size.",
+  "diagnosis": "All 17 archived-formula SAT refutations in the first 10,000 were forced same-site contradictions. The early closure only checked the space component.",
+  "original_freeze": {
+    "bytes": 6524,
+    "path": "results/corpustree_2129_20261130/FREEZE.json",
+    "sha256": "bd7dc039209ac3f0151fea725c9af03628b5d415a81ba5e1378850c3053c3c69"
+  },
+  "original_prefix_checkpoints": {
+    "bytes": 1882,
+    "path": "results/corpustree_2129_20261130/FROZEN_CHECKPOINTS.jsonl",
+    "sha256": "e30075f7954595d9302de158e253e351626989d8d45046197c1f5dc73cec2235"
+  },
+  "original_prefix_journal": {
+    "bytes": 5994964,
+    "path": "results/corpustree_2129_20261130/generated/eye_calls_frozen.jsonl",
+    "sha256": "3d2ebc4e064f50a432ef6b910714ace3e10191efd9855687b3f3b4e3ccf0bb82"
+  },
+  "program": [
+    {
+      "bytes": 12425,
+      "path": "scripts/ctr2129_eye_resume.py",
+      "sha256": "9494025e591160b4db810f9fa187155f49ec5361c78520124969096c981a3ed5"
+    },
+    {
+      "bytes": 2305,
+      "path": "scripts/ctr2129_component_worker.py",
+      "sha256": "43199f2f1d2cce83cc4593451e446f7d7792dc38fce149c731891db93d08efff"
+    },
+    {
+      "bytes": 4615,
+      "path": "scripts/ctr2129_component_audit.py",
+      "sha256": "b6a4498bd986263f807577511bcbcf2c4af71537cd17800d7cb0e379c1a3d982"
+    }
+  ],
+  "qualification": {
+    "bytes": 805,
+    "path": "results/corpustree_2129_20261130/COMPONENT_AUDIT.json",
+    "sha256": "baf1edf6f3505006dc64dd77ec03b71e2cff679306b175c7a018e74b9d994519"
+  },
+  "scope": "Continue at the next frozen sequence with the same ranges, timeout, stop rule, model, bank, framing and output. The certificate discharges a contradiction already implied by the archived formula. All other cases go to the same checker.",
+  "screened_prefix": {
+    "bytes": 1863,
+    "path": "results/corpustree_2129_20261130/FROZEN_PREFIX.json",
+    "sha256": "eba8cef7d7976b0045319a124e7902599c6352c9bf52daf743d531acdbf095f5"
+  },
+  "timings": "The slow calls made the first 5,000 cost 194.37 worker CPU seconds, equivalent to about 116,622 worker CPU seconds for the whole selected bank."
+}

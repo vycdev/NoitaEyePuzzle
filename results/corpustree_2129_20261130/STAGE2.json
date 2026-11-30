@@ -1,0 +1,114 @@
+{
+  "awake_s": 3987.675,
+  "checkpoints": {
+    "bytes": 193087,
+    "path": "results/corpustree_2129_20261130/CHECKPOINTS.jsonl",
+    "sha256": "9cc97d73e70c6706f221e892083a8f1917974c9d9ee8944e43ac9b1a8c96f753"
+  },
+  "continuation_freeze": {
+    "bytes": 2338,
+    "path": "results/corpustree_2129_20261130/CONTINUATION_FREEZE.json",
+    "sha256": "0e3e023fc4965f260b1e1d655ef6301e433364fb7a45c2b48dc50b3ae3128851"
+  },
+  "controller_cpu_s": 996.0995600000001,
+  "elapsed_screen_awake_s": 1913.243240292184,
+  "eye_calls": 6000000,
+  "eye_verdict_journal": {
+    "bytes": 639600114,
+    "path": "results/corpustree_2129_20261130/generated/eye_calls.jsonl",
+    "sha256": "79962c9c34697a70ba5ce1d50ea19a417f1c4b3c30f177cc5b1eb208ec2546fb"
+  },
+  "first_sample": {
+    "both_variants": 2000,
+    "max_allowed": 20,
+    "planned": 2000,
+    "survivors": 0
+  },
+  "freeze": {
+    "bytes": 6524,
+    "path": "results/corpustree_2129_20261130/FREEZE.json",
+    "sha256": "bd7dc039209ac3f0151fea725c9af03628b5d415a81ba5e1378850c3053c3c69"
+  },
+  "fully_screened": 3000000,
+  "interval_verdicts": {
+    "17-24": {
+      "REFUTED": 3000000
+    },
+    "4-7": {
+      "REFUTED": 3000000
+    },
+    "8-16": {
+      "REFUTED": 3000000
+    }
+  },
+  "last_complete_sequence": 3000000,
+  "original_prefix_screened": 25000,
+  "projected_unscreened_cpu_s": 0.0,
+  "readable_eye_text": false,
+  "reasons_by_interval": {
+    "17-24": {
+      "A crib board requires two glyphs at one slot": 225307,
+      "Crib boards leave a move destination without a source": 13,
+      "Incompatible cyclic reader offsets": 1925048,
+      "SAT proof": 55,
+      "Two labelled readers forced to the same site": 845452,
+      "Two readers in one offset component require the same site": 4125
+    },
+    "4-7": {
+      "A crib board requires two glyphs at one slot": 225307,
+      "Crib boards leave a move destination without a source": 13,
+      "Incompatible cyclic reader offsets": 1925048,
+      "SAT proof": 55,
+      "Two labelled readers forced to the same site": 845452,
+      "Two readers in one offset component require the same site": 4125
+    },
+    "8-16": {
+      "A crib board requires two glyphs at one slot": 225307,
+      "Crib boards leave a move destination without a source": 13,
+      "Incompatible cyclic reader offsets": 1925048,
+      "SAT proof": 55,
+      "Two labelled readers forced to the same site": 845452,
+      "Two readers in one offset component require the same site": 4125
+    }
+  },
+  "remaining_awake_s": 10412.325,
+  "status": "COMPLETE",
+  "survivor_file": {
+    "bytes": 3,
+    "path": "results/corpustree_2129_20261130/SURVIVORS.json",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "survivors": 0,
+  "total": 3000000,
+  "utc": "2026-11-30T10:37:00.692+00:00",
+  "verdicts": {
+    "V1": {
+      "REFUTED": 3000000,
+      "SURVIVES_CAPPED": 0,
+      "SURVIVES_CONSISTENT": 0
+    },
+    "base": {
+      "REFUTED": 3000000,
+      "SURVIVES_CAPPED": 0,
+      "SURVIVES_CONSISTENT": 0
+    }
+  },
+  "worker_cpu_by_variant_s": {
+    "V1": 838.5231439806169,
+    "base": 500.49785298955084
+  },
+  "worker_cpu_s": 1339.0209969701677,
+  "worker_resources": {
+    "launcher_guard": [
+      "RLIMIT_AS=504994201600 private_vm_budget=5368709120 hard_CPU=14400"
+    ],
+    "max_rss_bytes": 882606080,
+    "max_sampled_threads": 1,
+    "memory_private_bytes": [
+      5306073088,
+      5305630720
+    ],
+    "minimum_free_before_launch": 84377600000,
+    "process_launches": 2
+  }
+}

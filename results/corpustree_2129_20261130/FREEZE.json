@@ -1,0 +1,192 @@
+{
+  "acceleration_library": {
+    "bytes": 33688,
+    "path": "results/corpustree_2129_20261130/generated/ctr2129_closure.dylib",
+    "sha256": "6acb0cb42a0ea50d262c28e6f7a2fb4edd7f367059f30df76565c23333b4f71d"
+  },
+  "acceleration_receipt": {
+    "bytes": 1007,
+    "path": "results/corpustree_2129_20261130/RANGE_ACCELERATOR.json",
+    "sha256": "f07f029e13921bea2d5a908c68b54fc648cb6541df8cad47e0025014ce67274f"
+  },
+  "bank": {
+    "bytes": 1960218624,
+    "path": "results/corpustree_2129_20261130/generated/bank.sqlite",
+    "sha256": "a0ddfeb8bd8a99de40b7bbc69e986d0a0d00254487dfd8075621f0780e4e7a56"
+  },
+  "bank_audit": {
+    "bytes": 323,
+    "path": "results/corpustree_2129_20261130/BANK_AUDIT.json",
+    "sha256": "e2d4988bc899a15af42f621154de45c2a013ec10adc1b8d78dbbe884430218a8"
+  },
+  "checkpoint_every": 5000,
+  "decoy_seed": "ctr2129/20261130/decoys/v1",
+  "decoys": "For each sheet draw 400 uniformly from the whole frozen bank using a separate seeded draw, removing only the planted pattern.",
+  "draw": "Two distinct English patterns preferring distinct catalogues, and two distinct non-English patterns preferring distinct languages; uniform within the eligible representatives after that preference, separate seeded draw per slot.",
+  "every_true_must_survive": true,
+  "eye_dispatch": "In each contiguous block of the frozen order run base then V1 for every row.",
+  "eye_pin_from_2128": {
+    "bytes": 22756,
+    "path": "data/derived/trigrams.csv",
+    "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+  },
+  "first_sample": 2000,
+  "four_source_sets_five_sheets": "EN1 gets fresh independent size-8 and size-5 sheets to fulfill both the four-draw and five-size requirements.",
+  "geometry": {
+    "bytes": 2944,
+    "path": "results/corpustree_2129_20261130/TREE.json",
+    "sha256": "7d53fe86fb97da6262d71615d74d751aedfc40b669908832c5f958a73f6fade1"
+  },
+  "harvest": {
+    "bytes": 2590,
+    "path": "results/corpustree_2129_20261130/HARVEST.json",
+    "sha256": "03a7ae61966c6d4d1b107d0352c0116d92b02fc4f66d3f5b587f2268a88cd215"
+  },
+  "max_first_survivors": 20,
+  "min_wrong_refuted": 395,
+  "new_prediction": "Previously ungraded range verdicts on this corpus-start bank, without fitting keys, recovering plaintext, or using a reader.",
+  "normalize": "NFKD lowercase, remove combining marks, explicit folds as in ctr2129_sources.py, nonletters collapse to space, drop a whole unit for an unmapped letter",
+  "order_seed": "ctr2129/20261130/order/v1",
+  "ordered_input": "Increasing SQLite sequence from round-robin seeded source rank streams",
+  "per_variant_cpu_cap_s": 30,
+  "plans": [
+    [
+      "EN1",
+      "EN",
+      8,
+      "base"
+    ],
+    [
+      "EN2",
+      "EN",
+      12,
+      "base"
+    ],
+    [
+      "OTHER1",
+      "other",
+      16,
+      "base"
+    ],
+    [
+      "EN1",
+      "EN",
+      5,
+      "V1"
+    ],
+    [
+      "OTHER2",
+      "other",
+      20,
+      "V1"
+    ]
+  ],
+  "plant_seed": "ctr2129/20261130/plants/v1",
+  "practice_stop": "True calls first, then interleaved wrong calls. Stop if any truth is refuted or a sheet has six wrong survivors.",
+  "precheck": {
+    "bytes": 1708,
+    "path": "results/corpustree_2129_20261130/STAGE0.json",
+    "sha256": "f5c27f1b68bf82665dfe3b3fbba5ba89ab3446fba4ea45cba536242b88430a07"
+  },
+  "prior_eye_knowledge": "Published fact 106 geometry, lengths and body order. Prior stages refuted a different recorded bank in the same intervals.",
+  "ranges": {
+    "V1": [
+      [
+        4,
+        7
+      ],
+      [
+        17,
+        24
+      ]
+    ],
+    "base": [
+      [
+        8,
+        16
+      ]
+    ]
+  },
+  "scripts": [
+    {
+      "bytes": 829,
+      "path": "scripts/ctr2129_bridge_worker.py",
+      "sha256": "75a721ac89167b8c731af2b5ad456d96f60b7e421af606463acd690b988e8ccc"
+    },
+    {
+      "bytes": 4938,
+      "path": "scripts/ctr2129_closure.cpp",
+      "sha256": "fda2a0c6b35ccb7cc8ff0d05d88764b543b40a3513423e82eb2daa0193d05204"
+    },
+    {
+      "bytes": 14548,
+      "path": "scripts/ctr2129_controls.py",
+      "sha256": "033c7ee6edb5881cc7e685692676060f668f08f1aaadaebc985a29c960ee691f"
+    },
+    {
+      "bytes": 9523,
+      "path": "scripts/ctr2129_eye.py",
+      "sha256": "80936302e0803a163b0dcb738f1c68b11d001564e5d80a842bca5949bd408d27"
+    },
+    {
+      "bytes": 1074,
+      "path": "scripts/ctr2129_fast_worker.py",
+      "sha256": "aac0387bdb0fc0de8afd8f2bbcdb066cf2eaff83ea3c5becaf6d4f9e7971735d"
+    },
+    {
+      "bytes": 10391,
+      "path": "scripts/ctr2129_harvest.py",
+      "sha256": "49ed8d37647328cd35a654a43caaebc5ece60a32a64048367010224581f0d427"
+    },
+    {
+      "bytes": 4669,
+      "path": "scripts/ctr2129_native.py",
+      "sha256": "8759e2941f3bca3a593e66a76455d11adb0a59bb2c82970d2087ee3b04b5541e"
+    },
+    {
+      "bytes": 7572,
+      "path": "scripts/ctr2129_precheck.py",
+      "sha256": "7544c4a181783e7d06e024286281012501ed64cebf9f20f909afb433fd200b7e"
+    },
+    {
+      "bytes": 4004,
+      "path": "scripts/ctr2129_protocol.py",
+      "sha256": "1fd6110cd3c09bdaae0a0cfa2cbdadf360625722f63b5052d746f4fb099b5484"
+    },
+    {
+      "bytes": 11376,
+      "path": "scripts/ctr2129_sources.py",
+      "sha256": "31467ca1284e21b87f1c08dfab596a46023bdd95a7e6ed597cb5970895e56cf8"
+    },
+    {
+      "bytes": 6420,
+      "path": "scripts/ctr2129_tree.py",
+      "sha256": "752de1a8e28640a1537da6b1103ee779cfdaaf3823007bcbf1b060687e6efde7"
+    },
+    {
+      "bytes": 7401,
+      "path": "scripts/ctr2129_verify.py",
+      "sha256": "a664fdc5ffc13b572bab4e913cced778f6d31c5a5abd7a00dc38be7ddbfcff0d"
+    }
+  ],
+  "sources": {
+    "bytes": 511023,
+    "path": "results/corpustree_2129_20261130/SOURCES.json",
+    "sha256": "0e180f691ce92629baa3f56bccc730e92055f303d61d0c1773a8b09125cd903c"
+  },
+  "stage1_trie_toys": {
+    "bytes": 253,
+    "path": "results/corpustree_2129_20261130/TRIE_TOYS.json",
+    "sha256": "80cdfbf9fc5e6a0c30e8cc876ff29bfdaa07fac73b85dd80813aaafcee4642b5"
+  },
+  "status": "FROZEN_BEFORE_CONTROL_DRAWS_AND_EYE_ACCESS",
+  "suffixes": "Nine disjoint windows within the middle half of a seeded public source of the same language, preferring a different book from the opening units.",
+  "transport_test": {
+    "bytes": 242,
+    "path": "results/corpustree_2129_20261130/TRANSPORT_TEST.json",
+    "sha256": "5eebd784a7668b92f902e721629c238e8300d440ba9392a118adda396ce80a10"
+  },
+  "union_stop": "Stop after both variants on the first 2,000 rows if over 20 survive either.",
+  "workers": 2,
+  "wrong": 400
+}
