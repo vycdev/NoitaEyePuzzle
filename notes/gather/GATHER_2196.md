@@ -46,4 +46,4 @@ Three **documentary comparisons**, all read 2026-11-30. These describe what spea
 
 5ch Parts [55](https://egg.5ch.io/test/read.cgi/game/1771885293/) and [56](https://egg.5ch.io/test/read.cgi/game/1788546571/) returned 403. No login or validation was attempted. The Tencent document's subsequent pages and a public text mirror remain unlocated. Russian Fandom revision history and the Japanese wiki's exact parent revision remain inaccessible. The two Bahamut guide link lists link each other and the wiki home; no further Eye-specific linked post was established. A search exposed an answer-labelled passage, which was not followed.
 
-This is an incomplete checkpoint. The requested reading minimum and continuation have not been fulfilled; see [timing and access receipt](../../results/gather_2196_20261130/CHECKPOINT.md).
+This is an incomplete checkpoint. Reading-only time was not separately measured; it is less than the 10 minutes 26 seconds of total elapsed work at the last source-search check. The requested reading minimum and continuation have not been fulfilled; see [timing and access receipt](../../results/gather_2196_20261130/CHECKPOINT.md).

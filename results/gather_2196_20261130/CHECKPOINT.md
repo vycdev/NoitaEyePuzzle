@@ -23,3 +23,7 @@ The English and Russian Fandom indexed location paragraphs have matching order a
 ## Batch 4, checked 22:43:39 UTC
 
 The July 2023 2ch post supplies no citation for its attributed developer advice. As an earlier secondary witness, FuryForged's [2022-08-27 comment](https://www.reddit.com/r/noita/comments/wya84u/comment/ilzsv97/) quotes “I'm somewhat uncertain” and “I'd maybe recommend not being too concerned”, about the Cauldron. A Fandom guide quotes only the latter qualified clause, attributes it to Arvi in April 2021, and separately speculates about implementation. The Russian anonymous reply says developers say to leave it for later and there is no need to think about it. This comparison illustrates loss of qualification across published retellings; neither the 2ch author's parent nor the original developer message has been established. It is not a direct developer statement and is not an Eye decoding fact.
+
+## Incomplete timing receipt
+
+Last source-search check: 2026-11-30 22:46:37 UTC, 10 minutes 26 seconds after the recorded start. This is total elapsed wall time, including fetching, writing, overlap checks and publication. Reading-only intervals were not separately timed, so the actual reading time is unknown and strictly less than this elapsed span; the requested 120-minute reading minimum was not met. The blocked 5ch and wiki routes do not establish that all other public leads are exhausted. The checkpoint must not be treated as a finished 120-minute survey.
