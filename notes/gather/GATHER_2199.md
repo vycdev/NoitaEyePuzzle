@@ -56,7 +56,7 @@ The sheet image, approximate transcription and attribution limits are [F2164-20]
 
 ## Found, not read
 
-`RESEARCH_STATE.md` was absent from the repository, so the specified lane 1 continuation could not be located. [The 2019 Aalto panel at 1:39–1:40](https://www.youtube.com/watch?v=Mr3E_voEG8Y&t=5940s) has an unverified automatic-caption lead about player discoveries, but the audio and speaker identity were not checked; it is not counted as a maker statement. Dictionary entries and the remaining requested routes remain open. The Kotus etymological dictionary returned a browser challenge to a generic client; it was not bypassed. The early localized body at `translations/common.csv` was present; the same path returned 404 in manifests 2326595580679356504 and 90479188171354545. These are bounded access results, not evidence that localization did not exist.
+`RESEARCH_STATE.md` was absent from the repository, so the specified lane 1 continuation could not be located. [The 2019 Aalto panel at 1:39–1:40](https://www.youtube.com/watch?v=Mr3E_voEG8Y&t=5940s) has an unverified automatic-caption lead about player discoveries, but the audio excerpt could not be listened to in this environment and the speaker identity was not checked; it is not counted as a maker statement. Dictionary entries and the remaining requested routes remain open. The Kotus etymological dictionary returned a browser challenge to a generic client; it was not bypassed. The early localized body at `translations/common.csv` was present; the same path returned 404 in manifests 2326595580679356504 and 90479188171354545. These are bounded access results, not evidence that localization did not exist.
 
 ## Checkpoints and limits
 
