@@ -1,3 +1,20 @@
+<!-- Step 2146 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2146
+
+We read forty-eight sources and recorded eighteen new facts about the makers' early games and Noita's patch history.
+Arvi Teikari explained that one of his early puzzles hid its password in a separate game file.
+The orb-room fix likely concerned a room east of the Lava Lake, where the community thinks the missing digit was seven.
+A player writing on March 11, 2021 said they had found the Cauldron the previous day, and the thread pointed to a separate discovery.
+No readable Eye text appeared, and we recorded two ideas for later review.
+
+| Step / tier | Hypothesis | Future check | Result |
+| --- | --- | --- | --- |
+| 2146 / 1 · I2146-1 | One pupil slot gives a run length, and the other two give a symbol. Consecutive identical payloads require a maximum-length first run. | Compare the fixed slot-and-maximum choices with toy runs and matched no-double controls. About 20–40 minutes. | **GATHERED.** [Scope](gather/GATHER_2146.md#ideas) |
+| 2146 / 1 · I2146-2 | One display route drops a single glyph label. Fully anchored copies across routes should skip only that label on the fuller side. | Fit the label on training copies and require transfer to held-out copies against matched gap controls. About 45–90 minutes. | **GATHERED.** [Scope](gather/GATHER_2146.md#ideas) |
+
+<!-- End step 2146 daily entry -->
+
 <!-- Step 2144 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2144
@@ -41677,3 +41694,29 @@ Read 67 sources and gathered 22 information items from Lab reports, Null-H3x gui
 | 2142 / 1 · I2142-2 | Known aligned windows could represent conjugate three-strand braids under the published crossing assignment. [Lab braid report](https://noita-research-lab.cee.wtf/evidence/files/d2bdee6d75257d76cbd35b1b1afb332872f8485babc1447978354881e1d69987.txt) | Check signed crossing totals and endpoint permutation cycle types on the fixed alignments. Use direction-count matched reorderings for the cycle-type comparison. About 25–45 minutes. | **GATHERED.** [Scope](gather/GATHER_2142.md#ideas) |
 | 2142 / 1 · I2142-3 | Score progressive glyph charts with relative n-grams that cancel the panel base. [Field Guide 1](https://github.com/Null-H3x/Eyes/blob/6b35e5174e8b0efb283d30e90772e7d3dca8e070/cipher%20data/Field%20Guide%201) | Freeze a source ring and test whether a base-free score ranks planted charts above scrambled charts and transfers across panel offsets. Compare recoveries with the explicit-base objective. About 60–120 minutes on synthetics. | **GATHERED.** [Scope](gather/GATHER_2142.md#ideas) |
 | 2142 / 1 · I2142-4 | Rebase adjacent rotation on the second common glyph with a shared selector-count bound and unknown ranks. [Local second-anchor note](ADJACENT_SECOND_ANCHOR.md) | Include the omitted selector in the shared support and preserve legal first-head choices. Compare exact tiny key sets and fresh synthetic search work against first anchoring. About 45–90 minutes. | **GATHERED.** [Scope](gather/GATHER_2142.md#ideas) |
+
+
+<!-- Folded in step 2146 · notes/pending/step2143_IDEAS_ROWS.md · 5fd1de4fc9be7c324a16a978bedcea6ef34d49cd6389c54e565832527d706686 -->
+
+# Step 2143 · Tier 1 gathering rows
+
+Read 39 public sources and gathered 43 information items on Renaissance changing tables, card order, and the ways games teach invented scripts. Three ideas are recorded for later testing, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2143 / 1 · I2143-1 | An auxiliary phase advances per letter and holds after a hidden separator. A single unshared separator creates a one-step change in phase difference inside a genuine copy. [Bellaso #5 solution](https://ciphermysteries.com/other-ciphers/bellaso-ciphers#comment-342040) | Compare continuous phase, a separator hold and a hard reset on supplied-chart practice decks. Grade held-out cells around a single separator edit. About 2–3 hours. | **GATHERED.** [Scope](gather/GATHER_2143.md#ideas) |
+| 2143 / 1 · I2143-2 | In a shared read-then-swap partner stream, the no-double rule excludes the union of next-reader sites across live bodies at each clock. The union can grow at opening forks. [Ritter's patent](https://patents.google.com/patent/US4979832A/en) | Compare shared partners, independent partners and letter-selected moves on zero-double practice sheets with readers and source supplied. Use a held-out fork or copy to check compatibility. About 1–2 hours. | **GATHERED.** [Scope](gather/GATHER_2143.md#ideas) |
+| 2143 / 1 · I2143-3 | If a genuine copy map is a short direct riffle from one hidden order, it has few rising runs in that order. Multiple maps can obey this and fail to commute. [Bayer and Diaconis](https://www.stat.berkeley.edu/users/aldous/157/Papers/bayer_diaconis.pdf) | Compare inverse-descents lower bounds on matched partial practice maps with rank supplied, then check whether a shared rank transfers to held-out maps. About 1 hour supplied and 2–4 hours for a bounded shared-rank check. | **GATHERED.** [Scope](gather/GATHER_2143.md#ideas) |
+
+<!-- Folded in step 2146 · notes/pending/step2145_IDEAS_ROWS.md · e279f1f08a81b5adbd9ecd68ffe4cfc5ebf1bcb612e977b478f1f4e47254f109 -->
+
+# Step 2145 · Tier 1 gathering rows
+
+Read 47 sources, including 25 Lab reports, and recorded 23 information items. Four testable ideas were gathered for later review, and no readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2145 / 1 · I2145-1 | A leading glyph selects the key phase of the sparse-rank period-four collision rule by its raw value modulo four. [Sparse trio](COLLISION_SPARSE_TRIO.md) | Shift center intersections to the common clock and adjust alternating signs. Check tiny exact enumeration, marker-phase plants and wrong-phase controls. About 45–90 minutes. | **GATHERED.** [Scope](gather/GATHER_2145.md#ideas) |
+| 2145 / 1 · I2145-2 | Fixed-hold cycle lengths compete for the same label identities. Candidate low-support partitions must admit a joint matching of eligible fillers. [General orbits](GENERAL_ORBITS.md) | For proposed partitions and support budgets, match labels to capacitated cycle-length groups. Compare with the grouped bound and tiny exact assignments. About 60–120 minutes. | **GATHERED.** [Scope](gather/GATHER_2145.md#ideas) |
+| 2145 / 1 · I2145-3 | If the only forbidden transitions form A→B→C, two neighboring clock boundaries with two common glyphs each must share the middle phase's B glyph. [Lab clock report](https://noita-research-lab.cee.wtf/evidence/files/b0442f74988611e018fd93b2701e915ae28fc7ab9f97be03c317f1aec789fb53.txt) | Check the three-phase predicate with a bounded free-start search on path-ban and disjoint-ban controls. About 45–90 minutes for qualification. | **GATHERED.** [Scope](gather/GATHER_2145.md#ideas) |
+| 2145 / 1 · I2145-4 | A registered whole-panel source quotation could drive one visible-state affine map per character with multipliers beyond ±1. [Lab source report](https://noita-research-lab.cee.wtf/evidence/files/a46a39c3241646b3b629770b12cc4f241271826d77943ca4239cb6f9b9893236.txt) | Price the exact chart constraints on a small fixed subset of the 943 unresolved source cases. Check held-back edges and matched affine and nonaffine controls. About 1–2 hours for a capped qualification. | **GATHERED.** [Scope](gather/GATHER_2145.md#ideas) |

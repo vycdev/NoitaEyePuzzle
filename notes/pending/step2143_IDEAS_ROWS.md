@@ -1,9 +1,0 @@
-# Step 2143 · Tier 1 gathering rows
-
-Read 39 public sources and gathered 43 information items on Renaissance changing tables, card order, and the ways games teach invented scripts. Three ideas are recorded for later testing, and no readable Eye text appeared.
-
-| Step / tier | Hypothesis or approach | Future check | Result |
-| --- | --- | --- | --- |
-| 2143 / 1 · I2143-1 | An auxiliary phase advances per letter and holds after a hidden separator. A single unshared separator creates a one-step change in phase difference inside a genuine copy. [Bellaso #5 solution](https://ciphermysteries.com/other-ciphers/bellaso-ciphers#comment-342040) | Compare continuous phase, a separator hold and a hard reset on supplied-chart practice decks. Grade held-out cells around a single separator edit. About 2–3 hours. | **GATHERED.** [Scope](../gather/GATHER_2143.md#ideas) |
-| 2143 / 1 · I2143-2 | In a shared read-then-swap partner stream, the no-double rule excludes the union of next-reader sites across live bodies at each clock. The union can grow at opening forks. [Ritter's patent](https://patents.google.com/patent/US4979832A/en) | Compare shared partners, independent partners and letter-selected moves on zero-double practice sheets with readers and source supplied. Use a held-out fork or copy to check compatibility. About 1–2 hours. | **GATHERED.** [Scope](../gather/GATHER_2143.md#ideas) |
-| 2143 / 1 · I2143-3 | If a genuine copy map is a short direct riffle from one hidden order, it has few rising runs in that order. Multiple maps can obey this and fail to commute. [Bayer and Diaconis](https://www.stat.berkeley.edu/users/aldous/157/Papers/bayer_diaconis.pdf) | Compare inverse-descents lower bounds on matched partial practice maps with rank supplied, then check whether a shared rank transfers to held-out maps. About 1 hour supplied and 2–4 hours for a bounded shared-rank check. | **GATHERED.** [Scope](../gather/GATHER_2143.md#ideas) |
