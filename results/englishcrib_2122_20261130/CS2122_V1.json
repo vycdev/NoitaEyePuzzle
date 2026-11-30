@@ -1,0 +1,54 @@
+{
+  "acceptance": "First independently replayed whole-sheet key. For controls, require LRAT-verified UNSAT at all nine sizes.",
+  "accounting": "Convert Darwin task ticks to nanoseconds before applying native child cutoffs. Leave a three CPU second dispatch margin.",
+  "builds": [
+    {
+      "bytes": 998600,
+      "path": "results/w4proof_2110_20261130/generated/build/cadical-rel-2.1.3/build/cadical",
+      "sha256": "962e0932af595c585fd5a4a17a694c6e3af36b9049359e3345c9c08e1dc655fc"
+    },
+    {
+      "bytes": 122008,
+      "path": "results/w4proof_2110_20261130/generated/build/lrat-trim",
+      "sha256": "d85ac341c4cf359f0381375fbedf98e15eebe5653e3714db1e31b50714cc056c"
+    },
+    {
+      "bytes": 33952,
+      "path": "results/englishcrib_2122_20261130/generated/build/js2005-v1",
+      "sha256": "d5b65bc226b829f73db5bf2de39032948d548617d68f58a7c1ca534eaedf15e7"
+    },
+    {
+      "bytes": 33488,
+      "path": "results/englishcrib_2122_20261130/generated/build/mf1956_vm.dylib",
+      "sha256": "e0f8fd8085e505743ab36641ad6ba5b20372a1efbcbbc130df9f74984253c1e0"
+    }
+  ],
+  "cause": "P37 spread reader CPU across short restarts at many sizes, while EN2's proof refinement rounds repeatedly rebuilt completed formulas and its watchdog undercounted active native-child CPU.",
+  "changes": "Use checked proof slices first at each size. Give still-open sizes one longer visit in the frozen exact-size reader. Prioritize sizes with a satisfiable proof relaxation, then visit in increasing size.",
+  "proof_checker": {
+    "bytes": 122008,
+    "path": "results/w4proof_2110_20261130/generated/build/lrat-trim",
+    "sha256": "d85ac341c4cf359f0381375fbedf98e15eebe5653e3714db1e31b50714cc056c"
+  },
+  "proof_sizes": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "proof_solver": {
+    "bytes": 998600,
+    "path": "results/w4proof_2110_20261130/generated/build/cadical-rel-2.1.3/build/cadical",
+    "sha256": "962e0932af595c585fd5a4a17a694c6e3af36b9049359e3345c9c08e1dc655fc"
+  },
+  "proof_width_cpu_s": 95,
+  "reader_build": "results/englishcrib_2122_20261130/generated/build",
+  "reader_slice_cpu_s": 480,
+  "sheet_cpu_s": 2400,
+  "version": "cs2122-v1"
+}

@@ -1,0 +1,91 @@
+{
+  "awake_s": 944.007,
+  "cause": "P37 spread reader CPU across short restarts at many sizes, while EN2's proof refinement rounds repeatedly rebuilt completed formulas and its watchdog undercounted active native-child CPU.",
+  "en2_proof_overruns": [
+    {
+      "allocated_cpu_s": 52.80431830321326,
+      "charged_cpu_s": 59.523442,
+      "sheet": "EN1",
+      "size": 9,
+      "status": "OPEN"
+    },
+    {
+      "allocated_cpu_s": 170.57141141912072,
+      "charged_cpu_s": 197.202489,
+      "sheet": "EN2",
+      "size": 11,
+      "status": "OPEN"
+    },
+    {
+      "allocated_cpu_s": 218.59485792530353,
+      "charged_cpu_s": 289.133731,
+      "sheet": "EN2",
+      "size": 12,
+      "status": "OPEN"
+    },
+    {
+      "allocated_cpu_s": 435.00895859889,
+      "charged_cpu_s": 455.23481,
+      "sheet": "EN2",
+      "size": 13,
+      "status": "OPEN"
+    },
+    {
+      "allocated_cpu_s": 707.1866567398891,
+      "charged_cpu_s": 1587.64271,
+      "sheet": "EN2",
+      "size": 14,
+      "status": "OPEN"
+    },
+    {
+      "allocated_cpu_s": 887.3038078746387,
+      "charged_cpu_s": 2423.443134,
+      "sheet": "EN2",
+      "size": 15,
+      "status": "OPEN"
+    }
+  ],
+  "hardware_source": "https://github.com/apple-oss-distributions/xnu/blob/main/osfmk/kern/bsd_kern.c",
+  "interpretation": "Historical build caps were found at a guard in a later refinement round. The per-size phase label does not report where most CPU was spent.",
+  "readers": {
+    "EN1": {
+      "correct": 1027,
+      "max_uninterrupted_cap_cpu_s": 240,
+      "old_slice_caps_cpu_s": [
+        30,
+        60,
+        120,
+        240
+      ],
+      "uninterrupted_to_key_cpu_s": 434.7349,
+      "width": 12
+    },
+    "EN2": {
+      "correct": 1027,
+      "max_uninterrupted_cap_cpu_s": 240,
+      "old_slice_caps_cpu_s": [
+        30,
+        60,
+        120,
+        240
+      ],
+      "uninterrupted_to_key_cpu_s": 266.633431,
+      "width": 8
+    }
+  },
+  "sampler": {
+    "converted_sample_cpu_s": 0.8334677083333333,
+    "mach_timebase": [
+      125,
+      3
+    ],
+    "max_sampled_cpu_s": 0.020003225,
+    "missing_samples": 0,
+    "returncode": 0,
+    "valid_samples": 8,
+    "wait4_cpu_s": 0.853718
+  },
+  "status": "COMPLETE",
+  "supply_reads": 2,
+  "utc": "2026-11-30T07:13:39.009+00:00"
+}
