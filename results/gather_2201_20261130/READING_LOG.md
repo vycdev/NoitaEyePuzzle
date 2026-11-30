@@ -33,3 +33,27 @@ Read 23:27:00–23:27:58 UTC excluding waits. Syria pp. 20–25: for tablet d li
 ## Checkpoint 8
 
 Read 23:27:58–23:28:50 UTC excluding waits. Syria pp. 26–28 and 33–35 complete the article, in addition to the earlier batches. Dhorme admits the tentative identification of several signs on damaged spatula i, then on f infers a proposed capacity measure because a number appears at the end. On b he uses the same purported measure and reads a month from the earlier table. Those are dependent lexical proposals, not independent anchors. The entire 35-page article was inspected, including the transcription pages and selected page images; diagrams and faint marks were not independently deciphered.
+
+## Checkpoint 9
+
+Read 23:30:16–23:31:58 UTC, mixed with retrieval; reading time in this interval was not separately measured and cannot be counted as 104 seconds of active reading. The prior 2191 receipt explicitly measured only 0.267 minutes, not 120. Givierge's NSA URL returned Access Denied to curl; a public mirror surfaced but its TLS certificate expired. Marryat's 1847 scan was obtained and inspected: p. xiv says plate 3 explains use of two distinguishing pendants when substitutions are needed, but no plate 3 was located in the initial scan; do not treat this as having read the plate. The background source was already counted in 2181.
+
+## Checkpoint 10
+
+Read 23:32–23:33 UTC in a mixed retrieval/reading window, not independently timed. Givierge's translated article pp. 25–31 was read via a public mirror, after the official endpoint denied the generic client. The mirror's certificate had expired, so its authenticity was not independently verified; no new fact is counted on that basis. Page 25 argues that call-sign changes complicate grouping messages by code unless station locations or operator routines reconnect them. Pages 28–30 discuss periodic dial movement and compounded mechanical stepping, with same-start and operator-error caveats. Popham's scanned 1803 book was searched for the requested complete worked transmission; only the already credited isolated examples on p. 7 were located. Vita and Zamora pp. 98–99 explicitly label non-preserved routine writing as a reconstruction, not an observed body.
+
+## Checkpoint 11
+
+Read 23:33–23:35 UTC in mixed browsing and source-reading; no separately measured active interval. The 27 September academy communication is a distinct eight-page paper, pp. 472–479, not discussion in the 2 August piece. It explicitly says tablet d used values from c and assigned new ones from context. Its d lines 15–16 translate a canopy with something underneath, whereas the subsequent Syria p. 19 says Dhorme reinterpreted those signs as Apis and Thot. Both versions use the same signs, not independent observations. Page 478 notes that his proposed Aton dating is complicated by the proposed presence of Amon. The session text contains no separate discussion within the article.
+
+## Checkpoint 12
+
+Read 23:35–23:36:10 UTC, mixed with finding and downloading, active time not separately timed. Shlomo Izre'el's 1988 review pp. 519–520 is an accessible independent assessment, not Mendenhall's own text. It supports the conditional consonant-frequency approach if the language is cognate to the comparison languages, but points to spatula i as an exception and questions whether speculative etymologies establish the claimed decipherment. Its bibliography cites Sobelman's earlier structural study; the latter's body remains unexamined.
+
+## Checkpoint 13
+
+Read 23:36:10 UTC through the time of this checkpoint, mixed with finding and fetching, not independently timed. Schmutz and Mäder, assessment pp. 1–7, distinguish assumptions independent of a proposed reading from assertions dependent on it; their critical review points to one sign claimed to favor line ends, for which they report 8 line ends and 23 interiors among 34 occurrences, classifying break-adjacent signs as interiors and two as poorly legible. This is their corpus count, not a new experiment or independently checked count here. Their p. 6 also says Dhorme, Mendenhall and Szałek reused the tablet c date-formula starting point despite different downstream interpretations. Their own claims and proposed alternatives should not be mistaken for established sign values.
+
+## Checkpoint 14
+
+The rest of Schmutz–Mäder pp. 8–9 was inspected. The authors propose another object as a parallel for three personal names and describe a frequency-based classification as proof; both claims depend on their additional premises and were not independently checked. The comparison source, Garbini et al. 2004, remains unread. At the preceding checkpoint, the recorded source-reading windows were mixed with retrieval, thinking and documentation; they are not an instrumented total of active reading. Even the entire start-to-checkpoint wall time is less than 20 minutes, well short of 120, so this is not a completed run.
