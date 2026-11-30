@@ -42005,3 +42005,11 @@ Read 24 sources and recorded six new information items, including early archived
 | 2152 / 1 · I2152-1 | Each body starts at an independent digit offset inside a serialized coordinate block. [Breadth screen](BREADTH_SCREEN.md#leading-short-block-framing) | Require a shared block width from 2–32 and a codebook of at most 30 triples across complete blocks and partial boundary observations. Begin with an exact support filter and planted cuts. About 1–2 hours for that filter and controls. | **GATHERED.** [Scope](gather/GATHER_2152.md#ideas) |
 | 2152 / 1 · I2152-2 | The additive mod-83 interval model has a candidate period from 65–82. [Luna checkpoint](LUNA_BREADTH_CHECKPOINT.md#independent-periodic-key-exclusion) | At one common period, require a scale per body that puts every phase group into an arc of at most 30 consecutive ranks. Include groups with three entries and verify by literal arc-start enumeration. About 30–45 minutes. | **GATHERED.** [Scope](gather/GATHER_2152.md#ideas) |
 | 2152 / 1 · I2152-3 | A glyph's fixed inverse difference constrains which ranks can occur on complete paths through a body. [Matching and path design](PLAINTEXT_DIFFERENCE_MATCHING_PATHS.md#conditional-wholebody-paths-can-reject-a-shared-inverse-value) | For each conditioned glyph, keep the ranks that occur on complete paths under some candidate inverse difference. Intersect these position domains across glyphs and compare the added pruning on exhaustive tiny controls and planted messages. About 1–2 hours. | **GATHERED.** [Scope](gather/GATHER_2152.md#ideas) |
+
+# Step 2170 · Tier 1 gathering checkpoint
+
+The early public build files define a radioactive form of gold and refer internally to a Sampo. The gold's displayed names differ across languages. Early release notes describe enemies shooting eggs and creatures hatching from eggs. A later update describes a daily mode with an offline option, but does not announce a leaderboard. This preliminary reading did not establish the sheet's date, its intended bird, or the source of its English fragment.
+
+| Step / tier | Approach | Result |
+| --- | --- | --- |
+| 2170 / 1 | Trace the museum lore sheet through dated public builds and release notes. | INCOMPLETE: 7 preliminary source bodies, 4 information items, 0 ideas; no readable Eye text. [Checkpoint](gather/GATHER_2170.md). |
