@@ -1,0 +1,396 @@
+{
+  "archive": {
+    "bytes": 23617,
+    "path": "results/sharedspace_2118_20261130/generated/ss2118-v1.pyz",
+    "sha256": "f55609c38d54e60de5e6d760852fc5af940b148bc2d8a7ee3659cf3b297bbffc"
+  },
+  "awake_s": 404.577,
+  "backend": {
+    "bytes": 5172976,
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+    "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+  },
+  "build_id": "ss2118-v1",
+  "clocks": 30,
+  "cpu_seconds": 300,
+  "external_input_reads": 0,
+  "geometry": {
+    "bytes": 25680,
+    "path": "results/windowmove_2068_20261129/GEOMETRY.json",
+    "sha256": "e979ba2a6e6e2b87e59e3fe61c4eda8753d0353b46be403e9b39702f2de0ecc0"
+  },
+  "known": {
+    "bytes": 49340,
+    "path": "results/sharedmove_2112_20261130/generated/known.json",
+    "sha256": "218cc1e873002b0eadd3152754648daf6344adbaa82a659f0df0c7e1a647d35a"
+  },
+  "n": 83,
+  "old_build": {
+    "bytes": 2317,
+    "path": "results/sharedmove_2112_20261130/BUILD.json",
+    "sha256": "980c4d34ece00aeff20a8c13feeb97879d98a94373a1b2b8485389ac308b0f19"
+  },
+  "old_opened_audit": {
+    "bytes": 2605,
+    "path": "results/sharedmove_2112_20261130/OPENED_AUDIT.json",
+    "sha256": "3f1dd9ff934bdbe3963965e80569b428cc5c3cbf3c3a8cc9af8fd5c77a1bc9c2"
+  },
+  "old_panel_index": {
+    "bytes": 9091,
+    "path": "results/p34gate_2109_20261130/STAGE2_INPUTS.json",
+    "sha256": "2d823b681e03efbdd41b365ad1b55508b82e840e8349f9ec8d9d974a7f4e36f0"
+  },
+  "old_protocol": {
+    "bytes": 10303,
+    "path": "results/p34gate_2109_20261130/PROTOCOL.json",
+    "sha256": "58e566eeed465443899066118ef827729a9b06b96a50b347f87115d210122036"
+  },
+  "old_toys": {
+    "bytes": 7584,
+    "path": "results/sharedmove_2112_20261130/TOYS.json",
+    "sha256": "ade2b613c3c6044f011361e7f4332c441056998cd9137d3caf3be528c16fed29"
+  },
+  "order_trace_cpu_s": [
+    1,
+    5,
+    15,
+    30,
+    60,
+    120,
+    180,
+    300
+  ],
+  "prior_rule": "Preorder tree DFS, select space first if its word-length weight exceeds the surviving longer weights. Ties choose a letter.",
+  "prior_weights": [
+    6,
+    12,
+    19,
+    19,
+    15,
+    11,
+    7,
+    5,
+    3,
+    2,
+    1,
+    1
+  ],
+  "pysat": "1.9.dev17",
+  "python": "3.12.15",
+  "readers": 27,
+  "remaining_awake_s": 10395.423,
+  "sizes": [
+    8,
+    16
+  ],
+  "slices_cpu_s": [
+    1,
+    4,
+    16,
+    64,
+    300
+  ],
+  "sources": [
+    {
+      "bytes": 15467,
+      "path": "scripts/ss2118_run.py",
+      "sha256": "df351df76f9ee00a90bf5f0eee826cd3f9e64521314a741276dbfbade28c4981"
+    },
+    {
+      "bytes": 5952,
+      "path": "scripts/ss2118_audit.py",
+      "sha256": "62c2ee0e0cdc1c11ee6f73f4ca5e6892e50fcc06cf0fb57504a304628dfacb00"
+    },
+    {
+      "bytes": 4930,
+      "path": "scripts/ss2118_fresh.py",
+      "sha256": "78b3bca6ceb263e10f307f284664c421f53d6d8a6c87974c15c5797c8a37a780"
+    },
+    {
+      "bytes": 7414,
+      "path": "scripts/ss2118_search.py",
+      "sha256": "fd21f496d7a03996f73883a2887e1b041a901940c4e8c115d13b0fdd93df3a49"
+    },
+    {
+      "bytes": 6316,
+      "path": "scripts/ss2118_spaces.py",
+      "sha256": "b4f19ac138b7dd5d404845bc011b5d8cc001c0a7ccc8ba70a39c4dbde961de3e"
+    },
+    {
+      "bytes": 5187,
+      "path": "scripts/ss2118_model.py",
+      "sha256": "7a45f51b842ced46bb877305f45ab34081b8c9fea71936c8436f1379488cd2bc"
+    },
+    {
+      "bytes": 10056,
+      "path": "scripts/sc2112_model.py",
+      "sha256": "523e212b17b1050bb04f43b72facb3b7a5cfb604ee49df8f0359dd386855133a"
+    },
+    {
+      "bytes": 6556,
+      "path": "scripts/sc2112_search.py",
+      "sha256": "85bb2df50839f240cc2a1abee501ef388860e1091dc2bafd81f5cd07c6c28877"
+    },
+    {
+      "bytes": 5278,
+      "path": "scripts/sc2112_toys.py",
+      "sha256": "98f3f4aa4e876de6b9a8745d33e7ccee32c14963d256d059f2c1ec302a4407b8"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 12829,
+      "path": "scripts/cp2106_model.py",
+      "sha256": "9a49fe4a1d54acc8aa7d4a13af431f1907047c7790bfe4c63551af8bfeb45161"
+    },
+    {
+      "bytes": 8826,
+      "path": "scripts/bf2107_search.py",
+      "sha256": "210404cfdea63f6d12674a69cfdd1ee95763d8c00078823bbdd1a66aefdb9fb6"
+    },
+    {
+      "bytes": 4715,
+      "path": "scripts/bf2107_runtime.py",
+      "sha256": "4503fcbbb5f62c72ceed52d0aeb7176b04085078b192d690f3b21a756f887854"
+    },
+    {
+      "bytes": 11211,
+      "path": "scripts/cd1917_intake.py",
+      "sha256": "35e291f90456a2b6ce81032c4b817e1ac089e4bb19d85227b651a6b36330c2ec"
+    },
+    {
+      "bytes": 24992,
+      "path": "scripts/cd2089_run.py",
+      "sha256": "1b410b9a59cc9a942e7d2d76e9ce4cf38aad868fc8dad934d52d320c565f5daf"
+    },
+    {
+      "bytes": 12099,
+      "path": "scripts/wc2048_sheets.py",
+      "sha256": "546c97dc2a416ba4ac7fd7f1d5492497440a2535212f657ced66f37656d93b0e"
+    },
+    {
+      "bytes": 9945,
+      "path": "scripts/wl2011_cases.py",
+      "sha256": "665b06194191bc0c4b87c6aaf1d7e2c9694e731d86b08840cf61369216bfc29f"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 19336,
+      "path": "scripts/pg2109_consistency.py",
+      "sha256": "603d529650996ad84391d4b1b5f1470625016255cecfd9b02a6945e0a573faca"
+    },
+    {
+      "bytes": 11904,
+      "path": "scripts/pg2109_gate.py",
+      "sha256": "d0715609740445144cbaed300f8b1f39993b67826dd55596f61669d6faa997da"
+    }
+  ],
+  "stage1": {
+    "all_plants_need_witness": true,
+    "all_shuffles_need_exhaustion": true,
+    "labels": [
+      "P01",
+      "P01-shuffle",
+      "P02",
+      "P02-shuffle"
+    ]
+  },
+  "stage2": {
+    "books": {
+      "107": {
+        "catalogue": "https://www.gutenberg.org/ebooks/107",
+        "file": {
+          "bytes": 810679,
+          "path": "results/p34gate_2109_20261130/generated/books/pg107.txt",
+          "sha256": "155f617e301b7e6561eda781d550513bb13066e3b33e22c95f6a75efb8041043"
+        },
+        "id": 107,
+        "language": "EN",
+        "lex_limit": 12,
+        "title": "Far from the Madding Crowd",
+        "url": "https://mirrors.xmission.com/gutenberg/1/0/107/107-0.txt"
+      },
+      "48958": {
+        "catalogue": "https://www.gutenberg.org/ebooks/48958",
+        "file": {
+          "bytes": 117655,
+          "path": "results/p34gate_2109_20261130/generated/books/pg48958.txt",
+          "sha256": "fe0bd813a8db3c6f7d1cb7e6a41f556caa558fb1ff95a9f06df15c772d525ca8"
+        },
+        "id": 48958,
+        "language": "FI",
+        "lex_limit": 12,
+        "title": "Mestari Nyke",
+        "url": "https://mirrors.xmission.com/gutenberg/4/8/9/5/48958/48958-0.txt"
+      },
+      "78081": {
+        "catalogue": "https://www.gutenberg.org/ebooks/78081",
+        "file": {
+          "bytes": 189043,
+          "path": "results/p34gate_2109_20261130/generated/books/pg78081.txt",
+          "sha256": "24f718a96623d91822b30f2c261c9262a81ab7d4b431478d0b2cfac9853f7e0b"
+        },
+        "id": 78081,
+        "language": "FI",
+        "lex_limit": 12,
+        "title": "Huligaani",
+        "url": "https://mirrors.xmission.com/gutenberg/7/8/0/8/78081/78081-0.txt"
+      },
+      "883": {
+        "catalogue": "https://www.gutenberg.org/ebooks/883",
+        "file": {
+          "bytes": 1904511,
+          "path": "results/p34gate_2109_20261130/generated/books/pg883.txt",
+          "sha256": "c28bfdf3d9a98ebec8aba8fc0dcc73eaf7de831e65ace472b2068c6e82857b64"
+        },
+        "id": 883,
+        "language": "EN",
+        "lex_limit": 12,
+        "title": "Our Mutual Friend",
+        "url": "https://mirrors.xmission.com/gutenberg/8/8/883/883-0.txt"
+      }
+    },
+    "max_shuffle_witnesses": 2,
+    "max_source_draws_per_sheet": 64,
+    "min_plant_witnesses": 8,
+    "plants": [
+      {
+        "book": 107,
+        "label": "F01",
+        "language": "EN",
+        "shuffle_seed": 7644020582820127321,
+        "size": 8
+      },
+      {
+        "book": 48958,
+        "label": "F02",
+        "language": "FI",
+        "shuffle_seed": 10925054515543172224,
+        "size": 9
+      },
+      {
+        "book": 883,
+        "label": "F03",
+        "language": "EN",
+        "shuffle_seed": 590153758758963726,
+        "size": 10
+      },
+      {
+        "book": 78081,
+        "label": "F04",
+        "language": "FI",
+        "shuffle_seed": 17202724522029510756,
+        "size": 11
+      },
+      {
+        "book": 107,
+        "label": "F05",
+        "language": "EN",
+        "shuffle_seed": 4568938775284543262,
+        "size": 12
+      },
+      {
+        "book": 48958,
+        "label": "F06",
+        "language": "FI",
+        "shuffle_seed": 15397986972937513807,
+        "size": 13
+      },
+      {
+        "book": 883,
+        "label": "F07",
+        "language": "EN",
+        "shuffle_seed": 13791513427117737926,
+        "size": 14
+      },
+      {
+        "book": 78081,
+        "label": "F08",
+        "language": "FI",
+        "shuffle_seed": 16792761064315757087,
+        "size": 15
+      },
+      {
+        "book": 107,
+        "label": "F09",
+        "language": "EN",
+        "shuffle_seed": 4812590257581141583,
+        "size": 16
+      },
+      {
+        "book": 48958,
+        "label": "F10",
+        "language": "FI",
+        "shuffle_seed": 6356386927534095239,
+        "size": 16
+      }
+    ],
+    "root_seed": "step2118/ss2118-v1/20261130",
+    "shuffle_sweeps": 32
+  },
+  "stage3": {
+    "eye": {
+      "access": "One read of the pinned public file only after the durable Stage 2 pass.",
+      "companion": "Keep first glyph at clock 0, evaluate values[:30], add 1 to every fork",
+      "fitted_parameters": 0,
+      "input_pin": {
+        "bytes": 834847,
+        "path": "data/derived/messages.json",
+        "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+      },
+      "new_prediction": "Whether an untouched 30-clock Eye opening has any witness in the fixed word class under bf2107-v1, relative to matched column shuffles.",
+      "order": [
+        "east1",
+        "west1",
+        "east2",
+        "west2",
+        "east3",
+        "west3",
+        "east4",
+        "west4",
+        "east5"
+      ],
+      "previously_known": "All-nine published opening equality tree, lengths, copied-window coordinates, and absence of adjacent doubles in stripped bodies. Archive ciphertext pin.",
+      "primary": "Stripped first glyph, evaluate values[1:31]"
+    },
+    "framing": "values[1:31] per published body",
+    "prior_eye_evidence": "Published order, framing, opening tree, lengths, zero doubles and file pin.",
+    "shuffle_seeds": [
+      15317572876725890260,
+      15919576120413803693,
+      13008511824366620844,
+      10962379801955263226,
+      1154083498262452664,
+      13692578354294169168,
+      5593200580103212059,
+      10508515718259331286,
+      17118451355895719094,
+      12541053947430786236,
+      883392676542813298,
+      7663215485320399644,
+      8454174554362611857,
+      6098589657331459311,
+      1590984601855874254,
+      15196640907864064870,
+      3669364892271262378,
+      1070646561961517671,
+      1547985174174826439,
+      9655951782427424014
+    ],
+    "unexamined": "Fixed-space shared Separator consistency under this decision budget."
+  },
+  "status": "FROZEN_BEFORE_SOLVING_OR_DRAWING",
+  "utc": "2026-11-30T05:35:14.579+00:00",
+  "word_class": [
+    12,
+    3
+  ],
+  "workers": 1
+}
