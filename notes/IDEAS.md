@@ -1,3 +1,35 @@
+<!-- Step 2173 daily entry -->
+
+## Daily summary on November 30, 2026 UTC for step 2173
+
+We started reading the makers’ post-release descriptions of changes to game writing.
+One hotfix reports a corrupted translation file that could crash the game when certain text appeared.
+The Epilogue 2 notes say that tablet and book text did not display correctly in every language.
+Neither change is attributed to the Eye Messages, and the required reading period remains incomplete.
+No readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2173 / 1 | Read release notes and maker posts about hidden writing and its presentation. | Continue the named sources and record at least 120 minutes of actual reading. | **INCOMPLETE CHECKPOINT.** Ten bodies, two information items, no ideas; 30 seconds conservatively timed. [Report](gather/GATHER_2173.md) |
+
+<!-- End step 2173 daily entry -->
+
+<!-- Folded pending step2167_IDEAS_ROWS -->
+
+# Step 2167 · Lane 3 gathering handoff
+
+The pass read older practice studies and public replies about edited copies, documenting when the authors assumed shared text and when they measured only matching glyphs. It records 46 sources, nine information items and one deferred test idea, and no readable Eye text appeared.
+
+| Tier | Scope | Status | Evidence |
+| --- | --- | --- | --- |
+| 1 · Gathering · 2167 local | Older copy, edit and restart reports and their named successors | GATHERED · source credits only | 34 local bodies. Two-fork geometry 27/65,536, required address mask 0/27 on each declared variant. Joint census 0/9,652 proposals and 0/4,096 attributions unrun. The donor-context theorem was completed by 801. [Local audit](../results/gather_2167_20261130/LOCAL_READING.md) |
+| 1 · Gathering · 2167 community | Adjacent July, October and February public replies, linked methods and capture provenance | GATHERED · documented qualifications | Twelve new public bodies, with the older silmä export retaining its prior credit. Nine new information items and one deferred test idea. [Sources and information](gather/GATHER_2167.md) |
+| 1 · I2167-1 | Exchanged four-letter fragments around the same bridge | DEFERRED · gathering only | Compare the exact published pattern against same-order repetition and second-fork donor pairs reassigned within book and edit shape. Hold key and surrounding text fixed. About 45–75 minutes. [Idea row](gather/GATHER_2167.md#ideas) |
+
+NEXT: Trace the November 22 practice generator through public community mirrors to see whether it preserves the settings behind both two-fork demonstrations.
+
+<!-- End folded pending step2167_IDEAS_ROWS -->
+
 <!-- Step 2172 daily entry -->
 
 ## Daily summary on November 30, 2026 UTC for step 2172
