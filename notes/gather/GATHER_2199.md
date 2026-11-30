@@ -25,7 +25,7 @@ Lane 1, Tier 1. **Working checkpoint: the required 120 minutes of active reading
 | S2199-11 | Asiasanasto, [sammas](https://asiasanasto.fi/sana/sammas) entry, etymology section credited to *Suomen etymologinen sanakirja*, Kotus, explicitly marked as modified; [kirjokansi](https://asiasanasto.fi/sana/kirjokansi) meaning section. These are third-party presentations, not the inaccessible original Kotus entry. |
 | S2199-12 | CSC Sanat, [etymological data for *sambas*](https://sanat.csc.fi/wiki/Etymologiadata:imsm:sambas), the section explicitly labeled “SSA:n sana-artikkeli” and its subsequent table of competing etymologies. This reproduces the *Suomen sanojen alkuperä* entry; direct Kotus delivery remains inaccessible. |
 | S2199-13 | E. N. Setälä, [“Mikä on Sampo?”](https://www.salakirjat.net/files/mika_on_sampo.html), *Virittäjä* 1897, main argument and reported 1817 oral account, as transcribed by Salakirjat. Historical interpretation, not a current consensus. |
-| S2199-14 | Uno Harva, [*Sammon ryöstö*](https://asiasanasto.fi/kirjat/2190-harva-uno-sammon-ryosto), 1943, chapters “Sampo ja kirjokansi kosintarunon ansiotyönä”, “Sammon takominen ja taivaan taonta” and “Sampo ja kirjokansi ryöstörunossa”, public Projekti Lönnrot transcription. |
+| S2199-14 | Uno Harva, [*Sammon ryöstö*](https://asiasanasto.fi/kirjat/2190-harva-uno-sammon-ryosto), 1943, chapters “Sampo ja kirjokansi kosintarunon ansiotyönä”, “Sammon takominen ja taivaan taonta” “Sampo ja kirjokansi ryöstörunossa”, “Sampo kansanmiesten ja oppineiden tulkitsemana”, and “Sammon lopullinen kohtalo”, public Projekti Lönnrot transcription. |
 
 ## Information
 
@@ -51,6 +51,8 @@ Lane 1, Tier 1. **Working checkpoint: the required 120 minutes of active reading
 | F2199-18 | S2199-13, 2026-11-30 UTC: “Lensipä Sammas pilveen.” | Setälä quotes an 1817 recorded prose variant in which Sammas flies into a cloud, and argues for an older flying-creature meaning. The quotation is mediated by his 1897 article; it does not identify a game feature, a sheet reference or the age of the underlying story. |
 | F2199-19 | S2199-14, 2026-11-30 UTC: “kirjokannen kirjaileminen” and “taivaan tähdittämistä”. | Harva argues that the poetic task of decorating the cover evokes setting stars in the sky, while acknowledging uncertainty about the relationship between the forging narratives. This is a 1943 interpretation of variants, not proof of a reference in the sheet. |
 | F2199-20 | S2199-14, 2026-11-30 UTC: “kirjokannen” and “kirjokannan”. | In one fragment Harva says the original form is uncertain, and discusses cover and post readings in their local textual contexts. This uncertainty belongs to his analysis of oral variants; it does not revise the owner’s sheet transcription. |
+| F2199-21 | S2199-14, 2026-11-30 UTC: “ei kuitenkaan todennäköisesti ole hyväksyttävä”. | Harva quotes Setälä’s 1921 reconsideration of his earlier flying-creature hypothesis. The earlier 1897 reading is therefore a dated position, not a timeless account of Setälä’s view; the 1921 source itself was not consulted. |
+| F2199-22 | S2199-14, 2026-11-30 UTC: “maa köyhä, meri pohatta”. | Harva quotes a recorded oral version where the Sampo ends in the sea and compares other outcomes. His argument about which account is oldest is a historical inference, while the 1849 epic’s fragments reach shore. Neither establishes the game sheet’s source. |
 
 ## Ideas
 
