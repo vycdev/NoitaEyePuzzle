@@ -42372,3 +42372,35 @@ No readable Eye text appeared, and the required two hours of reading remain unfi
 
 <!-- End step 2176 daily entry -->
 
+
+
+<!-- Folded step2191_IDEAS_ROWS.md in step 2197 -->
+# Step 2191 pending rows — continuation checkpoint
+
+The Dutch Blue Code account shows how assumed common transformations and related messages suggested repeatable structure, while familiar code groups and outside evidence later checked the result. A participant account also describes comparing recurring groups across two enciphered series, but its assumptions and external anchors do not establish an Eye layout.
+
+| Tier | Item | Status |
+| --- | --- | --- |
+| 1 | Historical layout evidence, source gathering | **INCOMPLETE CHECKPOINT.** [Report](gather/GATHER_2191.md). The 120-minute active-reading requirement remains unmet; 0 new ideas and no Eye test. This continuation updates the earlier step 2191 pending row. |
+
+
+
+<!-- Folded step2196_IDEAS_ROWS.md in step 2197 -->
+# Step 2196 pending rows — incomplete checkpoint
+
+No new puzzle idea is proposed; these are documentary wording comparisons, with no cipher test or recovered Eye text. The Tencent editor preserves a named English assumption while warning against treating “ciphertext” as established, and the 2023 Russian Cauldron relay is less qualified than an earlier attributed quotation; its direct parent is unverified.
+
+| Tier | Source and observation | Status |
+| --- | --- | --- |
+| 1 | [Step 2196](gather/GATHER_2196.md): source-language and translation comparisons in F2196-1–3. | Gathering only; no new Eye measurement or recovery credit. Reading minimum and route continuation incomplete. |
+
+
+
+## Daily summary on November 30, 2026 UTC for step 2197
+
+The makers described several ways to make puzzles understandable. An editor guide describes connecting actions to events and displaying text or pictures on scrolls. A later designer said he wants players to see the obstacles and be able to return to unsolved puzzles. An early sequel interview said the hardest puzzles were intended to be optional. This reading remains incomplete and no readable Eye text appeared.
+
+| Tier | Item | Status |
+| --- | --- | --- |
+| 1 | [Step 2197](gather/GATHER_2197.md): maker accounts and editor documentation. | INCOMPLETE checkpoint; four new bodies, seven information items, zero ideas; reading minimum unmet. No Eye test. |
+| 1 | [Step 2195 continuation](gather/GATHER_2195.md#accepted-interrupted-continuation--published-by-step-2197). | Accepted existing lane 3 receipts: one source, three additional information items, one clarification; no new idea. Prior incomplete status preserved. |
