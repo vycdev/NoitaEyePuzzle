@@ -1,0 +1,28 @@
+{
+  "awake_clock": 1546050.427624625,
+  "awake_s": 2847.278,
+  "changed_experiment_settings": [],
+  "free_disk_bytes": 87244800000,
+  "previous_freeze": {
+    "bytes": 31727,
+    "path": "results/branchcrib_2121_20261130/FREEZE_PRE_RECEIPT_FIX.json",
+    "sha256": "1ccc598d228185d5a1ee9861a70e3d791657f0b29d588284cfe31673807bc404"
+  },
+  "reason": "The checkpoint filename parameter shadowed the case label field after the engine had sealed both English results.",
+  "recovery": "Recover the outer receipts from the byte-pinned engine results without re-running either search.",
+  "sealed_engine_results": [
+    {
+      "bytes": 929,
+      "path": "results/branchcrib_2121_20261130/generated/runs/shared/EN1/result.json",
+      "sha256": "df1009b1427fd54b845f5ff0493b4925a8c8fb483ba575253659534c1d218a46"
+    },
+    {
+      "bytes": 898,
+      "path": "results/branchcrib_2121_20261130/generated/runs/shared/EN2/result.json",
+      "sha256": "72ae3a6341b072e0e1b77433ffbf5b378416d93dba5050008107584dd0498ac8"
+    }
+  ],
+  "status": "RECEIPT_WRITER_ONLY",
+  "timing": "Recover English timing from the frozen engine receipts. Controller overhead was not recorded.",
+  "utc": "2026-11-30T07:18:59.290+00:00"
+}
