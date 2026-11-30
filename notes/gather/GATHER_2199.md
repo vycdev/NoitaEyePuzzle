@@ -29,6 +29,7 @@ Lane 1, Tier 1. **Working checkpoint: the required 120 minutes of active reading
 | S2199-15 | SKS, [SKVR VII5 Metsäs. 10, digital TEI](https://aineistot.finlit.fi/exist/apps/skvr/api/document/main%2Fskvr07300100.xml), complete header, transcription, normalized text and note; catalogue identifies Gottlund, Säfsnäs, 1817 and Maja Hindricksdoter Turpoinen. The header records August 30, 1817. This is a digital edition, not the original manuscript. |
 | S2199-16 | SKS, [SKVR VII5 Metsäs. 10a, digital TEI](https://aineistot.finlit.fi/exist/apps/skvr/api/document/main%2Fskvr07300101.xml), complete header and transcription of Gottlund’s *De proverbiis fennicis*, p. 10, dated 1818; the header also records collection year 1817. The actual printed book was not inspected. |
 | S2199-17 | SKS, [SKVR I1 79, digital TEI](https://aineistot.finlit.fi/exist/apps/skvr/api/document/main%2Fskvr01100790.xml), header and complete verse text, recorded by A. J. Sjögren in Vuonninen in 1825 from Ontrei Malini, as identified by the edition. The separate normalized text and textual notes were not read. |
+| S2199-18 | SKS, [SKVR I1 54, digital TEI](https://aineistot.finlit.fi/exist/apps/skvr/api/document/main%2Fskvr01100540.xml), header and complete verse text, identifying Elias Lönnrot’s 1834 record of Arhippa Perttuńe at Latvajärvi. The separate normalized text and textual notes remain unread. |
 
 ## Information
 
@@ -61,6 +62,8 @@ Lane 1, Tier 1. **Working checkpoint: the required 120 minutes of active reading
 | F2199-25 | S2199-16, 2026-11-30 UTC: “Lensipä Sammas pilwee.” | The digital edition transcribes the 1818 printed account and retains the flying Sammas passage. The collection date and later printed-publication date are distinct; the words do not connect this particular text to the Noita sheet. |
 | F2199-26 | S2199-17, 2026-11-30 UTC, lines 105–106: “Saatatko sampoa takuo, / Kirjokantta kirjotella”. | This 1825 recorded song already uses the paired forging and cover expressions; selected later lines include the ox ploughing the roots. It precedes the 1849 compilation but does not establish that the sheet writer or game used this record. |
 | F2199-27 | S2199-17, 2026-11-30 UTC, after line 322: “sänkte sedan samppon i sjön”. | The Swedish prose note says Pohjan akka sank the Sampo in the lake or sea, making it richer. The note belongs to this 1825 recorded song, and the 1849 epic has a different account of the fragments. |
+| F2199-28 | S2199-18, 2026-11-30 UTC, lines 165–167: “jauho uusi sampo” and “Jauho purnon puhtehessa”. | This 1834 record describes the Sampo grinding after its making, alongside *kirjokansi*. It predates the 1849 compilation but is not a maker statement or evidence that these exact lines were used in Noita. |
+| F2199-29 | S2199-18, 2026-11-30 UTC, line 387: “Sillon sampuo murotti”. | In this 1834 record Väinämöinen takes a sword and breaks the Sampo; pieces reach shore and Pohjon akka takes its lid. The 1849 epic instead has Louhi knock it into the sea during their struggle. This is a distinction between the two recorded texts, not a game-source claim. |
 
 ## Ideas
 
