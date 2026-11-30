@@ -1,0 +1,201 @@
+{
+  "builds": [
+    {
+      "bytes": 998600,
+      "path": "results/w4proof_2110_20261130/generated/build/cadical-rel-2.1.3/build/cadical",
+      "sha256": "962e0932af595c585fd5a4a17a694c6e3af36b9049359e3345c9c08e1dc655fc"
+    },
+    {
+      "bytes": 122008,
+      "path": "results/w4proof_2110_20261130/generated/build/lrat-trim",
+      "sha256": "d85ac341c4cf359f0381375fbedf98e15eebe5653e3714db1e31b50714cc056c"
+    },
+    {
+      "bytes": 731545,
+      "path": "results/w4proof_2110_20261130/generated/build/cadical-rel-2.1.3.tar.gz",
+      "sha256": "abfe890aa4ccda7b8449c7ad41acb113cfb8e7e8fbf5e49369075f9b00d70465"
+    },
+    {
+      "bytes": 78118,
+      "path": "results/w4proof_2110_20261130/generated/build/lrat-trim.c",
+      "sha256": "44d2f7064a42d86d07e881829587df31bd7df5d35fc1bf5ac439aebcdbfde30a"
+    }
+  ],
+  "checker_options": [
+    "--forward"
+  ],
+  "crib_cells_per_body": 30,
+  "elapsed_awake_s": 380.156,
+  "engine": "wp2110-v1",
+  "gate": {
+    "control_draw": "Fresh W4, glyph shuffle and tree-preserving shuffle.",
+    "grade": "Owner 98% plus legal ciphertext equivalence on at least 3/4 plants. Every control size must be proved keyless. Seal outputs before revealing.",
+    "plant_draw": "Four fresh public-book plants, two English and two Finnish. Independent uniform sizes 8\u201316 kept opaque.",
+    "portfolio_backend": {
+      "bytes": 5172976,
+      "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pysolvers.cpython-312-darwin.so",
+      "sha256": "fc2aa4067deb4acae5143c8d0bf255825fc8bf27242d36a664124441da95f3c5"
+    },
+    "portfolio_cap_cpu_s": 2400,
+    "portfolio_plan": {
+      "bytes": 1811,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/sizefreecrib_2097_20261129/PORTFOLIO_PLAN.json",
+      "sha256": "ea6405bd858c8bb6b6efe40374fd34e817b5f913e3a70e9a4c809e1df469d583"
+    },
+    "proof_cap_ceiling_cpu_s": 7200,
+    "proof_margin_multiplier": 1.25,
+    "rule": "Only seal after all nine W4 sizes and all nine tree sizes check in the successor and ceil(1.25 * new W4 total CPU s) <= 7200. Use this proof budget alongside the existing 2400 CPU s reader cap.",
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  },
+  "input_pins": {
+    "D1": {
+      "bytes": 12974,
+      "path": "results/w4proof_2110_20261130/generated/inputs/D1.json",
+      "sha256": "d4ea3f96f69f50525420cd23ca6757a9a78b5dff9c1b46834dc65fb9b69467c5"
+    },
+    "D2": {
+      "bytes": 13000,
+      "path": "results/w4proof_2110_20261130/generated/inputs/D2.json",
+      "sha256": "454daa1bc254defabd6a57ca3fd3f18509b30795be2782545a3d5c946f5fcc96"
+    },
+    "D3": {
+      "bytes": 13013,
+      "path": "results/w4proof_2110_20261130/generated/inputs/D3.json",
+      "sha256": "72a0b009f8618b558f30ec5212bd59e7c8668d27f8b6cac3328da7aa99f6bc9b"
+    },
+    "D4": {
+      "bytes": 12987,
+      "path": "results/w4proof_2110_20261130/generated/inputs/D4.json",
+      "sha256": "5a0540b8d34f247d104b90785a81919d5d67911ccf49e7e04a37a5c1d9fe37b2"
+    },
+    "EN1": {
+      "bytes": 13039,
+      "path": "results/w4proof_2110_20261130/generated/inputs/EN1.json",
+      "sha256": "2f5347047b42a0cfa2a49fb4424dbdb7fadad8e8be466d7c5c3fb83465bcb29e"
+    },
+    "EN2": {
+      "bytes": 13017,
+      "path": "results/w4proof_2110_20261130/generated/inputs/EN2.json",
+      "sha256": "49db3a8adb83b93cb54fbb98a51840d817c773536cbc395eb300fe5136b76d34"
+    },
+    "FI1": {
+      "bytes": 12967,
+      "path": "results/w4proof_2110_20261130/generated/inputs/FI1.json",
+      "sha256": "8a089f182371c8f40042a6c9df0d07e41e533dec5756df878c9fa80cf857bb02"
+    },
+    "FI2": {
+      "bytes": 13005,
+      "path": "results/w4proof_2110_20261130/generated/inputs/FI2.json",
+      "sha256": "c1dfe24339980250613e9269a03d8d73ff233be836cc594f001e559f8aafc04f"
+    },
+    "W4": {
+      "bytes": 13061,
+      "path": "results/w4proof_2110_20261130/generated/inputs/W4.json",
+      "sha256": "90aafd56607a58fc8d1df65cfdae9036367b02535218cda81bcee6ffdbeddf49"
+    },
+    "tree-shuffle": {
+      "bytes": 12967,
+      "path": "results/w4proof_2110_20261130/generated/inputs/tree-shuffle.json",
+      "sha256": "148351f61c8c83177e47b7c61105cc216970b94bf0b50f6f550fd544b6ed8e33"
+    }
+  },
+  "max_cpu_per_size": 3000,
+  "open_followup": "Do not seal P37. Report the size curve and cap phase.",
+  "schedule": "Before each large size, let it use at most 3,000 CPU s, and at most its equal share of Stage 1 time remaining after reserving 500 s for the small W4 widths and 400 s for the tree. If a large size is still open, carry forward the historical checked small-width results and use the new proofs only for sizes measured again.",
+  "solver_options": [
+    "--lrat",
+    "--binary",
+    "--seed=0"
+  ],
+  "sources": [
+    {
+      "bytes": 5709,
+      "path": "scripts/wp2110_base.py",
+      "sha256": "f88ebfde047425d72cfe40bfb38bf90edca5ac66ef894ce203581e954c57f81f"
+    },
+    {
+      "bytes": 3133,
+      "path": "scripts/wp2110_model.py",
+      "sha256": "5b07dba5a8fd08f1957a9d0e387608af7435e412e16e625f9887f5c3126ce940"
+    },
+    {
+      "bytes": 6752,
+      "path": "scripts/wp2110_engine.py",
+      "sha256": "7d71adb2dc41a933f600328d5394559ffb8861474975dc35c05828686049b177"
+    },
+    {
+      "bytes": 10833,
+      "path": "scripts/wp2110_run.py",
+      "sha256": "5a3dee08747678832544828068ad33ad2e2aae2e28037ac6b7f6bec7a3dc450a"
+    },
+    {
+      "bytes": 11496,
+      "path": "scripts/cp2106_engine.py",
+      "sha256": "1b857ffc687e20f09a3a423c8db2313970303c076b0c53c297ea4352bcbbc8cb"
+    },
+    {
+      "bytes": 12829,
+      "path": "scripts/cp2106_model.py",
+      "sha256": "9a49fe4a1d54acc8aa7d4a13af431f1907047c7790bfe4c63551af8bfeb45161"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    }
+  ],
+  "stage1_awake_cap_s": 9000,
+  "status": "FROZEN_BEFORE_STAGE1",
+  "tree_order": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "truth_cap_cpu_s": 300,
+  "truth_method": "Bind the opened, independently replayed full legal key in the unchanged search formula and require SAT with legal full replay. Binding is used only for the eight truth-extension calls and the fresh round trip.",
+  "truth_order": [
+    "EN1",
+    "FI1",
+    "EN2",
+    "FI2",
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "upstream": {
+    "CaDiCaL": "rel-2.1.3",
+    "LRAT-Trim": "80f22c5 (rel-0.2.0)"
+  },
+  "utc": "2026-11-30T02:09:07.157+00:00",
+  "verdict": "KEYLESS requires an independent checked LRAT, WITNESS requires a legal key physically replaying the full sheet, OPEN records the stopping phase.",
+  "w4_order": [
+    13,
+    14,
+    15,
+    16,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "witness_followup": "Smallest W4 witness size only, at 40 then 50 cells from the same opened W4 source, 30 minutes total. Inspect only saved opening-tree geometry.",
+  "workers": 1
+}
