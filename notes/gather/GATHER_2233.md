@@ -4,7 +4,7 @@ Sources **70 new** in 78 table rows (eight rows are re-reads without second cred
 -31, -62, -63, -67, -68) · information items **41 numbered** (plus the first sitting's three † extras: 44 distinct,
 nineteen beyond the 25 guide, each reason stated) · ideas **12** · 15 practice instances tabulated ·
 3 papers read · step 2231's sitting confirmed already committed. A third and closing sitting (2026-12-01
-22:53–23:0xZ, stamps in the span section) added six bodies the earlier sittings had only listed — the
+22:53:15–22:58:13Z, stamps in the span section) added six bodies the earlier sittings had only listed — the
 July 2026 geometry-construction session, four journal entries on K estimation, permutation structure and
 cipher variants, and the pipeline's own executed scan record — for S2233-73..78, F2233-36..41 and
 I2233-10..12. The continuation of 2026-12-01
@@ -931,7 +931,7 @@ six small bodies, all of them already identified by name in the earlier sittings
 lists, and none of them re-read.
 
 **Whole step:** wall-clock span 21:06:54Z to the closeout commit at **22:52:39Z** for the first two
-sittings (**about 106 minutes**), and then to this sitting's closeout (**about 112 minutes** in total);
+sittings (**about 106 minutes**), and then to this sitting's closeout commit at 22:58:13Z (**about 111 minutes** in total);
 measured body-reading windows 38 + 40 + 4 = **82 minutes**. The whole-step span is just past the
 continuation's 110-minute mark and the reading windows are still below the 120-minute *reading* floor;
 both shortfalls are recorded rather than hidden. The cause is coverage, not haste: the

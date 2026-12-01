@@ -271,7 +271,7 @@ published messages, which this step forbids), the `.pyc` bodies, and the remaini
 | pre-edit closing clock | 22:57:13Z |
 | note, receipts and pending rows edited | 22:57Z–23:0xZ; the commit's own timestamp is the final stamp |
 
-Whole step after this sitting: 21:06:54Z to this closeout commit ≈ 112 minutes wall clock; measured
+Whole step after this sitting: 21:06:54Z to this closeout commit at 22:58:13Z ≈ 111 minutes wall clock; measured
 body-reading windows 38 + 40 + 4 = 82 minutes. Still below the 120-minute reading floor; recorded in the
 note. Scratch (`generated/gather2233f/`: two 30 MB archives and the 2.7 KB doc) deleted after these
 hashes were written.
