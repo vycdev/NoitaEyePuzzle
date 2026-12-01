@@ -14,8 +14,13 @@ total-variation distance of about 0.10 but not 0.05), while the no-double proper
 binomial count that this sample size does resolve; and every published bound for a repeat window
 is a per-test bound, so the eighteen windows cannot keep their nominal significance without a
 correction of at least the number of alignments scanned (the trial-factor result, the 0.01-to-0.27
-selective-inference example, and false-discovery control at (m0/m)α or α(1+log m) with a 2026
-counterexample). Nothing readable appeared and nothing was measured.
+selective-inference example, false-discovery control at (m0/m)α or α(1+log m) with a 2026
+counterexample, and the alignment E-value that grows linearly with the search space). A second
+sitting on 2026-12-01 added five information items to the same note — Minitab's 10,000-replicate
+simulation putting the validity floor near 1.25–2.5 expected counts at α = 0.05, Kulldorff's
+100,000-null calibration of a maximised-window statistic, the only published power treatment of the
+NIST runs test (n = 100 and 6,724 at α = 0.01), Baignères' d ≈ 10.8 for a 5% decision error, and the
+Karlin–Altschul E-value — and nothing readable appeared and nothing was measured.
 
 | Idea | Hypothesis (Tier 1) | Prediction for the published structure | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -25,3 +30,4 @@ counterexample). Nothing readable appeared and nothing was measured.
 | I2234-4 | Body-to-body histogram differences are below the resolvable scale. | With ~114 symbols per body and 83 cells the expected count per cell is ~1.4, below Cochran's 5, so a per-body χ² is invalid; a high-confidence closeness test at TV 0.3 should find no pair separated. | 1 h | unrun |
 | I2234-5 | The no-double constraint is informationally cheap. | The per-glyph KL divergence between the best no-double model and the unconstrained flat model should fall below the ≈ 0.003-nat floor set by Stein's lemma, so 1,027 glyphs cannot distinguish them even in principle. | 1 h | unrun |
 | I2234-6 | A pre-registered window scan would report fewer discoveries than the post-hoc one. | Freezing the statistic, the alignment field, the correction and the threshold before scanning should yield a discovery count at the null-shuffle rate; anything above it would be the first selection-corrected repeat evidence. | 2 h | unrun |
+| I2234-7 | Treating the eighteen windows as a scan statistic (the maximum over all body-pair offsets, null calibrated by shuffling) is a better-defined object than eighteen separate p-values. | The statistic should be the single maximum over the alignment field, with its null taken from null shuffles (Kulldorff's route) and the multiplicity scaling linearly with the number of offsets scanned (E = Kmn e^{−λS}, p = 1 − e^{−E}). Prediction: the observed maximum will sit far inside the shuffle null, since the community's best construction reaches only 219 of 338 aligned equalities. | 3 h | unrun |

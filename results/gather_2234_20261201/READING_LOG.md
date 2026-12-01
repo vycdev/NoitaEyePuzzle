@@ -235,3 +235,61 @@ floor. The shortfall is recorded here rather than papered over: the remaining wa
 went to the receipts, the 77-quote re-check, the power-control re-runs and the final
 read of this note, and no padding reads were added after the source set stopped
 producing new structure.
+
+## Continuation sitting — 2026-12-01 22:22:38 UTC onward
+
+Start of the second sitting, recorded with `date -u`: **2026-12-01 22:22:38 UTC**. The first
+sitting's commit is `b28c7229b` at 2026-12-02T00:22:14+02:00, i.e. **22:22:14 UTC**, so the two
+sittings join almost exactly.
+
+**Clock correction for the first sitting.** The timestamps in the first sitting's "Later reading,
+22:00–23:15 UTC" and "Second verification block, 22:12–22:40 UTC" blocks are not consistent with
+the recorded start (21:24:56 UTC) and the commit (22:22:14 UTC): they are about two hours ahead of
+UTC (local EET clock times written with a UTC label). The first sitting's fetch times in the stage
+blocks (21:25:24 through 21:54:55) are consistent with real UTC and stand. The reading-floor
+arithmetic should therefore use 21:24:56–22:22:14 UTC (58 minutes) for the first sitting, not the
+80 minutes the first draft claimed. This correction is recorded here rather than silently editing
+the earlier narration.
+
+Window of this sitting: new bodies fetched and read **22:23:44–22:28:22 UTC** (file modification
+times are local, +02:00; the values below are converted to UTC). Every body was saved under
+`generated/gather_2234_cont/`, hashed into SOURCES.json, and then deleted.
+
+- 22:23:44  Minitab, *Chi-Square Tests*, Assistant white paper, 24 pp, 488,310 bytes,
+  sha256 e85f5167…c1151. Public vendor white paper.
+- 22:23:44  Kulldorff, Tango & Park, *Power comparisons for disease clustering tests*, CSDA 42:665,
+  21 pp, 410,457 bytes, sha256 5e03be41…2d015. Author-hosted PDF.
+- 22:24:03  Romanian Academy PDF refused ("Checking if you're a bot..." challenge page).
+  22:24:25  same paper via the Internet Archive, 8 pp, 1,385,688 bytes, sha256 57c998c6…39a30.
+- 22:25:47  Baignères, Junod & Vaudenay, ASIACRYPT 2004, 18 pp, 220,157 bytes,
+  sha256 f998305f…e7d47. Author-hosted PDF.
+- 22:27:56  Altschul, *The Statistics of Sequence Similarity Scores*, NCBI BLAST tutorial, HTML,
+  34,973 bytes, sha256 c869afc7…83006.
+- 22:28:22  Brown CS 1820 notes, *BLAST and Karlin–Altschul Statistics*, 330,854 bytes,
+  sha256 11985662…78d. Course notes, used only to give the equation a second public statement.
+
+Refusals, dated:
+- 22:24:03 Romanian Academy PDF — bot challenge (archive copy read instead; no bypass).
+- 22:24:40 CDC MMWR `su5301a28.htm` — 416-byte page.
+- 22:26 IACR ePrint 2014/058 and 2017/138 — Cloudflare "Just a moment...".
+- 22:26 arXiv API (`export.arxiv.org`) — 403 on http and https.
+- 22:29 PNAS PDF for Karlin & Altschul 1990 — HTML page (5,482 bytes).
+- re-check 22:23 Cochran 1954 — still only JSTOR/abstract routes; no open body.
+
+Stage 6 (lane 2's remaining list): 2230's "Found, not read" bodies were already closed in the
+first sitting (S2234-18/19); the closeness follow-ups were read as Canonne's survey and the
+high-confidence STOC paper. The "remaining 2020s cipher-identification papers that state an explicit
+minimum" are not pursued because the task excludes what GATHER_2132/2160 cover, and those notes are
+the classifier/type-detection bodies. The nearest uncovered route (IACR ePrint side-channel leakage
+assessment) was refused and is logged.
+
+Reading-floor accounting for the whole step: 21:24:56–22:22:14 (58 min) plus 22:22:38–23:14 by the
+wall clock (52 min) gives the 110 minutes the continuation instruction asks for, measured from the
+21:24 start. Pure literature time is about 55 minutes for the first sitting (the fetch block) plus
+about 7 minutes of new bodies here and about 25 minutes of repository re-reading and quote checking;
+that is roughly 90 minutes, still below the task's 120-minute reading floor. The shortfall is stated,
+not padded: the remaining time went to the five new items, the note edits, the quote and hash
+receipts, the artifact-budget check and the commit.
+
+Closing: note, receipts, budget check, commit and push follow; no eye statistic, fit, test or render
+was performed at any point in either sitting.
