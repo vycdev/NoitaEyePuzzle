@@ -53,3 +53,11 @@ Keyword counts (word tokens, case-insensitive):
 - `store.steampowered.com/news/app/881100?p=1` and `?p=3` both ship the same 50 event records
   (`rtime32_start_time` sets identical, spanning 2019-11-05 .. 2025-01-25); pagination is client-side.
 - Wayback availability API: no snapshot for either paged URL.
+
+## Counting method
+
+Counts are over word tokens (`[A-Za-z']+`, lower-cased), so `secret` (9) and `secrets` (5) are separate rows and
+`hidden` does not absorb `hiddenness`. A second independent pass over the raw HTML with tags replaced by newlines
+reproduced `hidden` 5, `hint` 1, `puzzle` 0, `leaderboard` 0, `encrypt` 0, `cipher` 0, `datamine` 0 and the word totals
+13,148 / 10,538 exactly; its `secret` row is 15 only because a substring match also counts `secrets`, which is why the
+token table above keeps them apart. `eye` is counted as a token, so `eyes` is not included anywhere.
