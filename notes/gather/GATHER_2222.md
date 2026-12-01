@@ -18,15 +18,15 @@ hidden puzzle, only three style flags and a licence "secret key". No readable Ey
 nothing was tested or fitted.
 
 Lane 1, Tier 1, gathering only. Start recorded with `date -u` at **2026-12-01 17:43:23 UTC**. Reading
-closed at about 18:25 UTC and writing at about 18:45; see
+closed at about 18:18 UTC and writing at about 18:30; see
 [CHECKPOINTS.md](../../results/gather_2222_20261201/CHECKPOINTS.md). The measured reading span is
-**about 40 minutes, below the task's 120-minute floor**; the shortfall is stated here rather than padded.
+**about 35 minutes, below the task's 120-minute floor**; the shortfall is stated here rather than padded.
 No Eye input beyond published text, no glyph work, no measurement, no fit, no cipher trial. The private
 Finnish fixture and every historical answer artifact were not read or searched.
 
 ## Sources
 
-Bodies were read on 2026-12-01 between 17:44 and 18:25 UTC. A page already credited by an earlier step is
+Bodies were read on 2026-12-01 between 17:44 and 18:18 UTC. A page already credited by an earlier step is
 marked ▲ and is not counted again in the Information table; the row records only what the new reading
 added. Near-duplicates count once.
 
@@ -174,10 +174,10 @@ returned no new image.
 Start 17:43:23 UTC. Stage 0 (two bookkeeping edits) 17:43–17:44. Stage 1 (CDX, sitemap, post captures,
 pagination and the 2019 root recovery) 17:44–18:05. Stage 2 (ESA guides, Fandom captures, Steam threads,
 LP Archive, Destructoid, Hempuli 2015 posts) 18:05–18:15. Stage 3 (Hempuli 2025 posts, Baba guides and
-design interviews, Crayon sources, Baba patch register) 18:15–18:22. Stage 4 (Noita lore, cutscene,
-Lake, Buried Eye, touring search) 18:22–18:25. Writing and receipts 18:25–18:45.
+design interviews, Crayon sources, Baba patch register) 18:15–18:17. Stage 4 (Noita lore, cutscene,
+Lake, Buried Eye, touring search) 18:17–18:18. Writing and receipts 18:18–18:30.
 
-**Measured reading time: about 40 minutes** (17:44–18:25), **below the 120-minute floor** and far below
+**Measured reading time: about 35 minutes** (17:44–18:18), **below the 120-minute floor** and far below
 the 180-minute cap. This is a real shortfall, not a claim of completeness. The archive and the relevant
 public ESA/Baba/Crayon record are small and were exhausted; the alternative was to reread bodies already
 counted or to idle, both of which would have been padding.
