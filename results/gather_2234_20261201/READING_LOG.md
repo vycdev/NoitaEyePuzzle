@@ -321,3 +321,59 @@ of re-reading and quote checking). The continuation instruction's 110-minute wal
 was therefore reached only in elapsed clock, not in reading minutes, because the reading set was
 exhausted at 22:50; the shortfall is recorded rather than padded with low-value reads. Stop at this
 point; commit and push follow.
+
+## Third sitting — 22:39–22:53 UTC (continuation 2)
+
+Re-entry: `date -u` 22:39:48; `git log -3` tip `c07ac701e`; `git status --porcelain` empty, so the
+second sitting's files were committed and nothing of another step's was in the tree. The note was
+re-read (sources, information, digest, judgement, "found not read", counts) before any new fetch, so
+no body was re-read.
+
+New bodies, in the order the task named them:
+- Phipson & Smyth 2010 (S2234-41), arXiv PDF, 204,425 bytes, fetched 22:40:32 UTC,
+  sha256 127e1c24…5649973, 12 pp, text layer 30,201 chars. Supplies F2234-35.
+- Ioannidis 2005 (S2234-42), PMC full text, 163,602 bytes, fetched 22:41:41 UTC,
+  sha256 630ed894…e535838, 40,476 chars after tag stripping. Supplies F2234-36.
+- NIST SP 800-90B §5 (S2234-22, re-fetched), 84 pp, fetched 22:43:14 UTC. A section read in neither
+  earlier sitting: §5.1 permutation testing (10,000 permutations, cutoffs at 5 and 9995, per-test
+  α = 0.001) and §5.2.1 the non-binary pair-independence χ² (expected ≥ 5 per bin, skip-2 pairs,
+  df = nbin − k). Supplies F2234-37.
+- Donoho & Jin 2004 (S2234-43), arXiv PDF, 255,896 bytes, fetched 22:47:41 UTC, 34 pp, text layer
+  65,012 chars: detection boundary ρ*(β), √(2 log log n) null critical value, Theorem 1.5 on
+  Fisher's method, Table 1's 10^6–10^10 sample sizes. Supplies F2234-38.
+- G*Power 3 manual (S2234-44), official PDF, 3,664,779 bytes, fetched 22:50:44 UTC, 85 pp. Read
+  because the task named "the G*Power manual's chi-square section"; its 31-procedure list contains
+  one χ² procedure (the one-sample variance test) and no goodness-of-fit procedure. Supplies the
+  scope finding F2234-39 and confirms S2234-4/S2234-20 as the correct substitutes.
+
+Refusals and dead ends (dated):
+- 22:42:04 — `satscan.org/papers/kulldorff_1997.pdf` served a 196-byte HTML error page; the SaTScan
+  user guide is behind a `register.pl` form, which was not filled. Kulldorff 1997 not read.
+- 22:41:10 — Europe PMC `fullTextXML` for Button et al. returned HTTP 500; the record reports
+  `inPMC: N`. A guessed PMC id resolved to an unrelated article and was discarded on its title
+  alone. Button et al. not read.
+- 22:47 — a guessed arXiv id (`math/0406347`) resolved to an unrelated conformal-mapping paper and
+  was discarded unread; the correct id was then used. One wasted fetch, recorded for honesty.
+- 22:49 — the DuckDuckGo HTML endpoint returned a page with no result links (no visible block page),
+  so no search route to a Cochran 1954 copy was available; that paper remains under "Found, not read".
+- 22:46, 22:50 — two guesses at a multiverse-analysis PDF (KU Leuven, ResearchGate) returned no PDF;
+  the body was dropped rather than pursued further.
+
+Verification: every phrase the third sitting quotes was checked against the extracted text with the
+same documented normaliser; 14/14 pass, and the earlier boundary miss ("is understated by about
+1/m") was corrected in the note to quote the body's own words. QUOTE_CHECK.json now carries 134
+checks, 98 live, with `third_sitting_final: 14/14`.
+
+Clock, whole step: start 21:24:56 UTC; first sitting to its commit at 22:22:14 (58 min);
+second sitting 22:22:38–22:38 (15 min); third sitting 22:39–22:56 (17 min); closeout to the commit.
+Total wall time about 91 minutes, essentially all of it reading, quote checking or writing the note.
+
+Two earlier projections are superseded by this line rather than edited: the second sitting wrote
+"22:22:38–23:14 by the wall clock (52 min) gives the 110 minutes", which was a forward projection
+made at 22:38, not elapsed time. The measured total is 91 minutes, so the task's 120-minute reading
+floor is short by about 30 minutes and the continuation's 110-minute wall marker (23:14) by about
+21 minutes. The shortfall is stated, not padded: every route the task named was attempted, the ones
+that refused are logged with times, and lane 2's leftover list was exhausted in the second sitting;
+the last quarter-hour went to the quote check (14/14), the artefacts and the commit.
+
+Closing: no eye statistic, fit, test or render was performed at any point in any sitting.

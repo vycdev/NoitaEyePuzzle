@@ -27,7 +27,26 @@ copy was used instead). The clock is continuous in
 [the reading log](../../results/gather_2234_20261201/READING_LOG.md); the 110-minute reading point is
 23:14 UTC measured from the 21:24 start. The five-line summary of the whole step follows.
 
-Five-line summary. I read forty bodies on what a short categorical sample can establish:
+Third sitting, 2026-12-01 22:39 UTC onward (the second ended at its commit, 22:38 UTC). The task's
+continuation 2 asked for new sources again, in the same three tiers. Five bodies were added:
+Phipson & Smyth on what a finite number of shuffles can report (S2234-41), Ioannidis on the
+post-study probability of a nominated finding given its power (S2234-42), a *new section* — §5, the
+IID battery — of NIST SP 800-90B, already listed as S2234-22 for its §3.1.1 rule (F2234-37),
+Donoho & Jin on higher criticism, i.e. what a sparse departure from flatness costs to detect
+(S2234-43), and the official G\*Power 3 manual, checked because the task named its chi-square
+section and found to contain no goodness-of-fit procedure (S2234-44). They add five information
+items and three ideas, and they close the three gaps that
+mattered most: the resolution floor of a shuffle-calibrated p-value is 1/(m + 1), so a twenty-shuffle
+calibration cannot report anything below about 0.048; the published procedure for serial dependence
+is NIST's pair-independence χ² with its own binning and degrees-of-freedom rule; and "near-flat" is a
+statement about a chosen statistic, since against a sparse departure the aggregate χ² is the wrong
+instrument and the classical combination of many weak tests provably fails.
+Two routes refused and are logged: Kulldorff's 1997 spatial-scan paper is not open (the satscan.org
+paper path served an HTML error page at 22:42 UTC, and the user guide sits behind a registration
+form which was not filled), and Button et al.'s power paper has no open full text reachable here
+(Europe PMC HTTP 500 at 22:41 UTC, `inPMC: N`).
+
+Five-line summary. I read forty-two bodies on what a short categorical sample can establish:
 the NIST randomness suite and its own stated minima, Cochran's expected-count rule and its 20% type-I
 tolerance plus Minitab's 10,000-test simulation of that rule, the chi-square power relation λ = N·w² with
 Cohen's conventions, the optimal uniformity/closeness sample complexities from Batu et al. through Chan et
@@ -46,8 +65,10 @@ simulation puts the validity floor near 1.25 expected per cell, an order of magn
 validity is not what binds. For
 the eighteen windows every published bound is per-test, and the selection corrections — trial
 factor, scan-statistic Monte Carlo, E-value multiplicity, selective inference, false-discovery control —
-put the significance at least a factor of the effective number of alignments below the nominal value. No
-readable text appeared and nothing was run.
+put the significance at least a factor of the effective number of alignments below the nominal value, and
+the third sitting adds the floor under any shuffle calibration: a finite number of shuffles can only
+return p ≥ 1/(m + 1), and Ioannidis's formula prices the credibility of the single window that survives
+as a function of its power and the pre-study odds. No readable text appeared and nothing was run.
 
 ## The question
 
@@ -123,6 +144,10 @@ reading log. A body already credited by an earlier step is not counted again; th
 | S2234-38 | S. Altschul, *The Statistics of Sequence Similarity Scores*, NCBI BLAST tutorial, 34,973 bytes — [page](https://www.ncbi.nlm.nih.gov/BLAST/tutorial/Altschul-1.html) | The E-value's linear dependence on the search space, its Poisson interpretation and the conversion from expected hits to the probability of at least one, and the database-search multiplicity rule. |
 | S2234-39 | *CH1: BLAST and Karlin–Altschul Statistics*, Brown CS 1820 course notes, Spring 2024 — [PDF](https://cs.brown.edu/courses/csci1820/spring-2024/notes/CH1.pdf) | A course restatement of the same equation and its p-value conversion, used here only to give the formula a second public statement (one item with S2234-38). |
 | S2234-40 | N. Smeeton & N. J. Cox, *Do-it-yourself shuffling and the number of runs under randomness*, Stata Journal 3(3):270–277, 2003, 10 pp — [PDF](https://www.stata-journal.com/sjpdf.html?articlenum=st0044) | The case for calibrating a multi-category runs count by shuffling rather than by asymptotic formulas, with a worked four-category example and an explicit simulation-count rule. |
+| S2234-41 | B. Phipson & G. K. Smyth, *Permutation P-values Should Never Be Zero: Calculating Exact P-values When Permutations Are Randomly Drawn*, Stat. Appl. Genet. Mol. Biol. 9(1):39, 2010, 12 pp — [arXiv:1603.05766 PDF](https://arxiv.org/pdf/1603.05766), text layer | The exact Monte Carlo p-value (b + 1)/(m + 1), the ≈ 1/m understatement of the intuitive b/m, Table 1's m = 100 example (smallest attainable upper bound 0.0099 at b = 0), the valid-p recommendation, and the statement that small m costs power only. |
+| S2234-42 | J. P. A. Ioannidis, *Why Most Published Research Findings Are False*, PLoS Medicine 2(8):e124, 2005, 8 pp — [PMC1182327](https://pmc.ncbi.nlm.nih.gov/articles/PMC1182327/) full text | The positive-predictive-value formula PPV = (1 − β)R/(R − βR + α), the six corollaries including the one about "the number and the lesser the selection of tested relationships", the n-study form, and Box 1's worked genome scan (R = 10^−4, 60% power: a finding "increases about 12-fold ... but it is still only 12 × 10^−4"). |
+| S2234-43 | D. Donoho & J. Jin, *Higher Criticism for Detecting Sparse Heterogeneous Mixtures*, Ann. Statist. 32(3):962–994, 2004, 34 pp — [arXiv:math/0410072](https://arxiv.org/pdf/math/0410072), text layer | The sparse-alternative detection boundary ρ*(β) and the null critical value √(2 log log n), the theorem that Fisher's combined-χ² method cannot separate at that amplitude, and Table 1's required sample sizes of 10^6–10^10 with the worked simulation at n = 10^6. |
+| S2234-44 | *G\*Power 3 manual* (F. Faul, E. Erdfelder, A.-G. Lang, A. Buchner), official PDF, 85 pp — [psychologie.hhu.de](https://www.psychologie.hhu.de/fileadmin/redaktion/Fakultaeten/Mathematisch-Naturwissenschaftliche_Fakultaet/Psychologie/AAP/gpower/GPowerManual.pdf) | The manual's own list of 31 procedures: its single χ² procedure is the one-sample variance test, and there is no goodness-of-fit section, so the named "G*Power manual's chi-square section" cannot supply the df = 82 figure. |
 
 ## Information
 
@@ -165,14 +190,19 @@ a claim without a sample, that is said in the row.
 | F2234-32 | S2234-37 | The distinguisher's sample complexity, in the cryptanalytic form: with iid samples from one of two close distributions of the same support, "n = d ∑_{z∈Z} ε_z²/p_z ≈ d/(2D(D0‖D1))" and "the overall probability of error is Pe ≈ Φ(−√d/2)" (Theorem 6, explicitly a heuristic derived by a central-limit approximation; the authors note that "strict tight bounds instead of an approximation for Pe" can be had "using, for instance, Chernoff bounds"). For the uniform ideal, "n = d|Z| ∑_{z∈Z} ε_z²", and with the squared Euclidean imbalance Δ(D0) = |Z| ∑ ε_z², "a χ² cryptanalysis needs O(1/Δ(D0)) queries". The binary linear case reduces to n ∝ ε^{−2}. |
 | F2234-33 | S2234-38, S2234-39 | The multiplicity of alignments in a scan, in closed form: "E = Kmn e^{−λS}" is "the expected number of HSPs with score at least S" when a query of length m is compared with a sequence of length n, so "doubling the length of either sequence should double the number of HSPs attaining a given score" (S2234-38's equation 1 and text; the same equation is printed as "E = kmne−λS" in S2234-39). The count is Poisson, so "if one expects to find three HSPs with score >= S, the probability of finding at least one is 0.95", i.e. p = 1 − e^{−E} (S2234-39). For a search over many sequences, "one simply multiplies the pairwise-comparison E-value by the number of sequences in the database" (FASTA's rule), while BLAST instead treats the database as one long sequence of total length N, which is the same linear-in-search-space statement. |
 | F2234-34 | S2234-40 | Calibrating a multi-category runs count by permutation, and what that costs: "obtaining the exact distribution analytically for the number of runs from the permutations of this sequence is not trivial" (the published formulas are "challenging" and tables extend only to n = 12), so the authors shuffle instead. Their worked example is a 17-symbol sequence over four categories with counts (12, 2, 2, 1) and seven runs, giving an estimated lower-tail probability of 0.0969. The resolution rule: "roughly 8,000 permutations are needed to give a 95% confidence interval of ±0.005 for a tail probability of 0.05" — they use 100,000. |
+| F2234-35 | S2234-41 | What a finite number of shuffles can report: with b of m permutations at least as extreme as the observed statistic, the valid p-value is (b + 1)/(m + 1) — "the exact Monte Carlo p-value is p_u = P(B ≤ b) = (b + 1)/(m + 1)" — while the intuitive b/m is, in their words, "understated by about 1/m", badly enough that in their own 30,000-gene, m = 1,000 example "the number of exact zero values will be around 30, even when there are no differentially expressed genes". Table 1 (m = 100 permutations, one-sided two-group test with groups of five) prints, for b = 0…4, the estimate b/m = 0/.01/.02/.03/.04 against upper bounds .0099/.0198/.0297/.0396/.0495 and exact p-values .008047755/.017818517/.027718516/.037619829/.047520825 — i.e. with m = 100 the smallest value the rule can return is 1/101 ≈ .0099 (arithmetic on the printed column), and the estimate is conservative at exactly the small end that matters. Their recommendation is to use the valid p-value rather than b/m, and they note that "the only penalty for choosing m small is a loss of statistical power to reject the null hypothesis". |
+| F2234-36 | S2234-42 | The post-study probability of a *nominated* finding, from power, α and the pre-study odds R: "PPV = (1 − β)R/(R − βR + α)", with the six corollaries — smaller studies, smaller effects, "the greater the number and the lesser the selection of tested relationships", greater flexibility, greater interest, and hotter fields all lower it. The multiple-team form is "PPV = R(1 − β^n)/(R + 1 − [1 − α]^n − Rβ^n)" for n independent studies of equal power, and the paper notes PPV falls with n "unless 1 − β < α". Box 1's worked example: 100,000 polymorphisms with R = 10/100,000 = 10^−4 and 60% power at α = 0.05 gives, for a result that barely crosses 0.05, a post-study probability that "increases about 12-fold compared with the pre-study probability, but it is still only 12 × 10^−4". |
+| F2234-37 | S2234-22 §5.1, §5.2.1 (a new section of a source listed earlier; see "Already covered") | NIST's own IID battery, i.e. the published procedure for exactly the question "is there serial dependence here": the generic permutation test "generate[s] 10 000 permutations of the dataset" and rejects the IID assumption when the original statistic ranks in the extreme tail — "If ((C_i,0 + C_i,1 ≤ 5) or (C_i,0 ≥ 9995)) for any i" — with the cutoffs "calculated using a type I error probability of 0.001" per test, applied to the 1,000,000-sample validation dataset of F2234-26. The non-binary independence test works on *successive pairs*: expected counts e_{i,j} = p_i p_j L/2, cells binned "starting from the smallest e_{i,j} ... such that the expected value of each bin is at least five" (last bin merged if it falls short), pairs read with j advancing by 2, statistic Σ(o − E)²/E tested against χ² with "nbin –k degrees of freedom" at α = 0.001, and the instruction "If the value of degrees of freedom is less than one, do not apply the test"; the worked Example 11 has L = 100, k = 3 and p = (.21, .41, .38). The document frames the battery as checking "the validity of the IID assumption" and says different statistics target different dependencies — compression for "repeated patterns of particular values", directional and median runs for "the association between the numeric values of the successive samples". |
+| F2234-38 | S2234-43 | Against a *sparse* alternative the aggregate goodness-of-fit test is the wrong instrument, with a stated boundary: for n independent tests with a fraction ε_n = n^−β of non-null means at μ_n = √(2r log n), H0 and the alternative separate iff r > ρ*(β), where "ρ*(β) = β − 1/2 for 1/2 < β ≤ 3/4 and (1 − √(1 − β))² for 3/4 < β < 1" (their eq. 1.6, from Ingster), the matched null critical value is h(n, α) ≈ √(2 log log n) (Theorem 1.1), and "Fisher's method is unable to function well asymptotically: If ε_n = n^−β, β > 1/2 and μ_n ≤ √(2 log n), asymptotically F_n is unable to separate" (Theorem 1.5). Table 1 gives the sample sizes this implies for means *below* the visible maximum: with r = 0.1, β = 1/2 the test statistic moves from 2.7582 at n = 10^6 to 6.0976 at n = 10^10 against √(2 log log n) = 2.2916…2.5046, and with r = 0.05, β = 1/2 it stays below the critical value at every tabulated n up to 10^10 (1.6439…2.2931); their own simulation uses "n = 10^6, ε = 1/1000 and μ = √(2·0.15·log n) ≈ 2.04", repeated 100 times. |
+| F2234-39 | S2234-44 | A dated negative with its own baseline: the G\*Power 3 manual distributed on the official site (85 pp) lists 31 procedures, and the only χ² procedure it documents is "χ2 test: Variance - difference from constant (one sample case)", whose effect size is the variance ratio σ²/σ²₀, with inputs in the range [0.999, 1.001] prohibited. It contains no χ² goodness-of-fit procedure and no noncentrality form in w, so the named route for the df = 82 power figure is absent from that body, not paywalled: the figure stands on S2234-4's tutorial and S2234-20's *pwr* vignette instead. |
 
 ### Digest by property (a reading of the rows above; no new items)
 
 | Property (eye fact) | Published minimum / power at this corpus size | What the selection costs |
 | --- | --- | --- |
-| No adjacent repeats (fact 2) | The nearest published floors are 100 bits for the runs, frequency, block-frequency and cumulative-sums tests (F2234-1/2), and the longest-run test's own table starts at 128 (F2234-3). The property itself has a published multi-category form: the k-category runs test, whose expectation is computed from the observed counts and whose maximum value is attained exactly when no adjacent pair is equal (F2234-4). The m-gram generalisations are stated as a 10^6-bit minimum (non-overlapping template, F2234-6) and as m < ⌊log2 n⌋ − 2 or −5 (serial and approximate entropy, F2234-7); 1,027 symbols clears the first family and is far below the template minimum. At this n the null doublet count is 12.4 ± 3.5 (arithmetic), and a flat no-double sequence necessarily leaves 83 of the 6,889 2-gram cells empty — 0.0175 bits per 2-gram below a flat 2-gram law (arithmetic); the community's construction search reaches zero doubles in 3.8% of trials, so the property is not generic. The suite's runs test also has a published power treatment: with the appendix's α = 0.01 the second-error curves are computed for n = 100 and n = 6,724 under the applicability condition |π − 0.5| ≤ 2/√n (F2234-31), the only power statement found for the test the 100-bit floor belongs to. A methods note also prices the shuffle route to a multi-category runs p-value: about 8,000 permutations for ±0.005 at a 5% tail (F2234-34). | None: the count over 1,026 adjacent pairs is a single statistic, and it constrains only 0.19% of the corpus's 526,851 pairs. But its null is one number (1/83 under a flat draw) and a "no doubles" outcome is also what rejection sampling produces; and because it forces a 2-gram hole, the three properties are not independent evidence. |
-| Flat 83-symbol histogram (fact 3) | Expected 12.4 per cell clears Cochran's ≥ 5 (null arithmetic; F2234-10, F2234-12's N/k ≥ 5). At df = 82, n = 1,027, α = .05 the power is 0.199 at w = 0.1 and 0.9997 at w = 0.3; 80% power needs w ≈ 0.19, which is Cramér's V ≈ 0.021 (arithmetic on F2234-11/F2234-12). Optimal uniformity testing needs ≈ 911 samples for TV 0.1 and ≈ 3,644 for 0.05 at n = 83 (F2234-15, F2234-14). NIST's entropy-validation suite asks for 10^6 samples before it will estimate the distribution at all (F2234-26). A 10,000-replicate simulation puts the validity floor for the same test at an expected count of about 1.25–2.5 at α = 0.05 (F2234-29), so 12.4 is an order of magnitude inside the valid region: validity is not the binding constraint, power is. | The test statistic is chosen after seeing the histogram shape, which is exactly the forking-paths situation (F2234-19) and, if several shape statistics are tried, a multiplicity problem (F2234-21/22). |
-| Eighteen selected windows (facts 7–9) | Every published bound here is a *per-test* bound at a fixed alternative: closeness at Θ(max{n^{2/3}/ε^{4/3}, √n/ε²}) (F2234-14), with a δ-explicit version (F2234-17), and a distinguishability floor of n ≈ log(1/δ)/D from Stein (F2234-16). The windows are also not reproduced by generic constructions: the community's best trial averaged 219 aligned equalities against 338 real, and 133 shared-run characters against 266 ([GATHER_2231](GATHER_2231.md)). | The trial factor is at least of order the number of effective regions and grows with the significance itself (F2234-18); a selected statistic inflates its own p-value by a published factor of 27 in the worked example (F2234-20); FDR control is (m0/m)α under independence/PRDS and α(1 + log m) distribution-free, and can fail under correlated two-sided tests (F2234-21/22). A statistic that *is* the maximum over the candidate field needs its null simulated rather than looked up — 100,000 null draws in Kulldorff's comparison (F2234-30) — and the alignment-multiplicity form is linear in the search space, E = Kmn e^{−λS} with p = 1 − e^{−E} (F2234-33). |
+| No adjacent repeats (fact 2) | The nearest published floors are 100 bits for the runs, frequency, block-frequency and cumulative-sums tests (F2234-1/2), and the longest-run test's own table starts at 128 (F2234-3). The property itself has a published multi-category form: the k-category runs test, whose expectation is computed from the observed counts and whose maximum value is attained exactly when no adjacent pair is equal (F2234-4). The m-gram generalisations are stated as a 10^6-bit minimum (non-overlapping template, F2234-6) and as m < ⌊log2 n⌋ − 2 or −5 (serial and approximate entropy, F2234-7); 1,027 symbols clears the first family and is far below the template minimum. At this n the null doublet count is 12.4 ± 3.5 (arithmetic), and a flat no-double sequence necessarily leaves 83 of the 6,889 2-gram cells empty — 0.0175 bits per 2-gram below a flat 2-gram law (arithmetic); the community's construction search reaches zero doubles in 3.8% of trials, so the property is not generic. The suite's runs test also has a published power treatment: with the appendix's α = 0.01 the second-error curves are computed for n = 100 and n = 6,724 under the applicability condition |π − 0.5| ≤ 2/√n (F2234-31), the only power statement found for the test the 100-bit floor belongs to. A methods note also prices the shuffle route to a multi-category runs p-value: about 8,000 permutations for ±0.005 at a 5% tail (F2234-34), and the valid p-value from m shuffles cannot go below 1/(m + 1) (F2234-35). The published procedure for exactly this question — is there serial dependence? — is NIST's IID battery on successive pairs, with expected ≥ 5 per bin, df = nbin − k, α = 0.001 and 10,000 permutations for the distribution-free version (F2234-37). | None: the count over 1,026 adjacent pairs is a single statistic, and it constrains only 0.19% of the corpus's 526,851 pairs. But its null is one number (1/83 under a flat draw) and a "no doubles" outcome is also what rejection sampling produces; and because it forces a 2-gram hole, the three properties are not independent evidence. |
+| Flat 83-symbol histogram (fact 3) | Expected 12.4 per cell clears Cochran's ≥ 5 (null arithmetic; F2234-10, F2234-12's N/k ≥ 5). At df = 82, n = 1,027, α = .05 the power is 0.199 at w = 0.1 and 0.9997 at w = 0.3; 80% power needs w ≈ 0.19, which is Cramér's V ≈ 0.021 (arithmetic on F2234-11/F2234-12). Optimal uniformity testing needs ≈ 911 samples for TV 0.1 and ≈ 3,644 for 0.05 at n = 83 (F2234-15, F2234-14). NIST's entropy-validation suite asks for 10^6 samples before it will estimate the distribution at all (F2234-26). A 10,000-replicate simulation puts the validity floor for the same test at an expected count of about 1.25–2.5 at α = 0.05 (F2234-29), so 12.4 is an order of magnitude inside the valid region: validity is not the binding constraint, power is. | The test statistic is chosen after seeing the histogram shape, which is exactly the forking-paths situation (F2234-19) and, if several shape statistics are tried, a multiplicity problem (F2234-21/22). A sparse departure would also need a different statistic: the detection boundary for a fraction n^−β of elevated cells at amplitude √(2r log n) is r > ρ*(β) with a null critical value ≈ √(2 log log n), and Fisher's method fails there (F2234-38). |
+| Eighteen selected windows (facts 7–9) | Every published bound here is a *per-test* bound at a fixed alternative: closeness at Θ(max{n^{2/3}/ε^{4/3}, √n/ε²}) (F2234-14), with a δ-explicit version (F2234-17), and a distinguishability floor of n ≈ log(1/δ)/D from Stein (F2234-16). The windows are also not reproduced by generic constructions: the community's best trial averaged 219 aligned equalities against 338 real, and 133 shared-run characters against 266 ([GATHER_2231](GATHER_2231.md)). | The trial factor is at least of order the number of effective regions and grows with the significance itself (F2234-18); a selected statistic inflates its own p-value by a published factor of 27 in the worked example (F2234-20); FDR control is (m0/m)α under independence/PRDS and α(1 + log m) distribution-free, and can fail under correlated two-sided tests (F2234-21/22). A statistic that *is* the maximum over the candidate field needs its null simulated rather than looked up — 100,000 null draws in Kulldorff's comparison (F2234-30) — and the alignment-multiplicity form is linear in the search space, E = Kmn e^{−λS} with p = 1 − e^{−E} (F2234-33). Whatever the correction, a calibration by m shuffles cannot report a p-value below 1/(m + 1) (F2234-35), and the credibility of the one window that does survive is the PPV question, which falls with the field's size and selection and rises only in proportion to power (F2234-36). |
 
 ## Judgement — six bullets, each tied to a source and a recorded fact
 
@@ -198,7 +228,13 @@ a claim without a sample, that is said in the row.
    Georgescu and Simion compute its second-error curve for n = 100 and n = 6,724 with the appendix's α = 0.01, under
    the condition |π − 0.5| ≤ 2/√n (F2234-31) — but it is a binary test, so it prices this property
    only as an analogue: the eye corpus has 83 symbols, and no published power figure for the
-   k-category version was found.
+   k-category version was found. What the literature does give for the serial-dependence question
+   itself is a procedure with a stated sample and a stated decision rule: NIST's IID battery tests
+   successive pairs with an expected count of at least five per bin at α = 0.001, reads the pairs
+   skipping two, and calibrates the distribution-free statistics against 10,000 permutations of its
+   10^6-sample dataset (F2234-37). On the rule's own arithmetic the 6,889 pair cells of an 83-symbol
+   alphabet cannot each reach five expected counts from a corpus of this length, so the published
+   procedure must bin — which lands on the same coarse test that the collapsed doublet count gives.
 
 2. **The flat histogram is testable only coarsely, and "near-flat" has no standard.** With 1,027
    observations over 83 cells the expected count is 12.4, so Cochran's rule is satisfied (F2234-10)
@@ -234,7 +270,16 @@ a claim without a sample, that is said in the row.
    1,027 is therefore an upper bound on the effective sample size. None of this contradicts the
    community's "data-starved" verdict: that verdict is about blind search for the key
    ([GATHER_2231](GATHER_2231.md): "blind search can't reach the key's (narrow) basin"), which is a
-   recovery question, not a property-testing one.
+   recovery question, not a property-testing one. One published caveat sharpens all of the above:
+   the aggregate χ² is not the best instrument if the true deviation from flatness is *sparse* — a
+   few elevated cells — and F2234-38 puts a boundary on when any method can detect that: with a
+   fraction n^−β of affected cells at amplitude √(2r log n), detection is possible only for
+   r > ρ*(β), the null critical value is ≈ √(2 log log n), Fisher's combined-χ² method provably fails
+   in that regime, and the paper's own table needs 10^6–10^10 tests before the statistic clears the
+   critical value at amplitudes below the visible maximum. At 83 cells with about twelve
+   observations each, nothing in that asymptotic boundary applies quantitatively, but the lesson
+   does: "near-flat" is a statement about one chosen statistic, and a sparse departure would be
+   seen (if at all) by a max-cell or higher-criticism statistic, not by χ².
 
 3. **Exactly flat is unrecoverable in principle, not merely hard.** Goldreich's perturbation
    argument (F2234-15) says a distribution differing from uniform by 1/(2·83·s) in one cell is
@@ -262,7 +307,14 @@ a claim without a sample, that is said in the row.
    maxima, with 10,000 draws per alternative for power (F2234-30); and the alignment form is exactly
    linear in the search space, E = Kmn e^{−λS}, with p = 1 − e^{−E} (F2234-33). For nine bodies the
    search space is the sum over ordered pairs of body lengths times their offsets, so the correction
-   grows with the corpus, not with the number of windows kept.
+   grows with the corpus, not with the number of windows kept. The third sitting adds the floor
+   beneath any shuffle calibration: with m shuffles the smallest p-value the valid rule can return is
+   1/(m + 1) (F2234-35), so fact 8's twenty shuffles cannot report anything below ≈ 0.048, and "twenty
+   selected null windows in twenty shuffles" describes a statistic sitting at the floor of its own
+   resolution. If a window did survive that correction, its credibility would be the PPV question of
+   F2234-36 rather than its p-value: at the pre-study odds of Ioannidis's own worked scan (R = 10^−4)
+   and 60% power, a result that barely crosses 0.05 moves the post-study probability to 12 × 10^−4 —
+   his arithmetic, quoted as a scale, not as a claim about this corpus.
 
 5. **What 1,027 glyphs can distinguish at all is bounded by an exponent, not by a p-value
    threshold.** Stein's lemma (F2234-16) gives n ≈ log(1/δ)/D(P‖Q): with 1,027 glyphs and δ = 0.05
@@ -336,6 +388,19 @@ Locating a body does not credit it. Each row names the route that refused.
   state it explicitly; the PNAS primary is unread here.
 - **Blocked public page.** CDC MMWR *Benchmark Data and Power Calculations* (`su5301a28.htm`)
   returned a 416-byte page at 22:24:40 UTC. Its content overlaps S2234-35 and was not needed.
+- **Not open, and a registration form.** Kulldorff 1997, *A spatial scan statistic*, Statistics in
+  Medicine 15:1481 — the satscan.org paper path returned a 196-byte HTML error page at 22:42:04 UTC
+  on 2026-12-01, and the SaTScan user guide that states the Monte Carlo p-value rule is served from a
+  `register.pl` form URL; the form was not filled. The scan-statistic material is therefore credited
+  through S2234-12 (trial factor) and S2234-35 (power comparison), and the resolution rule for a
+  finite number of null draws comes from S2234-41 instead.
+- **Publisher paywall.** Button, Ioannidis, Mokrysz, Nosek, Flint, Robinson & Munafò, *Power failure:
+  why small sample size undermines the reliability of neuroscience*, Nat. Rev. Neurosci. 14:365,
+  2013 — the Europe PMC full-text endpoint returned HTTP 500 at 22:41:10 UTC and the Europe PMC
+  record reports `inPMC: N`, so no open full text was reachable without a publisher subscription, and
+  no author copy was located within the sitting's time limit; the low-power/selection point is taken
+  from S2234-42 instead. (One guessed PMC identifier resolved to an unrelated paper and was discarded
+  without use.)
 
 ## Already covered, and why nothing here repeats it
 
@@ -368,7 +433,10 @@ Locating a body does not credit it. Each row names the route that refused.
   papers are *not* pursued here because the task excludes anything GATHER_2132/2160 already covers
   and those notes are exactly the classifier/type-detection bodies; the nearest uncovered item is
   recorded under "Found, not read" instead of being claimed. No source in this step is counted
-  twice across the two sittings.
+  twice across the two sittings. The third sitting made one deliberate exception: S2234-22's §5 (the
+  IID battery) was not read in either earlier sitting, so it is a new *section* of an already-listed
+  source and supplies a new item (F2234-37), exactly as S2234-18 supplies two; its §3.1.1 sample-size
+  rule is not restated and F2234-26 is unchanged.
 - [Step 2158](GATHER_2158.md) records decipherment *recovery* accuracy as a function of cipher
   length (100–1,200 positions for substitution-style solvers). Those are accuracy curves for a
   known channel and a supplied language, not minimum samples for testing a property of the
@@ -393,15 +461,18 @@ chance-repeat comparison) is distinguished under "Already covered".
 | I2234-5 | The no-double constraint is informationally cheap. | The per-glyph KL divergence between the best no-double model and the unconstrained flat model should be below the ≈ 0.003-nat floor set by Stein's lemma, so 1,027 glyphs cannot distinguish them even in principle. | 1 h |
 | I2234-6 | A pre-registered window scan would report fewer discoveries than the post-hoc one. | Freezing the statistic, the alignment field, the correction and the threshold before scanning should yield a discovery count at the null-shuffle rate; anything above it would be the first selection-corrected repeat evidence. | 2 h |
 | I2234-7 | Treating the eighteen windows as a scan statistic (the maximum over all body-pair offsets, null calibrated by shuffling) is a better-defined object than eighteen separate p-values. | The statistic should be the single maximum over the alignment field; its null should be the distribution of that maximum across null shuffles (Kulldorff's route), and its corrected value should follow the E-value form E = Kmn e^{−λS}, i.e. scale linearly with the number of offsets scanned. Prediction: the observed maximum will sit far inside the shuffle null, because the community's best construction reaches only 219 of 338 aligned equalities. | 3 h |
+| I2234-8 | A shuffle calibration of the window scan must report its resolution, and twenty shuffles have none to spare. | Applying the (b + 1)/(m + 1) rule (F2234-35) to saved shuffle output should move every selected window's p-value up by about 1/m and, at m = 20, pin the smallest reportable value at 1/21 ≈ 0.048; the prediction is that every window currently quoted below 0.05 sits at that floor, and that 1,000 or more shuffles is the minimum for a 0.01 claim. | 1 h (re-uses saved shuffle outputs) |
+| I2234-9 | The published IID battery, not a bespoke doublet count, is the defensible test of property 1. | NIST's pair-independence χ² with expected ≥ 5 per bin, df = nbin − k, α = 0.001 and pairs read by skipping two (F2234-37) makes the null 513 independent pairs rather than 1,026 overlapping ones, so its statistic differs from I2234-1's and its bins are few; the prediction is non-rejection under the flat null and a rejection driven entirely by the collapsed doublet bin. | 45 min |
+| I2234-10 | If any deviation from flatness is sparse (a few elevated cells) rather than diffuse, the aggregate χ² is the wrong statistic and a max-cell or higher-criticism statistic should be reported beside it. | Donoho & Jin's boundary says a sparse alternative at amplitude √(2r log n) needs ρ > ρ*(β), and Fisher's combined χ² provably fails there (F2234-38); with about twelve observations per cell the prediction is that no cell-standardised z reaches the 83-cell Bonferroni line and that the max-cell and aggregate χ² statistics disagree about "flat", so any "near-flat" claim must name which statistic it means. | 45 min |
 
 ## Counting
 
-Forty sources, thirty-four information items, seven ideas. S2234-10 (Canonne's survey) is a
+Forty-four sources, thirty-nine information items, ten ideas. S2234-10 (Canonne's survey) is a
 source but credits no item, because its two theorems restate S2234-7 and S2234-8; that is stated in
 its row, and S2234-39 (Brown course notes) likewise credits no separate item because it restates
 S2234-38's equation. No item is a search listing, an index, a mirror or a re-read. The
 digest-by-property table and the six judgement bullets are readings of the rows above and are not
-counted again. Nine rows go beyond the soft cap of twenty-five, each for its own reason. F2234-26 is
+counted again. Fourteen rows go beyond the soft cap of twenty-five, each for its own reason. F2234-26 is
 separately new because it is a different NIST document about *estimating* a distribution rather than
 testing randomness, and it supplies the one minimum here that is three orders of magnitude above 1,027.
 F2234-27 is separately new because it states the sufficiency *and necessity* of the √m/ε² law that
@@ -419,7 +490,16 @@ asymptotic order, and it is stated in cryptanalytic terms. F2234-33 is separatel
 the selection correction in the alignment form, linear in the search space m·n with a Poisson
 conversion, which no other row states. F2234-34 is separately new because it is the only row that
 prices the *shuffle* route to a runs-test p-value, and its 8,000-permutation rule is the concrete
-resolution figure against which the eyes' twenty-shuffle calibration can be read. Two rows need a note but no extra credit: F2234-25 compresses
+resolution figure against which the eyes' twenty-shuffle calibration can be read. The three from the
+third sitting are each separately new: F2234-35 is the only row that states the *valid* p-value from a
+finite number of shuffles and therefore the resolution floor 1/(m + 1), which no other row gives and
+which decides how fact 8's twenty-shuffle calibration may be read; F2234-36 is the only row that prices
+the credibility of a single surviving finding as a function of its power and the pre-study odds, which
+is a different question from the family-wise or false-discovery corrections (those bound the *set* of
+claims, not the probability that one claim is true); and F2234-37 is a different section of a source
+already listed — NIST's §5 IID battery rather than its §3.1.1 sample-size rule — and it is the only
+published *procedure* here for testing serial dependence, with a binning rule, a degrees-of-freedom
+rule and a permutation count of its own, so it is neither a re-read nor a restatement of F2234-26. F2234-38 is separately new because it states a *detection boundary* for sparse alternatives — an attainability result of a different kind from every power figure here, with its own sample sizes up to 10^10 — and because it is the only row that says the classical way of combining many weak tests (Fisher's method) provably fails in that regime, which bears directly on combining per-window or per-cell p-values. F2234-39 is separately new because it is a scope finding about a body the task named — the G*Power manual documents no goodness-of-fit χ² procedure at all — which is what licenses using the tutorial and the *pwr* vignette as the substitutes, and a negative about a named route is not a restatement of a positive about another one. Two rows need a note but no extra credit: F2234-25 compresses
 two sources (S2234-18 §7.1 and S2234-19) into one item because they make one point — how a non-uniform
 shuffle is physically realised — and F2234-4 is the only published *multi-category* runs procedure in
 this reading and the only row that says what a no-double sequence is (the maximum run count), so it is
@@ -435,3 +515,8 @@ not a restatement of F2234-2.
 - [Source manifest](../../results/gather_2234_20261201/SOURCES.json): URL, fetch time, byte size
   and SHA-256 for each body retrieved. Large bodies were deleted after the manifest was written
   (see the final message).
+- [Quote check](../../results/gather_2234_20261201/QUOTE_CHECK.json): 134 substring checks of
+  phrases the note quotes against each body's extracted text, 98 of them live (the rest are the
+  earlier sittings' historical rows), with the normaliser documented in the file. The extracted
+  `.txt` files named in `file` fields were deleted with the bodies after the check; each can be
+  regenerated by fetching the URL in SOURCES.json and verifying its SHA-256 first.
