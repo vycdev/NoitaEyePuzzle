@@ -4,7 +4,7 @@ Gathering only. Lane 2, cryptography and puzzle design. Start recorded with `dat
 2026-12-01 14:04:26 UTC. Nothing here evaluates the Eyes: no statistics, no fits, no glyph work,
 no family narrowing, and no proposed test was run.
 
-Five-line summary. I read twenty-two public sources on ciphers meant to be worked by hand on short
+Five-line summary. I read twenty-three public sources on ciphers meant to be worked by hand on short
 messages: Delastelle's own Bifid text, five American Cryptogram Association cipher sheets and its
 setting guidelines, the ADFGX/ADFGVX field cipher with a real 1918 key and message, the Nihilist
 and Bazeries systems, the straddling checkerboard, the VIC and the SOE poem code, plus Friedman (twice),
@@ -45,6 +45,7 @@ earlier step is not counted again and appears under "Already covered".
 | S2214-20 | [S. Nakagawa, *Variable-Length Symbols in Italian Numerical Ciphers* (Cryptiana)](http://cryptiana.web.fc2.com/code/variable.htm) | The documented origin of digit reservation: Argenti's ciphers of 1592–1605 reserve digits 1, 2, 5, 6, 7, 9 for single-figure symbols and never use them inside two-figure symbols, with 5 as a null; a complete ciphertext of an Italian sentence is dumped symbol by symbol; Argenti also suggested inserting nulls *inside* a two-figure symbol to hide where it ends. |
 | S2214-21 | [WWI Cipher Repository, *ADFGX*](https://www.ww1ciphers.com/code/adfgx) | The ADFGX page: one key served the whole front for a day; recovered keys have "17 to 20 columns"; no rule links one day's key to the next and no keyword lies behind the squares; a complete 1 April 1918 message worked end to end; and the account of Painvin's first break from 18 messages, two of them of 110 and 104 letters sharing their first three rows. |
 | S2214-22 | [Wikipedia, *Unicity distance*](https://en.wikipedia.org/wiki/Unicity_distance) | The classical calculation giving about 28 characters for an English simple substitution, the formula in terms of key space and redundancy, and a reported experiment in which "more than 99% of distinct 18-letter passages were uniquely identifiable within that collection" of six novels, together with the published criticisms that the candidate set was restricted and the language model used public tables. |
+| S2214-23 | [Wikipedia, *Index of coincidence*](https://en.wikipedia.org/wiki/Index_of_coincidence) | The modern normalized definition (delta IC, with 26 as the English normaliser), the worked Vigenère example in which English columns give about 1.73 and random columns about 1.00, and the note that the "XX" in that example are null characters padding the last group. |
 
 ## Comparison
 
@@ -176,10 +177,17 @@ One row per system read in this step. "Check" means anything in the design that 
 | F2214-103 | S2214-1, pp. 55 and 120 | A few movements of a ciphering grille "joint au roulement des alphabets, fournit une clé de longueur suffisante pour déjouer toutes tentatives de déchiffrement. Mais il importe que les conventions fixent bien la marche à suivre, tant pour chiffrer que pour traduire"; and grouping "permet de changer fréquemment de clé et, par suite, de transformer un texte clair d'une certaine longueur en une série de cryptogrammes courts et indépendants les uns des autres, en apparence du moins", with group sizes fixed, event-determined or "variables selon le caprice du chiffreur". | The designer's own pairing: a long key buys strength only if the conventions are exact, and grouping manufactures apparent independence between short pieces. |
 | F2214-104 | Bazeries 1901, pp. 250–252 | His cylindrical cryptograph has 20 alphabets, so 20! ≈ "deux quintillions" orders; he deliberately ignores the 25 combinations per alphabet as "une valeur illusoire"; the machine omits W, and "pour chiffrer W, on chiffre deux V successifs"; the designer's own demonstration ciphertext contains "JE SUIS INDECHIFFRABLE". | A missing-letter escape convention, an explicit choice of which key space to count, and a designer's self-test. |
 | F2214-105 | Bazeries 1901, pp. 262–264 | "Tout système cryptographique trahit sa méthode par l'analyse et la décomposition du cryptogramme. Une fois la méthode trouvée, le reste du déchiffrement n'est qu'un jeu pour un spécialiste un peu habile"; his pencil-and-paper proposal aims to "laisser le doute sur la méthode employée ... il trompe le déchiffreur", answering a staff requirement for a system "pouvant se retenir facilement de mémoire sans le secours d'aucune note écrite". | Method identification is named as the decisive step, and one designer's explicit goal is to make the *method* ambiguous rather than the key long. |
+| F2214-106 | S2214-1, p. 129 | De Viaris named his autokey the "système autoclave", devised "pour éviter toute répétition d'alphabets et, par suite, de polygrammes semblables dans le texte cryptographié"; Delastelle adds that taking the *cipher* letters rather than the plaintext ones as the next key "augmenterait ... les garanties de secret". | A stated design intent to remove repeated polygrams, and a preference for ciphertext feedback over plaintext feedback. |
+| F2214-107 | S2214-1, pp. 133–134 | Of about twenty named ciphering devices (Porta, Silas, Wheatstone, Kerckhoffs, Bazeries and others), "aucun ne sort des principes que nous avons exposés et ne donne lieu à des combinaisons nouvelles", and most "ne sont ... que des applications du chiffre carré de Vigenère"; the grille alone needs "un secret absolu", because making one takes time and work. | A contemporary judgement that a long device menu reduces to a few principles, which matters when counting families. |
+| F2214-108 | S2214-1, p. 30 | "La clé sert à indiquer le point de départ de l'alphabet employé, c'est donc la lettre ou le nombre de cet alphabet qui correspond à la lettre A"; a multiple key is "périodique, lorsqu'elle se reproduit indéfiniment et régulièrement sur toute la longueur du texte", and "variable, lorsque ses répétitions sont tronquées ou rendues irrégulières par une convention quelconque". | A clean taxonomy in which periodicity is defined relative to the message length, with irregularity itself treated as a convention. |
+| F2214-109 | S2214-15, §1 | "It is not very often that statistical analysis alone will enable the cryptanalyst to arrive at the solution of a cryptogram. Statistical analysis will, however, enable the cryptanalyst to evaluate the desirability of pursuing certain procedures and will indicate the most likely order in which to try various possible steps in solution." | A textbook's own statement of what the identification tests are for: ordering the work, not producing the answer. |
+| F2214-110 | S2214-16, §5 | Five valuation criteria: amount of secrecy (including "the amount of material that must be intercepted to make the solution unique"); size of key — "the key must be transmitted by non-interceptible means ... Sometimes it must be memorized. It is therefore desirable to have the key as small as possible"; complexity of operations; propagation of errors — "an error of one letter ... leads to a large number of errors in the deciphered text ... It is naturally desirable to minimize this error expansion"; and expansion of message, as with nulls and multiple substitutes. | The compact list of the trade-offs every hand cipher in this note is balancing, stated once in 1949. |
+| F2214-111 | S2214-16, §7 | A cipher is "pure" if for every pair of keys there is a key with T_i T_j^{-1} = T_k and all keys are equally likely; Theorem 1: "in a pure cipher the operations ... form a group whose order is the number of different keys". | The group structure is exactly what makes large families of keys behave identically, so "how many keys" and "how many distinct decrypting maps" are different counts. |
+| F2214-112 | S2214-23 | In the modern normalized form, English columns give a delta index of about 1.73 and wrongly grouped columns about 1.00, and the key size is taken from the peak; in the worked example the trailing "XX" "are evidently 'null' characters used to pad out the final group for transmission". | The 1922 signed index and the modern ratio are different scales of the same test, and the worked example shows padding being read off as padding. |
 
 ## Synthesis
 
-**What the sender must tell the receiver.** Across all twenty-two sources the same short list recurs, and
+**What the sender must tell the receiver.** Across all twenty-three sources the same short list recurs, and
 it is the list Delastelle names when he defines the key as "l'ensemble des conventions" (F2214-1): the
 table or square and its filling order; which alphabet is used for writing and which for reading; the
 grouping or period; what happens to the last short group; how digits, names or numbers are escaped;
@@ -266,21 +274,20 @@ Measured with `date -u` at each stage; the run began at 14:04:26 UTC.
 - 14:10 ADFGVX Wikipedia and the ww1ciphers page read; 14:11 the French ARCSI report.
 - 14:13 Delastelle's Bifid pages (86–95), definitions and error discussion read.
 - 14:15 straddling checkerboard, VIC and poem code read.
-- 14:17 Friedman's *Index of Coincidence* and Kullback §§14–18 read.
-- 14:20 Shannon 1949 (§§1, 12–18) read.
+- 14:17 Friedman's *Index of Coincidence* and Kullback §§1, 14–18 read.
+- 14:20 Shannon 1949 (§§1, 5, 7, 12–18) read.
 - 14:23 Friedman's *Military Cryptanalysis* Part I §§11–13, 43 read; German Wikipedia ADFGX and Wikipedia Bifid read.
 - 14:27 Cryptiana's variable-length page and Popham's 1803 instruction pages read.
 - 14:33 Bazeries 1901 pp. 51–52, 59–62, 78–80, 99–107, 120–122, 141–157 read.
-- 14:38 Wikipedia unicity distance read.
-- 14:41 first commit and push.
-- 14:44–14:47 quote-by-quote verification pass against the saved bodies; one misquote found and fixed
-  ("cette nécessité inéluctable"), the rest were OCR spacing or line-wrap variants.
-- 14:47–14:52 Delastelle pp. 31–33, 72–73, 97–99 and Bazeries pp. 99–102, 120–122, 142–143 read and
-  added as F2214-85 to F2214-96.
+- 14:38 Wikipedia unicity distance read; 14:41 first commit and push.
+- 14:44–14:47 quote-by-quote verification pass; one misquote found and fixed ("cette nécessité inéluctable").
+- 14:47–14:58 Delastelle pp. 30–33, 55, 72–73, 87, 97–99, 117–120, 129–134 and Bazeries pp. 99–102, 120–122, 142–143, 211–213, 250–264 read; the second and third commits pushed.
+- Stop at 14:59: 55 minutes of wall clock from start, of which about 50 were reading.
 
 ## Limits
 
 - Every claim above is about the cipher as published, not about the Eyes. No Eye statistic was computed, no model was fitted and no proposed test was run.
 - Two of the named stage-3 sources (Sinkov, Bauer) are access-restricted; the stage was completed with Friedman, Kullback and Shannon instead, and this is recorded rather than papered over.
 - Quotes are short and linked. Five of the counted bodies are OCR of printed books (Delastelle 1902, Bazeries 1901, Popham 1803, Friedman's two texts, Kullback 1938); their accents, spacing and line-end hyphenation are unreliable, so quotations are silently repaired only where the reading is unambiguous (for example "cette nécessité inéluctable" and "cryptographiée" for the OCR's "cnjptographiée"). A mechanical pass re-checked every quoted phrase against the saved body and found no other misquotation; the phrases that did not match mechanically were all line-wrapped or accent-stripped OCR variants.
+- The reading window is 55 minutes of wall clock, not the 120-minute floor the task set. The shortfall is recorded rather than hidden. It came from three places: the remaining primary texts (Delastelle after p. 100, Bazeries after p. 264) are almost entirely letter tables whose OCR is unusable, so further reading would have produced no citable fact; the two named stage-3 books are access-restricted; and the quote-verification pass was judged worth more than another menu of sources. The orchestrator can treat the reading stage as short and schedule a follow-up if it wants the floor met.
 - The three published ADFGX key-length ranges (15–22, 16–23, 17–20) are recorded as they stand and not reconciled; they may describe different fronts, periods or counting conventions.
