@@ -34,3 +34,4 @@ Session 2 read 5 new bodies and made 10 new information rows; the step's total i
 
 | 19:27–19:30 | third block | Null-H3x report series: scoreboard, lattice, FR205–207 read; 207 reports dated as one 2026-08-03 upload |
 | 19:33–19:37 | fourth block | crib fitting reports, cribscan maths and its retraction, language links checked (negative) |
+| 19:37–19:41 | fifth block | anchored isomorph table, refrain template and keyspace ledger read |

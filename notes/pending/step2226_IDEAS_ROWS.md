@@ -1,10 +1,10 @@
 # Step 2226 · ledger rows for notes/IDEAS.md (lane 1 to fold in)
 
 Lane 3, step 2226, 2026-12-01. Reading only; nothing was run, measured or fitted. Full detail in
-[GATHER_2226](../gather/GATHER_2226.md). Twenty-three new bodies read (S2226-1..13, -18..-22, -24..-28 and -29..-30, plus two negative
-interwiki reads), fifty-six dated facts (F2226-1..56, of which eleven are about the two load-bearing
-claims), nine deferred ideas (I2226-1..9), four ▲ re-reads with no second credit, and one named group
-of exclusions.
+[GATHER_2226](../gather/GATHER_2226.md). Twenty-six new bodies read (S2226-1..13, -18..-22, -24..-30, -32..-34, plus two negative interwiki
+reads), fifty-nine dated facts (F2226-1..59, of which eleven are about the two load-bearing claims),
+ten deferred ideas (I2226-1..10), four ▲ re-reads with no second credit, and one named group of
+exclusions.
 
 ## Two-sentence plain-English summary
 
@@ -49,6 +49,8 @@ Nolla's donated material will not show it without the developers' written consen
 | The "flat, non-linguistic" verdict was downgraded by its own author | An intermediate encoding has flat IC, so flatness is not evidence against a message | A dated retraction using the game's own Cessation codec | Read FR207 §0 and FR206's scope limit | SIGNAL (self-correction) | FR207: ceiling → floor; FR206: 208 isomorph classes, 62 not faithfully re-derivable, test confined to 146 classes/203 positions; whole 207-report series uploaded in one batch 2026-08-03 |
 
 | The repeat lags have a published negative for Finnish source cribs | Kalevala phrases at lags 28/30/35 fail every mechanism family | Per-crib statistics with nulls | Read `cribfit_report.txt` and `CRIBSCAN_MATH.md` | NOTHING (published negative) | 18 crib blocks; e.g. 200 same-letter pairs, stepped z=-0.67, psum inconsistent with 168 bad rows; class-level indistinguishability of pmp/pure/Beaufort; a self-caught instrument that reported 1 pin where truth was 47 |
+
+| The refrain has a published template with one forced double and one free slot | Most common fragments carry no information; doubled-letter cribs discriminate | A 22-glyph template with offsets and a permissiveness table | Read `refrain_compose_report.md` and `keyspace_ledger.md` | SIGNAL (crib filter) | W1@33–54, W1@63–84, E2@38–59, E2@73–94; forced double at (4,5); free slot 7; `ing`/`the`/`god` fit 16–20 of 20 offsets; doubled-letter fragments 2–3 offsets; E1/W1 body agreement 44.4%, E4/E5 27.2%, W2/W3 7.8% |
 
 ## Deferred ideas carried forward (all NOT RUN)
 
