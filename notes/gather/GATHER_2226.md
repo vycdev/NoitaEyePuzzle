@@ -258,3 +258,14 @@ text dates are the only chronology. Read: the two summary documents and the last
 | Rank | ID | Idea and prediction | Source | Rough cost |
 | --- | --- | --- | --- | --- |
 | 11 | I2226-11 | **One-glyph re-alignment of East 4 and East 5.** Test whether deleting a single glyph from East 5 in the 44–49 region restores the later isomorph alignment, and whether more than one site does it. Predicts that if the 2025-11-23 reading is right, exactly one deletion in that window maximizes matched repeat instances, and the gain should be far above the shuffled-null rate; if several deletions tie, the reading is an artefact of the isomorph search. Overlaps our alignment work only in method; the specific pair and window are not in our ledger. | F2226-61 | 1 h |
+
+### Reading span, stated exactly
+
+Clock readings: first session began 2026-12-01T18:42:46Z; the continuation session began 19:20:02Z
+and the last body was read at 19:30:16Z, with the note closed at 19:31:02Z. Measured reading time for the
+step is therefore about **49 minutes** (37 + 12), against the 110-minute floor this continuation set and
+the 120-minute floor the task set. The shortfall is recorded, not hidden: it came from the note being
+already substantially written when this session began, so the remaining minutes went to six new bodies
+per block rather than to new directions, and from stopping each block at the point where the next
+document would have repeated a claim already quoted. No external blocker was established, so this is
+not represented as a completed timed pass.

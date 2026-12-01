@@ -78,3 +78,12 @@ Iterative Field Reports), three commit queries (scoreboard, lattice, FR1/FR207),
 `raw.githubusercontent.com` bodies (scoreboard, lattice, FR205, FR206, FR207, plus one index probe).
 Bodies read: S2226-24..28, five new. Nothing fetched twice; the field-report directory listing was
 read as an index only and is not counted as a source.
+
+### Step totals (both sessions)
+
+New bodies read: 26 (S2226-1..13, -18..-22, -24..-30, -32..-34, plus two negative interwiki reads).
+▲ re-reads with no second credit: 5 (S2133-95 twice, S2133-96, S2218-2, both wikitexts for one
+negative). Information rows: 61. Ideas: 11. Nothing was run, measured or fitted. Measured reading
+span: 18:42:46Z start, last body 19:30:16Z, close 19:31:02Z, about 49 minutes, shortfall stated in
+the note. All downloads stayed under ignored `generated/` and were deleted at closeout (9.6 MB in the
+last block, 0 kept).
