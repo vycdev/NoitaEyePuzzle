@@ -424,3 +424,8 @@ by page), lane 2's leftover list is exhausted, and the last minutes went to the 
 artefacts and the commit.
 
 Closing: no eye statistic, fit, test or render was performed in any sitting.
+
+Correction, 23:00 UTC: the commit subject for this sitting reads "Cohen's 1954 rule"; the statistician
+is **Cochran**, and the note, the source row and the information rows all say so. The subject is not
+rewritten because the commit is already on the shared main (a rebase had moved it to 8cf4f95d0) and
+another lane may have fetched it; this line is the correction of record.
