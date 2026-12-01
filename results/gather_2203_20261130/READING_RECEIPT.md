@@ -43,3 +43,16 @@ Start 2026-11-30 23:56:03 UTC; 180-minute wall deadline 2026-12-01 02:56:03 UTC.
 - 00:41:40–00:41:50 and 00:41:52–00:42:01: 1921 Universal Trade Code preface p. iii and p. iv opening, including visual check of the two-slot example; downloading and rendering excluded.
 - 00:42:24–00:42:40: 1921 Universal Trade Code preface p. iv and cipher examples p. 1, including the printed two-stage quantity/unit/price example; rendering excluded.
 - 00:43:04–00:43:25: inspected 1921 Universal Trade Code quantity tables 2A/2B on p. 7 and unit tables 1A/1B/1C on p. 10; image rendering excluded. This refines F2203-39.
+- 00:44:56–00:45:13: Bellovin later draft p. 29, its account of McCutcheon’s private phrase-list construction and explicit indicator; credited within S2203-7, not as a separate body.
+- 00:45:36–00:45:42: 1921 Universal Trade Code rear transmission-error table, scan p. 691, read from image; rendering excluded. The adjacent scan p. 692 is blank.
+- 00:46:53–00:47:18: 1921 Universal Trade Code ten-figure cipher pp. 11–12, printed examples, indicator allocation, and word-range table; image rendering excluded.
+- 00:47:49–00:47:59: 1921 Universal Trade Code p. 14, printed three-figure phrase table, including the entry used in F2203-43; rendering excluded.
+- 00:48:17–00:48:29: 1921 Universal Trade Code p. 21, phrase-table word-query entries and reserved blank indices; rendering excluded.
+- 00:49:08–00:49:15 and 00:49:29–00:49:36: 1894 Imperial and Colonial Telegram Code contents p. ii and sample pp. 466–467 in collector photographs; fetches excluded. Full preface not located.
+- 00:50:00–00:50:09: 1894 Imperial and Colonial Telegram Code p. 1097 auxiliary-verb matrix and p. 1088 sample; photographer notes the images are not a continuous spread. Download excluded.
+- 00:50:32–00:50:46: Bentley’s compiler overview pp. 1483–1488 in the public transcription, focusing on dictionary vocabulary, chain example, error checks and mixed-book handling; no reproduction or test.
+- 00:51:58–00:52:41: 1921 Universal Trade Code pp. 15–17, including checkword queries, item references, market variants and correction phrases. This span includes at least 3 seconds of rendering; at most 40 seconds reading, no new information item.
+- 00:52:58–00:53:42: 1921 Universal Trade Code pp. 18–20, including half-word repeat and word-reference entries; at least 3 seconds of rendering excluded, leaving at most 41 seconds of reading.
+- 00:54:04–00:54:17: 1921 Universal Trade Code p. 13, word-reference table 2B; F2203-43 refined. Rendering excluded.
+- 00:54:54–00:55:09: 1921 Universal Trade Code p. 22, optional opening-mode instructions and worked example; rendering excluded.
+- 00:55:31–00:56:27: 1921 Universal Trade Code pp. 2–4, index of starred phrases, table widths and discount-table example; at least 3 seconds of rendering excluded, leaving at most 53 seconds of reading.
