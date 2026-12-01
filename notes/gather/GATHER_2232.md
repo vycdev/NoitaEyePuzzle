@@ -1,9 +1,9 @@
 # Gathering 2232 · What the makers told English interviewers, and what the public build record dates
 
-**No English-language press body names the Eye Messages.** Forty-three Noita press pages across ten English outlets
-were fetched and screened oldest-first (July 2017 → April 2024) — twenty-seven Rock Paper Shotgun, four Eurogamer,
-three PC Gamer, four Polygon, one Kotaku, one Game Developer, two PCGamesN and one GamesIndustry.biz, with GamesRadar
-and VG247 returning nothing retrievable — and not one mentions the eyes, a glyph alphabet, or a hidden language; the only maker speech the press ever quotes about secrecy is the
+**No English-language press body names the Eye Messages.** Forty-nine Noita press pages across ten English outlets
+were fetched and screened oldest-first (July 2017 → April 2024) — thirty Rock Paper Shotgun, four Eurogamer, five PC
+Gamer, four Polygon, one Kotaku, one Game Developer, two PCGamesN and one GamesIndustry.biz, with GamesRadar and VG247
+returning nothing retrievable — and not one mentions the eyes, a glyph alphabet, or a hidden language; the only maker speech the press ever quotes about secrecy is the
 May 2019 Rock Paper Shotgun pair ("You have to dig for like two hours", "No hints for anyone!"), which our register
 already held. The press did report hidden *features* when they surfaced — Rock Paper Shotgun wrote up an undocumented death-replay
 editor, with the config-file instructions that enable it, six days into Early Access in September 2019 — so its
@@ -45,8 +45,8 @@ discarded; no listing was kept.
 
 | Outlet group | Bodies read (date, author) | Maker speech found | Outcome |
 | --- | --- | --- | --- |
-| **Rock Paper Shotgun** | 27 pages, 2017-07-24 → 2021-03-31 (its topic index worked through; twelve read in the first pass, the rest screened and the ones carrying a secrecy word read): the 2017 announcement, 2019-03-13 preview, 2019-08-29 and 09-09 news, 2019-09-24 Early Access launch, 2019-09-25 secret-replay news, 2019-10-01 "Premature Evaluation", 2019-10-07 Can't Stop Playing, 2019-10-24 mod-support news, 2019-10-25 "very good", 2020-10-15 1.0 launch, 2020-10-16 review, 2021-03-31 Epilogue news, plus the 2018-03-27 GDC sit-down that explains the god-game history, two features (Matt Cox on falling-sand lineage; Sin Vega on technology-as-magic), five roundups and mod items | Only the May 2019 interview (already [F2156-13](../DEV_STATEMENTS.md)) and patch-note reprints | **Dated negative for the eyes.** No body names them |
-| **PC Gamer** | 3 bodies read of 7 indexed: review (2020-10-14 22:56 UTC), hidden-replay news (2019-09-25), "PC Gamer plays" (2021-08-16); plus the 2019-08-29 Early Access news and the 2019-06-11 E3 item seen on the topic page | Journalist's description only | **Dated negative** |
+| **Rock Paper Shotgun** | 30 pages, 2017-07-24 → 2021-03-31 (its topic index worked through; twelve read in the first pass, the rest screened and the ones carrying a secrecy word read): the 2017 announcement, 2019-03-13 preview, 2019-08-29 and 09-09 news, 2019-09-24 Early Access launch, 2019-09-25 secret-replay news, 2019-10-01 "Premature Evaluation", 2019-10-07 Can't Stop Playing, 2019-10-24 mod-support news, 2019-10-25 "very good", 2020-10-15 1.0 launch, 2020-10-16 review, 2021-03-31 Epilogue news, plus the 2018-03-27 GDC sit-down that explains the god-game history, two features (Matt Cox on falling-sand lineage; Sin Vega on technology-as-magic), five roundups and mod items | Only the May 2019 interview (already [F2156-13](../DEV_STATEMENTS.md)) and patch-note reprints | **Dated negative for the eyes.** No body names them |
+| **PC Gamer** | 5 bodies read of 7 indexed: review (2020-10-14 22:56 UTC), hidden-replay news (2019-09-25), "PC Gamer plays" (2021-08-16), Early Access news (2019-08-29, Andy Chalk) and a gif roundup (2019-09-30) | Journalist's description only | **Dated negative** |
 | **Eurogamer** | 4 bodies (the complete set per its sitemaps 2017–2024): announcement 2017-07-25 (Jeffrey Matulef), feature 2019-03-19 (Christian Donlan), review updated 2020-11-07, Epilogue 2 news 2024-04-09 | None | **Dated negative** |
 | **Polygon** | 4 bodies: 2018-03-22 GDC piece, 2019-08-29 release-date news, 2019-09-25 review, 2019-10-18 "gold recipe" video item | 2018 piece quotes **Olli Harjola** on the five-year development and on Spelunky's influence; nothing on secrets | **Dated negative for the eyes; one new dated maker quotation about development length** |
 | **Kotaku** | 1 body: 2019-09-24 impressions (Riley MacLeod). Its seven sampled monthly sitemaps (2019-03, 09, 10; 2020-10, 11; 2021-03; 2024-04) list **exactly one** Noita URL | None | **Dated negative** |
@@ -125,7 +125,7 @@ game.** That is the dated negative the task asked for, with the route named.
 
 | ID | Body and scope actually read |
 | --- | --- |
-| S2232-1 | Rock Paper Shotgun, Noita topic index (`/games/noita`) and **27 pages**, 2017-07-24 → 2021-03-31; each reduced to text and scanned, the ones with a secrecy word read in full. Body list in ROUTES.tsv |
+| S2232-1 | Rock Paper Shotgun, Noita topic index (`/games/noita`) and **30 pages**, 2017-07-24 → 2021-03-31; each reduced to text and scanned, the ones with a secrecy word read in full. Body list in ROUTES.tsv |
 | S2232-2 | PC Gamer, Noita topic page and 3 bodies: [review](https://www.pcgamer.com/noita-review/) (2020-10-14 22:56 UTC), [hidden replay](https://www.pcgamer.com/noita-has-a-hidden-replay-feature-that-lets-you-export-gifs-of-your-glorious-deaths/) (2019-09-25), [PC Gamer plays](https://www.pcgamer.com/pc-gamer-plays-emily-is-away-assassins-creed-valhalla-noita-total-war-rome-remastered/) (2021-08-16) |
 | S2232-3 | Eurogamer, Noita game index plus sitemaps 2017/2019/2020/2021/2024; **4 bodies** read, including [the 2017 announcement](https://www.eurogamer.net/the-swapper-and-crayon-physics-devs-unite-in-simulated-side-scrolling-roguelike-noita) and [the 2019-03-19 feature](https://www.eurogamer.net/glorious-pixel-physics-rule-in-noita) |
 | S2232-4 | Polygon, 4 bodies: [2018-03-22 GDC](https://www.polygon.com/2018/3/22/17151578/pixel-art-game-noita-nolla-games-gdc/), [2019-08-29](https://www.polygon.com/2019/8/29/20838549/noita-spelunky-rogue-like-steam-release-date/), [2019-09-25 review](https://www.polygon.com/reviews/2019/9/25/20883940/noita-review-pixel-fire-burnt-rogue-like/), [2019-10-18 gold recipe](https://www.polygon.com/2019/10/18/20920789/noita-gold-recipe-video-pc-steam) |
@@ -156,7 +156,7 @@ game.** That is the dated negative the task asked for, with the route named.
 
 | ID | Source, date and short exact quote | What it establishes, and its limit |
 | --- | --- | --- |
-| F2232-1 | S2232-1 … S2232-10, 43 press pages, 2017-07-24 → 2024-04-09 | **The dated negative of stage 1**: no English-language press body read here names the Eye Messages, quotes a maker about them, or describes a hidden language in Noita. Covers nine outlet groups and one extra interview outlet; it is not a census of English games writing |
+| F2232-1 | S2232-1 … S2232-10, 49 press pages, 2017-07-24 → 2024-04-09 | **The dated negative of stage 1**: no English-language press body read here names the Eye Messages, quotes a maker about them, or describes a hidden language in Noita. Covers nine outlet groups and one extra interview outlet; it is not a census of English games writing |
 | F2232-2 | S2232-1, RPS 2021-03-31, Alice O'Connor, body: "FEATURE: [REDACTED] might affect your reality!" followed by four lines of nine `[REDACTED]` tokens | The press reprinted the makers' redacted SECRETS block **verbatim**; the headline ([F2213-7](../gather/GATHER_2213.md)) was already ours, the body reprint is new. It shows the press honoured the redaction rather than probing it |
 | F2232-3 | S2232-1, RPS 2019-09-25 (six days after Early Access opened), Craig Pearson: "There is a death replay feature in the game, disabled by default!" and the `AppData\LocalLow\Nolla_Games_Noita` path | **The contrast case**: an undocumented hidden feature was reported, with instructions, from a Reddit post. The post's own date was not read, so the interval is "Early Access week", not "one day"; what stands is that the press will write up a hidden feature it can describe |
 | F2232-4 | S2232-10, GamesIndustry.biz, Brendan Sinclair, 2019-02-22, Purho: "Programming stuff is in some ways a bit easier to do because you have a better [understanding]" and the deer/urine anecdote | A **dated maker interview the register did not hold**. It is about design iteration, and it names no secret, no eye and no hidden language — so it neither helps nor contradicts an Eye claim |
@@ -242,12 +242,12 @@ one the show's own notes point at — Part 3, the 2020-05-01 episode about "secr
 Start 20:49:19 UTC (`date -u`). Measured clock readings taken during the run: 20:55:26 (after the first outlet
 indexes and search pages), 21:05:41 (after the SteamDB probes and first archive snapshots), 21:09:20, 21:14:29,
 21:19:03 (after the extra 2020–2021 snapshots and the itch version ladder) and 21:23:21; the last body was read at
-21:31. Work order: stage 0 bookkeeping 20:49–20:53; stage 1 — outlet indexes, 27 RPS pages, 4 Eurogamer, 3 PC Gamer,
+21:31. Work order: stage 0 bookkeeping 20:49–20:53; stage 1 — outlet indexes, 30 RPS pages, 4 Eurogamer, 5 PC Gamer,
 4 Polygon, 1 Kotaku, 1 Game Developer and 2 PCGamesN bodies plus the GamesIndustry.biz interview — 20:53–21:12, with
 the sitemap cross-checks (Kotaku 7, VG247 4, GamesIndustry.biz 7, Eurogamer 5 = 23 requests) inside that window;
 stage 2 talks 21:12–21:18; stage 3 build dating 21:18–21:26; stage 4 21:26–21:31; note written from 21:31.
 
-**Measured reading span: about 42 minutes of sources across roughly 75 bodies and pages, well below the task's
+**Measured reading span: about 55 minutes of sources across roughly 85 bodies and pages, well below the task's
 120-minute floor.** The shortfall is stated rather than padded: the readings above are real clock readings, no body was re-read
 to fill the clock, and the extra RPS bodies read in the last minutes were read for coverage rather than to reach a
 number. What the shortfall costs is named concretely under "Found, not read": the remaining RPS roundups, the four

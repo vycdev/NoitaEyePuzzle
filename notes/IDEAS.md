@@ -4,7 +4,7 @@
 
 I went looking for an English-language interview, talk or press piece in which a maker says something about the eyes
 or about hiding a secret that our statement register does not already hold, and I read the public build record that
-might date when the secret entered the game. Forty-three Noita press pages across ten English outlets came back empty: no
+might date when the secret entered the game. Forty-nine Noita press pages across ten English outlets came back empty: no
 English outlet ever names the Eye Messages, and the only maker speech the press quotes about secrecy is the May 2019
 "dig for like two hours / no hints for anyone" exchange we already had — although the same press reported a disabled
 death-replay editor one day after a player found it, so the silence is about the eyes and not about secrets in
@@ -21,7 +21,7 @@ untranscribed.
 
 | # | Hypothesis | Result | One numerical line |
 | --- | --- | --- | --- |
-| 1 | Some English press body names the eyes or quotes a maker about hiding a secret. | **NOTHING**: 43 press pages, 2017-07-24 → 2024-04-09, across RPS (27), Eurogamer (4), PC Gamer (3), Polygon (4), Kotaku (1), Game Developer (1), PCGamesN (2), GamesIndustry.biz (1), GamesRadar (0), VG247 (0), plus an uncited Wikipedia sentence. | 43 pages / 0 eye mentions |
+| 1 | Some English press body names the eyes or quotes a maker about hiding a secret. | **NOTHING**: 49 press pages, 2017-07-24 → 2024-04-09, across RPS (30), Eurogamer (4), PC Gamer (5), Polygon (4), Kotaku (1), Game Developer (1), PCGamesN (2), GamesIndustry.biz (1), GamesRadar (0), VG247 (0), plus an uncited Wikipedia sentence. | 49 pages / 0 eye mentions |
 | 2 | The press never covers hidden things, so its silence proves little. | **REFUTED, which sharpens the negative**: RPS reported an undocumented death-replay editor on 2019-09-25, six days into Early Access, with the config path to enable it (the source Reddit post's own date was not read). | Early Access week, 2019 |
 | 3 | The makers' GDC 2019 talk has a public abstract or slides. | **NOTHING**: the Vault page has one paragraph and no PDF link; the Vault search returns exactly one Nolla session; eight guessed `media.gdcvault.com/gdc2019/` names return 403 while a known deck returns 200 and a bogus name 403. | 8 probes / 0 decks |
 | 4 | The CoG 2021 keynote's date is its upload date. | **CORRECTED**: the conference programme places the keynote at 15:00–16:00 CET on Thursday 19/08/2021; the ITU upload is 2021-11-04 and even misspells the author as "Petri Perhi". | talk 2021-08-19 / upload 2021-11-04 |
@@ -36,7 +36,7 @@ untranscribed.
 | --- | --- | --- | --- |
 | I2232-1 | Branch-name census across the whole SteamDB archive: list every branch name and description the makers ever created. | None on values. Bounds what "secret" means in maker naming — an audience channel (press, influencers, modders), not a payload — and fixes the earliest secret-build date (between 2020-09-25 and 2020-10-29), which is later than the eyes' first community report and so dates nothing about the panels. | ~1 h, archive only. |
 | I2232-2 | Depot-name audit against the "engine-generated" claim, plus a check of whether the wikis and forums repeat it with or without the citation. | Indirect. If the claim is a wiki sentence that later pages copy, any argument from "the messages are not in the files" stands on nothing; our file-side finding that the eye data has no in-game reader must not be confused with it. | ~1.5 h, no game data. |
-| I2232-3 | Press-citation audit of 2024–2026 community claims: collect every sentence attributing a claim to a publication and check it against these 43 pages. | None on values. Expect zero verified press attributions, leaving the 2021 spoken confirmation as the only maker-side source. | ~2 h, community texts only. |
+| I2232-3 | Press-citation audit of 2024–2026 community claims: collect every sentence attributing a claim to a publication and check it against these 49 pages. | None on values. Expect zero verified press attributions, leaving the 2021 spoken confirmation as the only maker-side source. | ~2 h, community texts only. |
 | I2232-4 | Read the public captions of the 2020-04-03 … 2020-05-29 interview series, Part 3 first (its notes say "secrets in game culture"), for eye, secret, puzzle, hidden, message. | None on values, high value on dating: a pre-1.0 mention would put maker awareness before the community found the panels; a clean sweep is a dated negative for the maker's own voice in 2020. Needs ASR or an existing transcript — the episodes are MP3s with neither. | ~1 h if a transcript exists; 3–4 h with ASR. |
 | I2232-5 | Keyword sweep of two talk caption tracks (GDC 2019, CoG 2021) for eye/secret/puzzle/glyph, plus spot frames. | None on values. Turns "the maker never spoke about the eyes in these talks" into a dated negative, and would catch the one case that matters: a slide showing a panel. | ~1.5 h. |
 
