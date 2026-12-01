@@ -1,6 +1,21 @@
 # Gathering shortlist · December 1, 2026
 
-Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2225 note (December 1, 2026), which was reading only: the numbered diary was located in the museum's donated files rather than on any public host, so the order below is unchanged and nothing new qualifies as a glyph check.
+Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2227 note (December 1, 2026), which was reading only: no page beyond 2218's fourteen was found and no display-case photograph of a donated page exists, so the order below is unchanged and nothing new qualifies as a glyph check.
+
+## Addendum after step 2227 (December 1, 2026)
+
+Five documentary proposals from the 2227 note. None is a glyph check on its own; I2227-5 has a glyph-facing
+prediction and is the only one that could change a provenance reading. None is ranked into the twenty.
+
+- [I2227-1](gather/GATHER_2227.md#ideas) Copy-versus-original split: the museum's sketchbook label says the displayed notebook-group sheets are copies, so match paper edges, punch holes and stroke enlargement between J/K/L and the open notebook in `noita-0671`. About 1.5 hours, existing photographs.
+- [I2227-2](gather/GATHER_2227.md#ideas) Touring-window filter: the Noita display existed for 14 days at Kouvola (17–30.11.2022), 14 at Myyrmäki (6–19.11.2023) and 14 at Mosaiikki (27.11.–10.12.2023), so date candidate visitor photographs before reading them. About 1 hour.
+- [I2227-3](gather/GATHER_2227.md#ideas) Roll-up-only prediction: the touring version uses printed roll-ups, so no touring photograph should show a framed sheet; classify every frame seen at a tour as board, roll-up, screenshot or framed paper. About 1 hour.
+- [I2227-4](gather/GATHER_2227.md#ideas) Collection-scope test: the museum collects the games industry's work and excludes end products, so the donation should sit in the accession/archive trail and not in the object catalogue; query 2021 accession years and donor names when Siiri or Finna is reachable by a normal browser. About 1 hour, **blocked today**.
+- [I2227-5](gather/GATHER_2227.md#ideas) Two-hand vocabulary test: list design vocabulary shared by the LORE sheet and Teikari's notebook copies, and check whether the panels' drawing conventions occur on one side only; indirect, but it can move the panels' authorship. About 2 hours.
+
+Two corrections carried by this step. The 2225 devlog count is **49 unique post IDs** on a collapsed re-run, not
+50 (0 new either way), and the Vantaa 2023 schedule is **Myyrmäki 6–19.11** and **Mosaiikki 27.11.–10.12**, with
+Tikkurila hosting the food exhibition rather than Noita (corrects F2204-61).
 
 ## Addendum after step 2225 (December 1, 2026)
 

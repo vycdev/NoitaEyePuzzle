@@ -1,3 +1,54 @@
+<!-- Step 2227 rows, lane 1, 2026-12-01. Gathering only: no test was run, nothing was fitted. -->
+
+# Step 2227 — the museum's record of the donation, the touring displays, and pages beyond the fourteen
+
+I looked for the museum's own record of the 2021 Noita donation and for the later displays of the exhibition in
+Kouvola and Vantaa, and read the museum's annual reports, its collection policy, the two cities' event records,
+the organiser's programmes, a visitor's photo report and the curator's own full-size exhibition photographs. No
+published museum record names the donation: the 2021 report records the exhibition and the Noita day and says
+only that the collections grew to include "materials of the Finnish games industry", and the policy explains why
+— paper and archive material is catalogued by batch outside the public database, and born-digital material is
+called an open problem. The touring displays are now dated exactly: Kouvola 17–30 November 2022, Myyrmäki
+library 6–19 November 2023 and Mosaiikki 27 November–10 December 2023, with a visitor account of the Kouvola
+venue on 16 November, the day before the Noita display opened, and no photograph of a case holding a page at
+either city. Six 7.5–8.2k-pixel photographs from the curator's site and a 57-minute maker keynote on the game's
+design history added no page beyond the fourteen that 2218 transcribed, though the photographs' labels gave the
+logo sheet's full text and the museum's statement that the displayed notebook-group sheets are copies. Nothing
+readable appeared, nothing was tested or fitted, and the next cheap step is to separate originals from museum
+copies so that any mark on a sheet can be assigned to the right hand.
+
+| # | Hypothesis | Result | One numerical line |
+| --- | --- | --- | --- |
+| 1 | A dated museum record describes the 2021 Noita donation. | **NOTHING, but the silence is explained**: the 2021 report's only collection line names a class ("suomalaisen peliteollisuuden aineistoihin"); the policy catalogues archive material by accession batch outside Siiri and calls digital objects "a chapter of their own". | 3 reports read / 0 records of the donation |
+| 2 | The museum published annual reports through 2025 that might name the pages. | **NOTHING**: the series published is 2021 (flipbook+PDF), 2022 and 2023; no 2024 or 2025 report exists on either publications path. | 3 reports / 0 later |
+| 3 | The public catalogue (Siiri, Finna) can be searched for the donation. | **BLOCKED, not negative**: Finna 403 on root, search and API; Siiri is a JS application whose search endpoint returns 500. 2216's keyword result stands. | 3 Finna requests, 3× 403 |
+| 4 | The Kouvola display has a dated record. | **SIGNAL-grade fact**: the 2022 programme lists "Noita – peli-idean pitkä matka -näyttely 17.–30.11. Museokeskus Vapriikki" and "Noita-peli pelattavissa 17.–30.11."; the 2023 programme lists P.O.L.L.E.N and no Noita. | 14 display days in 2022 / 0 in the 2023 programme |
+| 5 | The Vantaa 2023 display has a dated record with venues. | **SIGNAL-grade fact**: Noita 6–19.11. Myyrmäki, 27.11.–10.12. Mosaiikki; Tikkurila showed the food exhibition, correcting F2204-61. | 28 display days / 2 venues |
+| 6 | A public photograph shows a display case with a donated page at a tour. | **NOTHING**: 17 photographs of the Kouvola venue on 16.11.2022 show a game in a glass case and no paper; Helmet 403 and never archived; Kyyti 403. | 17 photos / 0 pages |
+| 7 | A page beyond 2218's fourteen is visible in a curator's own photograph or a maker's talk. | **NOTHING**: six 7.5–8.2k-px photographs show only bodies A–F, I, J/K and M; a 172-frame sample of a 57:11 keynote has no paper on screen. | 6 photos / 172 frames / 0 new pages |
+| 8 | A new devlog capture has appeared since 2225. | **NOTHING**: CDX returns 49 unique post IDs, all in 2222's table, 0 new (the 2225 line's "50" is corrected to 49). | 49 IDs / 0 new |
+
+<!-- End step 2227 -->
+
+<!-- Folded notes/pending/step2223_IDEAS_ROWS.md (file removed) -->
+<!-- Step 2223 rows, lane 2, 2026-12-01. Gathering only: no test was run, no Eye input was read. -->
+
+# Step 2223 — what makes a hidden answer fair, in the trick-puzzle canon
+
+I read the puzzle-design literature on fair tricks: Dudeney 1919, Loyd's prefaces, Scott Kim, three modern
+puzzle-hunt guides, GCHQ's 2024 Christmas Challenge, the lateral-thinking genre and one psychology study of false
+"aha" experiences. The canon puts fairness in three things — all information present, one findable overlooked
+assumption, and a check that fires before the answer is confirmed — and adds a warning: a trick is legitimate
+only where the plain reading is proved impossible, and "obvious once seen" certifies nothing, because 37% of
+wrong solutions in one study drew above-average "aha" ratings.
+
+Tier 1 rows: 3 dated Dudeney/Loyd rules, 6 modern rule-sets, 7 GCHQ puzzles with one hint each, 2 published
+critiques of ambiguity, and 1 study with 1,778 solutions (63.2% wrong). Ten deferred ideas (I2223-1…10) are in
+[GATHER_2223](gather/GATHER_2223.md); the cheapest are I2223-3 (first-repeat checkpoint, 1 h), I2223-4
+(inventory-as-alphabet, 1 h) and I2223-2 (joint-window consistency, 1–2 h).
+
+<!-- End folded step 2223 -->
+
 <!-- Step 2225 rows, lane 1, 2026-12-01. Gathering only: no test was run, nothing was fitted. -->
 
 # Step 2225 — where the numbered diary lives, and what the makers say about hiding a secret
