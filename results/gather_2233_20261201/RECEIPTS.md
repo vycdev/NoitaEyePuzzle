@@ -214,3 +214,28 @@ cipher-variant and BIC results, adding none.
 No stamp in the note is later than the closing clock. The first sitting's 38-minute span and this
 sitting's ~40-minute body-reading window are stated separately in the note; the wall-clock span of the
 whole step is given there too.
+
+## Closeout sitting, 2026-12-01T22:50:53Z
+
+The continuation's work was already committed as `700d7a7bb` ("gather 2233 continuation: the export's own
+report, tools and Lotron bundle") and the tree held only another step's ignored `generated/oa1347/`. This
+sitting read this step's own note, this receipt and `notes/pending/step2233_IDEAS_ROWS.md` (public records,
+not sources), checked lane 3's not-yet-visited list in `RESEARCH_STATE.md`, and confirmed that no permitted
+unread body remained in the named order: the gate, pipeline, practice corpus and three papers are in the
+note; the 2162 list needs a login; the attachment CDN is dead; the fetched scratch had been deleted. It
+opened **no** body and adds **0** sources and **0** items. One counting correction was applied to the note's
+header: 72 source rows, of which S2233-21, -22, -23, -31, -62, -63, -67 and -68 are re-reads without second
+credit, leave **64 new sources**, not the 68 stated earlier.
+
+| Reading | UTC |
+| --- | --- |
+| closeout start, `git status` / `git log` | 2026-12-01T22:50:53Z |
+| note read, header check | 22:51:00Z |
+| pending rows and receipts check | 22:51:16Z–22:51:27Z |
+| lane-3 state list check | 22:51:40Z |
+| artifact-budget check (PASS) | 22:52:17Z |
+| final edits | 22:52Z; the closeout commit's own timestamp is the authoritative final stamp |
+
+Whole step: 21:06:54Z to the closeout commit at about 22:53Z ≈ 106 minutes wall clock; body-reading windows
+38 + 40 = 78 minutes. Both are below the 120-minute reading target and the whole-step span is under
+110 minutes; the shortfall is recorded in the note, not hidden.

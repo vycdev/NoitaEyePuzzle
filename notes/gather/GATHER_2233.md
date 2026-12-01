@@ -1,10 +1,13 @@
 # Step 2233 — the export's gate, its statistical pipeline, and its practice corpus
 
-Sources **68 new** · information items **35 numbered** (plus the first sitting's three † extras: 38 distinct,
+Sources **64 new** in 72 table rows (eight rows are re-reads without second credit: S2233-21, -22, -23,
+-31, -62, -63, -67, -68) · information items **35 numbered** (plus the first sitting's three † extras: 38 distinct,
 thirteen beyond the 25 guide, each reason stated) · ideas **9** · 15 practice instances tabulated ·
 3 papers read · step 2231's sitting confirmed already committed. The continuation of 2026-12-01
 21:46–22:49Z added 32 new sources plus four re-read locators (S2233-62, -63, -67, -68, no second
-credit), F2233-26..35 and I2233-8..9; nothing from the first sitting was re-read for credit.
+credit), F2233-26..35 and I2233-8..9; nothing from the first sitting was re-read for credit. A final
+closeout sitting (22:50:53Z onward) verified the committed records, found no permitted unread body left in
+the named order, and added **0** sources and **0** items.
 
 Five-line summary.
 
@@ -791,9 +794,19 @@ a **body-reading window of about 38 minutes**.
 audit and 50 journal entries); closing clock **2026-12-01T22:49:29Z**, taken before the final edits — a **second
 body-reading window of about 40 minutes**.
 
-**Whole step:** wall-clock span 21:06:54–2026-12-01T22:49:29Z = **102 minutes**; measured body-reading windows
-38 + 40 = **78 minutes**. The wall-clock span is below the continuation's 110-minute mark and the
-120-minute *reading* floor; both shortfalls are recorded rather than hidden. The cause is coverage, not haste: the
+**Closeout sitting (2026-12-01, after the continuation's commit `700d7a7bb`):** start **22:50:53Z**; tree
+check and note read 22:50:53–22:51:16Z; receipts and pending-rows check 22:51:27Z; determination that no
+permitted new body remained 22:52–22:55Z (the named order is exhausted: the gate, the pipeline, the practice
+corpus and papers are all in the note; lane 3's remaining routes are the login-walled 2162 list and the dead
+CDN, both already dated negatives; the fetched scratch had been deleted with the continuation's closeout, so
+nothing local was left to open). This sitting read only this step's own committed note, receipts and pending
+rows — public records, not sources — and opened **no** body, so it adds **0** sources and **0** information
+items. Its closing clock is the stamp on the commit below.
+
+**Whole step:** wall-clock span 21:06:54Z to the closeout commit at about **22:53Z** = **about 106 minutes**;
+measured body-reading windows 38 + 40 = **78 minutes**. The whole-step span is under the continuation's
+110-minute mark and the reading windows are below the 120-minute *reading* floor; both shortfalls are
+recorded rather than hidden. The cause is coverage, not haste: the
 first sitting opened 36 sources and the continuation 32 new (68 credited, plus four re-read locators), including the gate, both pipeline
 posts, 52 named journal entries, the full practice payload set, all three papers, the largest attachment
 (Lotron), the March report, four tools, the July sessions and the 2026-10-02 audit. What remains permitted
