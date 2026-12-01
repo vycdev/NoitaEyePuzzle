@@ -1,6 +1,6 @@
 # Step 2202 — early Eye sighting publication chains (checkpoint)
 
-A 2024 video reproduces an October 2020 Letaali post, with no verified side or panel label.
+A recovered November 2020 post links an accessible western-world clip with no numbered panel.
 A separate player's November account names east and west worlds, while its attachment is unavailable.
 The September 2021 player explicitly points to the wiki for a full image when giving a West 2 label.
 Seven later replies repeat one account; another early player described a similar, unpictured sighting.
@@ -8,7 +8,7 @@ No readable Eye text appeared; this checkpoint is incomplete and is not a 120-mi
 
 ## Sources
 
-Thirty-nine distinct public article, report or discussion bodies had selected passages read, including negative reads; eleven newly credited. File and revision metadata are not counted as bodies. English and German versions of a Cipherbrain publication are counted once. [Inventory](../../results/gather_2202_20261130/CHECKPOINTS.md#body-inventory).
+Forty-one distinct public article, report or discussion bodies had selected passages read, including negative reads; thirteen newly credited. File and revision metadata are not counted as bodies. English and German versions of a Cipherbrain publication are counted once. [Inventory](../../results/gather_2202_20261130/CHECKPOINTS.md#body-inventory).
 
 | ID | Source and scope |
 | --- | --- |
@@ -23,6 +23,8 @@ Thirty-nine distinct public article, report or discussion bodies had selected pa
 | S2202-9 | [Lymm, later November 18, 2025 wiki revision](https://github.com/Lymm37/eye-messages/wiki/Isomorphs-(Gap-Patterns)/27c9520c68ce1accc1cd9bf45f2d56476b6d978f), read 2026-12-01, selected significance and caveat prose. It retains the coincidence caveat while adding score discussion; reported probabilities and thresholds were not independently assessed. |
 | S2202-10 | [Something Awful page 98](https://forums.somethingawful.com/showthread.php?threadid=3899511&pagenumber=98), November 2020; read 2026-12-01, two non-developer posts selected by “eye”. They concern an ordinary perk and a username, not wall-Eye media. The page was previously skimmed in step 2157. |
 | S2202-11 | [Something Awful page 103](https://forums.somethingawful.com/showthread.php?threadid=3899511&pagenumber=103), November 2020; read 2026-12-01, two non-developer “eye” hits. They describe a portal structure and ordinary visibility effects, not wall-Eye media. The page was previously skimmed in step 2157. |
+| S2202-12 | [November 23 Reddit parent, March 5 archived state](https://web.archive.org/web/20210305041732id_/https://www.reddit.com/r/noita/comments/jzhm81/spoiler_whats_up_with_these_eyes_ive_never_seen/gpqkwwh/), read 2026-12-01. The archived page restores the previously deleted parent’s author, caption and video link. The reply discussion was already S2165-3. |
+| S2202-13 | [Floeka Muhka, “eyes above sky altar?”](https://www.youtube.com/watch?v=aWiMWD6RBso), uploaded November 23, 2020; metadata and three stills inspected 2026-12-01. The unlisted public 14-second video is linked from S2202-12; no glyphs were transcribed or compared. |
 
 ## Dated source chains
 
@@ -36,6 +38,7 @@ Capture dates below are not inferred from upload dates. A world number is not ne
 | [RajaNagaSoz reply](https://www.reddit.com/r/noita/comments/jlavzj/comment/gaokxcx/) | Unknown; no image linked. | October 31, 2020, 08:20:59 UTC; similar-looking eyes above the ancient lab, side and panel unknown. | No later attributable image identified. |
 | [November 9 east recording](https://www.reddit.com/r/noita/comments/jqvuei/) | Unknown. | November 9, 2020, 11:17:30 UTC; the author account is deleted. | Hark distinguishes his under-gold observations from the recording in a later reply, conditional on location; this does not prove a separate panel identity. |
 | [Hark November 9 post](https://arctic-shift.photon-reddit.com/api/posts/ids?ids=jr0dy7) | Unknown; original attachment unavailable. | November 9, 2020, 16:09:32 UTC; East 1 and West 1 are world labels. | Another Reddit thread cross-links the post. The earlier October 31 credited photograph is not proven to be the same capture. |
+| [flankzij November 23 post and linked clip](https://web.archive.org/web/20210305041732id_/https://www.reddit.com/r/noita/comments/jzhm81/spoiler_whats_up_with_these_eyes_ive_never_seen/gpqkwwh/) | Unknown. | Floeka Muhka’s linked video reports an upload at 13:27:41 UTC; flankzij’s post follows at 13:30:32 UTC on November 23, 2020 and says first west world, new game and no mods. | The original Reddit body is visible in the March 5, 2021 archive. The uploader and Reddit names differ; no identity equivalence or numbered panel is established. |
 | [Sir_Reginald510 December image](https://www.reddit.com/r/noita/comments/khcgwz/) | Unknown; the player describes a stitched experimental/beta view. | December 21, 2020, 07:22:00 UTC; east side, no numbered label in the caption. | A January 25, 2021 commenter links this same post, not a second capture. |
 | [LaytonGB East Lake gallery](https://www.reddit.com/r/noita/comments/l72r9g/) | Unknown. | January 28, 2021, 17:15:05 UTC; captions distinguish a cleaned image from the discovery view, with no numbered panel. | The same author links an [alternate image](https://i.imgur.com/O8XDpXw.png) at 17:16:12, saying the earlier upload was poor. No link to a particular 2020 capture is given. |
 | [BowsersFortniteParty East-world post](https://www.reddit.com/r/noita/comments/lxgs6w/) | Unknown. | March 4, 2021, 09:29:21 UTC; first eastern parallel world is qualified later, no fixed panel identity. | LaytonGB’s March 4 cleaned-image reply supplies a derivative; the March 5 “message 3 of 9” identification is a later reader's label with unspecified numbering convention. |
@@ -44,7 +47,7 @@ Capture dates below are not inferred from upload dates. A world number is not ne
 
 ## Information
 
-Fifteen new information items; all are attributed claims or source-chain observations.
+Sixteen new information items; all are attributed claims or source-chain observations.
 
 | ID | Source, date read, exact excerpt and relevance |
 | --- | --- |
@@ -63,6 +66,7 @@ Fifteen new information items; all are attributed claims or source-chain observa
 | F2202-13 | [GLoWhNo, 2024 video at 3:20](https://www.youtube.com/watch?v=q4o8Q252450&t=200s), visually inspected 2026-12-01: “has that been solved?” The video reproduces a Discord-post crop labelled Letaali and dated October 18, 2020, 6:08 PM as displayed, with an image and that caption. This is a dated later public reproduction, not the original Discord body; its time zone, image capture date, side and numbered panel are unspecified. The [community timeline](GATHER_2148.md#information) points to a same-date Letaali message, whose ID encodes 22:08:29 UTC under Discord’s snowflake format. That is consistent with the video’s displayed minute if its time zone is UTC−4, but the crop exposes neither its message ID nor its time zone, so the exact match remains unproved. No glyphs were transcribed or compared. |
 | F2202-14 | [GLoWhNo, 2024 video at 3:40](https://www.youtube.com/watch?v=q4o8Q252450&t=220s), visually inspected 2026-12-01: “Here’s what I think is happening”. A reproduced Discord-post crop attributes an October 20, 2020, 4:28 PM message to Striped, who proposes a terrain-generation explanation for the visible Eye display. The time zone is not shown and this is the speaker’s hypothesis, not a verified cause or a new player capture. A [timeline locator](https://discord.com/channels/453998283174576133/626180507323072512/768208934133432322) encodes 20:28:02 UTC, consistent with UTC−4 but not proof that the crop and locator are identical. The direct original remains unread. |
 | F2202-15 | [orionsayshi, January 9, 2026 archive discussion](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/silm%C3%A4-cryptography-817530812454010910.md#L76570-L76585), read 2026-12-01: “looked at so many properties”. In the same discussion as the reported interior-section range, the author cautions that a seemingly unusual property may have been selected after many looks. No declared search inventory or corrected significance appears in this passage. |
+| F2202-16 | [flankzij’s November 23, 2020 post, archived March 5, 2021](https://web.archive.org/web/20210305041732id_/https://www.reddit.com/r/noita/comments/jzhm81/spoiler_whats_up_with_these_eyes_ive_never_seen/gpqkwwh/), read 2026-12-01: “the first west world I went to”. The restored caption says new game and no mods and links [“eyes above sky altar?”](https://www.youtube.com/watch?v=aWiMWD6RBso). The accessible 14-second video’s public metadata names uploader Floeka Muhka, gives November 23, 2020 13:27:41 UTC and has an empty description; the Reddit post time is 13:30:32 UTC. The footage capture date, seed, build and numbered panel are unknown. The different uploader and Reddit names are not assumed to be the same person. Three stills were inspected for scene and labels only, with no glyph transcription or comparison. |
 
 ## Ideas
 
@@ -89,7 +93,7 @@ Fifteen new information items; all are attributed claims or source-chain observa
 
 - [Letaali replay](https://twitch.tv/videos/901816679?t=10153s), [October 18 Discord original](https://discord.com/channels/453998283174576133/626180507323072512/767509435462975539), January 10 FuryForged replay, and [Hark's November 9 image](https://preview.redd.it/8ghyjwwan8y51.jpg?width=1456&format=pjpg&auto=webp&s=2f88bc493a2c7c34b7e2e43ef76009797ad3654a) remain unverified originals. Prior access negatives are in [player records](../../results/gather_2165_20261130/PLAYER_RECORDS.md). Exact image-identifier searches did not locate a new public copy.
 - The [October 20, 2020 timeline message](https://discord.com/channels/453998283174576133/626180507323072512/768208934133432322) remains unread directly; the later video shows a dated Striped crop without a message ID.
-- The [November 23, 2020 deleted parent](https://www.reddit.com/r/noita/comments/jzhm81/) has surviving replies but no readable original body or verified attachment in the checked routes.
+- The live [November 23 Reddit parent](https://www.reddit.com/r/noita/comments/jzhm81/) remains deleted, but its caption, author and linked video were recovered from the March 2021 archive in F2202-16. The exact footage capture date and panel identity remain open.
 - The [January 28 deleted gallery](https://www.reddit.com/r/noita/comments/l72o6c/) retains metadata but no readable original body in the checked archive. The separate LaytonGB gallery remains the attribution source.
 - The January 2025 alignment capture yielded a partial inline text excerpt on closer inspection; its 2021 revision remains unlocated. The exact archived text-export route returned no capture.
 - The wiki atlas and text captions cannot prove any specific capture lineage without a cited source or permitted future image analysis. Further archive windows and workbook history remain.
