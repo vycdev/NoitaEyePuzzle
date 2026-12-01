@@ -1,3 +1,42 @@
+<!-- Step 2218 rows, lane 1, 2026-12-01 -->
+
+# Step 2218 — every photographed sheet of the donated notes
+
+All 175 photographs in the visitor album of the 2021 exhibition were opened at full size, and the
+donation's paper comes down to **fourteen distinct physical bodies**: twelve sheets or notebook spreads,
+one printed hacker-message panel, and a set of devlog printouts. Each is transcribed except the marks
+along the base of one altar drawing, which no public photograph resolves. Only the LORE sheet carries
+`SALAKIELI`, `JEMMAT` or `KUVAKIRJOITUS`; the only `eye` string in the material is the maker-coined address
+`treble.eye-knower@gmail.com` in the 2019 hacker message, and the only eye-shaped mark is a tool icon in the
+2012 build's interface. Two useful coincidences: `salakieli` is the game's own public name for its
+encrypted save files, and the LORE sheet's `ENCRYPTED LEADERBOARDS (email us)` carries the same two ideas,
+in the same order, as that 2019 message. Nothing was tested and no readable Eye text appeared.
+
+## Daily summary on December 1, 2026 UTC for step 2218
+
+I opened all 175 photographs in the public visitor album of the 2021 exhibition at full size and wrote down what each frame of paper actually says.
+The donation turns out to be photographed as fourteen separate paper objects, of which twelve are sheets or notebook pages, one is a printed hacker message and one set is devlog printouts, and all but one can be read.
+Only the 2019 lore list uses the words for secret language, stashes and picture-writing; no other photographed page mentions them, and no page uses the Finnish word for eye at all.
+The one eye-word in the material is the email address the makers left in the game's data in 2019, and the word for secret language is also the name the game gives its encrypted save files.
+No readable Eye text appeared and nothing was tested; the next useful step is to sort the sheet's Finnish words into terms the game really uses and terms the writer invented.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2218 / 1 | Open every image in the visitor album and count the paper bodies it shows. | None; inventory only. | **COMPLETED READING RUN.** 12 sources, 55 information rows, 3 ideas. 175 images seen, 77 at camera resolution; 46 images carry paper from 14 bodies; 52 object appearances. [Report](gather/GATHER_2218.md). |
+| 2218 / 1 | Transcribe each body from the sharpest public image, twice and at two zooms. | None. | Twelve of fourteen bodies transcribed; altar-spread base lettering below legibility at any public resolution. Four doubtful words listed per sheet. |
+| 2218 / 1 | Keyword pass for salakieli, jemma, kuvakirjoitus, silmä, eye and cipher vocabulary. | None; negative is the result. | `salakieli` 2 sheet lines + the game's save-file term; `jemmat` 1; `kuvakirjoitus` 1 (and 0 wiki hits); `silmä` 0; `eye` 1 (the 2019 email address); `encrypted` 2 sheet lines. |
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| F2218-2/3 | Gathering; no test | Album `hCLm0Ed`: 175 images, upload 2021-10-19; 45 carry paper from **14 bodies** — LORE sheet (3 photos), NIILO playtest (3), 2017 design note (3), envelope to-do (2), pathfinding note (3), logo sheet (3), 2016 genre sheet (3), shop sketch (3), notebook spread (4), physics spread (5), portal spread (3), altar spread (4), hacker message (4), devlog printouts (8). |
+| F2218-3/14 | Gathering; no test | The 2024 paper's figure 3 (1312×1749) is the sharpest public view of the LORE sheet and resolves line 3 as `SALAKIELI PALKINTO`; the sheet is A5–A6, not A4; `PO` is struck through before `TAIVAAN NUPPI`; no date or signature. |
+| F2218-16/19 | Gathering; no test | The only `eye` in the material is `treble.eye-knower@gmail.com` in the 2019 hacker message. `salakieli` is the game's public term for AES-CTR encrypted saves ("'Salakieli' translates to 'secret language'"), while `kuvakirjoitus` returns 0 wiki hits. |
+| F2218-42 | Gathering; no test | The LORE sheet's `ENCRYPTED LEADERBOARDS (email us)` matches the 2019 message's promised secret high-score table and its invitation to write in — an independent corroboration of the label's 2019 date. |
+| F2218-17/43 | Gathering; no test | The curators' thank-you letter says timeline entries may be "inspired by your contribution to our survey from 2021"; the Epilogue update (30.3.2021) itself added "uusia salaisuuksia". Both qualify dating arguments built on the boards. |
+| I2218-1 | Idea; not tested | Two-coinage split: classify each Finnish compound on the sheet as a shipped term, ordinary Finnish, or the writer's coinage. About 1 h. |
+| I2218-2 | Idea; not tested | Survey-contamination check on the three secret-bearing timeline entries. About 2 h. |
+| I2218-3 | Idea; not tested | Icon-vocabulary census for the eye pictogram in the 2012–2014 builds and in Noita. About 2 h. |
+
 <!-- Step 2216 rows, lane 1, 2026-12-01 -->
 
 # Step 2216 — the dissertation, the three researchers' other publications, and the museum's own record

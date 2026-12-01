@@ -1,6 +1,6 @@
 # Gathering shortlist · December 1, 2026
 
-Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2216 note (December 1, 2026), which was reading only: its maker- and museum-side sources yield no new glyph idea, so the order below is unchanged and the single glyph check from step 2214 joins at the end. The distinct carrier-form idea from step 2198 is retained in the ledger but is more expensive than the listed first checks. This ordering is a judgment, not a result of any new test.
+Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2218 note (December 1, 2026), which was reading only: the fourteen photographed sheets and their keyword pass yield no new glyph check, so the order below is unchanged and the single glyph check from step 2214 still sits at the end. The distinct carrier-form idea from step 2198 is retained in the ledger but is more expensive than the listed first checks. This ordering is a judgment, not a result of any new test.
 
 1. [I2140-3](gather/GATHER_2140.md#ideas) Two dictionary reset glyphs. Repeated pairs give a sharp necessary condition on a small fixed menu. About 20–40 minutes.
 2. [I2135-1](gather/GATHER_2135.md#ideas) Space falls on a fixed side of wraps by panel parity. It uses published layout and can be checked on withheld copies. About 25–45 minutes.
@@ -23,6 +23,15 @@ Twenty-one untested ideas from the gathering notes, ranked by a judgment of plau
 19. [I2151-1](gather/GATHER_2151.md#ideas) Shuffling within a complete span preserves its repeat multiplicities. With independently supplied spans, compare transferred agreement against exact-order and matched shuffle controls. About 1–2 hours.
 20. [I2166-1](gather/GATHER_2166.md#ideas) A common comma-free pair dictionary forbids aligned tails followed by aligned heads. The fixed framing gives a precise held-out comparison, conditional on that dictionary premise. About 45–60 minutes plus under one CPU minute.
 21. [I2214-3](gather/GATHER_2214.md#ideas) Indicator-slot census. If a short per-message key indicator sits at a fixed place, a few labels recur at one offset across the nine bodies and deleting that slot aligns the rest better; offsets 0–4 and lengths 1–3 give a small menu against matched controls. About 2 hours. The only step-2214 row that is a glyph check; the other eight are length arithmetic, unicity bookkeeping, a scorer damage profile or a documentary dispute census, and are not ranked here.
+
+## Addendum after step 2216 (December 1, 2026)
+
+Two documentary proposals from the 2216 note, neither a glyph check, so both sit outside the ranking:
+
+- [I2216-2](gather/GATHER_2216.md#ideas) Paraphrase-cluster test: if the writer was reading the *Celestial Ruby*, other sheet fragments should be paraphrases of its sentences in reading order. Worth listing because the step-2218 transcription now supplies the full sheet wording to test against. About 1 hour.
+- [I2216-3](gather/GATHER_2216.md#ideas) Hand-and-donor separation: compare the LORE sheet's letterforms with the labelled Petri sheet and the labelled Teikari spread. Step 2218 adds the two cleanest comparanda — the 2017 design note and the NIILO playtest sheet, framed side by side and photographed together twice — and notes that the two Petri-attributed sheets are on different paper stocks. About 2 hours, published photographs only.
+
+Left out on purpose: I2216-1, the label-year audit, because it repeats the dating method already proposed in [I2213-4](gather/GATHER_2213.md#ideas).
 
 ## Addendum after step 2210 (December 1, 2026)
 
