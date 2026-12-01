@@ -8,7 +8,7 @@ No Eye text appeared; this reading checkpoint has not met the requested 120 minu
 
 ## Sources
 
-One source is one distinct body actually read. Dates below are UTC. Fifteen newly credited bodies; this is a partial count.
+One source is one distinct body actually read. Dates below are UTC. Sixteen newly credited bodies; this is a partial count.
 
 | ID | Source and passage read | Coverage |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ One source is one distinct body actually read. Dates below are UTC. Fifteen newl
 | S2203-2 | [Bentley’s Second Phrase Code](https://people.duke.edu/~ng46/collections/bentleys-second-phrase-1945.pdf), 1945 reprint, instructions and preface pp. iii–vi, specimen XI p. ix, sample table p. 1 and mutilation directions pp. 777–779 | Text and specimen image. |
 | S2203-3 | [Clauson-Thue, ABC Universal Commercial Electric Telegraphic Code](https://people.duke.edu/~ng46/collections/abc-universal-code-1881.pdf), fourth edition, third issue, 1881, prefaces pp. iii–vi, example I p. vii and sample table p. 279 | OCR and indexed table. |
 | S2203-4 | [International Telegraph Service Regulations, London revision 1903](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.31.48.en.100.pdf), regulations VI–VIII, scan pp. 28–29 | English scan checked against heavily damaged OCR. |
-| S2203-5 | [New Zealand parliamentary correspondence on Lisbon](https://paperspast.natlib.govt.nz/parliamentary/AJHR1908-I.2.4.2.9/3), F-8 pp. 36–37, items 80–84 | British and New Zealand statements and a reported conference telegram; not the final treaty. |
+| S2203-5 | [New Zealand parliamentary correspondence on Lisbon](https://paperspast.natlib.govt.nz/parliamentary/AJHR1908-I.2.4.2.9/3), F-8 pp. 29–30 and 36–37, items 63 and 80–84 | British and New Zealand statements and a reported conference telegram; not the final treaty. |
 | S2203-6 | [Madrid Telegraph Regulations, 1932](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/4.5.43.en.101.pdf#page=18), Arts. 8–10, English pp. 12–13 | Text of regulations. |
 | S2203-7 | [Steven M. Bellovin, *A Look at Telegraph Codes*](https://www.cs.columbia.edu/~CS4HS/talks/codebooks.pdf), preliminary version 2009, §§3–4 and Figs. 7 and 14 | Secondary study using examples supplied by J. Reeds; its Bentley reference is the 1909 London new edition, not the 1918 American copy. |
 | S2203-8 | [Everybody’s Pocket Code](https://people.duke.edu/~ng46/collections/everybodys-pocket-1911.pdf), 1911, instructions pp. viii–ix, regulations extract scan p. 17 and specimen no. 2 pp. xix–xx | Instruction and printed worked table. |
@@ -27,6 +27,7 @@ One source is one distinct body actually read. Dates below are UTC. Fifteen newl
 | S2203-13 | [Jennifer Dumont, *Pick up the Pieces*](https://puzzledpint.org/files/4915/9457/1380/02_July2020_Meta.pdf), 2020, puzzle pp. 1–2 and [official solution](https://puzzledpint.org/archive-files/7515/9484/8886/04_July2020_Solutions.pdf) p. 6 | Printed pieces and visual solution; solution PDF already credited as S2191-10. |
 | S2203-14 | [Ian Tullis and Yar Woo, *Checkerboard*](https://www.mit.edu/~puzzle/2020/puzzle/checkerboard/), MIT Mystery Hunt 2020, puzzle page | Read board markup, text and supplied partial words. |
 | S2203-15 | [Official solution](https://www.mit.edu/~puzzle/2020/puzzle/checkerboard/solution/) to S2203-14 | Read author-described placement and extraction. |
+| S2203-16 | [*New South Wales Government Gazette*, 21 September 1841, p. 1269](https://gazette.slv.vic.gov.au/images/1841/N/general/80.pdf), notice on Marryat’s new edition | Printed notice inspected, distinct from the 1847 manual credited in S2181-3. |
 
 ## Information
 
@@ -61,6 +62,8 @@ All read 2026-11-30 or 2026-12-01 UTC as specified in the receipt. Excerpts are 
 | F2203-25 | S2203-13 pp. 1–2 and S2191-10 p. 6, 2026-12-01: “use your final instructions” | The puzzle provides cutout shapes and requires four prior answers to construct an intermediate instruction; the solution shows a positioned reference for the separate printed pint glyphs. The key and reading order are supplied through a multi-stage puzzle, not inferred from the glyph stream alone. |
 | F2203-26 | S2203-14–15, puzzle board and solution, 2026-12-01: “or any moves at all” | The board gives an 8×8 layout, two partial words and colored counters with initials or number patterns. The solution uses a specific 64-word speech passage to fill the board and then distinct external name lists for the two colors. The supplied fragments and subject clue anchor the procedure; it is not an unsupervised reading of an unknown alphabet. |
 | F2203-27 | S2203-7, pp. 13–15, 2026-12-01: “exact copy of the numbers” | Bellovin reproduces Bloomer’s 1874 directions for a shared handwritten double index: a chosen sentence points to a different codeword’s printed number and the chosen codeword points back to the original sentence number. Both correspondents need matching annotations in both directions. Bellovin’s speculation that few users completed it is not operational evidence. |
+| F2203-28 | S2203-16, p. 1269 notice, 2026-12-01: “numbering ... differs throughout” | The 1841 notice specifies a numeral-pendant announcement for the new edition, a separate answering signal when the recipient possesses it, and fallback to the old book when the answer is absent and the sender has that book. Edition compatibility is established through an explicit exchange before message lookup. |
+| F2203-29 | S2203-5, item 63, pp. 29–30; S2203-8, scan p. 17; S2203-10, Lisbon discussion, 2026-12-01: “word as a whole” | Before Lisbon the British administration proposed judging pronunciation against ordinary language usage across the whole word, rather than only its syllables. The correspondence presents this as a proposal; the later 1911 Pocket Code excerpt still states a syllable-based rule, and Friedman reports the whole-word proposal was rejected. |
 
 ## Ideas
 
