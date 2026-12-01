@@ -26,7 +26,7 @@ Finnish fixture and every historical answer artifact were not read or searched.
 
 ## Sources
 
-Bodies were read on 2026-12-01 between 17:44 and 19:5x UTC. A page already credited by an earlier step is
+Bodies were read on 2026-12-01 between 17:44 and 18:25 UTC. A page already credited by an earlier step is
 marked ▲ and is not counted again in the Information table; the row records only what the new reading
 added. Near-duplicates count once.
 
