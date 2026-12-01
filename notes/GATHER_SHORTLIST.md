@@ -1,6 +1,17 @@
 # Gathering shortlist · December 1, 2026
 
-Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2218 note (December 1, 2026), which was reading only: the fourteen photographed sheets and their keyword pass yield no new glyph check, so the order below is unchanged and the single glyph check from step 2214 still sits at the end. The distinct carrier-form idea from step 2198 is retained in the ledger but is more expensive than the listed first checks. This ordering is a judgment, not a result of any new test.
+Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2222 note (December 1, 2026), which was reading only: the makers' archive yielded one hidden five-bit word and no Eye design text, so the order below is unchanged and the single glyph check from step 2214 still sits at the end. The distinct carrier-form idea from step 2198 is retained in the ledger but is more expensive than the listed first checks. This ordering is a judgment, not a result of any new test.
+
+## Addendum after step 2222 (December 1, 2026)
+
+Six documentary proposals from the 2222 note, none a glyph check, so none enters the ranked twenty:
+
+- [I2222-1](gather/GATHER_2222.md#ideas) Find the host of the numbered 2014–2019 devlog pages seen in the exhibition; the Tumblr starts in 2017. About 1.5 hours.
+- [I2222-2](gather/GATHER_2222.md#ideas) Receipt census across the makers' games (eye, chime, ordered blocks, transformed map icons, style flags). About 2 hours.
+- [I2222-3](gather/GATHER_2222.md#ideas) Provenance of the 2019 word-based magic prototype and whether it survived into the shipped game. About 2 hours.
+- [I2222-4](gather/GATHER_2222.md#ideas) Search 2019–2021 Noita text for a question-form secret announcement at a panel-asset build. About 1 hour.
+- [I2222-5](gather/GATHER_2222.md#ideas) Catalogue the documented community error types around the ESA chain and compare with the Eye record. About 1.5 hours.
+- [I2222-6](gather/GATHER_2222.md#ideas) Five-bit convention census: does any other public maker string use A=1 five-bit groups? About 1 hour.
 
 1. [I2140-3](gather/GATHER_2140.md#ideas) Two dictionary reset glyphs. Repeated pairs give a sharp necessary condition on a small fixed menu. About 20–40 minutes.
 2. [I2135-1](gather/GATHER_2135.md#ideas) Space falls on a fixed side of wraps by panel parity. It uses published layout and can be checked on withheld copies. About 25–45 minutes.

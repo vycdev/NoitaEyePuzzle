@@ -1,3 +1,21 @@
+<!-- Step 2222 rows, lane 1, 2026-12-01. Gathering only: no test was run, nothing was fitted. -->
+
+# Step 2222 — the makers' earlier games and the development-blog archive
+
+The makers' public Noita blog was read through the Wayback Machine, because its live host has a certificate-name mismatch that was not bypassed. Its own sitemap lists 114 posts from July 2017 to October 2019, and 39 post bodies survive. No post title or body uses a word for secret, cipher, language, glyph, eye, puzzle or alphabet, but the 2019 launch-thanks post hides a plain five-bit string that spells "BACKGROUND".
+
+Five-sentence summary: I read the whole archived Noita development blog, the Environmental Station Alpha postgame guides and community threads, Hempuli's design interviews and blog posts about his small games, and the public Crayon Physics Deluxe record. No readable Eye text appeared and nothing was tested or fitted. The blog is mostly screenshots and short captions, with one maker note about a word-based magic prototype and one hidden five-bit word, "BACKGROUND". Environmental Station Alpha is the clear receipt case: a crib, eyes that appear on a correct code, a chime, and an ordered block display, with the full chain written up forty-three days after release. The next useful step is to find where the numbered 2014-to-2019 devlog pages seen in the exhibition actually live, since that diary is not on the Tumblr.
+
+| # | Hypothesis | Result | One numerical line |
+| --- | --- | --- | --- |
+| 1 | The Noita devlog archive is a maker design diary covering 2014–2021. | **NOTHING** for a design diary: 114 posts, 2017-07-21 to 2019-10-06; no 2014–2016 or 2020–2021 post; the numbered 2014–2019 printouts are not this host. | 114 posts / 2.2 years |
+| 2 | The devlog discusses secrets, ciphers, languages, eyes, glyphs or puzzles. | **NOTHING** at keyword level: 0/114 slugs and 0/39 bodies; one body carries a 5-bit string instead. | 0/114, 0/39 |
+| 3 | The only encoded maker string in the archive is a hidden word. | **UNCLEAR**: `00010-...-00100` decodes A=1 to BACKGROUND; no key, referent or community discussion found. | 10 groups / 1 word |
+| 4 | ESA's hunt supplied a per-step receipt before the ending. | **SIGNAL-grade fact, not a solve**: eyes on each of 13 codes, a chime for MWYA, ordered blocks above the clock, all eye blocks removed at the end; full guide 43 days after release. | 13 codes / 43 days |
+| 5 | The community record around that chain contains checkable errors. | **UNCLEAR**: a lockout myth, a wiki missing two endings, a sun/moon paraphrase, and a "no guides" memory contradicted by the 2015 guide. | 4 error types |
+| 6 | Baba Is You or Crayon Physics Deluxe hides a maker-supplied message. | **NOTHING**: Baba reuses the rule grammar (already F2213-26–30); Crayon has three style flags and a 120-star gate, and its "secret key" is a licence credential. | 0 hidden messages |
+
+<!-- End step 2222 -->
 <!-- Folded notes/pending/step2220_IDEAS_ROWS.md (file removed) -->
 <!-- Step 2220 rows, lane 3, 2026-12-01. Gathering only: no test was run. -->
 
