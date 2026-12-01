@@ -1,0 +1,13 @@
+# Step 2208 — pending rows for notes/IDEAS.md (lane 3, gather-only)
+
+Step 2208 read the community's own public inventories of unsolved, cut and unimplemented content and the eye page's status wording. No experiment, measurement, fit or family narrowing was run, and no readable Eye text appeared.
+
+Five-sentence summary for the ledger top: The community's modern wiki names the eye messages and the cauldron room as its two big unsolved secrets and keeps no cut-content page at all, only a twenty-two-item "unused" tag. The eye page's status sentence moved from nothing (2021) to "purpose unknown" (April 2022) to "known to contain a message" (December 2022) to "known to contain information" (January 2023), and has not changed since. The cauldron's page, by contrast, moved from a quoted developer line in 2021 to "unclear, possibly unfinished" in March 2025 and to "a scrapped secret / profound absence" in January 2026. In Discord the "were the eyes finished?" question is argued almost entirely by contrast with the cauldron, and the one line everyone quotes, "it is possible but even we don't know how", is an inscription in Hell rather than a developer statement. No readable Eye text appeared, and every follow-up this pass suggests is deferred.
+
+| Tier | Idea (one line) | Basis | Suggested next check | Cost |
+| --- | --- | --- | --- | --- |
+| 1 | The wiki's cut-content silence is a policy artefact, not evidence about any single asset. | GATHER_2208 F2208-10, F2208-43, F2208-44: "unused content is fine to document ... except content that isn't extensive enough"; no cut-content page exists and one was proposed on 2025-10-23 and never built. | Compare the 22 unused-category pages against the game's publicized feature lists. | 40 min |
+| 1 | Community statements that the eyes are "finished" track cauldron news rather than eye evidence. | F2208-39 to F2208-42, F2208-84: the cauldron page's status changed 2026-01-28 and the "eyes feel finished" statements cluster in February–May 2026. | Tabulate 2025–2026 status statements with dates and triggers from the pinned clone. | 60 min |
+| 1 | The "no sprites" and "eye sprites in the files" claims cannot both be exact; `hills2` terrain decoration is the natural bridge. | F2208-31, F2208-71: Fandom says the messages "do not have any sprites"; Lymm reports `hills2` "different eye sprites in the terrain generation" that he has never seen in game. | Reconcile the two against a public file listing; no glyph work. | 30 min |
+
+No SIGNAL, no Tier 2 promotion, no recovery-gate credit, no Eye input read or fit. Receipts: `results/gather_2208_20261201/`. Report: `notes/gather/GATHER_2208.md`.
