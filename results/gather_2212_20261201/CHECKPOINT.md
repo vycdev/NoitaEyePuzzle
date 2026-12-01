@@ -47,3 +47,8 @@ Lane 2, gathering only. Start recorded 2026-12-01 13:07:12 UTC (`date -u`).
 - 13:47 UTC: last read; note closed.
 
 Reading ended at 13:47 UTC. No further reads after this point.
+
+## Batch 7 (after the first commit, still gathering)
+
+- 13:50-13:51 UTC: Chaocipher primary material: Wikipedia *Chaocipher*; Moshe Rubin's "Current state of Chaocipher research" table; Chaocipher Exhibit 1 page. Byrne's own chapter 21 PDF is an image-only scan (zero extractable words) and was not read.
+- Reading stopped at 13:51 UTC.

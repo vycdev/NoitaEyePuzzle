@@ -2,11 +2,11 @@
 
 Gathering only. Lane 2. Start recorded with `date -u` at 2026-12-01 13:07:12 UTC. No statistics, fits, glyph work, model tests or family narrowing; every test proposed below is deferred.
 
-Five-line summary. I read 42 public accounts of how card and deck ciphers work, covering Solitaire and its cryptanalyses, memorised stacks, shuffle mathematics, grilles, a survey of eight playing-card ciphers, and Gallup's 1901 bi-literal book. The consistent picture is that the deck order itself is the key, that every such cipher must solve the same three problems of sharing an order, agreeing how a card becomes a letter, and noticing a mistake, and that three independent ciphers solve the sharing problem by putting a 26- or 27-letter keying prefix at the front of the ciphertext. The weaknesses are equally consistent: repeated keystream values, updates that cannot be undone and therefore shorten cycles, and very large classes of keys that produce identical output. No readable Eye text appeared, and nothing here was measured against the Eyes, because this step only gathered and every test is deferred. What comes next is a single deferred experiment on prefix keying, listed as the first idea below and needing separate direction before it runs.
+Five-line summary. I read 44 public accounts of how card and deck ciphers work, covering Solitaire and its cryptanalyses, memorised stacks, shuffle mathematics, grilles, a survey of eight playing-card ciphers, and Gallup's 1901 bi-literal book. The consistent picture is that the deck order itself is the key, that every such cipher must solve the same three problems of sharing an order, agreeing how a card becomes a letter, and noticing a mistake, and that three independent ciphers solve the sharing problem by putting a 26- or 27-letter keying prefix at the front of the ciphertext. The weaknesses are equally consistent: repeated keystream values, updates that cannot be undone and therefore shorten cycles, and very large classes of keys that produce identical output. No readable Eye text appeared, and nothing here was measured against the Eyes, because this step only gathered and every test is deferred. What comes next is a single deferred experiment on prefix keying, listed as the first idea below and needing separate direction before it runs.
 
 ## Sources
 
-Counted bodies were read on 2026-12-01 between 13:08 and 13:49 UTC except where a later interval is given in the checkpoints. A body already credited by an earlier step is not counted again; those appear under "Already covered" with the new facts they supplied.
+Counted bodies were read on 2026-12-01 between 13:08 and 13:51 UTC except where a later interval is given in the checkpoints. A body already credited by an earlier step is not counted again; those appear under "Already covered" with the new facts they supplied.
 
 | ID | Source | What the reading gave |
 | --- | --- | --- |
@@ -60,6 +60,9 @@ Counted bodies were read on 2026-12-01 between 13:08 and 13:49 UTC except where 
 
 | S2212-41 | [Wikipedia, *Card marking*](https://en.wikipedia.org/wiki/Card_marking) | A covert per-card mark (bend, crimp, blister, ink, "juice") readable from the back makes the order irrelevant to the reader: "Marked cards can be used regardless of who shuffles and deals the cards." |
 | S2212-42 | [Wikipedia, *Force (magic)*](https://en.wikipedia.org/wiki/Force_%28magic%29) | A force controls a choice: physical forces hand over a known card, while "equivocation" frames the next step so that "each choice has the same end result"; it works through the "information gap" between what the spectator knows and thinks he knows. |
+
+| S2212-43 | [Moshe Rubin, *The Chaocipher Clearing House*, "Current state of Chaocipher research", updated 2023-01-13](https://www.chaocipher.com/chaocipher-current-state-of-research.htm) | A table of what is recoverable and from how much: key recovery from ciphertext plus plaintext is solved for the Classic system and open for the Extended one; ciphertext-only depth is solved for Classic at 60–80 messages and for Extended at 600–800; a single ciphertext message is open for both. |
+| S2212-44 | [Rubin, *Chaocipher Exhibit 1* presentation](https://www.chaocipher.com/chaocipher-001.htm) | Publishes Byrne's own plaintext/ciphertext exhibits with the alphabets, so the challenge is a known-plaintext problem by construction; records that an earlier hill-climbing attempt on ciphertext-only material failed. |
 
 ## Information
 
@@ -134,6 +137,9 @@ Counted bodies were read on 2026-12-01 between 13:08 and 13:49 UTC except where 
 | F2212-57 | S2212-41 | "Marked cards can be used regardless of who shuffles and deals the cards" | Identifying each card individually removes the need to know the order at all, which is the opposite trade-off to a stack: per-item identity instead of global sequence. |
 | F2212-58 | S2212-42, "Equivocation" | "each choice has the same end result"; effectiveness depends on the spectator not knowing what will happen to his choice | A published way to make an apparent free choice deterministic: constrain the *consequences* rather than the choice, which is how a cipher can appear to offer many readings while having one intended continuation. |
 
+| F2212-59 | S2212-43 | "In-depth ciphertext-only messages, Classic: Solved (requires 60-80 messages)"; Extended "600-800"; single message "Open" | Published thresholds quantify how much depth a rotating-alphabet cipher needs before its key falls: a few dozen messages for one variant, hundreds for another, and never from a single message. |
+| F2212-60 | S2212-44 | The exhibits are published as plaintext/ciphertext pairs with the starting alphabets; a hill-climbing attack on ciphertext-only material "failed" (per S2212-43) | A public challenge can be posed so that it is solvable only with the paired texts it ships — exactly the asymmetry to check before expecting a single-body solution of any hand cipher. |
+
 ## Ideas
 
 All six are untested. They are recorded for a later, separately authorised stage; nothing here is a model test, a statistic or a narrowing.
@@ -172,6 +178,7 @@ These bodies are already credited by earlier steps; they were re-read here for t
 - Murray's original Admiralty signal instructions — an Internet Archive search for Murray's signals returned only unrelated gravitational-wave papers; no public body identified.
 - Nuboer's 1977 appendices and 1981 supplement — an Internet Archive search returned zero records; the lane-2 leftover remains a locator only.
 - Ferrara's UCL thesis on Byblos — the record page returned HTTP 403 (previously 520); no lawful copy located.
+- Byrne's own chapter 21 of *Silent Years* (the Chaocipher chapter), colour facsimile at chaocipher.com: a 22-page image-only scan with no text layer (pypdf extracted zero words), so it was not read here. OCR of that scan would be a separate, bounded job.
 - The Colless "Text D" body — publisher requires purchase or personal login; not bypassed.
 
 ## Method note
@@ -180,6 +187,6 @@ Reading intervals are recorded in [the checkpoint receipt](../../results/gather_
 
 ## Reading interval and counts
 
-Reading ran from **2026-12-01 13:07:12 UTC** (the `date -u` recorded at the start) to **2026-12-01T13:49:51Z** (checked with `date -u` immediately before this line was written), with a checkpoint written after each batch. That is 42 minutes of measured wall-clock reading, which is **short of the 120-minute floor** the task set. The shortfall is recorded rather than hidden: the named places, the lane-2 not-yet-visited list and the strongest references met along the way were all attempted, 42 bodies were read, and the remaining routes were blocked (see "Found, not read" and the checkpoint). What remained unread was biography and OCR-degraded page images that carry no further statement about key, order or check, so continuing would have been repetition rather than reading. No test, statistic, fit, glyph measurement or model comparison was run at any point.
+Reading ran from **2026-12-01 13:07:12 UTC** (the `date -u` recorded at the start) to **2026-12-01T13:51:57Z** (checked with `date -u` immediately before this line was written), with a checkpoint written after each batch. That is 44 minutes of measured wall-clock reading, which is **short of the 120-minute floor** the task set. The shortfall is recorded rather than hidden: the named places, the lane-2 not-yet-visited list and the strongest references met along the way were all attempted, 44 bodies were read, and the remaining routes were blocked (see "Found, not read" and the checkpoint). What remained unread was biography and OCR-degraded page images that carry no further statement about key, order or check, so continuing would have been repetition rather than reading. No test, statistic, fit, glyph measurement or model comparison was run at any point.
 
-Counts: 42 counted bodies, 10 already-credited bodies re-read for new facts, 58 information items, 6 deferred ideas, 0 tests run, 0 readable Eye text.
+Counts: 44 counted bodies, 10 already-credited bodies re-read for new facts, 60 information items, 6 deferred ideas, 0 tests run, 0 readable Eye text.

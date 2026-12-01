@@ -1,25 +1,51 @@
 # Step 2212 scratch manifest
 
-All files below are ignored scratch under `generated/gather_2212/`. They were fetched 2026-12-01 between 13:08 and 13:42 UTC with a generic client (no login, no cookies) and are kept only so the quotations can be re-checked. Nothing here is a source of truth for the note; the note cites the URLs.
+All files below are ignored scratch under `generated/gather_2212/`. They were fetched 2026-12-01 between 13:08 and 13:52 UTC with a generic client (no login, no cookies) and are kept only so the quotations can be re-checked. Nothing here is a source of truth for the note; the note cites the URLs.
 
 | file | bytes | sha256 (first 16) |
 | --- | --- | --- |
+| Card_counting.html | 301684 | 46ba058f52f69759 |
+| Card_counting.txt | 44135 | c7b281dc447f2db6 |
+| Card_manipulation.html | 249796 | 3f778b30d07e0378 |
+| Card_manipulation.txt | 23645 | f2d62d02f9853684 |
 | Card_stack.html | 430794 | b2d9a05d607e322e |
 | Cryptonomicon.html | 240258 | 94529899954d24e0 |
 | Cryptonomicon.txt | 32970 | e9096efd6be284b4 |
 | Eight_Kings.html | 52239 | 01aee454221f8f88 |
 | Fitch_Cheney.html | 52298 | dc4b842205680f2e |
 | Five_card_trick.html | 52443 | bf050342f7a6ade8 |
+| Marked_deck.html | 52249 | 1919ccad32294f7b |
+| Marked_deck.txt | 2042 | b95685af853a2f8e |
 | Memorized_deck.html | 52392 | 6e13ff5e577475d6 |
 | Mental_poker.html | 93901 | 3ad2757e076c4302 |
 | Mental_poker.txt | 17123 | a8bc537ba3c31c8a |
+| Riffle_shuffle.html | 295430 | 10743ed93b46f173 |
+| Shuffle_tracking.html | 97478 | ecc9c94426d2f215 |
+| Shuffle_tracking.txt | 6298 | 6511e0cd5bce6bea |
+| Shuffling.html | 295079 | 68d62cad6a6cf86d |
+| Shuffling.txt | 36329 | 796ebb3dc2d174c5 |
+| Stripper_deck.html | 184796 | 5edc872466a2c7ec |
+| Stripper_deck.txt | 21867 | 9377e71f35add4a2 |
+| Svengali_deck.html | 184790 | 5768e2b8994a71dd |
+| Svengali_deck.txt | 21867 | 79f24af2106041ac |
 | aldous.pdf | 672 | c002f179dab14ef0 |
+| bacon.html | 140001 | d414f590bf98cd2c |
+| bacon.txt | 11618 | c905690f1a0536ec |
+| byrne.pdf | 14151161 | 599ed8d68f6188ad |
+| byrne.txt | 21 | ab9f3e5c71b96d0c |
 | cardan_wiki.html | 110927 | 46e06b6d9021aa06 |
 | cardan_wiki.txt | 9697 | 7edc4350ed2c806b |
 | cardbc_wiki.html | 52849 | a48110f6cd848591 |
 | chameleon.pdf | 5754 | d1932bce9193992c |
+| chaoc_ex1.html | 59073 | 7a20878a2a4bd2b6 |
+| chaoc_ex1.txt | 21278 | 7924535a7d91983f |
+| chaoc_home.html | 23390 | 5e8410cb35419ae6 |
+| chaoc_state.html | 8164 | ea089aab4b64ddc9 |
+| chaoc_state.txt | 1739 | 3b9ca84d300f4775 |
 | ciphermuseum.html | 34346 | 401a0dd76ede5e94 |
 | ciphermuseum.txt | 7329 | 8d74ef1830742f49 |
+| daga.html | 72069 | 4f4ff4067a37ce27 |
+| daga.txt | 6304 | 56b3d8403ab331ef |
 | de_sol.html | 54870 | acab2762c513a34e |
 | de_sol.txt | 2091 | caa0cec88b2e1e71 |
 | deceptionary.html | 24272 | bc71914deb23239b |
@@ -36,6 +62,7 @@ All files below are ignored scratch under `generated/gather_2212/`. They were fe
 | faro_wiki.html | 221851 | c85407591cfc723c |
 | faro_wiki.txt | 14695 | 1be061efcf4ce82b |
 | ferrara.html | 5624 | 04235b33ff064ae5 |
+| finalize_time.py | 834 | 88b3f2fecf897fa2 |
 | fr_sol.html | 79266 | 3c16f7a720b051b1 |
 | fr_sol.txt | 7446 | 61bda71cb5b3fcf0 |
 | gallup.txt | 908545 | 6f638701cea297a9 |
@@ -60,12 +87,15 @@ All files below are ignored scratch under `generated/gather_2212/`. They were fe
 | ngperrin.html | 97533 | 2c88918331cb442f |
 | ngperrin.txt | 11844 | 14d8ce958f701da6 |
 | nub.json | 309 | 1956cfd55cc3cd07 |
+| nullw.html | 140082 | ed1a5f45cc87e0b3 |
+| nullw.txt | 12980 | efd337859d251305 |
 | oeis.txt | 13222 | b803e29edf857e88 |
 | pentagon.pdf | 1096005 | b4c4c467be71d5c6 |
 | pentagon.txt | 170683 | 5842a1a36591173c |
 | pm.json | 1100 | e1f949c6f19c88ad |
 | pogorel.pdf | 5750 | 72f8e9793fe953cf |
 | popham.txt | 90375 | 74ab76f5af0a91be |
+| rubin.pdf | 236 | 9448f8a1159c9b14 |
 | schneier.html | 76227 | 8f8c7948846c43e7 |
 | schneier.txt | 25408 | b73a35bd6c0c6f51 |
 | sere.pdf | 374823 | b27711472693a8ae |
@@ -104,3 +134,11 @@ All files below are ignored scratch under `generated/gather_2212/`. They were fe
 | toponce_post.html | 5687 | ad4c905d84ec69e1 |
 | toponce_wb.html | 14075 | b1a9b39067e68f4f |
 | toponce_wb.txt | 751 | 213483ca44909164 |
+| x_Card_marking.html | 128069 | 2ea5994f0354afa0 |
+| x_Card_marking.txt | 13397 | 4ece95a8cfb47c4d |
+| x_Chaocipher.html | 136570 | 76785ba4e8facb7b |
+| x_Chaocipher.txt | 16896 | 32d28545f8e8d532 |
+| x_Crimp_(cards).html | 52373 | 8bcca65d9a091c66 |
+| x_Crimp_(cards).txt | 2054 | af716db57539dd97 |
+| x_Force_(magic).html | 87600 | ac4c058ac1b5080a |
+| x_Force_(magic).txt | 5298 | c5dc8bfd46e1234b |
