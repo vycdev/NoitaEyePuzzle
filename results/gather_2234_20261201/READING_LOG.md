@@ -1,0 +1,237 @@
+# Reading log · step 2234 · lane 2
+
+Start (UTC): 2026-12-01 21:24:56. Reading only: no statistic on the eyes, no fit,
+no test run, no render.
+
+Working directory for fetched bodies: `generated/gather_2234/` (untracked, not
+git-ignored; deleted after the receipts were written — see the closing note).
+Clock note: every body's fetch time below is the file's own UTC modification time
+(the exact byte that was read), and the stage boundaries are the neighbouring fetch
+times. An earlier draft of this log carried estimated checkpoint times; it was
+rewritten from the file times at 21:52 UTC and the estimates are withdrawn.
+
+## Stage 0 — bookkeeping (21:24:56–21:25:20 UTC)
+
+`git status --short` empty; `git log -3` tip `e7f33340b` (gather 2230). No uncommitted
+2230 continuation files were present at start, so nothing of 2230's was touched; the
+stage-0 gate is recorded as clean (a clean tree is the whole state — the instruction
+was to leave present 2230 files alone). Created only `generated/gather_2234/`,
+`results/gather_2234_20261201/`, `notes/gather/GATHER_2234.md` and
+`notes/pending/step2234_IDEAS_ROWS.md`.
+
+## Stage 1 — NIST SP 800-22 Rev 1a (21:25:24–21:27:00 UTC)
+
+Body: NIST, *A Statistical Test Suite for Random and Pseudorandom Number Generators for
+Cryptographic Applications*, SP 800-22 Rev 1a, April 2010, 131 pp.
+Route: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-22r1a.pdf
+(7,583,475 bytes, fetched 21:25:24), text layer via pypdf 7.2.0.
+
+Quoted minimums per test read (sections as printed):
+- 2.1 Frequency: "a minimum of 100 bits (i.e., n >= 100)".
+- 2.2 Block frequency: 100 bits, plus "M >= 20, M > .01n and N < 100".
+- 2.3 Runs: 100 bits.
+- 2.4 Longest run: n = 128 at M = 8; 6,272 at M = 128; 750,000 at M = 10^4.
+- 2.5 Binary matrix rank: "n >= 38MQ", 38,912 bits at M = Q = 32.
+- 2.6 DFT: 1,000 bits.
+- 2.7 Non-overlapping template: "a minimum of 10^6 bits"; N·(min pi) > 5; m = 9 or 10.
+- 2.8 Overlapping template: the same parameter families, N <= 100, M > 0.01n.
+- 2.9 Maurer's Universal Statistical: "n >= (Q+K)L", 387,840 bits at L = 6.
+- 2.10 Linear complexity: n >= 10^6, 500 <= M <= 5000, N >= 200.
+- 2.11 Serial: "m < floor(log2 n) - 2".
+- 2.12 Approximate entropy: "m < floor(log2 n) - 5".
+- 2.13 Cumulative sums: 100 bits.
+- 2.14 and 2.15 Random excursions and variant: "a minimum of 1,000,000 bits" each.
+- 4.3: "the sample should be on the order of the inverse of the significance level";
+  1000 sequences at alpha = 0.001.
+- 5.4 / Fig 5-1: 100 sequences at alpha = 0.01, "minimum pass rate ... approximately
+  = 0.960150".
+- 4.2.2: the P-value-of-P-values chi-square needs "at least 55 sequences".
+
+Caveats quoted: §1.1 "no specific finite set of tests is deemed 'complete'"; §1.3 beta
+"is not a fixed value"; §4.3 "asymptotic approximations are used in determining the
+limiting distribution ... more difficult to address for short length sequences"; blocks
+near log2 n empirically unreliable beyond m = 14 at n = 10^6; §3.11 "it is a common
+mistake to assume that psi^2_m has the chi-square distribution ... the frequencies are
+not independent".
+
+Correction recorded 21:52 UTC: the first pass wrote 2.9 as "approximate entropy"; the
+table of contents (2.9 Maurer, 2.12 approximate entropy) showed the error. The note's
+F rows carry the corrected attribution.
+
+## Stage 2 — expected-count rule and chi-square power (21:26:48–21:28:20 UTC)
+
+Routes tried and outcomes:
+- Cochran 1954 (Biometrics 10:417–451): JSTOR/doi 10.2307/3001616, only a Scholar
+  snippet visible. **Dated negative 21:26:48 UTC (the fetched page is a refusal):
+  paywalled, no open mirror in two searches.**
+- Cochran 1952 (Ann. Math. Statist. 23:315): Project Euclid and the DOI resolver served
+  an Incapsula challenge. **Dated negative 21:37:37–21:37:42 UTC.**
+- "The Tale of Cochran's Rule" (TAS 2017): Cloudflare. **Dated negative 21:26:48.**
+- D. Howell, Methods8 supplement, University of Vermont, 4 pp, 21:27:04. Public.
+- I. Campbell, Statistics in Medicine 2007 author preprint, 29 pp, 21:28:11. Public.
+- G*Power tutorial, statpower.net, 43 pp, 21:27:47. Public.
+
+Rule and basis: Howell gives the rule and its basis (the chi-square approximation
+"worsens with small expected frequencies"; a 2x2 with four per margin admits only 8, 2
+and 0), the "at least five" rule, and Cochran's own admission that "the number '5'
+seems to have been chosen arbitrarily". Campbell gives Cochran's tolerance (a 20% error
+in actual type-I error, "up to 1% at the 5% level, and up to 0.2% at the 1% level"), the
+"arbitrary" and "may require modification" statements, and the redundant N >= 20 rule.
+
+Power: G*Power tutorial, "lambda ... is given by N w^2"; df = m - 1 minus estimated
+parameters; Example 1 (10 intervals, df = 7, w = 0.1, alpha = .05, power .95) gives
+N = 2,184, lambda = 21.84, critical 14.0671, actual power .9500. Cross-checked by the
+pwr vignette (21:39:36) and the ProbLab table (21:39:50), which add Cohen's three
+benchmarks and the required noncentrality by df.
+
+## Stage 3 — closeness testing and the Chernoff–Stein exponent (21:28:57–21:31:40 UTC)
+
+Bodies: Batu et al. FOCS 2000 (21:28:57); the JACM 2013 version (21:28:58); Chan et al.
+arXiv 1308.3946 (21:29:25); Goldreich ch. 11 (21:29:00); Cover & Thomas ch. 11
+(21:31:21); the high-confidence STOC 2021 paper (21:37:51, read inside this stage's
+window for the δ-dependence); the Canonne survey (21:36:09, no new item).
+
+Stated complexities and the correction are recorded in the note's F rows. The one
+substantive correction in the literature itself: the 2000 lower-bound proof "had gaps"
+(the journal version's words are "there were gaps in the proofs"), and the algorithm's
+ε exponent moved from -4 to -8/3.
+
+## Stage 4 — selection, forking paths, FDR, selective inference (21:32:44–21:35:20 UTC)
+
+Bodies: Gross & Vitells (21:32:44); Gelman & Loken (21:32:46); Safe Testing (21:32:44);
+Taylor & Tibshirani via PMC (21:34:08); Dobriban 2026 via PMC (21:34:43); Genovese's
+FDR tutorial (21:35:15). The BH primary is closed: **dated negative 21:33:14 UTC
+(Semantic Scholar reports openAccessPdf CLOSED; JSTOR served an HTML refusal)**; the
+procedure is credited through the mutoss reference page (21:46:05) and the 2026 paper.
+Taylor & Tibshirani's own PDF was refused by a bot check (21:33:44–21:33:56); the PMC
+full text was used instead.
+
+## Extra NIST minimums (21:43:20–21:43:50 UTC)
+
+Read in the same body: §2.5.7, §2.6.7, §2.10.7, §2.13.7, §2.14.7, §2.15.7 (listed with
+stage 1 above) and §2.11/§2.12's block-size rules.
+
+## Stage 6 — lane 2's remaining list (21:36:09–21:37:51 UTC)
+
+- Closeness-testing follow-up: Canonne's survey, Theory of Computing Graduate Surveys 9
+  (2020), 100 pp, 21:36:09. Its theorems 5.1 and 5.9 restate Chan et al. and Goldreich
+  with explicit "tight" language; counted as a source, no separate item.
+- High-probability follow-up: Diakonikolas, Gouleakis, Kane, Peebles, Price, STOC 2021,
+  14 pp, 21:37:51. δ-explicit closeness bound; the remark that black-box confidence
+  boosting costs Theta(log(1/δ)).
+- 2230 "found, not read", model paper: Mizuki & Shizuya, IEICE E100-A(1):3–11, 2017,
+  10 pp, 21:36:47. Lower bounds in §6; the 2016 non-uniform-shuffle attribution in §7.1.
+- 2230 "found, not read", non-uniform shuffle: Saito et al., TPNC 2020, 12 pp, 21:36:58.
+  Special physical cases; earlier implementations "handle a limited class".
+  The ACM AsiaPKC '16 body itself was not fetched (no exact DOI identified); the claim is
+  credited only through those two author-side bodies, as stated in F2234-25.
+
+## Extra estimation minimum, NIST SP 800-90B (21:43:44 UTC)
+
+84 pp, 1,043,696 bytes. §3.1.1: "A sequential dataset of at least 1 000 000 sample
+values obtained directly from the noise source ... shall be collected for validation";
+smaller sets "shall contain at least 1000 samples"; restart matrix 1000 x 1000.
+
+## Lower-bound primaries (21:48:59–21:49:00 UTC)
+
+- L. Paninski, coincidence-based uniformity test, IEEE Trans. Inform. Theory 2008,
+  6 pp. "N eps^2 >> m^{1/2} ... (this condition is both sufficient and necessary)";
+  the sparse regime N = o(m); birthday-problem connection.
+- P. Valiant, *Testing Symmetric Properties of Distributions*, SICOMP 2011, 10 pp.
+  Theorem 1 (Omega(n^{2/3}) for equal-versus-1/2-far); Theorem 2 (n^{1-o(1)} for the
+  robust alpha-versus-beta version).
+
+## Later reading, 22:00–23:15 UTC (full-paper passes and verification)
+
+Each entry is a body already fetched; the times are when the section was read.
+
+- Goldreich §11.1.2–§11.3.3 (22:00–22:20): the m-tuple definition; the two-step
+  reduction and its Ω(n/log n) closeness cost; Theorem 11.12 and the collision-profile
+  remark; Algorithm 11.3's accept rule c/C(s,2) < (1 + 2ε²)/n; the flattening filter.
+- Diakonikolas et al. §1.2–§1.4 (22:00–22:15): Definition 1.1, the multiplicity
+  motivation, the KL-divergence formulation of the confidence floor, the four-sample
+  closeness statistic, the collections theorem, and the lower-bound sketch.
+- Cover & Thomas §11.1–§11.4 and §11.7–§11.9 (22:05–22:25): the four type equations
+  including |P_n| ≤ (n+1)^|X|, Theorem 11.1.4, Sanov's theorem 11.4.1, the
+  Neyman–Pearson lemma, Stein's lemma and the Chernoff-information theorem.
+- NIST §2.5–§2.12 and §3.1–§3.15 (22:05–22:25): the full minimum table, the
+  "all subsequent tests are conditioned on" sentence, the linear-complexity rebuttal,
+  the approximate-entropy limiting law (χ² with 2^m df) and its flat-m-gram extreme,
+  the matrix-rank and cusum statistics.
+- Paninski, full paper (22:10–22:20): Lemma 1's N²ε²/m signal, the sparse-regime
+  restriction, and the matching lower bound.
+- Valiant, full paper (22:10–22:20): "collisions describe all", the Wishful Thinking
+  and Low-Frequency Blindness theorems, and the three lower bounds.
+- Batu et al. 2000 §2–§3.3 and the JACM §1 (22:15–22:25): the big-element filter,
+  Theorem 10's hard pair, and the journal's restatement.
+- Chan et al. §1–§5 (22:15–22:25): the closeness statistic, Proposition 3, the robust
+  ℓ2 result, and the lower-bound construction built from permuted distributions.
+- Gross & Vitells §1–§4 (22:15–22:25): the nuisance-parameter framing, the O(10^7)
+  brute-force remark, and the toy trial-factor figures.
+- Taylor & Tibshirani §2–§3 (22:20–22:30): the polyhedral selection, the truncated
+  normal with c = 4.3, d = 6.3, the FWER remark and the ForwardStop rule.
+- Gelman & Loken §1–§4 (22:20–22:30): the arm-circumference example and the
+  low-power sentence.
+- MedCrave tutorial, full text (22:20–22:30): the independence requirement, the
+  Cramér's V formula, the worked χ²(2) = 6.00 example and the p-value caution.
+- poolr documentation (22:05): the four M_eff formulas and the "no general solution"
+  caveat on constructing R.
+- NIST SP 800-90B §3 (22:00): the validation minima and the estimator strategy.
+
+No new information items were created in this pass; every sentence above either
+sharpens an existing F row or is recorded here only. The two additions that changed a
+row's content were (i) the dense-regime distinction for the √m/ε² law, which corrects
+how Paninski's sparse-regime result applies to an 83-cell corpus with 1,027 samples,
+and (ii) the 2^830 Sanov prefactor, which quantifies why the asymptotic exponent is
+not usable at this n.
+
+## Verification pass, 22:12–22:30 UTC (repository notes, no new bodies)
+
+- Re-read the eye facts actually cited: EYE_FACTS facts 2, 3, 6, 7, 8, 9 and the
+  "Controlled measurements and limits" section (the step-1247 histogram χ² of
+  155.4469 against [85.2970, 152.2142], p = .05970, from a manufactured English
+  source prior). This is quoted in the note as a recorded result; nothing was
+  recomputed on the eyes.
+- Re-read CLEANROOM_20261110 §"the new finder" for fact 8's calibration: "It chooses
+  10 bits, with 20 windows across 20 nulls. This is a finite calibration mean, not a
+  proven population expectation."
+- Re-read REDTEAM_INVARIANT_20261105 for fact 6's control: "They yield 1 detected
+  window, 1 false, in 1/8 packets ... a small conditional calibration sample with
+  overlapping windows, not independent Bernoulli trials".
+- Re-read GATHER_2228.md's idea table and GATHER_2230.md's scope, and the ranked
+  twenty-one in GATHER_SHORTLIST.md, to check the six new ideas for overlap; none
+  duplicates a ranked proposal, and the nearest neighbour (I2228-1) is distinguished
+  in the note's "Already covered" section.
+- Power-code control: the same noncentral-χ² routine reproduces the G*Power tutorial's
+  Example 1 (df 7, N 2,184, w .1 → .9500) and three pwr-package worked values
+  (w .3, α .05, power .90, N = 140.5993/157.461/171.1672 at df 2/3/4) before being
+  applied at df = 82. Recorded in ARITHMETIC_CHECK.json.
+
+## Second verification block, 22:12–22:40 UTC (four small bodies fetched new)
+
+These are new bodies, not re-reads, fetched after the main pass to close two gaps
+(effect-size conversions and FWER controls):
+
+- MetricGate, *Cohen's w vs Cramér's V* (19 KB HTML, 22:12): w = √(χ²/N), V =
+  √(χ²/(N·min(r−1,c−1))), "for df > 1 the maximum possible value of w grows with √df".
+  This is the one source behind the w = V·√df conversion in F2234-12.
+- A public R walk-through, *Sample size calculations for chi-squared tests* (22:12):
+  four worked `pwr.chisq.test` values used only as the power-arithmetic control.
+- Menyhart, Weltz & Győrffy, *MultipleTesting.com*, PLoS ONE 2021, via
+  multipletesting.com/publication (22:14): the full correction tutorial — Bonferroni,
+  Šidák, Holm (worked n = 500 example), Hochberg, BH, BY, q-values.
+- Tidy Ecology, *Family-wise error and the Bonferroni correction* (22:19): the three
+  FWER formulas with their dependence conditions, quoted in F2234-21.
+
+Attempted and refused this block: the PMC HTML of PMC3263024 served a reCAPTCHA
+challenge at 22:14 UTC; the same material was taken from the two tutorials above.
+
+## Closing clock
+
+Bodies were read from 21:25:24 to about 22:20 UTC (55 minutes of literature time), and
+repository notes were re-read for the eye facts between 22:05 and 22:30 (about 25
+minutes). That is about 80 minutes of reading, below the task's 120-minute reading
+floor. The shortfall is recorded here rather than papered over: the remaining wall time
+went to the receipts, the 77-quote re-check, the power-control re-runs and the final
+read of this note, and no padding reads were added after the source set stopped
+producing new structure.

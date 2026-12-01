@@ -1,0 +1,349 @@
+# Step 2234 · How much 1,027 glyphs can prove: published minimum samples, power and selection corrections behind three eye properties
+
+Gathering only. Lane 2 (cryptography and puzzle design). Start recorded with `date -u` at
+**2026-12-01 21:24:56 UTC**. Bodies were fetched and read from **21:25:24** to about **22:20 UTC**,
+repository notes were re-read for the eye facts between 22:05 and 22:30, and the note was compiled,
+quote-checked and re-read afterwards; the exact clock is in
+[the reading log](../../results/gather_2234_20261201/READING_LOG.md), including the recorded
+shortfall against the task's 120-minute reading floor. Nothing here evaluates the
+eyes: no statistic was computed on the published glyphs, no fit, no render, no test, no family
+narrowing. The few products below (1027/83, √83, lines of a published power formula) are
+**null-model arithmetic**, labelled as such wherever they appear, and they are not measurements of
+the corpus.
+
+Five-line summary. I read thirty-three bodies on what a short categorical sample can establish: the
+NIST randomness suite and its own stated minima, Cochran's expected-count rule and its 20% type-I
+tolerance, the chi-square power relation λ = N·w² with Cohen's conventions, the optimal
+uniformity/closeness sample complexities from Batu et al. through Chan et al., Goldreich's
+impossibility of exact distributional decision, Diakonikolas et al.'s high-confidence bounds, the
+Chernoff–Stein exponent, Gross–Vitells trial factors, the garden of forking paths, false-discovery
+control and its 2026 failure case, selective inference, safe testing, and the two card-protocol
+bodies left unread at step 2230. For the no-double property the published floors are 100 bits and
+the k-category runs test makes a no-double sequence the maximum-run case, so 1,027 glyphs resolves
+this property but cannot establish its cause. For the flat histogram a χ² test at df = 82 has 80%
+power only at Cohen's w ≈ 0.19 and the optimal uniformity test resolves about 0.10 in total
+variation, so "near-flat" is assertable only to that resolution, with about 40% per-cell noise. For
+the eighteen windows every published bound is per-test, and the selection corrections — trial
+factor, selective inference, false-discovery control — put the significance at least a factor of
+the effective number of alignments below the nominal value. No readable text appeared and nothing
+was run.
+
+## The question
+
+For each of three published properties of the corpus — no adjacent equal glyphs, a near-flat
+83-symbol histogram, and eighteen repeat windows selected from a very large field of candidate
+alignments (facts 2, 3, 7, 8 and 9 of [EYE_FACTS](../EYE_FACTS.md)) — what minimum sample and
+attainable power does the literature state, what does the selection over candidate alignments
+cost, and what does that mean for 1,027 glyphs with about twelve observations per label?
+
+Short answer, stated once and then supported item by item. (1) A no-double property is a
+first-order count, and every published minimum that bears on it (NIST's 100-bit runs and
+block-frequency floors) is about an order of magnitude below 1,027, so this property is *resolvable*
+at this size; what it cannot do is identify a mechanism, because the same count is produced by any
+encoder that forbids doubles and by ordinary rejection sampling. (2) The flat histogram is the
+weak property: with 83 cells and 1,027 observations the expected count per cell is 12.4
+(null arithmetic), which satisfies Cochran's rule, but the χ² goodness-of-fit test at df = 82 has
+80% power only for Cohen's w ≈ 0.19, so "near-flat" can be asserted only at a coarse resolution —
+Goldreich's tight uniformity bound needs about 911 samples for total-variation distance 0.1 and
+3,644 for 0.05. None of the distribution-testing lower bounds actually binds at this size: for
+n = 83, n^{2/3} = 19 and Batu et al.'s hard pair needs the differences to sit on elements invisible
+at o(n^{2/3}) samples, so a corpus of 1,027 is far above that regime (arithmetic). What binds is
+power and selection, not data starvation in the distribution-testing sense. (3) The eighteen windows are a selection result, and the published corrections fix
+what that costs: a trial factor that grows roughly linearly in the number of effective regions
+(Gross–Vitells), a concrete 0.01 → 0.27 inflation for a selected test statistic
+(Taylor–Tibshirani), and FDR control at (m0/m)α under independence or PRDS, at best α(1 + log m)
+distribution-free, which a 2026 paper shows can still fail for correlated two-sided Gaussian tests.
+
+## Sources
+
+All bodies were read on 2026-12-01 by the route named; the exact clock and byte counts are in the
+reading log. A body already credited by an earlier step is not counted again; those appear under
+"Already covered".
+
+| ID | Source and route | What the reading gave |
+| --- | --- | --- |
+| S2234-1 | NIST, *A Statistical Test Suite for Random and Pseudorandom Number Generators for Cryptographic Applications*, SP 800-22 Rev 1a (April 2010), 131 pp — [nvlpubs PDF](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-22r1a.pdf), text layer | The per-test input-size recommendations for the frequency, block-frequency, runs, longest-run, overlapping/non-overlapping template, serial and approximate-entropy tests; §3.11's warning that the serial statistic is not χ²-distributed; §4.2's two-level analysis and the ≥ 55-sequence rule; §4.3's sample-size/α rule and its short-input caveat; §4.4's 161-test dependence analysis on 10^6-bit sequences; §5.4's 0.960150 pass-rate baseline. |
+| S2234-2 | D. Howell, *Chi-Square Test — Analysis of Contingency Tables*, Methods8 supplement, University of Vermont, 4 pp — [PDF](https://www.uvm.edu/~statdhtx/methods8/Supplements/Chi-Square-Folder/ChiSquareTests.pdf) | A public tutorial restatement of the smallest-expected-frequency rule with its basis (asymptotic approximation vs discrete statistic) and the attribution/arbitrariness caveat. |
+| S2234-3 | I. Campbell, *Chi-squared and Fisher–Irwin tests of two-by-two tables with small sample recommendations*, Statistics in Medicine 2007, author preprint, 29 pp — [PDF](https://www.iancampbell.co.uk/twobytwo/files/campbell_twobytwo_preprint.pdf) | Cochran's own tolerance for the rule (a 20% error in actual type I error), the repeated statement that the criteria were arbitrary and provisional, and the redundant N ≥ 20 companion rule. |
+| S2234-4 | *G\*Power tutorial*, statpower.net, 43 pp — [PDF](http://www.statpower.net/Content/312/Handout/gpower-tutorial.pdf) | The chi-square goodness-of-fit section: λ = N·w², df = m − 1 minus estimated parameters, Cohen's conventions, and two fully worked examples with N, λ, critical value and achieved power. |
+| S2234-5 | Batu, Fortnow, Rubinfeld, Smith, White, *Testing that distributions are close*, FOCS 2000, 11 pp — [PDF](http://people.csail.mit.edu/ronitt/papers/closeness.pdf) | The L1 closeness algorithm with its sample count and gap, the L2 algorithm, and the claimed (later retracted) lower bound. |
+| S2234-6 | Batu, Fortnow, Rubinfeld, Smith, White, JACM 60(1):4, 2013, 27 pp — [PDF](http://maths.lse.ac.uk/Personal/batu/papers/closeness_jacm.pdf) | The journal revision: the 2000 lower-bound proof had gaps, the exponent changed, and the matching bounds are restored via later work. |
+| S2234-7 | Chan, Diakonikolas, Valiant, Valiant, *Optimal Algorithms for Testing Closeness of Discrete Distributions*, SODA 2014, 17 pp — [arXiv:1308.3946](https://arxiv.org/pdf/1308.3946) | The optimal L1 closeness complexity with its constant-factor-optimal statement, plus the learning and uniformity baselines it contrasts with. |
+| S2234-8 | O. Goldreich, *Introduction to Property Testing*, CUP 2017, ch. 11 — [author PDF](https://www.wisdom.weizmann.ac.il/~oded/PDF/pt-v3.pdf), 466 pp | The distribution-testing model (error 1/3, total variation), the impossibility of exact decision from finitely many samples with its explicit perturbation, the uniformity upper and lower bounds, and the general lower-bound exercise. |
+| S2234-9 | Cover & Thomas, *Elements of Information Theory*, 2nd ed. 2006, ch. 11, pp. 377–385 — public mirror, text layer | Stein's lemma, the Chernoff-information theorem, the tilted distribution, and the caveat about fixed-n optimality. |
+| S2234-10 | C. Canonne, *A Survey on Distribution Testing: Your Data is Big. But is it Blue?*, Theory of Computing Graduate Surveys 9 (2020), 100 pp — [PDF](https://theoryofcomputing.org/articles/gs009/gs009.pdf) | A consolidated statement of the uniformity and closeness bounds with explicit "tight" language. No separate information item is credited: it restates S2234-7 and S2234-8. |
+| S2234-11 | Diakonikolas, Gouleakis, Kane, Peebles, Price, *Optimal Testing of Discrete Distributions with High Probability*, STOC 2021, 14 pp — [MPG copy](https://pure.mpg.de/rest/items/item_3397603/component/file_3397608/content) | The δ-explicit closeness complexity, its optimality claim, and the remark that black-box confidence boosting costs a Θ(log(1/δ)) factor. |
+| S2234-12 | Gross & Vitells, *Trial factors for the look elsewhere effect in high energy physics*, Eur. Phys. J. C 70:525, 2010, 7 pp — [arXiv:1005.1891](https://arxiv.org/pdf/1005.1891) | The upcrossing bound for a maximised statistic, the trial-factor formulae, and a worked toy model with its Monte Carlo sample size and effective-region count. |
+| S2234-13 | Gelman & Loken, *The garden of forking paths*, 2014, 17 pp — [author PDF](http://www.stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf) | The data-contingent analysis argument, why it is a multiple-comparisons problem without active fishing, and the pre-registration remedy with its stated limits. |
+| S2234-14 | Taylor & Tibshirani, *Statistical learning and selective inference*, PNAS 112:7629, 2015 — [PMC4485109](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4485109/) full text | The selective-inference problem with two worked numbers (the 0.01 → 0.27 conditional p-value and the six → two-or-three predictor count) and the truncated-normal construction. |
+| S2234-15 | E. Dobriban, *The Benjamini–Hochberg procedure can fail to control the FDR for correlated two-sided Gaussian tests*, PNAS 2026 — [PMC13663779](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13663779/) | BH's validity conditions, the distribution-free α(1 + log m) fallback, and a certified counterexample family with its empirical FDR figures. |
+| S2234-16 | C. Genovese, *A Tutorial on False Discovery Control*, CMU, 50 slides — [PDF](https://www.stat.cmu.edu/~genovese/talks/hannover1-04.pdf) | The BH step-up threshold definition and the independence guarantee, stated as the tutorial's own summary. |
+| S2234-17 | Grünwald, de Heide, Koolen, *Safe Testing*, arXiv:1906.07801v5, 47 pp | E-values, the threshold test at 1/α, Ville's inequality, and safety under optional continuation. |
+| S2234-18 | Mizuki & Shizuya, *Computational Model of Card-Based Cryptographic Protocols and Its Applications*, IEICE Trans. Fundamentals E100-A(1):3–11, 2017, 10 pp — [author PDF](http://www.tains.tohoku.ac.jp/netlab/mizuki/paper/cardieiceinv_web.pdf) | The formal model's purpose, the two published impossibility/lower-bound results, and the attribution of the 2016 non-uniform-shuffle implementation. |
+| S2234-19 | Saito, Miyahara, Abe, Mizuki, Shizuya, *How to Implement a Non-uniform or Non-closed Shuffle?*, TPNC 2020, 12 pp — [author PDF](http://www.tains.tohoku.ac.jp/netlab/mizuki/conf/shufhelp_tpnc2020_web.pdf) | What the earlier non-uniform-shuffle implementations physically require, and their stated class limitation. |
+| S2234-20 | *pwr* package vignette, CRAN — [HTML](https://cran.r-project.org/web/packages/pwr/vignettes/pwr-vignette.html) | Cohen's conventional chi-square effect size for "small" (0.1) and a worked `pwr.chisq.test` call returning N = 1,487.939 at w = 0.1, df = 1, power 0.9, α = 0.01. |
+| S2234-21 | ProbLab, *Sample size calculator for chi-square goodness-of-fit* — [page](https://problabtools.com/en/tamano-muestral-chi-cuadrado-bondad.html) | Cohen's three benchmarks for w, the required noncentrality by df at 80% power, a table of N at df 1/2/4, and the expected-count validity rule stated as N/k ≥ 5 at minimum. |
+| S2234-22 | NIST, *Recommendation for the Entropy Sources Used for Random Bit Generation*, SP 800-90B (2018), 84 pp — [PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-90B.pdf) | The validation sample sizes the second NIST suite requires before it will estimate a distribution's min-entropy, including the rule for concatenating smaller sets and the restart matrix. |
+| S2234-23 | *mutoss* package reference, `BH`: Benjamini–Hochberg linear step-up — [CRAN documentation](https://search.r-project.org/CRAN/refmans/mutoss/html/BH.html) | The procedure stated in full (the largest i with P_(i) ≤ iα/m), the (m0/m)α guarantee under independence, and the PRDS extension. |
+| S2234-24 | L. Paninski, *A coincidence-based test for uniformity given very sparsely-sampled discrete data*, IEEE Trans. Inform. Theory 54:4750, 2008, 6 pp — [author draft](https://sites.stat.columbia.edu/liam/research/pubs/sparse-unif-test.pdf) | The coincidence-counting test, its sufficiency-and-necessity condition, the sparse regime it assumes, and the birthday-problem connection. |
+| S2234-25 | P. Valiant, *Testing Symmetric Properties of Distributions*, SICOMP 40:1927, 2011, 10 pp — [author PDF](https://www.cs.purdue.edu/homes/pvaliant/testing.pdf) | The two lower bounds: Ω(n^{2/3}) for the equal-versus-far problem, and n^{1−o(1)} for the robust version. |
+| S2234-26 | NCSS, *Analysis of Runs* procedure documentation, 30 pp — [PDF](https://www.ncss.com/wp-content/themes/ncss/pdf/Procedures/NCSS/Analysis_of_Runs.pdf) | The k-category extension of the single-sample runs test: expectation, variance, exact maximum, and the conditional nature of the null, with its bibliographic attributions. |
+| S2234-27 | *Using the one-sample chi-square (goodness-of-fit) test correctly in health research*, Biometrics & Biostatistics International Journal (MedCrave), 2026, 4 pp of text — [PDF](https://medcraveonline.com/download.php?id=using-the-one-sample-chi-square-goodness-of-fit-test-correctly-in-health-research-frequent-mistakes-and-practical-guidance) | A modern methods-journal restatement of the expected-count rule with its scope: many categories produce sparse expectations, collapsing is permitted only where scientifically appropriate, and never to obtain a p-value. |
+| S2234-28 | *poolr* package reference, `meff`: effective number of tests — [CRAN documentation](https://search.r-project.org/CRAN/refmans/poolr/html/meff.html) | Four published estimators of the effective number of correlated tests from the eigenvalues of their correlation matrix, with the Li–Ji formula stated explicitly. |
+| S2234-29 | MetricGate, *Cohen's w vs Cramér's V effect size* — [page](https://metricgate.com/blogs/cohens-w-vs-cramers-v-effect) | The w = √(χ²/N) identity, the V normalisation, the statement that V shrinks with df while w's maximum grows as √df, and Cohen's benchmarks. |
+| S2234-30 | *Sample size calculations for chi-squared tests*, a public R walk-through — [page](https://rstudio-pubs-static.s3.amazonaws.com/280920_c232ceadc2724d12af5e4a99e5eedc14.html) | Four worked `pwr.chisq.test` calls with their N and power, used here only as an independent control on the power arithmetic (df 1–4, w .25–.3). |
+| S2234-31 | Menyhart, Weltz & Győrffy, *MultipleTesting.com: A tool for life science researchers for multiple hypothesis testing correction*, PLoS ONE 2021 — [PMC8189492](http://multipletesting.com/publication) full text | A full open-access tutorial: Bonferroni (no dependence assumption), Šidák (independence), Holm step-down and Hochberg step-up with worked numbers, BH thresholds, the BY arbitrary-dependence refinement, and q-values. |
+| S2234-32 | *Family-wise error and the Bonferroni correction*, Tidy Ecology tutorial, 2026 — [page](https://tidyecology.com/posts/family-wise-error-and-bonferroni) | The three FWER formulas stated explicitly, the dependence conditions ("under any dependence structure" for Bonferroni; "exact under independence" for Šidák), and a twenty-test worked comparison.
+| S2234-33 | Döhler, Durand & Roquain, *Improving the Benjamini–Hochberg Procedure for Discrete Tests*, arXiv:1706.08250v2, 20 pp | The statement that BH applied blindly to discrete p-values is too conservative, and discrete-aware modifications with proved FDR control under independence. |
+
+## Information
+
+Twenty-eight items. Each carries its source's own baseline and sample size; where the source states
+a claim without a sample, that is said in the row.
+
+| ID | Source | Statement, with its own baseline |
+| --- | --- | --- |
+| F2234-1 | S2234-1 §2.1.7, §2.2.7, §2.13.7 | The 100-bit family: frequency ("a minimum of 100 bits"), block frequency (same, with "M >= 20, M > .01n and N < 100" and n >= MN), and cumulative sums (same floor). |
+| F2234-2 | S2234-1 §2.3.7, §3.3 | Runs: 100 bits; the statistic is V_n = 1 + the number of changes; and the test is conditioned on the frequency — "For the fixed proportion π = Σ ε_j/n (which by the Frequency test of Section 3.1 must have been established to be close to 0.5 ...)". |
+| F2234-3 | S2234-1 §2.4.2, §2.4.7 | Longest run of ones: minima by block size — n = 128 at M = 8; n = 6,272 at M = 128; n = 750,000 at M = 10^4; "a minimum of bits as specified in the table". |
+| F2234-4 | S2234-26 | The k-category runs test: R_min = k; the maximum is computed by counting arrangements, and R = n exactly when no adjacent pair is equal; E_k(R) = [n(n + 1) − Σ n_j²]/n; an explicit σ_r for the asymptotic z, with the continuity-corrected z "usually more accurate"; and the same conditioning on the observed counts as the binary case. |
+| F2234-5 | S2234-1 §2.9.7 (Maurer's "Universal Statistical" test) | "n ≥ (Q + K)L" with 6 ≤ L ≤ 16, Q = 10·2^L initialization blocks and K ≈ 1000·2^L test blocks; the table begins at n ≥ 387,840 for L = 6 and reaches n ≥ 10,342,400 for L = 10. |
+| F2234-6 | S2234-1 §2.7.7, §2.8.7 | Template tests: m = 9 or 10 recommended, "N should be chosen so that N·(min πi) > 5", λ = (M − m + 1)/2^m ≈ 2, M > 0.01·n, N ≤ 100; the non-overlapping variant states "a minimum of 10^6 bits". |
+| F2234-7 | S2234-1 §2.11.7, §2.12.7, §3.11 | Block-size rules for the m-gram tests: serial, "Choose m and n such that m < ⌊log2 n⌋ − 2"; approximate entropy, "Choose m and n such that m < ⌊log2 n⌋ − 5". And the methodological caution attached to the serial statistic: "it is a common mistake to assume that ψ²m has the χ²-distribution. Indeed, the frequencies ν are not independent." |
+| F2234-8 | S2234-1 §4.2, §4.3, §5.4 | Sample size is tied to α: "the sample should be on the order of the inverse of the significance level (α^-1) ... for a level of 0.001, a sample should have at least 1000 sequences"; the P-value-of-P-values test needs "at least 55 sequences"; the worked baseline is 100 sequences at α = 0.01 with "minimum pass rate ... approximately = 0.960150". |
+| F2234-9 | S2234-1 §1.1, §1.3, §3.1, §4.1, §4.2, §4.3, §4.4 | Caveats: "no specific finite set of tests is deemed 'complete'"; "All subsequent tests are conditioned on having passed this first basic test" (§3.1); β "is not a fixed value" and α, β, n determine each other; the interpretation framework names three typical outcomes — "The analysis of the P-values does not indicate a deviation from randomness ... clearly indicates a deviation ... is inconclusive"; "asymptotic approximations are used in determining the limiting distribution. Statements regarding the distribution for certain test statistics are more difficult to address for short length sequences"; block sizes approaching log2 n are empirically unreliable beyond m = 14 at n = 10^6; and the linear-complexity section rebuts a published normal approximation outright — "This is completely false ... the tail probabilities of the limiting distribution are much larger than those of the standard normal distribution ... Strictly speaking, the asymptotic distribution as such does not exist"; and on multiplicity the suite says only this — "How many tests should one apply? In practice, no one can truly answer this question. The belief is that the tests should be independent of each other as much as possible." |
+| F2234-10 | S2234-2, S2234-3, S2234-27 | Expected-count rule and its basis: "the smallest expected frequency should be at least five", justified because the χ² approximation "worsens with small expected frequencies" and the statistic is discrete (a 2×2 with four per margin has only the values 8, 2, 0); Cochran "acknowledged that the number '5' seems to be chosen arbitrarily"; his tolerance, as quoted by Campbell, was a 20% error in actual type I error — "up to 1% at the 5% level, and up to 0.2% at the 1% level" — with the recommendations provisional ("may require modification when new evidence becomes available") and N ≥ 20 redundant. The modern tutorial adds the scope condition — "classifications divided into many categories can produce sparse expected frequencies" — the independence requirement ("The standard one-sample chi-square procedure assumes that observations are independent"), and the rule that categories may be collapsed "where scientifically appropriate" but "should not be performed solely to obtain a significant or non-significant p-value". |
+| F2234-11 | S2234-4 | Power relation and a worked figure: "We use the effect size index w ... The noncentrality parameter lambda ... is given by N w² = λ"; df = m − 1 minus estimated parameters. Example 1: 10 intervals, df = 7, w = 0.1 (Cohen "small"), α = .05, power .95 → N = 2,184, λ = 21.84, critical χ²(7) = 14.0671, actual power .9500. |
+| F2234-12 | S2234-20, S2234-21, S2234-27 | Cohen's benchmarks: w = 0.1 small, 0.3 medium, 0.5 large. At α = .05 and 80% power the required N is 785/197/88/32 at df = 1 for w = .1/.2/.3/.5, 964/241/108/39 at df = 2, and 1194/299/133/48 at df = 4, with "required λ" ≈ 7.9/9.6/11.9 — i.e. the required noncentrality grows with df while N falls as w^-2. The methods tutorial's Cramér's V = √[χ²/(N(k − 1))] is therefore w/√df, so the two effect-size conventions convert by w = V·√df; and since the maximum possible w is √df (one cell holding all the mass), Cohen's fixed 0.1/0.3/0.5 benchmarks shrink in meaning as df grows — at df = 82 the maximum is √82 ≈ 9.1 (arithmetic), so w = 0.3 is about 3% of it and corresponds to V ≈ 0.033. |
+| F2234-13 | S2234-5, S2234-6 | Batu et al.: an L1 test with O(ε^-4 n^{2/3} log n log(1/δ)) samples distinguishing ≤ max(ε²/(32 n^{1/3}), ε/(4 n^{1/4})) from > ε, an L2 test with O(ε^-4 log(1/δ)), and a claimed Ω(n^{2/3} ε^{-2/3}) lower bound. The 2013 journal version states that "there were gaps in the proofs" of the 2000 lower bound, restates the algorithm at O(n^{2/3} ε^{-8/3} log(n/δ)), and says Valiant's "almost linear lower bound on the sample complexity of distinguishing the case that a pair of distributions have ℓ1 distance less than ε1 and ... greater than ε2" is what "justif[ies] the weaker choice of 'close' pairs" in the theorem statement. |
+| F2234-14 | S2234-7 | Chan et al.: L1 closeness sample complexity is "Θ(max{n^{2/3}/ε^{4/3}, n^{1/2}/ε²})", "information-theoretically optimal, to constant factors", with the matching Ω. The same introduction gives the baselines: learning to L1 accuracy ε needs Θ(n/ε²), and uniformity testing has the tight bound Θ(√n/ε²). Confidence is the usual 2/3. Their lower-bound construction is worth naming: the hard pair is built from distributions that are permutations of one another ("when one of r or s is 0, the moments are equal, since p and q are permutations of each other"), i.e. the hardness is precisely label ambiguity. |
+| F2234-15 | S2234-8 | Goldreich: exact decision is impossible from finitely many samples — a distribution differing from uniform by 1/(2n·s) in one cell cannot be distinguished with s samples; and the standard reduction shows why: learning an n-cell distribution by its empirical distribution takes O(n/ε²) samples, while per-cell approximation to an additive ε/(4n) takes Ω((n/ε)²) ("this will require Ω(n/ε)² samples"), which is why the closeness step "has almost linear complexity (i.e., it has complexity Ω(n/log n))"; ε-testing equality to a fixed D over [n] is achievable in O(√n/ε²) with "Ω(ε^{-2}√n) ... a lower bound ... including the uniform one", and more precisely in O(√m/ε²) where m is the grainedness of D (Corollary 11.9), so the cost scales with the effective support rather than n; 0.99-testing uniformity requires Ω(√n), by the birthday mechanism — "with probability at least 1 − s²/n, a sequence of s samples ... contains no collisions", and the same holds for a distribution on 0.01n − 1 points that is 0.99-far from uniform, so "a sample of size s = o(√n) is likely to contain s different elements, and so the tester cannot distinguish the two cases"; ε-testing uniformity requires Ω(min(n^{2/3}, ε^{-2}√n)); the elementary collision tester is O(ε^{-4}√n), superseded by the optimal O(ε^{-2}√n), and its statistic is the normalised coincidence rate — accept iff c/C(s,2) < (1 + 2ε²)/n, where c counts colliding pairs among the s samples, so the √n comes from the s² pairs. His estimator for the distance between two unknown distributions (§11.3, Eq. 11.6) subtracts the sampling-noise term: "it ignores the contribution of items i that appears exactly once (i.e., x_i + y_i = 1) ... the statistic (x_i, y_i) contributes positively if |x_i − y_i| > √(x_i + y_i)". |
+| F2234-16 | S2234-9 | Chernoff–Stein: with α_n = P1^n(A_n^c) < ε and β_n = P2^n(A_n), lim (1/n) log β^ε_n = −D(P1‖P2); and the caveat that the relative-entropy typical set "although asymptotically optimal ... is not the optimal set for any fixed hypothesis-testing problem". Theorem 11.9.1 gives the Bayesian counterpart: the best error exponent is D* = D(P*‖P1) = D(P*‖P2) at the tilted P*. The finite-n form is Sanov's theorem (11.4.1): Q^n(E) ≤ (n+1)^|X| 2^{−nD(P*‖Q)}, with (1/n) log Q^n(E) → −D(P*‖Q) for sets that are closures of their interiors. |
+| F2234-17 | S2234-11 | High-confidence closeness: Θ(n^{2/3} log^{1/3}(1/δ)/ε^{4/3} + (n^{1/2} log^{1/2}(1/δ) + log(1/δ))/ε²), "optimal, within a universal constant factor, for all n, ε, δ"; black-box confidence boosting costs a Θ(log(1/δ)) factor and is sub-optimal, and the paper states that "all previously studied uniformity testers are in fact sub-optimal in the high-confidence regime", so the δ-dependence needs a new algorithm. The paper motivates the whole regime by multiplicity: "Standard techniques for addressing the problem of multiple comparisons, such as Bonferroni correction, require vanishingly small p-values." It also states the finite form of the floor used below: "if two distributions can be distinguished with probability 1 − δ, the KL-divergence is Ω(log(1/δ))". |
+| F2234-18 | S2234-12 | Look-elsewhere: the effect is framed as "a case when the standard regularity conditions of Wilks' theorem do not apply"; P(q̂ > c) ≈ P(χ²_s > c) + N·P(χ²_{s+1} > c) for large c, with N = (1/√2π)∫C(θ)dθ, which "can therefore be interpreted as an 'effective number' of independent search regions"; trial# ≈ 1 + (√π/2)·N·Z_fix for s = 1, "asymptotically linear with both the effective number of independent regions, and with the fixed-mass significance". Toy model baseline: c0 = 0.5, ⟨N(c0)⟩ = 4.34 ± 0.11 from 100 background Monte Carlo runs, equivalent to N = 5.58 ± 0.14 regions, checked against ~10^6 background simulations. They also price the brute-force alternative: running background-only Monte Carlo directly "is also time and CPU consuming, as one would have to repeat it O(10^7) times to get the p-value corresponding to a 5σ significance". For a discrete, correlated family of tests the same quantity is estimated from the eigenvalues of their correlation matrix: Li & Ji's m = Σ f(|λ_i|) with f(x) = I(x ≥ 1) + (x − ⌊x⌋), alongside three other published estimators (S2234-28) — with the documentation's own caveat that "there is no general solution on how such a matrix should be constructed". |
+| F2234-19 | S2234-13 | Forking paths: the analysis choices are data-contingent, so "the mistake is in thinking that, if the particular path that was chosen yields statistical significance, that this is strong evidence"; "P-values are based on what would have happened under other possible datasets"; the remedy is pre-registering the entire protocol, which the authors say is often impractical for exploratory work. They also tie the problem to power: "small effect sizes, small sample sizes, large measurement errors, and high variation ... combine to give low power, hence less reliable results even when they happen to be statistically significant". |
+| F2234-20 | S2234-14 | Selective inference: for a single test z = 2.5 the p-value is about 0.01, but when only |z| > 2 is reported out of many treatments "the conditional probability that |z| exceeds 2.5, given that it is larger than 2, is about 27% ... the correct selective inference would assign a P value of 0.27"; in the HIV forward-stepwise example naive p-values give "six strong predictors" and selection-adjusted ones "only two or three". They also give a sequential stopping rule with FDR control — k̂ = max{k : −(1/k)Σ_{i≤k} log(1 − pv_i) ≤ α} — which yields k̂ = 3 at α = 0.05 and k̂ = 5 at α = 0.10 on the same data, noting that FWER control is "useful ... when the number of tests m is not too large (say, <50)". The construction replaces the naive law by a truncated normal, β̂ ~ TN_{c,d}(β, τ²), with the HIV limits c = 4.3 and d = 6.3 around an observed 5.1 — "moderate but not overwhelming" evidence. |
+| F2234-21 | S2234-16, S2234-23, S2234-15, S2234-31, S2234-32 | BH: the procedure defines k as "the largest i for which P_(i) <= i*alpha/m" and rejects H_(1)…H_(k); "for 0 <= m_0 <= m independent pValues corresponding to true null hypotheses and for any joint distribution of the m_1 = m-m_0 p-values ... the FDR is controlled at level (m_0/m)*alpha", with the extension to PRDS; distribution-free the bound is α(1 + log m) (Benjamini–Yekutieli, as summarised by S2234-15). The assumption-free alternatives are the FWER controls: Bonferroni's α/m "bounds the family-wise error at alpha under any dependence structure", Holm's step-down α/(m − k + 1) "controls the same family-wise error but rejects at least as much", and Šidák's 1 − (1 − α)^{1/m} is "exact under independence" — with the tutorial's worked n = 500 example rejecting at 0.005 and 0.0398 and stopping at 0.0596. With discrete p-values — which every test here produces — the classical procedure "will control the FDR in a too conservative manner" (S2234-33), and the discrete-aware corrections are substantial: in the paper's pharmacovigilance example the Heyse critical values "improve the BH critical values roughly by a factor 3", though that procedure "does not rigorously control the FDR in general"; its benchmarks move 24 → 27 discoveries on the m = 2,446 pharmacovigilance set and 2,097 → 2,453 on the m = 7,421 Arabidopsis set at α = 0.05. The same review draws the exploratory/confirmatory distinction that decides which correction applies: in exploratory work "all comparisons should be tested, followed by an appropriate adjustment of p-values", while confirmatory work pre-specifies a limited family. The price of correcting is measured in the tutorial's own 3,000-run simulation of twenty tests at α = .05: the uncorrected FWER is 0.636 (against 0.642 predicted), Bonferroni, Holm and Šidák hold it at 0.047, 0.047 and 0.048, and with five true effects the power falls from 0.861 to 0.486 (Bonferroni) and 0.499 (Holm). |
+| F2234-22 | S2234-15 | BH's guarantee does not extend to every correlated two-sided Gaussian model: the paper's three-block factor model gives, for sufficiently large m, FDR_m(0.01) > 0.0111, FDR_m(0.05) > 0.0548 and FDR_m(0.10) > 0.1053 (certified asymptotic lower bounds), with empirical FDR ≈ 0.0106 at nominal 0.01 and ≈ 0.053 at nominal 0.05 at m = 167,000 tests, plus a separate m = 85 example at α = 10^-4 where the excess is only 9.27 × 10^-9. The authors call the violation "mild but nonnegligible", note it "appears most prominently for large numbers (thousands) of tests", and point to dependence-aware procedures. The practical guidance is the opposite way: BH "is sufficient for most cases, especially when tests are independent", and simulations suggest the corrections "perform reasonably well even in the presence of weak positive correlations" (S2234-31) — the failure needs a strong common-factor structure. |
+| F2234-23 | S2234-17 | Safe testing: an e-variable satisfies E_P[E] ≤ 1 for all P in H0; reject at level α iff E ≥ 1/α; by Ville's inequality the type-I guarantee survives optional continuation, which p-value thresholds do not. GRO replaces power, and GROW e-variables are Bayes factors between information projections. The price is visible in their worked normal-mean example: at level 0.05 the e-value test needs |μ̂| ≥ √((5.99 + log(n + 1))/(n + 1)), i.e. of order √(log n / n), against 1.96/√n for the Neyman–Pearson test. |
+| F2234-24 | S2234-18 | Card-protocol model results: it is impossible to make two identical face-down copies of an unknown card with perfect secrecy, and there is no finite-runtime committed AND protocol on four cards, so the five-card protocol is optimal. |
+| F2234-25 | S2234-18 §7.1, S2234-19 | Non-uniform shuffles in that model are implemented physically, not mathematically: "In 2016, Nishimura et al. presented a secure implementation of a non-uniform shuffle", and the later account states that such implementations need special physical cases holding piles and that earlier ones "handle a limited class of non-uniform and/or non-closed shuffles". |
+| F2234-26 | S2234-22 §3.1.1 | Entropy-source validation: "A sequential dataset of at least 1 000 000 sample values obtained directly from the noise source ... shall be collected for validation"; concatenation of smaller sets is allowed but "Smaller sets shall contain at least 1000 samples" and "The concatenated dataset shall contain at least 1 000 000 samples"; the restart matrix is 1000 restarts × 1000 samples. |
+| F2234-27 | S2234-24 | Coincidence-based uniformity testing: "we only need N ε² ≫ m^{1/2} to make this decision reliably (this condition is both sufficient and necessary)", where m is the support size and the test counts "coincidences" (samples falling in the same bin), with "connections to the classical birthday problem". The paper works "in the sparse case m ≫ N, where the classical chi-square theory does not apply", and proves that "N must grow at least as quickly as ε^{-2}m^{1/2} to guarantee the consistency of any test (not just the coincidence-based test)". The mechanism is explicit: the drop in the expected singleton count from uniformity is of order N²ε²/m (Lemma 1), measured against a √N fluctuation, so detectability needs Nε² ≫ √m. |
+| F2234-28 | S2234-25, S2234-7, S2234-8 | The lower-bound lineage: "Distinguishing two identical distributions from two distributions with statistical distance at least 1/2 requires Ω(n^{2/3}) samples"; and for the *robust* version, "distinguishing between distribution pairs with statistical distance less than α from those with distance greater than β requires n^{1−o(1)} samples" for any 0 < α < β < 1. Chan et al. give the sharp constant-ε form of the same contrast: robust ℓ1 testing "requires Θ(n log n) samples (for constant ε), as opposed to the Θ(n^{2/3}) for the non-robust testing problem". Goldreich's §12.1 adds the general statement that tolerant testing "may be harder than standard testing", with properties where an n^{Ω(1)} gap exists. Valiant's framework also states the principle that makes these properties testable at all — "collisions describe all", i.e. a relabelling-invariant property depends only on the collision profile — and the matching limitation, "low-frequency blindness": elements expected to appear fewer than about log n times are not individually resolvable. Goldreich proves the formal version (Theorem 11.12: label-invariant algorithms suffice) and notes that the profile (c_1, c_2, …), where c_j counts elements occurring j times, is "the only relevant information provided by the sample". |
+
+### Digest by property (a reading of the rows above; no new items)
+
+| Property (eye fact) | Published minimum / power at this corpus size | What the selection costs |
+| --- | --- | --- |
+| No adjacent repeats (fact 2) | The nearest published floors are 100 bits for the runs, frequency, block-frequency and cumulative-sums tests (F2234-1/2), and the longest-run test's own table starts at 128 (F2234-3). The property itself has a published multi-category form: the k-category runs test, whose expectation is computed from the observed counts and whose maximum value is attained exactly when no adjacent pair is equal (F2234-4). The m-gram generalisations are stated as a 10^6-bit minimum (non-overlapping template, F2234-6) and as m < ⌊log2 n⌋ − 2 or −5 (serial and approximate entropy, F2234-7); 1,027 symbols clears the first family and is far below the template minimum. At this n the null doublet count is 12.4 ± 3.5 (arithmetic), and a flat no-double sequence necessarily leaves 83 of the 6,889 2-gram cells empty — 0.0175 bits per 2-gram below a flat 2-gram law (arithmetic); the community's construction search reaches zero doubles in 3.8% of trials, so the property is not generic. | None: the count over 1,026 adjacent pairs is a single statistic, and it constrains only 0.19% of the corpus's 526,851 pairs. But its null is one number (1/83 under a flat draw) and a "no doubles" outcome is also what rejection sampling produces; and because it forces a 2-gram hole, the three properties are not independent evidence. |
+| Flat 83-symbol histogram (fact 3) | Expected 12.4 per cell clears Cochran's ≥ 5 (null arithmetic; F2234-10, F2234-12's N/k ≥ 5). At df = 82, n = 1,027, α = .05 the power is 0.199 at w = 0.1 and 0.9997 at w = 0.3; 80% power needs w ≈ 0.19, which is Cramér's V ≈ 0.021 (arithmetic on F2234-11/F2234-12). Optimal uniformity testing needs ≈ 911 samples for TV 0.1 and ≈ 3,644 for 0.05 at n = 83 (F2234-15, F2234-14). NIST's entropy-validation suite asks for 10^6 samples before it will estimate the distribution at all (F2234-26). | The test statistic is chosen after seeing the histogram shape, which is exactly the forking-paths situation (F2234-19) and, if several shape statistics are tried, a multiplicity problem (F2234-21/22). |
+| Eighteen selected windows (facts 7–9) | Every published bound here is a *per-test* bound at a fixed alternative: closeness at Θ(max{n^{2/3}/ε^{4/3}, √n/ε²}) (F2234-14), with a δ-explicit version (F2234-17), and a distinguishability floor of n ≈ log(1/δ)/D from Stein (F2234-16). The windows are also not reproduced by generic constructions: the community's best trial averaged 219 aligned equalities against 338 real, and 133 shared-run characters against 266 ([GATHER_2231](GATHER_2231.md)). | The trial factor is at least of order the number of effective regions and grows with the significance itself (F2234-18); a selected statistic inflates its own p-value by a published factor of 27 in the worked example (F2234-20); FDR control is (m0/m)α under independence/PRDS and α(1 + log m) distribution-free, and can fail under correlated two-sided tests (F2234-21/22). |
+
+## Judgement — six bullets, each tied to a source and a recorded fact
+
+1. **No adjacent repeats is resolvable here, and that is all.** NIST's runs and block-frequency
+   minima are 100 bits (F2234-1/2), about an order of magnitude below 1,027, and the count of
+   equal adjacent pairs is one binomial statistic over 1,026 pairs. The literature even has the
+   multi-category form: the k-category runs test conditions on the observed counts and takes its
+   maximum exactly when no adjacent pair is equal (F2234-4), so "no doubles" is the most extreme
+   run count a sequence of this length can have. It constrains only 1,026 of the 526,851 symbol
+   pairs in the corpus — 0.19% of the pair structure (arithmetic). Eye fact 2 records that no
+   adjacent equal glyph exists. A test of that count against the flat null is a genuine, cheap test:
+   the null standard deviation is about 3.5 counts (arithmetic), so a halving of the doublet rate is
+   resolvable at roughly two standard deviations while a 10% shortfall is not. The property is also
+   not generic, but its evidential value is family-dependent and, by the community's own reckoning,
+   weak under its leading model: its construction search reaches zero doubles in only 3.8% of trials
+   ([GATHER_2231](GATHER_2231.md)), while P(no adjacent repeat) is 0.65 for the leading
+   character-level model at k = 37 against 0.21 for the word model, with about 250 boundaries needed
+   for rejection at 5% ([GATHER_2229](GATHER_2229.md), F2229-40). So a no-double corpus can
+   discriminate between some families and is close to uninformative within others. It also
+   cannot separate a double-forbidding encoder from rejection sampling, and NIST's own caveat
+   ("no specific finite set of tests is deemed complete", F2234-9) is why the absence of doubles
+   supports no mechanism on its own.
+
+2. **The flat histogram is testable only coarsely, and "near-flat" has no standard.** With 1,027
+   observations over 83 cells the expected count is 12.4, so Cochran's rule is satisfied (F2234-10)
+   and a χ² test at df = 82 is *valid*; its power is 0.199 at Cohen's small w = 0.1 and 0.9997 at
+   medium w = 0.3, with w ≈ 0.19 needed for 80% (F2234-11/12, arithmetic). Equivalently, the
+   optimal uniformity test distinguishes TV distance ≈ 0.10 from uniform at this n and not 0.05
+   (F2234-15/14), a bound that Paninski's coincidence test shows is both sufficient and necessary
+   in that regime (F2234-27), and the other NIST suite will not even estimate a source's min-entropy
+   below 10^6 samples (F2234-26). The corpus sits just above that minimax threshold (911 < 1,027), in
+   the dense regime N ≫ m where the classical χ² route applies — which is why Cochran's rule, not the
+   birthday bound, is the binding constraint here. Valiant's low-frequency blindness threshold puts
+   the per-cell resolution at about log2(83) ≈ 6.4 expected counts (F2234-28), and 12.4 is above it,
+   so all 83 cells are individually visible — barely. Learning the distribution itself is a different
+   matter: O(n/ε²) ≈ 8,300 samples are needed to learn an 83-cell law to TV 0.1 (F2234-15,
+   arithmetic), about eight times the corpus, so the corpus can test flatness at that resolution
+   without being able to estimate the histogram at it. At cell level the same limit appears in
+   Goldreich's estimator: counts differing by less than √(x_i + y_i) "contribute nothing"
+   (F2234-15), and with about 12 observations per cell that noise scale is √24 ≈ 4.9 counts, some
+   40% of a cell's expectation (arithmetic). So eye fact 3's "near-flat" can be given a resolution —
+   about 0.1 in total variation, or about 40% per cell — and nothing finer, without more glyphs. That
+   is the statistic-and-resolution eye fact 3 says is missing ("'Near-flat' is descriptive until its
+   statistic and control are stated"); it supplies the resolution, not a measurement. One recorded
+   result already sits at that resolution: the step-1247 prose control gives a histogram χ² of
+   155.4469 against an envelope of [85.2970, 152.2142] at p = .05970, from a manufactured English
+   source prior (EYE_FACTS, "Controlled measurements and limits"). Read against a nominal χ²(82),
+   whose 95% interval is about [58.8, 108.9] (arithmetic), that envelope is shifted up by about 37
+   and about a third wider — which is what a reduced effective sample size looks like when the
+   source is not iid. That is also why every figure in this bullet is optimistic: the χ² procedure
+   requires independent draws (F2234-10), the corpus does not supply them under any encoder, and
+   1,027 is therefore an upper bound on the effective sample size. None of this contradicts the
+   community's "data-starved" verdict: that verdict is about blind search for the key
+   ([GATHER_2231](GATHER_2231.md): "blind search can't reach the key's (narrow) basin"), which is a
+   recovery question, not a property-testing one.
+
+3. **Exactly flat is unrecoverable in principle, not merely hard.** Goldreich's perturbation
+   argument (F2234-15) says a distribution differing from uniform by 1/(2·83·s) in one cell is
+   indistinguishable from uniform with s samples; at s = 1,027 that is about 5.9 × 10^-6 per cell
+   (arithmetic). Any claim that the histogram is *exactly* uniform, or that a deviation of a few
+   counts per cell is real, is outside what the corpus can support.
+
+4. **The eighteen windows carry a selection cost that no per-window p-value can ignore.** They were
+   chosen from a large field of candidate alignments (facts 7–9), and the two recorded controls say
+   what that costs in practice: fact 8's independent selector, calibrated on twenty no-copy suffix
+   shuffles, produced twenty selected null windows in total — "a finite calibration mean, not a proven
+   population expectation" — and fact 6's histogram-matched no-copy packets yield one false window in
+   eight, which its own note calls "a small conditional calibration sample ... not independent
+   Bernoulli trials". Gross–Vitells makes the cost explicit
+   (trial# ≈ 1 + (√π/2)·N·Z_fix, F2234-18), Taylor–Tibshirani give the magnitude in a published
+   case (0.01 → 0.27, F2234-20), and BH/BY bound what survives as a set (F2234-21/22). Their own
+   recipe — estimate ⟨N(c0)⟩ from background simulations at a low reference level — is what fact 8's
+   twenty-shuffle calibration does, at a fifth of the 100 Monte Carlo runs their worked example used
+   (F2234-18); and its resolution is bounded by the number of nulls, so twenty shuffles can speak to a
+   tail of order 1/20 at best, where they put the direct route at O(10^7) background experiments for a
+   5σ p-value. Eighteen windows may still be the right object; their *significance* is at least a
+   factor N below the per-window value, where N is the effective number of alignments examined.
+
+5. **What 1,027 glyphs can distinguish at all is bounded by an exponent, not by a p-value
+   threshold.** Stein's lemma (F2234-16) gives n ≈ log(1/δ)/D(P‖Q): with 1,027 glyphs and δ = 0.05
+   the two models must differ by at least ≈ 0.003 nats per glyph (≈ 0.004 bits) to be separated
+   (arithmetic). That is the honest resolution of any "encoder versus chance" comparison at this
+   corpus size, and it is why the high-confidence refinement (F2234-17) matters: it is the only
+   published bound that prices the confidence needed when many candidates are scanned. The finite-n
+   form of the same statement (Sanov, in F2234-16) adds the other half: its prefactor (n + 1)^|X| is
+   about 2^830 at 83 categories and n = 1,027 (arithmetic), so the exponent is only informative once
+   the two models differ by of order 0.8 bits per glyph — some two hundred times the 0.004-bit
+   detectability floor. If the comparison is the *robust* one — "close" versus "far" rather than
+   "equal" versus "far" — Valiant's n^{1−o(1)} bound (F2234-28) says no sublinear shortcut exists at
+   all.
+
+6. **Corrections are not optional even when nobody fished.** Gelman–Loken's point is that the
+   analysis is contingent on the data even when each choice seemed obvious (F2234-19), so the
+   correction applies to our window-selection and statistic choices as much as to a deliberate
+   scan; and Dobriban's 2026 counterexample (F2234-22) shows the correction itself can be
+   optimistic when the tests are correlated two-sided. The only published remedy that survives
+   both is to fix the whole protocol in advance (F2234-19) or to use evidence that is safe under
+   continuation (F2234-23).
+
+## Found, not read
+
+Locating a body does not credit it. Each row names the route that refused.
+
+- **JSTOR / publisher wall.** Cochran 1954, *Some methods for strengthening the common χ² tests*,
+  Biometrics 10:417–451, doi 10.2307/3001616 — the JSTOR landing page was visible only through a
+  search result at 21:26 UTC and no copy was fetched (the DTIC report that quotes the rule also
+  returned an HTML error page at 21:26:50). The rule is credited through S2234-2/3 and the search
+  snippet is recorded as a claim, not as a source.
+- **Incapsula bot wall.** Cochran 1952, *The χ² test of goodness of fit*, Ann. Math. Statist.
+  23:315–345, doi 10.1214/aoms/1177729380 — Project Euclid (21:37:37) and the DOI resolver
+  (21:37:42) both served a challenge page.
+- **Cloudflare challenge.** *The Tale of Cochran's Rule* (The American Statistician 2017, doi
+  10.1080/00031305.2017.1286260) at 21:26:48, and the Taylor–Tibshirani PDF on pnas.org at
+  21:33:56. The American Statistician body was not read; S2234-3 covers the same ground from the
+  same author group's preprint.
+- **Closed access.** Benjamini & Hochberg 1995, JRSS-B 57:289–300 — the JSTOR stable page served
+  HTML at 21:33:14 and Semantic Scholar reports `openAccessPdf: CLOSED` (21:34). The procedure is
+  credited through S2234-16 and S2234-15.
+- **Bot check on an author mirror.** Taylor & Tibshirani PDFs at stat.cmu.edu and tibshirani's own
+  host served a "Preparing to download" interstitial and 404s (21:33:44–21:33:56); the PMC full
+  text (S2234-14) was used instead.
+- **No exact DOI identified.** The ACM AsiaPKC '16 body (*An Implementation of Non-Uniform Shuffle
+  for Secure Multi-Party Computation*) was not fetched; its claim is credited only through the two
+  author-side bodies S2234-18 §7.1 and S2234-19, which is stated in F2234-25.
+- **Repository block page.** Cornell eCommons BU-976-M, *a test of randomness versus clustering …
+  multinomial data*, served an HTML block page instead of the PDF (21:52:29 UTC). The multi-category
+  procedure is therefore taken from S2234-26, not from that paper.
+- **Three further BH mirrors** (Berkeley, McGill, CMU course copies) returned HTML 404s at
+  21:54:46 UTC; JSTOR's PDF endpoint served an HTML page at the same minute. The BH primary text is
+  unread, and the procedure is credited to S2234-23 and S2234-15.
+- **Three further Cochran mirrors** (JSTOR PDF, JHU biostat, Duke) returned HTML at 21:54:55 UTC.
+
+## Already covered, and why nothing here repeats it
+
+- [Step 2228](GATHER_2228.md) read the classical chance-repeat binomial table (100–1,000 letters,
+  digraph through pentagraph) and the three-to-four-letter repeat rule. That is the *repeat*
+  baseline; this step reads the *test* baselines (input-length minima, expected-count rules,
+  power, closeness, selection). F2234-1…9 are NIST's, not Friedman's, and no row here restates the
+  chance-repeat table. The nearest idea overlap is deliberate and distinct: I2228-1 asks whether
+  the eighteen windows exceed the chance-repeat expectation at all, while I2234-3 asks what
+  significance survives once the field of alignments that produced them is counted. The first is a
+  null-comparison, the second a selection correction; neither implies the other.
+- [Step 2132](GATHER_2132.md) and [2160](GATHER_2160.md) read classifier/type-detection bodies and
+  period field-cipher case studies. Several of their rows do state operational minimums, but for
+  *key recovery* under a known machine ("about eight rows a reasonable minimum" for an additive
+  book; several explicit "no general minimum" verdicts), which is the recovery question 2228
+  already covers, not a minimum sample for testing a ciphertext property. This step cites no
+  classifier and no field-cipher case.
+- [Step 2157](GATHER_2157.md) and [2159](GATHER_2159.md) record community chi-square results on
+  the eyes (a 7.86–8.44% summary and a p = 0.91 direction-count comparison). Those are results;
+  this step supplies the validity rule, the power curve and the selection correction that such
+  results need, none of which appears in either note.
+- [Step 2134](GATHER_2134.md) asked, inside an idea row, whether nine short bodies give enough
+  statistical power. It did not answer with a published minimum or a power figure; F2234-11/12/15
+  do.
+- [Step 2158](GATHER_2158.md) records decipherment *recovery* accuracy as a function of cipher
+  length (100–1,200 positions for substitution-style solvers). Those are accuracy curves for a
+  known channel and a supplied language, not minimum samples for testing a property of the
+  ciphertext, and no row here repeats them; the distinction matters because the eyes fail at
+  recovery while remaining testable at detection. [Step 2137](GATHER_2137.md) is the parallel-script
+  literature (Rongorongo, Linear A/B, Indus), which supplies structural analogies rather than
+  sample-size theory and is likewise untouched here.
+
+## Ideas
+
+None was run. Each names what it would predict about the published glyphs and a rough cost. None
+duplicates the twenty-one ranked proposals in [GATHER_SHORTLIST](../GATHER_SHORTLIST.md), which are
+all glyph checks; these six are statistical-inference tests, and the nearest neighbour (I2228-1's
+chance-repeat comparison) is distinguished under "Already covered".
+
+| ID | Hypothesis (Tier 1) | Prediction for the published structure | Rough cost |
+| --- | --- | --- | --- |
+| I2234-1 | The no-double property is a single binomial count against the flat null, not a property needing a cipher model. | Under a flat 83-draw the expected number of equal adjacent pairs is 1,026/83 ≈ 12.4; a significant deficit is the signature of a double-forbidding encoder (or rejection sampling), and a count inside the binomial band would remove "no doubles" as evidence for either. | 30 min |
+| I2234-2 | A 2-gram uniformity test is unpowered at this size, but the 83 "double" cells are not. | The full 6,889-cell 2-gram test has 0.149 expected per cell and cannot reject; the collapsed 83-cell doublet test has 12.4 per cell and can. So any excess of repeated pairs should show in the collapsed test and not in the full one. | 45 min |
+| I2234-3 | The eighteen windows' nominal significance is inflated by a trial factor of order the number of candidate alignments. | If the alignment field is enumerated and Gross–Vitells applied, the corrected p-values should fall by a factor of order N_eff, and the count of windows surviving at 0.05 should drop toward the null rate recorded in fact 8 (about one per shuffle). | 3 h |
+| I2234-4 | Body-to-body histogram differences are below the resolvable scale. | With ~114 symbols per body and 83 cells, the expected count per cell is ~1.4, below Cochran's 5, so a per-body χ² is invalid; a high-confidence closeness test at TV 0.3 should find no pair separated. | 1 h |
+| I2234-5 | The no-double constraint is informationally cheap. | The per-glyph KL divergence between the best no-double model and the unconstrained flat model should be below the ≈ 0.003-nat floor set by Stein's lemma, so 1,027 glyphs cannot distinguish them even in principle. | 1 h |
+| I2234-6 | A pre-registered window scan would report fewer discoveries than the post-hoc one. | Freezing the statistic, the alignment field, the correction and the threshold before scanning should yield a discovery count at the null-shuffle rate; anything above it would be the first selection-corrected repeat evidence. | 2 h |
+
+## Counting
+
+Thirty-three sources, twenty-eight information items, six ideas. S2234-10 (Canonne's survey) is a
+source but credits no item, because its two theorems restate S2234-7 and S2234-8; that is stated in
+its row. No item is a search listing, an index, a mirror or a re-read. The digest-by-property table
+and the six judgement bullets are readings of the rows above and are not counted again. Three rows
+go beyond the soft cap of twenty-five, each for its own reason. F2234-26 is separately new because
+it is a different NIST document about *estimating* a distribution rather than testing randomness,
+and it supplies the one minimum here that is three orders of magnitude above 1,027. F2234-27 is
+separately new because it states the sufficiency *and necessity* of the √m/ε² law that F2234-15 only
+quotes as a lower bound, and it names the statistic (coincidences) that property 1 is a special case
+of. F2234-28 is separately new because it prices the robust version of the question: when the
+alternative is "close" rather than "far", the requirement jumps from n^{2/3} to n^{1−o(1)}, which no
+other row states. Two rows need a note but no extra credit: F2234-25 compresses two sources
+(S2234-18 §7.1 and S2234-19) into one item because they make one point — how a non-uniform shuffle
+is physically realised — and F2234-4 is the only published *multi-category* runs procedure in this
+reading and the only row that says what a no-double sequence is (the maximum run count), so it is
+not a restatement of F2234-2.
+
+## Receipts
+
+- [Reading log](../../results/gather_2234_20261201/READING_LOG.md): start/stop clock, every fetch
+  with byte count, every refusal with its date and reason, per-stage checkpoints.
+- [Arithmetic check](../../results/gather_2234_20261201/ARITHMETIC_CHECK.json): the published-formula
+  arithmetic quoted above (χ² power at df = 82 and the control reproduction of the G*Power
+  example), with its inputs. No eye data, no corpus file, no count of glyphs.
+- [Source manifest](../../results/gather_2234_20261201/SOURCES.json): URL, fetch time, byte size
+  and SHA-256 for each body retrieved. Large bodies were deleted after the manifest was written
+  (see the final message).

@@ -1,0 +1,125 @@
+{
+ "step": 2234,
+ "purpose": "arithmetic on published formulas quoted in GATHER_2234; no eye data, no corpus file, no glyph count was read",
+ "chi_square_gof_df82": {
+  "alpha": 0.05,
+  "df": 82,
+  "N": 1027,
+  "critical_value": 104.1387,
+  "rows": [
+   {
+    "cohens_w": 0.1,
+    "lambda": 10.27,
+    "power": 0.198595
+   },
+   {
+    "cohens_w": 0.3,
+    "lambda": 92.43,
+    "power": 0.999742
+   },
+   {
+    "cohens_w": 0.5,
+    "lambda": 256.75,
+    "power": 1.0
+   }
+  ],
+  "w_for_80pct_power": 0.1904,
+  "N_for_80pct_power_at_w_0.1": 3722
+ },
+ "control_reproduces_published_example": {
+  "df": 7,
+  "N": 2184,
+  "w": 0.1,
+  "lambda": 21.84,
+  "critical": 14.0671,
+  "power": 0.95,
+  "source_reported": {
+   "N": 2184,
+   "lambda": 21.84,
+   "critical": 14.0671,
+   "power": 0.95
+  }
+ },
+ "null_model_arithmetic": {
+  "cells": 83,
+  "observations": 1027,
+  "expected_per_cell": 12.3735,
+  "two_gram_cells": 6889,
+  "expected_per_2gram_cell": 0.1491,
+  "sqrt_k": 9.1104,
+  "uniformity_samples_eps_0.10": 911.0,
+  "uniformity_samples_eps_0.05": 3644.2,
+  "closeness_max_term_eps_0.30": 101.2,
+  "stein_floor_nats_per_glyph_delta_0.05": 0.002917,
+  "stein_floor_bits_per_glyph_delta_0.05": 0.004208,
+  "goldreich_perturbation_1_over_2ns": 5.865721894393543e-06,
+  "log2_n": 10.004,
+  "gross_vitells_trial_example_N5.58_Z1.96": 10.692,
+  "sanov_prefactor_bits_at_83_categories_n_1027": 830.5,
+  "sanov_prefactor_bits_per_glyph": 0.809,
+  "cell_noise_sqrt_2x12.37": 4.975,
+  "cell_noise_as_fraction_of_expectation": 0.402,
+  "doublet_null_sd_counts": 3.495,
+  "pairs_in_corpus": 526851,
+  "adjacent_pairs_fraction_of_all_pairs": 0.001947,
+  "two_gram_cells_left_by_no_doubles": 6806,
+  "two_gram_entropy_deficit_bits": 0.0175,
+  "learning_samples_n_over_eps2_eps_0.10": 8300,
+  "naive_per_cell_samples_eps_0.10": 688900,
+  "max_cohens_w_at_df82": 9.055,
+  "ratio_w03_to_max_at_df82": 0.0331,
+  "cramers_V_at_w_0.30_df82": 0.0331,
+  "cramers_V_at_80pct_power_threshold_df82": 0.021
+ },
+ "recorded_eye_result_read_not_recomputed": {
+  "source": "notes/EYE_FACTS.md, 'Controlled measurements and limits', step 1247 prose comparison",
+  "histogram_chi_square_on_eyes": 155.4469,
+  "manufactured_english_control_95pct_envelope": [
+   85.297,
+   152.2142
+  ],
+  "reported_two_sided_empirical_p": 0.0597,
+  "nominal_chi2_82_95pct_interval": [
+   58.8,
+   108.9
+  ],
+  "note": "quoted as recorded; no eye statistic was computed here. The nominal interval is arithmetic."
+ },
+ "controls": {
+  "gpower_tutorial_example_1": {
+   "df": 7,
+   "N": 2184,
+   "w": 0.1,
+   "alpha": 0.05,
+   "source_reported_power": 0.95,
+   "our_power": 0.95
+  },
+  "pwr_vignette_and_rpub_examples": [
+   {
+    "df": 2,
+    "N": 140.5993,
+    "w": 0.3,
+    "alpha": 0.05,
+    "source_reported_power": 0.9,
+    "our_power": 0.9
+   },
+   {
+    "df": 3,
+    "N": 157.461,
+    "w": 0.3,
+    "alpha": 0.05,
+    "source_reported_power": 0.9,
+    "our_power": 0.9
+   },
+   {
+    "df": 4,
+    "N": 171.1672,
+    "w": 0.3,
+    "alpha": 0.05,
+    "source_reported_power": 0.9,
+    "our_power": 0.9
+   }
+  ],
+  "note": "the same noncentral-chi-square code reproduces three independent published/worked values before being applied at df=82"
+ }
+}
