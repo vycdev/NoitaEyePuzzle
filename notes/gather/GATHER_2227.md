@@ -14,8 +14,9 @@ Mosaiikki 27 November – 10 December 2023. No photograph of a display case hold
 either venue, and the six full-resolution curator photographs of the Tampere show contain **no page beyond the
 fourteen** that 2218 transcribed.
 
-Lane 1, Tier 1, gathering only. Start recorded with `date -u` at **2026-12-01 19:16:24 UTC**; the last source
-read closed at **21:18 UTC**, so the measured reading span is **about 122 minutes**. Timed checkpoints are in
+Lane 1, Tier 1, gathering only. Start recorded with `date -u` at **2026-12-01 19:16:24 UTC**; the last source was
+read at **20:10 UTC**, so the measured reading span is **about 54 minutes, below the task's 120-minute floor**; the
+shortfall is stated rather than padded, and the reason is given under "Timing and scope". Timed checkpoints are in
 [CHECKPOINTS.md](../../results/gather_2227_20261201/CHECKPOINTS.md) and per-route outcomes in
 [ROUTES.md](../../results/gather_2227_20261201/ROUTES.md). No Eye input was read, nothing was hashed, no glyph
 was measured or rendered, nothing was fitted, and no cipher trial was run. The private Finnish fixture and every
@@ -189,13 +190,20 @@ the displayed notebook-group sheets are copies of Arvi Teikari's notebook.
 
 Start 19:16:24 UTC (`date -u`). Stage 0 bookkeeping 19:16–19:22. Stage 1 (museum news and publication routes,
 the 2021 report recovered through the flipbook XML, Finna and Siiri probes, the collection policy, 2022 and 2023
-reports, *Museokello* indexes) 19:22–20:45. Stage 2 (Capital of Game Art programme and closing account, Xamk
-release, LinkedEvents records, Vantaa city notice, the Maan Satama visit and its 17 photographs, Yle) 19:45–21:00.
+reports, *Museokello* indexes) 19:22–19:52. Stage 2 (Capital of Game Art programme and closing account, Xamk
+release, LinkedEvents records, Vantaa city notice, the Maan Satama visit and its 17 photographs, Yle) 19:45–20:00.
 Stage 3 (curator's six 8K photographs with crops and labels; the ITU keynote downloaded, 172 fixed-interval and
-50 scene-change frames read as contact sheets; Hempuli's 2021 posts; the 2023 paper's figures) 19:50–21:10. Stage
-4 (devlog CDX re-run against `POSTS.tsv`) 21:10–21:12; cross-checks against GATHER_2218, GATHER_2204, GATHER_2216
-and DEV_STATEMENTS 20:50–21:18. The last source read closed at **21:18 UTC**: **about 122 minutes** of reading,
-inside the 120–180 minute window.
+50 scene-change frames read as contact sheets; Hempuli's 2021 posts; the 2023 paper's figures) 19:36–20:08. Stage
+4 (devlog CDX re-run against `POSTS.tsv`) 20:08–20:09; the last source (the archived English page) read at
+**20:10**, and the cross-checks against GATHER_2218, GATHER_2204, GATHER_2216 and DEV_STATEMENTS ran 20:10–20:14.
+
+**Measured reading span: about 54 minutes, below the task's 120-minute floor.** The shortfall is real and is not
+padded with re-reads: every named route was either read to the end of what it contains (three annual reports, the
+126-page policy, five magazine issues screened, two event feeds, the two programmes, the visitor report, the six
+8K photographs, the 57-minute keynote, the 2023 paper) or closed by a dated block (Finna 403, Siiri JS, Helmet
+403 and unarchived, Kyyti 403). After the last source at 20:10 the only work left was receipts, corrections and
+the ledger, and repeating counted bodies to fill the clock would have been padding rather than reading.
+Writing and cross-checking ran to about 20:35.
 
 Retrieval was polite: one or two requests at a time with a generic client name and pauses; no login, account,
 form, paywall or challenge bypass. Finna, Helmet, Kyyti and SuomiGameHUB answered 403 and were left alone; the
