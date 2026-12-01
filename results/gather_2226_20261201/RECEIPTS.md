@@ -55,3 +55,18 @@ article (revision list, then two revision bodies, then current body).
 No private fixture, historical answer artifact or broad recursive search. The Drive file linked
 from the 2026-02-18 Fandom edit was not opened. No external post, Steam, game, login, install or
 system setting was touched.
+
+## Continuation session requests (deduplicated)
+
+| Host | Count | Purpose |
+| --- | --- | --- |
+| `raw.githubusercontent.com` (pinned exports, x2) | 2 | re-fetch to locate the two named archive intervals |
+| `raw.githubusercontent.com` (pinned `attachments.tsv` and 4 `corpus/files` bodies) | 5 | manifest and the crib tool pair plus the tester copy |
+| `raw.githubusercontent.com` (Null-H3x/Eyes: `tools.md`, `WAY_FORWARD_next.md`, `order gate/order_gate.py`) | 3 | tool layer bodies |
+| `api.github.com` (contents listing, two commit queries) | 3 | repository state and upload dates |
+| `noita.wiki.gg` / `noita.fandom.com` `action=parse` | 2 | the confirmation-sentence negatives |
+| `cdn.discordapp.com` (bingo image, crib tester) | 2 | both answered "This content is no longer available." |
+
+Artifacts kept this session under ignored `generated/gather2226b/` (≈100 KB: two exports, manifest,
+four tool files, two JSON) and deleted at closeout; the counts, quotes and dates above are the record.
+Bodies read this session: S2226-18..22 (five new), ▲ S2226-17 (re-read), S2226-23 (negative re-read).

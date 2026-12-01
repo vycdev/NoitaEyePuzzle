@@ -16,3 +16,18 @@ Clock was read before each stage. No stage was skipped; the only incomplete item
 linked from the index rather than appendices inside it.
 
 Read-only: no solver, no measurement, no glyph transcription, no key fit, no game, no login, no post.
+
+## Continuation session (same step, second session)
+
+| UTC | Stage | Note |
+| --- | --- | --- |
+| 19:20 | resume | clock read; prior note, receipts and git log read; nothing already listed was re-read |
+| 19:20–19:22 | stage 4 | pinned exports re-fetched once to locate the two intervals 2195 named; both end 2026-07-11 |
+| 19:22–19:24 | stage 4 | 2025-10-14 → 2025-11-19 and 2026-06-23 → end read by header index and keyword, threads quoted whole |
+| 19:24 | stage 2 | attachments manifest; bingo series dated; bingo images dead on CDN (negative) |
+| 19:24–19:27 | stage 2 | Null-H3x crib tool pair, order gate, tools index and way-forward plan; Ben's tester from the pinned copy |
+| 19:27 | stage 3 addendum | both wikis searched for the confirmation sentence: one negative each |
+| 19:28–19:32 | closeout | note rows, receipts, pending rows, budget check, commit and push |
+
+Session 2 read 5 new bodies and made 10 new information rows; the step's total is 15 new bodies,
+45 information rows and 7 ideas. Clock read before every stage. Read-only.
