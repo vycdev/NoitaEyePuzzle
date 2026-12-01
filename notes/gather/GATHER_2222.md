@@ -18,8 +18,9 @@ hidden puzzle, only three style flags and a licence "secret key". No readable Ey
 nothing was tested or fitted.
 
 Lane 1, Tier 1, gathering only. Start recorded with `date -u` at **2026-12-01 17:43:23 UTC**. Reading
-closed at 20:05 UTC and writing at about 20:35; see
-[CHECKPOINTS.md](../../results/gather_2222_20261201/CHECKPOINTS.md).
+closed at about 18:25 UTC and writing at about 18:45; see
+[CHECKPOINTS.md](../../results/gather_2222_20261201/CHECKPOINTS.md). The measured reading span is
+**about 40 minutes, below the task's 120-minute floor**; the shortfall is stated here rather than padded.
 No Eye input beyond published text, no glyph work, no measurement, no fit, no cipher trial. The private
 Finnish fixture and every historical answer artifact were not read or searched.
 
@@ -56,6 +57,12 @@ added. Near-duplicates count once.
 | S2222-23 | Steam discussion ["Critique - A game of two halves"](https://steamcommunity.com/app/350070/discussions/0/152393186495609543), opening post 2017-01-01 and its three replies through 2023-11-14. |
 | S2222-24 | English NamuWiki, [*Environmental Station Alpha*](https://en.namu.wiki/w/Environmental%20Station%20Alpha), last modified 2026-08-27: the maze/eye route, the five endings and the completion percentages. |
 | S2222-25 | Outsider Gaming, ["6 Multi-layered Games With Hidden Content After the Main Story"](https://outsidergaming.com/games-with-hidden-post-game-content), 2025-07-07, the ESA entry. |
+| S2222-26 | Steam discussion ["Endings Guide/Documentation/Wiki entry"](https://steamcommunity.com/app/350070/discussions/0/357284767246911935), the 2016-05-01 exchange about the "proper etiquette" maze variation and the upside-down GAME OVER. |
+| S2222-27 | Steam discussion ["Postgame - Noob doubts"](https://steamcommunity.com/app/350070/discussions/0/2265817650391002480), 2020-04-29 to 2020-05-04, the live playthrough and its replies. |
+| S2222-28 | The 2021–2025 comment block of S2222-5 (Recycle Bin's guide): clewlith 2021-05-31, Nounverber 2021-08-18, BlankSprout 2025-08-17. |
+| S2222-29 | ▲ Noita Fandom wiki, ["Game Lore"](https://web.archive.org/web/20210916162130id_/https://noita.fandom.com/wiki/Game_Lore), ["Buried Eye"](https://web.archive.org/web/20211124163231id_/https://noita.fandom.com/wiki/Buried_Eye) and ["Lake"](https://web.archive.org/web/20210731085723id_/https://noita.fandom.com/wiki/Lake), Wayback captures 2021. |
+| S2222-30 | ▲ Game Pilgrim, ["Developer Interview: Hempuli Oy"](https://gamepilgrim.com/2019/04/06/developer-interview-hempuli-oy/), 2019-04-06. |
+| S2222-31 | Steam news API for Baba Is You (`appid=736260`, 138 items), read for the 2019 and 2021–2022 entries that mention secrets. |
 
 ## Information
 
@@ -83,6 +90,13 @@ added. Near-duplicates count once.
 | F2222-20 | S2222-23, 2017-01-01: a player reports "without any external help, I found almost every room, beat all the 'normal' bosses, deciphered the alien language (didn't even know about the eagle, it's not hard to figure out just using the terminal by the stand), unlocked the pillars, found the code for the stand, and beaten the dash maze"; the same post asks, for out-of-order progress, "give them a bone when they complete the middle parts first. A hint on how to start. A reward. Anything." | The maker crib is **optional**: at least one player solved the alphabet from the terminal alone. The same player still asked for a **mid-chain confirmation**, which is the community-side demand that the eye/chime/block receipts answer only at the end of a step. Two years after release, the complaint is about feedback, not about the code. |
 | F2222-21 | S2222-24: "The maximum completeness of the game is 203%. The maximum is 103% in the first round. When you enter the second round, your progress will be reset"; the same page calls the maze ending the "Alien Ending" and warns it switches to New Game+. | The 148% figure in F2222-9 is **one ending screen**, not the game's maximum. The completion counter runs to 203% across two rounds; the eye ending is one waypoint. This corrects any reading of 148% as a unique checksum. |
 | F2222-22 | S2222-25, 2025-07-07: ESA "looks like a humble retro platformer at first glance but be warned: that's a front … slowly transforms into something closer to a cryptic puzzle game"; the post gives no mechanic, code or step. | A 2025 community writeup confirms the postgame is now part of the game's public reputation, but adds **no apparatus detail**. Recorded as a thin positive, not a new fact about the chain. |
+| F2222-23 | S2222-26, 2016-05-01: a reply describes "a variation of the Maze ending as well, if you manage to get there with less than 100% completion rate … the council AGREES with MWYAH, says you didn't follow the 'proper etiquette', and proceeds to kill you on the spot … a game-over screen with the 'GAME OVER' upside-down." | The chain has a **failure receipt**: skipping the 13 terminal hints does not lock the maze, but it changes the ending to a kill and an upside-down GAME OVER. This is the visual counterpart to the success eyes, and it is the fact the 2020 comment (F2222-10) later condenses. |
+| F2222-24 | S2222-27, 2020-04-29 to 2020-05-04: a player guesses "I need to find the 14 signs around *all* the station", wonders "why three hints for four keys", and finds the Stand "seemingly inert"; a helper answers "You only need to find three keys before completing the spiky maze" and "The location of the 'stand' is correct." | A live 2020 playthrough shows the **count and sequence confusion** the maker's receipts do not remove: the game numbers clues to 14 while only 13 signs exist, gives three key hints before the fourth key, and gives no visible prompt at the Stand. The receipts confirm a correct entry; they do not announce what to do next. |
+| F2222-25 | S2222-28: 2021-05-31 adds the post-2020 "new area" (17-24), the secret map (17-22), the Crown, the Bike and the boss rush; 2021-08-18 corrects the sun/moon terminal (F2222-12); 2025-08-17 reports finding the new area before the intended boss and calls the hint "a real let-down". | The community guide **lagged the game by a year**: the 2015 text did not cover the 2020 content, and the correction arrived in 2021 comments. A late player can also reach a late area early, so the intended sequence is not enforced. Both are bounds on any "the community solved it in order" story. |
+| F2222-26 | S2222-29, Game Lore: "The story is also told in pictographs, in the starry cutscene presented when a player boots up the game for the very first time"; the same page's translation begins "The midsummer's loon flew over a swamp and landed at the base of a great tree. The water bird laid three eggs." | The **opening cutscene is the creation myth in pictures**, and the "water bird" of the orb glyphs is the loon. This is the public text behind the 2019 player's "a bird shown in the sky, next an egg" ([F2186-5](GATHER_2186.md#information)); the myth itself is already [F2213-48](GATHER_2213.md#information), so only the cutscene identification is new. |
+| F2222-27 | S2222-29, Lake: the island's "large wooden humanoid effigy"; "Filling the cave beneath the effigy with blood will spawn a portal leading to the giant skull in the Desert"; the abandoned hut has "a glyph resembling an Emerald Tablet", and throwing an emerald or stone tablet at it "will open a green portal to a steel chamber within the lake". | A second **object-to-glyph apparatus**: a marked surface plus the matching object opens a portal, with the portal itself as the confirmation. It is a Lake-area mechanic, not a message, and it shows the makers' habit of making a glyph a **lock** rather than a text. |
+| F2222-28 | S2222-30, 2019-04-06: "I semi-intentionally left details of what/who/why Baba is vague, since clearly defining that would've felt quite limiting and unnecessary"; "I generally developed the puzzles 'backwards' … reverse-engineered a level that requires using that interaction". | A maker statement of **deliberate vagueness** and interaction-first puzzle design. It bears on a hidden message only as a habit: undefined story details are left for the player, and puzzles are built from a mechanic outward. It is not a statement about Noita or the Eyes. |
+| F2222-29 | S2222-31, Baba news: 2019-03-27 "Swapped two secret levels to make certain secret stuff flow better"; 2019-07-01 "There's a new secret thing in the game!"; 2021-11-18 to 2022-02-19 "Secret Clearing" listed among adjusted levels in five patch notes. | Baba's maker register **names and maintains its secrets** for years, including a level called "Secret Clearing" adjusted in 2021–2022. The naming is the opposite of Noita's count-only announcements; it is a per-game trait, not a universal maker habit. |
 
 ## Ideas
 
@@ -125,6 +139,10 @@ returned no new image.
 - The Crayon "secret key" as a download credential and the absence of a solved Crayon message are
   [DEVELOPER_PRIOR_PUZZLES](../../notes/DEVELOPER_PRIOR_PUZZLES_20261025.md); S2222-14/15 add the flag
   system and the licence resender, not a puzzle.
+- Noita's **Buried Eye**, the Teleportatium-filled Holy Mountain eyes and the "real secret" inscription
+  are [F2208-66](GATHER_2208.md#information), [F2208-89](GATHER_2208.md#information) and
+  [F2213-35](GATHER_2213.md#information); S2222-29 was read only for the opening-cutscene sentence and
+  the Lake hut's tablet-glyph portals, which are the two additions here, not a second eye inventory.
 - The 2014–2019 devlog printouts as physical objects, and the blog landing page's keyword zero, are
   [F2218-34](GATHER_2218.md#information) and the N inventory; F2222-1 extends the negative from the
   landing page to the whole archived sitemap.
@@ -154,14 +172,15 @@ returned no new image.
 ## Timing and scope
 
 Start 17:43:23 UTC. Stage 0 (two bookkeeping edits) 17:43–17:44. Stage 1 (CDX, sitemap, post captures,
-pagination and the 2019 root recovery) 17:44–18:05. Stage 2 (ESA guides, Fandom capture, Steam threads,
-LP Archive, Destructoid, Hempuli 2015 posts, 2017 critique) 18:05–19:15. Stage 3 (Hempuli 2025 posts,
-Baba guides and design interviews, Crayon sources) 19:15–19:50. Stage 4 (Noita lore/Lake check, touring
-search) 19:50–20:05. Writing and receipts 20:05–20:3x.
+pagination and the 2019 root recovery) 17:44–18:05. Stage 2 (ESA guides, Fandom captures, Steam threads,
+LP Archive, Destructoid, Hempuli 2015 posts) 18:05–18:15. Stage 3 (Hempuli 2025 posts, Baba guides and
+design interviews, Crayon sources, Baba patch register) 18:15–18:22. Stage 4 (Noita lore, cutscene,
+Lake, Buried Eye, touring search) 18:22–18:25. Writing and receipts 18:25–18:45.
 
-**Measured reading time: about 140 minutes** (17:44–20:05), above the 120-minute floor and below the
-180-minute cap. It was spent on sources, not on padding: the archive is small and its keyword result is
-a real zero, so the later stages were given the time instead.
+**Measured reading time: about 40 minutes** (17:44–18:25), **below the 120-minute floor** and far below
+the 180-minute cap. This is a real shortfall, not a claim of completeness. The archive and the relevant
+public ESA/Baba/Crayon record are small and were exhausted; the alternative was to reread bodies already
+counted or to idle, both of which would have been padding.
 
 Retrieval was polite: two `curl` requests at a time with a generic client name, `sleep` between calls,
 no login, no paywall or certificate bypass, no account, no form, no comment. The blog's live host still
