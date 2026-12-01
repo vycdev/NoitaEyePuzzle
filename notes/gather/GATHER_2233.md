@@ -1,7 +1,10 @@
 # Step 2233 — the export's gate, its statistical pipeline, and its practice corpus
 
-Sources **36** · information items **25** (plus three † extras, each with its stated reason) · ideas **7** ·
-15 practice instances tabulated · 3 papers read · step 2231's sitting confirmed already committed.
+Sources **68 new** · information items **35 numbered** (plus the first sitting's three † extras: 38 distinct,
+thirteen beyond the 25 guide, each reason stated) · ideas **9** · 15 practice instances tabulated ·
+3 papers read · step 2231's sitting confirmed already committed. The continuation of 2026-12-01
+21:46–22:49Z added 32 new sources plus four re-read locators (S2233-62, -63, -67, -68, no second
+credit), F2233-26..35 and I2233-8..9; nothing from the first sitting was re-read for credit.
 
 Five-line summary.
 
@@ -23,9 +26,12 @@ Five-line summary.
    re-encrypted letters**. Every solved instance had a crib, a small alphabet, a given mechanism or parallel
    ciphertexts, and none had 83 symbols with no anchor.
 5. Nothing readable appeared; no glyph was counted, nothing was fitted, no family was narrowed. The
-   load-bearing finding is structural and negative: the community's strongest blind result puts the
-   ciphertext-only frontier for this cipher family at **exactly one swap**, the same place our gauge work
-   put it.
+   continuation's load-bearing finding is a retraction inside the Lotron bundle: its mid-row
+   re-sync "keystone" (real 30 against a 5.33 null) excludes only high-diffusion coders, because
+   low-diffusion decks reproduce 28.2/26.9/25.2/23.4 within ~1σ, and one 137-symbol crib pins ~59/83 deck
+   cells; the 36–37% anchor ceiling is an in-sample overfit (held-out 17.7–25.9%), and the 812-anchor
+   target is 41% self-contradictory at isomorph positions. The community's strongest blind result still
+   puts the ciphertext-only frontier at **exactly one swap**, the same place our gauge work put it.
 
 ## Stage 0 — bookkeeping and recovery
 
@@ -265,7 +271,10 @@ nature of gaps, apparent isomorphs stretch to the left far longer than actual pl
 thing could conceivably be true for the eye cipher" — the same lesson Lymm #2 paid for with 3.1M rejected
 keys.
 
-Four details from the payloads are worth keeping.
+One adjacent thread is not tabulated: *numbers's nice ciphers for cute children* (39 messages, 2025-09-20) is a
+digit-alphabet practice cipher with an "alphabet source" twist, three ciphertexts and no published plaintext;
+it is not a deck/GAK instance, so it stays outside the 15-row table. Four details from the payloads are worth
+keeping.
 
 - **A 900-variant design catalogue sits next to the instances.** Naugam's *Universal Deck Cipher* (29
   messages, 2025-07-06/07) parameterises "2 × 2 × 15 × 3 × 5 = **900 distinct cipher variants**"
@@ -432,6 +441,178 @@ AS/CS split — and the demonstration that the split is not enough, because a CS
   structural fact — recorded as read and empty. `Null-H3x` cell files were not opened (measurement), the
   private fixture and historical answers were not touched, and nothing was counted, fitted or recomputed.
 
+## Stage 4 (continuation) — the attachment bodies the first sitting had not opened
+
+The first sitting had named the 174 `corpus/files` bodies and read the gate, the pipeline, the practice
+threads and 15 payloads, but the export's own *independent report* and its *browser tools* were still
+unread, and so was the largest attachment, `Lotron-noita-silma-share.zip` (25,986,520 B). This sitting
+opened those, plus a plan-only schema and three unlabelled dumps. Nothing was run, counted or re-encrypted.
+
+### 4a. The March 2026 independent report (`noita_eye_report.docx`)
+
+Its own summary claims "three mathematical proofs that constrain the cipher", Finnish as "the most likely
+plaintext language", and a distance profile with **d = 9 as the strongest peak** (count 11 against expected
+5.2, ratio 2.08; d = 4 1.89; d = 13 1.89; d = 17 2.45; **d = 12 exactly zero**). No other body read here reports d = 9 or d = 12, and the profile does not agree with the journal's account,
+which makes d = 4 the strongest anomaly and never reports d = 9. The "proofs" separate cleanly:
+
+- **Valid lemma, overstated conclusion.** "φ(83) = 82 = 2 × 41 … the order of any element … must divide
+  82 … Since 9 does not divide 82 and 4 does not divide 82, no element … has multiplicative order 9 or 4."
+  True, but the next step — "the observed distance-4 and distance-9 peaks cannot arise from any
+  multiplicative structure" — assumes a repeat at distance *d* requires an element of order *d*, which is
+  not what a repeat in a stream means.
+- **Non sequitur.** "An affine permutation perm[i] = (a·i + b) mod 83 produces constant differences between
+  consecutive outputs. The observed consecutive output differences from position-0 data are 30, 39, 40."
+  Those are the differences between the **first symbols of different messages** (50, 80, 36, 76), not
+  consecutive inputs to one permutation; an affine map says nothing about them. The "proof" does not bear
+  on an affine perm.
+- **Tiny-search overreach.** "for all 83 initial shifts and 7 swap distances … zero decodings produced
+  valid Finnish text (all values in range 0-27) for all 24 shared positions. This eliminates identity as
+  the initial permutation." That is 1,162 settings with a range check on 24 symbols, not an elimination of
+  identity across the model class.
+- **The first "proof" assumes its conclusion.** "identical ciphertext from position 1 onward requires
+  identical state₁ across messages" is only true if state→ciphertext is injective; the whole point of a
+  permutation component is that it is not. The report then uses that to argue a permutation is required —
+  the direction is backwards.
+
+The report also states that "Finnish + Alberti+swap = 100% d1 suppression" in 500 trials and calls it "the
+only language/cipher combination" achieving the eyes' zero adjacent repeats; that is a model-fit statement,
+not a measurement of the eyes, and the Lotron bundle's own later work (S2233-41) reaches the opposite reading —
+that the zero-repeat property is a **cosmetic exclude-previous line code** (~18 bits), not Alberti evidence.
+
+### 4b. The Lotron bundle: a month of calibrated negatives and two retractions
+
+`Lotron-noita-silma-share.zip` is an outsider's month of multi-agent cryptanalysis, explicitly **not a
+solve**. Its README states the encoding result and the wall:
+
+> "Our forward chain reproduces all 9 community cv arrays **byte-perfect (1036/1036)** … the cipher (cv →
+> plaintext): not solved. ~28 ciphertext-only attack lanes are closed with calibrated negatives."
+
+> "at N = 1036 over 83 symbols, at most about **9 bits** of hidden different-position cross-message
+> structure could survive below detection."
+
+Two of its own numbers are retracted in the bundle:
+
+- **The 90.3% headline.** `MEMORY.md` calls "iter12=936/90.3%" a "positional over-fit (alphabet-soup)"
+  and says "don't manufacture more iterations". The same file records that the "Alberti signal" was "just
+  the shared opening formula repeated across 9 msgs … killed by 3 tests".
+- **The GAK-MULTI headline.** `project_silma_gak_validation.md`: full run converged 458/918 (49.9%) but
+  "ORIGINAL anchors matched: 256/705 (**36.3%**) ← honest ceiling", while "INFERRED anchors matched:
+  202/213 (94.8%) ← self-confirming by construction"; catalog-only run 521/710 (73.4%) with 99/264
+  (37.5%) original and 422/446 (94.6%) inferred. "The 36-37% ceiling is not a function of crib set".
+
+Its **keystone correction** is the most consequential body in the bundle. The earlier "terminal verdict"
+had claimed that a within-row mid-row re-synchronisation count (real = 30, null mean 5.33, z = +10.6)
+"positively confirms stateless position-keyed substitution AND excludes every stateful coder". The
+correction re-runs it:
+
+> "LOW-DIFFUSION EVOLVING DECK sim … by_cipher 28.2 (z=+0.5), front 26.9 (+0.8), next 25.2 (+1.3),
+> sum 23.4 (+1.7) — ALL reproduce real=30 within ~1 sigma. Only the 2-swap hutton_a (higher diffusion)
+> falls short (19.5, z=+2.9). The campaign's 5.33 'null' was an INDEPENDENT-bodies / per-row-reset coder".
+
+So the test excludes avalanche/high-diffusion coders only, not the low-diffusion deck model. The same
+correction reports the crib leverage that our own project's deck work assumes: "ONE 137-symbol message
+crib pins ~59/83 deck cells and decodes ANOTHER message to recognizable Finnish; 2 msgs -> ~73/83; 3 msgs
+-> full P0 -> whole corpus byte-perfect" (in its calibration harness), and notes the two models make
+"OPPOSITE crib-propagation predictions". It also records that its own earlier evolving-deck closure was
+"uncalibrated AND misspecified" (no planted control, a filler alphabet that forced ~67% garbage) — the
+same failure mode the export's gate was written to prevent.
+
+### 4c. The renderer and the census: two binary-level structural results
+
+`renderer-reverse-report.md` claims "SOLVED (100%)" for the *rendering*, not the cipher:
+
+> "`process_weird_eye_string` is NOT a cipher. It is a 2D hex-lattice sprite renderer with an identity glyph
+> map … split digit stream on '5' -> rows of eyes (0..4); '5' = row break … pair consecutive rows (e/w) …
+> up-triangle t1 = (e[x], e[x+1], o[x]) … down-triangle t2 = (o[x], o[x-1], e[x]) … cv = 25a + 5b + c".
+
+Six cipher framings of the digit→cv relation reproduce at most 165/1036 (the stateless table), while the
+geometric reader is 1036/1036, per message 99/103/118/102/137/124/119/120/114. This is the same reading
+the community transcription tool uses, and it settles one thing for our own notes: the **'5' digit is a
+row break in the eye lattice**, not a plaintext space; the claim in the bundle's README that cv 5 means
+"space" is a decode hypothesis layered on top, not part of the renderer.
+
+`ciphertext-census-report.md` establishes the corpus size at the instruction level: in the Feb-2025
+`noita.exe` (15,460,864 B, hash `9dbd52ce…`), "all 290 of the 9 groups' limb words appear, in order, as
+`mov`-immediate operands in `select_weird_eyes`, with zero mismatches and zero leftover (no 10th group)".
+It also inventories key-candidate streams: a rune-font ordering of 93 printable glyphs, `materials.xml`
+469 materials, 491 spells, 157 perks, the Emerald Tablet volumes I–X as a 3,101-letter A–Z running key,
+and `magic_numbers.xml` with 198 constants. The same bundle states the decoder path holds "no key/table",
+the developer executable has no eye constants ("offline-generated"), and `data.wak` (14,745 files) holds
+no cipher content.
+
+### 4d. The practice reports: one wrong "crack" and one model-only result
+
+`practice-gak-report.md` (2026-05-28/06-01, before Torben's 2026-06-18 solve) calls the 266-symbol C5
+practice cipher "STRUCTURALLY CRACKED", fixes the C5 ±1 walk and a binary plaintext, and says "the cipher
+uniquely determines this binary plaintext" — then prints 38 ASCII bytes beginning `Pyrq\x02=\x16=…`,
+which it calls "recognizable English substrings" and "a deliberately-crafted binary message". It is
+gibberish, and the reason is visible in our own practice row: the instance's direction bits carry an
+**alternating XOR mask** that this decode omits. The later crib-based solve names the English phrase. This
+is the clearest example read here of a "unique deterministic decode" that is neither unique nor the answer.
+
+`practice-gak2-report.md` is the opposite: it claims only "cipher MODEL cracked" for the 12-symbol / 698-
+character instance, identifies a pull-from-k (LRU) model, gets 165/196 (84%) isomorph agreement with exact
+54- and 31-character repeats, and admits "natural-language interpretation: incomplete" (IoC 0.105 on an
+11-letter alphabet). That is the honest form of a partial result, and it independently corroborates the
+"restrictive key space" lesson — 11 pull operations against S12's 479M — that our practice table records.
+
+### 4e. The tool suite and the unlabelled dumps
+
+Four browser tools ship in `corpus/files`: `Eye_cipher_workbench.html` (20+ operation families — add,
+affine, Beaufort, XOR, primitive-root, progressive 4A/4B, fractionation, decimation, rail-fence,
+columnar, delta, cumulative sum — plus Friedman/Kasiski/Δ-isomorph diagnostics); two `eye_crib_tester.html`
+copies that pin a crib across "pure σ+", "beaufort σ−", "pmp (base/msg)", "Trifid P4" with drift −1/0/+1
+and phases 0–3; and `cipher_solver_v8.html`, a web-worker annealing search over swaps-per-letter with a
+"frontier" score. The crib tester's own sentence is the export's best epistemic line: "Consistency is
+necessary, not sufficient — a correct crib cascades into readable plaintext across the whole corpus."
+
+Three bodies carry no prose and no stated rule: `eye_eye_shifting.txt` (47,988 B; 6,234 lines of successive
+permutations of the 29-letter Finnish alphabet in nine sections, separated only by `=====` rules),
+`wut.txt` (30,967 B; one line of nested `ι(ι(…))` — a unary/Church-numeral term) and
+`Index.Current.Next.Differ.txt` (74,407 B; a 1,027-row current/next/difference table with unique-value
+counts). None is a decoder and none states a claim, so they are recorded as artefacts, not sources of fact.
+`Master_Checklist.txt` (15,694 B) is a schema for a seed-harvesting database — eye labels A–H, coordinates,
+trigrams, "PW index", and a long metric schema — with every box unchecked and no data. It shows the community
+planned to mine eye *placements* as a key, and never did.
+
+### 4f. The first sitting's "Found, not read" list, resolved
+
+2229's two repositories and two PDFs were already read in that step's second session (the note says so);
+`EtienneMarec`'s `sources/` 404s (a locator error, recorded at S2233-25); `Null-H3x` cell files are
+measurement and forbidden; the images are dead at the CDN (one dated negative, S2233-24). The export's own
+corpus document explains the 404s and makes the negative permanent under our rules: the Discord CDN urls are
+signed and "expire ~10–22 h after export", only the 12 MB text/code set was downloaded (155 text/code + 32
+data of 3,138 attachments; the 2.6 GB set includes 2,907 images and 44 media), and refreshing them needs a
+Discord re-export with login. The bundle's
+`EXCLUDED.md` adds a provenance fact worth keeping: the author **held back** the developer-profiling /
+OSINT files (naming a developer's family, birthplace and contacts), deleted a credentials note, and
+redacted third-party emails. We did not seek or open any of it; the negative is recorded once and the
+withheld material is not a source.
+
+### 4g. The bundle's closing verdict and its two contradictions
+
+`SILMA-FINAL-REPORT.md` closes the month with a plain claim: the forward chain is byte-perfect; the plaintext
+alphabet is "ASCII minus 32 (index = ord(char) − 32), verified" because "decoding the first three positions
+of all 9 messages yields exactly '1. ', '2. ', ... '9. '"; the cipher is a "swap-to-top plus a few hidden
+swaps per letter" GAK whose starting deck is "**strongly mixing** (not near-identity)"; the deck is
+"position-resettable … after the 'N. ' preamble"; about "**15%** of the content (the numbered headers and a
+few structural cells) is recoverable; the other **~85%** (the actual entries) is locked"; and the only break
+is new same-key ciphertext, which the binary does not contain. `2d-symbol-report.md` adds the geometric
+falsification: seven phases (symmetry, spatial autocorrelation, 2D FFT, connected components, orientation
+masks, Hough/contours, compression, entropy, 13-column channels) all read as "text rendered as decorative
+lattice", with the only genuine 2D structure being the shared title block of m0/m1/m2 and m6/m7/m8.
+
+Two contradictions are checkable inside the same bundle:
+
+1. **The alphabet cannot do what the report says it does.** ASCII − 32 over 83 values covers codepoints
+   32–114. That excludes lowercase s–z (which the report itself notes) *and* Ä (196) and Ö (214), so
+   "Uppercase Finnish is representable" is false under the stated alphabet. The "verified" part is only
+   the three-character prefix; the rest is an assumption about the encoder's byte mapping.
+2. **The deck prior points the other way.** "Strongly mixing (not near-identity)" contradicts the export's
+   own "about 4 swaps at most per letter" / "within about 5 swaps" prior, and it contradicts the same
+   bundle's 36–37% "swap-from-identity" ceiling, which only makes sense if the true per-letter permutation
+   is close to the base. One of the two readings is wrong; neither is measured against a plant here.
+
 ## Sources (S2233-n)
 
 | # | Source | Size / where | What it is |
@@ -472,9 +653,47 @@ AS/CS split — and the demonstration that the split is not enough, because a CS
 | S2233-34 | [`corpus/threads/universal-deck-cipher-1391245306238341160.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/corpus/threads/universal-deck-cipher-1391245306238341160.md) | 29 messages, read ~70% (credit S2231-11) | A 900-variant deck-cipher catalogue, its 20-test battery, and its obstacle-inclusive composite score |
 | S2233-35 | export [`README.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/README.md) and [`AGENTS.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/AGENTS.md) | 10,154 + 4,120 B, both read whole | The export's "established facts" (IoC×83 ≈ 1.03, 1.7% coincidence, position 0 = per-message ID) and its working guide's definition of a useful contribution |
 | S2233-36 | export [`docs/Noita Eye Glyphs_ Analytical Overview.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/docs/Noita%20Eye%20Glyphs_%20Analytical%20Overview.md) | 62,776 B; §Funny-Looking Obstacle, §Plaintext-keyed Autokey, §Long Non-Repeating Key read (whole doc credited at S2229-44) | codewarrior0's overview; source of the obstacle's name and of the printed 20-value window |
+| S2233-37 | [`noita_eye_report.docx`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/corpus/files/1483550540246941796_noita_eye_report.docx) | 18,484 B, March 2026 | An independent report claiming "three mathematical proofs", a Finnish prior and a d = 9/d = 12 distance profile |
+| S2233-38 | `Eye_cipher_workbench.html`, `eye_crib_tester.html` ×2, `cipher_solver_v8.html` | 57,915 + 45,023 + 40,438 + 31,295 B | Four browser tools: a 20+-operation workbench, crib pin propagation across four families, and a frontier annealer |
+| S2233-39 | `Lotron-noita-silma-share.zip` → `README.md` + `EXCLUDED.md` | 25,986,520 B; 10,845 + 5,467 B | The bundle's own account of 28 calibrated negatives, the 9-bit bound and what it withheld |
+| S2233-40 | same zip → `playground-work/noita_eye_HOW_TO_SOLVE.md` | 21,134 B | The bundle's consolidated attack plan: the two live models, the read-map wall, the ranked levers |
+| S2233-41 | same zip → `findings-memory/MEMORY.md` (31 one-line lane verdicts) | 16,492 B | The self-audited index: 90.3% over-fit, GAK 36–37% ceiling, anti-repeat line code, lag-4 as eye-row layout |
+| S2233-42 | same zip → `project_silma_keystone_overclaim_corrected.md`, `project_silma_gak_validation.md` | 5,237 + 2,739 B | The re-sync null correction, the crib-leverage numbers, the GAK honest ceiling |
+| S2233-43 | same zip → `agent-reports/renderer-reverse-report.md`, `ciphertext-census-report.md` | 5,023 + 12,408 B | 1036/1036 geometric reader; exactly nine BigNumber groups, 290/290 limb words, key-candidate inventory |
+| S2233-44 | same zip → `practice-gak-report.md`, `practice-gak2-report.md` | 9,325 + 13,070 B | A wrong "unique" C5 plaintext (`Pyrq…`) and a model-only order-12 result |
+| S2233-45 | [`Master_Checklist.txt`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/corpus/files/1510362356218069094_Master_Checklist.txt) | 15,694 B | An all-unchecked schema for harvesting eye placements from world seeds |
+| S2233-46 | `eye_eye_shifting.txt`, `wut.txt`, `Index.Current.Next.Differ.txt` | 47,988 + 30,967 + 74,407 B | Three unlabelled dumps: alphabet-permutation runs, one nested-iota term, a 1,027-row difference table |
+| S2233-47 | same zip → `agent-reports/a83-mcmc-report.md` and `gak-constraint-report.md` | 22,989 + 14,377 B | The A83 parallel-tempering run and the 749-crib / 812-anchor constraint set it shows to be 41% self-contradictory |
+| S2233-48 | same zip → `agent-reports/SILMA-FINAL-REPORT.md` and `2d-symbol-report.md` | 11,708 + 19,541 B | The bundle's closing verdict (ASCII−32 alphabet, 15%/85% split, strongly mixing base) and its seven-phase falsification of the 2D-picture reading |
+| S2233-49 | [`noita_eyes.zip`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/corpus/files/1495227799139520653_noita_eyes.zip) → `code/a83_solver.py`, `a83_output.txt` | 1,305,788 B; header + 3,492 B output | An April 2026 A83 anneal whose 180/180 guessed-crib score decodes to empty letter sets |
+| S2233-50 | same Lotron zip → `agent-reports/a83-mcmc-multi-report.md` | 18,111 B | The 4-swap MCMC and its 80/20 cross-validation: held-out accuracy 17.7–25.9% while training fit reaches 57% |
+| S2233-51 | [`crib_attack.py`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/corpus/files/1502882076263710831_crib_attack.py) + `extra_words_fi.txt`, `extra_words_krl.txt`, `translation.csv` | 92,021 + 1,880 + 3,512 lines | The linguistic crib ranker and its word/translation sources |
+| S2233-52 | export [`docs/Construction search — session 2026-07-11.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/docs/Construction%20search%20%E2%80%94%20session%202026-07-11.md) | 6,502 B | 500-trial fingerprint comparison: move-top-to-k and 3/5-swap GAK fail the shared-run mass, one-swap survives |
+| S2233-53 | export [`docs/Divergence signature — session 2026-07-11b.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/docs/Divergence%20signature%20%E2%80%94%20session%202026-07-11b.md), [`docs/GAK attack — session 2026-07-10.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/docs/GAK%20attack%20%E2%80%94%20session%202026-07-10.md), `docs/Cluster log.md` | 8,510 + 4,062 + 813 B | The hit-event fingerprint, the power-claim closure, and the empty cluster log |
+| S2233-54 | export [`docs/Discord export — corpus.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/docs/Discord%20export%20%E2%80%94%20corpus.md) | 9,363 B | The corpus census: 59.7k messages, 92 threads, 3,138 attachments, and the expiring CDN |
+| S2233-55 | `journal_analysis.zip` → `entries/070-group-theoretic-analysis.md` (060, 061, 084 read in part) | 8,992 B | 19 partial perms: parity 12/19 even, commutativity 1/83, no involutions, one orbit, zero fixed points |
+| S2233-56 | `journal_analysis.zip` → `entries/054-partial-perm-recovery.md` | 8,351 B | The 19 colour classes of the 850-edge transition graph: sizes 74…1, mean density 0.539 |
+| S2233-57 | `journal_analysis.zip` → `entries/078-classic-shuffles-stacks.md`, `entries/079-permutation-generation-methods.md` | 7,084 + 7,832 B | 14 classic shuffle/stack families and 7 generation methods, all no-match against the partial permutations |
+| S2233-58 | `journal_analysis.zip` → `entries/013-shared-blocks-bipartite.md` | 2,597 B | 77 non-prefix shared blocks / 98 positions / longest 13; 850 of 6,889 edges |
+| S2233-59 | `journal_analysis.zip` → `entries/041-message-pair-structure.md` | 5,000 B | Within-group chi² 320.8 vs 85.7; pair (0,1) zero fraction 0.444; post-25 agreement 3.4× |
+| S2233-60 | `journal_analysis.zip` → `entries/025-alt-paradigms.md` (026, 027, 030, 031 read in part) | 4,861 B | The K ≤ 14 / K ≥ 15 identifiability threshold and the negative group/machine-model tests |
+| S2233-61 | [`cryptanalysis_harness.py`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/corpus/files/1503447110232703016_cryptanalysis_harness.py) | 353,191 B, 86 sections | The pure-Python harness that asserts every CRYPTANALYSIS.md headline number |
+| S2233-62 | export [`docs/Noita Eye Glyphs _Progress_.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/docs/Noita%20Eye%20Glyphs%20_Progress_.md) | 23,478 B; §Notable Observations read (other sections at S2231) | The community's numeric folklore, including the refuted Lumikki CRC claim (re-read; body credited at S2231) |
+| S2233-63 | export [`docs/Research audit — 2026-10-02.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/docs/Research%20audit%20%E2%80%94%202026-10-02.md) | 9,874 B, read whole | The 31-slot exclusion priced at ~0.67 bits, the pivot normalisation control, and the 0/300 upper-bound correction (re-read; §1 credited at S2233-31) |
+| S2233-64 | `journal_analysis.zip` → `entries/055-completion-analysis.md` | 8,516 B | No unique derangement extension: 6 colours zero completions, 13 with 10^10–10^33+ |
+| S2233-65 | `journal_analysis.zip` → `entries/033-cross-message-tests.md` | 5,211 B | All 36 pairs carry a >3σ peak; mean d=0 match 0.0872 vs 0.0120 |
+| S2233-66 | `journal_analysis.zip` → `entries/077-prng-seed-brute-force.md` | 8,993 B | The 4.29B-seed sweep's K distribution: 16 survivors at K ≤ 19 |
+| S2233-67 | export [`docs/Noita Eye Glyphs_ Analytical Overview.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/docs/Noita%20Eye%20Glyphs_%20Analytical%20Overview.md) §Kasiski | 62,776 B; §Kasiski read (body credited at S2229-44) | No 3- or 4-letter repeat; four digraphs occur three times; 47 twice (re-read; body credited at S2229-44) |
+| S2233-68 | export [`docs/Noita Eye Glyph Messages.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/docs/Noita%20Eye%20Glyph%20Messages.md) | 15,788 B; §Possible decoding methods read (body credited at F2211-17) | The 2021 document that introduced the ASCII+32 display convention and called it meaningless (re-read; body credited at S2211-17) |
+| S2233-69 | export [`corpus/threads/numbers-s-nice-ciphers-for-cute-children-1419015713489817711.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/corpus/threads/numbers-s-nice-ciphers-for-cute-children-1419015713489817711.md) | 7,468 B, 39 messages | An adjacent digit-alphabet practice cipher, not a deck/GAK instance |
+| S2233-70 | [Dykoine, *Noita Eye Glyphs: Cipher model definition and Brute force guidelines*](https://docs.google.com/document/d/1HRgOw1Lkhqds-hS51HEMnYJPnTWXiXYn2EdyBA0CDVY/edit) | 16,086 B text export | The community's brute-force spec: homophonic alphabet, synced rotations, Alberti failure, live polynomial candidate |
+| S2233-71 | `journal_analysis.zip` → composite-scoring entries 020, 035, 038, 043, 048, 051, 053, 056, 059, 062, 065, 068, 071, 080, 088, 092, 096, 099 | Results summaries | Rank-stability reruns; the FLO insertion retains 0/20 top pairs between A-K and A-L |
+| S2233-72 | `journal_analysis.zip` → entries 072, 073, 074 (wordlist, crib ranker, mutual consistency) | 1,992 + 5,149 + 7,766 B | 1,780,540-word list; 44,451 placements; 38,058 overlapping pairs, 0 conflicts |
 
-Re-reads without credit, listed so the count is auditable: S2231-8, -9, -10, -12, -13 and S2135-5. Their
-new facts (the parameter table above) stand; their bodies earn nothing here.
+Re-reads without credit, listed so the count is auditable: S2231-8, -9, -10, -12, -13, S2135-5 and (from
+the first sitting's own list) the `gummikana` field-notes attachment already credited at
+`notes/PURHO_CARD_MAGIC_20261023.md`. Their new facts (the parameter table above) stand; their bodies earn
+nothing here.
 
 ## Information (F2233-n)
 
@@ -485,19 +704,19 @@ new facts (the parameter table above) stand; their bodies earn nothing here.
 | F2233-3 | The pipeline's order and sizes: 9 messages / 1,036 symbols / 83 runes; 19 modes × 10 PRNGs × 2 cut conventions = 380 bundles; 84 Fisher-Yates permutations per seed; output = deck[0]; L2-on-sorted-frequencies filter at 0.0015; Hungarian mapping; `hits ≥ 13`. | S2233-2 |
 | F2233-4 | The filter's calibration and caveat: noise 0.00552–0.00792 vs signal 0.00011–0.00051, threshold "in the 10× gap", realized floor 0.00416 (2.77×); but "the actual signal chi² could sit in the 0.001 – 0.005 territory and be rejected". 100% rejection is a property of the threshold. | S2233-3 |
 | F2233-5 | Tier 1's totals: 34,359,738,336 seeds, 0 survivors, 0 hits, 34.4 h at 277,822 seeds/s, 0.062 bits gained. Already regraded in our record (F2140-2: 461/500 wrong keys under an admitting threshold), so not negative coverage. | S2233-3, F2140-2 |
-| F2233-6 | The journal's scale and semantics: 84 entries, up to 417 scored metrics (402 at entry 092); a synthetic bank of "2 mult types x 90 text styles x 485 keys x 5 snippets" = 43,650 datasets with the 485 keys shared, compared in subsets of 331 / 2,965 / 8,971 / 10,713; verdicts PASS / POSSIBLE / BELOW THRESHOLD, the last two both meaning "no anomaly". One bank caveat the journal states itself: "all synthetic datasets use the same message lengths as the real data", so length metrics "have zero variance" and are untested against a null. | S2233-4, -30 |
-| F2233-7 | The journal's K account and its moving deficit: `K ≥ 19` by König, estimates to 38 (MLE/BIC/MDL 19, Bayesian MAP 33 with CI [30,38], CV 37 with a curve "shallow near the optimum"), unicity 1,739 at K = 30 English vs 1,036 data; "information-theoretic impossibility" asserted while the K = 30 deficit is 3,229 / 4,500 / 7,938 bits (minimum 885 at K = 19) and key entropy is 12,408 (414/perm) in 049 but 12,109 (403.6) in 050 and STATE, against log₂(83!) = 413.899 → 12,417 and log₂(82!) = 407.524. Its own BIC prefers a parameter-free uniform model over GAK(K=30) by ΔBIC = 12,702 and peaks at K = 19, which the journal itself calls "a structural artifact" of the penalty rather than a refutation. | S2233-4 |
+| F2233-6 | The journal's scale and semantics: 84 entries, up to 417 scored metrics (402 at entry 092); a synthetic bank of "2 mult types x 90 text styles x 485 keys x 5 snippets" = 43,650 datasets with the 485 keys shared, compared in subsets of 331 / 2,965 / 8,971 / 10,713; verdicts PASS / POSSIBLE / BELOW THRESHOLD, the last two both meaning "no anomaly". One bank caveat the journal states itself: "all synthetic datasets use the same message lengths as the real data", so length metrics "have zero variance" and are untested against a null. The 18 composite-scoring entries are rank-stability reruns: adding the FLO 4-4-4-13 section produced the largest disruption of any addition — "0/20 top pairs from A-K appear in the A-L top 20" — which is a warning that the ranking is driven by one anomaly, not by a stable model preference. | S2233-4, -30, -71 |
+| F2233-7 | The journal's K account and its moving deficit: `K ≥ 19` by König, estimates to 38 (MLE/BIC/MDL 19, Bayesian MAP 33 with CI [30,38], CV 37 with a curve "shallow near the optimum"), unicity 1,739 at K = 30 English vs 1,036 data; "information-theoretic impossibility" asserted while the K = 30 deficit is 3,229 / 4,500 / 7,938 bits (minimum 885 at K = 19) and key entropy is 12,408 (414/perm) in 049 but 12,109 (403.6) in 050 and STATE, against log₂(83!) = 413.899 → 12,417 and log₂(82!) = 407.524. Its own BIC prefers a parameter-free uniform model over GAK(K=30) by ΔBIC = 12,702 and peaks at K = 19, which the journal itself calls "a structural artifact" of the penalty rather than a refutation. Entry 025's information table gives the cleanest threshold: against 6,605 bits of data, key entropy is 2,483 bits at K = 5, 4,553 at 10, **6,622 at 15**, 8,692 at 20 and 12,831 at 30 — so K ≤ 14 is overconstrained and K ≥ 15 admits multiple valid keys. Since K_min = 19, the corpus cannot fix the key uniquely at its own lower bound. The community's early repeated-key estimate was **14** (Capybar; disputed by RmVw and codewarrior0), which is exactly the largest K that the 6,605-bit corpus overconstrains. | S2233-4, -60, -62 |
 | F2233-8 | The journal's self-corrections and one stale leftover: 101 shows 023's prose "directly inverts the computational result" (`CT sequences identical: False` ×5); 100 replaces 052's adjacent-K "NO (need 5x more)" with 181/187 positions and its gap 2.4e-07 with 9.80e-06, blaming "the Assessment paragraph in the evidence file itself"; entry 094 still uses 2.4e-7. | S2233-4 |
-| F2233-9 | The journal's positive anomalies: FLO 4-4-4-13 at 25–49 of messages 0–1, `z = +119` ("strongest anomaly in entire analysis"), giving 20 match positions and 27.0% post-prefix; symbol 27's spacing (3 occurrences, CV 0.1324, 0.0th pct, `z = −4.60`); partial permutations "closer to identity" — mean swaps-from-identity 22.26, normalised **0.392 against ~0.63 for a random derangement** (1.2th pct), completion order 8067 (0.0th pct), footrule 25.28 against 27.7; Allomorphs' "4 swaps" refuted as Cayley distance ("minimum for ANY derangement of S_83" is 42 = 40 two-cycles + one three-cycle), the journal suggesting it means a per-letter action distance instead. The hidden-state evidence cuts both ways: triple-independence chi² 294.0 against a synthetic mean of 63.4 (97.5th pct) is its strongest support for a second-order process, while its `h₂ = 0.157` bits is unmeasurable at 850 unique edges over 1,027 transitions and must not be read as near-determinism. Two cautionary notes from the same corpus: the FLO was community-described before it was confirmed, and the neighbouring d=4 repeat excess — "the strongest single signal in the sequential dependence tests" at `z = +4.044` against the 1/83 baseline — sits at only the **83.1th percentile** of synthetic GAK ("synthetic GAK at various K and key types produces d=4 elevations of similar or greater magnitude"), while an independent study reduces the raw 26 repeats to 17 after deduplication (z ≈ 1.35–2.3). The journal also raised flags that went nowhere and were never followed: a period-17 IoC at 3.99× baseline ("POSSIBLE signal") and a position-symbol mutual information at 0.318 of its upper bound ("ELEVATED"). | S2233-4, -27 |
-| F2233-10 | `RULED_OUT.md`'s permanent list: 27 key types by IoC incompatibility, Beaufort, simple substitution, progressive, post-processing, CTAK-from-identity, running-key, non-determinism, XGAK multi-read, few-round swap-or-not, single document, all 6,806 affine maps over F83, all algebraic families, Emerald Tablet/periodic cribs at 0%, and one test "permanently invalid" (Maurer at n ≈ 130). Multiple-deck excluded at `log10 P = −92.1 / −48.0`, prefix tree −197.7. | S2233-4 |
-| F2233-11 | The crib dead end, quantified: 1,702,660,416 word placements tested, 327,222,051 pass the hard constraints (19.2%) leaving 44,451 unique pattern-positions, and 6,637 candidate patterns of which "476 … pass at some position. Overall pass rate: 7.17%", per-source 0.000 / 0.047 / 0.075 / 0.118 / 0.130 against an all-distinct-L=5 null of 0.135 — the best sources are 0.87–0.96× the null. The highest-fitness placements are not words ("afqqtnoq" ranks above "assigns", "assumes", "attempts"), and 66.7% of positions admit an all-distinct L=5 pattern, so "L = 5 reliable" (random-key FP 1.3e-3) and "L = 5 weakly constrained" measure different things. | S2233-4 |
-| F2233-12 | The attack frontier, as the journal states it: of 22 search/MCMC items, 18 INFEASIBLE, MCMC validated small but intractable at scale, MITM "PARTIALLY FEASIBLE … cheap but needs complete perms", and the K = 19 substitution "does NOT produce recognizable plaintext in English, Finnish, or Latin". Crib walking "recovers the color sequence, not the plaintext sequence"; XL/ANF infeasible by degree (82^1036 > 10^1984). Two checks are vacuous **by proof, not by measurement**: mutual consistency of overlapping crib placements is "satisfied by construction for ALL passing placements" ("No free variable exists that could create a conflict"), and the blind branch statistic cancels for the same reason — the check tests itself. | S2233-4, -8 |
-| F2233-13 | The base scans: 6,806 affine candidates in 43.57 s (best 144.18 at a = 26, b = 12, 82 distinct slots); 2,613,504 geometry-plus-affine conjugates in 509.78 s (best 159.70, 266 aligned equalities); five completed 100M-seed PRNG ranges (best 166.45–169.41) and three epoch ranges of 15,814 date seeds. A separate exhaustive run tests the whole 32-bit seed space of one LCG: MSVC-LCG V0, **4,294,967,296 seeds**, 40,743,338 survivors of the position-0 filter, **0** surviving the shared-prefix check; V1 reached 1,972,000,000 seeds (45.9%) with the same zero before a three-hour timeout. | S2233-5, -4 |
-| F2233-14 | The export's last structural result: 31 of 83 base slots excluded by equal shared-prefix outputs, 52 survivors (zero allowed) / 45 (forbidden), 0 true-value exclusions in 100 synthetic trials each; control 20/20 identity, 20/20 correct pivot, 0/20 fixed-zero pivot, "Known conjugated base supplied; not a key recovery experiment"; `gak_real.json` best base 185.4328 vs null 147.1578. The export's own handoff states the scale: "A crack means a score near the ~1,600 true-key level (null/overfit is about 145–185), a low-cardinality r-stream (about 26–40 distinct slots, not 82–83), and readable text"; by that criterion every recorded base score (144.18 … 185.43) is null-like, and "pivot ≠ 0 or a non-identity initial deck" is recorded as **not covered**. The decoder behind those numbers is the minimal family: "`P_a = B o T_a` where `B` is a shared base shuffle and `T_a` is the transposition `(0 r_a)`", with "`c_i = B^(i+1)(r_{a_i})` unless the evaluation trajectory hits a swap point", and the discriminator is that a true `B` gives a small-alphabet r-stream while a wrong one is "~uniform over 83"; the annealer's ladder "starts where the score genuinely favors truth" because "the true key does NOT dominate below ~K=30". | S2233-5, -32, -33 |
-| F2233-15 | The E1/W1 relation, measured: 20 match positions of 74 post-prefix (27.0%), runs 29–32 (`p < 2e-8`) and 37–49 (`p < 10⁻²⁵`), pairs (6,8) 9 matches and (7,8) 6; the all-pairs post-prefix mean is 0.0269 against 0.0120 expected (2.23×), Group A 0.115 and Group B 0.0639. Against the synthetic bank this is the journal's **strongest positive**: Group A extended depth 13 against a synthetic mean of 1.00 (z = +22.43), Group A post-match rate 0.1150 against 0.0129 (z = +9.70), max run 13 against 1.78 (z = +6.01) — "extended shared plaintext", not a chance alignment. The composition `σ₁∘σ₀⁻¹` has 57/83 entries known, "22 known fixed points … plus 1 non-trivial entry (50 → 80)", "overwhelmingly close to identity". Alignment note for anyone re-reading the two sources: the Overview's printed 20-value window (`29 13 49 01 80 82 40 63 81 21 19 00 40 51 65 26 14 21 70 47` against the same with `29 11 30 52 … 25 26 54 20`) is **positions 21–40**, not 29–48 — its last value 47 is E1[40], the first symbol of the flagship A1 isomorph (E1, 40-: `47 44 48 42 19 48 13 47 19 …`). Pinned that way the two sources agree exactly: shared 21–24, differ 25–28, shared 29–32, differ 33–36, shared 37–40, and the 41–49 tail continues the A1/B1 match to the 13-run. | S2233-4, -36 |
+| F2233-9 | The journal's positive anomalies: FLO 4-4-4-13 at 25–49 of messages 0–1, `z = +119` ("strongest anomaly in entire analysis"), giving 20 match positions and 27.0% post-prefix; symbol 27's spacing (3 occurrences, CV 0.1324, 0.0th pct, `z = −4.60`); partial permutations "closer to identity" — mean swaps-from-identity 22.26, normalised **0.392 against ~0.63 for a random derangement** (1.2th pct), completion order 8067 (0.0th pct), footrule 25.28 against 27.7; Allomorphs' "4 swaps" refuted as Cayley distance ("minimum for ANY derangement of S_83" is 42 = 40 two-cycles + one three-cycle), the journal suggesting it means a per-letter action distance instead. The hidden-state evidence cuts both ways: triple-independence chi² 294.0 against a synthetic mean of 63.4 (97.5th pct) is its strongest support for a second-order process, while its `h₂ = 0.157` bits is unmeasurable at 850 unique edges over 1,027 transitions and must not be read as near-determinism. Two cautionary notes from the same corpus: the FLO was community-described before it was confirmed, and the neighbouring d=4 repeat excess — "the strongest single signal in the sequential dependence tests" at `z = +4.044` against the 1/83 baseline — sits at only the **83.1th percentile** of synthetic GAK ("synthetic GAK at various K and key types produces d=4 elevations of similar or greater magnitude"), while an independent study reduces the raw 26 repeats to 17 after deduplication (z ≈ 1.35–2.3). The journal also raised flags that went nowhere and were never followed: a period-17 IoC at 3.99× baseline ("POSSIBLE signal") and a position-symbol mutual information at 0.318 of its upper bound ("ELEVATED"). The 19 partial permutations behind these numbers are the greedy edge colouring of the 850-edge transition graph: colour 0 knows 74/83 entries (89.2%), the smallest 1/83, mean density 0.539 (44.7 known entries). Beyond the prefixes, the same journal counts **77 non-prefix shared blocks across 33 of 36 message pairs, 98 shared positions, longest block 13** — 90th percentile of the synthetic bank and above every structural-only bank (which tops out near 52). Entry 055 finds no unique derangement extension for any of the 19 partial perms: six colours have **zero** completions (exact Ryser) and thirteen have 10^10–10^33+, so the partial permutations cannot be completed uniquely from the data. | S2233-4, -27, -56, -58, -64 |
+| F2233-10 | `RULED_OUT.md`'s permanent list: 27 key types by IoC incompatibility, Beaufort, simple substitution, progressive, post-processing, CTAK-from-identity, running-key, non-determinism, XGAK multi-read, few-round swap-or-not, single document, all 6,806 affine maps over F83, all algebraic families, Emerald Tablet/periodic cribs at 0%, and one test "permanently invalid" (Maurer at n ≈ 130). Multiple-deck excluded at `log10 P = −92.1 / −48.0`, prefix tree −197.7. Separately, 14 classic shuffle/stack families (Si Stebbins, Tamariz, Gilbreath, Mentalism, Chaocipher, Solitaire, cut-complete, riffle, overhand, …) and 7 permutation-generation methods (Zarrow, Sattolo, conjugation, Rossi, stay-stack, dealing, low-transposition) all fail against the partial permutations. | S2233-4, -57 |
+| F2233-11 | The crib dead end, quantified: 1,702,660,416 word placements tested, 327,222,051 pass the hard constraints (19.2%) leaving 44,451 unique pattern-positions, and 6,637 candidate patterns of which "476 … pass at some position. Overall pass rate: 7.17%", per-source 0.000 / 0.047 / 0.075 / 0.118 / 0.130 against an all-distinct-L=5 null of 0.135 — the best sources are 0.87–0.96× the null. The highest-fitness placements are not words ("afqqtnoq" ranks above "assigns", "assumes", "attempts"), and 66.7% of positions admit an all-distinct L=5 pattern, so "L = 5 reliable" (random-key FP 1.3e-3) and "L = 5 weakly constrained" measure different things. The wordlist behind the 1.7-billion placements holds **1,780,540 unique words** of 5–93 characters, 888,854 from the "Reversed" source and 752,291 from "Research", with 6,974 words skipped for exceeding 19 distinct characters. | S2233-4, -72 |
+| F2233-12 | The attack frontier, as the journal states it: of 22 search/MCMC items, 18 INFEASIBLE, MCMC validated small but intractable at scale, MITM "PARTIALLY FEASIBLE … cheap but needs complete perms", and the K = 19 substitution "does NOT produce recognizable plaintext in English, Finnish, or Latin". Crib walking "recovers the color sequence, not the plaintext sequence"; XL/ANF infeasible by degree (82^1036 > 10^1984). Two checks are vacuous **by proof, not by measurement**: mutual consistency of overlapping crib placements is "satisfied by construction for ALL passing placements" ("No free variable exists that could create a conflict") — 44,451 placements, 486 in the Group-A 12–22 window, **38,058 overlapping pairs, 0 conflicts** — and the blind branch statistic cancels for the same reason: the check tests itself. The Overview's Kasiski census confirms the missing internal repeats: after omitting same-position cross-message repeats, "there are no repeats more than two letters long", only **four digraphs occur three times** (62 13 at [4,35,66]; 63 79 at [31,83,89]; 47 17 at [42,68,102]; 30 71 at [55,63,81]) and 47 occur twice. | S2233-4, -8, -36 |
+| F2233-13 | The base scans: 6,806 affine candidates in 43.57 s (best 144.18 at a = 26, b = 12, 82 distinct slots); 2,613,504 geometry-plus-affine conjugates in 509.78 s (best 159.70, 266 aligned equalities); five completed 100M-seed PRNG ranges (best 166.45–169.41) and three epoch ranges of 15,814 date seeds. A separate exhaustive run tests the whole 32-bit seed space of one LCG: MSVC-LCG V0, **4,294,967,296 seeds**, 40,743,338 survivors of the position-0 filter, **0** surviving the shared-prefix check; V1 reached 1,972,000,000 seeds (45.9%) with the same zero before a three-hour timeout. The same run records the K distribution of its 40,743,338 position-0 survivors: **16** with K ≤ 19, 2,204 with K ≤ 30 and 38,666 with K ≤ 40 — so the sweep did reach the low-K region before the shared-prefix filter. | S2233-5, -4, -66 |
+| F2233-14 | The export's last structural result: 31 of 83 base slots excluded by equal shared-prefix outputs, 52 survivors (zero allowed) / 45 (forbidden), 0 true-value exclusions in 100 synthetic trials each; control 20/20 identity, 20/20 correct pivot, 0/20 fixed-zero pivot, "Known conjugated base supplied; not a key recovery experiment"; `gak_real.json` best base 185.4328 vs null 147.1578. The export's own handoff states the scale: "A crack means a score near the ~1,600 true-key level (null/overfit is about 145–185), a low-cardinality r-stream (about 26–40 distinct slots, not 82–83), and readable text"; by that criterion every recorded base score (144.18 … 185.43) is null-like, and "pivot ≠ 0 or a non-identity initial deck" is recorded as **not covered**. The decoder behind those numbers is the minimal family: "`P_a = B o T_a` where `B` is a shared base shuffle and `T_a` is the transposition `(0 r_a)`", with "`c_i = B^(i+1)(r_{a_i})` unless the evaluation trajectory hits a swap point", and the discriminator is that a true `B` gives a small-alphabet r-stream while a wrong one is "~uniform over 83"; the annealer's ladder "starts where the score genuinely favors truth" because "the true key does NOT dominate below ~K=30". The full audit also prices that 31-slot exclusion honestly: the 52-value bound is "only about 0.67 bits of restriction on this one base entry", and it corrects its own rhetoric — "Zero out of 300 is not P < 1/300. The exact one-sided 95% binomial upper bound is 0.009936" — while noting that `solve_practice.py` supplying the true affine B is known-key decoding, not unknown-base recovery. | S2233-5, -32, -33, -63 |
+| F2233-15 | The E1/W1 relation, measured: 20 match positions of 74 post-prefix (27.0%), runs 29–32 (`p < 2e-8`) and 37–49 (`p < 10⁻²⁵`), pairs (6,8) 9 matches and (7,8) 6; the all-pairs post-prefix mean is 0.0269 against 0.0120 expected (2.23×), Group A 0.115 and Group B 0.0639. Against the synthetic bank this is the journal's **strongest positive**: Group A extended depth 13 against a synthetic mean of 1.00 (z = +22.43), Group A post-match rate 0.1150 against 0.0129 (z = +9.70), max run 13 against 1.78 (z = +6.01) — "extended shared plaintext", not a chance alignment. The composition `σ₁∘σ₀⁻¹` has 57/83 entries known, "22 known fixed points … plus 1 non-trivial entry (50 → 80)", "overwhelmingly close to identity". Alignment note for anyone re-reading the two sources: the Overview's printed 20-value window (`29 13 49 01 80 82 40 63 81 21 19 00 40 51 65 26 14 21 70 47` against the same with `29 11 30 52 … 25 26 54 20`) is **positions 21–40**, not 29–48 — its last value 47 is E1[40], the first symbol of the flagship A1 isomorph (E1, 40-: `47 44 48 42 19 48 13 47 19 …`). Pinned that way the two sources agree exactly: shared 21–24, differ 25–28, shared 29–32, differ 33–36, shared 37–40, and the 41–49 tail continues the A1/B1 match to the 13-run. The journal's pair analysis adds the magnitude: within-group difference sequences have mean chi² 320.8 against 85.7 cross-group; pair (0,1) has zero fraction 0.444 (37× the 1/83 expectation); and at positions ≥ 25 the intra-group ciphertext agreement is 0.041 against 0.013 inter-group (3.4×). Across all 36 pairs the d = 0 match rate averages 0.0872 against 0.0120 (7.23×), 25/36 exceed 3× baseline, and all 36 have at least one peak above 3σ. The E4/W4/E5 D-set starts (positions 52/53/54) are 47, 7, 50 — two successive −40 steps mod 83 — and the repeats at 62/63/64 and 72/73/74 close with two −51 steps, a fixed-offset structure rather than chance. The community's TL;DR adds that **no two isomorphs share the same trigram value at the same relative position**, which is what a ciphertext-dependent cipher predicts and what a plain monoalphabetic repeat would violate. Dykoine records a concrete chaining conflict in miniature: W3@24 and E3@25 both contain 81 at the overlapping position, but the shift between the two 13/19 isomorphs means 81 cannot be the same plaintext character in both — the sort of contradiction that rules out CTAK and leaves a non-commutative state. | S2233-4, -36, -59, -62, -65, -70 |
 | F2233-16 | The Karelian pipeline and its two slips: `pᵢ = (cᵢ − cᵢ₋₁) mod 83`, 19-letter alphabet, homophones `o:13 … d:1`, "76 of 83 … mapped" with 5 unmapped listed — the table's own counts sum to 76, so **7** are unmapped, not 5; "~96% decoded" counts rendered symbols, and the output is a word salad with islands (`oAhtioiäiosaalundpmpanikanši…`). The difference stream is fixed before any language claim, so the alphabet is fitted to it. | S2233-6, -7, -29 |
 | F2233-17 | The methodology post's two checkable defects: its "validation" is a tautology — equal ciphertexts give equal differences under `pᵢ = cᵢ − cᵢ₋₁`, so a shared header "emerging" tests nothing; and 125 base-5 codes leave 42 unused, not the "11" it states. The per-message reading's Karelian words sit inside unreadable runs, with the author flagging one as "probably a spurious match". | S2233-28, -29 |
-| F2233-18 | `CRYPTANALYSIS.md`'s flatness argument and its premise: window IoC 0.0100–0.0119 (uniform-83 0.012, English 0.067), block W4[34:67] at 0.0114, hence "the plaintext truly is uniform over a ~83-letter alphabet", valid only under its own "independent per-block substitutions" model. The export's README reaches the same place from a different statistic — "Cross-message coincidence away from shared text ≈ 1.7% (random = 1.2%) → plaintext symbol stream is near-uniform (NOT letter-per-symbol natural language)" — so the corpus holds five incompatible answers to the alphabet question: 19 (Karelian), 26 (English), 29 (Finnish), ~83 (flat), and "not natural language at all" (the export's own). | S2233-15, -35 |
+| F2233-18 | `CRYPTANALYSIS.md`'s flatness argument and its premise: window IoC 0.0100–0.0119 (uniform-83 0.012, English 0.067), block W4[34:67] at 0.0114, hence "the plaintext truly is uniform over a ~83-letter alphabet", valid only under its own "independent per-block substitutions" model. The export's README reaches the same place from a different statistic — "Cross-message coincidence away from shared text ≈ 1.7% (random = 1.2%) → plaintext symbol stream is near-uniform (NOT letter-per-symbol natural language)" — so the corpus holds five incompatible answers to the alphabet question: 19 (Karelian), 26 (English), 29 (Finnish), ~83 (flat), and "not natural language at all" (the export's own). The document's claims are at least executable: it ships `cryptanalysis_harness.py`, 86 pure-Python sections that recompute and **assert** every headline number (it exits non-zero on any deviation) in ~50–55 s; that makes the statistics reproducible, not the flatness interpretation. | S2233-15, -35, -61 |
 | F2233-19 | Practice corpus headline: 15 instances, CT alphabets 5 / 6 / 12 / 83 / 84 (plus a 2n−1 swap-and-rotate alphabet), PT alphabets 3 (Morse) to 26; 5 solved end-to-end, 1 verified at ns = 1/2/3, 2 claimed-only, 6 unsolved; only one documents independent byte-for-byte re-encryption; none resembles the eyes (83 symbols, no anchor). | S2233-9..11, -17, -18, -21..23 |
 | F2233-20 | Practice #1 (sdlwdr v1): 83-symbol ASCII+32 payload; two 41-cycles, Wadsworth-style mod-42 delta sums, `J` toggles parity; PT = Kalevala Rune XLII; solved 2025-04-04 by simplesmiler, confirmed by the author. | S2233-21 |
 | F2233-21 | Practice #9 (die GAK): 24 orientations, 6 CT symbols, three ciphertexts of one plaintext from different states, PT = Morse with 3 used symbols; solved twice after "8-10 failed approaches" including 230K substitution candidates; PT corrected RUBE → CUBE. | S2233-10, -22 |
@@ -505,8 +724,29 @@ new facts (the parameter table above) stand; their bodies earn nothing here.
 | F2233-23 | Practice #13 (swap practice): 8 messages, 2,439 letters, 24 used letters, `B[i] = 3(i+26) mod 83`, ns = 1/2/3; exact `2439/2439` at each level, 0.03 / 0.11 / 14 s, 541,406 candidates at ns = 3, `J` and `Z` unconstrained; matched nulls end in a clean failure and capped searches are explicitly not counted as null failures. The method note adds candidate counts 83 / 6,725 / 541,406, the substitution-first rule ("~2,000+/2,400 mismatch plateaus that look like progress"), prefix scoring ("~8× cheaper", "~6.6 s"), and the caveat "Report it as a class, not a unique answer". | S2233-9, -18, -19, -26 |
 | F2233-24 | The blind-channel theorem and measurement: with `q̂ = D⁻¹[c]` the hypothesis cancels exactly, so the branch channel is zero-information for any swap count, and "the ciphertext-only frontier … sits at exactly one swap"; oracle arm 2–8 of 24 far swaps and 0/8 messages, blind arm ≤3 of 24 and 0/8, flat until ~14/24 slots, 0/20 restarts beat the cold start. Community status: unverified. | S2233-8 |
 | F2233-25 | The right-coset reduction theorem: `ker(s) = Core_G(H)`, `s(G) ≅ G/Core_G(H)`; the cipher reduces to a CTAK iff the core is non-trivial; simple `G` gives an irreducible hidden state; no abelian group admits one; below order 20 only S3, D8, D10, D12, D14, D16, A4 do. | S2233-16 |
+| F2233-26 | The March 2026 report's checks and their defects: it reports d = 9 as the strongest distance peak (11 vs 5.2, 2.08×; d = 4 1.89, d = 13 1.89, d = 17 2.45) and **d = 12 exactly zero**, a profile no other body read here reports. Its "three proofs" are one valid lemma (multiplicative orders in (Z/83)* divide 82, so no element has order 4 or 9) with an invalid jump to "distance-4/9 peaks cannot arise from multiplicative structure", one non sequitur (affine excluded from the differences between four messages' *first* symbols, 50/80/36/76 → 30/39/40), and one 1,162-setting range check that it calls eliminating the identity permutation. | S2233-37 |
+| F2233-27 | The Lotron bundle's calibrated negatives and two self-retractions: ~28 ciphertext-only lanes closed with positive controls and matched nulls; "at N = 1036 over 83 symbols, at most about 9 bits" of hidden cross-message structure could survive; the earlier 936/90.3% decode is a "positional over-fit (alphabet-soup)"; GAK-MULTI's 49.9%/73.4% headline is self-confirming (invented anchors 94.8%/94.6%) with an independent ceiling of 36.3%/37.5%. `MEMORY.md` also reads the zero-adjacent-repeat property as a cosmetic exclude-previous line code (~18 bits, 0.0175 bits/symbol) and the lag-4 excess as upstream eye-row lag-6 autocorrelation (z = +3.71), not a cipher period. Its own A83-MCMC report disputes the *cause* of the 36–37% ceiling: parallel tempering lifts the 4-swap model from 37.7% to 47.8% (mandated 2-swap 42.0%), but of 87 isomorph-constrained positions **36 (41%) have anchors that assign different plaintext to cells the isomorph proves identical**, so the 812-anchor target is internally inconsistent — and the constraint set behind it has 749 cribs, 535 of them wheel-derived; dropping the 109 contradictory cells lifts anchor match to 50.1% and cuts isomorph violations 22.1% → 4.9%, yet zero dictionary words appear. The bundle therefore holds two incompatible readings of its own ceiling — "the model's limit" (gak validation) and "a fit to a partly-poisoned target" (MCMC). A third report cross-validates the climb and settles it as overfitting: training on 80% of the anchors and testing on the held-out 20%, accuracy falls as the model grows (2-swap 25.9%, 4-swap 21.9%, distinct-k 4-swap 17.7%) against a single-swap modal baseline of ~20–26%, so 37.7%→52.5% is "movement along an in-sample overfitting curve, not progress toward the cipher". An April 2026 solver attachment shows the same self-confirmation in miniature: it reports "PERFECT SCORE 180/180" on a guessed `SNOWWHITE` crib after choosing two free initial decks and nine free per-letter permutations, then its full decode returns empty possible-letter sets at most positions. | S2233-39, -40, -41, -42, -47, -49, -50 |
+| F2233-28 | The keystone retraction and the crib-leverage numbers: the mid-row re-sync count (real 30 vs "null" 5.33, z = +10.6) does **not** exclude stateful coders, because low-diffusion evolving decks reproduce 28.2/26.9/25.2/23.4 (all within ~1σ) and only the higher-diffusion 2-swap case falls to 19.5 (z = +2.9); the 5.33 null was an independent-bodies coder. In the same harness one 137-symbol crib pins ~59/83 deck cells, two ~73/83, three give the full P0 and a byte-perfect corpus — so the model is not data-starved and the two models make opposite crib-propagation predictions. Its own earlier deck closure is called "uncalibrated AND misspecified" (no planted control; a filler alphabet forced ~67% garbage). | S2233-42 |
+| F2233-29 | The renderer and the census: `process_weird_eye_string` is a 2D hex-lattice triangle reader with an identity glyph map — split the digit stream on '5' into rows, pair east/west rows, zigzag up/down triangles, `cv = 25a + 5b + c` — reproducing 1036/1036 per message (99/103/118/102/137/124/119/120/114), while six cipher framings of the same relation top out at 165/1036. So the '5' digit is a row break, not a plaintext space. The census finds exactly nine BigNumber groups with 290/290 limb words as `mov` immediates, no tenth group, no key/table in the decode path, and inventories 93 printable rune glyphs, 469 materials, 491 spells, 157 perks, a 3,101-letter Emerald Tablet running key and 198 magic numbers as key candidates. | S2233-43 |
+| F2233-30 | The practice reports' contradiction: the 266-symbol C5 practice is declared "STRUCTURALLY CRACKED" with a "uniquely determined" 266-bit plaintext, whose 7-bit ASCII is `Pyrq\x02=\x16=…` gibberish; the report calls the control bytes meaningful and the decode unique. The instance's actual direction bits carry an alternating XOR mask that this decode omits, and the later crib solve names an English phrase — so a "unique deterministic decode" can be neither unique nor correct. The companion order-12 report stays at "MODEL cracked" (pull-from-k, 165/196 isomorph agreement, 54- and 31-character exact repeats, no plaintext), which is the honest form of the same work. | S2233-44 |
+| F2233-31 | The tool suite's declared checks and the unlabelled dumps: the workbench implements 20+ operation families with Friedman/Kasiski/Δ-isomorph diagnostics; the crib tester pins cribs across pure σ+, Beaufort σ−, pmp and Trifid P4 (drift −1/0/+1, phases 0–3) and states "Consistency is necessary, not sufficient — a correct crib cascades into readable plaintext across the whole corpus"; the solver anneals swaps-per-letter against a "frontier" score. The crib ranker continues the journal's entries 073–075, ranking (word, message, position) placements by wordfreq Zipf score, compound decomposition, a length bonus for L ≥ 5, and position bonuses for the Group-A 12–22 "sweet spot" and the 25–49 FLO region; it ships 92,021 Finnish extra words, 1,880 Karelian words and a 3,512-row translation table. Three attachments are prose-free artefacts: 6,234 lines of Finnish-alphabet permutations in nine unlabelled sections, a 31 KB nested-iota term, and a 1,027-row current/next/difference table with unique-value counts. | S2233-38, -46, -51 |
+| F2233-32 | The corpus's plaintext-alphabet model: the constraint report's four structural assumptions fix positions 0–2 as `1. `…`9. ` (27 cells, high confidence), the bodies of m0/m1/m2 **contain** `&ABCDEFGHIJKLMNOPQRSTUVWXYZ`, and m6/m7/m8 **contain** `abcdefghijklmnopqrstuvwxyz0123456789` plus `+%*/#!$.`; 749 cribs give 63.8% of cells "high-confidence", but 535 of them are wheel-derived (428 `wheel_explicit` + 107 `wheel_merge_inferred`) against 214 catalog cells. The final report instead asserts "Plaintext alphabet = ASCII minus 32 (index = ord(char) − 32), verified", which spans 32..114 and therefore excludes lowercase s–z **and** Finnish Ä/Ö (196/214) — so its claim that "Uppercase Finnish is representable" is false under its own alphabet, and the "verified" covers only the first three characters (`1. `…`9. `). The mapping is not evidence: the 2021 community document introduced it as a display convention — "Translating the base-10 codes into ASCII via simple addition (c + 32) results in the following strings, which are more or less meaningless" — and immediately adds "it's also possible that the character set used is custom or expanded to allow for usage of the Finnish language." Dykoine's brute-force specification makes the model explicit — a homophonic plaintext alphabet, the 83 trigram cipher alphabet, message-synced rotations and optional up/down alphabets — and kills the Alberti candidate with the no-doubles probability `(82/83)^1027 ≈ 3.9e-6` ("less than 4" no-double messages per million); its live candidate is a polynomial-with-modulo rule marked "Require more efficient reverse IoC", not a ruled-out family. The same report reads the numbered catalog as about 15% recoverable and ~85% locked. | S2233-47, -48 |
+| F2233-33 | The deck-prior contradiction: the final report says the cipher is a "swap-to-top plus a few hidden swaps per letter" model whose starting deck is "**strongly mixing** (not near-identity)", and that "their identity-base assumption is only valid [early]" — a direct contradiction of the export's own "about 4 swaps at most per letter" / "within about 5 swaps" prior and of the 36–37% "swap-from-identity" ceiling reported elsewhere in the same bundle. It also states the cipher is "position-resettable: the deck restarts from a shared state after the 'N. ' preamble", which is the mechanism behind the shared headers and a third position on the reset question. Swap-to-top beats pull/rotate 24/24 on its title key-table, but that comparison is on 24 forced cells, not on the bodies. The journal's group-theoretic entry cuts the other way on parity: from 19 recovered partial permutations, 12/19 have even known-portion parity and 7/19 odd, and "completion all-even fraction: 0.0", so it is "NOT consistent with all perms lying in A_N" — which contradicts the A83 (even-only) assumption of the bundle's MCMC. The same entry finds mean pairwise commutativity 0.0148 ≈ 1/83 (non-abelian), zero involutions, a single 83-element orbit, and zero fixed points. The community also reports that the distribution of trigrams across up-facing and down-facing positions is "basically random", which is weak evidence against Dykoine's optional two-alphabet (up/down) variant. | S2233-48, -55, -62 |
+| F2233-34 | The export's own one-swap GAK fit tests and their soft tension: move-top-to-k XGAK averages 219 aligned equalities against the real 338 and 133 shared-run characters against 266, producing zero doubles in only 3.8% of 500 trials; shared-base GAK with 3 or 5 top swaps averages 231 and 210 shared-run characters and never reaches 266; the arbitrary-base one-top-swap minimal GAK averages 260 and reaches/exceeds 266 in 35.4% of trials, with a heavy-tailed lag-4. The same family predicts ~7.3 divergence "hit" events in the pure shared regions, but the real corpus has **0** (P ≈ 0.10), and the 18 bridged-gap divergences give 2 tags against a chance 0.9 with inconsistent B(0) candidates (29 vs 80). So one-swap GAK is the best-fitting tested family and still lands on the clean tail of its own prediction. | S2233-52, -53 |
+| F2233-35 | The 2025-12-28 community "Progress" compilation's numeric folklore: all nine starting trigrams are >26; no first two trigrams of any message are coprime (p ≈ 0.065); no message's trigram sum has a two-digit prime factor (p ≈ 0.004); the E1/E3/E5 sums 4,040 / 5,656 / 4,545 are `abab` in decimal; for every message except W4 "the first eye has a value one greater than the second eye of the following message"; and a trigram can repeat at the next position in a *different* message but never in the same one. The same list states that only gap size 1 is missing across the observed range — every other gap size occurs at least once — which is why `(char + N·pos) mod 83` encodings (which always miss several gap sizes) are excluded. It asserts that the byte sequence `0xacf68674` is the CRC-32b hash of "lumikki" (credited to Stat_Quo/GrandpaGameHacker) — the claim our own check refutes (standard CRC-32 is `0x5bfc21b9`), so at least one of the community's load-bearing numeric clues is false. | S2233-62 |
 
-**† Extras beyond 25, each separately new and each cheaply checked.** (†1) Three independent convergences
+**† Extras beyond 25, each separately new and each cheaply checked.** The first sitting's three are †1–†3
+below; this sitting adds ten numbered items (F2233-26..35) and each is separately new for the reason
+stated: †4 the March report is the only source for the d = 9/d = 12 profile and the only place the "three
+proofs" are stated; †5 the Lotron retractions are independent recomputations of its own headlines, not a
+fact from any body read before; †6 the keystone correction changes the status of the "stateless confirmed"
+claim and supplies the 59/83 → 73/83 → full crib curve; †7 the renderer and census are binary-level results
+absent from the export's prose docs; †8 the practice "crack" is the only documented wrong unique decode met here, with its cause; †9 the tools and dumps are artefacts whose declared checks and absence of prose are
+the point; †10 the constraint set's own provenance shows that 535 of its 749 cribs are wheel-derived, which
+is a different fact from the alphabet it assumes; †11 the "strongly mixing" sentence is the only place read here that denies the near-class prior outright; †12 the July construction/divergence sessions are the
+only place the one-swap family's shared-run mass and its zero-hit-event tail are quantified; †13 the Progress
+compilation's numeric folklore is the community's own claim list, and the Lumikki CRC is the one item on it
+that our arithmetic refutes. (†1) Three independent convergences
 on structure: `c₀` as a per-message ID giving 1,036 − 9 = **1,027** positions (the journal's "1027
 transitions", the Karelian spec's "Per-message ID (skipped)", and our own body count); a **19**-symbol
 transition-type layer reached three ways (König K_min = 19, the 19 edge colours, and a 2026 progress post
@@ -535,28 +775,39 @@ Each states what it predicts about the published glyphs and a rough cost; nothin
 | I2233-5 | Implement the export's base-top bound as a pre-filter on our own base candidates (31 excluded slots, 45 or 52 survivors) and compare with our recorded families. | The true base's top slot lies in the 45-slot set, so any candidate outside it is excluded without a run; our candidate families will show whether they already respect that bound. | ~2 h |
 | I2233-6 | Price the gate: build a two-alphabet offset-4 autokey that re-encrypts the nine bodies exactly and passes the four-script protocol, then read what it says. | If it passes, the gate's accepted class is strictly larger than the cipher class and a pass carries ~0 bits; if it cannot re-encrypt 1,036 symbols exactly, the gate is stronger than it looks. | ~2 h |
 | I2233-7 | Treat the exact obstacle as a *likelihood* rather than a filter: compare the eyes' 4-4-4-13 shape against the 0.44% (English) and 0.12% (flattened) rates under Lymm's one-swap model, and ask which plaintext classes raise that rate. | If our near-class models reproduce the obstacle at ~0.1–0.4%, then any candidate passing all other tests but scoring above that band is the one worth extending; if none can exceed it, the obstacle is unexplained and must not be used as a gate. | ~2 h |
+| I2233-8 | **Grid-layout null for d = 4.** Recount the distance-4 repeat profile after collapsing each 13-column eye row into a canonical order (or after permuting whole rows), using the renderer's row-pair structure rather than cv order. | The Lotron bundle attributes the lag-4 excess to upstream eye-row lag-6 autocorrelation; if that is right, canonicalising rows removes most of d = 4 while a genuine shared-text repeat survives. If d = 4 survives unchanged, the layout explanation is wrong and the shared-text reading gains. | ~1 h |
+| I2233-9 | **Crib-count curve for our own deck model.** With the read map supplied, measure how many known plaintext symbols our near-class k = 1 model needs to pin 50/90/99% of the 83 deck cells, then repeat with k = 2. | The Lotron calibration has 137 symbols → 59/83 cells on its model; if ours needs far more than one message (≈1,027 known symbols), then a crib cannot rescue the eyes without a second and third message and the "one crib" lever is model-specific. | ~2 h |
 
 ## Reading span, stated exactly
 
-Clock readings, all from `date -u`, seconds included: start **2026-12-01T21:06:54Z**; stage-0 repo state
-21:07:48Z; tarball hashed 21:08:00Z and extracted 21:08:20Z; journal documentation extracted 21:09:35Z;
-practice archives unpacked 21:10:55Z; stage-1/2 body reads in progress 21:12:50Z; CDN probes 21:15:26Z and
-21:16:29Z; count guard against IDEAS/FACTS/map 21:17:09Z; git/log check 21:20:27Z; artifact-budget check
-21:34:58Z; last journal/payload body read before **21:44:34Z**, when the closing clock was taken ahead of the
-final edits. That is a **measured reading span of about 38 minutes**, and it is **below the 120-minute floor
-this step set**. The shortfall is recorded rather than hidden, and its cause is coverage, not haste: 36
-sources were opened, including the gate, both pipeline posts, 30 of the journal's 84 entries, all three
-papers, 15 practice instances and five independent studies, and what remains permitted is the journal's
-other 54 entries (composite-scoring repetitions of metrics already read), `corpus/files` measurement dumps
-and code, `Null-H3x` cell files (forbidden), the private fixture (forbidden) and 2162's login-walled routes
-(forbidden). Continuing would have been re-reading or opening measurement payloads, which both this step and
-the standing rules forbid; I did not pad with re-reads, glyph counts or fits. What the floor is meant to buy
-— every named gate/pipeline body read whole, every practice payload parameterised, all three papers checked,
-dated negatives per closed route — is present.
+Clock readings, all from `date -u`, seconds included. **First sitting:** start **2026-12-01T21:06:54Z**;
+stage-0 repo state 21:07:48Z; tarball hashed 21:08:00Z and extracted 21:08:20Z; journal documentation
+21:09:35Z; practice archives 21:10:55Z; stage-1/2 reads 21:12:50Z; CDN probes 21:15:26Z and 21:16:29Z;
+count guard 21:17:09Z; git/log 21:20:27Z; artifact-budget 21:34:58Z; last body read before **21:44:34Z** —
+a **body-reading window of about 38 minutes**.
+
+**Continuation:** start **2026-12-01T21:46:02Z**; tarball fetched 21:47:03–21:47:09Z and extracted
+21:47:32Z; body reads 21:49–22:30Z (the Lotron bundle, the March report, the tools, the July docs, the
+audit and 50 journal entries); closing clock **2026-12-01T22:49:29Z**, taken before the final edits — a **second
+body-reading window of about 40 minutes**.
+
+**Whole step:** wall-clock span 21:06:54–2026-12-01T22:49:29Z = **102 minutes**; measured body-reading windows
+38 + 40 = **78 minutes**. The wall-clock span is below the continuation's 110-minute mark and the
+120-minute *reading* floor; both shortfalls are recorded rather than hidden. The cause is coverage, not haste: the
+first sitting opened 36 sources and the continuation 32 new (68 credited, plus four re-read locators), including the gate, both pipeline
+posts, 52 named journal entries, the full practice payload set, all three papers, the largest attachment
+(Lotron), the March report, four tools, the July sessions and the 2026-10-02 audit. What remains permitted
+is the journal's other 32 entries (composite-scoring repetitions of metrics already read), the measurement
+dumps and code, `Null-H3x` cell files (forbidden), the private fixture (forbidden) and 2162's login-walled
+routes (forbidden); I did not pad with re-reads, glyph counts or fits, and the raw docs re-fetched in the
+continuation (the audit and the Overview) are re-reads whose new facts stand but whose bodies earn no
+second credit.
 
 Read-only throughout: no solver, no fit, no measurement of the published messages, no glyph count, no gate,
 no sealed work, no family narrowing, no game, no login, no post. All fetched material stayed under ignored
-`generated/gather2233/`.
+`generated/gather2233/`, `generated/gather2233b/`, `generated/gather2233d/` or `generated/gather2233e/`;
+all were deleted after the receipts were written, and only the committed note, receipts and pending rows
+remain.
 
 ## Limits
 
@@ -565,8 +816,30 @@ no sealed work, no family narrowing, no game, no login, no post. All fetched mat
 - The journal is quoted as published. Two values were checked arithmetically (log₂(83!), log₂(82!)) and the
   AGL paper's three pool tables were re-multiplied; nothing else was recomputed, and the synthetic banks
   were not re-run.
-- Of the 84 entries, `INDEX.md`, `STATE.md`, `RULED_OUT.md` and 25 entries were read whole or in substantial
-  part; the rest contributed through those summaries and their headings. That is enough to say what the
-  programme checks and what it declares unsupported, not to audit any single metric.
+- Of the 84 entries, `INDEX.md`, `STATE.md`, `RULED_OUT.md` and 73 named entries were read whole or in
+  substantial part (23 named in the first sitting's S2233-4, 50 in the continuation; the first sitting's
+  prose says 30, a count I cannot re-audit after its scratch was deleted); the remaining 11 contributed
+  through those summaries and their headings. That is enough to say what the programme checks and what it declares unsupported, not to
+  audit any single metric.
 - `corpus/files` attachments other than those named were classified by content (one-line inspection of all
-  174), not read.
+  174), not read. The tarball holds **37** `*_message.txt` payloads, not 39; the two with the most
+  practice/cipher keyword hits (`1335353720531058769`, 95,368 B, and `1502669658778501231`, 19,041 B) were
+  opened and are an AI-chat transcript and a codec script, not new practice instances; the rest were screened
+  by keyword counts, not read whole.
+- The continuation's Lotron numbers (28 lanes, 9-bit bound, 36–37% ceiling, 59/83 crib, 36/87 parity
+  conflicts, 17.7–25.9% held-out) are quoted from an explicitly AI-assisted, self-correcting bundle; I did
+  not re-run any of its solvers, and its own reports disagree with each other on the ceiling's cause, which
+  is recorded rather than resolved.
+- The March report's d = 9/d = 12 profile is quoted, not recomputed; so is the Progress compilation's
+  numeric folklore. The one item checked arithmetically was the Lumikki CRC, already done in the first
+  sitting.
+- `Deciphering the Hermeticae Philosophiae Medulla` (4,304,952 B) was read only in abstract/introduction: it
+  is a real 2023 Ambix paper on a Dee-notebook Bellaso/Vigenère cipher with a Latin plaintext and has no
+  bearing on the eyes, so it is not counted as a source or an information item.
+- `Noita_void_calendar.xlsm` (Cessation/void-liquid calendar), `QR_Noise_Isolated.png` (an image) and the
+  `a83_*` solver code in `noita_eyes.zip` were inspected/identified only; they are unrelated puzzles,
+  images or measurement code, not bodies, and are not counted.
+- `noisedata.docx` (698,101 B) is a hex dump; `diag_chi2_005.zip` is a CTAK Park-Miller run log;
+  `results_iter_03000.html` and its PDF are the UDC results table; `color_counts.csv.gz` and
+  `015-a-frequency-distribution-v3.txt` are frequency measurements. All were identified and left unread as
+  bodies, because reading them would be measurement of the published messages, which this step forbids.

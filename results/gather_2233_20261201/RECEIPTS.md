@@ -131,3 +131,86 @@ tarball, 183 MB of journal evidence not extracted). Deleted after this receipt w
 practice archives' unpacked trees, the PDF text dumps, the bad-crate HTML and the fetched Markdown. Kept:
 this receipt, `notes/gather/GATHER_2233.md` and `notes/pending/step2233_IDEAS_ROWS.md`, which carry every
 number the note uses.
+
+## Continuation sitting, 2026-12-01T21:46:02Z
+
+Start clock `date -u` 21:46:02Z. The first sitting's commit `687235b27` was already at origin; the only
+untracked path was another step's ignored `generated/oa1347/`. The corpus tarball was re-fetched at the
+same commit because 2231's copy had been deleted: 81,127,426 B, SHA-256
+`5d8ac4e70e9741fda8a71230bfdbb5bb405bd7212dabd05c338f75c5742fbd30` (same bytes as the first
+sitting). Extracted 21:47:32Z; `corpus/files` again 174 entries (37 `*_message.txt`).
+
+Continuation bodies read (all under `corpus/files` at `6dfd9022`, plus the export's `docs/` and
+`journal_analysis.zip` entries). No solver, fit, gate, glyph count, re-encryption or renderer run.
+
+| Body | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `1483550540246941796_noita_eye_report.docx` | 18,484 | `4ac199c21dd269d71b5dc55ac4ee9f9dc379f9929c482a568122522c5d94999a` |
+| `1506453405193867285_Eye_cipher_workbench.html` | 57,915 | `032f85432d26b545d72e5f37ec6b887d6611832338b69e896568e31c7400b61c` |
+| `1524098056784580699_eye_crib_tester.html` | 45,023 | `af18173a54b3775eb6ee63525871c65e76987bb76143481671cf0b7242b49711` |
+| `1524087271618383882_eye_crib_tester.html` | 40,438 | `b6c9507c80d1ba83cf7d4bcc6664ca8d31e3a2bfef7876ce1dac37ea86d291c3` |
+| `1495149193860350135_cipher_solver_v8.html` | 31,295 | `866db42a3b9bb289af8821a3470269110847f99a5ca67776b2ed767b03541068` |
+| `1510988696961159178_Lotron-noita-silma-share.zip` | 25,986,520 | `adef7a3dff41a380cd0e2915e5d4b0312951adca98f1bfa99dfa428336f73f7d` |
+| `1510362356218069094_Master_Checklist.txt` | 15,694 | `90ed2ef85b8e5a0604c9ef69af9d1be22fb68dc45894b873cc61277e06a1a754` |
+| `1464779945954906164_eye_eye_shifting.txt` | 47,988 | `d0c25cd927640a4eeee30b20d29bf4dd6dbd974c912e6a6b07b552ab75c45577` |
+| `1332279448904667201_wut.txt` | 30,967 | `00e64960bdb3bce6530d876eb271a0f9205c08971daf6d685f1ef036f12726ce` |
+| `1338957672573308979_Index.Current.Next.Differ.txt` | 74,407 | `a8e8e7d27bc4d259d7af78b5da4a89aaa7261a4f577b5f8ae975f2ef528730fd` |
+| `1495227799139520653_noita_eyes.zip` | 1,305,788 | `7cd37bc92956a6f47ef67bce423936e00910d6eb9f235bd194435f059f70f5f8` |
+| `1502882076263710831_crib_attack.py` | 32,837 | `09413a2976bc9718523fe66c48d693fb702ff6457a09bade8676d72f49a6f6da` |
+| `1503447110232703016_cryptanalysis_harness.py` | 353,191 | `fd09bef61b670c56cdd5187a7cff071bdd189af53cbcf888cb8323500ca301f9` |
+| `docs/Research audit — 2026-10-02.md` (whole) | 9,874 | `2a47fa0ace874a8a1e9f007de69a701a2f8f063e819365b1cc47bc7161924b15` |
+
+Inside the Lotron zip (read whole unless noted): `README.md` (10,845 B), `EXCLUDED.md` (5,467 B),
+`playground-work/noita_eye_HOW_TO_SOLVE.md` (21,134 B), `findings-memory/MEMORY.md` (16,492 B),
+`project_silma_keystone_overclaim_corrected.md` (5,237 B), `project_silma_gak_validation.md` (2,739 B),
+`agent-reports/renderer-reverse-report.md` (5,023 B), `ciphertext-census-report.md` (12,408 B),
+`a83-mcmc-report.md` (22,989 B), `a83-mcmc-multi-report.md` (18,111 B), `gak-constraint-report.md`
+(14,377 B), `SILMA-FINAL-REPORT.md` (11,708 B), `2d-symbol-report.md` (19,541 B), `practice-gak-report.md`
+(9,325 B), `practice-gak2-report.md` (13,070 B).
+
+Export `docs/`: `GAK attack — session 2026-07-10.md` (4,062 B), `Construction search — session
+2026-07-11.md` (6,502 B), `Divergence signature — session 2026-07-11b.md` (8,510 B), `Discord export —
+corpus.md` (9,363 B), `Cluster log.md` (813 B, template only), `Noita Eye Glyphs _Progress_.md`
+(23,478 B, §Notable Observations and §Group Theory re-read; new facts only, body credited at S2231).
+
+Journal entries read in this sitting (50): 013, 020, 021, 022, 025, 026, 027, 028, 029, 030, 031, 032, 033, 034,
+035, 038, 041, 042, 043, 045, 046, 047, 048, 051, 053, 054, 055, 056, 059, 060, 061, 062, 065, 068, 069, 070,
+071, 072, 073, 074, 077, 078, 079, 080, 083, 084, 088, 092, 096, 099. Entry 070's parity result,
+054's 19-class density table, 055's zero/astronomical derangement completions, 025's K ≤ 14 table, 013's 77
+shared blocks, 033's all-36-pairs 3σ peaks, 041's within-group chi² and 077's K distribution of the 40.7M
+survivors are the new facts; 021/022/028/029/032/034/042/045/046/047 confirmed the existing second-order,
+IoC, bigram and K numbers, and 060/061/069/083/084 confirmed existing affine, related-key, permutation,
+cipher-variant and BIC results, adding none.
+
+## Dated negatives (continuation)
+
+- Dykoine's two `tandfonline.com` references (`10.1080/01611194.2021.1974124` and `…1992686`) return a
+  Cloudflare "Just a moment…" shell, not the article; no bypass, not counted.
+- The 2021 messages document's Google-Docs links and the `numbers` thread's Discord image are not
+  retrievable without a login; recorded once, not counted.
+
+## Stage checkpoints (continuation)
+
+
+| Stage | Clock (`date -u`) | State |
+| --- | --- | --- |
+| 0, bookkeeping | 21:46:02–21:47:32Z | Tree clean at `687235b27`; 2231 already committed; tarball re-fetched and extracted |
+| 1, gate and pipeline | first sitting | No continuation work; bodies already read |
+| 2, practice corpus | 21:49–22:25Z | Lotron practice reports read; one adjacent digit cipher found, not tabulated |
+| 3, papers | first sitting | Skipped per stage 0 (already committed) |
+| 4, remaining record | 21:52–22:25Z | March report, tools, Lotron, July docs, audit, Overview Kasiski, 50 journal entries (to 22:30Z) |
+| 5, write-up | 22:25–2026-12-01T22:49:29ZZ | Note, receipts, pending rows, checks, commit |
+
+## Clock (continuation)
+
+| Reading | UTC |
+| --- | --- |
+| continuation start | 2026-12-01T21:46:02Z |
+| tarball fetched | 21:47:03Z–21:47:09Z |
+| tarball extracted | 21:47:32Z |
+| body reads in progress | 21:49–22:30Z |
+| closing clock (before final edits) | 2026-12-01T22:49:29Z |
+
+No stamp in the note is later than the closing clock. The first sitting's 38-minute span and this
+sitting's ~40-minute body-reading window are stated separately in the note; the wall-clock span of the
+whole step is given there too.
