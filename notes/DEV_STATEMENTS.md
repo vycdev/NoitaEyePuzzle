@@ -470,3 +470,33 @@ local ASR locators. Its archive-greeting anecdote led to a visually inspected
 public image reproduction, with original-image/voice limits retained. Neither
 source-access result supplies a preferred developer cipher style. No new
 verified spoken quote or external post was added.
+
+**Maker-side secret practice in the earlier games (other games, not the Eyes).**
+Read 2026-12-01 in step 2213; kept here because it is dated maker speech about
+secrets and hints, and because two of the three Noita makers authored those
+games. It asserts nothing about the Eye messages and no Eye reading follows
+from it. Sources and context: [GATHER_2213](gather/GATHER_2213.md).
+
+- **2015-05-22, Arvi Teikari on Environmental Station Alpha:** he wanted "at
+  least someone" to find "this secret crazy puzzle stuff", deliberately made the
+  entry "a bit too easy", found players mistook the keys for normal progression,
+  and "did rework some of the hints to be a bit more reasonable", resolving to
+  separate "normal" from "hidden" endgame "next time"
+  ([post](https://www.hempuli.com/blog/index.php?rule=id&ruleid=283)).
+- **2015-07-14 and 2015-07-15, ESA Steam announcements:** "a new, secret room –
+  we'll see who'll find it first"; "a secret easter egg… it contains a cool
+  reward for those who manage to locate and access it! Happy searching".
+- **2018-06-10, Teikari in a Steam thread:** answered a stuck ESA player with two
+  directional hints ("located where you got level 2 access"; "try approaching
+  the room from below").
+- **2019-05-08, Teikari on Baba Is You:** he knew early he wanted "some kind of a
+  meta structure"; the first idea was "some kind of a secret world"; "a tester
+  actually convinced me to make the meta structure go one level deeper"
+  ([interview](https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system)).
+- **2024-11-07, same, on a podcast (automatic transcript):** he wanted "some kind
+  of a surprise lying under the hood", and it took "at least a year" to decide
+  what the meta element would be before the systems for it were built.
+
+Nothing here is an Eye hint, an authorship claim or a claim that Noita's makers
+would hint the Eyes; the contrast that matters for the register work is that
+these announcements name secrets while Noita's never do.

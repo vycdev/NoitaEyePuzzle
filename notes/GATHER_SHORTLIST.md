@@ -47,3 +47,14 @@ The official announcement archive, read in the same step, sharpens the in-game-h
 - [I2210-6](gather/GATHER_2210.md#ideas) The secret set kept growing after the Eyes. Later content that reuses altar, rune or eye motifs would show the glyphs are a shared decoration rather than a private alphabet. About 5 hours, the most expensive.
 
 Two new bounds. Across five and a quarter years of official notes the word `hint` appears once, in "There's a UI hint to enter New Game+", and `cipher`, `leaderboard`, `encrypt`, `datamin` and `eye` never appear, so no public maker text tells a player that a hint for a hard secret exists. And the makers say in 2019 that emerald tablets have "a secret use", which is the reuse-a-readable-object pattern that the two cheapest proposals now assume.
+
+## Addendum after step 2213 (December 1, 2026)
+
+Step 2213 read the middle of the makers' announcement register and the three earlier games' secrets. None of its four ideas is a glyph check, so none enters the ranked twenty; all are inventory or bookkeeping work.
+
+- [I2213-1](gather/GATHER_2213.md#ideas) Announcement-side dating: match a secret-bearing patch line to a dated build where the panel assets changed. About 2 hours, and the cheapest of the four.
+- [I2213-2](gather/GATHER_2213.md#ideas) The tallies as a receipt test: Progress (max 41 = orbs + endings), the 15-entry Pillar of Secrets and the achievement table all omit the panels, so the "same design habit as ESA" reading loses its expected receipt. About 2 hours.
+- [I2213-3](gather/GATHER_2213.md#ideas) Container-first reading of the meta-layer recipe: ask which panel-level container facts a player could manipulate rather than read. About 1.5 hours of bookkeeping over already-recorded facts.
+- [I2213-4](gather/GATHER_2213.md#ideas) Date the lore sheet by mapping its LORE lines to shipped systems (MUNA + LINTU → the orb-room Kalevala volumes; SAMMAS and KIRJOKANSI → the Sampo endings; ENCRYPTED vs MODS → the encrypted stats/streak saves). About 3 hours, and it serves owner note 00b item 1 directly.
+
+Two bounds from this step. The makers' register never names a noita secret and, across 101 items from 2018 to 2026, never uses cipher, leaderboard or encryption language, so no announcement-side Eye hint exists. And a count-only announcement demonstrably can hide a working cipher: "Added 3 new secret spells" (April 2024) includes Cessation, whose cipher decodes to a sentence about the wise.
