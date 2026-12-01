@@ -2,7 +2,7 @@
 
 # Step 2210 — the museum interview read
 
-The 2021 Finnish Museum of Games interview has a volunteer English translation for its first twenty-three minutes, so I read that part in clean English and used local Finnish speech recognition for most of the rest. The most useful new statement is that content went into the public Friday beta by one developer without telling the other two, which supports the "one unofficial secret each" account with a mechanism rather than a restatement. A second new statement is that Arvi Teikari implements borrowed features from games he has barely played, using only what he read on the internet, which predicts that a borrowed rule here would follow a one-paragraph description rather than the scholarly algorithm. The panel also says that the hand-decorated ruined temples were left unfinished by Teikari and completed ornamentally by Tiihonen, and that the HP-hearts file-name prank was aimed specifically at the most active datamining players. Nobody mentions the Eye messages, a cipher, an alphabet or a plaintext, and no readable text appeared.
+The 2021 Finnish Museum of Games interview has a volunteer English translation for its first twenty-three minutes, so I read that part in clean English and used local Finnish speech recognition for most of the rest. The most useful new statement is that content went into the public Friday beta by one developer without telling the other two, which supports the "one unofficial secret each" account with a mechanism rather than a restatement. The museum's own research paper says the developers would not talk about their design history while secrets were still unfound, and that only a handful of the 81 donated note pages were ever explained by them, so most lines on the lore sheet have no recorded maker meaning. Their public development log runs from 2018 to October 2019 and never uses the words secret, hint or puzzle, which means any hint aimed at players had to be inside the game rather than on a website. Nobody mentions the Eye messages, a cipher, an alphabet or a plaintext in the interview, and no readable text appeared.
 
 | ID | Status | Source and conclusion |
 | --- | --- | --- |
@@ -37,9 +37,92 @@ The 2021 Finnish Museum of Games interview has a volunteer English translation f
 | F2210-29 | Gathering; no test | *Turba Philosophorum* (1896 Waite, 51,205 words): the alchemists "have not set forth in their books the manifest disposition, lest every one should become acquainted therewith". A concealment topos with no method — alphabet, glyph and cipher each appear zero times. [Report](gather/GATHER_2210.md#information) |
 | F2210-30 | Gathering; no test | 2026 Tiihonen interview on his own game: puzzles should have clear constraints, predictable mechanics and be solvable "just by looking… and picturing the solution in their head". A visible-constraints ideal from one of the four, who says he did not make the Eyes. [Report](gather/GATHER_2210.md#information) |
 | F2210-31 | Gathering; no test | ASR 1:18:00–1:18:50: as a solo developer he could "nysvätä viikkokausia jonkun täysin turhan asian kanssa", toil for weeks over something completely useless; in a team that time is someone else's too. The licence for obsessive optional detail. [Report](gather/GATHER_2210.md#information) |
+| F2210-32 | Gathering; no test | ToDiGRA paper, printed p. 179: "While the community had not yet found all the secrets in the game, the developers also did not want to talk about their design history"; "not all stories were available". The refusal is tied to **unfound secrets**, not to production history, which the museum interview discusses freely. [Report](gather/GATHER_2210.md#information) |
+| F2210-33 | Gathering; no test | Same paper, p. 167 and p. 179: the team "picked a handful of the items to be further explained by the developers, but was not able to cover all of them"; of 81 note pages and a 146-page sketchbook "we ended up selecting only a few (12)". Most lore-sheet lines were never glossed by their authors, even for the museum. [Report](gather/GATHER_2210.md#information) |
+| F2210-34 | Gathering; negative only | Same paper, p. 177: for dates and contradictions "the developers themselves referred to their development notes on GitHub". Dated maker notes exist; the public GitHub repository index returns `total_count: 0` for Noita devlog queries, so they are private or differently hosted. [Report](gather/GATHER_2210.md#information) |
+| F2210-35 | Gathering; negative only | Noita Dev Log (Nollagames Tumblr), 79 posts 2018-06-02 to 2019-10-06, ~3,900 words: `secret` 0, `hidden` 0, `hint` 0, `puzzle` 0, `mystery` 0, `datamin` 0, and the last post predates 1.0 by a year. No maker-written prose hint channel exists on the web. [Report](gather/GATHER_2210.md#information) |
 | I2210-1 | NOT RUN (gathering) | Deferred. If the Eye rule was borrowed secondhand (F2210-8), it should be statable in one wiki paragraph with one personal simplification, needing no external table. Test: the one-paragraph textbook versions of common classical ciphers over 83 labels, checked for no adjacent equal pair and the shared 20–24 symbol opening. ~4 h. |
 | I2210-2 | NOT RUN (gathering) | Deferred. If a hint exists, it should be a short identifier string that is semantically wrong for its object, like `HP hearts` naming a tentacle monster (F2210-19). Test: inventory identifier strings at the Eye sites against a naming-convention baseline. ~3 h. |
 | I2210-3 | NOT RUN (gathering) | Deferred. If one panel is decoration rather than message (F2210-18), a rule fitted to eight panels should fail on the same ninth every time. Test: leave-one-out fit inside one frozen family, recording which panel is the outlier. ~4 h. |
+| I2210-4 | NOT RUN (gathering) | Deferred. With the dev log silent and interviews closed by the unfound-secrets rule (F2210-35, F2210-32), any authored hint should be **inside the game**. Test: compare the Eye sites' neighbourhoods with other secret sites for which readable object types those rooms reuse, from published inventories only. ~3 h. |
+
+<!-- Folded notes/pending/step2208_IDEAS_ROWS.md 2026-12-01 14:15 UTC -->
+
+# Folded pending rows from step 2208
+
+Step 2208 read the community's own public inventories of unsolved, cut and unimplemented content and the eye page's status wording. No experiment, measurement, fit or family narrowing was run, and no readable Eye text appeared.
+
+Five-sentence summary for the ledger top: The community's modern wiki names the eye messages and the cauldron room as its two big unsolved secrets and keeps no cut-content page at all, only a twenty-two-item "unused" tag. The eye page's status sentence moved from nothing (2021) to "purpose unknown" (April 2022) to "known to contain a message" (December 2022) to "known to contain information" (January 2023), and has not changed since. The cauldron's page, by contrast, moved from a quoted developer line in 2021 to "unclear, possibly unfinished" in March 2025 and now carries both "may be fully implemented in a future update" and "a scrapped secret / profound absence", while the wiki's quest catalogue is the only page in either wiki that says either big secret may not be fully implemented. In Discord the "were the eyes finished?" question is argued almost entirely by contrast with the cauldron, and the one line everyone quotes, "it is possible but even we don't know how", is an inscription in Hell rather than a developer statement. No readable Eye text appeared, and every follow-up this pass suggests is deferred.
+
+| Tier | Idea (one line) | Basis | Suggested next check | Cost |
+| --- | --- | --- | --- | --- |
+| 1 | The wiki's cut-content silence is a policy artefact, not evidence about any single asset. | GATHER_2208 F2208-10, F2208-43, F2208-44: "unused content is fine to document ... except content that isn't extensive enough"; no cut-content page exists and one was proposed on 2025-10-23 and never built. | Compare the 22 unused-category pages against the game's publicized feature lists. | 40 min |
+| 1 | Community statements that the eyes are "finished" track cauldron news rather than eye evidence. | F2208-39 to F2208-42, F2208-84: the cauldron page's status changed 2026-01-28 and the "eyes feel finished" statements cluster in February–May 2026. | Tabulate 2025–2026 status statements with dates and triggers from the pinned clone. | 60 min |
+| 1 | The "no sprites" and "eye sprites in the files" claims cannot both be exact; `hills2` terrain decoration is the natural bridge. | F2208-31, F2208-71: Fandom says the messages "do not have any sprites"; Lymm reports `hills2` "different eye sprites in the terrain generation" that he has never seen in game. | Reconcile the two against a public file listing; no glyph work. | 30 min |
+
+No SIGNAL, no Tier 2 promotion, no recovery-gate credit, no Eye input read or fit. Reading note: this pass read 58 distinct bodies in about 60 minutes of source reading, below the requested 120; the shortfall is recorded in the report. Receipts: `results/gather_2208_20261201/`. Report: `notes/gather/GATHER_2208.md`.
+
+## Second session additions (12:30–12:59 UTC)
+
+Twenty-five further source rows: the wiki's talk namespaces (four of five pages do not exist), its quest catalogue and its own stub/todo inventory, a whole-wiki full-text search for implementation vocabulary, the Fandom wiki's empty unused category and flat 72-page Secrets bucket, twelve storehouse channels named for cut/purpose topics that hold zero messages, and eight substantive channel reads. The sharpest new finding is that the wiki's Quests page is the only place either wiki says a big secret may not be fully implemented, and it says so of the cauldron with a hedge added 37 seconds after the sentence was written.
+
+| Tier | Idea (one line) | Basis | Suggested next check | Cost |
+| --- | --- | --- | --- | --- |
+| 1 | The community's "no in-game consumer" claim is a code statement, not a guess, so purpose-level theories have to be externally testable. | GATHER_2208 F2208-113: Lymm, 2025-05-30, "there is no reference to the eye data anywhere … there can't be any kind of in-game feedback". | Trace which public files name the decorative eye sprites and confirm they appear only in terrain-decoration tables. | 40 min |
+| 1 | The cauldron calendar's 512-bit source blob has one documented consumer (first month → cessation key) and is called more suspicious than the calendar itself. | F2208-114: sdlwdr, 2025-12-31, with the public `sdlwdr/cauldron_forecast` data file. | Check from a public file listing whether calendar and eye data ever share a file family. | 20 min |
+| 1 | Wiki "secrets"/"unused" categories are taxonomy, not status: the eyes' only status sentences sit on Eye Messages, Mysteries and Oddities and the Quests page's "Unsolved Mysteries" section. | F2208-109, F2208-111, F2208-112, F2208-124, F2208-129: no talk pages, empty Fandom unused category, 112- and 72-item flat Secrets buckets, and only two pages in the whole wiki using implementation vocabulary. | Tabulate pages carrying a status sentence versus a category tag. | 20 min |
+| 1 | One shipped hidden message is reachable only by an HP-overflow glitch, so "no trigger found" is weaker than it looks. | F2208-131: the wiki cannot say whether the Heart mage/Cessation overflow is the intended trigger for "The Gods are very curious". | Count how many wiki pages describe a hidden message with an unknown or glitch-only trigger. | 30 min |
+
+Total for the whole step: 82 distinct bodies (57 first session, 25 new), about 78 minutes of source reading over a 97-minute window (the session boundary cost about 45 minutes). Still below 120; recorded, not padded. All named places are read except the 5ch and Tencent routes that return 403.
+
+<!-- End folded notes/pending/step2208_IDEAS_ROWS.md -->
+
+<!-- Folded notes/pending/step2209_IDEAS_ROWS.md 2026-12-01 14:15 UTC -->
+
+# Folded pending rows from step 2209
+
+**Two-sentence summary.** This step read 73 published puzzle-and-solution pairs (43 MIT Mystery Hunt 2020, 30 Puzzled Pint from 2010 to 2025) plus one design guide, one event rules page and six historical signalling or script records, and counted which devices actually told solvers the reading order and which confirmed a partial read. In those 73 pairs the order was set by a structural constraint in 97% and checked by an explicit in-text confirmation in 82%, while title and flavour text rarely ordered anything on their own; nothing readable appeared for the Eyes, and every test was deferred.
+
+## Tier 1 rows (GATHERED — no test run)
+
+| # | Idea | Hypothesis | Test (deferred) | Cost |
+| --- | --- | --- | --- | --- |
+| 1 | Constraint-carried order | If the Eye stream is a designed message, its reading order should be pinned by a structural property of the stream itself, not by a caption. | Look for an observable property that is exactly the invariant making two candidate traversals agree; compare with length- and alphabet-matched synthetic streams. | 60–90 min |
+| 2 | Early readable receipt | A correct partial read of the eyes should yield a short instruction or self-describing marker before the final answer. | Require any candidate model to produce an instruction-like intermediate before scoring the final string. | 45–60 min per model |
+| 3 | Type change at the tail | Finite index tables often end with a different kind of unit (a number or marker). | Test whether any trailing glyph group is distinct as a class under published counts, without fitting keys. | 30–45 min |
+| 4 | Framing invariance | Where several framings are legal, the intended answer should be invariant across them. | Require candidate models to give the same output under all admissible framing conventions; report which fail. | 60 min |
+| 5 | External ordered list | Order may come from a published ordered object in the game world rather than from the message. | Inventory ordered published lists and check which makes any candidate partial read coherent. | 60–90 min |
+| 6 | Position meaning is conventional | Digit or letter value assigned to a position is a separate convention from geometry. | Compare models differing only in reversed positional significance and count how often both fit. | 45 min |
+| 7 | Direction as a parameter | Reading direction may vary per message, with the corpus rule only a prior. | Enumerate per-message direction assignments under a fixed model and report how many produce readable text. | 90 min |
+| 8 | Sorted lists are scaffolding | Alphabetical arrangement in such puzzles is repeatedly an identification aid, not the reading order. | Check whether near-flat symbol counts are consistent with a sorted scaffold by construction, against shuffled controls. | 30 min |
+| 9 | Deliberate ambiguity resolved by intersection | Some designers plan ambiguity and resolve it by intersecting constraints. | For the leading model, list which constraints intersect and whether their intersection is unique. | 45 min |
+| 10 | Geometric anchors | Designed systems often add anchor marks so pieces cannot slide or rotate freely. | Catalogue purely geometric cues in the published rendering and test whether they reduce placement ambiguity in synthetic analogues. | 60 min |
+
+## Sources for lane 1
+
+Full detail, exact excerpts and per-body device flags: `notes/gather/GATHER_2209.md`. Compact receipts: `results/gather_2209_20261201/`.
+
+<!-- End folded notes/pending/step2209_IDEAS_ROWS.md -->
+
+<!-- Folded notes/pending/step2211_IDEAS_ROWS.md 2026-12-01 14:15 UTC -->
+
+# Folded pending rows from step 2211
+
+Step 2211 traced the first public reports of the Eye Messages through the October 2020 r/Noita archive, the community's own timeline document, the wiki's full revision history, the Steam forum and the public Noita build table. No experiment, measurement, fit or family narrowing was run, and no glyph, save, game file or answer was opened.
+
+Five-sentence summary for the ledger top: The earliest public item that can still be read is a one-line entry in a “New Secrets in 1.0” list posted on 19 October 2020, which says the author has “only seen one person find them” and names nobody. The familiar 18 October 2020 date is a recollection: a community timeline attaches it to a Discord message that needs an account to open, while the same author in April 2026 called the 20 October message the first mention he knew of, and another participant remembered the eyes as found just before the 1.0 launch. The public build table shows a 15 October 2020 build and three 18 October 2020 builds, and the community's March 2021 document says only that the general consensus is that the eyes shipped with 1.0; nothing in the chain cites a first observer. No readable Eye text appeared, and no new cipher structure was observed. The next useful step is to keep looking for the lost 18 October image and the Letaali stream recording rather than to test any cipher family.
+
+| Tier | Idea (one line) | Basis | Suggested next check | Cost |
+| --- | --- | --- | --- | --- |
+| 1 | The first public report is the 2020-10-19 r/Noita list entry, not an 18 October post. | GATHER_2211 F2211-1: “Some weird eyes that can found in parallel worlds, I’ve only seen one person find them”, posted 2020-10-19 12:37:27 UTC by SomolianPirate2. | Search for any earlier public text mention in other subreddits, Steam or the Something Awful thread before that timestamp. | under an hour |
+| 1 | The community's 18 October date is a video-essay recollection later attached to a Discord message. | F2211-9, F2211-12: the timeline says “Oct 18 2020 Letaali posts first recorded instance”, while Lymm on 2025-01-26 says “October 18 might have been the first time they were noticed” in a thread where another participant thanks “eye video essays for the date”. | Check whether any pre-2024 document (not video) states 18 October independently. | 1–2 hours |
+| 1 | The same community author's “first mention” moved from 18 to 20 October between November 2025 and April 2026. | F2211-9, F2211-11: Lymm in 2026-04-24 names …/768208934133432322 as “the first mention of the eye PNGs that I know of” and calls it “5 days after the eyes were added”. | Ask whether the 18 October message is an image and the 20 October one a discussion; only the message text can settle it. | blocked without Discord access |
+| 1 | “Added in 1.0” rests on a build check plus executable mining, and the data archive cannot test it. | F2211-15, F2211-16, F2211-18, F2211-21: engine-generated graphics, numbering “learned from data mining the game’s executable”, and no eye-named sprite in any 2020–2021 `buildings_gfx` listing. | If a depot download is ever authorised, compare the generator region across the 15 and 18 October manifests. | hours, needs a storage budget |
+| 1 | Wall runes and eye panels can be told apart by adjacent repeats, which matters when judging a lost image. | GATHER_2211 F2211-31 and I2211-2: the 22 October “streamer glyphs” post turned out to be the Lava Lake rune inscription, and FuryForged recalls the wall texts as present “Sept 2019” while the eye panels never repeat adjacently. | On recovery of the 18 October image, count adjacent equal glyphs. | minutes |
+
+No SIGNAL, no Tier 2 promotion, no recovery-gate credit, no Eye input read or fit. Reading note: this pass read 40 source rows plus the earlier gathering notes; see the note's Checkpoints for the measured intervals.
+
+<!-- End folded notes/pending/step2211_IDEAS_ROWS.md -->
 
 # Folded pending rows from step 2206 (lane 2, gathering)
 

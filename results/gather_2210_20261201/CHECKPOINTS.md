@@ -20,3 +20,13 @@
 Deleted after the report and receipts were committed and pushed: `generated/gather_2210/audio.webm` (77,793,956 bytes), `generated/gather_2210/audio_16k.npy` (425 MB decoded PCM) and `generated/gather_2210/models/` (1.9 GB Whisper weights). All three exceed the ~1 GiB scratch rule and none is needed to read the result.
 Kept, small, under the same ignored directory (2.6 MB total): the Amara subtitle page and API JSON, the per-window ASR JSON and logs, the two alchemical text extracts and two interview HTML copies. They are the working set for any recheck and stay out of Git.
 Committed instead: the plain-text transcripts (`transcript_amara_en.txt`, `transcript_asr_fi.txt`), the window table, the source table, the question inventory and this receipt.
+
+## Continuation sitting (same step, new session)
+
+2026-12-01T13:47Z resumed; read the prior note and receipts and `git log -3` instead of starting over
+2026-12-01T13:49Z read the three pending IDEAS row files (2208, 2209, 2211) for the lane-1 fold
+2026-12-01T13:50Z ToDiGRA paper pp. 163-181 re-read for the access/refusal sentences (already credited, excerpts only)
+2026-12-01T13:51Z GitHub repository search for a public Noita devlog: total_count 0 for two queries
+2026-12-01T13:53Z nollagames.com and noitagame.com fetched; the dev-log link `devlog.noitagame.com` found on the game site
+2026-12-01T13:54Z dev log read: public RSS (19 posts, 2019-06-22 to 2019-10-06) plus API pages 20/40/60 (post-2019 back to 2018-06-02); 79 posts, ~3900 words stripped, zero secret/hint/puzzle hits
+2026-12-01T14:06Z reading stopped at the 110-minute mark from 12:16 UTC; note, receipts, ledger fold and checks from here
