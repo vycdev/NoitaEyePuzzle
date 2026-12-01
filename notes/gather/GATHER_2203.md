@@ -8,7 +8,7 @@ No Eye text appeared; this reading checkpoint has not met the requested 120 minu
 
 ## Sources
 
-One source is one distinct body actually read. Dates below are UTC. Thirteen newly credited bodies; this is a partial count.
+One source is one distinct body actually read. Dates below are UTC. Fifteen newly credited bodies; this is a partial count.
 
 | ID | Source and passage read | Coverage |
 | --- | --- | --- |
@@ -25,6 +25,8 @@ One source is one distinct body actually read. Dates below are UTC. Thirteen new
 | S2203-11 | [*Journal télégraphique*, October 1913](https://www.itu.int/bibar/ITUJournal/DocLibrary/ITU011-1913-10-fr.pdf), pp. 240–241, report on the commission examining codes submitted before 1910 | French primary report and models of certificates. |
 | S2203-12 | [Ana Roeszler, *Tears of a Clown*](https://puzzledpint.org/files/8215/9456/9819/01_July2020_MainSet_2.pdf), 2020, puzzle sheet | Inspected with [official solution](https://puzzledpint.org/archive-files/7515/9484/8886/04_July2020_Solutions.pdf), p. 2; solution PDF is already S2191-10 and is not counted again. |
 | S2203-13 | [Jennifer Dumont, *Pick up the Pieces*](https://puzzledpint.org/files/4915/9457/1380/02_July2020_Meta.pdf), 2020, puzzle pp. 1–2 and [official solution](https://puzzledpint.org/archive-files/7515/9484/8886/04_July2020_Solutions.pdf) p. 6 | Printed pieces and visual solution; solution PDF already credited as S2191-10. |
+| S2203-14 | [Ian Tullis and Yar Woo, *Checkerboard*](https://www.mit.edu/~puzzle/2020/puzzle/checkerboard/), MIT Mystery Hunt 2020, puzzle page | Read board markup, text and supplied partial words. |
+| S2203-15 | [Official solution](https://www.mit.edu/~puzzle/2020/puzzle/checkerboard/solution/) to S2203-14 | Read author-described placement and extraction. |
 
 ## Information
 
@@ -57,6 +59,7 @@ All read 2026-11-30 or 2026-12-01 UTC as specified in the receipt. Excerpts are 
 | F2203-23 | S2203-8, regulations extract, scan p. 17, 2026-12-01: “a certificate of assurance is applied for” | The book reproduces a ten-character code-language rule with the later voluntary-submission provision and says certification has been sought, not obtained. Its printed extract is evidence of what the compiler told users; it is not itself proof of final approval. |
 | F2203-24 | S2203-12 and [S2191-10](GATHER_2191.md), solution p. 2, 2026-12-01: “split the scores” | The puzzle supplies eight ordered slots, eight named settings, ten relational clues and a grid; its solution orders the skits and indexes their names by score digits. The clue sheet supplies the roles and intended order; the solution is not evidence that an unlabelled glyph sequence has the same structure. |
 | F2203-25 | S2203-13 pp. 1–2 and S2191-10 p. 6, 2026-12-01: “use your final instructions” | The puzzle provides cutout shapes and requires four prior answers to construct an intermediate instruction; the solution shows a positioned reference for the separate printed pint glyphs. The key and reading order are supplied through a multi-stage puzzle, not inferred from the glyph stream alone. |
+| F2203-26 | S2203-14–15, puzzle board and solution, 2026-12-01: “or any moves at all” | The board gives an 8×8 layout, two partial words and colored counters with initials or number patterns. The solution uses a specific 64-word speech passage to fill the board and then distinct external name lists for the two colors. The supplied fragments and subject clue anchor the procedure; it is not an unsupervised reading of an unknown alphabet. |
 
 ## Ideas
 
