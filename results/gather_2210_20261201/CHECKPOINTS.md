@@ -14,3 +14,9 @@
 2026-12-01T13:24Z window 36:00-40:00 added; 2026-12-01T13:35Z last three windows (30:30-33:00, 1:31-1:32:30, 1:35-1:39:30) complete
 2026-12-01T13:40Z read *A Brief Guide to the Celestial Ruby* in full (6045 words) and the Turba Philosophorum transcription (51205 words) for writing-system vocabulary
 2026-12-01T14:2xZ closeout: note, receipts, ledger and shortlist written; checks run; commit and push
+
+## Retained and deleted scratch
+
+Deleted after the report and receipts were committed and pushed: `generated/gather_2210/audio.webm` (77,793,956 bytes), `generated/gather_2210/audio_16k.npy` (425 MB decoded PCM) and `generated/gather_2210/models/` (1.9 GB Whisper weights). All three exceed the ~1 GiB scratch rule and none is needed to read the result.
+Kept, small, under the same ignored directory (2.6 MB total): the Amara subtitle page and API JSON, the per-window ASR JSON and logs, the two alchemical text extracts and two interview HTML copies. They are the working set for any recheck and stay out of Git.
+Committed instead: the plain-text transcripts (`transcript_amara_en.txt`, `transcript_asr_fi.txt`), the window table, the source table, the question inventory and this receipt.
