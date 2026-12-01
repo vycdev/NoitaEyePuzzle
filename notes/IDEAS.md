@@ -4,18 +4,20 @@
 
 I looked for the museum's own record of the 2021 Noita donation and for the later displays of the exhibition in
 Kouvola and Vantaa, and read the museum's annual reports, its collection policy, the two cities' event records,
-the organiser's programmes, a visitor's photo report and the curator's own full-size exhibition photographs. No
-published museum record names the donation: the 2021 report records the exhibition and the Noita day and says
-only that the collections grew to include "materials of the Finnish games industry", and the policy explains why
-— paper and archive material is catalogued by batch outside the public database, and born-digital material is
-called an open problem. The touring displays are now dated exactly: Kouvola 17–30 November 2022, Myyrmäki
-library 6–19 November 2023 and Mosaiikki 27 November–10 December 2023, with a visitor account of the Kouvola
-venue on 16 November, the day before the Noita display opened, and no photograph of a case holding a page at
-either city. Six 7.5–8.2k-pixel photographs from the curator's site and a 57-minute maker keynote on the game's
-design history added no page beyond the fourteen that 2218 transcribed, though the photographs' labels gave the
-logo sheet's full text and the museum's statement that the displayed notebook-group sheets are copies. Nothing
-readable appeared, nothing was tested or fitted, and the next cheap step is to separate originals from museum
-copies so that any mark on a sheet can be assigned to the right hand.
+the organiser's programmes, a visitor's photo report, the curator's own full-size exhibition photographs and the
+museum's thank-you letter to community contributors. No published museum record names the donation: the 2021 report
+records the exhibition and the Noita day and says only that the collections grew to include "materials of the
+Finnish games industry", and the policy explains why — paper and archive material is catalogued by batch outside
+the public database, and born-digital material is called an open problem. The letter adds the institutional fact
+the reports omit: the show's materials were kept "available for other museums too", with a curator's contact for
+loans, and its seven timelines were an events list fed partly by a 2021 community survey. The touring displays are
+dated as far as the records allow: Kouvola 17–30 November 2022, Myyrmäki library 6–19 November 2023 and Mosaiikki
+27 November–10 December 2023, plus a 2023 Kouvola Noita leg that the museum's annual report asserts and the
+organiser's programme omits. No photograph of a case holding a page was found at either city, and six 7.5–8.2k-px
+curator photographs and a 57-minute maker keynote added no page beyond the fourteen that 2218 transcribed, though
+the labels gave the logo sheet's full text and the museum's statement that the notebook-group sheets are copies.
+Nothing readable appeared, nothing was tested or fitted, and the next cheap step is to separate originals from
+museum copies so that any mark on a sheet can be assigned to the right hand.
 
 | # | Hypothesis | Result | One numerical line |
 | --- | --- | --- | --- |
@@ -27,8 +29,159 @@ copies so that any mark on a sheet can be assigned to the right hand.
 | 6 | A public photograph shows a display case with a donated page at a tour. | **NOTHING**: 17 photographs of the Kouvola venue on 16.11.2022 show a game in a glass case and no paper; Helmet 403 and never archived; Kyyti 403. | 17 photos / 0 pages |
 | 7 | A page beyond 2218's fourteen is visible in a curator's own photograph or a maker's talk. | **NOTHING**: six 7.5–8.2k-px photographs show only bodies A–F, I, J/K and M; a 172-frame sample of a 57:11 keynote has no paper on screen. | 6 photos / 172 frames / 0 new pages |
 | 8 | A new devlog capture has appeared since 2225. | **NOTHING**: CDX returns 49 unique post IDs, all in 2222's table, 0 new (the 2225 line's "50" is corrected to 49). | 49 IDs / 0 new |
+| 9 | The museum kept the show as a loanable package, and said so. | **SIGNAL-grade fact**: the museum's thank-you letter to contributors says "the materials are available for other museums too" and names a loan contact; it also says the seven timelines came from an events list fed by a 2021 community survey. | 1 letter / 0 dated page |
+| 10 | The 2023 annual report's Kouvola Noita line is a multi-year compression. | **CONFLICT, not resolved**: p. 24 opens "Vuonna 2023 seuraavat pelimuseon näyttelyt kiersivät Suomea" and names Noita under Kouvola, while the 2023 Capital of Game Art programme lists only P.O.L.L.E.N; the earlier compression reading is withdrawn. | 1 report line / 0 dated 2023 Kouvola record |
+| 11 | A page beyond 2218's fourteen sits in any other image body. | **NOTHING**: the letter is a printed thank-you sheet with stickers; the Aalto record and the 2021 press item inventory two playable builds and no paper. | 3 bodies / 0 new pages |
 
 <!-- End step 2227 -->
+
+<!-- Folded notes/pending/step2226_IDEAS_ROWS.md (file removed) -->
+# Step 2226 · ledger rows for notes/IDEAS.md (lane 1 to fold in)
+
+Lane 3, step 2226, 2026-12-01. Reading only; nothing was run, measured or fitted. Full detail in
+[GATHER_2226](../gather/GATHER_2226.md). Twenty-six new bodies read (S2226-1..13, -18..-22, -24..-30, -32..-34, plus two negative interwiki
+reads), sixty-one dated facts (F2226-1..61, of which eleven are about the two load-bearing claims),
+eleven deferred ideas (I2226-1..11), five ▲ re-reads with no second credit, and one named group of
+exclusions.
+
+## Two-sentence plain-English summary
+
+I traced the two claims our file had never dated: "the devs confirmed it's a message" goes back to
+Arvi Teikari's recorded question-and-answer session from October 2021 (published August 2022), and the
+community's repeated version of it is second-hand, was asked for its quotation in February 2025 without
+an answer, and was corrected mid-sentence from "solvable" to "message" in February 2026, while the
+0–84 boustrophedon reading order was proposed on 2026-02-16 by a newcomer who withdrew it himself three
+hours and twenty-one minutes later after being shown it destroys the isomorphs. The 2025–2026 record's
+biggest addition is about itself: the community's fifty-five-page technical wiki was written between
+November 2025 and January 2026 and abandoned, its own history page still reads "I'll fill this out
+later", the public wiki article still contains none of the group-theory results, and the museum holding
+Nolla's donated material will not show it without the developers' written consent.
+
+## Tier 1 rows
+
+| Idea | Hypothesis | Expected observation | Test | Result | Numbers |
+| --- | --- | --- | --- | --- | --- |
+| "The devs confirmed it's a message" has a speaker but not the wording the community uses | The line is a paraphrase of one maker's recorded answer | The 2025–26 phrasing cites nothing; a primary quote exists elsewhere in our register | Read all "confirmed/message" hits with dates in both exports, plus DEV_STATEMENTS | SIGNAL (provenance, dated) | 5 dated restatements 2025-02-04 → 2026-02-22; 1 primary (Arvi Teikari, clip 2022-08-01, event 2021-10-16); 0 citations in the 2025–26 record |
+| The "solvable" variant is a different, unsourced claim | "Contains a message" and "is solvable" get conflated | A participant separates them, and a live correction rewrites one into the other | Re-read 2025-04-02 and 2026-02-22 exchanges | SIGNAL | 2022-10-22 Reddit claim has no locator; gonzo 2025-04-02 "just that it is a message"; 2026-02-22 strikethrough "~~it is solvable~~ that there is a message" |
+| The 0–84 boustrophedon order was proposed and withdrawn the same evening | A newcomer's order claim did not survive contact with the isomorph argument | Proposal, explanation and retraction inside one day | Read the 2026-02-16 and 2026-02-22 windows whole | SIGNAL (abandoned claim) | proposed 18:51; delimiter 18:54; retracted 22:12 (3 h 21 min); uniformity conceded 2026-02-22 20:33–20:35 |
+| The standard order's authority is a private brute-force search, not a hint | The accepted order was selected by the statistic later quoted as evidence | The searcher says so; the tool is public; the scope is ~86,000 orders | Read 2025-03-11, 2025-06-20, 2026-06-29 statements and F2219-46 | SIGNAL (method critique) | search first, desert hint "post-realization"; tool public 2023-05-02; ~86,000 orders; no published scope or script output |
+| The 2025–26 public record was written once and abandoned | A one-off wiki fork is the whole public synthesis | First commit a day after "documentation hell"; no edit after mid-January 2026; history page empty | Clone the wiki, read history, `Timeline.md`, last commit | SIGNAL (record state) | 55 pages, 152 commits, 2025-11-03 20:16 → 2026-01-16 03:31; Timeline body "I'll fill this out later"; wiki.gg article 12,080 chars, 0 mentions of AGL/affine/GAK |
+| The museum archive is closed by policy, not by our search failure | The donated material needs maker consent to view | A dated in-channel report of refusal | Read the 2026-06-08 and 2026-06-24 exchanges; search the paper for eye terms | SIGNAL (closed route) | 2026-06-08 Kultima reply; 2026-06-24 "not even allowed to see it without written concent from the devs"; paper 50,624 chars, 0 eye/cipher/glyph terms |
+| The 2026 West-4-key answer claim has a name and a four-day public life | A wiki insertion precedes the chat pitch, and mechanism questions refuse it | Same handle on the wiki edit and the chat claim | Read Fandom revisions and the 2026-03-02 exchange | NOTHING (answer claim, refused) | wiki 2026-02-18, gone by 2026-02-22; chat 2026-03-02 14:57, refused 15:37–15:57; Drive file not opened |
+
+## Continuation rows (second session, same step)
+
+| Idea | Hypothesis | Expected observation | Test | Result | Numbers |
+| --- | --- | --- | --- | --- | --- |
+| The community keeps a dated register of exhausted ideas | The "bingo" cards are a maintained list, not a joke | A series of dated card variants with sizes and uploaders | Read the pinned attachment manifest for every bingo row | SIGNAL (record state) | Bingo_8 2025-02-02 20:52 (268,267 B), Bingo_7 2025-03-13, Novel 2025-04-02, three variants 2025-06-07, Bingo_7 + third-party 2025-07-04, Novel 2025-07-23; images dead on CDN, so contents unread |
+| The 2026 crib machine is a two-target overlap gate with published numbers | A named 31-symbol overlap and a one-parameter consistency test exist | Coordinates, lengths and a coverage fraction in a tool's docstring | Read `order gate/order_gate.py` and the 2026-05-10 crib ranker | SIGNAL (tool claim) | T1 W1@32/@62 + E2@37/@72 L=22; T3 E4@50/W4@52/E5@51 L=30; 31 shared symbols; 69/83 (83.1%) union; no phrase reported as passing |
+| The 2026 toolkit states two positions our notes lack | Natural language "rejected" and "83 is a reading-dependent count" | Both in the toolkit's own summary files | Read `tools.md` and `WAY_FORWARD_next.md` (2026-07-19/20) | SIGNAL (state of the art) | "measured high-entropy, natural language rejected"; "83 is a reading-dependent count, not a fact"; audio side-channel closed 2026-07-06 |
+| Neither wiki ever carried the dev-confirmation claim | The claim lives only in chat and one index | Zero matches in both wikitexts | Parse both articles and search | NOTHING (negative, two bodies) | wiki.gg 12,080 chars, 0 "confirm"; Fandom 8,210 chars, only match describes the engine process |
+
+## Third block rows (same session)
+
+| Idea | Hypothesis | Expected observation | Test | Result | Numbers |
+| --- | --- | --- | --- | --- | --- |
+| The 2026 report program's two summaries contradict each other on keystream scope | A per-triplet depth claim and a single-global-drift claim cannot both hold | Two dated documents, two weeks apart, with numbers | Read the scoreboard and the mode-tournament report | SIGNAL (internal contradiction) | 2026-06-19: "PER-TRIPLET keystreams … cross z=-0.5"; July 2026: single drift determines 1,603 relations/63 glyphs against 45/35 under per-message drift; base[E2]−base[E1] determined 77; random bases contradict 30/30 |
+| The 2026 in-game key sweep is the fullest public negative of its kind | Every named, countable in-game source tests null | A catalogue with mechanism, null and count per candidate | Read FR207 §1–§2 | NOTHING (negative sweep) | Void Liquid Calendar null on all; 12,197 launch files, no bitstring in 4,065 text files; orb coordinates ~22 independent numbers, "below the 83-floor"; Emerald Tablet 249 letters null; 111 placements/38 structures null; doctrine that language-keyed skip-index readouts are vacuous |
+| The "flat, non-linguistic" verdict was downgraded by its own author | An intermediate encoding has flat IC, so flatness is not evidence against a message | A dated retraction using the game's own Cessation codec | Read FR207 §0 and FR206's scope limit | SIGNAL (self-correction) | FR207: ceiling → floor; FR206: 208 isomorph classes, 62 not faithfully re-derivable, test confined to 146 classes/203 positions; whole 207-report series uploaded in one batch 2026-08-03 |
+
+| The repeat lags have a published negative for Finnish source cribs | Kalevala phrases at lags 28/30/35 fail every mechanism family | Per-crib statistics with nulls | Read `cribfit_report.txt` and `CRIBSCAN_MATH.md` | NOTHING (published negative) | 18 crib blocks; e.g. 200 same-letter pairs, stepped z=-0.67, psum inconsistent with 168 bad rows; class-level indistinguishability of pmp/pure/Beaufort; a self-caught instrument that reported 1 pin where truth was 47 |
+
+| The refrain has a published template with one forced double and one free slot | Most common fragments carry no information; doubled-letter cribs discriminate | A 22-glyph template with offsets and a permissiveness table | Read `refrain_compose_report.md` and `keyspace_ledger.md` | SIGNAL (crib filter) | W1@33–54, W1@63–84, E2@38–59, E2@73–94; forced double at (4,5); free slot 7; `ing`/`the`/`god` fit 16–20 of 20 offsets; doubled-letter fragments 2–3 offsets; E1/W1 body agreement 44.4%, E4/E5 27.2%, W2/W3 7.8% |
+
+| East 4 and East 5 are displaced by a single character after position ~43 | A one-glyph insertion, or a two-for-one mapping, explains the later isomorphs | A dated coordinate-level reading of the pair | Read the 2025-11-23 thread | SIGNAL (structural claim) | "identical at that point" to ~60/63; "the offset starts instead after the 62s at index 43"; "the same plaintext entirely and the only difference is the starting trigram as a key"; 2025-11-22 datamining ceiling: no hidden reactions or materials |
+
+## Deferred ideas carried forward (all NOT RUN)
+
+Ranked with prediction and cost in [GATHER_2226 §Ideas](../gather/GATHER_2226.md#ideas): an
+order-search audit under a criterion the order was not selected by (3 h), a hidden-state lower-bound
+reproduction from the m5+m6 isomorph (2–3 h), a wall-text frequency-control test with defect repair
+(2 h), a word-unit Baconian on the repaired wall text (1–2 h), and a normality audit of the two accepted
+resync instances (3–4 h); from the second session, an overlap audit of the 2026 crib top 30 against our
+8,240-crib bank (1 h) and a delta-singleton negative control on the two named targets (2 h), plus a drift-relation adjudication
+(2–3 h) and a vacuous-readout audit of our own key menus (1 h).
+
+Excluded on purpose: the West-4-key claim (no mechanism, answer claim); the museum material (closed);
+I2219-2/-5 and I2224-1/-5 are not reopened.
+<!-- End folded step2226 -->
+
+<!-- Folded notes/pending/step2228_IDEAS_ROWS.md (file removed) -->
+# Step 2228 · pending IDEAS rows (lane 2)
+
+Lane 1 owns `notes/IDEAS.md`; this file carries the rows for that step and a two-sentence summary.
+Nothing below was run. No Eye statistic was computed in step 2228. Sources: `notes/gather/GATHER_2228.md`.
+
+Two-sentence summary. I read eighteen public sources on isomorph, chain and period-detection attacks and
+found that every method anchors on the repeat alignment itself, using three-letter-or-longer repeats
+with a binomial chance baseline for factoring, a fixed component order for very short isologs, about
+sixty recovered key elements for wheel-state reconstruction, and 30–64 characters before a
+pattern-dictionary solver is reliable. The statistics that work from repeats alone are factor
+constancy, the expected-repeat table, trial-period autocorrelation, key-element period probing and
+loop counts, while the chi cross-product is the one listed test that needs frequencies; nothing here
+touches the Eyes and no readable text appeared.
+
+| Idea | Hypothesis (Tier 1) | Prediction for the published structure | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2228-1 | Eighteen 25–34-glyph windows far exceed the classical chance-repeat expectation for 1,027 glyphs over 83 values, so they are "causal" repeats and may be treated as alignments; their offsets then either share a period structure (periodic reading) or do not (state reading). | Either a common divisor structure across the eighteen offsets, or none; a matched count/no-double shuffle should almost never produce eighteen such windows. | 2 h | unrun |
+| I2228-2 | A pattern dictionary at 83-value resolution pins only a minority of windows: 7–9-letter pattern words already admit about six candidates each, and a 25–34-glyph window needs several resolved words at once. | At most a few windows become uniquely determined; the rest remain in large pattern classes. | 3 h | unrun |
+| I2228-3 | A reciprocal or small-coordinate state alphabet (Porta-type pairing, bipartite coordinates) forces a two-class partition of the 83 labels that every aligned window map preserves, as the worked isolog produced ADFGLNORTX versus BCHKLMPSVZ. | No 2-colouring satisfies all 246 aligned pairs unless the generator has such a pairing; if one exists it is unique up to the swap. | 1.5 h | unrun |
+| I2228-4 | If the generator resynchronises, differencing an aligned pair exposes latent equalities that direct window matching misses, and those equalities extend beyond the eighteen accepted windows. | A small number of new alignments appear, all at offsets consistent with the existing ones; random offsets give none. | 2 h | unrun |
+| I2228-5 | Loop counting is the cheapest relabelling-invariant descriptor: involutive or reciprocal maps make every repeat pair generate a closure, and closures of length three or more are what permit state recovery. | The correspondence graph over the eighteen windows has many short loops and few long ones, indicating shallow state. | 1.5 h | unrun |
+| I2228-6 | With a self-similar key, some genuine repeats sit at non-multiples of the period (the sub-cycle caveat), so a period search requiring every offset to be a multiple will under-count. | Any single recovered period candidate leaves a minority of window offsets unexplained. | 2 h | unrun |
+<!-- End folded step2228 -->
+
+<!-- Folded notes/pending/step2229_IDEAS_ROWS.md (file removed) -->
+# Step 2229 · ledger rows for notes/IDEAS.md (lane 1 to fold in)
+
+Lane 3, step 2229, 2026-12-01. Gathering only; nothing was run, measured, counted or fitted. Full
+detail in [GATHER_2229](../gather/GATHER_2229.md). Forty-eight bodies read (S2229-1..48), of which
+twenty-two are repositories, thirteen are forum threads, seven are wiki or index diffs/pages and six
+are video, statistics, document or spreadsheet bodies; forty-five information items counted
+(F2229-1..47, twenty-five under the cap and twenty marked ‡ with their reason), fourteen deferred
+ideas (I2229-1..14). No ▲ re-read earned a second credit except the pinned export's manifest, used only
+for per-thread dates.
+
+The second half added two large November bodies — a constructive GAK witness note (2026-11-30) and a
+Korean team's 70 KB research log (2026-11-29/30) — plus the two allthemalware PDFs, a one-evening
+August notebook, and dated negatives for Steam, Puzzling Stack Exchange, Lymm's wiki, Toboter's
+Progress document and the "Emerald Tablet" directory.
+
+## Two-sentence plain-English summary
+
+Between August and November 2026 the community published more than our record held, but almost all of
+it went into eleven new or updated code repositories rather than the two wikis, which did not change,
+and the research channel's own message volume fell from 3,595 in July to 805 in November. The window's
+real news is a dispute rather than a result: two independent programs retracted the distance-4 and
+distance-2/3 statistics that the leading deck model had been selected on, one program claimed to rule
+out the affine family that another had just made its best candidate, and the only public claim of
+readable text (East 4 as a line of the Corpus Hermeticum) was posted on 2026-11-29 without a method and
+refused the same day, while nobody ran the gates the July 2026 tools define.
+
+## Tier 1 rows
+
+| Idea | Hypothesis | Expected observation | Test | Result | Numbers |
+| --- | --- | --- | --- | --- | --- |
+| The August–November record lives in repositories, not wikis | The gap is real but not where a newcomer looks | Wikis unchanged; new code projects instead | Revision logs for both wikis; GitHub search and commit lists | SIGNAL (record state) | wiki.gg eye article last edited 2026-10-09 (technical 2024-12-15); Fandom 2026-02-22; 11 repos with in-window history; 8 dated after 2026-09-01; wiki "Current Progress" links none of them |
+| The community's affine exclusion is narrower than it is quoted | The "closed" wording bundles a conditional result | An inside reader narrows it with line locators | Read the project's own 2026-10-02 audit | SIGNAL (retraction, dated) | "AGLXGAK largely unexplored" as of 2026-07-07; exclusion limited to GAK with perfect isomorphs; null space dimension 8 with two excursions cut |
+| Two 2026 programs give opposite affine verdicts | The verdict depends on the assumption level (R vs W) | Under R-only nothing is excluded; under W both families are | Read the three write-ups and the third-party reconciliation | SIGNAL (contested) | 1,681 multiplier pairs in C83:C41 unrejected at R; "no solution" across 46 variations at W; 2,050+ assignments survive at W with cuts |
+| Distance-4 periodicity is a duplication artefact | Repeated words reproduce their own distance-4 pairs | Recounts collapse 26 toward chance | Read three independent recounts | SIGNAL (retraction, dated) | 26 raw → 22 → 17 → 11/12 counted once, against 7.8–14 expected; p = 0.16 in one recount |
+| Distance-2/3 depletion is not unusual once the null is a deck cipher | The fingerprint used to pick gak41 is an artefact of the wrong null | Deck simulations produce the same shortfall | Read the 2026-10-17 correction | SIGNAL (retraction, dated) | originally p ≈ 0.001 vs noise; 12–26% EN and 13–18% FI of deck simulations match it |
+| The window's leading model fails its own key gate | Small-state affine autokey fits the fingerprint but not the key | Gate numbers printed, real run carries no information | Read the project's Step G | SIGNAL (negative with gate) | true π 0 vs ≥305 for every reachable optimum; real 0.332/position against a 0.298 null that should not fit |
+| The gates of the July 2026 tools were never run | Tools exist but no one reports a run | No in-window body names them; tool unchanged | Read all 12 repositories and 10 threads for the names | NOTHING (dated negative) | order gate unchanged since 2026-07-07, no output file; DeckLab last commit 2026-02-23, announced once 2026-02-16; top-30 unnamed |
+| A different crib gate was built and used within a day | The community's answer to a claim is a checker, not a refutation | A public page applies three assumption tests to the Nov 29 claim | Read the crib checker and its worked examples | SIGNAL (gate applied) | "passes the first two checks… fails the groups check unless some letters get a shuffle of their own"; Gutenberg false-positive ~60 per million segments |
+| The only plaintext claim has no mechanism and no write-up | A pattern match presented as a decode | Author states the text-preparation rule and cannot extend it | Read the post and its whole comment tree; check the author's later comments | UNCLEAR (claim refused) | spaces deleted, punctuation and case kept; 3 comments by the author, none after 2026-11-30; no follow-up post through 2026-12-01 |
+
+| The window has replay-verified GAK witnesses at 26 and 37 operations | A constructive witness exists but was never reported as a decode | A replay-verified operation count and an alphabet interval | Read the 2026-11-30 formal note and its replay claim | SIGNAL (constructive result) | `witness_26` satisfies 6/156 audited equality groups, `witness_37` 53/156 including the first 25 prefix groups; both replay 1,036/1,036 cards; template-free range 9–26; the keys' authorship is unstated |
+| Whole-passage plaintext equality is UNSAT at E4/W4 | A local card obstruction kills the 23-cell premise | An UNSAT certificate with a horizon | Read the UNSAT section and its obstruction | SIGNAL (scope-limited) | H92/body 91 at 156 groups; default 50/5 Shared-PT H94; E4 pos 91 emits 26 while W4 pos 94 emits 21; three of 18 occurrences refuted as whole-core; anchor-only UNKNOWN at 137 |
+| The isomorph object is not canonical | Group counts depend on the enumerator and closure | Different totals for the same corpus | Read the enumerator-dependence section | SIGNAL (definitional) | Defaults 18 patterns/39 instances; Shared-PT 100 groups; anchor-only 42; audited template 156; a 70-op witness satisfies 3/10 and all 1,036 outputs |
+| A uniform per-letter swap family cannot satisfy both fingerprints | Shared-opening matches need near-identical shuffles, flatness needs many | A conflict table over swap counts | Read the Korean team's §23 table | SIGNAL (constraint conflict) | s=2 gives 0.11 for a 24-cell full match, s=5 gives 0.00, flatness needs s>=5; observed post-difference movement 23–44% of visited symbols |
+| Distance-4 and zero-doubles are weak discriminators | Both are duplication/selection effects | Recounts and simulation power | Read the fourth d4 recount and the no-double table | SIGNAL (retraction) | d4 26 raw → 16 inside copies, p=0.13; P(0 doubles) 0.65 character model vs 0.21 word model; ~250 boundaries needed for 5% rejection |
+| The E4/E5 stutter needs at least one different plaintext cell | A fixed card correspondence cannot give 38→59 against 59→59 | A constructive conflict at one position | Read the stutter proof | SIGNAL (constraint) | At least one differing cell near position 23; E4/W4 similarly near 21; the 24- and 20-cell openings stay literally identical |
+| The resync exclusion lost its force | Its power depends on the assumed plaintext edit model | A seed band for an invertible autokey | Read tournament round 5 | SIGNAL (self-retraction) | Islands [25,29), [33,37) and [21,25), 28, [32,35), [36,38); lossless short-step gak41 lands in the resync band in 12–21% of seeds |
+| The community's indexes stopped before the window | The 2026 work never entered the wiki layer | Dated last entries on every index | Date the directory, progress document, wiki and index | NOTHING (dated negatives) | Emerald Tablet newest 2025-04-22; Progress document identical to a 2026-09-14 snapshot and headed 28.12.2025; Lymm wiki 2026-01-16; archive notice 2026-12-01 |
+| The July 2026 gates are still unrun | Nobody applied the order gate, top-30 ranker or DeckLab | No in-window body names them | Read 22 repositories, 13 threads and the indexes | NOTHING (dated negative) | DeckLab unchanged since 2026-02-23; only the 2026-11-30 crib checker was applied to anything |
+<!-- End folded step2229 -->
 
 <!-- Folded notes/pending/step2223_IDEAS_ROWS.md (file removed) -->
 <!-- Step 2223 rows, lane 2, 2026-12-01. Gathering only: no test was run, no Eye input was read. -->

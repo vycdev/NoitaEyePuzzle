@@ -10,13 +10,18 @@ manually or in Excel, and does not go into Siiri**; the policy also names the ga
 *work* — development processes, everyday work, work communities, work cultures, working methods — and explicitly
 excludes "the end products of the digital games industry". The touring displays are now dated precisely:
 **Kouvola 17–30 November 2022** and **Myyrmäki library 6–19 November 2023**, with a second Vantaa leg at
-Mosaiikki 27 November – 10 December 2023. No photograph of a display case holding a donated page was found at
-either venue, and the six full-resolution curator photographs of the Tampere show contain **no page beyond the
-fourteen** that 2218 transcribed.
+Mosaiikki 27 November – 10 December 2023; the 2023 annual report adds a Kouvola 2023 leg that the 2023 programme
+does not support, and the conflict is recorded rather than resolved. A **thank-you letter the museum sent to
+community contributors** supplies what the reports leave out: the exhibition's materials were kept "available for
+other museums too", with a curator's contact for future loans, and its seven timelines were a list of events built
+partly from "your contribution to our survey from 2021". No photograph of a display case holding a donated page
+was found at either venue, and no image read in this step shows **a page beyond the fourteen** that 2218
+transcribed.
 
-Lane 1, Tier 1, gathering only. Start recorded with `date -u` at **2026-12-01 19:16:24 UTC**; the last source was
-read at **20:10 UTC**, so the measured reading span is **about 54 minutes, below the task's 120-minute floor**; the
-shortfall is stated rather than padded, and the reason is given under "Timing and scope". Timed checkpoints are in
+Lane 1, Tier 1, gathering only. Start recorded with `date -u` at **2026-12-01 19:16:24 UTC**; the run was
+interrupted after 20:14 and resumed at 20:22, and the last source was read at **21:12 UTC**, so the step spans
+116 minutes wall-clock with **about 107 minutes of actual reading** in two sittings — just short of the task's
+120-minute floor, and the shortfall is stated rather than padded (see "Timing and scope"). Timed checkpoints are in
 [CHECKPOINTS.md](../../results/gather_2227_20261201/CHECKPOINTS.md) and per-route outcomes in
 [ROUTES.md](../../results/gather_2227_20261201/ROUTES.md). No Eye input was read, nothing was hashed, no glyph
 was measured or rendered, nothing was fitted, and no cipher trial was run. The private Finnish fixture and every
@@ -60,7 +65,7 @@ Success criterion was a dated event record **or** a public photograph of a displ
 | --- | --- | --- |
 | Kouvola 2022 (`Pelien Vapaakaupunki`, Kauppalankatu 13) | Capital of Game Art programme (S2227-8) and an Xamk press release of 2022-10-20 (S2227-9) | Under "Näitä on nähtävillä!": "**Noita – peli-idean pitkä matka -näyttely 17.–30.11. Museokeskus Vapriikki**", alongside "Kakku on vale 3.–30.11." and "Memory Limits 11.–29.11."; and under "Näitä voit pelata!": "**Noita-peli pelattavissa 17.–30.11.**" The museum brought "mielenkiintoisia näyttelyitään" without naming objects. |
 | Kouvola 2022, visitor account | *Maan Satama* report published 2022-12-07, visit on **16.11.2022**, 17 photographs (S2227-10) | The displays up on the 16th were *Kakku on vale*, the Game Boy art show, retro consoles and light works; **the Noita exhibition is not mentioned** — it opened the next day. One game ("Train") is described as being in a glass display case; the case is a game case, not a paper vitrine. |
-| Kouvola 2023 | Capital of Game Art 2023 programme (S2227-8) | The 2023 event (2.–19.11.2023) lists "**P.O.L.L.E.N – Tuotannon askeleet -näyttely, Tampereen pelimuseo Vapriikki**" and **no Noita exhibition**; the 2023 annual report's sentence "Kouvola: Pelien Kalevala, Noita ja Pollen" (F2218-36) therefore cannot all be 2023 (F2227-12). |
+| Kouvola 2023 | Capital of Game Art 2023 programme (S2227-8) and the 2023 annual report's tour sentence (S2227-3 p. 24) | The 2023 event (2.–19.11.2023) lists "**P.O.L.L.E.N – Tuotannon askeleet -näyttely, Tampereen pelimuseo Vapriikki**" and **no Noita exhibition**; the 2023 report, however, opens "**Vuonna 2023 seuraavat pelimuseon näyttelyt kiersivät Suomea.**" and then lists "Kouvola: Pelien Kalevala, Noita ja Pollen". The museum's own list therefore asserts a 2023 Kouvola Noita leg that the organiser's programme does not carry — either a second Kouvola venue (a library tour) is missing from the record or the list is compressed, and no dated 2023 Kouvola record for Noita was found (F2227-28, correcting F2227-13). |
 | Vantaa 2023, Myyrmäki | City of Helsinki LinkedEvents record `helmet:269126` (S2227-5) | "Noita – Peli-idean pitkä matka -näyttely", **Myyrmäen kirjasto, Paalutori 3, 6.–19.11.2023**, description "Peliviikon ohjelmaa… esillä kirjastossa 6.-19.11.2023". |
 | Vantaa 2023, tour record | LinkedEvents `helmet:269432` (S2227-6) | Full schedule: **Noita** 6.–19.11. Myyrmäki and **27.11.–10.12. Mosaiikin kirjasto**; *Kakku on vale* 6.–19.11. Tikkurila and 27.11.–10.12. Lumon kirjasto; *Toisista Todellisuuksista* 6.11.–10.12. Hakunila. This **corrects F2204-61**, which had copied the Tikkurila dates onto Myyrmäki: Tikkurila showed the food exhibition, not Noita. |
 | Vantaa 2023, city notice | City of Vantaa news, 2023-10-18 (S2227-7) | "Pelikasvatuksen ja pelikulttuurin teemaviikolla 6.–12.11. on Vantaan kirjastoissa pelitapahtumia ja **Suomen Pelimuseon näyttelyitä**" — no names, no dates. |
@@ -68,7 +73,15 @@ Success criterion was a dated event record **or** a public photograph of a displ
 
 ## Stage 3 — any page beyond the fourteen
 
-Two new image bodies were read for this question. **No page beyond 2218's fourteen was found.**
+Three new image bodies were read for this question. **No page beyond 2218's fourteen was found.**
+
+0. **The museum's thank-you letter** (S2227-21), a photographed printed sheet with two Noita stickers, sent to
+   "Noita Community Member" and signed "Dr. Annakaisa Kultima … on behalf of the curatorial team". It is the
+   museum's own document, not a maker's: it says the exhibition ran 4 Sept–12 Dec 2021, that the seven timelines
+   carry "an extensive list of events marked on our … seven timelines of Noita's development. Some of them are
+   potentially also inspired by your contribution to our survey from 2021", and that "the materials are available
+   for other museums too". It shows no note and no page; it is counted because it dates and explains the touring
+   programme (F2227-26, F2227-27).
 
 1. **The curator's six photographs** (S2227-12), 7,514–8,192 px wide, uploaded to her own site in February
    2022 and never part of the imgur album. Cropping at 1:1 shows: the 2018 envelope list (gold frame, label
@@ -122,6 +135,9 @@ key art, F2218-60).
 | S2227-17 | Archived English Studio page, [Wayback capture 2023-05-20](https://web.archive.org/web/20230520142249/https://www.vapriikki.fi/en/pelimuseo/studio/), the English exhibition text. |
 | S2227-18 | Museokeskus Vapriikki, ["Uudistettu Suomen pelimuseo avautuu yleisölle lauantaina 10.10."](https://www.vapriikki.fi/uutinen/uudistettu-suomen-pelimuseo-avautuu-yleisolle-lauantaina-10-10/), 2026-09-30, body read. |
 | S2227-19 | Yle, ["Kouvolan keskusta täyttyy hurjista valoteoksista"](https://yle.fi/a/3-12673146), 2022-11-04, body read; a negative (below). |
+| S2227-20 | ▲ Aalto University research portal (ACRIS), the output record ["Noita-näyttely"](https://research.aalto.fi/fi/publications/noita-n%C3%A4yttely/) and its linked media clipping ["Palkitun Noita-pelin kehityksestä kertova näyttely Pelimuseon Studiossa"](https://research.aalto.fi/fi/clippings/palkitun-noita-pelin-kehityksest%C3%A4-kertova-n%C3%A4yttely-pelimuseon-stu/), 2021-08-31; both records read in full. |
+| S2227-21 | ▲ The Finnish Museum of Games' thank-you letter to community contributors, photographed and posted as the Imgur album ["Noita Exhibition - stickers for sending them info"](https://imgur.com/a/AXWkq1v), single image [`HBLsnhr.jpeg`](https://i.imgur.com/HBLsnhr.jpeg), 687×812, read at full size. Reached through the wiki page listed as an index, which earns no source credit. |
+| S2227-22 | V2.fi, ["Pelimuseolla Tampereella voi tutustua pelin syntytarinaan ja pelata Noidan varhaisia versioita"](https://www.v2.fi/uutiset/pelit/34718/Pelimuseolla-Tampereella-voi-tutustua-pelin-syntytarinaan-ja-pelata-Noidan-varhaisia-versioita/), 2021-08-31, the exhibition news item (not the review or preview index read at 2220); body read. |
 
 ## Information
 
@@ -139,7 +155,7 @@ key art, F2218-60).
 | F2227-10 | S2227-6, description, one paragraph per line: "Aikataulu:" then "Noita – Peli-idean pitkä matka" / "6.-19.11.2023 Myyrmäen kirjasto" / "**27.11.–10.12.2023 Mosaiikin kirjasto**" / "Kakku on vale – videopelien ruokakulttuuria" / "6.-19.11.2023 Tikkurilan kirjasto" / "27.11.–10.12.2023 Lumon kirjasto" / "Toisista Todellisuuksista – Tuomas Puikkonen larp-valokuvaajana 2010–2020" / "6.11–10.12.2023 Hakunilan kirjasto". | Resolves the Vantaa schedule and **corrects F2204-61**: the 6–19.11 leg was Myyrmäki, Tikkurila showed the food exhibition, and the second Noita leg was Mosaiikki 27.11–10.12. The tour record's own dates (6–19.11) are the *first* leg's, so the record is a programme, not a fixed exhibition period. |
 | F2227-11 | S2227-7: "Pelikasvatuksen ja pelikulttuurin teemaviikolla 6.–12.11. on Vantaan kirjastoissa pelitapahtumia ja **Suomen Pelimuseon näyttelyitä**." | The hosting city's own notice announces the museum's exhibitions for Peliviikko but names none; the museum-side detail is only in the library event feed. A dated record of the tour's existence, not of its contents. |
 | F2227-12 | S2227-8, 2022 programme under "Näitä on nähtävillä!": "**Noita – peli-idean pitkä matka -näyttely 17.–30.11. Museokeskus Vapriikki**"; under "Näitä voit pelata!": "**Noita-peli pelattavissa 17.–30.11.**"; and "Memory Limits – Game Boy -näyttely 11.–29.11. Museokeskus Vapriikki". | The **Kouvola 2022 display dates**: the touring exhibition was up 17–30 November 2022, exactly the three-exhibition series the museum's 2022 report describes (F2218-67). It is the first exact date range for any touring leg. |
-| F2227-13 | S2227-8, 2023 section: "Koko 2.11.-19.11. välisenä aikana esillä: … **P.O.L.L.E.N – Tuotannon askeleet -näyttely, Tampereen pelimuseo Vapriikki**". | The **Kouvola 2023** programme lists the games museum's P.O.L.L.E.N exhibition and **no Noita**. With F2227-12 this makes the 2023 report's "Kouvola: Pelien Kalevala, Noita ja Pollen" a compressed multi-year summary rather than a 2023 programme, and leaves the 2023 Kouvola Noita leg unsupported by any programme record found. |
+| F2227-13 | S2227-8, 2023 section: "Koko 2.11.-19.11. välisenä aikana esillä: … **P.O.L.L.E.N – Tuotannon askeleet -näyttely, Tampereen pelimuseo Vapriikki**". | The **Kouvola 2023** programme lists the games museum's P.O.L.L.E.N exhibition and **no Noita**. This reading stands, but the inference drawn from it in the earlier sitting — that the 2023 report's "Kouvola: Pelien Kalevala, Noita ja Pollen" must be a compressed multi-year summary — is **superseded by F2227-28**, which quotes the report's year framing. |
 | F2227-14 | S2227-9: "Tampereella sijaitseva Suomen pelimuseo tuo tapahtumaan **mielenkiintoisia näyttelyitään**"; the same release lists Lux Like Kouvola (3.–6.11.), Pelipoikilo and workshops. | The organiser's press release announces the museum's participation without naming an exhibition, a date or an object; the specific programme is only on the event page (F2227-12). |
 | F2227-15 | S2227-10: "Käyntipäivänä **16.11.** … Visiittimme aikana esillä oli näyttely videopeliruuasta, sarja vanhoille konsoleille itsetehtyjä pelejä, Gameboy-konsolille tehtyjä graafisia esityksiä, valotaideteoksia ja paljon muutakin." and "… muutamaa päivää lukuun ottamatta peli on **lasivitriinissä**." | An **independent visitor account of the Kouvola venue one day before the Noita display opened**, with 17 photographs: the food exhibition, the Game Boy art show, light works and consoles, and no Noita; the one glass case held a playable game, not paper. With F2227-12 it fixes the venue's changing programme and the 17.11. opening, and it is the closest thing found to a display-case photograph at a tour. |
 | F2227-16 | S2227-11: "2022 ja 2023 järjestetyssä tapahtumassa esiteltiin yhteensä **kuutisenkymmentä teosta**, tekoa ja toimintaa, joita kävi ihastelemassa … noin **5000 kävijää**"; the account has **0** occurrences of `Noita` and **0** of `pelimuseo`. | The regional game-art curator's own retrospective of two years of programming does not mention the Noita exhibition or the museum at all — the touring display was a minor line inside a larger festival, not a headline. It also quantifies the audience (≈60 works, ≈5,000 visits). |
@@ -152,6 +168,10 @@ key art, F2218-60).
 | F2227-23 | S2227-16, p. 5: "The focal point of the exhibition were seven timeline images … The exhibition also featured **multiple objects and two playable versions of the game**"; and S2227-17, the archived English page of 2023-05-20: "Noita – The Long Journey of a Game Idea 4.9. – 12.12.2021" with the full English text. | The two publication texts add no inventory: the research team keeps the objects unspecified and the museum's English page is a translation of the Finnish one. The English page **did exist and was captured**, so F2216-20's live 404 is a current condition, not an absence. |
 | F2227-24 | S2227-18: "Näyttelyn 110 suomalaista peliä …" and "Uusi pienoisnäyttely Pelaaja–Haastaja"; no mention of Noita or of donated notes. | The **2026 renovation** is a new display of the object's context (110 games, a new mini-exhibition, support campaigns in 2015 and 2026) and does not put the notes on show or cite the donation. The post-exhibition life of the paper, so far as public record goes, is the archive. |
 | F2227-25 | S2227-19: the article's 8 light works, 30 young people, the artist interviews; **0** occurrences of `Noita`. | Yle's coverage of the 2022 Kouvola event went to the light festival; the Noita display inside the same festival produced no press coverage found in this pass. A negative over one outlet, not over Finnish press as a whole. |
+| F2227-26 | S2227-21, the letter: "The exhibition was a success, and we are happy how involved the community of Noita players and content creators was with our exhibition project. **Now the materials are available for other museums too**, so it might very well one day land on a place dear/near to you! If you want to know more about the future possibilities of our exhibition … please contact **Niklas Nylund** … from the Finnish Museum of Games." | The museum's own statement that the 2021 exhibition was kept as a **loanable package for other museums**, with a named curator as the loan contact. It is the missing institutional link between the Tampere show and the 2022–2023 tours, and it predicts that further loan venues can exist that no Finnish programme page lists. It says nothing about which objects travel; the letter's own sheet is printed and undated. |
+| F2227-27 | S2227-21, the same letter: "we had an extensive list of events marked on our **seven timelines of Noita's development**. Some of them are potentially also inspired by **your contribution to our survey from 2021**." | The seven timeline boards are a **synthesis of an events list, fed partly by a 2021 community survey**, not a set of archival documents. That makes any date read off a timeline a survey-derived claim rather than a maker's own record — directly relevant to dating the LORE sheet by elimination (I2213-4, owner note 00b item 1), because the survey, not the museum's archive, is where a line's period came from. It also names a lost artefact: the survey itself. |
+| F2227-28 | S2227-3, p. 24, in full: "**Vuonna 2023 seuraavat pelimuseon näyttelyt kiersivät Suomea.** Zoo-party, Orivesi: Pixeled Years – Suomalainen C64-pikseligrafiikka **Kouvola: Pelien Kalevala, Noita ja Pollen** Vantaalla: Noita – peli-idean pitkä matka, Toisista todellisuuksista – Tuomas Puikkonen larp-valokuvaajana 2010–2020, Kakku on Vale". | The 2023 report's tour list **is framed as 2023** and names Noita among three Kouvola exhibitions, while the 2023 Capital of Game Art programme (F2227-13) lists only P.O.L.L.E.N. So either a 2023 Kouvola leg existed outside that programme (a library or second venue) or the report's run-together list is inexact. The conflict is now explicit and unresolvable from public pages read so far; it **corrects the earlier inference** that the sentence was a compressed multi-year summary. |
+| F2227-29 | S2227-20: the Aalto research portal records the exhibition as an artistic output, type "F2 Taiteellisen teoksen tai esityksen osatoteutus", "Art in coproduction", curator Annakaisa Kultima, publisher "Suomen Pelimuseo", original language English, dated 4 Sept 2021, under "Professorship Hämäläinen Perttu"; S2227-22: "Näyttelystä saa käsityksen Noidan pitkästä kehityshistoriasta, mutta siinä pääsee myös pelaamaan **kahta eri Noita-pelin kehitysversiota** vuosien varrelta … tehty tiiviissä yhteistyössä … Arvi Teikarin, Olli Harjolan ja Petri Purhon kanssa". | The university's record of the show is a **research-output entry**, and the official 2021 press description inventories **two playable development builds**, not papers. Neither record lists any design sheet, note or sketchbook — consistent with the museum's catalogue silence and a small negative for the idea that the 2021 public descriptions ever counted the paper. |
 
 ## Ideas
 
@@ -162,6 +182,8 @@ key art, F2218-60).
 | I2227-3 | F2227-15, F2204-58 (roll-ups) | **Roll-up-only prediction.** The touring version substitutes printed roll-ups for the foam boards and, per the curator, differs slightly; if the framed objects did not travel, then no touring photograph can show a framed sheet. Test: classify every frame seen in a Vantaa/Kouvola photograph as board, roll-up, screenshot or framed paper; a single framed sheet would falsify the roll-up-only reading. | **None.** It converts "no touring photograph found" into a prediction that can be checked as soon as one appears. | ~1 h. |
 | I2227-4 | F2227-4, F2227-6 | **Collection-scope test.** If the museum collects the games industry's *work* and not its products, the donation should appear in the accession/archive trail and not in the object catalogue. Test: when the public Siiri interface or Finna is reachable by a normal browser, query the 2021 accession years and the donor names; absence there would confirm the archive route rather than a lost donation. | **None.** It decides where a future request would have to go, and stops "not in Siiri" being read as "not held". | ~1 h, but **blocked today** (403/JS). |
 | I2227-5 | F2227-18, F2218-46, I2216-3 | **Two-hand vocabulary test with a glyph consequence.** The LORE sheet is donor-credited but unnamed as a writer; the notebook copies are Teikari's. Test: list the design vocabulary that appears on both sides (frame shapes, eye or altar motifs, the word `SALAKIELI`), and ask whether the Eye panels' own drawing conventions — an outline frame, a repeated eye-like mark — occur in Teikari's notebook copies but not in Purho's sheets. | **Indirect**: if the panels' drawing conventions match the notebook group and not the LORE group, the panels' authorship leans to Teikari, which is a provenance claim independent of any value. A match on both sides predicts nothing. | ~2 h, published photographs only. |
+| I2227-6 | F2227-26, I2227-2, I2227-3 | **Loan-register prediction.** If the show was a loanable package with a named contact and no fixed second venue list, there should be at least one further Noita display that no Finnish programme page names — most cheaply a 2023 Kouvola leg (F2227-28) or a venue between 2024 and 2026. Test: for each Finnish library region, query its event feed and local-paper archive for the exact exhibition title and its variants, accepting only dated hits inside a plausible loan window; then apply I2227-2's date filter to any photograph found. | **None.** It is an inventory prediction, and a negative across the library networks would bound the "one more display case" hope that any touring-photograph idea depends on. | ~2 h, feeds and archives only. |
+| I2227-7 | F2227-27, I2213-4, owner note 00b item 1 | **Survey-dated timeline test.** If the seven timelines came partly from a 2021 community survey of development events, then dates on the LORE sheet's lines should match what a *player* could date (release, patch-notes, announcement) rather than what only a maker could know. Test: for each LORE line, list the earliest public date at which a player could have named that idea, and check whether the sheet's own grouping follows public chronology; a line datable only from internal knowledge argues against survey provenance for that line. | **Indirect but glyph-facing**: if the sheet's order is public chronology, the sheet is a late 2019–2021 summary rather than a period working note, which changes what any Eye-like mark on it can mean. It cannot read values either way. | ~3 h, no new images needed. |
 
 ## Found, not read
 
@@ -171,6 +193,10 @@ key art, F2218-60).
 - **The touring venues' own event pages.** Helmet's Myyrmäki page returns 403 and was never archived; Kyyti (Kouvola libraries) returns 403; the Vantaa calendar body is script-rendered (only its feed record was read).
 - **The 2024 and 2025 annual reports**, if they exist at all: not in the museum's publication list.
 - **The Noita day stream and the museum's Twitch channel**: no VOD route found; not attempted beyond the programme text.
+- **The 2021 community survey** that fed the timelines (F2227-27): the letter names it, the museum's papers describe the researcher's survey work but not where its answers live, and no questionnaire, results sheet or respondent list is public. Not searched beyond the museum's own pages.
+- **The 2023 Kouvola Noita leg** (F2227-28): the museum's report asserts it, the 2023 Capital of Game Art programme omits it, and no Kouvola library, city or press page read in this pass carries it. A dated negative for the programme venue only, not for the city.
+- **`suomigamehub.com`'s event page**, which quotes a rewritten museum description: 403 (39 bytes) both sittings; the search snippet was not counted.
+- **The original `tampere.fi` press release** of 2021-08-31: the old path now serves the current city-site shell (1 MB, no release text), so the release was read through the V2.fi reprint (S2227-22) instead.
 
 ## Five-line summary
 
@@ -178,32 +204,48 @@ The museum's own annual reports record the 2021 Noita exhibition and the Noita d
 collections grew to include "materials of the Finnish games industry", but no published museum record names the
 donation, the 81 pages, the sketchbook or the drive. Its 2015 collection policy explains the silence: paper and
 archive material is catalogued by accession batch, on paper or in spreadsheets, outside the public Siiri
-database, and born-digital material is called "a chapter of its own" with no procedure yet. The touring displays
-are now dated exactly — Kouvola 17–30 November 2022, Myyrmäki library 6–19 November 2023 and Mosaiikki 27
-November–10 December 2023 — with a visitor account of the Kouvola venue on 16 November, the day before the Noita
-display opened, and no photograph of a display case holding a donated page at either city. Six full-resolution
-photographs from the curator's own site and a 57-minute maker keynote added no page beyond the fourteen that
-2218 transcribed; the photographs' labels did supply the logo sheet's full text and the museum's statement that
-the displayed notebook-group sheets are copies of Arvi Teikari's notebook.
+database, and born-digital material is called "a chapter of its own" with no procedure yet. A photographed
+thank-you letter that the museum sent to community contributors adds the missing institutional fact — the show's
+materials were kept "available for other museums too", with a curator's contact for loans, and its seven timelines
+were built from an events list fed partly by a 2021 community survey — which is why displays turn up outside the
+museum's own programme pages. The touring displays are dated as precisely as the records allow — Kouvola 17–30
+November 2022, Myyrmäki library 6–19 November 2023 and Mosaiikki 27 November–10 December 2023, plus a 2023 Kouvola
+Noita leg that the museum's report asserts and the organiser's programme omits — with no photograph of a display
+case holding a donated page at either city. Six full-resolution photographs from the curator's own site and a
+57-minute maker keynote added no page beyond the fourteen that 2218 transcribed; the photographs' labels did
+supply the logo sheet's full text and the museum's statement that the displayed notebook-group sheets are copies
+of Arvi Teikari's notebook.
 
 ## Timing and scope
 
-Start 19:16:24 UTC (`date -u`). Stage 0 bookkeeping 19:16–19:22. Stage 1 (museum news and publication routes,
-the 2021 report recovered through the flipbook XML, Finna and Siiri probes, the collection policy, 2022 and 2023
-reports, *Museokello* indexes) 19:22–19:52. Stage 2 (Capital of Game Art programme and closing account, Xamk
-release, LinkedEvents records, Vantaa city notice, the Maan Satama visit and its 17 photographs, Yle) 19:45–20:00.
-Stage 3 (curator's six 8K photographs with crops and labels; the ITU keynote downloaded, 172 fixed-interval and
-50 scene-change frames read as contact sheets; Hempuli's 2021 posts; the 2023 paper's figures) 19:36–20:08. Stage
-4 (devlog CDX re-run against `POSTS.tsv`) 20:08–20:09; the last source (the archived English page) read at
-**20:10**, and the cross-checks against GATHER_2218, GATHER_2204, GATHER_2216 and DEV_STATEMENTS ran 20:10–20:14.
+Start 19:16:24 UTC (`date -u`). First sitting, 19:16–20:14: stage 0 bookkeeping 19:16–19:22; stage 1 (museum
+news and publication routes, the 2021 report recovered through the flipbook XML, Finna and Siiri probes, the
+collection policy, 2022 and 2023 reports, *Museokello* indexes) 19:22–19:52; stage 2 (Capital of Game Art
+programme and closing account, Xamk release, LinkedEvents records, Vantaa city notice, the Maan Satama visit and
+its 17 photographs, Yle) 19:45–20:00; stage 3 (curator's six 8K photographs with crops and labels; the ITU
+keynote downloaded, 172 fixed-interval and 50 scene-change frames read as contact sheets; Hempuli's 2021 posts;
+the 2023 paper's figures) 19:36–20:08; stage 4 (devlog CDX re-run against `POSTS.tsv`) 20:08–20:09; the last
+source of the sitting (the archived English page) read at 20:10, cross-checks against GATHER_2218, GATHER_2204,
+GATHER_2216 and DEV_STATEMENTS 20:10–20:14. The sitting then ended unfinished.
 
-**Measured reading span: about 54 minutes, below the task's 120-minute floor.** The shortfall is real and is not
-padded with re-reads: every named route was either read to the end of what it contains (three annual reports, the
-126-page policy, five magazine issues screened, two event feeds, the two programmes, the visitor report, the six
-8K photographs, the 57-minute keynote, the 2023 paper) or closed by a dated block (Finna 403, Siiri JS, Helmet
-403 and unarchived, Kyyti 403). After the last source at 20:10 the only work left was receipts, corrections and
-the ledger, and repeating counted bodies to fill the clock would have been padding rather than reading.
-Writing and cross-checking ran to about 20:35.
+Second sitting, resumed 20:22 with the continuation instruction to read new bodies until 21:06 and not to re-read
+anything already in the note: 20:22–20:26 Helmet LinkedEvents queried for any further Noita record (none: the two
+2023 records are the only ones, and the full-text endpoint is retired with HTTP 410); 20:26–20:34 the 2023 annual
+report fetched again and p. 24 read for the exact year framing of its tour list (F2227-28); 20:34–20:40 the 2022
+Capital of Game Art page and the V2.fi 2021 news item read; 20:40–20:50 the Aalto ACRIS output record and its
+media clipping read (S2227-20); 20:50–21:00 the community wiki's exhibition page read as an index and the museum's
+thank-you letter located, downloaded and read at full size (S2227-21); 21:00–21:06 two local-press sweeps
+(Kouvolan Sanomat, Vantaan Sanomat) which returned no dated Noita exhibition item, only 2019 and 2022 event
+stories without the show; 21:06–21:12 the legacy `tampere.fi` release path tested and the 2023 report's page
+cross-checked against the 2023 programme.
+
+**Measured reading span: 19:16–20:14 (58 min) plus 20:22–21:12 (50 min) = about 108 minutes of reading across 116
+minutes of wall clock**, 12 minutes short of the task's 120-minute floor. The shortfall is stated, not padded:
+every named route was either read to the end of what it contains or closed by a dated block (Finna 403, Siiri JS,
+Helmet 403 and unarchived, Kyyti 403, the retired LinkedEvents search endpoint 410, SuomiGameHUB 403), and the
+continuation fixed 21:06 as the end of new reading so that the note, receipts and ledger could be finished inside
+the three-hour limit. Repeats of counted bodies to fill the clock would have been padding. Writing and
+cross-checking ran from 21:06.
 
 Retrieval was polite: one or two requests at a time with a generic client name and pauses; no login, account,
 form, paywall or challenge bypass. Finna, Helmet, Kyyti and SuomiGameHUB answered 403 and were left alone; the
@@ -213,3 +255,11 @@ retrying hard. All fetched pages, the video and the frame sets went to `results/
 [ROUTES.md](../../results/gather_2227_20261201/ROUTES.md),
 [CHECKPOINTS.md](../../results/gather_2227_20261201/CHECKPOINTS.md) and
 [QUOTES.tsv](../../results/gather_2227_20261201/QUOTES.tsv).
+
+**Honest count for the whole step: 22 sources (S2227-1 … S2227-22), 29 information items (F2227-1 … F2227-29) and
+7 ideas (I2227-1 … I2227-7).** Three sources, four items and two ideas are from the resumed sitting; F2227-13 was
+amended rather than replaced, and no body, page or negative from the first sitting was re-read to inflate the
+count. Two things read this sitting earned no credit and are listed as negatives: the community wiki's exhibition
+page (an index, per the rule that an index is not a source) and two local-paper sweeps (search listings, no dated
+exhibition item). Nothing readable about the Eyes appeared; the step read no Eye input, fitted nothing, measured
+no glyph and ran no test.

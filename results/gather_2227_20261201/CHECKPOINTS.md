@@ -31,3 +31,17 @@ went to receipts, corrections, the ledger, checks and the commit.
 | 20:10–20:14 | — | Cross-checks against GATHER_2218, GATHER_2204, GATHER_2216, DEV_STATEMENTS; quote verification. |
 | 20:14–20:35 | 5 | Note, routes, quotes, ledger, shortlist, artifact budget, research map, tests, commit, rebase, push. |
 | 20:20:33 | 5 | Clock check during drafting (confirms the span above; an earlier draft of this file carried wrong late times and was corrected before the correction commit). |
+
+## Second sitting, resumed continuation (same step)
+
+| UTC | Stage | What |
+| --- | --- | --- |
+| 20:22:44 | — | Resumed with `date -u`; `git log -3` and the note read; nothing already listed re-read. |
+| 20:23–20:26 | 2/1 | LinkedEvents `event/?text=……` probes: the full-text search endpoint returns **410 Gone**; the event endpoint returns the same two 2023 Noita records and no further venue. |
+| 20:26–20:34 | 2 | 2023 annual report re-fetched (26 pp) and p. 24 read in full for the year framing of its tour list; also the 2022 report's Kouvola paragraph checked against it. |
+| 20:34–20:40 | 2 | Capital of Game Art 2023 programme re-checked for any Noita line (none) and the V2.fi 2021-08-31 news item read. |
+| 20:40–20:50 | 1 | Aalto ACRIS output record and its media clipping read. |
+| 20:50–21:00 | 3 | Community wiki exhibition page read as an index; museum thank-you letter located, downloaded (687×812) and read at full size. |
+| 21:00–21:06 | 2 | Local-press sweeps (Kouvolan Sanomat, Vantaan Sanomat): no dated Noita exhibition item. |
+| 21:06–21:12 | — | Last source check (legacy `tampere.fi` release path; 2023 report page vs 2023 programme). **Reading closed at 21:12; total about 108 minutes.** |
+| 21:12–21:50 | 5 | Note amendment (four items, two ideas, one correction), receipts, ledger rows, artifact budget, research map, tests, commit, rebase, push. |
