@@ -6,7 +6,7 @@ Arvi Teikari repeats the HP-hearts file-name prank here in his own words, and th
 Nobody in the interview says the word for the Eye messages, a cipher, an alphabet or a plaintext, and no readable text appeared.
 Nothing was tested, no key or family claim is made, and which parts are machine speech rather than human translation is marked throughout.
 
-Lane 1, Tier 1 gathering only, makers-and-game territory. Read 2026-12-01 UTC, clocked from 12:16:25 UTC onward (see the [checkpoint receipt](../../results/gather_2210_20261201/CHECKPOINTS.md)). **One re-read body with two alchemical sources read for vocabulary**, the whole of the **116 minutes** reached by some method: roughly **23.4 minutes** in a human English translation, a further **~7 minutes** in the same translation's untimed continuation, and **90.0 minutes** of local Finnish speech recognition (about five of them overlapping the translation at 0:00–5:00). **31 information items, three ideas, zero experiments.** All transcript quotations are marked **ASR** and are **not audio-verified**; the translated ones are marked as a volunteer translation, not a maker's own English.
+Lane 1, Tier 1 gathering only, makers-and-game territory. Read 2026-12-01 UTC, clocked from 12:16:25 UTC onward (see the [checkpoint receipt](../../results/gather_2210_20261201/CHECKPOINTS.md)). **One re-read body with two alchemical sources read for vocabulary**, all but about half a minute of the **116 minutes** reached by some method: roughly **23.4 minutes** in a human English translation, a further **~7 minutes** in the same translation's untimed continuation, and **90.0 minutes** of local Finnish speech recognition (about five of them overlapping the translation at 0:00–5:00). **31 information items, three ideas, zero experiments.** All transcript quotations are marked **ASR** and are **not audio-verified**; the translated ones are marked as a volunteer translation, not a maker's own English.
 
 ## Sources
 
@@ -87,7 +87,7 @@ All three are deferred. None was tested; no glyphs were rendered, counted or com
 
 ## Found, not read
 
-- **Nothing of the interview's speech is left unread by some method** after the last three windows (30:30–33:00, 1:31:00–1:32:30, 1:35:00–1:39:30). The remaining low-yield stretches (abandoned ideas, art production, Finnish naming) were heard once and produced no secret content.
+- **All but a 30-second gap at 45:00–45:30 is reached by some method** after the last three windows (30:30–33:00, 1:31:00–1:32:30, 1:35:00–1:39:30). The remaining low-yield stretches (abandoned ideas, art production, Finnish naming) were heard once and produced no secret content.
 - The **Finnish subtitle** listed by Amara (S2210-3) is unreachable at both the live and archived address.
 - The museum's own channel and site: no separate transcript or subtitle file for this upload was found; the task's 15-minute search stopped at the Amara listing, the 404 Finnish page, and the absence of any caption track recorded at [F2207-22](GATHER_2207.md#information).
 - The stream-side questions quoted in the room ("from Stream") are read only as the interviewer repeats them; the original chat is not a public text here.
