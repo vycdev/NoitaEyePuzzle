@@ -3,17 +3,29 @@
 The earliest western screenshot in the inspected trail has its own player's caption but no numbered panel.
 A separate player's November account names east and west worlds, while its attachment is unavailable.
 The September 2021 player explicitly points to the wiki for a full image when giving a West 2 label.
-The wiki side collections were republished by Cipherbrain, then reused in its later follow-up.
+Seven later replies repeat one account; another early player described a similar, unpictured sighting.
 No readable Eye text appeared; this checkpoint is incomplete and is not a 120-minute reading pass.
 
 ## Sources
 
-Twenty-two distinct public article, report or discussion bodies had selected passages read, including negative reads; two newly credited. File and revision metadata are not counted as bodies. English and German versions of a Cipherbrain publication are counted once. [Inventory](../../results/gather_2202_20261130/CHECKPOINTS.md#body-inventory).
+Twenty-three distinct public article, report or discussion bodies had selected passages read, including negative reads; three newly credited. File and revision metadata are not counted as bodies. English and German versions of a Cipherbrain publication are counted once. [Inventory](../../results/gather_2202_20261130/CHECKPOINTS.md#body-inventory).
 
 | ID | Source and scope |
 | --- | --- |
 | S2202-1 | [Simo0399, January 11, 2021 Reddit post and replies](https://www.reddit.com/r/noita/comments/kv2p06/) via [public reply archive](https://arctic-shift.photon-reddit.com/api/comments/search?link_id=kv2p06&limit=25), read 2026-11-30. The post concerns a different eye visual effect; the visible replies contain one unattributed reference to parallel-world posts. The linked image was not inspected. |
 | S2202-2 | [December 2020 Reddit discussion](https://www.reddit.com/r/noita/comments/kdbvh4/), [public replies](https://arctic-shift.photon-reddit.com/api/comments/search?link_id=kdbvh4&limit=25), read 2026-11-30. An author explicitly links their own separate Eye discussion while saying they had not reached the wall Eyes. The post is about a different object. |
+| S2202-3 | [Lymm alignment document, January 30, 2025 archive](https://web.archive.org/web/20250130164348id_/https://docs.google.com/document/d/12sCi3OrTuy4PPcu3zUykue7suHvAPyK-uFKcm8Rp4Go/edit), read 2026-12-01. The editor shell contains a readable inline document excerpt; only its assumption and adjacent prose were inspected. The 2021 state is still unlocated. |
+
+## Dated source chains
+
+Capture dates below are not inferred from upload dates. A world number is not necessarily a panel number.
+
+| Account and locator | Capture date | First public upload or account | Later reference and attribution |
+| --- | --- | --- | --- |
+| [lucariopikmin Lightshot](https://www.reddit.com/r/noita/comments/je0udh/comment/gauz6p3/) | Unknown; server Last-Modified is not a capture time. | November 2, 2020, 02:53:25 UTC; west parallel world, no panel number. | The author's November 9 and 23 comments are related first-person reports, but no statement makes them copies of the original image. |
+| [Hark November 9 post](https://arctic-shift.photon-reddit.com/api/posts/ids?ids=jr0dy7) | Unknown; original attachment unavailable. | November 9, 2020, 16:09:32 UTC; East 1 and West 1 are world labels. | Another Reddit thread cross-links the post. The earlier October 31 credited photograph is not proven to be the same capture. |
+| [BowsersFortniteParty East-world post](https://www.reddit.com/r/noita/comments/lxgs6w/) | Unknown. | March 4, 2021, 09:29:21 UTC; first eastern parallel world is qualified later, no fixed panel identity. | LaytonGB’s March 4 cleaned-image reply supplies a derivative; the March 5 “message 3 of 9” identification is a later reader's label with unspecified numbering convention. |
+| [smile-for-me West 2 post](https://www.reddit.com/r/noita/comments/piqkwc/) | Unknown. | September 6, 2021, 02:33:22 UTC; first-person west-side image. | The author's 02:36:36 reply gives the seed and says the full image is on the wiki; the West 2 identification was not independently checked. |
 
 ## Information
 
@@ -25,6 +37,8 @@ Twenty-two distinct public article, report or discussion bodies had selected pas
 | F2202-4 | [ADistractingBox, January 11, 2021 reply](https://www.reddit.com/r/noita/comments/kv2p06/comment/giwml7h/), read 2026-11-30: “I’ve seen people post about” eye-like glyphs in parallel worlds. This is contemporary evidence of the commenter’s awareness of earlier posts, but it names no poster, link, image, numbered panel, capture date or seed; it cannot be counted as an independent player sighting. |
 | F2202-5 | [Monkeydp81, December 16, 2020 reply](https://www.reddit.com/r/noita/comments/kdbvh4/comment/gg1t3zr/), read 2026-11-30: “I’ve never been able to get to those eye runes”. The commenter links their own [separate discussion](https://www.reddit.com/r/noita/comments/kdx9iq/), already S2157-24. In that linked discussion, [the same author links the November 9 Reddit recording](https://www.reddit.com/r/noita/comments/kdx9iq/comment/gfz4yoc/), as already noted in S2157-24. The self-reference and quoted qualification make it a discussion chain rather than a second independently attributable wall sighting. |
 | F2202-6 | [LikeABoss9090, March 5, 2021](https://arctic-shift.photon-reddit.com/api/comments/search?subreddit=noita&author=LikeABoss9090&after=2021-03-04&before=2021-03-07&limit=25): “The eyes are said to appear” introduces the same 369-character reply in seven different threads between 04:13:26 and 04:19:04 UTC. Read 2026-11-30. These include the [March 4 recording](https://www.reddit.com/r/noita/comments/lxgs6w/comment/gpqkjdz/), [November 9 Hark thread](https://www.reddit.com/r/noita/comments/jr0dy7/comment/gpqkxmv/), [December 21 image](https://www.reddit.com/r/noita/comments/khcgwz/comment/gpql25c/) and [October 31 image](https://www.reddit.com/r/noita/comments/jlavzj/comment/gpql42m/). Seven copies repeat one person’s general account, not seven independent reports or captures; the body gives no panel, seed or source citation. |
+| F2202-7 | [RajaNagaSoz, October 31, 2020 reply](https://www.reddit.com/r/noita/comments/jlavzj/comment/gaokxcx/), read 2026-11-30: “another pattern of eyes similar to this” appeared behind snow above the ancient lab. This is a separately attributable first-person account in the Hark image thread, not a copy of the photographer’s caption. The player supplies no image, world side, seed, build or numbered panel; the identification with any specific wall Eye is unverified. |
+| F2202-8 | [S2202-3, January 30, 2025 capture](https://web.archive.org/web/20250130164348id_/https://docs.google.com/document/d/12sCi3OrTuy4PPcu3zUykue7suHvAPyK-uFKcm8Rp4Go/edit), read 2026-12-01: “I am also making an assumption”. The archived inline text states that matching ciphertext at the same positional index implies the same plaintext character; the following prose proceeds to inferences without the correction note now present in the current export. Lymm later explicitly withdrew that assumption in the [October 31, 2025 discussion](GATHER_2162.md#information). This dates an earlier public document state without validating the assumption. |
 
 ## Ideas
 
@@ -36,12 +50,14 @@ No distinct new glyph prediction. Existing picture-provenance work proposes a fu
 - The [2022 Cipherbrain follow-up](https://scienceblogs.de/klausis-krypto-kolumne/news-about-noita-cryptograms/) reuses the 2021 image URLs and credits the wiki. This is already [S2149-1](GATHER_2149.md#sources), not a newly counted body or independent capture.
 - The 2021 wiki gallery, empty original file descriptions and uploader times are [F2165-13](GATHER_2165.md#information); the [2021 Cipherbrain article](GATHER_2148.md#information) credits the wiki. The relationship from a specific early player capture to either wiki composite remains unproven.
 - West 2's labelled post and seed are [F2133-22](GATHER_2133.md#information); its [original JPEG locator](https://i.redd.it/lq7nzeobosl71.jpg) was recovered in the [step 2165 receipt](../../results/gather_2165_20261130/PROVENANCE_FOLLOWUP.md). The original Zamujasa VOD post and Hamelekim's question are [S2148-28](GATHER_2148.md#sources) and [S2149-5](GATHER_2149.md#sources). The 2022 Fandom atlas uploads and February placement diagram retain [F2148-26](GATHER_2148.md#information) and [F2165-8](GATHER_2165.md#information).
+- The [March 4, 2021 East-world GIF post](https://www.reddit.com/r/noita/comments/lxgs6w/) and [LaytonGB’s cleaned image](https://www.reddit.com/r/noita/comments/lxgs6w/comment/gpnpvo6/) are one capture with a later derivative, not two player sightings. The original GIF is unavailable in the checked routes; its [cleaned copy](https://i.imgur.com/zNY5Yfh.png) and the separate January 28 LaytonGB gallery retain [step 2165 credit](GATHER_2165.md#information) and the [provenance receipt](../../results/gather_2165_20261130/PROVENANCE_FOLLOWUP.md).
 - [January 25, 2021 reply](https://www.reddit.com/r/noita/comments/l4fm92/comment/gkoliwh/) links the separate [December 21 original post](https://www.reddit.com/r/noita/comments/khcgwz/); the later discussion is not a new account by the December photographer. This link was already recorded in the [step 2165 receipt](../../results/gather_2165_20261130/PROVENANCE_FOLLOWUP.md).
 - The October 31 stitched attachment is a second rendering of Hark's capture by the credited player, not an independent sighting. Its public original remains inaccessible; [prior receipt](../../results/gather_2157_20261130/LOCATORS.md#early-images).
 
 ## Found, not read
 
 - [Letaali replay](https://twitch.tv/videos/901816679?t=10153s), [October 18 Discord original](https://discord.com/channels/453998283174576133/626180507323072512/767509435462975539), January 10 FuryForged replay, and [Hark's November 9 image](https://preview.redd.it/8ghyjwwan8y51.jpg?width=1456&format=pjpg&auto=webp&s=2f88bc493a2c7c34b7e2e43ef76009797ad3654a) remain unverified originals. Prior access negatives are in [player records](../../results/gather_2165_20261130/PLAYER_RECORDS.md). Exact image-identifier searches did not locate a new public copy.
+- The January 2025 alignment capture yielded a partial inline text excerpt on closer inspection; its 2021 revision remains unlocated. The exact archived text-export route returned no capture.
 - The wiki atlas and text captions cannot prove any specific capture lineage without a cited source or permitted future image analysis. Further archive windows and workbook history remain.
 
 ## Checkpoints
