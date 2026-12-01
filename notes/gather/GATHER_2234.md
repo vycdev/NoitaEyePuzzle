@@ -37,7 +37,7 @@ factors, Kulldorff's scan-statistic calibration, the garden of forking paths, fa
 its 2026 failure case, selective inference, safe testing, Karlin–Altschul's E-value with its search-space
 factor, and the two card-protocol bodies left unread at step 2230. For the no-double property the published
 floors are 100 bits and the k-category runs test makes a no-double sequence the maximum-run case, while the
-only published power treatment of the suite's runs test uses n = 100 and n = 6,724 at α = 0.01 under the
+only power treatment of the suite's runs test found here uses n = 100 and n = 6,724 at α = 0.01 under the
 condition |π − 0.5| ≤ 2/√n, so 1,027 glyphs resolves this property but cannot establish its cause. For the
 flat histogram a χ² test at df = 82 has 80%
 power only at Cohen's w ≈ 0.19 and the optimal uniformity test resolves about 0.10 in total
@@ -192,7 +192,7 @@ a claim without a sample, that is said in the row.
    discriminate between some families and is close to uninformative within others. It also
    cannot separate a double-forbidding encoder from rejection sampling, and NIST's own caveat
    ("no specific finite set of tests is deemed complete", F2234-9) is why the absence of doubles
-   supports no mechanism on its own. The suite's runs test does have a published power treatment —
+   supports no mechanism on its own. The suite's runs test does have a power treatment in the literature —
    Georgescu and Simion compute its second-error curve at α = 0.01 for n = 100 and n = 6,724, under
    the condition |π − 0.5| ≤ 2/√n (F2234-31) — but it is a binary test, so it prices this property
    only as an analogue: the eye corpus has 83 symbols, and no published power figure for the
@@ -410,8 +410,8 @@ other row states. F2234-29 is separately new because it is the only *simulation*
 rule in this reading, and it puts the validity floor about four times lower than Cochran's five, which
 changes what 12.4 per cell means. F2234-30 is separately new because it is the only body here that
 calibrates a statistic which *is* a maximum over a candidate field, and it prices that calibration in
-simulated null draws. F2234-31 is separately new because it is the only published power treatment of
-the NIST runs test, the test whose 100-bit floor property 1 rests on. F2234-32 is separately new
+simulated null draws. F2234-31 is separately new because it is the only power treatment of the NIST
+runs test encountered here, the test whose 100-bit floor property 1 rests on. F2234-32 is separately new
 because it gives the distinguisher floor an explicit constant (d ≈ 10.8 for Pe = 0.05) rather than an
 asymptotic order, and it is stated in cryptanalytic terms. F2234-33 is separately new because it gives
 the selection correction in the alignment form, linear in the search space m·n with a Poisson
