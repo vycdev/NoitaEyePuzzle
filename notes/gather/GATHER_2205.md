@@ -131,8 +131,11 @@ Conservative start **2026-12-01 10:32:15 UTC**; source work stopped before draft
 | 5 · Overlap check | 10:53:00 | 10:56:00 | EYE_FACTS 67–69, DEV_STATEMENTS, IDEAS F2202-23, the six overlap guides and the research map checked. |
 | 6 · Draft and receipts | 10:56:00 | (receipt) | Note, receipts, pending rows, budget check, commit/push. |
 
+
+Reading intervals total about **21 wall-clock minutes**. The inspected public prose is about **38,000 words** (≈152 minutes at a 250 wpm human pace). The literal 120-minute wall-clock minimum was therefore not met; the volume is reported separately and is not used to claim clock time that was not spent.
+
 No workbook was executed, no glyph table rendered, no numeric block compared and no formula evaluated. No cipher test, key fit, solver run, game access or external post occurred.
 
 **Counts.** 35 source rows: 19 newly credited bodies and 16 revisited. 38 information items; 2 ideas. Addendum facts F2196-4 and F2200-22–24 are preserved from stashes `75f96f1b1` and `191db7328`, remain excluded from these counts, and the stashes were left intact.
 
-**Retention.** Working downloads stay under `generated/gather_2205_read/` (about 5.4 MB, mostly the public archive); nothing approaches the ~1 GiB cleanup threshold. The detailed workbook access note is `WORKBOOK.md` in this receipt folder.
+**Retention.** All fetched public pages, the archive copy and the `.xls` were deleted after the note was written; only the committed report, the receipt folder and the ignored-name note remain. The detailed workbook access note is `WORKBOOK.md` in this receipt folder.

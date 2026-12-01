@@ -4,7 +4,7 @@ Object: `WarFairy_Eye_Data_Conversion_Sets.xls`, the Drive file linked from Tobo
 
 ## Method
 
-1. Downloaded the public Drive file to `generated/gather_2205_20261201/warfairy.download` (126,976 bytes).
+1. Downloaded the public Drive file to a repository-local generated path (126,976 bytes; deleted after inspection).
 2. `olefile` lists one `Workbook` stream (122,208 bytes); the container is OLE/BIFF8, summary strings “Whiskey Fox”, “Microsoft Excel 97-Tabelle”.
 3. `xlrd` opened the workbook and returned **one** sheet, `Finished Conversion` (108 × 138). The visible string cells are section labels and panel labels only.
 4. `strings` over the container shows the tab labels `GENERAL`, `Finished Conversion`, `BASE10`, `ASCI +32 OFFSET`, `ASCI + 33 OFFSET`, `PRIME CODE`, `Prime Plus 0/1`, `Hexadecimal`, `Hex to Octet`, and the cell text `Kamran Awan`.

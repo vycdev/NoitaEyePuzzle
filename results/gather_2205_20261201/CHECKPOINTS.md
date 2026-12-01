@@ -45,6 +45,10 @@ Novel thread: L5540–5850 (March numbering/hosting), L69800–69960 (June readi
 | Dev statements | DEV_STATEMENTS | No Eye cipher or label statement; nothing to update |
 | Research map | data/research-map.json (332 nodes) | No node covers community input conventions; no map change attempted (lane 1 owns it) |
 
+## Retention
+
+All fetched public pages and the `.xls` copy were deleted after the note was written; only this receipt folder remains; no bulk source copies are retained. Nothing approached the ~1 GiB cleanup threshold.
+
 ## Addendum
 
 `ADDENDUM.md` preserves the accepted unpublished facts **F2196-4** (from lane 3 stash `75f96f1b1`) and **F2200-22–24** (from `191db7328`). It is excluded from the counts above and the stashes were left intact.
