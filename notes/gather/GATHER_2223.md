@@ -10,7 +10,7 @@ system change; no game, no login, no posting.
 first session ended at 71 minutes with the named places exhausted; the orchestrator's continuation then
 set the floor at 110 minutes from 18:03 and named what to read next, so the second session read only new
 bodies (the deduction-puzzle and cryptogram rule-sets, two public GCHQ book extracts, and a 2025
-designer's postmortem) and re-read nothing. Thirteen bodies were added, making forty-seven in total; the
+designer's postmortem) and re-read nothing. Sixteen bodies were added, making fifty in total; the
 original 120-minute floor of the task was not reached, and the 110 minutes is the continuation's own
 figure rather than a rounded-up claim. Checkpoints and exact times are in
 `results/gather_2223_20261201/CHECKPOINTS.md`; the five-line summary below leads with the answer.
@@ -19,7 +19,7 @@ Five-line summary.
 One. The answer is that this literature makes fairness a contract with three clauses — every element
 needed is present, one non-obvious step is signposted, and something confirms the reading before the
 answer is announced — and it licenses a trick only where the plain reading is *proved* to have no
-solution; forty-seven public bodies were read to establish that, across Dudeney's 1917 and 1919
+solution; fifty public bodies were read to establish that, across Dudeney's 1917 and 1919
 introductions and Gardner's 1967 edition, two Sam Loyd prefaces, two detective-genre rule-sets (1928,
 1929), Scott Kim's essay and slides, four puzzle-hunt writing guides, GCHQ's 2016 and 2018 book
 introductions and its 2021–2024 challenges, the deduction-puzzle rule-sets of Nikoli, a 2013 contributor
@@ -533,6 +533,9 @@ rendering and is therefore not counted).
 | S2223-45 | [Grant, "Designing 10,000 Handcrafted Puzzles for *Islands of Insight*", GDC 2025 slides](https://media.gdcvault.com/gdc2025/Slides/Grant_Elyot_Designing+10%2C000+Puzzles.pdf) | A shipped game's answer to the confirmation problem: a hint that points at the earliest unsolved step or the earliest mistake, and a deliberate "underclued" mode with multiple solutions that became "a fan-favourite feature". |
 | S2223-46 | [Allan, "Designing Video Game Puzzles", *Game Developer* blog, 1 May 2017](https://www.gamedeveloper.com/design/designing-video-game-puzzles) | A practitioner's step-listing method; its one use of "fair" is asserted, not specified. Kept as a thin data point on how the working literature talks about fairness. |
 | S2223-47 | [Forbeck, "Kickstarting The Maze of Games", *Wired*, 6 Feb 2013](https://www.wired.com/2013/02/kickstarting-the-maze-of-games) — interview with Mike Selinker | No doctrine; one maker statement about an aid that is designed to help and to confound. Kept as thin. |
+| S2223-48 | [Nicholson, "Ask Why: Creating a Better Player Experience through Environmental Storytelling and Consistency in Escape Room Design", 2016](https://scottnicholson.com/pubs/askwhy.pdf) — the sections on traps, obfuscation and a-ha moments | The escape-room literature's version of the same rule: traps are allowed but must be cheap, and the effort/inspiration balance is quoted from *Puzzlecraft*. |
+| S2223-49 | [Elumir, "13 Rules for Escape Room Puzzle Design", *The Codex*, 15 Aug 2018](https://thecodex.ca/13-rules-for-escape-room-puzzle-design) | A numbered practitioner code with the two rules that matter here: "A Puzzle Should Have One Answer" and "A Puzzle Should Have a Self Validating Answer", plus a worked failure case. |
+| S2223-50 | [Traynor, "Puzzle Level Idea Strategies", 14 Jul 2022](https://cwpat.me/misc/puzzle-level-idea-strategies) | A designer's rule for alternate solutions: rather than patch them away, make a second puzzle where the alternate is forced. |
 
 **R19 (dated 2015). Uniqueness is the device that makes a puzzle self-checking, and it is a rule the setter and solver share even when nobody writes it down.**
 Browne's note is the cleanest statement found of why a unique answer is a *fairness* device and not just a
@@ -622,6 +625,24 @@ fairness test that a solver can apply without the maker: if any of the three can
 material, the puzzle is unfair in his sense. He also names the failure mode that matches our record's
 "designer logic" worry: puzzles solved by the designer's private association rather than the world's own
 rules feel "arbitrary". That is Dudeney's quibble and Wilson's false path restated for games.
+
+**R25 (dated 2018, with a 2016 companion). The escape-room code is the same doctrine with numbers attached: one answer, a self-validating answer, and feedback before the lock.**
+Elumir's thirteen rules are the only numbered practitioner code found in this step that states both
+uniqueness and self-validation as *rules*, and his worked example is the cleanest illustration anywhere in
+the note of why an alternate reading is a design fault rather than richness:
+
+> "In one room I was in, there was a puzzle sitting on a shelf. The puzzle resolved to the jumble of
+> letters: EFHLS. … One answer to this puzzle could be SHELF. … The correct answer was FLESH, which needed
+> to be entered into a word lock in a previous room." (S2223-49, rule 3)
+
+His rule 4 supplies the confirmation requirement in the form our record keeps asking for: "When the players
+solve a puzzle, they should be confident they have the correct answer without entering it into a device to
+validate the answer" (S2223-49), and rule 10 adds feedback as a separate obligation. Nicholson's 2016 paper
+supplies the balance rule and the admission that a-ha moments "are also very difficult to playtest, as they
+insert an element that can take a few seconds or can stump a team to the point of needing a clue"
+(S2223-48). Traynor's 2022 note gives the maker's alternative to patching an ambiguity: "consider making a
+second puzzle where that alternate solution is actually forced" (S2223-50) — ambiguity handled by
+redesign, not by argument.
 
 **Which rules are stated as rules (second pass).** The second session adds four rule-sets published as
 rules: the NPL cryptogram code (numbers), Nikoli's editorial claims (no special knowledge, no unnecessary
@@ -841,6 +862,16 @@ each a testable form. This table is the answer in one place; nothing in it was r
 | F2223-108 | convention | Crossword grid rules as a constructor lists them: "Fully-crossed: e.g., each (checked) letter appears in both an Across and Down clue"; a theme puzzle's reveal entry "usually … appears last" (S2223-44). |
 | F2223-109 | usage (thin) | A 2017 game-design essay uses "fair" once, as a felt quality — "the solution is cunning but fair" — with no rule attached (S2223-46). |
 | F2223-110 | maker intent (thin) | Selinker on the physical bookmark sold with a puzzle novel: "Using it like a guide to mark where you are in the maze as you flip around, it will both help you and confound you" (S2223-47). |
+| F2223-111 | design rule | "Too much effort, and the puzzle is busywork. Too much inspiration, and the puzzle is a guessing game. Right in the middle, and the puzzle is worth my time" (Selinker & Snyder, *Puzzlecraft* 2013, p. 7, quoted at S2223-48). |
+| F2223-112 | design rule | Traps are allowed in escape rooms but "should not take up too much of the players' time; otherwise, a player who spent a long time on a trap or a red herring can come away … truly disheartened" (S2223-48). |
+| F2223-113 | design admission | "The problem with a-ha moments is that they create a frustrating situation for someone who can't come up with the a-ha. They are also very difficult to playtest, as they insert an element that can take a few seconds or can stump a team to the point of needing a clue" (S2223-48). |
+| F2223-114 | design rule | Elumir's rule 3, "A Puzzle Should Have One Answer", is illustrated by a puzzle resolving to EFHLS where SHELF and FLESH were both live readings and the wrong one sent players at a secret door (S2223-49). |
+| F2223-115 | design rule | Elumir's rule 4: "When the players solve a puzzle, they should be confident they have the correct answer without entering it into a device to validate the answer" — a self-validating answer (S2223-49). |
+| F2223-116 | design rule | The same code: "Clue everything. … Eradicate any unknown in your puzzle by giving proper clues"; "I am not there to trick people. I am not there to mislead them. I do not put in roadblocks to ensure a humbling defeat" (S2223-49, rules 1–2). |
+| F2223-117 | design practice | "When you or a playtester finds an alternate solution to a puzzle, you may end up editing the puzzle to disallow it, but also consider making a second puzzle where that alternate solution is actually forced" (S2223-50). |
+| F2223-118 | design rule | Elumir's rule 6: "Some puzzles get critiqued for being 'too much in the designer's mind'. You can minimize that by having your correlations make sense. Or at least clue the correlation"; his counter-example is a "do-random-action-on-object" puzzle (S2223-49). |
+| F2223-119 | design rule | Elumir's rule 11: "It is important to be consistent in your puzzles so the player will learn to trust you. If you constantly mislead them, they will not trust any puzzle you have in the room" (S2223-49). |
+| F2223-120 | design observation | The same rule praises *The Witness* for setting "up its rules and elegantly guid[ing] the player through the game using non-verbal communication only" (S2223-49, rule 11). |
 
 ## Ideas
 
