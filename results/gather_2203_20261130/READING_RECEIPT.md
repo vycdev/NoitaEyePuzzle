@@ -111,3 +111,5 @@ Correction at 01:35 UTC: the Lee et al. 1997 paper and its §§2–6 were alread
 - 02:02:39–02:03:10: *Unicode* 1896 reprint pp. 91–94, including explicit book-name indicator and a phrase referring fuller details to writing; images rendered before this interval.
 - 02:03:38–02:03:48: *Unicode* 1896 reprint p. 95, visit cross-references and waiting/weather phrase variants; already covered by F2203-68 and earlier entries. No new item.
 - 02:04:00–02:04:10: *Unicode* 1896 reprint p. 96, waiting, writing and cross-reference phrases; overlapping vocabulary and no new finding.
+- 02:07:23-02:08:48: Lieber code 1915 copy, notice, copyright leaf and printed p. 1 example; at least three seconds of image rendering and navigation excluded, at most 82 seconds. An earlier 1903-facing notice is preserved in the 1915 copy; its forecast is not described as contemporary to 1915. Download and extraction excluded.
+- 02:09:35-02:09:46: Lieber 1915 copy, p. 5, printed alternative terms example cited in the notice; strengthens F2203-88, no separate item. Image rendered beforehand.
