@@ -32,6 +32,7 @@ museum copies so that any mark on a sheet can be assigned to the right hand.
 | 9 | The museum kept the show as a loanable package, and said so. | **SIGNAL-grade fact**: the museum's thank-you letter to contributors says "the materials are available for other museums too" and names a loan contact; it also says the seven timelines came from an events list fed by a 2021 community survey. | 1 letter / 0 dated page |
 | 10 | The 2023 annual report's Kouvola Noita line is a multi-year compression. | **CONFLICT, not resolved**: p. 24 opens "Vuonna 2023 seuraavat pelimuseon näyttelyt kiersivät Suomea" and names Noita under Kouvola, while the 2023 Capital of Game Art programme lists only P.O.L.L.E.N; the earlier compression reading is withdrawn. | 1 report line / 0 dated 2023 Kouvola record |
 | 11 | A page beyond 2218's fourteen sits in any other image body. | **NOTHING**: the letter is a printed thank-you sheet with stickers; the Aalto record and the 2021 press item inventory two playable builds and no paper. | 3 bodies / 0 new pages |
+| 12 | The museum wrote the labels; the makers had no hand in the display. | **SIGNAL-grade fact, corrected**: the city's own release of 2021-08-31 says the exhibition was made "yhdessä" by the museum, Kultima, project researcher Riina Ojanen and all three Nolla developers, so the labels and the choice of sheets were a co-production; the maker press kit adds no history text and no note image. | 1 release / 6 named authors / 0 dated page |
 
 <!-- End step 2227 -->
 
