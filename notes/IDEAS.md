@@ -12,7 +12,7 @@ The later report corrects F2202-24: the underlying western sighting was already 
 
 <!-- Folded step2203 latest checkpoint -->
 
-Step 2203 now reports 35 sources, 90 information items and no ideas; the increment since the earlier 30/81/0 checkpoint is 5/9/0. Its required reading time remains incomplete. [Report](gather/GATHER_2203.md)
+Step 2203 now reports 36 sources, 102 information items and no ideas; the increment since the earlier 35/90/0 checkpoint is 1/12/0. Its required reading time remains incomplete. [Report](gather/GATHER_2203.md)
 
 <!-- End folded step2203 latest checkpoint -->
 
@@ -153,15 +153,21 @@ No new Tier 1 idea is proposed: the documentary leads do not yet give a distinct
 
 ## Daily summary on December 1, 2026 UTC for step 2204
 
-A museum photograph shows the handwritten LORE sheet in its exhibition frame.
-Its label calls it a list of secrets from 2019 and credits the donation to Petri Purho and Nolla Games.
-A separate museum label describes a hidden credits list for people who found game data and contacted the team.
-The labels do not identify the LORE sheet’s writer or say which listed ideas became Eye Messages.
-No readable Eye text appeared.
+A sharper museum photograph makes the LORE sheet's label fully readable: a 2019 list of ideas for the game's secrets and backstory, of which not all were implemented, one of several such lists.
+The curator's own accounts say the framed notes were arranged around seven 80×200 cm timelines, and that a bilingual roll-up version was later lent to other venues, which is what the Kouvola and Vantaa showings should contain.
+The photographed pages can now be named: a 2017 logo and advertising sheet, a 2017 post-trailer design note, a January 2018 playtest report, a 2015–2017 pathfinding note, a 2018 envelope to-do list, a 2015 space-version concept set, a numbered 2019 devlog printout and the sketchbook portal spread used as figure 2.
+The museum's own 2021 and 2023 reports record the Tampere, Kouvola and Vantaa showings without listing any sheet, and its study says the developers did not want to discuss design history while secrets remained unfound.
+No readable Eye text appeared, and the LORE sheet's writer and its relation to the Eye panels remain unknown.
 
 | Step / tier | Hypothesis or approach | Future check | Result |
 | --- | --- | --- | --- |
-| 2204 / 1 | Gather photographed Noita design pages and their display context. | Continue image, museum and maker-source reading without cipher tests. | **WORKING CHECKPOINT.** [Report](gather/GATHER_2204.md); the timed reading and named continuations are incomplete. |
+| 2204 / 1 | Read the museum, venue and curator records of the photographed design pages; no cipher test. | Continue only with newly found public images or captions. | **COMPLETED READING RUN.** 51 sources, 89 facts, no ideas; [report](gather/GATHER_2204.md). |
+| 2204 / 1 | Compare the April 2022 annual report, the 2023 annual report and the 2023 Kouvola programme for a touring route. | Check a museum loan inventory if one ever becomes public. | NOTHING: the reports place the show in Kouvola and Vantaa but the 2023 programme lists P.O.L.L.E.N, not Noita; no inventory or photo. [F2204-59–62](gather/GATHER_2204.md#information). |
+| 2204 / 1 | Inspect the Vantaa library calendar for the November 2023 tour. | Render the page body or find a venue notice. | UNCLEAR: structured data names Tikkurila library, 6–19.11.2023; the indexed text also names Myyrmäki and Mosaiikki with overlapping dates. [F2204-60–61](gather/GATHER_2204.md#information). |
+| 2204 / 1 | Look for a higher-resolution reproduction of the LORE sheet and its label. | None; object remains undated beyond the label. | NOTHING new about the writer, but the label is now fully legible and says "secrets and backstory", several lists, not all implemented. [F2204-70–71](gather/GATHER_2204.md#information). |
+| 2204 / 1 | Identify the other framed sheets from the album at full resolution. | Reuse the object names when a museum catalogue appears. | 2017 logo/advertising sheet, 2017 design note, 2018 playtest report, pathfinding note, 2018 envelope list, 2015 space art, 2019 devlog printout. [F2204-72–77](gather/GATHER_2204.md#information). |
+| 2204 / 1 | Test whether the touring display could carry the framed originals. | Ask the museum only if the owner authorises contact (currently ruled out). | NOTHING: the curator says the mobile version uses roll-ups; whether originals travelled is unstated. [F2204-58](gather/GATHER_2204.md#information). |
+| 2204 / 1 | Check the museum's research account for how dates were assigned to notes. | None; needs a dated catalogue record. | Artifact dates overruled memory in places, and developers pointed to GitHub notes; the researchers lacked GitHub access. [F2204-78–80](gather/GATHER_2204.md#information). |
 
 <!-- End step 2204 daily entry -->
 
