@@ -18,6 +18,12 @@ Lane 1, Tier 1 gathering, read 2026-12-01 UTC. **Checkpoint, incomplete:** the 1
 | S2204-4 | Finnish Museum of Games, [mini-documentary](https://www.youtube.com/watch?v=WFKgUGQiuM8), published 2021-11-09: public description plus visual samples every 15 seconds across 0:00–13:45, with its burned-in English subtitles. These samples are not a full transcript or exhaustive image inventory. |
 | S2204-5 | [November 15, 2021 Noita-day programme announcement](https://www.v2.fi/uutiset/pelit/35068/Suomen-pelimuseossa-sunnuntaina-Noita-paiva--luvassa-mm-pelintekijoita-pelimusiiikkia-ja-pikapelausta/), full event programme. It is a press locator, not evidence that every announced participant attended. |
 
+| S2204-6 | City of Tampere museums, [2022 annual report](https://www.vapriikki.fi/uploads/sites/81/2024/09/a0cf3bf5-toimintakertomus_2022.pdf#page=19), printed p. 19, Finnish Museum of Games touring-exhibition paragraph. |
+
+| S2204-7 | Almost Human, [*Legend of Grimrock 2* manual](https://web.archive.org/web/20151014021755/http://grimrock.net/extras/Legend%20of%20Grimrock%202%20Manual.pdf), captured 2015-10-14; printed pp. 6 and 13–14, and sampled pp. 3–5, 7–12 and 15–21 from the locally preserved 2197 copy. |
+
+| S2204-8 | AssemblyTV, [*ARTtech: Designing a modern retro dungeon crawler*](https://www.youtube.com/watch?v=0GBQFnsYO0g&t=1680s), uploaded 2015-07-31; original video sampled at 30-second intervals 28:00–35:30. Automatic captions around 28:22–29:51 and 35:24–35:58 are unverified locators only. |
+
 ## Information
 
 | ID | Source, read 2026-12-01, exact short excerpt | Relevance and limit |
@@ -27,6 +33,13 @@ Lane 1, Tier 1 gathering, read 2026-12-01 UTC. **Checkpoint, incomplete:** the 1
 | F2204-3 | S2204-2, diagram labels: “SYDÄN”, “SHOPPE”, “WORKSHOP” and “LAAVAA”. | Two landscape cross-sections show a heart, shop and workshop; the lower design places lava to the left. The upper-left label is not certain enough to transcribe. The wiki's social link is provenance as reported by the uploader, not proof this sheet was donated or displayed. |
 | F2204-4 | S2204-4, description: “Arvi Teikarin, Olli Harjolan ja Petri Purhon”. | The official description identifies the three participants in the separate mini-documentary. The 15-second visual sample showed interviews and gameplay, not an identified manuscript page; this is not proof no page occurs between samples. |
 | F2204-5 | S2204-5, programme: “Klo 13-15 Haastattelu”. | The announcement planned a November 21 interview with Kultima and four developers. The official later recording's description names three interviewees, so the planned roster must not be used as evidence of Purho's attendance. |
+
+| F2204-6 | S2204-6, printed p. 19: “Esillä olivat Noita-, Kakku on vale ja Memory Limits-näyttelyt”. | The museum itself says Noita was among its exhibitions shown at the 2022 Kouvola game event. This independently supports the 2022 programme in [2180](GATHER_2180.md); it gives neither exact dates nor an inventory of displayed pages. |
+
+| F2204-7 | S2204-7, p. 6: “mapping and taking notes”. | The manual says its optional old-school mode turns off automatic mapping and supplies printable grid paper for players. This is a separate game's player aid, not evidence that a Noita note or Eye drawing had the same use. |
+| F2204-8 | S2204-7, pp. 13–14: “a combination of runes” and “four elements ... corners”. | Its rune-based magic assigns concepts to a nine-position pattern and says in-game scrolls can describe combinations; the player can also discover some by experimentation. It does not describe Eye symbols, and does not establish who designed this feature. |
+
+| F2204-9 | S2204-8, slide at 28:00: “81 unique puzzles!” | The visual slide shows a numbered line puzzle, an arrow and a game-scene image. Its claim concerns Grimrock design in the 2015 presentation; the slide does not identify a Noita puzzle, and the sampled images do not verify the surrounding speech. |
 
 ## Ideas
 
@@ -42,4 +55,4 @@ The 2022 Kouvola programme, 2023 city report and 2023 Myyrmäki listing were alr
 
 ## Found, not read
 
-The linked original Kultima social post, full 175-image album, full video speech and unsampled frames, Myyrmäki event, potential Finna object records, curator publication lists, and the named continuation sources remain to be read. The separate [official creator interview](https://www.youtube.com/watch?v=-g7ecK9L7_c) and its event locator are registered in [developer statements](../DEV_STATEMENTS.md). The two named stashes of accepted 2197 continuation were preserved as additions to [2197](GATHER_2197.md) and its receipt; this does not retroactively meet its reading minimum.
+The linked original Kultima social post, full 175-image album, full video speech and unsampled frames, original Tiihonen speech around 28:22–29:51 and 35:24–35:58, Myyrmäki event, potential Finna object records, curator publication lists, and the rest of the Grimrock II manual and named continuation sources remain to be read. The separate [official creator interview](https://www.youtube.com/watch?v=-g7ecK9L7_c) and its event locator are registered in [developer statements](../DEV_STATEMENTS.md). The two named stashes of accepted 2197 continuation were preserved as additions to [2197](GATHER_2197.md) and its receipt; this does not retroactively meet its reading minimum.
