@@ -16,3 +16,6 @@ Start 2026-11-30 23:56:03 UTC; 180-minute wall deadline 2026-12-01 02:56:03 UTC.
 - 00:05:20–00:05:47: Everybody’s Pocket Code, 1911 instructions pp. viii–ix and specimen no. 2 pp. xix–xx. The index supplies names and a half-word lookup, while transport charging treats plain words and unpaired halves separately.
 - 00:06:34–00:06:46: 1918 Bentley terminational-order worked second example, PDF p. 321, verified from printed page; exact search and image rendering excluded.
 - 00:07:45–00:08:07: 1945 Bentley pp. 777–779, mutilation instructions and EDANO worked example, OCR text. PDF search and tooling excluded.
+- 00:09:10–00:09:38 and 00:10:05–00:10:22: ABC fifth edition 1901 preface, cipher example and market table p. 443; checked printed table after locating an Internet Archive copy. Download, rendering and intervening searches excluded.
+- 00:10:44–00:10:59: Friedman 1927 American report, pp. 20, 61–62, on two-letter separation and the proposed removal of pronounceability; this is advocacy, not the enacted Madrid rule.
+- 00:11:40–00:11:54: 1945 Bentley printed p. 1, including the star on `aabec` and dagger on the interleaved numeric entry; extraction and rendering excluded.
