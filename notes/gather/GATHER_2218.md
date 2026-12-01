@@ -309,6 +309,8 @@ shipped game calls its encrypted save files, so the sheet's first line names a r
 `kuvakirjoitus` appears nowhere in the game's public vocabulary — and nothing was tested, fitted or
 decoded, with no readable Eye text appearing.
 
+*Table count check (step 2222, 2026-12-01): the tables above hold **17 source rows, 67 fact rows and 5 idea rows** (S2218-1..17, F2218-1..67, I2218-1..5), against the final message's 12/55/3; the five-line summary sits inside the information table, after F2218-67 rather than after it. Nothing in the tables was changed.*
+
 ## Continuation, second sitting
 
 The earlier sitting exhausted the album and the paper's figures but left three of stage 1's bodies only

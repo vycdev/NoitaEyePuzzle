@@ -24,6 +24,16 @@ Twenty-one untested ideas from the gathering notes, ranked by a judgment of plau
 20. [I2166-1](gather/GATHER_2166.md#ideas) A common comma-free pair dictionary forbids aligned tails followed by aligned heads. The fixed framing gives a precise held-out comparison, conditional on that dictionary premise. About 45–60 minutes plus under one CPU minute.
 21. [I2214-3](gather/GATHER_2214.md#ideas) Indicator-slot census. If a short per-message key indicator sits at a fixed place, a few labels recur at one offset across the nine bodies and deleting that slot aligns the rest better; offsets 0–4 and lengths 1–3 give a small menu against matched controls. About 2 hours. The only step-2214 row that is a glyph check; the other eight are length arithmetic, unicity bookkeeping, a scorer damage profile or a documentary dispute census, and are not ranked here.
 
+## Addendum after step 2218 (December 1, 2026)
+
+Five documentary proposals from the 2218 note, none a glyph check and none ranked into the twenty:
+
+- [I2218-1](gather/GATHER_2218.md#ideas) Shipped-term versus coinage classification of every Finnish compound on the LORE sheet against the wiki's public vocabulary. About 1 hour.
+- [I2218-2](gather/GATHER_2218.md#ideas) Survey-contamination check: date each secret-bearing timeline entry against a maker channel that predates the 2021 survey. About 2 hours.
+- [I2218-3](gather/GATHER_2218.md#ideas) Icon-vocabulary census of the pre-Noita builds' eye tool icon and Noita's icon assets. About 2 hours.
+- [I2218-4](gather/GATHER_2218.md#ideas) Headword check: tabulate the first written element of each of the fourteen bodies to separate headed lists from plain notes. About 1 hour.
+- [I2218-5](gather/GATHER_2218.md#ideas) Category reconciliation of the fourteen photographed bodies against 81 loose pages, 146 sketchbook pages and envelopes. About 1.5 hours.
+
 ## Addendum after step 2216 (December 1, 2026)
 
 Two documentary proposals from the 2216 note, neither a glyph check, so both sit outside the ranking:
