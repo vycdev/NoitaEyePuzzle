@@ -1,6 +1,6 @@
 {
  "step": 2234,
- "note": "bodies fetched 2026-12-01 for GATHER_2234; hashes of the exact bytes read Third sitting (2026-12-01 22:39 UTC onward) re-fetched SP 800-90B for its section 5 and added Phipson-Smyth and Ioannidis; the two refused routes are recorded in the reading log, not here. Fourth sitting (22:53-23:00 UTC) added S2234-45; refusals in that sitting: apps.dtic.mil ADA111014 HTTP 403 at 22:54:40, two guessed NCSS chapter URLs HTTP 404 at 22:56:00, Benjamini-Yekutieli author host HTTP 404 at 22:57, Benjamini-Hochberg 1995 author-hosted PDF fetched (1,358,125 bytes) but a 13-page image scan with zero extractable characters at 22:58, so it is not credited.",
+ "note": "bodies fetched 2026-12-01 for GATHER_2234; hashes of the exact bytes read Third sitting (2026-12-01 22:39 UTC onward) re-fetched SP 800-90B for its section 5 and added Phipson-Smyth and Ioannidis; the two refused routes are recorded in the reading log, not here. Fourth sitting (22:53-23:00 UTC) added S2234-45; refusals in that sitting: apps.dtic.mil ADA111014 HTTP 403 at 22:54:40, two guessed NCSS chapter URLs HTTP 404 at 22:56:00, Benjamini-Yekutieli author host HTTP 404 at 22:57, Benjamini-Hochberg 1995 author-hosted PDF fetched (1,358,125 bytes) but a 13-page image scan with zero extractable characters at 22:58, so it is not credited. Fifth sitting (2026-12-01 23:00-23:14 UTC) added S2234-46 (Diakonikolas-Kane FOCS 2016 via the arXiv PDF endpoint; 311,270 bytes) and S2234-47 (Stan Reference Manual, effective-sample-size section; 79,615 bytes). A same-day fetch of the Wikipedia Design-effect page (706,320 bytes) was used only to confirm that the merged \"effective sample size\" section now states n_eff = n/Deff and no autocorrelation formula, so it earned no item and is not listed as a source; its hash is in the reading log.",
  "sources": [
   {
    "id": "S2234-1 nist80022r1a.pdf",
@@ -377,6 +377,38 @@
    "bytes": 2200943,
    "sha256": "8cb628a6765e35ea3a336e3311e983b0967cb81e3afb3f2e846ac2075514511d",
    "note": "Kroonenberg & Verbeek 2018, The Tale of Cochran's Rule; open-access mirror of the T&F article (the tandfonline DOI page served a Cloudflare challenge to the first sitting at 21:26:48 UTC). Text layer: 43,528 characters over 10 pages."
+  },
+  {
+   "id": "S2234-46 dk2016.pdf",
+   "file": "dk2016.pdf",
+   "url": "https://arxiv.org/pdf/1601.05557",
+   "fetched_utc": "2026-12-01T23:02:00Z",
+   "bytes": 311270,
+   "sha256": "ff1697521042f6d03611c183b4f21799ca67e80db6f242df7f82eff421a1c165"
+  },
+  {
+   "id": "S2234-47 stan_analysis.html",
+   "file": "stan.html",
+   "url": "https://mc-stan.org/docs/reference-manual/analysis.html",
+   "fetched_utc": "2026-12-01T23:07:00Z",
+   "bytes": 79615,
+   "sha256": "9c4c84c1dcb1e9a8cb57d5c7ee5ff26ccf01b119f0bb8436aa8a52153458c3c0"
+  },
+  {
+   "id": "S2234-48 influentialpoints_runs.html",
+   "file": "runs.html",
+   "url": "https://influentialpoints.com/Training/Runs_tests_use_and_misuse.htm",
+   "fetched_utc": "2026-12-01T23:10:00Z",
+   "bytes": 15028,
+   "sha256": "7ddadccee66d3dc90a7f7645b3fe4e677ce67e834d73c5b85dc34cb01bd9612b"
+  },
+  {
+   "id": "S2234-49 winners_curse.html",
+   "file": "winners.html",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2706290",
+   "fetched_utc": "2026-12-01T23:10:00Z",
+   "bytes": 201601,
+   "sha256": "c8b7c1087a5d64f30351143829ed976c85bce8e3ec1114f13e27ea91d1aea77e"
   }
  ]
 }

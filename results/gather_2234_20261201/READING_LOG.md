@@ -429,3 +429,70 @@ Correction, 23:00 UTC: the commit subject for this sitting reads "Cohen's 1954 r
 is **Cochran**, and the note, the source row and the information rows all say so. The subject is not
 rewritten because the commit is already on the shared main (a rebase had moved it to 8cf4f95d0) and
 another lane may have fetched it; this line is the correction of record.
+
+## Fifth sitting, 2026-12-01 (continuation 4)
+
+Clock: `date -u` at session start **23:00:31 UTC**; 2230 state checked first (`git status --short`
+empty, `git log -3` read) and left untouched, as stage 0 requires. No 2230 file was read, edited,
+staged or committed in this sitting.
+
+Fetches, in order (bodies under the ignored `generated/gather_2234_s5/`):
+
+- 23:01 — `https://en.wikipedia.org/wiki/Effective_sample_size` (706,320 bytes HTML). The URL
+  redirects to *Design effect*; the merged section states only n_eff = n/Deff (Kish) and a
+  cluster-sampling Deff, with **no** autocorrelation-sum formula. Used only to establish that this
+  route does not state the formula sought; **no source credit**, not listed in SOURCES.json.
+- 23:02 — `https://arxiv.org/pdf/1601.05557` (311,270 bytes PDF, 28 pp) → **S2234-46**
+  (Diakonikolas & Kane, FOCS 2016). Text layer extracted with pypdf 6.21.4 (86,998 characters).
+  Note: `export.arxiv.org` had returned 403 on 2026-12-01 at 22:26; the `arxiv.org/pdf/` endpoint
+  answered normally, which is why this follow-up could be closed.
+- 23:07 — `https://mc-stan.org/docs/reference-manual/analysis.html` (79,615 bytes HTML, 24,644
+  extracted characters) → **S2234-47** (effective sample size, N_eff = N/(1 + 2Σρ_t)).
+- 23:10 — `https://influentialpoints.com/Training/Runs_tests_use_and_misuse.htm` (15,028 bytes
+  HTML, 5,194 extracted characters) → **S2234-48** (runs-family misuse, the n = 12 example, the
+  run-lengths-of-two blind spot).
+- 23:10 — `https://pmc.ncbi.nlm.nih.gov/articles/PMC2706290` (201,601 bytes HTML, 43,761 extracted
+  characters) → **S2234-49** (winner's curse: the 60% proportional bias at power .05 and α = 10^-6,
+  the 103% worked case, and the 80%-designed replication that realises 30% power).
+
+Refusals in this sitting: none new beyond the two carried in the note's "Found, not read"
+(Benjamini & Hochberg 1995 image scan at 22:58 on 2026-12-01; Cochran 1954 at JSTOR, 21:26 on
+2026-12-01). The ACM AsiaPKC '16 body still has no identified open copy and was not searched again,
+because no exact DOI is known and a search listing earns no credit.
+
+Verification: **16/16** new quote checks pass (4 for S2234-46, 3 for S2234-47, 4 for S2234-48,
+5 for S2234-49) under the same normaliser; QUOTE_CHECK.json now carries 165 rows, 158 marked found.
+
+Stage checkpoints: stage 0 done at 23:00; stage 6 (lane-2 leftovers) closed at 23:02 with S2234-46;
+the "most promising references met so far" tier yielded S2234-47 (the note's own effective-sample
+caveat) at 23:07 and S2234-48 (the runs blind spot) at 23:10; note edits, counts, quote check,
+artefacts and commit follow.
+
+Clock, whole step: start 21:24:56 UTC 2026-12-01. First sitting to 22:22:14; second 22:22:38–22:38;
+third 22:39–22:53; fourth 22:53:58–23:00; **fifth from 23:00:31**. Every fetch of the fifth sitting
+was complete by **23:12**, and the remaining minutes went to the note rows, the counts, the quote
+check, the receipts, the staged artifact budget and the commit. The 110-minute wall marker is
+**23:14:56**; this sitting's source reading ends two or three minutes before it, and the honest
+statement of measured *source reading* for the whole step is about 100–105 minutes against the
+task's 120-minute floor. The shortfall is stated rather than padded with re-reads or with items that
+add nothing.
+
+Additional read at 23:11, no credit: `https://www.itl.nist.gov/div898/handbook/eda/section3/eda35d.htm`
+(NIST/SEMATECH e-Handbook, runs test, 11,897 bytes HTML, 4,041 extracted characters). It states the
+procedure and a worked example with a critical value but no power statement, no input-length floor
+and no caveat not already in F2234-1/2/4/44, so it earns no source row and no item; it is recorded
+here so that the route is not opened again.
+
+No-credit read at 23:12: `https://en.wikipedia.org/wiki/Smirnov_word` (52,300 bytes HTML), consulted
+for a citable statement that the number of length-n words over k letters with no equal adjacent pair
+is k(k−1)^{n−1}, i.e. the null probability already used as arithmetic in judgement bullet 1. The
+extracted text carried no such sentence (the article is written through generating functions), so no
+source row and no item; the arithmetic in the note is therefore labelled arithmetic on the flat-iid
+null of F2234-1, not attributed to a body.
+
+Dated negative, search at 23:13: a public search for a *power* study of the k-category single-sample
+runs test returned only procedure pages (NCSS's asymptotic k-category extension, tutorial and
+calculator pages, and the binary rule of thumb that the normal approximation needs both counts above
+10). No published power curve for the k-category test was found, which supports the note's statement
+that the runs-test power treatment it has (F2234-31, n = 100 and 6,724) is binary and therefore an
+analogue only. Recorded as a negative for that route, not as an exclusion.
