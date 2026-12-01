@@ -13,7 +13,7 @@
 2026-12-01T13:20Z medium-model recheck of the two load-bearing quotes (1:22:25-1:23:20 and 1:02:20-1:03:10); both resolved, and one added a limitation (he sometimes had to tell the others afterwards)
 2026-12-01T13:24Z window 36:00-40:00 added; 2026-12-01T13:35Z last three windows (30:30-33:00, 1:31-1:32:30, 1:35-1:39:30) complete
 2026-12-01T13:40Z read *A Brief Guide to the Celestial Ruby* in full (6045 words) and the Turba Philosophorum transcription (51205 words) for writing-system vocabulary
-2026-12-01T14:2xZ closeout: note, receipts, ledger and shortlist written; checks run; commit and push
+2026-12-01T13:47Z closeout: note, receipts, ledger and shortlist written; checks run; commit and push. Sitting length 90 minutes, below the 120-minute reading floor; stated in the note.
 
 ## Retained and deleted scratch
 
