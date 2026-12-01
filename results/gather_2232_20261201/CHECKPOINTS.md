@@ -131,3 +131,6 @@ while the 2025 build is "Version 24", so F2232-16's "version ladder" reading is 
 monotonic run is 12 → 24 from March 2023. No maker speech, no new build date. Reading about 3 minutes. Scratch
 `generated/c6/` (about 0.6 MB) deleted after the rows were copied out. No test, measurement or fit was run; no glyph
 was read.
+Then 22:37:13–22:37:32: the four other *Into the Depths* episode pages (parts 1, 2, 4, 5) fetched for a transcript check —
+all 200, 38–40 KB, one MP3 embed each, no "transcript" string on any. Extends F2232-56 to the whole series. Scratch
+`generated/c7/` deleted immediately after (four pages, about 155 KB).

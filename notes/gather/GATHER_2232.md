@@ -771,3 +771,9 @@ attached.
 
 **Scratch.** `results/gather_2232_20261201/generated/c6/` (the index page, the 1.0 post and the twelve post pages, about
 0.6 MB) was **deleted** after the rows above were written; nothing else was created.
+
+**One completion, no new item.** The four podcast episode pages other than Part 3 were fetched for a transcript check
+(`eggplant.show/into-the-depths-noita-part-1`, `-2`, `-4` and `-5`, all HTTP 200 on 2026-12-01 22:37 UTC, 38–40 KB each):
+each embeds one audio file and **none of the four carries the word "transcript"**. Together with Part 3 (S2232-60) that
+makes the audio-only negative cover **all five parts**, so F2232-56 can be read as a series-level finding rather than a
+single-page one. It is recorded as an extension of F2232-56 and not counted as a new information item.
