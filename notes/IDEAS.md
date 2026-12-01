@@ -1,3 +1,23 @@
+<!-- Folded step2202 additional published rows -->
+
+Step 2202 adds [F2202-21–22](gather/GATHER_2202.md#information): the archived 2022 West collection does not identify a player, and a later reference to an existing recording is not a new sighting. These are gathering records, with no new test or idea.
+
+<!-- End folded step2202 additional published rows -->
+
+<!-- Folded pending step2202_IDEAS_ROWS.md further continuation -->
+
+# Step 2202 pending continuation — incomplete checkpoint
+
+The first Eye wiki article explicitly credited FuryForged’s video description, and a later rewrite retained the table while dropping that sentence. A 2021 archived crop preserves a derivative of the wiki’s West collection, whose photographer remains unknown.
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| F2202-16 precision | Gathering; no test | The linked video’s uploader name, Floeka Muhka, is as currently displayed in 2026; the 2020 upload timestamp does not itself establish the channel’s historical display name or a connection to flankzij. [Report](gather/GATHER_2202.md#information) |
+| F2202-19 | Gathering; no test | The initial April 4, 2021 Eye wiki explicitly attributes its information and coordinate table to FuryForged's March video description. An April 2022 rewrite retains the table and video in separate sections but drops the explicit source sentence. The gallery files have empty descriptions, so the text citation does not identify their photographers. [Report](gather/GATHER_2202.md#information) |
+| F2202-20 | Gathering; no test | A July 26, 2021 Wayback copy preserves a 500 × 500 crop URL of the April 2021 wiki West collection; container metadata attributes processing to ImageMagick, not a player. It is a derivative route, not another sighting. [Report](gather/GATHER_2202.md#information) |
+
+<!-- End folded pending step2202_IDEAS_ROWS.md further continuation -->
+
 <!-- Folded pending step2202_IDEAS_ROWS.md continuation -->
 
 # Step 2202 pending continuation — incomplete checkpoint
@@ -90,10 +110,10 @@ No new Tier 1 idea is proposed: the documentary leads do not yet give a distinct
 
 ## Daily summary on December 1, 2026 UTC for step 2204
 
-A museum photograph shows a sheet of early logo designs alongside its original label.
-The label names the sketch artist and donor and dates the design to 2017.
-A separate notebook image shows two possible layouts for a workshop area.
-The records checked do not establish which pages traveled in the later exhibitions.
+A museum photograph shows the handwritten LORE sheet in its exhibition frame.
+Its label calls it a list of secrets from 2019 and credits the donation to Petri Purho and Nolla Games.
+A separate museum label describes a hidden credits list for people who found game data and contacted the team.
+The labels do not identify the LORE sheet’s writer or say which listed ideas became Eye Messages.
 No readable Eye text appeared.
 
 | Step / tier | Hypothesis or approach | Future check | Result |
