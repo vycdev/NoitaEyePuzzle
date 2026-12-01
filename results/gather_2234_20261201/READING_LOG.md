@@ -377,3 +377,50 @@ that refused are logged with times, and lane 2's leftover list was exhausted in 
 the last quarter-hour went to the quote check (14/14), the artefacts and the commit.
 
 Closing: no eye statistic, fit, test or render was performed at any point in any sitting.
+
+## Fourth sitting — 2026-12-01 22:53:58 to 23:00 UTC (continuation 3)
+
+Clock: first command `date -u` at 22:53:58 UTC. `git status --porcelain` clean and `git log -1`
+at 4dc3ae747 (2026-12-02 00:53:30 +0200), so no 2230 or 2234 files were in flight in this clone;
+nothing of another task's was touched. The committed note was re-read first (191 + 331 lines).
+
+Bodies:
+- Kroonenberg & Verbeek 2018 (S2234-45), T&F article mirrored on an open-access aggregator, PDF
+  2,200,943 bytes fetched 22:54:58 UTC, 10 pages, text layer 43,528 chars (pypdf 6.21.4; fontTools
+  absent so a few CFF fonts warn, extraction complete). Read §3 (Cochran's rule quoted verbatim with
+  page cites, the 1952 definition of "allowable", the "Cochran table" restatement, the 2×2
+  prescription, Hays' washed-down form), §4.1–4.2 (the 1.3-million-table evaluation, the 2×3
+  failures, the 2×2 minimum-expectation requirement) and §5 (the recommendations). Supplies
+  F2234-40 and F2234-41.
+
+Refusals and dead ends (dated):
+- 22:54:40 — `apps.dtic.mil/sti/tr/pdf/ADA111014.pdf` (a 1981 report quoting Cochran 1954's
+  recommendations) returned HTTP 403, 1,484 bytes of HTML. Not read.
+- 22:56:00 — two guessed NCSS chapter URLs (`Chi-Square_Goodness-of-Fit.pdf` and
+  `Chi-Square_Goodness_of_Fit.pdf`, plus a PASS variant) each returned HTTP 404 with 146 bytes.
+  No additional power chapter was obtained from that host.
+- 22:57 — `math.tau.ac.il/~ybenja/MyPapers/benjamini_yekutieli_1995.pdf` returned HTTP 404 (327
+  bytes of HTML), so the primary statement of the α(1 + 1/2 + … + 1/m) bound remains unread and the
+  bound is still credited through S2234-15's summary.
+- 22:58 — `math.tau.ac.il/~ybenja/MyPapers/benjamini_hochberg1995.pdf` fetched (HTTP 200,
+  1,358,125 bytes) but is a 13-page **image scan**: pypdf extracted 0 characters, and no OCR was run
+  (none installed, and OCR of 13 pages is outside this sitting's time). Recorded under "Found, not
+  read"; the BH procedure therefore remains credited through S2234-16/S2234-23/S2234-15, as the
+  first sitting already stated.
+
+Verification: fifteen new quote checks for S2234-45, all passing on the extracted text with a
+whitespace-insensitive normaliser (the extraction concatenates words at hyphen and line breaks, so
+the check strips all non-alphanumerics). QUOTE_CHECK.json now carries 149 rows, 142 marked found,
+with `fourth_sitting_final: 15/15`; the seven unmatched rows are the first sitting's documented
+normalisation artifacts.
+
+Clock, whole step: start 21:24:56 UTC; first sitting to its commit 22:22:14 (58 min); second
+22:22:38–22:38 (15 min); third 22:39–22:53 (14 min by the commit clock); fourth 22:53:58–23:00
+(6 min). Measured reading-and-note total ≈ 93 minutes, so the 110-minute wall marker (23:14:56) is
+missed by about 15 minutes and the task's 120-minute reading floor by about 27. The shortfall is
+stated rather than padded: every route the task named has now been attempted (the one still
+unobtained body is Cochran 1954 itself, whose rule is now quoted verbatim from a body that cites it
+by page), lane 2's leftover list is exhausted, and the last minutes went to the quote check, the
+artefacts and the commit.
+
+Closing: no eye statistic, fit, test or render was performed in any sitting.
