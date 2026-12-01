@@ -8,7 +8,7 @@ Five-line summary.
 4. The unpublished-seeming question "were the eyes ever finished?" is argued almost entirely in Discord by contrast with the cauldron, and it rests on recollection of developer wording rather than on any statement about the eyes.
 5. No readable Eye text appeared, nothing was measured or tested, and every proposed follow-up is left for a later step.
 
-Read window: start 2026-12-01 11:15:10 UTC; reading and closeout inside the 180-minute limit, with at least 120 minutes of reading (see Checkpoints).
+Read window: start 2026-12-01 11:15:10 UTC. The exact reading time and its shortfall against the requested 120 minutes are recorded under Checkpoints.
 
 ## Sources
 
@@ -62,7 +62,7 @@ Each row is one distinct body whose text was actually read, including negative r
 | S2208-44 | [All Noita normal map discrepancies](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/all-noita-normal-map-discrepancies-1391631664362426378.md), read 2026-12-01 | The 2025-07-07 note on `hills2` and its terrain eye sprites, plus Lymm's corrections to a newcomer's map list. |
 | S2208-45 | [Luminosity Line (3, 20, -33)](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/luminosity-line-3-20--33-1418295999943938301.md), read 2026-12-01 | The 2025-09-18 claim that a designed Epilogue 2 hint yields a line intersecting a coordinate in `orb_plan.txt`, explicitly not a solution. |
 | S2208-46 | Noita Wiki, [Release Notes](https://noita.wiki.gg/wiki/Release_Notes), 1.0 section, read 2026-12-01 | The 1.0 entry's exact wording and the absence of any eye-message line across the whole changelog page. |
-| S2208-57 | [つぶログ, "ゲーム史上最大の未解決事件は？2026年も残る5つの謎を検証"](https://uniquerui.com/tblog/game-unsolved-mysteries/), dated 2026-10-10, read 2026-12-01 | A Japanese five-item inventory of unsolved game mysteries, its Noita section, the August 2026 "42" claim and its caution about sourcing. The page was previously noted as a locator in S2162-7; this pass reads the Noita section. |
+| S2208-57 | [つぶログ, "ゲーム史上最大の未解決事件は？2026年も残る5つの謎を検証"](https://uniquerui.com/tblog/game-unsolved-mysteries/), dated 2026-10-10, read 2026-12-01; already credited as S2162-7 | Re-read for the Noita section only: its status verdict and its report of an August 2026 "the answer is 42" claim, neither of which appears in the earlier credit's note. |
 | S2208-56 | [Tablet texts, secret texts, Magick disc, eyes](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/tablet-texts-secret-texts-magick-disc-eyes-1393176745859088444.md), 86 messages, read 2026-12-01 | The 2025-07-11 discussion of the community build-history repository and tablet provenance. |
 | S2208-55 | [Hex Patterns](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/hex-patterns-1395966725287317647.md), 34 messages, 2025-07-19, read 2026-12-01 | The header/numerology reading of the stored bytes and the "knowledge not brute force" dissent. |
 | S2208-54 | [Steam guide, "Symbols, Glyphs, Cryptography"](https://steamcommunity.com/sharedfiles/filedetails/?id=3281214266), posted 2024-07-03, updated 2025-03-13; the Eye, motif and Magick sections were already read as S2159-81, this pass adds the status paragraph and the wall-text list | Its Eye Messages status paragraph and its inventory of non-message eye imagery. |
@@ -240,6 +240,7 @@ By contrast the catalogue does carry the QR code's noise and its 2026 web-page t
 ## Already covered
 
 - The eye page's revision pair 21499→21500 and the "All progress"/"A lot of the progress" narrowing were read in step 2200 as S2200-6, S2200-7 and F2200-9; this pass does not recount them. [2200](GATHER_2200.md#information)
+- The tsublog article is S2162-7; only the August 2026 "42" report is added here.
 - Bodies already credited elsewhere and re-read here only for a new fact: the Steam guide (S2159-81), the Fandom Cauldron page and its test log (S2146-43, S2146-44), Puzzling question 119923 (GATHER_2140) and the wiki eye page at revision 85553 (the 2026-10-23 community scan). Their rows above say so.
 - Revision 30255/30258 and their neighbours were already read in [2179](GATHER_2179.md) as S2179-4; F2208-4 uses them only to date the status sentence, and no new body credit is claimed.
 - Revisions 31681 (2023-01-16) and 47287 (2023-07-19, "one of two" → "one of two major") already carry credit as S2165 and S2135-345, with F2135-27 on the ninth condition. The new rows here are the earlier 2021–2023 wording chain and the 2026 cauldron restructure. [2135](GATHER_2135.md#sources), [2165](GATHER_2165.md#sources)
@@ -255,7 +256,7 @@ By contrast the catalogue does carry the QR code's noise and its 2026 web-page t
 
 ## Found, not read
 
-- GLoWhNo's "Eye Glyph Timeline" document is catalogued in the Emerald Tablet sheet (entry dated 7/7/2024, "A detailed timeline of events surrounding the Eye Messages mystery"). The sheet export carries no hyperlinks and the document's URL was not recovered, so it was not read. Step 2202 already notes that the same timeline underlies the October 18, 2020 reproduction.
+- GLoWhNo's "Eye Glyph Timeline" document is row 17 of the [Emerald Tablet row tally](../../results/gather_2159_20261130/EMERALD_ROWS.md) with its URL, and is already credited there as S2148-29; step 2202 notes that the same timeline underlies the October 18, 2020 reproduction. It was not re-read in this pass, so the sheet export's lack of hyperlinks is not a loss.
 - The "Noita Relations" Miro board is image-heavy; only its role as an asset inventory is recorded here.
 - Lymm's `Why 83?` and CodeWarrior0's `Analytical Overview` are cited by the pages read but were not reopened in this step.
 - The Fandom "Cauldron Room" test-log's earlier revisions and the wiki.gg `Release Notes` body were not opened beyond the sections quoted.
@@ -263,6 +264,7 @@ By contrast the catalogue does carry the QR code's noise and its 2026 web-page t
 ## Blocked and negative
 
 - Puzzling Stack Exchange returned a Cloudflare interstitial ("Just a moment...") to a plain GET; the question body was read only from a search-engine text extract and the metadata from the Stack Exchange API. No further requests were made.
+- The Steam Community discussion thread "Eye Messages discovery(?)" (2024-10-22 to 2026-07-04) was fetched but served a JavaScript shell with boilerplate only, so its posts could not be read; it is recorded as blocked, not as a read body.
 - `egg.5ch.io` returned HTTP 403 for both named lane-3 threads (game/1771885293 and game/1788546571); the route is recorded as blocked and was not retried. This leaves lane 3's 5ch continuation unread.
 - `noita.fandom.com` and `puzzling.stackexchange.com` both refused direct HTML; the Fandom pages were read through the Fandom `api.php` text view instead.
 - The wiki.gg has no `Cut content`, `Unused content` or `Unimplemented content` page and no matching category with members; five candidate titles and four category names returned nothing.
@@ -284,9 +286,9 @@ Times are UTC on 2026-12-01, taken with `date -u`. Reading and writing alternate
 | 6 | 11:37–11:58 | Toboter's Progress document (28.12.2025); Lymm's wiki home and Timeline; The Repository; the build-history repository discussion; the museum-access argument. |
 | 7 | 11:58–12:05 | Revision chronologies: first `{{unused}}` revision per page; Mysteries and Oddities' 22; the cauldron's 50; the Fandom page's 31; the eye page's status chain. |
 | 8 | 12:05–12:16 | Verification pass: quoted passages re-checked in the saved bodies; duplicate and prior-credit checks against EYE_FACTS, DEV_STATEMENTS, IDEAS and the research map (332 nodes, none on this topic). |
-| 9 | 12:16–12:26 | Closeout: receipts, pending rows, artifact-budget check, commit. |
+| 9 | 12:16–12:29 | Closeout: receipts, pending rows, artifact-budget check, commit. |
 
-Measured: start 11:15:10, closeout 12:26 UTC, a 71-minute window with about 60 minutes of source reading. **This is below the requested 120 minutes of reading.** The shortfall is recorded rather than padded; no named place in the task was skipped, but the "continue down the lane not-yet-visited list" step is only partly done (see below), and further depth on the three big channels is left for a later step.
+Measured: start 11:15:10, closeout 12:29 UTC, a 74-minute window with about 62 minutes of source reading. **This is below the requested 120 minutes of reading.** The shortfall is recorded rather than padded; no named place in the task was skipped, but the "continue down the lane not-yet-visited list" step is only partly done (see below), and further depth on the three big channels is left for a later step.
 
 Remaining lane-3 reading, for whoever continues: the unread tool-revision and practice-settings prose (2183, 2175), the search-scope appendices (2200), the interior-alignment discussions (2162, 2195), and the public Tencent and 5ch routes (2196), of which 5ch returned 403 again here.
 
