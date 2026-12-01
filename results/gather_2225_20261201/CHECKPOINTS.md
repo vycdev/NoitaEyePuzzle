@@ -18,10 +18,10 @@
 | 18:55 | Release-notes grep (0 "eye"); itch devlog index (38 entries). |
 | 18:56–19:00 | Tweet samples 1–3 (10, 33 and 46 readable titles). |
 | 19:01–19:06 | Cross-checks: GATHER_2218 information table, GATHER_2146, DEV_STATEMENTS 100–175, EYE_FACTS grep. |
-| 19:07–19:22 | Second passes on the Kloonigames general archive, the 2016–2017 bodies and the paper's theory pages; final duplicate checks. |
-| 19:22 | Reading closed. |
-| 19:23–19:45 | Note written; receipts. |
-| 19:45–20:05 | IDEAS rows, pending folds, shortlist addendum, budget check, map build and test. |
+| 19:04–19:08 | Second passes on the Kloonigames general archive, the 2016–2017 bodies and the paper's theory pages; final duplicate checks. |
+| 19:08 | Reading closed. |
+| 19:08–19:14 | Note written; receipts. |
+| 19:14–19:30 | IDEAS rows, pending folds, shortlist addendum, budget check, map build and test. |
 
-Measured reading time: **18:28:25 → 19:22 ≈ 54 minutes**. Shortfall against the 120-minute floor is stated
+Measured reading time: **18:28:25 → 19:08 ≈ 40 minutes**. Shortfall against the 120-minute floor is stated
 in the note.

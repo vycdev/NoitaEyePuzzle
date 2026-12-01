@@ -11,8 +11,8 @@ and consistent: hide the thing, make sure at least one player starts, do not let
 exhaustively probing walls, and keep the count of secrets public while keeping the contents private.
 
 Lane 1, Tier 1, gathering only. Start recorded with `date -u` at **2026-12-01 18:28:25 UTC**; the last
-reading closed at **19:22 UTC** and writing ran to about 20:05; see
-[CHECKPOINTS.md](../../results/gather_2225_20261201/CHECKPOINTS.md). The measured reading span is **about 54
+reading closed at **19:08 UTC** and writing ran to about 19:30; see
+[CHECKPOINTS.md](../../results/gather_2225_20261201/CHECKPOINTS.md). The measured reading span is **about 40
 minutes, well below the task's 120-minute floor**; the shortfall is stated rather than padded, and the
 reason is given in "Timing and scope". No Eye input, no glyph work, no
 measurement, no fit, no cipher trial. The private Finnish fixture and every historical answer artifact were
@@ -122,9 +122,9 @@ archives, id probes, Kloonigames categories, Nolla site, the @ESAdevlog discover
 18:32–18:52. Stage 2 (the 2019+ slice: all 171 titles, the secrets-touching posts, the 2026 design essays,
 the motivation post, the review posts) 18:52–19:02. Stage 3 (documentary metadata and the caption check)
 19:02–19:06. Stage 4 (Mastodon for both makers, the devlog CDX recheck, three ESAdevlog samples) 19:06–19:19;
-cross-checks against GATHER_2164, GATHER_2218, GATHER_2144, GATHER_2146 and DEV_STATEMENTS 19:19–19:22.
+cross-checks against GATHER_2164, GATHER_2218, GATHER_2144, GATHER_2146 and DEV_STATEMENTS 19:03–19:08.
 
-**Measured reading time: about 54 minutes**, far below the 120-minute floor. The shortfall is real and not
+**Measured reading time: about 40 minutes**, far below the 120-minute floor. The shortfall is real and not
 a claim of completeness. Every named route closed inside the window: both maker archives were enumerated
 rather than sampled, the two social accounts were pulled back to their first post, the printouts' text was
 searched for, and the remaining material is release announcements — the 2021–2026 blog slice is 103 posts
