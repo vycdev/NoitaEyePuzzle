@@ -28,3 +28,27 @@ Corrections kept on purpose:
 3. The Eurogamer 2020 review was first attributed to Christian Donlan in the route table; the byline is Robert
    Purchese (Donlan wrote the 2019 feature).
 4. The Eurogamer body count was first written as three; the sitemap census shows four Noita URLs, all read.
+
+## Second session (same step), 2026-12-01
+
+| Clock | Stage | What had just happened |
+| --- | --- | --- |
+| 21:32:35 | resume | `date -u`; read the first session's note; `git log -3` |
+| 21:33 | 3 | Steam news API (58 announcements) and the itch devlog index fetched |
+| 21:37:50 | 2 → 3 | SteamDB CDX listings, the 2023-12-08 capture, the Aalto lecture page (2019-12-09, 7,277 s) |
+| 21:42:19 | 1 | wiki.gg interview catalogue, 80.lv body, the Games Now! catalogue and the Spellcrafting recap |
+| 21:43:47 | 3 | depot 881101 CDX; archived change pages with the dated manifest table |
+| 21:44:40 | 1 | 80.lv re-fetch (the spoiler sentence sits below the fold) |
+| 21:45:19 | 1 | outlet searches: Game Developer, Indie Game Website |
+| 21:46:01 | 1-4 | DiGRA paper text, Puzzlebyrinth, RPS 2024 and 2021 pages, Hempuli clip metadata |
+| 21:47:50 | end of reading | last body read; note and receipts written afterwards |
+
+Corrections kept on purpose in this session:
+
+1. An early draft of F2232-24 said the 80.lv body contains none of "secret, eye, glyph, hidden, puzzle, language". The
+   first fetch stopped above the fold; the full body does contain one spoiler refusal ("can't say what's at the very
+   bottom as it's a bit spoiler[y]"). The row now records the refusal and drops the flat negative.
+2. The first draft of this session's timing paragraph carried invented checkpoint times (21:52, 21:57, 22:04 …). Only
+   readings actually taken with `date -u` are listed now.
+3. The Aalto lecture's locator is not new: GATHER_2182 had already listed it as an unread talk. The credit here is the
+   body reading, and the note says so.
