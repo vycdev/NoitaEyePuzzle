@@ -86,3 +86,9 @@ Seven-copy direct locators, in order: [March 4 post](https://www.reddit.com/r/no
 
 29. Lymm wiki revision `05b7fdd6fe476a3b64f806bf53befa55330dd220`, 2025-11-18 08:55:53 UTC, selected definition and coincidence-caveat prose. The earlier November 4 revision is a stub. The current page is S2189-3; the historical body is separately counted. No example glyphs were inspected. Total **29** bodies, **8** newly credited.
 | 00:20:48–00:21:53 | Read selected prose from the November 18, 2025 Lymm wiki revision and its revision history, using the public wiki checkout as a temporary source. The revision already cautions about coincidental matching patterns; the earlier November 4 revision is a stub. This dates the caveat, not its probability or an Eye solution. |
+
+30. Later same-day Lymm wiki revision `27c9520c68ce1accc1cd9bf45f2d56476b6d978f`, 2025-11-18 16:52:15 UTC: selected caveat and significance prose. It retains the chance-collision qualification and discusses scores; its numerical claims were not independently assessed. Total **30** bodies, **9** newly credited.
+| 00:21:53–00:23:20 | Read selected significance and caveat prose in the next November 18 wiki revision and compared its history metadata with the earlier revision. It retains the coincidence caveat while adding score discussion; no printed example was independently analyzed. |
+
+31. Chinese Eye Messages wiki initial revision 5522, 2022-04-09 11:51:15 UTC by Noel Cornehl: read its gallery-reference lines and revision metadata. The same side-compilation filenames and missing player credit were already recorded in the step 2165 provenance receipt. Total **31** bodies, **9** newly credited.
+| 00:24:03–00:24:48 | Read the April 9, 2022 localized-wiki revision's gallery, adjacent source links and revision metadata. The two side filenames are carried forward without original player credit, consistent with the previously read step 2165 receipt. |
