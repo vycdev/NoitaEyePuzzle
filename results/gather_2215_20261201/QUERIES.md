@@ -32,7 +32,7 @@ Outcome of the first pass (finished 2026-12-01 14:44:21 UTC): 22 of 48 windows a
 2024-07-01 glyph, 2024-07-01 rune
 ```
 
-The worst consequence is the whole of `2022-01-01:2022-07-01`, where all six terms failed, so the first half of 2022 was not enumerated in the first pass. `2021-01-01 eye` failed in the enumeration but succeeded in an earlier probe, so that list is available. A second pass (`retry_arctic.sh`) retries exactly the 26 files at 45-second spacing with up to three attempts each; its per-file outcome lines are appended to `fetch_log.txt` inside the ignored working directory and summarised in the note's "Found, not read" list.
+The worst consequence is the whole of `2022-01-01:2022-07-01`, where all six terms failed, so the first half of 2022 was not enumerated in the first pass. `2021-01-01 eye` failed in the enumeration but succeeded in an earlier probe, so that list is available. A second pass (`retry_arctic.sh`) retries exactly the 26 files at 45-second spacing with up to three attempts each. Results of that second pass, taken by 15:20 UTC: `2021-01-01 eye` (third try), `2021-01-01 glyph` (third try) and `2022-01-01 cipher` and `2022-01-01 rune` (second and third tries) were recovered; `2021-01-01 rune`, `2022-01-01 decode`, `2022-01-01 eye`, `2022-01-01 eyes`, `2022-01-01 glyph` and `2022-07-01 eye` failed all three attempts and remain gaps. The recovered 2022 first-half windows returned two posts in total, both unrelated. The rest of the retry was still running at the close of the reading window; whatever it recovered is recorded in the checkpoint file, and nothing recovered after the close is asserted in the note.
 
 Every returned record's **title** was read; bodies and comment trees were fetched only for posts whose title could plausibly concern the Eye Messages. Titles about the Evil Eye item, the All-Seeing Eye perk, the Three-Eye boss, the "eye room" spell shop or ordinary run reports were not opened.
 
@@ -42,7 +42,9 @@ Every returned record's **title** was read; bodies and comment trees were fetche
 https://arctic-shift.photon-reddit.com/api/comments/search?link_id=POSTID&limit=100&sort=asc
 ```
 
-Used for `m0o3kx`, `mp4jov`, `lxgs6w`, `l4fm92`, `mgy3kj`, `ojqfpj`, `on07rx`, `orijrc`, `qw4hg8`, `p3pk2u`, `zqjvuf`, `yy4f1h`, `zlgi0r`, `yaqjuk`, `10c3cbb`, `109yxet`, `11ka6fs`, `11b7xie`, `16la9q9`, `17aa7ce`, `1blzv9s`, `191mmxz`, `1ad8n26`. `yaqjuk`, `17aa7ce` and `1blzv9s` each timed out once and succeeded on a retry.
+Used for `m0o3kx`, `mp4jov`, `lxgs6w`, `l4fm92`, `mgy3kj`, `ojqfpj`, `on07rx`, `orijrc`, `qw4hg8`, `p3pk2u`, `zqjvuf`, `yy4f1h`, `zlgi0r`, `yaqjuk`, `10c3cbb`, `109yxet`, `11ka6fs`, `11b7xie`, `16la9q9`, `17aa7ce`, `1blzv9s`, `191mmxz`, `1ad8n26`, `10a7rh9`, `wdiuo3`, `qatyjp`. `yaqjuk`, `17aa7ce`, `1blzv9s` and `11cd19s` each timed out and were retried.
+
+Comment **body** search (`body=TERM`) was probed and is too expensive at this subreddit's volume: six-month and one-month windows both returned "Timeout" for `trigrams`, and a successful one-month window (`2021-05-01:2021-06-01`) returned an empty list. Comment-level enumeration across 48 months was therefore not attempted; instead the full comment tree was read for every post whose title concerned the panels. This is the method's main limitation: a comment that discusses the eyes under an unrelated post title would not be caught.
 
 ## Wiki
 
