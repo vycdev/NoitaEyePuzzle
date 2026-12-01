@@ -2,6 +2,36 @@
 
 Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2227 note (December 1, 2026), which was reading only: no page beyond 2218's fourteen was found and no display-case photograph of a donated page exists, so the order below is unchanged and nothing new qualifies as a glyph check.
 
+## Addendum after steps 2232, 2229, 2228 and 2226 (December 1, 2026)
+
+**New in this refresh — step 2232 (lane 1, the makers and the press).** Five proposals from
+[GATHER_2232](gather/GATHER_2232.md#ideas); none is a glyph check, and one (I2232-4) is the cheapest *dating* test
+found today because it targets a 2020 episode whose own notes say it is about secrets.
+
+- [I2232-4](gather/GATHER_2232.md#ideas) **Unread 2020 interviews, Part 3 first.** The podcast's notes for 2020-05-01 say "we discuss Noita's worldbuilding, **secrets in game culture**, games as toys, tutorialization"; the other three parts bracket it. Read the public captions (they are MP3s with no transcript, so this needs ASR or an existing transcript) for eye/secret/puzzle/hidden/message. About 1 hour if a transcript exists, 3–4 with ASR. **Highest-value new item.**
+- [I2232-5](gather/GATHER_2232.md#ideas) Two talk caption tracks (GDC 2019 and CoG 2021, the latter given 19 Aug 2021) swept for eye/secret/puzzle/glyph, with spot frames. About 1.5 hours.
+- [I2232-1](gather/GATHER_2232.md#ideas) Branch-name census of the makers' Steam branches (`noitasecretmodderbuild` 2020-02, `noitasecretbeta` 2020-10): what "secret" means in maker naming. About 1 hour, no glyph work.
+- [I2232-2](gather/GATHER_2232.md#ideas) Depot-name audit against the Wikipedia "engine-generated, not file-loaded" sentence, now traced to an uncited Fandom line. About 1.5 hours.
+- [I2232-3](gather/GATHER_2232.md#ideas) Press-citation audit of 2024–2026 community claims: no English outlet ever covered the eyes, so expect zero verified press attributions. About 2 hours.
+
+**New in this refresh — the three steps folded since the last shortlist.** Their rows are in [IDEAS](IDEAS.md) as
+folded blocks; the strongest of each, marked †, joins the list above the ranked twenty only as a reference, because
+none is a glyph check either:
+
+- **I2228-1†** (step 2228, isomorph practice) Eighteen 25–34-glyph windows are far beyond the chance-repeat
+  expectation, so they are causal alignments; test whether their offsets share a divisor structure or do not. About
+  2 hours. The cheapest of the six 2228 rows and the one that would settle whether the text is periodic.
+- **I2226-?†** (step 2226, the 2025–26 community record) Audit the order search that selected the accepted reading
+  order under a criterion it was not selected by — the searcher says the order was chosen by a private brute force,
+  so an independent criterion is the only way to test it. About 3 hours. The six 2226 session rows are otherwise
+  record-state claims, not tests.
+- **I2229-?†** (step 2229, the unmined community threads) The export's own 2026-07 sessions carry the only
+  maker-adjacent statement in the window (a 2026-07-14 transcript restating the 2022 confirmation); the follow-up is
+  to check that transcript against the caption track rather than the repo copy. About 1 hour.
+
+Kept out of the ranked twenty on purpose: all of the above are documentary, dating or provenance work, and the twenty
+below remains the list of *glyph* checks ordered by cost.
+
 ## Addendum after step 2227 (December 1, 2026)
 
 Seven documentary proposals from the 2227 note. None is a glyph check on its own; I2227-5 and I2227-7 have
