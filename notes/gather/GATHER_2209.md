@@ -1,6 +1,6 @@
 # Step 2209 — how solved puzzles announce reading order and confirm a partial read
 
-In 75 published puzzle-and-solution pairs, almost none told the solver the order in the flavour text; the order came from a structural constraint that the puzzle also enforced, such as a path, a chain, a jigsaw edge or an index printed on the piece.
+In 78 published puzzle-and-solution pairs, almost none told the solver the order in the flavour text; the order came from a structural constraint that the puzzle also enforced, such as a path, a chain, a jigsaw edge or an index printed on the piece.
 Titles, flavour and enumerations mostly narrowed the search; they rarely chose the order on their own, and every case where the order stayed ambiguous was settled by a second, independent device (an invariant, a uniqueness rule or a supplied key).
 Confirmation was usually local: a solved layer produced a readable instruction or a phrase that itself named the next step, and designers deliberately cut puzzles that could be finished early.
 Historical signalling records show the same two habits in mechanical form: position in a frame fixes significance, a reserved symbol marks mode or end, and repetition is the receipt; one Byblos text reads left to right while the rest read right to left, so direction is a property of the object, not of the script.
@@ -18,7 +18,7 @@ Nothing below repeats a credited body; where a solution PDF was already counted 
 
 ## 2. What was counted
 
-83 distinct bodies: 75 puzzle-and-solution pairs (45 MIT Mystery Hunt 2020, 30 Puzzled Pint from 2010–2025), one organizer design guide (S2209-71), one event rules page (S2209-77) and 6 historical signalling or script records read for comparison. One puzzle plus its own official solution is one body; Puzzled Pint monthly sets contribute one body per puzzle sheet plus solution, and the meta where it was read.
+86 distinct bodies: 78 puzzle-and-solution pairs (45 MIT Mystery Hunt 2020, 33 Puzzled Pint from 2010–2025), one organizer design guide (S2209-71), one event rules page (S2209-77) and 6 historical signalling or script records read for comparison. One puzzle plus its own official solution is one body; Puzzled Pint monthly sets contribute one body per puzzle sheet plus solution, and the meta where it was read.
 
 ## 3. Sources
 
@@ -108,6 +108,9 @@ One source is one distinct body actually read. MIT Mystery Hunt 2020 rows are th
 | S2209-81 | MIT 2020 *The Astrologer* mini-meta, [puzzle](https://puzzles.mit.edu/2020/puzzle/astrologer/) and [solution](https://puzzles.mit.edu/2020/puzzle/astrologer/solution/), 2026-12-01; the four animal feeders and the mansion table. |
 | S2209-83 | MIT 2020 *Wizard Woods*, [puzzle](https://puzzles.mit.edu/2020/puzzle/wizard_woods/) and [solution](https://puzzles.mit.edu/2020/puzzle/wizard_woods/solution/), 2026-12-01; the clearing tracks, directions and ladder lists. |
 | S2209-84 | MIT 2020 *The Wizard's Escape*, [puzzle](https://puzzles.mit.edu/2020/puzzle/wizards_escape/) and [solution](https://puzzles.mit.edu/2020/puzzle/wizards_escape/solution/), 2026-12-01; the twelve audio puzzles, dings, exclamations and console. |
+| S2209-85 | Puzzled Pint October 2017, *They Had Character*, [puzzle](https://puzzledpint.org/archive-files/3815/0848/1720/They_Had_Character.pdf) and [solution](https://puzzledpint.org/archive-files/3015/0848/1716/They_Had_Character_-_SOLUTION.pdf), 2026-12-01; the obituary excerpts and the column anagram. |
+| S2209-86 | Puzzled Pint June 2019, *The Aztec Zone*, [puzzle](https://puzzledpint.org/archive-files/7215/6057/8221/02_June2019_Aztec.pdf) and its section of the [set solutions](https://puzzledpint.org/archive-files/9415/6057/6824/05_June2019_CrystalMaze_Solutions.pdf), 2026-12-01; the grid with irregular letter placement and the jigsaw faces. |
+| S2209-87 | Puzzled Pint June 2019, *The Medieval Zone*, same two PDFs, 2026-12-01; the dungeon riddles and the letter-added words. |
 | S2209-82 | MIT 2020 *Whirlwind*, [puzzle](https://puzzles.mit.edu/2020/puzzle/whirlwind/) and [solution](https://puzzles.mit.edu/2020/puzzle/whirlwind/solution/), 2026-12-01; the triangle-edge symbols, palindrome middles and the physical route. |
 
 Numbering note: S2209-80 was withdrawn during closeout (a 2022 puzzle sheet was read without its solution and was not counted); the gap is deliberate and later rows keep their original numbers.
@@ -275,22 +278,25 @@ Excerpts are short exact phrases. "Order" below means the order in which units a
 | F2209-136 | S2209-55/56 set answer sheet: “Checkpoint! Have GC verify your answers to receive the Meta puzzle.” | Progress is gated on verified answers, so a wrong partial read cannot propagate into the meta. The confirmation is external and mandatory, unlike a hunt where all puzzles are open at once. |
 | F2209-137 | S2209-55 puzzle: “The black triangles are at the top left corners of the mirrors.” | A printed corner mark fixes each piece's rotation, so placing "a mirror" here is not ambiguous between four orientations. The mark is tiny and purely conventional. |
 | F2209-138 | S2209-56 set, *Roman Adder* bonus puzzle: “you can’t have 2 letters standing for the same Roman numeral in the same word” | An explicit non-degeneracy rule removes spurious solutions, so "correct arithmetic" alone does not over-admit. Constraints are printed to make the solution set the intended one. |
+| F2209-139 | S2209-85 solution: “Fill letters into the names to get each clued word. Anagram these letters by column to get NATO letters.” with the flavour’s “With a little rearrangement” | The anagram is licensed by the flavour wording and constrained to a known set (NATO alphabet words), so a wrong rearrangement is visible. Rearrangement is not free: the target set makes it checkable. |
+| F2209-140 | S2209-86: “Notice the weird placement of A, B, G, and Z. This is indication that each face indicates a letter.” | An anomaly in an otherwise regular frame is read as a deliberate signal. The designer relies on the solver noticing that four labels break the pattern. |
+| F2209-141 | S2209-87: “If you scramble to solve the riddles you’ll know my name” and the answers RAT→HART, SPIDER→DESPAIR, … spelling HATTER | The verb "scramble" in the flavour text licenses anagramming, and each step adds exactly one letter so the added letters are a clean extraction; the name HATTER confirms the theme. |
 
 ## 5. Synthesis (design practice only)
 
-### 5.1 Devices counted in the 75 puzzle pairs
+### 5.1 Devices counted in the 78 puzzle pairs
 
 | Device | Pairs | Share | If it were missing, the solver must infer |
 | --- | --- | --- | --- |
-| Order-fixing constraint (path, chain, jigsaw edge, arithmetic, logic grid, uniqueness rule) | 73 | 97.3% | Which of several legal traversals is intended, and whether the traversal is even part of the puzzle. In this sample the constraint is what actually sets order; nothing else substitutes for it. |
-| Explicit check or confirmation (embedded instruction, checksum, termination signal, invariant, "read the…" phrase) | 62 | 82.7% | Whether a partial read is right. Without it the solver can only test the final answer against the enumeration or the theme, so a wrong-but-plausible intermediate is invisible. |
-| Supplied index or chart (printed numbers, header counts, serial numbers, code sheet, rating symbols) | 33 | 44.0% | Which external object to index into, and hence both the unit boundaries and the direction of counting. This is the largest single cause of "I have letters but no order". |
-| Flavour text (including title-adjacent hints) | 13 | 17.3% | The mechanism family (Braille, semaphore, chains) and often the extraction verb, but almost never the order itself. Where flavour tried to give order (F2209-1, F2209-6) the puzzle still supplied a constraint. |
-| Enumeration | 8 | 10.7% | Answer length and, where enumerations double as coordinates (F2209-9, F2209-10), the reading position. Without it a partial read cannot be checked for length. |
-| Thematic answer (answer is a thing, place, person or phrase that the puzzle's world names) | 5 | 6.7% | Whether the final string is a deliverable answer at all. Weak check: it confirms only at the last step. |
-| Title | 2 | 2.7% | The object or chart the glyphs imitate. Titles are nearly useless for order in this sample. |
+| Order-fixing constraint (path, chain, jigsaw edge, arithmetic, logic grid, uniqueness rule) | 76 | 97.4% | Which of several legal traversals is intended, and whether the traversal is even part of the puzzle. In this sample the constraint is what actually sets order; nothing else substitutes for it. |
+| Explicit check or confirmation (embedded instruction, checksum, termination signal, invariant, "read the…" phrase) | 65 | 83.3% | Whether a partial read is right. Without it the solver can only test the final answer against the enumeration or the theme, so a wrong-but-plausible intermediate is invisible. |
+| Supplied index or chart (printed numbers, header counts, serial numbers, code sheet, rating symbols) | 34 | 43.6% | Which external object to index into, and hence both the unit boundaries and the direction of counting. This is the largest single cause of "I have letters but no order". |
+| Flavour text (including title-adjacent hints) | 15 | 19.2% | The mechanism family (Braille, semaphore, chains) and often the extraction verb, but almost never the order itself. Where flavour tried to give order (F2209-1, F2209-6) the puzzle still supplied a constraint. |
+| Enumeration | 8 | 10.3% | Answer length and, where enumerations double as coordinates (F2209-9, F2209-10), the reading position. Without it a partial read cannot be checked for length. |
+| Thematic answer (answer is a thing, place, person or phrase that the puzzle's world names) | 5 | 6.4% | Whether the final string is a deliverable answer at all. Weak check: it confirms only at the last step. |
+| Title | 2 | 2.6% | The object or chart the glyphs imitate. Titles are nearly useless for order in this sample. |
 
-Distribution: 1 device in 1 pair, 2 in 33, 3 in 35, 4 in 6. Sixty-one pairs carry both a constraint and a check. Twenty-five pairs carry no title, flavour, enumeration or supplied-index cue at all: their order is purely structural.
+Distribution: 1 device in 1 pair, 2 in 33, 3 in 38, 4 in 6. Sixty-four pairs carry both a constraint and a check. Twenty-five pairs carry no title, flavour, enumeration or supplied-index cue at all: their order is purely structural.
 
 Two negative results matter as much as the positives. First, alphabetical order is used repeatedly as an identification aid and explicitly *not* as reading order (F2209-5, F2209-14, F2209-16, F2209-28), so a sorted list in a puzzle is weak evidence about reading direction. Second, three pairs could not be scored at all because the official solution is a picture (S2209-48 and the two 2018/2020 solution sheets noted above): a designed puzzle can be fully solved and still leave no textual statement of how order was known.
 
@@ -304,8 +310,8 @@ The Edelcrantz design shows the sharper case: the two neighbours of a station re
 
 | ID | Derivation | Prediction about the published glyphs | Possible future test and rough cost |
 | --- | --- | --- | --- |
-| I2209-1 | 73/75 pairs set order by a structural constraint, not by prose. | Whatever fixes the Eye reading order should be a property of the glyph stream itself (a path, adjacency rule, or uniqueness condition), not a caption. | Look for an observable property of the published stream that is *exactly* the invariant making two candidate traversals agree, and check it against length- and alphabet-matched synthetic streams. 60–90 min. |
-| I2209-2 | 62/75 pairs embed a check that fires before the end. | A correct partial reading of the eyes should produce a short readable instruction or a self-describing marker, not just plausible letters. | Maintain a list of candidate "instruction-like" intermediate strings and require any proposed model to produce one before the final answer. 45–60 min per model. |
+| I2209-1 | 76/78 pairs set order by a structural constraint, not by prose. | Whatever fixes the Eye reading order should be a property of the glyph stream itself (a path, adjacency rule, or uniqueness condition), not a caption. | Look for an observable property of the published stream that is *exactly* the invariant making two candidate traversals agree, and check it against length- and alphabet-matched synthetic streams. 60–90 min. |
+| I2209-2 | 65/78 pairs embed a check that fires before the end. | A correct partial reading of the eyes should produce a short readable instruction or a self-describing marker, not just plausible letters. | Maintain a list of candidate "instruction-like" intermediate strings and require any proposed model to produce one before the final answer. 45–60 min per model. |
 | I2209-3 | F2209-49: termination signalled by a type change. | If the eyes are a finite index into a table, the last unit may be of a different kind (a number or marker) rather than another glyph. | Test whether any trailing glyph or glyph group is statistically distinct as a class under existing published counts, without fitting keys. 30–45 min. |
 | I2209-4 | F2209-17: extraction chosen to be invariant under legal re-assemblies. | If the eyes admit several legal framings, the intended answer should be invariant across them; a model whose answer changes with the framing is probably wrong. | Require candidate models to produce the same output under all admissible framing conventions, and report which ones fail. 60 min. |
 | I2209-5 | F2209-30, F2209-69: order can come from a published external list (monument, class order). | Order may be supplied by an external ordered object in the game world rather than by the message. | Inventory ordered published lists (station sequences, spell tiers, altar order) and check which one makes any candidate partial read coherent. 60–90 min, no key fitting. |

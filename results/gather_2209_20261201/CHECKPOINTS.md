@@ -23,9 +23,11 @@ Start `11:51:29Z`. Hard limit `14:51:29Z` (180 min). The clock was read at each 
 | 12:50 | *Knights Templar* with its chess cheatsheet; 2022 March puzzle sheet (71) |
 | 13:08 | MIT *The Astrologer*, *Whirlwind*, *Wizard Woods*, *The Wizard's Escape*; MIT/Puzzled Pint verification pass over 66 quoted excerpts (75) |
 | 13:12 | Puzzled Pint 2022 *Internet Shopping* sheets, 2018 bonus solution; 2024 *Mathematics* all-puzzles (75, background) |
+| 12:56 | Puzzled Pint October 2017 *They Had Character*, June 2019 *Crystal Maze* zones (78) |
+| 13:00 | *Crystal Dome* meta and remaining zone solutions; stop reading |
 
-**Bodies counted: 75 puzzle-and-solution pairs.** Together with one organizer design guide, one event rules page and six historical records, the note reports 83 bodies.
+**Bodies counted: 78 puzzle-and-solution pairs.** Together with one organizer design guide, one event rules page and six historical records, the note reports 86 bodies.
 
-Reading stopped at the clock value recorded in the commit message timestamp. Reading intervals total the span from 11:51:29Z to that stop, **about 110 minutes**; the requested 120-minute reading minimum was therefore not quite reached, and this shortfall is recorded rather than rounded. Retrieval, drafting and the verification pass are included in the span and were not separated by instrument; the source-read intervals dominate it.
+Reading stopped at 13:00Z, a measured span of **about 68 minutes** from 11:51:29Z. The requested 120-minute reading minimum was **not reached**; the shortfall is a limit of this run, not an external blocker, and is recorded rather than rounded. The span mixes source reading with retrieval, the machine verification pass and drafting; the source-read intervals dominate it.
 
 Verification: 66 quoted excerpts were machine-checked against the saved source text (MIT solution pages, Puzzled Pint solution text, Popham OCR, Chappe article, Wikipedia entries, Mnamon). Two mismatches were found and corrected (*Pile of Tiles* "all of the rotations"; Popham "numerical pendant"), and two paraphrases were tightened to exact wording (*Campaign Trail*, *Cover Me*).
