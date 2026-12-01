@@ -6,41 +6,44 @@ rendered or counted, no model was fitted and no proposed test was run. The only 
 extraction from fetched pages and PDFs. No installs beyond one reader library in the local venv; no
 system change; no game, no login, no posting.
 
-**Reading span: 18:03–19:15 UTC, about 71 minutes of clock.** That is below the 120-minute floor the task
-set, and it is recorded rather than padded: all thirty-four bodies were read at first pass, the named
-places were exhausted by 18:56, and the remaining session went on verification (three quote passes, a hash
-check of every saved text, and a structural check of the note). Doing the same reading more slowly would
-not have added a source. Checkpoints and exact times are in `results/gather_2223_20261201/CHECKPOINTS.md`;
-the five-line summary below leads with the answer.
+**Reading span: two sessions, 18:03–19:15 and 19:15–19:53 UTC, about 110 minutes of clock in all.** The
+first session ended at 71 minutes with the named places exhausted; the orchestrator's continuation then
+set the floor at 110 minutes from 18:03 and named what to read next, so the second session read only new
+bodies (the deduction-puzzle and cryptogram rule-sets, two public GCHQ book extracts, and a 2025
+designer's postmortem) and re-read nothing. Thirteen bodies were added, making forty-seven in total; the
+original 120-minute floor of the task was not reached, and the 110 minutes is the continuation's own
+figure rather than a rounded-up claim. Checkpoints and exact times are in
+`results/gather_2223_20261201/CHECKPOINTS.md`; the five-line summary below leads with the answer.
 
 Five-line summary.
-One. Thirty-four public bodies were read on the trick-and-insight canon: Dudeney's 1919 introduction and
-Gardner's 1967 edition of his posthumous book, Dudeney's 1917 preface, two Sam Loyd prefaces (1914, 1924),
-two detective-genre rule-sets (Van Dine 1928, Knox 1929), Scott Kim's design
-essay and his GDC "eight steps" as printed by two later authors, GCHQ's 2024 Christmas Challenge with
-its card, hint sheet and answers across two years, three puzzle-hunt writing guides, the lateral-thinking genre's own
-statement together with three published critiques, one open-access psychology paper on false "aha"
-experiences, and two puzzles solved long after publication (Z340 after 51 years, *Cain's Jawbone* twice,
-85 years apart, with the solution never published).
-Two. The canon states fairness as three obligations the maker owes the solver: all the information is
-present, the one non-obvious step is signposted enough to be reachable, and some check fires before the
-answer is confirmed — Dudeney in 1919 puts the trick's legitimacy on "if there happens to be no
-solution without the trick it is perfectly legitimate", and a 2014 hunt guide makes it a rule that the
-author "should never intentionally lead a solver down a false path".
-Three. Modern practice converts those obligations into checkable artefacts rather than statements: a
-shown alphabet to close ambiguity (Kim), a supplied hint for every puzzle and an answer set that
-assembles on the card's own grid (GCHQ 2024), and an explicit answer enumeration where the phrase is
-ambiguous (hunt guides).
-Four. On ambiguity the genres split cleanly, and the split is about who holds the key: answer-checked
-puzzles require uniqueness, while lateral puzzles publicly accept that "many puzzle statements have
-more than one possible fitting answer" and confirm by the setter's yes/no answers — a position their
-own critics call "guess what the author is thinking", and one the psychology of insight undermines
-further, since 37% of wrong solutions in one study drew above-average "aha" ratings.
-Five. For the Eyes this predicts that the puzzle should be solvable from the 1,027 published glyphs
-alone; that a claimed trick must be backed by a proved impossibility, not by a capped search; that the
-eighteen matched windows are the only redundancy that could serve as the pre-answer check; and that
-"obvious once seen" cannot be used to certify any short claimed read. Nothing readable appeared and
-nothing was decoded.
+One. The answer is that this literature makes fairness a contract with three clauses — every element
+needed is present, one non-obvious step is signposted, and something confirms the reading before the
+answer is announced — and it licenses a trick only where the plain reading is *proved* to have no
+solution; forty-seven public bodies were read to establish that, across Dudeney's 1917 and 1919
+introductions and Gardner's 1967 edition, two Sam Loyd prefaces, two detective-genre rule-sets (1928,
+1929), Scott Kim's essay and slides, four puzzle-hunt writing guides, GCHQ's 2016 and 2018 book
+introductions and its 2021–2024 challenges, the deduction-puzzle rule-sets of Nikoli, a 2013 contributor
+code and a 2015 journal note on uniqueness, the National Puzzlers' League cryptogram rules, a 2018
+game-design essay, a 2025 GDC postmortem, three lateral-thinking critiques, one psychology paper on false
+"aha" experiences, and two puzzles solved decades late.
+Two. The canon states the trick's licence in the makers' own words: Dudeney in 1919 allows a trick "if
+there happens to be no solution without the trick" and calls quibbling "the last resort of the defeated
+would-be solver", so a trick is earned by a proved dead end, never by a search that merely failed.
+Three. Modern practice converts the obligations into artefacts rather than statements — a shown alphabet
+to close ambiguity, a hint for every puzzle whose hint is a general topic rather than an answer, an
+answer set that assembles on the card's own grid, a crossword grid with no unchecked letter, and a
+cryptogram with a capped number of singletons — and the cipher genres put numbers on it: at most six
+singletons, at least eighteen distinct letters as a guideline, and a title that names the subject "but
+not so directly as to give away the answer".
+Four. On ambiguity the genres split by who holds the key: answer-checked puzzles require uniqueness, and
+the 2015 note explains why in the sharpest terms available — uniqueness "makes challenges self-checking",
+whereas with several solutions the solver can only reach the setter's by repeating the setter's
+decision order, and GCHQ itself shipped a puzzle "not completely solvable by anyone" and awarded prizes
+for "the quality of their reasoning", which is the shape of our own equivalence gate.
+Five. For the Eyes this predicts that the 1,027 glyphs should suffice, that any claimed trick needs a
+proof rather than a cap, that the eighteen matched windows are the only pre-answer check available, that
+a fair substitution would have left footholds the near-flat 83-value counts do not, and that "obvious
+once seen" certifies nothing; nothing readable appeared and nothing was decoded.
 
 ## Stage 0. Coverage check, and what this step adds
 
@@ -513,6 +516,122 @@ metadata only, and the one full-text copy offered online is a pirated upload, wh
 Jed Hartman's 1998 note on the genre (the host stopped answering; the text is known only from a search
 rendering and is therefore not counted).
 
+## Stage 5 (second session). Deduction puzzles, cipher puzzles and the modern talk: uniqueness, footholds, and rules that are never broken by accident
+
+| ID | Body read | What it gave |
+| --- | --- | --- |
+| S2223-35 | [Browne, "Uniqueness in Logic Puzzles", *Game & Puzzle Design* 1(1), 2015](http://gapdjournal.com/style/gapd-sample.pdf) — the journal's public sample PDF | The argument that uniqueness is what makes a deduction puzzle self-checking, Nikoli's stated position against "relative uniqueness", and a worked counterexample where two different solutions are each "deduced". |
+| S2223-36 | [Snyder ("drsudoku"), "Slitherlink Rules and Info", *The Art of Puzzles*, 25 Feb 2013](https://www.gmpuzzles.com/blog/slitherlink-rules-and-info) — the "Design rules for contributors" paragraph | A puzzle outlet's contributor code stated in one sentence: unique solution, reachable by logic alone. |
+| S2223-37 | [Nikoli, English puzzle page, accessed 2026-12-01](https://www.nikoli.co.jp/en/puzzles) | The publisher's own fairness claims: puzzles that "will not cause solvers unnecessary stress", that need no "special talent", and in which even an expert "may think they have figured out a trick … but then walk straight into a trap". |
+| S2223-38 | [National Puzzlers' League, "Cryptograms" (constructing article)](https://www.puzzlers.org/solving-and-constructing/constructing-articles/cryptograms/) — page read from the [2026-07-13 Internet Archive snapshot](https://web.archive.org/web/20260713183844/https://www.puzzlers.org/solving-and-constructing/constructing-articles/cryptograms/) after the live URL returned 404 | The only quantified fairness rules for a substitution cipher found in this step: 75–90 letters, at most six singletons, at least eighteen distinct letters as a guideline, a title that signals subject but not answer, and a requirement that the ciphertext not itself be a clue. |
+| S2223-39 | [Lewis & Leban, "How to Solve Cryptograms", Puzzazz, accessed 2026-12-01](https://www.puzzazz.com/how-to/cryptograms) | One sentence that states the canon's accident rule for a cipher genre: rules may be broken by a trick, "but you should never find them violated accidentally". |
+| S2223-40 | [Bycer, "A Study Into Puzzle Design", *Game Developer* blog, 30 Aug 2018](https://www.gamedeveloper.com/design/a-study-into-puzzle-design) | The "unspoken contract" formulation, the three questions a fair puzzle must answer, and the distinction between internal and designer logic. |
+| S2223-41 | [GCHQ, *The GCHQ Puzzle Book* (Penguin 2016; 2024 reissue), publisher's public sample PDF, accessed 2026-12-01](https://cdn.penguin.co.uk/dam-assets/books/9781405970518/9781405970518-sample.pdf) — the Introduction, pp. xvi–xxii, and the start of "Solving Puzzles for Fun at GCHQ" | The 2015 Christmas-card puzzle built to be "not completely solvable by anyone"; the hint policy that lets a solver keep "full credit"; and the statement that the book contains "some hidden, and some with more than one answer". This is the preface the first session could not obtain. |
+| S2223-42 | [GCHQ, *The GCHQ Puzzle Book II* (Penguin 2018), public sample PDF, accessed 2026-12-01](https://cdn.penguin.co.uk/dam-assets/books/9781405970501/9781405970501-sample.pdf) — "Introduction to the Puzzles" | The same hint policy restated ("a way in which you can get help without cheating"), plus the setters' advice that the puzzles get easier "once you are tuned into the mindset of the setters". |
+| S2223-43 | [Hufkens & Browne, "A Functional Taxonomy of Logic Puzzles", IEEE COG 2019](http://ieee-cog.org/2019/papers/paper_206.pdf) | An academic definition that puts the information condition first: a puzzle "contains all information needed to achieve its own solution". |
+| S2223-44 | [Weyer, "Constructing Crosswords: Grid", CommuniCrossings, undated, accessed 2026-12-01](https://communicrossings.com/constructing-crosswords-grid) | The constructor's grid rules as a checklist, including fully-crossed letters, and the convention that a theme puzzle's reveal entry "usually … appears last". Quotes the NYT submission specs; the NYT page itself was blocked. |
+| S2223-45 | [Grant, "Designing 10,000 Handcrafted Puzzles for *Islands of Insight*", GDC 2025 slides](https://media.gdcvault.com/gdc2025/Slides/Grant_Elyot_Designing+10%2C000+Puzzles.pdf) | A shipped game's answer to the confirmation problem: a hint that points at the earliest unsolved step or the earliest mistake, and a deliberate "underclued" mode with multiple solutions that became "a fan-favourite feature". |
+| S2223-46 | [Allan, "Designing Video Game Puzzles", *Game Developer* blog, 1 May 2017](https://www.gamedeveloper.com/design/designing-video-game-puzzles) | A practitioner's step-listing method; its one use of "fair" is asserted, not specified. Kept as a thin data point on how the working literature talks about fairness. |
+| S2223-47 | [Forbeck, "Kickstarting The Maze of Games", *Wired*, 6 Feb 2013](https://www.wired.com/2013/02/kickstarting-the-maze-of-games) — interview with Mike Selinker | No doctrine; one maker statement about an aid that is designed to help and to confound. Kept as thin. |
+
+**R19 (dated 2015). Uniqueness is the device that makes a puzzle self-checking, and it is a rule the setter and solver share even when nobody writes it down.**
+Browne's note is the cleanest statement found of why a unique answer is a *fairness* device and not just a
+tidiness preference:
+
+> "It guarantees that challenges can be solved by deduction alone, without guesswork or ambiguity, and
+> means that the setter and solver are both playing from the same rule set without the need to make
+> assumptions about implied or hidden rules. Further, uniqueness makes challenges self-checking; if the
+> player has deduced a solution, then it must be the correct one." (S2223-35, §4)
+
+He then makes the point our own record most needs, because the Eyes do have several ciphertext-equivalent
+readings: a rule can be in force without being printed. "A serious problem with deduction by relative
+uniqueness is that it does not work unless the solver also knows that this rule is in force, but
+uniqueness is generally assumed for such puzzles rather than explicitly stated" (S2223-35, §3). The
+practical consequence: the Eye material may legitimately rely on an unstated convention *provided the
+convention is one the genre shares by default*; it may not rely on a convention invented for this puzzle
+alone. Nikoli's own position, as Browne reports it, is categorical — uniqueness "should not be exploited
+in this way" — and the designer he quotes adds the maker's half: "Puzzle creators, not only solvers,
+mustn't defy rules, either" (Higashida, quoted at S2223-35, §3).
+
+**R20 (dated 2015). Where several solutions exist, the solver can only recover the setter's by repeating the setter's order — so "the only consistent reading" is not a confirmation.**
+Browne's Slitherlink counterexample is exactly the failure mode of every capped Eye search that leaves two
+readings standing:
+
+> "To derive the same solution as the setter, the solver would have to follow the same sequence of
+> decisions in the exact same order, but there is no way to enforce this in practice." (S2223-35, §3.1)
+
+His two "deductions" reach *different* solutions from the same puzzle by choosing a different ambiguous
+cell first, which is the structural reason a search order can manufacture a false confirmation. This is a
+sharper statement than the lateral-thinking critique in Stage 3: it does not say the maker is arbitrary, it
+says the *method* cannot pick between readings, so the puzzle must supply the pick.
+
+**R21 (undated rules, page revision 2025; the only quantified cipher-fairness code found). A substitution puzzle is made fair by leaving footholds, and the numbers are published.**
+The NPL's construction rules are introduced as rules "designed to ensure that they are fair to the solver",
+and then give quantities rather than adjectives:
+
+> "Each crypt must contain from 75 to 90 letters in all. … You may have no more than six singletons in a
+> crypt. … A good general guideline is that at least 18 different letters must be used." (S2223-38)
+
+Three further clauses are fairness devices in the same sense: the title must give "some indication of the
+crypt's subject or theme, but not so directly as to give away the answer"; the ciphertext "should not
+itself be a clue — in other words, the puzzle should be just as hard or easy with ciphertext ABCCDBE"; and
+"the more obscure the message, the more important it is to play fair with the solver". Puzzazz supplies the
+matching solver's rule of thumb for the *deliberate* exception: "puzzle constructors love to add tricks, so
+you might find rules violated from time to time, but you should never find them violated accidentally"
+(S2223-39). Together they give a test the record can apply to any claimed Eye mechanism: a violation of an
+observed law (the no-doubles pattern, the flat counts) is admissible only if the trick needs it, and never
+as noise.
+
+**R22 (dated 2016). An official maker built a puzzle designed not to be fully solvable, called it fair, and judged partial solutions on their reasoning.**
+The GCHQ book's own history of the 2015 Director's Christmas card is the strongest counter-example found
+to the assumption that a fair puzzle must eventually be solved by someone:
+
+> "This needed to be something which would appeal to as many people as possible, but which ideally would
+> not be completely solvable by anyone. … No one completely solved the puzzle, although six people got
+> very close – and three of these were chosen to win prizes based on the quality of their reasoning."
+> (S2223-41, Introduction, p. xvii)
+
+Two things follow that bear directly on the owner's statement and on our gate. First, "not completely
+solvable by anyone" was a *design goal*, not an accident, so the fact that the Eyes have resisted expert
+attack for years is not by itself evidence of unfairness or of a wrong model. Second, the adjudication
+rule used when no full solution exists was the quality of partial reasoning — which is the same shape as
+the owner's 98%-plus-equivalence gate, and the same shape as *Cain's Jawbone*'s demand for the method
+(F2223-41).
+
+**R23 (dated 2025). The confirmation solvers actually want is "check my work so far", and multiple solutions can be shipped deliberately.**
+Grant's postmortem reports both halves from a shipped commercial puzzle game. The hint system highlights
+"the location of the earliest step not yet filled in by the player" if the player is on track, or "the
+earliest mistake" if not, and he lists the requirement and the shortfall plainly: it "Requires the puzzle
+to have a logical solution path", and "A 'check my work so far' would have been better for many"
+(S2223-45). Separately, "underclued grids", inspired by "one cell sudoku", are puzzles deliberately left
+with more than one solution to "force players into a logical mindset"; they "turned out to be a
+fan-favourite feature" (S2223-45). This is the modern design literature accepting exactly the position
+Stage 3 found in lateral puzzles — ambiguity is tolerable when the *path* is forced — while the older
+deduction canon (R19) insists the endpoint be unique. The two positions are compatible if what is doing
+the confirming is the incremental check rather than the uniqueness of the end state.
+
+**R24 (dated 2018). The practitioner's "unspoken contract", and the three questions.**
+Bycer's essay states the contract in one sentence and then operationalises it:
+
+> "Great puzzle design is about an unspoken contract between the designer and the player—with the
+> assumption that the player is given all the information they need to solve it, and it's just a matter of
+> parsing it out." (S2223-40)
+
+His three questions — "What is my Goal?", "What's stopping me?", "What do I have to Work With?" — are a
+fairness test that a solver can apply without the maker: if any of the three cannot be answered from the
+material, the puzzle is unfair in his sense. He also names the failure mode that matches our record's
+"designer logic" worry: puzzles solved by the designer's private association rather than the world's own
+rules feel "arbitrary". That is Dudeney's quibble and Wilson's false path restated for games.
+
+**Which rules are stated as rules (second pass).** The second session adds four rule-sets published as
+rules: the NPL cryptogram code (numbers), Nikoli's editorial claims (no special knowledge, no unnecessary
+stress), the GMPuzzles contributor code (unique, logic-only), and the NPL/Puzzazz accident rule. It adds
+one rule stated as a *finding* about players rather than a prescription — Grant's "check my work so far" —
+and one rule that is only practice, with no rule attached: GCHQ's "not completely solvable by anyone",
+which is described but never justified. The earlier split therefore holds and sharpens: makers who write
+*about* puzzles write rules; makers who ship *events* ship artefacts; and the one thing the event makers
+state as a goal is that the puzzle may be unsolvable in full.
+
 ## What the canon predicts about nine messages, eighteen matched windows, and no readable text
 
 These are *predictions of the design literature*, not findings about the Eyes. Each names the source that
@@ -588,6 +707,14 @@ capstone (F2223-87). If the nine Eye bodies are nine feeders to one convention, 
 convention should be confirmable on a subset — roughly six of nine, and certainly not all nine. Prediction:
 a correct model can be checked by three bodies read consistently, with the rest as confirmation. A model
 that only "works" when all nine are taken together is, by this rule, under-determined rather than elegant.
+
+**P9. Where readings are ciphertext-equivalent, the confirmation cannot be "it is the only consistent solution".** Browne's 2015 result (R20) says that when several solutions exist the solver can only recover the setter's by repeating the setter's decision order, which no solver can be required to guess. The record already knows that ring-type near-class models admit thousands of ciphertext-equivalent plaintexts. Prediction: a correct Eye trick must produce an *order-independent* confirmation — a property of the whole ciphertext that is the same whichever window or body the solver starts from, the way the no-doubles law is order-independent. Cheapest contradiction: find that the eighteen windows only agree under a convention that depends on which window is fitted first.
+
+**P10. A fair substitution would have left footholds, and the Eyes' counts are the opposite.** The only quantified cipher-fairness code found (R21) caps singletons at six and asks for at least eighteen distinct letters in a 75–90-letter crypt. With 83 values over 1,027 glyphs and nearly flat counts, almost every label is used about a dozen times — so the Eyes are *not* short of repetition; what they lack is any repeated structure that behaves like a word. Prediction: the footholds, if any, are in the geometry (the eighteen windows, the shared openings), not in label frequency; a model whose only evidence is frequency is out of contract before it starts. Cheapest contradiction: exhibit a frequency-based statistic on the published glyphs that predicts continuation in a held-out window.
+
+**P11. "Never violated accidentally" makes the no-doubles law evidence, not noise.** The cipher genre's own rule (R21, F2223-98) is that a maker may break a rule on purpose but must never break it by accident. Prediction: the no-adjacent-doubles property of the nine bodies is either the deliberate signature of the mechanism or an artefact of how the glyphs were produced; it should not be treated as a coincidence to be averaged away. Cheapest contradiction: a documented maker statement that the glyph stream was filtered mechanically for aesthetics, which would make the law a production artefact rather than a cipher property.
+
+**P12. "Not completely solvable by anyone" is compatible with fair, so non-solution is not evidence.** GCHQ's own 2015 card was designed so that it would "ideally not be completely solvable by anyone", and the prizes went to the closest reasoners (R22). Prediction: no argument of the form "a fair puzzle would have been solved by now" is admissible for the Eyes; the admissible arguments are about the material, and the gate's shape (98% plus certified equivalence — a reasoning-quality test) is the one this precedent supports. Cheapest contradiction: a maker statement that the Eyes were meant to be fully solved by an ordinary solver in one sitting.
 
 **The three-part account, itemised against the Eye record.** The task names three parts — all information
 present, one overlooked assumption, a decisive confirmation once the trick is seen — and the sources give
@@ -691,6 +818,29 @@ each a testable form. This table is the answer in one place; nothing in it was r
 | F2223-85 | puzzle statement | Dudeney's Miller's Puzzle secures uniqueness by a minimality clause: "As the Miller has stipulated in effect that as few bags as possible shall be moved, there is only one answer to this puzzle, which everybody should be able to solve" (S2223-1, puzzle 3). |
 | F2223-86 | usage | Two senses of "fair" in the canon: equitable division (the cellarman's dole must be "fairly made"; the Manciple asks how the money "shall be fairly divided") versus fair play in the detective sense (information withheld) (S2223-1, puzzles 76 and 65). |
 | F2223-87 | design rule | Metapuzzles "should generally be solvable with about three-fourths of the round puzzle answers. It definitely shouldn't require all of them", because a broken feeder should not block the capstone; 66–75% is the stated target (S2223-13, §5c). |
+| F2223-88 | design rule | Uniqueness "guarantees that challenges can be solved by deduction alone, without guesswork or ambiguity", keeps setter and solver "playing from the same rule set without the need to make assumptions about implied or hidden rules", and "makes challenges self-checking; if the player has deduced a solution, then it must be the correct one" (S2223-35, §4). |
+| F2223-89 | design rule | Relative uniqueness (picking a reading because the alternative would be ambiguous) fails in general: "To derive the same solution as the setter, the solver would have to follow the same sequence of decisions in the exact same order, but there is no way to enforce this in practice"; a three-solution Slitherlink yields two different "deduced" answers (S2223-35, §3.1). |
+| F2223-90 | maker position | Nikoli "categorically state that uniqueness should not be exploited in this way to solve Kakuro, or any of their other pure deduction puzzles", yet "uniqueness is generally assumed for such puzzles rather than explicitly stated" (S2223-35, §2–3). |
+| F2223-91 | design rule | Quoted from a designer: "Puzzle creators, not only solvers, mustn't defy rules, either" (Higashida, in S2223-35, §3, citing IFIP AICT 333, 2010). |
+| F2223-92 | contributor rule | "A Grandmaster Slitherlink will have a unique solution that can be reached by logic alone" — an outlet's published design code for contributors (S2223-36). |
+| F2223-93 | maker claim | Nikoli: "Our carefully reviewed puzzles will not cause solvers unnecessary stress. They don't require high levels of knowledge or any complicated hypothesis" (S2223-37). |
+| F2223-94 | maker claim | Nikoli: "The expert may think they have figured out a trick the puzzle creator has hidden in the puzzle, but then walk straight into a trap" — traps are authored and expected even in easy puzzles (S2223-37). |
+| F2223-95 | fairness code | NPL cryptogram rules "designed to ensure that they are fair to the solver": 75–90 letters; "no more than six singletons"; "at least 18 different letters" as a guideline; "ideally, no more than four proper nouns" (S2223-38). |
+| F2223-96 | fairness code | A cryptogram's title must give "some indication of the crypt's subject or theme, but not so directly as to give away the answer" (S2223-38). |
+| F2223-97 | fairness code | The ciphertext must not itself be a clue: "the puzzle should be just as hard or easy with ciphertext ABCCDBE" (S2223-38). |
+| F2223-98 | solver rule | "Puzzle constructors love to add tricks, so you might find rules violated from time to time, but you should never find them violated accidentally" (S2223-39). |
+| F2223-99 | design rule | "Great puzzle design is about an unspoken contract between the designer and the player—with the assumption that the player is given all the information they need to solve it, and it's just a matter of parsing it out" (S2223-40). |
+| F2223-100 | fairness test | A fair puzzle must answer three questions from the material alone: "What is my Goal?", "What's stopping me?", "What do I have to Work With?"; puzzles solved by "designer logic" rather than the game's own rules feel arbitrary (S2223-40). |
+| F2223-101 | maker practice | GCHQ's 2015 Christmas-card puzzle "needed to be something which would appeal to as many people as possible, but which ideally would not be completely solvable by anyone"; "No one completely solved the puzzle, although six people got very close – and three of these were chosen to win prizes based on the quality of their reasoning" (S2223-41, p. xvii). |
+| F2223-102 | maker practice | GCHQ's hints are general topics, not answers: "These are all presented as general hints, not specific to any particular question. Hence by looking at the Hints, you aren't cheating – so you can still give yourself full credit when you solve the puzzle you were stuck on" (S2223-41, p. xxi); the book also says the puzzles get easier "once you are attuned to the mindset of the setters" (S2223-41, S2223-42). |
+| F2223-103 | maker practice | The 2015 card's later stages included puzzles "some hidden, and some with more than one answer" — a maker shipping ambiguity inside one published puzzle (S2223-41, p. xvii). |
+| F2223-104 | design finding | In a shipped puzzle game, the hint system highlights "the location of the earliest step not yet filled in by the player" or "the earliest mistake"; it "Requires the puzzle to have a logical solution path", and "A 'check my work so far' would have been better for many" (S2223-45). |
+| F2223-105 | design practice | "Underclued grids", inspired by "one cell sudoku", are deliberately shipped with more than one solution to "force players into a logical mindset"; they "turned out to be a fan-favourite feature" (S2223-45). |
+| F2223-106 | design method | "Forward design": "Design the puzzle's logical steps in the same order that the solver will experience them" (S2223-45). |
+| F2223-107 | definition | A puzzle is "a problem with defined steps for achieving one or more defined solutions, such that the challenge contains all information needed to achieve its own solution"; "Puzzles are solved. Games are won" (S2223-43). |
+| F2223-108 | convention | Crossword grid rules as a constructor lists them: "Fully-crossed: e.g., each (checked) letter appears in both an Across and Down clue"; a theme puzzle's reveal entry "usually … appears last" (S2223-44). |
+| F2223-109 | usage (thin) | A 2017 game-design essay uses "fair" once, as a felt quality — "the solution is cunning but fair" — with no rule attached (S2223-46). |
+| F2223-110 | maker intent (thin) | Selinker on the physical bookmark sold with a puzzle novel: "Using it like a guide to mark where you are in the maze as you flip around, it will both help you and confound you" (S2223-47). |
 
 ## Ideas
 
@@ -709,6 +859,11 @@ the published text only; none narrows a cipher family and none touches a fitted 
 | I2223-8 | NOT RUN (gathering) | **Late-trick analogy test.** Z340's missing piece was an unannounced operation applied before substitution. Prediction: if the Eyes' trick is of that type, the window repeats should be consistent with a single global permutation applied before the label map — a cheap structural check on the published windows. Cost: 1–2 h, no fitting. |
 | I2223-9 | NOT RUN (gathering) | **Three-sentence audit.** For any candidate Eye model, write the click sentence (what becomes visible), the trigger sentence (the specific, findable, necessary element that makes it visible), and the confirmation sentence (how the solver knows within seconds). Prediction: no current Eye model can complete all three, which is why every claimed read needs a scorer; the correct one should. Cost: 1 h per model, reading only. |
 | I2223-10 | NOT RUN (gathering) | **Global-continuity check (Cain's analogue).** The strongest historical check was that a single ordering made 100 pages read continuously. Prediction: a correct Eye trick makes all nine bodies read under one convention, so the cheapest disconfirmation of any proposed trick is that it decodes one body and not the others. Cost: 1 h per trick proposal, structural. |
+| I2223-11 | NOT RUN (gathering) | **Singleton/foothold audit.** The only quantified cipher-fairness code caps singletons at six and asks for ≥18 distinct letters in 75–90 letters. Prediction: the Eyes have far more repetition than a fair cryptogram and still no word-shaped foothold, so the correct model must create footholds structurally; a model that needs frequency footholds is out of contract. Cost: 30–60 min, counting only, no fitting. |
+| I2223-12 | NOT RUN (gathering) | **Order-independence test.** Browne's relative-uniqueness failure says a confirmation that depends on search order is not a confirmation. Prediction: the correct convention makes the eighteen windows agree whichever window is fitted first; the current frames do not. Cost: 1–2 h, structural, published windows only. |
+| I2223-13 | NOT RUN (gathering) | **Deliberate-vs-accidental audit.** The genre rule is that a broken rule must be the trick, never an accident. Prediction: either the no-adjacent-doubles law is a designed signature (and should interact with the mechanism) or it is a production artefact; if neither, the law is being mis-modelled. Cost: 1 h, reading plus counting. |
+| I2223-14 | NOT RUN (gathering) | **Title test.** A fair cipher puzzle's title indicates the subject "but not so directly as to give away the answer". Prediction: the shared opening glyph and the fifteen header positions are a title-like pointer to the subject (a key, a place, a language), not the answer itself; testing means asking whether the header can be read as a subject-naming token under any candidate convention. Cost: 1–2 h, structural. |
+| I2223-15 | NOT RUN (gathering) | **"Check my work so far" inventory.** The shipped-game finding is that solvers want a local, incremental check, and that underclued puzzles work when the *path* is forced. Prediction: the Eyes should offer at least one body or window that can be checked on its own before the whole is read; the cheapest test is to ask which single body has the most self-consistent internal repetition. Cost: 1 h, counting only. |
 
 ## Found, not read
 
@@ -744,6 +899,31 @@ the published text only; none narrows a cipher family and none touches a fitted 
 - *The Moscow Puzzles*, Smullyan's puzzle books and Gardner's *Aha! Insight* / *Aha! Gotcha* prefaces —
   not attempted; the canon's rule set was already saturated by S2223-1 to S2223-7.
 
+- *The New York Times* crossword submission guidelines (page dated 18 Oct 2021) — the primary specs page
+  returned HTTP 403 ("Please enable JS and disable any ad blocker"); the rules are present here only as
+  quoted by S2223-44, and are not counted as a separate source.
+- Atlas Obscura, "Inside Japan's Cult-Favorite Puzzle Laboratory" (article on Nikoli) — blocked by
+  Cloudflare on one attempt; not read, not counted. Nikoli's own page (S2223-37) was read instead.
+- Cruciverb, crossword-construction article (URL guessed, not found through a link) — Cloudflare block;
+  not read. The grid rules were taken from S2223-44 instead.
+- *The Guardian*, cryptic-crossword guides ("A–Z" and "How to solve cryptic crosswords"), 2017 — both
+  returned HTTP 403; not read. This is the one place where a magazine's own construction doctrine would
+  have added something (the Ximenean "every word must work" rule) and it could not be obtained.
+- Gardner, *Aha! Insight* and *Aha! Aha! Insight* — archive.org metadata lists both as
+  `access-restricted-item: true` (`ahainsight00gard`, `ahaahainsight00gard`); lending-restricted, so the
+  earlier note's "not attempted" is now a recorded negative. Gardner is still present only via S2223-2.
+- Browne, "The Nature of Puzzles", *Game & Puzzle Design* 1(1) — the guessed PDF path returned a 288-byte
+  404; the same journal's sample PDF (S2223-35) was read instead, and the definition came from S2223-43.
+- *The Crossword Constructor's Handbook* (Berry) — only a chapter list is publicly visible (via S2223-44's
+  reading list); no body read, not counted.
+- Paul Sloane's own sites — `lateralpuzzles.com` returned a 16-byte empty response and
+  `destination-innovation.com/lateral-thinking-puzzles/` returned 404 on this attempt. The Stage 3 gap in
+  Sloane's own rule statement therefore stands as recorded in the first session.
+- *The GCHQ Puzzle Book II*, "How to Solve a Cipher" (p. 183) — named in the sample's contents but not
+  included in the sample; the book's stated solving advice is therefore unread, not counted.
+- *The GCHQ Puzzle Book* full preface — the publisher's public sample (S2223-41) covers pp. xvi–xxii only;
+  the Princess of Wales preface and the Director's foreword are not in it and were not read.
+
 ## Limits
 
 - No Eye statistic was computed, no glyph rendered or counted, and no cipher family narrowed. Nothing here
@@ -763,8 +943,18 @@ the published text only; none narrows a cipher family and none touches a fitted 
   says nobody knew (F2223-65), so "the maker holds the key" is a genre norm, not a law.
 - Loyd's prefaces are maker-voiced but posthumous; they are cited as the books' own statements, and
   quotations from the two OCR'd scans are corrected only where the scan is visibly broken (bracketed).
-- Nothing here was tested. The eight predictions in the section above are inferences from the sources, not
-  results, and the ten ideas are costs, not findings.
+- Nothing here was tested. The twelve predictions in the section above are inferences from the sources, not
+  results, and the fifteen ideas are costs, not findings.
+- Second-session caveats: S2223-38 is a club article by four named authors, undated on its page (the site's
+  section page carries a 2025-06-23 revision and the read copy is the 2026-07-13 archive snapshot); its
+  numbers are one magazine's house rules, not a universal code. S2223-35 is a four-page "Short Note" from a
+  journal sample, so its argument is compressed. S2223-41 and S2223-42 are publisher samples (pp. xvi–xxii
+  and the Book II introduction), not the whole books. S2223-45 is a slide deck, so its statements are slide
+  text rather than spoken argument. S2223-37 is the publisher's own marketing page — its fairness claims
+  are self-description, not audited practice. S2223-44 is undated and quotes the NYT specs second-hand;
+  S2223-46 and S2223-47 are thin and are used only as evidence of how practitioners talk, not as doctrine.
+  The uniqueness rule attributed to Nikoli is Browne's report of it (S2223-35), not a statement on Nikoli's
+  own English page, which says nothing about uniqueness.
 
 ## Receipts
 
@@ -775,8 +965,11 @@ the published text only; none narrows a cipher family and none touches a fitted 
 - [`results/gather_2223_20261201/CHECKPOINTS.md`](../../results/gather_2223_20261201/CHECKPOINTS.md)
   — the stage clock.
 
-The text extracts themselves sit in the ignored `results/gather_2223_20261201/generated/` area (1.4 MB
-before the Amusements preface, 2.4 MB after), because the repository's `.gitignore` excludes
-`results/**/generated/`. The TSV records each file's byte count and a 16-hex SHA-256 prefix so a later
-reader can re-fetch and check; the twenty PDFs and HTML dumps (about 18 MB) were deleted after
-extraction.
+The text extracts themselves sit in the ignored `results/gather_2223_20261201/generated/` area, because
+the repository's `.gitignore` excludes `results/**/generated/`. The TSV records each file's byte count and
+a 16-hex SHA-256 prefix so a later reader can re-fetch and check; the twenty PDFs and HTML dumps (about
+18 MB) from the first session were deleted after extraction. The second session's extracts are in
+`generated/ext2/` (eleven text files, about 235 KB); its PDFs and HTML dumps (the two GCHQ samples, the GDC
+deck, the journal PDF, and five page dumps, about 31 MB) were deleted after extraction, and its blocked
+responses (NYT, Atlas Obscura, Cruciverb, the Guardian, the dead Sloane hosts, the Gardner error page) were
+deleted without being kept.
