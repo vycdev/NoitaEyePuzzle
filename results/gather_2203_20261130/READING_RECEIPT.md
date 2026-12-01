@@ -11,3 +11,8 @@ Start 2026-11-30 23:56:03 UTC; 180-minute wall deadline 2026-12-01 02:56:03 UTC.
 - 00:00:57–00:01:20: read 1908 British and New Zealand correspondence, items 80–84, F-8 pp. 36–37; download attempt and searches excluded.
 - 00:01:33–00:01:55: read Popham's already-credited 1803 instructions on retransmission and vocabulary mode; full worked message not located. No new source count.
 - 00:02:58–00:03:20: checked 1903 regulations VI–IX against printed scan pp. 14–15 (PDF pp. 28–29); footnotes explicitly identify deleted 1896 provisions. Corrected syllable-level wording.
+- 00:04:09–00:04:35: ABC fourth-edition example compared with the printed supply table at p. 279; the table supplies adjacent large, moderate and small variants. Source navigation excluded.
+- 00:04:46–00:05:15: Bellovin’s 2009 preliminary paper §3, pp. 4–8, and bibliography reference 33. Its examples concern a 1909 Bentley edition; no new audit of the vocabulary was performed.
+- 00:05:20–00:05:47: Everybody’s Pocket Code, 1911 instructions pp. viii–ix and specimen no. 2 pp. xix–xx. The index supplies names and a half-word lookup, while transport charging treats plain words and unpaired halves separately.
+- 00:06:34–00:06:46: 1918 Bentley terminational-order worked second example, PDF p. 321, verified from printed page; exact search and image rendering excluded.
+- 00:07:45–00:08:07: 1945 Bentley pp. 777–779, mutilation instructions and EDANO worked example, OCR text. PDF search and tooling excluded.

@@ -2,4 +2,4 @@
 
 Bentley's phrase books show how shared lookup tables, fixed word boundaries and local instructions let clerks combine units and interpret numbers. Historical rules and stated error protections differ by edition; this checkpoint is gathering only and does not identify an Eye layout.
 
-No new Tier 1 idea rows. Partial source, information and idea counts: 6 / 10 / 0. The requested 120 minutes of active reading and remaining sources are outstanding; do not treat this as a completed run.
+No new Tier 1 idea rows. Partial source, information and idea counts: 8 / 15 / 0. The requested 120 minutes of active reading and remaining sources are outstanding; do not treat this as a completed run.
