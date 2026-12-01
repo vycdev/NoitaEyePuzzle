@@ -1,3 +1,57 @@
+<!-- Step 2210 rows, lane 1, 2026-12-01 -->
+
+# Step 2210 — the museum interview read
+
+The 2021 Finnish Museum of Games interview has a volunteer English translation for its first twenty-three minutes, so I read that part in clean English and used local Finnish speech recognition for most of the rest. The most useful new statement is that content went into the public Friday beta by one developer without telling the other two, which supports the "one unofficial secret each" account with a mechanism rather than a restatement. A second new statement is that Arvi Teikari implements borrowed features from games he has barely played, using only what he read on the internet, which predicts that a borrowed rule here would follow a one-paragraph description rather than the scholarly algorithm. The panel also says that the hand-decorated ruined temples were left unfinished by Teikari and completed ornamentally by Tiihonen, and that the HP-hearts file-name prank was aimed specifically at the most active datamining players. Nobody mentions the Eye messages, a cipher, an alphabet or a plaintext, and no readable text appeared.
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| F2210-1 | Gathering; no test | Amara translation, 0:01–1:43: the museum event reserves "two hours", so questions spread over production history; "December 12th is the last day" of the exhibition. [Report](gather/GATHER_2210.md#information) |
+| F2210-2 | Gathering; no test | 2:17–2:31: the developers "have also been involved in the making of the exhibition, along with the community". Context for the lore sheet's display, not attribution of any line. |
+| F2210-3 | Gathering; no test | 3:51–4:13 Tiihonen: content designer of "all kinds of things the player can stumble upon". Discoverable content is framed as stumbled upon, not as authored puzzles. |
+| F2210-4 | Gathering; no test | 5:39–5:59 Teikari: "I'm not a programmer… some things did require scripting… I won't say what the difference is." Separates authorship by skill; a mechanism of the Eyes' kind sits on the other side. |
+| F2210-5 | Gathering; no test | 12:06–12:18: "We celebrate the fact that the player can freely break the game." Rule-breaking is a stated value. |
+| F2210-6 | Gathering; no test | 13:01–13:37: ordinary numbers stay under a thousand, but seekers reach "quintillions"; "For those who seek it, the game can offer very large numbers." Extreme depth is designed. |
+| F2210-7 | Gathering; no test | 19:02 and 20:08–20:36: "What can we steal without anyone noticing"; borrowing "will vastly change shape… even direct inspirations will not produce a copy". |
+| F2210-8 | Gathering; no test | 21:15–21:34: NetHack played ten hours at seven, then read about on the internet; "I have no idea how they work in the original game… Sort of my own 'bastardized' version." A secondhand-rule habit. |
+| F2210-9 | Gathering; no test | 22:51–23:20: late additions "maybe a bit beyond" reasonable "will find its place"; "The risk… is quite small." Late content was not vetted for balance. |
+| F2210-10 | Gathering; no test | Untimed entry 44: "Antti joined at the beginning of 2020, or at the very end of the previous year – as a sort of Arvi replacement". Dates the fourth developer. |
+| F2210-11 | Gathering; no test | Untimed entries 39–43: a six-month health resignation and a 2020 six-month break, returning as a freelancer. Two long absences of one developer. |
+| F2210-12 | Gathering; no test | ASR 0:59:10–1:00:00: "mä päätin laittaa sen, koska voin"; "salaisen talviluolaan numero 73… ja siellä se sitten on edelleen". Placement is one person's arbitrary decision and persists. |
+| F2210-13 | Gathering; no test | ASR 1:00:00–1:00:40: "olen paljon stalkannut Discordissa keskustelua ja nauranut pahan ilmisesti"; "emme ole lähes kaikista perillä, mitä sä oot sinne laittanut". Teammates do not track each other's additions. Same claim as F2207-3, earlier body. |
+| F2210-14 | Gathering; no test | ASR 1:02:20–1:03:10, medium-model recheck: "enpä sano tästä Ollille ja Petrille yhtään mitään, ja pistän se vaan mukaan ja katson miten pelaajat reagoivat"; adding that a couple of times he had to tell them afterwards because it was "vähän liian" much. Hidden content entered the public beta unannounced to teammates. |
+| F2210-15 | Gathering; no test | ASR 1:21:10–1:22:05: "Minulla oli tosi pitkään hankalaa sisäistää, että mikä näiden tarkoitus on… Easter-eggeinä vai tarjoaako se jotain pelillistä sisältöä". Off-route purpose was an open question inside the team. |
+| F2210-16 | Gathering; no test | ASR 1:22:35–1:23:30, medium-model recheck: asked about design documents, the denial is a fragment ("se ei ole design-dokumentteja"); the clear sentence is "täytyy tietää, että miksi teet sitä sisältöä… minkälaista haastetta tai muuta arvoa mä tarjoan pelaajalle". No document produced in the exchange. |
+| F2210-17 | Gathering; no test | ASR 1:24:55–1:26:05: useless content "voi piilottaa jollekin… tai tehdä siitä tosiaan harvinaisen"; "Jos samaa tarvitaan jokaisella pelikerralla, niin se ei enää [toimi]". Rarity is the design lever. |
+| F2210-18 | Gathering; no test | ASR 1:29:15–1:29:35: "paljon tyhjää maastoa… jos tulee meille joku hauska jippo… salaisuus tai yllätys tai koriste, niin laita se vain". The makers' own secret/surprise/decoration taxonomy. |
+| F2210-19 | Gathering; no test | ASR 1:41:45–1:42:40: "tehdä jäynää niille aktiivisimmille pelaajille"; HP hearts file name → tentacle monsters; "dopamiinipursketta aivoissa". The file-name bait restated by its author, aimed at dataminers. |
+| F2210-20 | Gathering; no test | ASR 1:44:35–1:45:35: Purho's idea of content "vaarallisuudeltaan aivan käsittämättömän vaarallista… ei mielekkäästi kohdattavaa… kaikkein intohimoisimmille pelaajille". Sets the intended audience for very hard secrets. |
+| F2210-21 | Gathering; no test | ASR 1:45:40–1:46:00: "hirvittävän paljon enemmän kuin mitä pinnan päälle… näkyy". A quantity belief, not a solvability claim. |
+| F2210-22 | Gathering; no test | ASR 1:46:15–1:47:20: 11 artifacts normally, one player reached 552, boss HP unprintable, "piti lisätä päivityksessä mahdollisuus ymmärtää niin suuri luku". The makers adapted to an exploit. |
+| F2210-23 | Gathering; no test | ASR 1:50:05–1:51:10: a beginner-death question answered with Dwarf Fortress and "losing is fun". Closing audience questions are not about secrets. |
+| F2210-24 | Gathering; no test | ASR 1:54:40–1:55:20: OST volume 3 at "Final Final Master" stage, "toivottavasti pian". Dates the soundtrack, nothing about the puzzle. |
+| F2210-25 | Gathering; no test | ASR 1:34:20–1:34:55: "tämä on anarkistinen projekti ja prosessi"; each added what he liked and "muilla on ollut pähkäilemistä… mikä näitä yhdistää". Coherence was retrofitted. |
+| F2210-26 | Gathering; no test | Whole body and question inventory: the only question mentioning secrets asks whether they still follow players' reactions (1:40:05); nothing asks how a secret works. Against F2204's summary, the refusal covers secret rules, not design history. |
+| F2210-27 | Gathering; no test | ASR 1:09:40–1:10:40: hand-made ruined temples and rooms left unfinished by Teikari, finished ornamentally by Tiihonen ("Anttimaista ilmettä"). Names who did the decorative finishing of the inscribed rooms. |
+| F2210-28 | Gathering; no test | Full *A Brief Guide to the Celestial Ruby* (6,045 words, the work the shipped orb plan names): zero occurrences of letter, alphabet, character, writing, figure, glyph or cipher; the sheet's phrase reads "It is neither religious nor wise to judge that of which you know nothing". The alchemical source carries no writing-system vocabulary. [Report](gather/GATHER_2210.md#information) |
+| F2210-29 | Gathering; no test | *Turba Philosophorum* (1896 Waite, 51,205 words): the alchemists "have not set forth in their books the manifest disposition, lest every one should become acquainted therewith". A concealment topos with no method — alphabet, glyph and cipher each appear zero times. [Report](gather/GATHER_2210.md#information) |
+| F2210-30 | Gathering; no test | 2026 Tiihonen interview on his own game: puzzles should have clear constraints, predictable mechanics and be solvable "just by looking… and picturing the solution in their head". A visible-constraints ideal from one of the four, who says he did not make the Eyes. [Report](gather/GATHER_2210.md#information) |
+| F2210-31 | Gathering; no test | ASR 1:18:00–1:18:50: as a solo developer he could "nysvätä viikkokausia jonkun täysin turhan asian kanssa", toil for weeks over something completely useless; in a team that time is someone else's too. The licence for obsessive optional detail. [Report](gather/GATHER_2210.md#information) |
+| I2210-1 | NOT RUN (gathering) | Deferred. If the Eye rule was borrowed secondhand (F2210-8), it should be statable in one wiki paragraph with one personal simplification, needing no external table. Test: the one-paragraph textbook versions of common classical ciphers over 83 labels, checked for no adjacent equal pair and the shared 20–24 symbol opening. ~4 h. |
+| I2210-2 | NOT RUN (gathering) | Deferred. If a hint exists, it should be a short identifier string that is semantically wrong for its object, like `HP hearts` naming a tentacle monster (F2210-19). Test: inventory identifier strings at the Eye sites against a naming-convention baseline. ~3 h. |
+| I2210-3 | NOT RUN (gathering) | Deferred. If one panel is decoration rather than message (F2210-18), a rule fitted to eight panels should fail on the same ninth every time. Test: leave-one-out fit inside one frozen family, recording which panel is the outlier. ~4 h. |
+
+# Folded pending rows from step 2206 (lane 2, gathering)
+
+Four deferred literature proposals, folded from `notes/pending/step2206_IDEAS_ROWS.md` (file removed). All are **NOT RUN**; source note [GATHER_2206](gather/GATHER_2206.md).
+
+| ID | Status | Hypothesis and deferred test |
+| --- | --- | --- |
+| gather2206-A | NOT RUN | With 83 labels and 1,027 symbols only the L=1 and L=2 block entropies are estimable, so an entropy-convergence curve cannot place the source in the IID, order-R or hidden-Markov class; test on 32 fresh plants per class. ~2 h. |
+| gather2206-B | NOT RUN | The no-adjacent-equal support violates strict positivity in spectral-HMM guarantees, so such attempts need multi-symbol tables or no guarantee; compare a 2-symbol-table spectral estimator against unifilar Bayesian inference on plants. ~3 h. |
+| gather2206-C | NOT RUN | Any hidden-state claim needs a null preserving both the no-double support and the shared opening tree; a permutation null breaks both and 19–39 surrogates cannot support a 95% test. Build the null generator with controls. ~1 h. |
+| gather2206-D | NOT RUN | If the shared opening is a synchronisation prefix, opening positions should be less informative about later symbols than interior ones; compare held-out predictive information on 16 planted bodies. ~1 h. |
+
 <!-- Step 2207 rows, lane 1, 2026-12-01 -->
 
 # Step 2207 — the makers' own words on secrets, hints and datamining

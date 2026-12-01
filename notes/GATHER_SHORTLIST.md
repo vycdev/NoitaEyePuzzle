@@ -22,3 +22,11 @@ Twenty untested ideas from the gathering notes, ranked by a judgment of plausibi
 18. [I2142-1](gather/GATHER_2142.md#ideas) Local affine windows must share one injective chart. It closes a stated gap in the published window filter. About 60–100 minutes.
 19. [I2151-1](gather/GATHER_2151.md#ideas) Shuffling within a complete span preserves its repeat multiplicities. With independently supplied spans, compare transferred agreement against exact-order and matched shuffle controls. About 1–2 hours.
 20. [I2166-1](gather/GATHER_2166.md#ideas) A common comma-free pair dictionary forbids aligned tails followed by aligned heads. The fixed framing gives a precise held-out comparison, conditional on that dictionary premise. About 45–60 minutes plus under one CPU minute.
+
+## Addendum after step 2210 (December 1, 2026)
+
+Step 2210's three proposals all cost 3 h or more, so they are listed separately rather than folded into the ranking above, which is built around 20–90 minute first checks. Reviewed through the step 2210 note: the museum interview yields no glyph idea directly, but it does supply two testable habits — that a borrowed rule is implemented from secondhand descriptions, and that hints are placed in identifier strings.
+
+- [I2210-2](gather/GATHER_2210.md#ideas) Identifier-string hints. If a hint exists it should be a short name that is semantically wrong for its object, the way `HP hearts` named a tentacle monster. About 3 hours, and the cheapest of the three.
+- [I2210-1](gather/GATHER_2210.md#ideas) One-paragraph cipher rules. The borrowed-rule habit predicts a wiki-level rule with one personal simplification and no external table. About 4 hours.
+- [I2210-3](gather/GATHER_2210.md#ideas) One panel as decoration. The makers' own secret/surprise/decoration taxonomy predicts a stable single outlier under leave-one-out fitting. About 4 hours.
