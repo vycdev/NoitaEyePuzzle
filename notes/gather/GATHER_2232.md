@@ -712,11 +712,12 @@ login (EDGE, April 2018). The last two sessions found bodies only by widening th
 negatives rather than new maker speech, and this session's own supply was two PC Gamer bodies and three GamingBolt
 briefs.
 
-**Honest final count: 76 sources (S2232-1 … S2232-76), 69 information items (F2232-1 … F2232-69) and 16 ideas
-(I2232-1 … I2232-16).** Of the 76 sources, ten are dated retrieval-level negatives (S2232-8, -9, -24, -36, -45, -46,
+**Honest final count: 77 sources (S2232-1 … S2232-77), 70 information items (F2232-1 … F2232-70) and 16 ideas
+(I2232-1 … I2232-16).** (The sixth session's line said "16 ideas" by a counting slip; at that point there were 15.
+I2232-16 was added in continuation 6.) Of the 77 sources, ten are dated retrieval-level negatives (S2232-8, -9, -24, -36, -45, -46,
 -61, -65, -68 and -76) and one contributed a single release-date field (S2232-23); F2232-45 and F2232-49 are corrections,
-F2232-57 is a caption-level verification and F2232-66 corrects F2232-62. About eighteen items are "already covered, no
-credit" and are listed rather than counted. Nothing was run, tested, measured or fitted; no glyph was read or measured;
+F2232-57 is a caption-level verification, F2232-66 corrects F2232-62 and F2232-70 corrects F2232-16. About eighteen items
+are "already covered, no credit" and are listed rather than counted. Nothing was run, tested, measured or fitted; no glyph was read or measured;
 the private fixture and the historical answer artifacts were not read, hashed or searched; no login, paywall,
 cookie wall or challenge was bypassed and no external body was contacted.
 
@@ -728,3 +729,45 @@ session's scratch tree was deleted the same way.
 **One environment note.** The Wayback CDX service answered normally at 22:27–22:29 UTC this session, so the earlier
 "temporarily offline" reading (F2232-62) was an outage of that hour, not a policy change; nothing was retried more than
 once.
+
+## Continuation 6 — seventh session, 22:33 → 22:39 UTC (same step)
+
+This pass took the last unread label in the maker-side build record: the **file-version row that itch prints on each
+devlog post**. It found no maker statement and no new build date, and it **corrects** one reading this note drew from
+those labels. The lane's remaining routes named in `~/eyeloop/RESEARCH_STATE.md` (the museum VOD, the 2021 survey
+results, the CoG keynote slides) were already closed by the earlier sessions, so nothing there was reopened.
+
+Method note. Eleven of the devlog's posts were fetched through the same public index used in the earlier sessions and
+each page's `span.version_name` row was read with a one-line regex; no download, no login, no archive needed. The
+devlog index lists the posts oldest-and-newest in one page, and the pages carry the file row only where a build was
+attached.
+
+### Sources read in this session
+
+| ID | Body and scope actually read |
+| --- | --- |
+| S2232-77 | [nollagames.itch.io/noita devlog](https://nollagames.itch.io/noita/devlog) index (38 post URLs) and **twelve** post pages read for their file rows only: the 1.0 post [`187222`](https://nollagames.itch.io/noita/devlog/187222/noita-10-release) plus `bugfixes-jan-25-2025`, `bugfixes-aug-12-2024`, `bugfixes-apr-30-2024`, `noita-epilogue-2-update`, `bugfixes-feb-14-2024`, `bugfixes-jan-18-2024`, `bugfixes-dec-21-2023`, `bugfixes-dec-15-2023`, `bugfixes-dec-13-2023`, `bugfixes-aug-29-2023`, `bugfixes-jun-19-2023`, `bugfixes-mar-11-2023`; post bodies not re-read (already in the register) |
+
+### Information added
+
+| ID | Source, date and short exact quote | What it establishes, and its limit |
+| --- | --- | --- |
+| F2232-70 | S2232-77: the 1.0 post's file row reads "noita-windows.zip 177 MB / **Version 40** / Oct 15, 2020"; the eleven later posts run **Version 12** (2023-03-11), 13, 14, 15, 16, 17, 18, 19, 20 (Epilogue 2, 2024-04-08), 21, 23, **24** (2025-01-25) | **Correction to F2232-16's "version ladder".** The labels are **not one ascending series**: the 2020 1.0 build is labelled 40 while the 2025 build is 24, so the numbers cannot be extrapolated backwards and cannot date anything before 2023-03-11. What survives is the monotonic 12 → 24 run from March 2023 onwards, whose dates still agree with the Steam and GOG tables; the build chronology (F2232-12, F2232-39) is unaffected because it rests on dates, not labels. This is a correction, not a new fact, and earns no build-dating credit |
+
+### Idea added in this session
+
+| ID | Basis | Idea | Prediction about the published glyphs | Rough cost |
+| --- | --- | --- | --- | --- |
+| I2232-16 | F2232-70, F2232-12 | **Per-post upload dating of the itch record.** Each of the 38 devlog posts that carries a build row also prints a version date; read all 38 rows and tabulate post date, version label and version date, then compare with the Steam news timestamps and the GOG build table. Test: do the itch upload times fill any 2019–2020 patch gap in the other two records, and does any post carry two rows (a re-upload) that would date a second build for the same announcement? | **None on values.** It can only sharpen the build chronology, which bounds when the panels existed, never when they were authored; a second row on a post would be the one genuinely new date this route could yield. | ~1 h, 38 public pages. |
+
+### What this session did to the answers
+
+1. **The maker-side build labels are corrected**, not extended: one 2020 label (Version 40) breaks the ladder reading,
+   and the surviving monotonic run starts in March 2023.
+2. **No new maker speech and no new build date.** The English record and the chronology stand exactly as the sixth
+   session left them.
+3. **The lane's remaining named routes are closed** (museum VOD unreadable, survey results unpublished, keynote slides
+   never posted), so this step stops here rather than reopening one of them.
+
+**Scratch.** `results/gather_2232_20261201/generated/c6/` (the index page, the 1.0 post and the twelve post pages, about
+0.6 MB) was **deleted** after the rows above were written; nothing else was created.

@@ -180,3 +180,11 @@ fourth added no glyph check either, so the ranked twenty is unchanged and nothin
 - Two proposals are logged and unranked, because neither predicts a glyph value: [I2232-12](gather/GATHER_2232.md#ideas)
   a provenance census of every English sentence that names the eyes (about 1.5 hours) and
   [I2232-13](gather/GATHER_2232.md#ideas) a coverage check on the museum translation's revisions (about 1 hour).
+
+## Addendum after step 2232, continuation 6 (December 1, 2026)
+
+The last sitting added no glyph check, so the ranked twenty is unchanged. It withdrew one label reading: the itch
+devlog's "Version N" numbers are not an ascending series (the 2020 1.0 build is "Version 40", the 2025 build "Version 24"),
+so only the 12 → 24 run from March 2023 can be read as a ladder. One proposal is logged and unranked:
+[I2232-16](gather/GATHER_2232.md#ideas), a per-post upload dating of the itch record (about 1 hour), which can sharpen
+the build chronology but predicts nothing about glyph values.

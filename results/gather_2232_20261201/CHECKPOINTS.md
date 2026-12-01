@@ -121,3 +121,13 @@ sheet (5,906 bytes, sha256 `c0a4310a87b592f55949c783…`); one Wayback CDX query
 depot/history/branch rows; nine outlet searches returned shells or no Noita item. Reading about 5 minutes
 (22:27 → 22:32); note written afterwards. Scratch `generated/c5/` deleted after the rows were copied out. No test,
 measurement or fit was run; no glyph was read.
+
+## Continuation 6 (seventh session) — 22:33 → 22:39 UTC
+
+Resumed 22:33:44 with `date -u`; readings 22:34:16, 22:34:32, 22:34:42, 22:34:46, 22:34:57, 22:35:09 and 22:36:20.
+Bodies: the itch devlog index (38 post URLs) and twelve post pages read for their `version_name` / `version_date` file
+rows only (the 1.0 post plus eleven posts from 2023-03-11 to 2025-01-25). Found: the 1.0 build is labelled "Version 40"
+while the 2025 build is "Version 24", so F2232-16's "version ladder" reading is corrected (F2232-70); the surviving
+monotonic run is 12 → 24 from March 2023. No maker speech, no new build date. Reading about 3 minutes. Scratch
+`generated/c6/` (about 0.6 MB) deleted after the rows were copied out. No test, measurement or fit was run; no glyph
+was read.
