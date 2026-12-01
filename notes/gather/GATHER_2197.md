@@ -16,6 +16,12 @@ No readable Eye text appeared or was sought; this reading is incomplete.
 | S2197-3 | [Ivan Katić, Reconfigure interview](https://nichegamer.com/reconfigure-interview-dungeon-crawling-puzzles-meet-sci-fi-fps-combat/), September 29, 2026 | Read 2026-11-30 from indexed full interview body; direct page returned 403. Named speaker Antti Tiihonen; forthcoming game. |
 | S2197-4 | [Stuffo App Store version history](https://apps.apple.com/ro/app/stuffo-the-puzzle-bot/id6444358789), versions 1.0.6–1.1.1 | Read 2026-11-30; developer release notes for iOS. |
 
+| S2197-5 | [Petri, Building the dungeon, part II](https://web.archive.org/web/20110924174408/http://www.grimrock.net/2011/09/09/building-the-dungeon-part-ii/), September 9, 2011 | Read 2026-11-30; original maker post in September 24 archive snapshot, entire post excluding comments. The first excerpt was S2172-4; the original is not an additional distinct body. |
+
+| S2197-6 | [Häkkinen, Randomness, original post and comment 234](https://web.archive.org/web/20190220045010/http://druidstone-game.com/randomness#comment-234), February 13, 2019 | Read 2026-11-30; original complete post and named reply in February 20 snapshot. Post overlaps S2197-2, while its maker reply is an additional distinct body. |
+
+| S2197-7 | [Häkkinen, Druidstone moves from preproduction to production](https://web.archive.org/web/20180222120051/http://druidstone-game.com/druidstone-moves-preproduction-production), February 19, 2018 | Read 2026-11-30; full original post, February 22 archive. Negative for a specific clue or glyph instruction; related production change overlaps F2171-3–4. |
+
 ## Information
 
 | ID | Source, date read and brief excerpt | Why it matters and limits |
@@ -29,17 +35,23 @@ No readable Eye text appeared or was sought; this reading is incomplete.
 | F2197-6 | [S2197-3](https://nichegamer.com/reconfigure-interview-dungeon-crawling-puzzles-meet-sci-fi-fps-combat/), 2026-11-30: “return there later” | He aims for most puzzles and secrets to be accessible at first encounter, while some may require exploration and returning; a player can leave a map note. This is a qualified pre-release aim, not a statement that all knowledge is present at the initial location. |
 | F2197-7 | [S2197-4](https://apps.apple.com/ro/app/stuffo-the-puzzle-bot/id6444358789), 2026-11-30: “Tuned tutorial text timings and positions” | Stuffo iOS 1.0.7 dated March 12, 2023 lists adjusted tutorial text timing and placement and an option to disable tutorials; 1.0.6 describes portrait placements. The update records changes, not their original locations or a Noita connection. |
 
+| F2197-8 | [S2197-5](https://web.archive.org/web/20110924174408/http://www.grimrock.net/2011/09/09/building-the-dungeon-part-ii/), 2026-11-30: “place it on the alcove” | Petri’s small example explicitly places an item in a wall alcove using a symbolic map and coordinates; it is a tutorial example, not a released optional clue. The post promises a later account of triggers and puzzle functions. |
+| F2197-9 | [S2197-5](https://web.archive.org/web/20110924174408/http://www.grimrock.net/2011/09/09/building-the-dungeon-part-ii/), 2026-11-30: “changes get instantly refreshed” | Petri describes hot reloading level changes while the game runs, avoiding a return trip to the relevant room. This explains the team’s iteration workflow in 2011, not how players learn a clue. |
+
+| F2197-10 | [S2197-6](https://web.archive.org/web/20190220045010/http://druidstone-game.com/randomness#comment-234), 2026-11-30: “all essential information is open”. | Asked about hidden walls and areas, Häkkinen says the team tried mixing secrets with combat but found searching distracting while concentrating on battle; he says there are some non-combat puzzle missions. This is a Druidstone pre-release account, not a general rule for his other games. |
+| F2197-11 | [S2197-6](https://web.archive.org/web/20190220045010/http://druidstone-game.com/randomness), 2026-11-30: “still going to fix” | Beyond the earlier truncated copy, Häkkinen says enemy actions were then largely deterministic and the team was considering adding variation. The proposal is contemporaneous; it does not establish final shipped behavior. |
+
 ## Ideas
 
 No deferred idea: these sources supply no specific prediction about the published Eye glyphs.
 
 ## Already covered
 
-The forum copy's audio reference is S2194-39; the additional editor sections are not a new source body. The randomness excerpt was found but not credited in GATHER_2176; the different Christmas update in the same aggregation is S2194-32; the supplied-key and prior-puzzles records do not establish clue authorship. Building the Dungeon Part 2 excerpt is S2172-4; the first game's rune manual is S2171-3. Player walkthroughs are S2172-1 and other sources in that report, separate from maker testimony.
+The forum copy's audio reference is S2194-39; the additional editor sections are not a new source body. The randomness excerpt was found but not credited in GATHER_2176; the different Christmas update in the same aggregation is S2194-32; the supplied-key and prior-puzzles records do not establish clue authorship. Building the Dungeon Part 2 excerpt is S2172-4; S2197-5 supplies its full archived original and is not counted twice; the first game's rune manual is S2171-3. Player walkthroughs are S2172-1 and other sources in that report, separate from maker testimony.
 
 ## Found, not read
 
-The complete Grimrock II manual, full Building the Dungeon Part 2, the 2015 talk transcript, original Druidstone diaries and fuller Hapatus posts about teaching rules remain open. The primary Grimrock modding site returned 403 in prior work; RPGWatch's individual Part 2 page returned 403 in this pass. A search result is a locator, not a full-body read. Continue via public archives and named-speaker sources.
+The complete Grimrock II manual, the 2015 talk transcript, other original Druidstone diaries and fuller Hapatus posts about teaching rules remain open. The primary Grimrock modding site returned 403 in prior work; RPGWatch's individual Part 2 page returned 403 in this pass. A search result is a locator, not a full-body read. Continue via public archives and named-speaker sources.
 
 ## Timing and scope
 

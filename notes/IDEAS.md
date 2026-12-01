@@ -1,3 +1,15 @@
+<!-- Folded pending step2202_IDEAS_ROWS.md continuation -->
+
+# Step 2202 pending continuation — incomplete checkpoint
+
+The January 2021 player gallery exposes direct media links for both the discovery view and a cleaned view. Both links are reachable, but neither caption names a numbered panel.
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| F2202-18 | Gathering; no test | The January 28, 2021 LaytonGB gallery exposes a live discovery GIF and a separate cleaned PNG through direct media locators. The gallery captions and its unnumbered attribution were already recorded. [Report](gather/GATHER_2202.md#information) |
+
+<!-- End folded pending step2202_IDEAS_ROWS.md continuation -->
+
 <!-- Folded pending step2203_IDEAS_ROWS.md -->
 
 # Step 2203 lane 2 handoff — partial checkpoint
@@ -73,6 +85,22 @@ No new Tier 1 idea is proposed: the documentary leads do not yet give a distinct
 | Information | [GATHER_2200 F2200-1–5](gather/GATHER_2200.md) | Documentary leads; no search or new cipher result. The 120-minute reading pass is incomplete. |
 
 <!-- End folded pending step2200_IDEAS_ROWS.md -->
+
+<!-- Step 2204 daily entry -->
+
+## Daily summary on December 1, 2026 UTC for step 2204
+
+A museum photograph shows a sheet of early logo designs alongside its original label.
+The label names the sketch artist and donor and dates the design to 2017.
+A separate notebook image shows two possible layouts for a workshop area.
+The records checked do not establish which pages traveled in the later exhibitions.
+No readable Eye text appeared.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2204 / 1 | Gather photographed Noita design pages and their display context. | Continue image, museum and maker-source reading without cipher tests. | **WORKING CHECKPOINT.** [Report](gather/GATHER_2204.md); the timed reading and named continuations are incomplete. |
+
+<!-- End step 2204 daily entry -->
 
 <!-- Step 2199 daily entry -->
 

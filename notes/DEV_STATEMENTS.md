@@ -30,6 +30,8 @@ or link appears there or in the description. The original GIF remains
 unlocated; this visual observation adds no authenticated developer key/rule.
 [Method and narrow scope](GIVEAWAY_VISUAL_SOURCE_20261016.md).
 
+**November 2021 museum coverage locator:** The Finnish Museum of Games’ [creator interview recording](https://www.youtube.com/watch?v=-g7ecK9L7_c) describes its November 21, 2021 event and names Annakaisa Kultima, Arvi Teikari, Olli Harjola and Antti Tiihonen; the recording was published December 9. A [November 15 programme announcement](https://www.v2.fi/uutiset/pelit/35068/Suomen-pelimuseossa-sunnuntaina-Noita-paiva--luvassa-mm-pelintekijoita-pelimusiiikkia-ja-pikapelausta/) listed Petri Purho too, but a planned roster is not proof of attendance. The museum’s separate [mini-documentary](https://www.youtube.com/watch?v=WFKgUGQiuM8) was published November 9 and identifies Teikari, Harjola and Purho. These are locators for official coverage, not new verified Eye statements. [Step 2153](gather/GATHER_2153.md), [step 2204](gather/GATHER_2204.md).
+
 ## October 10 steering: programmer construction examples
 
 Primary implementation examples give concrete vocabulary, but the checked
