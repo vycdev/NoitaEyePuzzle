@@ -19,3 +19,6 @@ Start 2026-11-30 23:56:03 UTC; 180-minute wall deadline 2026-12-01 02:56:03 UTC.
 - 00:09:10–00:09:38 and 00:10:05–00:10:22: ABC fifth edition 1901 preface, cipher example and market table p. 443; checked printed table after locating an Internet Archive copy. Download, rendering and intervening searches excluded.
 - 00:10:44–00:10:59: Friedman 1927 American report, pp. 20, 61–62, on two-letter separation and the proposed removal of pronounceability; this is advocacy, not the enacted Madrid rule.
 - 00:11:40–00:11:54: 1945 Bentley printed p. 1, including the star on `aabec` and dagger on the interleaved numeric entry; extraction and rendering excluded.
+- 00:12:20–00:12:45: 1913 Journal télégraphique, commission report pp. 240–241 on certificate scope, difficult pronunciation and accidental irregularities. Search excluded.
+- 00:14:11–00:14:20: 1918 Bentley hints pp. iv and vi, including private numeric-mode and mixed-code indicators.
+- 00:16:44–00:16:58: Friedman 1928, pp. 40–43 on fixed half-word inventories versus root-and-terminal roles and competing pronunciation constraints.
