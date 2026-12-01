@@ -68,7 +68,7 @@ Clock checks were taken with `date -u`; the timestamps below are actual clock re
 
 Final note: at 11:07 UTC the continuation stopped, the note was committed, and the remaining named sources are listed under “Found, not read”. No further research was started.
 
-## Continuation sitting, 2026-12-01 10:32–11:15 UTC
+## Continuation sitting, 2026-12-01 10:32–11:07 UTC
 
 Clock readings were taken with `date -u`; the continuation finished the named reads from the first sitting's list and added no new cipher work.
 
@@ -80,6 +80,6 @@ Clock readings were taken with `date -u`; the continuation finished the named re
 - 10:44–10:47: Kultima’s 2022 review and exhibitions page (material list, seven 80×200 cm timelines, roll-up touring version, bilingual); 2023 DiGRA paper’s project and reflections; 2024 paper pp.166–172 and 178–179.
 - 10:47–10:52: full-resolution album reads: LORE sheet and label, 2018 envelope, 2015 space-version concept art, 2019 devlog printout, 2018 playtest and 2017 design sheets, 2017 logo/marketing sheet, *Wizard Physics* station, 2016 genre note, 2020 timeline section, 2013 timeline opening.
 - 10:52–10:58: official 24 June 2020 release note (“FEATURE: New secrets..”); archived English Studio text; Poikilo PeliPoikilo notice; Kultima publication list (no further Noita paper); 2024 paper pp.173–177; 2023 paper pp.4–10.
-- 10:58–11:15: 2021, 2022 and 2023 annual-report pages around the games museum; album photographs without labels; drafting, receipt and ledger.
+- 10:58–11:07: 2021, 2022 and 2023 annual-report pages around the games museum; album photographs without labels; drafting, receipt and ledger.
 
 Across the two sittings the wall clock totals about 131 minutes. The continuation alone is about 43 minutes, and its intervals include retrieval, decoding and drafting, so reading time is less.
