@@ -164,6 +164,14 @@ All read 2026-11-30 or 2026-12-01 UTC as specified in the receipt. Excerpts are 
 | F2203-101 | S2203-2, preface p. v, 2026-12-01: “not of necessity a universal two-letter difference” | The author says old public and private supplements founded on the first book’s blank supplement can be used with the second book because its codewords avoided that supplement. He cautions that the combined inventory need not retain the two-letter distance across books and recommends rewriting private supplements with new codewords. Compatibility of meaning and preservation of error spacing are separate claims; neither inventory was independently audited here. |
 | F2203-102 | S2203-2, preface p. vi, 2026-12-01: “provided the recipient will recognise them” | The book says it supplies a codeword for every pair of letters, which can represent a person by initials if the recipient recognizes them; it also suggests pairs for building names. A lookup can faithfully return initials while identification of the intended person still depends on shared context. |
 
+| F2203-103 | S2203-2, preface p. vi, 2026-12-01: “at junctions of subjects” | The author recommends the codeword meaning “fullstop” where adjoining phrases might be ambiguous. This is an optional semantic punctuation instruction; the book does not say that every subject change must have it, and its presence is distinct from a fixed five-letter codeword boundary. |
+
+| F2203-104 | S2203-2, specimen XII p. ix, 2026-12-01: “Throughout this telegram” | The printed example begins with `hoxyv`, instructing the recipient to interpret subsequent U.S.-currency entries as French francs and centimes throughout the telegram. Later amounts `uffed` and `tvany` are displayed as 41,000 and 8,750 francs. Unlike the next-entry rule in specimen XI, this announced interpretation persists across intervening phrases; its scope is supplied by the instruction. |
+
+| F2203-105 | S2203-2, specimens XIII–XIV p. ix, 2026-12-01: “Hooper” | In one printed message the initials `ES` are coded as `fxaux` while `Jenkins` is transmitted as a plain name; another builds `Hooper` from `iloil` for “Hoop” and `gfiky` for “er”. The examples use different conventions for names and require the receiver to recognize how the components fit the surrounding message. |
+
+| F2203-106 | S2203-2, geographical-names guide p. xi, 2026-12-01: “To code” / “Look up” | A two-column aid maps the sender’s name form to the form indexed in the book: for example, `Ankara` directs the clerk to `Angora`, and `Uleiborg` to `Oulu`. Some names are marked recently changed. These are the edition’s lookup conventions, not a claim that every reader would independently choose the same name or spelling. |
+
 ## Ideas
 
 | ID | Origin | Prediction, deferred comparison and cost |
