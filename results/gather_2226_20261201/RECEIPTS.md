@@ -70,3 +70,11 @@ system setting was touched.
 Artifacts kept this session under ignored `generated/gather2226b/` (≈100 KB: two exports, manifest,
 four tool files, two JSON) and deleted at closeout; the counts, quotes and dates above are the record.
 Bodies read this session: S2226-18..22 (five new), ▲ S2226-17 (re-read), S2226-23 (negative re-read).
+
+### Third block requests
+
+`api.github.com` contents listings for six directories (report, cribscan, cribfit, isoscan, deck lab,
+Iterative Field Reports), three commit queries (scoreboard, lattice, FR1/FR207), and six
+`raw.githubusercontent.com` bodies (scoreboard, lattice, FR205, FR206, FR207, plus one index probe).
+Bodies read: S2226-24..28, five new. Nothing fetched twice; the field-report directory listing was
+read as an index only and is not counted as a source.
