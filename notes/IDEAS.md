@@ -1,3 +1,23 @@
+<!-- Folded notes/pending/step2205_IDEAS_ROWS.md 2026-12-01 11:05 UTC -->
+
+# Step 2205 lane 3 handoff — workbook and guide instructions (continued)
+
+The public Eye workbooks and guides agree on the triangle reading rule (centre/up/right/down/left = 0–4, clockwise triangles, 0–82) but publish the rest of the exchange record in pieces; no single document states panel edition, workbook page, per-triangle order, flip, ASCII offset and tool version together. WarFairy's conversion workbook has no readable help text; Muddykat's tools open in read mode `acb` and default to ASCII+32, neither explained in their help.
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| F2205-8 | Gathering; no test | Lymm's Reading Orders page gives “center, up, right, down, left” = 0–4, reads each triangle clockwise from the top-left (bottom-right when inverted), and notes every reading order is a substitution on even/odd trigrams. [Report](gather/GATHER_2205.md#information) |
+| F2205-9 | Gathering; no test | Lymm's Generation page fixes the canonical order E1, W1 … E5 from the datamined 0–8 index and states the native storage: hex words → base 7, 0 null, 1–5 eye values, 6 newline. [Report](gather/GATHER_2205.md#information) |
+| F2205-19 | Gathering; no test | Silmat-Auki's desktop source opens with `selectedMode = acb` and converts ASCII with `+32`; the six enum names are unlabelled in the UI and the default does not match the `abc` label used for the canonical order. [Report](gather/GATHER_2205.md#information) |
+| F2205-20 | Gathering; no test | Silmat-Auki-Online is the only inspected tool that states its offset in prose (“shifted by 32, as was done in the community documents”), defaults to `ASCII32`, and offers six modes plus `ASCII33`/`BASE64` without saying which reproduces the 0–82 view. [Report](gather/GATHER_2205.md#information) |
+| F2205-12 | Gathering; no test | The workbook's “single character string” page is line-by-line eyes; “interleaved trigrams” is the accepted order. A 2025 reader's 201-vs-200 question is explained by that page choice. [Report](gather/GATHER_2205.md#information) |
+| 2205 / 3 · I2205-1 | Open; deferred | Published view instructions name different subsets of panel edition, workbook page, per-triangle order, flip, ASCII offset and tool version; at least one described trigram view should disagree with a prose-only reconstruction by ≥1 cell. Give one documented view and its workbook to two independent readers; compare cells after label normalisation. About 30–45 minutes. [Report](gather/GATHER_2205.md#ideas) |
+| 2205 / 3 · I2205-2 | Open; deferred | A +32 vs +33 rendering differs in every code point but leaves equality/gap patterns identical; isomorph claims are offset-invariant, displayed letters are not. Render one small published row under both offsets and check whether a cited screenshot could have used +33. About 10–15 minutes. [Report](gather/GATHER_2205.md#ideas) |
+
+Step increment: 19 new bodies, 38 information items, 2 ideas. Lane 3 reports about 21 minutes of wall clock and about 38,000 words inspected; it does not claim the 120-minute wall-clock minimum.
+
+<!-- End folded notes/pending/step2205_IDEAS_ROWS.md 2026-12-01 11:05 UTC -->
+
 <!-- Folded step2202 later published precision -->
 
 The later report corrects F2202-24: the underlying western sighting was already known; its named author, exact time and near-immediate archive are the additions.
