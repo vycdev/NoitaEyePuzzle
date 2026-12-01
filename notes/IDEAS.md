@@ -42538,3 +42538,25 @@ An archived 2020 western-world caption links an accessible clip, and seven early
 | F2202-17 | Gathering; no test | A March 4, 2021 Wayback snapshot preserves the bot-linked MP4 conversion of the now-inaccessible East-world GIF, before the later cleaned-image reply. It is a copy of one recording, not another sighting. [Report](gather/GATHER_2202.md#information) |
 
 <!-- End folded pending step2202 continuation at 0057 UTC -->
+
+
+<!-- Folded step2202 continuation at 0102 UTC -->
+# Step 2202 pending continuation — incomplete checkpoint
+
+Wayback also preserves the original March 4, 2021 East-world GIF. It is the same player recording as the previously reported MP4 conversion, not a second sighting.
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| F2202-17 update | Gathering; no test | The original GIF was archived at 13:10:11 UTC, three seconds after its MP4 proxy and before the cleaned-image reply. Both archived encodings are accessible; the live GIF remains unavailable. [Report](gather/GATHER_2202.md#information) |
+
+<!-- End folded step2202 continuation at 0102 UTC -->
+
+
+<!-- Folded step2203 continuation at 0102 UTC -->
+# Step 2203 lane 2 handoff — partial checkpoint
+
+Bentley's phrase books show how shared lookup tables, fixed word boundaries and local instructions let clerks combine units and interpret numbers. Historical rules and stated error protections differ by edition; this checkpoint is gathering only and does not identify an Eye layout.
+
+No new Tier 1 idea rows. Current cumulative counts are 22 sources / 52 information / 0 ideas; since the earlier 20 / 40 / 0 handoff was consumed, the increment is 2 / 12 / 0. The requested 120 minutes of active reading and remaining sources are outstanding; do not treat this as a completed run.
+
+<!-- End folded step2203 continuation at 0102 UTC -->
