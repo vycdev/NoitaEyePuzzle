@@ -62,3 +62,24 @@ Clock checks were taken with `date -u`; the timestamps below are actual clock re
 - 10:44–10:46: read Kultima's 2022 annual review and her exhibitions page. The review lists the donated material types and the seven 80×200 cm timelines surrounded by objects, notes and drafts; the exhibitions page states the touring version substitutes roll-ups for foam boards and is bilingual Finnish/English. Read the 2023 DiGRA streaming paper's research-project and reflections sections (two playable versions; notes, diaries, prototypes; a fan survey on exhibition wishes; research concluded June 2021).
 - 10:46–10:50: re-read the 2024 study's printed pp.166–172 and pp.178–179, including the statement that the developers did not want to talk about their design history while secrets remained unfound, and the 181/183 build count difference between pp.167 and 178. Read two exhibition photographs at full resolution: the devlog printout `Devlog #1144 – Thursday, November 14th, 2019` / `DONE: gen_procedural_has - fix the glitch wand`, and the sketchbook spread headed `UUSI PORTAALI` (also figure 2 and the curator's blog photograph). A public devlog search for `glitch` returned no post.
 - At 10:50 about 18 minutes of wall clock had elapsed; the 120-minute reading minimum remained outstanding.
+- 10:52–10:58: re-read the 2024 paper's printed pp.164–179 (materials, timeline construction, dating limits), the 2023 DiGRA paper's results sections, the 2021 annual report pp.15–18 and the 2022 report pp.18–20. The 2024 study records a 60-reply community survey, a dated development log (HTML) among the donated files, developer comments on drafts through the museum Discord, and the curators' statement that the developers did not want to discuss design history while secrets remained unfound.
+- 10:58–11:04: read the official release note of 24 June 2020 (contains “FEATURE: New secrets..”), the archived English Studio page, the Poikilo PeliPoikilo notice, and the 2023 annual report p.24 again. Confirmed the 2023 programme/annual-report conflict about the Kouvola Noita display and the absence of any object list.
+- 11:04–11:07: closed the note, receipts and ledger rows; reran the research map, its test and the artifact-budget check. The continuation interval totals about 35 minutes; together with the first interval (01:08–02:39, about 91 minutes) the step has about 126 minutes of wall clock, with less separately measured reading. The 180-minute hard limit was not reached.
+
+Final note: at 11:07 UTC the continuation stopped, the note was committed, and the remaining named sources are listed under “Found, not read”. No further research was started.
+
+## Continuation sitting, 2026-12-01 10:32–11:15 UTC
+
+Clock readings were taken with `date -u`; the continuation finished the named reads from the first sitting's list and added no new cipher work.
+
+- 10:32–10:34: prior notes and state brief; Myyrmäki and Finna probes returned challenges and were not bypassed.
+- 10:34–10:37: Capital of Game Art *Pelien Vapaakaupunki* programme, 2022 and 2023 sections; the 2022 list separates a playable Noita station from the Vapriikki exhibition, and the 2023 list names P.O.L.L.E.N instead.
+- 10:37–10:39: Vantaa event-calendar structured record (Tikkurila library, 6–19.11.2023, three exhibitions incl. Noita); Vapriikki past-exhibition list (4.9.–12.12.2021, Studio).
+- 10:39–10:41: museum exhibition page and its dead English link; 2021 annual report printed p.16.
+- 10:41–10:44: 2022 annual report p.19 and 2023 annual report p.24; the 2023 Kouvola entry conflicts with the 2023 programme.
+- 10:44–10:47: Kultima’s 2022 review and exhibitions page (material list, seven 80×200 cm timelines, roll-up touring version, bilingual); 2023 DiGRA paper’s project and reflections; 2024 paper pp.166–172 and 178–179.
+- 10:47–10:52: full-resolution album reads: LORE sheet and label, 2018 envelope, 2015 space-version concept art, 2019 devlog printout, 2018 playtest and 2017 design sheets, 2017 logo/marketing sheet, *Wizard Physics* station, 2016 genre note, 2020 timeline section, 2013 timeline opening.
+- 10:52–10:58: official 24 June 2020 release note (“FEATURE: New secrets..”); archived English Studio text; Poikilo PeliPoikilo notice; Kultima publication list (no further Noita paper); 2024 paper pp.173–177; 2023 paper pp.4–10.
+- 10:58–11:15: 2021, 2022 and 2023 annual-report pages around the games museum; album photographs without labels; drafting, receipt and ledger.
+
+Across the two sittings the wall clock totals about 131 minutes. The continuation alone is about 43 minutes, and its intervals include retrieval, decoding and drafting, so reading time is less.

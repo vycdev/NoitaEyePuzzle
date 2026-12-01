@@ -1,6 +1,6 @@
 # Receipt, gathering step 2204
 
-Lane 1, Tier 1 gathering, 2026-12-01 UTC. Two clock intervals: 01:08–02:39 UTC (first session) and 10:32–12:34 UTC (continuation). This file records the second interval only; the first interval is logged in `CHECKPOINTS.md`.
+Lane 1, Tier 1 gathering, 2026-12-01 UTC. Two clock intervals: 01:08–02:39 UTC (first session) and 10:32–11:07 UTC (continuation). The continuation is shorter than the 120-minute request; the two intervals together are about 126 minutes of wall clock, and reading time inside them is less because retrieval and drafting overlap. This file records the second interval only; the first interval is logged in `CHECKPOINTS.md`.
 
 No cipher experiment, measurement, fit or family narrowing was performed. No Eye input, sealed work, private fixture or historical answer artifact was opened. All downloads went to the ignored `generated/` directory of this results folder.
 
@@ -15,7 +15,7 @@ No cipher experiment, measurement, fit or family narrowing was performed. No Eye
 | 10:41–10:44 | 2022 annual report p.19; 2023 annual report p.24; Kultima’s 2022 review and exhibitions page. |
 | 10:44–10:47 | 2023 DiGRA streaming paper, project and reflections; 2024 paper pp.166–172 and 178–179. |
 | 10:47–10:52 | Album photographs: LORE sheet, 2018 envelope, space-version concept art, devlog printout, two framed notes, logo sheet, Wizard Physics station, 2016 genre sheet, 2020 timeline. |
-| 10:52–10:58 | Official release notes 2020-06-24; archived English Studio page; Poikilo notice; Vantaan or CoGA calendars; 2024 paper pp.173–177; 2023 paper pp.4–10; 2021 report pp.15–18. |
+| 10:52–11:07 | Official release notes 2020-06-24; archived English Studio page; Poikilo notice; Vantaan or CoGA calendars; 2024 paper pp.173–177; 2023 paper pp.4–10; 2021 report pp.15–18. |
 
 Intervals include retrieval, image decoding and drafting. Reading time was not separately measured.
 
