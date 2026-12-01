@@ -1,6 +1,6 @@
 # Gathering shortlist · December 1, 2026
 
-Twenty untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the available step 2207 checkpoint: its maker statements give no glyph idea, so the order below is unchanged; the distinct carrier-form idea from step 2198 is retained in the ledger but is more expensive than the listed first checks. This ordering is a judgment, not a result of any new test.
+Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2216 note (December 1, 2026), which was reading only: its maker- and museum-side sources yield no new glyph idea, so the order below is unchanged and the single glyph check from step 2214 joins at the end. The distinct carrier-form idea from step 2198 is retained in the ledger but is more expensive than the listed first checks. This ordering is a judgment, not a result of any new test.
 
 1. [I2140-3](gather/GATHER_2140.md#ideas) Two dictionary reset glyphs. Repeated pairs give a sharp necessary condition on a small fixed menu. About 20–40 minutes.
 2. [I2135-1](gather/GATHER_2135.md#ideas) Space falls on a fixed side of wraps by panel parity. It uses published layout and can be checked on withheld copies. About 25–45 minutes.
@@ -22,6 +22,7 @@ Twenty untested ideas from the gathering notes, ranked by a judgment of plausibi
 18. [I2142-1](gather/GATHER_2142.md#ideas) Local affine windows must share one injective chart. It closes a stated gap in the published window filter. About 60–100 minutes.
 19. [I2151-1](gather/GATHER_2151.md#ideas) Shuffling within a complete span preserves its repeat multiplicities. With independently supplied spans, compare transferred agreement against exact-order and matched shuffle controls. About 1–2 hours.
 20. [I2166-1](gather/GATHER_2166.md#ideas) A common comma-free pair dictionary forbids aligned tails followed by aligned heads. The fixed framing gives a precise held-out comparison, conditional on that dictionary premise. About 45–60 minutes plus under one CPU minute.
+21. [I2214-3](gather/GATHER_2214.md#ideas) Indicator-slot census. If a short per-message key indicator sits at a fixed place, a few labels recur at one offset across the nine bodies and deleting that slot aligns the rest better; offsets 0–4 and lengths 1–3 give a small menu against matched controls. About 2 hours. The only step-2214 row that is a glyph check; the other eight are length arithmetic, unicity bookkeeping, a scorer damage profile or a documentary dispute census, and are not ranked here.
 
 ## Addendum after step 2210 (December 1, 2026)
 

@@ -1,3 +1,107 @@
+<!-- Step 2216 rows, lane 1, 2026-12-01 -->
+
+# Step 2216 — the dissertation, the three researchers' other publications, and the museum's own record
+
+Kultima's 2018 dissertation is not the source of the lore sheet and says nothing about Noita: the full
+183-page book was opened through the Internet Archive copy of the Trepo bitstream and its whole text
+contains no occurrence of Noita, Nolla, Purho, Teikari, Harjola, the exhibition or the donation. What it
+does give is the researchers' own method, which matters for dating: exploratory work in the spirit of
+Charmaz's grounded theory, interviews with recordings, and fieldwork dated by a self-kept event table and
+about 20,000 photographs, with the admission "I have not collected notes in an intentional manner" and "the
+lack of written notes makes it sometimes harder to recollect the details". The same source states that
+designers keep ideas in personal notebooks, rarely use them as written, and treat a list of ideas as a
+direction rather than a specification, which is exactly how the LORE sheet reads. The museum's own public
+record answers the narrow display question negatively: its Noita exhibition page and 31 August 2021 press
+release describe the show in a few sentences and never mention the notes, its object database catalogues
+three Noita award objects (TMT 013954-013955 and a Dice award) with full fields but no donated page, and
+its 200,000-photo open archive has no picture of the display (its thirteen "Noita" photographs are 2005
+Easter witches). As a continuation read, the sheet's "IT IS NEITHER WISE NOR" was identified as a
+paraphrase of Philalethes, "It is neither religious nor wise to judge that of which you know nothing", from
+*A Brief Guide to the Celestial Ruby* — the same title the game gives an orb. Nothing was tested, no
+readable Eye text appeared, and the three proposals below are deferred.
+
+## Daily summary on December 1, 2026 UTC for step 2216
+
+I opened the 2018 dissertation that was blocked at step 2213 and read its methods and its chapters on how game ideas are made and kept.
+It never mentions Noita, its makers or the museum, so it cannot be where the donated notes came from, but it does describe the habit of jotting ideas in notebooks and using them only in part.
+The museum's own website, press release, catalogue and open photo archive never describe or date the donated pages; the only public text that says "2019" and names Petri Purho is the paper label on the frame.
+Separately, the sheet's line "IT IS NEITHER WISE NOR" matches a sentence in an old alchemical book whose title the game also uses as an orb name, which gives that line its first named source.
+No readable Eye text appeared and nothing was tested; the next useful step is to check whether the museum's other dated labels can be trusted as dates.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2216 / 1 | Read Kultima 2018 in full text for the collection and dating of the Noita material. | None; the book cannot contain it. | **COMPLETED READING RUN.** 13 sources, 39 information rows, 3 ideas. Zero Noita/Nolla/Purho/Teikari/Harjola/exhibition mentions in 183 pages; method and idea-practice passages recorded. [Report](gather/GATHER_2216.md). |
+| 2216 / 1 | Read three further publications by the three researchers and the museum's own record. | None for the bodies read. | Four further bodies read at section level; museum site, press release, publications list and Siiri object/photo database searched; no donated page reproduced or catalogued. |
+| 2216 / 1 | Follow the source of "IT IS NEITHER WISE NOR" through the game's item names. | None; the sentence is identified. | FOUND: Philalethes, *A Brief Guide to the Celestial Ruby*, "It is neither religious nor wise to judge that of which you know nothing"; the game ships "Celestial Ruby" as the 7th Sampo name. |
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| F2216-1/2/3 | Gathering; no test | Kultima A. (2018) *Game Design Praxiology*, Acta Electronica Universitatis Tamperensis 1885, ISBN 978-952-03-0742-4, 183 pp; nineteen sub-studies 2006-2016; **zero** occurrences of Noita, Nolla, Purho, Teikari, Harjola, exhibition, donation, archive or preservation; the single "secret" is the O'Donnell 2014 book title in the bibliography. No page image or sheet wording. |
+| F2216-4/5 | Gathering; no test | Method: "exploratory research (Stebbins 2001) … in the spirit of Grounded Theory (Charmaz 2006)"; 40 conferences and fairs in nine countries, 20+ jams in seven, a two-week observation in 2010, about 150-300 informants. |
+| F2216-6 | Gathering; no test | Dating method: "I have not collected notes in an intentional manner"; field trips "listed and timed to Table 2"; "over 20,000 photos … help in revisiting the details and dates"; "the lack of written notes makes it sometimes harder to recollect the details". |
+| F2216-7/8/9 | Gathering; no test | Idea practice: "personal notebooks and the use of sticky notes were dominant approaches" (2010 survey N=79); "ideas were rarely used on their own … but more often used as inspiration"; "ideas are usually recorded as whole entities … used partially for inspiration"; "game ideas should be treated as starting points … not as a list of requirements". |
+| F2216-36 | Gathering; no test | "Some ideas cannot be turned into reality and need to be replaced with new ones" — the framework's own statement of the LORE label's "not all listed ideas made it into the game". |
+| F2216-10 | Gathering; no test | The book's only museum episode is a 2013 seminar at "a local museum", naming no game and no donation. |
+| F2216-11/12/13 | Gathering; no test | Nylund 2018 (*Arts* 7(4):103): the museum displayed 70 digital games; the analytical vocabulary files notes under "context of development" ("design and development documentation"); "Exhibitions are active meaning makers"; labels are optional curatorial choices. |
+| F2216-14/15 | Gathering; no test | Garda, Nylund, Sivula & Suominen 2020 (DiGRA): FMG "lacking the know-how, resources, and an approved strategy" for long-term preservation; collections built "mostly on incoming donations"; biggest donation P.O.L.L.E.N. (5GB). |
+| F2216-16/17/37 | Gathering; no test | Suominen, Nylund & Reunanen 2026 (Routledge, DOI 10.4324/9781003679851-16): heritage requires community and narrative; "simply no permission to archive games"; note 1 records another paper exhibit — "handwritten code and flow charts" curated with the game's designer. |
+| F2216-18 | Gathering; no test | Healy & Kultima 2024 (DiGRA abstract): "the Noita project … took six months with extensive access to materials and processes". |
+| F2216-19/20 | Gathering; no test | Museum exhibition page: "Noita on täynnä salaisuuksia … Onko kaikki salaisuudet jo paljastettu?"; its "English translation" link points to `www.www.vapriikki.fi/en/pelimuseo/studio/`, which 404s. |
+| F2216-21/22 | Gathering; no test | Press release 31.8.2021: the show was made by the museum with Kultima, Ojanen and the three makers; no sheet or note is named; Kultima: "pelin tuotantotiimi ei pysty tai ehdi toteuttaa kaikkia mieleen tulleita ideoita". |
+| F2216-23 | Gathering; no test | Publications list: annual reports 2021-2023 and *Museokello* 2018-2026 (flipbooks); no Noita catalogue or guide in the series. |
+| F2216-24/25/39 | Gathering; no test | Siiri database: `Noita` 20 objects incl. TMT 013954 "Noita-pelille myönnetty … kunniakirja ja lasipalkinto" (with subject terms and a catalogue summary that never mentions the Eyes) and TMT 013955; `Nolla Games` 3 award records; `muistiinpanot` 84 notebooks from other collections; `Noita` photographs 13, all 2005 Easter witches; `pelimuseo` 533 photographs. No donated page appears anywhere. |
+| F2216-26 | Gathering; no test | Restated with 2204: the only public text dating the sheet ("vuodelta 2019") and naming its donor ("Lahjoitus: Petri Purho / Nolla Games") is the physical label; no museum publication or catalogue record repeats it. |
+| F2216-27/28/29 | Gathering; no test | "It is neither religious nor wise to judge that of which you know nothing" (Philalethes, *A Brief Guide to the Celestial Ruby*); same treatise: knowledge "not intended for the unworthy … God will, at His own time, reveal this glorious secret" and the "key … open the most secret chambers". The game's 7th Sampo name is "Celestial Ruby", the treatise's title. |
+| F2216-30/31 | Gathering; no test | Lake, Abandoned Hut: "I have locked my research so that only those with real understanding can reach it"; an Emerald Tablet opens a portal. History dates: 2019-09-25 effigy cave, 2019-11-05 blood portal, 2024-04-08 Tapion vasalli. |
+| F2216-32/33/34/38 | Gathering; no test | Kalevala (Crawford 1888), Rune I: the water-mother prays "Ukko, thou O God, up yonder"; a duck lays "Six, the golden eggs … Then a seventh, an egg of iron"; introduction: "the duck, according to the Kalevala … lays the mundane egg". Rune XLII: "Asking for the lid in colors"; XLIII "The Sampo lost in the Sea". The game's three-egg version (F2213-48) is an adaptation, so "MUNA + LINTU" cannot date the sheet. |
+| F2216-35 | Gathering; no test | None of the four researchers' publications read here cites the Kalevala or an alchemical text; the route to the sheet's words runs through the game's item names. |
+| I2216-1 | Idea; not tested | Label-year audit: compare each of the museum's dated sheets with the shipped-system dates of what it names; one contradiction would prove the labels are approximate and weaken the LORE sheet's 2019. About 1.5 h. |
+| I2216-2 | Idea; not tested | Paraphrase-cluster test: if the writer read the *Celestial Ruby*, other sheet fragments should be paraphrases of its sentences in reading order; three or more would show one source for the alchemical column. About 1 h. |
+| I2216-3 | Idea; not tested | Hand-and-donor separation: compare the LORE sheet's letterforms with the labelled Petri sheet and the labelled Teikari spread, using only existing photographs; a consistent difference is a provenance finding. About 2 h. |
+
+<!-- Folded notes/pending/step2215_IDEAS_ROWS.md (file removed; upstream revision f76856106 with the 2024 double-belief row kept) -->
+# Step 2215 — pending rows for notes/IDEAS.md (lane 3, gather-only)
+
+Step 2215 filled the four public years the pinned Discord export lacks (every one of its 96 thread files starts on 2025-01-01 or later): r/noita post titles for 2021–2024 through the public Arctic Shift API, both wikis' revision lists and the eye talk page, the Steam hub, the Something Awful pages the earlier passes skipped, and the public comment threads of the three FuryForged eye videos. No experiment, fit, measurement or glyph work was run, and no game file, save or answer was opened.
+
+Five-sentence summary for the ledger top: The missing 2021 to 2024 record contains four distinct community phases rather than one slow decline. In 2021 the panels were found, transcribed and mapped to trigrams, and by July of that year the subreddit's own answer to a new idea was that everything obvious had been tried and the messages could not be bruteforced. In December 2022 a five-level signal analogy was proposed and withdrawn within days, and in January 2023 an anonymous correspondent ran an e-mail game with five chosen recipients, could not produce a demonstration when they demanded one, and was disowned by them within a week. The two wikis share a 2021 origin but the older Fandom copy still carried its 2021 stub text through that January episode and was only refreshed wholesale in May 2023. No readable Eye text appeared, and the next useful step is to read the four recipients' own documents together with the survivor list rather than to test any cipher family.
+
+| Tier | Idea (one line) | Basis | Suggested next check | Cost |
+| --- | --- | --- | --- | --- |
+| 1 | The 2021–2024 record has four phases: sighting/transcription, re-encoding and PAM-5, the January 2023 "Hidden Secret" e-mail game, and consolidation. | GATHER_2215 F2215-10, F2215-12, F2215-19, F2215-49. | Use the phase boundaries when dating any later community claim: a "2022" claim predates PAM-5, a "2023" claim is either in the e-mail week or after it. | minutes |
+| 1 | Steam carried almost no eye-message discussion in the window; the hub's eye content is one 2023 thread, one 2024 thread and one July 2024 guide. | F2215-35, F2215-36. | Treat any "Steam says" claim about the eyes as one of those three or as a mis-dated 2025+ thread. | minutes |
+| 1 | The Fandom wiki's 2021 stub text was still live during the January 2023 episode and was replaced wholesale on 2023-05-20 by the wiki.gg progress text. | F2215-34. | When a sentence is quoted from "the wiki" for a 2022–2023 date, check the host and the revision id. | under an hour |
+| 1 | The trigram reading was first published in a Reddit comment on 2021-02-07, 23 months before the wiki documented it. | F2215-76, F2215-72. | When dating the community's technical consensus, use the Reddit comment (2021-02-07) for the trigram idea and the wiki revision 30630 (2023-01-05) for its documentation. | minutes |
+| 1 | The 2024 community held two contradictory implementation beliefs at once ("baked into the engine" and "not added to the game yet"), neither sourced. | F2215-90, F2215-42. | Treat any 2024 "the code says" claim as unverified unless it names a file or a revision. | minutes |
+| 1 | The 2023 e-mail episode failed a demonstration test, not an argument: the recipients asked for the method and got silence. | F2215-28, F2215-51. | Apply the same test to any future public claim: does it name a method a second party can run? | minutes |
+| 1 | The community's own timeline stops in July 2024, and the last thing it records is two videos, not a result. | F2215-53. | If a 2024 date matters later, the timeline cannot supply it after July. | minutes |
+| 1 | The two 2021 sighting conditions ("above the mountains after a 33 orb run", "after X = ±25000") were stated and almost never tested in public, and the second is one account posting the same text in three threads. | F2215-8, F2215-9, F2215-63, F2215-64. | Check the spawn description and any archived generator notes against the two conditions; no game run needed. | under an hour |
+
+No SIGNAL, no Tier 2 promotion, no recovery-gate credit, no Eye input read or fit.
+<!-- End folded notes/pending/step2215_IDEAS_ROWS.md -->
+
+<!-- Folded notes/pending/step2214_IDEAS_ROWS.md (file removed) -->
+<!-- Step 2214 rows, lane 2, 2026-12-01. Gathering only: no test was run. -->
+
+# Step 2214 — what a hand cipher on a short message must tell its reader
+
+I read thirty-three public sources on ciphers built to be worked by hand on short messages, from Delastelle's own 1902 Bifid text and the Wehrmacht double-box field cipher through the ADFGX/ADFGVX field cipher, four checkerboard and fractionating designs, the VIC and the SOE poem code, to Friedman, Kullback, Shannon and Friedman–Callimahos on how much text a test needs. Every one of them makes the sender hand over a short convention sheet — the table, the grouping, the tail rule, the indicator slot — and every one of them checks a read by recognition, repetition or a count carried outside the text rather than by arithmetic, while their designers say plainly that short messages are safe mainly because they are short. No readable Eye text appeared and nothing here was measured against the Eyes; the nine proposals below are deferred.
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| I2214-1 | Gathering; untested, 1–2 h | Tail-rule test: for k = 2..25, check whether the nine published body lengths share one residue class mod k (or are all exact multiples), and compare the count of admissible k with matched no-double controls. Every hand cipher here either pads to a block or declares a short last row, and the rule is recoverable from length alone. [Report](gather/GATHER_2214.md#ideas) |
+| I2214-2 | Gathering; untested, 3–4 h | Damage-profile discriminator: measure how far a single injected symbol error degrades an existing partial-read score at each position; grouped designs localize the damage, chain designs spread it to the end. Needs an existing scorer, not a new cipher model. |
+| I2214-3 | Gathering; untested, 2 h | Indicator-slot census: for offsets 0–4 and lengths 1–3, count repeated label tuples at a fixed offset across the nine bodies against matched controls, then re-run the existing read link with that slot removed. Real designs carry a five-letter poem indicator, a keygroup at a date-set offset, or a hidden additive group. |
+| I2214-4 | Gathering; untested, 1 h, no Eye data | Validity threshold: for each candidate family, write down its key space and per-symbol redundancy, derive its unicity distance, and require any future claimed read to extend at least that far beyond it, per Shannon's §16 rule. A written acceptance rule, not a computation on the Eyes. |
+| I2214-5 | Gathering; untested, 1 h | Odd-period consequence: if a Bifid-like stage exists its period is odd under Delastelle's convention, so the offsets between the 18 published window starts should all be multiples of one odd p in 5–13; check whether any even p fits as well. |
+| I2214-6 | Gathering; untested, 1–2 h | Doubting marks: ADFGVX operators hyphenated uncertain letters rather than guessing. Tabulate the community's known Eye transcription disputes by position and site and check whether they cluster rather than spread. |
+| I2214-7 | Gathering; untested, 1–2 h, no Eye data | Power check: build Friedman's class-frequency chart for an 83-symbol alphabet under a declared class partition and state the minimum body length at which the test could separate anything; if that exceeds 136, single-body verdicts are void and only pooled bodies may be tested. |
+| I2214-8 | Gathering; untested, 2 h | Length-only layout reconstruction: for each body and each width 2–25, rebuild the implied rectangle and short rows from the length alone (as Friedman and the VIC both do), and check whether any single width gives a self-consistent, invertible layout for all nine bodies; compare the survivor count with matched controls. Bookkeeping, not a model fit. |
+| I2214-9 | Gathering; untested, 1 h | Padding-cost audit: for each width w, compute the null count each body length would need under exact-multiple padding versus a declared short last row; a design that pads everywhere shows a small, even null count and one that declares a short row shows none. Arithmetic only. |
+
+Notes for the fold: these are gathering rows, so none carries a SIGNAL/NOTHING result. The step's full tables (33 sources, 147 information items, 9 ideas), the per-system comparison table, and the "found, not read" list are in [GATHER_2214](../gather/GATHER_2214.md). Two of the named stage-3 sources were access-restricted (Sinkov lending-only, Bauer commercial) and are recorded rather than substituted silently; the four lane-2 continuation routes (Nuboer, Murray, a Popham transmission, Byblos) still have no public no-login route. The step ran in two sessions; the measured reading total is about 67 minutes of wall clock, below the 110-minute target, and the shortfall is recorded in the note.
+<!-- End folded notes/pending/step2214_IDEAS_ROWS.md -->
+
 <!-- Step 2213 rows, lane 1, 2026-12-01 -->
 
 # Step 2213 — the announcement register, and three earlier games' secrets
