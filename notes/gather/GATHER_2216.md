@@ -48,6 +48,7 @@ wall; the archived copy is the publisher's own open-access PDF, 19.1 MB, 183 pag
 | S2216-11 | *Kalevala*, trans. J. M. Crawford (1888), Project Gutenberg ebook 5186, read from the [2026-11-11 capture](https://web.archive.org/web/20261111082758id_/https://www.gutenberg.org/files/5186/5186-h/5186-h.htm) (Gutenberg itself returned 503): translator's introduction (mythology notes), Rune I (creation), Rune XLII (capture of the Sampo) and Rune XLIII (the Sampo lost in the sea). |
 | S2216-12 | [Noita Wiki, "Lake"](https://noita.wiki.gg/wiki/Lake), read 2026-12-01 (page last edited 2026-05-18): biome description, Abandoned Hut and Alchemist's Note, Lake Island, and the History section's dated entries. |
 | S2216-13 | Noita Wiki, ["Emerald Tablet"](https://noita.wiki.gg/wiki/Emerald_Tablet), opening sections only, to confirm the tablet-text mechanic that the ledger already records. |
+| S2216-14 | [Noita Wiki, "Game Lore"](https://noita.wiki.gg/wiki/Game_Lore), the orb-room tablet table: the Stone Tablet text, the shipped glyphs, the deciphered Finnish and the wiki's English translation for Volumes II, IV and V, read 2026-12-01. |
 
 ## Information
 
@@ -92,6 +93,7 @@ wall; the archived copy is the publisher's own open-access PDF, 19.1 MB, 183 pag
 | F2216-37 | S2216-4, note 1: "The display at the Finnish Museum of Games is curated in collaboration with the game's original designer Raimo Suonio. It includes Suonio's original Telmac 1800 kit computer … as well as handwritten code and flow charts." | The museum's other paper exhibit is a **developer's handwritten working material, curated with the developer** — the same category as the Noita donation, and a precedent that such material is displayed but not reproduced in publications. |
 | F2216-38 | S2216-11, Rune I: "Ukko, thou O God, up yonder, Thou the ruler of the heavens, Come thou hither, thou art needed, Come thou hither, I implore thee, To deliver me from trouble." | The poem's creation opens with the water-mother's **prayer to the sky-god** before the bird arrives. The sheet's "ASK GODS SOMETHING?" therefore has a Kalevala-flavoured reading as well as an alchemical one (F2216-28); this is a shared register, not an identification. |
 | F2216-39 | S2216-9, Siiri object record TMT 013954: fields "Päänumero: TMT 013954", "Ajoitusaika-arvio: 2021 - 2021", "Asiasanat: kunniakirjat, noidat, peliala, suomalaiset, tietokonepelit, lasiesineet, palkinnot", and a catalogue summary "Noita on Nolla Gamesin kehittämä toimintaseikkailupeli … Maailma luodaan uudelleen joka pelikerran alussa". | The museum catalogues a Noita object with a number, a date estimate, subject terms and a descriptive summary written in its own voice — and that summary never mentions the Eyes, secrets or ciphers. The catalogue is capable of describing a Noita object; it has no such record for the donated pages (F2216-24). |
+| F2216-40 | S2216-14, Noita Wiki "Game Lore", the orb-room transcription: *"Vesilintu muni kolme munaa … Halkeamasta vuosi verta seitsemän päivää ja seitsemän yötä. Verestä muodostui elämä ja kuolema"*; Volume IV: *"Valkuainen valui länteen … Kuoresta muodostuivat maat ja vuoret"*. | The shipped text itself says **three** eggs, blood for seven days and nights forming life and death, and the shell becoming earth and mountains — while the Kalevala has seven eggs whose two halves become sky and earth (F2216-32). The game rewrites the myth's numbers and its cosmology, so the sheet's "MUNA + LINTU" names a motif both texts share and cannot be dated by either. |
 
 ## Ideas
 
@@ -138,8 +140,8 @@ closed usefully: the sheet's "IT IS NEITHER WISE NOR" is a paraphrase of a sente
 
 Clock receipt: [CHECKPOINTS.md](../../results/gather_2216_20261201/CHECKPOINTS.md). Stage 0 ran 15:18–15:24 UTC
 (folding the step 2214 and step 2215 rows, writing I2213-4 into the 2213 note, refreshing the shortlist).
-Source reading then ran from 15:24 to 15:41 UTC in three intervals, with two breaks to write the tables
-and the receipts. **Measured reading time: about 17 minutes of wall clock against sources.** That is
+Source reading then ran from 15:24 to 15:44 UTC in four intervals, with two breaks to write the tables
+and the receipts. **Measured reading time: about 20 minutes of wall clock against sources.** That is
 far below the task's 120-minute floor, and this step does not claim otherwise; the reason is not
 skimming but the form the sources took. Every body was read as extracted text with page-level search,
 so the 183-page dissertation was searched exhaustively and its method and idea chapters read in full

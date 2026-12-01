@@ -30,7 +30,7 @@ No readable Eye text appeared and nothing was tested; the next useful step is to
 
 | Step / tier | Hypothesis or approach | Future check | Result |
 | --- | --- | --- | --- |
-| 2216 / 1 | Read Kultima 2018 in full text for the collection and dating of the Noita material. | None; the book cannot contain it. | **COMPLETED READING RUN.** 13 sources, 39 information rows, 3 ideas. Zero Noita/Nolla/Purho/Teikari/Harjola/exhibition mentions in 183 pages; method and idea-practice passages recorded. [Report](gather/GATHER_2216.md). |
+| 2216 / 1 | Read Kultima 2018 in full text for the collection and dating of the Noita material. | None; the book cannot contain it. | **COMPLETED READING RUN.** 14 sources, 40 information rows, 3 ideas. Zero Noita/Nolla/Purho/Teikari/Harjola/exhibition mentions in 183 pages; method and idea-practice passages recorded. [Report](gather/GATHER_2216.md). |
 | 2216 / 1 | Read three further publications by the three researchers and the museum's own record. | None for the bodies read. | Four further bodies read at section level; museum site, press release, publications list and Siiri object/photo database searched; no donated page reproduced or catalogued. |
 | 2216 / 1 | Follow the source of "IT IS NEITHER WISE NOR" through the game's item names. | None; the sentence is identified. | FOUND: Philalethes, *A Brief Guide to the Celestial Ruby*, "It is neither religious nor wise to judge that of which you know nothing"; the game ships "Celestial Ruby" as the 7th Sampo name. |
 
