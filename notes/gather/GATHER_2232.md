@@ -20,7 +20,9 @@ release-notes page, and a GOG Database table of **59 dated builds** whose versio
 (earliest **2019-09-23 23:37**, 1.0 build **2020-10-15 19:09**); the itch page adds **Version 24 = 25 January 2025**. None of it dates an asset: the depot's 751/753 files sit behind one `data/data.wak` pack, so no public
 build record can bound when the panels entered. The fourth session closed the last unread English talk bodies and
 finished the museum route: an English subtitle translation of the 2021 museum interview does exist, but it stops at
-**23:24 of 1 h 56 min** and names nothing; the 2018 Fantastic Arcade stream's Noita demo contains no secrecy language
+**23:24 of 1 h 56 min** and names nothing; the fifth session swept the free GDC 2019 talk from its own caption track
+(**4,869 words, zero** occurrences of secret/eye/glyph/hidden/puzzle/lore/spoiler/cipher/mystery/message) and closed
+a dozen further outlet groups; the 2018 Fantastic Arcade stream's Noita demo contains no secrecy language
 anywhere in its auto-captions; the 2-hour Aalto lecture was re-swept from its own caption track (12 secrecy-shaped
 lines, all accounted for); and three further English outlets — Game Informer, Shacknews, WIRED/The Verge class of
 mainstream tech — returned dated negatives or dated maker speech that says nothing about the eyes.
@@ -240,11 +242,14 @@ them names the eyes, quotes a maker about them or describes a hidden language, t
 name them in 2021 was already in our record. The makers' own speech yields one more dated statement the register
 lacked: in the September 2019 Reddit AMA Purho wrote that modding support was off "since we want to keep some of the
 secrets secret" and would be turned on "once the secrets are out", the earliest English maker remark here that
-secrecy deliberately constrained what players could do. The talk record now closes the museum route rather than
-leaving it unread — the 2021 creator interview is 1 h 56 min of Finnish, and the English subtitle translation that does
+secrecy deliberately constrained what players could do. The talk record also closes the GDC 2019 design session — its whole caption track, 4,869 words, has none of ten secrecy
+or cipher words — and the museum route is closed rather than left unread — the 2021 creator interview is 1 h 56 min of Finnish, and the English subtitle translation that does
 exist stops at 23:24 and names nothing — while the 2019 Aalto
 lecture remains the only pre-1.0 talk whose speech has been read, where the maker called the lore "forbidden", said
 the team had "hidden away the game files", and said there was one thing "I don't think even has been discovered yet".
+The design talks are silent: the GDC 2019 session's full caption track, swept last, has none of the ten secrecy or
+cipher words in 4,869 words — the secrecy remarks live in the university lecture's Q&A, not in the talk about how
+the game was built.
 The build record is now pinned by four public routes that agree with each other: archived SteamDB branch tables
 (including a branch named `noitasecretbeta`, "1.0 Beta Branch", appearing between 25 September and 29 October 2020),
 the makers' 58 dated Steam announcements, their own 55-entry release-notes page, and a GOG Database table of 59 dated
@@ -269,8 +274,8 @@ to fill the clock, and the extra RPS bodies read in the last minutes were read f
 number. What the shortfall costs is named concretely under "Found, not read": the remaining RPS roundups, the four
 audio-only podcast parts, the 2018 EDGE print piece and the GDC talk body.
 
-**Honest count: 62 sources (S2232-1 … S2232-62), 58 information items (F2232-1 … F2232-58) and 13 ideas (I2232-1 …
-I2232-13)**, of which six sources (S2232-8, -9, -24, -36, -45 and -46) are dated negatives and one (S2232-23)
+**Honest count: 69 sources (S2232-1 … S2232-69), 63 information items (F2232-1 … F2232-63) and 14 ideas (I2232-1 …
+I2232-14)**, of which six sources (S2232-8, -9, -24, -36, -45 and -46) are dated negatives and one (S2232-23)
 contributed a single release-date field; F2232-45 and F2232-49 are corrections to this note or to a secondary index
 rather than new facts, and F2232-57 is a caption-level verification of facts already held. Fourteen items
 are "already covered, no credit" and are listed under Information rather than counted. Nothing here is an exclusion of
@@ -295,10 +300,14 @@ with `date -u` at **22:02:21, 22:03:32, 22:04:57, 22:08:59, 22:09:18, 22:09:45, 
 and **22:13:03**; the last new body was the Amara capture and the Fantastic Arcade and Aalto caption tracks, the wiki
 catalogue, three outlets and three file-audit or essay pages (about 11 minutes of reading, 22:01 → 22:13). Measured
 reading across the step is therefore
-**about 81 minutes**: 42 + 15 + 13 + 11. That is still **short of the task's 120-minute floor** and of the continuation's
-22:39 stopping point, and the reason is plain: the accessible supply of new English maker bodies ran out. The shortfall
+**about 81 minutes**: 42 + 15 + 13 + 11. Session 5 (continuation 4) resumed at **22:17:30**; clock readings with
+`date -u` at **22:22:42, 22:23:57, 22:24:33 and 22:25:08**; new bodies were the GDC 2019 caption track, the 2026
+documentary's caption track and description, twelve outlet searches with three Niche Gamer and one Indie Games Plus
+body, the two mainstream routes, the ITU keynote page and the archive outage page (about 13 minutes of reading, 22:17 → 22:30, note written afterwards).
+Measured reading across the step is therefore **about 94 minutes, still short of the task's 120-minute floor**,
+and the reason is plain: the accessible supply of new English maker bodies ran out. The shortfall
 is stated rather than padded: no body was re-read to fill the clock, and what it costs is named under "Found, not read"
-(the Aalto panel's caption track, the Fantastic Arcade body, the 2018 EDGE print, the GDC and CoG video bodies, the
+(the CoG keynote video body that serves no caption element, the 2018 EDGE print, the
 museum's captionless Finnish interview beyond minute 23, and the four audio-only podcast parts). The fourth session's
 own reading was the shortest of the four — about 11 minutes — because its entire new supply was five pages and three
 caption tracks; the supply of unread English maker bodies is now empty, and the remaining gaps are audio (four podcast
@@ -553,3 +562,77 @@ is already in 2218's "Found, not read".
    which says nothing about secrets.
 4. **Nothing changed about the build record.** The fourth session added no build date and found none missing: the
    chronology from 2019-09-23 to 2025-01-25 stands, and the asset-level limit stands.
+
+## Continuation 4 — fifth session, 22:17 → 22:39 UTC (same step)
+
+This pass took the two free English bodies the record still listed as unread — the GDC 2019 design talk and the 2026
+fan documentary — swept both whole from their own caption tracks, checked seven further outlet groups and two
+mainstream outlets, and found that the Internet Archive was offline for the duration. **The GDC talk is clean**:
+4,869 words of auto-captions with zero occurrences of secret, eye, glyph, hidden, puzzle, lore, spoiler, cipher,
+mystery or message. **The documentary is a dead end for provenance**: 3,673 words, the word "eye" never occurs, its
+single "secret" is the already-noted "ridiculous secret" paraphrase, and its description cites no source at all. The
+talk record and the English narrative record are therefore both closed, and nothing changed about the build dates.
+
+Method note. Both tracks were fetched from the public timed-text endpoint with `yt_dlp` metadata and one `urlopen`,
+the method the fourth session used. No video or audio was downloaded, no transcript service was used, and nothing was
+watched. No quotation is taken from either track for a secrecy claim because neither carries one; the one sentence
+quoted below is marked as the narrator's paraphrase, not maker speech.
+
+### Sources read in this session
+
+| ID | Body and scope actually read |
+| --- | --- |
+| S2232-63 | GDC 2019, *Exploring the Tech and Design of Noita*, Petri Purho ([prXuyMCgbTc](https://www.youtube.com/watch?v=prXuyMCgbTc)), page publish date 2020-01-02, duration 1,860 s: the **whole `en-orig` automatic caption track**, 549,368 bytes, sha256 `39852b9121aa2cc79df556eeb28fe6d1382b3f4144224e9272be8ad4d81c21c4`, 1,651 text events, 4,869 words. Chapter list on the page: Continuous Big World 13:01, Game Design 14:05, Emerging Gameplay 15:04, Making Noita 16:32, Local Maximum 17:23, Randomness 19:21, New Worlds 20:56, Roguelite 22:00, Fixing Glitches 23:26, Communication 24:35, Questions 27:48 |
+| S2232-64 | Seven further English outlet groups by their own site search: **DualShockers**, **Game Rant**, **TheSixthAxis** (all 200, no Noita URL listed), **Gematsu**, **God is a Geek** (403), **Siliconera** (no response), **Niche Gamer** (200, two Noita items) — plus Niche Gamer's two bodies, ["Niche Spotlight – Noita"](https://nichegamer.com/niche-spotlight-noita/) (2020-10-19, Frank Streva) and ["Niche Early Access – Encased, Noita, and More"](https://nichegamer.com/niche-early-access-encased-noita-and-more/) (2019-10-17, Frank Streva) |
+| S2232-65 | Two mainstream outlets: VentureBeat site search (HTTP 429) and The Guardian's `theguardian.com/games/noita` (403) |
+| S2232-66 | Wayback CDX query `steamdb.info/app/881100*`, window 2020-10-01 → 2020-11-15, run to tighten the `noitasecretbeta` first-appearance date: the service answered with its **"Internet Archive services are temporarily offline"** page |
+| S2232-67 | *How 3 Programmers Made Gaming's Most Complex Pixel Simulation*, ThatGuyGlen ([DCAMRAbMq7c](https://www.youtube.com/watch?v=DCAMRAbMq7c)), published **2026-11-03**, 1,313 s: the whole `en-orig` track (324,039 bytes, 1,177 events, 3,673 words) and the 2,454-character description |
+| S2232-68 | ITU, [The Design History of Noita](https://video.itu.dk/video/71884487/the-design-history-of-noita) page served 2026-12-01: 200, 28 KB, and **no caption, subtitle or transcript element** in the served page |
+| S2232-69 | Five more English outlet groups by site search: **Indie Games Plus** (200, one Noita item, read), **COGconnected** (200, no Noita item), **GamingBolt** (200, three news items), **The Loadout** (200, none), **GameSpew** (403); the one body read is Indie Games Plus, ["'Noita' Uses Magic in Realistic (and Dangerous) Ways"](https://indiegamesplus.com/noita-uses-magic-in-realistic-and-dangerous-ways/), Joel Couture, **2019-09-27** |
+
+### Information added
+
+| ID | Source, date and short exact quote | What it establishes, and its limit |
+| --- | --- | --- |
+| F2232-59 | S2232-63, the complete track: 1,651 events / 4,869 words, **0** hits for each of secret, eye, glyph, hidden, puzzle, lore, spoiler, cipher, mystery, message | **The last free English talk body is a dated negative.** The 2019 GDC session — the one design talk delivered before Early Access — contains no secrecy language; the makers' secrecy remarks live in the university lecture's Q&A (F2232-21/22/23), not in the talk about how the game was built. Limit: automatic captions on a 31-minute video; a mangled phrase would be missed, and the slides are not visible to a caption sweep |
+| F2232-60 | S2232-64, Niche Gamer: the 2020 Spotlight reprints the press-kit team bios, including "he hasn't told about it to anyone. So please keep it a secret" (Teikari's board games); the 2019-10-17 item is a mixed Early Access roundup with a two-sentence Noita entry | **Another outlet group closed, and a reprint**: the outlet's only "secret" is the undated press-kit joke already held (S2232-59), so no maker interview and no second credit. Weakness: two items, no pagination |
+| F2232-61 | S2232-64/S2232-65: three groups 200-with-no-Noita-URL, two 403, one silent, one 429, one 403 | **Four more outlet groups closed at retrieval level** (plus five more in S2232-69: Indie Games Plus, COGconnected, GamingBolt, The Loadout, GameSpew) and four routes recorded as refused, not worked around. The Indie Games Plus preview of 2019-09-27, read in full, is a mechanics piece with no maker quotation and no secrecy word. The 200-with-no-link negatives are weak because those search pages may render client-side |
+| F2232-62 | S2232-66: "Internet Archive services are temporarily offline … We apologize for the inconvenience" (2026-12-01, during this pass) | **A dated route failure, not a negative**: the archive that supplied every SteamDB capture in stage 3 was unavailable for this pass, so the `noitasecretbeta` window (2020-09-25 → 2020-10-29) could not be narrowed and nothing here supports "no capture exists" |
+| F2232-63 | S2232-67: "Arvi said they wanted to recreate the old feeling of hearing a ridiculous secret about a game and not knowing whether it was real"; the 2,454-character description lists a phone sponsor, Patreon, merch and a synopsis, **no sources**; `eye`/`eyes` **0**, `hidden` 0, `secret` 1, `puzzle` 0 in 3,673 words | **The 2026 documentary is a secondary narrative with no citation and no eye content.** It is the only English body found in this step that paraphrases a maker on the *reason* for hiding things, and the paraphrase cannot be traced from the page; it also never names the eyes, so it cannot be a source for the panels. Its one attributed anecdote — "a fellow game developer named Sarah Northway managed to discover several secrets … digging for hours" — is uncited too. Limit: a fan video, not maker speech |
+
+Already covered, no credit: the 2021-04-02 Discord attribution ("Petri did the eye symbol stuff"), met again through a
+2026 community repository during this pass — already held, with its caveats, in
+[MECHANISM_SOURCES](../MECHANISM_SOURCES.md) ("read the pinned researcher's transcription … did not independently
+retrieve the Discord original"); the Niche Gamer press-kit lines (S2232-59); the Game Developer 2019-03-13 Road to
+the IGF interview and its 2020-01-06 video item (register); the documentary's existence and date (corrected in
+F2232-45).
+
+### Idea added in this session
+
+| ID | Basis | Idea | Prediction about the published glyphs | Rough cost |
+| --- | --- | --- | --- | --- |
+| I2232-14 | F2232-59, F2232-21, F2232-23 | **Silence baseline for the maker corpus.** Count, body by body, how often the makers mention the *other* secrets they have confirmed (cauldron, music machine, alchemy recipes, the 34th orb) against mentions of the eyes, using the bodies already in this note plus the register. | **None on values.** It decides whether "the makers never talk about the eyes" is evidence about the eyes or simply how they talk about secrets: if the eyes are mentioned as often as the rest, the silence premise weakens; if least, it is specific to this secret. | ~2 h, documents only. |
+
+### Found, not read (added in this session)
+
+- **The Internet Archive** (Wayback and CDX): offline throughout this pass, so no archived SteamDB page could be
+  re-queried and the secret-branch window stays open.
+- **VentureBeat** (429), **The Guardian** (403), **Siliconera** (no response), **Gematsu** and **God is a Geek** (403):
+  recorded, nothing bypassed.
+- **The ITU CoG keynote video body**: the page serves no caption or transcript element, so the talk remains a page
+  record only (S2232-68).
+- **The GDC 2019 slides**: three further `media.gdcvault.com/gdc2019/presentations/` name guesses
+  (`Purho_Petri_Exploring_the_Tech_and_Design_of_Noita.pdf`, the space-escaped variant, `Purho_Petri_Noita.pdf`) all
+  return 403, consistent with the calibration that 403 means "no such object".
+
+### What this session did to the answers
+
+1. **The talk record is complete for readable speech.** Every English talk the community lists has now been swept from
+   its own caption track except the CoG keynote (no caption element) and the audio-only podcast parts; the GDC talk —
+   the last free one — has none of ten secrecy or cipher words.
+2. **The English narrative record is closed too**: the 2026 documentary that paraphrased "a ridiculous secret" carries
+   no source, never says "eye", and is a fan body.
+3. **The outlet census is wider**: four more groups closed (three retrieval-level, one with two items read) and four
+   routes refused.
+4. **Nothing new about the build**: the archive outage blocked the only query that could have narrowed the
+   secret-branch date; the chronology 2019-09-23 → 2025-01-25 stands.

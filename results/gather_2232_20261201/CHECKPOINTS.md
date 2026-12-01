@@ -99,3 +99,15 @@ sha256 `83d99105…`.
 Second pass in the same sitting (22:15:56 → 22:16:48): the museum translation was re-fetched and its substantive
 minutes 16:05 → 23:24 were read (influences, borrowing, the exhibition timeline), giving one further information item
 (F2232-58); the only clock readings taken in this pass are `date -u` at 22:15:56 and 22:16:48. Scratch `generated/c5/` deleted after the quotations were copied out.
+
+## Continuation 4 (fifth session) — 22:17 → 22:39 UTC
+
+Resumed 22:17:30 with `date -u`. Clock readings: 22:22:42, 22:23:57, 22:24:33, 22:25:08.
+Bodies: GDC 2019 full caption track (549,368 bytes, sha256 `39852b9121aa2cc79df556eeb28fe6d1382b3f4144224e9272be8ad4d81c21c4`,
+1,651 events, 4,869 words, zero secrecy/cipher words); the 2026 ThatGuyGlen documentary's full track (324,039 bytes,
+1,177 events, 3,673 words) and its description; twelve outlet searches and three Niche Gamer / one Indie Games Plus
+items; VentureBeat (429) and The Guardian (403); the ITU keynote page (no caption element); Wayback CDX (service
+offline); The Escapist and GameSpot direct URLs (403); the Gamasutra press release (redirect, body gone); three further
+GDC slide-name guesses (403).
+Reading in this session: about 13 minutes (22:17 → 22:30), note written afterwards. Scratch `generated/c5/` deleted
+after the counts, hashes and quotations were copied out. No test, measurement or fit was run; no glyph was read.
