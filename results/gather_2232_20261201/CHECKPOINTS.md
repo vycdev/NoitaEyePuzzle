@@ -95,3 +95,7 @@ Caption tracks kept only as hashes, not as files: Fantastic Arcade `en-orig` 1,5
 sha256 `250e621f53c83d42c3268c2a533ea5c92080032555c05ff2210c3d22e2e8e629`; Aalto `en-orig` 1,719,098 bytes
 sha256 `ffb6f5c64c6c0b58b72e09ad545c753f6d4465ef3380d405de3ded6a467b9f1c`; GN recap `en-orig` 256,731 bytes
 sha256 `83d99105…`.
+
+Second pass in the same sitting (22:15:56 → 22:16:48): the museum translation was re-fetched and its substantive
+minutes 16:05 → 23:24 were read (influences, borrowing, the exhibition timeline), giving one further information item
+(F2232-58); the only clock readings taken in this pass are `date -u` at 22:15:56 and 22:16:48. Scratch `generated/c5/` deleted after the quotations were copied out.

@@ -46,6 +46,7 @@ the 2020 podcast episode that the show's own notes say is about secrets in game 
 | 23 | Shacknews has Noita interviews unread. | **NOTHING**: the outlet's own tag page lists exactly one Noita story, a 2019-08-29 release-date news item with no maker quotation. | 1 body / 0 maker quotes |
 | 24 | Mainstream tech press ever quoted a maker about the eyes. | **NOTHING, one new quotation**: The Verge, 2019-10-09, Teikari on income ("I work on Noita with the Nolla Games team"); WIRED, 2021-01-18, discusses Noita's systems with no Nolla quote. | 2 bodies / 1 maker quote / 0 on secrets |
 | 25 | A 2026 English body names the eyes and cites a source. | **FOUND**: a 2026-11-11 personal essay repeats "they only appear when no mods are active" and cites the Noita wiki; the community's own unused-content page (TCRF, archived) catalogues `data.wak`'s unused art and debug keys and lists no eye entry. | 2 bodies / 0 primary sources |
+| 26 | The museum interview's translated minutes hold a maker account of how content gets added. | **FOUND, nothing about the eyes**: in the 16:05–23:24 stretch the makers describe borrowing from other games — Teikari: "What can we steal without anyone noticing"; Harjola: "I might have for example added a ghost … my own 'bastardized' version". | 8 min read / 0 eye mentions |
 
 ## Ideas (unrun)
 
