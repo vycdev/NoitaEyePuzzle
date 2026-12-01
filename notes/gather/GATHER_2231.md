@@ -322,8 +322,9 @@ Grouped findings (a find or a dated negative per group):
 
 1. **Practice-puzzle room** (`gctak-24-001`, `challenge-swap-and-rotate`, `hex-patterns`): a dated pedagogy,
    not eye evidence. Lymm's GCTAK-24 series (2025-12-05) is "meant to be solvable with pen and paper",
-   "I'm tired of using 83 letters to make nearly unsolvable ciphers just because the eyes do it"; the first
-   was "solved by: @Lymm, @Surfinite" no — solved by simplesmiler, per Lymm same day. `challenge-swap-and-rotate`
+   "I'm tired of using 83 letters to make nearly unsolvable ciphers just because the eyes do it"; Lymm notes the
+   same day that simplesmiler had already solved it, while the separate cube-GAK puzzle of 2026-03-25 records
+   "Solved by: @Lymm, @Surfinite" (see F2231-24). `challenge-swap-and-rotate`
    (2025-01-27) states a mechanism (swap 0↔i, rotate by n) and asks for an attack; `hex-patterns` (2025-07-19)
    is "0x42 0x05" numerology, no result.
 2. **Lore/placement rooms** (`orb-room-decorations`, `the-atomic-wand`, `the-hidden-holy-mountain-map`,
