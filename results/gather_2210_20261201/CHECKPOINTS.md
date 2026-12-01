@@ -31,3 +31,14 @@ Committed instead: the plain-text transcripts (`transcript_amara_en.txt`, `trans
 2026-12-01T13:51Z dev log read: public RSS (19 posts, 2019-06-22 to 2019-10-06) plus API pages 20/40/60 (back to 2018-06-02); 79 posts, ~3900 words stripped, zero secret/hint/puzzle hits and zero lore-sheet item words
 2026-12-01T13:53Z write-up, ledger fold and checks; pushed 13:53Z after a rebase onto the two step-2212 commits
 2026-12-01T13:56Z corrected this receipt to the wall-clock times actually observed; the first draft carried approximate times read off the task sequence rather than the clock
+
+## Continuation sitting (2), same step
+
+2026-12-01T13:55Z resumed; read the prior note, the receipts and `git log -3` instead of restarting; 99 minutes already spent in the step
+2026-12-01T13:56Z Steam news RSS for app 881100 fetched (10 items, 2023-09-17 to 2025-01-25); Epilogue 2 bullets found but that update is already credited at S2173-6/S2192-2, so not counted
+2026-12-01T13:56Z Steam news archive page 2 fetched (26 items, 2019-11-05 to 2020-06-24); keyword and per-update bullet extraction; page 3 returned the identical shell, so the paged depth is 26 items on this route
+2026-12-01T13:57Z per-update secret and puzzle bullets isolated for Updates #6, #7, #9, #11, #12 and the Workshop update; two of those posts are already credited at S2164-19/S2164-20
+2026-12-01T13:58Z checked notes/gather for prior coverage of the store release notes and Epilogue 2 before counting anything
+2026-12-01T14:00Z official aggregated release notes at noitagame.com/release_notes/ fetched: 118,084 chars, 29 dated headings 2019-09-26 to 2025-01-25; whole-history keyword counts, the single "hint" hit and all 28-30 secret contexts read
+2026-12-01T14:01Z dating pass: the 2021-03-30 items (Paha Silmä, secret-hunting items, OnCountSecrets), the "New secrets.." updates of 2020-06-24 and 2020-10-15, and the "update Sep 25" emerald-tablet block
+2026-12-01T14:02Z write-up: six new information rows and three new ideas in the note, ledger fold of step 2212's six rows, shortlist addendum
