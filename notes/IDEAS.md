@@ -1,3 +1,46 @@
+<!-- Folded step2202 later published precision -->
+
+The later report corrects F2202-24: the underlying western sighting was already known; its named author, exact time and near-immediate archive are the additions.
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| F2202-13 precision | Gathering; no test | The resource directory credits the October 18 timeline to GLoWhNo, the creator of the 2024 video that reproduces a Letaali post. Their two accounts should not be counted as independent evidence of the original. [Report](gather/GATHER_2202.md#information) |
+| F2202-27 | Gathering; no test | Both western wiki collection file routes are currently accessible, and wiki.gg retains uploader and date metadata from 2021 and 2022. Their served byte sizes differ from the listed file sizes, so the routes alone do not prove image identity or player authorship. [Report](gather/GATHER_2202.md#information) |
+| F2202-28 | Gathering; no test | A January 2025 community comment tentatively mentions October 18 as the first notice, without identifying the YouTube history it mentions. This is a later account, not independent proof of discovery priority. [Report](gather/GATHER_2202.md#information) |
+
+<!-- End folded step2202 later published precision -->
+
+<!-- Folded step2203 latest checkpoint -->
+
+Step 2203 now reports 35 sources, 90 information items and no ideas; the increment since the earlier 30/81/0 checkpoint is 5/9/0. Its required reading time remains incomplete. [Report](gather/GATHER_2203.md)
+
+<!-- End folded step2203 latest checkpoint -->
+
+<!-- Folded pending step2203_IDEAS_ROWS.md 2026-12-01 02:06 UTC -->
+
+# Step 2203 lane 2 handoff — partial checkpoint
+
+Bentley's phrase books show how shared lookup tables, fixed word boundaries and local instructions let clerks combine units and interpret numbers. Historical rules and stated error protections differ by edition; this checkpoint is gathering only and does not identify an Eye layout.
+
+No new Tier 1 idea rows. Current cumulative counts are 30 sources / 81 information / 0 ideas; since the earlier 22 / 52 / 0 handoff was consumed, the increment is 8 / 29 / 0. The requested 120 minutes of active reading and remaining sources are outstanding; do not treat this as a completed run.
+
+<!-- End folded pending step2203_IDEAS_ROWS.md 2026-12-01 02:06 UTC -->
+
+<!-- Folded pending step2202_IDEAS_ROWS.md 2026-12-01 02:06 UTC -->
+
+# Step 2202 pending continuation — incomplete checkpoint
+
+An archived Reddit reply describes a western sighting, and another early thread preserves a question from the later East Lake gallery’s author; neither identifies the earlier image’s numbered panel. A public workbook has self-reported 2021 file dates, and a later player’s own reply adds a world reference to a previously summarized report.
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| F2202-23 | Gathering; no test | The Progress document attributes an accessible legacy conversion workbook to WarFairy; an archived December 2022 state already contains its exact link. Its file properties self-report July 2021 dates and a different author field. This does not identify a player capture or establish upload date. [Report](gather/GATHER_2202.md#information) |
+| F2202-24 | Gathering; no test | On January 28, 2021 Blood_Wolf2609 reported a similar display above the west floating island in a reply to the November eastern-recording thread. No image, seed, capture date or numbered panel is supplied. [Report](gather/GATHER_2202.md#information) |
+| F2202-25 | Gathering; no test | A January 28, 2021 archived Reddit post contains a LaytonGB reply before their separate East Lake gallery, but the earlier post’s author and body were already deleted. A later comment repeats a similar question, but timing and wording do not establish authorship or image identity. [Report](gather/GATHER_2202.md#information) |
+| F2202-26 | Gathering; no test | The author of the September 2026 daily-run post explicitly mentions the first East world in a reply, qualifying the earlier caption-only summary; no numbered panel, seed or build is supplied. [Report](gather/GATHER_2202.md#information) |
+
+<!-- End folded pending step2202_IDEAS_ROWS.md 2026-12-01 02:06 UTC -->
+
 <!-- Folded step2202 additional published rows -->
 
 Step 2202 adds [F2202-21–22](gather/GATHER_2202.md#information): the archived 2022 West collection does not identify a player, and a later reference to an existing recording is not a new sighting. These are gathering records, with no new test or idea.

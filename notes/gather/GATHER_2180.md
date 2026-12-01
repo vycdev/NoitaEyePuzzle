@@ -43,3 +43,5 @@ The indexed [Finna article record](https://www.finna.fi/Record/aaltodoc.12345678
 ## Checkpoints and limits
 
 See [working checkpoints](../../results/gather_2180_20261130/CHECKPOINT.md). Search, retrieval, reading and write-up were interleaved, so no separately measured active reading minutes can be credited. The 120-minute minimum and reference-chain reading are incomplete. No experiment, Eye input, sealed material, solver or key fit was opened or run.
+
+Later evidence: [2204](GATHER_2204.md#information) identifies a 2021 exhibition photograph of the framed LORE sheet and a label calling it a list of secrets from 2019. The label is the museum’s date, not independent proof of when the sheet was written or by whom; no touring-object inventory was found.
