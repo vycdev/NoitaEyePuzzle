@@ -1,11 +1,17 @@
 # Step 2229 · ledger rows for notes/IDEAS.md (lane 1 to fold in)
 
 Lane 3, step 2229, 2026-12-01. Gathering only; nothing was run, measured, counted or fitted. Full
-detail in [GATHER_2229](../gather/GATHER_2229.md). Thirty bodies read (S2229-1..30), of which eleven
-are repositories, ten are forum threads, six are wiki diffs and three are video/statistics pages;
-thirty-three information items counted (F2229-1..35, twenty-five under the cap and eight marked † with
-their reason), nine deferred ideas (I2229-1..9). No ▲ re-read earned a second credit except the pinned
-export's manifest, used only for per-thread dates.
+detail in [GATHER_2229](../gather/GATHER_2229.md). Forty-eight bodies read (S2229-1..48), of which
+twenty-two are repositories, thirteen are forum threads, seven are wiki or index diffs/pages and six
+are video, statistics, document or spreadsheet bodies; forty-five information items counted
+(F2229-1..47, twenty-five under the cap and twenty marked ‡ with their reason), fourteen deferred
+ideas (I2229-1..14). No ▲ re-read earned a second credit except the pinned export's manifest, used only
+for per-thread dates.
+
+The second half added two large November bodies — a constructive GAK witness note (2026-11-30) and a
+Korean team's 70 KB research log (2026-11-29/30) — plus the two allthemalware PDFs, a one-evening
+August notebook, and dated negatives for Steam, Puzzling Stack Exchange, Lymm's wiki, Toboter's
+Progress document and the "Emerald Tablet" directory.
 
 ## Two-sentence plain-English summary
 
@@ -31,3 +37,13 @@ refused the same day, while nobody ran the gates the July 2026 tools define.
 | The gates of the July 2026 tools were never run | Tools exist but no one reports a run | No in-window body names them; tool unchanged | Read all 12 repositories and 10 threads for the names | NOTHING (dated negative) | order gate unchanged since 2026-07-07, no output file; DeckLab last commit 2026-02-23, announced once 2026-02-16; top-30 unnamed |
 | A different crib gate was built and used within a day | The community's answer to a claim is a checker, not a refutation | A public page applies three assumption tests to the Nov 29 claim | Read the crib checker and its worked examples | SIGNAL (gate applied) | "passes the first two checks… fails the groups check unless some letters get a shuffle of their own"; Gutenberg false-positive ~60 per million segments |
 | The only plaintext claim has no mechanism and no write-up | A pattern match presented as a decode | Author states the text-preparation rule and cannot extend it | Read the post and its whole comment tree; check the author's later comments | UNCLEAR (claim refused) | spaces deleted, punctuation and case kept; 3 comments by the author, none after 2026-11-30; no follow-up post through 2026-12-01 |
+
+| The window has replay-verified GAK witnesses at 26 and 37 operations | A constructive witness exists but was never reported as a decode | A replay-verified operation count and an alphabet interval | Read the 2026-11-30 formal note and its replay claim | SIGNAL (constructive result) | `witness_26` satisfies 6/156 audited equality groups, `witness_37` 53/156 including the first 25 prefix groups; both replay 1,036/1,036 cards; template-free range 9–26; the keys' authorship is unstated |
+| Whole-passage plaintext equality is UNSAT at E4/W4 | A local card obstruction kills the 23-cell premise | An UNSAT certificate with a horizon | Read the UNSAT section and its obstruction | SIGNAL (scope-limited) | H92/body 91 at 156 groups; default 50/5 Shared-PT H94; E4 pos 91 emits 26 while W4 pos 94 emits 21; three of 18 occurrences refuted as whole-core; anchor-only UNKNOWN at 137 |
+| The isomorph object is not canonical | Group counts depend on the enumerator and closure | Different totals for the same corpus | Read the enumerator-dependence section | SIGNAL (definitional) | Defaults 18 patterns/39 instances; Shared-PT 100 groups; anchor-only 42; audited template 156; a 70-op witness satisfies 3/10 and all 1,036 outputs |
+| A uniform per-letter swap family cannot satisfy both fingerprints | Shared-opening matches need near-identical shuffles, flatness needs many | A conflict table over swap counts | Read the Korean team's §23 table | SIGNAL (constraint conflict) | s=2 gives 0.11 for a 24-cell full match, s=5 gives 0.00, flatness needs s>=5; observed post-difference movement 23–44% of visited symbols |
+| Distance-4 and zero-doubles are weak discriminators | Both are duplication/selection effects | Recounts and simulation power | Read the fourth d4 recount and the no-double table | SIGNAL (retraction) | d4 26 raw → 16 inside copies, p=0.13; P(0 doubles) 0.65 character model vs 0.21 word model; ~250 boundaries needed for 5% rejection |
+| The E4/E5 stutter needs at least one different plaintext cell | A fixed card correspondence cannot give 38→59 against 59→59 | A constructive conflict at one position | Read the stutter proof | SIGNAL (constraint) | At least one differing cell near position 23; E4/W4 similarly near 21; the 24- and 20-cell openings stay literally identical |
+| The resync exclusion lost its force | Its power depends on the assumed plaintext edit model | A seed band for an invertible autokey | Read tournament round 5 | SIGNAL (self-retraction) | Islands [25,29), [33,37) and [21,25), 28, [32,35), [36,38); lossless short-step gak41 lands in the resync band in 12–21% of seeds |
+| The community's indexes stopped before the window | The 2026 work never entered the wiki layer | Dated last entries on every index | Date the directory, progress document, wiki and index | NOTHING (dated negatives) | Emerald Tablet newest 2025-04-22; Progress document identical to a 2026-09-14 snapshot and headed 28.12.2025; Lymm wiki 2026-01-16; archive notice 2026-12-01 |
+| The July 2026 gates are still unrun | Nobody applied the order gate, top-30 ranker or DeckLab | No in-window body names them | Read 22 repositories, 13 threads and the indexes | NOTHING (dated negative) | DeckLab unchanged since 2026-02-23; only the 2026-11-30 crib checker was applied to anything |

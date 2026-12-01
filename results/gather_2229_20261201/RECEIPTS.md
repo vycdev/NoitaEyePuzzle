@@ -96,3 +96,56 @@ Forks of `lamia-zamia/Noita_eyes`: none.
 - 2162's login-walled set (Tencent, 5ch, the 2021 VOD) not retried.
 - `lamia-zamia`'s `corpus/threads/*.md` (11 MB) not re-read: the pinned export's contents are already
   credited (S2133-95/-96), only its manifest dates were used.
+
+## 6. Second session (2026-12-01T20:08–20:29Z) — new routes and hashes
+
+All new bodies were fetched with `curl` and kept under ignored `generated/gather2229b/`; repository
+metadata was obtained with blob-filtered clones (`git clone --filter=blob:none --depth N`), so no
+working tree or bulk data was checked out.
+
+```
+GET https://raw.githubusercontent.com/<owner>/<repo>/<branch>/<path>      (the raw bodies listed below)
+GET https://api.github.com/repos/<owner>/<repo>/commits?path=<path>&per_page=N
+GET https://api.github.com/repos/<owner>/<repo>/git/trees/HEAD?recursive=1
+POST git clone --filter=blob:none --no-checkout --depth 30 https://github.com/<owner>/<repo>.git
+GET https://api.stackexchange.com/2.3/questions/119923/answers?site=puzzling&filter=withbody
+GET https://api.stackexchange.com/2.3/questions/119923/comments?site=puzzling
+GET https://steamcommunity.com/app/881100/discussions/0/4700161534027181070/?ctp=<p>
+GET https://docs.google.com/document/d/<id>/export?format=txt
+GET https://docs.google.com/spreadsheets/d/<id>/export?format=csv
+GET https://noita.wiki.gg/api.php?action=query&prop=revisions&titles=Talk:Eye_Messages
+GET https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=noita&after=2026-11-25&limit=100
+GET https://arctic-shift.photon-reddit.com/api/comments/search?link_id=1y7oj9p&limit=50
+GET https://www.youtube.com/results?search_query=noita+eye+glyph&sp=CAI%253D
+```
+
+Bodies read (SHA-256, first 16 hex digits, of the exact bytes read on 2026-12-01 at ~20:10–20:25Z):
+
+| Body | Bytes | sha256[:16] |
+| --- | ---: | --- |
+| `Macuyiko/noita-eyes` `some_witnesses/FORMAL.md` | 23,785 | `3c49ea0ecaae594d` |
+| `GarethLowe/Noita-Eyes` `NOTEBOOK.md` | 36,059 | `2c5aaeba8e360766` |
+| `CyclohexAnon/noita_deck_cipher_sat` `README.md` | 14,188 | `ff9d846892a1b7d6` |
+| `peluargo/noita-eye-messages` `README.md` | 2,973 | `161cc15495311400` |
+| `Samwheez/noita-writeup` `README.md` | 17,039 | `4a2bb4a105fa8053` |
+| `schaney/the-eyes-bro-what-are-they` `README.md` | 3,694 | `fd519584fb45967a` |
+| `schaney` `dailies.md` | 234 | `fc3d0f889227d455` |
+| `allthemalware` status report PDF (6 pp) | 139,376 | `2e8aaef4dbf9e360` |
+| `allthemalware` community report PDF (4 pp) | 58,983 | `0e59bfa698feceb0` |
+| Emerald Tablet directory (CSV export) | 5,906 | `c0a4310a87b592f5` |
+| Toboter Progress document (text export) | 21,059 | `e756966318ea1032` |
+| `Neontree0720/lumencrypt-research` `noita/RESEARCH.md` | 70,584 | `f881cfa4170d766c` |
+| Steam thread page 1 | 152,651 | `3d89ad62c395c44a` |
+| Steam thread page 2 (`?ctp=2`) | 85,391 | `88ee18d9450f3f7b` |
+| Puzzling SE answers JSON (0 items) | — | `fb9e9b89b80d61ae` |
+| `unsolved-puzzles` `index.html` | — | `53f0ac816a155190` |
+
+Notes on routes. The GitHub REST API hit its unauthenticated limit (60/h, remaining 0 at 20:12Z), so
+the repository-HEAD check was done with clones instead; the commit list of the 2026-11-11 index edit
+was read before the limit. YouTube's result page is served with `publishedTimeText` in the initial
+HTML, so no API key was needed. `blog.macuyiko.com` search returned no Noita post (fetch succeeded,
+no matching text) — recorded as a route, not a negative about the author.
+
+The Lymm wiki clone: `git clone https://github.com/Lymm37/eye-messages.wiki.git`, 32 pages, last
+commit 2026-01-16T03:31:39-08:00. Every clone and export under `generated/gather2229b/` was deleted
+after the note was written; only this table and the note remain.
