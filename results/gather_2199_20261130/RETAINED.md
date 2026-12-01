@@ -1,6 +1,6 @@
 # Retained source copies
 
-The ignored `generated/` folder retains public source copies for later source verification and a short Aalto audio segment for an audio-capable reader. It is about 9.3 MiB. Installer cache was removed. These three files individually exceed 1 MiB; their hashes are only local copy identifiers, not authentication of the original publishers.
+The ignored `generated/` folder retains public source copies for later source verification and a short Aalto audio segment for an audio-capable reader. It includes the small, unverified museum machine-transcription draft as a locator for a later audio-capable reader. The museum audio, decoded WAV, downloaded model and installer cache were removed after use. These three files individually exceed 1 MiB; their hashes are only local copy identifiers, not authentication of the original publishers.
 
 | File | Bytes | SHA-256 | Retrieval |
 | --- | ---: | --- | --- |
