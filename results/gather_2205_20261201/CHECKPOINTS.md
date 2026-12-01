@@ -51,4 +51,6 @@ Novel thread: L5540–5850 (March numbering/hosting), L69800–69960 (June readi
 
 ## Publication
 
-Files staged: `notes/gather/GATHER_2205.md`, this receipt, `ADDENDUM.md`, `WORKBOOK.md`, `notes/pending/step2205_IDEAS_ROWS.md`. Artifact budget checked before commit. No research-map build (lane 1 owns it).
+Files committed: `notes/gather/GATHER_2205.md`, this receipt, `ADDENDUM.md`, `WORKBOOK.md`, `notes/pending/step2205_IDEAS_ROWS.md`. Artifact budget passed. No research-map build (lane 1 owns it).
+
+**Push blocked.** `git push origin main` failed before transfer: the HTTPS credential helper could not supply a username (`fatal: could not read Username for 'https://github.com': Device not configured`). The authenticated `gh` token reports `HTTP 401: Bad credentials`, and the local SSH key was denied (`Could not read from remote repository`). No login or credential change was attempted. The commits remain local; the remote ref was not changed.
