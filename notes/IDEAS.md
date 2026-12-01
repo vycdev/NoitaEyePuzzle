@@ -2,8 +2,8 @@
 
 # Step 2232 — what the makers told English interviewers, and what the public build record dates
 
-I read the English-language press and interview record of Noita — 56 pages across thirteen outlets from July 2017
-to April 2024, plus every interview the community catalogues — and no English games outlet has ever mentioned the eye
+I read the English-language press and interview record of Noita — 61 pages across more than twenty outlet groups
+from July 2017 to April 2024, plus every interview the community catalogues — and no English games outlet has ever mentioned the eye
 messages, named a hidden language or quoted a maker about the secret, although the same press wrote up a hidden
 death-replay feature within days of Early Access, so the silence is specific to the eyes. The maker record itself gave
 three dated statements we did not hold: a September 2019 AMA answer saying modding was switched off "since we want to
@@ -15,7 +15,8 @@ nothing about the game's secrets is said, so that route cannot be closed further
 Finnish audio, which this project does not do. The public build record is now dated four ways that agree — archived SteamDB branch tables, the
 makers' 58 Steam announcements, their own 55-entry release-notes page, and a GOG database of 59 dated builds — which
 puts the first public build on 23 September 2019 and the 1.0 build at 19:09 on 15 October 2020, with the first community
-report of the eyes four days later. Nothing readable appeared, nothing was tested, and no public record can date an
+report of the eyes four days later, and a final archive check confirmed that no captured depot or branch page in the
+2019–2020 window exists, so that date cannot be narrowed further from public records. Nothing readable appeared, nothing was tested, and no public record can date an
 individual art asset because every art file sits inside one packed data file, so the next cheap step is the audio of
 the 2020 podcast episode that the show's own notes say is about secrets in game culture.
 
@@ -71,6 +72,7 @@ the 2020 podcast episode that the show's own notes say is about secrets in game 
 | I2232-12 | **Provenance census of every English sentence that names the eyes.** By this step's count there are three English bodies outside the wikis: Cipherbrain twice, the Wikipedia "Secrets" section and a 2026 personal essay. Collect every English sentence 2020–2026 that asserts something about the eyes and trace each to maker, wiki or press. | **None on values.** It turns "the English record is silent" into a citation graph, which is what stops a community summary from being read as authority; a sentence tracing to a maker would be the find. | ~1.5 h, English texts only. |
 | I2232-13 | **Translation coverage of the museum interview.** The English track stops at 23:24 of 1:56:03. List the Amara revisions and other language tracks and check whether any extends past minute 24; if one does, sweep the extension for eye/secret/puzzle/glyph. | **None on values.** A complete translation would be the only full English text of a two-hour maker interview and would either date maker awareness to 2021-11-21 or close the route for good. | ~1 h, page listings only. |
 | I2232-14 | **Silence baseline for the maker corpus.** Count, body by body, how often the makers mention the *other* secrets they have confirmed (cauldron, music machine, alchemy recipes, the 34th orb) against mentions of the eyes, using the bodies already in this note plus the register. | **None on values.** It decides whether "the makers never talk about the eyes" is evidence about the eyes or simply how they talk about secrets: if the eyes are mentioned as often as the rest, the silence premise weakens; if least, it is specific to this secret. | ~2 h, documents only. |
+| I2232-15 | **Date the assets from the community's own data packs.** The community directory names a 2021-05-05 `data.wak` copy and an Early Access pack indexed 2022-12-11; if a lawful copy is ever supplied, list whether a rune/eye asset or glyph table is in it and its internal date. | **None on values**, but it is the only route that could move the "present in a public build by 2020-10-19" bound earlier or later. **Needs owner/orchestrator approval first**: it means handling third-party copies of game data, which this project has not done. | ~2 h if a lawful copy exists; 0 until then. |
 
 Sources and limits: [GATHER_2232](gather/GATHER_2232.md); receipts under
 `results/gather_2232_20261201/`.

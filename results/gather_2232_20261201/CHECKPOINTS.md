@@ -111,3 +111,13 @@ offline); The Escapist and GameSpot direct URLs (403); the Gamasutra press relea
 GDC slide-name guesses (403).
 Reading in this session: about 13 minutes (22:17 → 22:30), note written afterwards. Scratch `generated/c5/` deleted
 after the counts, hashes and quotations were copied out. No test, measurement or fit was run; no glyph was read.
+
+## Continuation 5 (sixth session) — 22:27 → 22:32 UTC
+
+Resumed 22:27:13 with `date -u`; readings 22:27:41, 22:29:01, 22:30:15–22:30:58 and 22:31:13. Bodies: two PC Gamer
+pages (1,750,032 and 1,905,646 bytes), three GamingBolt pages (44,880–45,029 bytes), SteamDB's archived patchnotes
+page (111,389 bytes, sha256 `4b42242b818f94093a3f3db2…`), the Wikipedia reference block, and the community documents
+sheet (5,906 bytes, sha256 `c0a4310a87b592f55949c783…`); one Wayback CDX query returned three app captures and no
+depot/history/branch rows; nine outlet searches returned shells or no Noita item. Reading about 5 minutes
+(22:27 → 22:32); note written afterwards. Scratch `generated/c5/` deleted after the rows were copied out. No test,
+measurement or fit was run; no glyph was read.

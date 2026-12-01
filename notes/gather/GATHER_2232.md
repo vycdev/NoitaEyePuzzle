@@ -636,3 +636,95 @@ F2232-45).
    routes refused.
 4. **Nothing new about the build**: the archive outage blocked the only query that could have narrowed the
    secret-branch date; the chronology 2019-09-23 → 2025-01-25 stands.
+
+## Continuation 5 — sixth session, 22:27 → 22:32 UTC (same step)
+
+The fifth session closed the English talk record and left the outlet census with several groups only partly read. This
+pass took the last unread bodies of two of them, re-queried the archive that had been offline (F2232-62), and read the
+one build-record page that had never been opened (SteamDB's patch list), then traced the English encyclopaedia's eye
+and secret citations to their sources. **No maker statement about the eyes was found and no build date changed.**
+The only substantive additions are two completions and one provenance result.
+
+### Sources read in this session
+
+| ID | Body and scope actually read |
+| --- | --- |
+| S2232-70 | **PC Gamer**, the two bodies of its seven-item Noita index not read before: ["The explosive wizard roguelike Noita is leaving Early Access next month"](https://www.pcgamer.com/the-explosive-wizard-roguelike-noita-is-leaving-early-access-next-month/), Rachel Watts, `datePublished` **2020-09-23T16:46:47Z**, and ["PC Gamer plays: Untitled Goose Game, Resident Evil 2, Noita and… the Windows 10 Game Bar"](https://www.pcgamer.com/pc-gamer-plays-untitled-goose-game-resident-evil-2-noita-and-the-windows-10-game-bar/), **2020-01-10T15:39:20Z**; both reduced to text and swept |
+| S2232-71 | **GamingBolt**, its three Noita items from the site's own `?s=noita` index: ["Rogue-Lite Platformer Noita Announced, From The Swapper Devs"](https://gamingbolt.com/rogue-lite-platformer-noita-announced-from-the-swapper-devs) (`datePublished` **2017-07-24**), ["Noita Snowy Update Adds 15 New Spells, New Game Plus, and More"](https://gamingbolt.com/noita-snowy-update-adds-15-new-spells-new-game-plus-and-more), Ravi Sinha, **2019-12-20**, and ["Noita Adds Steam Workshop Support in Latest Update"](https://gamingbolt.com/noita-adds-steam-workshop-support-in-latest-update), **2020-02-25**; all three bodies read |
+| S2232-72 | **Wayback CDX re-query**, the stage-3 window that failed at S2232-66: `steamdb.info/app/881100/` for 2020-09-01 → 2020-11-30 (three captures), and `…/depots/`, `…/history/`, `…/branches/`, `depot/881101/` for 2019-10-01 → 2021-01-01 (no captures). The service answered normally this time |
+| S2232-73 | **SteamDB "Patches and Updates"** page for 881100 through the [2026-11-26 capture](https://web.archive.org/web/20261126214622/https://steamdb.info/app/881100/patchnotes/): the metadata block and the page shell around the update-history table |
+| S2232-74 | **English Wikipedia**, [Noita (video game)](https://en.wikipedia.org/wiki/Noita_(video_game)): the reference entries behind the "Secrets" paragraph (notes 15–17) and their link targets |
+| S2232-75 | **"The Emerald Tablet / Noita Documents Directory"**, the public Google Sheet the encyclopaedia cites (CSV export, 5,906 bytes): the whole index of community documents |
+| S2232-76 | Retrieval-level probes with no readable Noita body: **Yle** search and **Helsinki Times** search (empty), **Gamepressure** and **80.lv** and **Gamereactor** and **CGMagazine** searches (client-rendered shells, no item text), **Metro.co.uk**, **Hackaday** and **Boing Boing** searches (no Noita item) |
+
+### Information added
+
+| ID | Source, date and short exact quote | What it establishes, and its limit |
+| --- | --- | --- |
+| F2232-64 | S2232-70: the 2020-09-23 news says "Noita … is leaving Steam Early Access on October 15" and quotes only the outlet's own reviewer ("a hilarious, horrifying wizard death experiment"); the 2020-01-10 roundup mentions Noita inside a multi-game column. The words eye, cipher, glyph, hidden language and puzzle do not occur in either | **PC Gamer is now complete at seven bodies and is a dated negative throughout**, including the pre-1.0 release-date news three weeks before launch. Limit: one outlet, and the roundup mentions the game only in passing |
+| F2232-65 | S2232-71: the 2019-12-20 item's standfirst reads "Weather phenomena and **new secrets** are also part of the new content update", the body lists spells, liquids, New Game Plus and festive content, and no maker is quoted; the 2017 and 2020-02-25 items are a press-release rewrite and a Workshop-support brief | **Another outlet group closed**, and a dated use of the word *secrets* in English games press at **2019-12-20** — ten months before 1.0 — applied to generic update content, not to the eyes. It shows the word was available to press writers and still never attached to the panels |
+| F2232-66 | S2232-72: the CDX answer for 2020-09-01 → 2020-11-30 is exactly **three** app captures — `20200925033527`, `20201105065022`, `20201127075033` — all already read in stage 3 (S2232-17); the depot, history, branches and depot-881101 queries return **no rows at all** for 2019-10 → 2020-12 | **The `noitasecretbeta` window cannot be narrowed by this route, and that is now a confirmed retrieval limit rather than an outage.** The branch's own recorded build time (2020-10-29 15:38, F2232-11) remains the only finer date. Corrects F2232-62's "offline" to "queried and empty" |
+| F2232-67 | S2232-73: the page's metadata carries "Store Release Date 15 October 2020 – 17:03:02 UTC" and the field `RemotePlayTogetherTestingBranches: noitadev2`; the "Update history" table itself is rendered client-side and no row was captured | Two metadata details only: the **store** release time to the second (an hour later than the depot build time already held) and one more branch name (`noitadev2`, already seen in 2020 branch tables). **No new build date**; the patch table is not in the HTML |
+| F2232-68 | S2232-74: the "Secrets" paragraph's eye sentence cites `noita.wiki.gg/wiki/Eye_Messages` and `…/Cauldron_Room` for its first half and ends its second half with `[citation needed]`; the paragraph's other two citations are the Google Sheet of S2232-75 and a Miro board ("Noita Relations") | **The encyclopaedia's secret material rests entirely on community documents**: two wiki pages and two community boards, with no press item and no maker statement among its citations. This sharpens F2232-14/19: the "engine-generated, not file-loaded" claim is not merely uncited, it sits in a paragraph whose every citation is community-authored |
+| F2232-69 | S2232-75, the directory's own rows: "Noita Data — A version of the data.wak contents from 5/5/21 (Epilogue update), Rain (vexx32), 5/5/21" and "Noita Early Access Data — For those who want to dig into the early access data.wak, defektu, 12/11/22", beside "Eye Messages — Detailed Analysis", "Noita Eye Glyph Messages" (xkeeper, 3/25/2021) and "Eye Glyph Timeline" (GLoWhNo, 7/7/2024) | **The community kept copies of `data.wak` itself** — one from 2021-05-05 and an Early Access pack indexed on 2022-12-11. That is the only route anyone has to date assets rather than builds, and it is outside this step's rules (third-party game-data dumps were not fetched). Recorded as a pointer, not a source of fact |
+
+Already covered, no credit: the 2019-12-20 GamingBolt item's content (the Snowy Update) is in the Steam release-note
+register (S2232-29) and the patch chronology (S2232-41), so only its press wording is new; the Workshop support of
+2020-02-25 is the mod-support change already held with the 2019-10-24 RPS news (S2232-1) and the AMA's modding answer
+(F2232-37); the wiki.gg eye and cauldron pages the encyclopaedia cites are S2232-24/25, unreadable live and read through
+the archive earlier.
+
+### Idea added in this session
+
+| ID | Basis | Idea | Prediction about the published glyphs | Rough cost |
+| --- | --- | --- | --- | --- |
+| I2232-15 | F2232-69, F2232-13 | **Date the assets from the community's own `data.wak` copies.** The directory names a 2021-05-05 data pack and an Early Access pack indexed 2022-12-11. Test: if such a copy is ever supplied lawfully, list whether a rune/eye asset or glyph table exists in it and what its internal date is; a 2020 pack containing the panels would push their implementation to the Early Access period, and a pack without them would date them to the Epilogue. | **None on values**, but it is the only route that could move the "present by 2020-10-19" bound earlier or later. **Needs owner/orchestrator approval first**, because it means handling third-party copies of game data, which this project has not done and this lane should not do unasked. | ~2 h if a lawful copy exists; 0 until then. |
+
+### Found, not read (added in this session)
+
+- **The 2021-05-05 and 2022-12-11 `data.wak` copies** indexed by S2232-75: not fetched; game-data dumps, outside this
+  step's rules and named as I2232-15's precondition.
+- **The "Eye Glyph Timeline"** (GLoWhNo, 2024-07-07) and the other community eye documents in the same sheet: lane 3's
+  record, not lane 1's; listed as pointers.
+- **Yle, Helsinki Times, Gamepressure, 80.lv, Gamereactor, CGMagazine, Metro, Hackaday, Boing Boing**: searches returned
+  empty shells or no Noita item; recorded as retrieval-level negatives, nothing bypassed.
+
+### What this session did to the answers
+
+1. **The outlet census is a little wider and two groups are now complete** (PC Gamer 7/7, GamingBolt 3/3), with one
+   dated generic use of "secrets" in press at 2019-12-20 and no eye mention anywhere.
+2. **The build-dating limit is now confirmed, not merely blocked**: the archive holds no capture of any SteamDB depot,
+   history or branch page in the 2019–2020 window, and the three app captures in the secret-branch window were already
+   read. Nothing can narrow 2020-10-29 from this route.
+3. **The English encyclopaedia's secrecy paragraph is community-sourced end to end**, which is a provenance result for
+   F2232-14 rather than a new fact about the game.
+4. **The only route that could date assets is a community `data.wak` copy**, which this lane will not fetch without new
+   direction (I2232-15).
+
+## Final counts and timing (all six sessions)
+
+**Reading: about 99 minutes.** 42 (session 1) + 15 + 13 + 11 + 13 (sessions 2–5) + about 5 (this session, 22:27 → 22:32).
+The task's 110-minute target was not reached. The reason is unchanged and is now measured rather than asserted: the
+accessible supply of unread English maker bodies is empty — every written interview on the community's catalogue, every
+English talk with a caption track and every English outlet group listed in stage 1 has been read, and what remains is
+audio with no captions (four podcast parts, the CoG keynote, the museum interview past 23:24) or print behind a reader
+login (EDGE, April 2018). The last two sessions found bodies only by widening the outlet census, which yields dated
+negatives rather than new maker speech, and this session's own supply was two PC Gamer bodies and three GamingBolt
+briefs.
+
+**Honest final count: 76 sources (S2232-1 … S2232-76), 69 information items (F2232-1 … F2232-69) and 16 ideas
+(I2232-1 … I2232-16).** Of the 76 sources, ten are dated retrieval-level negatives (S2232-8, -9, -24, -36, -45, -46,
+-61, -65, -68 and -76) and one contributed a single release-date field (S2232-23); F2232-45 and F2232-49 are corrections,
+F2232-57 is a caption-level verification and F2232-66 corrects F2232-62. About eighteen items are "already covered, no
+credit" and are listed rather than counted. Nothing was run, tested, measured or fitted; no glyph was read or measured;
+the private fixture and the historical answer artifacts were not read, hashed or searched; no login, paywall,
+cookie wall or challenge was bypassed and no external body was contacted.
+
+**Scratch.** This session wrote to `results/gather_2232_20261201/generated/c5/` (ten pages and two text reductions,
+about 4.9 MB, kept only for the minutes it took to write the rows above) and **deleted the directory** afterwards.
+What is kept is the same set as before: ROUTES.tsv, QUOTES.tsv, CHECKPOINTS.md and the two small helpers. Every earlier
+session's scratch tree was deleted the same way.
+
+**One environment note.** The Wayback CDX service answered normally at 22:27–22:29 UTC this session, so the earlier
+"temporarily offline" reading (F2232-62) was an outage of that hour, not a policy change; nothing was retried more than
+once.
