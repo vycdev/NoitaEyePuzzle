@@ -1,9 +1,10 @@
 # Step 2226 · ledger rows for notes/IDEAS.md (lane 1 to fold in)
 
 Lane 3, step 2226, 2026-12-01. Reading only; nothing was run, measured or fitted. Full detail in
-[GATHER_2226](../gather/GATHER_2226.md). Twenty new bodies read (S2226-1..13, -18..-22 and -24..-28), fifty-three dated facts
-(F2226-1..53, of which eleven are about the two load-bearing claims), nine deferred ideas
-(I2226-1..9), four ▲ re-reads with no second credit, and one named group of exclusions.
+[GATHER_2226](../gather/GATHER_2226.md). Twenty-three new bodies read (S2226-1..13, -18..-22, -24..-28 and -29..-30, plus two negative
+interwiki reads), fifty-six dated facts (F2226-1..56, of which eleven are about the two load-bearing
+claims), nine deferred ideas (I2226-1..9), four ▲ re-reads with no second credit, and one named group
+of exclusions.
 
 ## Two-sentence plain-English summary
 
@@ -46,6 +47,8 @@ Nolla's donated material will not show it without the developers' written consen
 | The 2026 report program's two summaries contradict each other on keystream scope | A per-triplet depth claim and a single-global-drift claim cannot both hold | Two dated documents, two weeks apart, with numbers | Read the scoreboard and the mode-tournament report | SIGNAL (internal contradiction) | 2026-06-19: "PER-TRIPLET keystreams … cross z=-0.5"; July 2026: single drift determines 1,603 relations/63 glyphs against 45/35 under per-message drift; base[E2]−base[E1] determined 77; random bases contradict 30/30 |
 | The 2026 in-game key sweep is the fullest public negative of its kind | Every named, countable in-game source tests null | A catalogue with mechanism, null and count per candidate | Read FR207 §1–§2 | NOTHING (negative sweep) | Void Liquid Calendar null on all; 12,197 launch files, no bitstring in 4,065 text files; orb coordinates ~22 independent numbers, "below the 83-floor"; Emerald Tablet 249 letters null; 111 placements/38 structures null; doctrine that language-keyed skip-index readouts are vacuous |
 | The "flat, non-linguistic" verdict was downgraded by its own author | An intermediate encoding has flat IC, so flatness is not evidence against a message | A dated retraction using the game's own Cessation codec | Read FR207 §0 and FR206's scope limit | SIGNAL (self-correction) | FR207: ceiling → floor; FR206: 208 isomorph classes, 62 not faithfully re-derivable, test confined to 146 classes/203 positions; whole 207-report series uploaded in one batch 2026-08-03 |
+
+| The repeat lags have a published negative for Finnish source cribs | Kalevala phrases at lags 28/30/35 fail every mechanism family | Per-crib statistics with nulls | Read `cribfit_report.txt` and `CRIBSCAN_MATH.md` | NOTHING (published negative) | 18 crib blocks; e.g. 200 same-letter pairs, stepped z=-0.67, psum inconsistent with 168 bad rows; class-level indistinguishability of pmp/pure/Beaufort; a self-caught instrument that reported 1 pin where truth was 47 |
 
 ## Deferred ideas carried forward (all NOT RUN)
 
