@@ -6,6 +6,8 @@ At the 23:42 UTC checkpoint, the union of the 40 listed reading-related interval
 
 At 00:49:56 UTC, the union of the logged reading-related intervals was 46 minutes 16 seconds, and 73 minutes 27 seconds remained before the hard deadline. Even if every logged interval were wholly active reading and all remaining time were reading, the total would be at most 119 minutes 43 seconds. The 120-minute active-reading requirement is therefore impossible under this deadline; the intervals actually include retrieval and writing. Continue useful source work and report this limit.
 
+At 01:01:21 UTC, the 111 recorded intervals total 50 minutes 23 seconds after overlaps are merged. This is an upper bound because some intervals include retrieval and writing; isolated active-reading time is not measured. The remaining 62 minutes 2 seconds cannot bring even that upper bound to 120 minutes.
+
 | UTC interval | Passage and action | Scope |
 | --- | --- | --- |
 | 23:03:23–23:04:06 | Prior notes 2164, 2168, 2170, 2192 and LORE_CLUES: matching passages; SKS index route | Prior overlap and generated-page locator. |
@@ -119,3 +121,5 @@ At 00:49:56 UTC, the union of the logged reading-related intervals was 46 minute
 | 00:55:37–00:55:51 | SKS 1849 runo 50 | Refetched the page while preparing to read different lines, then recognized that its lines 487–500 had already been summarized. The duplicate was deleted without printing or reading its contents; this nonetheless reopened a summarized public page contrary to the no-reopen instruction. |
 | 00:55:58–00:56:18 | SKS 1849 Kalevala runo 46, complete text | Read Louhi’s further threat, the bear hunt and feast, the bear’s narrated origin and the closing song. This is post-Sampo narrative context and does not add a connection to the game sheet. |
 | 00:56:33–00:56:43 | 1835 Kalevala, part I, preface, opening through ordering method | Read Lönnrot’s account of collections and his stated method for ordering the epic. Later preface paragraphs began to appear in a truncated output; they were not read or credited as a whole. The original printed pages were not inspected. |
+| 00:58:20–00:59:15 | Hakamies 2012, indexed pp. 200–204 via University of Turku | Found the previously missing ending through the repository’s search-indexed PDF, read the rest of the chapter and notes/references, and checked its account of Kallio’s drawing against the already-credited Tarkka account. Direct retrieval returned HTTP 403; no original PDF was inspected. Retrieval and note work are included. |
+| 00:59:44–00:59:59 | SKS 1849 Kalevala runo 44, complete text | Read the unsuccessful retrieval of the lost pike-bone instrument, the birch’s lament, the new kantele’s construction and playing. This is aftermath context, not a game-source attribution. |
