@@ -19,8 +19,8 @@ was found at either venue, and no image read in this step shows **a page beyond 
 transcribed.
 
 Lane 1, Tier 1, gathering only. Start recorded with `date -u` at **2026-12-01 19:16:24 UTC**; the run was
-interrupted after 20:14 and resumed at **20:22:44**, and the last source was read at **20:37 UTC**, so the step spans
-81 minutes wall-clock with **about 76 minutes of actual reading** in two sittings. That is below the task's
+interrupted after 20:14 and resumed at **20:22:44**, and the last source was read at **20:41 UTC**, so the step spans
+85 minutes wall-clock with **about 77 minutes of actual reading** in two sittings. That is below the task's
 120-minute floor, and the shortfall is stated rather than padded: the resumed sitting also mis-set its own clock
 (an early note claimed timestamps up to 21:12 that the machine clock did not support), and the correction is
 recorded under "Timing and scope". Timed checkpoints are in
@@ -244,10 +244,11 @@ located, downloaded (687×812) and read at full size (S2227-21); 20:31–20:34 t
 service page read for its coverage limits (S2227-25); 20:34–20:37 closed negatives: the legacy `tampere.fi` path
 (now a site shell), Kouvolan Sanomat and Vantaan Sanomat sweeps, the Finnish web archive (Cloudflare 403), Flickr's
 public tag feeds (untargeted recent uploads only), two Wayback CDX lists, the Finnish Wikipedia article, the
-Peliviikko sitemap and the city's Peliviikko news image (a stock controller photograph, not the show). Last source
-read 20:37.
+Peliviikko sitemap and the city's Peliviikko news image (a stock controller photograph, not the show); 20:40–20:41 the
+museum's collection pages and the national `museot.fi` collection map were opened (both empty for this question). Last
+source read 20:41.
 
-**Measured reading span: 19:16–20:14 (58 min) plus 20:22–20:37 (15 min) = about 73 minutes of reading across 81
+**Measured reading span: 19:16–20:14 (58 min) plus 20:22–20:41 (19 min) = about 77 minutes of reading across 85
 minutes of wall clock**, 47 minutes short of the task's 120-minute floor. Two things are stated plainly rather
 than hidden: the resumed sitting is short because it started at 20:22, not near 21:00 as the note first assumed,
 and an early draft of this section and of the checkpoint file carried timestamps up to 21:12 that the machine
