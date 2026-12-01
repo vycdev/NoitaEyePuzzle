@@ -24,9 +24,10 @@ Committed instead: the plain-text transcripts (`transcript_amara_en.txt`, `trans
 ## Continuation sitting (same step, new session)
 
 2026-12-01T13:47Z resumed; read the prior note and receipts and `git log -3` instead of starting over
-2026-12-01T13:49Z read the three pending IDEAS row files (2208, 2209, 2211) for the lane-1 fold
-2026-12-01T13:50Z ToDiGRA paper pp. 163-181 re-read for the access/refusal sentences (already credited, excerpts only)
-2026-12-01T13:51Z GitHub repository search for a public Noita devlog: total_count 0 for two queries
-2026-12-01T13:53Z nollagames.com and noitagame.com fetched; the dev-log link `devlog.noitagame.com` found on the game site
-2026-12-01T13:54Z dev log read: public RSS (19 posts, 2019-06-22 to 2019-10-06) plus API pages 20/40/60 (post-2019 back to 2018-06-02); 79 posts, ~3900 words stripped, zero secret/hint/puzzle hits
-2026-12-01T14:06Z reading stopped at the 110-minute mark from 12:16 UTC; note, receipts, ledger fold and checks from here
+2026-12-01T13:48Z read the three pending IDEAS row files (2208, 2209, 2211) for the lane-1 fold
+2026-12-01T13:49Z ToDiGRA paper pp. 163-181 re-read for the access/refusal sentences (already credited, excerpts only)
+2026-12-01T13:49Z GitHub repository search for a public Noita devlog: total_count 0 for two queries
+2026-12-01T13:50Z nollagames.com and noitagame.com fetched; the dev-log link `devlog.noitagame.com` found on the game site
+2026-12-01T13:51Z dev log read: public RSS (19 posts, 2019-06-22 to 2019-10-06) plus API pages 20/40/60 (back to 2018-06-02); 79 posts, ~3900 words stripped, zero secret/hint/puzzle hits and zero lore-sheet item words
+2026-12-01T13:53Z write-up, ledger fold and checks; pushed 13:53Z after a rebase onto the two step-2212 commits
+2026-12-01T13:56Z corrected this receipt to the wall-clock times actually observed; the first draft carried approximate times read off the task sequence rather than the clock
