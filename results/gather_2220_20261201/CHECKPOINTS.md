@@ -17,3 +17,10 @@ All times UTC, read from `date -u`. Wall clock, not awake time.
 | 17:40 | stage 2 addendum | Italian/Polish/Portuguese/Turkish YouTube checks; auto-localised titles identified |
 
 Reading intervals are the stages above and the addenda; drafting and file writing are excluded from the reading figure quoted in the note.
+| 17:38 | session 2 start | resumed at 17:38:33 UTC; note and three receipts read, git log checked |
+| 17:44 | session 2 | Habr RSS (10 posts), Pikabu tag, DTF long reads, Igromania — Russian negative |
+| 17:52 | session 2 | DuckDuckGo HTML endpoint begins returning empty pages after ~28 queries |
+| 18:00 | session 2 | DCinside Korean gallery: post 20035 of 2026-11-26, the one non-English attempt |
+| 18:10 | session 2 | ja Fandom edition found (537 articles, 2022 lore page); ja wiki.gg room pages dated |
+| 18:25 | session 2 | Steam guide hub sweep, six pages, ~60 non-Latin titles; Russian joke guide read |
+| 18:35 | session 2 | Chinese, Finnish and Wikipedia-talk routes checked; all closed or silent |
