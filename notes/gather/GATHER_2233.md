@@ -1,9 +1,13 @@
 # Step 2233 — the export's gate, its statistical pipeline, and its practice corpus
 
-Sources **64 new** in 72 table rows (eight rows are re-reads without second credit: S2233-21, -22, -23,
--31, -62, -63, -67, -68) · information items **35 numbered** (plus the first sitting's three † extras: 38 distinct,
-thirteen beyond the 25 guide, each reason stated) · ideas **9** · 15 practice instances tabulated ·
-3 papers read · step 2231's sitting confirmed already committed. The continuation of 2026-12-01
+Sources **70 new** in 78 table rows (eight rows are re-reads without second credit: S2233-21, -22, -23,
+-31, -62, -63, -67, -68) · information items **41 numbered** (plus the first sitting's three † extras: 44 distinct,
+nineteen beyond the 25 guide, each reason stated) · ideas **12** · 15 practice instances tabulated ·
+3 papers read · step 2231's sitting confirmed already committed. A third and closing sitting (2026-12-01
+22:53–23:0xZ, stamps in the span section) added six bodies the earlier sittings had only listed — the
+July 2026 geometry-construction session, four journal entries on K estimation, permutation structure and
+cipher variants, and the pipeline's own executed scan record — for S2233-73..78, F2233-36..41 and
+I2233-10..12. The continuation of 2026-12-01
 21:46–22:49Z added 32 new sources plus four re-read locators (S2233-62, -63, -67, -68, no second
 credit), F2233-26..35 and I2233-8..9; nothing from the first sitting was re-read for credit. A final
 closeout sitting (22:50:53Z onward) verified the committed records, found no permitted unread body left in
@@ -616,6 +620,105 @@ Two contradictions are checkable inside the same bundle:
    bundle's 36–37% "swap-from-identity" ceiling, which only makes sense if the true per-letter permutation
    is close to the base. One of the two readings is wrong; neither is measured against a plant here.
 
+## Third sitting — the six bodies the earlier sittings had only listed
+
+The closing sitting took the short list the earlier sittings left behind and read it: the one `docs/` file
+neither sitting had opened, four journal entries that document *how* the pipeline estimated structure
+rather than repeating measurements already quoted, and the pipeline's own execution record inside
+`eyestat.zip` (which the earlier sittings had opened only for the two methodology posts).
+
+### 5a. The geometry construction search closes the base-ordering prior
+
+`docs/Geometry construction search — session 2026-07-12.md` (2,718 B) asks whether the unknown minimal-GAK
+base is "an affine step along any ordinary reflected, axis-permuted, or serpentine traversal of the native
+base-5 glyph geometry". The construction is explicit: the 83 symbols are the base-5 values 0..82 placed in a
+truncated 5×5×5 cube, six trigram-axis orders, unconditional reflections, boustrophedon rows and planes, and
+"every affine permutation `k -> a*k+b mod 83`" conjugated back — "384 traversals and 2,613,504 exact
+candidate bases". The arithmetic checks: 384 × (82 × 83) = 384 × 6,806 = 2,613,504, i.e. 82 non-zero
+multipliers times 83 offsets, all inside the 6,806 affine maps `RULED_OUT.md` already lists.
+
+The result is stated as a closure, not a lead: "No plaintext was recovered; the tested family is closed
+exactly." Best entropy score **159.70**, against a "correct synthetic minimal-GAK base: about **1,600**"
+and a "prior blind real-data overfit result: **185.43**". The most useful sentence in the document is the
+one that deflates its own best candidate: its "aligned constraints: **266/266**" are "not evidence",
+because "a separate 2,000-random-base probe found 270/2,000 (13.5%) also satisfy all 266 aligned anchors,
+because most of those constraints cancel algebraically when the ciphertext is identical". Its own
+housekeeping paragraph also fixes a claim our record had only from the journal: the overnight seeded scan
+"stopped at MSVC1 seed 31,014,912/100,000,000 with best 167.16 (null-like)", so that range was not
+completed, whatever a later summary implies.
+
+### 5b. Three K estimators, and what they cost the "83-letter plaintext" reading
+
+Entry 045 (`journal entry 045`, 5,915 B) derives K from transition collisions and edge saturation. Its
+numbers: "K_birthday = 14647 / (2 * 303) = 24.1", "K_coupon = 30.4 (global fit), per-node median = 41.4",
+"K_density = 33.5", frequency simulation matching "K=40-50" on edges but "K=20-25" on collisions, and the
+conclusion "**Anomalous**: NO. All metrics within the synthetic null distribution." The caveat is
+load-bearing and stated: "only 1027 transitions", so these are "point estimates with substantial
+uncertainty".
+
+Entry 047 (5,655 B) repeats the exercise with species-richness estimators and gets the same place from a
+different direction: "Bootstrap K_min: mean=14.6, 95% CI [13, 17]" which "does not contain 19, confirming
+that bootstrap with replacement underestimates K_min"; capture-recapture "K ~ 34 (mean), ~27 (median)";
+"Jackknife: 1517-2064 edges -> K ~ 18-25"; Good-Turing/Chao1 "~67 (upper bound)" dismissed as an upper
+bound because "we have observed only about 1/4 of the total edge probability mass" ("Coverage of 27.6%").
+
+Read together with F2233-18, this is a fifth or sixth answer to the alphabet question, and this one has an
+error bar: the export's own pipeline puts the plaintext alphabet at **24–34** (jackknife 18–25), i.e.
+English-to-Finnish scale, while its final report and its sentinel `SILMA-FINAL-REPORT.md` assume an 83-value
+ASCII−32 alphabet. Both cannot hold; the entry itself says "All common alphabet sizes (English 26-27,
+Finnish 30, mixed-case 52-53) remain consistent with the data."
+
+### 5c. Entry 083 rules out independent-message models by mutual information
+
+Entry 083 (14,197 B) tests twelve cipher-variant hypotheses against distinguishing statistics. The one
+decisive verdict: "293 | Cross-message MI | 4.7747 bits | RULED OUT" with "Independence fraction (MI <
+0.01) | 0.0000", i.e. the nine bodies are not nine independent outputs of one key stream — they share
+information. The cipher-feedback variant survives as "POSSIBLE" ("291 | CF successor entropy mean | 3.1863
+bits | POSSIBLE"), and the trivial items confirm the framing our record already holds: "300 | All 9
+first-position values distinct | True | EXPECTED" and "298 | Prefix interrupts … | 0". Everything spatial
+or periodic is below threshold: stego best period 8 (0.3382 bits), key-dependent alphabet ordering best
+shift 42 (0.1159), image rows best width 10 (0.2852), polyalphabetic best period 15 (ratio 1.0929).
+
+### 5d. Entry 069: the permutations are random-looking, not Sattolo, not near-identity by chance
+
+Entry 069 (9,736 B) completes the 19 partial permutations with random derangements and measures their
+structure. The two numbers that matter for our own near-class prior: "Fraction of completions that are
+single-cycle: 0.0179" against "Expected for random perm of n=83: ~1/83 = 0.012" and "Expected for Sattolo:
+1.0", so "Result is consistent with random, NOT Sattolo"; and "Mean swaps from identity (known portion):
+22.26. Normalized: 0.392 (expected for random derangement: ~0.63)". That second figure is the same
+"closer to identity than chance" observation the earlier sittings quoted at 1.2th percentile — here it
+appears with its own explanation ("partial perms with lower density yield lower swap counts"), which is a
+reminder that the density correction, not the raw z, is the honest statistic.
+
+### 5e. The pipeline's executed record: eight scans, 17 h, and a filter that never came close
+
+`eyestat.zip` (30,100,948 B) is not code — it is a run directory: `scans/queue.log` (11,193 B) plus eight
+`scans/*/run.log` files of about 410–424 KB each and one 54 KB HTML report per scan. The queue is the
+factual record of what the pipeline actually did:
+
+- "[queue start] 2026-05-12 11:37:29 … to_run=16 to_skip=0", eight scans queued (ctak/ptak right and
+  left, xgak-diff, each with park_miller v0 and v1), ending "[queue done] completed=8 failed=0 skipped=8
+  total_time=17h09m37s".
+- Each scan is a full 2^31 sweep: "seeds=[0, 2147483646) = 2,147,483,646 keys", sharded in millions,
+  "hits=0" at every progress line.
+- The GPU was validated before use: "[PASS] validate_against_cpu: 50/50 match (mode=ctak_right, total
+  bytes compared = 51,800)".
+- The filter is declared and its realised values printed: "[chi2] Pre-filter ENABLED — threshold =
+  0.0015", "[chi2] Reference distributions: ['fi'] (shape (n_langs, N) = (1, 83))", "fi: top-3 expected
+  freqs = [0.0407, 0.0407, 0.0407]". At every progress line printed, "chi2 reject=100.0%
+  min=0.00487" — the best statistic in the run sits **3.2× above** the threshold, so the sweep did not
+  fail by a hair; the closest candidate was nowhere near admission. (The reference is *one* language,
+  Finnish, mapped onto 83 bins whose top three entries are 1/24.6 each, i.e. a ~25-symbol distribution
+  padded to 83 — the filter is not testing an 83-letter plaintext even though the ciphertext alphabet is
+  83.)
+
+Two contradictions are checkable inside this sitting's own material. First, the pipeline's K estimate
+(24–34) and its filter's Finnish reference (top bins 0.0407 ≈ 1/24.6) agree with each other and both
+disagree with the export's final report's 83-value ASCII−32 plaintext alphabet (F2233-33). Second, the
+geometry document's own housekeeping shows a seed range our record credited as "five completed 100M-seed
+PRNG ranges" (F2233-13) stopping at 31.0M of 100M on MSVC1 — the journal's figure is an intended range,
+not a completed one.
+
 ## Sources (S2233-n)
 
 | # | Source | Size / where | What it is |
@@ -692,6 +795,12 @@ Two contradictions are checkable inside the same bundle:
 | S2233-70 | [Dykoine, *Noita Eye Glyphs: Cipher model definition and Brute force guidelines*](https://docs.google.com/document/d/1HRgOw1Lkhqds-hS51HEMnYJPnTWXiXYn2EdyBA0CDVY/edit) | 16,086 B text export | The community's brute-force spec: homophonic alphabet, synced rotations, Alberti failure, live polynomial candidate |
 | S2233-71 | `journal_analysis.zip` → composite-scoring entries 020, 035, 038, 043, 048, 051, 053, 056, 059, 062, 065, 068, 071, 080, 088, 092, 096, 099 | Results summaries | Rank-stability reruns; the FLO insertion retains 0/20 top pairs between A-K and A-L |
 | S2233-72 | `journal_analysis.zip` → entries 072, 073, 074 (wordlist, crib ranker, mutual consistency) | 1,992 + 5,149 + 7,766 B | 1,780,540-word list; 44,451 placements; 38,058 overlapping pairs, 0 conflicts |
+| S2233-73 | export [`docs/Geometry construction search — session 2026-07-12.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/docs/Geometry%20construction%20search%20%E2%80%94%20session%202026-07-12.md) | 2,718 B, read whole | The base-vs-glyph-geometry closure: 384 traversals × 6,806 affine maps, best 159.70 against a plant at ~1,600 |
+| S2233-74 | `journal_analysis.zip` → `entries/045-statistical-k-estimation.md` | 5,915 B, read whole | Three analytic K estimators (24.1 / 30.4 / 33.5) and the Zipf sweep, none anomalous |
+| S2233-75 | `journal_analysis.zip` → `entries/047-nonparametric-k-estimation.md` | 5,655 B, read whole | Species-richness K (jackknife 18–25, capture-recapture 27–34) and the bootstrap that misses the true bound |
+| S2233-76 | `journal_analysis.zip` → `entries/083-alternative-hypotheses-cipher-variants.md` | 14,197 B, read whole | Twelve cipher variants; independent messages ruled out by 4.77-bit cross-message MI |
+| S2233-77 | `journal_analysis.zip` → `entries/069-structural-permutation-analysis.md` | 9,736 B, read whole | Completion structure: derangements, single-cycle 0.0179 vs Sattolo 1.0, swaps-from-identity 0.392 |
+| S2233-78 | `eyestat.zip` → `scans/queue.log` (11,193 B) + `scans/ctak_right_pm_v1/run.log` header and progress lines (424,376 B) | 30,100,948 B archive; log body read in part | The executed scan record: 8/8 scans, 17 h 09 m 37 s, 0 hits, filter minimum 3.2× above threshold |
 
 Re-reads without credit, listed so the count is auditable: S2231-8, -9, -10, -12, -13, S2135-5 and (from
 the first sitting's own list) the `gummikana` field-notes attachment already credited at
@@ -738,9 +847,16 @@ nothing here.
 | F2233-34 | The export's own one-swap GAK fit tests and their soft tension: move-top-to-k XGAK averages 219 aligned equalities against the real 338 and 133 shared-run characters against 266, producing zero doubles in only 3.8% of 500 trials; shared-base GAK with 3 or 5 top swaps averages 231 and 210 shared-run characters and never reaches 266; the arbitrary-base one-top-swap minimal GAK averages 260 and reaches/exceeds 266 in 35.4% of trials, with a heavy-tailed lag-4. The same family predicts ~7.3 divergence "hit" events in the pure shared regions, but the real corpus has **0** (P ≈ 0.10), and the 18 bridged-gap divergences give 2 tags against a chance 0.9 with inconsistent B(0) candidates (29 vs 80). So one-swap GAK is the best-fitting tested family and still lands on the clean tail of its own prediction. | S2233-52, -53 |
 | F2233-35 | The 2025-12-28 community "Progress" compilation's numeric folklore: all nine starting trigrams are >26; no first two trigrams of any message are coprime (p ≈ 0.065); no message's trigram sum has a two-digit prime factor (p ≈ 0.004); the E1/E3/E5 sums 4,040 / 5,656 / 4,545 are `abab` in decimal; for every message except W4 "the first eye has a value one greater than the second eye of the following message"; and a trigram can repeat at the next position in a *different* message but never in the same one. The same list states that only gap size 1 is missing across the observed range — every other gap size occurs at least once — which is why `(char + N·pos) mod 83` encodings (which always miss several gap sizes) are excluded. It asserts that the byte sequence `0xacf68674` is the CRC-32b hash of "lumikki" (credited to Stat_Quo/GrandpaGameHacker) — the claim our own check refutes (standard CRC-32 is `0x5bfc21b9`), so at least one of the community's load-bearing numeric clues is false. | S2233-62 |
 
+| F2233-36 | The base-ordering prior is closed exactly, and the closure is arithmetic: 384 traversals (6 axis orders × 2 reflections × row/plane boustrophedon variants) × 6,806 affine maps = 2,613,504 candidate bases, best entropy score **159.70** against a correct synthetic base at "about **1,600**" and a blind real-data overfit at **185.43**. The document's own "266/266 aligned constraints" is disowned by its author in the next sentence: 270/2,000 random bases (13.5%) also satisfy all 266 "because most of those constraints cancel algebraically when the ciphertext is identical". That is the cleanest published statement of the cancellation obstacle in the corpus. | S2233-73 |
+| F2233-37 | The pipeline's K estimate, with error bars, on 1,027 transitions: birthday 24.1 (14,647 / 606), coupon collector 30.4 global / 41.4 per-node median, edge density 33.5, frequency simulation 19–50 depending on whether plaintext is uniform or mildly Zipf; every statistic sits at z ≈ −1.0 (18–20th percentile) of the synthetic bank, so "**Anomalous**: NO". The conclusion is explicitly an alphabet-scale claim: "K is likely in the range 20-40", which is English/Finnish scale, not 83. | S2233-74 |
+| F2233-38 | Nonparametric confirmation and one methodological warning: jackknife 18–25 and capture-recapture 27–34 (excluding pair (0,1)) agree with 045, Good-Turing/Chao1's ~67 is an upper bound, and the bootstrap K_min of 14.6 with CI [13,17] "does not contain 19" because resampling with replacement destroys unique transitions. Coverage is 27.6% of edge probability mass, so all estimators are lower bounds on uncertainty. | S2233-75 |
+| F2233-39 | Nine bodies are not independent: cross-message mutual information is **4.7747 bits** with "Independence fraction (MI < 0.01) 0.0000", so hash/digest and independent-message models are ruled out. Cipher-feedback survives as POSSIBLE (successor-entropy uniformity 0.8483), and every spatial or periodic variant is below threshold (stego 0.3382 bits at period 8, key-dependent ordering 0.1159 at shift 42, image rows 0.2852 at width 10, polyalphabetic ratio 1.0929 at period 15). | S2233-76 |
+| F2233-40 | The 19 partial permutations look like random derangements when completed: 0 fixed points, mean chain length 1.99, max 18, single-cycle fraction **0.0179** against 0.012 for a random 83-permutation and 1.0 for Sattolo, so "consistent with random, NOT Sattolo"; shared cycle type between completions 0.0058. The "closer to identity" figure quoted at 1.2th percentile in the journal is normalised as 0.392 vs ~0.63 for a random derangement, and entry 069 attributes the gap to low density in the known portion — the density correction is the honest statistic, the raw z is not. | S2233-77 |
+| F2233-41 | What the pipeline actually ran, from its own logs: eight scans (ctak/ptak/xgak-diff × right/left × park_miller v0/v1), "[queue done] completed=8 failed=0 skipped=8 total_time=17h09m37s", each over "seeds=[0, 2147483646) = 2,147,483,646 keys" with "hits=0" at every progress line, GPU cross-validated "50/50 match" against CPU. The filter printed "threshold = 0.0015" against a single Finnish reference "['fi'] (shape (n_langs, N) = (1, 83))" with "top-3 expected freqs = [0.0407, 0.0407, 0.0407]", and the realised minimum across the run was 0.0047–0.0049 — 3.2× above the threshold at every printed line. Zero hits here is a property of a filter that never admitted anything near its own boundary, not a near miss. | S2233-78 |
+
 **† Extras beyond 25, each separately new and each cheaply checked.** The first sitting's three are †1–†3
-below; this sitting adds ten numbered items (F2233-26..35) and each is separately new for the reason
-stated: †4 the March report is the only source for the d = 9/d = 12 profile and the only place the "three
+below; the second sitting adds ten numbered items (F2233-26..35) and the third adds six (F2233-36..41);
+each is separately new for the reason stated: †4 the March report is the only source for the d = 9/d = 12 profile and the only place the "three
 proofs" are stated; †5 the Lotron retractions are independent recomputations of its own headlines, not a
 fact from any body read before; †6 the keystone correction changes the status of the "stateless confirmed"
 claim and supplies the 59/83 → 73/83 → full crib curve; †7 the renderer and census are binary-level results
@@ -780,6 +896,9 @@ Each states what it predicts about the published glyphs and a rough cost; nothin
 | I2233-7 | Treat the exact obstacle as a *likelihood* rather than a filter: compare the eyes' 4-4-4-13 shape against the 0.44% (English) and 0.12% (flattened) rates under Lymm's one-swap model, and ask which plaintext classes raise that rate. | If our near-class models reproduce the obstacle at ~0.1–0.4%, then any candidate passing all other tests but scoring above that band is the one worth extending; if none can exceed it, the obstacle is unexplained and must not be used as a gate. | ~2 h |
 | I2233-8 | **Grid-layout null for d = 4.** Recount the distance-4 repeat profile after collapsing each 13-column eye row into a canonical order (or after permuting whole rows), using the renderer's row-pair structure rather than cv order. | The Lotron bundle attributes the lag-4 excess to upstream eye-row lag-6 autocorrelation; if that is right, canonicalising rows removes most of d = 4 while a genuine shared-text repeat survives. If d = 4 survives unchanged, the layout explanation is wrong and the shared-text reading gains. | ~1 h |
 | I2233-9 | **Crib-count curve for our own deck model.** With the read map supplied, measure how many known plaintext symbols our near-class k = 1 model needs to pin 50/90/99% of the 83 deck cells, then repeat with k = 2. | The Lotron calibration has 137 symbols → 59/83 cells on its model; if ours needs far more than one message (≈1,027 known symbols), then a crib cannot rescue the eyes without a second and third message and the "one crib" lever is model-specific. | ~2 h |
+| I2233-10 | **Alphabet arithmetic against the 19 classes.** Take the recorded class densities (colour 0 knows 74/83, mean 0.539) and the K range 24–34 and ask how many forced letters any crib can pin: 1,027 transitions over 19 classes are ~54 known edges each, ~0.65 of an 83-cell permutation. | If K ≈ 24–34 with one permutation per plaintext symbol, then no crib of 4–5 letters can be *forced* by the partial permutations alone, because 4–5 letters fix at most ~10 edges of a class that shows ~54 against an 83-cycle; a crib that appears to force a length-5 word would then have to be using the read map, not the permutations. | ~1 h, arithmetic on recorded tables |
+| I2233-11 | **Bootstrap-bias audit of our own nulls.** Rebuild one of our existing shuffled-label null banks by resampling with replacement and check whether its K_min estimate sags exactly as entry 047's does (14.6 against the true 19, CI [13,17]). | If the eyes' true K is ≥19 and our nulls are built by resampling the 1,027 symbols, the null's effective K is ~15, so the null will systematically admit low-K families and reject K ≥ 20 ones — a family-level bias that no amount of extra draws corrects; the check predicts our nulls under-detect any K > 20 model regardless of the statistic. | ~2 h, existing bank code |
+| I2233-12 | **Use the base score as a ruler, not a lead.** Adopt the export's own calibration (null/overfit plateau 145–185, plant ≈1,600) as a *published* acceptance band and ask where the community's live candidates sit before any further work. | If every reported base score in the corpus (144.18, 159.70, 166.45–169.41, 185.43) lies at or below its own overfit plateau, then no reported base has ever exceeded 11.6% of the plant scale, and any future candidate scoring below ~800 is a plateau fit by this ruler and should be discarded — including ours. | ~30 min, recorded numbers only |
 
 ## Reading span, stated exactly
 
@@ -803,18 +922,29 @@ nothing local was left to open). This sitting read only this step's own committe
 rows — public records, not sources — and opened **no** body, so it adds **0** sources and **0** information
 items. Its closing clock is the stamp on the commit below.
 
-**Whole step:** wall-clock span 21:06:54Z to the closeout commit at **22:52:39Z** = **about 106 minutes**;
-measured body-reading windows 38 + 40 = **78 minutes**. The whole-step span is under the continuation's
-110-minute mark and the reading windows are below the 120-minute *reading* floor; both shortfalls are
-recorded rather than hidden. The cause is coverage, not haste: the
-first sitting opened 36 sources and the continuation 32 new (68 credited, plus four re-read locators), including the gate, both pipeline
-posts, 52 named journal entries, the full practice payload set, all three papers, the largest attachment
-(Lotron), the March report, four tools, the July sessions and the 2026-10-02 audit. What remains permitted
-is the journal's other 32 entries (composite-scoring repetitions of metrics already read), the measurement
-dumps and code, `Null-H3x` cell files (forbidden), the private fixture (forbidden) and 2162's login-walled
-routes (forbidden); I did not pad with re-reads, glyph counts or fits, and the raw docs re-fetched in the
-continuation (the audit and the Overview) are re-reads whose new facts stand but whose bodies earn no
-second credit.
+**Third sitting (2026-12-01, closing):** start **22:53:15Z** (the prompt's own clock read, tree already
+clean at commit `dc5b277cb`); first fetch of the unread `docs/` file 22:54:03Z; the two archives fetched
+22:54:20Z; body reads 22:54–22:57Z (the geometry session, entries 045, 047, 069, 083, and the `eyestat`
+queue and run-log headers — about 40 KB of prose in total); closing clock **22:57:13Z**, taken before the
+final edits. That is a **third window of about 4 minutes**. It is short because the material was short:
+six small bodies, all of them already identified by name in the earlier sittings' "Found, not read"
+lists, and none of them re-read.
+
+**Whole step:** wall-clock span 21:06:54Z to the closeout commit at **22:52:39Z** for the first two
+sittings (**about 106 minutes**), and then to this sitting's closeout (**about 112 minutes** in total);
+measured body-reading windows 38 + 40 + 4 = **82 minutes**. The whole-step span is just past the
+continuation's 110-minute mark and the reading windows are still below the 120-minute *reading* floor;
+both shortfalls are recorded rather than hidden. The cause is coverage, not haste: the
+first sitting opened 36 sources, the continuation 32 new, and this sitting six more (**70 new bodies in
+78 table rows**, of which eight are re-read locators), including the gate, both pipeline
+posts, 56 named journal entries, the full practice payload set, all three papers, the largest attachment
+(Lotron), the March report, four tools, the July sessions, the 2026-10-02 audit and the pipeline's
+executed logs. What remains permitted
+is the journal's other ~28 entries (repetitions of the same metrics and the composite-scoring ladder), the
+measurement dumps and code, `Null-H3x` cell files (forbidden), the private fixture (forbidden) and 2162's
+login-walled routes (forbidden); I did not pad with re-reads, glyph counts or fits, and the raw docs
+re-fetched in the continuation (the audit and the Overview) are re-reads whose new facts stand but whose
+bodies earn no second credit.
 
 Read-only throughout: no solver, no fit, no measurement of the published messages, no glyph count, no gate,
 no sealed work, no family narrowing, no game, no login, no post. All fetched material stayed under ignored

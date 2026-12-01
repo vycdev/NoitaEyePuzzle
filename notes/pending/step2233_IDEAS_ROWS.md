@@ -45,3 +45,18 @@ positions; nothing was run, no readable text appeared, and no glyph was counted.
 | 2233-13 | The community's plaintext alphabet claims cannot all be true | ASCII−32 cannot represent Finnish Ä/Ö, and A83 is contradicted by mixed parity | Read the final report, the constraint assumptions and journal entry 070 | NOTHING (contradictions found) | ASCII 32..114 excludes Ä/Ö (196/214); 12/19 partial perms even, 7/19 odd, "completion all-even 0.0" |
 | 2233-14 | A "perfect" crib score does not imply a decode | The April A83 anneal should hit 180/180 on a guessed crib and then decode to nothing | Read `a83_solver.py` header and `a83_output.txt` | NOTHING (self-confirmation) | 180/180 on SNOWWHITE with two free decks + nine free perms; full decode returns empty letter sets at most positions |
 | 2233-15 | The sigma-32 alphabet assumption can be tested against the observed prefix | If the first three plaintext characters are `1. `…`9. `, the set of representable characters is fixed | Compare the constraint report's structural assumptions with the final report | NOTHING (documentation) | 27 cells / positions 0–2 = `1. `…`9. `; bodies assumed `&ABC…Z` (m0/m1/m2), `abc…z0-9` + `+%*/#!$.` (m6/m7/m8) |
+
+## Third sitting (2026-12-01 22:53Z–23:0xZ)
+
+Revised two-sentence summary for `notes/IDEAS.md`: I read the community export's own acceptance gate, its
+statistical pipeline and the 84-entry journal behind it, the pipeline's executed scan logs, the practice
+ciphers and their published solutions, and the three 2025-06 papers. The gate is only a nine-random-message
+round-trip test, the practice corpus's one independently re-encrypted solve is a 83-symbol swap cipher with
+a crib at one to three top-card swaps, and the pipeline's own K estimators put the plaintext alphabet at
+24–34 letters while its final report assumes 83; nothing was run and nothing readable appeared.
+
+| idea | one-line hypothesis | expected observation | test | result | one numerical line |
+| --- | --- | --- | --- | --- | --- |
+| 2233-16 | The "base = affine step over glyph geometry" prior is closed | A geometry-derived base should score at plant scale (~1,600), not at the overfit plateau | Read the 2026-07-12 geometry session; compare its scores with its own plant and null | NOTHING (family closed by the source) | 384 × 6,806 = 2,613,504 bases, best 159.70 vs plant ~1,600 and overfit 185.43; 13.5% of random bases also pass 266/266 |
+| 2233-17 | The plaintext alphabet is letter-scale, not 83 | Three K estimators should converge on 20–40 on 1,027 transitions | Read entries 045 and 047 | NOTHING (documentation; contradicts F2233-33) | birthday 24.1, coupon 30.4, density 33.5, jackknife 18–25, capture-recapture 27–34; all z ≈ −1.0 |
+| 2233-18 | The pipeline's zero hits is a filter property, not a near miss | The realised chi² minimum should stay far above the declared threshold | Read `eyestat/scans/queue.log` and one run log | NOTHING (documentation) | 8/8 scans, 17 h 09 m 37 s, 0 hits; threshold 0.0015 vs realised min 0.0047–0.0049 (3.2×) |

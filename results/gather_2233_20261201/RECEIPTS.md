@@ -239,3 +239,39 @@ credit, leave **64 new sources**, not the 68 stated earlier.
 Whole step: 21:06:54Z to the closeout commit at 22:52:39Z ≈ 106 minutes wall clock; body-reading windows
 38 + 40 = 78 minutes. Both are below the 120-minute reading target and the whole-step span is under
 110 minutes; the shortfall is recorded in the note, not hidden.
+
+## Third sitting (2026-12-01 22:53Z–): the six bodies the earlier sittings listed but had not opened
+
+Start `date -u` 22:53:15Z. `git status --porcelain` showed only another step's ignored
+`generated/oa1347/`; `git log -3` ended at `dc5b277cb` (the second sitting's closeout). Nothing was
+re-committed or regraded. Fetches, all under ignored `generated/gather2233f/`:
+
+| Fetch | URL (pinned commit `6dfd9022`) | Bytes | SHA-256 (first 24 hex) |
+| --- | --- | --- | --- |
+| docs listing | `api.github.com/repos/lamia-zamia/Noita_eyes/contents/docs?ref=6dfd9022` | 11 entries | — |
+| geometry session | `raw.githubusercontent.com/…/docs/Geometry%20construction%20search%20%E2%80%94%20session%202026-07-12.md` | 2,718 | `36765ecbd89d6a10be1bc97d…` |
+| journal archive | `raw.githubusercontent.com/…/corpus/files/1477124278217605134_journal_analysis.zip` | 30,078,133 | `f8fae8934346c00b86f0e0db…` |
+| pipeline archive | `raw.githubusercontent.com/…/corpus/files/1504450505298940055_eyestat.zip` | 30,100,948 | `9a53c1e29ea42cd13f4fb8ad…` |
+
+Bodies read, all new (no re-read, no second credit): `docs/Geometry construction search — session
+2026-07-12.md` whole; journal entries 045 (5,915 B), 047 (5,655 B), 069 (9,736 B) and 083 (14,197 B) whole;
+`eyestat/scans/queue.log` (11,193 B) whole and `eyestat/scans/ctak_right_pm_v1/run.log` (424,376 B) header
+plus progress lines only. Not read: the eight 54 KB HTML per-scan reports (measurement tables of the
+published messages, which this step forbids), the `.pyc` bodies, and the remaining ~28 journal entries
+(same metrics and the composite-scoring ladder, already credited through summaries).
+
+| Clock | UTC |
+| --- | --- |
+| first `date -u` of the sitting | 2026-12-01T22:53:15Z |
+| geometry session read | 22:53:40Z–22:54:00Z |
+| journal and pipeline archives fetched | 22:54:20Z |
+| entry 045 / 047 read | 22:54:30Z–22:55:00Z |
+| entries 069 / 083 and the two logs read | 22:55:00Z–22:56:00Z |
+| hashes and sizes | 22:55:42Z |
+| pre-edit closing clock | 22:57:13Z |
+| note, receipts and pending rows edited | 22:57Z–23:0xZ; the commit's own timestamp is the final stamp |
+
+Whole step after this sitting: 21:06:54Z to this closeout commit ≈ 112 minutes wall clock; measured
+body-reading windows 38 + 40 + 4 = 82 minutes. Still below the 120-minute reading floor; recorded in the
+note. Scratch (`generated/gather2233f/`: two 30 MB archives and the 2.7 KB doc) deleted after these
+hashes were written.
