@@ -113,3 +113,9 @@ Correction at 01:35 UTC: the Lee et al. 1997 paper and its §§2–6 were alread
 - 02:04:00–02:04:10: *Unicode* 1896 reprint p. 96, waiting, writing and cross-reference phrases; overlapping vocabulary and no new finding.
 - 02:07:23-02:08:48: Lieber code 1915 copy, notice, copyright leaf and printed p. 1 example; at least three seconds of image rendering and navigation excluded, at most 82 seconds. An earlier 1903-facing notice is preserved in the 1915 copy; its forecast is not described as contemporary to 1915. Download and extraction excluded.
 - 02:09:35-02:09:46: Lieber 1915 copy, p. 5, printed alternative terms example cited in the notice; strengthens F2203-88, no separate item. Image rendered beforehand.
+- 02:12:44-02:12:59: Bentley 1918, printed substitution table scan p. 322; visually distinguished its Morse and recorder columns. Rendering excluded.
+- 02:13:41–02:14:08: Bentley 1945 reprint p. 780, printed Morse possible-transformations table and adjacent blank leaves; the earlier Bentley table already covers the example, so no additional information item.
+- 02:15:10-02:15:48: Exclamation Pints original sheet and S2191-10 solution p. 8, visually inspected; at least one second rendering excluded, at most 37 seconds. No folding or reproduction.
+- 02:16:42-02:17:02: Bentley 1918, first printed terminational-order table scan p. 323. The ditto marks and column layout were read visually; the scan text does not reconstruct each repeated ending.
+- 02:17:42–02:18:00: Bentley 1918, reverse-index scan pp. 340–341, checked displayed headings. No new item; rendering excluded.
+- 02:22:31–02:23:45: Bentley 1918, reverse-index printed pp. 16 and 32 (scan pp. 338 and 354), checked the actual `flu`/`rj` and `azo`/`ft` entries for the worked damaged word; at least 14 seconds of page rendering and navigation excluded, at most 60 seconds.
