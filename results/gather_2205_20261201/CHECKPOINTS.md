@@ -57,4 +57,6 @@ All fetched public pages and the `.xls` copy were deleted after the note was wri
 
 Files committed: `notes/gather/GATHER_2205.md`, this receipt, `ADDENDUM.md`, `WORKBOOK.md`, `notes/pending/step2205_IDEAS_ROWS.md`. Artifact budget passed. No research-map build (lane 1 owns it).
 
-**Push blocked.** `git push origin main` failed before transfer: the HTTPS credential helper could not supply a username (`fatal: could not read Username for 'https://github.com': Device not configured`). The authenticated `gh` token reports `HTTP 401: Bad credentials`, and the local SSH key was denied (`Could not read from remote repository`). No login or credential change was attempted. The commits remain local; the remote ref was not changed.
+Published to `origin/main` after a credential retry and one `git pull --rebase`; the rebase conflict was confined to the addendum table header and was resolved in favour of the committed header.
+
+
