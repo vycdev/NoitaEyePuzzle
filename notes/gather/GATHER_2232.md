@@ -5,8 +5,9 @@ were fetched and screened oldest-first (July 2017 → April 2024) — twenty-sev
 three PC Gamer, four Polygon, one Kotaku, one Game Developer, two PCGamesN and one GamesIndustry.biz, with GamesRadar
 and VG247 returning nothing retrievable — and not one mentions the eyes, a glyph alphabet, or a hidden language; the only maker speech the press ever quotes about secrecy is the
 May 2019 Rock Paper Shotgun pair ("You have to dig for like two hours", "No hints for anyone!"), which our register
-already held. The press did report hidden *features* when they surfaced — within a day of a Reddit post, in
-September 2019 — so its silence on the eyes is not a general indifference to secrets. The talk record adds one
+already held. The press did report hidden *features* when they surfaced — Rock Paper Shotgun wrote up an undocumented death-replay
+editor, with the config-file instructions that enable it, six days into Early Access in September 2019 — so its
+silence on the eyes is not a general indifference to secrets. The talk record adds one
 sharply dated fact the register lacked: the maker's CoG 2021 keynote was given on **Thursday 19 August 2021,
 15:00–16:00 CET**, not on the November date of its upload, and neither the GDC 2019 session page nor the conference
 programme carries an abstract beyond one paragraph or a slide deck. The build record is now dated from two
@@ -149,6 +150,7 @@ game.** That is the dated negative the task asked for, with the route named.
 | S2232-23 | Steam store `appdetails` for 881100 (public API), release date field only |
 | S2232-24 | noita.wiki.gg `Eye_Messages` and `Version_history`, and noita.fandom.com `Eye_Messages` — all **403** live |
 | S2232-25 | The same two pages read through Wayback: wiki.gg capture 2026-09-01, Fandom capture 2025-12-23 (lead sections and the "Engine Value Generation" heading) |
+| S2232-26 | Kultima, Ojanen & Nylund, ["Noita: A Long Journey of a Game Idea"](https://doi.org/10.26503/todigra.v7i1.2186), ToDiGRA 7(1), the repository text of the 2024 paper: the survey and timeline sentences read (printed pp. 169–170) |
 
 ## Information
 
@@ -156,7 +158,7 @@ game.** That is the dated negative the task asked for, with the route named.
 | --- | --- | --- |
 | F2232-1 | S2232-1 … S2232-10, 43 press pages, 2017-07-24 → 2024-04-09 | **The dated negative of stage 1**: no English-language press body read here names the Eye Messages, quotes a maker about them, or describes a hidden language in Noita. Covers nine outlet groups and one extra interview outlet; it is not a census of English games writing |
 | F2232-2 | S2232-1, RPS 2021-03-31, Alice O'Connor, body: "FEATURE: [REDACTED] might affect your reality!" followed by four lines of nine `[REDACTED]` tokens | The press reprinted the makers' redacted SECRETS block **verbatim**; the headline ([F2213-7](../gather/GATHER_2213.md)) was already ours, the body reprint is new. It shows the press honoured the redaction rather than probing it |
-| F2232-3 | S2232-1, RPS 2019-09-25, Craig Pearson: "There is a death replay feature in the game, disabled by default!" and the `AppData\LocalLow\Nolla_Games_Noita` path | **The contrast case**: an undocumented hidden feature was reported within a day of a Reddit post, with instructions. The press's later silence about the eyes is therefore about the eyes, not about secrets in general |
+| F2232-3 | S2232-1, RPS 2019-09-25 (six days after Early Access opened), Craig Pearson: "There is a death replay feature in the game, disabled by default!" and the `AppData\LocalLow\Nolla_Games_Noita` path | **The contrast case**: an undocumented hidden feature was reported, with instructions, from a Reddit post. The post's own date was not read, so the interval is "Early Access week", not "one day"; what stands is that the press will write up a hidden feature it can describe |
 | F2232-4 | S2232-10, GamesIndustry.biz, Brendan Sinclair, 2019-02-22, Purho: "Programming stuff is in some ways a bit easier to do because you have a better [understanding]" and the deer/urine anecdote | A **dated maker interview the register did not hold**. It is about design iteration, and it names no secret, no eye and no hidden language — so it neither helps nor contradicts an Eye claim |
 | F2232-5 | S2232-4, Polygon 2018-03-22, the only maker quotation in the set: Harjola on the team "working on Noita for about five years" and on Spelunky's influence | Dated maker speech on development length, in a GDC-week piece; no secrets. Mild evidence that the eyes were not a talking point in 2018 press either |
 | F2232-6 | S2232-12, GDC Vault 1025695: overview "scaling up the falling sand simulation to support large continuous worlds and integrating destructible rigid body physics … emergent physics based gameplay"; track Independent Games Summit, GDC 2019 | The GDC 2019 session's **only public abstract**. It describes physics and design, names no secret. The Vault search returns exactly one Noita/Nolla session |
@@ -175,7 +177,9 @@ game.** That is the dated negative the task asked for, with the route named.
 | F2232-18 | S2232-22, the curator's own post, 2022-02-21: "multiple interviews with the development team, engagement of the player and content creator community of Noita, physical materials such as development notes and lists, sketch book, one development diary, multiple mockup images, videos, trailers, 23 early prototypes, 180+ builds"; and "We have a couple of research papers lined up and hopefully will be able to publish the academic side of the results somewhere between 2022 and 2024" | The **donor inventory in the curator's own English words** (matching the drive's 23 prototypes and 181 builds), and the **dated negative for the 2021 survey**: its results went into the exhibition and the papers, not into a published results sheet |
 | F2232-19 | S2232-11 again, the same sentence's other half: "These messages, along with the also unsolved Cauldron Room …" | The English encyclopaedia treats the eyes and the Cauldron as **one class of unsolved, mod-suppressed secret**, which is the community framing rather than a maker's. Recorded because it is the only English reference body found that names them at all |
 
-Already covered, no credit: the May 2019 RPS interview and its "dig for like two hours"/"No hints for anyone!"
+Already covered, no credit: the 2024 ToDiGRA paper's survey sentences — "we received 60 replies" and "Some of the events
+were selected from public materials, some were added from the community survey" — read again here for the stage-4
+question and already recorded as [F2218-17](../gather/GATHER_2218.md); the May 2019 RPS interview and its "dig for like two hours"/"No hints for anyone!"
 ([F2156-13](../gather/GATHER_2156.md)); the 2019-11-20 RPS "anger the gods" piece (S2207-9); the Epilogue 2 press
 coverage (S2150-14); the 2019-03-13 Road to the IGF interview and the 2019-09-28 BACKGROUND post
 ([DEV_STATEMENTS](../DEV_STATEMENTS.md)); the Roguelike Celebration 2021 clip and the 2024 forum posts (same
@@ -249,7 +253,7 @@ to fill the clock, and the extra RPS bodies read in the last minutes were read f
 number. What the shortfall costs is named concretely under "Found, not read": the remaining RPS roundups, the four
 audio-only podcast parts, the 2018 EDGE print piece and the GDC talk body.
 
-**Honest count: 25 sources (S2232-1 … S2232-25), 20 information items (F2232-1 … F2232-20) and 5 ideas (I2232-1 …
+**Honest count: 26 sources (S2232-1 … S2232-26), 20 information items (F2232-1 … F2232-20) and 5 ideas (I2232-1 …
 I2232-5)**, of which three sources (S2232-8, S2232-9, S2232-24) are dated negatives and one (S2232-23) contributed a
 single release-date field. Seven items are "already covered, no credit" and are listed under Information rather than
 counted. Nothing here is an exclusion of any cipher family, no glyph was read or measured, no statistic was computed,
