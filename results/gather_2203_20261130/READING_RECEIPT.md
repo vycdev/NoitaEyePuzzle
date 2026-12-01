@@ -38,3 +38,8 @@ Start 2026-11-30 23:56:03 UTC; 180-minute wall deadline 2026-12-01 02:56:03 UTC.
 - 00:35:12–00:35:27: 1918 Bentley specimen company report, printed p. 4, scan p. 21; compared the printed entries and pairings without measuring any Eye input.
 - 00:35:43–00:35:58: Ferrara and Tamburini, pp. 241–242, external-evidence caveat for bilingual texts. Public index only.
 - 00:36:20–00:36:33: Bentley 1945 numeral coding table p. 721; the page explicitly distinguishes coding from decoding and prints both codeword indices and numeric meanings.
+- 00:38:00–00:38:14: Friedman 1928 p. 46, on ambiguity in the term syllable and practical pronunciation; no new information item beyond F2203-17 and F2203-29.
+- 00:38:30–00:38:40: Bellovin 2009 pp. 17–19, especially the 1923 Peterson bilingual lookup and distinct word indexes.
+- 00:41:40–00:41:50 and 00:41:52–00:42:01: 1921 Universal Trade Code preface p. iii and p. iv opening, including visual check of the two-slot example; downloading and rendering excluded.
+- 00:42:24–00:42:40: 1921 Universal Trade Code preface p. iv and cipher examples p. 1, including the printed two-stage quantity/unit/price example; rendering excluded.
+- 00:43:04–00:43:25: inspected 1921 Universal Trade Code quantity tables 2A/2B on p. 7 and unit tables 1A/1B/1C on p. 10; image rendering excluded. This refines F2203-39.

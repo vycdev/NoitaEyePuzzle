@@ -8,7 +8,7 @@ No Eye text appeared; this reading checkpoint has not met the requested 120 minu
 
 ## Sources
 
-One source is one distinct body actually read. Dates below are UTC. Nineteen newly credited bodies; this is a partial count.
+One source is one distinct body actually read. Dates below are UTC. Twenty newly credited bodies; this is a partial count.
 
 | ID | Source and passage read | Coverage |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ One source is one distinct body actually read. Dates below are UTC. Nineteen new
 | S2203-4 | [International Telegraph Service Regulations, London revision 1903](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.31.48.en.100.pdf), regulations VI–VIII and XIX, scan pp. 28–29 and 41 | English scan checked against heavily damaged OCR. |
 | S2203-5 | [New Zealand parliamentary correspondence on Lisbon](https://paperspast.natlib.govt.nz/parliamentary/AJHR1908-I.2.4.2.9/3), F-8 pp. 29–30 and 36–37, items 63 and 80–84 | British and New Zealand statements and a reported conference telegram; not the final treaty. |
 | S2203-6 | [Madrid Telegraph Regulations, 1932](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/4.5.43.en.101.pdf#page=18), Arts. 8–10, English pp. 12–13 | Text of regulations. |
-| S2203-7 | [Steven M. Bellovin, *A Look at Telegraph Codes*](https://www.cs.columbia.edu/~CS4HS/talks/codebooks.pdf), preliminary version 2009, §§3–4 and Figs. 7 and 14 | Secondary study using examples supplied by J. Reeds; its Bentley reference is the 1909 London new edition, not the 1918 American copy. |
+| S2203-7 | [Steven M. Bellovin, *A Look at Telegraph Codes*](https://www.cs.columbia.edu/~CS4HS/talks/codebooks.pdf), preliminary version 2009, §§3–5 and Figs. 7, 14 and 19 | Secondary study using examples supplied by J. Reeds; its Bentley reference is the 1909 London new edition, not the 1918 American copy. |
 | S2203-8 | [Everybody’s Pocket Code](https://people.duke.edu/~ng46/collections/everybodys-pocket-1911.pdf), 1911, instructions pp. viii–ix, regulations extract scan p. 17 and specimen no. 2 pp. xix–xx | Instruction and printed worked table. |
 | S2203-9 | [Clauson-Thue, ABC Universal Commercial Electric Telegraphic Code, fifth edition (1901)](https://archive.org/details/abcuniversalcom00clau), preface pp. v–vii, example p. vii and sample table p. 443 | OCR and printed table scan. A different edition from S2203-3. |
 | S2203-10 | [William F. Friedman, *The History of the Use of Codes and Code Language*](https://www1.cs.columbia.edu/~smb/doc/RadioTelegraph_Conference_of_Washington_1927.pdf), American report to the 1927 Washington conference, pp. 20, 40–43 and 61–62 | Historical report and advocacy about pronounceability and safe vocabulary; not itself an enacted regulation. |
@@ -31,6 +31,8 @@ One source is one distinct body actually read. Dates below are UTC. Nineteen new
 | S2203-17 | [John Ananny, *Drawing Board*](https://www.mit.edu/~puzzle/2020/puzzle/drawing_board/), MIT Mystery Hunt 2020, all five drawing sheets | Visually inspected the course and its labelled dimensions. |
 | S2203-18 | [Official solution](https://www.mit.edu/~puzzle/2020/puzzle/drawing_board/solution/) to S2203-17 | Read the assumptions and stated extraction, without carrying out calculations. |
 | S2203-19 | [Silvia Ferrara and Fabio Tamburini, “Advanced Techniques for the Decipherment of Ancient Scripts”](https://cris.unibo.it/bitstream/11585/916534/1/1720-9331-38086-3.pdf), *Lingue e Linguaggio* 22.2, pp. 239–242 | Public indexed text of introduction and context section; direct local PDF fetch returned an HTML challenge. |
+
+| S2203-20 | [*Universal Trade Code*](https://upload.wikimedia.org/wikipedia/commons/b/be/Universal_trade_code_%28IA_universaltradeco00code%29.pdf), Code Compiling Company, New York, 1921, preface pp. iii–iv and cipher examples pp. 1, 7 and 10 | OCR and printed tables checked, including the compiler’s explicit examples and proposed vocabulary constraints. |
 
 ## Information
 
@@ -72,7 +74,14 @@ All read 2026-11-30 or 2026-12-01 UTC as specified in the receipt. Excerpts are 
 | F2203-32 | S2203-19, pp. 239–241, 2026-12-01: “Reading a writing system is different from deciphering it” | The authors separate assigning systematic sign sounds from recovering and validating the language’s structure, and distinguish external contextual evidence from internal distributional evidence. This ancient-script framework is not a classification of the Eye messages. |
 | F2203-33 | S2203-1, specimen company report, printed p. 4 / scan p. 21, 2026-12-01: “the trustees” | The table assigns `ukmyh` to “the” and `utyge` to “trustees”; where those successive halves are paired together in two occurrences it prints the same transmitted word `ukmyhutyge`. A repeated phrase at the unit layer repeats a full word only when grouping and selected entries also match. |
 | F2203-34 | S2203-19, external-evidence discussion pp. 241–242, 2026-12-01: “word-by-word translation” | The authors caution that bilingual passages may not correspond word for word, so a known companion is evidence of association rather than an automatic position-by-position key. They discuss names as a possible anchor, with the applicability depending on the textual relationship. |
+| F2203-36 | S2203-7, §5 and Fig. 19, pp. 17–19, 2026-12-01: “indices ... for all languages” | Bellovin describes the 1923 Peterson code mapping one codeword to English and Spanish expressions. He notes that a single alphabetic ordering cannot simultaneously sort all language vocabularies, so separate word indexes assist senders. The receiver’s language and the edition are part of the lookup context. |
 | F2203-35 | S2203-2, numeral table p. 721, 2026-12-01: “not be used for decoding” | The coding table lists numeric values in order with their assigned codewords and their separate codeword indices; the book tells the receiver to use the main alphabetical word table instead. One physical vocabulary thus has different encoding and decoding views, and a codeword index is not automatically the numeric meaning. |
+
+| F2203-37 | S2203-20, preface p. iii, 2026-12-01: “supplied in order” | A dash marks an incomplete phrase whose slot is filled by following message units. Its example places the next two values in two slots of “in — lots of — each”; semantic order within the phrase differs from the later delivery order of the values. Parenthesized placeholders are optional when context suffices. |
+| F2203-38 | S2203-20, preface p. iii, 2026-12-01: “context of the message” | The compiler groups singular and plural forms and alternative pronouns under shared entries, leaving their interpretation to context, while deliberately separating present, past and participle headings to reduce misunderstanding. One printed entry can therefore support several grammatical readings, but the vocabulary deliberately distinguishes other grammatical cases. |
+
+| F2203-39 | S2203-20, cipher section p. 1, 2026-12-01: “figures to the left” | In the printed example `aurri` selects a starred buying phrase and directs the reader to interpret the index of the following `ywauf` as `94 / 5 / 77`: the indicated separate tables turn these into quantity 1,500, unit bushels and price 77½ cents. The first entry gives the structure and tables; the next entry supplies digits, rather than its ordinary phrase. The printed tables expose further context dependence: `94` means 1,500 in quantity table 2A but 20,000 in 2B, and `5` in unit table 1A allows bushels or reels. |
+| F2203-40 | S2203-20, preface p. iv, 2026-12-01: “carefully encoded anew” | The instructions distinguish requesting a service repeat from the telegraph office for suspected transmission errors from asking the correspondent to repeat when the fault may be in the original encoding. On a correspondent repeat, they advise fresh encoding to avoid repeating the same mistake. |
 
 ## Ideas
 
