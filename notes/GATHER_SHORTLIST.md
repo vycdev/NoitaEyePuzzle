@@ -166,3 +166,17 @@ Step 2213 read the middle of the makers' announcement register and the three ear
 - [I2213-4](gather/GATHER_2213.md#ideas) Date the lore sheet by mapping its LORE lines to shipped systems (MUNA + LINTU → the orb-room Kalevala volumes; SAMMAS and KIRJOKANSI → the Sampo endings; ENCRYPTED vs MODS → the encrypted stats/streak saves). About 3 hours, and it serves owner note 00b item 1 directly.
 
 Two bounds from this step. The makers' register never names a noita secret and, across 101 items from 2018 to 2026, never uses cipher, leaderboard or encryption language, so no announcement-side Eye hint exists. And a count-only announcement demonstrably can hide a working cipher: "Added 3 new secret spells" (April 2024) includes Cessation, whose cipher decodes to a sentence about the wise.
+
+## Addendum after step 2232, fourth sitting (December 1, 2026)
+
+The three earlier sittings of this step closed the English press and interview record and the public build record; the
+fourth added no glyph check either, so the ranked twenty is unchanged and nothing is promoted.
+
+- The English record is now empty of unread bodies: every interview the community catalogues has been read in text
+  form except four audio-only podcast parts, the GDC video body and the museum recording past minute 23. A volunteer
+  English translation of that recording exists and stops at **23:24 of 1:56:03**, with nothing about secrets in it.
+- Two catalogue entries were withdrawn as separate bodies: the "2020" Games Now! recap is word-for-word the 2019 Aalto
+  lecture's spellcrafting section, and the catalogue's "2019-05-23" interview is the RPS piece already held.
+- Two proposals are logged and unranked, because neither predicts a glyph value: [I2232-12](gather/GATHER_2232.md#ideas)
+  a provenance census of every English sentence that names the eyes (about 1.5 hours) and
+  [I2232-13](gather/GATHER_2232.md#ideas) a coverage check on the museum translation's revisions (about 1 hour).

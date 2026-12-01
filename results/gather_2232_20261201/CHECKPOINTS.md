@@ -68,3 +68,30 @@ Corrections kept on purpose in this session:
 
 Reading in this session: about 13 minutes (21:51–22:04), across 7 sources and 10 retrieval routes. Clock readings were
 taken with `date -u` at the times listed; no body was re-read to fill the clock.
+
+## Session 4 (continuation 3), 22:01 → 22:24 UTC
+
+| UTC | stage | what |
+| --- | --- | --- |
+| 22:01:24 | start | `date -u`; read the note and receipts of sessions 1-3; `git log -3` clean at 901e78367; `git status -sb` empty |
+| 22:02:21 | 0 | pending rows: only `step2233_IDEAS_ROWS.md` exists (a running step, left untouched) — nothing to fold for 2226/2228/2229 |
+| 22:03:32 | 2 | Fantastic Arcade 2018 caption track fetched (1,502,272 bytes) and swept: one hit, in the Holedown segment |
+| 22:04:57 | 2 | Aalto lecture caption track (1,719,098 bytes); complete 12-hit sweep |
+| 22:08:59 | 2/4 | wiki.gg catalogue via archive: 2019-05-23 = RPS F2156-13; "2021-03-30" = the 2021-04-30 Q&A; Amara translation link found |
+| 22:09:18 | 2 | Amara live page asks for an account; 2025-01-30 archive gives 284 cues, 23:24 of 01:56:03 |
+| 22:09:45 | 1 | Game Informer and Shacknews search shells; USgamer 503 |
+| 22:09:58 | 1/4 | TCRF archived page (no eye entry); GN recap identified as an Aalto extract |
+| 22:10:28 | 1 | The Verge 2019-10-09 and WIRED 2021-01-18 read |
+| 22:10:52 | 2/4 | *Into the Depths* Part 3 page: no transcript (audio only confirmed at page level) |
+| 22:11:34 | 4 | press kit page; RWNorthPole 2026-11-11 read |
+| 22:13:03 | end of reading | last new body read; note written from 22:13 |
+| 22:24 → | writing | note, ROUTES/QUOTES, checks, commit; scratch `generated/c4/` deleted |
+
+Reading in this session: about 11 minutes (22:01–22:13) across 15 bodies and route checks. Clock readings taken with
+`date -u` at the times listed. No body was re-read to fill the clock; the supply of unread English maker bodies was
+exhausted at 22:13, and the remaining gaps are audio or print, both excluded by the step's rules.
+
+Caption tracks kept only as hashes, not as files: Fantastic Arcade `en-orig` 1,502,272 bytes
+sha256 `250e621f53c83d42c3268c2a533ea5c92080032555c05ff2210c3d22e2e8e629`; Aalto `en-orig` 1,719,098 bytes
+sha256 `ffb6f5c64c6c0b58b72e09ad545c753f6d4465ef3380d405de3ded6a467b9f1c`; GN recap `en-orig` 256,731 bytes
+sha256 `83d99105…`.
