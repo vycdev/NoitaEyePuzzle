@@ -19,3 +19,5 @@ Wall clock only (`date -u`), as the task requires. Each line is a checkpoint tak
 | 2026-12-01 15:12 | stage 2, Fandom | The Fandom page's 2023-05-20 import read whole: the Knowledge/Theories split and the theory census. |
 | 2026-12-01 15:15 | stage 3, forum backfill | Something Awful pages 126–149 scanned for 2021 content: no eye-panel remark on any of the nine pages. |
 | 2026-12-01 15:22 | stage 1, retry result | Retry had recovered 2021-01 eye, 2021-01 glyph and 2022-01 cipher and 2022-01 rune; 2022-01 eye/eyes/decode and 2021-01 rune failed three attempts each. |
+| 2026-12-01 15:41 | stage 1, 2024 H2 | The retry recovered the 2024 second-half `eye` window (34 titles): the September 2024 transcription wave and the December posts read. |
+| 2026-12-01 15:49 | close of reading | 38 source rows, 94 fact rows and 6 idea rows written; the retry had recovered 2024-07 `eye`, `eyes` and 2024-01 `glyph`/`rune`/`decode` and still had `eyes`/`glyph`/`rune` for 2024-07 and several 2021–2022 terms outstanding. |
