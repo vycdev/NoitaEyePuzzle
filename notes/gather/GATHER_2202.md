@@ -8,7 +8,7 @@ No readable Eye text appeared; this checkpoint is incomplete and is not a 120-mi
 
 ## Sources
 
-Forty-five distinct public article, report or discussion bodies had selected passages read, including negative reads; seventeen newly credited. File and revision metadata are not counted as bodies. English and German versions of a Cipherbrain publication are counted once. [Inventory](../../results/gather_2202_20261130/CHECKPOINTS.md#body-inventory).
+Forty-six distinct public article, report or discussion bodies had selected passages read, including negative reads; eighteen newly credited. File and revision metadata are not counted as bodies. English and German versions of a Cipherbrain publication are counted once. [Inventory](../../results/gather_2202_20261130/CHECKPOINTS.md#body-inventory).
 
 | ID | Source and scope |
 | --- | --- |
@@ -29,6 +29,7 @@ Forty-five distinct public article, report or discussion bodies had selected pas
 | S2202-15 | [March 4, 2021 archived MP4 conversion](https://web.archive.org/web/20210304131008id_/https://preview.redd.it/qfb68m5sczk61.gif?format=mp4%26s=a9c36239af2fb6d5b3da85a5c0de72abf5a4fd4f), read 2026-12-01. The public Wayback captures preserve both the [original GIF](https://web.archive.org/web/20210304131011id_/https://i.redd.it/qfb68m5sczk61.gif) and the bot-linked conversion of the already credited BowsersFortniteParty post; their live routes were previously reported unavailable. Three stills and video metadata were inspected without transcribing or comparing glyphs. |
 | S2202-16 | [December 15, 2020 Reddit discussion and replies](https://arctic-shift.photon-reddit.com/api/comments/search?link_id=kde1gu&limit=25&sort=asc), read 2026-12-01. The parent account and body are deleted; the four returned replies include one person’s qualification that they had not visited a parallel world and their later link to the November 9 recording. |
 | S2202-17 | [November 9 Reddit discussion, January 28, 2021 archived state](https://web.archive.org/web/20210128002035id_/https://www.reddit.com/r/noita/comments/jqvuei/i_am_fairly_certain_that_the_eyes_do_something_at/gl0t8c2/), read 2026-12-01. The page preserves a previously uncredited January 28 western-sighting reply and its author; the November parent’s author was already deleted in this state. The earlier parent and other replies retain S2133-118 credit. |
+| S2202-18 | [January 28, 2021 deleted-post archive](https://web.archive.org/web/20210128171419id_/https://www.reddit.com/r/noita/comments/l72o6c/new_secret_floating_eyes_in_the_sky_over_east_lake/), read 2026-12-01. The parent’s title and timestamp survive, but the author and body were already deleted at capture; one named reply is preserved. The later separate LaytonGB gallery retains S2165-1. |
 
 ## Dated source chains
 
@@ -50,9 +51,17 @@ Capture dates below are not inferred from upload dates. A world number is not ne
 | [FuryForged March video](https://www.youtube.com/watch?v=4lSPZWmmoS8) | Unknown; the spoken demonstration is unnumbered. | March 23, 2021 upload; its archived description supplies a seed and named coordinate table. | The description links Xkeeper’s document. The spoken clip has no panel label tying it to a particular table entry. |
 | [smile-for-me West 2 post](https://www.reddit.com/r/noita/comments/piqkwc/) | Unknown. | September 6, 2021, 02:33:22 UTC; first-person west-side image. | The author's 02:36:36 reply gives the seed and says the full image is on the wiki; the West 2 identification was not independently checked. |
 
+### How the copies relate
+
+- **October 31 image:** Black_Mario_ explicitly credits Hark’s stream screenshot and later links an unavailable two-shot assembly. The assembly’s pixels and relationship to the crop cannot currently be checked.
+- **November 9 recording:** the December discussions link that same Reddit post; the January 28 west-island reply is a separate first-person account in the thread, without an image.
+- **November 23 western clip:** flankzij’s restored post links the video; the March 2021 archive preserves the deleted post. The Reddit and current YouTube display names cannot be equated from the link alone.
+- **Wiki and Cipherbrain:** the initial wiki text credits FuryForged’s March video description, while its image files lack photographer credit. A July 2021 archive preserves a crop route for the wiki’s West collection; Cipherbrain’s August article credits the wiki, and its 2022 follow-up reuses the 2021 hosted URLs. The caption does not identify a particular 2020 capture or prove which exact wiki file was used.
+- **March 2021 GIF:** the bot conversion and LaytonGB’s later cleaned image refer to the same player recording, rather than independently witnessed sightings.
+
 ## Information
 
-Twenty-four new information items; all are attributed claims or source-chain observations.
+Twenty-six new information items; all are attributed claims or source-chain observations.
 
 | ID | Source, date read, exact excerpt and relevance |
 | --- | --- |
@@ -80,6 +89,8 @@ Twenty-four new information items; all are attributed claims or source-chain obs
 | F2202-22 | [Monkeydp81, December 15, 2020 comment](https://www.reddit.com/r/noita/comments/kde1gu/comment/gfvxkt9/), read 2026-12-01: “I have never made it to a parallel world”. In a separate discussion from F2202-5, the same commenter later [links the November 9 recording](https://www.reddit.com/r/noita/comments/kde1gu/comment/gfz1eod/). This supplies an earlier explicit limit to their firsthand experience and another account repeating that link, not an independently witnessed wall-Eye image. The deleted parent’s author cannot be established from the checked route. |
 | F2202-23 | [Toboter, current Progress document, Sources](https://docs.google.com/document/d/1XMNXktCoSabnFWZf9rJFoaKMzsA1bbv7x1Xh9tXkKYk/export?format=txt), and the [linked workbook](https://drive.google.com/file/d/1hQN76vYC1-2LZ8jdrUeWensm8qxIHJ0_/view), read 2026-12-01: “WarFairy_Eye_Data_Conversion_Sets.xls - WarFairy”. The current document attributes this publicly downloadable workbook to WarFairy. A [December 12, 2022 archived state](https://web.archive.org/web/20221212160211id_/https://docs.google.com/document/d/1XMNXktCoSabnFWZf9rJFoaKMzsA1bbv7x1Xh9tXkKYk/edit) already contains the exact workbook link and a WarFairy source entry, though the checked inline export uses an unlabeled object placeholder for that entry. Its embedded file properties list author and last editor as “Whiskey Fox” and self-report creation July 6 and last save July 11, 2021; the properties do not establish the upload date, the relationship between the names, or a player capture. The workbook cells were not opened. |
 | F2202-24 | [Blood_Wolf2609, January 28, 2021 reply](https://www.reddit.com/r/noita/comments/jqvuei/comment/gl0t8c2/), [captured 66 seconds later](https://web.archive.org/web/20210128002035id_/https://www.reddit.com/r/noita/comments/jqvuei/i_am_fairly_certain_that_the_eyes_do_something_at/gl0t8c2/), read 2026-12-01: “above the west floating island”. In the older eastern-recording thread, the commenter independently reports finding a similar display above the mountain and says they had not seen others mention it. No image, capture date, seed, game build or numbered panel is supplied; neither the panel identity nor a connection to another player’s screenshot is established. |
+| F2202-25 | [January 28, 2021 Reddit archive](https://web.archive.org/web/20210128171419id_/https://www.reddit.com/r/noita/comments/l72o6c/new_secret_floating_eyes_in_the_sky_over_east_lake/), read 2026-12-01: “Anyone know what this is?” A deleted post titled as an East Lake sighting appeared at 17:12:00 UTC; the archive shows a LaytonGB reply at 17:12:34 and was captured at 17:14:19, before [LaytonGB’s separate gallery](https://www.reddit.com/r/noita/comments/l72r9g/) at 17:15:05. A [17:16:12 comment in the later thread](https://www.reddit.com/r/noita/comments/l72r9g/comment/gl49vre/) repeats LaytonGB’s question and a similar directions-versus-cheat-code thought, then links an alternate image. The earlier parent’s account and body were already deleted; the timing and similar wording do not prove common authorship or establish the earlier image’s identity. |
+| F2202-26 | [halcyoncrash, September 28, 2026 reply](https://www.reddit.com/r/noita/comments/1wsizf8/comment/pclqzco/), read 2026-12-01: “in the first East world”. The original poster, not just another reader, says the Eyes in that day’s run occur there “among other places” and refers to their own position. This qualifies [F2193-6](GATHER_2193.md#information): the post caption itself gives no world, while this author reply supplies a world reference. It does not explicitly identify a numbered panel, seed, build or mod state, and the linked image was not inspected. |
 
 ## Ideas
 
@@ -107,12 +118,15 @@ Twenty-four new information items; all are attributed claims or source-chain obs
 
 - [Letaali replay](https://twitch.tv/videos/901816679?t=10153s), [October 18 Discord original](https://discord.com/channels/453998283174576133/626180507323072512/767509435462975539), January 10 FuryForged replay, and [Hark's November 9 image](https://preview.redd.it/8ghyjwwan8y51.jpg?width=1456&format=pjpg&auto=webp&s=2f88bc493a2c7c34b7e2e43ef76009797ad3654a) remain unverified originals. Prior access negatives are in [player records](../../results/gather_2165_20261130/PLAYER_RECORDS.md). Exact image-identifier searches did not locate a new public copy.
 - The November 23 clip’s audio was not independently heard and the intervening video frames were not inspected. A small automatic transcription produced no segments, which does not establish silence; the checked metadata lists no subtitle tracks. The sampled frames and recovered caption are recorded in F2202-16.
+- Hark’s March 2021 archived Reddit page also names a [140 × 39 thumbnail](https://b.thumbs.redditmedia.com/GwLiLfHGO8EihaJVSD7jekxeuH1Q-RVIe35cxiarHqc.jpg); its live HEAD returned 404 and the checked exact Wayback index returned no capture. Its pixels and relationship to the missing original cannot be inspected on those routes.
 - The [October 20, 2020 timeline message](https://discord.com/channels/453998283174576133/626180507323072512/768208934133432322) remains unread directly; the later video shows a dated Striped crop without a message ID.
 - The live [November 23 Reddit parent](https://www.reddit.com/r/noita/comments/jzhm81/) remains deleted, but its caption, author and linked video were recovered from the March 2021 archive in F2202-16. The exact footage capture date and panel identity remain open.
-- The [January 28 deleted gallery](https://www.reddit.com/r/noita/comments/l72o6c/) retains metadata but no readable original body in the checked archive. The separate LaytonGB gallery remains the attribution source.
+- The [January 28 deleted gallery](https://www.reddit.com/r/noita/comments/l72o6c/) retains metadata and a reply in the newly located archive (F2202-25), but its original body and author remain unread. The separate LaytonGB gallery remains the attribution source.
 - The January 2025 alignment capture yielded a partial inline text excerpt on closer inspection; its 2021 revision remains unlocated. The exact archived text-export route returned no capture.
 - The wiki atlas and text captions cannot prove any specific capture lineage without a cited source or permitted future image analysis. Further archive windows and workbook history remain.
 
 ## Checkpoints
+
+One previously credited Lab provenance report was displayed with its existing glyph-example table in the surrounding excerpt. Those examples were not independently transcribed, compared or used here; see the checkpoint for the scope qualification.
 
 Start 2026-11-30 23:32:04 UTC. [Timed reading log](../../results/gather_2202_20261130/CHECKPOINTS.md). No glyph transcription or comparison, game access, solver, or experiment was performed.
