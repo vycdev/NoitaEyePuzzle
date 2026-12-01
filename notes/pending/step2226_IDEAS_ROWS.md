@@ -2,8 +2,8 @@
 
 Lane 3, step 2226, 2026-12-01. Reading only; nothing was run, measured or fitted. Full detail in
 [GATHER_2226](../gather/GATHER_2226.md). Twenty-six new bodies read (S2226-1..13, -18..-22, -24..-30, -32..-34, plus two negative interwiki
-reads), fifty-nine dated facts (F2226-1..59, of which eleven are about the two load-bearing claims),
-ten deferred ideas (I2226-1..10), four ▲ re-reads with no second credit, and one named group of
+reads), sixty-one dated facts (F2226-1..61, of which eleven are about the two load-bearing claims),
+eleven deferred ideas (I2226-1..11), five ▲ re-reads with no second credit, and one named group of
 exclusions.
 
 ## Two-sentence plain-English summary
@@ -51,6 +51,8 @@ Nolla's donated material will not show it without the developers' written consen
 | The repeat lags have a published negative for Finnish source cribs | Kalevala phrases at lags 28/30/35 fail every mechanism family | Per-crib statistics with nulls | Read `cribfit_report.txt` and `CRIBSCAN_MATH.md` | NOTHING (published negative) | 18 crib blocks; e.g. 200 same-letter pairs, stepped z=-0.67, psum inconsistent with 168 bad rows; class-level indistinguishability of pmp/pure/Beaufort; a self-caught instrument that reported 1 pin where truth was 47 |
 
 | The refrain has a published template with one forced double and one free slot | Most common fragments carry no information; doubled-letter cribs discriminate | A 22-glyph template with offsets and a permissiveness table | Read `refrain_compose_report.md` and `keyspace_ledger.md` | SIGNAL (crib filter) | W1@33–54, W1@63–84, E2@38–59, E2@73–94; forced double at (4,5); free slot 7; `ing`/`the`/`god` fit 16–20 of 20 offsets; doubled-letter fragments 2–3 offsets; E1/W1 body agreement 44.4%, E4/E5 27.2%, W2/W3 7.8% |
+
+| East 4 and East 5 are displaced by a single character after position ~43 | A one-glyph insertion, or a two-for-one mapping, explains the later isomorphs | A dated coordinate-level reading of the pair | Read the 2025-11-23 thread | SIGNAL (structural claim) | "identical at that point" to ~60/63; "the offset starts instead after the 62s at index 43"; "the same plaintext entirely and the only difference is the starting trigram as a key"; 2025-11-22 datamining ceiling: no hidden reactions or materials |
 
 ## Deferred ideas carried forward (all NOT RUN)
 

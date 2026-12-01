@@ -243,3 +243,18 @@ text dates are the only chronology. Read: the two summary documents and the last
 | Rank | ID | Idea and prediction | Source | Rough cost |
 | --- | --- | --- | --- | --- |
 | 10 | I2226-10 | **Refrain-template crib filter.** Apply the 22-glyph template's three sharp slots to our 8,240-crib bank at the four stated offsets, and report how many survive. Predicts that all-distinct common fragments pass almost everywhere (16–20 of 20 offsets) and therefore carry no information, while a doubled-letter crib survives only at 2–3 offsets; if our screen already rejects on the forced-different adjacencies, the bank's yield should drop sharply at those four offsets only. | F2226-58 | 1–2 h |
+
+### Sixth block — two dated chat statements from the unread November window
+
+| ID | Distinct body and scope |
+| --- | --- |
+| S2226-35 | ▲ Pinned silmä-cryptography export (S2133-95), 2025-11-19 → 2025-11-27 (L53994–57083), read by date-header index and with four threads read whole. No second credit; the window was named by 2195 and only partly receipted by 2162. |
+
+| ID | Source and date read; exact excerpt | What it establishes |
+| --- | --- | --- |
+| F2226-60 | S2226-35, 2025-11-22 19:15 Lymm: "The biggest problem with this explanation is that according to dataminers there are no hidden reactions or materials … it would be the kind of thing where they'd have to patch the game with the new materials once it's solved … It's not the kind of thing you could find by brute-force testing reactions in game, if the dataminers are correct about there being no additional hidden reactions or materials." | A dated statement of the in-game ceiling, from the person most active on the puzzle: no hidden reactions or materials were found by datamining, so an "unlock" resolution would require a patch. It closes the reward-in-game reading of the eyes with a community datamining claim, not with a maker statement, and it is the premise behind our own "no in-game reward" negative. |
+| F2226-61 | S2226-35, 2025-11-23 18:49 Pandodlak: "Not only do they share huge parts in the first 43 characters, but the rest of the messages contain a LOT of isomorphs shifted by a single position … these two messages would pretty much be the same message, just with a single extra character in East 5 between positions 44 and 49"; sdlwdr 19:23–19:46: "the first 60/63 in dark green is not an offset isomorph … because the two messages are actually identical at that point"; "I think the offset starts instead after the 62s at index 43"; "Maybe those two actually are the same plaintext entirely and the only difference is the starting trigram as a key"; 19:56 "Could be that a junk character gets added in every so often (or 1 PT -> 2 CT)". | A dated, coordinate-level reading of the East 4 / East 5 pair that our notes do not hold in this form: identical to about position 43, then isomorphs displaced by one position, with two competing explanations (one extra ciphertext character, or a two-for-one plaintext mapping). It names the exact boundary and the size of the displacement to look for. |
+
+| Rank | ID | Idea and prediction | Source | Rough cost |
+| --- | --- | --- | --- | --- |
+| 11 | I2226-11 | **One-glyph re-alignment of East 4 and East 5.** Test whether deleting a single glyph from East 5 in the 44–49 region restores the later isomorph alignment, and whether more than one site does it. Predicts that if the 2025-11-23 reading is right, exactly one deletion in that window maximizes matched repeat instances, and the gain should be far above the shuffled-null rate; if several deletions tie, the reading is an artefact of the isomorph search. Overlaps our alignment work only in method; the specific pair and window are not in our ledger. | F2226-61 | 1 h |
