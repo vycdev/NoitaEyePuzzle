@@ -42,8 +42,8 @@ went to receipts, corrections, the ledger, checks and the commit.
 | 20:28–20:31 | 3 | Community wiki exhibition page read as an index; museum thank-you letter located, downloaded (687×812) and read at full size. |
 | 20:31–20:34 | 1/3 | Official city press release of 2021-08-31 recovered from Wayback; maker press kit read; Siiri info page read for coverage limits. |
 | 20:34–20:37 | 2 | Closed negatives: legacy `tampere.fi` path, local-paper sweeps, Finnish web archive (403), Flickr tag feeds, two CDX lists, fi.wikipedia, Peliviikko sitemap, the city's Peliviikko news image (a stock controller photograph). |
-| 20:37 | — | **Last source read. Reading closed: 58 + 15 = ~73 minutes.** |
-| 20:37–20:55 | 5 | Note amendment and correction (two items added, three merged, three sources added, timing rewritten), receipts, ledger rows, artifact budget, research map, tests, commit, rebase, push. |
+| 20:40 | — | **Last source read. Reading closed: 58 + 18 = ~76 minutes.** |
+| 20:40–20:55 | 5 | Note amendment and correction (two items added, three merged, three sources added, timing rewritten), receipts, ledger rows, artifact budget, research map, tests, commit, rebase, push. |
 
 **Correction, same sitting.** An earlier draft of this file carried entries for 20:50–21:12 that the machine clock
 does not support: the sitting began at 20:22:44 and the last source was read at 20:37. Those entries were wrong and
