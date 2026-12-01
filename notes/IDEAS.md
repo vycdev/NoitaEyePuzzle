@@ -1,3 +1,85 @@
+<!-- Step 2225 rows, lane 1, 2026-12-01. Gathering only: no test was run, nothing was fitted. -->
+
+# Step 2225 — where the numbered diary lives, and what the makers say about hiding a secret
+
+The numbered 2014–2019 development diary was never published: the museum's 2024 paper lists it as a personal
+HTML log on the donated hard drive, and the exhibit label names it as Petri Purho's. All the named public
+hosts are closed by dated negatives, and the makers' own prose about hiding content is consistent across
+ten years.
+
+Five-sentence summary: I looked for the numbered development diary that the exhibition printed, in the
+maker blogs, the studio site, the old account the 2019 post points at, and the museum paper, and found that
+the diary is a private HTML work log handed to the museum on a hard drive in 2021 rather than anything
+published. The maker's own blog turns out to hold 657 posts across 191 months and no entry called "Devlog",
+the studio's older blog has just two Noita posts and both are trailers, and the account called "@ESAdevlog"
+is a Twitter handle whose timeline was never archived. On hiding secrets the makers say the same things
+repeatedly: hidden places should hint at each other rather than form one sealed door, a secret must be
+started by someone but not found by feeling along every wall, the count of secrets is announced while their
+contents stay quiet, and progress posts are filtered so a secret is not spoiled. Nothing readable appeared,
+nothing was tested or fitted, and the second soundtrack documentary turned out to be a credits-only
+description over nine minutes of uncaptioned studio footage.
+
+| # | Hypothesis | Result | One numerical line |
+| --- | --- | --- | --- |
+| 1 | The numbered printouts are a public diary on a maker host. | **NOTHING** (host identified, unpublished): the paper's donation list names "a development log (html) of one of the team members" on the donated drive; label "Petri Purhon kehityspäiväkirja". | 1 host, 0 public copies |
+| 2 | Hempuli's blog carries the `Devlog #295`–`#1144` numbering. | **NOTHING**: 657 posts in 191 months (2009-10 → 2026-10); 0 titles say "devlog"; id 295 is dated 2016-01-10 and id 1144 is empty; the blog's own numbered series stops at "Progress post #143". | 657 posts / 191 months / 0 matches |
+| 3 | Kloonigames or the Nolla site hosts a numbered work diary. | **NOTHING**: Kloonigames has 2 Noita posts, both trailers, in ~200 posts since 2006, and its site search is disabled; Nolla's itch devlog is 38 patch-note entries. | 2 Noita posts / 38 patch notes |
+| 4 | The `@ESAdevlog` the 2019 Noita post names is a Tumblr devlog. | **NOTHING, but the route is corrected**: it is a Twitter account (Hempuli, 2012-07-09); its timeline was never archived; 43 pre-2016 tweet captures yield 10 readable titles, all promotion. | 1,465 captures / 10 readable |
+| 5 | The makers' unread prose describes how a secret should be hidden and found. | **SIGNAL-grade fact, not a solve**: ESA's hidden layer was optional holes "so that visiting them gives hints on how to find other stuff" (2014); secrets must not be findable by flying "against every wall" (2015); work stopped on stream because "I want to keep the secret" (2018); spoilers are filtered from progress posts (2025). | 4 dated statements |
+| 6 | A secret is announced, if at all, as a question with a count. | **NOTHING new, but the habit is dated earlier**: "There are 2 secret characters, can you find them?" (2015), matching the 2025 small-game posts; no Noita-era question-form announcement found. | 1 example, 2015 |
+| 7 | The second documentary adds maker prose about secrets. | **NOTHING**: 571 s, published 2020-10-15, description is band/engineer credits only, 0 caption tracks, footage not transcribed. | 0 caption tracks |
+
+<!-- End step 2225 -->
+
+<!-- Folded notes/pending/step2224_IDEAS_ROWS.md (file removed) -->
+<!-- Step 2224 rows, lane 3, 2026-12-01. Gathering only: no test was run, nothing was fitted. -->
+
+# Step 2224 — four stalled passes, the unbuilt fuzzer measure, and nineteen queued ideas
+
+I finished three of the repository's four stalled reading passes: the community fuzzer's whole issue list,
+the deck-solver complaint with the code behind it, and both deleted 2020–21 sighting posts, which turn out
+to be a self-deleted gallery with one comment and a post whose body survives only in a 2021 capture. Along
+the way I dated when the community's "allomorph" boundary tool was invented (2026-01-09, five months after
+the affine exclusion it would test) and found no report that the re-check was ever run. No readable Eye text
+appeared and nothing was tested; the full detail is in [GATHER_2224](gather/GATHER_2224.md).
+
+Tier 1 rows: 15 issues / 6 open, 4 measures in code and README, no cross-message measure, last push
+2022-11-27; 19 deferred ideas (I2224-1…19) and eight named groups of exclusions are recorded in the note.
+
+<!-- Folded notes/pending/step2221_IDEAS_ROWS.md (file removed) -->
+<!-- Step 2221 rows, lane 2, 2026-12-01. Gathering only: no test was run. -->
+
+# Step 2221 — notation ciphers, and the Dorabella record
+
+I read thirty-one public sources on ciphers built out of musical notation and on the long record of claimed
+solutions to Elgar's 87-sign Dorabella note, from Eric Sams in 1970 to a 2026 statistical falsification
+paper. Every notation system I found orders its alphabet on two things the notation already has (a position
+and a second attribute such as note length, octave or instrument), the reader is always told that order in
+advance, and no claim about the Dorabella note has been accepted. Full detail in
+[GATHER_2221](gather/GATHER_2221.md).
+
+Tier 1 rows: 13/13 notation systems use two coordinates and 0/13 leave the order to be inferred; 11
+Dorabella claims, 0 accepted; one 87-letter hand-method control fails; five deferred ideas (I2221-1…5).
+
+<!-- Folded notes/pending/step2220_IDEAS_ROWS.md (file removed) -->
+<!-- Step 2220 rows, lane 3, 2026-12-01. Gathering only: no test was run. -->
+
+# Step 2220 — the non-English record, and the German ADFGX date
+
+Every non-English Noita wiki edition, the Finnish, German, Russian, Chinese and Korean encyclopedia
+articles, a German cryptography blog with its comments, and the language-specific video and forum routes
+were read. Almost all non-English coverage is a late translation by a single editor: the Chinese edition
+was created 2022-04-09, the Russian 2026-02-20, the Korean 2026-05-13 and the Japanese 2026-10-09, with no
+talk pages and no original observations. The one exception is German: a reader proposed ADFGX on 2021-08-09,
+nineteen months before the earliest English ADFGX carrier. No Finnish-language carrier of any Eye claim was
+found. Full detail in [GATHER_2220](gather/GATHER_2220.md).
+
+Tier 1 rows: 4 editions, 0 independent; 1 German proposal with a 19-month lead; 16-day gap between the
+German restatement and the wiki; 0 Finnish-language sources; one Korean forum post of 2026-11-26 claiming a
+keypad reading with no method.
+
+<!-- End folded step2220..2224 -->
+
 <!-- Step 2222 rows, lane 1, 2026-12-01. Gathering only: no test was run, nothing was fitted. -->
 
 # Step 2222 — the makers' earlier games and the development-blog archive

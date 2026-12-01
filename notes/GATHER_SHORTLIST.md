@@ -1,6 +1,14 @@
 # Gathering shortlist · December 1, 2026
 
-Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2222 note (December 1, 2026), which was reading only: the makers' archive yielded one hidden five-bit word and no Eye design text, so the order below is unchanged and the single glyph check from step 2214 still sits at the end. The distinct carrier-form idea from step 2198 is retained in the ledger but is more expensive than the listed first checks. This ordering is a judgment, not a result of any new test.
+Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2225 note (December 1, 2026), which was reading only: the numbered diary was located in the museum's donated files rather than on any public host, so the order below is unchanged and nothing new qualifies as a glyph check.
+
+## Addendum after step 2225 (December 1, 2026)
+
+Three documentary proposals from the 2225 note, none a glyph check, so none enters the ranked twenty:
+
+- [I2225-1](gather/GATHER_2225.md#ideas) Hint-hub test: list the non-Eye readable marks in each panel room and check whether any names another panel site; the 2014 note describes a hidden layer built from places that point to other places. About 2 hours.
+- [I2225-2](gather/GATHER_2225.md#ideas) Non-positional trigger: the 2015 statement rules out finding a secret by probing every wall, so check whether the nine texts are invariant to room geometry and whether any glyph n-gram varies with coordinate-like quantities. About 1 hour.
+- [I2225-3](gather/GATHER_2225.md#ideas) Printout re-read: the five legible headings imply entry rates of 0.42, 2.4 and 6.9 per day, so re-transcribe `#496` and `#973` from the album photographs at maximum resolution; one is probably misread. About 1.5 hours.
 
 ## Addendum after step 2222 (December 1, 2026)
 
