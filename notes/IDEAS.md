@@ -46,7 +46,7 @@ The 2021 Finnish Museum of Games interview has a volunteer English translation f
 | I2210-3 | NOT RUN (gathering) | Deferred. If one panel is decoration rather than message (F2210-18), a rule fitted to eight panels should fail on the same ninth every time. Test: leave-one-out fit inside one frozen family, recording which panel is the outlier. ~4 h. |
 | I2210-4 | NOT RUN (gathering) | Deferred. With the dev log silent and interviews closed by the unfound-secrets rule (F2210-35, F2210-32), any authored hint should be **inside the game**. Test: compare the Eye sites' neighbourhoods with other secret sites for which readable object types those rooms reuse, from published inventories only. ~3 h. |
 
-<!-- Folded notes/pending/step2208_IDEAS_ROWS.md 2026-12-01 14:15 UTC -->
+<!-- Folded notes/pending/step2208_IDEAS_ROWS.md 2026-12-01 13:52 UTC -->
 
 # Folded pending rows from step 2208
 
@@ -77,7 +77,7 @@ Total for the whole step: 82 distinct bodies (57 first session, 25 new), about 7
 
 <!-- End folded notes/pending/step2208_IDEAS_ROWS.md -->
 
-<!-- Folded notes/pending/step2209_IDEAS_ROWS.md 2026-12-01 14:15 UTC -->
+<!-- Folded notes/pending/step2209_IDEAS_ROWS.md 2026-12-01 13:52 UTC -->
 
 # Folded pending rows from step 2209
 
@@ -104,7 +104,7 @@ Full detail, exact excerpts and per-body device flags: `notes/gather/GATHER_2209
 
 <!-- End folded notes/pending/step2209_IDEAS_ROWS.md -->
 
-<!-- Folded notes/pending/step2211_IDEAS_ROWS.md 2026-12-01 14:15 UTC -->
+<!-- Folded notes/pending/step2211_IDEAS_ROWS.md 2026-12-01 13:52 UTC -->
 
 # Folded pending rows from step 2211
 
