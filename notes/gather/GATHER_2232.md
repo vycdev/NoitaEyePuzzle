@@ -25,7 +25,9 @@ finished the museum route: an English subtitle translation of the 2021 museum in
 a dozen further outlet groups; the 2018 Fantastic Arcade stream's Noita demo contains no secrecy language
 anywhere in its auto-captions; the 2-hour Aalto lecture was re-swept from its own caption track (12 secrecy-shaped
 lines, all accounted for); and three further English outlets — Game Informer, Shacknews, WIRED/The Verge class of
-mainstream tech — returned dated negatives or dated maker speech that says nothing about the eyes.
+mainstream tech — returned dated negatives or dated maker speech that says nothing about the eyes. A final pass read the
+encyclopaedia article's **talk page** as well: two unrelated threads, nothing about the eyes or the `[citation needed]`
+tag, so that route is now checked on both sides (F2232-71).
 
 Lane 1, Tier 1, gathering only. Start recorded with `date -u` at **2026-12-01 20:49:19 UTC**; the first session's
 last source was read at **21:31 UTC**, the second session ran **21:32 → 21:47 UTC**, the third **21:51 → 22:30**, and
@@ -701,9 +703,54 @@ the archive earlier.
 4. **The only route that could date assets is a community `data.wak` copy**, which this lane will not fetch without new
    direction (I2232-15).
 
-## Final counts and timing (all six sessions)
+## Continuation 7 — eighth session, 22:37 → 22:41 UTC (same step)
 
-**Reading: about 99 minutes.** 42 (session 1) + 15 + 13 + 11 + 13 (sessions 2–5) + about 5 (this session, 22:27 → 22:32).
+This continuation was told to keep reading **new** sources in a fixed order until 110 minutes had passed since 20:49 UTC.
+The wall clock at resume read **22:37:49**, i.e. about 108 minutes into the step, so only the last two minutes of the
+110-minute target remained. The three ordered stages were therefore checked for *unread* material first, and only one
+route was open:
+
+1. **Places named in the task and not yet in this note** — nothing left. The GDC Vault session record (S2232-12), the
+   `media.gdcvault.com` slide probes (S2232-13, plus three more names at S2232-63's session), the CoG 2021 programme
+   (S2232-14), the live and archived SteamDB pages (S2232-16 … -19, -37, -38, -73) and the itch page and devlog
+   (S2232-20, -30, -62, -77) were all read in sessions 1–7.
+2. **Lane 1's not-yet-visited list in `~/eyeloop/RESEARCH_STATE.md`** — three routes, all closed earlier and none
+   reopened: the museum VOD (S2232-46/F2232-43: Finnish, no caption track; the English translation stops at 23:24,
+   F2232-46), the 2021 community survey's published results (F2232-18, F2232-29: never published as a results sheet),
+   and the CoG keynote slides (F2232-8: no deck posted).
+3. **The most promising reference met so far that was still unread** — the **talk page** of the encyclopaedia article
+   whose "Secrets" paragraph this step traced (S2232-74, F2232-68). That was the one cheap, in-lane body left.
+
+Bookkeeping on resume: `git status -sb` showed `## main...origin/main` with nothing uncommitted or unpushed; no 2227
+catch-up commit was needed. `notes/pending/` holds `step2233_IDEAS_ROWS.md` and `step2234_IDEAS_ROWS.md`, both for steps
+still running in other lanes, so neither was touched; the row files for the reviewed steps 2226, 2228 and 2229 are
+already folded into [IDEAS](../IDEAS.md) and no longer exist.
+
+### Source read in this session
+
+| ID | Body and scope actually read |
+| --- | --- |
+| S2232-78 | English Wikipedia, [`Talk:Noita (video game)`](https://en.wikipedia.org/wiki/Talk:Noita_(video_game)) raw wikitext, 3,812 bytes, read whole on 2026-12-01 22:38 UTC |
+
+### Information added
+
+| ID | Source, date and short exact quote | What it establishes, and its limit |
+| --- | --- | --- |
+| F2232-71 | S2232-78: the page holds **two** threads only — "Removed content: side-scrolling and etymology" (opened 2020-10-21 by an IP editor, answered the same day by Megaman en m) and a 2024-04-26 Wiki Education course-assignment banner — and a case-insensitive scan for `eye`, `secret`, `citation` and `glyph` returns **nothing** | **The uncited half of the encyclopaedia's eye sentence has never been discussed by an editor.** The `[citation needed]` tag stands unattended, which fits F2232-68 (the paragraph's citations are all community documents) rather than a contested claim, and it means no Wikipedia discussion supplies the missing maker source. Limit: a talk page is not the article's edit history; the tag's insertion date and any edit-summary argument would need the revision history, which was not read. |
+
+### What this session did to the answers
+
+No maker statement about the eyes was found and no build date changed — the two questions this step was written to
+answer stand as sessions 1–7 left them. The one addition is a provenance completion: the encyclopaedia route has now
+been read on **both** sides (article and talk page), so it cannot be cited as a route that was only half checked.
+
+**Scratch.** `results/gather_2232_20261201/generated/c7/` (one 3.8 KB wikitext file) was **deleted** after the row
+above was written.
+
+## Final counts and timing (all seven sessions)
+
+**Reading: about 101 minutes.** 42 (session 1) + 15 + 13 + 11 + 13 (sessions 2–5) + about 5 (session 6, 22:27 → 22:32) +
+about 2 (this session, 22:38 → 22:39).
 The task's 110-minute target was not reached. The reason is unchanged and is now measured rather than asserted: the
 accessible supply of unread English maker bodies is empty — every written interview on the community's catalogue, every
 English talk with a caption track and every English outlet group listed in stage 1 has been read, and what remains is
@@ -712,9 +759,9 @@ login (EDGE, April 2018). The last two sessions found bodies only by widening th
 negatives rather than new maker speech, and this session's own supply was two PC Gamer bodies and three GamingBolt
 briefs.
 
-**Honest final count: 77 sources (S2232-1 … S2232-77), 70 information items (F2232-1 … F2232-70) and 16 ideas
+**Honest final count: 78 sources (S2232-1 … S2232-78), 71 information items (F2232-1 … F2232-71) and 16 ideas
 (I2232-1 … I2232-16).** (The sixth session's line said "16 ideas" by a counting slip; at that point there were 15.
-I2232-16 was added in continuation 6.) Of the 77 sources, ten are dated retrieval-level negatives (S2232-8, -9, -24, -36, -45, -46,
+I2232-16 was added in continuation 6.) Of the 78 sources, ten are dated retrieval-level negatives (S2232-8, -9, -24, -36, -45, -46,
 -61, -65, -68 and -76) and one contributed a single release-date field (S2232-23); F2232-45 and F2232-49 are corrections,
 F2232-57 is a caption-level verification, F2232-66 corrects F2232-62 and F2232-70 corrects F2232-16. About eighteen items
 are "already covered, no credit" and are listed rather than counted. Nothing was run, tested, measured or fitted; no glyph was read or measured;

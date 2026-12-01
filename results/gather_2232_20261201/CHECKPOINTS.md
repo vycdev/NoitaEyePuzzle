@@ -134,3 +134,12 @@ was read.
 Then 22:37:13–22:37:32: the four other *Into the Depths* episode pages (parts 1, 2, 4, 5) fetched for a transcript check —
 all 200, 38–40 KB, one MP3 embed each, no "transcript" string on any. Extends F2232-56 to the whole series. Scratch
 `generated/c7/` deleted immediately after (four pages, about 155 KB).
+
+## Continuation 7 (eighth session) — 22:37 → 22:41 UTC
+
+Resumed 22:37:49 with `date -u`; readings 22:38:18 and 22:39:0x. The 110-minute mark from 20:49 UTC was already reached
+(two minutes of budget left), so the three ordered stages were checked for *unread* material: stage 1 (task-named
+places) and stage 2 (the lane's not-yet-visited list: museum VOD, 2021 survey results, CoG slides) were all closed in
+sessions 1–7. Stage 3 read the one cheap in-lane body left — `Talk:Noita (video game)` raw wikitext, 3,812 bytes, two
+unrelated threads, zero hits for eye/secret/citation/glyph (S2232-78, F2232-71). No maker statement, no build date, no
+test or measurement. Scratch `generated/c7/` (one 3.8 KB file) deleted after the row was written.

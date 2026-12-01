@@ -83,6 +83,10 @@ One correction to the block above: the itch devlog's "Version N" labels are **no
 12 → 24 from 2023-03-11 (`F2232-70` in [GATHER_2232](gather/GATHER_2232.md)). The dates still agree with Steam and GOG,
 so the build chronology is unaffected; only the label reading is withdrawn.
 
+A final pass closed the encyclopaedia route on both sides: the article's **talk page** holds two unrelated threads and
+has never discussed the eye sentence or its `[citation needed]` tag (`F2232-71`), so no Wikipedia discussion supplies a
+maker source and the route is not left half-checked. No idea was added or withdrawn by that pass.
+
 Sources and limits: [GATHER_2232](gather/GATHER_2232.md); receipts under
 `results/gather_2232_20261201/`.
 
