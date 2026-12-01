@@ -6,20 +6,22 @@ rendered or counted, no model was fitted and no proposed test was run. The only 
 extraction from fetched pages and PDFs. No installs beyond one reader library in the local venv; no
 system change; no game, no login, no posting.
 
-**Reading span: two sessions, 18:03–19:15 and 19:15–19:53 UTC, about 110 minutes of clock in all.** The
-first session ended at 71 minutes with the named places exhausted; the orchestrator's continuation then
-set the floor at 110 minutes from 18:03 and named what to read next, so the second session read only new
-bodies (the deduction-puzzle and cryptogram rule-sets, two public GCHQ book extracts, and a 2025
-designer's postmortem) and re-read nothing. Seventeen bodies were added, making fifty-one in total; the
-original 120-minute floor of the task was not reached, and the 110 minutes is the continuation's own
-figure rather than a rounded-up claim. Checkpoints and exact times are in
-`results/gather_2223_20261201/CHECKPOINTS.md`; the five-line summary below leads with the answer.
+**Reading span: two sessions, 18:03–19:15 and 19:15–19:36 UTC, about 93 minutes of clock in all.** The
+first session ended at 71 minutes with the named places exhausted; the orchestrator's continuation set the
+floor at 110 minutes from 18:03 and named what to read next, so the second session read only new bodies (the
+deduction-puzzle and cryptogram rule-sets, two public GCHQ book extracts, the escape-room and chess-composition
+codes, and a 2025 designer's postmortem) and re-read nothing. Twenty bodies were added, making fifty-four in
+total. The 110-minute continuation floor was *not* reached: by 19:36 every named item and every reference
+worth following had been read, and the last four attempts produced only thin or blocked pages. Adding more
+bodies to reach the clock would have been padding, so the shortfall is recorded instead, as the first
+session's was. Checkpoints and exact times are in `results/gather_2223_20261201/CHECKPOINTS.md`; the
+five-line summary below leads with the answer.
 
 Five-line summary.
 One. The answer is that this literature makes fairness a contract with three clauses — every element
 needed is present, one non-obvious step is signposted, and something confirms the reading before the
 answer is announced — and it licenses a trick only where the plain reading is *proved* to have no
-solution; fifty-one public bodies were read to establish that, across Dudeney's 1917 and 1919
+solution; fifty-four public bodies were read to establish that, across Dudeney's 1917 and 1919
 introductions and Gardner's 1967 edition, two Sam Loyd prefaces, two detective-genre rule-sets (1928,
 1929), Scott Kim's essay and slides, four puzzle-hunt writing guides, GCHQ's 2016 and 2018 book
 introductions and its 2021–2024 challenges, the deduction-puzzle rule-sets of Nikoli, a 2013 contributor
@@ -537,6 +539,9 @@ rendering and is therefore not counted).
 | S2223-49 | [Elumir, "13 Rules for Escape Room Puzzle Design", *The Codex*, 15 Aug 2018](https://thecodex.ca/13-rules-for-escape-room-puzzle-design) | A numbered practitioner code with the two rules that matter here: "A Puzzle Should Have One Answer" and "A Puzzle Should Have a Self Validating Answer", plus a worked failure case. |
 | S2223-50 | [Traynor, "Puzzle Level Idea Strategies", 14 Jul 2022](https://cwpat.me/misc/puzzle-level-idea-strategies) | A designer's rule for alternate solutions: rather than patch them away, make a second puzzle where the alternate is forced. |
 | S2223-51 | [Tatham, *Puzzles* developer documentation, "Writing a puzzle backend", accessed 2026-12-01](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/devel/backend.html) | A generator-level statement of the same rule: parameter sets that cannot yield a sensible puzzle are rejected, and some types carry an explicit "enforce a unique solution" option. |
+| S2223-52 | [WFCC, *Codex for Chess Composition*, version Vilnius 2019, ch. III "Soundness"](https://www.wfcc.ch/rules/codex) | A formal adjudication code from a composition genre: the author's solution is the only admissible one, and a second first move makes the work "cooked" and therefore unsound. |
+| S2223-53 | [Wikipedia, "Cryptic crossword", accessed 2026-12-01](https://en.wikipedia.org/wiki/Cryptic_crossword) — the Ximenean section | The triad attributed to Azed summarising Ximenes (1966): precise definition, fair subsidiary indication, nothing else. Encyclopedia summary, thin, used only for the formulation and its citation. |
+| S2223-54 | [Alberich, "Ximenean Cluing", undated, accessed 2026-12-01](https://www.alberich-crosswords.com/articles/ximenean-cluing) | A working setter's one-sentence reduction of the doctrine and his admission that rigour can be overdone. |
 
 **R19 (dated 2015). Uniqueness is the device that makes a puzzle self-checking, and it is a rule the setter and solver share even when nobody writes it down.**
 Browne's note is the cleanest statement found of why a unique answer is a *fairness* device and not just a
@@ -645,6 +650,22 @@ insert an element that can take a few seconds or can stump a team to the point o
 second puzzle where that alternate solution is actually forced" (S2223-50) — ambiguity handled by
 redesign, not by argument.
 
+**R26 (dated 2019). A competition genre writes the adjudication code down, and it is the strictest version of uniqueness found.**
+Chess composition is the one tradition here that has an institutional codex with named failure categories,
+and it states the rule in a form that maps neatly onto our own adjudication arguments (2221's A1–A10):
+
+> "Every chess composition must be capable of being solved only by the author's solution. Special features
+> of the author's solution (such as multiple solutions …) should be expressly stipulated." (S2223-52, art. 8)
+
+A second first move makes a work "cooked" (art. 9), a second continuation after the first move is a "dual"
+(art. 10), and either makes it "unsound" (art. 13). Two things are worth borrowing. First, the codex
+distinguishes *where* the ambiguity sits — before the first move (fatal) versus after it (tolerated in some
+genres) — which is a distinction the Eye record could use: a shared opening is the "first move", and a
+reading that is ambiguous only after it is a different class of defect from one that forks at the start.
+Second, the codex's remedy is *declaration*: special features "should be expressly stipulated", i.e. the
+maker must announce that this work has several solutions. That is the same fix as Kim's shown alphabet and
+fortenforge's enumeration, arriving from a genre that adjudicates by committee.
+
 **Which rules are stated as rules (second pass).** The second session adds four rule-sets published as
 rules: the NPL cryptogram code (numbers), Nikoli's editorial claims (no special knowledge, no unnecessary
 stress), the GMPuzzles contributor code (unique, logic-only), and the NPL/Puzzazz accident rule. It adds
@@ -732,7 +753,13 @@ that only "works" when all nine are taken together is, by this rule, under-deter
 
 **P9. Where readings are ciphertext-equivalent, the confirmation cannot be "it is the only consistent solution".** Browne's 2015 result (R20) says that when several solutions exist the solver can only recover the setter's by repeating the setter's decision order, which no solver can be required to guess. The record already knows that ring-type near-class models admit thousands of ciphertext-equivalent plaintexts. Prediction: a correct Eye trick must produce an *order-independent* confirmation — a property of the whole ciphertext that is the same whichever window or body the solver starts from, the way the no-doubles law is order-independent. Cheapest contradiction: find that the eighteen windows only agree under a convention that depends on which window is fitted first.
 
-**P10. A fair substitution would have left footholds, and the Eyes' counts are the opposite.** The only quantified cipher-fairness code found (R21) caps singletons at six and asks for at least eighteen distinct letters in a 75–90-letter crypt. With 83 values over 1,027 glyphs and nearly flat counts, almost every label is used about a dozen times — so the Eyes are *not* short of repetition; what they lack is any repeated structure that behaves like a word. Prediction: the footholds, if any, are in the geometry (the eighteen windows, the shared openings), not in label frequency; a model whose only evidence is frequency is out of contract before it starts. Cheapest contradiction: exhibit a frequency-based statistic on the published glyphs that predicts continuation in a held-out window.
+**P10. A fair substitution would have left footholds, and the Eyes' counts are the opposite.** The only quantified cipher-fairness code found (R21) caps singletons at six and asks for at least eighteen distinct letters in a 75–90-letter crypt. With 83 values over 1,027 glyphs and nearly flat counts, almost every label is used about a dozen times — so
+the Eyes are *not* short of repetition. But the arithmetic also cuts the other way, and it is worth stating
+plainly: a fair cryptogram has one ciphertext symbol per plaintext letter, so ~27 symbols for English or
+~30 for Finnish, whereas the Eyes use 83. A one-to-one substitution is therefore excluded by the inventory
+alone unless most labels are synonyms for the same letter (a homophonic cipher) or the mapping is
+state-dependent. Either way the footholds cannot be letter-frequency footholds of the cryptogram kind;
+what the Eyes lack is any repeated structure that behaves like a word. Prediction: the footholds, if any, are in the geometry (the eighteen windows, the shared openings), not in label frequency; a model whose only evidence is frequency is out of contract before it starts. Cheapest contradiction: exhibit a frequency-based statistic on the published glyphs that predicts continuation in a held-out window.
 
 **P11. "Never violated accidentally" makes the no-doubles law evidence, not noise.** The cipher genre's own rule (R21, F2223-98) is that a maker may break a rule on purpose but must never break it by accident. Prediction: the no-adjacent-doubles property of the nine bodies is either the deliberate signature of the mechanism or an artefact of how the glyphs were produced; it should not be treated as a coincidence to be averaged away. Cheapest contradiction: a documented maker statement that the glyph stream was filtered mechanically for aesthetics, which would make the law a production artefact rather than a cipher property.
 
@@ -878,6 +905,11 @@ each a testable form. This table is the answer in one place; nothing in it was r
 | F2223-123 | generator rule | In Tatham's puzzle collection, generation parameters "which would not permit generation of a sensible puzzle should be faulted", and some puzzle types have a boolean option "controlling whether it enforces a unique solution" (S2223-51). |
 | F2223-124 | generator rule | The same documentation gives a case where uniqueness is *impossible* for a region of the parameter space — "it turns out that it's impossible to generate a uniquely soluble puzzle with wrapping walls and width 2" — so uniqueness is checked at generation and its impossibility is stated as a property of the parameters (S2223-51). |
 | F2223-125 | design rule | Nicholson on genre expectation: "While the designer can choose to break the expectation of what a game will contain, this should be done with care. … misrepresenting the genre to the players can lead to frustrating experiences" (S2223-48). |
+| F2223-126 | adjudication code | "Every chess composition must be capable of being solved only by the author's solution. Special features of the author's solution (such as multiple solutions …) should be expressly stipulated" (S2223-52, art. 8). |
+| F2223-127 | adjudication code | The codex names the failure modes: "cooked" (a solution differing in its first move, art. 9), "dual" (more than one method after the first move, art. 10), "short solution" (art. 11), "no solution" (art. 12); a composition "is unsound if it is cooked or has a short solution or no solution" (art. 13). |
+| F2223-128 | design rule | The Ximenean triad, as Azed sums it: "A good cryptic clue contains three elements: a precise definition; a fair subsidiary indication; nothing else" (S2223-53, citing Ximenes 1966). |
+| F2223-129 | design rule | A setter's reduction: "it is possible to sum up Ximenes's ideas in one sentence: CLUES MUST BE FAIR"; he adds that minor infringements can be acceptable "if the clueing is imaginative" and the result "still relatively fair" (S2223-54). |
+| F2223-130 | design rule | The "nothing else" clause is the same "waste nothing" rule the hunt guides state (F2223-54), but codified in a crossword manual in 1966 — an independent, earlier statement of the elegance doctrine (S2223-53). |
 
 ## Ideas
 
@@ -992,6 +1024,10 @@ the published text only; none narrows a cipher family and none touches a fitted 
   S2223-46 and S2223-47 are thin and are used only as evidence of how practitioners talk, not as doctrine.
   The uniqueness rule attributed to Nikoli is Browne's report of it (S2223-35), not a statement on Nikoli's
   own English page, which says nothing about uniqueness.
+- The NPL cryptogram numbers presume a roughly 26-letter plaintext alphabet and a one-to-one substitution.
+  Applying them to an 83-symbol inventory is an analogy about *footholds*, not a rule the Eyes could satisfy
+  or fail; no count of singletons or distinct labels was run here, and the 83-versus-27 arithmetic above is
+  read from the record's published figures, not recomputed.
 
 ## Receipts
 

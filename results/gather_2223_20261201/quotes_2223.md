@@ -414,3 +414,22 @@ Two statements read with their printed answers:
 > "any set of parameters which would not permit generation of a sensible puzzle should be faulted"
 
 > "it turns out that it's impossible to generate a uniquely soluble puzzle with wrapping walls and width 2"
+
+**S2223-52 — WFCC, *Codex for Chess Composition*, Vilnius 2019, ch. III.**
+> "Every chess composition must be capable of being solved only by the author's solution. Special features of
+> the author's solution (such as multiple solutions …) should be expressly stipulated." (art. 8)
+
+> "A chess composition is called cooked if it has a solution that differs in its first move from the
+> author's solution." (art. 9)
+
+> "a composition is unsound if it is cooked or has a short solution or no solution." (art. 13)
+
+**S2223-53 — Wikipedia, "Cryptic crossword", Ximenean section.**
+> "A good cryptic clue contains three elements: a precise definition; a fair subsidiary indication;
+> nothing else." (Azed, summarising Ximenes 1966)
+
+**S2223-54 — Alberich, "Ximenean Cluing".**
+> "it is possible to sum up Ximenes's ideas in one sentence: CLUES MUST BE FAIR."
+
+> "Occasionally, I believe, there is nothing wrong with a few minor infringements here and there if the
+> clueing is imaginative."
