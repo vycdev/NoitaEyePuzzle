@@ -30,7 +30,7 @@ Nolla's public norm in its own words is no hints and no spoilers for unsolved se
 | F2207-22 | Gathering; no test | Museum creator interview `-g7ecK9L7_c`, 6,963 s: no manual or automatic caption track. The largest maker-speech gap (all four developers, nearly two hours) stays unread. [Report](gather/GATHER_2207.md#information) |
 | F2207-23 | Gathering; no test | Purho's 172 most recent Mastodon statuses and 56 Steam hub threads from eleven keyword searches: no maker statement on hints, spoilers, datamining or the Eyes. Stated-scope negative. [Report](gather/GATHER_2207.md#information) |
 
-Step increment: 15 new bodies (nine negative reads), 23 information items, 0 ideas. Lane 1 measured about 65 minutes of reading and retrieval, and does not claim the 120-minute reading minimum; the named channels contain no further maker text (no announcement comments, no news archive, no museum captions, no hub developer posts).
+Step increment: 15 new bodies (nine negative reads), 23 information items, 0 ideas. Lane 1 measured 39 minutes of wall clock, about 32 of them reading and retrieval, so the 120-minute reading minimum is not met and is not claimed; the named channels contain no further maker text (no announcement comments, no news archive, no museum captions, no hub developer posts).
 
 <!-- Folded notes/pending/step2205_IDEAS_ROWS.md 2026-12-01 11:05 UTC -->
 

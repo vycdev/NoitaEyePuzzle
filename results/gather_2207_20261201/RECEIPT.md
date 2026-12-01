@@ -1,6 +1,6 @@
 # Receipt — step 2207 gathering (lane 1)
 
-Run: 2026-12-01, clocked 11:15:05–12:35 UTC on the Mac mini. Tier 1 gathering only. No experiment, measurement, fit or family narrowing; no Eye input read.
+Run: 2026-12-01, clocked 11:15:05–11:54:18 UTC on the Mac mini (39 minutes elapsed; about 32 of them reading and retrieval, which is far below the 120-minute floor). Tier 1 gathering only. No experiment, measurement, fit or family narrowing; no Eye input read.
 
 ## Counts
 
