@@ -99,3 +99,15 @@ Correction at 01:35 UTC: the Lee et al. 1997 paper and its §§2–6 were alread
 - 01:46:21–01:46:32: Naidu (1898), title page, checked printed author spelling and edition; the page is cropped at the left edge, so a preceding initial is not asserted. Rendering excluded.
 - 01:48:23–01:48:45: Bellovin later draft pp. 1–5, especially Fig. 3 and the hypothetical coded-versus-literal name ambiguity; image rendering excluded. This remains the same body as S2203-7.
 - 01:49:38–01:50:19: Hartfield (1911), indexed preface and indexed “Use of the Detectors”, public primary text; direct PDF and screenshot access were denied. Source text only, not the physical detector table. Search and access waits are excluded; at most 39 seconds after two seconds of web response.
+- 01:52:31–01:52:54: modern Popham 1806 transcription, pp. 1–2; it expands abbreviated entries and does not provide a complete worked message. Negative read.
+- 01:52:54–01:53:36: Dempsey, *Evolution of Signalling at Sea by Flags*, pp. 9–11 and title; a later account gives a full 12-hoist sequence. Extraction/title inspection included, so at most 40 seconds reading.
+- 01:55:00–01:55:18: collector’s survey of McCutcheon (1885), including quoted pp. 8–12, subject/variation choices and three-column example. The underlying original pages were not available; citations are to the secondary survey.
+- 01:56:48–01:57:14: *Night Vision Goggles* original round, inspected ring asset and HTML grid/links; no assembled browser rendering. Prior solution S2191-7 was not reopened. The interval includes navigation, so at most 26 seconds.
+- 01:58 UTC: checked printed hint page numbering against the PDF text and corrected F2203-21 from iv/vi to v/vii; this lookup is not credited as fresh reading.
+- 01:59 UTC: while verifying F2203-3’s citation, revisited previously read Bentley hints p. iv; recorded the explicitly described reserved-prefix convention separately as F2203-85. This lookup is not credited as fresh reading.
+- 01:59:30–01:59:46: *Unicode* 1896 reprint pp. 82–83, reply, report, resolution and result phrase families. Their explicit semantic variants reiterate previously credited vocabulary facts; no new item. Rendering excluded.
+- 02:00:10–02:00:39: *Unicode* 1896 reprint pp. 84–86, sample, instruction and completed-action variants. The distinct choices repeat earlier observations on precompiled variants; no new item. Rendering excluded.
+- 02:01:15–02:02:13: *Unicode* 1896 reprint pp. 87–90, including Telegram and Terms sections; p. 89 supplies a parallel to F2203-44, not another information item. Images were rendered before the interval.
+- 02:02:39–02:03:10: *Unicode* 1896 reprint pp. 91–94, including explicit book-name indicator and a phrase referring fuller details to writing; images rendered before this interval.
+- 02:03:38–02:03:48: *Unicode* 1896 reprint p. 95, visit cross-references and waiting/weather phrase variants; already covered by F2203-68 and earlier entries. No new item.
+- 02:04:00–02:04:10: *Unicode* 1896 reprint p. 96, waiting, writing and cross-reference phrases; overlapping vocabulary and no new finding.
