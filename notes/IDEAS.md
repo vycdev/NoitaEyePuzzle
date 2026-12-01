@@ -1,3 +1,37 @@
+<!-- Step 2207 rows, lane 1, 2026-12-01 -->
+
+# Step 2207 — the makers' own words on secrets, hints and datamining
+
+Nolla's public norm in its own words is no hints and no spoilers for unsolved secrets, enforced between the developers; the April 2021 Summit answer about "the answer to the eye glyphs" is a bungee-jump-and-mayonnaise joke, not a clue. The first primary maker statement on datamining found in this project says the game files were deliberately hidden at release so players could not "just data mine all the changes". A December 2019 lecture has a maker call the lore "forbidden", a January 2021 talk has him say he "could hide a lot of things" and expect players to report rare discoveries, and a December 2019 panel has him choose mystery over a tutorial.
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| F2207-1 | Gathering; no test | Summit 30 Apr 2021, 53:39–54:11 [ASR]: asked for parting words, Teikari gives a joke answer to "the answer to the eye glyphs" (bungee jump, mayonnaise, a pancake, "the [Konami] code in real life"). The only spoken maker sentence naming the Eyes is a deflection. [Report](gather/GATHER_2207.md#information) |
+| F2207-2 | Gathering; no test | Summit 51:53–52:39 [ASR]: secrets built from a lore idea, "slightly mean but not overly mean", and "I've tried to add some more breadcrumbing" for "the big secrets that I've made". A hint policy that elsewhere excludes the Cauldron and the Eyes. [Report](gather/GATHER_2207.md#information) |
+| F2207-3 | Gathering; no test | Summit 52:43–53:06 [ASR]: Teikari lurks in the Noita Discord watching people solve and enjoys the reactions. Public solving is observed by makers as it happens. [Report](gather/GATHER_2207.md#information) |
+| F2207-4 | Gathering; no test | Summit 20:55–21:45 [ASR]: the host asserts "it's all should be in there"; Teikari answers about early-access systems, not about a puzzle guarantee. The familiar "everything is implemented" claim remains the host's framing. [Report](gather/GATHER_2207.md#information) |
+| F2207-5 | Gathering; no test | Aalto/Games Now! panel, Dec 2019, 99:54–100:23 [ASR]: the files were "hidden away" at release so "people couldn't just … data mine all the changes we did", and "even then people were really quick on the uptake". First primary maker account of deliberate anti-datamining packing. [Report](gather/GATHER_2207.md#information) |
+| F2207-6 | Gathering; no test | Same panel, 104:37–104:54 [ASR]: "there's one thing that I don't think even has been discovered yet but don't spoil". Undiscovered content is asserted and withheld in Dec 2019. [Report](gather/GATHER_2207.md#information) |
+| F2207-7 | Gathering; no test | Same panel, 75:02–75:36 [ASR]: mystery versus tutorial — learning "just by trying … can be cool but also frustrating", a tutorial is "less mysterious less interesting". The design rationale behind "no hints". [Report](gather/GATHER_2207.md#information) |
+| F2207-8 | Gathering; no test | Same panel, 2:35–2:40 [ASR]: "the lore is … forbidden I'm not allowed to talk about it", said in jest to a lecture audience. [Report](gather/GATHER_2207.md#information) |
+| F2207-9 | Gathering; no test | Same panel, 56:12–56:31 [ASR]: an identification mechanic was removed because "it was kind of tedious". Obscurity is bounded by tedium in the makers' own account. [Report](gather/GATHER_2207.md#information) |
+| F2207-10 | Gathering; no test | Reddit AMA 21 Sep 2019, Harjola on the story: "It's a bit of a mystery thing, so we don't wanna spoil it too much." Spoiler refusal by a second developer. [Report](gather/GATHER_2207.md#information) |
+| F2207-11 | Gathering; no test | Same AMA, Teikari on the number of secrets: "Can't really answer to keep the sense of mystery, but there's a whole bunch, haha." The count itself is withheld. [Report](gather/GATHER_2207.md#information) |
+| F2207-12 | Gathering; no test | Same AMA, Teikari on progression: skill and wand knowledge first, "However, there're also some secrets that might go beyond this…". Secret content is stated to lie outside ordinary play learning. [Report](gather/GATHER_2207.md#information) |
+| F2207-13 | Gathering; no test | Roguelike Celebration talk, 16 Oct 2021, 26:19–27:09 [ASR]: "we could hide a lot of things in the game world … many of those could actually be pretty obscure … reported it to other players and thus make the game seem more mysterious and cool". Deliberate obscurity with the community as the discovery channel. [Report](gather/GATHER_2207.md#information) |
+| F2207-14 | Gathering; no test | Same talk, 28:14–28:21 [ASR]: "the assumption is that you find the [depth] yourself or look up at wiki". Wiki lookup is accepted for mechanics, which bounds the "no hints" norm. [Report](gather/GATHER_2207.md#information) |
+| F2207-15 | Gathering; no test | Written Q&A 30 Apr 2021, on secrets being intended: "the best way to utilize it would be to hide a large world out of obvious view", with Purho wanting the surprise emphasis. Hidden content is authored intent. [Report](gather/GATHER_2207.md#information) |
+| F2207-16 | Gathering; no test | Same Q&A, to a request for more in-game hints: "I don't think I can really discuss future plans (even in cases where I know)". A standing no-future-hints policy. [Report](gather/GATHER_2207.md#information) |
+| F2207-17 | Gathering; no test | Something Awful, 23 Sep 2022: "I'm not a huge fan of the kind of secret in-game knowledge where you can't intuit the behaviour but pretty much have to have understanding of the underlying programming". A stated dislike of code-knowledge secrets. [Report](gather/GATHER_2207.md#information) |
+| F2207-18 | Gathering; no test | Something Awful, 23 Feb 2024: the four developers "unofficially added one major secret each"; Teikari has "asked about" the Eyes and "would respect the dev's wishes to keep them secret". Adds the pledge to the credited post. [Report](gather/GATHER_2207.md#information) |
+| F2207-19 | Gathering; no test | Steam "Official FAQ" thread, `NollaOlli`, 25 Sep 2019: "Hello, fellow seeker!" plus a bug list; one dev reply about patch status. The only developer-badged Noita Steam thread is support-only. [Report](gather/GATHER_2207.md#information) |
+| F2207-20 | Gathering; no test | Eight Steam announcement IDs queried: all return `total_count: 0`. Noita announcements have no comment threads, so no developer replies can exist there. [Report](gather/GATHER_2207.md#information) |
+| F2207-21 | Gathering; no test | `noitagame.com/news/` returns 404; the site offers only the press kit, release notes and a devlog link. The named "news and press archive" is effectively the press kit. [Report](gather/GATHER_2207.md#information) |
+| F2207-22 | Gathering; no test | Museum creator interview `-g7ecK9L7_c`, 6,963 s: no manual or automatic caption track. The largest maker-speech gap (all four developers, nearly two hours) stays unread. [Report](gather/GATHER_2207.md#information) |
+| F2207-23 | Gathering; no test | Purho's 172 most recent Mastodon statuses and 56 Steam hub threads from eleven keyword searches: no maker statement on hints, spoilers, datamining or the Eyes. Stated-scope negative. [Report](gather/GATHER_2207.md#information) |
+
+Step increment: 15 new bodies (nine negative reads), 23 information items, 0 ideas. Lane 1 measured about 65 minutes of reading and retrieval, and does not claim the 120-minute reading minimum; the named channels contain no further maker text (no announcement comments, no news archive, no museum captions, no hub developer posts).
+
 <!-- Folded notes/pending/step2205_IDEAS_ROWS.md 2026-12-01 11:05 UTC -->
 
 # Step 2205 lane 3 handoff — workbook and guide instructions (continued)
@@ -168,6 +202,25 @@ No new Tier 1 idea is proposed: the documentary leads do not yet give a distinct
 | Information | [GATHER_2200 F2200-1–5](gather/GATHER_2200.md) | Documentary leads; no search or new cipher result. The 120-minute reading pass is incomplete. |
 
 <!-- End folded pending step2200_IDEAS_ROWS.md -->
+
+<!-- Step 2207 daily entry -->
+
+## Daily summary on December 1, 2026 UTC for step 2207
+
+This step read what the makers of Noita have said in their own public words about how secrets should be found, about hints, spoilers and datamining, and about the Eye messages themselves.
+The clearest finding is that Nolla's stated habit is to give no hints and no spoilers about unsolved secrets, and that the developers police this among themselves: one of them says the Cauldron and the Eyes belong to the other two and that he would not reveal them even if he knew how they work.
+Asked live on an official stream in April 2021 about "the answer to the eye glyphs", the developer answered with a joke about a bungee jump and mayonnaise, so there is no spoken maker clue to read.
+On datamining, one developer explains that the game files were deliberately packed away at release so that players could not simply mine every change, and he adds that players worked things out very quickly anyway.
+No readable Eye text appeared, and nothing in these statements narrows the cipher; the practical conclusion is that no official hint channel exists, so any future "developer hint" claim should be treated as a false lead unless it comes with a dated, badged post.
+
+| Step / tier | Hypothesis or approach | Future check | Result |
+| --- | --- | --- | --- |
+| 2207 / 1 | Read maker statements on official and developer-badged channels about secrets, hints, spoilers and datamining; no cipher test. | None; the channels are exhausted (no announcement comments, no news archive, no museum captions, no hub developer posts). | **COMPLETED READING RUN, below the 120-minute floor.** 15 new bodies, 23 facts, 0 ideas; [report](gather/GATHER_2207.md). |
+| 2207 / 1 | Steam hub search for developer-badged posts on eye, secret, hint, spoiler, datamine, cipher, glyph, mods, cauldron, devs. | Re-check only if Steam adds an author filter. | NOTHING: 56 threads, one 2019 dev support reply; no maker discussion of the Eyes. [F2207-19–20](gather/GATHER_2207.md#information). |
+| 2207 / 1 | Official announcement comments and `noitagame.com` news archive. | None. | NOTHING: eight announcement IDs return zero comments; `/news/` is 404. [F2207-21](gather/GATHER_2207.md#information). |
+| 2207 / 1 | Read the April 2021 Summit audio interview for spoken Eye statements. | Audio-verify the captions if a Finnish or English transcript ever appears. | The only Eye sentence is the bungee-jump joke; also the breadcrumbing passage and Discord lurking. [F2207-1–4](gather/GATHER_2207.md#information). |
+| 2207 / 1 | Read the December 2019 Aalto panel for datamining and spoiler practice. | None. | Datamining packing, an undiscovered-thing refusal, mystery-over-tutorial, and a "lore is forbidden" joke. [F2207-5–9](gather/GATHER_2207.md#information). |
+| 2207 / 1 | Read the 2019 AMA, the 2021 written Q&A, the 2021 talk and the 2022–24 forum posts for hint policy. | None; all already-credited bodies, now with exact wording. | Hint refusal, count withheld, "secrets that might go beyond" normal progression, deliberate obscurity, no future-plans discussion, a pledge about the Eyes. [F2207-10–18](gather/GATHER_2207.md#information). |
 
 <!-- Step 2204 daily entry -->
 
