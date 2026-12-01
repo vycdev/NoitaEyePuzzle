@@ -6,7 +6,7 @@ Five-line summary. I read 44 public accounts of how card and deck ciphers work, 
 
 ## Sources
 
-Counted bodies were read on 2026-12-01 between 13:08 and 13:51 UTC except where a later interval is given in the checkpoints. A body already credited by an earlier step is not counted again; those appear under "Already covered" with the new facts they supplied.
+Counted bodies were read on 2026-12-01 between 13:08 and 13:52 UTC except where a later interval is given in the checkpoints. A body already credited by an earlier step is not counted again; those appear under "Already covered" with the new facts they supplied.
 
 | ID | Source | What the reading gave |
 | --- | --- | --- |
@@ -178,6 +178,7 @@ These bodies are already credited by earlier steps; they were re-read here for t
 - Murray's original Admiralty signal instructions — an Internet Archive search for Murray's signals returned only unrelated gravitational-wave papers; no public body identified.
 - Nuboer's 1977 appendices and 1981 supplement — an Internet Archive search returned zero records; the lane-2 leftover remains a locator only.
 - Ferrara's UCL thesis on Byblos — the record page returned HTTP 403 (previously 520); no lawful copy located.
+- Martin Gardner, *Mathematics, Magic and Mystery* (1956): the Internet Archive item `magicmathematics0000unse` is lending-restricted (HTTP 401 on the text file), so Gardner's own chapter on cyclic stacks could not be read. His August 1960 *Scientific American* column on the Gilbreath Principle is known here only through the citation in the Diaconis–Graham chapter.
 - Byrne's own chapter 21 of *Silent Years* (the Chaocipher chapter), colour facsimile at chaocipher.com: a 22-page image-only scan with no text layer (pypdf extracted zero words), so it was not read here. OCR of that scan would be a separate, bounded job.
 - The Colless "Text D" body — publisher requires purchase or personal login; not bypassed.
 
@@ -187,6 +188,6 @@ Reading intervals are recorded in [the checkpoint receipt](../../results/gather_
 
 ## Reading interval and counts
 
-Reading ran from **2026-12-01 13:07:12 UTC** (the `date -u` recorded at the start) to **2026-12-01T13:51:57Z** (checked with `date -u` immediately before this line was written), with a checkpoint written after each batch. That is 44 minutes of measured wall-clock reading, which is **short of the 120-minute floor** the task set. The shortfall is recorded rather than hidden: the named places, the lane-2 not-yet-visited list and the strongest references met along the way were all attempted, 44 bodies were read, and the remaining routes were blocked (see "Found, not read" and the checkpoint). What remained unread was biography and OCR-degraded page images that carry no further statement about key, order or check, so continuing would have been repetition rather than reading. No test, statistic, fit, glyph measurement or model comparison was run at any point.
+Reading ran from **2026-12-01 13:07:12 UTC** (the `date -u` recorded at the start) to **2026-12-01T13:52:55Z** (checked with `date -u` immediately before this line was written), with a checkpoint written after each batch. That is 45 minutes of measured wall-clock reading, which is **short of the 120-minute floor** the task set. The shortfall is recorded rather than hidden: the named places, the lane-2 not-yet-visited list and the strongest references met along the way were all attempted, 44 bodies were read, and the remaining routes were blocked (see "Found, not read" and the checkpoint). What remained unread was biography and OCR-degraded page images that carry no further statement about key, order or check, so continuing would have been repetition rather than reading. No test, statistic, fit, glyph measurement or model comparison was run at any point.
 
 Counts: 44 counted bodies, 10 already-credited bodies re-read for new facts, 60 information items, 6 deferred ideas, 0 tests run, 0 readable Eye text.
