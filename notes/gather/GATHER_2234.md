@@ -103,6 +103,14 @@ the shortfall is stated here and in the reading log rather than padded with re-r
 run, nothing was measured on the published glyphs, no fit or render occurred, and no readable text
 appeared at any point in the step.
 
+Seventh sitting, 2026-12-01 23:14 UTC (a new session resumed to finish the step). `date -u` read
+**23:14:15** at session start, 41 seconds before the task's 110-minute marker of **23:14:56**, so no
+body was opened and nothing listed was re-read; the sitting is verification only. The three tables were
+re-checked at 49 / 45 / 14 rows, the pending-rows file at fourteen idea rows, and the quote receipt was
+reconciled rather than re-run: 165 checks, 158 found, 7 `superseded` with reasons, 0 unsupported. Lane
+2's three leftovers in the shared state file are closed as described under "Already covered". No eye
+statistic, fit, test or render occurred at any point in the step.
+
 Five-line summary. I read forty-nine sources on what a short categorical sample can establish:
 the NIST randomness suite and its own stated minima, Cochran's expected-count rule and its 20% type-I
 tolerance plus Minitab's 10,000-test simulation of that rule, the 1954 rule's own wording and

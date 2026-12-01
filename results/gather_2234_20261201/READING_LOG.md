@@ -512,8 +512,32 @@ two-sentence summary. `python scripts/check_artifact_budget.py` was run on the s
 the commit). No large scratch remained under `generated/` — the sittings deleted their bodies after
 the quote check, and this sitting had none to delete.
 
+## Seventh sitting, 2026-12-01 23:14 UTC (continuation 6)
+
+Clock: `date -u` read **23:14:15** at session start and **23:15:11** after the state check. The task's
+110-minute wall marker from the 21:24:56 start is **23:14:56**, so it had 41 seconds left when this
+session opened: from the clock alone a reading sitting was not possible, and none was attempted.
+Fetches: none. No source was opened, re-read or re-fetched.
+
+Stage 0 state check: `git status --short` was empty and `git log -3` read 1c77d4987, ae522c374,
+de38a2b5b. No `notes/gather/GATHER_2230.md`, `notes/pending/step2230_IDEAS_ROWS.md` or
+`results/gather_2230_20261201/` path is present in the tree or staged, so nothing of 2230 was touched,
+read, stashed or committed. Nothing was added by this sitting except this log paragraph.
+
+Closing verification (no eye data, no statistic, no test): the note's tables hold **49 / 45 / 14** rows
+and `notes/pending/step2234_IDEAS_ROWS.md` carries all fourteen idea rows plus the two-sentence
+summary. The quote check was re-read and reconciled rather than re-run: 165 rows total, 158 found,
+7 marked `superseded` with their reasons in the file (five paraphrases or ligature-folded strings from
+the first sitting, two multtest strings superseded when the wording was replaced), and **0 rows that
+are neither found nor superseded** — so no quoted phrase in the note is unsupported. Lane 2's three
+leftovers in `~/eyeloop/RESEARCH_STATE.md` are each closed in the note: the closeness follow-ups by
+S2234-46, 2230's unread bodies by S2234-18/19, and the 2020s cipher-identification papers are excluded
+by the task's own scope rule because GATHER_2132/2160 are exactly those bodies. No large scratch
+remained under `generated/`; the bodies were deleted after the quote check.
+
 Clock, whole step: start 21:24:56 UTC 2026-12-01; first sitting to 22:22:14; second 22:22:38–22:38;
-third 22:39–22:53; fourth 22:53:58–23:00; fifth 23:00:31–23:11; sixth 23:12:24–23:14 (close-out).
-Measured source reading for the whole step is about 100–105 minutes against the 120-minute floor; the
-gap is a stated shortfall, and the six sittings together are 49 sources, 45 information items and 14
-unrun ideas, with no readable text and no measurement of the published glyphs.
+third 22:39–22:53; fourth 22:53:58–23:00; fifth 23:00:31–23:11; sixth 23:12:24–23:14; seventh
+23:14:15–23:20 (verification only). Measured source reading for the whole step is about 100–105 minutes
+against the 120-minute floor; the gap is a stated shortfall, not padded with re-reads, and the step
+holds 49 sources, 45 information items and 14 unrun ideas, with no readable text and no measurement of
+the published glyphs.
