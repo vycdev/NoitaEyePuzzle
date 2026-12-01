@@ -1,6 +1,6 @@
 # Step 2203 reading receipt
 
-Start 2026-11-30 23:56:03 UTC; 180-minute wall deadline 2026-12-01 02:56:03 UTC. Active reading excludes download waits and idle intervals.
+Start 2026-11-30 23:56:03 UTC; 180-minute wall deadline 2026-12-01 02:56:03 UTC. Intervals are conservative wall windows around reading, with known download waits and idle excluded; a little navigation may remain, so their sum is an upper bound rather than a precise active-reading total.
 
 - 23:56:13–23:56:30: prior coverage and research-state orientation; 2198 snapshot inventory.
 - 23:56:50–23:57:16: Bentley 1918 preface and specimen OCR, including damaged-word directions and merchant example. Scan inspection is pending.
@@ -30,3 +30,11 @@ Start 2026-11-30 23:56:03 UTC; 180-minute wall deadline 2026-12-01 02:56:03 UTC.
 - 00:25:58–00:26:17: 1841 New South Wales Government Gazette p. 1269, notice describing the Marryat edition announcement and acknowledgement; source search and download excluded.
 - 00:26:51–00:27:04: 1908 correspondence item 63, pp. 29–30, on the British whole-word proposal; not presented as an enacted rule.
 - 00:27:48–00:27:54: Bentley 1945 printed p. 2, date phrases and scattered marked numerals; confirms the previously recorded interleaving, no additional information item.
+- 00:29:28–00:29:48 and 00:29:55–00:30:03: MIT 2020 *Drawing Board* solution and first two of five drawing sheets; no calculation or reproduction was performed. Downloads and navigation excluded.
+- 00:30:40–00:30:52: inspected the remaining MIT *Drawing Board* sheets 3–5; no independent calculation.
+- 00:31:50–00:32:14: 1903 service regulations XIX §§3–4, printed p. 27 / PDF p. 41, checked against page image; extraction and rendering excluded.
+- 00:32:31–00:32:42: 1908 correspondence items 72–76, pp. 34–35, on objections to changing private-code facilities; no new information item beyond F2203-9.
+- 00:33:50–00:34:12 and 00:34:18–00:34:33: Ferrara and Tamburini, introductory and contextual distinctions pp. 239–241. Direct PDF fetch returned an HTML challenge; the public indexed text was read. Search and download waits excluded.
+- 00:35:12–00:35:27: 1918 Bentley specimen company report, printed p. 4, scan p. 21; compared the printed entries and pairings without measuring any Eye input.
+- 00:35:43–00:35:58: Ferrara and Tamburini, pp. 241–242, external-evidence caveat for bilingual texts. Public index only.
+- 00:36:20–00:36:33: Bentley 1945 numeral coding table p. 721; the page explicitly distinguishes coding from decoding and prints both codeword indices and numeric meanings.
