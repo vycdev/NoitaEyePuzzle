@@ -803,7 +803,7 @@ nothing local was left to open). This sitting read only this step's own committe
 rows — public records, not sources — and opened **no** body, so it adds **0** sources and **0** information
 items. Its closing clock is the stamp on the commit below.
 
-**Whole step:** wall-clock span 21:06:54Z to the closeout commit at about **22:53Z** = **about 106 minutes**;
+**Whole step:** wall-clock span 21:06:54Z to the closeout commit at **22:52:39Z** = **about 106 minutes**;
 measured body-reading windows 38 + 40 = **78 minutes**. The whole-step span is under the continuation's
 110-minute mark and the reading windows are below the 120-minute *reading* floor; both shortfalls are
 recorded rather than hidden. The cause is coverage, not haste: the

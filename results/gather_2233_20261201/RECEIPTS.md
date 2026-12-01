@@ -236,6 +236,6 @@ credit, leave **64 new sources**, not the 68 stated earlier.
 | artifact-budget check (PASS) | 22:52:17Z |
 | final edits | 22:52Z; the closeout commit's own timestamp is the authoritative final stamp |
 
-Whole step: 21:06:54Z to the closeout commit at about 22:53Z ≈ 106 minutes wall clock; body-reading windows
+Whole step: 21:06:54Z to the closeout commit at 22:52:39Z ≈ 106 minutes wall clock; body-reading windows
 38 + 40 = 78 minutes. Both are below the 120-minute reading target and the whole-step span is under
 110 minutes; the shortfall is recorded in the note, not hidden.
