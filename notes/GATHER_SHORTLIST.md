@@ -42,6 +42,12 @@ none is a glyph check either:
   maker-adjacent statement in the window (a 2026-07-14 transcript restating the 2022 confirmation); the follow-up is
   to check that transcript against the caption track rather than the repo copy. About 1 hour.
 
+**§ Folded in the 2232 continuation after those steps completed** (their row files now sit in [IDEAS](IDEAS.md);
+marked §, still outside the ranked twenty because both are deck-model accounting rather than a glyph check):
+I2230-1, the anchor-glyph census at offsets 0–8 against matched random deletions, is the cheapest row from
+[step 2230](gather/GATHER_2230.md) (about 1 hour); I2231-3, the opening-tree chance rate (10% of random bases passing
+versus the export's measured 13.5%), is the cheapest from [step 2231](gather/GATHER_2231.md) (about 1 hour).
+
 Kept out of the ranked twenty on purpose: all of the above are documentary, dating or provenance work, and the twenty
 below remains the list of *glyph* checks ordered by cost.
 

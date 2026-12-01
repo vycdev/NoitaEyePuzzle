@@ -1,21 +1,23 @@
 # Gathering 2232 · What the makers told English interviewers, and what the public build record dates
 
 **No English games outlet names the Eye Messages.** (One English-language body does: the cryptology blog Cipherbrain,
-2021-08-07 and 2022-12-21 — already held as [F2148-25](GATHER_2148.md).) Forty-nine Noita press pages across ten English outlets
+2021-08-07 and 2022-12-21 — already held as [F2148-25](GATHER_2148.md).) Fifty-six Noita press pages across thirteen English outlets
 were fetched and screened oldest-first (July 2017 → April 2024) — thirty Rock Paper Shotgun, four Eurogamer, five PC
-Gamer, four Polygon, one Kotaku, one Game Developer, two PCGamesN and one GamesIndustry.biz, with GamesRadar and VG247
-returning nothing retrievable — and not one mentions the eyes, a glyph alphabet, or a hidden language; the only maker speech the press ever quotes about secrecy is the
+Gamer, four Polygon, one Kotaku, one Game Developer, two PCGamesN, one GamesIndustry.biz, one Gamereactor and IGN's
+search index, with GamesRadar, VG247 and eight further outlets returning nothing retrievable — and not one mentions the eyes, a glyph alphabet, or a hidden language; the only maker speech the press ever quotes about secrecy is the
 May 2019 Rock Paper Shotgun pair ("You have to dig for like two hours", "No hints for anyone!"), which our register
 already held. The press did report hidden *features* when they surfaced — Rock Paper Shotgun wrote up an undocumented death-replay
 editor, with the config-file instructions that enable it, six days into Early Access in September 2019 — so its
-silence on the eyes is not a general indifference to secrets. The talk record adds one
+silence on the eyes is not a general indifference to secrets. The interview record adds one maker statement the register did not hold: at the September 2019 Reddit AMA, Purho
+wrote that modding support was off "since we want to keep some of the secrets secret" and would be turned on "once
+the secrets are out" (F2232-37). The talk record adds one
 sharply dated fact the register lacked: the maker's CoG 2021 keynote was given on **Thursday 19 August 2021,
 15:00–16:00 CET**, not on the November date of its upload, and neither the GDC 2019 session page nor the conference
-programme carries an abstract beyond one paragraph or a slide deck. The build record is now dated from two
-independent public routes: archived SteamDB branch tables (press build **2019-10-04**, public **2019-10-11**, and a
-branch literally named **`noitasecretbeta`**, "1.0 Beta Branch", present by **2020-10-29** and absent on 2020-09-25)
-and the makers' own itch page (**Version 24 = 25 January 2025**, with Versions 20, 21 and 23 dated the same day as the
-Steam builds). None of it dates an asset: the depot's 751/753 files sit behind one `data/data.wak` pack, so no public
+programme carries an abstract beyond one paragraph or a slide deck. The build record is now dated from four public routes that agree: archived SteamDB branch tables (press build
+**2019-10-04**, public **2019-10-11**, and a branch literally named **`noitasecretbeta`**, "1.0 Beta Branch",
+present by **2020-10-29** and absent on 2020-09-25), the makers' own 58 dated Steam announcements, their 55-entry
+release-notes page, and a GOG Database table of **59 dated builds** whose version strings are build timestamps
+(earliest **2019-09-23 23:37**, 1.0 build **2020-10-15 19:09**); the itch page adds **Version 24 = 25 January 2025**. None of it dates an asset: the depot's 751/753 files sit behind one `data/data.wak` pack, so no public
 build record can bound when the panels entered.
 
 Lane 1, Tier 1, gathering only. Start recorded with `date -u` at **2026-12-01 20:49:19 UTC**; the first session's
@@ -224,23 +226,25 @@ values", it says so rather than inventing a prediction.
 
 ## Five-line summary
 
-No English games outlet ever reported the Eye Messages: fifty-one Noita pages across twelve English outlets from July
-2017 to April 2024 — Rock Paper Shotgun, PC Gamer, Eurogamer, Polygon, Kotaku, Game Developer, PCGamesN, Destructoid,
-Rogueliker, GamesIndustry.biz and the two that return nothing — plus the community's own catalogue of maker interviews,
-and none of them names the eyes, quotes a maker about them or describes a hidden language, though the English
-cryptology blog that did name them in 2021 was already in our record. The talk record now yields two dated maker
-statements the register lacked, both from an Aalto University lecture on 9 December 2019, where one maker said the lore
-was "forbidden" and "I'm not allowed to talk about it — secrets", and later said the team had "hidden away the game
-files" at Early Access so players could not mine the changes. In the same lecture he said there was "one thing that I
-don't think even has been discovered yet" but would not spoil it, which is the earliest dated hint in this lane that
-undiscovered content existed, nine months before 1.0, although he does not say what it is. The build record is now
-pinned by three public routes that agree with each other: archived SteamDB branch tables (press build 4 October 2019,
-public builds to 25 January 2025, and a branch named `noitasecretbeta`, "1.0 Beta Branch", appearing between
-25 September and 29 October 2020), the makers' 58 dated Steam announcements, whose timestamps match those build times to
-within two minutes on the two occasions they can be compared, and their itch devlog, which dates "Version 24" to
-25 January 2025 and turns out to cover the whole Early Access. Nothing readable appeared and nothing was tested, no
-public record dates an asset because every art file sits behind one `data/data.wak` pack, and the biggest reading gaps
-left are the audio of four 2020 podcast interviews and the caption track of that 2019 lecture's panel discussion.
+No English games outlet ever reported the Eye Messages, and the English interview record is now closed: fifty-six Noita
+pages across thirteen English outlets and four more that return nothing, from July 2017 to April 2024 — Rock Paper
+Shotgun, PC Gamer, Eurogamer, Polygon, Kotaku, Game Developer, PCGamesN, GamesIndustry.biz, Gamereactor, Destructoid,
+Rogueliker and IGN (search only, no article) — plus the community's own catalogue of maker interviews, and none of
+them names the eyes, quotes a maker about them or describes a hidden language, though the cryptology blog that did
+name them in 2021 was already in our record. The makers' own speech yields one more dated statement the register
+lacked: in the September 2019 Reddit AMA Purho wrote that modding support was off "since we want to keep some of the
+secrets secret" and would be turned on "once the secrets are out", the earliest English maker remark here that
+secrecy deliberately constrained what players could do. The talk record now closes the museum route rather than
+leaving it unread — the 2021 creator interview is 1 h 56 min of Finnish with no caption track — while the 2019 Aalto
+lecture remains the only pre-1.0 talk whose speech has been read, where the maker called the lore "forbidden", said
+the team had "hidden away the game files", and said there was one thing "I don't think even has been discovered yet".
+The build record is now pinned by four public routes that agree with each other: archived SteamDB branch tables
+(including a branch named `noitasecretbeta`, "1.0 Beta Branch", appearing between 25 September and 29 October 2020),
+the makers' 58 dated Steam announcements, their own 55-entry release-notes page, and a GOG Database table of 59 dated
+builds whose version strings are build timestamps — the first public build at 2019-09-23 23:37, the 1.0 build at
+2020-10-15 19:09, and the earliest community report (2020-10-19) within four days of the 1.0 build. Nothing
+readable appeared and nothing was tested, and no public record dates an asset because every art file sits behind one
+`data/data.wak` pack, so the panels can be bounded to "present in a public build by 2020-10-19" and no earlier.
 
 ## Timing and scope
 
@@ -258,24 +262,26 @@ to fill the clock, and the extra RPS bodies read in the last minutes were read f
 number. What the shortfall costs is named concretely under "Found, not read": the remaining RPS roundups, the four
 audio-only podcast parts, the 2018 EDGE print piece and the GDC talk body.
 
-**Honest count: 40 sources (S2232-1 … S2232-40), 36 information items (F2232-1 … F2232-36) and 8 ideas (I2232-1 …
-I2232-8)**, of which five sources (S2232-8, S2232-9, S2232-24, S2232-36 and the outlet searches inside them) are dated
-negatives and one (S2232-23) contributed a single release-date field. Fourteen items are "already covered, no credit"
-and are listed under Information rather than counted. Nothing here is an exclusion of any cipher family, no glyph was
-read or measured, no statistic was computed, no test was run, and the private fixture and historical answer artifacts
-were not read, hashed or searched.
+**Honest count: 47 sources (S2232-1 … S2232-47), 45 information items (F2232-1 … F2232-45) and 11 ideas (I2232-1 …
+I2232-11)**, of which six sources (S2232-8, -9, -24, -36, -45 and -46) are dated negatives and one (S2232-23)
+contributed a single release-date field; F2232-45 is a correction to this note rather than a new fact. Fourteen items
+are "already covered, no credit" and are listed under Information rather than counted. Nothing here is an exclusion of
+any cipher family, no glyph was read or measured, no statistic was computed, no test was run, and the private fixture
+and historical answer artifacts were not read, hashed or searched.
 
-**Timing, both sessions.** Session 1: start 20:49:19; checkpoints 20:50, 20:51, 20:55:26, 21:05:41, 21:09:20,
+**Timing, all three sessions.** Session 1: start 20:49:19; checkpoints 20:50, 20:51, 20:55:26, 21:05:41, 21:09:20,
 21:14:29, 21:19:03, 21:23:21; last body 21:31 (about 42 minutes of reading). Session 2: resumed **21:32:35**, clock
 readings taken with `date -u` at **21:37:50, 21:42:19, 21:42:36, 21:43:00, 21:43:11, 21:43:19, 21:43:47, 21:44:01,
 21:44:29, 21:44:40, 21:45:02, 21:45:19, 21:45:37, 21:45:46, 21:46:01, 21:46:17, 21:46:48 and 21:47:50**; the last new body
-was read at **21:47** and the note was finished afterwards. Measured reading across the step is therefore **about 57
-minutes**: session 1 about 42 minutes, session 2 about 15 minutes at a fast pace (many short reads, no re-reads). That
-is still **far short of the task's 120-minute floor** and of the continuation's 22:39 stopping point, and the reason is
-plain: the accessible supply of new English maker bodies ran out. The shortfall is stated rather than padded: no body
-was re-read to fill the clock, and what it costs is named under "Found, not read" (the Aalto panel's full caption
-track, the Fantastic Arcade body, the 2018 EDGE print, the GDC and CoG video bodies, and the four audio-only podcast
-parts).
+was read at **21:47** (about 15 minutes). Session 3 resumed at **21:51:23**; clock readings **21:55:48, 21:56:34,
+21:58:19** and **22:04** at the end of reading; the new bodies were the archived AMA, the makers' release-notes page,
+the GOG Database build table and changelog, the Gamereactor page, the museum video page, four outlet search routes and
+the GDC and documentary video pages (about 13 minutes of reading). Measured reading across the step is therefore
+**about 70 minutes**: 42 + 15 + 13. That is still **short of the task's 120-minute floor** and of the continuation's
+22:39 stopping point, and the reason is plain: the accessible supply of new English maker bodies ran out. The shortfall
+is stated rather than padded: no body was re-read to fill the clock, and what it costs is named under "Found, not read"
+(the Aalto panel's caption track, the Fantastic Arcade body, the 2018 EDGE print, the GDC and CoG video bodies, the
+museum's captionless Finnish interview, and the four audio-only podcast parts).
 
 Retrieval was polite: one or two requests at a time, a generic client name, pauses between hosts; no login, account,
 paywall, cookie wall or challenge was bypassed, and the two outlets that block automation were recorded as dated
@@ -286,11 +292,12 @@ they do not (the episodes are MP3s with no transcript), so nothing was retrieved
 
 All fetched pages went to `results/gather_2232_20261201/generated/` (ignored): 40 MB, about 190 files, including the
 4.7 MB CoG programme PDF, seventeen archived SteamDB pages and every press page. The second session added
-`generated/cont/` (the Steam news JSON, the YouTube pages, the archive captures and the DiGRA PDF, about 6 MB). **Both
-scratch trees were deleted** after the quotations, dates and counts above were written into this note and the three
-receipts. What is kept:
-[ROUTES.tsv](../../results/gather_2232_20261201/ROUTES.tsv) (43 rows, body by body),
-[QUOTES.tsv](../../results/gather_2232_20261201/QUOTES.tsv) (27 quotations with outlet, author, date and URL),
+`generated/cont/` (the Steam news JSON, the YouTube pages, the archive captures and the DiGRA PDF, about 6 MB); the
+third added `generated/c3/` (the archived AMA, the release-notes page, the GOG Database page, the museum and GDC video
+pages and the outlet search pages, about 3 MB). **All three scratch trees were deleted** after the quotations, dates
+and counts above were written into this note and the receipts. What is kept:
+[ROUTES.tsv](../../results/gather_2232_20261201/ROUTES.tsv) (87 rows, body by body),
+[QUOTES.tsv](../../results/gather_2232_20261201/QUOTES.tsv) (42 quotations with outlet, author, date and URL),
 [CHECKPOINTS.md](../../results/gather_2232_20261201/CHECKPOINTS.md), and the two small helpers `h2t.py` (HTML to
 text) and `branches.py` (pull a branch table out of an archived SteamDB page).
 
@@ -374,3 +381,59 @@ Already covered in this session, no credit: the **FuryForged excerpt of Teikari 
   quotation that still needs a primary source.
 - **Cipherbrain** (English edition, 2021-08-07 and 2022-12-21): already held as F2148-25 / F2149-1, not re-read here.
 - **TheGamer, PC Invasion, TechRaptor**: the first lists no Noita items, the other two refuse this client (403).
+
+## Continuation 2 — third session, 21:51 → 22:30 UTC (same step)
+
+The second session closed with a written note but a 57-minute reading total against the 120-minute floor, and it
+left two named gaps: the 2019 AMA read in full rather than by reply, and any public build record other than Steam
+and itch. This session took those, plus the two remaining talk-adjacent page routes. It found **one maker statement
+the register did not hold**, and the first non-Steam, non-itch dated build table.
+
+### Sources read in this session
+
+| ID | Body and scope actually read |
+| --- | --- |
+| S2232-41 | [noitagame.com/release_notes](https://noitagame.com/release_notes), the makers' own release-notes page: **55 dated entries**, 2019-09-25 → 2025-01-25, each followed by a 40-hex commit hash; text compared against the Steam news feed (S2232-29) |
+| S2232-42 | [GOG Database, product 1310457090 (Noita)](https://www.gogdb.org/product/1310457090): the "GOG Galaxy Builds" table, **59 builds**, 2019-09-23 → 2025-01-25, with build IDs, version strings and dates; plus the dated patch changelog with per-patch sizes |
+| S2232-43 | Reddit r/Games, ["We are Nolla Games… AMA!"](https://www.reddit.com/r/Games/comments/d7cqjz/we_are_nolla_games_the_team_behind_the_upcoming), **2019-09-21**, archived capture 2020-03-14: the full thread read, all maker replies by u/gummikana and u/Hempuli |
+| S2232-44 | Gamereactor (English), Bengt Lemne, **2017-07-24**, ["Noita is a rogue-like where every pixel is simulated"](https://www.gamereactor.eu/noita-is-a-roguelike-where-every-pixel-is-simulated/) |
+| S2232-45 | Site searches: [IGN](https://www.ign.com/search?q=noita) (200, results listed), GameSpot (Cloudflare challenge), The Escapist (Cloudflare challenge), VICE (no result text), Ars Technica (search shell) |
+| S2232-46 | Suomen pelimuseo, ["Noidan tekijähaastattelu: Arvi Teikari, Olli Harjola ja Antti Tiihonen"](https://www.youtube.com/watch?v=-g7ecK9L7_c), published **2021-12-09**, 6,963 s, description and caption availability only |
+| S2232-47 | GDC channel, ["Exploring the Tech and Design of Noita"](https://www.youtube.com/watch?v=prXuyMCgbTc), posted **2020-01-02**, page metadata and the publicly indexed transcript passages |
+
+### Information added
+
+| ID | Source, date and short exact quote | What it establishes, and its limit |
+| --- | --- | --- |
+| F2232-37 | S2232-43, AMA **2019-09-21**, host account u/gummikana (Purho): "'Modding support' is off right now, since we want to **keep some of the secrets secret**. But we'll probably turn on 'unofficial' modding support on once the secrets are out." | **A dated maker statement about a deliberate secrecy policy that constrained a whole subsystem**, thirteen months before 1.0. It is the earliest English maker remark here that secrecy shaped what players were allowed to do, and it is the policy background to the later observation that the panels do not appear with mods. Limit: it names no eye and no panel; it explains the 2019 modding switch, not the eyes' render condition |
+| F2232-38 | S2232-41: page runs "--- RELEASE NOTES - update Sep 25 2019 ---" … "RELEASE NOTES - Jan 25 2025", 55 dated entries, each closed by a 40-hex hash (e.g. `8d7016a611ceb7c65353dc6c74c20ba52c6` after the 1.0 notes) | The makers **host the complete patch chronology themselves**, which is a second maker-side build route beside the Steam feed and itch. The note *texts* duplicate S2232-29 (no second credit); the new part is completeness and the per-entry hashes. It dates patches, not assets |
+| F2232-39 | S2232-42 builds table: `20190923-2337` on 2019-09-23; `20201015-1909` on 2020-10-15; `20201017-028` 10-16, `20201019-049` 10-18, `20201020-008` 10-19, `20201021-016` 10-20, `20201022-2327` 10-22, `20201028-509` 10-28; `20250125-1640` on 2025-01-25 | **A third independent public build record, at patch granularity.** Version strings are build timestamps, so the table dates public builds to the hour; it reaches 11 days earlier than the archived Steam press build (2019-10-04) and fills the 2020-10 window that the Steam captures missed. It places the earliest still-readable community report (2020-10-19, F2211) within four days of the 1.0 build, so the panels were in a public build **no later than 2020-10-19** — either the 1.0 build itself or its 16/18 October hotfixes. It does not date authoring |
+| F2232-40 | S2232-42 changelog rows: "Patch (20190925-2041 to 20190926-1447) … Size 4.2 MB", "Patch (20191001-1544 to 20191011-1840) … Size 34.6 MB", installer 851.4 → 853.5 MB | The GOG record also exposes **patch sizes**, which neither the Steam feed nor SteamDB gave us. Nothing in it identifies a file, so it cannot date an asset; it only makes an anomaly census possible (I2232-11) |
+| F2232-41 | S2232-44, Gamereactor, 2017-07-24: reprints the announcement press release ("Noita is a magical action rogue-lite…"); no maker quotation, and the words secret, eye, glyph do not occur | **Another dated press negative**, in an outlet group not previously checked. It is a press-release reprint, so it also shows how thin 2017 coverage was |
+| F2232-42 | S2232-45: IGN's own search lists the game page and two trailers (1.0 launch trailer 2020-10-16, release-date trailer 2020-09-23) and **no editorial article**; GameSpot, The Escapist, VICE and Ars Technica returned a challenge or no result text | **Dated negatives for four more outlet groups at retrieval level**, and a substantive one for IGN: its index has no Noita editorial piece to read. No paywall or challenge was bypassed |
+| F2232-43 | S2232-46: description "Pelitutkija Annakaisa Kultima haastatteli … 21.11.2021 … Arvi Teikaria, Olli Harjolaa ja Antti Tiihosta"; length 6,963 s; published 2021-12-09; **no caption track exposed** | The museum's recorded programme route is now **closed for text, not merely unread**: a 1 h 56 min Finnish interview with no captions, which would need Finnish ASR of a downloaded audio (forbidden here). This narrows 2227/2232's "a VOD route exists" to "a VOD exists that this project cannot read" |
+| F2232-44 | S2232-47: the GDC 2019 talk is free on YouTube, posted 2020-01-02; the indexed transcript passages cover the falling-sand rules, 64×64 chunks, dirty rects, threading and rigid bodies; no secrecy word appears in the indexed passages | A **dated public body** for the talk's video, and the indexed content is technical. Limit: indexed passages only; the talk was not watched or transcribed, per the step's rule |
+| F2232-45 | S2232-47's neighbour, the fan documentary `DCAMRAbMq7c`: published **2026-11-03** (the earlier note said 2025), and its description carries no citation for the "ridiculous secret" paraphrase | A **correction** to this note's own "Found, not read": the video is a 2026 documentary, not a 2025 essay, and it does not lead to a primary interview. No credit |
+
+Already covered, no credit: the 2019-09-25 and 2019-10-11 release-note lines ("Two surprises to find in far corners of the
+world", "A secret use for emerald tablets…", "Added three new alchemical curiosities and two new mysteries") — the
+same texts are in the Steam register (S2232-29) and the emerald-tablet line is already in the 2210 addendum; the AMA
+replies quoted at [F2207-12](../gather/GATHER_2207.md) and in [DEV_STATEMENTS](../DEV_STATEMENTS.md) ("some secrets
+that might go beyond this…", "the exact amount is of course secret"); the two-steam-branch facts (F2232-10, F2232-11);
+the 2019-10-24 mod-support news (S2232-1).
+
+### Ideas added in this session
+
+| ID | Basis | Idea | Prediction about the published glyphs | Rough cost |
+| --- | --- | --- | --- | --- |
+| I2232-9 | F2232-38, F2232-37 | **Patch-line audit of secrecy language.** Take the 55 dated release-note entries and classify every line containing secret/mystery/surprise/[REDACTED]; then ask which line, if any, could name the panels, and what a patch note can and cannot date. | **None on values.** If no line names them (the expectation), the release notes cannot date the panels and the 2019 "surprises" lines must stop being read as eye references; if one does, it dates a patch, not an asset. | ~1.5 h, documents only. |
+| I2232-10 | F2232-37, F2232-38 | **Mod-gate chronology.** The maker said in 2019-09 that modding was withheld to keep secrets secret; the panels are said to appear only without mods. Test: date when modding support was actually enabled (the release notes' MODDING entries, the 2019-10-24 mod news), then ask whether the eyes' no-mod condition is the continuation of that policy or a separate render rule. | **None on values.** It decides whether "no mods" is a launch-era policy artefact or a property of the secret system, which changes how much weight the mod observation carries as a design clue. | ~1.5 h, documents only. |
+| I2232-11 | F2232-40, F2232-39 | **Patch-size anomaly census.** GOG's changelog lists every patch size; plot them across 2019–2020 and flag any single patch whose size is out of line with its neighbours as a candidate for a bulk content drop, then compare that date with the release-note text. | **None on values**, and a weak instrument: a large patch can be art, audio or code. It can only propose a date to examine, never identify a file. | ~1 h, public tables only. |
+
+### Found, not read (added in this session)
+
+- **The GDC 2019 talk's video body** (`prXuyMCgbTc`, free on GDC's channel since 2020-01-02): not watched, not
+  transcribed; only the page metadata and indexed passages.
+- **The museum creator interview** (S2232-46): 1 h 56 min of Finnish, no captions; the route is closed for text.
+- **GameSpot, The Escapist, VICE, Ars Technica**: challenge pages or empty search shells; recorded, not worked around.
+- **The 2026-11-03 fan documentary** (`DCAMRAbMq7c`): its "ridiculous secret" paraphrase still has no primary source.

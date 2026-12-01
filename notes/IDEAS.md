@@ -2,32 +2,21 @@
 
 # Step 2232 — what the makers told English interviewers, and what the public build record dates
 
-I went looking for an English-language interview, talk or press piece in which a maker says something about the eyes
-or about hiding a secret that our statement register does not already hold, and I read the public build record that
-might date when the secret entered the game. Forty-nine Noita press pages across ten English outlets came back empty: no
-English outlet ever names the Eye Messages, and the only maker speech the press quotes about secrecy is the May 2019
-"dig for like two hours / no hints for anyone" exchange we already had — although the same press reported a disabled
-death-replay editor one day after a player found it, so the silence is about the eyes and not about secrets in
-general. The talk record gave one sharp correction and one negative: the maker's keynote was given on 19 August 2021
-(not on its 4 November upload date), and neither the GDC 2019 session page nor the conference programme carries an
-abstract beyond a paragraph or any slide deck at the eight names tried. The build record is now dated from two
-independent public routes that agree to the day — archived SteamDB branch tables, which show a press build on
-4 October 2019, public builds through 25 January 2025 and a branch literally named `noitasecretbeta` ("1.0 Beta
-Branch") that appeared between 25 September and 29 October 2020, and the makers' own itch page, which dates
-"Version 24" to 25 January 2025 — but none of it can date an asset, because every art file sits behind one
-`data/data.wak` pack. No readable text appeared, nothing was tested, and the cheapest useful next step is the one the
-podcast's own notes point at: the 1 May 2020 episode about "secrets in game culture", which is audio-only and
-untranscribed.
-
-A second session of the same step added the one English interview outlet the register lacked (80.lv, 2019-04-05, which
-turns out to contain a dated spoiler refusal — "We can't say what's at the very bottom as it's a bit spoilery") and,
-more importantly, read the Aalto *Games Now!* lecture of 9 December 2019, where Purho says the lore is "forbidden" and
-"I'm not allowed to talk about it — secrets", says the team "hidden away the game files" at Early Access so the
-community could not mine the changes, and says there is "one thing that I don't think even has been discovered yet"
-without naming it. Together these are the earliest dated maker statements in this lane that a hidden thing existed and
-that hiding was deliberate; neither names the eyes. The build record gained two corroborations: the makers' 58 dated
-Steam announcements, whose timestamps agree with the archived build times to within two minutes on the two occasions
-they can be compared, and dated depot manifests from April 2024 to January 2025 — which still cannot date an asset.
+I read the English-language press and interview record of Noita — 56 pages across thirteen outlets from July 2017
+to April 2024, plus every interview the community catalogues — and no English games outlet has ever mentioned the eye
+messages, named a hidden language or quoted a maker about the secret, although the same press wrote up a hidden
+death-replay feature within days of Early Access, so the silence is specific to the eyes. The maker record itself gave
+three dated statements we did not hold: a September 2019 AMA answer saying modding was switched off "since we want to
+keep some of the secrets secret", and two remarks in a December 2019 Aalto lecture — that the lore is "forbidden", that
+the team had "hidden away the game files", and that there is one thing "I don't think even has been discovered yet".
+The talk record adds no slide deck and no second abstract, and the museum's 2021 creator interview turns out to be
+1 hour 56 minutes of Finnish with no caption track, so it cannot be read without machine transcription, which this
+project does not do. The public build record is now dated four ways that agree — archived SteamDB branch tables, the
+makers' 58 Steam announcements, their own 55-entry release-notes page, and a GOG database of 59 dated builds — which
+puts the first public build on 23 September 2019 and the 1.0 build at 19:09 on 15 October 2020, with the first community
+report of the eyes four days later. Nothing readable appeared, nothing was tested, and no public record can date an
+individual art asset because every art file sits inside one packed data file, so the next cheap step is the audio of
+the 2020 podcast episode that the show's own notes say is about secrets in game culture.
 
 | # | Hypothesis | Result | One numerical line |
 | --- | --- | --- | --- |
@@ -44,6 +33,10 @@ they can be compared, and dated depot manifests from April 2024 to January 2025 
 | 11 | Any maker statement, before 1.0, that something in the game is still undiscovered. | **FOUND, same talk**: "there's one thing that I don't think even has been discovered yet but don't spoil" — unspecified; the next sentence is about chainsaws. | Dec 2019, nine months before 1.0 |
 | 12 | A public build record exists at manifest level. | **PARTLY**: archived SteamDB change pages list dated manifests with branch labels (`noitabeta`) from 2024-04-26 to 2025-01-25; nothing earlier is archived, and a manifest is a hash, not a file list. | 9 manifest rows / 0 early manifests |
 | 13 | The English press never covers a Noita secret. | **REFUTED for a solved one**: Indie Game Website, 2020-07-30, wrote up the community's alchemy solve ("they have made their alchemy system a secret"), quoting a YouTuber and no maker. | 1 outlet / 0 maker quotes |
+| 14 | A maker ever explained why modding was off at launch. | **FOUND, 2019-09-21 AMA**: Purho — "'Modding support' is off right now, since we want to keep some of the secrets secret … once the secrets are out". The earliest English maker remark that secrecy constrained what players could do. | 1 dated statement / 0 eye mentions |
+| 15 | The makers host their own complete build record. | **FOUND**: noitagame.com/release_notes, 55 dated entries 2019-09-25 → 2025-01-25, each with a 40-hex commit hash; the texts duplicate the Steam feed, so the new part is completeness, not content. | 55 entries / 0 asset dates |
+| 16 | A non-Steam public build table exists at patch granularity. | **FOUND**: GOG Database lists 59 dated builds 2019-09-23 → 2025-01-25; version strings are build timestamps (1.0 build `20201015-1909` on 2020-10-15), and the earliest community report (2020-10-19) falls within four days of the 1.0 build. | 59 builds / 0 assets |
+| 17 | The remaining English outlets covered Noita. | **NOTHING/retrieval**: IGN's own search lists the game page and two trailers only; GameSpot, The Escapist and The Guardian returned challenge pages; VICE, Ars Technica, Game Informer, Metro, TechRadar and TheSixthAxis returned empty shells; Trusted Reviews has one 2022 Steam Deck list mention. | 11 outlets / 0 Noita bodies |
 
 ## Ideas (unrun)
 
@@ -57,6 +50,9 @@ they can be compared, and dated depot manifests from April 2024 to January 2025 
 | I2232-6 | **Date the "undiscovered thing".** Purho said in December 2019 that one thing in the game had not been discovered. Take the register's dated community-discovery list and the 2019-12 build's public content lists, then enumerate what a December-2019 player could not yet have found; if the eyes are the only candidate, the sentence dates maker knowledge to 2019-12. | **None on values; a dating test.** Its honest outcome may be "ambiguous", which still stops the sentence being cited as evidence. | ~2 h, register + release notes only. |
 | I2232-7 | **Hiding-practice timeline.** Collect every dated maker remark about keeping content back (2019-05 "no hints", 2019-09 AMA refusals, 2019-12 "lore is forbidden" and "hidden away the game files", the 2021 keynote, the 2022 confirmation) and plot them against the build dates. | **Indirect, only a prior.** It cannot change a glyph value; it changes how much weight "the panels are not in the files" may carry when used as a clue about how the text was encoded. | ~1.5 h, documents only. |
 | I2232-8 | Extend the caption sweep (I2232-5) to the **Aalto 2019 panel** (1:20:05 → 2:01:17) and to the Fantastic Arcade 2018 talk, both of which have public caption tracks; the indexed text read here came from the opening and the panel handover only. | None on values. It closes the last pre-1.0 English talk gap and would catch a panel shown on screen or an audience question about the eyes. | ~1 h for two caption tracks. |
+| I2232-9 | **Patch-line audit of secrecy language.** Classify every line of the 55 dated release notes containing secret/mystery/surprise/[REDACTED], then ask which line, if any, could name the panels. | **None on values.** If none does (the expectation), the release notes cannot date the panels and the 2019 "surprises" lines must stop being read as eye references. | ~1.5 h, documents only. |
+| I2232-10 | **Mod-gate chronology.** Date when modding support was actually enabled (release notes' MODDING entries, the 2019-10-24 mod news) and ask whether the eyes' no-mod condition continues the 2019 secrecy policy or is a separate render rule. | **None on values.** It fixes how much weight the "no mods" observation carries as a design clue. | ~1.5 h, documents only. |
+| I2232-11 | **Patch-size anomaly census.** Plot the GOG patch sizes across 2019–2020 and flag any single patch out of line with its neighbours as a candidate for a bulk content drop, then compare with that date's release-note text. | **None on values**, and weak: a large patch can be art, audio or code, so it can only propose a date to examine. | ~1 h, public tables only. |
 
 Sources and limits: [GATHER_2232](gather/GATHER_2232.md); receipts under
 `results/gather_2232_20261201/`.
@@ -43531,3 +43527,67 @@ Thirty-one public bodies on how card and deck ciphers carry a key, an order and 
 | I2212-6 | NOT RUN (gathering) | Deferred. Pre-image count decides collapse: damage from an irreversible update depends on pre-images per state. Test: on synthetic plants, find how many pre-images per state are compatible with zero adjacent repeats over 1,027 glyphs. ~3 h. |
 
 <!-- End folded step2212 at 1403 UTC -->
+
+
+<!-- Folded step2230_IDEAS_ROWS.md in step 2232 continuation; sha256 5fdabf4f4299ae274ddb5287da2ac2826ad31c413d8ffe0402445e247caf9ecd -->
+# Step 2230 · ledger rows for notes/IDEAS.md (lane 1 to fold in)
+
+Lane 2, step 2230, 2026-12-01. Gathering only; nothing was run, measured, counted or fitted. Full
+detail in [GATHER_2230](../gather/GATHER_2230.md). Twenty-two sources read (S2230-1..22; two are
+abstract only), twenty-six information items (F2230-1..26, the twenty-sixth marked ‡ with its reason)
+and six unrun ideas (I2230-1..6).
+
+## Two-sentence plain-English summary
+
+I read the academic literature on card-based cryptography — the protocols where people compute with a
+real deck of cards — and it says the same thing everywhere: every move and every turned card is public,
+the only secret is a shuffle that even the shuffler cannot track, and a step is proved correct only by
+an extra check card or by a repeated cut-and-choose. The decks in that literature hold four to six
+cards for one hidden bit, never eighty-three cards advanced one letter at a time, so this body of work
+does not supply a decoder for the Eyes.
+
+## Tier 1 rows
+
+| Idea | Hypothesis | Expected observation | Test | Result | Numbers |
+| --- | --- | --- | --- | --- | --- |
+| I2230-1 · Anchor-glyph test | Card protocols need a separator or check card to restore a cyclic order after public moves (den Boer's cut; Niemi–Renvall's card 5; the virtual-player marker α) | The eyes' first glyph 66 is such an anchor; deleting it changes alignment no more than a random deletion; no other offset is fixed across all nine bodies | Fixed-offset glyph census at offsets 0–8 across the nine bodies, plus a matched random-deletion comparison | UNTESTED (gathering) | none — no Eye statistic computed |
+| I2230-2 · Two-class adjacency | The founding trick and later checks are "same type consecutive"; a two-colour deck predicts a bipartition of the alphabet respected by every aligned window | No two-class assignment fits all 18 windows' repeated-label positions better than count-matched shuffles | Bipartite check over the published aligned pairs, with known-copy positives | UNTESTED (gathering) | none |
+| I2230-3 · One-bit-per-run ceiling | Published committed decks output one bit per run and the largest standard deck used is 52; only the virtual-player model approaches one card per label | Distinct labels per 25–34 window sit far below any deck size a per-letter protocol would need | Descriptive distinct-label count per window, frozen and null-matched first | UNTESTED (gathering) | none |
+| I2230-4 · Public-model card accounting | The public model needs two cards per input bit, so 83 cards is about 41 bits and a committed AND would output one bit per run | The recorded opening tree (109 equalities) is short relative to the private part and scales like log of the deck size | Compare recorded opening depth with simulated 4/6/8/83-card protocols matched on bodies and length | UNTESTED (gathering) | none |
+| I2230-5 · Repetition certificate | Any physical certificate costs extra objects or K repetitions with soundness (1/2)^K or (1−1/(2n+9))^K | Fewer than 18 windows are exact same-offset repeats across bodies; the windows are relabelled copies, not repeated checks | Classify the 18 windows by identical-offset versus relabelled-only match | UNTESTED (gathering) | none |
+| I2230-6 · Public identity row | In the virtual-player model a reveal shows identities but not ownership, and a marker restores order from a publicly known identity row | The 25–34-glyph windows are not consecutive blocks of any single 83-label order shared by all nine bodies | Reconstruct a common order from label co-occurrence and test each window against it with count-matched shuffles | UNTESTED (gathering) | none |
+<!-- End folded step2230 -->
+
+
+<!-- Folded step2231_IDEAS_ROWS.md in step 2232 continuation; sha256 848224e194eb8f21984b651864161d22fe5ffe95073e8fa29f13515e2321639a -->
+# Step 2231 · pending IDEAS rows (lane 3)
+
+Lane 1 owns `notes/IDEAS.md`; this file carries this step's rows and the two-sentence summary. Nothing
+below was run and no Eye statistic was computed. Detail and quotations: [GATHER_2231](../gather/GATHER_2231.md).
+Scope: the 94 thread files outside the two `silmä` channels at `lamia-zamia/Noita_eyes@6dfd9022`, the five
+unread `docs/` session bodies of 2026-07-10…07-12, and a ten-claim contradiction pass.
+
+Two-sentence summary. The unread chat files turned out to be practice-puzzle and lore rooms, but the
+export's own four session documents of 2026-07-10 to 07-12 — which nobody had opened — are the
+project's final technical verdict: the deck model is "almost certainly correct", every ciphertext-only
+attack surface is "closed or vacuous", the aligned openings that our read work relies on are satisfied
+by 13.5% of random bases, and one community result says the single-swap case is "fully ruled out" while
+the export's own later analysis prefers one swap over two by at least ten to one, so those two dated
+claims cannot both bind and one of them is underpowered. The rest of the unread record adds dated
+mechanism facts we did not hold (eye-room survival in 77.2% of 100,000 NG+ seeds, the placement retry
+rule, the constant-draw repeat signature, the core criterion for hidden states) and one outright
+retraction, "everything related to HS was made up"; nothing readable appeared and nothing was measured.
+
+| Idea | Hypothesis (Tier 1) | Prediction for the published structure | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2231-1 | The community's two swap-count results are computed on different statistics of the same corpus, so only one can be binding. | Running Lymm's gap-distance reproduction and the export's hit-event table on the published glyphs cannot both favour the same k: k=1 should pass the zero-hit-event count (P≈0.10) and fail the gap distribution, k=3–4 the reverse. | 3 h | unrun |
+| I2231-2 | A swap-then-draw deck with any constant draw produces ciphertext coincidences only at gaps above 83. | The published coincidences appear at several gaps at the same relative positions inside isomorphs, so every constant-draw swap/rotate family is out; a set confined to gaps >83 would revive them. | 2 h | unrun |
+| I2231-3 | Aligned opening anchors cancel algebraically when the ciphertext is identical, so passing them is not evidence. | At least 10% of random bases satisfy the whole opening tree (the export measured 13.5% at 266/266); under 1% would mean our alignment carries information theirs did not. | 1 h | unrun |
+| I2231-4 | The shifted-anchor claim system carries no key information at the depths the corpus offers. | No copy-pair anchor is shallower than i+j≈63, so every claim sits at the free-permutation floor and cannot seed a search. | 2 h | unrun |
+| I2231-5 | Our H-cardinality and fixed-point obstructions assume the hidden subgroup is a semidirect factor. | For an A4-type non-factorizable hidden state the obstructions vanish (feasible H cardinality >0) while perfect isomorphs persist. | 3 h | unrun |
+| I2231-6 | Observed chaining conflicts are generic among non-commutative candidates and cannot select a group. | The corpus's triplet-conflict rate falls inside the 74–98.8% band computed for the 83-relevant groups, so conflict counts carry about zero bits. | 1 h | unrun |
+| I2231-7 | Ciderhelm's "each message includes or lacks a critical letter" is a substitution-invariant property of the reading. | The property is testable and should hold for some but not all nine messages (the dimensions message reported as having J and lacking R); holding for all nine would suggest the reading was fitted to the claim. | 1 h | unrun |
+| I2231-8 | The eye room's per-seed presence is a deletion mechanism, not a parity gate. | A 77.17% survival rate over 100,000 NG+ seeds cannot come from an even-iteration rule; a per-seed biome-deletion model should reproduce the rate and the observed 11/12. | 1 h | unrun |
+| I2231-9 | Perfect isomorphs at lengths 24 and 26 are rare under imperfectly-isomorphic mechanisms. | Gear-cipher-style draws should give perfect isomorphs at those lengths in well under 1% of cases, so a near-class model must special-case them. | 2 h | unrun |
+| I2231-10 | A hidden state is only distinguishable when its core in the state group is trivial; groups of order 83·k admit few such subgroups. | Every surviving near-class model has a core-free H, and among multiples of 83 the only non-simple options are D166 (C2), C41:C83 (C41) and AGL(1,83) (C82), so any other proposed hidden subgroup reduces to a smaller group and can be struck before searching. | 2 h | unrun |
+<!-- End folded step2231 -->

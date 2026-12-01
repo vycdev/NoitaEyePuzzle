@@ -52,3 +52,19 @@ Corrections kept on purpose in this session:
    readings actually taken with `date -u` are listed now.
 3. The Aalto lecture's locator is not new: GATHER_2182 had already listed it as an unread talk. The credit here is the
    body reading, and the note says so.
+
+## Third session (continuation 2), 2026-12-01
+
+| UTC | Stage | What was read |
+| --- | --- | --- |
+| 21:51:23 | start | `date -u`; note and receipts of the first two sessions read; `git log -3` and `git status` clean at 4dd3b009d |
+| 21:52 | 0 | pending rows: folded step2230 and step2231 into IDEAS, left step2233; shortlist addendum updated |
+| 21:55:48 | 1 | archived 2019 AMA read in full; one new maker statement (modding off to keep secrets secret) |
+| 21:56:34 | 3 | makers' release-notes page (55 dated entries) and GOG Database builds table (59 builds) |
+| 21:58:19 | 3 | GOG changelog sizes; 1.0 build 20201015-1909 dated 2020-10-15 |
+| 22:00 | 1/4 | Gamereactor 2017-07-24; IGN/GameSpot/Escapist/VICE/Ars searches; museum video metadata |
+| 22:04 | end of reading | GDC video page and the 2026 documentary; last new body read |
+| 22:05 → | writing | note, ROUTES/QUOTES, checks, commit; scratch `generated/c3/` deleted |
+
+Reading in this session: about 13 minutes (21:51–22:04), across 7 sources and 10 retrieval routes. Clock readings were
+taken with `date -u` at the times listed; no body was re-read to fill the clock.
