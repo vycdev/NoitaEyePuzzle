@@ -26,3 +26,4 @@ Start 2026-11-30 23:56:03 UTC; 180-minute wall deadline 2026-12-01 02:56:03 UTC.
 - 00:19:00–00:19:18: inspected Puzzled Pint’s *Tears of a Clown* puzzle sheet and official solution p. 2; the solution PDF was already credited in step 2191. Downloads and rendering excluded.
 - 00:20:10–00:20:31: inspected *Pick up the Pieces* pp. 1–2 and official solution p. 6. The solution PDF is previously credited; download and rendering excluded.
 - 00:22:30–00:22:51: MIT 2020 *Checkerboard* puzzle page and official solution, including supplied board clues and the two external name-list conventions. Navigation and download excluded.
+- 00:23:59–00:24:12: Bellovin 2009 pp. 13–15 on the reproduced Bloomer double-index instruction and its matching-copy requirement.
