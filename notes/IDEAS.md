@@ -1,3 +1,55 @@
+<!-- Folded notes/pending/step2220_IDEAS_ROWS.md (file removed) -->
+<!-- Step 2220 rows, lane 3, 2026-12-01. Gathering only: no test was run. -->
+
+# Step 2220 — the non-English record, and the German ADFGX date
+
+Every non-English Noita wiki edition, the Finnish, German, Russian and Chinese encyclopedia articles, a
+German cryptography blog with its comments, and the language-specific video and forum routes were read.
+Almost all non-English coverage of the Eyes is a late translation by a single editor: the Chinese edition
+was created 2022-04-09, the Russian 2026-02-20, the Korean 2026-05-13 and the Japanese 2026-10-09, with no
+talk pages and no original observations. The one exception is German: a reader proposed ADFGX on 2021-08-09,
+nineteen months before the earliest English ADFGX carrier, and the same blog restated the community's clue
+list sixteen days before wiki.gg published its eight conditions. No Finnish-language carrier of any Eye
+claim was found.
+
+Five-sentence summary: I read the Eye material that exists outside English, in the wikis, encyclopedias, a German cryptography blog and national forums. Nearly all of it is a late translation made by one editor, not an independent sighting or idea. The exception is German, where a reader suggested the ADFGX cipher in August 2021, well before any English speaker proposed the same family, and the same blog listed the community's clues about two weeks before the English wiki did. Finnish players, in the game's own country, turn out to have left no Finnish-language discussion of the Eyes at all. No readable Eye text appeared, and the next useful step is to treat the 2021 German posts as the earliest dated carrier of the community's property list.
+
+| # | Hypothesis | Result | One numerical line |
+| --- | --- | --- | --- |
+| 1 | Non-English wiki pages are translations created late, not independent reports. | **NOTHING** for new content: 4 editions, all translations, dated 2022-04-09, 2026-02-20, 2026-05-13 and 2026-10-09; 0 talk pages. | 4 editions, 0 independent |
+| 2 | A non-English community proposed a cipher family first. | **UNCLEAR to a useful date**: The_Piper proposes ADFGX in German on 2021-08-09, rejected on parity within three days; no English ADFGX carrier before 2023-03-06. | 1 proposal, 19-month lead |
+| 3 | The community's property list circulated before the wiki wrote it down. | **UNCLEAR**: the German restatement of 2022-12-20 matches the wiki.gg eight conditions of 2023-01-05, so the underlying document is older; its own date is unlocated. | 16 days |
+| 4 | Finnish players discussed the Eyes in Finnish. | **NOTHING**: no Finnish-language carrier; the *silmä* hits are English threads using Finnish item names. | 0 Finnish sources |
+| 5 | Chinese coverage is more than a translation. | **NOTHING** for new content: only the terminology note 眼睛密文 vs 眼睛信息 is new; the Tencent routing is already S2165-16. | 1 naming fact |
+
+<!-- End folded notes/pending/step2220_IDEAS_ROWS.md -->
+
+<!-- Folded notes/pending/step2219_IDEAS_ROWS.md (file removed) -->
+<!-- Step 2219 rows, lane 3, 2026-12-01. Gathering only: no test was run, nothing was fitted or rendered. -->
+
+# Step 2219 — dating the eye tools' representations, read orders and defaults, 2021–2024
+
+The tool side of the 2021–2024 community record was dated from release bodies, issue threads, READMEs at
+more than one revision and commit prose for thirty-odd public repositories, plus the full wikitext of all
+sixty eye-wiki revisions. The earliest dated change is a base-5/base-10 trigram generator of 22 April 2021
+and the latest is the Lumikki tool upload of 8 December 2024; the readable hand-over points are an ASCII+32
+display on 15 October 2021, a hex-to-base-7 engine rule published on the Fandom wiki on 20 May 2023, six
+permutable read modes defaulting to `acb` from 15 June 2023, and switchable ASCII 32/33 plus BASE64 from
+19 February 2024. No readable Eye text appeared and nothing was decoded or fitted; repositories carrying no
+prose at all are named in the report.
+
+Five-sentence summary: I dated every public eye tool of the last four years by reading its release text, its threads and its old READMEs rather than its code. The ideas arrived in a fixed order: base-5 and base-10 values in April 2021, an ASCII display that October, the hex-to-base-7 rule on the open wiki in May 2023, and six switchable read orders that June. The wiki's own numbering moved from one to eighty-three over to zero to eighty-two on the same day it adopted the ASCII shift, and it linked just three code tools, each within hours of that repository appearing. A widely repeated figure of eighty-six thousand read orders turns out to describe an index page, while the published script enumerates four thousand three hundred and twenty. No readable Eye text appeared, and the next useful step is to check any dated claim of a particular reading against the menu that existed on that date.
+
+| ID | Type | Row |
+| --- | --- | --- |
+| I2219-1 | Idea; not tested, 1–2 h | Documents-led test: collect dated 2021–early-2023 images of legible ASCII Eye text and check whether their line breaks and glyph spacing match a spreadsheet page layout rather than a tool's grid. [Report](gather/GATHER_2219.md#ideas) |
+| I2219-2 | Idea; not tested, 1 h | Order-menu typing test: for every 2021–2022 claim of a particular read order, check whether it is expressible in that year's dated menu (four provider families in 2021; six intra-trigram permutations from June 2023; per-pane modes from January 2024). |
+| I2219-3 | Idea; not tested, 2 h | Range fingerprint: a rival order is reported to give 0–84 with doubles rather than 0–82; count distinct values in each published catalogue and list the order each implies. |
+| I2219-4 | Idea; not tested, 1 h | Gap-figure audit: the 2024 gap tool's minimum difference is 1 and only the 2026 fork allows 0, so any 2024–2025 figure claimed to show adjacent equal values should be re-derived. |
+| I2219-5 | Idea; not tested, 1.5 h | Two-wiki ambiguity test: from 20 May 2023 the Fandom copy publishes engine-side hex/base-7 values (0–5, 5 = end of line) while wiki.gg publishes reading-side base-5 values (0–82) with ASCII+32; assign the carrier for each quotation that says only "the wiki". |
+
+<!-- End folded notes/pending/step2219_IDEAS_ROWS.md -->
+
 <!-- Step 2218 rows, lane 1, 2026-12-01 -->
 
 # Step 2218 — every photographed sheet of the donated notes
@@ -22,7 +74,7 @@ No readable Eye text appeared and nothing was tested; the next useful step is to
 
 | Step / tier | Hypothesis or approach | Future check | Result |
 | --- | --- | --- | --- |
-| 2218 / 1 | Open every image in the visitor album and count the paper bodies it shows. | None; inventory only. | **COMPLETED READING RUN.** 12 sources, 55 information rows, 3 ideas. 175 images seen, 77 at camera resolution; 46 images carry paper from 14 bodies; 52 object appearances. [Report](gather/GATHER_2218.md). |
+| 2218 / 1 | Open every image in the visitor album and count the paper bodies it shows. | None; inventory only. | **COMPLETED READING RUN.** 17 sources, 67 information rows, 5 ideas. 175 images seen, 77 at camera resolution; 46 images carry paper from 14 bodies; 52 object appearances. [Report](gather/GATHER_2218.md). |
 | 2218 / 1 | Transcribe each body from the sharpest public image, twice and at two zooms. | None. | Twelve of fourteen bodies transcribed; altar-spread base lettering below legibility at any public resolution. Four doubtful words listed per sheet. |
 | 2218 / 1 | Keyword pass for salakieli, jemma, kuvakirjoitus, silmä, eye and cipher vocabulary. | None; negative is the result. | `salakieli` 2 sheet lines + the game's save-file term; `jemmat` 1; `kuvakirjoitus` 1 (and 0 wiki hits); `silmä` 0; `eye` 1 (the 2019 email address); `encrypted` 2 sheet lines. |
 
@@ -36,6 +88,33 @@ No readable Eye text appeared and nothing was tested; the next useful step is to
 | I2218-1 | Idea; not tested | Two-coinage split: classify each Finnish compound on the sheet as a shipped term, ordinary Finnish, or the writer's coinage. About 1 h. |
 | I2218-2 | Idea; not tested | Survey-contamination check on the three secret-bearing timeline entries. About 2 h. |
 | I2218-3 | Idea; not tested | Icon-vocabulary census for the eye pictogram in the 2012–2014 builds and in Noita. About 2 h. |
+| I2218-4 | Idea; not tested | Headword check: tabulate the first written element of each of the fourteen bodies; the rear framed sheet is headed `Query`, the LORE sheet `LORE`, the NIILO sheet `NIILO #1`. About 1 h. |
+| I2218-5 | Idea; not tested | Category reconciliation: map the fourteen photographed bodies onto the paper's 81 loose pages / 146 sketchbook pages / used envelopes and name the unphotographed category. About 1.5 h. |
+
+<!-- Folded notes/pending/step2217_IDEAS_ROWS.md (file removed) -->
+<!-- Step 2217 rows, lane 2, 2026-12-01. Gathering only: no test was run. -->
+
+# Step 2217 — armchair treasure hunts: maker, check and verdict
+
+Thirty public sources on picture-and-verse treasure hunts were read — *Masquerade* (1979), *The Secret*
+(1982), Forrest Fenn's poem and the *Golden Owl* (1993). In all four the maker supplies a paired
+picture-and-verse apparatus, a mechanical reading rule, redundant confirmers and an on-site feature that
+certifies arrival, while the receipt for a solve is a physical token rather than a text; solved hunts end
+with a maker-published answer sheet, and where the maker published nothing the community can only grade a
+claim by its own checklist, so a find and a solve stay permanently different things. No readable Eye text
+appeared and nothing was measured against the Eyes; the five proposals below are deferred.
+
+Five-sentence summary: I read the four best-documented picture-and-verse treasure hunts to see what a maker normally gives a solver. In every one the maker pairs a picture with a verse, supplies a mechanical reading rule and repeats the answer in a second, independent way, so a false reading breaks somewhere. The end of a hunt is a thing in the ground, and the receipt for a solve is a physical token rather than a sentence, which is why a find can happen without anyone being able to explain the clues. Fenn confirmed his finder had the treasure but never confirmed the solution, and elsewhere communities had to replace a missing answer sheet with their own checklist. No readable Eye text appeared, and the next useful step is to restate the decoding target as a short label plus a fixed confirmation point rather than as prose.
+
+| ID | Status | Source and conclusion |
+| --- | --- | --- |
+| I2217-1 | Idea; not tested, 2–3 h | Pairing before reading: test whether the nine Eye messages pair under a rule decidable from the first 24 glyphs alone, with exactly one message the odd one out. [Report](gather/GATHER_2217.md#ideas) |
+| I2217-2 | Idea; not tested, 2–3 h | Confirmer redundancy as a filter: require any candidate rule to reproduce the same output from two structurally independent routes (the 18 relabelled windows and the 246 aligned pairs). |
+| I2217-3 | Idea; not tested, 2 h | The answer may be a token, not a sentence: re-score existing partials under a one-to-three-word decode target with a fixed confirmation position. |
+| I2217-4 | Idea; not tested, 3 h, reading only | A claim checklist for Eye solutions, built from the Golden Owl community's twelve objectively checkable items, screened against the public candidate claims already collected. |
+| I2217-5 | Idea; not tested, 3–4 h, partly blocked | Sealed-answer asymmetry: if the Eyes were authored with a written answer, one maker-side artefact should match a candidate decode exactly; inventory work blocked on this Mac for game-file access. |
+
+<!-- End folded notes/pending/step2217_IDEAS_ROWS.md -->
 
 <!-- Step 2216 rows, lane 1, 2026-12-01 -->
 

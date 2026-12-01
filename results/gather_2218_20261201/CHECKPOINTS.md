@@ -22,3 +22,20 @@ under the task's 120-minute floor and the note says so plainly; the material was
 skimmed (all 175 images opened, 77 at camera resolution, all labels and boards read), the donation's other
 ~210 pages are not photographed anywhere public, and the lane-1 continuations that could have filled the
 time are excluded by the task. No sleep gap; the 3-hour cap was not approached.
+
+Second-sitting span: 17:20-17:40, about 20 minutes of clock, of which about 11 were new-source reading.
+Whole-step span 15:52-17:40, 108 minutes of clock; first image 15:55 to last source 17:34 is 99 minutes.
+
+## Second sitting (same day)
+
+| Stage | Time | What happened |
+| --- | --- | --- |
+| 0 fold pending rows | 17:20 | `notes/pending/` had the step2217 and step2219 rows, published after this step began; folded into `notes/IDEAS.md`, files deleted. The shortlist already carried I2216-2/I2216-3 and a step-2218 review line. |
+| 1 blog route | 17:21 | sitemap read: one Noita post in the whole blog |
+| 1 paper route | 17:22 | ToDiGRA landing page: one galley, no supplementary material; PDF refetched, eight rasters inventoried, all viewed |
+| 1 press route | 17:26 | archived press-release image fetched: Noita key art |
+| 1 wiki route | 17:27 | page image manifest: four files, all already credited; three wiki searches |
+| 3 background sheet | 17:29 | figure 3 right edge re-cropped at 4-6x with brightness lift: `Query` and `? (RADI...` confirmed |
+| 4 touring and photo-sharing routes | 17:30 | Kouvola/Myyrmaki searches, Flickr, Instagram: nothing new; Instagram login-walled |
+| 4 2023 paper and 2022 report | 17:31-17:33 | 2023 paper's ten embedded figures viewed and text extracted; 2022 annual report fetched (19.8 MB), Noita touring paragraph read |
+| write-up, receipts, checks, commit | 17:33-17:50 | note additions, QUOTES, ROUTES, this receipt, artifact check, map build, tests |
