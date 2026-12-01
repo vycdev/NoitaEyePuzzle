@@ -8,7 +8,7 @@ No Eye text appeared; this reading checkpoint has not met the requested 120 minu
 
 ## Sources
 
-One source is one distinct body actually read. Dates below are UTC. Eleven bodies; this is a partial count.
+One source is one distinct body actually read. Dates below are UTC. Thirteen newly credited bodies; this is a partial count.
 
 | ID | Source and passage read | Coverage |
 | --- | --- | --- |
@@ -19,10 +19,12 @@ One source is one distinct body actually read. Dates below are UTC. Eleven bodie
 | S2203-5 | [New Zealand parliamentary correspondence on Lisbon](https://paperspast.natlib.govt.nz/parliamentary/AJHR1908-I.2.4.2.9/3), F-8 pp. 36–37, items 80–84 | British and New Zealand statements and a reported conference telegram; not the final treaty. |
 | S2203-6 | [Madrid Telegraph Regulations, 1932](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/4.5.43.en.101.pdf#page=18), Arts. 8–10, English pp. 12–13 | Text of regulations. |
 | S2203-7 | [Steven M. Bellovin, *A Look at Telegraph Codes*](https://www.cs.columbia.edu/~CS4HS/talks/codebooks.pdf), preliminary version 2009, §3 and Fig. 7 | Secondary study using examples supplied by J. Reeds; its Bentley reference is the 1909 London new edition, not the 1918 American copy. |
-| S2203-8 | [Everybody’s Pocket Code](https://people.duke.edu/~ng46/collections/everybodys-pocket-1911.pdf), 1911, instructions pp. viii–ix and specimen no. 2 pp. xix–xx | Instruction and printed worked table. |
+| S2203-8 | [Everybody’s Pocket Code](https://people.duke.edu/~ng46/collections/everybodys-pocket-1911.pdf), 1911, instructions pp. viii–ix, regulations extract scan p. 17 and specimen no. 2 pp. xix–xx | Instruction and printed worked table. |
 | S2203-9 | [Clauson-Thue, ABC Universal Commercial Electric Telegraphic Code, fifth edition (1901)](https://archive.org/details/abcuniversalcom00clau), preface pp. v–vii, example p. vii and sample table p. 443 | OCR and printed table scan. A different edition from S2203-3. |
 | S2203-10 | [William F. Friedman, *The History of the Use of Codes and Code Language*](https://www1.cs.columbia.edu/~smb/doc/RadioTelegraph_Conference_of_Washington_1927.pdf), American report to the 1927 Washington conference, pp. 20, 40–43 and 61–62 | Historical report and advocacy about pronounceability and safe vocabulary; not itself an enacted regulation. |
 | S2203-11 | [*Journal télégraphique*, October 1913](https://www.itu.int/bibar/ITUJournal/DocLibrary/ITU011-1913-10-fr.pdf), pp. 240–241, report on the commission examining codes submitted before 1910 | French primary report and models of certificates. |
+| S2203-12 | [Ana Roeszler, *Tears of a Clown*](https://puzzledpint.org/files/8215/9456/9819/01_July2020_MainSet_2.pdf), 2020, puzzle sheet | Inspected with [official solution](https://puzzledpint.org/archive-files/7515/9484/8886/04_July2020_Solutions.pdf), p. 2; solution PDF is already S2191-10 and is not counted again. |
+| S2203-13 | [Jennifer Dumont, *Pick up the Pieces*](https://puzzledpint.org/files/4915/9457/1380/02_July2020_Meta.pdf), 2020, puzzle pp. 1–2 and [official solution](https://puzzledpint.org/archive-files/7515/9484/8886/04_July2020_Solutions.pdf) p. 6 | Printed pieces and visual solution; solution PDF already credited as S2191-10. |
 
 ## Information
 
@@ -52,10 +54,15 @@ All read 2026-11-30 or 2026-12-01 UTC as specified in the receipt. Excerpts are 
 | F2203-20 | S2203-1, hints pp. iv, 2026-12-01: “read next half-cypher from the Cypher Book” | Bentley suggests assigning a private supplement phrase to announce that the following half-word is a figure from a separate cypher book. This proposed numeric mode requires the recipient to share the private assignment and the second book; it is not recoverable from the second half alone. |
 | F2203-21 | S2203-1, hints pp. iv, vi, 2026-12-01: “only eight letters” | For mixing another numbered code, Bentley describes eight-letter number cyphers distinguished by length from five- or ten-letter phrase forms. He also suggests a private-code arrangement in which whole-word entries have seven or eight letters, or a special Q prefix, and says Q is omitted from the phrase half-words. The distinction is a convention of the proposed combined system, not a universal telegraph rule. |
 | F2203-22 | S2203-10, pp. 40–43, 2026-12-01: “any word could be used” | Friedman contrasts one shared five-letter inventory, whose entries may occupy either half of a charged word, with root-and-terminal vocabularies in which the first and final positions use separate inventories. He also argues that fixed length and spelling separation aided error recognition; the broad historical claims are his retrospective judgment. |
+| F2203-23 | S2203-8, regulations extract, scan p. 17, 2026-12-01: “a certificate of assurance is applied for” | The book reproduces a ten-character code-language rule with the later voluntary-submission provision and says certification has been sought, not obtained. Its printed extract is evidence of what the compiler told users; it is not itself proof of final approval. |
+| F2203-24 | S2203-12 and [S2191-10](GATHER_2191.md), solution p. 2, 2026-12-01: “split the scores” | The puzzle supplies eight ordered slots, eight named settings, ten relational clues and a grid; its solution orders the skits and indexes their names by score digits. The clue sheet supplies the roles and intended order; the solution is not evidence that an unlabelled glyph sequence has the same structure. |
+| F2203-25 | S2203-13 pp. 1–2 and S2191-10 p. 6, 2026-12-01: “use your final instructions” | The puzzle provides cutout shapes and requires four prior answers to construct an intermediate instruction; the solution shows a positioned reference for the separate printed pint glyphs. The key and reading order are supplied through a multi-stage puzzle, not inferred from the glyph stream alone. |
 
 ## Ideas
 
-No new Tier 1 idea is proposed at this partial checkpoint. No comparison, experiment or Eye-input work was done.
+| ID | Origin | Prediction, deferred comparison and cost |
+| --- | --- | --- |
+| — | No new Tier 1 idea at this partial checkpoint. | No comparison, experiment or Eye-input work was done. |
 
 ## Already covered
 

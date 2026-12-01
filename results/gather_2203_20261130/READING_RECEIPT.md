@@ -22,3 +22,6 @@ Start 2026-11-30 23:56:03 UTC; 180-minute wall deadline 2026-12-01 02:56:03 UTC.
 - 00:12:20–00:12:45: 1913 Journal télégraphique, commission report pp. 240–241 on certificate scope, difficult pronunciation and accidental irregularities. Search excluded.
 - 00:14:11–00:14:20: 1918 Bentley hints pp. iv and vi, including private numeric-mode and mixed-code indicators.
 - 00:16:44–00:16:58: Friedman 1928, pp. 40–43 on fixed half-word inventories versus root-and-terminal roles and competing pronunciation constraints.
+- 00:17:53–00:18:03: 1911 Pocket Code regulations extract (PDF p. 17) and contents, distinguishing a certificate application from a certificate.
+- 00:19:00–00:19:18: inspected Puzzled Pint’s *Tears of a Clown* puzzle sheet and official solution p. 2; the solution PDF was already credited in step 2191. Downloads and rendering excluded.
+- 00:20:10–00:20:31: inspected *Pick up the Pieces* pp. 1–2 and official solution p. 6. The solution PDF is previously credited; download and rendering excluded.
