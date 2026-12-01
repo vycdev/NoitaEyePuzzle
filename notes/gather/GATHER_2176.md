@@ -1,7 +1,7 @@
 # Gathering 2176 · Encrypted leaderboard documentary trail
 
 This is an incomplete reading checkpoint, not the requested two-hour pass.
-The handwritten leaderboard proposal remains undated and unattributed.
+The handwritten leaderboard proposal remains undated and unattributed. **Later evidence:** [step 2204](GATHER_2204.md#information) found a photograph of the museum label assigning the sheet to 2019 and naming its donor; it does not identify the writer. A separate label describes a hidden credits scoreboard, without establishing that it is the sheet’s encrypted-leaderboard idea.
 Previously recorded evidence describes an archive greeting for decryptors, but does not connect it to the sheet.
 The curators describe several kinds of evidence used for the exhibition without identifying this sheet's history.
 No readable Eye text appeared.
