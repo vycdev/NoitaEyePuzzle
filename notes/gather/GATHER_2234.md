@@ -92,6 +92,17 @@ open copy (no exact DOI identified, first sitting). The clock is continuous in
 [the reading log](../../results/gather_2234_20261201/READING_LOG.md); the measurement is stated
 honestly there, including the shortfall against the 120-minute floor.
 
+Sixth sitting, 2026-12-01 23:13 UTC onward (the fifth ended at its commit at 23:11 UTC; a new
+session resumed only to finish the step). `date -u` read **23:12:24** and **23:13:19**, and the
+task's 110-minute wall marker measured from the 21:24:56 start is **23:14:56**, so no new body was
+opened in this sitting and nothing already listed was re-read. The work was the closing check
+instead: the three tables hold 49, 45 and 14 rows, matching their highest identifiers (S2234-49,
+F2234-45, I2234-14), the counting section and the fourteen rows in the pending-rows file. The
+step's measured *source reading* is about 100–105 minutes against the task's 120-minute floor, and
+the shortfall is stated here and in the reading log rather than padded with re-reads. Nothing was
+run, nothing was measured on the published glyphs, no fit or render occurred, and no readable text
+appeared at any point in the step.
+
 Five-line summary. I read forty-nine sources on what a short categorical sample can establish:
 the NIST randomness suite and its own stated minima, Cochran's expected-count rule and its 20% type-I
 tolerance plus Minitab's 10,000-test simulation of that rule, the 1954 rule's own wording and

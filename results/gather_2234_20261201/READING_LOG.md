@@ -496,3 +496,24 @@ calculator pages, and the binary rule of thumb that the normal approximation nee
 10). No published power curve for the k-category test was found, which supports the note's statement
 that the runs-test power treatment it has (F2234-31, n = 100 and 6,724) is binary and therefore an
 analogue only. Recorded as a negative for that route, not as an exclusion.
+
+## Sixth sitting, 2026-12-01 23:13 UTC (continuation 5)
+
+Clock: `date -u` read **23:12:24** at session start and **23:13:19** after the 2230 state check
+(`git status --short` empty, `git log -3` read: ae522c374, de38b2a5b, 8cf4f95d0). No 2230 file was
+read, edited, staged or committed. Fetches: none. The task's 110-minute wall marker from the
+21:24:56 start is **23:14:56**, so this sitting is a close-out, not a reading sitting; nothing was
+re-read and no body was opened merely to fill the clock.
+
+Closing verification (no eye data, no statistic): the note's source, information and idea tables
+hold **49 / 45 / 14** rows, equal to their highest identifiers (S2234-49, F2234-45, I2234-14) and to
+the counting section; `notes/pending/step2234_IDEAS_ROWS.md` carries all fourteen idea rows plus the
+two-sentence summary. `python scripts/check_artifact_budget.py` was run on the staged changes (see
+the commit). No large scratch remained under `generated/` — the sittings deleted their bodies after
+the quote check, and this sitting had none to delete.
+
+Clock, whole step: start 21:24:56 UTC 2026-12-01; first sitting to 22:22:14; second 22:22:38–22:38;
+third 22:39–22:53; fourth 22:53:58–23:00; fifth 23:00:31–23:11; sixth 23:12:24–23:14 (close-out).
+Measured source reading for the whole step is about 100–105 minutes against the 120-minute floor; the
+gap is a stated shortfall, and the six sittings together are 49 sources, 45 information items and 14
+unrun ideas, with no readable text and no measurement of the published glyphs.
