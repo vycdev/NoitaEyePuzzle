@@ -281,3 +281,136 @@ Two statements read with their printed answers:
 > and in pointing at it you delete it." (S2223-28)
 
 > "An aha reached by an unfair leap is no aha at all; it is a guess that happened to land." (S2223-28)
+
+## Second session: deduction puzzles, cipher puzzles, modern talk
+
+**S2223-35 — Browne, "Uniqueness in Logic Puzzles", *Game & Puzzle Design* 1(1), 2015, §4.**
+> "It guarantees that challenges can be solved by deduction alone, without guesswork or ambiguity, and
+> means that the setter and solver are both playing from the same rule set without the need to make
+> assumptions about implied or hidden rules. Further, uniqueness makes challenges self-checking; if the
+> player has deduced a solution, then it must be the correct one."
+
+> "A serious problem with deduction by relative uniqueness is that it does not work unless the solver also
+> knows that this rule is in force, but uniqueness is generally assumed for such puzzles rather than
+> explicitly stated." (S2223-35, §3)
+
+> "To derive the same solution as the setter, the solver would have to follow the same sequence of
+> decisions in the exact same order, but there is no way to enforce this in practice." (S2223-35, §3.1)
+
+> "Puzzle creators, not only solvers, mustn't defy rules, either." (Higashida, quoted at S2223-35, §3)
+
+**S2223-36 — Snyder, "Slitherlink Rules and Info", 25 Feb 2013, design rules for contributors.**
+> "A Grandmaster Slitherlink will have a unique solution that can be reached by logic alone."
+
+**S2223-37 — Nikoli, English puzzle page, accessed 2026-12-01.**
+> "Our carefully reviewed puzzles will not cause solvers unnecessary stress. They don't require high levels
+> of knowledge or any complicated hypothesis."
+
+> "The expert may think they have figured out a trick the puzzle creator has hidden in the puzzle, but then
+> walk straight into a trap."
+
+**S2223-38 — National Puzzlers' League, "Cryptograms".**
+> "Cryptograms in The Enigma must conform to certain rules, designed to ensure that they are fair to the
+> solver: Each crypt must contain from 75 to 90 letters in all. … You may have no more than six singletons
+> in a crypt. … A good general guideline is that at least 18 different letters must be used."
+
+> "Each cryptogram must have a brief, appropriate title, providing some indication of the crypt's subject or
+> theme, but not so directly as to give away the answer."
+
+> "the ciphertext should not itself be a clue—in other words, the puzzle should be just as hard or easy with
+> ciphertext ABCCDBE."
+
+> "The more obscure the message, the more important it is to play fair with the solver."
+
+**S2223-39 — Lewis & Leban, "How to Solve Cryptograms", Puzzazz.**
+> "Of course, puzzle constructors love to add tricks, so you might find rules violated from time to time,
+> but you should never find them violated accidentally."
+
+**S2223-40 — Bycer, "A Study Into Puzzle Design", 30 Aug 2018.**
+> "Great puzzle design is about an unspoken contract between the designer and the player—with the
+> assumption that the player is given all the information they need to solve it, and it's just a matter of
+> parsing it out."
+
+> "What is my Goal? … What's stopping me? … What do I have to Work With?"
+
+**S2223-41 — *The GCHQ Puzzle Book* (2016), publisher sample, Introduction p. xvii.**
+> "This needed to be something which would appeal to as many people as possible, but which ideally would
+> not be completely solvable by anyone."
+
+> "No one completely solved the puzzle, although six people got very close – and three of these were chosen
+> to win prizes based on the quality of their reasoning."
+
+> "some hidden, and some with more than one answer." (p. xvii)
+
+> "These are all presented as general hints, not specific to any particular question. Hence by looking at
+> the Hints, you aren't cheating – so you can still give yourself full credit when you solve the puzzle you
+> were stuck on." (p. xxi)
+
+> "Both these questions and the later ones will become easier once you are attuned to the mindset of the
+> setters – there are several repeated themes and styles which occur throughout." (p. xxi)
+
+**S2223-42 — *The GCHQ Puzzle Book II* (2018), publisher sample, Introduction to the Puzzles.**
+> "we have designed a way in which you can get help without cheating – by using the Hints section"
+
+**S2223-43 — Hufkens & Browne, IEEE COG 2019.**
+> "We define a puzzle as a problem with defined steps for achieving one or more defined solutions, such
+> that the challenge contains all information needed to achieve its own solution."
+
+**S2223-44 — Weyer, "Constructing Crosswords: Grid".**
+> "Fully-crossed: e.g., each (checked) letter appears in both an Across and Down clue."
+
+> "Optional: unmatched (odd-length) theme or reveal entry centered in middle row; usually reveal appears
+> last."
+
+**S2223-45 — Grant, GDC 2025 slides, *Islands of Insight* postmortem.**
+> "If the player is on the right track (no mistakes), we highlight the location of the earliest step not yet
+> filled in by the player … If mistakes were made, we highlight the earliest mistake."
+
+> "Requires the puzzle to have a logical solution path … A 'check my work so far' would have been better
+> for many."
+
+> "Underclued grids … Inspired by 'one cell sudoku' … Turned out to be a fan-favourite feature."
+
+> "Design the puzzle's logical steps in the same order that the solver will experience them."
+
+**S2223-46 — Allan, "Designing Video Game Puzzles", 1 May 2017.**
+> "This technique can lead to rewarding puzzles because the solution is cunning but fair."
+
+**S2223-47 — Forbeck, Wired, 6 Feb 2013, quoting Selinker.**
+> "Using it like a guide to mark where you are in the maze as you flip around, it will both help you and
+> confound you."
+
+**S2223-48 — Nicholson, "Ask Why", Meaningful Play 2016, pp. 13–14.**
+> "However, these traps should not take up too much of the players' time; otherwise, a player who spent a
+> long time on a trap or a red herring can come away from the escape room truly disheartened."
+
+> "Too much effort, and the puzzle is busywork. Too much inspiration, and the puzzle is a guessing game.
+> Right in the middle, and the puzzle is worth my time" (Selinker & Snyder 2013, p. 7, quoted).
+
+> "The problem with a-ha moments is that they create a frustrating situation for someone who can't come up
+> with the a-ha. They are also very difficult to playtest."
+
+**S2223-49 — Elumir, "13 Rules for Escape Room Puzzle Design", 15 Aug 2018.**
+> "A Puzzle Should Have One Answer … The puzzle resolved to the jumble of letters: EFHLS. … The correct
+> answer was FLESH, which needed to be entered into a word lock in a previous room." (rule 3)
+
+> "When the players solve a puzzle, they should be confident they have the correct answer without entering
+> it into a device to validate the answer." (rule 4)
+
+> "Some puzzles get critiqued for being 'too much in the designer's mind'. You can minimize that by having
+> your correlations make sense. Or at least clue the correlation." (rule 6)
+
+> "It is important to be consistent in your puzzles so the player will learn to trust you. If you
+> constantly mislead them, they will not trust any puzzle you have in the room." (rule 11)
+
+**S2223-50 — Traynor, "Puzzle Level Idea Strategies", 14 Jul 2022.**
+> "Build a setup with some invariant, such as a geometrical invariant, a topological invariant, a
+> sequencing invariant, and build a puzzle around that."
+
+> "When you or a playtester finds an alternate solution to a puzzle, you may end up editing the puzzle to
+> disallow it, but also consider making a second puzzle where that alternate solution is actually forced!"
+
+**S2223-51 — Tatham, Puzzles developer documentation, "Writing a puzzle backend".**
+> "any set of parameters which would not permit generation of a sensible puzzle should be faulted"
+
+> "it turns out that it's impossible to generate a uniquely soluble puzzle with wrapping walls and width 2"

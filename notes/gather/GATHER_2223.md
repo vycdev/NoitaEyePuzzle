@@ -10,7 +10,7 @@ system change; no game, no login, no posting.
 first session ended at 71 minutes with the named places exhausted; the orchestrator's continuation then
 set the floor at 110 minutes from 18:03 and named what to read next, so the second session read only new
 bodies (the deduction-puzzle and cryptogram rule-sets, two public GCHQ book extracts, and a 2025
-designer's postmortem) and re-read nothing. Sixteen bodies were added, making fifty in total; the
+designer's postmortem) and re-read nothing. Seventeen bodies were added, making fifty-one in total; the
 original 120-minute floor of the task was not reached, and the 110 minutes is the continuation's own
 figure rather than a rounded-up claim. Checkpoints and exact times are in
 `results/gather_2223_20261201/CHECKPOINTS.md`; the five-line summary below leads with the answer.
@@ -19,7 +19,7 @@ Five-line summary.
 One. The answer is that this literature makes fairness a contract with three clauses — every element
 needed is present, one non-obvious step is signposted, and something confirms the reading before the
 answer is announced — and it licenses a trick only where the plain reading is *proved* to have no
-solution; fifty public bodies were read to establish that, across Dudeney's 1917 and 1919
+solution; fifty-one public bodies were read to establish that, across Dudeney's 1917 and 1919
 introductions and Gardner's 1967 edition, two Sam Loyd prefaces, two detective-genre rule-sets (1928,
 1929), Scott Kim's essay and slides, four puzzle-hunt writing guides, GCHQ's 2016 and 2018 book
 introductions and its 2021–2024 challenges, the deduction-puzzle rule-sets of Nikoli, a 2013 contributor
@@ -536,6 +536,7 @@ rendering and is therefore not counted).
 | S2223-48 | [Nicholson, "Ask Why: Creating a Better Player Experience through Environmental Storytelling and Consistency in Escape Room Design", 2016](https://scottnicholson.com/pubs/askwhy.pdf) — the sections on traps, obfuscation and a-ha moments | The escape-room literature's version of the same rule: traps are allowed but must be cheap, and the effort/inspiration balance is quoted from *Puzzlecraft*. |
 | S2223-49 | [Elumir, "13 Rules for Escape Room Puzzle Design", *The Codex*, 15 Aug 2018](https://thecodex.ca/13-rules-for-escape-room-puzzle-design) | A numbered practitioner code with the two rules that matter here: "A Puzzle Should Have One Answer" and "A Puzzle Should Have a Self Validating Answer", plus a worked failure case. |
 | S2223-50 | [Traynor, "Puzzle Level Idea Strategies", 14 Jul 2022](https://cwpat.me/misc/puzzle-level-idea-strategies) | A designer's rule for alternate solutions: rather than patch them away, make a second puzzle where the alternate is forced. |
+| S2223-51 | [Tatham, *Puzzles* developer documentation, "Writing a puzzle backend", accessed 2026-12-01](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/devel/backend.html) | A generator-level statement of the same rule: parameter sets that cannot yield a sensible puzzle are rejected, and some types carry an explicit "enforce a unique solution" option. |
 
 **R19 (dated 2015). Uniqueness is the device that makes a puzzle self-checking, and it is a rule the setter and solver share even when nobody writes it down.**
 Browne's note is the cleanest statement found of why a unique answer is a *fairness* device and not just a
@@ -872,6 +873,11 @@ each a testable form. This table is the answer in one place; nothing in it was r
 | F2223-118 | design rule | Elumir's rule 6: "Some puzzles get critiqued for being 'too much in the designer's mind'. You can minimize that by having your correlations make sense. Or at least clue the correlation"; his counter-example is a "do-random-action-on-object" puzzle (S2223-49). |
 | F2223-119 | design rule | Elumir's rule 11: "It is important to be consistent in your puzzles so the player will learn to trust you. If you constantly mislead them, they will not trust any puzzle you have in the room" (S2223-49). |
 | F2223-120 | design observation | The same rule praises *The Witness* for setting "up its rules and elegantly guid[ing] the player through the game using non-verbal communication only" (S2223-49, rule 11). |
+| F2223-121 | design rule | Traynor's strategy list includes "Build a setup with some invariant, such as a geometrical invariant, a topological invariant, a sequencing invariant, and build a puzzle around that" (S2223-50). |
+| F2223-122 | design rule | Nicholson's "Ask Why" paper (Meaningful Play 2016) argues for "consistency between their genre, setting, world, and challenges", embedding the puzzle in the world so that each clue "suggest[s] the next possible paths of exploration" (S2223-48). |
+| F2223-123 | generator rule | In Tatham's puzzle collection, generation parameters "which would not permit generation of a sensible puzzle should be faulted", and some puzzle types have a boolean option "controlling whether it enforces a unique solution" (S2223-51). |
+| F2223-124 | generator rule | The same documentation gives a case where uniqueness is *impossible* for a region of the parameter space — "it turns out that it's impossible to generate a uniquely soluble puzzle with wrapping walls and width 2" — so uniqueness is checked at generation and its impossibility is stated as a property of the parameters (S2223-51). |
+| F2223-125 | design rule | Nicholson on genre expectation: "While the designer can choose to break the expectation of what a game will contain, this should be done with care. … misrepresenting the genre to the players can lead to frustrating experiences" (S2223-48). |
 
 ## Ideas
 
