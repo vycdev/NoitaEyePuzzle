@@ -32,7 +32,11 @@ full resolution").
 | S2218-11 | Kultima, Ojanen and Nylund (2023), "Uncovering the (Hidden) Co-Creativity", DiGRA 2023, [PDF](https://dl.digra.org/index.php/dl/article/download/1938/1937), 13 pp.: figure list and captions checked for any further sheet photograph. |
 
 | S2218-12 | Noita Wiki, ["Endings"](https://noita.wiki.gg/wiki/Endings) (the five endings, The Work, the Amulet of Yendor) and ["Mountain Altar"](https://noita.wiki.gg/wiki/Mountain_Altar) (the Sky Altar), both read this pass; plus the wiki's search for `Sky Altar` (19 hits). |
-## Inventory: one row per distinct paper body
+| S2218-13 | Kultima, AaKoo's Game Lab, [site sitemap](https://aakoosgamelab.com/sitemap.xml), the WordPress.com-generated URL list of the whole blog (~60 entries, 2007-2025), read to check whether any post between 2020 and 2025 other than the already-read 2022-02-21 one carries Noita photographs. |
+| S2218-14 | ToDiGRA article landing page for the 2024 paper, [2186](https://todigra.org/index.php/todigra/article/view/2186), and the PDF refetched from ACRIS: galley count, file list and the PDF's own embedded-image inventory (object dictionaries and raster streams). Text re-read only for the figure captions. |
+| S2218-15 | City of Tampere press release of 31.8.2021, archived [2022-05-20 capture](https://web.archive.org/web/20220520082240/https://www.tampere.fi/tampereen-kaupunki/ajankohtaista/tiedotteet/2021/08/31082021_2.html), read as an **image** page this sitting: its one promotional image (`crop_nostokuva...stato`, 400x250 PNG) fetched and viewed. Text already [S2216-7](GATHER_2216.md#sources). |
+| S2218-16 | The wiki exhibition page's file manifest through the MediaWiki API (`prop=images`) and three wiki searches (`FMOG` 0 hits, `Long Journey` 5, `exhibition` 3), read to confirm the page's complete image set. |
+| S2218-17 | Tampereen historialliset museot, [*Toimintakertomus 2022*](https://www.vapriikki.fi/uploads/sites/81/2024/09/a0cf3bf5-toimintakertomus_2022.pdf), 26 pp. PDF, read for the Noita touring paragraph on printed p. 19 and the photographs on that spread; two of the report's largest photographs inspected. (The 2023 report was S2218-9; the 2021 report is still flipbook-only.) |## Inventory: one row per distinct paper body
 
 Index numbers are the album's own order, which is also the order in `results/gather_2218_20261201/INVENTORY.tsv`.
 
@@ -263,6 +267,8 @@ Coverage limit, stated once and applying to every row: **fourteen bodies are pub
 | I2218-2 | F2218-17 | **Survey contamination check.** The curators say timeline entries may be "inspired by your contribution to our survey from 2021". Test: for each timeline entry that mentions a secret (the 2019 hacker deadline, update #5's secret ending, the Reset update's new secrets), check whether the same content is announced in a dated maker channel (release notes, dev log) before the survey; an entry with no maker-side date is a candidate for community memory. | ~2 hours, dated maker channels only. |
 | F2218-48 | S2218-1, boards 2015–2021 read in this pass, mapped onto the LORE sheet's own lines: `ENCRYPTED vs. MODS` and `ENCRYPTED LEADERBOARDS (email us)` → the 11.10.2019 mod-support promise and the 2019 hacker message; `MUNA + LINTU` → `Lisätty uusia munia` in update #4 (11.10.2019) and the recorded opening's bird-and-egg sequence; `SALAKIELI` → the `*.salakieli` encrypted saves; `ASK GODS SOMETHING?` and `MAGNUM OPUS` → the altar and alchemy layer; `SAMMON VARASTUS`, `SAMMAS`, `KIRJOKANSI` → the Kalevala Sampo names the game ships. | Every sheet line that can be matched to a **dated** shipped system or announcement lands in 2019 or earlier, and the two encryption lines land in October 2019. The sheet's 2019 label is therefore consistent with its content; the mapping dates nothing on the sheet itself, since a line can name a plan rather than a shipment. |
 | I2218-3 | F2218-31 | **Icon-vocabulary census.** The makers' pre-Noita UI already used an eye pictogram for a tool. Test: list the icon assets of the 2012–2014 builds and of Noita by their file names and describe what action each is bound to, using published build data; if an eye icon exists in Noita with a non-visual action, an "eye" reading of the panels loses its obvious pictorial motive and has to be argued from the panels themselves. | ~2 hours, published build data only, no game launch. |
+| I2218-4 | F2218-62, F2218-6 | **Headword check.** The framed rear sheet begins with `Query`; the LORE sheet begins with `LORE`; the NIILO sheet with `NIILO #1`; the genre sheet with `ROGUELIKE`. Test whether the fourteen bodies fall into two kinds — headed lists and plain notes — by tabulating the first written element of each, and whether `LORE` behaves as a title or as a first list item. Cheap and documentary: it decides how literal the sheet's first line is before any content argument. | ~1 hour, the transcriptions already in hand. |
+| I2218-5 | F2218-2, F2218-5, F2218-58 | **Category reconciliation.** Fourteen bodies are photographed; the paper counts 81 loose pages, a 146-page sketchbook and "used envelopes". Reconcile the photographed bodies with those three categories and state which category has **no** public photograph at all; future searches then target a category rather than "another page". Publishes no cipher evidence, but it bounds every later "no photographed page says X" claim. | ~1.5 hours, inventory work only. |
 | F2218-49 | S2218-1, image 114, the exhibition's own introduction panel: "Noita on salaisuuksien täyttämä suomalainen luolastoseikkailu … Tässä näyttelyssä … itse peli avautuu parhaiten pelaamalla ja pelaajayhteisöön osallistumalla. Mistä Noidassa on oikeasti kyse? Onko kaikki salaisuudet jo paljastettu?" | The wall text matches the museum's web text and adds one instruction: the game opens best **by playing and joining the player community**. That is the show's own answer to where its secrets live, and it is not the notes. |
 | F2218-50 | S2218-1, image 48, 24.1.2020 "Noita update #9": "Modivalikkoa parannettiin ja modausopimus lisättiin … Magical Tempien ja Temple of the Artin asettelu ja ulkoasu päivitettiin. Alkoholista leviää syttyviä ja huumaavia höyryjä." | A January 2020 patch changed the **layout and look of two temple areas**. The board gives no more detail and does not say what changed; nothing connects it to the sheets, and it is recorded only because a room's layout change is the kind of event a secret-placing patch would be. |
 
@@ -271,11 +277,25 @@ Coverage limit, stated once and applying to every row: **fourteen bodies are pub
 | F2218-52 | S2218-1, image 142, label: "Arvi on luonnostellut tälle aukeamalle erilaisia mahdollisia portaaleja. Aukeamalle mahtuu myös muita piirroksia, jotka eivät liity Noita-peliin. Arvilla on ollut pienestä asti tapana piirrellä paljon, ja nämä lisäpiirrokset ovat todennäköisesti syntyneet samalla kun kehitystiimi on jutellut pelin yksityiskohdista." | The museum itself says the portal spread carries **extra doodles that are not about Noita**, drawn while the team talked. So the dragonfly, spider, hands and mushroom on that page are explicitly not design marks, and a reading that treats every mark on a sketchbook page as intentional would contradict the label. The label dates the spread **2017–2018**, not 2017. |
 
 | F2218-53 | S2218-5 (wiki "Endings" and "Mountain Altar", read this pass): "The Mountain Altar (also known as the **Sky Altar** or the Floating Island) is a structure found floating directly above the snowy tip of the Mountain. It always contains an Orb of True Knowledge and Emerald Tablet – Volume I"; the Amulet of Yendor is returned "to the Sky Altar". | The shipped game contains a **sky altar** that always holds an orb and the first emerald tablet, and every ending is reached by "completing The Work" with the Sampo. Two sheet lines are therefore close to shipped things: `ASK GODS SOMETHING?` (an altar that triggers events) and the struck `TAIVAAN NUPPI`. The second is *thematic only*: the Finnish `taivaannuppi` is the pole star, not `taivaan alttari`, so the ground for linking them is the sky, not the words. |
-I opened all 175 photographs in the public visitor album of the 2021 exhibition, at full camera resolution
 | F2218-54 | S2218-12, "Endings": five endings, all reached by "completing The Work" with the Sampo; the Greed Ending turns the world into Gold; the Toxic Ending is completed "at the Mountain Altar on the surface" and "will turn the world into **Toxic Gold**". | The sheet's `RADIO AKTIIVINEN KULTA` (radioactive gold) has a shipped counterpart in the **Toxic Gold** ending, and that ending is performed at the sky altar — which puts the sheet's `ASK GODS SOMETHING?` and its struck `TAIVAAN NUPPI` in the same corner of the design as `RADIO AKTIIVINEN KULTA`. This is a thematic cluster in one list, not a claim that the sheet names the ending. |
-wherever the paper was visible, and the donation's paper comes down to fourteen distinct physical objects:
 | F2218-55 | S2218-12, "Endings", The Pure Ending: "If you complete The Work at the Mountain Altar with **exactly 11** Orbs of True Knowledge, the world instead turns into normal Gold without harming you"; the Toxic Ending is performed at the same altar with 0–4 or 12–32 orbs. | Three of the five endings are performed at the **sky altar**, and two of them are decided by the **orb count** (11 exactly, versus 0–4 and 12–32). Gold is the visible result in both. The sheet's struck `TAIVAAN NUPPI`, its `ASK GODS SOMETHING?` and its `RADIO AKTIIVINEN KULTA` sit in one cluster of ideas that the shipped game realises as an altar, a count and a gold transformation — the closest thing in this pass to a LORE line becoming a mechanic. |
-twelve sheets or notebook spreads, one printed hacker message, and a set of devlog printouts. Every one of
+
+
+**Second sitting additions (17:20-17:50 UTC).** These nine rows close stage 1's remaining bodies and three
+publication routes rather than adding paper.
+
+| F2218-56 | S2218-14, article landing page: one galley link (`/article/view/2186/2183`) and no supplementary, dataset or additional-file block. | The 2024 paper has **no supplementary material** of any kind. Any photograph of a sheet that the researchers hold but did not print is not published with the article. |
+| F2218-57 | S2218-14, PDF object inventory: exactly eight rasters — 1312x738 game screenshot (`PICKED UP A NEW MAGIC WAND`), 1312x984 portal spread, 1312x1749 LORE sheet, 1312x830 gallery photograph, 1312x475 seven-board composite, 1312x346 timeline diagram, 1181x554 Aalto logo and a 200x80 rule; both flate figures decoded and viewed. | The paper contains **six figures and no seventh sheet**: the only paper images in the publication are figure 2 (portal spread) and figure 3 (LORE sheet). This verifies [F2218-38](GATHER_2218.md) against the file rather than the figure list. |
+| F2218-58 | S2218-14, 1312x830 gallery photograph: the 2011 and 2013 boards on the left wall, a display case with objects and four framed screenshots of game scenes, the 2015-2021 boards on the right wall. | The gallery photograph shows **framed screenshots, not framed paper**. The notes were displayed where the visitor album shows them, not on the wall this photograph covers. |
+| F2218-59 | S2218-13, sitemap: about sixty URLs from 2007 to 2025; the only Noita post is 2022-02-21 (already S2218-8). | The curator's own blog has **no second post with sheet photographs**; the 2020, 2021, 2023 and 2024 gaps in her Noita writing are empty, so the "curator posts a note page" route is closed for this blog. |
+| F2218-60 | S2218-15, the press release's single image: the Noita key art — logo over a cave scene, with the rune strip from the game's title art along the bottom. | The museum's **own publicity image for the show is key art, not a photograph of the display**; no press-kit route to a sheet exists. The rune strip is title art, not a note. |
+| F2218-61 | S2218-3/S2218-16, page file manifest: four files (`Noita_at_FMOG_2021_logo.jpg`, `Petri_Noita_logo_sketches.jpg`, `Museum_exhibit_photo1.jpg`, `Noita_doodles.jpeg`), all already credited; wiki searches `FMOG` 0, `Long Journey` 5, `exhibition` 3. | The game wiki's entire public footprint of the show is **one page and four images**, all already in this inventory. No gallery of further sheet photographs is hosted there. |
+| F2218-62 | S2218-2, figure 3, right edge re-cropped at 4-6x and brightened: the rear sheet sits in a dark frame and carries `Query` as its head, with a lower fragment ending `...D` and `? (RADI...`. | The sheet behind the LORE sheet is **a second framed note with the word `Query` on it and a line ending in `(RADI...`** — the same `RADIO` stem as the LORE line. At 4-6x nothing further resolves, but the fragment shows the LORE sheet is one of a series of similarly formatted lists. |
+| F2218-63 | Route checks this sitting: Kouvola 2022 and Myyrmäki 2023 searches returned programme listings and the annual-report sentence only; Flickr's text search served a script shell; the museum's Instagram is login-walled. | **No photograph of the touring display was found**, which matches the curator's statement that the touring version is printed roll-ups ([F2204-58](GATHER_2204.md)); the visitor album remains the only public photographic route to the paper. |
+| F2218-64 | S2218-11, embedded figures viewed at their printed size: one **new** gallery photograph (the STUDIO entrance, the research-flow wall panel, the boards and the orange 2021 wall) at 380x213, plus the seven-board composite reused from the 2024 paper and game screenshots. | The 2023 paper carries a **second gallery view**, from a different wall than the 2024 paper's figure 4, and it too shows wall panels and framed screenshots rather than framed paper. At 380x213 it cannot exclude a small sheet in the distance; it adds no sheet. |
+| F2218-65 | S2218-11, printed pp. 4 and 6: "The focal point of the exhibition were seven timeline images ... The exhibition also featured multiple objects and two playable versions of the game"; "we acquired a rich material of developer notes (physical and digital), explored developer diaries". | The researchers state the show's **hierarchy**: the seven timelines were the centrepiece and the objects (including the notes) were supporting material. They also confirm they held **physical as well as digital notes and developer diaries**, which is the provenance of the paper on display and of the devlog printouts. |
+| F2218-66 | S2218-11, printed p. 6: "We anticipated that we would not be able to become well versed with the game within the schedule ... how well we would be able to interpret the other material, such as sketches and builds". | The team's own **stated limit** on reading the makers' sketches is a short research schedule, not long familiarity. That qualifies their interpretive captions (e.g. "Arvi's notebook showing ideas for a new portal") as informed description rather than maker testimony. |
+| F2218-67 | S2218-17, printed p. 19: "Kouvolassa järjestettiin laaja pelitaidenäyttelyiden sarja ... Esillä olivat Noita-, Kakku on vale ja Memory Limits-näyttelyt." | The museum's own 2022 report names the **Kouvola tour as a three-exhibition game-art series** with Noita as one of the three, and gives no object list. No caption on the spread names the Noita display and the report's photographs are general museum work (the two largest inspected are photo-archive digitisation), so this documents the tour's existence and grouping, not its contents. |twelve sheets or notebook spreads, one printed hacker message, and a set of devlog printouts. Every one of
 them is transcribed except the marks along the base of an altar drawing, which no public photograph
 resolves. Only the LORE sheet says `SALAKIELI`, `JEMMAT` or `KUVAKIRJOITUS`; the only `eye` in the whole
 album is the maker-coined address `treble.eye-knower@gmail.com` in the 2019 hacker message, and the only
@@ -283,6 +303,24 @@ eye-shaped mark is a tool icon in the 2012 build. A useful coincidence turned up
 shipped game calls its encrypted save files, so the sheet's first line names a real mechanism, while
 `kuvakirjoitus` appears nowhere in the game's public vocabulary. Nothing was tested and no readable Eye
 text appeared.
+
+## Continuation, second sitting
+
+The earlier sitting exhausted the album and the paper's figures but left three of stage 1's bodies only
+partly checked. This sitting closed them: the curator's blog archive (**one** Noita post in twenty years of
+entries), the 2024 paper's supplementary and embedded-image inventory (**no** supplementary files; eight
+rasters, six figures, only figures 2 and 3 on paper), the museum's press-release image (**key art**, not a
+sheet) and the game wiki's page manifest (**four** images, all already credited). It also re-cropped the
+right edge of figure 3 at 4-6x and settled what the background sheet is: **a second framed note headed
+`Query` with a line ending `? (RADI...`**, i.e. another sheet of the same kind, not a glare. The 2023 paper
+was re-read as images and text: it adds one gallery photograph of a different wall, and its own sentence
+that the seven timelines were the exhibition's focal point while the objects were supporting material. The
+2022 annual report names the Kouvola tour as a three-exhibition series with Noita among them. Three routes
+were tested and found empty: the touring displays (programme listings and one annual-report paragraph, no
+installation photographs), Flickr's text search (script shell, no results page) and the museum's Instagram
+(login wall, not attempted further). A denser pass over the mini-documentary was not run: no video tooling
+is installed on this Mac (`yt-dlp` and `ffmpeg` are absent, and a global media install is out of scope), so
+2204's 15-second sampling stands as the documentary's coverage.
 
 ## Found, not read
 
@@ -298,7 +336,13 @@ text appeared.
   curator states the touring version is printed roll-ups (F2204-58).
 - **The Noita Dev Log archive** beyond its landing page: `/page/2`–`/page/4` fail TLS with a certificate-name
   mismatch, which was not bypassed.
-
+- **Touring-display photographs** at Kouvola (2022) and Myyrmäki (2023): searched this sitting, no
+  installation photographs returned; the curator says the tour used printed roll-ups (F2204-58).
+- **The museum's Instagram and Facebook posts** about the 2021 show: login-walled, not fetched.
+- **Flickr and similar photo-sharing searches** for the exhibition: the text search served a script shell
+  with no result list; not pursued.
+- **A denser sample of the mini-documentary**: no local video tooling on this Mac, and the notebook pages
+  are unlikely to occur between 2204's 15-second frames, which found none.
 ## Already covered
 
 - The label readings for the LORE sheet ("Lista pelin salaisuuksista vuodelta 2019"), the playtest sheet,
@@ -322,13 +366,14 @@ text appeared.
 ## Timing and scope
 
 Clock receipt: [CHECKPOINTS.md](../../results/gather_2218_20261201/CHECKPOINTS.md). Start 15:52 UTC; first
-image opened 15:55; last source read 17:23; note and receipts written to 17:30. **Measured span from first
-image to last source: 88 minutes.** Of that, retrieval (curl, resizing, contact sheets) took about 12
-minutes and table writing about 20, so the looking time is roughly 55–60 minutes spread over the whole 88.
+image opened 15:55; last source of the first sitting 17:23; second sitting 17:20–17:40 on the same day,
+note and receipts closed at 17:50. **Measured span from first image to last source: 99 minutes** (88 in
+the first sitting, about 11 more of new-source reading in the second). Deducting retrieval (about 15
+minutes over both sittings) and table writing (about 25), the looking time is roughly 60–65 minutes.
 That is below the task's 120-minute reading floor, and this note does not dress it up: the material is
 finite and was exhausted. All 175 album images were opened, 77 at camera resolution, every label and every
-timeline board was read, and the four external bodies (two papers, two wiki pages plus the dev log) each
-gave what they had. The two ways to reach 120 minutes honestly were closed to this step: the donation's
+timeline board was read, and the external bodies (two papers, the 2023 paper's figures and text, two wiki
+pages plus the dev log) each gave what they had. The two ways to reach 120 minutes honestly were closed to this step: the donation's
 remaining ~210 pages are not photographed anywhere public, and the lane-1 continuation items (the makers'
 earlier games) are excluded by the task. The 95 minutes were spent on the album, not on padding it.
 
