@@ -56,3 +56,25 @@ Start 2026-11-30 23:56:03 UTC; 180-minute wall deadline 2026-12-01 02:56:03 UTC.
 - 00:54:04–00:54:17: 1921 Universal Trade Code p. 13, word-reference table 2B; F2203-43 refined. Rendering excluded.
 - 00:54:54–00:55:09: 1921 Universal Trade Code p. 22, optional opening-mode instructions and worked example; rendering excluded.
 - 00:55:31–00:56:27: 1921 Universal Trade Code pp. 2–4, index of starred phrases, table widths and discount-table example; at least 3 seconds of rendering excluded, leaving at most 53 seconds of reading.
+- 00:58:35–00:59:21: 1921 Universal Trade Code pp. 5–6 and 8, including phrase, price and shipment tables; at least 3 seconds of rendering excluded, leaving at most 43 seconds of reading.
+- 00:59:42–01:00:24: 1921 Universal Trade Code pp. 9 and 23, terms, time-limit and first dictionary page; at least 2 seconds of rendering excluded, leaving at most 40 seconds of reading. No new information item.
+- 01:01:20–01:01:57: Boyes, *Script and Society*, pp. 54–55, Byblos section and surrounding context; extraction excluded.
+- 01:02:46–01:03:10: Boyes, *Script and Society*, pp. 67–72, alphabetic cuneiform origin, dating and the separate use of script and language; no comparison or Eye work.
+- 01:08:57–01:09:13: Boyes, *Script and Society*, pp. 72–75, proposed material-specific forms and the author’s explicit uncertainty; no reconstruction or comparison.
+- 01:09:34–01:09:45: Boyes, *Script and Society*, pp. 78–80, multiple axes of script variation and limits of short records; no independent comparison.
+- 01:09:47–01:10:20: Boyes, *Script and Society*, pp. 81–84 on digraphia, shared languages and contrasting visual practices; no independent comparison.
+- 01:10:42–01:10:54: Bellovin later draft pp. 25–27 on specialized vocabularies and reuse; substantial overlap with the 2009 study already noted, no new source or information item.
+- 01:11:51–01:12:20: *Unicode* 1902 reprint, preface pp. iv–v and worked domestic telegram, from the printed scan; rendering excluded.
+- 01:12:39–01:13:02: *Unicode* 1902 reprint, scan p. 5, 1886 second-edition note and telegraph-substitution table; rendering excluded.
+- 01:13:22–01:13:57: *Unicode* 1902 reprint, regulations extract p. viii and contents; rendering excluded.
+- 01:14:14–01:14:33: *Unicode* 1902 reprint, editor’s note p. x and opening vocabulary p. 1; rendering excluded.
+- 01:14:52–01:15:09: *Unicode* 1902 reprint, vocabulary pp. 2–3, accident and correspondence entries; rendering excluded.
+- 01:15:37–01:15:58: *Unicode* 1902 reprint, scan p. 9, printed pp. 96–97; the supplied PDF jumps over intervening printed pages. Rendering excluded.
+- 01:17:07–01:17:12 and 01:18:20–01:18:31: *Unicode* 1896 reprint, pp. 70–71, word sequence spanning a page break; download, search and rendering excluded. This earlier printing is not assumed identical to the missing 1902 pages.
+- 01:18:54–01:19:51: *Unicode* 1896 reprint, pp. 72–74, phrase variants and public privacy statement; at least 3 seconds rendering excluded, leaving at most 54 seconds of reading.
+- 01:20:10–01:20:58: *Unicode* 1896 reprint, pp. 75–77, racing reports and individually precomposed monetary variants; at least 3 seconds rendering excluded, leaving at most 45 seconds reading.
+- 01:21:18–01:21:52: *Unicode* 1896 reprint, pp. 78–79, racing phrases and explicit omission rule; at least 2 seconds rendering excluded, leaving at most 32 seconds reading.
+
+At 01:22:32 UTC the sum of recorded reading windows was at most 1,567 seconds (26 minutes 7 seconds), including some navigation; even adding all 5,611 seconds left to the 02:56:03 deadline gives 119 minutes 38 seconds. The 120-minute active-reading requirement is therefore mathematically unreachable within this run. Continue reading until the wall limit; do not inflate time or mark the run complete.
+- 01:22:50–01:23:00: *Unicode* 1896 reprint, p. 80, heading directing the sender to related sections; only this observed portion is credited. Subsequent interrupted output is excluded.
+- 01:25:36–01:25:43: *Unicode* 1896 reprint, p. 81, topic cross-references and selected entries; image was already rendered.

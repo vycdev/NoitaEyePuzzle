@@ -8,7 +8,7 @@ No Eye text appeared; this reading checkpoint has not met the requested 120 minu
 
 ## Sources
 
-One source is one distinct body actually read. Dates below are UTC. Twenty-two newly credited bodies; this is a partial count.
+One source is one distinct body actually read. Dates below are UTC. Twenty-four newly credited bodies; this is a partial count.
 
 | ID | Source and passage read | Coverage |
 | --- | --- | --- |
@@ -31,9 +31,13 @@ One source is one distinct body actually read. Dates below are UTC. Twenty-two n
 | S2203-17 | [John Ananny, *Drawing Board*](https://www.mit.edu/~puzzle/2020/puzzle/drawing_board/), MIT Mystery Hunt 2020, all five drawing sheets | Visually inspected the course and its labelled dimensions. |
 | S2203-18 | [Official solution](https://www.mit.edu/~puzzle/2020/puzzle/drawing_board/solution/) to S2203-17 | Read the assumptions and stated extraction, without carrying out calculations. |
 | S2203-19 | [Silvia Ferrara and Fabio Tamburini, “Advanced Techniques for the Decipherment of Ancient Scripts”](https://cris.unibo.it/bitstream/11585/916534/1/1720-9331-38086-3.pdf), *Lingue e Linguaggio* 22.2, pp. 239–242 | Public indexed text of introduction and context section; direct local PDF fetch returned an HTML challenge. |
-| S2203-20 | [*Universal Trade Code*](https://upload.wikimedia.org/wikipedia/commons/b/be/Universal_trade_code_%28IA_universaltradeco00code%29.pdf), Code Compiling Company, New York, 1921, preface pp. iii–iv and cipher examples pp. 1–4, 7 and 10–22 and rear transmission-error table | OCR and printed tables checked, including the compiler’s explicit examples and proposed vocabulary constraints. |
+| S2203-20 | [*Universal Trade Code*](https://upload.wikimedia.org/wikipedia/commons/b/be/Universal_trade_code_%28IA_universaltradeco00code%29.pdf), Code Compiling Company, New York, 1921, preface pp. iii–iv and cipher section pp. 1–22, main vocabulary p. 23 and rear transmission-error table | OCR and printed tables checked, including the compiler’s explicit examples and proposed vocabulary constraints. |
 | S2203-21 | [Frederic G. McCutcheon, *The Imperial and Colonial Telegram Code*](https://jmcvey.net/cable/mccutcheon/index.htm), 1894, contents p. ii and sample pp. 466–467 and 1088/1097 | Small photographs of printed MIT copy displayed by the collector; full preface and book were not read. |
 | S2203-22 | [E. L. Bentley, “Codes: Their Nature and Manipulation”](https://jmcvey.net/cable/harmsworth_2.htm), *Harmsworth’s Business Encyclopedia and Commercial Educator*, pp. 1483–1488, date tentatively 1925 according to transcriber | Public transcription of contemporary compiler’s overview and hypothetical worked example; original print and precise publication date not independently checked. |
+
+| S2203-23 | [Philip J. Boyes, *Script and Society*](https://crewsproject.wordpress.com/wp-content/uploads/2021/03/boyes-2021-script-and-society-1.pdf), 2021, chapters 3–4 pp. 54–55, 67–75 and 78–84 | Read the Byblos section and the author’s discussion of evidence and alternative histories for alphabetic cuneiform. |
+
+| S2203-24 | [*Unicode: The Universal Telegraphic Phrase-Book*](https://www.unicode.org/L2/Historical/Unicode-Telegraphic-PhraseBook.pdf), Cassell, reprint listing 1902, preface pp. iv–v, note to second edition, regulations extract p. viii, editor’s note p. x and vocabulary pp. 1–3 and private-code p. 97 | Printed scan is discontinuous and jumps from p. 3 to p. 96; the earlier 1896 reprint supplies pp. 70–79; counted with this historical codebook body. It is unrelated to the modern character standard. |
 
 ## Information
 
@@ -94,6 +98,38 @@ All read 2026-11-30 or 2026-12-01 UTC as specified in the receipt. Excerpts are 
 | F2203-51 | S2203-20, telegram-number table p. 22, 2026-12-01: “not a part of the code” | The book offers an optional opening convention only by prior agreement: read the index of the first five-letter word as message number, date and a selector for subsequent fields. In the printed example `ikueziznum`, the indices `34173` and `38691` supply the fields. Unlike the reserved-range device on p. 11, this special treatment is known from message position and prior agreement. |
 | F2203-52 | S2203-20, discount tables p. 4, 2026-12-01: “arranged in 3 groups” | A printed example uses starred `cuvro` to select one one-figure and two two-figure discount tables; the following `yvvla` supplies `9 / 45 / 10`. Two entries themselves denote multiple discounts, illustrating that even a fixed-width field can represent a precomposed list. The table names and starred phrase supply the widths. |
 
+| F2203-53 | S2203-20, price table 3A p. 6, 2026-12-01: “3-figure Price Table” | Within a three-figure price field, the table uses a one-digit prefix for some templates and a two-digit prefix for others: for example `1` introduces a two-digit cent value, while `80` introduces a one-digit value inside a dollar template. The selected table and initial digits determine where the remaining value goes; the outer field still has a fixed width. |
+
+| F2203-54 | S2203-23, pp. 54–55, 2026-12-01: “the object is hard to interpret” | Boyes describes the Byblos script’s date and relationship to other scripts as uncertain and says a bronze object with a later inscription over an earlier one may indicate overlap, but is difficult evidence. He reports competing sign inventories and unaccepted readings rather than treating a visually plausible relationship as a demonstrated key. |
+
+| F2203-55 | S2203-23, pp. 68–70, 2026-12-01: “only that Ugarit was a site” | Boyes argues that the concentration of surviving alphabetic-cuneiform documents establishes substantial official use at Ugarit, but not by itself invention there. He distinguishes a firmly dated official use from an inferred earlier period and labels his proposed duration as an estimate. Survival, use and origin are separate claims. |
+
+| F2203-56 | S2203-23, pp. 73–75 and p. 75 note 16, 2026-12-01: “often misrepresent the reality” | Boyes cites Ellison’s warning that standardized drawings can obscure how signs were actually made, and labels his own proposed linear predecessor highly speculative in the absence of surviving linear examples at Ugarit. A normalized sign chart and a proposed visual resemblance do not by themselves establish the historical production or ancestry of a sign. |
+
+| F2203-57 | S2203-23, pp. 78–79, 2026-12-01: “variation is possible across all these” | Boyes describes variation in sign repertoires, sign order, writing direction and sign shapes as separate axes. Short inscriptions may not reveal whether a particular feature is absent, so he cautions against forcing all nonstandard examples into one coherent variety. This is a historical interpretation, not a classification of the Eye glyphs. |
+
+| F2203-58 | S2203-23, pp. 81–84, 2026-12-01: “no expectation” | Boyes describes digraphia as the availability of multiple scripts for one language in one place, while warning that literacy in one visual form need not make another readable. His application to ancient Ugarit rests in part on the hypothetical relationship he has just labelled speculative; it is not an independently established two-script reading. |
+
+| F2203-59 | S2203-24, preface pp. iv–v, 2026-12-01: “ordinary and not the code meaning” | The compiler says English codewords could accidentally read as ordinary English and confuse recipients, and claims that using Latin words avoids this. In the printed domestic example, the personal name remains plain and `Coctivus` replaces the rest of the message. This is the compiler’s stated rationale, not a tested guarantee that such ambiguity can never occur. |
+
+| F2203-60 | S2203-24, note to second edition, scan p. 5, 2026-12-01: “Code in use—Unicode” | The compilers suggest printing the codebook name on letter paper and invoices, giving correspondents an out-of-band way to know which book is intended. The same page reproduces an October 1886 operator’s opinion criticizing very short codewords; it is a testimonial, not a universal rule or an assessment of later five-letter books. |
+
+| F2203-61 | S2203-24, regulations extract p. viii, 2026-12-01: “not necessarily any consecutive sense” | The book describes code language as individually meaningful words drawn from eight specified languages, without requiring the resulting sequence to make ordinary sense, and states a ten-letter maximum. This is the book’s account of earlier rules; the later 1903 revision at S2203-4 states a different syllable-based formulation. |
+
+| F2203-62 | S2203-24, editor’s note p. x and vocabulary p. 1, 2026-12-01: “several alterations in the Code-words” | The editor reports revisions requested by the international bureau, including `Commorit` to `Commoret`, and omissions of three entries; one altered entry is said to fall out of alphabetical order. The opening vocabulary separately assigns `Abazea` to “Am able to” and `Abdite` to “Am not able to”. A reader needs the revised copy and cannot assume adjacent entries are interchangeable. |
+
+| F2203-63 | S2203-24, vocabulary pp. 2–3, 2026-12-01: “Met with an accident” | Related entries separately encode a boat accident with everyone safe, a carriage accident with slight injury, and a request to come quickly. These are preselected full clauses under one topic, while other entries leave an explicit dash for additional information. The compiler’s inventory determines which distinctions can be sent in one lookup. |
+
+| F2203-64 | S2203-24, private-code instructions p. 97, 2026-12-01: “one, two, or more lines” | The book suggests a private agreement to use a codeword from a fixed number of rows above or below the intended phrase. Its example says `Oporice` has a different meaning under a one-row convention than under the public lookup; both parties must know the convention. The nearby blank-word list also requires private phrase assignments. A separate [1896 reprint](https://archive.org/details/UnicodeUniversalTelegraphicPhraseBook), pp. 70–71, prints the public entries on opposite sides of a page break: `Opopanax` names the first phrase and `Oporice` the next. This verifies the table arrangement in that earlier printing, not the unread 1902 table. |
+
+| F2203-65 | S2203-24, 1896 reprint p. 72, 2026-12-01: “This communication is strictly private” | The public table assigns `Pacator` to this statement. Its content asks for privacy but the entry itself is a public phrase; this differs from the separately agreed private row-shift procedure on p. 97. A word’s meaning and its role as a mode instruction are separate questions. |
+
+| F2203-66 | S2203-24, 1896 reprint p. 75, 2026-12-01: “is reported to have broken down” | The racing section gives distinct codewords for an asserted breakdown, a report of breakdown and a denial of a report. Its p. 76 entries likewise distinguish an observed condition from a report. The chosen vocabulary can preserve the sender’s evidential qualification inside one phrase unit. |
+
+| F2203-67 | S2203-24, 1896 reprint p. 79, 2026-12-01: “purposely omitted” | The list of important races explicitly excludes one-word race names such as Derby while assigning codewords to listed multiword names. A list’s omissions may be a deliberate compilation rule; the note does not state why this exclusion was chosen. |
+
+| F2203-68 | S2203-24, 1896 reprint pp. 80–81, 2026-12-01: “Renew. (See ACCEPTANCE.)” | The printed topic headings also direct a sender from railway and remittance to several related headings. Such cross-references help the clerk find a phrase for encoding; the phrase table itself supplies the codeword once found. |
+
 ## Ideas
 
 | ID | Origin | Prediction, deferred comparison and cost |
@@ -109,3 +145,7 @@ All read 2026-11-30 or 2026-12-01 UTC as specified in the receipt. Excerpts are 
 The Copenhagen [1901 fifth edition](https://tekniskkulturarv.dk/book/73f0267d-aa9d-43e0-b098-c4d356ae59ab) is a catalogue entry without a digital body; the requested Google Books reader was inaccessible. A separate Internet Archive copy of the fifth edition was subsequently read as S2203-9. Nuboer's original documents and Popham's complete worked transmission remain unread; the [1981 Cryptogram part 2 locator](https://www.cryptogram.org/members/Cm_PDFs/1981_1985.pdf) returns HTTP 401 and was not accessed; Additional correspondence remains to be checked. The lane 2 continuation list and the 120-minute reading minimum remain outstanding.
 
 The [1827 French station instruction](https://fnarh.net/documentation/) is catalogued as a 25-page facsimile; its text was not found or read.
+
+The [OP-20-GYP-1 history](https://www.nsa.gov/portals/75/documents/about/cryptologic-heritage/historical-figures-publications/publications/wwii/priceless_advantage.pdf#page=87) is also catalogued as History Collection IV.W.I.5.12–13 in a later history; this locates the document and does not provide the requested original pages. The [1885 McCutcheon combiner](https://books.google.com/books?id=ihIIAAAAQAAJ&pg=PA5) has a public catalogue locator but its page-image request returned an unavailable-image placeholder.
+The [1900 Gallup second edition](https://verne.lib.uwo.ca/s/bcc/item/4612) is catalogued in Western Libraries Special Collections; an Open Library edition record had no public scan identifier and the Google image endpoint returned an unavailable-image placeholder. The worksheets remain unread.
+The previously unnamed Wang–Schwartz 1993 reference is [*Fault Detection with Multiple Observers*](https://dblp.org/rec/journals/ton/WangS93), pp. 48–55; the bibliography locates it, but a public full body was not found or read.
