@@ -16,7 +16,7 @@ is a per-test bound, so the eighteen windows cannot keep their nominal significa
 correction of at least the number of alignments scanned (the trial-factor result, the 0.01-to-0.27
 selective-inference example, false-discovery control at (m0/m)α or α(1+log m) with a 2026
 counterexample, and the alignment E-value that grows linearly with the search space). A second
-sitting on 2026-12-01 added five information items to the same note — Minitab's 10,000-replicate
+sitting on 2026-12-01 added six information items to the same note — Minitab's 10,000-replicate
 simulation putting the validity floor near 1.25–2.5 expected counts at α = 0.05, Kulldorff's
 100,000-null calibration of a maximised-window statistic, the only published power treatment of the
 NIST runs test (n = 100 and 6,724 at α = 0.01), Baignères' d ≈ 10.8 for a 5% decision error, and the

@@ -293,3 +293,31 @@ receipts, the artifact-budget check and the commit.
 
 Closing: note, receipts, budget check, commit and push follow; no eye statistic, fit, test or render
 was performed at any point in either sitting.
+
+### Seventh body, 22:37:32 UTC
+
+- Smeeton & Cox, *Do-it-yourself shuffling and the number of runs under randomness*, Stata Journal
+  3(3):270–277, 2003, 10 pp, 162,222 bytes,
+  sha256 3415e378…fd016, from `stata-journal.com/sjpdf.html?articlenum=st0044`. It supplies
+  F2234-34: a 17-symbol four-category worked example (runs = 7, estimated lower-tail p = 0.0969)
+  and the rule "roughly 8,000 permutations ... for a tail probability of 0.05" at ±0.005.
+
+### Verification pass, 22:23–22:50 UTC (already-credited bodies refetched)
+
+- Minitab §"Chi-Square Goodness-of-Fit" and Appendices C–D re-read to check F2234-29's numbers
+  (the 10,000 replicates, the [0.03, 0.07] window, the 1.25/2.5 thresholds and the k = 3–6
+  equal-proportion table). No change to the row.
+- Kulldorff et al. §3.1, §4.1 and Table 2 re-read to check F2234-30's power figures: the 600-case
+  row is 0.998 / 0.355 / 0.196 at α = 0.05 and the 6,000-case row is 0.991 / 0.102 / 0.058, exactly
+  as recorded; the "infinite number of distinct circles" phrase is in §3.1.
+- The Romanian Academy copy could not be refetched at 22:38 (the archive URL returned HTML on the
+  second attempt), so F2234-31's α = 0.01 is now attributed explicitly to the value set in the
+  paper's published code appendix (`alf=0.01`), not to a body sentence.
+
+Closing clock, whole step: 21:24:56 UTC start; first sitting's commit 22:22:14; second sitting
+22:22:38–22:50. Wall time in the step is about 85 minutes, and reading/verification time is about
+100 minutes (≈55 minutes of first-sitting fetch reading, ≈15 minutes of new bodies here, ≈30 minutes
+of re-reading and quote checking). The continuation instruction's 110-minute wall marker (23:14)
+was therefore reached only in elapsed clock, not in reading minutes, because the reading set was
+exhausted at 22:50; the shortfall is recorded rather than padded with low-value reads. Stop at this
+point; commit and push follow.
