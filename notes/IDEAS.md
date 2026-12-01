@@ -4,7 +4,7 @@
 
 Bentley's phrase books show how shared lookup tables, fixed word boundaries and local instructions let clerks combine units and interpret numbers. Historical rules and stated error protections differ by edition; this checkpoint is gathering only and does not identify an Eye layout.
 
-No new Tier 1 idea rows. Partial source, information and idea counts: 11 / 22 / 0. The requested 120 minutes of active reading and remaining sources are outstanding; do not treat this as a completed run.
+No new Tier 1 idea rows. Current cumulative counts are 20 sources / 40 information / 0 ideas; since the earlier 11 / 22 / 0 handoff was consumed, the increment is 9 / 18 / 0. The requested 120 minutes of active reading and remaining sources are outstanding; do not treat this as a completed run.
 
 <!-- End folded pending step2203_IDEAS_ROWS.md -->
 
@@ -86,7 +86,7 @@ No readable Eye text appeared.
 
 | Step / tier | Hypothesis or approach | Future check | Result |
 | --- | --- | --- | --- |
-| 2199 / 1 | Gather original literary, curator and game evidence for Sampo and the lore-sheet names. | Complete timed reading and unresolved dictionary, game and exhibition routes. | **WORKING CHECKPOINT.** [Report](gather/GATHER_2199.md); the required 120 minutes of active reading remain unmet. |
+| 2199 / 1 | Gather original literary, curator and game evidence for Sampo and the lore-sheet names. | Continue the source routes and verify unreviewed audio. | **WORKING CHECKPOINT.** [Report](gather/GATHER_2199.md); the 120-minute reading minimum cannot be reached within the fixed deadline, even under the generous clock upper bound. |
 
 <!-- End step 2199 daily entry -->
 
