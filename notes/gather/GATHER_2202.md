@@ -8,7 +8,7 @@ No readable Eye text appeared; this checkpoint is incomplete and is not a 120-mi
 
 ## Sources
 
-Forty-five distinct public article, report or discussion bodies had selected passages read, including negative reads; sixteen newly credited. The Hark and November 9 archived thread pages below are additional locators for bodies already counted, and file metadata are not counted as bodies. Distinct documentary revisions count only where their text changed. English and German versions of a Cipherbrain publication are counted once. [Inventory](../../results/gather_2202_20261130/CHECKPOINTS.md#body-inventory).
+Forty-six distinct public article, report or discussion bodies had selected passages read, including negative reads; sixteen newly credited. The Hark and November 9 archived thread pages below are additional locators for bodies already counted, and file metadata are not counted as bodies. Distinct documentary revisions count only where their text changed. English and German versions of a Cipherbrain publication are counted once. [Inventory](../../results/gather_2202_20261130/CHECKPOINTS.md#body-inventory).
 
 | ID | Source and scope |
 | --- | --- |
@@ -107,6 +107,7 @@ Twenty-eight new information items; all are attributed claims or source-chain ob
 - In the [November 23 discussion](https://arctic-shift.photon-reddit.com/api/comments/search?link_id=jzhm81&limit=25), lucariopikmin reports a separate mountain sighting without a numbered panel. It is not explicitly identified as the scene in flankzij’s linked video; [S2165-3](GATHER_2165.md#sources) already covers the replies.
 - The same player’s [October 28 Lightshot link](https://www.reddit.com/r/noita/comments/jjo2w5/comment/gaerzd0/) concerns a different notification; a neighboring reply and the player connect it to a perk. It is not another early wall-Eye image. [S2165-15](GATHER_2165.md#sources) already covers the discussion.
 - The unpictured January 28 western sighting itself was already noted in [S2133-118](GATHER_2133.md#sources); F2202-24 adds its author, exact time and archived locator, not a new independent sighting.
+- Tedanor’s [December 2021 video](https://www.youtube.com/watch?v=JOt2vCug3vY&t=188s) gives a rough discovery chronology in its automatically generated Russian captions. The earlier reading [S2165-11 and receipt](../../results/gather_2165_20261130/VIDEO_CAPTIONS.md) notes that its estimate conflicts with the dated 2020 posts; it does not identify an original player image or numbered panel. The audio was not independently checked in this pass.
 - The [2022 Cipherbrain follow-up](https://scienceblogs.de/klausis-krypto-kolumne/news-about-noita-cryptograms/) reuses the 2021 image URLs and credits the wiki. This is already [S2149-1](GATHER_2149.md#sources), not a newly counted body or independent capture.
 - The SirCapybar project’s [README](https://github.com/SirCapybar/NoitaEyeGlyphResearch) explicitly says it uses data from Noita Eye Data; that is a documented downstream data relationship, not an independent early photograph. It retains [S2159-17](GATHER_2159.md#sources) credit.
 - The 2021 wiki gallery, empty original file descriptions and uploader times are [F2165-13](GATHER_2165.md#information); the [2021 Cipherbrain article](GATHER_2148.md#information) credits the wiki. The relationship from a specific early player capture to either wiki composite remains unproven.
@@ -129,6 +130,8 @@ Twenty-eight new information items; all are attributed claims or source-chain ob
 - The wiki atlas and text captions cannot prove any specific capture lineage without a cited source or permitted future image analysis. Further archive windows and workbook history remain.
 
 ## Checkpoints
+
+The requested 120 minutes of reading were not reached within the wall-clock budget. Through 02:27:48 UTC, the union of logged source-work intervals was 116.25 minutes, an upper bound because those intervals also include retrieval, processing and drafting; exact active reading time was not isolated. At 02:28:41 fewer than 3.4 wall minutes remained, so the 120-minute reading minimum could no longer be reached even if all remaining time were reading.
 
 One previously credited Lab provenance report was displayed with its existing glyph-example table in the surrounding excerpt, and an evidence-index preview displayed a numeric sample. Neither was independently transcribed, compared or used here; see the checkpoint for the scope qualification.
 
