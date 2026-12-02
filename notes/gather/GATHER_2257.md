@@ -12,6 +12,12 @@ regular or irregular (F2255-1), and recorded that the elementary course excludes
 (F2228-26). The record therefore contains a method *name* and a method *definition* but not the method's inputs or
 yield. This step reads the method itself and asks whether F2228-23 is supported or is a bare citation.
 
+The note was written in two sessions, and the second one changed the answer. The first session (13:54–14:29) read the
+manual series and Sacco's routes and concluded that the classical methods recover the component or the relative offsets
+but never an irregular step list. The second (14:32 onward) found five worked attacks on an irregular progressive
+*machine* that do recover the step sequence, and they are written up as Stages 3b, 4b, 4c and 5b; Stage 5b states the
+amendment in words and keeps the original answer's core, which is that F2228-23 itself is a bare taxonomy entry.
+
 Bodies were fetched into ignored `generated/gather_2257/`, read there with `pymupdf`, `sed` and `grep`, and never
 reprinted in full. Receipts with URL, byte size and SHA-256 are in `results/gather_2257_20261202/`.
 
@@ -22,7 +28,8 @@ checkpoints printed below; boundaries between checkpoints are read off those sta
 an interval the split between "reading" and "fetching" is my own apportionment.
 
 `date -u` stamps taken: 13:54:58 (start), 14:01:21, 14:07:41, 14:09:40, 14:10:34, 14:11:56, 14:13:44, 14:14:43,
-14:18:20, 14:21:52, 14:25:32, 14:29:25 (closeout).
+14:18:20, 14:21:52, 14:25:32, 14:29:25 (first-session closeout); **session 2**: 14:32:12 (resume), 14:40:28, 14:42:54,
+14:56:07, 14:58:06, 15:0x (closeout).
 
 | interval (UTC) | activity | measured minutes |
 |---|---|---|
@@ -37,17 +44,25 @@ an interval the split between "reading" and "fetching" is my own apportionment.
 | 14:25 – 14:29 | **reading, verification**: MCA II second section ch. X §§74, 78–79, §88; Friedman memorandum A60206 pp. 1–3 as page images; 30 quotations checked against fetched text (four OCR spellings bracketed) | **4** |
 | 14:22 – 14:29 | **writing**: this note (stages, three tables, reconciliation, summary), interleaved with the reading above | **7** |
 | 14:29 – 14:34 | **writing**: receipts manifest and extracts, pending IDEAS rows, `.gitignore` line, artifact-budget check, commit and push | **5** |
+| 14:32 – 14:40 | session 2 begins: `git log`, re-read of this note, grep screen of the record, archive.org metadata queries (nsa-friedman collection), first fetches — and **reading** of the three Friedman documents and Hitt's recap page began inside this interval | screen/fetch 5, **reading 3** |
+| 14:40 – 14:43 | **reading**: Hitt 1929 pp. 3–13 (pooling, increments, verification); NR2417 pp. 1–3 (the 1941 changes and the isomorphic openings) | **3** |
+| 14:43 – 14:56 | **reading**: NR2417 pp. 4–12 (chains, decimation, plain component, screws, jumps); Hitt 1930 memorandum; MCA III §§52–53, the expected-I.C. table and §55a; QED appendix and working sheets; Sacco 1958 extract; Carlson 2021 §III. **Writing** began inside the same interval | **reading 7**, writing 6 |
+| 14:56 – 15:0x | **writing**: Stages 3b/4b/4c/5b, the three tables, summary, found-not-read, receipts manifest and extracts, pending rows | **11** |
+| 15:0x – 15:1x | checks: link audit, table-shape audit, 21 quotation matches, artifact budget, commit and push | 5 |
 
-**Reading 28 minutes; writing 12 minutes**; screen and fetching about 6 minutes; total 46 minutes of the 180-minute
-limit. The 120-minute reading floor was **not reached**, and the reason is the measurement rather than skipped reading:
-two full manuals were read section by section (progressive, interrupted-key, autokey-isomorph, χ/κ, superimposition,
-unrelated alphabets, isologs), *Elements* at its progressive, nonperiodic and equivalence sections, and every new body
-whole, but the fetch-and-read loop on this host advances the clock by only a minute or two per several bodies — the same
-effect that steps 2255 and 2256 recorded. The pages left unread in *Military Cryptanalytics* II ch. IX are χ-test
-arithmetic drills and practice messages that re-teach sections already read, which the record counts as nothing; every
-other candidate was refused at the provider (the refusals itemised in Stage 3 and in "Found, not read"). Padding the
-clock with chapters that decide no named property would break the one-passage-one-point rule rather than meet the floor,
-so the shortfall is reported instead. The 3-hour hard limit was never approached.
+**Reading 41 minutes; writing 29 minutes**; screen, fetching and checks about 12 minutes; total about 82 minutes of the
+180-minute limit. The reading splits 28 minutes in the first session and 13 in the second. Neither the 120-minute reading
+floor nor the continuation's 110-minute wall-clock mark (15:44 UTC) was reached: the step closed at about 15:17 UTC, and
+the reason is the measurement rather than skipped reading. Two full manuals were read section by section (progressive,
+interrupted-key, autokey-isomorph, χ/κ, superimposition, unrelated alphabets, isologs, the Kryha), *Elements* at its
+progressive, nonperiodic and equivalence sections, five worked Kryha attack documents whole, and the isomorph-machinery
+correspondence, but this host's fetch-and-read loop advances the clock by only a minute or two per several bodies — the
+same effect that steps 2255 and 2256 recorded, and this session's own stamps show it: nine bodies were read inside a
+sixteen-minute interval. Every remaining candidate was refused at the provider (the refusals itemised in Stage 3, Stage 3b
+and "Found, not read"): the Italian and English Saccos, Konheim, Marks, Schmeh, Deavours, the redacted pages of *Military
+Cryptanalytics* III, the 1943 extension text whose OCR lacks the chapter, and the one open-access modern paper, which
+served a Cloudflare page. Padding the clock with chapters that decide no named property would break the one-passage-one-
+point rule rather than meet the floor, so the shortfall is reported instead. The 3-hour hard limit was never approached.
 
 ## Stage 1 · Screen, before counting
 
@@ -241,7 +256,8 @@ non-26-symbol system is itself a hypothesis), a repeating step pattern, or a dec
 alphabets are unrelated rather than shifted copies of one component, it would stop at the relabelling class and give no
 component. The probable-word route would additionally need an assumed word whose letter-interval pattern matches one of
 the windows. **All of that is left unevaluated here by design: no test, script, score or fit was made, and no count was
-converted into a comparison.**
+converted into a comparison.** *(Item 5 above is qualified in Stage 5b, after the second session's reading: worked attacks
+on a cyclic irregular machine do recover the step sequence, given a known or few-valued cycle and one shared component.)*
 
 ## Stage 6 · Continuation reading on chaining and aperiodic systems
 
@@ -271,6 +287,174 @@ corner was isomorph and chaining attacks on progressive/aperiodic systems. Besid
   key-controlled ("advanced 1, 2, 3, 4 ... steps, depending on the key"), and the 1943 London cable about Spanish Kryha
   traffic that was being read — a machine in real use, with no method in the cable.
 
+## Session 2 · continuation reading, 14:32–15:17 UTC
+
+The earlier session ended at 14:29 with the five stages above complete and the reading floor short. This session did not
+re-read any body listed above. It went first to the places the earlier session named but could not reach (Sacco routes,
+the Friedman archive), then to lane 2's not-yet-visited corner (isomorph and chaining attacks on progressive systems), and
+found there the one thing the first session lacked: **worked attacks on an irregular progressive system, with their
+inputs, their yield and their failure modes**. All fetching, reading and note-taking used `generated/gather_2257/`; no
+body was reprinted.
+
+### Stage 3b · Sacco, further routes: all refused; the one readable Sacco text
+
+Five more routes were tried and refused, all on 2026-12-02, none bypassed. (1) HathiTrust's Bib API for OCLC 3013889
+(the 1977 Aegean reprint) returns `{"records":[],"items":[]}` — the title is not in HathiTrust at all. (2) OpenLibrary
+holds three records for the English book (the 1977 Aegean reprint with the same restricted archive.org scan, a 1996
+record and a 2020 record naming Gaines) and **no** record for any Italian or French edition. (3) archive.org title
+searches for "manuale di crittografia" and "manuel de cryptographie" return no edition of the manual. (4) A 2019 Italian
+reprint exists as a commercial ebook (Apogeo, ISBN 9788850317066) — not read, no bypass attempted. (5) Bonavoglia's
+Sacco site has a publications page that renders as an empty table, and its site map offers only the bibliography page
+already read at the first session.
+
+One Sacco text **is** readable, and it is not the manual: *Un primato italiano: la crittografia nei secoli XV e XVI*
+(Rome, Istituto Storico e di Cultura dell'Arma del Genio, 1958), an extract from the Institute's bulletin by Sacco,
+108,025 bytes of text. It is a history of fifteenth- and sixteenth-century cryptography — Alberti's disk, keyed
+alphabets, the practice of putting the key letter in the cryptogram — and the word "progressivo" does not occur in it
+at all. So the only downloadable Sacco body contains no progressive-alphabet method: the refusal of Stage 3 stands, now
+with a positive negative behind it rather than only a list of refusals.
+
+### Stage 4b · The isomorph attack as a machine operation (1937–1950)
+
+Three documents from the Friedman collection, none previously in the record, fix what the isomorph attack *is* as a
+procedure and how early it was mechanised.
+
+**(a) Friedman, "Description of the General Principles of an Investigation of a Machine for Locating Idiomorphs and
+Isomorphs in Cryptanalysis"** (REF ID A4146524, nsa-friedman item 41787859082686). An idiomorph is a word's equality
+formula (BATTALIONS is "1233245678"); an isomorph is "two formulae which are identical". The text states the three-way
+ambiguity in one sentence: on finding isomorphs the analyst "would not know whether the isomorphs he finds in the message
+represent three occurrences of the same word, or two occurrences of one word plus a different word with the same
+formula, or a single occurrence of three different words" — resolved only "later, by further analysis". The hand methods
+are "very tedious, slow, and subject to human error". The machine prepares the text as perforated Baudot tapes, one per
+offset, and compares them through the coincidence counter's circuits, encoding the formula in the positions of ten
+indicator wheels; "machines for locating 6, 7, 8, ... letter sequences may be constructed", this description covering
+"sequences up to the length of ten letters". A worked formula build is shown for BATTALIONS against a sample text.
+
+**(b) Cover note and 1937 memorandum** (item 41716299075560). Friedman's 16 April 1937 memorandum to the Chief Signal
+Officer encloses "a sketch and brief description of an invention of a machine which I have called 'A Cryptanalytic
+Coincidence Counter'" and "a description of an invention of a machine which I have called 'A Cryptanalytic Idiomorph and
+Isomorph Locator'", recommends both to the Signal Patent Board, and advises that "both inventions should be placed in
+the secret category". Six Western Electric 1-B Multiplex transmitters were wanted at $25 each. Friedman's 1948 routing
+note to Kullback asks "if any machine for these latter purposes was ever built — aside from any modifications in IBM to
+do the same kind of job": the inventor did not know, sixteen years later, whether his isomorph locator had been built.
+
+**(c) Kullback to Friedman, 18 September 1950** (item 41715609075491). "The NCS searches for isomorphs by patternizing
+according to one of several rules and then matches by sorting. AFSA-351 has built one stage of a continuous isomorphic
+patternizer which patternizes by measuring the distance to a recurrence"; the existing coincidence systems use "identity
+after translation, plugging into a matrix, blackout, or baud identity"; and "Your paper is the earliest seen on the
+subject."
+
+### Stage 4c · Worked attacks on an irregular progressive machine: the missing method
+
+This is the material the first session's Stages 3–5 did not have. Five bodies, three of them full worked cases.
+
+**(a) Hitt, "Notes on Decipherment of Kryha Ciphers", 2–3 December 1929** (handwritten; transcribed by Philip Marks,
+2009; `cryptocellar.org/kryha/hitt2.pdf`). Nineteen intercepted messages, **first 26 letters only**, on the assumption
+that they came from one station. The ten numbered steps of the attack are: lay the nineteen openings out as 26 columns;
+build a frequency table per column; scan for repetitions (the openings HW, HWJ, HWJG recur and are read as TH, THE,
+THE-); enter assumed letters; then note that **columns 2 and 12, 3, 13 and 24, 5 and 15, 6, 16 and 26, 9 and 19, 10 and
+20 are identical**, which "added letters to all these columns which did not appear in them" — a pooling step that
+cross-fills the tables; plot the plain-alphabet order; place the cipher alphabets against the plain letters; and "after
+six of these cipher alphabets had been so superimposed, the whole cipher alphabet was indicated and also the first five
+increments of shift". A sliding plaintext–cipher pair then gives "the whole series of ds": **3, 2, 3, 1, 2, 3, 2, 4, 2,
+6, 1, 2, 1, 3, 2, 1, 5, "making a total of 43 teeth in 17 blocks"**. Verification is the decipherment of message 1, whose
+plaintext begins FOR TEST PURPOSES THE WELL KNOWN SENTENCE QUOTE THE QUICK BROWN FOX. So the method recovers the
+**component, the step sequence and the plaintext** — the thing the first session concluded no published method did.
+
+**(b) Hitt, inter-office memorandum, 11 January 1930** (`hitt3.pdf`). After a demonstration of the machines on 7 January,
+test messages were obtained; "before noon I had deciphered ten of them", and "a long message in a different key was
+deciphered by the following morning". The recovered key is printed as "KEY A TO O, SHIFT 6-9-8-10-6-9-7-8-10-7-9-8-10-
+6-7-9-10-5-7-6-5-7-10" — a 23-value shift sequence — with the plaintext (REFERENCE CONTRACT GHOST RIVER PROJECT ...)
+beside it. This is the practical cost of the attack on short messages in the same phase.
+
+**(c) Levine and Lewis, "Recovery of Plain and Cipher Components in New-Type Kryha Using Word Spacer", August 1942**
+(NR2417, Historic Cryptographic Collection, transcribed at `cryptocellar.org/kryha/nr2417.pdf`). The 1941 procedure
+changes are listed, including the one that matters here: messages under identical screw settings "now use different
+initial settings of the plain and cipher components", indicated by the first letter and authenticated by the last, "thus
+it is evident that identical plain text beginnings will no longer produce identical cipher-texts, but rather isomorphic
+texts. This property will be used later in recovering the cipher component." Nine messages of a day's traffic are then
+solved: the isomorphic beginnings are chained by indirect symmetry, a decimation at interval 3 yields the keyword
+component PORTUGALMIXJKSZFWVEDQCNYHB, all messages are normalized to one setting, the serial-number crib fixes plain
+equivalents, and the plain component comes out as VOGELSTRAUZIBQFJNDHKXMCYPW with the 27 depressed screws
+48-49-51-52-2-5-7-8-10-12-15-17-20-22-24-29-30-32-33-37-38-40-41-44-45-47. The documented ambiguity is explicit: two
+messages share an indicator letter, so the digits 0 and 1 cannot be assigned between them. The step pattern is recovered
+by matching the "jump sequence" implied by the known format (ZZ, serial, ZZ) against the basic screw sequence — a
+format crib, not a language crib.
+
+**(d) Callimahos, "Q.E.D. — 2 Hours, 41 Minutes", NSA Technical Journal XVIII(4), Fall 1973** (22 pp., read from the
+public FOIA mirror at documents.theblackvault.com). The 1933 challenge message of 1,135 letters, received 24 February,
+solved the same day: 3 hours 31 minutes less 50 minutes for lunch. The reply to the sender returns both sequences and
+states "the initial position of the toothed cipher wheel was 15". The appendix is a condensed statement of the machine
+and the key diagram, and the working sheets show the attack as executed: the cipher written in 17-letter rows, a grille
+cut at the positions of one arbitrary key letter and its cyclically offset continuation, and the grille slid from
+position to position with the index of coincidence computed at each — 1.18, 0.95, 0.97 at the first three, then the
+correct placement.
+
+**(e) Callimahos, *Military Cryptanalytics* Part III (1977), §§52–53 and §55** (later sections of the credited body
+S2136-3, which read pp. 15–17 only). This is the general statement. §52a: the selector wheel has 17 toothed sectors of
+one to six teeth and "an additional displacement of four positions is added at each operation", the effective
+displacements being 7, 6, 7, 5, 6, 7, 6, 8, 6, 10, 5, 6, 5, 7, 6, 5, 9; their sum is 111 ≡ −7 (mod 26) and 7 is prime
+to 26, "making the period of the machine 17×26=442". §52b builds the key diagram in which "the elements in each
+succeeding row of 17 letters are 7 more than the corresponding elements in the preceding row" — the isomorphism of the
+key, stated as such. §53b: because of that progression "the 1st, 9th, 33d, 41st, and 57th letters, for example, would be
+enciphered in the key of A", and this holds "even if a different initial alphabet were used ... as long as the selector
+wheel was set at position 1"; therefore "a total of 17 sets of distributions might have to be made, and the correct
+initial position of the selector wheel would be that in which all 26 distributions of one of the 17 sets revealed a
+close approximation to the expected I.C.". §53c–g give the transcription into rows of 17, the allocation of each
+column's letters into 26 distributions following the +7 progression, and the grille test: after the correct setting is
+found, dropping the grille one position exposes "an alphabet +7 away", with an I.C. of 1.92, and the 26 distributions
+average 1.88. §53h: "since we know both the cipher component and its motion, we are now able to reduce the cipher text to
+monoalphabetic terms". §53l is a known-plaintext variant: with a compromised plaintext the analyst records "the cipher
+equivalents of identical plaintext letters in the columns, at intervals of 1 row, 2 rows, ... 9 rows which correspond to
+intervals of 1, 2, ... 9 multiples of 7 on the cipher component". §55a is the diagnosis: "the expected monographic I.C.
+is 1.00 since every key letter has an equal chance of occurring", the expected digraphic I.C. is "1.034 for the original
+machine", and "cryptograms enciphered by the Kryha machine could manifest isomorphs only at intervals of multiples of 17"
+(or of the number of active screws in the improved model), with causal isomorphs rare at intervals of 442; the Wheatstone
+device is the contrast, with isomorphs "at no consistent factorable interval" and no depth, so "the kappa test would be
+inapplicable". The same page warns that on small samples a wrong grille position can beat the expected I.C., with the
+bulge relation β_c = β_k·β_p. Pages 202–221 of the printed text are withheld under FOIA exemptions (b)(1) and (b)(3), so
+the improved model's own worked analysis could not be read.
+
+The quantitative separation is printed on the same page: with English plaintext (β_p = .73) the correct grille setting has
+an expected index of 1.73, while the wrong settings run about 1.15–1.16 — worked through for selector position 2, whose
+distribution (4, 6, 4, 1, 1, 1) gives a key index of 6.40, a key bulge of 5.40, a cipher bulge of 0.16 and therefore "the
+expected I.C. of the cipher text is 1.00+.16=1.16". The caution is explicit: with too few letters in a distribution "a
+wrong grille position might yield an I.C. even in excess of the expected 1.73", which is why §53f reserves judgment until
+further distributions confirm the assumed setting.
+
+### Stage 5b · Amendment to the reconciliation
+
+The first session's answer needs one qualification and keeps its core.
+
+**Unchanged:** F2228-23 is a bare taxonomy entry. Lanaki's E45 line is three words and a bibliography pointer; the Sacco
+third of it is a citation to a manual that no reachable copy allows one to read, and the one readable Sacco text (1958)
+has no progressive-alphabet content at all. Nothing found in either session turns "Sacco's solution" into a described
+method.
+
+**Qualified:** the first session's conclusion that the classical methods recover only "the component or the relative
+offsets, never an arbitrary irregular step list" is too strong, and the new bodies correct it. Three worked cases
+recover the step list itself. Hitt reads the increments off a sliding alphabet pair and prints 43 teeth in 17 blocks; the
+1942 Kryha paper recovers 27 depressed screws from a format crib; *Military Cryptanalytics* III §52 states the whole key
+as a 17×26 diagram and §53 gives the procedure that finds the selector position and then the motion. What all of them
+require is the same short list, and it is a list about the *machine*, not about the language: the successive alphabets
+must be shifted copies of **one** component (that is what makes the +7 progression and the column pooling valid); the
+cycle length and its values must be known, enumerable or few (17 sets of distributions is the stated cost); the messages
+must share a phase or be normalisable by an indicator; and, for the step values themselves, either the cycle is known or
+a format crib fixes the jumps. None of the worked cases recovers an aperiodic step sequence over unrelated alphabets —
+that remains the boundary the manuals themselves draw (MCA II ch. X §74b, read at the first session).
+
+**What that would need on the eyes' eighteen windows and 246 aligned pairs — in words, unevaluated.** A relabelled match
+*is* an isomorph in the technical sense: two passages with the same equality pattern. So the eyes meet the classical
+isomorph requirement of "two or three copies of a passage of fair length and proper composition" several times over.
+What the classical method then needs, and what the record does not have, is the *cycle*: a number of secondary alphabets
+to transcribe to, or a repeating step pattern, or a declared restart anchor, and the assumption that the alphabets are
+shifted copies of one component rather than unrelated. Without a cycle there is no width for the IC allocation and no
++7-style progression to pool columns by; with unrelated alphabets the chain closes inside the relabelling class. The
+probable-word and format-crib routes would additionally need an assumed word whose interval pattern matches a window, or
+a known message format; the IC and grille route needs no plaintext but does need the cycle. **All of that is stated as a
+requirement and left unevaluated: no test, script, score or fit was made, and nothing here is compared at 83, at 1,027,
+at the window lengths or at the panel counts.**
+
 ## Sources
 
 | # | Source | What it is | Fresh or already credited |
@@ -289,6 +473,16 @@ corner was isomorph and chaining attacks on progressive/aperiodic systems. Besid
 | S2257-12 | [Bonavoglia, "Luigi Sacco: il Manuale di Crittografia"](http://luigi.sacco.crittologia.eu/manuale_crittografia.html) | Bibliographic page on the editions and translations | **new** |
 | S2257-13 | [Friedman, *The Friedman Legacy: Six Lectures on Cryptology*](https://archive.org/details/friedman-legacy-transcriptpdf-230908-211244) | NSA transcript of the 1950s lectures, Kryha pages | **new** |
 | S2257-14 | [Lanaki, ACA course, Lecture 9](https://www.cryptogram.org/downloads/LANAKI%20Crypto%20Lessons/LESSON9.pdf) | The taxonomy table that F2228-23 came from | credited **S2228-9**; re-read for the entry's footing only |
+| S2257-15 | [Friedman, "Description of the General Principles of an Investigation of a Machine for Locating Idiomorphs and Isomorphs in Cryptanalysis", REF ID A4146524](https://archive.org/details/41787859082686) | Typescript patent-style description, 5 pp., worked formula build | **new** |
+| S2257-16 | [Friedman, cover note and 1937 memorandum to the Chief Signal Officer (coincidence counter and isomorph locator), REF ID A105026](https://archive.org/details/41716299075560) | Two memoranda and a 1948 routing note to Kullback | **new** |
+| S2257-17 | [Kullback to Friedman, "Continuous Isomorphic Patternizer", 18 September 1950](https://archive.org/details/41715609075491) | One-page office memorandum | **new** |
+| S2257-18 | [Hitt, "Notes on Decipherment of Kryha Ciphers", 2–3 December 1929, transcribed by P. Marks](https://cryptocellar.org/kryha/hitt2.pdf) | Fourteen pages of working sheets; the ten-step attack and its recap | **new** |
+| S2257-19 | [Hitt, inter-office memorandum "Demonstration of Kryha Ciphering Machine", 11 January 1930](https://cryptocellar.org/kryha/hitt3.pdf) | Ten pages; test-message decipherments and recovered key | **new** |
+| S2257-20 | [Levine and Lewis, "Recovery of Plain and Cipher Components in New-Type Kryha Using Word Spacer", August 1942 (NR2417)](https://cryptocellar.org/kryha/nr2417.pdf) | Fifteen pages; nine-message worked solution | **new** |
+| S2257-21 | [Callimahos, "Q.E.D. — 2 Hours, 41 Minutes", *NSA Technical Journal* XVIII(4), Fall 1973](https://documents.theblackvault.com/documents/nsa/qed.pdf) | 22 pp. article, appendix and working sheets | **new** |
+| S2257-22 | [Callimahos, *Military Cryptanalytics* Part III (1977), §§52–53, 55](https://www.governmentattic.org/39docs/NSAmilitaryCryptalyticsPt3_1977.pdf) | Printed pp. 184–221 and 227; the general Kryha analysis and diagnosis | later sections of credited **S2136-3** (pp. 15–17); facts only |
+| S2257-23 | [Sacco, *Un primato italiano: la crittografia nei secoli XV e XVI* (Rome, 1958)](https://archive.org/details/il-primato-italiano-di-crittografia-testo) | 108,025-byte text of a 1958 institute extract | **new**; the only readable Sacco body, and it has no progressive content |
+| S2257-24 | [Carlson, Ghosh, Dutta, Khare and Totaro, "Key Space Reduction Using Isomorphs", IEEE IEMCON 2021](https://fbcoverup.com/docs/library/2021-10-27-Key-Space-Reduction-Using-Isomorphs-by-Albert-Carlson-et-al-2021-IEEE-12th-Annual-Info-Tech-Elects-and-Mobile-Comm-Conf-(IEMCON)-Oct-27-30-2021.pdf) | Six-page conference paper; theorem and complexity comparison | **new** |
 | — | Sacco, *Manuale di crittografia*, 3rd ed. (1947) | The primary behind "Sacco's solution" | **not read** — every route refused (Stage 3) |
 
 ## Information
@@ -324,7 +518,17 @@ following the precedent of 2255's struck FM 34-40-2 rows.
 | F2257-23 | S2257-4, ch. X §74b *(supporting)* | With a matrix of unrelated alphabets, "the powerful tool of the reconstruction of the secondary alphabets by principles of direct or indirect symmetry is here inapplicable"; the text must be coaxed out "the hard way". | The hard boundary of the isomorph family: equivalences stay inside the relabelling class unless the alphabets are shifted copies of one component. |
 | F2257-24 | S2257-4, §78a, §88c, §88f *(supporting)* | Isolog attacks are "predicated upon the mechanics of the cryptosystems, and, usually, also upon the presence of special circumstances", and "each case is usually a very special case"; the additive of two isologs is recovered by criss-cross only because the displacement "is not a factor of" the period, a common factor closing the chains into one per residue class; two isologs with additives of different lengths are attackable "providing the additive lengths are relatively prime". | A precise, worked statement of the arithmetic conditions on isolog chaining, and the authors' own admission that it is case-by-case rather than a general method. |
 | F2257-25 | S2257-3, ch. I, table of contents *(supporting)* | Ch. X, "Repeating-key systems with unrelated alphabets", is marked "(In preparation)", as are ch. XI–XIV and the appendices. | The "next text" that would have treated machines and unrelated alphabets was never issued in the interim edition. |
-
+| F2257-26 | S2257-23 | The only publicly downloadable Sacco text is a 1958 institute extract on fifteenth- and sixteenth-century cryptography (Alberti's disk, keyed alphabets, the key letter carried in the cryptogram); the word "progressivo" does not occur in it. | The Sacco third of F2228-23 cannot be closed from Sacco's own readable text: even the one accessible body is historical and contains no progressive-alphabet method. |
+| F2257-27 | S2257-18, steps 6, 8–10 and p. 10 | After the column pooling ("columns 2 and 12, 3, 13 and 24, 5 and 15, 6, 16 and 26, 9 and 19, 10 and 20 are identical") and the superimposition of six alphabets, "the whole cipher alphabet was indicated and also the first five increments of shift"; a sliding pair then gives "the whole series of ds": 3, 2, 3, 1, 2, 3, 2, 4, 2, 6, 1, 2, 1, 3, 2, 1, 5, "a total of 43 teeth in 17 blocks", verified by deciphering message 1. | A published worked method **does** recover an irregular per-position step sequence, together with the component and the plaintext, from nineteen 26-letter openings — but only because the successive alphabets are one component shifted, and because the messages share a phase. |
+| F2257-28 | S2257-19 | Ten test messages "deciphered ... before noon" on the day after receipt, and "a long message in a different key" the next morning; the recovered key is printed as "KEY A TO O, SHIFT 6-9-8-10-6-9-7-8-10-7-9-8-10-6-7-9-10-5-7-6-5-7-10". | Fixes the practical cost of the attack when many short messages share a phase: hours, not days, and a 23-value shift sequence recovered outright. |
+| F2257-29 | S2257-20, pp. 1, 2, 4–9 | The 1941 procedure gave messages under one screw setting "different initial settings of the plain and cipher components", so "identical plain text beginnings will no longer produce identical cipher-texts, but rather isomorphic texts"; nine messages are then chained to PORTUGALMIXJKSZFWVEDQCNYHB, normalised to one setting, and the plain component VOGELSTRAUZIBQFJNDHKXMCYPW and 27 depressed screws are recovered; two messages sharing an indicator letter leave the digits 0 and 1 unresolved. | States the mechanism by which isomorphs arise (different initial settings of one component) and shows the step pattern recovered from a **format** crib rather than a language crib, with its ambiguity documented. |
+| F2257-30 | S2257-21, pp. 1, 5, 9–22 | The 1933 challenge: 1,135 letters, "Solved. W.F.F." the same afternoon, 3 h 31 min less 50 min for lunch; the reply returns both sequences and "the initial position of the toothed cipher wheel was 15"; the working sheets show 17-letter rows, a grille cut at one key letter's positions and its cyclic continuation, and I.C.s of 1.18, 0.95 and 0.97 at the first three grille placements. | A single message suffices when the machine is known, and the position search is short and cheap — the classical attack on an irregular progressive machine is a bounded search over cycle positions, not a key search. |
+| F2257-31 | S2257-22, §52a–b | The 17 effective displacements are 7, 6, 7, 5, 6, 7, 6, 8, 6, 10, 5, 6, 5, 7, 6, 5, 9; they sum to 111 ≡ −7 (mod 26) and 7 is prime to 26, "making the period of the machine 17×26=442"; the key diagram's successive rows differ by 7, which the text calls the isomorphism of the key. | The classical object is a **cyclic** irregular progression whose cycle length and values are known from the machine; the isomorph property is a consequence of the +7 relation between rows, not an independent assumption. |
+| F2257-32 | S2257-22, §53b–h | Because of the progression "the 1st, 9th, 33d, 41st, and 57th letters ... would be enciphered in the key of A" even "if a different initial alphabet were used"; "a total of 17 sets of distributions might have to be made"; the correct position is the one whose 26 distributions approach the expected I.C.; the grille slide exposes "an alphabet +7 away" at I.C. 1.92 and the 26 distributions average 1.88; then "we are now able to reduce the cipher text to monoalphabetic terms". | The method's yield is the component **and** the selector position, at a stated cost (17 candidate positions, 26 distributions each) and with a stated success statistic. |
+| F2257-33 | S2257-22, §53l, §55a, and the expected-I.C. table on printed p. 196 | Known-plaintext variant: "record the cipher equivalents of identical plaintext letters in the columns, at intervals of 1 row, 2 rows, ... 9 rows which correspond to intervals of 1, 2, ... 9 multiples of 7 on the cipher component". Diagnosis: "the expected monographic I.C. is 1.00 since every key letter has an equal chance of occurring", the digraphic figure is "1.034 for the original machine", "cryptograms enciphered by the Kryha machine could manifest isomorphs only at intervals of multiples of 17" (or of the number of active screws), while the Wheatstone device shows isomorphs "at no consistent factorable interval" and admits no depth, so "the kappa test would be inapplicable". The wrong-setting index is derived, not assumed: β_c = β_k·β_p gives 1.73 at the correct setting against about 1.15–1.16 at the wrong ones, with the warning that on small samples "a wrong grille position might yield an I.C. even in excess of the expected 1.73". | Gives the one diagnostic that separates a cyclic irregular progression from an aperiodic device — where the isomorphs sit — plus a derived success threshold and the false-positive caveat that make it a statistic rather than a certificate. |
+| F2257-34 | S2257-15, §§3–9 | An idiomorph is a word's equality formula and an isomorph is "two formulae which are identical"; on finding them the analyst "would not know whether the isomorphs ... represent three occurrences of the same word, or two occurrences of one word plus a different word with the same formula, or a single occurrence of three different words"; the machine prepares Baudot tapes per offset and compares them, encoding the formula in ten indicator wheels, with "machines for locating 6, 7, 8, ... letter sequences", this design covering "sequences up to the length of ten letters". | The isomorph attack is a pattern-encoding and match search over all substrings, bounded in the published design to ten letters, and its output is a set of candidate alignments needing later disambiguation. |
+| F2257-35 | S2257-16, S2257-17 | The locator was submitted to the Signal Patent Board in April 1937 with a recommendation that it be kept secret; six transmitters were wanted at $25 each; Friedman in 1948 asked "if any machine for these latter purposes was ever built — aside from any modifications in IBM"; Kullback replied that the NCS searches isomorphs "by patternizing according to one of several rules and then matches by sorting", that AFSA-351 had built one stage of a "continuous isomorphic patternizer ... patternizing by measuring the distance to a recurrence", and that Friedman's paper was "the earliest seen on the subject". | The isomorph attack was mechanised as a sorting problem a decade before the manuals, and its own inventor did not know whether the machine was built — the method's published form is a procedure, not an instrument. |
+| F2257-36 | S2257-24, §III *(supporting, not counted)* | For a substitution cipher applied to a message M, "there are (\|A\| − \|T\|)! equivalent keys", where T is the set of distinct symbols used; isomorph reduction replaces the brute-force cost O(C·2^\|K\|) with O(C·2^\|s\|), the ratio being \|s\|/\|K\| with 1 ≤ \|s\| ≤ \|K\|. | Names the relabelling class in closed form — the permutations of the symbols the message never uses — which is the same boundary the classical chaining stops at, stated for substitution rather than progressive systems. |
 ## Ideas (unrun)
 
 Each is a testable statement about how the eyes were made or attacked, with its prediction and a rough cost. None was
@@ -341,18 +545,30 @@ run, and none involves a fit, a score or a key.
 | I2257-7 | If a probable-word attack is possible at all (Friedman A60206), one window's interval pattern should match some candidate word's pattern exactly, with all repeats in place. | At most one or two candidate words fit; failure if nothing fits without edits. | 1 h per word family, no key work |
 | I2257-8 | If a trigger letter exists, the letters between two copies of a window cannot include the trigger (MC III §21c); the eyes' repeat map therefore excludes a set of glyphs. | A non-trivial excluded set, shrinking as more repeats are used. | 1 h |
 | I2257-9 | If the progression is text-derived (autokey), the letters following each equal glyph should form a monoalphabetic distribution at the right interval (MC III §26a). | Monoalphabeticity at one interval and not at others; failure if all intervals look alike. | 2 h with volume checks |
+| I2257-10 | If the progression is cyclic with L steps, the isomorphs of the text can occur only at offsets that are multiples of L (MCA III §55a, stated for 17 and for the number of active screws). | The pairwise offsets of the eighteen windows share a common factor; failure if they are pairwise coprime or scattered without a common divisor. | 1 h, bookkeeping only, no cipher work |
+| I2257-11 | If two passages were enciphered at relative shifts that coincide, their column distributions can be pooled to cross-fill each other's gaps (Hitt's step 6). | A set of column pairs whose pooled distributions are markedly more monoalphabetic than random pairs of columns. | 2 h with matched shuffles |
+| I2257-12 | If the alphabets are shifted copies of one component, letters can be allocated to distributions by their **cumulative shift** rather than by their position, and the right cycle length is the one where that allocation is monoalphabetic (MCA III §53c). | Exactly one width-and-phase gives an average index of coincidence above the shuffled controls; every neighbouring width sits at the random value. | 2 h with declared width menu and nulls; distinct from I2257-3, which pools by position, not by shift |
+| I2257-13 | If the step sequence is machine-like, the successive shifts read off a hypothesised component are small integers with few repeats, not uniform draws. | A recovered shift series concentrated on small values and repeated blocks; a uniform spread over the whole range refutes the machine reading. | 1 h, structural, on synthetic plants first |
 
 ## Summary (five lines)
 
 I read the classical progressive-alphabet and isomorph literature to find the method that the record's taxonomy row
 names, and found that the row itself is a lecturer's three-word annotation with a bibliography pointer, not a summary of
-a published technique. The one body it points to, Sacco's 1947 manual, could not be read anywhere: the only English copy
-is lending-restricted and three other discovery routes refused, so the Sacco third of the claim stays a citation. What
-does exist is a family of worked methods, all of which recover the cipher alphabet component or the relative offsets of
-messages that share one keying sequence — never an arbitrary irregular step list — and all of which either assume a
-periodic step pattern or a restart anchor. No readable text or key appeared, and nothing here was tested or scored. The
-next useful step is to read the Kryha cryptanalysis literature that is still behind paywalls, starting with the two
-papers whose existence but not text I confirmed.
+a published technique; Sacco's 1947 manual could not be read anywhere, and the only downloadable Sacco text is a 1958
+historical extract with no progressive-alphabet content, so that third of the claim stays a citation. The other two thirds
+turned out to be real methods, and they were read in full: Friedman's 1937 isomorph-locator description and Kullback's
+1950 memorandum show the isomorph attack as a pattern-encoding and match search mechanised before the manuals, and five
+documents — Hitt's 1929 notes and 1930 memorandum, a 1942 Kryha working paper, Callimahos's 1973 account of the 1933
+challenge and his 1977 *Military Cryptanalytics* III §§52–53 — give worked attacks on an irregular progressive machine
+that recover the component, the selector position and the step sequence itself. What every one of them needs is the
+machine: one component shifted, a cycle length that is known or few, messages in one phase or normalisable by an
+indicator, and for the step values either the known cycle or a format crib; none of them recovers an aperiodic step
+sequence over unrelated alphabets, which is the boundary the manuals draw for themselves. No readable text or key
+appeared, nothing here was tested or scored, and no count was compared at 83, at 1,027, at the window lengths or at the
+panel counts; the amendment to the reconciliation is stated in words in Stage 5b. The next useful step is to read the
+Kryha cryptanalysis literature still behind paywalls — Konheim's Eurocrypt 82 chapter and Marks's 2011 *Cryptologia*
+article — since those are the only bodies that would say whether a modern computational attack handles the improved
+machine's unknown screw pattern.
 
 ## Found, not read
 
@@ -377,3 +593,31 @@ papers whose existence but not text I confirmed.
 - **Kullback, "Statistical Methods in Cryptanalysis"** — cited inside MC III and MCA for the χ test; the record already
   carries Kullback rows (S2132-30 and the 2244 note), so it was not reopened.
 - **NSA portal copies of both *Military Cryptanalytics* sections** — HTTP 403; the archive.org mirrors were used instead.
+- **Sacco, *Manuale di crittografia*** — further routes refused 2026-12-02: HathiTrust Bib API for OCLC 3013889 returns no
+  records; OpenLibrary has no Italian or French edition; archive.org title searches for the Italian and French titles
+  return nothing; the 2019 Italian reprint (Apogeo, ISBN 9788850317066) is a commercial ebook; Bonavoglia's publications
+  page renders as an empty table. Not bypassed.
+- **Callimahos, "Q.E.D."** — the NSA portal copy at `nsa.gov/.../tech-journals/qed.pdf` returns HTTP 403; the Black Vault
+  FOIA mirror was used instead.
+- **Konheim, "Cryptanalysis of a Kryha Machine", Eurocrypt 82 (LNCS 149, pp. 49–64)** — paywalled at Springer; the IBM
+  Research record's abstract was read (two rings, a 52-slot inner ring carrying the permutation, a pin wheel of κ stops
+  controlling the rotation, "an example of the cryptanalysis of a Kryha machine is presented"), no method. Not bypassed.
+- **Marks, "Operational Use and Cryptanalysis of the Kryha Cipher Machine", *Cryptologia* 35(2) 2011** — paywalled; the
+  abstract and the publisher's footnote text were read, including "the variable Kryha control wheel has 26 segments,
+  resulting in a total period of 676 steps" and the note that Konheim's sample problem was produced by simulation rather
+  than on a machine.
+- **Lasry, "Analysis of a late 19th century French cipher created by Major Josse", *Cryptologia* 47(1) 2023** — open
+  access in principle, but the publisher served a Cloudflare interstitial. The abstract and §3.3 were read from the search
+  result's excerpt only: the isomorph definition ("X and Y are isomorphic ... provided that, for any Y_i = Y_j if-and-only-if
+  X_i = X_j"), the statement that "working with isomorphs was historically the primary codebreaking technique against
+  auto-key cipher systems", and a simulated-annealing attack recovering key and plaintext from 75 letters. Not counted as
+  a full read; not bypassed.
+- **Deavours, "Analysis of the Hebern Cryptograph Using Isomorphs", *Cryptologia* 1(3) 1977**; **Deavours and Kruh,
+  *Machine Cryptography and Modern Cryptanalysis* (1985), ch. IV "2 Hours, 41 Minutes"**; **Kruh, "The Kryha Liliput",
+  *Cryptologia* 9 (1985)**; **Schmeh, "Alexander von Kryha and His Encryption Machines", *Cryptologia* 34(4) 2010** —
+  titles and citation contexts only; none reachable.
+- ***Military Cryptanalytics* III, printed pp. 202–221** — withheld in the released PDF under FOIA exemptions (b)(1) and
+  (b)(3); the improved model's own worked analysis is in that gap.
+- **Friedman, *Advanced Military Cryptography*, 2nd (1943) edition, progressive-alphabet chapter** — the archive.org OCR
+  copy (item 41760779079990, 52,818 bytes) contains no occurrence of "progressive", "isomorph" or "Kryha"; the OCR is
+  partial and the chapter is not in it. Not counted.

@@ -121,3 +121,44 @@ transcription of a whole page.
 35. **Bonavoglia, Sacco page**, `sacco_site_manuale.html`: the 1925 *Nozioni*, 1936 *Manuale*, 1947 third edition, French
     Payot 1951, English translation of the second edition "si ritiene che sia opera di Helen Fouché Gaines", Aegean
     reprint 1977.
+
+## Session 2 extracts (14:32 onward)
+
+Every extract below was checked by string match against the fetched file after whitespace and dash normalisation; all 21
+matched. OCR spellings kept as printed.
+
+36. **Friedman, machine for locating idiomorphs and isomorphs (REF A4146524)**, `41787859082686.txt`:
+    "two formulae which are identical";
+    "very tedious, slow, and subject to human error";
+    "This description will deal with machines for locating sequences up to the length of ten letters".
+
+37. **Friedman cover note and 1937 memorandum (REF A105026)**, `41716299075560.txt`:
+    "both inventions should be placed in the secret category";
+    "I would like to know if any machine for these latter purposes was ever built".
+
+38. **Kullback to Friedman, 18 September 1950**, `41715609075491.txt`:
+    "matches by sorting";
+    "patternizes by measuring the distance to a recurrence";
+    "Your paper is the earliest seen on the subject".
+
+39. **Hitt, 1929**, `hitt2.pdf`, step 6 and step 10: "columns 2 and 12"; "the whole cipher alphabet was indicated and also
+    the first five increments"; p. 10: "making a total of 43 teeth in 17 blocks".
+
+40. **Hitt, 1930 memorandum**, `hitt3.pdf`: "Before noon I had deciphered ten of them".
+
+41. **Levine and Lewis, 1942 (NR2417)**, `nr2417.pdf`: "but rather isomorphic texts"; "This property will be used later in
+    recovering the cipher component".
+
+42. **Callimahos, Q.E.D. (1973)**, `qed.pdf`: "The initial position of the toothed cipher wheel was 15".
+
+43. **Callimahos, *Military Cryptanalytics* III (1977)**, `mca3.pdf`, §52: "making the period of the machine 17X26=442";
+    "elements in each succeeding row of I 7 [17] letters are 7 more than the corresponding elements in the preceding row";
+    §53b: "a total of 17 sets of distributions might have to be made"; §55a: "the expected monographic LC. [I.C.] is 1.00
+    since every key letter has an equal chance of occurring".
+
+44. **Carlson et al., 2021**, `carlson2021.pdf`, §III, theorem: "For a S [substitution] cipher applied to a message, M,
+    there are (|A| -|T|)! equivalent keys", with the proof that "the partial key T -> A' contains all the information
+    required to decrypt M"; §III also states that "This reduction in the key space is due to the existence of equivalent
+    keys, which give rise to 'isomorphs'".
+
+45. **Sacco, 1958 extract**, `sacco1958.txt`, title page: "LA CRITTOGRAFIA NEI SECOLI XV E XVI".

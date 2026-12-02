@@ -34,3 +34,24 @@ record should be described in their own rows: isomorph chaining to an *equivalen
 component and the relative offsets of messages in one keying sequence (MCA §§69, 72; MC III §§41–51), neither of which
 recovers an arbitrary irregular step sequence, and both of which defer mechanical progression to a "next text" that the
 interim edition never issued.
+
+## Session 2 additions (14:32 onward, same step, same note)
+
+The second session read the worked attacks on irregular progressive machines (Hitt 1929/1930, a 1942 Kryha working paper,
+Callimahos 1973 and 1977) and the 1937 isomorph-locator documents. Four further unrun rows, in the same Tier 1 shape; lane
+1 owns `notes/IDEAS.md`.
+
+| # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |
+|---|---|---|---|---|---|
+| 10 | I2257-10 | A cyclic irregular progression of cycle length L can produce isomorphs only at offsets that are multiples of L. | The pairwise offsets of the eighteen windows share a common factor; pairwise-coprime or scattered offsets refute the cyclic reading. | Bookkeeping over the published window alignments; no cipher work. | unrun |
+| 11 | I2257-11 | Passages enciphered at coinciding relative shifts can have their column distributions pooled to fill each other's gaps. | A set of column pairs whose pooled distributions are clearly more monoalphabetic than random pairs of columns. | Declared pair list with matched shuffles. | unrun |
+| 12 | I2257-12 | If the alphabets are shifted copies of one component, letters should be pooled by cumulative shift rather than by position, and the right cycle length is the one that makes that pooling monoalphabetic. | Exactly one width-and-phase gives an average index of coincidence above the shuffled controls, with every neighbouring width at the random value. | Declared width menu, phases and nulls; distinct from I2257-3, which pools by position. | unrun |
+| 13 | I2257-13 | A machine-like step sequence consists of small integers with few repeats rather than uniform draws. | A shift series read off a hypothesised component concentrates on small values with repeated blocks; a uniform spread refutes it. | Synthetic fixed-gear plants first, then a read-only tally. | unrun |
+
+**Two-sentence summary (whole step, revised).** The step read the classical progressive-alphabet and isomorph literature
+and found that the record's taxonomy row is a lecturer's three-word annotation with a bibliography pointer, while the two
+methods it names are real: the isomorph attack was mechanised as a pattern-and-sort search by 1937, and five documents
+give worked attacks on an irregular progressive machine that recover the component, the selector position and the step
+sequence itself — always with one component shifted, a known or few-valued cycle, messages in one phase, and a format crib
+for the step values. Sacco's manual could not be read on any route and the only downloadable Sacco text has no progressive
+content, so that third of the claim stays a citation; no readable text or key appeared and nothing was tested or scored.
