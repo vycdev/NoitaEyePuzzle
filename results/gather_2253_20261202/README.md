@@ -34,15 +34,15 @@ the kantele material and the first working route into the SKVR folk-poetry corpu
 | 12:28:00 | Kantele article; pike passage located in the committed 1849 etext |
 | 12:29:00 | SKVR: `skvr.fi` redirect to the eXist app, `haku.html` form, `api/search` control probes |
 | 12:30:00-12:33:00 | eleven SKVR queries and first result pages (`umpisilmä`, `riimu`, `lukea`, `kirjoitti` inspected) |
-| 12:36:00-12:42:00 | note edits: Stage 5b, Stage 6b, three sources, one item, three amendments, two ideas |
-| 12:42:00-12:49:00 | receipts, ledger, checks, commit |
-| 12:49:00 | close |
+| 12:36:00-12:39:00 | note edits: Stage 5b, Stage 6b, three sources, one item, three amendments, two ideas |
+| 12:39:00-12:40:00 | receipts, ledger, checks, commit |
+| 12:40:00 | close |
 
 ## Split
 
 Defensible over the whole step (the first pass's 54+26 does not add inside 57 minutes): **reading about 78
-minutes** (first sitting about 43, continuation about 22, third sitting about 13), **writing about 29 minutes** (about
-16 in the first two sittings, about 13 in the third), step length about 109 minutes (11:00:30-12:49Z). About 42 minutes
+minutes** (first sitting about 43, continuation about 22, third sitting about 13), **writing about 20 minutes** (about
+12 in the first two sittings, about 8 in the third), step length about 100 minutes (11:00:30-12:40Z). About 42 minutes
 short of the 120-minute reading floor; stated, not padded.
 
 ## Counts

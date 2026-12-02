@@ -650,10 +650,10 @@ the checks. The shortfall is stated rather than padded; no unread body was count
 Third sitting, `date -u` samples: 12:25:06 (resume), 12:25:59 (journal and note read), 12:27–12:28 (wiki.gg pike-wand
 pages and the wiki-wide name search), 12:28–12:29 (Kantele article, pike passage in the committed etext), 12:29–12:33
 (SKVR redirect, `haku.html` form, `api/search` controls and the eleven queries with their first result pages), 12:33–12:36
-(result inspection: `umpisilmä`, `riimu`, `lukea`, `kirjoitti`), 12:36–12:42 (note edits), 12:42–12:49 (receipts, ledger,
-checks, commit). **Reading this sitting: about 13 minutes; writing: about 13 minutes.**
+(result inspection: `umpisilmä`, `riimu`, `lukea`, `kirjoitti`), 12:36–12:39 (note edits), 12:39–12:40 (receipts, ledger,
+checks, commit). **Reading this sitting: about 13 minutes; writing: about 8 minutes.**
 
-Whole step: `11:00:30–12:49Z`, **about 109 minutes wall clock**, of which **about 78 minutes reading** and **about 29
+Whole step: `11:00:30–12:40Z`, **about 100 minutes wall clock**, of which **about 78 minutes reading** and **about 20
 minutes writing**, plus the ledger chore. The step still sits **about 42 minutes under the 120-minute reading floor**;
 the deficit is carried from the first session's early close, and it is reported rather than hidden.
 
