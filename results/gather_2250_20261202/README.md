@@ -10,13 +10,13 @@ evidence for every quote in `notes/gather/GATHER_2250.md`, and 22 MB is far belo
 | --- | --- | --- | --- |
 | `fss.pdf` | Suomi–Toivanen–Ylitalo, *Finnish Sound Structure* (2008), Oulu repository bitstream via Wayback `20260116064219` | 1,774,078 | `bf244463e8a27b1884027916c06cb9ecdf29b477c8a5e67fa7abd2286a9961b4` |
 | `wordlen.pdf` | Kalimeri et al., arXiv 1401.6224v1 | 642,968 | `e9d1ccdb25f7f72944c62f79979e2975b332076565da29699b4ca7b0408c2aff` |
-| `r19_1007.pdf` | Ansari et al., ACL R19-1007 (morphological segmentation; Finnish/Czech data) | 373,298 | `e0e3d8f900228377de4550553670c732f6adb3683280ae54af45a1b16ffb0548` |
-| `ud_morph.pdf` | Hämäläinen et al., ACL W17-0418 | 204,259 | `7b9a6a8a244e0648fea296ad070ee6acf57823a4ccddf8147cdcccedcdc7a577` |
-| `seg2010.pdf` | Creutz & Lagus, ACL W10-2210 | 256,382 | `85c7b92fc89ba64b82a0522447e70b43e426543d8376d75a63e0a1baaf71a67a` |
+| `r19_1007.pdf` | E. Ansari et al., RANLP 2019 (R19-1007) | 373,298 | `e0e3d8f900228377de4550553670c732f6adb3683280ae54af45a1b16ffb0548` |
+| `ud_morph.pdf` | Silfverberg & Hulden, UDW 2017 (ACL W17-0418) | 204,259 | `7b9a6a8a244e0648fea296ad070ee6acf57823a4ccddf8147cdcccedcdc7a577` |
+| `seg2010.pdf` | Kohonen, Virpioja & Lagus, ACL-SIGMORPHON 2010 (W10-2210) | 256,382 | `85c7b92fc89ba64b82a0522447e70b43e426543d8376d75a63e0a1baaf71a67a` |
 | `ent1606.pdf` | Bentz & Alikaniotis, arXiv 1606.06996 | 483,782 | `8b0f0c0cc0d5aef161b346e081c87a78f35594af853d7d48da5363dfd56495cc` |
 | `ortho.html` | "Orthographic depth at two scales", arXiv 2611.13400v1 HTML | 340,589 | `39173858f62f068c599f9a5e2e0dffa11b5d4bbc2f44dbfb0c2d01554a1b61eb` |
-| `plos_ic.pdf` | PLOS ONE 14(3):e0213710 printable | 2,579,345 | `f9b6b2f1bebedc50a1e4f25533d25ed650e1864260319f2251d55482a26105ea` |
-| `multi2026.pdf` | HistCiph, ACL 2026.resourceful-4.2 | 325,699 | `493fce9541300f0b49b5e0ee03b37d1d72022dcfe166f98e08a88a95cee13ba7` |
+| `plos_ic.pdf` | Jara Vera & Sánchez Ávila, PLOS ONE 14(3):e0213710 | 2,579,345 | `f9b6b2f1bebedc50a1e4f25533d25ed650e1864260319f2251d55482a26105ea` |
+| `multi2026.pdf` | Bruton, Beloucif & Megyesi, RESOURCEFUL 2026 (2026.resourceful-4.2) | 325,699 | `493fce9541300f0b49b5e0ee03b37d1d72022dcfe166f98e08a88a95cee13ba7` |
 | `lcc2007.pdf` | Leipzig Corpora Collection, CL2007 paper | 266,287 | `0bb5beef80b40ad1c054d715b050b99090f6047784defab286c67a08d7c1534b` |
 | `parole.html` | Kielipankki parole-taajuuslista page | 54,671 | `93fe15237865eb39a6f5f53ca8b5bfc7e869dcfb87f54d441e67dae38d40fc8d` |
 | `is_noita.html` | Ilta-Sanomat Digitoday 2021-11-10 | 638,261 | `377512e99d2fefd9899b29e492aca243b55837e78f711e569015ebcda6e22f67` |
