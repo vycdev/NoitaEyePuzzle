@@ -1,3 +1,59 @@
+<!-- Step 2256 rows, lane 1, 2026-12-02 (later sitting). Reading only: no test, score, fit or measurement was run. -->
+
+**Daily summary, 2026-12-02 (step 2256, lane 1).** I read the Finnish and Karelian marking systems — farm and house marks,
+runic calendar staffs, and protective signs like the karsikko — to find out what a mark actually encoded and whether any
+of these traditions treats a mark as a letter, and nothing was decrypted, scored or measured. The answer is that the
+marks encode a name, a date or a ward: a house mark says which farm or family owns a thing, a staff mark says which day
+and which moon it is, and a karsikko says a death happened here and the dead should stop, while the only place a mark acts
+as a letter is when a rune's initial letter names a saint on a calendar. Every system also turned out to be
+orientation-free — the same mark upside down or mirrored — and to vary by a single added stroke, which is exactly the
+opposite of how a script behaves, and the argument over whether the shapes carry meaning has stayed unresolved for a
+century and a half even with tens of thousands of dated examples. Nothing readable appeared, and none was expected from a
+reading step. The next useful step is to write down, before any further shape talk, which of the four kinds of evidence
+those systems actually needed the record possesses.
+
+# Step 2256 — Finnish and Karelian marking systems: house marks, runic calendars, protective signs
+
+Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed totals: 31 sources, 25 information
+items and 12 unrun ideas** in [GATHER_2256](gather/GATHER_2256.md); receipts under `results/gather_2256_20261202/`.
+The duplicate screen passed: `riimu` was already covered as the 2017 design sheet, the SKVR wedding formula and the 1960
+Sampo proposal, and `sigil` as the 2015–16 cross-game Eye Sigil ARG; every house-mark, `puumerkki`, `bomärke`, `primstav`
+and runic-calendar term was new. The bodies include the Museovirasto guide's own definitions of karsikko and merkkpuu,
+Dahl's Åland monograph, Skånberg's 27,595-mark dissertation and its sceptical opponents, the Almanac Office's calendar
+articles, and the Swedish, Norwegian, Estonian and German house-mark articles.
+
+## Tier 1 rows (gathered — no test run)
+
+| ID | Question | Result | One numerical line |
+| --- | --- | --- | --- |
+| T2256-1 | Is the marking corner already read out? | **NOTHING new under the old terms, new under the new ones**: `riimu` hits three gather notes as design sheet / wedding formula / Sampo proposal; `puumerkki`, `bomärke`, `primstav`, `runic calendar`, `kalenterisauva` and `sigil` (as a mark system) hit nothing. | 3 old `riimu` contexts, 0 house-mark rows |
+| T2256-2 | What does `riimu` mean in ordinary Finnish? | **NOTHING for a letter**: the encyclopedia article of that name is the horse halter, and the dictionary's first sense is a stripe, scratch or cut, with the rune sense derived from scratching. | 4 physical senses, 1 derived |
+| T2256-3 | Does any Finnish marking system encode letters? | **NOTHING**: farm marks encode ownership, staff marks encode dates, karsikko marks encode a person, a date and a boundary; the one letter channel is acrophony (the m-rune for Maria) in a fixed calendar slot. | 1 acrophonic channel, 0 strings |
+| T2256-4 | Are marks orientation-bearing like letters? | **NOTHING**: a mark "är alltid detsamma" upside down or mirrored, and up/down is fixed only by an added crown; one added stroke makes a new mark instead. | 2 invariances, 1 stroke rule |
+| T2256-5 | How was a mark "read"? | **NOTHING textual**: by recognition against a known stock (village, parish, official), by rule and arithmetic (staff), or by the dead (karsikko); the clerk wrote the name and the man confirmed with the mark. | 3 reading modes, 0 decodings |
+| T2256-6 | Is there a public Finnish body on `suojamerkit` / `taikamerkit`? | **NOTHING (dated negative)**: `Taikamerkki` has no article; `Suojamerkki` redirects to the Red Cross emblem, the modern legal protective sign; the folk protective register is documented through karsikko, the drawn circle, milk-vessel crosses and the Sign of Four. | 0 headword bodies, 4 practice bodies |
+| T2256-7 | Can the Kielitoimiston sanakirja route be used from this host? | **NOTHING (external refusal)**: the host did not resolve; `suomisanakirja.fi` and `sanakirja.org` returned 403; Wiktionary supplied both headwords. | 1 DNS failure, 2 × 403 |
+
+## Ideas from step 2256 (twelve, none run)
+
+All twelve are in [GATHER_2256](gather/GATHER_2256.md) with predictions and costs; they are repeated here only as
+ledger rows. None was run, and no row makes a measurement at 83, at 1,027 or at the window lengths.
+
+| ID | Hypothesis | Prediction | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2256-1 | Shape-frequency profile as a system fingerprint: mark pools are skewed and recurrent, scripts are flat. | If the panels are a mark pool, a few shapes dominate and recur as types across panels; if a script, the profile stays flat with no privileged type. | 45 min, descriptive | unrun |
+| I2256-2 | Orientation and mirror test: marks are invariant, scripts are not. | If marks, mirror pairs are the same shape and no alignment needs an orientation; if a script, some alignment or label pair needs one. | 30–45 min, naming-free | unrun |
+| I2256-3 | Nesting test: marks form base-plus-one-stroke families. | A mark-derived inventory shows nested one-stroke families; a designed script shows mutual distinctness. | 1–2 h, shape-only | unrun |
+| I2256-4 | Attestation test as bookkeeping: attestation chains, cross-collection recurrence, a slot grammar, an orientation convention. | The record possesses none of the four, so only "compatible with several systems" is supportable. | 20 min, bookkeeping | unrun |
+| I2256-5 | Periodicity as the calendar prediction, with declared lags and a matched null. | A calendar reading predicts week- or year-scale periodicity and one panel derivable by a shift; a text predicts none in particular. | 1 h, synthetic null | unrun |
+| I2256-6 | Initial-letter channel: acrophony is the only mark-as-letter mechanism in the region. | A name list predicts high repetition of few signs; a text predicts a wider inventory used more evenly. | 1 h, naming-free | unrun |
+| I2256-7 | The ward reading tested as placement: content-independence, placement-dependence. | A ward predicts placement-dependence; a text predicts the reverse; checkable against published placement facts. | 45 min, reading only | unrun |
+| I2256-8 | Roster test: one panel as a permutation of another's signs, sharing a stock rather than a vocabulary. | A roster predicts shared stock with permuted order; a text predicts shared vocabulary with different order and lengths. | 1 h | unrun |
+| I2256-9 | Signature test: a universal recurring element (the owner) plus varying additions. | A signature predicts one element common to all panels; a text predicts none. | 30 min | unrun |
+| I2256-10 | Degradation test: late marks look like initials, not like a large flat inventory. | A late-mark reading predicts a small alphabet-like set with repetition; the published description is a large flat set. | 20 min, bookkeeping | unrun |
+| I2256-11 | Slot-grammar statement before any shape-resemblance claim. | A genuine mark-like set admits a positional description with few elements; an arbitrary set needs a rule per shape. | 1–2 h | unrun |
+| I2256-12 | The Ole Worm caution as a written rule: resemblance to a known sign is not evidence of meaning. | "These shapes look like runes, therefore letters" predicts nothing testable; the sources show such arguments were made and reversed. | 15 min, writing only | unrun |
+
 <!-- Step 2253 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-02 (step 2253, lane 1).** I read the Kalevala itself for the first time in this record — its
@@ -260,6 +316,29 @@ The fold follows the reviewed list and records that qualifier here, not as a re-
 | --- | --- | --- | --- | --- |
 | I2252-2 | For a label-permutation puzzle the attainable claim is about a plaintext class, not a key. | Pattern-only channels fix plaintext far earlier than keys (18 letters and ≥8! keys; 1,500 versus 25; H(K\|C) = H(M\|C) + log₂ of the unused-letter factorial). | written argument, 30 min | unrun |
 | I2252-10 | The one part of the key/plaintext gap a reader can measure without letter identities is the count of distinct symbols used. | The effective key space is restricted to the symbols a message actually uses (textbook practice; an identity in a solver paper), and the number of distinct ciphertext labels is observable from the ciphertext alone. | written argument only | unrun |
+
+## From step 2253 (the Kalevala: metre, editions, eyes, borrowings) — reviewed eight
+
+Eight ideas, none run, folded from [GATHER_2253](gather/GATHER_2253.md) after its journal entry. **Reviewed list**:
+-1, -2, -4, -6, -9, -11, -12, -13. Five rows are **struck and not folded**: **I2253-3** (the hidden-text-metaphor
+argument was superseded by the corpus amendment in F2253-23 and I2253-12 states the same point better), **I2253-5** (the
+three-eyed negative was answered by reading SKVR in F2253-14, so the row is a closed corpus question, not an idea),
+**I2253-7** (the 1960 Sampo-as-rune-stone proposal predicts no glyph property and needs no row), **I2253-8** (metrical
+fault-rate scoring without segmentation is a corollary of I2253-1 and I2253-2), and **I2253-10** (closes with -5 on the
+same corpus reading; the shortlist records the closure). The ledger note above already records that the 2251 table is its
+reviewed thirteen and the 2252 table its reviewed two; no 2251 or 2252 row carries a provisional label any more, so
+nothing needed correcting there in this step.
+
+| ID | Hypothesis | Prediction | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2253-1 | The Kalevala metre is inapplicable to a continuous glyph stream without declared line and word boundaries, because every published rule is stated over words and feet; a "metre screen" that imposes eight-glyph lines is testing its own segmentation. | Any metre score computed without declared boundaries is dominated by segmentation choices; with boundaries declared, the screen's power at short length is set by the 2.7% fault rate, so it cannot reject. | 1–2 h, formula and cost only | unrun |
+| I2253-2 | *Kerto* makes verse repetitive at line scale: a Kalevala-derived plaintext should show repeated 6–12-glyph islands at irregular offsets at a higher rate than prose, pairwise (couplet) rather than one long duplicate. | If the plaintext is verse-derived, repeated-island counts exceed a prose null at the couplet scale; if the record's repeats are only trigram-scale, the plaintext is not verse. | 1–2 h, with matched prose and verse nulls | unrun |
+| I2253-4 | The Crawford translation is a translation of a translation and cannot satisfy the metre, so any screen whose success depends on Crawford's line shape is measuring Schiefner's German and Crawford's English, not Finnish. | Re-basing an English crib screen on Kirby or on the Finnish 1849 text changes the fit; a Crawford-only fit will not transfer. | 1 h, reading and re-framing | unrun |
+| I2253-6 | The native Finnish puzzle genre closest to the panels is the *Krypto*: a number-per-letter substitution with a clue. Its conventions predict that solvers expect a partly given mapping and a thematic clue, not a bare ciphertext. | Retagged by genre, the *Krypto* frame predicts the observed "given letters" arguments better than a "pure cipher" frame does. | 1 h, re-tagging published proposals | unrun |
+| I2253-9 | The epic has no script, so an "inscribed message" reading borrows a later literate metaphor; the poem's own marked surface is ornament scored and split open. | A survey of published proposals finds the inscription metaphor sourced to nineteenth-century rune romanticism or to the game, never to the poem's own `kirja`; a proposal quoting the poem for a writing act will be misreading `kirjo-`. | 30–45 min, reading only | unrun |
+| I2253-11 | The game's Kalevala borrowings are objects, names and sounds, not texts: the one the wiki annotates itself is the pike-jaw kantele, and no Kalevala figure has a page of its own. | If the frame were load-bearing, a Finnish name would appear as an entity id, a file name or a computed label; the observed pattern is the reverse. | 30–45 min, re-reading proposals | unrun |
+| I2253-12 | The one corpus in this record that contains a written letter is the Ingrian material, and what it has is a letter that is **sent**, not a ciphertext that is read; "the folk poems hide a written message" and "the folk poems contain writing" are different claims with different corpora. | A hidden-writing argument citing Finnic folk poetry should quote an Ingrian letter-motif runo, which predicts a messenger and a recipient, not a key; any proposal quoting `riimu` from folk poetry should be checked against the wedding formula first. | 45 min, reading only | unrun |
+| I2253-13 | Because the metre exists so that long poems can be memorised by ear, a crib drawn from the epic should be formulaic, not a unique narrative line: a singer reproduces formulas and re-composes the rest. | A crib built on the epic has a higher hit prior for a recurring formula than for a distinctive line, and a hit on a unique line is more likely coincidence; testable on synthetic sheets only. | 45 min, reading and design only | unrun |
 
 # Step 2247 — Carlitz rank 2 and the one-variable primaries (gathering)
 

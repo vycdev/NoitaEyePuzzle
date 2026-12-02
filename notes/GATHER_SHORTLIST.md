@@ -1,5 +1,70 @@
 # Gathering shortlist · December 2, 2026
 
+## Step 2256 refresh — the ranked twenty (December 2, 2026)
+
+Re-ranked after the marking-systems reading. Nothing was run, so every entry stays **unrun**; the order changes only where
+the new rows bear on an entry. The binomial rung stays first: it is still the cheapest untested *family* at 1,600 maps,
+and its clean UNSAT would be the first count-based exclusion below rank 2. Two kinds of row are new to the list: the
+orientation/mirror test (I2256-2) and the slot-grammar precondition (I2256-11), both of which the marking sources show are
+what a "these shapes resemble a system" claim would have to pass first. The attestation bookkeeping (I2256-4) is not an
+experiment and sits after the twenty as a housekeeping item.
+
+1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the 4/4
+   gate (1–2 h, own freeze).
+2. **I2246-1** (unrun) — One shared value between two letter-moves kills every Latin-square description at once (25 min,
+   naming-free).
+3. **I2246-15** (unrun) — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle type, or
+   the whole diagonally-cyclic family dies (25–30 min, naming-free).
+4. **I2256-2** (unrun) — **New:** orientation and mirror test. Marks are the same upside down and mirrored; scripts are
+   not. Ask whether any alignment or distinct-label pair in the published inventory needs a fixed orientation (30–45 min,
+   naming-free, shape-only).
+5. **I2247-3** (unrun) — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not language,
+   would be the refutation; cycles now known to reach 40.
+6. **I2244-11** (unrun) — Kullback period scan at 83 labels over `p = 2…170` with a 1/83 null (1–2 h). The cheapest test
+   that can still refute a short period.
+7. **I2247-4** (unrun) — Rédei non-square branch only, 984 maps (45 min, naming-free). Cuts the Rédei screen by 62%.
+8. **I2246-2** (unrun) — Ratio cycle type: under the isolinear reading every ratio is a single 83-cycle (45–60 min).
+9. **I2256-1** (unrun) — **New:** shape-frequency profile as a system fingerprint. Mark pools are skewed with a stable
+   rank order across independent corpora; scripts are flat. A flat profile with no privileged type is a point *against*
+   the mark analogy (45 min, descriptive, naming-free).
+10. **I2243-1** (unrun) — Fixed-label census, family by family (90 min, naming-free). Read per family, not globally.
+11. **I2253-2** (unrun) — Couplet-scale repetition test, verse against matched prose and verse nulls (1–2 h).
+12. **I2244-5** (unrun) — Repeat-bias existence test against a no-near-identity state-machine null (1 h). The only row
+    that tests the no-double mechanism rather than a family.
+13. **I2256-11** (unrun) — **New:** state a slot grammar before any resemblance claim: shaft, elements, allowed
+    positions, few elements and many combinations. Failing to find one is a negative about the analogy, not about the
+    panels being a cipher (1–2 h, naming-free).
+14. **I2244-2** (unrun) — Return-distance ("hit") profile per candidate move (1–2 h). A minimum return distance of 2–6
+    would contradict every stateful story we hold.
+15. **I2247-5** (unrun) — Degree-≤7 priced as maps: five degree-≤5 orbits plus `x⁷` (2 h, one naming).
+16. **I2244-12** (unrun) — Halo test three to five glyphs past each window border (1–2 h). Tells a true shared state from
+    a clocked step at the only place the two differ.
+17. **I2246-20** (unrun) — Intercalate census per fit, 2×2 subrectangles (30 min per fit, naming-free).
+18. **I2244-15** (unrun) — Bit-structure audit: does any partition of the 83 labels survive all eighteen relabellings
+    (1–2 h). If one does, it is the first non-equality structure in the record.
+19. **I2256-3** (unrun) — **New:** nesting test. Marks form base-plus-one-stroke families; designed scripts do not. Nested
+    families would support a mark reading and weaken a text reading (1–2 h, shape-only).
+20. **I2247-8** (unrun) — Finnish double-letter budget: about 86 doubles expected in 1,027 letters, zero observed
+    (30 min, no naming). A cheap denominator for every Finnish-plaintext story.
+
+After the twenty, as housekeeping: **I2256-4** (unrun, 20 min) writes down that the record has none of the four kinds of
+evidence these systems needed (attestation chains, cross-collection recurrence, a slot grammar, an orientation
+convention), so "the shapes resemble a marking system" is not a supportable claim in either direction. Then, unranked:
+I2256-6 (initial-letter channel), I2256-8 (roster test), I2256-9 (signature test), I2256-10 (degradation test), I2256-7
+(ward-as-placement), I2256-5 (calendar periodicity), I2256-12 (the Ole Worm rule), I2253-9, I2253-11, I2253-12,
+I2253-13, and the rest of the 2244/2246/2247 rows as before.
+
+### What the marking reading changed
+
+It changed no measured fact — nothing was run — but it changed the *ranking logic* in three ways. First, the cheapest
+informative shape test in the record is no longer a family test but an orientation test (I2256-2): if the inventory is
+closed under mirroring, every "these are letters" story has to explain why a script would be orientation-free, and that
+is answerable without a key. Second, "the shapes resemble runes or marks" is now a claim with a known failure history
+(Ole Worm's `runae familiares`, the Rehnberg–Skånberg dispute), so resemblance arguments are demoted below any test that
+can return a negative (I2256-12 as a written rule). Third, the calendar analogy earns its own cheap prediction
+(I2256-5): a calendar is read by rule, so it predicts periodicity and derivability by shift, which is testable with
+declared lags and a null and does not need a key either.
+
 ## Step 2253 refresh — the ranked twenty (December 2, 2026)
 
 Re-ranked after the Kalevala reading and the lane-1 corrections. No test was run, so the order is unchanged where
