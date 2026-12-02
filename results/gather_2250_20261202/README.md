@@ -149,8 +149,8 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 ## Measured time
 
 Start `2026-12-02T08:59:56Z`; first closeout `2026-12-02T10:09:47Z`; continuation sitting 1 10:12:59–10:26;
-continuation sitting 2 10:24:53–10:45. Total wall time from start to final closeout: **105 minutes**, with reading ending at the
-continuation's 110-minute target inside the write-and-check turnaround. Reading was distributed: Stages 1–4 in the first
+continuation sitting 2 10:24:53–10:39. Total wall time from start to final closeout: **99 minutes**, eleven short of the
+continuation's 110-minute reading target; the shortfall is recorded in the note's Clock section rather than padded. Reading was distributed: Stages 1–4 in the first
 sitting to about 09:30; source completion and verification to 10:09; then seven new sources in sitting 2 (the 2020 review, four
 Finnish Wikipedia bodies, the Kielikello derivation review and its Wikipedia corroboration), two new information items
 (F2250-27 gradation, F2250-28 derivation) and two "Found, not read" rows (the 1991 grapheme study set aside as 2247's corner, and
