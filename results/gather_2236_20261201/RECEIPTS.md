@@ -226,3 +226,27 @@ The correction: the note's first sitting had recorded the card-cyclic-to-random 
 `36,228` chars) shows t = (3/2) n log n + cn, i.e. **550.1** at n = 83, which is 2.25× the
 random-to-random figure and 3× the transposition figure, not 1.5× either. The note now says 550.1 and
 records the correction in place.
+
+## Citation audit of the first sitting (re-fetched, verification only)
+
+Because the arithmetic audit found one first-sitting error, the load-bearing quotations of the first
+sitting were re-checked against re-fetched public copies (hashes below; not credited again):
+
+| check | source, location | ok |
+| --- | --- | :--: |
+| T(e)=1/n, T(τ)=2/n²; c=(k−½n log n)/n; TV < b e^{−2c} | DS1981 (1.1), (1.4), Thm 1 | ✓ |
+| parity ½(1+(−1)^k(1−2/n)^k); Bell's card-1 formula | DS1981 §5 p. 178 | ✓ |
+| Thm 9.2 two-sided shape; multiplicity (n−1)²; Matthews credited with both cutoffs | Saloff-Coste §9.2 pp. 327–328 | ✓ |
+| Prop 8.4; Ex. 8.9; Example 12.8; (8.5) identity probability; Ex. 18.2/18.3/18.5; Prop 18.4; Prop 23.2 | LPW §8.2, §12.3, §18, §23 | ✓ |
+| Thm 3 binomial law; Table 3 rows 78/104; Table 2 Premo row (548, 513 at m=8,10); Table 4 (9.43, 10.05) | Bayer–Diaconis | ✓ |
+| Cor. 2.4; Table 3 (.367/.200/.103 at 4/5/6); Prop. 4.1 (initial most likely, reverse least); Remark 2.10 (½ log₂ n) | Assaf–Diaconis–Soundararajan | ✓ |
+
+No further errors were found; the one correction stands as recorded above.
+
+| Body | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `ds1981.pdf` (re-fetched) | 925947 | `3b8bbd8293e3de24889ae65defde46e4c7cecbff9e472387984068ff3401a3a4` |
+| `lsc.pdf` (re-fetched) | 753290 | `9014674f644a384e4a566f1d61f972ab5d1f7874f80dc0701ee7d4619e7dfaae` |
+| `lpw.pdf` (re-fetched) | 4855824 | `9ef39f9467d9647ff3f5e8747b9ce24b7a90d13be2f8156fbd827b95b661a772` |
+| `bd.pdf` (re-fetched) | 2642410 | `ce80f882f97d0319c1f0592e432960506baf25f89ab99474c664dde058ab5dd9` |
+| `ads.pdf` (arXiv:0908.3462) | 323803 | `55361f44f2a073f9747d654d24c09098a7c1c1b9e57812a38daffa78de28294a` |

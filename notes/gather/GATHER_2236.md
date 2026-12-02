@@ -822,11 +822,13 @@ recorded rather than padded; it read thirteen bodies to the sections cited (the 
 
 **Continuation sitting.** Resumed 2026-12-01 23:45:13 UTC in the same step, read the sixteen new bodies
 S2236-14..29 to the sections cited, ran a 65-check arithmetic audit (which corrected one first-sitting
-number, §2's card-cyclic time), and closed the note at 00:1x UTC. Measured wall clock: 39 minutes in the
-first sitting plus about 32 in the continuation, **about 71 minutes for the step**, of which roughly 60
-were reading. The continuation prompt's 110-minute marker (23:04 → 00:54 UTC) was **not** reached: the new
-bodies and their verification were finished before it, and the remaining time was left unused rather than
-padded with re-reading. Nothing already transcribed in the first sitting was re-read for credit; the one
-exception is Bernstein–Nestoridi Cor. 19, re-fetched solely to re-check the corrected number. Stage
-checkpoints, the fetched-body pins, the exact-riffle output, the profile arithmetic and the audit are in
+number, §2's card-cyclic time), re-checked the first sitting's load-bearing quotations against DS1981,
+Saloff-Coste, LPW, Bayer–Diaconis and Assaf–Diaconis–Soundararajan (no further errors), and closed at
+00:13 UTC. Measured wall clock: 39 minutes in the first sitting plus about 30 in the continuation,
+**about 69 minutes for the step**, of which roughly 60 were reading. The continuation prompt's
+110-minute marker (23:04 → 00:54 UTC) was **not** reached: the new bodies and both audits were finished
+before it, and the remaining time was left unused rather than padded with re-reading. Nothing already
+transcribed in the first sitting was re-read for credit; the re-checked quotations and Bernstein–Nestoridi
+Cor. 19 were fetched only for verification. Stage checkpoints, the fetched-body pins, the exact-riffle
+output, the profile arithmetic and the audit are in
 [results/gather_2236_20261201/](../../results/gather_2236_20261201/).
