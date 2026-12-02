@@ -31,3 +31,9 @@ Update to an existing entry, not a new idea: **I2245-23** (dating the trigram ge
 F2258-1. **Already covered, not counted:** music mappings (S2159-1), PAM5 (S2157-21/-28/-29), braille
 (S2133-27, S2219), the 83-versus-57 question (F2245-43), and the "rotate/reflect" family itself
 (S2159-14, I2205-1).
+
+Continuation 2 (15:55–16:04Z) added no body and so no row: `silmä`/`noita silmä` return 0 GitHub repositories,
+`noita eye glyph` 10 and `noita eye in:name` 31 whose eye names are all already in the record, `noita eyes in:readme`
+46 likewise, the `created:>2026-01-01` slice's only eye item is `kylegrover/eyeyeye` (already read), the `noita-eyes`
+topic page is empty, GitLab `noita eyes` returns `[]`, Codeberg answers 429 again, and Kaggle's 10 Noita datasets are
+Dheerov's 2024 spell/perk sheets. Counts therefore stay 9 sources / 10 information items / 3 ideas.

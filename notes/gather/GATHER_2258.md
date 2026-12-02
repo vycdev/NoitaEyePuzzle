@@ -40,15 +40,19 @@ font work, dataset dumps, dated claims — and does any of it give a body, a dat
 | 15:33:58 | continuation session starts; reads this note, the receipts, the manifest and the last commits | — |
 | 15:35–15:51 | reading pass 2 (continuation): the shared-repo name sweep, the `Null-H3x` owner page and solver repository, the GitHub `noita`/`noita-eye` topic pages, sourcehut, Hugging Face models and spaces, npm, Bitbucket, GitLab `trigram` and the two GitLab user pages, five authors' gist pages, one grep.app retry, one Wayback attempt | 16 min |
 | 15:51–15:55 | writing pass 2: this clock correction, the Stage 5 section, S2258-9, the receipts, the artifact-budget check, commit and push | 4 min |
+| 15:55–16:04 | continuation 2: final route controls — GitHub `silmä noita`, `noita silmä`, `noita eye glyph`, `noita eye in:name`, `noita eyes in:readme`, `created:>2026-01-01`, topic `noita-eyes`; GitLab `noita eyes`; Codeberg retry; Kaggle dataset index | 9 min |
+| 16:04–16:12 | writing pass 3: this row, the Stage 5 control paragraph, the receipts, the artifact-budget check, commit and push | 8 min |
 
-Measured wall time **14:14:17 → 15:55Z (101 minutes)**. Across the two sessions roughly **73 minutes** were spent reading
-pages or result lists (57 in the first session by its own count, 16 in the continuation), about 18 minutes went to
-fetching and screening, and about 26 to writing; the split is approximate because fetching and reading interleave, and
+Measured wall time **14:14:17 → 16:12Z (118 minutes)**. Across the three sessions roughly **82 minutes** were spent reading
+pages or result lists (57 in the first session by its own count, 16 in the 15:34 continuation, 9 in the 15:55 one), about
+20 minutes went to fetching and screening, and about 34 to writing; the split is approximate because fetching and reading
+interleave, and
 quote verification overlapped the writing. The reading floor of 120 minutes was **not** reached; the continuation's
 stopping rule (110 minutes since 14:14) was, and the two agree to within the session gap. The reason is recorded rather
 than smoothed over: the code layer closed after seven bodies, and every further route tried in the continuation — topic
 pages, author gists, sourcehut, Hugging Face, npm, Bitbucket, two GitLab user pages, one full-text code index and one
-archive — answered with a closure, a refusal or an unrelated result. Stages 1–5 of the programme were completed; Stages
+archive — answered with a closure, a refusal or an unrelated result, and the final 15:55 pass of query variants added
+only names already in the record. Stages 1–5 of the programme were completed; Stages
 3 and 5 produced closures, not bodies, which is what the material supports.
 
 ## Stage 1 — inventory and duplicate screen (passed)
@@ -171,6 +175,21 @@ remains unread.
 **What is new.** One body, `h3x-cipherops` (S2258-9). Its eye document is a summary of the author's own `Eyes` record,
 so only the repository's separate existence, its stated intent and its "Ruled Out" table are new; no new information
 item is counted from it (the model and the corpus source are already in the record through S2245-50 and S2215-17).
+
+**Continuation 2 (15:55–16:04) — the last query variants, all closures.** Six further GitHub API queries were run to
+test whether the census missed a differently named body: `silmä noita` and `noita silmä` return **0/0**; `noita eye
+glyph` returns **10** repositories, all already read (`SirCapybar/NoitaEyeGlyphResearch`, `ToboterXP/EyeGlyphs`,
+`codewarrior0/noita-eye-glyph-analyses`, `Azertinv/cipher_fuzzer`, `lastCoyotes/eyeGlyphs`, `FortunesFavored/
+NoitaEyeGenCompiler`, `ChrisMzz/noita-math-models`, `Robert-Crabtree/EyeCrypt` and two empty titles); `noita eye in:name`
+returns **31** and `noita eyes in:readme` **46**, and every eye-relevant name on both first pages (`dshebib/
+noita-eyes-vectorized`, `ThePhoenix78/Noita_Eyes_Tool`, `FortunesFavored/NoitaEyesComplete`, `–/NoitaEyePy`,
+`luna-niemitalo/NoitaEyeMystery`, `CptButtocks/NoitaEyes`, `Null-H3x/h3x-cipherops`) is already in the record; the
+`created:>2026-01-01` slice returns **369** repositories sorted by update, whose only eye item is the already-read
+`kylegrover/eyeyeye` (pushed 2026-11-30); and the `noita-eyes` topic page answers **200 with no repository cards**, as
+`noita-eye` did. GitLab `noita eyes` returns **`[]`**. Codeberg's search answers **429** again (the fourth route
+refusal). Kaggle's public dataset index returns **10** Noita datasets, all Dheerov's 2024-04-07 spell, perk and alchemy
+sheets and none about the eyes. No new body, so no source, information or idea row is added by this pass; it is the
+control that closes the naming variants the census could plausibly have missed.
 
 ## Sources
 

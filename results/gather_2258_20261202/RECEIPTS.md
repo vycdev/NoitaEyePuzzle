@@ -70,3 +70,17 @@ listed in `MANIFEST.md`; nothing is reprinted here beyond one short line per bod
 The full repository-name sweep (all 56 names against `notes/`, one `rg -F -f` pass) matched **56/56**, so every query hit
 is at least named in the record. Bulk HTML for the second-pass pages was reduced to `continuation_evidence.txt`,
 `npm_first_page.txt` and the JSON files listed in `MANIFEST.txt`; deleted pages are named in the evidence file.
+
+## Continuation 2 routes (15:55–16:04Z, 2026-12-02)
+
+| Route | Answer | Result |
+| --- | --- | --- |
+| GitHub `silmä noita`, `noita silmä` | 200, **0 / 0** | no repository |
+| GitHub `noita eye glyph` | 200, **10** | all already read: SirCapybar, ToboterXP, codewarrior0, Azertinv, lastCoyotes, FortunesFavored/NoitaEyeGenCompiler, ChrisMzz, Robert-Crabtree/EyeCrypt, two empty |
+| GitHub `noita eye in:name` | 200, **31** | first page all already read (SirCapybar, FortunesFavored/NoitaEyesComplete, codewarrior0, CptButtocks, ThomasElvangMoeller, Luucid, FortunesFavored/NoitaEyePy, luna-niemitalo) |
+| GitHub `noita eyes in:readme` | 200, **46** | eye-relevant first-page names already read; the rest are mods, seeds, engine patchers |
+| GitHub `noita created:>2026-01-01` sorted by update | 200, **369** | only eye item is the already-read `kylegrover/eyeyeye` (pushed 2026-11-30) |
+| `github.com/topics/noita-eyes` | 200, **0** repository cards | empty topic, like `noita-eye` |
+| GitLab `projects?search=noita eyes` | 200, **`[]`** | none |
+| `codeberg.org/api/v1/repos/search?q=noita` (fourth attempt) | **429** | refused, not bypassed |
+| Kaggle dataset index `search=noita` | 200, **10** datasets | all Dheerov's 2024-04-07 spell/perk/alchemy sheets; no eye dataset |
