@@ -83,7 +83,7 @@ signs, the Swapper writer's live blog (three posts), one early-metroidvania arti
 ≈ 38 writing**, over about 1 h 23 min of wall clock (15:05–16:28). The 120-minute reading floor was again **not met**; the
 cause is recorded rather than padded.
 
-## Continuation 3 (16:29–17:05 UTC) — the player's comment and the strikethrough
+## Continuation 3 (16:29–16:48 UTC) — the player's comment and the strikethrough
 
 The step was resumed at **16:29 UTC** with the instruction to keep reading new bodies and not to re-read anything already in
 the note. Clock reads: **16:29**, **16:32**, **16:35**, **16:36**, **16:40** and **16:42**, plus the closing commit timestamp. Reading
