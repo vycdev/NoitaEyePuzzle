@@ -1,5 +1,70 @@
 # Gathering shortlist · December 2, 2026
 
+## Step 2259 refresh — the ranked twenty (December 2, 2026)
+
+Refreshed after the lane-1 fold of steps 2254 and 2255 and after the step-2256 review struck nine of its own rows. The
+step-2259 reading (makers' earlier-game scripts) added no new experiment, so the order changes only where a struck row
+leaves a gap or where a newly accepted row is cheap and decisive. Nothing was run; **every entry below is unrun**.
+
+The struck 2256 rows are not cited in this refresh; the earlier 2256 section below is kept as history, and its citations
+of I2256-4, -9, -10, -11, -12, -13, -14, -16 and -17 are void. The eight surviving
+2256 rows are I2256-1, -2, -3, -5, -6, -7, -8 and -15.
+
+1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the 4/4
+   gate (1–2 h, own freeze). Still the cheapest untested *family*; a clean UNSAT would be the first count-based exclusion
+   below rank 2.
+2. **I2246-1** (unrun) — One shared value between two letter-moves kills every Latin-square description at once (25 min,
+   naming-free).
+3. **I2246-15** (unrun) — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle type, or
+   the whole diagonally-cyclic family dies (25–30 min, naming-free).
+4. **I2256-2** (unrun) — Orientation and mirror test: marks are the same upside down and mirrored, scripts are not; ask
+   whether any alignment or distinct-label pair needs a fixed orientation (30–45 min, naming-free, shape-only).
+5. **I2247-3** (unrun) — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not language,
+   would be the refutation.
+6. **I2244-11** (unrun) — Kullback period scan at 83 labels over `p = 2…170` with a 1/83 null (1–2 h). The cheapest test
+   that can still refute a short period.
+7. **I2247-4** (unrun) — Rédei non-square branch only, 984 maps (45 min, naming-free).
+8. **I2246-2** (unrun) — Ratio cycle type: under the isolinear reading every ratio is a single 83-cycle (45–60 min).
+9. **I2256-1** (unrun) — Shape-frequency profile as a system fingerprint: mark pools are skewed with a stable rank
+   order, scripts are flat (45 min, descriptive, naming-free).
+10. **I2243-1** (unrun) — Fixed-label census, family by family (90 min, naming-free). Read per family, not globally.
+11. **I2255-9** (unrun) — Nine messages as nine restarts of one state: a `r × c` restart design with an exact-equality
+    statistic only; if one state persists across bodies, an across-body repeat statistic exceeds the within-body one
+    (1 h, naming-free). The cheapest test of the "one machine, nine traces" story that needs no key.
+12. **I2255-7** (unrun) — Two independent alignments implying different periods force their gcd: a Fine–Wilf
+    consequence that can exclude a two-period reading with no language model (45 min, bookkeeping).
+13. **I2255-20** (unrun) — No legibility gradient: on the best near-miss keys the far-end legibility should stay at
+    chance while a transposition control shows a long legible run, so a "nearly working" score means a wrong model
+    (1–2 h, re-scores existing near misses only).
+14. **I2253-2** (unrun) — Couplet-scale repetition test, verse against matched prose and verse nulls (1–2 h).
+15. **I2244-5** (unrun) — Repeat-bias existence test against a no-near-identity state-machine null (1 h). The only row
+    that tests the no-double mechanism rather than a family.
+16. **I2244-2** (unrun) — Return-distance ("hit") profile per candidate move (1–2 h). A minimum return distance of 2–6
+    would contradict every stateful story the record holds.
+17. **I2256-15** (unrun) — Split-record (tally) test: if the aligned pairs are two halves of one record, their
+    differences should be noise; a text predicts them meaningful (1 h, with null).
+18. **I2255-8** (unrun) — Monotone relabelling is the expensive hypothesis, not the cheap one: if the same windows fail
+    under order-preserving relabelling first, survival implies a permutation rather than a shift (1 h, naming-free).
+19. **I2244-12** (unrun) — Halo test three to five glyphs past each window border (1–2 h). Tells a true shared state from
+    a clocked step at the only place the two differ.
+20. **I2256-3** (unrun) — Nesting test: marks form base-plus-one-stroke families; designed scripts do not (1–2 h,
+    shape-only).
+
+After the twenty, unranked and still unrun: **I2256-6** (initial-letter channel), **I2256-7** (ward-as-placement, with
+the merged contained-letter census), **I2256-5** (calendar periodicity, with the merged bounded-inventory census),
+**I2256-8** (roster test), **I2255-4**, **I2255-10**, **I2255-14**, **I2255-15**, **I2255-16**, **I2255-17**,
+**I2255-18**, **I2255-21**, **I2255-22**, and the 2254 corpus rows T2254-1 to T2254-20, which are coverage and
+provenance checks rather than experiments against the panels.
+
+### What the 2259 reading changed
+
+Nothing measured, because nothing was run. It changes one prior only: across three earlier games the makers' constructed
+or hidden writing is *readable once found* — ESA's alien script is a glyph-for-letter substitution of English cued by one
+bilingual sentence, Baba Is You's hidden texts are ordinary English (in-world sign commentary, a joke strategy guide,
+hidden rule text), and The Swapper's terminals are plain-English documents hidden by placement. No earlier maker game
+contains a non-English symbol stream with an unreadable plaintext, so "the makers built a script" survives as a
+possibility only for a script of the ESA kind, which predicts a crib and a solvable mapping.
+
 ## Step 2256 refresh — the ranked twenty (December 2, 2026)
 
 Re-ranked after the marking-systems reading and its continuation. Nothing was run, so every entry stays **unrun**; the

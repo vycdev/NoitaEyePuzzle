@@ -1,3 +1,64 @@
+<!-- Step 2259 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
+
+**Daily summary, 2026-12-02 (step 2259, lane 1).** I read the writing the makers actually put on screen in their three
+earlier games — the alien-language terminals in Environmental Station Alpha, the hidden text in Baba Is You, and the
+terminal logs in The Swapper — together with the makers' own notes and five written post-mortems about them, and I decoded
+nothing, tested nothing and counted no glyph. The answer is that only Environmental Station Alpha invents a script, and it
+turns out to be a plain letter-for-letter substitution of English taught by one sentence printed in both languages, whose
+decoded content is only directions to places in the game. Baba Is You has no cipher at all: its letters are ordinary
+English letters you push around, its hidden things are the maker's own English design notes on signs inside old levels,
+one joke strategy guide for a game that does not exist, and rules you can hide so that players must guess them from
+behaviour. The Swapper puts its writing behind fake walls and the writing is ordinary memos, manifests and letters, with
+the nearest thing to a cipher being cryptic English sentences shown as you pass the talking stones. No readable Eye text
+appeared, and the useful result is a habit worth writing down before the next experiment: when these makers find something
+too obscure they add a clue or cut it and explain why, so the next step is to state what a clue for the eye panels would
+look like and then go looking for one.
+
+# Step 2259 — what the makers' earlier games actually encode
+
+Reading only. Full note with links, quotations and the scope of each read: [GATHER_2259](gather/GATHER_2259.md); receipts
+in `results/gather_2259_20261202/`. **23 new bodies, one re-read and three dated refusals; 25 counted information items;
+10 unrun ideas.** No Eye input, no glyph count, no fit, no test, no download, no login, no contact.
+
+The three bodies that mattered, in one line each: ESA's alien script is a **glyph substitution of English** cued by a
+bilingual sentence and carrying only location hints; Baba Is You's hidden writing is **English prose** (maker notes on
+signs, a joke strategy guide, hideable rule words); The Swapper's terminals are **documents in English hidden by
+placement**, with an in-fiction argument that its telepathic aliens would not need language at all. The only substitution
+alphabet in the makers' earlier work therefore ships with a crib and was solved by players within days. When this maker
+finds a solution too obscure, the documented response is to cut the level and say why, not to leave it bare.
+
+## Tier 1 rows (gathered — no test run)
+
+| ID | Question | Result | One numerical line |
+| --- | --- | --- | --- |
+| T2259-1 | What does Environmental Station Alpha's alien script encode, and how is it cued? | **NOTHING new for a letter stream; the script is a substitution of English**: a bilingual sentence ("Learn their language well") is the crib, the wiki calls it "a made-up language", and every decoded passage is navigation. | 1 stub page, 1 dated review, 1 already-credited table |
+| T2259-2 | Does Baba Is You contain a constructed script? | **NOTHING**: no cipher anywhere; letters are Latin objects, hidden text is maker commentary and a joke guide, and `TEXT ON TILE IS HIDE` hides the rules themselves. | 26 + 16 level pages queried, 26 quoted signs found |
+| T2259-3 | Does The Swapper's terminal writing encode anything? | **NOTHING**: 23 Logs and 10 Messages are formatted English documents and dated letters; the hiding is spatial (fake walls, no map icon). | 33 entries read in full |
+| T2259-4 | Is there a dated public account of a player solving a maker-invented script? | **YES, one family**: the ESA cypher guide of 2015-04-26 (already credited) and an independent 2017-12-28 review saying "I managed to solve the language". No equivalent exists for Baba or The Swapper because there is no script to solve. | 2 dated accounts |
+| T2259-5 | Is the eye motif in these games textual? | **NO**: in ESA the eye is a reward signal, an accompanying icon and the image the station becomes in the maze ending. | 3 roles, 0 texts |
+| T2259-6 | Does the maker's practice support leaving an obscure solution bare? | **NO**: the Museum commentary records a level cut because a solution component "was a bit too esoteric", and the 2015 post-release note records reworked hints. | 1 cut-and-explained case, 1 hint rework |
+| T2259-7 | Do the makers' written post-mortems discuss hidden content? | **NOTHING**: Purho's five written postmortems cover prototyping, juice, playtesting and art cost; none mentions a message, cipher or alphabet. | 5 postmortems, 0 hits |
+| T2259-8 | Does the general encyclopedic record of these games cover their hidden writing? | **NO**: both Wikipedia articles have zero relevant terms, and the English ESA wiki has a one-sentence script stub. The hidden layer lives in guides, wikis and the games. | 2 articles, 0 terms |
+
+## Ideas from step 2259 (ten, none run)
+
+All ten are in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs; none was run. None evaluates a number at
+83, at 1,027 or at the window lengths. Lane-1 note: `notes/pending/step2257_IDEAS_ROWS.md` is left in place (step 2257 is
+still running) and no `step2258` pending file existed at this run; neither was folded.
+
+| ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2259-1 | An ESA-style substitution must ship a crib somewhere. | Predicts at least one bilingual passage or labelled key: a glyph run aligned with a known-language phrase. Absence is unsupported, not excluded. | 1–2 h, reading only | unrun |
+| I2259-2 | An invented *font* substitutes letter-for-letter and keeps a bounded inventory with punctuation. | Predicts a small complete inventory with punctuation and an alphabet-sized membership; a non-linguistic stream predicts neither. Shape/bookkeeping, no count at 83. | 1–2 h, naming-free | unrun |
+| I2259-3 | Hidden-by-placement and hidden-by-substitution fail differently. | Placement-hiding predicts legibility wherever the text is visible plus a visibility trigger; substitution predicts illegibility everywhere until a mapping is found. | 30–45 min, reading only | unrun |
+| I2259-4 | The makers' practice predicts a route in, or a cut, rather than a bare puzzle. | Predicts that any claimed Eye-like puzzle has a documented hint route or a maker statement of deliberate difficulty. The eyes have one confirmatory sentence and no route. | 1 h, bookkeeping | unrun |
+| I2259-5 | Meaning-in-rules is the group's other hiding method and ships with a plain-language key. | If the eyes carry a meaning, this precedent predicts a maker explanation eventually; its absence after six years is a datum, not a proof. | 30 min, reading only | unrun |
+| I2259-6 | A coherent but wrong reading can "finish" a puzzle, and the maker knows it. | Predicts that near-miss fits will look self-consistent rather than broken, so fit alone cannot identify the intended plaintext. | 1 h, design reading | unrun |
+| I2259-7 | The maker's earlier *letter* puzzles are the right comparison class, not his symbol game. | Abstractica's cryptogram levels (already on record) predict a word answer reached from a readable clue; a symbol stream predicts no word answer. | 45 min, reading only | unrun |
+| I2259-8 | These makers avoid inventing languages when a real one will do. | Predicts that any Eye crib, if it exists, is a sentence rather than a table. | 30 min, bookkeeping | unrun |
+| I2259-9 | Public documentation is a poor sample of what shipped. | Predicts that "nobody documented X" is weak evidence about the eyes, and that any negative must name its source layer. | 20 min, bookkeeping | unrun |
+| I2259-10 | In-world maker notes are a distinguishable register from puzzle text. | A note reading predicts a first-person, past-tense, design-directed voice with optional reading. The published panels carry none of these, so a note reading needs an author voice the panels lack. | 45 min, reading only | unrun |
+
 <!-- Step 2256 rows, lane 1, 2026-12-02 (later sitting). Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-02 (step 2256, lane 1).** I read the Finnish and Karelian marking systems — farm and house marks,
@@ -18,7 +79,7 @@ the four kinds of evidence those systems actually needed the record possesses.
 # Step 2256 — Finnish and Karelian marking systems: house marks, runic calendars, protective signs
 
 Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed totals: 87 sources, 35 information
-items and 17 unrun ideas** in [GATHER_2256](gather/GATHER_2256.md) (31/25/12 after the first sitting; continuation 1 added
+items and 17 ideas, of which the review kept eight as ledger rows** in [GATHER_2256](gather/GATHER_2256.md) (31/25/12 after the first sitting; continuation 1 added
 49 sources, three items and three ideas; continuation 2 added seven sources, seven items and two ideas); receipts under
 `results/gather_2256_20261202/`.
 The duplicate screen passed: `riimu` was already covered as the 2017 design sheet, the SKVR wedding formula and the 1960
@@ -44,30 +105,67 @@ articles, and the Swedish, Norwegian, Estonian and German house-mark articles.
 | T2256-11 | Is there a complete non-writing grammar in the region? | **YES**: the reindeer earmark has named cuts, a fixed reading order, a spoken recitation, a register and about 12,000 combinations — and still encodes only an owner. | 15 cut names, 1 register, 0 words |
 | T2256-12 | Can the online Kielitoimiston sanakirja be read without a session? | **NOTHING (external refusal)**: every API endpoint answered 401 Authentication Error; no anonymous session was created because the record forbids logins. | 3 endpoints, 1 × 401 each |
 
-## Ideas from step 2256 (fifteen, none run)
+## Ideas from step 2256 (eight, none run)
 
-All fifteen are in [GATHER_2256](gather/GATHER_2256.md) with predictions and costs; they are repeated here only as
-ledger rows. None was run, and no row makes a measurement at 83, at 1,027 or at the window lengths.
+All eight are in [GATHER_2256](gather/GATHER_2256.md) with predictions and costs; they are repeated here only as
+ledger rows. None was run, and no row makes a measurement at 83, at 1,027 or at the window lengths. The step's review
+kept these eight and struck nine: I2256-4, -9, -10, -11, -12 and -17 removed as out of scope for the corner, and
+I2256-13, -14 and -16 merged into I2256-7, I2256-6 and I2256-5 respectively.
 
 | ID | Hypothesis | Prediction | Rough cost | Status |
 | --- | --- | --- | --- | --- |
 | I2256-1 | Shape-frequency profile as a system fingerprint: mark pools are skewed and recurrent, scripts are flat. | If the panels are a mark pool, a few shapes dominate and recur as types across panels; if a script, the profile stays flat with no privileged type. | 45 min, descriptive | unrun |
 | I2256-2 | Orientation and mirror test: marks are invariant, scripts are not. | If marks, mirror pairs are the same shape and no alignment needs an orientation; if a script, some alignment or label pair needs one. | 30–45 min, naming-free | unrun |
 | I2256-3 | Nesting test: marks form base-plus-one-stroke families. | A mark-derived inventory shows nested one-stroke families; a designed script shows mutual distinctness. | 1–2 h, shape-only | unrun |
-| I2256-4 | Attestation test as bookkeeping: attestation chains, cross-collection recurrence, a slot grammar, an orientation convention. | The record possesses none of the four, so only "compatible with several systems" is supportable. | 20 min, bookkeeping | unrun |
 | I2256-5 | Periodicity as the calendar prediction, with declared lags and a matched null. | A calendar reading predicts week- or year-scale periodicity and one panel derivable by a shift; a text predicts none in particular. | 1 h, synthetic null | unrun |
 | I2256-6 | Initial-letter channel: acrophony is the only mark-as-letter mechanism in the region. | A name list predicts high repetition of few signs; a text predicts a wider inventory used more evenly. | 1 h, naming-free | unrun |
 | I2256-7 | The ward reading tested as placement: content-independence, placement-dependence. | A ward predicts placement-dependence; a text predicts the reverse; checkable against published placement facts. | 45 min, reading only | unrun |
 | I2256-8 | Roster test: one panel as a permutation of another's signs, sharing a stock rather than a vocabulary. | A roster predicts shared stock with permuted order; a text predicts shared vocabulary with different order and lengths. | 1 h | unrun |
-| I2256-9 | Signature test: a universal recurring element (the owner) plus varying additions. | A signature predicts one element common to all panels; a text predicts none. | 30 min | unrun |
-| I2256-10 | Degradation test: late marks look like initials, not like a large flat inventory. | A late-mark reading predicts a small alphabet-like set with repetition; the published description is a large flat set. | 20 min, bookkeeping | unrun |
-| I2256-11 | Slot-grammar statement before any shape-resemblance claim. | A genuine mark-like set admits a positional description with few elements; an arbitrary set needs a rule per shape. | 1–2 h | unrun |
-| I2256-12 | The Ole Worm caution as a written rule: resemblance to a known sign is not evidence of meaning. | "These shapes look like runes, therefore letters" predicts nothing testable; the sources show such arguments were made and reversed. | 15 min, writing only | unrun |
-| I2256-13 | Placement semantics before shape semantics: function and position, not form, fix a mark's meaning. | A mark reading requires at least one shape whose function changes with placement; a text requires position-independent meaning. No placement semantics is a negative about the analogy, not about the panels being a cipher. | 1 h, reading only | unrun |
-| I2256-14 | Contained-letter census: letters inside marks are initials, monograms or a fixed word, order-free. | An abbreviation channel predicts short recurrent groups and no long-range positional order; a text predicts long-range regularity and a wider inventory. | 1–2 h, naming-free | unrun |
 | I2256-15 | Split-record (tally) test: aligned pairs are two halves of one record, verified by fit, differences are noise. | A tally reading predicts unsystematic differences between aligned pairs; a text predicts them meaningful. Needs a declared null. | 1 h, with null | unrun |
-| I2256-16 | Bounded-inventory calendar census: a staff has ~55 symbol days, each bound to a slot, plus an extra-day rule. | Calendar-like predicts a bounded inventory with slot-bound reuse and a leap/extra rule; a text predicts a wider, even inventory with no one-sign-per-slot constraint. | 1 h, reading/desk only | unrun |
-| I2256-17 | Transmission-trace bookkeeping: inherited systems leave a survey (1630), a teaching text (1690), a legal formula (1583–1713) or a living community. | If the panels are inherited marks, one of those traces should exist; absent all four, a designed set is the simpler hypothesis. | 30 min, bookkeeping | unrun |
+
+<!-- Step 2254 and 2255 rows, folded by the lane-1 review on 2026-12-02. Reading only: no test was run. -->
+
+## Tier 1 rows from step 2254 (folded, none run)
+
+Provenance: [GATHER_2254](gather/GATHER_2254.md), lane 3, 2026-12-02. The step's 23 candidate rows were reviewed and 16 kept here; the numbers are the step's own row numbers, so gaps are expected. Nothing was run and no ciphertext was opened.
+
+| ID | Idea | Test | Result | Number |
+| --- | --- | --- | --- | --- |
+| T2254-1 | The 2023 Chinese ChatGPT upload is a transcript of a decoding run. | Read the page, player metadata, description, danmaku and comments; check for a subtitle track. | **NOTHING for a method; source dated**: 49 s, 2023-02-28T13:36:31Z, no subtitles, description carries a Finnish passage plus "AI可能是乱编的）每次问它结果都不一样" (the AI is probably making it up; different every time). | 1 video, 12 danmaku, 3 guest comments |
+| T2254-2 | The BV↔aid gap left by 2248 blocks identifying the 2023 video's comment thread. | Resolve `BV1UA411C7q4` through the page HTML and `player/pagelist`. | **CLOSED**: aid 310169669, cid 1031726223 — the thread already read as S2162-2/F2162-1 is this video's. | 1 id pair resolved |
+| T2254-3 | The first Eye wiki article copied the video, not a document. | Read Fandom's creation revision and the 2021-02-18/2021-03-23 descriptions. | **CONFIRMED**: 2021-04-04 creation (1,149 B) pastes the March description and embeds `4lSPZWmmoS8`; the February description has no seed and no eye mention. | 1 creation revision, 2 descriptions |
+| T2254-4 | A Russian-language eye video layer exists. | Search the host and read titles/descriptions/caption lists. | **UNCLEAR/new bodies**: Tedanor 2021-12-10 (8:47, 282,066 views) and Nota Hero 2023-06-20 (2:14, 7,312); transcripts refused. The Russian wiki page links neither. | 2 videos, 0 transcripts |
+| T2254-5 | Community podcasts discuss the eyes. | Read the public Grogpod Noita transcript (1:39:28). | **NOTHING**: 0 mentions of eye/glyph/cipher about the messages; the only "eye" is "keep an eye out" in the sign-off. | 1 transcript, 1,386 lines |
+| T2254-7 | The 2023 campaign had one claimed solver. | Read the long stream's indexed passage and its comments. | **UNCLEAR/new**: the streamer reads the "five eyes" as five questions/secrets held by five people with a timed reveal; commenters call the campaign a hoax and map its riddles to base-game objects (sampo, sun, salt, diamond, kolmi). | 1 passage, 63 comments |
+| T2254-9 | The Chinese video layer has subtitles that could be read. | Query `player/v2` for all four BVs with the right cid. | **CLOSED**: `subtitles: []` on all four; no machine-readable Chinese spoken text exists. | 4 cids |
+| T2254-10 | The eye videos' comment layers contain untested decode claims. | Read 14 comment layers under eye and adjacent videos; quote only claims, run none. | **NEW/UNCLEAR**: under *Taste the Rainbow* a 116-like comment proposes combining each x-line's rainbow colour with the eye orientation, and a 118-like one reads "wear no disguise for me" as "no mods"; under the 2025 stream viewers propose five-direction controller/teleport sequences; under the 2021 cauldron video "eyes are a recipe" and "eyes are a date". | 14 layers, 5 distinct claims |
+| T2254-11 | The English podcast layer has an eye segment. | Search the public Apple episode index for Noita, then read every hit's show notes. | **NOTHING**: five Noita game episodes, no public transcripts; RoguePod LiteCast notes (1,587 chars) have 0 eye/puzzle/secret mentions; the rest are 2020 reviews or the maker Q&A miniseries (lane 1). | 5 episodes, 1,587 chars |
+| T2254-12 | A non-English eye video layer exists beyond Chinese, Russian and Korean. | Sweep Portuguese, French, Italian, Polish, German, Spanish and Japanese queries; try Niconico. | **CLOSED with one body**: a single Spanish video (2026-10-17, 8:27, 11 views) gives the eyes 72 s and cites the 2019 GDC talk plus the community document; Niconico answers 403. | 1 body, 1 platform refusal |
+| T2254-13 | A fifth caption route (the page's own transcript token) will serve the text the other four refused. | Call `youtubei/v1/get_transcript` with the watch page's `getTranscriptEndpoint` params, its `INNERTUBE_CONTEXT` and `visitorData`. | **CLOSED**: the token is issued and decodes correctly, but every call answers `400 FAILED_PRECONDITION`; `timedtext` still 429 at 12:54Z; archive.org has 0 mirrors for 9 refused ids. | 9 ids, 5 route families |
+| T2254-14 | A Finnish-language video layer exists, as the plaintext language proposal would predict. | Five Finnish queries; read every eye-specific hit's description and chapters. | **NOTHING**: 0 Finnish-language eye bodies; hits are English Noita videos and unrelated Finnish songs. The spoken record has zero Finnish bodies. | 5 queries, 0 bodies |
+| T2254-15 | The biggest eye videos' comment layers hold a method that the videos omit. | Read six more layers (39 + 40 + 20 + 18 + 40 comments) and quote only claims. | **NEW/UNCLEAR**: a 2.2K-like long-time solver says the devs confirmed a *message* but not *recoverability*; proposals are 78 tarot + 5 elements = 83 (10 likes), PNG magic-byte headers (966), a Daniel Shiu *Solitaire* paper (566), an autostereogram reading, a gaze-direction table, and a 314-like sound-effect lead cut mid-sentence. No method, none run. | 6 layers, 157 comments, 6 claims |
+| T2254-16 | The 34-orb branch and the eye branch are connected on video. | Read the 2026 34-orb video's description, 12 chapters and 40 comments. | **NOTHING on video; comment-only**: no eye chapter; the link exists only in a four-year-old 876-like comment ("assuming the eyes or cauldron are the answers to the 34th orb"). | 1 body, 12 chapters, 40 comments |
+| T2254-17 | The English eye-video corpus is merely badly ranked, not exhausted. | Repeat two eye queries with the sort switched to upload date; read the descriptions of any id not already tabled. | **CLOSED**: both sorts return the **same 14 ids**, 12 already tabled; the only two new ids have **0** eye/glyph/cipher words in their descriptions. No 2026 eye upload sorts below the set. | 2 queries, 14 ids, 2 descriptions |
+| T2254-20 | A second and third video host carry the eye corpus. | Search Odysee/LBRY (`lighthouse.odysee.tv`, then the network's `claim_search`) and Dailymotion's public video API for the eye and cipher terms. | **NOTHING**: `noita cipher` returns 0 claims, `noita eye` 3 unrelated; of 30 Noita claims on LBRY and 40 Dailymotion results, none is about the eyes. The corpus closes on four hosts. | 4 terms, 2 hosts, 0 bodies |
+
+## Tier 1 rows from step 2255 (folded, none run)
+
+Provenance: [GATHER_2255](gather/GATHER_2255.md), lane 2, 2026-12-02. Twelve of its 23 candidate rows are kept here, using the step's own idea IDs. Nothing was run; every row is unrun.
+
+| ID | Hypothesis | Prediction about the published glyphs | Test | Result |
+| --- | --- | --- | --- | --- |
+| I2255-4 | A detected (or absent) spectral period can be an artefact of the symbol-to-number map. | Some map in any moderate family yields a peak at almost any declared period; only a map-independent claim survives. | Sweep a declared map family, report best and worst case per period. | unrun |
+| I2255-8 | Monotone relabelling is the expensive hypothesis, not the cheap one. | The same windows fail under order-preserving relabelling first; survival implies a permutation rather than a shift. | Compare equality and monotone readings at their respective thresholds. | unrun |
+| I2255-9 | Nine messages can be treated as nine restarts of one state. | If one state persists, an across-body repeat statistic exceeds the within-body one. | r×c restart design with nine rows, exact-equality statistic only. | unrun |
+| I2255-10 | A position-dependent progression should drift across parts of a body. | A published ten-part goodness-of-fit shows drift; a position-independent generator does not. | Ten-part chi-square with the published binning rule. | unrun |
+| I2255-14 | The classical chain is cheap only inside a one-parameter relabelling family. | If a decimation family fits the aligned pairs, one partial fit extends across windows; if not, each window is a separate unknown. | Ask whether the implied per-position relabellings are multiplicative (decimation/affine) or arbitrary permutations. | unrun |
+| I2255-15 | Published period detectors disagree with each other and with the planted period. | On synthetic progressive plants the three detectors report three different period sets, at least one containing a period the plant does not have. | Periodicity transform (declared threshold), permutation-null lag scan, recurrence/RQA (declared ε), same strings. | unrun |
+| I2255-16 | A reported long period is ambiguous with its divisors unless the divisors are tested. | A multiple of the true period scores comparably or better, so a single peak does not identify p. | Recompute the same statistic at every divisor of p and compare power removed. | unrun |
+| I2255-17 | The eyes' published profile does not lower-bound the maker's state size. | Some small autonomous machine reproduces near-flat counts, no adjacent repeats and relabelled windows, so a "small machine" claim needs a named mechanism. | Enumerate small AFSMs against synthetic strings at the eyes' length and alphabet. | unrun |
+| I2255-18 | A permutation null on one text misses non-ergodic samples. | The null fails to flag a large share of topic-switching samples, so a negative is evidence about ordering only. | One sample per non-ergodic synthetic source; count null misses over many samples. | unrun |
+| I2255-20 | A progression model has no legibility gradient; transposition does. | On the record's best near-miss keys the far-end legibility stays at chance, while a transposition control shows a long legible run — so the score gap is a cliff, not a slope, and a "nearly working" score means a wrong model. | Re-score the best existing near misses for far-end legibility; compare with a transposition control. | unrun |
+| I2255-21 | "The progression is just a moving reading window" is closeable on structure alone. | A route whose start advances one cell per letter preserves the letter counts and adjacent repeats, so it cannot produce flat counts with no adjacent repeats — the route reading fails without any language model. | Synthetic route/advance plants at the eyes' length and alphabet; check counts, adjacent repeats and relabelled windows. | unrun |
+| I2255-22 | Nine traces from one start are far fewer experiments than automata identification needs. | The nine bodies supply far fewer distinct post-opening continuations than a machine of even modest size requires, so no identification procedure can run on them at any budget — the deficit is in the experiments, not the search. | Count the distinct continuations the bodies supply and compare with the distinguishing suffixes a machine of a declared size needs (a bookkeeping count at published lengths, no evaluation at cipher parameters). | unrun |
 
 <!-- Step 2253 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
