@@ -218,3 +218,40 @@ Bodies were deleted after reading; the hashes are in `SOURCES.csv`.
 - Kullback: repetitions "which are present are causal or are accidental"; his 300-letter, 50/49/48/47
   alphabet example gives mean phi 1.13, 1.57, 1.33, 0.85 against 1.98 (monoalphabetic) and 1.14 (random)
   at six letters per column, decided as "1 percent … 52 percent" normal-table statements.
+
+## S2244-45 (Weierud, *Sturgeon*)
+
+- "the periodicity of at least 73 ˇ 71 ˇ 69 ˇ 67 = 23 961 009" (OCR shows the multiplication signs as
+  a caron; read as 73·71·69·67).
+- "The first Sturgeon message to be read was at a depth of 40".
+- "With a depth of four one has only a 20% probability of finding a unique permutation. With a depth of
+  seven or eight the probabilities are such that a workable key extraction can take place."
+- "messages in depth were the only viable attack on these machines in 1944".
+- German studies: T52a/b "could be broken with about 100 letters of cipher text without a crib";
+  T52c "broken on a text of 1000 letters"; T52d/e "at a depth of ten messages could be read without a
+  crib".
+- Depth algebra and class: "phi(P + Q) = C + D"; the permutor "only reorders the Baudot code elements:
+  it does not change the elements themselves", leaving "from 1 to 10, of choices for Q".
+
+## S2244-46 (Sullivan & Weierud, *The Swiss NEMA Cipher Machine*)
+
+- The design chose "a much more irregular motion of the wheels where the fast moving and slow moving
+  wheels are interlaced such as to prevent the isolation of the fast wheel as was done with Enigma."
+- "cyclic non-stepping occurs for 16666 out of a possible total of 17576 settings".
+- "the in-depth sequences are relatively short (3–8 letters). However, they have a tendency to reoccur
+  at intervals which are sometimes multiples of 26."
+- The procedure repeats the two five-letter clear indicator groups at the end of the ciphertext and
+  changes the message key per message.
+
+## S2244-47 (Lasry, *Codebreaking T52* slides)
+
+- Ciphertext-only: "Reduces search from 10^27 to 10^18 options"; "Solution in minutes for T52a/b".
+- Known plaintext: "10 letter crib"; "Solution in minutes for T52a/b"; "In days for T52c/ca, using
+  longer crib"; "Does not apply to T52d – Stepping depends on other wheels".
+- T52d: guess the first two wheels' stepping, "testing 2(10-1)*2(10-1) = about 250,000 options";
+  "thousands of computers x days"; T52e "100 times more processing time".
+
+## S2244-48 (Lasry, *T52 Sturgeon Challenge*, Parts 4–5)
+
+- Part 4: model and wheel settings supplied, ciphertext about 700 symbols.
+- Part 5: "ten, in-depth ciphertexts are provided ... (each one has 100 symbols)", settings unknown.
