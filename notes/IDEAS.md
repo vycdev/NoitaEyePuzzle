@@ -43,8 +43,9 @@ finds a solution too obscure, the documented response is to cut the level and sa
 ## Ideas from step 2259 (ten, none run)
 
 All ten are in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs; none was run. None evaluates a number at
-83, at 1,027 or at the window lengths. Lane-1 note: `notes/pending/step2257_IDEAS_ROWS.md` is left in place (step 2257 is
-still running) and no `step2258` pending file existed at this run; neither was folded.
+83, at 1,027 or at the window lengths. Lane-1 note: both `notes/pending/step2257_IDEAS_ROWS.md` and
+`notes/pending/step2258_IDEAS_ROWS.md` are left in place, because steps 2257 and 2258 were still running when this step
+closed (2258's file landed during the run); neither was folded and neither was read.
 
 | ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
 | --- | --- | --- | --- | --- |
