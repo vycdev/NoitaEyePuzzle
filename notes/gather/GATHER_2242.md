@@ -1085,7 +1085,7 @@ width") is doing the work a receipt should do.
 | 05:10:20 | the five zero-hit ledger searches and the sibling-note mtime check |
 | 05:10:36 | `date -u` check before correcting the header |
 | 05:11:29 | `GENERAL_ORBITS` and `results/general_orbit_probe.json` read (R66) |
-| 05:14 | block finalised; clock table rewritten because its first draft carried stamps later than the readings (my error, corrected before commit) |
+| 05:13 | block finalised; clock table rewritten because its first draft carried stamps later than the readings, and one final stamp then read 05:14 while the clock read 05:13:19 (both my errors, fixed in the follow-up commit) |
 
 **Reading this session: 5 minutes of new documents plus receipt dumps — `COLLISION_PERIOD`, `SORTED_SEEDED_DECK_PLAN`,
 `GENERAL_ORBITS`, `BREADTH_SCREEN` (✳), and six already-committed JSON receipts.** Reading stopped at 05:13 rather
