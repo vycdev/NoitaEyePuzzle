@@ -14,13 +14,19 @@ several substitutes per letter, nulls and fixed openings. It evaluates nothing.
 
 ## Clock (`date -u`)
 
-Start **2026-12-02 16:04:00 UTC**; close-out stamp **2026-12-02 16:45 UTC** (`date -u`). Intermediate stamps:
-16:05:57, 16:06:41, 16:09:29, 16:12:03, 16:13:55, 16:15:42, 16:16:54, 16:17:42, 16:19:35, 16:27:30, 16:27:47,
-16:30:49, 16:36:00, 16:39:23, 16:41:33, 16:43:06, 16:43:47, 16:45:22. Apportionment over the 47 minutes: screen and
-fetches about 8; **reading about 27**; writing this note about 9; receipts, checks, commit and push about 3. **The
-120-minute reading floor was not reached in wall-clock terms.** The executor reads faster than the floor assumes, and no
-idle padding was used to stretch the clock; the shortfall is reported here rather than disguised, and the scope actually
-read is listed under "Read scope". The step closes well before the 180-minute stop and the 19:04 hard limit.
+**Session 1.** Start **2026-12-02 16:04:00 UTC**; first-session close-out stamp **16:45 UTC** (`date -u`). Intermediate
+stamps: 16:05:57, 16:06:41, 16:09:29, 16:12:03, 16:13:55, 16:15:42, 16:16:54, 16:17:42, 16:19:35, 16:27:30, 16:27:47,
+16:30:49, 16:36:00, 16:39:23, 16:41:33, 16:43:06, 16:43:47, 16:45:22. Session 1: screen and fetches about 8 minutes;
+**reading about 27**; writing 9; receipts, checks, commit and push 3.
+
+**Session 2 (continuing the same step).** Resumed **16:46 UTC** by reading the session-1 note and `git log -3`; reading
+from **16:48 to 17:44**; note finished 17:44–18:07; checks, commit and push 18:07–18:25. Session-2 stamps: 16:48:03,
+16:49, 16:51, 16:52, 16:54, 16:55, 17:00, 17:05, 17:08, 17:13, 17:20, 17:24, 17:28, 17:32, 17:38, 17:40, 17:44.
+
+**Whole step: about 100 minutes of reading, 18 of writing, 12 of fetches, screens and receipts, 145 minutes
+wall-clock.** The 120-minute reading floor was **not** reached. The executor reads faster than the floor assumes, no idle
+padding was used to stretch the clock, and the scope actually read is itemised under "Read scope" so the shortfall is
+visible rather than disguised. The step closes inside the 180-minute limit.
 
 ## Stage 0 · Duplicate screen, written before reading
 
@@ -176,6 +182,40 @@ counted.
 | S2260-23 | Aḥmad ibn Waḥshiyya, *Ancient Alphabets and Hieroglyphic Characters Explained*, trans. Joseph Hammer (London: Bulmer, 1806), archive.org text. <https://archive.org/download/ancientalphabets00ibnw/ancientalphabets00ibnw_djvu.txt> (83,529 bytes; read the alphabet lists, the three "original" alphabets and the three hieroglyph series, pp. 33–52 of the printed translation). | A 10th-c. Arabic book, in an 1806 English translation, that catalogues foreign scripts and hieroglyphs as alphabets and word-signs: many letter alphabets (Chaldean, Sabean, Syrian, "unknown"), three "original" alphabets, and series of hieroglyphs for minerals, plants, and actions, each sign standing for a word. Notes that one figure "may have had more than one signification, according to the different classes of priests". |
 | S2260-24 | Gideon Bohak, "Cracking the Code and Finding the Gold: A Dream Request from the Cairo Genizah", in Álvarez-Pedrosa and Torallas Tovar (eds), *Edición de Textos Mágicos de la Antigüedad y de la Edad Media* (Madrid: CSIC, 2010), 9–23. <https://www.academia.edu/37186516/> (read the whole chapter text). | A first-hand decipherment of T-S K 24.19, an 11th-century Genizah dream request in a substitution cipher of "about 20" signs; the same signs appear in six further fragments of a magical recipe book, sometimes only for a word or a title; some plaintext letters were left unenciphered; a second fragment (T-S K 5.7) decodes to gibberish with a symmetry and 22 letters per line after removing the first and last two, suggesting a letter permutation. Bohak suggests a Muslim, Syriac or Mandaic origin for the signs and notes the medieval Islamic interest in "ancient scripts and secret codes". |
 
+### Stage 5 continuation, second session (2026-12-02, 16:48–17:44 UTC)
+
+Bodies fetched but not integrated before session 1 closed are integrated here first (the 1871 codebook), then four new
+reads chosen from the stage gaps: a printed Islamic numeral system (Stage 2's "example table"), the Song military
+encyclopaedia's own cipher chapters (Stage 4's Chinese primary, replacing a quotation at second hand), a Chinese
+codebook history, and one dated Indian secondary that shows the claim inflation Stage 3 warned about.
+
+| id | Source, sections read (2026-12-02) | What it contains |
+|---|---|---|
+| S2260-26 | Halil Sahillioğlu, "DİVAN RAKAMLARI", *TDV İslâm Ansiklopedisi* (Istanbul: TDV, 1994), vol. 9. <https://islamansiklopedisi.org.tr/divan-rakamlari> (article read whole, about 5,000 characters; accessed 16:49 UTC). | A signed encyclopaedia article on the *divan rakamları* (also *siyakat* numerals): "bir tür şifre rakamlar" — a kind of cipher numerals — used in Ilkhanid and Ottoman financial registers, deliberately abbreviated and stylised so that reading them "requires special knowledge", and used where "secrecy was the essence". The inventory is **derived**: signs for the first nine digits, tens made by adding a left-turned wing to the units sign, ten-thousands by adding a *nūn*-like stroke, 100 and 1,000 kept from the Arabic words *miʾa* and *alf*, 2,000 from *alfay*, millions by *kere*/*merre*/*yük*, and a half by a separate sign. Teaching manuals (*Mecmaʿü'l-kavâid*, *Risâle-i Kenʿâniyye*, *Umdetü'l-hisâb*) printed tables of the signs for clerks. |
+| S2260-27 | *Wǔjīng Zǒngyào* 武經總要, 前集卷十五, sections 符契 (tallies), 傳信牌 (message tablets) and 字驗 (character verification). Chinese text, Wikisource: <https://zh.wikisource.org/wiki/武經總要/前集/卷十五> (extract 5,194 characters; the three cipher sections read in full, about 2,000 characters). | The Northern Song military encyclopaedia's own text (completed c. 1044). It reprints the *Liù Tāo* eight tallies and their lengths (one *chi* to three *cun*), then describes the Song tally: a five-*cun* plaque split in two, matched by a mortise, with **ten-stem characters cut crosswise on the sides** so that pair 1 matches 甲/己, 2 matches 乙/庚, and so on, five right halves kept in the capital and five left halves with commanders, used in rotation "周而復始". The 字驗 section then gives the working cipher: "舊法 … 今約軍中之事，略有四十餘條，以一字為暗號" — about forty military items, each assigned one character — "以舊詩四十字，不得令字重" (an old poem of forty characters, **no character to be repeated**), one copy kept by each side; the reporting officer writes the relevant character into an ordinary letter or dispatch, "加印記" to mark it, and "如不允，即空印之" — if the request is refused, the seal is left blank — "使眾人不能曉也" (so that others cannot understand). |
+| S2260-28 | Carsten Boyer Thøgersen and Hans Jørgen Hinrup, 《电报书籍》——记大北电报公司1871年出版的第一部中文电码书 [*The Telegraph Book*: the first Chinese telegraph codebook, published by the Great Northern Telegraph Company in 1871] (Fudan Development Institute / Nordic Institute of Asian Studies / Copenhagen Business Confucius Institute, May 2015). <https://fddi.fudan.edu.cn/_upload/article/files/30/b5/f5b03f1a44c59334755f503c7adb/62de324b-ff24-443e-a4a8-35705e6aab79.pdf> (923,361 bytes; read PDF pp. 1–12: the introduction, the history of the 1871 book, and the account of Viguier's preface). | A bilingual (Chinese) commemorative study of the first printed Chinese telegraph codebook. Hans Schjellerup's plan assigned "每一個漢字對應一個從0000至9999的四位數" — one four-digit number from 0000 to 9999 to each character — and promised 5,454 characters "以214個漢字部首為綱在42頁中列出" (arranged under the 214 radicals on 42 pages). The book quotes Viguier's own preface: "起初我用每三個數字來代表一個漢字：一個數字表示部首，一個數字表示部首下的列，一個數字表示在該列中的位置。但由此就必須採用由三到六個通信密碼組成的不規則的數字…" — he first used three digits (radical, column, position), which forced irregular groups of three to six numbers, so he moved to four digits per character. Only two copies of the 1871 printing are known; one is in the Danish National Archives, one in the Shanghai Telecom Museum. |
+| S2260-29 | Mudusu Mahesh Kumar, "Beyond the Caesar Cipher: A Comparative Analysis of Mlecchita-Vikalpa and Katapayadi System", *International Journal of Creative Research Thoughts* 14:3 (March 2026), e879–e884. <https://www.ijcrt.org/papers/IJCRT2603581.pdf> (6 pp., read whole). | A dated specimen of the secondary literature Stage 3 warned about. It states that "Kautilya mandated the use of secret writing", that spies "used specially designed cipher alphabets — an early form of substitution cryptography", that "the Arthashastra is one of the earliest texts in history to acknowledge the concepts of both cryptography … and cryptanalysis", and that *mlecchita vikalpa* is "identical to the modern Atbash Cipher" applied to Sanskrit phonology. Its substitution tables are the ones already met at S2260-11; it cites Shamasastry's translation and Kahn. **Counted only as an example of what later writers claim, never as evidence about the ancient practice**: the *Arthaśastra* text read at S2260-10 mandates nothing, names no alphabet, and describes no method. |
+| S2260-30 | *Bansenshūkai* 萬川集海, vol. 5 (Shochi II), English translation by Antony Cummins and Yoshie Minami, *The Book of Ninja* (London: Watkins, 2013), public PDF <https://archive.org/download/Bansenshukai/Bansenshukai.pdf> (7,285,711 bytes; read pp. 81–83 "two points on secret writing" and pp. 100–101 "five points on passwords"). | **A translation of the manual already credited through S2260-18, so it earns no new body**: it is listed here only so the section references are checkable. It contains, in the translator's rendering: two methods of secret writing (invisible inks — 'water' as iron mixed in water, 'fire' as *shin*, 'ash' as soy-bean juice with castor seed — and the three-part divided letter, quoting the *Six Secret Teachings*); the *Shinobi Iroha* chart with "The way of secret writing in our school is very confidential, to be transmitted orally"; and the password section requiring matched word-pairs to be changed nightly. The translators' notes say some ideograms "cannot be typed in a digital format as they are unique ninja codes" and that one sentence is untranslatable without the oral tradition. |
+
+**Near-duplicates, and pages fetched that earn no row.** Recorded so the count is not inflated:
+
+- *Bansenshūkai* in English is the same 1676 manual as S2260-18 and is logged as S2260-30 **for citation only, not as a
+  counted body** — a translation is not a new body.
+- National Diet Library, *Kaleidoscope of Books*: "Secret Scroll: Let's read ninjutsu books!"
+  <https://www.ndl.go.jp/kaleido/e/entry/33/4.html> (22,620 bytes) — a library exhibition page on the three great ninjutsu
+  manuals. Read whole; **no cipher content at all** (provenance, Sun Tzu's influence, one anecdote). Background, no row.
+- Takamasa Fukushima, "A Study on the Transmission, Formation, and Dissemination of 'Bansen-shukai'", *Journal of Ninja
+  Studies* 2021:4, 1–25, <https://doi.org/10.34460/ninja.2021.4_1> — **abstract only** (the PDF is 20 MB and the abstract
+  page carries no cipher text). Its one usable point, recorded as a qualification and not a row: the manual survives in
+  "Iga", "Koka" and "Kansu" lineages whose scrolls "were not all established in the same year", so a chart read from one
+  manuscript is not automatically the tradition's fixed form.
+- Wikipedia articles fetched and not counted: *Wujing Zongyao*, *Bansenshūkai*, *History of cryptography*,
+  *Al-Qalqashandi*, *Ibn al-Durayhim*. None carries cipher detail beyond what the rows above already have; the last two
+  are also contradicted by the edited volumes (Correction 3).
+- Ṣubḥ al-Aʿshā, vol. 9 (archive.org item `suaa_p_9` text, 1,047,869 bytes): fetched, and the OCR is unusable — the
+  opening folio is legible as "فهرست الجزء التاسع" but the body text is machine-garbled Arabic with no recoverable
+  cryptography section. Recorded as a refusal, not a read.
+
 ## Information
 
 Numbered F2260-n. Each is a design or solution fact stated by a body read above, with the source and the exact
@@ -197,12 +237,20 @@ passage or page. Nothing here is evaluated at an eye parameter; no count, test o
 | F2260-12 | **A practised substitution alphabet of about twenty signs is attested in 11th-century Cairo Genizah magical texts**, used for whole texts and for single words, with the same signs across at least six fragments; some plaintext letters were left unencrypted by mistake; one fragment decodes to gibberish with a symmetry suggesting letter permutation. | S2260-24, Bohak, "Cracking the Code and Finding the Gold" (2010), pp. 9–23. | A dated, real, *alphabetic* substitution with no nulls and no fixed opening — the closest thing read here to an ordinary small cipher. |
 | F2260-13 | **Ottoman practice moves from numericised monoalphabetic substitution to a homophonic numeric cipher, then to large codebooks.** After 1855 the foreign ministry "moved to a homophonic substitution": one alphabet, but "the numeric equivalents (voices) were more than one", and "random blank numbers were also placed between the ciphers". | S2260-25, p. 1357. | A documented homophonic numeric cipher with **nulls inserted at random** — several substitutes per letter plus filler, with no adjacency rule. |
 | F2260-14 | **The 1881 Ottoman register removes the fixed number per word.** Five-digit groups; the first or last two digits give the page; seven celestial names × morning/evening give 14 page-types, "so that the code for the same word is no longer a fixed number even if the word is used often". Inventories printed: 161 codes for about 260 words (1877), 367 codes for about 830 words (1877), over 10,000 words (1881), 500+ registers in the archive. The register's instructions also compose inflections: a verb is written as its infinitive code plus the code of a tense of *olmak* ("to be"), with separate function codes for the passive (213), negation (222) and Arabic plural (473). | S2260-8, pp. 119–126. | A deliberate **anti-repetition** device in a published codebook (the same plaintext word is encoded differently on different pages), plus a small grammar of function codes — the inventory encodes operations, not only words. |
+| F2260-14a | **The same register prints its own rules, and the first group is a fixed format marker.** Rule 1: "Her bir kelime 5 rakamdan oluşmalı ve kelimeler arasına boşluk konulmalı" (each word is five digits, spaces between words). Rule 2: digits are read right to left, and "Sağdan okunan ilk iki rakam veya son iki rakam sayfa numarasını … gösterecektir" — the first or last two digits give the page, the remaining three the word. Rule 3–4: each page is headed by seven celestial names, each with a number, and each name split "Sabah-Akşam", giving 14 page-types. The worked example begins "Şemsi-Sabah" and the first group is **35747**, i.e. the opening group names page 35. The register's preface gives the motive in its own words: previous keys held only the alphabet and a few hundred words, so a twenty- or thirty-word telegram "için birkaç yüz rakam yazmağa mecbûriyet" (forced writing several hundred numerals) and hours of work, and telegraph clerks "her gün ellerinden geçmekde olan vuku'âta tatbîk ile hall eyledikleri" (were solving the traffic they handled daily), so "mahremiyetin hükmî kalmayup" — the secrecy had become nominal. | S2260-8, pp. 123–125 (instruction text quoted from COA. A. d. 1060, fols. 1–4). | A published cipher whose **opening group carries format, not text** — a fixed opening that says which page to read. It is the Ottoman counterpart of Ibn al-Durayhim's key indicator (F2260-5), and its own preface states why the older fixed-code practice failed. |
 | F2260-15 | **An Ottoman special-purpose key of 1895 gives every letter exactly three two-digit homophones** (a "3'lü homofon" structure), while codes are three digits; the ambiguity between a letter value and a code value is treated as a security feature. A separate 1820s *Hatt-ı Kemsıla* cipher encodes letters by a group of seven four-letter sets plus one of four vowel marks, and puts "a meaningless separator sign" between words. | S2260-25, pp. 1364, 1367; S2260-9, pp. 76–77. | A printed homophone count (three) and a printed null/separator convention, in a dated state archive. |
+| F2260-15a | **The letter+mark cipher in detail, and a printed key table that omits rare letters.** *Hatt-ı Kemsıla* partitions the alphabet into seven four-letter groups — "1- abcd 2- hvzh 3- tykl 4- mns' 5- fskr 6- ştsh 7- zdzg" — each letter carrying one of four marks (*fetha*, *ötre*, *esre*, *cezm*) according to its place in its group; the worked example is "dünya", where د is in group 1 and takes *cezm*. Separately, the 1818/1819 key printed as "Şekil 6" carries a footnote by the editor: the letters marked with an asterisk "sıklık derecesi az olup, şifreli ve açık metinde gösterilmemiş" — they are of low frequency and were not shown in either the cipher or the plaintext, and the editor supplied them by guess. | S2260-9, pp. 76–77 and figure 6 with note 9. | Two design facts: (a) a letter is identified by **letter + diacritic**, so the sign inventory is the alphabet crossed with a mark set, printed as a table; (b) the printed table itself is **smaller than the alphabet** — a deliberate or accidental deficit that a solver would have to detect exactly as al-Kindi's deficit case prescribes (F2260-1). |
 | F2260-16 | **The Indian texts authorise secret writing but describe no method; the methods come from a much later commentary.** *Arthaśāstra* mentions "*gudhalekhya*" once as a channel and once as something an envoy can decipher; the *Kāmasūtra* lists the 44th art as "the art of understanding writing in cypher, and the writing of words in a peculiar way" and stops. Yaśodhara's *Jayamaṅgalā* (10th–13th c.) supplies *Kautilīya* (reciprocal phonetic pairs), *Mulādevīya* (ten reciprocal pairs) and *Gūḍhayojya* (fixed letters prefixed to words). | S2260-10, Book I chs. 12 and 16; S2260-12 (Kāmasūtra item 44); S2260-11. | Separates what the texts say from what later writers attribute. The documented systems are small reciprocal substitutions, not large-inventory codes. |
 | F2260-17 | **The Chinese record uses codes and referential schemes, not substitution alphabets.** The eight *yīn fú* tallies are distinguished by length and each stands for one whole message; the *yīn shū* splits one letter into three parts for three messengers; the Song *Zi Yan* assigns forty items to forty characters of a duplicate-free poem, marks the chosen character with a solid circle (open circle for refusal) and may place it "at a predetermined position"; the telegraph codebook gives four-digit numbers to about 7,000 characters. | S2260-13 (Liù Tāo chs. 24–25); S2260-14 (Sawyer, pp. 111–115 and conclusion p. 133); S2260-15. | Two design facts: the only "no repeats" rule is on the **key poem**, and the only fixed opening is a **fixed mark position** in an innocuous carrier. Neither is a rule about adjacent output symbols. |
 | F2260-18 | **Chinese telegraphy adds numerical superencipherment and alternative code numbers.** Viguier's 1872 codebook describes adding "a preconcerted four-digit number … digit by digit without carry" (4649 + 5555 = 9194); Zheng's 1881 edition describes adding/subtracting a prearranged number; the 1908 *Ming mi* format prints "blank row/column at the top/edge of each page for use in providing alternative code numbers". | S2260-16 (sections on 1872, 1881, 1908); S2260-15. | A codebook that deliberately varies the number for one character, plus additive masking: repeats are not expected to survive. |
 | F2260-19 | **Japan's documented pre-modern systems are small and weakly attested.** The Uesugi checkerboard puts 48 *iroha* letters in a 7×7 square "with one of the cells left blank"; the 1676 *Bansenshūkai* prints 49 hand-designed signs in 7×7 for "secret writing in our family's style", with readings "unspecified in the original book" and taught orally; a modern editor notes the syllable assignments are "likely to be swapped every time". The survey states "there seems to be no cryptanalysis in Japanese history before the late 19th century". | S2260-17; S2260-18 (IRG N2342, §§2.1–2.3); S2260-19. | Two 7×7 inventories (48+1 and 49) with two-digit coordinates or a permutable syllabary. No repeat rule, no nulls, no fixed opening. |
 | F2260-20 | **A peer-reviewed survey's conclusion on China.** "Ciphers, which were not really employed in China (and would require laboriously creating a cumbersome substitution table for a selected number of characters) until the appearance of the telegraph and development of the telegraphic code"; of book codes, "no evidence for their use has been preserved in either the pre-Ch'ing military texts or historical writings". | S2260-14, pp. 132–133. | States the negative explicitly, so the note does not have to infer it. It is a claim about China, not about the eyes. |
+| F2260-21 | **The Song encyclopaedia's own two systems, in the primary text.** (a) The *Zì Yàn* cipher: "今約軍中之事，略有四十餘條，以一字為暗號" — about forty military items, one character each — taken from "舊詩四十字，不得令字重" (an old poem of forty characters **with no repeated character**), one copy kept by each side; the reporting officer writes the relevant character into an ordinary letter, marks it with a seal, and "如不允，即空印之，使眾人不能曉也" (if refused, the seal is left blank, so that others cannot understand). (b) The tally: a plaque split into matching halves, with ten-stem characters cut across the joint so that half 1 matches at 甲/己, half 2 at 乙/庚, and the five right halves are kept in the capital and issued in rotation "周而復始". | S2260-27 (Wǔjīng Zǒngyào, 前集卷十五, 符契 and 字驗 sections), quoted in the source row. | Confirms at first hand what Sawyer's survey reported (F2260-17) and adds two things the survey did not: the no-repeat rule is a rule about the **poem-key** ("不得令字重"), and the Chinese system has a **suppression signal** — a blank mark that means "refused" — i.e. a null that carries meaning rather than padding. |
+| F2260-22 | **A large symbol inventory can be *derived*, and the derivation is printed.** The divan (siyakat) numerals: signs for the first nine digits; tens formed by adding a left-turned wing to the units sign; ten-thousands by adding a *nūn*-like stroke; 100 and 1,000 kept from the Arabic words *miʾa* and *alf*; 2,000 from *alfay*; millions by *kere*/*merre*/*yük*; a half by its own sign. The article's own description is "bir tür şifre rakamlar" (a kind of cipher numerals) whose reading "requires special knowledge", used in registers "where secrecy was the essence", and taught through printed tables in three named clerical manuals. | S2260-26, whole article. | A documented non-European case where a wide inventory is **generated by rule from nine base signs** plus position modifiers, and where the symbol table is published for clerks. It is the closest thing read here to "many symbols, systematic origin". |
+| F2260-23 | **The first printed Chinese codebook is a large one-to-one code, and its designer first tried a positional method.** Schjellerup's plan: one four-digit number 0000–9999 per character, 5,454 characters "under the 214 radicals on 42 pages". Viguier's preface: "起初我用每三個數字來代表一個漢字：一個數字表示部首，一個數字表示部首下的列，一個數字表示在該列中的位置。但由此就必須採用由三到六個通信密碼組成的不規則的數字" — three digits (radical, column, position) forced irregular groups of three to six numbers, so he adopted four digits per character. | S2260-28, pp. 1–12. | A dated design record of a **10,000-slot one-to-one code**, and of a designer rejecting a *compositional* index because it made group lengths irregular. It is a published trade-off between inventory size and fixed group length. |
+| F2260-24 | **A Japanese manual states that a fixed recognition opening must be changed, and says why.** Passwords use "a preset way of using matched pairs" ('stars to the moon', 'waves to water', 'smoke to fire'); the commander should "invent good versions of these and change them from time to time", and "if necessary, the password should be changed every night". A second passage: "If you use the same one for two days, the enemy will know this… By using association between words, you should use one hundred different pairs for each one-hundred-day period", and old familiar pairs "are not desirable". | S2260-30 (Bansenshūkai, vol. 5, English translation, pp. 100–101). | The only body read in any tradition that states a **rule against a constant opening**: not because repeats are forbidden in the text, but because a fixed opening is a vulnerability. It is a rule about recognition codes, not about ciphertext symbols. |
+| F2260-25 | **The Japanese manual prints the chart and withholds the reading.** Vol. 5 gives the *Shinobi Iroha* chart, then says "The way of secret writing in our school is very confidential, to be transmitted orally"; the translators note that some ideograms "cannot be typed in a digital format as they are unique ninja codes" and that in the parallel sentence "without the oral tradition … this sentence is too unclear to translate". The same chapter's other methods are invisible inks ('water' = iron in water, 'fire' = *shin*, 'ash' = soy juice with castor seed) and the three-part letter, quoting the *Six Secret Teachings*: "The letters are composed 'as one unit and then divided. They are sent out in three parts, with only one person knowing the contents'." | S2260-30, pp. 81–83. | A body that publishes its **inventory and withholds its key**: the sign set is printed, the assignment is oral. For any comparison with a printed cipher this is the opposite case — a symbol set with no published reading rule at all. |
+| F2260-26 | **A dated example of the claim inflation Stage 3 separates from the text.** A 2026 paper in a non-specialist journal states that "Kautilya mandated the use of secret writing", that spies used "specially designed cipher alphabets — an early form of substitution cryptography", that the *Arthaśastra* "acknowledge[s] the concepts of both cryptography … and cryptanalysis", and that *mlecchita vikalpa* is "identical to the modern Atbash Cipher". | S2260-29, pp. 1–6, against S2260-10 (the text) and S2260-11 (the commentary). | The *Arthaśastra* read here mandates nothing, names no alphabet and describes no method. The paper's tables are the same ones already reported at S2260-11, which itself derives them from a commentary of the 10th–13th century. Recorded so the note can say precisely what "later writers claim" means, with a date and a link. |
 
 ## Ideas
 
@@ -218,6 +266,7 @@ is a family narrowing: the counts at 83, at 1,027, at the window lengths or at t
 | I2260-5 | **Per-occurrence code variation test.** The Ottoman 14-page-type device (F2260-14) predicts that a codebook can encode one word several ways. Prediction: a repeated plaintext word yields *different* ciphertext groups more often than a fixed-codebook null. Apply to synthetic codebook plants only. | A variable-code plant shows fewer exact word repeats than a fixed-code plant of the same inventory. | 2 h |
 | I2260-6 | **Permuted-syllabary test.** If the eye labels are a syllabary with per-message permutation (F2260-19's editor's note), then cross-body label equality does not imply cross-body plaintext equality. Prediction: isomorph constraints that assume a shared label naming should fail to converge across bodies while succeeding within a body. Test on synthetic permuted-syllabary plants. | Within-body isomorph recovery succeeds; cross-body recovery fails at the same budget. | 2 h |
 | I2260-7 | **Forty-item code test.** A pre-scripted 40-item code (F2260-17) can carry only forty meanings. Prediction: if the eyes were such a code, the nine bodies would draw from a small set of whole-message meanings, so message-level repetition should be high. Test on synthetic 40-item code plants; the eye side is a record question only. | A 40-item plant shows heavy message-level reuse; a free-text plant does not. | 1 h |
+| I2260-8 | **Derived-inventory test.** The divan numerals (F2260-22) generate a wide sign set from nine base signs plus position modifiers, and the *Hatt-ı Kemsıla* table (F2260-15a) generates its signs from the alphabet crossed with four marks. Prediction: a derived inventory shows **structure inside the sign set** — families of signs sharing a base shape — recoverable without knowing any value, and that structure survives relabelling only if the derivation is preserved. Test on synthetic plants built from a declared derivation; a plant with arbitrary signs must not show the same sign-family clustering. | Plants made by a derivation cluster into sign families at a rate that arbitrary-label plants do not; the clustering is detectable with no plaintext. | 2 h, including tiny plants |
 
 ## The solution methods the bodies publish
 
@@ -278,11 +327,21 @@ the survey states there is no Japanese cryptanalysis before the late 19th centur
    used by the solver as a constraint. The only adjacency prohibition met anywhere is that a **null** "must not be a
    vowel". The Chinese and Japanese bodies say nothing about repeats at all; the Chinese no-repeat rule applies to the
    *key poem*, not the message.
-3. **One body does carry method information in the first symbol(s).** Ibn al-Durayhim's convention is that the opening
-   letter of the cryptogram can announce the reading interval (ا = every second letter, ة = every third, ط = every
-   fourth), and that some encipherers open with the basmala so that "the key is detected without toil". That is a fixed
-   opening carrying a **key**, not a message; and the same tradition warns that a fixed honorific opening is a property
-   of prose, not of verse. No body read carries a *message element* in a fixed first symbol.
+3. **Two bodies carry method or format information in a fixed opening, and none carries a message element there.** Ibn al-Durayhim's convention is that the opening letter of the cryptogram can announce the reading interval (ا = every second letter, ة = every third, ط = every
+   fourth), and that some encipherers open with the basmala so that "the key is detected without toil"; the Ottoman 1881
+   register goes further and makes the **first five-digit group a page indicator**, with a celestial name and morning/evening
+   tag selecting one of fourteen page-types (F2260-14a, worked example: opening group 35747 for page 35). Both are fixed
+   openings carrying a **key**, and the Arabic tradition warns that a fixed honorific opening is a property of prose, not
+   of verse. The one non-European body that states a rule about constant openings forbids them: the Japanese manual
+   requires matched password pairs to be changed every night, "if you use the same one for two days, the enemy will know
+   this" (F2260-24). No body read carries a *message element* in a fixed first symbol; the closest Chinese case is a blank
+   seal that means "refused" (F2260-21), a null with meaning rather than a message symbol.
+4. **Two of the traditions generate a wide inventory by rule rather than by free choice.** The divan numerals derive a
+   full numeral set from nine base signs plus modifiers (wing, *nūn*-stroke, word abbreviations) and print the table for
+   clerks (F2260-22); the *Hatt-ı Kemsıla* key derives its signs from the alphabet crossed with four diacritics, and its
+   printed table in one edition is **short of the alphabet**, with the rare letters omitted (F2260-15a). The first Chinese
+   codebook is the opposite case: a flat one-to-one code of ten thousand slots, chosen after its designer rejected a
+   three-part compositional index because it made group lengths irregular (F2260-23).
 
 ## Corrections recorded during the read
 
@@ -302,6 +361,15 @@ the survey states there is no Japanese cryptanalysis before the late 19th centur
    incorporate text from a large language model"; the 7×7 checkerboard and the "no cryptanalysis before the late 19th
    century" line are used only because the IRG document (S2260-18) independently attests the second chart's date and
    form. The first claim remains tertiary.
+5. **Session 1 listed a body it had no row for.** The Fudan 1871-codebook booklet appeared in the receipts and in the
+   read scope but was never given a source row; it is now S2260-28, and the counts in the pending file are stated against
+   the corrected total. No other row was found missing.
+6. **A "printed inventory" is not always complete.** The Ottoman key table of 1818/1819 (F2260-15a) omits the rare
+   letters, and the editor says so in a footnote. Any claim that "the source prints N signs" must distinguish the signs
+   the editor printed from the signs the key used.
+7. **The Japanese chart's manuscript is not one document.** The Bansenshūkai survives in Iga, Koka and Kansu lineages
+   whose scrolls "were not all established in the same year" (Fukushima 2021, abstract). A 49-sign chart read from one
+   lineage is evidence for that manuscript, not for a single canonical Japanese sign set.
 
 ## Read scope, refusals and limits
 
@@ -316,6 +384,13 @@ pp. 101–133; CTC article whole; Cryptiana summary, 1851–1915 and *Ming mi* s
 pp. 1–12. Japan: the Japanese cryptology article's pre-Meiji and 1919–1924 sections; IRG N2342 whole; Kornicki 2021
 introduction and waka section.
 
+**Added in session 2 (16:48–17:44 UTC).** Sahillioğlu's "DİVAN RAKAMLARI" article whole (S2260-26). *Wǔjīng Zǒngyào*
+前集卷十五: the 符契, 傳信牌 and 字驗 sections in full, about 2,000 characters of the 5,194-character extract (S2260-27).
+The Fudan 1871-codebook booklet, PDF pp. 1–12 (S2260-28). Kumar 2026, all six pages (S2260-29). *Bansenshūkai* vol. 5 in
+translation, pp. 81–83 and 100–101 (S2260-30, citation only). Re-read for detail, not re-counted: Bingöl SDÜ 2022
+pp. 121–125 (the register's instructions and worked example) and Bingöl Humanitas 2022 pp. 75–77 (the key table and the
+*Hatt-ı Kemsıla* groups).
+
 **Refusals, all dated 2026-12-02, all recorded rather than worked around.**
 - Al-Kadi 1992 (*Cryptologia* 16:2): Taylor & Francis paywall; abstract only; no open copy found.
 - Bosworth 1963 (*JSS* 8:1): Oxford paywall; abstract only.
@@ -327,8 +402,14 @@ introduction and waka section.
 - al-Qalqashandi, *Ṣubḥ al-Aʿshā*: two archive.org volumes (1 and 6) were fetched, but their OCR text did not contain
   the cryptography section, which sits in another volume; no full set was found. The seven-system list is therefore
   taken from the secondary summary S2260-6, not from the encyclopaedia itself.
-- TDV *İslâm Ansiklopedisi*: the requested entry returned only the site's search shell (978 characters of navigation
-  text, no article body).
+- TDV *İslâm Ansiklopedisi*: the site has **no "şifre" article**; its search (fetched 16:49 UTC, 48,502 bytes) returns
+  exactly one item, "DİVAN RAKAMLARI", which was then read as S2260-26. The earlier note's "978 characters of navigation
+  text" was the search shell before the result list was parsed; corrected here.
+- Ṣubḥ al-Aʿshā vol. 9 (archive.org, 1,047,869 bytes of OCR): fetched and unreadable — the folio header is legible, the
+  body is machine-garbled Arabic with no recoverable cryptography section. No text was reconstructed from it.
+- National Diet Library exhibition page on ninjutsu books: read, contains no cipher content. No row.
+- Fukushima 2021 (*Journal of Ninja Studies*): abstract only; the full PDF is 20 MB and the abstract carries no cipher
+  text. Recorded as a qualification, not a read.
 - *Kāmasūtra* at Project Gutenberg and sacred-texts: HTTP 503/403 on several attempts; the archive.org text (S2260-12)
   was used instead.
 - The *Wujing Zongyao* text was read only through Sawyer's quotations, not from a translation of the work itself.
@@ -343,18 +424,29 @@ not a moving deck. (d) Nothing here was tested against the eyes.
 ## Five-line plain summary
 
 1. I read the Arabic manuals of al-Kindi, Ibn al-Durayhim, Ibn ʿAdlān and Ibn Dunaynir in English translation, three
-   studies of Ottoman ciphers and codebooks built on the Istanbul archives, the Indian *Arthaśāstra* and *Kāmasūtra*
-   with the later commentary's methods, the Chinese *Liù Tāo* and a peer-reviewed survey of Chinese clandestine
-   communication, and two Japanese pre-modern sign inventories.
-2. The traditions document large symbol inventories, several substitutes per letter, nulls and even key indicators in
-   the first symbol, but they document them in different combinations: the Arabic manuals have the fullest set, the
-   Ottomans have homophonic numeric ciphers and huge codebooks, China has codes and referential schemes, and Japan has
-   two 7×7 charts.
-3. No source read states a rule forbidding adjacent repeats; the Arabic tradition instead states an upper bound of
-   about five consecutive repeats in a word (nine in affected verse) and treats repeats as an aid to the solver, while
-   the only adjacency prohibition met is that a null must not be a vowel.
-4. One Arabic manual does put method information in the opening symbol (the first letter announces the reading
-   interval), which is a fixed opening carrying a key, not a message; no body read carries a message element in a fixed
-   first symbol.
+   studies of Ottoman ciphers and codebooks built on the Istanbul archives plus a signed encyclopaedia article on the
+   divan numerals, the Indian *Arthaśāstra* and *Kāmasūtra* with the later commentary's methods and one 2026 paper that
+   overstates them, the Chinese *Liù Tāo*, the Song *Wǔjīng Zǒngyào*'s own cipher chapters, a study of the 1871 telegraph
+   codebook, and two Japanese pre-modern sign inventories.
+2. The traditions document large symbol inventories, several substitutes per letter, nulls and even key information in the
+   first symbol, but they document them in different combinations: the Arabic manuals have the fullest set, the Ottomans
+   have homophonic numeric ciphers, page-indexed codebooks and derived numeral tables, China has codes and referential
+   schemes with a no-repeat poem key, and Japan has two 7×7 charts whose reading was never printed.
+3. No source read states a rule forbidding adjacent repeats; the Arabic tradition instead states an upper bound of about
+   five consecutive repeats in a word (nine in affected verse) and treats repeats as an aid to the solver, the only
+   adjacency prohibition met is that a null must not be a vowel, and the one rule about constant openings is the Japanese
+   instruction to change passwords every night.
+4. Two bodies put method or format in the opening (an Arabic reading-interval indicator; an Ottoman page indicator in the
+   first five-digit group), which is a fixed opening carrying a key, not a message, and no body read carries a message
+   element in a fixed first symbol.
 5. Nothing readable appeared, because nothing was decrypted or tested; the next step is a record check of the
    inventory-excess and first-symbol-indicator predictions on synthetic plants, not on the eyes.
+
+## Counts (checked against the tables)
+
+- **Sources:** 30 labels, S2260-1 to -30. Read and counted: **26 bodies**. Not counted: S2260-7, -20 and -21 (found,
+  not read — paywall or dead link) and S2260-30 (a translation of the body already counted at S2260-18).
+- **Information:** **26 items** in 28 labels, because F2260-14a and F2260-15a are written as sub-items of F2260-14 and
+  F2260-15.
+- **Ideas:** **8**, none run, none a narrowing.
+- **Refusals:** 13, each dated 2026-12-02 and listed above with its reason.

@@ -1,19 +1,21 @@
 # Step 2260 pending rows (lane 2) — ciphers outside Europe: Arabic, Ottoman, Indian, Chinese and Japanese records
 
-Reading-only step, 2026-12-02. Nothing was run. These are the **7** unrun rows from
-`notes/gather/GATHER_2260.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns `notes/IDEAS.md` and should
-fold or strike them there. The step's answer is not an idea and is not tabled here; it is a finding about what the
-bodies state, recorded in the note under "Answer to the question".
+Reading-only step, 2026-12-02 (two sessions: 16:04–16:45 and 16:46–18:25 UTC). Nothing was run. These are the **8**
+unrun rows from `notes/gather/GATHER_2260.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
+`notes/IDEAS.md` and should fold or strike them there. The step's answer is not an idea and is not tabled here; it is a
+finding about what the bodies state, recorded in the note under "Answer to the question". The note counts **26 source
+bodies read, 26 information items and 8 ideas**.
 
 **Two-sentence summary for the ledger.** I read the Arabic cryptology manuals of al-Kindi, Ibn al-Durayhim, Ibn ʿAdlān
-and Ibn Dunaynir in English translation, three archive-based studies of Ottoman ciphers and codebooks, the Indian
-*Arthaśāstra* and *Kāmasūtra* with the later commentary's methods, the Chinese *Liù Tāo* and a peer-reviewed survey of
-Chinese clandestine communication, and two Japanese pre-modern sign inventories, and found that large inventories,
-several substitutes per letter, nulls and even a key indicator in the first symbol are all documented, but in different
-traditions and combinations. No body read forbids adjacent repeats — the Arabic manuals state an upper bound of about
-five repeats per word and use repeats as a solver's aid, and the only adjacency ban anywhere is that a null must not be
-a vowel — so nothing readable was produced (nothing was decrypted) and the next step is a record check on synthetic
-plants of the inventory-excess and first-symbol-indicator predictions.
+and Ibn Dunaynir in English translation, four archive- and encyclopaedia-based studies of Ottoman ciphers, codebooks and
+divan numerals, the Indian *Arthaśāstra* and *Kāmasūtra* with the later commentary's methods, the Song *Wǔjīng Zǒngyào*'s
+own cipher chapters and other Chinese material, and two Japanese pre-modern sign inventories, and found that large
+inventories, several substitutes per letter, nulls and even key information in the first symbol are all documented, but
+in different traditions and combinations. No body read forbids adjacent repeats — the Arabic manuals state an upper bound
+of about five repeats per word and use repeats as a solver's aid, the only adjacency ban anywhere is that a null must not
+be a vowel, and the one rule about constant openings is the Japanese instruction to change passwords every night — so
+nothing readable was produced (nothing was decrypted) and the next step is a record check on synthetic plants of the
+inventory-excess and first-symbol-indicator predictions.
 
 | # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |
 |---|---|---|---|---|---|
@@ -24,6 +26,7 @@ plants of the inventory-excess and first-symbol-indicator predictions.
 | 5 | I2260-5 | A codebook can encode one word several ways (the Ottoman 14 page-types), so exact word repeats are suppressed. | A variable-code plant shows fewer exact word repeats than a fixed-code plant of the same inventory. | Synthetic codebook plants. | unrun |
 | 6 | I2260-6 | The labels are a syllabary whose values are permuted per message, so cross-body label equality does not imply plaintext equality. | Within-body isomorph recovery succeeds; cross-body recovery fails at the same budget. | Synthetic permuted-syllabary plants. | unrun |
 | 7 | I2260-7 | A pre-scripted 40-item code can carry only forty meanings, so message-level repetition would be high. | A 40-item plant shows heavy message-level reuse; a free-text plant does not. | Synthetic 40-item code plants; eye side is a record question only. | unrun |
+| 8 | I2260-8 | A wide sign set can be *derived* from a small base plus modifiers (divan numerals; letter-plus-diacritic key), so the inventory has internal structure. | A derived plant clusters into sign families at a rate arbitrary-label plants do not, with no plaintext needed. | Tiny synthetic plants built from a declared derivation, against arbitrary-label plants. | unrun |
 
 ## What this step says is already covered (for lane 1's duplicate screen)
 

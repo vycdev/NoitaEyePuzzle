@@ -31,3 +31,22 @@ here with URL, byte size and the first 16 hex of SHA-256 (full hashes in the ign
 | *History of cryptography*, Wikipedia | https://en.wikipedia.org/wiki/History_of_cryptography | 304,294 | 55490aaff8bf7f6c |
 | Al-Qalqashandi, Wikipedia | https://en.wikipedia.org/wiki/Al-Qalqashandi | 200,332 | — |
 | Ibn al-Durayhim, Wikipedia | https://en.wikipedia.org/wiki/Ibn_al-Durayhim | 96,020 | — |
+
+## Session 2 additions (2026-12-02, 16:48–17:44 UTC)
+
+| id | URL | bytes | sha256[:16] |
+|---|---|---|---|
+| S2260-26 TDV, "DİVAN RAKAMLARI" | https://islamansiklopedisi.org.tr/divan-rakamlari | 103,510 | 3f867a1b8c39154a |
+| TDV site search for "şifre" (refusal record) | https://islamansiklopedisi.org.tr/sifre | 48,502 | 6716486af8771dab |
+| S2260-27 Wǔjīng Zǒngyào 前集卷十五 (API extract, JSON) | https://zh.wikisource.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=武經總要/前集/卷十五 | 30,716 | 7a1b6bef8abb30a3 |
+| Wǔjīng Zǒngyào 後集卷十六 (checked, no cipher section) | https://zh.wikisource.org/w/api.php?…titles=武經總要/後集/卷十六 | 58,206 | 90b32d8387f48bbd |
+| S2260-28 Fudan/NIAS 1871 codebook booklet | https://fddi.fudan.edu.cn/_upload/article/files/30/b5/f5b03f1a44c59334755f503c7adb/62de324b-ff24-443e-a4a8-35705e6aab79.pdf | 923,361 | 1b57e98bcfb3323d |
+| S2260-29 Kumar 2026, IJCRT | https://www.ijcrt.org/papers/IJCRT2603581.pdf | 949,941 | 323f3e2951db25cb |
+| S2260-30 Bansenshūkai, English translation (citation only) | https://archive.org/download/Bansenshukai/Bansenshukai.pdf | 7,285,711 | 8f16dcab6eea43ba |
+| National Diet Library exhibition page (no cipher content) | https://www.ndl.go.jp/kaleido/e/entry/33/4.html | 22,620 | bf0ef166b1760a50 |
+| Fukushima 2021, J-STAGE abstract page | https://www.jstage.jst.go.jp/article/ninja/2021/4/2021_1/_article/-char/en | 67,604 | 9724d3cce3ef660f |
+| Ṣubḥ al-Aʿshā vol. 9, OCR text (unreadable; refusal record) | https://archive.org/download/suaa_p_9/suaa_p_9_djvu.txt | 1,047,869 | af36933940b98bdd |
+
+Local extracts kept under ignored `generated/gather_2260/` (text dumps of the PDFs: `fudan.txt`, `ijcrt.txt`,
+`bansenshukai.txt`, `subh.txt`). Nothing above 1 GiB was produced; the whole directory is 44 MB and is kept so the
+citation ranges listed in the note can be re-checked without refetching.
