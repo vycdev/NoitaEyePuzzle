@@ -336,7 +336,7 @@ condition, which is why it cannot be audited today by anyone.
 ## Time
 
 Measured with `date -u` at every checkpoint (`results/gather_2265_20261202/CHECKPOINTS.md`). Start **19:18:46 UTC**;
-final checks and commit closed the window at **19:57 UTC**.
+final checks and commit closed the window at **≈19:57 UTC**.
 
 | Block | From → to (UTC) | Minutes |
 |---|---|---|
