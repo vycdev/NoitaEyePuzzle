@@ -152,7 +152,7 @@ all in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs, and none
 (T2259-15, -16) add facts but no idea: they support I2259-1 and I2259-4. None evaluates a number at 83, at 1,027 or at
 the window lengths. Lane-1 note: both `notes/pending/step2257_IDEAS_ROWS.md` and `notes/pending/step2258_IDEAS_ROWS.md`
 were folded at step 2262 and deleted; `notes/pending/step2260_IDEAS_ROWS.md` is left untouched because that step is still
-running.
+running, and `notes/pending/step2261_IDEAS_ROWS.md` likewise (it landed while this step was closing).
 
 | ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
 | --- | --- | --- | --- | --- |
