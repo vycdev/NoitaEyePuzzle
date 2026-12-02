@@ -115,5 +115,23 @@ empty, an error, or only material already read; the route list is in `results/ga
 The whole step therefore stands at 18 unrun rows above and the wording corrections to F2228-23 already stated, of which
 the decisive one is that the isomorph and Friedman thirds should be read as attacks on *key-driven cyclic* progressions
 whose alphabets are shifted copies of one component, not on a plaintext-driven or aperiodic system. Reading closed at
-15:44 UTC, reaching the continuation's 110-minute mark while leaving the 120-minute reading floor unmet; nothing was
+15:44:57 UTC in session 6 (correction: session 5 itself closed at 15:38:59, so the mark was crossed in session 6, not
+in session 5), reaching the continuation's 110-minute mark while leaving the 120-minute reading floor unmet; nothing was
 generated, fitted, scored or run, and no readable text appeared.
+
+## Session 6 closeout (15:39–15:45 UTC, same step) — the duplicate-edition check
+
+Session 6 read the one unread body left on the line, TM 11-485 *Advanced Military Cryptography* (1944), the wartime
+training edition of the same title as the 1935 issue already credited as S2257-34, and added **no new information row and
+no new idea**: the 1944 edition reprints §45's "cannot avoid being cyclic in operation" theorem verbatim from 1935 and
+1943, reprints the Wheatstone §60 with no attack, and its §41 "Progressive-alphabet systems" exists only as a table-of-
+contents line in the available text layer. The one thing it adds is a third dated printing of the indicator-as-first-
+letter convention ("the indicator letter H given as the initial letter of the cryptogram"), which strengthens that
+wording note rather than changing it. *Military Cryptanalysis* Part IV (1941) was screened for its two "progression"
+passages and they are transposition material, already covered at step 2255; neither volume contains the word "isomorph".
+So the step's counts stand at 25 counted information items, 18 unrun ideas, and the F2228-23 wording corrections above,
+the decisive one unchanged: the row's isomorph and Friedman thirds describe attacks on *key-driven cyclic* progressions
+whose alphabets are shifted copies of one component, and no printing read here supplies a method for an arbitrary
+per-position step list. Reading closed at 15:44:57 UTC, the continuation's 110-minute mark crossed within 2 minutes of the
+last source read; the 120-minute reading floor was not reached, because every remaining body on the line was refused at
+the provider or already read. Nothing was generated, fitted, scored or run, and no readable text appeared.

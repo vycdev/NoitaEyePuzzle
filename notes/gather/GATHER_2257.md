@@ -19,7 +19,9 @@ but never an irregular step list. The second (14:32 onward) found five worked at
 amendment in words and keeps the original answer's core, which is that F2228-23 itself is a bare taxonomy entry. The
 third (15:00–15:26) read the keyed-schedule chapter, the unrelated-alphabet worked case and the Italian secondary
 (Stages 7, 4d, 3c, 6b, 5d). The fourth (15:27–15:46) read the one classical device the manuals call *text*-dependent
-rather than key-dependent — Wheatstone's dial — and found no method for it anywhere in that course (Stage 8).
+rather than key-dependent — Wheatstone's dial — and found no method for it anywhere in that course (Stage 8). The fifth
+and sixth ran to a closeout: the fifth exhausted the modern isomorph-statistics routes, the sixth read the 1944 training
+edition of *Advanced Military Cryptography*, the one residual body on the line, and corrected this note's clock.
 
 Bodies were fetched into ignored `generated/gather_2257/`, read there with `pymupdf`, `sed` and `grep`, and never
 reprinted in full. Receipts with URL, byte size and SHA-256 are in `results/gather_2257_20261202/`.
@@ -1019,10 +1021,14 @@ discarded). Nothing was generated, fitted, scored or run, no readable text or ke
 behind paywalls (Konheim, Eurocrypt 82; Marks, *Cryptologia* 2011), which is the only place that would say whether a
 modern computational attack handles an unknown screw pattern.
 
-## Session 5 · closeout, 15:34–15:4x UTC (the 110-minute mark)
+## Session 5 · closeout, 15:34–15:39 UTC
 
 Fifth session, resumed after a session that ended early. Nothing above was re-read. `date -u` stamps: 15:34:53 (resume),
-15:36:41, 15:37:14, 15:37:38, 15:44:0x (reading close), 15:4x (writing close). The session's work was confined to the one
+15:36:41, 15:37:14, 15:37:38, 15:38 (writing close; commit `a7244c868`, 15:38:59 UTC). *(Correction, session 6: the
+first version of this heading said the session ran to 15:44 and that the continuation's mark was reached here. It had
+not been — the session's last stamp was 15:38:59 with `date -u` reading 15:39:35 at the next resume — and the heading
+and the Clock paragraph below are corrected here rather than left standing; the mark was actually crossed in session 6
+at 15:44:57.)* The session's work was confined to the one
 corner lane 2's state file still names — modern isomorph-statistics tools — and every route tried answered empty, an
 error, or only material already in the note. No new body was served, so **no source row and no counted information item
 was added**; the step's counted tables stand as they are.
@@ -1043,11 +1049,16 @@ Routes tried, 2026-12-02, none bypassed:
   printed p. 691) was checked for a progressive chapter: one occurrence of the word, in an unrelated sentence about
   "progressing through more complex types". Not a body on this line; not counted.
 
-**Clock, whole step.** The step began at **13:54:58 UTC** and its reading closed at **15:44 UTC**, so the continuation's
-110-minute wall-clock mark was reached; the Mac never sleeps and no interval was idle by intent. Measured totals across
-the five sessions: **about 63 minutes reading, about 46 minutes writing**, the remainder screen, fetch, route queries and
-checks — roughly 110 minutes of the 180-minute hard limit. **The 120-minute reading floor was still not reached**, and
-the reason is now fully itemised: every unread body on the line was either refused at the provider (Sacco's manual in all
+**Clock, whole step.** The step began at **13:54:58 UTC**; session 5 closed at **15:38:59**, and session 6 carried the
+clock to **15:45** (last reading stamp 15:44:57), so the continuation's **110-minute wall-clock mark (15:44:58) was
+crossed in session 6**, not in session 5 as the first version of this paragraph claimed. The Mac never sleeps and no
+interval was idle by intent. Measured totals across the six sessions are **about 66 minutes reading and about 40 minutes
+writing**, with roughly 16 minutes of screen, fetch, route queries and checks — about 122 minutes of the 180-minute hard
+limit. *(Bookkeeping correction, session 6: the per-session splits printed above were apportioned between checkpoints,
+and the session-5 totals — 63 reading + 46 writing — summed to more than the 104 minutes elapsed at its close. The
+whole-step figures here are the consistent set; the session-by-session splits remain approximate.)* **The 120-minute
+reading floor was still not reached**, and the reason is now fully itemised: every unread body on the line was either
+refused at the provider (Sacco's manual in all
 editions and languages; Konheim; Marks; Schmeh; Deavours; Candela 1946; the 1931 Navy brochure; the withheld printed
 pp. 202–221 of *Military Cryptanalytics* III) or answered empty/429 (arXiv, OpenAlex, Semantic Scholar, HAL), while the
 bodies that were reachable on this line had already been read by sessions 1–4. Recording further chapters that decide no
@@ -1066,3 +1077,89 @@ device whose progression is plaintext-driven, Wheatstone's dial, is printed in f
 equivalent and with no attack at all, and no modern computational isomorph method was reachable on any open route. No
 readable text or key appeared, nothing was generated, fitted, scored or run, and no count was compared at 83, at 1,027,
 at the window lengths or at the panel counts.
+
+## Session 6 · continuation reading, 15:39–15:45 UTC (the mark, measured this time)
+
+Sixth session, resumed at **15:39:35** after a session that ended early; nothing already in this note was re-read. The
+one residual body on the line was **TM 11-485, *Advanced Military Cryptography* (1944)** — the Second World War training
+edition of the same title whose 1935 issue is S2257-34. Session 3 had fetched it and keyword-screened it but never read
+it, so it is read here. It is a **later edition of a body already read in this step**, so it is recorded as a source row
+and earns **no counted information item**; the 25-item count is unchanged. The comparison is the interesting part: the
+1944 edition reprints the same passages with the same numbering, so the question is whether it *adds* an attack on the
+text-driven device. It does not.
+
+**Facts read** (paragraph numbers are the 1944 text's own):
+
+- **§45, "Mechanical cryptographs in which periodicity is avoided":** "There are certain cryptographs which operate in
+  such a manner that periodicity is avoided or suppressed. Some of them will be discussed in Section XII. Among them one
+  of the most interesting is that invented by Sir Charles Wheatstone in 1867. As a rule, however, mechanical
+  cryptographs, by their very nature, can hardly avoid being cyclic in operation, thus causing periodicity to be
+  exhibited in the cryptograms." **This sentence is in all three printings** — 1935 (`amc1935.txt` l. 6126), 1943
+  (`amc1943b.txt` l. 18558) and 1944 (`tm11485.txt` l. 9077) — so it is the course's standing general theorem on the
+  line and not a new fact; it is the same diagnosis the 1977 volume gives from the other side (F2257-33).
+- **§60, the Wheatstone cipher**, reprinted in the same terms as 1935 (27 outer characters with "an extra character
+  between the Z and the A", 26 inner, FRANCE → FBKSYRDLTZAGMUNHOVCIPWEJQX, the two pivoted hands gaining a place per
+  revolution, the doubles rule naming Q, the four variables including "(4) The exact composition of the text to be
+  enciphered", and the strip equivalent). **No attack is printed here either**: §60 ends and §61 turns to the
+  Jefferson/Bazeries device, exactly as in 1935.
+- **§44e, the indicator convention, third dated printing:** "the fraction [1/7] yields the sequence 142857142857 ...
+  This fraction may be represented by the indicator letter H given as the initial letter of the cryptogram" — verbatim
+  with 1935 (S2257-34) and 1943 (S2257-25), which strengthens F2257-38/-55 from two printings to three. This is the one
+  addition the 1944 edition makes to the note, and it is a reprinting rather than a new fact.
+- **§61–62 and Section XIII, the Jefferson/Bazeries–M-94 line.** The M-94's 25 disks each carry "a completely
+  disarranged alphabet", engaged by lugs and slots "in any desired relative positions"; §65b "The sequence in which the
+  alphabet disks are assembled upon the shaft constitutes the key in this cipher system"; §66a derives that sequence from
+  "a keyword or keyphrase ... following a simple, standardized procedure", worked through the phrase LAUNDRY and the
+  numbered cross-section squares. §65a (broken OCR, read as): messages "cryptographed by the same sequence of alphabet
+  disks [cannot] remain secure against solution by a well-organized cryptanalytic section for only a relatively short
+  time", the maximum stated as "two or three days". Section XIII prints description, key setting, enciphering and
+  deciphering **only** — no cryptanalysis paragraph.
+
+**Route negatives this session, none bypassed:**
+
+- **TM 11-485, Section XII** is absent from this file's text layer: only the headings X, XI and XVI are recoverable. The
+  chapter is *not* a lost opportunity, though — the 1935 copy has SECTION XII at l. 7002 with its table of contents
+  ("Preliminary remarks 59 / Wheatstone Cipher 60 / Jefferson Cipher 61"), and session 4 read exactly those two
+  paragraphs (S2257-34, F2257-54/-56). The 1944 promise therefore points at a chapter already read, in an edition that
+  reprints it unchanged.
+- **TM 11-485, §41 "Progressive-alphabet systems"** is a table-of-contents line only: the word "progressive" occurs at
+  that TOC line and in one unrelated sentence about "progressing through more complex types". The 1944 edition adds
+  nothing to the 1943 §41–45 already read.
+- ***Military Cryptanalysis*, Part IV (1941)** (fetched in session 3, keyword-screened only) was checked for its
+  "progression" passages at its §§23 and 39: both concern identical beginnings and endings of **transposition**
+  rectangles and ADFGVX, the ground 2255 already read. Zero occurrences of "isomorph" in either volume. It stays
+  "Found, not read" as a body and takes no row.
+
+**What this closes.** The manual series is now read across four printings on this line (1935, 1943, 1944, and the 1939
+*Military Cryptanalysis* III), and the answer does not vary: the key-driven progression is attacked by superimposition,
+κ/χ and isomorph chaining; the text-driven progression is *printed* and never *attacked*; the per-position alphabet set
+of the disk devices is key material derived from a keyphrase and replaced every few days. No edition on this line
+supplies a method for recovering an arbitrary per-position step list from repeated passages alone.
+
+## Sources (session 6 additions)
+
+| # | Source | What it is | Fresh or already credited |
+|---|---|---|---|
+| S2257-35 | [TM 11-485, *Advanced Military Cryptography* (War Department, 1944)](https://archive.org/details/8-comunicazioni-militari-military-communications) | Complete OCR (`TM 11-485 Advanced Military Cryptography - 1944_djvu.txt`, 254,266 bytes, SHA-256 in the manifest); §§41, 44e, 45, 60–62, 65–66 and Section XIII read | **Second dated edition of a body read here** (S2257-34, the 1935 issue; lineage credited at S2160-38). Recorded, **not counted** |
+
+## Information (session 6 additions)
+
+| # | Source | Fact | Why it matters |
+|---|---|---|---|
+| F2257-57 | S2257-35, §45, §60, compared with S2257-34 §45 *(supporting, not counted)* | The "cannot avoid being cyclic in operation" theorem is verbatim in the 1935, 1943 and 1944 printings; §60 reprints the dial and its four variables with no attack in 1944 as in 1935; the Section XII that §45 defers to is the same chapter read in the 1935 copy. | Establishes that the absence of an attack on the text-driven progression is a property of the doctrine across four printings, not a gap in one edition. |
+| F2257-58 | S2257-35, §44e, §65–66, Section XIII *(supporting, not counted)* | Third dated printing of "the indicator letter H given as the initial letter of the cryptogram"; the M-94's disk **sequence** "constitutes the key", is keyphrase-derived by a standard procedure, and one sequence lasts at most "two or three days" — and Section XIII prints no cryptanalysis. | The classical answer to a per-position alphabet set is again key material carried by an indicator with a short cryptoperiod, not a recovery method. |
+
+**Counting, unchanged.** No counted item was added; the step's counted total remains **25**, the cap. Session 6 adds one
+source row (a duplicate edition, not counted) and two supporting rows.
+
+## Session 6 summary (whole step, five lines)
+
+The record's F2228-23 is a lecturer's three-word annotation with a bibliography pointer, not a method, and its Sacco third
+points at a 1947 manual that no public route serves in readable form; the isomorph and chaining thirds are real methods,
+read from worked cases, and they recover an equivalent component rather than an irregular step list. The Kryha working
+papers do recover the step sequence itself, but only with a machine-type invariant plus a known or few-valued cycle, one
+shared component and messages in one phase, and the aperiodic case is handled by the manuals as key material carried by an
+indicator. The one classical device whose progression is derived from the plaintext, Wheatstone's dial, is printed in full
+in 1935 and again in the 1944 training edition with its four variables and its doubles rule, and neither printing gives an
+attack, nor does any of the four printings read here. Nothing was generated, fitted, scored, decoded or run, no readable
+text or key appeared, and nothing was compared at 83, at 1,027, at the window lengths or at the panel counts.

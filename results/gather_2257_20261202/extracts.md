@@ -245,3 +245,30 @@ matched. OCR spellings kept as printed.
 71. Same, §45: "mechanical cryptographs, by their very nature, can hardly avoid being cyclic in operation, thus causing
     periodicity to be exhibited in the cryptograms"; the Wheatstone device of 1867 is named as among the exceptions, to
     be discussed in Section XII.
+
+## Session 6 extracts (TM 11-485, 1944; the duplicate-edition check)
+
+72. **TM 11-485, *Advanced Military Cryptography* (1944)**, `tm11485.txt`, §45: "There are certain cryptographs which
+    operate in such a manner that periodicity is avoided or suppressed. Some of them will be discussed in Section XII.
+    Among them one of the most interesting is that invented by Sir Charles Wheatstone in 1867. As a rule, however,
+    mechanical cryptographs, by their very nature, can hardly avoid being cyclic in operation, thus causing periodicity
+    to be exhibited in the cryptograms."
+73. Same, §44e: "Another simple method of prearranging the interruption of [a] keyword or of plain text is to employ the
+    sequence of numbers given by reducing an incommensurate fraction to decimals ... the fraction 1/7 yields the sequence
+    142857142857 . . . This fractiOn may be represented by the indicator letter H given as the initial letter of the
+    cryptogram." (OCR noise: "reducinr.r n,n incommensurate", "tho fraction 74"; otherwise identical to the 1935 and
+    1943 printings.)
+74. Same, §65b: "The sequence in which the alphabet disks are assembled upon the shaft constitutes the key in this
+    cipher system." §66a: "a keyword or keyphrase from which the sequence of alphabets ... is derived"; the worked
+    example is the phrase LAUNDRY written under the numbers 1–25 in cross-section squares.
+75. Same, §65a (broken OCR, reconstructed wording bracketed): messages "cryptographed by the same s[equence of] alphabet
+    disks [cannot] remain secure agamst so[lution] by a we[ll-]orgamzed cryptanalytic section for only a r[ela]tively
+    short t[ime]"; the maximum interval is given as "two or three days".
+76. Same, Section XIII table of contents (`SECTION XIII THE OBSOLETE U.S. ARMY CIPHER DEVICE, TYPE M-94`): "General
+    description 63 / Alphabets, key, and instructions for setting the device to a predetermined key 64-66 / Cryptographing
+    a message 67 / Decryptographing a message 68 / Evaluations, punctuation signs, and number 69" — no cryptanalysis
+    paragraph is listed or printed.
+77. **Cross-printing check** of the §45 sentence: `amc1935.txt` l. 6126 "being cyclic in operation, thus causing
+    periodicity to be eXhibited in"; `amc1943b.txt` l. 18558 and `tm11485.txt` l. 9077 the same sentence word for word.
+    And `amc1935.txt` l. 7002 "SECTION XII CRYPTOGRAPHS ... Preliminary remarks 59 / Wheatstone Cipher 60 / Jefferson
+    Cipher 61", i.e. the chapter §45 defers to was read in the 1935 copy in session 4.
