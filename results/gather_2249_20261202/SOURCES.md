@@ -15,6 +15,9 @@ Vision), installed into `~/eyeloop/venv`; the OCR text stays beside the PDF.
 | S2249-6 | `jm3.pdf` (Jurafsky–Martin SLP3 ch. 3) | 221,933 | `4c49ef5fd5ee99cd4e01d8c755662756daf701bbe3db4da5abf693a64485e60f` | no |
 | S2249-7 | `conf1999.pdf` (Elworthy, arXiv cs/9907010) | 106,183 | `69a29745fb6cfc87818870fb1ebc267282e37d6715cdf066d48e45fa77ffbf62` | no |
 | S2249-8 | `P12-3005.pdf` (Lui–Baldwin, langid.py) | 103,054 | `86b27c1f2629852c572b9676434b6aed23a25bb9327b35b1b990254a5ad2433d` | no |
+| S2249-32 | `reproduction_lid_short.pdf` (Toftrup et al., EACL 2021 SRW, ACL Anthology `2021.eacl-srw.6`) | 973,682 | `0b5bfd975cb66051d108d3cca79bda44cd4c127f1140d4a1b2a7fcfe909b4b6c` | no |
+| S2249-33 | `apple_lid.html` (Apple ML Research article, 2019-07-24; text extracted to `apple_lid.txt`) | 51,445 | `686bbb08eadccdd4ae7a23e44713154b8a449405f9fc9da3a399428a95b4ae89` | n/a |
+| S2249-34 | `helda_fin_lid.pdf` (Jauhiainen et al. 2022, DHNB, via helda.helsinki.fi bitstream) | 268,307 | `2f93d7923c83edbcb8e56001d204a59038b1074b6867787403b7045296ba92a0` | no |
 | duplicate body | `gs1993.pdf` (Ganesan–Sherman 1993 guide, already S2158-32) | 2,131,075 | `8f18fbe0fd4cb2f922672472e3d27364bcb370c0a962ab7a8295465087f2b683` | yes, 36 pp |
 | duplicate body | `friedman_ic.txt` (Friedman IC, archive.org `41761039080018` djvu text; already S2214-14) | 189,846 | `42c14bfbbb24881e38c31da59ca97211b6b347f71f3d5d0b2018fbc5c66a2eec` | archive OCR |
 

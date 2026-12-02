@@ -11,12 +11,15 @@ Clock started with `date -u` at **2026-12-02 07:49:24 UTC**, continued in a seco
 continued again from **08:56:48**, and a fourth from **09:18:41**; the second session added **seven bodies and
 nine items**, the third added **ten bodies and nine items** (S2249-19 to -28, §"Stage 5 [cont. 2]", and
 I2249-9/-10/-11), and the fourth added **three bodies and four items** (S2249-29 to -31, §"Stage 5 [cont. 3]",
-F2249-47 to -50, I2249-12/-13). Final counts for
-the whole step: **31 new sources, 50 information items, 13 ideas**;
+F2249-47 to -50, I2249-12/-13), and a fifth, from **09:26:42**, added **three bodies, four items and two ideas**
+(S2249-32 to -34, §"Stage 3 [cont. 4]", F2249-51 to -54, I2249-14/-15). Final counts for
+the whole step: **34 new sources, 54 information items, 15 ideas**;
 twelve further bodies named by the task or met in it are already credited in the record and earn no source, and
 seven named works were not obtained (two lending-only, two paywalled, two with no public copy found, one
-technical report with no accessible copy). The item count, **46**, is far above the guide's "about 25": the first
-session counted 25, the second added twelve rows and the third nine, each one point from one passage. The note
+technical report with no accessible copy). The item count, **54**, is far above the guide's "about 25": the first
+session counted 25, the second added twelve rows, the third nine, the fourth four and the fifth four, each one
+point from one passage. (The committed header said 46, which double-counted nothing but simply omitted the
+fourth session's four rows; corrected here.) The note
 keeps them all because the question the step was asked has no single published answer and every row is a
 different failure mode. A reviewer who wants the guide honoured should cut the ten least load-bearing:
 F2249-17, -19, -22, -30, -33, -35, -41, -43, -44 and -45 — each drawn from a body read for other reasons or, in
@@ -24,6 +27,19 @@ the last three cases, taken as a methodological rule from another field rather t
 (F2249-46 is kept despite being from another field, because it is the only worked case of the record's own
 situation.) Reading and writing
 minutes are split at the end.
+
+**Fifth session.** The step's named supply was exhausted by the fourth session and lane 2's next unvisited
+item is unicity distance, which this task reserves for another step, so this session followed the third
+instruction — the most promising reference met so far — and read the one *recent* length-versus-accuracy
+evaluation that includes Finnish, which the task's Stage 3 asked for literally and no earlier session had
+found: Toftrup et al. 2021, who reproduce Apple's bi-LSTM character identifier at a fixed **10-character**
+rung over 20 Latin-script languages including Finnish and Estonian, with Apple's own 2019 body as the second
+source (§"Stage 3 [cont. 4]"). Its lesson is that at a fixed short length the accuracy is set by the
+**candidate set and the script**, not by the length: 86.9–91.4% over 20 European languages at ten characters
+against 62.8% over 281 languages at 5–9 characters. The third body is a 2022 evaluation of the same Finnish
+identifier on two real Finnish corpora, which supplies the step's only measured **reject-class recall** — the
+number a "not a message" call stands on — and the letter-level mechanism by which Finnish is confused. Three
+bodies, four items, two ideas, no arithmetic beyond one ratio.
 
 **Fourth session.** It set out to fill the one hole the family table below marks as unpublishable — the
 word-list family has "no false-positive rate published", and the frequency family has "α and power only
@@ -157,6 +173,22 @@ about a hundred null strings, preferably a thousand** (F2249-44); and no substit
 a calibrated test, because the closest published human-detection task is at chance with near-zero agreement
 (F2249-38).
 
+**[cont. 4]** Two numbers close the length question. At a fixed **10-character** rung over 20 Latin-script
+languages that include Finnish and Estonian, the best published model reaches **86.9% and 91.4%** acc@1 (96.1%
+and 98.1% acc@3), against 61.7% and 53.5% for langid.py on the same strings; the production system behind it
+reports that it gains **nothing beyond 50 characters** (F2249-51, F2249-52). So for a *closed* two-language
+choice the length a judge needs is tens of characters, not a thousand, and the earlier "25–35 characters" rule
+was a statement about 285 languages rather than about text. The correction to the record's plan is that extra
+length past ~50 glyphs buys language identity only in the hard, many-language case. What no length buys is the
+**reject** direction: the published reject class on real Finnish corpora has recall **28.7–34.2%** at ~99–100%
+precision (F2249-53), i.e. it declines to name only a third of the strings a human annotator also could not
+name — which is the honest benchmark for a judge that must say "this is not a message". One record cross-link
+follows: the strongest public claim that the plaintext carries "no natural-language structure" is argued from a
+sliding-window coincidence index (`GATHER_2233`, F2233-16's second bullet), and the coincidence statistic is the
+one whose published power at short lengths is worst of five (F2249-3, F2249-4, F2249-6). Uniformity of a *window*
+and unreadability of a *message* are different quantities, and no published IC calibration speaks to the
+second.
+
 ### [cont.] Which families actually have a *human-gibberish* control, and which do not
 
 The family table below was written before the continuation, so one row needs qualifying rather than
@@ -204,6 +236,58 @@ collections" that are not shared, and that Gold framed the task in 1967 as a **c
 named languages with randomly drawn strings (F2249-31) — the same framing that makes every published
 accuracy a number about "which of these 285 languages", never about "is this a message".
 
+### [cont. 4] At a fixed short length, the candidate set decides the accuracy — and the reject class has a published recall
+
+**The 10-character rung exists, includes Finnish, and is very good.** Toftrup, Sørensen, Ciosici and Assent
+reproduce Apple's bi-LSTM character identifier on openly available data and evaluate at exactly **10
+characters** over **20 Latin-script languages that include Finnish, Estonian and Hungarian** — i.e. two of
+Finnish's three nearest neighbours in the Latin alphabet (F2249-51). The best model reaches **86.93% acc@1 on
+Universal Dependencies and 91.37% on OpenSubtitles**, against **61.73% / 53.47% for langid.py** and **70.45% /
+67.73% for pre-trained FastText** on the same strings and the same 20-language constraint; acc@3 is **96.07%
+and 98.14%**, so the errors are concentrated in the top-three neighbours (F2249-51). Apple's own body states
+the operating point it was built for — K = 20 Latin-script languages, a character inventory of about **250**,
+a **10-character** Latin test and a 5-character Hanzi test — and one length claim: "we didn't gain any
+additional accuracy beyond the first **50** characters of a sequence" (F2249-52).
+
+Two consequences the earlier sessions could not state. First, **62.8% at 5–9 characters (F2249-9) and 91.4% at
+10 characters (F2249-51) are not a contradiction**: they differ in candidate set (281 languages including
+non-Latin scripts versus 20 Latin ones), in training domain, and in whether the model was trained on the same
+distribution it is tested on. So "a language can be named at N characters" is meaningless without the candidate
+set, which is exactly what F2249-10 said from the other direction. Second, **the errors are neighbour
+confusions, not collapses**: the paper names three confusion clusters — Romance (ca/es/fr/it/pt/ro), West
+Germanic (de/en/nl) and Danish/Norwegian/Swedish — and **Finnish, Estonian and Hungarian fall inside none of
+them**, so a Finnish-versus-English choice is the favourable regime, provided both languages are in the
+candidate set and the input really is in one of them. Neither body tests a
+"neither" class; both are closed-set (F2249-51, F2249-52).
+
+**The reject class, measured.** The third body evaluates the Finnish-built identifier on two real Finnish
+corpora with a manually annotated "unknown" class — sentences that are only proper names, or only numbers, or
+too OCR-damaged to judge (F2249-53). Against 1,683 and 149 such sentences the identifier's unknown-class recall
+is **28.70% (NLF) and 34.23% (Suomi24)** at precision **99.18% and 100%**: it is right when it says "unknown",
+and it says "unknown" for **under a third** of the strings a human could not assign a language to. Those are
+**development-set** figures; on the held-out test sets the paper reports only a micro F1 of **87.11 (NLF) and
+97.60 (Suomi24)**. On the development runs Finnish itself scores recall 88.71 → 91.35 (F1 92.86 → 93.34)
+without and with dialect models on NLF, and 95.95 → 98.27 on Suomi24; German, with 43 sentences, gets
+**precision 45.59%** (F2249-53). The Finnish errors
+carry the mechanism: of 75 misidentified Finnish sentences, **8 went to Karelian, 6 to Ingrian and 5 to
+Estonian**, and the Ingrian model's training corpus is 582 words, so a single shared word ("sinne") is enough
+to over-score it (F2249-54). The same section records a transcription mechanism that matters for a decode: OCR
+had inserted **extra spaces inside words**, and a word-tokenised scorer "gives each word equal value", so split
+words become spurious tokens and pull the verdict (F2249-54).
+
+Read against the record, the reject-class number is the one to carry: the record's "we looked and it is not
+text" is a reject call, and the published reject option on the closest corpus catches about a third of what a
+human annotator could not name. A judge that says "neither English nor Finnish" therefore needs its own reject
+recall measured, not its precision quoted. The record's own two arms already show the trade it is buying:
+the selected English rule keeps 30/32 real 1,027-character windows but accepts 14/32 word-bigram and 13/32
+word-trigram salads, while its Finnish rule accepts only 2/32 salads **and keeps only 10/32 real windows** (the
+record adopted neither arm: the step's own verdict is `LOW_POWER` for English and `FI_UNRESOLVED` for Finnish)
+(`notes/SALAD_JUDGE_20261105.md`; those are pilot rates with thresholds fitted on calibration data, so both
+arms are optimistic) — buying a salad-acceptance rate six times lower by giving up two thirds of the real texts
+it should keep. That is the same trade F2249-49 publishes in the other direction (a 0.3%-FPR
+detector at recall 0.822 against 6.8% at 0.991), and the reason a single "our judge is strict" claim is not a
+measurement.
+
 ### Family-by-family calibration status
 
 The task asked which scoring families have published calibration, failure modes and length requirements. The
@@ -214,9 +298,9 @@ short answer, family by family, from the sources read:
 | Index of coincidence | **yes, but only vs uniform noise** (Poisson/normal form, Good via Ganesan–Sherman) | N ≥ 86 bigrams at m = 27 for the normal form; N ≪ m²/12 for the Poisson form | power 0.0477 at n = 16, 0.3168 at n = 32; collapses to 0.0001 at 10% character noise (F2249-3, F2249-4, F2249-6) |
 | Most-frequent-letters test (Friedman 1918) **[cont. 3]** | **yes, and it is two-sided**: α, power and predictive value published, **against uniform random letters only** | α/power stated at **10 letters** (67% at α 2.4%) and **20 letters** (90% at α 1.9%) for English, German, French; checked empirically on 2,000 real chunks (68% observed) | not a failure but a **base-rate** effect: at a 2.4% α one accepted ten-letter string in four is random (F2249-47, F2249-48) |
 | χ² goodness of fit | **yes, vs a known base model**; empirically the normalisation is wrong outside 128–1024 | expected count ≥5 per cell — about 34,445 bigrams at m = 83 (F2249-25) | means leave [−5,5] outside 128–1024 even on the base language; "use experimentally-determined thresholds" (F2249-24) |
-| Character n-gram log-likelihood with smoothing | **no null calibration published**; accuracy and power curves only | 5–9 chars 62.8%, 5–21 chars 77.8% at 281 languages; 95% F at 35 chars at 285 languages; **F1 99.5 at 60 chars but 150 chars for the hardest languages** (F2249-26/-27) | additive smoothing collapses beyond 3-grams; smoothing choice worth 10 points (F2249-9, F2249-10, F2249-14) |
+| Character n-gram log-likelihood with smoothing | **no null calibration published**; accuracy and power curves only | 5–9 chars 62.8%, 5–21 chars 77.8% at 281 languages; 95% F at 35 chars at 285 languages; **F1 99.5 at 60 chars but 150 chars for the hardest languages** (F2249-26/-27); **10 chars 86.9%/91.4% over 20 Latin languages including Finnish**, with Apple's own saturation at 50 chars (F2249-51, F2249-52) | additive smoothing collapses beyond 3-grams; smoothing choice worth 10 points (F2249-9, F2249-10, F2249-14) |
 | Word-list / dictionary coverage | **now partly published**: 4–7% false-accept at ~99% recall against *random strings*, and 20.5% of **hand-written** junk accepted **[cont. 3]** | requires word boundaries, which "are not language-independent tasks" (F2249-23); where boundaries exist, HeLI's own word models bought extra F1 and speed (S2249-9, §4.2, background) | the record's own OOV ceiling accepted 512/512 nulls (Stage 0); the benchmark authors call random strings "easier than real junk" (F2249-49, F2249-50) |
-| Hidden Markov / confidence accumulators | **yes, an explicit accept rule with a fitted threshold** (Elworthy) | decisions usually within ~10 words; accuracy 71.6% ungated vs 94.2% gated at one token, with abstention (F2249-20) | threshold chosen empirically, "no sounder theoretical basis" (F2249-20) |
+| Hidden Markov / confidence accumulators | **yes, an explicit accept rule with a fitted threshold** (Elworthy) | decisions usually within ~10 words; accuracy 71.6% ungated vs 94.2% gated at one token, with abstention (F2249-20) | threshold chosen empirically, "no sounder theoretical basis" (F2249-20); and the reject option's **recall** on real Finnish corpora is 28.7–34.2% at ~99–100% precision, i.e. it refuses only a third of strings a human could not assign (F2249-53) |
 | Annealing / beam objective over an LM | **no**; only recovery error against known solutions | 4.1% SER at 32 letters with a 6-gram vs 38.3% for exact 3-gram; failure near 2 observations per symbol | reported on solved ciphers only; no null in which a correctly-scoring non-message is accepted (Stage 4) |
 | LLR + Cllr with a discrimination/calibration split **[cont. 2]** | **yes, and it is the reference-anchored kind**: Cllr = 1 for a detector that ignores its input, so "better than nothing" is a number, and PAV splits the loss into ranking and threshold parts | no length law; the requirement is a held-out set of both classes and enough trials that the DET tails are not ragged | the *in-domain* best calibration can lose out-of-domain (Cllr .126 → .376 on mismatched data), and a high-accuracy scorer can be badly calibrated by construction (ECE 16.53% at 3.02% for the smaller model) (F2249-39, F2249-40, F2249-42) |
 
@@ -281,6 +365,14 @@ m = 83, statistic T separates prose from null N with false-accept rate α and po
 those five symbols has to be supplied by a source or measured. Lane 1 can supply the frequency table; this
 step's sources supply what is known about T, n, α and β; neither supplies N for the record's salad, which is
 the gap the answer above names.
+
+
+> Note on the task's Stage 0 signposts, checked in the fifth session: `GATHER_2246` is the Latin-square /
+> permutation-polynomial note (it corrects the low-bidegree picture and does **not** contain a word-salad
+> passage), and the word-salad contrast lives at `GATHER_2233` F2233-16 (a published decode rendered as "a word
+> salad with islands", against a difference stream fixed before any language claim) and in
+> `notes/SALAD_JUDGE_20261105.md`. `GATHER_2242`'s readability section is the missing-judge statement, as the
+> task says. No item here is counted from the two record files; they are background.
 
 ## Stage 1 · The classical statistical half is already in the record
 
@@ -776,6 +868,10 @@ from a search-result snippet.
 | S2249-29 | [Pommerening, *Language Statistics*, ch. 1: "Recognizing Plaintext: Friedman's Most-Frequent-Letters Test" (lecture notes, Univ. Mainz; 89-pp PDF hosted by the 4el.ch cryptography library)](https://www.4el.ch/crypto/bibliotheque/PDF/Pommerening.pdf) | ch. 1 in full: §"Friedman's Procedure", §"The distribution of MFL scores", §"A statistical decision procedure", Tables 1–4, §2 "Empirical results", Tables 5–6, Figs. 1–2 | Friedman's 1918 MFL test (Riverbank Publication No. 16) as a decision procedure: the ten-letter subset and its coverage, the binomial model for random strings, thresholds with α and power at r = 10 and r = 20 for English, German and French, predictive values, and an empirical check on 2,000 ten-letter chunks of a Gutenberg text against 2,000 random chunks |
 | S2249-30 | [*How Much Junk Do Rules Catch? Evaluating and Tuning pygarble, a Dependency-Free Gibberish Screener, on Survey Responses and Social-Media Text*, preprint, Zenodo, 2026-10-12](https://doi.org/10.5281/zenodo.23312785) · [benchmark page with the full tables](https://brightertiger.github.io/pygarble/benchmarks.html) | abstract and the benchmark page's methods, both results tables, the "What this shows" section, the held-out and five-draw tables, and the dataset-limits section | A 32-strategy rule ensemble (word lookup, log-likelihood ratio, cross-parsing, Markov, mojibake, control characters) against two public English short-text sets: 3,513 survey junk rows (capture only) and 5,971 tweets against 4,000 random strings (precision, recall, FPR), plus Optuna-tuned weights on a 20% split scored on the held-out 80% |
 | S2249-31 | [Hill, *Nostril: A nonsense string evaluator written in Python*, JOSS 3(25):596, 2018](https://joss.theoj.org/papers/10.21105/joss.00596.pdf) · [project README with the result tables](https://github.com/casics/nostril/blob/master/README.md) | the 2-page paper in full (design, training set, tuning objective) and the README's four result tables and its "vexing result" note | A TF-IDF score over letter 4-grams, parameters tuned by NSGA-II to reduce false positives, trained on concatenated real words and millions of synthetic strings; measured on the system dictionary, 2,540 identifiers, 997,636 machine-generated random strings and 1,000 hand-written random strings |
+| S2249-32 | [Toftrup, Sørensen, Ciosici and Assent, *A reproduction of Apple's bi-directional LSTM models for language identification in short strings*, EACL 2021 Student Research Workshop, pp. 36–42](https://aclanthology.org/2021.eacl-srw.6.pdf) · [code](https://github.com/AU-DIS/LSTM_langid) | full text (7 pp), §§3–5.4, Tables 1–2, Figs. 2–5 | A reproduction of Apple's character bi-LSTM identifier on OpenSubtitles and Universal Dependencies, evaluated at **10-character** strings over **20 Latin-script languages including Finnish, Estonian and Hungarian**; acc@1/acc@3/acc@5 against langid.py and pre-trained and re-trained fastText; confusion matrices by language family; storage footprints |
+| S2249-33 | [Apple Machine Learning Research, *Language Identification from Very Short Strings* (2019-07-24)](https://machinelearning.apple.com/research/language-identification-from-very-short-strings) | the article in full: architecture section, the K = 20 / M ≈ 250 statement, the 10- and 5-character evaluation, the 50-character saturation sentence, storage figures | The industry body behind S2249-32: one bi-LSTM per script, 20 Latin-script languages, ~250-character inventory, 10-character Latin and 5-character Hanzi confusion matrices, error reductions of 15–60%, and the only stated length ceiling ("no additional accuracy beyond the first 50 characters") |
+| S2249-34 | [Jauhiainen, Piitulainen, Axelson and Lindén, *Language Identification as part of the Text Corpus Creation Pipeline at the Language Bank of Finland*, CLARIN annual proceedings (2022)](https://helda.helsinki.fi/server/api/core/bitstreams/bf13d4b7-ec84-4467-aff3-a0210c3da9bf/content) | full text (10 pp), §1–2 (corpora), §3 (annotation protocol, Tables 1–3), §4 (Tables 4–5, development sets, and the test-set micro F1), §5 (error analysis), §6 | HeLI-OTS on two manually annotated Finnish corpora (National Library newspaper OCR starting 1820; Suomi24 forum text 2001–2017): per-language recall/precision/F1 with and without dialect models on the **development** sets, an explicit **"unknown" (undeterminable) class**, test micro F1 87.11/97.60, and a letter-level error analysis naming Karelian, Ingrian and Estonian as Finnish's confusions |
+
 
 ## Information
 
@@ -835,6 +931,11 @@ glyphs, no adjacent repeats, nine bodies with shared openings). Quoted numbers b
 | F2249-48 | [S2249-29, ch. 1 §2, Tables 5–6, Figs. 1–2](https://www.4el.ch/crypto/bibliotheque/PDF/Pommerening.pdf) | The power calculation assumes independent letters and the author states "this assumption is clearly false for natural languages", so he tests it: 2,000 ten-letter chunks cut from a 20,000-letter Gutenberg extract of Kipling's *Kim*, scored with a published Perl script, give **observed power 68% against the predicted 67%** and predictive value 75% against 75%; 2,000 random chunks match their predicted distribution. The same check is repeated for German and French. | The only body here that validates a text-likeness statistic's *theoretical* power against real text at the length it claims, and the validation holds. The reason is structural: the statistic is a sum of ten indicator counts, so it depends on the histogram and not on order — which is exactly why a **frequency-matched** null leaves it no power (I2249-12), while the n-gram family both fails the same null and also suffers the smoothing fragility of F2249-9/F2249-14. |
 | F2249-49 | [S2249-30, methods, both results tables, "What this shows", dataset limits](https://brightertiger.github.io/pygarble/benchmarks.html) | A rule ensemble including **word lookup**, log-likelihood ratio and cross-parsing, at shipped defaults against 5,971 English tweets and 4,000 random strings: `english_fusion` precision **0.906**, recall **0.991**, **FPR 0.068**; the default `english` profile precision 0.656 at FPR 0.332; a character-Markov detector precision 0.995, recall 0.822 at **FPR 0.003**; a language identifier used as a junk filter 0.876/0.994 at FPR 0.094. Optuna weights from a 20% sample give precision 0.941, recall 0.967 at **FPR 0.040** on the held-out 80% (five draws: 0.930 ± .016, 0.976 ± .023, 0.049 ± .012). The authors' limits: "Its only junk is random lower-case strings, which are easier than real junk"; the survey-junk set has "no clean rows, so it measures only the capture rate … it says nothing about false positives"; "Long documents are not measured"; 26.4% of the clean tweets are mojibake. | The published false-positive rate the family table was missing, and its size: **4–7% at ~99% recall**, forty to seventy times the record's 1% target, obtained on negatives the authors themselves call easy. It also shows the trade-off is not free: the detector that reaches FPR 0.3% loses 17 recall points. **Arithmetic** on its own table: with 4,000 junk against 5,971 clean the junk prior is 0.40, so precision 0.906 is consistent with a false-accept rate near 0.07 and cannot be read as a false-accept rate below 0.05. |
 | F2249-50 | [S2249-31, paper §"Design" and README result tables](https://github.com/casics/nostril/blob/master/README.md) | Letter 4-gram TF-IDF, parameters tuned by NSGA-II explicitly "to reduce false positives": 99.96% on the 218,752-word system dictionary (89 flagged), 99.76% on 2,540 real identifiers, **91.70% on 997,636 machine-generated random strings** (82,754 missed), but **79.50% on 1,000 hand-written random strings** (205 missed, i.e. 20.5% judged meaningful). The author's diagnosis: people told to type junk "are likely to use a lot of characters from the home row (a-s-d-f-g-h-j-k-l), and those actually turn out to be rather common in English words", so what looks random "actually not that random". Also states the tool "does not perform well on very short text" and enforces a 6-character floor. | The second published measurement of **human-produced** non-text passing a text-likeness filter, and the sharper one because it is a purpose-built filter tuned on the right side of the trade-off: one string in five gets through. It is the same finding as F2249-29 at a different scale and with a mechanism — human junk inherits word statistics — which is the strongest published support for treating the record's salad family as strictly harder than any null the classical statistics were calibrated on. |
+| F2249-51 | [S2249-32, §4–5.3, Tables 1–2, Figs. 3–5](https://aclanthology.org/2021.eacl-srw.6.pdf) | At a fixed **10-character** test rung over **20 Latin-script languages including Finnish, Estonian and Hungarian**, five-fold CV: bi-LSTM **acc@1 86.93 / acc@3 96.07 / acc@5 97.78** on Universal Dependencies and **91.37 / 98.14 / 98.93** on OpenSubtitles; pre-trained fastText 70.45 and 67.73; re-trained fastText 77.92 and 84.13; **langid.py 61.73 and 53.47**. The authors' reading is that the large acc@1→acc@3 jump "might be a symptom of confusion of related languages", and their confusion matrices show three clusters — Romance, West Germanic, and Danish/Norwegian/Swedish — with no collapse outside them. Limit worth stating plainly: this is **one rung, not a curve** — the setup trims samples to 50 characters and evaluates at 10, and no per-length table is reported — so it bounds what ten characters buy without giving a length law. | The one published recent evaluation *at a short rung* that contains Finnish, and it contradicts the impression left by F2249-9: ten characters give 87–91% when the candidate set is 20 European languages in one script, and 63% when it is 281 languages in many scripts. So the record's judge cannot adopt "a language is nameable at N characters" without naming its candidate set, its script and whether the test string is genuinely in one of the candidates. English-versus-Finnish is not a neighbour pair, so this is the favourable regime. |
+| F2249-52 | [S2249-33, architecture and results sections](https://machinelearning.apple.com/research/language-identification-from-very-short-strings) | The production system's own statement of scope: **K = 20 Latin-script languages**, a character inventory of about **M = 250**, separate networks per script because "mixing scripts … resulted in higher confusability", evaluation at **10 characters** (Latin) and **5 characters** (Hanzi/Kana), error reductions of 15–60% over the previous n-gram model, and one length ceiling: "we didn't gain any additional accuracy beyond the first **50** characters of a sequence". It also states the regime it was built for: for "short strings of only **10–50** characters, past n-gram approaches based on cumulative frequency addition tend to fall short". | A published 50-character saturation for a closed 20-language Latin task: past 50 characters more text buys nothing *for language choice*, which is the opposite of what the record's judges have assumed ("read more, then decide"). Per-language accuracies are only in figures, so no Finnish number is quoted from this body. |
+| F2249-53 | [S2249-34, §3–4, Tables 1–5](https://helda.helsinki.fi/server/api/core/bitstreams/bf13d4b7-ec84-4467-aff3-a0210c3da9bf/content) | On manually annotated real Finnish text the identifier's **"unknown" (undeterminable) class** — strings that are only proper names, only numbers, or too damaged to judge — has recall **28.70%** with precision **99.18%** on the National Library newspaper set (1,683 development sentences annotated unknown) and recall **34.23%** with precision **100%** on Suomi24 (149 development sentences). Finnish itself: recall 88.71 / F1 92.86 rising to 91.35 / 93.34 with dialect models on the newspaper development set, and 95.95 / 97.77 rising to 98.27 / 98.75 on Suomi24; German, on 43 sentences, has **precision 45.59%**. Held-out test micro F1, with the dialect models: **87.11 (NLF) and 97.60 (Suomi24)**; per-language test figures are not tabulated. | The closest published measurement of the *reject* direction on Finnish: the reject option is precise and has poor recall — it declines to name about two-thirds of the strings a human annotator also could not name. That is the mirror image of the record's problem, where the judge accepts salads at 13–14 of 32, and it says a "neither" answer is cheap to make safe and expensive to make sensitive. |
+| F2249-54 | [S2249-34, §5–6](https://helda.helsinki.fi/server/api/core/bitstreams/bf13d4b7-ec84-4467-aff3-a0210c3da9bf/content) | The confusion mechanism, named: of **75** misidentified Finnish sentences, **8** became Karelian, **6** Ingrian and **5** Estonian, several of them well-formed Finnish ("Ei eletä.", "Kolmestihan se sinne kaislikkoon lensi."), because the Ingrian training corpus holds only **582 words** and "any word seen in the Ingrian training corpus is also heavily scored". Separately, **OCR had inserted extra spaces inside words**, and because the scorer "uses spaces in word tokenization and gives each word equal value", split words are treated as words and pull the verdict; the authors propose ignoring spacing entirely. | Two transferable failure modes for a decode judge: a very small reference sample can make a single shared token decisive, and any score that weights *tokens* is corrupted by a segmentation that is wrong — which is exactly the position of a 1,027-glyph decode with no word boundaries. It also fixes Finnish's nearest confusions as Karelian/Ingrian/Estonian, not English. |
+
 
 ## Ideas
 
@@ -856,6 +957,9 @@ about published numbers or about the published glyphs, not about a fitted key.
 | I2249-11 | **CONFBATTERY [cont. 2]** — build the judge as a split-conformal reject test with a stated α, then *test its own coverage* on a held-out batch, following the standard battery's two-part acceptance rule rather than a single pass proportion. | F2249-43, F2249-44 | Calibrate on 1,000 null strings (500 matched salads, 500 real prose windows of 1,027 glyphs), form the conformal p-value for a 1,027-glyph query, and check both the pass proportion (p̂ ± 3σ) and the uniformity of p-values across 200 held-out queries; repeat with the calibration and query sets swapped between books and between salad families. | Marginal coverage holds for the salad direction (≈1 − α within the binomial band) but fails for the book-held-out direction, so the test certifies "not a salad" without certifying "is text" — and the p-value histogram shows a spike at 1 for the salads, which is the published signature of an uninformative score rather than a good one. | 2–3 h |
 | I2249-12 | **MFLCALIB [cont. 3]** — take the one plaintext judge with published α and power (Friedman's most-frequent-letters test) and measure its power at 1,027 letters against a **frequency-matched** null instead of uniform random letters, then set that beside the same statistic's published 67%/90% at 10/20 letters. | F2249-47, F2249-48, F2249-3 | Implement the published MFL score for a 27-symbol English set with the published ten-letter subset (not the Eye histogram); calibrate T on 10,000 real-prose strings of 1,027 letters to α = 1%, then measure power against uniform random strings and against 0th- and 1st-order strings built from the same histogram; repeat at 100, 300 and 1,027 letters to rebuild the length ladder on both nulls. | Power is ≈99% against uniform random letters at every rung (the published curve plus length), and **≈α by construction against the frequency-matched null at every rung**, because the statistic is a function of the histogram; so the family with the best published calibration is the one provably blind to the record's null, and the ladder shows no gain with length on it. | 1.5–2 h |
 | I2249-13 | **PREVALENCE** — restate the record's judges as *predictive values* at a realistic candidate prevalence instead of as α/β, following the one source that reports both. | F2249-47, F2249-49, `results/small_key_gate_20261102/HELDOUT.json` | Using no new data: take the published `english_fusion` operating point (recall 0.991, FPR 0.068) and the record's 1042 judge (30/32 real, 13–14/32 salad), and compute the posterior that an accepted string is real text as the salad prior moves from 1:1 to 1:1000; report the prior at which it falls below 1/2 and below 1/10. | At the 1042 judge's rates the posterior drops below 1/2 once salads outnumber real strings beyond about 1:1 and below 1/10 near 1:9, so a solver that emits hundreds of candidates and one truth cannot be graded by an accept/reject judge without a prevalence correction — a stronger statement than "the false-accept rate is too high". | 1 h |
+
+| I2249-14 | **EARLYGATE** — move the judge's first decision down from 1,027 glyphs to the shortest published rung: score a partially mapped decode at 10, 20 and 50 glyphs with a closed-set English/Finnish identifier, and report its accuracy against the same strings in known plaintext. | F2249-51, F2249-52 | Take 1,000 public English and Finnish windows each of 10, 20, 50 and 1,027 characters, apply a rank-mapped alphabet so letter identity is unknown, and fit a 2-language n-gram model on held-out books; report accuracy at each rung and the same model's accuracy on the Eye's own two isomorph prefixes (24 shared glyphs) once mapped. | At 10 mapped glyphs English-versus-Finnish is already ≥85% (the two languages share few n-grams and sit in different families, unlike the 20-language European set), so a decode's first 24 glyphs can be graded long before 1,027 and a bad branch pruned at cost 1/40 of a full read; the catch is that 10 glyphs is about 0.6 of a Finnish word, so the earlier gate is only valid if the plaintext is a continuous letter stream and not word-separated. | 1.5–2 h |
+| I2249-15 | **REJECTRECALL** — measure the reject direction of the record's own judge the way the Finnish corpus study does, as recall on a class of genuinely unassignable strings rather than as precision. | F2249-53 | Build a negative class of 500 strings that a human annotator cannot assign a language to (proper-name lists, number strings, OCR-mangled fragments, and the record's matched salads), then report the existing judge's reject recall at the threshold that keeps 99% of real prose. | Reject recall lands in the same 30–35% band as the published Finnish figure, because a score fitted to accept prose keeps accepting anything with prose-like letter statistics; so the published 13–14/32 salad acceptance is not a tuning failure but the expected recall of the reject class at that operating point. | 1.5 h |
 
 
 ## Duplicates and already-covered rows (no credit)
@@ -912,6 +1016,19 @@ recorded rather than counted:
 * **The `.038/.066` coincidence contrast is not reused here.** Pommerening's chapter also restates it; as in
   the first session's treatment of the War Department printing, a restatement of an already-quoted definition
   earns nothing.
+**Fifth session's check.** The three new bodies are clean: `Toftrup`, `bi-LSTM`, `biLSTM`, `OpenSubtitles` and
+`acc@3` return **zero** hits anywhere under `notes/`, and the eighteen files that match `Apple` are all Apple
+Music, Apple clang or XNU, never a language-identification body. `langid.py` itself is the already-credited S2249-8, so
+the new bodies are counted only for their 10- and 50-character statements and not for using it as a baseline. Two near-duplicates are real and are recorded rather
+than counted: (i) **the HeLI-OTS software is already credited twice** (S2249-17, S2249-18), and the new body is
+a third *application* of it to Finnish corpora, counted because it is the only place in this literature that
+publishes a **reject-class recall** rather than a reject-class precision; (ii) **character-level neural
+identifiers are not new to the record**, but no earlier lane-2 note has a length-versus-accuracy curve for one,
+so the Apple and reproduction bodies are counted once for the 10- and 50-character statements and nothing is
+claimed for the architecture. The note also records that neither new length body tests a "neither" class, so
+their accuracies are closed-set figures and are not compared with F2249-13's open-set numbers as if they were
+the same quantity.
+
 
 ## Found, not read
 
@@ -929,7 +1046,8 @@ A link collected but not opened earns nothing and is deliberately absent from th
 
 ## Timing
 
-Three sessions, `date -u` samples behind the split.
+Five sessions, `date -u` samples behind the split. The session-3 and session-4 spans as first written are
+superseded by the correction under session 4.
 
 **Session 1 (07:49:24–08:33).** Stage 0 record reads and the duplicate greps 07:49–07:58 (9 min reading);
 source retrieval, the two OCR conversions and reading of the eight bodies 07:58–08:12 (14 min, mixed retrieval
@@ -954,17 +1072,37 @@ Kirchenbauer 09:10–09:12; McKay et al. 09:15–09:19, after two failed URL gue
 09:00–09:27, with a final pass re-checking the quoted numbers against the extracts (writing, overlapping the
 reading above). Span **30 minutes: about 16 reading, about 26 writing.**
 
-**Session 4 (09:18:41–09:34).** Re-read this note, the pending rows and the receipts, and checked the lane's
+**Session 4 (09:18:41–09:26:19).** Re-read this note, the pending rows and the receipts, and checked the lane's
 not-yet-visited list, 09:18–09:21 (3 min reading); that list's next item is unicity distance, which this task
 reserves for another step, so the session took the note's two open holes instead: one web search, then the
-Pommerening chapter (89 pp, text-extracted) and the two gibberish-detection bodies 09:21–09:31 (6 min reading
-plus extraction), note edits and the cross-check against F2139-20 09:31–09:33, receipts 09:33–09:34. Span
-**15 minutes: 9 reading, 6 writing.**
+Pommerening chapter (89 pp, text-extracted) and the two gibberish-detection bodies, plus note edits,
+the cross-check against F2139-20 and receipts to 09:26. Span **8 minutes: about 6 reading, about 2 writing.**
+**[Correction, fifth session.]** The committed version of this table gave session 3 a 30-minute span ending
+09:27 and session 4 a 15-minute span "09:18:41–09:34", i.e. it recorded the fourth session's end *in the
+future*, and its whole-step total (115 minutes) was therefore inflated. The commits fix the real ends:
+`6db1f22f7` at **09:18:10** (`...T11:18:10+02:00`) and `fb86e7e3d` at **09:26:19** (`...T11:26:19+02:00`).
+The corrected figures are session 3 ≈ 21 minutes (08:56:48–09:18:10) and session 4 ≈ 8 minutes, so
+**sessions 1–4 span 97 minutes**, not 115; the per-session reading estimates above are left as written and
+should be treated as upper bounds.
 
-**Whole step: 115 minutes of measured span, roughly 84 minutes reading sources and 62 minutes writing,
-with about 31 minutes of the two overlapping.** The continuity target was 110 minutes from 07:49, reached at
-09:39; the sessions ended at 09:34, close to it;
-*reading* minutes were below that, and the shortfall is supply, not padding. Of the bodies the task named, two
+**Session 5 (09:26:42–09:41).** Re-read what the earlier sessions wrote, the receipts and the lane's
+next-item list, 09:26–09:29 (3 min reading); then, since the named supply was exhausted and unicity distance is
+reserved for another step, followed the third instruction and read the recent short-string body Stage 3 asked
+for literally: one web search, then Toftrup et al. 2021 and the Apple 2019 body 09:29–09:33 (4 min, with PDF and
+HTML extraction), including Toftrup's two result tables and the tail of Apple's article; then the Finnish
+corpus-pipeline evaluation 09:33–09:36 (3 min, PDF extraction, §§3–6, Tables 1–5), and a re-read of the
+record's own judge receipts (`notes/SALAD_JUDGE_20261105.md`) 09:37–09:38 to make sure the comparison is
+against the right arms. Note edits, the timing correction, the merged `generated/` directory, receipts and the
+pending rows and the staged-change check ran from 09:33 to 09:41, interleaved with those reads. Span
+**15 minutes: about 12 reading (3 record, 7 new bodies with extraction, 2 verification) and about 13 writing,
+overlapping.** The 110-minute wall mark was **09:39:24** and it was crossed at 09:39:39, while the note was being
+finalised rather than while a body was open; reading of new bodies had stopped at 09:38.
+
+**Whole step: 112 minutes of measured span (97 in sessions 1–4, 15 in session 5), roughly 93 minutes reading
+including record re-reads and verification and about 50 minutes writing, with about 28 minutes of the two
+overlapping.** The continuity target
+was 110 minutes from 07:49, crossed at 09:39:24; *reading* minutes are below 110 and the shortfall is supply, not
+padded time — the named supply ran out at 52 minutes and every later body was a followed reference.
 were already credited (a further section earns no source) and seven could not be obtained at all — Sinkov,
 Beker–Piper, Sibun–Reynar, Dunning's 1994 memo, Botha–Barnard, Forsyth–Savi-Naini, and the Ganesan–Sherman
 technical report that carries the only published power table against a frequency-matched null. The twenty-two

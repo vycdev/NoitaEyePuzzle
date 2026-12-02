@@ -223,3 +223,30 @@ nothing else is altered. Superscripts lost in PDF text extraction are restored i
   the home row (a-s-d-f-g-h-j-k-l), and those actually turn out to be rather common in English words." …
   "the algorithm does not perform well on very short text, and by default Nostril imposes a lower length limit
   of 6 characters".
+
+## Fifth session (2026-12-02 09:26–09:56 UTC)
+
+* **S2249-32** (Toftrup et al. 2021): "Following Apple, we trim strings to 50 characters per sample, with all
+  samples starting at the beginning of a word, and remove special characters." … "Following Apple (2019), we
+  evaluate on strings of 10 characters. We test all models on the same strings." … "The sizeable jump indicates
+  that, even when the models are wrong, the correct answer is usually among the top three." …
+  "There is intense confusion between highly similar languages. We observe three large clusters of confused
+  languages: Romance (ca, es, fr, it, pt, ro), West Germanic (de, en, nl), and languages of Northern Europe
+  (da, no, sv)." Table 1 (UD): LSTM acc@1 86.93, acc@3 96.07; langid.py 61.73 / 82.83. Table 2 (OpenSubtitles):
+  LSTM 91.37 / 98.14; langid.py 53.47 / 76.30. Language list footnote 2 includes Finnish (fi), Estonian (et),
+  Hungarian (hu).
+* **S2249-33** (Apple 2019): "In a typical set-up, we design such an LID system for K=20 Latin script languages.
+  The character inventory consists of around M=250 characters." … "We didn't gain any additional accuracy
+  beyond the first 50 characters of a sequence." … "For such short strings of only 10-50 characters, past
+  n-gram approaches based on cumulative frequency addition tend to fall short of accuracy requirements."
+* **S2249-34** (Jauhiainen et al. 2022): "The annotation 'xxx' was also used if it was impossible to determine
+  the language because the sentence contained only non-linguistic contents such as severe OCR errors or
+  numbers." Table 4 (NLF development set): Finnish 88.71/97.43/92.86 without and 91.35/95.41/93.34 with dialect
+  models; Unknown (xxx) 28.70 recall, 99.18 precision; German precision 45.59. Table 5 (Suomi24 development
+  set): Finnish 95.95/99.66/97.77 and 98.27/99.23/98.75; Unknown 34.23/100.0. "Using the additional models for
+  Finnish, the overall micro F1 score for the NLF test set was 87.11 and 97.60 for the Suomi24 test set."
+  … "Of the 75 incorrectly identified Finnish sentences, eight were identified as Karelian, six as Ingrian,
+  and five as Estonian." … "As the Ingrian training corpus contained only 582 words, any word seen in the
+  Ingrian training corpus is also heavily scored as Ingrian in the mystery text." … "HeLI-OTS uses spaces in
+  word tokenization and gives each word equal value, which leads to parts of words being treated as words and
+  thus into erroneous identifications."
