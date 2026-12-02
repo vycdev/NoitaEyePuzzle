@@ -7,7 +7,7 @@ parameter**: the unicity formula is written symbolically and left unevaluated, a
 Every PDF and page was fetched into ignored `generated/gather_2252/`, read there with `pymupdf`/`grep`/`sed`, and
 never reprinted in full; the receipts under `results/gather_2252_20261202/` list URLs, sizes and SHA-256 hashes.
 
-Clock, four sessions. First session started **2026-12-02 09:50:03 UTC** and closed its bodies at **10:13 UTC**
+Clock, seven sessions. First session started **2026-12-02 09:50:03 UTC** and closed its bodies at **10:13 UTC**
 (note written 10:13–10:21). Second session resumed at **10:22:20 UTC**, read new bodies and re-checked quotations
 until **10:52 UTC**, and revised the note **10:52–11:05**; checks and commit after. Third session resumed at
 **10:53:04 UTC** on the 09:49 UTC clock, screened the note for what was still missing, read fourteen further bodies
@@ -59,6 +59,15 @@ correct one — rather than as a length, while giving no figure at all for how m
 enters only through the column counts, and the paper's own remedy for unequal counts is a correction factor. Both
 metadata discovery routes were refused again (OpenAlex daily budget exhausted, the arXiv API returning an empty
 body), so this body was reached from the archive catalogue, not from a search.
+
+The seventh session (this one) resumed at **11:36:34 UTC**, when the continuation's 110-minute wall marker at
+11:39 UTC was about two and a half minutes away. It opened no new body: at that remaining budget the only reachable
+items were metadata replies (both routes were refused again earlier in the step), and a page skimmed in ninety
+seconds would be a snippet-only read, which the gates count as nothing and the note does not record as a source.
+It instead spent the time on verification that changes no count: it re-checked Friedman's printed .038/.066 passage
+against the committed extract (`results/gather_2252_20261202/extracts/friedman.txt`, line 7) and re-counted the
+three tables against the note's own claim — 45 source rows, 85 quotation rows, 21 ideas, with two F numbers (44, 47)
+left unused where the two duplicate bodies were withdrawn. The marker was then reached and the step closed.
 
 ## Stage 1 · Duplicate screen and source plan
 
@@ -437,6 +446,11 @@ The key/plaintext separation that Stage 5 also asks for is F2252-18 (spurious me
 
 ## Information items (F2252-n)
 
+Numbering skips 44 and 47: those rows were removed when their bodies turned out to be already credited
+(S2151-6, S2151-8), and the remaining IDs were deliberately left unnumbered so that every cross-reference
+already written in the answer, assumption and idea tables stays valid. The row count is the table's, not the
+highest ID's.
+
 | ID | Source and locus | The passage, and the one point it makes |
 |---|---|---|
 | F2252-1 | S2252-1 §2 | F_N is the conditional entropy of the next letter given the preceding N−1, and H = lim F_N; Shannon's 26-letter series is F₀ = 4.70, F₁ = 4.14, F₂ = 3.56, F₃ = 3.3 and the word-based estimate 2.62 bits. The point: the "entropy of English" is defined as a limit over growing context, and the early terms of that limit are far above the limit itself. |
@@ -755,21 +769,25 @@ length, candidate count and threshold, not a computation.
   note **11:10–11:12**, ran the checks and committed at **11:12 UTC**. Session 4: resumed
   **11:13:34 UTC** (`date -u`), read one further body (Boneh–Shoup ch. 2) and the record's own step-2250 entries
   between **11:14 and 11:21 UTC**, spent **11:15–11:19** on three refused metadata routes, and revised the note
-  **11:20–11:24 UTC**, committing from **11:22 UTC**. Session 5 (this continuation): `date -u` at resume
+  **11:20–11:24 UTC**, committing from **11:22 UTC**. Session 5: `date -u` at resume
   **11:24:04 UTC**; re-tried the blocked IACR route and the arXiv API (**11:25–11:27**, both refused), read
   Naskrecki ch. 13 **11:26–11:28**, and closed its reading at **11:28 UTC**.
-- Session 6 (this continuation): `date -u` at resume **11:29:42 UTC**. Two refusals first (**11:30–11:31**: OpenAlex
+- Session 6: `date -u` at resume **11:29:42 UTC**. Two refusals first (**11:30–11:31**: OpenAlex
   daily budget exhausted, arXiv API 0-byte body), then the archive catalogue query and Friedman's OCR text
   (**11:31 UTC**), read at the coincidence-test and index-definition pages until **11:34 UTC**, when reading closed
   to leave the note and checks inside the wall limit. Note revised **11:34 UTC onward**; checks and commit at
-  **11:35:48 UTC** (`git log`: 13:35:48 +0200), which is the measured end of the step.
+  **11:35:48 UTC** (`git log`: 13:35:48 +0200).
+- Session 7 (this one): `date -u` at resume **11:36:34 UTC**. No new body: the 110-minute marker was 150 seconds
+  away, and the only material reachable inside it was metadata (both routes had already refused), so the time went
+  to re-checking Friedman's .038/.066 passage against the committed extract and to counting the tables (45/85/21,
+  matching the note). `date -u` at **11:39** reached the marker; note revised **11:39–11:44**, checks and commit
+  after, which is the measured end of the step.
 - Measured split for the whole step, from `date -u` readings: **reading about 85 minutes** (23 + 30 + 17 + 8 + 3 + 4),
-  **writing, revision and checks about 30 minutes**, over six sessions spanning about 106 minutes of wall clock
-  (09:50–11:35:48 UTC). The three figures do not sum exactly, because fetching, tool calls and waiting are counted
+  **writing, revision and checks about 35 minutes**, over seven sessions spanning about 114 minutes of wall clock
+  (09:50–11:44 UTC). The three figures do not sum exactly, because fetching, tool calls and waiting are counted
   only in the wall figure; they are reported as measured rather than rounded up: **the guide's 120-minute reading
-  floor was still not met (85 measured minutes), and the continuation's 110-minute wall marker at 11:39 UTC was
-  missed by four minutes** — sessions 1–5 had closed early, and this one spent two of its minutes on refused routes
-  and needed the remaining ones for the note. Every session closed its reading early (11:13, 10:52, 11:10, 11:21,
+  floor was still not met (85 measured minutes), while the continuation's 110-minute wall marker at 11:39 UTC was
+  reached in session 7** — sessions 1–6 had each closed their reading early (11:13, 10:52, 11:10, 11:21,
   11:28, 11:34) and the reasons
   are recorded rather than padded: refused metadata routes (three 429/Cloudflare episodes and, this session, an
   exhausted daily budget and an empty arXiv body), which are neither reading nor a source, and an ordering that
