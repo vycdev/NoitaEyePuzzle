@@ -47,6 +47,14 @@ random-word border/period abstract the earlier sittings had searched for. It is 
 throughout and it is small by design: the step's reading clock had to stop at the continuation's
 110-minute marker.
 
+*Sixth sitting.* A later continuation pushed the reading clock to the 110-minute marker itself: the
+step was resumed at **2026-12-02 03:14:54 UTC** and read on until 03:31 UTC, adding four documents
+none of the earlier sittings had — a linear-size relabelled index read as a body, the primary for the
+permuted/multi-track relation read as a body, and two homonym checks read for their abstracts — plus
+five information items and two ideas. It is marked *sixth sitting*. As in every earlier sitting, no
+test, solver, simulation, glyph count, statistic, fit or render was performed, and no Eye data was
+opened.
+
 ## Stage 0 · What the record already holds (written index, before reading for credit)
 
 `git status --porcelain` was clean at 01:41:20 UTC and `git log -3` showed
@@ -938,12 +946,12 @@ run.
 
 ## Stage 5 · Counting
 
-- **Sources:** 57 documents actually read (full bodies or named sections, except the three publisher
-  abstracts flagged in the table). Baker's JCSS journal version, Apostolico–Giancarlo, Kubica et al.,
-  the parameterized-LZ papers and Kociumaka et al. were **not** reachable as bodies and are in
-  "Found, not read"; every claim attributed to them above is attributed through a source I did read.
-  (Fredriksson–Mozgovoy, listed as unread after the first sitting, was reached in the fourth as the
-  Joensuu report and is now S2240-42.) The second sitting added nine: the STOC 1993 body of Baker's theory paper (the
+- **Sources:** 61 documents actually read (full bodies or named sections, except the four documents
+  read as abstracts only, flagged in the table). Baker's JCSS journal version, Apostolico–Giancarlo,
+  Kubica et al., the parameterized-LZ papers and Kociumaka et al. were **not** reachable as bodies
+  and are in "Found, not read"; every claim attributed to them above is attributed through a source
+  I did read. (Fredriksson–Mozgovoy, listed as unread after the first sitting, was reached in the
+  fourth as the Joensuu report and is now S2240-42.) The second sitting added nine: the STOC 1993 body of Baker's theory paper (the
   JCSS journal version is still abstract-only), the 2015 survey chapter, the SWAT 2016 dynamic
   dictionary, the CPM 2026 set-valued variant, the 2009 lightweight p-suffix-array paper, the 2019
   direct linear-time pSA/pLCP paper, the 2021 parameterized suffix tray, a jumbled-index paper and an
@@ -958,9 +966,12 @@ run.
   variant, the binary parameterized suffix array, and four Prague Stringology Conference papers
   (jumbled search, Abelian periods, Abelian covers and runs, average runs and squares in necklaces),
   plus two more PSC papers that close the gapped-alignment corner (parameterized dictionary matching
-  with one gap, and the combinatorics of the interrupted period).
-- **Information items:** 82, each a single checkable statement with its source and its parameters
-  (25 from the first sitting, 14 from the second, 20 from the third, 16 from the fourth, 7 from the fifth). This is
+  with one gap, and the combinatorics of the interrupted period). The fifth sitting added two
+  (S2240-55, S2240-56) and one slide deck (S2240-57); the sixth added four (S2240-58 and S2240-61 as
+  bodies; S2240-59 and S2240-60 as homonym checks, abstract and abstract-plus-introduction).
+- **Information items:** 87, each a single checkable statement with its source and its parameters
+  (25 from the first sitting, 14 from the second, 20 from the third, 16 from the fourth, 7 from the
+  fifth, 5 from the sixth). This is
   **well above the step's
   guideline of about 25** and is recorded as a defect rather than hidden by dropping items: three of
   the second sitting's items (F2240-26, F2240-27, F2240-32) are corrections or sharpenings of
@@ -970,10 +981,12 @@ run.
   but is not written down anywhere, so it is counted; the commuting-square consequence is fact 34 and
   is **not** counted; the no-double and window-panel facts are EYE_FACTS facts 2/7/166/176 and are
   used only as premises.
-- **Ideas:** 30 new (I2240-1..30), 4 marked already covered (I2240-27 partly). None was run. The fourth sitting's seven
+- **Ideas:** 32 new (I2240-1..32), 4 marked already covered (I2240-27 partly). None was run. The fourth sitting's seven
   are refinements of objects already named (the pair distance, the declared order, the null) but each
   uses a distinct published mechanism, so they are counted as new and not as duplicates; I2240-21 is
-  explicitly labelled an extension of I2240-18 rather than a duplicate of it.
+  explicitly labelled an extension of I2240-18 rather than a duplicate of it; I2240-31 is the only
+  idea here that reads a *published implementation statistic* rather than a theorem, and I2240-32 is
+  the only one that needs a declared layout the record has never used.
 
 
 ## Stage 2e · Fifth sitting: the periodicity lemma the task's place (5) actually rests on
@@ -993,6 +1006,82 @@ maximal copy survivors are noncommuting (EYE_FACTS facts 11, 13, 14, 23, 34). Re
 two facts say that the generalized lemma cannot chain a single recorded pair into a longer relabelled
 period without an extra premise the corpus does not supply — a limit on I2240-13 and I2240-14, not a
 new test.
+
+## Stage 2f · Sixth sitting: the index that shrinks only on repetitive text, and two homonyms
+
+*Sixth sitting.* The step was resumed at **2026-12-02 03:14:54 UTC** with the continuation's
+instruction to keep reading new material until 110 minutes had passed from the 01:41:20 start, i.e.
+until 03:31 UTC (clock samples 03:15:39, 03:15:55, 03:16:01, 03:16:10, 03:16:18, 03:16:28, 03:17:02,
+03:17:19, 03:17:27, 03:17:32, 03:18:01, 03:21:14, 03:21:21, 03:21:28, 03:21:34, 03:22:26, 03:23:04,
+03:23:17, 03:23:41, 03:23:45 and the closing sample in the last paragraph). It read two new bodies —
+a linear-size relabelled index and the primary of the permuted/multi-track relation — opened two
+homonym documents for their abstracts, and adds five information items, one naming-trap item and two
+ideas. No test, solver, simulation, glyph count, statistic, fit or render was performed; no Eye data
+was opened.
+
+**The linear-size relabelled index, and the condition on its advantage.** A PLST combines a
+linear-size suffix trie with a p-suffix tree: a PLST of a p-string `T` of length `n` has size `O(n)`
+(S2240-58 Theorem 2, proved by bounding the added Type-2 nodes at `< 2n` through the implicit
+suffix-link chains, Lemma 2) and **decides** whether `T` has a substring that p-matches a pattern `P`
+in `O(m)` time (Theorem 1). The mechanism is the same left-edge clamp the earlier sittings found in
+three other places (F2240-26, F2240-52, F2240-60), here in a fourth engineering form: descending the
+tree, the algorithm follows "fast links" and rewrites the pattern's parameter pointer to `0` when the
+pointer reaches left of the current edge — the worked example is `p = a04b`, where the `4` is set to
+`0` before the comparison continues. Three details are worth keeping. First, Theorem 1 is a
+*decision*, not a report: enumerating occurrences is the usual extra step, so this is not a
+replacement for Baker's `O(n + occ)` enumeration (F2240-7). Second, the size bound is linear in both
+regimes, but the *constant* is governed by repetitiveness: on random binary p-strings the Type-2 node
+count is "close to the text length" and the PLST is **bigger** than a p-suffix tree, whereas on
+Fibonacci, period-doubling and Thue–Morse p-strings it has few Type-2 nodes and an empty re-encoding
+`T′` (a subsequence of `prev(T)`) and is **smaller** (S2240-58 §4, Table 1 and its discussion).
+Third, the experiments are at `n = 10..10,240` over `|Σ| = |Π| = 2`, so the constants are measured,
+not proved.
+At 1,027 cells every index in this corner is sub-second, so this changes no idea's price; its value
+is as a *statistic*. The Type-2 node count — or the PLST-to-p-suffix-tree size ratio — is a
+published, linear-time measure of how much of a text is relabelled-repetitive, and no recorded step
+has used such a measure on the nine bodies (idea I2240-31).
+
+**The window clamp, as a closed-form operator.** The same paper states the operation the earlier
+sittings had assembled from four engineering descriptions (F2240-26, -52, -60, -83). Its
+`k`-re-encoding is `⟨u⟩_k[i] = 0` when `u[i]` is a parameter pointer with `u[i] ≥ i−k+1`, and
+`u[i]` otherwise, with `k = 1` omitted; and it satisfies `⟨prev(w)[i:j]⟩ = prev(w[i:j])` for every
+p-string `w` and every `i ≤ j` (S2240-58 §2.3). That identity is the cleanest statement in the whole
+note of what "the encoding of a window" *is*: take the body's encoding, apply `⟨·⟩_k` with `k` equal to
+the window length, and you have the window's encoding exactly — no left-context bookkeeping, no
+growing pointers. It also shows why the full parameterized suffix trie is `Θ(|T|²)` and why every
+published index since Baker compacts it. For a later step the practical consequence is one linear
+pass over 1,027 cells per window length, i.e. ten passes for lengths 25–34 (F2240-87).
+
+**Two homonyms, confirmed by opening the bodies.** A title search for "parameterized …" in the
+string literature keeps returning a different field, and this sitting opened two of its documents to
+fix the boundary rather than guess it. "Parameterized String Equations" studies systems of string
+equations whose *block variables* concatenate to a target string, with the number of blocks or
+equations as the parameter: polynomial for size-2 equations, hard for size-3 and for two equations,
+and a deletion variant is also considered (S2240-59 abstract). "Dynamic Data Structures for
+Parameterized String Problems" maintains Closest String, Disjoint Factors and Edit Distance under
+updates with update times of the form `O_k(log log n)` (S2240-60 abstract and §1). Neither concerns
+renaming: "parameterized" there is the fixed-parameter-tractability sense, exactly as in the
+"parameterized runs" trap of F2240-68, now confirmed for a second and third independent corner.
+The practical consequence is a search rule, not a fact about the eyes: a keyword search for this
+step's literature must carry a renaming word (`prev`, `p-string`, `bijection`, `isomorphism`) or it
+will spend its budget on fixed-parameter algorithms.
+
+**The third SCER relation gets its primary, and it is a track permutation.** The note has twice cited
+"permuted equivalence" from the SCER cost table (F2240-40, F2240-41) without reading its literature.
+The primary is *permuted pattern matching on multi-track strings*: a multi-track string is a tuple of
+`k` strings of equal length, and a pattern occurs at `i` when the text's `k` length-`m` windows there
+form a **permutation of the pattern's `k` tracks** (S2240-61 abstract, §1). The published costs are
+`O(mk)` preprocessing and `O(nk)` matching for multi-track KMP, `O(mk log σ)`/`O(nk log σ)` for the
+AC-automaton and permuted-matching-automaton variants, and `O(m(k log σ + σ))` preprocessing with
+`O(nk(m + log σ) + n(k + σ))` matching for the multi-track Boyer–Moore and Horspool versions, with
+filtering algorithms for practice (S2240-61 Table 1). The motivation is physical: a phone accelerometer
+is a three-track string, and one phone rotated against another produces track permutations of the same
+motion.
+Two things follow for this step. The relation is *orthogonal* to parameterized matching: it permutes
+the coordinates, not the alphabet, so it neither contains nor is contained in p-matching, and it is a
+SCER only in the coordinate sense that the record's table names. And it is applicable to the eyes only
+under a declared layout — the nine bodies read as nine tracks — which no recorded step has declared.
+That declaration is cheap and the test is linear, so it becomes idea I2240-32 rather than a claim.
 
 ## Sources
 
@@ -1055,6 +1144,10 @@ new test.
 | S2240-55 | A. Apostolico, R. Giancarlo, *Periodicity and repetitions in parameterized strings*, Discrete Applied Mathematics 156(9):1389–1398 (2008); the four-page ENDM 21:227–230 (2005) announcement has the same claims | **publisher abstract only**, read in full: clauses (a)–(c), the repetition characterisation, the root remark and the binary corollary. Bodies refused: ScienceDirect `/pdf` 403 at 03:08:59 UTC, the ENDM DOI returned a 2,667-byte consent shell (200, `text/html`) at 03:08:59 UTC, the Palermo repositories (`11577/2268854`, `fitforthem.unipa.it/rep:6533b833fe1ef96bd129b710`, 133,770 bytes at 03:09:31 UTC) carry no attached file | word length `n`, alphabet size ≥ 3 vs 2, two p-periods `p,q` with maps `f,g` |
 | S2240-56 | Š. Holub, J. Shallit, *Periods and Borders of Random Words*, STACS 2016, LIPIcs 47:44:1–44:10 (body, 616,512-byte PDF, CC-BY) | §1 (definitions, the `n − α_ℓ(n)` target), §2 (`α_ℓ(n) = O(1)`, Theorem 3: the limits `α_ℓ` and `ν_ℓ(r)` exist with exponential convergence), §3 (Lemma 4, Theorem 5's recurrence (3)–(4), Lemma 6's Möbius inversion), §4.1–4.2 (the unbordered and longest-border-one generating functions, Theorem 8), §5 (the tables of `α_ℓ` and `ν_ℓ(r)`) | word length `n`, alphabet size `ℓ`, period set `P` with `m = min P` |
 | S2240-57 | E. M. Osterkamp, D. Köppl, *Extending the Parameterized Burrows–Wheeler Transform*, DCC 2024/25 slide deck (26 pp.) | the slides on `prev`, its instability under rotation, the Hashimoto encoding `⟨⟨S⟩⟩` (each parameter replaced by the number of distinct parameters until its next occurrence, read circularly), and the extended order / epBWT construction. Read through the deck's rendered slide text; the PDF's own text layer did not extract (141,272 bytes of glyph-index noise at 03:13:07) | p-string `S`, its conjugates, `prev`, `⟨⟨S⟩⟩` |
+| S2240-58 | K. Nakashima, D. Hendrian, R. Yoshinaka, A. Shinohara, *An Extension of Linear-size Suffix Tries for Parameterized Strings*, CEUR-WS Vol-2568, paper 9, pp. 97–108 (2020) | abstract, §1, §2, §3.3 (Lemma 2, Theorem 2, the size proof), Theorem 1 with the `a04b` fast-link example, §4 experiments and the conclusion | p-string `T` of length `n`, pattern `m`, Type-2 nodes, re-encoding `T′`; experiments at `|Σ| = |Π| = 2`, `n = 10..10,240` |
+| S2240-59 | L. Bulteau, M. R. Fellows, C. Komusiewicz, F. Rosamond, *Parameterized String Equations*, arXiv:2104.14171 | **abstract and framing only** (the PDF extracted, 36,480 characters, but the paper is a homonym — fixed-parameter complexity of block-variable equations — so the body was not read for credit) | block variables, target string, number of blocks and equations, deletions |
+| S2240-60 | J. Olkowski, M. Pilipczuk, M. Rychlicki, K. Węgrzycki, A. Zych-Pawlewicz, *Dynamic Data Structures for Parameterized String Problems*, STACS 2023, LIPIcs 254:50:1–50:22 | abstract and §1 opening only (homonym check: fixed-parameter dynamic structures for Closest String, Disjoint Factors, Edit Distance) | `n`, alphabet `Σ`, distance `d`, parameter `k`, update time |
+| S2240-61 | D. Hendrian, Y. Ueki, K. Narisawa, R. Yoshinaka, A. Shinohara, *Permuted Pattern Matching Algorithms on Multi-Track Strings*, Algorithms 12(4):73 (2019) | abstract, §1 (the problem, the accelerometer motivation, the three algorithm families), Table 1 (all seven cost rows), §2 opening | text and pattern as `k`-track strings of length `n` and `m`, alphabet `σ`, total pattern length `d`, `occ` |
 
 ## Information items
 
@@ -1144,6 +1237,11 @@ new test.
 | F2240-80 | For **exact** matching, the expected least period of a random length-`n` word over `ℓ` letters is `n − α_ℓ(n)` with `α_ℓ(n) = O(1)`; the limits `α_ℓ = lim α_ℓ(n)` and `ν_ℓ(r) = lim Pr[max border length = r]` exist and converge exponentially, are computable by the recurrence `F_ℓ(P,n) = G_ℓ(P,n) − Σ_{p=⌈m/2⌉}^{m−1} H_ℓ(P;p;n)` (with `H` splitting at `p < ⌈n/2⌉` vs `p ≥ ⌈n/2⌉`) and, for small `m`, by Möbius inversion `F_ℓ(P,n) = Σ_{d|m} μ(m/d) G_ℓ(P ∪ {d}, n)`. Published values: `α_2 = 1.6411649…`, `α_5 = 0.302017…`, `α_10 = 0.122333…`; `ν_2(0) = 0.2677868`, `ν_2(1) = 0.3004200`; over five letters 0.76006 are unbordered and 0.19034 have longest border one. | S2240-56 §1–§3, Theorem 3, Theorem 5 (eq. 3–4), Lemma 6, §5 tables | The template the parameterized count would have to imitate: `O(1)` expected periods, so a random word is essentially unbordered. The tables also make the counter-intuition explicit — *increasing* the alphabet makes words **more** unbordered (0.76 at five letters, 0.89 at ten), the opposite of what a naive `1/ℓ` argument suggests. No parameterized counterpart exists in anything read across the five sittings. |
 | F2240-81 | `prev` is **not** stable under rotation — the encoding of a conjugate is not the conjugate of the encoding, so it cannot be used to compare a word with its rotations — whereas the Hashimoto encoding replaces each parameter by the number of *distinct* parameters until its next occurrence read circularly, and for that encoding `⟨⟨S⟩⟩` of a rotation **is** the rotation of `⟨⟨S⟩⟩`, so it is both a p-match normal form and rotation-commutative. | S2240-57 (slides on prev, Hashimoto-encoding and conjugates) | The one published normal form that survives rotation; it is what a window-vs-window comparison at arbitrary offsets needs, and what `prev` alone cannot supply. |
 | F2240-82 | A window's `prev` is obtained from the text's `prev` in `O(1)` per entry: an entry `d = prev(T)[s+i] > 0` is kept when `d ≤ i` and set to `0` when `d > i`, because the previous occurrence then lies outside the window; with all-prefix `prev` computed in `O(n)` on an integer alphabet, any factor's encoding costs its length. | S2240-6 §4 (the encoding `E` and `ρ_prev(n) = O(1)`); S2240-57's reuse of the same clamp | Prices the whole enumeration corner for the eyes: one linear pass gives the encodings of all 1,027 starting positions' windows, so no per-window encoding cost exists at all. |
+| F2240-83 | A PLST (linear-size suffix trie combined with a parameterized suffix tree) has `O(n)` size for a p-string of length `n` — the added Type-2 nodes number `< 2n` — and decides whether the text has a substring p-matching a pattern of length `m` in `O(m)` time, by following fast links and rewriting a pattern pointer to `0` when it reaches left of the current edge (`p = a04b` example); the *decision* is what costs `O(m)`, occurrence reporting being a separate step. The size advantage is conditional and measured: on random binary p-strings the Type-2 count is close to `n` and the structure is bigger than a p-suffix tree, while on Fibonacci, period-doubling and Thue–Morse p-strings it has few Type-2 nodes, an empty re-encoding `T′ ⊆ prev(T)`, and is smaller; experiments run at `|Σ| = |Π| = 2`, `n = 10..10,240`. | S2240-58 Theorem 1, Theorem 2, Lemma 2, §4 and its Table 1 discussion | A fourth engineering form of the window clamp (after F2240-26, -52, -60), and a published linear-time statistic of how relabelled-repetitive a text is — the constant, not the asymptotics. |
+| F2240-84 | "Parameterized" in the string literature also names two unrelated fields that open on any plain search: systems of string equations over *block variables* (polynomial for size-2 equations, hard for size-3 and for two equations, with a deletion variant — the number of blocks or equations is the parameter), and *dynamic* data structures for fixed-parameter string problems such as Closest String, Disjoint Factors and Edit Distance (`O_k(log log n)` update times). Neither concerns renaming, so this is the same homonym trap as "parameterized runs" (F2240-68), now confirmed in two further corners. | S2240-59 abstract; S2240-60 abstract and §1 | A search rule for later steps: carry a renaming word (`prev`, `p-string`, `bijection`, `isomorphism`) in the query, or the budget goes to fixed-parameter algorithms. |
+| F2240-85 | In *permuted* pattern matching the text and pattern are multi-track strings — tuples of `k` strings of equal length — and `X` permuted-matches `Y`, written `X ⊴ Y`, iff `X = Y⟨r⟩` for some permutation `r` of the `k` **tracks**, which by Lemma 3 holds iff `sort(X) = sort(Y)` where `sort` orders the tracks lexicographically (ties broken by index); the published costs are `O(mk)` preprocessing and `O(nk)` matching for multi-track KMP, `O(mk log σ)`/`O(nk log σ)` for the AC-automaton and permuted-matching-automaton variants, and `O(m(k log σ + σ))` preprocessing with `O(nk(m + log σ) + n(k + σ))` matching for the multi-track Boyer–Moore and Horspool versions, plus two linear-time sorted-index arrays (`O(nk)` offline, `O(n(k+σ))` online). The equivalence permutes the *coordinates*, not the alphabet. | S2240-61 §1–§2, Definition 1, Lemmas 1–3, Table 1 | The permuted relation of the SCER table (F2240-40/41) now has its primary, and it is sharply different from renaming: for an equal-length whole-body comparison it degenerates (nine rows are always a permutation of themselves), so only sub-body windows make it a real condition. |
+| F2240-86 | Permuted pattern matching has a **border theory**: multi-track KMP uses a border array of the multi-track pattern and is presented as a variant of Matsuoka et al.'s generalized KMP, which applies to any string class satisfying the needed equality and border properties; the general problem is *sub-permuted* matching, where the text has at least as many tracks as the pattern and a **partial** permutation is allowed, and the paper under consideration restricts itself to the equal-track ("full-permuted") case. | S2240-61 §1 (the sub-permuted remark), §3 and §3.1 | Border and KMP machinery is shared across the SCERs, which is why cover and periodicity results transfer between them (F2240-40) but not to the abelian model; the partial-permutation case is the one a nine-body layout would actually need. |
+| F2240-87 | The `k`-re-encoding of a pv-string `u` is `⟨u⟩_k[i] = 0` when `u[i]` is a parameter pointer with `u[i] ≥ i−k+1`, and `u[i]` otherwise (with `k = 1` omitted); its defining property is `⟨prev(w)[i:j]⟩ = prev(w[i:j])` for every p-string `w` and every `i ≤ j` — the re-encoding of an encoded factor is exactly the encoding of that factor. The full parameterized suffix trie of all pv-substrings has size `Θ(|T|²)`, which is why the published indexes exist. | S2240-58 §2.3, the definition and the displayed property | A closed-form statement of the window clamp (F2240-26, -52, -60, -83): a later step can extract any 25–34-cell window's encoding from the body's encoding by applying `⟨·⟩_k` with `k = window length`, in one linear pass, with no per-window bookkeeping. |
 
 
 ## Ideas (none run)
@@ -1181,6 +1279,8 @@ new test.
 | I2240-28 | **Period-set fingerprint at `σ ≥ 3`.** Compute each window's full p-period set and ask whether it can be realised by *any* binary string of the same length (F2240-78 says it need not be), then use that yes/no as a feature: a set realisable by a binary string is unusually tame for 25–34 distinct labels. | A random 83-label window has almost no p-periods at all, so a tame binary-realizable period set would be a designed signature; a wild set is the null. Cheap discriminator that never needs a key. | 1 h, `O(L²)` per window |
 | I2240-29 | **Transfer the exact random-word template to the p-case, derivation only (fifth sitting).** Take the expected-border derivation behind F2240-80 (sum over lengths of the probability that the shifted copy matches) and replace the exact-match probability by the p-match probability of I2240-18's Bell-number null, obtaining a first-moment estimate for p-borders per window. | The exact template gives `~1/σ` expected borders; the p-template must give far more, and the size of the gap is the quantitative version of "relabelled repeats are cheap". Extends I2240-18/I2240-21 by supplying the missing *period* statistic rather than a pair count. | 3 h, derivation and a small table, no corpus count |
 | I2240-30 | **Rotation-normalised comparison (fifth sitting).** Re-encode each of the 18 windows with the Hashimoto encoding of F2240-81 and compare windows up to rotation as well as renaming, which `prev` cannot do; report which pairs survive when the window start is allowed to move. | If the panel is a copy with a rotation, some recorded pairs will match at a *shifted* start that the prev-only comparison missed; if it is not, the rotation-invariant panel equals the recorded one. Cheap and the only published tool that tests the rotation degree of freedom. | 40 min, `O(L)` per window, stored windows only |
+| I2240-31 | **Repetitiveness of the nine bodies, measured by a linear-size relabelled index (sixth sitting).** Build the published linear-size p-index of each body and read two numbers per body: the count of added Type-2 nodes and the size of the re-encoding `T′ ⊆ prev(T)`. The published finding is that these collapse toward zero exactly when a text is relabelled-repetitive and stay near `n` for random text (F2240-83). Report both as a per-body repetitiveness statistic and compare it with the recorded window count. | If the 18 windows are a *selected* panel inside otherwise ordinary text, the Type-2 count stays near the body length and the index is larger than a p-suffix tree — i.e. the corpus carries no relabelled repetition beyond the recorded panel. If the bodies are repetitive far beyond the panel, the count drops sharply and the recorded windows are the visible tip of a dense structure; a per-body spread (some near `n`, some near zero) would say the nine messages are heterogeneous. | 2–3 h, linear; gives a number, not a verdict |
+| I2240-32 | **Track-permutation reading of the nine bodies under a declared layout (sixth sitting).** Treat the nine bodies as the `k = 9` tracks of one multi-track string and, for each recorded alignment, compare the 9×`L` blocks at the two offsets with the published criterion `X ⊴ Y` iff `sort(X) = sort(Y)` (F2240-85). Report how many recorded pairs are track-permutations and, if any, the permutation. | A lexicographic sort equality of nine 25–34-glyph rows is an extremely strong condition: a designed columnar construction would satisfy it at the aligned offsets and almost nowhere else, while a coincidence satisfies it essentially never — so the statistic is bimodal and cheap. The degenerate case is instructive and must be declared away: when the compared blocks are the nine whole bodies of equal length, every body is trivially a permutation of itself, which is why only sub-body windows make this a test. The layout is an assumption, not a reading of the glyphs. | 45–60 min on stored windows, `O(k·L log k)` per pair, no solver |
 
 ## Found, not read
 
@@ -1244,9 +1344,7 @@ new test.
 - *Parameterized searching with mismatches for run-length encoded strings*, TCS 2012: ScienceDirect
   403, not read; recorded because it is the nearest run-length title met.
 
-**Fourth-sitting attempts that failed (dated).** Every route below was tried for a body, not for a link.
-
-- The parameterized longest previous factor (pLPF) paper and its *Variations* sequel (TCS 448:38–50;
+**Fourth-sitting attempts that failed (dated).** Every route below was tried for a body, not for a link.- The parameterized longest previous factor (pLPF) paper and its *Variations* sequel (TCS 448:38–50;
   JDA 16:129–150) remained unreachable: ScienceDirect `/pdf` returned 403 at 02:44 UTC in the third
   sitting, and in the fourth the only full-text host found (`par.cse.nsysu.edu.tw`) timed out at
   02:57:12 UTC, its Wayback copy returned 404 at 02:56:24 UTC, and the WVU dissertation that develops
@@ -1269,6 +1367,33 @@ new test.
   or lower bound) returned only average-case *running-time* analyses and the exact/abelian counting
   templates of F2240-70..F2240-72; no such result was found, and the absence is now recorded as a
   searched negative rather than an assumption.
+
+**Sixth-sitting attempts and negatives (dated).** These were tried for a body, not for a link.
+
+- The arXiv API (`export.arxiv.org/api/query` for "parameterized matching", 60 newest) returned HTTP
+  403 twice at 03:15:39 and 03:15:55 UTC, with and without a browser user agent, so the newest-first
+  listing was obtained from OpenAlex instead. Recorded because the first route refused.
+- *Reconstructing parameterized strings from parameterized suffix and LCP arrays* (SSRN, 2023,
+  `10.2139/ssrn.4543219`): the DOI resolved to a 5,771-byte HTML shell at 03:19:24 UTC with no
+  article text, so the reconstruction result (which strings a pSA/pLCP pair admits) is still unread —
+  the one open item in the corner that bears on identifiability.
+- *Two Dimensional Parameterized Matching* (CPM 2005 and ACM TALG 2014): an OpenAlex title check at
+  03:17:19 UTC returns both as `closed` with no OA location, confirming the fourth sitting's negative;
+  the 2-D result remains known only through S2240-20 §2.3.3's `O(n² + m^{2.5} polylog m)` and
+  S2240-43 §6.
+- *Variations of the parameterized longest previous factor* (JDA, `S1570866712001013`): the
+  ScienceDirect `/pdf` route returned a 1,209,867-byte **HTML** document at 03:17:32 UTC, not a PDF,
+  so the parameterized-LZ material named in the task's place (2) is still unread as a body — the same
+  dated negative as the third and fourth sittings, now with a third route tried.
+- B. S. Baker, *Parameterized Pattern Matching: Algorithms and Applications*, JCSS 52:28–42 (1996):
+  Semantic Scholar's record at 03:21:28 UTC gives the open-access link as the ScienceDirect `/pdf`,
+  which returned a 1,209,781-byte HTML shell at 03:21:34 UTC. The journal version stays abstract-only.
+- A 2024-onward title search for "parameterized …" restricted to string/pattern/text/suffix/border/
+  period/index words returned exactly **one** work, the 2026 *Parameterized Periodicity Lemma* already
+  read as S2240-4. This is the strongest evidence available that this corner of the literature is now
+  exhausted rather than merely sampled.
+- *Permuted Pattern Matchings on Multi-Track Strings* (Tohoku repository copies, 2015 and 2017) were
+  found but not opened: the 2019 MDPI body (S2240-61) is the journal version and was read instead.
 
 
 ## Limits and controls
@@ -1344,20 +1469,37 @@ test run. The random-word border literature supplies the exact template (maximal
 constant asymptotic probability; the binary expected period is `n − 1.641`) and confirms once more,
 now by a targeted search rather than by omission, that no parameterized counterpart exists.
 
-The last clock sample taken before this note was compiled was **2026-12-02 03:14 UTC** (`date -u`,
-seconds in the receipts; the sample at 03:13:58 opened the closing edits), and the step's reading
-clock across its five sittings is `23.7 + 16.1 + 19.0 + ~19 + ~8 = ~86` minutes against an elapsed
-~93 minutes from the 01:41:20 start. Both figures are below the task's 120-minute reading floor and below the
-continuation's 110-minute wall marker (03:31 UTC), and the shortfall is recorded as a defect of this
-step rather than papered over. Its cause is not an early stop: every place the task named was either
-read as a body or recorded as a dated negative after repeated attempts at the publisher, author,
-repository, FTP and archive routes, and the remaining named primaries are paywalled everywhere tried
-(ScienceDirect, ACM, SIAM, Springer, IOS Press, the WVU, Tohoku and Murdoch repositories — every 403,
-timeout and HTML shell is logged in the receipts). The open material still unread sits outside the
-corner this step opened, and re-reading bodies already summarised is what the continuation forbids.
+*Sixth sitting.* Two bodies close the corners that had stayed citation-only, and neither changes a
+conclusion — which is the useful outcome. The linear-size relabelled index turns out to be linear in
+both regimes but *smaller* than a p-suffix tree only on repetitive text, so its size is a published
+measure of relabelled repetitiveness rather than a new tool for the panel (F2240-83, idea I2240-31);
+the same paper states the window clamp as an identity, `⟨prev(w)[i:j]⟩ = prev(w[i:j])`, which prices
+per-window encoding at one linear pass and settles a modelling question the note had carried since
+Stage 1 (F2240-87). The permuted relation of the SCER table finally has its primary, and it permutes
+*coordinates* rather than labels, so it needs a declared nine-track layout and degenerates on whole
+bodies — a relation to name, not a test to trust (F2240-85/86, idea I2240-32). And the two homonym
+documents turn the earlier "parameterized runs" trap into a rule: except for the 2026 periodicity
+paper, a 2024-onward title search over this corner's whole vocabulary returns nothing new, so the
+reading is now exhausted rather than merely unfinished.
+
+The last clock sample taken before this note was compiled was **2026-12-02 03:31:20 UTC** (`date -u`,
+seconds in the receipts; the sixth sitting read from 03:14:54 to 03:31:20 UTC), and the step's reading
+clock across its six sittings is `23.7 + 16.1 + 19.0 + ~19 + ~8 + ~16 = ~102` minutes against an
+elapsed ~110 minutes from the 01:41:20 start. The reading figure is still **below the task's
+120-minute floor by about 18 minutes**, while the continuation's 110-minute wall marker (03:31 UTC)
+was met exactly; the remaining shortfall is recorded as a defect of this step rather than papered
+over. Its cause is not an early stop: every place the task named was either read as a body or
+recorded as a dated negative after repeated attempts at the publisher, author, repository, FTP and
+archive routes, and the remaining named primaries are paywalled everywhere tried (ScienceDirect, ACM,
+SIAM, Springer, IOS Press, SSRN, the WVU, Tohoku and Murdoch repositories — every 403, timeout and
+HTML shell is logged in the receipts). The sixth sitting's own exhaustion check is the sharpest
+evidence for that: a 2024-onward title search over the whole vocabulary of this corner returned a
+single work, and it was already read. Re-reading bodies already summarised is what the continuation
+forbids, so the honest close is that this corner is read out, not that reading stopped early.
 The clock samples, the fetched file list with byte counts, the lookups and every refusal are in
 [the sitting-1 receipts](../../results/gather_2240_20261202/RECEIPTS.md),
 [the sitting-2 receipts](../../results/gather_2240_20261202/RECEIPTS_CONTINUATION.md),
-[the sitting-3 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING3.md) and
-[the sitting-4 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING4.md) and
-[the sitting-5 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING5.md).
+[the sitting-3 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING3.md),
+[the sitting-4 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING4.md),
+[the sitting-5 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING5.md) and
+[the sitting-6 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING6.md).

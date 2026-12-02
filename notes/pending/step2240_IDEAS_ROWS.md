@@ -120,9 +120,36 @@ derived.
 
 Addendum to the fifth sitting (same sitting, two more bodies): the Holub–Shallit random-word paper
 (S2240-56) and an Osterkamp–Köppl slide deck on the extended parameterized BWT (S2240-57) add
-F2240-81..82 and I2240-30. Final counts for the whole step: **57 sources, 82 information items,
-30 ideas**, of which four candidates are marked already covered in whole or in part.
+F2240-81..82 and I2240-30. Counts at the end of that sitting (superseded by the sixth-sitting block
+below): 57 sources, 82 information items, 30 ideas, of which four candidates are marked already
+covered in whole or in part.
 
 | ID | Idea | Predicts about the published glyphs | Rough cost |
 | --- | --- | --- | --- |
 | 2026-12-02 / Tier1 / I2240-30 | **Rotation-normalised window comparison.** Re-encode each of the 18 windows with the rotation-commuting Hashimoto encoding and compare windows up to rotation as well as renaming; the ordinary `prev` encoding cannot see rotation at all. | If a copy was taken with a rotated start, some recorded pairs will match at a shifted start the prev-only comparison missed; otherwise the rotation-invariant panel equals the recorded one. | 40 min, `O(L)` per window on stored windows |
+
+### Sixth sitting (2026-12-02 03:14:54–03:31 UTC): two further untested ideas
+
+The step was resumed a fourth time and read four more documents, all new to it: a linear-size index
+for relabelled strings (read as a body), the primary paper of the permuted/multi-track relation (read
+as a body), and two papers opened only to confirm that their sense of "parameterized" is the
+fixed-parameter one, not renaming (abstract and abstract-plus-introduction). Two ideas follow; every
+earlier idea is unchanged and still untested. Final counts for the whole step: **61 sources,
+87 information items, 32 ideas**, of which four candidates are marked already covered in whole or in
+part.
+
+| ID | Idea | Predicts about the published glyphs | Rough cost |
+| --- | --- | --- | --- |
+| 2026-12-02 / Tier1 / I2240-31 | **Repetitiveness of the nine bodies, measured by a linear-size relabelled index.** Build the published linear-size relabelled index of each body and read two numbers: the count of added nodes of the type the structure introduces, and the size of its re-encoding (a subsequence of the body's distance encoding). The published finding is that both collapse toward zero exactly when a text is repetitive up to renaming and stay near the text length for random text. | If the 18 windows are a *selected* panel inside otherwise ordinary text, the added-node count stays near the body length and the index is larger than the classic parameterized suffix tree, i.e. the corpus carries no relabelled repetition beyond the recorded panel. If the bodies are repetitive far beyond the panel, the count drops sharply and the recorded windows are the visible tip of a dense structure; a per-body spread would say the nine messages are heterogeneous. Gives a number, not a verdict. | 2–3 h, linear, no key |
+| 2026-12-02 / Tier1 / I2240-32 | **Track-permutation reading of the nine bodies under a declared layout.** Treat the nine bodies as the nine tracks of one multi-track string and, at each recorded alignment, compare the two 9×L blocks with the published criterion (two multi-tracks permuted-match iff their track-sorted forms are equal). Report how many recorded pairs are track-permutations and, if any, the permutation. | A lexicographic sort equality of nine 25–34-glyph rows is extremely strong, so a designed columnar construction satisfies it at the aligned offsets and almost nowhere else, while a coincidence satisfies it essentially never — a bimodal, cheap statistic. The degenerate whole-body case must be declared away (nine rows are always a permutation of themselves), and the layout is an assumption, not a reading. | 45–60 min on stored windows |
+
+Summary for the ledger (supersedes the two sentences above; two sentences, plain English):
+
+Reading only, with nothing run and nothing measured on the published glyphs; the step read sixty-one
+documents on matching up to a bijective renaming and wrote down eighty-seven checkable facts and
+thirty-two untested ideas. The sixth sitting closed the last two citation-only corners — the
+linear-size relabelled index turns out to be smaller than the classic one only on repetitive text, so
+its size is a published measure of how repetitive a corpus is up to renaming, and the same paper
+states the window rule as an identity (the re-encoding of an encoded factor is exactly the encoding of
+that factor) — while the permuted/multi-track relation turned out to permute coordinates rather than
+labels and therefore needs a declared nine-track layout before it can say anything about the eyes.
