@@ -1,3 +1,96 @@
+<!-- Step 2238 rows, lane 1, 2026-12-02. Gathering only: no test was run, nothing was measured or fitted. -->
+
+# Step 2238 — what the makers say out loud: designing, hiding and hinting secrets
+
+I read the makers' spoken record — the December 2019 Aalto panel in full, the September 2018 Fantastic Arcade
+demo, every description on Nolla Games' own video channel, the two-hour pre-release developer stream of
+2019-09-13 (whose captions no earlier step had read), four design talks by Teikari, Purho and Harjola between
+2010 and 2025, and two community summit archives — and no talk anywhere names the eyes, a glyph alphabet, a
+cipher or a date by which a secret should be found. The nearest sentence is the already-held Aalto line about
+"one thing that I don't think even has been discovered yet", which names nothing; the word after it is
+chainsaws. What is new is a **method**: at GAMELAB in July 2019 Arvi Teikari described shipping an unfinished,
+unannounced level editor whose only public instructions sit where you would have to "look around a bit" on
+Steam, while saying out loud that he should not be telling anyone — a hide-and-hint pattern rather than a
+refusal, and the first maker-authored hint route in this register. Three smaller dated facts came with it:
+Purho on the pre-release stream declining to show area boundaries "just to keep some secrets", Teikari on
+puzzle difficulty coming from "the rules that are not in the level", and his 2025 remark that he does not
+count Noita among the games he made. No readable text appeared; the next cheap move in this lane is to look
+for an instruction-shaped hint on the makers' own public surfaces, which is what their own template predicts.
+Detail, quotations and the reading clock: [GATHER_2238](gather/GATHER_2238.md).
+
+| ID | Hypothesis | Prediction for the published structure | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2238-1 | If the eyes follow Teikari's own hide-and-hint pattern for unannounced features, a public but unindexed artefact names how to read or enable them. | A search of the makers' public surfaces (store page text, patch notes, in-game strings) for an instruction-shaped sentence about the panels should return at most a handful of candidates, and a true one should describe a procedure rather than a key. No such string anywhere means the pattern does not apply and the eyes are a different kind of secret. | 2 h, text only; shipped strings need the owner's data approval | unrun |
+| I2238-2 | The spoken record dates the eyes' absence, not their arrival. | A complete talk list for 2019-01 to 2020-10 across the two enumerated channels plus the museum and Summit archives should contain zero further maker bodies; any newly found talk in that window is a candidate that could contradict the "added late" reading of the build evidence. | 1.5 h | unrun |
+| I2238-3 | The registered talk catalogue is incomplete after 2022: Nordic Game Jam 2025 appears in no lane-1 note before this step. | Enumerating the Nordic Game Jam, GAMELAB, Assembly, Aalto Games Now! and Roguelike Celebration channels for 2022–2026 should yield two or more unread maker appearances, and any Noita remark among them would be the first post-1.0 spoken body. | 2 h | unrun |
+| I2238-4 | "Difficulty from the rules that are not in the level" predicts a deferred-hint design rather than an absent one. | If the panels use it, a hint object or string is gated on an attempt counter or a prior discovery, so a fresh save exposes no panel-adjacent help; counting gated hint strings per area separates "deferred" from "absent". | 2 h; shipped strings | unrun |
+| I2238-5 | Teikari's April 2021 "I've tried to add some more breadcrumbing" dates an addition, so any crumbs for the eyes postdate that month. | Comparing hint strings between a 2020-10 and a 2021-05+ build should show the added crumbs; if the eye panels gain nothing across that window, either they are not his secrets — which he says — or none were added for them. | 3 h; needs two builds | unrun |
+| I2238-6 | The makers announce deferrals openly, so a maker confirmation of any solved secret would be a dated public announcement rather than a silent patch. | No maker announcement of an eye solution exists in the channel or press record; any future "the devs confirmed it" claim should therefore be checkable by a date and an explicit sentence, and a claim without one is unsupported. | 1 h, index only | unrun |
+
+<!-- End folded step2238 -->
+
+<!-- Folded step2233_IDEAS_ROWS.md and step2234_IDEAS_ROWS.md in step 2238, 2026-12-02. Review struck
+     I2233-10 and I2234-2, -3, -6, -8; those rows are not carried here. Nothing below was run. -->
+
+# Step 2233 — the community export's own acceptance test, pipeline and practice corpus (lane 3)
+
+I read the community export's own acceptance gate, its two statistical-pipeline posts and the 84-entry journal
+behind them, the 15 practice-cipher payloads, the three 2025-06 papers, the export's March 2026 independent report,
+its four browser tools, the 26 MB Lotron negative-results bundle and the July 2026 GAK/divergence sessions. The gate
+turns out to test only a nine-random-message round trip (equivalence, not readability), the two 2025-06 "verifiable"
+reports contradict each other and each fails a checkable test, and the one solved instance with an independent exact
+re-encryption is the Lymm/Torben swap practice at one to three top-card swaps (2,439/2,439 letters); nothing was run,
+no readable text appeared, and no glyph was counted. Detail: [GATHER_2233](gather/GATHER_2233.md).
+
+| Idea | Hypothesis | Expected observation | Test | Result | Numbers |
+| --- | --- | --- | --- | --- | --- |
+| I2233-1 | The export's acceptance gate is a round-trip test, not a readability test | A key with free per-symbol permutations passes the four-script protocol for any plaintext, so a pass carries no information about the eyes | Read `solution_spec.txt` whole; compare its four scripts with the two 2025-06-22 "solutions" | NOTHING (structural reading) | Gate: 4 scripts, script 1 = "9 random PT messages consisting of random characters"; neither report ships a re-encryption script |
+| I2233-2 | The statistical pipeline's 34.4-billion-seed Tier 1 is not negative coverage | The filter rejects 100% by construction when its threshold sits below the realized noise floor | Read the two `eyestat_*_discord.md` posts; compare threshold 0.0015 with realized floor 0.00416 | NOTHING (already regraded at F2140-2) | 34,359,738,336 seeds, 0 survivors, 2.77× margin; author's own caveat "signal could sit in the 0.001 – 0.005 territory" |
+| I2233-3 | The journal's two self-corrections show its own numbers are not stable enough to quote singly | Prose/evidence mismatches and a 40× spectral-gap error exist inside the same document set | Read entries 100, 101, 023, 052, 094 | NOTHING (documentation) | 023: `CT sequences identical: False` ×5 vs prose "identical"; 052→100: gap 2.4e-07 → 9.80e-06, adjacent-K 181/187 positions |
+| I2233-4 | The practice corpus contains no solved instance resembling the eyes | Every solved practice had a crib, ≤12 CT symbols or parallel ciphertexts | Tabulate 14 instances from threads and payloads | NOTHING (gathering) | 4 solved end-to-end + 1 verified at ns=1/2/3; 6 unsolved; 0 with 83 symbols and no anchor |
+| I2233-5 | The blind branch channel is dead at k≥2 in this cipher family | Any hypothesis scores zero branch violations without plaintext, so the channel carries no bits | Read `2-swap.md` theorem and its two-arm table | NOTHING (theorem, not run here) | Hypothesis "cancels exactly"; oracle arm 2–8/24 far swaps and 0/8 messages; blind ≤3/24 and 0/8 |
+| I2233-6 | The two 2025-06-22 "verifiable" reports fail checkable tests | A quoted hash and a derived crib pattern should both be reproducible offline | Compute CRC-32 of `lumikki`; test the crib against `xx-yy---zzz` | NOTHING (contradiction found) | CRC-32 = 0x5bfc21b9, not 0xacf68674; crib runs TT@2–3, UU@6–7, KKK@18–20, spacings 2 and 10 not 1 and 3 |
+| I2233-7 | The Karelian "~96% decoded" pipeline is fitted in-sample | The alphabet is chosen so the fixed difference stream spells Karelian, and the validation criterion is the same corpus | Read the math spec, the results post and the methodology post | NOTHING (method reading) | `pᵢ = cᵢ − cᵢ₋₁` fixed by CT; "76 of 83" mapped but the table sums to 76 → 7 unmapped vs 5 listed; 125 − 83 = 42 not "11 unused" |
+| I2233-8 | The corpus's four alphabet-size claims cannot all hold | 19 / 26 / 29 / ~83 answers are mutually exclusive, and the ~83 inference presupposes per-block monoalphabeticity | Compare `CRYPTANALYSIS.md` §13 with the Karelian and English/Finnish reports | NOTHING (contradiction found) | Window IoC 0.0100–0.0119 vs uniform-83 0.012, English 0.067; four incompatible alphabet sizes |
+| I2233-9 | The export's independent March report overstates its "proofs" | The affine "proof" should compare unrelated quantities; the multiplicative lemma should not imply what it claims | Read the docx report whole; check the three proofs against their premises | NOTHING (documentation; two defects) | Affine "consecutive diffs 30/39/40" are differences between four messages' first symbols (50/80/36/76); the multiplicative lemma is valid but the distance-peak conclusion is a non sequitur |
+| I2233-11 | The community's 36–37% "ceiling" is not a model limit | 80/20 cross-validation should show held-out accuracy falling as the model grows | Read the A83-MCMC and MCMC-multi held-out tables | NOTHING (overfitting shown) | Train 57.0% vs held-out 21.9% (4-swap); 2-swap held-out 25.9%; single-swap modal 20–26% |
+| I2233-12 | The constraint set behind the anchor target is partly circular | Most cribs should come from the wheel decode rather than independent structure | Read the 749-crib provenance table and the structural assumptions | NOTHING (provenance count) | 428 `wheel_explicit` + 107 `wheel_merge_inferred` = 535 of 749; 214 catalog; 36/87 isomorph positions contradictory |
+| I2233-13 | The community's plaintext alphabet claims cannot all be true | ASCII−32 cannot represent Finnish Ä/Ö, and A83 is contradicted by mixed parity | Read the final report, the constraint assumptions and journal entry 070 | NOTHING (contradictions found) | ASCII 32..114 excludes Ä/Ö (196/214); 12/19 partial perms even, 7/19 odd, "completion all-even 0.0" |
+| I2233-14 | A "perfect" crib score does not imply a decode | The April A83 anneal should hit 180/180 on a guessed crib and then decode to nothing | Read `a83_solver.py` header and `a83_output.txt` | NOTHING (self-confirmation) | 180/180 on SNOWWHITE with two free decks + nine free perms; full decode returns empty letter sets at most positions |
+| I2233-15 | The sigma-32 alphabet assumption can be tested against the observed prefix | If the first three plaintext characters are `1. `…`9. `, the set of representable characters is fixed | Compare the constraint report's structural assumptions with the final report | NOTHING (documentation) | 27 cells / positions 0–2 = `1. `…`9. `; bodies assumed `&ABC…Z` (m0/m1/m2), `abc…z0-9` + `+%*/#!$.` (m6/m7/m8) |
+| I2233-16 | The "base = affine step over glyph geometry" prior is closed | A geometry-derived base should score at plant scale (~1,600), not at the overfit plateau | Read the 2026-07-12 geometry session; compare its scores with its own plant and null | NOTHING (family closed by the source) | 384 × 6,806 = 2,613,504 bases, best 159.70 vs plant ~1,600 and overfit 185.43; 13.5% of random bases also pass 266/266 |
+| I2233-17 | The plaintext alphabet is letter-scale, not 83 | Three K estimators should converge on 20–40 on 1,027 transitions | Read entries 045 and 047 | NOTHING (documentation; conflicts with F2233-33) | birthday 24.1, coupon 30.4, density 33.5, jackknife 18–25, capture-recapture 27–34; all z ≈ −1.0 |
+| I2233-18 | The pipeline's zero hits is a filter property, not a near miss | The realised chi² minimum should stay far above the declared threshold | Read `eyestat/scans/queue.log` and one run log | NOTHING (documentation) | 8/8 scans, 17 h 09 m 37 s, 0 hits; threshold 0.0015 vs realised min 0.0047–0.0049 (3.2×) |
+
+<!-- End folded step2233 -->
+
+# Step 2234 — minimum samples, attainable power and selection corrections (lane 2)
+
+The published statistical literature says that with 83 cells and 1,027 symbols the flat-histogram question can only be
+settled to a coarse resolution (a χ² at df = 82 has 80% power only for Cohen's w near 0.19), while the no-double
+property is a single binomial count that this sample size does resolve; and every published bound for a repeat window
+is a per-test bound, so the eighteen windows cannot keep their nominal significance without a correction of at least
+the number of alignments scanned. Four continuation sittings added the finite-shuffle `(b+1)/(m+1)` rule (which caps a
+twenty-shuffle calibration at p ≈ 0.048), Cochran's 1954 minimum-expected-value working rule, Diakonikolas–Kane's
+instance-optimal closeness tester, the effective-sample-size formula, the winner's curse, and NIST's runs-test blind
+spot for run lengths of two. That note holds forty-nine sources, forty-five information items and fourteen ideas, all
+unrun. Detail: [GATHER_2234](gather/GATHER_2234.md).
+
+| Idea | Hypothesis | Prediction for the published structure | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2234-1 | The no-double property is a single binomial count against the flat null, not a property needing a cipher model. | Under a flat 83-draw the expected number of equal adjacent pairs is 1,026/83 ≈ 12.4 with a null standard deviation of about 3.5; a significant deficit is the signature of a double-forbidding encoder (or rejection sampling), and a count inside the binomial band would remove "no doubles" as evidence for either. | 30 min | unrun |
+| I2234-4 | Body-to-body histogram differences are below the resolvable scale. | With ~114 symbols per body and 83 cells the expected count per cell is ~1.4, below Cochran's 5, so a per-body χ² is invalid; a high-confidence closeness test at TV 0.3 should find no pair separated. | 1 h | unrun |
+| I2234-5 | The no-double constraint is informationally cheap. | The per-glyph KL divergence between the best no-double model and the unconstrained flat model should fall below the ≈ 0.003-nat floor set by Stein's lemma, so 1,027 glyphs cannot distinguish them even in principle. | 1 h | unrun |
+| I2234-7 | Treating the eighteen windows as a scan statistic (the maximum over all body-pair offsets, null calibrated by shuffling) is a better-defined object than eighteen separate p-values. | The statistic should be the single maximum over the alignment field, with its null taken from null shuffles (Kulldorff's route) and the multiplicity scaling linearly with the number of offsets scanned (E = Kmn e^{−λS}, p = 1 − e^{−E}). Prediction: the observed maximum will sit far inside the shuffle null, since the community's best construction reaches only 219 of 338 aligned equalities. | 3 h | unrun |
+| I2234-9 | The published IID battery, not a bespoke doublet count, is the defensible test of property 1. | NIST's pair-independence χ² with expected ≥ 5 per bin, df = nbin − k, α = 0.001 and pairs read by skipping two (F2234-37) makes the null 513 independent pairs rather than 1,026 overlapping ones; the prediction is non-rejection under the flat null and a rejection driven entirely by the collapsed doublet bin. | 45 min | unrun |
+| I2234-10 | If any deviation from flatness is sparse (a few elevated cells) rather than diffuse, the aggregate χ² is the wrong statistic and a max-cell or higher-criticism statistic should be reported beside it. | Donoho & Jin's boundary says a sparse alternative at amplitude √(2r log n) needs r > ρ*(β), and Fisher's combined χ² provably fails there (F2234-38); with about twelve observations per cell the prediction is that no cell-standardised z reaches the 83-cell Bonferroni line and that the max-cell and aggregate χ² statistics disagree about "flat", so any "near-flat" claim must name which statistic it means. | 45 min | unrun |
+| I2234-11 | The criterion the histogram test should be held to is Cochran's own acceptance band (exact-versus-tabular P inside 0.04–0.06 at the 5% point), not the rule-of-five shorthand, and at this n that band can be checked by simulation rather than assumed. | A flat-multinomial Monte-Carlo null at n = 1,027 would put the corpus's own statistic on the same band with resolution 1/(m + 1); the prediction is that the simulated 5% critical value at df = 82 sits within about a count of the tabulated χ²(82) line, so the published histogram's asymptotic p is trustworthy to the band and no re-reading of "near-flat" follows. | 30 min | unrun |
+| I2234-12 | The flatness of an 83-cell histogram can be tested more sharply than the worst-case bound suggests, because "near-uniform" is the natural instance the instance-optimal tester is built for. | Diakonikolas & Kane's instance-optimal closeness complexity depends on the structure of the unknown distributions and is much better than the worst-case Θ(max{n^(2/3)/ε^(4/3), √n/ε²}) "in most natural instances"; a near-uniform 83-cell corpus is such an instance, so the achievable total-variation resolution at 1,027 samples should be at or below the worst-case 0.1 and the gap should widen as the histogram flattens. | 2 h | unrun |
+| I2234-13 | 1,027 is an upper bound on the effective sample size, and every power statement should be re-expressed in N_eff rather than N. | With N_eff = N/(1 + 2Σρ_t), a lag-one correlation of 0.1/0.3/0.5 leaves about 840/553/342 effective draws and raises the 80%-power effect size at df = 82 from w ≈ 0.19 to ≈ 0.21/0.26/0.33; the prediction is that the measured symbol autocorrelation is small but non-zero, so the reported resolution is optimistic by a factor between one and two. | 1 h | unrun |
+| I2234-14 | The eighteen windows' match counts are winner's-curse-inflated, so a figure like 219 aligned equalities of 338 is an upward-biased estimate of what would reproduce. | The published bias law says the proportional bias of a selected effect depends on power alone and reaches about 60% at low power (α = 10^-6, power .05), while the community's construction already reaches only 219 of 338; the prediction is that the same selector run on held-out bodies or on a fresh shuffle calibration recovers a lower match count, with the shortfall largest for the windows selected at the weakest power. | 2 h | unrun |
+
+<!-- End folded step2234 -->
+
 <!-- Step 2235 rows, lane 1, 2026-12-01. Gathering only: no test was run, nothing was measured or fitted. -->
 
 # Step 2235 — what the makers said in their own accounts and early posts

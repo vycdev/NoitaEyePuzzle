@@ -1,0 +1,156 @@
+# Gather 2238 — the makers' spoken record: designing, hiding, hinting and confirming secrets
+
+Lane 1 (the makers and the game). **Gathering only.** Nothing was run, measured, fitted or counted; no Eye
+input file was opened or hashed; no glyph was counted; no audio was downloaded, transcribed or listened to;
+nothing was posted, logged in or purchased. Sources are public caption tracks, video descriptions and
+archive indexes only. Full detail, hashes and the reading clock: [receipts](../../results/gather_2238_20261202/).
+
+Clock: start 2026-12-02 00:54:22 UTC; hard stop 03:54:22 UTC; a 120-minute reading floor and a 180-minute
+stop. Stage checkpoints are in `CHECKPOINTS.md`; minutes of reading by the wall clock are reported in the
+final message.
+
+## What the question was
+
+In the makers' *spoken* and conference record, what do they say about designing, hiding, hinting at and
+confirming secrets — and does any recorded talk name the eyes, a glyph alphabet, a cipher, or an expected
+discovery time? Which statements are new against [DEV_STATEMENTS](../DEV_STATEMENTS.md), and where do they
+contradict it?
+
+## Answer in short
+
+No spoken body in this record — 2012 to 2025, roughly thirty hours of caption text across ten distinct
+tracks — names the eyes, a glyph alphabet, a cipher or an expected discovery time. The nearest thing is the
+already-held Aalto panel answer of 2019-12-09 ("there's one thing that I don't think even has been discovered
+yet but don't spoil"), which this step re-read in full and which names nothing; the sentence that follows it
+is about chainsaws. What the record *does* add is a **template** for how these makers hide a feature and how
+they expect it found: Teikari's 2019 GAMELAB talk describes a finished feature that shipped unannounced, with
+its only public instruction hidden in a store page ("if you go into steam and look around a bit you might find
+directions"), while he performs non-disclosure out loud ("so I didn't actually say that"). Two further
+statements sharpen the shape: on the 2019-09-13 pre-release stream Purho declines to show area boundaries
+"just to keep some secrets", and in the same GAMELAB talk Teikari says the difficulty of a puzzle can come
+from "the rules that are **not** in the level".
+
+None of this contradicts [DEV_STATEMENTS](../DEV_STATEMENTS.md). It dates the withholding norm eight days
+earlier than the earliest written instance the register holds (2019-09-13 versus the 2019-09-21 AMA), and it
+supplies the first maker-authored description of a *hint route* rather than a hint refusal — but the hint
+route is Baba Is You's level editor, not Noita, and the eyes are never mentioned.
+
+## Stage 0 — bookkeeping
+
+`git status --porcelain` was empty at head `a725baa7a`. The two reviewed pending files were folded into
+[IDEAS](../IDEAS.md) and deleted: `step2233_IDEAS_ROWS.md` minus I2233-10, and `step2234_IDEAS_ROWS.md` minus
+I2234-2, -3, -6 and -8. In [GATHER_SHORTLIST](../GATHER_SHORTLIST.md) I2235-3…-7 were struck and I2235-1 and
+I2235-2 kept. `notes/gather/GATHER_2236.md`, `GATHER_2237.md` and the other lanes' pending files were not
+touched.
+
+## Sources
+
+| ID | Event, date, speakers, length actually read | Route |
+| --- | --- | --- |
+| S2238-1 | **Aalto University Games Now! lecture, "Making of Noita – The Pixel-Based Physics Roguelite", 2019-12-09**, Petri Purho, Olli Harjola and Arvi Teikari; 7,277 s video. Read: the **panel discussion 1:20:05 → 2:01:17** line by line, 826 caption lines (80:05–120:51), plus a whole-track word count over 2,169 events to 7,251.83 s. Automatic English captions, [`Mr3E_voEG8Y`](https://www.youtube.com/watch?v=Mr3E_voEG8Y), 1,719,098 bytes | Public caption track; no audio |
+| S2238-2 | **Fantastic Arcade 2018, "Holedown and Noita"**, festival September 2018, uploaded 2018-12-29/30, 6,598 s. Read: the whole Noita segment 58:08 → 109:58, 821 caption lines, including the closing audience Q&A. Automatic English captions, [`kZsMZjzT0ZM`](https://www.youtube.com/watch?v=kZsMZjzT0ZM) | Public caption track; no audio |
+| S2238-3 | **Nolla Games' own channel**, `UCOW-sQkfqvRU0Yn0aB9pS7g`: 32 public videos enumerated with dates and durations; **eight descriptions read in full** (Reveal 2017-07-24, E3 2018-06-11, Early Access launch date 2019-08-29, 1.0 date 2020-09-22, 1.0 launch 2020-10-15, Steam Workshop update 2020-02-24, "Explaining what every pixel is simulated means" 2019-09-08, gameplay showcase 2019-09-13) | Channel listing and video metadata |
+| S2238-4 | **Nolla Games, "Noita gameplay showcase", 2019-09-13**, 8,368 s (2 h 19 m), Twitch VOD `480892288` named in the description. Read: whole-track caption sweep over 2,427 events to 8,364.82 s, plus full passages at 21:40–27:10, 32:50–36:00, 98:40–100:20, 129:40–130:40. Automatic English captions, [`1pUItG5RUTM`](https://www.youtube.com/watch?v=1pUItG5RUTM) | Public caption track. **Not previously text-read**: [GATHER_2164](GATHER_2164.md) S2164-37 viewed sampled frames only |
+| S2238-5 | **GAMELAB 2019, "#GAMELAB19: Making Baba Is You, what is this?"**, Arvi Teikari, uploaded 2019-07-19, 3,711 s. Read: whole-track sweep over 1,352 caption lines; passages at 05:29, 12:18, 14:59–16:28, 27:16, 28:56–29:22, 35:02–35:41, 42:51, 53:52–54:36 | Public caption track, [`8eTFea_UZcc`](https://www.youtube.com/watch?v=8eTFea_UZcc) |
+| S2238-6 | **Nordic Game Jam 2025, "Development of Baba Is You"**, Arvi Teikari, uploaded 2025-05-30, 2,952 s. Read: whole-track sweep over 1,285 lines; passages at 08:30–09:37 and 28:31–29:45 | Public caption track, [`cmYlCRt460U`](https://www.youtube.com/watch?v=cmYlCRt460U) |
+| S2238-7 | **Assembly Summer 2012, "Good tool / bad master: tech and game design"**, Olli Harjola, uploaded 2012-08-04, 1,995 s. Read: whole-track sweep over 811 lines; passages at 13:16–13:52 and 23:40–24:30 | Public caption track, [`tNTxiLfnh1E`](https://www.youtube.com/watch?v=tNTxiLfnh1E) |
+| S2238-8 | **Nordic Game Jam 2012, "Why Being Poor and Having No Budget is Good For Making Games"**, Petri Purho, uploaded 2012-03-26, 2,474 s. Read: whole-track sweep over 611 lines; passage at 10:20–11:10 | Public caption track, [`WjuEnEuF9xI`](https://www.youtube.com/watch?v=WjuEnEuF9xI) |
+| S2238-9 | **"Petri Purho presents his Secret Game"**, uploaded 2010-07-17 by Jens Bergensten, 315 s. Read: all 94 caption lines | Public caption track, [`Gvw81L5zJJU`](https://www.youtube.com/watch?v=Gvw81L5zJJU) |
+| S2238-10 | **Noita Summit, "Questions for Creators with Arvi", April 2021** (published 2021-05-24), 3,426 s. Read: the four intervals [GATHER_2207](GATHER_2207.md) S2207-7 left unread — 14:30–20:15, 23:20–26:40, 33:00–44:50, 56:20–57:06 — 470 lines swept, hit passages read | Public caption track, [`5T_DBlXL0YQ`](https://www.youtube.com/watch?v=5T_DBlXL0YQ) |
+| S2238-11 | **Roguelike Celebration channel**, `UCKv_QzXft4mD6TXmQBZtzIA`: 311 videos enumerated, title search for a Noita Q&A or day-stream archive, durations checked | Channel listing |
+| S2238-12 | **Noita Summit channel**, `UCsaQ0osuNPeaLmuQO4nzmiA`: 16 videos enumerated; "Vappu 2023 (Part 1 of 2)" 26,418 s and "(Part 2 of 2)" 24,284 s swept whole-track (8,707 and 8,332 lines) | Public caption tracks |
+| S2238-13 | **Archive indexes**: Wayback CDX for `fantasticarcade.com` (2018–2019), `egx.net` and `paxsite.com` filtered for "noita" | Public CDX API |
+| S2238-14 | **noita.wiki.gg "Official Interviews and Videos"**: HTTP 200 but a JavaScript challenge page and a blocked API response to a normal user agent on 2026-12-02 | Dated negative |
+
+## Information
+
+Each row gives the event, date and timestamp. "Already covered" means the register holds the statement and the
+row earns no credit, however many words it adds.
+
+| ID | Passage, event and timestamp | What it establishes |
+| --- | --- | --- |
+| F2238-1 | S2238-1, Aalto panel read line by line, 2019-12-09. Whole track, 2,169 caption events: **0** occurrences of eye, glyph, cipher, alphabet, decode, encrypt, rune or tablet; **0** of message, puzzle and hint; 6 of "secret", 3 of "lore", 2 of "discover", 1 of "mystery". The panel's only secrecy passages are 99:56–100:23 (files hidden so people could not data-mine changes; players "really quick on the uptake" on "the lore and secrets") and 104:36–104:54 ("all my favourite details are spoiler related … one thing that I don't think even has been discovered yet") | **Verification, no credit.** Both passages are held (F2232-22, F2232-23); this step adds the whole-track word counts, which show the two-hour lecture's *complete* vocabulary contains no message, puzzle or hint word — a negative the earlier sweep of twelve secrecy-shaped lines did not state |
+| F2238-2 | S2238-2, Fantastic Arcade, September 2018, Noita segment 58:08–109:58, 821 lines: **0** occurrences of eye, glyph, cipher, alphabet, message, secret, puzzle, hidden, discover, hint, lore or mystery. The segment is a live demo, then a closing Q&A about physics, education and chaos control | **Verification at line level, no credit** of F2232-47's one-hit-in-1,915 result. Worth stating as its own fact only because this is the **earliest spoken maker body** in this lane (twelve months before Early Access, twenty-five months before 1.0) and it is now read end to end, not sampled |
+| F2238-3 | S2238-4, **Nolla Games pre-release stream, 2019-09-13**, 33:23–33:29: "I probably won't be showing the boundaries of the areas on the stream **just to keep some secrets** but I'll show you some" | **New dated instance, earliest in this lane.** Eight days before Purho's written AMA sentence ("keep some of the secrets secret", 2019-09-21). The written policy is already held (F2232-37); this row supplies only the earlier date and the fact that the withholding was applied live, to world structure |
+| F2238-4 | S2238-4, same stream, whole 2,427 events to 8,364.82 s: **0** of eye, glyph, cipher, alphabet, message, puzzle, hint, hidden, discover, rune, tablet or symbol; 3 of "secret". The three are 33:26 (area boundaries), 99:46 ("one kind of a secret thing about the poison is that it actually cannot kill you fully") and 22:52 (an unnamed feature "revealed closer to the release") | **New negative.** The longest pre-launch maker body (2 h 19 m, ten days before Early Access) never mentions the eyes, a hidden language or anything to be solved, and uses "secret" three times, twice about mechanics and once about a coming announcement |
+| F2238-5 | S2238-4, 22:52–23:02: "Minna bonanni … that's something that will be kind of revealed closer to the release of the early access date" [ASR] | A dated instance of **scheduled disclosure**: the makers tell the audience that a named thing is being held back with a date attached. It is not a puzzle and names nothing withheld at present; it dates their habit of announcing deferrals openly |
+| F2238-6 | S2238-3, Nolla Games channel, 32 videos 2017–2024: no anniversary stream, no launch-day stream, no developer Q&A archive. The only secrecy wording in any of the eight descriptions read is the Workshop trailer's **2020-02-24** "Other changes in the update include a new **Secret Reward**" | **New channel-level negative**, and one already-covered wording. The "Secret Reward" phrase is the same announcement as F2164-26/F2164-13 ("a new Secret Reward", "two new mysteries"); it earns nothing. The absence of any anniversary or launch stream archive on the official channel is what makes this lane's spoken record end in 2025 with an unrelated talk |
+| F2238-7 | S2238-5, **GAMELAB 2019, 2019-07-19**, 54:10–54:42, in answer to an audience question about the level editor: "you can already [ASR garbled] this a secret but maybe I should like whisper into the microphone instead … if you play the game on PC the level editor is actually like as a unfinished unofficial thing that has bugs and stuff but it's still there … **if you go into steam and look around a bit you might find directions on how to enable the level editor in the game** … so I didn't actually say that … it's not officially available but … you might be able to have some experiences with the level editor" | **New, and the best find of the step.** A maker describes a *hide-and-hint pattern for an unannounced feature*: it ships without announcement, its enablement instructions sit in a public but unindexed place, discovery proceeds by "looking around", and he narrates his own non-disclosure as he does it ("maybe I should whisper … so I didn't actually say that"). It is the first maker-authored **hint route** in this register, as distinct from the many hint refusals. Limit, stated plainly: it is a feature (Baba Is You's level editor), not a puzzle, so it is evidence about a *style*, not about how the eyes were meant to be found — see I2238-1 |
+| F2238-8 | S2238-5, same talk, 35:02–35:21: "things only have meaning if they have a rule attached to them, and in some situations the difficulty of a puzzle might not come from the rules that are in the level … but instead from the rules that are **not** in the level" | **New design statement** from Teikari about obscurity by omission: a puzzle may be hard because of what it does not tell you. It is a general design principle stated in 2019, five months before Noita's Early Access, and it is the closest spoken rationale the record offers for a puzzle whose rules are absent from its visible surface |
+| F2238-9 | S2238-6, **Nordic Game Jam 2025, uploaded 2025-05-30**, 09:00–09:14: "I also worked on the game Noita, but because it was not under my own company, it was more a team project. I usually don't include it as an example of games I made because I have a very bizarre sense of ownership" | **New, minor, and an attribution nuance**: in 2025 Teikari describes Noita as a team project he does not count among "games I made". It supports the existing authorship picture (he is not the eye author by his own account) and dates it in his own spoken words after the puzzle's publication |
+| F2238-10 | S2238-6, 28:31–29:45: "I would try to make a level where that has a bottleneck … start out from the crux of the puzzle and then work backwards … I don't want to claim that this was some kind of **secret magical trick** … it left the levels very open for unintended solutions" | **New design statement**, and the only 2025 maker use of "secret" in this record: it is a **negation**, denying that his level-design method is a secret trick. It also records that unintended solutions were kept as a feature, which is the same preference for open systems the 2019 talks describe |
+| F2238-11 | S2238-7, **Assembly 2012, 2012-08-04**, whole talk: 2 uses of "secret", both trivial — 13:33 "it's like super secret stuff for some [event]" and 24:01 "everybody thinks that it's some super complicated **secret thing** that's going on there, actually it's using nothing innovative" (about The Swapper's clay-based art) | **Dated negative for the Harjola line.** His only surviving long-form talk is a tools-and-tech lecture; it contains no statement about designing, hiding or hinting a secret, and it explicitly deflates the idea that his art technique hides something. It also dates his public discussion of The Swapper's look to 2012, before that game's release |
+| F2238-12 | S2238-8, **NGJ 2012, 2012-03-26**, 10:40–10:46: "the secret to creativity is knowing how to [steal] your sources" (quoting Kleon); the whole 611-line talk has 1 "secret" and 1 "puzzle", both in that creative-reuse sense | **Dated negative for the Purho line.** No secrecy statement in his Crayon-era design talk |
+| F2238-13 | S2238-9, 2010-07-17, all 94 lines: the title means an *unannounced game*, and the body is a five-minute live demo of a small shoot-'em-up prototype; no secrecy statement, no puzzle | **Dated negative**; the word "Secret Game" in a 2010 title carries no design content |
+| F2238-14 | S2238-10, Noita Summit April 2021, the four intervals S2207-7 left unread: 0 secrecy words in 14:30–20:15, 23:20–26:40 and 33:00–44:50 (470 lines); the only "secret" in the gap is 14:55 "here's a secret, I don't think I've ever eaten [it]", a joke about food | **Closes a reading gap without adding a statement.** F2207-2's hint policy ("lore hook … slightly mean but not overly mean … I've tried to add some more breadcrumbing") remains the best maker hint policy in the register; the unread minutes add nothing to it |
+| F2238-15 | S2238-11, Roguelike Celebration channel, 311 videos: no Q&A recording and no day-long stream for 2021 (the longest video is 7,257 s); the only Noita body is the 30-minute talk `huMHQGr8PgM`, already swept | **Dated negative.** DEV_STATEMENTS' note that "the original complete Q&A was not located" stands: the organisers' own channel does not carry it, so no further reading can recover the Q&A context behind the eye-decorations clip |
+| F2238-16 | S2238-12, **Noita Summit "Vappu 2023", 14.5 hours** across two parts: no occurrence of Nolla, Arvi, Petri or a developer introduction; 8 and 6 uses of "eye", all about the in-game All-Seeing Eye, a polymorphed eye, the "eye room" at 312:55 and player speculation at 166:30 ("eye around which will reveal the secrets") | **Dated negative for maker speech.** The largest community summit archive contains no maker voice; its eye talk is player talk, which is community material and earns nothing here |
+| F2238-17 | S2238-13, archive indexes: **no** archived `egx.net` or `paxsite.com` URL contains "noita"; `fantasticarcade.com` has a single 2018–2019 capture and it is a 301 | **Dated negatives for the festival-session route.** A session page titled by session name rather than by game would not be caught by a URL filter, so this is evidence that no *game-named* session page survives, not that no Noita session existed |
+| F2238-18 | S2238-14, 2026-12-02: noita.wiki.gg serves a JavaScript challenge to a normal user agent and refuses its own API; the page text is not retrievable from this Mac | **Dated negative.** The community's own "Official Interviews and Videos" catalogue was used by step 2232 (F2232-27) and cannot be re-read here, so this step's completeness claim rests on the two channel enumerations (S2238-3, S2238-11) rather than on that list |
+
+Information items counted: **18**, of which **12 are new** (F2238-3…F2238-10, 15, 16, 17, 18) and six are
+verifications or negatives at line level that add no statement (F2238-1, -2, -11, -12, -13, -14 — the last
+four are dated negatives on previously unread *bodies*, which is what makes them worth a row, but they carry
+no maker wording the register lacked). Nothing in the count rests on a re-read of a page already summarised.
+
+## Contradictions with the register
+
+- **None.** [DEV_STATEMENTS](../DEV_STATEMENTS.md) states that the eyes' authorship, mechanism and expected
+  discovery time are unestablished; nothing here supplies any of the three, and one row (F2238-9) is
+  consistent with Teikari not being the author.
+- **One correction of scope**: the 2019-12-09 Aalto panel was described in the task as "the part 2232 did
+  not read". It was in fact swept whole by that step (F2232-57, 2,169 events to 7,251.83 s). This step's Aalto
+  reading is therefore a line-by-line verification with new word counts, not a first read; the note says so
+  rather than claiming the panel as new.
+- **One near-contradiction worth flagging**: Teikari's GAMELAB hint-route story (F2238-7) and his 2021 hint
+  policy (F2207-2) both imply the makers *do* leave breadcrumbs for their secrets. Neither statement covers
+  the eyes — he says elsewhere the eyes and the Cauldron are not his — so the policy is evidence about the
+  team's style, not about this puzzle.
+
+## Ideas
+
+Unrun. Each predicts something about the published glyphs or about when the panels could have entered, and
+each names a rough cost. None was tested.
+
+| ID | Hypothesis | Prediction | Cost |
+| --- | --- | --- | --- |
+| I2238-1 | If the eyes follow Teikari's own hide-and-hint template (F2238-7), the reading route is *not* absent: some public, unindexed artefact names how to read or enable it, as the Steam page named the level-editor route. | A search of the makers' own public surfaces (store page text, patch notes, in-game strings) for an instruction-shaped string about the panels should find at most a handful of candidates, and a true one should reference a *procedure* rather than a key. If no such string exists in any shipped text, the template does not apply and the eyes are a different kind of secret. | 2 h, text only; the shipped-strings step needs the owner's data approval |
+| I2238-2 | The spoken record dates the eyes' *absence*, not their arrival: if no maker mention exists before 2019-09-13 and none after 2019-12-09 until the puzzle was public, the panels cannot have been a topic of pre-release talks. | A complete talk list 2019-01 to 2020-10 (S2238-3, S2238-11 and the museum/Summit channels) should contain zero additional bodies; any newly found talk in that window is a candidate to contradict the "added late" reading of the build evidence. | 1.5 h |
+| I2238-3 | The registered talk catalogue is incomplete after 2022: NGJ2025 (S2238-6) appears in no lane-1 note before this step. | Enumerating Nordic Game Jam, GAMELAB, Assembly, Aalto Games Now! and Roguelike Celebration channels for 2022–2026 should yield two or more unread maker appearances, and any Noita remark in them would be the first post-1.0 spoken body. | 2 h |
+| I2238-4 | "Difficulty from the rules that are not in the level" (F2238-8) predicts a **deferred-hint** design: help appears only after failure, not at the point of confusion. | If the panels use this pattern, a hint object or string should be gated on an attempt counter or a prior discovery, so a fresh save should expose no panel-adjacent help. A count of hint-gated strings per area in shipped text would separate "deferred" from "absent". | 2 h; shipped strings |
+| I2238-5 | "Slightly mean but not overly mean … I've tried to add some more breadcrumbing" (F2207-2) dates an *addition*, April 2021, and implies that any breadcrumbs for the eyes postdate that date. | Comparing hint strings between a 2020-10 build and a 2021-05+ build should show the added crumbs; if the eye panels gain nothing across that window, then either they are not "his" secrets — which he says — or the crumbs were never added for them. | 3 h; needs two builds |
+| I2238-6 | The makers' *announcement* style is open (F2238-5: "will be revealed closer to release"), so if a solution were intended to be confirmed by the makers, the confirmation would be a dated public announcement rather than a silent patch. | No maker announcement of an eye solution exists in the channel or press record; if a future one appears it should be dated and explicit, which gives a cheap check on any "the devs confirmed it" claim in the community threads. | 1 h, index only |
+
+## Found, not read
+
+- The Twitch VOD `twitch.tv/videos/480892288` named in S2238-4's description (the same 2019-09-13 stream; not
+  fetched, since the YouTube copy was read).
+- `media.assembly.org/vod/2012/Seminars/1363_Good_tool_-_Bad_master.mp4`, the high-quality copy of S2238-7
+  (not fetched; no audio work in this step).
+- The 2021 museum interview past 23:24 in Finnish — read to the end at [GATHER_2164](GATHER_2164.md) S2164-24,
+  so not a gap, listed here only because the index still shows it as one.
+- The audio-only podcast parts (2020) and the EDGE April 2018 print: dated negatives by the task's own rule;
+  no ASR and no paywall route was attempted.
+- The wiki.gg "Official Interviews and Videos" page (S2238-14, blocked).
+- Two GDC Vault items that require a purchase or login were not approached at all: no Noita or Swapper talk
+  page was opened beyond the free session record already held (F2232-6).
+
+## Plain summary
+
+1. I read the makers' spoken record — the 2019 Aalto panel, the 2018 Fantastic Arcade demo, the official
+   channel's descriptions, a two-hour pre-release developer stream, four design talks and two community
+   archives — and no talk anywhere names the eyes, a hidden alphabet, a cipher or a date by which a secret
+   should be found.
+2. The one sentence that comes closest is the December 2019 panel line about "one thing that I don't think
+   even has been discovered yet", which was already in the register and which names nothing: the next word is
+   chainsaws.
+3. What is new is a *method*: in 2019 Arvi Teikari described shipping an unfinished, unannounced level editor
+   whose only public instructions were hidden where you would have to "look around a bit" to find them, while
+   saying out loud that he should not be telling anyone — a hide-and-hint pattern rather than a refusal.
+4. Three smaller dated facts came with it: Purho on the September 2019 pre-release stream declining to show
+   area boundaries "just to keep some secrets"; Teikari in the same year saying puzzle difficulty can come
+   from the rules that are *not* in the level; and his 2025 remark that he does not count Noita among the
+   games he made.
+5. No readable text appeared and nothing was tested; the next step in this lane should be to check whether the
+   makers' own public surfaces contain an instruction-shaped hint, because that is what their own template
+   would predict and it can be looked for in text alone.

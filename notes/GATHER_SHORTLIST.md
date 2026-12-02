@@ -1,11 +1,41 @@
-# Gathering shortlist · December 1, 2026
+# Gathering shortlist · December 2, 2026
 
-Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2227 note (December 1, 2026), which was reading only: no page beyond 2218's fourteen was found and no display-case photograph of a donated page exists, so the order below is unchanged and nothing new qualifies as a glyph check.
+Twenty-three untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2227 note (December 1, 2026), which was reading only: no page beyond 2218's fourteen was found and no display-case photograph of a donated page exists, so the order below is unchanged and nothing new qualifies as a glyph check.
+
+## Addendum after step 2238 (December 2, 2026)
+
+**New in this refresh — step 2238 (lane 1, the makers' spoken record).** Six proposals from
+[GATHER_2238](gather/GATHER_2238.md#ideas); none is a glyph check, and one is a *structural* question the
+reading made possible rather than another page to open:
+
+- [I2238-1](gather/GATHER_2238.md#ideas) **Look for the instruction, not the key.** Teikari's own account of
+  how he hides a feature is an unannounced thing plus instructions findable by "looking around a bit" in a
+  public place. If the eyes were hidden the same way, some public text describes a *procedure* for reading
+  them. Searching the makers' own surfaces for an instruction-shaped sentence is text-only work. About 2
+  hours, and the strongest new item of the day because a hit would be a route and a clean miss bounds the
+  pattern.
+- [I2238-3](gather/GATHER_2238.md#ideas) **Enumerate 2022–2026 maker talks.** An unrelated Nordic Game Jam
+  2025 talk by Teikari appears in no lane-1 note; the same channels may hold other unread appearances, and any
+  Noita remark in them would be the first post-1.0 spoken body. About 2 hours.
+- [I2238-4](gather/GATHER_2238.md#ideas) **Deferred-hint accounting.** "Difficulty from the rules that are not
+  in the level" predicts help that appears only after failure; counting gated hint strings per area separates
+  deferred from absent. About 2 hours, shipped strings.
+- [I2238-2](gather/GATHER_2238.md#ideas) **Close the 2019–2020 talk window.** A complete talk list for
+  2019-01 to 2020-10 should contain zero further maker bodies. About 1.5 hours.
+- [I2238-5](gather/GATHER_2238.md#ideas) **Date the breadcrumbs.** Teikari's April 2021 "I've tried to add some
+  more breadcrumbing" implies any such crumbs postdate that month; needs two builds across the window. About
+  3 hours.
+- [I2238-6](gather/GATHER_2238.md#ideas) **Announcements are open, so a confirmation would be dated.** A cheap
+  index check against any community claim that "the devs confirmed it". About 1 hour.
+
+No item in this refresh displaces the ranked twenty, and none is a glyph check under 90 minutes.
+
 
 ## Addendum after step 2235 (December 1, 2026)
 
-**New in this refresh — step 2235 (lane 1, the makers' own channels).** Five proposals from
-[GATHER_2235](gather/GATHER_2235.md#ideas); none is a glyph check. The strongest is a *dating* test that the
+**New in this refresh — step 2235 (lane 1, the makers' own channels).** Five proposals came from
+[GATHER_2235](gather/GATHER_2235.md#ideas); step 2238 review kept two and struck the other three, so
+none of the survivors is a glyph check. The strongest is a *dating* test that the
 step's own reading made possible, because two makers in one 2019 thread tie modding to "the secrets" being out:
 
 - [I2235-1](gather/GATHER_2235.md#ideas) **Date the modding gate against the eye claims.** Both Purho and
@@ -16,13 +46,8 @@ step's own reading made possible, because two makers in one 2019 thread tie modd
 - [I2235-2](gather/GATHER_2235.md#ideas) **"Last layer" build test.** Teikari's 2014-10-24 tweet says the final
   content pass was "all the secrets". Check whether any dated public asset list changes after the systems the
   panels sit on. About 2 hours, public build records only.
-- [I2235-3](gather/GATHER_2235.md#ideas) **Spoiler calculus tally.** Harjola's 2010 rule (judge spoilers by
-  audience; withhold unproven design) predicts the 2019–2020 refusals track unshipped features. About 2 hours.
-- [I2235-7](gather/GATHER_2235.md#ideas) **Founding baseline against the AMA.** The 2017 studio release uses
-  "secret" only for side projects; the 2019 AMA is the first place it means the shipped game. Listing every
-  content-secrecy word between the two dates would fix *when* the vocabulary shifted. About 1 hour, text only.
-- [I2235-6](gather/GATHER_2235.md#ideas) **Split the voice.** `@facepalmgames` is Harjola's own account but
-  mixes I and we; re-screening the 42 saved bodies on the first-person subset alone takes half an hour.
+*(Struck at step 2238 review: I2235-3, -4, -5, -6 and -7 are withdrawn — the question each asks is
+either already answered by 2235's own reading or not about the eyes.)*
 
 Nothing in this refresh displaces the ranked twenty, and no item is a glyph check under 90 minutes. The second
 sitting added two dated negatives rather than new ideas: Harjola's personal domains have zero archive captures,
