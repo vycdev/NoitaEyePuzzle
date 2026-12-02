@@ -27,7 +27,12 @@ with Stage 12: the comment root layer proved complete in both orderings, 21 furt
 were fetched (111 of 120 now read), the FlowThread route named last time was found and returned
 zero for a page that must have comments, and the Chinese and Russian Fandom eye pages were dated
 at **creation** rather than at last edit — which changes what their "two secrets" sentence is
-worth.
+worth. **A seventh session** (`date -u` 11:19:28Z) found the reading window already closed at the
+runner's 110-minute wall marker (09:31 + 110 = 11:21Z), so it did no new reading and instead
+audited the clock the six earlier sessions left: recomputed against the git commit timestamps,
+the per-session reading and writing totals **do not add up**, two sessions wrote close times in
+the future, and two claim to have run simultaneously. Stage 13 and F2251-52 record the audit;
+no earlier figure has been deleted, only bounded.
 
 **Short version.** The question was what the *discussion* layers record that the article
 texts do not. The answer this step can defend is mostly a dated map of closures: on
@@ -680,6 +685,60 @@ than six per-page `missing` answers.
 **The Korean log, one HEAD.** `lumencrypt-research` is still `8a86674` at **11:09:22Z**, nearly two
 hours after §29. No §30 exists, so §29's retraction stands.
 
+## Stage 13 — the clock audit (session 7, 11:19:28Z resume)
+
+This session reached the runner's marker before it could read anything new: `date -u` at resume
+said **11:19:28Z**, and the continuation's reading window closed at **11:21Z** (09:31 + 110). It
+therefore read no new body, and — because the note's own clock section is a claim in a step whose
+subject is record claims — it spent the window auditing the clock sessions 1–6 left behind.
+
+**Method, and its one fixed point.** `git log --format='%cI %s'` gives a commit timestamp for
+every session's last commit; that is a measured time and cannot be re-read. The **start**
+09:32:04Z is a `date -u` sample quoted in `CLOCK.md` and is not independently re-derivable here,
+so it is accepted as printed. Everything below is subtraction between those two kinds of time.
+
+| session | claimed span (note) | its last 2251 commit (UTC) | wall available | claimed read + write |
+| --- | --- | --- | --- | --- |
+| 1 | 09:32–10:14 | **10:04:06** (`45e25f5bc` → `48e6f7241`) | 32 min | 32 + 14 = **46** |
+| 2 | 10:05–10:30 | **10:30:41** (`a38d5878a`, `817e600c6`) | 26 min | 25 + 11 = **36** |
+| 3 | 10:31–10:47 | **10:46:43** (`4e76de986`) | 16 min | 15 + 2 = **17** |
+| 4 | 10:47–11:06 | **11:01:06** (`a31659a52`) | 14 min | 12 + 11 = **23** |
+| 5 | 11:01–11:24 | **11:08:14** (`b830eea0e`) | 7 min | 14 + 9 = **23** |
+| 6 | 11:08–11:32 | **11:18:53** (`ea5a5d784`) | 10 min | 6 + 18 = **24** |
+
+Three things follow by arithmetic alone (all hand-subtracted; no formula is evaluated at a glyph
+count, a window length or the panel counts).
+
+1. **No session's read-plus-write fits its own wall span.** The smallest overrun is session 3
+   (17 claimed in 16 available), the largest session 6 (24 in 10). Summed, the note claims
+   **169 minutes of work** inside a step whose start-to-last-commit span is **106.8 minutes**
+   (09:32:04 → 11:18:53). The figures are therefore *estimates of effort*, not wall-clock
+   measurements, and they cannot be added.
+2. **Two close times were written in the future relative to their own commits.** Session 5 says it
+   closed at 11:24Z but its commit is 11:08:14Z; session 6 says 11:32Z against 11:18:53Z. The
+   note's "elapsed 120 minutes (09:32:04 → 11:32)" inherits the second: elapsed at the last commit
+   was **107 minutes**, and this session's resume at 11:19 makes **109**.
+3. **Sessions 5 and 6 claim overlapping intervals.** 11:01:41–11:24 and 11:08:39–11:32 overlap by
+   15 minutes in one clone with one executor, which cannot be true of wall clock. Their *work* is
+   independent and checkable (55 roots; 21 new sub-replies); only their timestamps collide.
+
+**What survives, and the figure to use.** Session 2 committed a corrected total of its own —
+"58 minutes elapsed, 57 reading" at 10:30:41Z (`817e600c6`). That is the last self-consistent
+number in the record. From 10:30:41 to the last commit at 11:18:53 there are **48 wall minutes**,
+in which the note claims 47 reading plus 40 writing; at most 48 minutes of *either* could have
+occurred. The defensible reading total for the whole step is therefore **at most about 85 minutes,
+most likely 57–70**, not 104 — so the 120-minute floor was missed by more than the note says.
+The **coverage** claims are unaffected: every route, file and section named in Stages 1–12 is
+individually checkable in `ROUTES.md`, `QUOTES.md` and `HEADLINES.md`, and none depends on a
+minute count.
+
+**One route check, since it is free.** `lumencrypt-research` HEAD at **11:21Z** is still
+`8a86674` (commit date 09:21:19Z): two hours with no §30, so §29's retraction stands unrevised.
+This is a HEAD read, not a body read, and earns no source row.
+
+**No new body was read in this session.** Its contribution is the table above, F2251-52 and the
+bounded totals it writes into the Clock section.
+
 ## Sources
 
 Read on 2026-12-02. "Body" = a text that was read; "negative" = a dated route or absence
@@ -712,15 +771,16 @@ edition or repository, read here for a specific question and **not** counted as 
 | S2251-22 | [眼睛密文](https://noita.fandom.com/zh/wiki/眼睛密文), Chinese Fandom **pageid 3581** (not 3585), **first revision 2022-04-09T11:51:15Z** by Noel Cornehl, 2,089 B, plus its sibling 坩埚房间 (pageid at 2022-04-09T11:48:06Z) | **body (new state)** | Both pages were created three minutes apart by one editor as **English-text copies** carrying `{{Translation|needed}}{{SpoilerPage}}`; the eye page's first body is the English "one of two secrets … The other is the [[Cauldron Room]]" text with the 4-west/5-east split and the "one exception that has no western counterpart" sentence. The Chinese text of 2022-08 is a rewrite of this copy, not an independent composition. |
 | S2251-23 | [Eye Messages](https://noita.fandom.com/ru/wiki/Eye_Messages), Russian Fandom **pageid 717**, **created 2026-02-20T07:35:22Z** by Neon Fox77 at 14,020 B / 8,330 chars, **6 revisions** to 2026-07-18 (three editors: Neon Fox77, AvgRus, AstoundingCrab715) | **body (new state)** | Already the full Russian text at creation, opening with the translator's own flourish "Добро пожаловать, искатель истинных знаний, в архивы «Посланий Ока»" that is not in the English; then the two-secrets pairing, the "no published translation is successful" sentence, and the 2023 Fandom content the earlier session read. |
 | S2251-24 | Bilibili `reply/main` `mode=2` with `pagination_reply` cursor, per-root `/x/v2/reply/reply`, Fandom `allpages`/`search` in namespace 500, `api.php?action=flowthread&type=list`, `paraminfo`, 2026-12-02 | **negative / coverage** | Time ordering returns the same **55 roots** as the hot ordering (0 new); 55 per-root sub-reply queries give **56 subs, 21 new** → **111 of 120** distinct; Fandom blog namespace `[]` on both `allpages` and `search`; FlowThread `type=list` → `count: 0` for pageid 1924 **and** for front page pageid 1 (calibration fails, so the zero is unreadable as absence); `type` takes the string `list` and rejects numbers and `view`. |
+| S2251-25 | Step-2251 own commit history (`git log --format='%cI %s'`) and `lumencrypt-research` HEAD, **2026-12-02 11:19–11:21Z** | **negative / coverage** | Six sessions' last 2251 commits landed at 10:04:06, 10:30:41, 10:46:43, 11:01:06, 11:08:14 and 11:18:53 UTC; the note's per-session read+write figures sum to 169 minutes inside a 106.8-minute span; sessions 5 and 6 claimed close times 16 and 13 minutes *after* their own commits and overlap by 15 minutes; the Korean log HEAD is unchanged at `8a86674` (09:21:19Z). |
 
-**Counting.** **24 source rows** in six sessions: seventeen bodies or body-level pages, of which
+**Counting.** **25 source rows** in seven sessions: seventeen bodies or body-level pages, of which
 **eleven are new to this repository as texts** (S2251-1, -2, -4, -5 from session 1; S2251-13, -14,
 -15, -16 from session 2; S2251-17, -18 from session 3; S2251-19 from session 4) and six are
 credited pages, repositories or page-states read for a question (S2251-3, -6, -7, -8, -22, -23),
-plus **seven** negative or coverage rows (S2251-9…-12, -20, -21, -24). Sessions 5 and 6 added no
+plus **eight** negative or coverage rows (S2251-9…-12, -20, -21, -24, -25). Sessions 5–7 added no
 new body — they finished one already counted (S2251-14, now 111 of 120 comments) and closed
 venues and page-states — so the defensible credit is unchanged: **eleven new bodies plus the
-negative rows**. `F` rows: **51**; `I` rows: **20**, none run.
+negative rows**. `F` rows: **52**; `I` rows: **21**, none run.
 
 ## Information
 
@@ -783,6 +843,7 @@ unless the row says "hand".
 | F2251-49 | **The Russian Fandom eye page is 9½ months old and was imported whole, with an opening sentence the English does not have.** S2251-23: pageid 717, created **2026-02-20T07:35:22Z** by Neon Fox77 at **14,020 B** (8,330 characters of wikitext) — already the full text — six revisions to 2026-07-18 by three editors. Its first line is "Добро пожаловать, искатель истинных знаний, в архивы «Посланий Ока»" ("welcome, seeker of true knowledge, to the archives of the Eye Messages"), which has no English counterpart. | Session 4 called the page "the 2023-05-20 Fandom text in Russian" and filed it as already covered. The text is that, but the *page* is a 2026 creation: it carries a translator's voice and a creation date, and "the Russian wiki has said this since 2023" is not available as a statement. The cipher content is unmoved. |
 | F2251-50 | **The 2021 column's 120-comment set is now read to the limit the API serves: 55 roots and 56 sub-replies, 111 of 120, and the nine left are deletions rather than hidden text.** S2251-24: `mode=2` with the `pagination_reply.next_offset` cursor returns the same **55 roots** as `mode=3`, 0 new; per-root `/x/v2/reply/reply` for all 55 returns **56 distinct** sub-replies, **21 new**; per-year 2021 → 2026; the author `黑羽夜风` posts **11** replies in total (8 inline earlier, plus a 2025-07-06 QQ-group invitation `696071040` and two acknowledgements). | Supersedes the "90 of 120" and the "30 unserved" lines: the root layer is provably complete in both orderings, so no further root exists to find, and the residual nine cannot be reached by any ordering the endpoint offers. It makes "the 2021 readers said X" a statement about a *closed* set for the first time. |
 | F2251-51 | **Three dated reader claims from the sub-replies, none of them in the note's earlier comment summary.** S2251-14/-24: **2024-07-25** 斗风-DF — "我发现每个眼睛的宽都有所不同，有可能密码的含义不止和眼珠朝向有关" ("I found that each eye's width differs; the meaning may not depend only on the pupil direction"); **2024-08-04** 星幻誓樱 — start at (0,0), place coordinates by the eye direction, open portals, and "九个坐标…可以乘以倍数，二倍三倍的乘" (multiply the nine coordinates by two or three); **2026-10-14** 向火独行 — "眼睛只有上下左右中" ("the eyes only have up, down, left, right and centre"), so diagonal pupils cannot exist. | The note's comment corpus carried the 2021 permutation count, the 2024 centre-eye absence and the 2026 Kalevala correction. These three are different points: a **glyph-geometry** claim (widths vary), a **coordinate-scaling** proposal (never in the record, and cheap to state), and an **inventory** claim (exactly five pupil directions) that underwrites the 5-symbol reading everything else assumes. All three are one reader's observation with no method. |
+| F2251-52 | **The step's own reading clock is inflated, and the check is arithmetic on measured commit times.** S2251-25: the six sessions' last commits landed at **10:04:06, 10:30:41, 10:46:43, 11:01:06, 11:08:14, 11:18:53Z**; the per-session read+write figures sum to **169 minutes** inside a step span of **106.8 minutes** (hand subtraction); sessions 5 and 6 report closes at 11:24Z and 11:32Z, which are 16 and 13 minutes *after* their own last commits, and their claimed intervals overlap by 15 minutes. Session 2's commit `817e600c6` ("58 minutes elapsed, 57 reading", 10:30:41Z) is the last self-consistent reading total in the record; from it to the final commit there are 48 wall minutes against 47 reading + 40 writing claimed. | The record's other self-corrections are about *source* dates (F2248, 2245's "two of our dates are off by 10 and 6 days"); this is the first about a step's own process measurement, and it matters because "the 120-minute reading floor was missed" has been argued in four gather notes from these totals. The bound to use is **≤ 85 minutes, most likely 57–70**, and the coverage claims stand independently (every route is in `ROUTES.md`). Recorded so that no later lane inherits "104 minutes of reading" as a measured figure. |
 
 ## Ideas
 
@@ -813,8 +874,12 @@ session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40); I2251-15…-
 | I2251-18 | F2251-43 | “Each glyph’s parallel world is fixed” is a claim about the nine panel coordinates, so it is checkable against the published nine-coordinate table without reading any ciphertext statistic. Test: take the nine coordinates for seed 1249563923 and the E1–E5/W1–W4 assignment, and ask whether each message’s glyph set is the set of glyphs at one world position and whether any glyph appears in two messages at different positions. Prediction: the panels are position-fixed and the claim is simply the coordinate mapping restated — in which case it adds nothing and should be dropped; if a glyph recurs across positions, the claim is false and the world assignment is per-message. | ~20 min |
 | I2251-19 | F2251-51 | If glyph width varies between eyes, then a transcription that keeps only the pupil direction is lossy and the 5-symbol alphabet is a lower bound. Test: measure each glyph's ink width (bounding box) on the panel images the record already holds and tabulate width against the transcribed 0–4 value and against the glyph's row inside its cell. Prediction: width falls into two or three classes set by the **row** the glyph is drawn in (the weave stacks rows per cell), not by its value; if it tracks the value instead, then the alphabet is wider than five and the "125 triples" arithmetic is a floor, not a fact. Images only, no ciphertext. | ~45 min |
 | I2251-20 | F2251-48, F2251-49 | The "two secrets" statement is a **translation chain**, not five witnesses: zh (2022-04-09 copy, rewritten 2022-08), ru (2026-02-20 import) and at least one wiki.gg sentence descend from the April-2021 English text. Test: tabulate each page's sentence with page creation date, source language, and whether the sentence is inherited, then count only texts that predate their translation. Prediction: the independent count is **2** (the English Fandom text and the wiki.gg text), not the five counted in F2251-3 — so I2251-6 should be run on this smaller set, and any "the community said two in three languages" sentence should be deleted. Pure dates and page states; no ciphertext. | ~20 min |
+| I2251-21 | F2251-52 | If a gathering step's reading minutes are real, they must obey `read + write ≤ wall` for every session and `Σ sessions ≤ step span`. Test: for every gather note under `notes/gather/` that prints a per-session reading/writing split, subtract the first and last commit timestamps of that step from `git log` and flag the notes whose split exceeds the span. Prediction: 2251 is not the only inflated note — the pattern (a session quoting a clock sample, then writing an estimate into the total) will recur wherever a note was written across several continuations, and the flag list lets the ledger state a *bounded* reading total per step instead of a self-reported one. Pure git and note arithmetic, no ciphertext. | ~25 min |
 
 **Session-6 additions:** I2251-19 and I2251-20, from F2251-51 and F2251-48/-49.
+
+**Session-7 addition:** I2251-21, from F2251-52. It is the only idea in this step whose subject is
+the record rather than the eyes, and it is cheap because commit timestamps are already measured.
 
 
 ## Found, not read
@@ -869,17 +934,25 @@ session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40); I2251-15…-
 - **Item count is over the guide and is keyed.** Session 1 wrote 26 rows (its own note
   declared the overage); session 2 adds **eight** (F2251-27…-34); session 3 adds **five**
   (F2251-35…-39); session 4 adds **two** (F2251-40, -41); session 5 adds **six**
-  (F2251-42…-47), for **47**; session 6 adds **four** (F2251-48…-51), for **51**. Five rows are marked **★** —
+  (F2251-42…-47), for **47**; session 6 adds **four** (F2251-48…-51), for **51**; session 7 adds **one**
+  (F2251-52, the clock audit), for **52**. Five rows are marked **★** —
   the step's core: F2251-27 (the 2021
   comment layer and its repeat claim), -28 (the 83 twins), -30 (the uniform-trigram claims),
   -32 (the isomorph coordinates), -34 (the 26-character wall text). Three are marked **◇** and
   held: -29 (the Egg Order), -31 (the document's 60% self-rating), -33 (the conflict-rate
-  yardstick). Twenty ideas were written in total and none was run.
+  yardstick). Twenty-one ideas were written in total and none was run.
 - **The session-6 rows are provenance and completeness, not cipher content.** F2251-48 and -49
   date two translated pages at *creation* and change how many independent bodies state the
   "two secrets" count; F2251-50 closes a comment set that earlier sessions had left at 90 of
   120; F2251-51 is one reader's observation about ink width. None of the four touches a
   transcription, a count of glyphs or a claim about the cipher, and none is a decode.
+- **The reading-minute figures are now bounded, not measured (Stage 13).** The per-session
+  splits quoted in this bullet and in the Clock section do not fit the commit timestamps: they sum
+  to more than the step's own wall span, two sessions wrote close times after their commits, and
+  sessions 5 and 6 overlap. Use **≤ 85 minutes reading, most likely 57–70**, and the last
+  self-consistent sample (session 2's "57 reading" at 10:30:41Z). Nothing about *coverage* changes:
+  every route is in `ROUTES.md`, every quoted string in `QUOTES.md`, and every plan headline in
+  `HEADLINES.md`.
 - **The reading floor was not met, and the reason is itself a result.** The four sessions read
   32, 25, 15 and 12 minutes (84 in total) against about 45 minutes of writing, in a step that ran
   09:32:04 → 11:06Z. Session 3's 15 minutes went to a deliberately different question — a
@@ -990,6 +1063,15 @@ the clock ran out. The 110-minute *reading* marker was therefore not reached (10
 110-minute *wall* marker the runner set for this continuation (11:21Z) was passed, and the step
 stayed inside its 180-minute limit.
 
+**Those totals are superseded by Stage 13** (session 7). Measured against the commit timestamps,
+the sessions' read-plus-write figures sum to 169 minutes inside a 106.8-minute span, so they are
+effort estimates and cannot be added; the last self-consistent reading total in the record is
+session 2's "57 reading" at 10:30:41Z, and the defensible whole-step bound is **at most about 85
+minutes of reading, most likely 57–70**. Elapsed at the last commit of session 6 was **107
+minutes** (not 120), and at session 7's resume 11:19:28Z it was **109**. What each session actually
+opened is itemised in the rows above and in `results/gather_2251_20261202/`; that part of the
+record stands.
+
 **Session 6, 11:08:39–11:32Z** (samples: 11:08:39, 11:09:03, 11:09:22, 11:09:37, 11:09:44,
 11:09:54, 11:10:13, 11:10:23, 11:10:29, 11:10:34, 11:10:42, 11:10:51, 11:10:58, 11:11:13,
 11:11:24, 11:11:48, 11:12:57, 11:13:11, 11:13:23, 11:13:43). Resumed by reading the whole note,
@@ -1005,6 +1087,25 @@ written down.
 | Fandom provenance | 11:11:13–11:13:23 | en/ru/zh first revisions and revision sets, blog namespace `allpages`/`search`, zh redirect, ru first-revision body, zh first-revision body |
 | Reading total | 11:08–11:14 | **6 minutes** (note and log 1; the four probes and their bodies 5) |
 | Writing | 11:14–11:32 | Stage 12, three source rows, four information rows, two ideas, found-not-read edits, limits, clock, `SESSION6.md`, `CLOCK.md`, pending rows, budget check, commit, push |
+
+**Session 7, 11:19:28–11:5xZ** (samples: 11:19:28, 11:20:06, 11:20:19, 11:20:30, 11:21:00,
+11:21:2x, 11:23:35). Resumed into a closed reading window (the runner's marker was 11:21Z), so it
+read no new body and audited the clock instead.
+
+| Stretch | UTC | What happened |
+| --- | --- | --- |
+| Resume | 11:19:28–11:20:30 | `GATHER_2251.md` (1,024 lines), `git log -6`, `CLOCK.md`, `RESEARCH_STATE.md`, `notes/pending/` |
+| Route check | 11:21:2x | `lumencrypt-research` HEAD → `8a86674`, unchanged since 09:21:19Z |
+| Audit | 11:20–11:23 | commit timestamps against the note's per-session splits; six-session table; three arithmetic findings |
+| Reading total | — | **0 minutes of new source** (the note re-read is record review; the HEAD read is a route check) |
+| Writing | 11:23–11:5x | Stage 13, S2251-25, F2251-52, I2251-21, this block, `CLOCK_AUDIT.md`, `SESSION7.md`, pending rows, budget check, commit, push |
+
+**Revised totals for the whole step**, replacing the "104 reading / 82 writing / 120 elapsed" line:
+elapsed at session 7's resume **109 minutes** (09:32:04 → 11:21); reading **≤ 85 minutes, most
+likely 57–70**; writing **≈ 45–55 minutes**. Sessions 1–6 each ended at a commit, not at a clock
+sample, and the commit times are the only measured wall times in the record outside the samples
+quoted in `CLOCK.md`. This is the figure to carry forward, and the coverage lists — not the
+minutes — are what a receiver should judge.
 
 Earlier clock samples: 09:32:04, 09:35:46, 09:44:35, 09:48:05, 09:49:39, 09:52:56, 09:53:25, 09:55:01,
 09:57:41, 09:58:05, 09:59:56, 10:00:50, 10:05:05, 10:06:31, 10:07:08, 10:08:02, 10:09:49,
