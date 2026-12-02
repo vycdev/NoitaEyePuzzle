@@ -6,7 +6,7 @@ Refreshed by lane 1 after folding steps 2257 (fifteen accepted rows) and 2258 (t
 review (thirteen). Nothing was run; **every entry below is unrun** and none is a plan. The order is a subjective ranking by
 how cheaply a row could change a conclusion, not by how likely a solution is. Two new rows enter from the fold: the
 positional-exclusion test (I2258-1) and the offset-common-factor test (I2257-10). The step-2262 reading added no experiment
-that displaces any of them; its eight ideas (three from the first sitting, three from the continuation, two from the third
+that displaces any of them; its nine ideas (three from the first sitting, three from the continuation, three from the third
 sitting) are reading comparisons and stay below the twenty, unrun.
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the 4/4 gate
@@ -42,7 +42,7 @@ sitting) are reading comparisons and stay below the twenty, unrun.
     shape-only).
 
 Below the twenty and still unrun: I2257-1, -2, -5, -6, -7, -9, -11, -12, -13, -14, -15, -16, -17, -18; I2258-2; I2259-1
-to -4, -6, -8, -10, -11, -13, -15, -16, -18, -19 (thirteen after the review); I2262-1 to -8; I2256-5, -6, -7, -8;
+to -4, -6, -8, -10, -11, -13, -15, -16, -18, -19 (thirteen after the review); I2262-1 to -9; I2256-5, -6, -7, -8;
 I2255-4, -10, -14, -15, -16, -17, -18, -21, -22; and the 2254 corpus rows T2254-1 to T2254-20, which are coverage and
 provenance checks rather than experiments against the panels.
 

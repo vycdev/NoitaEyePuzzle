@@ -15,13 +15,13 @@ any of it reuse or explain the eye glyphs, a key, or a puzzle device the record 
 Clock: start **2026-12-02 17:19:55 UTC**, hard stop **20:19:55 UTC**, with a 120-minute reading floor and a 180-minute
 stop; the continuation instruction set a reading mark at **19:09 UTC** (110 minutes after the start). Clock samples, the
 reading/writing split and the shortfall against the floors are in
-[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md): the step measured **about 67 minutes of reading**
-(29 in the first sitting, 17:20–17:44 and 17:53–17:58; about 21 in the continuation, 17:56–18:17; and about 17 in the
-third sitting, 18:21–18:38, by `date -u`) and **about 45 minutes of writing and checks**. The continuation's 110-minute
-mark was therefore **missed by about 31 minutes**, and the 120-minute floor by about 53. The shortfall is stated rather
+[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md): the step measured **about 82 minutes of reading**
+(29 in the first sitting, 17:20–17:44 and 17:53–17:58; about 21 in the continuation, 17:56–18:17; and about 32 in the
+third sitting, 18:21–18:53, by `date -u`) and **about 45 minutes of writing and checks**. The continuation's 110-minute
+mark was therefore **missed by about 16 minutes**, and the 120-minute reading total by about 38. The shortfall is stated rather
 than padded; the reason is given in the receipt, and the routes that would have extended it are the duplicate bodies,
 refusals and technical ledger sections named below and in `ROUTES.md`. The third sitting's clock is the measured one: the
-named corner was exhausted by 18:38, and the remaining pages were credited re-reads (Books, Eye Messages, Game Lore), not
+named corner was exhausted for new points by 18:53, and the remaining pages were credited re-reads (Books, Eye Messages, Game Lore), not
 new bodies. Readings were taken one or two requests at a time with a generic client name and pauses; refusals are dated
 in [`ROUTES.md`](../../results/gather_2262_20261202/ROUTES.md).
 
@@ -87,9 +87,10 @@ catalogued, is short English labels with visible misspellings ("SEEKTHEEND", "RE
 **6. The third sitting closes the maker channels and adds two artefacts.** The maker's Bluesky account carries **498
 posts from 2024-09-10 to 2026-11-26**, the whole feed read, and none names the eyes, the runes, a key or a cipher — so the
 Mastodon cutoff of 2026-09-19 is one channel's end, not the maker's. Official art adds the rune alphabet as
-**architecture**: a band and hanging tablet at the Holy Mountain altar, a long band on the summit gate, and no panels. The
-soundtrack DLC's Japanese, Chinese and Russian pages are the same partly untranslated boilerplate and name neither the
-eyes nor any writing. The font bundle, the ESA3 joke, the 2025–2026 paper-puzzle posts, the Kloonigames posts and the
+**architecture**: a band and hanging tablet at the Holy Mountain altar, a long band on the summit gate, and no panels. In
+the 2021 Baba pack the only eye is an **object**: `EYE IS STILL`, `EYE IS DEFEAT`, a hazard tile to avoid in the Advanced
+Linguistics levels — a rule-word, not a glyph. The soundtrack DLC's Japanese, Chinese and Russian pages are the same partly
+untranslated boilerplate and name neither the eyes nor any writing. The font bundle, the ESA3 joke, the 2025–2026 paper-puzzle posts, the Kloonigames posts and the
 Museum level pages were **screened and found already credited** at 2161 and 2259; they re-confirm that practice but earn
 nothing new here.
 
@@ -350,6 +351,7 @@ asset, save, audio or font file downloaded; no shape measured; nothing fitted, c
 | S2262-58 ✕ | `https://s3.amazonaws.com/noitagame/screenshots/screenshot_00N.jpg` | **Refused 2026-12-02 18:24 UTC**: `NoSuchBucket` (319-byte XML); the same images were then read from the site's own `noitagame.com/screenshots/` path. Dated route note, not a content source. |
 | S2262-59 ○ | [Noita Wiki, "Mountain Altar"](https://noita.wiki.gg/wiki/Mountain_Altar), read through the [2026-11-04 capture](http://web.archive.org/web/20261104180907/https://noita.wiki.gg/wiki/Mountain_Altar) | The opening and the inscription block. **Screened, not counted**: the altar and its rune text are F2262-25's and S2208-54's territory; the page displays each word of "BRING THE TREASURE HERE" twice, which may be a table rendering and is not turned into a claim. |
 | S2262-60 ○ | [Noita Wiki, "Books"](https://noita.wiki.gg/wiki/Books), read through the [2026-11-02 capture](http://web.archive.org/web/20261102032037/https://noita.wiki.gg/wiki/Books) | The introduction and the book table. **Screened, not counted**: the books and their English texts are already credited at 2213/2216; this pass confirms the page still presents them as English hints that "reveal" themselves, not as a cipher. |
+| S2262-61 ▲ | Baba Is You Wiki, New Adventures level pages: [Baba's Home](https://baba-is-you.fandom.com/wiki/Baba%27s_Home), [New Friends!](https://baba-is-you.fandom.com/wiki/New_Friends!), [Clear Vision](https://baba-is-you.fandom.com/wiki/Clear_Vision), [Boom!](https://baba-is-you.fandom.com/wiki/Boom!), [Seeing Double](https://baba-is-you.fandom.com/wiki/Seeing_Double), [Seeing Trouble](https://baba-is-you.fandom.com/wiki/Seeing_Trouble), [Advanced Linguistics 1](https://baba-is-you.fandom.com/wiki/Advanced_Linguistics_1), [Advanced Linguistics 2](https://baba-is-you.fandom.com/wiki/Advanced_Linguistics_2), [Advanced Linguistics 3](https://baba-is-you.fandom.com/wiki/Advanced_Linguistics_3), read through the wiki API 2026-12-02 | Each page whole: initial rules, signs, solutions. These are 2021-pack levels the 2259 sample did not include. |
 
 ### Information (continuation 3)
 
@@ -358,6 +360,7 @@ asset, save, audio or font file downloaded; no shape measured; nothing fitted, c
 | F2262-31 | S2262-50 | 498 posts, 2024-09-10 … 2026-11-26; "I've returned to a fun exercise … making up a new programming language and trying to do stuff in it" (2024-12-04); "The text engine I made for the game isn't UTF8-compatible" (2025-07-18) | The maker's **short-form channel continues past the Mastodon cutoff**: nothing about the eyes, the rune glyphs, a key or a cipher appears in the whole 498-post feed, which is dominated by stream notices and small releases. This corrects [F2262-17](GATHER_2262.md#information)'s scope: 2026-09-19 is the end of *Mastodon*, not of the maker's public posting. |
 | F2262-34 | S2262-54 | the Holy Mountain shop altar carries a band of angular rune letters and a hanging green tablet of the same marks; the summit gate carries a long green band of them; the five gameplay shots show no writing beyond UI numerals and item icons | Official **promotional art uses the rune alphabet as architecture** and never shows the eye panels: the eye appears in art only as a creature's glowing eyes or a title. Described in words; nothing measured. |
 | F2262-37 | S2262-57 | 未知の謎 / 神秘 / "секретов" for the same "secrets" sentence; Vol. 3 left in English in all three locales | The **soundtrack DLC's non-English pages are the same boilerplate**, partly untranslated, and name neither the eyes nor any writing. A negative row, as the task's rule requires. |
+| F2262-38 | S2262-61 | `EYE IS STILL`; `EYE IS DEFEAT`; "Welcome! These adventures showcase entirely new words and surprises. Have fun!" | The 2021 New Adventures pack uses an **EYE as an ordinary hazard tile** in Advanced Linguistics 1–3 ("making sure not to step on an {{Tile|EYE}}"), while its level-0 signs are plain English welcome text. The eye here is an object with a rule, not a glyph, a sign or a key — the post-2019 pack's only eye is a thing to avoid. |
 
 
 **Withdrawn in the duplicate screen (kept as corrections):** F2262-30 (Nolla's site negative) is already [S2207-14](GATHER_2207.md#sources); F2262-32 (paper puzzles) is already [S2259-31](GATHER_2259.md#sources) and F2259-20's practice; F2262-33 (font bundle and ESA3) is already [S2161-5](GATHER_2161.md#sources) and the S2161 ESA-parody line; F2262-35 (Kloonigames) is already [S2259-51](GATHER_2259.md#sources) and [S2259-20](GATHER_2259.md#sources); and F2262-36 (Museum signs) is already [S2259-12](GATHER_2259.md#sources)/F2259-10/-11. They are listed here so the sitting's scope is visible, but they earn nothing and the three counted items are F2262-31, -34 and -37.
@@ -368,6 +371,7 @@ asset, save, audio or font file downloaded; no shape measured; nothing fitted, c
 | --- | --- | --- | --- |
 | I2262-7 | If the panel marks were a maker script, the maker's post-2019 practice predicts an **image-sheet font or a rules document**, not a key table. | Predicts that no maker table mapping panel marks to letters exists, and that any maker publication of the marks would be a PNG sheet or a rule text; a released sheet containing the panels would refute the "class apart" reading. Reading only; no count at 83. | 45 min |
 | I2262-8 | The makers' post-2019 notation is **rule systems with named antecedents and community editors**, and their in-game writing is signage plus design commentary. | Predicts that a panel notation would arrive with a rule statement and a credited antecedent, as the paper puzzles and `SEEING` did; the record has neither, so a "notation" reading of the panels needs a rule text the makers never published. | 30 min, bookkeeping |
+| I2262-9 | The makers' post-2019 eye is a **hazard object with a rule**, not a writing system. | Predicts that if the panels were a maker notation, the same makers would somewhere use an eye as a sign, key or text-bearing object; the only post-2019 eye object is the Baba tile with `EYE IS STILL` / `EYE IS DEFEAT` and no text. A maker eye alphabet or eye-labelled key would refute it. | 30 min, reading only |
 
 ## Counts
 
@@ -382,11 +386,11 @@ F2259-24). **3 unrun ideas.** Nothing was measured, fitted, scored or counted on
 S2262-38's devlog titles are background), **3 refused routes** (S2262-44 boardgame capture, S2262-45 dead engine page,
 S2262-48 DNS/rate-limit) and **11 more counted items** (F2262-19 … -29).
 
-**Continuation 3: 3 more counted bodies** (S2262-50 Bluesky, S2262-54 official screenshots, S2262-57 soundtrack DLC
-locales), **8 screened or duplicate bodies** (S2262-49, -51, -52, -53, -55, -56, -59, -60) and **1 refused route**
-(S2262-58 dead S3 path), with **3 more counted items** (F2262-31, -34, -37; five other facts were withdrawn as duplicates,
-listed under the table). Step total: **34 counted source rows, 32 counted information items, 8 unrun ideas, 17
-screened/duplicate/background rows and 6 dated refusals**. The task's "about 25" item cap is exceeded by seven rows. The
+**Continuation 3: 4 more counted bodies** (S2262-50 Bluesky, S2262-54 official screenshots, S2262-57 soundtrack DLC
+locales, S2262-61 New Adventures level pages), **8 screened or duplicate bodies** (S2262-49, -51, -52, -53, -55, -56, -59, -60) and **1 refused route**
+(S2262-58 dead S3 path), with **4 more counted items** (F2262-31, -34, -37, -38; five other facts were withdrawn as duplicates,
+listed under the table). Step total: **35 counted source rows, 33 counted information items, 9 unrun ideas, 17
+screened/duplicate/background rows and 6 dated refusals**. The task's "about 25" item cap is exceeded by eight rows. The
 excess is named rather than hidden: the later-small-games row, the official-art rows, the maker-channel row and the
 notation rows are each a single sentence on a distinct post-2019 body, and none of them decides a number on the eyes.
 Trimming them would have meant claiming the Bluesky, art and DLC findings without their citations, which the task's "one
@@ -517,7 +521,8 @@ THE SKY", i.e. the eye as a word inside readable signage.
 
 The maker's Bluesky account runs from September 2024 to November 2026 with 498 posts, and no post names the eyes, the
 runes or a key, so the old Mastodon cutoff is only one channel ending. The official Noita screenshots show the rune
-alphabet as glowing bands on the Holy Mountain altar and the summit gate, and never the eye panels. The soundtrack's
+alphabet as glowing bands on the Holy Mountain altar and the summit gate, and never the eye panels, while the 2021 Baba
+pack's only eye is a hazard tile with the rules "EYE IS STILL" and "EYE IS DEFEAT". The soundtrack's
 Japanese, Chinese and Russian pages are the same partly untranslated boilerplate, so the later store layer adds no eye
 word either. The font pack, the joke sequel, the 2025–2026 paper puzzles, the Kloonigames posts and the Museum levels had
 all been read before at steps 2161 and 2259, and they only re-confirm that the makers' other writing is English text and
@@ -528,7 +533,7 @@ album covers remain the one maker cipher on commercial art.
 
 [`results/gather_2262_20261202/`](../../results/gather_2262_20261202/): `CHECKPOINTS.md` (all three sittings' clock
 samples, the reading and writing split, the shortfall), `ROUTES.md` (every refusal with its timestamp and route, including
-the Google Doc export route that worked and the dead S3 screenshot path), `QUOTES.tsv` (31 quotation rows, F2262-2 … -29, -31, -34 and -37, with
+the Google Doc export route that worked and the dead S3 screenshot path), `QUOTES.tsv` (32 quotation rows, F2262-2 … -29, -31, -34, -37 and -38, with
 links and read dates; F2262-1's merged two-source sentence has no single row, and the five withdrawn duplicates keep no
 row). The fetched pages, the official art images and the copy of the two public Google Docs are kept
 under the ignored `generated/gather_2262_20261202/` (about 20 MB) and are not committed; nothing there was deleted because

@@ -93,3 +93,20 @@ books, the Progress Document), a refusal, or a second section of a body already 
 now measured against a clock that was watched: the sitting did not stop early for lack of trying, it stopped when the
 routes ran out. What was kept: the 20 MB of fetched pages, the Bluesky feed JSON (for the 498-post claim) and the seven
 screenshots, all under the ignored `generated/` directory; nothing exceeded the 1 GiB scratch rule, so nothing was deleted.
+
+### Correction after the final reads (18:52–18:53 UTC)
+
+The block above was written when the duplicate screen had, for a moment, treated the New Adventures level pages as covered.
+They were not: 2259 sampled 26 Baba level pages but not these. The last reads were **18:52–18:53 UTC** (the Advanced
+Linguistics 1–3, New Friends!, Clear Vision, Boom!, Seeing Double, Seeing Trouble and Baba's Home pages, through the wiki
+API). Two things follow:
+
+- **Reading in the third sitting: about 32 minutes** (18:21–18:53), not 17. Step reading total: **about 82 minutes**
+  (29 + 21 + 32). The continuation's 110-minute mark (19:09) was **missed by about 16 minutes**; the 120-minute reading
+  total by about 38.
+- **One more counted body and one more item** (S2262-61, F2262-38): the 2021 pack's EYE hazard tile, plus its English
+  level-0 signs. The earlier block's 18:38 numbers are left in place as the then-current reading and are superseded by
+  this correction, not deleted.
+
+Writing and checks continued from 18:53 to the commit. The shortfall is again a measured one: after 18:53 every remaining
+route was a credited re-read (the Noita glyph keys, the Books page, the album credits) or a refusal.

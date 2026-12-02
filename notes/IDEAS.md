@@ -18,8 +18,8 @@ rune programme.
 # Step 2262 — the makers after 2019: ESA 2, Baba's later packs, and Noita's official art and audio
 
 Reading only. Full note with links, quotations and the read scope: [GATHER_2262](gather/GATHER_2262.md); receipts in
-`results/gather_2262_20261202/`. **34 counted bodies, 17 screened, duplicate or background reads, 6 dated refusals; 32
-counted information items; 8 unrun ideas** (the seven extra items above the "about 25" cap are single sentences on
+`results/gather_2262_20261202/`. **35 counted bodies, 17 screened, duplicate or background reads, 6 dated refusals; 33
+counted information items; 9 unrun ideas** (the eight extra items above the "about 25" cap are single sentences on
 distinct later bodies, each with its own citation). No Eye input, no glyph count, no shape comparison, no fit, no test, no
 download of a game, audio, font or asset, no login and no contact.
 
@@ -49,10 +49,11 @@ the orchestrator's state says its 12 accepted rows go to the *next* lane-1 step)
 | T2262-11 | Does the maker's current short-form channel carry anything after the Mastodon cutoff? | **YES, but nothing on the eyes**: the Bluesky account runs 2024-09-10 … 2026-11-26 with 498 posts, none naming the eyes, the runes, a key or a cipher; the only writing-adjacent posts are an invented programming language and a non-UTF8 text engine. | 498 posts, 0 eye words |
 | T2262-12 | Is the makers' post-2019 notation a script or a rule system? | **A rule system, already credited**: 2259 read the paper puzzles and the Museum signs; this pass found five further 2025 posts of the same kind (rules image per type, credited antecedents, fan editors) and no cipher. | 5 further posts, 0 ciphers |
 | T2262-13 | Do the font shelf, the joke sequel or the official art add a glyph key? | **NO**: the font bundle and ESA3 were already read at 2161 and add no mapping; the official art shows rune letters as architecture; no panel marks, no key. | 2 re-reads, 7 images, 0 keys |
+| T2262-14 | Do any post-2019 maker works use an eye as writing? | **NO**: Baba's 2021 New Adventures uses EYE as a hazard tile (`EYE IS STILL`, `EYE IS DEFEAT`) in the Advanced Linguistics levels; its level-0 signs are plain English welcome text, and the pack's new words are SEEING, YOU2, BOOM and ordinary English. | 1 pack, 3 levels, 0 glyphs |
 
-## Ideas from step 2262 (eight, none run)
+## Ideas from step 2262 (nine, none run)
 
-All eight are in [GATHER_2262](gather/GATHER_2262.md) with predictions and costs. None was run; none names a glyph
+All nine are in [GATHER_2262](gather/GATHER_2262.md) with predictions and costs. None was run; none names a glyph
 value; none evaluates a number at 83, at 1,027, at the window lengths or at the panel counts.
 
 | ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
@@ -65,6 +66,7 @@ value; none evaluates a number at 83, at 1,027, at the window lengths or at the 
 | I2262-6 | Post-2019 the makers name eyes in titles and objects but never write them. | Predicts a future maker gloss for the panels would be a title or a one-line label rather than a key table; a shipped eye alphabet would refute it. | 1 h | unrun |
 | I2262-7 | If the panel marks were a maker script, the post-2019 practice predicts an image-sheet font or a rules document, not a key table. | Predicts no maker table mapping panel marks to letters, and that any maker publication of the marks would be a PNG sheet or a rule text; a released sheet containing the panels would refute the "class apart" reading. Reading only, no count at 83. | 45 min | unrun |
 | I2262-8 | The makers' post-2019 notation is rule systems with named antecedents and community editors, and their in-game writing is signage plus design commentary. | Predicts that a panel notation would arrive with a rule statement and a credited antecedent, as the paper puzzles and `SEEING` did; the record has neither, so a "notation" reading needs a rule text the makers never published. | 30 min | unrun |
+| I2262-9 | The makers' post-2019 eye is a hazard object with a rule, not a writing system. | Predicts that a maker eye notation would appear somewhere as a sign, key or text-bearing object; the only post-2019 eye object is the Baba tile with `EYE IS STILL` / `EYE IS DEFEAT` and no text. A maker eye alphabet would refute it. | 30 min | unrun |
 
 ## Folded from step 2257 (lane 2) — fifteen accepted rows, none run
 
