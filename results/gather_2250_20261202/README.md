@@ -101,7 +101,7 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 
 ## Measured time
 
-Start `2026-12-02T08:59:56Z`; closeout `2026-12-02T10:08:16Z`. Elapsed wall time from start to this closeout: **68 minutes**.
+Start `2026-12-02T08:59:56Z`; closeout `2026-12-02T10:09:47Z`. Elapsed wall time from start to this closeout: **69 minutes**.
 The checkpoints are listed in the note's Clock section. The assigned supply of new bodies for stages 1–4 was read
 out by about 09:30; the rest of the session was source completion (the phonology book read to its references)
 and verification, which still produced five attribution corrections and several figure/interpretation fixes.

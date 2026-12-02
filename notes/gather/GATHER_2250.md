@@ -15,7 +15,7 @@ sources print, each labelled.
 
 Start `2026-12-02T08:59:56Z`. Clock readings: 09:02:54 (Stage 1 done), 09:06:26 (first fetched texts), 09:11:32
 (structure reading under way), 09:20:17 (Stage 3 figures), 09:28:03 (Stage 4 checked, fold written), 09:38:09 (fold and
-note first committed), 09:52:01 (Parole word/clause/sentence figures added), 10:05:10 (closeout written). The stages
+note first committed), 09:52:01 (Parole word/clause/sentence figures added), 10:09:47 (closeout). The stages
 interleave because one body serves two of them — the word-length paper also supplies a length-entropy figure, and
 the orthographic-depth paper supplies both the syllable count and the entropy pair — so the stage times below are
 boundaries, not exclusive blocks.
