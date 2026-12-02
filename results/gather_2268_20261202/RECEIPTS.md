@@ -146,6 +146,7 @@ until about 22:36; note, receipts, ledger, checks and commit from 22:36.
 | Wayback capture of facebook.com/fromgrotto (2023) | 22:31 | login wall (Vietnamese login shell) |
 | reddit.com search JSON | 22:14 | 403 |
 | Tuonela interview URL guesses (2023 album) | 22:33 | Wayback 404 |
+| Rock Paper Shotgun, GamesIndustry.biz, Game Developer 2019 maker features | 22:30 | 200, 200, 200; 0 "soundtrack"/"album" occurrences (screened) |
 | Steam news query for 2019 | 22:23 | 200, no soundtrack post in the window |
 | DuckDuckGo HTML and Lite search | 21:55–22:00 | 200 for one query, 202 challenge afterwards; search pages not counted |
 | Bing search | 21:58 | 200 but the query was ignored; not counted |

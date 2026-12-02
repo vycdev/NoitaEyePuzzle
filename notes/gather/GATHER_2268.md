@@ -318,6 +318,9 @@ credits. Nothing anywhere says who chose the ring's text or drew the volume stro
 - The band's *Shigir* lyric page (S2268-36): the eye line is already quoted in F2268-5; no new point.
 - Steam's 100 latest news posts for Noita (through 2026) carry three soundtrack posts and no fourth release, so the
   trilogy's "final volume" wording still holds; a dated screen, not a counted body.
+- Three 2019 maker features (Rock Paper Shotgun, GamesIndustry.biz, Game Developer's "Road to the IGF") were fetched
+  and keyword-screened: **0 occurrences of "soundtrack" or "album"** in any of them, so the maker press of that year
+  never connects the band to the game in words; screened, not counted.
 
 
 ## Corrections to the record (kept beside the original, not overwritten)
