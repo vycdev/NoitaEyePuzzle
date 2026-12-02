@@ -1,9 +1,9 @@
 # Receipts — GATHER_2263 (shorthand and abbreviation inventories)
 
-Read-only gathering, 2026-12-02, in two sittings inside the same step: 18:11–18:41 UTC (first sitting) and
-18:39–19:22 UTC (second sitting, reading; the write-up followed). No test, script, score or fit was run; no Eye input file was opened.
-Fetched bodies are kept only under `generated/gather_2263/` (ignored) and are not committed; the file list
-below is enough to re-fetch.
+Read-only gathering, 2026-12-02, in three sittings inside the same step: 18:11–18:41 UTC (first sitting),
+18:39–19:22 UTC (second sitting, reading; the write-up followed) and 19:20–19:57 UTC (third sitting). No test,
+script, score or fit was run; no Eye input file was opened. Fetched bodies are kept only under
+`generated/gather_2263/` (ignored) and are not committed; the file list below is enough to re-fetch.
 
 ## First sitting (S2263-1 … S2263-16)
 
@@ -60,6 +60,33 @@ same minute. All HTTP 200 unless stated.
 Text extraction for the PDFs used `pypdf` from `~/eyeloop/venv` (no `pdftotext` on this machine);
 extracted text files sit beside the PDFs in the ignored folder.
 
+## Third sitting (S2263-40 … S2263-45)
+
+| body | URL | fetched (UTC) | HTTP | bytes | local file |
+|---|---|---|---|---|---|
+| S2263-40 Wright 1776, *Court-Hand Restored* | https://archive.org/download/courthandres_wrig_1776_00/courthandres_wrig_1776_00_djvu.txt | 19:20 | 200 | 104,882 | courthand1776.txt |
+| S2263-41 Kenyon 1899, *The Palaeography of Greek Papyri* | https://archive.org/download/cu31924024493649/cu31924024493649_djvu.txt | 19:38 | 200 | 346,172 | kenyon1899.txt |
+| S2263-42 Gregg, *The Teaching of Shorthand* | https://archive.org/download/teachingofshorth00johnrich/teachingofshorth00johnrich_djvu.txt | 19:27 | 200 | 110,562 | gregg_teaching.txt |
+| S2263-43 "Shorthand", *Encyclopædia Britannica* 11th ed. | https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Shorthand | 19:33 | 200 | 166,838 | eb1911_shorthand.html, eb1911_shorthand.txt |
+| S2263-44 Weimer 2025, Gregg HTR preprint (EngrXiv) | https://engrxiv.org/preprint/download/4661/11092/6656 (DOI 10.31224/4661) | 19:22 | 200 | 729,363 | gregg_dl.pdf, gregg_dl.txt |
+| S2263-45 Heil & Nauwerck 2024, "Handwritten stenography recognition and the LION dataset" | https://arxiv.org/pdf/2308.07799 | 19:26 | 200 | 3,971,964 | lion2024.pdf, lion2024.txt |
+
+S2263-43 was fetched as HTML from Wikisource and converted locally with a short Python regex pass (script
+kept in the shell history only; the conversion is not part of any experiment). S2263-44's journal page had no
+direct PDF link in the HTML; the galley download URL was read from the page's own "Download PDF" anchor.
+
+### Third-sitting refusals and blocks (dated 2026-12-02)
+
+| what | why |
+|---|---|
+| Springer PDF for S2263-45 (`link.springer.com/content/pdf/10.1007/s10032-024-00479-6.pdf`) | HTTP 200 with 3,038 bytes of HTML (bot/consent page), not a PDF; the arXiv version was read instead |
+| OpenAlex API | HTTP 429 (shared daily budget) on the first attempt; one later call succeeded and supplied the arXiv location |
+| Jewish Encyclopedia "Abbreviations" (`jewishencyclopedia.com/articles/304-abbreviations`) | The page body is loaded by script; the fetched HTML holds only 3,599 characters of navigation, so nothing was read |
+| Catholic Encyclopedia `cathen/01035a.htm` | That number is *Abecedaria*, not *Abbreviations*; the wrong article was returned and nothing was read |
+| Danish Duployé manual (Brandt 1891, archive.org `brandt-danish`) | OCR unusable (mixed right-to-left artefacts, broken words); fetched 27,220 bytes at 19:36, not counted as a source |
+| Higgins 2004, Pitman transcription with word frequency and context | Located only on academia.edu (login-gated) and cited second-hand by S2263-44; not opened |
+| Zhai et al. 2018, Gregg-1916 dataset paper | Closed access (OpenAlex: `is_oa: false`); known only through S2263-44's citation |
+
 ## Refusals and blocks (dated 2026-12-02)
 
 | what | why |
@@ -77,5 +104,6 @@ extracted text files sit beside the PDFs in the ignored folder.
 ## Kept and deleted
 
 Kept (ignored, `generated/gather_2263/`): the fetched bodies listed above, their extracted text, and three
-small API/metadata JSON files. Total about 20 MB — far below the 1 GiB scratch allowance, so nothing was
-deleted. Nothing from this folder is committed; the note carries the quotes and the links.
+small API/metadata JSON files. Total about 26 MB — far below the 1 GiB scratch allowance, so nothing was
+deleted. Nothing from this folder is committed; the note carries the quotes and the links. The third sitting
+adds about 5.3 MB (six bodies plus two text extractions); the discarded Danish file is 27 KB.

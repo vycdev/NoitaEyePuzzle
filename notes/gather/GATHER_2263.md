@@ -6,7 +6,7 @@ five reached.
 
 **Five-line summary.**
 
-1. Thirty-nine bodies were read across twelve traditions — Roman *notae tironianae* and their
+1. Forty-five bodies were read across twelve traditions — Roman *notae tironianae* and their
    Carolingian *Commentarii*, medieval Latin abbreviation, Roman legal and critical sigla, the English
    rule-builders Willis (1602), Mason (1672), Shelton (1647), Byrom (1767) and Taylor (1786), Gurney's
    1795 *Brachygraphy*, Pitman (1884, 1919) and Gregg (1916), Gabelsberger's German *Redezeichenkunst*
@@ -15,7 +15,10 @@ five reached.
    (Thompson 1893; Wallace 1923, Ingram 1966), and shorthand on the machine (Bishop 1887, *Stenotypy*
    1895), with Lewis (1816), Estoup's measured corpus (via Lelu 2007) and Schiaparelli (1910), and four
    modern measurement studies (Bowles & Wood 2024; Gottfried et al. on Latin rates; Mårtensson et al. on
-   Old Norse rates; Lelu 2007) plus Muzerelle 2006, Steinová 2015 and Cury 2013.
+   Old Norse rates; Lelu 2007) plus Muzerelle 2006, Steinová 2015 and Cury 2013. The third sitting adds a
+   legal-hand reading primer (Wright 1776), a Greek-papyrus palaeography (Kenyon 1899), the 1911
+   *Britannica* survey, Gregg's own teacher guide, and two machine-reading studies (Weimer 2025;
+   Heil & Nauwerck 2024).
 2. Every one of them builds its wide inventory the same way: a few primitives — a stroke, a curve, a
    circle, a point — are cross-multiplied by *relational* operators (position above/on/through a line,
    attachment, disjunction, halving, doubling, a superscript letter, a crossing stroke, a hook's side),
@@ -174,6 +177,64 @@ anything is counted*. Aldus's fount "carried the field precisely because of its 
 (F2263-100) because it copied the everyday hand its buyers already read: an inventory's size is bounded
 by its readers' prior fluency, not by any rule of distinctness.
 
+## What the third sitting added
+
+The third sitting went to the places the first two had left: a printed primer whose only job is *reading* a
+dead hand (Wright 1776), a Greek papyrology grammar (Kenyon 1899), the 1911 *Britannica* survey of the whole
+English tradition, Gregg's own teacher guide, and the two most recent machine-reading studies of shorthand
+(Weimer 2025; Heil & Nauwerck 2024). Five points sharpen the answer.
+
+* **A primer can teach *where*, and not *what*.** Wright's book exists because the old law hands had just
+  become unreadable: after the statutes of 1731–33 moved pleading into English, "the Reading of the old
+  Law-Hands is at this day very nearly (if not altogether) become obsolete" (F2263-205). What practice buys is
+  not a dictionary: the student "will bring with him a thorough knowledge at what Letter or Syllable a
+  contraction may be expected" (F2263-207). The rule is positional — it says which sites in a word are
+  compressible, and leaves each actual form to be learned from the plates, which Wright says he engraved
+  "as I really found them" rather than in a clean model hand (F2263-208). He adds the licence caveat in the
+  plainest terms: good clerks were "strictly rigid", but others "boldly claimed a privilege of departing from
+  all Rule and Order" (F2263-209).
+* **A reader community can die inside one generation, and the signs survive as decoration.** Wright's
+  practitioners die off; *Britannica* describes the Carolingian scribes who, "after having forgotten their
+  meaning, went on adding mere imitative signs" (F2263-220). The same article makes the methodological point
+  that matters most for any surviving chart: the medieval notes are "amplified … with various diacritical
+  additions which attached to them after the practice of the system had died out … demanding a more exact
+  formation of the symbols and their variants than was possible or necessary to a shorthand writer familiar
+  with the system and writing at full speed" (F2263-221). A published table can therefore be *later and
+  tidier* than the working set it claims to record.
+* **Greek documentary practice shows the opposite extreme: an abbreviation that needs no table.** In the
+  papyri, symbols for terminations are rare beside the ordinary device of cutting the word and marking the
+  cut — the last letter raised or an overline drawn — so that "either προ' or προκ may stand for πρόκειται",
+  and "abbreviations such as these explain themselves, and do not admit of tabulation" (F2263-211). Contraction
+  in the medieval Latin sense "is not found in Greek papyri" (F2263-212), and abbreviation is register-bound:
+  absent from well-written literary texts except the *nomina sacra*, free in accounts and receipts
+  (F2263-210). Kenyon also records that the scholarly consensus about Greek tachygraphy is that "the
+  explanation of their systems has, in most cases, still to be given" (F2263-214), and corrects Wattenbach's
+  claim that word division is "ganz regellos" — "this is quite a misconception" (F2263-213), a case of a rule
+  found where a competent contemporary saw none.
+* **The teaching book has a fixed six-part shape, and its size is argued about in numbers.** *Britannica*
+  summarises the a-b-c systems as "an alphabet, a list of common words, prefixes and suffixes … a list of
+  arbitrary and symbolical signs, a table showing the best way of joining any two letters, a few general rules
+  for writing and a specimen plate" (F2263-224) — exactly the Carolingian two-layer artefact, re-invented.
+  It gives the counts: Mason "employed 423 symbols and arbitraries", Gurney "reduced Mason's arbitraries to
+  about a hundred" (F2263-223), and Locke recommended Rich's system although "it is encumbered with more than
+  300 symbolical and arbitrary signs". It also states the reading recipe that every later manual formalises:
+  "omit as a rule all vowels, and decipher his writing with the aid of the context" (F2263-218), while
+  objecting that arbitraries are hard to remember and that manuals advise the student to invent more, "and so
+  of course make his writing illegible to others" (F2263-219).
+* **Machine reading now reproduces the same bottleneck, with numbers.** The two properties the manuals brag
+  about are exactly what defeats a recogniser: characters that "lack distinct features, sometimes varying only
+  in length or degree of curvature", and lexicons "missing vowels or other defining features" (F2263-225). A
+  small Gregg model reaches accuracy 0.04, and the literature it cites still reports word error "near or above
+  the 50% mark" (F2263-226). On the Melin system the symbol set is "considerably larger than that of the
+  Swedish alphabet, resulting in a one-to-many mapping", with 14 shortforms covering about 15% of test words,
+  31 n-grams and 4 suffixes of their own (F2263-227); baseline word error is 55.14%, and it rises from 51.92%
+  in-vocabulary to 65.19% out-of-vocabulary (F2263-228) — the language model is doing much of the reading.
+  The authors state the segmentation ambiguity outright: "the decoding of prefix occurrences is ambiguous
+  (e.g. ögon vs ö[ver]allt) and would therefore require additional language knowledge" (F2263-229). And they
+  measure the personal layer: a stenographer "typically develops a personal style that goes beyond the
+  commonly observed handwriting variations" (F2263-230), while giving the model the system's own units
+  (shortform, suffix, n-gram, Melin) buys 3.8–5.3 points of character error (F2263-231).
+
 ## Sources
 
 Credit: a body is counted only where I read the text itself in this sitting. "Full" means the whole
@@ -220,12 +281,20 @@ prose body was read; part-reads are stated. All URLs are open (no login, no payw
 | S2263-37 | Björn Gottfried, Marius Wegner, Marianna Spano & Mathias Lawo, "Abbreviations in Medieval Latin Handwriting", *Manuscript Cultures* 7 (2013/14), <https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc07-gottfried-wegner-spano-lawo.pdf> | The whole 7-page article: the two abbreviation classes, the one-to-many encoding problem, the measurement of abbreviation rates on two pages and on a charter, the positional distribution, and the per-scribe stability test | full |
 | S2263-38 | Lasse Mårtensson, Eva Pettersson & Veturliði Óskarsson, "Quantifying Medieval Scribal Habits: The Case of Abbreviations in Old West Norse Manuscripts", *Maal og minne* 1/2025, 101–128, <https://doi.org/10.52145/mom.v117i1.2437> | The whole article: the corpus and method, the rates by country and century, the poetry/prose comparison, the rise of suspensions, and the authors' limits | full |
 | S2263-39 | Alpo Honkapohja, "Manuscript abbreviations in Latin and English: History, typologies and how to tackle them in encoding", *Studies in Variation, Contacts and Change in English* 14 (2013), <https://varieng.helsinki.fi/series/volumes/14/honkapohja/> | The whole chapter: the terminology and its 1745–2007 history, the three ancient systems, Traube's *nomina sacra*, the criticism of the taxonomy for encoding, and the editorial treatment | full |
+| S2263-40 | Andrew Wright, *Court-Hand Restored; or, the Student's Assistant in Reading Old Deeds, Charters, &c.* (London: Benjamin White, 1776), <https://archive.org/details/courthandres_wrig_1776_00> | The prose introduction (sigs. A2–B1): why the skill had just died out, the reading-only purpose, the plan of the plates, the advice on practice, and the warning about careless clerks; the 23 engraved plates are not readable as OCR | part (the introduction; plates not read) |
+| S2263-41 | Frederic G. Kenyon, *The Palaeography of Greek Papyri* (Oxford: Clarendon, 1899), <https://archive.org/details/cu31924024493649> | The pages on abbreviations, the tachygraphy paragraph, and the punctuation and accent sections (pp. 32–33 and 45–47), with the footnote correcting Wattenbach | part (the abbreviation, punctuation and accent sections) |
+| S2263-42 | John Robert Gregg, *The Teaching of Shorthand: Some Suggestions to Young Teachers and Other Addresses* (New York: Gregg Publishing Co., n.d. [1916]), <https://archive.org/details/teachingofshorth00johnrich> | The method addresses (rule versus imitation; memory training), the efficiency-principles chapter, and the closing summary of the stenographer's qualifications | part (about two-fifths: the method addresses and the summary) |
+| S2263-43 | "Shorthand", *Encyclopædia Britannica*, 11th ed., vol. 24 (Cambridge University Press, 1911), <https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Shorthand> | The Tironian, English a-b-c (Willis to Byrom), Mason/Gurney and Pitman sections: the census, the syllabic fallback, the counts of arbitraries, the vowel schemes, and the judgement on arbitrariness | part (the historical and descriptive sections; plates not read) |
+| S2263-44 | Alexander Weimer, "Error-corrected deep learning approach to handwritten text recognition of Gregg shorthand" (EngrXiv preprint, 2025), <https://doi.org/10.31224/4661> | The whole 4-page preprint: problem statement, prior work, the GRU/CNN model, the 0.04 result and the discussion | full |
+| S2263-45 | Raphaela Heil & Malin Nauwerck, "Handwritten stenography recognition and the LION dataset" (arXiv:2308.07799; published in *IJDAR*, 2024), <https://arxiv.org/abs/2308.07799> | The abstract, introduction, the Melin/LION description, the baseline and encoding results tables, and the discussion of shortforms and out-of-vocabulary performance | part (most of the body; the Springer version was blocked, the arXiv version read) |
 
 Stage coverage: stage 1 (Tironian) — S1, S2, S3, S4, S5, S6, plus S10 and S23 as modern/framing; stage 2
 (medieval abbreviation grammar) — S7, S8, S9; stage 3 (Pitman) — S11, S12, S13, with S18 and S19 as the
 18th-century precedents Pitman's operators formalise; stage 4 (Gregg) — S14; stage 5 (modern study and
 references met) — S15, S16, S10, S3, S21, S22, S26. The English rule-builders S17–S20, the Greek printing
-material S21–S22, and the German/French/corpus material S24–S26 are the second sitting's additions.
+material S21–S22, and the German/French/corpus material S24–S26 are the second sitting's additions. The third
+sitting adds the stage-2 reading primer S40 and the Greek documentary grammar S41, the stage-5 teaching and
+survey bodies S42–S43, and the modern machine-reading studies S44–S45.
 
 ## Information
 
@@ -437,6 +506,31 @@ One point per row; quotes are given in the language read, trimmed to the clause 
 | F2263-202 | S2263-18, ch. 15 | Two or three letters may go where the word is "sufficiently sounded" (*vehement* → *vement*, *Abraham* → *Abram*), and "in the end of some long words, two or three syllables may be omitted without hinderance to the reading of them" (*incomprehensible* → *incompre*, *abominable* → *abomin*). | Compression proportional to word length: the longer the word, the more may be cut from its tail. |
 | F2263-203 | S2263-31, ch. VII | The Greek numeral system keeps obsolete letters alive for numbers only (digamma for 6, koppa for 90, sampi for 900), and "the numerals were usually distinguished from the letters of the text by a horizontal stroke", with a stroke to the left marking thousands. | A dual-register inventory: the same shapes serve letters and numbers, and one added mark switches the register. |
 | F2263-204 | S2263-20, rule on vowels | A vowel can be recorded without a dot, "by beginning the Consonant from that Point … in which that Vowel should be placed", so the mark's *origin* carries the vowel: one example is equivalent to *Transmu—* and so gives *Transmutation*. | Positional coding moved from a separate diacritic to the start-point of the stroke itself. |
+| F2263-205 | S2263-40, introduction | Reading the old law hands had just died out: after the 1731–33 statutes, "the Reading of the old Law-Hands is at this day very nearly (if not altogether) become obsolete, though useful", and only old practitioners "familiar with the contractions" could still do it. | A reader community can vanish within one generation while the documents survive intact. |
+| F2263-206 | S2263-40, introduction | The book is for reading only: "the intention of this Work is not to teach Gentlemen to write but to read the old Law-Hands with facility and accuracy". | A published chart can be a decoding aid with no writing practice behind it — the mirror image of a manual for writers. |
+| F2263-207 | S2263-40, introduction | What practice buys is positional: the student "will bring with him a thorough knowledge at what Letter or Syllable a contraction may be expected". | The rule predicts the *site* of compression, not the form; a reader can know where to look without knowing what is written. |
+| F2263-208 | S2263-40, introduction | The plates are transcripts, not models: they were "collected from Manuscripts in my own possession, and the Contractions made as I really found them in the different originals", because specimens "too fine to be either authentic or indeed practicable" would mislead. | The taught inventory is the observed one, irregularities included. |
+| F2263-209 | S2263-40, introduction | Rule and licence coexist: good clerks "were strictly rigid in their abbreviations", but others, "substituting ignorance in the room of learning and genius, boldly claimed a privilege of departing from all Rule and Order". | A reader cannot assume the system was followed; the same warning recurs in 19th- and 21st-century practice. |
+| F2263-210 | S2263-41, pp. 32–33 | Abbreviation is register-bound: "Abbreviations are not found in well-written literary papyri, with the exception of two Psalters … in which the common compendia for κύριος, θεός, κ.τ.λ. occur", while in "non-literary papyri … they are more freely used, especially in accounts and receipts". | The same marks appear or vanish with the document's purpose — compressibility tracks genre, not script. |
+| F2263-211 | S2263-41, p. 33 | The Greek device is suspension with a cue: omit "the latter part of the word, and … elevate the last letter remaining above the line, or else … draw a line over it", so "either προ' or προκ may stand for πρόκειται"; and such "abbreviations … explain themselves, and do not admit of tabulation". | At one extreme of the record, the abbreviation is *self-decoding* and needs no lexicon at all. |
+| F2263-212 | S2263-41, p. 33 | "Contraction, in the sense of the omission of the middle portion of words, such as occurs in mediaeval Latin MSS and in modern letters, is not found in Greek papyri." | The two abbreviation classes are not universal: a tradition can have one and lack the other. |
+| F2263-213 | S2263-41, p. 32 n. 1 | Against Wattenbach's characterisation of word division in the papyri as "ganz regellos", Kenyon reports a special search which "has failed to find a single example of a division contrary to the principles above stated", so the claim "is quite a misconception". | A rule can be present and invisible to a competent contemporary; absence of a stated rule is not evidence of none. |
+| F2263-214 | S2263-41, p. 33 | Of the Greek tachygraphic specimens: "the explanation of their systems has, in most cases, still to be given", and no long document in that style has been found. | A notation can survive with its key entirely lost — the limiting case a puzzle designer could imitate by accident. |
+| F2263-215 | S2263-42, summary of qualifications | Legibility outranks speed in Gregg's teacher guide: 100 words a minute "is sufficient for the average office position", but the notes must let the stenographer use full typing speed, so "great stress should therefore be laid upon reading ability". | The mature system is designed for the transcriber, not the writer — the opposite priority to a reporting race. |
+| F2263-216 | S2263-42, method address | Practice "leads the student to study the individual peculiarities of his writing, and by familiarizing him with the modifications which outlines undergo when rapidly written, enables him to acquire greater fluency in reading". | Reading fluency is trained on one writer's drift; a text by an unknown hand is a different task. |
+| F2263-217 | S2263-43, a-b-c systems | The canonical teaching book: "an alphabet, a list of common words, prefixes and suffixes, expressed by single letters, a list of arbitrary and symbolical signs, a table showing the best way of joining any two letters, a few general rules for writing and a specimen plate". | The six-part artefact — chart, lexicon, join table, rules and a worked specimen — is the standard package a wide inventory is published in. |
+| F2263-218 | S2263-43, a-b-c systems | The reading recipe, stated flatly: "For the purpose of verbatim reporting the student is recommended to omit as a rule all vowels, and decipher his writing with the aid of the context", which makes "minister and monastery, frontier and furniture, libel and label" identical. | Omission is licensed by the reader's context, and the resulting collisions are known and printed. |
+| F2263-219 | S2263-43, a-b-c systems | Why arbitraries fail: they "are objectionable because they are so difficult to remember. In many shorthand books the student is recommended to form additional ones for himself, and so of course make his writing illegible to others." | A large set of unrelated signs is bounded by memory, and personal additions destroy the shared key. |
+| F2263-220 | S2263-43, Tironian notes | "So inveterate had their employment become in certain positions in the charters, that the scribes, after having forgotten their meaning, went on adding mere imitative signs", which by the 10th century were "probably only suggested by vanity and pretension to learning". | A sign inventory can persist as ornament after its reading is lost — marks in the right places with no value. |
+| F2263-221 | S2263-43, Tironian notes | The surviving notes are "amplified from their shapes of early times with various diacritical additions which attached to them after the practice of the system had died out, and when the study of them had become an antiquarian pursuit, demanding a more exact formation of the symbols and their variants than was possible or necessary to a shorthand writer familiar with the system and writing at full speed". | The published table can be a later, tidier reconstruction — more regular than the working inventory ever was. |
+| F2263-222 | S2263-43, Mason and Gurney | Counts of the arbitrary layer: Mason "employed 423 symbols and arbitraries", Gurney "reduced Mason's arbitraries to about a hundred", and Locke recommended Rich's system though "it is encumbered with more than 300 symbolical and arbitrary signs". | The word-lexicon tier is where inventories actually grow, and later editors cut it. |
+| F2263-223 | S2263-44, introduction | A modern statement of the two properties: shorthand characters "often lack distinct features, sometimes varying only in length or degree of curvature", and "shorthand lexicons are often simplified, often missing vowels or other defining features", so "while the human mind can accommodate for these kinds of omissions, creating a digital system that can do the same poses a challenge". | The human advantages are exactly the machine's difficulties: graded distinctions plus omitted letters. |
+| F2263-224 | S2263-44, results and discussion | A GRU/CNN model trained on "roughly 3,000 image-caption pairs" for 10 epochs (about 24 hours) reached "an accuracy of 0.04", and the paper reports that shorthand recognition models still struggle "with error rates near or above the 50% mark". | Without a language model, the sign channel alone is weak even for a well-documented system. |
+| F2263-225 | S2263-45, §5 | The Melin symbol set is "considerably larger than that of the Swedish alphabet, resulting in a one-to-many mapping of symbols"; 14 character shortforms cover almost 30% of the test words in the combined encoding, roughly 15% as isolated shortforms, and 31 n-grams plus four suffixes have symbols of their own. | Inventory growth is by giving whole frequent units their own signs, and the proportions are measured. |
+| F2263-226 | S2263-45, Tables 3 and 9 | Baseline recognition: CER 29.81%, WER 55.14%; in-vocabulary 26.88/51.92, out-of-vocabulary 38.70/65.19 — "the reduced performance on the out-of-vocabulary test set … gives an indication of the difficulty of stenography recognition itself". | Machine reading leans on the language model; unfamiliar words cost about 12 points of character error. |
+| F2263-227 | S2263-45, §5.1 | Segmentation, not only value, is ambiguous: "The decoding of prefix occurrences is ambiguous (e.g. ögon vs ö[ver]allt) and would therefore require additional language knowledge to definitively decode a given string." | One written group can be a word or a prefix-plus-word; the reader decides by language, not by shape. |
+| F2263-228 | S2263-45, §1 and §3.1 | Writer style sits above the system: a stenographer "typically develops a personal style that goes beyond the commonly observed handwriting variations", and Astrid Lindgren tends "to 'spell out' phonemes of shorthand rather than abbreviating them". | The allography problem is measured in a modern corpus, and it runs in both directions (more and less compression). |
+| F2263-229 | S2263-45, §6.3 | Encoding the system's own units into the target sequence (shortform, suffix, n-gram, Melin) improved results by 3.8–5.3 points CER and 6.4–8.3 points WER over the encoding-free baseline, with three of four schemes significant at p < 0.01. | The inventory is rule-structured enough that telling the model its units helps — a measurable sign that the set is compositional. |
 
 ## Ideas
 
@@ -470,6 +564,9 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
 | I2263-22 | Redundancy-gradient test | Abbreviation density follows local predictability: poetry is less abbreviated than prose, but formulaic openers are more abbreviated than either (F2263-181). | If a record is a working abbreviation of a text, its most formulaic stretch — the repeated opening frame — should be the most compressed per unit of meaning, and its unusual content the least; a substitution alphabet gives uniform density everywhere. | 1.5 h, declared facts only |
 | I2263-23 | Scribe-fingerprint test | A writer's abbreviation rate and positional distribution are stable across documents (F2263-179), and rates vary widely between writers, languages and genres (F2263-176..-182). | A set produced by one hand should show a narrow rate range across its parts; a set assembled from several sources should show a wide one. Nine messages from one hand should not differ from each other by as much as the national ranges differ. | 1 h, declared counts only |
 | I2263-24 | Lexical-versus-graphemic attachment | In the measured corpora abbreviation hangs on *words* (F2263-195), with only nasals attaching to letters; a letter-substitution alphabet would attach to every occurrence equally. | If a sign set attaches to words, the same sign should recur inside repeating word-shaped contexts and its counts should be Zipf-skewed by word frequency; letter-level attachment gives the flat, position-independent profile. | 1 h, declared counts only |
+| I2263-25 | Outsider-transcription fingerprint | F2263-223..-228: a modern outsider reading a shorthand makes errors that cluster inside graded shape families and improves when a language model is added; a substitution alphabet should give unrelated errors and no context gain. | If the record contains any attempted reading of the panel shapes, its mistakes should concentrate within a few shape families (length/curvature near-misses) and fall sharply when the reader is allowed to use expected words; a substitution alphabet's errors would scatter across the label set. | 1.5 h, record and declared claims only |
+| I2263-26 | Spelled-out escape route | Every working notation in the record provides a fallback for words its signs cannot cover — the A–Z syllabary (F2263-14), the Greek "προ'" suspension that explains itself (F2263-211), or the group of syllabic signs used for an unusual name (F2263-222's article) — while a pure ciphertext has no second register at all. | If the panels are a working notation, at least one stretch should be spelled out (a run whose labels follow the plain alphabet's order), or a second, plainer register should appear beside them; a substitution alphabet has no reason to contain either. | 2 h, record only |
+| I2263-27 | Site-within-unit test | Compression is positional: Wright's reader is taught "at what Letter or Syllable a contraction may be expected" (F2263-207), Greek suspension cuts at the word's end (F2263-211), and the measured Latin rate puts 29% of abbreviations at word starts and 38% at ends (F2263-178). | A notation's compressions should cluster at unit edges (openings and tails), with the middle left spelled; a substitution alphabet's rare labels should sit at no preferred position inside the repeating group. | 1 h, declared positions only |
 
 ## Found, not read
 
@@ -486,21 +583,27 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
 | "A suggestion for the presentation of shorthand" and "An experimental study of two shorthand systems" (UBC theses, 1937 and later) | <https://doi.org/10.14288/1.0105522>, <https://doi.org/10.14288/1.0105548> | Both resolve only to a JavaScript-gated cIRcle viewer; the media endpoints returned HTML, not PDF. Dated refusal. |
 | J. Jeake, "An Essay on Short-hand", *Philosophical Transactions* no. 487 (1748) | cited in S2263-23 | Read only as Lewis's report (F2263-103..-105); the original was not opened, so the facts are credited to S2263-23, not to Jeake. |
 | *Alphabetum Graecum* facsimiles (Wechel 1532, Gryphius 1544, Stephanus 1550/1554, Plantin 1566, Rome 1771), in the S2263-21/-22 compilation | <https://archive.org/details/greek-ligatures-printed> | Present as page images in the same file; their Greek and Latin OCR is letter salad, and I did not read them as charts. Recorded so a later step can open them as images. |
+| J. Higgins, "Knowledge based transcription of handwritten Pitman's Shorthand using word frequency and context" (2004) | <https://www.academia.edu/12601630/> | Login-gated; known only through S2263-44's citation, so not credited |
+| F. Zhai, Y. Fan, T. Verma, R. Sinha & D. Klakow, "A Dataset and a Novel Neural Approach for Optical Gregg Shorthand Recognition" (TSD 2018) | <https://doi.org/10.1007/978-3-030-00794-2_24> | Closed access (OpenAlex `is_oa: false`); the Gregg-1916 dataset is known only through S2263-44's citation |
+| Brandt, *Duployé's stenografi bearbejdet for det danske sprog* (Copenhagen, 1891) | <https://archive.org/details/brandt-danish> | Fetched; the OCR is unusable (mixed right-to-left artefacts, broken words), so it was not read as a body |
+| *Methods of Teaching Shorthand* (1982) and *Methods of Teaching Gregg Shorthand* (1953), archive.org | <https://archive.org/details/methodsofteachin0000cran>, <https://archive.org/details/methodsofteachin0000lesl> | Modern pedagogy books met while looking for a learning study; not opened inside the sitting, so not credited |
 
 ## Limits
 
-1. **Reading time.** Measured with `date -u`, in two sittings inside the same step: 18:11 → 18:41 UTC
-   (about 30 minutes) and 18:39 → 19:22 UTC (about 42 minutes, no overlap counted twice), so about
-   **72 minutes** of reading in total, against the 120-minute floor. The floor was **not** reached, and
-   this line records that plainly rather than rounding it up: the second sitting ended when the write-up,
-   the receipts and the commits had to be finished inside the step's three-hour cap, and the last half
-   hour of the sitting went on consolidating quotes rather than on new bodies. What a further
-   three-quarters of an hour would have bought: full reads of S2263-19, -23, -25, -27 and -35 (whose rule
-   chapters and plates I sampled), the remainder of S2263-24, and the three paywalled or blocked modern
-   studies named above.
+1. **Reading time.** Measured with `date -u`, in three sittings inside the same step: 18:11 → 18:41 UTC
+   (30 minutes), 18:39 → 19:22 UTC (42 minutes) and 19:20 → 19:57 UTC (37 minutes). Consecutive sittings
+   overlap by about two minutes at each join, so the distinct span is 18:11 → 19:57 — **about 106 minutes**
+   of reading. The continuation set the mark at 110 minutes after 18:07, i.e. 19:57; the third sitting ran to
+   that minute, and the remaining few minutes are the double-counted overlaps, stated here rather than hidden.
+   The original 120-minute floor is therefore **not** quite reached (about 14 minutes short), and that is
+   recorded plainly: the writing, receipts and commits still had to fit inside the step's three-hour cap.
+   What a further quarter-hour would have bought: full reads of S2263-19, -23, -25, -27 and -35 (whose rule
+   chapters and plates I sampled), the rest of S2263-24, and the paywalled or blocked modern studies named
+   below.
    **Second-sitting additions:** S2263-17 to -39 are twenty-three new bodies, read for the first time in
-   this sitting; none was re-read from the first sitting, and every quote above comes from a passage I
-   looked at in one of the two sittings.
+   that sitting. **Third-sitting additions:** S2263-40 to -45 are six more new bodies, read for the first
+   time in the third sitting; none of the earlier bodies was re-read, and every quote above comes from a
+   passage seen in one of the three sittings.
 2. **Engraved tables.** The centre of every manual here is a plate of shapes, and OCR cannot read
    plates. Schmitz's 132 tables, Kopp's lexicon figures, Gurney's alphabet and arbitrary-character
    tables, Chatelain's autograph lexicon and Pitman's exercise plates were therefore *not* read as
@@ -514,3 +617,10 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
    original; the renderings in the tables are mine and marked by paraphrase where the wording matters.
 5. **No eye contact.** No Eye input file was opened, hashed or searched; nothing was fitted; no
    readable plaintext was produced or expected.
+6. **The machine-reading numbers are a preprint's.** S2263-44 is a short student preprint whose 0.04 figure
+   comes from about a fifth of one dataset; S2263-45 was read as the arXiv version of the *IJDAR* paper
+   (the Springer PDF and the journal page were blocked), and its CER/WER figures are quoted as printed, not
+   re-derived. Neither study reads any hand but its own corpus, and neither is evidence about the panels.
+7. **One attempted body was discarded on OCR.** A Danish Duployé manual (Brandt 1891, archive.org
+   `brandt-danish`) was fetched but its OCR is unusable (mixed right-to-left artefacts, broken words) and it
+   is not counted as a source; the refusal is in the receipts.

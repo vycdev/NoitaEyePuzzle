@@ -1,30 +1,35 @@
 # Step 2263 pending rows (lane 2) — shorthand and abbreviation inventories
 
-Reading-only step, 2026-12-02, in two sittings (18:11–18:41 and 18:39–19:52 UTC measured with `date -u`;
-the 120-minute reading floor was not reached and `notes/gather/GATHER_2263.md` says so plainly). Nothing was
+Reading-only step, 2026-12-02, in three sittings (18:11–18:41, 18:39–19:22 and 19:20–19:57 UTC measured
+with `date -u`, about 106 distinct minutes after the small overlaps are removed; the 120-minute reading floor
+was not reached and `notes/gather/GATHER_2263.md` says so plainly). Nothing was
 run: no test, script, score, simulation, fit, family narrowing or key, and no Eye input file was opened.
 
-**Two-sentence summary for the ledger.** I read thirty-nine bodies across twelve abbreviation traditions —
+**Two-sentence summary for the ledger.** I read forty-five bodies across twelve abbreviation traditions —
 Roman *notae tironianae* (Schmitz, Kopp, Chatelain, Muzerelle, Viaut, Humphrey), the medieval grammar
 (Cappelli, Lindsay, Thompson, Isidore, Schiaparelli, Honkapohja), the English rule-builders (Willis 1602,
 Mason 1672, Shelton 1647, Byrom 1767, Taylor 1786, Gurney 1795) and the modern systems (Pitman 1884/1919,
-Gregg 1916), the German, French, Italian and Spanish derivations (Mosengeil 1797, Bertin 1796, Gabelsberger
-1834, Astier 1826, the Italian *tachigrafia* 1813, Martí 1813), the machine systems (1887, 1895), Greek
-printing ligatures (Wallace 1923, Ingram 1966) and measured modern studies (Gottfried et al., Mårtensson et
-al., Lelu on Estoup, Bowles & Wood) — and found that every one builds a wide inventory from a few
+Gregg 1916, with Gregg's own teacher guide), the German, French, Italian and Spanish derivations (Mosengeil
+1797, Bertin 1796, Gabelsberger 1834, Astier 1826, the Italian *tachigrafia* 1813, Martí 1813), the machine
+systems (1887, 1895), Greek printing ligatures (Wallace 1923, Ingram 1966), a legal-hand reading primer
+(Wright 1776), Greek documentary papyrology (Kenyon 1899), the 1911 *Britannica* survey and measured modern
+studies including two machine-reading papers (Gottfried et al., Mårtensson et al., Lelu on Estoup, Bowles &
+Wood, Weimer 2025, Heil & Nauwerck 2024) — and found that every one builds a wide inventory from a few
 primitives cross-multiplied by relational operators (line position, attachment side, direction, halving,
 doubling, superscript letters, crossing strokes, a fixed slot frame), that each manual prints the homographs
 its cues fail to separate, that reading is done by whole-outline matching plus grammar and topic, that
 repetition is *used* at least five different ways (doubled sigla for plural, a repetition sign doubled for
 "twice", lengthening for a doubled letter, doubled tachygraphic signs for homophones, and outright deletion
 of adjacent doubles) so that no body read forbids an adjacent repeat, and that measured abbreviation rates
-track predictability rather than any constant. Nothing readable was produced because nothing was decrypted;
+track predictability rather than any constant, while two 2024–25 machine readers fail on exactly the graded
+distinctions and omitted vowels the manuals teach, with word error near 45–55% and worse on unseen words.
+Nothing readable was produced because nothing was decrypted;
 the single best next agent-only task is to audit the one documented case of an unreadable script
 instantiated on a memorised text (the Carolingian Psalter in Tironian notes) against the record's declared
 facts.
 
-The full source, information and idea tables are in `notes/gather/GATHER_2263.md` (39 sources, 204
-information items, 24 ideas). Lane 1 owns `notes/IDEAS.md`; the rows below are the ideas only.
+The full source, information and idea tables are in `notes/gather/GATHER_2263.md` (45 sources, 229
+information items, 27 ideas). Lane 1 owns `notes/IDEAS.md`; the rows below are the ideas only.
 
 | # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |
 |---|---|---|---|---|---|
@@ -52,3 +57,6 @@ information items, 24 ideas). Lane 1 owns `notes/IDEAS.md`; the rows below are t
 | 22 | I2263-22 | Abbreviation density follows local predictability (F2263-181). | The most formulaic stretch (the repeated opening frame) should be the most compressed per unit of meaning. | Declared facts (1.5 h). | unrun |
 | 23 | I2263-23 | A writer's abbreviation rate and positional distribution are stable (F2263-179), and rates vary widely by hand, language and genre (F2263-176..-182). | One hand gives a narrow rate range across parts; several sources give a wide one. | Declared counts (1 h). | unrun |
 | 24 | I2263-24 | In measured corpora abbreviation hangs on words, not letters (F2263-195). | A word-attached set recurs inside repeating word-shaped contexts with Zipf-skewed counts; letter attachment gives flat counts. | Declared counts (1 h). | unrun |
+| 25 | I2263-25 | A modern outsider reading of a shorthand errs inside graded shape families and improves with a language model (F2263-223..-228). | Any attempted reading in the record should show length/curvature near-misses clustering in a few families, and gain sharply when expected words are allowed. | Record and declared claims only (1.5 h). | unrun |
+| 26 | I2263-26 | Working notations carry a spelled-out fallback (A–Z syllabary, self-explaining suspension, syllabic groups for names); a pure ciphertext has no second register (F2263-14, -211, -222). | If the panels are a notation, at least one stretch should be spelled out or a plainer second register should appear beside them. | Record only (2 h). | unrun |
+| 27 | I2263-27 | Compression is positional: readers are taught where a contraction may be expected (F2263-207), and measured Latin puts 29% at word starts and 38% at ends (F2263-178). | A notation's compressions cluster at unit edges; a substitution alphabet's rare labels sit at no preferred position inside the group. | Declared positions only (1 h). | unrun |
