@@ -4,7 +4,7 @@ Run: lane 3, 2026-12-02. Repository `/Users/vycdev/code/NoitaEyePuzzle-lane3`.
 All fetches by a plain UA (`research-reader/1.0 (puzzle research)`); no login, no cookie, no paywall
 workaround, no retry loop against a blocking host. Fetched bodies and extracted text live in the ignored
 `generated/gather_2267/` (33 MB, not committed) and are not required to reproduce the note.
-Fetch window 20:59–21:26 UTC.
+Fetch window 20:59–21:26 UTC, and 22:02–22:18 UTC in the continuation sitting.
 
 ## Bodies read, with status and a short quote
 
@@ -51,3 +51,32 @@ No page was fetched twice to defeat a block; no mirror of a blocked journal arti
 - Nothing above 1 GiB was written; no scratch cleanup was needed beyond deleting the two empty
   challenge files (`dg.html`, `oapen.json`, `t.bin`, `salemans_thesis.*`).
 - `results/gather_2267_20261202/receipts.md` (this file) is the committed receipt.
+
+## Continuation sitting (six bodies, 22:00–22:32 UTC)
+
+| id | page | fetch date | HTTP | short quote | local file |
+| --- | --- | --- | --- | --- | --- |
+| S2267-16 | dbnl.org/arch/sale003buil01_01/ (thesis PDF, 1,096 pp.) | 2026-12-02 | 200 (copy present from 21:30) | "less than five percent of the variation formulas come through this filter" | `s.pdf` (10.1 MB), `salemans_full.txt` |
+| S2267-17 | doi.org/10.63744/vBRBHo3Hn4fX | 2026-12-02 | 200 (copy present from 21:02) | "suspiciously high" | `martijn.pdf`, `martijn.txt` |
+| S2267-18 | proceedings copy, pp. 2105–2110 (no venue line) | 2026-12-02 | 200 (copy present from 21:02) | "roughly half (206) of the variation was subject to MMD weighting" | `mmd.pdf`, `mmd.txt` |
+| S2267-19 | doi.org/10.1515/9783110684384-009, PDF at pdfs.semanticscholar.org/a3c9/45b6… | 2026-12-02 | 200 | "it is generally not possible to use outgroups for the study of textual traditions" | `handbook_ch8.pdf`, `handbook_ch8.txt` |
+| S2267-20 | doi.org/10.16995/dm.8065, PDF at pdfs.semanticscholar.org/5b22/1d79… | 2026-12-02 | 200 | "it would be foolish to accept the resulting trees with blind confidence" | `bordalejo_wbv.pdf`, `bordalejo_wbv.txt` |
+| S2267-21 | zenodo.org/records/3344880 (file "Manuscripts with few.pdf") | 2026-12-02 | 200 | "this lack of positive evidence of affiliation within the six cannot prove a negative" | `bordalejo_robinson2018.pdf`, `.txt` |
+| S2267-22 | journals.openedition.org/digitalmedievalist/2482 | 2026-12-02 | 200 | "around 20% of the variation" | `t_2482.html`, `collating.txt` |
+
+Refusals and dead ends in the continuation:
+
+| target | HTTP | note |
+| --- | --- | --- |
+| journal.digitalmedievalist.org/article/8065/galley/21038/download | 301 → 200 (journal front page) | legacy galley links now redirect to the OpenEdition home; article IDs 2494/2495/2497 under openedition 404, 2496 and 2482 work |
+| journals.openedition.org/digitalmedievalist/8065 | 404 | the DOI path is not the OpenEdition path |
+| hal.science/hal-01695903v1/file/main_HAL.pdf | 200 but an Anubis bot-check page | not used; the paper's text was read from the search return, and the package documentation from CRAN |
+| academic.oup.com/dsh/article/20/2/189/952585 (Windram et al. 2005) | paywalled | abstract only, recorded as "Found, not read" |
+| sciencedirect.com/science/article/abs/pii/S0039368106000161 (Eagleton and Spencer 2006) | paywalled | abstract only |
+| www.talesofcanterbury.org/GP/html/editorial/menu/index.html | 404 | no editorial index page |
+| api.openalex.org and api.semanticscholar.org lookups | 429 / budget exhausted | not retried; direct URLs and one search used instead |
+
+Files kept: all of the above under `generated/gather_2267/` (about 55 MB now); `salemans_full.txt` is a
+text extraction of the 1,096-page thesis (4.5 MB) and is kept because the note quotes it. `s.pdf`, the
+`t_*.html` files and the `.txt` extracts are ignored and regenerable; nothing above 1 GiB was written and
+no cleanup beyond two empty challenge files was needed.

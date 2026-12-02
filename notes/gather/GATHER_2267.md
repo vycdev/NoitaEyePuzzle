@@ -2,9 +2,12 @@
 
 Lane 3, step 2267, 2026-12-02. Read-only gathering. No test, script, score, simulation, fit, family
 narrowing or key was run; no eye input file was opened, hashed or searched; nothing was fitted to the
-eyes. Reading window 20:57–21:50 UTC, with note-drafting and receipt-checking interleaved from 21:20;
-closeout from 21:50 UTC. The 120-minute reading floor was **not met**: the measured window is about 53
-minutes of reading and the shortfall is recorded here rather than rounded up (see Limits).
+eyes. Reading ran in two sittings: 20:57–21:50 UTC (53 minutes) and 21:56–22:32 UTC (36 minutes, this
+continuation), with note-drafting and receipt-checking from 22:32 and closeout from 22:50 UTC. Measured
+reading is therefore about **93 minutes** against the 120-minute floor; the ~27-minute shortfall is
+recorded here rather than rounded up (see Limits, point 2). The continuation added seven bodies and
+thirty-two items without re-reading any body already listed; two of the seven (the Martijn study and
+Hoenen's distance paper) had been fetched in the first sitting but left uncredited, and are corrected here.
 
 Five-line summary for a non-specialist:
 
@@ -13,16 +16,17 @@ Five-line summary for a non-specialist:
    coincidence or from a copy that was corrected against a second book.
 2. The discipline measures agreement by counting *classes* of shared readings and then weighting each
    count by how easily that kind of change happens twice by accident: a reading that any scribe could
-   hit on independently counts for little or nothing, and agreement in an "indicative error" counts for
-   a lot.
+   hit on independently counts for little or nothing, an "indicative error" counts for a lot, and the
+   working filters discard 95–99% of the recorded differences before a tree is built.
 3. The published numbers show that raw agreement is a poor guide: in one study of Chaucer's Wife of
    Bath's Prologue, 2,217 of 6,748 recorded variants were dropped as probably coincidental or borrowed,
-   and five manuscripts that looked closely related turned out to share nothing but a habit of inserting
-   the same punctuation mark.
-4. Long blocks of agreement are real and are produced by identifiable causes: a copy made from two
-   exemplars switches family at a point in the text (documented switches at a specific line in three
-   traditions), and a copy of one exemplar drifts away from it slowly but then changes character at a
-   change of hand in the exemplar.
+   five manuscripts that looked closely related turned out to share nothing but a habit of inserting
+   the same punctuation mark, and six of the forty-six copies of one Old Norse poem share almost no
+   informative readings with anybody.
+4. Long blocks of agreement are real and have identifiable causes: a copy made from two exemplars
+   switches family at a measurable point (Chaucer's El at line 404, Reykjabók at chapter boundaries), a
+   copy of one exemplar drifts away at a change of hand in the exemplar, and a copy that shares few
+   variants with anyone cannot be placed at all — absence of agreement is its own diagnosis.
 5. Nothing was tested and no readable text appeared; every consequence for the eyes is written below as
    an unrun idea.
 
@@ -85,6 +89,29 @@ from one built on 16. Second, agreement does not have to come from a shared book
 several manuscripts produces agreement that is not genealogical, which is exactly what Ásgeirsson's
 Njáls saga deck and Robinson's Wife of Bath study both report.
 
+Salemans's dissertation turns the rule into an operational filter, and the filter is the most useful
+thing the discipline has for the question of *how much* agreement counts. His fourth basic principle is
+Greg's type-2 limitation in modern dress: a place is usable only if "all the text versions show at
+certain variation place together exactly two genealogically significant variants, which each occur in
+at least two text versions", and this "requires the presence of at least four text versions"; places
+with three or more competing readings "cannot be used immediately for chain development". Around that
+core sit eleven characteristics — single-word variation places, grammaticality, word class (nouns, main
+verbs, adjectives only, unless the word is in rhyming position), a ban on orthographic, inflectional,
+word-boundary and "trivial vowel" differences, a ban on names, archaisms, frequent words and clause
+headers — each of which can reject a place outright. Implemented as software, the filters are severe:
+"less than five percent of the variation formulas come through this filter", and of "tens of thousands
+of Lanseloet variants" only "a few hundred potential type-2 Lanseloet variations will remain which are
+worthwhile to check and study carefully". He also refuses the word *error* — "the term 'errors' has a
+negative connotation" — and speaks of "common (derived or unoriginal) changes"; the judgement is about
+direction, not about blame.
+
+Two of his cautions belong with the rule. Contamination is "too often used as a black box explanation
+for bias in the variant material": before invoking a second exemplar one must first ask whether the
+method and the variants are sound. And absence of evidence cannot be read as evidence of a clean text:
+quoting Dekker, "the absence of indications ... that a manuscript is not intermediate does not
+guarantee that the manuscript actually is intermediate". Both cautions are the same epistemic move the
+eye blocks invite, in the opposite direction.
+
 ## Stage 2 — measured agreement
 
 The clearest published numbers come from the coherence-based method applied to Mark 1:1. Agreement is
@@ -96,10 +123,28 @@ across the affiliations of its own witnesses is probably a slip: "if their close
 different reading, then the chance is that the reading in such a manuscript is a mistake." In Acts, the
 editors decided **7,213 of 7,638 variation units (94%)** on this pre-genealogical evidence alone.
 
-The Bayesian study of the *Martijn Trilogy* gives the other end of the scale: 18 witnesses, two datasets
-of **116** and **435** variation units, 100 million sampled stemmata per analysis, and an estimated
-scribal change rate of **0.247–0.698 changes per variation unit per copying event** — figures the authors
-themselves call "suspiciously high" against simulation-based estimates.
+The Bayesian study of the *Martijn Trilogy* (Moors and McCollum; eighteen witnesses, two datasets of
+**116** and **435** variation units) gives the other end of the scale: 100 million sampled stemmata per
+analysis, and an estimated scribal change rate of **0.247–0.698 changes per variation unit per copying
+event** — figures the authors themselves call "suspiciously high" against simulation-based estimates.
+Their traditional-algorithm arm is the more instructive number: the conflict-based method "required
+lowering the conflict threshold to 0.01 to generate any usable results" on the 116-unit set and still
+"encountered irreconcilable conflicts" at 0.0001 on the 435-unit set, and the expansion "rather than
+resolving the computational conflicts ... introduced even more 'anomalous variant locations'". Where
+the units are so contradictory, more evidence does not help; they read that as "genuinely
+contradictory" relationships, i.e. as mixture.
+
+A second measured study tests what the distance measures themselves can carry. Hoenen's multi-modal
+distance uses psycholinguistic letter-confusion matrices (visual, acoustic, motoric) as weights inside a
+Levenshtein distance and scores the resulting trees against three artificial traditions with known
+ground truth: *Parzival* (21 copies, 855 alignment lines), *Notre Besoin* (13, 1,035) and *Heinrichi*
+(64, 1,208). Across 6,732 parameter settings per tradition the best scores reached **69.35, 72.11,
+76.04 and 74.32** on the average-sign-distance measure, against **77 and 87** for the best entries of
+the original challenge — so a carefully weighted distance still did not beat the strongest existing
+answer. His post-hoc classification is the useful number for the eye question: of 422 deviations in the
+French and English sets, "roughly a third" were plausible visual confusions (127), 115 acoustic and 56
+motoric, "in conjunction roughly half (206) of the variation was subject to MMD weighting" — that is,
+about half of the differences between copies were not of the kind any letter-level model can explain.
 
 Two figures make the chance baseline concrete. Hall reports Roos & Heikkilä's scoring scale: 100% is a
 perfect match, 75% "the best achieved in practice", 60% "about average", and **50%** "the kind of score
@@ -141,6 +186,27 @@ what a mixed witness looks like when it is not cleanly split: Möðruvallabók "
 between the two classes" and is "almost equally closely related to all the more important manuscripts",
 while Oddabók "appears strangely inconsistent, following now the one, now the other class".
 
+**The switch point has its own statistic.** Windram, Howe and Spencer applied the maximum chi-squared
+method — borrowed from the detection of recombination in DNA — to the Wife of Bath material. A putative
+break-point is moved step by step along the pair of texts; at each point the numbers of differences on
+either side are compared with what a uniform rate would give, and "the site at which there is the
+greatest discrepancy ... is indicated as the most likely break-point". Two properties matter. The
+statistic supplies a *significance* for the peak, "taking into account the number of taxa", so a block
+can be told from "simply ... chance variation"; and it fails where the copy is a patchwork — the method
+"is not directly applicable where there is a mosaic ... or where there is more than one exemplar used
+throughout". In the Wife of Bath the peak landed at character 3384, "which corresponds to line 404 in
+the text and is the location most likely to be the site of manuscript recombination" — the same place
+Robinson's variant counts put the switch. Agreement between two independent methods (counts by group,
+and a sliding statistic that uses no group labels) is the strongest evidence in this note that a block
+boundary can be *located*, not merely noticed.
+
+Bordalejo's account of the same tradition adds the second diagnostic instance: Gg "has the tendency to
+shift positions in the stemmata, suggesting either a contaminated exemplar or multiple sources", and
+"both Gg and El share a relatively high number of this characteristic agreement below the archetype, an
+agreement that is both genetic and conflicts with the other textual characteristics these manuscripts
+present". The same witness can carry two true signals that point to different places, and the editor's
+job is to say which stretch belongs to which.
+
 **Two Armenian corrections.** In the Žamanakagrut'iwn tradition, W246 "was corrected against V" and
 M6605 "derives on this basis from C but was checked against A"; manuscript D's text continues after the
 group's colophon "in a second hand down to the year 1105" from manuscript E. The physical evidence of
@@ -177,12 +243,73 @@ copies of one ancestor share more derived readings, so strict parsimony invents 
 and the Langebek manuscripts, heavily contaminated by B readings, "appear far closer to the B manuscripts
 in Fig. 5 than they should".
 
+**Traditions where the copies barely agree at all.** Bordalejo and Robinson's *Manuscripts with Few
+Significant Introduced Variants* (2018) is the exact complement of the mixed-copy case, and it is the
+closest published analogue to a short text whose copies share only a few agreements. Four traditions are
+surveyed (Svipdagsmál, the *Canterbury Tales*, Dante's *Commedia* and 1 Peter in the Greek New
+Testament); in each, one or more witnesses fall into no family. In Svipdagsmál, six of the 46 copies
+"did not fit into any of the five groups", no variant is "shared by all six (or even any three or more of
+the six)", and the authors state the limit plainly: "this lack of positive evidence of affiliation within
+the six cannot prove a negative, that there is no affiliation". Next to Robinson's method of counting
+group readings this is the other half of the method: agreement supports a family, but the *absence* of
+agreement supports nothing at all, and the manuscripts concerned may be one line of descent or six.
+
+The same paper contains the arithmetic of too little evidence. In the *Commedia*, testing whether an
+exemplar α sits below the archetype and above two pairs of witnesses, only **31** of the **110,382**
+variants in 14,223 lines satisfy the three conditions, and "if one alters the query slightly ... the
+number more than doubles, to 67". Their conclusion is quantitative: "we are dealing with so few variants,
+among such a mass of variants ... that the addition or removal of just a few variants ... would change
+the numbers disproportionately". This is the first body in this note to state a variant-per-variant
+budget for a claim, as opposed to a percentage of group readings.
+
+The paper also settles a definitional argument that runs through the other bodies. For Salemans,
+significance is a property of the *kind* of change, decided a priori by the eleven characteristics. For
+Bordalejo and Robinson it is a property of *distribution*: "significant variants are defined entirely by
+how the variants are distributed across the whole tradition" — "if we find a number of variants which are
+present, over and over again, in the same distinctive pattern of witnesses, then those variants are
+significant". The two positions cannot both be right as stated, and the disagreement is the most useful
+thing this step found: a method that filters first can miss the one variant that carries the signal, and
+a method that counts distribution first can build a family out of a shared archetypal reading.
+
 ## Stage 5 — methods, and references followed
 
 Kapitan's experiment is the sharpest statement of how much the answer depends on what you count: 690
 characters over about 3,600 words per witness, 255 parsimony-informative (37%), and trees whose shape
 changes when two or three variants are added or removed; minor variants, 71% of one dataset's characters,
 "overwrite any potentially genealogical information carried by major variants".
+
+Camps and Cafiero's *Stemmatology* package is the algorithmic form of the common-error method, and its
+contamination test is exactly the "detect by removal" idea: "if a variant location is in conflict with a
+relatively large number of variant locations, it can be considered as unreliable, and ruled out of the
+further computations", with node degree centrality used to rank the conflicts; and "if removing one
+specific witness induces a significant decrease in conflictuality between variant locations, the
+function offers to label this manuscript as plausibly contaminated". The stemma itself comes from a
+disagreement algorithm "based on disagreements opposing at least two witnesses to at least two others",
+applied step by step with the descripti removed at each round. This is worth setting beside Robinson's
+threshold: one method asks how many of a group's readings a witness carries, the other asks whether the
+whole set of contradictions shrinks when the witness is deleted. The second is cheaper and needs no
+prior family at all.
+
+Two structural limits from the same handbook chapter bear on how any of these results may be read.
+Bootstrapping "provide[s] an estimate of how robust groupings are to the consequences of stochastic
+effects" and "do not provide a protection against systematic errors, for example in cases of model
+misspecification" — a well-supported branch can still be an artefact of the wrong model. And the normal
+way of giving a tree a direction, the outgroup, is unavailable: "it is generally not possible to use
+outgroups for the study of textual traditions", so rooting must come from external evidence or from "an
+understanding of the changes involved (i.e. if change X to Y is much more likely than Y to X)". An
+unrooted chain of agreement therefore has no built-in arrow; only the class of the change supplies one.
+
+What happens when the arrow is taken from elsewhere is visible in the coherence-based method. Its
+"textual flow diagrams" exclude hypothetical ancestors and route flow by closeness to the edition text,
+and the critics' account records the consequence: although the minuscule 0141 (c. 950) "is the direct
+exemplar of 821 (written some 600 years later), the textual flow diagrams actually reverse this, and show
+821 as the ancestor of 0141, because 821 differs from the Nestle-Aland text at only 27 points, while 0141
+differs at 28". Direction inferred from similarity to a chosen base text can invert a documented copying
+relation. Finally, the collation step itself has a measured error rate: re-collating the Caxton *Miller's
+Tale* gave 150 raw differences against the 79 "correctly isolated" by hand, with 24 missed and 15 of
+those unexplained — "around 20% of the variation", projected to "some 600 undetected variants" over the
+text — while the machine-assisted collation has "an inaccuracy rate of only 2%". The evidence that a
+study of agreement rests on is itself measured, and it is not perfect.
 
 The variant-graph literature shows the same problem one level down: an alignment table places tokens in
 the same column because they sit between the same matches, not because they match, so "aligned" and
@@ -191,15 +318,21 @@ several revision layers "cannot be visualised in any meaningful way" at all.
 
 From these bodies the most promising references were followed to: Hoenen's model paper (contamination as
 a second edge set, with three named types and a counting formula), the CBGM paper, Robinson's Wife of Bath
-analysis and O'Hara's Svipdagsmál challenge, Hall's sampling study, and the Martijn Bayesian study. Not
-followed, because blocked or not held: see "Found, not read".
+analysis and O'Hara's Svipdagsmál challenge, Hall's sampling study, and the Martijn Bayesian study. The
+continuation followed the citation trail one step further and read four bodies the first sitting had only
+seen cited: Salemans's thesis (the filter and the type-2 limitation), Hoenen's weighted-distance paper
+(what a letter-level distance can and cannot carry), the De Gruyter handbook's phylogenetics chapter (the
+maximum chi-squared method, bootstrap, rooting), and the two Canterbury Tales papers on apparatus and on
+witnesses with few variants. That trail ends here: the remaining named references (Chiesa's chapter,
+Spencer et al. 2003, Windram et al. 2005, Eagleton and Spencer 2006, Mink 2004, Trovato 2014) are
+paywalled or not held, and are listed in "Found, not read" rather than pursued through mirrors.
 
 ---
 
 ## Sources
 
-Fifteen rows, each a link and a body actually read (fourteen works; S2267-14 is four entries of one
-reference wiki, and S2267-15 is a collection of conference abstracts read in part).
+Twenty-two rows, each a link and a body actually read (twenty-one works; S2267-14 is four entries of
+one reference wiki, and S2267-15 is a collection of conference abstracts read in part).
 
 | ID | Source | What was read | Extent |
 | --- | --- | --- | --- |
@@ -218,6 +351,13 @@ reference wiki, and S2267-15 is a collection of conference abstracts read in par
 | S2267-13 | Adam Vazquez, "Transcribing and Collating for Digital Stemmatology. The Case of Troilus and Criseyde", *Digital Studies/Le champ numérique* 11(1) (2021): <https://pdfs.semanticscholar.org/b69b/1edc579a00ad4c0beddaef5a3b4e899b3c34.pdf> | the whole article: the 18 witnesses, the transcription levels, the base-text problem, Salemans's list of non-significant variants, the *soule/heart* and *syn/sith* cases, the two trees, the appendix of witnesses | full |
 | S2267-14 | *Companion to Stemmatology* wiki (University of Helsinki), entries "Contamination", "Error, indicative or significant", "Polygenesis", "Stemma": <https://wiki.helsinki.fi/xwiki/bin/view/stemmatology/Contamination>, `/Error%2C%20indicative%20or%20significant`, `/Polygenesis`, `/Stemma` | the four entries in full: Maas's dictum in German, Pasquali's vertical/horizontal, the Lachmann–Lucretius criticism, the *Leitfehler* definition and its two criteria, the definition of polygenesis, the history and formal definition of the stemma | full (four entries) |
 | S2267-15 | *Studia Stemmatologica IX: New Insights in Stemmatology* (Bergen, 30 June–1 July 2022), collection of abstracts: <https://www.uib.no/sites/w3.uib.no/files/attachments/studstem-9-abstracts.pdf> | the abstracts of Roos (uncertainty quantification), Hoenen (deep learning), Tresoldi (Bayesian walk-through), Stankovitsová (*Króka-Refs saga*), Bambaci (Hebrew Bible), Cugliana and Macé (as located); read for their statements on agreement and confidence | part (about a third of the 27 pages) |
+| S2267-16 | Ben J. P. Salemans, *Building Stemmas with the Computer in a Cladistic, Neo-Lachmannian, Way: The Case of Fourteen Text Versions of Lanseloet van Denemerken* (PhD thesis, Nijmegen, 2000), 1,096 pp.: <https://dbnl.org/arch/sale003buil01_01/> | chapters 1–3 (the six principles, the type-2 limitation, parallelism and contamination), §5.1–5.2 (comparison with Leendertz, Goossens and Hüsken–Schaars), §5.4 and the final remarks; read selectively, about a fifth of the book | part (text extraction of the whole, close reading of ~200 pp.) |
+| S2267-17 | Sofie Moors and Joey McCollum, "From a Computer-Assisted Stemma to a Phylogenetic Tree: The Medieval Dutch Martijn Trilogy by Jacob van Maerlant", *Anthology of Computers and the Humanities* 3: <https://doi.org/10.63744/vBRBHo3Hn4fX> | the whole article: the 1918 stemma, both computational arms, the conflict thresholds, the Bayesian setup, the results and the appendix's tree/clock priors | full |
+| S2267-18 | Armin Hoenen, "Multi Modal Distance — An Approach to Stemma Generation with Weighting" (proceedings copy, pp. 2105–2110; no venue line in the copy): local `generated/gather_2267/mmd.pdf` | the whole paper: the artificial gold-standard corpora, the weighted Levenshtein model, the modality matrices, 6,732 configurations per tradition, the ASD results and the post-hoc classification | full |
+| S2267-19 | Heather Windram and Christopher Howe, "Phylogenetics", ch. 8.1 of *Handbook of Stemmatology* (De Gruyter, 2020), CC-BY: <https://doi.org/10.1515/9783110684384-009>, chapter PDF at <https://pdfs.semanticscholar.org/a3c9/45b6d63ab572cb3566b1216ccc4bfc2f1daf.pdf> | §8.1.1–8.1.5 in full (history, methods, tree structure, reliability, extant ancestors, recombination and the maximum chi-squared algorithm, appropriateness) and §8.3 (phylomemetics) | §8.1 and §8.3 (about a third of the chapter) |
+| S2267-20 | Barbara Bordalejo, "Well-Behaved Variants Seldom Make the Apparatus: Stemmata and Apparatus in Digital Research", *Digital Medievalist* 14(1): 7 (2021): <https://doi.org/10.16995/dm.8065>; read from the PDF at <https://pdfs.semanticscholar.org/5b22/1d793e5e04cbdd0d66a53f8e5ca7477d5e44.pdf> | the whole article: the NEXUS/variant-matrix description, the 5,463 places of variation, homoplasy as "agreement by coincidence", the two Wife of Bath stemmata and the chi-square site, the VBase queries and the O variants | full |
+| S2267-21 | Barbara Bordalejo and Peter M. W. Robinson, "Manuscripts with Few Significant Introduced Variants", *Ecdotica* 15 (2018), 37–65: <https://zenodo.org/records/3344880> | the whole article: the definitional argument, the six unassignable Svipdagsmál copies, the O manuscripts of the *Tales*, the Commedia α query (31 of 110,382), the 1 Peter 4:16 case and the CBGM reversal | full |
+| S2267-22 | Barbara Bordalejo and Adam Vázquez, "You're Collating Just Fine and Other Lies You've Been Telling Yourself", *Digital Medievalist* 14(2) (2021): <https://journals.openedition.org/digitalmedievalist/2482> | the whole article: the debate over a priori significance, regularization and alignment, the Reeve's Tale example, the Troilus change of filiation, the Claremont Profile Method, the Caxton re-collation error counts and the tool comparison | full |
 
 ## Information
 
@@ -294,11 +434,43 @@ reference wiki, and S2267-15 is a collection of conference abstracts read in par
 | F2267-69 | S2267-7 | Twenty-two witnesses carry one or more of five "added passages" (32 lines); in Ha2 two are written in the margin, which is how import rather than descent shows. |
 | F2267-70 | S2267-7 | Ry1 imported the renumbering of the husbands but so few other AB readings "as to suggest that the scribe deliberately imported only major variants". |
 | F2267-71 | S2267-7 | After line 420 El agrees with the Dd/A readings 15 times in 24 places, against 7 with Cp, 5 with Bw and 4 with Ld2: "So high a rate of agreement cannot be chance." |
+| F2267-72 | S2267-16 | Type-2 limitation: a usable place shows exactly two competing readings, each in at least two copies, so "at least four text versions" are required. |
+| F2267-73 | S2267-16 | Places with three or more readings "cannot be used immediately for chain development", and Dearing's derivation of type-2 formulas from them is judged incorrect. |
+| F2267-74 | S2267-16 | The software filter passes "less than five percent of the variation formulas"; of "tens of thousands of Lanseloet variants" only "a few hundred" type-2 formulas remain. |
+| F2267-75 | S2267-16 | Rejected a priori: spelling, dialect, punctuation, word boundaries, clause headers, ungrammaticalities, nonsense, copy slips, names, archaisms, frequent words, synonymic and inflectional parallelism. |
+| F2267-76 | S2267-16 | All 54 Lanseloet formulas agree with one chain ("optimal consistency"), yet many branches have length 1; "a single variant can give us more information ... than a thousand others". |
+| F2267-77 | S2267-16 | Contamination is "too often used as a black box explanation for bias": first test the method and the variants, and only then invoke a second exemplar. |
+| F2267-78 | S2267-16 | A chain is unrooted, a stemma is the rooted form; direction needs a judgement about which reading is derived, or non-textual evidence. |
+| F2267-79 | S2267-17 | The conflict-based algorithm needed a 0.01 threshold to produce anything on 116 units and still met "irreconcilable conflicts" at 0.0001 on 435. |
+| F2267-80 | S2267-17 | A fourfold larger collation "introduced even more 'anomalous variant locations'"; the authors read the contradictions as genuine mixture, not as missing data. |
+| F2267-81 | S2267-17 | Bayesian sampling of 100,000,000 stemmata estimated 0.247–0.698 changes per unit per copying event, "suspiciously high" against simulation-based estimates. |
+| F2267-82 | S2267-17 | Fragmentary witnesses survive in 5–52% of units (Ant 5%, K 6%, W 18%, L 52%), and that, more than mixture, is offered as the cause of unstable placement. |
+| F2267-83 | S2267-17 | The tree prior raises the copying rate for 1350–1450 to the range glossed as one copy every 10–33 years, sets loss at 0.004–0.005, and targets ~7.5% survival. |
+| F2267-84 | S2267-18 | Gold-standard artificial corpora: Parzival 21 copies over 855 alignment lines, Notre Besoin 13 over 1,035, Heinrichi 64 over 1,208. |
+| F2267-85 | S2267-18 | Best average-sign-distance scores 69.35/72.11/76.04/74.32 against 77 and 87 for the best challenge entries: the weighted distance did not win. |
+| F2267-86 | S2267-18 | Of 422 deviations, 127 were plausibly visual, 115 acoustic, 56 motoric; "roughly half (206)" could be modelled as letter confusion at all. |
+| F2267-87 | S2267-19 | Bootstrap estimates robustness to site sampling but "do not provide a protection against systematic errors, for example in cases of model misspecification". |
+| F2267-88 | S2267-19 | Outgroups are "generally not possible" for texts; direction must come from external evidence or from the asymmetry of change X→Y against Y→X. |
+| F2267-89 | S2267-19 | In artificial traditions, extant ancestors sit at terminal nodes "of very short branches", not on internal nodes as a reader of the tree would expect. |
+| F2267-90 | S2267-19 | Maximum chi-squared slides a break-point and compares difference counts either side; the peak is the likely break-point, and the test fails for mosaics or multiple switches. |
+| F2267-91 | S2267-19 | Homology versus homoplasy is measured as fit to a tree; phylomemetic studies find branching descent "may even be as significant as it is in biological evolution". |
+| F2267-92 | S2267-20 | The Wife of Bath's Prologue has 5,463 places of variation after regularization, with witnesses numbered 0 to 88. |
+| F2267-93 | S2267-20 | Homoplasy is Manly and Rickert's "agreement by coincidence"; maximum parsimony "does not work well with highly contaminated traditions". |
+| F2267-94 | S2267-20 | Contamination is "a less significant issue" for the fifteenth-century Tales than for the Mahābhārata or the New Testament, whose traditions span centuries. |
+| F2267-95 | S2267-20 | El has two stemmata: before line ~400 it clusters with Hg and Ch, after it with Bo1, Ph2, Gg and Si. |
+| F2267-96 | S2267-21 | Six of 46 Svipdagsmál copies fit no group; no variant is shared by all six or any three; "lack of positive evidence ... cannot prove a negative". |
+| F2267-97 | S2267-21 | Significant variants are defined by distribution, not kind: variants "present, over and over again, in the same distinctive pattern of witnesses" are significant. |
+| F2267-98 | S2267-21 | Commedia: 31 of 110,382 variants meet the α-exemplar conditions, 67 on a relaxed query; "the addition or removal of just a few variants" swings the numbers. |
+| F2267-99 | S2267-22 | The Claremont Profile Method classified 1,385 Luke manuscripts from three sampled chapters and 196 test passages into fourteen groups. |
+| F2267-100 | S2267-22 | Troilus and Criseyde has no stemma because filiation shifts: Wynkyn de Worde follows Caxton's edition after line 547 but not before it. |
+| F2267-101 | S2267-22 | Re-collating the Caxton Miller's Tale: of 150 raw differences, 79 had been correctly isolated by hand and 15 were missed without explanation (~20% of the variation). |
+| F2267-102 | S2267-22 | Machine-assisted collation has "an inaccuracy rate of only 2%": three regularization mistakes found in the Miller's Tale since 2004. |
+| F2267-103 | S2267-22 | "Whether variants are polygenetic or monogenetic is not crucial": distribution, knowable only a posteriori, is "the essential factor" for significance. |
 
 ## Ideas
 
-Seven, none run. Each names its source, a prediction about the published glyphs or about how they were
-made, and a rough cost. None evaluates a formula at 83, 1,027, the window lengths or the panel counts.
+Eleven, none run. Each names its source, a prediction about the published glyphs or about how they
+were made, and a rough cost. None evaluates a formula at 83, 1,027, the window lengths or the panel counts.
 
 | ID | Idea | Prediction | Cost |
 | --- | --- | --- | --- |
@@ -309,6 +481,10 @@ made, and a rough cost. None evaluates a formula at 83, 1,027, the window length
 | I2267-5 | **Counter-affiliation scan** (from F2267-33). List every alignment that contradicts a message's own group and check whether the contradictions are contiguous or scattered. | A genuinely mixed copy contradicts itself in blocks; an artefact contradicts itself at random positions. | 45 min |
 | I2267-6 | **Drift prediction** (from F2267-29, -30). If one group descends from the other, its characteristic readings should be present in only a fraction of its members and its apparent distance from the archetype should shrink with copying. | Within-group agreement should decline away from the group exemplar, and later copies should look nearer the archetype than earlier ones. | 1–2 h |
 | I2267-7 | **Hand-versus-exemplar partition** (from F2267-51). If a shared hand made several of the panels, agreement in "accidental" classes (stroke order, spacing, mark placement) should track the hand while substantive agreement tracks the group. | Accidental-class agreement between messages by one hand regardless of East–West group; substantive agreement across hands within a group. | 1 h, shape-only, no naming |
+| I2267-8 | **Filter-first block count** (from F2267-74, -75). Before measuring any block length, discard aligned pairs whose differences fall in Salemans's rejected classes (punctuation, word division, clause headers, names, frequent words) and recount. | If most of the 246 pairs are of the rejected kinds, the blocks are artifacts of wide alignment; if they survive, the signal is in "substantive" classes. | 2 h, bookkeeping on published maps |
+| I2267-9 | **Easy-versus-hard divergence** (from F2267-96, -97 and the "diffraction" note in S2267-21). For each block, classify the minority reading as *harder* (archetypal, preserved by few) or *easier* (a simplification any copyist could hit). | Blocks where the divergent side is the easier reading are parallel change, not a mixed exemplar; blocks where it is harder are candidate archetypal retention. | 1–2 h |
+| I2267-10 | **Single-variant leverage** (from F2267-76, -98). For each East–West block, delete its single strongest agreement and recompute the group assignment. | If the split collapses when one pair is removed, the block rests on a single variant and should not be read as descent at Robinson's 60-versus-7 scale. | 45 min |
+| I2267-11 | **Detection by removal** (from the PCC.contam routine, F2267-77). Remove one message at a time and measure the change in cross-group contradictions among the remaining eight. | A genuinely mixed copy, when removed, lowers the total contradiction more than any other single removal; a clean copy does not. | 1–2 h |
 
 Method notes (not counted as ideas): a block boundary at a change of hand is a shift of exemplar and not
 a change of text; a counted agreement is only as strong as the class it belongs to; and a witness's own
@@ -320,7 +496,8 @@ affiliation is the baseline against which any single agreement must be judged.
 | --- | --- | --- |
 | Paolo Chiesa, "Stemmatology" (Handbook of Stemmatology, ch. 2) | <https://air.unimi.it/bitstream/2434/764026/2/Chiesa%20Stemmatology.pdf> | HTTP 403 (Cloudflare challenge) on three attempts, including a browser-like request; the chapter's stemma algebra and its "not an indicative error" passage are known here only from the search snippet |
 | Matthew Spencer, Barbara Bordalejo, Peter Robinson, Christopher Howe, "How reliable is a stemma? An analysis of Chaucer's Miller's Tale", *LLC* 18 (2003) | <https://academic.oup.com/dsh/article-abstract/18/4/403/1013903> | HTTP 403 at the publisher; its figures are used here only as reported by S2267-9 |
-| Ben Salemans, *Building Stemmas with the Computer…* (2000) | <https://dbnl.org/arch/sale003buil01_01/pag/sale003buil01_01.pdf> | one copy returned HTTP 429 (rate limit) and the repository copy HTTP 403; not retried |
+| Heather F. Windram, C. J. Howe, M. Spencer, "The Identification of Exemplar Change in the Wife of Bath's Prologue Using the Maximum Chi-Squared Method", *LLC* 20 (2005), 189–204 | <https://doi.org/10.1093/llc/fqi001> | paywalled at the publisher; only the abstract was seen. The method and its result are read here from S2267-19 and S2267-20. |
+| Catherine Eagleton and Matthew Spencer, "Copying and conflation in Geoffrey Chaucer's Treatise on the astrolabe", *SHPS* 37 (2006), 237–268 | <https://doi.org/10.1016/j.shpsa.2005.08.020> | paywalled (Elsevier); only the abstract and one review note were seen. |
 | Teemu Roos and Tuomas Heikkilä, "Evaluating methods for computer-assisted stemmatology…", *LLC* 24 (2009) | <https://www.cs.helsinki.fi/u/roos/st_jugend.pdf> | HTTP 403; the 50%/60%/75% scale is used here as reported by S2267-9 |
 | Gerd Mink, "Problems of a Highly Contaminated Tradition: The New Testament" (2004) | cited in S2267-2, S2267-6 | book chapter, not located openly; not attempted beyond the citation |
 | Manly and Rickert, *The Text of the Canterbury Tales* (1940) | cited throughout S2267-7, -8, -13 | not held; its groups are known here only through the later studies |
@@ -339,14 +516,19 @@ affiliation is the baseline against which any single agreement must be judged.
 - CollateX documentation and the Balisage paper's alignment-table discussion: read for one point (aligned ≠ matching) which S2267-12 states directly.
 - Leiden Medievalists blog post on scribal interference, the Goucher chronology page and the Manchester Medium essay on Caxton: background on printing and dating, deciding no item.
 - *Handbook of Stemmatology* search snippets and the Studia Stemmatologica IX abstracts page: used only to locate bodies.
+- Digital Medievalist landing pages that redirect to the OpenEdition journal front page (`/article/8065/`, `/article/id/8065/`, `/article/8066/galley/...`): navigation only; the article PDF was used (S2267-20).
+- The Academia.edu copy of Spencer et al. (2003) and the PhilPapers records for Eagleton and Spencer: bibliographic records, not bodies; no login was used to open a copy.
+- The Canterbury Tales Project editorial index (`/GP/html/editorial/menu/index.html`): 404; the stemma page itself was read in the first sitting (S2267-8).
 
 ## Limits
 
 1. **No eye contact.** No eye input file was opened, hashed or searched; no glyph, trigram, window or panel
    was counted, aligned or measured; nothing was fitted; no readable plaintext was produced or expected.
-2. **The reading floor was not met.** Measured reading ran about 53 minutes (20:57–21:50 UTC, with
-   fetches), against a 120-minute floor; the shortfall is recorded, not rounded up. Most bodies were read
-   in full rather than sampled, but the floor is not met and no claim to it is made.
+2. **The reading floor was not met.** Measured reading ran about 93 minutes across two sittings
+   (20:57–21:50 and 21:56–22:32 UTC, fetches included), against a 120-minute floor; the ~27-minute
+   shortfall is recorded, not rounded up. Most bodies were read in full rather than sampled, but the
+   floor is not met and no claim to it is made. The second sitting was undertaken as a continuation of
+   the same step (the first session ended early), not as a new step.
 3. **Two bodies are slide decks** (S2267-4, -5) and one is a reference wiki (S2267-14); they carry less
    argument than a paper and are weighted accordingly in the items.
 4. **Numbers are the sources' own.** No figure here was recomputed; the only arithmetic is quotation
@@ -358,3 +540,12 @@ affiliation is the baseline against which any single agreement must be judged.
    have strengthened stages 1 and 2.
 7. **Nothing here is a count of the panels**, and no source's agreement rate has been converted into an eye
    measurement.
+8. **Correction to the earlier sitting's bookkeeping.** Salemans (2000) was listed as blocked in the first
+   sitting's "Found, not read" table, but a 10 MB copy had in fact been fetched to `generated/gather_2267/s.pdf`
+   and only the failed 429 stub was checked. The thesis is now read and credited as S2267-16; the
+   "Found, not read" row has been removed rather than left standing. The two remaining paywalled rows
+   (Windram et al. 2005, Eagleton and Spencer 2006) were never fetched.
+9. **Two bodies are mirrors.** S2267-20 and S2267-19 were read from Semantic Scholar PDF copies because
+   the publisher endpoints 404'd or refused; the copies carry the publishers' pagination and licence lines,
+   and each is a single body, not an extra one. S2267-18's proceedings copy prints no venue line, so its
+   date and venue are not asserted here.

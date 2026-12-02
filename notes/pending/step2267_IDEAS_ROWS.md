@@ -5,12 +5,14 @@ agreement blocks and correction"). Full note: `notes/gather/GATHER_2267.md`; rec
 `results/gather_2267_20261202/receipts.md`. Lane 1 folds these into `notes/IDEAS.md`; this file is the
 only pending file this step touched.
 
-**Two-sentence summary.** I read fourteen bodies on textual criticism and stemmatology — how scholars
+**Two-sentence summary.** I read twenty-two bodies on textual criticism and stemmatology — how scholars
 measure agreement between hand-copied texts, how much of it is expected by chance, and how they detect a
 copy that was corrected against a second book — and found the published thresholds (about 60% of a
-group's distinctive readings means descent, about 20% contamination, about 7% chance) plus documented
-exemplar switches at a specific line in three traditions. Nothing was tested and no readable text
-appeared; the seven ideas below are unrun and stay in the reading lane.
+group's distinctive readings means descent, about 20% contamination, about 7% chance), an operational
+filter that discards 95–99% of recorded differences, a statistic that locates an exemplar switch to a
+single character, and a published limit case in which six of forty-six copies of one poem share almost
+no informative readings at all. Nothing was tested and no readable text appeared; the eleven ideas below
+are unrun and stay in the reading lane.
 
 Gathering mode: no test, script, score, simulation, fit, family narrowing or key was run; no Eye input
 file was opened.
@@ -24,8 +26,14 @@ file was opened.
 | G2267-5 | A witness's own affiliation, not a single agreement, is the baseline for judging any one reading. | Read the coherence-based method's diagnostic on Mark 1:1. | **NOTHING** (record only) | Θ's closest relative is 565 at 64% (125/195), then 700 at 51%; the nearest sharer of Sinaiticus's short reading sits at 37% |
 | G2267-6 | Copies converge on a standard text, erasing block structure. | Read the Hebrew Bible abstract and the 'variant drift' section. | **NOTHING** (record only) | "Controlled transmission" suppresses deviant readings; CD-variant presence falls from 122/153 in Cp to 38 in Ra1 |
 | G2267-7 | A faithful copy of a known exemplar still diverges in blocks, at hand-changes in the exemplar. | Read the Hadewijch A→B comparison. | **NOTHING** (record only) | Copy stays close, spikes at the exemplar's second scribe (~8,000 words), converges, then diverges at the third; genre changes had no effect |
+| G2267-8 | A usable variant place must split the copies exactly two ways, with at least two copies on each side. | Read Salemans's type-2 limitation and its rationale (Greg 1927). | **NOTHING** (record only) | Type-2 needs ≥4 copies; places with three or more readings "cannot be used immediately for chain development"; the implementation passes "less than five percent" of formulas |
+| G2267-9 | Significance decided a priori by the kind of change can discard the variants that carry the signal. | Read the disagreement between Salemans's eleven characteristics and Bordalejo–Robinson's distributional definition. | **NOTHING** (record only) | "significant variants are defined entirely by how the variants are distributed"; Commedia 31 of 110,382 variants meet an exemplar test, 67 on a relaxed query |
+| G2267-10 | A mixed copy can be found by deleting it and watching the overall contradictions fall. | Read the PCC.contam routine in Camps and Cafiero's package. | **NOTHING** (record only) | A witness whose removal "induces a significant decrease in conflictuality" is labelled "plausibly contaminated"; the tree algorithm opposes ≥2 witnesses to ≥2 |
+| G2267-11 | A block boundary can be located by a statistic, not only noticed. | Read the maximum chi-squared method and its Wife of Bath result. | **NOTHING** (record only) | Peak at character 3384 = line 404; the test "is not directly applicable" to mosaics or to more than one switch |
+| G2267-12 | Copies that share almost nothing are invisible to every tree method. | Read the six unassignable Svipdagsmál copies and the CBGM reversal. | **NOTHING** (record only) | 6 of 46 copies in no group, no variant shared by any three; flow diagrams reverse the documented 0141→821 relation on 27 versus 28 differences from the base text |
 
 Unrun ideas proposed (all in the note, none run): I2267-1 one-class concentration test; I2267-2
 independence weighting of the East–West split; I2267-3 boundary-at-a-clean-point test; I2267-4 chance
 floor for block length; I2267-5 counter-affiliation scan; I2267-6 drift prediction; I2267-7
-hand-versus-exemplar partition.
+hand-versus-exemplar partition; I2267-8 filter-first block count; I2267-9 easy-versus-hard divergence;
+I2267-10 single-variant leverage; I2267-11 detection by removal.
