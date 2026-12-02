@@ -3,7 +3,7 @@
 Second sitting, 2026-12-02. The first sitting (05:27–06:18 UTC) wrote the note, the timeline
 receipts and the first commit. This sitting read **only new sources**: nothing listed in
 `notes/gather/GATHER_2245.md` was re-opened except the two wiki bodies already cited, and then
-only to date a section or to answer the deck-cipher question.
+only to date sections and to answer the deck-cipher question.
 
 Clock samples (`date -u`, shell):
 
@@ -14,18 +14,18 @@ Clock samples (`date -u`, shell):
 | 06:20:48 | Korean commit list and `noita/RESEARCH.md` §24–26 |
 | 06:26:16 | 60-revision `deck` scan; 2022/2023 title enumerations |
 | 06:27:00 | Korean wiki page revisions |
-| 06:28:17 | 2026-01 window refused; `Game Lore` history read |
-| 06:30:18 | `eyesieve`/`eyestat` changelogs, Field Guide 5 |
-| 06:32:15 | keyspace ledger, `WAY_FORWARD`, `Mysteries and Oddities` |
-| 06:33:29 | EtienneMarec README + REPORT §5.1; Field Reports 173 and 207 |
-| 06:44 | reading closed; note tables and receipts |
+| 06:28:17 | 2026-01 window refused; repository README probes (both 404) |
+| 06:30:18 | keyspace ledger, `WAY_FORWARD`, `Mysteries and Oddities` |
+| 06:32:15 | EtienneMarec README + REPORT §5.1; Field Guides 2–3 |
+| 06:33:29 | Field Reports 173 and 207; CodeWarrior0 sections |
+| 06:34:36 | reading closed; note tables and receipts |
 
-Reading this sitting: **06:10–06:44 = 34 minutes** (the two receipt tables were written inside
-it). Writing and correction: **06:31–07:02 = 31 minutes**, overlapping the reading only in the
-tables. Whole step: 38 + 34 = **72 minutes reading**, 17 + 31 = **48 minutes writing/correction**.
-That is **48 minutes below the 120-minute reading floor** and falls short of the continuation's
-110-minute marker at 07:17; the note's clock section states this and `CLOCK.md` records the six
-refused archive windows.
+Reading this sitting: **06:10:24–06:34:36 = 24 minutes** (the two receipt tables were written
+inside it). Writing and correction: **06:31–06:36 = 8 minutes** for this sitting, overlapping the
+reading only in the tables. Whole step: 38 + 24 = **62 minutes reading**, 17 + 8 = **25 minutes
+writing/correction**. That is **58 minutes below the 120-minute reading floor** and **43 minutes
+below the continuation's 110-minute marker at 07:17**; the note's clock section states this and
+`CLOCK.md` records the six refused archive windows.
 
 ## Sources opened this sitting (all read 2026-12-02)
 

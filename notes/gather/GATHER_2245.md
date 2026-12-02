@@ -523,18 +523,19 @@ Each is a record claim or a glyph prediction with a rough cost; **none was run**
   stage 2 and 3 closed; 06:08 stage 4 and the corrections closed; 06:14 the tables, pending
   rows and receipts; 06:18 first commit.
 - Continuation: **06:10:24** second sitting opened by reading the existing note and `git log -3`;
-  06:19 the Japanese and Korean pages and the ten trackers; 06:21 the Korean log; 06:26–06:31
-  the 60-revision `deck` scan and the 2021/2022/2023 enumerations; 06:33–06:52 the 2022–2026
-  threads, the repositories and the field reports; 06:52–07:10 the tables added to this note;
-  07:10–07:20 pending rows, budget, commit and push. Receipts: `CONTINUATION.md`.
+  06:19 the Japanese and Korean pages and the ten trackers; 06:21 the Korean log; 06:26 the
+  60-revision `deck` scan; 06:27–06:34 the 2022–2026 thread windows, the repositories, the
+  changelogs and the field reports; **reading closed 06:34:36**; 06:34–06:36 the tables, the
+  pending rows, the budget check and the commit. Receipts: `CONTINUATION.md`.
 - Receipts in `results/gather_2245_20261202/`: `GREPS.md`, `WIKIGG_TIMELINE.md`,
   `WIKIGG_REVISIONS.tsv` (60 rows), `FANDOM_TIMELINE.md`, `FANDOM_REVISIONS.tsv` (31 rows),
   `REDDIT_READ.md`, `REPOS.md`, `EXPORT_METADATA.md`, `CLOCK.md`, `CONTINUATION.md`.
-- Reading: **38 minutes** in the first sitting and **42 minutes** in the second (06:10–06:52,
-  with the two receipt tables written inside it); writing and correction: **17 + 30 minutes**.
-  Total **127 minutes**, inside the three-hour limit, but **below the task's 120-minute reading
-  floor by 40 minutes** and below the continuation's 110-minute marker (which fell at 07:17);
-  reading stopped at 06:52, at 85 minutes after the 05:27 start. The cause is stated in
+- Reading: **38 minutes** in the first sitting and **24 minutes** in the second (06:10:24–06:34:36,
+  with the two receipt tables written inside it); writing and correction: **17 + 8 minutes**.
+  Total **87 minutes**, inside the three-hour limit, but **below the task's 120-minute reading
+  floor by 58 minutes** and below the continuation's 110-minute marker (which fell at 07:17);
+  reading stopped at 06:34, at 67 minutes after the 05:27 start. The cause is stated in
   `CLOCK.md`: the histories are small and were read whole, the remaining unread items are other
-  steps' Google Docs, and six archive windows refused. The five routes that refused are listed
-  with their attempts in `Limits`.
+  steps' Google Docs or pages behind a login, and six archive windows refused. The refusals are
+  listed in `Limits`.
+
