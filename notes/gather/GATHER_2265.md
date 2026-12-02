@@ -55,7 +55,7 @@ In one line: **the covers are a real maker artefact in the game's script carryin
 has a named author and a stated method from March 2022, but it was published as an uncertain recollection, the wiki
 copy two months later is unsourced, and no build note, gloss or maker statement about the rings exists anywhere.**
 
-> **Continuation note.** This step ran in four sessions (19:18–19:57, 19:55–20:25, 20:24–20:48 and 20:48–21:05 UTC,
+> **Continuation note.** This step ran in five sessions (19:18–19:57, 19:55–20:25, 20:24–20:48, 20:48–21:05 and 20:57–21:06 UTC,
 > 2026-12-02). The first session concluded that no community account of the reading existed; **the second session
 > found one**, through a Wayback capture that the first session had reported as missing, and the fourth dated its
 > first hours from earlier captures of the same thread. Corrections are carried in the sections
@@ -411,6 +411,26 @@ capture of vol. 3's Bandcamp page is **2022-03-31T16:31:25Z**, release day itsel
 no earlier capture; so the record still does not say where the poster saw the art, and the "pre-order page" guess in
 the continuation section above remains a guess (a dated negative, not a source).
 
+## Continuation 5 — the last route and a critic's list (session 5, 20:57–21:05 UTC)
+
+The continuation allowed reading to 21:08; two routes were left on the list. The **flipped-art thread** was tried
+once more: a Wayback CDX prefix scan over `reddit.com/r/noita/comments/*` filtered on "flipped" **timed out at 40 s
+with no bytes at 20:58** — the second dated failure of that route in this step (the first, a text-filtered scan,
+timed out at 20:51). It stays in "Found, not read" with two refusals now named.
+
+The one route that answered was the **music press**, named in "Found, not read" as a review rather than a maker
+statement, and it is worth one item: Tuonela Magazine's review of vol. 3 (2022-12-13) describes the album, its twenty
+tracks and its players and never mentions the ring, the runes or the cover design; its editor's picks of 2022-12-30
+then put that same cover third in a "Top 5 Album Covers" (F2265-46). Marked ▲ because the direct fetch returned only
+the page shell and the body was read through the search render of the same URL.
+
+What this adds is a reception fact and nothing about the glyphs: the cover was looked at closely enough by a music
+editor to be ranked as design, in the same year the reading was published, and it read to him as a picture. That is
+the mirror image of the makers' silence — the art was seen, and seen as art. A band interview on the same site
+(2023-01-06) was requested once and timed out; it is listed, not read.
+
+No shape was compared, no glyph counted and no number evaluated in this session.
+
 ## Corrections to earlier rows (kept beside the original, not overwritten)
 
 - **F2265-1 and the Stage 2 verdict are superseded (session 2).** The claim's earliest public trace is **not** the
@@ -499,6 +519,8 @@ screened or re-read and earn no new-source credit.
 | S2265-53 ○ | Steam Community guide ["Symbols, Glyphs, Cryptography"](https://steamcommunity.com/sharedfiles/filedetails/?id=3281214266), page HTML including comment nodes (195,940 bytes), re-read 2026-12-02 | Searched for album/soundtrack/cover in the body and the comments. ○ — the guide body is credited as S2208-54. |
 | S2265-54 ○ | Noita Dev Log (`devlog.noitagame.com`), read through its **RSS feed** `https://devlog.noitagame.com/rss` (24,871 bytes, 20 items) after the HTML answered 403, 2026-12-02 | Every item's title, date, link and body text; the binary string in the 2019-09-28 post. ○ — the 2019-09-28 post is credited as S2222-21; the feed as a route is new. |
 
+| S2265-55 ▲ | Tuonela Magazine, [review of *Noita (Official Soundtrack) vol. 3*](https://tuonelamagazine.com/review-from-grotto-noita-official-soundtrack-vol-3/) (2022-12-13) and its [2022 staff picks](https://tuonelamagazine.com/tuonela-magazines-annual-staff-picks-2022-bear-wisemans-edition/) (2022-12-30), read 2026-12-02 | The review body, tracklist, lineup, label line, and the staff-pick list's "Top 5 Album Covers". The direct fetch returned only the page shell (5,447 bytes), so the body text came from the search render of the same URL. |
+
 ### Screened, no new source
 
 The following were opened and are not counted as new bodies (either credited re-reads, or too thin to stand alone):
@@ -568,11 +590,13 @@ One passage making one point is one item.
 | F2265-44 | S2265-54 | The makers' devlog, reachable only through its RSS, holds 20 posts from 2019-06-22 to 2019-10-06 and stops there; it never mentions the soundtrack, an album, a cover, a rune or a glyph, its 2019-09-22 post (the day Bandcamp first carried vol. 1) is a kick-feature screenshotsaturday with no album word, and its 2019-09-28 thanks post ends with ten hyphen-separated five-bit groups that read A=1 to spell **BACKGROUND**. | The team's one maker-owned long-form channel ended before vols. 2–3, so no maker gloss of those covers could exist there — and in vol. 1's week the same team shipped an unglossed binary cipher on a public post, which is the nearest maker habit to the album rings anyone has published. **Separately new**: a channel closed to this step until the RSS route worked, and a string no earlier row decoded. |
 | F2265-45 | S2265-31 (the 17:50:03 and 20:30:40 captures of 2022-03-23) | The reading was posted as **comments**, not as the post's claim: at 17:50Z the post held only the method and had zero comments; by 20:30Z the poster's comments carried the phrase, the hedge "not too sure", the "Volume 3" reading and the Gurdjieff link, with a second reader already reporting the meditation-cube test. | The only published reading of a maker ring was assembled in public over about three hours, phrase last, with the source text and the hedge visible — which is why it names a key but never a glyph-by-glyph transcription. **Separately new (item 45, over the cap)**: a dated internal sequence of the thread no earlier row had, and the only evidence of how fast the reading formed. |
 
-**Item count.** Forty-five items against the task's cap of about 25. The twenty over the cap are F2265-26 … -45,
+| F2265-46 | S2265-55 | A Finnish music magazine reviewed vol. 3 on 2022-12-13 with no mention of runes, glyphs, a cipher or the cover design, and sixteen days later its editor ranked the same cover **third in his "Top 5 Album Covers" of 2022** | The cover circulated for nine months in the music press as *art* — praised as design, never described as carrying writing — which corroborates the one-page wiki footprint (F2265-41) from a non-wiki direction and makes "the ring is decorative" the default reading of every outlet that was not a player. **Separately new (item 46, over the cap)**: the only non-gaming review route read in this step, and the only reception evidence for the cover as design rather than as text. |
+
+**Item count.** Forty-six items against the task's cap of about 25. The twenty-one over the cap are F2265-26 … -46,
 and each is named "separately new" above because it rests on a body the first twenty-five did not use: the two
 Reddit threads, the two translation editions, the Steam feed, the three upload descriptions, the credit roll, the
 three new glyph surfaces, the key's file history, the alchemical altar, the Summit Q&A, the rune-font post, the
-whole-wiki census, the encyclopedia article, the discography and the devlog feed. They are not restatements or later
+whole-wiki census, the encyclopedia article, the discography, the devlog feed and the music-press review. They are not restatements or later
 sections of an already-counted body.
 
 ## Ideas (unrun; each has a prediction and a cost)
@@ -641,9 +665,11 @@ close **20:59**.
 | Session 3 writing — the census and devlog sections, three items, one idea, six source rows, the time and summary edits, receipts, ledger row, checks, commit | 20:39 → 20:48 | 9 |
 | Session 4 reading — the thread's capture list and its two same-day states (post at 25 minutes, comment chain at 20:30); the reader's archived profile shell; the wiki `AllPages` check for an unused-content page; the vol. 3 Bandcamp capture list; one timed-out CDX scan | 20:49 → 20:56 | 4 |
 | Session 4 writing — the first-hours section, one item, the source-row and time corrections, receipts, checks, commit | 20:56 → 20:59 | 3 |
+| Session 5 reading — the second CDX attempt on the flipped-art thread (timed out, 40 s, zero bytes); the Tuonela vol. 3 review and the 2022 staff picks, searched for cover/rune/glyph; one band interview requested and refused | 20:57:57 → 21:03 | 5 |
+| Session 5 writing — this continuation, one source row, one item, the receipts, checks, commit | 21:03 → 21:06 | 3 |
 
-**Measured reading 66 minutes (25 + 22 + 15 + 4), writing 35 minutes (13 + 10 + 9 + 3), total window 100 minutes
-(19:18:46 → 20:59).** The reading total is **below the task's 120-minute floor** and this step does not claim
+**Measured reading 71 minutes (25 + 22 + 15 + 4 + 5), writing 38 minutes (13 + 10 + 9 + 3 + 3), total window 107 minutes
+(19:18:46 → 21:06).** The reading total is **below the task's 120-minute floor** and this step does not claim
 otherwise; the continuation set a wall-clock reading cutoff of 21:08, i.e. 110 minutes after the start, and the
 reachable new routes were exhausted at 20:56 (the archive's own text search would not run, every search engine on
 this host refused or answered a bot check, and the remaining wiki bodies are disambiguation pages, redirect stubs or
@@ -680,5 +706,6 @@ uploaded there, and the encyclopedia article that does describe the unsolved eye
 `CLAIM_TIMELINE.json` (first edit, both archives, the 2025 restyling, the editor's four edits),
 `THREAD_FIRST_STATES.json` (the post at 25 minutes, the comment chain at 20:30, the profile shell),
 `ABSENCE_CHECKS.json` (the revision scans, the release-notes scan, the page inventory, the corpus and index
-counts), and this note's counts. Bulk pages stay under ignored `generated/gather_2265/` and are deleted after
+counts), `SESSION5_ROUTES.json` (the two timed-out archive scans and the one music-press body with its render caveat),
+and this note's counts. Bulk pages stay under ignored `generated/gather_2265/` and are deleted after
 the receipts are written (see the final message).

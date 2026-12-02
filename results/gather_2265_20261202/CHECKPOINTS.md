@@ -52,3 +52,13 @@ that closes them.
 - 20:51 wiki `AllPages` check: no unused-content page; a text-filtered CDX scan for the flipped-art thread times out
 - 20:55 vol. 3 Bandcamp CDX: earliest capture 2022-03-31T16:31:25Z, release day; no pre-release capture
 - 20:56 reading stops; 20:56-20:59 note, item row, time corrections, receipts, checks, commit
+
+## Session 5 (continuation 4)
+
+- `date -u` 2026-12-02T20:57:49Z — resumed; note and receipts read, git log -3 read.
+- 20:58:13Z — CDX prefix scan for the flipped-art thread: timeout 40 s, zero bytes.
+- 20:59:12Z — Tuonela vol. 3 review fetched (shell only); 2022-in-music interview timed out 25 s.
+- 21:00Z — note edited: continuation 5, S2265-55, F2265-46, item count 45 -> 46, time table.
+- 21:01Z — SESSION5_ROUTES.json written.
+- 21:03Z — checks, commit, push.
+- Reading 5 min, writing 3 min. Whole step: reading 71 min, writing 38 min, window 19:18:46 -> 21:06 (107 min).
