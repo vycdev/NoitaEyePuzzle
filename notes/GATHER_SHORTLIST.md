@@ -1,5 +1,51 @@
 # Gathering shortlist · December 2, 2026
 
+## Step 2253 refresh — the ranked twenty (December 2, 2026)
+
+Re-ranked after the Kalevala reading and the lane-1 corrections. No test was run, so the order is unchanged where
+nothing new bears on an entry; the two new rows are marked. Order is plausibility × cheapness; the binomial rung stays
+first because it is the cheapest untested *family* at 1,600 maps. Every entry is **unrun**.
+
+1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the 4/4
+   gate (1–2 h, own freeze). Cheap enough to run whole, and a clean UNSAT is the first count-based exclusion below rank 2.
+2. **I2246-1** (unrun) — One shared value between two letter-moves kills every Latin-square description at once
+   (25 min, naming-free). The cheapest decisive structural check the 2246 fold produced.
+3. **I2246-15** (unrun) — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle type, or
+   the whole diagonally-cyclic family dies (25–30 min, naming-free).
+4. **I2247-3** (unrun) — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not language,
+   would be the refutation; cycles now known to reach 40.
+5. **I2244-11** (unrun) — Kullback period scan at 83 labels over `p = 2…170` with a 1/83 null (1–2 h). The cheapest test
+   that can still refute a short period.
+6. **I2247-4** (unrun) — Rédei non-square branch only, 984 maps (45 min, naming-free). Cuts the Rédei screen by 62%.
+7. **I2246-2** (unrun) — Ratio cycle type: under the isolinear reading every ratio is a single 83-cycle (45–60 min).
+8. **I2243-1** (unrun) — Fixed-label census, family by family (90 min, naming-free). Read per family, not globally.
+9. **I2253-2** (unrun) — **New:** couplet-scale repetition test, verse against matched prose and verse nulls (1–2 h).
+   The Kalevala reading makes verse repetition a live prediction rather than a hunch; cheap because the nulls are text.
+10. **I2244-5** (unrun) — Repeat-bias existence test against a no-near-identity state-machine null (1 h). The only row
+    that tests the no-double mechanism rather than a family.
+11. **I2244-2** (unrun) — Return-distance ("hit") profile per candidate move (1–2 h). A minimum return distance of 2–6
+    would contradict every stateful story we hold.
+12. **I2247-5** (unrun) — Degree-≤7 priced as maps: five degree-≤5 orbits plus `x⁷` (2 h, one naming).
+13. **I2244-12** (unrun) — Halo test three to five glyphs past each window border (1–2 h). Tells a true shared state from
+    a clocked step at the only place the two differ.
+14. **I2246-20** (unrun) — Intercalate census per fit, 2×2 subrectangles (30 min per fit, naming-free).
+15. **I2244-15** (unrun) — Bit-structure audit: does any partition of the 83 labels survive all eighteen relabellings
+    (1–2 h). If one does, it is the first non-equality structure in the record.
+16. **I2243-3** (unrun) — Conjugacy menu test against the degree-≤7 shape list (60 min, naming-free).
+17. **I2246-14** (unrun) — Parker θ fit from the 246 aligned pairs (3–5 h, CSP). The one compact non-isolinear family
+    that survives the 2246 reading.
+18. **I2244-16** (unrun) — Depth-2 uniqueness arithmetic against the T-52 ladder (1 h). Bookkeeping, not a test.
+19. **I2247-8** (unrun) — Finnish double-letter budget: about 86 doubles expected in 1,027 letters, zero observed
+    (30 min, no naming). A cheap denominator for every Finnish-plaintext story.
+20. **I2253-6** (unrun) — **New:** retag published proposals by Finnish puzzle genre (the *Krypto* frame: given letters
+    plus a thematic clue) and see whether the genre predicts the arguments better than a "pure cipher" frame (1 h).
+
+Beyond twenty, in rough order: I2244-6 (2–3 h), I2244-1 (2–3 h), I2247-1 (`2^25.47`, own freeze, 3–4 h), I2247-2,
+I2246-3, I2246-16, I2246-5, I2244-10, I2243-2, I2243-4, I2244-4, I2244-18, and the eight step-2250 Finnish screens
+(I2250-1…-5, -9…-11) which are all cheap but need declared boundaries or formulas first. The 2245 rows folded by 2250
+are record work and are not ranked here.
+
+
 ## Step 2250 refresh — the ranked twenty (December 2, 2026)
 
 Re-ranked after the 2245/2246 folds and step 2247's corrections. Order is plausibility × cheapness; the binomial

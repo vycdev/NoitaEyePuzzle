@@ -1,0 +1,464 @@
+# Step 2253 · the Kalevala: metre, compilation, eye motifs, the game's borrowed names, and the lane-1 ledger corrections
+
+Gathering only. Nothing was tested, simulated, scored, fitted or run; no glyph was counted and nothing on the eyes
+was measured. Start `2026-12-02T11:00:30Z` (`date -u`); the clock was checked before every stage and is recorded in
+the clock section. Read-only fetches: public pages, no login, generic client string, all saved under the ignored
+`generated/gather_2253/`.
+
+Scope. This step takes the lane-1 place no gather note had read: the Kalevala itself. It is **not** the October crib
+work (`results/tier1_kalevala_*`, `notes/HOMOPHONIC_KALEVALA_SCREEN`), which used Kalevala text as a literal key or
+crib source; nothing here proposes another crib screen. It also does not re-read the bodies already credited for the
+metre (S2134-1…-9: Saarinen, Tarkka, Frog, Kallio on parallelism and alliteration) or for the Sampo, Väinämöinen and
+Louhi passages of the 1849 text (S2199-1…-49). What it adds is the poem's own metre read from the text, the editions
+and the collection history, the mythology of Tuonela and the evil eye, the *eye* question asked directly of the poem,
+the game's borrowed names, and three Finnish puzzle-history bodies. At most about 25 counted items; no arithmetic at
+83, 1,027, the window lengths or the panel counts.
+
+## Clock (`date -u`)
+
+Start `2026-12-02T11:00:30Z`.
+
+## Stage 1 — record check (struck before counting)
+
+`grep -ic` over `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/DEV_STATEMENTS.md`, `notes/GATHER_SHORTLIST.md` and
+`notes/gather/*.md` at `2026-12-02T11:01:44Z`, before any edit in this step:
+
+| Term | IDEAS | EYE_FACTS | DEV_STATEMENTS | SHORTLIST | gather files |
+| --- | --- | --- | --- | --- | --- |
+| Kalevala | 98 | 1 | 0 | 1 | 21 |
+| Kalevalamitta | 0 | 0 | 0 | 0 | 0 |
+| trochaic | 0 | 0 | 0 | 0 | 1 |
+| alliteration | 1 | 0 | 0 | 0 | 1 |
+| parallelism | 0 | 0 | 0 | 0 | 1 |
+| Sampo | 57 | 0 | 1 | 1 | 15 |
+| Väinämöinen | 5 | 0 | 0 | 0 | 1 |
+| Louhi | 15 | 0 | 0 | 0 | 1 |
+| Tuonela | 0 | 0 | 0 | 0 | 1 |
+| Kolmisilmä | 7 | 0 | 0 | 0 | 5 |
+| silmä | 14 | 0 | 0 | 0 | 30 |
+| Finnish mythology | 0 | 0 | 0 | 0 | 0 |
+| folk poetry | 0 | 0 | 0 | 0 | 1 |
+| SKVR | 0 | 0 | 0 | 0 | 2 |
+
+Already held, and therefore struck before counting:
+
+- **Metre, alliteration, parallelism, formulaic repetition, SKVR scale** — step 2134, [GATHER_2134](GATHER_2134.md):
+  S2134-1 (Saarinen, alliteration in 47.0% of first lines and 65.4% of parallel lines, formula "*Sanan virkko noin
+  nimesi*" 57 times), S2134-2 (Tarkka: eight syllables in four trochaic feet, flexible first foot), S2134-3 (Frog:
+  alliteration distinct from phraseological recurrence), S2134-4 (Kallio: singers repeat whole lines), S2134-5 (SKS
+  blog), S2134-6 (SKVR release: 89,247 texts 1564–1939), S2134-7 (Janicki's alignments), S2134-9 (English Wikipedia
+  *Kalevala* §Schemes). These are quoted, not re-read here.
+- **Sampo, Väinämöinen, Louhi in the poem** — step 2199, [GATHER_2199](GATHER_2199.md): S2199-1 (SKS 1849 text,
+  runos 10, 39–43), S2199-2 (Sampo commentary), S2199-14 (Harva 1943), S2199-23 (SKS "Sammon arvoitus"), S2199-26…-31
+  (Avoin Kalevala commentaries), S2199-40/-41 (1835 Kalevala parts I and II), S2199-46/-47/-49, and the Sampo/SKVR
+  information rows F2199-1…-66. The *sampo* as a machine with three mills, its forging and theft, and the 1835/1849
+  difference in its description are held there; this note adds only the collection dates and the edition framing.
+- **Kolmisilmä in the game** — step 2213, F2213-53 (S2213-31's "Kolmisilmä" page: final boss, alias "Three-Eye",
+  minions "resembling Kolmi's eyes"), plus F2213-52 (*Paha Silmä* as a quest item) and F2213-48 (orb-room volumes as
+  a Kalevala-style Finnish creation myth). Step 2218's F2218: `silmä`/`silmät` "0 on paper".
+- **Tuonela** — the only earlier hit is a magazine name (S2194-43, *Tuonela Magazine*), not the mythological place.
+- **Kalevala as crib source** — October's `results/tier1_kalevala_*` and `notes/HOMOPHONIC_KALEVALA_SCREEN`; not
+  reopened.
+
+**The question this step answers:** what the Kalevala itself, its metre and its compilation, and the Finnish mythology
+behind its names actually say about eyes, seeing, repetition and hidden text — and which eye vocabulary in Noita is the
+game's own invention rather than a borrowed Finnish motif?
+
+## Stage 2 — the poem and its metre (read from the text, then from published descriptions)
+
+The Finnish text used is the committed Project Gutenberg copy of the 1849 edition
+(`data/reference_texts/kalevala_finnish_pg7000.txt`, SHA-256 in `kalevala_manifest.json`), whose front matter is the
+Finnish Literature Society's own introduction to the 28th printing. Runos 1–5, 8–9, 15, 17, 40, 42–43, 49–50 were read,
+about 1,500 lines. The English side is Crawford's 1888 translation (`kalevala_english_pg5186.txt`), whose introduction
+was already credited at S2216-11; only cantos were read here, and no new source row is taken for it.
+
+Metre, from the text itself. The first two lines of the poem are the type case:
+
+> Mieleni minun tekevi, / aivoni ajattelevi (S2253-1, runo 1)
+
+Eight syllables each, falling rhythm, the first foot free (mie-le-ni is three syllables, so the line is trochee +
+trochee + trochee with a broken first foot). Line 3, `lähteäni laulamahan`, is nine; line 17, `Harvoin yhtehen yhymme`,
+eight. The description below says the first foot may carry three or four syllables, which is exactly what these lines
+show. Alliteration is in the first couplet (m–m, a–a) and in `sukuvirttä suoltamahan / lajivirttä laulamahan`
+(s–s, l–l); parallelism is the mechanism by which the second line re-says the first.
+
+Published description. The Sibelius Academy's music-history handbook (Oramo, Ilkka, "Kalevalamitta ja
+Kalevalasävelmä", *Musiikin historiaa*, 7.11.2005, updated 26.8.2021) states the rules the text shows:
+
+> "Kalevalamittainen säe on nelipolvinen trokee, jossa on yleensä kahdeksan tavua."; "Pitkä pääpainollinen tavu sijoittuu
+> aina runojalan nousuun ja lyhyt pääpainollinen sen laskuun paitsi ensimmäisessä runojalassa" (S2253-3)
+
+alongside the older formulation it quotes from Porthan (1766–78) and the two line types: "tasasäe" and "murrelmasäe",
+of which "Kalevalassa molempia tyyppejä on melkein yhtä paljon" (S2253-3). The same page says the first foot alone may
+hold three or four syllables, that a line may not end in a one-syllable word, that the second-to-last syllable should
+not be short, and that a word may not normally straddle the caesura ("kesuura") in the middle of the trochee.
+
+The Kalevala-language society's rule page states the two-part main rule in the sharpest form and adds the performance
+point:
+
+> "JOS SANAN ENSITAVU OSUU RUNOJALAN (trokeen) NOUSUUN (alkuun), SEN ON OLTAVA PITKÄ" and "JOS SANAN ENSITAVU OSUU
+> RUNOJALAN LASKUUN (loppuun), SEN ON OLTAVA LYHYT" (S2253-4); "Lausuttuna kuitenkin noin puolet Kalevalan säkeistä
+> ovat trokee-daktyylivoittoisia" (S2253-4)
+
+The Finnish Wikipedia article on *Kalevalamitta* gives the same rules with the printed exceptions and the edition counts
+that matter here: the first foot may be 3–4 syllables; a line is "yleensä kahdeksasta tavusta"; "Säkeen viimeinen tavu
+ei saa olla pitkävokaalinen. Säe ei myöskään voi loppua yksitavuiseen sanaan."; "Kalevalassa on lähes 300 sellaista
+murtosäettä, joissa sanojen kolmekin alkutavua joutuvat koronpoljennan kohteeksi" (S2253-5). The same article says the
+metre is reckoned to predate the Common Era, that Arhippa Perttunen's recorded poems contain about 2.7% metrical faults,
+"yhtä paljon kuin Lönnrotin Kalevalassa", and — the fact that matters most for repetition — that Lönnrot used
+parallelism far more than the folk poems did: "Kalevalassa kertoa on käytetty paljon runsaammin kuin kansanrunoissa"
+(S2253-5). An academic term-bank entry defines the metre as "vanhan suomalais-karjalaisen, vatjalaisen, liiviläisen ja
+virolaisen kansanrunouden runomitta, jonka perusrytmiikan luo nelipolvinen trokee", based "osin tavujen laajuuteen, osin
+painoon", with "alkusoinnun ja kerron runsas käyttö" (S2253-2, after Hosiaisluoma 2003).
+
+The metre in English scholarship. Piechnik's 2021 study quotes Kallio's summary: "a long syllable carrying the main
+stress should be placed in a metrically strong poetic position, and a short syllable carrying the main stress in a weak
+poetic position. This rule is most strict towards the end of a verse"; a verse is "typically … eight to ten syllables
+… organized in four poetic feet", and "occasionally, a line may have anywhere from five to twelve syllables" (S2253-22,
+quoting Kallio 2017: 334). The same study records Lönnrot's regularising: "he unified the metre, making it more regular
+and correct than in the original poems" (S2253-22, quoting Järvinen 2010: 77), and that Lönnrot "retained approximately
+95–97% of the original texts" (S2253-22, citing Kaukonen 1979: 72).
+
+What formulaic repetition implies for a long text. The poem's own machinery is repetition: a fixed speech formula,
+`Sanan virkkoi, noin nimesi`, recurs at dozens of points (three instances in the runo-3 stretch read here, S2253-1), and
+S2134-1's published count is 57 occurrences of one such formula. Parallel couplets re-say a line in different words
+(`kylvi maita, kylvi soita`; `Mäet kylvi männiköiksi, / kummut kylvi kuusikoiksi`, S2253-1 runo 2). Two consequences
+follow for any long text built this way, and they are the reason this belongs in the record: (i) a verse text carries
+many repeated *phrases* and whole lines at irregular offsets, so repeated material is the norm and not evidence of a
+copying mechanism; (ii) because the compiled epic is *more* repetitive than its oral sources (S2253-5, S2253-11), the
+repetition rate of any Kalevala-derived plaintext is a property of Lönnrot's editing as much as of the tradition.
+Tolkien's note on the verse, quoted by Piechnik, is the extreme case of (i): "meaningless syllables and even meaningless
+words that merely sound jolly are freely inserted" (S2253-22, quoting Tolkien).
+
+Crawford's translation cannot carry the metre, and the reason is a provenance fact read at Stage 3: the 1888 Crawford
+version was "probably based mainly on the German translation" (S2253-22), so its line shape is a translator's compromise
+twice removed from Finnish quantity. Kirby's 1907 version was the first direct from Finnish, and even it renders the
+parallelism "only partially" (S2253-22).
+
+## Stage 3 — compilation and editions
+
+The Finnish Literature Society's own introduction in the Gutenberg text gives the frame in four sentences:
+
+> "Kalevalan ensimmäinen painos ilmestyi vuonna 1835 … Uutta aineistoa kertyi runsaasti. Sen pohjalta Lönnrot julkaisi
+> Kalevalan toisen, laajemman version vuonna 1849. Eepoksessa oli nyt 50 runoa (22 000 säettä) ja se oli juonenkulultaan
+> yhtenäisempi kuin vanha Kalevala." (S2253-1, front matter; the space in "22 000" is the text's, and 22,000 is its
+> rounding of the 22,795 printed elsewhere)
+The Society's European Heritage Label page gives the difference in sources and authorship:
+
+> "The first edition of the Kalevala, called the Old Kalevala (1835), is primarily based on White Karelian material, but
+> the New Kalevala (1849) … had a much broader source, including Karelian, Finnish and Ingrian poems." and "Lönnrot
+> created the characters, the plot and edited the language of the poems." (S2253-6)
+
+The same page calls the 1835 material "primarily" White Karelian and the 1849 sources Karelian, Finnish and Ingrian;
+the Tietävä page "Kenen Kalevala on?" states the consequence bluntly: "suurin osa, erityisesti Kalevalan tärkein eeppinen
+runoaineisto, on tallennettu Suomen rajojen ulkopuolelta, Vienan Karjalasta", and the epic "on kokonaisuudessaan
+Lönnrotin kirjoittama" and "ei voida käyttää lähteenä historialliselle tiedolle" (S2253-13). The Finnish Wikipedia's
+summary of the same editorial work: Lönnrot "muokkasi niitä, yhtenäisti ja korjaili niiden kieliasua sekä siirsi joitain
+osia runoista toiseen paikkaan", and "Säkeistä kolme prosenttia Lönnrot runoili itse" (S2253-14).
+
+Collection. The Tietävä "Lönnrotin matkat" page dates the trips and the singers:
+
+> "Lönnrot lähti ensimmäiselle keruuretkelleen huhtikuussa 1828" … first trip "kaikkiaan noin 6000 säettä" … "Vuonna
+> 1833 … Neljäs keruumatka syyskuussa 1833 oli Kalevalan syntyhistorian kannalta käänteentekevä" … "Vuonnisessa hän
+> tapasi [Ontrei Malisen]. Ontrei lauloi Lönnrotille kahtena päivänä 800 säettä, niiden joukossa Sampo-jakson." …
+> "Latvajärven kylässä Arhippa Perttunen lauloi Lönnrotille kahden päivän aikana 4000 säettä pitkiä, kertovia runoja."
+> (S2253-7)
+
+The Tietävä "Kalevalan valmistuminen" page gives the workshop dates: two 1833 drafts (the *Sikermä-Kalevala* and the
+*Alku-Kalevala*), the Old Kalevala dated 28 February 1835, the new edition begun in earnest in May 1847, its preface
+dated at Laukko 17 April 1849 (S2253-8). "Viisi Kalevalaa" lists the five versions with verse counts: the 1833
+*Sikermä* (Lemminkäinen 825, Väinämöinen 1,867, Naimakansan virsiä 499), the 1833 *Runokokous Väinämöisestä* (5,052),
+the 1836–37 interleaved working copy, the 1849 epic (22,795) and the 1862 school abridgement (9,732) (S2253-9). The
+Finnish Wikipedia article prints 449 for the third *Sikermä* poem where the Tietävä page prints 499 (S2253-14 against
+S2253-9); the discrepancy is recorded as a printed-number conflict, not resolved here.
+
+Selection. "Työn haasteet" gives the number that makes the epic a selection rather than a corpus:
+
+> "On laskettu, että Lönnrot sai Kalevalan laajennetun version työstämisen aikaan käyttöönsä 130 000 uutta säettä,
+> aikaisempien lisäksi. Lopulliseen eepokseen tästä uudesta aineistosta päätyi lopulta, Lönnrotin muokkaamana ja
+> sovittamana, vain vajaa kuudennes (22 795 säettä)." and Lönnrot's own line: "Nykyisin koossaolevista runoista
+> voitaisiin saada seitsemänkin Kalevalaa, kaikki erilaisia." (S2253-10)
+
+Editing method. "Lönnrotin toimitustavat" describes what he actually did: he converted Karelian and Finnish dialects to
+a standard language, combined verses, themes and characters, "esitti samasta runosta useita versioita", and "käytti
+kansanrunoa runsaammin [kertoa]" — the parallelism charge for which he was criticised; he worked by a "parhaimman runon
+periaate" (the best-poem principle) and held a period notion of authenticity in which a text that *sounded* folk was
+authentic (S2253-11). The single-poem case study shows the mechanism at line level: a 23-line 1832 field note of the
+lament *En ole musta, luonnon musta* supplied five lines "sellaisenaan, muuttaen vain oikeinkirjoitusta" to the Old
+Kalevala, where Lönnrot placed them in the Aino story — "Kielellisen yhtenäistämisen sijaan merkityksellisempi muutos on
+uusi runoyhteys" (S2253-12). The same page notes that the parallelism "auttoi lukijoita ymmärtämään runon sisältöä"
+(S2253-12).
+
+Reception and language. The Old Kalevala was printed in 500 copies that took twelve years to sell; Gottlund objected
+that it "had very little to do with actual folk poetry"; Jacob Grimm lectured on it in 1845 (S2253-14, reception
+section). Its language is eastern Finnish and White Karelian dialect, standardised; it uses no b, c, d, f, q, w, x, z
+or å, and 184 words are first attested in the Old Kalevala (S2253-14, language section). SKS's account of the
+Karelian-ownership dispute records the modern critique that Lönnrot's standardisation removed the poems' local
+linguistic character (S2253-13).
+
+Three editorial facts therefore bear on any use of "Kalevala text" as a plaintext model: (i) the 1849 text is a
+selection of about one-sixth of the new material available to Lönnrot (S2253-10); (ii) about 3% of its lines are
+Lönnrot's own (S2253-14), and 95–97% of the rest is retained folk text (S2253-22); (iii) its repetition is heavier than
+the sources' (S2253-5, S2253-11).
+
+## Stage 4 — eye and seeing motifs
+
+The poem's eye vocabulary is a body-part and gaze vocabulary. A grep of the full 1849 etext returns 88 verse lines
+containing `silmä` or a compound; the lines read fall into five groups, quoted here:
+
+1. **Eyes as the measure of a person.** Väinämöinen sizes up the tiny man from the sea by his eyes: "on miesi
+   näkemiänsä, / uros silmänluontiansa" (runo 2). The man then grows to a giant whose eyes are a fathom apart:
+   "syltä oli silmien välitse" (runo 2, S2253-1). Crawford keeps the giant but drops the eye measure (English "of the
+   height of seven fathoms" belongs to a tree, not the giant; S2253-1/Crawford).
+2. **Blindness as the marked eye state.** The herdsman who kills Lemminkäinen is "Märkähattu karjanpaimen, / ukko
+   Pohjolan sokea" (runo 14) and "Untamolan umpisilmä" (runo 15); the mother of the nine diseases is "Tyttö oli Tuonelan
+   sokea, / Loviatar, vaimo vanha … ulappalan umpisilmä" (runo 45, S2253-1). `umpisilmä` (closed-eye) is an epithet of
+   the two most dangerous figures in the poem.
+3. **Eyes made bright, and eyes put out.** The wedding bath: "pese pääsi pellaviksi, / silmäsi lumisiruiksi … pesi silmät
+   sirkeäksi, / silmäkulmat kukkeaksi" (runo 18); the eagle's "silmät selvänä tulena" (runo 19). Against that, a
+   banishment spell orders "Isännältä silmä kaiva, / emännältä pää murota … silmät käännä kellellehen" (runo 17) —
+   blinding is a curse, not a reveal.
+4. **Tears and ornament, not sight.** "sinisilkit silmiltäni" (Aino, runo 4), "veikon silmät vettä vuoa" (runo 4),
+   "itku silmähän tulevi" — the eye as the seat of weeping and of jewellery, the commonest use in the poem.
+5. **No three-eyed figure.** The 1849 text contains no form of `kolmisilmä` at all (grep over the etext: zero). The
+   Finnish Wikipedia has no mythology article on a three-eyed being: a site search for *kolmisilmäinen* returns 22 hits,
+   every one a modern pop-culture reference (the Simpsons' three-eyed fish Blinky, the three-eyed raven of *Game of
+   Thrones*), none Finnish (S2253-15/16/17/18/19/21 search, 2026-12-02).
+
+The mythology reference. Tuonela is the land of the dead, and what is valuable there is **knowledge**: "Tuonelassa oli
+myös arvokasta tietoa … Tätä tietoa saattoi havitella jo eläväkin 'käymällä Tuonella'"; the route is a trance ("langeta
+loveen") or a deception of Tuoni's maid, and Väinämöinen's journey is the epic's model (S2253-16). Louhi is "Pohjolan
+akka", the mistress of Pohjola, whose tasks for suitors include forging the Sampo and shooting "Tuonelan joutsen"
+(S2253-18). The Sampo is a mill with three working sides (flour, salt, money), forged by Ilmarinen, stolen by the three
+heroes and broken in the fight; Finnish scholarship has read it as a world pillar (Harva, Setälä), and one 1960
+newspaper proposal (Pentti Pajunen) read it as a **rune stone** because the poems say Väinämöinen "forged words" —
+a proposal the encyclopaedia records without support (S2253-15). The evil eye is the Finnish folk-belief eye: "Suomessa
+monet ongelmat, kuten lapsen kierosilmäisyys, painajaiset, seksuaaliset ongelmat ja karjan sairastuminen, on laitettu
+pahan silmän syyksi. Saunaa ja loitsuja on käytetty pahan silmän vaikutusten poistamiseen." (S2253-17). It is a gaze
+that harms; nothing in it reads or reveals.
+
+**Dated negative, 2026-12-02:** no eye that writes, no eye that is read, and no three-eyed figure occur in the 1849
+poem or in the Finnish mythology bodies read. The poem's eye figures are measured, blind, washed or put out; the
+mythology's eye is the evil eye that harms. The heroic "eye" of the game — an eye that emits a beam and reveals hidden
+things — has no counterpart in this material.
+
+## Stage 5 — the game's borrowed frame
+
+No committed copy of the game's entity or localisation files exists in this clone: the October localisation lookup
+(`notes/OCTOBER_LOCALIZATION_ACCESS_20261012.md`, `notes/HISTORICAL_LOCALIZATION_LOOKUP_20261016.md`) is a negative
+locator, and no `common.csv`, entity XML or `data.wak` is tracked. The readable substitute is the live wiki.gg API,
+which is not IP-blocked for `api.php` (2251 recorded HTML pages auto-blocked). The boss page itself is already credited
+at S2213-31; the three **part** pages are new and are read here through the same API (S2253-23):
+
+| Name | Alias | Internal id | Where | What it is |
+| --- | --- | --- | --- | --- |
+| Kolmisilmä | Three-Eye | — | The Laboratory | the final boss; guards the Sampo; summons "Kolmisilmän apuri" minions "resembling Kolmi's eyes" |
+| Kolmisilmän apuri | Three-Eye's Helper | — | summoned | the eye-shaped minions |
+| Kolmisilmän koipi | Three-Eye's Legs | `boss_limbs` | Pyramid | a boss made of the legs; drops a Tier-4 no-shuffle wand, health, spells |
+| Kolmisilmän silmä | Three-Eye's Eye | `boss_robot` | Power Plant | a robot boss with rocket barrages and a "red plasma beam"; drops the **Spatial Awareness** perk |
+| Kolmisilmän sydän | Three-Eye's Heart | `boss_meat` | (Meat realm) | a meat boss with homing orbs |
+
+Three observations. (i) The names are display-level Finnish: the entity ids in the same infoboxes are English
+(`boss_limbs`, `boss_robot`, `boss_meat`), so `Kolmisilmä` is a surface name, not a code identifier. (ii) The
+eye-named boss is a **machine**: `boss_robot`, a robot whose attacks are rocket barrages and a red plasma beam, and the only one of the
+two arena part-bosses whose death drops a perception perk ("Spatial Awareness"); the Heart boss, by contrast, closes
+its eye to become invulnerable — "During this, the boss' eye will be closed and impervious to all damage" (S2253-23).
+(iii) The eye motif the game builds is an *emitter and
+revealer*: the Paha Silmä item "projects a malevolent glare" and emits a plasma beam, and "Certain invisible enemies
+will be revealed when Paha Silmä is nearby" (S2208-51, the item's glare and beam are already F2208-89; the reveal line
+extends it, read 2026-12-02). None of the three observations derives from the Kalevala: the poem's `silmä` figures are blind, and the
+epic has no three-eyed being.
+
+## Stage 6 — Finnish puzzle and cipher history (the remaining lane-1 place)
+
+No Finnish-language article exists for cipher history as such. A title search for *salakirjoitus* returns only
+"Salaus", "Caesarin salakirjoitus" and "Dorabellan salakirjoitus"; *Kryptografia* and *Salakirjoitus* have no articles;
+*Viestitiedustelu* has none, and *Radiotiedustelu* is a 1,805-character general piece on signals intelligence with no
+Finnish case (S2253-26, S2253-27; searches 2026-12-02). The Finnish cryptology article (*Kryptologia*) was read at 2250
+and contains no entropy, redundancy or unicity term; the cryptanalysis article (*Kryptoanalyysi*) is the general
+al-Kindi-to-Europe history (S2253-26). This is a dated negative on "Finnish cipher history" as a body of Finnish-language
+text.
+
+What Finland does have, in the record read here, is a **puzzle** history, and it is closer to the panels than the cipher
+history is:
+
+- The first Finnish crossword was published in *Nuori Voima* on Thursday 5 February 1925; the same day *Helsingin
+  Sanomat* and *Uusi Suomi* announced that the first crossword would appear in *Suomen Kuvalehti* on 7 February 1925,
+  signed "Suometar" (identified as Seere Salminen); the first Finnish picture crossword was by the chess master Osmo
+  Kaila in *Helsingin Sanomat* on 20 March 1955 (S2253-24).
+- The Finnish crossword family includes a puzzle type named **Krypto**: "jokaiseen tyhjään ruutuun on merkitty siihen
+  kuuluvaa kirjainta vastaava numero; ratkojan on pääteltävä, mikä kirjain kutakin numeroa vastaa", and without the
+  usual picture clue it is "sokkokrypto" (blind crypto) (S2253-24). That is a native Finnish puzzle whose task is
+  exactly a glyph/number-to-letter substitution.
+- The Finnish folklore archive's riddle card index holds "noin 120 000 suomalaista arvoitusta", and the riddle is
+  defined by deliberate misleading ("Kysyjä toivoo kuulijan ymmärtävän arvoituksen väärällä tavalla") (S2253-25).
+
+One lexical caution, dated 2026-12-02. The string `silma` (without *ä*) occurs twice in the 1849 text — Joukahainen's
+mother's warning "Siellä silma lauletahan" (runo 3) and God's instruction in the Loviatar birth spell "Siellä silma
+tarvitahan" (runo 45) — and the critical *Avoin Kalevala* edition of runo 45 keeps it distinct from `silmä`, which it
+spells with *ä* four times in the same runo. No gloss for `silma` was found in the commentary passages read, and the
+sense is left **UNKNOWN** here; it is not counted as an eye motif. (The Avoin Kalevala runo-45 TEI was fetched whole;
+runo 3's TEI returned 131 bytes and is listed under "Found, not read".)
+
+## Sources
+
+Read 2026-12-02 UTC. All bodies are public and no-login; pages were fetched once, saved under `generated/gather_2253/`
+and read there. "New" means no earlier gather note credits the body.
+
+| ID | Source | What was read | Why it is here |
+| --- | --- | --- | --- |
+| S2253-1 | Kalevala (1849), compiled by Elias Lönnrot, [Project Gutenberg #7000](https://www.gutenberg.org/ebooks/7000); committed copy `data/reference_texts/kalevala_finnish_pg7000.txt` (SHA-256 `23e57fdc…83631`), front matter from the SKS 28th printing | SKS introduction (editions, provenance); runos 1–5, 8–9, 15, 17, 40, 42–43, 49–50, about 1,500 lines; grep for `silmä`, `silma`, `kolmisilmä`, `sokea` over the whole etext | The poem itself: metre, eye vocabulary, stored-word and lock metaphors, Sampo and Tuonela passages |
+| S2253-2 | Tieteen termipankki, [Kirjallisuudentutkimus: kalevalamitta](https://tieteentermpankki.fi/wiki/Kirjallisuudentutkimus:kalevalamitta) (page last modified 2017-02-28; entry after Hosiaisluoma 2003) | definition, explanation, the runo-3 example, Kuusi citation | An academic term-bank definition of the metre, independent of the music handbook |
+| S2253-3 | Ilkka Oramo, [Kalevalamitta ja Kalevalasävelmä](https://muhi.uniarts.fi/kalevalamitta-ja-kalevalasavelma/), *Musiikin historiaa* (Uniarts/Sibelius Academy), 7.11.2005, updated 26.8.2021 | the metre section, Porthan quotes, the four-rule summary, the 5/4 melody section | The fullest published statement of the rules found, with the sung/spoken distinction |
+| S2253-4 | Kalevalaisen Runokielen Seura, [Kalevalamitan perussäännöt](http://www.karuse.info/index.php?option=com_content&view=article&id=8&Itemid=19), undated | the two-part main rule, additional rules, the spoken "trokee-daktyyli" note | A practitioner's statement of the strict classical rules (KaRuSe is the strict society) |
+| S2253-5 | Finnish Wikipedia, [Kalevalamitta](https://fi.wikipedia.org/wiki/Kalevalamitta) | whole article (15,230 characters): rules, exceptions, the 2.7% fault figure, the two societies, the "kerto" section | The only body read that states Lönnrot used *kerto* more than the folk poems, and the Perttunen fault rate |
+| S2253-6 | Suomalaisen Kirjallisuuden Seura, [Kalevala – European Heritage Label](https://www.finlit.fi/en/about-us/kalevala-european-heritage-label/) (label awarded 2024) | whole page | SKS's own dated statement on the two editions' sources and Lönnrot's authorship |
+| S2253-7 | SKS Tietävä, [Lönnrotin matkat](https://tietava.finlit.fi/matkalla-kalevalaan/elias-lonnrot/lonnrotin-matkat/), undated | whole article | The collecting trips and the named singers, with verse counts |
+| S2253-8 | SKS Tietävä, [Kalevalan valmistuminen](https://tietava.finlit.fi/matkalla-kalevalaan/kalevala-on-prosessi/kalevalan-valmistuminen/), undated | whole article | The workshop dates, the 1833 drafts, the 1847–49 composition |
+| S2253-9 | SKS Tietävä, [Viisi Kalevalaa](https://tietava.finlit.fi/matkalla-kalevalaan/kalevala-on-monta/viisi-kalevalaa/), undated | whole article (list of versions and verse counts) | The five versions with counts, including the 1862 school edition |
+| S2253-10 | SKS Tietävä, [Työn haasteet](https://tietava.finlit.fi/matkalla-kalevalaan/kalevala-on-monta/tyon-haasteet/), undated | whole article | The 130,000-verse figure, the one-sixth selection, "seven Kalevalas" quote |
+| S2253-11 | SKS Tietävä, [Lönnrotin toimitustavat](https://tietava.finlit.fi/matkalla-kalevalaan/kalevala-on-prosessi/lonnrotin-toimitustavat/), undated | whole article | Lönnrot's editing practice: standardisation, combination, the best-poem principle |
+| S2253-12 | SKS Tietävä, [Erään runon julkaisuprosessi](https://tietava.finlit.fi/matkalla-kalevalaan/kalevalan-lukijat/eraan-runon-julkaisuprosessi/), undated | whole article | A line-level case study of reuse and recontextualisation (the Aino lament) |
+| S2253-13 | SKS Tietävä, [Kenen Kalevala on?](https://tietava.finlit.fi/matkalla-kalevalaan/kalevala-on-monta/kenen-kalevala-on/), undated | whole article | The Karelian-source and ownership critique; "wholly Lönnrot's composition" |
+| S2253-14 | Finnish Wikipedia, [Kalevala](https://fi.wikipedia.org/wiki/Kalevala) | history, collection, composition, publications, reception, language, structure, translations, mystics sections (selected; 54,222-character extract) | Dates and counts (32/12,078; 50/22,795; 3% own lines), language, the 62 translations and the 2009 Karelian one, Ervast |
+| S2253-15 | Finnish Wikipedia, [Sampo (Kalevala)](https://fi.wikipedia.org/wiki/Sampo_(Kalevala)) | introduction, research history, Kalevala section, interpretations | The Sampo's construction, the 1832/1833 collection dates, the three mills, the rune-stone interpretation |
+| S2253-16 | Finnish Wikipedia, [Tuonela](https://fi.wikipedia.org/wiki/Tuonela) | whole article | The land of the dead, the knowledge motif, the trance route, Väinämöinen's journey |
+| S2253-17 | Finnish Wikipedia, [Paha silmä](https://fi.wikipedia.org/wiki/Paha_silm%C3%A4) | whole article | The Finnish evil-eye belief: harms, sauna and spells, children and cattle |
+| S2253-18 | Finnish Wikipedia, [Pohjola (Kalevala)](https://fi.wikipedia.org/wiki/Pohjola_(Kalevala)) | whole article | Louhi as Pohjolan akka, the suitor tasks including the Tuonela swan |
+| S2253-19 | Finnish Wikipedia, [Väinämöinen](https://fi.wikipedia.org/wiki/V%C3%A4in%C3%A4m%C3%B6inen) | introduction and the literary-history section (20,904 characters) | The figure's documented history from Agricola 1551 to Lönnrot's 1827 dissertation |
+| S2253-20 | Finnish Wikipedia, [Ilmarinen](https://fi.wikipedia.org/wiki/Ilmarinen) | whole article | The smith as original sky god, forger of the Sampo, the golden bride, the false sun and moon |
+| S2253-21 | Finnish Wikipedia, [Suomalainen mytologia](https://fi.wikipedia.org/wiki/Suomalainen_mytologia) | whole article (7,616 characters) | The mythology frame, Kuusi's period theory, the metre as memory aid |
+| S2253-22 | Iwona Piechnik, [Finnic tetrameter in J.R.R. Tolkien's *The Story of Kullervo* in comparison to W.F. Kirby's English translation of the *Kalevala*](https://ejournals.eu/en/journal_article_files/full_text/018ecedf-c9a4-72c1-bf16-2021233cb1e6/download), *Studia Linguistica Universitatis Iagellonicae Cracoviensis* 138 (2021): 201–220, doi:10.4467/20834624SL.21.016.14744 | abstract; §§I–III and the metrical comparisons (pp. 201–215 of 20) | The English-language scholarly statement of the metre; the 95–97% retention figure; Crawford's German basis; Kirby's partial parallelism; Tolkien's remark |
+| S2253-23 | Noita wiki.gg, the three part-boss pages [Kolmisilmän koipi](https://noita.wiki.gg/wiki/Kolmisilm%C3%A4n_koipi), [Kolmisilmän silmä](https://noita.wiki.gg/wiki/Kolmisilm%C3%A4n_silm%C3%A4), [Kolmisilmän sydän](https://noita.wiki.gg/wiki/Kolmisilm%C3%A4n_syd%C3%A4n), read through `api.php` (redirects from the unaccented titles) | infoboxes and behaviour sections | The names, aliases, internal ids, spawns, drops, and the closed-eye invulnerability line |
+| S2253-24 | Finnish Wikipedia, [Sanaristikko](https://fi.wikipedia.org/wiki/Sanaristikko) | whole article (7,247 characters) | Finnish puzzle history: the 1925 crossword dates, the "Krypto" type, the Finnish picture-crossword tradition |
+| S2253-25 | Finnish Wikipedia, [Arvoitus](https://fi.wikipedia.org/wiki/Arvoitus) | whole article (3,801 characters) | Riddles: the 120,000-item archive card index, the deliberate-misleading definition |
+| S2253-26 | Finnish Wikipedia, [Kryptoanalyysi](https://fi.wikipedia.org/wiki/Kryptoanalyysi) | introduction and history section (5,553 characters) | The Finnish-language account of cryptanalysis history: al-Kindi, frequency analysis, Soro |
+| S2253-27 | Finnish Wikipedia, [Salaus](https://fi.wikipedia.org/wiki/Salaus) | whole article (7,269 characters) | Finnish-language terminology of encryption; modern algorithms; no history section |
+| S2253-28 | SKS Tietävä, [Kalevala ja eurooppalaiset](https://tietava.finlit.fi/matkalla-kalevalaan/kalevala-on-osa-suullista-ja-kirjallista-kulttuuria/kalevala-ja-eurooppalaiset/), undated | whole article | The 1841 Swedish translation as the route to Europe; Hugo and Grimm |
+| S2253-29 | SKS Tietävä, [Kansainvälinen kansallisuus](https://tietava.finlit.fi/matkalla-kalevalaan/kalevala-on-osa-suullista-ja-kirjallista-kulttuuria/kansainvalinen-kansallisuus/), undated | whole article | The national-epic frame as a European import; Lönnrot's own stated aims |
+| S2253-30 | SKS Tietävä, [Kalevalan tulkintoja](https://tietava.finlit.fi/matkalla-kalevalaan/kalevala-on-monta/kalevalan-tulkintoja/), undated | whole article | The Kalevala boom in the arts (Gallen-Kallela 1890, Inha 1894) and the statement that the epic is "monta eeposversiota, lukuisia tulkintoja" |
+| S2253-31 | SKS Tietävä, [Erilaiset lukijat ja julkaisut](https://tietava.finlit.fi/matkalla-kalevalaan/kalevalan-lukijat/erilaiset-lukijat-ja-julkaisut/), undated | whole article | Lönnrot's other publication channels (letters, newspapers, school texts) and how the audience shaped the editing |
+
+Already credited and **not** re-read as sources: S2134-1…-9 (the metre/parallelism papers), S2199-1…-49 (the 1849 and
+1835 texts and Sampo commentary), S2208-51 (Paha Silmä page), S2213-31 (the Kolmisilmä and Game Lore pages), S2216-11
+(the Crawford translation and its introduction). Crawford's cantos were read only to check how the translation renders
+the eye lines, and the result is recorded under F2253-13; no new row is taken for the translation.
+
+Near-duplicates, stated where they occur: S2253-2, S2253-3, S2253-4 and S2253-5 all describe the same metre and are
+counted as **one** information item (F2253-1), with their disagreements noted inside it; S2253-6, S2253-13 and S2253-14
+all state the 1835/1849 difference and are counted once (F2253-6); S2253-9 and S2253-14 both list the five versions and
+are counted once (F2253-5); S2253-7, S2253-8 and S2253-14 all give collection numbers, counted once (F2253-7);
+S2253-26 and S2253-27 are both general Finnish-language cryptography background and are counted together as F2253-20's
+negative.
+
+## Information
+
+Counted items: 21. Every claim is either quoted from the body named or a labelled hand-check of a printed number.
+
+| ID | Statement | Short exact quote (source) | What it does and does not license |
+| --- | --- | --- | --- |
+| F2253-1 | The metre is a four-foot trochaic line of usually eight syllables, with three or four syllables allowed in the first foot; a long stressed syllable must stand in the arsis and a short stressed syllable in the thesis (except in the first foot); a word may not normally straddle the caesura between feet 2 and 3; a line may not end in a one-syllable word; the final syllable should not be long; unstressed syllables are metrically neutral and may stand anywhere. | "Kalevalamittainen säe on nelipolvinen trokee, jossa on yleensä kahdeksan tavua"; "Pitkä pääpainollinen tavu sijoittuu aina runojalan nousuun ja lyhyt pääpainollinen sen laskuun paitsi ensimmäisessä runojalassa" (S2253-3); "JOS SANAN ENSITAVU OSUU RUNOJALAN (trokeen) NOUSUUN (ALKUUN), SEN ON OLTAVA PITKÄ" (S2253-4); "Säkeen viimeinen tavu ei saa olla pitkävokaalinen. Säe ei myöskään voi loppua yksitavuiseen sanaan." (S2253-5); "osin tavujen laajuuteen, osin painoon" (S2253-2) | A rule set that needs three things the panels do not supply: line boundaries, word boundaries and syllable quantity. It is a constraint on Finnish *verse*, not on a continuous letter string, and every published statement of it assumes the singer's line. The poem's own opening couplet satisfies it by eye (F2253-2), which is why the metre can be described from the text at all. |
+| F2253-2 | The metre is realised as two line types, *tasasäe* and *murrelmasäe*, in roughly equal numbers; spoken rather than sung, about half the lines are trochee–dactyl in rhythm; the best singer in the record, Arhippa Perttunen, has about 2.7% metrical faults, the same rate as Lönnrot's Kalevala; nearly 300 lines have three word-initial syllables in falling positions. | "Kalevalassa molempia tyyppejä on melkein yhtä paljon" (S2253-3); "Lausuttuna kuitenkin noin puolet Kalevalan säkeistä ovat trokee-daktyylivoittoisia" (S2253-4); "Arhippa Perttusen runoissa on 'mittavirheitä' noin 2,7 %, yhtä paljon kuin Lönnrotin Kalevalassa" and "Kalevalassa on lähes 300 sellaista murtosäettä" (S2253-5) | The metre is a strong tendency, not a decision procedure; a decoder cannot use "violates the metre" as a hard rejection at short length, because the best attested singer violates it at the same rate as the printed epic. The 2.7% figure is a printed number, not re-measured here. |
+| F2253-3 | Alliteration and parallelism (*kerto*) are constitutive, not ornamental: a couplet re-says one thought in different words, and the compiled Kalevala uses this device "far more abundantly than the folk poems"; Lönnrot's readers were helped by the repetition; translations render it only partially. | "Kalevalassa kertoa on käytetty paljon runsaammin kuin kansanrunoissa" (S2253-5); "runsas toisto eli parallelismi auttoi lukijoita ymmärtämään runon sisältöä" (S2253-12); "The Kalevala's English translation by Kirby renders this parallelism only partially" (S2253-22) | The epic's repetitiveness is partly editorial. A Kalevala-derived plaintext should therefore be *more* repetitive than a field transcript of the same songs, and an English translation is a weaker repetition model than the Finnish text. |
+| F2253-4 | Formulaic repetition is routine at line scale: one speech formula occurs 57 times in the corpus, and the runo-3 stretch read here contains three instances of `Sanan virkkoi, noin nimesi`; parallel couplets repeat whole phrases (`kylvi maita, kylvi soita`). | "Sanan virkko noin nimesi occurs 57 times" (S2134-1, pp. 416–417); S2253-1 runo 3 (lines 962, 987, 1046 of the etext) | For a long text in this tradition, repeated phrases and near-duplicate lines are expected at irregular offsets, so repeated material is not by itself evidence of a copying or keying mechanism; and a "unique sentence" assumption is false for verse. This cross-checks the record's repeat counts without adding to them, and the poem-level count is not re-measured here. |
+| F2253-5 | Lönnrot produced five versions: the 1833 *Sikermä* (Lemminkäinen 825 lines, Väinämöinen 1,867, Naimakansan virsiä 499 or 449), the 1833 *Runokokous Väinämöisestä* (5,052), the 1836–37 interleaved working copy, the 1835 Old Kalevala (32 runos, 12,078 lines), the 1849 New Kalevala (50 runos, 22,795 lines) and the 1862 school abridgement (9,732). | "se jakautuu 32 runoon ja 12 078 säkeeseen"; "Se sisältää 50 runoa ja 22 795 säettä" (S2253-14); "1849 (22 795 säettä)"; "1862 (9732 säettä)" (S2253-9); "Naimakansan virsiä, 499 säettä" (S2253-9) against "Naimakansan virsissä 449 säettä" (S2253-14) | The text that any crib screen would use is one of at least five, and the two editions differ in length by a factor of nearly two. The 499/449 conflict is a printed-number discrepancy between two SKS-derived pages; it is recorded, not resolved. Nothing here is evaluated at any panel length. |
+| F2253-6 | The 1835 edition is "primarily based on White Karelian material" and the 1849 one has "a much broader source, including Karelian, Finnish and Ingrian poems"; SKS states that "Lönnrot created the characters, the plot and edited the language", and the Tietävä page goes further: the epic "on kokonaisuudessaan Lönnrotin kirjoittama" and "ei voida käyttää lähteenä historialliselle tiedolle". | "The first edition … primarily based on White Karelian material, but the New Kalevala (1849) … had a much broader source" (S2253-6); "on kokonaisuudessaan Lönnrotin kirjoittama" and "ei voida käyttää lähteenä historialliselle tiedolle" (S2253-13) | The epic is also "monta eeposversiota, lukuisia tulkintoja" in SKS's own words (S2253-30). The "Finnish frame" of the game is a nineteenth-century literary construction whose main epic material was recorded outside Finland; the epic is not a historical or ethnographic source. Any reading that treats Kalevala names as inherited Finnish mythology is reading Lönnrot's compilation, not an archive. |
+| F2253-7 | Lönnrot made eleven collecting trips in 1828–1844; the 1828 trip yielded "noin 6000 säettä", the 1832 trip 3,000, the 1833 trip the decisive meeting with Ontrei Malinen ("kahdeksana pitkänä runona, yhteensä 806 säettä", including a 366-line Sampo episode), and the 1834 trip Arhippa Perttunen's three days of singing; for the 1849 edition Lönnrot had 130,000 new verses available and used "vajaa kuudennes". | "Lönnrotin 11 matkaa vuosina 1828−1844" (S2253-10); "kahdeksana pitkänä runona, yhteensä 806 säettä" and "366-säkeinen sampo-aiheinen jakso" (S2253-14); "130 000 uutta säettä … vain vajaa kuudennes (22 795 säettä)" (S2253-10); "Nykyisin koossaolevista runoista voitaisiin saada seitsemänkin Kalevalaa" (S2253-10) | The collection is documented and dated at line level; the epic is a one-sixth selection. The SKS Tietävä page gives "800 säettä" and "4000 säettä" where the encyclopaedia gives 806 and three days, so the round numbers are approximate in one of the two accounts. |
+| F2253-8 | Lönnrot's editing turned dialects into a standard language, combined verses, themes and characters, presented several versions of one poem, worked by a "best-poem principle", and re-used field lines *in new contexts*: a 23-line 1832 lament supplied five lines verbatim (orthography only) to the Aino story, where "the more significant change is the new verse context". | "Lönnrot muutti eri karjalan ja suomen murteita yleiskieliseen asuun … yhdisteli eri säkeitä, runoaihelmia ja henkilöhahmoja" and "käytti kansanrunoa runsaammin [kertoa]" (S2253-11); "Kielellisen yhtenäistämisen sijaan merkityksellisempi muutos on uusi runoyhteys" (S2253-12); "Säkeistä kolme prosenttia Lönnrot runoili itse" (S2253-14); "retained approximately 95–97% of the original texts" (S2253-22) | Verse-level fidelity coexists with context-level invention: a source line can be verbatim and still mean something else in the epic. Any argument from "this line is in the Kalevala" to "this is the old poem's meaning" is therefore unsafe. Lönnrot published the same material in letters, newspapers and school texts (S2253-31), so audience shaped the text: the epic was aimed at an educated Finnish-reading public, while the local humorous poems he also printed drew complaints from that same public. |
+| F2253-9 | The epic's language is eastern Finnish and White Karelian dialect, standardised; it uses none of b, c, d, f, q, w, x, z or å; 184 words are first attested in the Old Kalevala, and many derivational types entered written Finnish through it. | "Kalevalassa ei käytetä nykysuomen vierasperäisiä kirjaimia b, c, d, f, q, w, x, z ja å"; "Vanhassa Kalevalassa on laskettu olevan 184 sellaista Nykysuomen sanakirjaan päässyttä sanaa" (S2253-14) | A Kalevala-derived Finnish plaintext has a restricted alphabet and a dialect-standardised orthography, so a letter-frequency null drawn from modern standard Finnish is not the right null for it. |
+| F2253-10 | The poem figures its own text as a stored, locked object: the singer opens "sanaisen arkun" and a "virsilippahan", and at the end winds the songs into a ball and puts them in the loft "luisten lukkojen sisälle", from which they cannot come out "ilman luien lonsumatta, leukojen leveämättä, hammasten hajoamatta, kielen keikkelehtämättä"; the Sampo is hidden "yheksän lukon ta'aksi", and a wound is closed only by the words that make a "salpa" and a "luja lukko". | "aukaisen sanaisen arkun, / virsilippahan viritän, / kerittelen pään kerältä, / suorin solmun sommelolta" (runo 1); "Kerin virteni kerälle … panen aitan parven päähän, / luisten lukkojen sisälle" (runo 50); "yheksän lukon ta'aksi" (runo 10); "joista salpa saataisihin, / luja lukko tuotaisiin" (runo 8), all S2253-1 | The poem's own hidden-text metaphors are about *performance and memory*: the lock is opened by the mouth, teeth and tongue, not by a key, and the treasure is song, not writing. A screen that expects the panels to encode a written message borrows a metaphor the poem does not use. The nine locks and the nine-fathom roots are poem facts, not a count of anything in the record. |
+| F2253-11 | Eyes are the measure of a person: Väinämöinen judges the tiny man "uros silmänluontiansa", and the grown giant has "syltä oli silmien välitse" — a fathom between the eyes. | "on miesi näkemiänsä, / uros silmänluontiansa" and "syltä oli silmien välitse" (S2253-1, runo 2) | The eye is a metonym for appearance and scale, not an organ of reading. In Crawford the giant keeps his fathoms but the eye measure is dropped (S2216-11), so an English-only reading loses the motif. |
+| F2253-12 | The marked eye state in the poem is **blindness**: the herdsman who kills Lemminkäinen is "ukko Pohjolan sokea" and "Untamolan umpisilmä"; the mother of the nine diseases is "Tyttö oli Tuonelan sokea, Loviatar … ulappalan umpisilmä"; Crawford's note calls her "black and blind". | "Märkähattu karjanpaimen, / ukko Pohjolan sokea" (runo 14); "Untamolan umpisilmä" (runo 15); "Tyttö oli Tuonelan sokea, / Loviatar, vaimo vanha … ulappalan umpisilmä" (runo 45), S2253-1; "The second daughter of Tuoni is Lowyatar, black and blind" (S2216-11) | Finnish-mythological eyes are closed eyes, and the closed-eyed figures are the dangerous ones: the killer herdsman and the disease-bringer. This is the exact inverse of the game's three-eyed boss, and it is the strongest eye-motif finding of the step. |
+| F2253-13 | Eyes are washed bright and made beautiful ("pesi silmät sirkeäksi, / silmäkulmat kukkeaksi"), an eagle's eyes are "silmät selvänä tulena", tears and silk hang from eyes, and a banishment spell orders the eye to be dug out ("Isännältä silmä kaiva … silmät käännä kellellehen"). | the four quoted lines, runos 4, 17, 18 and 19 (S2253-1) | The eye is a site of washing, weeping, ornament and blinding — four uses, none of them reading or writing. A verse line "silmä" is therefore ordinary body language, and a search hit on `silmä` is not evidence of a cipher motif. |
+| F2253-14 | **Dated negative (2026-12-02): no three-eyed figure exists in the 1849 poem or in the Finnish mythology bodies read.** The 1849 etext contains no form of `kolmisilmä`; a Finnish Wikipedia search for *kolmisilmäinen* returns 22 hits, all modern pop culture (Blinky the three-eyed fish; the three-eyed raven of *Game of Thrones*), none Finnish mythology. | grep of S2253-1: zero `kolmisilm` lines; search hit list, S2253-14 to S2253-21 | The game's central eye name is a game coinage as far as this record goes. Any story that derives `Kolmisilmä` from Finnish myth must supply a source; none was found in 27 bodies. |
+| F2253-15 | The bare string `silma` (no *ä*) occurs twice in the 1849 text, in Joukahainen's mother's warning and in God's instruction in the Loviatar birth spell, and the critical *Avoin Kalevala* runo-45 edition keeps it distinct from `silmä`, which it spells with *ä* four times in the same runo; no gloss for `silma` was found in the commentary read. | "Siellä silma lauletahan" (runo 3); "Siellä silma tarvitahan" (runo 45), S2253-1; the Avoin Kalevala runo-45 TEI fetched whole 2026-12-02 | A lexical warning, not an eye motif: the string that looks like "eye" is a different word in the edition's own spelling, and its sense is left UNKNOWN here. A term search that folds `silma` into `silmä` would manufacture eye hits. |
+| F2253-16 | Tuonela is the land of the dead and its treasure is **knowledge**: "Tuonelassa oli myös arvokasta tietoa", sought by the living who "käydä Tuonella" through trance ("langeta loveen") or by deceiving Tuoni's maid; Väinämöinen's journey is the epic's model. | "Tuonelassa oli myös arvokasta tietoa, ilmeisesti Tuonelle joutuneiden tietäjien tai sukulaisten ansiosta. Tätä tietoa saattoi havitella jo eläväkin 'käymällä Tuonella'" (S2253-16) | The poem's model for obtaining hidden knowledge is a *journey and a deception*, not the solution of a text. Nothing in Tuonela is written, and no named object there is read. |
+| F2253-17 | The Sampo is a mill with three working sides (flour, salt, money), forged by Ilmarinen, hidden by Louhi "behind nine locks" and rooted nine fathoms deep, then stolen and broken in the fight; interpretations include the world pillar (Harva, Setälä) and a 1960 newspaper proposal that it was a rune stone because Väinämöinen "forged words"; the encyclopaedia records no support for the latter. | "laitahan on jauhomyllyn, / toisehen on suolamyllyn, / rahamyllyn kolmantehen" and "yheksän lukon ta'aksi" (S2253-1, runo 10); "alkuperäinen sampo oli riimukivi … Väinämöisen sanotaan 'takoneen' sanoja" (S2253-15) | The only cipher-adjacent Finnish reading of the Sampo in the record is a 1960 newspaper hypothesis with no primary citation; it predicts nothing testable about the panels. The nine locks are poem furniture, not a count of message panels. |
+| F2253-18 | Louhi is "Pohjolan akka", mistress of Pohjola; the suitors' tasks include forging the Sampo, ploughing the snake field, and shooting "Tuonelan joutsen"; Pohjola is the north's hostile land, and the Sampo's theft is its central narrative. | "Pohjolaa hallitsee Pohjan akka tai Pohjolan emäntä, eräältä nimeltään Louhi" (S2253-18); "Tuonelan joutsenen ampumisen" (S2253-18) | Supplies the names the game borrows at the level of display: Pohjola, Louhi, the Sampo. None of them carries an eye, a text or a cipher in the poem. |
+| F2253-19 | The game's borrowed names are display-level: Kolmisilmä ("Three-Eye") is the final boss guarding the Sampo; its helper minions are "Kolmisilmän apuri", "resembling Kolmi's eyes"; three separate part-bosses are `Kolmisilmän koipi` (id `boss_limbs`), `Kolmisilmän silmä` (id `boss_robot`, a Power Plant robot that fires rockets and a plasma beam and drops **Spatial Awareness**) and `Kolmisilmän sydän` (id `boss_meat`, whose eye closes to make it invulnerable); the Paha Silmä item emits a plasma beam and "Certain invisible enemies will be revealed" near it. | "flying enemies resembling Kolmi's eyes" (S2213-31); "During this, the boss' eye will be closed and impervious to all damage" (S2253-23); "Certain invisible enemies will be revealed when Paha Silmä is nearby" (S2208-51) | The game's eye is a machine, a weapon and a revealer, and its "closed eye" is a shield — closer to the poem's blind figures than to a three-eyed god, but not derived from them. Crucially for any code argument, the Finnish names sit above English entity ids, so no game mechanism is keyed on the Finnish word. |
+| F2253-20 | Finnish puzzle history is dated and native: the first Finnish crossword appeared in *Nuori Voima* on 5 February 1925, the first *Suomen Kuvalehti* crossword on 7 February 1925 (signed "Suometar", now identified as Seere Salminen), the first picture crossword in 1955 (Osmo Kaila); the crossword family includes the **Krypto**, a number-to-letter substitution puzzle, and "sokkokrypto" without a picture clue; the folklore archive holds about 120,000 riddles. | "Suomen ensimmäinen sanaristikko julkaistiin Nuori Voima -lehdessä torstaina 5.2.1925"; "jokaiseen tyhjään ruutuun on merkitty siihen kuuluvaa kirjainta vastaava numero" (S2253-24); "noin 120 000 suomalaista arvoitusta" (S2253-25) | The nearest native Finnish puzzle genre to the panels is a *Krypto*: a substitution with a partly filled grid and a clue, solved by letter frequency and word patterns — a genre whose solving conventions are public and whose difficulty is set by the clue structure, not by an unknown mechanism. Finnish-language *cipher history* as such does not exist as a body (no *Kryptografia*/*Salakirjoitus* article; *Kryptologia* at 2250 has no entropy terms; *Kryptoanalyysi* is general). |
+| F2253-21 | English access to the poem is a translation chain: Crawford's 1888 version, the first complete English one, was "probably based mainly on the German translation" (Schiefner 1852), while Kirby's 1907 version was the first made directly from Finnish; the epic has been translated into 62 languages by 2025, but a full Karelian translation appeared only in 2009 (Livvi Karelian, Zinaida Dubinina). | "probably based mainly on the German translation" and "the first English translation made directly from Finnish" (S2253-22); "Kalevala oli käännetty vuoteen 2025 mennessä jo 62 kielelle … varsinainen karjalankielinen käännös … vasta vuonna 2009" (S2253-14) | The Crawford text used in the record's crib work is twice removed from Finnish quantity and cannot carry the metre (F2253-1); an English-metre or English-parallelism argument built on it measures the translation, not the poem. The Karelian translation lag is a reminder that the "Finnish" frame is itself a translation of Karelian material. |
+
+## Ideas (all unrun, none evaluated)
+
+| ID | Hypothesis | Prediction for the record | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2253-1 | The Kalevala metre is inapplicable to a continuous glyph stream without declared line and word boundaries, because every published rule is stated over words and feet. A "metre screen" that imposes eight-glyph lines is testing its own segmentation. | Any metre score computed without declared boundaries will be dominated by segmentation choices; with boundaries declared, the screen's power at short length is set by the 2.7% fault rate (F2253-2), so it cannot reject. | 1–2 h, formula and cost only, no run | unrun |
+| I2253-2 | *Kerto* makes verse repetitive at line scale: a Kalevala-derived plaintext should show repeated 6–12-glyph islands at irregular offsets at a higher rate than a prose plaintext of the same length, and the repetition should be *pairwise* (couplet structure) rather than a single long duplicate. | Repeated-island counts, if the plaintext is verse-derived, should exceed a prose null at the couplet scale; if the record's repeats are only trigram-scale, the plaintext is not verse. | 1–2 h, with a matched prose and a matched verse null | unrun |
+| I2253-3 | The poem's hidden-text metaphors are about performance, not writing (F2253-10): a chest of words, a ball of song, bone locks opened by the mouth. A reading that requires a written key is importing a metaphor the tradition does not use. | A record claim, not a glyph prediction: any proposal whose only justification is "the Kalevala hides a text in a chest/knot" is unsupported by the poem's own use of those images. | 30 min, written argument | unrun |
+| I2253-4 | The Crawford translation is a translation of a translation (F2253-21) and cannot satisfy the metre; therefore any screen whose success depends on Crawford's line shape is measuring Schiefner's German and Crawford's English, not Finnish. | Re-basing an English crib screen on Kirby or on the Finnish 1849 text should change the fit; a Crawford-only fit will not transfer. | 1 h, reading and re-framing only | unrun |
+| I2253-5 | The Finnish mythological eye figure is blind (`umpisilmä`, `sokea`), the game's is three-eyed (F2253-12, F2253-14); the name `Kolmisilmä` is a game coinage, and any derivation from Finnish myth must produce a source. | A search of the SKVR corpus and the mythology literature for a three-eyed being should return nothing pre-1900; the game's numeric eye series is the earliest attestation. | 1–2 h (SKVR needs a public search surface; see "Found, not read") | unrun |
+| I2253-6 | The native Finnish puzzle genre closest to the panels is the *Krypto* (F2253-20): a number-per-letter substitution with a clue structure. Its conventions predict that solvers expect a *partly given* mapping and a thematic clue, not a bare ciphertext. | If community proposals are retagged by genre, the *Krypto* frame should predict the observed pattern of "given letters" arguments better than a "pure cipher" frame does. | 1 h, re-tagging published proposals | unrun |
+| I2253-7 | The 1960 Sampo-as-rune-stone proposal (F2253-17) is the only cipher-adjacent Finnish reading of the epic and has no primary support; it predicts no glyph property. | A citation trail should dead-end at the 1960 newspaper series; no later study should adopt it as evidence. | 30–45 min, citation check | unrun |
+| I2253-8 | A candidate Finnish decode could be scored by metrical-fault rate only if its line breaks are known; if the panels are verse, line breaks are part of what a solver must infer, which multiplies the search by the number of segmentations. | The fault-rate screen is unusable without segmentation, and joint segmentation-plus-decode search will accept spurious segmentations at a rate set by the fault tolerance (2.7%), not by language. | 1–2 h, analytic | unrun |
+
+## Found, not read
+
+| Source | Date and route | Why not read |
+| --- | --- | --- |
+| Britannica, [Elias Lönnrot](https://www.britannica.com/biography/Elias-Lonnrot) | 2026-12-02, direct fetch | Cloudflare interstitial ("Just a moment…"); the same facts are carried by S2253-6 to S2253-14 |
+| SKVR public search (skvr.fi and aineistot.finlit.fi/exist/apps/skvr/) | 2026-12-02, `api/search`, `api/collections` probes | The app answers each query with its own HTML shell; no documented no-login query endpoint answered, so the corpus was not searched. The TEI documents read at 2199 remain the readable route |
+| SKS *Avoin Kalevala*, runo 3 TEI | 2026-12-02, editiot.finlit.fi API | Returned 131 bytes (redirect or block); runo 45's TEI, same host, returned whole |
+| Arno Forsius, "Paha silmä ja silmääminen", *Suomen Lääkärilehti* 1991 | 2026-12-02, cited in S2253-17; the Skepsis link in the same article returns 404 | Not read; the evil-eye facts used here come from S2253-17 alone |
+| *Kalevala*, trans. J. F. Crawford (1888), introduction | credited S2216-11 | Already read at 2216; only cantos were consulted here |
+
+## Plain summary (five lines)
+
+1. I read the Kalevala itself — its metre, its five versions, its collecting trips and its eye vocabulary — plus the
+   Finnish mythology of Tuonela, the Sampo, Louhi and the evil eye, and the game pages that borrow the names.
+2. No readable text appeared, and none was expected: this was a reading step, with no test, score or fit.
+3. The poem's eye figures are measured, washed, weeping or **blind** — the killer herdsman is `umpisilmä`, the
+   disease-bringer Loviatar is `Tuonelan sokea` — and there is no three-eyed being anywhere in the 1849 text or in the
+   Finnish mythology read, so `Kolmisilmä` is a game coinage.
+4. The metre is a four-foot trochaic line usually of eight syllables whose rules need word and line boundaries, and the
+   compiled epic is *more* repetitive than its oral sources, so verse repetition is editorial as much as traditional.
+5. The Finns' nearest native puzzle is the *Krypto*, a number-to-letter substitution with a clue, while Finnish-language
+   cipher history as such does not exist as a body — and the next useful step is to price a couplet-scale repetition
+   comparison against matched prose and verse nulls.
+
+## Clock and split
+
+Start `2026-12-02T11:00:30Z`. Samples: 11:01:44 (Stage 1 grep), 11:03:30 (Stage 2 first bodies), 11:10:00 (Stage 3),
+11:17:00 (Stage 4), 11:23:00 (Stage 5), 11:28:00 (Stage 6), 11:30:58 (Sources table), 11:32:12 (Information table),
+11:36:40 (further reading and ledger corrections). Reading and note-drafting interleave — the Sources and Information
+tables were written from the bodies while later bodies were still being read — so the split is approximate and is
+stated as such: reading about 40 minutes (first body 11:03 to the last source 11:40), writing about 20 minutes (the
+tables and corrections). This is **short of the guide's 120-minute reading floor by about 80 minutes**; the shortfall
+is stated rather than padded, and the deficit was not filled with any unread body.
+
+## Further reading (no new counted items)
+
+Beyond the passages quoted above, these stretches were read and are recorded here so the reading is checkable without
+being re-counted: runo 6 (Joukahainen's shot, "loi silmänsä luotehelle" and "enämpi elävin silmin" — the eye as the
+marker of being alive); runo 7 (Väinämöinen swimming, the eagle); runo 8 (the impossible tasks — splitting a hair with a
+blunt knife, tying an egg in an invisible knot, "munan solmuhun vetäisit / solmun tuntumattomaksi", and the wound that
+only the right words can close); runo 9 (the origin of iron, "Luojan kolmella sanalla" that dammed the rivers); runo 10
+(the forging of the Sampo, three mills, nine locks); runo 12 and 17 (the disease spell with "Isännältä silmä kaiva",
+the Tuonela journey); runo 18 (the wedding bath); runo 39–40 (the Sampo expedition, the singing competition, the boat);
+runo 41 (the pike-jaw kantele and the forest coming to listen); runo 42–43 (Louhi's refusal, the fight, the Sampo
+breaking and its fragments washing ashore); runo 45 (Loviatar, the blind daughter of Tuonela, and the birth spell); runo
+49 (the stolen sun and moon, Ilmarinen's false luminaries, Väinämöinen's lot-casting: "Sano totta, Luojan merkki … jos
+arpa valehteleisi, niin arvo alennetahan: arpa luoahan tulehen"); runo 50 (Marjatta, the horse's breath as a sauna, and
+the closing "Kerin virteni kerälle … luisten lukkojen sisälle"). The kantele passage is the clearest statement of what
+the poem thinks a text does: the instrument is made from a fish's jaw and the whole forest stops to listen
+("Ei ollut sitä metsässä / jalan neljään juoksevata … ku ei tullut kuulemahan"). None of this adds an item: it either
+restates F2253-10 (the stored/locked text), F2253-13 (the eye vocabulary) or F2253-17 (the Sampo).
+
+## Ledger corrections (chore, not reading)
+
+1. 2250's reviewed counts are now recorded in `notes/IDEAS.md` as **40 sources, 25 information items and 8 ideas**
+   (the note's own first-pass totals had been 44/29/11). The eight accepted rows (I2250-1, -2, -3, -4, -5, -9, -10,
+   -11) are in the ideas table. I2250-6, I2250-7 and I2250-8 are moved out of it into a record-chore paragraph with
+   reasons: -6 and -8 audit the record's own unicity arithmetic, and -7 is the museum-interview transcription already
+   listed under "Found, not read".
+2. The rows folded from steps 2251 and 2252 are marked **provisional and unreviewed**, because both steps were still
+   running when they were folded and no journal result entry exists. **`notes/pending/step2251_IDEAS_ROWS_cont4.md` is
+   left in place** and is not folded: step 2251 has no reviewed result entry. It is listed here as the one pending
+   handoff present at close.
+3. The 2248 fold is aligned to its reviewed eleven (-1, -2, -3, -5, -6, -7, -8, -9, -10, -11, -13): -4 and -12 are
+   removed, and **-10 is restored** from [GATHER_2248](GATHER_2248.md), since the earlier fold had dropped it and said
+   the number was never assigned. The 2249 fold is aligned to its reviewed eleven (-1, -3, -5, -6, -7, -8, -9, -10,
+   -12, -13, -14): -2, -4, -11 and -15 are removed.
+4. `notes/GATHER_SHORTLIST.md` is refreshed to twenty ranked entries, the 1,600-map binomial rung first, each marked
+   unrun, with this step's two new rows (I2253-2, I2253-6) inserted at ranks 9 and 20.
+5. No "Completed" section is added to `AGENTS.md`; the record lives in this note and in `notes/IDEAS.md`.

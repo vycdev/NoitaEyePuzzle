@@ -1,3 +1,40 @@
+<!-- Step 2253 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
+
+**Daily summary, 2026-12-02 (step 2253, lane 1).** I read the Kalevala itself for the first time in this record: its
+metre and its five versions, Lönnrot's collecting trips and editing methods, the Finnish mythology of Tuonela, the
+Sampo, Louhi and the evil eye, and the game pages that borrow the names. Nothing was decrypted, scored or measured, so
+no readable text appeared and none was expected. The poem's eye figures turned out to be measured, washed, weeping or
+blind — the killer herdsman is `umpisilmä` and the disease-bringer Loviatar is `Tuonelan sokea` — with no three-eyed
+being anywhere in the 1849 text or in the Finnish mythology read, so the game's `Kolmisilmä` is a game coinage and its
+names sit above English entity ids. The metre needs word and line boundaries that the panels do not supply, the compiled
+epic is more repetitive than its oral sources, and the nearest Finnish puzzle genre is the newspaper *Krypto*, a
+number-to-letter substitution with a clue. The next useful step is to price a couplet-scale repetition comparison of
+verse against matched prose and verse nulls, without running it here.
+
+# Step 2253 — the Kalevala, its metre, its editions, its eyes, and the lane-1 corrections
+
+Reading only; nothing was run, fitted or measured, and no glyph was counted. Thirty-one sources, twenty-one information
+items and eight unrun ideas are in [GATHER_2253](gather/GATHER_2253.md); receipts under
+`results/gather_2253_20261202/`. This is the lane-1 place no gather note had read; the October Kalevala crib work is
+not reopened.
+
+## Tier 1 rows (gathered — no test run)
+
+| ID | Question | Result | One numerical line |
+| --- | --- | --- | --- |
+| T2253-1 | Does the Kalevala metre constrain a continuous glyph stream? | **NOTHING**: every published rule is stated over words, feet and lines; the fault rate of the best singer is 2.7%, the same as the printed epic. | 4 feet / 8 syllables / 2.7% faults |
+| T2253-2 | Is there a three-eyed figure in the 1849 poem or Finnish mythology? | **NOTHING (dated negative)**: zero `kolmisilm` lines in the etext; 22 Finnish-Wikipedia hits for *kolmisilmäinen*, all modern pop culture. | 0 hits / 22 pop-culture hits |
+| T2253-3 | Are eyes a reading or writing motif in the poem? | **NOTHING**: the marked eye states are blindness (`umpisilmä`, `sokea`), washing, weeping and blinding; no eye reads or writes. | 88 `silmä` lines, 0 reading |
+| T2253-4 | Is the epic's repetition a property of the tradition or of the editor? | **UNCLEAR, leaning editorial**: Lönnrot used *kerto* more than the folk poems and retained 95–97% of lines, so both, with the edition heavier. | 95–97% retained / 3% own lines |
+| T2253-5 | Are the game's Kalevala names load-bearing in code? | **NOTHING**: display names are Finnish, entity ids are English (`boss_limbs`, `boss_robot`, `boss_meat`). | 3 part-bosses / 3 English ids |
+| T2253-6 | Is there a native Finnish puzzle genre that matches the panels? | **UNCLEAR**: the *Krypto* is a number-per-letter substitution with a clue; no published proposal retagged by genre yet. | 1 genre, 0 retagged |
+
+**Ledger correction recorded here (step 2253):** 2250's reviewed counts are 40 sources, 25 items and 8 ideas; I2250-6,
+-7 and -8 are record chore and now sit outside the ideas table; the 2248 and 2249 folds are aligned to their reviewed
+lists (2248: -1, -2, -3, -5, -6, -7, -8, -9, -10, -11, -13, with -10 restored from GATHER_2248; 2249: -1, -3, -5,
+-6, -7, -8, -9, -10, -12, -13, -14); and the 2251/2252 rows are marked provisional and unreviewed. The pending file
+**`notes/pending/step2251_IDEAS_ROWS_cont4.md` is left in place** because step 2251 has no reviewed result entry yet.
+
 <!-- Step 2250 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-02 (step 2250, lane 1).** Today I read what linguists have published about Finnish word
@@ -16,10 +53,32 @@ would take is transcribing the remaining ninety-three minutes of the 2021 museum
 
 # Step 2250 — Finnish structure, redundancy figures, and the lane-1 fold
 
-Reading only; nothing was run, fitted or measured, and no glyph was counted. Forty-four sources, twenty-nine information
-items and eleven unrun ideas are in [GATHER_2250](gather/GATHER_2250.md); receipts under
+Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed counts: 40 sources, 25
+information items and 8 unrun ideas** in [GATHER_2250](gather/GATHER_2250.md) (the note's own first-pass totals before
+review were 44 sources, 29 items and 11 ideas; step 2253 records the reviewed figures); receipts under
 `results/gather_2250_20261202/`. The folded rows below come from lane 3's step 2245 and lane 2's step 2246; the
 pending files are deleted now that their rows are here. Every row is unrun.
+
+## Ideas accepted from step 2250 (eight, all unrun)
+
+The reviewed list is I2250-1, -2, -3, -4, -5, -9, -10 and -11. Each row is the lane's hypothesis compressed; full
+quotations and limits are in [GATHER_2250](gather/GATHER_2250.md).
+
+| ID | Hypothesis | Prediction for the record | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2250-1 | Syllable-type screen: a genuine Finnish decode has ≥90% of its syllables in the four basic types and ≥40% CV; a wrong decode spread over an arbitrary segmentation does not. | A Finnish decode passes the published token weights; a non-Finnish one fails at the loanword shapes. Needs a declared syllabification rule. | 45 min | unrun |
+| I2250-2 | Word-length profile: English decodes peak at 2–3 letters and average ~5; Finnish matches the published plateau 4–8 with mean ~8. | The profile separates the two languages and doubles as a word-boundary check. | 1 h | unrun |
+| I2250-3 | Morpheme density: Finnish running text is about 1.9 morphemes per word, so a decode with 4–5 is lexicon-sampled or over-segmented. | The count is a segmentation-quality signal, not a language test on its own. | 1 h, needs a segmenter | unrun |
+| I2250-4 | Vowel-harmony census: native Finnish words almost never mix front and back harmonic vowels; a decode that mixes them at the rate of a random relabelling is not Finnish. | The screen separates Finnish from arbitrary letter streams once compounds and the three native exceptions are excluded. | 45 min | unrun |
+| I2250-5 | Finnish IC band: the two published values (0.0699–0.0738) differ by 5.6%, and the sampling spread at 1,027 letters may be wider than that gap. | If the spread exceeds the gap, "the Finnish IC" cannot discriminate at this length at all. Formula only, not evaluated here. | 30 min | unrun |
+| I2250-9 | Syllabification-ambiguity floor: score a decode under both the 1981 school-test parse and the older open/closed parse and report the minimum, not the best. | Reporting the best parse chooses the convention after seeing the answer; the floor is the honest score. | 30 min | unrun |
+| I2250-10 | Gradation-pair census: gradating stems produce both spellings in one text (`kk/k`, `tt/t`, `pp/p`, `k/∅`, `t/d`, `p/v`, `nk/ng`), so a Finnish decode should show these pairs at a Finnish rate. | A Finnish-looking letter stream without them is not running Finnish; the rate needs word boundaries. | 45 min | unrun |
+| I2250-11 | Short-window entropy floor: at a few hundred words the published h2 band is about ±0.12 wide and 0.8 bits below the corpus value. | An unreferenced h2 comparison will call a genuine Finnish decode "too predictable"; the band must be printed beside it. Formula and published bands only. | 30 min | unrun |
+
+**Record chore, not ideas (moved out of the ideas table by step 2253).** I2250-6 and I2250-8 audit the record's own
+unicity arithmetic (a redundancy-substitution ratio and an order-0 sensitivity) and predict nothing about the glyphs;
+I2250-7 is the museum-interview transcription already listed under "Found, not read" in GATHER_2250. All three are
+record work, not tests of a cipher story, and none is run.
 
 ## Folded from step 2245 (wiki and repository history)
 
@@ -107,48 +166,49 @@ the entry says so or is marked *(est.)*. Each step's sources, quotations and lim
 
 ## From step 2248 (Chinese, Japanese, Korean and Russian record)
 
-Ideas written, none run. Step 2248 numbered 1–9 and 11–13; number 10 was never assigned.
+Ideas written, none run. Step 2248 numbered 1–13. **Aligned to the reviewed list** by step 2253: the reviewed eleven
+are -1, -2, -3, -5, -6, -7, -8, -9, -10, -11, -13; -4 and -12 were struck and are removed here, and -10 (missing from
+the earlier fold) is restored from [GATHER_2248](gather/GATHER_2248.md).
 
 | ID | Hypothesis | Prediction | Rough cost | Status |
 | --- | --- | --- | --- | --- |
 | I2248-1 | Match the 2021 Korean ASCII string against the nine published bodies character for character. | It is East 1 with two characters missing after `AQI`; a third differing body would be a new transcription. | 45 min | unrun |
 | I2248-2 | Settle the "two versus three secrets" count from the Mod Restrictions text and the cauldron page history. | The count moved from two to three on the cauldron page between 2024-11 and 2026-01; the mod text will date which page led. | 1 h | unrun |
 | I2248-3 | Price the Chinese frequency-comparison proposal with a uniform 83-label null. | Its reported effect is within the null's spread, so the argument is not evidence. | 1 h | unrun |
-| I2248-4 | Use edition backlinks as a reach map for the four-language record. | Reach is one-directional: every edition points at English and none at another local edition. | 30 min | unrun |
 | I2248-5 | State whether the 0–4 direction numbering is convention-independent. | The Chinese 2021 column fixes the same numbering two years before the wiki, so it is shared convention, not a wiki artefact. | 30 min (reading only) | unrun |
 | I2248-6 | Check range contiguity under the two published readings of the 0–84 catalogue. | One reading leaves gaps at the row-pair breaks; the other covers 0–84 contiguously. | 45 min | unrun |
 | I2248-7 | Recount the Korean log's 1,761-eye direction census against the nine published bodies. | The reported 1.28×/0.66× skew reproduces within counting convention; a mismatch means the census used a different body set. | 1 h | unrun |
 | I2248-8 | Test the A = 36–41 bracket of the progressive feasibility screen with the Korean refutation's plants. | The Korean UNSAT at k = 40 on a 13/49 conflict agrees with the record's own bracket; disagreement would be a framing difference. | 1–2 h | unrun |
 | I2248-9 | Check the Korean-only "transparent backgrounds count" clause against the nine published coordinates. | The clause changes at most the wall-adjacent cells and no published count, so it is a rendering note, not a transcription difference. | 45 min | unrun |
+| I2248-10 | Regroup the nine Chinese digit strings into trigrams under the ▽/△ order, convert to base 5, and compare value by value with the Korean `seq.json` (or the community east-1 opening). | If both transcriptions came from the same images the sequences match exactly; a systematic one-position shift identifies each side's row-offset convention, and a residual disagreement localises a transcription error in one of the two. | 30–45 min | unrun |
 | I2248-11 | Decode the nine published `eye_group` arrays and check that every 5 sits at a 39-digit row end and every −1 at a boundary. | Row length is in the data; a 5 away from a row end means the arrays use another convention. | 45 min | unrun |
-| I2248-12 | Align the blog's arrays 0..8 with the column's 模式1..9 and compare the first 30 values of each. | A consistent order makes the Chinese record internally checkable; a permutation exposes a misordering. | 30 min | unrun |
 | I2248-13 | Test whether a 3-bit-per-eye base-7 packing with 0–3 header bytes reproduces all nine published array lengths. | The nine lengths divided by the nine eye counts give 3.003–3.054 bits per eye, so a 3-bit packing with a short header should reproduce every length; a fit at ≥4 bits/eye would mean the arrays carry a second per-eye attribute. | 15–20 min, arithmetic on published pairs | unrun |
 
 ## From step 2249 (plaintext scoring and short-text language identification)
 
-Fifteen ideas, none run; each row keeps the lane's mnemonic in brackets.
+Fifteen ideas, none run; each row keeps the lane's mnemonic in brackets. **Aligned to the reviewed list** by step
+2253: the reviewed eleven are -1, -3, -5, -6, -7, -8, -9, -10, -12, -13, -14; -2, -4, -11 and -15 were struck and
+are removed here.
 
 | ID | Hypothesis | Prediction | Rough cost | Status |
 | --- | --- | --- | --- | --- |
 | I2249-1 | [SALADNULL] A readability judge must be calibrated against 0th-order text carrying the decode's own letter histogram and the no-double rule, not against uniform noise. | IC false-accepts ≥50% of matched salads; a 3-gram model gets below 5% only if its book-to-book threshold spread is smaller than the prose/salad gap. | 3–5 h | unrun |
-| I2249-2 | [CELLCHECK] At m = 83 the χ² expected-cell rule needs ~34,445 bigrams, and small-count error is anti-conservative (significance overestimated ~40× at np = 0.1). | The asymptotic χ² p-value at 1,027 glyphs is anti-conservative by at least an order of magnitude. | 2–4 h | unrun |
 | I2249-3 | [REJECTTEST] A trustworthy judge needs an explicit "neither language" answer with a held-out threshold; forced choice always returns one language. | No scalar threshold reaches 1% false-accept on matched salads without rejecting ≥10% of real prose. | 4–6 h | unrun |
-| I2249-4 | [BOOKSPREAD] If the book-to-book spread of the true-prose score exceeds the prose/salad gap, no single global threshold can be both sensitive and specific. | The spread exceeds the gap at 1,027 letters, so a global threshold cannot separate. | 2–3 h | unrun |
 | I2249-5 | [LADDER] Every short-text source reports accuracy still climbing at the top of its range, so a judge's decision should be measured on truncated decodes. | Below ~300 glyphs no statistic separates matched salads at 1% false-accept. | 2 h | unrun |
 | I2249-6 | [HUMANNULL] The right null is human-made meaningless text, which keeps word shape and word-length structure. | A frequency-only or OOV-ceiling judge accepts imitated text at ≥90% of the real-text rate, so the record's nulls have measured the easier difficulty. | 2–3 h | unrun |
 | I2249-7 | [ENTROPYBIAS] The record's unicity arithmetic divides by `log2(41) − H` with an empirical H that is biased low at this length. | 0.2–0.8 bits low at 1,027 characters, so the unicity and cap arithmetic is optimistic by several percent. | 1.5–2 h | unrun |
 | I2249-8 | [SEGJOINT] The word-list family needs word boundaries, and scoring segmentations jointly adds a chance to fit. | The joint search accepts a large multiple of the supplied-boundary false-accept rate. | 3 h | unrun |
 | I2249-9 | [CLLRAUDIT] A judge's failure is either ranking or threshold, and detection evaluation separates them (Cllr, with the excess split by isotonic regression). | Cllr > 1 on a balanced mix with the excess in the calibration term, so no threshold move rescues it. | 2–3 h | unrun |
 | I2249-10 | [EASYNEG] Published open-set false-accept figures use other natural languages, which are easy negatives; a salad is the hard negative. | Other-language false accepts are at least an order of magnitude rarer than salad false accepts. | 2 h | unrun |
-| I2249-11 | [CONFBATTERY] A guaranteed false-accept rate needs a conformal calibration set and the exchangeability premise, not one pass. | Coverage holds for the salad direction and fails book-held-out; the p-value histogram spikes at 1, the signature of an uninformative score. | 2–3 h | unrun |
 | I2249-12 | [MFLCALIB] Friedman's most-frequent-letters test is calibrated (67% power at α 2.4% at ten letters), but it is a function of the letter histogram. | ≈99% power against uniform random and ≈α against a histogram-matched null at every rung: the best-calibrated family is blind to the record's null. | 1.5–2 h | unrun |
 | I2249-13 | [PREVALENCE] An accept/reject judge is useless for a solver emitting hundreds of candidates, because at 2.4% α one accepted ten-letter string in four is noise. | Predictive value falls below 1/2 near a 1:1 salad prior and below 1/10 near 1:9, so prevalence correction is mandatory. | 1 h | unrun |
 | I2249-14 | [EARLYGATE] At ten characters over 20 Latin-script languages including Finnish the best published model is at 86.9–91.4% acc@1 and gains nothing past 50 characters. | ≥85% at 10 mapped glyphs for English versus Finnish, so a decode's first 24 glyphs can prune a branch at 1/40 of a full read — only if the plaintext is a continuous letter stream. | 1.5–2 h | unrun |
-| I2249-15 | [REJECTRECALL] The published reject class on real Finnish corpora has 28.7–34.2% recall at ~99–100% precision, so a "not text" call is a recall claim. | The record's reject recall lands in the published 30–35% band, making its 13–14/32 salad acceptance the expected recall at that operating point rather than a tuning failure. | 1.5 h | unrun |
 
-## From step 2251 (the discussion layers around the Eyes)
+## From step 2251 (the discussion layers around the Eyes) — **provisional, unreviewed**
 
-Thirteen ideas, none run; costs are the lane's where given, estimates marked.
+Thirteen ideas, none run; costs are the lane's where given, estimates marked. **Provisional and unreviewed**: step 2251
+had no journal result entry when these rows were folded, so the row list, numbering and costs have not been checked
+against a reviewed count and may change.
 
 | ID | Hypothesis | Prediction | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -166,10 +226,11 @@ Thirteen ideas, none run; costs are the lane's where given, estimates marked.
 | I2251-12 | Use the disclosed practice cipher as a known-answer control for insert detection. | A detector that finds the disclosed insertion on generated controls also finds none in the record. | 1–2 h *(est.)* | unrun |
 | I2251-13 | Recount the raw distance-4 pairs and re-run the row-canonicalisation check. | The raw count reproduces 26 against ~12 expected, and the conditioned z = +3.71 is the row-layout attribution, not the raw excess. | 1 h *(est.)* | unrun |
 
-## From step 2252 (redundancy and unicity: what the lengths mean)
+## From step 2252 (redundancy and unicity: what the lengths mean) — **provisional, unreviewed**
 
 Eight rows, none run. Step 2252 wrote them as writing rules with a stated basis; the "prediction" column keeps
-its expected observation.
+its expected observation. **Provisional and unreviewed**: step 2252 had no journal result entry when these rows were
+folded, so the list and numbering have not been checked against a reviewed count.
 
 | ID | Hypothesis | Prediction | Rough cost | Status |
 | --- | --- | --- | --- | --- |
