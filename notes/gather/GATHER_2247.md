@@ -817,7 +817,7 @@ deleted. `notes/pending/` now holds only the live lanes' files (2245, 2246 — n
   interleaved with ten fetches and three dead routes); the fifth (continuation session) read **08:41–08:47 UTC**
   (6 minutes: the two localization notes, the two metadata records and four dead retrieval routes); a sixth
   sitting (08:47–08:51 UTC) re-opened the note, found every stage-named place and the lane-1 not-yet-visited
-  list exhausted, attempted no new route, and added no source, so all counts above stand; a seventh (08:49–09:05
+  list exhausted, attempted no new route, and added no source, so all counts above stand; a seventh (08:49–08:53
   UTC, this session) did no reading at all — it checked the record, discharged the lane-1 housekeeping fold
   (above), re-ran the research-map build and the ledger test, ran the artifact-budget check and pushed. Total
   reading **121 minutes** of source text; writing and correction ran across the sittings and closed out after
