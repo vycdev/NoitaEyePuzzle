@@ -1,3 +1,100 @@
+<!-- Step 2265 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
+
+**Daily summary, 2026-12-02 (step 2265, lane 1).** I went back to the one case where these makers seem to have
+published a cipher on a commercial object — the rings of rune letters on Noita's three soundtrack covers — and read
+what the record says about how that ring was made, explained and read. The claim that the rings carry a line from the
+first Emerald Tablet turns out to be a single unsourced sentence added to the community wiki by an anonymous visitor
+in May 2022, and an archived copy of the same page from twelve days earlier does not contain it. No cover artist, no
+composer and no developer statement anywhere describes the rings, the albums' own wiki pages never mention them, and
+the players' own glyph catalogues skip them even though they list glyphs found outside the game. By contrast, for the
+makers' other rune picture outside the game world, on the trailer altar, players wrote a dated account of exactly how
+they cracked it, including a key-phrase alphabet and a direct question to a developer. So the covers really do carry
+the game's script around a numeral, but the "ciphered text" is an untested claim with no published reading and the
+numeral reading stays our inference; the next step is to check, from public cover images alone, whether the rings read
+as a plain letter-for-letter substitution of the tablet line.
+
+# Step 2265 — the soundtrack-cover ring: how a maker cipher on commercial art was built, glossed and read
+
+Reading only. Full note with links, quotations and read scope: [GATHER_2265](gather/GATHER_2265.md); receipts in
+`results/gather_2265_20261202/`. **30 source rows read — 23 new bodies and 7 credited re-reads or screens; 26
+information items (one over the cap, named in the note); 5 unrun ideas; 6 dated refusals.** No test, score, fit, count, shape comparison or search was run, nothing was done to the eye files, and no
+game, audio or asset was downloaded.
+
+The answer in one line: the album rings are a real maker artefact in the game's script around a numeral, but the
+"ciphered Emerald Tablet text" is one anonymous 2022 wiki bullet with no key, method or solver, never taken up by any
+readable community body, never discussed by any maker, and never transcribed glyph by glyph — so this corner is a
+claim without a reading history, unlike the trailer altar, which has both.
+
+## Tier 1 rows (gathered — no test run)
+
+| ID | Question | Result | One numerical line |
+| --- | --- | --- | --- |
+| T2265-1 | When did the cover-claim first enter the public record, and who wrote it? | **DATED, single anonymous edit**: trivia bullet on *Emerald Tablet*, 2022-05-10T16:02:30Z, summary "Added trivia relating to the OST art." | 1 edit; archived page of 2022-04-28 lacks it, capture of 21:00 the same day has it |
+| T2265-2 | Are the two wikis two sightings? | **NO**: same edit at the same second; wiki.gg states pre-September-2022 pages are "adapted from the Noita Fandom wiki" | 2 wikis, 1 origin; that IP's whole history is 4 edits |
+| T2265-3 | Has the claim been cited, doubted or confirmed since? | **NOTHING**: byte-identical 2022→2025, then only restyled into the pixel-font template; no reference, tag or talk thread | 176 wiki.gg + 94 Fandom revisions scanned; 0 talk-page mentions |
+| T2265-4 | Did any maker ever describe the rings? | **NO, dated negative**: Bandcamp credit lines only; composer's interview 0 art words; Teikari's blog no post in either release month; release notes 0 occurrences of "soundtrack"/"album" | 87,453-byte release-notes scan; 5 Noita-tagged blog posts, none about art |
+| T2265-5 | Did players ever publish a reading or method? | **NO**: the albums' own articles (0/68 and 0/25 revisions), the biggest glyph guide, the master glyph catalogue (even its outside-game bonus section), the community index (0/84 rows) and the public thread corpus (321 paths) all lack the covers | 6 routes, 0 readings; Reddit 403 both threads, zero Wayback captures |
+| T2265-6 | Is the numeral part of the script? | **INFERENCE, not a source statement**: no inscription in the bounded 8-page inventory contains a digit; the record's only discussed numeral is one untranslated orb-room symbol ("likely 7") | 8 inscription pages, 0 digits; 4 documented numeral cases elsewhere in the script |
+
+## Ideas from step 2265 (five, none run)
+
+All five are in [GATHER_2265](gather/GATHER_2265.md) with predictions and costs. None was run; none names a glyph
+value; none evaluates a number at 83, at 1,027, at the window lengths or at the panel counts.
+
+| ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2265-1 | The album ring is a font swap, not a cipher: these makers' only documented use of the script is 1:1 substitution. | Every repeated letter in the ring sentence has an identical drawn form at every occurrence and no ring character falls outside the published key; one glyph outside the key refutes it. | 45–60 min, public cover images, shape-only | unrun |
+| I2265-2 | The volume strokes are a separate design register, not part of the text. | The strokes differ from the ring glyphs in size, weight and alignment, and no ring character maps to a digit; a digit-shaped character inside the ring text refutes it. | 45 min, words only | unrun |
+| I2265-3 | Three artists, one template: vol. 1 by the game's artists, vols. 2–3 by the band's regular cover artist, so the device was supplied rather than independently invented three times. | Ring glyph forms are identical across volumes, with variation confined to the centre numeral and the ring's starting point; independent hand-lettering refutes it. | 60 min, shape-only, no counts | unrun |
+| I2265-4 | Carried inscriptions quote; hidden surfaces write: in this script labels and quotations sit on objects and architecture, while the makers' original prose goes on buried wall surfaces. | A decorative ring on commercial art should resolve to a quotable existing line; new prose there would mean the makers treated it as a hidden surface, which changes what a panel crib should look for. | 60 min, reading only | unrun |
+| I2265-5 | "Signage" and "cipher-text" are different words in this record: only the Finnish orb-room set is called cipher-text, and it needs a published key. | If the covers are a designed cipher the ring contains something the published key cannot produce (a variant glyph or a digit string); if they are signage it does not. | 60 min, words only | unrun |
+
+## Folded from step 2261 (lane 3) — fifteen accepted rows, none run
+
+Folded 2026-12-02 by lane 1 and the pending file deleted. The review accepted the fifteen rows below and **struck the
+other twenty** — I2261-2, -3, -4, -6, -7, -10, -12, -14, -16, -17, -19, -23, -24, -26, -28, -30, -32, -33, -34, -35,
+including -30, -33 and -35, which the quality review rejected. Provenance:
+[GATHER_2261](gather/GATHER_2261.md). Nothing was run.
+
+| ID | Hypothesis | Test | Cost | Status |
+| --- | --- | --- | --- | --- |
+| I2261-1 | Asemic null model: a generator built only from documented asemic devices (ornament variants, one unique token per page, repeated sequences without repeated words, natural-looking glyph frequency, template headers). | Generate matched packets; ask whether the record's published properties sit inside the asemic distribution. | 2 h | unrun |
+| I2261-5 | Shared openings can come from a header-slot grammar (Derzhanski's formulae) with no shared plaintext. | Test whether a frame grammar reproduces the opening branches without a copied source. | 2 h | unrun |
+| I2261-8 | Genre-signal audit: list the corpus's document-genre cues and ask whether they fit one text or a shelf of document types. | If the cues vary by body, "one plaintext" is not forced. | 1 h | unrun |
+| I2261-9 | Incompatible-solutions census: score every published reading against three failure modes (inconsistent transliteration, unfalsifiable steps, no external confirmation). | A reading failing all three is not a decipherment. | 1.5 h | unrun |
+| I2261-11 | Version-history audit: every used invented script was revised in public; enumerate the public build history of the eye artwork for any glyph, count or layout change. | Versionless artwork behaves like an unused design, not a working script. | 2 h | unrun |
+| I2261-13 | Compound-form census: Bamum and N'Ko extend a base inventory compositionally; check whether the eye shapes decompose into base-plus-modifier families in the record's descriptions. | If they do, the effective inventory exceeds the bare label count. | 1.5 h | unrun |
+| I2261-15 | Use audit: enumerate every in-game use of the eye glyphs besides the message display. | Glyphs reused elsewhere behave like a script; glyphs made for one display do not. | 1 h | unrun |
+| I2261-18 | Notational status: apply Goodman's non-compactness criterion — may readings depend on continuous features (stroke length, angle, spacing)? | If the display is not a notation, every reading is equally authentic. | 1 h | unrun |
+| I2261-20 | Garbled-natural-text null: perturb public English/Finnish to a target profile keeping local order, and compare the corpus against it as well as against the asemic null. | A null that matches the corpus weakens every language-based reading. | 2 h | unrun |
+| I2261-21 | Teaching-material audit: enumerate whether any in-game text, manual, trailer or patch note teaches, names or transliterates an eye glyph. | A script meant for play gets taught somewhere; none taught implies another purpose. | 1.5 h | unrun |
+| I2261-22 | Shape-similarity versus phonetic similarity: test whether shape-similar glyphs receive phonetically similar values more often than a shuffled assignment. | Indifference to shape is a property of designed, not used, scripts. | 1.5 h | unrun |
+| I2261-25 | Blind-drawing generator: Adlam's documented method as a generator of plausible inventories. | If the corpus's properties are typical of such inventories, "looks like writing" stops being evidence. | 1 h | unrun |
+| I2261-27 | Authored-exception ledger: list every published regularity with its known exceptions and mark which could be authored (Kryptos was edited for visual balance). | A hypothesis that cannot admit authored exceptions is unfalsifiable. | 1 h | unrun |
+| I2261-29 | Constraint-versus-coincidence formula: write (not evaluate) the probability that an unconstrained text of the published lengths has no adjacent equal pair, and state the value implying authorship. | Formula only; no number is computed here. | 45 min | unrun |
+| I2261-31 | Designer's-blind-spot test: Vithkuqi encodes only the contrasts its inventor heard; compare the distinctions a proposed system makes with those its supposed language requires. | A systematic shortfall looks designed, not enciphered. | 1 h | unrun |
+
+## Folded from step 2260 (lane 2) — twelve accepted rows, none run
+
+Folded 2026-12-02 by lane 1 and the pending file deleted. The review accepted twelve of the fourteen rows and **struck
+I2260-3** (the first glyph as a key indicator) and **I2260-10** (rules constraining the key rather than the output).
+Provenance: [GATHER_2260](gather/GATHER_2260.md). Nothing was run.
+
+| ID | Hypothesis | Prediction about the published glyphs | Test | Status |
+| --- | --- | --- | --- | --- |
+| I2260-1 | The labels are a unit inventory with a designed excess (digraph signs, nulls) or deficit (merged shapes), not a free per-occurrence choice. | Distinct-label count equals alphabet size ± a small designed excess; free-choice plants do not show that equality. | Tiny synthetic plants with declared rules. | unrun |
+| I2260-2 | A filler class is drawn to resemble letters, so filler removal leaves the remainder at least as flat. | Removing the planted filler leaves a flat remainder and shows no positional pattern. | Synthetic ciphers with letter-like fillers. | unrun |
+| I2260-4 | The no-double observation is a cipher property, not a language one (Arabic allows up to five repeats, forbids none). | A matched language null has a nonzero double rate; a zero-double generator is not modelling the language. | Matched synthetic text nulls. | unrun |
+| I2260-5 | A codebook can encode one word several ways (the Ottoman page-types), so exact word repeats are suppressed. | A variable-code plant shows fewer exact word repeats than a fixed-code plant of the same inventory. | Synthetic codebook plants. | unrun |
+| I2260-6 | The labels are a syllabary whose values are permuted per message, so cross-body label equality need not imply plaintext equality. | Within-body isomorph recovery succeeds; cross-body recovery fails at the same budget. | Synthetic permuted-syllabary plants. | unrun |
+| I2260-7 | A pre-scripted forty-item code can carry only forty meanings, so message-level repetition would be high. | A forty-item plant shows heavy reuse; a free-text plant does not. | Synthetic plants; the eye side is a record question only. | unrun |
+| I2260-8 | A wide sign set can be derived from a small base plus modifiers (divan numerals; letter-plus-diacritic keys), so the inventory has internal structure. | A derived plant clusters into sign families at a rate arbitrary-label plants do not. | Tiny synthetic plants with a declared derivation. | unrun |
+| I2260-9 | The labels may be a coordinate table exactly short of a grid (the 48-in-49 case). | An r×c table with k reserved cells gives r·c − k labels and one never-used coordinate. | Tiny synthetic table plants. | unrun |
+| I2260-11 | A mechanism suppressing adjacent equals by substituting a fixed filler leaves a trace: the filler's rate equals the language's double rate and its neighbours are constrained. | A plant with the 1901-style rule shows a filler class tracking the planted double rate. | Synthetic plants with the rule. | unrun |
+| I2260-12 | An Ottoman working booklet codes stems and affixes separately, so a ciphertext word is two code groups, not one. | A stem-and-affix plant shows a word-final group class an order of magnitude smaller than its stem class. | Synthetic codebook plants. | unrun |
+| I2260-13 | Symbols drawn from a keyed family of tables of moderate size are identifiable without a crib. | The planted table ranks first with a margin several times the spread of the rest. | Tiny synthetic plants from a declared family. | unrun |
+| I2260-14 | If symbols are computed from a smaller index by a formula with a cyclic component, the sign set carries order information usable with no plaintext. | The plant's labels fall into constant-step cycles of the declared length; arbitrary-label plants show none beyond chance. | Tiny synthetic plants only. | unrun |
+
 <!-- Step 2262 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-02 (step 2262, lane 1).** I read what the makers have published since 2019 — the unreleased
@@ -63,14 +160,16 @@ value; none evaluates a number at 83, at 1,027, at the window lengths or at the 
 | --- | --- | --- | --- | --- |
 | I2262-1 | The album covers publish a keyed inscription in the makers' own script, so a readable maker ring text exists at least once. | If the panels' marks are the same inventory as the rune alphabet, at least one cover mark recurs among the panel marks and the three numeral forms recur; if none does, the scripts are distinct and the covers are a comparison, not a key. Shape-only, no count at 83. | 45–60 min | unrun |
 | I2262-2 | A ring device in these makers' hands carries exactly one variable — the volume number — around a fixed sentence. | Predicts that a ring-like feature read into the plates is an ordering or serial marker, not prose; rings that repeat identically across bodies refute it. | 45 min | unrun |
-| I2262-3 | Where these makers publish invented writing they ship a key and a named source text, and players read it. | Predicts any authored Eye crib would be a sentence with a source, not a table; the absence of any gloss for the panels in albums, store pages, art pages and 2024–2026 statements is then evidence about intent. | 1 h | unrun |
+| ~~I2262-3~~ | Where these makers publish invented writing they ship a key and a named source text, and players read it. | Predicts any authored Eye crib would be a sentence with a source, not a table; the absence of any gloss for the panels in albums, store pages, art pages and 2024–2026 statements is then evidence about intent. | 1 h | unrun |
 | I2262-4 | The panel marks are a class apart from the makers' rune alphabet, as the players' catalogue implies. | If so, no published key text (album covers, altars, achievements, orb rooms) contains a panel mark, and any "all glyphs" page excludes the Eyes; one panel mark inside a keyed inscription would refute it. Reading only, no count at 83. | 45 min | unrun |
 | I2262-5 | These makers write signage, not narrative, in their invented script. | If the panels encode text at all, the plaintext would look like a label or a warning tied to a place, not a story; a long narrative plaintext would weaken the analogy. | 45 min | unrun |
-| I2262-6 | Post-2019 the makers name eyes in titles and objects but never write them. | Predicts a future maker gloss for the panels would be a title or a one-line label rather than a key table; a shipped eye alphabet would refute it. | 1 h | unrun |
-| I2262-7 | If the panel marks were a maker script, the post-2019 practice predicts an image-sheet font or a rules document, not a key table. | Predicts no maker table mapping panel marks to letters, and that any maker publication of the marks would be a PNG sheet or a rule text; a released sheet containing the panels would refute the "class apart" reading. Reading only, no count at 83. | 45 min | unrun |
-| I2262-8 | The makers' post-2019 notation is rule systems with named antecedents and community editors, and their in-game writing is signage plus design commentary. | Predicts that a panel notation would arrive with a rule statement and a credited antecedent, as the paper puzzles and `SEEING` did; the record has neither, so a "notation" reading needs a rule text the makers never published. | 30 min | unrun |
+| ~~I2262-6~~ | Post-2019 the makers name eyes in titles and objects but never write them. | Predicts a future maker gloss for the panels would be a title or a one-line label rather than a key table; a shipped eye alphabet would refute it. | 1 h | unrun |
+| ~~I2262-7~~ | If the panel marks were a maker script, the post-2019 practice predicts an image-sheet font or a rules document, not a key table. | Predicts no maker table mapping panel marks to letters, and that any maker publication of the marks would be a PNG sheet or a rule text; a released sheet containing the panels would refute the "class apart" reading. Reading only, no count at 83. | 45 min | unrun |
+| ~~I2262-8~~ | The makers' post-2019 notation is rule systems with named antecedents and community editors, and their in-game writing is signage plus design commentary. | Predicts that a panel notation would arrive with a rule statement and a credited antecedent, as the paper puzzles and `SEEING` did; the record has neither, so a "notation" reading needs a rule text the makers never published. | 30 min | unrun |
 | I2262-9 | The makers' post-2019 eye is a hazard object with a rule, not a writing system. | Predicts that a maker eye notation would appear somewhere as a sign, key or text-bearing object; the only post-2019 eye object is the Baba tile with `EYE IS STILL` / `EYE IS DEFEAT` and no text. A maker eye alphabet would refute it. | 30 min | unrun |
-| I2262-10 | These makers announce what they ship on their own channels, so a maker-authored panel system would have been named there at least once. | If the panels are a maker puzzle with a maker key, at least one of the four maker/studio channels read (2019–2026) names it; none does, so either the panels are meant to be solved without a maker gloss or they are not a maker-authored system. A post naming the panels refutes the first horn. | 30 min | unrun |
+| ~~I2262-10~~ | These makers announce what they ship on their own channels, so a maker-authored panel system would have been named there at least once. | If the panels are a maker puzzle with a maker key, at least one of the four maker/studio channels read (2019–2026) names it; none does, so either the panels are meant to be solved without a maker gloss or they are not a maker-authored system. A post naming the panels refutes the first horn. | 30 min | unrun |
+
+**Review, step 2265 (2026-12-02).** The quality review struck **five of these ten rows** — ~~I2262-3~~, ~~I2262-6~~, ~~I2262-7~~, ~~I2262-8~~ and ~~I2262-10~~ — because each restates a record fact as a hypothesis about authorial intent, which this step's histories cannot test; they are kept struck rather than deleted so the review is visible. I2262-1, -2, -4, -5 and -9 stand.
 
 ## Folded from step 2257 (lane 2) — fifteen accepted rows, none run
 

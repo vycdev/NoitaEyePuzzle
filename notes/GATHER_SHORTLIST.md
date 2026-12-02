@@ -1,5 +1,55 @@
 # Gathering shortlist · December 2, 2026
 
+## Step 2265 refresh — the ranked twenty (December 2, 2026)
+
+Refreshed by lane 1 after folding step 2260 (twelve accepted rows), step 2261 (fifteen) and step 2265 (five), and after
+the review struck five of step 2262's ten. Nothing was run; **every entry below is unrun** and none is a plan. The order is
+a subjective ranking by how cheaply a row could change a conclusion, not by how likely a solution is. Four new rows enter
+from the folds — the cover ring's font-swap reading (I2265-1), the numeral-register check (I2265-2), the in-game use audit
+(I2261-15) and the incompatible-solutions census (I2261-9) — and the four they displace (I2244-12, I2244-5, I2255-8,
+I2256-15) sit below the twenty, unrun. Step 2265's other three ideas are reading comparisons and also stay below.
+
+1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the 4/4 gate
+   (1–2 h, own freeze). Still the cheapest untested *family*.
+2. **I2246-1** (unrun) — One shared value between two letter-moves kills every Latin-square description at once (25 min).
+3. **I2246-15** (unrun) — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle type, or
+   the whole diagonally-cyclic family dies (25–30 min).
+4. **I2258-1** (unrun) — Positional exclusion: no trigram's first two eyes are both left or both down; ten specific
+   absent trigrams are predicted if the 2023 remark holds (15 min, naming-free).
+5. **I2261-15** (unrun) — In-game use audit: does any surface besides the message display reuse a panel mark? Glyphs reused
+   elsewhere behave like a script; glyphs made for one display do not (1 h, reading only).
+6. **I2256-2** (unrun) — Orientation and mirror test: marks are the same upside down and mirrored, scripts are not
+   (30–45 min, shape-only).
+7. **I2265-1** (unrun) — The cover ring read as a plain font swap of the tablet line: repeated letters must have identical
+   drawn forms and no character may fall outside the published key (45–60 min, public cover images only, shape-only).
+8. **I2247-3** (unrun) — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not language.
+9. **I2257-10** (unrun) — Cyclic irregular progression: the eighteen windows' pairwise offsets share a common factor if the
+   cycle has length L; coprime or scattered offsets refute it (45 min, bookkeeping).
+10. **I2265-2** (unrun) — Is the cover numeral a separate design register? Strokes differ in size, weight and alignment
+    from the ring glyphs and no ring character maps to a digit (45 min, words only).
+11. **I2244-11** (unrun) — Kullback period scan at 83 labels over `p = 2…170` with a 1/83 null (1–2 h).
+12. **I2247-4** (unrun) — Rédei non-square branch only, 984 maps (45 min, naming-free).
+13. **I2246-2** (unrun) — Ratio cycle type: under the isolinear reading every ratio is a single 83-cycle (45–60 min).
+14. **I2261-9** (unrun) — Incompatible-solutions census: score every published reading against three published failure
+    modes and say which fail all three (1.5 h, reading only).
+15. **I2256-1** (unrun) — Shape-frequency profile as a system fingerprint: mark pools are skewed with a stable rank order,
+    scripts are flat (45 min, descriptive).
+16. **I2255-9** (unrun) — Nine messages as nine restarts of one state, exact-equality statistic only (1 h).
+17. **I2255-7** (unrun) — Two independent alignments implying different periods force their gcd (45 min, bookkeeping).
+18. **I2244-2** (unrun) — Return-distance ("hit") profile per candidate move; a minimum return distance of 2–6 would
+    contradict every stateful story the record holds (1–2 h).
+19. **I2255-20** (unrun) — No legibility gradient: on the best near-miss keys the far-end legibility stays at chance
+    (1–2 h, re-scores existing near misses only).
+20. **I2256-3** (unrun) — Nesting test: marks form base-plus-one-stroke families; designed scripts do not (1–2 h,
+    shape-only).
+
+Below the twenty and still unrun: I2257-1, -2, -5, -6, -7, -9, -11, -12, -13, -14, -15, -16, -17, -18; I2258-2; I2259-1
+to -4, -6, -8, -10, -11, -13, -15, -16, -18, -19; I2262-1, -2, -4, -5, -9 (five after the review struck -3, -6, -7, -8
+and -10); I2265-3, -4, -5; I2261-1, -5, -8, -11, -13, -18, -20, -21, -22, -25, -27, -29, -31; I2260-1, -2, -4 to -9,
+-11 to -14; I2256-5, -6, -7, -8; I2255-4, -10, -14, -15, -16, -17, -18, -21, -22; I2244-5, -12; I2256-15; I2255-8; and
+the 2254 corpus rows T2254-1 to T2254-20, which are coverage and provenance checks rather than experiments against the
+panels.
+
 ## Step 2262 refresh — the ranked twenty (December 2, 2026)
 
 Refreshed by lane 1 after folding steps 2257 (fifteen accepted rows) and 2258 (two) and after aligning step 2259 to its
