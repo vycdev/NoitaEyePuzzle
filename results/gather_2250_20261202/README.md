@@ -1,0 +1,58 @@
+# Receipts · step 2250 (gathering: Finnish structure and redundancy; lane-1 ledger fold)
+
+Reading only. No test, simulation, score, statistic on the eyes, fit, decoder or long job was run. Fetched matter
+lives under the ignored `generated/gather_2250/fetch/` (22 MB, kept: the PDFs and extracted text are the
+evidence for every quote in `notes/gather/GATHER_2250.md`, and 22 MB is far below the 1 GiB scratch limit).
+
+## Fetched this step (ignored, not committed)
+
+| file | source | bytes | sha256 |
+| --- | --- | --- | --- |
+| `fss.pdf` | Suomi–Toivanen–Ylitalo, *Finnish Sound Structure* (2008), Oulu repository bitstream via Wayback `20260116064219` | 1,774,078 | `bf244463e8a27b1884027916c06cb9ecdf29b477c8a5e67fa7abd2286a9961b4` |
+| `wordlen.pdf` | Kalimeri et al., arXiv 1401.6224v1 | 642,968 | `e9d1ccdb25f7f72944c62f79979e2975b332076565da29699b4ca7b0408c2aff` |
+| `ud_morph.pdf` | Hämäläinen et al., ACL W17-0418 | 204,259 | `7b9a6a8a244e0648fea296ad070ee6acf57823a4ccddf8147cdcccedcdc7a577` |
+| `seg2010.pdf` | Creutz & Lagus, ACL W10-2210 | 256,382 | `85c7b92fc89ba64b82a0522447e70b43e426543d8376d75a63e0a1baaf71a67a` |
+| `ent1606.pdf` | Bentz & Alikaniotis, arXiv 1606.06996 | 483,782 | `8b0f0c0cc0d5aef161b346e081c87a78f35594af853d7d48da5363dfd56495cc` |
+| `ortho.html` | "Orthographic depth at two scales", arXiv 2611.13400v1 HTML | 340,589 | `39173858f62f068c599f9a5e2e0dffa11b5d4bbc2f44dbfb0c2d01554a1b61eb` |
+| `plos_ic.pdf` | PLOS ONE 14(3):e0213710 printable | 2,579,345 | `f9b6b2f1bebedc50a1e4f25533d25ed650e1864260319f2251d55482a26105ea` |
+| `multi2026.pdf` | HistCiph, ACL 2026.resourceful-4.2 | 325,699 | `493fce9541300f0b49b5e0ee03b37d1d72022dcfe166f98e08a88a95cee13ba7` |
+| `lcc2007.pdf` | Leipzig Corpora Collection, CL2007 paper | 266,287 | `0bb5beef80b40ad1c054d715b050b99090f6047784defab286c67a08d7c1534b` |
+| `parole.html` | Kielipankki parole-taajuuslista page | 54,671 | `93fe15237865eb39a6f5f53ca8b5bfc7e869dcfb87f54d441e67dae38d40fc8d` |
+| `is_noita.html` | Ilta-Sanomat Digitoday 2021-11-10 | 638,261 | `377512e99d2fefd9899b29e492aca243b55837e78f711e569015ebcda6e22f67` |
+| `muro_patch.html` | Muropaketti 2024-04-09 | 181,036 | `d49db6b8ce2fba832b4051fb613780efd31af2cc77ed774b8951e5f30d915bc3` |
+| `fiwiki.txt` | fi.wikipedia `Noita (videopeli)` extract, 651 chars | 662 | `65a9aeb5ce46f5121f2f74a3ed561cd7cf43abb6ab7cb26abaebb777b28673e3` |
+| `psychling.html` | Kielipankki psychlingdesc resource page (Finnish) | 307,978 | `13488017d03b96be81a1a0c4cc3211fc23abacc37e01bdff74eaa55d265e0830` |
+| `is_pisin.html` | Ilta-Sanomat 30.1., longest Finnish word (Kotus) | 656,695 | `5f2554160ae4751b2f6c70a7c38ef360fd7f8118013dcbc991f081ba6ce9f867` |
+| `ottawa.pdf` | Chouinar, CSI4138 handout (IC table credited to Seberry) | 245,931 | `f68a68315caf35685b1abf1fd6b7979a517611e639ab4d076aef86206721622a` |
+| `visk11.html`, `visk12.html` | Iso suomen kielioppi §§11–12, Wayback `20241223224336` / `20241223224340` of `scripta.kotus.fi/visk/sisallys.php?p=11` / `=12` | 56,559 / 52,757 | `ad37ec50bda22ded3944bd644a44b74d9e2c3a0d424495d8741991c2d7b2d6ba` / `c6998527e43b8ee2fcb71d3ff3b14b2080cb84ecfd42ae99b887a366fcac9096` |
+
+Extraction for the PDFs (pymupdf, already installed in `~/eyeloop/venv`):
+
+```
+~/eyeloop/venv/bin/python -c "import pymupdf,sys; d=pymupdf.open(sys.argv[1]); print('\n'.join(p.get_text() for p in d))" FILE.pdf > FILE.txt
+```
+
+or, for page-marked text, the loop used here (see `notes/gather/GATHER_2250.md`). HTML was stripped of
+script/style tags and tags with a small regex before grepping; no page was printed whole into the conversation.
+
+## Refusals and walls (recorded, not bypassed)
+
+| host | response | consequence |
+| --- | --- | --- |
+| `oulurepo.oulu.fi` direct bitstream | 403 (3 attempts, two UAs, referer set) | the same PDF was read from the Wayback copy, hash above |
+| `wortschatz.uni-leipzig.de/en/download/fin` | Anubis proof-of-work shell | Leipzig figures taken from its 2007 CL paper instead |
+| `fi.muni.cz/usr/gruska/crypto13/crypto_04.pdf` | 404 | not used |
+| `scripta.kotus.fi/visk/…` (live) | Cloudflare "Just a moment…" 403 to a plain client | §11–12 read from the 2024-12-23 Wayback copies |
+| `link.springer.com/content/pdf/10.1007/978-3-662-04024-9_12` | 3 KB bot page (200, `text/html`) | Bauer's redundancy passage not read; listed under "Found, not read" |
+| `facebook.com/vapriikki/posts/…` | 62-byte shell | listed under "Found, not read" |
+| `noita.wiki.gg` page | 403 | not needed |
+| `youtube.com/watch?v=-g7ecK9L7_c` | 200, 1.36 MB, no `captionTracks` entry | Finnish audio stays unread; listed "Found, not read" |
+
+Retrieval was polite: one or two requests at a time, a generic client name, 60–120 s timeouts, no login, no
+paywall or challenge bypassed.
+
+## Arithmetic performed
+
+Only hand-sized rechecks of printed numbers, each labelled in the note: the type/token ratios of S2250-4
+(2.21M/36.2M vs 0.385M/62.2M) and the relative gap between the two Finnish IC values (0.0738 vs 0.0699). No
+evaluation at 83, at 1,027 or at any window length; the unicity formula is written and left unevaluated.

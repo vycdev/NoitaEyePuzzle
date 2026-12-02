@@ -1,3 +1,79 @@
+<!-- Step 2250 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
+
+**Daily summary, 2026-12-02 (step 2250, lane 1).** Today I read what linguists have published about Finnish word
+shape, syllables and redundancy, and folded two other lanes' pending idea rows into this ledger. No text was
+decrypted or scored, so nothing readable appeared. The Finnish picture is now properly sourced: eight vowels in
+three harmony classes, eleven to seventeen consonants depending on the speaker's variety, ten native syllable
+types with the plain consonant-plus-vowel type alone at 40.4 per cent of syllables, and word-internal double
+consonants always split across a syllable boundary. Finnish words average about eight letters and roughly three
+syllables against English's 4.9 letters and 2.4 syllables, and Finnish is far more predictable from its spelling
+than English, but no published Finnish character entropy or unicity figure could be found, so that arithmetic
+stays unwritten. The fold puts the 1,600-map binomial family first on the shortlist, and the next Finnish step I
+would take is transcribing the remaining ninety-three minutes of the 2021 museum interview.
+
+# Step 2250 — Finnish structure, redundancy figures, and the lane-1 fold
+
+Reading only; nothing was run, fitted or measured, and no glyph was counted. Seventeen sources, seventeen information
+items and seven unrun ideas are in [GATHER_2250](gather/GATHER_2250.md); receipts under
+`results/gather_2250_20261202/`. The folded rows below come from lane 3's step 2245 and lane 2's step 2246; the
+pending files are deleted now that their rows are here. Every row is unrun.
+
+## Folded from step 2245 (wiki and repository history)
+
+| ID | Hypothesis | Prediction for the record | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2245-1 | Date the first appearance of "83" as a label count in every carrier (document, wiki, Reddit, export). | It is a product of the trigram reading and first appears with the 2022-12-30 wiki text, not the 2021 transcription. | 1 h | unrun |
+| I2245-2 | Check whether the ninth condition was ever implemented as an admission test in the eight repositories read by 2245. | Zero implementations before 2026; `hansborr` is the only tool that uses nine. | 1.5 h | unrun |
+| I2245-3 | Trace the distance-4 line from 2023-01-05 to each of the three 2026 recounts and tabulate what each deduplicates. | The three agree on raw 26 and disagree on survivors (11, 16, 3.65σ) because they deduplicate different objects. | 2 h | unrun |
+| I2245-4 | Audit every "~NN,000" count against the code that produced it (86,000 is one; 36 and 4,320 reconcile). | At least one further mismatch; the page's only cited number fails by 19.9×. | 2 h | unrun |
+| I2245-5 | Test I2219-3 (the 0–84 catalogue comparison) with the carriers 2245 dated: ComfyFish's horizontal reading against the orthodox pairing. | The 0–84 range with doubles is a property of row-pair-breaking readings and should reproduce from the published arrays. | 2 h | unrun |
+| I2245-6 | Decide whether the West-4 protocol is falsifiable as posted (first 25 symbols, subtraction direction, alphabet). | Two of four steps are underspecified, which is why the nine-minute challenge attacked the premise, not the arithmetic. | 45 min | unrun |
+| I2245-7 | Retraction-latency survey across carriers (wiki prose, repository claim, document). | Median repository latency under one day; wiki prose withdrawals zero in five and a half years. | 2 h | unrun |
+| I2245-9 | Longest unrevised structural claim on both wikis, with first and last date. | The no-double and distance-4 bullets are oldest, and both are CodeWarrior0's, not the wiki's. | 30 min | unrun |
+| I2245-11 | Fork cost: diff wiki.gg's 2023-01-16 text against Fandom's 2023-05-20 text and list statements unique to each. | At least one unique statement per side; the fork split the record rather than duplicating it. | 2 h | unrun |
+| I2245-14 | Find what the Korean log means by "the wiki Deck Cipher, Message Starts", searching every language wiki, the export and the documents. | A 2026 coinage or a translation, never a wiki section; the condition it cites has no wiki source. | 1.5 h | unrun |
+| I2245-17 | Tabulate every translation-based claim (2026-05 to 2026-11) by whether it supplies a word-level alignment or a glossary. | None supplies an alignment; all are prose arguments, which is why each was challenged on method. | 2 h | unrun |
+| I2245-19 | Date the first use of "deck cipher" outside Lymm's wiki, against its 2025-11-04 page. | Every other use is downstream of that page or of the export; wiki.gg never carries it. | 1 h | unrun |
+| I2245-21 | Rebuild the solution-claim table across all four carriers (Reddit, Steam, Hacker News, wiki) and measure time to the first sceptical reply. | Median under one day and shortest nine minutes; no claim survived a day unchallenged in 2024–2026. | 2 h | unrun |
+| I2245-23 | Date each trigram generator (2021-04-22, 07-14, 10-12) and test whether each implements The_Duck1's wrapping order or a simple row order. | Only Luucid follows the wrapping order; ngraham's "weave" is a re-derivation, which is why the 0–84 horizontal reading could appear later. | 1.5 h | unrun |
+| I2245-25 | Compare codewarrior0's 2021 autokey/isomorph outputs with the 2025 wiki's AGL and isomorph pages. | The 2021 scripts are the ancestor of the isomorph argument and their "not significant" verdict is cited nowhere. | 2 h | unrun |
+| I2245-26 | Trace the first search-based negative (2021-10-29 "ga works, but doesn't help") into the 2026 "AGL excluded" chain. | No citation exists; the search-negative lineage is older than the statistical one and was never consolidated. | 1 h | unrun |
+| I2245-27 | Audit the 2023 Reddit claims for firstness (menu-scroll, ChatGPT, ADFGX, the r/Decoders crosspost). | Each was presented as new but has a prior carrier in the 2021–2022 record. | 1.5 h | unrun |
+| I2245-28 | Tabulate when "Pyry's conditions" became nine and what the 2026-11-11 "decouple Pyry conditions" edit changed. | The catalogue's decoupling follows the 2026 review documents, not the wiki, which still presents the nine as one list. | 1 h | unrun |
+| I2245-29 | Date the disappearance of Macuyiko's root README by walking his six commits. | The README was folded into `some_witnesses/FORMAL.md` — a move, not a retraction; no numeric claim was dropped without a replacement line. | 20 min | unrun |
+| I2245-31 | Read the 64 `CptButtocks` experiment files in date order, extract every coverage/accuracy pair, and check each headline number in the four plans against the file it cites. | At least one headline (98/53, 110/51, 114/24) is not repeated verbatim in its cited file, so the plan compresses its own experiment. | 60 min | unrun |
+
+## Folded from step 2246 (Latin squares of prime order, local permutation polynomials)
+
+| ID | Hypothesis | Prediction | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2246-1 | If the per-letter rule is one Latin square, no two letter-moves may agree anywhere; a single shared value on a certified site kills every local-permutation-polynomial description at once. A *fixed* label is legal. | For each pair of certified window relabellings with a common input label, test `M_a(s) = M_b(s)`; report site and copy-arrow provenance for any hit. | 25 min, naming-free, no solver | unrun |
+| I2246-2 | Under the isolinear reading every ratio `M_b M_b'⁻¹` is a *single* 83-cycle, strictly stronger than "derangement"; a product of two or more cycles refutes isolinear while leaving a generic rule alive. | Where two certified maps share domain and codomain, compute the ratio's cycle type. | 45–60 min | unrun |
+| I2246-3 | Bidegree (3,3) is the smallest surviving class: `≈14` coefficient identities in 16 unknowns over `F_83`, plus non-vanishing; the full ideal has `82² = 6,724` coefficient variables, so only a degree-restricted version is tractable. | Solve and enumerate at 83, test each solution for isolinearity; preflight at `q = 5` where the published census is 161,280. | half a day, own freeze | unrun |
+| I2246-4 | An affine move is the identity, an 83-cycle, or one fixed label plus cycles of length 2, 41 or 82; any certified cycle of length 3, 5, 6, 7 … refutes the affine core without invoking commutation. **Correction (step 2250 review):** of the 558,092 affine maps only the 6,806 `a = 1` translations commute; the other 551,286 rules are live and each fixes exactly one label, so this row tests a live class. | Cycle type of each certified completed map under one declared naming. | 30 min | unrun |
+| I2246-5 | At order 83 a square can be pinned by 1,722 entries and needs at least 96, while any ≤82 entries always complete; the record has 1,027 glyphs, so "too short to determine a square" is not established either way. The cyclic square's own minimum is unknown and the known construction is 3,403. | Reading only: compare the record's symbol budget with the published `scs/lcs` windows. | 30 min, no run | unrun |
+| I2246-14 | The diagonally cyclic (Parker) family is the one compact non-isolinear Latin-square description at 83: `≈2^304` members, `≈414`-bit naive description, generally noncommuting, inside the ~767-bit budget. | Fit `θ` from the 246 aligned pairs: each pair with letter `b` gives `θ(b−s)=t−s`; propose letters, solve the difference constraints, check `θ` is an orthomorphism. | 3–5 h, CSP | unrun |
+| I2246-15 | Every Parker move fixes exactly one label and all moves share one cycle type (that of `id−θ`); zero or two fixed labels, or two different cycle types, refute the whole family. | Count fixed labels and cycle type per certified completed map, both naming-invariant. | 25–30 min, naming-free | unrun |
+| I2246-16 | The relevant pinning budget for a Parker square is the `Θ`-critical size for its cyclic autotopism of order 83, not classical `scs(83)`; order-5 data show 2–4 against 6–7 classical, nothing at 83. | Reproduce the order-5 census and estimate cyclic-autotopism orbit sizes at 83; no Eyes. | 2–3 h | unrun |
+| I2246-20 | The cyclic table is atomic (no intercalates) while a random order-83 square has about 1,722, so a fitted square's intercalate count separates cyclic-like from random-like without any naming. | Count 2×2 subrectangles in a candidate fit (or in the observed partial data where defined). | 30 min per fit | unrun |
+
+## Corrections to the step-2247 rows (this review)
+
+| Row | Now stated as | Change |
+| --- | --- | --- |
+| I2247-1 | Rank 2 is `2^25.47` descriptions with at most 4 fixed labels. | figures confirmed; this review found no further change |
+| I2247-3 | Rédei is exactly 2,624 maps in two slices (1,640 square-`a` + 984 non-square-`a`), with cycles up to 40, so "24 cycle types, all short" was the wrong summary. | corrected |
+| I2247-4 | Same two slices: the square branch is dropped because it is the monomial family cycle-for-cycle plus the point at infinity; `1,640 + 984 = 2,624`. | corrected to state the exact split |
+| I2247-5 | Degree ≤ 5 is **five** linear orbits; the sixth (`x⁷`) is the degree-7 addition, so "six orbits" belongs to the degree-≤7 menu, not the degree-≤5 one. | corrected |
+| I2247-6 | The binomial rung is exactly 1,600 maps and one member (`x^42+2x`) fixes 42 labels, so no small fixed-point prefilter is legal. | confirmed |
+
+**Record chore, not ideas.** Two 2247 rows were moved out of the ideas table because they audit published counts
+and predict nothing about the glyphs. (a) Binomial count audit: enumerate the 1,600 `(n,a)` pairs, check each is
+a permutation, and check `x^42+2x` has type `1^42 41^1`; exactly 1,600 should pass. (b) Index-2 cyclotomic audit:
+enumerate `a_i x^r` on the two square classes, confirm the published 3,362 per exponent and the 134,480 total,
+and record cycle types; if those counts hold, the 1,600 binomials are an 84× slice of a family the literature
+already counts. Both are prechecks for any binomial freeze, not tests of a cipher story.
+
 <!-- Step 2247 rows, lane 1, 2026-12-02. Gathering only: no test was run, nothing was measured or fitted. -->
 
 **Daily summary, 2026-12-02 (step 2247, lane 1).** I read the papers behind the one-variable "short rule" ideas —
@@ -51,14 +127,20 @@ duplicated. None of the thirty was run.
 | I2244-18 | Framing-version sweep on one already-failed family: marker offset 0/1, reset before/after, shared vs independent `c0`, reporting a pass/fail vector. | If the family is genuinely outside the model, all four framings fail identically; a mixed vector means the record's negative is a framing artefact. | 2–3 h | unrun |
 | I2247-1 | **Rank 2 with the corrected space.** Re-cost then run the rank-2 rung under one declared naming: `2^25.47` descriptions (not `2^31.9`), the 4/4 exact-gate preflight, and a fixed-point prefilter (≤4 fixed labels). | A real ladder dies at a *later* cell than 164 with the same kind of UNSAT; an earlier death refutes the ladder, not just the rung. | 3–4 h, needs its own freeze | unrun |
 | I2247-2 | **Two-deviation test.** With one declared naming, compute each certified word's best Möbius agreement; rank 2 predicts 81 of 83 labels, rank 1 82, rank 0 83. | Rank-2 moves should show 81/83 on every defined word; a word whose best agreement is ≤78 is not rank ≤2 at all. | 90 min, needs one declared naming | unrun |
-| I2247-3 | **Rédei capacity test.** Use the 24 cycle types at 83 (8 square + 16 non-square) as a filter on the certified words. | At most a handful of the eighteen window relabellings can be Rédei by cycle type, and 24 < 27 letters, so a Rédei reading fails on capacity rather than language. | 30 min, no naming | unrun |
-| I2247-4 | **Rédei square-branch redundancy.** Drop the square-`a` branch (cycle-for-cycle the monomial family plus the point at infinity) from future Rédei screens and keep the 984-map non-square branch (24 exponents × 41 non-square `a`). | A word matching a monomial type but not a non-square Rédei type is evidence *for* a monomial rule, which no earlier screen could state. | 45 min, no naming | unrun |
-| I2247-5 | **Degree-≤7 completion priced as maps.** Build the six linear orbits (`x`, `x³`, `x⁵`, square-`a` and non-square-`a` degree 5, `x⁷`; 48,581,228 ≈ 2^25.5 maps), then test which certified words are linearly conjugate to a member. | Monomial-type words match the `x`, `x³`, `x⁵`, `x⁷` orbits; a word with a cycle length outside the divisor sets kills the whole one-variable algebraic corner. | 2 h, needs one declared naming | unrun |
+| I2247-3 | **Rédei capacity test.** Use the cycle types at 83 as a filter on the certified words. **Corrected by the step-2250 review:** the family is exactly 2,624 maps in two slices and its cycles reach length 40, so "24 short types" was the wrong summary (see the corrections table at the top of this ledger). | At most a handful of the eighteen window relabellings can be Rédei by cycle type, and 24 < 27 letters, so a Rédei reading fails on capacity rather than language. | 30 min, no naming | unrun |
+| I2247-4 | **Rédei square-branch redundancy.** Drop the square-`a` branch (cycle-for-cycle the monomial family plus the point at infinity) from future Rédei screens and keep the 984-map non-square branch (24 exponents × 41 non-square `a`); with the 1,640-map square branch that is exactly the 2,624 in the corrections table. | A word matching a monomial type but not a non-square Rédei type is evidence *for* a monomial rule, which no earlier screen could state. | 45 min, no naming | unrun |
+| I2247-5 | **Degree-≤7 completion priced as maps.** Build the linear orbits (`x`, `x³`, `x⁵`, square-`a` and non-square-`a` degree 5, `x⁷`; 48,581,228 ≈ 2^25.5 maps), then test which certified words are linearly conjugate to a member. The degree-≤5 menu is the first **five** orbits (step-2250 correction); `x⁷` is the degree-7 addition. | Monomial-type words match the `x`, `x³`, `x⁵`, `x⁷` orbits; a word with a cycle length outside the divisor sets kills the whole one-variable algebraic corner. | 2 h, needs one declared naming | unrun |
 | I2247-6 | **The binomial rung, at 1,600 maps.** Run `x^n(x^{41}+a)` (`1≤n≤40`, 40 admissible `a` each; 2^10.64) as the per-letter move under one declared naming with the 4/4 gate. **Do not** use a ≤4 fixed-point prefilter: `x^{42}+2x` fixes 42 labels. | If a short algebraic rule is right, this is the cheapest untested rung; a clean UNSAT is the first count-based exclusion below rank 2, and readable text would be the answer. | 1–2 h, needs its own freeze | unrun |
 | I2247-7 | **Rank-versus-length budget.** For each certified word of length `L`, a product of `L` rank-≤2 moves has rank ≤ `2L`; the complete-mapping ≥41 dichotomy is vacuous for `L ≥ 21`. | The 25–34-glyph windows cannot be excluded by the rank bound; only closed words of length ≤ 20 can be hit, so claimed rank-2 exclusions must use agreement or fixed points. | 30 min, no naming | unrun |
 | I2247-8 | **Finnish double-letter budget.** Count adjacent equal output letters in any candidate Finnish decode; natural Finnish gives about 86 in 1,027 letters, the eyes give 0. | Every stateless per-letter candidate fails by about 86 doubles; a viable decoder needs a stateful suppression step or a non-Finnish plaintext. | 30 min, no naming | unrun |
-| I2247-9 | **Binomial count audit (precheck).** Enumerate the 1,600 pairs `(n,a)`, check each is a permutation, and check `x^{42}+2x` has type `1^42 41^1`. | Exactly 1,600 should pass, with the 42-fixed example unique; a discrepancy means the count or parity criterion is wrong and the rung is not 2^10.64. | 30 min, no naming | unrun |
-| I2247-10 | **Index-2 cyclotomic audit (the rung's real price).** Enumerate `a_i x^r` on the two square classes with free `a₀,a₁`, check which permute, confirm the published 3,362 per exponent and the derived 134,480 total, and record cycle types. | If those counts are right, the 1,600 binomials are an 84× slice of a family the cyclotomic literature already counts, and both `1^42 41`-like and `1 41²`-like members should appear, so no cycle-type or fixed-point prefilter can exclude it. | 45 min, no naming | unrun |
+
+**Record chore (moved out of Ideas by step 2250): audits of published counts that predict nothing about the
+glyphs.** Both are prechecks for any binomial freeze. (a) *Binomial count audit:* enumerate the 1,600 pairs
+`(n,a)`, check each is a permutation, and check `x^{42}+2x` has type `1^42 41^1`; exactly 1,600 should pass and a
+discrepancy means the count or the parity criterion is wrong. (b) *Index-2 cyclotomic audit:* enumerate `a_i x^r`
+on the two square classes, confirm the published 3,362 per exponent and the 134,480 total, and record cycle types;
+if those counts hold, the 1,600 binomials are an 84× slice of a family the literature already counts, which prices
+the rung but says nothing about the eyes.
 
 <!-- Step 2241 rows, lane 1, 2026-12-02. Gathering only: no test was run, nothing was measured or fitted. -->
 
