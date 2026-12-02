@@ -39,18 +39,23 @@ awake time coincide.
 | 13:19 – 13:21 | **reading, sitting 3**: S2255-20's transposition section, pp. 18–20, and verbatim verification of the five quotations used (all five matched first time) | **2** |
 | 13:21 – 13:24 | **fetch, sitting 3**: one search and one fetch for S2255-21 (1,116,075 bytes, whole article) | 3 (fetching) |
 | 13:24 – 13:27 | **reading, sitting 3**: S2255-21 §1.1–1.2, §2.1–2.3, Theorem 6, §4.3, and verification of three quotations (one word is OCR-corrupted in the scan and is bracketed) | **3** |
-| 13:27 – 13:42 | **writing, sitting 3**: two stage sections, two counted and one supporting row, three ideas, the runs-theorem correction, the counts, the receipts manifest and extracts, the pending rows, the artifact check, commit and push | **15** |
+| 13:19 – 13:36, interleaved with the three rows above | **writing, sitting 3**: two stage sections, two counted and one supporting row, three ideas, the runs-theorem correction, the counts, the receipts manifest and extracts, the pending rows, the artifact check, commit and push | **17** |
 
-**Reading 64 minutes; writing 66 minutes**, measured as the sum of the interval column above, plus about 21 minutes of
-screen, fetch and record re-reading that is neither. The wall clock from the first `date -u` at 11:50:36 to closeout at
-13:42 is about 112 minutes, so the three rows are a partition of the wall time for sitting 3 but the sitting-1 and
-sitting-2 splits were approximate when they were first written and are left as they stand rather than tidied.
+**Reading 64 minutes; writing 64 minutes**, measured as the sum of the interval column above, plus about 22 minutes
+of screen, fetch and record re-reading that is neither. The wall clock from the first `date -u` at 11:50:36 to the
+closeout commit at 13:26 is about **96 minutes**. The sitting-1 and sitting-2 splits were approximate when first
+written and over-add against their own 78-minute window, so the cumulative figures are sums of measured intervals and
+are not a partition of the wall time; they are left as written rather than retouched.
 
-The **120-minute reading floor was not reached**, and the gap is recorded rather than smoothed over. Sitting 1 closed at
-48 minutes with its reachable bodies exhausted; the first continuation could add only the window between 12:43 and its
-own gate; the second continuation had a 28-minute window and spent a fifth of it on five refusals at the providers. The
-clock above is what `date -u` showed, not a target. The 3-hour hard limit was never the binding constraint — the
-**110-minute wall gate the continuation set** was, and it binds before the reading floor can be met from a 13:12 start.
+The **120-minute reading floor was not reached**, and the gap is recorded rather than smoothed over. Sitting 1 closed
+at 48 minutes with its reachable bodies exhausted; the first continuation could add only the window between 12:43 and
+its own gate; the second had 28 minutes and spent a fifth of them on five provider refusals (IACR ePrint 403 at two
+addresses, the ACM PDF route returning HTML, two NKU course-page 403s). The last fourteen minutes before the 13:40 gate
+were **not** used, and that is a stop rather than a blocker in the strict sense: every candidate left on lane 2's list
+— route-cipher cryptanalysis and shared-opening attacks beyond 2136/2228 — was either refused at the provider or is
+already credited (Kullback's baseline at S2132-30, Shannon at S2214-16, crib-dragging at S2228-6, Banburismus at
+S2244-22/-25), so a fourth body there would have been a restatement and would have broken the one-passage-one-point
+rule. The 3-hour hard limit was never approached.
 
 ## Stage 1 · Screen, before counting
 
