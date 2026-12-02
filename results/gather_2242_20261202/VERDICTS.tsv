@@ -1,0 +1,24 @@
+# Receipt-check verifier list (R1-R21), gathered reads only
+# id	verdict	receipt path
+R1	complete-negative	results/bank25_1363_20261117/CLOSE.json
+R2	ledger-stale	notes/IDEAS.md:10201
+R3	complete	~/eyeloop/longjob/history/bank2_fresh_1362-20261117T140714/job.log
+R4	ledger-stale	results/grade1362_1372_20261117/LONGJOB_RESULT.json
+R5	capped-600s	results/bankexact_1415_20261118/STAGE2.json
+R6	complete+censored	results/bankfirst_1092_20261106/FULLTEXT1092.json; RECOUNT1092.json
+R7	complete-exclusion	results/chainkey_1144_20261106/EYE_VERDICTS1144.json
+R8	never-started	results/cribjob_1218_20261109/PILOT_INCOMPLETE1218.json
+R9	gate-failed	results/cribl1249_1479_20261119/PILOT.json; STAGE3.json
+R10	two-evicted-two-censored	results/deckladder2_1457_20261119/LADDER.json; CASE_ladder_31_F1_en0.json; CASE_ladder_31_F1_en1.json
+R11	ledger-omission	notes/IDEAS.md:9267
+R12	worded-upward	results/sealcrib720_1773_20261125/DECISION_en-shuffle.json; DECISION_fi-shuffle.json
+R13	complete	results/sealw4na2_1791_20261125/STAGE2.json
+R14	complete	results/freesite9_1830_20261126/GRADE1820.json
+R15	complete-with-censoring	results/freesite5_1813_20261126/CLOSEOUT.json
+R16	complete-control-pass	results/core31_1689_20261123/ARM_fresh_fi-random.json; STAGE4.json
+R17	complete	results/twomoverrepair_2087_20261129/STAGE2.json
+R18	complete	results/readfix_2095_20261129/STAGE2.json
+R19	complete-negative	results/secondmove_2092_20261129/STAGE1.json
+R20	never-started	results/jointpair_1746_20261124/GL1799_CLOSEOUT.json
+R21	finished-not-collected	~/eyeloop/longjob/history/cribrecap_job_1235-20261109T224731/job.log
+R22	complete	results/coreskel3_1225_20261109/SKELETON1225.json
