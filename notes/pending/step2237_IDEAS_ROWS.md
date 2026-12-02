@@ -2,9 +2,9 @@
 
 Twelve untested ideas from `notes/gather/GATHER_2237.md`. Every one is a proposal about how to
 separate generative mechanisms from the two recorded facts; none was run. Each carries what it predicts
-about the published glyphs and a rough cost, per the gathering rules. The step also recorded 47 sources
-and 45 information items, which are not ideas and are not counted here. The step ran in two sittings
-(23:23:41 to 01:12 UTC, about 109 minutes) and read 13 new sources in the second one.
+about the published glyphs and a rough cost, per the gathering rules. The step also recorded 49 sources
+and 47 information items, which are not ideas and are not counted here. The step ran in two sittings
+(23:23:41 to 01:12 UTC, about 109 minutes) and read 15 new sources in the second one.
 
 | ID | Idea | Predicts about the published glyphs | Rough cost |
 | --- | --- | --- | --- |

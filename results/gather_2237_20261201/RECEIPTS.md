@@ -79,10 +79,10 @@ contains every number used). Nothing from `generated/` is committed.
 
 Final counts after both sittings (the first sitting's provisional 32/30/8 are superseded):
 
-- Sources: 47 (S2237-1 … S2237-47), plus Hwang–Janson read only through S2237-8. Twenty
-  information items (F2237-26 … F2237-31 and F2237-32 … F2237-45) come from sources beyond the first 25
+- Sources: 49 (S2237-1 … S2237-49), plus Hwang–Janson read only through S2237-8. Twenty-two
+  information items (F2237-26 … F2237-31 and F2237-32 … F2237-47) come from sources beyond the first 25
   and each is separately justified in the note.
-- Information items: 45.
+- Information items: 47.
 - Ideas: 12 (I2237-1 … I2237-12), none run.
 - Arithmetic items: 19 labelled calculations in the note's two "Arithmetic on the sources' own formulas"
   sections; each names the formula it comes from.
@@ -103,6 +103,8 @@ clock, about 85 minutes of it reading source text. Nothing already listed was re
 | S2237-45 | https://ronny.cswp.cs.technion.ac.il/wp-content/uploads/sites/54/2016/05/chapters1-9.pdf | 200 | 1,802,412 |
 | S2237-46 | https://cmrr-star.ucsd.edu/static/pubs/codes_digital_recorders.pdf | 200 | 1,165,018 |
 | S2237-47 | https://arxiv.org/pdf/math/0608249 | 200 | 212,516 |
+| S2237-48 | https://faculty.washington.edu/yenchic/26A_stat516/Lec6_MC_Inf.pdf | 200 | 322,554 |
+| S2237-49 | https://arxiv.org/pdf/1302.1500 | 200 | 124,739 |
 | (attempt) | https://arxiv.org/pdf/0712.2708 | 200 | wrong paper (Banff Challenge, not Borcea–Brändén–Liggett); replaced by 0707.2340 |
 | S2237-41 | https://arxiv.org/pdf/0707.2340 | 200 | 624,516 |
 | (found, not read) | https://cmrr-star.ucsd.edu/static/book/book_pdf/chapter4.pdf and chapter5.pdf | 200 | 387,450 / 467,374, text layer unusable |
@@ -127,6 +129,8 @@ ddd64c11217c22b1d76858ff2cc3a07ebc04c1c04b4ac9ca98a18fe03ec69b8c  berr.pdf
 f608d799e5bd6070ac9bfa9ce4e625ce09a86934ec81f9358e5e98177c3127c3  cmrr5.pdf
 6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023  imm.pdf
 18975b525897d24f55679b98996bb0df082efc1b9bef937d5352e97405d553b5  norm.pdf
+847bb5840a1c499ac287e9e5b1ab80f1f962444f34cd65f9dcfacc5a12f0dc03  mc.pdf
+037f4353182181371b91cc6cdc1b13e1695bc6efb46ca15f49370a60c2b9a80a  exact.pdf
 0d14d3e7badbf4ad8123a6cd7444e7327ceb5356839a18fef039e763b15103fb  mrs.pdf
 ae4f55ab3fca8604068647abd03ca29dd0bff4aa297da96425c9b70386c15e31  immink_survey.pdf
 ```
@@ -141,6 +145,6 @@ of the eyes was computed.
 ## Note hashes (final staged bytes)
 
 ```
-24f2a96417becdbac26d4d870e48c1b0bc8934839c1046c36df564d5074c467f  notes/gather/GATHER_2237.md
-96382f170321e0614dbae4b9aef253462abd5220b7f49352dcd96f2f530680dd  notes/pending/step2237_IDEAS_ROWS.md
+3a10b74a6d4d9eb5c5c9e11a42623cf6822dd4c7116310e85d361a1e6f694253  notes/gather/GATHER_2237.md
+b304e0ad41ecbe466d2087d750023880a44d3006d326899b83077e0b9aa7d7b9  notes/pending/step2237_IDEAS_ROWS.md
 ```

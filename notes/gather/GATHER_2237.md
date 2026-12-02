@@ -20,7 +20,7 @@ labelled arithmetic, the receipts and writing. Nothing already listed in this no
 second sitting read the NIST statistical test suite (serial and approximate-entropy tests), the
 Goulden-Jackson cluster method, Flajolet-Sedgewick's two Smirnov-word examples, the
 Chung-Diaconis-Graham universal-cycle paper, Sawada's de Bruijn construction survey and a paper on
-negative dependence; they are S2237-35 to S2237-47 and F2237-32 to F2237-45 below. They revise one
+negative dependence; they are S2237-35 to S2237-49 and F2237-32 to F2237-47 below. They revise one
 Stage-4 bullet (the no-repeat encoder) by splitting it into a memory-1 member and a distance-w member,
 and they add a ceiling on which block-level tests this corpus can support at all.
 
@@ -109,6 +109,8 @@ is marked as covered and not counted.
 | S2237-44 | G. C. Berresford, "The Uniformity Assumption in the Birthday Problem", *Mathematics Magazine* 53 (1980) 286–288 | Munford's averaging proof and the empirical table | d = 365 days; group size n; 10 rounded probability classes |
 | S2237-45 | B. Marcus, R. Roth and P. Siegel, *An Introduction to Coding for Constrained Systems*, 5th ed. (2001), §1.2 and §3 Example 3.3 with Table 3.1 | the (d,k) definition, the forbidden-word view, the characteristic equation, the capacity table | binary; runs of 0s between 1s; 0 ≤ d ≤ k ≤ ∞ |
 | S2237-46 | K. A. S. Immink, P. H. Siegel and J. K. Wolf, "Codes for Digital Recorders" (invited paper), §I and §III-A | the recording rationale for RLL constraints and Shannon's capacity bound on encoder rate | binary recording channel; run lengths d and k |
+| S2237-48 | Y.-C. Chen, STAT 516 Lecture 6 "Inference on Markov Chain" (Washington, 2026) | the transition-matrix test, its degrees of freedom, the order-0-versus-1 case, the initial-distribution remark | state space of size s; a single observed chain of length n |
+| S2237-49 | S. D. Pethel and D. W. Hahs, "Exact test for Markov order" (arXiv:1302.1500) | the surrogate construction and the small-sample claim | order-n versus order-(n+1); M states; N observations |
 | S2237-47 | M. Queffélec, "Old and new results on normality", IMS Lecture Notes–Monograph Series 48 (2006) 225–236 (arXiv:math/0608249) | Borel's definition, the ergodic-theorem remark, the "good complexity" formulation and Theorem 2.2 | base q ≥ 2; blocks of length m; complexity function p(n) |
 
 ## Information items
@@ -158,10 +160,12 @@ is marked as covered and not counted.
 | F2237-42 | de Bruijn sequences have a "run property: there are an equal number of runs of 0s and 1s of same length" and are balanced, and "some DB sequences have discrepancy ≤ 2n or up to Θ(2n log n/n)", with "Construct a DB sequence with discrepancy close to what is expected from a random sequence" on the open-problem list. | S2237-42 | A published statement that these objects retain structure beyond the forbidden block — run-length symmetry and anomalous discrepancy — so a de Bruijn fragment is detectable by more than its pair list. Parameters: binary, order n, n-bit windows. |
 | F2237-43 | The (d,k)-RLL constraint requires "the runs of 0's have length at most k" and "the runs of 0's between successive 1's have length at least d", is presented by a (k+1)-state graph, and is equivalently a list of forbidden words (the (1,3) constraint is "the set of sequences that do not contain any word of the list {11, 0000}"); for the Shannon cover `λ` is "the largest positive solution of `z^{k+2} − z^{k+1} − z^{k−d+1} + 1 = 0`", and Table 3.1 gives capacities .6942 at (0,1), .4057 at (1,2), .4057 at (2,4), .2232 at (3,4), .6942 at (∞,1). | S2237-45 | The published capacity table for the canonical designed no-repeat family, with the alphabet fixed at two and the constraint on one distinguished symbol. |
 | F2237-44 | RLL constraints are imposed because "if successive 1's are too close together … inter-symbol interference" degrades the signal, while "during a long run of 0's, the ideal received signal will not contain any peaks", so timing control needs a maximum run; commercial systems use (1,7), (2,7), (1,3) and (2,10), and Shannon's result bounds "the rate p/q of a constrained encoder" by the capacity. | S2237-45, S2237-46 | The designed-constraint literature is a rate-versus-reliability trade in recording hardware, not a concealment device: the constraint is announced, its capacity is tabulated, and the encoder is built to sit just below it. |
+| F2237-46 | The transition-matrix test uses `T_n = Σ_{i,j:P_ij>0}(O_ij − E_ij)²/E_ij` against χ² with `Σ I(P_ij>0) − s` degrees of freedom for a fully specified matrix, and testing independence against a first-order chain gives "the remaining degrees of freedom … (s² − s) − (s − 1) = (s − 1)²"; and "For the initial distribution ν, unfortunately we cannot test it because we only observed a single Markov chain … the initial state only occurs once, so there is no way to test its distribution." | S2237-48 | Two things for the eyes: at s=83 the order test has 6,724 degrees of freedom, the same ceiling as the 83-ary serial test reached from another literature; and a single stream cannot test its own initial condition, which is the statistical form of the reset/labelling ambiguity the record already carries. |
+| F2237-47 | The exact order test "does not rely on asymptotic properties, but instead builds up the test statistic distribution via surrogate data and is valid for any sample size", with surrogates drawn "uniformly from the set of sequences that exactly match the nth order properties of the observed data". | S2237-49 | The published escape from the degrees-of-freedom ceiling: it is exact at any n, but it needs a uniform sampler for the null, which is a stronger requirement than a shuffled-label null. |
 | F2237-45 | Normality to base q means every word of length m "occurs … with frequency q^{−m}", and because "the dynamical system (I, T_q, m) is ergodic", "Borel's result is thus a consequence of the Birkhoff Ergodic Theorem"; the modern formulation replaces the frequency property by the combinatorial one, "asserting that p(n), the number of words of length n occurring in the q-expansion of x, is maximal, i.e., p(n) = qⁿ", with Sturmian sequences having `p(n) = n + q − 1` and Theorem 2.2 giving `lim inf (p(n) − n) = +∞` for irrational algebraic x. | S2237-47 | Two formulations of one ideal: frequency-flat at every block length, and maximal block complexity. The eyes satisfy the m=1 frequency version (fact 3) and fail the m=2 version completely (fact 2), so they sit at the opposite complexity extreme from `qⁿ` at n=2 — the no-repeat stream has `p(n) = q(q−1)^{n−1}`, which is *saturated* among legal words and maximally deficient against all words. |
 | F2237-30 | For a random strand printed by the periodic reference (ACGT)*, the waiting times are i.i.d. uniform on {1,2,3,4} (mean 2.5) when strands are unconstrained, but "in the case of strands without homopolymers, {X_i} are independent, with X_1 uniform on {1,2,3,4} and X_i uniform on {1,2,3} for i ≥ 2" (mean 2); the expected cost is `2.5n` unconstrained and `2n + 1/2` without homopolymers, with maxima `4n` and `3n + 1`; the single-batch cost is `2.5n + 3√(n log M)` and `2n + 3√(n log M)`, and with k batches `2.5nk` versus `2nk` at leading order. | S2237-29 | The no-repeat rule removes exactly one of the r available symbols at every step after the first, so the wait distribution narrows from r values to r−1 and the expected cost per symbol falls by (r−1)/r in this 4-letter setting. |
 
-Forty-five items are claimed, twenty above the suggested 25, and each extra is separately new: F2237-26
+Forty-seven items are claimed, twenty-two above the suggested 25, and each extra is separately new: F2237-26
 is the
 only source with an exact without-replacement two-draw repeat probability and the identity "relative
 entropy = multiinformation"; F2237-27 the only one with a quantitative with/without distance at a
@@ -183,7 +187,7 @@ flatness. F2237-41 the only statement of the direction of the flatness effect on
 only published admission that these objects' structure beyond the forbidden block is detectable;
 F2237-43 the only capacity table for the canonical designed no-repeat family; F2237-44 the only
 statement of why such constraints are designed at all; F2237-45 the only statement of normality in both
-its frequency and its complexity formulation. None of the other 25 depends on any of the twenty.
+its frequency and its complexity formulation; F2237-46 the only statement of the order test's degrees of freedom and of the untestability of the initial distribution; F2237-47 the only published exact alternative to the asymptotic battery. None of the other 25 depends on any of the twenty-two.
 
 ## Arithmetic on the sources' own formulas (labelled; not a measurement)
 
@@ -411,12 +415,16 @@ from a *distance-w* one, and they predict different things.
   the block length. It also predicts something the memory-1 member does not — zero equal labels at lag 2
   — so the `aba` count separates them, which corrects the first-sitting sentence that gap 2 separates
   only block from adjacency-only.
-- **The instrument ceiling.** The published block-level instruments cannot check the difference at this
-  corpus size in either coordinate. In the length coordinate NIST's own rules allow m ≤ 4 (F2237-33) or
-  m ≤ 7 (F2237-32) at n=1,027; in the alphabet coordinate an 83-ary m=2 test has 6,889 cells against
-  1,018 pairs (arithmetic). So "no structure beyond the forbidden pair" is not assertable from these
-  facts with a standard battery, and any claim to the contrary is a statement about the instrument.
-  What survives is the single-cell count: one integer with a binomial null.
+- **The instrument ceiling.** The published asymptotic block-level instruments cannot check the difference at
+  this corpus size in either coordinate. In the length coordinate NIST's own rules allow m ≤ 4 (F2237-33)
+  or m ≤ 7 (F2237-32) at n=1,027; in the alphabet coordinate an 83-ary m=2 test has 6,889 cells against
+  1,018 pairs, and the Markov order test has (83−1)² = 6,724 degrees of freedom (F2237-46) — the same
+  verdict from two literatures. So "no structure beyond the forbidden pair" is not assertable from a χ²
+  battery, and any claim to the contrary is a statement about the instrument, not about the stream. The
+  ceiling is *not* absolute: the exact surrogate test (F2237-47) is valid at any sample size, but it
+  needs a uniform sampler for the null hypothesis, which is a stronger object than a shuffle; and a
+  one-cell statistic with an exact binomial null (I2237-9, I2237-11) needs no table at all. What is not
+  available is a powered *omnibus* test.
 - **The two recorded facts point the same way, not opposite ways.** Bloom's theorem (F2237-41) says
   uniformity *minimises* the chance of a repeat: any skew in the 83-label histogram would make the zero
   doubles harder, not easier. So fact 3 cannot be evidence for fact 2 and cannot substitute for a
