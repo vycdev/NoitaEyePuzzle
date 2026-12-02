@@ -166,5 +166,5 @@ Sixth sitting, 02:35–02:40 by `date -u`: read the studio home page, the `/pres
 and the 2017 founding release (S2238-54). One new information row (F2238-43: four years "under the radar",
 "mysterious footage", and a kit with no launch release and no secrecy wording). A search for a further Noita
 postmortem talk returned only bodies already in the note; no new caption body was found. Reading span of this
-sitting ~6 minutes wall clock, ~5 reading. Whole step 00:54:22 → 02:41 ≈ **106 minutes**, 90–95 reading; floor short by ~14, with no captioned
+sitting ~6 minutes wall clock, ~5 reading. Whole step 00:54:22 → 02:40 ≈ **106 minutes**, 90–95 reading; floor short by ~14, with no captioned
 maker body left unfetched.
