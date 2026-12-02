@@ -143,7 +143,7 @@ Mac cannot transcribe and YouTube served without a caption track on 2026-12-02 (
 | I2250-2 | **Word-length profile test.** Compare a candidate decode's word-length distribution with the published Finnish shape (no 2–3 peak, dip at 3, plateau 4–8, mean ~8) rather than with a mean alone. | English-derived decodes peak at 2–3 words and average ~5; a Finnish decode matches the plateau. The test needs word boundaries, so it doubles as a segmentation check. | 1 h, needs a declared word boundary rule |
 | I2250-3 | **Morpheme-density prior.** Turn F2250-7 into an expected morpheme count for a text of `n` letters (about `n/8` words at about 1.9 morphemes each) and score decodes by how far their segmentable morpheme count falls from it. | A decode with 4–5 morphemes per word is lexicon-sampled text or over-segmented, not running Finnish; the running-text figure is ~1.9. | 1 h, needs a segmenter |
 | I2250-4 | **Vowel-harmony violation census.** Within each candidate word, count front/back harmonic co-occurrences; compare with a matched Finnish null and with the known exception classes (compounds, merta/verta/tällainen, loans). | Native Finnish words almost never mix harmonic classes; a decode that mixes them at the rate of an arbitrary relabelling is not Finnish. Must exclude compounds and the three native exceptions or it will reject real text. | 45 min, naming-free once boundaries exist |
-| I2250-5 | **Finnish IC acceptance band.** Use the two published Finnish IC values (0.0699–0.0738) as a two-sided band, and derive its sampling spread at n = 1,027 from the IC variance formula (write the formula, do not evaluate here). | At 1,027 letters the sampling spread of IC may be wider than the 5.6% gap between the two published values, in which case "the Finnish IC" cannot discriminate at this length at all. | 30 min, formula only |
+| I2250-5 | **Finnish IC acceptance band.** Use the two circulating Finnish IC values (0.0699–0.0738) as a two-sided band, and derive its sampling spread at n = 1,027 from the IC variance formula (write the formula, do not evaluate here). | At 1,027 letters the sampling spread of IC may be wider than the 5.6% gap between the two published values, in which case "the Finnish IC" cannot discriminate at this length at all. | 30 min, formula only |
 | I2250-6 | **Redundancy-substitution audit.** Recompute the record's existing 83-label unicity arithmetic twice, once with a declared English redundancy and once with an explicitly declared Finnish stand-in, and report the ratio of the two answers. | The two answers differ by a factor large enough that any unicity conclusion quoted without its language assumption is meaningless. Formula and declared stand-in only; no Eye input. | 45 min |
 | I2250-7 | **Transcribe the museum interview's Finnish audio.** 1 h 56 min of Finnish maker speech; search for the Finnish eye/cipher words (*silmä*, *salaisuus*, *viesti*, *krypta*, *symboli*) and read the passages around any hit. | The only Finnish-language maker body of substance; the English subtitles to 23:24 name nothing, but the remaining 93 minutes are unread in any language. | 3–4 h, needs audio and a Finnish transcript |
 
@@ -157,6 +157,26 @@ Mac cannot transcribe and YouTube served without a caption track on 2026-12-02 (
 | Bauer, *Decrypted Secrets*, ch. 12 "Exhausting Combinatorial Complexity" | [link.springer.com/content/pdf/10.1007/978-3-662-04024-9_12](https://link.springer.com/content/pdf/10.1007/978-3-662-04024-9_12) | Springer served a 3 KB bot page (200, `text/html`); the 3.2 bits/character English figure was seen only in an indexed snippet, so it is not counted | The classic English redundancy anchor in its textbook form, which would give the English side of the unicity formula |
 | Pelaaja.fi, "Uudistettu Suomen pelimuseo avataan lauantaina" | [pelaaja.fi/uutiset/uudistettu-suomen-pelimuseo-avataan-lauantaina](https://www.pelaaja.fi/uutiset/uudistettu-suomen-pelimuseo-avataan-lauantaina) | Fetched, but the body is about the museum's reopening (it names 10 October and a ten-year anniversary) and no Noita puzzle | Nothing eye-related; listed for completeness |
 | Muropaketti 2017 pre-release news (already S2220-42) | [muropaketti.com/…/suomalaistudion-noita-roguelite…](https://muropaketti.com/pelit/suomalaistudion-noita-roguelite-joka-pyrkii-simuloimaan-pelimaailman-jokaisen-yksityiskohdan/) | Credited by 2220; not re-read | Already counted by 2220 |
+
+## What a Finnish null would need (not built here)
+
+Five choices the sources force before any Finnish null can be drawn, none of them decided by the record:
+
+1. **A named corpus and register.** Europarl political text (S2250-2, S2250-7), UD running text (S2250-3), folk tales
+   versus a radio devotion (S2250-16) and the unreleased Kielipankki resource (S2250-15) are not interchangeable,
+   and the published morpheme and syllable mixes move with register.
+2. **A declared alphabet.** 29 letters with ÅÄÖ, or a folded 26; the published IC does not say which it used
+   (F2250-13), and the orthography is close to one grapheme per phoneme (F2250-22).
+3. **A declared syllabification.** The two official rules, the ambiguity class, and the post-1981 u/y convention
+   (F2250-18, F2250-20), since a screen's result depends on which convention it applies.
+4. **A declared word and morpheme segmentation.** The only Finnish morpheme count read is 1.9 per word on one
+   300-word test set (F2250-7), and the type/token ratio is corpus-dependent (S2250-4).
+5. **A declared length.** No word-entropy estimate is stable below 50 K tokens (F2250-21), and no character-entropy
+   or unicity figure for Finnish exists in what was read (F2250-13), so any short-text Finnish score is a
+   convention, not a measurement.
+
+Until those five are named, "Finnish" is not a model, and a Finnish null that names them is a designed object
+whose every parameter is a choice the record would have to defend.
 
 ## Summary
 
