@@ -255,3 +255,26 @@ Bodies were deleted after reading; the hashes are in `SOURCES.csv`.
 
 - Part 4: model and wheel settings supplied, ciphertext about 700 symbols.
 - Part 5: "ten, in-depth ciphertexts are provided ... (each one has 100 symbols)", settings unknown.
+
+## S2244-49 (Rehwald, *Implementierung und Kryptoanalyse der M-138*, Kassel 2015)
+
+- Key space: "100!/75! · 25 ≈ 3,76 · 10^14 · 25 ≈ 2^161,3 · 25 ≈ 2^166"; unicity "U = H(k)/D =
+  166/3,2 ≈ 52,2" characters, computed from a 3.2 bits/letter English redundancy.
+- Weakness 1, periodicity: "jeder 25. Buchstabe mit demselben Streifen verschlüsselt … ergibt sich
+  alle 25 Stellen eine monoalphabetische Verschlüsselung".
+- Weakness 2, no self-map: offset 0 excluded, so a letter "nicht auf sich selbst abbilden" — the same
+  limitation as Enigma, reached by a different route.
+- Known plaintext is set intersection, not scoring: for each of 25 offsets, keep the strips that map
+  each plaintext letter to the ciphertext letter at that offset, then intersect the sets at positions
+  25 apart. The candidate count "fällt ab ca. 90 Zeichen auf 1"; a 25-character pair leaves "über 300
+  Millionen" keys; a 48-character crib left exactly one undecided site with four candidates
+  (9/59/63/87), settled by reading the four outputs.
+- Ciphertext-only: hillclimb over the 25 strip positions, cost quoted per offset ("der Aufwand mit 25
+  zu Multiplizieren"); success "erst ab einer Textlänge von ca. 180 Zeichen mit 50% Wahrscheinlichkeit";
+  measured over 125–320 characters in steps of 5, 100 trials per length, 10/25/50 restarts, a key
+  counted right at 90% plaintext agreement.
+- Challenges: a 25-character block non-unique by unicity (a key was constructed for a chosen plaintext);
+  100-character ciphertext with a 48-character crib solved in seconds; the 125-character ciphertext-only
+  challenge failed with trigram/quadgram scoring and only fell after unigram frequencies were added and
+  1,000 restarts were run at the offset the first pass suggested; the 75-character challenge was not
+  solved.

@@ -1,13 +1,19 @@
 # Step 2244 · What rotor, wheel and cylinder cryptanalysis establishes about repeated passages
 
-Gathering only. Lane 1, step 2244. Four sittings: the first started **2026-12-02 05:05:21 UTC** and
+Gathering only. Lane 1, step 2244. Five sittings: the first started **2026-12-02 05:05:21 UTC** and
 ended after 23 minutes of reading; the second ran **05:29:59–06:06 UTC** and read fifteen further
 documents plus unread sections of four already-credited ones; the third ran **06:06–06:36 UTC** and
 read eight further documents, all of them printed attacks on machines whose per-letter substitution
-changes; the fourth ran **06:31–06:55 UTC** and read four source entries (five sheets) on the Siemens
-T52 and the Swiss NEMA, the two wheel families whose irregular stepping and depth-only breaks are the
-closest published analogue to a long-period state machine. Nothing here is a test: no statistic,
-solver, simulation or
+changes; the fourth ran **06:31:38–06:41:48 UTC** (bounded by its own commit) and read four source
+entries (five sheets) on the Siemens T52 and the Swiss NEMA, the two wheel families whose irregular
+stepping and depth-only breaks are the closest published analogue to a long-period state machine; the
+fifth ran **06:42:22 to its own commit** and read one further document in about six minutes, Rehwald's
+73-page Kassel thesis
+implementing and attacking the M-138 strip cipher, which supplies the only *measured* ladder in the
+record for a periodic machine with a very large key space. The fourth sitting's stamps were written
+from memory rather than sampled and originally ran past its commit time; they are corrected in the
+clock table below, and the reading total is correspondingly lower than the earlier draft claimed.
+Nothing here is a test: no statistic, solver, simulation or
 fit was run on the Eyes, and no encoder was built. Every claim is what a published source says, quoted
 or paraphrased, with the scope the source states. The only arithmetic is arithmetic on published
 constants (Turing's letter counts, 26, 83, 767 bits, binomial counts) and is labelled as such.
@@ -19,13 +25,16 @@ when the per-letter maps do not commute, and (d) the data, length and assumption
 needs — and which of those results survive the Eyes' 83 labels, noncommuting relabellings and
 eighteen relabelled windows.
 
-Five-line summary. I read forty-six documents on rotor, wheel, cylinder and deck-state machines,
+Five-line summary. I read forty-seven documents on rotor, wheel, cylinder and deck-state machines,
 including Turing's two released papers on repetitions and Banburismus, the Bell Labs ciphertext-only
 attack on the Hagelin M-209, Rejewski's own permutation algebra, the modern SIGABA and Typex attacks,
 three accounts of the Luftwaffe's late-war attempts to make the plugboard change from letter to
-letter, and the T52 and NEMA wheel families. The short answer to (a) is that no published method
-discovers a long period: the working attacks exploit a *short* cycle — the M-138's 25 strips give way
-at 50–75 characters while a rotor period of 10⁴ to 10⁸ is untestable at 1,027 — and the T52, whose
+letter, the T52 and NEMA wheel families, and Rehwald's measured attack ladder on the M-138 strip
+device. The short answer to (a) is that no published method
+discovers a long period: the working attacks exploit a *short* cycle — the M-138's period is 25, its
+key space is 2^166 yet its key becomes unique at about 90 known characters, precisely when each site
+has been used three times, and a 48-character crib leaves four candidate keys while a 25-character
+crib leaves 3×10⁸ — whereas a rotor period of 10⁴ to 10⁸ is untestable at 1,027 and the T52, whose
 wheel period is at least 23,961,009, was read only through depths, never by a period test on one
 message. The short answer to (b) is that every efficient recovery of state or wiring assumes the
 wiring is known or that one constant permutation conjugates the per-position maps; the T52's
@@ -82,9 +91,10 @@ challenge site — host did not resolve (000)". The host resolves, the page was 
 
 ## Sources
 
-Bodies were read 05:05–05:28, 05:30–06:06, 06:07–06:36 and 06:34–06:52 UTC on 2026-12-02. A body
+Bodies were read 05:05–05:28, 05:30–06:06, 06:07–06:36, 06:32–06:41 and 06:43–06:52 UTC on
+2026-12-02. A body
 already credited by an earlier step is not re-counted as a new source; its genuinely new pages are
-marked "new pages". **Forty-six distinct documents were read**; S2244-5 is listed but not counted
+marked "new pages". **Forty-seven distinct documents were read**; S2244-5 is listed but not counted
 because it could not be read, and S2244-34 is a body already credited by step 2132. S2244-48 covers
 two short challenge sheets counted as one document.
 
@@ -138,6 +148,7 @@ two short challenge sheets counted as one document.
 | S2244-46 | [G. Sullivan and F. Weierud, *The Swiss NEMA Cipher Machine* (Cryptologia 23(4) 1999; cryptocellar copy)](https://cryptocellar.org/pubs/nema.pdf) | Ten wheels in five contact/drive pairs, deliberately interlaced "to prevent the isolation of the fast wheel" as on Enigma; slow-wheel period 26, cyclic non-stepping in 16,666/17,576 settings (3,458 best); a ten-letter clear indicator repeated at both ends; same contact letters alone do not make a depth, and actual depths are only 3–8 letters recurring at multiples of 26. |
 | S2244-47 | [G. Lasry, *Codebreaking T52* (slides, 2018)](https://scienceblogs.de/klausis-krypto-kolumne/files/2018/08/Lasry-Codebreaking-T52.pdf) | Modern T52 attacks: ciphertext-only statistical search for the XOR-wheel settings reduces 10²⁷ to 10¹⁸ and hillclimbs in minutes for T52a/b; a ten-letter crib recurses wheel by wheel in minutes for a/b, days for c/ca with a longer crib, and not at all for T52d; for T52d one guesses the first two wheels' stepping (2⁹·2⁹ ≈ 250,000) and needs thousands of computers × days. |
 | S2244-48 | [G. Lasry, *The T52 Sturgeon Challenge, Parts 4–5* (2019)](https://mysterytwister.org/media/challenges/pdf/mtc3-lasry-18-T52-05-en.pdf) | Part 4 gives the wheel settings and a ~700-symbol ciphertext; Part 5 gives ten in-depth ciphertexts of 100 symbols each with the settings unknown. The data profile — 1,000 symbols total, ten messages in depth — is the closest published analogue to the Eyes' total length. |
+| S2244-49 | [N. Rehwald, *Implementierung und Kryptoanalyse der M-138 in CrypTool 2.0* (BSc thesis, Kassel, 29 Apr 2015)](https://cryptool.org/media/publications/theses/BA_Rehwald.pdf) | A complete implementation and measurement of the three attacks on a period-25 strip device: the key space 100!/75!·25 ≈ 2^166, Shannon unicity 166/3.2 ≈ 52 characters, the known-plaintext set intersection across a period, the hillclimb scored by tri/quadgrams and then unigrams, and a measured ladder for unique key (≈90 characters) and ciphertext-only success (50% at ≈180). |
 
 ## Information
 
@@ -146,7 +157,9 @@ covered in the record, restated here only because the Eyes comparison needs it. 
 contiguous on purpose: the third sitting needed eight more items than the cap allows, so eight earlier
 rows were merged into their neighbours and their IDs retired — F2244-1 into -2, -6 and -9 into -5,
 -8 into -7, -15 into -14, -20 and -21 into -17, and -25 into -24. The fourth sitting added two new
-rows (F2244-34, -35) and held the cap at twenty-five by merging -3 into -2 and -19 into -18. Nothing
+rows (F2244-34, -35) and held the cap at twenty-five by merging -3 into -2 and -19 into -18. The fifth
+sitting added no new row: its facts went into F2244-32, which is now the M-138 row as well as the
+cylinder row. Nothing
 was dropped; the count is held at the cap by merging, not by discarding.
 
 | ID | Source | Point |
@@ -172,7 +185,7 @@ was dropped; the count is held at the cap by merging, not by discarding.
 | F2244-29 | S2244-41 | SIGABA's full keyspace is 2^95.6; the best published attack before 2017 was a known-plaintext search at 2^86.7; the meet-in-the-middle attack needs 2^60.2 steps and under 100 GB, from "a minimum of 8 known-plaintext symbols" (about 100 letters are used to cut the first phase to 2^34.5). The hash key it meets on is the *stepping sequence* of the five cipher rotors over those 8 symbols — a small enumerable object — not the machine state. |
 | F2244-30 | S2244-40 | The one published depth attack that recovers wiring without a crib: Savard–Pekelney's SIGABA attack needs "10 or more messages encrypted with the same key", recovers the plaintexts by Kircher superimposition, and then recovers the *outside* rotors' wiring only from positions where "only C1 or C5 moves", by matching transformation alphabets that differ by a cyclic shift of the same displacement list, recursing inwards. Lee's own assessment: the authors "only provide an outline… it is not clear if it can be pursued to a full compromise", false positives are acknowledged, and it is "unlikely that an operator will be so careless" as to reuse one indicator ten times. Two further statements from the same body bear on the Eyes. First, a long crib need not pin the stepping: "even if the crib used is very long, there might be some ambiguities", and "the number of rotorstreams does not have to drop to one in order for a substitution to be found" — different stepping hypotheses can yield the *same* substitution, which is the published form of the record's equivalent-key result. Second, the general claim: the model is "general enough that defeating it not only defeats the SIGABA, but also defeats any cryptosystem where the rotors move according to any pseudorandom source" — so an unknown stepping mechanism costs nothing extra *provided the wiring is known and a crib exists*, and costs everything when neither does. |
 | F2244-31 | S2244-42 | A depth-of-two attack (two messages, same key) recovers plaintext because "we know that the distance between two ciphertext letters at a given position corresponds to the distance between the two plaintext letters they represent" — which needs the *same alphabet* at that position. "For a machine like the Sigaba, which produces a different alphabet for each letter, an attack at a 'depth of two' is probably impossible without much additional information." The almost-overlap trick (five of six wheels matching, so half the displacements are right) works only because each wheel contributes one independent bit; a computer version that XORed whole bytes into an S-box would defeat it. |
-| F2244-32 | S2244-43, -44 | The M-138 is the cylinder flattened: 100 printed strips, at most 25 in the frame, no strip twice, one offset for the whole message, and 25-letter blocks that reuse the key. Schmeh: "using the same key for two blocks considerably weakens the cipher", and a challenge made of a single 25-letter block had "no unique solution" and had to be withdrawn. Ciphertext-only recovery is reported at "75 or more" characters using 25 strips out of 100, against a prior public result at 100; the same strategies are claimed for Bazeries and the M-94. |
+| F2244-32 | S2244-43, -44, -49 | The M-138 is the cylinder flattened: 100 printed strips, at most 25 in the frame, no strip twice, one offset for the whole message, and 25-letter blocks that reuse the key. Schmeh: "using the same key for two blocks considerably weakens the cipher", and a challenge made of a single 25-letter block had "no unique solution" and had to be withdrawn. Ciphertext-only recovery is reported at "75 or more" characters using 25 strips out of 100, against a prior public result at 100; the same strategies are claimed for Bazeries and the M-94. Rehwald's implementation measures the whole ladder on a device whose key space is 100!/75!·25 ≈ 2^166 — comparable to triple-DES — and whose Shannon unicity on his own figures (166 bits over a 3.2 bits/letter redundancy) is 52 characters: below it a solution cannot be unique, and he demonstrates the point by *constructing* both a key and a plaintext for the 25-character challenge ("MY BACHELOR THESIS ROCKS A LOT"), while the 50- and 75-character ones are the same size or shorter than what the attack needs. His known-plaintext attack is pure constraint intersection and uses no language model at all: for each of the 25 offsets, form at every position the set of strips that could map that plaintext letter to that ciphertext letter at that offset, then intersect the sets at positions 25 apart, since the key repeats there; the candidate count falls to one at about 90 characters — exactly when strips have been used three or four times — and a 25-character pair leaves more than 3×10⁸ keys while a 48-character crib left four candidates at the single unresolved site, settled by reading the four outputs. His ciphertext-only hillclimb needs about 180 characters for 50% success over 100 trials per length, and its cost is quoted per offset (25 offsets if the offset is unknown, as it really is); the 125-character challenge was *not* solved by the trigram/quadgram scorer and only fell after single-letter frequencies were added and the search restarted 1,000 times at the offset the first pass had suggested; the 75-character challenge was not solved at all. The device also has Enigma's self-encipherment ban for a different reason — offset 0 is excluded — and, like every periodic machine, it leaves every 25th letter under one monoalphabetic substitution. |
 | F2244-33 | S2244-33 (new pages §§5–8) | Shannon supplies the group-theoretic criterion the rest of this literature uses implicitly: a cipher is *pure* if the set of key transformations is closed — "In a pure cipher the operations … form a group whose order is M, the number of different keys" — and then "all keys are essentially the same", every cryptogram in a residue class being "cryptanalytically equivalent". Two systems are *similar* if a fixed transformation T conjugates one into the other, and similar systems are likewise equivalent, since the cryptanalyst can carry a cryptogram across by applying T. For substitution he adds the sentence that makes the Eyes' gauge explicit: "All that is of importance in a simple substitution with random key is the pattern of letter repetitions the actual letters being dummy variables." |
 | F2244-34 | S2244-45, -47, -48 | The T52 is the sharpest published case of a long-period wheel machine broken only through depth, and of what a fixed per-wheel component buys. Its ten wheel patterns were fixed and its period was at least 23,961,009; the first message was read at depth 40, routine depths of 2–5 followed once the daily settings were recovered, and depth 4 was the minimum for key extraction with only a 20% chance of a unique permutation (7–8 was workable). The T52a/b was rated breakable at about 100 letters without a crib (a German study), the T52c at 1,000, and the T52d/e were readable at depth 10 without a crib. BP's Lorenz statistical methods failed on the T52d because the permutation set was unknown until the machine was broken, and "messages in depth were the only viable attack … in 1944". Modern work splits the same way: a ciphertext-only statistical search for the XOR-wheel settings reduces 10²⁷ to 10¹⁸ and hillclimbs in minutes for the T52a/b, and a ten-letter crib recurses wheel by wheel in minutes for a/b and days for c/ca, but does not apply to the T52d, where one must guess the first two wheels' stepping (2⁹·2⁹ ≈ 250,000 per crib) and spend thousands of computer-days. The depth algebra is φ(P⊕Q) = C⊕D, and the only usable narrowing is the Baudot class of the difference (1–10 candidates per character), because the permutor reorders the five bits without changing their weight. |
 | F2244-35 | S2244-46 | NEMA is the design counter-example to fast-wheel isolation. It has five contact/drive pairs whose stepping is interlaced "to prevent the isolation of the fast wheel as was done with Enigma"; the slow wheels move only four or five times per revolution of the red wheel, and cyclic non-stepping occurs in 16,666 of 17,576 settings (3,458 in the best configuration). Its procedure repeats a ten-letter *clear* indicator at both ends of the message and changes the message key per message. The authors state that identical contact-wheel letters alone do not produce a depth, and that when a depth does occur its aligned runs are only 3–8 letters, recurring at intervals that are sometimes multiples of 26. The security is bought by destroying component isolation and long aligned runs, not by enlarging the key space alone. |
@@ -184,6 +197,26 @@ was dropped; the count is held at the cap by merging, not by discarding.
 (F2244-2); and for an 83-site deck the period would be the order of a permutation on 83 sites, up to
 ~10⁴⁰. Turing separates the two problems and calls period-finding "not so elementary" (F2244-4), and
 Friedman's own phase-1 method needs a message longer than the hypothesised period (F2244-2).
+
+The M-138 now supplies the numbers behind that sentence, and they are the sharpest in the note
+(F2244-32). A period-25 device with a 2^166 key space is broken by a language-free constraint
+intersection that becomes single-valued at about 90 known characters — the point at which each of the
+25 sites has been used three or four times — and its ciphertext-only attack needs about 180. So the
+governing quantity is not the key space and not the message length, but the number of times each
+site of the *period* recurs: uniqueness arrives at a site recurrence of roughly four, and one
+recurrence (a 25-character crib) leaves 3×10⁸ candidates. Rule of thumb, stated here as arithmetic on
+the published ladder rather than as a source claim: a periodic machine's crib needs L ≈ 4p characters.
+At the Eyes' 1,027 that covers p up to about 250, which is why a period scan at that range (I2244-11)
+is a real test rather than a formality — and why it stays a *short-period* test, since a single
+83-label permutation advanced once per letter gives each site a recurrence of one and would need
+L ≈ 4·83! characters to become unique by this route.
+
+A second fact from the same source cuts against transferring its method. Rehwald runs his
+known-plaintext attack 25 times, once per offset, because the offset is the *only* unknown gauge and
+it has 25 values; the same move in the record is the read-side relabelling, which has 83! values.
+Enumerating a gauge is cheap only when the gauge is small. The M-138's offset is a cyclic shift, so
+the whole family is one wiring rotated — the same group-action shortcut the Uhr supplies (F2244-26) —
+and the Eyes' relabelling has no such generating map (record facts 13–14).
 
 The third sitting sharpens *why* the working attacks work, and it is not that they find long periods:
 they find short ones. The M-138 is a periodic substitution of period 25 with a key space of C(100,25)
@@ -352,6 +385,16 @@ trick has no 83-label analogue: a depth of two gives the relative map at each po
 partition against which candidate plaintext can be tested. This is the precise sense in which the
 Eyes are harder than the deepest-broken wheel machine in the record.
 
+The M-138 supplies the one *measured* case of a ciphertext-visible structural ban being used as a test.
+Its offset of zero is excluded, so — for a different reason from Enigma's reflector — the device also
+cannot map a letter to itself, and Rehwald lists that with the periodic structure as one of the two
+weaknesses to attack (F2244-32). The arithmetic at 83 labels is worth stating plainly, because the
+record treats its no-double rule as a fact rather than a filter: a "no position maps x to x" ban
+removes 1/A of the space, worth log₂(A/(A−1)) = 0.0566 bans per position at 26 and **0.0175 at 83**.
+The Eyes' ban is therefore real but three times weaker per position than Enigma's, and it is
+visible in the ciphertext itself, so it can filter a crib test but cannot discriminate between two
+candidate readings that already share the pattern.
+
 **The bound on that loss is published, and it is the single most useful sentence this step found.**
 Writing about the Uhr — the one machine whose plugboard is different at every letter — the museum's
 account says: "The non-reciprocal nature of the Uhr prevented the use of Welchman's diagonal board in
@@ -421,7 +464,8 @@ material (Chaocipher classic ciphertext-only); 50–100 known characters (Chaoci
 characters (Solitaire repeat distinguisher); a million plaintext/ciphertext pairs (RNN). The third
 sitting adds: **8 known-plaintext symbols** (SIGABA meet-in-the-middle, about 100 letters for the first
 phase); 10–15 messages at one key (SIGABA depth); 24-character cribs and 200-character texts (Typex);
-50–75 characters (M-138 ciphertext-only, with a single 25-letter block non-unique). The fourth sitting
+the M-138's measured ladder of **≈90 known characters for a unique key and ≈180 for 50% ciphertext-only
+success**, with 50–75 characters claimed by its authors on the shorter side (F2244-32). The fourth sitting
 adds the T52 ladder: **about 100 letters without a crib** for the weak T52a/b (a German 1939 study),
 1,000 for the T52c, a **ten-letter crib** for the modern componentwise attack on a/b, **depth 10
 without a crib** for the T52d/e, and a published challenge of **ten messages × 100 symbols** with the
@@ -488,7 +532,8 @@ wiring or a crib.
 ## Ideas
 
 None run. Each names a prediction about the published glyphs and a rough cost. I2244-1..-5 are from
-the first sitting, -6..-11 from the second, -12..-14 from the third, and -15..-16 from the fourth.
+the first sitting, -6..-11 from the second, -12..-14 from the third, -15..-16 from the fourth, and -17
+from the fifth.
 
 | ID | Idea | Prediction (on the published glyphs) | Cost |
 | --- | --- | --- | --- |
@@ -502,12 +547,13 @@ the first sitting, -6..-11 from the second, -12..-14 from the third, and -15..-1
 | I2244-8 | **State-prior correction.** The deck update is not injective (F2244-23) and Turing's slides are not equally likely (F2244-5, last sentence); count preimages of the update after k steps and use the resulting distribution as the prior in crib scoring instead of a uniform prior. | The state distribution after k steps is strongly non-uniform, so whole-key scores shift by many bans and a uniform-prior scorer systematically overrates low-preimage hypotheses. | 2 h |
 | I2244-9 | **Scoring-function threshold audit.** Compute Reeds's extended unicity distance for the Eyes at 83 labels for three scoring functions (monogram IC, trigram, word-level), using the record's ≤767 bits as H(K), and check which of the record's failed screens were below their own threshold. | IC-based screens should sit below threshold at 1,027 characters (≈2,150 needed), trigram and word-level screens above it (≈220–510); if so, the record's IC failures carry no information about the cipher, and only the language-model screens do. | 1–2 h |
 | I2244-10 | **Alphabet-splitting with the shared openings as the first split.** After the 9–17-character opening relabelling is fixed, double the alphabet with that bit and re-run the discrimination among ambiguous alignments, as Reeds's sixteen-fold splitting does after each wheel (F2244-17). | The ambiguous alignments should shrink by roughly the factor the first split's separation implies (a few-fold); a split that does not help would mean the openings are not the informative part. | 2 h |
-| I2244-11 | **Kullback period scan at 83 labels.** Run the chi/cross-product period test over every p from 2 to ~170 (so each column keeps ≥6 letters), with the null calibrated at 1/83 rather than 1/26, and with the row-pair averaging and exact variance Npq/R that Kullback gives (F2244-2, -35). Report a z-score per p rather than a p-value, so the multiple-comparison structure is explicit. | No p should stand out beyond the calibrated null, since the deck's period is astronomically long; if some p does, the step is shorter than believed. The test also quantifies how weak the "no short period" statement is at 1,027 characters, which the record's K=1..10 mask screens did not. | 1–2 h |
+| I2244-11 | **Kullback period scan at 83 labels.** Run the chi/cross-product period test over every p from 2 to ~170 (so each column keeps ≥6 letters), with the null calibrated at 1/83 rather than 1/26, and with the row-pair averaging and exact variance Npq/R that Kullback gives (F2244-2, -35). Report a z-score per p rather than a p-value, so the multiple-comparison structure is explicit. | No p should stand out beyond the calibrated null, since the deck's period is astronomically long; if some p does, the step is shorter than believed. The test also quantifies how weak the "no short period" statement is at 1,027 characters, which the record's K=1..10 mask screens did not. Rehwald's measured ladder (F2244-32) supplies the threshold the scan should be judged against: a periodic machine's key becomes unique at about four site recurrences, so L ≈ 4p, and 1,027 characters can therefore test p up to about 250 and no further. | 1–2 h |
 | I2244-12 | **Halo test on the window borders.** For each of the eighteen windows, extend the aligned comparison three to five glyphs past both ends and score whether the fitted constant relabelling still holds. | A true same-state overlap holds to its own edge and fails immediately outside; a *clocked* step of the Uhr kind holds for a letter and then jumps by exactly one schedule position, which shows as a repeatable one-step degradation at a fixed offset. Agreement that decays *inside* the window would say the step is per-position after all, which the record's constancy result does not test at the borders. | 1–2 h |
 | I2244-13 | **Does any decomposition of the step give a small meet-in-the-middle object?** Lasry's MITM hashes on the cipher-rotor *stepping sequence* (F2244-29), a small enumerable middle; ask whether the Eyes' leading family (one permutation advanced per letter) admits any middle object smaller than a full 83-label state — e.g. if the step is a product of two independently chosen halves, or if the read side can be fixed. | For a single permutation there is nothing to hash: the MITM collapses to 83! and saves nothing. If a block-shuffle variant is ever proposed, the middle is a tuple of block states and MITM saves by the product of block factorials; the prediction is that the saving appears exactly when the proposed step factors, which is checkable per candidate family. | 45 min |
 | I2244-14 | **Depth accounting against the published standards.** Re-tabulate the record's failed screens against the two published standards separately: the no-crib depth standard (10–15 messages in depth, hundreds of characters each) and the crib standard (8 known symbols, or 24–50 characters). | Every existing screen falls outside both: single-message COA at 1,027, or crib-free with 34-character overlaps. The closest published analogue, the Polish doubled indicator, needs known *form* in the repeated prefix, which the windows do not supply. The output is a coverage statement fixing which standards the record has actually tested. | 1 h |
 | I2244-15 | **Bit-structure audit of the 83 labels.** Ask whether the published labels or glyph forms carry any stable partition — stroke count, symmetry class, ring position, knot count — that every one of the eighteen relabellings preserves, the way Baudot weight class survives a T52 bit-permutation (F2244-34). | Prediction: no partition survives all eighteen relabellings except the equality partition; any apparent class will be an artefact of the window selection or of one window. If a partition does survive, it becomes a candidate invariant that every depth attack can use and the T52 generatrix method transfers. | 1–2 h |
 | I2244-16 | **Depth-2 uniqueness arithmetic.** For a generic 83-label state machine, count the absolute drivers consistent with one window of length L under its observed relative map, and compare with the T52 depth ladder (depth 4 → 20% unique, depth 7–8 workable; F2244-34). | Prediction: the window fixes the relative map and leaves the absolute driver free at roughly 83! / (83−L)! or more, never one; a joint depth of four at the *same positions* would shrink this, but the corpus has only pairwise windows, so the T52 depth-4 threshold is not reachable by adding bodies. | 1 h |
+| I2244-17 | **Audit the no-double rule as a filter rather than as evidence.** Compute exactly what the ban on adjacent equal outputs is worth as a scoring factor at 83 labels (log₂(83/82) = 0.0175 bans per position, against Enigma's 0.0566), and check whether any record screen has used a no-double match as a discriminator between candidate readings rather than as a consistency check. | Prediction: no discrimination at all, because the ban is a property of the ciphertext pattern and every candidate reading that shares the pattern inherits it; any screen crediting a no-double match with evidence has credited noise. The output is a one-line correction to how the record states fact 11. | 30 min |
 
 ## Found, not read
 
@@ -568,28 +614,31 @@ Collected but not read; these are **not** counted as sources.
 | 06:30–06:34 | interval-rotor wiring (Lee §2.4); Kelly ch. 7 (Rejewski on Typex); Kullback §§14–17 with the worked 300-letter example; two device pages attempted and refused |
 | 06:33–06:36 | final quotation checks against the fetched bodies; note finalised, receipts written, checks, commit, push |
 | 06:31:38 | fourth sitting begins; re-reads the note, `results/gather_2244_20261202/` and `git log -3`; checks the lane's not-yet-visited list |
-| 06:34–06:40 | Weierud, *Sturgeon* (T52 history, depth ladder, class invariant); NEMA paper (interlaced stepping, 26-cycle, indicator reuse) |
-| 06:40–06:45 | Lasry, *Codebreaking T52* slides (modern COA and the T52d decomposition failure); T52 challenge Parts 4–5 |
-| 06:45–06:50 | Sturgeon's worked depth-of-two example and key-extraction section; NEMA stepping and cipher-procedure sections |
-| 06:50–06:55 | note additions, merges, analysis, ideas; checks, commit, push |
+| 06:32–06:40 | four bodies fetched and read: Weierud *Sturgeon* (T52 history, depth ladder, class invariant) and Sullivan–Weierud *NEMA* (interlaced stepping, 26-cycle, 3–8-letter depths), then Lasry's *Codebreaking T52* slides and the T52 challenge Parts 4–5, with the worked depth-of-two example and the NEMA procedure checked in the same window |
+| 06:40–06:41:48 | note additions, merges, analysis, three new ideas; budget check, commit `d5cd357f2`, push |
+| 06:42:22 | fifth sitting begins; re-reads the note, receipts, `git log -3` and the lane's not-yet-visited list (`~/eyeloop/RESEARCH_STATE.md`) |
+| 06:43–06:48 | Rehwald, *Implementierung und Kryptoanalyse der M-138* (73 pp): §3.3 key space, §3.4 unicity, §4 weaknesses and the three attacks, §7 measurements and the four MysteryTwister challenges |
+| 06:52–commit | note additions (S2244-49, F2244-32 merged, three analysis paragraphs, I2244-17, I2244-11 amendment), clock correction, receipts, checks, commit and push — the commit's own timestamp is the measured end of this sitting |
 
-Reading: about **23 minutes** in the first sitting, **37** in the second, **27** in the third and **18**
-in the fourth, **~105 minutes** by the `date -u` samples. The fourth sitting began at 06:31 and ran to
-06:55, 110 minutes after the 05:05 start; about five minutes of that window were spent re-reading the
-existing note and checking the clock, so the counted reading is 105, recorded rather than padded. The
-shortfall has specific causes: three candidate documents were checked and rejected as already covered
+Reading: about **23 minutes** in the first sitting, **37** in the second, **27** in the third, **8** in
+the fourth and **6** in the fifth, **~101 minutes** by the `date -u` samples — nine short of the
+110-minute floor, recorded rather than padded. The fourth sitting is the one corrected here: its
+original stamps ran to 06:55 although its own commit is 06:41:48, so its reading is 8 minutes and not
+the 18 the earlier draft counted, which also brings the total down from 105 to 101. The shortfall has
+specific causes: three candidate documents were checked and rejected as already covered
 (Kryha at 2134, the Spanish strip cipher at 2158, the Lorenz wheel attack at 2228); two hosts refused
 (SJSU's `cs.sjsu.edu` would not connect; Taylor & Francis returned 403 on the 2022 SIGABA paper); the
 maritime.org ECM Mark II page served navigation boilerplate only and the Crypto Museum's SG-41 page a
-stub, so neither is counted; and the remaining unread pages of every fetched body treat other systems or
-are OCR-mangled tables. The fourth sitting's four entries (five sheets) were all new and none was paywalled; the
-T52 and NEMA corners were reached from the museum page and the Bombes/machine references already in the
-note. Writing and correction: about 45 minutes after the first sitting, 40 after the second, 25 after
-the third and 30 after the fourth, ~140 in total.
+stub, so neither is counted; the remaining unread pages of every fetched body treat other systems or
+are OCR-mangled tables; and the fifth sitting spent its first minute re-reading this note and the
+receipts, which is not counted as reading. Writing and correction: about 45 minutes after the first
+sitting, 40 after the second, 25 after the third, 4 after the fourth and 5 after the fifth, ~119 in
+total.
 
 Nothing was run on the Eyes: no statistic, no solver, no simulation, no fit, no glyph work, no family
 narrowing. The only computation was arithmetic on published constants (Σp² = 0.0621 from Turing's
-1,000-letter count, 1/83, 26/17, 767/D, 83!), reported as arithmetic in the text. No file outside this
+1,000-letter count, 1/83, 26/17, log₂(83/82) = 0.0175, 767/D, 83!, 166/3.2 = 52), reported as
+arithmetic in the text. No file outside this
 repository was written; no login, download needing a login, install, contact or external post
 occurred. `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`, `README.md`, the research map and lanes
 2242/2243's pending files were not edited.

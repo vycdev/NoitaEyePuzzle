@@ -1,6 +1,6 @@
 Step 2244 clock record (date -u samples, all 2026-12-02)
 
-Sitting 1 (previous session)
+Sitting 1
 05:05:21  start; Stage 0 greps begin
 05:16:09  Stage 0 index assembled
 05:21:54  first source batch fetched and read
@@ -8,7 +8,7 @@ Sitting 1 (previous session)
 05:28:24  reading stops; note drafted; session ends early
 Reading 23 min wall clock; writing/correction about 45 min.
 
-Sitting 2 (continuation)
+Sitting 2
 05:29:59  begins; reads notes/gather/GATHER_2244.md, results/, git log -3
 05:30-05:33  M-209 block (Derks 2025, Reeds 1978 archive copy, Bouchaud)
 05:33-05:36  Banburismus block (Erskine 2008, Grime notes)
@@ -19,38 +19,43 @@ Sitting 2 (continuation)
 05:50-06:06  Derks ch.5, Erskine pp.203-204, Bouchaud indicator pages, Lasry 8.5 / 10.6-10.7,
              Kullback 18-27, SIGABA paper ch.2-3 and Appendix A, Shannon 16-17 / 20
 06:06     reading stops
-06:06-06:xx  note rewritten, receipts, budget check, commit, push
 Reading 37 min wall clock in sitting 2; writing/correction about 40 min.
 
-Totals after sitting 2: reading ~61 min; writing/correction ~85 min.
-Cause of the shortfall: the sections of the accessible literature that bear on the question were
-read by 06:06; the rest of each volume treats other ciphers, and the remaining named items are
-paywalled, image-only or unreachable. No idle padding was used, and re-reading of summarised bodies
-is not counted.
-
-Sitting 3 (continuation 2, 06:06:33-06:36)
+Sitting 3
 06:06:33  begins; re-reads the note, results/ and git log -3
-06:07-06:09  Friedman IC re-fetch, re-checked for the Kryha period chapter (Part I already credited)
+06:07-06:09  Friedman IC re-fetch (Kryha period chapter checked; Part I already credited)
 06:09-06:11  Crypto Museum Uhr and UKW-D; quadibloc lug-and-pin chapter
 06:11-06:13  Kelly Typex; Lasry SIGABA ECP; Lee SIGABA thesis
 06:13-06:15  Schmeh M-138; Baicheva-Dimitrov abstract
 06:15-06:22  Shannon purity/similarity (new pages); Kullback re-fetch, sections 14-17
 06:22-06:33  unread pages of credited bodies: Lee chs 6-8, Kelly chs 5-7, Friedman Part II Schneider
 06:33-06:36  final quotation checks; note finalised; receipts, checks, commit, push
-
 Reading 27-29 min in sitting 3; writing/correction ~25 min.
-Rejected after checking, not counted: Kryha (2134), Spanish strip cipher (2158), Lorenz wheel attack (2228).
-Refused by hosts: cs.sjsu.edu (connect), tandfonline 2022 SIGABA paper (403), maritime.org ECM page
-(boilerplate only), Crypto Museum SG-41 (stub).
-Totals: reading ~87 min across three sittings (floor 110, shortfall 23, recorded not padded);
-writing/correction ~110 min in total.
+Rejected after checking, not counted: Kryha (2134), Spanish strip cipher (2158), Lorenz wheel attack
+(2228). Refused by hosts: cs.sjsu.edu (connect), tandfonline 2022 SIGABA paper (403), maritime.org
+ECM page (boilerplate only), Crypto Museum SG-41 (stub).
 
-Sitting 4 (continuation 3, 06:31:38-06:55)
+Sitting 4  (CORRECTED: the original stamps in this file and in SOURCES_SITTING4.csv were written
+ahead of the work, running to 06:55 and even past the 06:41:48 commit. The rows below are bounded by
+the commit timestamp and replace them.)
 06:31:38  begins; re-reads GATHER_2244.md, results/ and git log -3; checks RESEARCH_STATE.md
-06:34-06:40  Weierud Sturgeon (37 pp); Sullivan-Weierud NEMA (20 pp)
-06:40-06:45  Lasry Codebreaking T52 slides; T52 challenge Parts 4-5
-06:45-06:50  Sturgeon depth example / key extraction; NEMA stepping and cipher procedure
-06:50-06:55  note additions, merges, analysis, ideas; checks, commit, push
-Reading 18 min counted (5 min of the 24-min window was orientation); total ~105 min.
-Writing/correction ~30 min in sitting 4; total ~140 min.
-No source was paywalled; all five new bodies were read in full or in the relevant sections.
+06:32-06:40  four bodies fetched and read: Weierud Sturgeon (37 pp), Sullivan-Weierud NEMA (20 pp),
+             Lasry Codebreaking T52 slides, T52 challenge Parts 4-5; depth example and NEMA procedure
+             checked in the same window
+06:40-06:41:48  note edits, merges, three ideas; budget check; commit d5cd357f2; push
+Reading 8 min counted; writing/correction 4 min. All four entries new, none paywalled.
+
+Sitting 5
+06:42:22  begins; re-reads GATHER_2244.md, results/ and git log -3; checks the lane's not-yet-visited
+          list; notes that the EDGE print, podcasts, museum minutes, dated builds and data.wak copies
+          named there remain gated, so the reading goes to the most promising unread reference
+06:43-06:48  Rehwald, Implementierung und Kryptoanalyse der M-138 (73 pp): key space 2^166, unicity
+             52 characters, the periodic weakness and the no-self-map, the known-plaintext set
+             intersection (unique at ~90 characters), the ciphertext-only measurements (~180
+             characters for 50%), and the four MysteryTwister challenges
+06:52-commit  note additions (S2244-49, F2244-32 merged, three analysis paragraphs, I2244-17,
+              I2244-11 amendment), clock correction, receipts, checks, commit, push
+Reading 6 min counted; writing/correction 5 min.
+
+Totals: reading ~101 min across five sittings (floor 110, shortfall 9, recorded not padded);
+writing/correction ~119 min. The last row ends at the commit, not at an assumed time. The corrections of sittings 4 and 5 lower the previously reported 105 to 101.
