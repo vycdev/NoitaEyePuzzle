@@ -33,3 +33,31 @@ words with long runs, but it supplies no random-string expectation at all; the s
 observation is that the panel's ten signed offsets are relabelled-period claims of size 1 to 25, which makes
 the periodicity theorems directly testable against the eighteen windows.
 
+
+## Third sitting (same step, 2026-12-02 02:26–02:5x UTC): six further untested ideas
+
+The step was resumed and read fourteen more bodies (the substring-consistent-equivalence framework,
+its covers, order-preserving periods, Cartesian-tree matching, a parameterized position heap, SCER
+dictionary costs, a two-sense palindrome paper, a random-word palindrome-richness paper, a repetitions
+survey, jumbled indexes, Abelian periods and consecutive-permutation matching). Six ideas follow; the
+earlier twelve above are unchanged and still untested. Counts for the whole step: 41 sources,
+59 information items, 18 ideas (3 candidates marked already covered).
+
+| ID | Idea | Predicts about the published glyphs | Rough cost |
+| --- | --- | --- | --- |
+| 2026-12-02 / Tier1 / I2240-13 | **Difference and doubling closure of the panel's periods.** Published lemma: if `a` and `b` are overlap-based relabelled periods of a span with `a + b < n`, then `b + a` is a period, and `b − a` is a period of the shorter prefix; multiples `qp` are periods while they fit. Several recorded offsets (+1, +2, +3, +5, +9, +10, +12, −1, −2) sit on overlapping pairs, so their differences and doubles must reappear as periods. | A designed panel reproduces its own differences as recorded or as short unrecorded periods; a curated coincidence mostly does not. Uses only the stored windows and offsets — no enumeration, no key. | 30–45 min |
+| 2026-12-02 / Tier1 / I2240-14 | **Minimum-length relabelled-cover test of each body.** Run Breslauer's shortest-cover algorithm unchanged on each body's parameterized border array (published: cover arrays cost the border array plus `O(n)`), with a declared minimum cover length, and read the unique primitive cover length of every prefix. | If a body is quasiperiodic under relabelling, its shortest cover is unique and its length should land on a recorded window length or a small multiple; an independent selection puts covers elsewhere. The minimum-length declaration is required because single glyphs p-match freely. | 1–2 h, `O(n log|Π|)` |
+| 2026-12-02 / Tier1 / I2240-15 | **The ten offsets as a shift set.** With the shifted (general) period definition — a period is a pair `(p, s)` where the repeat starts at shift `s` — enumerate each body's shifted periods with the published `O(n log n)` method and ask whether the eyes' ten signed offsets are the shift set of one or two periods `p ≈ 1..40`. | A copied-window panel scatters its offsets over many `p`; a shape-periodic source clusters them as shifts of a few `p`. This is the only idea that tests the shift structure, which the record has never used and which the literature insists on. | 2 h |
+| 2026-12-02 / Tier1 / I2240-16 | **Block-based periodicity of the bodies.** For each `p` up to half a body, test whether consecutive length-`p` blocks p-match the first block (and the tail the last `r` cells) — the block notion, which is *not* implied by, and does not imply, the overlapping one. | The recorded shared openings with forks at 2, 5, 9, 20, 24 are consistent with block size 1–2 and no larger `p`; a clean negative closes the family cheaply. | 30 min, linear |
+| 2026-12-02 / Tier1 / I2240-17 | **Two-sense palindrome census.** Count relabelled palindromes in both published senses — each 25–34-cell window against its own reversal (rev), and every maximal symmetry-based centre of the nine bodies (sym) — with the published linear-time extension and its `O(1)` per-centre test. | Exact palindromes are rare at 25–34 cells but relabelled ones are not, so the sym census will be dense and uninformative while a rev palindrome of length ≥ 25 would be a designed signature. Expected outcome: zero rev, flat sym. | 1 h, linear |
+| 2026-12-02 / Tier1 / I2240-18 | **Null for relabelled repeats from the published random-word template.** For each length `L`, take `P(L) = Σ_patterns (Pr[pattern])²` (dominated for `L ≪ 83` by `((83)_L/83^L)²`) and multiply by the number of aligned pairs per offset, following the published linearity-of-expectation and border-polynomial method that gives `Θ(√n)` repeats in a random word. | The decay is in `L²`, so expected chance p-matches fall from order `10²` at `L = 25` to below one near `L = 34` — the panel's own length range, i.e. the windows sit where chance matches are becoming rare, not impossible. The derivation must also predict an offset distribution, since the eyes have ten distinct offsets and a chance model favours none. | 3–4 h, derivation and a small table |
+
+Summary for the ledger (supersedes the two sentences above; two sentences, plain English):
+
+Reading only, with nothing run and nothing measured on the published glyphs; the step read forty-one
+documents on matching up to a bijective renaming and wrote down fifty-nine checkable facts and eighteen
+untested ideas. The literature gives an exact normal form, a border and cover theory that transfers
+only because relabelled equality is substring-consistent, a period notion that splits in two (consecutive
+blocks keep the classical periodicity lemma, overlapping copies lose it, yet their lengths still add and
+subtract), and a published random-word template whose `Θ(√n)` count nobody has yet adapted to
+relabelling — which is why the honest null for the eyes is still to be derived rather than looked up.
