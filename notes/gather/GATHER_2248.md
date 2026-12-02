@@ -21,7 +21,10 @@ search APIs** rather than through a general engine; it closes four venues with c
 **F2248-34** (cont.4). No new body and no new idea came out of it. A fifth session, 09:17–09:18, made
 the last three probes the note had left open (wiki.gg's Korean `api.php`, its REST twin) and got Cloudflare
 on all three, so it adds no source and no item; its two-minute reading and the probe sizes are in the clock
-section.
+section. A sixth session, 09:20–09:22, spent the last two minutes of the continuation's 110-minute reading
+window on two Chinese venues no session had tried (Gamersky's news search, TapTap's search); both answered
+with no Noita content, so it too adds no source and no item. Its only other work was the closeout: this
+paragraph, the two probe bullets, the item/idea counts in Limits (34 items, 13 ideas) and the clock rows.
 
 ## Five-line summary
 
@@ -362,6 +365,14 @@ body), **livedoor blog search** (`404`), **hatena blog search** (`404`), **`m.vk
   editions answered (07:34–08:35) did not reopen. The three challenge pages were deleted after their
   sizes were written here; nothing else was downloaded.
 
+- **(cont.6) Two Chinese venues closed at the end, and neither is a new gap.** At **09:20:26–09:20:43 UTC**
+  Gamersky's news search (`so.gamersky.com/all/xinwen/?keyword=Noita`) answered **200** with a 7,723-byte
+  page containing **0** occurrences of `Noita` (an empty result shell; its `/search/?q=` path answers 404),
+  and TapTap's search (`taptap.cn/search?keyword=Noita`) answered **200** with an 84,405-byte JS shell whose
+  only two `Noita` occurrences are inside script tags and which has **0** occurrences of 眼睛. Neither is a
+  body. That exhausts the Chinese venues this step knew of; the two QQ puzzle groups of F2248-27 remain the
+  only Chinese puzzle venues named in the record, and they are unenterable without an account.
+
 ## Limits
 
 - **The four-language record is small and derivative, and this step's negative findings are bounded by the routes that were open.** Five of the six biggest player-discussion venues in these languages (5ch, Tieba, Zhihu, NGA, Naver cafe) refused an anonymous reader on 2026-12-02, so "no Chinese/Japanese discussion of X" means "none of the bodies reachable from this network on this date", not "none exists".
@@ -373,7 +384,14 @@ body), **livedoor blog search** (`404`), **hatena blog search** (`404`), **`m.vk
 - **The two-versus-three contradiction is a wiki-internal count of "proper secrets"**, not a claim about the eyes' generation. It matters because the ledger quotes the "two" version as the pairing that predates every interpretation claim.
 - **No transcription, numbering scheme, glyph count or measurement was found in any of the four languages** beyond the Korean team's numbering (F2248-14), which may simply restate the English convention; no comparison was run.
 - **Twenty-eight items, three above the task's "about 25" guide.** The two Chinese items (F2248-27, F2248-28) and their transcription arrived as one late find at 08:30 and each records a separately checkable point (counts, a 15-digit repeat, a language hypothesis), so they were kept rather than merged.
-- **(cont.) Thirty-two items and twelve ideas now, above the guides.** The continuation added F2248-29..32 and I2248-11, -12 because the 2024 Chinese post is a new kind of body in this record: it is the only one that publishes generator-side numbers, cites only local sources, and contradicts nothing. Rather than drop a checkable point I kept them and flag the overage here; a reader who wants the guide respected can ignore I2248-12 (it overlaps I2248-10 and I2248-11) and F2248-31 (it is a dating line, not a new claim).
+- **Thirty-four items and thirteen ideas now, nine above the guides.** The continuation added F2248-29..32
+  and I2248-11, -12 because the 2024 Chinese post is a new kind of body in this record: it is the only one
+  that publishes generator-side numbers, cites only local sources, and contradicts nothing; sessions 3 and 4
+  then added F2248-33 and F2248-34, both venue negatives that replace weaker search-engine negatives. Rather
+  than drop a checkable point I kept them and flag the overage here; a reader who wants the guide respected
+  can ignore I2248-12 (it overlaps I2248-10 and I2248-11) and F2248-31 (it is a dating line, not a new claim).
+  Final tally for the step: **31 sources** (25 bodies read, 6 venue or API negatives logged as such),
+  **34 information items**, **13 ideas written and none run**.
 - **(cont.) The Chinese Ghidra post is one reader's decompiler output, quoted not verified.** This step may not run a decompiler or read game data, so the array bytes, the 112…129 lengths and the "Ghidra missed the tails" caveat stand as **reported**, and the two ideas that use them (I2248-11, -12) are written down, not run.
 - **(cont.) The 2026-03-22 Korean post is 42 characters long with its comments unreadable.** Its referent (Buried Eye vs. the nine panels) is inferred from "3층" and the word 퍼즐; it is counted as a Korean body, not as an Eye claim.
 - **(cont.) The negative for Korean and Japanese is now doubly bounded but still bounded.** Every open route returns nothing, and the two venues that would settle it (5ch, arca.live / Naver cafe) are Cloudflare- or login-walled **on this date**; a future reader with a session may find a Japanese thread that this step cannot see.
@@ -434,21 +452,26 @@ All times UTC from `date -u`; deadline 10:32.
 | S5 stage B | 09:18:03 | wiki.gg `/ko/rest.php/v1/page/<title>`: 403, 407,604 bytes, same interstitial; probe files deleted |
 | Reading total (all five sessions) | 07:32–09:18 | **about 105 minutes of reading** (63 + 22 + 11 + about 7 + about 2) |
 | Writing and correction (session 5) | 09:18–09:40 | the intro, Found-not-read and Limits bullets above, this table, `CLOCK.md` probe log, budget check, commit |
+| **Session 6 start** | **09:19:47** | `date -u`; note, receipts, `git log -3`, `git status` read; nothing re-read |
+| S6 stage A | 09:20:26–09:20:43 | Gamersky news search (200, 7,723 B, 0 `Noita`, `/search/` 404) and TapTap search (200, 84,405 B JS shell, 0 眼睛): no body |
+| Reading total (all six sessions) | 07:32–09:20 | **about 106 minutes of reading** (63 + 22 + 11 + about 7 + about 2 + about 1) |
+| Writing and correction (session 6) | 09:20–09:32 | session-6 sentences, the two probe bullets, the Limits tally (31 sources / 34 items / 13 ideas), this row, `CLOCK.md`, `SEARCHES.md`, `FETCHED.md`, budget check, commit, push |
 
-**The 120-minute reading floor was not met: reading stopped at about 105 minutes** (the continuation
-target was 110 minutes from 07:32, i.e. 09:22; sessions 3, 4 and 5 read until 09:09, 09:15 and 09:18). The reason is the corpus,
-not the clock: the reachable four-language record is now **thirty-one bodies**, and every further minute
-went to routes that refused (wiki.gg Cloudflare from 08:41, Sogou captcha after one query, Baidu 安全验证,
-arca/Naver/5ch walls, four Japanese wiki farms without a Noita wiki, and in session 3 the Chinese and
-Russian search layer plus Bilibili's article API). Re-reading wikitext or opening the 24 unopened note.com
-wand posts would have produced minutes without evidence about the cipher, and this step may not measure
-anything. The number is reported as measured rather than padded, as step 2245 and sessions 1–2 did.
+**The 120-minute reading floor was not met: reading stopped at about 106 minutes** (the continuation
+target was 110 minutes from 07:32, i.e. 09:22; sessions 3–6 read until 09:09, 09:15, 09:18 and 09:20).
+The reason is the corpus, not the clock: the reachable four-language record is now **31 logged sources,
+25 of them bodies read whole or in substantial part**, and every further minute went to routes that refused (wiki.gg Cloudflare from 08:41, Sogou captcha after
+one query, Baidu 安全验证, arca/Naver/5ch walls, four Japanese wiki farms without a Noita wiki, and in
+session 3 the Chinese and Russian search layer plus Bilibili's article API; in session 6 Gamersky and
+TapTap answered empty). Re-reading wikitext or opening the 24 unopened note.com wand posts would have
+produced minutes without evidence about the cipher, and this step may not measure anything. The number is
+reported as measured rather than padded, as step 2245 and sessions 1–5 did.
 
-**Final reading total: about 105 minutes of the 120-minute floor, 07:32–09:18** (63 + 22 + 11 + about 7 +
-about 2). Session 4 added six minutes of reading and one venue row; session 5 added two minutes and three
-refusals. After 09:10 every remaining named venue answered
+**Final reading total: about 106 minutes of the 120-minute floor, 07:32–09:20** (63 + 22 + 11 + about 7 +
+about 2 + about 1). Session 4 added six minutes of reading and one venue row; session 5 two minutes and
+three refusals; session 6 one minute and two empty venues. After 09:10 every remaining named venue answered
 404, 302, Cloudflare or a login shell, and the two Japanese and Korean platforms that did answer returned
-only anime, gameplay or game-development posts. Writing and correction for the whole step: about 09:18–09:40
-in session 5, on top of 08:35–09:05 (session 1), 08:53–09:05 (session 2), 09:09–09:32 (session 3) and
-09:15–09:32 (session 4).
+only anime, gameplay or game-development posts. Writing and correction for the whole step: 09:20–09:32 in
+session 6, on top of 08:35–09:05 (session 1), 08:53–09:05 (session 2), 09:09–09:32 (session 3),
+09:15–09:32 (session 4) and 09:18–09:40 (session 5).
 The hard limit of 10:32Z was not approached, and no helper process was left running.

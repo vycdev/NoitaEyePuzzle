@@ -131,3 +131,22 @@ time, and no worker pool was used.
 - **Writing and correction, all five sessions:** 08:35–09:05, 08:53–09:05, 09:09–09:32, 09:15–09:32,
   09:18–09:40 (UTC). Hard limit 10:32Z not approached; no helper process left running; no worker pool
   (never more than one `curl` at a time).
+
+## Sixth session (2026-12-02, 09:19:47–09:20:43 reading, then closeout)
+
+| # | UTC | What happened |
+| --- | --- | --- |
+| start | 09:19:47 | `date -u`; note, receipts, `git log -3` and `git status` read; nothing already listed re-read |
+| 1 | 09:20:26 | `so.gamersky.com/all/xinwen/?keyword=Noita` → **200**, 7,723 B, **0** occurrences of `Noita` (empty result shell); `www.gamersky.com/search/?q=Noita` → **404**, 1,646 B |
+| 2 | 09:20:43 | `www.taptap.cn/search?keyword=Noita` → **200**, 84,405 B JS shell, two `Noita` strings inside scripts, **0** 眼睛; reading stops |
+| 3 | 09:20–09:32 | session-6 sentences in the note, the (cont.6) probe bullet, the Limits tally (31 sources / 25 bodies / 34 items / 13 ideas), clock rows, `SEARCHES.md`, `FETCHED.md`, probe files deleted, budget check, commit, push |
+
+- Probe log: two sequential `curl -sS -L --max-time 12` calls with a desktop User-Agent, one process at a
+  time; sizes are `%{size_download}`, content counts are `grep -o -i` / `grep -c`. Neither page carried a
+  body; both were deleted after their sizes and counts were recorded here and in `FETCHED.md`.
+- **Reading, all six sessions: about 106 minutes** (63 + 22 + 11 + 7 + 2 + 1), 07:32–09:20, against the
+  120-minute floor and the continuation's 110-minute target (09:22). The last two minutes of the window
+  were spent on the only Chinese venues not yet tried, and they answered empty.
+- **Writing and correction, all six sessions:** 08:35–09:05, 08:53–09:05, 09:09–09:32, 09:15–09:32,
+  09:18–09:40, 09:20–09:32 (UTC). Hard limit 10:32Z not approached; no helper process left running; never
+  more than one `curl` at a time and no worker pool.

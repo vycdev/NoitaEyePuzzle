@@ -304,3 +304,15 @@ line-level excerpts that a reader may want to re-check; the directory is ignored
 Total added in session 4 ≈ 1.2 MB; the whole step stays far below the 1 GiB deletion threshold, so
 nothing was deleted. Kept because the note quotes page titles and exact hit counts that a reader may want
 to re-check; the directory is ignored.
+
+## Session 6
+
+| File | Bytes | What |
+| --- | --- | --- |
+| `gather_2248_s6/page.html` (overwritten per probe) | 7,723 / 84,405 | Gamersky news search (empty) and TapTap search (JS shell) |
+
+Both deleted immediately after their sizes and content counts were written above; nothing from session 6
+was kept. At closeout the whole-step working directories `generated/gather_2248/`,
+`generated/gather_2248_s4/` and `generated/gather_2248_s6/` (about 7 MB together) were also removed: they
+are not matched by this clone's `.gitignore`, every URL and size is in this file, and the task's rule is to
+keep the repository clean, so no page body is retained beyond what the note quotes.

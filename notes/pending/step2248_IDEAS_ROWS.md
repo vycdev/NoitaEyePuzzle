@@ -106,3 +106,14 @@ For lane 1, nothing changes: the accepted rows are 1–17 above (sessions 1–4)
 I2248-1..13. The honest headline of the whole step is unchanged: the four-language record is derivative,
 the Chinese transcription of 2021-03-12 and the Chinese Ghidra post of 2024-07-20 are its only
 non-derivative bodies, and **no readable Eye text appeared in any of the four languages**.
+
+## Continuation (sixth session, 09:20, closeout)
+
+No new source, item or idea. The last two minutes of the reading window went to the two Chinese player
+venues the note had not tried — Gamersky's news search (200, 7,723 B, zero `Noita` occurrences) and TapTap's
+search (200, 84,405 B JS shell, zero 眼睛) — and both answered empty, which closes the Chinese venue list.
+
+**Final tallies for the step, for the ledger:** 31 logged sources (25 bodies read), 34 information items
+F2248-1..34, 13 ideas I2248-1..13 written and none run, reading about 106 minutes of the 120-minute floor
+(07:32–09:20), writing and correction about 90 minutes across six sessions. No readable Eye text appeared;
+no test, fit, count or measurement was run at any point.

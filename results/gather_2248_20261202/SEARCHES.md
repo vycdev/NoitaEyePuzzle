@@ -153,3 +153,14 @@ threshold; no corpus, archive or image set was downloaded.
 | `https://noita.wiki.gg/ko/rest.php/v1/page/미스터리와 여러 이상한 것들` | 403, 407,604 B, same interstitial |
 
 No new search query was issued in this session; the only open questions were these three URL shapes.
+
+## Session 6 (2026-12-02 09:20 UTC) — two Chinese venues, both empty
+
+| URL | Outcome |
+| --- | --- |
+| `https://so.gamersky.com/all/xinwen/?keyword=Noita` | 200, 7,723 B, 0 occurrences of `Noita` (empty shell); sibling `gamersky.com/search/?q=Noita` 404, 1,646 B |
+| `https://www.taptap.cn/search?keyword=Noita` | 200, 84,405 B JS-rendered shell, 0 眼睛, two `Noita` strings in scripts only |
+
+Gamersky is the largest Chinese PC-games news site and TapTap the largest Chinese player community, so
+both were tried for a Chinese-language article or review thread about the puzzle. Neither serves results to
+a guest. Recorded as dated empties, not as bodies; no further Chinese venue is named anywhere in the record.
