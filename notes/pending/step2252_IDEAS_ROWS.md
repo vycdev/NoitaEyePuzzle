@@ -5,14 +5,15 @@ nothing fitted, no test run, no Eye input read or hashed.
 
 ## Summary for the ledger (two sentences)
 
-I read forty-three published works on language redundancy and unicity distance — Shannon 1951, the classical and
+I read forty-four published works on language redundancy and unicity distance — Shannon 1951, the classical and
 modern entropy estimators, four information-theory textbooks and one modern applied-cryptography textbook, solver
 benchmarks, a 2026 model-based replay, a cryptanalysis monograph and a Ukrainian replication — and found that the
 length at which a ciphertext becomes
 readable is not a property of the language but of the reading method: the same cipher needs 28 letters by the
 textbook formula, 78 for a bigram attack and 38 for an octagram attack, and 47 versus 491 for a rotor cipher under
 monograms, while the standard modern text has dropped the length question altogether and kept only the key-length
-theorem.
+theorem, although a current open course chapter still teaches the classical definition and ships a per-model-order
+entropy table in code.
 Nothing here decodes, scores or fits the eyes and no formula was evaluated at their parameters; the usable
 conclusion is a writing rule, that any future claim about a fixed number of glyphs must name its object (key or
 plaintext class), its alphabet, its length-indexed redundancy and the effective unicity length of the judge it
@@ -31,6 +32,15 @@ uses, and must quote an interval rather than a point.
 | I2252-19 | A claim about N glyphs must name which *kind* of security question it answers, because modern practice answers a third kind. | In 900 pages of the standard applied text "equivocation" never occurs and "unicity" occurs once, about packet sequence numbers; the modern definition is advantage against a named game, per adversary, not a length. | Written comparison of that absence with the retained key-length theorem (\|K\| ≥ \|M\|) and with the published critiques. | Adopted as a writing rule: state the object and the tradition; appeal to modern practice neither for nor against a unicity number. No computation. |
 | I2252-20 | Any language-redundancy sentence must be per-language and per-register; the record's own Finnish pair shows why. | The two published Finnish–English bigram figures are 0.072 bits apart and a register change moves a Finnish word figure by a letter, so "Finnish is more redundant" is unsupported. | Written comparison of the 2250 credits with the 2019 replication's sampling interval. | Adopted: quote the pair with corpus and method. Corrects the note's earlier blanket "no Finnish figure" line. No computation. |
 
-Reading and writing minutes: reading about 78, writing/revision/checks about 25, wall about 95 (four sessions;
-clock in the note). Both the 120-minute reading floor and the continuation's 110-minute marker were missed, and the
-note records the reasons (three refused metadata routes, one Cloudflare challenge) rather than rounding up.
+Reading and writing minutes: reading about 81 measured, writing/revision/checks about 28, wall about 105 (five
+sessions; clock in the note). Neither floor was met: the guide's 120-minute reading floor by about 39 measured
+minutes, and the continuation's 110-minute marker at 11:39 UTC by eleven minutes, because the fifth session's first
+two attempts (the IACR ePrint route and the arXiv API) were both refused. The note records this rather than rounding
+up, and names each refused route.
+
+Fifth-session addition for the ledger: a 2025–26 open course chapter (S2252-44, Naskręcki ch. 13) was read as a
+supporting body. It still defines unicity as the length at which the *expected* spurious-key count "drops to zero"
+and still ships a per-model-order English entropy table (4.19/3.56/3.0/1.3 bits) in code, with "equivocation"
+absent from the chapter. The narrow point: the classical quantity survives where classical ciphers are taught and
+has vanished where security is defined as an adversary's advantage, so a later claim may cite neither tradition as
+authority — only state its object and its tradition.

@@ -13,11 +13,14 @@ until **10:52 UTC**, and revised the note **10:52–11:05**; checks and commit a
 **10:53:04 UTC** on the 09:49 UTC clock, screened the note for what was still missing, read fourteen further bodies
 until **11:10 UTC**, revised the note **11:10–11:12**, and committed at **11:12 UTC** (`git log` shows 13:12 +0200
 = 11:12 UTC; a draft of this paragraph had said 11:34/11:56 and is corrected here to the measured commit time).
-Fourth session (this continuation) resumed at **11:13:34 UTC**, read one further body and the record's own step-2250
+Fourth session resumed at **11:13:34 UTC**, read one further body and the record's own step-2250
 entries, and revised the note from **11:20 UTC**; it did **not** reach the continuation's 110-minute marker at
-11:39 UTC, and the reason is recorded in the clock section rather than smoothed over.
+11:39 UTC, and the reason is recorded in the clock section rather than smoothed over. Fifth session (this one)
+resumed at **11:24:04 UTC**, re-tried the blocked IACR and arXiv routes (both refused), read one new body
+(Naskrecki's ch. 13) and closed its reading at **11:28 UTC**, still eleven minutes short of the 11:39 marker: two of
+its minutes went to refused routes that earn nothing, and the one reachable body took three.
 
-Counts for the whole step: **43 new sources**, **82 quotation rows of which 25 are counted information items**
+Counts for the whole step: **44 new sources**, **83 quotation rows of which 25 are counted information items**
 (the other 57 are supporting quotations, kept so no read body is lost and listed separately in the F table);
 **20 ideas**. Five named works were screened in Stage 1: **four were new to the record**, and one
 (Cover–Thomas) was new as a body though its ch. 11 was already credited as S2234-9. The second session added
@@ -42,6 +45,11 @@ distance). It also **reconciled this note with the record's own step-2250 entrie
 was found to be too strong and was narrowed. Its attempts to discover further bodies were blocked by rate limiting
 and a bot challenge, recorded under refusals below; no additional body beyond Boneh–Shoup could be reached this
 session.
+
+The fifth session added **one** body, a 2025–26 open university course chapter (S2252-44) and one supporting row
+(F2252-85): it shows the classical definition and a per-model-order entropy table still being taught and coded
+today, with the word "equivocation" absent from the chapter. Its IACR retry was blocked again by the same
+Cloudflare challenge.
 
 ## Stage 1 · Duplicate screen and source plan
 
@@ -405,6 +413,7 @@ The key/plaintext separation that Stage 5 also asks for is F2252-18 (spurious me
 | S2252-41 | Ł. Dębowski, "From Zipf's Law to Neural Scaling through Heaps' Law and Hilberg's Hypothesis", *JMLR* 27 (2026) 1–35 — [JMLR PDF](https://jmlr.org/papers/volume27/25-3192/25-3192.pdf) | whole paper: the derivation chain, eqs. (5)–(9), the comparison with Kaplan et al., the discussion of exponent variation and the limitations section |
 | S2252-42 | Ł. Dębowski, "A Refutation of Finite-State Language Models through Zipf's Law for Factual Knowledge", *Entropy* 23(9):1148, 2021 — [HTML](https://www.mdpi.com/1099-4300/23/9/1148/htm) | abstract, §1–§4 (Hilberg's hypothesis and the two exponent families, finite-state processes, perigraphic and oracle processes), §9 discussion |
 | S2252-43 | D. Boneh, V. Shoup, *A Graduate Course in Applied Cryptography*, draft 0.5 — [book PDF](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_5.pdf) | ch. 2 §§2.1–2.2 (pp. 7–12, 21–22: Shannon ciphers, perfect security, Theorem 2.5 and exercise 2.5), plus a whole-document search of all 900 pages for "unicity" and "equivocation". The 900-page remainder is **not** read; nothing is claimed from it |
+| S2252-44 | B. Naskręcki, *Elements of Cryptanalysis*, ch. 13 "Shannon's Theory of Secrecy Systems", open Jupyter-Book course text (Adam Mickiewicz University) — [chapter HTML](https://bnaskrecki.faculty.wmi.amu.edu.pl/crypto/book/part5_information_theory/ch13_shannon_secrecy.html) | whole chapter as served (4,507 text lines): §13.2 definitions, §13.3 Theorems 13.1–13.2, §13.4 the `ShannonAnalyzer` code and its entropy-constant table, §13.5 the four experiments, §13.6 exercises; searched whole for "equivocation" (0 hits) and "limitation/caveat" (0 hits in substance) |
 
 ## Information items (F2252-n)
 
@@ -492,15 +501,16 @@ The key/plaintext separation that Stage 5 also asks for is F2252-18 (spurious me
 | F2252-82 | S2252-42 abstract, §8 | The paper presents "a hypothetical argument against finite-state processes in statistical language modeling", showing that "finite-state processes do not satisfy the Hilberg condition whereas Oracle processes satisfy the Hilberg condition via the data-processing inequality". The point: a family-level statement *is* available at the level of model class — but only conditional on the perigraphic/semantic hypothesis, which the author labels hypothetical, so it cannot be used as a cipher-level conclusion. |
 | F2252-83 | S2252-43 Theorem 2.5 and exercise 2.5 (pp. 11–12, 38) | "Let E = (E, D) be a Shannon cipher defined over (K, M, C). If E is perfectly secure, then \|K\| ≥ \|M\|", proved by counting the decryption set {D(k₁,c) : k₁ ∈ K} and choosing a message outside it; exercise 2.5 generalises to \|K\| ≥ (1−ε)\|M\| when every adversary, including unbounded ones, has advantage at most ε. The point: the key-size term has a provable floor that no choice of cipher removes, and it is a counting inequality, like Burda's worst case, not an ensemble average. |
 | F2252-84 | S2252-43, whole-document search of 900 pages | "equivocation" occurs **0** times and "unicity" **1** time, in a passage about verifying IPsec sequence-number unicity at a receiver; the security definitions the book develops are indistinguishability games and an adversary's advantage. The point: the standard modern applied text does not use the length-based measure at all — it replaced "how much text" with "advantage against a named game", so a 2026 claim cannot appeal to modern practice either for or against a unicity number; it has to state which question it is answering. |
+| F2252-85 | S2252-44 Def. 13.4, §13.4 `ENGLISH_ENTROPY_ESTIMATES` | A current course text defines "the unicity distance n₀ … as the minimum amount of ciphertext needed such that the expected number of spurious keys drops to zero", approximated by n₀ ≈ H(K)/D with D = R − r_L, and its code supplies a redundancy per model order — 4.19 (unigram), 3.56 (bigram), 3.0 (trigram), 1.3 ("Shannon's estimate, long-range correlations") — while the word "equivocation" does not occur in the chapter. The point: the zero-expectation definition that the published critiques show is unattainable, and the per-order entropy choice that published derivations flag as a choice, are both still presented as machinery rather than as assumptions — so the textbook form is not merely inherited, it is being re-implemented. |
 
-That is **82 quotation rows from 43 sources**, more than three times the guide's "about 25 items", so the count is
+That is **83 quotation rows from 44 sources**, more than three times the guide's "about 25 items", so the count is
 split instead of padded. **Counted items: 25.** They are F2252-4, -5, -8, -9, -12, -14, -16, -17, -18, -19, -21,
 -23, -24, -30, -31, -33, -34, -35, -37, -40, -41, -42, -43, -45, -51: the rows the argument actually uses, each
-one passage making one point. The other **57 rows are supporting quotations** (F2252-1, -2, -3, -6, -7, -10,
+one passage making one point. The other **58 rows are supporting quotations** (F2252-1, -2, -3, -6, -7, -10,
 -11, -13, -15, -20, -22, -25, -26, -27, -28, -29, -32, -36, -38, -39, -46, -48, -49, -50, -52, -53, -54, and the
-third session's -55 to -84): they are
-kept because each is a read passage that would otherwise be lost, and thirty of them (-55 to -84) carry new
-bodies read in the third and fourth sessions, but they are **not claimed as items** and the argument does not depend
+third session's -55 to -84, plus the fifth session's -85): they are
+kept because each is a read passage that would otherwise be lost, and thirty-one of them (-55 to -85) carry new
+bodies read in the third, fourth and fifth sessions, but they are **not claimed as items** and the argument does not depend
 on any of them
 alone. The item budget was already full at 25 after the second session, which is why the third session's rows are
 supporting: four of them (-58, -65, -66, -75) *revise* the assumption table and the formula discussion rather than
@@ -540,7 +550,7 @@ source. The screen was re-run with the hits opened, which is how the miss was ca
 | I2252-16 | A "length needed" figure must name the score *and* the search, because both move it by large factors on the same cipher. | With one cipher and one attack type, the published requirement is 50 characters with one score and 300 with another, and 500 versus 1,500 when the search changes. | Written comparison of F2252-78 with F2252-75 (the derived effective unicity) and F2252-73 (the scorer-noise passage). | **Adopted**: any later statement of the form "N characters are enough" must name score and search and quote the measured figure for that pair. No computation. |
 | I2252-18 | The exponent describing short-length redundancy is method-dependent (0.5 by guessing, 0.8 by universal coding), so it belongs in the interval, not in a constant. | Two estimator families give systematically different exponents for the same languages, and each is an *upper bound* of its own kind. | Written comparison of F2252-81 with F2252-59 and F2252-62 (published as 0.5, 0.8 and 0.949). | **Adopted**: where a length-dependent redundancy is used, the exponent is quoted with its estimator family and both bounds. No computation. |
 | I2252-17 | A short-length scaling exponent is not identified separately from the asymptotic rate unless the fit estimates both. | Published power-law fits pin the asymptotic rate to zero because the two-parameter fit does not converge, and the same data cannot exclude a rate near the gambling estimates; derived quantities from the exponent then scatter more widely than the effect they explain. | Written comparison of F2252-79 and F2252-80 with F2252-62 (the 3-versus-1.3 bpc gap). | **Adopted as a caution**: an exponent quoted without its fit's fixed parameters is not a measurement of the short-length redundancy. No computation. |
-| I2252-19 | A verdict about a number of glyphs must name which *kind* of security question it answers, because the modern literature answers a third kind. | If length-identifiability has been dropped from standard teaching in favour of adversary advantage against a game, then "what N glyphs can decide" is a classical question, and modern usage neither supports nor refutes an answer to it. | Written comparison of F2252-84 (zero occurrences of equivocation, one of unicity in 900 pages) and F2252-83 (\|K\| ≥ \|M\| retained as a theorem) with F2252-34/-35 (the critiques). | **Adopted as a writing rule**: state object (key / plaintext class / adversary advantage) *and* tradition; no appeal to modern practice either way. No computation. |
+| I2252-19 | A verdict about a number of glyphs must name which *kind* of security question it answers, because the modern literature answers a third kind. | If length-identifiability has been dropped from standard teaching in favour of adversary advantage against a game, then "what N glyphs can decide" is a classical question, and modern usage neither supports nor refutes an answer to it. | Written comparison of F2252-84 (zero occurrences of equivocation, one of unicity in 900 pages) and F2252-83 (\|K\| ≥ \|M\| retained as a theorem) with F2252-34/-35 (the critiques), extended in the fifth session by F2252-85 (a current course chapter that still teaches the classical definition). | **Adopted as a writing rule**: state object (key / plaintext class / adversary advantage) *and* tradition; no appeal to modern practice either way. The fifth session narrowed the claim: the *absence* is the standard text's, not modern teaching's. No computation. |
 | I2252-20 | Any later language-redundancy sentence must be per-language and per-register, and the record's own Finnish pair shows why. | The two published Finnish-English bigram figures are 0.072 bits apart, and a word-length or register study moves a Finnish figure by a letter; so a language-level "more redundant" claim is not available from these numbers. | Written comparison of F2250-29 (h2 3.475 vs 3.403, one method) and F2250-26 (unrefereed, internally inconsistent) with S2252-31's sampling interval (1.124–1.467). | **Adopted**: quote the pair with its corpus and method, never as "Finnish is more redundant". Cross-reference to step 2250's credits, not a new source. No computation at any cipher parameter. |
 
 ## Found, not read
@@ -605,6 +615,19 @@ Fourth-session refusals, 2026-12-02 (each a route, not an absence):
 - **Boneh–Shoup** (S2252-43) was checked *as a candidate source for unicity* and found to contain none; the body is
   credited for what it does contain, and its absence is F2252-84 rather than a silence.
 
+Fifth-session refusals and corrections, 2026-12-02:
+
+- **IACR ePrint 2025/1716** (Neal, "Beyond Shannon") was retried by two routes: `https://ia.cr/2025/1716`
+  redirected to the landing page and served the same Cloudflare interstitial ("Just a moment… Enable JavaScript and
+  cookies to continue", 60 characters of text after tag-stripping), and `eprint.iacr.org/2025/1716.pdf` returned
+  **403** with a 5.4 kB challenge page. Still unread; no local copy kept, and the 16 kB challenge HTML was deleted.
+- **`export.arxiv.org/api/query`** returned **301** on http and **403** (134 bytes) on https this session, so arXiv
+  discovery by API stays unavailable; no candidate was found by search.
+- **Naskrecki ch. 13 was upgraded from "seen, not read" to S2252-44.** The fourth session had declined it as a
+  re-derivation; that judgement about its *content* was right (it re-derives Denning/Stinson) but the ground for
+  declining was the full item budget, and the fifth session read it as a *supporting* body because what it
+  documents is not a derivation but a teaching practice (F2252-85). Corrected here rather than silently.
+
 **Correction to the first session's list.** The item described there as "an Estonian master's thesis on
 statistically authenticating cryptanalytic solutions" is **not a thesis**: the DSpace bitstream is Richard B.
 Shapiro's article *A Brief Guide to the Authentication of Cryptanalytic Claims*, and it is now S2252-26 (partial
@@ -648,11 +671,17 @@ guess about what the item was, was not.
    unique. This is recorded as a *documented absence on a route read*, and its consequence is a limit on appeals:
    neither "modern cryptography says the length is enough" nor "modern cryptography has refuted the length" can be
    supported from this body. The one thing it does supply is the provable floor of the key-size term, |K| ≥ |M| in
-   the perfect-secrecy case (F2252-83), which is the same counting style as Burda's worst case.
+   the perfect-secrecy case (F2252-83), which is the same counting style as Burda's worst case. **Narrowed in the
+   fifth session:** the absence is the *standard modern text's*, not modern teaching's. A 2025–26 open course
+   chapter (S2252-44) still defines unicity as the length at which the expected spurious-key count "drops to
+   zero", still quotes D ≈ 3.2–3.7 bits per letter for English, and still ships a per-order entropy table in code,
+   with "equivocation" absent from the chapter (F2252-85). So the classical quantity survives where classical
+   ciphers are still taught and has vanished where security is defined by games; a claim may cite neither
+   tradition as an authority, only state which question and which tradition it stands in.
 
 ## Five-line summary
 
-I read forty-three published works on how much information a text carries and on the length at which a cipher
+I read forty-four published works on how much information a text carries and on the length at which a cipher
 stops having more than one reading, from Shannon's 1951 guessing paper through the classical and modern entropy
 estimators, solver benchmarks, one cryptanalysis monograph and one cryptanalysis survey, a 2026 semantic-chunking
 account, four information-theory textbooks, one modern applied-cryptography textbook, and six published critiques
@@ -668,7 +697,9 @@ It separates two questions that are often merged: a text can be uniquely readabl
 the gap is an identity in three independent sources and an 18-versus-1,500 comparison in another, and the *same*
 textbook cipher yields 19, 26, 28, 34 or 200-plus depending on which question is asked and which redundancy is
 chosen for the length; a third separation was found this session in the standard modern text, which keeps the
-key-length theorem and never uses a length-of-ciphertext question at all.
+key-length theorem and never uses a length-of-ciphertext question at all — although a 2025–26 open course chapter
+read afterwards still teaches the classical definition and a per-order entropy table in code, so the separation is
+between two traditions rather than between past and present.
 The most useful published repair replaces the language's redundancy with the redundancy of the statistic the
 attacking method actually uses, which turns 28 letters into 78 for a bigram attack on one cipher and 47 into 491
 for monograms on another, so the length a verdict needs is a property of the judge and can be an order of magnitude
@@ -683,21 +714,22 @@ length, candidate count and threshold, not a computation.
 - Session 1: `date -u` at start **2026-12-02 09:50:03 UTC**; last source closed **10:13 UTC**; note written
   10:13–10:21. Session 2: resumed **10:22:20 UTC**; read and re-checked until **10:52 UTC**, when it committed.
   Session 3: resumed **10:53:04 UTC** (`date -u`), read fourteen further bodies until **11:10 UTC**, revised the
-  note **11:10–11:12**, ran the checks and committed at **11:12 UTC**. Session 4 (this continuation): resumed
+  note **11:10–11:12**, ran the checks and committed at **11:12 UTC**. Session 4: resumed
   **11:13:34 UTC** (`date -u`), read one further body (Boneh–Shoup ch. 2) and the record's own step-2250 entries
   between **11:14 and 11:21 UTC**, spent **11:15–11:19** on three refused metadata routes, and revised the note
-  **11:20–11:24 UTC**, committing from **11:22 UTC**.
-- Measured split for the whole step, from `date -u` readings: **reading about 78 minutes** (23 + 30 + 17 + 8),
-  **writing, revision and checks about 25 minutes**, over four sessions spanning about 95 minutes of wall clock
-  (09:50–11:25 UTC). The three figures do not sum exactly, because fetching, tool calls and waiting are counted
-  only in the wall figure; they are reported as measured rather than rounded up: **the guide's 120-minute reading floor and the continuation's 110-minute marker at 11:39 UTC were
-  both missed.** The fourth session closed its reading at **11:21 UTC**, eighteen minutes short of the marker, and
-  it is recorded that way rather than padded: five of those minutes went to three refused metadata
-  routes (two 429s and one Cloudflare challenge, all recorded), which are neither reading nor a source, and the
-  instruction's own ordering left only paywalled bodies. The reason
-  for the earlier shortfall is the same one the second session recorded: the bodies are read from local files with
-  `pymupdf` and `grep`, one to four minutes each. What the floor protects against did
-  not happen — no abstract-only reading: of 43 bodies opened, 36 were read in full, 6 through every section cited
+  **11:20–11:24 UTC**, committing from **11:22 UTC**. Session 5 (this continuation): `date -u` at resume
+  **11:24:04 UTC**; re-tried the blocked IACR route and the arXiv API (**11:25–11:27**, both refused), read
+  Naskrecki ch. 13 **11:26–11:28**, and closed its reading at **11:28 UTC**.
+- Measured split for the whole step, from `date -u` readings: **reading about 81 minutes** (23 + 30 + 17 + 8 + 3),
+  **writing, revision and checks about 28 minutes**, over five sessions spanning about 105 minutes of wall clock
+  (09:50–11:35 UTC). The three figures do not sum exactly, because fetching, tool calls and waiting are counted
+  only in the wall figure; they are reported as measured rather than rounded up: **neither floor was met — 81
+  measured reading minutes against the guide's 120, and the continuation's 110-minute marker at 11:39 UTC was
+  missed by eleven minutes.** Every session closed its reading early (11:13, 10:52, 11:10, 11:21, 11:28)
+  and the reasons are recorded rather than padded: refused metadata routes (two 429s and one Cloudflare challenge
+  in session 4, one redirect and one 403 in session 5), which are neither reading nor a source, and an ordering
+  that left only paywalled bodies. What the floor protects against did
+  not happen — no abstract-only reading: of 44 bodies opened, 37 were read in full, 6 through every section cited
   (the unread sections are named in the Sources table), and Shapiro through the search rendering only; Boneh–Shoup
   is the sixth of those, read at one chapter and searched whole, with the unread 890 pages named. The
   remaining candidates were declined for stated reasons, not skipped: two duplicates caught and excluded, ten
@@ -714,19 +746,20 @@ length, candidate count and threshold, not a computation.
   Shapiro (partial) → Denning 1982 → Beauchemin–Brassard 1987 (abstract) → Dębowski FMP9 → Dębowski QUALICO 2012 →
   Zabrocki 2005 → Massey (ETH script) → Scheibner–Smith–Bialek 2026 → Lasry (Kassel) → Lavreniuk et al. 2026 →
   Takahira et al. 2016 (journal version) → Lasry CrypTool 2019 → Dębowski JQL review → Dębowski JMLR 2026 →
-  Dębowski Entropy 2021 → Boneh–Shoup draft 0.5 (ch. 2 only).
+  Dębowski Entropy 2021 → Boneh–Shoup draft 0.5 (ch. 2 only) → Naskręcki ch. 13.
 
 ## What was kept and why
 
-`generated/gather_2252/` holds the fetched PDFs and HTML — 111 MB after the fourth session (Boneh–Shoup is 6.7 MB),
+`generated/gather_2252/` holds the fetched PDFs and HTML — 111 MB after the fifth session (Boneh–Shoup is 6.7 MB; the
+fifth session added 183 kB of course-chapter HTML),
 well under the 1 GiB scratch limit, and nothing was deleted: the earlier sessions' copies are the only local copies
 of several items, and the third session's 38 MB (Denning's 19 MB book, Lasry's 11 MB monograph and the rest) are
-three bodies that took repeated attempts to reach. The fourth session's one failed fetch (a 5 kB Cloudflare
-challenge page) was deleted rather than kept, so the directory contains only bodies actually read or searched.
+three bodies that took repeated attempts to reach. The failed fetches (two Cloudflare challenge pages, 5 kB and
+16 kB) were deleted rather than kept, so the directory contains only bodies actually read or searched.
 `results/gather_2252_20261202/` holds the committed receipts: the manifest with
 hashes and URLs and the small quotation extracts, now including the third session's `denning-unicity.txt`,
 `bb1987.txt`, `debowski-fmp9.txt`, `debowski-qualico.txt`, `zabrocki.txt`, `massey-94.txt`, `llm-entropy.txt`,
-`kassel-325.txt` and `ukrainian.txt`, and the fourth session's `bs-theorem.txt`.
+`kassel-325.txt` and `ukrainian.txt`, the fourth session's `bs-theorem.txt`, and the fifth session's `nask-ch13.txt`.
 
 ## Receipts
 
@@ -735,8 +768,8 @@ SHA-256, plus the small text extracts used for the quotes (`shannon.txt`, `stins
 `hellman.txt`, `lin.txt`, `nair.txt`, `ren.txt`, the second session's `burda.txt`, `gr2003.txt`, `teahan.txt`,
 `ravi.txt`, `aldarrab.txt`, `zhong.txt`, `kambhatla.txt`, `shapiro-notes.txt`, and the third session's
 `denning-unicity.txt`, `bb1987.txt`, `debowski-fmp9.txt`, `debowski-qualico.txt`, `zabrocki.txt`,
-`massey-94.txt`, `llm-entropy.txt`, `kassel-325.txt`, `ukrainian.txt`, and the fourth session's
-`bs-theorem.txt`) so that every quotation above can be
+`massey-94.txt`, `llm-entropy.txt`, `kassel-325.txt`, `ukrainian.txt`, the fourth session's
+`bs-theorem.txt` and the fifth session's `nask-ch13.txt`) so that every quotation above can be
 re-checked without re-fetching. The PDFs themselves stay in ignored `generated/gather_2252/` and are not
 committed; S2252-26 has no PDF anywhere, which is why its two rows are marked "rendering only".
 

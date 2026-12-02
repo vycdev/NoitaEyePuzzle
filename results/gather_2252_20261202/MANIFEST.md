@@ -135,6 +135,7 @@ Refused in this batch: `mdpi.com/1099-4300/18/10/364/htm` and `/pdf` both return
 Cryptologia 40(1):49–69, the short-M-209 paper itself) is a paywall, so its numbers are taken from the same
 author's open 2019 talk rather than from the paper.
 | S2252-43 | `bs.pdf` | 6709004 | 900 | `cebc99ee158adbaac81902fa0e633f62ee7928d402ba3d0ef6fac8f9100e9e5e` | <https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_5.pdf> |
+| S2252-44 | `nask-ch13.html` | 183227 | 1 (HTML, 4,507 text lines) | `ae0b7b5fba654b2f1f2dcfdf6f5e4764d54674b276e659d2138d42e1e78c1b23` | <https://bnaskrecki.faculty.wmi.amu.edu.pl/crypto/book/part5_information_theory/ch13_shannon_secrecy.html> |
 
 Fourth-session additions (2026-12-02). Extract committed: `bs-theorem.txt` (Theorem 2.5 plus the whole-document
 search counts). Only ch. 2 §§2.1–2.2 was read; the other ~890 pages were searched, not read.
@@ -147,5 +148,14 @@ Fourth-session refusals, each a route and not an absence:
 - `eprint.iacr.org/2025/1716.pdf` (Neal, "Beyond Shannon: Operational Perfect Secrecy…") — Cloudflare interstitial,
   served 5,434 bytes of `text/html` ("Just a moment…") instead of a PDF; unread, and the challenge file was deleted
   rather than kept as a fake source.
-- Naskrecki, *Elements of Cryptanalysis* ch. 13 (open course text) — seen in a search result, not fetched: a
-  re-derivation of Denning/Stinson with the item budget already full. Seen, not read.
+- Naskrecki, *Elements of Cryptanalysis* ch. 13 was declined in the fourth session as "seen, not read"; the fifth
+  session reversed that and read it (now S2252-44, `nask-ch13.html`, 183,227 bytes), because what it documents is
+  a teaching practice rather than a derivation. The reversal is recorded in the note.
+
+Fifth-session refusals (2026-12-02):
+
+- `https://ia.cr/2025/1716` → Cloudflare interstitial ("Just a moment… Enable JavaScript and cookies to continue");
+  16,108 bytes of `text/html`, 60 characters of text after tag-stripping. Deleted.
+- `https://eprint.iacr.org/2025/1716.pdf` → HTTP 403, 5,455 bytes of challenge HTML. Deleted.
+- `https://export.arxiv.org/api/query?...` → HTTP 301 on http, HTTP 403 (134 bytes) on https. No candidate found by
+  search this session.

@@ -1,0 +1,60 @@
+--- Definition 13.4 and redundancy (lines 274-312) ---
+Definition 13.4 (Unicity Distance)
+The
+unicity distance
+\(n_0\)
+of a cipher is the minimum amount of ciphertext
+(in characters) needed such that the expected number of
+spurious keys
+drops to zero.
+It is approximated by:
+\[
+n_0 \approx \frac{H(K)}{D}\]
+where
+\(H(K) = \log_2 |\mathcal{K}|\)
+is the key entropy (assuming uniformly distributed keys)
+and
+\(D = R - r_L\)
+is the
+redundancy
+of the plaintext language, with
+\(R = \log_2 |\mathcal{A}|\)
+being the absolute rate and
+\(r_L\)
+being the actual per-character entropy of the language.
+For English,
+\(R = \log_2 26 \approx 4.70\)
+bits and
+\(r_L \approx 1.0\)
+–
+\(1.5\)
+bits per letter,
+giving redundancy
+\(D \approx 3.2\)
+–
+\(3.7\)
+bits per letter.
+13.3 Key Theorems
+#
+Theorem 13.1 (Shannon’s Theorem — Perfect Secrecy Requires Large Keys)
+If a cryptosystem
+--- ENGLISH_ENTROPY_ESTIMATES (lines 1352-1370) ---
+# Estimated per-character entropy of English at different n-gram levels
+ENGLISH_ENTROPY_ESTIMATES
+=
+{
+'unigram'
+:
+4.19
+,
+# from letter frequencies
+'bigram'
+:
+3.56
+,
+# from bigram frequencies
+'trigram'
+:
+3.0
+,
+# from trigram frequencies
