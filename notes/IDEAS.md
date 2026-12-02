@@ -242,7 +242,10 @@ Thirteen ideas, none run; costs are the lane's where given, estimates marked. **
 Two ideas, none run, from the journal entry of 2026-12-02 11:40:28 (41 sources, 21 items, **2 ideas**). The nineteen
 other rows step 2252 wrote were writing rules restating textbook results (name your unicity quantity, carry redundancy
 as an interval, quote the judge not the formula); the counting rule excludes textbook results, so they are not ideas
-and are not folded. The lane's stale pre-review pending file listed all twenty-one and is deleted.
+and are not folded. The lane's stale pre-review pending file listed all twenty-one and is deleted. A post-hoc checker
+(`notes/check/CHECK_2252.md`, committed after this fold) marks **I2252-10 contradicted as applied to the full corpus**:
+a fixed bijection would force equal numbers of used plaintext and ciphertext symbols, while the glyph inventory is 83.
+The fold follows the reviewed list and records that qualifier here, not as a re-grade.
 
 | ID | Hypothesis | Prediction | Rough cost | Status |
 | --- | --- | --- | --- | --- |
