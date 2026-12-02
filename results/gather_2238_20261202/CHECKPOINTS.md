@@ -162,9 +162,9 @@ itself** (2015-06-14), i.e. the sequel the note had recorded as never published.
 (retaining the 2013-archive negative as a dated observation, now with its explanation) and F2238-42 added for the
 post's obscurity passages, which state the studio's no-explanation policy outright. Count moved 41 → 42 items.
 
-Sixth sitting, 02:35–02:41 by `date -u`: read the studio home page, the `/press` redirect, the Noita press kit
+Sixth sitting, 02:35–02:40 by `date -u`: read the studio home page, the `/press` redirect, the Noita press kit
 and the 2017 founding release (S2238-54). One new information row (F2238-43: four years "under the radar",
 "mysterious footage", and a kit with no launch release and no secrecy wording). A search for a further Noita
 postmortem talk returned only bodies already in the note; no new caption body was found. Reading span of this
-sitting ~6 minutes wall clock, ~5 reading. Whole step 00:54:22 → 02:41 ≈ **107 minutes**, 90–95 reading; floor short by ~13, with no captioned
+sitting ~6 minutes wall clock, ~5 reading. Whole step 00:54:22 → 02:41 ≈ **106 minutes**, 90–95 reading; floor short by ~14, with no captioned
 maker body left unfetched.

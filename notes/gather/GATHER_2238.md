@@ -17,7 +17,7 @@ programmes), and 01:50 to 02:22 (the fourth continuation: the full seven-minute 
 behind the register's two eye lines, Purho's October 2020 fireside chat, the third co-founder's only captioned
 talk, and four further dated negatives), and 02:23–02:34 (this fifth sitting: the Swapper studio's 2013
 pre- and post-release written record, Harjola's confirm-and-decline press answer of 2013, and the Aalto lecture
-index). A sixth sitting, 02:35–02:41, closed the last route: the studio's own press kit and its founding press
+index). A sixth sitting, 02:35–02:40, closed the last route: the studio's own press kit and its founding press
 release (S2238-54), which supplied one small new datum and one dated negative. Sampled wall clock at the close
 of that sitting: see "Reading span actually achieved".
 
@@ -121,10 +121,10 @@ Indie Mix streams, the 2019-09-08 narrated demo, the 2021 UDIT masterclass, both
 postmortem with its post-publication edit and the blog's four following monthly archive pages, the Destructoid
 piece quoting Harjola, and the Aalto past-lectures index with two Event Week programmes — adding about
 **11 minutes** of wall clock, of which roughly 9 is reading. A sixth sitting, opened at 02:35 by `date -u` and
-closed at 02:41, read the studio press kit, the 2017 founding release, the public store page and the game site
+closed at 02:40, read the studio press kit, the 2017 founding release, the public store page and the game site
 and added about **6 minutes** of wall clock, roughly 5 of them reading. Total for the whole step: about
-**107 minutes** of wall clock from 00:54:22 to the 02:41 close, 90–95 of them reading, so the 120-minute floor
-is short by about 13 minutes. The reason is not haste: the captioned maker record is
+**106 minutes** of wall clock from 00:54:22 to the 02:40 close, 90–95 of them reading, so the 120-minute floor
+is short by about 14 minutes. The reason is not haste: the captioned maker record is
 finite and this lane had already read its principal bodies. The third and fourth sittings added every further
 captioned maker body they could locate (twenty-one new tracks or transcripts, about eight more hours of speech) and
 swept them end to end; after that the only remaining items were conference programmes, paywalled Vault pages,

@@ -223,7 +223,7 @@ Methods: one `curl` per body, regex strip of markup, then a secrecy-word sweep a
 hit. No audio, no ASR, no login, no paywall, no Eye input, no measurement, no count of glyphs. Scratch directory
 `generated/g2238b/` was removed after the hashes above were recorded.
 
-## Sixth sitting (continuation 5), 02:35–02:41 UTC 2026-12-02
+## Sixth sitting (continuation 5), 02:35–02:40 UTC 2026-12-02
 
 The step's last route: the studio's own marketing copy. Three pages fetched (hashes prefix, bytes):
 
